@@ -486,8 +486,20 @@
       "same_as": "learn.explore.explore_both"
     },
     "tray.tray_elephant": {
-      "same_as": "q4.q4_elephant",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elephants_with_calf_(7568633672).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Elephants_with_calf_%287568633672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Elephants with calf (7568633672)",
+      "author": "shankar s. from Dubai, united arab emirates",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2368,
+        "top": 0.0,
+        "width": 0.6664,
+        "height": 1.0
+      },
+      "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_big_small vì khung khác tỉ lệ. · SK-114 vòng 2 (designer 01/12): chép từ q4.q4_elephant của goi-ten-va-nhom-dong-vat/dong-vat-co-vu (mục đó bỏ khi câu q4 thành single_choice); cùng ảnh, cùng crop vuông."
     }
   }
 }

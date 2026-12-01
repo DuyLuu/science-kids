@@ -141,11 +141,7 @@
       },
       "note": "Cắt bỏ mặt em bé, chỉ còn hai bàn tay. · SK-043 (designer 13/11): crop cho khung trang Học 4:3, con vật nằm trọn trong khung."
     },
-    "tray.tray_buffalo": {
-      "same_as": "q4.q4_buffalo",
-      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
-    },
-    "tray.tray_bat": {
+    "arrange.tray_bat": {
       "source": "Openverse/Flickr",
       "source_url": "https://www.flickr.com/photos/64249609@N08/51939968430",
       "file_url": "https://live.staticflickr.com/65535/51939968430_7f713c7427_b.jpg",
@@ -160,9 +156,9 @@
         "width": 1.0,
         "height": 0.6709
       },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
+      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. · SK-114 F1 (designer 01/12): khoá đổi tray.tray_bat → arrange.tray_bat (thẻ axis ô 1); cùng ảnh, crop vuông 687×687 đã có, thấy cả con dơi treo."
     },
-    "tray.tray_dolphin": {
+    "arrange.tray_dolphin": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Anim1069_-_Flickr_-_NOAA_Photo_Library.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Anim1069_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -170,28 +166,12 @@
       "author": "NOAA Photo Library",
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Anim1069_-_Flickr_-_NOAA_Photo_Library.jpg",
-      "note": "Ảnh NOAA, không có logo. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
+      "note": "Ảnh NOAA, không có logo. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. · SK-114 F1 (designer 01/12): khoá đổi tray.tray_dolphin → arrange.tray_dolphin (thẻ axis ô 3); cùng ảnh, crop vuông có sẵn, cả con cá heo.",
       "crop": {
         "left": 0.0,
         "top": 0.0,
         "width": 0.6413,
         "height": 0.9578
-      }
-    },
-    "tray.tray_cat": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tabby_cat_sitting_at_hallow_block_at_Japan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tabby cat sitting at hallow block at Japan (edited)",
-      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Chép mục gốc `w3_cat` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.1318,
-        "top": 0.0,
-        "width": 0.6664,
-        "height": 1.0
       }
     },
     "q1": {
@@ -287,26 +267,6 @@
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "note": "Chép mục gốc `w1` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
-    },
-    "q4.q4_elephant": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Elephants_with_calf_(7568633672).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Elephants_with_calf_%287568633672%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Elephants with calf (7568633672)",
-      "author": "shankar s. from Dubai, united arab emirates",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.2368,
-        "top": 0.0,
-        "width": 0.6664,
-        "height": 1.0
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_big_small vì khung khác tỉ lệ."
-    },
-    "q4.q4_buffalo": {
-      "same_as": "q4.q4_buffalo",
-      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
     },
     "q5": {
       "own": {
@@ -445,44 +405,40 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung. Tách khỏi same_as w1 (bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) vì khung khác tỉ lệ."
     },
-    "tray.tray_land": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Savanna_Grasslands_(199168845).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Savanna_Grasslands_%28199168845%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Savanna Grasslands",
-      "author": "Javier Puig Ochoa",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.02,
-        "top": 0.48,
-        "width": 0.36,
-        "height": 0.52
-      },
-      "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'On land'. Chép mục learn.explore.explore_dry của noi-song-tren-trai-dat/dong-co-xavan (same_as không mang crop riêng). Cắt góc trái dưới của ảnh, khung ~5:4 như giỏ ~93×74: bụi cây thấp, đồng cỏ khô vàng, mặt đất, dải trời mỏng; đã xem cả ảnh gốc 2048×1152: không con vật, không người. Thay hàng rào tre (w1 bài con-vat-nuoi-trong-nha)."
+    "arrange.arrange_elephant": {
+      "same_as": "tray_elephant",
+      "lesson": "noi-song-tren-trai-dat/dong-co-xavan"
     },
-    "tray.tray_air": {
-      "same_as": "w2"
-    },
-    "tray.tray_water": {
+    "arrange.arrange_cat": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Ocean_Waves_(54369360806).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Atlantic_Ocean_Waves_%2854369360806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Atlantic Ocean Waves (54369360806)",
-      "author": "Michael Gaylard from Horsham, UK",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tabby_cat_sitting_at_hallow_block_at_Japan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tabby cat sitting at hallow block at Japan (edited)",
+      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-114 F1 (designer 01/12): thẻ axis bài 2, ô 2 (mèo). Chép mục gốc w3_cat ở discoverer/khung-long/khung-long-la-gi (cùng ảnh, giấy phép); crop vuông 853×853 lệch phải để thấy trọn đầu, mắt, ria và gần hết thân (đuôi ra ngoài khung), mèo chiếm phần lớn khung.",
       "crop": {
-        "left": 0.28,
+        "left": 0.25,
         "top": 0.0,
-        "width": 0.4384,
-        "height": 0.62
-      },
-      "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'In water'. Lệch brief: brief trỏ q3 bãi biển vắng (oc-bach-tuoc-va-con-vat-bien), nhưng mặt biển thật trong ảnh đó chỉ là dải hẹp ở chân trời, phần lớn khung là cát ướt; thu về 93×74 thành mảng xám, không rõ là nước. Dùng ảnh sóng biển (chép mục q2 của noi-song-tren-trai-dat/bien-va-dai-duong, gốc Discoverer tray.tray_atlantic), cắt khung ~5:4: mặt biển xanh xám trên, một con sóng bạc đầu dưới; không con vật, không người, không tàu. Content-editor cần sửa brief và alt (ảnh không có bãi cát). Thay ao phủ bèo (q1 bài ca-va-luong-cu)."
+        "width": 0.6664,
+        "height": 1.0
+      }
     },
-    "q4.q4_kitten": {
-      "same_as": "q4",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    "q4.q4_mouse": {
+      "same_as": "q1.q1_mouse",
+      "lesson": "chuoi-thuc-an/moi-loai-mot-vai",
+      "note": "SK-114 vòng 2 (designer 01/12): chuột đồng sọc (cùng ảnh w2 của chuoi-thuc-an/chuoi-thuc-an-la-gi), crop 5:2 có sẵn."
+    },
+    "q4.q4_ant": {
+      "same_as": "q1.q1_ant",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+      "note": "SK-114 vòng 2 (designer 01/12): kiến vàng (cùng ảnh tray_ant), crop 5:2 có sẵn."
+    },
+    "q4.q4_goldfish": {
+      "same_as": "q6.q6_goldfish",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+      "note": "SK-114 vòng 2 (designer 01/12): cá vàng (cùng ảnh tray_goldfish), crop 5:2 có sẵn."
     }
   }
 }

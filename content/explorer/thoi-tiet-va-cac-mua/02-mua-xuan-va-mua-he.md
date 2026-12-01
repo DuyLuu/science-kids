@@ -469,9 +469,10 @@ image.alt.vi: Chiếc áo khoác ấm trên móc
 correct: true
 label.en: conical hat
 label.vi: nón lá
-image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A conical hat
-image.alt.vi: Chiếc nón lá
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Ảnh là nhiều chiếc nón lá treo thành hàng. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
+image.alt.en: Conical hats hanging in rows
+image.alt.vi: Những chiếc nón lá treo thành hàng
+> SK-114 vòng 3 (content-editor 01/12, nháp AI): ảnh `w1_hat` là khoảng mười hai chiếc nón treo trên dây (content-editor mở ảnh), nên `alt` đổi sang số nhiều như `tray_hat` (F3). Nhãn "conical hat" · "nón lá" giữ số ít: câu hỏi "What do you need on summer days?" cần trả lời bằng một món đồ (như "scarf", "warm coat"); ảnh nhiều nón chỉ là hình minh hoạ món đó. Chữ VI không đổi số.
 
 ### q5
 id: a77f5b34-5e5a-4ab4-a04d-902106f03b18

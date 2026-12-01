@@ -265,14 +265,15 @@ feedback.vi: Len dày giữ ấm cho đôi tai em.
 > Ảnh mới chỉ dùng ở bài này.
 
 #### item tray_hat
-label.en: Conical hat
+label.en: Conical hats
 label.vi: Nón lá
 group: tray_hot
-image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A conical hat
-image.alt.vi: Chiếc nón lá
-feedback.en: It shades your head from strong sunshine.
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Ảnh là nhiều chiếc nón lá treo thành hàng. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
+image.alt.en: Conical hats hanging in rows
+image.alt.vi: Những chiếc nón lá treo thành hàng
+feedback.en: They shade your head from strong sunshine.
 feedback.vi: Nón che cho đầu em khỏi nắng gắt.
+> SK-114 F3 (content-editor 01/12, vòng 2, nháp AI; pm chốt điểm 5): ảnh nhiều nón treo giữ, nhãn và `alt` sang số nhiều (như bài một). `label.en` "Conical hat" → "Conical hats"; `feedback.en` "It" → "They". Chữ VI không đổi.
 
 #### item tray_scarf
 label.en: Scarf

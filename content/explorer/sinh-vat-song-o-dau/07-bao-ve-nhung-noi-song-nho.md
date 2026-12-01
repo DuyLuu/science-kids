@@ -213,9 +213,10 @@ fact.vi: Bướm nếm vị bằng chân đấy!
 > Đã kiểm SK-111 (Carleton University) Bướm có cơ quan nếm ở chân. Nguồn (đã mở 25/11): Carleton University, Biology, "Do butterflies really taste through their feet?", https://carleton.ca/biology/cu-faq/do-butterflies-really-taste-through-their-feet/ ("Butterflies have chemoreceptors on their feet that act like human taste buds.").
 > Ảnh bướm đậu trên hoa: câu khớp ảnh. Không trùng `fact` thẻ đom đóm. Ví dụ ba ("no bug spray in the garden") không câu nào cần: phun thuốc sâu chỉ là thẻ của giỏ "Hại con vật nhỏ" ở Chơi (SK-071 bước 2; trước là món bẫy).
 > SK-075 (27/11): câu chính cũ "Flowers help butterflies. Water helps birds." · "Hoa giúp bướm. Nước giúp chim." Câu mới thêm "sunny" (ý "bướm thích nắng" trước chỉ ở ví dụ một, không còn được đọc) để ý chính ba ghép đúng ô này; bảy từ EN, chữ in với `fact` mười hai từ. Câu q3 ("What helps butterflies?", DOK 1) vẫn có căn cứ (bướm bay tới hoa). Chim uống nước: không trái ảnh (ảnh chỉ có bướm, luật 7; ý nước có ở thẻ đĩa nước của giỏ Chơi).
-image.brief: Dùng lại hình `tray_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
+image.brief: Dùng lại hình `q4_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
 image.alt.en: A butterfly on a flower
 image.alt.vi: Con bướm đậu trên hoa
+> SK-114 (content-editor 01/12): hình gốc ở bài bảy *Gọi tên và nhóm động vật* chuyển từ thẻ Chơi `tray_butterfly` (bỏ) sang thẻ `q4_butterfly`, cùng ảnh. Brief đổi khoá theo; ảnh, chữ không đổi.
 examples.1.en: plant flowers in the sun
 examples.1.vi: trồng hoa ở chỗ có nắng
 examples.2.en: a dish of water for birds
@@ -637,7 +638,7 @@ image.alt.vi: Con đom đóm trên lá
 - **Lửa:** đống lá nhỏ, khói nhẹ, không thấy nhà, cây cháy hay người.
 - **Câu q5, ô `q5_earthworm`** (rà chữ tester 14/11 N5): cắt sát con giun, nền đất chỉ còn một dải mờ, không thấy rõ đất ướt; mục riêng có `crop` riêng.
 - **Câu q3** (rà chữ tester 14/11 N3): ba thẻ là bó ống tre, đống cành khô, luống hoa (bỏ lửa, bình phun thuốc); hai ảnh lửa và bình phun thuốc chỉ còn ở kệ Chơi (lửa còn ở từ `harm`).
-- **Dùng lại:** bài sáu (`explore_stone`, `explore_leaves`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `explore_spiders`, `tray_butterfly`, `explore_millipedes`); *Khủng long* (`w3_lizard`); *Đá và đất* (`earthworm`); *Hô hấp* (`q4` rạn san hô, `q4_bottle`, `tray_sparrow`).
+- **Dùng lại:** bài sáu (`explore_stone`, `explore_leaves`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `explore_spiders`, `q4_butterfly` (trước SK-114 là `tray_butterfly`), `explore_millipedes`); *Khủng long* (`w3_lizard`); *Đá và đất* (`earthworm`); *Hô hấp* (`q4` rạn san hô, `q4_bottle`, `tray_sparrow`).
 - **Màu:** Học: rác `nau_dat`, nhìn nhẹ nhàng `cham`, góc vườn tự nhiên `gi_dong`, hoa và nước `vang_hoe`. Giỏ: giúp con vật nhỏ `gi_dong`, hại con vật nhỏ `nau_dat` (cùng màu ô Học "Wild corner", "Rubbish").
 - **Màn giỏ (SK-081, 29/11 tối, bài ráp hình lớn), không ảnh mới:** giỏ "Pond" (ao làng `q1` của *Gọi tên và nhóm động vật* bài bốn), "Sea" (rạn san hô `q4` của *Hô hấp*), "In dry leaves" (`explore_leaves` bài sáu); sáu thẻ dùng lại: cá chép `explore_fish`, bèo tây `tray_hyacinth` (bài năm), sao biển `explore_spiny`, cá heo `tray_dolphin`, cuốn chiếu `explore_millipedes`, ốc sên `tray_snail` (*Gọi tên và nhóm động vật* bài tám). Crop vuông `tray_item`. Designer: chuyển mục `tray.tray_water_dish` → `q1.q1_water_dish`, `tray.tray_flower_bed` → `q1.q1_flowers`, `tray.tray_tubes` → `q3.q3_tubes`, `tray.tray_fire` → mục từ `harm` (cùng ảnh, giữ crop đang có); bỏ `tray.tray_spray`, `tray.tray_help`, `tray.tray_harm`; thêm ba mục giỏ và sáu mục thẻ (crop vuông, ảnh có sẵn).
 - *(Lịch sử)* Màn giỏ SK-071 bước 2 (28–29/11): "Helps tiny animals" (thẻ bó ống tre, đĩa nước, luống hoa), "Harms tiny animals" (thẻ đốt lá khô, thuốc sâu).

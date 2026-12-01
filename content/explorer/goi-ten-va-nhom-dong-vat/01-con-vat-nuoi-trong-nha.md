@@ -75,18 +75,19 @@ label.vi: con vịt
 image.brief: [ảnh] Một con vịt nhà đứng trên bờ đá có cỏ, nhìn ngang, thấy cả con và hai chân; không thấy ao; không có người, không có chữ. Cùng cỡ trong khung như hai hình kia. Từ khoá tìm ảnh (EN): duck standing pond bank
 image.alt.en: A duck standing on the grass
 image.alt.vi: Con vịt đứng trên bãi cỏ
-> Hình gốc, dùng lại ở bài ba (ô Học "Birds", giỏ "Bird" từ SK-071 đợt 4), bài bốn, năm (q1, q5, giỏ "Two legs" từ 28/11), sáu.
+> Hình gốc, dùng lại ở bài ba (ô Học "Birds", giỏ "Bird" từ SK-071 đợt 4), bài bốn, năm (q1, q5; thẻ Chơi `arrange_duck` từ SK-114, trước đó giỏ "Two legs"), sáu.
 
 #### option w1_hat
 correct: false
-feedback.en: A hat cannot walk or eat.
-feedback.vi: Chiếc nón không tự đi, không tự ăn được.
-label.en: conical hat
-label.vi: chiếc nón lá
-image.brief: [ảnh] Một chiếc nón lá nhìn từ trên xuống, nền sáng; không có người, không có chữ, không có hình vẽ trên nón. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A hat with a pointed top
-image.alt.vi: Chiếc nón lá có chóp nhọn
+feedback.en: Hats cannot walk or eat.
+feedback.vi: Nón lá không tự đi, không tự ăn được.
+label.en: conical hats
+label.vi: nón lá
+image.brief: [ảnh] Nhiều chiếc nón lá treo thành hàng trên dây đỏ, chóp nhọn, nền tối; không có người, không có chữ, không có hình vẽ trên nón. Ảnh ngang (khung ba lựa chọn 5:2). Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
+image.alt.en: Conical hats hanging in rows
+image.alt.vi: Những chiếc nón lá treo thành hàng
 > SK-054 (đợt 4): `alt` cũ "A conical hat" · "Chiếc nón lá" trùng hoặc gần trùng `label`, nên VoiceOver không nói thêm gì về hình. `alt` mới tả hình (chóp nhọn). Các chỗ "Dùng lại hình `w1_hat`" ở chủ đề khác chưa đổi (ghi ở SK-054).
+> SK-114 vòng 3 (content-editor 01/12, nháp AI; pm chốt vòng 2 điểm b): ảnh thật của mục `w1.w1_hat` là "Nón lá đồ chơi" (Commons), cắt 5:2 thấy khoảng mười hai chiếc nón treo trên dây đỏ (content-editor mở ảnh trong `content/.images/`). Brief, `alt`, nhãn và `feedback` đổi sang số nhiều cho khớp, như `tray_hat` ở *Thời tiết và các mùa* (F3). Nhãn VI bỏ "chiếc" ("nón lá" đúng cả số ít lẫn số nhiều). Câu hỏi "Which one is an animal?" vẫn ổn: bé chọn một thẻ, thẻ nón là một nhóm đồ vật.
 
 ### w2
 id: 1d08585d-1021-4467-a983-568d90a51ab7
@@ -172,7 +173,7 @@ examples.3.vi: con vẹt yến phụng
 examples.4.en: we feed them and keep them clean
 examples.4.vi: mình cho chúng ăn và giữ chúng sạch sẽ
 > Ví dụ hai và ba là thú cưng không có bốn chân (`pets_have_four_legs`). Ví dụ bốn là cách chăm sóc, nối câu q3. Từ SK-070 lô 1 app không đọc ví dụ; ba ý này ở `fact` của ô.
-> Hình gốc, dùng lại ở thẻ Chơi `tray_dog`, lựa chọn q5_dog, và bài năm (q1_dog, giỏ "Four legs" từ 28/11). Từ 27/11 (SK-077 phần C) câu q3 dùng ảnh mèo con, từ `pet` dùng ảnh vẹt: ảnh này còn ba chỗ trong bài.
+> Hình gốc, dùng lại ở thẻ Chơi `tray_dog`, lựa chọn q5_dog, và bài năm (q1_dog; giỏ "Four legs" 28/11 tới 01/12, bỏ ở SK-114). Từ 27/11 (SK-077 phần C) câu q3 dùng ảnh mèo con, từ `pet` dùng ảnh vẹt: ảnh này còn ba chỗ trong bài.
 
 #### group explore_farm
 label.en: Farm animals
@@ -634,7 +635,7 @@ image.alt.vi: Con voọc có đôi chân nâu đỏ
 
 - **Loại hình:** toàn ảnh chụp thật, trừ hình câu q5 dùng lại hình vẽ sân nhà của *Hô hấp*. Không có hình tự vẽ mới. Mỗi hình một con vật hoặc một vật, thấy cả con, nền đơn giản, không chữ (Quy ước hình ở `_topic.md`).
 - **Ảnh cần tìm (mười lăm):**
-  - Khởi động (bốn): góc vườn có hàng rào tre (câu w1); bông sen hồng; vịt cỏ trên bờ ao; nón lá trên ghế tre.
+  - Khởi động (bốn): góc vườn có hàng rào tre (câu w1); bông sen hồng; vịt cỏ trên bờ ao; nón lá (ảnh thật: nhiều chiếc nón treo thành hàng, SK-114 vòng 3).
   - Học (ba): gà mẹ và gà con bới đất; chó vàng nằm trên hiên; voọc chà vá chân nâu trên cây.
   - Chơi (ba): vẹt yến phụng; cá sấu bên bờ nước (thử dùng lại ảnh *Khủng long* trước); cá vàng trong bể.
   - Quiz (năm, chưa tính các hình dùng lại): mèo con ngẩng nhìn (câu q4); đàn cá nhỏ bơi; bó cỏ; nải chuối; phòng khách trống (câu q6).

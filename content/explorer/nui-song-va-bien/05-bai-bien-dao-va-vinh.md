@@ -109,7 +109,7 @@ prompt.en: The beach is where land meets sea.
 prompt.vi: Bãi biển là chỗ đất liền gặp biển.
 image.brief: Dùng lại hình `explore_sandy`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 answer: true
 hint.en: Look where the sand meets the water.
 hint.vi: Em nhìn chỗ bãi cát gặp nước nhé.
@@ -149,7 +149,7 @@ fact.vi: Có loại cát trắng làm từ vỏ sò tí xíu.
 > Khớp ảnh (bãi cát mịn, màu nhạt; ảnh SK-111 cát vàng nhạt, `fact` nói "some white sand" nên không trái ảnh); ảnh không thấy hạt cát. Không chữ "sandcastle", "build", "shape" của câu q4 (DOK 2). Không chép ví dụ ("waves wash onto the sand", "build a sandcastle", "go to the sea with a grown-up"). Lời dặn an toàn ví dụ ba ("go to the sea with a grown-up") chuyển sang `fact` ô Rocky beach (một lời dặn mỗi bài, Quyết định 29; PM xác nhận gộp 27/11, Quyết định 46). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "shells" (?).
 image.brief: [ảnh] Một bãi cát khô, vàng nhạt, mịn cong theo mép nước xanh lặng, hàng dừa và đồi cây phía sau; vắng người, không con vật, không rác, không chữ. Ảnh đã chọn (designer SK-111 C, 01/12; thay ảnh lượt 2 lệch tên tác giả): bãi cát vàng nhạt, mịn, cong theo mép nước xanh trong, lặng, hàng dừa nghiêng phía sau (Wikimedia Commons, Vyacheslav Argenberg, CC BY 4.0); crop bỏ mép có người rất nhỏ ở xa. Ảnh ngang có khoảng trống (khung vuông Học, kệ; thẻ ba lựa chọn 5:2 q1; thẻ hai lựa chọn 17:10 q4; khung 4:3 w3; thẻ từ 2:1; thẻ `order_sequence` vuông bài 6). Từ khoá tìm ảnh (EN): pale sand beach palm trees; empty sandy beach calm water
 image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 examples.1.en: waves wash onto the sand
 examples.1.vi: sóng vỗ lên bờ cát
 examples.2.en: build a sandcastle
@@ -240,7 +240,7 @@ term_keys: beach, island, bay
 
 ## Chơi
 
-> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Island" · "Đảo" (đảo xanh, đảo nhỏ), "Sandy beach" · "Bãi cát" (thẻ "White sand" · "Cát trắng"), "Rocky beach" · "Bãi đá" (thẻ "Round rocks" · "Đá tròn"; hai nhãn thẻ đổi 29/11 chiều). Bốn thẻ, hai, một, một. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Island" · "Đảo" (đảo xanh, đảo nhỏ), "Sandy beach" · "Bãi cát" (thẻ "Soft sand" · "Cát mịn", trước SK-114 là "White sand" · "Cát trắng"), "Rocky beach" · "Bãi đá" (thẻ "Round rocks" · "Đá tròn"; hai nhãn thẻ đổi 29/11 chiều). Bốn thẻ, hai, một, một. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
 > **Lấy lại phần ý SK-072 làm mất:** ba nhóm `required` thành ba giỏ; bé phải tách bãi cát khỏi bãi đá (ý chính một, "Beaches can be sandy or rocky.") và bãi biển khỏi đảo (ý chính hai). Theo luật.
 > **Bỏ nhóm `limit` "River or lake"** (dòng sông, cái hồ), theo SK-071 Quyết định 2: ôn bài 4, không là ý chính bài này. Ý "hồ khác đảo" còn ở câu q5 ("A lake is land with water all around.", Sai) và câu w1 (sông, hồ). Không cần đề xuất câu mới. Hai thẻ bỏ là "Dùng lại hình" (gốc ở bài 4), không chỗ nào trỏ vào khoá của bài này.
 > Ảnh giỏ: ô Học Sandy beach, Rocky beach, Island là chính ảnh ba thẻ. Giỏ "Island" lấy thẻ cũ đảo đá Hạ Long (`tray_rock_islands`, khoá giữ vì thẻ thưởng `ha_long_bay_card` trỏ tới; cùng ảnh, cùng crop); giỏ "Sandy beach" lấy bãi biển vắng (`goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3`, như bài 1 w1); giỏ "Rocky beach" lấy ảnh sóng xô vào đá của từ `wave` (từ, giỏ: hai chỗ). Thêm một thẻ đảo nhỏ, chép mục ảnh Discoverer (`discoverer/be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `q3_island`, lựa chọn câu hỏi, không phải món kệ), để giỏ đảo có hai thẻ và cả màn đủ bốn thẻ. Ảnh giỏ cùng loại với thẻ nhưng khác cảnh (tên giỏ là loại nơi, như cò với sếu ở `noi-song-tren-trai-dat/04`).
@@ -309,14 +309,15 @@ feedback.vi: Em nhìn nước ở mọi phía của nó nhé.
 > Thẻ mới (SK-071 bước 2). Ảnh của nhóm Discoverer: `same_as` không sang nhóm tuổi khác, designer **chép mục** (như ô High land bài 1). Ảnh phải khác hẳn `explore_island` (khác đảo, khác file; designer kiểm). `alt` không có chữ "island" · "đảo" thì hợp quy ước hình số mười hơn, nhưng thẻ Explorer chỉ hình, VoiceOver đọc `label`, nên giữ `alt` gốc.
 
 #### item tray_sand_beach
-label.en: White sand
-label.vi: Cát trắng
+label.en: Soft sand
+label.vi: Cát mịn
 group: tray_sandy
 image.brief: Dùng lại hình `explore_sandy`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 feedback.en: Look at the soft, pale ground here.
 feedback.vi: Em nhìn mặt đất mịn, màu sáng ở đây nhé.
+> SK-114 F4 (content-editor 01/12, nháp AI): nhãn "White sand" · "Cát trắng" đổi thành "Soft sand" · "Cát mịn". Ảnh `explore_sandy` từ SK-111 C là bãi cát vàng nhạt có hàng dừa, không trắng; nhãn mới tả điều đúng với ảnh (mịn), cùng chữ `alt.en` "Soft, pale sand…" và `feedback` "soft, pale ground". Vẫn không trùng tên giỏ "Sandy beach" · "Bãi cát". `alt.vi` mọi chỗ dùng ảnh này đổi "Bãi cát trắng mịn…" thành "Bãi cát mịn, màu nhạt bên làn nước lặng" (VoiceOver đọc, không sinh clip). Cần sinh lại clip `label` EN và VI của thẻ này.
 
 #### item tray_rock_beach
 label.en: Round rocks
@@ -362,7 +363,7 @@ label.en: sandy beach
 label.vi: bãi cát
 image.brief: Dùng lại hình `explore_sandy`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 
 #### option q1_island
 correct: true
@@ -534,7 +535,7 @@ example.en: Waves roll onto the beach.
 example.vi: Sóng vỗ vào bãi biển.
 image.brief: Dùng lại hình `explore_sandy`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 
 ### island
 id: b62c3e30-31da-43e4-a1ce-55cfd9bb17f0
@@ -567,7 +568,7 @@ example.en: I dig in the soft sand.
 example.vi: Em đào cát mềm.
 image.brief: Dùng lại hình `explore_sandy`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 
 ### wave
 id: 1fc939f3-4446-4a5b-828c-615d7ac83f5e
@@ -626,7 +627,7 @@ image.alt.vi: Những đảo đá ở vịnh Hạ Long
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (beach, island, bay). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_rock_islands`, `tray_sandy`, `tray_rocky`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1 ba lựa chọn; q3, q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`islands_float`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Island" mở; chạm Cát trắng → thẻ về kệ, đọc `feedback` ("Look at the soft, pale ground here."); chạm Đảo xanh, Đảo nhỏ → giỏ đóng, giỏ "Sandy beach" mở; chạm Đá tròn → thẻ về kệ, đọc `feedback` ("Look at the big, round, hard lumps."); chạm Cát trắng → giỏ đóng, giỏ "Rocky beach" mở; chạm Đá tròn → `done` và mũi tên sang Quiz.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Island" mở; chạm Cát mịn → thẻ về kệ, đọc `feedback` ("Look at the soft, pale ground here."); chạm Đảo xanh, Đảo nhỏ → giỏ đóng, giỏ "Sandy beach" mở; chạm Đá tròn → thẻ về kệ, đọc `feedback` ("Look at the big, round, hard lumps."); chạm Cát mịn → giỏ đóng, giỏ "Rocky beach" mở; chạm Đá tròn → `done` và mũi tên sang Quiz.
 - **Khoá giỏ `tray_rock_islands`** là khoá thẻ cũ (thẻ thưởng `ha_long_bay_card` trỏ tới); mục ảnh đổi từ thẻ sang giỏ, cùng ảnh. Giỏ `tray_rocky` dùng ảnh của từ `wave` (mục cắt vuông riêng).
 - **Khởi động:** w1 → `nui-song-va-bien/song-va-ho` (id có sẵn); w2 → `lon-len/con-vat-de-trung` (đã có id); w3 → `nui-song-va-bien/dat-lien-va-bien` (id có sẵn).
 - **Thẻ thưởng:** `ha_long_bay_card` (dự phòng `rock_islands_card`), bộ `landforms`, `rarity: rare`.

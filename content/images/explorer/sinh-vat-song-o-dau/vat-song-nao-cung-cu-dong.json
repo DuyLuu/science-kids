@@ -329,7 +329,7 @@
       "note": "SK-046 (designer 14/11): Cây trinh nữ lá xoè, hoa hồng. Crop cho khung sq."
     },
     "tray.tray_swim": {
-      "same_as": "tray.tray_dolphin",
+      "same_as": "arrange.tray_dolphin",
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
     "tray.tray_walk": {

@@ -141,38 +141,6 @@
       "same_as": "q1",
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
-    "q4.q4_millipede": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4002_Portuguese_Millipede.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/CSIRO_ScienceImage_4002_Portuguese_Millipede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "CSIRO ScienceImage 4002 Portuguese Millipede",
-      "author": "division, CSIRO",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.452,
-        "top": 0.1083,
-        "width": 0.548,
-        "height": 0.8233
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung."
-    },
-    "q4.q4_ant": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Weaver_ant_(Oecophylla_smaragdina)%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_(15280824806).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Weaver_ant_%28Oecophylla_smaragdina%29%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_%2815280824806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Weaver ant (Oecophylla smaragdina)പുളിയുറുമ്പ് (15280824806)",
-      "author": "Rison Thumboor from Thrissur, India",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.211,
-        "top": 0.1247,
-        "width": 0.548,
-        "height": 0.7307
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung."
-    },
     "q4.q4_spider": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Oxyopes_shweta_08065.jpg",
@@ -182,12 +150,12 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.14,
-        "top": 0.06,
-        "width": 0.567,
-        "height": 0.85
+        "left": 0.0,
+        "top": 0.19,
+        "width": 1.0,
+        "height": 0.6
       },
-      "note": "SK-071 đợt 4 (designer 27/11): nhện linh miêu nhỏ đứng trên lá xanh, nhìn từ trên xuống, thấy rõ tám chân, không thấy nanh (khác loài, khác nền với nhện vườn giữa mạng tơ của ô Học). Crop 1:1 cho thẻ thứ tự."
+      "note": "SK-071 đợt 4 (designer 27/11): nhện linh miêu nhỏ đứng trên lá xanh, nhìn từ trên xuống, thấy rõ tám chân, không thấy nanh (khác loài, khác nền với nhện vườn giữa mạng tơ của ô Học). Crop 1:1 cho thẻ thứ tự. · SK-114 vòng 2 (designer 01/12): crop 1:1 → 5:2: nhện linh miêu trên lá, thân giữa khung, đủ tám chân; mút hai chân trước và hai chân sau chạm mép (con nhện cao 0,74 ảnh, khung 5:2 tối đa 0,6)."
     },
     "q5": {
       "same_as": "q5",
@@ -305,56 +273,21 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung trang Học 4:3, con vật nằm trọn trong khung."
     },
-    "tray.tray_ant": {
-      "same_as": "q4.q4_ant"
-    },
-    "tray.tray_spider": {
+    "arrange.tray_ant": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Red_orb_weaver_-_late_summer_in_Georgia.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Red_orb_weaver_-_late_summer_in_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Red orb weaver - late summer in Georgia",
-      "author": "Mayaluk",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.3788,
-        "top": 0.3951,
-        "width": 0.2623,
-        "height": 0.3498
-      },
-      "note": "SK-071 đợt 4 (designer 27/11): chuyển từ khoá q4.q4_spider (nay là ảnh nhện thứ hai). SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_butterfly": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Butterfly_Feeding_on_Nectar_(44575670234).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Butterfly_Feeding_on_Nectar_%2844575670234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Butterfly Feeding on Nectar (44575670234)",
-      "author": "John Brighenti from Rockville, MD, United States",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weaver_ant_(Oecophylla_smaragdina)%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_(15280824806).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Weaver_ant_%28Oecophylla_smaragdina%29%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_%2815280824806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Weaver ant (Oecophylla smaragdina)പുളിയുറുമ്പ് (15280824806)",
+      "author": "Rison Thumboor from Thrissur, India",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.1002,
-        "top": 0.0656,
-        "width": 0.5597,
-        "height": 0.8389
+        "left": 0.211,
+        "top": 0.1247,
+        "width": 0.548,
+        "height": 0.7307
       },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_shrimp": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Macrobrachium_Lanchesteri_(19306434602).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Macrobrachium_Lanchesteri_%2819306434602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Macrobrachium Lanchesteri (19306434602)",
-      "author": "Weimar Meneses",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.2072,
-        "top": 0.0,
-        "width": 0.6656,
-        "height": 1.0
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
+      "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung. · SK-114 vòng 2 (designer 01/12): hình gốc kiến chuyển từ q4.q4_ant (khoá cũ không còn trong bài) sang đây, cùng crop vuông."
     },
     "vocab.backbone": {
       "source": "Wikimedia Commons",
@@ -439,12 +372,6 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung sticker Thưởng 1:1, con vật nằm trọn trong khung."
     },
-    "tray.tray_six": {
-      "same_as": "learn.explore.explore_insects"
-    },
-    "tray.tray_more": {
-      "same_as": "learn.explore.explore_millipedes"
-    },
     "q1.q1_shrimp": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Macrobrachium_Lanchesteri_(19306434602).jpg",
@@ -462,7 +389,20 @@
       "note": "SK-071 đợt 4 (designer 27/11): cùng ảnh tray_shrimp, crop 5:2 cho thẻ 3 lựa chọn."
     },
     "q4.q4_butterfly": {
-      "same_as": "tray.tray_butterfly"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Butterfly_Feeding_on_Nectar_(44575670234).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Butterfly_Feeding_on_Nectar_%2844575670234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Butterfly Feeding on Nectar (44575670234)",
+      "author": "John Brighenti from Rockville, MD, United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.15,
+        "width": 0.967,
+        "height": 0.58
+      },
+      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. · SK-114 F1 (designer 01/12): hình gốc chuyển từ tray.tray_butterfly (thẻ Chơi bỏ) sang q4.q4_butterfly; cùng ảnh, cùng crop. · SK-114 vòng 2 (designer 01/12): crop 1:1 → 5:2 (lựa chọn ba thẻ): bướm vua trên hoa cúc ngũ sắc, cả hai cánh và râu trong khung. Crop vuông cũ chép sang lon-len/con-vat-doi-hinh-dang tray.tray_butterfly."
     },
     "w1.w1_duck": {
       "same_as": "w1.w1_duck",
@@ -478,6 +418,59 @@
       "same_as": "q5",
       "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q5` (goi-ten-va-nhom-dong-vat/chim-va-bo-sat)"
+    },
+    "arrange.arrange_spider": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_orb_weaver_-_late_summer_in_Georgia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Red_orb_weaver_-_late_summer_in_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Red orb weaver - late summer in Georgia",
+      "author": "Mayaluk",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.3788,
+        "top": 0.3951,
+        "width": 0.2623,
+        "height": 0.3498
+      },
+      "note": "SK-114 F1 (designer 01/12): thẻ axis số chân, ô 2 (tám chân). Chép mục tray.tray_spider (crop vuông chặt trên bản 3840 px, thấy rõ tám chân)."
+    },
+    "arrange.arrange_millipede": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_4002_Portuguese_Millipede.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/CSIRO_ScienceImage_4002_Portuguese_Millipede.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 4002 Portuguese Millipede",
+      "author": "division, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.452,
+        "top": 0.1083,
+        "width": 0.548,
+        "height": 0.8233
+      },
+      "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung. · SK-114 vòng 2 (designer 01/12): chép từ q4.q4_millipede (thẻ q4 bỏ), cùng crop."
+    },
+    "arrange.arrange_shrimp": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macrobrachium_Lanchesteri_(19306434602).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Macrobrachium_Lanchesteri_%2819306434602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Macrobrachium Lanchesteri (19306434602)",
+      "author": "Weimar Meneses",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2072,
+        "top": 0.0,
+        "width": 0.6656,
+        "height": 1.0
+      },
+      "note": "SK-114 F1 (designer 01/12): thẻ axis ô 3 (tôm), trước là món kệ tray.tray_shrimp; cùng ảnh, crop vuông có sẵn: thấy rõ hàng chân bò mảnh dưới thân, râu dài, không tay người."
+    },
+    "q4.q4_frog": {
+      "same_as": "q1.q1_frog",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+      "note": "SK-114 vòng 2 (designer 01/12): ếch (cùng ảnh w3 bài này), crop 5:2 có sẵn."
     }
   }
 }

@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: spectrum
 ---
 
 ## Tiêu đề
@@ -19,7 +20,7 @@ vi: Động vật có vú
 en: I can name animals that are mammals.
 vi: Em gọi tên được những con vật là động vật có vú.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một (Khởi động trỏ về bài một).
-> Sửa `people_not_animals` ở ý chính ba, ô Học "People" và câu q6 (gắn key). Đặt nền cho `water_animals_are_fish` (bài bốn): cá heo ở ô "Big and small" (từ SK-070 lô 1 là `fact` "Baby dolphins drink milk under the water."; trước là ví dụ bốn), món cá heo ở phần Chơi.
+> Sửa `people_not_animals` ở ý chính ba, ô Học "People" và câu q6 (gắn key). Đặt nền cho `water_animals_are_fish` (bài bốn): cá heo ở ô "Big and small" (từ SK-070 lô 1 là `fact` "Baby dolphins drink milk under the water."; trước là ví dụ bốn), thẻ cá heo ở phần Chơi (từ SK-114 là ô thứ ba của trục nhỏ tới to).
 
 ## Ý chính
 1.en: Mammals have hair or fur.
@@ -191,7 +192,7 @@ examples.3.en: a bat flies at night
 examples.3.vi: con dơi bay ban đêm
 examples.4.en: a dolphin swims in the sea
 examples.4.vi: cá heo bơi dưới biển
-> Theo hình designer chọn (designer 12/11): ảnh voi của *Khủng long* (`w1_elephant`) thấy rõ hàng cọc dây thép của chuồng, nên chủ đề này có ảnh voi riêng, gốc ở ô này. Mọi chỗ voi (q4 bài này, bài năm `explore_special` và từ `trunk` (giỏ "Four legs" bài năm thôi dùng ảnh voi từ 28/11), bài sáu q3, thẻ Chơi và từ `herbivore`) trỏ về đây.
+> Theo hình designer chọn (designer 12/11): ảnh voi của *Khủng long* (`w1_elephant`) thấy rõ hàng cọc dây thép của chuồng, nên chủ đề này có ảnh voi riêng, gốc ở ô này. Mọi chỗ voi (q4 bài này tới 01/12, bài năm `explore_special` và từ `trunk` (giỏ "Four legs" bài năm thôi dùng ảnh voi từ 28/11), bài sáu q3, thẻ Chơi và từ `herbivore`) trỏ về đây.
 
 #### group explore_people
 label.en: People
@@ -224,100 +225,84 @@ term_keys: mammal, milk, fur
 
 ## Chơi
 
-> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé xếp bốn con vật có vú vào ba giỏ theo nơi sống: trên cạn (trâu, mèo), trên trời (dơi), dưới nước (cá heo). Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
-> Dùng ngay ô "Big and small": bé tự đặt dơi vào giỏ "Trên trời" và cá heo vào giỏ "Dưới nước", nên thấy động vật có vú không chỉ là con bốn chân trên cạn. Ý này SK-072 làm yếu đi; giỏ lấy lại trọn. Cá heo ở giỏ "Dưới nước" đặt nền cho câu q6 bài bốn (`water_animals_are_fish`).
-> **Bỏ ba món bẫy** (chim sẻ, thằn lằn, cá vàng; nhóm "Not a mammal"), theo Duy chốt 25/11. Ý "có phải động vật có vú không" của bẫy cũ đã có ở Quiz: câu q1 (con nào có bộ lông mềm: ếch, thằn lằn, mèo), q5 (con nào là động vật có vú: dơi, chim sẻ, cò). Không cần đề xuất câu mới.
-> Ảnh giỏ là ảnh cảnh, không phải ảnh con vật: giỏ nói nơi sống, và không có con vật nào làm ảnh giỏ được. Ô Học "Big and small" là voi đứng dưới nước (bé sẽ hiểu voi sống dưới nước), ô "Milk" là mèo (trùng thẻ), ô "Hair or fur" là thỏ (con vật có vú, cạnh hai giỏ cảnh sẽ lệch kiểu). Không có con có vú nào khác biết bay ngoài dơi. Ba ảnh cảnh có sẵn, không có con vật: đồng cỏ khô vàng (`noi-song-tren-trai-dat/dong-co-xavan`), trời chiều trên rặng cây (câu w2 bài này), mặt biển xanh (bài tám câu q3). Đổi 28/11 sau tester đợt 4 (cũ: góc vườn có hàng rào tre bài một, ao làng bài bốn); lý do dưới từng giỏ.
-> **Thứ tự giỏ** (ghi 29/11 chiều, tester SK-071 "Lô nội dung 2" mục d; thứ tự không đổi): "On land" mở trước: trâu, mèo là con có vú bé gặp hằng ngày, sống trên cạn, dễ thấy nhất. Rồi "In the air" (dơi), "In water" cuối (cá heo). Lúc giỏ "On land" mở, chạm dơi hay cá heo thì thẻ về kệ: bé thấy con có vú không chỉ sống trên cạn (ý chính của ô "Big and small").
+> SK-114 F1 (content-editor 01/12, nháp AI): Chơi đổi từ giỏ (`sort_into_groups`, ba giỏ theo nơi sống) sang ráp hình `arrange_board` `axis` "nhỏ tới to", đúng lộ trình ở `_topic.md` (khối 02, bậc 1, hình tư duy `spectrum`, có ô mốc). Bốn ô từ trái sang phải: dơi · mèo · cá heo · voi. Ô bốn (voi) là ô mốc, đặt sẵn; bé đặt ba thẻ (dơi, mèo, cá heo), đúng "bậc 1–2 ba thẻ". Explorer không chữ hai đầu trục: app vẽ cái nêm giấy có chấm nhỏ ở đầu trái, chấm to ở đầu phải.
+> **Con vật khác dòng "Đích" cũ của lộ trình** (chuột · chó · voi; pm chốt 01/12 chấp nhận, dòng Đích ở `_topic.md` đã sửa thành dơi · mèo · cá heo · voi, nay khớp): giữ ý (trục nhỏ tới to, ba thú có vú, có ô mốc) nhưng đổi con vật để Chơi vẫn làm việc của ô Học "Big and small": dơi biết bay và cá heo sống dưới biển là thú có vú, nên bé thấy động vật có vú không chỉ là con bốn chân trên cạn. Hai ảnh này lại là hình gốc mà bảy bài khác "Dùng lại hình" (khoá `tray_bat`, `tray_dolphin`), nên giữ ở đây khỏi phải chuyển gốc. Designer đề xuất (SK-114 Thảo luận) chuột · chó · voi với ô mốc chuột; content-editor giữ dơi, cá heo vì hai lý do trên, lấy ảnh voi xavan designer chọn. Không cần tìm ảnh mới.
+> **Cỡ thật, mỗi bậc hơn nhau rất xa** (để bậc 1 không có cặp mập mờ): dơi quả nặng khoảng một lạng tới một cân; mèo nhà khoảng bốn cân; cá heo mũi chai trưởng thành hai tới bốn mét, hơn một tạ; voi châu Á vài tấn. Ảnh không cho thấy cỡ (cùng cỡ con vật trong khung), nên bé xếp theo hiểu biết. Đã kiểm E2 (kiến thức phổ thông).
+> `feedback` của cá heo "dài hơn người lớn": **tìm nguồn lượt SK-114 vòng 2 (01/12) nhưng không mở được trang nào** (phiên biên tập này không có công cụ mở web), nên **giữ [CẦN KIỂM]**. Trang đề nghị người duyệt mở: NOAA Fisheries, "Common bottlenose dolphin", https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin (mục "Appearance"; biên tập nhớ trang ghi chiều dài cá heo mũi chai trưởng thành tính bằng bộ, khoảng hai tới bốn mét, chưa đối chiếu con số); phụ: Animal Diversity Web, "Tursiops truncatus", https://animaldiversity.org/accounts/Tursiops_truncatus/. Câu đúng nếu trang ghi chiều dài nhỏ nhất của con trưởng thành từ khoảng hai mét trở lên (người lớn cao khoảng một mét rưỡi tới một mét tám). Nếu không mở được nguồn nào ghi chiều dài, phương án thay chữ vẫn gợi cỡ mà không cần so với người lớn: "A dolphin is much bigger than you." · "Cá heo to hơn em nhiều." (cần clip mới).
+> Ô mốc ở đầu to (voi, con bé vừa gặp ở ô Học "Big and small"; thẻ dùng ảnh một con voi xavan cho rõ cả con) cho bé một mốc quen, và để ô sáng đầu tiên là ô nhỏ nhất: bé tìm con nhỏ nhất trước. `start` nhắc ô mốc, không nói con nào nhỏ nhất.
+> **Bỏ giỏ cũ** (ba giỏ Trên cạn · Trên trời · Dưới nước, bốn thẻ trâu, mèo, dơi, cá heo). Ý "động vật có vú sống ở nhiều nơi" nay nằm ở ba thẻ dơi, mèo, cá heo trên cùng một trục và ở câu `done`. Ba ảnh giỏ (đồng cỏ khô, trời chiều, mặt biển) ra khỏi bài; ảnh trời chiều còn ở câu w2. Thẻ trâu bỏ (ảnh trâu gặm cỏ ở câu q4 cũng bỏ ở SK-114 vòng 2).
+> **Trùng với câu q4: đã gỡ** (SK-114 vòng 2, pm chốt 01/12): câu q4 cũ `order_sequence` "Tap from smallest to biggest." (mèo con, trâu, voi) hỏi cùng thứ tự nhỏ tới to; nay q4 là `single_choice` "Which small animal is a mammal?" (chuột, kiến, cá vàng), không xếp thứ tự, không con nào trùng bảng.
 
-### tray
-id: bce0543d-3327-4040-a7ee-366533aa4dd4
-type: sort_into_groups
+### arrange
+id: 6f6a702b-b6c0-4723-a00c-1671dcdf1428
+type: arrange_board
 version: 1
-prompt.en: Put each mammal in its basket.
-prompt.vi: Em xếp mỗi con vật có vú vào đúng giỏ nhé.
-messages.start.en: Where does each mammal live?
-messages.start.vi: Mỗi con vật có vú sống ở đâu nhỉ?
-messages.done.en: Great! Mammals live in many places.
-messages.done.vi: Tuyệt! Động vật có vú sống ở nhiều nơi.
-> `prompt` sáu từ, `start` năm từ, `done` sáu từ (chữ của `balanced` cũ).
+layout: axis
+prompt.en: Put them from small to big.
+prompt.vi: Em xếp từ con nhỏ tới con to nhé.
+fixed: arrange_s4
+messages.start.en: The elephant is the biggest. Find the smallest.
+messages.start.vi: Con voi to nhất. Em tìm con nhỏ nhất nhé.
+messages.done.en: Mammals can be big or small!
+messages.done.vi: Động vật có vú có con to, có con nhỏ!
+> `prompt` sáu từ, `start` hai câu năm và ba từ, `done` sáu từ (cùng ý câu chính ô "Big and small"); `prompt` cộng `start` mười bốn từ, dưới mức mười lăm từ một màn. Chữ mới, **cần clip** EN và VI: `prompt`, `start`, `done`, bốn `label` (khoá mới, kể cả `label` dơi, cá heo, mèo cùng chữ với thẻ giỏ cũ), ba `feedback`.
 
-#### group tray_land
-label.en: On land
-label.vi: Trên cạn
-color: gi_dong
-image.brief: Dùng lại hình `explore_dry` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Cắt vuông lấy phần đồng cỏ khô vàng và mặt đất, ít trời; trong khung không có con vật nào (có thì cắt bỏ; không cắt được thì báo). Từ khoá tìm ảnh (EN): savanna dry season
-image.alt.en: A field of dry yellow grass
-image.alt.vi: Cánh đồng cỏ khô vàng
-> SK-071 sau tester đợt 4 (28/11): ảnh cũ là hàng rào tre trước khu vườn (`con-vat-nuoi-trong-nha/w1`), vốn là hình giữ chỗ trung tính của hình câu hỏi bị ẩn ở rất nhiều bài (SK-070 Quyết định 42), và cùng ngả xanh lá với ảnh giỏ "In water" cũ nên cặp "trên cạn, dưới nước" khó tách. Ảnh mới là đồng cỏ khô màu vàng: khác màu hẳn biển xanh của giỏ "In water" và trời chiều của giỏ "In the air"; trâu (thẻ) ăn cỏ nên bé nối được. Ảnh cảnh, không con vật: khác loài với mọi thẻ. Không dùng trong lượt của bài này.
-> Phương án dự phòng (ảnh xavan có con vật không cắt được): con đường đất đỏ khô dưới nắng, `explore_dry_season` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`, `alt` "A dry dirt road" · "Con đường đất khô".
+#### slot arrange_s1
+answer: tray_bat
 
-#### group tray_air
-label.en: In the air
-label.vi: Trên trời
-color: vang_hoe
-image.brief: Dùng lại hình `w2`. Từ khoá tìm ảnh (EN): dusk sky bamboo silhouette
-image.alt.en: The evening sky over the trees
-image.alt.vi: Trời chiều trên rặng cây
+#### slot arrange_s2
+answer: arrange_cat
 
-#### group tray_water
-label.en: In water
-label.vi: Dưới nước
-color: cham
-image.brief: Dùng lại hình `q2` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong` (sóng trên mặt biển; designer 28/11: ảnh bãi biển `q3` của bài 8 thu về khung giỏ chỉ còn mảng cát xám, không rõ là nước). Từ khoá tìm ảnh (EN): sea waves blue water
-image.alt.en: Waves on the sea
-image.alt.vi: Sóng trên mặt biển
-> SK-071 sau tester đợt 4 (28/11): ảnh cũ là ao làng phủ kín bèo tấm (`ca-va-luong-cu/q1`); thu về cỡ giỏ thì thành một mảng xanh lá, trông như bãi cỏ, không đọc ra "dưới nước". Ảnh mới là mặt biển xanh vắng: nước rõ, khác màu hẳn đồng cỏ khô của giỏ "On land"; cá heo (thẻ) nhảy khỏi mặt biển nên bé nối được. Ảnh cảnh, không con vật, không người: khác loài với mọi thẻ. Không dùng trong lượt của bài này.
+#### slot arrange_s3
+answer: tray_dolphin
 
-#### item tray_buffalo
-label.en: Buffalo
-label.vi: Con trâu
-group: tray_land
-image.brief: Dùng lại hình `explore_plants` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
-image.alt.en: A buffalo eating grass
-image.alt.vi: Con trâu gặm cỏ
-feedback.en: Look at its legs and hooves.
-feedback.vi: Em nhìn chân và móng của nó nhé.
-> Đổi ảnh 27/11 (đợt 4): ảnh trâu uống nước bên suối dễ làm bé xếp trâu vào giỏ "Dưới nước"; ảnh trâu gặm cỏ trên đồng (bài sáu) thấy rõ bốn chân trên mặt đất. Ảnh trâu bên suối còn ở câu w2.
+#### slot arrange_s4
+answer: arrange_elephant
 
-#### item tray_cat
-label.en: Cat
-label.vi: Con mèo
-group: tray_land
-image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
-image.alt.en: A cat on a step
-image.alt.vi: Con mèo trên bậc thềm
-feedback.en: Look at its four paws.
-feedback.vi: Em nhìn bốn bàn chân của nó nhé.
-
-#### item tray_bat
+#### card tray_bat
 label.en: Bat
 label.vi: Con dơi
-group: tray_air
 image.brief: [ảnh] Một con dơi quả treo ngược trên cành cây, thấy rõ đôi cánh da khép quanh thân, mặt và bộ lông nâu; nền lá xanh; không có người, không có chữ. Từ khoá tìm ảnh (EN): fruit bat hanging tree branch
 image.alt.en: A bat hanging from a branch
 image.alt.vi: Con dơi treo trên cành
-feedback.en: Look at its big wings of skin.
-feedback.vi: Em nhìn đôi cánh da to của nó nhé.
-> Hình gốc, dùng lại ở thẻ thưởng, bài ba và các chủ đề khác. Câu q5 và từ `bat` dùng một ảnh dơi khác (designer chọn, file chọn ảnh).
-> [CẦN KIỂM] Dơi quả có ở Việt Nam (biên tập nhớ loài dơi quả, dơi chó). Ảnh dơi đang bay lúc chạng vạng thường nhoè, nên chọn ảnh dơi treo; giỏ "Trên trời" dựa vào hiểu biết "dơi biết bay" của ô Học. `feedback` chỉ vào đôi cánh, vì ảnh dơi đang treo, không đang bay.
+feedback.en: A bat can hang from a thin twig.
+feedback.vi: Dơi treo mình được trên một cành cây mảnh.
+> Hình gốc, dùng lại ở thẻ thưởng, bài ba và các chủ đề khác. Khoá `tray_bat` giữ (không đổi sang `arrange_bat`) vì bảy bài khác trỏ "Dùng lại hình `tray_bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`"; TEMPLATE cho giữ khoá cũ khi món đổi chỗ. Câu q5 và từ `bat` dùng một ảnh dơi khác (designer chọn, file chọn ảnh).
+> [CẦN KIỂM] Dơi quả có ở Việt Nam (biên tập nhớ loài dơi quả, dơi chó). `feedback` gợi cỡ bằng điều bé hình dung được (cành mảnh đỡ được dơi), không nói "nhỏ nhất", không nói ô.
 
-#### item tray_dolphin
+#### card arrange_cat
+label.en: Cat
+label.vi: Con mèo
+image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Cắt vuông lấy cả con mèo, con vật chiếm phần lớn khung. Từ khoá tìm ảnh (EN): tabby cat on step side view
+image.alt.en: A cat on a step
+image.alt.vi: Con mèo trên bậc thềm
+feedback.en: A cat can sit on your lap.
+feedback.vi: Mèo ngồi gọn được trong lòng em.
+
+#### card tray_dolphin
 label.en: Dolphin
 label.vi: Cá heo
-group: tray_water
 image.brief: [ảnh] Một con cá heo nhảy lên khỏi mặt biển xanh, thấy cả con; chụp ngoài biển, không phải cá heo biểu diễn ở bể; không có người, không có tàu, không có chữ. Ưu tiên ảnh NOAA trên Commons, không kèm logo cơ quan. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
 image.alt.en: A dolphin jumping out of the sea
 image.alt.vi: Cá heo nhảy lên khỏi mặt biển
-feedback.en: Look at its fins and tail.
-feedback.vi: Em nhìn vây và đuôi của nó nhé.
-> Hình gốc, dùng lại ở bài bốn (câu q6), bài tám (câu q4), giỏ "Swims" bài một, giỏ "No legs" bài năm. [CẦN KIỂM] Cá heo là động vật có vú (như `water_animals_are_fish` ở `_topic.md`).
-> `feedback` bốn thẻ năm đến bảy từ EN, chỉ chỗ cần nhìn (chân, cánh, vây), không gọi tên giỏ.
+feedback.en: A dolphin is longer than a grown-up.
+feedback.vi: Cá heo dài hơn cả người lớn.
+> Hình gốc, dùng lại ở bài một (giỏ "Swims"), bài bốn (câu q6), bài tám (câu q4) và các chủ đề khác. Khoá `tray_dolphin` giữ, cùng lý do thẻ dơi. [CẦN KIỂM] Cá heo là động vật có vú (như `water_animals_are_fish` ở `_topic.md`).
+> Cá heo ở bảng này vẫn đặt nền cho câu q6 bài bốn (`water_animals_are_fish`): bé đặt cá heo cùng một trục với mèo và voi, giữa các con có vú.
+
+#### card arrange_elephant
+label.en: Elephant
+label.vi: Con voi
+image.brief: Dùng lại hình `tray_elephant` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Cắt vuông lấy cả con voi, thấy vòi và bốn chân. Từ khoá tìm ảnh (EN): African elephant savanna
+image.alt.en: An African elephant
+image.alt.vi: Voi châu Phi
+> Thẻ ô mốc, không cần `feedback`. Ảnh một con voi xavan (designer đề xuất ở SK-114 mục Thảo luận), khác ảnh voi dưới nước của ô Học (ảnh đó có hai con). Từ SK-114 vòng 2 câu q4 không còn thẻ voi.
+> `feedback` ba thẻ bảy hoặc tám từ EN ("grown-up" một từ): mỗi câu cho bé một điều để hình dung cỡ con vật ngoài đời, không so với con khác, không nói ô.
 
 ## Quiz
 
 > Hình tư duy: spectrum (lộ trình ở `_topic.md`).
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1 ba lựa chọn, q5 hai lựa chọn), `true_false` (q2, q3, q6), `order_sequence` (q4, ba thẻ).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q4 ba lựa chọn; q5 hai lựa chọn), `true_false` (q2, q3, q6). *(01/12, SK-114 vòng 2: câu q4 đổi từ `order_sequence` sang `single_choice` vì trùng bảng Chơi `axis`.)*
 
 ### q1
 id: f60bf09b-705b-440a-824e-4f7c4e429040
@@ -410,45 +395,55 @@ feedback_true.vi: Trâu mẹ đẻ ra một chú nghé con.
 
 ### q4
 id: 33db1c10-bd6b-4474-893f-03f3cb4dedc0
-format: order_sequence
+format: single_choice
 version: 1
 dok: 2
-prompt.en: Tap from smallest to biggest.
-prompt.vi: Em chạm từ con nhỏ nhất tới con to nhất.
+prompt.en: Which small animal is a mammal?
+prompt.vi: Con vật nhỏ nào là động vật có vú?
 image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
-answer: q4_kitten, q4_buffalo, q4_elephant
-hint.en: Think how big each one really is.
-hint.vi: Em nghĩ xem ngoài đời mỗi con to cỡ nào nhé.
-explanation_correct.en: Yes! Kitten, buffalo, then elephant.
-explanation_correct.vi: Đúng rồi! Mèo con, rồi trâu, rồi voi.
-explanation_wrong.en: The order is kitten, buffalo, elephant.
-explanation_wrong.vi: Thứ tự là mèo con, trâu, voi.
-> SK-077 phần C (đợt 4): thẻ mèo đổi sang mèo con, thẻ trâu đổi sang ảnh trâu gặm cỏ. Ảnh mèo cũ vừa là lựa chọn câu q1 vừa là thẻ câu này (`option_and_card`), và dùng bốn chỗ trong bài; ảnh trâu bên suối vừa là lựa chọn câu w2 vừa là thẻ câu này. Thứ tự đúng không đổi (con nhỏ nhất vẫn là con mèo).
-> DOK 2: so sánh theo hiểu biết ngoài đời (ô "Big and small"). Ba ảnh phải cho con vật cùng cỡ trong khung, để bé không xếp theo cỡ hình (Ghi chú cho hoạ sĩ). Thẻ trong file không theo thứ tự đúng.
-> Gợi ý nói "ngoài đời" để bé không nhìn cỡ hình.
+hint.en: Small or big, a mammal has fur.
+hint.vi: Dù nhỏ hay to, động vật có vú đều có lông.
+explanation_correct.en: Yes! A tiny mouse is a mammal, too.
+explanation_correct.vi: Đúng rồi! Chú chuột nhỏ xíu cũng là động vật có vú.
+explanation_wrong.en: The answer is the mouse. It has fur.
+explanation_wrong.vi: Đáp án là con chuột. Chuột có lông.
+> SK-114 (content-editor 01/12, vòng 2, nháp AI; pm chốt 01/12 điểm 1, ngoại lệ có lý do với luật "lượt đổi Chơi không sửa Quiz"): câu cũ `order_sequence` "Tap from smallest to biggest." (mèo con, trâu, voi) làm đúng việc của bảng Chơi `axis` nhỏ tới to, nên đổi sang `single_choice` như bài bốn (SK-081). Giữ vai câu q4 (áp dụng) và DOK 2 (`syllabus-progression.md` mục 7, Explorer 3·3·0: q4 là câu DOK 2 đầu).
+> DOK 2: bé áp dấu hiệu "có lông" (ô "Hair or fur") vào một con vật chưa học là động vật có vú, và bỏ qua cỡ con vật (ô "Big and small": động vật có vú có con nhỏ). Ba con đều nhỏ, nên bé không chọn được theo "con to là thú". Câu không hỏi lại thứ tự to nhỏ của bảng Chơi.
+> Ba lựa chọn: chuột (đáp án, ảnh mới với bé), kiến (ảnh mới với bé, bài bảy), cá vàng (bé đã gặp ở bài một và câu w1 hôm nay). Đúng luật hình chủ đề (`_topic.md` mục Quy ước hình, luật 6): đáp án không là ảnh mới duy nhất, có một lựa chọn sai bé đã gặp. Không dùng thằn lằn, ếch (lựa chọn sai câu q1 cùng lý do "không có lông").
+> Chữ "lông" ở đây là lông thú (bảng Tên gọi); không lựa chọn nào là chim, nên không lẫn với lông vũ. Câu w2 bài hai *Chuỗi thức ăn* ("A mouse is a mammal.") nay là câu nhớ lại đúng câu này.
+> Gợi ý nói luật chung (nhỏ hay to đều có lông), không gọi tên con nào. Hình câu hỏi giữ (ruộng lúa trong gió; câu `single_choice` có lựa chọn bằng hình thì app ẩn hình câu hỏi).
+> Đã kiểm E2 (kiến thức phổ thông): chuột là động vật có vú, có lông; kiến là côn trùng, không có lông; cá vàng có vảy.
 
-#### item q4_elephant
-label.en: elephant
-label.vi: con voi
-image.brief: Dùng lại hình `explore_big_small`. Từ khoá tìm ảnh (EN): Asian elephant standing in water
-image.alt.en: An elephant in the water
-image.alt.vi: Con voi dưới nước
+#### option q4_mouse
+correct: true
+label.en: mouse
+label.vi: con chuột
+image.brief: Dùng lại hình `w2` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice field rat sitting ground
+image.alt.en: A mouse on the ground
+image.alt.vi: Con chuột trên mặt đất
 
-#### item q4_kitten
-label.en: kitten
-label.vi: mèo con
-image.brief: Dùng lại hình `q4` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
-image.alt.en: A kitten looking up
-image.alt.vi: Mèo con ngẩng đầu nhìn lên
+#### option q4_ant
+correct: false
+feedback.en: An ant is tiny. It has no fur.
+feedback.vi: Kiến nhỏ xíu. Kiến không có lông.
+label.en: ant
+label.vi: con kiến
+image.brief: Dùng lại hình `tray_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): weaver ant on leaf close up
+image.alt.en: An ant on a leaf
+image.alt.vi: Con kiến trên lá
 
-#### item q4_buffalo
-label.en: buffalo
-label.vi: con trâu
-image.brief: Dùng lại hình `explore_plants` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
-image.alt.en: A buffalo eating grass
-image.alt.vi: Con trâu gặm cỏ
+#### option q4_goldfish
+correct: false
+feedback.en: A goldfish has scales, not fur.
+feedback.vi: Cá vàng có vảy, không có lông.
+label.en: goldfish
+label.vi: cá vàng
+image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
+image.alt.en: A goldfish in a tank
+image.alt.vi: Cá vàng trong bể
+> `alt` ba lựa chọn tả đồng đều (tên con vật, chỗ ở), không tả lông. Ba khoá lựa chọn mới; ảnh đều có sẵn trong gói (designer thêm crop 5:2 cho khung ba lựa chọn). Bỏ ba thẻ cũ `q4_kitten`, `q4_buffalo`, `q4_elephant` (designer: mục `q4.q4_elephant` đang là gốc `same_as` của `tray_elephant` ở `con-vat-an-gi` và `nhung-noi-song-nho-xiu`, cần trỏ lại).
 
 ### q5
 id: e948aba8-74db-48a3-a0df-0f2d3df72dc0
@@ -466,7 +461,7 @@ explanation_correct.en: Yes! A bat has fur, so it is a mammal.
 explanation_correct.vi: Đúng rồi! Dơi có bộ lông mềm, nên dơi là động vật có vú.
 explanation_wrong.en: The answer is fur. Birds have wings, too.
 explanation_wrong.vi: Đáp án là bộ lông mềm. Chim cũng có cánh mà.
-> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 2 · q5): câu cũ "Which one is a mammal?" (dơi, chim sẻ, cò) đổi thành câu hỏi đặc điểm, để từ core `fur` là nhãn đáp án và `mammal` ở câu hỏi. Giữ ô q5, `single_choice`, DOK 2 (Lộ trình khoá câu 5 là `true_false` khi Chơi đổi sang `axis`; tới lúc đó giữ `single_choice` như dòng "Hiện tại"). DOK 2: dơi có cả lông lẫn cánh; bé phải chọn đặc điểm của nhóm động vật có vú, bỏ qua việc biết bay (cò cũng có cánh). Hai lựa chọn: cả hai ảnh bé đã gặp (dơi ở Chơi, cò ở bài một).
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 2 · q5): câu cũ "Which one is a mammal?" (dơi, chim sẻ, cò) đổi thành câu hỏi đặc điểm, để từ core `fur` là nhãn đáp án và `mammal` ở câu hỏi. Giữ ô q5, `single_choice`, DOK 2 (lộ trình từ SK-111 ghi câu 5 `single_choice`, nên khi Chơi đổi sang `axis` ở SK-114 câu này giữ nguyên). DOK 2: dơi có cả lông lẫn cánh; bé phải chọn đặc điểm của nhóm động vật có vú, bỏ qua việc biết bay (cò cũng có cánh). Hai lựa chọn: cả hai ảnh bé đã gặp (dơi ở Chơi, cò ở bài một).
 > Khoá `q5_bat` giữ (từ `bat` và mục chọn ảnh dùng ảnh dơi thứ hai này). Bỏ lựa chọn chim sẻ (`q5_sparrow`, dùng lại ảnh *Hô hấp*, không chỗ nào trỏ khoá này).
 > Rà chữ tester 12/11 (N1): hình câu hỏi đổi từ trời chiều (gợi con dơi bay đêm) sang sân nhà làng quê (hình vẽ của *Hô hấp*, chỉ làm hình câu hỏi).
 
@@ -474,9 +469,10 @@ explanation_wrong.vi: Đáp án là bộ lông mềm. Chim cũng có cánh mà.
 correct: true
 label.en: fur
 label.vi: bộ lông mềm
-image.brief: Dùng lại hình `tray_bat`. Từ khoá tìm ảnh (EN): fruit bat hanging tree branch
-image.alt.en: A bat hanging from a branch
-image.alt.vi: Con dơi treo trên cành
+image.brief: [ảnh] Một con dơi quả đang bay, dang rộng đôi cánh da, thấy cả thân và đầu; nền trời hoặc tán cây đơn giản; không chữ, không người. Ảnh ngang có khoảng trống (khung ba lựa chọn 5:2, thẻ Từ mới 2:1). Từ khoá tìm ảnh (EN): fruit bat flying open wings
+image.alt.en: A bat flying with open wings
+image.alt.vi: Con dơi đang bay, dang rộng cánh
+> SK-114 vòng 3 (content-editor 01/12, nháp AI): brief và `alt` sửa theo ảnh thật. Từ SK-043 (13/11) mục chọn ảnh `q5.q5_bat` là ảnh dơi quả Seychelles đang bay (designer đổi vì ảnh dơi treo sai hướng khung), không còn là ảnh dơi treo `tray_bat`. Đây là hình gốc của ảnh dơi bay: từ `bat` bài này, q4_bat bài năm dùng lại; q6_bat bài ba và w2 bài bảy chép cùng ảnh.
 
 #### option q5_egret
 correct: false
@@ -555,9 +551,10 @@ term.en: bat
 term.vi: con dơi
 example.en: A bat is a mammal that flies.
 example.vi: Dơi là động vật có vú biết bay.
-image.brief: Dùng lại hình `tray_bat`. Từ khoá tìm ảnh (EN): fruit bat hanging tree branch
-image.alt.en: A bat hanging from a branch
-image.alt.vi: Con dơi treo trên cành
+image.brief: Dùng lại hình `q5_bat`. Từ khoá tìm ảnh (EN): fruit bat flying open wings
+image.alt.en: A bat flying with open wings
+image.alt.vi: Con dơi đang bay, dang rộng cánh
+> SK-114 vòng 3 (01/12): brief trỏ `q5_bat` (ảnh dơi bay, mục chọn ảnh `vocab.bat` cùng ảnh từ SK-043), không còn trỏ `tray_bat` dơi treo. Ảnh dơi đang bay khớp câu ví dụ "a mammal that flies".
 
 ## Thưởng
 
@@ -586,38 +583,41 @@ image.alt.vi: Con dơi treo trên cành
   - Quiz (một): nghé con (q3). Hình câu q6 dùng lại góc vườn bài một (designer 12/11: không có ảnh mái tóc hợp lệ).
   - Voi: ảnh riêng ở ô "Big and small" (designer 12/11), thay ảnh voi *Khủng long* có chuồng.
 - **Dùng lại:** từ bài một (`tray_goldfish`, `explore_wild`, `tray_parakeet`, `q4`, `w1`); từ chủ đề *Khủng long* (`w3_cat`, `w3_lizard`, `q4_frog`, `w1_buffalo`); từ *Hô hấp* (`tray_sparrow`, `tray_egret`, `w1`, `q3`).
-- **q4 (`order_sequence`):** ba ảnh dùng lại (mèo con, trâu gặm cỏ, voi; đổi 27/11) có cỡ con vật trong khung khác nhau. Designer cắt lại cho cả ba con chiếm cùng một phần khung (ghi `crop` trong file chọn ảnh), để bé không xếp theo cỡ hình.
-- **Màn giỏ (SK-071, đợt 4; đổi 28/11 sau tester đợt 4):** ba ảnh giỏ là ảnh cảnh không có con vật (đồng cỏ khô vàng, trời chiều, mặt biển xanh), bốn thẻ là ảnh con vật. Ảnh giỏ không giống thẻ nào. Ảnh cảnh khung `tray_item` (1:1): designer cắt sao cho nhìn là biết "đất", "trời", "nước", và ba giỏ khác màu nhau (vàng, cam chiều, xanh biển). Ảnh biển: lấy phần mặt nước là chính, ít cát. Ảnh đồng cỏ: không con vật trong khung. Cũ: góc vườn có hàng rào tre (hình giữ chỗ của hình câu hỏi bị ẩn), ao làng phủ bèo (ở cỡ giỏ trông như bãi cỏ).
+- **q4 (`single_choice`, từ SK-114 vòng 2, 01/12), không ảnh mới:** ba lựa chọn khung 5:2, toàn ảnh chụp có sẵn trong gói, con vật cùng cỡ trong khung: `q4_mouse` (chuột đồng, hình gốc `w2` của `chuoi-thuc-an/chuoi-thuc-an-la-gi`), `q4_ant` (kiến trên lá, `tray_ant` bài bảy), `q4_goldfish` (cá vàng, `tray_goldfish` bài một). Designer: thêm ba mục `q4.q4_mouse`, `q4.q4_ant`, `q4.q4_goldfish` (crop 5:2); bỏ `q4.q4_kitten`, `q4.q4_buffalo`, `q4.q4_elephant`; **`q4.q4_elephant` là gốc `same_as` của `tray.tray_elephant` ở `con-vat-an-gi` và `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu`**: trỏ hai mục đó sang ảnh voi khác hoặc chép mục.
+- *(Lịch sử)* q4 `order_sequence` (tới 01/12): mèo con, trâu gặm cỏ, voi, cắt cùng cỡ trong khung.
+- **Chơi `arrange_board` `axis` (SK-114 F1, 01/12), không ảnh mới:** bốn thẻ crop vuông 1:1 (khung `arrange_card`), toàn ảnh chụp, **mỗi con vật chiếm cùng một phần khung** (như q4), để bé không xếp theo cỡ hình: `tray_bat` (dơi treo, cắt cận thân và cánh khép), `arrange_cat` (mèo `w3_cat`), `tray_dolphin` (cá heo nhảy, cắt chặt quanh thân, ít mặt biển), `arrange_elephant` (ô mốc, một con voi xavan, ảnh `tray_elephant` của `noi-song-tren-trai-dat/dong-co-xavan`, theo đề xuất designer 01/12). Designer: chuyển mục `tray.tray_bat` → `arrange.tray_bat`, `tray.tray_dolphin` → `arrange.tray_dolphin` (cùng ảnh, thêm crop vuông nếu chưa vuông); thêm `arrange.arrange_cat`, `arrange.arrange_elephant` (dùng lại ảnh có sẵn); bỏ `tray.tray_land`, `tray.tray_air`, `tray.tray_water`, `tray.tray_buffalo`, `tray.tray_cat`. Mục `bat_card` (thẻ thưởng) tách khỏi `same_as tray.tray_bat` từ SK-043, không đổi.
+- *(Lịch sử)* Màn giỏ SK-071 đợt 4 (27/11 tới 01/12): ba giỏ ảnh cảnh (đồng cỏ khô vàng, trời chiều, mặt biển xanh), bốn thẻ trâu, mèo, dơi, cá heo. Bỏ 01/12 (SK-114).
 - **Người trong hình:** chỉ bàn tay (ô "People"); không thấy mặt.
-- **Màu:** Học: lông `vang_hoe`, sữa `cham`, to và nhỏ `gi_dong`, con người `do_son`. Giỏ: trên cạn `gi_dong`, trên trời `vang_hoe`, dưới nước `cham`.
-- **Số chỗ dùng mỗi ảnh trong bài** (dự kiến theo brief, đợt 4; chốt sau `images check`):
+- **Màu:** Học: lông `vang_hoe`, sữa `cham`, to và nhỏ `gi_dong`, con người `do_son`. Bảng ráp hình không có màu nhóm (app lo).
+- **Số chỗ dùng mỗi ảnh trong bài** (cập nhật SK-114 vòng 2, 01/12; chốt sau `images check`):
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
   | --- | --- | --- | --- |
-  | `w3_cat` mèo | thẻ `tray_cat`, q1_cat, từ `fur` | 3 | 1 |
+  | `w3_cat` mèo | thẻ Chơi `arrange_cat`, q1_cat, từ `fur` | 3 | 1 |
   | `con-vat-nuoi-trong-nha/w1` góc vườn | q1 (bị ẩn), q6 | 2 | 1 |
   | `explore_fur` thỏ | ô Học, từ `mammal` | 2 | 0 |
   | `explore_milk` mèo mẹ | ô Học, từ `milk` | 2 | 0 |
-  | `explore_big_small` voi | ô Học, q4_elephant | 2 | 1 |
-  | `explore_plants` trâu gặm cỏ (bài sáu) | thẻ `tray_buffalo`, q4_buffalo | 2 | 1 |
-  | `con-vat-nuoi-trong-nha/q4` mèo con | q2, q4_kitten | 2 | 2 (q2 "mèo con bú sữa"; q4 xếp theo cỡ) |
-  | `w2` trời chiều | w2 (bị ẩn), giỏ "In the air" | 2 | 0 |
-  | `tray_bat` dơi treo | thẻ, thẻ thưởng | 2 | 0 |
-  | ảnh dơi thứ hai (designer đã chọn) | q5_bat, từ `bat` | 2 | 1 |
+  | `explore_big_small` voi | ô Học | 1 | 0 |
+  | `noi-song-tren-trai-dat/dong-co-xavan` `tray_elephant` voi xavan | thẻ ô mốc `arrange_elephant` | 1 | 0 |
+  | `con-vat-nuoi-trong-nha/q4` mèo con | q2 | 1 | 1 |
+  | `con-vat-nuoi-trong-nha/tray_goldfish` cá vàng | w1, q4_goldfish | 2 | 2 (w1 "cá vàng là thú cưng"; q4 "không có lông") |
+  | `chuoi-thuc-an/chuoi-thuc-an-la-gi` `w2` chuột đồng | q4_mouse | 1 | 1 |
+  | `con-trung-va-con-vat-nhieu-chan/tray_ant` kiến | q4_ant | 1 | 1 |
+  | `w2` trời chiều | w2 (bị ẩn) | 1 | 0 |
+  | `tray_bat` dơi treo | thẻ Chơi, thẻ thưởng | 2 | 0 |
+  | `q5_bat` dơi quả đang bay, dang cánh (ảnh dơi thứ hai, designer chọn SK-043) | q5_bat, từ `bat` (cùng ảnh ở bài 3 q6_bat, bài 5 q4_bat, bài 7 w2) | 2 | 1 |
   | `w1_buffalo` trâu bên suối | w2_buffalo | 1 | 1 |
-  | `noi-song-tren-trai-dat/dong-co-xavan` `explore_dry` đồng cỏ khô | giỏ "On land" | 1 | 0 |
-  | `oc-bach-tuoc-va-con-vat-bien/q3` bãi biển vắng | giỏ "In water" | 1 | 0 |
-  | `tray_dolphin` cá heo | thẻ | 1 | 0 |
-  | các ảnh còn lại (cá vàng, voọc, vẹt, ếch, thằn lằn, nghé, chim sẻ, cò, bàn tay, ruộng lúa, sân nhà) | một chỗ mỗi ảnh | 1 | ≤ 1 |
+  | `tray_dolphin` cá heo | thẻ Chơi | 1 | 0 |
+  | các ảnh còn lại (voọc, vẹt, ếch, thằn lằn, nghé, cò, bàn tay, ruộng lúa, sân nhà) | một chỗ mỗi ảnh | 1 | ≤ 1 |
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (bốn nhóm), `word_list` (mammal, milk, fur).
-  - Chơi: `sort_into_groups` (SK-071 đợt 4): ba giỏ (`tray_land`, `tray_air`, `tray_water`), bốn thẻ, không món bẫy.
+  - Chơi (SK-114 F1, 01/12): `arrange_board` (`arrange`), `layout: axis`, bốn ô, `fixed: arrange_s4` (voi), ba thẻ bé đặt (`tray_bat`, `arrange_cat`, `tray_dolphin`), không `axis.*` (Explorer không chữ hai đầu trục); Explorer `one_slot_at_a_time`; `thinking_tool: spectrum` ở frontmatter. Block mới, `id` để trống: chạy `ids`. Hai thẻ giữ khoá `tray_` vì bài khác trỏ tới (dòng `>` dưới thẻ).
   - Khởi động: `true_false` (w1, Đúng), `single_choice` (w2, ba lựa chọn). Cả hai `recall_from.lesson: goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`.
-  - Quiz: `single_choice` (q1, q5), `true_false` (q2 Đúng, q3 Sai, q6 Đúng), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`people_not_animals`).
-  - `order_sequence` cần renderer của SK-040 (bản 0.1.0 chưa hiện được; `build --min-app-version 0.1.0` sẽ báo `format_not_rendered`).
-- **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: mèo con, trâu, voi.
-- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-071):** mở màn → `start`; Con dơi vào giỏ "Trên cạn" → trượt về kệ, đọc `feedback` của dơi; Cá heo vào "Dưới nước" → nằm trong giỏ, đọc tên giỏ; xếp xong bốn thẻ → `done`.
+  - Quiz: `single_choice` (q1, q4 ba lựa chọn; q5 hai lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`people_not_animals`). Câu q4 đổi từ `order_sequence` sang `single_choice` ở SK-114 vòng 2 (01/12): giữ `id`, đổi `format`, bỏ `answer` và ba `item`, thêm ba `option` (`q4_mouse` đúng, `q4_ant`, `q4_goldfish`); clip cũ của câu q4 hết chỗ dùng.
+- **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn). Bài không còn câu `order_sequence`.
+- **Màn Chơi, ví dụ để kiểm (từng ô một):** ô bốn (voi) hiện sẵn có ghim; đọc `start`; ô một sáng; chạm Cá heo → nảy về, đọc "A dolphin is longer than a grown-up."; chạm Con mèo → nảy về (lần hai) → thẻ Con dơi sáng; chạm Con dơi → vào ô một, ô hai sáng; chạm Con mèo, rồi Cá heo → đọc `done`, mũi tên sang Quiz. Không nút Xong. Reduce Motion: không nảy.
+- *(Lịch sử)* Chơi 27/11 tới 01/12: `sort_into_groups` ba giỏ (`tray_land`, `tray_air`, `tray_water`), bốn thẻ.
 - **Từ EN có thể ngoài Starters/Movers:** mammal, fur, bat, dolphin, kitten, sparrow, egret.

@@ -63,13 +63,19 @@
     },
     "tray.tray_grass_hills": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Roadtrip_(Unsplash_bY5ULeKr4bk).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Roadtrip_%28Unsplash_bY5ULeKr4bk%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Roadtrip (Unsplash bY5ULeKr4bk)",
-      "author": "Roman Bozhko romanbozhko",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-058 (designer 19/11): những quả đồi cỏ xanh thoai thoải nối nhau dưới trời mây; không núi nhọn, không người, không nhà, không chữ."
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bohol_Hill,_Philippines.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Bohol_Hill%2C_Philippines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bohol Hill, Philippines",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0.26,
+        "width": 0.4,
+        "height": 0.528
+      },
+      "note": "SK-114 F2 (designer 01/12): ảnh giỏ 'Hill' đổi sang đồi khác chất với thẻ tray_hill (nhiều đồi cỏ xanh nối nhau, có sương): một quả đồi tròn đứng riêng, cỏ úa nâu mùa khô, trời xanh mây trắng, ruộng phẳng phía trước (Bohol, Philippines; Vyacheslav Argenberg, CC BY 4.0, 3519×2667). Crop vuông 1408×1408: đồi trọn trong khung, đỉnh tròn rõ, không núi nhọn, không người, không nhà, không chữ. Ảnh cũ (Roadtrip, Unsplash) chuyển sang vocab.hill và bài dong-bang-va-ruong-lua (chép mục) để hai chỗ đó không đổi."
     },
     "tray.tray_fields": {
       "same_as": "learn.explore.explore_flat",
@@ -154,7 +160,14 @@
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "vocab.hill": {
-      "same_as": "tray.tray_grass_hills"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roadtrip_(Unsplash_bY5ULeKr4bk).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Roadtrip_%28Unsplash_bY5ULeKr4bk%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Roadtrip (Unsplash bY5ULeKr4bk)",
+      "author": "Roman Bozhko romanbozhko",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-058 (designer 19/11): những quả đồi cỏ xanh thoai thoải nối nhau dưới trời mây; không núi nhọn, không người, không nhà, không chữ. · SK-114 F2 (designer 01/12): chép mục ảnh cũ của tray.tray_grass_hills (giỏ nay đổi ảnh) để thẻ từ hill giữ ảnh này."
     },
     "vocab.steep": {
       "same_as": "tray.tray_mountain",

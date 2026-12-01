@@ -56,7 +56,7 @@
       "same_as": "learn.explore.explore_owl"
     },
     "tray.tray_bat_item": {
-      "same_as": "tray.tray_bat",
+      "same_as": "arrange.tray_bat",
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
     "tray.tray_firefly_item": {

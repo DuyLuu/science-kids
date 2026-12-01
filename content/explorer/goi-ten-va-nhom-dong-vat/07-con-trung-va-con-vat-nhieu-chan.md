@@ -9,6 +9,7 @@ sensitive: false
 archived: false
 ai_draft: true
 cover_image: learn.explore.explore_insects
+thinking_tool: spectrum
 ---
 
 ## Tiêu đề
@@ -88,9 +89,9 @@ recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/dong-vat-co-vu
 prompt.en: A bat is a bird.
 prompt.vi: Con dơi là một loài chim.
-image.brief: Dùng lại hình `tray_bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): fruit bat hanging tree branch
-image.alt.en: A bat hanging from a branch
-image.alt.vi: Con dơi treo trên cành
+image.brief: Dùng lại hình `q5_bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`.
+image.alt.en: A bat flying with open wings
+image.alt.vi: Con dơi đang bay, dang rộng cánh
 answer: false
 hint.en: Does a bat have feathers?
 hint.vi: Em nghĩ xem dơi có lông vũ không?
@@ -101,6 +102,7 @@ explanation_wrong.vi: Câu này sai. Dơi là động vật có vú.
 feedback_true.en: A bat has fur, not feathers.
 feedback_true.vi: Dơi có lông, không có lông vũ.
 > Câu ví dụ Đạt ở luật Explorer số 5 của TEMPLATE. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!". Chuẩn bị ý "có nhiều nhóm con vật" trước khi gặp nhóm mới.
+> SK-114 vòng 3 (content-editor 01/12, nháp AI): mục chọn ảnh `w2` từ SK-043 là ảnh dơi quả Seychelles đang bay (cùng ảnh `q5_bat` bài hai), không phải dơi treo; brief và `alt` sửa theo. Ảnh dơi bay khớp brief ví dụ Đạt của TEMPLATE ("Một con dơi đang bay").
 
 ### w3
 id: 320151bd-0db5-4300-93f1-dd1c9bb03fdf
@@ -211,7 +213,7 @@ examples.3.vi: nhện không phải côn trùng
 examples.4.en: look, but do not touch
 examples.4.vi: chỉ nhìn thôi, đừng chạm vào
 > Đã kiểm E2 (kiến thức phổ thông): Nhện và bọ cạp thuộc lớp hình nhện, có tám chân; càng của bọ cạp không tính là chân. Ví dụ bốn là lời dặn an toàn (một số loài nhện, bọ cạp cắn, chích đau).
-> Hình gốc, dùng lại ở câu q3 và thẻ Chơi. Từ SK-071 đợt 4, thẻ q4 và từ `spider` dùng ảnh nhện thứ hai (ảnh này dùng sáu chỗ, tối đa ba).
+> Hình gốc, dùng lại ở câu q3 và thẻ Chơi. Từ SK-071 đợt 4, câu q4 (thẻ, từ SK-114 vòng 2 là lựa chọn) và từ `spider` dùng ảnh nhện thứ hai (ảnh này dùng sáu chỗ, tối đa ba).
 
 #### group explore_crabs
 label.en: Crabs and shrimps
@@ -256,7 +258,7 @@ examples.2.vi: con rết chạy rất nhanh
 examples.3.en: do not touch a centipede
 examples.3.vi: đừng chạm vào con rết
 > [CẦN KIỂM] Cuốn chiếu, rết có nhiều đôi chân (không phải đúng một nghìn, một trăm); nhiều loài cuốn chiếu cuộn tròn khi bị động; rết cắn có nọc, đau. Chữ cho bé không đưa số chân.
-> Hình gốc, dùng lại ở giỏ "More than six legs" (SK-071 đợt 4; trước là món Chơi), câu q4.
+> Hình gốc, dùng lại ở thẻ Chơi `arrange_millipede` (SK-114; 27/11 tới 01/12 là ảnh giỏ "More than six legs"). Thẻ câu q4 bỏ ở SK-114 vòng 2.
 
 ### new_words
 id: 9e403a69-9d11-4a07-9e45-38b547af6fcc
@@ -268,92 +270,81 @@ term_keys: backbone, insect, spider
 
 ## Chơi
 
-> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé đếm chân rồi xếp bốn con vào hai giỏ: sáu chân (kiến, bướm), nhiều hơn sáu chân (nhện, tôm). Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
-> Dùng ngay ô "Insects" và ô "Spiders": côn trùng có sáu chân; nhện tám chân nên không vào giỏ sáu chân (ý "nhện là côn trùng", câu q3). Giỏ lấy lại việc đếm chân mà SK-072 làm mất (khay đạt với ba con không xương sống bất kỳ).
-> **Hai giỏ, không ba** (lệch luật "mỗi nhóm `required` thành một giỏ", có lý do): khay cũ có "Six legs", "Eight legs", "More than eight legs".
-> - Giỏ "Eight legs" không có ảnh hợp lệ: con tám chân duy nhất của bài là nhện, mà nhện phải là thẻ (để bé tự đếm). Ảnh giỏ là nhện thì bé chỉ ghép hai hình giống nhau (designer, ví dụ `x71-ipad`). Bọ cạp không có ảnh (cố ý, để màn Học không có hình gây sợ).
-> - Gộp "tám chân" với "nhiều hơn tám chân" thành "More than six legs" · "Nhiều hơn sáu chân": bé vẫn phải đếm, và điều cần nhớ của bài (côn trùng sáu chân, nhện không phải côn trùng) vẫn nằm ở ranh giới hai giỏ.
-> **Bỏ hai món bẫy** (chim sẻ, thằn lằn; nhóm "Has a backbone"), theo Duy chốt 25/11. Ý "có xương sống hay không" của bẫy cũ đã có ở Quiz: câu q2 (cá có xương sống), q5 (con nào không có xương sống: ếch, chim sẻ, cua). Không cần đề xuất câu mới.
-> Bỏ thêm ba thẻ cua, cuốn chiếu (ảnh của hai ô Học; cuốn chiếu nay là ảnh giỏ) và giữ bốn thẻ chia đều hai, hai. Ảnh cua dùng bốn chỗ trong bài (ô Học, thẻ, q5_crab, từ `crab`); bỏ thẻ là đủ ba.
-> Ảnh giỏ lấy từ ô Học, khác loài với mọi thẻ: châu chấu (ô "Insects") cho giỏ sáu chân; cuốn chiếu (ô "Lots of legs") cho giỏ nhiều hơn sáu chân.
-> **Thứ tự giỏ** (ghi 29/11 chiều, tester SK-071 "Lô nội dung 2" mục d; thứ tự không đổi): "Six legs" mở trước: số chân cụ thể, đếm được, đúng ý chính của bài (côn trùng sáu chân). Lúc giỏ này mở, chạm nhện thì thẻ về kệ và bé đếm lại: chỗ sửa "nhện là côn trùng". "More than six legs" là giỏ cuối.
-> Tên giỏ "More than six legs" bốn từ EN là **ngoại lệ đã duyệt** của quy ước tên giỏ (SK-071 "Quy ước tên giỏ" mục 1); tester 29/11 có liệt kê lại, không đổi.
+> SK-114 F1 (content-editor 01/12, nháp AI): Chơi đổi từ giỏ (`sort_into_groups`, hai giỏ Sáu chân · Nhiều hơn sáu chân, bốn thẻ) sang ráp hình `arrange_board` `axis` "ít chân tới nhiều chân", đúng lộ trình ở `_topic.md` (khối 07, bậc 3, hình tư duy `spectrum`, không ô mốc). Bốn ô từ trái sang phải: kiến (sáu chân) · nhện (tám chân) · tôm (mười chân) · cuốn chiếu (rất nhiều chân). Bé đặt cả bốn thẻ, đúng "bậc 3–4 bốn tới năm thẻ"; bốn ô là mức tối đa `axis` của Explorer. Explorer không chữ hai đầu trục.
+> Dùng ngay bốn ô Học chân khớp ("Insects", "Spiders", "Crabs and shrimps", "Lots of legs"): bảng xếp lại đúng thứ tự các ô đó. Ý "nhện không phải côn trùng" (câu q3) nằm ở ô một và ô hai: lúc ô một sáng, chạm nhện thì thẻ nảy về và bé đếm lại. Thêm ô tôm (mười chân) so với lộ trình "6 · 8 · nhiều" để có bốn thẻ cho bậc 3.
+> **Chữ cho bé không nói số chân của tôm.** Tôm có mười chân bò cộng các chân bơi nhỏ dưới bụng (ghi chú ô "Crabs and shrimps"), nên bé đếm trên ảnh có thể ra hơn mười; vẫn ít hơn cuốn chiếu và nhiều hơn nhện, nên thứ tự không đổi. `done` giữ đúng chữ `done` của màn giỏ cũ (côn trùng sáu chân, nhện tám chân), không nói tôm.
+> Bỏ thẻ bướm (côn trùng thứ hai; một trục không có hai ô sáu chân). Ảnh bướm còn ở câu q4; hình gốc chuyển xuống lựa chọn `q4_butterfly` (dòng `>` ở đó). Khoá `tray_ant` giữ vì bài khác (cả Discoverer) trỏ "Dùng lại hình `tray_ant`".
+> **Trùng với câu q4: đã gỡ** (SK-114 vòng 2, pm chốt 01/12): câu q4 cũ `order_sequence` "Tap from six legs to the most legs." hỏi đúng thứ tự của bảng này; nay q4 là `single_choice` "Which one has a backbone, like you?" (ếch, bướm, nhện), không đếm chân.
+> *(Lịch sử)* Màn giỏ SK-071 bước 1 (27/11 tới 01/12): hai giỏ "Six legs" (ảnh châu chấu), "More than six legs" (ảnh cuốn chiếu; tên bốn từ là ngoại lệ đã duyệt); bốn thẻ kiến, bướm; nhện, tôm. Bỏ hai món bẫy chim sẻ, thằn lằn (25/11); ý "có xương sống" ở câu q2.
 
-### tray
-id: dd4c5ca8-bc23-4f89-8d65-64550f4a0af9
-type: sort_into_groups
+### arrange
+id: de4f6250-512b-4446-b563-141f6f7fb7b4
+type: arrange_board
 version: 1
-prompt.en: Put each animal in its basket.
-prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
-messages.start.en: Count the legs on each one.
-messages.start.vi: Em đếm chân của từng con nhé.
+layout: axis
+prompt.en: Order them by how many legs.
+prompt.vi: Em xếp các con vật theo số chân nhé.
+messages.start.en: Count the legs. Start with the fewest.
+messages.start.vi: Em đếm chân nhé. Bắt đầu từ con ít chân nhất.
 messages.done.en: Great! Insects have six legs. Spiders have eight.
 messages.done.vi: Tuyệt! Côn trùng có sáu chân. Nhện có tám chân.
-> `prompt` sáu từ, `start` sáu từ, `done` hai câu bốn và ba từ. `done` nhắc lại điều câu q3 sẽ hỏi (nhện không có sáu chân); câu q3 là DOK 1, nhớ lại ô "Spiders", nên không lộ thêm.
+> `prompt`, `start` cùng chữ bảng Chơi bài năm (sáu từ; hai câu ba và bốn từ). `done` cùng chữ màn giỏ cũ, nhắc lại điều câu q3 sẽ hỏi; câu q3 là DOK 1, nhớ lại ô "Spiders", nên không lộ thêm. Chữ mới **cần clip** EN và VI: bốn `label` (khoá mới, trừ `tray_ant`), bốn `feedback` (một câu mới cho cuốn chiếu; ba câu cùng chữ thẻ giỏ cũ, sinh lại nếu clip đặt theo khoá), `prompt`, `start` (khoá mới, cùng chữ bài năm).
 
-#### group tray_six
-label.en: Six legs
-label.vi: Sáu chân
-color: vang_hoe
-image.brief: Dùng lại hình `explore_insects`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
-image.alt.en: A grasshopper on a leaf
-image.alt.vi: Con châu chấu trên lá
+#### slot arrange_s1
+answer: tray_ant
 
-#### group tray_more
-label.en: More than six legs
-label.vi: Nhiều hơn sáu chân
-color: gi_dong
-image.brief: Dùng lại hình `explore_millipedes`. Từ khoá tìm ảnh (EN): millipede on dry leaves side view
-image.alt.en: A millipede on dry leaves
-image.alt.vi: Con cuốn chiếu trên lá khô
+#### slot arrange_s2
+answer: arrange_spider
 
-#### item tray_ant
+#### slot arrange_s3
+answer: arrange_shrimp
+
+#### slot arrange_s4
+answer: arrange_millipede
+
+#### card tray_ant
 label.en: Ant
 label.vi: Con kiến
-group: tray_six
 image.brief: [ảnh] Một con kiến đỏ (kiến vàng) đứng trên lá, ảnh ngang, chụp cận, thấy rõ sáu chân và ba phần thân; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): weaver ant on leaf close up
 image.alt.en: An ant on a leaf
 image.alt.vi: Con kiến trên lá
 feedback.en: Count its legs, one by one.
 feedback.vi: Em đếm từng cái chân của nó nhé.
-> Hình gốc, dùng lại ở câu q1, câu q6 và các chủ đề khác. Thẻ q4 đổi sang con bướm (SK-077 phần C, đợt 4).
+> Hình gốc, dùng lại ở câu q1, câu q6 và các chủ đề khác (Explorer và Discoverer). Khoá `tray_ant` giữ (không đổi sang `arrange_ant`) vì các bài đó trỏ "Dùng lại hình `tray_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`"; TEMPLATE cho giữ khoá cũ khi món đổi chỗ.
 
-#### item tray_spider
+#### card arrange_spider
 label.en: Spider
 label.vi: Con nhện
-group: tray_more
-image.brief: Dùng lại hình `explore_spiders`. Từ khoá tìm ảnh (EN): garden orb spider web
+image.brief: Dùng lại hình `explore_spiders`. Cắt vuông lấy con nhện và một phần mạng tơ, thấy đủ tám chân. Từ khoá tìm ảnh (EN): garden orb spider web
 image.alt.en: A spider in its web
 image.alt.vi: Con nhện trên mạng tơ
 feedback.en: Count its legs on both sides.
 feedback.vi: Em đếm chân ở cả hai bên nhé.
 
-#### item tray_butterfly
-label.en: Butterfly
-label.vi: Con bướm
-group: tray_six
-image.brief: [ảnh] Một con bướm đậu trên bông hoa, cánh mở, ảnh ngang, thấy rõ thân và chân; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): butterfly on flower wings open
-image.alt.en: A butterfly on a flower
-image.alt.vi: Con bướm đậu trên hoa
-feedback.en: Look under its wings. Count the legs.
-feedback.vi: Em nhìn dưới đôi cánh, đếm chân nhé.
-> Hình gốc, dùng lại ở thẻ câu q4 (đợt 4) và các chủ đề khác. Designer kiểm ảnh cắt vuông và thẻ dọc của câu q4 đều thấy rõ sáu chân.
-
-#### item tray_shrimp
+#### card arrange_shrimp
 label.en: Shrimp
 label.vi: Con tôm
-group: tray_more
-image.brief: Dùng lại hình `tray_shrimp` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): freshwater shrimp alive underwater side view
+image.brief: Dùng lại hình `tray_shrimp` ở bài `ho-hap/vi-sao-ta-phai-tho`. Cắt vuông lấy cả con tôm, thấy hàng chân dưới thân. Từ khoá tìm ảnh (EN): freshwater shrimp alive underwater side view
 image.alt.en: A shrimp in water
 image.alt.vi: Con tôm dưới nước
 feedback.en: Count the legs under its body.
 feedback.vi: Em đếm chân dưới thân nó nhé.
-> `feedback` bốn thẻ sáu hay bảy từ EN: bảo bé đếm chân, chỉ chỗ có chân, không nói số chân, không gọi tên giỏ.
+> Đã kiểm E2 (kiến thức phổ thông; ghi chú ô "Crabs and shrimps"): tôm thuộc bộ mười chân, có năm đôi chân bò, thêm các chân bơi nhỏ dưới bụng. Nhiều hơn tám chân của nhện, ít hơn cuốn chiếu.
+
+#### card arrange_millipede
+label.en: Millipede
+label.vi: Cuốn chiếu
+image.brief: Dùng lại hình `explore_millipedes`. Cắt vuông lấy thân cuốn chiếu, thấy hàng chân dày. Từ khoá tìm ảnh (EN): millipede on dry leaves side view
+image.alt.en: A millipede on dry leaves
+image.alt.vi: Con cuốn chiếu trên lá khô
+feedback.en: Look at its long row of legs.
+feedback.vi: Em nhìn hàng chân dài của nó nhé.
+> `feedback` bốn thẻ sáu hay bảy từ EN: chỉ chỗ có chân hoặc bảo bé đếm, không nói số chân, không nói ô.
 
 ## Quiz
 
 > Hình tư duy: spectrum (lộ trình ở `_topic.md`).
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2, q3, q6), `order_sequence` (q4).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q4, q5; ba lựa chọn), `true_false` (q2, q3, q6). *(01/12, SK-114 vòng 2: câu q4 đổi từ `order_sequence` sang `single_choice` vì trùng bảng Chơi `axis`.)*
 
 ### q1
 id: ab1a8605-0d57-49c3-ae2c-5b451a7e0357
@@ -447,45 +438,57 @@ feedback_true.vi: Em đếm lại nhé: con nhện có tám chân.
 
 ### q4
 id: c195016c-e913-4957-b2eb-de78eb52dc2f
-format: order_sequence
+format: single_choice
 version: 1
 dok: 2
-prompt.en: Tap from six legs to the most legs.
-prompt.vi: Em chạm từ con sáu chân tới con nhiều chân nhất.
+prompt.en: Which one has a backbone, like you?
+prompt.vi: Con nào có xương sống, giống em?
 image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
-answer: q4_butterfly, q4_spider, q4_millipede
-hint.en: Count the legs on each one.
-hint.vi: Em đếm số chân của từng con nhé.
-explanation_correct.en: Yes! Six legs, eight legs, then lots.
-explanation_correct.vi: Đúng rồi! Sáu chân, tám chân, rồi rất nhiều chân.
-explanation_wrong.en: The order is butterfly, spider, millipede.
-explanation_wrong.vi: Thứ tự là con bướm, con nhện, cuốn chiếu.
-> DOK 2: so sánh và sắp thứ tự theo số chân, như bài năm q4 nhưng với nhóm mới. Thẻ trong file không theo thứ tự đúng. Designer cắt ba con cùng cỡ trong khung.
-> SK-077 phần C (đợt 4): thẻ kiến đổi sang con bướm (ảnh kiến vừa là lựa chọn câu q1 vừa là thẻ câu này, và dùng bốn chỗ); thẻ nhện dùng ảnh nhện thứ hai (ảnh nhện ô Học dùng sáu chỗ). Thứ tự vẫn là sáu chân, tám chân, rất nhiều chân. Câu vẫn là DOK 2: ở kệ Chơi nhện và tôm cùng một giỏ "nhiều hơn sáu chân", nên bé phải đếm lại để biết nhện ít chân hơn cuốn chiếu.
+hint.en: Insects and spiders have no backbone.
+hint.vi: Côn trùng và nhện không có xương sống.
+explanation_correct.en: Yes! A frog has a backbone inside.
+explanation_correct.vi: Đúng rồi! Ếch có xương sống bên trong thân.
+explanation_wrong.en: The answer is the frog. It has a backbone.
+explanation_wrong.vi: Đáp án là con ếch. Ếch có xương sống.
+> SK-114 (content-editor 01/12, vòng 2, nháp AI; pm chốt 01/12 điểm 1, ngoại lệ có lý do với luật "lượt đổi Chơi không sửa Quiz"): câu cũ `order_sequence` "Tap from six legs to the most legs." (bướm, nhện, cuốn chiếu) làm đúng việc của bảng Chơi `axis` ít chân tới nhiều chân, trùng cả ảnh cuốn chiếu, nên đổi sang `single_choice` như bài bốn (SK-081). Giữ vai câu q4 và DOK 2 (`syllabus-progression.md` mục 7).
+> DOK 2: suy hai bước. Bướm có cánh như chim, nên bé dễ nghĩ bướm có xương sống; bé phải nhận ra bướm là côn trùng (ô "Insects" nêu bướm ở ví dụ, ảnh ô là châu chấu) rồi áp ý chính hai. Ếch da trơn, mềm, nên bé dễ nghĩ ếch không có xương; bé phải nhớ ếch là lưỡng cư (bài bốn), có xương sống. Ý chính một, hai trước đây chỉ có câu q2 hỏi (cá có xương sống); câu không đếm chân nên không lặp bảng Chơi hay câu q3.
+> Ba lựa chọn: ếch (đáp án, bé đã gặp ở câu w3 hôm nay và bài bốn), nhện (ảnh nhện trên lá, bé đã gặp ở trang Từ mới), bướm (ảnh mới với bé). Đúng luật 6 ở `_topic.md`: có lựa chọn sai bé đã gặp; đáp án không là ảnh mới duy nhất (đáp án là ảnh quen, ảnh mới là lựa chọn sai).
+> Gợi ý nhắc ý chính hai ("Insects and spiders have no backbone."), không gọi tên con nào; bé vẫn phải nhận ra bướm là côn trùng.
+> Câu hỏi có "like you" để nối ý chính một ("You have a backbone.") và để khác chữ câu q5 bài tám ("Which one has a backbone?", con vật biển). Bài tám hỏi cùng ý với nhóm con vật khác (thân mềm, da gai), nên câu này là lần gặp đầu, bài tám là lần áp lại.
+> Đã kiểm E2 (kiến thức phổ thông): lưỡng cư là động vật có xương sống; côn trùng, nhện không có xương sống (ghi chú ý chính ba và ô "Backbone" ví dụ hai, cùng bài).
 
-#### item q4_millipede
-label.en: millipede
-label.vi: cuốn chiếu
-image.brief: Dùng lại hình `explore_millipedes`. Từ khoá tìm ảnh (EN): millipede on dry leaves side view
-image.alt.en: A millipede on dry leaves
-image.alt.vi: Con cuốn chiếu trên lá khô
+#### option q4_frog
+correct: true
+label.en: frog
+label.vi: con ếch
+image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
+image.alt.en: A frog seen from the front
+image.alt.vi: Con ếch nhìn từ phía trước
 
-#### item q4_butterfly
+#### option q4_butterfly
+correct: false
+feedback.en: A butterfly is an insect. No backbone!
+feedback.vi: Bướm là côn trùng, không có xương sống.
 label.en: butterfly
 label.vi: con bướm
-image.brief: Dùng lại hình `tray_butterfly`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
+image.brief: [ảnh] Một con bướm đậu trên bông hoa, cánh mở, ảnh ngang, thấy rõ thân và chân; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): butterfly on flower wings open
 image.alt.en: A butterfly on a flower
 image.alt.vi: Con bướm đậu trên hoa
+> SK-114 (01/12): hình gốc từ đây (trước là thẻ Chơi `tray_butterfly`, bỏ cùng giỏ; ảnh đã chọn, không tìm lại). Hai bài Explorer trỏ khoá cũ đã đổi sang `q4_butterfly` (`lon-len/con-vat-doi-hinh-dang`, `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho`). SK-114 vòng 2: khoá giữ, nay là lựa chọn khung 5:2 (trước là thẻ thứ tự 1:1). **Designer:** mục `q4.q4_butterfly` là gốc `same_as` của sáu mục ở bài khác (`lon-len/con-vat-doi-hinh-dang` ba mục, `lon-len/vong-doi-cua-cay`, `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho`, `bau-troi-ngay-va-dem/ngay-va-dem`), đang dùng crop 1:1; đổi crop gốc sang 5:2 thì các chỗ đó đổi theo, nên tách crop 1:1 ra chỗ khác trước.
 
-#### item q4_spider
+#### option q4_spider
+correct: false
+feedback.en: A spider has eight legs and no backbone.
+feedback.vi: Nhện có tám chân và không có xương sống.
 label.en: spider
 label.vi: con nhện
-image.brief: [ảnh] Một con nhện nhỏ đứng trên lá xanh (không phải giữa mạng tơ), nhìn từ trên xuống hoặc nghiêng, thấy rõ cả tám chân; khác ảnh nhện vườn vàng đen của ô "Spiders" (khác loài thì tốt); không chụp quá cận, không thấy răng nanh, không phải nhện lông lá to; không có tay người, không có chữ. Thẻ dọc khoảng 0,72:1 ở câu này. Từ khoá tìm ảnh (EN): small spider on green leaf eight legs
+image.brief: [ảnh] Một con nhện nhỏ đứng trên lá xanh (không phải giữa mạng tơ), nhìn từ trên xuống hoặc nghiêng, thấy rõ cả tám chân; khác ảnh nhện vườn vàng đen của ô "Spiders" (khác loài thì tốt); không chụp quá cận, không thấy răng nanh, không phải nhện lông lá to; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): small spider on green leaf eight legs
 image.alt.en: A spider on a leaf
 image.alt.vi: Con nhện trên lá
-> SK-077 phần C (đợt 4): ảnh mới, brief mới cho designer. Dùng ở câu này và từ `spider`.
+> SK-077 phần C (đợt 4): ảnh mới, brief mới cho designer. Dùng ở câu này và từ `spider`. SK-114 vòng 2: khoá giữ, nay là lựa chọn khung 5:2 (trước là thẻ thứ tự 1:1); mục `vocab.spider` đã có crop riêng.
+> `alt` ba lựa chọn tả đồng đều (tên con vật, chỗ đứng), không nói xương. Bỏ thẻ `q4_millipede` (designer: mục `arrange.arrange_millipede` đang `same_as` `q4.q4_millipede`; chép mục sang `arrange_millipede` trước khi bỏ).
 
 ### q5
 id: 53678001-d5e5-4e39-bdfe-b69c813ca4c1
@@ -592,7 +595,7 @@ example.vi: Con nhện có tám chân.
 image.brief: Dùng lại hình `q4_spider`. Từ khoá tìm ảnh (EN): small spider on green leaf eight legs
 image.alt.en: A spider on a leaf
 image.alt.vi: Con nhện trên lá
-> SK-077 phần C (đợt 4): dùng ảnh nhện thứ hai của thẻ q4 (ảnh nhện ô Học đã đủ ba chỗ: ô Học, thẻ Chơi, câu q3).
+> SK-077 phần C (đợt 4): dùng ảnh nhện thứ hai của câu q4 (ảnh nhện ô Học đã đủ ba chỗ: ô Học, thẻ Chơi, câu q3).
 
 ### crab
 id: 10b07f2e-4ab9-4354-8834-24abf507bfb9
@@ -640,33 +643,36 @@ image.alt.vi: Đàn kiến vàng làm tổ bằng lá
 - **Loại hình:** toàn ảnh chụp thật, ảnh ngang, con vật nằm ngang khung. Một câu, một kệ một loại hình.
 - **Ảnh cần tìm (bảy):** châu chấu trên lá; nhện vườn trên mạng tơ; cua đồng trên bùn; cuốn chiếu trên lá khô; kiến trên lá; bướm trên hoa; đàn kiến vàng làm tổ (thẻ).
 - **Không gây sợ:** nhện nhỏ, chụp vừa, không cận răng nanh, không phải nhện lông to; cuốn chiếu trên lá, không bò trên da người. Không có ảnh rết, bọ cạp (chỉ có trong ví dụ chữ).
-- **Dùng lại:** *Hô hấp* (`tray_sparrow`, `tray_egret`, `tray_shrimp`, `q3`), *Khủng long* (`t_rex` cho ô Xương sống và từ `backbone`, chép mục gốc; `w3_lizard`, `q4_frog`), bài 1 (`w1`), bài 2 (`explore_fur`, `tray_bat`), bài 4 (`explore_fish`, `q1`).
-- **q4 (`order_sequence`):** bướm, nhện (ảnh thứ hai), cuốn chiếu (đổi 27/11) cắt cùng cỡ trong khung; thấy đủ chân.
+- **Dùng lại:** *Hô hấp* (`tray_sparrow`, `tray_egret`, `tray_shrimp`, `q3`), *Khủng long* (`t_rex` cho ô Xương sống và từ `backbone`, chép mục gốc; `w3_lizard`, `q4_frog`), bài 1 (`w1`), bài 2 (`explore_fur`, `q5_bat` dơi đang bay; trước SK-114 vòng 3 ghi nhầm `tray_bat`), bài 4 (`explore_fish`, `q1`).
+- **q4 (`single_choice`, từ SK-114 vòng 2, 01/12), không ảnh mới:** ba lựa chọn khung 5:2, con vật cùng cỡ trong khung: `q4_frog` (ếch đồng nhìn thẳng, chép mục `q4_frog` *Khủng long* như câu w3), `q4_butterfly` (bướm trên hoa, khoá giữ, crop 1:1 → 5:2), `q4_spider` (nhện trên lá, khoá giữ, crop 1:1 → 5:2). Designer: thêm `q4.q4_frog`; đổi crop `q4.q4_butterfly`, `q4.q4_spider`; bỏ `q4.q4_millipede`. **Hai việc trước khi đổi:** (1) `q4.q4_butterfly` là gốc `same_as` của sáu mục ở bài khác, đang dùng crop 1:1: tách crop 1:1 ra (chép mục vào các chỗ đó hoặc giữ một mục gốc 1:1 khác); (2) `arrange.arrange_millipede` đang `same_as` `q4.q4_millipede`: chép mục sang trước khi bỏ.
+- *(Lịch sử)* q4 `order_sequence` (tới 01/12): bướm, nhện (ảnh thứ hai), cuốn chiếu cắt cùng cỡ trong khung.
 - **Ảnh mới (đợt 4), một ảnh:** nhện nhỏ trên lá, thấy rõ tám chân, khác ảnh nhện vườn của ô "Spiders" (thẻ q4 và từ `spider`; brief ở thẻ `q4_spider`). Cùng luật "không gây sợ" như ảnh nhện cũ.
-- **Màn giỏ (SK-071, đợt 4):** giỏ "Six legs" là châu chấu (thẻ: kiến, bướm), giỏ "More than six legs" là cuốn chiếu (thẻ: nhện, tôm). Ảnh giỏ khác loài với mọi thẻ và không giống thẻ nào. Ảnh châu chấu cắt vuông vẫn thấy đủ sáu chân; ảnh cuốn chiếu cắt vuông vẫn thấy hàng chân dày.
-- **Màu** (rà chữ tester 13/11 N1): Học: xương sống `do_son`, côn trùng `vang_hoe`, nhện `nau_dat`, cua và tôm `cham`, rất nhiều chân `gi_dong`. Giỏ: sáu chân `vang_hoe`, nhiều hơn sáu chân `gi_dong`.
-- **Số chỗ dùng mỗi ảnh trong bài** (dự kiến theo brief, đợt 4; chốt sau `images check`):
+- **Chơi `arrange_board` `axis` (SK-114 F1, 01/12), không ảnh mới:** bốn thẻ crop vuông 1:1 (khung `arrange_card`), toàn ảnh chụp, con vật chiếm cùng một phần khung, **thấy chân đếm được** (bé đếm chân để đặt): `tray_ant` (kiến, sáu chân), `arrange_spider` (nhện vườn `explore_spiders`, tám chân), `arrange_shrimp` (tôm `tray_shrimp` của *Hô hấp*, hàng chân dưới thân), `arrange_millipede` (cuốn chiếu `explore_millipedes`, hàng chân dày). Designer: chuyển `tray.tray_ant` → `arrange.tray_ant`, `tray.tray_butterfly` → `q4.q4_butterfly` (cùng ảnh); thêm `arrange.arrange_spider`, `arrange.arrange_shrimp`, `arrange.arrange_millipede` (dùng lại ảnh có sẵn, crop vuông); bỏ `tray.tray_six`, `tray.tray_more`, `tray.tray_spider`, `tray.tray_shrimp`. Ảnh tôm cắt vuông không thấy chân thì báo content-editor (phương án: đổi thẻ ba sang cua, khi đó bớt từ `crab` sang ảnh khác cho đủ luật ba chỗ).
+- *(Lịch sử)* Màn giỏ SK-071 đợt 4 (27/11 tới 01/12): giỏ "Six legs" là châu chấu (thẻ: kiến, bướm), giỏ "More than six legs" là cuốn chiếu (thẻ: nhện, tôm).
+- **Màu** (rà chữ tester 13/11 N1): Học: xương sống `do_son`, côn trùng `vang_hoe`, nhện `nau_dat`, cua và tôm `cham`, rất nhiều chân `gi_dong`. Bảng ráp hình không có màu nhóm (app lo).
+- **Số chỗ dùng mỗi ảnh trong bài** (cập nhật SK-114, 01/12; chốt sau `images check`):
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
   | --- | --- | --- | --- |
-  | `explore_spiders` nhện vườn | ô Học, thẻ `tray_spider`, q3 | 3 | 1 |
-  | `tray_ant` kiến | thẻ, q1_ant, q6 | 3 | 2 (q1 đáp án "côn trùng"; q6 "kiến là con vật") |
-  | `explore_insects` châu chấu | ô Học, giỏ "Six legs", từ `insect` | 3 | 0 |
-  | `explore_millipedes` cuốn chiếu | ô Học, giỏ "More than six legs", q4_millipede | 3 | 1 |
+  | `explore_spiders` nhện vườn | ô Học, thẻ Chơi `arrange_spider`, q3 | 3 | 1 |
+  | `tray_ant` kiến | thẻ Chơi, q1_ant, q6 | 3 | 2 (q1 đáp án "côn trùng"; q6 "kiến là con vật") |
+  | `explore_insects` châu chấu | ô Học, từ `insect` | 2 | 0 |
+  | `explore_millipedes` cuốn chiếu | ô Học, thẻ Chơi `arrange_millipede` | 2 | 0 |
   | `explore_crabs` cua | ô Học, q5_crab, từ `crab` | 3 | 1 |
-  | `tray_shrimp` tôm | thẻ, q1_shrimp, từ `arthropod` | 3 | 1 |
-  | `tray_butterfly` bướm | thẻ, q4_butterfly | 2 | 1 |
+  | `tray_shrimp` tôm (*Hô hấp*) | thẻ Chơi `arrange_shrimp`, q1_shrimp, từ `arthropod` | 3 | 1 |
+  | `q4_butterfly` bướm (gốc từ SK-114) | q4_butterfly | 1 | 1 |
   | ảnh mới `q4_spider` nhện trên lá | thẻ q4, từ `spider` | 2 | 1 |
   | `t_rex` bộ xương | ô Học "Backbone", từ `backbone` | 2 | 0 |
-  | `tray_sparrow` chim sẻ | q1_sparrow, q5_sparrow | 2 | 2 (q1 "côn trùng"; q5 "không có xương sống") |
-  | `q4_frog` ếch | w3, q5_frog | 2 | 2 (w3 "ếch đẻ trứng dưới nước"; q5 "không có xương sống") |
-  | các ảnh còn lại (thỏ, cò, dơi, cá chép, đàn kiến vàng, góc vườn, ao làng, sân nhà) | một chỗ mỗi ảnh | 1 | ≤ 1 |
+  | `tray_sparrow` chim sẻ | q1_sparrow | 1 | 1 |
+  | `q4_frog` ếch | w3, q4_frog | 2 | 2 (w3 "ếch đẻ trứng dưới nước"; q4 "có xương sống") |
+  | các ảnh còn lại (thỏ, vịt, dơi, cá chép, giun, rắn, đàn kiến vàng, góc vườn, ao làng, sân nhà) | một chỗ mỗi ảnh | 1 | ≤ 1 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` năm nhóm + `word_list` (backbone, insect, spider). Chơi `sort_into_groups` (SK-071 đợt 4): hai giỏ (`tray_six`, `tray_more`), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q5), `true_false` (q2 Đúng, q3 Sai, q6 Đúng), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`bugs_not_animals`).
-- **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: bướm, nhện, cuốn chiếu.
-- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-071):** mở màn → `start`; Con nhện vào giỏ "Sáu chân" → trượt về kệ, đọc `feedback` của nhện; Con kiến vào "Sáu chân" → nằm trong giỏ; xếp xong bốn thẻ → `done`.
+- **Block và format:** Học `explore_groups` năm nhóm + `word_list` (backbone, insect, spider). Chơi (SK-114 F1, 01/12) `arrange_board` (`arrange`), `layout: axis`, bốn ô, không ô mốc, bốn thẻ bé đặt (`tray_ant`, `arrange_spider`, `arrange_shrimp`, `arrange_millipede`), không `axis.*`; Explorer `one_slot_at_a_time`; `thinking_tool: spectrum` ở frontmatter; block mới, `id` để trống (chạy `ids`). Thẻ kiến giữ khoá `tray_ant` vì bài khác trỏ tới. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q4, q5), `true_false` (q2 Đúng, q3 Sai, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`bugs_not_animals`). Câu q4 đổi từ `order_sequence` sang `single_choice` ở SK-114 vòng 2 (01/12): giữ `id`, đổi `format`, bỏ `answer` và ba `item`, thêm ba `option` (`q4_frog` đúng, `q4_butterfly`, `q4_spider`); clip cũ của câu q4 hết chỗ dùng, trừ hai nhãn "butterfly" · "con bướm", "spider" · "con nhện" cùng chữ (sinh lại nếu clip đặt theo khoá cũ `item`).
+- **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn). Bài không còn câu `order_sequence`.
+- **Màn Chơi, ví dụ để kiểm (từng ô một):** mở màn → đọc `start`; ô một sáng; chạm Con nhện → nảy về, đọc "Count its legs on both sides."; chạm Con kiến → vào ô một, ô hai sáng; chạm Cuốn chiếu → nảy về; chạm Con tôm → nảy về (lần hai) → thẻ Con nhện sáng; chạm Con nhện, Con tôm, Cuốn chiếu → đọc `done`, mũi tên sang Quiz. Không nút Xong. Reduce Motion: không nảy.
+- *(Lịch sử)* Chơi 27/11 tới 01/12: `sort_into_groups` hai giỏ (`tray_six`, `tray_more`), bốn thẻ.
 - **Bộ thẻ** `set: animals` như sáu bài trước.
 - **Syllabus:** bài mới, chưa có trong `content/syllabus.json`; PM/phiên chính thêm trước khi chạy `ids` (không có `oak_lessons`).
 - **Từ EN có thể ngoài Starters/Movers:** backbone, insect, joints, millipede, centipede, scorpion, grasshopper, arthropod, claws, weaver ant.

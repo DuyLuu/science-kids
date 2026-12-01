@@ -261,15 +261,16 @@ image.alt.vi: Chiếc áo khoác ấm trên móc
 > **Khoá bỏ mà bài khác còn trỏ tới (SK-071 bước 2, 29/11):** `tray_ball` (hình gốc; `cay-quanh-em/cay-moc-len-tu-hat`, `cay-quanh-em/cay-can-gi-de-lon`, `lon-len/muon-lon-len-con-vat-can-gi` và bài 6 dùng lại) và `tray_pillow` (hình gốc; bài 6 dùng lại). Không giữ được là thẻ (không giỏ thời tiết nào nhận gối, bóng). Designer **giữ** hai mục ảnh `tray.tray_ball`, `tray.tray_pillow` của bài này trong `content/images/explorer/thoi-tiet-va-cac-mua/thoi-tiet-hom-nay.json` (như `tray.tray_carp` của *Những nơi sống trên Trái Đất* bài năm). Brief gốc cũ: `tray_pillow` "[ảnh] Một chiếc gối ngủ trơn màu, không hình in, đặt trên nền trơn hoặc trên giường trải ga trơn, thấy cả chiếc gối; không có người, không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): plain white pillow; pillow on bed" (`alt` "A soft pillow" · "Chiếc gối mềm"); `tray_ball` "[ảnh] Những quả bóng nảy cao su nhiều màu chụp gần, nền sáng; không người, không nhãn hiệu, không chữ. Từ khoá tìm ảnh (EN): colourful rubber bouncy balls; rubber balls close up" (`alt` "Colourful rubber balls" · "Những quả bóng cao su nhiều màu"). Lô bước 2 của chủ đề đang trỏ tới (`cay-quanh-em`, `lon-len`) chép brief gốc này sang chỗ dùng nếu vẫn giữ quả bóng; đề xuất ở SK-071.
 
 #### item tray_hat
-label.en: Conical hat
+label.en: Conical hats
 label.vi: Nón lá
 group: tray_sunny
-image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A conical hat
-image.alt.vi: Chiếc nón lá
-feedback.en: Look! It shades your face and head.
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Ảnh là nhiều chiếc nón lá treo thành hàng. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
+image.alt.en: Conical hats hanging in rows
+image.alt.vi: Những chiếc nón lá treo thành hàng
+feedback.en: Look! They shade your face and head.
 feedback.vi: Em nhìn xem, nón che mát cho mặt và đầu em.
 > Ảnh trang gốc ghi "Nón lá đồ chơi": designer kiểm trên kệ 1:1 có trông như nón thật không (mục Đề xuất của `_topic.md`, designer ý 2).
+> SK-114 F3 (content-editor 01/12, vòng 2, nháp AI; pm chốt điểm 5): ảnh là khoảng mười hai chiếc nón treo, designer không tìm được ảnh một chiếc nón hợp lệ (SK-114 Thảo luận), nên ảnh giữ, nhãn và `alt` đổi sang số nhiều theo đề xuất designer. `label.en` "Conical hat" → "Conical hats"; `feedback.en` "It" → "They". Chữ VI "Nón lá", "nón che mát…" đúng cả số ít lẫn số nhiều, không đổi.
 
 #### item tray_raincoat
 label.en: Raincoat

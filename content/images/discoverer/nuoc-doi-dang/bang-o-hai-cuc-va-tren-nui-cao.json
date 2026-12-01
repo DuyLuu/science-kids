@@ -137,21 +137,20 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "q1.q1_beach": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "50fafe28-ce1e-4cf1-a5a7-db7d8654e83b",
-      "source_url": "https://www.flickr.com/photos/85675121@N04/7848767300",
-      "file_url": "https://live.staticflickr.com/8304/7848767300_609fb198f4_b.jpg",
-      "title": "Qui Nhon Beach",
-      "author": "Loi Nguyen Duc",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koh Mak (island), Thailand, Palm trees on the beach",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
         "left": 0.0,
-        "top": 0.3503,
-        "width": 1.0,
-        "height": 0.5994
+        "top": 0.55,
+        "width": 0.75,
+        "height": 0.45
       },
-      "note": "Chép mục nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (explorer), cắt riêng cho lựa chọn 5:2."
+      "note": "SK-114 F8 (designer 01/12): thay ảnh Openverse/Flickr \"Qui Nhon Beach\" (file ghi \"Loi Nguyen Duc\" = tên thật trên trang Flickr, Openverse ghi \"Nguyen Duc Loi\" = username, fetch cảnh báo lệch tác giả) bằng ảnh mới của mục gốc Explorer nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (SK-111 C; Commons, tác giả rõ, kiểm lại khi fetch). Chép mục vì same_as không sang nhóm tuổi khác. Crop lựa chọn 5:2: dải nước, ghềnh đá và bãi cát nắng; mép phải dừng ở x 0,75 (bỏ người rất nhỏ ở xa)."
     },
     "q1.q1_peaks": {
       "source": "Wikimedia Commons",

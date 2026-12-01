@@ -349,9 +349,10 @@ feedback.en: A conical hat shades you from the sun.
 feedback.vi: Nón lá che nắng cho em.
 label.en: conical hat
 label.vi: nón lá
-image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A conical hat
-image.alt.vi: Chiếc nón lá
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Ảnh là nhiều chiếc nón lá treo thành hàng. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
+image.alt.en: Conical hats hanging in rows
+image.alt.vi: Những chiếc nón lá treo thành hàng
+> SK-114 vòng 3 (content-editor 01/12, nháp AI): mục chọn ảnh `q1.q1_hat` `same_as` `w1_hat` (nhiều chiếc nón treo), nên `alt` đổi sang số nhiều như `tray_hat` (F3); ngoài ba chỗ pm nêu, grep thấy thêm chỗ này. Nhãn và `feedback` giữ số ít: câu "Which one do you wear on cold days?" so từng món đồ mặc.
 
 #### option q1_tshirt
 correct: false

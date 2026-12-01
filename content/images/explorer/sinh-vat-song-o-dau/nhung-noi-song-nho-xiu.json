@@ -100,12 +100,8 @@
       "note": "SK-046 (designer 14/11): Mảng tường gạch cũ phủ rêu xanh. Crop cho khung learn."
     },
     "tray.tray_ant": {
-      "same_as": "q4.q4_ant",
+      "same_as": "arrange.tray_ant",
       "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
-    },
-    "tray.tray_buffalo": {
-      "same_as": "q4.q4_buffalo",
-      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
     },
     "tray.tray_earthworm": {
       "source": "Wikimedia Commons",
@@ -118,7 +114,7 @@
       "note": "Chép mục gốc `vocab.earthworm` ở discoverer/da-va-dat/the-nao-la-dat-tot (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
     },
     "tray.tray_spider": {
-      "same_as": "tray.tray_spider",
+      "same_as": "arrange.arrange_spider",
       "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
     },
     "tray.tray_cricket": {
@@ -136,10 +132,6 @@
         "height": 1.0
       },
       "note": "SK-046 (designer 14/11): Dế đen trên mặt đất, nhìn ngang. Crop cho khung sq."
-    },
-    "tray.tray_elephant": {
-      "same_as": "q4.q4_elephant",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
     "tray.tray_douc": {
       "same_as": "learn.explore.explore_wild",

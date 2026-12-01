@@ -542,9 +542,10 @@ feedback.en: A bat has fur, not feathers.
 feedback.vi: Con dơi có lông, không có lông vũ.
 label.en: bat
 label.vi: con dơi
-image.brief: Dùng lại hình `tray_bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): fruit bat hanging tree branch
-image.alt.en: A bat hanging from a branch
-image.alt.vi: Con dơi treo trên cành
+image.brief: Dùng lại hình `q5_bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`.
+image.alt.en: A bat flying with open wings
+image.alt.vi: Con dơi đang bay, dang rộng cánh
+> SK-114 vòng 3 (content-editor 01/12, nháp AI): mục chọn ảnh `q6.q6_bat` từ SK-043 (13/11) là ảnh dơi quả Seychelles đang bay, dang cánh (cùng ảnh `q5_bat` bài hai), không phải dơi treo; brief và `alt` sửa theo ảnh thật. Dơi đang bay làm lựa chọn sai này hút bé còn nghĩ "chim là con biết bay" hơn, đúng việc của câu misconception; đáp án (chim cánh cụt đứng) không lộ qua tư thế.
 
 #### option q6_dragonfly
 correct: false
@@ -650,7 +651,7 @@ image.alt.vi: Con thạch sùng trên tường
   - Quiz (ba): rắn xanh nằm yên trên cành (hình câu q5); cành cây trống trên trời (q6); chuồn chuồn đậu trên ngọn cỏ.
 - **Ảnh khó:** chim cánh cụt không có ở Việt Nam, ảnh thường chụp ở sở thú có hàng rào, biển: chọn ảnh hoang dã (Nam Cực, Nam Phi) trên Commons. Rắn: chọn ảnh hiền, ghi tên loài.
 - **q4 (`order_sequence`):** ba ảnh (trứng, gà con, gà mái) cắt cho vật chiếm cùng phần khung; trứng cắt cận một quả nếu được.
-- **q6:** dơi treo, chuồn chuồn đậu, chim cánh cụt đứng: cả ba con đang đứng yên, không con nào đang bay, để tư thế không báo đáp án.
+- **q6:** dơi treo, chuồn chuồn đậu, chim cánh cụt đứng: cả ba con đang đứng yên, không con nào đang bay, để tư thế không báo đáp án. *(SK-114 vòng 3, 01/12: thực tế từ SK-043 ảnh `q6_bat` là dơi quả **đang bay** dang cánh, vì ảnh dơi treo là ảnh dọc, cắt 5:2 không thấy cả con. Tư thế vẫn không báo đáp án: con đang bay là lựa chọn sai, chỉ làm bẫy misconception `all_birds_fly` mạnh hơn. `alt` đã sửa theo ảnh; giữ ảnh.)*
 - **Màn giỏ (SK-071, đợt 4):** hai ảnh giỏ khác loài với mọi thẻ và không giống thẻ nào: giỏ "Bird" là con vịt (thẻ: chim sẻ, cò, chim cánh cụt), giỏ "Reptile" là cá sấu (thẻ: thạch sùng, rùa). Ảnh cá sấu cắt vuông vẫn thấy rõ lớp vảy và cả con.
 - **Màu:** Học: chim `vang_hoe`, chim không biết bay `cham`, bò sát `nau_dat`, trứng `do_son`. Giỏ: chim `vang_hoe`, bò sát `nau_dat`.
 - **Số chỗ dùng mỗi ảnh trong bài** (dự kiến theo brief, đợt 4; chốt sau `images check`):

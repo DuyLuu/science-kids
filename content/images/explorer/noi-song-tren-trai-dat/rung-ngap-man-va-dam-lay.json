@@ -99,7 +99,7 @@
       "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat"
     },
     "tray.tray_dolphin": {
-      "same_as": "tray.tray_dolphin",
+      "same_as": "arrange.tray_dolphin",
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
     "tray.tray_fiddler_crab": {

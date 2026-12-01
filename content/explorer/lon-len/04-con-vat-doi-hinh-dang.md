@@ -260,10 +260,11 @@ image.alt.vi: Con ếch nhìn từ phía trước
 label.en: Becomes a butterfly
 label.vi: Sẽ thành bướm
 color: gi_dong
-image.brief: Dùng lại hình `tray_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
+image.brief: Dùng lại hình `q4_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
 image.alt.en: A butterfly on a flower
 image.alt.vi: Con bướm đậu trên hoa
 > Ba tên giỏ cùng dạng cụm động từ. "Becomes a butterfly" mười chín ký tự. Khoá giỏ `tray_like_mum` giữ khoá nhóm cũ; `tray_butterfly` là khoá trong bài này, khác khoá gốc ở bài bảy chủ đề số một (brief trỏ đủ bài).
+> SK-114 (content-editor 01/12): bài bảy *Gọi tên và nhóm động vật* bỏ thẻ Chơi `tray_butterfly` (Chơi đổi sang ráp hình); hình gốc nay là thẻ `q4_butterfly` của bài đó, cùng ảnh. Brief đổi khoá theo; ảnh, chữ không đổi.
 
 #### item tray_kitten
 label.en: Kitten
@@ -645,14 +646,14 @@ image.alt.vi: Con bướm trắng trên bông hoa
 - **`alt` riêng:** w2 `w2_ducklings` dùng `explore_ducklings` với `alt` "Fluffy yellow babies" · "Những con non lông vàng" (19/11 bỏ "on the grass" · "trên cỏ" vì ảnh không có cỏ).
 - **Không có:** tay người cầm sâu, ếch, nòng nọc; sâu róm; tổ tơ của tằm hay bướm đêm; bướm bị ghim, mẫu vật khô.
 - **Màu:** Học: giống mẹ `vang_hoe`, nòng nọc thành ếch `cham`, con sâu `gi_dong`, con bướm `nau_dat`. Giỏ: giống mẹ `vang_hoe`, sẽ thành ếch `cham`, sẽ thành bướm `gi_dong`.
-- **Màn giỏ (SK-071 bước 2):** giỏ "Looks like mum" là trâu mẹ và nghé của ô Học (`explore_like`; thẻ: mèo con, đàn lợn con `lon-len/con-vat-de-con` `explore_piglets`); giỏ "Becomes a frog" là con ếch `khung-long/khung-long-la-gi` `q4_frog` (thẻ: nòng nọc mọc chân, trứng ếch `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q4_eggs`; 29/11 chiều thẻ trứng ếch thay thẻ ếch con còn đuôi, vì ếch con trông giống ảnh giỏ); giỏ "Becomes a butterfly" là bướm đậu trên hoa `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` `tray_butterfly` (thẻ: con sâu, cái nhộng). Ảnh giỏ khung vuông `tray_item`. **Designer kiểm:** bướm của ảnh giỏ không phải bướm cải trắng (để khác loài với sâu, nhộng; nếu đúng là *Pieris rapae* thì báo content-editor); giỏ trâu thấy rõ cả mẹ lẫn nghé. Bỏ thẻ nòng nọc (`explore_tadpoles` còn ở w2, q1, q2, q5, phần ghép) và thẻ nghé (`goi-ten-va-nhom-dong-vat/dong-vat-co-vu` `q3` không còn dùng ở bài này). Danh sách "Ảnh dùng lại" ở trên là trước SK-071. Không ảnh mới.
+- **Màn giỏ (SK-071 bước 2):** giỏ "Looks like mum" là trâu mẹ và nghé của ô Học (`explore_like`; thẻ: mèo con, đàn lợn con `lon-len/con-vat-de-con` `explore_piglets`); giỏ "Becomes a frog" là con ếch `khung-long/khung-long-la-gi` `q4_frog` (thẻ: nòng nọc mọc chân, trứng ếch `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q4_eggs`; 29/11 chiều thẻ trứng ếch thay thẻ ếch con còn đuôi, vì ếch con trông giống ảnh giỏ); giỏ "Becomes a butterfly" là bướm đậu trên hoa `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` `q4_butterfly` (thẻ: con sâu, cái nhộng). Ảnh giỏ khung vuông `tray_item`. **Designer kiểm:** bướm của ảnh giỏ không phải bướm cải trắng (để khác loài với sâu, nhộng; nếu đúng là *Pieris rapae* thì báo content-editor); giỏ trâu thấy rõ cả mẹ lẫn nghé. Bỏ thẻ nòng nọc (`explore_tadpoles` còn ở w2, q1, q2, q5, phần ghép) và thẻ nghé (`goi-ten-va-nhom-dong-vat/dong-vat-co-vu` `q3` không còn dùng ở bài này). Danh sách "Ảnh dùng lại" ở trên là trước SK-071. Không ảnh mới.
 - **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; phần trong hình ghép là ảnh khác, không tính; chốt sau khi phiên chính chạy `images check`:
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
   | --- | --- | --- |
   | `explore_like` trâu mẹ và nghé | ô Học "Like mum", giỏ "Looks like mum" | 2 |
   | `khung-long-la-gi/q4_frog` ếch | w1, giỏ "Becomes a frog", q6 | 3 |
-  | `con-trung-va-con-vat-nhieu-chan/tray_butterfly` bướm | giỏ "Becomes a butterfly" | 1 |
+  | `con-trung-va-con-vat-nhieu-chan/q4_butterfly` bướm (gốc trước SK-114 là `tray_butterfly`) | giỏ "Becomes a butterfly" | 1 |
   | `con-vat-nuoi-trong-nha/q4` mèo con | thẻ, q5 | 2 |
   | `con-vat-de-con/explore_piglets` lợn con | thẻ | 1 |
   | `tray_tadpole_legs` nòng nọc mọc chân | thẻ, từ `tadpole` | 2 |

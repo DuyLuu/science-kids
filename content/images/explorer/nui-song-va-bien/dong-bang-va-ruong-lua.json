@@ -74,12 +74,12 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.08,
+        "left": 0.12,
         "top": 0.14,
-        "width": 0.24,
-        "height": 0.36
+        "width": 0.18,
+        "height": 0.27
       },
-      "note": "SK-111 T2 (designer 01/12): đổi ảnh. Ảnh cũ (Flickr cosmicwindblown1, chỉ cao 612 px) muốn ô vuông ≥ 600 phải lấy hết chiều cao nên lộ dãy núi, gợi sai giỏ \"Up high\" (tester T2). Ảnh mới Commons 5793×3863, đồng bằng phẳng, không núi, không đồi. Crop vuông 1390×1390: cụm nhà mái tôn giữa cây và hàng cau ở nửa trên, ruộng lúa phẳng nửa dưới; nhà là chủ thể để thẻ Làng quê không lẫn thẻ Ruộng lúa. Không người. Ảnh Học explore_village giữ ảnh cũ (khung đó không có núi)."
+      "note": "SK-111 T2 (designer 01/12): đổi ảnh. Ảnh cũ (Flickr cosmicwindblown1, chỉ cao 612 px) muốn ô vuông ≥ 600 phải lấy hết chiều cao nên lộ dãy núi, gợi sai giỏ \"Up high\" (tester T2). Ảnh mới Commons 5793×3863, đồng bằng phẳng, không núi, không đồi. Crop vuông 1390×1390: cụm nhà mái tôn giữa cây và hàng cau ở nửa trên, ruộng lúa phẳng nửa dưới; nhà là chủ thể để thẻ Làng quê không lẫn thẻ Ruộng lúa. Không người. Ảnh Học explore_village giữ ảnh cũ (khung đó không có núi). · SK-114 F7 (designer 01/12): crop chặt hơn 1043×1043 quanh cụm nhà (nhà ở khoảng 45–75% chiều cao, cây phía trên, dải ruộng phẳng chỉ còn một phần tư dưới) để nhà là chủ thể, thẻ Làng quê không giống thẻ Ruộng lúa; vẫn thấy mặt đất phẳng quanh nhà (feedback)."
     },
     "tray.tray_river": {
       "same_as": "learn.explore.explore_river",
@@ -90,8 +90,14 @@
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "tray.tray_hill": {
-      "same_as": "tray.tray_grass_hills",
-      "lesson": "nui-song-va-bien/nui-va-doi"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roadtrip_(Unsplash_bY5ULeKr4bk).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Roadtrip_%28Unsplash_bY5ULeKr4bk%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Roadtrip (Unsplash bY5ULeKr4bk)",
+      "author": "Roman Bozhko romanbozhko",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-114 F2 (designer 01/12): chép mục ảnh cũ tray.tray_grass_hills bài nui-va-doi (đồi cỏ thoai thoải nối nhau; giỏ bài 2 nay đổi ảnh), giữ nguyên hình ở thẻ bẫy bài này."
     },
     "q1": {
       "same_as": "w1",

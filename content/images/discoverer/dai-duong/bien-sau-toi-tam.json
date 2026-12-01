@@ -245,21 +245,20 @@
       "note": "Chép mục noi-song-tren-trai-dat/bien-va-dai-duong learn.explore.explore_deep (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Ảnh vuông, không crop (thẻ từ 1:1, từ vựng)."
     },
     "q2.q2_beach": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "50fafe28-ce1e-4cf1-a5a7-db7d8654e83b",
-      "source_url": "https://www.flickr.com/photos/85675121@N04/7848767300",
-      "file_url": "https://live.staticflickr.com/8304/7848767300_609fb198f4_b.jpg",
-      "title": "Qui Nhon Beach",
-      "author": "Loi Nguyen Duc",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koh Mak (island), Thailand, Palm trees on the beach",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.0665,
-        "top": 0,
-        "width": 0.667,
-        "height": 1
+        "left": 0.28,
+        "top": 0.3,
+        "width": 0.4667,
+        "height": 0.7
       },
-      "note": "Chép mục nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop vuông quanh bãi cát."
+      "note": "SK-114 F8 (designer 01/12): thay ảnh Openverse/Flickr \"Qui Nhon Beach\" (file ghi \"Loi Nguyen Duc\" = tên thật trên trang Flickr, Openverse ghi \"Nguyen Duc Loi\" = username, fetch cảnh báo lệch tác giả) bằng ảnh mới của mục gốc Explorer nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (SK-111 C; Commons, tác giả rõ, kiểm lại khi fetch). Chép mục vì same_as không sang nhóm tuổi khác. Crop thẻ từ 1:1: nước, ghềnh đá và mép cát bên phải, thân dừa nghiêng phía trên; mép phải dừng ở x 0,75 như mục Explorer (bỏ vài người rất nhỏ ở xa)."
     },
     "q3": {
       "same_as": "learn.explore.explore_far_below"

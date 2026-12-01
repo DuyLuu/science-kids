@@ -301,11 +301,12 @@ feedback.vi: Em nhìn sườn núi dốc và nhiều đá nhé.
 label.en: Hill
 label.vi: Quả đồi
 group: tray_highland
-image.brief: Dùng lại hình `tray_grass_hills` ở bài `nui-song-va-bien/nui-va-doi`. Từ khoá tìm ảnh (EN): rolling grassy hills
+image.brief: Dùng lại hình `hill` (từ vựng) ở bài `nui-song-va-bien/nui-va-doi`: vài quả đồi thấp phủ cỏ xanh, đỉnh tròn, sườn thoai thoải nối nhau, trời xanh (ảnh giỏ "Hill" bài 2 tới 01/12). Từ khoá tìm ảnh (EN): rolling grassy hills
 image.alt.en: Soft, grassy slopes
 image.alt.vi: Những quả đồi cỏ thoai thoải
 feedback.en: Look! It rises in soft, round bumps.
 feedback.vi: Em nhìn xem, nó nhô lên thành những gò tròn.
+> SK-114 vòng 2 (content-editor 01/12, nháp AI; pm chốt điểm 7): giỏ `tray_grass_hills` bài 2 đổi sang ảnh đồi cỏ khô (F2), còn thẻ này **giữ ảnh đồi cỏ xanh cũ** (designer chép mục, không còn `same_as` giỏ). Brief đổi từ "Dùng lại hình `tray_grass_hills`" sang trỏ từ `hill` bài 2 (nay giữ ảnh cũ) kèm mô tả ảnh. `alt`, nhãn, `feedback` khớp ảnh cũ, không đổi; không clip mới.
 > Lượt 4 (designer 19/11): ảnh đồi chè `tray_hill` (ảnh cũ) có luống chè giống ruộng, nước đôi với nhóm Ruộng lúa; món bẫy nay dùng đồi cỏ tròn của bài 2. Nhãn "Hill" · "Quả đồi" giữ. SK-111 C (01/12): `tray_hill` nay là đồi cỏ tròn (Commons, CC BY 2.0), hết luống chè, nên hết lý do nước đôi; giữ `tray_grass_hills` ở đây (không bắt buộc trỏ lại, không đổi chữ, `feedback` "soft, round bumps" khớp cả hai ảnh).
 > `feedback` năm thẻ sáu tới bảy từ EN, chỉ chỗ cần nhìn (con dốc, mặt đất, bờ sông, sườn núi, chỗ nhô lên), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("plain", "trên", "đồng", "bằng"; "up", "high", "cao"). Ba thẻ đồng bằng thuộc giỏ đầu nên không bao giờ bị từ chối (vẫn cần `feedback`); ngọn núi, quả đồi bị chạm sai khi giỏ "On a plain" mở. Câu ruộng lúa, ngọn núi giống bài 1 (cùng ảnh, cùng ý).
 > SK-071 bước 2 (29/11): bỏ thẻ `tray_young_rice` (lúa non; lý do ở đầu mục Chơi). Designer bỏ mục `tray.tray_young_rice` trong `dong-bang-va-ruong-lua.json` nếu không chỗ nào trỏ; thêm mục giỏ `tray.tray_on_plain`, `tray.tray_highland`.
@@ -573,7 +574,7 @@ image.alt.vi: Chiếc xuồng nhỏ trên kênh rợp dừa nước
   | `tray_village` cụm nhà mái tôn bên ruộng | thẻ | 1 |
   | `song-va-ho/explore_river` sông | thẻ | 1 |
   | `tray_mountain` đỉnh núi | w1, thẻ, q1, q4 | 4 (từ trước; SK-077) |
-  | `nui-va-doi/tray_grass_hills` đồi cỏ | thẻ | 1 |
+  | `nui-va-doi/hill` (từ vựng) đồi cỏ xanh, ảnh giỏ bài 2 tới 01/12 | thẻ | 1 |
 - **Màu:** Học (thứ tự ô từ 19/11): Plain `vang_hoe`, Near rivers `cham`, Villages and towns `nau_dat`, Rice fields `gi_dong`. Giỏ: Trên đồng bằng `gi_dong`, Trên cao `nau_dat`. (Khay cũ: Ruộng lúa `gi_dong`, Làng xóm `nau_dat`, Sông `cham`, Không ở đồng bằng `do_son`.)
 
 ## Ghi chú cho dev

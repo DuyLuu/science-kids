@@ -263,7 +263,7 @@ Chỉ liệt kê hình dùng từ hai chỗ trở lên trong chủ đề này (c
 | `con-vat-an-gi/explore_plants`: trâu gặm cỏ | — | 6 (tray_buffalo, q3_buffalo) |
 | `con-trung-va-con-vat-nhieu-chan/explore_spiders`: nhện trên mạng tơ | — | 4 (w3_spider); 6 (tray_spider); 7 (w3) |
 | `con-trung-va-con-vat-nhieu-chan/tray_ant`: kiến trên lá | — | 6 (w3, tray_ant) |
-| `con-trung-va-con-vat-nhieu-chan/tray_butterfly`: bướm đậu trên hoa | — | 7 (`explore_flowers`, q5_butterfly) |
+| `con-trung-va-con-vat-nhieu-chan/q4_butterfly` (trước SK-114 là `tray_butterfly`): bướm đậu trên hoa | — | 7 (`explore_flowers`, q5_butterfly) |
 | `oc-bach-tuoc-va-con-vat-bien/explore_spiny`: sao biển trên đá | — | 4 (tray_starfish, q1_starfish, hình câu q3); 6 (w2) |
 | `oc-bach-tuoc-va-con-vat-bien/tray_snail`: ốc sên trên lá | — | 2 (q4_snail, từ `alive`); 3 (tray_snail, q3_snail, q5_snail) |
 | `khung-long/khung-long-la-gi` `w3_cat`: mèo mướp trên bậc thềm | — | 1 (q1_cat); 2 (tray_cat, q1_cat) |

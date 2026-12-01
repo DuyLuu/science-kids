@@ -66,9 +66,10 @@ feedback.en: A conical hat keeps the sun off.
 feedback.vi: Nón lá dùng để che nắng.
 label.en: conical hat
 label.vi: nón lá
-image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A conical hat
-image.alt.vi: Chiếc nón lá
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Ảnh là nhiều chiếc nón lá treo thành hàng. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
+image.alt.en: Conical hats hanging in rows
+image.alt.vi: Những chiếc nón lá treo thành hàng
+> SK-114 vòng 3 (content-editor 01/12, nháp AI): ảnh `w1_hat` là nhiều chiếc nón treo, nên `alt` đổi sang số nhiều như `tray_hat` (F3). Nhãn "conical hat" · "nón lá" và `feedback` giữ số ít: câu hỏi "Which one keeps you warm in winter?" so từng món đồ (khăn len, áo khoác), nón là một món.
 
 #### option w1_scarf
 correct: true
@@ -259,14 +260,15 @@ image.alt.vi: Mưa to đang rơi
 > Ảnh Mặt Trời: chỉ là ảnh trên giỏ. Không câu nào bảo bé nhìn Mặt Trời (`_topic.md` Lỗi hay gặp số mười lăm).
 
 #### item tray_hat
-label.en: Conical hat
+label.en: Conical hats
 label.vi: Nón lá
 group: tray_dry
-image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A conical hat
-image.alt.vi: Chiếc nón lá
-feedback.en: It shades your head from hot sunshine.
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Ảnh là nhiều chiếc nón lá treo thành hàng. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
+image.alt.en: Conical hats hanging in rows
+image.alt.vi: Những chiếc nón lá treo thành hàng
+feedback.en: They shade your head from hot sunshine.
 feedback.vi: Nón che cho đầu em khỏi nắng gắt.
+> SK-114 F3 (content-editor 01/12, vòng 2, nháp AI; pm chốt điểm 5): ảnh nhiều nón treo giữ, nhãn và `alt` sang số nhiều (như bài một). `label.en` "Conical hat" → "Conical hats"; `feedback.en` "It" → "They". Chữ VI không đổi.
 
 #### item tray_raincoat
 label.en: Raincoat

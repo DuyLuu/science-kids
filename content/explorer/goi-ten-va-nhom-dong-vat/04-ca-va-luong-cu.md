@@ -541,7 +541,7 @@ explanation_wrong.vi: Câu này sai. Cá heo là động vật có vú.
 feedback_true.en: A dolphin breathes air and drinks milk.
 feedback_true.vi: Cá heo thở bằng không khí và bú sữa mẹ.
 > Câu misconception (`water_animals_are_fish`), bằng hình: cá heo sống dưới biển, có vây, tên tiếng Việt có chữ "cá". Bé còn nghĩ "sống dưới nước là cá" sẽ chạm ngón cái lên.
-> DOK 2: áp đặc điểm của nhóm (bài hai) vào một con vật trông giống cá. Bé đã đặt cá heo vào giỏ "Dưới nước" ở phần Chơi bài hai (từ SK-071 đợt 4, Chơi bài này không còn món bẫy cá heo). Câu w3 vừa nhắc "con non bú sữa".
+> DOK 2: áp đặc điểm của nhóm (bài hai) vào một con vật trông giống cá. Bé đã đặt cá heo vào phần Chơi bài hai (giỏ "Dưới nước" tới 01/12; từ SK-114 là trục nhỏ tới to, cá heo nằm giữa mèo và voi, cùng hàng các con có vú). Từ SK-071 đợt 4, Chơi bài này không còn món bẫy cá heo. Câu w3 vừa nhắc "con non bú sữa".
 > Đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!".
 
 ## Từ vựng

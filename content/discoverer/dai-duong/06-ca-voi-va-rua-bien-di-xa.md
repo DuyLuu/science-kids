@@ -469,7 +469,7 @@ instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 hint.en: Think where each animal spends most of its days.
 hint.vi: Em nghĩ xem mỗi con vật sống phần lớn thời gian ở đâu nhé.
 explanation_correct.en: Only mother sea turtles come onto beaches, to nest.
@@ -589,7 +589,7 @@ label.en: a beach near here
 label.vi: bãi biển gần nơi này
 image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 
 #### option q5_river
 correct: false

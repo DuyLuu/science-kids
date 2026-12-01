@@ -419,21 +419,9 @@
       "note": "SK-081/SK-071 (content-editor 29/11, nháp; designer xem lại): ảnh giỏ 'Bird' bài ráp hình lớn. Chép nguyên mục tray.tray_bird của goi-ten-va-nhom-dong-vat/chim-va-bo-sat (ảnh gốc w1.w1_duck bài con-vat-nuoi-trong-nha, crop 1:1)."
     },
     "tray.tray_fish": {
-      "source": "Openverse/Flickr",
-      "source_url": "https://www.flickr.com/photos/39136124@N00/52022433570",
-      "file_url": "https://live.staticflickr.com/65535/52022433570_5c7e128d06_b.jpg",
-      "title": "Sheepshead Minnow Cyprinodon variegatus",
-      "author": "Paul and Jill",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "openverse_id": "8f30d227-6912-4a67-b2f0-8441d58220cd",
-      "crop": {
-        "left": 0.2,
-        "top": 0.05,
-        "width": 0.6,
-        "height": 0.9
-      },
-      "note": "SK-081/SK-071 (content-editor 29/11, nháp; designer xem lại): ảnh giỏ 'Fish'. Chép nguyên mục tray.tray_fish của cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay (bản cắt vuông của q4.q4_fish bài con-vat-nuoi-trong-nha, designer 18/11). SK-111 B (designer 01/12): nới crop (Flickr chỉ có bản 1023 px) cho cạnh dài ≥ 600 (image_small): 614×614, thấy cả đàn cá nhỏ trên cát."
+      "same_as": "tray.tray_clownfish",
+      "lesson": "noi-song-tren-trai-dat/bien-va-dai-duong",
+      "note": "SK-114 F7 (designer 01/12): ảnh giỏ 'Fish' đổi từ đàn cá nhỏ trên cát (Flickr chỉ 1023 px, crop vuông 614 px, cá quá nhỏ trong khung giỏ) sang cá hề trong hải quỳ, crop vuông 720×720 có sẵn: một con cá to, thấy rõ vây, đuôi, mang; khác loài với cá chép, cá rô đồng (thẻ). Public domain. Brief và alt của giỏ trong bài cần content-editor đổi theo (SK-114 Thảo luận)."
     },
     "tray.tray_penguin": {
       "same_as": "tray.tray_penguin",

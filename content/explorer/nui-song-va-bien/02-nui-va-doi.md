@@ -140,9 +140,11 @@ label.vi: Đồi
 color: gi_dong
 sentence.en: Hills are lower and rounder than mountains.
 sentence.vi: Đồi thấp hơn và tròn hơn núi.
-fact.en: Tea plants can grow into tall trees.
-fact.vi: Cây chè có thể mọc thành cây cao to.
-> Đã kiểm SK-111 (WSU Extension, FAO EcoCrop) Cây chè trồng trên đồi được cắt tỉa thấp cho dễ hái; để mọc tự nhiên thì cây chè thành cây gỗ cao nhiều mét. Nguồn (đã mở 27/11): Washington State University, Vegetable Research and Extension, "Tea plant care and maintenance", https://vegetables.wsu.edu/tea-plant-care-and-maintenance/ ("Tea plants naturally grow as a tree with a main leader stem, and if not pruned, the plants can grow 20 to 40 feet tall."); FAO EcoCrop, "Camellia sinensis", https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=599 ("Tea is a woody shrub … under natural conditions reaching a height of 5-15 m." · "In cultivation it is usually trimmed to 1-2 m tall."). Thêm: Penn State University, PlantVillage, "Tea", https://plantvillage.psu.edu/topics/tea/infos ("Tea tree can reach up to 15 m (49 ft) in height…"). WSU mở bằng trình duyệt (máy bị chặn), Britannica 403. Khớp điều kiện nguồn nhánh chính của Quyết định 50 (nguồn nói cây chè để tự nhiên cao nhiều mét), nên không dùng câu thay "Tea plants are cut short for picking." (cũng đỡ đủ: WSU "plucking table", FAO "trimmed to 1-2 m").
+fact.en: Grass roots hold the soil on hills.
+fact.vi: Rễ cỏ giữ cho đất trên đồi khỏi trôi đi.
+> SK-114 F5 (content-editor 01/12, nháp AI): `fact` cũ "Tea plants can grow into tall trees." · "Cây chè có thể mọc thành cây cao to." đổi sang một ý về đồi, bám ảnh đồi cỏ tròn (ảnh SK-111 C): bé thấy cỏ phủ kín sườn đồi trong ảnh. Câu EN bảy từ (chữ in với câu chính mười bốn từ); VI thêm "khỏi trôi đi" cho rõ việc rễ làm, không thêm ý. Không so đồi với núi (q2, q4), không chữ "cool", "summer", "high" (q5, q6). Từ ngoài Starters/Movers: "roots", "soil" (?); "soil" là từ `core` của *Cây quanh em* bài 1, bé có thể đã gặp. **Cần clip mới** `fact` EN và VI.
+> [CẦN KIỂM] Rễ cỏ và cây phủ trên sườn dốc giữ đất, giảm xói mòn khi mưa (kiến thức phổ thông về chống xói mòn). **SK-114 vòng 2 (01/12): tìm nguồn nhưng không mở được trang nào** (phiên biên tập này không có công cụ mở web), nên **giữ cờ** (pm chốt điểm 8). Trang đề nghị người duyệt mở, theo thứ tự: (1) USDA Natural Resources Conservation Service, chuẩn thực hành "Critical Area Planting" (mã 342), trang chính https://www.nrcs.usda.gov/resources/guides-and-instructions/critical-area-planting-ac-342-conservation-practice-standard (trồng cỏ, cây phủ đất dốc để ổn định đất, giảm xói mòn); (2) FAO Soils Portal, mục chống xói mòn bằng lớp phủ thực vật, https://www.fao.org/soils-portal/soil-degradation-restoration/en/; (3) National Geographic Education, bài "Erosion", https://education.nationalgeographic.org/resource/erosion/ (biên tập nhớ bài có ý rễ cây giữ đất, chưa đối chiếu câu chữ). Đường dẫn ghi theo trí nhớ, có thể đã đổi; người duyệt chép câu trích khi mở được. Câu đạt nếu nguồn nói cỏ hay lớp cây phủ (rễ) giữ đất trên đất dốc; nếu nguồn chỉ nói "cây che phủ" chung, câu vẫn đúng với cỏ. Không mở được nguồn nào thì câu thay không cần nguồn chuyên môn: "Green grass covers these round hills." · "Cỏ xanh phủ kín những quả đồi tròn này." (tả đúng ảnh ô, không nói chung mọi quả đồi; cần clip mới).
+> *(Lịch sử)* Đã kiểm SK-111 (WSU Extension, FAO EcoCrop) Cây chè trồng trên đồi được cắt tỉa thấp cho dễ hái; để mọc tự nhiên thì cây chè thành cây gỗ cao nhiều mét. Nguồn (đã mở 27/11): Washington State University, Vegetable Research and Extension, "Tea plant care and maintenance", https://vegetables.wsu.edu/tea-plant-care-and-maintenance/ ("Tea plants naturally grow as a tree with a main leader stem, and if not pruned, the plants can grow 20 to 40 feet tall."); FAO EcoCrop, "Camellia sinensis", https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=599 ("Tea is a woody shrub … under natural conditions reaching a height of 5-15 m." · "In cultivation it is usually trimmed to 1-2 m tall."). Thêm: Penn State University, PlantVillage, "Tea", https://plantvillage.psu.edu/topics/tea/infos ("Tea tree can reach up to 15 m (49 ft) in height…"). WSU mở bằng trình duyệt (máy bị chặn), Britannica 403. Khớp điều kiện nguồn nhánh chính của Quyết định 50 (nguồn nói cây chè để tự nhiên cao nhiều mét), nên không dùng câu thay "Tea plants are cut short for picking." (cũng đỡ đủ: WSU "plucking table", FAO "trimmed to 1-2 m").
 > Đổi 27/11 (PM, Quyết định 50): bản trước "Tea bushes can grow into tall trees." · VI không đổi. "Tea bushes" thành "Tea plants" để bớt từ ngoài "bushes". Luật 7: ảnh ô từ SK-111 C (01/12) là nhiều quả đồi cỏ tròn nối nhau, có sương mỏng (thay ảnh đồi chè 19/11); ảnh không thấy chè. Câu nói điều ảnh không thấy (chè để mọc thành cây), không trái ảnh, nhưng không còn chỗ bám vào ảnh: content-editor giữ câu ở SK-111 (đổi `fact` là soạn câu mới, phải sinh lại clip), đề xuất PM xếp lượt sau đổi sang một ý về đồi (xem ticket SK-111). Ý chè trên đồi (ví dụ một "tea grows on green hills") nay nằm ở `fact` ô High land bài 1; câu này khác ý (chè thành cây), PM giữ cả hai (Quyết định 50). Không so đồi với núi (câu q2 "Hills are taller than mountains.", câu q4 xếp cao thấp); chữ "tall" nói về cây. Câu chính bảy từ, `fact` bảy từ (chữ in mười bốn). Từ ngoài: "tea" (?); "plants", "tall", "trees" trong Starters/Movers.
 image.brief: Dùng lại hình `tray_hill` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): round green hill
 image.alt.en: A low, round, green slope
@@ -244,11 +246,12 @@ image.alt.vi: Mây trắng dưới các đỉnh núi
 label.en: Hill
 label.vi: Đồi
 color: gi_dong
-image.brief: [ảnh] Vài quả đồi thấp phủ cỏ, đỉnh tròn, sườn thoai thoải nối nhau, chụp ngang từ xa, trời xanh; không có núi nhọn cao trong khung; không người, không nhà lớn, không đường dây điện, không chữ. Ảnh Việt Nam (đồi cỏ Đà Lạt, Mộc Châu) thì tốt, `alt` không nêu tên nơi. Khác `tray_hill` (khác ảnh, cùng kiểu đồi). Từ khoá tìm ảnh (EN): rolling grassy hills; green grassy hills; grass hills Vietnam
-image.alt.en: Soft, grassy slopes
-image.alt.vi: Những quả đồi cỏ thoai thoải
-> Ảnh mới, chỉ dùng ở bài này (kệ Chơi, từ `hill`). Ảnh đã chọn (designer 19/11): đồi cỏ thoai thoải (Unsplash, không rõ nước); chữ không nói nơi chụp, khớp.
-> SK-071 bước 2 (29/11): thẻ cũ thành **ảnh giỏ "Hill"**, khoá `tray_grass_hills` và brief gốc giữ nguyên (bài `nui-song-va-bien/dong-bang-va-ruong-lua` và từ `hill` trỏ tới; Discoverer `sat-lo-dat-va-lu-quet` chép mục). Designer đổi mục ảnh từ thẻ sang giỏ, cùng ảnh, cùng crop. Khác thẻ đồi tròn bằng cảnh, không còn bằng loại cây: từ SK-111 C (01/12) thẻ `tray_hill` cũng là đồi cỏ tròn (nhiều đồi nối nhau, có sương; ảnh khác), không còn hàng chè. Cùng loại đồi với giỏ là đúng ý giỏ (tên giỏ là loại địa hình); designer xem lại hai ảnh đứng cạnh nhau có quá giống không.
+image.brief: [ảnh] Một quả đồi tròn đứng riêng, phủ cỏ khô màu nâu mùa khô, chụp ngang từ xa, trời xanh, phía trước là ruộng phẳng; không có núi nhọn cao trong khung; không người, không nhà, không đường dây điện, không chữ. Khác hẳn thẻ `tray_hill` (nhiều quả đồi cỏ xanh nối nhau, có sương): khác màu, khác mùa, một quả đồi riêng. `alt` không nêu tên nơi. Từ khoá tìm ảnh (EN): Bohol hill dry grass; round hill dry season
+image.alt.en: A round hill with dry brown grass
+image.alt.vi: Quả đồi tròn phủ cỏ khô màu nâu
+> Ảnh đã chọn (designer SK-114 F2, 01/12): "Bohol Hill, Philippines", Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons; một quả đồi tròn cỏ úa nâu, ruộng phẳng phía trước. Thay ảnh đồi cỏ xanh thoai thoải 19/11 (Unsplash) vì quá giống thẻ `tray_hill`. Chữ không nói nơi chụp, khớp.
+> SK-114 vòng 2 (content-editor 01/12, nháp AI; pm chốt điểm 7): brief, `alt` đổi theo ảnh mới. `alt` là chữ VoiceOver, không sinh clip; nhãn giỏ "Hill" · "Đồi" giữ. Từ `hill` (bài này) và thẻ bẫy `tray_hill` bài 3 *Đồng bằng và ruộng lúa* **giữ ảnh đồi cỏ xanh cũ** (designer chép mục), nên brief hai chỗ đó không còn "Dùng lại hình `tray_grass_hills`" nữa. Tester xem trên máy: ruộng phẳng nửa dưới khung có làm bé đọc ảnh thành "Đất bằng" không (designer ghi chưa chắc).
+> *(Lịch sử, trước SK-114 F2)* SK-071 bước 2 (29/11): thẻ cũ thành **ảnh giỏ "Hill"**, khoá `tray_grass_hills` và brief gốc giữ nguyên (bài `nui-song-va-bien/dong-bang-va-ruong-lua` và từ `hill` trỏ tới; Discoverer `sat-lo-dat-va-lu-quet` chép mục). Designer đổi mục ảnh từ thẻ sang giỏ, cùng ảnh, cùng crop. Khác thẻ đồi tròn bằng cảnh, không còn bằng loại cây: từ SK-111 C (01/12) thẻ `tray_hill` cũng là đồi cỏ tròn (nhiều đồi nối nhau, có sương; ảnh khác), không còn hàng chè. Cùng loại đồi với giỏ là đúng ý giỏ (tên giỏ là loại địa hình); designer xem lại hai ảnh đứng cạnh nhau có quá giống không.
 
 #### group tray_flat
 label.en: Flat land
@@ -520,9 +523,10 @@ term.en: hill
 term.vi: đồi
 example.en: We fly kites on the hill.
 example.vi: Chúng mình thả diều trên đồi.
-image.brief: Dùng lại hình `tray_grass_hills`. Từ khoá tìm ảnh (EN): rolling grassy hills
+image.brief: [ảnh] Vài quả đồi thấp phủ cỏ xanh, đỉnh tròn, sườn thoai thoải nối nhau, chụp ngang từ xa, trời xanh; không có núi nhọn cao trong khung; không người, không nhà lớn, không đường dây điện, không chữ. Ảnh đã chọn (designer 19/11, Unsplash): đồi cỏ xanh thoai thoải; designer giữ mục ảnh này cho từ `hill` khi giỏ `tray_grass_hills` đổi ảnh (SK-114 F2). Từ khoá tìm ảnh (EN): rolling grassy hills
 image.alt.en: Soft, grassy slopes
 image.alt.vi: Những quả đồi cỏ thoai thoải
+> SK-114 vòng 2 (01/12): brief cũ "Dùng lại hình `tray_grass_hills`." không còn đúng (giỏ nay là đồi cỏ khô Bohol); brief chép mô tả ảnh cũ, là hình gốc của bài 3 *Đồng bằng và ruộng lúa* thẻ bẫy `tray_hill`. `alt` giữ, khớp ảnh cũ. Không đổi chữ bé nghe.
 
 ### steep
 id: 6c3ead86-e477-426f-8452-bb158f30e574
@@ -579,7 +583,8 @@ image.alt.vi: Phan Xi Păng cao vút, mờ sương
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
   | --- | --- | --- |
   | `explore_cool` biển mây | ô Học, giỏ "Mountain", q5 | 3 |
-  | `tray_grass_hills` đồi cỏ | giỏ "Hill", từ `hill` | 2 |
+  | `tray_grass_hills` đồi cỏ khô (ảnh Bohol, SK-114 F2) | giỏ "Hill" | 1 |
+  | đồi cỏ xanh thoai thoải (ảnh giỏ cũ, gốc nay ở từ `hill`) | từ `hill` | 1 |
   | `dong-co-xavan/explore_savanna` đồng cỏ | giỏ "Flat land" | 1 |
   | `tray_mountain` đỉnh núi | ô Học, thẻ, q1, q4, q6, từ `mountain`, `steep`, `peak` | quá ba từ trước, không do giỏ (SK-077) |
   | `explore_fansipan` Phan Xi Păng | ô Học, thẻ, q3, thẻ thưởng | 4 (từ trước; SK-077) |
@@ -593,7 +598,7 @@ image.alt.vi: Phan Xi Păng cao vút, mờ sương
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (mountain, hill). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_mountains`, `tray_grass_hills`, `tray_flat`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1 ba lựa chọn, q5 hai lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`mountain_top_warmer`). Không có `labels` ở câu `true_false`.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Mountain" mở; chạm Đồi tròn → thẻ về kệ, đọc `feedback` ("Look! Is its top sharp or round?"); chạm Đỉnh núi dốc, Phan Xi Păng → giỏ đóng, giỏ "Hill" mở; chạm Ruộng lúa → thẻ về kệ, đọc `feedback` ("Look! Is there any slope to climb?"); chạm Đồi tròn → giỏ đóng, giỏ "Flat land" mở; chạm Ruộng lúa → `done` và mũi tên sang Quiz.
-- **Khoá giỏ `tray_grass_hills`** là khoá thẻ cũ (bài 3, từ `hill` trỏ tới); mục ảnh đổi từ thẻ sang giỏ, cùng ảnh.
+- **Khoá giỏ `tray_grass_hills`** là khoá thẻ cũ; mục ảnh đổi từ thẻ sang giỏ (29/11). Từ SK-114 F2 (01/12) giỏ có ảnh mới (đồi cỏ khô); từ `hill` và thẻ bẫy bài 3 giữ ảnh đồi cỏ xanh cũ, không trỏ khoá này nữa.
 - **Khởi động:** w1 → `nui-song-va-bien/dat-lien-va-bien` (id có sẵn ở frontmatter bài 1); w2 → `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (đã có id).
 - **Thẻ thưởng:** `fansipan_card`, bộ `landforms`.
 - **Từ EN có thể ngoài Starters/Movers:** steep, peak, rounder, tallest, Fansipan, chilly, kites, hilltops, straw, grassy. Nghe thử giọng EN đọc "Fansipan", "Sa Pa"; giọng VI đọc "Phan Xi Păng", "thoai thoải", "dốc đứng".

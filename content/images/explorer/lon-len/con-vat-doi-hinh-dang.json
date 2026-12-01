@@ -289,8 +289,20 @@
       "note": "SK-071/SK-079 (designer 29/11): chép mục `q4.q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
     },
     "tray.tray_butterfly": {
-      "same_as": "tray.tray_butterfly",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Butterfly_Feeding_on_Nectar_(44575670234).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Butterfly_Feeding_on_Nectar_%2844575670234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Butterfly Feeding on Nectar (44575670234)",
+      "author": "John Brighenti from Rockville, MD, United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1002,
+        "top": 0.0656,
+        "width": 0.5597,
+        "height": 0.8389
+      },
+      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. · SK-114 F1 (designer 01/12): hình gốc chuyển từ tray.tray_butterfly (thẻ Chơi bỏ) sang q4.q4_butterfly; cùng ảnh, cùng crop. · SK-114 vòng 2 (designer 01/12): giữ crop vuông 1:1 ở đây (trước same_as q4.q4_butterfly của goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan, mục đó đổi sang 5:2)."
     },
     "tray.tray_piglets": {
       "same_as": "learn.explore.explore_piglets",

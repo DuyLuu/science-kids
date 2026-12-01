@@ -308,10 +308,11 @@ group: tray_day
 image.brief: [ảnh] Ba bạn nhỏ đi bộ trên đường làng ban ngày, chụp từ phía sau, không thấy mặt, trời sáng; không chữ trên áo, không biển hiệu, không logo. Ảnh ngang có khoảng trống (thẻ Chơi vuông, thẻ ba lựa chọn 5:2 câu q4). Ảnh đang dùng (01/12, SK-111): Gadjoboy, CC BY 2.0, Commons. Từ khoá tìm ảnh (EN): children walking village road from behind; kids walking back view daytime
 image.alt.en: Children walking outside, from behind
 image.alt.vi: Các bạn nhỏ đi bộ ngoài trời, nhìn từ phía sau
-feedback.en: Look! Is the sky bright here?
-feedback.vi: Em nhìn xem, trời ở đây có sáng không?
+feedback.en: Look! They wear hats for the sun.
+feedback.vi: Em nhìn xem, các bạn đội mũ che nắng.
+> SK-114 F6 (content-editor 01/12, nháp AI): `feedback` cũ "Look! Is the sky bright here?" · "Em nhìn xem, trời ở đây có sáng không?" bảo bé nhìn trời, mà ảnh SK-111 (crop vuông ba bạn và mặt đường) không thấy trời. Câu mới chỉ vào điều có trong ảnh: ba bạn đội mũ rơm (ghi chú designer ở mục ảnh `tray.tray_school`). Bảy từ EN; không chữ "day", "awake", "ngày", "thức" của tên giỏ. Designer xem lại ảnh: nếu thấy rõ bóng người trên mặt đường thì câu thay được "Look at their shadows on the road." · "Em nhìn bóng các bạn trên mặt đường nhé." (báo content-editor). **Cần clip mới** `feedback` EN và VI.
 > Lượt 3 (designer 20/11): ảnh trẻ đeo cặp hợp giấy phép đều có chữ trên cặp; ảnh đang dùng là nhóm trẻ đi bộ ban ngày cùng người lớn, không cặp. Nhãn đổi từ "Going to school" · "Bạn nhỏ đi học" sang "Walking by day" · "Đi bộ ban ngày"; `alt` theo đề xuất designer.
-> SK-111 T1 (designer 01/12): ảnh đổi thành ba bạn nhỏ đi bộ trên đường làng, nhìn từ sau (Gadjoboy, CC BY 2.0, Commons), không còn người lớn; vẫn ban ngày, không thấy mặt. Nhãn, `alt`, `feedback` giữ nguyên vì vẫn đúng ảnh mới.
+> SK-111 T1 (designer 01/12): ảnh đổi thành ba bạn nhỏ đi bộ trên đường làng, nhìn từ sau (Gadjoboy, CC BY 2.0, Commons), không còn người lớn; vẫn ban ngày, không thấy mặt. Nhãn, `alt` giữ nguyên vì vẫn đúng ảnh mới; `feedback` đổi ở SK-114 F6 (dòng `>` trên).
 > SK-071 (29/11): nhãn đổi từ "Walking by day" · "Đi bộ ban ngày" sang "Walking outside" · "Đi bộ ngoài trời" (đúng chữ lựa chọn câu q4), vì nhãn cũ có "by day" · "ban ngày" của tên giỏ: app đọc nhãn khi bé nhấc thẻ, nghe như nói luôn đáp án. Sinh lại clip nhãn EN và VI. `alt` (hình gốc, thẻ và câu q4) cũng bỏ "daytime" · "ban ngày" (SK-054: VoiceOver đọc `alt`): "Children walking outside, from behind" · "Các bạn nhỏ đi bộ ngoài trời, nhìn từ phía sau"; designer sửa `alt` trong mục ảnh `tray.tray_school`.
 > `feedback` sáu tới tám từ EN, không chứa chữ của tên giỏ đúng ở EN lẫn VI (thẻ giỏ đêm không có "awake", "night", "thức", "đêm"; thẻ giỏ ngày không có "awake", "day", "thức", "ngày"). Ở chế độ từng giỏ một, chỉ ba thẻ giỏ đêm có thể bị từ chối (lúc giỏ ngày mở); câu của ba thẻ giỏ ngày dùng khi chế độ khác cần.
 

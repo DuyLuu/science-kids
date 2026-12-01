@@ -376,21 +376,20 @@
       "note": "Chép mục da-va-dat/vo-trai-dat tray.tray_deep_ocean (cần khung cắt riêng). Crop 5:2 biển khơi và chân trời."
     },
     "q5.q5_here": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "50fafe28-ce1e-4cf1-a5a7-db7d8654e83b",
-      "source_url": "https://www.flickr.com/photos/85675121@N04/7848767300",
-      "file_url": "https://live.staticflickr.com/8304/7848767300_609fb198f4_b.jpg",
-      "title": "Qui Nhon Beach",
-      "author": "Loi Nguyen Duc",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koh Mak (island), Thailand, Palm trees on the beach",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0,
-        "top": 0.4001,
-        "width": 1,
-        "height": 0.5997
+        "left": 0.0,
+        "top": 0.55,
+        "width": 0.75,
+        "height": 0.45
       },
-      "note": "Chép mục nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop 5:2 dải cát và mép nước."
+      "note": "SK-114 F8 (designer 01/12): thay ảnh Openverse/Flickr \"Qui Nhon Beach\" (file ghi \"Loi Nguyen Duc\" = tên thật trên trang Flickr, Openverse ghi \"Nguyen Duc Loi\" = username, fetch cảnh báo lệch tác giả) bằng ảnh mới của mục gốc Explorer nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (SK-111 C; Commons, tác giả rõ, kiểm lại khi fetch). Chép mục vì same_as không sang nhóm tuổi khác. Crop lựa chọn 5:2: dải nước, ghềnh đá và bãi cát; mép phải dừng ở x 0,75 (bỏ người rất nhỏ ở xa)."
     },
     "q5.q5_river": {
       "same_as": "w1.w1_river",

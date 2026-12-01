@@ -273,10 +273,11 @@ image.alt.vi: Con vịt đứng trên bãi cỏ
 label.en: Fish
 label.vi: Cá
 color: cham
-image.brief: Dùng lại hình `q4_fish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): small fish shallow water sand
-image.alt.en: Small fish swimming in shallow water
-image.alt.vi: Mấy con cá nhỏ bơi trong nước nông
-> Đàn cá nhỏ (Openverse/Flickr, CC BY 2.0), khác loài với cá chép, cá rô đồng. Ảnh `q4_fish` bài 1 cắt 5:2; mục chọn ảnh của giỏ chép bản cắt vuông có sẵn (`cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay` `tray.tray_fish`, designer 18/11).
+image.brief: Dùng lại hình `tray_clownfish` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): clownfish anemone
+image.alt.en: A clownfish in an anemone
+image.alt.vi: Cá hề trong hải quỳ
+> SK-114 F7 (designer 01/12; content-editor sửa brief, `alt` vòng 2, nháp AI; pm chốt điểm 7): ảnh giỏ "Fish" nay là một con cá hề to trong hải quỳ (Public domain), thấy vây, đuôi; ảnh cũ đàn cá nhỏ trên cát (gốc 1023 px) cá quá nhỏ, không crop chặt được. Cá hề khác loài với cá chép, cá rô đồng (hai thẻ giỏ này), nên giỏ vẫn là "cá" chung, không trùng thẻ. `alt` chép đúng `alt` hình gốc ở *Những nơi sống trên Trái Đất* bài 5. Nhãn giỏ "Fish" · "Cá" giữ; không clip mới (`alt` là chữ VoiceOver).
+> *(Lịch sử)* tới 01/12: đàn cá nhỏ (Openverse/Flickr, CC BY 2.0), dùng lại `q4_fish` của bài 1, `alt` "Small fish swimming in shallow water" · "Mấy con cá nhỏ bơi trong nước nông".
 
 #### group tray_soft
 label.en: Soft body
@@ -694,7 +695,7 @@ image.alt.vi: Con bạch tuộc dưới biển
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
   | --- | --- | --- | --- |
   | `explore_soft` bạch tuộc | ô Học, thẻ Chơi `tray_octopus` (29/11; trước là giỏ "Soft body"), thẻ thưởng | 3 | 0 |
-  | (29/11) ảnh mực `tray_soft` · vịt `tray_bird` · đàn cá nhỏ `tray_fish` · chim cánh cụt, chim sẻ, cá chép, cá rô đồng (thẻ) | một chỗ mỗi ảnh trong bài | 1 | 0 |
+  | (29/11; giỏ "Fish" đổi sang cá hề `noi-song-tren-trai-dat/bien-va-dai-duong` `tray_clownfish` ngày 01/12, SK-114 F7) ảnh mực `tray_soft` · vịt `tray_bird` · cá hề `tray_fish` · chim cánh cụt, chim sẻ, cá chép, cá rô đồng (thẻ) | một chỗ mỗi ảnh trong bài | 1 | 0 |
   | ảnh mới `q1_octopus` bạch tuộc len khe đá | q1_octopus, q5_octopus, từ `octopus` | 3 | 2 (q1 đáp án "thân mềm"; q5 lựa chọn sai của "có xương sống") |
   | `explore_spiny` sao biển | ô Học, q6 (giỏ "Spiny skin" bỏ 29/11) | 2 | 1 |
   | ảnh mới `q3_starfish` sao biển khác màu | q3_starfish, q5_starfish, từ `starfish` | 3 | 2 (q3 "thân đầy lỗ"; q5 "có xương sống") |

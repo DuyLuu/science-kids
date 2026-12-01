@@ -2290,6 +2290,25 @@
           ],
           "chosen_at": "2026-11-17T18:08:12.539Z"
         },
+        "Chim cánh cụt bơi giỏi, nhưng vẫn là chim.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim cánh cục bơi giỏi nhưng vẫn là chim",
+            "chim cánh cục bơi giỏi nhưng vẫn là chim"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-01T13:12:10.813Z"
+        },
         "Chim cánh cụt hoàng đế nằm sấp, trượt bụng trên băng.": {
           "variant": 2,
           "flags_before": [
@@ -3031,6 +3050,25 @@
             4
           ],
           "chosen_at": "2026-11-24T18:06:46.502Z"
+        },
+        "Chó con": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chó con",
+            "chó con"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-01T13:12:10.809Z"
         },
         "Chó con học được nhiều điều khi chơi với nhau.": {
           "variant": 2,
@@ -5100,6 +5138,25 @@
           ],
           "chosen_at": "2026-11-12T09:13:38.848Z"
         },
+        "Con voi to nhất. Em tìm con nhỏ nhất nhé.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con voi to nhất em tìm con nhỏ nhất nhé",
+            "con voi to nhất em tìm con nhỏ nhất nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-01T13:12:10.807Z"
+        },
         "Con voọc": {
           "variant": 0,
           "flags_before": [
@@ -6619,6 +6676,27 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.848Z"
+        },
+        "Cá vàng có vảy, không có lông.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cá vàng có vẫy không có lông",
+            "cá vàng có vẫy không có lông"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-01T13:12:10.809Z"
         },
         "Cá ở suối xiết phải bơi ngược … mạnh.": {
           "variant": 1,
@@ -11561,6 +11639,25 @@
             4
           ],
           "chosen_at": "2026-11-12T09:13:38.789Z"
+        },
+        "Dơi treo mình được trên một cành cây mảnh.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dơi treo mình được trên một cành cây mảnh",
+            "dơi treo mình được trên một cành cây mảnh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-01T13:12:10.805Z"
         },
         "Dưa hấu mọc trên cát, nhưng không giữ cát lại.": {
           "variant": 1,
@@ -17444,6 +17541,25 @@
             4
           ],
           "chosen_at": "2026-11-12T09:13:38.849Z"
+        },
+        "Em xếp từ con nhỏ tới con to nhé.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em xếp từ con nhỏ tới con to nhé",
+            "em xếp từ con nhỏ tới con to nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-01T13:12:10.798Z"
         },
         "Em xếp được vật sống và vật không sống.": {
           "variant": 0,
@@ -25774,6 +25890,25 @@
             4
           ],
           "chosen_at": "2026-11-18T20:03:42.050Z"
+        },
+        "Mèo ngồi gọn được trong lòng em.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo ngồi gọn được trong lòng em",
+            "mèo ngồi gọn được trong lòng em"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-01T13:12:10.807Z"
         },
         "Mèo nằm ở đó thấy thế nào nhỉ?": {
           "variant": 2,
@@ -59707,6 +59842,25 @@
             4
           ],
           "chosen_at": "2026-11-29T19:50:22.640Z"
+        },
+        "Đúng rồi! Dơi có cánh. Dơi là động vật có vú.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi dơi có cánh dơi là động vật có vú",
+            "đúng rồi dơi có cánh dơi là động vật có vú"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-01T13:12:10.811Z"
         },
         "Đúng rồi! Dương xỉ mọc tốt ở chỗ râm, mát và ẩm.": {
           "variant": 1,

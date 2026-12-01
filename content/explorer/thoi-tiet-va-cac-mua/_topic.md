@@ -446,7 +446,7 @@ Hình của chủ đề khác (đã mở file chọn ảnh và file bài nguồn
 | Hình gốc | Nội dung, `alt` gốc · ghi chú | Dùng ở |
 | --- | --- | --- |
 | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` | hàng rào tre trước khu vườn; "A bamboo fence in a garden" · "Hàng rào tre trước khu vườn" | hình câu hỏi mọi câu `single_choice` (Khởi động, Quiz) và mọi câu `order_sequence` của sáu bài |
-| `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1_hat` | nón lá nhìn từ trên xuống (ảnh trang gốc ghi "Nón lá đồ chơi": designer kiểm cỡ, nếu trông như đồ chơi thì báo để tìm ảnh nón lá thật); "A conical hat" · "Chiếc nón lá" | 1 (tray_hat); 2 (q4_hat); 3 (tray_hat); 4 (w1_hat, tray_hat); 6 (tray_hat) |
+| `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1_hat` | nhiều chiếc nón lá treo thành hàng trên dây đỏ (ảnh "Nón lá đồ chơi"; designer không tìm được ảnh một chiếc nón hợp lệ, SK-114); "Conical hats hanging in rows" · "Những chiếc nón lá treo thành hàng" (SK-114 vòng 3, mọi chỗ). Nhãn: thẻ giỏ `tray_hat` số nhiều "Conical hats"; lựa chọn câu hỏi giữ "conical hat" (câu so từng món đồ), trừ *Gọi tên* 01 `w1_hat` "conical hats" | 1 (tray_hat); 2 (q4_hat); 3 (tray_hat); 4 (w1_hat, tray_hat); 6 (q1_hat) |
 | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1_lotus` | bông sen hồng trên mặt ao; "A lotus flower on a pond" · "Bông hoa sen trên mặt ao" | 2 (tray_lotus, q1_lotus, từ `flower`); 5 (q3_lotus) |
 | `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` `tray_penguin` | chim cánh cụt đứng trên tảng đá; "A penguin on a rock" · "Chim cánh cụt đứng trên tảng đá" | 1 (w2) |
 | `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q1` | ao làng có bèo; "A pond in a village" · "Cái ao ở làng quê" | 2 (w2_pond; hình câu q2 từ 26/11) |

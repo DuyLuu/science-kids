@@ -490,7 +490,7 @@ label.en: beach
 label.vi: bãi biển
 image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
 image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 
 #### item q4_mountain
 label.en: mountain

@@ -97,22 +97,6 @@
       "same_as": "learn.explore.explore_big_small",
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
-    "tray.tray_snake": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Philippines_Bronzeback_imported_from_iNaturalist_photo_286087609_on_18_February_2024.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Philippines_Bronzeback_imported_from_iNaturalist_photo_286087609_on_18_February_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Philippines Bronzeback imported from iNaturalist photo 286087609 on 18 February 2024",
-      "author": "(c) Kai Squires, some rights reserved (CC BY)",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.1996,
-        "top": 0.0,
-        "width": 0.7508,
-        "height": 1.0
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. Tách khỏi same_as q5 (bài goi-ten-va-nhom-dong-vat/chim-va-bo-sat) vì khung khác tỉ lệ."
-    },
     "tray.tray_stool": {
       "source": "Openverse/Flickr",
       "source_url": "https://www.flickr.com/photos/127283891@N07/55457069064",
@@ -146,22 +130,6 @@
         "height": 0.9445
       }
     },
-    "tray.tray_carp": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%BF.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%D0%9A%D0%B0%D1%80%D0%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A carp swimming",
-      "author": "Роман АлексеевичЕ",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.2488,
-        "top": 0.0,
-        "width": 0.5625,
-        "height": 1.0
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. Tách khỏi same_as explore_fish (bài goi-ten-va-nhom-dong-vat/ca-va-luong-cu) vì khung khác tỉ lệ."
-    },
     "tray.tray_cat": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
@@ -193,38 +161,6 @@
         "height": 1.0
       },
       "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_egret": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Little_egret_(Egretta_garzetta)_in_flight.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Little_egret_%28Egretta_garzetta%29_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A little egret in flight",
-      "author": "Hobbyfotowiki",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Chép mục gốc `tray_egret` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.1176,
-        "top": 0.0,
-        "width": 0.6648,
-        "height": 1.0
-      }
-    },
-    "tray.tray_frog": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
-      "author": "Thomas Brown",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Chép mục gốc `q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.166,
-        "top": 0.0,
-        "width": 0.668,
-        "height": 1.0
-      }
     },
     "q1": {
       "same_as": "w1",
@@ -276,25 +212,10 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "note": "Chép mục gốc `w1` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
     },
-    "q4.q4_buffalo": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:BUFFALO159.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/BUFFALO159.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "BUFFALO159",
-      "author": "Da",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
-      "crop": {
-        "left": 0.1268,
-        "top": 0.0,
-        "width": 0.6664,
-        "height": 1.0
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_plants (bài goi-ten-va-nhom-dong-vat/con-vat-an-gi) vì khung khác tỉ lệ."
-    },
     "q4.q4_penguin": {
-      "same_as": "tray_penguin",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+      "same_as": "q6.q6_penguin",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+      "note": "SK-114 vòng 2 (designer 01/12): đổi từ tray_penguin (1:1) sang crop 5:2 có sẵn: con chim cánh cụt cao 0,56 ảnh, khung 5:2 tối đa 0,53, nên mép trên chạm đỉnh đầu (mỏ, mắt, chân đủ)."
     },
     "q5": {
       "same_as": "q1",
@@ -490,46 +411,6 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung sticker Thưởng 1:1, con vật nằm trọn trong khung."
     },
-    "tray.tray_none": {
-      "same_as": "tray.tray_dolphin",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
-    },
-    "tray.tray_two": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tierpark_Walldorf_Laufente_1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tierpark_Walldorf_Laufente_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tierpark Walldorf Laufente 1",
-      "author": "R. J. Mathar",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.09,
-        "top": 0.05,
-        "width": 0.709,
-        "height": 0.85
-      },
-      "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'Two legs'. Cùng ảnh w1.w1_duck bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha, cắt riêng (crop 5:2 của w1_duck mất chân): khung ~5:4 như giỏ ~93×74, cả con vịt, thấy rõ hai chân và hai bàn chân cam trên cỏ. Thay vẹt yến phụng (chỉ thấy một chân)."
-    },
-    "tray.tray_four": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_lying_on_the_floor_(2008).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jack_Russell_Terrier_lying_on_the_floor_%282008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Jack Russell Terrier lying on the floor (2008)",
-      "author": "JazTan",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.03,
-        "top": 0.0,
-        "width": 0.97,
-        "height": 1.0
-      },
-      "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'Four legs'. Cùng ảnh learn.explore.explore_pets bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha (trỏ thẳng ảnh gốc, không qua explore_special). Không cắt vuông được: chó nằm duỗi ngang, cắt vuông mất chân trước hoặc chân sau; giữ gần trọn ảnh 4:3 (~1,29:1, gần khung giỏ ~93×74), thấy đủ bốn chân (chân trước trái duỗi, chân trước phải gập, hai chân sau). Thay hai con voi dưới nước."
-    },
-    "q4.q4_perch": {
-      "same_as": "tray.tray_perch",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
-    },
     "q1.q1_wings": {
       "same_as": "w1.w1_duck",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
@@ -569,6 +450,64 @@
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "note": "designer 29/11 đêm (SK-082 E2b): chép mục `tray.tray_sparrow` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `tray_sparrow`)."
+    },
+    "arrange.arrange_snake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Philippines_Bronzeback_imported_from_iNaturalist_photo_286087609_on_18_February_2024.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Philippines_Bronzeback_imported_from_iNaturalist_photo_286087609_on_18_February_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Philippines Bronzeback imported from iNaturalist photo 286087609 on 18 February 2024",
+      "author": "(c) Kai Squires, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1996,
+        "top": 0.0,
+        "width": 0.7508,
+        "height": 1.0
+      },
+      "note": "SK-114 F1 (designer 01/12): thẻ axis số chân, ô 1 (không chân). Chép mục tray.tray_snake (crop vuông, cả con rắn trên lá)."
+    },
+    "arrange.arrange_duck": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tierpark_Walldorf_Laufente_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tierpark_Walldorf_Laufente_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tierpark Walldorf Laufente 1",
+      "author": "R. J. Mathar",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1555,
+        "top": 0.0,
+        "width": 0.599,
+        "height": 0.8978
+      },
+      "note": "SK-114 F1 (designer 01/12): thẻ axis số chân, ô 2 (hai chân). Cùng ảnh w1.w1_duck bài con-vat-nuoi-trong-nha, crop vuông: cả con vịt, thấy rõ hai chân và hai bàn chân cam (gà mái Chicken Posing cắt vuông chỉ rõ một chân)."
+    },
+    "arrange.arrange_dog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_puppy_standing.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Golden_Retriever_puppy_standing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Golden Retriever puppy standing",
+      "author": "Scott",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-114 F1 (designer 01/12): thẻ axis số chân, ô 3 (bốn chân). Chép mục learn.explore.explore_grow bài lon-len/vat-song-nao-cung-co-vong-doi (crop vuông): chó con đứng trên cỏ, thấy đủ bốn chân (ảnh chó nằm cắt vuông mất chân)."
+    },
+    "q4.q4_bat": {
+      "same_as": "q5.q5_bat",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+      "note": "SK-114 vòng 2 (designer 01/12): ảnh dơi treo tray_bat là ảnh dọc, cánh khép: khung 5:2 chỉ lấy được một dải ngang thân, không thấy cánh da. Dùng ảnh dơi quả Seychelles đang bay, dang cánh (q5_bat bài hai), crop 5:2 có sẵn. Content-editor sửa brief và alt."
+    },
+    "q4.q4_egret": {
+      "same_as": "q5.q5_egret",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+      "note": "SK-114 vòng 2 (designer 01/12): cò trắng đang bay (cùng ảnh explore_wings bài này), crop 5:2 có sẵn."
     }
   }
 }
