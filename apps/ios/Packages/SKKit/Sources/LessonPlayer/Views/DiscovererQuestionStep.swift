@@ -101,7 +101,13 @@ struct DiscovererQuestionStep: View {
     /// arrange_board: the bank card lifted (tap a card, then a place).
     @State private var arrangeSelected: String?
     @Environment(\.speechPlayer) private var speech
-    @Environment(\.layoutMetrics) private var metrics
+    @Environment(\.layoutMetrics) private var screenMetrics
+    /// The screen's metrics; on iPad (SK-112 D) inside the content zone, where the answers are:
+    /// this step reads the environment above `IPadZonesStack`, so the zone's width is set here
+    /// (grids and label widths size themselves to `contentWidth`).
+    private var metrics: LayoutMetrics {
+        screenMetrics.ipadZones == nil ? screenMetrics : screenMetrics.inZone(width: screenMetrics.ipadContentWidth)
+    }
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @Environment(\.ageGroup) private var ageGroup
     @ReducedMotion private var reduced
@@ -112,6 +118,8 @@ struct DiscovererQuestionStep: View {
     private var tried: [String] { triedKeys(tries) }
     private var count: Int { phase == .warmup ? session.warmupItems.count : session.quizItems.count }
     private var isEditing: Bool { naming == nil && !status.isDone }
+    /// The phone's room for the selected ring; none in an iPad zone (SK-112 T11, D).
+    private var trailingInset: CGFloat { metrics.ipadZones == nil ? metrics.gridTrailingInset : 0 }
 
     /// Where the screen scrolls after a try: the slip after a wrong try with a try left, the
     /// bottom of the answers once done, so the result sheet never hides the card with the name.
@@ -127,6 +135,21 @@ struct DiscovererQuestionStep: View {
     }
 
     var body: some View {
+        Group {
+            if let zones = metrics.ipadZones {
+                ipadBody(zones)
+            } else {
+                phoneBody
+            }
+        }
+        .task(id: naming) {
+            guard naming != nil else { return }
+            try? await Task.sleep(for: ExplorerMetrics.nameBeat)
+            if !Task.isCancelled { naming = nil }
+        }
+    }
+
+    private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             ScrollViewReader { proxy in
             VStack(alignment: .leading, spacing: LessonMetrics.gap) {
@@ -163,10 +186,120 @@ struct DiscovererQuestionStep: View {
             }
         }
         .safeAreaInset(edge: .bottom, spacing: 0) { bottom }
-        .task(id: naming) {
-            guard naming != nil else { return }
-            try? await Task.sleep(for: ExplorerMetrics.nameBeat)
-            if !Task.isCancelled { naming = nil }
+    }
+
+    // MARK: iPad (SK-112 D)
+
+    /// SK-112 D (canvas `iPad-Quiz-*`, `iPad-QuizResult-*`, `iPad-Warmup-*`): the question in the
+    /// words zone (mascot and bubble, or Na's line; the Khởi động tag; the hint once opened), the
+    /// pictures and answers in the content zone, the dock at its bottom (the check button, the
+    /// slip after a wrong try, then the result sheet in the same place). Turning the iPad only
+    /// changes the zones' `AnyLayout`: picks, placed words and the open hint stay.
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        IPadQuestionScreen(zones: zones) {
+            IPadQuizHeader(
+                session: session, count: count, current: index + (status.isDone && naming == nil ? 1 : 0),
+                closeLabel: phase == .warmup ? "lesson.back" : "lesson.quiz.close", onClose: onClose
+            )
+            .reveal(order: 0)
+        } lead: {
+            ipadQuestion(zones).reveal(order: 1)
+            if phase == .warmup {
+                PaperTag(Text("lesson.warmup.tag"), style: .cut(fill: Tokens.Palette.cham, eyebrow: true))
+                    .accessibilityIdentifier("lesson.warmup.tag")
+                    .reveal(order: 1)
+            }
+            hintSlip
+        } content: {
+            ipadQuestionPicture(zones)
+            if case .fillBlankBank(let fill) = item.answer {
+                FillBlankSentence(fill: fill, filled: blankKeys(fill), mode: mode, showsSecond: false, state: blankState)
+                    .padding(EdgeInsets(top: Tokens.Space.s16, leading: Tokens.Space.s20, bottom: Tokens.Space.s16, trailing: Tokens.Space.s20))
+                    .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.discoverer)
+                    .reveal(order: 2)
+            }
+            answers
+        } dock: {
+            ipadDock
+        }
+    }
+
+    /// The question in the words zone: Na's line (her face, the bubble, the speaker, the bulb
+    /// under it), else the mascot with the printed question (`lesson.prompt`; a fill's sentence is
+    /// in the content zone and keeps that id, so its instruction is `lesson.question`).
+    @ViewBuilder private func ipadQuestion(_ zones: LayoutMetrics.IPadZones) -> some View {
+        switch item.answer {
+        case .trueFalse(let tf) where tf.statement != nil:
+            SpeakerLine(statement: tf.statement!, speaker: tf.speaker, mode: mode, listen: session.questionUtterance(item)) {
+                hintButton
+            }
+        default:
+            let fill: Bool = if case .fillBlankBank = item.answer { true } else { false }
+            IPadQuestionBubble(zones: zones, mood: ExplorerMood.of(status: status, naming: naming != nil)) {
+                Text(verbatim: mode.sentence(item.prompt))
+                    .typography(Tokens.Typography.itemTitle)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, DiscovererMetrics.promptTopInset)
+                    .accessibilityAddTraits(.isHeader)
+                    .accessibilityIdentifier(fill ? "lesson.question" : "lesson.prompt")
+            } buttons: {
+                hintButton
+                ListenButton(session.questionUtterance(item), label: "lesson.listen.question")
+            }
+        }
+    }
+
+    /// The question's picture at the top of the content zone (the same rule as the phone,
+    /// `QuestionPicture.discoverer`; Na's picture too), at the iPad's sizes, not scaled.
+    @ViewBuilder private func ipadQuestionPicture(_ zones: LayoutMetrics.IPadZones) -> some View {
+        if let image = item.image {
+            let height: CGFloat? = switch (item.answer, QuestionPicture.discoverer(item.answer)) {
+            case (.fillBlankBank, _): nil
+            case (.trueFalse, _), (_, .photo?): IPadQuizMetrics.photo(zones, trueFalse: true)
+            case (_, .withCards?): IPadQuizMetrics.photo(zones, trueFalse: false)
+            case (_, .chart?): DiscovererMetrics.questionPictureChart
+            default: nil
+            }
+            if let height {
+                ContentPicture(image: image, color: nil, size: height - 2 * Tokens.Space.s8, box: .fillWidth)
+                    .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.discoverer, style: .continuous))
+                    .padding(Tokens.Space.s8)
+                    .frame(maxWidth: .infinity)
+                    .frame(height: height)
+                    .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.discoverer)
+                    .reveal(order: 2)
+            }
+        }
+    }
+
+    /// The dock (quyết định 4): done → the result sheet; else the slip after a wrong try (with a
+    /// try left) and the check button where the question has one, at the bottom right.
+    @ViewBuilder private var ipadDock: some View {
+        if case .done(let correct, _, let last) = status, naming == nil {
+            IPadResultSheet(
+                correct: correct,
+                xp: session.xpEarned(by: item, in: phase),
+                lines: LessonSession.resultLines(item, correct: correct, last: last),
+                mode: mode,
+                listen: session.resultUtterance(item, status: status) ?? Utterance(id: "result", clips: []),
+                nextLabel: nextLabel,
+                action: session.advance
+            )
+        } else {
+            HStack(alignment: .bottom, spacing: Tokens.Space.s16) {
+                if case .retry = status, naming == nil, showsRetrySlip {
+                    FeedbackSlip(
+                        line: retryLine, mode: mode,
+                        listen: session.resultUtterance(item, status: status) ?? Utterance(id: "retry", clips: [])
+                    )
+                    .frame(maxWidth: .infinity)
+                } else {
+                    Spacer(minLength: 0)
+                }
+                if hasCheckButton {
+                    checkButton.frame(width: Tokens.Layout.Ipad.primaryButtonWidth)
+                }
+            }
         }
     }
 
@@ -283,7 +416,7 @@ struct DiscovererQuestionStep: View {
             .frame(maxWidth: .infinity)
             .frame(height: height)
             .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.discoverer)
-            .padding(.trailing, metrics.gridTrailingInset)
+            .padding(.trailing, trailingInset)
     }
 
     // MARK: Answers
@@ -448,7 +581,7 @@ struct DiscovererQuestionStep: View {
         }
         .padding(Tokens.Space.s14)
         .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.discoverer)
-        .padding(.trailing, metrics.gridTrailingInset)
+        .padding(.trailing, trailingInset)
         .accessibilityElement(children: .contain)
         .accessibilityLabel(Text(verbatim: chart.chart.title.map { mode.sentence($0) } ?? ""))
     }
@@ -499,6 +632,32 @@ struct DiscovererQuestionStep: View {
     /// Picture cards. iPhone: up to three one under the other, four or more in a 2 × 2 grid
     /// (always the grid for multi choice); iPad (regular): up to three in a row, else the grid.
     @ViewBuilder private func choiceCards(_ options: [QuizItem.ChoiceOption], multiple: Bool) -> some View {
+        if let zones = metrics.ipadZones {
+            ipadChoiceCards(options, multiple: multiple, zones: zones)
+        } else {
+            phoneChoiceCards(options, multiple: multiple)
+        }
+    }
+
+    /// SK-112 D (quyết định 2): up to four choices in one row, 5–6 in 3 × 2, 7–8 in 4 × 2, cells
+    /// at most the token's size (`IPadChoiceGrid`); text-only choices in two columns.
+    private func ipadChoiceCards(_ options: [QuizItem.ChoiceOption], multiple: Bool, zones: LayoutMetrics.IPadZones) -> some View {
+        let pictures = options.contains { $0.image != nil }
+        let grid = pictures
+            ? IPadChoiceGrid.pictures(count: options.count, zones: zones, zoneWidth: metrics.contentWidth, explorer: false)
+            : IPadChoiceGrid.texts(count: options.count, zoneWidth: metrics.contentWidth)
+        return IPadGridLayout(grid: grid) {
+            ForEach(Array(options.enumerated()), id: \.element.key) { offset, option in
+                choiceCard(option, height: grid.cell.height, multiple: multiple, order: offset, count: options.count, cellWidth: grid.cell.width)
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.bottom, Tokens.Space.s6)
+        .accessibilityElement(children: .contain)
+        .accessibilityLabel(Text("lesson.explorer.choices"))
+    }
+
+    @ViewBuilder private func phoneChoiceCards(_ options: [QuizItem.ChoiceOption], multiple: Bool) -> some View {
         let grid = LabelWidths.choiceIsGrid(count: options.count, multiple: multiple)
         let height: CGFloat = {
             if grid { return metrics.isRegular ? DiscovererMetrics.gridCardHeightRegular : DiscovererMetrics.gridCardHeight }
@@ -523,13 +682,14 @@ struct DiscovererQuestionStep: View {
                 }
             }
         }
-        .padding(.trailing, metrics.gridTrailingInset)
+        .padding(.trailing, trailingInset)
         .padding(.bottom, Tokens.Space.s6)
         .accessibilityElement(children: .contain)
         .accessibilityLabel(Text("lesson.explorer.choices"))
     }
 
-    private func choiceCard(_ option: QuizItem.ChoiceOption, height: CGFloat, multiple: Bool, order: Int, count: Int) -> some View {
+    /// `cellWidth`: the iPad grid's cell (the label widths follow it, not the phone's rules).
+    private func choiceCard(_ option: QuizItem.ChoiceOption, height: CGFloat, multiple: Bool, order: Int, count: Int, cellWidth: CGFloat? = nil) -> some View {
         let look = multiple ? multiLook(option) : ExplorerCardLook.of(key: option.key, tried: tried, isCorrect: option.correct, status: status, naming: naming)
         let showsName = option.image == nil || look == .right || look == .answer
         return Button {
@@ -544,7 +704,7 @@ struct DiscovererQuestionStep: View {
                     // SK-047 (tester 16/11): never cut, never broken inside a word.
                     WordFitText(
                         mode.sentence(option.label), style: Tokens.Typography.title,
-                        width: LabelWidths.choiceText(count: count, multiple: multiple, metrics: metrics),
+                        width: cellWidth.map { max($0 - 2 * Tokens.Space.s10, 0) } ?? LabelWidths.choiceText(count: count, multiple: multiple, metrics: metrics),
                         maxLines: LabelWidths.choiceTextLines, fixedBox: false
                     )
                     .padding(Tokens.Space.s10)
@@ -552,7 +712,8 @@ struct DiscovererQuestionStep: View {
             }
             .overlay(alignment: .bottomLeading) {
                 if showsName, option.image != nil {
-                    NameLabel(text: mode.sentence(option.label), width: LabelWidths.nameLabelText(count: count, multiple: multiple, metrics: metrics))
+                    NameLabel(text: mode.sentence(option.label), width: cellWidth.map { max($0 - 2 * Tokens.Space.s12 - 2 * Tokens.Space.s8, 0) }
+                                ?? LabelWidths.nameLabelText(count: count, multiple: multiple, metrics: metrics))
                         .padding(Tokens.Space.s12)
                         .motion(Tokens.Motion.Preset.lay)
                         .accessibilityHidden(true)
@@ -642,7 +803,7 @@ struct DiscovererQuestionStep: View {
                 .reveal(order: 3 + (value ? 0 : 1), step: Tokens.Motion.Stagger.stepDense)
             }
         }
-        .padding(.trailing, metrics.gridTrailingInset)
+        .padding(.trailing, trailingInset)
         .padding(.bottom, Tokens.Space.s6)
     }
 
@@ -716,7 +877,7 @@ struct DiscovererQuestionStep: View {
                 .reveal(order: 3 + offset, step: Tokens.Motion.Stagger.stepDense)
             }
         }
-        .padding(.trailing, metrics.gridTrailingInset)
+        .padding(.trailing, trailingInset)
         .padding(.bottom, Tokens.Space.s6)
     }
 
@@ -776,21 +937,31 @@ struct DiscovererQuestionStep: View {
                 nextLabel: nextLabel,
                 action: session.advance
             )
-        } else if case .arrangeBoard = item.answer {
-            BottomBar {
-                ArrowButton(label: "lesson.arrange.a11y.check", action: arrangeCheck)
-                    .disabled(!arrangeFull || !isEditing)
-                    .accessibilityHint(arrangeFull ? Text(verbatim: "") : Text("lesson.arrange.a11y.fill_first", bundle: .main))
-                    .accessibilityIdentifier("lesson.arrange.check")
+        } else if hasCheckButton {
+            BottomBar { checkButton }
+        }
+    }
+
+    /// multi choice ("Xong") and `arrange_board` are checked with the arrow; the rest answer on a tap.
+    private var hasCheckButton: Bool {
+        switch item.answer {
+        case .arrangeBoard, .multiChoice: true
+        default: false
+        }
+    }
+
+    @ViewBuilder private var checkButton: some View {
+        if case .arrangeBoard = item.answer {
+            ArrowButton(label: "lesson.arrange.a11y.check", action: arrangeCheck)
+                .disabled(!arrangeFull || !isEditing)
+                .accessibilityHint(arrangeFull ? Text(verbatim: "") : Text("lesson.arrange.a11y.fill_first", bundle: .main))
+                .accessibilityIdentifier("lesson.arrange.check")
+        } else {
+            ArrowButton(label: "lesson.multi.done") {
+                answer(.selectedSet(chosen), pick: "", name: nil)
             }
-        } else if case .multiChoice = item.answer {
-            BottomBar {
-                ArrowButton(label: "lesson.multi.done") {
-                    answer(.selectedSet(chosen), pick: "", name: nil)
-                }
-                .disabled(chosen.isEmpty || !isEditing)
-                .accessibilityIdentifier("lesson.check")
-            }
+            .disabled(chosen.isEmpty || !isEditing)
+            .accessibilityIdentifier("lesson.check")
         }
     }
 

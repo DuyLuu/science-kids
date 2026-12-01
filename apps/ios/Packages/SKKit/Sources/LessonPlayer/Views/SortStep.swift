@@ -492,7 +492,8 @@ struct SortStep<Header: View>: View {
             }
         }
         .frame(maxWidth: .infinity)
-        .padding(.trailing, metrics.gridTrailingInset)
+        // SK-112 T11: no shadow room on iPad (the row stays centred).
+        .padding(.trailing, ipadZones == nil ? metrics.gridTrailingInset : 0)
     }
 
     private func basket(_ group: SortGroup) -> some View {
@@ -780,8 +781,9 @@ struct SortStep<Header: View>: View {
             }
         }
         .fixedSize(horizontal: ipadZones != nil, vertical: false)
-        .padding(.trailing, metrics.gridTrailingInset)
-        .padding(.bottom, metrics.gridTrailingInset)
+        // SK-112 T11: the fixed iPad grid stays centred (the inset is the phone's shadow room).
+        .padding(.trailing, ipadZones == nil ? metrics.gridTrailingInset : 0)
+        .padding(.bottom, ipadZones == nil ? metrics.gridTrailingInset : 0)
         .transition(.opacity.animation(reduced ? nil : .easeOut(duration: SortBasketLook.holesFade)))
     }
 

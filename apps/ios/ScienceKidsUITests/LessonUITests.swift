@@ -389,9 +389,15 @@ final class LessonUITests: XCTestCase {
             attachment.lifetime = .keepAlways
             add(attachment)
             guard let directory = ProcessInfo.processInfo.environment["SK_CONTRAST_SHOT_DIR"], !directory.isEmpty else { continue }
-            try? screenshot.pngRepresentation
-                .write(to: URL(fileURLWithPath: directory).appendingPathComponent("\(shotName).png"))
+            try? Self.savePNG(screenshot.pngRepresentation, in: directory, named: shotName)
         }
+    }
+
+    /// Writes `<name>.png` into `directory`, making the folder first (SK-112 D tester: a
+    /// screenshot folder that is not there yet must not fail the test), as `SK112QuizIPadUITests.shot`.
+    private static func savePNG(_ data: Data, in directory: String, named name: String) throws {
+        try FileManager.default.createDirectory(atPath: directory, withIntermediateDirectories: true)
+        try data.write(to: URL(fileURLWithPath: directory).appendingPathComponent("\(name).png"))
     }
 
     /// The screen as it is audited: kept in the result bundle, and saved to SK_SCREENSHOT_DIR if set.
@@ -405,8 +411,7 @@ final class LessonUITests: XCTestCase {
         let device = (ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? "device")
             .lowercased().replacingOccurrences(of: " ", with: "-")
             .replacingOccurrences(of: "(", with: "").replacingOccurrences(of: ")", with: "")
-        try screenshot.pngRepresentation
-            .write(to: URL(fileURLWithPath: directory).appendingPathComponent("\(device)-\(name).png"))
+        try Self.savePNG(screenshot.pngRepresentation, in: directory, named: "\(device)-\(name)")
     }
 
     /// SK-013 (SK-012 tester L1): the `.dynamicType` audit cycles the text size and puts it back;
@@ -461,8 +466,7 @@ final class LessonUITests: XCTestCase {
         func shot(_ name: String) throws {
             guard !directory.isEmpty else { return }
             sleep(2)
-            try XCUIScreen.main.screenshot().pngRepresentation
-                .write(to: URL(fileURLWithPath: directory).appendingPathComponent("\(device)-\(name).png"))
+            try Self.savePNG(XCUIScreen.main.screenshot().pngRepresentation, in: directory, named: "\(device)-\(name)")
         }
         let app = launch(reset: true, motion: true)
         createProfile(app)
@@ -503,8 +507,7 @@ final class LessonUITests: XCTestCase {
             .replacingOccurrences(of: "(", with: "").replacingOccurrences(of: ")", with: "")
         func shot(_ name: String) throws {
             sleep(2)
-            try XCUIScreen.main.screenshot().pngRepresentation
-                .write(to: URL(fileURLWithPath: directory).appendingPathComponent("\(device)-\(name).png"))
+            try Self.savePNG(XCUIScreen.main.screenshot().pngRepresentation, in: directory, named: "\(device)-\(name)")
         }
         let app = launch(reset: true, motion: true)
         createProfile(app)

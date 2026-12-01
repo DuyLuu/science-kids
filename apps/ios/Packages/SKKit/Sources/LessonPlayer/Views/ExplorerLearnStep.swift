@@ -38,6 +38,7 @@ struct ExplorerLearnStep: View {
     @Environment(\.speechPlayer) private var speech
     @Environment(\.layoutMetrics) private var metrics
     @Environment(\.learnListenGateOff) private var gateOff
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     init(session: LessonSession, onBack: @escaping () -> Void) {
         self.session = session
@@ -277,7 +278,9 @@ struct ExplorerLearnStep: View {
                         }
                         .padding(EdgeInsets(top: Tokens.Space.s14, leading: Tokens.Space.s14, bottom: Tokens.Space.s14,
                                             trailing: second ? Tokens.Layout.Ipad.Grid.wordRows.columnGap + Tokens.Space.s20 : Tokens.Space.s16))
-                        .frame(maxWidth: .infinity, minHeight: grid.cellHeight, maxHeight: grid.cellHeight)
+                        // SK-112 T12: one height for both columns at the usual text sizes; from
+                        // the accessibility sizes the card grows with its words (never cut).
+                        .frame(maxWidth: .infinity, minHeight: grid.cellHeight, maxHeight: dynamicTypeSize.isAccessibilitySize ? nil : grid.cellHeight)
                         .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: radius)
                 }
                 .buttonStyle(.paperPress)

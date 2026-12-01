@@ -49,7 +49,13 @@ struct ExplorerQuestionStep: View {
     @State private var strongReady = false
     @ReducedMotion private var reduced
     @Environment(\.speechPlayer) private var speech
-    @Environment(\.layoutMetrics) private var metrics
+    @Environment(\.layoutMetrics) private var screenMetrics
+    /// The screen's metrics; on iPad (SK-112 D) inside the content zone, where the answers are:
+    /// this step reads the environment above `IPadZonesStack`, so the zone's width is set here
+    /// (grids and label widths size themselves to `contentWidth`).
+    private var metrics: LayoutMetrics {
+        screenMetrics.ipadZones == nil ? screenMetrics : screenMetrics.inZone(width: screenMetrics.ipadContentWidth)
+    }
     @Environment(\.scenePhase) private var scenePhase
 
     private var mode: LanguageMode { session.languageMode }
@@ -61,6 +67,9 @@ struct ExplorerQuestionStep: View {
         if metrics.isRegular { return ExplorerMetrics.choiceHeightRegular }
         return count <= 2 ? ExplorerMetrics.choiceHeightTwo : ExplorerMetrics.choiceHeight
     }
+
+    /// The phone's room for the selected ring; none in an iPad zone (SK-112 T11, D).
+    private var trailingInset: CGFloat { metrics.ipadZones == nil ? metrics.gridTrailingInset : 0 }
 
     private var showsQuestionPicture: Bool { QuestionPicture.explorerShows(item.answer) }
 
@@ -82,6 +91,29 @@ struct ExplorerQuestionStep: View {
     }
 
     var body: some View {
+        Group {
+            if let zones = metrics.ipadZones {
+                ipadBody(zones)
+            } else {
+                phoneBody
+            }
+        }
+        .task(id: naming) {
+            guard naming != nil else { return }
+            try? await Task.sleep(for: ExplorerMetrics.nameBeat)
+            if !Task.isCancelled { naming = nil }
+        }
+        .task(id: idleClock) { await runIdleClock() }
+        .task(id: softWaitKey) { await waitForWrongTryWords() }
+        .task(id: nameWait) { await waitForNameWords() }
+        #if DEBUG
+        .overlay(alignment: .topLeading) {
+            if PlayProbe.isOn { HintProbe(level: hintLevel, idleSaid: ladder.idleSaid) }
+        }
+        #endif
+    }
+
+    private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             ScrollViewReader { scroller in
             VStack(alignment: .leading, spacing: LessonMetrics.gap) {
@@ -133,19 +165,62 @@ struct ExplorerQuestionStep: View {
                 .motion(Tokens.Motion.Preset.rise)
             }
         }
-        .task(id: naming) {
-            guard naming != nil else { return }
-            try? await Task.sleep(for: ExplorerMetrics.nameBeat)
-            if !Task.isCancelled { naming = nil }
+    }
+
+    // MARK: iPad (SK-112 D)
+
+    /// SK-112 D (canvas `iPad-Quiz-*` Explorer, `iPad-QuizResult-*`, `iPad-Warmup-*`): the mascot
+    /// and its bubble in the words zone (as Học, `IPadLeadSpeech`), the true / false photo and the
+    /// answers in the content zone, the arrow at the bottom right of the content zone once done.
+    /// SK-084 is unchanged: the idle hint, the soft bounce, bậc 2 on the right card (no scroll
+    /// needed: nothing covers the answers on iPad).
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        IPadQuestionScreen(zones: zones) {
+            IPadQuizHeader(
+                session: session, count: count, current: index,
+                closeLabel: phase == .warmup ? "lesson.back" : "lesson.quiz.close", onClose: onClose
+            )
+            .reveal(order: 0)
+        } lead: {
+            IPadLeadSpeech(
+                zones: zones,
+                mood: ExplorerMood.of(status: status, naming: naming != nil),
+                lines: bubbleLines,
+                note: showsTrueFalseIntro ? LocalizedStringKey(LessonSession.trueFalseIntroKey) : nil,
+                mode: mode, showsSecond: session.showsSecondLanguage,
+                listen: naming == nil ? bubbleUtterance : Utterance(id: "naming", clips: []),
+                textIdentifier: "lesson.explorer.line",
+                sways: !status.isDone && !showsTrueFalseIntro && hintLevel != .strong,
+                keepsBubbleButton: true
+            )
+            .reveal(order: 1)
+        } content: {
+            if let image = item.image, showsQuestionPicture {
+                // T14: the true / false photo takes the room the two `150` cards leave (canvas
+                // `fmt_tf`: `flex: 1`, at most 440 / 360), so the cards sit whole above the dock.
+                IPadContentRoom { room in
+                    let height = isTrueFalse
+                        ? IPadQuizMetrics.trueFalsePhoto(room: room, zones: zones, cell: IPadQuizMetrics.trueFalseHeight,
+                                                         gap: IPadMetrics.blockGap, below: Tokens.Space.s6)
+                        : IPadQuizMetrics.photo(zones, trueFalse: false)
+                    ContentPicture(image: image, color: nil, size: height - 2 * Tokens.Space.s8, box: .fillWidth)
+                        .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s8, style: .continuous))
+                        .padding(Tokens.Space.s8)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: height)
+                        .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.explorer)
+                }
+                .reveal(order: 2)
+            }
+            answers
+        } dock: {
+            if status.isDone, naming == nil {
+                // SK-084: out of tries the arrow stays for grown-ups but does not nudge.
+                ExplorerNextButton(label: nextLabel, nudges: hintLevel != .strong, action: session.advance)
+                    .frame(width: IPadQuizMetrics.nextWidth(explorer: true))
+                    .motion(Tokens.Motion.Preset.rise)
+            }
         }
-        .task(id: idleClock) { await runIdleClock() }
-        .task(id: softWaitKey) { await waitForWrongTryWords() }
-        .task(id: nameWait) { await waitForNameWords() }
-        #if DEBUG
-        .overlay(alignment: .topLeading) {
-            if PlayProbe.isOn { HintProbe(level: hintLevel, idleSaid: ladder.idleSaid) }
-        }
-        #endif
     }
 
     // MARK: Hints (SK-084)
@@ -158,6 +233,11 @@ struct ExplorerQuestionStep: View {
 
     /// SK-084 designer 29/11 §2: the true / false photo and cells once the bar shows (iPhone).
     private var trueFalseLayout: ExplorerTrueFalseLayout {
+        // T14: iPad zones take the artboard's card (`fmt_tf`: `150`), not `illustration(168)`;
+        // the photo is sized in `ipadBody` from the room left (`photo` here is not read).
+        if isTrueFalse, metrics.ipadZones != nil {
+            return ExplorerTrueFalseLayout(photo: ExplorerTrueFalseLayout.photoMost, cell: IPadQuizMetrics.trueFalseHeight, needsScroll: false)
+        }
         guard isTrueFalse, !metrics.isRegular, status.isDone, naming == nil,
               let pageTop, let barTop, let bubbleHeight, barTop > pageTop else {
             return isTrueFalse && !metrics.isRegular ? .open : ExplorerTrueFalseLayout(
@@ -284,11 +364,25 @@ struct ExplorerQuestionStep: View {
         }
     }
 
-    /// iPhone: cards one under the other (canvas); iPad (regular): one row.
+    /// iPhone: cards one under the other (canvas); iPad in the paper frame (Split View 1/2 before
+    /// SK-112): one row; iPad zones (SK-112 D, quyết định 2): `IPadChoiceGrid` (≤ 4 one row of
+    /// `220 × 270` / `200 × 260`, 5–6 in 3 × 2).
     private func choiceCards(_ options: [QuizItem.ChoiceOption]) -> some View {
-        let layout = metrics.isRegular
-            ? AnyLayout(HStackLayout(spacing: Tokens.Space.s12))
-            : AnyLayout(VStackLayout(spacing: Tokens.Space.s12))
+        let ipadGrid = metrics.ipadZones.map {
+            IPadChoiceGrid.pictures(count: options.count, zones: $0, zoneWidth: metrics.contentWidth, explorer: true)
+        }
+        let layout: AnyLayout = if let ipadGrid {
+            AnyLayout(IPadGridLayout(grid: ipadGrid))
+        } else if metrics.isRegular {
+            AnyLayout(HStackLayout(spacing: Tokens.Space.s12))
+        } else {
+            AnyLayout(VStackLayout(spacing: Tokens.Space.s12))
+        }
+        let height = ipadGrid?.cell.height ?? cardHeight(options.count)
+        // T15: on iPad each card is pinned to its grid cell, the picture to the cell's inside, so
+        // a wide stand-in (missing photo: a `height − 16` square) cannot push a card over the next.
+        let cellWidth = ipadGrid?.cell.width
+        let pictureWidth = cellWidth.map { max($0 - 2 * Tokens.Space.s8, 0) }
         return layout {
             ForEach(Array(options.enumerated()), id: \.element.key) { offset, option in
                 let look = ExplorerCardLook.of(key: option.key, tried: tried, isCorrect: option.correct, status: status, naming: naming)
@@ -298,16 +392,18 @@ struct ExplorerQuestionStep: View {
                         answer(.selected(option.key), pick: option.key, name: option.label)
                     }
                 } label: {
-                    ExplorerCardFace(look: look, showsRetry: status.isRetry, height: cardHeight(options.count), hint: hint) {
+                    ExplorerCardFace(look: look, showsRetry: status.isRetry, height: height, hint: hint) {
                         // SK-043 hướng A: the photo fills the card, cropped.
                         ContentPicture(
                             asset: option.image?.asset, color: nil,
-                            size: cardHeight(options.count) - 2 * Tokens.Space.s8,
+                            size: height - 2 * Tokens.Space.s8,
                             box: .fillWidth, accessibilityLabel: nil
                         )
+                        .frame(width: pictureWidth)
                         .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s8, style: .continuous))
                         .padding(Tokens.Space.s8)
                     }
+                    .frame(width: cellWidth)
                 }
                 .buttonStyle(.paperPress)
                 .choiceHint(hint, hand: .trailing, paused: sayingName)
@@ -326,7 +422,7 @@ struct ExplorerQuestionStep: View {
                 .reveal(order: 3 + offset, step: Tokens.Motion.Stagger.stepDense)
             }
         }
-        .padding(.trailing, metrics.gridTrailingInset)
+        .padding(.trailing, trailingInset)
         .padding(.bottom, Tokens.Space.s6)
         .accessibilityElement(children: .contain)
         .accessibilityLabel(Text("lesson.explorer.choices"))
@@ -335,7 +431,7 @@ struct ExplorerQuestionStep: View {
     /// The thumbs up (true) and the thumbs down (false), side by side; no word on either (D2;
     /// Duy 30/11 replaced the nod / shake child).
     private func trueFalseCards(_ tf: QuizItem.TrueFalse) -> some View {
-        HStack(spacing: Tokens.Space.s12) {
+        HStack(spacing: metrics.ipadZones == nil ? Tokens.Space.s12 : IPadQuizMetrics.trueFalseGap) {
             ForEach([true, false], id: \.self) { value in
                 let key = String(value)
                 let look = ExplorerCardLook.of(key: key, tried: tried, isCorrect: value == tf.answer, status: status, naming: naming)
@@ -350,7 +446,7 @@ struct ExplorerQuestionStep: View {
                         Image(value ? "ArtExplorerThumbUp" : "ArtExplorerThumbDown", bundle: .main)
                             .resizable()
                             .scaledToFit()
-                            .frame(width: layout.glyph, height: layout.glyph)
+                            .frame(width: glyph(layout), height: glyph(layout))
                             .paperDropShadow(Tokens.Shadow.paper1)
                             .modifier(LoopMotion(preset: Tokens.Motion.Preset.nudge, active: value && showsTrueFalseIntro))
                     }
@@ -370,10 +466,15 @@ struct ExplorerQuestionStep: View {
                 .reveal(order: 3 + (value ? 0 : 1), step: Tokens.Motion.Stagger.stepDense)
             }
         }
-        .padding(.trailing, metrics.gridTrailingInset)
+        .padding(.trailing, trailingInset)
         .padding(.bottom, Tokens.Space.s6)
         .accessibilityElement(children: .contain)
         .accessibilityLabel(Text("lesson.explorer.true_false"))
+    }
+
+    /// The thumb: `cell − 36` on the phone, `104` in the iPad `150` card (`fmt_tf`).
+    private func glyph(_ layout: ExplorerTrueFalseLayout) -> CGFloat {
+        metrics.ipadZones == nil ? layout.glyph : IPadQuizMetrics.trueFalseGlyph
     }
 
     // MARK: Taps

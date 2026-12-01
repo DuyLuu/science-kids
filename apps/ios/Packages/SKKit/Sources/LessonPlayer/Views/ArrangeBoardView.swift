@@ -346,7 +346,8 @@ struct ArrangeBoardView: View {
             }
         }
         .fixedSize(horizontal: ipadBank != nil, vertical: false)
-        .padding(.trailing, metrics.gridTrailingInset)
+        // SK-112 T11: the fixed iPad bank stays centred (the inset is the phone's shadow room).
+        .padding(.trailing, ipadBank == nil ? metrics.gridTrailingInset : 0)
         .accessibilityElement(children: .contain)
         .accessibilityLabel(Text("lesson.arrange.a11y.bank", bundle: .main))
     }

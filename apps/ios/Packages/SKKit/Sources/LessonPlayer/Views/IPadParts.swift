@@ -345,10 +345,17 @@ struct IPadLeadSpeech: View {
     var mood: ExplorerMood = .talk
     var lines: [Spoken] = []
     var appLine: LocalizedStringKey?
+    /// SK-112 D: an app line under the content's (the first true / false: how to answer).
+    var note: LocalizedStringKey?
     let mode: LanguageMode
     let showsSecond: Bool
     var listen: Utterance = Utterance(id: "", clips: [])
     var textIdentifier = "lesson.learn.sentence"
+    /// SK-112 D (Quiz Explorer): the mascot sways while the voice plays (the screen's one loop).
+    var sways = false
+    /// SK-112 D (Quiz Explorer): the bubble stays its replay button while a name is read (no
+    /// clip then), disabled, as `ExplorerSpeechRow`; its id does not come and go.
+    var keepsBubbleButton = false
     @Environment(\.speechPlayer) private var speech
     @Environment(\.ageGroup) private var ageGroup
 
@@ -367,6 +374,7 @@ struct IPadLeadSpeech: View {
                 .scaledToFit()
                 .frame(width: side, height: side)
                 .paperDropShadow(Tokens.Shadow.dropTag)
+                .modifier(LoopMotion(preset: Tokens.Motion.Preset.sway, active: sways && speaking))
                 .padding(.leading, landscape ? Tokens.Space.s4 : 0)
                 .accessibilityHidden(true)
             bubble(tailOnTop: landscape)
@@ -381,15 +389,16 @@ struct IPadLeadSpeech: View {
             bottomTrailingRadius: radius, topTrailingRadius: radius, style: .continuous
         )
         return HStack(alignment: .center, spacing: Tokens.Space.s10) {
-            if explorer, !listen.isEmpty {
+            if explorer, !listen.isEmpty || keepsBubbleButton {
                 Button {
                     speech?.play(listen)
                 } label: {
                     linesView
                 }
                 .buttonStyle(.paperPress)
+                .disabled(listen.isEmpty)
                 .accessibilityLabel(Text(verbatim: lines.map { mode.sentence($0) }.joined(separator: " ")))
-                .accessibilityHint(Text("lesson.explorer.bubble_hint"))
+                .accessibilityHint(listen.isEmpty ? Text(verbatim: "") : Text("lesson.explorer.bubble_hint"))
                 .accessibilityAddTraits(.startsMediaSession)
                 .accessibilityIdentifier("lesson.explorer.bubble")
             } else {
@@ -423,6 +432,13 @@ struct IPadLeadSpeech: View {
                         .foregroundStyle(Tokens.Role.textSecondary)
                         .fixedSize(horizontal: false, vertical: true)
                 }
+            }
+            if let note {
+                Text(note)
+                    .typography(Tokens.Typography.bodyS)
+                    .foregroundStyle(Tokens.Role.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, Tokens.Space.s4)
             }
         }
         .multilineTextAlignment(.leading)

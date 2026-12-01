@@ -91,8 +91,11 @@ struct ExplorerOrderSequence: View {
     }
 
     private var layout: OrderLayout {
-        OrderLayout(count: order.items.count, isRegular: metrics.isRegular, width: metrics.contentWidth - metrics.gridTrailingInset)
+        OrderLayout(count: order.items.count, isRegular: metrics.isRegular, width: metrics.contentWidth - trailingInset)
     }
+
+    /// The phone's room for the selected ring; none in an iPad zone (SK-112 D, as T11).
+    private var trailingInset: CGFloat { metrics.ipadZones == nil ? metrics.gridTrailingInset : 0 }
 
     private var radius: CGFloat { ageGroup == .explorer ? Tokens.Radius.explorer : Tokens.Radius.discoverer }
 
@@ -103,7 +106,7 @@ struct ExplorerOrderSequence: View {
                 pool
             }
         }
-        .padding(.trailing, metrics.gridTrailingInset)
+        .padding(.trailing, trailingInset)
         .padding(.bottom, Tokens.Space.s6)
         .onChange(of: hint, initial: true) { _, now in
             softCard = now == .soft ? ExplorerOrderBoard.hintedCard(answer: order.answer, slots: slots) : nil

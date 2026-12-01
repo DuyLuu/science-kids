@@ -605,7 +605,8 @@ struct OneBasketSortStep<Header: View>: View {
             }
         }
         .fixedSize(horizontal: look.cellWidth != nil, vertical: false)
-        .padding(.trailing, metrics.gridTrailingInset)
+        // SK-112 T11: the phone's room for the cells' shadow only; the fixed iPad grid stays centred.
+        .padding(.trailing, metrics.ipadZones == nil ? metrics.gridTrailingInset : 0)
         .transition(.opacity.animation(reduced ? nil : .easeOut(duration: OneBasketMetrics.shelfFade)))
     }
 

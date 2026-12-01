@@ -1,6 +1,6 @@
 import XCTest
 
-/// SK-013: the iPad layouts (regular width) of Trang chủ, Học, Chơi, Quiz, the 600pt paper frame of
+/// SK-013: the iPad layouts (regular width) of Trang chủ, Học, Chơi, Quiz (SK-112 B–D: own zones), the 600pt paper frame of
 /// the other screens, rotation in the middle of a quiz. On iPhone the same tests check that the
 /// phone layout is unchanged where it matters (frames, touch targets). Sync off (`-SKSyncOff`).
 ///
@@ -135,6 +135,22 @@ final class IPadLayoutUITests: XCTestCase {
         IPadZoneCheck.check(app, lead: lead, button: button, screen, buttonInLeadWhenLandscape: buttonInLeadWhenLandscape, file: file, line: line)
     }
 
+    /// SK-112 D: the question (`lesson.prompt`) in the words zone, the choices in the content zone
+    /// (landscape right of the `372` column; portrait under the strip).
+    private func checkQuizZones(_ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
+        let window = app.windows.firstMatch.frame
+        let prompt = element(app, "lesson.prompt")
+        XCTAssertTrue(prompt.waitForExistence(timeout: 5), "Quiz: no prompt", file: file, line: line)
+        let choice = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "lesson.choice.")).firstMatch.frame
+        if window.width > window.height {
+            XCTAssertLessThanOrEqual(prompt.frame.maxX, 32 + 372 + 1, "landscape: the question in the words column \(prompt.frame)", file: file, line: line)
+            XCTAssertGreaterThanOrEqual(choice.minX, 32 + 372 + 32 - 2, "landscape: the choices in the content zone \(choice)", file: file, line: line)
+        } else {
+            XCTAssertLessThan(prompt.frame.maxY, choice.minY, "portrait: the question over the choices \(prompt.frame) \(choice)", file: file, line: line)
+        }
+        print("SK-112 D quiz \(window.width > window.height ? "landscape" : "portrait"): prompt \(prompt.frame), choice \(choice)")
+    }
+
     /// SK-112 B (quyết định 5): Tổng kết on iPad. Landscape: the two pages open as a book, the key
     /// points on the left sheet, the objective on the right one, one arrow to the reward.
     /// Portrait: page 1 with the key points in three columns.
@@ -226,20 +242,30 @@ final class IPadLayoutUITests: XCTestCase {
         try checkBothWays("09-learn-words") { checkZones(app, anchor: words.firstMatch.identifier, lead: "ipad.lead.line", button: "lesson.explorer.next", "Từ mới") }
         // SK-078: no Chơi in the sample lesson; the baskets' shelf on iPad is SK-071's (`SK071SortUITests`).
         toQuiz(app)
-        checkPaperFrame(app, anchor: "lesson.prompt", "Quiz")
-        // A2 `q1-ask`: three picture cards, 136 high one under the other (iPad: one row, 200).
-        let option = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "lesson.choice.")).firstMatch.frame
-        XCTAssertEqual(option.height, isPad ? 200 : 136, accuracy: 1, "quiz cell \(option)")
-        try shotBothWays("11-quiz")
-        // The result sheet and its button line up with the frame.
+        // A2 `q1-ask`: three picture cards, 136 high one under the other. SK-112 D: on iPad the
+        // question in the words zone, the cards in one row (`232 × 200` portrait, `196` high
+        // landscape) in the content zone (`SK112QuizIPadUITests` checks the rest).
+        try checkBothWays("11-quiz") {
+            if isPad {
+                checkQuizZones(app)
+            } else {
+                checkPaperFrame(app, anchor: "lesson.prompt", "Quiz")
+            }
+            let option = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "lesson.choice.")).firstMatch.frame
+            let landscape = app.windows.firstMatch.frame.width > app.windows.firstMatch.frame.height
+            XCTAssertEqual(option.height, isPad ? (landscape ? 196 : 200) : 136, accuracy: 1, "quiz cell \(option)")
+        }
+        // The result sheet: phone, the arrow across the frame; iPad (SK-112 D, quyết định 4), the
+        // sheet in the dock at the bottom of the content zone, the arrow 300 at its right.
         answer(fixture.quiz[0], check: true, in: app)
         let next = fixture.quiz[1]
         A2Lesson.answer(next, next.right, in: app)
         A2Lesson.waitResult(app, next.key)
         let button = app.buttons["lesson.result.next"].frame
         if isPad {
-            XCTAssertEqual(button.width, 544, accuracy: 2, "result button as wide as the frame content: \(button)")
-            XCTAssertEqual(button.midX, window.midX, accuracy: 2, "centred")
+            XCTAssertEqual(button.width, 300, accuracy: 2, "result arrow 300: \(button)")
+            XCTAssertEqual(button.maxX, window.width - 32 - 16, accuracy: 4, "at the sheet's right: \(button)")
+            XCTAssertGreaterThan(button.minY, window.height * 0.75, "in the dock: \(button)")
         }
         try shot("11-quiz-result")
         tap(app, "lesson.result.next")
@@ -288,7 +314,7 @@ final class IPadLayoutUITests: XCTestCase {
                 XCTAssertTrue(app.buttons["lesson.choice.\(key)"].isSelected, "\(key) still picked after turning to \(orientation.rawValue)")
             }
             for key in question.options.dropFirst(2) { XCTAssertFalse(app.buttons["lesson.choice.\(key)"].isSelected, "\(key) not picked") }
-            checkPaperFrame(app, anchor: "lesson.prompt", "Quiz \(orientation.rawValue)")
+            checkQuizZones(app)
         }
         print("rotation: '\(number)' and picks \(picks) kept through landscape left, portrait, landscape right, portrait")
     }
