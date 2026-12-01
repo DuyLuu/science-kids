@@ -37,7 +37,7 @@ statement.vi: Ở đâu đất cũng bằng phẳng.
 correction.en: Some land is high, some is flat.
 correction.vi: Có chỗ đất cao, có chỗ đất bằng.
 note: Dạy ở bài 1: ý chính hai, ô Học High land và Flat land, phần Chơi (giỏ Đất cao, Đất bằng; SK-071 bước 2), câu q6 gắn key ("The land is flat everywhere.", Sai, hình vẽ toàn cảnh `explore_above` có cả núi và đồng bằng). Không dùng phương án earth_mostly_land (key của Discoverer *Bề mặt Trái Đất* bài 1, và chạm ranh giới "Trái Đất" của Discoverer #7 *Hệ Mặt Trời*). Nháp AI 19/11/2026.
-> [CẦN KIỂM] Nguồn quan niệm: kinh nghiệm phổ thông, trẻ sống ở đồng bằng, thành phố (Hà Nội, Thành phố Hồ Chí Minh) ít thấy núi; tranh vẽ của trẻ hay vẽ mặt đất là một đường thẳng. Người chuyên môn xác nhận đây là quan niệm có ở trẻ năm tới bảy tuổi, hoặc đề xuất key khác.
+> [CẦN KIỂM] Nguồn quan niệm: kinh nghiệm phổ thông, trẻ sống ở đồng bằng, thành phố (Hà Nội, Thành phố Hồ Chí Minh) ít thấy núi; tranh vẽ của trẻ hay vẽ mặt đất là một đường thẳng. Người chuyên môn xác nhận đây là quan niệm có ở trẻ năm tới bảy tuổi, hoặc đề xuất key khác. SK-111 giữ cờ: dòng quan niệm, "nguồn" là kinh nghiệm, không có trang dẫn; cần người chuyên môn.
 
 ### mountain_top_warmer
 id: e6eba0eb-4e91-45ec-ba80-99c96ecd9ba0
@@ -46,7 +46,7 @@ statement.vi: Đỉnh núi nóng hơn vì gần Mặt Trời hơn.
 correction.en: High on a mountain, the air is cooler.
 correction.vi: Lên cao trên núi, không khí mát hơn.
 note: Dạy ở bài 2: ý chính ba, ô Học Cool up high, câu q5 (mùa hè ở đâu vẫn mát), câu q6 gắn key ("It is hotter on top of a mountain.", Sai, hình đỉnh núi dốc `tray_mountain`). Bài 6 w2 ôn lại ("Mountain tops feel hotter than the plains.", Sai). Không dạy vì sao càng lên cao càng lạnh (Discoverer, Scientist). Không dùng phương án hills_same_as_mountains (đã là ý chính hai và câu q2, không phải quan niệm sai có nghiên cứu). Nháp AI 19/11/2026.
-> [CẦN KIỂM] Nguồn quan niệm: lý do "gần Mặt Trời hơn" hay gặp ở trẻ tiểu học trong các danh sách quan niệm sai về thời tiết, khí hậu. Sự thật: nhiệt độ không khí thường giảm khi lên cao (khoảng sáu độ mỗi nghìn mét); Sa Pa, đỉnh Phan Xi Păng mát hơn đồng bằng. Chữ bé nghe không nêu số độ.
+> [CẦN KIỂM] Nguồn quan niệm: lý do "gần Mặt Trời hơn" hay gặp ở trẻ tiểu học trong các danh sách quan niệm sai về thời tiết, khí hậu. Sự thật: nhiệt độ không khí thường giảm khi lên cao (khoảng sáu độ mỗi nghìn mét); Sa Pa, đỉnh Phan Xi Păng mát hơn đồng bằng. Chữ bé nghe không nêu số độ. SK-111 giữ cờ: dòng quan niệm và số liệu, không có trang dẫn.
 
 ### plain_is_one_field
 id: 0bfd55d8-b055-499d-a495-0cf4b11dde27
@@ -55,7 +55,7 @@ statement.vi: Đồng bằng chỉ là một cánh đồng to.
 correction.en: A plain has fields, villages and towns.
 correction.vi: Đồng bằng có ruộng đồng, có làng, có phố.
 note: Dạy ở bài 3: ý chính ba, ô Học Rice fields và Villages and towns, phần Chơi (ruộng lúa, làng, sông cùng vào giỏ "On a plain"; SK-071 bước 2), câu q6 gắn key ("A plain is just one big field.", Sai, hình đồng bằng nhìn từ trên cao `explore_plain`, thấy nhiều thửa ruộng và cụm làng). Không dùng phương án flat_land_is_desert (nối với *Sa mạc* của #4 nhưng không có nguồn quan niệm). Nháp AI 19/11/2026.
-> [CẦN KIỂM] Nguồn quan niệm: hai từ "đồng bằng" và "cánh đồng" cùng chữ "đồng", trẻ dễ hiểu đồng bằng là một cánh đồng. Đây là suy luận của biên tập, chưa có nghiên cứu; người chuyên môn xác nhận hoặc đề xuất key khác.
+> [CẦN KIỂM] Nguồn quan niệm: hai từ "đồng bằng" và "cánh đồng" cùng chữ "đồng", trẻ dễ hiểu đồng bằng là một cánh đồng. Đây là suy luận của biên tập, chưa có nghiên cứu; người chuyên môn xác nhận hoặc đề xuất key khác. SK-111 giữ cờ: dòng quan niệm, không có trang dẫn.
 
 ### river_water_still
 id: d8ee76d3-401d-4f70-acdc-b93468d6e470
@@ -64,7 +64,7 @@ statement.vi: Nước sông chỉ nằm yên một chỗ.
 correction.en: River water keeps flowing along.
 correction.vi: Nước sông luôn chảy đi.
 note: Dạy ở bài 4: ý chính một, ô Học River (ví dụ "leaves float down the river"), câu q6 gắn key ("River water just stays in one place.", Sai, hình sông có gợn sóng `explore_river`). Bài 5 w1 ôn lại ("Which one has flowing water?"). Chỉ dạy "nước sông chảy, nước hồ đứng yên" ở mức thấy; nước chảy từ đâu tới đâu để Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (SK-058 khuyến nghị 2; SK-061 bỏ *Nước quanh em* khỏi Explorer; số #10 theo lộ trình 22/11, SK-063 mục D). Nháp AI 19/11/2026.
-> [CẦN KIỂM] Nguồn quan niệm: trẻ nhìn mặt sông rộng, nước chảy chậm, dễ nghĩ sông là "cái hồ dài". Sự thật cần người chuyên môn xem: nước sông chảy về phía hạ lưu; vùng có thuỷ triều (sông Hồng gần biển, sông Mê Kông ở đồng bằng) nước có lúc chảy chậm hay chảy ngược theo con nước; mùa khô có suối cạn. Câu "keeps flowing along" đúng ở mức trẻ năm tới bảy tuổi?
+> [CẦN KIỂM] Nguồn quan niệm: trẻ nhìn mặt sông rộng, nước chảy chậm, dễ nghĩ sông là "cái hồ dài". Sự thật cần người chuyên môn xem: nước sông chảy về phía hạ lưu; vùng có thuỷ triều (sông Hồng gần biển, sông Mê Kông ở đồng bằng) nước có lúc chảy chậm hay chảy ngược theo con nước; mùa khô có suối cạn. Câu "keeps flowing along" đúng ở mức trẻ năm tới bảy tuổi? SK-111 giữ cờ: dòng quan niệm, không có trang dẫn; cần người chuyên môn.
 
 ### islands_float
 id: 426a4d4d-54f1-40b2-802a-ec82326f2149
@@ -73,7 +73,7 @@ statement.vi: Hòn đảo trôi nổi trên mặt biển.
 correction.en: An island stands on the sea floor.
 correction.vi: Hòn đảo đứng vững trên đáy biển.
 note: Dạy ở bài 5: ý chính hai, ô Học Island (ví dụ "islands stay in one place"), câu q6 gắn key ("An island floats on the sea.", Sai, hình hòn đảo `explore_island`). Chữ VI dùng "trôi nổi" cho rõ nghĩa trôi, vì "đảo nổi lên giữa biển" là cách nói thường ngày đúng nghĩa (nhô lên). Không dùng phương án sea_has_no_bottom. Nháp AI 19/11/2026.
-> [CẦN KIỂM] Nguồn quan niệm: "đảo nổi trên mặt nước như cái bè" có trong các danh sách quan niệm sai địa lý của trẻ tiểu học (nguồn cụ thể chưa tra). Sự thật: đảo là phần đất nhô lên, chân đảo liền với đáy biển. Đảo nổi thật (đảo cỏ, bè thực vật) có nhưng hiếm, bài không nói.
+> [CẦN KIỂM] Nguồn quan niệm: "đảo nổi trên mặt nước như cái bè" có trong các danh sách quan niệm sai địa lý của trẻ tiểu học (nguồn cụ thể chưa tra). Sự thật: đảo là phần đất nhô lên, chân đảo liền với đáy biển. Đảo nổi thật (đảo cỏ, bè thực vật) có nhưng hiếm, bài không nói. SK-111 giữ cờ: dòng quan niệm, nguồn cụ thể chưa tra.
 
 ### caves_are_small
 id: 650dd4a4-39da-4ca5-b93f-e23aa8b89eeb
@@ -82,7 +82,7 @@ statement.vi: Hang nào cũng nhỏ, như một cái lỗ.
 correction.en: Some caves are huge, bigger than houses.
 correction.vi: Có hang rất rộng, to hơn cả ngôi nhà.
 note: Dạy ở bài 6: ý chính ba, ô Học Huge caves (ví dụ "boats can go into some caves"), câu q6 gắn key ("Every cave is small, like a hole.", Sai, hình cửa hang `explore_cave`). Không dùng phương án caves_are_dug_by_people (dạy được bằng câu q5 đường hầm, nhưng chạm "hang hình thành thế nào", ngoài phạm vi). Nháp AI 19/11/2026.
-> [CẦN KIỂM] Nguồn quan niệm: tranh, phim hoạt hình vẽ hang là lỗ nhỏ trong vách đá, hang thú. Sự thật: Việt Nam có nhiều hang rất rộng (Phong Nha có sông ngầm, thuyền chở khách vào được; Sơn Đoòng có lòng hang rộng hàng trăm mét).
+> [CẦN KIỂM] Nguồn quan niệm: tranh, phim hoạt hình vẽ hang là lỗ nhỏ trong vách đá, hang thú. Sự thật: Việt Nam có nhiều hang rất rộng (Phong Nha có sông ngầm, thuyền chở khách vào được; Sơn Đoòng có lòng hang rộng hàng trăm mét). SK-111 giữ cờ: dòng quan niệm và số liệu, không có trang dẫn.
 
 ## Lộ trình
 
@@ -257,7 +257,7 @@ capstone: true
 10. **Không lộ đáp án:** hình câu `single_choice`, `order_sequence` là hàng rào tre; hình câu `true_false` là đúng vật được nói tới; `alt` của lựa chọn đúng không chứa chữ của câu hỏi (vì vậy `alt` gốc đặt sẵn không có tên vật: `tray_mountain` "A tall, steep peak", `tray_hill` "A low, round, green slope", `tray_sea` "Wide blue water to the sky", `explore_water` "Water winding through rice fields", `explore_plain` "Fields stretching far away", `explore_lake` "Calm water ringed by trees", `explore_island` "A small, green land in the sea", `explore_bay` "Sea held by curving hills", `explore_cave` "A dark opening in a rocky hill", `explore_rock_icicles` "Long, pointy rocks pointing down", `explore_by_river` "A busy riverbank by a bridge", `explore_sandy` (riêng ở bài 5 q4) "A quiet shore by calm water"). Trên thẻ lựa chọn Explorer, VoiceOver đọc `label`, không đọc `alt` (đã ghi ở *Lớn lên*).
 11. **Hai cảnh trong một câu khác nhau rõ bằng mắt** (luật Explorer số bảy): núi (đỉnh nhọn, sườn dốc, đá) khác đồi (thấp, tròn, phủ cỏ hay chè); sông (dải nước dài, thấy gợn chảy) khác hồ (mặt nước tròn trịa, có bờ quanh, lặng); hồ khác biển (thấy bờ bên kia); bãi cát khác bãi đá; hang khác đường hầm (vách đá gồ ghề, không bê tông, không đường nhựa).
 12. **Khung (SK-043):** thẻ ba lựa chọn 5:2, thẻ hai lựa chọn 17:10, món Chơi và thẻ `order_sequence` vuông, hình câu `true_false` 4:3, thẻ từ 2:1, thẻ thưởng vuông. Ảnh phong cảnh nên ngang, chủ thể nằm giữa, để crop vuông vẫn còn đủ.
-13. **Bối cảnh Việt Nam** khi có ảnh hợp lệ: đồi chè, ruộng lúa đồng bằng, sông có đò, bãi biển miền Trung, đảo ven bờ, núi đá vôi, hang miền Trung.
+13. **Bối cảnh Việt Nam** khi có ảnh hợp lệ: đồi chè, ruộng lúa đồng bằng, sông có đò, bãi biển miền Trung, đảo ven bờ, núi đá vôi, hang miền Trung. Chỉ là một lựa chọn, không phải ưu tiên (G5: ví dụ chung thế giới, ảnh Việt Nam đứng cạnh ảnh nơi khác). SK-111 C (01/12): ba ảnh `explore_sandy`, `tray_hill`, `explore_cool` nay chụp ở nước ngoài; chữ bé nghe không nêu nơi chụp nên vẫn khớp.
 14. **Từ khoá tìm ảnh:** truy vấn hai, ba từ hoặc tên nơi, nhiều truy vấn cách nhau bằng `;`. Chỗ dùng lại chép đúng truy vấn đầu của hình gốc. Mọi "Dùng lại hình" trỏ thẳng về mục có ảnh thật.
 
 ### Pháp lý và tên nơi
@@ -431,17 +431,17 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | `explore_above` · 1 | **hình vẽ giấy cắt:** toàn cảnh nhìn chếch từ trên cao: núi, đồi, đồng bằng có sông, bãi cát, biển, một hòn đảo nhỏ | — (hình vẽ) | Land and sea seen from up high · Đất liền và biển nhìn từ trên cao | 1 (Học, q6); 2 (w1) |
 | `explore_water` · 1 | dải sông uốn qua ruộng lúa, chụp từ trên cao; không thấy biển (ảnh thật: sông Tràng An, lúa sắp chín, thuyền khách nhỏ) | winding river aerial fields | Water winding through rice fields · Dải nước uốn lượn qua ruộng lúa | 1 (Học); 3 (Học, q2); 4 (tray, q5, từ `flow`). Lượt 4: không còn ở kệ bài 1, 3 (ảnh có ruộng, núi, nước đôi) |
 | `tray_mountain` · 1 | một đỉnh núi cao, sườn dốc, có mây | steep mountain peak clouds | A tall, steep peak · Đỉnh cao, sườn dốc đứng | 1 (tray, q1, từ `high`); 2 (Học, tray, q1, q4, q6, từ `mountain`, `steep`); 3 (tray, q1, q4, w1); 6 (tray, q3, q4) |
-| `tray_hill` · 1 | một quả đồi thấp, đỉnh tròn, phủ cỏ hay chè | round green hill | A low, round, green slope · Sườn đất thấp, tròn, xanh mướt | 1 (tray, q3); 2 (Học, tray, q1, q2, q4); 3 (w1); 6 (tray, q1, w3). Lượt 4: kệ bài 3 dùng `tray_grass_hills` của bài 2 thay ảnh này |
+| `tray_hill` · 1 | một quả đồi thấp, đỉnh tròn, phủ cỏ hay chè (ảnh SK-111 C, 01/12: nhiều quả đồi cỏ tròn nối nhau, sương mỏng, Commons CC BY 2.0; thay đồi chè lệch tên tác giả) | round green hill | A low, round, green slope · Sườn đất thấp, tròn, xanh mướt | 1 (tray, q3); 2 (Học, tray, q1, q2, q4); 3 (w1); 6 (tray, q1, w3). Lượt 4: kệ bài 3 dùng `tray_grass_hills` của bài 2 thay ảnh này |
 | `tray_sea` · 1 | biển rộng tới chân trời, không thấy đất (ảnh lượt 2: biển khơi Avşa, CC0; không còn chép mục Discoverer) | open sea horizon | Wide blue water to the sky · Nước xanh mênh mông tới chân trời | 1 (tray, q1, từ `sea`); 3 (q1); 4 (tray, q1, q4); 6 (tray) |
 | `q3_building` · 1 (trước `tray_building`, SK-071 bước 2) | toà nhà cao tầng, không chữ | tall building blue sky | A tall building · Toà nhà cao tầng | 1 (q3, q5). Trước 29/11: 1 (tray, q3, q5); 2 (tray) |
 | `q3_pool` · 4 (trước `tray_pool` bài 1, SK-071 bước 2) | bể bơi ngoài trời vắng người | empty outdoor swimming pool | An empty swimming pool · Bể bơi vắng người | 4 (q3). Trước 29/11: 1 (tray); 4 (tray, q3); 6 (tray) |
 | `explore_fansipan` · 2 | dãy Phan Xi Păng mờ sương (ảnh đúng nơi, CC0) | Fansipan peak | Fansipan, tall and misty · Phan Xi Păng cao vút, mờ sương | 2 (Học, tray, q3, thẻ) |
-| `explore_cool` · 2 | biển mây dưới các đỉnh núi | sea of clouds mountains | Clouds below the mountain tops · Mây trắng dưới các đỉnh núi | 2 (Học, q5); 6 (w2) |
+| `explore_cool` · 2 | biển mây dưới các đỉnh núi (ảnh SK-111 C, 01/12: các đỉnh núi tối nhô khỏi biển mây trắng, Commons CC BY 2.0, không phải Việt Nam) | sea of clouds mountains | Clouds below the mountain tops · Mây trắng dưới các đỉnh núi | 2 (Học, q5); 6 (w2) |
 | `explore_plain` · 3 | đồng bằng nhìn từ trên cao: nhiều thửa ruộng, phẳng tới chân trời (ảnh thật ở Bali, có đường thẳng, hàng dừa, không thấy nhà) | Mekong Delta fields aerial | Fields stretching far away · Ruộng đồng trải dài tít tắp | 3 (Học, q1, q4, q5, q6, từ `plain`, `wide`; không vào kệ từ 19/11); 4 (w1); 6 (q4, w3) |
 | `explore_village` · 3 | làng giữa ruộng lúa: nhà giữa luỹ tre, cây xanh, ruộng phía trước (ảnh lượt 2: Quảng Ngãi, CC0) | Vietnamese village rice fields | Houses among trees and fields · Nhà cửa giữa cây xanh và ruộng | 3 (Học, tray, từ `village`) |
 | `explore_river` · 4 | sông rộng nước nâu, thấy gợn nước chảy, hai bờ tre (ảnh lượt 2: sông Lô, Hà Giang, PD) | wide river ripples | A wide river with ripples · Dòng sông rộng gợn sóng | 4 (Học, tray, q1, q6, từ `river`); 5 (tray, w1); 6 (tray, q1); lượt 4 thêm kệ bài 1, 3 (`tray_river`) |
 | `explore_lake` · 4 | hồ lặng, thấy bờ bên kia, cây quanh bờ | calm lake trees shore | Calm water ringed by trees · Mặt nước lặng, cây mọc quanh bờ | 4 (Học, tray, q1, q2, q4, q5, từ `lake`); 5 (tray, q5, w1) |
-| `explore_sandy` · 5 | bãi cát khô, trắng, mịn bên mép nước lặng (ảnh lượt 2: Quy Nhơn, CC BY 2.0) | white sand beach Vietnam | Soft, pale sand by calm water · Bãi cát trắng mịn bên làn nước lặng | 5 (Học, tray, q1, q4 `alt` riêng "A quiet shore by calm water" · "Bờ biển vắng bên làn nước lặng", w3, từ `beach`, `sand`); 6 (q4) |
+| `explore_sandy` · 5 | bãi cát khô, màu nhạt, mịn bên mép nước lặng (ảnh SK-111 C, 01/12: bãi cát vàng nhạt, hàng dừa nghiêng, Commons CC BY 4.0; thay ảnh lượt 2 lệch tên tác giả) | pale sand beach palm trees | Soft, pale sand by calm water · Bãi cát trắng mịn bên làn nước lặng | 5 (Học, tray, q1, q4 `alt` riêng "A quiet shore by calm water" · "Bờ biển vắng bên làn nước lặng", w3, từ `beach`, `sand`); 6 (q4) |
 | `explore_rocky` · 5 | bãi đá tròn lớn sát mép nước, nước lặng (ảnh thật Boulders Beach) | rocky beach waves | Big round rocks by the sea · Tảng đá tròn lớn bên bờ biển | 5 (Học, tray, q1, q2, q4) |
 | `explore_island` · 5 | đảo nhỏ ven bờ, nước bao quanh bốn phía | small island aerial | A small, green land in the sea · Khoảnh đất xanh nhỏ giữa biển | 5 (Học, tray, q1, q3, q6, từ `island`); 6 (w1) |
 | `explore_cave` · 6 | cửa hang trong vách núi đá | cave entrance limestone | A dark opening in a rocky hill · Cửa tối trong vách núi đá | 6 (Học, tray, q1, q5, q6, từ `cave`) |
@@ -464,7 +464,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `explore_land` | Hills, mountains and a village · Đồi, núi và làng quê | 1 (`explore_high`, q2, từ `land`). **Chép mục** (ảnh đồi chè Mộc Châu, CC0) |
 
 - **Ảnh Discoverer có thể chép mục** nếu khớp brief (designer kiểm, không bắt buộc): `tray_mountain` (Three Peak Green, PD) cho `tray_mountain`; `tray_sea` hay `tray_atlantic` cho `tray_sea`; `tray_lake` (Calm Waters, PD) cho `explore_lake`; `tray_island` (đảo Hy Lạp, CC BY 2.0) cho `explore_island`; `tray_pond` (ao sen Bình Quới, CC BY 3.0) cho `q4_pond` bài 4; `ha_long` (Ha_Long_Bay.jpg, CC BY 2.5) cho `tray_rock_islands` và thẻ `ha_long_bay_card`; `tray_river` (sông miền Bắc có thuyền, CC0) cho `explore_by_river`. Ghi chú `note` "chép mục" như *Thời tiết và các mùa* đã làm.
-- **Đếm hình** (designer 19/11, sau lượt 2): 204 chỗ có hình; ảnh mới hai mươi chín (CC0 16, PD 3, PDM 1, CC BY 9); năm ảnh chép mục Discoverer (đồi chè `explore_high`, ruộng lúa `q2_rice` hai khung, sông Tràng An `explore_water`, hồ `explore_lake`, Hạ Long `tray_rock_islands`); hình vẽ bốn (năm file, bài 1); không hình ghép. `tray_sea` không còn chép mục Discoverer; bãi cát bài 5 không còn mượn ảnh của *Gọi tên và nhóm động vật*.
+- **Đếm hình** (designer 19/11, sau lượt 2): 204 chỗ có hình; ảnh mới hai mươi chín (CC0 16, PD 3, PDM 1, CC BY 9); năm ảnh chép mục Discoverer (đồi chè `explore_high`, ruộng lúa `q2_rice` hai khung, sông Tràng An `explore_water`, hồ `explore_lake`, Hạ Long `tray_rock_islands`); hình vẽ bốn (năm file, bài 1); không hình ghép. `tray_sea` không còn chép mục Discoverer; bãi cát bài 5 không còn mượn ảnh của *Gọi tên và nhóm động vật*. SK-111 C (01/12): ba ảnh đổi sang Commons có tác giả rõ (`explore_sandy` CC BY 4.0, `tray_hill` và `q4_hill` CC BY 2.0, `explore_cool` CC BY 2.0, trước là PDM); số đếm theo giấy phép ở trên chưa đếm lại, designer chốt sau `images check`.
 
 ### Lỗi hay gặp — người viết tự kiểm trước khi nộp
 

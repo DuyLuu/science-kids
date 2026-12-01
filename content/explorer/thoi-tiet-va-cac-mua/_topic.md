@@ -37,7 +37,7 @@ statement.vi: Trời nhiều mây là Mặt Trời đi mất.
 correction.en: The Sun is still there, behind the clouds.
 correction.vi: Mặt Trời vẫn ở đó, sau những đám mây.
 note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 1: ô Học Cloudy (câu chính "Clouds can hide the Sun for a while.", ví dụ "the Sun is still there"; từ SK-070 lô 2 ví dụ không còn được đọc, câu chính "che một lúc" và ảnh tia nắng sau mây mang ý sửa), câu q6 gắn key (Sai, hình nắng hắt sau mây `explore_cloudy`). Bài 2 w1 ôn lại ("Clouds can hide the Sun."). Không dạy vì sao có ngày, đêm (chủ đề bầu trời của câu D3, chưa chốt). Nháp AI 17/11/2026.
-> [CẦN KIỂM] Nguồn: gần ý Vosniadou và Brewer (1994), trẻ nhỏ giải thích đêm bằng "mây che Mặt Trời", "Mặt Trời đi chỗ khác"; phần còn lại là kinh nghiệm phổ thông. Người chuyên môn xác nhận đây là quan niệm có thật ở trẻ năm tới bảy tuổi.
+> [CẦN KIỂM] Nguồn: gần ý Vosniadou và Brewer (1994), trẻ nhỏ giải thích đêm bằng "mây che Mặt Trời", "Mặt Trời đi chỗ khác"; phần còn lại là kinh nghiệm phổ thông. Người chuyên môn xác nhận đây là quan niệm có thật ở trẻ năm tới bảy tuổi. SK-111 giữ cờ: dòng quan niệm, nguồn chỉ là tên công trình, không câu trích; cần người chuyên môn.
 
 ### flowers_only_in_spring
 id: 2d262417-78f4-49e5-bb8c-0f4d2b29e27f
@@ -46,7 +46,7 @@ statement.vi: Hoa chỉ nở vào mùa xuân.
 correction.en: Flame tree flowers bloom in summer.
 correction.vi: Hoa phượng nở vào mùa hè.
 note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 2: ô Học Summer (câu chính "Flame trees bloom red in summer."), Chơi (SK-071, 29/11: giỏ "Spring" và "Summer"; hoa phượng, hoa sen phải vào giỏ hè, `done` nói "Both spring and summer have flowers."; trước là nhóm Hoa có cả hoa đào, hoa phượng, hoa sen ở kệ), câu q6 gắn key (Sai, hình hoa phượng `explore_summer`). Không dùng phương án `summer_always_sunny`: bài 1 đã có câu nắng, mưa; câu hoa gắn với dấu hiệu Việt Nam rõ hơn. Nháp AI 17/11/2026.
-> [CẦN KIỂM] Nguồn: PM 17/11; tranh, bài hát thiếu nhi gắn hoa với mùa xuân ("mùa xuân, trăm hoa đua nở"). Hoa phượng nở vào mùa hè ở cả hai miền.
+> [CẦN KIỂM] Nguồn: PM 17/11; tranh, bài hát thiếu nhi gắn hoa với mùa xuân ("mùa xuân, trăm hoa đua nở"). Hoa phượng nở vào mùa hè ở cả hai miền. SK-111 giữ cờ: dòng quan niệm, nguồn là PM và kinh nghiệm, không có trang dẫn.
 
 ### winter_means_snow
 id: 68659082-55b5-43e1-908b-002c95b417d9
@@ -55,7 +55,7 @@ statement.vi: Mùa đông lúc nào cũng có tuyết.
 correction.en: Many places have cold winters with no snow.
 correction.vi: Nhiều nơi mùa đông lạnh mà không có tuyết.
 note: SK-075 (27/11, G5): correction cũ "Hanoi winters are cold, without snow." · "Mùa đông Hà Nội lạnh nhưng không có tuyết." (Hà Nội là ví dụ duy nhất của ý sửa); nay nói chung, bài 3 q6 `explanation_correct` đổi theo. Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 3: ô Học Winter (ví dụ "Hanoi is cold, but has no snow"; từ SK-070 lô 2 ví dụ không còn được đọc: câu chính tả mùa đông lạnh, có sương mù, ảnh phố không tuyết là bằng chứng, câu q6 thành suy luận từ ảnh như ý đồ gốc; xem bảng hệ quả SK-070 lô 2), câu q6 gắn key (Sai, hình phố mùa đông không tuyết `explore_winter`). Không dùng `all_trees_lose_leaves` (thuộc *Cây quanh em* bài 4). Nháp AI 17/11/2026.
-> [CẦN KIỂM] Nhiều nơi có mùa đông lạnh mà không có tuyết (ví dụ Hà Nội, Hồng Kông, vùng ven biển ôn hoà); ở Hà Nội tuyết, băng giá chỉ thỉnh thoảng có ở núi cao phía Bắc (Sa Pa, Mẫu Sơn). Nguồn quan niệm: tranh, phim, thiệp mùa đông có tuyết.
+> [CẦN KIỂM] Nhiều nơi có mùa đông lạnh mà không có tuyết (ví dụ Hà Nội, Hồng Kông, vùng ven biển ôn hoà); ở Hà Nội tuyết, băng giá chỉ thỉnh thoảng có ở núi cao phía Bắc (Sa Pa, Mẫu Sơn). Nguồn quan niệm: tranh, phim, thiệp mùa đông có tuyết. SK-111 giữ cờ: dòng quan niệm, không có trang dẫn cho phần khí hậu.
 
 ### four_seasons_everywhere
 id: 11449c4c-0861-4e6c-8b91-2babb51cd9c1
@@ -73,7 +73,7 @@ statement.vi: Hết tháng Mười Hai là hết tháng.
 correction.en: After December, January comes again.
 correction.vi: Hết tháng Mười Hai lại đến tháng Một.
 note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 5: ý chính hai, ô Học Twelve months (vòng mười hai hạt), câu q6 gắn key (Sai, hình vòng tháng `explore_months`). Câu không hỏi tên tháng: bé chỉ cần biết "lại bắt đầu". Không dùng `year_has_four_months` (dễ làm bé lẫn thêm mùa với tháng). Nháp AI 17/11/2026.
-> [CẦN KIỂM] Nguồn: trẻ dưới tám tuổi còn khó hiểu thời gian theo vòng (các nghiên cứu của William Friedman về hiểu biết tháng, mùa ở trẻ).
+> [CẦN KIỂM] Nguồn: trẻ dưới tám tuổi còn khó hiểu thời gian theo vòng (các nghiên cứu của William Friedman về hiểu biết tháng, mùa ở trẻ). SK-111 giữ cờ: dòng quan niệm, nguồn chỉ là tên tác giả, không câu trích.
 
 ### same_weather_all_year
 id: a88777a4-bd99-4cd6-be54-ad4f18902169
@@ -82,7 +82,7 @@ statement.vi: Cả năm thời tiết đều như nhau.
 correction.en: The weather changes with the seasons.
 correction.vi: Thời tiết thay đổi theo mùa.
 note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 6: ý chính một, bốn ô Học, câu q6 gắn key (Sai, hình ghép bốn mùa `explore_seasons`). Không dùng `seasons_come_once` (ý "mùa quay lại" đã có ở câu q2 Đúng của bài). Nháp AI 17/11/2026.
-> [CẦN KIỂM] Nguồn: ý chính của hai unit Year 1 (mục tiêu bắt buộc "quan sát thay đổi qua bốn mùa"); kinh nghiệm phổ thông.
+> [CẦN KIỂM] Nguồn: ý chính của hai unit Year 1 (mục tiêu bắt buộc "quan sát thay đổi qua bốn mùa"); kinh nghiệm phổ thông. SK-111 giữ cờ: dòng quan niệm, nguồn là sườn bài, không câu trích.
 
 ## Lộ trình
 
@@ -712,7 +712,7 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới; người viết
 > [CẦN KIỂM] Tên EN "flame tree", "blackboard tree", "yellow apricot blossom"; cách gọi "hoa học trò"; hoa sữa mọc thành chùm hoa nhỏ trắng; quả xoài treo thành chùm trên cây (thay ý "xoài chín vỏ chuyển vàng" 18/11); đèn ông sao năm cánh.
 
 **Chương trình và nguồn**
-> [CẦN KIỂM] Nguồn misconception: Vosniadou và Brewer (1994); William Friedman về hiểu biết tháng, mùa theo vòng ở trẻ; nguyên văn mục tiêu bắt buộc Science Year 1 của chương trình Anh (bốn mùa, thời tiết theo mùa, độ dài ngày); tháng trong năm ở Toán Year 1 (Anh) và Toán lớp một, hai (Việt Nam); SGK Tự nhiên và Xã hội lớp hai (CT GDPT 2018) dạy các mùa thế nào.
+> [CẦN KIỂM] Nguồn misconception: Vosniadou và Brewer (1994); William Friedman về hiểu biết tháng, mùa theo vòng ở trẻ; nguyên văn mục tiêu bắt buộc Science Year 1 của chương trình Anh (bốn mùa, thời tiết theo mùa, độ dài ngày); tháng trong năm ở Toán Year 1 (Anh) và Toán lớp một, hai (Việt Nam); SGK Tự nhiên và Xã hội lớp hai (CT GDPT 2018) dạy các mùa thế nào. SK-111 giữ cờ: đối chiếu chương trình, cần người chuyên môn.
 
 ### Lỗi hay gặp
 

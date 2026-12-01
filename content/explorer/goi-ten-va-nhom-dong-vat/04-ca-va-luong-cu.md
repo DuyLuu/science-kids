@@ -185,7 +185,7 @@ sentence.en: Amphibians live in water and on land.
 sentence.vi: Lưỡng cư sống được cả dưới nước và trên cạn.
 fact.en: Frogs lay soft, jelly-like eggs in water.
 fact.vi: Ếch đẻ những quả trứng mềm, trông như thạch, ở dưới nước.
-> [CẦN KIỂM] Ếch đẻ trứng dưới nước; trứng có lớp vỏ mềm như thạch. Nguồn (đã mở 25/11): National Park Service, "American bullfrogs: fast facts", https://www.nps.gov/articles/000/american-bullfrogs-fast-facts.htm (trứng đẻ thành "a jelly-like mass floating on the surface of the water"). Trang nói một loài ếch; câu nói chung cho ếch.
+> Đã kiểm SK-111 (National Park Service) Ếch đẻ trứng dưới nước; trứng có lớp vỏ mềm như thạch. Nguồn (đã mở 25/11): National Park Service, "American bullfrogs: fast facts", https://www.nps.gov/articles/000/american-bullfrogs-fast-facts.htm (trứng đẻ thành "a jelly-like mass floating on the surface of the water"). Trang nói một loài ếch; câu nói chung cho ếch.
 > `fact` mang ý của ví dụ bốn ("they lay eggs in water"), cụ thể hơn (trứng như thạch, giống thẻ "frog eggs" của câu q4): câu q4 (trứng, nòng nọc, ếch), câu w3 bài bảy ("Frogs lay eggs in water.") và câu w1 bài bốn *Lớn lên* cần (ngoại lệ luật 4). "jelly-like" đếm một từ. Luật 7: ảnh con ếch nhìn thẳng, không thấy trứng.
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
 image.alt.en: A frog seen from the front

@@ -305,12 +305,13 @@ feedback.vi: Nó đi tìm hoa lúc trời nắng.
 label.en: Walking outside
 label.vi: Đi bộ ngoài trời
 group: tray_day
-image.brief: [ảnh] Một nhóm trẻ nhỏ đi bộ ban ngày cùng người lớn, chụp từ phía sau, không thấy mặt, trời sáng; không chữ trên áo, không biển hiệu, không logo. Ảnh ngang có khoảng trống (thẻ Chơi vuông, thẻ ba lựa chọn 5:2 câu q4). Từ khoá tìm ảnh (EN): children walking daytime from behind; kids walking with adult back view
+image.brief: [ảnh] Ba bạn nhỏ đi bộ trên đường làng ban ngày, chụp từ phía sau, không thấy mặt, trời sáng; không chữ trên áo, không biển hiệu, không logo. Ảnh ngang có khoảng trống (thẻ Chơi vuông, thẻ ba lựa chọn 5:2 câu q4). Ảnh đang dùng (01/12, SK-111): Gadjoboy, CC BY 2.0, Commons. Từ khoá tìm ảnh (EN): children walking village road from behind; kids walking back view daytime
 image.alt.en: Children walking outside, from behind
 image.alt.vi: Các bạn nhỏ đi bộ ngoài trời, nhìn từ phía sau
 feedback.en: Look! Is the sky bright here?
 feedback.vi: Em nhìn xem, trời ở đây có sáng không?
 > Lượt 3 (designer 20/11): ảnh trẻ đeo cặp hợp giấy phép đều có chữ trên cặp; ảnh đang dùng là nhóm trẻ đi bộ ban ngày cùng người lớn, không cặp. Nhãn đổi từ "Going to school" · "Bạn nhỏ đi học" sang "Walking by day" · "Đi bộ ban ngày"; `alt` theo đề xuất designer.
+> SK-111 T1 (designer 01/12): ảnh đổi thành ba bạn nhỏ đi bộ trên đường làng, nhìn từ sau (Gadjoboy, CC BY 2.0, Commons), không còn người lớn; vẫn ban ngày, không thấy mặt. Nhãn, `alt`, `feedback` giữ nguyên vì vẫn đúng ảnh mới.
 > SK-071 (29/11): nhãn đổi từ "Walking by day" · "Đi bộ ban ngày" sang "Walking outside" · "Đi bộ ngoài trời" (đúng chữ lựa chọn câu q4), vì nhãn cũ có "by day" · "ban ngày" của tên giỏ: app đọc nhãn khi bé nhấc thẻ, nghe như nói luôn đáp án. Sinh lại clip nhãn EN và VI. `alt` (hình gốc, thẻ và câu q4) cũng bỏ "daytime" · "ban ngày" (SK-054: VoiceOver đọc `alt`): "Children walking outside, from behind" · "Các bạn nhỏ đi bộ ngoài trời, nhìn từ phía sau"; designer sửa `alt` trong mục ảnh `tray.tray_school`.
 > `feedback` sáu tới tám từ EN, không chứa chữ của tên giỏ đúng ở EN lẫn VI (thẻ giỏ đêm không có "awake", "night", "thức", "đêm"; thẻ giỏ ngày không có "awake", "day", "thức", "ngày"). Ở chế độ từng giỏ một, chỉ ba thẻ giỏ đêm có thể bị từ chối (lúc giỏ ngày mở); câu của ba thẻ giỏ ngày dùng khi chế độ khác cần.
 
@@ -441,7 +442,7 @@ image.alt.vi: Những đốm sáng nhỏ trên bãi cỏ
 correct: true
 label.en: walking outside
 label.vi: đi bộ ngoài trời
-image.brief: Dùng lại hình `tray_school`. Từ khoá tìm ảnh (EN): children walking daytime from behind
+image.brief: Dùng lại hình `tray_school` (ba bạn nhỏ đi bộ trên đường làng, nhìn từ sau). Từ khoá tìm ảnh (EN): children walking village road from behind
 image.alt.en: Children walking outside, from behind
 image.alt.vi: Các bạn nhỏ đi bộ ngoài trời, nhìn từ phía sau
 
@@ -561,7 +562,7 @@ image.alt.vi: Thị trấn yên tĩnh dưới trăng
 - **Loại hình:** hai hình vẽ giấy cắt `explore_day`, `explore_night` (mục `own`, `method: "drawn"`, credit "Science Kids"), cùng bố cục, cùng góc nhìn, cùng cỡ, chỉ đổi giờ. Mọi chỗ khác là ảnh chụp.
 - **Một câu, một kệ, một loại hình:** câu q1 hai hình vẽ; câu q2, q5 một hình vẽ; câu w2, q3, q4, q6 và kệ Chơi toàn ảnh chụp.
 - **Hình vẽ ban đêm:** sao là chấm sáng hay sao bốn cánh nhỏ, không sao năm cánh (dễ lẫn đèn ông sao), không nối nét chòm sao. Không bóng đổ dưới vật trong cả hai hình.
-- **Ảnh mới (bốn):** `explore_sleep` (giường buông màn), `tray_firefly_item` (đom đóm phát sáng, hình gốc của chủ đề), `tray_school` (các bạn nhỏ đi bộ ban ngày, chụp từ phía sau; lượt 3), `night_sky_card` (trăng trên thị trấn yên tĩnh, hình gốc của chủ đề; lượt 3).
+- **Ảnh mới (bốn):** `explore_sleep` (giường buông màn), `tray_firefly_item` (đom đóm phát sáng, hình gốc của chủ đề), `tray_school` (ba bạn nhỏ đi bộ trên đường làng ban ngày, chụp từ phía sau; lượt 3, đổi ảnh 01/12 SK-111 T1), `night_sky_card` (trăng trên thị trấn yên tĩnh, hình gốc của chủ đề; lượt 3).
 - **Ảnh cú (lượt 4):** `explore_owl` là ảnh mới, hình gốc của chủ đề (cú sừng mắt vàng mở to, trời chiều); không còn dùng `explore_hunt`.
 - **Dùng lại:** `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` `tray_bat`, `explore_fur`; `co-the-cua-em/nam-giac-quan-cua-em` `tray_rooster`; `lon-len/con-vat-doi-hinh-dang` `q4_butterfly`; bài 1 `tray_cat`, `tray_rice`; hàng rào tre.
 - **Trẻ trong ảnh:** `tray_school` chụp từ phía sau, ban ngày. Không trẻ ở ngoài ban đêm.

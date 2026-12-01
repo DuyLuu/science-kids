@@ -20,21 +20,20 @@
       "same_as": "learn.explore.explore_sandy"
     },
     "learn.explore.explore_sandy": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "50fafe28-ce1e-4cf1-a5a7-db7d8654e83b",
-      "source_url": "https://www.flickr.com/photos/85675121@N04/7848767300",
-      "file_url": "https://live.staticflickr.com/8304/7848767300_609fb198f4_b.jpg",
-      "title": "Qui Nhon Beach",
-      "author": "Loi Nguyen Duc",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koh Mak (island), Thailand, Palm trees on the beach",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.08,
+        "left": 0.05,
         "top": 0.3,
-        "width": 0.6,
+        "width": 0.7,
         "height": 0.7
       },
-      "note": "SK-058 lượt 2 (designer 19/11): bãi biển Quy Nhơn (Bình Định), trang Flickr đã mở 19/11, CC BY 2.0: dải cát trắng khô, mịn, cong theo mép nước xanh lặng, hàng dừa và đồi cây phía sau; vắng người, vài thanh gỗ trôi dạt trên cát; không chữ. Thay ảnh bãi triều ướt dùng lại của goi-ten-va-nhom-dong-vat (tester c5). Crop lấy bãi cát làm chủ thể."
+      "note": "SK-111 C (designer 01/12): thay ảnh Openverse/Flickr lệch tên tác giả (\"Qui Nhon Beach\": file ghi \"Loi Nguyen Duc\", Openverse ghi \"Nguyen Duc Loi\") bằng ảnh Wikimedia Commons có tác giả rõ trên trang gốc, kiểm lại khi images fetch. Ảnh mới: bãi cát vàng nhạt mịn cong theo mép nước xanh trong, lặng, hàng dừa nghiêng phía sau (đảo Koh Mak, Thái Lan; Vyacheslav Argenberg, CC BY 4.0, 4032×2688). Crop 1,5:1 lấy cát và nước, bỏ mép phải có vài người rất nhỏ ở xa; không chữ, không con vật. Khớp alt 'Soft, pale sand by calm water'. Brief trong bài còn ghi 'Quy Nhơn' (ghi chú ảnh cũ): xem SK-111 Thảo luận."
     },
     "learn.explore.explore_rocky": {
       "source": "Wikimedia Commons",
@@ -162,21 +161,20 @@
       "same_as": "learn.explore.explore_island"
     },
     "vocab.beach": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "50fafe28-ce1e-4cf1-a5a7-db7d8654e83b",
-      "source_url": "https://www.flickr.com/photos/85675121@N04/7848767300",
-      "file_url": "https://live.staticflickr.com/8304/7848767300_609fb198f4_b.jpg",
-      "title": "Qui Nhon Beach",
-      "author": "Loi Nguyen Duc",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koh Mak (island), Thailand, Palm trees on the beach",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.05,
-        "top": 0.45,
+        "left": 0.0,
+        "top": 0.4375,
         "width": 0.75,
-        "height": 0.55
+        "height": 0.5625
       },
-      "note": "SK-058 lượt 2 (designer 19/11): cùng ảnh learn.explore.explore_sandy, mục cắt 2:1 riêng cho thẻ từ."
+      "note": "SK-111 C (designer 01/12): thay ảnh Openverse/Flickr lệch tên tác giả (cùng ảnh explore_sandy cũ) bằng ảnh Wikimedia Commons có tác giả rõ trên trang gốc, kiểm lại khi images fetch. Cùng ảnh mới của learn.explore.explore_sandy, mục cắt 2:1 riêng cho thẻ từ: chân hàng dừa, bãi cát, nước lặng; bỏ mép phải có người."
     },
     "vocab.island": {
       "same_as": "learn.explore.explore_island"

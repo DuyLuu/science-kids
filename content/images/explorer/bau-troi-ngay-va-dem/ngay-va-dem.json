@@ -78,21 +78,20 @@
       "lesson": "lon-len/con-vat-doi-hinh-dang"
     },
     "tray.tray_school": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "a2bc4456-aa05-4dbe-afde-4ef5f43619b3",
-      "source_url": "https://www.flickr.com/photos/62476801@N05/6181658390",
-      "file_url": "https://live.staticflickr.com/6171/6181658390_be7c323a8f_b.jpg",
-      "title": "Home from the store",
-      "author": "lhepler",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amish_-_On_the_way_to_school_by_Gadjoboy.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Amish_-_On_the_way_to_school_by_Gadjoboy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Amish - On the way to school by Gadjoboy",
+      "author": "Gadjoboy",
       "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
-        "top": 0.3,
-        "width": 0.45,
-        "height": 0.6
+        "left": 0.29,
+        "top": 0.31,
+        "width": 0.33,
+        "height": 0.495
       },
-      "note": "SK-061 (designer 19/11): nhóm trẻ nhỏ đi bộ cùng người lớn ban ngày, nhìn từ phía sau; cắt lấy nửa trái (hai bạn quay lưng, áo hoa, áo kẻ), bỏ hai bạn quay mặt bên phải (tester A2). Bản Flickr của ảnh (bản Commons hay bị 429)."
+      "note": "SK-111 T1 (designer 01/12): đổi ảnh. Ảnh cũ (Flickr lhepler \"Home from the store\", chỉ có bản 1024 px) nới crop cho ≥ 600 px thì lộ mặt hai bé bên phải (tester T1), nên thay bằng ảnh Commons 3456×2304: ba bạn nhỏ đi bộ trên đường làng ban ngày, chụp hoàn toàn từ phía sau (mũ rơm, xách hộp cơm), không thấy mặt ai. Crop vuông 1140×1140 lấy ba bạn và mặt đường; bỏ hòm thư bên trái (có chữ tên nhà) và đường dây điện. Đã mở ảnh sau crop: không mặt người nào."
     },
     "q1": {
       "same_as": "w1",
@@ -116,21 +115,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_school": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "a2bc4456-aa05-4dbe-afde-4ef5f43619b3",
-      "source_url": "https://www.flickr.com/photos/62476801@N05/6181658390",
-      "file_url": "https://live.staticflickr.com/6171/6181658390_be7c323a8f_b.jpg",
-      "title": "Home from the store",
-      "author": "lhepler",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amish_-_On_the_way_to_school_by_Gadjoboy.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Amish_-_On_the_way_to_school_by_Gadjoboy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Amish - On the way to school by Gadjoboy",
+      "author": "Gadjoboy",
       "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.0,
-        "top": 0.33,
-        "width": 0.45,
-        "height": 0.5
+        "left": 0.29,
+        "top": 0.41,
+        "width": 0.6,
+        "height": 0.36
       },
-      "note": "SK-061 (designer 19/11): mục cắt riêng khung ngang cho thẻ ba lựa chọn 5:2 của cùng ảnh tray_school: nửa trái, các bạn quay lưng."
+      "note": "SK-111 T1 (designer 01/12): cùng ảnh mới của tray_school, khung 5:2 (2074×829) cho thẻ ba lựa chọn: ba bạn quay lưng ở một phần ba bên trái, đường làng bên phải; không hòm thư, không mặt người."
     },
     "q4.q4_bed": {
       "same_as": "learn.explore.explore_sleep"

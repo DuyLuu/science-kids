@@ -35,21 +35,20 @@
       "note": "SK-058 (designer 19/11): đỉnh Phan Xi Păng chụp từ Sa Pa (trang gốc: \"Der Fansipan\", \"Von Sa Pa aus aufgenommen\"), dãy núi cao nhiều lớp mờ sương dưới trời xanh; trên đỉnh có vài công trình rất nhỏ, mờ, không đọc ra; không cáp treo, không chữ, không người."
     },
     "learn.explore.explore_cool": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "2446d96f-055c-44b4-ae23-bcaa0422d132",
-      "source_url": "https://www.flickr.com/photos/76025239@N02/54777169576",
-      "file_url": "https://live.staticflickr.com/65535/54777169576_15326e40eb_b.jpg",
-      "title": "cloud hunting",
-      "author": "Oliver Nguyen",
-      "license": "PDM 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Temperature_Inversion_-_Flickr_-_Graham_Grinner_Lewis.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Temperature_Inversion_-_Flickr_-_Graham_Grinner_Lewis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Temperature Inversion - Flickr - Graham Grinner Lewis",
+      "author": "Graham Lewis",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.08,
-        "top": 0.03,
-        "width": 0.66,
-        "height": 0.64
+        "left": 0.0,
+        "top": 0.0,
+        "width": 0.9,
+        "height": 0.78
       },
-      "note": "SK-058 (designer 19/11): biển mây trắng dày dưới chân núi, một đỉnh núi tối nhô lên giữa mây, trời xanh, chụp từ đỉnh Phan Xi Păng (cùng loạt ảnh \"On top of Fansipan\" của tác giả; alt không nêu tên nơi). Crop bỏ mái nhà và phần lớn bóng cây ở góc dưới, giữ đỉnh núi nhô khỏi mây; còn ngọn một cành cây mảnh ở mép trái dưới. Không người, không chữ."
+      "note": "SK-111 C (designer 01/12): thay ảnh Openverse/Flickr lệch tên tác giả (\"cloud hunting\": file ghi \"Oliver Nguyen\", Openverse ghi \"Son Hoa Nguyen\") bằng ảnh Wikimedia Commons có tác giả rõ trên trang gốc, kiểm lại khi images fetch. Ảnh mới: biển mây trắng dày, các đỉnh núi tối nhô lên khỏi mây, trời xanh nhạt ở xa (Graham Lewis, CC BY 2.0, 4000×3000). Không tuyết, không người, không lều, không chữ. Crop 1,54:1 lấy dãy núi phía sau và quả đồi tối giữa mây, giữ khung vuông, 17:10, 4:3 vẫn thấy núi và mây. Khớp alt 'Clouds below the mountain tops'."
     },
     "tray.tray_mountain": {
       "same_as": "tray.tray_mountain",
@@ -112,21 +111,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_hill": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "5264a3f2-1524-4599-a934-eed2c305f753",
-      "source_url": "https://www.flickr.com/photos/76025239@N02/54749671788",
-      "file_url": "https://live.staticflickr.com/65535/54749671788_c2900ddb83_b.jpg",
-      "title": "Long Coc tea hill",
-      "author": "Oliver Nguyen",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-058 lượt 5 (designer 19/11): cùng ảnh tray.tray_hill ở bài 1, mục cắt dọc (~0,8:1) riêng cho thẻ order_sequence dọc; lấy quả đồi chè tròn ở giữa.",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rolling_Hills_-_Flickr_-_Jaykhuang.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Rolling_Hills_-_Flickr_-_Jaykhuang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rolling Hills - Flickr - Jaykhuang",
+      "author": "Jay Huang from Pleasanton, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.3,
-        "top": 0,
-        "width": 0.45,
-        "height": 1
-      }
+        "left": 0.05,
+        "top": 0.0,
+        "width": 0.4,
+        "height": 1.0
+      },
+      "note": "SK-111 C (designer 01/12): thay ảnh Openverse/Flickr lệch tên tác giả (\"Long Coc tea hill\" như tray.tray_hill bài 1) bằng ảnh Wikimedia Commons có tác giả rõ trên trang gốc, kiểm lại khi images fetch. Cùng ảnh mới của tray.tray_hill bài 1 (Jay Huang, CC BY 2.0), mục cắt dọc 0,8:1 (800×1000) riêng cho thẻ order_sequence; cũng hết image_small (bản cũ 461×576)."
     },
     "q4.q4_fields": {
       "same_as": "learn.explore.explore_flat",

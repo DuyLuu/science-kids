@@ -128,7 +128,7 @@ sentence.en: Legs help animals walk, run and jump.
 sentence.vi: Chân giúp con vật đi, chạy và nhảy.
 fact.en: Snakes slide along with no legs at all.
 fact.vi: Rắn trườn đi mà không có cái chân nào.
-> [CẦN KIỂM] Rắn không có chân, di chuyển bằng cách co duỗi cơ dọc thân. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Snake", https://animals.sandiegozoo.org/animals/snake ("…lack of legs, eyelids, or ear flaps distinguish snakes…" · "By squeezing and relaxing the muscles down each side of its body, a snake is able to move forward.").
+> Đã kiểm SK-111 (San Diego Zoo Wildlife Alliance) Rắn không có chân, di chuyển bằng cách co duỗi cơ dọc thân. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Snake", https://animals.sandiegozoo.org/animals/snake ("…lack of legs, eyelids, or ear flaps distinguish snakes…" · "By squeezing and relaxing the muscles down each side of its body, a snake is able to move forward.").
 > `fact` mang ý của ví dụ ba ("a snake has no legs"), thêm cách rắn di chuyển: sửa `all_animals_four_legs` (câu q4, q6 là DOK 2 đếm chân trên ảnh) và câu w1 bài sáu ("A snake has four legs.", Sai) cần (ngoại lệ luật 4). Ảnh con gà mái thấy hai chân, nên ý "hai chân" bé thấy được. Chữ in mười lăm từ.
 image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
 image.alt.en: A hen in a yard
@@ -150,7 +150,7 @@ sentence.en: Wings help birds and bats fly.
 sentence.vi: Cánh giúp chim và dơi bay.
 fact.en: A bat flies with its hands!
 fact.vi: Dơi bay bằng đôi bàn tay của nó!
-> [CẦN KIỂM] Cánh dơi là lớp da căng giữa các ngón tay rất dài; tên nhóm dơi (Chiroptera) nghĩa là "cánh tay". Nguồn (đã mở 25/11): National Park Service, "How bats fly", https://www.nps.gov/subjects/bats/how-bats-fly.htm ("a bat's wing resembles a modified human hand." · "flexible skin membrane that extends between each long finger bone"; Chiroptera means "hand wing").
+> Đã kiểm SK-111 (National Park Service) Cánh dơi là lớp da căng giữa các ngón tay rất dài; tên nhóm dơi (Chiroptera) nghĩa là "cánh tay". Nguồn (đã mở 25/11): National Park Service, "How bats fly", https://www.nps.gov/subjects/bats/how-bats-fly.htm ("a bat's wing resembles a modified human hand." · "flexible skin membrane that extends between each long finger bone"; Chiroptera means "hand wing").
 > Thay ví dụ hai ("a bat has wings of skin") bằng một điều bất ngờ hơn, không chép. Không trùng `fact` thẻ dơi ở bài hai ("Bats are the only mammals that really fly."). Luật 7: ảnh con cò đang bay, không thấy dơi.
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass

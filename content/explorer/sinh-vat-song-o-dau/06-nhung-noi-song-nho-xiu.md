@@ -141,7 +141,7 @@ sentence.en: Worms and ants hide under a stone.
 sentence.vi: Giun và kiến trốn dưới hòn đá.
 fact.en: Earthworms have no eyes, but they feel light.
 fact.vi: Giun đất không có mắt, nhưng vẫn cảm nhận được ánh sáng.
-> [CẦN KIỂM] Giun đất không có mắt nhưng có tế bào cảm nhận ánh sáng. Nguồn (đã mở 25/11): University of Illinois Extension, "Adventures with Earthworms: Anatomy", https://web.extension.illinois.edu/worms/anatomy/anatomy12.html ("I have cells in the front part of my body that are sensitive to light."); Woodland Trust, "Do worms have eyes?", https://www.woodlandtrust.org.uk/blog/2019/04/do-worms-have-eyes/ ("No, not really. Instead, they have cells called receptors that can sense whether it's light or dark.").
+> Đã kiểm SK-111 (Illinois Extension, Woodland Trust) Giun đất không có mắt nhưng có tế bào cảm nhận ánh sáng. Nguồn (đã mở 25/11): University of Illinois Extension, "Adventures with Earthworms: Anatomy", https://web.extension.illinois.edu/worms/anatomy/anatomy12.html ("I have cells in the front part of my body that are sensitive to light."); Woodland Trust, "Do worms have eyes?", https://www.woodlandtrust.org.uk/blog/2019/04/do-worms-have-eyes/ ("No, not really. Instead, they have cells called receptors that can sense whether it's light or dark.").
 > Nối ý "dưới đá tối" (ví dụ một, không còn được đọc) bằng một điều bé tò mò hơn. Chữ in mười lăm từ (câu chính bảy, `fact` tám). Không trùng câu ví dụ của từ `earthworm` ("Earthworms like damp, dark soil.").
 image.brief: [ảnh] Mặt đất ẩm ngay chỗ một hòn đá vừa được nhấc lên: đất sẫm màu, vài con kiến hoặc giun, rễ cỏ nhỏ, thấy mép hòn đá ở rìa ảnh, ảnh ngang; không có người, không có tay, không có chữ; không có rết, bọ cạp, rắn. Từ khoá tìm ảnh (EN): under a rock soil insects worms
 image.alt.en: Damp soil under a stone
@@ -162,7 +162,7 @@ sentence.en: Millipedes hide in piles of dry leaves.
 sentence.vi: Cuốn chiếu trốn trong đống lá khô.
 fact.en: Millipedes curl up tight to stay safe.
 fact.vi: Cuốn chiếu cuộn tròn mình thật chặt để tự bảo vệ.
-> [CẦN KIỂM] Cuốn chiếu cuộn tròn mình khi bị động. Nguồn (đã mở 25/11): Missouri Department of Conservation, "Millipedes", https://mdc.mo.gov/discover-nature/field-guide/millipedes ("They often curl into a coil when disturbed…").
+> Đã kiểm SK-111 (Missouri Department of Conservation) Cuốn chiếu cuộn tròn mình khi bị động. Nguồn (đã mở 25/11): Missouri Department of Conservation, "Millipedes", https://mdc.mo.gov/discover-nature/field-guide/millipedes ("They often curl into a coil when disturbed…").
 > Câu không rủ bé chạm vào cuốn chiếu. Luật 7: ảnh đống lá khô, không thấy cuốn chiếu. *Gọi tên và nhóm động vật* bài bảy có ví dụ cùng ý ("a millipede curls up when scared"), nhưng ô đó (từ SK-070 lô 1) có `fact` khác, nên bé nghe ý này lần đầu ở đây.
 image.brief: [ảnh] Một đống lá khô nâu dưới gốc cây trong vườn, ảnh ngang, chụp tầm thấp; không có con vật lớn, không có người, không có rác, không có lửa, không có chữ. Từ khoá tìm ảnh (EN): pile of dry leaves under tree
 image.alt.en: A pile of dry leaves
@@ -183,7 +183,7 @@ sentence.en: Ants walk up and down tree trunks.
 sentence.vi: Kiến bò lên bò xuống thân cây.
 fact.en: Ants follow a smell trail to find food.
 fact.vi: Kiến đi theo vệt mùi để tìm thức ăn.
-> [CẦN KIỂM] Kiến để lại vệt mùi trên đường đi; kiến khác lần theo vệt mùi tới chỗ có thức ăn. Nguồn (đã mở 25/11): University of Colorado Boulder, "Why and how do ants walk in a perfect line?", https://www.colorado.edu/today/node/54665 ("When an ant finds a promising snack, it marks its path with pheromones…" · "Fellow ants follow the trail by picking up the scent…").
+> Đã kiểm SK-111 (University of Colorado Boulder) Kiến để lại vệt mùi trên đường đi; kiến khác lần theo vệt mùi tới chỗ có thức ăn. Nguồn (đã mở 25/11): University of Colorado Boulder, "Why and how do ants walk in a perfect line?", https://www.colorado.edu/today/node/54665 ("When an ant finds a promising snack, it marks its path with pheromones…" · "Fellow ants follow the trail by picking up the scent…").
 > Ảnh một hàng kiến bò trên vỏ cây: câu khớp ảnh (hàng kiến đi theo nhau). Chữ in mười lăm từ.
 image.brief: [ảnh] Một hàng kiến bò trên vỏ thân cây sần sùi, chụp gần, ảnh ngang (cắt một đoạn vỏ cây nằm ngang khung); không có người, không có chữ. Từ khoá tìm ảnh (EN): ants trail on tree bark
 image.alt.en: Ants on a tree trunk
@@ -204,7 +204,7 @@ sentence.en: Moss and tiny ferns grow on old walls.
 sentence.vi: Rêu và dương xỉ nhỏ mọc trên tường cũ.
 fact.en: Spiders and geckos hide in wall cracks.
 fact.vi: Nhện và thạch sùng trốn trong các khe tường.
-> [CẦN KIỂM] Nhện giăng tơ trong khe, lỗ nhỏ; thạch sùng trốn trong khe tường. Nguồn (đã mở 25/11, ghép hai trang): Natural History Museum of Los Angeles County, GeckoWatch, "Finding and photographing geckos", https://nhm.org/community-science-nhm/geckowatch/finding-and-photographing-geckos ("…a gecko can hide (for example, in cracks in walls, under eaves…)"); Utah State University Extension, "Crevice weaving spiders", https://extension.usu.edu/planthealth/ipm/notes_nuisance/crevice-weaving-spiders ("[These spiders] make webs in small holes or crevices around structures.").
+> Đã kiểm SK-111 (Natural History Museum of Los Angeles County, Utah State Extension) Nhện giăng tơ trong khe, lỗ nhỏ; thạch sùng trốn trong khe tường. Nguồn (đã mở 25/11, ghép hai trang): Natural History Museum of Los Angeles County, GeckoWatch, "Finding and photographing geckos", https://nhm.org/community-science-nhm/geckowatch/finding-and-photographing-geckos ("…a gecko can hide (for example, in cracks in walls, under eaves…)"); Utah State University Extension, "Crevice weaving spiders", https://extension.usu.edu/planthealth/ipm/notes_nuisance/crevice-weaving-spiders ("[These spiders] make webs in small holes or crevices around structures.").
 > `fact` mang ý của ví dụ hai, ba ("a spider in a crack", "a gecko on the wall"): câu q2 ("A spider can live on an old wall.") cần (ngoại lệ luật 4). Câu q2 là DOK 1 nên nhớ lại được. Luật 7: ảnh tường rêu, không thấy nhện, thạch sùng. Chữ in mười lăm từ.
 image.brief: [ảnh] Một đoạn tường gạch cũ phủ rêu xanh, có vài cây dương xỉ nhỏ mọc ở khe gạch, ảnh ngang; không có cửa, không có biển, không có người, không có chữ hay hình vẽ trên tường. Từ khoá tìm ảnh (EN): old brick wall moss small ferns
 image.alt.en: Moss on an old wall

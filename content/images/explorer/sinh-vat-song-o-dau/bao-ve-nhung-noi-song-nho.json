@@ -270,12 +270,12 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "openverse_id": "862913f0-dae7-41c7-b82a-d100a070ac10",
       "crop": {
-        "left": 0.1701,
-        "top": 0.456,
-        "width": 0.3998,
-        "height": 0.188
+        "left": 0.0,
+        "top": 0.448,
+        "width": 0.5865,
+        "height": 0.276
       },
-      "note": "SK-046 (designer 14/11): Bó ống tre trong hộp gỗ cho ong; cắt bỏ biển chữ, chỉ còn đầu ống tre. Crop cho khung c3."
+      "note": "SK-046 (designer 14/11): Bó ống tre trong hộp gỗ cho ong; cắt bỏ biển chữ, chỉ còn đầu ống tre. Crop cho khung c3. SK-111 B (designer 01/12): nới crop 5:2 (Flickr chỉ có bản 1024 px) cho cạnh dài ≥ 600 (image_small): 600×240; dừng trước mép biển chữ (x 605 px) để không có chữ."
     },
     "q3.q3_sticks": {
       "source": "Wikimedia Commons",

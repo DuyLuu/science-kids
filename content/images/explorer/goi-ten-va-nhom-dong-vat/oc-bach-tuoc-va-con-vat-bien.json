@@ -428,12 +428,12 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "openverse_id": "8f30d227-6912-4a67-b2f0-8441d58220cd",
       "crop": {
-        "left": 0.336,
-        "top": 0.254,
-        "width": 0.328,
-        "height": 0.493
+        "left": 0.2,
+        "top": 0.05,
+        "width": 0.6,
+        "height": 0.9
       },
-      "note": "SK-081/SK-071 (content-editor 29/11, nháp; designer xem lại): ảnh giỏ 'Fish'. Chép nguyên mục tray.tray_fish của cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay (bản cắt vuông của q4.q4_fish bài con-vat-nuoi-trong-nha, designer 18/11)."
+      "note": "SK-081/SK-071 (content-editor 29/11, nháp; designer xem lại): ảnh giỏ 'Fish'. Chép nguyên mục tray.tray_fish của cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay (bản cắt vuông của q4.q4_fish bài con-vat-nuoi-trong-nha, designer 18/11). SK-111 B (designer 01/12): nới crop (Flickr chỉ có bản 1023 px) cho cạnh dài ≥ 600 (image_small): 614×614, thấy cả đàn cá nhỏ trên cát."
     },
     "tray.tray_penguin": {
       "same_as": "tray.tray_penguin",

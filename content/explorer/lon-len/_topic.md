@@ -71,7 +71,7 @@ statement.vi: Hạt không phải do cây làm ra.
 correction.en: Seeds grow inside the fruit of a plant.
 correction.vi: Hạt nằm trong quả của cây.
 note: Key ở bảng "Phạm vi" SK-053 (PM đặt; starter quiz Oak Y2 Growing plants L1). Dạy ở bài 5: ô Fruit and seeds (quả đậu có hạt, cà chua có hạt), kệ Chơi (nhóm Quả), câu q5 (xoài có hạt), câu q6 gắn key ("Seeds just come from the soil.", Sai, hình hạt đậu; câu viết khẳng định). Không dùng phương án trees_live_forever (thành ví dụ hai ô Grow old). Khác key trees_not_from_seeds của Cây quanh em bài 1 (cây to có mọc từ hạt không; ở đây là hạt từ đâu ra). Nháp AI 18/11/2026.
-> [CẦN KIỂM] Nguồn quan niệm: starter quiz Oak; người chuyên môn xác nhận trẻ năm tới bảy tuổi Việt Nam hay nghĩ hạt "có sẵn", "mua ở chợ" mà không nối với quả của cây.
+> [CẦN KIỂM] Nguồn quan niệm: starter quiz Oak; người chuyên môn xác nhận trẻ năm tới bảy tuổi Việt Nam hay nghĩ hạt "có sẵn", "mua ở chợ" mà không nối với quả của cây. SK-111 giữ cờ: dòng quan niệm, cần người chuyên môn; nguồn chỉ là sườn bài.
 
 ### animals_need_different_things
 id: 052b7865-7cc4-4b49-8450-1237e4faa3f4

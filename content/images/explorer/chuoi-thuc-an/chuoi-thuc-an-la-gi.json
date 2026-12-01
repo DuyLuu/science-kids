@@ -103,12 +103,12 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.35,
-        "top": 0.33,
-        "width": 0.4,
-        "height": 0.6
+        "left": 0.25,
+        "top": 0.1,
+        "width": 0.6,
+        "height": 0.9
       },
-      "note": "SK-045 (designer 14/11): cùng ảnh w1_hat của bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha, crop vuông lấy một chiếc nón cho ô kệ."
+      "note": "SK-045 (designer 14/11): cùng ảnh w1_hat của bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha, crop vuông lấy một chiếc nón cho ô kệ. SK-111 B (designer 01/12): ảnh gốc chỉ 1024×681 nên nới crop cho cạnh dài ≥ 600 (image_small): 614×613, cùng tâm crop cũ."
     },
     "tray.tray_cabbage": {
       "source": "Wikimedia Commons",

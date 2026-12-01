@@ -109,7 +109,7 @@ sentence.en: Near the beach, the water is shallow.
 sentence.vi: Gần bãi biển, nước biển nông.
 fact.en: Sunlight shines all the way to the sand.
 fact.vi: Ánh nắng chiếu xuyên xuống tận lớp cát dưới đáy.
-> [CẦN KIỂM] Ở chỗ nước nông gần bờ, ánh nắng xuyên tới đáy; càng xuống sâu càng ít ánh sáng. Nguồn: NOAA Ocean Service, "How far does light travel in the ocean?", https://oceanservice.noaa.gov/facts/light_travel.html
+> [CẦN KIỂM] Ở chỗ nước nông gần bờ, ánh nắng xuyên tới đáy; càng xuống sâu càng ít ánh sáng. Nguồn: NOAA Ocean Service, "How far does light travel in the ocean?", https://oceanservice.noaa.gov/facts/light_travel.html · SK-111 giữ cờ: nguồn chỉ có tên trang, không câu trích hay lời trang.
 > `fact` mang ý của ví dụ một, vì gợi ý câu q2, q3 và câu q4 (xếp từ nông tới sâu, tối dần) dựa vào ý "chỗ nông có nắng tới đáy" (SK-070 B4).
 image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): empty beach blue sea
 image.alt.en: A beach by the sea
@@ -131,7 +131,7 @@ sentence.en: Coral reefs are warm and full of fish.
 sentence.vi: Rạn san hô ấm và có rất nhiều cá.
 fact.en: Sea turtles sleep underwater on the reef.
 fact.vi: Rùa biển ngủ ngay dưới nước, trên rạn san hô.
-> [CẦN KIỂM] Rùa biển xanh ngủ dưới nước nhiều giờ, thường nằm dưới gờ đá ở rạn san hô. Nguồn (đã mở 25/11): NOAA Fisheries, "10 tremendous turtle facts", https://www.fisheries.noaa.gov/feature-story/10-tremendous-turtle-facts (trang nói rùa biển ngủ cả dưới nước) và NOAA Office of National Marine Sanctuaries, "Green sea turtle", https://sanctuaries.noaa.gov/vr/hawaii-humpback-whale/green-sea-turtle (trang nói rùa xanh kiếm ăn quanh rạn san hô, thỉnh thoảng nằm nghỉ dưới gờ đá hay trong hốc). **Nguồn đỡ một phần:** không trang nào nói trọn "ngủ dưới nước, trên rạn san hô"; câu ghép hai trang (ngủ dưới nước, nghỉ ở rạn). Người duyệt chuyên môn xem.
+> [CẦN KIỂM] Rùa biển xanh ngủ dưới nước nhiều giờ, thường nằm dưới gờ đá ở rạn san hô. Nguồn (đã mở 25/11): NOAA Fisheries, "10 tremendous turtle facts", https://www.fisheries.noaa.gov/feature-story/10-tremendous-turtle-facts (trang nói rùa biển ngủ cả dưới nước) và NOAA Office of National Marine Sanctuaries, "Green sea turtle", https://sanctuaries.noaa.gov/vr/hawaii-humpback-whale/green-sea-turtle (trang nói rùa xanh kiếm ăn quanh rạn san hô, thỉnh thoảng nằm nghỉ dưới gờ đá hay trong hốc). **Nguồn đỡ một phần:** không trang nào nói trọn "ngủ dưới nước, trên rạn san hô"; câu ghép hai trang (ngủ dưới nước, nghỉ ở rạn). Người duyệt chuyên môn xem. SK-111 giữ cờ: nguồn đỡ một phần (ghép hai trang).
 > `fact` mang ý của ví dụ ba ("sea turtles rest on the reef"): món rùa biển ở kệ Chơi thuộc nhóm "Coral reef", bài 8 câu q3 hỏi rùa biển sống ở đâu (SK-070 B4). Không trùng `fact` thẻ rùa biển ("Sea turtles swim very far across the sea.").
 image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
 image.alt.en: A coral reef under the sea
@@ -154,7 +154,7 @@ sentence.en: Whales swim in the wide open sea.
 sentence.vi: Cá voi bơi giữa biển khơi rộng lớn.
 fact.en: Whales and dolphins breathe air, just like you.
 fact.vi: Cá voi và cá heo cũng hít thở không khí, giống như em.
-> [CẦN KIỂM] Cá voi, cá heo là động vật có vú, thở bằng phổi, phải ngoi lên mặt nước để hít không khí. Nguồn (đã mở 25/11): NOAA Fisheries, "11 cool cetacean facts", https://www.fisheries.noaa.gov/feature-story/11-cool-cetaceans-facts (trang nói cá voi và cá heo vẫn cần hít thở không khí) và NOAA, "Marine mammals", https://www.noaa.gov/resource-collections/marine-mammals (trang nói thú biển thở không khí bằng phổi).
+> Đã kiểm SK-111 (NOAA Fisheries, NOAA; dòng ghi lại lời trang) Cá voi, cá heo là động vật có vú, thở bằng phổi, phải ngoi lên mặt nước để hít không khí. Nguồn (đã mở 25/11): NOAA Fisheries, "11 Cool Facts About Whales, Dolphins, and Porpoises", https://www.fisheries.noaa.gov/feature-story/11-cool-cetaceans-facts (trang nói cá voi và cá heo vẫn cần hít thở không khí) và NOAA, "Marine mammals", https://www.noaa.gov/resource-collections/marine-mammals (trang nói thú biển thở không khí bằng phổi).
 > `fact` gộp ví dụ hai ("dolphins swim here, too") và ba ("whales come up to breathe air"): món cá heo ở kệ Chơi thuộc nhóm "Open sea" (SK-070 B4). Nối với câu w2 (cá heo là động vật có vú).
 image.brief: Dùng lại hình `tray_pacific` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): humpback whale breaching ocean
 image.alt.en: A whale in a wide blue ocean
@@ -176,7 +176,7 @@ sentence.en: The deep sea is dark and cold.
 sentence.vi: Biển sâu tối và lạnh.
 fact.en: Some jellyfish down here glow like lamps.
 fact.vi: Có loài sứa ở dưới sâu phát sáng như những ngọn đèn.
-> [CẦN KIỂM] Nhiều loài sứa biển sâu tự phát sáng (phát quang sinh học). Nguồn: NOAA Ocean Exploration, "What is bioluminescence?", https://oceanexplorer.noaa.gov/facts/bioluminescence.html
+> [CẦN KIỂM] Nhiều loài sứa biển sâu tự phát sáng (phát quang sinh học). Nguồn: NOAA Ocean Exploration, "What is bioluminescence?", https://oceanexplorer.noaa.gov/facts/bioluminescence.html · SK-111 giữ cờ: nguồn chỉ có tên trang, không câu trích hay lời trang.
 > `fact` mang ý của ví dụ ba và gọi tên con sứa trên ô "Deep sea": câu q5 ("Which animal lives in the dark deep sea?") và món sứa ở nhóm "Deep sea" cần nối sứa với biển sâu, mà câu chính không nhắc sứa (SK-070 B4). "Some" vì chưa chắc con sứa trong ảnh NOAA phát sáng.
 image.brief: [ảnh] Một con sứa biển sâu trong suốt trôi giữa làn nước tối gần như đen, ảnh NOAA (phạm vi công cộng), trang gốc ghi độ sâu hoặc ghi là sứa biển sâu; thấy rõ thân sứa và tua, sứa sáng lên trên nền tối; ảnh ngang, sứa ở giữa có khoảng trống xung quanh (dùng cả khung vuông ở Học, kệ Chơi, thẻ sắp thứ tự câu q4 và thẻ ba lựa chọn rất ngang câu q3, q5); không có máy móc, dây cáp, thước đo, chữ, logo, rác. Không dùng sứa ở vùng nước nông, sứa dạt bãi biển, sứa trong bể kính; không dùng cá lồng đèn; không đặt cạnh ảnh sứa `explore_jelly` của chủ đề số một. Từ khoá tìm ảnh (EN): deep sea jellyfish NOAA; Okeanos Explorer jellyfish
 image.alt.en: A see-through jellyfish

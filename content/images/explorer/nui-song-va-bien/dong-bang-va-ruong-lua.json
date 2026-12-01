@@ -46,12 +46,12 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.3,
+        "left": 0.28,
         "top": 0.5,
-        "width": 0.56,
+        "width": 0.6,
         "height": 0.48
       },
-      "note": "SK-058 lượt 2 (designer 19/11): làng quê ở Quảng Ngãi (trang Flickr ghi \"Vietnam, Quang Ngai\", CC0 đã mở trang 19/11): nhà mái tôn đỏ, xanh nằm giữa luỹ tre, cây xanh và hàng dừa, phía trước là ruộng lúa xanh phẳng; không người, không chữ. Crop bỏ dải núi mờ phía sau (để không lẫn với nhóm bẫy đất cao), giữ ngọn cây, mái nhà và ruộng."
+      "note": "SK-058 lượt 2 (designer 19/11): làng quê ở Quảng Ngãi (trang Flickr ghi \"Vietnam, Quang Ngai\", CC0 đã mở trang 19/11): nhà mái tôn đỏ, xanh nằm giữa luỹ tre, cây xanh và hàng dừa, phía trước là ruộng lúa xanh phẳng; không người, không chữ. Crop bỏ dải núi mờ phía sau (để không lẫn với nhóm bẫy đất cao), giữ ngọn cây, mái nhà và ruộng. SK-111 B (designer 01/12): nới crop ngang (Flickr chỉ có bản 1024 px) cho cạnh dài ≥ 600 (image_small): 614×294."
     },
     "learn.explore.explore_rice": {
       "same_as": "learn.explore.explore_flat",
@@ -66,21 +66,20 @@
       "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
     },
     "tray.tray_village": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "a05f7cde-f520-4c81-bd92-fb0391221954",
-      "source_url": "https://www.flickr.com/photos/191211375@N03/50694127107",
-      "file_url": "https://live.staticflickr.com/65535/50694127107_71d4177004_b.jpg",
-      "title": "rice field",
-      "author": "cosmicwindblown1",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rural_Paddy_Field_Path_Bangladesh.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rural_Paddy_Field_Path_Bangladesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rural Paddy Field Path Bangladesh",
+      "author": "Ramim Hosain",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.52,
-        "top": 0.47,
-        "width": 0.33,
-        "height": 0.33
+        "left": 0.08,
+        "top": 0.14,
+        "width": 0.24,
+        "height": 0.36
       },
-      "note": "SK-058 lượt 4 (designer 19/11): cùng ảnh learn.explore.explore_village, mục cắt riêng cho món kệ Chơi: chỉ lấy cụm mái nhà giữa cây, bỏ gần hết ruộng lúa phía trước để món không lẫn với nhóm Ruộng lúa."
+      "note": "SK-111 T2 (designer 01/12): đổi ảnh. Ảnh cũ (Flickr cosmicwindblown1, chỉ cao 612 px) muốn ô vuông ≥ 600 phải lấy hết chiều cao nên lộ dãy núi, gợi sai giỏ \"Up high\" (tester T2). Ảnh mới Commons 5793×3863, đồng bằng phẳng, không núi, không đồi. Crop vuông 1390×1390: cụm nhà mái tôn giữa cây và hàng cau ở nửa trên, ruộng lúa phẳng nửa dưới; nhà là chủ thể để thẻ Làng quê không lẫn thẻ Ruộng lúa. Không người. Ảnh Học explore_village giữ ảnh cũ (khung đó không có núi)."
     },
     "tray.tray_river": {
       "same_as": "learn.explore.explore_river",

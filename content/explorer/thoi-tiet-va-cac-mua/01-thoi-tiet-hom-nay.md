@@ -124,7 +124,7 @@ sentence.en: Sunny days are bright and often hot.
 sentence.vi: Ngày nắng trời sáng và thường nóng.
 fact.en: Looking at the Sun can hurt your eyes.
 fact.vi: Nhìn vào Mặt Trời có thể làm hại mắt em.
-> [CẦN KIỂM] Nhìn thẳng vào Mặt Trời, kể cả trong thời gian ngắn, có thể làm hỏng mắt. Nguồn (đã mở 26/11): NASA Science, "Eclipse Safety", https://science.nasa.gov/eclipses/safety/ ("it is not safe to look directly at the Sun without specialized eye protection for solar viewing."); Cleveland Clinic, "Solar Retinopathy", https://my.clevelandclinic.org/health/diseases/solar-retinopathy ("Staring at the sun … can damage the retinas in your eyes").
+> [CẦN KIỂM] Nhìn thẳng vào Mặt Trời, kể cả trong thời gian ngắn, có thể làm hỏng mắt. Nguồn (đã mở 26/11): NASA Science, "Eclipse Safety", https://science.nasa.gov/eclipses/safety/ ("it is not safe to look directly at the Sun without specialized eye protection for solar viewing."); Cleveland Clinic, "Solar Retinopathy", https://my.clevelandclinic.org/health/diseases/solar-retinopathy ("Staring at the sun … can damage the retinas in your eyes"). SK-111 giữ cờ: dòng an toàn (mắt); nguồn NASA, Cleveland Clinic đỡ đúng câu, chờ người kiểm.
 > Lời dặn an toàn bắt buộc của ô (trước là ví dụ một "never look straight at the Sun"), nay nói bằng lý do (luật 5, Quyết định 22), không dùng khuôn "look, but never touch". Không bảo bé nhìn lên trời.
 image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
@@ -147,7 +147,7 @@ sentence.en: Clouds can hide the Sun for a while.
 sentence.vi: Mây có thể che Mặt Trời một lúc.
 fact.en: Clouds are made of tiny water drops.
 fact.vi: Đám mây được tạo nên từ những giọt nước nhỏ xíu.
-> [CẦN KIỂM] Mây gồm rất nhiều giọt nước (hay tinh thể băng) nhỏ xíu. Nguồn (đã mở 26/11): Met Office, "Clouds", https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds ("The water vapour (gas) then condenses to form tiny water droplets (liquid)."); NOAA NESDIS (K-12), "Types of Clouds", https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/types-of-clouds ("All clouds are made up of basically the same thing: water droplets or ice crystals that float in the sky."). Câu bỏ ý tinh thể băng (mây cao): đơn giản hoá cho trẻ.
+> Đã kiểm SK-111 (Met Office, NOAA NESDIS) Mây gồm rất nhiều giọt nước (hay tinh thể băng) nhỏ xíu. Nguồn (đã mở 26/11): Met Office, "Clouds", https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds ("The water vapour (gas) then condenses to form tiny water droplets (liquid)."); NOAA NESDIS (K-12), "Types of Clouds", https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/types-of-clouds ("All clouds are made up of basically the same thing: water droplets or ice crystals that float in the sky."). Câu bỏ ý tinh thể băng (mây cao): đơn giản hoá cho trẻ.
 > Không nói chữ "still there", "goes away" của câu q6 (`sun_gone_when_cloudy`, DOK 2). EN bảy từ (câu chính tám từ, chữ in mười lăm). Câu nói "drops of water", không nói tinh thể băng (khái niệm mới). Không trùng câu ví dụ từ `cloudy`, `weather`.
 image.brief: [ảnh] Bầu trời nhiều mây, Mặt Trời nằm sau một đám mây dày, thấy rõ những tia nắng lọt qua mép mây toả xuống; đĩa Mặt Trời bị mây che kín, ảnh không chói; trời xanh quanh đám mây, khung chỉ có trời, không thấy mặt đất; ảnh ngang có khoảng trống (dùng cả khung vuông ở Học và khung 4:3 của câu q6); không có người, không có máy bay, không có cầu vồng, không có chữ; không mây giông đen kịt, không sét. Từ khoá tìm ảnh (EN): sun behind clouds; sunbeams through clouds; crepuscular rays
 image.alt.en: Sunbeams through the clouds
@@ -169,7 +169,7 @@ sentence.en: Rain falls and everything gets wet.
 sentence.vi: Mưa rơi xuống, mọi thứ đều ướt.
 fact.en: After rain, the ground has a special smell.
 fact.vi: Sau cơn mưa, mặt đất có một mùi rất riêng.
-> [CẦN KIỂM] Mưa rơi xuống đất khô làm bay lên một mùi rất riêng (gọi là petrichor; một phần do chất geosmin của vi khuẩn trong đất). Nguồn (đã mở 26/11): MIT News, "Rainfall can release aerosols, study finds" (2015), https://news.mit.edu/2015/rainfall-can-release-aerosols-0114 (petrichor, "the smell released after a light rain"); PBS (video ACS Reactions), https://www.pbs.org/video/whats-that-after-rain-smell-made-of-trvyo8 ("The earthy smell of a gentle rain after a dry spell is so evocative that it has its own word.").
+> Đã kiểm SK-111 (MIT News, PBS) Mưa rơi xuống đất khô làm bay lên một mùi rất riêng (gọi là petrichor; một phần do chất geosmin của vi khuẩn trong đất). Nguồn (đã mở 26/11): MIT News, "Rainfall can release aerosols, study finds" (2015), https://news.mit.edu/2015/rainfall-can-release-aerosols-0114 (petrichor, "the smell released after a light rain"); PBS (video ACS Reactions), https://www.pbs.org/video/whats-that-after-rain-smell-made-of-trvyo8 ("The earthy smell of a gentle rain after a dry spell is so evocative that it has its own word.").
 > Không dùng ý ếch kêu sau mưa (ví dụ ba; lô 1 đã có hai câu ếch kêu, bài học lô 1 mục 3). Luật 7: mùi không thấy trong ảnh. *Cơ thể của em* bài bốn có ví dụ "the ground after rain" ở ô Smell (không còn được đọc từ lô 2): không trùng `fact`.
 image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
 image.alt.en: Heavy rain falling
@@ -192,7 +192,7 @@ sentence.en: On cold days, we wear a warm coat.
 sentence.vi: Trời lạnh, mình mặc áo khoác ấm.
 fact.en: A coat keeps your own warmth inside.
 fact.vi: Áo khoác giữ hơi ấm của chính em ở bên trong.
-> [CẦN KIỂM] Áo khoác không tự làm ra hơi ấm; nó giữ lớp không khí và hơi ấm của cơ thể lại. Nguồn (đã mở 26/11): Science Learning Hub (New Zealand), "Insulation", https://www.sciencelearn.org.nz/resources/1006-insulation ("Air is trapped between the layers of clothes and reduces the amount of heat energy that is lost."); UNSW Physclips, "Thermal radiation", https://animations.physics.unsw.edu.au/jw/thermal-radiation.htm (lớp cách nhiệt là "the air trapped between you and the fabric").
+> Đã kiểm SK-111 (Science Learning Hub, UNSW Physclips) Áo khoác không tự làm ra hơi ấm; nó giữ lớp không khí và hơi ấm của cơ thể lại. Nguồn (đã mở 26/11): Science Learning Hub (New Zealand), "Insulation", https://www.sciencelearn.org.nz/resources/1006-insulation ("Air is trapped between the layers of clothes and reduces the amount of heat energy that is lost."); UNSW Physclips, "Thermal radiation", https://animations.physics.unsw.edu.au/jw/thermal-radiation.htm (lớp cách nhiệt là "the air trapped between you and the fabric").
 > Không nói khăn len (câu q5 "A scarf is good for a hot day.", DOK 2). Gần ý câu ví dụ từ `coat` của bài 3 ("My coat keeps me warm."), khác bài và khác ý (của chính em).
 image.brief: [ảnh] Một chiếc áo phao màu trơn (đỏ) treo trên móc áo, nền trơn tối, thấy cả chiếc áo; không có người mặc, không có nhãn hiệu, không có chữ hay hình in trên áo, không có bao bì, không có tuyết. Từ khoá tìm ảnh (EN): winter coat hanger; puffer jacket hanger; wool coat hanging
 image.alt.en: A warm coat on a hanger

@@ -100,12 +100,12 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
-        "left": 0.3906,
-        "top": 0.0586,
-        "width": 0.5469,
-        "height": 0.8199
+        "left": 0.37,
+        "top": 0.03,
+        "width": 0.6,
+        "height": 0.9
       },
-      "note": "Designer (agent) 19/11 lượt 4, SK-053: thay ảnh diều (lượt 3; trùng nhóm bẫy \"Toys\" trên kệ) bằng một dây phơi đầy khăn vải nhiều màu (đỏ, tím, xanh lá, xanh dương, trắng, vàng, cam) bay lệch theo gió dưới trời xanh mây gió; dải cam bên phải tung ngang. Không người, không chữ, không đồ chơi; dưới khung còn dải đất khô, vài bụi cỏ nhỏ và mái lều chợ xa. Khung vuông món Chơi, lấy nửa phải dây phơi. Flickr ghi CC BY 2.0, tên thật McKay Savage (đã mở trang 19/11). Ảnh ruộng lúa ở chủ đề khác giữ nguyên."
+      "note": "Designer (agent) 19/11 lượt 4, SK-053: thay ảnh diều (lượt 3; trùng nhóm bẫy \"Toys\" trên kệ) bằng một dây phơi đầy khăn vải nhiều màu (đỏ, tím, xanh lá, xanh dương, trắng, vàng, cam) bay lệch theo gió dưới trời xanh mây gió; dải cam bên phải tung ngang. Không người, không chữ, không đồ chơi; dưới khung còn dải đất khô, vài bụi cỏ nhỏ và mái lều chợ xa. Khung vuông món Chơi, lấy nửa phải dây phơi. Flickr ghi CC BY 2.0, tên thật McKay Savage (đã mở trang 19/11). Ảnh ruộng lúa ở chủ đề khác giữ nguyên. SK-111 B (designer 01/12): nới crop (Flickr chỉ có bản 1024 px) cho cạnh dài ≥ 600 (image_small): 614×615, dây khăn bay trong gió."
     },
     "tray.tray_bananas": {
       "same_as": "tray.tray_banana",

@@ -114,20 +114,22 @@ tier: 1
 ### 02-dong-vat-co-vu
 thinking_tool: spectrum
 play: arrange_board/axis
-q5: true_false
+q5: single_choice
 q6: true_false
 tier: 1
-> Đích (bậc 1): trục nhỏ → lớn, 3 thú có vú (chuột · chó · voi), có ô mốc; câu 5 TF có hình.
-> Hiện tại: giỏ, 3 giỏ Trên cạn · Trên trời · Dưới nước, 4 thẻ (trâu, mèo; dơi; cá heo); câu 5 SC. Đổi Chơi và câu 5 khi SK-080 có `axis`.
+> Đích (bậc 1): trục nhỏ → lớn, 3 thú có vú (chuột · chó · voi), có ô mốc; câu 5 SC (bài thật).
+> Hiện tại: giỏ, 3 giỏ Trên cạn · Trên trời · Dưới nước, 4 thẻ (trâu, mèo; dơi; cá heo); câu 5 SC.
+> SK-111 (content-editor 01/12, nháp AI): `q5` đổi `true_false` → `single_choice` cho khớp bài (câu 5 bài thật đang SC; đổi sang TF là soạn câu mới, ngoài phạm vi SK-111; dãy 6 format SC·TF·TF·OS·SC·TF vẫn khác bài 1 và bài 3). **`play: arrange_board/axis` giữ là đích, `topic_route_mismatch` còn ở bài này có chủ ý:** app 0.3.0 đã có `axis` (SK-080 đợt 1), nhưng đổi Chơi sang trục là soạn khối Chơi mới (ô, thẻ, ảnh, lời `start`/`done`) và cần ảnh, nên để một ticket riêng. Nếu khai báo theo bài thật (giỏ), bài 1–2–3 thành ba bài giỏ liền nhau (R2 `topic_play_repeat`) và cả chủ đề chỉ còn hai dạng Chơi (R2 `topic_play_variety`, cần ba), tức đổi một cảnh báo lấy nhiều cảnh báo hơn.
 
 ### 03-chim-va-bo-sat
 thinking_tool: cluster
 play: sort_into_groups/one_group
-q5: arrange_board/row
+q5: single_choice
 q6: single_choice
 tier: 2
-> Đích (bậc 2): từng giỏ một, 2 giỏ Chim · Bò sát, 4 thẻ gần nhau hơn; câu 5 hàng 3 thẻ trứng → chim non → chim.
-> Hiện tại: 2 giỏ Chim · Bò sát, 5 thẻ (chim sẻ, cò, chim cánh cụt; thạch sùng, rùa); câu 5 SC. Lệch một thẻ (đề xuất bớt cò, giữ chim cánh cụt mang `all_birds_fly`), đổi cùng lượt câu 5 khi SK-080 có `row`.
+> Đích (bậc 2): từng giỏ một, 2 giỏ Chim · Bò sát, 4 thẻ gần nhau hơn; câu 5 SC (bài thật).
+> Hiện tại: 2 giỏ Chim · Bò sát, 5 thẻ (chim sẻ, cò, chim cánh cụt; thạch sùng, rùa); câu 5 SC. Lệch một thẻ (đề xuất bớt cò, giữ chim cánh cụt mang `all_birds_fly`), máy không đếm lệch này.
+> SK-111 (content-editor 01/12, nháp AI): `q5` đổi `arrange_board/row` → `single_choice` cho khớp bài. Lý do: `rules.json` Explorer không có câu Quiz `arrange_board` (SK-080 T12 (b); PM chốt 30/11 "câu quiz `arrange_board` chưa dùng ở Explorer, đợt 2"), nên đích cũ (câu 5 hàng 3 thẻ trứng → chim non → chim) chưa làm được. Khi đợt 2 mở câu Quiz `arrange_board` cho Explorer thì trả lại dòng này. Dãy 6 format SC·TF·SC·OS·SC·SC khác bài 2 và bài 4.
 
 ### 04-ca-va-luong-cu
 thinking_tool: feedback_loop
@@ -146,6 +148,7 @@ q6: single_choice
 tier: 2
 > Đích (bậc 2): trục số chân 0 · 2 · 4 (rắn · chim · chó); câu 5 SC có hình giỏ "hình nào vào giỏ bốn chân?" (quyết định 10).
 > Hiện tại: giỏ, 3 giỏ Không có chân · Hai chân · Bốn chân, 6 thẻ (rắn, cá chép; gà mái, cò; mèo, ếch); câu 5 SC (khớp format). Đổi Chơi khi SK-080 có `axis`.
+> SK-111 (content-editor 01/12): **`topic_route_mismatch` giữ có chủ ý** (Chơi khai báo `axis`, bài là giỏ). Cùng lý do bài 2: `axis` đã có ở app 0.3.0 nhưng đổi Chơi là soạn khối mới cần ảnh, để ticket riêng; khai báo giỏ sẽ làm bài 4–5–6 thành ráp vòng · giỏ · giỏ, tức bài 5–6 liền nhau cùng giỏ (R2), và chủ đề chỉ còn hai dạng Chơi.
 
 ### 06-con-vat-an-gi
 thinking_tool: cluster
@@ -164,16 +167,18 @@ q6: true_false
 tier: 3
 > Đích (bậc 3): trục số chân 6 · 8 · nhiều, không mốc; câu 5 SC 3 hình gần giống.
 > Hiện tại: giỏ, 2 giỏ Sáu chân · Nhiều hơn sáu chân, 4 thẻ (kiến, bướm; nhện, tôm); câu 5 SC (khớp format). Đổi Chơi khi SK-080 có `axis`.
+> SK-111 (content-editor 01/12): **`topic_route_mismatch` giữ có chủ ý** (Chơi khai báo `axis`, bài là giỏ), cùng lý do bài 2 và bài 5. Khai báo giỏ thì bài 6–7–8 thành ba bài giỏ liền nhau (R2).
 
 ### 08-oc-bach-tuoc-va-con-vat-bien
 thinking_tool: cluster
 play: sort_into_groups/one_group
-q5: arrange_board/row
+q5: single_choice
 q6: true_false
 tier: 4
 capstone: true
 > Đích (bậc 4, ráp hình lớn; Duy 29/11 sáng: theo đề xuất PM): từng giỏ một, 3 giỏ Chim · Cá · Thân mềm, mỗi giỏ 2 thẻ; thẻ chim, cá lấy từ bài 3, 4, 5, thẻ thân mềm từ chính bài 8; câu 5 hàng 4 thẻ.
 > Hiện tại (29/11, đã đổi): 3 giỏ Chim · Cá · Thân mềm, 6 thẻ (chim cánh cụt, chim sẻ; cá chép, cá rô đồng; bạch tuộc, ốc sên); câu 5 SC, chờ SK-080 (`row`). R4 Explorer không có mã máy kiểm nội dung bài cuối; PM kiểm tay.
+> SK-111 (content-editor 01/12, nháp AI): `q5` đổi `arrange_board/row` → `single_choice` cho khớp bài, cùng lý do bài 3 (Explorer chưa có câu Quiz `arrange_board`, SK-080 T12 (b)). Đích cũ "câu 5 hàng 4 thẻ" trả lại khi đợt 2 mở. Dãy 6 format SC·TF·SC·SC·SC·TF khác bài 7.
 
 ## Ghi chú
 

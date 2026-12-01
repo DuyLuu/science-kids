@@ -130,7 +130,7 @@ sentence.en: Vietnam has rainforests. They are hot and rainy.
 sentence.vi: Việt Nam có rừng mưa nhiệt đới. Ở đó nóng và mưa nhiều.
 fact.en: Gibbons here sing loudly in the morning.
 fact.vi: Vượn ở đây hát vang vào buổi sáng sớm.
-> [CẦN KIỂM] Vượn ở rừng mưa Việt Nam (chi vượn mào *Nomascus*) hát đôi rất to vào lúc bình minh. Nguồn (đã mở 25/11): Wisconsin National Primate Research Center, Primate Info Net, "White-cheeked gibbon", https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-white-cheeked-gibbon/ (trang nói vượn má trắng sống ở rừng Việt Nam; bài hát đôi buổi sáng diễn ra lúc bình minh, dài và to). **Nguồn đỡ một phần:** trang nói về vượn má trắng (miền Bắc); ảnh ô này chụp ở Cát Tiên, nơi có vượn đen má vàng (*Nomascus gabriellae*), cùng chi, cũng hát đôi buổi sáng. Người duyệt chuyên môn xác nhận chữ "here" đúng với cả hai loài.
+> [CẦN KIỂM] Vượn ở rừng mưa Việt Nam (chi vượn mào *Nomascus*) hát đôi rất to vào lúc bình minh. Nguồn (đã mở 25/11): Wisconsin National Primate Research Center, Primate Info Net, "White-cheeked gibbon", https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-white-cheeked-gibbon/ (trang nói vượn má trắng sống ở rừng Việt Nam; bài hát đôi buổi sáng diễn ra lúc bình minh, dài và to). **Nguồn đỡ một phần:** trang nói về vượn má trắng (miền Bắc); ảnh ô này chụp ở Cát Tiên, nơi có vượn đen má vàng (*Nomascus gabriellae*), cùng chi, cũng hát đôi buổi sáng. Người duyệt chuyên môn xác nhận chữ "here" đúng với cả hai loài. SK-111 giữ cờ: nguồn đỡ một phần, dòng tên loài (vượn má trắng hay vượn đen má vàng).
 > `fact` đổi 25/11 theo tester (LC chưa kiểm): bản trước "Some roots here are taller than you!" · "Ở đây có cây mọc rễ cao hơn cả em." chỉ có nguồn Britannica (máy không mở được) và Wikipedia; không có nguồn mở ưu tiên nói chiều cao rễ bạnh. Câu mới nối với ví dụ hai ("doucs and gibbons live here") nay không còn được đọc, nên bé gặp con vượn ngay ở Học trước kệ Chơi và câu q4. Câu không nói vượn sống trên cao, để câu q4 ("cần cây cao để sống") vẫn bắt bé nghĩ. Câu ví dụ của từ `gibbon` đổi 25/11 (lô 1) sang "A gibbon has very long arms." để không lặp ý hát buổi sáng.
 > Luật 7 (ảnh không thấy): ảnh ô này là bên trong rừng Cát Tiên, không có con vượn, và không nghe được tiếng hát. Câu không trái ảnh vì chỉ nói vượn sống "here" và hát buổi sáng; bé thấy ảnh vượn ở kệ Chơi (`tray_gibbon`).
 > Câu chính đổi 25/11 (SK-070 B4): bản trước "Vietnam has rainforests with very tall trees." · "Việt Nam có rừng mưa nhiệt đới với nhiều cây rất cao." Ý "nóng, mưa nhiều" chỉ có ở ví dụ một, nay `examples` không còn được đọc, mà câu q2, q5 và bài 7 câu q4 cần ý này. "Cây cao" vẫn thấy rõ trong ảnh (gợi ý câu q3 trỏ vào đó). Câu q3 ("Vietnam has rainforests, too.") vẫn khớp câu đầu.
@@ -157,7 +157,7 @@ sentence.en: The Amazon is the biggest rainforest of all.
 sentence.vi: Rừng A-ma-dôn là rừng mưa nhiệt đới lớn nhất.
 fact.en: Pink dolphins swim in the Amazon River.
 fact.vi: Ở sông A-ma-dôn có cá heo màu hồng.
-> [CẦN KIỂM] Cá heo sông A-ma-dôn (boto) sống ở nước ngọt; nhiều con, nhất là con đực trưởng thành, có màu hồng. Nguồn (đã mở 25/11): National Geographic, "Amazon river dolphin", https://www.nationalgeographic.com/animals/mammals/facts/amazon-river-dolphin (trang nói cá heo sông màu hồng của A-ma-dôn tìm mồi trong sông; con đực có thể màu hồng).
+> Đã kiểm SK-111 (National Geographic; dòng ghi lại lời trang) Cá heo sông A-ma-dôn (boto) sống ở nước ngọt; nhiều con, nhất là con đực trưởng thành, có màu hồng. Nguồn (đã mở 25/11): National Geographic, "Amazon river dolphin", https://www.nationalgeographic.com/animals/mammals/facts/amazon-river-dolphin (trang nói cá heo sông màu hồng của A-ma-dôn tìm mồi trong sông; con đực có thể màu hồng).
 > Ảnh thấy sông ở phía xa, không thấy cá heo; câu không trái ảnh. Cá heo bé đã gặp ở chủ đề số một (cá heo biển), nên câu không thêm khái niệm mới.
 image.brief: [ảnh] Rừng A-ma-dôn chụp từ trên cao: tán rừng xanh kín, có sông ở phía xa; ảnh ngang; trang gốc phải ghi ảnh chụp ở vùng A-ma-dôn; không đường sá, nhà, khói, khoảng rừng bị chặt hay đốt, máy bay, người, chữ. Từ khoá tìm ảnh (EN): Amazon rainforest aerial; Amazon river forest
 image.alt.en: A huge forest with a river
@@ -181,7 +181,7 @@ sentence.en: A sloth lives high in the trees.
 sentence.vi: Con lười sống trên cây cao.
 fact.en: A slow sloth is a good swimmer!
 fact.vi: Con lười chậm chạp lại bơi rất giỏi đấy!
-> [CẦN KIỂM] Con lười đi rất chậm trên cây nhưng bơi giỏi. Nguồn: Smithsonian's National Zoo, "Two-toed sloth", https://nationalzoo.si.edu/animals/two-toed-sloth
+> [CẦN KIỂM] Con lười đi rất chậm trên cây nhưng bơi giỏi. Nguồn: Smithsonian's National Zoo, "Two-toed sloth", https://nationalzoo.si.edu/animals/two-toed-sloth · SK-111 giữ cờ: nguồn chỉ có tên trang, không câu trích hay lời trang.
 > Không trùng `fact` thẻ con lười ở bài 8 ("A sloth hangs upside down to sleep.").
 image.brief: [ảnh] Một con lười (ba ngón hoặc hai ngón) treo mình trên cành cây cao giữa tán lá xanh, nhìn ngang, thấy cả con, rõ móng vuốt dài bám cành; ảnh ngang có khoảng trống quanh con vật (dùng ở khung vuông kệ Chơi và thẻ lựa chọn ở bài 4, 6, 8); con vật hoang dã: không người bế, không dây, lưới, chuồng, chữ. Từ khoá tìm ảnh (EN): Bradypus sloth; Choloepus sloth tree
 image.alt.en: A sloth hanging from a branch
@@ -203,7 +203,7 @@ sentence.en: Poison dart frogs hop on the ground.
 sentence.vi: Ếch phi tiêu độc nhảy trên mặt đất.
 fact.en: Its bright skin says: look, but never touch.
 fact.vi: Da sặc sỡ của ếch như muốn nói: chỉ nhìn thôi, đừng chạm vào.
-> [CẦN KIỂM] Màu da sặc sỡ của ếch phi tiêu độc báo cho con vật khác biết ếch có độc; da ếch độc nên người chỉ nhìn, không chạm. Nguồn: Smithsonian's National Zoo, "Poison frogs", https://nationalzoo.si.edu/animals/poison-frogs
+> [CẦN KIỂM] Màu da sặc sỡ của ếch phi tiêu độc báo cho con vật khác biết ếch có độc; da ếch độc nên người chỉ nhìn, không chạm. Nguồn: Smithsonian's National Zoo, "Poison frogs", https://nationalzoo.si.edu/animals/poison-frogs · SK-111 giữ cờ: dòng an toàn (độc), nguồn chỉ có tên trang, không câu trích.
 > `fact` giữ lời dặn an toàn bắt buộc của ví dụ ba ("only look, never touch", `_topic.md` mục An toàn), vì `examples` không còn được đọc (SK-070 B4). Không nói vì sao ếch độc.
 image.brief: [ảnh] Một con ếch phi tiêu độc màu sặc sỡ (xanh dương, vàng, hoặc đỏ và đen) ngồi trên lớp lá rụng nâu ở mặt đất rừng, chụp gần nhưng thấy cả con; ảnh ngang có khoảng trống quanh con ếch (dùng ở khung vuông kệ Chơi); ếch hoang dã: không bể kính, không nền rêu nhân tạo, không tay người, không chữ. Từ khoá tìm ảnh (EN): Dendrobates; poison dart frog leaf litter
 image.alt.en: A tiny frog on fallen leaves
@@ -606,7 +606,7 @@ example.vi: Con vượn có đôi tay rất dài.
 image.brief: Dùng lại hình `tray_gibbon`. Từ khoá tìm ảnh (EN): Nomascus gabriellae
 image.alt.en: A gibbon with long arms
 image.alt.vi: Con vượn có đôi tay dài
-> [CẦN KIỂM] Vượn có đôi tay rất dài, đu cành trong rừng. Nguồn (đã mở 25/11): Wisconsin National Primate Research Center, Primate Info Net, "White-cheeked gibbon", https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-white-cheeked-gibbon/ ("proportionately long arms and hands with fingers that act like hooks as they swing through the forest.").
+> Đã kiểm SK-111 (Wisconsin National Primate Research Center) Vượn có đôi tay rất dài, đu cành trong rừng. Nguồn (đã mở 25/11): Wisconsin National Primate Research Center, Primate Info Net, "White-cheeked gibbon", https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-white-cheeked-gibbon/ ("proportionately long arms and hands with fingers that act like hooks as they swing through the forest.").
 > Câu ví dụ đổi 25/11 (SK-070 lô 1, tester vòng 2 Nên sửa 2): bản trước "A gibbon calls loudly in the morning." · "Con vượn cất tiếng gọi vang vào buổi sáng." gần trùng `fact` ô Rainforest in Vietnam ("Gibbons here sing loudly in the morning."). Câu mới nói điều thấy trong ảnh `tray_gibbon`, không nói vượn sống trên cây cao, nên câu q4 ("cần cây cao để sống") vẫn phải suy.
 
 ## Thưởng

@@ -135,7 +135,7 @@ sentence.en: Animals move and find food.
 sentence.vi: Con vật tự di chuyển và tự tìm thức ăn.
 fact.en: A hen clucks to call chicks to food.
 fact.vi: Gà mẹ kêu cục cục để gọi gà con tới ăn.
-> [CẦN KIỂM] Gà mái mẹ có tiếng kêu riêng gọi gà con tới chỗ có thức ăn. Nguồn (đã mở 25/11): Extension Foundation (Poultry), "Vocalization of chickens in small and backyard poultry flocks", https://poultry.extension.org/articles/poultry-behavior/vocalization-of-chickens-in-small-and-backyard-poultry-flocks/ ("a hen has special vocalizations to lead chicks to food and waits until they are present before eating the food."); phụ: University of Maryland Extension, FS-1177, https://extension.umd.edu/resource/relationships-between-chicken-vocalizations-and-health-behavior-and-welfare-fs-1177 ("Mother hens are known to make 'food calls'…").
+> Đã kiểm SK-111 (Extension Foundation Poultry, Maryland Extension) Gà mái mẹ có tiếng kêu riêng gọi gà con tới chỗ có thức ăn. Nguồn (đã mở 25/11): Extension Foundation (Poultry), "Vocalization of chickens in small and backyard poultry flocks", https://poultry.extension.org/articles/poultry-behavior/vocalization-of-chickens-in-small-and-backyard-poultry-flocks/ ("a hen has special vocalizations to lead chicks to food and waits until they are present before eating the food."); phụ: University of Maryland Extension, FS-1177, https://extension.umd.edu/resource/relationships-between-chicken-vocalizations-and-health-behavior-and-welfare-fs-1177 ("Mother hens are known to make 'food calls'…").
 > Ảnh gà mẹ và gà con bới đất tìm ăn: câu khớp ảnh. Ảnh này dùng ở ba ô Học; `fact` mỗi ô khác nhau (*Sinh vật sống ở đâu?* bài một: gà con biết đi ngay ngày đầu; bài sáu ở đây: gà nuốt sỏi).
 image.brief: [ảnh] Một con gà mái mẹ cùng đàn gà con lông vàng đang bới đất tìm ăn trong sân đất ở làng quê, chụp ngang tầm thấp; không có người, không có chữ. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
 image.alt.en: A hen and chicks looking for food
@@ -158,7 +158,7 @@ sentence.en: A pet lives with us at home.
 sentence.vi: Thú cưng sống cùng nhà với mình.
 fact.en: We feed pet fish and birds, too.
 fact.vi: Mình cũng cho cá cảnh và chim cảnh ăn nữa.
-> [CẦN KIỂM] Cá cảnh, chim cảnh là thú cưng; người nuôi cho chúng ăn. **Nguồn đỡ một phần** (đã mở 25/11): RSPCA, "Fish", https://www.rspca.org.uk/adviceandwelfare/pets/fish ("Fish need feeding regularly…"); RSPCA, "Birds" và "Bird diet", https://www.rspca.org.uk/adviceandwelfare/pets/birds · https://www.rspca.org.uk/adviceandwelfare/pets/birds/diet (chỉ có mục "the right food for your bird", nói về vẹt, không có câu nói thẳng người cho chim ăn). Câu nói việc chăm sóc thú cưng, phần chim là suy ra từ mục thức ăn.
+> [CẦN KIỂM] Cá cảnh, chim cảnh là thú cưng; người nuôi cho chúng ăn. **Nguồn đỡ một phần** (đã mở 25/11): RSPCA, "Fish", https://www.rspca.org.uk/adviceandwelfare/pets/fish ("Fish need feeding regularly…"); RSPCA, "Birds" và "Bird diet", https://www.rspca.org.uk/adviceandwelfare/pets/birds · https://www.rspca.org.uk/adviceandwelfare/pets/birds/diet (chỉ có mục "the right food for your bird", nói về vẹt, không có câu nói thẳng người cho chim ăn). Câu nói việc chăm sóc thú cưng, phần chim là suy ra từ mục thức ăn. SK-111 giữ cờ: nguồn đỡ một phần (phần chim cảnh chỉ suy ra).
 > `fact` mang ý của ví dụ hai, ba, bốn (cá vàng, vẹt; "we feed them"): câu q6 (`pets_have_four_legs`, cá vàng là thú cưng), câu q3 ("Pets find their own food.", Sai), câu w1 bài hai ("A goldfish can be a pet.") và câu w2 bài một *Chuỗi thức ăn* ("People feed a pet goldfish.") cần (ngoại lệ luật 4). Câu nói "cá cảnh", không nói "cá vàng", để câu q6 vẫn phải nối cá vàng với cá cảnh. Luật 7: ảnh con chó, không thấy cá, chim.
 image.brief: [ảnh] Một con chó lông trắng đốm nâu nằm trên sàn gạch trong nhà, nhìn ngang, thấy cả con; không có vòng cổ có chữ hay thẻ đeo, không có người, không có chữ. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
 image.alt.en: A dog lying on the floor
@@ -182,7 +182,7 @@ sentence.en: Farm animals live in a shed or yard.
 sentence.vi: Vật nuôi trong chuồng sống ở chuồng hay ngoài sân.
 fact.en: Buffaloes love to cool off in mud.
 fact.vi: Trâu rất thích đầm mình trong bùn cho mát.
-> [CẦN KIỂM] Trâu nước hay đầm mình trong bùn cho mát. Nguồn (đã mở 25/11): Animal Diversity Web, "Bubalus bubalis", https://animaldiversity.org/accounts/Bubalus_bubalis/ ("Thus, water buffalo are known for wallowing in mud." · "Wallowing in mud helps to cool the animal…").
+> Đã kiểm SK-111 (Animal Diversity Web) Trâu nước hay đầm mình trong bùn cho mát. Nguồn (đã mở 25/11): Animal Diversity Web, "Bubalus bubalis", https://animaldiversity.org/accounts/Bubalus_bubalis/ ("Thus, water buffalo are known for wallowing in mud." · "Wallowing in mud helps to cool the animal…").
 > Chữ in mười lăm từ (câu chính tám, `fact` bảy). Không trùng `fact` thẻ trâu ở bài sáu ("A buffalo chews its food again and again."). Luật 7: ảnh trâu uống nước bên suối, không thấy bùn.
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
 image.alt.en: A buffalo drinking at a stream
@@ -206,7 +206,7 @@ sentence.en: Wild animals live free, far from homes.
 sentence.vi: Động vật hoang dã sống tự do, xa nhà của người.
 fact.en: A douc finds all its food by itself.
 fact.vi: Voọc tự tìm lấy mọi thức ăn của mình.
-> [CẦN KIỂM] Voọc hoang dã tự kiếm lá trên cây; không ai cho ăn. Nguồn (đã mở 25/11): Animal Diversity Web, "Pygathrix nemaeus", https://animaldiversity.org/accounts/Pygathrix_nemaeus/ ("Douc langurs eat mainly leaves…" · "Doucs are very particular when foraging for food."). "By itself" là cách nói cho bé của ý tự kiếm ăn (foraging).
+> Đã kiểm SK-111 (Animal Diversity Web) Voọc hoang dã tự kiếm lá trên cây; không ai cho ăn. Nguồn (đã mở 25/11): Animal Diversity Web, "Pygathrix nemaeus", https://animaldiversity.org/accounts/Pygathrix_nemaeus/ ("Douc langurs eat mainly leaves…" · "Doucs are very particular when foraging for food."). "By itself" là cách nói cho bé của ý tự kiếm ăn (foraging).
 > `fact` mang ý chính hai ("Wild animals live free and find food.", trước chỉ ở ví dụ ba "they find their own food") nói cụ thể bằng con voọc trong ảnh (ngoại lệ hai của luật 4). Câu w2 bài một *Sinh vật sống ở đâu?* ("Wild animals find their own food.") và câu w2 bài một *Những nơi sống trên Trái Đất* cần. Câu q5 (cò tự tìm thức ăn) vẫn là DOK 2: bé loại hai thú cưng được người cho ăn (`fact` ô "Pets") và nhận ra cò là con vật hoang dã. Không trùng `fact` thẻ voọc (chân như đôi tất đỏ).
 image.brief: [ảnh] Một con voọc chà vá chân nâu ngồi trên cành cây trong rừng, thấy cả con, rõ mặt xám, chân nâu đỏ; không có người, không có biển, không có chữ, không thấy chuồng. Ưu tiên ảnh chụp ở Sơn Trà, Đà Nẵng. Từ khoá tìm ảnh (EN): red-shanked douc langur tree
 image.alt.en: A douc in a tree

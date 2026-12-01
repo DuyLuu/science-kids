@@ -130,7 +130,7 @@ sentence.en: Animals move to find food and hide.
 sentence.vi: Con vật di chuyển để tìm thức ăn và để trốn.
 fact.en: Egrets can walk in water and fly.
 fact.vi: Cò vừa biết lội nước, vừa biết bay.
-> [CẦN KIỂM] Cò lội chậm trong nước nông để kiếm ăn, rồi bay đi. Nguồn (đã mở 25/11): Audubon, "Great Egret", https://www.audubon.org/field-guide/bird/great-egret (trang nói "Forages mostly by standing or walking in shallow water."; mục hành vi ghi "Direct Flight").
+> Đã kiểm SK-111 (Audubon) Cò lội chậm trong nước nông để kiếm ăn, rồi bay đi. Nguồn (đã mở 25/11): Audubon, "Great Egret", https://www.audubon.org/field-guide/bird/great-egret (trang nói "Forages mostly by standing or walking in shallow water."; mục hành vi ghi "Direct Flight").
 > `fact` mang một phần ý chính một ("Animals walk, swim, fly and hop.", trước chỉ ở bốn ví dụ) bằng một con vật cụ thể có hai cách di chuyển (ngoại lệ hai của luật 4). Ảnh cò đang bay: khớp vế "fly"; vế lội nước ảnh không thấy (luật 7).
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
@@ -152,7 +152,7 @@ sentence.en: Plants move, but very, very slowly.
 sentence.vi: Cây cũng cử động, nhưng rất, rất chậm.
 fact.en: Vine tips circle slowly to grab something.
 fact.vi: Ngọn dây leo xoay vòng thật chậm, tìm thứ gì đó để bám.
-> [CẦN KIỂM] Ngọn tua cuốn của cây leo xoay vòng chậm để tìm chỗ bám. Nguồn (đã mở 25/11): Botany online, Đại học Hamburg, "Movement of tendrils", https://www-archiv.fdm.uni-hamburg.de/b-online/e32/32e.htm (trang nói "The tip starts with an autonomous circling movement described as circumnutation by C. DARWIN", và tua chỉ uốn quấn khi ngọn đã tìm được chỗ bám).
+> Đã kiểm SK-111 (Botany online, University of Hamburg) Ngọn tua cuốn của cây leo xoay vòng chậm để tìm chỗ bám. Nguồn (đã mở 25/11): Botany online, Đại học Hamburg, "Movement of tendrils", https://www-archiv.fdm.uni-hamburg.de/b-online/e32/32e.htm (trang nói "The tip starts with an autonomous circling movement described as circumnutation by C. DARWIN", và tua chỉ uốn quấn khi ngọn đã tìm được chỗ bám).
 > `fact` nối ảnh (tua cuốn quấn thanh tre) với câu q3 ("Which plant climbs up a stick?") mà không chép ví dụ một ("a vine climbs up a stick"). Đổi 25/11 theo tester lô 1 (Nên sửa 5): bản trước "Vine tips circle slowly to find sticks." · "…tìm thanh tre để bám." gần trùng câu ví dụ của từ `vine` ("A vine climbs up a stick.") và VI thêm "thanh tre" mà EN không có. Câu mới không nói "stick", sát nguồn ("found a support"). Chữ in mười ba từ. Câu q4, q5 (cây chậm hơn ốc sên) vẫn dựa vào câu chính "very, very slowly".
 image.brief: [ảnh] Ngọn một dây mướp (hoặc dây bầu, dây bí) có tua cuốn xoắn quanh thanh tre của giàn, ảnh ngang, chụp gần thấy rõ tua cuốn; nền lá xanh mờ; không có người, không có tay, không có chữ. Từ khoá tìm ảnh (EN): gourd vine tendril curling bamboo
 image.alt.en: A vine curling around a stick
@@ -173,7 +173,7 @@ sentence.en: Its leaves fold up when touched.
 sentence.vi: Chạm nhẹ vào, lá trinh nữ cụp lại.
 fact.en: Its stem hides tiny, sharp thorns.
 fact.vi: Thân cây trinh nữ giấu những chiếc gai nhỏ và nhọn.
-> [CẦN KIỂM] Thân cây trinh nữ (Mimosa pudica) có gai nhỏ, nhọn. Nguồn (đã mở 25/11): Chính quyền bang Queensland (Úc), "Common sensitive plant", https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/land-management/health-pests-weeds-diseases/weeds-diseases/invasive-plants/other/common-sensitive-plant (trang nói "Stems are reddish-brown or purple, round, often woody, with short, curved prickles."). Trang gọi là gai cong ngắn; "tiny, sharp thorns" giữ đúng ý cho bé.
+> Đã kiểm SK-111 (Queensland Government) Thân cây trinh nữ (Mimosa pudica) có gai nhỏ, nhọn. Nguồn (đã mở 25/11): Chính quyền bang Queensland (Úc), "Common sensitive plant", https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/land-management/health-pests-weeds-diseases/weeds-diseases/invasive-plants/other/common-sensitive-plant (trang nói "Stems are reddish-brown or purple, round, often woody, with short, curved prickles."). Trang gọi là gai cong ngắn; "tiny, sharp thorns" giữ đúng ý cho bé.
 > `fact` mang lời dặn an toàn của ví dụ ba ("its stem has tiny thorns", `_topic.md` mục An toàn), vì app không đọc `examples` nữa mà câu chính nói "when touched". Câu không rủ bé chạm. Không trùng `fact` thẻ trinh nữ (lá khép ban đêm).
 image.brief: [ảnh] Một nhánh cây trinh nữ (cây mắc cỡ) với lá kép nhỏ đang xoè ra và vài bông hoa tròn màu hồng tím, ảnh ngang, chụp gần; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): Mimosa pudica leaves flowers
 image.alt.en: A sensitive plant with pink flowers
@@ -194,7 +194,7 @@ sentence.en: A toy car moves. It is not alive.
 sentence.vi: Ô tô đồ chơi chạy được. Nhưng nó không phải vật sống.
 fact.en: Rivers move too, but are not alive.
 fact.vi: Dòng sông cũng chuyển động, nhưng sông không phải vật sống.
-> [CẦN KIỂM] Nước sông chảy (chuyển động) nhưng nước là vật không sống. Nguồn (đã mở 25/11, ghép ba trang): National Park Service (Zion), giáo án "Living, Non-Living", https://www.nps.gov/common/uploads/teachers/lessonplans/3rd%20Lesson%20Plan%20Living,%20Non-Living.pdf ("Some examples of non-living things include rocks, water, weather, climate…"); USGS, "The Water Cycle for Kids", https://water.usgs.gov/edu/watercycle-kids-adv.html ("…water … tries to flow downhill."); National Geographic Education, "Abiotic Factor", https://education.nationalgeographic.org/resource/resource-library-abiotic-factor/ (thành phần không sống của hệ sinh thái).
+> Đã kiểm SK-111 (National Park Service, USGS) Nước sông chảy (chuyển động) nhưng nước là vật không sống. Nguồn (đã mở 25/11, ghép ba trang): National Park Service (Zion), giáo án "Living, Non-Living", https://www.nps.gov/common/uploads/teachers/lessonplans/3rd%20Lesson%20Plan%20Living,%20Non-Living.pdf ("Some examples of non-living things include rocks, water, weather, climate…"); USGS, "The Water Cycle for Kids", https://water.usgs.gov/edu/watercycle-kids-adv.html ("…water … tries to flow downhill."); National Geographic Education, "Abiotic Factor", https://education.nationalgeographic.org/resource/resource-library-abiotic-factor/ (thành phần không sống của hệ sinh thái).
 > `fact` thêm một vật tự nhiên cử động mà không sống (ý chính ba), thay ba ví dụ đồ vật (bóng bay, quạt, xích đu) không còn được đọc. Câu w2 bài bốn ("A balloon floats up, so it is alive.") dựa vào ý chính ba này và câu q6 hôm nay (bóng bay là lựa chọn sai, có phản hồi), không cần ví dụ bóng bay. Chữ in trang này mười lăm từ (câu chính tám, `fact` bảy).
 image.brief: Dùng lại hình `tray_car` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): red plastic toy car side view
 image.alt.en: A red toy car

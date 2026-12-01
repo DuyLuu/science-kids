@@ -151,7 +151,7 @@ sentence.en: Thick fur, feathers and fat keep animals warm.
 sentence.vi: Lông dày, lông vũ dày và lớp mỡ dày giữ ấm cho con vật.
 fact.en: The Antarctic is colder than the Arctic.
 fact.vi: Nam Cực còn lạnh hơn cả Bắc Cực.
-> [CẦN KIỂM] Nam Cực lạnh hơn Bắc Cực (nói chung, không nêu số độ). Nguồn (đã mở 25/11): NASA Science for Kids, "Which pole is colder?", https://science.nasa.gov/kids/earth/which-pole-is-colder/ (trang nói Nam Cực lạnh hơn Bắc Cực rất nhiều) và Woods Hole Oceanographic Institution, Polar Discovery, "The Poles", https://polardiscovery.whoi.edu/poles/index.html (trang giải thích vì sao Nam Cực lạnh hơn Bắc Cực).
+> Đã kiểm SK-111 (NASA Science for Kids, WHOI Polar Discovery; dòng ghi lại lời trang) Nam Cực lạnh hơn Bắc Cực (nói chung, không nêu số độ). Nguồn (đã mở 25/11): NASA Science for Kids, "Which pole is colder?", https://science.nasa.gov/kids/earth/which-pole-is-colder/ (trang nói Nam Cực lạnh hơn Bắc Cực rất nhiều) và Woods Hole Oceanographic Institution, Polar Discovery, "The Poles", https://polardiscovery.whoi.edu/poles/index.html (trang giải thích vì sao Nam Cực lạnh hơn Bắc Cực).
 > Ý này trước là ví dụ hai ô "Icy land" bài 2, nay bài 2 không còn đọc; bài tổng kết đặt hai vùng cực cạnh nhau nên nhắc ở đây.
 image.brief: Dùng lại hình `explore_ice` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Arctic sea ice
 image.alt.en: Sea ice on a cold sea
@@ -173,7 +173,7 @@ sentence.en: Desert animals hide from the hot sun.
 sentence.vi: Con vật ở sa mạc trốn nắng nóng.
 fact.en: Here, thick fur feels like a winter coat.
 fact.vi: Ở sa mạc, bộ lông dày nóng như mặc áo khoác mùa đông.
-> [CẦN KIỂM] Bộ lông dày và lớp mỡ dày giữ nhiệt, nên con vật nơi lạnh (như gấu trắng) dễ bị quá nóng ở sa mạc nóng. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Polar bear", https://animals.sandiegozoo.org/animals/polar-bear (trang nói gấu trắng được "làm ra" để giữ ấm ở nơi lạnh, có khi bị quá nóng ngay ở Bắc Cực; bộ lông dày hai lớp giữ ấm). **Nguồn đỡ một phần:** trang đỡ ý "lông dày giữ nhiệt, con vật lông dày dễ bị quá nóng"; ý "ở sa mạc, lông dày nóng như áo khoác mùa đông" là suy ra, không trang nào nói nguyên văn. Người duyệt chuyên môn xem.
+> [CẦN KIỂM] Bộ lông dày và lớp mỡ dày giữ nhiệt, nên con vật nơi lạnh (như gấu trắng) dễ bị quá nóng ở sa mạc nóng. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Polar bear", https://animals.sandiegozoo.org/animals/polar-bear (trang nói gấu trắng được "làm ra" để giữ ấm ở nơi lạnh, có khi bị quá nóng ngay ở Bắc Cực; bộ lông dày hai lớp giữ ấm). **Nguồn đỡ một phần:** trang đỡ ý "lông dày giữ nhiệt, con vật lông dày dễ bị quá nóng"; ý "ở sa mạc, lông dày nóng như áo khoác mùa đông" là suy ra, không trang nào nói nguyên văn. Người duyệt chuyên môn xem. SK-111 giữ cờ: nguồn đỡ một phần (vế sa mạc là suy ra).
 > `fact` mang ý của ví dụ ba ("too hot for thick, warm fur"), vì câu q6 (`animals_live_anywhere`) cần ý này (SK-070 B4). So với áo khoác mùa đông bé quen; không gọi tên gấu trắng để bé tự nối với ô "Cold".
 image.brief: Dùng lại hình `explore_sahara` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Sahara dunes
 image.alt.en: Big sand dunes in the Sahara
@@ -196,7 +196,7 @@ sentence.en: Rainforest animals climb tall, leafy trees.
 sentence.vi: Con vật ở rừng mưa nhiệt đới leo lên những cây cao, rậm lá.
 fact.en: Rainforests have the most kinds of land animals.
 fact.vi: Rừng mưa có nhiều loài con vật trên cạn nhất.
-> [CẦN KIỂM] Rừng mưa nhiệt đới có nhiều loài động vật trên cạn hơn mọi kiểu nơi sống khác (hơn một nửa số loài trên cạn). Nguồn: Britannica, "tropical rainforest", https://www.britannica.com/science/tropical-rainforest và National Geographic Education, "Rain forest", https://education.nationalgeographic.org/resource/rain-forest/
+> [CẦN KIỂM] Rừng mưa nhiệt đới có nhiều loài động vật trên cạn hơn mọi kiểu nơi sống khác (hơn một nửa số loài trên cạn). Nguồn: Britannica, "tropical rainforest", https://www.britannica.com/science/tropical-rainforest và National Geographic Education, "Rain forest", https://education.nationalgeographic.org/resource/rain-forest/ · SK-111 giữ cờ: dòng số liệu (hơn một nửa số loài), nguồn chỉ có tên trang, không câu trích.
 > VI viết "rừng mưa" vì câu chính cùng ô đã nói đủ "rừng mưa nhiệt đới" (bảng Tên gọi).
 image.brief: Dùng lại hình `explore_vietnam` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Cat Tien forest
 image.alt.en: Tall trees in a thick forest
@@ -218,7 +218,7 @@ sentence.en: Fish, turtles and whales swim in the sea.
 sentence.vi: Cá, rùa biển và cá voi bơi dưới biển.
 fact.en: The sea covers most of the Earth.
 fact.vi: Biển bao phủ phần lớn Trái Đất.
-> [CẦN KIỂM] Đại dương phủ khoảng bảy mươi mốt phần trăm bề mặt Trái Đất. Nguồn: NOAA Ocean Service, "How much water is in the ocean?", https://oceanservice.noaa.gov/facts/oceanwater.html
+> [CẦN KIỂM] Đại dương phủ khoảng bảy mươi mốt phần trăm bề mặt Trái Đất. Nguồn: NOAA Ocean Service, "How much water is in the ocean?", https://oceanservice.noaa.gov/facts/oceanwater.html · SK-111 giữ cờ: dòng số liệu (phần trăm), nguồn chỉ có tên trang, không câu trích.
 > `fact` thay ví dụ ba ("water as far as you can see") cho câu q4 (đại dương là nơi nhiều nước nhất) bằng một điều bé tò mò hơn (SK-070 B4).
 image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
 image.alt.en: A coral reef under the sea

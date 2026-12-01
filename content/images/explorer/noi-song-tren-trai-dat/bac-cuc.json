@@ -129,12 +129,12 @@
       "license": "PDM 1.0",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
       "crop": {
-        "left": 0.34,
-        "top": 0.22,
-        "width": 0.465,
-        "height": 0.62
+        "left": 0.27,
+        "top": 0.12,
+        "width": 0.6,
+        "height": 0.8
       },
-      "note": "SK-048 (designer 16/11): cú tuyết hoang dã ngồi trên cánh đồng tuyết ở Minnesota (trang Flickr USFWS Midwest, ảnh Kimberly Emerson), cạnh một mô tuyết. Ô vuông. Ảnh 1024×768, còn chỗ cắt 5:2 cho bài sau."
+      "note": "SK-048 (designer 16/11): cú tuyết hoang dã ngồi trên cánh đồng tuyết ở Minnesota (trang Flickr USFWS Midwest, ảnh Kimberly Emerson), cạnh một mô tuyết. Ô vuông. Ảnh 1024×768, còn chỗ cắt 5:2 cho bài sau. SK-111 B (designer 01/12): nới crop (Flickr chỉ có bản 1024 px) cho cạnh dài ≥ 600 (image_small): 614×614, cú tuyết giữa nền tuyết."
     },
     "tray.tray_fox": {
       "same_as": "learn.explore.explore_fox"

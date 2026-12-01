@@ -201,7 +201,7 @@ term_keys: land, sea
 > **Lấy lại ý SK-072 làm mất** (bài thuộc danh sách lấy lại ý "đủ nhóm"): ba nhóm `required` thành ba giỏ, bé phải chia mặt đất thành đất cao, đất bằng và nơi có nước (ý chính hai, ba; `land_all_flat`). Theo luật.
 > **Bỏ nhóm `limit` "Made by people"** (toà nhà cao, bể bơi), theo SK-071 Quyết định 2: nguyên tắc N1 không là ý chính của bài này. Ý "toà nhà cao không phải đất cao" còn ở câu q3 (toà nhà là lựa chọn sai, có `feedback`) và câu q5 ("Tall buildings are high land.", Sai). Không cần đề xuất câu mới. Hai thẻ bỏ là **hình gốc của cả chủ đề**: brief gốc chuyển sang chỗ còn sống (`tray_building` → lựa chọn `q3_building` của bài này; `tray_pool` → lựa chọn `q3_pool` của bài 4), các chỗ trỏ trong chủ đề đổi theo.
 > Thứ tự giỏ: "High land" trước (núi, đồi nhô lên, dễ thấy nhất), rồi "Flat land", "Water" là giỏ cuối. Ruộng lúa nước cũng có nước: ruộng vào giỏ "Flat land" trước khi giỏ "Water" mở, nên không có lần từ chối nào trái với điều bé biết.
-> Ảnh giỏ (TEMPLATE: khác vật với mọi thẻ, không trùng thẻ). Ô Học không dùng được: ô High land (đồi chè, núi, làng) đã ba chỗ (ô Học, q2, từ `land`) và giống thẻ quả đồi (cũng là đồi chè); ô Flat land là chính ảnh thẻ ruộng lúa; ô Water on land (sông Tràng An) có cả ruộng lúa và vách núi, nước đôi với hai giỏ kia (lý do kệ lượt 4 đã bỏ ảnh này); ô From up high là hình vẽ, không đứng cùng ảnh chụp. Nên ba giỏ dùng ảnh có sẵn của chủ đề và của *Những nơi sống trên Trái Đất*: biển mây dưới các đỉnh núi (`nui-song-va-bien/nui-va-doi` `explore_cool`), đồng cỏ xavan phẳng tới chân trời (`noi-song-tren-trai-dat/dong-co-xavan` `explore_savanna`), hồ lặng có cây quanh bờ (`nui-song-va-bien/song-va-ho` `explore_lake`; đúng ý chính ba "sông và hồ").
+> Ảnh giỏ (TEMPLATE: khác vật với mọi thẻ, không trùng thẻ). Ô Học không dùng được: ô High land (đồi chè, núi, làng) đã ba chỗ (ô Học, q2, từ `land`) và cũng có đồi như thẻ quả đồi; ô Flat land là chính ảnh thẻ ruộng lúa; ô Water on land (sông Tràng An) có cả ruộng lúa và vách núi, nước đôi với hai giỏ kia (lý do kệ lượt 4 đã bỏ ảnh này); ô From up high là hình vẽ, không đứng cùng ảnh chụp. Nên ba giỏ dùng ảnh có sẵn của chủ đề và của *Những nơi sống trên Trái Đất*: biển mây dưới các đỉnh núi (`nui-song-va-bien/nui-va-doi` `explore_cool`), đồng cỏ xavan phẳng tới chân trời (`noi-song-tren-trai-dat/dong-co-xavan` `explore_savanna`), hồ lặng có cây quanh bờ (`nui-song-va-bien/song-va-ho` `explore_lake`; đúng ý chính ba "sông và hồ").
 > Toàn ảnh chụp, cùng kiểu chụp từ xa.
 
 ### tray
@@ -223,7 +223,7 @@ color: nau_dat
 image.brief: Dùng lại hình `explore_cool` ở bài `nui-song-va-bien/nui-va-doi`. Từ khoá tìm ảnh (EN): sea of clouds mountains
 image.alt.en: Clouds below the mountain tops
 image.alt.vi: Mây trắng dưới các đỉnh núi
-> Ảnh giỏ: các đỉnh núi nhô lên trên biển mây, nhìn là biết "lên rất cao". Khác thẻ ngọn núi (một đỉnh đá đứng riêng, chụp từ dưới hay ngang) và thẻ quả đồi (đồi chè tròn). Designer kiểm khung vuông: thấy rõ nhiều đỉnh trên mây.
+> Ảnh giỏ: các đỉnh núi nhô lên trên biển mây, nhìn là biết "lên rất cao". Khác thẻ ngọn núi (một đỉnh đá đứng riêng, chụp từ dưới hay ngang) và thẻ quả đồi (đồi cỏ tròn, từ SK-111). Ảnh giỏ từ SK-111 C (01/12): các đỉnh núi tối nhô lên khỏi biển mây trắng (Commons, Graham Lewis, CC BY 2.0). Designer kiểm khung vuông: thấy rõ nhiều đỉnh trên mây.
 
 #### group tray_flat
 label.en: Flat land
@@ -260,13 +260,13 @@ feedback.vi: Em nhìn sườn núi dốc và nhiều đá nhé.
 label.en: Hill
 label.vi: Quả đồi
 group: tray_high
-image.brief: [ảnh] Một quả đồi thấp, đỉnh tròn, sườn thoai thoải phủ cỏ xanh hoặc hàng chè, chụp từ xa ngang tầm, trời xanh; thấy cả quả đồi; không có núi cao nhọn trong khung (tránh lẫn với núi); không sông, hồ; không người, không nhà lớn, không chữ. Ưu tiên đồi chè Việt Nam (Mộc Châu, Thái Nguyên), nhưng `alt` không nêu tên nơi. Ảnh ngang có khoảng trống. Từ khoá tìm ảnh (EN): round green hill; tea hill Vietnam; rolling green hill
+image.brief: [ảnh] Một quả đồi thấp, đỉnh tròn, sườn thoai thoải phủ cỏ xanh, chụp từ xa ngang tầm, trời xanh; thấy cả quả đồi; không có núi cao nhọn trong khung (tránh lẫn với núi); không luống cây trông như ruộng bậc thang; không sông, hồ; không người, không nhà lớn, không chữ. Nơi chụp ở đâu cũng được (G5), `alt` không nêu tên nơi. Ảnh ngang có khoảng trống. Từ khoá tìm ảnh (EN): round green hill; rolling green hills
 image.alt.en: A low, round, green slope
 image.alt.vi: Sườn đất thấp, tròn, xanh mướt
 feedback.en: Look! It rises up, round and green.
 feedback.vi: Em nhìn xem, nó nhô lên, tròn và xanh.
 > Hình gốc của cả chủ đề (q3; bài 2 ô Hill, kệ, q1, q2, q4; bài 3 kệ, w1; bài 6 kệ, w3). `alt` không có chữ "hill" · "đồi".
-> Ảnh đã chọn (designer 19/11, lệch 11): đồi chè Long Cốc, nhiều quả đồi tròn (khung vuông lấy đồi giữa), không phải một quả đồi đứng riêng. Những câu tả chính ảnh này (bài 2 q2 `feedback_true`, bài 6 w3, q1 `feedback`) đổi sang số nhiều "these hills" · "những quả đồi này"; nhãn "Hill" · "Quả đồi" giữ (tên loại đất).
+> Ảnh đã chọn (designer SK-111 C, 01/12; thay ảnh đồi chè 19/11 lệch tên tác giả): nhiều quả đồi cỏ xanh, đỉnh tròn, sườn thoai thoải nối nhau, sương mỏng giữa các đồi (Wikimedia Commons, Jay Huang, CC BY 2.0); crop 1,6:1 bỏ cụm nhà và đàn bò nhỏ ở xa; không luống chè, không còn nước đôi với ruộng lúa. Vẫn là nhiều quả đồi, không phải một quả đồi đứng riêng. Những câu tả chính ảnh này (bài 2 q2 `feedback_true`, bài 6 w3, q1 `feedback`) đổi sang số nhiều "these hills" · "những quả đồi này"; nhãn "Hill" · "Quả đồi" giữ (tên loại đất).
 
 #### item tray_fields
 label.en: Rice fields

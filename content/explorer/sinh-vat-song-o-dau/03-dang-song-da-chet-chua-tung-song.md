@@ -119,7 +119,7 @@ sentence.en: This green leaf is living now. It can grow.
 sentence.vi: Chiếc lá xanh này đang sống. Lá còn lớn lên được.
 fact.en: Leaves turn to face the light.
 fact.vi: Lá cây xoay mình về phía ánh sáng.
-> [CẦN KIỂM] Lá và ngọn cây quay dần về phía có ánh sáng. Nguồn (đã mở 25/11): New York Botanical Garden, LibAnswers, "Phototropism", https://libanswers.nybg.org/faq/222884 (trang lấy ví dụ "…leaves that orient their flat surfaces towards the light.").
+> Đã kiểm SK-111 (New York Botanical Garden) Lá và ngọn cây quay dần về phía có ánh sáng. Nguồn (đã mở 25/11): New York Botanical Garden, LibAnswers, "Phototropism", https://libanswers.nybg.org/faq/222884 (trang lấy ví dụ "…leaves that orient their flat surfaces towards the light.").
 > Câu chính chín từ, nên `fact` sáu từ (chữ in mười lăm). Nối bài hai (cây cũng cử động). Luật 7: ảnh tĩnh, không thấy lá xoay.
 image.brief: [ảnh] Một cành cây bàng có những chiếc lá xanh to còn trên cây, ảnh ngang, chụp gần; nền trời hoặc tán lá mờ; không có người, không có chữ. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
 image.alt.en: Green leaves on a branch
@@ -140,7 +140,7 @@ sentence.en: This leaf was alive once. Now it is not.
 sentence.vi: Chiếc lá này đã từng sống. Bây giờ không còn sống nữa.
 fact.en: Worms pull dry leaves underground.
 fact.vi: Giun đất kéo lá khô xuống hang của mình.
-> [CẦN KIỂM] Giun đất kéo lá rụng xuống hang trong đất. Nguồn (đã mở 25/11): Missouri Department of Conservation, "Earthworms", https://mdc.mo.gov/discover-nature/field-guide/earthworms ("…eats dead leaves at the soil surface, sometimes dragging the leaves down into its burrows."); Washington State University, Ask Dr. Universe, "Worms", https://askdruniverse.wsu.edu/2021/05/14/worms-2/ ("Worms sometimes bring leaves and grasses down into their burrows…").
+> Đã kiểm SK-111 (Missouri Department of Conservation, WSU Ask Dr. Universe) Giun đất kéo lá rụng xuống hang trong đất. Nguồn (đã mở 25/11): Missouri Department of Conservation, "Earthworms", https://mdc.mo.gov/discover-nature/field-guide/earthworms ("…eats dead leaves at the soil surface, sometimes dragging the leaves down into its burrows."); Washington State University, Ask Dr. Universe, "Worms", https://askdruniverse.wsu.edu/2021/05/14/worms-2/ ("Worms sometimes bring leaves and grasses down into their burrows…").
 > Câu chính chín từ, nên `fact` năm từ (chữ in mười bốn). Không nói về cái chết (brief PM lô 1); nối với giun ở bài sáu, bảy. Luật 7: ảnh chỉ có chiếc lá khô, không có giun.
 > VI đổi 25/11 theo tester lô 1 (Whisper nghe "xuống dưới đất" thành "dùng đất"): "Giun đất kéo lá khô xuống dưới đất." → "Giun đất kéo lá khô xuống hang của mình." Sát nguồn MDC ("dragging the leaves down into its burrows"); EN "underground" cùng ý.
 image.brief: [ảnh] Một chiếc lá khô màu nâu vàng vừa rụng nằm trên mặt đất, chụp thẳng từ trên xuống; không có người, không có giun, không có chữ. Hình gốc từ 29/11: món `tray_dry_leaf` của *Đá và đất* bài bảy (Discoverer) đã bỏ, brief gốc chuyển về đây; *Sinh vật sống ở đâu* bài bốn, *Thời tiết và các mùa* bài hai, *Đá và đất* bài mười dùng lại. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
@@ -162,7 +162,7 @@ sentence.en: This stone was never alive. It cannot die.
 sentence.vi: Hòn đá này chưa bao giờ sống, nên không thể chết.
 fact.en: Stones get smooth as water rolls them.
 fact.vi: Hòn đá nhẵn dần khi nước cuốn nó lăn đi lăn lại.
-> [CẦN KIỂM] Đá ở sông, suối bị nước cuốn lăn, cọ vào nhau nên tròn, nhẵn dần. Nguồn (đã mở 25/11): National Park Service (Zion), video, https://www.nps.gov/media/video/view.htm?id=27C873CB-155D-451F-6707380D4C1BBE6B ("The river's tumbling action smoothes jagged rocks to rounded stones."); National Park Service, Great Smoky Mountains, "Geology", https://www.nps.gov/grsm/learn/nature/geology.htm ("The boulders are carried downstream, rounded…").
+> Đã kiểm SK-111 (National Park Service) Đá ở sông, suối bị nước cuốn lăn, cọ vào nhau nên tròn, nhẵn dần. Nguồn (đã mở 25/11): National Park Service (Zion), video, https://www.nps.gov/media/video/view.htm?id=27C873CB-155D-451F-6707380D4C1BBE6B ("The river's tumbling action smoothes jagged rocks to rounded stones."); National Park Service, Great Smoky Mountains, "Geology", https://www.nps.gov/grsm/learn/nature/geology.htm ("The boulders are carried downstream, rounded…").
 > Ảnh hòn đá cuội nhẵn: câu khớp ảnh. Không nói về cái chết. Chữ in mười lăm từ (câu chính tám, `fact` bảy). Câu q3 (chai nhựa chưa từng sống) dựa vào câu chính ô này và quả bóng ở bài một, không cần ví dụ chai nhựa.
 image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
 image.alt.en: A smooth stone

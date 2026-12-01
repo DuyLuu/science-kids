@@ -69,15 +69,20 @@
       "note": "SK-058 (designer 19/11): một đỉnh núi đá nhọn, sườn dốc, mây trắng vờn quanh chân và sườn; ít tuyết; không người, không chữ, không công trình."
     },
     "tray.tray_hill": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "5264a3f2-1524-4599-a934-eed2c305f753",
-      "source_url": "https://www.flickr.com/photos/76025239@N02/54749671788",
-      "file_url": "https://live.staticflickr.com/65535/54749671788_c2900ddb83_b.jpg",
-      "title": "Long Coc tea hill",
-      "author": "Oliver Nguyen",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-058 (designer 19/11): đồi chè Long Cốc (Phú Thọ): những quả đồi tròn thấp phủ chè xanh, vài cây đứng lẻ; không núi nhọn, không người, không chữ. Khung vuông lấy quả đồi tròn ở giữa."
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rolling_Hills_-_Flickr_-_Jaykhuang.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Rolling_Hills_-_Flickr_-_Jaykhuang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rolling Hills - Flickr - Jaykhuang",
+      "author": "Jay Huang from Pleasanton, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.4,
+        "width": 0.48,
+        "height": 0.6
+      },
+      "note": "SK-111 C (designer 01/12): thay ảnh Openverse/Flickr lệch tên tác giả (\"Long Coc tea hill\": file ghi \"Oliver Nguyen\", Openverse ghi \"Oliver Nguyễn\") bằng ảnh Wikimedia Commons có tác giả rõ trên trang gốc, kiểm lại khi images fetch. Ảnh mới: nhiều quả đồi cỏ xanh, đỉnh tròn, sườn thoai thoải nối nhau, sương mỏng giữa các đồi (California; Jay Huang, CC BY 2.0, 2000×1000). Crop vuông nửa trái 1000×1000, bỏ cụm nhà ở giữa phải; vài con bò rất nhỏ ở xa. Vẫn là 'những quả đồi' (số nhiều) như các câu feedback đã đổi ở SK-058; không núi nhọn, không ruộng bậc thang, không luống chè (hết nước đôi với ruộng lúa). Sửa cùng ngày: crop 1,6:1 (960×600, nửa trái phía dưới) thay cho ô vuông để dùng chung thẻ vuông và thẻ lựa chọn 5:2 (q3, bài 2 q1) mà không lệch quá ×2,2; vẫn bỏ cụm nhà và đàn bò."
     },
     "tray.tray_fields": {
       "same_as": "learn.explore.explore_flat"

@@ -66,12 +66,12 @@
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5",
       "crop": {
-        "left": 0.3,
-        "top": 0.25,
-        "width": 0.5625,
-        "height": 0.75
+        "left": 0.4,
+        "top": 0.2,
+        "width": 0.6,
+        "height": 0.8
       },
-      "note": "SK-048 (designer 16/11): đàn chim cánh cụt hoàng đế đứng sát nhau trên băng giữa mùa đông (trang gốc: closeup of emperor penguin colony in winter); không chim non nổi bật, không người. Ảnh chỉ 1024 px. Hình gốc của chủ đề. Crop vuông: khối chim đứng sát nhau."
+      "note": "SK-048 (designer 16/11): đàn chim cánh cụt hoàng đế đứng sát nhau trên băng giữa mùa đông (trang gốc: closeup of emperor penguin colony in winter); không chim non nổi bật, không người. Ảnh chỉ 1024 px. Hình gốc của chủ đề. Crop vuông: khối chim đứng sát nhau. SK-111 B (designer 01/12): ảnh gốc chỉ 1024×768 nên nới crop cho cạnh dài ≥ 600 (image_small): 614×614, cả khối chim cánh cụt đứng sát nhau bên phải, hai con lẻ bên trái bị bỏ."
     },
     "learn.explore.explore_sea_food": {
       "source": "Wikimedia Commons",

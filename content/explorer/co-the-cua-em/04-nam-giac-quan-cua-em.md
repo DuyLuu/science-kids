@@ -121,7 +121,7 @@ sentence.en: You see with your eyes.
 sentence.vi: Em nhìn bằng mắt.
 fact.en: Your eyes need light to see anything.
 fact.vi: Mắt em cần có ánh sáng mới nhìn thấy được.
-> [CẦN KIỂM] Mắt nhìn thấy nhờ ánh sáng chiếu vào mắt; trong bóng tối hoàn toàn thì không thấy gì. Nguồn (đã mở 26/11): Royal Museums Greenwich, KS2 "How Do We See Things?" (PDF), https://www.rmg.co.uk/sites/default/files/KS2%20How%20Do%20We%20See%20Things.pdf ("We see things when light enters our eyes."); Oak National Academy, bài "Light enters our eyes" (khoa học tiểu học KS2), https://www.thenational.academy/teachers/programmes/science-primary-ks2/units/light-and-how-it-travels/lessons/light-enters-our-eyes ("We need light to see things." · "We see things when light enters the eye."; tester lô 2 đã mở, 200). Phụ: US National Eye Institute, "How the Eyes Work", https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work (đỡ một phần).
+> Đã kiểm SK-111 (Royal Museums Greenwich, trang KS2 đã dẫn) Mắt nhìn thấy nhờ ánh sáng chiếu vào mắt; trong bóng tối hoàn toàn thì không thấy gì. Nguồn (đã mở 26/11): Royal Museums Greenwich, KS2 "How Do We See Things?" (PDF), https://www.rmg.co.uk/sites/default/files/KS2%20How%20Do%20We%20See%20Things.pdf ("We see things when light enters our eyes."); Oak National Academy, bài "Light enters our eyes" (khoa học tiểu học KS2), https://www.thenational.academy/teachers/programmes/science-primary-ks2/units/light-and-how-it-travels/lessons/light-enters-our-eyes ("We need light to see things." · "We see things when light enters the eye."; tester lô 2 đã mở, 200). Phụ: US National Eye Institute, "How the Eyes Work", https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work (đỡ một phần).
 > Không trùng `fact` thẻ mắt (chớp mắt). Khớp gợi ý câu q1 ("Close this part and everything goes dark."). Hợp hình con mắt.
 image.brief: Dùng lại hình `w1_eye` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
 image.alt.en: An eye
@@ -141,7 +141,7 @@ sentence.en: You hear with your ears.
 sentence.vi: Em nghe bằng tai.
 fact.en: Your ears help you keep your balance.
 fact.vi: Đôi tai giúp em giữ thăng bằng.
-> [CẦN KIỂM] Phần tai trong giúp giữ thăng bằng. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Your Ears", https://kidshealth.org/en/kids/ears.html ("It's their job to help you balance.", nói về ống bán khuyên ở tai trong); US National Institute on Deafness and Other Communication Disorders, "Balance Disorders", https://www.nidcd.nih.gov/health/balance-disorders ("The part of the ear that assists in balance is known as the vestibular system").
+> Đã kiểm SK-111 (KidsHealth, NIDCD) Phần tai trong giúp giữ thăng bằng. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Your Ears", https://kidshealth.org/en/kids/ears.html ("It's their job to help you balance.", nói về ống bán khuyên ở tai trong); US National Institute on Deafness and Other Communication Disorders, "Balance Disorders", https://www.nidcd.nih.gov/health/balance-disorders ("The part of the ear that assists in balance is known as the vestibular system").
 > Ý bất ngờ: tai không chỉ để nghe. Không chữ "tai trong" (khái niệm mới). Không trùng câu ví dụ từ `sense`. Câu q3 (tai nghe tiếng trống) vẫn dựa vào câu chính.
 image.brief: Dùng lại hình `w1_ear` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
 image.alt.en: An ear
@@ -161,7 +161,7 @@ sentence.en: You smell with your nose.
 sentence.vi: Em ngửi bằng mũi.
 fact.en: Smells travel through the air to your nose.
 fact.vi: Mùi hương bay trong không khí tới mũi em.
-> [CẦN KIỂM] Mùi là những hạt rất nhỏ bay ra từ đồ vật, theo không khí vào mũi. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Your Nose", https://kidshealth.org/en/kids/nose.html ("special receptors that are sensitive to odor molecules that travel through the air."); University of Washington, Neuroscience for Kids, "Smell", https://faculty.washington.edu/chudler/nosek.html ("The sense of smell … involves the detection and perception of chemicals floating in the air.").
+> Đã kiểm SK-111 (KidsHealth, University of Washington) Mùi là những hạt rất nhỏ bay ra từ đồ vật, theo không khí vào mũi. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Your Nose", https://kidshealth.org/en/kids/nose.html ("special receptors that are sensitive to odor molecules that travel through the air."); University of Washington, Neuroscience for Kids, "Smell", https://faculty.washington.edu/chudler/nosek.html ("The sense of smell … involves the detection and perception of chemicals floating in the air.").
 > Không nói "mũi giúp nếm". Không trùng `fact` thẻ mũi bài 5. Hợp hình cái mũi.
 image.brief: Dùng lại hình `tray_nose` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A nose
@@ -183,7 +183,7 @@ sentence.en: You taste with your tongue.
 sentence.vi: Em nếm bằng lưỡi.
 fact.en: Ask a grown-up, because some things are unsafe.
 fact.vi: Em hãy hỏi người lớn, vì có những thứ không an toàn.
-> [CẦN KIỂM] Lời dặn an toàn: trẻ không tự nếm đồ lạ; nhiều thứ trong nhà (thuốc, hoá chất, quả lạ) trông như đồ ăn mà không an toàn. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Preventing Poisonings", https://khpi.kidshealth.org/en/parent/2063.html ("Teach kids to never put anything but food in their mouths without permission from an adult."); Minnesota Poison Control System, "Lesson 4: We Ask First!" (PDF), https://training.mnpoison.org/wp-content/uploads/2025/02/MN-Lesson-4-We-Ask-First.pdf ("you should never touch or taste anything unless you ask a grown-up/adult first."). Đỡ đủ, nhưng là lời khuyên an toàn, không phải sự thật về tự nhiên (giữ có lý do, ticket mục "Chốt nguồn 26/11").
+> [CẦN KIỂM] Lời dặn an toàn: trẻ không tự nếm đồ lạ; nhiều thứ trong nhà (thuốc, hoá chất, quả lạ) trông như đồ ăn mà không an toàn. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Preventing Poisonings", https://khpi.kidshealth.org/en/parent/2063.html ("Teach kids to never put anything but food in their mouths without permission from an adult."); Minnesota Poison Control System, "Lesson 4: We Ask First!" (PDF), https://training.mnpoison.org/wp-content/uploads/2025/02/MN-Lesson-4-We-Ask-First.pdf ("you should never touch or taste anything unless you ask a grown-up/adult first."). Đỡ đủ, nhưng là lời khuyên an toàn, không phải sự thật về tự nhiên (giữ có lý do, ticket mục "Chốt nguồn 26/11"). SK-111 giữ cờ: dòng an toàn, chờ người kiểm.
 > Lời dặn an toàn bắt buộc của ô (trước là ví dụ ba "taste only what grown-ups give"), nói bằng lý do (luật 5, Quyết định 22); không khuôn "look, but never touch". Không nhắc thuốc, hoá chất trong chữ bé nghe. *Nếm và sờ* (bài 6) có ô "Ask first" nói lại bằng một lý do khác.
 image.brief: Dùng lại hình `q1_tongue` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`.
 image.alt.en: A tongue
@@ -203,7 +203,7 @@ sentence.en: You feel things with your skin.
 sentence.vi: Em cảm nhận mọi thứ bằng da.
 fact.en: Your skin sweats to cool you down.
 fact.vi: Làn da em đổ mồ hôi để giúp em mát hơn.
-> [CẦN KIỂM] Da tiết mồ hôi, mồ hôi bay hơi làm cơ thể mát đi. Nguồn (đã mở 26/11): MedlinePlus (US National Library of Medicine), "Sweat", https://medlineplus.gov/sweat.html ("Sweating is how your body cools itself."); KidsHealth (Nemours), "Your Skin", https://kidshealth.org/en/kids/skin.html (da "helps control body temperature through sweating when we're hot.").
+> Đã kiểm SK-111 (MedlinePlus, KidsHealth) Da tiết mồ hôi, mồ hôi bay hơi làm cơ thể mát đi. Nguồn (đã mở 26/11): MedlinePlus (US National Library of Medicine), "Sweat", https://medlineplus.gov/sweat.html ("Sweating is how your body cools itself."); KidsHealth (Nemours), "Your Skin", https://kidshealth.org/en/kids/skin.html (da "helps control body temperature through sweating when we're hot.").
 > Không nói "skin all over your body" (câu q6, DOK 2) và không nói "da lớn nhất" (tester 17/11 N5, chữ "organ" cấm của chủ đề). Không trùng `fact` thẻ da bài 6 ("from head to toe") và câu ví dụ từ `skin`. Không "nóng" như cảm giác chạm (câu nói cơ thể mát đi). Luật 7: ảnh bàn chân trần trên cỏ, không thấy mồ hôi.
 image.brief: [ảnh] Đôi bàn chân trần của một bạn nhỏ đứng trên bãi cỏ xanh, chụp thấp từ một bên, chỉ thấy bàn chân, cổ chân và cỏ; không thấy mặt, không giày dép, không vết thương, không chữ; ảnh ngang có khoảng trống quanh bàn chân (dùng ở khung vuông ô Học, thẻ từ hai một, hình câu đúng sai bốn ba của bài 6 câu q5 và thẻ thưởng `skin_card` bài 6). Từ khoá tìm ảnh (EN): child bare feet grass
 image.alt.en: Bare feet on the grass

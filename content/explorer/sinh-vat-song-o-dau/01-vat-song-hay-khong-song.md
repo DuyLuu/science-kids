@@ -120,7 +120,7 @@ sentence.en: You are alive. You grow every day.
 sentence.vi: Em là vật sống. Em lớn lên mỗi ngày.
 fact.en: You breathe air, even when you sleep.
 fact.vi: Em hít thở không khí, cả khi em đang ngủ.
-> [CẦN KIỂM] Người thở tự động, không cần nghĩ, cả khi ngủ. Nguồn (đã mở 25/11, ghép hai trang NIH): National Heart, Lung, and Blood Institute, "How the Body Controls Breathing", https://www.nhlbi.nih.gov/health/lungs/body-controls-breathing (trang nói thở thường không cần nghĩ: "Your breathing usually does not require any thought."); NICHD, "Sleep", https://www.nichd.nih.gov/health/topics/factsheets/sleep (trang nói khi ngủ sâu nhịp thở chậm lại, tức vẫn thở).
+> Đã kiểm SK-111 (NHLBI, NICHD) Người thở tự động, không cần nghĩ, cả khi ngủ. Nguồn (đã mở 25/11, ghép hai trang NIH): National Heart, Lung, and Blood Institute, "How the Body Controls Breathing", https://www.nhlbi.nih.gov/health/lungs/body-controls-breathing (trang nói thở thường không cần nghĩ: "Your breathing usually does not require any thought."); NICHD, "Sleep", https://www.nichd.nih.gov/health/topics/factsheets/sleep (trang nói khi ngủ sâu nhịp thở chậm lại, tức vẫn thở).
 > `fact` mang ý "vật sống cần không khí" của ý chính hai (trước chỉ ở ví dụ hai "you breathe air"), nói cụ thể hơn (cả khi ngủ), không chép chữ ý chính (ngoại lệ hai của luật 4).
 image.brief: Dùng lại hình `explore_people` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): baby hand holding adult finger
 image.alt.en: A baby's hand holding a finger
@@ -140,7 +140,7 @@ sentence.en: Animals are alive. They eat and drink.
 sentence.vi: Con vật là vật sống. Con vật ăn và uống.
 fact.en: Chicks walk and peck on their first day.
 fact.vi: Những chú gà con mới nở một ngày đã biết đi và biết mổ.
-> [CẦN KIỂM] Gà con mới nở đi lại và tự mổ thức ăn ngay trong ngày đầu. Nguồn (đã mở 25/11): Cornell University College of Veterinary Medicine, "Mother nature didn't put all her eggs in the same basket", https://www.vet.cornell.edu/about-us/news/20251027/mother-nature-didnt-put-all-her-eggs-same-basket (trang nói "Ducklings and chickens can walk and feed independently within hours of hatching.").
+> Đã kiểm SK-111 (Cornell Vet Med) Gà con mới nở đi lại và tự mổ thức ăn ngay trong ngày đầu. Nguồn (đã mở 25/11): Cornell University College of Veterinary Medicine, "Mother nature didn't put all her eggs in the same basket", https://www.vet.cornell.edu/about-us/news/20251027/mother-nature-didnt-put-all-her-eggs-same-basket (trang nói "Ducklings and chickens can walk and feed independently within hours of hatching.").
 > Ảnh gà mẹ và gà con bới đất tìm ăn: câu khớp ảnh. Ảnh này dùng ở ba ô Học của hai chủ đề; `fact` mỗi ô khác nhau (#1 bài một: gà mẹ gọi con; #1 bài sáu: gà nuốt sỏi).
 > VI đổi 25/11 theo tester lô 1 (Whisper nghe "gà con" thành "già con" ở bản "Ngay ngày đầu tiên, gà con đã biết đi và biết mổ."): thêm "những chú" trước "gà con" để giọng đọc có ngữ cảnh. EN không đổi. Vẫn ghi vào danh sách nghe.
 image.brief: Dùng lại hình `explore_animals` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
@@ -161,7 +161,7 @@ sentence.en: Plants are alive, too. They grow.
 sentence.vi: Cây cũng là vật sống. Cây lớn lên.
 fact.en: A thirsty plant droops until it gets water.
 fact.vi: Cây khát nước sẽ rũ xuống, cho tới khi có nước.
-> [CẦN KIỂM] Cây thiếu nước thì héo rũ; tưới nước kịp thì cây tươi lại. Nguồn (đã mở 25/11): National Parks Board Singapore, Gardening Resource Library, "Wilting", https://gardeningsg.nparks.gov.sg/gardening-resource-library/wilting/ (trang nói héo luôn là dấu hiệu mất nước, và "many plants can bounce back if the wilting is treated within a day or two").
+> Đã kiểm SK-111 (NParks Singapore) Cây thiếu nước thì héo rũ; tưới nước kịp thì cây tươi lại. Nguồn (đã mở 25/11): National Parks Board Singapore, Gardening Resource Library, "Wilting", https://gardeningsg.nparks.gov.sg/gardening-resource-library/wilting/ (trang nói héo luôn là dấu hiệu mất nước, và "many plants can bounce back if the wilting is treated within a day or two").
 > `fact` mang ý "cây cần nước" của ví dụ một (câu q3, gợi ý câu q6, bài hai w1, bài ba w2 cần), nói bằng điều bé thấy được ở nhà (rau héo). Không nói rễ (bộ phận cây để dành *Cây quanh em*). Luật 7: ảnh là cây non tươi trên đất ẩm, không có cây héo; câu nói lúc cây khát nước, không tả ảnh.
 image.brief: [ảnh] Một hàng cây rau non xanh (cải hoặc rau muống) vừa mọc trên luống đất nâu ở vườn rau, ảnh ngang, chụp thấp gần mặt đất, thấy rõ lá non và đất; không có người, không có tay, không có dụng cụ, không có chữ. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
 image.alt.en: Young plants in the soil
@@ -182,7 +182,7 @@ sentence.en: A ball is not alive. It never grows.
 sentence.vi: Quả bóng không phải vật sống. Quả bóng không bao giờ lớn lên.
 fact.en: A ball bounces, but it never eats.
 fact.vi: Quả bóng nảy được, nhưng không bao giờ biết ăn.
-> [CẦN KIỂM] Vật không sống không ăn, không lớn. Nguồn (đã mở 25/11): Arizona-Sonora Desert Museum, thẻ từ vựng mẫu giáo, https://desertmuseum.org/wbs/docs/Kindergarten_Unit_1_Vocabulary_Cards.pdf ("Nonliving: Something that cannot grow, move, have babies, use nutrients, or breathe."); phụ: National Park Service (Zion), giáo án "Living, Non-Living", https://www.nps.gov/common/uploads/teachers/lessonplans/3rd%20Lesson%20Plan%20Living,%20Non-Living.pdf ("Living things also all need food and water…").
+> Đã kiểm SK-111 (Arizona-Sonora Desert Museum, National Park Service) Vật không sống không ăn, không lớn. Nguồn (đã mở 25/11): Arizona-Sonora Desert Museum, thẻ từ vựng mẫu giáo, https://desertmuseum.org/wbs/docs/Kindergarten_Unit_1_Vocabulary_Cards.pdf ("Nonliving: Something that cannot grow, move, have babies, use nutrients, or breathe."); phụ: National Park Service (Zion), giáo án "Living, Non-Living", https://www.nps.gov/common/uploads/teachers/lessonplans/3rd%20Lesson%20Plan%20Living,%20Non-Living.pdf ("Living things also all need food and water…").
 > Thẻ nguồn nói vật không sống "không tự di chuyển". Câu chỉ nói bóng nảy (khi bị ném, đập), không nói bóng tự di chuyển; giải thích, phản hồi trong bài không được nói bóng "tự" chạy hay nảy (đã soát 25/11: q1, q2, q5 không nói vậy).
 > Luật 7: ảnh quả bóng nằm yên; câu nói bóng nảy (khi bị ném), không tả ảnh, không trái ảnh (tester lô 1, góp ý).
 > Chữ in trang này mười lăm từ (câu chính tám, `fact` bảy). Không lặp câu q2 ("A ball needs food and water."): `fact` nói "ăn", câu q2 hỏi "cần thức ăn và nước".

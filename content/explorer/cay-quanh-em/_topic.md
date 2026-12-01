@@ -38,7 +38,7 @@ statement.vi: Cây to không mọc lên từ hạt.
 correction.en: A big mango tree grows from a seed.
 correction.vi: Cây xoài to cũng mọc lên từ một hạt.
 note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception và exit quiz Oak Y2 L1 plants-from-seeds (cây to cũng mọc từ hạt, không phải do người cắm xuống). Dạy ở bài 1: ô Học Big trees, câu q5, câu q6 gắn key ("Only small plants grow from seeds.", Sai, hình cây xoài to). Không dùng phương án plants_pop_out_of_soil (khó vẽ thành hình, dễ lẫn với ý "nhiều cây" chứ không "mọi cây"). Nháp AI 18/11/2026.
-> [CẦN KIỂM] Nguồn quan niệm: trang Oak Y2 L1; người chuyên môn xác nhận đây là quan niệm có ở trẻ năm tới bảy tuổi Việt Nam.
+> [CẦN KIỂM] Nguồn quan niệm: trang Oak Y2 L1; người chuyên môn xác nhận đây là quan niệm có ở trẻ năm tới bảy tuổi Việt Nam. SK-111 giữ cờ: dòng quan niệm, cần người chuyên môn; nguồn chỉ là sườn bài, không đỡ ý "có ở trẻ Việt Nam".
 
 ### more_water_is_better
 id: 83969c80-3680-40b1-8e9d-9c222eb41e2f
@@ -74,7 +74,7 @@ statement.vi: Cà rốt không phải là một phần của cây.
 correction.en: A carrot is the root of a plant.
 correction.vi: Cà rốt là rễ của cây.
 note: Key ở bảng "Phạm vi" SK-051. Nguồn: starter quiz Oak Y2 L1, L3 (mọi rau ta ăn đều từ cây; ăn được một số phần của cây). Dạy ở bài 5: ý chính một, ô Học Roots, câu q1, câu q6 gắn key ("Carrots are made in a factory.", Sai, hình cà rốt đã cắt lá). Câu q6 viết khẳng định (luật Explorer số năm) nên nói "nhà máy" thay cho "không phải từ cây". Không dùng we_only_eat_fruit (ý "ta ăn cả rễ, thân, lá, hoa, hạt" đã là ý chính hai, ba). Nháp AI 18/11/2026.
-> [CẦN KIỂM] Nguồn quan niệm: starter quiz Oak; người chuyên môn xác nhận trẻ thành phố hay nghĩ rau củ "từ chợ, từ siêu thị" mà không nối với cây.
+> [CẦN KIỂM] Nguồn quan niệm: starter quiz Oak; người chuyên môn xác nhận trẻ thành phố hay nghĩ rau củ "từ chợ, từ siêu thị" mà không nối với cây. SK-111 giữ cờ: dòng quan niệm, cần người chuyên môn; nguồn chỉ là sườn bài.
 
 ### all_leaves_look_same
 id: 1a7d509f-f35f-464f-8c13-1175314ba0e3
