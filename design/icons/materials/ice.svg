@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · ice · hai viên đá ba mặt sáng tối (ice cubes / đá viên). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#9FBDB8"><path d="M35 15.5 L46 21.0 V32.0 L35 26.5 Z"/></g>
+  <g fill="#7EA39E"><path d="M46 21.0 L57 15.5 V26.5 L46 32.0 Z"/></g>
+  <g fill="#CFDCD8"><path d="M46 10 L57 15.5 L46 21.0 L35 15.5 Z"/></g>
+  <g fill="#9FBDB8"><path d="M11 29.5 L26 37.0 V52.0 L11 44.5 Z"/></g>
+  <g fill="#7EA39E"><path d="M26 37.0 L41 29.5 V44.5 L26 52.0 Z"/></g>
+  <g fill="#CFDCD8"><path d="M26 22 L41 29.5 L26 37.0 L11 29.5 Z"/></g>
+  <g fill="#FBF6EA"><path d="M20 29 L26 26 L28.6 27.4 L22.6 30.4 Z"/><path d="M42 14 L46 12 L47.8 13 L43.8 15 Z"/></g>
+  <g fill="#9FBDB8"><path d="M52 46 C 52 46, 54.6 49.12, 54.6 51.46 A2.6 2.6 0 0 1 49.4 51.46 C 49.4 49.12, 52 46, 52 46 Z"/></g>
+</svg>

@@ -78,3 +78,22 @@ export const PLAY_FIRST_APP_VERSION: Readonly<Record<string, string | null>> = {
 export function playFirstAppVersion(type: string, _ageGroup: string): string | null {
   return PLAY_FIRST_APP_VERSION[type] ?? null;
 }
+
+/**
+ * SK-101: block type -> first app version that draws it (read_passage in learn, lesson.experiment,
+ * lesson.open_response). An older app skips the block (unknown learn type; unknown lesson keys), so
+ * build refuses the pack below this version (format_not_rendered at <block>/type). 0.4.0 is the
+ * MARKETING_VERSION after 0.3.0 (apps/ios/Config/Base.xcconfig), set by dev 02/12 before ios-dev
+ * ships the screens: ios-dev confirms or corrects it in SK-101. Types not listed (explore_groups,
+ * sentence_card, word_list) are drawn since 0.1.0. null = no app version yet.
+ */
+export const BLOCK_FIRST_APP_VERSION: Readonly<Record<string, string | null>> = {
+  read_passage: "0.4.0",
+  home_experiment: "0.4.0",
+  open_response: "0.4.0",
+};
+
+/** First app version of a block type; undefined = not tracked (drawn since 0.1.0). */
+export function blockFirstAppVersion(type: string): string | null | undefined {
+  return Object.hasOwn(BLOCK_FIRST_APP_VERSION, type) ? BLOCK_FIRST_APP_VERSION[type] : undefined;
+}

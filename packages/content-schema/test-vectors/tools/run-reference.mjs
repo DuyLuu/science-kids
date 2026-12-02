@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Chạy mọi case của 10 bộ vector (SK-078: bỏ build-tray; SK-080: thêm arrange-board và arrange-board-scoring)
+// Chạy mọi case của 11 bộ vector (SK-078: bỏ build-tray; SK-080: thêm arrange-board và arrange-board-scoring; SK-101: lesson-xp)
 // qua bản cài tham chiếu
 // (reference-engine.mjs) và so với expected.
 // Dùng: node tools/run-reference.mjs [--verbose]
@@ -14,7 +14,7 @@ import { deepEqual } from './mini-json-schema.mjs';
 const dir = join(dirname(fileURLToPath(import.meta.url)), '..');
 const verbose = process.argv.includes('--verbose');
 const SUITE_ORDER = ['item-scoring', 'lesson-score', 'stars', 'streak', 'local-date', 'warmup-selection',
-  'sort-into-groups', 'arrange-board', 'arrange-board-scoring', 'key-point-pictures'];
+  'sort-into-groups', 'arrange-board', 'arrange-board-scoring', 'key-point-pictures', 'lesson-xp'];
 
 let failed = 0;
 let total = 0;

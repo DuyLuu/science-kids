@@ -8,7 +8,7 @@
   "additionalProperties": false,
   "properties": {
     "$schema": { "type": "string" },
-    "suite": { "enum": ["item-scoring", "lesson-score", "stars", "streak", "local-date", "warmup-selection", "build-tray", "sort-into-groups", "arrange-board", "arrange-board-scoring", "key-point-pictures"] },
+    "suite": { "enum": ["item-scoring", "lesson-score", "stars", "streak", "local-date", "warmup-selection", "build-tray", "sort-into-groups", "arrange-board", "arrange-board-scoring", "key-point-pictures", "lesson-xp"] },
     "version": { "const": 1 },
     "source": { "type": "string", "minLength": 1 },
     "function": { "type": "string", "minLength": 1 },
@@ -81,7 +81,12 @@
       "then": { "properties": { "cases": { "items": { "properties": {
         "id": { "pattern": "^key-point-pictures-[0-9]{3}$" },
         "input": { "$ref": "#/$defs/KeyPointInput" },
-        "expected": { "$ref": "#/$defs/KeyPointResult" } } } } } } }
+        "expected": { "$ref": "#/$defs/KeyPointResult" } } } } } } },
+    { "if": { "properties": { "suite": { "const": "lesson-xp" } } },
+      "then": { "properties": { "cases": { "items": { "properties": {
+        "id": { "pattern": "^lesson-xp-[0-9]{3}$" },
+        "input": { "$ref": "#/$defs/LessonXpInput" },
+        "expected": { "oneOf": [ { "$ref": "#/$defs/LessonXpResult" }, { "$ref": "#/$defs/LessonXpError" } ] } } } } } } }
   ],
   "$defs": {
     "Date": { "type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$" },
@@ -112,6 +117,7 @@
         "exclude_dok": { "type": "array", "uniqueItems": true, "items": { "enum": [1, 2, 3] } }
       }
     },
+    "RuleXp": { "description": "SK-101: tham số XP (B4.4) của bộ lesson-xp; không có trong default_rules nên case ghi trong rules của chính nó", "type": "integer", "minimum": 0 },
     "RuleMaxTries": { "type": "integer", "minimum": 1 },
     "RulePartialOrderMin": { "oneOf": [ { "type": "null" }, { "type": "integer", "minimum": 1 } ] },
     "RuleMasteryGapDays": { "type": "integer", "minimum": 0 },
@@ -151,7 +157,12 @@
         "rest_days_per_week": { "$ref": "#/$defs/RuleRestDaysPerWeek" },
         "warmup": { "$ref": "#/$defs/WarmupRules" },
         "play_mode": { "$ref": "#/$defs/RulePlayMode" },
-        "arrange_mode": { "$ref": "#/$defs/RuleArrangeMode" }
+        "arrange_mode": { "$ref": "#/$defs/RuleArrangeMode" },
+        "xp_per_correct": { "$ref": "#/$defs/RuleXp" },
+        "xp_lesson_complete": { "$ref": "#/$defs/RuleXp" },
+        "xp_game_complete": { "$ref": "#/$defs/RuleXp" },
+        "xp_open_response": { "$ref": "#/$defs/RuleXp" },
+        "xp_experiment": { "$ref": "#/$defs/RuleXp" }
       }
     },
     "Case": {
@@ -560,6 +571,40 @@
     "KeyPointResult": {
       "description": "Chỉ số ô Học của từng ý chính, null khi không còn ô nào. Dài bằng key_points.",
       "type": "array", "items": { "type": ["integer", "null"], "minimum": 0 }
+    },
+
+    "LessonXpInput": {
+      "type": "object", "required": ["score", "game_completed", "open_response", "experiment_done"], "additionalProperties": false,
+      "properties": {
+        "score": { "$ref": "#/$defs/LessonScoreResult" },
+        "game_completed": { "type": "boolean" },
+        "open_response": { "oneOf": [ { "type": "null" }, { "$ref": "#/$defs/OpenResponseResult" } ] },
+        "experiment_done": { "description": "SK-101 pm Q2: bé làm thí nghiệm tại nhà tới bước Giải thích (đã chọn Quan sát). false khi bấm Làm sau hoặc bài không có thí nghiệm", "type": "boolean" }
+      }
+    },
+    "OpenResponseResult": {
+      "description": "SK-101: câu hỏi mở của một lượt học, chỉ trên máy: đã xem câu trả lời mẫu chưa, bé tự đánh dấu mấy ý trên tổng số ý. Không có chữ, ảnh, âm của bé.",
+      "type": "object", "required": ["revealed", "points_checked", "points_total"], "additionalProperties": false,
+      "properties": {
+        "revealed": { "type": "boolean" },
+        "points_checked": { "type": "integer", "minimum": 0 },
+        "points_total": { "type": "integer", "minimum": 2, "maximum": 3 }
+      }
+    },
+    "LessonXpResult": {
+      "type": "object", "required": ["correct", "game_complete", "lesson_complete", "open_response", "experiment", "total"], "additionalProperties": false,
+      "properties": {
+        "correct": { "type": "integer", "minimum": 0 },
+        "game_complete": { "type": "integer", "minimum": 0 },
+        "lesson_complete": { "type": "integer", "minimum": 0 },
+        "open_response": { "type": "integer", "minimum": 0 },
+        "experiment": { "type": "integer", "minimum": 0 },
+        "total": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "LessonXpError": {
+      "type": "object", "required": ["error"], "additionalProperties": false,
+      "properties": { "error": { "enum": ["invalid_open_response"] } }
     },
 
     "QuizResult": {

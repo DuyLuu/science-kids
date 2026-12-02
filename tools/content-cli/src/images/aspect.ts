@@ -21,6 +21,12 @@
 //   /play/background_image, /quiz|warmup/<i>/background_image   arrange_background (SK-080, nền stack/cycle 5:6)
 //   /vocab/<i>/image                       vocab
 //   /reward/collectible/image              reward
+//   SK-101 (Scientist, designer lượt 2 02/12):
+//   /learn/<i>/paragraphs/<j>/image        read_paragraph (ảnh đoạn đọc, 3:2)
+//   /learn/<i>/stop_and_think/options/<k>/image   read_choice (Dừng lại nghĩ, 3:2)
+//   /experiment/predict|observe/options/<k>/image experiment_choice (Dự đoán, Quan sát, 3:2)
+//   /experiment/steps/<j>/image            experiment_step (8:5)
+//   /open_response/image                   open_question (5:2)
 // Anything else (topic pictures, blocks without a known slot) is not checked.
 // Pure except loadSlotTable.
 import { readFileSync } from "node:fs";
@@ -30,7 +36,7 @@ import { CLI_ROOT } from "../paths.ts";
 import type { Crop } from "./selection.ts";
 
 export const SLOT_TABLE_FILE = path.join(CLI_ROOT, "image-slots.json");
-export const SLOT_KINDS = ["question", "choice_2", "choice_3", "choice_4", "order_item", "bank_item", "learn_group", "tray_item", "vocab", "reward", "arrange_card", "arrange_background"] as const;
+export const SLOT_KINDS = ["question", "choice_2", "choice_3", "choice_4", "order_item", "bank_item", "learn_group", "tray_item", "vocab", "reward", "arrange_card", "arrange_background", "read_paragraph", "read_choice", "experiment_choice", "experiment_step", "open_question"] as const;
 export type SlotKind = (typeof SLOT_KINDS)[number];
 type RatioValue = string | number;
 type MaxFactors = Partial<Record<SlotKind, number>>;
@@ -134,6 +140,11 @@ export function slotOf(doc: unknown, pointer: string, ageGroup: string, table: S
     return undefined;
   }
   if (section === "learn" && tokens.length === 5 && isIndex(a) && b === "groups" && isIndex(c)) return { kind: "learn_group", label: "trang Học (nhóm)" };
+  if (section === "learn" && tokens.length === 5 && isIndex(a) && b === "paragraphs" && isIndex(c)) return { kind: "read_paragraph", label: "ảnh đoạn đọc" };
+  if (section === "learn" && tokens.length === 6 && isIndex(a) && b === "stop_and_think" && c === "options" && isIndex(tokens[4])) return { kind: "read_choice", label: "lựa chọn Dừng lại nghĩ" };
+  if (section === "experiment" && tokens.length === 5 && (a === "predict" || a === "observe") && b === "options" && isIndex(c)) return { kind: "experiment_choice", label: a === "predict" ? "lựa chọn Dự đoán" : "lựa chọn Quan sát" };
+  if (section === "experiment" && tokens.length === 4 && a === "steps" && isIndex(b)) return { kind: "experiment_step", label: "ảnh bước thí nghiệm" };
+  if (section === "open_response" && tokens.length === 2) return { kind: "open_question", label: "hình câu hỏi mở" };
   if (section === "play" && tokens.length === 4 && a === "cards" && isIndex(b)) return { kind: "arrange_card", label: "thẻ ráp hình ở màn Chơi" };
   if (section === "play" && tokens.length === 4 && a === "items" && isIndex(b)) return { kind: "tray_item", label: "món ở màn Chơi" };
   if (section === "play" && tokens.length === 4 && a === "groups" && isIndex(b)) return { kind: "tray_item", label: "ảnh giỏ ở màn Chơi" };

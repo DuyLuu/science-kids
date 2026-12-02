@@ -4,7 +4,7 @@
 // under the opening ---). Ids that exist are never touched, and every other byte of the file
 // (BOM, CRLF, `>` notes) stays as it was. Running it twice changes nothing.
 import { randomUUID } from "node:crypto";
-import { LEARN_TYPES, PLAY_TYPES, QUIZ_FORMATS_MD } from "./convert.ts";
+import { EXPERIMENT_TYPES, LEARN_TYPES, OPEN_TYPES, PLAY_TYPES, QUIZ_FORMATS_MD } from "./convert.ts";
 import { joinSource } from "./source.ts";
 import type { Block, ParsedMd, Section } from "./syntax.ts";
 
@@ -26,6 +26,10 @@ function recognised(section: Section, block: Block): boolean {
       return (LEARN_TYPES as readonly string[]).includes(value("type"));
     case "play":
       return (PLAY_TYPES as readonly string[]).includes(value("type"));
+    case "experiment":
+      return (EXPERIMENT_TYPES as readonly string[]).includes(value("type"));
+    case "open":
+      return (OPEN_TYPES as readonly string[]).includes(value("type"));
     default:
       return block.fields.some((field) => field.name !== "id" && field.value !== "");
   }

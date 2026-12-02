@@ -58,6 +58,8 @@ const SUITES = {
   'arrange-board-scoring': { fn: 'score_arrange_item', min: 5, platforms: ['app'] },
   // SK-069 mục 7: ít nhất 8 case; chạy ở app (Swift KeyPointPictures.match) và ở tools (TypeScript của content-cli).
   'key-point-pictures': { fn: 'key_point_pictures', min: 8, platforms: ['app', 'tools'] },
+  // SK-101: XP của một lượt học, có XP nỗ lực của câu hỏi mở (không vào sao); ít nhất 6 case, chạy ở app.
+  'lesson-xp': { fn: 'compute_xp', min: 6, platforms: ['app'] },
 };
 const REQUIRED_FILES = [...Object.keys(SUITES).map((s) => `${s}.json`), 'vector.schema.json', 'README.md'];
 // D1–D6 của PM (ticket), T1–T6 của tester (ghi trong ticket, mục "Quyết định đã ghi").
@@ -79,7 +81,7 @@ const SLOT_ORDER = ['recent', 'week', 'month', 'fill', 'recent_second', 'prior_k
 const SK001_FORMATS = ['single_choice', 'multi_choice', 'true_false', 'fill_blank_bank', 'order_sequence', 'picture_bar_chart'];
 const VI_CHARS = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
 // arrange-board-scoring đứng TRƯỚC arrange-board để "arrange-board-scoring-001" không khớp nửa chừng.
-const CASE_REF = /\b(item-scoring|lesson-score|stars|streak|local-date|warmup-selection|sort-into-groups|arrange-board-scoring|arrange-board|key-point-pictures)-\d{3}\b/g;
+const CASE_REF = /\b(item-scoring|lesson-score|stars|streak|local-date|warmup-selection|sort-into-groups|arrange-board-scoring|arrange-board|key-point-pictures|lesson-xp)-\d{3}\b/g;
 
 // ------------------------------------------------------------------ báo lỗi
 const errors = [];
@@ -477,6 +479,18 @@ function warningsFromScores(scores) {
   };
 }
 const INVARIANTS = {
+  // SK-101: tổng bằng tổng năm phần; XP câu mở chỉ phụ thuộc revealed và rules.xp_open_response, không phụ thuộc số ý.
+  'lesson-xp'(c, r, fail) {
+    const e = c.expected;
+    if ('error' in e) return;
+    const { score, game_completed: game, open_response: open, experiment_done: experiment } = c.input;
+    if (e.total !== e.correct + e.game_complete + e.lesson_complete + e.open_response + e.experiment) fail('/expected/total', 'phải bằng tổng correct + game_complete + lesson_complete + open_response + experiment');
+    if (e.correct !== score.correct * r.xp_per_correct) fail('/expected/correct', 'phải bằng score.correct × xp_per_correct (B4.4)');
+    if (e.game_complete !== (game ? r.xp_game_complete : 0)) fail('/expected/game_complete', 'xp_game_complete khi xong Chơi, 0 khi không');
+    if (e.lesson_complete !== (score.completed ? r.xp_lesson_complete : 0)) fail('/expected/lesson_complete', 'xp_lesson_complete khi đủ 6 câu quiz');
+    if (e.open_response !== (open?.revealed ? (r.xp_open_response ?? 0) : 0)) fail('/expected/open_response', 'XP câu mở = xp_open_response khi đã xem câu trả lời mẫu, không phụ thuộc số ý (SK-101 D6)');
+    if (e.experiment !== (experiment ? (r.xp_experiment ?? 0) : 0)) fail('/expected/experiment', 'XP thí nghiệm = xp_experiment khi tới Giải thích, 0 khi Làm sau (SK-101 pm Q2), không phụ thuộc điểm quiz');
+  },
   'item-scoring'(c, r, fail) {
     const e = c.expected;
     if ('error' in e) return;
@@ -820,6 +834,17 @@ for (const [suite, data] of Object.entries(files)) for (const c of data.cases ??
 const R = (id) => { const x = byId.get(id); return x ? effective(x.data, x.c) : {}; };
 const I = (id) => byId.get(id)?.c.input ?? {};
 const COVERAGE = [
+  // SK-101: XP nỗ lực của câu hỏi mở (D6): không phụ thuộc số ý, thiếu khoá = 0, không có câu mở = như cũ.
+  ['lesson-xp', 'câu mở: 0 ý và 3 ý cùng XP', ['lesson-xp-001', 'lesson-xp-002'], (id) => I(id).open_response?.revealed === true],
+  ['lesson-xp', 'câu mở chưa xem mẫu: 0 XP', ['lesson-xp-004'], (id) => I(id).open_response?.revealed === false],
+  ['lesson-xp', 'rules thiếu xp_open_response', ['lesson-xp-006'], (id) => R(id).xp_open_response === undefined],
+  ['lesson-xp', 'bài không có câu mở', ['lesson-xp-005', 'lesson-xp-007'], (id) => I(id).open_response === null],
+  // SK-101 pm Q2: XP nỗ lực thí nghiệm: tới Giải thích, Làm sau, thoát trước Quiz, thiếu khoá.
+  ['lesson-xp', 'thí nghiệm tới Giải thích', ['lesson-xp-011'], (id) => I(id).experiment_done === true && R(id).xp_experiment > 0],
+  ['lesson-xp', 'thí nghiệm Làm sau: 0 XP', ['lesson-xp-012'], (id) => I(id).experiment_done === false && R(id).xp_experiment > 0],
+  ['lesson-xp', 'thí nghiệm xong, thoát trước Quiz', ['lesson-xp-013'], (id) => I(id).experiment_done === true && I(id).score?.completed === false],
+  ['lesson-xp', 'rules thiếu xp_experiment', ['lesson-xp-014'], (id) => I(id).experiment_done === true && R(id).xp_experiment === undefined],
+  ['lesson-score', 'câu mở gửi nhầm vào quiz_results', ['lesson-score-012']],
   ['item-scoring', 'đúng ngay lần đầu', ['item-scoring-001']],
   ['item-scoring', 'sai rồi đúng', ['item-scoring-002']],
   ['item-scoring', 'sai hết số lần thử', ['item-scoring-003', 'item-scoring-007']],

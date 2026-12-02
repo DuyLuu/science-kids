@@ -637,6 +637,9 @@ struct LearnFactNote: View {
     let showsSecond: Bool
     /// SK-076: Discoverer passes `radius.discoverer` (10), to match the sentence's paper above.
     var cornerRadius: CGFloat = Tokens.Radius.bubble
+    /// SK-101: Scientist (iPad Đọc) speaks to the child as "em": "Em có biết?" like the iPhone tag
+    /// (`lesson.read.fact_tag`); Explorer and Discoverer keep "Bé có biết?".
+    var scientist = false
 
     /// The tag's place from the note's top-left corner (half over the top edge).
     static let tagOffset = CGSize(width: 14, height: -13)
@@ -659,15 +662,24 @@ struct LearnFactNote: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: cornerRadius)
         .overlay(alignment: .topLeading) {
-            PaperTag(Text("lesson.learn.fact_tag"), style: .cut(fill: Tokens.Palette.thanTre, text: Tokens.Role.textOnAccent, eyebrow: true))
+            // SK-101 vòng 3: Scientist's tag is vàng hoè with dark words on both devices (the
+            // iPhone tag on the tab row); Explorer/Discoverer keep than tre.
+            PaperTag(Text(scientist ? LocalizedStringKey("lesson.read.fact_tag") : LocalizedStringKey("lesson.learn.fact_tag")),
+                     style: scientist
+                        ? .cut(fill: Tokens.Palette.vangHoe, text: Tokens.Role.textPrimary, eyebrow: true)
+                        : .cut(fill: Tokens.Palette.thanTre, text: Tokens.Role.textOnAccent, eyebrow: true))
                 .rotationEffect(Tokens.Shape.tiltTag)
                 .offset(Self.tagOffset)
                 .accessibilityHidden(true)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Text("lesson.learn.fact_a11y \(showsSecond ? "\(mode.sentence(fact)) \(mode.secondSentence(fact))" : mode.sentence(fact))"))
+        .accessibilityLabel(scientist ? Text("lesson.read.fact_a11y \(spokenFact)") : Text("lesson.learn.fact_a11y \(spokenFact)"))
         .accessibilityAddTraits(.isStaticText)
         .accessibilityIdentifier("lesson.learn.fact")
+    }
+
+    private var spokenFact: String {
+        showsSecond ? "\(mode.sentence(fact)) \(mode.secondSentence(fact))" : mode.sentence(fact)
     }
 }
 

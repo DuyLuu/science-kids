@@ -550,6 +550,24 @@ export function keyPointWarnings(keyPoints, groups) {
 }
 
 // ---------------------------------------------------------------- bảng gọi theo suite
+// ---------------------------------------------------------------- compute_xp (SK-101)
+// B4.4: xp_per_correct × điểm quiz, xp_game_complete khi xong Chơi, xp_lesson_complete khi đủ 6 câu.
+// SK-101 D6: câu hỏi mở không chấm, không vào sao; bé xem câu trả lời mẫu thì cộng xp_open_response
+// (thiếu khoá = 0), không phụ thuộc số ý tự đánh dấu.
+// SK-101 pm Q2 (02/12): thí nghiệm tại nhà tới bước Giải thích thì cộng xp_experiment (thiếu khoá = 0);
+// "Làm sau" hay bài không có thí nghiệm thì experiment_done = false, 0 XP; không phụ thuộc điểm quiz.
+export function computeXp(score, gameCompleted, open, experimentDone, rules) {
+  if (open) {
+    if (open.points_checked > open.points_total || (open.revealed && !score.completed)) return { error: 'invalid_open_response' };
+  }
+  const correct = Math.max(0, score.correct) * rules.xp_per_correct;
+  const game = gameCompleted ? rules.xp_game_complete : 0;
+  const lesson = score.completed ? rules.xp_lesson_complete : 0;
+  const openXp = open?.revealed ? (rules.xp_open_response ?? 0) : 0;
+  const experiment = experimentDone ? (rules.xp_experiment ?? 0) : 0;
+  return { correct, game_complete: game, lesson_complete: lesson, open_response: openXp, experiment, total: correct + game + lesson + openXp + experiment };
+}
+
 export const SUITES = {
   'item-scoring': (input, rules) => scoreItem(input.item, input.tries, rules),
   'lesson-score': (input) => scoreLesson(input.quiz_results, input.warmup_results),
@@ -561,4 +579,5 @@ export const SUITES = {
   'arrange-board': (input, rules) => arrangeBoard(input.block, input.placed, input.actions, rules),
   'arrange-board-scoring': (input, rules) => scoreArrangeItem(input.block, input.actions, rules),
   'key-point-pictures': (input) => keyPointPictures(input.key_points, input.groups),
+  'lesson-xp': (input, rules) => computeXp(input.score, input.game_completed, input.open_response, input.experiment_done, rules),
 };

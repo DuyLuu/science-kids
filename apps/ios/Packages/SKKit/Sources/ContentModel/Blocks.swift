@@ -12,6 +12,8 @@ public enum LearnBlock: Codable, Hashable, Sendable {
     case exploreGroups(ExploreGroups)
     case sentenceCard(SentenceCard)
     case wordList(WordList)
+    /// SK-101: Đọc of a Scientist lesson.
+    case readPassage(ReadPassage)
     /// A `type` this app version cannot render (for example `hotspot_image`), or a play block placed in `learn`.
     case unknown(type: String, id: UUID?)
 
@@ -20,6 +22,7 @@ public enum LearnBlock: Codable, Hashable, Sendable {
         case .exploreGroups: "explore_groups"
         case .sentenceCard: "sentence_card"
         case .wordList: "word_list"
+        case .readPassage: "read_passage"
         case .unknown(let type, _): type
         }
     }
@@ -29,6 +32,7 @@ public enum LearnBlock: Codable, Hashable, Sendable {
         case .exploreGroups(let block): block.id
         case .sentenceCard(let block): block.id
         case .wordList(let block): block.id
+        case .readPassage(let block): block.id
         case .unknown(_, let id): id
         }
     }
@@ -44,6 +48,13 @@ public enum LearnBlock: Codable, Hashable, Sendable {
         case "explore_groups": self = .exploreGroups(try ExploreGroups(from: decoder))
         case "sentence_card": self = .sentenceCard(try SentenceCard(from: decoder))
         case "word_list": self = .wordList(try WordList(from: decoder))
+        case "read_passage":
+            // A passage this build cannot read is an unknown block, not a lesson that fails.
+            if let block = try? ReadPassage(from: decoder) {
+                self = .readPassage(block)
+            } else {
+                self = .unknown(type: type, id: try? c.decodeIfPresent(UUID.self, forKey: .id))
+            }
         default: self = .unknown(type: type, id: try? c.decodeIfPresent(UUID.self, forKey: .id))
         }
     }
@@ -55,6 +66,7 @@ public enum LearnBlock: Codable, Hashable, Sendable {
         case .exploreGroups(let block): try block.encode(to: encoder)
         case .sentenceCard(let block): try block.encode(to: encoder)
         case .wordList(let block): try block.encode(to: encoder)
+        case .readPassage(let block): try block.encode(to: encoder)
         case .unknown(_, let id): try c.encodeIfPresent(id, forKey: .id)
         }
     }

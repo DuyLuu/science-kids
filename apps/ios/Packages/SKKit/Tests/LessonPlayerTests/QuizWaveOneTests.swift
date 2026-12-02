@@ -569,6 +569,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
                 }
             case .quiz(let index): session.submit(rightTry(session.quizItems[index]), for: session.quizItems[index], in: .quiz)
             case .recap, .reward: return
+            case .experiment, .openResponse: break
             }
             session.advance()
         }
@@ -738,6 +739,11 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam": [2, 3, 4],
         "song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc": [2, 3, 4],
         "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho": [2, 3, 4],
+        // SK-101 (ios-dev vòng 3, 02/12): the Scientist sample *Vì sao có mùa?* has no
+        // `explore_groups`; its groups are the five paragraphs of `read_passage` (label "", the
+        // lead sentence; pm (f)), as `LessonSession.recapGroups` reads them. Same result as
+        // `keyPointPictures` of `reference-engine.mjs` on the pack of 02/12 (0-based [1, 2, 0]).
+        "he-mat-troi-va-trong-luc/vi-sao-co-mua": [2, 3, 1],
     ]
 
     @Test func wordsAndStems() {
@@ -760,11 +766,18 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         var moved = 0
         for topic in library.topics {
             for lesson in topic.lessons {
-                let groups = lesson.learn.lazy.compactMap { block -> ExploreGroups? in
+                // The app's road (`LessonSession.recapGroups`): Học groups, else (SK-101) the
+                // paragraphs of `read_passage`.
+                let explore = lesson.learn.lazy.compactMap { block -> ExploreGroups? in
                     if case .exploreGroups(let explore) = block { return explore }
                     return nil
-                }.first?.groups ?? []
-                let matched = KeyPointPictures.match(keyPoints: lesson.keyPoints.map(\.en), groups: groups.map { ($0.label.en, $0.sentence.en) })
+                }.first
+                let read = lesson.learn.lazy.compactMap { block -> ReadPassage? in
+                    if case .readPassage(let read) = block, !read.paragraphs.isEmpty { return read }
+                    return nil
+                }.first
+                let groups = LessonSession.recapGroups(explore: explore, read: read)
+                let matched = KeyPointPictures.match(keyPoints: lesson.keyPoints.map(\.en), groups: groups.map { ($0.label, $0.sentence) })
                 let name = "\(topic.topic.slug)/\(lesson.slug)"
                 let expected = Self.table[name] ?? Array(1...lesson.keyPoints.count)
                 #expect(matched.map { ($0 ?? -1) + 1 } == expected, "\(name)")

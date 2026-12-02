@@ -7,7 +7,7 @@
 // and run ./bootstrap.sh again.
 SK_BUNDLE_ID = vn.sciencekids.app
 
-MARKETING_VERSION = 0.3.0
+MARKETING_VERSION = 0.4.0
 CURRENT_PROJECT_VERSION = 2
 
 // Empty on purpose: simulator builds need no signing team and no Apple ID.

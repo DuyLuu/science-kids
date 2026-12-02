@@ -18,7 +18,7 @@ export const QUIZ_LENGTH = 6;
 
 export type Range = [number, number];
 /** schema/rules.schema.json#/$defs/ImageSlot. SK-078: tray_item (build_tray items) removed with the tray. SK-080: arrange_card (cards of arrange_board, Quiz and Chơi). */
-export const IMAGE_SLOTS = ["question", "choice_option", "sequence_item", "true_false", "bank_word", "arrange_card"] as const;
+export const IMAGE_SLOTS = ["question", "choice_option", "sequence_item", "true_false", "bank_word", "arrange_card", "read_paragraph", "read_choice", "experiment_choice", "experiment_step", "open_question"] as const;
 export type ImageSlot = (typeof IMAGE_SLOTS)[number];
 /** rules.<age_group>.authoring, shape of schema/rules.schema.json#/$defs/Authoring. */
 export type Authoring = {
@@ -55,9 +55,35 @@ export type Authoring = {
   hint_warnings?: boolean;
   /** SK-069: false turns key_point_picture off; absent = on. */
   key_point_picture?: boolean;
+  /** SK-101: Scientist Đọc (read_passage); present = every lesson has exactly one. */
+  read_passage?: ReadPassageRules;
+  /** SK-101: Thí nghiệm tại nhà; present = the group may have one per lesson. */
+  home_experiment?: HomeExperimentRules;
+  /** SK-101: câu hỏi mở; present = every lesson has exactly one. */
+  open_response?: OpenResponseRules;
   /** SK-069 mục 9: times one picture may be shown in one run of Khởi động + Quiz; absent = IMAGE_MAX_PER_RUN_BY_AGE of src/images/usage.ts. */
   image_max_per_run?: number;
 };
+
+/** schema/rules.schema.json#/$defs/ReadPassageRules (SK-101). */
+export type ReadPassageRules = { paragraph_count: Range; words_total: Range; paragraph_max_words: number; stop_question_max_words: number; stop_option_max_words: number; max_facts: number; paragraph_max_chars?: { en: number; vi: number } };
+export type BilingualWords = { en: string[]; vi: string[] };
+/** schema/rules.schema.json#/$defs/HomeExperimentRules (SK-101). */
+export type HomeExperimentRules = {
+  goal_max_words: number;
+  step_max_words: number;
+  explanation_max_words: number;
+  material_count_ok: number;
+  per_topic_min: number;
+  per_topic_max_share: number;
+  material_ids: string[];
+  banned: BilingualWords;
+  banned_exceptions: BilingualWords;
+  /** pm chốt lượt 2 (02/12): material_id -> words its label must have (glass_jar: plastic / nhựa). */
+  material_label_requires?: Record<string, BilingualWords>;
+};
+/** schema/rules.schema.json#/$defs/OpenResponseRules (SK-101). */
+export type OpenResponseRules = { prompt_max_words: number; sample_max_words: number; point_max_words: number };
 
 export function authoringOf(rules: Rules, group: string): Authoring | undefined {
   if (!Object.hasOwn(rules, group)) return undefined;
@@ -98,6 +124,7 @@ function authoringErrors(rules: Rules): RulesError[] {
       ...Object.entries(authoring.option_count).map(([format, range]) => [`${base}/option_count/${format}`, range!] as [string, Range]),
       [`${base}/misconception_items`, authoring.misconception_items],
       ...(["sort_group_count", "sort_item_count", "arrange_card_count"] as const).filter((key) => authoring[key] !== undefined).map((key) => [`${base}/${key}`, authoring[key]!] as [string, Range]),
+      ...(authoring.read_passage ? (["paragraph_count", "words_total"] as const).map((key) => [`${base}/read_passage/${key}`, authoring.read_passage![key]] as [string, Range]) : []),
     ];
     for (const [pointer, [min, max]] of ranges) {
       if (min > max) errors.push({ pointer, message: `khoảng [${min}, ${max}] có min lớn hơn max` });

@@ -9,8 +9,9 @@ public struct LessonRecap: Hashable, Sendable {
     /// Page 1 "Em đã học": one card per `key_points` line, with a picture of the Học groups.
     public struct KeyPoint: Hashable, Sendable {
         public let text: Spoken
-        /// The picture of the Học group matched to this line (`KeyPointPictures`); `nil` when the
-        /// lesson has no `explore_groups` (the card draws its stand-in art).
+        /// The picture of the Học group matched to this line (`KeyPointPictures`); SK-101: of the
+        /// `read_passage` paragraph when the lesson has no `explore_groups`; `nil` when it has
+        /// neither (the card draws its stand-in art).
         public let image: ContentImage?
     }
 
@@ -41,16 +42,32 @@ public struct LessonRecap: Hashable, Sendable {
 extension LessonSession {
     /// Tổng kết of this lesson.
     public var recap: LessonRecap {
-        let groups = exploreBlock?.groups ?? []
+        let groups = recapGroups
         let matched = KeyPointPictures.match(
             keyPoints: lesson.keyPoints.map(\.en),
-            groups: groups.map { ($0.label.en, $0.sentence.en) }
+            groups: groups.map { ($0.label, $0.sentence) }
         )
         let keyPoints = lesson.keyPoints.enumerated().map { index, text in
             LessonRecap.KeyPoint(text: text, image: matched[index].flatMap { groups[$0].image })
         }
         let words = (wordList?.termKeys ?? []).compactMap { key in lesson.vocab.first { $0.key == key } }
         return LessonRecap(keyPoints: keyPoints, myth: Self.myth(in: quizItems, presentation: presentation), words: words, objective: lesson.objective)
+    }
+
+    /// The groups the key points are matched to (`recapGroups` of `content-cli`, `age-rules.ts`):
+    /// the Học groups (`label.en`, `sentence.en`, picture); SK-101 (pm (f)): a lesson without
+    /// `explore_groups` uses the paragraphs of its `read_passage`, one group per paragraph, label
+    /// "", sentence = the paragraph's lead sentence, the paragraph's picture.
+    var recapGroups: [(label: String, sentence: String, image: ContentImage?)] {
+        Self.recapGroups(explore: exploreBlock, read: readPassage)
+    }
+
+    /// `recapGroups` from the lesson's blocks (also the pack test's road, SK-101 vòng 3).
+    nonisolated static func recapGroups(explore: ExploreGroups?, read: ReadPassage?) -> [(label: String, sentence: String, image: ContentImage?)] {
+        if let explore {
+            return explore.groups.map { ($0.label.en, $0.sentence.en, $0.image) }
+        }
+        return (read?.paragraphs ?? []).map { ("", KeyPointPictures.leadSentence($0.text.en), $0.image) }
     }
 
     /// The card "Ý sai → Ý đúng": the last quiz question with a `misconception_id`, when it is a
@@ -165,6 +182,23 @@ enum KeyPointPictures {
             return a.j > b.j
         }
         return pairs
+    }
+
+    /// SK-101: the first sentence of a paragraph, as `leadSentence` of `content-cli`
+    /// (`/^[\s\S]*?[.!?](?=\s|$)/` on the trimmed text): up to the first `.`, `!` or `?` that is
+    /// followed by white space or the end; the whole text when there is none.
+    static func leadSentence(_ text: String) -> String {
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        let scalars = Array(trimmed.unicodeScalars)
+        for (index, scalar) in scalars.enumerated() where ".!?".unicodeScalars.contains(scalar) {
+            let next = index + 1
+            if next == scalars.count || CharacterSet.whitespacesAndNewlines.contains(scalars[next]) {
+                var view = String.UnicodeScalarView()
+                view.append(contentsOf: scalars[...index])
+                return String(view).trimmingCharacters(in: .whitespacesAndNewlines)
+            }
+        }
+        return trimmed
     }
 
     /// Step 1.

@@ -51,6 +51,7 @@ UI test mở bài mẫu (`LessonFixture`: từ SK-062 là Discoverer #1 bài 1 "
 - Danh mục syllabus (SK-030): `content/syllabus.json` vào bundle thành `syllabus.json` (khai trong `project.yml`, đọc tại chỗ như `rules.json`). `ContentKit.Journey` đặt nội dung lên danh mục theo `topic_id`, `lesson_id`: Trang chủ hiện mọi chủ đề của nhóm theo `number` (mặc định nhóm của hồ sơ, ba chip để xem nhóm khác), màn Chủ đề hiện mọi bài; bài đã soạn chơi được, bài chưa soạn hiện "Chưa có nội dung". Không khoá bài nào. Nhãn "Miễn phí" tắt khi gói trả phí tắt (`AppFeatures.paidPlanEnabled`). Thiếu hoặc hỏng file danh mục thì app ghi log và chỉ hiện các chủ đề có nội dung.
 - Hình (giấy cắt từ canvas, đã bỏ filter `paperE`) là SVG trong `Assets.xcassets/Art`; tạo lại bằng `python3 apps/ios/scripts/extract-canvas-art.py` (chạy từ gốc repo) khi designer đổi hình trên canvas.
 - Biểu tượng chủ đề (SK-034; 33 icon của designer ở `design/icons/topics/<key>.svg` từ SK-100, khớp 33 chủ đề của danh mục) nằm trong `Assets.xcassets/Art/Topics/Topic-<key>.imageset` (giữ vector, một cỡ); chép lại bằng `sh apps/ios/scripts/import-topic-icons.sh` khi designer sửa icon. Script không xoá imageset của icon đã chuyển sang `design/icons/topics/_retired/`: xoá tay rồi chạy `./bootstrap.sh`. Chủ đề chưa có icon dùng icon của mạch (`TopicIcon.strandIcons`).
+- Icon đồ dùng thí nghiệm (SK-101 D4; 44 icon ở `design/icons/materials/<material_id>.svg`) nằm trong `Assets.xcassets/Art/Materials/Material-<id>.imageset` (giữ vector); chép bằng `sh apps/ios/scripts/import-material-icons.sh`, script chỉ lấy id có trong `content/rules.json › scientist.authoring.home_experiment.material_ids` và xoá imageset của id đã bỏ. Id chưa có icon: ô giấy lõm trống.
 
 ## Thẻ, Huy hiệu, Từ vựng (SK-035)
 
@@ -127,7 +128,7 @@ Thêm `-derivedDataPath <thư mục>` nếu muốn log và `.app` ở chỗ cố
 apps/ios/
   project.yml              # nguồn duy nhất của project
   bootstrap.sh
-  scripts/                 # embed-content-pack.sh (build phase), extract-canvas-art.py, import-topic-icons.sh
+  scripts/                 # embed-content-pack.sh (build phase), extract-canvas-art.py, import-topic-icons.sh, import-material-icons.sh
   Config/Base.xcconfig     # bundle id, version, team (để trống)
   Config/Local.xcconfig.example
   ScienceKids/             # app target mỏng

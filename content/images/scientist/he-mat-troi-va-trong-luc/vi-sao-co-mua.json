@@ -1,0 +1,456 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Blue Marble",
+      "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "note": "SK-101: mục chép từ Discoverer be-mat-trai-dat/dat-va-nuoc-tren-trai-dat vocab.surface (same_as không sang nhóm tuổi khác)"
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Matala_beach_cliff_Crete_Greece.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Matala_beach_cliff_Crete_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A sunny summer beach on Crete",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-101: chép từ Discoverer he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam q4.q4_summer. SK-065 (designer 23/11): bãi biển Matala (đảo Crete, Hy Lạp, nửa phía bắc) nắng gắt: cát vàng, biển xanh, vách đá vàng, trời xanh; không thấy người nhận ra được."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "The same tree and hill in summer and in winter",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth on two sides of the Sun, its axis leaning the same way",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A high Sun shining straight down on a small patch of field",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A low Sun shining at a slant on a wide patch of field",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Openverse/WordPress Photo Directory",
+      "openverse_id": "dddf5084-0942-4121-bb8e-66a2cf2d80fb",
+      "source_url": "https://wordpress.org/photos/photo/42563ef021/",
+      "file_url": "https://pd.w.org/2023/02/42563ef021d80dac5.60779539-2048x1365.jpg",
+      "title": "Rice Field, Rainy Season, Chiang Rai, Thailand",
+      "author": "RL WEB WORK",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-101 (designer 02/12): ruộng lúa ngập nước mùa mưa dưới mây mưa đen, màn mưa ở bên phải, hàng cây nhiệt đới xa; không người, không nhà làm chủ thể, không chữ. Khác brief: thấy màn mưa ở xa, không thấy hạt mưa gần; lúa đang ngập, không xanh. Alt đề xuất ghi ở ticket."
+    },
+    "learn.read.read_think_faster": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.learn.read.read_think_faster.jpg",
+        "method": "drawn"
+      },
+      "title": "A field with heat rising from the ground",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "learn.read.read_think_slower": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.learn.read.read_think_slower.jpg",
+        "method": "drawn"
+      },
+      "title": "A field with a thin layer of frost",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "arrange.arrange_tilt": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.arrange.arrange_tilt.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with a tilted axis",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "arrange.arrange_lean": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.arrange.arrange_lean.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth's top half leaning towards the Sun",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "arrange.arrange_high": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.arrange.arrange_high.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun high in a blue sky",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "arrange.arrange_packed": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.arrange.arrange_packed.jpg",
+        "method": "drawn"
+      },
+      "title": "A small, bright patch of sunlight on the ground",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "arrange.arrange_warm": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.arrange.arrange_warm.jpg",
+        "method": "drawn"
+      },
+      "title": "A field with heat rising from the ground",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs · bản vuông của read_think_faster cho thẻ ráp"
+    },
+    "arrange.arrange_summer": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.arrange.arrange_summer.jpg",
+        "method": "drawn"
+      },
+      "title": "Green trees and flowers on a sunny summer day",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "experiment.exp.exp_pred_bigger": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.experiment.exp.exp_pred_bigger.jpg",
+        "method": "drawn"
+      },
+      "title": "A big, pale patch of light on squared paper",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "experiment.exp.exp_pred_smaller": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.experiment.exp.exp_pred_smaller.jpg",
+        "method": "drawn"
+      },
+      "title": "A small, bright patch of light on squared paper",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "experiment.exp.exp_pred_same": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.experiment.exp.exp_pred_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A round patch of light on squared paper",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "Squared paper, a pencil and a ruler on a table",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "A torch shining straight down on squared paper",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A tilted torch making a long patch of light",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "Two pencil outlines on squared paper, one small and one long",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "experiment.exp.exp_obs_bigger": {
+      "same_as": "experiment.exp.exp_pred_bigger"
+    },
+    "experiment.exp.exp_obs_smaller": {
+      "same_as": "experiment.exp.exp_pred_smaller"
+    },
+    "experiment.exp.exp_obs_same": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "A spinning top leaning a little as it spins",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q1.q1_axis": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q1.q1_axis.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with a thin rod through its poles",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q1.q1_orbit": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q1.q1_orbit.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth on a path around the Sun",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q1.q1_equator": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q1.q1_equator.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with a band around its middle",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q1.q1_hemisphere": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q1.q1_hemisphere.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with its top half lit up",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A flat field under an empty sky",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q2.q2_overhead": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q2.q2_overhead.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun straight above the field",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q2.q2_halfway": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q2.q2_halfway.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun halfway up the sky",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q2.q2_low": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q2.q2_low.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun low in the sky",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q2.q2_rising": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q2.q2_rising.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun just coming up over the field",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q3.q3_high": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q3.q3_high.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun at the top of a high path across the sky",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q3.q3_long_days": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q3.q3_long_days.jpg",
+        "method": "drawn"
+      },
+      "title": "A long bright day between two short nights",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q3.q3_slant": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q3.q3_slant.jpg",
+        "method": "drawn"
+      },
+      "title": "Sunlight coming in low and slanted",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q3.q3_closer": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q3.q3_closer.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth right next to the Sun",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q3.q3_long_nights": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q3.q3_long_nights.jpg",
+        "method": "drawn"
+      },
+      "title": "A long dark night around a short day",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q4": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "dea4a53d-0e8c-4f3e-b309-a86e3b16db0f",
+      "source_url": "https://www.flickr.com/photos/21160385@N02/43686639605",
+      "file_url": "https://live.staticflickr.com/1853/43686639605_dea2f0f1fd_b.jpg",
+      "title": "Rooftop panorama of Korčula town (Hrvatska 2018)",
+      "author": "paularps",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-101 (designer 02/12): mái ngói một thị trấn nhỏ nhìn từ trên cao, nền biển xanh; không cây, tuyết, mưa, không người, không biển hiệu. Hình câu này app ẩn (mọi lựa chọn có hình)."
+    },
+    "q4.q4_wet_dry": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q4.q4_snow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snowy_forest_in_Denali_(db863b5b-ac90-45bb-90bb-2f600d864b48).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Snowy_forest_in_Denali_%28db863b5b-ac90-45bb-90bb-2f600d864b48%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Snowy forest in Denali",
+      "author": "NPS Photo / Tim Rains",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Snowy_forest_in_Denali_(db863b5b-ac90-45bb-90bb-2f600d864b48).jpg",
+      "crop": {
+        "left": 0.366,
+        "top": 0,
+        "width": 0.268,
+        "height": 1
+      },
+      "note": "SK-101 (designer 02/12): rừng vân sam phủ tuyết dày, trời xám (Denali, Alaska); ảnh toàn cảnh 3:1, cắt 4:5 quanh cây vân sam giữa. Không người, nhà, đường, chữ."
+    },
+    "q4.q4_autumn": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "8c49dca1-6033-41d7-ace6-7ede6acbb3bb",
+      "source_url": "https://www.flickr.com/photos/10485077@N06/52508362933",
+      "file_url": "https://live.staticflickr.com/65535/52508362933_6c803c9645_b.jpg",
+      "title": "Green & Red",
+      "author": "edenpictures",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-101: chép từ Discoverer he-mat-troi/trai-dat-tu-quay-ngay-va-dem q3.q3_autumn. SK-065 (designer 23/11): hàng cây lá đỏ, vàng mùa thu dưới trời xanh, hàng rào thấp ở chân ảnh; không người, không xe, không chữ."
+    },
+    "q4.q4_polar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nordkinnhalvoya-polar-night.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nordkinnhalvoya-polar-night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nordkinnhalvoya-polar-night",
+      "author": "Algkalv (talk)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.45,
+        "height": 1
+      },
+      "note": "SK-101 (designer 02/12): mô tả trang gốc \"Nordkinnhalvøya, Finnmark, Norway. Midday during polar night, 2 January\" (giữa trưa đêm vùng cực, trên vòng Bắc Cực, giữa mùa đông, luật khung 10 đạt). Trời xanh thẫm, ánh hồng ở chân trời, đồi tuyết; không người, nhà, chữ, không cực quang."
+    },
+    "q5": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q5.q5_lean": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q5.q5_lean.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with its bottom half leaning away from the Sun",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q5.q5_farther": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q5.q5_farther.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth very far from the Sun",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q5.q5_cloudy": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q5.q5_cloudy.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with thick clouds over its bottom half",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q5.q5_dim": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.q5.q5_dim.jpg",
+        "method": "drawn"
+      },
+      "title": "A dim, pale Sun",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p2"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with a straight, upright axis next to the Sun",
+      "note": "designer vẽ 02/12 (SK-101 lượt 3), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/render.mjs"
+    },
+    "vocab.axis": {
+      "same_as": "q1.q1_axis"
+    },
+    "vocab.tilt": {
+      "same_as": "q1"
+    },
+    "vocab.hemisphere": {
+      "same_as": "q1.q1_hemisphere"
+    },
+    "vocab.equator": {
+      "same_as": "q1.q1_equator"
+    },
+    "vocab.season": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.slant": {
+      "same_as": "q3.q3_slant"
+    },
+    "reward.midnight_sun": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Midnight_sun_and_sea_ice_(51356505657).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Midnight_sun_and_sea_ice_%2851356505657%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Midnight sun and sea ice",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Midnight_sun_and_sea_ice_(51356505657).jpg",
+      "crop": {
+        "left": 0.14,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-101 (designer 02/12): mô tả trang gốc \"The sun at midnight in early July reflects on the Chukchi Sea and slabs of sea ice near the coastline of Utqiagvik\" (Lisa Hupp/USFWS). Mặt Trời trên biển và băng lúc nửa đêm; không người, thuyền, nhà, chữ. Khác brief: Mặt Trời còn khá cao, trời xanh, không vàng cam."
+    }
+  }
+}

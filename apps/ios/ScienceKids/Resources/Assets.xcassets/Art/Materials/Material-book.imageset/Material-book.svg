@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · book · sách mở, bìa đỏ son, hai trang giấy (book / quyển sách). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#A93A27"><path d="M3 22 C 13 18, 23 18, 32 22 C 41 18, 51 18, 61 22 V55 C 51 51, 41 51, 32 55 C 23 51, 13 51, 3 55 Z"/></g>
+  <g fill="#FBF6EA"><path d="M7 18 C 15 15, 24 15, 31 19 V50 C 24 46.6, 15 46.6, 7 49 Z"/><path d="M57 18 C 49 15, 40 15, 33 19 V50 C 40 46.6, 49 46.6, 57 49 Z"/></g>
+  <g fill="#C9B993"><path d="M11 24 C 16 22.6, 22 22.6, 27 24 V25.4 C 22 24, 16 24, 11 25.4 Z"/><path d="M37 24 C 42 22.6, 48 22.6, 53 24 V25.4 C 48 24, 42 24, 37 25.4 Z"/><path d="M11 30 C 16 28.6, 22 28.6, 27 30 V31.4 C 22 30, 16 30, 11 31.4 Z"/><path d="M37 30 C 42 28.6, 48 28.6, 53 30 V31.4 C 48 30, 42 30, 37 31.4 Z"/><path d="M11 36 C 16 34.6, 22 34.6, 27 36 V37.4 C 22 36, 16 36, 11 37.4 Z"/><path d="M37 36 C 42 34.6, 48 34.6, 53 36 V37.4 C 48 36, 42 36, 37 37.4 Z"/><path d="M11 42 C 16 40.6, 22 40.6, 27 42 V43.4 C 22 42, 16 42, 11 43.4 Z"/><path d="M37 42 C 42 40.6, 48 40.6, 53 42 V43.4 C 48 42, 42 42, 37 43.4 Z"/></g>
+</svg>

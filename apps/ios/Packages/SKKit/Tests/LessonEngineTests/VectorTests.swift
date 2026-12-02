@@ -14,6 +14,8 @@ let engineSuites: [(name: String, minimum: Int)] = [
     ("sort-into-groups", 12),
     ("arrange-board", 15),
     ("arrange-board-scoring", 7),
+    // SK-101: `compute_xp` with the open question's effort XP.
+    ("lesson-xp", 14),
 ]
 
 /// Shared test vectors (SK-003): every case of every suite, `confirmed` and `proposed` alike.

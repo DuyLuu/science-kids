@@ -128,6 +128,53 @@
   ],
   "learn": [
     {
+      "id": "00000000-0000-4000-8000-000000000240",
+      "key": "read",
+      "type": "read_passage",
+      "version": 1,
+      "paragraphs": [
+        {
+          "key": "read_p1",
+          "text": {
+            "en": "Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food.",
+            "vi": "Lá xanh hứng ánh sáng giúp cây làm ra thức ăn."
+          },
+          "image": {
+            "alt": {
+              "en": "A green leaf",
+              "vi": "Chiếc lá xanh"
+            }
+          }
+        },
+        {
+          "key": "read_p2",
+          "text": {
+            "en": "Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food.",
+            "vi": "Lá xanh hứng ánh sáng giúp cây làm ra thức ăn."
+          },
+          "image": {
+            "alt": {
+              "en": "A green leaf",
+              "vi": "Chiếc lá xanh"
+            }
+          }
+        },
+        {
+          "key": "read_p3",
+          "text": {
+            "en": "Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food. Green leaves catch light and help the plant make food.",
+            "vi": "Lá xanh hứng ánh sáng giúp cây làm ra thức ăn."
+          },
+          "image": {
+            "alt": {
+              "en": "A green leaf",
+              "vi": "Chiếc lá xanh"
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "00000000-0000-4000-8000-000000000211",
       "key": "card",
       "type": "sentence_card",
@@ -138,6 +185,156 @@
       }
     }
   ],
+  "experiment": {
+    "id": "00000000-0000-4000-8000-000000000241",
+    "key": "exp",
+    "type": "home_experiment",
+    "version": 1,
+    "minutes": 10,
+    "title": {
+      "en": "Leaves in the dark",
+      "vi": "Lá trong bóng tối"
+    },
+    "goal": {
+      "en": "See what a leaf needs.",
+      "vi": "Xem lá cần gì."
+    },
+    "safety": {
+      "en": "Ask a grown-up first.",
+      "vi": "Hỏi người lớn trước nhé."
+    },
+    "materials": [
+      {
+        "key": "exp_leaf",
+        "material_id": "leaf",
+        "label": {
+          "en": "two leaves",
+          "vi": "hai chiếc lá"
+        }
+      },
+      {
+        "key": "exp_paper",
+        "material_id": "paper",
+        "label": {
+          "en": "paper",
+          "vi": "giấy"
+        }
+      }
+    ],
+    "predict": {
+      "question": {
+        "en": "What will the dark leaf look like?",
+        "vi": "Lá trong tối sẽ thế nào?"
+      },
+      "options": [
+        {
+          "key": "exp_pred_pale",
+          "label": {
+            "en": "Pale",
+            "vi": "Nhạt màu"
+          },
+          "image": {
+            "alt": {
+              "en": "Pale",
+              "vi": "Nhạt màu"
+            }
+          }
+        },
+        {
+          "key": "exp_pred_green",
+          "label": {
+            "en": "Green",
+            "vi": "Xanh"
+          },
+          "image": {
+            "alt": {
+              "en": "Green",
+              "vi": "Xanh"
+            }
+          }
+        }
+      ]
+    },
+    "steps": [
+      {
+        "key": "exp_s1",
+        "text": {
+          "en": "Cover one leaf with paper.",
+          "vi": "Che một lá bằng giấy."
+        },
+        "image": {
+          "alt": {
+            "en": "A covered leaf",
+            "vi": "Lá bị che"
+          }
+        }
+      },
+      {
+        "key": "exp_s2",
+        "text": {
+          "en": "Wait for one week.",
+          "vi": "Chờ một tuần."
+        },
+        "image": {
+          "alt": {
+            "en": "A calendar",
+            "vi": "Tờ lịch"
+          }
+        }
+      },
+      {
+        "key": "exp_s3",
+        "text": {
+          "en": "Take the paper off.",
+          "vi": "Bỏ giấy ra."
+        },
+        "image": {
+          "alt": {
+            "en": "A pale leaf",
+            "vi": "Lá nhạt màu"
+          }
+        }
+      }
+    ],
+    "observe": {
+      "question": {
+        "en": "What did you see?",
+        "vi": "Em thấy gì?"
+      },
+      "options": [
+        {
+          "key": "exp_obs_pale",
+          "label": {
+            "en": "Pale",
+            "vi": "Nhạt màu"
+          },
+          "image": {
+            "alt": {
+              "en": "Pale",
+              "vi": "Nhạt màu"
+            }
+          }
+        },
+        {
+          "key": "exp_obs_green",
+          "label": {
+            "en": "Green",
+            "vi": "Xanh"
+          },
+          "image": {
+            "alt": {
+              "en": "Green",
+              "vi": "Xanh"
+            }
+          }
+        }
+      ]
+    },
+    "explanation": {
+      "en": "Leaves need light to stay green.",
+      "vi": "Lá cần ánh sáng để xanh."
+    }
+  },
   "quiz": [
     {
       "id": "00000000-0000-4000-8000-000000000230",
@@ -415,6 +612,49 @@
       "answer": false
     }
   ],
+  "open_response": {
+    "id": "00000000-0000-4000-8000-000000000242",
+    "key": "open",
+    "type": "open_response",
+    "version": 1,
+    "dok": 3,
+    "prompt": {
+      "en": "What would happen to a plant in a dark box?",
+      "vi": "Cây trong hộp tối sẽ thế nào?"
+    },
+    "image": {
+      "alt": {
+        "en": "A box",
+        "vi": "Cái hộp"
+      }
+    },
+    "hints": [
+      {
+        "en": "Think about what leaves need.",
+        "vi": "Em nghĩ xem lá cần gì."
+      }
+    ],
+    "sample_answer": {
+      "en": "It could not make food, so it would grow weak.",
+      "vi": "Cây không làm được thức ăn nên yếu đi."
+    },
+    "points": [
+      {
+        "key": "open_food",
+        "text": {
+          "en": "No food made",
+          "vi": "Không làm được thức ăn"
+        }
+      },
+      {
+        "key": "open_weak",
+        "text": {
+          "en": "It grows weak",
+          "vi": "Cây yếu đi"
+        }
+      }
+    ]
+  },
   "vocab": [
     {
       "id": "00000000-0000-4000-8000-000000000213",

@@ -72,6 +72,86 @@ const toSort = (lesson) => {
   return lesson.play;
 };
 
+
+// SK-101: Scientist blocks on the sample lesson (schema and refs only; the topic stays Discoverer, the
+// age rules are content-cli's): Đọc read_passage first in learn (three paragraphs, bold words naming
+// vocab terms, a stop-and-think page after paragraph 1), Thí nghiệm after Chơi, câu hỏi mở after Quiz.
+const S = (en, vi) => ({ en, vi });
+const pic = (en, vi) => ({ alt: { en, vi }, brief: `[hình vẽ] ${vi}, giấy cắt style E (SK-101)` });
+const term = (text, word, termKey) => ({ term_key: termKey, start: text.indexOf(word), length: word.length });
+const P1 = "Food gives us energy. Each food has a mix of nutrients.";
+const READ_PASSAGE = {
+  id: fixedUuid(101),
+  key: "read",
+  type: "read_passage",
+  version: 1,
+  paragraphs: [
+    { key: "read_p1", text: S(P1, "Thức ăn cho ta năng lượng. Mỗi món có nhiều chất dinh dưỡng."), terms: [term(P1, "energy", "energy"), term(P1, "nutrients", "nutrient")], image: pic("A plate of rice, fish and greens", "Đĩa cơm, cá và rau") },
+    { key: "read_p2", text: S("Rice and bread give us energy to run and play.", "Cơm và bánh mì cho ta năng lượng để chạy và chơi."), image: pic("A bowl of rice and a loaf of bread", "Bát cơm và ổ bánh mì") },
+    { key: "read_p3", text: S("Fish and eggs help our bodies grow.", "Cá và trứng giúp cơ thể ta lớn lên."), image: pic("A fish and two eggs", "Một con cá và hai quả trứng"), fact: S("An egg has as much protein as a cup of milk.", "Một quả trứng có nhiều chất đạm như một cốc sữa.") },
+  ],
+  stop_and_think: {
+    after_paragraph: 1,
+    question: S("Which food gives you energy to run?", "Món nào cho em năng lượng để chạy?"),
+    options: [
+      { key: "read_think_rice", label: S("Rice", "Cơm"), image: pic("A bowl of rice", "Bát cơm") },
+      { key: "read_think_water", label: S("Water", "Nước"), image: pic("A glass of water", "Cốc nước") },
+    ],
+  },
+};
+const choice = (key, en, vi) => ({ key, label: S(en, vi), image: pic(en, vi) });
+const EXPERIMENT = {
+  id: fixedUuid(102),
+  key: "exp",
+  type: "home_experiment",
+  version: 1,
+  minutes: 10,
+  title: S("Which food has fat?", "Món nào có chất béo?"),
+  goal: S("Find which foods leave a fat spot on paper.", "Tìm món để lại vết béo trên giấy."),
+  safety: S("Ask a grown-up before you touch the food.", "Hỏi người lớn trước khi chạm vào thức ăn."),
+  materials: [
+    { key: "exp_paper", material_id: "paper", label: S("paper", "giấy") },
+    { key: "exp_pencil", material_id: "pencil", label: S("pencil", "bút chì") },
+    { key: "exp_oil", material_id: "oil", label: S("cooking oil", "dầu ăn") },
+    { key: "exp_apple", material_id: "apple", label: S("apple", "quả táo") },
+  ],
+  predict: { question: S("Which food will leave a spot?", "Món nào sẽ để lại vết?"), options: [choice("exp_pred_oil", "Cooking oil", "Dầu ăn"), choice("exp_pred_apple", "An apple", "Quả táo")] },
+  steps: [
+    { key: "exp_s1", text: S("Write the food names on the paper.", "Viết tên các món lên giấy."), image: pic("Paper with words", "Tờ giấy có chữ") },
+    { key: "exp_s2", text: S("Put a drop of oil and rub the apple on their names.", "Nhỏ một giọt dầu và xoa táo lên tên của chúng."), adult: S("A grown-up cuts the apple and pours the oil.", "Người lớn cắt táo và rót dầu."), image: pic("A drop of oil on paper", "Giọt dầu ăn trên giấy") },
+    { key: "exp_s3", text: S("Hold the paper up to the light.", "Giơ tờ giấy lên chỗ sáng."), image: pic("Paper held to a window", "Giơ giấy lên cửa sổ") },
+  ],
+  observe: { question: S("Which spot let light through?", "Vết nào cho ánh sáng đi qua?"), options: [choice("exp_obs_oil", "The oil spot", "Vết dầu ăn"), choice("exp_obs_apple", "The apple spot", "Vết táo")] },
+  explanation: S("Fat makes paper see-through. Cooking oil is fat, so its spot lets light through.", "Chất béo làm giấy trong hơn. Dầu ăn là chất béo nên vết dầu cho ánh sáng đi qua."),
+};
+const OPEN_RESPONSE = {
+  id: fixedUuid(103),
+  key: "open",
+  type: "open_response",
+  version: 1,
+  dok: 3,
+  prompt: S("What would happen if you ate only rice every day?", "Nếu ngày nào em cũng chỉ ăn cơm thì sao?"),
+  image: pic("A bowl of rice on a table", "Bát cơm trên bàn"),
+  hints: [S("Think about what helps your body grow.", "Em nghĩ xem thứ gì giúp cơ thể lớn lên.")],
+  sample_answer: S("I would have energy, but my body would miss protein and vitamins to grow.", "Em có năng lượng, nhưng cơ thể thiếu chất đạm và vitamin để lớn."),
+  points: [
+    { key: "open_energy", text: S("Rice gives energy", "Cơm cho năng lượng") },
+    { key: "open_missing", text: S("Some nutrients are missing", "Thiếu vài chất dinh dưỡng") },
+  ],
+};
+/** Puts experiment after play (or learn) and open_response after quiz: the key order of lesson.schema.json. */
+const toScientist = (lesson, { experiment = true, open = true } = {}) => {
+  lesson.learn.unshift(structuredClone(READ_PASSAGE));
+  const out = {};
+  for (const [field, value] of Object.entries(lesson)) {
+    out[field] = value;
+    if (field === "learn" && experiment) out.experiment = structuredClone(EXPERIMENT);
+    if (field === "quiz" && open) out.open_response = structuredClone(OPEN_RESPONSE);
+  }
+  for (const field of Object.keys(lesson)) delete lesson[field];
+  return Object.assign(lesson, out);
+};
+
 // SK-071 tester round 2: sort_into_groups is an Explorer play (play_type_not_allowed elsewhere), so its
 // variant sits in an Explorer copy of the sample topic (folder named after the slug, as validate wants)
 // and the lesson keeps only what Explorer authoring allows: single_choice / true_false, every option and
@@ -498,6 +578,30 @@ const MUTATIONS = [
     mutate: (lesson) => ((toArrange(lesson).layout = "tree"), "/play/layout"),
   },
   {
+    name: "read-stop-after-last",
+    description: "read_passage có Dừng lại nghĩ sau đoạn cuối (SK-101 D2: trang riêng giữa hai đoạn, after_paragraph 1 … số đoạn − 1)",
+    stage: "refs",
+    mutate: (lesson) => ((toScientist(lesson).learn[0].stop_and_think.after_paragraph = 3), "/learn/0/stop_and_think/after_paragraph"),
+  },
+  {
+    name: "read-term-unknown",
+    description: "từ in đậm của read_passage trỏ key không có trong vocab (SK-101)",
+    stage: "refs",
+    mutate: (lesson) => ((toScientist(lesson).learn[0].paragraphs[0].terms[0].term_key = "calorie"), "/learn/0/paragraphs/0/terms/0/term_key"),
+  },
+  {
+    name: "experiment-two-steps",
+    description: "home_experiment chỉ có 2 bước (SK-101: 3–6 bước)",
+    stage: "schema",
+    mutate: (lesson) => (toScientist(lesson).experiment.steps.pop(), "/experiment/steps"),
+  },
+  {
+    name: "open-response-dok-2",
+    description: "open_response có dok 2 (SK-101: câu mở luôn DOK 3)",
+    stage: "schema",
+    mutate: (lesson) => ((toScientist(lesson).open_response.dok = 2), "/open_response/dok"),
+  },
+  {
     name: "arrange-axis-on-row",
     description: "câu arrange_board layout row có axis (SK-080: axis chỉ dùng với layout axis)",
     stage: "refs",
@@ -546,6 +650,11 @@ const VARIANTS = [
       Object.assign(lesson, out);
       return "/play";
     },
+  },
+  {
+    name: "scientist-blocks",
+    description: "SK-101: Đọc read_passage (3 đoạn, từ in đậm trỏ vocab, Dừng lại nghĩ sau đoạn 1, một Did you know?), Thí nghiệm home_experiment (2 đồ dùng, 3 bước, Dự đoán và Quan sát 2 lựa chọn có hình), câu hỏi mở open_response (dok 3, 2 ý); schema và refs, luật Scientist là của content-cli",
+    mutate: (lesson) => (toScientist(lesson), "/learn/0"),
   },
   {
     name: "quiz-arrange-board-axis",

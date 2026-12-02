@@ -162,13 +162,8 @@ struct StepSquaresPlain: View {
     let phases: [LessonSession.Phase]
     let current: Int
 
-    private static func label(_ phase: LessonSession.Phase) -> LocalizedStringKey {
-        switch phase {
-        case .warmup: "lesson.step.warmup"
-        case .learn: "lesson.step.learn"
-        case .play: "lesson.step.play"
-        case .quiz: "lesson.step.quiz"
-        }
+    static func label(_ phase: LessonSession.Phase) -> LocalizedStringKey {
+        IPadStepSquares.label(phase)
     }
 
     var body: some View {

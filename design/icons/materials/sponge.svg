@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · sponge · miếng mút rửa bát vàng hoè, lớp cọ gỉ đồng (sponge / miếng bọt biển). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#B97F16"><path d="M50 30 L58 24 V48 L50 54 Z"/></g>
+  <g fill="#E2A52A"><rect x="6" y="30" width="44" height="24" rx="1.5"/></g>
+  <g fill="#2F5B57"><path d="M50 22 L58 16 V24 L50 30 Z"/></g>
+  <g fill="#3B6E6A"><path d="M6 22 L14 16 H58 L50 22 Z"/><rect x="6" y="22" width="44" height="8"/></g>
+  <g fill="#B97F16"><ellipse cx="13" cy="37" rx="2" ry="1.6"/><ellipse cx="22" cy="44" rx="2.4" ry="1.92"/><ellipse cx="31" cy="36" rx="1.6" ry="1.2800000000000002"/><ellipse cx="40" cy="46" rx="2.2" ry="1.7600000000000002"/><ellipse cx="44" cy="37" rx="1.8" ry="1.4400000000000002"/><ellipse cx="16" cy="49" rx="1.6" ry="1.2800000000000002"/><ellipse cx="30" cy="49" rx="1.4" ry="1.1199999999999999"/></g>
+</svg>

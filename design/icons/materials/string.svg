@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · string · cuộn dây gai nâu, đầu dây thả ra (string / sợi dây). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#D6B27C"><path d="M42 40 C 52 44, 49 53, 58 57 L57 59 C 47 55, 50 46, 41 42.6 Z"/></g>
+  <g fill="#D6B27C"><circle cx="27" cy="31" r="19"/></g>
+  <g fill="#C29A62"><path d="M10 26 C 18 20, 34 18, 44 24 L43.6 26 C 34 21, 18 22.4, 10.4 28.6 Z"/><path d="M9 33 C 18 28, 36 28, 45.6 33 L45 35 C 36 30.6, 18 30.6, 9.6 35.6 Z"/><path d="M12 41 C 22 36, 36 37, 43 41 L42 43 C 35 39, 22 38.6, 13 43.2 Z"/><path d="M20 14 C 28 22, 30 38, 24 49 L22 48.6 C 27.4 38, 26 23, 18.4 15.4 Z"/></g>
+</svg>

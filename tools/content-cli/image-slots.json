@@ -16,7 +16,12 @@
     "vocab": "1:1",
     "reward": "1:1",
     "arrange_card": "1:1",
-    "arrange_background": "5:6"
+    "arrange_background": "5:6",
+    "read_paragraph": "3:2",
+    "read_choice": "3:2",
+    "experiment_choice": "3:2",
+    "experiment_step": "8:5",
+    "open_question": "5:2"
   },
   "age_groups": {
     "explorer": {
@@ -39,6 +44,29 @@
         "learn_group": "1:1",
         "tray_item": "1:1",
         "vocab": "4:3"
+      }
+    },
+    "scientist": {
+      "note": "SK-101 (designer lượt 2, 02/12; đo Chrome headless trên 78 khối của 9 artboard Scientist-{Read,Experiment,OpenResponse}*, khung ảnh sau khi trừ lề thẻ): read_paragraph iPhone 322×150, iPad ngang 424×400, iPad dọc 736×540 (co tới 736×280) → 3:2; read_choice (Dừng lại nghĩ) 84×56 / 120×80 → 3:2; experiment_choice (Dự đoán, Quan sát) 84×56 / 207×150 / 221×150 → 3:2; experiment_step 322×200 / 692×440 / 736×450 → 8:5; open_question 322×130 / 344×150 / 728×200 → 5:2. Năm khung này chỉ bài Scientist dùng; default giữ cùng số để checkSlotTable đủ khung. max_factors: read_paragraph 1,4 (sơ đồ vuông hay dọc lệch 1,5 thì cảnh báo), open_question 1,6 (ảnh 4:3 lệch 1,88 thì cảnh báo); ba khung còn lại theo max_factor 2,2. Trang Dừng lại nghĩ hiện lại ảnh đoạn trước dạng fit (không cắt), không kiểm. SK-101 (designer lượt 3, dev 02/12): Khởi động, Chơi, Quiz Scientist dùng màn Discoverer, nên các khung câu hỏi theo đúng bảng discoverer (choice_2/choice_3 5:2, choice_4 4:5, bank_item, learn_group, tray_item, arrange_card 1:1, vocab 4:3) và cũng ẩn hình câu hỏi khi mọi lựa chọn, thẻ xếp, thẻ từ đều có hình; thiếu cờ này thì hình câu bị ẩn vẫn bị đếm, báo nhầm image_reused twice_in_run (read_p2 ở q3 + q6 của bài mẫu vi-sao-co-mua).",
+      "hide_question_image_with_picture_choices": true,
+      "ratios": {
+        "choice_2": "5:2",
+        "choice_3": "5:2",
+        "choice_4": "4:5",
+        "bank_item": "1:1",
+        "learn_group": "1:1",
+        "tray_item": "1:1",
+        "vocab": "4:3",
+        "arrange_card": "1:1",
+        "read_paragraph": "3:2",
+        "read_choice": "3:2",
+        "experiment_choice": "3:2",
+        "experiment_step": "8:5",
+        "open_question": "5:2"
+      },
+      "max_factors": {
+        "read_paragraph": 1.4,
+        "open_question": 1.6
       }
     }
   }

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · straw · ống hút uốn đỏ son sọc giấy (straw / ống hút). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#A93A27"><rect x="27" y="22" width="8" height="40" rx="1.6"/></g>
+  <g fill="#6E2216"><rect x="26.6" y="14.4" width="8.8" height="8.6" rx="1.4"/></g>
+  <g fill="#A93A27"><rect x="27" y="0" width="8" height="16" rx="1.6" transform="rotate(38 31 15)"/></g>
+  <g fill="#FBF6EA"><path d="M27 30 L35 26 V28.6 L27 32.6 Z"/><path d="M27 40 L35 36 V38.6 L27 42.6 Z"/><path d="M27 50 L35 46 V48.6 L27 52.6 Z"/><path d="M27 60 L35 56 V58.6 L27 62.6 Z"/><g transform="rotate(38 31 15)"><path d="M27 6 L35 2 V4.6 L27 8.6 Z"/></g></g>
+  <g fill="#A93A27"><rect x="26.6" y="15.6" width="8.8" height="1"/><rect x="26.6" y="18.0" width="8.8" height="1"/><rect x="26.6" y="20.4" width="8.8" height="1"/></g>
+</svg>

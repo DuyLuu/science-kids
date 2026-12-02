@@ -1,5 +1,6 @@
 import AudioKit
 import ContentModel
+import LessonEngine
 import DesignSystem
 import Profiles
 import SwiftUI
@@ -443,8 +444,28 @@ struct RecapStep: View {
                 .reveal(order: 2)
             }
             objectiveCard.reveal(order: 3)
+            if let open = session.summary?.openResponse, open.revealed {
+                openResponseLine(open).reveal(order: 4)
+            }
         }
         .padding(.trailing, metrics.gridTrailingInset)
+    }
+
+    /// SK-101: the open question on Tổng kết: how many ideas of the model answer the child
+    /// marked (kept on the device only; not scored).
+    private func openResponseLine(_ open: OpenResponseOutcome) -> some View {
+        HStack(spacing: Tokens.Space.s10) {
+            PaperIconView(.hint, size: PaperMetrics.headerChipIcon, color: Tokens.Palette.cham)
+                .accessibilityHidden(true)
+            Text("lesson.recap.open_response \(open.pointsChecked) \(open.pointsTotal)")
+                .typography(Tokens.Typography.bodyStrong)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .padding(RecapMetrics.goalPadding)
+        .modifier(RecapPaper(lifted: false, radius: radius))
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("lesson.recap.open_response")
     }
 
     /// Whether "Cả hai" gives this line a VI button (it then takes room in the card).

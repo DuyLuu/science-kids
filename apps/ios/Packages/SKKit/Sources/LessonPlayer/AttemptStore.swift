@@ -11,7 +11,11 @@ public struct AttemptProgress: Codable, Hashable, Sendable {
         case warmup(index: Int)
         case learn
         case play
+        /// SK-101: Thí nghiệm tại nhà (Scientist), between Chơi and the quiz.
+        case experiment
         case quiz(index: Int)
+        /// SK-101: Câu hỏi mở (Scientist), after the last quiz question, before Tổng kết.
+        case openResponse
         /// Tổng kết (SK-047): two pages after the last quiz question, before the reward. The
         /// attempt is finished on the way in, so a progress file normally never holds it.
         case recap
@@ -45,6 +49,13 @@ public struct AttemptProgress: Codable, Hashable, Sendable {
     public var arrangePlaced: [String: String]?
     /// The mini-game reached its goal (`xp_game_complete`).
     public var playCompleted: Bool
+    /// SK-101: the home experiment reached Giải thích (`xp_experiment`). Optional so an earlier
+    /// progress file still opens. Predictions, observations and the grown-up box are not kept.
+    public var experimentDone: Bool?
+    /// SK-101: the open question's model answer was opened (`xp_open_response`), and how many of
+    /// its ideas the child marked. Only these two, never the child's words (D6).
+    public var openResponseRevealed: Bool?
+    public var openResponsePoints: Int?
     /// The child left with the close button. A paused attempt waits for the child to come back;
     /// one that was cut off (app closed) opens again when the app opens.
     public var isPaused: Bool
@@ -90,6 +101,9 @@ public struct AttemptProgress: Codable, Hashable, Sendable {
         case arrangePlaced = "arrange_placed"
         case playCompleted = "play_completed"
         case isPaused = "is_paused"
+        case experimentDone = "experiment_done"
+        case openResponseRevealed = "open_response_revealed"
+        case openResponsePoints = "open_response_points"
     }
 }
 
@@ -102,6 +116,8 @@ extension AttemptProgress.Step: Codable {
         case "warmup": self = .warmup(index: try c.decode(Int.self, forKey: .index))
         case "learn": self = .learn
         case "play": self = .play
+        case "experiment": self = .experiment
+        case "open_response": self = .openResponse
         case "quiz": self = .quiz(index: try c.decode(Int.self, forKey: .index))
         case "recap": self = .recap
         case "reward": self = .reward
@@ -118,6 +134,8 @@ extension AttemptProgress.Step: Codable {
             try c.encode(index, forKey: .index)
         case .learn: try c.encode("learn", forKey: .name)
         case .play: try c.encode("play", forKey: .name)
+        case .experiment: try c.encode("experiment", forKey: .name)
+        case .openResponse: try c.encode("open_response", forKey: .name)
         case .quiz(let index):
             try c.encode("quiz", forKey: .name)
             try c.encode(index, forKey: .index)

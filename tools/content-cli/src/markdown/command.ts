@@ -134,7 +134,7 @@ export function keyPointTable(report: Extract<MdReport, { ok: true }>): string[]
       const groups = recapGroups(data);
       lines.push(`${lesson.doc.display}`);
       if (groups.length === 0) {
-        lines.push("  (bài không có explore_groups: thẻ Tổng kết dùng hình giữ chỗ)");
+        lines.push("  (bài không có explore_groups hay read_passage: thẻ Tổng kết dùng hình giữ chỗ)");
         continue;
       }
       lines.push(`  ô: ${groups.map((group, j) => `${j + 1} "${group.label}"`).join(" · ")}`);

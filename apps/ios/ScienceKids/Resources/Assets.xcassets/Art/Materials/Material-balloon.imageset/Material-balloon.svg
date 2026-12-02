@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · balloon · bóng bay đỏ, nút buộc, dây (balloon / bóng bay). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#4E4336"><path d="M31 47 C 27 51, 35 54, 30 62 L31.8 62.4 C 37 54, 29 51, 32.8 47 Z"/></g>
+  <g fill="#A93A27"><ellipse cx="32" cy="24" rx="17" ry="20"/></g>
+  <g fill="#6E2216"><path d="M29 43 H35 L33.6 47.6 H30.4 Z"/></g>
+  <g fill="#D98A76"><ellipse cx="24" cy="17" rx="3" ry="6.5" transform="rotate(28 24 17)"/></g>
+</svg>

@@ -10,7 +10,7 @@ import UIKit
 
     @Test func versionAndBuild() {
         let appInfo = AppInfo(bundle: .main)
-        #expect(appInfo.version == "0.3.0", "SK-080: 0.3.0 renders arrange_board")
+        #expect(appInfo.version == "0.4.0", "SK-101: 0.4.0 renders read_passage, home_experiment, open_response (SK-080: 0.3.0 arrange_board)")
         #expect(appInfo.build == "2", "E5 30/11: build 2 for the device install")
         #expect(appInfo.versionLine.hasSuffix(" · \(appInfo.bundleID)"))
     }

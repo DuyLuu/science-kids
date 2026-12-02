@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · ball · quả bóng sọc đỏ son, giấy, vàng hoè; bóng đổ dưới chân (ball / quả bóng). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#C9B993"><ellipse cx="32" cy="58" rx="17" ry="3.4"/></g>
+  <g fill="#A93A27"><circle cx="32" cy="32" r="22"/></g>
+  <g fill="#FBF6EA"><path d="M32 10 C 22 17, 21 47, 32 54 C 43 47, 42 17, 32 10 Z"/></g>
+  <g fill="#E2A52A"><path d="M32 10 C 27 18, 27 46, 32 54 C 37 46, 37 18, 32 10 Z"/></g>
+  <g fill="#D98A76"><ellipse cx="18" cy="22" rx="2.4" ry="4.6" transform="rotate(35 18 22)"/></g>
+</svg>

@@ -79,7 +79,7 @@ import Testing
                                      "502c30077eb3", "4cc6b5d1005b", "23d0206e72cd", "8c491436c28b"],
         "thoi-tiet-va-cac-mua": ["ca905aef1a0f", "89c1ca28d9a8", "c93817691689", "bf096dc2d278",
                                  "f471637ea4ae", "90e8bdedb978"],
-        "noi-song-tren-trai-dat": ["b9e362a87a94", "a6168eb0141c", "b6d327fec400", "ae7dab5edfe1",
+        "noi-song-tren-trai-dat": ["03cb461e6a2a", "a6168eb0141c", "b6d327fec400", "ae7dab5edfe1",
                                    "c1952d26fcbc", "581444bec842", "d9db7ebecd3e", "119cde94537b"],
         // Discoverer: lesson 6 moves to an unused picture; lesson 8 has
         // `cover_image: learn.explore.explore_two_kinds` (30/11).

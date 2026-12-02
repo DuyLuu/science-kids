@@ -323,9 +323,19 @@ enum A2Lesson {
     }
 
     static func tap(_ app: XCUIApplication, _ identifier: String, timeout: TimeInterval = 5, file: StaticString = #filePath, line: UInt = #line) {
-        let target = app.buttons[identifier].firstMatch
+        tap(app, app.buttons[identifier].firstMatch, "button \(identifier)", timeout: timeout, file: file, line: line)
+    }
+
+    /// A button with `.isToggle` (SK-101: "VI", the grown-up box, the open question's ideas):
+    /// XCUI lists it under `switches`, not `buttons`.
+    static func toggle(_ app: XCUIApplication, _ identifier: String, timeout: TimeInterval = 5, file: StaticString = #filePath, line: UInt = #line) {
+        tap(app, app.switches[identifier].firstMatch, "switch \(identifier)", timeout: timeout, file: file, line: line)
+    }
+
+    private static func tap(_ app: XCUIApplication, _ target: XCUIElement, _ name: String, timeout: TimeInterval,
+                            file: StaticString, line: UInt) {
         guard target.waitForExistence(timeout: timeout) else {
-            XCTFail("no button \(identifier) after \(Int(timeout)) s; on screen: \(screenNow(app))", file: file, line: line)
+            XCTFail("no \(name) after \(Int(timeout)) s; on screen: \(screenNow(app))", file: file, line: line)
             return
         }
         // Below the fold (a long question, the bottom bar over the last cards): scroll it up.
@@ -342,6 +352,7 @@ enum A2Lesson {
                        "lesson.learn.page", "lesson.play.message", "lesson.recap.title", "lesson.reward.title", "home.greeting", "topic.title"]
             .filter { element(app, $0).exists }
         let buttons = app.buttons.allElementsBoundByIndex.prefix(40).map { "\($0.identifier)\($0.isHittable ? "" : "(not hittable)")" }
-        return "anchors \(anchors), buttons \(buttons)"
+        let switches = app.switches.allElementsBoundByIndex.prefix(10).map(\.identifier)
+        return "anchors \(anchors), buttons \(buttons)" + (switches.isEmpty ? "" : ", switches \(switches)")
     }
 }

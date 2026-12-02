@@ -954,6 +954,96 @@
       "title": "iPad ngang · Bố mẹ · Cài đặt · Nguồn hình (SK-112 E)",
       "radius": 24,
       "is_interactive": true
+    },
+    "Material-Icons.dc.html": {
+      "x": 0,
+      "y": 41700,
+      "w": 1440,
+      "h": 1500,
+      "title": "Icon đồ dùng thí nghiệm · material_id (SK-101)",
+      "radius": 24,
+      "is_interactive": false
+    },
+    "Scientist-Read.dc.html": {
+      "x": 0,
+      "y": 37550,
+      "w": 390,
+      "h": 844,
+      "title": "Scientist · Đọc · read_passage · iPhone (SK-101)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Scientist-Read-iPad-Portrait.dc.html": {
+      "x": 470,
+      "y": 37550,
+      "w": 820,
+      "h": 1180,
+      "title": "Scientist · Đọc · read_passage · iPad dọc (SK-101)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Scientist-Read-iPad-Landscape.dc.html": {
+      "x": 1370,
+      "y": 37550,
+      "w": 1180,
+      "h": 820,
+      "title": "Scientist · Đọc · read_passage · iPad ngang (SK-101)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Scientist-Experiment.dc.html": {
+      "x": 0,
+      "y": 38890,
+      "w": 390,
+      "h": 844,
+      "title": "Scientist · Thí nghiệm tại nhà · home_experiment · iPhone (SK-101)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Scientist-Experiment-iPad-Portrait.dc.html": {
+      "x": 470,
+      "y": 38890,
+      "w": 820,
+      "h": 1180,
+      "title": "Scientist · Thí nghiệm tại nhà · home_experiment · iPad dọc (SK-101)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Scientist-Experiment-iPad-Landscape.dc.html": {
+      "x": 1370,
+      "y": 38890,
+      "w": 1180,
+      "h": 820,
+      "title": "Scientist · Thí nghiệm tại nhà · home_experiment · iPad ngang (SK-101)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Scientist-OpenResponse.dc.html": {
+      "x": 0,
+      "y": 40230,
+      "w": 390,
+      "h": 844,
+      "title": "Scientist · Câu hỏi mở · open_response · iPhone (SK-101)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Scientist-OpenResponse-iPad-Portrait.dc.html": {
+      "x": 470,
+      "y": 40230,
+      "w": 820,
+      "h": 1180,
+      "title": "Scientist · Câu hỏi mở · open_response · iPad dọc (SK-101)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Scientist-OpenResponse-iPad-Landscape.dc.html": {
+      "x": 1370,
+      "y": 40230,
+      "w": 1180,
+      "h": 820,
+      "title": "Scientist · Câu hỏi mở · open_response · iPad ngang (SK-101)",
+      "radius": 24,
+      "is_interactive": true
     }
   },
   "order": [
@@ -1063,7 +1153,17 @@
     "iPad-Collection-Portrait.dc.html",
     "iPad-Collection-Landscape.dc.html",
     "iPad-Parent-Portrait.dc.html",
-    "iPad-Parent-Landscape.dc.html"
+    "iPad-Parent-Landscape.dc.html",
+    "Material-Icons.dc.html",
+    "Scientist-Read.dc.html",
+    "Scientist-Read-iPad-Portrait.dc.html",
+    "Scientist-Read-iPad-Landscape.dc.html",
+    "Scientist-Experiment.dc.html",
+    "Scientist-Experiment-iPad-Portrait.dc.html",
+    "Scientist-Experiment-iPad-Landscape.dc.html",
+    "Scientist-OpenResponse.dc.html",
+    "Scientist-OpenResponse-iPad-Portrait.dc.html",
+    "Scientist-OpenResponse-iPad-Landscape.dc.html"
   ],
   "notes": {
     "explorerTitle": {
@@ -1494,6 +1594,60 @@
       "fill": "blue",
       "size": "s",
       "text": "Bố mẹ: Cài đặt, Góc phụ huynh, Nguồn hình (tweak screen)\n• Vùng người lớn: chữ 15–17, chạm ≥ 48\n• Ngang: danh sách mục 340 trái (Hồ sơ, Tài khoản, Về ứng dụng; mục chọn giấy sáng + lớp vàng hoè), chi tiết phải rộng tối đa 640, khe 40\n• Dọc: một cột 640 giữa màn, dải chọn 3 mục trên đầu\n• Ngoại lệ có chủ ý với nguyên tắc hai vùng: chữ người lớn giữ dòng ≤ 640"
+    },
+    "matIconsTitle": {
+      "x": 0,
+      "y": 41570,
+      "text": "Thư viện icon đồ dùng thí nghiệm (material_id) · SK-101 lượt 2 · designer 02/12",
+      "kind": "title1",
+      "maxW": 3200
+    },
+    "matIconsNote": {
+      "x": 1520,
+      "y": 41700,
+      "w": 460,
+      "fill": "purple",
+      "size": "s",
+      "text": "Icon đồ dùng (SK-101, pm chốt D4)\n• Nguồn vẽ: design/icons/make_materials.py → file app: design/icons/materials/<material_id>.svg (45 file)\n• 44 id theo rules.json › scientist.authoring.home_experiment.material_ids + scissors (kéo trẻ em đầu tròn, đề xuất dev thêm id)\n• Khung 64, cùng luật icon chủ đề (journey-roadmap-spec mục 8); app thêm shadow.paper_1, icon là trang trí (accessibilityHidden), nhãn ở chữ ô\n• Trên màn Thí nghiệm: iPhone ô 54 icon 48; iPad ô 112 icon 96\n• material_id lạ: app hiện ô giấy lõm trống (không icon), chữ nhãn vẫn đủ\n• Credit \"Science Kids\", changes: [\"drawn\"]; không ảnh AI tạo sinh, không chữ trên hình"
+    },
+    "sk101Title": {
+      "x": 0,
+      "y": 37300,
+      "text": "Scientist · format bài SK-101: Đọc, Thí nghiệm tại nhà, Câu hỏi mở · iPhone, iPad dọc, iPad ngang · designer 02/12, chờ PM duyệt",
+      "kind": "title1",
+      "maxW": 3200
+    },
+    "sk101Rules": {
+      "x": 3170,
+      "y": 37550,
+      "w": 460,
+      "fill": "purple",
+      "size": "m",
+      "text": "Format bài Scientist (SK-101, designer 02/12) · chờ PM duyệt\n• Khung bài như Discoverer: header (về 48, tên bài + chủ đề · bài n/N, nút VI 48), hàng bước; nút chính đỏ son ở đáy (iPhone hết bề ngang, iPad 360 / mũi tên 200 góc dưới phải vùng nội dung)\n• Bước bài: Khởi động · Đọc · Chơi · Thí nghiệm · Quiz (5 ô; bài không có thí nghiệm còn 4). Từ vựng là trang cuối của Đọc (như Từ mới trong Học Discoverer), Câu hỏi mở là câu cuối của Quiz. iPhone: ô 22 + \"bước n/N · tên\"; iPad: ô có nhãn rộng 76\n• Dấu riêng Scientist: thẻ sổ hồ sơ có tab (tab 26, vát 16, góc cắt 6, nhãn eyebrow chàm), bo 6–8, chạm ≥ 48, loa chàm 48. VI ẩn mặc định, nút VI bật cho cả màn (vàng hoè khi bật)\n• Vai trò màu: đỏ son = nút chính, triện đánh dấu (dự đoán, ô người lớn, ý tự đánh dấu); vàng hoè = đang chọn / đang ở (lớp lệch 4/5), đoạn hiện tại; lá tre chỉ cho bước đã xong. Không có đúng/sai ở Dừng lại nghĩ, Dự đoán, Quan sát, Câu hỏi mở\n• Motion: mỗi màn một lượt lay (header → hình → thẻ → nút, xong ≤ 0,5 s); đổi đoạn / đổi bước: slide 360; chạm từ, mở câu trả lời mẫu, giải thích: rise 440; chọn / đánh dấu: stamp 520; +XP: pop 380. Không lặp, không giấy vụn. Giảm chuyển động: tắt hết, trạng thái đổi tức thì\n• Không ô nhập chữ, không ghi âm, không chụp ảnh ở cả ba màn\n• Token mới: typography.reading*, shape.folder_*, layout.scientist.*, layout.ipad.read_* / experiment_* (cần npm run export:swift)\n• Tweak mỗi board: state, vi. Hình là giấy cắt tạm; chữ là chữ mẫu (content-editor soạn thật)"
+    },
+    "sk101Read": {
+      "x": 2630,
+      "y": 37550,
+      "w": 480,
+      "fill": "purple",
+      "size": "s",
+      "text": "Đọc · read_passage (tweak state, vi)\n• iPhone: thẻ sổ \"Đoạn n/N\" chiếm phần giữa: ảnh 150 → đoạn EN 17/1,55 + loa → phụ đề VI 14 (khi bật VI). Ảnh co giãn 150 → 104 khi đoạn dài cộng VI không đủ chỗ (lượt 3, chữ thật bài 4: đoạn 5 bật VI ảnh còn 108). Đoạn ≤ 55 từ EN; Dynamic Type lớn thì thân thẻ cuộn. Đáy: về đoạn trước 48 | chỉ báo đoạn | mũi tên 132 (đoạn cuối: \"Từ vựng\" 150)\n• Chỉ báo: thanh 28 × 8 mỗi đoạn (iPhone 5 đoạn: 18 × 8), đã đọc lõm sẫm, hiện tại vàng hoè, chưa đọc lõm; ô thoi = Dừng lại nghĩ; chữ \"Đoạn 2/5\". VoiceOver \"Đoạn 2 trên 5\"\n• Từ vựng in đậm: nút inline nền giấy lõm, đang mở nền vàng hoè. Chạm: mẩu giấy từ trượt lên ở đáy (iPhone: cả bề ngang; iPad: đáy cột chữ), có từ Phudu 28, nghĩa VI, định nghĩa EN + VI, loa, Đóng 48. Chạm ngoài cũng đóng. VoiceOver: \"axis, từ vựng. Chạm để xem nghĩa\"; mẩu giấy là dialog. Từ inline thấp hơn 48: ngoại lệ chữ trong câu, iOS nới vùng chạm dọc theo dòng (contentShape) và rotor Liên kết\n• Dừng lại nghĩ: trang riêng giữa hai đoạn (không chồng lên đoạn), ảnh đoạn trước thu nhỏ trên (hiện cả ảnh, không cắt), câu hỏi + 2–3 hàng chọn có ảnh 3:2 (iPhone hàng 64, ảnh 84 × 56; iPad hàng 88, ảnh 120 × 80), chọn thì triện đỏ son \"Đã chọn\", không chấm, \"Đọc tiếp\" luôn bấm được\n• Did you know?: iPhone là tag vàng hoè trên hàng tab của thẻ sổ (bên phải tab, vùng chạm 48), chạm mở mẩu giấy từ đáy như nghĩa từ (lượt 3: đoạn 53 từ + VI + thẻ fact tràn 844 khoảng 150); iPad giữ thẻ dưới đoạn (nhãn than tre)\n• iPad ngang: cột chữ 640 trái (thẻ cao hết cột, hàng đoạn ở đáy), ảnh 444 × 420 phải, mũi tên 200 góc dưới phải. Dọc: ảnh 756 cao 300–560 trên, thẻ chữ theo nội dung (chữ trong ≤ 640), hàng đáy trái + mũi tên phải\n• Motion: đổi đoạn slide 360 (cả thẻ và ảnh); mẩu giấy từ rise 440; chọn ở Dừng lại nghĩ stamp. Loa đang đọc tô vàng hoè. Giảm chuyển động: thay ngay"
+    },
+    "sk101Experiment": {
+      "x": 2630,
+      "y": 38890,
+      "w": 480,
+      "fill": "purple",
+      "size": "s",
+      "text": "Thí nghiệm tại nhà · home_experiment (tweak state, vi)\n• Bốn chặng trong thẻ sổ: 1 Chuẩn bị · 2 Dự đoán · 3 Làm (3–6 bước, mỗi bước một trang) · 4 Quan sát → Giải thích\n• Chuẩn bị: tên thí nghiệm Phudu 20 + mục tiêu + loa; Đồ dùng 4 ô (iPhone 4 cột ô ~81, icon 48 trên ô 54; iPad một hàng ô 166–177, icon 96 trên ô 112), icon từ thư viện design/icons/materials/<material_id>.svg; dòng an toàn (khiên gỉ đồng); ô \"Em làm cùng người lớn\" (role checkbox, nhãn Bắt buộc chàm). Chưa đánh dấu: nút chính xám \"Đánh dấu ô người lớn\"; đánh dấu: triện đỏ son + lớp vàng hoè, nút \"Tiếp: dự đoán\". iPad thêm danh sách bước xem trước\n• Dự đoán: câu hỏi + \"Đoán thế nào cũng được\"; 2–3 lựa chọn có ảnh 3:2 (iPhone hàng 64, ảnh 84 × 56; iPad 3 thẻ một hàng, ảnh cao 150). Chọn: triện + lớp vàng hoè. Nút \"Bắt đầu làm\"\n• Làm: ảnh bước (iPhone 350 × 200; iPad ngang 712 × 460, dọc 756 × 470), thanh bước 28 × 8 \"Bước 2/4\", chữ bước + loa, nhãn gỉ đồng `adult.*` (\"A grown-up holds the torch. You draw.\" + VI khi bật) ở bước cần người lớn. iPad: danh sách bước (xong lá tre, đang làm giấy sáng + ô vàng hoè, chưa làm lõm). Đáy: bước trước 48 | Làm sau | \"Xong bước n\"\n• Quan sát: câu hỏi + \"Em đã đoán\" (giấy lõm, không đánh giá); lựa chọn như Dự đoán; nút xám tới khi chọn. Giải thích rise 440 dưới lựa chọn, có sơ đồ nhỏ; nút \"Làm quiz\"\n• Làm sau: luôn cạnh nút chính ở Chuẩn bị, Dự đoán, Làm (iPhone 128, iPad 180 × 56); bỏ qua không mất sao, bài ghi \"thí nghiệm để dành\". VoiceOver \"Làm sau. Bỏ qua thí nghiệm, không mất sao\"\n• Motion: đổi chặng / đổi bước slide 360; triện stamp 520; Giải thích rise. Giảm chuyển động: thay ngay"
+    },
+    "sk101OpenResponse": {
+      "x": 2630,
+      "y": 40230,
+      "w": 480,
+      "fill": "purple",
+      "size": "s",
+      "text": "Câu hỏi mở · open_response (tweak state, vi)\n• Vị trí: câu cuối của Quiz, sau 6 câu. Bộ đếm: 6 ô lõm sẫm (không màu đúng sai) + tròn vàng hoè; VoiceOver \"Câu mở, sau 6 câu Quiz\"\n• Nghĩ: thẻ sổ \"Câu hỏi mở · không chấm điểm\" (hình 130 / 150 / 200, câu 19 + loa); \"Gợi ý nghĩ\" 2 mẩu giấy chấm đỏ son; thẻ gấp góc \"Nói to câu trả lời của em cho người lớn nghe\" (hình người lớn + bé). Nút \"Xem câu trả lời mẫu\" luôn bấm được (không bắt chờ)\n• iPad: vùng câu trả lời giữ chỗ bằng ô giấy lõm có tờ gấp + dấu cộng (\"Nghĩ xong rồi mở câu trả lời mẫu\"), để mở ra không xô bố cục\n• Câu mẫu (rise 440): thẻ sổ \"Câu trả lời mẫu\" ≤ 40 từ + loa; \"Em đã nghĩ tới ý nào?\" + chip +10 XP (pop, cố định, không phụ thuộc số ý); 2–3 ý là hàng role checkbox (iPhone 48, iPad 64), đánh dấu = triện đỏ son + lớp vàng hoè. iPhone thu câu hỏi (bỏ hình, bỏ loa, chữ 17), iPad dọc bỏ hình câu hỏi, để vừa khung khi bật VI (lượt 3, chữ thật)\n• Nút \"Tiếp\" bấm được với 0 ý; iPad có dòng phản hồi \"Em đánh dấu 2/3 ý. Suy nghĩ là đã giỏi!\" / \"Chưa nghĩ tới cũng không sao\"\n• Không ô nhập chữ, không ghi âm; chỉ lưu số ý đã đánh dấu trên máy cho Tổng kết\n• Giảm chuyển động: câu mẫu hiện ngay, triện hiện ngay"
     }
   },
   "designSystems": []

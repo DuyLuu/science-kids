@@ -60,6 +60,8 @@ const WARMUP_FORMATS = ["single_choice", "multi_choice", "true_false", "fill_bla
 const SK047 = { multi_choice_correct_spread: 0.5, vocab_item_uses_lesson_word: true };
 /** SK-033 (Duy 9/11): every question, option and bank word should have a picture; a warning until Duy approves the pilot lesson. SK-078: tray_item left with the tray. */
 const IMAGE_EXPECTED = ["question", "choice_option", "sequence_item", "bank_word"];
+/** SK-101: the three Scientist block rules as rules.json has them (their values are pinned in test/scientist.test.ts). */
+const SK101 = (({ read_passage, home_experiment, open_response }) => ({ read_passage, home_experiment, open_response }))(JSON.parse(readFileSync(path.resolve(CLI_ROOT, "../../content/rules.json"), "utf8")).scientist.authoring);
 const AUTHORING = {
   explorer: {
     // SK-080 (PM 29/11 chiều, T12 (b)): arrange_board only in Chơi for Explorer in wave 1.
@@ -110,7 +112,8 @@ const AUTHORING = {
     warmup_formats: WARMUP_FORMATS,
     option_count: { single_choice: [4, 4], multi_choice: [2, 6], order_sequence: [3, 6], picture_bar_chart: [4, 4] },
     image_required: [],
-    image_expected: IMAGE_EXPECTED,
+    // SK-101: pictures of the Scientist blocks, a warning like the quiz pictures (SK-033).
+    image_expected: [...IMAGE_EXPECTED, "read_paragraph", "read_choice", "experiment_choice", "experiment_step", "open_question"],
     image_search_keywords: true,
     dok_mix: [1, 3, 2],
     first_item_dok: 1,
@@ -118,6 +121,8 @@ const AUTHORING = {
     min_formats: 3,
     max_words_en: 15,
     ...SK047,
+    // SK-101 (pm chốt 02/12, D3): Đọc, Thí nghiệm, Câu hỏi mở; values pinned in test/scientist.test.ts.
+    ...SK101,
   },
 };
 
@@ -143,7 +148,8 @@ describe("content/rules.json", () => {
     test(`${group}: khoá và giá trị luật chấm trùng default_rules, thêm đúng XP, giọng mặc định và authoring`, () => {
       const own = rules![group]!;
       const defaults = vectors[0]!.defaults as Record<string, unknown>;
-      const optional = [...(MAX_TRIES_BY_FORMAT[group] ? ["max_tries_by_format"] : []), ...(PLAY_MODE[group] && !("play_mode" in defaults) ? ["play_mode"] : []), ...(!("arrange_mode" in defaults) ? ["arrange_mode"] : [])];
+      // SK-101: xp_open_response, xp_experiment (pm Q2), Scientist only (the open question, the home experiment), not in the vectors' default_rules (lesson-xp cases carry it).
+      const optional = [...(MAX_TRIES_BY_FORMAT[group] ? ["max_tries_by_format"] : []), ...(PLAY_MODE[group] && !("play_mode" in defaults) ? ["play_mode"] : []), ...(!("arrange_mode" in defaults) ? ["arrange_mode"] : []), ...(group === "scientist" ? ["xp_open_response", "xp_experiment"] : [])];
       assert.deepEqual(Object.keys(own).sort(), [...new Set([...Object.keys(defaults), ...EXTRA_KEYS, ...optional])].sort());
       for (const key of Object.keys(defaults)) assert.deepEqual(own[key], defaults[key], `${group}.${key}`);
     });

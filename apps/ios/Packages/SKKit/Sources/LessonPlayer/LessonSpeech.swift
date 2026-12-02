@@ -107,6 +107,8 @@ extension LessonSession {
         case .quiz(let index):
             return item(at: index, in: .quiz).map(questionUtterance)
         case .learn:
+            // SK-101: Đọc is read by the child; its speaker plays a paragraph on request.
+            if readPassage != nil { return nil }
             // Picture book (SK-043, Explorer and Discoverer A2): the page that opens reads itself
             // (the group shown).
             if let explore = exploreBlock,
@@ -134,6 +136,14 @@ extension LessonSession {
             // alone (the prompt stays printed); Explorer keeps the prompt, then the bubble.
             if isDiscovererGroup { return utterance("play.message", sortBubble) }
             return utterance("play.message", sort.prompt, sortBubble)
+        case .experiment:
+            // SK-101: the experiment's name and goal (Chuẩn bị); the other stages have speakers.
+            guard let experiment else { return nil }
+            return utterance("experiment.goal", experiment.title, experiment.goal)
+        case .openResponse:
+            // Like a quiz question: the open question reads itself when it opens.
+            guard let open = openResponse else { return nil }
+            return utterance("open.prompt", open.prompt)
         case .recap:
             // Explorer and Discoverer read the key points one after the other; Scientist will
             // not (D5) once it has screens of its own (it plays as Discoverer for now).
@@ -154,6 +164,11 @@ extension LessonSession {
             return item(at: index, in: .quiz).map(Self.questionStrings) ?? []
         case .learn:
             var spoken: [Spoken] = [lesson.title, lesson.objective]
+            if let read = readPassage {
+                for paragraph in read.paragraphs { spoken += [paragraph.text] + [paragraph.fact].compactMap { $0 } }
+                if let stop = read.stopAndThink { spoken += [stop.question] + stop.options.map(\.label) }
+                spoken += lesson.vocab.flatMap { [$0.term, $0.example] }
+            }
             if let explore = exploreBlock {
                 spoken.append(explore.prompt)
                 // SK-070: `fact` too (Explorer reads it); the examples stay for Discoverer and
@@ -174,6 +189,15 @@ extension LessonSession {
             return [sort.prompt] + sort.groups.map(\.label) + sort.items.map(\.label)
                 + sort.items.compactMap(\.feedback) + [sort.messages.start, sort.messages.done, SortAppLine.pickFirst()]
                 + (sortOneAtATime ? [SortAppLine.pickGroup(), SortAppLine.groupDone()] : [])
+        case .experiment:
+            guard let experiment else { return [] }
+            return [experiment.title, experiment.goal, experiment.safety, experiment.predict.question, experiment.observe.question,
+                    experiment.explanation]
+                + experiment.materials.map(\.label) + experiment.predict.options.map(\.label) + experiment.observe.options.map(\.label)
+                + experiment.steps.flatMap { [$0.text] + [$0.adult].compactMap { $0 } }
+        case .openResponse:
+            guard let open = openResponse else { return [] }
+            return [open.prompt, open.sampleAnswer] + open.hints + open.points.map(\.text)
         case .recap:
             let recap = recap
             var spoken = recap.keyPoints.map(\.text)

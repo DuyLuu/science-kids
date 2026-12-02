@@ -152,6 +152,8 @@ struct IPadStepSquares: View {
         case .learn: "lesson.step.learn"
         case .play: "lesson.step.play"
         case .quiz: "lesson.step.quiz"
+        case .read: "lesson.step.read"
+        case .experiment: "lesson.step.experiment"
         }
     }
 

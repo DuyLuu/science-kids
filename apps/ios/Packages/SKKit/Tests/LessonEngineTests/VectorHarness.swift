@@ -149,6 +149,38 @@ enum Harness {
             let block = try arrangeRules(try field("block", in: input))
             let actions = try (field("actions", in: input).array ?? []).map(arrangeAction)
             return arrangeQuizScore(block: block, actions: actions, rules: try rules.decode(Rules.self))
+        case "lesson-xp":
+            // SK-101: `compute_xp(score, game_completed, open_response, experiment_done, rules)`.
+            guard let scoreObject = try field("score", in: input).object,
+                  let correct = scoreObject["correct"]?.int, let max = scoreObject["max"]?.int,
+                  let completed = scoreObject["completed"]?.bool
+            else { throw HarnessError("score is not {correct, max, completed}") }
+            guard let game = try field("game_completed", in: input).bool else { throw HarnessError("game_completed is not a bool") }
+            let openValue = try field("open_response", in: input)
+            var open: OpenResponseOutcome?
+            if openValue != .null {
+                guard let object = openValue.object, let revealed = object["revealed"]?.bool,
+                      let checked = object["points_checked"]?.int, let total = object["points_total"]?.int
+                else { throw HarnessError("open_response is neither null nor {revealed, points_checked, points_total}") }
+                open = OpenResponseOutcome(revealed: revealed, pointsChecked: checked, pointsTotal: total)
+            }
+            // SK-101 Q2: the home experiment reached Giải thích (`xp_experiment`).
+            guard let experimentDone = try field("experiment_done", in: input).bool else { throw HarnessError("experiment_done is not a bool") }
+            let score = LessonScore(correct: correct, max: max, completed: completed)
+            switch computeLessonXP(score: score, gameCompleted: game, openResponse: open, experimentDone: experimentDone,
+                                   rules: try rules.decode(XPRules.self)) {
+            case .success(let award):
+                return .object([
+                    "correct": .number(Double(award.correct)),
+                    "game_complete": .number(Double(award.gameComplete)),
+                    "lesson_complete": .number(Double(award.lessonComplete)),
+                    "open_response": .number(Double(award.openResponse)),
+                    "experiment": .number(Double(award.experiment)),
+                    "total": .number(Double(award.total)),
+                ])
+            case .failure(let error):
+                return .object(["error": .string(error.code)])
+            }
         case "streak":
             let dates = try strings(try field("studied_dates", in: input)).map(localDate)
             let today = try localDate(try field("today", in: input).string ?? "")

@@ -50,7 +50,7 @@ public struct LessonPlayerView: View {
             .modifier(PresentationLook(presentation: session.presentation))
             .onChange(of: session.step, initial: true) { _, step in
                 speech?.preload(session.clipsToPreload(at: step))
-                if step == .learn {
+                if step == .learn, session.readPassage == nil {
                     // SK-070: Học plays its page itself once its listen gate is set
                     // (`ExplorerLearnStep`, `LearnGateDriver`), so the end is never missed.
                     return
@@ -106,6 +106,9 @@ public struct LessonPlayerView: View {
         case .learn:
             // SK-043 hướng A: Học as a picture book.
             ExplorerLearnStep(session: session, onBack: exit)
+        case .experiment, .openResponse:
+            // SK-101: Scientist only (`LessonSession` leaves them out of an Explorer lesson).
+            EmptyView()
         case .play:
             // SK-078: the tray is gone; a lesson without baskets has no Chơi step.
             if let arrange = session.arrange {
@@ -140,7 +143,20 @@ public struct LessonPlayerView: View {
                     .id(item.id)
             }
         case .learn:
-            ExplorerLearnStep(session: session, onBack: exit)
+            if session.readPassage != nil {
+                // SK-101: Đọc (Scientist).
+                ScientistReadStep(session: session, heading: heading, onBack: exit)
+            } else {
+                ExplorerLearnStep(session: session, onBack: exit)
+            }
+        case .experiment:
+            if let experiment = session.experiment {
+                ScientistExperimentStep(session: session, experiment: experiment, heading: heading, onBack: exit)
+            }
+        case .openResponse:
+            if let open = session.openResponse {
+                ScientistOpenResponseStep(session: session, open: open, heading: heading, onBack: exit)
+            }
         case .play:
             // SK-079 B: every basket at once (Discoverer rules have no `play_mode`), with words and
             // the XP chip in the header. SK-080: the board (place, then check).

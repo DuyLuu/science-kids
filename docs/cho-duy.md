@@ -69,6 +69,6 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 - PM chốt (chế độ tự chạy) ghi ở ticket. Duy xem lại khi tiện.
 
 ### 12. Danh mục Scientist: lệch Oak và bài bị thay (SK-100, 02/12)
-- **Cần Duy trả lời (luật "theo đúng Oak, lệch thì hỏi"):** chủ đề #8 *Đa dạng sự sống* bỏ hai lesson Oak **bắt buộc** về vi sinh vật (*Why we group and classify living things* lesson 4, 5). Lựa chọn: (a) bỏ như bản rà 18/11; (b) giữ một bài vi sinh vật thay bài yếu nhất của #8; (c) giữ cả hai, #8 thành 8 bài. **Đề xuất PM: (b).** Team soạn #8 cuối cùng để chờ.
+- ~~**Cần Duy trả lời:** chủ đề #8 *Đa dạng sự sống* bỏ hai lesson Oak bắt buộc về vi sinh vật? (a) bỏ; (b) giữ một bài; (c) giữ cả hai, #8 thành 8 bài.~~ **Đã trả lời 02/12: Duy "Giữ cả 2" → (c).** #8 thành 8 bài, Scientist 67 bài, cả app 228. Hai bài vi sinh vật viết theo G1–G5 (kiến thức tự nhiên, không bài an toàn/vệ sinh). #8 soạn theo thứ tự bình thường. Ghi ở SK-100.
 - **Xác nhận không chặn:** 16 tên bài đổi theo G1–G5 (bỏ địa danh, tên người, bài dụng cụ/an toàn/lối sống). Bị thay có hai bài Duy từng nhắc ở bản rà 18/11 mục 3.3: "Kính thiên văn" và "Con người bay vào vũ trụ: Phạm Tuân, trạm vũ trụ". Muốn giữ thì nói. Danh sách đủ ở SK-100 mục "Kết quả content-editor".
 - **Xác nhận không chặn:** thứ tự học Scientist đổi thành 1, 2, 3, 4, 7, 8, 5, 6, 9 (Mức đi đều, sinh sản trước phân loại và tiến hoá như Oak).

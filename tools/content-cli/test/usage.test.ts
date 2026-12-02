@@ -6,7 +6,7 @@ import { imageMaxPerRun, imageUsageWarnings, usageWarningText, type UsedImage } 
 
 const TABLE = {
   max_factor: 2.2,
-  default: { question: "4:3", choice_2: "2:1", choice_3: "3:1", choice_4: "1:1", order_item: "1:1", bank_item: "1:1", learn_group: "1:1", tray_item: "1:1", vocab: "1:1", reward: "1:1", arrange_card: "1:1", arrange_background: "5:6" },
+  default: { question: "4:3", choice_2: "2:1", choice_3: "3:1", choice_4: "1:1", order_item: "1:1", bank_item: "1:1", learn_group: "1:1", tray_item: "1:1", vocab: "1:1", reward: "1:1", arrange_card: "1:1", arrange_background: "5:6", read_paragraph: "3:2", read_choice: "3:2", experiment_choice: "3:2", experiment_step: "8:5", open_question: "5:2" },
   age_groups: { discoverer: { hide_question_image_with_picture_choices: true } },
 } as SlotTable;
 const img = { alt: { en: "x", vi: "x" } };

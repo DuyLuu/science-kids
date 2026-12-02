@@ -9753,6 +9753,25 @@
           ],
           "chosen_at": "2026-11-15T15:44:21.281Z"
         },
+        "Cùng một lượng ánh sáng trải ra nhiều ô hơn, nên mỗi ô nhận ít sáng hơn. Nắng mùa đông chiếu thấp cũng trải ra như vậy. Mỗi chỗ trên mặt đất nhận ít hơi ấm hơn, nên ấm lên chậm hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cùng một lượng ánh sáng trải ra nhiều ô hơn nên mỗi ô nhận ít sáng hơn nắng mùa đông chiếu thấp cũng trải ra như vậy mỗi chỗ trên mặt đất nhận ít hơi ấm hơn nên ấm lên chậm hơn",
+            "cùng một lượng ánh sáng trải ra nhiều ô hơn nên mỗi ô nhận ít sáng hơn nắng mùa đông chiếu thấp cũng trải ra như vậy mỗi chỗ trên mặt đất nhận ít hơi ấm hơn nên ấm lên chậm hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.407Z"
+        },
         "Cú nghe được tiếng rất nhỏ, cả tiếng chuột dưới lá.": {
           "variant": 0,
           "flags_before": [
@@ -14795,6 +14814,25 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.874Z"
         },
+        "Em nhìn Mặt Trời trong từng hình. Lúc nào cánh đồng ấm lên nhiều nhất?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nhìn mặt trời trong từng hình lúc nào cánh đồng ấm lên nhiều nhất",
+            "em nhìn mặt trời trong từng hình lúc nào cánh đồng ấm lên nhiều nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.410Z"
+        },
         "Em nhìn bộ xương. Chân nằm ở đâu so với thân?": {
           "variant": 0,
           "flags_before": [
@@ -19040,6 +19078,27 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.919Z"
         },
+        "Gần xích đạo, quanh năm Mặt Trời đều lên cao. Nắng chiếu thẳng nên không có mùa đông lạnh. Thay vào đó, nhiều nơi ở đây có mùa mưa và mùa khô. Miền Nam Việt Nam và miền bắc nước Úc là như vậy. Những nơi xa xích đạo, như Ca-na-đa, có bốn mùa rõ rệt.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "gần xích đạo quanh năm mặt trời đều lên cao nắng chiếu thẳng nên không có mùa đông lạnh thay vào đó nhiều nơi ở đây có mùa mưa và mùa khô miền nam việt nam và miền bắc nước úc là như vậy những nơi xa xích đạo như canada có bốn mùa rõ rệt",
+            "gần xích đạo quanh năm mặt trời đều lên cao nắng chiếu thẳng nên không có mùa đông lạnh thay vào đó nhiều nơi ở đây có mùa mưa và mùa khô miền nam việt nam và miền bắc nước úc là như vậy những nơi xa xích đạo như canada có bốn mùa rõ rệt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.396Z"
+        },
         "Gỉ sắt trong bụi và đất đá làm Sao Hoả có màu đỏ.": {
           "variant": 1,
           "flags_before": [
@@ -20902,6 +20961,27 @@
             4
           ],
           "chosen_at": "2026-11-12T06:30:07.196Z"
+        },
+        "Khi bán cầu của em ngả về phía Mặt Trời, Mặt Trời lên cao trên bầu trời. Nắng chiếu thẳng xuống mặt đất. Ánh nắng dồn vào một vệt nhỏ, nên mặt đất ấm lên nhanh. Ngày dài, đêm ngắn, nên đất được sưởi lâu hơn. Đó là mùa hè.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "khi bán cầu của em ngã về phía mặt trời mặt trời lên cao trên bầu trời nắng chiếu thẳng xuống mặt đất ánh nắng dồn vào một vệt nhỏ nên mặt đất ấm lên nhanh ngày dài đêm ngắn nên đất được sử lâu hơn đó là mùa hè",
+            "khi bán cầu của em ngã về phía mặt trời mặt trời lên cao trên bầu trời nắng chiếu thẳng xuống mặt đất ánh nắng dồn vào một vệt nhỏ nên mặt đất ấm lên nhanh ngày dài đêm ngắn nên đất được sử lâu hơn đó là mùa hè"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.392Z"
         },
         "Khi bị nghẹt mũi, đồ ăn kém ngon hơn.": {
           "variant": 1,
@@ -25339,6 +25419,27 @@
           ],
           "chosen_at": "2026-11-22T11:44:53.403Z"
         },
+        "Mây dày che nước Úc suốt tháng Bảy": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mây dày che nước út suốt tháng bảy",
+            "mày dày che nước úc suốt tháng bảy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.413Z"
+        },
         "Mây giông cao vút và tối sẫm.": {
           "variant": 3,
           "flags_before": [
@@ -25774,6 +25875,27 @@
             4
           ],
           "chosen_at": "2026-11-22T11:44:53.390Z"
+        },
+        "Mây đến rồi đi. Mây không làm cả một nửa Trái Đất lạnh được.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mây đến rồi đi mây không làm cả một nửa trái đất lạnh được",
+            "mày đến rồi đi mày không làm cả một nửa trái đất lạnh được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.413Z"
         },
         "Mây ở trên cao, cách xa ngọn cây.": {
           "variant": 2,
@@ -27406,6 +27528,25 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.959Z"
+        },
+        "Mỗi ngày, Trái Đất tự quay quanh trục một vòng.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mỗi ngày trái đất tự quay quanh trục một vòng",
+            "mỗi ngày trái đất tự quay quanh trục một vòng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.419Z"
         },
         "Mỗi nhóm chất dinh dưỡng làm một việc riêng trong cơ thể.": {
           "variant": 2,
@@ -32178,6 +32319,25 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.917Z"
         },
+        "Nếu trục Trái Đất không nghiêng thì các mùa sẽ ra sao?": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nếu trục trái đất không nghiêng thì các mùa sẽ ra sao",
+            "nếu trục trái đất không nghiêng thì các mùa sẽ ra sao"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.417Z"
+        },
         "Nền gạch lát": {
           "variant": 0,
           "flags_before": [
@@ -35295,6 +35455,25 @@
           ],
           "chosen_at": "2026-11-24T09:21:38.674Z"
         },
+        "Sáu tháng sau, bán cầu của em ngả ra xa Mặt Trời. Mặt Trời ở thấp trên bầu trời, nên nắng chiếu xiên. Cùng lượng nắng ấy trải ra một vệt rộng hơn, nên mặt đất ấm lên chậm. Ngày cũng ngắn hơn. Đó là mùa đông. Cùng lúc đó, bán cầu bên kia đang mùa hè.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sáu tháng sau bán cầu của em ngã ra xa mặt trời mặt trời ở thấp trên bầu trời nên nắng chiếu xiên cùng lượng nắng ấy trải ra một vệt rộng hơn nên mặt đất ấm lên chậm ngày cũng ngắn hơn đó là mùa đông cùng lúc đó bán cầu bên kia đang mùa hè",
+            "sáu tháng sau bán cầu của em ngã ra xa mặt trời mặt trời ở thấp trên bầu trời nên nắng chiếu xiên cùng lượng nắng ấy trải ra một vệt rộng hơn nên mặt đất ấm lên chậm ngày cũng ngắn hơn đó là mùa đông cùng lúc đó bán cầu bên kia đang mùa hè"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.395Z"
+        },
         "Sân đất đọng nước, nên trộn thêm gì?": {
           "variant": 4,
           "flags_before": [
@@ -37175,6 +37354,25 @@
             4
           ],
           "chosen_at": "2026-11-29T06:53:11.277Z"
+        },
+        "Tháng Bảy, nửa phía nam ngả ra xa Mặt Trời, nên nắng ở đó chiếu xiên.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tháng bảy nửa phía nam ngã ra xa mặt trời nên nắng ở đó chiếu xiên",
+            "tháng bảy nửa phía nam ngã ra xa mặt trời nên nắng ở đó chiếu xiên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.413Z"
         },
         "Thân cây to là một loại thân làm bằng gỗ.": {
           "variant": 1,
@@ -39104,6 +39302,25 @@
           ],
           "chosen_at": "2026-11-23T04:58:17.879Z"
         },
+        "Trái Đất rất nhỏ so với khoảng cách tới Mặt Trời. Nghiêng đi chỉ dời ta một chút xíu.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trái đất rất nhỏ so với khoảng cách tới mặt trời nghiêng đi chỉ dời ta một chút xíu",
+            "trái đất rất nhỏ so với khoảng cách tới mặt trời nghiêng đi chỉ dời ta một chút xíu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.416Z"
+        },
         "Trái Đất tự quay một vòng mất cả một năm.": {
           "variant": 1,
           "flags_before": [
@@ -39122,6 +39339,28 @@
             4
           ],
           "chosen_at": "2026-11-23T04:58:17.886Z"
+        },
+        "Trái Đất tự quay quanh một đường tưởng tượng gọi là trục. Trục đi qua cực Bắc và cực Nam. Trục này nghiêng, và luôn nghiêng về cùng một phía trong không gian. Khi Trái Đất đi quanh Mặt Trời, mỗi nửa Trái Đất lần lượt ngả về phía Mặt Trời. Mỗi nửa ấy gọi là một bán cầu.": {
+          "variant": 3,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [
+            "long_pause"
+          ],
+          "heard": [
+            "trái đất tự quay quanh một đường tưởng tượng gọi là trục trục đi qua cực bắc và cực nam trục này nghiêng và luôn nghiêng về cùng một phía trong không gian khi trái đất đi quanh mặt trời mỗi nửa trái đất lần lượt ngã về phía mặt trời mỗi nửa ấy gọi là một bán cầu",
+            "trái đất tự quay quanh một đường tưởng tượng gọi là trục trục đi qua cực bắc và cực nam trục này nghiêng và luôn nghiêng về cùng một phía trong không gian khi trái đất đi quanh mặt trời mỗi nửa trái đất lần lượt ngã về phía mặt trời mỗi nửa ấy gọi là một bán cầu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.390Z"
         },
         "Trâu mẹ cũng có sừng đấy.": {
           "variant": 0,
@@ -39648,6 +39887,27 @@
             4
           ],
           "chosen_at": "2026-11-17T18:08:12.560Z"
+        },
+        "Trục nghiêng làm một nửa Trái Đất ngả về phía Mặt Trời.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "trục nghiêng là một nửa trái đất ngã về phía mặt trời",
+            "trục nghiêng là một nửa trái đất ngã về phía mặt trời"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.399Z"
         },
         "Trứng khủng long": {
           "variant": 2,
@@ -40805,6 +41065,25 @@
           ],
           "chosen_at": "2026-11-14T12:41:07.829Z"
         },
+        "Từ cần điền là trục. Trái Đất tự quay quanh trục của nó.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "từ cần điền là trục trái đất tự quay quanh trục của nó",
+            "từ cần điền là chục trái đất tự quay quanh chục của nó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.407Z"
+        },
         "Từ quả trứng nở ra ngay con gà mái to.": {
           "variant": 1,
           "flags_before": [
@@ -40842,6 +41121,27 @@
             4
           ],
           "chosen_at": "2026-11-18T20:03:42.071Z"
+        },
+        "Từ vựng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "từ vững",
+            "từ vững"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.396Z"
         },
         "Từng là dung nham": {
           "variant": 1,
@@ -42094,6 +42394,25 @@
             4
           ],
           "chosen_at": "2026-11-19T23:59:10.957Z"
+        },
+        "Vẫn giữ cách ba mươi xăng-ti-mét, nhưng nghiêng đèn pin. Vẽ viền quanh vệt sáng mới.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vẫn giữ cách ba mươi xăng ti mét nhưng nghiêng đèn pin vẽ viền quanh vệt sáng mới",
+            "vẫn giữ cách ba mươi xăng ti mét nhưng nghiêng đèn pin vẽ viền quanh vệt sáng mới"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.401Z"
         },
         "Vật sống lớn lên và thay đổi thế nào?": {
           "variant": 1,
@@ -49657,6 +49976,25 @@
             4
           ],
           "chosen_at": "2026-11-10T17:03:49.039Z"
+        },
+        "nghiêng": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nghiêng",
+            "nghiêng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-02T03:55:32.420Z"
         },
         "nghé bú sữa trâu mẹ": {
           "variant": 0,

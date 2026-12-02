@@ -17,7 +17,10 @@ import { didYouMean, NEEDS_CHECK, suggest, type MdIssue } from "./source.ts";
 import type { Block, Child, Field, ParsedMd, Section } from "./syntax.ts";
 
 export const QUIZ_FORMATS_MD = ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"] as const;
-export const LEARN_TYPES = ["explore_groups", "sentence_card", "word_list"] as const;
+export const LEARN_TYPES = ["explore_groups", "sentence_card", "word_list", "read_passage"] as const;
+/** SK-101: the ### of ## Thí nghiệm and of ## Câu hỏi mở. */
+export const EXPERIMENT_TYPES = ["home_experiment"] as const;
+export const OPEN_TYPES = ["open_response"] as const;
 /** Types a ## Chơi block may have in markdown. build_tray is still read (SK-078) but never written: see LEGACY_PLAY_TYPES. */
 export const PLAY_TYPES = ["build_tray", "sort_into_groups", "arrange_board"] as const;
 /**
@@ -515,6 +518,152 @@ const sortItem: ChildBuilder = (_ctx, child, reader) => {
   return item;
 };
 
+/**
+ * SK-101: bold vocab words of a read_passage paragraph. `**word**` names the vocab term whose term.en
+ * matches the word (case aside; -s, -es, -ies, -d, -ed, -ing forms); `**word**{key}` names the term
+ * by key. Returns the text without the marks and where each word sits (UTF-16 units, the indexes of
+ * JS strings and of NSRange in Swift). `error`: a `**` left open.
+ */
+export type BoldMark = { word: string; key?: string; start: number; length: number };
+export function parseBoldTerms(text: string): { text: string; marks: BoldMark[]; error?: string } {
+  const marks: BoldMark[] = [];
+  let out = "";
+  let last = 0;
+  for (const match of text.matchAll(/\*\*([^*]+?)\*\*(?:\{([^}]*)\})?/g)) {
+    out += text.slice(last, match.index);
+    const word = match[1]!;
+    marks.push({ word, ...(match[2] !== undefined ? { key: match[2].trim() } : {}), start: out.length, length: word.length });
+    out += word;
+    last = match.index! + match[0].length;
+  }
+  out += text.slice(last);
+  if (out.includes("**")) return { text: out, marks, error: "dấu ** chưa đóng: viết **từ** (hai dấu sao mỗi bên)" };
+  return { text: out, marks };
+}
+
+/** Whether a bold word is a form of the vocab term (both lower case). */
+export function isTermForm(word: string, term: string): boolean {
+  if (word === term) return true;
+  const forms = [`${term}s`, `${term}es`, `${term}d`, `${term}ed`, `${term}ing`];
+  if (term.endsWith("y")) forms.push(`${term.slice(0, -1)}ies`, `${term.slice(0, -1)}ied`);
+  if (term.endsWith("e")) forms.push(`${term.slice(0, -1)}ing`);
+  return forms.includes(word);
+}
+
+const BOLD = Symbol("bold marks");
+type WithBold = Json & { [BOLD]?: { marks: BoldMark[]; line: number } };
+
+/** SK-101: a paragraph of read_passage; bold words are resolved against ## Từ vựng later (resolveBold). */
+const readParagraph: ChildBuilder = (ctx, child, reader) => {
+  const p = child.pointer;
+  const text = reader.pair("text", `${p}/text`);
+  const image = reader.image("image", `${p}/image`);
+  const fact = reader.pair("fact", `${p}/fact`);
+  let marks: BoldMark[] = [];
+  if (text?.en !== undefined) {
+    const parsed = parseBoldTerms(text.en);
+    const line = ctx.loc.line(`${p}/text/en`);
+    if (parsed.error) report(ctx, line, `${p}/text/en`, "md_bad_value", `text.en: ${parsed.error}`);
+    text.en = parsed.text;
+    marks = parsed.marks;
+  }
+  if (text?.vi?.includes("**")) {
+    report(ctx, ctx.loc.line(`${p}/text/vi`), `${p}/text/vi`, "md_bad_value", "text.vi: chỉ in đậm từ vựng ở text.en (phụ đề tiếng Việt không có từ chạm được); bỏ dấu **");
+  }
+  const paragraph: WithBold = assemble([
+    ["key", child.key],
+    ["text", text],
+    ["image", image],
+    ["fact", fact],
+  ]);
+  if (marks.length > 0) paragraph[BOLD] = { marks, line: ctx.loc.line(`${p}/text/en`) };
+  return paragraph;
+};
+
+/** Fills `terms` of each paragraph from its bold words (md_ref_unknown for a word with no term); keeps the key order of the schema. */
+function resolveBold(ctx: Ctx, p: string, paragraphs: Json[], vocab: Json[]) {
+  paragraphs.forEach((paragraph, i) => {
+    const bold = (paragraph as WithBold)[BOLD];
+    delete (paragraph as WithBold)[BOLD];
+    if (!bold) return;
+    const terms: Json[] = [];
+    const keys = vocab.map((term) => String(term.key));
+    for (const mark of bold.marks) {
+      let key: string | undefined;
+      if (mark.key !== undefined) {
+        if (keys.includes(mark.key)) key = mark.key;
+        else report(ctx, bold.line, `${p}/paragraphs/${i}/text/en`, "md_ref_unknown", `text.en: **${mark.word}**{${mark.key}}: không có từ nào ở ## Từ vựng có key "${mark.key}".${didYouMean(mark.key, keys)} Đang có: ${keys.join(", ") || "(chưa có)"}`);
+      } else {
+        const word = mark.word.toLowerCase();
+        key = vocab.find((term) => typeof (term.term as Spoken | undefined)?.en === "string" && isTermForm(word, (term.term as Spoken).en!.toLowerCase()))?.key as string | undefined;
+        if (key === undefined) report(ctx, bold.line, `${p}/paragraphs/${i}/text/en`, "md_ref_unknown", `text.en: **${mark.word}** không trùng term.en của từ nào ở ## Từ vựng; khác dạng thì ghi key ngay sau: **${mark.word}**{<key>}. Đang có: ${keys.join(", ") || "(chưa có)"}`);
+      }
+      if (key !== undefined) terms.push({ term_key: key, start: mark.start, length: mark.length });
+    }
+    if (terms.length === 0) return;
+    const out: Json = {};
+    for (const [field, value] of Object.entries(paragraph)) {
+      out[field] = value;
+      if (field === "text") out.terms = terms;
+    }
+    for (const field of Object.keys(paragraph)) delete paragraph[field];
+    Object.assign(paragraph, out);
+  });
+}
+
+/** SK-101: a choice that is never scored (#### think, #### predict, #### observe): label and picture, no correct. */
+const pictureChoice: ChildBuilder = (_ctx, child, reader) => {
+  const p = child.pointer;
+  const label = reader.pair("label", `${p}/label`);
+  const image = reader.image("image", `${p}/image`);
+  return assemble([
+    ["key", child.key],
+    ["label", label],
+    ["image", image],
+  ]);
+};
+
+/** SK-101: an item of the shared icon library (no picture of its own). */
+const material: ChildBuilder = (_ctx, child, reader) => {
+  const p = child.pointer;
+  const materialId = reader.str("material_id", `${p}/material_id`);
+  const label = reader.pair("label", `${p}/label`);
+  return assemble([
+    ["key", child.key],
+    ["material_id", materialId],
+    ["label", label],
+  ]);
+};
+
+const experimentStep: ChildBuilder = (_ctx, child, reader) => {
+  const p = child.pointer;
+  const text = reader.pair("text", `${p}/text`);
+  const adult = reader.pair("adult", `${p}/adult`);
+  const image = reader.image("image", `${p}/image`);
+  return assemble([
+    ["key", child.key],
+    ["text", text],
+    ["adult", adult],
+    ["image", image],
+  ]);
+};
+
+const openPoint: ChildBuilder = (_ctx, child, reader) => {
+  const text = reader.pair("text", `${child.pointer}/text`);
+  return assemble([
+    ["key", child.key],
+    ["text", text],
+  ]);
+};
+
+/** `{ question, options }` of a stop-and-think page or of Dự đoán / Quan sát; undefined when nothing is written. Marks the pointer. */
+function choicePrompt(ctx: Ctx, pointer: string, question: Spoken | undefined, options: Json[], extra: [string, unknown][] = []): Json | undefined {
+  if (question === undefined && options.length === 0 && extra.every(([, value]) => value === undefined)) return undefined;
+  const lines = [...extra.map(([name]) => `${pointer}/${name}`), `${pointer}/question`, `${pointer}/options/0`].filter((at) => ctx.loc.has(at)).map((at) => ctx.loc.line(at));
+  if (lines.length > 0) ctx.loc.mark(pointer, Math.min(...lines), pointer.slice(pointer.lastIndexOf("/") + 1));
+  return assemble([...extra, ["question", question], ["options", options.length > 0 ? options : undefined]]);
+}
+
 /** `group:` of each item names a #### group of the block (tray items, sort cards); drops the line marker. */
 function checkItemGroups(ctx: Ctx, block: Block, p: string, groups: Json[], items: Json[]): string[] {
   const groupKeys = groups.map((group) => String(group.key));
@@ -814,7 +963,7 @@ function quizItem(ctx: Ctx, block: Block, topic: TopicRef, lookup: Lookup): Json
   return assemble([...base, ...extra]);
 }
 
-type VocabCheck = (vocabKeys: () => string[]) => void;
+type VocabCheck = (vocabKeys: () => string[], vocab: () => Json[]) => void;
 
 function lessonBlock(ctx: Ctx, block: Block, allowedTypes: readonly string[], sectionName: string, later: (check: VocabCheck) => void): Json {
   const p = block.pointer;
@@ -831,7 +980,7 @@ function lessonBlock(ctx: Ctx, block: Block, allowedTypes: readonly string[], se
     ["version", version],
     ["min_app_version", minAppVersion],
   ];
-  const all = [...LEARN_TYPES, ...PLAY_TYPES] as readonly string[];
+  const all = [...LEARN_TYPES, ...PLAY_TYPES, ...EXPERIMENT_TYPES, ...OPEN_TYPES] as readonly string[];
   if (type && allowedTypes.includes(type)) reader.owner.label = `${block.heading} (${type})`;
   if (!type || !allowedTypes.includes(type)) {
     if (!type) {
@@ -918,6 +1067,56 @@ function lessonBlock(ctx: Ctx, block: Block, allowedTypes: readonly string[], se
     const messages: [string, unknown][] = ["start", "done"].map((name) => [name, reader.pair(`messages.${name}`, `${p}/messages/${name}`)]);
     const board = arrangeBoard(ctx, block, reader, owner);
     extra = [["prompt", prompt], ...board, ["messages", messagesOf(ctx, p, messages)]];
+  } else if (type === "read_passage") {
+    // SK-101: #### paragraph (text, bold vocab words, image, fact) and the stop-and-think page
+    // (stop.after, stop.question.*, #### think choices).
+    const after = reader.int("stop.after", `${p}/stop_and_think/after_paragraph`);
+    const question = reader.pair("stop.question", `${p}/stop_and_think/question`);
+    const children = readChildren(ctx, block, owner, { paragraph: readParagraph, think: pictureChoice }, reader.suspectMerged);
+    const paragraphs = children.get("paragraph")!;
+    later((_keys, vocab) => resolveBold(ctx, p, paragraphs, vocab()));
+    extra = [
+      ["paragraphs", paragraphs],
+      ["stop_and_think", choicePrompt(ctx, `${p}/stop_and_think`, question, children.get("think")!, [["after_paragraph", after]])],
+    ];
+  } else if (type === "home_experiment") {
+    // SK-101: Chuẩn bị (minutes, title, goal, safety, #### material), Dự đoán (predict.question, #### predict),
+    // Làm (#### step), Quan sát (observe.question, #### observe), explanation.
+    const minutes = reader.int("minutes", `${p}/minutes`);
+    const title = reader.pair("title", `${p}/title`);
+    const goal = reader.pair("goal", `${p}/goal`);
+    const safety = reader.pair("safety", `${p}/safety`);
+    const predictQuestion = reader.pair("predict.question", `${p}/predict/question`);
+    const observeQuestion = reader.pair("observe.question", `${p}/observe/question`);
+    const explanation = reader.pair("explanation", `${p}/explanation`);
+    const children = readChildren(ctx, block, owner, { material, predict: pictureChoice, step: experimentStep, observe: pictureChoice }, reader.suspectMerged);
+    extra = [
+      ["minutes", minutes],
+      ["title", title],
+      ["goal", goal],
+      ["safety", safety],
+      ["materials", children.get("material")],
+      ["predict", choicePrompt(ctx, `${p}/predict`, predictQuestion, children.get("predict")!)],
+      ["steps", children.get("step")],
+      ["observe", choicePrompt(ctx, `${p}/observe`, observeQuestion, children.get("observe")!)],
+      ["explanation", explanation],
+    ];
+  } else if (type === "open_response") {
+    // SK-101: câu hỏi mở: prompt, picture, hints.<n>.*, sample.*, #### point.
+    const dok = reader.int("dok", `${p}/dok`);
+    const prompt = reader.pair("prompt", `${p}/prompt`);
+    const image = reader.image("image", `${p}/image`);
+    const hints = reader.numbered("hints", `${p}/hints`);
+    const sample = reader.pair("sample", `${p}/sample_answer`);
+    const children = readChildren(ctx, block, owner, { point: openPoint }, reader.suspectMerged);
+    extra = [
+      ["dok", dok],
+      ["prompt", prompt],
+      ["image", image],
+      ["hints", hints.length > 0 ? hints : undefined],
+      ["sample_answer", sample],
+      ["points", children.get("point")],
+    ];
   }
   reader.finish();
   return assemble([...base, ...extra]);
@@ -1157,7 +1356,24 @@ export function convertLesson(doc: ParsedMd, topic: TopicRef, lookup: Lookup): C
     } else report(ctx, block.line, "/play", "md_block_count", `## Chơi chỉ có một ### (block chơi); "${block.heading}" là ### thứ ${i + 1}`);
   });
 
+  // SK-101: ## Thí nghiệm (0–1 home_experiment) and ## Câu hỏi mở (one open_response), single blocks like ## Chơi.
+  const single = (json: "experiment" | "open_response", allowed: readonly string[], name: string, example: string): Json | undefined => {
+    const { entry, blocks } = blocksOf(doc, json);
+    markSection(ctx, entry);
+    if (entry && blocks.length === 0 && entry.orphan === undefined) {
+      report(ctx, entry.line, `/${json}`, "md_block_count", `## ${name} cần đúng một ### (${example}); đang trống. Bài không có thì bỏ cả dòng "## ${name}"`);
+    }
+    let value: Json | undefined;
+    blocks.forEach((block, i) => {
+      if (i === 0) value = lessonBlock(ctx, block, allowed, name, (check) => later.push(check));
+      else report(ctx, block.line, `/${json}`, "md_block_count", `## ${name} chỉ có một ###; "${block.heading}" là ### thứ ${i + 1}`);
+    });
+    return value;
+  };
+  const experiment = single("experiment", EXPERIMENT_TYPES, "Thí nghiệm", '"### exp" với "type: home_experiment"');
+
   const quiz = quizSection("quiz");
+  const openResponse = single("open_response", OPEN_TYPES, "Câu hỏi mở", '"### open" với "type: open_response"');
 
   const vocabSection = blocksOf(doc, "vocab");
   markSection(ctx, vocabSection.entry);
@@ -1173,7 +1389,7 @@ export function convertLesson(doc: ParsedMd, topic: TopicRef, lookup: Lookup): C
 
   // term_keys point into ## Từ vựng; when that section is missing (already an error) skip them.
   const vocabKeys = () => vocab.map((term) => String(term.key));
-  if (vocabSection.entry && !ctx.merged) for (const check of later) check(vocabKeys);
+  if (vocabSection.entry && !ctx.merged) for (const check of later) check(vocabKeys, () => vocab);
 
   // File name <nn>-<slug>.md (TEMPLATE section A): nn = order on two digits, the rest = slug.
   const name = basename(doc.path);
@@ -1209,8 +1425,10 @@ export function convertLesson(doc: ParsedMd, topic: TopicRef, lookup: Lookup): C
     ["warmup", warmup],
     ["learn", learn],
     ["play", play],
+    ["experiment", experiment],
     ["legacy_tray_images", legacyPlay ? legacyTrayImages(legacyPlay.block) : undefined],
     ["quiz", quiz],
+    ["open_response", openResponse],
     ["vocab", vocab],
     ["reward", reward],
   ]);

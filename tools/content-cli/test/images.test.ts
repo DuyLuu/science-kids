@@ -266,7 +266,9 @@ describe("luật hình của validate (SK-033)", () => {
   test("rules.json: mọi nhóm có image_expected và image_search_keywords", () => {
     for (const group of ["explorer", "discoverer", "scientist"] as const) {
       const authoring = rules![group]!.authoring as Record<string, unknown>;
-      assert.deepEqual(authoring.image_expected, ["question", "choice_option", "sequence_item", "bank_word"]); // SK-078: no tray_item
+      // SK-078: no tray_item. SK-101: Scientist adds the pictures of read_passage, home_experiment, open_response.
+      const sk101 = group === "scientist" ? ["read_paragraph", "read_choice", "experiment_choice", "experiment_step", "open_question"] : [];
+      assert.deepEqual(authoring.image_expected, ["question", "choice_option", "sequence_item", "bank_word", ...sk101]);
       assert.equal(authoring.image_search_keywords, true);
     }
   });

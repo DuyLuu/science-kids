@@ -51,6 +51,8 @@ struct TopicScreen: View {
             for: topic.lessons.compactMap(\.lesson),
             isPicture: { store?.hasPicture($0) ?? false }
         )
+        // SK-101 D5: lessons whose home experiment was put off ("Làm sau"), on this device only.
+        let savedExperiments = app.attempts.map { SavedExperimentStore(directory: $0.directory).lessons(childId: profile.id) } ?? []
         ScrollViewReader { reader in
             PaperFrame(scrolls: true) {
                 VStack(alignment: .leading, spacing: ScreenMetrics.topicGap) {
@@ -67,7 +69,7 @@ struct TopicScreen: View {
                     progress(stop)
                         .reveal(order: 2)
                     LessonList(
-                        topic: topic, stop: stop, mode: mode, covers: covers, noticeLesson: noticeLesson,
+                        topic: topic, stop: stop, mode: mode, covers: covers, savedExperiments: savedExperiments, noticeLesson: noticeLesson,
                         nextCardID: Self.nextCardID,
                         open: { lesson in
                             if let content = topic.content { app.openLesson(topicID: content.id, lessonID: lesson.id) }
@@ -247,6 +249,8 @@ private struct LessonList: View {
     let stop: JourneyStop
     let mode: LanguageMode
     let covers: [UUID: AssetHash]
+    /// SK-101: lessons with "Thí nghiệm để dành".
+    var savedExperiments: Set<UUID> = []
     let noticeLesson: Int?
     let nextCardID: String
     let open: (Lesson) -> Void
@@ -265,7 +269,8 @@ private struct LessonList: View {
                         let isNext = item.number == stop.next?.number
                         OpenLessonRow(
                             number: item.number, title: mode.name(item.title), minutes: lesson.estMinutes,
-                            state: stop.lessonStates[index], isNext: isNext, cover: covers[lesson.id]
+                            state: stop.lessonStates[index], isNext: isNext, cover: covers[lesson.id],
+                            experimentSaved: savedExperiments.contains(lesson.id)
                         ) {
                             open(lesson)
                         }
@@ -378,11 +383,21 @@ private struct OpenLessonRow: View {
     let isNext: Bool
     /// The thumbnail (`LessonCovers`), `nil`: the sunken square with the number.
     let cover: AssetHash?
+    /// SK-101 D5: the home experiment was put off ("Thí nghiệm để dành", this device only).
+    var experimentSaved = false
     let action: () -> Void
     @Environment(\.ageGroup) private var ageGroup
     @Environment(\.layoutMetrics) private var layout
 
     private var metrics: TopicListMetrics { TopicListMetrics(ageGroup: ageGroup, isRegular: layout.isRegular) }
+
+    /// "Thí nghiệm để dành": a small chàm tag under the status.
+    @ViewBuilder private var savedTag: some View {
+        if experimentSaved {
+            PaperTag(Text("topic.lesson.experiment_saved"), style: .cut(fill: Tokens.Palette.cham, text: Tokens.Role.textOnAccent, eyebrow: true))
+                .accessibilityIdentifier("topic.lesson.experiment_saved")
+        }
+    }
 
     var body: some View {
         Button(action: action) {
@@ -390,7 +405,7 @@ private struct OpenLessonRow: View {
         }
         .buttonStyle(.paperPress)
         .padding(isNext ? metrics.nextMargin : EdgeInsets())
-        .accessibilityLabel(accessibilityText)
+        .accessibilityLabel(experimentSaved ? accessibilityText + Text(verbatim: ". ") + Text("topic.lesson.experiment_saved") : accessibilityText)
         .accessibilityIdentifier("topic.lesson.\(number)")
     }
 
@@ -410,6 +425,7 @@ private struct OpenLessonRow: View {
                     .fixedSize(horizontal: false, vertical: true)
                 status
                     .typography(metrics.caption)
+                savedTag
             }
             .frame(maxWidth: .infinity, alignment: .leading)
             .multilineTextAlignment(.leading)
@@ -432,6 +448,7 @@ private struct OpenLessonRow: View {
                 Text("topic.lesson.number_min \(number) \(minutes)")
                     .typography(metrics.caption)
                     .foregroundStyle(Tokens.Role.textSecondary)
+                savedTag
             }
             .frame(maxWidth: .infinity, alignment: .leading)
             .multilineTextAlignment(.leading)

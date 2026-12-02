@@ -272,6 +272,14 @@ final class OnboardingUITests: XCTestCase {
         XCTAssertEqual(app.buttons["home.start_lesson"].exists, explorer.topics.contains { $0.written }, "the card when Explorer has a lesson")
         app.buttons["home.group.scientist"].tap()
         XCTAssertTrue(app.staticTexts["\(scientist.topics.count) chủ đề"].waitForExistence(timeout: 2))
+        // SK-101 (tester SK-100): a Scientist topic not written yet opens and says "Sắp có".
+        let moving = try XCTUnwrap(scientist.topics.first { $0.key == "new-moving-earth" }, "new-moving-earth in the syllabus")
+        XCTAssertFalse(moving.written, "new-moving-earth has no lesson yet; pick another unwritten Scientist topic")
+        openTopicOnMap(app, key: moving.key)
+        XCTAssertEqual(element(app, "topic.progress").label, "Sắp có")
+        XCTAssertTrue(app.buttons["topic.lesson.soon.1"].exists, "its lessons are listed, none open")
+        app.buttons["header.back"].tap()
+        XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
         app.buttons["home.group.discoverer"].tap()
         XCTAssertTrue(app.staticTexts["\(discoverer.topics.count) chủ đề"].waitForExistence(timeout: 2))
         // Lớp 3 is UK Year 4 (`Grade.ukYear`).

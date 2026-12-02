@@ -106,7 +106,8 @@ public struct Fraction: Hashable, Sendable, Decodable {
     }
 }
 
-/// XP parameters of technical-plan B4.4 (`xp_per_correct`, `xp_lesson_complete`, `xp_game_complete`).
+/// XP parameters of technical-plan B4.4 (`xp_per_correct`, `xp_lesson_complete`, `xp_game_complete`)
+/// and SK-101's effort XP (`xp_open_response`, `xp_experiment`).
 ///
 /// Separate from `Rules` because the vectors' `default_rules` do not carry XP keys yet
 /// (SK-003 leaves XP out until B18 #13). Decodes from the same flat rules object.
@@ -114,16 +115,35 @@ public struct XPRules: Hashable, Sendable, Decodable {
     public var perCorrect: Int
     public var lessonComplete: Int
     public var gameComplete: Int
+    /// SK-101 D6: fixed effort XP once the child opens the model answer of the open question
+    /// (`xp_open_response`, Scientist only). Missing key: 0.
+    public var openResponse: Int
+    /// SK-101 Q2 (pm 02/12): fixed effort XP once the child reaches Giải thích of the home
+    /// experiment (`xp_experiment`); "Làm sau" earns 0. Missing key: 0 (lesson-xp-014).
+    public var experiment: Int
 
-    public init(perCorrect: Int, lessonComplete: Int, gameComplete: Int) {
+    public init(perCorrect: Int, lessonComplete: Int, gameComplete: Int, openResponse: Int = 0, experiment: Int = 0) {
         self.perCorrect = perCorrect
         self.lessonComplete = lessonComplete
         self.gameComplete = gameComplete
+        self.openResponse = openResponse
+        self.experiment = experiment
     }
 
     enum CodingKeys: String, CodingKey {
         case perCorrect = "xp_per_correct"
         case lessonComplete = "xp_lesson_complete"
         case gameComplete = "xp_game_complete"
+        case openResponse = "xp_open_response"
+        case experiment = "xp_experiment"
+    }
+
+    public init(from decoder: any Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        perCorrect = try c.decode(Int.self, forKey: .perCorrect)
+        lessonComplete = try c.decode(Int.self, forKey: .lessonComplete)
+        gameComplete = try c.decode(Int.self, forKey: .gameComplete)
+        openResponse = try c.decodeIfPresent(Int.self, forKey: .openResponse) ?? 0
+        experiment = try c.decodeIfPresent(Int.self, forKey: .experiment) ?? 0
     }
 }

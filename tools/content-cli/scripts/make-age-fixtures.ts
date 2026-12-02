@@ -142,6 +142,46 @@ const scientistLesson = lesson(210, scientistTopic.id, "fixture-scientist-lesson
   base(235, "q6", "true_false", 3, ["A plant in a dark box will stay green for months.", "Cây trong hộp tối sẽ xanh tốt nhiều tháng."], { answer: false }),
 ]);
 
+// SK-101: a Scientist lesson reads (read_passage first in learn: 3 paragraphs of 50 EN words, 150 in
+// all, the lower bound), has a home experiment (the topic needs at least one) and one open question.
+const sentence = "Green leaves catch light and help the plant make food.";
+const paragraph = (key: string) => ({ key, text: sp(Array.from({ length: 5 }, () => sentence).join(" "), "Lá xanh hứng ánh sáng giúp cây làm ra thức ăn."), image: img("A green leaf", "Chiếc lá xanh") });
+const pick = (key: string, en: string, vi: string) => ({ key, label: sp(en, vi), image: img(en, vi) });
+scientistLesson.learn.unshift({ id: uuid(240), key: "read", type: "read_passage", version: 1, paragraphs: [paragraph("read_p1"), paragraph("read_p2"), paragraph("read_p3")] });
+const withScientistBlocks: Json = {};
+for (const [field, value] of Object.entries(scientistLesson)) {
+  withScientistBlocks[field] = value;
+  if (field === "learn") {
+    withScientistBlocks.experiment = {
+      id: uuid(241), key: "exp", type: "home_experiment", version: 1, minutes: 10,
+      title: sp("Leaves in the dark", "Lá trong bóng tối"),
+      goal: sp("See what a leaf needs.", "Xem lá cần gì."),
+      safety: sp("Ask a grown-up first.", "Hỏi người lớn trước nhé."),
+      materials: [{ key: "exp_leaf", material_id: "leaf", label: sp("two leaves", "hai chiếc lá") }, { key: "exp_paper", material_id: "paper", label: sp("paper", "giấy") }],
+      predict: { question: sp("What will the dark leaf look like?", "Lá trong tối sẽ thế nào?"), options: [pick("exp_pred_pale", "Pale", "Nhạt màu"), pick("exp_pred_green", "Green", "Xanh")] },
+      steps: [
+        { key: "exp_s1", text: sp("Cover one leaf with paper.", "Che một lá bằng giấy."), image: img("A covered leaf", "Lá bị che") },
+        { key: "exp_s2", text: sp("Wait for one week.", "Chờ một tuần."), image: img("A calendar", "Tờ lịch") },
+        { key: "exp_s3", text: sp("Take the paper off.", "Bỏ giấy ra."), image: img("A pale leaf", "Lá nhạt màu") },
+      ],
+      observe: { question: sp("What did you see?", "Em thấy gì?"), options: [pick("exp_obs_pale", "Pale", "Nhạt màu"), pick("exp_obs_green", "Green", "Xanh")] },
+      explanation: sp("Leaves need light to stay green.", "Lá cần ánh sáng để xanh."),
+    };
+  }
+  if (field === "quiz") {
+    withScientistBlocks.open_response = {
+      id: uuid(242), key: "open", type: "open_response", version: 1, dok: 3,
+      prompt: sp("What would happen to a plant in a dark box?", "Cây trong hộp tối sẽ thế nào?"),
+      image: img("A box", "Cái hộp"),
+      hints: [sp("Think about what leaves need.", "Em nghĩ xem lá cần gì.")],
+      sample_answer: sp("It could not make food, so it would grow weak.", "Cây không làm được thức ăn nên yếu đi."),
+      points: [{ key: "open_food", text: sp("No food made", "Không làm được thức ăn") }, { key: "open_weak", text: sp("It grows weak", "Cây yếu đi") }],
+    };
+  }
+}
+for (const field of Object.keys(scientistLesson)) delete scientistLesson[field];
+Object.assign(scientistLesson, withScientistBlocks);
+
 type Expected = { pointer: string; code: string };
 type Mutation = { name: string; description: string; group: "explorer" | "discoverer" | "scientist"; mutate: (lesson: Json) => Expected };
 const err = (pointer: string, code: string): Expected => ({ pointer, code });

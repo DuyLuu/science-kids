@@ -35,8 +35,12 @@ public struct Lesson: Codable, Hashable, Sendable {
     /// The Play block, or `nil` when the lesson has none (SK-078: no `play` key; `null` reads the
     /// same). A lesson without Play goes Học → Quiz.
     public let play: PlayBlock?
+    /// SK-101: Thí nghiệm tại nhà (Scientist, optional), between Chơi and the quiz.
+    public let experiment: HomeExperiment?
     /// Quiz items, known formats only (6 in a v1 lesson the app fully understands).
     public let quiz: [QuizItem]
+    /// SK-101: Câu hỏi mở (Scientist), after the 6 quiz questions; not in the stars.
+    public let openResponse: OpenResponse?
     public let vocab: [VocabTerm]
     public let reward: Reward
     /// What decoding dropped, in file order. Not part of the file.
@@ -66,7 +70,8 @@ public struct Lesson: Codable, Hashable, Sendable {
         case aiDraft = "ai_draft"
         case thinkingTool = "thinking_tool"
         case coverImage = "cover_image"
-        case warmup, learn, play, quiz, vocab, reward
+        case warmup, learn, play, quiz, vocab, reward, experiment
+        case openResponse = "open_response"
     }
 
     public init(from decoder: any Decoder) throws {
@@ -109,13 +114,44 @@ public struct Lesson: Codable, Hashable, Sendable {
             skipped.append(SkippedContent(path: "/play", kind: .block(type: type), id: id))
         }
 
+        experiment = OptionalBlock.decode(
+            HomeExperiment.self, expecting: HomeExperiment.type, in: c, forKey: .experiment,
+            path: "/experiment", skipped: &skipped
+        )
+
         let allQuiz = try c.decode([QuizItem].self, forKey: .quiz)
         quiz = Self.keepKnown(allQuiz, section: "quiz", skipped: &skipped)
+
+        openResponse = OptionalBlock.decode(
+            OpenResponse.self, expecting: OpenResponse.type, in: c, forKey: .openResponse,
+            path: "/open_response", skipped: &skipped
+        )
 
         vocab = try c.decode([VocabTerm].self, forKey: .vocab)
         reward = try c.decode(Reward.self, forKey: .reward)
         self.skipped = skipped
     }
+
+    /// `experiment` / `open_response` as written in a file: the block's fields next to `type`.
+    private struct ExperimentBlock: Encodable {
+        let block: HomeExperiment
+        func encode(to encoder: any Encoder) throws {
+            try block.encode(to: encoder)
+            var c = encoder.container(keyedBy: TypeKey.self)
+            try c.encode(HomeExperiment.type, forKey: .type)
+        }
+    }
+
+    private struct OpenResponseBlock: Encodable {
+        let block: OpenResponse
+        func encode(to encoder: any Encoder) throws {
+            try block.encode(to: encoder)
+            var c = encoder.container(keyedBy: TypeKey.self)
+            try c.encode(OpenResponse.type, forKey: .type)
+        }
+    }
+
+    private enum TypeKey: String, CodingKey { case type }
 
     /// `cover_image`: only its `asset` matters to the app (alt and brief, if any, are not read).
     private struct CoverImage: Codable {
@@ -158,7 +194,13 @@ public struct Lesson: Codable, Hashable, Sendable {
         try c.encode(warmup, forKey: .warmup)
         try c.encode(learn, forKey: .learn)
         try c.encodeIfPresent(play, forKey: .play)
+        if let experiment {
+            try c.encode(ExperimentBlock(block: experiment), forKey: .experiment)
+        }
         try c.encode(quiz, forKey: .quiz)
+        if let openResponse {
+            try c.encode(OpenResponseBlock(block: openResponse), forKey: .openResponse)
+        }
         try c.encode(vocab, forKey: .vocab)
         try c.encode(reward, forKey: .reward)
     }

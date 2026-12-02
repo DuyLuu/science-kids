@@ -204,7 +204,9 @@ struct TokensExportTests {
         // + layout.ipad (34 leaves: SK-112, designer 01/12).
         // + layout.ipad.grid.choice_picture (13 leaves) less the two leaves it replaces,
         //   choice_picture_{explorer,discoverer} (SK-112 T18, designer 01/12): 218 + 11 = 229.
-        #expect(leaves.count == 229)
+        // + 15 Scientist leaves (SK-101, designer 02/12: typography.reading*, shape.tilt_tag,
+        //   shape.folder_*, layout.scientist, layout.ipad reading/experiment sizes): 244.
+        #expect(leaves.count == 244)
         #expect(constants == leaves.count)
         #expect(marked.sorted() == leaves.sorted())
     }

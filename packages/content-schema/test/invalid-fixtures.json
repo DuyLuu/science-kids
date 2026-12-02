@@ -295,6 +295,42 @@
     ]
   },
   {
+    "file": "fixtures/invalid/read-stop-after-last.json",
+    "description": "read_passage có Dừng lại nghĩ sau đoạn cuối (SK-101 D2: trang riêng giữa hai đoạn, after_paragraph 1 … số đoạn − 1)",
+    "stage": "refs",
+    "pointer": "/learn/0/stop_and_think/after_paragraph",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/read-term-unknown.json",
+    "description": "từ in đậm của read_passage trỏ key không có trong vocab (SK-101)",
+    "stage": "refs",
+    "pointer": "/learn/0/paragraphs/0/terms/0/term_key",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/experiment-two-steps.json",
+    "description": "home_experiment chỉ có 2 bước (SK-101: 3–6 bước)",
+    "stage": "schema",
+    "pointer": "/experiment/steps",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/open-response-dok-2.json",
+    "description": "open_response có dok 2 (SK-101: câu mở luôn DOK 3)",
+    "stage": "schema",
+    "pointer": "/open_response/dok",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
     "file": "fixtures/invalid/arrange-axis-on-row.json",
     "description": "câu arrange_board layout row có axis (SK-080: axis chỉ dùng với layout axis)",
     "stage": "refs",

@@ -361,18 +361,20 @@ describe("content/syllabus.json (file thật)", () => {
   // topics, 317 lessons; 93 lessons with lesson_id (the 11 archived ones left the catalogue).
   // SK-100 (02/12): Scientist 16 -> 9 topics, 156 -> 65 lessons (syllabus.md mục 5, lesson names from
   // content/scientist/*/_topic.md; topic order = `order` of _topic.md, pm 02/12): total 33 topics, 226 lessons.
-  test("nghiệm thu SK-030, số đếm SK-100: 3 nhóm explorer, discoverer, scientist; 10, 14, 9 chủ đề; 64, 97, 65 bài, tổng 33 chủ đề, 226 bài", () => {
+  // SK-100b (Duy 02/12 "Giữ cả 2"): da-dang-su-song 6 -> 8 lessons (Oak lessons 4, 5 on micro-organisms):
+  // Scientist 67, total 228.
+  test("nghiệm thu SK-030, số đếm SK-100b: 3 nhóm explorer, discoverer, scientist; 10, 14, 9 chủ đề; 64, 97, 67 bài, tổng 33 chủ đề, 228 bài", () => {
     const { counts } = validateSyllabus(data);
     assert.deepEqual(
       counts.byGroup.map((group) => [group.age_group, group.topics, group.lessons]),
       [
         ["explorer", 10, 64],
         ["discoverer", 14, 97],
-        ["scientist", 9, 65],
+        ["scientist", 9, 67],
       ],
     );
     assert.equal(counts.topics, 33);
-    assert.equal(counts.lessons, 226);
+    assert.equal(counts.lessons, 228);
   });
 
   test("SK-100: Scientist theo thứ tự học pm chốt 02/12 (mã 1, 2, 3, 4, 7, 8, 5, 6, 9), số bài từng chủ đề, mỗi chủ đề trỏ đúng _topic.md của nó", async () => {
@@ -385,7 +387,7 @@ describe("content/syllabus.json (file thật)", () => {
         ["new-moving-earth", "new", 4, 7],
         ["new-climates-of-the-world", "new", 4, 7],
         ["reproduction-and-life-cycles-animals", "oak", 4, 8],
-        ["why-we-group-and-classify-living-things", "oak", 4, 6],
+        ["why-we-group-and-classify-living-things", "oak", 4, 8],
         ["new-earth-history-and-life", "new", 5, 7],
         ["evolution-and-inheritance", "oak", 5, 6],
         ["climate-change-and-sustainability-non-statutory", "oak", 5, 8],
@@ -402,8 +404,26 @@ describe("content/syllabus.json (file thật)", () => {
     assert.deepEqual(grouping[1].oak_lessons, ["how-and-why-we-group-animals"]);
     assert.deepEqual(grouping[2].oak_lessons, []);
     assert.equal(grouping[2].extension, true);
-    // Not written yet: no lesson_id anywhere in Scientist; every lesson has en and vi.
-    assert.ok(scientist.topics.every((topic) => topic.lessons.every((lesson) => lesson.lesson_id === undefined && lesson.title.vi)));
+    // SK-100b (Duy 02/12 "Giữ cả 2"): Oak lessons 4 and 5 of the unit (statutory, slugs from the old catalogue
+    // 25dfd63) are lessons 5 and 6; classification keys and new species move to 7 and 8.
+    assert.deepEqual(
+      grouping.map((lesson) => [lesson.number, lesson.oak_lessons, lesson.statutory, lesson.extension === true]),
+      [
+        [1, ["comparing-characteristics-of-living-things"], true, false],
+        [2, ["how-and-why-we-group-animals"], true, false],
+        [3, [], false, true],
+        [4, ["how-and-why-we-group-plants"], true, false],
+        [5, ["micro-organisms-are-living-things"], true, false],
+        [6, ["grouping-micro-organisms"], true, false],
+        [7, [], false, true],
+        [8, ["discovering-and-naming-new-species"], true, false],
+      ],
+    );
+    // Every lesson has en and vi. SK-100b (pm 02/12): only lesson 4 of the first topic has a lesson_id, the
+    // sample lesson content/scientist/he-mat-troi-va-trong-luc/04-vi-sao-co-mua.md (SK-101), so the map opens it.
+    assert.ok(scientist.topics.every((topic) => topic.lessons.every((lesson) => lesson.title.vi)));
+    const written = scientist.topics.flatMap((topic) => topic.lessons.filter((lesson) => lesson.lesson_id !== undefined).map((lesson) => [topic.key, lesson.number, lesson.lesson_id]));
+    assert.deepEqual(written, [["earth-sun-and-moon", 4, "1ab2572a-882b-4887-aaf0-35ad26c852c4"]]);
   });
 
   test("SK-062: không ô nào trỏ tới nội dung lưu kho, và nội dung lưu kho không gây syllabus_unlisted", async () => {

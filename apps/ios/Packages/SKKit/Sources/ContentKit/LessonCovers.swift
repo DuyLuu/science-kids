@@ -22,6 +22,9 @@ public enum LessonCovers {
                 pictures += groups.groups.compactMap { $0.image?.asset }
             case .sentenceCard(let card):
                 if let asset = card.image?.asset { pictures.append(asset) }
+            case .readPassage(let read):
+                // SK-101: a Scientist lesson's Đọc, its paragraphs' pictures in reading order.
+                pictures += read.paragraphs.compactMap { $0.image?.asset }
             case .wordList, .unknown:
                 break
             }

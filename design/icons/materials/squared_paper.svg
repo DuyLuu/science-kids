@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · squared_paper · tờ giấy kẻ ô gấp góc (squared paper / giấy kẻ ô). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#C9B993"><rect x="13" y="10" width="38" height="46" rx="1" transform="rotate(7 32 33)"/></g>
+  <g fill="#FBF6EA"><path d="M12 8 H41 L52 19 V58 H12 Z"/></g>
+  <g fill="#C9B993"><rect x="18.6" y="8" width="0.9" height="50"/><rect x="25.2" y="8" width="0.9" height="50"/><rect x="31.799999999999997" y="8" width="0.9" height="50"/><rect x="38.4" y="8" width="0.9" height="50"/><rect x="45.0" y="12.6" width="0.9" height="45.4"/><rect x="12" y="14.6" width="35.0" height="0.9"/><rect x="12" y="21.2" width="40" height="0.9"/><rect x="12" y="27.799999999999997" width="40" height="0.9"/><rect x="12" y="34.4" width="40" height="0.9"/><rect x="12" y="41.0" width="40" height="0.9"/><rect x="12" y="47.599999999999994" width="40" height="0.9"/><rect x="12" y="54.199999999999996" width="40" height="0.9"/></g>
+  <g fill="#E2D4B4"><path d="M41 8 V19 H52 Z"/></g>
+</svg>

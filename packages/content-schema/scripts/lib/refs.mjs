@@ -100,6 +100,7 @@ function checkLesson({ file, data }, topics, report) {
   }
 
   data.learn.forEach((block, index) => {
+    if (block.type === "read_passage") checkReadPassage(block, `/learn/${index}`, vocabKeys, file, report);
     if (block.type !== "word_list") return;
     block.term_keys.forEach((key, i) => {
       if (!vocabKeys.has(key)) report(file, `/learn/${index}/term_keys/${i}`, `không có từ nào trong vocab có key "${key}"`);
@@ -109,6 +110,29 @@ function checkLesson({ file, data }, topics, report) {
   // SK-078: play is optional (no Chơi step = no key); build_tray is gone from the schema.
   if (data.play?.type === "sort_into_groups") checkSortIntoGroups(data.play, "/play", file, report);
   if (data.play?.type === "arrange_board") checkArrangeBoard(data.play, "/play", file, report);
+}
+
+// SK-101: the stop-and-think page sits between two paragraphs; a bold word names a vocab term and
+// its place in text.en (UTF-16 units, as String.prototype.slice and NSRange count).
+function checkReadPassage(block, pointer, vocabKeys, file, report) {
+  const n = block.paragraphs.length;
+  const stop = block.stop_and_think;
+  if (stop && stop.after_paragraph > n - 1) {
+    report(file, `${pointer}/stop_and_think/after_paragraph`, `Dừng lại nghĩ hiện giữa hai đoạn: after_paragraph từ 1 tới ${n - 1} (bài đọc có ${n} đoạn), đang là ${stop.after_paragraph}`);
+  }
+  block.paragraphs.forEach((paragraph, i) => {
+    let end = 0;
+    (paragraph.terms ?? []).forEach((term, j) => {
+      const at = `${pointer}/paragraphs/${i}/terms/${j}`;
+      if (!vocabKeys.has(term.term_key)) report(file, `${at}/term_key`, `không có từ nào trong vocab có key "${term.term_key}"`);
+      if (term.start + term.length > paragraph.text.en.length) {
+        report(file, at, `từ in đậm vượt quá text.en (start ${term.start} + length ${term.length} > ${paragraph.text.en.length} ký tự UTF-16)`);
+      } else if (term.start < end) {
+        report(file, `${at}/start`, "các từ in đậm phải theo thứ tự trong câu và không chồng nhau");
+      }
+      end = term.start + term.length;
+    });
+  });
 }
 
 function blanks(text) {

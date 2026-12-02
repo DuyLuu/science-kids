@@ -2917,6 +2917,546 @@
         }
       }
     },
+    "lesson.experiment.adult" : {
+      "comment" : "Required checkbox (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I am doing this with a grown-up."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em làm cùng người lớn."
+          }
+        }
+      }
+    },
+    "lesson.experiment.adult_a11y" : {
+      "comment" : "Required checkbox VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I am doing this with a grown-up. Required"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em làm cùng người lớn. Bắt buộc"
+          }
+        }
+      }
+    },
+    "lesson.experiment.later" : {
+      "comment" : "Skip the experiment (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Later"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Làm sau"
+          }
+        }
+      }
+    },
+    "lesson.experiment.later_a11y" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Later. Skip the experiment, no stars lost"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Làm sau. Bỏ qua thí nghiệm, không mất sao"
+          }
+        }
+      }
+    },
+    "lesson.experiment.materials" : {
+      "comment" : "Experiment materials heading (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You need"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You need · Đồ dùng"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.pick_guess" : {
+      "comment" : "Experiment main button, disabled (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick a guess"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn một dự đoán"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.pick_seen" : {
+      "comment" : "Experiment main button, disabled (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick what you saw"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn điều em thấy"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.predict" : {
+      "comment" : "Experiment main button (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next: predict"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp: dự đoán"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.quiz" : {
+      "comment" : "Experiment main button (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quiz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Làm quiz"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.quiz_a11y" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experiment done, go to the quiz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xong thí nghiệm, sang Quiz"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.start" : {
+      "comment" : "Experiment main button (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bắt đầu làm"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.step_done %lld" : {
+      "comment" : "Experiment main button (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Step %lld done"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xong bước %lld"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.step_done_a11y %lld %lld" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Step %1$lld done, go to step %2$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xong bước %1$lld, sang bước %2$lld"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.step_last_a11y %lld" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Step %lld done, go to observe"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xong bước %lld, sang quan sát"
+          }
+        }
+      }
+    },
+    "lesson.experiment.next.tick_adult" : {
+      "comment" : "Experiment main button, disabled (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tick the grown-up box"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đánh dấu ô người lớn"
+          }
+        }
+      }
+    },
+    "lesson.experiment.observe_group" : {
+      "comment" : "VoiceOver: observation choices (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What you saw"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Điều em thấy"
+          }
+        }
+      }
+    },
+    "lesson.experiment.predict_group" : {
+      "comment" : "VoiceOver: prediction choices (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your guess"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dự đoán của em"
+          }
+        }
+      }
+    },
+    "lesson.experiment.predict_note" : {
+      "comment" : "Predict note (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "There is no wrong guess. Scientists guess first, then test."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đoán thế nào cũng được. Nhà khoa học đoán trước rồi mới thử."
+          }
+        }
+      }
+    },
+    "lesson.experiment.required" : {
+      "comment" : "Tag on the grown-up box (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Required"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bắt buộc"
+          }
+        }
+      }
+    },
+    "lesson.experiment.step_a11y %lld %lld" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Step %1$lld of %2$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bước %1$lld trên %2$lld"
+          }
+        }
+      }
+    },
+    "lesson.experiment.step_back" : {
+      "comment" : "Experiment back (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Step before"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bước trước"
+          }
+        }
+      }
+    },
+    "lesson.experiment.step_caption %lld %lld" : {
+      "comment" : "Experiment step bar (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Step %1$lld/%2$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bước %1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "lesson.experiment.step_listen" : {
+      "comment" : "Experiment step speaker (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to this step"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe bước này"
+          }
+        }
+      }
+    },
+    "lesson.experiment.subtitle %lld" : {
+      "comment" : "Experiment header (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Home experiment · %lld minutes"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thí nghiệm tại nhà · %lld phút"
+          }
+        }
+      }
+    },
+    "lesson.experiment.tab.do" : {
+      "comment" : "Experiment folder tab (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 · Do it"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 · Làm · Do it"
+          }
+        }
+      }
+    },
+    "lesson.experiment.tab.explain" : {
+      "comment" : "Experiment folder tab (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Why it happens"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giải thích · Why"
+          }
+        }
+      }
+    },
+    "lesson.experiment.tab.observe" : {
+      "comment" : "Experiment folder tab (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4 · Observe"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "4 · Quan sát · Observe"
+          }
+        }
+      }
+    },
+    "lesson.experiment.tab.predict" : {
+      "comment" : "Experiment folder tab (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2 · Predict"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2 · Dự đoán · Predict"
+          }
+        }
+      }
+    },
+    "lesson.experiment.tab.prepare" : {
+      "comment" : "Experiment folder tab (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 · Get ready"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 · Chuẩn bị · Get ready"
+          }
+        }
+      }
+    },
+    "lesson.experiment.your_guess" : {
+      "comment" : "Prediction shown at Observe, not compared (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your guess"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em đã đoán · Your guess"
+          }
+        }
+      }
+    },
     "lesson.explorer.bubble_hint" : {
       "comment" : "Explorer: VoiceOver hint of the mascot's speech bubble, which replays what the mascot said (SK-040).",
       "extractionState" : "manual",
@@ -3925,6 +4465,330 @@
         }
       }
     },
+    "lesson.open.counter_a11y %lld" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open question, after %lld quiz questions"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câu mở, sau %lld câu Quiz"
+          }
+        }
+      }
+    },
+    "lesson.open.counter_caption" : {
+      "comment" : "Open question counter (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quiz · open question"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quiz · câu mở"
+          }
+        }
+      }
+    },
+    "lesson.open.feedback %lld %lld" : {
+      "comment" : "iPad feedback line (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You marked %1$lld of %2$lld ideas. Thinking is what counts!"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em đánh dấu %1$lld/%2$lld ý. Suy nghĩ là đã giỏi!"
+          }
+        }
+      }
+    },
+    "lesson.open.feedback_none" : {
+      "comment" : "iPad feedback line (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not thought of them yet? That is fine."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa nghĩ tới cũng không sao."
+          }
+        }
+      }
+    },
+    "lesson.open.hints" : {
+      "comment" : "Heading (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thinking hints"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gợi ý nghĩ"
+          }
+        }
+      }
+    },
+    "lesson.open.listen" : {
+      "comment" : "Speaker (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to the question"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe câu hỏi"
+          }
+        }
+      }
+    },
+    "lesson.open.next" : {
+      "comment" : "Main button (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp"
+          }
+        }
+      }
+    },
+    "lesson.open.next_a11y" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next, to the summary"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp, sang Tổng kết"
+          }
+        }
+      }
+    },
+    "lesson.open.placeholder" : {
+      "comment" : "iPad placeholder (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Think first, then open the model answer."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghĩ xong rồi mở câu trả lời mẫu."
+          }
+        }
+      }
+    },
+    "lesson.open.points_group" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ideas of the model answer"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Các ý của câu trả lời mẫu"
+          }
+        }
+      }
+    },
+    "lesson.open.points_title" : {
+      "comment" : "Heading over the ideas of the model answer (SK-101, designer lượt 3: shortened; VoiceOver reads each checkbox).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Which ideas did you think of?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em đã nghĩ tới ý nào?"
+          }
+        }
+      }
+    },
+    "lesson.open.reveal" : {
+      "comment" : "Main button (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See the model answer"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xem câu trả lời mẫu"
+          }
+        }
+      }
+    },
+    "lesson.open.sample_a11y" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model answer"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câu trả lời mẫu"
+          }
+        }
+      }
+    },
+    "lesson.open.sample_listen" : {
+      "comment" : "Speaker (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to the model answer"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe câu trả lời mẫu"
+          }
+        }
+      }
+    },
+    "lesson.open.sample_tab" : {
+      "comment" : "Folder tab (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model answer"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câu trả lời mẫu · Model answer"
+          }
+        }
+      }
+    },
+    "lesson.open.say_aloud" : {
+      "comment" : "Folded note (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Say your answer out loud to a grown-up."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nói to câu trả lời của em cho người lớn nghe."
+          }
+        }
+      }
+    },
+    "lesson.open.tab" : {
+      "comment" : "Folder tab (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open question · no marks"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câu hỏi mở · không chấm điểm"
+          }
+        }
+      }
+    },
+    "lesson.open.xp_a11y %lld" : {
+      "comment" : "VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld XP for thinking"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cộng %lld XP vì em đã suy nghĩ"
+          }
+        }
+      }
+    },
     "lesson.order.locked_a11y" : {
       "comment" : "SK-047: VoiceOver value of an order place whose card was right on the last try and stays locked.",
       "extractionState" : "manual",
@@ -4519,6 +5383,366 @@
         }
       }
     },
+    "lesson.read.done" : {
+      "comment" : "Đọc: leave the words page for the next step (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp"
+          }
+        }
+      }
+    },
+    "lesson.read.listen" : {
+      "comment" : "Đọc speaker (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to this paragraph"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe đoạn này"
+          }
+        }
+      }
+    },
+    "lesson.read.next_a11y %lld" : {
+      "comment" : "Đọc arrow VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read on, paragraph %lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đọc tiếp, đoạn %lld"
+          }
+        }
+      }
+    },
+    "lesson.read.next_stop_a11y" : {
+      "comment" : "Đọc arrow VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next: stop and think"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tiếp: dừng lại nghĩ"
+          }
+        }
+      }
+    },
+    "lesson.read.paragraph_a11y %lld %lld" : {
+      "comment" : "Đọc VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paragraph %1$lld of %2$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đoạn %1$lld trên %2$lld"
+          }
+        }
+      }
+    },
+    "lesson.read.paragraph_caption %lld %lld" : {
+      "comment" : "Đọc indicator caption (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paragraph %1$lld/%2$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đoạn %1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "lesson.read.paragraph_tab %lld %lld" : {
+      "comment" : "Đọc folder tab (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paragraph %1$lld/%2$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đoạn %1$lld/%2$lld · Paragraph %1$lld"
+          }
+        }
+      }
+    },
+    "lesson.read.prev" : {
+      "comment" : "Đọc back button (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page before"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trang trước"
+          }
+        }
+      }
+    },
+    "lesson.read.read_on" : {
+      "comment" : "Đọc: leave stop-and-think (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read on"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đọc tiếp"
+          }
+        }
+      }
+    },
+    "lesson.read.slip.close" : {
+      "comment" : "Word slip close (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close the meaning"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đóng nghĩa từ"
+          }
+        }
+      }
+    },
+    "lesson.read.slip.listen" : {
+      "comment" : "Word slip speaker (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to the word"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe từ"
+          }
+        }
+      }
+    },
+    "lesson.read.slip_a11y %@" : {
+      "comment" : "Word slip VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meaning of the word %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghĩa của từ %@"
+          }
+        }
+      }
+    },
+    "lesson.read.stop_a11y %lld" : {
+      "comment" : "Đọc indicator VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop and think, after paragraph %lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dừng lại nghĩ, sau đoạn %lld"
+          }
+        }
+      }
+    },
+    "lesson.read.stop_caption" : {
+      "comment" : "Đọc indicator caption (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop and think"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dừng lại nghĩ"
+          }
+        }
+      }
+    },
+    "lesson.read.stop_group" : {
+      "comment" : "VoiceOver: stop-and-think choices (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quick pick, no marks"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn nhanh, không chấm điểm"
+          }
+        }
+      }
+    },
+    "lesson.read.stop_note" : {
+      "comment" : "Stop-and-think note (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No marks here. Read on to check."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không chấm điểm. Đọc tiếp để kiểm tra nhé."
+          }
+        }
+      }
+    },
+    "lesson.read.stop_tab" : {
+      "comment" : "Đọc folder tab of the stop-and-think page (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop and think"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop and think · Dừng lại nghĩ"
+          }
+        }
+      }
+    },
+    "lesson.read.to_words" : {
+      "comment" : "Đọc: go to the words page (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New words"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ vựng"
+          }
+        }
+      }
+    },
+    "lesson.read.words_caption" : {
+      "comment" : "Đọc indicator caption (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New words"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Từ vựng"
+          }
+        }
+      }
+    },
+    "lesson.read.words_tab" : {
+      "comment" : "Đọc folder tab of the words page (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New words"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New words · Từ vựng"
+          }
+        }
+      }
+    },
     "lesson.recap.goal_a11y" : {
       "comment" : "SK-047 Tổng kết: VoiceOver label of the check seal before the lesson's \"I can…\".",
       "extractionState" : "manual",
@@ -4641,6 +5865,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Chưa đúng"
+          }
+        }
+      }
+    },
+    "lesson.recap.open_response %lld %lld" : {
+      "comment" : "Tổng kết line (SK-101), device only.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open question: you thought of %1$lld of %2$lld ideas."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câu hỏi mở: em nghĩ tới %1$lld/%2$lld ý."
           }
         }
       }
@@ -5161,6 +6403,132 @@
         }
       }
     },
+    "lesson.scientist.back" : {
+      "comment" : "Scientist header back button (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to the lesson list"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Về danh sách bài"
+          }
+        }
+      }
+    },
+    "lesson.scientist.checked" : {
+      "comment" : "Checkbox value (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ticked"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã đánh dấu"
+          }
+        }
+      }
+    },
+    "lesson.scientist.chosen" : {
+      "comment" : "A choice that is not scored, picked (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chosen"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã chọn"
+          }
+        }
+      }
+    },
+    "lesson.scientist.step_caption %lld %lld %@" : {
+      "comment" : "Scientist header (phone): caption beside the step squares (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "step %1$lld/%2$lld · %3$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bước %1$lld/%2$lld · %3$@"
+          }
+        }
+      }
+    },
+    "lesson.scientist.subtitle %@ %lld %lld" : {
+      "comment" : "Scientist header: topic and lesson number (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · Lesson %2$lld/%3$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ · Bài %2$lld/%3$lld"
+          }
+        }
+      }
+    },
+    "lesson.scientist.unchecked" : {
+      "comment" : "Checkbox value (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not ticked"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa đánh dấu"
+          }
+        }
+      }
+    },
+    "lesson.scientist.vi" : {
+      "comment" : "Scientist header VI toggle, VoiceOver (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vietnamese subtitles"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phụ đề tiếng Việt"
+          }
+        }
+      }
+    },
     "lesson.seal.correct" : {
       "comment" : "Seal on a right answer (upper case, short: 52pt square).",
       "extractionState" : "manual",
@@ -5175,6 +6543,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ĐÚNG"
+          }
+        }
+      }
+    },
+    "lesson.step.experiment" : {
+      "comment" : "Lesson step square label (SK-101, home experiment).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experiment"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thí nghiệm"
           }
         }
       }
@@ -5229,6 +6615,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Quiz"
+          }
+        }
+      }
+    },
+    "lesson.step.read" : {
+      "comment" : "Lesson step square label (SK-101, Scientist Đọc).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đọc"
           }
         }
       }
@@ -6577,6 +7981,24 @@
         }
       }
     },
+    "topic.lesson.experiment_saved" : {
+      "comment" : "Lesson list: the home experiment was put off (SK-101), on this device only.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experiment saved for later"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thí nghiệm để dành"
+          }
+        }
+      }
+    },
     "topic.lesson.next_a11y %lld %@ %lld" : {
       "comment" : "VoiceOver label of the topic's next lesson, not started yet (button): number, title, minutes (10/11).",
       "extractionState" : "manual",
@@ -7773,6 +9195,96 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Scientist"
+          }
+        }
+      }
+    },
+    "lesson.read.fact_tag" : {
+      "comment" : "Đọc, Scientist iPhone: the vàng hoè tag on the folder card tab row that opens the fun fact slip (SK-101 designer lượt 3).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Did you know?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em có biết?"
+          }
+        }
+      }
+    },
+    "lesson.read.fact_open_a11y" : {
+      "comment" : "VoiceOver label of the \"Did you know?\" tag (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Did you know? Open the fun fact"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em có biết? Mở điều thú vị"
+          }
+        }
+      }
+    },
+    "lesson.read.fact_listen" : {
+      "comment" : "Speaker of the fun fact slip (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to the fun fact"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe điều thú vị"
+          }
+        }
+      }
+    },
+    "lesson.read.fact_a11y %@" : {
+      "comment" : "Đọc, Scientist iPad: VoiceOver label of the \"Did you know?\" note under the paragraph; the fact from the content (SK-101). Scientist speaks to the child as \"em\".",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Did you know? %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em có biết? %@"
+          }
+        }
+      }
+    },
+    "lesson.read.fact_close" : {
+      "comment" : "Close button of the fun fact slip (SK-101).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close the fun fact"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đóng điều thú vị"
           }
         }
       }

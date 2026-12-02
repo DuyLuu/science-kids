@@ -117,6 +117,8 @@ import Testing
                 #expect(opening?.clips.map(\.text) == [session.lesson.keyPoints[0].en])
             case .reward:
                 #expect(opening == nil)
+            case .experiment, .openResponse:
+                Issue.record("SK-101 steps are Scientist only")
             }
         }
     }
@@ -219,7 +221,7 @@ import Testing
                 session.submit(rightTry(session.item(at: index, in: .quiz)!), for: session.item(at: index, in: .quiz)!, in: .quiz)
             case .learn:
                 for group in session.exploreBlock?.groups ?? [] { session.selectGroup(group.key) }
-            case .play, .recap, .reward:
+            case .play, .recap, .reward, .experiment, .openResponse:
                 break
             }
             session.advance()

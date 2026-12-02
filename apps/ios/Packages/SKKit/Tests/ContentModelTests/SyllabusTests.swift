@@ -27,7 +27,7 @@ import Testing
         #expect(syllabus.groups.map(\.topics.count) == [10, 14, 9])
         // SK-061 (20/11): Explorer has 64 lessons. SK-062 (Duy 20/11 and 22/11): Discoverer 14
         // topics, 97 lessons (was 17, 155). SK-100 (02/12): Scientist 9 topics, 65 lessons (was 16, 156).
-        #expect(syllabus.groups.map { $0.topics.reduce(0) { $0 + $1.lessons.count } } == [64, 97, 65], "content/syllabus.json 02/12 (SK-100)")
+        #expect(syllabus.groups.map { $0.topics.reduce(0) { $0 + $1.lessons.count } } == [64, 97, 67], "content/syllabus.json 02/12 (SK-100b: two microorganism lessons kept)")
         #expect(syllabus.groups.flatMap(\.topics).allSatisfy { $0.strand.isKnown })
     }
 
@@ -74,9 +74,13 @@ import Testing
             "evolution-and-inheritance", "climate-change-and-sustainability-non-statutory",
         ])
         #expect(scientist.map(\.oakYear) == [5, nil, nil, nil, 5, 6, nil, 6, 6])
-        #expect(scientist.map(\.lessons.count) == [8, 8, 7, 7, 8, 6, 7, 6, 8])
+        #expect(scientist.map(\.lessons.count) == [8, 8, 7, 7, 8, 8, 7, 6, 8], "SK-100b: #8 has 8 lessons")
         #expect(scientist.allSatisfy { $0.topicId != nil }, "every Scientist topic points at its _topic.md id")
-        #expect(scientist.allSatisfy { $0.lessons.allSatisfy { $0.lessonId == nil } }, "no Scientist lesson written yet")
+        // SK-101: the sample lesson (Scientist #1 lesson 4, *Why do we have seasons?*) is the only
+        // Scientist lesson written; every other slot is still empty.
+        let sample = UUID(uuidString: "1ab2572a-882b-4887-aaf0-35ad26c852c4")
+        #expect(scientist.first?.lessons.first { $0.number == 4 }?.lessonId == sample, "earth-sun-and-moon lesson 4 is the SK-101 sample")
+        #expect(scientist.flatMap(\.lessons).compactMap(\.lessonId) == [sample].compactMap { $0 }, "only the sample lesson has an id")
         let topic = try #require(syllabus.topics(for: .discoverer).first { $0.key == "rocks-and-soils" })
         let again = try JSONDecoder().decode(Syllabus.TopicEntry.self, from: JSONEncoder().encode(topic))
         #expect(again == topic)
@@ -89,7 +93,7 @@ import Testing
     /// SK-066 (23/11) wrote #8 *Đại dương*: 8 lessons, all with ids (53 for #1–#8, 117 in the syllabus).
     /// SK-067 (24/11) wrote #9 *Nước đổi dạng*: 7 lessons, all with ids (60 for #1–#9, 124 in the syllabus).
     /// SK-068 (25/11) wrote #10 *Sông, hồ và vòng tuần hoàn nước*: 7 lessons, all with ids (67 for
-    /// #1–#10, 131 in the syllabus).
+    /// #1–#10, 131 in the syllabus; 132 with the SK-101 Scientist sample).
     /// Ăn uống lành mạnh left the syllabus: no slot points at its ids.
     @Test func rocksAndSoilsCarriesTheWrittenLessons() throws {
         let topics = try Self.syllabus().topics(for: .discoverer)
@@ -163,7 +167,7 @@ import Testing
         #expect(rivers.lessons.first { $0.number == 6 }?.title.en == "The water cycle")
         #expect(topics.prefix(10).flatMap(\.lessons).compactMap(\.lessonId).count == 67)
         #expect(topics.dropFirst(10).allSatisfy { $0.lessons.allSatisfy { $0.lessonId == nil } }, "#11–#14 not written yet")
-        #expect(try Self.syllabus().groups.flatMap(\.topics).flatMap(\.lessons).compactMap(\.lessonId).count == 131, "64 Explorer + 67 Discoverer")
+        #expect(try Self.syllabus().groups.flatMap(\.topics).flatMap(\.lessons).compactMap(\.lessonId).count == 132, "64 Explorer + 67 Discoverer + the Scientist sample (SK-101)")
         // Ăn uống lành mạnh (topic d3a514ef…, lessons 4b11eb40…, 23603940…) is archived (SK-062).
         let gone = ["d3a514ef-02cd-4386-a358-f01e425a10f8", "4b11eb40-9a47-4e5e-b4b5-bea60264ded3", "23603940-87a2-435b-bf7d-c6c18f79e349"]
             .compactMap { UUID(uuidString: $0) }

@@ -236,6 +236,25 @@
         "warmup_results": []
       },
       "expected": { "error": "invalid_results" }
+    },
+    {
+      "id": "lesson-score-012",
+      "description": "SK-101: câu hỏi mở (sau 6 câu Quiz) không phải câu quiz. App gửi nhầm nó vào quiz_results (7 phần tử) thì score_lesson trả invalid_results: điểm, sao và ngưỡng chỉ tính trên 6 câu quiz.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "input": {
+        "quiz_results": [
+          { "item_id": "q1", "points": 1, "final_correct": true },
+          { "item_id": "q2", "points": 1, "final_correct": true },
+          { "item_id": "q3", "points": 1, "final_correct": true },
+          { "item_id": "q4", "points": 1, "final_correct": true },
+          { "item_id": "q5", "points": 1, "final_correct": true },
+          { "item_id": "q6", "points": 1, "final_correct": true },
+          { "item_id": "open", "points": 1, "final_correct": true }
+        ],
+        "warmup_results": []
+      },
+      "expected": { "error": "invalid_results" }
     }
   ]
 }

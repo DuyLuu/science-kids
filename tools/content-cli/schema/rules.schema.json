@@ -42,6 +42,8 @@
         "xp_lesson_complete": { "description": "XP khi hoàn thành bài", "$ref": "#/$defs/Xp" },
         "xp_game_complete": { "description": "XP khi xong mini-game", "$ref": "#/$defs/Xp" },
         "xp_mastery_review": { "description": "XP khi ôn lại đạt thành thạo (⭐⭐⭐)", "$ref": "#/$defs/Xp" },
+        "xp_open_response": { "description": "SK-101: XP nỗ lực cố định khi bé xem câu trả lời mẫu của câu hỏi mở (lesson.open_response), không phụ thuộc số ý tự đánh dấu, không vào sao (test vector lesson-xp). Tuỳ chọn: thiếu khoá = 0 (app cũ bỏ qua khoá này). Scientist 10, cùng thang xp_game_complete", "$ref": "#/$defs/Xp" },
+        "xp_experiment": { "description": "SK-101 (pm Q2, 02/12): XP nỗ lực cố định khi bé làm thí nghiệm tại nhà (lesson.experiment) tới bước Giải thích (đã chọn Quan sát); bấm Làm sau thì 0, không mất sao; không vào sao, không phụ thuộc điểm quiz (test vector lesson-xp). Tuỳ chọn: thiếu khoá = 0. Scientist 10, cùng thang xp_open_response", "$ref": "#/$defs/Xp" },
         "play_mode": {
           "description": "SK-071 bước 2: cách app mở giỏ của sort_into_groups. one_group_at_a_time = mỗi lúc một giỏ nhận thẻ, giỏ đủ thẻ thì đóng, giỏ kế mở (Explorer); all_at_once = mọi giỏ nhận thẻ cùng lúc (Discoverer, SK-079 Quyết định 1). Thiếu khoá = all_at_once (app cũ chưa đọc khoá này cũng chơi kiểu cùng lúc). Đặt ở cấp nhóm tuổi, không ở authoring, vì app đọc (rules.<nhóm> của manifest, như max_tries_by_format) và engine nhận qua rules.play_mode (test vector truyền rules); nội dung bài không có trường này",
           "enum": ["one_group_at_a_time", "all_at_once"]
@@ -202,15 +204,81 @@
           "type": "integer",
           "minimum": 1
         },
+        "read_passage": { "$ref": "#/$defs/ReadPassageRules" },
+        "home_experiment": { "$ref": "#/$defs/HomeExperimentRules" },
+        "open_response": { "$ref": "#/$defs/OpenResponseRules" },
         "vocab_item_uses_lesson_word": {
           "description": "SK-047 (đề xuất quiz 4.6, 4.7): true = câu Từ mới phải dùng một từ trong vocab của bài, thiếu thì cảnh báo vocab_item_uses_lesson_word. Đợt 1: câu Từ mới là mọi fill_blank_bank ở Quiz, đạt khi ít nhất một từ trong answers có label.en trùng term.en của một từ vựng tier core, từ mới của bài (không phân biệt hoa thường, nhận biến thể -s, -es, -ed, -ing). Đợt 2 thêm câu có skill vocab. Thiếu khoá = false",
           "type": "boolean"
         }
       }
     },
+    "ReadPassageRules": {
+      "description": "SK-101 (D3, pm chốt 02/12): Đọc read_passage. Có khoá = nhóm này đọc bằng read_passage: mỗi bài đúng 1 (lỗi read_passage_count); thiếu khoá mà bài có read_passage thì cảnh báo lesson_block_age_group. Số từ EN đếm như age_words_en. Mức: read_paragraph_count, read_words_total, read_paragraph_words là lỗi; read_paragraph_chars, read_stop_words, read_fact_count là cảnh báo",
+      "type": "object",
+      "required": ["paragraph_count", "words_total", "paragraph_max_words", "stop_question_max_words", "stop_option_max_words", "max_facts"],
+      "additionalProperties": false,
+      "properties": {
+        "paragraph_count": { "description": "[min, max] số đoạn (#### paragraph)", "$ref": "#/$defs/Range" },
+        "words_total": { "description": "[min, max] tổng số từ EN của các đoạn", "$ref": "#/$defs/Range" },
+        "paragraph_max_words": { "description": "Số từ EN tối đa một đoạn (vừa màn iPhone 16 khi bật VI)", "type": "integer", "minimum": 1 },
+        "stop_question_max_words": { "description": "Số từ EN tối đa câu Dừng lại nghĩ", "type": "integer", "minimum": 1 },
+        "stop_option_max_words": { "description": "Số từ EN tối đa một lựa chọn Dừng lại nghĩ", "type": "integer", "minimum": 1 },
+        "max_facts": { "description": "Số đoạn tối đa có fact (Did you know?) trong một bài", "type": "integer", "minimum": 0 },
+        "paragraph_max_chars": {
+          "description": "SK-101 (designer lượt 3, 02/12): số ký tự tối đa một đoạn, EN và VI riêng (đếm ký tự Unicode sau NFC, kể cả dấu cách và dấu câu; bỏ dấu ** và {key} của từ in đậm). Vượt thì cảnh báo read_paragraph_chars: giới hạn từ chưa đủ, chữ dài theo ký tự mới làm đoạn tràn màn iPhone khi bật VI. Thiếu khoá = không kiểm",
+          "type": "object",
+          "required": ["en", "vi"],
+          "additionalProperties": false,
+          "properties": { "en": { "type": "integer", "minimum": 1 }, "vi": { "type": "integer", "minimum": 1 } }
+        }
+      }
+    },
+    "HomeExperimentRules": {
+      "description": "SK-101: Thí nghiệm tại nhà home_experiment (lesson.experiment). Có khoá = nhóm này có thí nghiệm; thiếu khoá mà bài có thì cảnh báo lesson_block_age_group. Mức: experiment_material_banned là lỗi; experiment_words, experiment_material_count, experiment_material_unknown, experiment_material_label, experiment_topic_count là cảnh báo",
+      "type": "object",
+      "required": ["goal_max_words", "step_max_words", "explanation_max_words", "material_count_ok", "per_topic_min", "per_topic_max_share", "material_ids", "banned", "banned_exceptions"],
+      "additionalProperties": false,
+      "properties": {
+        "goal_max_words": { "type": "integer", "minimum": 1 },
+        "step_max_words": { "description": "Số từ EN tối đa một bước (text, cả adult)", "type": "integer", "minimum": 1 },
+        "explanation_max_words": { "type": "integer", "minimum": 1 },
+        "material_count_ok": { "description": "Số món đồ dùng vừa một hàng iPhone; nhiều hơn (tới 6 của content schema) thì cảnh báo experiment_material_count", "type": "integer", "minimum": 1 },
+        "per_topic_min": { "description": "Số bài tối thiểu có thí nghiệm trong một chủ đề (cảnh báo experiment_topic_count)", "type": "integer", "minimum": 0 },
+        "per_topic_max_share": { "description": "Tỉ lệ tối đa số bài có thí nghiệm: tối đa max(per_topic_min, floor(tỉ lệ × số bài))", "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+        "material_ids": { "description": "Thư viện icon đồ dùng (giấy cắt, designer vẽ một lần, D4). material_id không có ở đây thì cảnh báo experiment_material_unknown", "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z][a-z0-9_]{0,39}$" } },
+        "banned": { "description": "Chữ cấm (lửa, dao, điện lưới, hoá chất…) trong label đồ dùng, material_id và chữ của bước, so cả từ, không phân biệt hoa thường; có thì lỗi experiment_material_banned", "$ref": "#/$defs/BilingualWords" },
+        "banned_exceptions": { "description": "Cụm chứa chữ cấm mà không nguy hiểm (núi lửa, cồn cát): bỏ khỏi chữ trước khi so", "$ref": "#/$defs/BilingualWords" },
+        "material_label_requires": {
+          "description": "SK-101 (pm chốt lượt 2, 02/12): material_id → chữ nhãn đồ dùng phải có (mỗi thứ tiếng ít nhất một chữ trong danh sách, so cả từ, không phân biệt hoa thường). glass_jar: nhãn ghi 'lọ (nhựa hoặc thuỷ tinh)', ưu tiên nhựa. Thiếu thì cảnh báo experiment_material_label. Thiếu khoá = không kiểm",
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/BilingualWords" }
+        }
+      }
+    },
+    "OpenResponseRules": {
+      "description": "SK-101: câu hỏi mở open_response (lesson.open_response). Có khoá = mỗi bài đúng 1 (lỗi open_response_count); thiếu khoá mà bài có thì cảnh báo lesson_block_age_group. open_response_words (prompt, câu mẫu) là lỗi; open_response_point_words là cảnh báo",
+      "type": "object",
+      "required": ["prompt_max_words", "sample_max_words", "point_max_words"],
+      "additionalProperties": false,
+      "properties": {
+        "prompt_max_words": { "type": "integer", "minimum": 1 },
+        "sample_max_words": { "type": "integer", "minimum": 1 },
+        "point_max_words": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "BilingualWords": {
+      "type": "object",
+      "required": ["en", "vi"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+        "vi": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } }
+      }
+    },
     "ImageSlot": {
-      "description": "Chỗ đặt hình trong Khởi động và Quiz: question = trường image của chính câu, mọi format; choice_option = mọi lựa chọn của single_choice, multi_choice (không gồm picture_bar_chart: bé chạm cột, lựa chọn không có hình, SK-043); sequence_item = mọi thẻ của order_sequence; true_false = trường image của chính câu true_false; bank_word = mọi thẻ từ trong bank của fill_blank_bank. tray_item (món build_tray) bỏ ở SK-078; ảnh giỏ sort_into_groups kiểm bằng sort_image_required. arrange_card (SK-080) = mọi thẻ của arrange_board, ở Quiz và ở Chơi",
-      "enum": ["question", "choice_option", "sequence_item", "true_false", "bank_word", "arrange_card"]
+      "description": "Chỗ đặt hình trong Khởi động và Quiz: question = trường image của chính câu, mọi format; choice_option = mọi lựa chọn của single_choice, multi_choice (không gồm picture_bar_chart: bé chạm cột, lựa chọn không có hình, SK-043); sequence_item = mọi thẻ của order_sequence; true_false = trường image của chính câu true_false; bank_word = mọi thẻ từ trong bank của fill_blank_bank. tray_item (món build_tray) bỏ ở SK-078; ảnh giỏ sort_into_groups kiểm bằng sort_image_required. arrange_card (SK-080) = mọi thẻ của arrange_board, ở Quiz và ở Chơi. SK-101: read_paragraph = mọi đoạn của read_passage; read_choice = lựa chọn Dừng lại nghĩ; experiment_choice = lựa chọn Dự đoán, Quan sát; experiment_step = bước thí nghiệm; open_question = hình câu hỏi mở",
+      "enum": ["question", "choice_option", "sequence_item", "true_false", "bank_word", "arrange_card", "read_paragraph", "read_choice", "experiment_choice", "experiment_step", "open_question"]
     },
     "FormatList": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/QuizFormat" } },
     "QuizFormat": {

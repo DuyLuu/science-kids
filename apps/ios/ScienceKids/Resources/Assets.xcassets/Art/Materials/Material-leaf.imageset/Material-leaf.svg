@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · leaf · lá xanh hai nửa sáng tối, gân lá (leaf / chiếc lá). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#557230"><path d="M5 60 L13 51.6 L14.6 53.2 L6.6 61.4 Z"/></g>
+  <g fill="#6F8F3E"><path d="M11 53 C 10 30, 26 10, 57 7 C 58 36, 38 55, 11 53 Z"/></g>
+  <g fill="#557230"><path d="M11 53 C 30 43, 45 27, 57 7 C 58 36, 38 55, 11 53 Z"/></g>
+  <g fill="#A9BF6E"><path d="M12 52 C 30 42, 44 27, 56 8.6 L57 9.4 C 46 28, 32 44, 13 53.6 Z"/><path d="M24 45.6 C 22 38, 23 32, 26 27 L27.4 27.6 C 24.6 32.6, 24 38, 25.6 45 Z"/><path d="M35 37.6 C 34 31, 35 25, 38 20 L39.4 20.6 C 36.6 25.6, 35.8 31, 36.6 37 Z"/></g>
+</svg>

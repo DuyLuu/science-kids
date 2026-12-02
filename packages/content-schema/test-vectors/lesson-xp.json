@@ -1,0 +1,212 @@
+{
+  "$schema": "./vector.schema.json",
+  "suite": "lesson-xp",
+  "version": 1,
+  "source": "technical-plan.md B4.4 (XP: xp_per_correct × điểm quiz, xp_game_complete, xp_lesson_complete); SK-101 D6 (câu hỏi mở không chấm, không vào sao, XP nỗ lực cố định rules.xp_open_response); SK-101 pm Q2 (XP nỗ lực thí nghiệm rules.xp_experiment)",
+  "function": "compute_xp(score, game_completed, open_response, experiment_done, rules) -> {correct, game_complete, lesson_complete, open_response, experiment, total} | {error}",
+  "platforms": ["app"],
+  "notes": [
+    "score là output của score_lesson ({correct, max, completed}); câu hỏi mở KHÔNG nằm trong quiz_results nên không đổi điểm, sao và ngưỡng (lesson-score-012).",
+    "open_response là null khi bài không có câu hỏi mở; có thì {revealed, points_checked, points_total}: revealed = bé đã chạm Xem câu trả lời mẫu; points_checked = số ý bé tự đánh dấu (chỉ giữ trên máy, không gửi server, không lưu chữ, ảnh, âm của bé).",
+    "XP câu mở = rules.xp_open_response (thiếu khoá = 0) khi revealed, không phụ thuộc points_checked. Các khoá xp_* không có trong default_rules nên mọi case ghi trong rules của chính nó.",
+    "Lỗi invalid_open_response: revealed khi quiz chưa đủ 6 câu, hoặc points_checked ngoài 0 … points_total.",
+    "SK-101 pm Q2 (02/12, dev lượt 2): experiment_done = bé làm thí nghiệm tại nhà tới bước Giải thích (đã chọn Quan sát); 'Làm sau' hoặc bài không có thí nghiệm = false. XP thí nghiệm = rules.xp_experiment (thiếu khoá = 0) khi experiment_done, không phụ thuộc điểm quiz (thí nghiệm đứng trước Quiz, bé thoát trước Quiz vẫn giữ). Không vào sao. Case 001–010 thêm experiment_done false và experiment 0, nghĩa không đổi."
+  ],
+  "default_rules": {
+    "max_tries": 2,
+    "partial_order_min": null,
+    "pass_threshold": { "num": 5, "den": 6 },
+    "mastery_gap_days": 1,
+    "rest_days_per_week": 1,
+    "warmup": {
+      "min": 2,
+      "max": 3,
+      "week": { "target": 7, "min": 5, "max": 10 },
+      "month": { "target": 30, "min": 21, "max": 45 },
+      "exclude_dok": [3]
+    }
+  },
+  "cases": [
+    {
+      "id": "lesson-xp-001",
+      "description": "Bài Scientist đủ 6/6, xong Chơi, bé xem câu trả lời mẫu của câu hỏi mở và đánh dấu cả 3 ý → 60 + 10 + 20 + 10 = 100 XP (xp_open_response cố định).",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10 },
+      "input": {
+        "score": { "correct": 6, "max": 6, "completed": true },
+        "game_completed": true,
+        "open_response": { "revealed": true, "points_checked": 3, "points_total": 3 },
+        "experiment_done": false
+      },
+      "expected": { "correct": 60, "game_complete": 10, "lesson_complete": 20, "open_response": 10, "experiment": 0, "total": 100 }
+    },
+    {
+      "id": "lesson-xp-002",
+      "description": "Giống case 001 nhưng bé không đánh dấu ý nào: XP câu mở vẫn là 10, vì đây là XP nỗ lực, không chấm số ý (SK-101 D6, PM chốt 02/12).",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10 },
+      "input": {
+        "score": { "correct": 6, "max": 6, "completed": true },
+        "game_completed": true,
+        "open_response": { "revealed": true, "points_checked": 0, "points_total": 3 },
+        "experiment_done": false
+      },
+      "expected": { "correct": 60, "game_complete": 10, "lesson_complete": 20, "open_response": 10, "experiment": 0, "total": 100 }
+    },
+    {
+      "id": "lesson-xp-003",
+      "description": "Quiz 4/6, không xong Chơi, câu mở xem mẫu và đánh dấu 1/2 ý → correct 40, lesson 20, open 10; câu mở không thêm điểm quiz nên sao vẫn tính trên 4/6.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10 },
+      "input": {
+        "score": { "correct": 4, "max": 6, "completed": true },
+        "game_completed": false,
+        "open_response": { "revealed": true, "points_checked": 1, "points_total": 2 },
+        "experiment_done": false
+      },
+      "expected": { "correct": 40, "game_complete": 0, "lesson_complete": 20, "open_response": 10, "experiment": 0, "total": 70 }
+    },
+    {
+      "id": "lesson-xp-004",
+      "description": "Bé thoát ở câu hỏi mở trước khi chạm Xem câu trả lời mẫu: bài vẫn xong (đủ 6 câu quiz) nhưng câu mở 0 XP.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10 },
+      "input": {
+        "score": { "correct": 5, "max": 6, "completed": true },
+        "game_completed": true,
+        "open_response": { "revealed": false, "points_checked": 0, "points_total": 3 },
+        "experiment_done": false
+      },
+      "expected": { "correct": 50, "game_complete": 10, "lesson_complete": 20, "open_response": 0, "experiment": 0, "total": 80 }
+    },
+    {
+      "id": "lesson-xp-005",
+      "description": "Bài Discoverer không có câu hỏi mở (open_response null), rules không có xp_open_response → XP như trước SK-101: 60 + 10 + 20.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10 },
+      "input": { "score": { "correct": 6, "max": 6, "completed": true }, "game_completed": true, "open_response": null, "experiment_done": false },
+      "expected": { "correct": 60, "game_complete": 10, "lesson_complete": 20, "open_response": 0, "experiment": 0, "total": 90 }
+    },
+    {
+      "id": "lesson-xp-006",
+      "description": "Bài có câu mở nhưng rules cũ thiếu khoá xp_open_response (app cũ, gói cũ): thiếu khoá thì coi là 0, không lỗi.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10 },
+      "input": {
+        "score": { "correct": 6, "max": 6, "completed": true },
+        "game_completed": true,
+        "open_response": { "revealed": true, "points_checked": 2, "points_total": 3 },
+        "experiment_done": false
+      },
+      "expected": { "correct": 60, "game_complete": 10, "lesson_complete": 20, "open_response": 0, "experiment": 0, "total": 90 }
+    },
+    {
+      "id": "lesson-xp-007",
+      "description": "Bé dừng ở câu quiz 4 (3 câu đúng, chưa đủ 6 câu) và chưa tới câu mở: correct 30, không có XP hoàn thành bài, câu mở null.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10 },
+      "input": { "score": { "correct": 3, "max": 6, "completed": false }, "game_completed": false, "open_response": null, "experiment_done": false },
+      "expected": { "correct": 30, "game_complete": 0, "lesson_complete": 0, "open_response": 0, "experiment": 0, "total": 30 }
+    },
+    {
+      "id": "lesson-xp-008",
+      "description": "Câu mở báo đã xem mẫu trong khi quiz chưa đủ 6 câu: câu mở chỉ hiện sau câu 6 nên đây là đầu vào sai → lỗi invalid_open_response.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10 },
+      "input": {
+        "score": { "correct": 3, "max": 6, "completed": false },
+        "game_completed": false,
+        "open_response": { "revealed": true, "points_checked": 1, "points_total": 2 },
+        "experiment_done": false
+      },
+      "expected": { "error": "invalid_open_response" }
+    },
+    {
+      "id": "lesson-xp-009",
+      "description": "Số ý đánh dấu (3) lớn hơn số ý của câu mở (2) → lỗi invalid_open_response; app chỉ giữ con số này trên máy để Tổng kết.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10 },
+      "input": {
+        "score": { "correct": 6, "max": 6, "completed": true },
+        "game_completed": true,
+        "open_response": { "revealed": true, "points_checked": 3, "points_total": 2 },
+        "experiment_done": false
+      },
+      "expected": { "error": "invalid_open_response" }
+    },
+    {
+      "id": "lesson-xp-010",
+      "description": "Giá trị XP câu mở đọc từ rules, không viết cứng: xp_open_response 15 thì câu mở cho 15 (rules.json hiện là 10).",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 15 },
+      "input": {
+        "score": { "correct": 6, "max": 6, "completed": true },
+        "game_completed": true,
+        "open_response": { "revealed": true, "points_checked": 2, "points_total": 2 },
+        "experiment_done": false
+      },
+      "expected": { "correct": 60, "game_complete": 10, "lesson_complete": 20, "open_response": 15, "experiment": 0, "total": 105 }
+    },
+    {
+      "id": "lesson-xp-011",
+      "description": "Bài Scientist đủ đường: thí nghiệm tới Giải thích, 6/6, xong Chơi, xem câu trả lời mẫu → 60 + 10 + 20 + 10 + 10 = 110 XP (xp_experiment cố định, pm Q2 02/12).",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10, "xp_experiment": 10 },
+      "input": {
+        "score": { "correct": 6, "max": 6, "completed": true },
+        "game_completed": true,
+        "open_response": { "revealed": true, "points_checked": 2, "points_total": 3 },
+        "experiment_done": true
+      },
+      "expected": { "correct": 60, "game_complete": 10, "lesson_complete": 20, "open_response": 10, "experiment": 10, "total": 110 }
+    },
+    {
+      "id": "lesson-xp-012",
+      "description": "Như case 011 nhưng bé bấm \"Làm sau\" ở thí nghiệm: thí nghiệm 0 XP, các phần khác không đổi (không mất sao, không mất XP nào khác).",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10, "xp_experiment": 10 },
+      "input": {
+        "score": { "correct": 6, "max": 6, "completed": true },
+        "game_completed": true,
+        "open_response": { "revealed": true, "points_checked": 2, "points_total": 3 },
+        "experiment_done": false
+      },
+      "expected": { "correct": 60, "game_complete": 10, "lesson_complete": 20, "open_response": 10, "experiment": 0, "total": 100 }
+    },
+    {
+      "id": "lesson-xp-013",
+      "description": "Bé làm thí nghiệm tới Giải thích rồi thoát trước Quiz (0 câu, chưa xong bài, chưa tới câu mở): thí nghiệm đứng trước Quiz nên vẫn giữ xp_experiment; không có XP hoàn thành bài.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10, "xp_experiment": 10 },
+      "input": { "score": { "correct": 0, "max": 6, "completed": false }, "game_completed": true, "open_response": null, "experiment_done": true },
+      "expected": { "correct": 0, "game_complete": 10, "lesson_complete": 0, "open_response": 0, "experiment": 10, "total": 20 }
+    },
+    {
+      "id": "lesson-xp-014",
+      "description": "Bé làm xong thí nghiệm nhưng rules (gói cũ) thiếu khoá xp_experiment: thiếu khoá thì coi là 0, không lỗi.",
+      "status": "confirmed",
+      "source": "SK-101",
+      "rules": { "xp_per_correct": 10, "xp_lesson_complete": 20, "xp_game_complete": 10, "xp_open_response": 10 },
+      "input": {
+        "score": { "correct": 5, "max": 6, "completed": true },
+        "game_completed": false,
+        "open_response": { "revealed": true, "points_checked": 1, "points_total": 2 },
+        "experiment_done": true
+      },
+      "expected": { "correct": 50, "game_complete": 0, "lesson_complete": 20, "open_response": 10, "experiment": 0, "total": 80 }
+    }
+  ]
+}

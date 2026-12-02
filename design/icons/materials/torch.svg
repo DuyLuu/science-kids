@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · torch · đèn pin chạy pin thân chàm, chùm sáng vàng nhạt (torch (battery) / đèn pin). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#F0C873"><path d="M41 22 L62 6 V40 L45 33 Z"/></g>
+  <g fill="#2E4A6E"><rect x="3" y="27" width="30" height="13" rx="3" transform="rotate(-22 32 30)"/></g>
+  <g fill="#24395A"><path d="M31 23 L43 18 L48 33 L35 36 Z"/></g>
+  <g fill="#E2A52A"><path d="M43 18 L46 17 L51 32 L48 33 Z"/></g>
+  <g fill="#E2A52A"><rect x="14" y="27" width="7" height="3.4" rx="1.2" transform="rotate(-22 32 30)"/></g>
+  <g fill="#24395A"><rect x="5" y="36.2" width="24" height="1.6" transform="rotate(-22 32 30)"/></g>
+</svg>

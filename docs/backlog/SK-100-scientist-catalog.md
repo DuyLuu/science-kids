@@ -1,6 +1,6 @@
 # SK-100 · Danh mục Scientist 9 chủ đề / 65 bài
 
-Trạng thái: todo · Ngày: 2026-12-01 · Phụ trách: content-editor (tên bài EN/VI, `_topic.md` khung), dev (danh mục trong content-cli/schema, test đếm), ios-dev (test đếm, chặng bản đồ Scientist), designer (icon chủ đề), pm (`syllabus.md` mục 5) · Tester: tester
+Trạng thái: done `e8b2066` (02/12, pm nghiệm thu theo tester: validate 0 lỗi, 65/65 tên khớp, iOS 644/645 với 1 đỏ có sẵn ngoài ticket ở `LessonCoversTests`; còn: #8 chờ Duy `cho-duy.md` 12, ảnh bản đồ Scientist cỡ thật chưa chụp) · Ngày: 2026-12-01 · Phụ trách: content-editor (tên bài EN/VI, `_topic.md` khung), dev (danh mục trong content-cli/schema, test đếm), ios-dev (test đếm, chặng bản đồ Scientist), designer (icon chủ đề), pm (`syllabus.md` mục 5) · Tester: tester
 Nguồn: Duy 01/12 (đích "xong hết topics và lessons ở cả 3 category"); `syllabus.md` mục 5 (9 chủ đề, 65 bài, "đề xuất, chờ Duy chốt"); `docs/syllabus-review-2026-11-18.md` mục 4.3 (danh sách bài); SK-062 (mẫu đổi danh mục Discoverer); SK-064 (chặng bản đồ: Scientist 4).
 
 ## Mục tiêu
@@ -19,6 +19,7 @@ Danh mục Scientist trong repo khớp `syllabus.md` mục 5, mỗi bài có tê
 
 ## Phụ thuộc · Quyết định đã ghi · Câu hỏi còn mở
 - Quyết định PM 01/12: lấy danh mục mục 5 làm phạm vi (Duy giao làm hết; `cho-duy.md` mục 10 để Duy đổi).
+- **Duy 02/12 (trả lời `cho-duy.md` mục 12): "Giữ cả 2"**, tức phương án (c): chủ đề mã #8 *Đa dạng sự sống* giữ cả hai lesson Oak bắt buộc về vi sinh vật (*Why we group and classify living things* lesson 4, 5), thành **8 bài**. Scientist 9 chủ đề / **67 bài**, cả app 33 / **228**. Hai bài mới viết theo G1–G5: kiến thức chung về tự nhiên (vi sinh vật là gì, ở đâu, vai trò trong tự nhiên như phân huỷ, lên men), **không thành bài an toàn hay vệ sinh**. #8 soạn theo thứ tự học bình thường (thứ tự 6), bỏ ghi chú "soạn cuối". Việc kéo theo: content-editor thêm 2 bài vào `_topic.md`; dev sửa `syllabus.json` + test đếm; ios-dev sửa test đếm Swift; pm sửa `syllabus.md` mục 5, 7 (đã sửa 02/12).
 
 ## Kết quả content-editor (01/12)
 
@@ -95,6 +96,17 @@ Tên giữ nhưng phải đổi góc khi soạn (G4, Discoverer đã dạy mức
 4. `_topic.md` có `## Lộ trình` chỉ gồm dòng `>`, không có `###`: nhờ phiên chính chạy `validate content/scientist` (sau khi dev xong pipeline) xem có báo gì ngoài `md_id_missing`.
 5. `content/rules.json` đã có khối `scientist` nhưng format bài chưa chốt (SK-101); chưa soạn bài nào nên chưa đụng.
 
+## Kết quả content-editor lượt 2 (02/12, sau Duy "Giữ cả 2")
+
+> Nháp AI, chưa duyệt. Chỉ sửa `content/scientist/da-dang-su-song/_topic.md`; không chạy `content-cli`, không commit.
+
+- **Danh sách bài (8)**: 1 Vì sao xếp nhóm · 2 Có xương sống · 3 Không xương sống · 4 Xếp nhóm thực vật · **5 `05-vi-sinh-vat` Microorganisms: tiny living things / Vi sinh vật: những sinh vật tí hon** (Oak lesson 4 *Micro-organisms are living things*, bắt buộc) · **6 `06-xep-nhom-vi-sinh-vat` Grouping microorganisms / Xếp nhóm vi sinh vật** (Oak lesson 5 *Grouping micro-organisms*, bắt buộc) · 7 `07-khoa-phan-loai` (trước là 5) · 8 `08-tim-loai-moi` (trước là 6, capstone). Thứ tự Oak của unit giữ: lesson 1 → 2 → 3 → 4 → 5 → 13; khoá phân loại (unit Y4) đặt sau hai bài vi sinh vật để dùng cho mọi nhóm đã học.
+- **Nội dung hai bài mới theo G1–G5:** vi sinh vật là sinh vật sống (bảy dấu hiệu sự sống), nhỏ tới mức phải dùng kính hiển vi mới thấy, có ở khắp nơi; ba nhóm vi khuẩn, nấm tí hon (nấm men, nấm mốc), tảo tí hon; việc trong tự nhiên (phân huỷ lá rụng, bột bánh mì nở, sữa chua, tảo làm ra ô-xi); "một số gây bệnh" ở mức sinh học. Ghi rõ trong `## Lộ trình`: không rửa tay, không vệ sinh, không bảo quản thức ăn, không thuốc; virus không dạy. Bài 6 đào sâu Discoverer *Đá và đất* bài 10 ("những sinh vật rất nhỏ" làm lá mục, nay gọi tên).
+- **Lệch Oak:** bỏ dòng "bỏ lesson bắt buộc 4, 5, gửi pm"; nay chỉ bỏ lesson không bắt buộc 6–11 (thí nghiệm thức ăn, men; 5Rs; vi sinh vật giúp con người, ý tự nhiên đã vào bài 6) và lesson bắt buộc 12 *Carl Linnaeus* (G2, ý tên hai phần vào bài 8). Số lesson theo danh sách 13 lesson ở `syllabus-lessons.md` mục 13 (bản cũ của `_topic.md` đánh số lệch).
+- **Misconceptions ứng viên** thêm: "vi sinh vật nhỏ quá nên không phải sinh vật sống" (bài 5), "vi sinh vật nào cũng gây bệnh" (bài 6); "nấm là cây" nay có chỗ nhắc ở bài 6. **Chấm Mức** giữ 12 điểm, Mức 4 (thêm từ microorganism, bacteria, microscope, decompose; lý do ghi trong file).
+- `content/scientist/` không còn ghi chú "soạn #8 cuối / chờ Duy" (chỉ có ở dòng Lệch Oak cũ, đã thay). Frontmatter, `id`, `order: 6`, `prerequisites` không đổi.
+- **Tổng Scientist: 67 bài** (8·8·7·7·8·8·7·6·8 theo thứ tự học), cả app 228.
+
 ## Kết quả dev (02/12)
 
 > Chỉ sửa `content/syllabus.json`, `packages/content-schema` (test, README), `tools/content-cli` (test, README) và dòng `id:` của 9 `_topic.md` (lệnh `ids`). Không chạy `build`/`tts`, không commit.
@@ -139,6 +151,42 @@ Tổng app: **33 chủ đề / 226 bài** (Explorer 10/64, Discoverer 14/97, Sci
 - **designer:** thiếu icon cho 4 key mới (`design/icons/topics/<key>.svg`); 11 icon Scientist cũ không còn key (`new-water-air`, `new-space`, `new-fungi`, `properties-changes-and-separating-materials`, `forces-including-simple-machines`, `reproduction-and-life-cycles-plants`, `human-development`, `the-human-circulatory-system`, `changing-circuits`, `keeping-healthy`, `light-and-how-it-travels`) chuyển `_retired/` như SK-062 (kiểm trước không key nào khác dùng).
 - **pm:** `syllabus.md` mục 5 (cột thứ tự học, câu "tên bài theo `_topic.md`").
 
+## Kết quả dev lượt 2 (02/12, SK-100b, sau Duy "Giữ cả 2")
+
+> Chỉ sửa `content/syllabus.json`, test và README của `packages/content-schema`, `tools/content-cli`. Không sửa `_topic.md`, không sửa `apps/ios`, không commit.
+
+**Danh mục.** Khối `why-we-group-and-classify-living-things` (Scientist thứ tự học 6, mã #8) từ 6 thành **8 bài**, tên EN/VI chép đúng bảng "Danh sách bài" của `content/scientist/da-dang-su-song/_topic.md`:
+
+| number | EN | `oak_lessons` | statutory | extension |
+| --- | --- | --- | --- | --- |
+| 5 (mới) | Microorganisms: tiny living things | `micro-organisms-are-living-things` | true | |
+| 6 (mới) | Grouping microorganisms | `grouping-micro-organisms` | true | |
+| 7 (trước 5) | Classification keys | | false | true |
+| 8 (trước 6) | Discovering new species | `discovering-and-naming-new-species` | true | |
+
+Bài 1–4 không đổi. **Slug Oak đã đối chiếu**, không đoán: danh mục cũ `git show 25dfd63:content/syllabus.json` (unit `why-we-group-and-classify-living-things`, lesson 4 "Micro-organisms are living things" → `micro-organisms-are-living-things`, lesson 5 "Grouping micro-organisms" → `grouping-micro-organisms`, cả hai `statutory: true`), khớp `syllabus-lessons.md` mục 13 dòng 756–757. Hai slug này không có ở chủ đề nào khác (không `syllabus_duplicate`). → content-editor: có thể bỏ "[CẦN KIỂM]" của hai slug trong bảng `_topic.md`.
+
+Ghi bằng `json.dumps(ensure_ascii=False, indent=2) + "\n"` (đã kiểm file gốc tái tạo đúng từng byte trước khi sửa); diff chỉ gồm 2 bài chèn và 2 dòng `number`.
+
+**Số đếm:** Scientist **9 chủ đề / 67 bài** (theo thứ tự học `[8, 8, 7, 7, 8, 8, 7, 6, 8]`), cả app **33 chủ đề / 228 bài** (Explorer 64, Discoverer 97); `lesson_id` vẫn 131 (Scientist 0).
+
+**Validate:** `validate content` (cả kho): **0 lỗi, 433 cảnh báo**, dòng tổng `syllabus content/syllabus.json (3 nhóm, 33 chủ đề, 228 bài; 131 bài có lesson_id)`. Mã `syllabus_*` duy nhất là cảnh báo `syllabus_unlisted` cho bài mẫu SK-101 `04-vi-sao-co-mua` (có id, chưa ô nào trỏ) — xem câu hỏi dưới.
+
+**Test:**
+- `packages/content-schema/test/syllabus.test.mjs`: số đếm 10/14/9, 64/97/**67**, tổng 33/**228**; bảng 9 chủ đề `why-we-group-and-classify-living-things` 8 bài; thêm kiểm 8 bài của chủ đề (number, `oak_lessons`, statutory, extension). `npm test` **225/225 pass**, `typecheck` sạch.
+- `tools/content-cli/test/syllabus.test.ts`: dòng tổng 228 (hai chỗ). Số chạy `npm test` ghi ở SK-101 "Kết quả dev lượt 2" (chạy chung một lượt).
+- README: `packages/content-schema/README.md` (SK-100b: 64, 97, 67; 33, 228), `tools/content-cli/README.md` (dòng tổng 228, Scientist 67).
+
+**→ ios-dev (test Swift sẽ đỏ tới khi sửa):**
+- `Packages/SKKit/Tests/ContentModelTests/SyllabusTests.swift` dòng 30: số bài theo nhóm `[64, 97, 65]` → `[64, 97, 67]`; dòng 77: số bài 9 chủ đề Scientist `[8, 8, 7, 7, 8, 6, 7, 6, 8]` → `[8, 8, 7, 7, 8, 8, 7, 6, 8]`. Oak year `[5, nil, nil, nil, 5, 6, nil, 6, 6]` **không đổi**; thứ tự 9 key không đổi; "chưa bài nào có `lesson_id`" vẫn đúng.
+- `Packages/SKKit/Tests/ContentKitTests/JourneyTests.swift` dòng 66, 72: tổng **228** bài (trước 226); Scientist vẫn 9 chủ đề.
+- Kiểm thêm nếu có test đếm bài theo chủ đề ở `JourneySegmentTests` / `JourneyMapAppTests` / `OnboardingTests` (chặng tính theo số chủ đề nên không đổi).
+
+**Câu hỏi còn mở → pm:** bài mẫu `04-vi-sao-co-mua` (SK-101) có `lesson_id` `1ab2572a-…` nhưng `syllabus.json` chưa trỏ (cảnh báo `syllabus_unlisted`). Ghi id vào `earth-sun-and-moon` bài 4 thì app hiện bài trên bản đồ, nhưng đổi kiểm "Scientist chưa bài nào có `lesson_id`" (content-schema và `SyllabusTests` Swift) và số 131 → 132. Lượt này **không** ghi, chờ pm quyết cùng nghiệm thu SK-101 (bài mẫu đi trọn tới app).
+
+**Đã ghi (pm trả lời "có", 02/12):** `earth-sun-and-moon` bài 4 nhận `lesson_id` `1ab2572a-882b-4887-aaf0-35ad26c852c4` (`04-vi-sao-co-mua.md`); test content-schema đổi thành "chỉ bài 4 của chủ đề đầu có `lesson_id`", README content-cli 131 → 132. `validate content`: 0 lỗi, 0 `syllabus_unlisted`, dòng tổng "132 bài có lesson_id"; `npm test` content-schema 225/225, content-cli 625/625. Không build lại gói (app đọc `syllabus.json` từ bundle qua `project.yml`, gói không nhúng syllabus).
+**→ ios-dev:** `SyllabusTests.swift` kiểm "Scientist chưa bài nào có `lesson_id`" sẽ đỏ; đổi thành chỉ `earth-sun-and-moon` bài 4 có id trên.
+
 ## Kết quả ios-dev (02/12)
 
 > Chỉ sửa `apps/ios/`. Không đổi logic app; chỉ test và chú thích. `xcodebuild build-for-testing` (scheme ScienceKids, iPhone 16) thành công; chưa chạy `xcodebuild test` (tester chạy). Swap còn trống 896 MB (< 1 GB) lúc build, build vẫn qua. Không commit.
@@ -181,6 +229,11 @@ xcodebuild test -project ScienceKids.xcodeproj -scheme ScienceKids \
 Test liên quan SK-100: `ScienceKidsTests/JourneyMapAppTests`, `ScienceKidsTests/OnboardingTests`, `SyllabusTests`, `JourneyTests`, `JourneySegmentTests`, `TokensExportTests`.
 Kiểm thêm: `ls ScienceKids/Resources/Assets.xcassets/Art/Topics | grep -c imageset` = 33; so byte 33 SVG với `design/icons/topics/`; xem 4 icon mới ở cỡ thật trên bản đồ Scientist (simulator đã tắt tiếng: VOLUME_DOWN ×20 sau khi boot).
 
+
+### 6. SK-100b (lượt 2 ios-dev, 02/12)
+- `SyllabusTests` `[64, 97, 67]`, Scientist `[8, 8, 7, 7, 8, 8, 7, 6, 8]`, chỉ `earth-sun-and-moon` bài 4 có `lesson_id` (bài mẫu SK-101), tổng `lesson_id` 132; `JourneyTests` 228. Đã đối chiếu `content/syllabus.json` hiện tại (132, `[64, 97, 67]`).
+- `build-for-testing` iPhone 16: TEST BUILD SUCCEEDED; chưa chạy test (lệnh cho tester ở SK-101 "Kết quả ios-dev lượt 2").
+
 ## Thảo luận
 
 - **pm chốt (02/12, chế độ tự chạy):** (1) Nhận 16 dòng đổi tên / thay bài: áp luật G1–G5 của Duy, số bài mỗi chủ đề giữ nguyên. Hai bài Duy từng nhắc ở bản rà 18/11 mục 3.3 (kính thiên văn, người bay vào vũ trụ) bị thay → ghi `cho-duy.md` mục 12, không chặn. (2) Thứ tự chủ đề 1, 2, 3, 4, 7, 8, 5, 6, 9 (Mức đi đều 4×6 rồi 5×3, khớp Oak dạy sinh sản trước phân loại, tiến hoá): **nhận làm thứ tự soạn và `order`** trong `_topic.md`; `syllabus.md` mục 5 giữ số thứ tự cũ làm mã, thêm cột thứ tự học. Duy đổi được (`cho-duy.md` mục 12). (3) Bỏ hai lesson Oak bắt buộc về vi sinh vật ở #8: theo luật "theo đúng Oak, lệch thì hỏi" → **hỏi Duy** (`cho-duy.md` mục 12), đề xuất PM: giữ một bài vi sinh vật (vi khuẩn, nấm men có lợi và có hại, ví dụ chung thế giới) thay bài yếu nhất của #8; trong lúc chờ, content-editor soạn các chủ đề khác trước, #8 để cuối. (4) #5 bài 6 *Con người xuất hiện*: viết theo bằng chứng, không gắn cờ (nhận đề xuất). (5) Cột "Gộp từ" #9 thêm S11 L13 và câu "tên bài lấy theo `_topic.md`": pm sửa `syllabus.md` khi dev dựng danh mục (chưa sửa lượt này). (6) dev: dựng danh mục trong `syllabus.json` theo bảng đã chốt, `oak_unit_ref` ghi unit chính, `how-and-why-we-group-animals` chỉ ghi ở #8 bài 2.
@@ -188,6 +241,8 @@ Kiểm thêm: `ls ScienceKids/Resources/Assets.xcassets/Art/Topics | grep -c ima
 - → dev, pm (content-editor 02/12): `prerequisites` đổi hai chỗ, mọi chủ đề chỉ trỏ chủ đề có `order` nhỏ hơn: lich-su-trai-dat-va-su-song thêm `da-dang-su-song` (cần tên các nhóm sinh vật); di-truyen-va-thich-nghi thêm `vong-doi-va-sinh-san` (sinh sản trước di truyền, khớp Oak Y5 → Y6). Lý do ghi ở mục "Prerequisites" trong Ghi chú từng file. Chỗ ghi "#n" trong `_topic.md` đã chú rõ là mã; #5 bài 6 ghi "pm chốt, không gắn cờ".
 - → pm (content-editor 01/12): chốt 16 dòng đổi tên, thay bài ở mục 3 của "Kết quả content-editor"; chốt đề xuất thứ tự chủ đề (mục 5.1); xác nhận bỏ vi sinh vật (lesson Oak bắt buộc, mục 4); cờ #5 bài 6 (mục 5.4).
 - → dev (content-editor 01/12): mục 6 câu 2, 3 trước khi dựng danh mục Scientist trong `syllabus.json`.
+- → dev (content-editor 02/12, Duy "Giữ cả 2"): `content/scientist/da-dang-su-song/_topic.md` bảng "Danh sách bài" nay **8 bài**; chèn bài 5 *Microorganisms: tiny living things* · *Vi sinh vật: những sinh vật tí hon* và bài 6 *Grouping microorganisms* · *Xếp nhóm vi sinh vật*; *Classification keys* thành bài 7, *Discovering new species* thành bài 8 (tên không đổi). Scientist **9 chủ đề / 67 bài** (8·8·7·7·8·**8**·7·6·8), cả app 33 / 228.
+- → dev: `syllabus.json` khối `why-we-group-and-classify-living-things`: bài 5 `oak_lessons` lesson 4, bài 6 lesson 5 của unit, cả hai `statutory: true`, không `extension`; bài 7 (khoá) giữ `extension: true`. Slug Oak tôi chỉ đoán theo tên lesson (`micro-organisms-are-living-things`, `grouping-micro-organisms`, ghi [CẦN KIỂM] trong bảng): dev đối chiếu danh mục cũ hoặc trang unit Oak trước khi ghi. Test đếm (content-schema, content-cli, Swift `SyllabusTests` `[8, 8, 7, 7, 8, 8, 7, 6, 8]`, `JourneyTests` 228) theo số mới.
 
 ## Kết quả designer (02/12)
 
@@ -249,3 +304,7 @@ Một lượt, một máy (iPhone 16, iOS 18.3), tắt máy sau khi xong (`xcrun
 3. `-SKMuteAudio`: không dùng được `mcp__Claude_Code_iOS_Simulator__control` ở phiên này nên **không bấm VOLUME_DOWN ×20**; chỉ dựa vào cờ tắt tiếng SK-113 trong `SKApp.make()` (UI test không phát tiếng, log chỉ có một dòng `AudioSessionGetProperty` vô hại).
 4. File SK-101 (`packages/design-tokens/tokens.json`, `Generated/Tokens.swift`, `TokensExportTests.swift`) **có trong cây làm việc lúc chạy test** nên `TokensExportTests` (244 hằng) xanh; chúng **không** nằm trong commit SK-100 theo yêu cầu, nên ở commit này `TokensExportTests` sẽ đỏ nếu ai đó checkout sạch. Ghi lại để pm chốt thứ tự commit SK-101.
 5. `docs/autopilot.md` dòng 22 vẫn ghi SK-100 "đang làm (02/12) … chưa commit" và bảng cuối ghi "chưa commit" → **pm** cập nhật sau commit này.
+
+## Kiểm tester lượt 2 (02/12, SK-100b) — số đếm ĐẠT, commit chung bị chặn bởi SK-101
+- Số đếm khớp cả ba nơi: `content/syllabus.json` 33 chủ đề / **228 bài** (Explorer 64, Discoverer 97, **Scientist 67**), **132 bài có `lesson_id`** (`validate content`: 0 lỗi, 432 cảnh báo, không mã `syllabus_*`); `packages/content-schema` `npm test` **225/225**; Swift `ContentModelTests/SyllabusTests` **6 test pass** (`[64, 97, 67]`, Scientist `[8, 8, 7, 7, 8, 8, 7, 6, 8]`, chỉ `earth-sun-and-moon` bài 4 có `lesson_id`) và `ContentKitTests/JourneyTests` pass (228) trên iPhone 16.
+- **Chưa commit** theo pm chốt lượt 3 (c) (SK-100b đi chung commit với SK-101): SK-101 còn lỗi chặn (3 UI test `SK101ScientistUITests` đỏ trên cả iPhone 16 và iPad Air, xem "Kiểm tester (02/12)" ở `SK-101-scientist-lesson-format.md`). Lỗi đỏ `LessonCoversTests` của lượt 1 nay đã hết (ios-dev cập nhật `03cb461e6a2a`, bộ `ContentKitTests` 30 test pass).

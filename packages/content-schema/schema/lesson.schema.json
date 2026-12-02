@@ -97,6 +97,10 @@
           "$ref": "block.schema.json#/$defs/PlayBlock",
           "description": "Tuỳ chọn (SK-078): bài không có bước Chơi thì không có khoá play (không dùng null). App: không có play hoặc play.type lạ thì đi thẳng Học → Quiz"
         },
+        "experiment": {
+          "$ref": "block.schema.json#/$defs/HomeExperiment",
+          "description": "SK-101, tuỳ chọn: Thí nghiệm tại nhà (Scientist; bài không có thì không có khoá). App cũ bỏ qua khoá này"
+        },
         "legacy_tray_images": {
           "description": "Chỉ lúc soạn (SK-078): khoá hình (khoá của file chọn ảnh, vd tray.tray_sea) của khay build_tray ở ## Chơi mà content-cli import đã bỏ. content-cli dùng để brief \"Dùng lại hình `tray_x`\" vẫn tìm thấy hình và build không báo khoá lạ trong file chọn ảnh. build bỏ khoá này khỏi gói: app không bao giờ thấy",
           "type": "array",
@@ -115,6 +119,10 @@
           },
           "minItems": 6,
           "maxItems": 6
+        },
+        "open_response": {
+          "$ref": "block.schema.json#/$defs/OpenResponse",
+          "description": "SK-101, tuỳ chọn ở schema (content-cli validate đòi đúng 1 ở Scientist): câu hỏi mở sau 6 câu Quiz, không vào sao. App cũ bỏ qua khoá này"
         },
         "vocab": {
           "type": "array",

@@ -7,7 +7,7 @@
 import { didYouMean, foldName, NEEDS_CHECK, splitSource, suggest, type MdIssue, type SourceText } from "./source.ts";
 
 export type DocKind = "topic" | "lesson";
-export type SectionKind = "pair" | "numbered" | "quiz" | "learn" | "play" | "vocab" | "reward" | "misconceptions" | "route" | "notes";
+export type SectionKind = "pair" | "numbered" | "quiz" | "learn" | "play" | "experiment" | "open" | "vocab" | "reward" | "misconceptions" | "route" | "notes";
 export type SectionSpec = { name: string; kind: SectionKind; json?: string; required: boolean; aliases?: string[] };
 
 /** Canonical order (TEMPLATE.md section B). Notes sections may be left out. */
@@ -16,10 +16,15 @@ export const LESSON_SECTIONS: readonly SectionSpec[] = [
   { name: "Mục tiêu", kind: "pair", json: "objective", required: true },
   { name: "Ý chính", kind: "numbered", json: "key_points", required: true },
   { name: "Khởi động", kind: "quiz", json: "warmup", required: true },
-  { name: "Học", kind: "learn", json: "learn", required: true },
+  // SK-101: "## Đọc" is the Scientist name of the same section (read_passage + word_list).
+  { name: "Học", kind: "learn", json: "learn", required: true, aliases: ["Đọc"] },
   // SK-078: optional; a lesson with no Chơi has no ## Chơi (and no `play` key in the JSON).
   { name: "Chơi", kind: "play", json: "play", required: false },
+  // SK-101: optional (0–1 home_experiment, no section = no `experiment` key); Scientist only.
+  { name: "Thí nghiệm", kind: "experiment", json: "experiment", required: false },
   { name: "Quiz", kind: "quiz", json: "quiz", required: true },
+  // SK-101: one open_response after the quiz; optional here, Scientist requires it (validate open_response_count).
+  { name: "Câu hỏi mở", kind: "open", json: "open_response", required: false },
   { name: "Từ vựng", kind: "vocab", json: "vocab", required: true },
   { name: "Thưởng", kind: "reward", json: "reward", required: true },
   { name: "Ghi chú cho hoạ sĩ", kind: "notes", required: false, aliases: ["Ghi chú cho họa sĩ"] },
@@ -36,9 +41,27 @@ export const TOPIC_SECTIONS: readonly SectionSpec[] = [
   { name: "Ghi chú", kind: "notes", required: false },
 ];
 
-const BLOCK_SECTIONS = new Set<SectionKind>(["quiz", "learn", "play", "vocab", "reward", "misconceptions", "route"]);
+const BLOCK_SECTIONS = new Set<SectionKind>(["quiz", "learn", "play", "experiment", "open", "vocab", "reward", "misconceptions", "route"]);
 /** `#### <type>` -> array of the parent object (bars live in chart.bars). */
-export const CHILD_ARRAYS: Readonly<Record<string, string>> = { option: "options", bank: "bank", item: "items", bar: "chart/bars", group: "groups", slot: "slots", card: "cards" };
+export const CHILD_ARRAYS: Readonly<Record<string, string>> = {
+  option: "options",
+  bank: "bank",
+  item: "items",
+  bar: "chart/bars",
+  group: "groups",
+  slot: "slots",
+  card: "cards",
+  // SK-101: read_passage (paragraphs, stop-and-think choices), home_experiment, open_response.
+  paragraph: "paragraphs",
+  think: "stop_and_think/options",
+  material: "materials",
+  predict: "predict/options",
+  step: "steps",
+  observe: "observe/options",
+  point: "points",
+};
+/** Single-block sections: the ### is the object itself, not an element of an array. */
+const SINGLE_POINTER: Partial<Record<SectionKind, string>> = { play: "/play", reward: "/reward/collectible", experiment: "/experiment", open: "/open_response" };
 
 export type Field = { name: string; value: string; line: number };
 /** `levelError`: written with the wrong number of # (md_heading_level); read as if corrected, never given an id by `ids`. */
@@ -145,7 +168,7 @@ export function parseMarkdown(kind: DocKind, path: string, display: string, raw:
   const openBlock = (n: number, title: string, levelError: boolean): Block => {
     const current = section as Section;
     const index = current.blocks.length;
-    const pointer = current.spec.kind === "play" ? "/play" : current.spec.kind === "reward" ? "/reward/collectible" : `/${current.spec.json}/${index}`;
+    const pointer = SINGLE_POINTER[current.spec.kind] ?? `/${current.spec.json}/${index}`;
     block = { key: title, heading: `### ${title}`, line: n, pointer, fields: [], children: [], ...(levelError ? { levelError } : {}) };
     child = null;
     current.blocks.push(block);
@@ -201,7 +224,8 @@ export function parseMarkdown(kind: DocKind, path: string, display: string, raw:
           if (spec.kind === "notes") {
             section = "skip";
           } else {
-            section = { spec, heading: `## ${spec.name}`, line: n, pointer: `/${spec.json}`, fields: [], blocks: [] };
+            // The heading as written: "## Đọc" (SK-101) is the Scientist name of ## Học.
+            section = { spec, heading: `## ${title}`, line: n, pointer: `/${spec.json}`, fields: [], blocks: [] };
             sections.push(section);
           }
         }

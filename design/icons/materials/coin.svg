@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · coin · hai đồng xu vàng hoè, không chữ, không số (coins / đồng xu). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#B97F16"><circle cx="23" cy="27" r="15"/></g>
+  <g fill="#E2A52A"><circle cx="23" cy="24.6" r="15"/></g>
+  <g fill="#B97F16"><circle cx="40" cy="42.4" r="17"/></g>
+  <g fill="#E2A52A"><circle cx="40" cy="39.6" r="17"/></g>
+  <g fill="#B97F16"><path fill-rule="evenodd" d="M27.4 39.6 A12.6 12.6 0 1 0 52.6 39.6 A12.6 12.6 0 1 0 27.4 39.6 Z M29 39.6 A11 11 0 1 0 51 39.6 A11 11 0 1 0 29 39.6 Z"/><path fill-rule="evenodd" d="M12 24.6 A11 11 0 1 0 34 24.6 A11 11 0 1 0 12 24.6 Z M13.4 24.6 A9.6 9.6 0 1 0 32.6 24.6 A9.6 9.6 0 1 0 13.4 24.6 Z"/></g>
+</svg>

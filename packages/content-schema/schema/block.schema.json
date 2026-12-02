@@ -18,7 +18,10 @@
             "sentence_card",
             "word_list",
             "sort_into_groups",
-            "arrange_board"
+            "arrange_board",
+            "read_passage",
+            "home_experiment",
+            "open_response"
           ]
         }
       },
@@ -97,11 +100,56 @@
           "then": {
             "$ref": "#/$defs/ArrangeBoard"
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "read_passage"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "$ref": "#/$defs/ReadPassage"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "home_experiment"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "$ref": "#/$defs/HomeExperiment"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "open_response"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "$ref": "#/$defs/OpenResponse"
+          }
         }
       ]
     },
     "LearnBlock": {
-      "description": "Block dùng ở lesson.learn",
+      "description": "Block dùng ở lesson.learn. SK-101: read_passage (Đọc của Scientist)",
       "type": "object",
       "required": [
         "type"
@@ -112,7 +160,8 @@
           "enum": [
             "explore_groups",
             "sentence_card",
-            "word_list"
+            "word_list",
+            "read_passage"
           ]
         }
       },
@@ -160,6 +209,21 @@
           },
           "then": {
             "$ref": "#/$defs/WordList"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "read_passage"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "$ref": "#/$defs/ReadPassage"
           }
         }
       ]
@@ -535,6 +599,324 @@
         "messages"
       ],
       "unevaluatedProperties": false
+    },
+    "ReadPassage": {
+      "description": "SK-101: Đọc của Scientist. Đoạn đọc chia đoạn, mỗi đoạn một ý chính, có hình, phụ đề VI và clip EN + VI theo đoạn; câu Dừng lại nghĩ (0–1, không chấm) là trang riêng sau đoạn after_paragraph. Số đoạn, số từ theo rules.json › scientist.authoring.read_passage (content-cli validate)",
+      "$ref": "#/$defs/BlockBase",
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "read_passage"
+        },
+        "paragraphs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ReadParagraph"
+          },
+          "minItems": 1,
+          "maxItems": 6
+        },
+        "stop_and_think": {
+          "$ref": "#/$defs/StopAndThink"
+        }
+      },
+      "required": [
+        "paragraphs"
+      ],
+      "unevaluatedProperties": false
+    },
+    "ReadParagraph": {
+      "description": "Một đoạn của read_passage. text.en đã bỏ dấu in đậm; terms[] là vị trí các từ vựng in đậm trong text.en",
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "text": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "terms": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ReadTerm"
+          },
+          "minItems": 1
+        },
+        "image": {
+          "$ref": "common.schema.json#/$defs/Image"
+        },
+        "fact": {
+          "$ref": "common.schema.json#/$defs/Spoken",
+          "description": "Did you know? của đoạn (tuỳ chọn; content-cli cảnh báo khi một bài có hơn một)"
+        }
+      },
+      "required": [
+        "key",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "ReadTerm": {
+      "description": "Từ vựng in đậm trong text.en: term_key = key một từ trong lesson.vocab (refs); start, length tính theo đơn vị UTF-16 của text.en (khớp NSRange của Swift, String.prototype.slice của JS)",
+      "type": "object",
+      "properties": {
+        "term_key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "length": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "term_key",
+        "start",
+        "length"
+      ],
+      "additionalProperties": false
+    },
+    "PictureChoice": {
+      "description": "SK-101: lựa chọn không chấm (Dừng lại nghĩ, Dự đoán, Quan sát): không correct, không feedback; app chỉ đóng triện đã chọn và không lưu lựa chọn sau khi rời bài (D6). image: content-cli validate đòi theo luật ảnh",
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "image": {
+          "$ref": "common.schema.json#/$defs/Image"
+        }
+      },
+      "required": [
+        "key",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "StopAndThink": {
+      "description": "SK-101 D2: câu Dừng lại nghĩ, trang riêng hiện sau đoạn thứ after_paragraph (1 … số đoạn − 1, refs kiểm); không chấm",
+      "type": "object",
+      "properties": {
+        "after_paragraph": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "question": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PictureChoice"
+          },
+          "minItems": 2,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "after_paragraph",
+        "question",
+        "options"
+      ],
+      "additionalProperties": false
+    },
+    "ChoicePrompt": {
+      "description": "SK-101: câu hỏi Dự đoán hoặc Quan sát của home_experiment, 2–3 lựa chọn có hình, không chấm",
+      "type": "object",
+      "properties": {
+        "question": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PictureChoice"
+          },
+          "minItems": 2,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "question",
+        "options"
+      ],
+      "additionalProperties": false
+    },
+    "HomeExperiment": {
+      "description": "SK-101: Thí nghiệm tại nhà (lesson.experiment, tuỳ bài). Chuẩn bị (mục tiêu, đồ dùng, dòng an toàn; ô Em làm cùng người lớn là của app) → Dự đoán → Làm (bước) → Quan sát → Giải thích. Không trường nào lưu chữ, ảnh, âm do bé tạo",
+      "$ref": "#/$defs/BlockBase",
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "home_experiment"
+        },
+        "minutes": {
+          "description": "Thời gian làm, số phút",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30
+        },
+        "title": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "goal": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "safety": {
+          "$ref": "common.schema.json#/$defs/Spoken",
+          "description": "Dòng an toàn (bắt buộc), hiện ở Chuẩn bị cạnh ô Em làm cùng người lớn"
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ExperimentMaterial"
+          },
+          "minItems": 1,
+          "maxItems": 6
+        },
+        "predict": {
+          "$ref": "#/$defs/ChoicePrompt"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ExperimentStep"
+          },
+          "minItems": 3,
+          "maxItems": 6
+        },
+        "observe": {
+          "$ref": "#/$defs/ChoicePrompt"
+        },
+        "explanation": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        }
+      },
+      "required": [
+        "minutes",
+        "title",
+        "goal",
+        "safety",
+        "materials",
+        "predict",
+        "steps",
+        "observe",
+        "explanation"
+      ],
+      "unevaluatedProperties": false
+    },
+    "ExperimentMaterial": {
+      "description": "Một món đồ dùng: material_id là icon giấy cắt dùng chung (thư viện designer, danh sách ở rules.json › scientist.authoring.home_experiment.material_ids); không ảnh riêng",
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "material_id": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        }
+      },
+      "required": [
+        "key",
+        "material_id",
+        "label"
+      ],
+      "additionalProperties": false
+    },
+    "ExperimentStep": {
+      "description": "Một bước làm, theo thứ tự. adult: việc người lớn làm ở bước này (tuỳ chọn, nhãn gỉ đồng)",
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "text": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "adult": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "image": {
+          "$ref": "common.schema.json#/$defs/Image"
+        }
+      },
+      "required": [
+        "key",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "OpenResponse": {
+      "description": "SK-101: câu hỏi mở (lesson.open_response), hiện như câu thứ 7 của Quiz. Không chấm, không vào sao; bé tự đánh dấu ý (points) đã nghĩ tới, app chỉ giữ số ý trên máy để Tổng kết; XP nỗ lực rules.xp_open_response (test vector lesson-xp). Không ô nhập chữ, không ghi âm",
+      "$ref": "#/$defs/BlockBase",
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "open_response"
+        },
+        "dok": {
+          "const": 3
+        },
+        "prompt": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "image": {
+          "$ref": "common.schema.json#/$defs/Image"
+        },
+        "hints": {
+          "description": "Gợi ý nghĩ",
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/Spoken"
+          },
+          "minItems": 1,
+          "maxItems": 3
+        },
+        "sample_answer": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/OpenPoint"
+          },
+          "minItems": 2,
+          "maxItems": 3
+        }
+      },
+      "required": [
+        "dok",
+        "prompt",
+        "hints",
+        "sample_answer",
+        "points"
+      ],
+      "unevaluatedProperties": false
+    },
+    "OpenPoint": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "text": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        }
+      },
+      "required": [
+        "key",
+        "text"
+      ],
+      "additionalProperties": false
     }
   }
 }

@@ -92,6 +92,24 @@ describe("bảng mã và bảng format → bản app", () => {
       // Topic list thumbnails (topic-lessons-spec 2.5): cover_image key, two live lessons with one order.
       cover_image_unknown: "error",
       lesson_order_duplicate: "error",
+      // SK-101: Scientist blocks (levels pinned with reasons in test/scientist.test.ts).
+      lesson_block_age_group: "warning",
+      read_passage_count: "error",
+      read_paragraph_count: "error",
+      read_words_total: "error",
+      read_paragraph_words: "error",
+      read_paragraph_chars: "warning",
+      read_stop_words: "warning",
+      read_fact_count: "warning",
+      experiment_words: "warning",
+      experiment_material_count: "warning",
+      experiment_material_unknown: "warning",
+      experiment_material_label: "warning",
+      experiment_material_banned: "error",
+      experiment_topic_count: "warning",
+      open_response_count: "error",
+      open_response_words: "error",
+      open_response_point_words: "warning",
     });
   });
 
@@ -139,11 +157,13 @@ describe("fixture hợp lệ", () => {
   }
 
   test("cảnh báo: không nhóm nào có (Explorer order_sequence ở q4 hiện được từ 0.1.0, SK-040)", () => {
-    const warnings = (group: string) => only(check(EXPECTED.valid.find((row) => row.group === group)!.files), "warning");
+    // SK-101: the Scientist lesson has read_passage, home_experiment, open_response, drawn from app 0.4.0.
+    const warnings = (group: string, version = "0.1.0") => only(check(EXPECTED.valid.find((row) => row.group === group)!.files, "validate", version), "warning");
     assert.deepEqual(warnings("explorer"), []);
     assert.deepEqual(only(check(EXPECTED.valid.find((row) => row.group === "explorer")!.files, "build"), "error"), []);
     assert.deepEqual(warnings("discoverer"), []);
-    assert.deepEqual(warnings("scientist"), []);
+    assert.deepEqual(warnings("scientist", "0.4.0"), []);
+    assert.deepEqual(warnings("scientist").map(({ code }) => code), ["format_not_rendered", "format_not_rendered", "format_not_rendered"]);
   });
 
   test("Scientist có 2 câu misconception: không lỗi", () => {

@@ -39,7 +39,8 @@ public enum QuestionStatus: Hashable, Sendable {
 /// How a lesson is shown, from the age group of its topic (SK-026: the content's `age_group`, not
 /// the profile's). Explorer (5–7) is the "no reading needed" quiz of SK-026 D1–D4: picture cards
 /// with no text, tap to answer, the mascot reads every line, stars and a sticker without the
-/// number right or XP. Scientist has no screens of its own yet and plays like Discoverer.
+/// number right or XP. Scientist plays like Discoverer, with its own Đọc, Thí nghiệm and Câu
+/// hỏi mở screens when the lesson has those blocks (SK-101).
 public enum LessonPresentation: String, Hashable, Sendable {
     case discoverer
     case explorer
@@ -55,6 +56,8 @@ public struct LessonSummary: Hashable, Sendable {
     public var xp: XPAward
     public var stars: StarsResult
     public var record: AttemptRecord
+    /// SK-101: the open question, for Tổng kết (`nil` without one).
+    public var openResponse: OpenResponseOutcome? = nil
 }
 
 /// One lesson attempt from Khởi động to Thưởng (SK-012): the steps, the child's answers, the
@@ -117,6 +120,11 @@ public final class LessonSession {
     /// The cards the child places, in the bank's order: shuffled once per attempt, never in the
     /// answer's order.
     public let arrangeBankCards: [ArrangeCard]
+    /// SK-101: Đọc (`read_passage`), the home experiment and the open question (Scientist);
+    /// `nil` when the lesson has none.
+    public let readPassage: ReadPassage?
+    public let experiment: HomeExperiment?
+    public let openResponse: OpenResponse?
     /// Every step of this lesson, in order.
     public let steps: [Step]
 
@@ -145,6 +153,16 @@ public final class LessonSession {
     /// the Chơi screen, so going back to Học and into Chơi again does not nudge it once more).
     /// Not saved: an attempt opened again later may nudge once more.
     @ObservationIgnored public var playPickNudged = false
+    /// SK-101 (in memory only, D5, D6): the VI subtitle of the Scientist screens (hidden until
+    /// asked), the Dừng lại nghĩ pick, the experiment's stage, grown-up box, prediction and
+    /// observation, and the open question's marked ideas (their count is saved).
+    public var scientistShowsVI = false
+    public internal(set) var readThinkChoice: String?
+    public internal(set) var experimentStage: ExperimentStage = .prepare
+    public internal(set) var experimentAdultChecked = false
+    public internal(set) var experimentPrediction: String?
+    public internal(set) var experimentObservation: String?
+    public internal(set) var openChecked: Set<String> = []
 
     /// SK-071: the baskets when Chơi opened, and the moves since; the engine replays them, so the
     /// wrong counts start from 0 each time Chơi opens (PM decision 12).
@@ -155,6 +173,8 @@ public final class LessonSession {
     @ObservationIgnored var arrangeMoves: [ArrangeAction] = []
 
     @ObservationIgnored private let store: AttemptStore?
+    /// Where the attempt files are (SK-101: the "Thí nghiệm để dành" file sits beside them).
+    var attemptDirectory: URL? { store?.directory }
     @ObservationIgnored private let now: @Sendable () -> Date
     @ObservationIgnored let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "lesson")
 
@@ -184,13 +204,23 @@ public final class LessonSession {
             if case .wordList(let list) = block { return list }
             return nil
         }.first
+        readPassage = lesson.learn.lazy.compactMap { block -> ReadPassage? in
+            if case .readPassage(let read) = block, !read.paragraphs.isEmpty { return read }
+            return nil
+        }.first
+        experiment = context.presentation == .explorer ? nil : lesson.experiment.flatMap { $0.predict.options.isEmpty || $0.observe.options.isEmpty ? nil : $0 }
+        openResponse = context.presentation == .explorer ? nil : lesson.openResponse.flatMap { $0.points.isEmpty ? nil : $0 }
         if case .sortIntoGroups(let block) = lesson.play, block.isPlayable { sort = block } else { sort = nil }
         if case .arrangeBoard(let block) = lesson.play, block.board.isPlayable { arrange = block } else { arrange = nil }
 
         var steps: [Step] = warmupItems.indices.map { .warmup(index: $0) }
-        if exploreBlock != nil || wordList != nil { steps.append(.learn) }
+        if exploreBlock != nil || wordList != nil || readPassage != nil { steps.append(.learn) }
         if sort != nil || arrange != nil { steps.append(.play) }
+        // SK-101: Thí nghiệm after Chơi; Câu hỏi mở after the last quiz question (not a quiz
+        // question: the stars stay on the 6, dev decision 2).
+        if experiment != nil { steps.append(.experiment) }
         steps += quizItems.indices.map { .quiz(index: $0) }
+        if openResponse != nil, !quizItems.isEmpty { steps.append(.openResponse) }
         // SK-047: Tổng kết between the last quiz question and the reward.
         steps.append(.recap)
         steps.append(.reward)
@@ -215,6 +245,9 @@ public final class LessonSession {
         } else {
             attempt = AttemptProgress(childId: context.childId, lessonId: lesson.id, now: date, firstStep: steps[0])
         }
+        // SK-101: the marked ideas are not restored (only their count was kept): the count
+        // starts again with the marks.
+        if attempt.openResponseRevealed == true { attempt.openResponsePoints = 0 }
         progress = attempt
         if case .sortIntoGroups(let block) = lesson.play {
             sortShelfItems = SeededOrder.shuffled(block.items, attemptId: attempt.attemptId, key: ShelfOrder.key)
@@ -227,6 +260,8 @@ public final class LessonSession {
             arrangeBankCards = []
         }
         showsSecondLanguage = !context.languageMode.hidesSentenceSecondLanguage
+        // SK-101: the Scientist VI subtitle starts hidden (designer), shown in Tiếng Việt.
+        scientistShowsVI = context.languageMode == .viFirst
         if case .sortIntoGroups(let block) = lesson.play, !block.isPlayable {
             log.error("sort_into_groups \(block.key, privacy: .public): a card has no basket, Chơi is skipped")
         }
@@ -298,7 +333,7 @@ public final class LessonSession {
         if let first = firstReopened {
             switch progress.step {
             case .quiz(let index) where index > first: progress.step = .quiz(index: first)
-            case .recap, .reward: progress.step = .quiz(index: first)
+            case .openResponse, .recap, .reward: progress.step = .quiz(index: first)
             default: break
             }
         }
@@ -322,21 +357,29 @@ public final class LessonSession {
     /// The parts on the step squares, in order.
     public enum Phase: String, Hashable, Sendable {
         case warmup, learn, play, quiz
+        /// SK-101: Đọc (the Học step of a Scientist lesson with `read_passage`) and Thí nghiệm.
+        case read, experiment
     }
 
     /// The parts on the step squares: Khởi động · Học · Chơi · Quiz; SK-078: no Chơi square for a
-    /// lesson without a game it can play (Học → Quiz).
+    /// lesson without a game it can play (Học → Quiz). SK-101 (D1): Khởi động · Đọc · Chơi ·
+    /// Thí nghiệm · Quiz; Từ vựng is Đọc's last page and Câu hỏi mở the quiz's last question.
     public var phases: [Phase] {
-        hasPlay ? [.warmup, .learn, .play, .quiz] : [.warmup, .learn, .quiz]
+        var phases: [Phase] = [.warmup, readPassage != nil ? .read : .learn]
+        if hasPlay { phases.append(.play) }
+        if steps.contains(.experiment) { phases.append(.experiment) }
+        phases.append(.quiz)
+        return phases
     }
 
     /// Index of the current part in `phases`.
     public var phaseIndex: Int {
         let phase: Phase = switch step {
         case .warmup: .warmup
-        case .learn: .learn
+        case .learn: readPassage != nil ? .read : .learn
         case .play: .play
-        case .quiz, .recap, .reward: .quiz
+        case .experiment: .experiment
+        case .quiz, .openResponse, .recap, .reward: .quiz
         }
         return phases.firstIndex(of: phase) ?? phases.count - 1
     }
@@ -370,6 +413,7 @@ public final class LessonSession {
     }
 
     private func prepareStep() {
+        if step == .experiment { openExperiment() }
         if step == .play, sort != nil { openSort() }
         if step == .play, arrange != nil { openArrange() }
         if step == .learn, progress.exploreSelected == nil, let first = exploreBlock?.groups.first {
@@ -502,7 +546,8 @@ public final class LessonSession {
 
     /// `complete_when`: `all_seen` (the only value in v1) needs every group opened once.
     public var learnComplete: Bool {
-        guard let explore = exploreBlock else { return true }
+        // SK-101: Đọc is complete once its last page is reached (the screen's own arrow).
+        guard readPassage == nil, let explore = exploreBlock else { return true }
         return Set(explore.groups.map(\.key)).isSubset(of: Set(progress.exploreSeen))
     }
 
@@ -811,9 +856,8 @@ public final class LessonSession {
             ?? LessonScore(correct: 0, max: quizLength, completed: false)
         // SK-026 D1, SK-040 (main session 12/11, hướng b): Explorer earns no XP. The attempt sends
         // `xp = 0` and nothing is added locally; `rules.json` keeps its values for the other groups.
-        let xp = isExplorer
-            ? XPAward(correct: 0, gameComplete: 0, lessonComplete: 0)
-            : computeXP(score: score, gameCompleted: progress.playCompleted, rules: rules.xp)
+        // SK-101: the open question and the experiment add their effort XP (`lessonXP`).
+        let xp = lessonXP(score: score)
         let localDate = Self.localDate(of: completedAt, in: context.timeZone)
 
         let history = store?.history().filter { $0.childId == context.childId && $0.lessonId == lesson.id && $0.id != progress.attemptId } ?? []
@@ -844,7 +888,7 @@ public final class LessonSession {
             log.error("history not written: \(String(describing: error), privacy: .public)")
         }
         store?.deleteInProgress(lessonId: lesson.id)
-        summary = LessonSummary(score: score, xp: xp, stars: stars, record: record)
+        summary = LessonSummary(score: score, xp: xp, stars: stars, record: record, openResponse: openResponseOutcome)
     }
 
     /// `local_date` of an instant in the child's time zone (B5.1), for the stars' mastery gap:

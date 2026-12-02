@@ -30,7 +30,7 @@ import { CLI_ROOT } from "./helpers.ts";
 
 const TABLE: SlotTable = {
   max_factor: 1.5,
-  default: { question: "4:3", choice_2: "2:1", choice_3: "3:1", choice_4: "1:1", order_item: "1:1", bank_item: "1:1", learn_group: "1:1", tray_item: "1:1", vocab: "1:1", reward: "1:1", arrange_card: "1:1", arrange_background: "5:6" },
+  default: { question: "4:3", choice_2: "2:1", choice_3: "3:1", choice_4: "1:1", order_item: "1:1", bank_item: "1:1", learn_group: "1:1", tray_item: "1:1", vocab: "1:1", reward: "1:1", arrange_card: "1:1", arrange_background: "5:6", read_paragraph: "3:2", read_choice: "3:2", experiment_choice: "3:2", experiment_step: "8:5", open_question: "5:2" },
   age_groups: { explorer: { hide_question_image_with_picture_choices: true, ratios: { choice_3: "5:2" } }, discoverer: { max_factor: 2 } },
 };
 
@@ -86,6 +86,38 @@ describe("tỉ lệ khung (aspect.ts)", () => {
     assert.throws(() => checkSlotTable({ ...TABLE, max_factors: { card: 1.5 } as never }), /max_factors\.card: khung lạ/);
     assert.throws(() => checkSlotTable({ ...TABLE, age_groups: { explorer: { max_factors: { vocab: "1.6" as never } } } }), /age_groups\.explorer\.max_factors\.vocab/);
     assert.equal(checkSlotTable(TABLE), TABLE);
+  });
+
+  test("slotOf: 5 chỗ hình Scientist (SK-101, designer lượt 2 02/12) và tỉ lệ trong bảng thật", () => {
+    const doc = {
+      learn: [{ key: "read", type: "read_passage", paragraphs: [{ key: "read_p1", image: img }], stop_and_think: { options: [{ key: "read_think_a", image: img }] } }],
+      experiment: { key: "exp", predict: { options: [{ key: "exp_pred_a", image: img }] }, observe: { options: [{ key: "exp_obs_a", image: img }] }, steps: [{ key: "exp_s1", image: img }] },
+      open_response: { key: "open", image: img },
+    };
+    const kind = (pointer: string) => slotOf(doc, pointer, "scientist", TABLE)?.kind;
+    assert.equal(kind("/learn/0/paragraphs/0/image"), "read_paragraph");
+    assert.equal(kind("/learn/0/stop_and_think/options/0/image"), "read_choice");
+    assert.equal(kind("/experiment/predict/options/0/image"), "experiment_choice");
+    assert.equal(kind("/experiment/observe/options/0/image"), "experiment_choice");
+    assert.equal(kind("/experiment/steps/0/image"), "experiment_step");
+    assert.equal(kind("/open_response/image"), "open_question");
+    const real = loadSlotTable();
+    assert.deepEqual(slotRatio(real, "scientist", "read_paragraph"), { ratio: 1.5, maxFactor: 1.4 });
+    assert.deepEqual(slotRatio(real, "scientist", "read_choice"), { ratio: 1.5, maxFactor: 2.2 });
+    assert.deepEqual(slotRatio(real, "scientist", "experiment_choice"), { ratio: 1.5, maxFactor: 2.2 });
+    assert.deepEqual(slotRatio(real, "scientist", "experiment_step"), { ratio: 1.6, maxFactor: 2.2 });
+    assert.deepEqual(slotRatio(real, "scientist", "open_question"), { ratio: 2.5, maxFactor: 1.6 });
+  });
+
+  test("bảng thật: Scientist dùng khung câu hỏi của Discoverer và ẩn hình câu khi mọi lựa chọn có hình (SK-101 designer lượt 3)", () => {
+    const real = loadSlotTable();
+    for (const kind of ["choice_2", "choice_3", "choice_4", "bank_item", "learn_group", "tray_item", "vocab", "arrange_card"] as const) {
+      assert.deepEqual(slotRatio(real, "scientist", kind), slotRatio(real, "discoverer", kind), kind);
+    }
+    assert.equal(real.age_groups?.scientist?.hide_question_image_with_picture_choices, true);
+    const doc = { quiz: [{ image: img, options: [{ image: img }, { image: img }] }, { image: img, options: [{ image: img }, { label: "x" }] }] };
+    assert.equal(slotOf(doc, "/quiz/0/image", "scientist", real), undefined);
+    assert.equal(slotOf(doc, "/quiz/1/image", "scientist", real)?.kind, "question");
   });
 
   test("slotRatio: nhóm tuổi ghi đè default (tỉ lệ và max_factor)", () => {

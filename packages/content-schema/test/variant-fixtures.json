@@ -24,6 +24,14 @@
     ]
   },
   {
+    "file": "fixtures/variants/scientist-blocks.json",
+    "description": "SK-101: Đọc read_passage (3 đoạn, từ in đậm trỏ vocab, Dừng lại nghĩ sau đoạn 1, một Did you know?), Thí nghiệm home_experiment (2 đồ dùng, 3 bước, Dự đoán và Quan sát 2 lựa chọn có hình), câu hỏi mở open_response (dok 3, 2 ý); schema và refs, luật Scientist là của content-cli",
+    "pointer": "/learn/0",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
     "file": "fixtures/variants/quiz-arrange-board-axis.json",
     "description": "câu 5 là arrange_board layout axis (SK-080): 3 thẻ có ảnh, hai đầu trục có chữ, không ô mốc",
     "pointer": "/quiz/4",

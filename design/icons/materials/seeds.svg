@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · seeds · bốn hạt đậu nâu, một hạt nảy mầm (seeds / hạt giống). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#6F8F3E"><path d="M41 34 C 41 26, 43 20, 47 16 L48.6 17 C 45 21, 43.2 27, 43.2 34 Z"/><path d="M47 17 C 47 10, 53 6, 59 7 C 59 13, 54 17, 47 17 Z"/><path d="M46 19 C 41 14, 35 14, 31 17 C 34 22, 40 23, 46 19 Z"/></g>
+  <g fill="#8A5E3B"><ellipse cx="42" cy="38" rx="8" ry="6" transform="rotate(-15 42 38)"/></g>
+  <g fill="#B98A5A"><ellipse cx="16" cy="48" rx="8" ry="6" transform="rotate(20 16 48)"/><ellipse cx="32" cy="54" rx="8" ry="6" transform="rotate(-10 32 54)"/><ellipse cx="50" cy="54" rx="8" ry="6" transform="rotate(25 50 54)"/></g>
+  <g fill="#4E3420"><ellipse cx="17" cy="46" rx="2.4" ry="1" transform="rotate(20 17 46)"/><ellipse cx="33" cy="52" rx="2.4" ry="1" transform="rotate(-10 33 52)"/><ellipse cx="51" cy="52" rx="2.4" ry="1" transform="rotate(25 51 52)"/></g>
+</svg>

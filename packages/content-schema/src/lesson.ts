@@ -1,6 +1,6 @@
 // Mirror of schema/lesson.schema.json.
 import { z } from "zod";
-import { LearnBlock, PlayBlock } from "./block.ts";
+import { HomeExperiment, LearnBlock, OpenResponse, PlayBlock } from "./block.ts";
 import { Collectible } from "./collectible.ts";
 import { AssetHash, SchemaVersion, Slug, Spoken, ThinkingTool, uniqueItems, Uuid } from "./common.ts";
 import { QuizItem } from "./quiz-item.ts";
@@ -62,9 +62,13 @@ export const Lesson = z.strictObject({
   learn: z.array(LearnBlock).min(1),
   // SK-078: optional; a lesson with no Chơi step has no `play` key (never null).
   play: PlayBlock.optional(),
+  // SK-101: optional (Scientist); absent = no Thí nghiệm step.
+  experiment: HomeExperiment.optional(),
   // SK-078: authoring only (content-cli import writes it, build removes it from the pack).
   legacy_tray_images: uniqueItems(z.array(z.string().regex(/^[a-z][a-z0-9_]{0,39}(\.[a-z][a-z0-9_]{0,39})+$/)).min(1)).optional(),
   quiz: z.array(LessonQuizItem).length(6),
+  // SK-101: optional in the schema; content-cli validate requires exactly one in Scientist.
+  open_response: OpenResponse.optional(),
   vocab: z.array(VocabTerm).min(4).max(8),
   reward: Reward,
 });

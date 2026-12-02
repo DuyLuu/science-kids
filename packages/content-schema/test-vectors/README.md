@@ -9,7 +9,7 @@ Thư mục này thuộc tester. Dev đọc, không sửa: thấy case sai thì g
 | File | Hàm (vector, SQL) | Swift / Kotlin | Case | Chạy ở |
 | --- | --- | --- | --- | --- |
 | `item-scoring.json` | `score_item(item, tries, rules)` | `scoreItem` | 33 | app |
-| `lesson-score.json` | `score_lesson(quiz_results, warmup_results)` | `scoreLesson` | 11 | app, server |
+| `lesson-score.json` | `score_lesson(quiz_results, warmup_results)` | `scoreLesson` | 12 | app, server |
 | `stars.json` | `compute_stars(attempts, rules)` | `computeStars` | 27 | app, server |
 | `streak.json` | `compute_streak(studied_dates, today, rules)` | `computeStreak` | 18 | app, server |
 | `local-date.json` | `local_date(completed_at, timezone)` | `localDate` | 13 | app, server |
@@ -18,6 +18,7 @@ Thư mục này thuộc tester. Dev đọc, không sửa: thấy case sai thì g
 | `arrange-board.json` | `arrange_board(block, placed, actions, rules)` (SK-080 đợt 0) | `arrangeBoard` | 37 | app |
 | `arrange-board-scoring.json` | `score_arrange_item(block, actions, rules)` (SK-080 đợt 1, nối hai tầng) | `scoreArrangeItem` | 7 | app |
 | `key-point-pictures.json` | `key_point_pictures(key_points, groups)` (SK-069 mục 7; không nhận `rules`) | `KeyPointPictures.match` | 14 | app, tools |
+| `lesson-xp.json` | `compute_xp(score, game_completed, open_response, experiment_done, rules)` (SK-101) | `computeLessonXP` | 14 | app |
 | `vector.schema.json` | JSON Schema 2020-12 cho định dạng file | | | |
 | `tools/` | Công cụ của tester, không phải code sản phẩm (xem dưới) | | | |
 
@@ -124,6 +125,8 @@ Khác biệt của `one_group_at_a_time` (bốn lựa chọn tester **T5–T8**,
 - **Chưa phủ:** sao, XP (bộ khác); Chơi `arrange_board` (không tính điểm). Case 007 là `proposed` (`SK-080/T12`): câu `arrange_board` ở **Explorer** chạy `one_slot_at_a_time`, `tries` luôn 0 nên ghép hai tầng ra `no_tries` — luật tính điểm cho câu Explorer chưa chốt, chờ dev/PM.
 
 **`key-point-pictures` (SK-069 mục 7).** Harness gọi `key_point_pictures(input.key_points, input.groups)`, không truyền `rules`. `key_points` là `lesson.key_points[].en` theo thứ tự; `groups` là ô Học theo thứ tự, mỗi ô `{label, sentence}` lấy `label.en` và `sentence.en`. Kết quả là mảng dài bằng `key_points`: chỉ số ô của từng ý chính, `null` khi hết ô. Expected của mọi case lấy từ chính mã Swift đang chạy (`KeyPointPictures.match` trong `apps/ios/Packages/SKKit/Sources/LessonPlayer/LessonRecap.swift`), chạy lại bằng `swiftc` trên bản trích nguyên văn — sửa cách ghép ở Swift thì file này phải sửa theo, không phải ngược lại. `derived.key_point_scores` là ma trận điểm bước 2 (số từ chung giữa ý chính và `label + " " + sentence`), `run-reference.mjs` tính lại; đây là số mà cờ `--key-points` của `content-cli` phải in ra. `derived.key_point_warnings` (ghi ở case 005, 010, 011 theo SK-069 Quyết định 8) là kết quả mong đợi của hai cảnh báo `key_point_picture`: `no_shared_words` (ý chính không có ô nào chung đủ hai từ) và `same_best_group` (hai ý cùng nhắm một ô, ô tốt nhất lấy theo thứ tự bước 3). Cả hai tính trên ma trận điểm, không suy từ kết quả ghép; `check-vectors.mjs` tính lại từ ma trận, `run-reference.mjs` tính lại từ chữ EN và in cảnh báo của cả 14 case.
+
+**`lesson-xp` (SK-101, dev 02/12: XP của một lượt học, có câu hỏi mở).** Harness gọi `compute_xp(input.score, input.game_completed, input.open_response, input.experiment_done, rules)`. `score` là output của `score_lesson`; `open_response` là `null` (bài không có câu mở) hoặc `{ revealed, points_checked, points_total }`, chỉ giữ trên máy. Kết quả `{ correct, game_complete, lesson_complete, open_response, experiment, total }`: `correct` = `score.correct × xp_per_correct`, `game_complete` = `xp_game_complete` khi xong Chơi, `lesson_complete` = `xp_lesson_complete` khi đủ 6 câu, `open_response` = `xp_open_response` (thiếu khoá = 0) khi bé đã xem câu trả lời mẫu, **không phụ thuộc số ý tự đánh dấu** (D6: không chấm câu mở). Câu mở không nằm trong `quiz_results` nên không đổi điểm, sao, ngưỡng (`lesson-score-012`). Các khoá `xp_*` không có trong `default_rules` nên mọi case ghi trong `rules` của chính nó. Lỗi `invalid_open_response`: `revealed` khi quiz chưa đủ 6 câu, hay `points_checked > points_total`. **Thí nghiệm (pm Q2 02/12, dev lượt 2):** input thêm `experiment_done` (bé tới bước Giải thích; "Làm sau" hay bài không có thí nghiệm = `false`), kết quả thêm `experiment` = `xp_experiment` (thiếu khoá = 0) khi `experiment_done`, không phụ thuộc điểm quiz (thí nghiệm đứng trước Quiz, thoát trước Quiz vẫn giữ, case 013); `total` là tổng năm phần. Case 001–010 thêm `experiment_done: false`, `experiment: 0`, nghĩa không đổi. Cả 14 case `confirmed` (luật D6 và Q2 do pm chốt 02/12, số 10 ở `content/rules.json`). Harness Swift phải đọc `experiment_done` và xuất `experiment` (→ ios-dev).
 
 **Quy ước:**
 - Ngày là `YYYY-MM-DD` theo `local_date`. Thời điểm là ISO 8601 có `Z`, có thể có phần lẻ giây (`local-date-012`). Múi giờ là tên IANA.

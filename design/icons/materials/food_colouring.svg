@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · food_colouring · ba lọ nhỏ có ống nhỏ giọt, một giọt đỏ son (food colouring / màu thực phẩm). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#A93A27"><rect x="6" y="34" width="14" height="24" rx="3"/></g>
+  <g fill="#E2A52A"><rect x="25" y="34" width="14" height="24" rx="3"/></g>
+  <g fill="#2E4A6E"><rect x="44" y="34" width="14" height="24" rx="3"/></g>
+  <g fill="#4E4336"><path d="M9 34 V28 H17 V34 Z"/><path d="M10.4 28 C 10.4 22, 11.6 19, 13 19 C 14.4 19, 15.6 22, 15.6 28 Z"/></g>
+  <g fill="#4E4336"><path d="M28 34 V28 H36 V34 Z"/><path d="M29.4 28 C 29.4 22, 30.6 19, 32 19 C 33.4 19, 34.6 22, 34.6 28 Z"/></g>
+  <g fill="#4E4336"><path d="M47 34 V28 H55 V34 Z"/><path d="M48.4 28 C 48.4 22, 49.6 19, 51 19 C 52.4 19, 53.6 22, 53.6 28 Z"/></g>
+  <g fill="#FBF6EA"><rect x="9" y="42" width="8" height="9" rx="1.5"/></g>
+  <g fill="#FBF6EA"><rect x="28" y="42" width="8" height="9" rx="1.5"/></g>
+  <g fill="#FBF6EA"><rect x="47" y="42" width="8" height="9" rx="1.5"/></g>
+  <g fill="#A93A27"><path d="M13 6 C 13 6, 17.4 11.280000000000001, 17.4 15.240000000000002 A4.4 4.4 0 0 1 8.6 15.240000000000002 C 8.6 11.280000000000001, 13 6, 13 6 Z"/></g>
+</svg>

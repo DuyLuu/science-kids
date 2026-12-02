@@ -59,8 +59,9 @@ import Testing
     }
 
     static func expectOpens(_ root: URL, _ sample: Sample) async throws {
-        // E4 30/11: the pack `68a72d33ba4c` needs app 0.3.0 (SK-080 `arrange_board`), the app's version.
-        let pack = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.3.0")
+        // E4 30/11: the pack `68a72d33ba4c` needs app 0.3.0 (SK-080 `arrange_board`). SK-101: the pack
+        // `2159434a3473` is built with `--min-app-version 0.4.0` (Scientist blocks), the app's version.
+        let pack = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
         #expect(pack.rejected.isEmpty, "\(pack.rejected)")
         let topic = try #require(pack.library.topic(id: sample.topicID))
         #expect(topic.topic.title.vi == sample.topicTitleVI)

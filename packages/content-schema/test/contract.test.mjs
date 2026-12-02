@@ -20,7 +20,7 @@ const CONTRACT = {
   Topic: "kind schema_version id slug age_group order title question? strand level difficulty prerequisite_topic_ids is_free oak_unit_ref? sensitive? archived? ai_draft? misconceptions",
   Difficulty: "abstraction prior_knowledge misconception vocabulary science_skill",
   Misconception: "id key statement correction note?",
-  Lesson: "kind schema_version id topic_id slug order stage title objective key_points est_minutes sensitive? archived? ai_draft? thinking_tool? cover_image? warmup learn play? legacy_tray_images? quiz vocab reward", // legacy_tray_images: SK-078, authoring only (build removes it); thinking_tool: SK-080
+  Lesson: "kind schema_version id topic_id slug order stage title objective key_points est_minutes sensitive? archived? ai_draft? thinking_tool? cover_image? warmup learn play? experiment? legacy_tray_images? quiz open_response? vocab reward", // legacy_tray_images: SK-078, authoring only (build removes it); thinking_tool: SK-080; experiment, open_response: SK-101
   Reward: "collectible?",
   CoverImage: "image_key asset?", // topic list thumbnail (topic-lessons-spec 2.4 step 4)
   BlockBase: BLOCK_BASE,
@@ -40,6 +40,18 @@ const CONTRACT = {
   ArrangeArrow: "from to label",
   ArrangeTick: "slot label",
   ArrangeAxis: "ends ticks?",
+  // SK-101: Scientist Đọc, Thí nghiệm, Câu hỏi mở.
+  ReadPassage: `${BLOCK_BASE} paragraphs stop_and_think?`,
+  ReadParagraph: "key text terms? image? fact?",
+  ReadTerm: "term_key start length",
+  PictureChoice: "key label image?",
+  StopAndThink: "after_paragraph question options",
+  ChoicePrompt: "question options",
+  HomeExperiment: `${BLOCK_BASE} minutes title goal safety materials predict steps observe explanation`,
+  ExperimentMaterial: "key material_id label",
+  ExperimentStep: "key text adult? image?",
+  OpenResponse: `${BLOCK_BASE} dok prompt image? hints sample_answer points`,
+  OpenPoint: "key text",
   QuizBase: QUIZ_BASE,
   ChoiceOption: "key label image? correct feedback?",
   SingleChoice: `${QUIZ_BASE} options`,
@@ -62,9 +74,9 @@ const CONTRACT = {
 const UNIONS = {
   QuizItem: ["format", ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"]],
   RecallFrom: ["kind", ["prior_knowledge", "lesson"]],
-  LearnBlock: ["type", ["explore_groups", "sentence_card", "word_list"]],
+  LearnBlock: ["type", ["explore_groups", "sentence_card", "word_list", "read_passage"]], // SK-101: read_passage
   PlayBlock: ["type", ["sort_into_groups", "arrange_board"]], // SK-078: build_tray removed; SK-080: arrange_board
-  Block: ["type", ["explore_groups", "sentence_card", "word_list", "sort_into_groups", "arrange_board"]],
+  Block: ["type", ["explore_groups", "sentence_card", "word_list", "sort_into_groups", "arrange_board", "read_passage", "home_experiment", "open_response"]],
 };
 
 const ENUMS = {

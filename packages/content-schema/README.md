@@ -144,6 +144,16 @@ Luật theo nhóm tuổi (format được dùng, số lựa chọn, hình bắt 
 
 Mọi object đều đóng: trường không có trong bảng là lỗi.
 
+### Block Scientist (SK-101, dev 02/12)
+
+| Block | Chỗ | Trường |
+| --- | --- | --- |
+| `read_passage` | `lesson.learn[]` | `paragraphs[1..6]`: `{ key, text: Spoken, terms?: [{ term_key, start, length }], image?, fact? }`; `stop_and_think?`: `{ after_paragraph, question, options[2..3] }` |
+| `home_experiment` | `lesson.experiment?` | `minutes` 1–30, `title`, `goal`, `safety`, `materials[1..6]` `{ key, material_id, label }`, `predict`/`observe` `{ question, options[2..3] }`, `steps[3..6]` `{ key, text, adult?, image? }`, `explanation` |
+| `open_response` | `lesson.open_response?` | `dok: 3`, `prompt`, `image?`, `hints[1..3]`, `sample_answer`, `points[2..3]` `{ key, text }` |
+
+Lựa chọn của Dừng lại nghĩ, Dự đoán, Quan sát là `PictureChoice` `{ key, label, image? }`: không `correct`, không chấm. `terms[].start/length` tính theo UTF-16 trên `text.en` (đã bỏ dấu in đậm). `refs.mjs` kiểm `after_paragraph` ≤ số đoạn − 1, `term_key` có trong `vocab`, từ nằm trong `text.en` và theo thứ tự. Không trường nào chứa chữ, ảnh, âm do bé tạo. Số đoạn, số từ, luật an toàn đồ dùng và "đúng 1 mỗi bài" là luật soạn của `content-cli` (`rules.json › scientist`). Fixture: `fixtures/variants/scientist-blocks.json` (hợp lệ), `fixtures/invalid/read-stop-after-last.json`, `read-term-unknown.json`, `experiment-two-steps.json`, `open-response-dok-2.json`.
+
 ## Danh mục syllabus (`syllabus.schema.json`, SK-030)
 
 `content/syllabus.json`: mọi nhóm tuổi, chủ đề và bài theo thứ tự đã duyệt, app iOS đọc từ bundle ([SK-030](../../docs/backlog/SK-030-full-syllabus-no-lock.md)). Không có trường `kind`; file nhận ra theo tên. Chỉ có JSON Schema (Ajv), chưa có bản zod (thêm khi CMS cần).
@@ -166,7 +176,7 @@ validateSyllabus(data, { content: { root: "content", topics: [{ id, slug, age_gr
 // -> { ok, schemaOk, refsChecked, issues: [{ pointer, code, severity, message }], counts }
 ```
 
-`test/syllabus.test.mjs` kiểm mỗi luật bằng một mẫu nhỏ, rồi kiểm file thật `content/syllabus.json`: đúng schema và luật, số nhóm, chủ đề, bài theo lần duyệt mới nhất (SK-100: 10, 14, 9 chủ đề; 64, 97, 65 bài; tổng 33, 226; Scientist thêm thứ tự key và topic_id đối chiếu `content/scientist/*/_topic.md`), không ô nào trỏ tới nội dung lưu kho, và mọi id đối chiếu với markdown trong `content/`. Markdown đọc bằng `contentIndex` của `tools/content-cli` (một parser duy nhất), nên test này cần `npm install` trong `tools/content-cli`. Duyệt lại syllabus làm đổi số chủ đề hay bài thì sửa con số trong test cùng lúc.
+`test/syllabus.test.mjs` kiểm mỗi luật bằng một mẫu nhỏ, rồi kiểm file thật `content/syllabus.json`: đúng schema và luật, số nhóm, chủ đề, bài theo lần duyệt mới nhất (SK-100b: 10, 14, 9 chủ đề; 64, 97, 67 bài; tổng 33, 228; Scientist thêm thứ tự key và topic_id đối chiếu `content/scientist/*/_topic.md`), không ô nào trỏ tới nội dung lưu kho, và mọi id đối chiếu với markdown trong `content/`. Markdown đọc bằng `contentIndex` của `tools/content-cli` (một parser duy nhất), nên test này cần `npm install` trong `tools/content-cli`. Duyệt lại syllabus làm đổi số chủ đề hay bài thì sửa con số trong test cùng lúc.
 
 ## Thư mục
 

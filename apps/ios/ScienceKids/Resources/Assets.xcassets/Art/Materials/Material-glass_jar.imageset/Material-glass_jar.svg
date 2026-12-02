@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · glass_jar · lọ trong có nắp gỉ đồng (jar / lọ thuỷ tinh). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#CFDCD8"><path d="M17 20 C 14 23, 13 26, 13 30 V54 C 13 58, 16 61, 21 61 H43 C 48 61, 51 58, 51 54 V30 C 51 26, 50 23, 47 20 Z"/></g>
+  <g fill="#9FBDB8"><path d="M13 50 H51 V54 C 51 58, 48 61, 43 61 H21 C 16 61, 13 58, 13 54 Z"/></g>
+  <g fill="#3B6E6A"><rect x="15" y="8" width="34" height="13" rx="2.4"/></g>
+  <g fill="#2F5B57"><rect x="15" y="12" width="34" height="1.6"/><rect x="15" y="16" width="34" height="1.6"/></g>
+  <g fill="#FBF6EA"><rect x="18" y="27" width="3" height="18" rx="1.5"/><rect x="18" y="47.4" width="3" height="3" rx="1.5"/></g>
+</svg>

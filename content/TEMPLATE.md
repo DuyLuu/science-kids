@@ -1,6 +1,6 @@
 # Khung một bài (TEMPLATE)
 
-Khung chuẩn cho mỗi bài `content/<age_group>/<topic_slug>/<nn>-<lesson_slug>.md` và mỗi chủ đề `content/<age_group>/<topic_slug>/_topic.md`. Bài mẫu chuẩn chất lượng: `content/discoverer/be-mat-trai-dat/01-dat-va-nuoc-tren-trai-dat.md` *Đất và nước trên Trái Đất* (Duy chốt 22/11, SK-062 Quyết định 15). Chủ đề *Ăn uống lành mạnh* đã lưu kho, không dùng làm mẫu. Tên trường theo SK-001 "Hợp đồng trường v1".
+Khung chuẩn cho mỗi bài `content/<age_group>/<topic_slug>/<nn>-<lesson_slug>.md` và mỗi chủ đề `content/<age_group>/<topic_slug>/_topic.md`. Bài mẫu chuẩn chất lượng: `content/discoverer/be-mat-trai-dat/01-dat-va-nuoc-tren-trai-dat.md` *Đất và nước trên Trái Đất* (Duy chốt 22/11, SK-062 Quyết định 15). Chủ đề *Ăn uống lành mạnh* đã lưu kho, không dùng làm mẫu. Tên trường theo SK-001 "Hợp đồng trường v1". Bài Scientist (Đọc, Thí nghiệm, Câu hỏi mở): luật ở mục A đoạn **Bài Scientist (SK-101)**, khung ở mục B, mẫu block ở mục C; bài mẫu `content/scientist/he-mat-troi-va-trong-luc/04-vi-sao-co-mua.md` *Vì sao có mùa?* (nháp AI 02/12, chưa duyệt).
 
 ## A. Hướng dẫn cho biên tập
 
@@ -311,6 +311,90 @@ Số lấy từ SK-026, mục "Đặc tả theo nhóm tuổi", chỉ với 6 for
 - Chỉ Duy hoặc người duyệt chuyên môn đổi sang `false`, sau khi đã đọc duyệt cả bài.
 - Biên tập tự viết từ đầu thì để `false`.
 
+**Bài Scientist: Đọc, Thí nghiệm, Câu hỏi mở (SK-101)** *(nháp AI, 02/12; cú pháp theo "Hợp đồng markdown Scientist" của dev trong `docs/backlog/SK-101-scientist-lesson-format.md`, PM chốt D1–D7 và Q1–Q5)*
+
+Bé 9–11 học một bài 10–12 phút: đọc một đoạn EN dài, làm một thí nghiệm nhỏ ở nhà cùng người lớn (tuỳ bài), trả lời một câu hỏi mở bằng cách nói to, không gõ chữ. Mọi luật chung ở trên (G1–G5, Hình, Khung ảnh, Quiz, Phản hồi, SK-047) vẫn áp; đoạn này chỉ ghi phần riêng.
+
+*Cấu trúc bài.* Thứ tự mục trong file (máy kiểm thứ tự):
+
+| Mục | Nội dung | Bắt buộc |
+| --- | --- | --- |
+| `## Tiêu đề`, `## Mục tiêu`, `## Ý chính` | như Discoverer | có |
+| `## Khởi động` | 2–3 câu, DOK 1–2 (không DOK 3: `warmup.exclude_dok`), có `recall_from` | có |
+| `## Đọc` | `### read` (`read_passage`), rồi `### new_words` (`word_list`, trang Từ vựng cuối Đọc) | có, đúng một `read_passage` |
+| `## Chơi` | một `### arrange` (`arrange_board`; Scientist chỉ có dạng này, `play_types`) | như Discoverer: bỏ hẳn mục khi bài chưa có Chơi hợp |
+| `## Thí nghiệm` | 0 hoặc 1 `### exp` (`home_experiment`) | tuỳ bài; không có thì bỏ hẳn tiêu đề |
+| `## Quiz` | `q1`…`q6` | có, đúng sáu câu |
+| `## Câu hỏi mở` | đúng một `### open` (`open_response`); app hiện như câu thứ bảy của Quiz | có |
+| `## Từ vựng`, `## Thưởng`, Ghi chú | như Discoverer | có |
+
+- `## Đọc` là tên Scientist của `## Học` (máy nhận cả hai, JSON vẫn là `learn[]`); Explorer, Discoverer giữ `## Học`.
+- Trên app, header có năm ô: Khởi động · Đọc · Chơi · Thí nghiệm · Quiz (bài không thí nghiệm bốn ô). Từ vựng là trang cuối của Đọc; câu hỏi mở là câu cuối của Quiz (D1).
+- Chữ giao diện không viết trong bài: "Đoạn 2/4", "Dừng lại nghĩ", "Em làm cùng người lớn", "Làm sau", "Xem câu trả lời mẫu", "Em đã nghĩ tới ý nào?", "Did you know?", "Nói to câu trả lời của em cho người lớn nghe".
+
+*Giới hạn chữ* (đếm từ EN; D3, `rules.json › scientist.authoring`; "lỗi" chặn `build`, "cảnh báo" biên tập vẫn sửa hoặc ghi lý do bằng dòng `>`):
+
+| Chỗ | Giới hạn | Mức |
+| --- | --- | --- |
+| Mỗi câu EN ở mọi chỗ (câu hỏi, gợi ý, giải thích, `feedback`, đoạn đọc, bước) | 15 từ, soạn nhắm 12 | cảnh báo `age_words_en` |
+| Đoạn đọc | 3–5 đoạn, tổng 150–250 từ; mỗi đoạn ≤ 55 từ (gần 250 thì phải năm đoạn) | lỗi |
+| Ký tự mỗi đoạn đọc (bỏ `**`, `{key}`) | EN ≈ ≤ 290 ký tự, VI ≈ ≤ 270 ký tự (designer đo trên iPhone bật VI, SK-101 lượt 3) | người duyệt (dev có thể thêm cảnh báo `read_paragraph_chars`) |
+| `image.alt.en` mọi hình | ≤ 10 từ | cảnh báo `alt_words_en` |
+| Câu Dừng lại nghĩ · lựa chọn | ≤ 15 từ · ≤ 6 từ, 2–3 lựa chọn | cảnh báo |
+| `fact` trong đoạn đọc | tối đa một đoạn mỗi bài | cảnh báo |
+| Mục tiêu thí nghiệm · bước (cộng cả `adult`) · giải thích | ≤ 12 · ≤ 22 · ≤ 45 từ | cảnh báo |
+| Đồ dùng | 1–6 món, nên ≤ 4 | cảnh báo khi > 4 |
+| Câu hỏi mở · câu trả lời mẫu | ≤ 15 · ≤ 40 từ | lỗi |
+| Ý chấm của câu mở | 2–3 ý, mỗi ý ≤ 6 từ | cảnh báo |
+| Từ mới `tier: core` | 4–5 mỗi bài, tổng từ vựng 4–8 | |
+| Số từ EN trên một màn Quiz | ≤ 40–50 | người duyệt |
+
+Ghi số từ đếm tay vào dòng `>` của mỗi block (máy đếm lại). Dynamic Type lớn thì thẻ cuộn, không cắt chữ, nên không rút chữ chỉ vì cỡ chữ lớn.
+
+**Số ký tự mỗi đoạn đọc** (designer đo 02/12 trên artboard iPhone 390 × 844, bật phụ đề VI, chữ Be Vietnam Pro): giới hạn 55 từ chưa đủ, đoạn tràn khung là do **số ký tự**. Giữ mỗi đoạn **EN khoảng ≤ 290 ký tự**, **VI khoảng ≤ 270 ký tự** (đếm cả dấu cách, bỏ dấu `**` và `{key}`). Đoạn có `fact` vẫn theo mức này (iPhone mở `fact` bằng mẩu giấy riêng). Vượt mức thì app co ảnh đoạn (150 xuống tối thiểu 104), quá nữa là tràn: rút một mệnh đề phụ thay vì chia câu. Ghi số ký tự đoạn dài nhất vào dòng `>` dưới `## Đọc`. Bài mẫu: đoạn năm của `scientist/he-mat-troi-va-trong-luc/04-vi-sao-co-mua.md` rút từ 296 xuống khoảng 283 ký tự EN.
+
+*Đọc (`read_passage`).*
+- Mỗi đoạn một ý chính, đi từ cụ thể tới trừu tượng; đoạn đầu nhắc ngắn điều bé đã biết (bé có thể chưa học Discoverer, G5), các đoạn sau đào sâu "vì sao, như thế nào". Ý chính của bài phải nằm trong đoạn đọc (bé nghe ý chính ở Tổng kết, sau Quiz).
+- Mỗi đoạn có hình (ảnh thật trước; sơ đồ thì giấy cắt style E) và phụ đề VI cùng nội dung, không thêm bớt ý (bé ở chế độ một thứ tiếng chỉ nghe một bản).
+- **Từ in đậm** chỉ ở `text.en`: `**axis**` trỏ tới từ ở `## Từ vựng` có `term.en` trùng (nhận đuôi -s, -es, -ed, -ing); dạng khác hẳn thì ghi key ngay sau: `**tilted**{tilt}`. In đậm mỗi từ một lần, ở lần gặp đầu. Không in đậm trong `text.vi`. Mọi từ core phải được in đậm ở phần Đọc; từ `extra` in đậm khi có trong đoạn.
+- **Dừng lại nghĩ** (0–1 mỗi bài, khuyến khích có): `stop.after` là số đoạn đứng trước (1 tới số đoạn trừ một), `stop.question.*`, 2–3 `#### think` có hình. Không `correct`, không `feedback`, không chấm (D6). Hỏi một dự đoán mà đoạn ngay sau trả lời ("Mặt Trời thấp thì đất ấm nhanh hay chậm?"), không hỏi lại điều vừa đọc. Hình lựa chọn tả kết quả, không vẽ sẵn gợi ý.
+- **`fact`** ("Did you know?", tối đa một đoạn): luật như `fact` Explorer (mục A đoạn `fact`: gây tò mò, đúng khoa học, một dòng `> [CẦN KIỂM]` có nguồn, không trùng `fact` thẻ thưởng), nhưng câu theo giới hạn Scientist (mỗi câu ≤ 15 từ, tối đa hai câu).
+- Dòng `>` dưới đoạn: `[CẦN KIỂM]` cho mọi số liệu, khẳng định khoa học chưa có nguồn đã mở.
+
+*Thí nghiệm (`home_experiment`).*
+- **Cả chủ đề:** ít nhất một bài, nhiều nhất một nửa số bài có thí nghiệm (cảnh báo `experiment_topic_count`). Biên tập ghi kế hoạch thí nghiệm của chủ đề ở `_topic.md`.
+- Thí nghiệm mô hình hay đo đơn giản, làm trong 5–15 phút (`minutes`), nối thẳng một đoạn đọc và ít nhất một câu Quiz. Bé không phải làm thí nghiệm mới trả lời được Quiz (có nút "Làm sau").
+- **Luật an toàn đồ dùng** (Q3, PM chốt 02/12):
+  - Chỉ đồ nhà bếp, đồ học tập phổ biến; `material_id` lấy trong thư viện icon `rules.json › scientist.authoring.home_experiment.material_ids` (id lạ chỉ cảnh báo; cần icon mới thì ghi đề xuất cho designer ở Ghi chú cho hoạ sĩ).
+  - **Cấm** (máy chặn bằng lỗi `experiment_material_banned` ở nhãn đồ dùng, `material_id` và chữ của bước): lửa, nến, diêm, bật lửa; dao, lưỡi dao; điện lưới, ổ cắm, phích cắm; nước sôi, nước nóng, bếp, lò; thuỷ tinh vỡ; hoá chất tẩy rửa, cồn, xăng, axit. Danh sách đủ ở `rules.json`.
+  - **Được phép:** giấm, muối nở (đồ bếp phổ biến); đèn pin chạy pin; kéo, nhưng ghi rõ "kéo trẻ em đầu tròn" · "safety scissors" ở nhãn, và bước dùng kéo phải có `adult.*`.
+  - Dòng `safety.*` bắt buộc, một câu nói điều nguy hiểm riêng của thí nghiệm này ("Never shine it into anyone's eyes."). Ô "Em làm cùng người lớn" là của app, không viết.
+  - Bước nào người lớn làm (cầm đèn, cắt, rót nước) thì ghi `adult.*` ở bước đó.
+  - Không đưa vào miệng, không nếm, không ngửi hoá chất; thức ăn dùng làm đồ thí nghiệm thì bước cuối không bảo bé ăn.
+- **Không lưu gì của bé:** không bước nào bảo bé chụp ảnh, quay phim, ghi âm, gõ chữ vào app hay gửi kết quả cho ai. Ghi chép thì ghi ra giấy ở nhà.
+- **Dự đoán và Quan sát** (2–3 lựa chọn mỗi phần, có hình, không `correct`): Quan sát nên dùng lại đúng các hình Dự đoán (brief "Dùng lại hình `exp_pred_…`.") để bé so điều đoán với điều thấy. Kết quả ở nhà có thể khác; `explanation` nói điều thường thấy và vì sao, rồi nối về hiện tượng thật của bài, không nói "nếu em thấy khác là em làm sai".
+- Bước 3–6, theo thứ tự, mỗi bước một hình. Đo bằng đơn vị viết chữ ("thirty centimetres" · "ba mươi xăng-ti-mét"), không viết tắt.
+
+*Câu hỏi mở (`open_response`).*
+- Đúng một mỗi bài, `dok: 3`. Câu "Vì sao…?", "Điều gì sẽ xảy ra nếu…?" mà bé trả lời bằng cách nối ít nhất hai ý của bài. Không hỏi ý kiến riêng, chuyện nhà, cảm xúc (không thu thập gì về bé).
+- `hints.1`…`hints.3` (1–3 câu, đánh số liền): mỗi gợi ý trỏ một nhánh cần nghĩ, không nói kết luận.
+- `sample.*` là câu trả lời mẫu ngắn, đúng khoa học; mỗi `#### point` là một ý của câu mẫu (2–3 ý, ≤ 6 từ), viết như mẩu ghi chú để bé tự đánh dấu "em đã nghĩ tới". Ý không trùng chữ gợi ý.
+- Không chấm, không vào sao, cộng XP nỗ lực cố định khi bé xem câu mẫu (`xp_open_response`).
+
+*Quiz Scientist* (bảng luật theo nhóm tuổi ở trên): DOK 1·3·2 xếp dễ tới khó (câu 1 DOK 1, câu 5–6 DOK 3); `single_choice` đúng bốn lựa chọn; 1–2 câu misconception; ít nhất ba format; câu 6 lời Na. DOK 3 ở Scientist là "chọn lý do đúng nhất", "điều gì phải giữ nguyên", "bằng chứng nào bác ý này", "bắt lỗi lời Na". Cả chủ đề dùng đủ `single_choice`, `true_false`, `fill_blank_bank`, `order_sequence` (`rules.json › scientist.topic.required_formats`).
+
+*Hình ở bài Scientist* (luật Hình, Khung ảnh ở trên vẫn áp):
+- **Mọi lựa chọn có hình**: lựa chọn và thẻ Quiz, Khởi động; `#### think`, `#### predict`, `#### observe`; mọi `#### paragraph`, `#### step`; câu hỏi mở. Máy cảnh báo `image_missing` ở chỗ thiếu.
+- Ảnh thật CC0, PD, CC BY trước; chỉ khi không có ảnh hợp lệ, hoặc là sơ đồ mô hình không chụp được, thì `[hình vẽ]` giấy cắt style E do designer vẽ (credit "Science Kids", `changes: ["drawn"]`, không ảnh AI, không chữ, không mũi tên). Brief ghi "giấy cắt style E (SK-101)" hoặc ticket của chủ đề.
+- **Đồ dùng thí nghiệm không viết hình**: icon giấy cắt dùng chung theo `material_id` (D4).
+- Brief ảnh thật kết thúc bằng `Từ khoá tìm ảnh (EN): …` như mọi nhóm.
+- Sơ đồ Trái Đất từ vũ trụ: theo ngoại lệ của Discoverer #7 (bộ mảnh chung, không châu lục thật); chủ đề Scientist muốn dùng thì ghi ở Quy ước hình của `_topic.md` và hỏi PM.
+- Bước thí nghiệm không vẽ tay, không vẽ bé; đồ vật trong sơ đồ được "treo" như đang được cầm.
+
+*G1–G5 ở Scientist:* tên bài, Mục tiêu, ý chính, tên thí nghiệm không xoay quanh một người, một nước, một dụng cụ. Thí nghiệm là cách nhìn hiện tượng tự nhiên (đèn pin là mô hình Mặt Trời), không phải bài về cách dùng dụng cụ (G3). Ví dụ Việt Nam trong đoạn đọc, Quiz luôn đứng cạnh ví dụ ở nơi khác.
+
+*Kiểm trước khi giao (biên tập tự rà):* tổng từ và từ mỗi đoạn; mọi từ in đậm có ở `## Từ vựng`; `stop.after` nhỏ hơn số đoạn; đồ dùng không có chữ cấm, có `adult.*` ở bước người lớn làm; câu mẫu và ý chấm khớp nhau; mỗi `[CẦN KIỂM]` có nguồn; bảng "số chỗ dùng mỗi ảnh" ở Ghi chú cho hoạ sĩ.
+
 ## B. Khung bài
 
 Chép nguyên khối dưới đây. Dấu `…` là chỗ điền. Mẫu theo từng `format` và từng block nằm ở mục C.
@@ -451,6 +535,66 @@ Chữ tự do: ảnh cần tìm, hình dùng lại, chỗ khó tìm ảnh thật
 ## Ghi chú cho dev
 
 Chữ tự do: block type, asset cần, chỗ lệch canvas, đề xuất schema.
+````
+
+Khung bài **Scientist** (SK-101): như khung trên, khác ở `## Đọc`, `## Thí nghiệm`, `## Câu hỏi mở`. Mẫu đủ dòng của ba block ở mục C; luật ở mục A đoạn **Bài Scientist**.
+
+````markdown
+---
+id:
+topic: <slug chủ đề Scientist>
+slug: <slug bài>
+order: 4
+stage: core
+est_minutes: 12
+sensitive: false
+archived: false
+ai_draft: true
+thinking_tool: causal_chain
+---
+
+## Tiêu đề
+## Mục tiêu
+## Ý chính
+## Khởi động
+> 2–3 câu, DOK 1–2, như Discoverer
+
+## Đọc
+
+### read
+id:
+type: read_passage
+version: 1
+stop.after: 3
+stop.question.en: …
+stop.question.vi: …
+#### paragraph read_p1          (3–5 đoạn)
+#### think read_think_…         (2–3, khi có stop.*)
+
+### new_words
+id:
+type: word_list
+version: 1
+title.en: New words
+title.vi: Từ vựng
+term_keys: …                    (từ core)
+
+## Chơi
+### arrange                     (arrange_board; bỏ hẳn mục khi chưa có Chơi hợp)
+
+## Thí nghiệm                    (bỏ hẳn mục khi bài không có thí nghiệm)
+### exp
+
+## Quiz
+### q1 … ### q6
+
+## Câu hỏi mở
+### open
+
+## Từ vựng
+## Thưởng
+## Ghi chú cho hoạ sĩ
+## Ghi chú cho dev
 ````
 
 Khung `_topic.md`:
@@ -726,6 +870,114 @@ feedback.vi: …
 
 (Ghi chú trong ngoặc ở mục C chỉ để giải thích, không chép vào bài. Mỗi `messages.*` viết thành hai dòng `.en` và `.vi` riêng.)
 
+**Ba block Scientist (SK-101)** *(nháp AI, 02/12; cú pháp đúng "Hợp đồng markdown Scientist" của dev)*. Ví dụ lấy từ bài mẫu *Vì sao có mùa?*; luật ở mục A đoạn **Bài Scientist**.
+
+````markdown
+## Đọc
+
+### read
+id:
+type: read_passage
+version: 1
+stop.after: 3                    (tuỳ chọn; 0–1 câu Dừng lại nghĩ mỗi bài; hiện sau đoạn thứ mấy, từ 1 tới số đoạn trừ 1)
+stop.question.en: In winter, the Sun stays low. Will the ground warm faster or slower?   (≤ 15 từ)
+stop.question.vi: Mùa đông, Mặt Trời ở thấp. Mặt đất sẽ ấm nhanh hơn hay chậm hơn?
+
+#### paragraph read_p1            (3–5 đoạn theo thứ tự đọc; mỗi đoạn ≤ 55 từ EN, EN ≈ ≤ 290 ký tự, VI ≈ ≤ 270 ký tự; cả bài 150–250 từ)
+text.en: Earth spins around an imaginary line called its **axis**. The axis is **tilted**{tilt}, and it always leans the same way.   (in đậm từ ở ## Từ vựng; dạng khác thì {key})
+text.vi: Trái Đất tự quay quanh một đường tưởng tượng gọi là trục. Trục này nghiêng, và luôn nghiêng về cùng một phía.   (không in đậm)
+image.brief: [hình vẽ] Giấy cắt style E (SK-101), … Không mũi tên, không chữ, không số.
+image.alt.en: …
+image.alt.vi: …
+fact.en: Earth is closest to the Sun in early January. That is winter in the north!   (tuỳ chọn, "Did you know?"; tối đa một đoạn mỗi bài)
+fact.vi: Trái Đất ở gần Mặt Trời nhất vào đầu tháng Một. Lúc đó nửa phía bắc đang là mùa đông!
+> [CẦN KIỂM] … Nguồn: <tổ chức>, "<tên trang>", <link> (đã mở <ngày> hoặc chưa mở)
+
+#### think read_think_faster      (2–3 lựa chọn Dừng lại nghĩ; viết ngay sau đoạn thứ `stop.after`, như fixture của dev và bài mẫu; không correct, không feedback)
+label.en: It warms faster        (≤ 6 từ)
+label.vi: Ấm nhanh hơn
+image.brief: …                   (bắt buộc; hình tả kết quả)
+image.alt.en: …
+image.alt.vi: …
+
+### new_words
+id:
+type: word_list
+version: 1
+title.en: New words
+title.vi: Từ vựng
+term_keys: axis, tilt, hemisphere, equator
+
+## Thí nghiệm
+
+### exp
+id:
+type: home_experiment
+version: 1
+minutes: 10                      (số phút làm, 1–30)
+title.en: Straight and slanted light
+title.vi: Nắng thẳng, nắng xiên
+goal.en: See how slanted light spreads out.   (≤ 12 từ)
+goal.vi: Xem ánh sáng chiếu xiên trải rộng ra thế nào.
+safety.en: Use a battery torch only. Never shine it into anyone's eyes.   (bắt buộc; ô "Em làm cùng người lớn" là của app)
+safety.vi: Chỉ dùng đèn pin chạy pin. Không bao giờ chiếu vào mắt ai.
+predict.question.en: If you tilt the torch, what will happen to the patch of light?
+predict.question.vi: Nếu em nghiêng đèn pin, vệt sáng sẽ thế nào?
+observe.question.en: What happened to the patch when the torch was tilted?
+observe.question.vi: Khi nghiêng đèn pin, vệt sáng đã thế nào?
+explanation.en: …                (≤ 45 từ; điều thường thấy, vì sao, nối về hiện tượng thật)
+explanation.vi: …
+
+#### material exp_torch           (1–6 món, nên ≤ 4; không viết hình: icon chung theo material_id)
+material_id: torch
+label.en: torch (battery)
+label.vi: đèn pin (chạy pin)
+
+#### predict exp_pred_bigger       (2–3 lựa chọn Dự đoán, có hình, không correct)
+label.en: It gets bigger and dimmer
+label.vi: To hơn và mờ hơn
+image.brief: …
+image.alt.en: …
+image.alt.vi: …
+
+#### step exp_s2                   (3–6 bước theo thứ tự, mỗi bước có hình; text cộng adult ≤ 22 từ)
+text.en: Hold the torch straight down, thirty centimetres above the paper. Draw around the light.
+text.vi: Cầm đèn pin chiếu thẳng xuống, cách tờ giấy ba mươi xăng-ti-mét. Vẽ viền quanh vệt sáng.
+adult.en: A grown-up holds the torch. You draw.   (tuỳ chọn; bắt buộc ở bước người lớn làm, bước dùng kéo)
+adult.vi: Người lớn cầm đèn, em vẽ.
+image.brief: …                   (không vẽ tay)
+image.alt.en: …
+image.alt.vi: …
+
+#### observe exp_obs_bigger        (2–3 lựa chọn Quan sát; nên dùng lại hình Dự đoán)
+label.en: It got bigger and dimmer
+label.vi: To hơn và mờ hơn
+image.brief: Dùng lại hình `exp_pred_bigger`.
+image.alt.en: …
+image.alt.vi: …
+
+## Câu hỏi mở
+
+### open
+id:
+type: open_response
+version: 1
+dok: 3                           (luôn 3)
+prompt.en: What would happen to the seasons if Earth's axis were not tilted?   (≤ 15 từ)
+prompt.vi: Nếu trục Trái Đất không nghiêng thì các mùa sẽ ra sao?
+image.brief: …
+image.alt.en: …
+image.alt.vi: …
+hints.1.en: Think about how sunlight would hit each place all year.   (1–3 gợi ý, đánh số liền)
+hints.1.vi: Em nghĩ xem nắng sẽ chiếu xuống mỗi nơi thế nào suốt cả năm.
+sample.en: Sunlight would hit each place the same way all year. Days would stay the same length. So summer and winter would almost disappear.   (≤ 40 từ)
+sample.vi: …
+
+#### point open_same_light         (2–3 ý, mỗi ý ≤ 6 từ; bé tự đánh dấu, không chấm)
+text.en: Same sunlight all year
+text.vi: Nắng như nhau cả năm
+````
+
 **Khay `build_tray`: đã bỏ (SK-078, 28/11)** *(nháp AI)*
 - Không viết khay mới ở nhóm tuổi nào. Luật khay SK-072 (`capacity`, `success_when`, `messages.full`, `has_limited`, `missing`, `balanced`, nhóm `role`) hết hiệu lực.
 - Bài cũ còn khối `### tray` `type: build_tray`: giữ nguyên làm nguyên liệu cho lần đổi (SK-071 bước 2 cho Explorer, SK-079 cho Discoverer). Máy đọc qua không lỗi, **không đóng vào gói**, báo cảnh báo `play_legacy_tray`; trong app bài đó đi thẳng từ Học sang Quiz. Bài mới chưa có dạng Chơi hợp thì không viết `## Chơi`.
@@ -834,9 +1086,11 @@ Bé ráp lại hình tư duy của bài: chạm thẻ trong kho rồi chạm ô 
 | `## Mục tiêu` → `en:` / `vi:` | `objective` |
 | `## Ý chính` → `1.en` … `3.vi` | `key_points[0..2]` (đúng 3) |
 | `## Khởi động` → mỗi `###` | `warmup[]` (0–3 QuizItem) |
-| `## Học` → mỗi `###` | `learn[]` (≥ 1 block, theo thứ tự trong file) |
+| `## Học` → mỗi `###` (Scientist: `## Đọc`, cùng mục) | `learn[]` (≥ 1 block, theo thứ tự trong file) |
 | `## Chơi` → một `###` | `play` (đúng 1 block) |
+| `## Thí nghiệm` → `###` (0 hoặc 1, SK-101) | `experiment?` |
 | `## Quiz` → mỗi `###` | `quiz[]` (đúng 6) |
+| `## Câu hỏi mở` → `###` (đúng 1 ở Scientist, SK-101) | `open_response?` |
 | `## Từ vựng` → mỗi `###` | `vocab[]` (4–8) |
 | `## Thưởng` → `###` (0 hoặc 1) | `reward.collectible` (trống thì `reward: {}`) |
 | `## Ghi chú cho hoạ sĩ`, `## Ghi chú cho dev` | (không có) |
@@ -883,6 +1137,9 @@ Bé ráp lại hình tư duy của bài: chạm thẻ trong kho rồi chạm ô 
 | `sentence_card` | `text.*` · `image.*` | `text` · `image?` |
 | `arrange_board` (SK-080, `### arrange`) | `prompt.*` · `layout:` · `fixed:` · `axis.*` · `background_image.*` · `messages.start.*` · `messages.done.*` · mỗi `#### slot`, `#### card` như câu quiz `arrange_board` | `prompt` · `layout` · `slots[]` · `cards[]` · `fixed?` · `axis?` · `arrows?[]` · `background_image?` · `messages.start` · `messages.done` |
 | `word_list` | `title.*` · `term_keys: k1, k2` | `title?` · `term_keys[]` (key trong `## Từ vựng`) |
+| `read_passage` (SK-101, `### read` dưới `## Đọc`) | `stop.after:` · `stop.question.*` · mỗi `#### paragraph <key>`: `text.*` (từ `**…**` hay `**…**{key}` trong `text.en`) · `image.*` · `fact.*` · mỗi `#### think <key>`: `label.*` · `image.*` | `paragraphs[]`: `key` · `text` · `terms?[]` (`term_key`, `start`, `length` theo UTF-16 trên chữ đã bỏ dấu) · `image?` · `fact?` · `stop_and_think?`: `after_paragraph` · `question` · `options[]` (`key`, `label`, `image?`) |
+| `home_experiment` (SK-101, `### exp` dưới `## Thí nghiệm`) | `minutes:` · `title.*` · `goal.*` · `safety.*` · `predict.question.*` · `observe.question.*` · `explanation.*` · mỗi `#### material <key>`: `material_id:` · `label.*` · mỗi `#### predict`, `#### observe <key>`: `label.*` · `image.*` · mỗi `#### step <key>`: `text.*` · `adult.*` · `image.*` | `lesson.experiment`: `minutes` · `title` · `goal` · `safety` · `materials[]` (`key`, `material_id`, `label`) · `predict` / `observe` (`question`, `options[]`) · `steps[]` (`key`, `text`, `adult?`, `image?`) · `explanation` |
+| `open_response` (SK-101, `### open` dưới `## Câu hỏi mở`) | `dok: 3` · `prompt.*` · `image.*` · `hints.<n>.*` · `sample.*` · mỗi `#### point <key>`: `text.*` | `lesson.open_response`: `dok` · `prompt` · `image?` · `hints[]` · `sample_answer` · `points[]` (`key`, `text`) |
 | `build_tray` (**đã bỏ, SK-078 28/11**: máy đọc qua, không đóng vào gói; dòng giữ để đọc bài cũ) | `prompt.*` · `capacity:` · `success_when:` (`all_required_and_no_limit` hoặc `fill_no_limit`, SK-072) · `messages.start.*` · `messages.full.*` (bỏ khi `fill_no_limit`) · `messages.balanced.*` · `messages.has_limited.*` · `messages.missing.<key nhóm>.*` (bỏ khi `fill_no_limit`) · mỗi `#### group <key>`: `label.*` · `color:` · `role:` · mỗi `#### item <key>`: `label.*` · `group:` · `image.*` | `prompt` · `capacity` · `success_when` · `messages.start` · `.full` · `.balanced` · `.has_limited` · `.missing.<key nhóm>` · `groups[]`: `key` · `label` · `color` · `role` · `items[]`: `key` · `label` · `group` · `image?` |
 
 **VocabTerm** (dưới `## Từ vựng`)

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · tray · khay gỗ nhìn chéo, thành khay, lỗ quai (tray / cái khay). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#9A7048"><path d="M4 34 L14 22 H50 L60 34 V42 L50 54 H14 L4 42 Z"/></g>
+  <g fill="#B98A5A"><path d="M4 34 L14 22 H50 L60 34 L50 46 H14 Z"/></g>
+  <g fill="#D9B26A"><path d="M10 34 L17.4 25.4 H46.6 L54 34 L46.6 42.6 H17.4 Z"/></g>
+  <g fill="#8A5E3B"><rect x="27" y="23" width="10" height="1.6" rx="0.8"/><rect x="27" y="43.4" width="10" height="1.6" rx="0.8"/></g>
+</svg>

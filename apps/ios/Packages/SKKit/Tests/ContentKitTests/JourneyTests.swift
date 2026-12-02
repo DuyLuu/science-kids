@@ -63,13 +63,13 @@ import Testing
     }
 
     /// Every topic of every group, by number; nothing hidden. SK-062: 40 topics, 317 lessons;
-    /// SK-100 (02/12, Scientist 9 topics): 33 topics, 226 lessons.
+    /// SK-100 (02/12, Scientist 9 topics): 33 topics, 226 lessons; SK-100b: 228 (two microorganism lessons kept).
     @Test func everyTopicOfTheSyllabus() throws {
         let journeys = Journey.all(syllabus: try Self.syllabus(), library: .empty)
         #expect(journeys[.explorer]?.count == 10)
         #expect(journeys[.discoverer]?.count == 14)
         #expect(journeys[.scientist]?.count == 9)
-        #expect(journeys.values.flatMap { $0 }.reduce(0) { $0 + $1.lessons.count } == 226, "content/syllabus.json 02/12 (SK-100)")
+        #expect(journeys.values.flatMap { $0 }.reduce(0) { $0 + $1.lessons.count } == 228, "content/syllabus.json 02/12 (SK-100b)")
         for (group, topics) in journeys {
             #expect(topics.map(\.number) == Array(1..<topics.count + 1), "\(group.rawValue)")
             #expect(topics.allSatisfy { $0.ageGroup == group })

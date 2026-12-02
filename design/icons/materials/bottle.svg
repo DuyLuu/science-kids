@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · bottle · chai nhựa trong, nắp đỏ son, nước gỉ đồng nhạt (plastic bottle / chai nhựa). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#CFDCD8"><path d="M21 24 C 21 19, 26 17, 27 13 V11 H37 V13 C 38 17, 43 19, 43 24 V56 C 43 59, 41 61, 38 61 H26 C 23 61, 21 59, 21 56 Z"/></g>
+  <g fill="#7EA39E"><path d="M21 38 H43 V56 C 43 59, 41 61, 38 61 H26 C 23 61, 21 59, 21 56 Z"/></g>
+  <g fill="#3B6E6A"><rect x="21" y="26" width="22" height="7"/></g>
+  <g fill="#A93A27"><rect x="26" y="4" width="12" height="8" rx="2"/></g>
+  <g fill="#FBF6EA"><rect x="24.6" y="41" width="2.4" height="15" rx="1.2"/><rect x="24.6" y="18" width="2.4" height="5" rx="1.2"/></g>
+</svg>

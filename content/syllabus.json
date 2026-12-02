@@ -2285,7 +2285,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "1ab2572a-882b-4887-aaf0-35ad26c852c4"
             },
             {
               "number": 5,
@@ -2752,6 +2753,28 @@
             {
               "number": 5,
               "title": {
+                "en": "Microorganisms: tiny living things",
+                "vi": "Vi sinh vật: những sinh vật tí hon"
+              },
+              "oak_lessons": [
+                "micro-organisms-are-living-things"
+              ],
+              "statutory": true
+            },
+            {
+              "number": 6,
+              "title": {
+                "en": "Grouping microorganisms",
+                "vi": "Xếp nhóm vi sinh vật"
+              },
+              "oak_lessons": [
+                "grouping-micro-organisms"
+              ],
+              "statutory": true
+            },
+            {
+              "number": 7,
+              "title": {
                 "en": "Classification keys",
                 "vi": "Khoá phân loại: hỏi có hay không"
               },
@@ -2760,7 +2783,7 @@
               "extension": true
             },
             {
-              "number": 6,
+              "number": 8,
               "title": {
                 "en": "Discovering new species",
                 "vi": "Tìm ra loài mới"

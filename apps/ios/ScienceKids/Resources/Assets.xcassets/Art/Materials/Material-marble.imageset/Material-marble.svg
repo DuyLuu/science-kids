@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · marble · hai viên bi ve chàm và gỉ đồng có vệt xoáy (marbles / bi ve). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#2E4A6E"><circle cx="26" cy="32" r="17"/></g>
+  <g fill="#E2A52A"><path d="M14 36 C 18 26, 30 22, 38 28 C 32 26, 24 30, 20 40 C 18 40, 15 38, 14 36 Z"/></g>
+  <g fill="#9FBDB8"><circle cx="47" cy="47" r="10"/></g>
+  <g fill="#3B6E6A"><path d="M40 50 C 42 44, 48 41, 54 44 C 50 44, 46 47, 43.6 52.6 C 42 52.4, 40.6 51.6, 40 50 Z"/></g>
+  <g fill="#FBF6EA"><ellipse cx="20" cy="23" rx="3" ry="4.6" transform="rotate(40 20 23)"/><ellipse cx="43.6" cy="42" rx="1.8" ry="2.8" transform="rotate(40 43.6 42)"/></g>
+</svg>

@@ -11,7 +11,8 @@ import { authoringOf, type Authoring, type ImageSlot, type Range, type Rules } f
 import { briefKeywords, composedPartSearches, composedReuses, crossReuse, findRef, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, KEYWORDS_LABEL, legacyPlayRefs, legacyTrayKeyRefs, reuseTarget, type Here, type ImageNode, type ImageRef } from "../images/slots.ts";
 import { displayPointer, getAt } from "../json-pointer.ts";
 import { collectSpoken, locateCommon, type ContentKind } from "../spoken.ts";
-import { firstAppVersion, playFirstAppVersion } from "./format-renderers.ts";
+import { blockFirstAppVersion, firstAppVersion, playFirstAppVersion } from "./format-renderers.ts";
+import { checkExperimentTopic, checkScientistLesson, scientistBlocks } from "./scientist-rules.ts";
 import { keyPointPictures, keyPointScores, keyPointWarnings, type KeyPointGroup } from "./key-points.ts";
 
 export type Severity = "error" | "warning";
@@ -55,7 +56,24 @@ export type IssueCode =
   | "alt_words_en"
   | "key_point_picture"
   | "cover_image_unknown"
-  | "lesson_order_duplicate";
+  | "lesson_order_duplicate"
+  | "lesson_block_age_group"
+  | "read_passage_count"
+  | "read_paragraph_count"
+  | "read_words_total"
+  | "read_paragraph_words"
+  | "read_paragraph_chars"
+  | "read_stop_words"
+  | "read_fact_count"
+  | "experiment_words"
+  | "experiment_material_count"
+  | "experiment_material_unknown"
+  | "experiment_material_label"
+  | "experiment_material_banned"
+  | "experiment_topic_count"
+  | "open_response_count"
+  | "open_response_words"
+  | "open_response_point_words";
 
 /** Level of each code. format_not_rendered: error in build, warning in validate. */
 export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, validate: warning">> = {
@@ -121,6 +139,28 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   // Two live lessons of one topic with the same `order`: list order and "Bài n" become ambiguous.
   // Archived lessons (SK-062) are left out, so a live lesson may reuse the number of an archived one.
   lesson_order_duplicate: "error",
+  // SK-101 (pm chốt 02/12, D3): Scientist Đọc, Thí nghiệm, Câu hỏi mở (validate/scientist-rules.ts).
+  // A block whose age group has no rules for it (Explorer, Discoverer) is a warning: the app may still draw it.
+  lesson_block_age_group: "warning",
+  read_passage_count: "error",
+  read_paragraph_count: "error",
+  read_words_total: "error",
+  read_paragraph_words: "error",
+  // Designer lượt 3 (02/12): characters, not words, overflow the iPhone card with VI on; a warning.
+  read_paragraph_chars: "warning",
+  read_stop_words: "warning",
+  read_fact_count: "warning",
+  experiment_words: "warning",
+  experiment_material_count: "warning",
+  experiment_material_unknown: "warning",
+  experiment_material_label: "warning",
+  // Fire, knives, mains electricity, chemicals: never in a home experiment.
+  experiment_material_banned: "error",
+  // Topic level (≥ 1 lesson and ≤ half of them): a warning while a topic is written lesson by lesson.
+  experiment_topic_count: "warning",
+  open_response_count: "error",
+  open_response_words: "error",
+  open_response_point_words: "warning",
 };
 
 /** SK-033 codes: build folds them into one count line per file instead of one line each. */
@@ -316,6 +356,16 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
           push(lesson, "/play/type", "format_not_rendered", `Chơi ${playType} chưa hiện được ở app ${appVersion}: ${since}; ${effect}`, options.mode === "build" ? "error" : "warning");
         }
       }
+      // SK-101: read_passage, home_experiment, open_response need an app that draws them; an older app skips them.
+      for (const { pointer, type } of scientistBlocks(lesson.data)) {
+        const first = blockFirstAppVersion(type);
+        if (first !== undefined && (first === null || compareAppVersions(first, appVersion) > 0)) {
+          const since = first === null ? "chưa bản app nào vẽ được block này" : `app vẽ được từ ${first}, cần --min-app-version ${first} trở lên`;
+          const effect = options.mode === "build" ? "app cũ sẽ bỏ phần này" : "build sẽ báo lỗi";
+          push(lesson, `${pointer}/type`, "format_not_rendered", `${type} chưa hiện được ở app ${appVersion}: ${since}; ${effect}`, options.mode === "build" ? "error" : "warning");
+        }
+      }
+      checkScientistLesson(lesson, authoring, group, push);
       if ((lesson.data.play as { type?: string } | undefined)?.type === "arrange_board") checkArrange(lesson, lesson.data.play as ArrangeBoard, "/play", "Chơi", authoring, group, push);
       checkLayoutMismatch(lesson, push);
       checkSort(lesson, lesson.data.play as Sort | undefined, authoring, group, { topic: String(topic.data.slug), slug: String(lesson.data.slug), order: Number(lesson.data.order) }, push);
@@ -323,6 +373,7 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
       checkCoverImage(lesson, push);
     }
     checkOrderDuplicates(live, push);
+    if (authoring?.home_experiment) checkExperimentTopic(topic, live, authoring.home_experiment, group, push);
     if (authoring?.multi_choice_correct_spread !== undefined) checkCorrectSpread(topic, live, authoring.multi_choice_correct_spread, group, push);
     if (authoring?.image_search_keywords === true) {
       for (const doc of [topic, ...own]) {
@@ -351,7 +402,7 @@ function refsOf(doc: AgeDoc): ReturnType<typeof imageRefs> {
   return refs;
 }
 
-type Push = (doc: AgeDoc, pointer: string, code: IssueCode, message: string) => void;
+export type Push = (doc: AgeDoc, pointer: string, code: IssueCode, message: string) => void;
 
 function checkItem(doc: AgeDoc, item: QuizItem, pointer: string, sectionName: string, allowed: string[], authoring: Authoring, group: string, push: Push) {
   if (!allowed.includes(item.format)) {
@@ -378,7 +429,7 @@ function checkItem(doc: AgeDoc, item: QuizItem, pointer: string, sectionName: st
   if (item.format === "arrange_board") checkArrange(doc, item as unknown as ArrangeBoard, pointer, sectionName, authoring, group, push);
 }
 
-type Missing = { pointer: string; slot: ImageSlot; key: string };
+export type Missing = { pointer: string; slot: ImageSlot; key: string };
 
 /** What each slot is called: [noun for the message, "mọi …" for the rule]. */
 const SLOT_WORDS: Readonly<Record<ImageSlot, [string, string]>> = {
@@ -388,6 +439,11 @@ const SLOT_WORDS: Readonly<Record<ImageSlot, [string, string]>> = {
   true_false: ["câu true_false", "câu đúng/sai có hình"],
   bank_word: ["thẻ từ", "mọi thẻ từ trong ngân hàng có hình"],
   arrange_card: ["thẻ", "mọi thẻ ráp hình (arrange_board) có hình"],
+  read_paragraph: ["đoạn", "mọi đoạn đọc có hình hoặc sơ đồ"],
+  read_choice: ["lựa chọn Dừng lại nghĩ", "mọi lựa chọn có hình"],
+  experiment_choice: ["lựa chọn", "mọi lựa chọn Dự đoán, Quan sát có hình"],
+  experiment_step: ["bước", "mọi bước thí nghiệm có hình"],
+  open_question: ["câu hỏi mở", "câu hỏi mở có hình minh hoạ"],
 };
 
 /**
@@ -395,7 +451,7 @@ const SLOT_WORDS: Readonly<Record<ImageSlot, [string, string]>> = {
  * image_required, else image_missing (warning) when one is in image_expected, else nothing.
  * The first slot listed for a place names it (true_false before question).
  */
-function reportMissing(doc: AgeDoc, missing: Missing[], authoring: Authoring, group: string, push: Push) {
+export function reportMissing(doc: AgeDoc, missing: Missing[], authoring: Authoring, group: string, push: Push) {
   const required = new Set(authoring.image_required);
   const expected = new Set(authoring.image_expected ?? []);
   const places = new Map<string, Missing[]>();
@@ -1171,10 +1227,32 @@ function checkAltWords(doc: AgeDoc, max: number, push: Push) {
   }
 }
 
-/** Groups of the first explore_groups (what the app's recap uses), as the matcher reads them. */
+/**
+ * SK-101 (pm chốt lượt 2 (f), 02/12): the lead sentence of a read_passage paragraph, what Tổng kết
+ * matches a key point with: text.en trimmed, up to and including the first ".", "!" or "?" that is
+ * followed by white space or the end; the whole text when there is none. The app does the same
+ * (no pack field): "Earth spins around an imaginary line called its axis. It goes …" → "Earth spins
+ * around an imaginary line called its axis."
+ */
+export function leadSentence(text: string): string {
+  const trimmed = text.trim();
+  const match = /^[\s\S]*?[.!?](?=\s|$)/u.exec(trimmed);
+  return (match ? match[0] : trimmed).trim();
+}
+
+/**
+ * Groups of the first explore_groups (what the app's recap uses), as the matcher reads them.
+ * SK-101: a lesson without explore_groups uses the paragraphs of its first read_passage, one group
+ * per paragraph: label "" and sentence = leadSentence(text.en); the card shows the paragraph image.
+ */
 export function recapGroups(lesson: AgeDoc["data"]): { key: string; label: string; vi: string; group: KeyPointGroup }[] {
-  const block = ((lesson.learn ?? []) as { type?: string; groups?: { key: string; label: SpokenText; sentence: SpokenText }[] }[]).find((entry) => entry.type === "explore_groups");
-  return (block?.groups ?? []).map((entry) => ({ key: entry.key, label: entry.label.en ?? "", vi: entry.label.vi ?? "", group: { label: entry.label.en ?? "", sentence: entry.sentence.en ?? "" } }));
+  const learn = (lesson.learn ?? []) as { type?: string; groups?: { key: string; label: SpokenText; sentence: SpokenText }[]; paragraphs?: { key: string; text: SpokenText }[] }[];
+  const block = learn.find((entry) => entry.type === "explore_groups");
+  if (!block) {
+    const passage = learn.find((entry) => entry.type === "read_passage");
+    return (passage?.paragraphs ?? []).map((paragraph, j) => ({ key: paragraph.key, label: `đoạn ${j + 1}`, vi: "", group: { label: "", sentence: leadSentence(paragraph.text.en ?? "") } }));
+  }
+  return (block.groups ?? []).map((entry) => ({ key: entry.key, label: entry.label.en ?? "", vi: entry.label.vi ?? "", group: { label: entry.label.en ?? "", sentence: entry.sentence.en ?? "" } }));
 }
 
 const ORDINAL_VI: Readonly<Record<string, number>> = { một: 1, hai: 2, ba: 3, bốn: 4, tư: 4, năm: 5, sáu: 6 };

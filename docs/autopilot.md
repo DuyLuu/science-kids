@@ -2,7 +2,7 @@
 
 Bắt đầu: 01/12/2026 · Điều phối: pm · Luật: `CLAUDE.md` mục "Chế độ tự chạy" · Việc cần Duy: [cho-duy.md](cho-duy.md)
 
-**Đích (Duy 01/12):** "output là xong hết tất cả topics và lessons ở cả 3 category". Nghĩa là mọi chủ đề và bài theo `syllabus.md` mục 1: Explorer 10 chủ đề / 64 bài, Discoverer 14 / 97, Scientist 9 / 65. Một bài "xong" khi: soạn theo `content/TEMPLATE.md` hiện hành, có ảnh (CC0/PD/CC BY, không AI), clip EN + VI, nằm trong gói build, app mở và chơi trọn trên iPhone 16, tester đạt. Phần "người nghe clip VI", "chuyên môn đọc `[CẦN KIỂM]`" và "Duy thử máy thật" không chặn mốc của agent; ghi ở `cho-duy.md`.
+**Đích (Duy 01/12):** "output là xong hết tất cả topics và lessons ở cả 3 category". Nghĩa là mọi chủ đề và bài theo `syllabus.md` mục 1: Explorer 10 chủ đề / 64 bài, Discoverer 14 / 97, Scientist 9 / 67 (02/12: Duy giữ 2 bài vi sinh vật ở #8; trước 65). Một bài "xong" khi: soạn theo `content/TEMPLATE.md` hiện hành, có ảnh (CC0/PD/CC BY, không AI), clip EN + VI, nằm trong gói build, app mở và chơi trọn trên iPhone 16, tester đạt. Phần "người nghe clip VI", "chuyên môn đọc `[CẦN KIỂM]`" và "Duy thử máy thật" không chặn mốc của agent; ghi ở `cho-duy.md`.
 
 Thứ tự: (P0) việc làm bản Explorer trên máy tốt hơn (Duy đang review trên iPhone) → (P1) đề xuất SK-085, SK-086, không chặn nội dung → (P2) hoàn tất Discoverer → (P3) Scientist: nền tảng format và engine trước, rồi từng chủ đề → (P4) phần còn lại → (cuối) SK-087.
 
@@ -15,7 +15,7 @@ Cập nhật sau mỗi chủ đề. "Có Chơi mới" = Chơi theo giỏ hoặc 
 | Nhóm | # | Chủ đề | Bài | Trạng thái 01/12 |
 | --- | --- | --- | --- | --- |
 | Explorer | 1–10 | 10 chủ đề | 64 | **64/64** trong gói `674f5b5283b2` (SK-111, `df9c230`), 64/64 có Chơi mới, 10/10 `## Lộ trình`, ảnh thiếu 0; iPhone 16 xanh. Còn: máy thật, nghe VI, chuyên môn (chờ Duy) |
-| Discoverer | 1–6 | pilot | 37 | soạn 37/37; Chơi mới: 25 bài (a) giỏ + *Sông hồ* (không thuộc pilot); bài (b) pilot chờ SK-080 đợt 2; `fact` (SK-076 D0–D3) chưa; `## Lộ trình` 0/6 |
+| Discoverer | 1–6 | pilot | 37 | soạn 37/37; Chơi mới: 25 bài (a) giỏ + *Sông hồ* (không thuộc pilot); bài (b) pilot chờ SK-080 đợt 2; `fact` (SK-076 D0–D3) chưa; `## Lộ trình` 6/6 (`fc72e94`); khay cũ còn 12 bài cần Chơi mới (02/12) |
 | Discoverer | 7 | Hệ Mặt Trời | 8 | soạn 8/8 (`edcae64`); Chơi mới chưa đổi; `fact` chưa; lộ trình chưa |
 | Discoverer | 8 | Đại dương | 8 | soạn 8/8 (`cceed3a`); như #7 |
 | Discoverer | 9 | Nước đổi dạng | 7 | soạn 7/7 (`cceed3a`); như #7 |
@@ -24,7 +24,7 @@ Cập nhật sau mỗi chủ đề. "Có Chơi mới" = Chơi theo giỏ hoặc 
 | Discoverer | 12 | Ánh sáng, bóng và cầu vồng | 8 | 0/8 |
 | Discoverer | 13 | Âm thanh quanh ta | 7 | 0/7 |
 | Discoverer | 14 | Bảo vệ thiên nhiên | 6 | 0/6 |
-| Scientist | 1–9 | 9 chủ đề | 65 | 0/65; chưa có format, schema, màn |
+| Scientist | 1–9 | 9 chủ đề | 67 | 0/67 xong (bài mẫu #1 bài 4 đã soạn + ảnh, chưa vào gói); danh mục khung `e8b2066` (65 bài, chờ thêm 2 bài vi sinh vật #8 theo Duy 02/12); format SK-101: canvas, token, schema, content-cli, app code xong, chưa test, chưa commit |
 
 Số Chơi mới theo chủ đề Discoverer cần dev đếm lại bằng `validate --topic-summary` ở lượt build đầu (SK-099).
 
@@ -59,7 +59,7 @@ Số Chơi mới theo chủ đề Discoverer cần dev đếm lại bằng `vali
 | 11 | SK-099 (tạo khi tới lượt) | Discoverer chạy trên máy: câu gợi ý bị cắt (hướng 3), `check_all`, giỏ Discoverer trên gói thật; đếm Chơi mới theo chủ đề | ios-dev, dev, tester | todo | P0 xong |
 | 12 | SK-080 đợt 2 | `table`, `tree`, `groups` (+ `axis`, `stack` nếu chưa đủ); bài (b) pilot | dev, tester, designer, ios-dev | todo | #11 |
 | 13 | SK-079 phần còn | Bài (b) pilot; #7–#10 bài (a) đổi giỏ; *Sông hồ* bài 7 `table` | content-editor, designer | todo | #12 cho (b) |
-| 14 | SK-081 phần Discoverer | `## Lộ trình` 10 chủ đề Discoverer; sửa Khởi động *Sông hồ* | content-editor | todo | — |
+| 14 | SK-081 phần Discoverer | `## Lộ trình` 10 chủ đề Discoverer; sửa Khởi động *Sông hồ* | content-editor | **done `fc72e94`** (lượt 4): lộ trình #1–#9, `topic_route_missing` 0, `mismatch` 0 ở #1–#9 (6 còn ở *Sông hồ* chờ Chơi mới); Khởi động *Sông hồ* đã đủ ≥ 2 dạng. Còn: chép `thinking_tool` lên frontmatter 60 bài ở lượt mở bài kế; danh sách lệch R1–R5 theo bài ở ticket → SK-079/SK-080/SK-082. **Chơi mới còn thiếu 35/60 bài** (#1 2, #2 2, #3 2, #4 1, #5 1, #6 4, #7 8, #8 8, #9 7) + *Sông hồ* bài 7 | — |
 | 15 | SK-082 phần Discoverer | Giải 120 ô `[?]` #7–#9; danh sách sửa Quiz theo bài | content-editor | todo | — |
 | 16 | SK-076 + SK-074 đợt 5–12 | `fact` Discoverer D0–D3 (pilot trước), ảnh pilot theo chủ đề (SK-077 phần B), máy báo, rà từ EN | content-editor, designer, dev | todo | #13 cho từng chủ đề (giỏ trước `fact`) |
 | 17 | SK-095 | Discoverer #11 *Cây sống thế nào?* (9 bài) | content-editor, designer, dev, tester | todo | TEMPLATE hiện hành |
@@ -74,7 +74,7 @@ Ticket SK-095–SK-098 tạo khi tới lượt (mẫu SK-068). Ticket chủ đ�
 
 | # | Ticket | Việc | Agent | Trạng thái | Phụ thuộc |
 | --- | --- | --- | --- | --- | --- |
-| 22 | [SK-100](backlog/SK-100-scientist-catalog.md) | Danh mục Scientist 9 / 65 theo `syllabus.md` mục 5 và bản rà 18/11 mục 4.3; tên bài EN/VI; `_topic.md` khung | pm, content-editor, dev (danh mục) | **đang làm (02/12)**: content-editor tạo 9 `_topic.md` khung (65 bài, 16 tên đổi theo G1–G5), chưa commit; pm chốt ở ticket; vi sinh vật #8 hỏi Duy (`cho-duy.md` 12). Kế: dev danh mục `syllabus.json` + `validate content/scientist`, pm sửa `syllabus.md` mục 5 | — |
+| 22 | [SK-100](backlog/SK-100-scientist-catalog.md) | Danh mục Scientist 9 / 65 theo `syllabus.md` mục 5 và bản rà 18/11 mục 4.3; tên bài EN/VI; `_topic.md` khung | pm, content-editor, dev (danh mục) | **done `e8b2066`** (lượt 4): 9 chủ đề / 65 bài trong `syllabus.json` (cả app 33 / 226), thứ tự học 1, 2, 3, 4, 7, 8, 5, 6, 9; 4 icon mới, 11 icon nghỉ; `syllabus.md` mục 5 sửa; validate 0 lỗi, schema 209, cli 588, iOS 644/645 (1 đỏ có sẵn `LessonCoversTests`, → ios-dev). #8 vi sinh vật: **Duy 02/12 "Giữ cả 2"** → SK-100b (content-editor thêm 2 bài vào `_topic.md`, dev `syllabus.json` 67 / cả app 228, ios-dev test đếm, tester) | — |
 | 23 | [SK-101](backlog/SK-101-scientist-lesson-format.md) | Format Scientist: đoạn đọc dài, thí nghiệm tại nhà, câu hỏi mở; schema, `rules.json › scientist`, vector, canvas, app | pm (spec) → designer, dev, tester, ios-dev | todo | #22 song song |
 | 24 | SK-102 → SK-110 | 9 chủ đề Scientist, mỗi chủ đề một ticket, theo thứ tự `syllabus.md` mục 5 | content-editor, designer, dev, tester | todo | #23 |
 
@@ -125,6 +125,9 @@ Cây làm việc sạch (`git status` 0 dòng); mọi việc tới `0696bc3` đ�
 | 01/12 (lượt 3) | SK-114 | content-editor vòng 3, dev F9, tester chơi trọn 3 bài | `a74af9a` |
 | 02/12 (lượt 3) | SK-112 D2 | designer token T18, ios-dev 3 vòng (T22, T27), tester 3 lượt | `1e8ef6c` |
 | 02/12 (lượt 3) | SK-100 | content-editor 9 `_topic.md`, pm chốt; chưa commit | — |
+| 02/12 (lượt 4) | SK-081 Discoverer | content-editor lộ trình #1–#9, tester validate | `fc72e94` |
+| 02/12 (lượt 4) | SK-100 | content-editor order, dev danh mục, designer 4 icon, ios-dev test + asset, tester | `e8b2066` |
+| 02/12 (lượt 4) | SK-101 | designer 9 artboard + 15 token, pm chốt D1–D7; Tokens.swift xuất lại; chưa commit | — |
 
 **Ghi chú điều phối (lượt 3):** máy Mac cạn swap ở lượt test D2 vòng 2 (mọi test chậm 5–10 lần, một lượt ~4 giờ, hai lỗi treo không tái hiện ở vòng 3). Tester nay đo `sysctl vm.swapusage` trước mỗi lượt. Biến `TEST_RUNNER_SK_SCREENSHOT_DIR` không tới runner khi gọi `xcodebuild test` kiểu hiện tại: ảnh lấy bằng `xcresulttool export attachments`.
 

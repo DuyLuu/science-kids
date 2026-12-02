@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · toy_car · xe đồ chơi đỏ son, cửa kính trong, bánh than (toy car / ô tô đồ chơi). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#6E2216"><path d="M18 22 C 20 17, 23 16, 27 16 H38 C 42 16, 44 18, 47 24 L50 30 H14 Z"/></g>
+  <g fill="#A93A27"><path d="M4 34 C 4 30, 7 28, 12 28 H52 C 57 28, 60 31, 60 36 V44 H4 Z"/></g>
+  <g fill="#CFDCD8"><path d="M21 24 C 22 21, 24 20, 26 20 H31 V28 H19 Z"/><path d="M34 20 H38 C 40 20, 41.6 21, 43 24 L45 28 H34 Z"/></g>
+  <g fill="#1E1B18"><circle cx="17" cy="45" r="7"/><circle cx="47" cy="45" r="7"/></g>
+  <g fill="#B8C4C2"><circle cx="17" cy="45" r="2.8"/><circle cx="47" cy="45" r="2.8"/></g>
+  <g fill="#E2A52A"><rect x="55" y="32" width="5" height="4" rx="1.4"/></g>
+</svg>

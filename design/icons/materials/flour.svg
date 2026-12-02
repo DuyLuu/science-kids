@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · flour · túi giấy nâu có bông lúa mì, đống bột trước túi (flour / bột mì). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#C29A62"><rect x="20" y="7" width="30" height="8" rx="1.5"/></g>
+  <g fill="#D6B27C"><path d="M19 14 H51 L54 22 V58 H16 V22 Z"/></g>
+  <g fill="#B97F16"><rect x="34.2" y="26" width="1.6" height="22" rx="0.8"/><ellipse cx="32.4" cy="30.0" rx="1.8" ry="3.2" transform="rotate(-28 32.4 30.0)"/><ellipse cx="37.6" cy="30.0" rx="1.8" ry="3.2" transform="rotate(28 37.6 30.0)"/><ellipse cx="32.4" cy="34.4" rx="1.8" ry="3.2" transform="rotate(-28 32.4 34.4)"/><ellipse cx="37.6" cy="34.4" rx="1.8" ry="3.2" transform="rotate(28 37.6 34.4)"/><ellipse cx="32.4" cy="38.8" rx="1.8" ry="3.2" transform="rotate(-28 32.4 38.8)"/><ellipse cx="37.6" cy="38.8" rx="1.8" ry="3.2" transform="rotate(28 37.6 38.8)"/><ellipse cx="32.4" cy="43.2" rx="1.8" ry="3.2" transform="rotate(-28 32.4 43.2)"/><ellipse cx="37.6" cy="43.2" rx="1.8" ry="3.2" transform="rotate(28 37.6 43.2)"/></g>
+  <g fill="#C9B993"><path d="M4 60 C 6 51, 12 47, 18 47 C 25 47, 29 52, 31 60 Z"/></g>
+  <g fill="#FBF6EA"><path d="M5.6 58.6 C 7.4 51, 12.6 48.6, 18 48.6 C 23.4 48.6, 27.4 52, 29.2 58.6 Z"/></g>
+</svg>
