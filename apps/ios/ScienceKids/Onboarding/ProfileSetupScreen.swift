@@ -15,16 +15,24 @@ struct ProfileSetupScreen: View {
     @State private var saveFailed = false
 
     var body: some View {
+        Group {
+            if let zones = metrics.ipadZones {
+                ipadBody(zones)
+            } else {
+                phoneBody
+            }
+        }
+        .scrollDismissesKeyboard(.interactively)
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            startBar
+                .reveal(order: 6)
+        }
+    }
+
+    private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             VStack(alignment: .leading, spacing: ScreenMetrics.profileGap) {
-                ScreenHeader(
-                    back: .init(label: Text("profile.back"), action: onBack),
-                    title: Text("profile.title"),
-                    caption: Text("profile.setup_step")
-                ) {
-                    ProgressSquares(count: 2, current: 1, accessibilityLabel: Text("profile.step_a11y"))
-                }
-                .reveal(order: 0)
+                header.reveal(order: 0)
                 nameField.reveal(order: 1)
                 avatars.reveal(order: 2)
                 grades.reveal(order: 3)
@@ -32,25 +40,120 @@ struct ProfileSetupScreen: View {
                 privacyNote.reveal(order: 5)
             }
         }
-        .scrollDismissesKeyboard(.interactively)
-        .safeAreaInset(edge: .bottom, spacing: 0) {
-            VStack(spacing: Tokens.Space.s8) {
-                if saveFailed {
-                    Text("profile.save_failed")
-                        .typography(Tokens.Typography.caption)
-                        .foregroundStyle(Tokens.Role.textAccent)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                }
-                TwoLayerButton("profile.start", icon: .arrowForward, action: create)
-                    .disabled(!model.canCreate)
-                    .accessibilityIdentifier("profile.start")
-            }
-            .padding(.horizontal, metrics.contentInsets.leading)
-            .padding(.vertical, Tokens.Space.s8)
-            .background(Tokens.Role.bgScreen)
-            .alignedToPaperFrame()
-            .reveal(order: 6)
+    }
+
+    private var header: some View {
+        ScreenHeader(
+            back: .init(label: Text("profile.back"), action: onBack),
+            title: Text("profile.title"),
+            caption: Text("profile.setup_step")
+        ) {
+            ProgressSquares(count: 2, current: 1, accessibilityLabel: Text("profile.step_a11y"))
         }
+    }
+
+    /// SK-112 A (canvas `iPad-Onboarding-*`, state "Hồ sơ của bé"; a grown-up's screen, designer
+    /// quyết định 10: lines at most 640). Landscape: the header across, then the words column 400
+    /// (mascot 150, the privacy note) | the form at most 620, gap 56. Portrait: one column 640 in
+    /// the middle of the screen. The start button is 360 at the bottom right of the form.
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        ScrollView(.vertical) {
+            Group {
+                if zones == .landscape {
+                    VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
+                        header.reveal(order: 0)
+                        HStack(alignment: .top, spacing: ScreenMetrics.ipadProfileGap) {
+                            VStack(alignment: .leading, spacing: Tokens.Space.s18) {
+                                mascot(ScreenMetrics.ipadProfileMascot)
+                                privacyNote
+                            }
+                            .frame(width: ScreenMetrics.ipadProfileLead, alignment: .leading)
+                            .accessibilityElement(children: .contain)
+                            .accessibilityIdentifier("ipad.zone.lead")
+                            .reveal(order: 1)
+                            form
+                                .frame(maxWidth: ScreenMetrics.ipadProfileFormMax, alignment: .leading)
+                                .accessibilityElement(children: .contain)
+                                .accessibilityIdentifier("ipad.zone.content")
+                        }
+                    }
+                } else {
+                    VStack(alignment: .leading, spacing: Tokens.Space.s24) {
+                        header.reveal(order: 0)
+                        HStack(alignment: .center, spacing: Tokens.Space.s18) {
+                            mascot(ScreenMetrics.ipadProfileMascot * 0.73)
+                            privacyNote
+                        }
+                        .accessibilityElement(children: .contain)
+                        .accessibilityIdentifier("ipad.zone.lead")
+                        .reveal(order: 1)
+                        form
+                            .accessibilityElement(children: .contain)
+                            .accessibilityIdentifier("ipad.zone.content")
+                    }
+                    .frame(maxWidth: Tokens.Layout.Ipad.readingMaxWidth)
+                    .frame(maxWidth: .infinity)
+                }
+            }
+            .padding(EdgeInsets(top: Tokens.Layout.Ipad.marginTop, leading: Tokens.Layout.Ipad.marginX, bottom: Tokens.Space.s16, trailing: Tokens.Layout.Ipad.marginX))
+        }
+        .scrollIndicators(.hidden)
+        .foregroundStyle(Tokens.Role.textPrimary)
+        .background(Tokens.Role.bgScreen.ignoresSafeArea())
+    }
+
+    private var form: some View {
+        VStack(alignment: .leading, spacing: Tokens.Space.s24) {
+            nameField.reveal(order: 2)
+            avatars.reveal(order: 3)
+            grades.reveal(order: 4)
+            voices.reveal(order: 5)
+        }
+    }
+
+    private func mascot(_ size: CGFloat) -> some View {
+        Image("ArtMascot")
+            .resizable()
+            .scaledToFit()
+            .frame(width: size, height: size)
+            .paperDropShadow(Tokens.Shadow.dropTag)
+            .accessibilityHidden(true)
+    }
+
+    /// The save error and "Bắt đầu hành trình": across the phone frame; on iPad 360 wide at the
+    /// right of the form (landscape: the screen's right margin; portrait: the 640 column).
+    @ViewBuilder private var startBar: some View {
+        if let zones = metrics.ipadZones {
+            startStack(isPad: true)
+                .padding(.horizontal, Tokens.Layout.Ipad.marginX)
+                .padding(.top, Tokens.Space.s8)
+                .padding(.bottom, Tokens.Layout.Ipad.marginBottom)
+                .frame(maxWidth: zones == .portrait ? Tokens.Layout.Ipad.readingMaxWidth + 2 * Tokens.Layout.Ipad.marginX : .infinity)
+                .frame(maxWidth: .infinity)
+                .background(Tokens.Role.bgScreen)
+        } else {
+            startStack(isPad: false)
+                .padding(.horizontal, metrics.contentInsets.leading)
+                .padding(.vertical, Tokens.Space.s8)
+                .background(Tokens.Role.bgScreen)
+                .alignedToPaperFrame()
+        }
+    }
+
+    private func startStack(isPad: Bool) -> some View {
+        VStack(alignment: isPad ? .trailing : .leading, spacing: Tokens.Space.s8) {
+            if saveFailed {
+                Text("profile.save_failed")
+                    .typography(Tokens.Typography.caption)
+                    .foregroundStyle(Tokens.Role.textAccent)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            TwoLayerButton("profile.start", icon: .arrowForward, action: create)
+                .disabled(!model.canCreate)
+                .accessibilityIdentifier("profile.start")
+                .frame(maxWidth: isPad ? Tokens.Layout.Ipad.primaryButtonWidth : .infinity)
+        }
+        .frame(maxWidth: .infinity, alignment: isPad ? .trailing : .leading)
     }
 
     private func create() {
@@ -99,7 +202,8 @@ struct ProfileSetupScreen: View {
         VStack(alignment: .leading, spacing: ScreenMetrics.sectionLabelGap) {
             sectionTitle("profile.avatar.label")
             LazyVGrid(
-                columns: Array(repeating: GridItem(.flexible(), spacing: ScreenMetrics.avatarGap), count: 3),
+                // SK-112 A: every avatar on one row on iPad.
+                columns: Array(repeating: GridItem(.flexible(), spacing: ScreenMetrics.avatarGap), count: metrics.ipadZones == nil ? 3 : AvatarChoice.allCases.count),
                 spacing: ScreenMetrics.avatarGap
             ) {
                 ForEach(AvatarChoice.allCases) { avatar in

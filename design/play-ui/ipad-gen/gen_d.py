@@ -229,16 +229,26 @@ def fmt_tf(o, age):
     E = age == 'E'
     en, vi = ('A goldfish can walk.', 'Cá vàng biết đi.')
     W = 712 if o == 'L' else 756
-    w = (W - 20) // 2
-    hh = 150 if E else 120
+    tg = 20 if E else 12  # khe hai thẻ: app Discoverer Space.s12 (372 dọc / 350 ngang)
+    w = (W - tg) // 2
+    # SK-112 T30 (designer 02/12): Discoverer theo app — thẻ 210 = illustration(150) × 1,4, ngón tay 120
+    # (illustration(86)) ở trên, một chữ theo ngôn ngữ câu (Typography.title: Phudu 21/900) ở dưới, khe 6.
+    # Explorer giữ thẻ 150, ngón tay 104, không chữ (T14, IPadQuizMetrics.trueFalseHeight).
+    hh = 150 if E else 210
     def tf(up, st):
-        lab = '' if E else f'<span style="font-family: \'Phudu\', sans-serif; font-size: 26px; font-weight: 900">{"True" if up else "False"}</span><span style="font-size: 15px; font-weight: 600; color: #4E4336">{"Đúng" if up else "Sai"}</span>'
         extra = stamp_sq(28, DO) if st == 'sel' else ''
-        return (f'<button aria-label="{"Đúng" if up else "Sai"}" aria-pressed="{"true" if st=="sel" else "false"}" class="e-lay e-press" style="--d: {260 if up else 310}ms; position: relative; width: {w}px; height: {hh}px; box-sizing: border-box; border: none; border-radius: {R(age)}px; {opt_style(st)} cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 18px; font-family: inherit; color: #1E1B18">'
-                f'{use("thumb-up" if up else "thumb-down", 104 if E else 84)}<span style="display: flex; flex-direction: column; align-items: flex-start">{lab}</span>{extra}</button>')
+        if E:
+            inner = use("thumb-up" if up else "thumb-down", 104)
+            flow = 'align-items: center; justify-content: center'
+        else:
+            inner = (f'{use("thumb-up" if up else "thumb-down", 120)}'
+                     f'<span style="font-family: \'Phudu\', sans-serif; font-size: 21px; font-weight: 900; line-height: 1.1; text-transform: none">{"True" if up else "False"}</span>')
+            flow = 'flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 8px'
+        return (f'<button aria-label="{"Đúng" if up else "Sai"}" aria-pressed="{"true" if st=="sel" else "false"}" class="e-lay e-press" style="--d: {260 if up else 310}ms; position: relative; width: {w}px; height: {hh}px; box-sizing: border-box; border: none; border-radius: {R(age)}px; {opt_style(st)} cursor: pointer; display: flex; {flow}; font-family: inherit; color: #1E1B18">'
+                f'{inner}{extra}</button>')
     c = photo('art-dolphin', 300 if o == 'L' else 400, 'Cá vàng trong nước', age).replace('art-dolphin', 'art-dolphin')
     c = (f'<div class="e-lay" role="img" aria-label="Cá vàng" style="--d: 140ms; flex: 1; min-height: 0; max-height: {360 if o=="L" else 440}px; border-radius: {R(age)}px; background: #D5DEE6; {PAPER_SH}; display: flex; align-items: center; justify-content: center">{use("pic-goldfish", 260 if o=="L" else 320)}</div>'
-         f'<div style="display: flex; gap: 20px; justify-content: center">{tf(True, "")}{tf(False, "")}</div>')
+         f'<div style="display: flex; gap: {tg}px; justify-content: center">{tf(True, "")}{tf(False, "")}</div>')
     return en, vi, '', c
 
 def fmt_order(o, age):

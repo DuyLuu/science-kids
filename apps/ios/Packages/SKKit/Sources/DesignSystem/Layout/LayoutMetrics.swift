@@ -217,16 +217,18 @@ public struct LayoutMetrics: Sendable, Equatable {
         }
     }
 
-    // MARK: - Home (SK-013)
+    // MARK: - Home (SK-013, SK-112 A)
 
-    /// Regular width: Trang chủ in two columns, the paper sidebar (navigation and journey) at
-    /// `layout.home_sidebar_a` (layout A, Duy 29/10) and the content column. `nil` in compact: the
-    /// phone Home with its bottom strip.
+    /// SK-112 A (canvas `iPad-Home-Landscape`, designer quyết định 9): iPad landscape puts Trang
+    /// chủ's navigation on a sidebar `layout.ipad.sidebar_width` (300) wide. `nil` otherwise:
+    /// iPad portrait has the tab strip at the bottom (`layout.ipad.tab_strip_width`), compact the
+    /// phone Home with its bottom strip. Replaces layout A of SK-013 (sidebar 340 + column 600).
     public var homeSidebarWidth: CGFloat? {
-        isRegular ? min(Tokens.Layout.homeSidebarA, containerWidth / 2) : nil
+        ipadZones == .landscape ? Tokens.Layout.Ipad.sidebarWidth : nil
     }
 
-    /// Width of Trang chủ's content column (beside the sidebar in regular, the whole width in compact).
+    /// Width of Trang chủ's content column (beside the sidebar in iPad landscape, the whole width
+    /// otherwise).
     public var homeColumnWidth: CGFloat {
         containerWidth - (homeSidebarWidth ?? 0)
     }

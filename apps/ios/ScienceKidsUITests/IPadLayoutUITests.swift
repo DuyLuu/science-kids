@@ -194,8 +194,7 @@ final class IPadLayoutUITests: XCTestCase {
 
     // MARK: - Acceptance
 
-    /// Trang chủ: the sidebar with the four tabs and the journey in regular width, the bottom strip
-    /// in compact; then Học, Chơi, Quiz, Thưởng in the paper frame. Screenshots of each, both ways.
+    /// Trang chủ: the tab strip (iPad portrait, SK-112 A) or the phone bottom strip; then Học, Chơi, Quiz, Thưởng in the paper frame. Screenshots of each, both ways.
     func testScreensAndScreenshots() throws {
         let app = launch()
         try createProfile(app, shots: true)
@@ -204,12 +203,10 @@ final class IPadLayoutUITests: XCTestCase {
         XCTAssertTrue(journeyTab.waitForExistence(timeout: 5))
         let window = app.windows.firstMatch.frame
         if isPad {
-            XCTAssertLessThan(journeyTab.frame.minY, window.height / 2, "regular: the tabs are on the sidebar, at the top")
-            XCTAssertLessThan(journeyTab.frame.maxX, 341, "regular: in the 340pt sidebar")
-            XCTAssertGreaterThan(element(app, "home.greeting").frame.minX, 340, "regular: the greeting in the content column")
-            // SK-034 spec 11: the map in the content column, the stages on the sidebar.
-            XCTAssertGreaterThan(app.buttons["home.topic.\(fixture.topicKey)"].frame.minX, 340, "regular: the journey map in the content column")
-            XCTAssertLessThan(app.buttons["home.sidebar.segment.1"].frame.maxX, 341, "regular: the stages on the sidebar")
+            // SK-112 A: portrait has the 600 tab strip at the bottom (the sidebar is landscape
+            // only, checked in SK112HomeIPadUITests).
+            XCTAssertGreaterThan(journeyTab.frame.minY, window.height / 2, "iPad portrait: the tab strip at the bottom")
+            XCTAssertGreaterThanOrEqual(journeyTab.frame.minX, (window.width - 600) / 2 - 1, "iPad portrait: in the 600 strip")
         } else {
             XCTAssertGreaterThan(journeyTab.frame.minY, window.height / 2, "compact: the bottom strip")
         }
@@ -218,11 +215,15 @@ final class IPadLayoutUITests: XCTestCase {
         // SK-035: the Thẻ tab stays in the content column.
         tap(app, "tab.cards")
         XCTAssertTrue(element(app, "cards.title").waitForExistence(timeout: 5))
-        if isPad { XCTAssertGreaterThan(element(app, "cards.title").frame.minX, 340) }
         tap(app, "tab.journey")
-        // Chủ đề: the phone layout in the paper frame (SK-062: the sample lesson's topic).
+        // Chủ đề (SK-062: the sample lesson's topic). iPad: its own zones (SK-112 A,
+        // SK112HomeIPadUITests); the phone: the phone layout.
         tap(app, "home.topic.\(fixture.topicKey)")
-        checkPaperFrame(app, anchor: "topic.title", "Chủ đề")
+        if isPad {
+            XCTAssertTrue(element(app, "topic.title").waitForExistence(timeout: 5))
+        } else {
+            checkPaperFrame(app, anchor: "topic.title", "Chủ đề")
+        }
         try shot("05-topic")
         tap(app, "header.back")
         XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))

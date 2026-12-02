@@ -1375,6 +1375,24 @@
         }
       }
     },
+    "collectible.set.plant_life" : {
+      "comment" : "Name of the collectible set plant_life (Discoverer #11 Cây sống thế nào, SK-095).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plant life cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ sự sống của cây"
+          }
+        }
+      }
+    },
     "collectible.set.plants" : {
       "comment" : "Name of the collectible set plants (Explorer #7 Cây quanh em, SK-051).",
       "extractionState" : "manual",

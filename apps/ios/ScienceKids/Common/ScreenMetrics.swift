@@ -112,21 +112,11 @@ enum ScreenMetrics {
         letterSpacing: Tokens.Typography.captionS.letterSpacing,
         textCase: Tokens.Typography.captionS.textCase
     )
-    /// Stage rows of the iPad sidebar (spec 11), gap between them.
-    static let sidebarSegmentGap: CGFloat = Tokens.Space.s4
 
-    // MARK: Home iPad (Discoverer-Home-iPad, layout A, SK-013)
+    // MARK: Home iPad (SK-013; SK-112 A replaced layout A, sizes under "iPad own layouts")
 
-    /// Content column (`padding: 32px; gap: 20px`).
-    static let homeColumnPadding = EdgeInsets(top: Tokens.Space.s32, leading: Tokens.Space.s32, bottom: Tokens.Space.s32, trailing: Tokens.Space.s32)
-    static let homeColumnGap: CGFloat = Tokens.Space.s20
-    /// Sidebar (`padding: 32px 24px; gap: 28px`); nav rows (`gap: 4px`, `min-height: 58px`);
-    /// journey (`gap: 14px`). Its width is `layout.home_sidebar_a` (`LayoutMetrics.homeSidebarWidth`).
-    static let sidebarPadding = EdgeInsets(top: Tokens.Space.s32, leading: Tokens.Space.s24, bottom: Tokens.Space.s32, trailing: Tokens.Space.s24)
-    static let sidebarGap: CGFloat = Tokens.Space.s28
-    static let sidebarNavGap: CGFloat = Tokens.Space.s4
+    /// A tab row of the iPad sidebar is at least 58 tall (`min-height: 58px`).
     static let sidebarRowHeight: CGFloat = 58
-    static let sidebarJourneyGap: CGFloat = Tokens.Space.s14
 
     // MARK: Topic (Discoverer-Topic)
 
@@ -146,6 +136,45 @@ enum ScreenMetrics {
     /// Topic words chip: dot `7`, book `20`, arrow `16`, `padding: 0 14px 0 12px`.
     static let wordsIcon: CGFloat = 20
     static let wordsArrow: CGFloat = 16
+
+    // MARK: iPad own layouts (SK-112 A: `design/play-ui/ipad-gen/gen_a.py`, `iPad-Home-*`,
+    // `iPad-Topic-*`, `iPad-Onboarding-*`; widths of the zones come from `layout.ipad.*`)
+
+    /// Trang chủ: avatar 64 (sidebar and portrait top bar), sidebar padding `32 20 28 24`, gap 22,
+    /// nav rows gap 8; content column `padding-left: 36`, gap 22; the two stages of the map side by
+    /// side in landscape, gap 40; "Học tiếp" art 150 (canvas photo 195 × 150: the topic plate here).
+    static let ipadAvatar: CGFloat = 64
+    static let ipadSidebarPadding = EdgeInsets(top: Tokens.Layout.Ipad.marginTop, leading: Tokens.Space.s24, bottom: Tokens.Layout.Ipad.marginBottom, trailing: Tokens.Space.s20)
+    static let ipadSidebarGap: CGFloat = 22
+    static let ipadSidebarNavGap: CGFloat = Tokens.Space.s8
+    static let ipadHomeGap: CGFloat = 22
+    static let ipadHomeColumnLeading: CGFloat = 36
+    static let ipadMapColumnGap: CGFloat = 40
+    static let ipadContinueArt: CGFloat = 150
+    static let ipadContinuePadding = EdgeInsets(top: Tokens.Space.s14, leading: Tokens.Space.s14, bottom: Tokens.Space.s14, trailing: Tokens.Space.s20)
+    /// Chủ đề: lesson cards in `layout.ipad.lesson_columns` (3) columns, 220 wide in landscape
+    /// (gap 26 × 20), 236 in portrait (gap 26 × 24); picture 0.66 of the card; cover 372 × 230 in
+    /// the landscape column, 300 × 210 beside the title in portrait.
+    static let ipadLessonCardLandscape: CGFloat = 220
+    static let ipadLessonCardPortrait: CGFloat = 236
+    static let ipadLessonRowGap: CGFloat = 26
+    static let ipadLessonColumnGapLandscape: CGFloat = Tokens.Space.s20
+    static let ipadLessonColumnGapPortrait: CGFloat = Tokens.Space.s24
+    static let ipadLessonPictureShare: CGFloat = 0.66
+    static let ipadLessonCardPadding: CGFloat = Tokens.Space.s10
+    static let ipadTopicCoverHeightLandscape: CGFloat = 230
+    static let ipadTopicCoverPortrait = CGSize(width: 300, height: 210)
+    /// Chào mừng: the paper scene 560 wide beside the text in landscape (gap 48), 600 over it in
+    /// portrait; the text column at most 560. Hồ sơ: words column 400 in landscape (mascot 150),
+    /// gap 56, form at most 620; portrait one column 640 (`layout.ipad.reading_max_width`).
+    static let ipadWelcomeSceneLandscape: CGFloat = 560
+    static let ipadWelcomeScenePortrait: CGFloat = 600
+    static let ipadWelcomeGapLandscape: CGFloat = 48
+    static let ipadWelcomeTextMax: CGFloat = 560
+    static let ipadProfileLead: CGFloat = 400
+    static let ipadProfileGap: CGFloat = 56
+    static let ipadProfileFormMax: CGFloat = 620
+    static let ipadProfileMascot: CGFloat = 150
 
     // MARK: Content error (SK-016, no canvas screen)
 

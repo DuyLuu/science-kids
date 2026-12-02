@@ -36,6 +36,7 @@ struct TopicScreen: View {
     @State private var nextCardBottom: CGFloat?
     @State private var checkedNextCard = false
     @Environment(\.pictureStore) private var pictureStore
+    @Environment(\.layoutMetrics) private var metrics
     @ReducedMotion private var reducedMotion
 
     private static let nextCardID = "topic.next-card"
@@ -53,6 +54,9 @@ struct TopicScreen: View {
         )
         // SK-101 D5: lessons whose home experiment was put off ("Làm sau"), on this device only.
         let savedExperiments = app.attempts.map { SavedExperimentStore(directory: $0.directory).lessons(childId: profile.id) } ?? []
+        if let zones = metrics.ipadZones {
+            ipadBody(zones, mode: mode, stop: stop, covers: covers, savedExperiments: savedExperiments)
+        } else {
         ScrollViewReader { reader in
             PaperFrame(scrolls: true) {
                 VStack(alignment: .leading, spacing: ScreenMetrics.topicGap) {
@@ -86,21 +90,8 @@ struct TopicScreen: View {
                     // Spec 2.2: the list's sizes follow the topic's age group (Explorer pictures
                     // 76), not the app's trial world.
                     .environment(\.ageGroup, Tokens.AgeGroup(rawValue: topic.ageGroup.rawValue) ?? .discoverer)
-                    let words = topic.wordCount
-                    if words > 0 {
-                        VStack(alignment: .leading, spacing: Tokens.Space.s6) {
-                            WordsChip(count: words) { openWords() }
-                            if showsWordsNote {
-                                Text("topic.words.note")
-                                    .typography(Tokens.Typography.caption)
-                                    .foregroundStyle(Tokens.Role.textAccent)
-                                    .fixedSize(horizontal: false, vertical: true)
-                                    .motion(Tokens.Motion.Preset.pop)
-                                    .accessibilityIdentifier("topic.words.note")
-                            }
-                        }
+                    wordsBlock
                         .reveal(order: 3 + count)
-                    }
                 }
             }
             .onGeometryChange(for: CGFloat.self) { proxy in
@@ -109,6 +100,153 @@ struct TopicScreen: View {
                 viewportBottom = bottom
                 scrollToNextCardIfHidden(reader)
             }
+        }
+        }
+    }
+
+    /// "Từ vựng chủ đề · n từ" and, once tapped too early, its note; nothing when the topic has no
+    /// words.
+    @ViewBuilder private var wordsBlock: some View {
+        let words = topic.wordCount
+        if words > 0 {
+            VStack(alignment: .leading, spacing: Tokens.Space.s6) {
+                WordsChip(count: words) { openWords() }
+                if showsWordsNote {
+                    Text("topic.words.note")
+                        .typography(Tokens.Typography.caption)
+                        .foregroundStyle(Tokens.Role.textAccent)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .motion(Tokens.Motion.Preset.pop)
+                        .accessibilityIdentifier("topic.words.note")
+                }
+            }
+        }
+    }
+
+    // MARK: iPad (SK-112 A, canvas `iPad-Topic-Portrait` / `-Landscape`)
+
+    /// The header across the screen, then two zones. Landscape: the words column
+    /// (`LayoutMetrics.ipadLeadWidth`, 372 at 1180) with the cover, the big question, the
+    /// progress and the words chip | the lessons as cards in `layout.ipad.lesson_columns` (3)
+    /// columns of 220. Portrait: the cover beside the progress and the question on top, the
+    /// cards in 3 columns of 236 under it. VoiceOver reads the topic's zone before the lessons.
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones, mode: LanguageMode, stop: JourneyStop,
+                          covers: [UUID: AssetHash], savedExperiments: Set<UUID>) -> some View {
+        let landscape = zones == .landscape
+        let cover = topic.lessons.lazy.compactMap { $0.lesson.flatMap { covers[$0.id] } }.first
+        let grid = IPadLessonGrid(
+            topic: topic, stop: stop, mode: mode, covers: covers, savedExperiments: savedExperiments,
+            noticeLesson: noticeLesson,
+            cell: landscape ? ScreenMetrics.ipadLessonCardLandscape : ScreenMetrics.ipadLessonCardPortrait,
+            columnGap: landscape ? ScreenMetrics.ipadLessonColumnGapLandscape : ScreenMetrics.ipadLessonColumnGapPortrait,
+            open: { lesson in
+                if let content = topic.content { app.openLesson(topicID: content.id, lessonID: lesson.id) }
+            },
+            notice: { number in
+                noticeLesson = number
+                AccessibilityNotification.Announcement(String(localized: "topic.lesson.soon_note")).post()
+            }
+        )
+        .environment(\.ageGroup, Tokens.AgeGroup(rawValue: topic.ageGroup.rawValue) ?? .discoverer)
+        .padding(.vertical, Tokens.Space.s8)
+        .frame(maxWidth: .infinity)
+        return VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
+            ScreenHeader(
+                back: .init(label: Text("topic.back"), action: app.goBack),
+                title: Text(verbatim: mode.name(topic.title)),
+                caption: caption(mode),
+                titleIdentifier: "topic.title"
+            )
+            .reveal(order: 0)
+            if landscape {
+                HStack(alignment: .top, spacing: Tokens.Layout.Ipad.zoneGapLandscape) {
+                    ScrollView(.vertical) {
+                        VStack(alignment: .leading, spacing: Tokens.Space.s16) {
+                            ipadCover(cover, width: nil, height: ScreenMetrics.ipadTopicCoverHeightLandscape)
+                            ipadTopicText(mode, stop: stop)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(.bottom, Tokens.Layout.Ipad.marginBottom)
+                    }
+                    .scrollIndicators(.hidden)
+                    .scrollBounceBehavior(.basedOnSize)
+                    .frame(width: metrics.ipadLeadWidth)
+                    .accessibilityElement(children: .contain)
+                    .accessibilityIdentifier("ipad.zone.lead")
+                    ScrollView(.vertical) {
+                        grid.padding(.bottom, Tokens.Layout.Ipad.marginBottom)
+                    }
+                    .scrollIndicators(.hidden)
+                    .frame(maxWidth: .infinity)
+                    .accessibilityElement(children: .contain)
+                    .accessibilityIdentifier("ipad.zone.content")
+                }
+            } else {
+                ScrollView(.vertical) {
+                    VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.zoneGapPortrait) {
+                        HStack(alignment: .top, spacing: 22) {
+                            ipadCover(cover, width: ScreenMetrics.ipadTopicCoverPortrait.width, height: ScreenMetrics.ipadTopicCoverPortrait.height)
+                            ipadTopicText(mode, stop: stop)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                        .accessibilityElement(children: .contain)
+                        .accessibilityIdentifier("ipad.zone.lead")
+                        grid
+                            .accessibilityElement(children: .contain)
+                            .accessibilityIdentifier("ipad.zone.content")
+                    }
+                    .padding(.bottom, Tokens.Layout.Ipad.marginBottom)
+                }
+                .scrollIndicators(.hidden)
+            }
+        }
+        .padding(EdgeInsets(top: Tokens.Layout.Ipad.marginTop, leading: Tokens.Layout.Ipad.marginX, bottom: 0, trailing: Tokens.Layout.Ipad.marginX))
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .foregroundStyle(Tokens.Role.textPrimary)
+        .background(Tokens.Role.bgScreen.ignoresSafeArea())
+    }
+
+    /// The topic's cover on lifted paper: the first lesson picture there is (the content has no
+    /// topic art), else the topic's plate. Decorative.
+    private func ipadCover(_ cover: AssetHash?, width: CGFloat?, height: CGFloat) -> some View {
+        let inset = Tokens.Space.s8
+        return Group {
+            if let cover {
+                ContentPicture(asset: cover, color: nil, size: height - 2 * inset, box: .fillWidth, cornerRadius: Tokens.Radius.discoverer)
+            } else {
+                TopicPlate(key: topic.key, strand: topic.strand, size: height - 2 * inset)
+                    .frame(maxWidth: .infinity)
+            }
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .clipped()
+        .padding(inset)
+        .frame(width: width, height: height)
+        .frame(maxWidth: width == nil ? .infinity : nil)
+        .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.discoverer + 2)
+        .accessibilityHidden(true)
+        .reveal(order: 1)
+    }
+
+    /// Progress, the big question on its slip and the words chip, in that order.
+    private func ipadTopicText(_ mode: LanguageMode, stop: JourneyStop) -> some View {
+        VStack(alignment: .leading, spacing: Tokens.Space.s16) {
+            progress(stop)
+                .reveal(order: 2)
+            if showsHero {
+                VStack(alignment: .leading, spacing: Tokens.Space.s12) {
+                    if showsFreeTag {
+                        PaperTag(Text("topic.free"), style: .cut(eyebrow: true))
+                    }
+                    if let question = topic.content?.topic.question {
+                        questionSlip(question, mode: mode)
+                    }
+                }
+                .padding(.vertical, Tokens.Space.s6)
+                .reveal(order: 2)
+            }
+            wordsBlock
+                .reveal(order: 3)
         }
     }
 
@@ -290,6 +428,51 @@ private struct LessonList: View {
     }
 }
 
+/// SK-112 A: the lessons as cards in `layout.ipad.lesson_columns` (3) columns of `cell`, in order
+/// (VoiceOver reads them row by row). The same rows as the phone, drawn as cards.
+private struct IPadLessonGrid: View {
+    let topic: JourneyTopic
+    let stop: JourneyStop
+    let mode: LanguageMode
+    let covers: [UUID: AssetHash]
+    let savedExperiments: Set<UUID>
+    let noticeLesson: Int?
+    let cell: CGFloat
+    let columnGap: CGFloat
+    let open: (Lesson) -> Void
+    let notice: (Int) -> Void
+
+    var body: some View {
+        let columns = Array(
+            repeating: GridItem(.fixed(cell), spacing: columnGap, alignment: .top),
+            count: Tokens.Layout.Ipad.lessonColumns
+        )
+        LazyVGrid(columns: columns, alignment: .center, spacing: ScreenMetrics.ipadLessonRowGap) {
+            ForEach(Array(topic.lessons.enumerated()), id: \.element.id) { index, item in
+                Group {
+                    if let lesson = item.lesson, topic.content != nil {
+                        OpenLessonRow(
+                            number: item.number, title: mode.name(item.title), minutes: lesson.estMinutes,
+                            state: stop.lessonStates[index], isNext: item.number == stop.next?.number, cover: covers[lesson.id],
+                            experimentSaved: savedExperiments.contains(lesson.id), cardWidth: cell
+                        ) {
+                            open(lesson)
+                        }
+                    } else {
+                        ComingSoonLessonRow(
+                            number: item.number, title: mode.name(item.title),
+                            showsNote: noticeLesson == item.number, cardWidth: cell
+                        ) {
+                            notice(item.number)
+                        }
+                    }
+                }
+                .reveal(order: 3 + index)
+            }
+        }
+    }
+}
+
 /// The next lesson's card: its scroll id and its measured bottom edge.
 private struct NextCardAnchor: ViewModifier {
     let isNext: Bool
@@ -385,6 +568,8 @@ private struct OpenLessonRow: View {
     let cover: AssetHash?
     /// SK-101 D5: the home experiment was put off ("Thí nghiệm để dành", this device only).
     var experimentSaved = false
+    /// SK-112 A: the iPad card of this width (picture on top, "Bài n", title) instead of the row.
+    var cardWidth: CGFloat? = nil
     let action: () -> Void
     @Environment(\.ageGroup) private var ageGroup
     @Environment(\.layoutMetrics) private var layout
@@ -401,10 +586,10 @@ private struct OpenLessonRow: View {
 
     var body: some View {
         Button(action: action) {
-            if isNext { nextCard } else { pictureRow }
+            if let cardWidth { card(cardWidth) } else if isNext { nextCard } else { pictureRow }
         }
         .buttonStyle(.paperPress)
-        .padding(isNext ? metrics.nextMargin : EdgeInsets())
+        .padding(isNext && cardWidth == nil ? metrics.nextMargin : EdgeInsets())
         .accessibilityLabel(experimentSaved ? accessibilityText + Text(verbatim: ". ") + Text("topic.lesson.experiment_saved") : accessibilityText)
         .accessibilityIdentifier("topic.lesson.\(number)")
     }
@@ -463,6 +648,58 @@ private struct OpenLessonRow: View {
         .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.offsetAccent, cornerRadius: metrics.nextRadius(ageGroup))
     }
 
+    /// SK-112 A (canvas `iPad-Topic-*`): the picture (0.66 of the width) on top, the status and
+    /// the title under it. The next lesson is raised on the vàng hoè layer with the cut label on
+    /// its picture; a done one has the lá tre seal on its picture's corner.
+    private func card(_ width: CGFloat) -> some View {
+        let inner = width - 2 * ScreenMetrics.ipadLessonCardPadding
+        let pictureHeight = (width * ScreenMetrics.ipadLessonPictureShare).rounded()
+        let radius = metrics.nextRadius(ageGroup)
+        return VStack(alignment: .leading, spacing: Tokens.Space.s6) {
+            Group {
+                if let cover {
+                    ContentPicture(asset: cover, color: nil, size: pictureHeight, box: .fillWidth, cornerRadius: radius - Tokens.Space.s4)
+                } else {
+                    Text(verbatim: "\(number)")
+                        .typography(metrics.number, fixedBox: true)
+                        .foregroundStyle(Tokens.Role.textAccent)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .paperSurface(Tokens.Role.surfaceInactive, shadow: Tokens.Shadow.sunken, cornerRadius: radius - Tokens.Space.s4)
+                }
+            }
+            .frame(width: inner, height: pictureHeight)
+            .clipped()
+            .overlay(alignment: .topLeading) {
+                if isNext {
+                    PaperTag(Text(isGoing ? "topic.lesson.tag_going" : "topic.lesson.tag_next"), style: .cut(eyebrow: true))
+                        .padding(Tokens.Space.s8)
+                }
+            }
+            .overlay(alignment: .topTrailing) {
+                if case .done = state {
+                    DoneSeal(side: metrics.seal)
+                        .offset(x: metrics.sealOffset.width, y: -metrics.sealOffset.height)
+                }
+            }
+            .accessibilityHidden(true)
+            status
+                .typography(metrics.caption)
+                .padding(.horizontal, Tokens.Space.s4)
+            Text(verbatim: title)
+                .typography(isNext ? metrics.nextTitle : metrics.title)
+                .lineLimit(3)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, Tokens.Space.s4)
+            savedTag
+        }
+        .multilineTextAlignment(.leading)
+        .foregroundStyle(Tokens.Role.textPrimary)
+        .padding(ScreenMetrics.ipadLessonCardPadding)
+        .frame(width: width, alignment: .topLeading)
+        .paperSurface(Tokens.Role.surfacePaper, shadow: isNext ? Tokens.Shadow.offsetAccent : Tokens.Shadow.paper2, cornerRadius: radius)
+        .offset(y: isNext ? -Tokens.Space.s6 : 0)
+    }
+
     private var isGoing: Bool {
         if case .inProgress = state { true } else { false }
     }
@@ -504,6 +741,8 @@ private struct ComingSoonLessonRow: View {
     let number: Int
     let title: String
     let showsNote: Bool
+    /// SK-112 A: the iPad card (sunken paper, the number where the picture would be).
+    var cardWidth: CGFloat? = nil
     let action: () -> Void
     @Environment(\.ageGroup) private var ageGroup
     @Environment(\.layoutMetrics) private var layout
@@ -511,6 +750,51 @@ private struct ComingSoonLessonRow: View {
     var body: some View {
         let metrics = TopicListMetrics(ageGroup: ageGroup, isRegular: layout.isRegular)
         Button(action: action) {
+            if let cardWidth {
+                card(cardWidth, metrics: metrics)
+            } else {
+                row(metrics)
+            }
+        }
+        .buttonStyle(.paperPress)
+        .accessibilityLabel(Text("topic.lesson.soon_a11y \(number) \(title)"))
+        .accessibilityIdentifier("topic.lesson.soon.\(number)")
+    }
+
+    private func card(_ width: CGFloat, metrics: TopicListMetrics) -> some View {
+        let radius = metrics.nextRadius(ageGroup)
+        return VStack(alignment: .leading, spacing: Tokens.Space.s6) {
+            Text(verbatim: "\(number)")
+                .typography(metrics.number, fixedBox: true)
+                .frame(maxWidth: .infinity)
+                .frame(height: (width * ScreenMetrics.ipadLessonPictureShare).rounded())
+                .paperSurface(Tokens.Role.surfaceSunken, cornerRadius: radius - Tokens.Space.s4)
+                .accessibilityHidden(true)
+            Text("topic.lesson.soon")
+                .typography(Tokens.Typography.captionS)
+                .padding(.horizontal, Tokens.Space.s4)
+            Text(verbatim: title)
+                .typography(metrics.soonTitle)
+                .lineLimit(3)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.horizontal, Tokens.Space.s4)
+            if showsNote {
+                Text("topic.lesson.soon_note")
+                    .typography(Tokens.Typography.caption)
+                    .foregroundStyle(Tokens.Role.textAccent)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, Tokens.Space.s4)
+                    .motion(Tokens.Motion.Preset.pop)
+            }
+        }
+        .multilineTextAlignment(.leading)
+        .foregroundStyle(Tokens.Role.textSecondary)
+        .padding(ScreenMetrics.ipadLessonCardPadding)
+        .frame(width: width, alignment: .topLeading)
+        .paperSurface(Tokens.Role.surfaceInactive, shadow: Tokens.Shadow.sunken, cornerRadius: radius)
+    }
+
+    private func row(_ metrics: TopicListMetrics) -> some View {
             HStack(spacing: metrics.gap) {
                 LessonThumb(cover: nil, number: number, side: metrics.thumb, radius: metrics.thumbRadius,
                             metrics: metrics, numberColor: Tokens.Role.textSecondary)
@@ -537,10 +821,6 @@ private struct ComingSoonLessonRow: View {
             .padding(metrics.rowPadding)
             .frame(maxWidth: .infinity, minHeight: metrics.rowMinHeight, alignment: .leading)
             .contentShape(Rectangle())
-        }
-        .buttonStyle(.paperPress)
-        .accessibilityLabel(Text("topic.lesson.soon_a11y \(number) \(title)"))
-        .accessibilityIdentifier("topic.lesson.soon.\(number)")
     }
 }
 

@@ -122,8 +122,8 @@ struct LayoutMetricsTests {
             #expect(m.trayWidth == 544, "\(name): mâm 544")
             #expect(m.traySlot == 96, "\(name): chỗ trong mâm 70 → 96")
             #expect(m.illustration(76) == 76 * 1.5, "\(name): pictures at most 1.5×")
-            #expect(m.homeSidebarWidth == 340, "\(name): Trang chủ layout A, sidebar 340")
-            #expect(m.homeColumnWidth == CGFloat(width) - 340)
+            // SK-112 A: height unknown → portrait zones → the tab strip, no sidebar.
+            #expect(m.homeSidebarWidth == nil, "\(name): height unknown, iPad portrait Home")
             // Cells as wide as the frame allows: (544 − 5 − gaps) / columns.
             #expect(abs(m.cellWidth(for: m.quizGrid) - (544 - 5 - 2 * 12) / 3) < 0.001)
             #expect(abs(m.cellWidth(for: m.playGrid) - (544 - 5 - 3 * 12) / 4) < 0.001)
@@ -198,5 +198,20 @@ struct LayoutMetricsTests {
         #expect(zoned.touchTarget == m.touchTarget)
         #expect(zoned.with(ageGroup: .discoverer).contentWidth == 712)
         #expect(m.contentWidth == 544, "without a zone: the paper frame's content, as before")
+    }
+
+    @Test("SK-112 A: Trang chủ sidebar 300 only in iPad landscape; portrait and compact have a strip",
+          arguments: [(1180.0, 820.0, true), (1194.0, 834.0, true), (820.0, 1180.0, false), (690.0, 600.0, false)])
+    func homeSidebar(width: Double, height: Double, landscape: Bool) {
+        let m = LayoutMetrics(horizontalSizeClass: .regular, containerWidth: CGFloat(width), containerHeight: CGFloat(height))
+        if landscape {
+            #expect(m.homeSidebarWidth == 300)
+            #expect(m.homeColumnWidth == CGFloat(width) - 300)
+        } else {
+            #expect(m.homeSidebarWidth == nil)
+            #expect(m.homeColumnWidth == CGFloat(width))
+        }
+        let phone = LayoutMetrics(horizontalSizeClass: .compact, containerWidth: 390, containerHeight: 844)
+        #expect(phone.homeSidebarWidth == nil)
     }
 }

@@ -9,35 +9,106 @@ struct WelcomeScreen: View {
     @Environment(\.layoutMetrics) private var metrics
 
     var body: some View {
+        Group {
+            if let zones = metrics.ipadZones {
+                ipadBody(zones)
+            } else {
+                phoneBody
+            }
+        }
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            nextBar.reveal(order: 7)
+        }
+    }
+
+    private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             VStack(alignment: .leading, spacing: ScreenMetrics.welcomeGap) {
                 header.reveal(order: 0)
                 hero.reveal(order: 1)
                 tagline.reveal(order: 2)
-                VStack(alignment: .leading, spacing: ScreenMetrics.modeGap) {
-                    Text("welcome.question")
-                        .typography(Tokens.Typography.titleS)
-                        .accessibilityAddTraits(.isHeader)
-                        .reveal(order: 3)
-                    ForEach(Array(LanguageMode.allCases.enumerated()), id: \.element) { index, mode in
-                        ModeCard(mode: mode, isSelected: model.languageMode == mode) {
-                            model.languageMode = mode
-                        }
-                        .reveal(order: 4 + index)
-                    }
-                }
-                .padding(.trailing, metrics.gridTrailingInset)
+                modes
             }
         }
-        .safeAreaInset(edge: .bottom, spacing: 0) {
-            TwoLayerButton("welcome.next", icon: .arrowForward, action: onNext)
-                .accessibilityIdentifier("welcome.next")
+    }
+
+    /// The question and the three mode cards.
+    private var modes: some View {
+        VStack(alignment: .leading, spacing: ScreenMetrics.modeGap) {
+            Text("welcome.question")
+                .typography(Tokens.Typography.titleS)
+                .accessibilityAddTraits(.isHeader)
+                .reveal(order: 3)
+            ForEach(Array(LanguageMode.allCases.enumerated()), id: \.element) { index, mode in
+                ModeCard(mode: mode, isSelected: model.languageMode == mode) {
+                    model.languageMode = mode
+                }
+                .reveal(order: 4 + index)
+            }
+        }
+        .padding(.trailing, metrics.gridTrailingInset)
+    }
+
+    /// SK-112 A (canvas `iPad-Onboarding-*`, state "Chào mừng"). Landscape: the paper scene 560
+    /// wide with the tagline on the left, gap 48, the title and the modes on the right. Portrait:
+    /// one column at most 560 in the middle, the scene 600 wide over the tagline. "Tiếp" is 360 at
+    /// the bottom right (designer quyết định 3).
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        GeometryReader { proxy in
+            ScrollView(.vertical) {
+                Group {
+                    if zones == .landscape {
+                        HStack(alignment: .center, spacing: ScreenMetrics.ipadWelcomeGapLandscape) {
+                            VStack(spacing: Tokens.Space.s20) {
+                                heroPicture(width: ScreenMetrics.ipadWelcomeSceneLandscape).reveal(order: 1)
+                                tagline.reveal(order: 2)
+                            }
+                            .frame(width: ScreenMetrics.ipadWelcomeSceneLandscape)
+                            VStack(alignment: .leading, spacing: ScreenMetrics.welcomeGap * 2) {
+                                header.reveal(order: 0)
+                                modes
+                            }
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        }
+                    } else {
+                        VStack(alignment: .center, spacing: Tokens.Space.s20) {
+                            header.reveal(order: 0)
+                            heroPicture(width: min(ScreenMetrics.ipadWelcomeScenePortrait, proxy.size.width - 2 * Tokens.Layout.Ipad.marginX)).reveal(order: 1)
+                            tagline.reveal(order: 2)
+                            modes
+                        }
+                        .frame(maxWidth: ScreenMetrics.ipadWelcomeTextMax)
+                    }
+                }
+                .padding(EdgeInsets(top: Tokens.Layout.Ipad.marginTop, leading: Tokens.Layout.Ipad.marginX, bottom: Tokens.Space.s16, trailing: Tokens.Layout.Ipad.marginX))
+                .frame(maxWidth: .infinity, minHeight: proxy.size.height)
+            }
+            .scrollIndicators(.hidden)
+            .scrollBounceBehavior(.basedOnSize)
+        }
+        .foregroundStyle(Tokens.Role.textPrimary)
+        .background(Tokens.Role.bgScreen.ignoresSafeArea())
+    }
+
+    /// "Tiếp": across the phone frame; 360 at the bottom right on iPad.
+    @ViewBuilder private var nextBar: some View {
+        let button = TwoLayerButton("welcome.next", icon: .arrowForward, action: onNext)
+            .accessibilityIdentifier("welcome.next")
+        if metrics.ipadZones != nil {
+            button
+                .frame(maxWidth: Tokens.Layout.Ipad.primaryButtonWidth)
+                .frame(maxWidth: .infinity, alignment: .trailing)
+                .padding(.horizontal, Tokens.Layout.Ipad.marginX)
+                .padding(.top, Tokens.Space.s8)
+                .padding(.bottom, Tokens.Layout.Ipad.marginBottom)
+                .background(Tokens.Role.bgScreen)
+        } else {
+            button
                 .padding(.horizontal, metrics.contentInsets.leading)
                 .padding(.top, Tokens.Space.s8)
                 .padding(.bottom, Tokens.Space.s8)
                 .background(Tokens.Role.bgScreen)
                 .alignedToPaperFrame()
-                .reveal(order: 7)
         }
     }
 
@@ -67,7 +138,16 @@ struct WelcomeScreen: View {
     /// `illustrationMaxScale` in the iPad paper frame, SK-013).
     private var hero: some View {
         let scale = min(metrics.contentWidth / ScreenMetrics.heroSize.width, max(1, metrics.illustrationMaxScale))
-        return ZStack(alignment: .topLeading) {
+        return heroPicture(scale: scale)
+    }
+
+    /// SK-112 A: the scene `width` wide on iPad.
+    private func heroPicture(width: CGFloat) -> some View {
+        heroPicture(scale: width / ScreenMetrics.heroSize.width)
+    }
+
+    private func heroPicture(scale: CGFloat) -> some View {
+        ZStack(alignment: .topLeading) {
             Image("ArtWelcomeHills")
                 .resizable()
                 .frame(width: ScreenMetrics.heroSize.width * scale, height: ScreenMetrics.heroSize.height * scale)

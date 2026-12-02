@@ -28,6 +28,9 @@ struct JourneyMap: View {
     let avatar: AvatarChoice
     /// Topics whose seal is stamped in (first time Home shows them done).
     let freshlyDone: Set<String>
+    /// SK-112 A (iPad landscape): only these stages, by number (the map's two columns); `nil`
+    /// draws every stage and the flag.
+    var segments: Set<Int>? = nil
     let open: (String) -> Void
 
     @Environment(\.prefersAccessibilityTextLayout) private var accessibilityText
@@ -39,7 +42,7 @@ struct JourneyMap: View {
     }
 
     var body: some View {
-        let entries = JourneyMapEntry.entries(progress)
+        let entries = JourneyMapEntry.entries(progress, only: segments)
         let items = entries.map(\.item)
         let mapStyle = style
         JourneyMapLayout(items: items, style: mapStyle) {
@@ -122,16 +125,20 @@ struct JourneyMapEntry: Identifiable {
 
     /// The map of a journey: for each stage its post then its topics, then the flag. Empty when the
     /// group has no topic.
-    static func entries(_ progress: JourneyProgress) -> [JourneyMapEntry] {
+    /// `only` (SK-112 A): just those stages; the flag comes after the journey's last stage only.
+    static func entries(_ progress: JourneyProgress, only: Set<Int>? = nil) -> [JourneyMapEntry] {
         guard !progress.stops.isEmpty else { return [] }
         var kinds: [Kind] = []
-        for segment in progress.segments {
+        let segments = progress.segments
+        for segment in segments where only?.contains(segment.number) ?? true {
             kinds.append(.milestone(segment))
             for index in segment.stopRange {
                 kinds.append(.stop(progress.stops[index], stopIndex: index))
             }
         }
-        kinds.append(.flag(topics: progress.stops.count, done: progress.doneTopicCount))
+        if let last = segments.last, only?.contains(last.number) ?? true {
+            kinds.append(.flag(topics: progress.stops.count, done: progress.doneTopicCount))
+        }
         return kinds.enumerated().map { JourneyMapEntry(index: $0.offset, kind: $0.element) }
     }
 }
@@ -502,43 +509,5 @@ private struct TopicStars: View {
             }
         }
         .accessibilityHidden(true)
-    }
-}
-
-// MARK: - iPad sidebar (spec 11)
-
-/// The stages of the journey on the iPad sidebar ("Chặng 1 · 1/5 xong"): a stage scrolls the map in
-/// the content column to its post.
-struct JourneySegmentList: View {
-    let segments: [JourneySegment]
-    let select: (JourneySegment) -> Void
-    @Environment(\.ageGroup) private var ageGroup
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: ScreenMetrics.sidebarSegmentGap) {
-            ForEach(segments) { segment in
-                Button {
-                    select(segment)
-                } label: {
-                    HStack(spacing: Tokens.Space.s12) {
-                        MilestonePost(number: segment.number)
-                        VStack(alignment: .leading, spacing: ScreenMetrics.markLineGap) {
-                            Text("home.journey.segment \(segment.number)")
-                                .typography(Tokens.Typography.itemTitle)
-                            Text("home.journey.segment_done \(segment.doneCount) \(segment.topicCount)")
-                                .typography(Tokens.Typography.captionS)
-                                .foregroundStyle(Tokens.Role.textSecondary)
-                        }
-                        Spacer(minLength: 0)
-                    }
-                    .foregroundStyle(Tokens.Role.textPrimary)
-                    .frame(maxWidth: .infinity, minHeight: ageGroup.touchTarget, alignment: .leading)
-                    .contentShape(Rectangle())
-                }
-                .buttonStyle(.paperPress)
-                .accessibilityLabel(Text("home.journey.segment_a11y \(segment.number) \(segment.doneCount) \(segment.topicCount)"))
-                .accessibilityIdentifier("home.sidebar.segment.\(segment.number)")
-            }
-        }
     }
 }

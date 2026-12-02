@@ -22,20 +22,21 @@ import SwiftUI
 /// (`JourneyMap`): a winding road through the topics, a post per stage, the finish flag; every
 /// topic has its own icon (`TopicGlyph`), "Học tiếp" shows it on its plate.
 ///
-/// SK-013, regular width (canvas `Discoverer-Home-iPad`, layout A chosen by Duy 29/10): two
-/// columns. The paper sidebar (`layout.home_sidebar_a`, 340) holds the four tabs, the journey's
-/// title, the group chips and its stages; the content column holds the greeting, "Học tiếp" and
-/// the map (at most 600 wide, centred; SK-034 spec 11), or another tab's page (as wide). A stage on
-/// the sidebar scrolls the map to its post. Compact (iPhone, Split View 1/3, Slide Over) keeps the
-/// phone Home with its bottom strip.
+/// SK-112 A (canvas `iPad-Home-Portrait` / `-Landscape`, designer quyết định 9): the iPad has
+/// its own Home in both orientations (it replaced layout A of SK-013, sidebar 340 + column 600).
+/// Landscape: a sidebar `layout.ipad.sidebar_width` (300) with the greeting, the streak and stars
+/// chips, the four tabs and Cài đặt at its foot; the content column holds "Học tiếp" across its
+/// width and the map's stages in two columns. Portrait: the top bar (avatar 64, chips, Cài đặt),
+/// "Học tiếp", the map, and the tab strip `layout.ipad.tab_strip_width` (600) centred at the
+/// bottom. Compact (iPhone, Split View 1/3, Slide Over) keeps the phone Home with its bottom strip.
 struct HomeScreen: View {
     @Bindable var app: AppModel
     let profile: ChildProfile
     @Environment(\.layoutMetrics) private var metrics
 
     var body: some View {
-        if let sidebar = metrics.homeSidebarWidth {
-            RegularHome(app: app, profile: profile, sidebarWidth: sidebar)
+        if let zones = metrics.ipadZones {
+            IPadHome(app: app, profile: profile, zones: zones)
         } else {
             Group {
                 switch app.homeTab {
@@ -63,117 +64,160 @@ struct HomeScreen: View {
     ]
 }
 
-// MARK: - Regular width (iPad)
+// MARK: - iPad (SK-112 A)
 
-/// Sidebar and content column side by side. The column reads compact metrics of its own width,
-/// so its pieces keep their phone layout.
-private struct RegularHome: View {
+/// The iPad Home. Rotating only swaps the sidebar for the strip; the tab, the group shown and the
+/// map's scroll come from `AppModel`, so nothing is lost. The column reads compact metrics of its
+/// own width, so the collection tabs keep their layout until SK-112 E.
+private struct IPadHome: View {
     @Bindable var app: AppModel
     let profile: ChildProfile
-    let sidebarWidth: CGFloat
+    let zones: LayoutMetrics.IPadZones
     @Environment(\.layoutMetrics) private var metrics
-    @ReducedMotion private var reducedMotion
 
     var body: some View {
-        let group = app.shownGroup(for: profile)
-        let progress = app.journeyProgress(for: group, profile: profile)
-        ScrollViewReader { reader in
-            HStack(spacing: 0) {
-                HomeSidebar(app: app, profile: profile, progress: progress) { segment in
-                    show(segment, reader: reader)
+        Group {
+            if let sidebar = metrics.homeSidebarWidth {
+                HStack(spacing: 0) {
+                    IPadHomeSidebar(app: app, profile: profile)
+                        .frame(width: sidebar)
+                        .zIndex(1)
+                    column(leading: ScreenMetrics.ipadHomeColumnLeading, showsHeader: false, mapColumns: 2)
                 }
-                .frame(width: sidebarWidth)
-                .zIndex(1)
-                ScrollView(.vertical) {
-                    VStack(alignment: .leading, spacing: ScreenMetrics.homeColumnGap) {
-                        switch app.homeTab {
-                        case .journey:
-                            HomeHeader(app: app, profile: profile)
-                                .reveal(order: 0)
-                            ContinueSlot(app: app, profile: profile, progress: progress)
-                                .reveal(order: 1)
-                            HomeJourneyMap(app: app, profile: profile, progress: progress)
-                                .id(group)
-                        case .cards:
-                            CardsTab(app: app, profile: profile).collectionColumn()
-                        case .badges:
-                            BadgesTab(app: app, profile: profile).collectionColumn()
-                        case .words:
-                            WordsTab(app: app, profile: profile).collectionColumn()
-                        }
+            } else {
+                column(leading: Tokens.Layout.Ipad.marginX, showsHeader: true, mapColumns: 1)
+                    .safeAreaInset(edge: .bottom, spacing: 0) {
+                        BottomNavStrip(items: HomeScreen.tabs, selection: $app.homeTab, accessibilityLabel: Text("tab.navigation"))
+                            .frame(maxWidth: Tokens.Layout.Ipad.tabStripWidth)
+                            .frame(maxWidth: .infinity)
                     }
-                    .padding(ScreenMetrics.homeColumnPadding)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                }
-                .scrollIndicators(.hidden)
-                .environment(\.layoutMetrics, LayoutMetrics(widthClass: .compact, containerWidth: metrics.homeColumnWidth, ageGroup: metrics.ageGroup))
-                .id(app.homeTab)
             }
         }
         .foregroundStyle(Tokens.Role.textPrimary)
         .background(Tokens.Role.bgScreen.ignoresSafeArea())
     }
 
-    /// A stage on the sidebar: the journey tab, scrolled to the stage's post.
-    private func show(_ segment: JourneySegment, reader: ScrollViewProxy) {
-        let id = JourneyMapEntry.segmentID(segment.number)
-        let animation = MotionPolicy.animation(.default, reduced: reducedMotion)
-        if app.homeTab != .journey {
-            app.homeTab = .journey
-            Task { @MainActor in reader.scrollTo(id, anchor: .top) }
-        } else {
-            withAnimation(animation) { reader.scrollTo(id, anchor: .top) }
-        }
-    }
-}
-
-/// The paper sidebar of Trang chủ iPad (canvas layout A): the four tabs as rows, then the journey's
-/// title, the group chips and the stages (SK-034 spec 11). Torn along its trailing edge, with the
-/// frame's side shadow.
-private struct HomeSidebar: View {
-    @Bindable var app: AppModel
-    let profile: ChildProfile
-    let progress: JourneyProgress
-    let select: (JourneySegment) -> Void
-
-    var body: some View {
+    private func column(leading: CGFloat, showsHeader: Bool, mapColumns: Int) -> some View {
         let group = app.shownGroup(for: profile)
-        ScrollView(.vertical) {
-            VStack(alignment: .leading, spacing: ScreenMetrics.sidebarGap) {
-                VStack(alignment: .leading, spacing: ScreenMetrics.sidebarNavGap) {
-                    ForEach(HomeScreen.tabs) { item in
-                        SidebarNavRow(item: item, isCurrent: app.homeTab == item.id) { app.homeTab = item.id }
+        let progress = app.journeyProgress(for: group, profile: profile)
+        return ScrollView(.vertical) {
+            VStack(alignment: .leading, spacing: ScreenMetrics.ipadHomeGap) {
+                switch app.homeTab {
+                case .journey:
+                    if showsHeader {
+                        HomeHeader(app: app, profile: profile, avatarSize: ScreenMetrics.ipadAvatar)
+                            .reveal(order: 0)
                     }
-                }
-                .accessibilityElement(children: .contain)
-                .accessibilityLabel(Text("tab.navigation"))
-                .reveal(order: 0)
-                VStack(alignment: .leading, spacing: ScreenMetrics.sidebarJourneyGap) {
-                    VStack(alignment: .leading, spacing: Tokens.Space.s2) {
+                    ContinueSlot(app: app, profile: profile, progress: progress, wide: true)
+                        .reveal(order: 1)
+                    HStack(alignment: .firstTextBaseline, spacing: Tokens.Space.s16) {
                         JourneyTitle(group: group, profile: profile)
                         JourneyCount(progress: progress)
+                        Spacer(minLength: Tokens.Space.s8)
+                        GroupPicker(app: app, shown: group)
                     }
-                    .reveal(order: 1)
-                    GroupPicker(app: app, shown: group)
-                        .reveal(order: 2)
+                    .reveal(order: 2)
                     if progress.stops.isEmpty {
                         Text("home.empty")
                             .typography(Tokens.Typography.body)
                             .foregroundStyle(Tokens.Role.textSecondary)
                     }
-                    JourneySegmentList(segments: progress.segments, select: select)
-                        .reveal(order: 3)
+                    IPadJourneyMaps(app: app, profile: profile, progress: progress, columns: mapColumns)
                         .id(group)
                     // SK-033: the credits of the pack's pictures, under the journey.
                     if !app.imageCredits.isEmpty {
                         ImageCreditsLink(action: app.openImageCredits)
                     }
+                case .cards:
+                    CardsTab(app: app, profile: profile).collectionColumn()
+                case .badges:
+                    BadgesTab(app: app, profile: profile).collectionColumn()
+                case .words:
+                    WordsTab(app: app, profile: profile).collectionColumn()
                 }
             }
-            .padding(ScreenMetrics.sidebarPadding)
+            .padding(EdgeInsets(top: Tokens.Layout.Ipad.marginTop, leading: leading, bottom: Tokens.Layout.Ipad.marginBottom, trailing: Tokens.Layout.Ipad.marginX))
             .frame(maxWidth: .infinity, alignment: .leading)
         }
         .scrollIndicators(.hidden)
+        .environment(\.layoutMetrics, LayoutMetrics(widthClass: .compact, containerWidth: metrics.homeColumnWidth, ageGroup: metrics.ageGroup))
+        .id(app.homeTab)
+    }
+}
+
+/// The map on iPad: in landscape its stages split into two columns side by side (canvas: "bản đồ
+/// hai chặng cạnh nhau"), the first half on the left; one map otherwise. VoiceOver reads the left
+/// column, then the right one: the journey's order.
+private struct IPadJourneyMaps: View {
+    let app: AppModel
+    let profile: ChildProfile
+    let progress: JourneyProgress
+    let columns: Int
+
+    var body: some View {
+        let segments = progress.segments.map(\.number)
+        if columns >= 2, segments.count > 1 {
+            let split = (segments.count + 1) / 2
+            HStack(alignment: .top, spacing: ScreenMetrics.ipadMapColumnGap) {
+                HomeJourneyMap(app: app, profile: profile, progress: progress, segments: Set(segments.prefix(split)))
+                    .frame(maxWidth: .infinity, alignment: .top)
+                HomeJourneyMap(app: app, profile: profile, progress: progress, segments: Set(segments.dropFirst(split)))
+                    .frame(maxWidth: .infinity, alignment: .top)
+            }
+        } else {
+            HomeJourneyMap(app: app, profile: profile, progress: progress)
+        }
+    }
+}
+
+/// The paper sidebar of Trang chủ iPad landscape (canvas `iPad-Home-Landscape`): greeting, streak
+/// and stars chips, the four tabs as rows, Cài đặt at the foot. Torn along its trailing edge, with
+/// the frame's side shadow. Scrolls when the text is large.
+private struct IPadHomeSidebar: View {
+    @Bindable var app: AppModel
+    let profile: ChildProfile
+    @Environment(\.ageGroup) private var ageGroup
+
+    var body: some View {
+        GeometryReader { proxy in
+            ScrollView(.vertical) {
+                VStack(alignment: .leading, spacing: ScreenMetrics.ipadSidebarGap) {
+                    HomeGreeting(profile: profile, avatarSize: ScreenMetrics.ipadAvatar)
+                        .reveal(order: 0)
+                    HStack(spacing: Tokens.Space.s10) {
+                        HomeChips(app: app, profile: profile)
+                    }
+                    .reveal(order: 1)
+                    VStack(alignment: .leading, spacing: ScreenMetrics.ipadSidebarNavGap) {
+                        ForEach(HomeScreen.tabs) { item in
+                            SidebarNavRow(item: item, isCurrent: app.homeTab == item.id) { app.homeTab = item.id }
+                        }
+                    }
+                    .accessibilityElement(children: .contain)
+                    .accessibilityLabel(Text("tab.navigation"))
+                    .reveal(order: 2)
+                    Spacer(minLength: 0)
+                    Button(action: app.openSettings) {
+                        HStack(spacing: Tokens.Space.s10) {
+                            PaperIconView(.gear, size: PaperMetrics.iconGlyphSize, color: Tokens.Role.textSecondary)
+                            Text("settings.open")
+                                .typography(Tokens.Typography.bodyStrong)
+                                .foregroundStyle(Tokens.Role.textSecondary)
+                            Spacer(minLength: 0)
+                        }
+                        .padding(.horizontal, Tokens.Space.s12)
+                        .frame(maxWidth: .infinity, minHeight: ageGroup.touchTarget, alignment: .leading)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.paperPress)
+                    .accessibilityIdentifier("home.settings")
+                }
+                .padding(ScreenMetrics.ipadSidebarPadding)
+                .frame(maxWidth: .infinity, minHeight: proxy.size.height, alignment: .topLeading)
+            }
+            .scrollIndicators(.hidden)
+            .scrollBounceBehavior(.basedOnSize)
+        }
         .background {
             TornEdgeTrailingShape()
                 .fill(Tokens.Role.surfacePaper)
@@ -267,13 +311,16 @@ private struct HomeJourneyMap: View {
     let app: AppModel
     let profile: ChildProfile
     let progress: JourneyProgress
+    /// SK-112 A: the stages of one column of the iPad landscape map; `nil`: all of them.
+    var segments: Set<Int>? = nil
 
     var body: some View {
         JourneyMap(
             progress: progress,
             mode: profile.languageMode,
             avatar: .of(profile.avatar),
-            freshlyDone: app.freshlyDoneTopics(in: progress)
+            freshlyDone: app.freshlyDoneTopics(in: progress),
+            segments: segments
         ) { key in
             app.openTopic(key)
         }
@@ -361,20 +408,36 @@ enum WorldName {
 }
 
 /// Avatar, "Chào Minh!", world and year; streak and stars chips (SK-022: from the device's lesson
-/// history, settled by the server's `get_home` once nothing waits to be sent).
+/// history, settled by the server's `get_home` once nothing waits to be sent); Cài đặt.
+/// SK-112 A: avatar 64 on the iPad portrait top bar; the iPad landscape sidebar uses the greeting
+/// and the chips on their own (`HomeGreeting`, `HomeChips`).
 private struct HomeHeader: View {
     let app: AppModel
     let profile: ChildProfile
+    var avatarSize: CGFloat = ScreenMetrics.homeAvatar
 
-    private var progress: HomeProgress { app.homeProgress(for: profile) }
-    private var streakDays: Int { progress.streakDays }
-    private var stars: Int { progress.stars }
+    var body: some View {
+        HStack(spacing: Tokens.Space.s10) {
+            HomeGreeting(profile: profile, avatarSize: avatarSize)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            HomeChips(app: app, profile: profile)
+            // SK-042: Cài đặt (language of the profile).
+            PaperIconButton(.gear, accessibilityLabel: Text("settings.open"), action: app.openSettings)
+                .accessibilityIdentifier("home.settings")
+        }
+    }
+}
+
+/// Avatar, "Chào Minh!" and "Discoverer · Year 3".
+private struct HomeGreeting: View {
+    let profile: ChildProfile
+    let avatarSize: CGFloat
 
     var body: some View {
         HStack(spacing: Tokens.Space.s10) {
             AvatarArt(
                 avatar: .of(profile.avatar),
-                size: ScreenMetrics.homeAvatar,
+                size: avatarSize,
                 accessibilityLabel: Text("home.avatar_a11y \(profile.displayName)")
             )
             VStack(alignment: .leading, spacing: 1) {
@@ -388,29 +451,37 @@ private struct HomeHeader: View {
                     .typography(Tokens.Typography.caption)
                     .foregroundStyle(Tokens.Role.textSecondary)
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
-            HeaderChip(value: streakDays, label: Text("home.streak_a11y \(streakDays)"), identifier: "home.streak") {
-                ZStack {
-                    PaperIconView(.flame, size: PaperMetrics.headerChipIcon, color: Tokens.Role.actionPrimary)
-                    PaperIconView(.flameCore, size: PaperMetrics.headerChipIcon, color: Tokens.Role.stateCurrent)
-                }
-            } action: {
-                app.showTab(.badges)
-            }
-            HeaderChip(value: stars, label: Text("home.stars_a11y \(stars)"), identifier: "home.stars") {
-                PaperIconView(.star, size: PaperMetrics.headerChipIcon, color: Tokens.Role.stateCurrent)
-            } action: {
-                app.showTab(.badges)
-            }
-            // SK-042: Cài đặt (language of the profile).
-            PaperIconButton(.gear, accessibilityLabel: Text("settings.open"), action: app.openSettings)
-                .accessibilityIdentifier("home.settings")
         }
     }
 
     /// The profile's own world (SK-030; was the Discoverer trial world).
     private var worldName: LocalizedStringKey {
         WorldName.key(Topic.AgeGroup(rawValue: profile.ageGroup.rawValue))
+    }
+}
+
+/// The streak and stars chips; both open Huy hiệu.
+private struct HomeChips: View {
+    let app: AppModel
+    let profile: ChildProfile
+
+    var body: some View {
+        let progress = app.homeProgress(for: profile)
+        let streakDays = progress.streakDays
+        let stars = progress.stars
+        HeaderChip(value: streakDays, label: Text("home.streak_a11y \(streakDays)"), identifier: "home.streak") {
+            ZStack {
+                PaperIconView(.flame, size: PaperMetrics.headerChipIcon, color: Tokens.Role.actionPrimary)
+                PaperIconView(.flameCore, size: PaperMetrics.headerChipIcon, color: Tokens.Role.stateCurrent)
+            }
+        } action: {
+            app.showTab(.badges)
+        }
+        HeaderChip(value: stars, label: Text("home.stars_a11y \(stars)"), identifier: "home.stars") {
+            PaperIconView(.star, size: PaperMetrics.headerChipIcon, color: Tokens.Role.stateCurrent)
+        } action: {
+            app.showTab(.badges)
+        }
     }
 }
 
@@ -450,10 +521,12 @@ private struct ContinueSlot: View {
     let app: AppModel
     let profile: ChildProfile
     let progress: JourneyProgress
+    /// SK-112 A: the iPad card (art on the left, play disc on the right, across the column).
+    var wide = false
 
     var body: some View {
         if let next = progress.next, let stop = progress.stops.first(where: { $0.topic.key == next.topic.key }) {
-            ContinueCard(app: app, profile: profile, stop: stop, lesson: next.lesson)
+            ContinueCard(app: app, profile: profile, stop: stop, lesson: next.lesson, wide: wide)
         } else if progress.allDone {
             AllDoneCard()
         }
@@ -469,61 +542,93 @@ private struct ContinueCard: View {
     let profile: ChildProfile
     let stop: JourneyStop
     let lesson: JourneyLesson
+    /// SK-112 A (canvas `iPad-Home-*`): one row across the iPad column, the topic's plate on the
+    /// left, the text, the play disc on the right; lifted on the vàng hoè layer.
+    var wide = false
     @Environment(\.ageGroup) private var ageGroup
 
     private var topic: JourneyTopic { stop.topic }
 
     var body: some View {
-        let mode = profile.languageMode
-        let count = topic.lessons.count
         let shape = RoundedRectangle(cornerRadius: ageGroup.radius, style: .continuous)
-        let isFree = AppFeatures.paidPlanEnabled && (topic.content?.topic.isFree ?? false)
-        VStack(alignment: .leading, spacing: ScreenMetrics.cardGap) {
-            PaperTag(Text(isFree ? "home.continue_free" : "home.continue"), style: .cut(eyebrow: true))
-            Text(verbatim: mode.name(topic.title))
-                .typography(Tokens.Typography.titleL)
-                .padding(.trailing, ScreenMetrics.cardTitleTrailing)
-                .fixedSize(horizontal: false, vertical: true)
-            Text("home.continue.lesson \(lesson.number) \(count) \(mode.name(lesson.title))")
-                .typography(Tokens.Typography.bodyStrong)
-                .foregroundStyle(Tokens.Role.textSecondary)
-                .fixedSize(horizontal: false, vertical: true)
-            HStack(spacing: Tokens.Space.s12) {
-                VStack(alignment: .leading, spacing: Tokens.Space.s4) {
-                    LessonSquares(
-                        states: stop.squareStates,
-                        sizes: [PaperMetrics.progressSquareSmall],
-                        accessibilityLabel: Text("progress.lessons_a11y \(stop.doneCount) \(stop.lessonCount)")
-                    )
-                    Text("home.continue.progress \(stop.doneCount) \(stop.lessonCount) \(lesson.lesson?.estMinutes ?? 0)")
-                        .typography(Tokens.Typography.caption)
-                        .foregroundStyle(Tokens.Role.textSecondary)
-                }
-                .frame(maxWidth: .infinity, alignment: .leading)
-                Button {
-                    if let topicID = topic.content?.id, let lessonID = lesson.lesson?.id {
-                        app.openLesson(topicID: topicID, lessonID: lessonID)
+        Group {
+            if wide {
+                HStack(spacing: Tokens.Space.s20) {
+                    TopicPlate(key: topic.key, strand: topic.strand, size: ScreenMetrics.ipadContinueArt)
+                    VStack(alignment: .leading, spacing: ScreenMetrics.cardGap) {
+                        texts(titleTrailing: 0)
+                        progressLine
+                            .padding(.top, Tokens.Space.s4)
                     }
-                } label: {
-                    PaperPlayDisc(size: PaperMetrics.playDiscLarge)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    playButton
                 }
-                .buttonStyle(.paperPress)
-                .accessibilityLabel(Text("home.continue.start \(lesson.number)"))
-                .accessibilityIdentifier("home.start_lesson")
-                .motion(Tokens.Motion.Preset.nudge)
+                .padding(ScreenMetrics.ipadContinuePadding)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.offsetAccent, in: shape)
+            } else {
+                VStack(alignment: .leading, spacing: ScreenMetrics.cardGap) {
+                    texts(titleTrailing: ScreenMetrics.cardTitleTrailing)
+                    HStack(spacing: Tokens.Space.s12) {
+                        progressLine
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        playButton
+                    }
+                    .padding(.top, Tokens.Space.s4)
+                }
+                .padding(ScreenMetrics.cardPadding)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(alignment: .topTrailing) {
+                    TopicPlate(key: topic.key, strand: topic.strand, size: ScreenMetrics.cardArt)
+                        .offset(x: ScreenMetrics.cardArtOffset.width, y: ScreenMetrics.cardArtOffset.height)
+                }
+                .clipShape(shape)
+                .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper3, in: shape)
             }
-            .padding(.top, Tokens.Space.s4)
         }
-        .padding(ScreenMetrics.cardPadding)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(alignment: .topTrailing) {
-            TopicPlate(key: topic.key, strand: topic.strand, size: ScreenMetrics.cardArt)
-                .offset(x: ScreenMetrics.cardArtOffset.width, y: ScreenMetrics.cardArtOffset.height)
-        }
-        .clipShape(shape)
-        .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper3, in: shape)
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("home.continue")
+    }
+
+    @ViewBuilder private func texts(titleTrailing: CGFloat) -> some View {
+        let mode = profile.languageMode
+        let isFree = AppFeatures.paidPlanEnabled && (topic.content?.topic.isFree ?? false)
+        PaperTag(Text(isFree ? "home.continue_free" : "home.continue"), style: .cut(eyebrow: true))
+        Text(verbatim: mode.name(topic.title))
+            .typography(Tokens.Typography.titleL)
+            .padding(.trailing, titleTrailing)
+            .fixedSize(horizontal: false, vertical: true)
+        Text("home.continue.lesson \(lesson.number) \(topic.lessons.count) \(mode.name(lesson.title))")
+            .typography(Tokens.Typography.bodyStrong)
+            .foregroundStyle(Tokens.Role.textSecondary)
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
+    private var progressLine: some View {
+        VStack(alignment: .leading, spacing: Tokens.Space.s4) {
+            LessonSquares(
+                states: stop.squareStates,
+                sizes: [PaperMetrics.progressSquareSmall],
+                accessibilityLabel: Text("progress.lessons_a11y \(stop.doneCount) \(stop.lessonCount)")
+            )
+            Text("home.continue.progress \(stop.doneCount) \(stop.lessonCount) \(lesson.lesson?.estMinutes ?? 0)")
+                .typography(Tokens.Typography.caption)
+                .foregroundStyle(Tokens.Role.textSecondary)
+        }
+    }
+
+    private var playButton: some View {
+        Button {
+            if let topicID = topic.content?.id, let lessonID = lesson.lesson?.id {
+                app.openLesson(topicID: topicID, lessonID: lessonID)
+            }
+        } label: {
+            PaperPlayDisc(size: PaperMetrics.playDiscLarge)
+        }
+        .buttonStyle(.paperPress)
+        .accessibilityLabel(Text("home.continue.start \(lesson.number)"))
+        .accessibilityIdentifier("home.start_lesson")
+        .motion(Tokens.Motion.Preset.nudge)
     }
 }
 

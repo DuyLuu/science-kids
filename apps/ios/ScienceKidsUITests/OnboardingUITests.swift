@@ -192,11 +192,11 @@ final class OnboardingUITests: XCTestCase {
         // SK-060: Lớp 1 is Explorer, which has lessons since SK-045/046: no "học thử Discoverer".
         XCTAssertTrue(element(app, "profile.world").label.contains("Explorer"), element(app, "profile.world").label)
         XCTAssertFalse(element(app, "profile.world").label.contains("Discoverer"), element(app, "profile.world").label)
-        // Lớp 5 is Scientist, which has no content yet: the card says the child tries Discoverer.
+        // Lớp 5 is Scientist, which has lessons since SK-101: no "học thử Discoverer" either.
         app.buttons["profile.grade.5"].tap()
         XCTAssertTrue(start.isEnabled)
         XCTAssertTrue(element(app, "profile.world").label.contains("Scientist"), element(app, "profile.world").label)
-        XCTAssertTrue(element(app, "profile.world").label.contains("Discoverer"), element(app, "profile.world").label)
+        XCTAssertFalse(element(app, "profile.world").label.contains("Discoverer"), element(app, "profile.world").label)
     }
 
     /// Criterion 4, SK-030: Home → Topic: title, big question, every lesson of the syllabus, none

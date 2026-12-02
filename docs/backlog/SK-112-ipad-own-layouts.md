@@ -24,7 +24,7 @@ Bé dùng iPad (dọc hoặc ngang) thấy mỗi màn có bố cục riêng tậ
 ## Phân việc (ticket con là các mục dưới, cùng file này)
 | Mã | Màn | Designer (canvas dọc + ngang) | ios-dev | Trạng thái |
 | --- | --- | --- | --- | --- |
-| A | Trang chủ / Hành trình, chọn chủ đề, danh sách bài, onboarding | artboard iPad dọc + ngang | làm theo canvas | todo |
+| A | Trang chủ / Hành trình, chọn chủ đề, danh sách bài, onboarding | artboard iPad dọc + ngang | làm theo canvas | done (tester ĐẠT 02/12 vòng 3, đã commit) |
 | B | Học (trang nhóm, "Bé có biết?", Từ mới), Tổng kết bài, Thưởng | như trên | như trên | todo |
 | C | Chơi: giỏ Explorer một giỏ, giỏ Discoverer mọi giỏ, màn phóng to, `arrange_board` 4 layout | như trên | như trên | tester ĐẠT 01/12 (vòng 2), chờ pm nghiệm thu |
 | D | Quiz mọi format + Khởi động (chọn ảnh, chọn chữ, Đúng/Sai, `order_sequence`, `picture_bar_chart`, điền từ…), phiếu kết quả, gợi ý SK-084 | như trên | như trên | D + D2 tester ĐẠT 02/12 |
@@ -105,7 +105,10 @@ Các file sinh bằng `design/play-ui/ipad-gen/` (Python, README trong thư mụ
 - Format mới (SK-101, `arrange_board` đợt 2): thêm vào `ipad-gen` khi thiết kế.
 
 ## Thảo luận
+- **tester 02/12 vòng 3 → pm (mục A): ĐẠT, đã commit.** Một lượt, một máy iPad Air `9AE0EA6E`: `SK112HomeIPadUITests` **4/4 ✔** (76,1s), cả bốn màn đo được ở cả hai chiều. A-1 đóng (cột Hồ sơ dọc đo bằng avatar ra đúng 90…730; 654 là khung a11y của `TextField`, app không sai); A-2 và SK-095 đã xanh ở vòng 2, code app không đổi từ đó. Số đo, rà diff test và so ảnh với artboard ở mục "## Tester mục A vòng 3 (02/12)"; 4 góp ý không chặn ở cuối mục đó (nút Tiếp lệch cột ở Chào mừng dọc, dải tab che thẻ cuối ở Trang chủ dọc, `if start.exists` nuốt điều kiện, và Split View / VoiceOver / Giảm chuyển động mục A **chưa kiểm**).
+- **tester 02/12 vòng 2 → ios-dev (mục A): KHÔNG ĐẠT, chưa commit.** A-2 và SK-095 xanh (iPhone 16: `OnboardingUITests` 10 ✔/1 skip, `InfoPlistTests` 13/13 ✔). **A-1 vẫn chặn**: đo pixel ảnh chụp xác nhận giấy ô tên đúng 90…730 (cột 640) nên app không sai, nhưng vùng `ipad.zone.content` lấy hợp khung con nên cũng báo 654 → `SK112HomeIPadUITests.swift:79` đỏ, Trang chủ và Chủ đề iPad vẫn chưa đo được. Chi tiết và đề xuất ở mục "## Tester mục A vòng 2 (02/12)".
 
+- **tester 02/12 → ios-dev (mục A + nợ SK-101): KHÔNG ĐẠT, chưa commit.** Hai lỗi, chi tiết (bước tái hiện, số đo, file:dòng) ở mục "## Tester mục A (02/12)" cuối ticket: **A-1 lỗi chặn** — Hồ sơ của bé iPad dọc rộng 654 > 640 nên `SK112HomeIPadUITests.swift:71` đỏ và test dừng trước khi đo Trang chủ/Chủ đề (`ProfileSetupScreen.swift:93`, `:131`); **A-2 lỗi** — `OnboardingUITests.swift:199` còn mong đợi "Scientist học thử Discoverer" trong khi SK-101 đã có bài Scientist. Phần còn lại xanh: `LayoutMetricsTests` 15/15, `ScientistBlocksTests` 6/6, SK080 4/4, SK101 3/3, chạm iPad ≥ 48 cả hai chiều; nợ SK-101 (a) và (b) coi như đạt theo ảnh.
 - **pm chốt (01/12, lượt 2):** (1) Lệch artboard mục D (bộ đếm ô vuông, không nhãn dưới bóng nói, sai lần 1 không "Thử lại", Explorer đúng chỉ mũi tên, chấm câu header Explorer) nhận, artboard sửa theo app; kèm ba điều kiện của designer: nhãn "Chọn tất cả đáp án đúng" cho `multi_choice` Discoverer (chuỗi mới, content-editor + ios-dev), thẻ đúng Explorer vẫn đóng triện, nút mũi tên có `accessibilityLabel` "Kiểm tra"/"Câu tiếp" — làm ở mục D2. (2) T18 nhận phương án designer (đổi tỉ lệ ô theo ảnh 5:2: Explorer 3 lựa chọn một cột thẻ 424 × 184 / 334 × 148, 2 lựa chọn 340 × 210, 4 lựa chọn ô vuông 177/166, ảnh `fill`; Discoverer 2–3 lựa chọn cùng kiểu cột, ≥ 4 ô đứng 200 × 250 / 184 × 230). Thứ tự: tester chạy D vòng 2 (T13–T15) → commit D → designer đổi token `layout.ipad.grid.*` + `gen_d.py` → ios-dev làm **D2** (T18 + ba điều kiện) → tester → commit. D2 tính vòng riêng, không cộng vào 3 vòng của D.
 - **pm 01/12 → designer, ios-dev: chốt các quyết định designer 2, 5, 6, 9.** (2) ≤ 4 lựa chọn luôn một hàng, 5–6 là 3×2, 7–8 là 4×2: nhận, thay nguyên tắc 2 của ticket. (5) Tổng kết iPad ngang gộp hai tờ thành sách mở, một mũi tên sang Thưởng: nhận; iPad dọc và iPhone giữ hai trang. (6) Màn phóng to Chơi Discoverer trên iPad nâng ba giỏ thật nhận chạm, bỏ hàng giỏ mini: nhận; UI test chọn giỏ từ màn phóng to phải có nhánh iPad. (9) Vùng người lớn không chia hai vùng, dòng tối đa 640: nhận. Đề xuất Split View: regular mà khung < 700 pt dùng bố cục dọc: nhận. iPhone khoá dọc: giữ (designer đồng ý).
 - **pm 01/12 → ios-dev:** việc đầu của mục B là `cd packages/design-tokens && npm run export:swift` (designer đã thêm `layout.ipad.*`), rồi chạy `TokensExportTests`; commit token + Swift xuất cùng commit mục B.
@@ -946,3 +949,261 @@ Vòng 2 cùng chỗ: `t = 15.57s` rồi `t = 989.75s`. Nay nhịp poll đều 0,
 - Khẳng định số cho T21 lúc thẻ đang nhấc (cần ios-dev thêm phép đo vào `SK084ExplorerHintUITests` nếu muốn khoá lại).
 - `picture_bar_chart`, lựa chọn chỉ có chữ, `arrange_board` trong Quiz trên iPad (bài mẫu không có); Dynamic Type lớn; VoiceOver thật; Split View 1/2 và 1/3; iPad 13 inch.
 - Âm lượng simulator: không bấm được VOLUME_DOWN (phiên tester không có tool simulator); các lượt chạy qua `SKApp.make()` nên đã tắt tiếng.
+
+## Kết quả designer T30, T31 (02/12)
+
+Chỉ sửa `design/play-ui/ipad-gen/gen_d.py` rồi chạy lại `python3 gen_d.py` (không sửa tay `.dc.html`; không cần `canvas_update.py` vì board không đổi). Không build, không simulator, không commit.
+
+### T30 · Đúng/Sai Discoverer trên iPad: artboard theo app
+- `fmt_tf` (Discoverer): thẻ **210** (= `metrics.illustration(DiscovererMetrics.trueFalseHeight 150)`), ngón tay **120** (`illustration(86)`) ở trên, **một chữ** theo ngôn ngữ câu ("True"/"False", `Typography.title` Phudu 21/900) ở dưới, khe 6, đệm 8; khe hai thẻ **12** (`Space.s12`), nên thẻ rộng **372 dọc / 350 ngang**, đúng số tester đo (`372 × 210`, `350 × 210`). Bỏ kiểu cũ ngón tay trái + hai dòng "True / Đúng" bên phải (app không có).
+- Explorer giữ nguyên: thẻ 150, ngón tay 104, không chữ, khe 20 (T14, `IPadQuizMetrics.trueFalseHeight`).
+- Đính chính nhỏ ý ios-dev dòng 855: app **không** dùng chung một cỡ cho hai nhóm tuổi — Explorer iPad 150 (T14), Discoverer iPad 210 (`illustration`, chưa có nhánh iPad riêng). Designer chấp nhận lệch này: thẻ Discoverer có chữ dưới ngón tay nên cần cao hơn; ảnh câu hỏi `flex: 1` co lại, vẫn vừa vùng nội dung ở cả hai chiều (đã chụp bản xem trước bằng Chrome headless, giảm chuyển động: dọc ảnh ~440, hai thẻ nằm trọn trên khoang đáy; ngang ảnh co còn ~290).
+- File sinh lại: `design/play-ui/project/iPad-Quiz-Portrait.dc.html`, `iPad-Quiz-Landscape.dc.html` (mỗi file một khối Đúng/Sai Discoverer đổi, khối khác giữ nguyên byte).
+
+### T31 · Ảnh `multi_choice` trong ô `tall`: giữ luật `PictureFit`, không đổi ngưỡng, không đổi cỡ ô
+Quyết định (designer, tự quyết theo chế độ tự chạy):
+- **Giữ `PictureFit.maxCropRatio` 2,2** và ô `tall` 177 × 250 dọc / 166 × 230 ngang (tỉ lệ ~0,71).
+- Lý do: ô `tall` là chỗ của khung nội dung `choice_4` Discoverer/Scientist = **4:5** (`tools/content-cli/image-slots.json`). Ảnh nội dung thật đã crop 4:5 lệch ô `tall` chỉ 0,8 / 0,71 ≈ **1,13** → luôn phủ kín (cắt ~12%). Hai ảnh đảo, ruộng trong fixture là ảnh **16:9** chưa crop theo khung: lệch ≈ 2,5 > 2,2 nên app hiện nguyên ảnh, đúng luật SK-043 (ảnh sai hướng thì hiện cả ảnh chứ không cắt mất chủ thể). Trên iPhone cùng ảnh trong ô 4:5 cũng lệch 2,2 trở lên, nên đây là lỗi crop của fixture, không phải của bố cục iPad. Nới ngưỡng (vd 2,6) sẽ làm mọi ảnh ngang lọt khung bị cắt mất hai phần ba ở cả iPhone; đổi ô `tall` sang vuông thì 4 ô không còn vừa một hàng 756 dọc.
+- Nội dung thật đã được `images fetch`/`build` cảnh báo khi lệch khung quá 2,2, nên bé không gặp trường hợp này ở gói thật.
+- → ios-dev (đề xuất, vùng `apps/ios`): crop hai ảnh 16:9 của fixture `multi_choice` về 4:5 nếu muốn ảnh chụp test khớp artboard. Việc "ảnh ngang (landscape) cùng câu lại phủ kín cả bốn" chưa giải thích được bằng luật này (16:9 trong 166 × 230 cũng lệch 2,5): nhờ tester mở lại `sk112d-d-multi-landscape.png` xem có đúng cùng câu, cùng ảnh không; nếu đúng thì là lỗi `ContentPicture` (đo ô trước khi ảnh có cỡ thật), chuyển ios-dev.
+
+## Kết quả ios-dev mục A (02/12)
+
+Chưa commit. Lượt này chỉ code + `xcodegen generate` + `xcodebuild build-for-testing -project ScienceKids.xcodeproj -scheme ScienceKids -destination 'generic/platform=iOS Simulator' -derivedDataPath …/scratchpad/sk112a-dd`: `** TEST BUILD SUCCEEDED **`, exit 0, không cảnh báo ở file đã sửa (log `…/scratchpad/sk112a-build2.log`). Swap trước build: free 1438M, sau 1167M. **Chưa chạy test nào, chưa boot simulator, chưa có ảnh** (tester chạy). Làm trọn cả bốn màn của A: Trang chủ, Chủ đề, Chào mừng, Hồ sơ của bé; iPhone giữ nguyên (nhánh `ipadZones == nil` là code cũ).
+
+### Kiến trúc (theo cách B/C/D)
+- Mỗi màn rẽ nhánh `if let zones = metrics.ipadZones { ipadBody } else { phoneBody }`; ngang/dọc dùng `LayoutMetrics.ipadZones` (ngang khi rộng > cao và ≥ 700, Split View 1/2 dưới 700 là dọc, compact là phone). Lề/khe lấy `Tokens.Layout.Ipad.*`; số đo canvas không có token để ở `ScreenMetrics` mục "iPad own layouts" (nguồn `ipad-gen/gen_a.py`).
+- `LayoutMetrics.homeSidebarWidth` đổi nghĩa: `layout.ipad.sidebar_width` (300) chỉ khi iPad ngang, còn lại `nil` (thay layout A SK-013 340 + cột 600). `LayoutMetricsTests` sửa dòng cũ + thêm `homeSidebar` (4 cỡ).
+- `JourneyMap(segments:)` + `JourneyMapEntry.entries(_:only:)`: vẽ một phần các chặng (cờ đích chỉ sau chặng cuối) để bản đồ ngang chia hai cột. Bỏ `JourneySegmentList` (danh sách chặng trên thanh bên 340 cũ; artboard mới không có).
+
+### Từng màn
+- **Trang chủ** (`HomeScreen.swift`, `IPadHome`): ngang = thanh bên 300 (chào + avatar 64, chip chuỗi ngày và sao 56, 4 mục điều hướng ≥ 58, "Cài đặt" ở đáy, id `home.settings`) | cột nội dung (lề trái 36, phải 32): thẻ Học tiếp ngang hết cột, hàng "Hành trình Year 3 · n chủ đề … [Explorer Discoverer Scientist]", bản đồ chia hai cột chặng (nửa đầu trái, khe 40). Dọc = thanh đầu (avatar 64, chip, cài đặt), Học tiếp, hàng tiêu đề + chip nhóm, bản đồ một cột, dải tab 600 canh giữa ở đáy. Thẻ Học tiếp iPad (`ContinueCard(wide:)`): đĩa chủ đề 150 trái, chữ giữa, nút play phải, lớp vàng hoè (`shadow.offset_accent`). Tab Thẻ/Huy hiệu/Từ vựng vẫn là cột compact ≤ 600 trong vùng nội dung (mục E).
+- **Chủ đề** (`TopicScreen.swift`, `ipadBody` + `IPadLessonGrid`): header ngang hết màn; ngang = cột lời `ipadLeadWidth` (372 ở 1180: bìa 372 × 230, tiến độ, phiếu câu hỏi lớn, chip Từ vựng; cuộn riêng) | lưới bài 3 cột ô 220, khe 26 × 20; dọc = bìa 300 × 210 cạnh tiến độ/câu hỏi/chip, dưới là lưới 3 cột ô 236 (khe 24, vừa đúng 756). Thẻ bài (`OpenLessonRow(cardWidth:)`, `ComingSoonLessonRow(cardWidth:)`): ảnh 0,66 bề ngang trên, "Bài n · …" (sao khi xong), tên; bài kế nổi −6 trên lớp vàng hoè + nhãn cắt "Học tiếp"/"Đang học" trên ảnh; bài xong có triện lá tre góc ảnh; bài chưa viết là giấy lõm có số. Id giữ nguyên (`topic.lesson.N`, `topic.lesson.soon.N`, `topic.title`, `topic.progress`, `header.back`). Vùng có id `ipad.zone.lead` rồi `ipad.zone.content` (VoiceOver đọc chủ đề trước bài).
+- **Chào mừng** (`WelcomeScreen.swift`): ngang = cảnh giấy 560 + câu chào bên trái, khe 48, tên app + câu hỏi chế độ + 3 thẻ bên phải; dọc = một cột ≤ 560 giữa màn, cảnh 600. "Tiếp" 360 góc dưới phải.
+- **Hồ sơ của bé** (`ProfileSetupScreen.swift`): header ngang hết; ngang = cột 400 (linh vật 150, ghi chú riêng tư) | form ≤ 620 (tên, avatar 6 ô một hàng, lớp + thẻ thế giới, giọng đọc), khe 56; dọc = một cột 640 giữa màn (linh vật 110 + ghi chú riêng tư trên form). "Bắt đầu hành trình" 360 ở mép phải form.
+
+### Lệch artboard (có lý do)
+- Thẻ Học tiếp: đĩa chủ đề 150 thay ảnh 195 × 150 (gói không có ảnh chủ đề); nút là đĩa play như iPhone, không phải nút chữ 200 (không thêm chuỗi, giữ một kiểu nút "vào bài" toàn app).
+- Thanh bên ngang không có tiêu đề hành trình + chip nhóm (artboard không có; app cần chip nhóm SK-030): chuyển lên hàng tiêu đề trong cột nội dung, cả dọc lẫn ngang.
+- Bản đồ dọc vẫn tối đa 600 (`JourneyMapGeometry.maxWidth`, chữ trạm tối đa 300) canh giữa vùng 756; ngang mỗi cột ~386. Đổi trần 600 cần designer sửa spec bản đồ (SK-034), không làm ở A.
+- Chủ đề: không có linh vật + bóng nói "Bài tiếp: …" ở đáy cột (cần chuỗi + giọng mới → content-editor nếu muốn); bìa là ảnh bài đầu tiên có ảnh, không có thì đĩa chủ đề. Thẻ bài kế không có đĩa play/nhịp lặp (artboard không có).
+- Chào mừng: giữ phần chọn chế độ ngôn ngữ của app (artboard chỉ có "Bắt đầu" + "Đăng nhập", app chưa có đăng nhập ở màn này).
+- Hồ sơ: cột lời không có tiêu đề "Bé tên gì nhỉ?" + câu giải thích (chưa có chuỗi; tiêu đề màn ở header). Ô lớp và giọng giữ chip như iPhone, không phải dải lõm.
+
+### Test
+- Unit: `DesignSystemTests/LayoutMetricsTests` (sửa `ticketWidths`, thêm `homeSidebar`).
+- UI mới `ScienceKidsUITests/SK112HomeIPadUITests/testOnboardingHomeTopicBothWays` (bỏ qua trên iPhone): Chào mừng → Hồ sơ → Trang chủ → Chủ đề, mỗi màn dọc rồi ngang, đo khung chính: nút Tiếp/Bắt đầu 360 ở lề phải; thẻ chế độ bên phải cảnh (ngang) hoặc cột ≤ 560 giữa màn (dọc); ô tên ≤ 620 bên phải cột 400 (ngang) / ≤ 640 giữa màn (dọc), 6 avatar một hàng; tab trên thanh bên ≤ 300 (ngang) / dải 600 giữa đáy (dọc), Học tiếp hết cột; thẻ bài 220 / 236, 3 cột, bên phải cột lời (ngang) / bắt đầu ở lề 32 (dọc). In số đo ra log (`SK-112 A …`), ảnh đính vào `.xcresult` tên `sk112a-<màn>-<chiều>` (không phụ thuộc `SK_SCREENSHOT_DIR`).
+- Sửa `IPadLayoutUITests/testScreensAndScreenshots`: bỏ kiểm thanh bên 340 + `home.sidebar.segment.1`; iPad dọc kiểm dải tab ở đáy trong 600; Chủ đề iPad không còn `checkPaperFrame`.
+
+### Cho tester (mỗi máy một lượt, đo `sysctl vm.swapusage` trước, VOLUME_DOWN ×20 sau khi boot)
+Dùng bản đã build, không build lại (`find apps/ios -newer <xctestrun>` phải trống):
+```
+cd apps/ios
+XR=/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/9040e29a-ffe9-4600-9c06-323476410203/scratchpad/sk112a-dd/Build/Products/ScienceKids_iphonesimulator18.4-arm64-x86_64.xctestrun
+# iPad Air 11-inch (M3)
+xcodebuild test-without-building -xctestrun $XR -destination 'platform=iOS Simulator,id=9AE0EA6E-068C-40C2-A486-B2E8B0C95E5F' \
+  -only-testing:ScienceKidsUITests/SK112HomeIPadUITests \
+  -only-testing:ScienceKidsUITests/IPadLayoutUITests/testScreensAndScreenshots \
+  -only-testing:ScienceKidsUITests/IPadLayoutUITests/testHomeTouchTargetsBothWays \
+  -only-testing:DesignSystemTests/LayoutMetricsTests
+# iPhone 16 (không dùng iPhone 16 Pro)
+xcodebuild test-without-building -xctestrun $XR -destination 'platform=iOS Simulator,id=3E0435D8-0B03-460B-B11D-6C953E81D0EA' \
+  -only-testing:ScienceKidsUITests/OnboardingUITests \
+  -only-testing:ScienceKidsUITests/IPadLayoutUITests/testHomeTouchTargetsBothWays \
+  -only-testing:ScienceKidsUITests/SK101ScientistUITests \
+  -only-testing:ScienceKidsUITests/SK080ArrangeUITests \
+  -only-testing:ContentModelTests/ScientistBlocksTests
+```
+(Lượt iPhone gồm cả nợ SK-101: fixture, nhãn thẻ Ráp hình, ý chính Tổng kết.) Ảnh: `xcrun xcresulttool export attachments --path <xcresult> --output-path <dir>`.
+
+### Chưa kiểm / còn mở
+- Chưa chạy lần nào: mọi số đo trong `SK112HomeIPadUITests` là theo code + artboard, có thể lệch vài pt (ví dụ `home.start_lesson` mép phải = cửa sổ − 32 − 20).
+- Hồ sơ có bàn phím mở khi xoay: test chạm avatar để đóng bàn phím trước khi xoay; xoay khi bàn phím đang mở chưa kiểm.
+- Dynamic Type lớn (thanh bên cuộn được; thẻ bài cao theo chữ nên hàng lưới có thể lệch), VoiceOver thật, Split View 1/2 và 1/3, iPad 13 inch, Explorer (Trang chủ, Chủ đề Explorer dùng cùng bố cục, chỉ khác vùng chạm/bo góc theo `ageGroup`).
+- Mục E (Bộ sưu tập, Bố mẹ, Cài đặt, Nguồn hình) chưa làm: các tab Thẻ/Huy hiệu/Từ vựng vẫn là cột ≤ 600 trong vùng nội dung Trang chủ.
+
+## Tester mục A (02/12) — KHÔNG ĐẠT, chưa commit
+
+Một lượt mỗi máy, `test-without-building` trên bản `sk112a-dd` (`find apps/ios -newer <xctestrun>` trống → đúng bản ios-dev build). Simulator đã `shutdown all` sau khi xong. Tắt tiếng bằng cờ SK-113 (`SKApp.make()`); không chạy content-cli.
+
+| Lượt | Máy | Kết quả | Log |
+| --- | --- | --- | --- |
+| iPad | iPad Air 11-inch M3 `9AE0EA6E` | UI **2/3** (`testHomeTouchTargetsBothWays` ✔ 35,5s, `testScreensAndScreenshots` ✔ 133,0s, `SK112HomeIPadUITests` ✘), unit `LayoutMetricsTests` **15/15 ✔** | `…/scratchpad/sk112a-ipad.log`, `sk112a-ipad.xcresult` |
+| iPhone | iPhone 16 `3E0435D8` | UI **18/19** (1 skip): `OnboardingUITests` 9 ✔ / 1 skip / **1 ✘**, `IPadLayoutUITests/testHomeTouchTargetsBothWays` ✔, `SK080ArrangeUITests` 4/4 ✔, `SK101ScientistUITests` 3/3 ✔; unit `ScientistBlocksTests` **6/6 ✔** | `…/scratchpad/sk112a-iphone.log`, `sk112a-iphone.xcresult` |
+
+Swap: trước lượt iPad free 1401M, trước lượt iPhone free 1541M, sau cùng free 1383M.
+
+**Đạt:** chạm ≥ 48 trên iPad dọc + ngang (`testHomeTouchTargetsBothWays` xanh cả hai máy); iPhone không đổi bố cục (OnboardingUITests còn lại, SK080, SK101 xanh); nợ SK-101 (a) fixture — `ScientistBlocksTests` 6/6, ảnh `sk101-22-experiment-explain` đúng dầu ăn/táo, không còn "peanut"; (b) nhãn dài — `sk101-35-sample-play` hiện đủ "Light packed in a small patch" (3 dòng, không cắt), `sk101-38-sample-recap` ba ý chính đủ chữ, không cắt dòng 4.
+
+### Lỗi (→ ios-dev)
+
+**A-1 · lỗi chặn · Hồ sơ của bé iPad dọc: cột rộng 654 > 640, nút "Bắt đầu hành trình" lệch mép cột 7pt**
+Tái hiện: iPad Air 11 dọc (820 × 1180) → Chào mừng → chọn Song ngữ → Tiếp → nhập tên, chọn avatar, chọn lớp 3 → đo `profile.name`.
+Mong đợi: ô tên ≤ 640 (`Tokens.Layout.Ipad.readingMaxWidth`, designer quyết định 10) và `profile.start.maxX == profile.name.maxX`.
+Thực tế: `name (83.0, 291.0, 654.0, 70.0)` → rộng 654; `start (370.0, 1062.0, 360.0, 65.0)` → maxX 730 so với 737 của cột.
+Log: `apps/ios/ScienceKidsUITests/SK112HomeIPadUITests.swift:71` — `XCTAssertLessThanOrEqual failed: ("654.0") is greater than ("641.0")`.
+Nguyên nhân nghi: ở `apps/ios/ScienceKids/Onboarding/ProfileSetupScreen.swift:93` cột dọc dùng `.frame(maxWidth: Tokens.Layout.Ipad.readingMaxWidth)` nhưng một con của `form` có bề ngang tối thiểu 654 nên `maxWidth` không ép được (ứng viên: hàng 6 avatar một hàng `ProfileSetupScreen.swift:206`, hoặc hàng chip lớp/thẻ thế giới). Thanh `startBar` thì bị ép đúng 640 + 2 × lề (`ProfileSetupScreen.swift:131`) nên hai mép lệch nhau. Không sửa code sản phẩm để test xanh.
+Hệ quả phụ: test dừng ở bước Hồ sơ nên **Trang chủ và Chủ đề iPad (dọc + ngang) chưa được đo lần nào** — phần còn lại của mục A coi như chưa kiểm.
+
+**A-2 · lỗi · `OnboardingUITests/testStartNeedsNameAvatarAndGrade` đỏ vì mong đợi cũ của SK-101**
+Tái hiện: iPhone 16 → Chào mừng → Tiếp → tên "An", avatar cá, chọn lớp 5 → đọc nhãn `profile.world`.
+Mong đợi (test): nhãn chứa "Discoverer" (Scientist chưa có bài → "học thử Discoverer").
+Thực tế: nhãn là `Scientist, 9–11 tuổi · Year 5–6, Thế giới học của bé`.
+`apps/ios/ScienceKidsUITests/OnboardingUITests.swift:199`. App đúng: SK-101 đã đưa bài Scientist vào gói nên `model.worldsWithLessons` có `scientist`, dòng "học thử" tắt theo `ProfileSetupScreen.swift:334`. Đây là mong đợi test cũ, do commit `7026a85` (SK-100/101) để lại, không phải lỗi của diff mục A — nhưng vẫn làm bộ test đỏ nên chưa đóng được ticket. Đề xuất: ios-dev sửa hai dòng `OnboardingUITests.swift:198-199` thành "Scientist có bài, không còn dòng học thử" (tester không sửa file trong `apps/ios`).
+
+### Góp ý
+- Thẻ Ráp hình: khi tên 3 dòng, ảnh co mạnh nên trong cùng một hàng các ô có ảnh to nhỏ khác nhau rõ (`sk101-35-sample-play`: "Summer" ảnh lớn, "Light packed in a small patch" ảnh nhỏ). Đúng như ios-dev ghi ở SK-101 (b); nếu designer muốn đều thì phải cho ô cao hơn.
+- `sk101-22-experiment-explain`: hai lựa chọn "The oil spot" / "The apple spot" hiện cùng một hình vuông bo góc trống như nhau — nhờ ios-dev xác nhận đây là tranh "vệt trên giấy" hay là ảnh `Material-oil` / `Material-apple` không nạp được.
+
+
+## ios-dev mục A vòng 2 (02/12)
+
+Chưa commit, chưa chạy test, chưa boot simulator. `xcodegen generate` + `xcodebuild build-for-testing -project ScienceKids.xcodeproj -scheme ScienceKids -destination 'generic/platform=iOS Simulator' -derivedDataPath …/scratchpad/sk112a2-dd`: `** TEST BUILD SUCCEEDED **`, exit 0, không lỗi (log `…/scratchpad/sk112a2-build.log`).
+
+### A-1 · Hồ sơ iPad dọc 654 > 640
+- Rà mọi con của form (`ProfileSetupScreen.swift:105-111`): ô tên (`frame(minHeight: 56)`, không bề rộng cứng), lưới 6 avatar (`LazyVGrid` 6 cột `.flexible()`, ô 50 + chữ co `minimumScaleFactor`: tối thiểu ~6 × 50 + 5 × 10 + 5 ≈ 355), 5 chip lớp và 3 chip giọng (`frame(maxWidth: .infinity)`, chữ co được), thẻ thế giới (chữ xuống dòng), header và dải lời (chữ `fixedSize(horizontal: false, …)`). Không con nào có bề ngang tối thiểu gần 640.
+- Số đo của tester tự chỉ ra: `name (83, 291, 654, 70)` lệch **7 pt ở cả bốn phía** so với ô giấy 640 × 56 (cao 56 = `TouchTarget.discoverer`, chữ `sentence` 19 × 1,3 ≈ 25 không đẩy được ô lên 70). Một con rộng hơn cột chỉ làm form rộng ra chứ không làm ô cao thêm 14. Còn `start.maxX = 730 = 90 + 640` đúng mép cột 640 giữa 820. Kết luận: cột đúng 640 (90…730); khung accessibility của `TextField` trên iPad là khung giấy nới 7 pt mỗi phía (nghi vùng focus/hover của iPadOS), không phải bề rộng bố cục. **Không sửa code sản phẩm.**
+- Sửa test (`apps/ios/ScienceKidsUITests/SK112HomeIPadUITests.swift:61-84`): đo form bằng vùng `ipad.zone.content` chứa `profile.name` (khung chính của form: một con rộng quá cột vẫn làm vùng này rộng ra, nên test vẫn bắt lỗi tràn thật); ô tên chỉ kiểm nằm giữa form (`midX` ±2) và lệch bề ngang ≤ 16. Mong đợi giữ nguyên: dọc form ≤ 641, giữa màn ±8, `start.maxX == form.maxX` ±6; ngang form ≤ 621, `form.minX > 482`, `start.maxX = cửa sổ − 32`. Log in thêm `form`.
+- → tester: mở `sk112a-profile-portrait` xem mép giấy ô tên ở x = 90 và 730 (không phải 83/737). Nếu ảnh cho thấy ô giấy thật rộng 654 thì giả thuyết sai, báo lại kèm số `form` trong log.
+
+### A-2 · `OnboardingUITests.swift:195-199`
+Lớp 5 = Scientist có bài từ SK-101: đổi mong đợi thành nhãn `profile.world` chứa "Scientist" và **không** chứa "Discoverer" (không còn dòng học thử), chú thích sửa theo.
+
+### Rà số đo Trang chủ và Chủ đề (đọc code, chưa chạy)
+- Trang chủ: khớp code. Ngang: hàng tab ở thanh bên (lề 24/20 → maxX 280 ≤ 301), chào ≤ 301, trạm bản đồ trong cột (≥ 336), nút play `home.start_lesson` maxX = 1180 − 32 (lề cột) − 20 (`ipadContinuePadding.trailing`) = 1128. Dọc: dải tab 600 giữa đáy (110…710), chào ở thanh đầu, play maxX = 820 − 52 = 768. Id `tab.<id>` có cả trên hàng thanh bên (`HomeScreen.swift:261`) lẫn dải đáy. Không sửa.
+- Chủ đề: thẻ 220 (ngang, lưới 3 × 220 + 2 × 20 = 700 canh giữa vùng 712 → x 442 > 402) / 236 (dọc, 3 × 236 + 2 × 24 = 756 → x 32), tiến độ trong cột lời 32…404 ≤ 453. **Sửa test** (`SK112HomeIPadUITests.swift:126-133`): thẻ bài kế nổi −6 pt (`TopicScreen.swift:700`), nên nếu bài kế không phải ô cột 1 thì thẻ "đầu tiên" theo `minY` là ô giữa và mong đợi `first.minX == 32` sai. Nay hàng đầu = các thẻ cao gần bằng thẻ trên cùng, `first` = thẻ trái nhất của hàng đó; kiểm bề rộng cả hàng đầu.
+
+### Việc 2 · SK-095
+`collectible.set.plant_life` (pm chốt lượt 6: EN "Plant life cards", VI "Thẻ sự sống của cây", theo mẫu các bộ khác) vào `Localizable.xcstrings` + hàng `plant_life` trong `InfoPlistTests.collectibleSetNames` (`ScienceKidsTests/InfoPlistTests.swift:189-190, 216-217`). Build lại sau khi đổi tên (cùng derivedData `…/scratchpad/sk112a2-dd`): `** TEST BUILD SUCCEEDED **`, exit 0, log `…/scratchpad/sk112a2-build2.log`, xctestrun `…/sk112a2-dd/Build/Products/ScienceKids_iphonesimulator18.4-arm64-x86_64.xctestrun`.
+
+### Cho tester (mỗi máy một lượt, `sysctl vm.swapusage` trước, VOLUME_DOWN ×20 sau khi boot)
+Dùng bản đã build (`find apps/ios -newer $XR` phải trống):
+```
+cd apps/ios
+XR=/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/9040e29a-ffe9-4600-9c06-323476410203/scratchpad/sk112a2-dd/Build/Products/ScienceKids_iphonesimulator18.4-arm64-x86_64.xctestrun
+# iPad Air 11-inch (M3)
+xcodebuild test-without-building -xctestrun $XR -destination 'platform=iOS Simulator,id=9AE0EA6E-068C-40C2-A486-B2E8B0C95E5F' \
+  -only-testing:ScienceKidsUITests/SK112HomeIPadUITests \
+  -only-testing:ScienceKidsUITests/IPadLayoutUITests/testScreensAndScreenshots \
+  -only-testing:ScienceKidsUITests/IPadLayoutUITests/testHomeTouchTargetsBothWays \
+  -only-testing:DesignSystemTests/LayoutMetricsTests
+# iPhone 16 (không dùng iPhone 16 Pro)
+xcodebuild test-without-building -xctestrun $XR -destination 'platform=iOS Simulator,id=3E0435D8-0B03-460B-B11D-6C953E81D0EA' \
+  -only-testing:ScienceKidsUITests/OnboardingUITests \
+  -only-testing:ScienceKidsTests/InfoPlistTests
+```
+Lượt iPad thêm so với vòng 1: không (bộ `SK112HomeIPadUITests` nay chạy hết Trang chủ + Chủ đề). Lượt iPhone: chỉ `OnboardingUITests` (A-2) + `InfoPlistTests` (SK-095); SK080/SK101/`ScientistBlocksTests` đã xanh vòng 1 và không có file nào của chúng đổi. Ảnh: `xcrun xcresulttool export attachments --path <xcresult> --output-path <dir>`.
+
+### Chưa chắc
+- Giả thuyết "khung accessibility nới 7 pt" suy từ số đo (cao 70 = 56 + 14), chưa kiểm trên máy.
+- Trang chủ/Chủ đề iPad mới rà bằng đọc code, chưa chạy lần nào.
+
+
+## Tester mục A vòng 2 (02/12) — KHÔNG ĐẠT, chưa commit
+
+Một lượt mỗi máy, `test-without-building` trên bản `sk112a2-dd` (`find apps/ios -newer <xctestrun>` trống → đúng bản ios-dev build 15:25). Tắt tiếng bằng cờ SK-113 (`SKApp.make()`); không chạy content-cli; `shutdown all` sau khi xong.
+
+| Lượt | Máy | Kết quả | Log |
+| --- | --- | --- | --- |
+| iPad | iPad Air 11-inch M3 `9AE0EA6E` | UI **2/3** (`testHomeTouchTargetsBothWays` ✔ 39,0s, `testScreensAndScreenshots` ✔ 133,1s, `SK112HomeIPadUITests` ✘ 14,4s), unit `LayoutMetricsTests` **15/15 ✔** | `…/scratchpad/sk112a2-ipad.log`, `sk112a2-ipad.xcresult` |
+| iPhone | iPhone 16 `3E0435D8` | **ĐẠT**: `OnboardingUITests` 10 ✔ / 1 skip (`testScreenshots`, thiếu `SK_SCREENSHOT_DIR`) / 0 ✘; `InfoPlistTests` **13/13 ✔** (có hàng `plantLife` → EN "Plant life cards", VI "Thẻ sự sống của cây") | `…/scratchpad/sk112a2-iphone.log`, `sk112a2-iphone.xcresult` |
+
+Swap: trước lượt iPad free 751M, trước lượt iPhone free 969M.
+
+**A-2 đã sửa xong** (`OnboardingUITests/testStartNeedsNameAvatarAndGrade` xanh, nhãn "Scientist" không còn dòng học thử). **SK-095** `collectible.set.plant_life` đạt.
+
+### A-1 vẫn chặn (→ ios-dev, vòng 3)
+
+**Giả thuyết của ios-dev ĐÚNG — app không sai bố cục.** Không có ảnh `sk112a-profile-portrait` trong `.xcresult` (test đỏ trước khi chụp), nên tester lấy khung cuối của bản ghi màn hình đính kèm (`xcresulttool export attachments` → `7E217136….mp4`, `ffmpeg -sseof -1`) ra `…/scratchpad/sk112a2-profile-portrait.png` (1640 × 2360 = 820 × 1180 @2x) và đo pixel (`…/scratchpad/scan2.py`, `scan3.py`):
+
+| Phần tử | Mép trái (pt) | Mép phải (pt) | Bề ngang |
+| --- | --- | --- | --- |
+| Giấy ô tên (đo pixel) | **90,0** | **729,75** | **≈ 640** |
+| Hàng 6 avatar (kể cả bóng) | 88,5 | 726,0 | ≤ 640 |
+| Hàng chip lớp / giọng (kể cả bóng) | 88,5 | 731,0 | ≤ 640 |
+| Nút "Bắt đầu hành trình" | 370,0 | 729,5 | 360 |
+| `profile.name` theo accessibility | 83,0 | 737,0 | 654 |
+
+Giấy ô tên nằm đúng 90…730 (cột 640 giữa 820), cao ≈ 298…351 pt ≈ 53–56 — **đúng mép cột, không con nào tràn**. Khung accessibility của `TextField` quả là giấy nới 7 pt mỗi phía.
+
+**Nhưng cách sửa test vòng 2 không chạy được: vùng `ipad.zone.content` cũng dính 7 pt đó.** Log `sk112a2-ipad.log:1070`:
+`SK-112 A profile portrait: window (820.0, 1180.0), form (83.0, 269.5, 654.0, 533.0), name (83.0, 291.0, 654.0, 70.0), start (370.0, 1062.0, 360.0, 65.0)`
+→ `SK112HomeIPadUITests.swift:79` đỏ: `XCTAssertLessThanOrEqual failed: ("654.0") is greater than ("641.0")`. Vì `accessibilityElement(children: .contain)` (`ProfileSetupScreen.swift:90-92`) lấy khung là hợp các khung con, nên vùng form thừa hưởng đúng 7 pt nới của ô tên; đo vùng không gỡ được lỗi này.
+
+Tái hiện: iPad Air 11 dọc → Chào mừng → Song ngữ → Tiếp → tên "Minh", avatar Ếch, lớp 3 → in `form`/`name`.
+Mong đợi: bộ `SK112HomeIPadUITests` xanh và đo được cả Trang chủ + Chủ đề.
+Thực tế: dừng ở Hồ sơ dọc, **Trang chủ và Chủ đề iPad vẫn chưa được đo lần nào (vòng 2/2)**.
+
+Đề xuất (tester không sửa `apps/ios`): đo cột bằng phần tử có khung thật — mép trái `profile.avatar.ca` và mép phải `profile.avatar.trau` (hoặc `profile.grade.1` / `profile.grade.5`), còn ô tên thì chấp nhận nới đã biết (`name.width ≤ 640 + 16`, `name.midX` giữa cột). Thêm: đặt `continueAfterFailure = true` hoặc tách mỗi màn một `func test…` để một lỗi ở Hồ sơ không che luôn Trang chủ/Chủ đề.
+
+### Góp ý
+- Kiểm thử chạm của `IPadLayoutUITests` in nhiều dòng `audit[...]: 1 Contrast failed` trên iPhone (`Cá`, `Gà`, `Mèo`, `Chim sẻ`, nhãn tab, `0/2`…) — test không đỏ vì audit chỉ in, nhưng nhờ designer xem lại tương phản chữ trên thẻ avatar và nhãn tab.
+
+## ios-dev mục A vòng 3 (02/12)
+
+Chỉ sửa test, không đổi app (tester vòng 2 đã đo pixel: giấy ô tên 90…730, đúng cột 640).
+
+`apps/ios/ScienceKidsUITests/SK112HomeIPadUITests.swift`:
+- Tách thành 4 test độc lập, mỗi test tự mở app với hồ sơ reset: `testWelcomeBothWays`, `testProfileBothWays`, `testHomeBothWays`, `testTopicBothWays`. Lỗi ở Hồ sơ không còn che Trang chủ và Chủ đề. Bước chung gom vào `launch()`, `fillProfile(_:)`, `openHome(_:)`.
+- Hồ sơ đo cột bằng 6 avatar (khung nút là thẻ thật, không nới): mép trái = `minX` avatar đầu; avatar cuối kết thúc trong mép phải đúng `gridTrailingInset` 5pt (`LayoutMetrics`, lớp `offsetAccent` rộng nhất). Bỏ hẳn `ipad.zone.content` (vùng `.contain` lấy hợp khung con nên dính 7pt nới của ô tên).
+  - Dọc: mép trái = (820 − 640)/2 ±1; mép phải = window − mép trái; avatar cuối trong [phải − 6, phải + 1]; `profile.start.maxX` = mép phải ±1; ô tên chỉ kiểm `midX` giữa màn ±2 và `width ≤ 656`.
+  - Ngang: mép trái > 32 + 400 + 50; avatar đầu…cuối + 5 ≤ 621; ô tên `width ≤ 636`, `midX` giữa cột ±8; start ở lề phải ±4.
+  - Vẫn kiểm 6 avatar một hàng, nút Bắt đầu 360.
+- Chào mừng, Trang chủ, Chủ đề: điều kiện giữ nguyên như vòng 2.
+
+Build: `xcodebuild build-for-testing -project apps/ios/ScienceKids.xcodeproj -scheme ScienceKids -destination 'generic/platform=iOS Simulator' -derivedDataPath …/scratchpad/sk112a2-dd` → `** TEST BUILD SUCCEEDED **`. Chưa chạy test (theo phân công).
+
+Lệnh cho tester (chỉ iPad, iPhone đã đạt vòng 2 và không đổi):
+```
+xcodebuild test-without-building -project apps/ios/ScienceKids.xcodeproj -scheme ScienceKids \
+  -derivedDataPath /private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/9040e29a-ffe9-4600-9c06-323476410203/scratchpad/sk112a2-dd \
+  -destination 'id=9AE0EA6E-068C-40C2-A486-B2E8B0C95E5F' \
+  -only-testing:ScienceKidsUITests/SK112HomeIPadUITests
+```
+Mong đợi 4/4 xanh; log in dòng `SK-112 A profile portrait: … avatars […] …` để đối chiếu nếu đỏ. Ảnh `sk112a-<màn>-<chiều>` trong `.xcresult`.
+
+
+## Tester mục A vòng 3 (02/12) — ĐẠT
+
+Một lượt, **một máy** (iPad Air 11-inch M3 `9AE0EA6E`), `test-without-building` trên bản `sk112a2-dd` (`find apps/ios -newer <xctestrun>` trống → đúng bản ios-dev build 16:47; chỉ `SK112HomeIPadUITests.swift` đổi từ vòng 2, code app và `LayoutMetricsTests.swift` giữ nguyên 12:53–13:00). Tắt tiếng bằng cờ SK-113 (`SKApp.make()`); không chạy content-cli; `shutdown all` sau khi xong, không còn máy booted. Swap trước lượt: free 803M.
+
+```
+Test Suite 'SK112HomeIPadUITests' passed at 2026-12-02 17:03:14.261.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 76.084 (76.088) seconds
+** TEST EXECUTE SUCCEEDED **
+```
+
+| Test | Kết quả |
+| --- | --- |
+| `testWelcomeBothWays` | ✔ 7,9s |
+| `testProfileBothWays` | ✔ 12,6s |
+| `testHomeBothWays` | ✔ 36,6s |
+| `testTopicBothWays` | ✔ 18,9s |
+
+Log `…/scratchpad/sk112a3-ipad.log`, kết quả `…/scratchpad/sk112a3-ipad.xcresult`, 8 ảnh xuất ra `…/scratchpad/sk112a3-shots/` (`sk112a-<màn>-<chiều>`).
+
+### Số đo (dòng in của test)
+| Màn | Dọc 820 × 1180 | Ngang 1180 × 820 |
+| --- | --- | --- |
+| Chào mừng | next (428, 1062, 360, 65) → maxX 788 = 820 − 32; mode w 555, midX 407,5 | next maxX 1148 = 1180 − 32; mode minX 640 > 32 + 560 + 40 |
+| Hồ sơ | avatars 90…725 (cột 640 giữa: 90…730, avatar cuối hụt 5 = `gridTrailingInset`); name w 654 (giấy thật 640, khung a11y nới 7 mỗi phía), midX 410; start (370, 1062, 360, 65) → maxX 730 = mép cột | avatars 488…1103 (form 620 ≤ 621, bên phải cột lời 400); name w 634, midX 798; start maxX 1148 |
+| Trang chủ | tab.journey minY 1089 > 944, dải tab 110…710 (600 giữa); chào minY 66 < 236; play maxX 768 = 820 − 32 − 20 | tab.journey (24, 220, 256, 58) maxX 280 ≤ 301 (thanh bên 300); chào maxX 198,5; trạm bản đồ minX 366 > 300; play maxX 1128 |
+| Chủ đề | thẻ hàng đầu (32, 475, 236), (292…), (552…) → 3 × 236 + 2 × 24 = 756; tiến độ maxY 156 < 475 | thẻ (442, 140, 220), (682…), (922…) → 3 × 220 + 2 × 20 = 700 canh giữa vùng 712; tiến độ maxX 226,5 ≤ 453 (trong cột lời) |
+
+**A-1 đóng.** Cột Hồ sơ dọc đo bằng 6 avatar (khung nút thật) ra đúng 90…730; ô tên vẫn báo 654 đúng như đo pixel vòng 2 (khung a11y của `TextField`), app không sai. Tách 4 test nên không còn chuyện một lỗi ở Hồ sơ che Trang chủ và Chủ đề — lần này cả bốn màn đều đo được, cả hai chiều.
+
+### Rà diff test (không nới quá tay)
+`SK112HomeIPadUITests.swift` vòng 3 vẫn bắt được tràn thật: mép trái cột Hồ sơ dọc kiểm **cứng** `= (window − 640)/2 ±1` và mép phải `= window − trái` qua avatar cuối (±1/−6), nên nếu form thật rộng 654 (83…737) thì `:84` đỏ ngay; ngang kiểm `avatar cuối − avatar đầu + 5 ≤ 621`. Chỉ ô tên được nới `≤ 640 + 16` / `≤ 620 + 16` — đúng bằng 14 pt nới đã đo pixel vòng 2 cộng 2, một ô tràn thật (ví dụ 700) vẫn đỏ. Bỏ `ipad.zone.content` là đúng (vùng `.contain` = hợp khung con nên thừa hưởng 7 pt nới). Chủ đề: hàng đầu lấy theo `|midY − top.midY| < top.height/2` để không vấp thẻ "bài kế" nhô −6 pt, vẫn kiểm bề rộng **mọi** thẻ của hàng đầu và `firstRow.count == 3`. Không có `XCTSkip` ẩn, không nới `accuracy` ở chỗ bố cục chính.
+
+### So ảnh với artboard mục A (`design/play-ui/ipad-gen/gen_a.py`)
+- Trang chủ ngang: thanh bên 300 có chào + chuỗi/sao + 4 tab + "Cài đặt", cột nội dung có Học tiếp rồi **hai chặng cạnh nhau** (Chặng 1 | Chặng 3) — đúng quyết định 9, hết khung giấy 600.
+- Trang chủ dọc: thanh đầu (avatar, chào, chuỗi, sao, bánh răng) → Học tiếp → hàng thế giới → bản đồ → dải tab 600 canh giữa đáy. Đúng artboard.
+- Chủ đề: dọc bìa 300 × 210 cạnh tiến độ, câu hỏi + chip từ vựng, 3 cột 236; ngang cột lời (bìa, tiến độ, bóng nói, chip từ vựng) + 3 cột 220. Khác artboard một chỗ có lý do: tên chủ đề nằm ở header (app đã có header tên bài) thay vì trong cột lời.
+- Hồ sơ: dọc một cột 640, nút ở góc dưới phải cột; ngang cột lời 400 (linh vật 150, dòng riêng tư) + form 620, nút ở lề phải màn. Đúng quyết định 10.
+- Chào mừng: ngang cảnh 560 bên trái + 3 thẻ chế độ bên phải; dọc cảnh trên + cột 560 giữa. Không chữ bị cắt ở màn nào trong 8 ảnh.
+
+### Góp ý (không chặn, → ios-dev / designer)
+1. Chào mừng dọc: cột chế độ là 560 canh giữa (130…685) nhưng nút "Tiếp" bám lề phải màn (maxX 788), nên mép phải nút nhô ra khỏi cột ~100 pt, không thẳng với thứ gì. Ở Hồ sơ dọc nút lại thẳng mép cột 640. Nên thống nhất: hoặc nút thẳng mép cột chế độ, hoặc cột chế độ rộng bằng vùng nội dung.
+2. Trang chủ dọc: dải tab đáy nổi che một phần thẻ chủ đề cuối trong vùng nhìn thấy ("Thời tiết và thiên tai · Mức 2 · 0/5 bài" bị cắt ngang). Cần kiểm thêm đệm đáy của danh sách bằng chiều cao dải tab để bé cuộn tới trạm cuối vẫn đọc được (test không bắt, chỉ thấy trên ảnh `sk112a-home-portrait`).
+3. `SK112HomeIPadUITests.swift:110, 119`: hai điều kiện vị trí nút "Học tiếp" bọc trong `if start.exists`, nên nếu `home.start_lesson` biến mất thì test im lặng xanh. Nên `XCTAssertTrue(start.exists)` rồi mới đo (hồ sơ mới luôn có bài kế).
+4. Còn nợ của mục A chưa kiểm được ở vòng này (ghi để PM biết): Split View 1/3, VoiceOver thứ tự đọc hai cột, Giảm chuyển động trên 4 màn A — chưa kiểm.
