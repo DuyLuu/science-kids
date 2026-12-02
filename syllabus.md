@@ -2,6 +2,8 @@
 
 > Bản copy để review từ artifact tab "Syllabus & nội dung" (https://claude.ai/artifact/LvMccnKLBikQZFfJYuX2fe).
 > **File này là nguồn review chính — sửa trực tiếp ở đây; khi plan chốt sẽ publish lại artifact.**
+> **02/12/2026: Scientist (mục 5) làm theo lệnh Duy 01/12 ([SK-100](docs/backlog/SK-100-scientist-catalog.md)).** Tên bài lấy theo `content/scientist/*/_topic.md` (16 bài đổi theo G1–G5); thứ tự học 1, 2, 3, 4, 7, 8, 5, 6, 9; #8 chờ Duy về bài vi sinh vật. Sửa mục 5, 7, 8.
+>
 > **25/11/2026: Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* soạn xong, PM nghiệm thu, chờ Duy commit ([SK-068](docs/backlog/SK-068-discoverer-10-rivers-lakes-water-cycle.md)).** Discoverer có 67 bài đã soạn trên 97 bài. Cả app có 131 bài có `lesson_id`. SK-066, SK-067 Duy đã commit ngày 24/11 (`cceed3a`). Sửa mục 0, 4.
 >
 > **24/11/2026 (lượt 2): Discoverer #9 *Nước đổi dạng* soạn xong, chờ Duy review ([SK-067](docs/backlog/SK-067-discoverer-9-states-of-water.md)).** Discoverer có 60 bài đã soạn trên 97 bài; 124 bài trong cả app có `lesson_id`. Sửa mục 0, 4.
@@ -238,21 +240,23 @@ Bỏ năm chủ đề: *Bộ xương và cơ bắp*, *Lực và nam châm*, *Ăn
 
 ## 5. Syllabus nhóm Scientist (9–11 tuổi)
 
-**Lộ trình 18/11, bản 2 (đề xuất, chờ Duy chốt).** Danh sách bài xem [docs/syllabus-review-2026-11-18.md](docs/syllabus-review-2026-11-18.md) mục 4.3. Nhóm có 9 chủ đề, 65 bài, chưa soạn bài nào. Vũ trụ và Trái Đất dạy ở mức **hiểu** (vì sao).
+**Lộ trình 18/11, bản 2; làm theo lệnh Duy 01/12 ("xong hết topics và lessons ở cả 3 category"), Duy đổi được ([cho-duy.md](docs/cho-duy.md) mục 10, 12).** Nhóm có 9 chủ đề, 65 bài. Vũ trụ và Trái Đất dạy ở mức **hiểu** (vì sao). Danh mục dựng ở [SK-100](docs/backlog/SK-100-scientist-catalog.md).
 
-| # | Chủ đề (VI) | Tên EN | Gộp từ (bản 17/11) | Mạch | Bài |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Hệ Mặt Trời và trọng lực | The Solar System and gravity | #6 cũ + trọng lực của #5 cũ (vũ trụ mức 3) | Trái Đất & bầu trời | 8 |
-| 2 | Các vì sao và vũ trụ | Stars and the universe | #2 cũ (vũ trụ mức 3) | Trái Đất & bầu trời | 8 |
-| 3 | Trái Đất chuyển động | Our moving Earth | **Mới** | Trái Đất & bầu trời | 7 |
-| 4 | Khí hậu trên Trái Đất | Climates of the world | **Mới** | Trái Đất & bầu trời | 7 |
-| 5 | Lịch sử Trái Đất và sự sống | Earth's history and life | **Mới** + phần hoá thạch của #14 cũ | Thực vật & động vật | 7 |
-| 6 | Di truyền và thích nghi | Inheritance and adaptation | #14 cũ, rút gọn | Thực vật & động vật | 6 |
-| 7 | Vòng đời và sinh sản | Life cycles and reproduction | #8 + #7 cũ | Thực vật & động vật | 8 |
-| 8 | Đa dạng sự sống: phân loại sinh vật | Variety of life: classifying living things | #13 cũ + phần phân loại của Discoverer #16 cũ | Thực vật & động vật | 6 |
-| 9 | Trái Đất đang nóng lên | Our warming planet | #16 cũ | Sinh vật & môi trường | 8 |
+*(02/12, PM chốt ở chế độ tự chạy)* **Tên bài lấy theo `content/scientist/*/_topic.md`** (bảng "Danh sách bài"), không còn theo bản rà 18/11 mục 4.3: 10 bài đổi tên, 6 bài thay theo tiêu chí G1–G5, số bài mỗi chủ đề giữ nguyên. Cột # giữ làm mã chủ đề; **thứ tự học** (trường `order`) đổi thành 1, 2, 3, 4, 7, 8, 5, 6, 9 để Mức đi đều (4 × 6 chủ đề rồi 5 × 3) và sinh sản đứng trước phân loại, tiến hoá như Oak. Chủ đề #8 bỏ hay giữ bài vi sinh vật đang chờ Duy (cho-duy.md mục 12); #8 soạn cuối.
 
-Tổng: **65 bài**. Bản 17/11 có 16 chủ đề, 156 bài. Bỏ:
+| # | Thứ tự học | Chủ đề (VI) | Tên EN | Gộp từ (bản 17/11) | Mạch | Mức | Bài |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | Hệ Mặt Trời và trọng lực | The Solar System and gravity | #6 cũ + trọng lực của #5 cũ (vũ trụ mức 3) | Trái Đất & bầu trời | 4 | 8 |
+| 2 | 2 | Các vì sao và vũ trụ | Stars and the universe | #2 cũ (vũ trụ mức 3) | Trái Đất & bầu trời | 4 | 8 |
+| 3 | 3 | Trái Đất chuyển động | Our moving Earth | **Mới** | Trái Đất & bầu trời | 4 | 7 |
+| 4 | 4 | Khí hậu trên Trái Đất | Climates of the world | **Mới** | Trái Đất & bầu trời | 4 | 7 |
+| 7 | 5 | Vòng đời và sinh sản | Life cycles and reproduction | #8 + #7 cũ | Thực vật & động vật | 4 | 8 |
+| 8 | 6 | Đa dạng sự sống: phân loại sinh vật | Variety of life: classifying living things | #13 cũ + phần phân loại của Discoverer #16 cũ | Thực vật & động vật | 4 | 6 |
+| 5 | 7 | Lịch sử Trái Đất và sự sống | Earth's history and life | **Mới** + phần hoá thạch của #14 cũ | Thực vật & động vật | 5 | 7 |
+| 6 | 8 | Di truyền và thích nghi | Inheritance and adaptation | #14 cũ, rút gọn | Thực vật & động vật | 5 | 6 |
+| 9 | 9 | Trái Đất đang nóng lên | Our warming planet | #16 cũ + S11 L13 (điện bền vững) | Sinh vật & môi trường | 5 | 8 |
+
+Tổng: **65 bài**. Mức là chấm tạm của content-editor (01/12), ghi ở `_topic.md`. Bản 17/11 có 16 chủ đề, 156 bài. Bỏ:
 - *Nước và không khí* (ý chính chuyển xuống Explorer, Discoverer);
 - *Nấm*;
 - *Tính chất và biến đổi vật liệu*;
@@ -260,7 +264,7 @@ Tổng: **65 bài**. Bản 17/11 có 16 chủ đề, 156 bài. Bỏ:
 - *Sự phát triển của con người*, *Hệ tuần hoàn*, *Giữ gìn sức khoẻ*;
 - *Mạch điện nâng cao*.
 
-Không còn chủ đề nào cần cờ "nội dung nhạy cảm".
+Không còn chủ đề nào cần cờ "nội dung nhạy cảm". *(02/12)* #5 bài 6 *Con người xuất hiện* viết theo bằng chứng, giọng trung tính, không gắn cờ (SK-100).
 
 **Bản 17/11 (hết hiệu lực khi Duy chốt):** bảng chủ đề cũ của mục 3–5 xem trong git (`git show 25dfd63:syllabus.md`) và [syllabus-lessons.md](syllabus-lessons.md). File đó chưa sửa.
 
@@ -282,7 +286,7 @@ Nhịp khuyến nghị: **3 bài/tuần** (mỗi bài 5–12 phút), vừa với
 | Discoverer (7–9) | 97 (20/11, SK-062; trước đó 101) | ~40 tuần ≈ 1,5 năm học |
 | Scientist (9–11) | 65 | ~27 tuần ≈ 1 năm học |
 
-Explorer, Discoverer theo lộ trình đã chốt (Discoverer chốt 20/11); Scientist theo lộ trình đề xuất 18/11. Bản 17/11: Discoverer 155 bài, Scientist 156 bài, mỗi nhóm ~65 tuần ≈ 2 năm học như Oak. Lộ trình mới ngắn hơn: bỏ bài lặp, bài hẹp và các chủ đề không thuộc tự nhiên ([docs/syllabus-review-2026-11-18.md](docs/syllabus-review-2026-11-18.md) mục 5). Không khoá theo lịch: trẻ học nhanh có thể học vượt.
+Explorer, Discoverer theo lộ trình đã chốt (Discoverer chốt 20/11); Scientist theo lộ trình 18/11, làm theo lệnh Duy 01/12 (mục 5). Bản 17/11: Discoverer 155 bài, Scientist 156 bài, mỗi nhóm ~65 tuần ≈ 2 năm học như Oak. Lộ trình mới ngắn hơn: bỏ bài lặp, bài hẹp và các chủ đề không thuộc tự nhiên ([docs/syllabus-review-2026-11-18.md](docs/syllabus-review-2026-11-18.md) mục 5). Không khoá theo lịch: trẻ học nhanh có thể học vượt.
 
 ## 8. Còn chờ Duy
 
@@ -305,7 +309,7 @@ Explorer, Discoverer theo lộ trình đã chốt (Discoverer chốt 20/11); Sci
    - ~~B1 (bỏ sức khoẻ, cơ thể, vật liệu, lực và máy)~~ **Duy chốt 18/11: bỏ hết** (xác nhận lại 19/11).
    - ~~Lộ trình Explorer (mục 3)~~ **Duy chốt 19/11, cách (a)**: bỏ hai chủ đề vật liệu và *Em khoẻ mạnh*, thêm #9–#11 ([SK-057](docs/backlog/SK-057-explorer-catalog-earth-sky.md)).
    - ~~B3 cho Discoverer (mục 4)~~ **Duy chốt 20/11** theo bản rà "generic về tự nhiên" ([docs/discoverer-review-2026-11-20.md](docs/discoverer-review-2026-11-20.md) mục 6, 7). Lộ trình chốt có *Ánh sáng, bóng và cầu vồng* (#12) và *Âm thanh quanh ta* (#13), nên B2 coi như đã trả lời.
-   - **Còn chờ:** nguyên tắc N (tự nhiên là chính, Oak là kho tham khảo; Explorer và Discoverer đã làm theo, Duy chốt tiêu chí G1–G4 dựa trên N1, N4, N5 ngày 20/11 và G5 ngày 22/11), B3 cho Scientist (mục 5).
+   - **Còn chờ:** nguyên tắc N (tự nhiên là chính, Oak là kho tham khảo; Explorer và Discoverer đã làm theo, Duy chốt tiêu chí G1–G4 dựa trên N1, N4, N5 ngày 20/11 và G5 ngày 22/11), B3 cho Scientist (mục 5). *(02/12)* Scientist: team làm theo mục 5 từ lệnh Duy 01/12; còn hỏi bài vi sinh vật của #8 ([cho-duy.md](docs/cho-duy.md) mục 12).
 4. ~~**Chặng bản đồ Explorer**~~ **Duy chốt 22/11 theo PM, cho cả ba nhóm ([SK-064](docs/backlog/SK-064-journey-stages-even-split.md)):** chia đều, tối đa 5 chủ đề một chặng, phần dư cho các chặng đầu, không theo năm Oak, nhãn "Chặng n": Explorer 2 chặng (5 · 5), Discoverer 3 (5 · 5 · 4), Scientist 4 (4 · 4 · 4 · 4). Explorer #4 không còn là chặng riêng (thay ý Duy 16/11, SK-048). Phần dưới giữ làm lịch sử. ([SK-057](docs/backlog/SK-057-explorer-catalog-earth-sky.md), câu hỏi 1): theo luật chia chặng theo năm Oak, bản đồ ra 6 chặng và chặng 5 chỉ có *Lớn lên*. Phiên chính đã chốt phương án A theo PM (giữ luật). PM đề xuất xét lại luật cho cả ba nhóm khi chốt lộ trình Discoverer và Scientist. *(19/11, SK-061)* Bỏ *Nước quanh em* thì vẫn 6 chặng, chặng cuối còn #9–#10. *(20/11)* Lộ trình Discoverer đã chốt: giữ luật thì bản đồ Discoverer ra 6 chặng, hai chặng chỉ một chủ đề, nhãn Year nhảy 3 → 4 → 3 → 4. *(22/11)* Sau khi đổi chỗ #9 và #10: **7 chặng**, ba chặng chỉ một chủ đề (#6, #9, #10). Câu hỏi cho Duy ở [SK-062](docs/backlog/SK-062-discoverer-catalog-2026-11-20.md), câu 1.
 5. ~~**Tên bài #9–#11**~~ #9 Duy chốt ([SK-058](docs/backlog/SK-058-explorer-9-mountains-rivers-seas.md)); #10 cũ *Nước quanh em* Duy bỏ 19/11; *Bầu trời ngày và đêm* (nay #10) PM chốt 6 bài theo chế độ auto ([SK-061](docs/backlog/SK-061-explorer-10-sky-day-and-night.md)). Duy xem lại khi review, nhất là hai bài PM thay (bài 3, bài 6).
 6. ~~**Ý nước bỏ khỏi Explorer chưa có chỗ**~~ **Đã chốt cả hai ý** ([SK-061](docs/backlog/SK-061-explorer-10-sky-day-and-night.md), câu hỏi 1–2): "Nổi hay chìm" và một bài an toàn gần nước. PM đề xuất đưa an toàn gần nước vào Discoverer #9; "Nổi hay chìm" để trống tới khi chốt lộ trình Discoverer.

@@ -49,12 +49,14 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 
 ### 8. Nghe clip tiếng Việt máy đánh dấu
 - `content/.build/tts/vi-asr-flags-explorer.md` (ngoài git): 335 clip Explorer còn cờ, 25 mới xếp đầu. Phần lớn máy nghe sai dấu dù đọc đúng ("lập loè", "vây/vảy", "trâu", "gập", "dương xỉ").
+- Thêm 02/12 (SK-114): "Cá vàng có vảy, không có lông." (*Gọi tên* 02, q4, lựa chọn cá vàng) máy nghe thành "vẫy" ở cả 5 seed.
 - Cộng 26 clip VI của lượt 28–29/11 (`docs/overnight-2026-11-29.md` mục 9) và các lô cũ ở `docs/tasks.md` mục 5.
 - Lựa chọn: (a) Duy nghe 25 clip mới trước; (b) thuê một người đọc tiếng Việt chuẩn nghe cả danh sách (đội ngũ, tốn tiền).
 - **Khuyến nghị:** (a) ngay; (b) trước beta.
 
 ### 9. Chuyên môn đọc `[CẦN KIỂM]`
 - Explorer ~800 dòng, Discoverer #7–#10 ~270 dòng. Team tự đổi nhãn dòng có nguồn đã dẫn (~226 ở Explorer, SK-111); phần còn lại cần người chuyên môn.
+- Cập nhật 01/12 (SK-111 `df9c230`): Explorer còn **653 dòng** (146 đã đổi nhãn có nguồn, 80 giữ cờ có lý do). Thêm 2 câu mới của SK-114 chưa có nguồn (phiên agent không mở web): `fact` "Grass roots hold the soil on hills." (*Núi, sông và biển* 02) và `feedback` "cá heo dài hơn người lớn" (*Gọi tên* 02); mỗi câu có sẵn câu thay không cần nguồn ở dòng `>` — người duyệt chọn giữ (khi có nguồn) hay đổi sang câu thay.
 - Lựa chọn: (a) thuê một giáo viên khoa học tiểu học đọc theo danh sách gom loại; (b) Duy đọc mục "cần chuyên gia trước" (khoảng 20 dòng).
 - **Khuyến nghị:** (b) ngay, (a) trước phát hành.
 
@@ -65,3 +67,8 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 
 ### 11. SK-086 thẻ sưu tầm và huy hiệu
 - PM chốt (chế độ tự chạy) ghi ở ticket. Duy xem lại khi tiện.
+
+### 12. Danh mục Scientist: lệch Oak và bài bị thay (SK-100, 02/12)
+- **Cần Duy trả lời (luật "theo đúng Oak, lệch thì hỏi"):** chủ đề #8 *Đa dạng sự sống* bỏ hai lesson Oak **bắt buộc** về vi sinh vật (*Why we group and classify living things* lesson 4, 5). Lựa chọn: (a) bỏ như bản rà 18/11; (b) giữ một bài vi sinh vật thay bài yếu nhất của #8; (c) giữ cả hai, #8 thành 8 bài. **Đề xuất PM: (b).** Team soạn #8 cuối cùng để chờ.
+- **Xác nhận không chặn:** 16 tên bài đổi theo G1–G5 (bỏ địa danh, tên người, bài dụng cụ/an toàn/lối sống). Bị thay có hai bài Duy từng nhắc ở bản rà 18/11 mục 3.3: "Kính thiên văn" và "Con người bay vào vũ trụ: Phạm Tuân, trạm vũ trụ". Muốn giữ thì nói. Danh sách đủ ở SK-100 mục "Kết quả content-editor".
+- **Xác nhận không chặn:** thứ tự học Scientist đổi thành 1, 2, 3, 4, 7, 8, 5, 6, 9 (Mức đi đều, sinh sản trước phân loại và tiến hoá như Oak).

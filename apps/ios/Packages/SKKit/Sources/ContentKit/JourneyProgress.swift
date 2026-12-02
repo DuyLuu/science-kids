@@ -144,7 +144,7 @@ public struct JourneyStop: Sendable, Equatable, Identifiable {
 
 /// A stage of the journey map (SK-034, "Chặng n"). SK-064 (Duy 22/11, option B): the journey is
 /// cut into stages of 4–5 topics, the same rule for every age group (`sizes(forTopicCount:)`):
-/// Discoverer 14 topics → 5 · 5 · 4, Explorer 10 → 5 · 5, Scientist 16 → 4 · 4 · 4 · 4. The Oak year
+/// Discoverer 14 topics → 5 · 5 · 4, Explorer 10 → 5 · 5, Scientist 9 → 5 · 4 (SK-100). The Oak year
 /// of a topic no longer cuts stages (it did until SK-064, which gave Discoverer seven stages).
 /// Pure value.
 public struct JourneySegment: Sendable, Equatable, Identifiable {

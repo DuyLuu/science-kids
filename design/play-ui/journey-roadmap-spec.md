@@ -12,7 +12,7 @@ Designer · 10/11/2026 · Nguồn: góp ý của Duy 10/11 ("phần road map x�
 | `Discoverer-Home-Roadmap-B.dc.html` | 390×844, cuộn được | Phương án B · đường mòn sát trái |
 | `Discoverer-Home-Roadmap-Full.dc.html` | 390×2628 | A, cả trang cuộn, 14 chủ đề, 3 chặng; vùng bản đồ 2058 |
 | `Discoverer-Home-Roadmap-B-Full.dc.html` | 390×2028 | B, cả trang cuộn; vùng bản đồ 1458 |
-| `Topic-Icons.dc.html` | 1440×2050 | 40 icon chủ đề, 6 trạng thái chặng, phương án màu triện |
+| `Topic-Icons.dc.html` | 1440×2050 | 33 icon chủ đề, 6 trạng thái chặng, phương án màu triện |
 
 Tình huống vẽ trên artboard (danh mục 22/11 sau SK-062, nội dung thật sau SK-063): chủ đề 1 *Bề mặt Trái Đất* đang học 3/5 (thẻ Học tiếp, bài 4 *Núi lửa*), chủ đề 2 *Khủng long* đã xong 5/5, chủ đề 3–6 chưa học, có bài đã soạn (*Hô hấp* Mức 3 · 0/4 bài, *Não bộ và giác quan* Mức 3 · 0/4 bài, *Thời tiết và thiên tai* Mức 2 · 0/5 bài, *Đá và đất* Mức 3 · 0/14 bài), chủ đề 7–14 "Sắp có". Ba cột mốc: "Chặng 1" "1/5 xong", "Chặng 2" "0/5 xong", "Chặng 3" "0/4 xong"; cờ đích "14 chủ đề · 1 đã xong".
 
@@ -42,19 +42,19 @@ Cần thêm:
    | 6 | 3 · 3 | 12 | 4 · 4 · 4 |
    | 7 | 4 · 3 | 13 | 5 · 4 · 4 |
    | 8 | 4 · 4 | 14 | 5 · 5 · 4 (**Discoverer**) |
-   | 9 | 5 · 4 | 15 | 5 · 5 · 5 |
-   | | | 16 | 4 · 4 · 4 · 4 (**Scientist**) |
+   | 9 | 5 · 4 (**Scientist**, từ SK-100) | 15 | 5 · 5 · 5 |
+   | | | 16 | 4 · 4 · 4 · 4 (Scientist cũ, trước SK-100) |
    | | | 17 | 5 · 4 · 4 · 4 |
 
-   Kết quả với danh mục 22/11 (40 chủ đề, sau SK-062):
+   Kết quả với danh mục 02/12 (33 chủ đề, sau SK-100; Explorer, Discoverer như 22/11):
 
    | Nhóm | *N* | Chặng | `stopRange` | `topicCount` |
    | --- | --- | --- | --- | --- |
    | Discoverer | 14 | 3 | `[0..<5, 5..<10, 10..<14]` | `[5, 5, 4]` |
    | Explorer | 10 | 2 | `[0..<5, 5..<10]` | `[5, 5]` |
-   | Scientist | 16 | 4 | `[0..<4, 4..<8, 8..<12, 12..<16]` | `[4, 4, 4, 4]` |
+   | Scientist | 9 | 2 | `[0..<5, 5..<9]` | `[5, 4]` |
 
-   Discoverer: Chặng 1 #1–#5 (*Bề mặt Trái Đất* … *Thời tiết và thiên tai*), Chặng 2 #6–#10 (*Đá và đất*, *Hệ Mặt Trời*, *Đại dương*, *Nước đổi dạng*, *Sông, hồ và vòng tuần hoàn nước*), Chặng 3 #11–#14 (*Cây sống thế nào?* … *Bảo vệ thiên nhiên*). Explorer: Chặng 1 #1–#5, Chặng 2 #6–#10 (#4 *Những nơi sống trên Trái Đất* không còn là chặng riêng, SK-064 Quyết định 6). Scientist: #1–#4, #5–#8, #9–#12, #13–#16.
+   Discoverer: Chặng 1 #1–#5 (*Bề mặt Trái Đất* … *Thời tiết và thiên tai*), Chặng 2 #6–#10 (*Đá và đất*, *Hệ Mặt Trời*, *Đại dương*, *Nước đổi dạng*, *Sông, hồ và vòng tuần hoàn nước*), Chặng 3 #11–#14 (*Cây sống thế nào?* … *Bảo vệ thiên nhiên*). Explorer: Chặng 1 #1–#5, Chặng 2 #6–#10 (#4 *Những nơi sống trên Trái Đất* không còn là chặng riêng, SK-064 Quyết định 6). Scientist (SK-100): Chặng 1 #1–#5 (*Hệ Mặt Trời và trọng lực* … *Vòng đời và sinh sản*, Mức 4), Chặng 2 #6–#9 (*Đa dạng sự sống* … *Trái Đất đang nóng lên*).
 
    *(Lịch sử)* 10/11–22/11 app gom các chủ đề liền nhau cùng năm Oak thành một chặng (Discoverer 17 chủ đề: 1–5, 6–11, 12–17; sau SK-062 ra 7 chặng `[5, 1, 2, 1, 1, 2, 2]`, Explorer 6 chặng, Scientist 3). Duy bỏ chữ Year ở cột mốc từ 10/11 (SK-034); 22/11 chọn chia đều (SK-062 câu hỏi 1, phương án B; SK-064).
 
@@ -172,7 +172,7 @@ Màu ngoài bảng token (màu tự nhiên dịu, trộn từ token): `#D98A76` 
 
 Về sau (GĐ 2) có thể chuyển icon vào content pack (`topic.icon`), nhưng hôm nay key danh mục đủ để tra, không cần đổi schema.
 
-**Danh sách 40 icon** (đã vẽ đủ cả ba nhóm; 16/11 thêm `new-habitats-around-the-world` cho SK-048; 17/11 SK-050 thêm `new-weather-and-seasons`, bỏ hai icon `seasonal-changes-*`, file cũ chuyển sang `design/icons/topics/_retired/`; 18/11 SK-051 bỏ `growing-plants` (chủ đề gộp vào #7 *Cây quanh em*), file chuyển sang `_retired/`; 19/11 SK-057 bỏ `everyday-materials`, `uses-of-everyday-materials`, `healthy-me` (file chuyển sang `_retired/`, không nhóm nào khác dùng), thêm `new-mountains-rivers-and-seas`, `new-water-around-us`, `new-sky-day-and-night`; *Lớn lên* thành Explorer #8; 19/11 SK-061 bỏ `new-water-around-us` (Duy: nước để Discoverer đào sâu), file chuyển sang `_retired/`, *Bầu trời ngày và đêm* thành Explorer #10; 22/11 SK-062: Discoverer 17 → 14 chủ đề, bỏ sáu icon `introduction-to-the-human-skeleton-and-muscles`, `simple-forces-including-magnets`, `healthy-eating`, `introduction-to-the-human-digestive-system`, `simple-electrical-circuits`, `more-about-food-chains` (file chuyển sang `_retired/`, Explorer và Scientist không dùng key nào trong sáu key này), thêm `new-solar-system`, `new-oceans`, `new-rivers-and-lakes`, vẽ lại bốn icon giữ key nhưng đổi tên chủ đề):
+**Danh sách 33 icon** (đã vẽ đủ cả ba nhóm; 02/12 SK-100: Scientist 16 → 9 chủ đề, thêm `new-stars-and-the-universe`, `new-moving-earth`, `new-climates-of-the-world`, `new-earth-history-and-life`, bỏ 11 icon (file chuyển sang `_retired/`); 16/11 thêm `new-habitats-around-the-world` cho SK-048; 17/11 SK-050 thêm `new-weather-and-seasons`, bỏ hai icon `seasonal-changes-*`, file cũ chuyển sang `design/icons/topics/_retired/`; 18/11 SK-051 bỏ `growing-plants` (chủ đề gộp vào #7 *Cây quanh em*), file chuyển sang `_retired/`; 19/11 SK-057 bỏ `everyday-materials`, `uses-of-everyday-materials`, `healthy-me` (file chuyển sang `_retired/`, không nhóm nào khác dùng), thêm `new-mountains-rivers-and-seas`, `new-water-around-us`, `new-sky-day-and-night`; *Lớn lên* thành Explorer #8; 19/11 SK-061 bỏ `new-water-around-us` (Duy: nước để Discoverer đào sâu), file chuyển sang `_retired/`, *Bầu trời ngày và đêm* thành Explorer #10; 22/11 SK-062: Discoverer 17 → 14 chủ đề, bỏ sáu icon `introduction-to-the-human-skeleton-and-muscles`, `simple-forces-including-magnets`, `healthy-eating`, `introduction-to-the-human-digestive-system`, `simple-electrical-circuits`, `more-about-food-chains` (file chuyển sang `_retired/`, Explorer và Scientist không dùng key nào trong sáu key này), thêm `new-solar-system`, `new-oceans`, `new-rivers-and-lakes`, vẽ lại bốn icon giữ key nhưng đổi tên chủ đề):
 
 **Discoverer** (14, thứ tự theo `content/syllabus.json` từ SK-062)
 
@@ -210,26 +210,21 @@ Về sau (GĐ 2) có thể chuyển icon vào content pack (`topic.icon`), nhưn
 | 9 | `new-mountains-rivers-and-seas` | Núi, sông và biển (Mountains, rivers and seas) | hai đỉnh núi nhọn, sông uốn qua đồng lúa vàng ra biển, thuyền buồm đỏ (SK-057; khác `new-earth-surface`: không núi lửa; khác `living-things-and-the-environment`: núi nhọn chứ không đồi tròn, không cây, không mặt trời; không bản đồ, không bờ biển thật) |
 | 10 | `new-sky-day-and-night` | Bầu trời ngày và đêm (The sky by day and night) | bầu trời tròn cắt đôi: nửa ngày xanh nhạt có Mặt Trời, nửa đêm chàm có trăng khuyết và sao, đồi phía dưới (SK-057; khác `earth-sun-and-moon`: không quả địa cầu, nhìn từ mặt đất lên) |
 
-**Scientist** (16)
+**Scientist** (9, thứ tự học theo `content/syllabus.json` từ SK-100)
 
 | # | key = tên file | Chủ đề | Hình |
 | --- | --- | --- | --- |
-| 1 | `new-water-air` | Nước và không khí | sóng nước + gió |
-| 2 | `new-space` | Các vì sao và du hành vũ trụ | tên lửa |
-| 3 | `new-fungi` | Nấm | nấm |
-| 4 | `properties-changes-and-separating-materials` | Tính chất và biến đổi vật liệu | bình tam giác có bọt |
-| 5 | `forces-including-simple-machines` | Lực và máy đơn giản | bánh răng |
-| 6 | `earth-sun-and-moon` | Trái Đất, Mặt Trời, Mặt Trăng | Mặt Trời, Trái Đất, Mặt Trăng |
-| 7 | `reproduction-and-life-cycles-plants` | Sinh sản ở thực vật | ong và hoa (thụ phấn) |
-| 8 | `reproduction-and-life-cycles-animals` | Sinh sản ở động vật | bướm |
-| 9 | `human-development` | Sự phát triển của con người | bé, thiếu niên, người lớn |
-| 10 | `the-human-circulatory-system` | Hệ tuần hoàn | tim và mạch máu |
-| 11 | `changing-circuits` | Mạch điện nâng cao | bóng sáng + công tắc |
-| 12 | `keeping-healthy` | Giữ gìn sức khoẻ | tạ tay và quả táo |
-| 13 | `why-we-group-and-classify-living-things` | Phân loại sinh vật | kính lúp soi bọ rùa |
-| 14 | `evolution-and-inheritance` | Tiến hoá và di truyền | chuỗi xoắn ADN |
-| 15 | `light-and-how-it-travels` | Ánh sáng truyền đi thế nào | đèn pin chiếu tia sáng thẳng |
-| 16 | `climate-change-and-sustainability-non-statutory` | Năng lượng và biến đổi khí hậu | tua bin gió trên đồi, nắng |
+| 1 | `earth-sun-and-moon` | Hệ Mặt Trời và trọng lực | Mặt Trời, Trái Đất, Mặt Trăng (giữ icon: chủ đề vẫn là Trái Đất, Mặt Trời, Mặt Trăng; Discoverer `new-solar-system` đã có hình các hành tinh) |
+| 2 | `new-stars-and-the-universe` | Các vì sao và vũ trụ (SK-100) | thiên hà xoắn ốc nhìn nghiêng trên nền đêm chàm bầu dục, hai cánh tay giấy sáng, lõi vàng, ba sao bốn cánh (khác `new-solar-system`: không hành tinh, không quỹ đạo; khác `earth-sun-and-moon`, `new-sky-day-and-night`: không Mặt Trời, Trái Đất, trăng, đồi) |
+| 3 | `new-moving-earth` | Trái Đất chuyển động (SK-100) | lát cắt vỏ Trái Đất: hai mảng đá nâu trên lớp đá nóng đỏ son, hai mũi tên vàng hoè đẩy vào nhau, núi gỉ đồng có tuyết nhô lên chỗ gặp, đá nóng lộ ở khe (khác `new-earth-surface`: không núi lửa, không biển; khác `rocks-and-soils`: không hòn đá rời) |
+| 4 | `new-climates-of-the-world` | Khí hậu trên Trái Đất (SK-100) | quả cầu không châu lục chia dải: hai cực sáng, dải lạnh, ôn đới gỉ đồng, dải khô vàng hoè, rừng nhiệt đới xanh đậm ở xích đạo; Mặt Trời góc trái (khác `earth-sun-and-moon`: không châu lục, không Mặt Trăng; khác `new-habitats-around-the-world`: không con vật, không cây) |
+| 5 | `reproduction-and-life-cycles-animals` | Vòng đời và sinh sản | bướm (giữ icon) |
+| 6 | `why-we-group-and-classify-living-things` | Đa dạng sự sống: phân loại sinh vật | kính lúp soi bọ rùa (giữ icon) |
+| 7 | `new-earth-history-and-life` | Lịch sử Trái Đất và sự sống (SK-100) | lát cắt năm lớp đá ngang, càng sâu càng sẫm; cúc đá ở lớp giữa, xương cá ở lớp dưới, lá dương xỉ in ở lớp trên; cỏ và một cây trên cùng (khác `rocks-and-soils`: không hòn đá góc cạnh; khác `new-dinosaurs`: không khủng long; khác #3: lớp nằm ngang, không mảng, không núi) |
+| 8 | `evolution-and-inheritance` | Di truyền và thích nghi | chuỗi xoắn ADN (giữ icon) |
+| 9 | `climate-change-and-sustainability-non-statutory` | Trái Đất đang nóng lên | tua bin gió trên đồi, nắng (giữ icon: nửa sau chủ đề là năng lượng nắng, gió, nước) |
+
+Đã nghỉ ở SK-100 (file trong `_retired/`, không nhóm nào dùng key): `new-water-air` (sóng nước + gió), `new-space` (tên lửa), `new-fungi` (nấm), `properties-changes-and-separating-materials` (bình tam giác có bọt), `forces-including-simple-machines` (bánh răng), `reproduction-and-life-cycles-plants` (ong và hoa), `human-development` (bé, thiếu niên, người lớn), `the-human-circulatory-system` (tim và mạch máu), `changing-circuits` (bóng sáng + công tắc), `keeping-healthy` (tạ tay và quả táo), `light-and-how-it-travels` (đèn pin chiếu tia sáng).
 
 ## 9. Chuyển động
 

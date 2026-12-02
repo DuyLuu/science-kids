@@ -48,8 +48,8 @@ struct AvatarArt: View {
     }
 }
 
-/// SK-034: the designer's icon of each syllabus topic (`design/icons/topics/<key>.svg`, 40 icons
-/// since SK-062), in the asset catalog as `Topic-<key>` (`scripts/import-topic-icons.sh`). A topic
+/// SK-034: the designer's icon of each syllabus topic (`design/icons/topics/<key>.svg`, one per
+/// syllabus key; 33 topics since SK-100), in the asset catalog as `Topic-<key>` (`scripts/import-topic-icons.sh`). A topic
 /// with no icon (one only the content has) takes the icon of a topic of its strand; an unknown
 /// strand has none.
 enum TopicIcon {

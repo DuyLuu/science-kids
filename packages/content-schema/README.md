@@ -166,7 +166,7 @@ validateSyllabus(data, { content: { root: "content", topics: [{ id, slug, age_gr
 // -> { ok, schemaOk, refsChecked, issues: [{ pointer, code, severity, message }], counts }
 ```
 
-`test/syllabus.test.mjs` kiểm mỗi luật bằng một mẫu nhỏ, rồi kiểm file thật `content/syllabus.json`: đúng schema và luật, số nhóm, chủ đề, bài theo lần duyệt mới nhất (SK-062: 10, 14, 16 chủ đề; 64, 97, 156 bài; tổng 40, 317), không ô nào trỏ tới nội dung lưu kho, và mọi id đối chiếu với markdown trong `content/`. Markdown đọc bằng `contentIndex` của `tools/content-cli` (một parser duy nhất), nên test này cần `npm install` trong `tools/content-cli`. Duyệt lại syllabus làm đổi số chủ đề hay bài thì sửa con số trong test cùng lúc.
+`test/syllabus.test.mjs` kiểm mỗi luật bằng một mẫu nhỏ, rồi kiểm file thật `content/syllabus.json`: đúng schema và luật, số nhóm, chủ đề, bài theo lần duyệt mới nhất (SK-100: 10, 14, 9 chủ đề; 64, 97, 65 bài; tổng 33, 226; Scientist thêm thứ tự key và topic_id đối chiếu `content/scientist/*/_topic.md`), không ô nào trỏ tới nội dung lưu kho, và mọi id đối chiếu với markdown trong `content/`. Markdown đọc bằng `contentIndex` của `tools/content-cli` (một parser duy nhất), nên test này cần `npm install` trong `tools/content-cli`. Duyệt lại syllabus làm đổi số chủ đề hay bài thì sửa con số trong test cùng lúc.
 
 ## Thư mục
 

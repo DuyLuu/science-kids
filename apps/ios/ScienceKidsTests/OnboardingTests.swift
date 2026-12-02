@@ -210,8 +210,11 @@ import UIKit
         #expect(model.journey(for: .discoverer).count == 14, "SK-062")
         model.journeyGroup = .scientist
         #expect(model.shownGroup(for: minh) == .scientist)
-        model.openTopic("new-water-air")
-        #expect(model.journeyTopic(key: "new-water-air")?.ageGroup == .scientist)
+        // SK-100: a Scientist topic with its id but no content yet (and, until the designer's
+        // icon lands, the earth-and-sky strand icon).
+        model.openTopic("new-moving-earth")
+        #expect(model.journeyTopic(key: "new-moving-earth")?.ageGroup == .scientist)
+        #expect(model.journeyTopic(key: "new-moving-earth")?.content == nil)
         model.goBack()
         #expect(model.shownGroup(for: minh) == .scientist)
         let an = try ChildProfile.create(displayName: "An", avatar: "ca", grade: 1, languageMode: .bilingual, voiceMode: .both)
@@ -355,7 +358,7 @@ import UIKit
     @Test func syllabusIsBundled() throws {
         #expect(Bundle.main.url(forResource: BundledContent.syllabusName, withExtension: "json") != nil)
         let syllabus = try #require(BundledContent.bundledSyllabus())
-        #expect(syllabus.groups.map(\.topics.count) == [10, 14, 16], "SK-062")
+        #expect(syllabus.groups.map(\.topics.count) == [10, 14, 9], "SK-100")
         #expect(BundledContent.fixtures().syllabus == syllabus, "the fixtures get it too")
     }
 

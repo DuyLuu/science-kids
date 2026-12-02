@@ -24,10 +24,10 @@ import Testing
         #expect(syllabus.schemaVersion == 1)
         #expect(!syllabus.syllabusVersion.isEmpty)
         #expect(syllabus.groups.map(\.ageGroup) == [.explorer, .discoverer, .scientist])
-        #expect(syllabus.groups.map(\.topics.count) == [10, 14, 16])
+        #expect(syllabus.groups.map(\.topics.count) == [10, 14, 9])
         // SK-061 (20/11): Explorer has 64 lessons. SK-062 (Duy 20/11 and 22/11): Discoverer 14
-        // topics, 97 lessons (was 17, 155).
-        #expect(syllabus.groups.map { $0.topics.reduce(0) { $0 + $1.lessons.count } } == [64, 97, 156], "content/syllabus.json 22/11 (SK-062)")
+        // topics, 97 lessons (was 17, 155). SK-100 (02/12): Scientist 9 topics, 65 lessons (was 16, 156).
+        #expect(syllabus.groups.map { $0.topics.reduce(0) { $0 + $1.lessons.count } } == [64, 97, 65], "content/syllabus.json 02/12 (SK-100)")
         #expect(syllabus.groups.flatMap(\.topics).allSatisfy { $0.strand.isKnown })
     }
 
@@ -65,7 +65,18 @@ import Testing
         #expect(syllabus.topics(for: .explorer).filter { (3...5).contains($0.number) }.map(\.key) == [
             "introduction-to-food-chains", "new-habitats-around-the-world", "new-weather-and-seasons",
         ])
-        #expect(syllabus.topics(for: .scientist).prefix(3).allSatisfy { $0.oakYear == nil })
+        // SK-100 (02/12): the Scientist catalogue in learning order. Oak units keep their slug as
+        // key (#1 Year 5, #5 Year 5, #6 and #8–#9 Year 6); #2–#4 and #7 are topics of our own.
+        let scientist = syllabus.topics(for: .scientist)
+        #expect(scientist.map(\.key) == [
+            "earth-sun-and-moon", "new-stars-and-the-universe", "new-moving-earth", "new-climates-of-the-world",
+            "reproduction-and-life-cycles-animals", "why-we-group-and-classify-living-things", "new-earth-history-and-life",
+            "evolution-and-inheritance", "climate-change-and-sustainability-non-statutory",
+        ])
+        #expect(scientist.map(\.oakYear) == [5, nil, nil, nil, 5, 6, nil, 6, 6])
+        #expect(scientist.map(\.lessons.count) == [8, 8, 7, 7, 8, 6, 7, 6, 8])
+        #expect(scientist.allSatisfy { $0.topicId != nil }, "every Scientist topic points at its _topic.md id")
+        #expect(scientist.allSatisfy { $0.lessons.allSatisfy { $0.lessonId == nil } }, "no Scientist lesson written yet")
         let topic = try #require(syllabus.topics(for: .discoverer).first { $0.key == "rocks-and-soils" })
         let again = try JSONDecoder().decode(Syllabus.TopicEntry.self, from: JSONEncoder().encode(topic))
         #expect(again == topic)

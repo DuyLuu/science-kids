@@ -48,8 +48,8 @@ import Testing
         }
     }
 
-    /// The real syllabus (SK-064): Discoverer 14 → 5 · 5 · 4, Explorer 10 → 5 · 5, Scientist 16 →
-    /// 4 · 4 · 4 · 4.
+    /// The real syllabus (SK-064): Discoverer 14 → 5 · 5 · 4, Explorer 10 → 5 · 5, Scientist 9 →
+    /// 5 · 4 (SK-100, 02/12; 16 → 4 · 4 · 4 · 4 before).
     ///
     /// History, by Oak year until SK-064: Discoverer 1–5 (new), 6–11 (Year 3), 12–17 (Year 4) and,
     /// after SK-062 (22/11), seven stages `[5, 1, 2, 1, 1, 2, 2]`; Explorer six stages `[1, 2, 2, 2, 1, 2]`
@@ -67,8 +67,8 @@ import Testing
         #expect(explorer.map(\.stopRange) == [0..<5, 5..<10])
         #expect(explorer.map(\.topicCount) == [5, 5])
         let scientist = stages(.scientist)
-        #expect(scientist.map(\.stopRange) == [0..<4, 4..<8, 8..<12, 12..<16])
-        #expect(scientist.map(\.topicCount) == [4, 4, 4, 4])
+        #expect(scientist.map(\.stopRange) == [0..<5, 5..<9])
+        #expect(scientist.map(\.topicCount) == [5, 4])
     }
 
     /// The year of each topic comes from the syllabus (`source.year`; data, no longer used for the

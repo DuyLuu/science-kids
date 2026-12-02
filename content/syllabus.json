@@ -2228,541 +2228,11 @@
       ],
       "topics": [
         {
-          "key": "new-water-air",
+          "key": "earth-sun-and-moon",
           "number": 1,
           "title": {
-            "en": "Water and air",
-            "vi": "Nước và không khí"
-          },
-          "strand": "materials",
-          "level": null,
-          "source": {
-            "kind": "new"
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "Properties of water",
-                "vi": "Tính chất của nước"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Clean water and saving water",
-                "vi": "Nước sạch, nước bẩn và tiết kiệm nước"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "What is in air?",
-                "vi": "Không khí có gì?"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Air for living and burning",
-                "vi": "Không khí cần cho sự sống và sự cháy"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "Air pollution and how to reduce it",
-                "vi": "Ô nhiễm không khí và cách bảo vệ"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            }
-          ]
-        },
-        {
-          "key": "new-space",
-          "number": 2,
-          "title": {
-            "en": "Stars and space travel",
-            "vi": "Các vì sao và du hành vũ trụ"
-          },
-          "strand": "earth_sky",
-          "level": null,
-          "source": {
-            "kind": "new"
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "The Sun is a star",
-                "vi": "Mặt Trời là một ngôi sao"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Stars and constellations",
-                "vi": "Các chòm sao"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "Galaxies and the universe",
-                "vi": "Thiên hà và vũ trụ"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Humans in space",
-                "vi": "Con người bay vào vũ trụ"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "Living on a space station",
-                "vi": "Sống trên trạm vũ trụ"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            }
-          ]
-        },
-        {
-          "key": "new-fungi",
-          "number": 3,
-          "title": {
-            "en": "Fungi",
-            "vi": "Nấm"
-          },
-          "strand": "plants_animals",
-          "level": null,
-          "source": {
-            "kind": "new"
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "Fungi are not plants",
-                "vi": "Nấm không phải là cây"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Edible and poisonous mushrooms",
-                "vi": "Nấm ăn được và nấm độc"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "Fungi as decomposers",
-                "vi": "Nấm phân huỷ lá rụng"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Useful fungi",
-                "vi": "Nấm có ích: nấm men, nấm làm thuốc"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            }
-          ]
-        },
-        {
-          "key": "properties-changes-and-separating-materials",
-          "number": 4,
-          "title": {
-            "en": "Properties, changes and separating materials",
-            "vi": "Tính chất và biến đổi vật liệu"
-          },
-          "strand": "materials",
-          "level": 5,
-          "source": {
-            "kind": "oak",
-            "unit_slug": "properties-changes-and-separating-materials",
-            "year": 5,
-            "unit_index": 1
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "Properties of materials",
-                "vi": "Tính chất của vật liệu"
-              },
-              "oak_lessons": [
-                "properties-of-materials"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Uses of everyday materials",
-                "vi": "Chọn vật liệu theo tính chất"
-              },
-              "oak_lessons": [
-                "uses-of-everyday-materials"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "Thermal insulators",
-                "vi": "Cốc nào giữ nước nóng lâu nhất?"
-              },
-              "oak_lessons": [
-                "thermal-insulators-plan",
-                "thermal-insulators-do-and-review"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Everyday uses of thermal insulators",
-                "vi": "Vật cách nhiệt quanh ta"
-              },
-              "oak_lessons": [
-                "everyday-uses-of-thermal-insulators"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "Insulating our homes and schools",
-                "vi": "Chống nóng cho nhà và trường"
-              },
-              "oak_lessons": [
-                "insulating-our-homes-and-schools-non-statutory-climate-change-and-sustainability"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 6,
-              "title": {
-                "en": "Soluble and insoluble",
-                "vi": "Chất tan và chất không tan"
-              },
-              "oak_lessons": [
-                "soluble-and-insoluble"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 7,
-              "title": {
-                "en": "Recovering insoluble solids",
-                "vi": "Tách chất rắn không tan khỏi chất lỏng"
-              },
-              "oak_lessons": [
-                "recovering-insoluble-solids"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 8,
-              "title": {
-                "en": "Providing safe drinking water",
-                "vi": "Lọc nước bẩn bằng cát và sỏi"
-              },
-              "oak_lessons": [
-                "providing-safe-drinking-water-non-statutory-climate-change-and-sustainability"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 9,
-              "title": {
-                "en": "Separating soluble solids from solutions",
-                "vi": "Tách chất tan khỏi dung dịch"
-              },
-              "oak_lessons": [
-                "separating-soluble-solids-from-solutions"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 10,
-              "title": {
-                "en": "Removing salt from seawater",
-                "vi": "Làm muối từ nước biển"
-              },
-              "oak_lessons": [
-                "removing-salt-from-seawater-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 11,
-              "title": {
-                "en": "Reversible changes of state",
-                "vi": "Đổi thể rồi đổi lại được"
-              },
-              "oak_lessons": [
-                "reversible-changes-of-state"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 12,
-              "title": {
-                "en": "More reversible changes",
-                "vi": "Trộn, hoà tan rồi tách lại được"
-              },
-              "oak_lessons": [
-                "more-reversible-changes"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 13,
-              "title": {
-                "en": "Burning: an irreversible change",
-                "vi": "Đốt cháy tạo ra chất mới"
-              },
-              "oak_lessons": [
-                "burning-an-irreversible-change"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 14,
-              "title": {
-                "en": "Burning plants as fuel",
-                "vi": "Nhiên liệu từ thực vật"
-              },
-              "oak_lessons": [
-                "burning-plants-as-fuel-non-statutory-climate-change-and-sustainability"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 15,
-              "title": {
-                "en": "Greenhouse gases",
-                "vi": "Khí nhà kính giữ nhiệt thế nào?"
-              },
-              "oak_lessons": [
-                "greenhouse-gases-non-statutory-climate-change-and-sustainability"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 16,
-              "title": {
-                "en": "Bioplastics",
-                "vi": "Tự làm nhựa sinh học"
-              },
-              "oak_lessons": [
-                "bioplastics-non-statutory-climate-change-and-sustainability"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 17,
-              "title": {
-                "en": "Rusting: an irreversible change",
-                "vi": "Sắt gỉ tạo ra chất mới"
-              },
-              "oak_lessons": [
-                "rusting-an-irreversible-change"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 18,
-              "title": {
-                "en": "More irreversible changes",
-                "vi": "Giấm gặp muối nở tạo chất mới"
-              },
-              "oak_lessons": [
-                "more-irreversible-changes"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 19,
-              "title": {
-                "en": "How scientists work",
-                "vi": "Nhà khoa học làm việc thế nào?"
-              },
-              "oak_lessons": [
-                "how-scientists-work"
-              ],
-              "statutory": true
-            }
-          ]
-        },
-        {
-          "key": "forces-including-simple-machines",
-          "number": 5,
-          "title": {
-            "en": "Forces including simple machines",
-            "vi": "Lực và máy đơn giản"
-          },
-          "strand": "energy_forces",
-          "level": 4,
-          "source": {
-            "kind": "oak",
-            "unit_slug": "forces-including-simple-machines",
-            "year": 5,
-            "unit_index": 2
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "Introduction to gravity",
-                "vi": "Vì sao vật rơi xuống đất?"
-              },
-              "oak_lessons": [
-                "introduction-to-gravity"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Pushes and pulls",
-                "vi": "Đo lực đẩy và lực kéo"
-              },
-              "oak_lessons": [
-                "pushes-and-pulls"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "Friction",
-                "vi": "Đo lực ma sát trên các mặt"
-              },
-              "oak_lessons": [
-                "friction-plan",
-                "friction-do-and-review"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Air resistance",
-                "vi": "Thử lực cản của không khí"
-              },
-              "oak_lessons": [
-                "air-resistance-plan",
-                "air-resistance-do-and-review"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "Water resistance",
-                "vi": "Thử lực cản của nước"
-              },
-              "oak_lessons": [
-                "water-resistance-plan",
-                "water-resistance-do-and-review"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 6,
-              "title": {
-                "en": "How levers can help us",
-                "vi": "Đòn bẩy giúp ta thế nào?"
-              },
-              "oak_lessons": [
-                "how-levers-can-help-us"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 7,
-              "title": {
-                "en": "How pulleys can help us",
-                "vi": "Ròng rọc giúp ta thế nào?"
-              },
-              "oak_lessons": [
-                "how-pulleys-can-help-us"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 8,
-              "title": {
-                "en": "How gears can help us",
-                "vi": "Bánh răng giúp ta thế nào?"
-              },
-              "oak_lessons": [
-                "how-gears-can-help-us"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 9,
-              "title": {
-                "en": "Simple machines",
-                "vi": "Sáng chế máy đơn giản"
-              },
-              "oak_lessons": [
-                "simple-machines"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 10,
-              "title": {
-                "en": "Design and development of machines",
-                "vi": "Cùng nhau thiết kế máy móc"
-              },
-              "oak_lessons": [
-                "design-and-development-of-machines"
-              ],
-              "statutory": true
-            }
-          ]
-        },
-        {
-          "key": "earth-sun-and-moon",
-          "number": 6,
-          "title": {
-            "en": "Earth, Sun and Moon",
-            "vi": "Trái Đất, Mặt Trời, Mặt Trăng"
+            "en": "The Solar System and gravity",
+            "vi": "Hệ Mặt Trời và trọng lực"
           },
           "strand": "earth_sky",
           "level": 4,
@@ -2776,96 +2246,31 @@
             {
               "number": 1,
               "title": {
-                "en": "The shape of Earth",
-                "vi": "Trái Đất có hình gì?"
+                "en": "How did people know Earth is round?",
+                "vi": "Làm sao người xưa biết Trái Đất tròn?"
               },
               "oak_lessons": [
-                "the-shape-of-earth"
+                "the-shape-of-earth",
+                "the-shape-of-objects-in-space"
               ],
               "statutory": true
             },
             {
               "number": 2,
               "title": {
-                "en": "The shape of objects in space",
-                "vi": "Các thiên thể có hình gì?"
+                "en": "Gravity keeps us on the ground",
+                "vi": "Trọng lực giữ ta trên mặt đất"
               },
               "oak_lessons": [
-                "the-shape-of-objects-in-space"
+                "introduction-to-gravity"
               ],
               "statutory": true
             },
             {
               "number": 3,
               "title": {
-                "en": "Observing the Moon",
-                "vi": "Theo dõi Mặt Trăng qua nhiều ngày"
-              },
-              "oak_lessons": [
-                "observing-the-moon"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "The relative sizes of the Earth, Sun and Moon",
-                "vi": "Kích thước Trái Đất, Mặt Trời, Mặt Trăng"
-              },
-              "oak_lessons": [
-                "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "More about the Sun",
-                "vi": "Tìm hiểu thêm về Mặt Trời"
-              },
-              "oak_lessons": [
-                "more-about-the-sun-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 6,
-              "title": {
-                "en": "Why we have day and night",
-                "vi": "Vì sao có ngày và đêm?"
-              },
-              "oak_lessons": [
-                "why-we-have-day-and-night"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 7,
-              "title": {
-                "en": "Why the Sun appears to move across the sky",
-                "vi": "Vì sao Mặt Trời mọc rồi lặn?"
-              },
-              "oak_lessons": [
-                "why-the-sun-appears-to-move-across-the-sky"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 8,
-              "title": {
-                "en": "The planets in our solar system",
-                "vi": "Các hành tinh trong hệ Mặt Trời"
-              },
-              "oak_lessons": [
-                "the-planets-in-our-solar-system-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 9,
-              "title": {
-                "en": "The movement of the planets around the Sun",
-                "vi": "Các hành tinh quay quanh Mặt Trời"
+                "en": "Gravity keeps the planets in orbit",
+                "vi": "Trọng lực giữ các hành tinh quay quanh Mặt Trời"
               },
               "oak_lessons": [
                 "the-movement-of-the-planets-around-the-sun"
@@ -2873,10 +2278,41 @@
               "statutory": true
             },
             {
-              "number": 10,
+              "number": 4,
               "title": {
-                "en": "Scientific theories from the past",
-                "vi": "Người xưa hiểu hệ Mặt Trời thế nào?"
+                "en": "Why do we have seasons?",
+                "vi": "Vì sao có mùa? Trục Trái Đất nghiêng"
+              },
+              "oak_lessons": [],
+              "statutory": false,
+              "extension": true
+            },
+            {
+              "number": 5,
+              "title": {
+                "en": "The Moon and the tides",
+                "vi": "Mặt Trăng kéo nước biển: thuỷ triều"
+              },
+              "oak_lessons": [],
+              "statutory": false,
+              "extension": true
+            },
+            {
+              "number": 6,
+              "title": {
+                "en": "How big and how far?",
+                "vi": "Trái Đất, Mặt Trời, Mặt Trăng to và xa cỡ nào?"
+              },
+              "oak_lessons": [
+                "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
+              ],
+              "statutory": false
+            },
+            {
+              "number": 7,
+              "title": {
+                "en": "From Earth in the middle to Sun in the middle",
+                "vi": "Từ \"Trái Đất ở giữa\" tới \"Mặt Trời ở giữa\""
               },
               "oak_lessons": [
                 "scientific-theories-from-the-past-non-statutory"
@@ -2884,155 +2320,273 @@
               "statutory": false
             },
             {
-              "number": 11,
+              "number": 8,
               "title": {
-                "en": "How we see the Moon from Earth",
-                "vi": "Vì sao ta thấy Mặt Trăng sáng?"
+                "en": "Is there life on Mars?",
+                "vi": "Sao Hoả có sự sống không?"
               },
-              "oak_lessons": [
-                "how-we-see-the-moon-from-earth"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 12,
-              "title": {
-                "en": "The movement of the Moon",
-                "vi": "Vì sao có trăng tròn, trăng khuyết?"
-              },
-              "oak_lessons": [
-                "the-movement-of-the-moon"
-              ],
-              "statutory": true
+              "oak_lessons": [],
+              "statutory": false,
+              "extension": true
             }
-          ]
+          ],
+          "topic_id": "fb0b4266-26c8-4c24-83ac-f59013a5c953"
         },
         {
-          "key": "reproduction-and-life-cycles-plants",
-          "number": 7,
+          "key": "new-stars-and-the-universe",
+          "number": 2,
           "title": {
-            "en": "Reproduction and life cycles: plants",
-            "vi": "Sinh sản ở thực vật"
+            "en": "Stars and the universe",
+            "vi": "Các vì sao và vũ trụ"
           },
-          "strand": "plants_animals",
-          "level": 3,
+          "strand": "earth_sky",
+          "level": 4,
           "source": {
-            "kind": "oak",
-            "unit_slug": "reproduction-and-life-cycles-plants",
-            "year": 5,
-            "unit_index": 4
+            "kind": "new"
           },
           "lessons": [
             {
               "number": 1,
               "title": {
-                "en": "Asexual reproduction in plants",
-                "vi": "Sinh sản vô tính ở thực vật"
+                "en": "How stars are born and die",
+                "vi": "Sao sinh ra và chết đi"
               },
-              "oak_lessons": [
-                "asexual-reproduction-in-plants"
-              ],
-              "statutory": true
+              "oak_lessons": [],
+              "statutory": false
             },
             {
               "number": 2,
               "title": {
-                "en": "Plants from cuttings",
-                "vi": "Giâm cành để có cây mới"
+                "en": "Stars come in many colours",
+                "vi": "Sao có nhiều màu"
               },
-              "oak_lessons": [
-                "plants-from-cuttings"
-              ],
-              "statutory": true
+              "oak_lessons": [],
+              "statutory": false
             },
             {
               "number": 3,
               "title": {
-                "en": "Parts of a flowering plant and what they do",
-                "vi": "Sinh sản hữu tính ở cây có hoa"
+                "en": "Constellations and the turning night sky",
+                "vi": "Chòm sao và bầu trời đêm đổi theo mùa"
               },
-              "oak_lessons": [
-                "parts-of-a-flowering-plant-and-what-they-do"
-              ],
-              "statutory": true
+              "oak_lessons": [],
+              "statutory": false
             },
             {
               "number": 4,
               "title": {
-                "en": "Pollinators",
-                "vi": "Động vật giúp hoa thụ phấn"
+                "en": "The Milky Way",
+                "vi": "Dải Ngân Hà"
               },
-              "oak_lessons": [
-                "pollinators-non-statutory"
-              ],
+              "oak_lessons": [],
               "statutory": false
             },
             {
               "number": 5,
               "title": {
-                "en": "Dangers to pollinators",
-                "vi": "Vì sao ong bướm ít dần?"
+                "en": "Galaxies and the universe",
+                "vi": "Thiên hà và vũ trụ"
               },
-              "oak_lessons": [
-                "dangers-to-pollinators-non-statutory"
-              ],
+              "oak_lessons": [],
               "statutory": false
             },
             {
               "number": 6,
               "title": {
-                "en": "Selective breeding of plants",
-                "vi": "Tạo ra giống lúa tốt hơn"
+                "en": "Light-years: looking back in time",
+                "vi": "Năm ánh sáng: nhìn sao là nhìn quá khứ"
               },
-              "oak_lessons": [
-                "selective-breeding-of-plants-non-statutory"
-              ],
+              "oak_lessons": [],
               "statutory": false
             },
             {
               "number": 7,
               "title": {
-                "en": "Conservation using seed banks",
-                "vi": "Ngân hàng hạt giống"
+                "en": "Planets around other stars",
+                "vi": "Hành tinh quanh những ngôi sao khác"
               },
-              "oak_lessons": [
-                "conservation-of-plants-using-seed-banks-non-statutory"
-              ],
+              "oak_lessons": [],
               "statutory": false
             },
             {
               "number": 8,
               "title": {
-                "en": "Plant life cycles",
-                "vi": "Vòng đời của các loài cây"
+                "en": "How did the universe begin?",
+                "vi": "Vũ trụ bắt đầu thế nào?"
               },
-              "oak_lessons": [
-                "plant-life-cycles"
-              ],
-              "statutory": true
+              "oak_lessons": [],
+              "statutory": false
+            }
+          ],
+          "topic_id": "40a4ba54-c579-4520-ae04-d59e8c182d83"
+        },
+        {
+          "key": "new-moving-earth",
+          "number": 3,
+          "title": {
+            "en": "Our moving Earth",
+            "vi": "Trái Đất chuyển động"
+          },
+          "strand": "earth_sky",
+          "level": 4,
+          "source": {
+            "kind": "new"
+          },
+          "lessons": [
+            {
+              "number": 1,
+              "title": {
+                "en": "Earth's layers",
+                "vi": "Các lớp của Trái Đất"
+              },
+              "oak_lessons": [],
+              "statutory": false
             },
             {
-              "number": 9,
+              "number": 2,
               "title": {
-                "en": "Plant reproduction from cuttings",
-                "vi": "Theo dõi cành giâm ra rễ"
+                "en": "Plates drift slowly",
+                "vi": "Các mảng trôi chậm"
               },
-              "oak_lessons": [
-                "plant-reproduction-from-cuttings"
-              ],
-              "statutory": true
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 3,
+              "title": {
+                "en": "How do mountains grow?",
+                "vi": "Núi mọc lên thế nào?"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 4,
+              "title": {
+                "en": "The Ring of Fire",
+                "vi": "Vành đai lửa: nơi các mảng gặp nhau"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 5,
+              "title": {
+                "en": "Faults and earthquakes",
+                "vi": "Đứt gãy và động đất"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 6,
+              "title": {
+                "en": "The rock cycle",
+                "vi": "Chu trình đá"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 7,
+              "title": {
+                "en": "Minerals and crystals",
+                "vi": "Khoáng vật và tinh thể"
+              },
+              "oak_lessons": [],
+              "statutory": false
             }
-          ]
+          ],
+          "topic_id": "b982eb06-d290-44b3-b689-7cce71097144"
+        },
+        {
+          "key": "new-climates-of-the-world",
+          "number": 4,
+          "title": {
+            "en": "Climates of the world",
+            "vi": "Khí hậu trên Trái Đất"
+          },
+          "strand": "earth_sky",
+          "level": 4,
+          "source": {
+            "kind": "new"
+          },
+          "lessons": [
+            {
+              "number": 1,
+              "title": {
+                "en": "Weather and climate",
+                "vi": "Thời tiết và khí hậu khác nhau thế nào?"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 2,
+              "title": {
+                "en": "Why is the equator hot and the poles cold?",
+                "vi": "Vì sao xích đạo nóng, hai cực lạnh?"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 3,
+              "title": {
+                "en": "Climate zones",
+                "vi": "Các đới khí hậu"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 4,
+              "title": {
+                "en": "Monsoon winds",
+                "vi": "Gió mùa: gió đổi chiều theo mùa"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 5,
+              "title": {
+                "en": "How deserts form",
+                "vi": "Sa mạc hình thành thế nào?"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 6,
+              "title": {
+                "en": "Ocean currents",
+                "vi": "Dòng hải lưu"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 7,
+              "title": {
+                "en": "Climate shapes where things live",
+                "vi": "Khí hậu quyết định nơi sống của sinh vật"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            }
+          ],
+          "topic_id": "e94a31ce-95d5-417e-97b7-27e801c28211"
         },
         {
           "key": "reproduction-and-life-cycles-animals",
-          "number": 8,
+          "number": 5,
           "title": {
-            "en": "Reproduction and life cycles: animals",
-            "vi": "Sinh sản ở động vật"
+            "en": "Life cycles and reproduction",
+            "vi": "Vòng đời và sinh sản"
           },
           "strand": "plants_animals",
-          "level": 3,
+          "level": 4,
           "source": {
             "kind": "oak",
             "unit_slug": "reproduction-and-life-cycles-animals",
@@ -3043,30 +2597,8 @@
             {
               "number": 1,
               "title": {
-                "en": "Animal groups",
-                "vi": "Các nhóm động vật"
-              },
-              "oak_lessons": [
-                "animal-groups"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Insects",
-                "vi": "Côn trùng có đặc điểm gì?"
-              },
-              "oak_lessons": [
-                "insects-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 3,
-              "title": {
                 "en": "Mammal life cycles",
-                "vi": "Vòng đời của động vật có vú"
+                "vi": "Vòng đời động vật có vú"
               },
               "oak_lessons": [
                 "mammal-life-cycles"
@@ -3074,612 +2606,96 @@
               "statutory": true
             },
             {
-              "number": 4,
+              "number": 2,
               "title": {
                 "en": "Bird life cycles",
                 "vi": "Vòng đời của chim"
               },
               "oak_lessons": [
-                "bird-life-cycles"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "Comparing the life cycles of mammals and birds",
-                "vi": "So sánh vòng đời động vật có vú và chim"
-              },
-              "oak_lessons": [
+                "bird-life-cycles",
                 "comparing-the-life-cycles-of-mammals-and-birds"
               ],
               "statutory": true
             },
             {
-              "number": 6,
+              "number": 3,
               "title": {
-                "en": "Amphibian life cycles",
-                "vi": "Vòng đời của lưỡng cư"
+                "en": "Frog and insect life cycles",
+                "vi": "Vòng đời ếch và côn trùng"
               },
               "oak_lessons": [
-                "amphibian-life-cycles"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 7,
-              "title": {
-                "en": "Insect life cycles",
-                "vi": "Vòng đời của côn trùng"
-              },
-              "oak_lessons": [
-                "insect-life-cycles"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 8,
-              "title": {
-                "en": "Comparing the life cycles of amphibians and insects",
-                "vi": "So sánh vòng đời lưỡng cư và côn trùng"
-              },
-              "oak_lessons": [
+                "amphibian-life-cycles",
+                "insect-life-cycles",
                 "comparing-the-life-cycles-of-amphibians-and-insects"
               ],
               "statutory": true
             },
             {
-              "number": 9,
+              "number": 4,
               "title": {
-                "en": "Endangered animals & life cycles",
-                "vi": "Động vật quý hiếm và vòng đời"
-              },
-              "oak_lessons": [
-                "endangered-animals-and-life-cycles-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 10,
-              "title": {
-                "en": "More about endangered animals",
-                "vi": "Cứu động vật khỏi tuyệt chủng"
-              },
-              "oak_lessons": [
-                "more-about-endangered-animals-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 11,
-              "title": {
-                "en": "Animal gestation periods",
+                "en": "How long are animals pregnant?",
                 "vi": "Con vật mang thai bao lâu?"
               },
               "oak_lessons": [
                 "animal-gestation-periods"
               ],
               "statutory": true
-            }
-          ]
-        },
-        {
-          "key": "human-development",
-          "number": 9,
-          "title": {
-            "en": "Human development",
-            "vi": "Sự phát triển của con người"
-          },
-          "strand": "humans_health",
-          "level": 4,
-          "source": {
-            "kind": "oak",
-            "unit_slug": "human-development",
-            "year": 5,
-            "unit_index": 6
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "Changes in humans before and after birth",
-                "vi": "Thay đổi trước và sau khi chào đời"
-              },
-              "oak_lessons": [
-                "changes-in-humans-before-and-after-birth"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Changes in childhood",
-                "vi": "Thay đổi ở tuổi thơ"
-              },
-              "oak_lessons": [
-                "changes-in-childhood"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "Changes during puberty",
-                "vi": "Thay đổi ở tuổi dậy thì"
-              },
-              "oak_lessons": [
-                "changes-during-puberty"
-              ],
-              "statutory": true,
-              "sensitive": true
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Changes in adulthood",
-                "vi": "Thay đổi khi trưởng thành"
-              },
-              "oak_lessons": [
-                "changes-in-adulthood"
-              ],
-              "statutory": true
             },
             {
               "number": 5,
               "title": {
-                "en": "Changes in old age",
-                "vi": "Thay đổi khi về già"
+                "en": "Seeds or cuttings: two ways plants reproduce",
+                "vi": "Cây sinh sản bằng hoa, hạt và cành"
               },
               "oak_lessons": [
-                "changes-in-old-age"
+                "parts-of-a-flowering-plant-and-what-they-do",
+                "asexual-reproduction-in-plants",
+                "plant-life-cycles"
               ],
               "statutory": true
             },
             {
               "number": 6,
               "title": {
-                "en": "More about human development",
-                "vi": "Phỏng vấn người thân về sự lớn lên"
+                "en": "Seeds that wait to grow",
+                "vi": "Hạt ngủ chờ ngày nảy mầm"
               },
               "oak_lessons": [
-                "more-about-human-development"
+                "conservation-of-plants-using-seed-banks-non-statutory"
               ],
-              "statutory": true
+              "statutory": false
             },
             {
               "number": 7,
               "title": {
-                "en": "Finding out about human height",
-                "vi": "Đo chiều cao và vẽ biểu đồ"
+                "en": "Long journeys to breed",
+                "vi": "Đi thật xa để sinh sản"
               },
-              "oak_lessons": [
-                "finding-out-about-human-height",
-                "representing-data-about-human-height",
-                "analysing-data-about-human-height"
-              ],
-              "statutory": true
+              "oak_lessons": [],
+              "statutory": false,
+              "extension": true
             },
             {
               "number": 8,
               "title": {
-                "en": "Life expectancy",
-                "vi": "Tuổi thọ con người"
+                "en": "Slow life cycles and endangered animals",
+                "vi": "Vì sao loài đẻ ít dễ bị đe doạ?"
               },
               "oak_lessons": [
-                "life-expectancy-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 9,
-              "title": {
-                "en": "The impact of population growth ( non-statutory Climate Change & Sustainability)",
-                "vi": "Dân số tăng và Trái Đất"
-              },
-              "oak_lessons": [
-                "the-impact-of-population-growth-non-statutory"
+                "endangered-animals-and-life-cycles-non-statutory",
+                "more-about-endangered-animals-non-statutory"
               ],
               "statutory": false
             }
-          ]
-        },
-        {
-          "key": "the-human-circulatory-system",
-          "number": 10,
-          "title": {
-            "en": "The human circulatory system",
-            "vi": "Hệ tuần hoàn"
-          },
-          "strand": "humans_health",
-          "level": 5,
-          "source": {
-            "kind": "oak",
-            "unit_slug": "the-human-circulatory-system",
-            "year": 6,
-            "unit_index": 1
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "Function of the heart",
-                "vi": "Tim làm việc gì?"
-              },
-              "oak_lessons": [
-                "function-of-the-heart"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Function of blood",
-                "vi": "Máu làm việc gì?"
-              },
-              "oak_lessons": [
-                "function-of-blood"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "Function of blood vessels",
-                "vi": "Mạch máu làm việc gì?"
-              },
-              "oak_lessons": [
-                "function-of-blood-vessels"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "How nutrients and water are transported within humans",
-                "vi": "Máu chở nước và chất dinh dưỡng"
-              },
-              "oak_lessons": [
-                "how-nutrients-and-water-are-transported-within-humans"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "The circulatory system in humans",
-                "vi": "Trình bày về hệ tuần hoàn"
-              },
-              "oak_lessons": [
-                "the-circulatory-system-in-humans-plan",
-                "circulatory-system-do-and-review"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 6,
-              "title": {
-                "en": "The use of animal hearts in humans",
-                "vi": "Có nên dùng tim động vật cho người?"
-              },
-              "oak_lessons": [
-                "the-use-of-animal-hearts-in-humans-non-statutory"
-              ],
-              "statutory": false
-            }
-          ]
-        },
-        {
-          "key": "changing-circuits",
-          "number": 11,
-          "title": {
-            "en": "Changing circuits",
-            "vi": "Mạch điện nâng cao"
-          },
-          "strand": "energy_forces",
-          "level": 5,
-          "source": {
-            "kind": "oak",
-            "unit_slug": "changing-circuits",
-            "year": 6,
-            "unit_index": 2
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "Components and simple circuits",
-                "vi": "Lắp và thử các mạch điện"
-              },
-              "oak_lessons": [
-                "components-and-simple-circuits"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Circuit symbols and diagrams",
-                "vi": "Ký hiệu và sơ đồ mạch điện"
-              },
-              "oak_lessons": [
-                "circuit-symbols-and-diagrams"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "Electrical discoveries and inventions",
-                "vi": "Những phát minh về điện"
-              },
-              "oak_lessons": [
-                "electrical-discoveries-and-inventions-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Investigating voltage",
-                "vi": "Thêm pin thì đèn sáng hơn?"
-              },
-              "oak_lessons": [
-                "investigating-voltage-plan",
-                "investigating-voltage-do-and-review"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "Variables in electric circuits",
-                "vi": "Yếu tố nào đổi độ sáng của đèn?"
-              },
-              "oak_lessons": [
-                "variables-in-electric-circuits-plan",
-                "variables-in-electric-circuits-do-and-review"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 6,
-              "title": {
-                "en": "Changing the volume of buzzers",
-                "vi": "Làm còi điện kêu to hơn"
-              },
-              "oak_lessons": [
-                "changing-the-volume-of-buzzers"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 7,
-              "title": {
-                "en": "The position of switches: open and closed",
-                "vi": "Công tắc đóng và mở"
-              },
-              "oak_lessons": [
-                "the-position-of-switches-open-and-closed"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 8,
-              "title": {
-                "en": "Choosing and using conductors and insulators",
-                "vi": "Chọn vật dẫn điện, vật cách điện"
-              },
-              "oak_lessons": [
-                "choosing-and-using-conductors-and-insulators-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 9,
-              "title": {
-                "en": "How electrical insulators keep us safe",
-                "vi": "Vật cách điện giữ ta an toàn"
-              },
-              "oak_lessons": [
-                "how-electrical-insulators-keep-us-safe-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 10,
-              "title": {
-                "en": "Electrical careers",
-                "vi": "Các nghề trong ngành điện"
-              },
-              "oak_lessons": [
-                "electrical-careers"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 11,
-              "title": {
-                "en": "Electrical sensors",
-                "vi": "Làm cảm biến báo mực nước"
-              },
-              "oak_lessons": [
-                "electrical-sensors-design-non-statutory",
-                "electrical-sensors-make-and-review-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 12,
-              "title": {
-                "en": "Debating the use of electric cars",
-                "vi": "Có nên đi xe điện không?"
-              },
-              "oak_lessons": [
-                "debating-the-use-of-electric-cars-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 13,
-              "title": {
-                "en": "Sustainable sources of electricity",
-                "vi": "Nguồn điện bền vững"
-              },
-              "oak_lessons": [
-                "sustainable-sources-of-electricity-non-statutory"
-              ],
-              "statutory": false
-            }
-          ]
-        },
-        {
-          "key": "keeping-healthy",
-          "number": 12,
-          "title": {
-            "en": "Keeping healthy",
-            "vi": "Giữ gìn sức khoẻ"
-          },
-          "strand": "humans_health",
-          "level": 3,
-          "source": {
-            "kind": "oak",
-            "unit_slug": "keeping-healthy",
-            "year": 6,
-            "unit_index": 3
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "The impact of a balanced diet",
-                "vi": "Ăn cân bằng giúp gì cho cơ thể?"
-              },
-              "oak_lessons": [
-                "the-impact-of-a-balanced-diet"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Healthy and sustainable proteins",
-                "vi": "Chất đạm lành mạnh và bền vững"
-              },
-              "oak_lessons": [
-                "healthy-and-sustainable-proteins-non-statutory-climate-change-and-sustainability"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "Mushrooms and mycoprotein",
-                "vi": "Nấm và đạm từ nấm"
-              },
-              "oak_lessons": [
-                "mushrooms-and-mycoprotein-non-statutory-climate-change-and-sustainability"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Healthy heart rate",
-                "vi": "Nhịp tim khi vận động"
-              },
-              "oak_lessons": [
-                "healthy-heart-rate"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "Heart recovery time after exercise",
-                "vi": "Đo thời gian tim hồi phục"
-              },
-              "oak_lessons": [
-                "heart-recovery-time-after-exercise"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 6,
-              "title": {
-                "en": "Healthy hearts",
-                "vi": "Bài tập cho trái tim khoẻ"
-              },
-              "oak_lessons": [
-                "healthy-hearts"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 7,
-              "title": {
-                "en": "Legal and illegal drugs",
-                "vi": "Thuốc, chất kích thích và chất cấm"
-              },
-              "oak_lessons": [
-                "legal-and-illegal-drugs"
-              ],
-              "statutory": true,
-              "sensitive": true
-            },
-            {
-              "number": 8,
-              "title": {
-                "en": "The impact of smoking",
-                "vi": "Thuốc lá và thuốc lá điện tử hại gì?"
-              },
-              "oak_lessons": [
-                "the-impact-of-smoking"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 9,
-              "title": {
-                "en": "The impact of alcohol",
-                "vi": "Tác hại của rượu bia"
-              },
-              "oak_lessons": [
-                "the-impact-of-alcohol"
-              ],
-              "statutory": true,
-              "sensitive": true
-            },
-            {
-              "number": 10,
-              "title": {
-                "en": "Monitoring and improving lifestyle choices",
-                "vi": "Theo dõi thói quen sống của em"
-              },
-              "oak_lessons": [
-                "monitoring-and-improving-lifestyle-choices"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 11,
-              "title": {
-                "en": "Evidence about healthy lifestyle",
-                "vi": "Bằng chứng về lối sống khoẻ"
-              },
-              "oak_lessons": [
-                "evidence-about-healthy-lifestyle-do-and-review-non-statutory",
-                "evidence-about-healthy-lifestyle-presentation-non-statutory"
-              ],
-              "statutory": false
-            }
-          ]
+          ],
+          "topic_id": "fb3d01bd-2bb7-4da9-92ca-f12e83885bf7"
         },
         {
           "key": "why-we-group-and-classify-living-things",
-          "number": 13,
+          "number": 6,
           "title": {
-            "en": "Why we group and classify living things",
-            "vi": "Phân loại sinh vật"
+            "en": "Variety of life: classifying living things",
+            "vi": "Đa dạng sự sống: phân loại sinh vật"
           },
           "strand": "plants_animals",
           "level": 4,
@@ -3693,8 +2709,8 @@
             {
               "number": 1,
               "title": {
-                "en": "Comparing characteristics of living things",
-                "vi": "So sánh đặc điểm của sinh vật"
+                "en": "Why do we group living things?",
+                "vi": "Vì sao xếp nhóm sinh vật?"
               },
               "oak_lessons": [
                 "comparing-characteristics-of-living-things"
@@ -3704,8 +2720,8 @@
             {
               "number": 2,
               "title": {
-                "en": "How and why we group animals",
-                "vi": "Phân nhóm động vật thế nào?"
+                "en": "Animals with backbones",
+                "vi": "Động vật có xương sống"
               },
               "oak_lessons": [
                 "how-and-why-we-group-animals"
@@ -3715,8 +2731,18 @@
             {
               "number": 3,
               "title": {
-                "en": "How and why we group plants",
-                "vi": "Phân nhóm thực vật thế nào?"
+                "en": "Animals without backbones",
+                "vi": "Động vật không xương sống"
+              },
+              "oak_lessons": [],
+              "statutory": false,
+              "extension": true
+            },
+            {
+              "number": 4,
+              "title": {
+                "en": "Grouping plants",
+                "vi": "Xếp nhóm thực vật"
               },
               "oak_lessons": [
                 "how-and-why-we-group-plants"
@@ -3724,103 +2750,114 @@
               "statutory": true
             },
             {
-              "number": 4,
-              "title": {
-                "en": "Micro-organisms are living things",
-                "vi": "Vi sinh vật cũng là sinh vật"
-              },
-              "oak_lessons": [
-                "micro-organisms-are-living-things"
-              ],
-              "statutory": true
-            },
-            {
               "number": 5,
               "title": {
-                "en": "Grouping micro-organisms",
-                "vi": "Phân nhóm vi sinh vật"
+                "en": "Classification keys",
+                "vi": "Khoá phân loại: hỏi có hay không"
               },
-              "oak_lessons": [
-                "grouping-micro-organisms"
-              ],
-              "statutory": true
+              "oak_lessons": [],
+              "statutory": false,
+              "extension": true
             },
             {
               "number": 6,
               "title": {
-                "en": "Micro-organisms living on food",
-                "vi": "Thức ăn để lâu sẽ ra sao?"
-              },
-              "oak_lessons": [
-                "micro-organisms-living-on-food-plan-and-do-non-statutory",
-                "micro-organisms-living-on-food-review-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 7,
-              "title": {
-                "en": "The 5 Rs",
-                "vi": "Năm cách giảm rác và ủ phân"
-              },
-              "oak_lessons": [
-                "the-5-rs-non-statutory-climate-change-and-sustainability"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 8,
-              "title": {
-                "en": "Microorganisms that help us",
-                "vi": "Vi sinh vật có ích"
-              },
-              "oak_lessons": [
-                "microorganisms-that-help-us-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 9,
-              "title": {
-                "en": "Growing yeast",
-                "vi": "Nấm men cần thức ăn gì?"
-              },
-              "oak_lessons": [
-                "growing-yeast-plan-non-statutory",
-                "growing-yeast-do-and-review-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 10,
-              "title": {
-                "en": "Carl Linnaeus and classification",
-                "vi": "Carl Linnaeus và việc phân loại"
-              },
-              "oak_lessons": [
-                "carl-linnaeus-and-classification"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 11,
-              "title": {
-                "en": "Discovering and naming new species",
-                "vi": "Tìm và đặt tên loài mới"
+                "en": "Discovering new species",
+                "vi": "Tìm ra loài mới"
               },
               "oak_lessons": [
                 "discovering-and-naming-new-species"
               ],
               "statutory": true
             }
-          ]
+          ],
+          "topic_id": "d44ea8c9-6060-4a83-bdcc-76c4c8d4676a"
+        },
+        {
+          "key": "new-earth-history-and-life",
+          "number": 7,
+          "title": {
+            "en": "Earth's history and life",
+            "vi": "Lịch sử Trái Đất và sự sống"
+          },
+          "strand": "plants_animals",
+          "level": 5,
+          "source": {
+            "kind": "new"
+          },
+          "lessons": [
+            {
+              "number": 1,
+              "title": {
+                "en": "How Earth began",
+                "vi": "Trái Đất ra đời"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 2,
+              "title": {
+                "en": "The first life in the sea",
+                "vi": "Sự sống đầu tiên trong biển"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 3,
+              "title": {
+                "en": "Reading the past in rock layers",
+                "vi": "Đọc lịch sử trong các lớp đá"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 4,
+              "title": {
+                "en": "The great extinctions",
+                "vi": "Những lần tuyệt chủng lớn"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 5,
+              "title": {
+                "en": "Ice ages and woolly mammoths",
+                "vi": "Thời kỳ băng hà và voi ma mút"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 6,
+              "title": {
+                "en": "When humans appeared",
+                "vi": "Con người xuất hiện"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            },
+            {
+              "number": 7,
+              "title": {
+                "en": "Living things change over time",
+                "vi": "Sinh vật thay đổi qua thời gian"
+              },
+              "oak_lessons": [],
+              "statutory": false
+            }
+          ],
+          "topic_id": "7981e712-4a5a-4a52-a376-5096099a4261"
         },
         {
           "key": "evolution-and-inheritance",
-          "number": 14,
+          "number": 8,
           "title": {
-            "en": "Evolution and inheritance",
-            "vi": "Tiến hoá và di truyền"
+            "en": "Inheritance and adaptation",
+            "vi": "Di truyền và thích nghi"
           },
           "strand": "plants_animals",
           "level": 5,
@@ -3834,74 +2871,20 @@
             {
               "number": 1,
               "title": {
-                "en": "Where fossils are found",
-                "vi": "Tìm hoá thạch ở đâu?"
+                "en": "Offspring: alike but not the same",
+                "vi": "Con giống bố mẹ nhưng không y hệt"
               },
               "oak_lessons": [
-                "where-fossils-are-found-non-statutory"
+                "offspring-similar-but-not-identical",
+                "family-trees-non-statutory"
               ],
-              "statutory": false
+              "statutory": true
             },
             {
               "number": 2,
               "title": {
-                "en": "What fossils can tell us about the past",
-                "vi": "Hoá thạch kể gì về quá khứ?"
-              },
-              "oak_lessons": [
-                "what-fossils-can-tell-us-about-the-past"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "How living things have changed over time",
-                "vi": "Sinh vật thay đổi qua thời gian"
-              },
-              "oak_lessons": [
-                "how-living-things-have-changed-over-time"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Human skulls: using evidence from the past",
-                "vi": "Hộp sọ người qua các thời kỳ"
-              },
-              "oak_lessons": [
-                "human-skulls-using-evidence-from-the-past-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "Offspring: similar but not identical",
-                "vi": "Con giống bố mẹ nhưng không y hệt"
-              },
-              "oak_lessons": [
-                "offspring-similar-but-not-identical"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 6,
-              "title": {
-                "en": "Family trees",
-                "vi": "Nét giống nhau trong gia đình"
-              },
-              "oak_lessons": [
-                "family-trees-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 7,
-              "title": {
-                "en": "Inherited characteristics",
-                "vi": "Đặc điểm do di truyền hay môi trường?"
+                "en": "Inherited or from the environment?",
+                "vi": "Do di truyền hay do môi trường?"
               },
               "oak_lessons": [
                 "inherited-characteristics"
@@ -3909,9 +2892,9 @@
               "statutory": true
             },
             {
-              "number": 8,
+              "number": 3,
               "title": {
-                "en": "Animal adaptations",
+                "en": "How animals adapt",
                 "vi": "Động vật thích nghi thế nào?"
               },
               "oak_lessons": [
@@ -3920,10 +2903,22 @@
               "statutory": true
             },
             {
-              "number": 9,
+              "number": 4,
               "title": {
-                "en": "Charles Darwin and finches",
-                "vi": "Charles Darwin và mỏ chim sẻ"
+                "en": "How plants adapt",
+                "vi": "Thực vật thích nghi thế nào?"
+              },
+              "oak_lessons": [
+                "plant-adaptations",
+                "more-about-plant-adaptations"
+              ],
+              "statutory": true
+            },
+            {
+              "number": 5,
+              "title": {
+                "en": "Finch beaks on islands",
+                "vi": "Mỏ chim sẻ trên những hòn đảo"
               },
               "oak_lessons": [
                 "charles-darwin-and-finches"
@@ -3931,187 +2926,27 @@
               "statutory": true
             },
             {
-              "number": 10,
+              "number": 6,
               "title": {
-                "en": "Plant adaptations",
-                "vi": "Thực vật thích nghi thế nào?"
+                "en": "The best-suited survive",
+                "vi": "Thích nghi tốt thì sống sót"
               },
               "oak_lessons": [
-                "plant-adaptations"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 11,
-              "title": {
-                "en": "More about plant adaptations",
-                "vi": "Mỗi nơi sống, cây thích nghi một kiểu"
-              },
-              "oak_lessons": [
-                "more-about-plant-adaptations"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 12,
-              "title": {
-                "en": "The survival of the fittest",
-                "vi": "Thích nghi tốt thì dễ sống sót"
-              },
-              "oak_lessons": [
-                "the-survival-of-the-fittest"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 13,
-              "title": {
-                "en": "Evolution: evidence",
-                "vi": "Bằng chứng về tiến hoá"
-              },
-              "oak_lessons": [
+                "the-survival-of-the-fittest",
                 "evolution-evidence",
                 "evolution-presentation"
               ],
               "statutory": true
             }
-          ]
-        },
-        {
-          "key": "light-and-how-it-travels",
-          "number": 15,
-          "title": {
-            "en": "Light and how it travels",
-            "vi": "Ánh sáng truyền đi thế nào"
-          },
-          "strand": "energy_forces",
-          "level": 4,
-          "source": {
-            "kind": "oak",
-            "unit_slug": "light-and-how-it-travels",
-            "year": 6,
-            "unit_index": 6
-          },
-          "lessons": [
-            {
-              "number": 1,
-              "title": {
-                "en": "How light travels",
-                "vi": "Ánh sáng truyền theo đường thẳng"
-              },
-              "oak_lessons": [
-                "how-light-travels"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 2,
-              "title": {
-                "en": "Light sources and light reflectors",
-                "vi": "Nguồn sáng và vật phản xạ ánh sáng"
-              },
-              "oak_lessons": [
-                "light-sources-and-light-reflectors-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "Light enters our eyes",
-                "vi": "Ánh sáng đi vào mắt ta"
-              },
-              "oak_lessons": [
-                "light-enters-our-eyes"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 4,
-              "title": {
-                "en": "Reflected light",
-                "vi": "Ta thấy vật nhờ ánh sáng phản xạ"
-              },
-              "oak_lessons": [
-                "reflected-light"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 5,
-              "title": {
-                "en": "Changing the direction of light",
-                "vi": "Gương đổi hướng ánh sáng"
-              },
-              "oak_lessons": [
-                "changing-the-direction-of-light"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 6,
-              "title": {
-                "en": "Measuring reflected light",
-                "vi": "Xoay gương, đo góc tia sáng"
-              },
-              "oak_lessons": [
-                "measuring-reflected-light-plan",
-                "measuring-reflected-light-do-and-review"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 7,
-              "title": {
-                "en": "How shadows form",
-                "vi": "Bóng tối hình thành thế nào?"
-              },
-              "oak_lessons": [
-                "how-shadows-form"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 8,
-              "title": {
-                "en": "Shadow shapes investigation",
-                "vi": "Vì sao bóng có hình giống vật?"
-              },
-              "oak_lessons": [
-                "shadow-shapes-investigation"
-              ],
-              "statutory": true
-            },
-            {
-              "number": 9,
-              "title": {
-                "en": "The position of shadows",
-                "vi": "Bóng đổ về phía nào?"
-              },
-              "oak_lessons": [
-                "the-position-of-shadows-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 10,
-              "title": {
-                "en": "Multiple shadows",
-                "vi": "Một vật có mấy cái bóng?"
-              },
-              "oak_lessons": [
-                "multiple-shadows"
-              ],
-              "statutory": true
-            }
-          ]
+          ],
+          "topic_id": "5b7aed1b-bd3b-48fb-a17d-01332900dda5"
         },
         {
           "key": "climate-change-and-sustainability-non-statutory",
-          "number": 16,
+          "number": 9,
           "title": {
-            "en": "Energy and climate change",
-            "vi": "Năng lượng và biến đổi khí hậu"
+            "en": "Our warming planet",
+            "vi": "Trái Đất đang nóng lên"
           },
           "strand": "living_environment",
           "level": 5,
@@ -4125,8 +2960,8 @@
             {
               "number": 1,
               "title": {
-                "en": "Fossil fuels",
-                "vi": "Nhiên liệu hoá thạch"
+                "en": "Fossil fuels: coal, oil and gas",
+                "vi": "Nhiên liệu hoá thạch: than, dầu, khí"
               },
               "oak_lessons": [
                 "fossil-fuels-non-statutory"
@@ -4136,19 +2971,8 @@
             {
               "number": 2,
               "title": {
-                "en": "Reducing air pollution",
-                "vi": "Giảm ô nhiễm không khí"
-              },
-              "oak_lessons": [
-                "reducing-air-pollution-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 3,
-              "title": {
-                "en": "What carbon is",
-                "vi": "Carbon là gì?"
+                "en": "Greenhouse gases trap heat",
+                "vi": "Khí nhà kính giữ nhiệt"
               },
               "oak_lessons": [
                 "what-carbon-is-non-statutory"
@@ -4156,32 +2980,30 @@
               "statutory": false
             },
             {
+              "number": 3,
+              "title": {
+                "en": "Melting ice, rising seas",
+                "vi": "Băng tan, nước biển dâng"
+              },
+              "oak_lessons": [],
+              "statutory": false,
+              "extension": true
+            },
+            {
               "number": 4,
               "title": {
-                "en": "Reducing our carbon footprint",
-                "vi": "Giảm dấu chân carbon"
+                "en": "Living things in a warming world",
+                "vi": "Sinh vật khi Trái Đất nóng lên"
               },
-              "oak_lessons": [
-                "reducing-our-carbon-footprint-non-statutory"
-              ],
-              "statutory": false
+              "oak_lessons": [],
+              "statutory": false,
+              "extension": true
             },
             {
               "number": 5,
               "title": {
-                "en": "Carbon capture",
-                "vi": "Thu giữ carbon dưới lòng đất"
-              },
-              "oak_lessons": [
-                "carbon-capture-non-statutory"
-              ],
-              "statutory": false
-            },
-            {
-              "number": 6,
-              "title": {
-                "en": "The Sun as an energy source",
-                "vi": "Điện từ ánh nắng Mặt Trời"
+                "en": "Energy from sunlight",
+                "vi": "Năng lượng từ ánh nắng"
               },
               "oak_lessons": [
                 "the-sun-as-an-energy-source-non-statutory"
@@ -4189,10 +3011,10 @@
               "statutory": false
             },
             {
-              "number": 7,
+              "number": 6,
               "title": {
-                "en": "The wind as an energy source",
-                "vi": "Điện từ sức gió"
+                "en": "Energy from the wind",
+                "vi": "Năng lượng từ gió"
               },
               "oak_lessons": [
                 "the-wind-as-an-energy-source-non-statutory"
@@ -4200,17 +3022,31 @@
               "statutory": false
             },
             {
-              "number": 8,
+              "number": 7,
               "title": {
-                "en": "Water as an energy source",
-                "vi": "Điện từ dòng nước chảy"
+                "en": "Energy from moving water",
+                "vi": "Năng lượng từ dòng nước"
               },
               "oak_lessons": [
-                "water-as-an-energy-source-non-statutory"
+                "water-as-an-energy-source-non-statutory",
+                "sustainable-sources-of-electricity-non-statutory"
+              ],
+              "statutory": false
+            },
+            {
+              "number": 8,
+              "title": {
+                "en": "Forests and oceans store carbon",
+                "vi": "Rừng và biển giữ khí các-bon"
+              },
+              "oak_lessons": [
+                "carbon-capture-non-statutory",
+                "reducing-our-carbon-footprint-non-statutory"
               ],
               "statutory": false
             }
-          ]
+          ],
+          "topic_id": "8711c67a-7697-40b0-87cb-68f9cc9002f2"
         }
       ]
     }

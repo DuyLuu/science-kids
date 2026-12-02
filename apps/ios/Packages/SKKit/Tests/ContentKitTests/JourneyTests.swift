@@ -62,17 +62,39 @@ import Testing
         )
     }
 
-    /// Every topic of every group, by number; nothing hidden. SK-062: 40 topics, 317 lessons.
+    /// Every topic of every group, by number; nothing hidden. SK-062: 40 topics, 317 lessons;
+    /// SK-100 (02/12, Scientist 9 topics): 33 topics, 226 lessons.
     @Test func everyTopicOfTheSyllabus() throws {
         let journeys = Journey.all(syllabus: try Self.syllabus(), library: .empty)
         #expect(journeys[.explorer]?.count == 10)
         #expect(journeys[.discoverer]?.count == 14)
-        #expect(journeys[.scientist]?.count == 16)
-        #expect(journeys.values.flatMap { $0 }.reduce(0) { $0 + $1.lessons.count } == 317, "content/syllabus.json 22/11 (SK-062)")
+        #expect(journeys[.scientist]?.count == 9)
+        #expect(journeys.values.flatMap { $0 }.reduce(0) { $0 + $1.lessons.count } == 226, "content/syllabus.json 02/12 (SK-100)")
         for (group, topics) in journeys {
             #expect(topics.map(\.number) == Array(1..<topics.count + 1), "\(group.rawValue)")
             #expect(topics.allSatisfy { $0.ageGroup == group })
         }
+    }
+
+    /// SK-100 (02/12): the nine Scientist topics carry their `topic_id` but no pack has them yet.
+    /// Each is on the journey with the syllabus's names and lessons, nothing to play: the topic is
+    /// "Sắp có" and every lesson "Chưa có nội dung" (the Topic screen's soon row).
+    @Test func scientistTopicsWithAnIdButNoContent() throws {
+        let topics = Journey.topics(for: .scientist, syllabus: try Self.syllabus(), library: Self.fixtures())
+        #expect(topics.count == 9, "nothing appended: the fixtures have no Scientist topic")
+        #expect(topics.map(\.number) == Array(1...9))
+        #expect(topics.first?.key == "earth-sun-and-moon")
+        #expect(topics.first?.title.vi?.isEmpty == false)
+        for topic in topics {
+            #expect(topic.content == nil, "\(topic.key)")
+            #expect(topic.firstPlayable == nil, "\(topic.key)")
+            #expect(!topic.lessons.isEmpty && topic.lessons.allSatisfy { $0.lesson == nil && !$0.title.en.isEmpty }, "\(topic.key)")
+            let stop = JourneyStop(topic: topic, progress: .empty)
+            #expect(stop.state == .comingSoon, "\(topic.key)")
+            #expect(stop.lessonStates.allSatisfy { $0 == .comingSoon }, "\(topic.key)")
+            #expect(stop.lessonCount == topic.lessons.count)
+        }
+        #expect(Journey.continueTarget(in: topics) == nil)
     }
 
     /// SK-062: the fixture topic is no longer in the syllabus, so with the plain fixtures (the app

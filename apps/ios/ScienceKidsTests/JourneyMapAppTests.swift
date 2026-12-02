@@ -10,13 +10,14 @@ import UIKit
 /// a topic, the items of the map for each group, the seals stamped once.
 @MainActor
 @Suite struct JourneyMapAppTests {
-    /// The 40 icons of the designer (SK-062) are in the catalog as `Topic-<key>`, one for every
-    /// topic of the bundled syllabus (no more "•••" on the journey). The syllabus alone: the
-    /// fixture topic is no longer listed (SK-062) and has no icon of its own.
+    /// The designer's icons are in the catalog as `Topic-<key>`, one for every topic of the bundled
+    /// syllabus (no more "•••" on the journey): 33 topics since SK-100 (40 after SK-062). The
+    /// syllabus alone: the fixture topic is no longer listed (SK-062) and has no icon of its own.
+    /// All nine Scientist topics use their own icon since SK-100 (02/12).
     @Test func everySyllabusTopicHasItsIcon() throws {
         let syllabus = try #require(BundledContent.bundledSyllabus())
         let topics = Topic.AgeGroup.known.flatMap { Journey.topics(for: $0, syllabus: syllabus, library: .empty) }
-        #expect(topics.count == 40)
+        #expect(topics.count == 33)
         for topic in topics {
             #expect(UIImage(named: TopicIcon.assetName(key: topic.key)) != nil, "Topic-\(topic.key)")
             #expect(TopicIcon.name(key: topic.key, strand: topic.strand) == "Topic-\(topic.key)", "\(topic.key) uses its own icon")
@@ -40,7 +41,7 @@ import UIKit
 
     /// The map of each group: a post per stage then its topics, the flag at the end; ids unique,
     /// topics in journey order. SK-064 (stages of 4–5 topics): Discoverer 3 stages (5 + 5 + 4),
-    /// Explorer 2 (5 + 5), Scientist 4 (4 × 4); until SK-064 they were cut by Oak year (Discoverer
+    /// Explorer 2 (5 + 5), Scientist 2 (5 + 4, SK-100; 4 × 4 before); until SK-064 they were cut by Oak year (Discoverer
     /// 7 stages after SK-062, Explorer 6, Scientist 3). The fixture grafted on Discoverer #6
     /// (`fixturesOnTheSyllabus`): 14 topics, nothing appended.
     @Test func mapItemsOfEachGroup() throws {
@@ -75,9 +76,9 @@ import UIKit
         let firstWritten = content.journey(for: .discoverer).first { $0.firstPlayable != nil }?.key
         #expect(firstWritten != nil)
         #expect(current == [firstWritten].compactMap { $0 })
-        // SK-064: Explorer two stages of 5, 10 stops, the flag; Scientist four stages of 4.
+        // SK-064: Explorer two stages of 5, 10 stops, the flag; Scientist (SK-100) stages of 5 and 4.
         #expect(entries(.explorer).count == 2 + 10 + 1)
-        #expect(entries(.scientist).count == 4 + 16 + 1)
+        #expect(entries(.scientist).count == 2 + 9 + 1)
         #expect(JourneyMapEntry.entries(JourneyProgress(topics: [], progress: .empty)).isEmpty)
         #expect(firstWritten == BundledContentTests.graftKey)
         // Laid out on a 390 phone with the rows at their minimum (spec 6): 34 to the first post,
