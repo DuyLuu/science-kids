@@ -499,3 +499,104 @@ So với bài thật hôm nay: cả 7 bài lệch (Chơi còn khay cũ; câu 5 h
 - Câu đổi format giữ ý câu cũ; một số TF mới dùng ảnh của đáp án cũ làm hình câu (đàn linh dương #4 bài 6, lá vàng #5 bài 6, cú #10 bài 2): ảnh không tự nói đáp án, tester xem lại.
 - Nhãn thẻ VI có chữ của giỏ ở vài chỗ do tên gọi tự nhiên ("Hoa sen" trong giỏ "Hoa", #7 bài 7), như tiền lệ giỏ "Hoa màu hồng"; EN không chứa tên giỏ.
 
+## content-editor 02/12 · Discoverer #1–#9
+
+*(Nháp AI, chế độ auto. Chỉ sửa `_topic.md` của chín chủ đề và mục này; không mở file bài, không đụng `content/syllabus.json`, `content/scientist/`. Không chạy `content-cli` (agent không có shell): **chưa validate**; số cảnh báo dưới đây là đếm tay từ dòng `format:`, `type:` của file bài 02/12. Không commit.)*
+
+**1. Đã xong: `## Lộ trình` cho cả chín chủ đề Discoverer còn thiếu** (đặt sau `## Misconceptions`, trước `## Ghi chú`; cú pháp "Kết quả dev (29/11)"; bài lưu kho không có khối). Cùng cách của Explorer #2–#10: bảng ghi **trạng thái hiện có** (`play`, `q5`, `q6` đúng bài thật, khay cũ `build_tray` ghi `play: none`), bậc tính theo bài thật trên thang Discoverer (bài `none` lấy bậc câu 5), bài cuối mang `capstone: true` với bậc thật để `topic_last_not_capstone` đo đúng chỗ còn thiếu. Dạng đích lấy từ SK-079 "Bảng rà 78 khay", ghi ở dòng `>` từng khối. `thinking_tool` chọn theo hình dạng kiến thức của dạng đích (giỏ → `cluster`; `row` → `sequence` hay `causal_chain`; `stack` → `layer`; `axis` → `spectrum` hay `timeline`; `cycle` → `feedback_loop`; `table` → `comparison`).
+
+| # · chủ đề | Bài có khối | Chơi hiện có | Đường bậc | Dãy Quiz trùng liền nhau | Cảnh báo cấp chủ đề dự kiến |
+| --- | --- | --- | --- | --- | --- |
+| #1 `be-mat-trai-dat` | 5 | giỏ · giỏ · none · giỏ · none | 1·1·1·2·1 | 0 | play_repeat 1, play_variety, format_unused (OS), curve_drop 04→05, last_not_capstone |
+| #2 `khung-long` | 5 | none · giỏ · giỏ · giỏ · none | 1·1·2·2·1 | 1 (01–02) | play_repeat 2, play_variety, same_sequence 1, format_unused (FBB, OS), curve_drop 04→05, last_not_capstone |
+| #3 `ho-hap` | 4 | giỏ · none · none · giỏ | 1·1·1·2 | 0 | play_variety, format_unused (OS), last_not_capstone |
+| #4 `nao-bo-va-giac-quan` | 4 | giỏ · none · giỏ · giỏ | 1·1·2·2 | 1 (03–04) | play_repeat 1, play_variety, same_sequence 1, format_unused (OS), last_not_capstone |
+| #5 `thoi-tiet-va-thien-tai` | 5 | giỏ · giỏ · giỏ · none · giỏ | 1·1·2·1·2 | 4 (cả 5 bài một dãy) | play_repeat 2, play_variety, same_sequence 4, format_unused (OS), curve_drop 03→04, last_not_capstone |
+| #6 `da-va-dat` | 14 | giỏ ×2 · none · giỏ ×8 · none ×3 | 1·1·1·2·2·2·2·2·2·2·2·1·1·2 | 5 | play_repeat 8, play_variety, same_sequence 5, curve_drop 11→12, last_not_capstone |
+| #7 `he-mat-troi` | 8 | none ×8 | 1·1·2·1·1·2·1·1 | 0 | play_variety, curve_drop 03→04 và 06→07, last_not_capstone, warmup_same_format 1 (bài 3) |
+| #8 `dai-duong` | 8 | none ×8 | 1 ×8 | 4 (01–02, 03–04, 04–05, 05–06) | play_variety, same_sequence 4, last_not_capstone, warmup_same_format 2 (bài 2, 3) |
+| #9 `nuoc-doi-dang` | 7 | none ×7 | 1 ×7 | 3 (02–03, 03–04, 06–07) | play_variety, same_sequence 3, last_not_capstone, warmup_same_format 5 (bài 1, 4, 5, 6, 7) |
+
+- Dự kiến cả kho: `topic_route_missing` **0** (Discoverer đủ 10/10 chủ đề đang chạy; Explorer đủ từ 29/11 tối; *Ăn uống lành mạnh* lưu kho không kiểm). `topic_route_mismatch` Discoverer #1–#9 **0** (bảng ghi bài thật). `topic_route_invalid` 0 nếu `multi_choice` được nhận ở `q5` (khối `khung-long/04`; README ghi "`q5`/`q6`: format của schema", `multi_choice` có trong schema). **Tester chạy `validate content --topic-summary` để xác nhận**, vì số trên là đếm tay.
+- `thinking_tool` **chưa lên frontmatter** 60 bài (không mở file bài trong lượt này). Giá trị nằm ở bảng; lượt mở bài kế (SK-079/SK-080 hay lượt `fact` SK-076 xong) chép sang frontmatter như *Sông hồ*. Không thêm dòng `>` "Hình tư duy" vì khung TEMPLATE nói có trường frontmatter thì dùng frontmatter.
+- *Ăn uống lành mạnh* (lưu kho): chưa ghi `thinking_tool` (ticket ghi "chỉ ghi `thinking_tool`"); chủ đề lưu kho không kiểm, để sau.
+
+**2. Khởi động *Sông hồ* (R5): không phải sửa.** Đọc lại 02/12: cả bảy bài Khởi động đã có ít nhất hai dạng (bài 1 TF · TF · SC; bài 2 SC · TF · TF; bài 3 SC · TF · TF; bài 4 SC · TF · TF; bài 5 TF · TF · SC; bài 6 SC · TF · TF; bài 7 TF · SC · TF). Năm bài 2, 4, 5, 6, 7 đã được đổi sau đoạn "content-editor 29/11 ngày" (người đổi chưa ghi vào ticket này; PM tra commit hay ticket khác). `warmup_same_format` *Sông hồ* dự kiến 0. Không mở file bài nào.
+
+**3. Danh sách việc Chơi/Quiz lệch R1–R6, theo bài** *(không sửa trong lượt này; Chơi mới thuộc SK-079/SK-080, `fact` thuộc SK-076; câu Quiz đổi format khi mở lại bài)*
+
+R1/R4: bậc giảm, bài cuối chưa ráp hình lớn
+- `be-mat-trai-dat/03`: Chơi `stack` ba lớp (bậc 2) để đường không phẳng. `/05` (bài cuối): Chơi `row` chuỗi động đất → sóng thần, và một phần ráp hình lớn bậc 4 (đề xuất: câu 5 `arrange_board/row` hay `stack` dài hơn, thẻ từ bài 3–5: lớp trong → mảng trượt → rung lắc → sóng thần). Hết `curve_drop` 04→05 khi bài 5 có Chơi.
+- `khung-long/01`: Chơi `axis` dòng thời gian sẽ là bậc 2, cao hơn bài 2 (giỏ bậc 1) → gãy R1. Hai cách: (a) `axis` có ô mốc ở hai đầu, ghi ngoại lệ bậc 1 như Explorer #1 bài 1; (b) bài 2 giỏ nâng bậc 2 (thêm thẻ gần giống: thằn lằn bay, bò sát biển vào giỏ "Không là khủng long" đã có). Content-editor nghiêng về (b): bài 2 đã có thẻ gây nhầm. `/05` (bài cuối): Chơi `row` nhân quả, cộng ráp hình lớn bậc 4 (dòng thời gian lớn, thẻ bài 1–5).
+- `ho-hap/04` (bài cuối): đang giỏ bậc 2; đích `table` con vật × cách thở (SK-080 đợt 2), hoặc giỏ ráp hình lớn lấy thẻ bài 1–3. `/03` Chơi `axis` (bậc 2).
+- `nao-bo-va-giac-quan/04` (bài cuối): đang giỏ bậc 2; đích `table` con vật × giác quan (SK-080 đợt 2).
+- `thoi-tiet-va-thien-tai/04`: Chơi `row` mắt giữa trống (bậc 2) gỡ `curve_drop` 03→04. `/05` (bài cuối): giỏ ráp hình lớn Bão · Lũ · Sạt lở, thẻ lấy bài 3–5 (bậc 4).
+- `da-va-dat/12`, `/13`: Chơi `stack` có nhãn, `axis` (bậc 3; bài 13 bậc 3 cần số đo [CẦN KIỂM]) gỡ `curve_drop` 11→12. `/14` (bài cuối): `stack` ráp hình lớn năm tầng (bậc 4).
+- `he-mat-troi`: cả 8 bài chờ Chơi. Theo bảng rà, bài 1 `cycle` bậc 2 trước bài 2 giỏ bậc 1 (gãy R1) và bài 4 `cycle` bậc 3 trước bài 5 giỏ bậc 2 (gãy R1). Đề xuất: bài 1 `cycle` có ô mốc ghi ngoại lệ bậc 1, bài 5 đổi sang `axis` hành tinh đá theo khoảng cách (bậc 3, có số [CẦN KIỂM]) hoặc giỏ có thẻ gần giống (Mặt Trăng, Diêm Vương) ghi bậc 3. Bài 8 `table` (bậc 4, SK-080 đợt 2).
+- `dai-duong`: cả 8 bài chờ Chơi. Bài 7 giỏ (bậc 2) sau bài 6 `cycle` gắn tên (bậc 3) gãy R1: đề xuất bài 7 giỏ "Đóng chặt · Bám chặt · Trốn kín" thêm thẻ nhiễu không được (Discoverer không thẻ nhiễu), nên đổi bài 6 `cycle` không gắn tên (bậc 2). Bài 8 cần ráp hình lớn bậc 4 (`stack` vùng biển × sinh vật, thẻ bài 1–7).
+- `nuoc-doi-dang`: cả 7 bài chờ Chơi. Bài 4 `axis` có số đo (bậc 3) trước bài 5 giỏ (bậc 2) gãy R1: đề xuất bài 4 `axis` không số (bậc 2) hoặc bài 5 trở lên bậc 3. Bài 7 cần ráp hình lớn (`cycle` ba thể của nước, thẻ bài 3–6).
+
+R2: Chơi liền nhau cùng dạng, ít dạng (chấp nhận tới mốc 16/1, Duy 29/11 sáng)
+- Pilot: `be-mat-trai-dat` 01–02; `khung-long` 02–03–04; `nao-bo` 03–04; `thoi-tiet` 01–02–03; `da-va-dat` 01–02, 04 tới 11. Sau mốc, các bài (b) có Chơi (`row`, `stack`, `axis`) và SK-080 đợt 2 (`table`, `groups`) sẽ gỡ phần lớn; `da-va-dat/06` (`row` phong hoá → xói mòn), `/08` (`stack` lớp lắng trong lọ) là hai bài lưỡng lự nên chuyển để cắt chuỗi giỏ dài nhất.
+
+R3: dãy 6 format trùng bài liền trước (đổi một câu khi mở bài, cùng ý, cùng vai, giữ `dok`)
+- `khung-long/02` (trùng bài 1): ví dụ câu q2 SC → `fill_blank_bank`.
+- `nao-bo-va-giac-quan/04` (trùng bài 3): ví dụ câu q5 SC → `order_sequence` hoặc TF.
+- `thoi-tiet-va-thien-tai/02`, `/03`, `/04`, `/05` (cả chủ đề một dãy): mỗi bài đổi một câu khác nhau, ví dụ bài 2 câu q5 TF → SC, bài 3 câu q4 SC → `order_sequence`, bài 4 câu q2 → SC và q1 → `fill_blank_bank` (đảo), bài 5 câu q5 TF → SC.
+- `da-va-dat/02`, `/03`, `/06`, `/09`, `/10`: mỗi bài đổi một câu (ví dụ câu q5 SC → TF hay `order_sequence`).
+- `dai-duong/02`, `/04`, `/05`, `/06`: mỗi bài đổi một câu (ví dụ bài 2 câu q5 TF → SC; bài 4, 6 câu q5 SC → TF; bài 5 câu q4 OS → SC).
+- `nuoc-doi-dang/03`, `/04`, `/07`: mỗi bài đổi một câu (ví dụ bài 3 câu q5 TF → SC, bài 4 câu q5 TF → `picture_bar_chart` nếu có số liệu, bài 7 câu q5 TF → SC).
+- Thiếu format bắt buộc cả chủ đề (`topic_format_unused`): `order_sequence` ở `be-mat-trai-dat`, `khung-long`, `ho-hap`, `nao-bo-va-giac-quan`, `thoi-tiet-va-thien-tai`; `fill_blank_bank` ở `khung-long`. Gộp vào các lượt đổi R3 ở trên (một câu mỗi chủ đề là đủ).
+
+R5: Khởi động ba câu cùng dạng
+- `he-mat-troi/03`; `dai-duong/02`, `/03`; `nuoc-doi-dang/01`, `/04`, `/05`, `/06`, `/07` (đều ba câu TF): đổi một câu sang SC hay `fill_blank_bank`, giữ ý và `recall_from`, chọn ảnh lựa chọn không hiện hai lần trong lượt (`twice_in_run`).
+
+**Còn chưa chắc:** (1) số cảnh báo đếm tay, chưa chạy `validate`; (2) cách ghi bậc "bài `none` lấy bậc câu 5" làm đường bậc của #7–#9 gần phẳng và sinh `curve_drop` ở những bài chưa có Chơi; PM xem có muốn ghi bậc đích như *Sông hồ* thay vì bậc thật không (đổi thì `topic_curve_drop` mất nhưng bảng không còn tả bài thật); (3) `thinking_tool` của bài chưa có Chơi là đoán theo dạng đích, đổi được khi viết Chơi.
+
+
+## Kiểm tester (02/12) · Discoverer #1–#9 — ĐẠT
+
+Chạy thật, một lượt: `node tools/content-cli/src/cli.ts validate content --topic-summary` (gốc repo, 02/12). Swap lúc chạy: trống 1390 MB.
+
+**Kết quả máy:** `validate: 172 file markdown (30 topic, 142 bài) · nhóm discoverer, explorer, scientist · 0 lỗi · 426 cảnh báo` (exit 0).
+
+- `topic_route_missing` **0** cả kho: 10/10 chủ đề Discoverer đang chạy đều "lộ trình: có" (*Ăn uống lành mạnh* lưu kho, không kiểm).
+- `topic_route_invalid` **0**. `khung-long/04` khai `q5: multi_choice` được nhận (không báo gì) — đúng dự kiến của content-editor.
+- `topic_route_mismatch` **6**, **0 ở Discoverer #1–#9**; cả 6 nằm ở *Sông hồ và vòng tuần hoàn nước* (`_topic.md:114, 122, 130, 138, 146, 154` — bài 2, 3, 4, 5, 6, 7), là bảng đích cũ, đúng như ghi ở lượt 29/11 (dự kiến 7, thực tế 6 vì bài 2 và 4 đã đúng Chơi).
+- Không lỗi parse, không `md_unknown_section`; diff 9 file chỉ thêm (534 dòng thêm, 0 dòng xoá).
+
+**Đối chiếu bảng dự kiến của content-editor (đếm tay) với máy: khớp 9/9 chủ đề** (dạng Chơi, đường bậc, số dãy Quiz trùng, danh sách mã cảnh báo).
+
+| Chủ đề | Chơi (máy) | Bậc (máy) | same_sequence | Cảnh báo cấp chủ đề (máy) |
+| --- | --- | --- | --- | --- |
+| be-mat-trai-dat | giỏ·giỏ·none·giỏ·none | 1·1·1·2·1 | 0 | curve_drop 1, play_repeat 1, play_variety 1, format_unused 1, last_not_capstone 1 |
+| khung-long | none·giỏ·giỏ·giỏ·none | 1·1·2·2·1 | 1 | curve_drop 1, play_repeat 2, play_variety 1, same_sequence 1, format_unused 1, last_not_capstone 1 |
+| ho-hap | giỏ·none·none·giỏ | 1·1·1·2 | 0 | play_variety 1, format_unused 1, last_not_capstone 1 |
+| nao-bo-va-giac-quan | giỏ·none·giỏ·giỏ | 1·1·2·2 | 1 | play_repeat 1, play_variety 1, same_sequence 1, format_unused 1, last_not_capstone 1 |
+| thoi-tiet-va-thien-tai | giỏ·giỏ·giỏ·none·giỏ | 1·1·2·1·2 | 4 | curve_drop 1, play_repeat 2, play_variety 1, same_sequence 4, format_unused 1, last_not_capstone 1 |
+| da-va-dat | giỏ·giỏ·none·giỏ×8·none×3 | 1·1·1·2×8·1·1·2 | 5 | curve_drop 1, play_repeat 8, play_variety 1, same_sequence 5, last_not_capstone 1 |
+| he-mat-troi | none×8 | 1·1·2·1·1·2·1·1 | 0 | curve_drop 2, play_variety 1, last_not_capstone 1, warmup_same_format 1 |
+| dai-duong | none×8 | 1×8 | 4 | play_variety 1, same_sequence 4, last_not_capstone 1, warmup_same_format 2 |
+| nuoc-doi-dang | none×7 | 1×7 | 3 | play_variety 1, same_sequence 3, last_not_capstone 1, warmup_same_format 5 |
+
+Lưu ý nhỏ: `topic_format_unused` là **một** cảnh báo mỗi chủ đề dù thiếu nhiều dạng (`khung-long` ghi "fill_blank_bank, order_sequence" trong cùng một dòng), nên tổng đếm theo mã thấp hơn cách đếm tay theo dạng.
+
+**Đếm Chơi mới cần viết (autopilot)** — bài còn khay cũ `build_tray` (`play_legacy_tray`, Chơi hiện `none`), theo chủ đề Discoverer:
+
+| Chủ đề | Số bài cần Chơi mới | Bài |
+| --- | --- | --- |
+| be-mat-trai-dat | 2 | 03, 05 |
+| khung-long | 2 | 01, 05 |
+| ho-hap | 2 | 02, 03 |
+| nao-bo-va-giac-quan | 1 | 02 |
+| thoi-tiet-va-thien-tai | 1 | 04 |
+| da-va-dat | 4 | 03, 12, 13, 14 |
+| he-mat-troi | 8 | 01–08 |
+| dai-duong | 8 | 01–08 |
+| nuoc-doi-dang | 7 | 01–07 |
+| **Tổng #1–#9** | **35** / 60 bài (25 bài đã có Chơi giỏ) | |
+| song-ho (ngoài 9) | 1 | 07 |
+
+Ngoài 35 bài trên, dòng `>` từng khối còn ghi đổi dạng cho một số bài đã có giỏ (giỏ → `row`/`stack`/`axis`/`table`): việc đó thuộc SK-079/SK-080, không đếm ở đây.
+
+**Lỗi tìm thấy:** không có lỗi chặn, không có lỗi. Góp ý (không chặn, → content-editor/pm): `topic_route_mismatch` 6 của *Sông hồ* vẫn là nợ cũ theo bảng đích; khi SK-079/SK-080 làm xong Chơi thì chạy lại để số này về 0.

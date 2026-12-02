@@ -104,6 +104,76 @@ correction.vi: Mặt Trăng ở gần ta hơn rất nhiều nên che được M�
 > [CẦN KIỂM] Mặt Trời to hơn Mặt Trăng khoảng bốn trăm lần và cũng ở xa hơn khoảng bốn trăm lần, nên nhìn từ Trái Đất hai vật trông gần bằng nhau.
 note: Bài tám (*Nhật thực và nguyệt thực*): ý chính ba; bằng chứng quen: ngón tay giơ gần mắt che được cả ngọn đèn ở xa; câu q6 gắn key, lời Na "The small Moon cannot cover the huge Sun." (Sai; rút từ mười một xuống tám từ EN 23/11), `explanation_correct` đúng chữ `correction`. Nháp AI 23/11/2026.
 
+## Lộ trình
+
+> SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật (bài `none` lấy bậc câu 5); dạng đích (SK-079 bảng rà) ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12".
+> Cả tám bài còn khay cũ (chủ đề ngoài pilot, chưa tới lượt SK-079). Đường bậc hiện có: 1 · 1 · 2 · 1 · 1 · 2 · 1 · 1. Cảnh báo dự kiến: `topic_play_variety` (không bài nào có Chơi), `topic_curve_drop` 03 → 04 và 06 → 07, `topic_last_not_capstone`, `warmup_same_format` bài 3 (ba câu TF).
+
+### 01-trai-dat-tu-quay-ngay-va-dem
+thinking_tool: feedback_loop
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF, nên bậc 1. Đích (SK-079): `arrange_board/cycle` ngày → tối → đêm → sáng, có ô mốc, không tên mũi tên (bậc 2); làm vậy thì bài 1 bậc 2 cao hơn bài 2 (giỏ bậc 1), cần chọn lại (đề xuất ở SK-081).
+
+### 02-trai-dat-quay-quanh-mat-troi-mot-nam
+thinking_tool: cluster
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF. Đích (SK-079): 2 giỏ Mỗi năm một lần · Mỗi ngày một lần (bậc 1).
+
+### 03-mat-troi-la-ngoi-sao-gan-ta-nhat
+thinking_tool: cluster
+play: none
+q5: order_sequence
+q6: true_false
+tier: 2
+> Hiện tại: khay cũ, câu 5 OS, nên bậc 2. Khởi động ba câu đều TF. Đích (SK-079): 2 giỏ Là ngôi sao · Không phải ngôi sao (bậc 2).
+
+### 04-mat-trang-trang-tron-trang-khuyet
+thinking_tool: feedback_loop
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1 (thấp hơn bài 3). Đích (SK-079): `arrange_board/cycle` pha trăng trong một tháng, gắn tên pha (bậc 3).
+
+### 05-cac-hanh-tinh-da
+thinking_tool: cluster
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC. Đích (SK-079): 2 giỏ Hành tinh đá · Không phải hành tinh đá, 7 thẻ (bậc 2); sau bài 4 bậc 3 thì gãy R1, cần chọn lại.
+
+### 06-cac-hanh-tinh-khong-lo
+thinking_tool: spectrum
+play: none
+q5: picture_bar_chart
+q6: true_false
+tier: 2
+> Hiện tại: khay cũ, câu 5 biểu đồ cột, nên bậc 2. Đích (SK-079): `arrange_board/axis` tám hành tinh theo thứ tự từ Mặt Trời, thẻ lấy cả bài 5, không số đo (bậc 2).
+
+### 07-sao-choi-thien-thach-va-sao-bang
+thinking_tool: cluster
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1 (thấp hơn bài 6). Đích (SK-079): 3 giỏ cùng lúc Sao chổi · Sao băng · Thiên thạch (bậc 2).
+
+### 08-nhat-thuc-va-nguyet-thuc
+thinking_tool: comparison
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+capstone: true
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1; bài cuối chưa ráp hình lớn. Đích (SK-079): `arrange_board/table` Nhật thực · Nguyệt thực × Vật ở giữa · Thứ bị che · Thấy khi nào, thẻ lấy cả bài 1, 3, 4 (bậc 4, chờ SK-080 đợt 2).
+
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-065, ngày 23/11/2026. File này là bản kế hoạch chung cho hai người soạn song song: content-editor thứ nhất soạn `_topic.md` và bài 1 tới 4; biên tập viên thứ hai soạn bài 5 tới 8. Các dòng ghi "biên tập viên bài 5–8 điền" để trống có chủ ý; phiên chính gom sau.

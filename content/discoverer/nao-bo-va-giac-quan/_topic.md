@@ -93,6 +93,44 @@ correction.vi: Nhiều con vật ngửi, nhìn hay nghe giỏi hơn mình rất 
 > [CẦN KIỂM] Chó ngửi nhạy hơn người rất nhiều; cú nhìn rõ khi rất ít ánh sáng và nghe được tiếng rất nhỏ; rắn lục, trăn có hố cảm nhiệt (biên tập nhớ).
 note: Trẻ lấy cơ thể mình làm chuẩn: mình không ngửi thấy thì con chó cũng không, trời tối mình không thấy thì con vật nào cũng không. Sửa ở bài bốn mới `giac-quan-cua-con-vat` (SK-063): ô Học "Like you" (ví dụ "but some senses are much sharper"), "Strong noses", "Night eyes", "Special senses", phần Chơi (ba giỏ Ngửi, Trong bóng tối, Hơi ấm; SK-079), câu q5 (con nào cảm nhận được hơi ấm của chuột trong hang tối) và câu q6 gắn key này (Na nói đúng: "My dog can smell things that I cannot smell." · "Chó nhà mình ngửi được những mùi mình không ngửi thấy."). Bé còn tin "con vật cảm nhận y như mình" sẽ chọn "Na chưa đúng". Khác `senses_know_alone` (giác quan tự biết, không cần não) và `taste_only_tongue` (bộ phận nếm). Không trùng key Discoverer nào (kể cả bài lưu kho). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI.
 
+## Lộ trình
+
+> SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12". Bài `04-ngu-du-giac-va-doi-mu-bao-hiem` lưu kho, không có khối.
+> Đường bậc hiện có: 1 · 1 · 2 · 2. Cảnh báo dự kiến: `topic_play_repeat` 03–04 (chấp nhận, R2 phương án 1), `topic_play_variety` (một dạng), `topic_quiz_same_sequence` 03–04, `topic_format_unused` (`order_sequence`), `topic_last_not_capstone`.
+
+### 01-nao-dieu-khien-co-the
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 1
+> Chơi: 3 giỏ cùng lúc Suy nghĩ và ghi nhớ · Cử động · Không cần nghĩ, 6 thẻ (giỏ bài đầu, bậc 1); giỏ Không cần nghĩ giữ `brain_stops_when_resting`.
+
+### 02-day-than-kinh-truyen-tin
+thinking_tool: sequence
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Đích (SK-079): `arrange_board/row` chỗ cảm thấy → dây thần kinh → não, có mũi tên, không mắt trống (bậc 1); pilot loại (b), chưa có Chơi tới mốc 16/1.
+
+### 03-giac-quan-gui-tin-ve-nao
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 3 giỏ cùng lúc Tai · Mũi · Da, 6 thẻ (giỏ giữa chủ đề, bậc 2). Câu 5 SC.
+
+### 04-giac-quan-cua-con-vat
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+capstone: true
+> Chơi: 3 giỏ cùng lúc Ngửi · Trong bóng tối · Hơi ấm, 6 thẻ (bậc 2); bài cuối chưa ráp hình lớn. Cùng dạng Chơi và cùng dãy Quiz SC · FBB · MC · SC · SC · TF với bài 3. Đích bậc 4 (SK-079 lưỡng lự): `arrange_board/table` con vật × giác quan, so với người, thẻ lấy cả bài 3 (chờ SK-080 đợt 2).
+
 ## Ghi chú
 
 > **SK-063 (22/11/2026, nháp AI): thay bài bốn** theo bản rà `docs/discoverer-review-2026-11-20.md` (mục 3, #4; mục 8.3): bài cũ *Ngủ đủ giấc và đội mũ bảo hiểm* (`04-ngu-du-giac-va-doi-mu-bao-hiem.md`) là bài an toàn, lối sống (G3), đã lưu kho ở SK-062 (`archived: true`, giữ nguyên file). Bài mới **`04-giac-quan-cua-con-vat.md`**, slug `giac-quan-cua-con-vat`, `order: 4`, *Animal senses* · *Giác quan của con vật* (đúng tên SK-062 bảng 1b), `id:` trống. Key misconception mới `animals_sense_like_us`; key `helmet_only_long_rides` của bài cũ giữ trong file này vì bài lưu kho vẫn qua `validate`. Câu Khởi động w3 bài một trỏ lại từ bài lưu kho `ho-hap/giu-phoi-khoe` sang bài mới `ho-hap/moi-loai-tho-mot-kieu`. Những dòng dưới đây nói "bài bốn" mà nhắc mũ bảo hiểm, giấc ngủ là bài bốn cũ (lưu kho); chỗ đã cập nhật theo bài mới có ghi "SK-063".

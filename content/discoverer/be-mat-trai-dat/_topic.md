@@ -92,6 +92,52 @@ correction.vi: Sóng thần bắt đầu từ đáy biển, khi động đất �
 > [CẦN KIỂM] Sóng thần do đáy biển dịch chuyển đột ngột (phần lớn do động đất; cũng có thể do núi lửa, sạt lở dưới biển), làm chuyển động cả khối nước từ đáy lên mặt; sóng do gió, kể cả sóng bão, chỉ làm động lớp nước gần mặt biển (biên tập nhớ). Chữ cho trẻ không nói bước sóng, tốc độ.
 note: Trẻ thấy sóng to khi trời gió, mùa bão, và nghe chữ "sóng thần" như "con sóng rất to", nên nghĩ sóng thần là sóng do gió bão. Sửa ở bài năm: ô Học Sóng thần (ví dụ "all the water above is pushed up", "not made by the wind"), món bẫy "Sóng do gió thổi" (nhóm `limit` "Không do mảng trượt") ở phần Chơi, và câu q6 gắn key này (Na nói đúng: "A tsunami can start even when there is no wind." · "Không có gió, sóng thần vẫn có thể bắt đầu."). Câu q3 (cái gì gây ra sóng thần) không có lựa chọn "gió mạnh", để không lặp câu q6. Không trùng key Discoverer nào (kể cả bài lưu kho); gần với chủ đề *Thời tiết và thiên tai* (bão) nhưng khác ý. Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI.
 
+## Lộ trình
+
+> SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12): `play`, `q5`, `q6` đúng bài thật, nên `topic_route_mismatch` dự kiến 0. Khay cũ `build_tray` ghi `play: none` (cách máy tính, SK-078). Bậc tính theo bài thật, thang Discoverer của SK-081 (giỏ bài 1–2 bậc 1, giỏ từ bài 3 bậc 2; SC, TF, điền từ bậc 1; bài `none` lấy bậc câu 5). Dạng đích (SK-079 bảng rà) ghi ở dòng `>` từng khối; việc cần đổi ghi ở SK-081 mục "content-editor 02/12".
+> Đường bậc hiện có: 1 · 1 · 1 · 2 · 1. Cảnh báo dự kiến: `topic_play_repeat` 01–02 (chấp nhận, Duy 29/11 sáng R2 phương án 1), `topic_play_variety` (một dạng), `topic_format_unused` (`order_sequence`), `topic_curve_drop` 04 → 05, `topic_last_not_capstone`.
+
+### 01-dat-va-nuoc-tren-trai-dat
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 1
+> Chơi: 3 giỏ cùng lúc Biển · Sông và suối · Hồ và ao, 4 thẻ (giỏ bài đầu, bậc 1). Câu 5 SC.
+
+### 02-cac-chau-luc-va-dai-duong
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 1
+> Chơi: 3 giỏ cùng lúc Châu lục · Đại dương · Quốc gia, 8 thẻ; giỏ Quốc gia giữ `continent_is_country` (bậc 1). Cùng dạng Chơi với bài 1.
+
+### 03-ben-trong-trai-dat
+thinking_tool: layer
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Đích (SK-079): `arrange_board/stack` ba lớp vỏ · manti · nhân, không nhãn tầng, bậc 2; pilot loại (b), chưa có Chơi tới mốc 16/1 (Duy đã chấp nhận).
+
+### 04-nui-lua
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 2 giỏ Do núi lửa · Không do núi lửa, 7 thẻ; giỏ giữa chủ đề, bé phải nghĩ thứ này do đâu mà có (bậc 2). Câu 5 SC.
+
+### 05-dong-dat-va-song-than
+thinking_tool: causal_chain
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+capstone: true
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1; bài cuối chưa ráp hình lớn. Đích (SK-079): Chơi `arrange_board/row` mảng trượt → rung lắc → sóng thần, mắt giữa trống (bậc 2); bậc 4 cần thêm phần ráp hình lớn lấy thẻ bài 1–4 (đề xuất ở SK-081).
+
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-031, ngày 9/11/2026.

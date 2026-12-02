@@ -103,6 +103,76 @@ correction.vi: Cá voi to nhất ăn rất rất nhiều tôm tí hon.
 > `correction` sửa 23/11 (biên tập viên bài 5–8): bản cũ "The biggest whale eats tiny animals, lots and lots of them." mười một từ EN, quá luật; nay chín từ, đúng chữ `explanation_correct` câu q6 bài tám.
 note: Bài tám (*Sinh vật phù du*): ý chính ba; ô `explore_eaters`; câu q3 (cá voi lưng gù, cá nhỏ, hà ăn phù du); câu q6 gắn key (Na chưa đúng: "The blue whale is the biggest animal. It must eat big fish."), `explanation_correct` đúng chữ `correction`. Nháp AI 23/11/2026.
 
+## Lộ trình
+
+> SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật (bài `none` lấy bậc câu 5); dạng đích (SK-079 bảng rà) ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12".
+> Cả tám bài còn khay cũ (chủ đề ngoài pilot). Đường bậc hiện có: 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 (phẳng). Cảnh báo dự kiến: `topic_play_variety` (không bài nào có Chơi), `topic_quiz_same_sequence` 01–02, 03–04, 04–05, 05–06, `topic_last_not_capstone`, `warmup_same_format` bài 2, 3 (ba câu TF).
+
+### 01-day-bien-co-gi
+thinking_tool: cluster
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF. Đích (SK-079): 3 giỏ cùng lúc Thềm nông · Đáy sâu · Núi ở biển (bậc 1).
+
+### 02-vi-sao-nuoc-bien-man
+thinking_tool: sequence
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF; dãy Quiz SC · FBB · MC · OS · TF · TF trùng bài 1; Khởi động ba câu TF. Đích (SK-079): `arrange_board/row` đất đá → sông suối → biển, có mũi tên, không mắt trống (bậc 1).
+
+### 03-song-va-thuy-trieu
+thinking_tool: cluster
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC; Khởi động ba câu TF. Đích (SK-079): 3 giỏ cùng lúc Sóng · Triều lên · Triều xuống (bậc 2).
+
+### 04-ran-san-ho
+thinking_tool: cluster
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC; dãy Quiz SC · FBB · MC · OS · SC · TF trùng bài 3, 5, 6. Đích (SK-079): 3 giỏ cùng lúc San hô · Cá rạn · Con vật khác (bậc 2); liền bài 3 cùng giỏ.
+
+### 05-bien-sau-toi-tam
+thinking_tool: layer
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC. Đích (SK-079): `arrange_board/stack` tầng có nhãn: nắng tới → tối dần → đáy lạnh (bậc 3).
+
+### 06-ca-voi-va-rua-bien-di-xa
+thinking_tool: feedback_loop
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC. Đích (SK-079): `arrange_board/cycle` cá voi biển lạnh → biển ấm → biển lạnh, gắn tên mũi tên (bậc 3).
+
+### 07-bo-bien-va-vung-trieu
+thinking_tool: cluster
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC. Đích (SK-079): 3 giỏ cùng lúc Đóng chặt · Bám chặt · Trốn kín (bậc 2); sau bài 6 bậc 3 thì gãy R1, cần chọn lại.
+
+### 08-sinh-vat-phu-du
+thinking_tool: sequence
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+capstone: true
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1; bài cuối chưa ráp hình lớn. Đích (SK-079): `arrange_board/row` phù du giống cây → phù du con vật → cá voi, mắt giữa trống (bậc 2); bậc 4 cần ráp hình lớn, ví dụ `stack` hay `table` vùng biển × sinh vật, thẻ bài 1–7.
+
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-066, ngày 23/11/2026. File này là bản kế hoạch chung cho hai người soạn song song: content-editor thứ nhất soạn `_topic.md` và bài 1 tới 4; biên tập viên thứ hai soạn bài 5 tới 8 và đã gom các dòng bài 5 tới 8 vào mọi bảng (23/11).

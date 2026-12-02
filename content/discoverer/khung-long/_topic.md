@@ -102,6 +102,52 @@ correction.vi: Khối đá chỉ đâm vào một nơi. Bụi lan khắp Trái �
 > [CẦN KIỂM] Theo phần lớn các nhà khoa học: một tiểu hành tinh rộng khoảng mười ki-lô-mét đâm xuống vùng biển nay thuộc bán đảo Yucatán, nước Mê-hi-cô, khoảng sáu mươi sáu triệu năm trước. Bụi, muội và khí bay lên che ánh nắng nhiều năm, Trái Đất lạnh đi, cây cối chết, con vật thiếu thức ăn. Núi lửa phun rất mạnh ở vùng nay là Ấn Độ có thể cũng góp phần. Không đưa số liệu vào chữ cho trẻ khi chưa kiểm.
 note: Trẻ hình dung khối đá rơi đè lên từng con khủng long, chưa thấy chuỗi nguyên nhân: bụi, thiếu ánh nắng, cây chết, thiếu thức ăn. Sửa ở bài năm: ô Học "Khối đá từ vũ trụ" (ví dụ "it hit just one place"), ô "Bụi" (bụi lan khắp Trái Đất), phần Chơi (chọn những điều xảy ra sau đó), và câu q6 gắn key này (Na nói đúng: "Khối đá chỉ đâm vào một nơi. Nhưng cả Trái Đất đã thay đổi."). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 9/11/2026, nháp AI.
 
+## Lộ trình
+
+> SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12".
+> Đường bậc hiện có: 1 · 1 · 2 · 2 · 1. Cảnh báo dự kiến: `topic_play_repeat` 02–03, 03–04 (chấp nhận, R2 phương án 1), `topic_play_variety` (một dạng), `topic_quiz_same_sequence` 01–02, `topic_format_unused` (`fill_blank_bank`, `order_sequence`), `topic_curve_drop` 04 → 05, `topic_last_not_capstone`.
+
+### 01-trai-dat-rat-lau-ve-truoc
+thinking_tool: timeline
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Đích (SK-079): `arrange_board/axis` dòng thời gian thời khủng long → voi ma mút → con người (bậc 2); làm vậy thì bài 1 bậc 2 cao hơn bài 2 (giỏ bậc 1), cần có ô mốc để giữ bậc 1, hoặc đổi thứ tự dạng (đề xuất ở SK-081).
+
+### 02-khung-long-la-gi
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 1
+> Chơi: 3 giỏ cùng lúc Khủng long to · Khủng long nhỏ · Không là khủng long, 8 thẻ (bậc 1). Dãy Quiz SC · SC · MC · SC · SC · TF trùng bài 1.
+
+### 03-hoa-thach-ke-chuyen-khung-long
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 2 giỏ Hoá thạch · Không phải hoá thạch, 8 thẻ; giỏ giữa chủ đề, giữ `fossil_is_old_bone` (bậc 2). Cùng dạng Chơi với bài 2.
+
+### 04-khung-long-an-gi-song-ra-sao
+thinking_tool: cluster
+play: sort_into_groups
+q5: multi_choice
+q6: true_false
+tier: 2
+> Chơi: 2 giỏ Ăn thực vật · Ăn thịt, 8 thẻ (bậc 2). Câu 5 `multi_choice` (dạng cũ, quyết định 13: đổi khi mở lại bài). Cùng dạng Chơi với bài 3.
+
+### 05-vi-sao-khung-long-bien-mat
+thinking_tool: causal_chain
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+capstone: true
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1; bài cuối chưa ráp hình lớn. Đích (SK-079): Chơi `arrange_board/row` đá đâm → bụi che nắng → cây chết → khủng long hết thức ăn, mắt giữa trống (bậc 2); bậc 4 cần ráp hình lớn, ví dụ dòng thời gian lớn lấy thẻ bài 1–5 (đề xuất ở SK-081).
+
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-032, ngày 9/11/2026. Năm bài đã soạn song song, phiên chính đã chạy `ids`. Rà chéo 9/11 (content-editor): bảng kế hoạch, bảng Tên gọi, bảng Đúng/Sai, bảng Khởi động khớp với năm bài; thêm ba luật chữ (mục "Khi soạn năm bài") và bảng hình dùng chung (Quy ước hình, mục mười). Khối mới thêm sau này để trống `id:`. Sửa theo rà chữ tester 9/11: chi tiết ở ticket SK-032, mục "Sửa theo rà chữ (content-editor 9/11)".

@@ -111,6 +111,52 @@ correction.vi: Rễ cây giữ đất lại với nhau. Đồi trọc dễ sạt
 > [CẦN KIỂM] Cây cối, nhất là rễ, làm giảm sạt lở nông trên sườn dốc; với sạt lở rất sâu, rễ không giữ được. Chữ cho trẻ là cách nói giản lược.
 note: Trẻ lập luận theo sức nặng ("bỏ cây đi đồi nhẹ hơn") và không nghĩ tới phần rễ dưới đất. Sửa ở bài năm: ý chính ba, ô Học "Rễ cây", phần Chơi (SK-079: rễ cây, rừng trên đồi, đồi phủ kín cỏ là ba thẻ giỏ "Giữ đất lại", xếp cạnh giỏ "Làm đất dễ sạt lở"; trước là ba món "Không gây sạt lở" của khay); câu q6 gắn key này (lời Na: "Without heavy trees, this hill will slide less." · "Bỏ bớt cây nặng đi, đồi này sẽ ít sạt hơn."; Na chưa đúng). Ô Học không nói "đồi trọc dễ sạt hơn". Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI.
 
+## Lộ trình
+
+> SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12". Bài `02-do-thoi-tiet`, `05-an-toan-khi-co-bao-lu` lưu kho, không có khối.
+> Đường bậc hiện có: 1 · 1 · 2 · 1 · 2. Cảnh báo dự kiến: `topic_play_repeat` 01–02, 02–03 (chấp nhận, R2 phương án 1), `topic_play_variety` (một dạng), `topic_quiz_same_sequence` 01–02, 02–03, 03–04, 04–05 (cả năm bài cùng dãy SC · FBB · MC · SC · TF · TF), `topic_format_unused` (`order_sequence`), `topic_curve_drop` 03 → 04, `topic_last_not_capstone`.
+
+### 01-nang-mua-gio-may
+thinking_tool: cluster
+play: sort_into_groups
+q5: true_false
+q6: true_false
+tier: 1
+> Chơi: 3 giỏ cùng lúc Trời nắng · Trời mưa · Trời có gió, 6 thẻ (giỏ bài đầu, bậc 1). Câu 5 TF.
+
+### 02-giong-sam-va-set
+thinking_tool: cluster
+play: sort_into_groups
+q5: true_false
+q6: true_false
+tier: 1
+> Chơi: 3 giỏ cùng lúc Mây giông · Tia sét · Mưa hoặc mưa đá, 6 thẻ (bậc 1). Cùng dạng Chơi và cùng dãy Quiz với bài 1.
+
+### 03-mua-mua-bao
+thinking_tool: cluster
+play: sort_into_groups
+q5: true_false
+q6: true_false
+tier: 2
+> Chơi: 2 giỏ Giúp bão mạnh lên · Làm bão yếu đi, 8 thẻ; giỏ giữa chủ đề, bé nghĩ nguyên nhân (bậc 2). Cùng dạng Chơi và cùng dãy Quiz với bài 2.
+
+### 04-lu-lut-va-han-han
+thinking_tool: causal_chain
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF, nên bậc 1 (thấp hơn bài 3). Đích (SK-079): `arrange_board/row` mưa to nơi xa → nước đổ về sông → sông tràn ngập ở đây, mắt giữa trống (bậc 2); pilot loại (b), chưa có Chơi tới mốc 16/1.
+
+### 05-sat-lo-dat-va-lu-quet
+thinking_tool: cluster
+play: sort_into_groups
+q5: true_false
+q6: true_false
+tier: 2
+capstone: true
+> Chơi: 2 giỏ Làm đất dễ sạt lở · Giữ đất lại, 8 thẻ (bậc 2); bài cuối chưa ráp hình lớn. Đích bậc 4 (SK-079): giỏ ráp hình lớn Bão · Lũ · Sạt lở, thẻ dấu hiệu lấy từ bài 3–5.
+
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** SK-038 soạn 11/11/2026; SK-063 sửa 22/11/2026 theo bản rà Discoverer 20/11 (`docs/discoverer-review-2026-11-20.md`, mục 1, 3, 7, 8; Duy chốt 20/11 và 22/11):

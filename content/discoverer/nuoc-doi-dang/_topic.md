@@ -96,6 +96,68 @@ correction.vi: Băng nổi trên nước. Phần lớn tảng băng trôi nằm 
 > [CẦN KIỂM] Khoảng chín phần mười thể tích tảng băng trôi nằm dưới nước (chữ cho trẻ nói "phần lớn"). Nguồn cũ không còn: trang NOAA Ocean Service "How much of an iceberg is below the water?" và trang iceberg của NSIDC đã 404 (tester vòng 1, 24/11); người duyệt tra tay nguồn khác. Chưa tìm được nghiên cứu ghi đích danh quan niệm; giữ key của ticket vì lập luận "vật rắn thì chìm" hay gặp.
 note: Bài bảy (*Băng ở hai cực và trên núi cao*): ý chính ba, ô `explore_iceberg` (ví dụ ba: băng mặt hồ nổi, cá sống bên dưới); câu q6 gắn key (Na chưa đúng: "Ice is a solid. So it must sink in water."), `explanation_correct` đúng chữ `correction`. Nổi, chìm không thành bài (mục C). Nháp AI 24/11/2026.
 
+## Lộ trình
+
+> SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật (bài `none` lấy bậc câu 5); dạng đích (SK-079 bảng rà) ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12".
+> Cả bảy bài còn khay cũ (chủ đề ngoài pilot). Đường bậc hiện có: 1 · 1 · 1 · 1 · 1 · 1 · 1 (phẳng). Cảnh báo dự kiến: `topic_play_variety` (không bài nào có Chơi), `topic_quiz_same_sequence` 02–03, 03–04, 06–07, `topic_last_not_capstone`, `warmup_same_format` bài 1, 4, 5, 6, 7 (ba câu TF).
+
+### 01-the-ran-long-va-khi
+thinking_tool: cluster
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF; câu 4, 5, 6 đều TF; Khởi động ba câu TF. Đích (SK-079): 3 giỏ cùng lúc Rắn · Lỏng · Khí (bậc 1).
+
+### 02-khong-khi-o-quanh-ta
+thinking_tool: cluster
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF. Đích (SK-079): 3 giỏ Bọt khí · Gió · Không thấy dấu vết, 7 thẻ (bậc 1).
+
+### 03-bang-tan-nuoc-dong-bang
+thinking_tool: cluster
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF; dãy Quiz SC · FBB · MC · OS · TF · TF trùng bài 2 và bài 4. Đích (SK-079): 2 giỏ Tan chảy · Đóng băng (bậc 2; lưỡng lự `cycle` hai bước).
+
+### 04-nong-len-lanh-di
+thinking_tool: spectrum
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF; Khởi động ba câu TF. Đích (SK-079): `arrange_board/axis` thang nhiệt độ có số đo: băng (dưới không độ) → nước → sôi (một trăm độ) → dung nham (bậc 3).
+
+### 05-nuoc-bay-hoi
+thinking_tool: cluster
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC; Khởi động ba câu TF. Đích (SK-079): 3 giỏ Nắng · Gió · Làm lâu khô (bậc 2); sau bài 4 bậc 3 thì gãy R1, cần chọn lại.
+
+### 06-suong-may-va-giot-nuoc
+thinking_tool: cluster
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF; Khởi động ba câu TF. Đích (SK-079): 3 giỏ cùng lúc Giọt sương · Sương mù · Mây (bậc 2).
+
+### 07-bang-o-hai-cuc-va-tren-nui-cao
+thinking_tool: cluster
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+capstone: true
+> Hiện tại: khay cũ, câu 5 TF, nên bậc 1; bài cuối chưa ráp hình lớn; dãy Quiz trùng bài 6; Khởi động ba câu TF. Đích (SK-079): 3 giỏ Vùng cực · Núi cao · Nơi ấm (bậc 2); bậc 4 cần ráp hình lớn, ví dụ `arrange_board/cycle` ba thể của nước, thẻ bài 3–6.
+
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-067, ngày 24/11/2026. File này là bản kế hoạch chung cho hai người soạn song song: content-editor thứ nhất soạn file này, bài 1 tới 4 và mục G (`TEMPLATE.md`); biên tập viên thứ hai soạn bài 5 tới 7. Dòng bài 5–7 của mọi bảng đã gom 24/11 (sau tester vòng 1) từ ticket mục "Ghi chú content-editor (bài 5–7)" và từ ba file bài.

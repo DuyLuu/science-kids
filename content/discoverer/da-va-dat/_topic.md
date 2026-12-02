@@ -230,6 +230,124 @@ correction.vi: Sóng động đất đi xuyên qua Trái Đất, cho nhà khoa h
 > [CẦN KIỂM] Một loại sóng động đất (sóng ngang) không đi qua chất lỏng, nên không qua được nhân ngoài; nhờ đó nhà khoa học biết nhân ngoài lỏng (biên tập nhớ).
 note: SK-063 (22/11), mới, bài mười bốn *Xuống tới lõi Trái Đất* (bài `extension`, bài cuối chủ đề). Dạy ở bài mười bốn: ý chính ba, ô "Earthquake waves", nhóm "A clue we use" của kệ Chơi, câu q3; câu q6 gắn key (Na chưa đúng: "Nobody has visited the core, so we know nothing about it."). Ý về cách khoa học biết (bằng chứng gián tiếp). Nháp AI 22/11/2026.
 
+## Lộ trình
+
+> SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12". Năm bài lưu kho (`04-thang-do-cung-mohs`, `06-da-dung-lam-gi`, `09-nhieu-cach-tao-thanh-hoa-thach`, `10-mary-anning-nguoi-san-hoa-thach`, `15-nha-dia-chat-lam-gi`) không có khối.
+> Đường bậc hiện có: 1 · 1 · 1 · 2 · 2 · 2 · 2 · 2 · 2 · 2 · 2 · 1 · 1 · 2. Cảnh báo dự kiến: `topic_play_repeat` 8 cặp (01–02, 04–05 tới 10–11; chấp nhận, R2 phương án 1), `topic_play_variety` (một dạng), `topic_quiz_same_sequence` 01–02, 02–03, 05–06, 08–09, 09–10, `topic_curve_drop` 11 → 12, `topic_last_not_capstone`.
+
+### 01-lam-quen-voi-da
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 1
+> Chơi: 2 giỏ Đá tự nhiên · Do người làm, 8 thẻ (giỏ bài đầu, bậc 1).
+
+### 02-nhin-ky-cac-loai-da
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 1
+> Chơi: 3 giỏ cùng lúc Có hạt · Có lỗ nhỏ · Có từng lớp, 6 thẻ (bậc 1). Cùng dạng Chơi và cùng dãy Quiz với bài 1.
+
+### 03-da-nao-cung-hon
+thinking_tool: spectrum
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Cùng dãy Quiz với bài 2. Đích (SK-079): `arrange_board/axis` mềm → cứng, móng tay cào được · thìa cào được · không cào xước, không số đo (bậc 2); pilot loại (b), chưa có Chơi tới mốc 16/1.
+
+### 04-da-sinh-ra-the-nao
+thinking_tool: cluster
+play: sort_into_groups
+q5: order_sequence
+q6: true_false
+tier: 2
+> Chơi: 3 giỏ cùng lúc Từ đá nóng chảy · Từ các lớp · Đá biến đổi, 6 thẻ (giỏ giữa chủ đề, bậc 2). Câu 5 OS (bậc 2).
+
+### 05-da-nao-tham-nuoc
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 2 giỏ Thấm nước · Không thấm nước, 8 thẻ (bậc 2).
+
+### 06-da-bi-bao-mon-theo-thoi-gian
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 3 giỏ cùng lúc Nước · Gió · Cây, 6 thẻ (bậc 2). Cùng dãy Quiz với bài 5.
+
+### 07-hoa-thach-hinh-thanh-the-nao
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 3 giỏ cùng lúc Hoá thành đá · Dấu in · Trong hổ phách, 6 thẻ (bậc 2). Câu 4 OS.
+
+### 08-dat-gom-nhung-gi
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 3 giỏ cùng lúc Mảnh đá · Chất hữu cơ · Nước, 6 thẻ (bậc 2).
+
+### 09-cac-loai-dat-o-viet-nam
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 3 giỏ cùng lúc Đất phù sa · Đất đỏ ba-dan · Đất cát, 6 thẻ (bậc 2). Cùng dãy Quiz với bài 8.
+
+### 10-the-nao-la-dat-tot
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 3 giỏ cùng lúc Con vật đào đất · Rễ cây · Thứ đang mục, 6 thẻ (bậc 2). Cùng dãy Quiz với bài 9.
+
+### 11-nuoc-tham-qua-dat-nao-nhanh-hon
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+> Chơi: 3 giỏ cùng lúc Hai bên giống nhau · Thứ được thay đổi · Thứ cần đo, 6 thẻ (bậc 2). Câu 4 biểu đồ cột.
+
+### 12-duoi-lop-dat-la-gi
+thinking_tool: layer
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1 (thấp hơn bài 11). Đích (SK-079): `arrange_board/stack` bốn tầng có nhãn đất mặt → đất nhạt → đá vụn → đá gốc (bậc 3); pilot loại (b).
+
+### 13-vo-trai-dat
+thinking_tool: spectrum
+play: none
+q5: single_choice
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Đích (SK-079): `arrange_board/axis` vỏ mỏng → dày (đáy đại dương sâu → đồng bằng → dãy núi lớn), bậc 3 nếu có số đo [CẦN KIỂM], không có số thì bậc 2; pilot loại (b).
+
+### 14-xuong-toi-loi-trai-dat
+thinking_tool: layer
+play: none
+q5: order_sequence
+q6: true_false
+tier: 2
+capstone: true
+> Hiện tại: khay cũ, câu 5 OS, nên bậc 2; bài cuối chưa ráp hình lớn. Đích (SK-079): `arrange_board/stack` ráp hình lớn từ mặt đất tới tâm (đất · vỏ · manti · nhân ngoài · nhân trong), thẻ lấy từ bài 12–14 và *Bên trong Trái Đất* (bậc 4); pilot loại (b).
+
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-039 bước 1, ngày 11/11/2026. File này là bản kế hoạch chung cho ba người soạn song song (bài 1 đến 5, 6 đến 10, 11 đến 15). Mọi dòng `id:` để trống; phiên chính chạy `ids` cho file này trước, rồi bài 1 tới bài 15 theo thứ tự.

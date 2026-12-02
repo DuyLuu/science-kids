@@ -93,6 +93,44 @@ correction.vi: Cá thở bằng mang, côn trùng thở qua những lỗ thở r
 > [CẦN KIỂM] Côn trùng không có phổi, thở qua lỗ thở và hệ ống khí; ếch trưởng thành thở bằng phổi và qua da; cá, cua, tôm, nòng nọc thở bằng mang (biên tập nhớ).
 note: Ba bài đầu chủ đề dạy phổi của người, nên trẻ dễ coi phổi là cách thở duy nhất, nhất là với con vật nhỏ như kiến, muỗi. Sửa ở bài bốn mới `moi-loai-tho-mot-kieu` (SK-063): ba ý chính, ô Học "Con nào cũng cần ô-xi" (người, chim, cá voi thở bằng phổi; cá, cua, tôm thở bằng mang; ếch, giun đất thở cả qua da; côn trùng thở qua lỗ thở), phần Chơi (ba giỏ Mang, Da ẩm, Lỗ thở nhỏ; SK-079 bỏ nhóm `limit` "Chỉ thở bằng phổi"), và câu q6 gắn key này (Na: "An ant breathes with tiny lungs, just like me." · "Con kiến thở bằng phổi tí hon, giống như mình."; Na chưa đúng). Không trùng key Discoverer nào (kể cả bài lưu kho); khác `fish_do_not_breathe` (cá có thở không) ở chỗ hỏi thở bằng gì. Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI.
 
+## Lộ trình
+
+> SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12". Bài `04-giu-phoi-khoe` lưu kho, không có khối.
+> Đường bậc hiện có: 1 · 1 · 1 · 2. Cảnh báo dự kiến: `topic_play_variety` (một dạng), `topic_format_unused` (`order_sequence`), `topic_last_not_capstone`.
+
+### 01-vi-sao-ta-phai-tho
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 1
+> Chơi: 2 giỏ Biết thở · Không biết thở, 8 thẻ (giỏ bài đầu, bậc 1). Câu 5 SC.
+
+### 02-duong-di-cua-khong-khi
+thinking_tool: sequence
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF, nên bậc 1. Đích (SK-079): `arrange_board/row` lối vào → khí quản → phổi, có mũi tên, không mắt trống (bậc 1); pilot loại (b), chưa có Chơi tới mốc 16/1.
+
+### 03-tho-khi-chay-nhay
+thinking_tool: spectrum
+play: none
+q5: true_false
+q6: true_false
+tier: 1
+> Hiện tại: khay cũ, câu 5 TF, nên bậc 1. Đích (SK-079): `arrange_board/axis` ngồi yên → đi bộ → chạy, thở chậm → nhanh, không số đo (bậc 2); pilot loại (b).
+
+### 04-moi-loai-tho-mot-kieu
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 2
+capstone: true
+> Chơi: 3 giỏ cùng lúc Mang · Da ẩm · Lỗ thở nhỏ, 5 thẻ (giỏ giữa chủ đề, bậc 2); bài cuối chưa ráp hình lớn. Đích bậc 4 (SK-079 lưỡng lự): `arrange_board/table` con vật × cách thở, ếch đánh dấu hai ô, thẻ lấy cả bài 1 (chờ SK-080 đợt 2).
+
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-036, ngày 10/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` (bài một trước, vì bài hai, ba, bốn có câu Khởi động trỏ về bài một).
