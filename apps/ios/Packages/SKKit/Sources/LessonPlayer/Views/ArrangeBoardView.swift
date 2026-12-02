@@ -464,21 +464,28 @@ struct ArrangeCardFace: View {
     let mode: LanguageMode
     let fill: Color?
 
+    static let nameLines = 3
+
     var body: some View {
         let nameRoom: CGFloat = showsName ? 34 : 0
         let picture = max(0, min(size.width, size.height - nameRoom) - 10)
+        // SK-101 nợ: a long name ("Light packed in a small patch") was cut at two lines. The name
+        // now takes up to three lines first (layout priority) and the picture gives up the height,
+        // so the card keeps its size and no word is cut.
         VStack(spacing: 3) {
             ContentPicture(image: card.image, color: nil, size: picture, box: .fillWidth)
-                .frame(height: picture)
+                .frame(minHeight: 0, maxHeight: picture)
                 .clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
             if showsName {
                 Text(verbatim: mode.sentence(card.label))
                     .typography(SortStepMetrics.cardName, fixedBox: true)
                     .foregroundStyle(Tokens.Role.textPrimary)
                     .multilineTextAlignment(.center)
-                    .lineLimit(2)
+                    .lineLimit(Self.nameLines)
                     .minimumScaleFactor(PlayLayout.minimumScale)
+                    .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity)
+                    .layoutPriority(1)
             }
         }
         .padding(5)

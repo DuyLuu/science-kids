@@ -1,6 +1,6 @@
 # Cho Duy · việc cần Duy quyết hoặc tự làm
 
-Cập nhật: 01/12/2026 · PM · Hàng đợi team: [autopilot.md](autopilot.md)
+Cập nhật: 02/12/2026 · PM · Hàng đợi team: [autopilot.md](autopilot.md)
 
 Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, Apple, production) và việc chỉ người làm được (nghe clip, thử máy thật, chuyên môn). Team không đứng chờ các mục này. Trả lời bằng số mục là đủ, ví dụ "1a, 2 theo khuyến nghị".
 
@@ -50,6 +50,7 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 ### 8. Nghe clip tiếng Việt máy đánh dấu
 - `content/.build/tts/vi-asr-flags-explorer.md` (ngoài git): 335 clip Explorer còn cờ, 25 mới xếp đầu. Phần lớn máy nghe sai dấu dù đọc đúng ("lập loè", "vây/vảy", "trâu", "gập", "dương xỉ").
 - Thêm 02/12 (SK-114): "Cá vàng có vảy, không có lông." (*Gọi tên* 02, q4, lựa chọn cá vàng) máy nghe thành "vẫy" ở cả 5 seed.
+- Thêm 02/12 (SK-101, bài mẫu Scientist *Vì sao có mùa?*, báo cáo `content/.audio/report-he-mat-troi-va-trong-luc-04-vi.json`, ngoài git): 7 clip còn cờ sau 5 seed. (1) đoạn 2 "Trái Đất tự quay quanh một đường tưởng tượng gọi là trục…" (ngắt dài 0,94 s); (2) đoạn 3 "Khi bán cầu của em ngả về phía Mặt Trời…"; (3) đoạn 5 "Gần xích đạo, quanh năm Mặt Trời đều lên cao…" (6 lỗi nghe, đoạn này sẽ rút chữ và sinh lại ở SK-102); (4) "Từ vựng"; (5) "Trục nghiêng làm một nửa Trái Đất ngả về phía Mặt Trời."; (6) "Mây dày che nước Úc suốt tháng Bảy" (máy nghe "Úc" thành "út"); (7) "Mây đến rồi đi. Mây không làm cả một nửa Trái Đất lạnh được." (máy nghe "mây" thành "mày").
 - Cộng 26 clip VI của lượt 28–29/11 (`docs/overnight-2026-11-29.md` mục 9) và các lô cũ ở `docs/tasks.md` mục 5.
 - Lựa chọn: (a) Duy nghe 25 clip mới trước; (b) thuê một người đọc tiếng Việt chuẩn nghe cả danh sách (đội ngũ, tốn tiền).
 - **Khuyến nghị:** (a) ngay; (b) trước beta.

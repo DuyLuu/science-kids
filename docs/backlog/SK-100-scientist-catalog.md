@@ -1,6 +1,6 @@
 # SK-100 · Danh mục Scientist 9 chủ đề / 65 bài
 
-Trạng thái: done `e8b2066` (02/12, pm nghiệm thu theo tester: validate 0 lỗi, 65/65 tên khớp, iOS 644/645 với 1 đỏ có sẵn ngoài ticket ở `LessonCoversTests`; còn: #8 chờ Duy `cho-duy.md` 12, ảnh bản đồ Scientist cỡ thật chưa chụp) · Ngày: 2026-12-01 · Phụ trách: content-editor (tên bài EN/VI, `_topic.md` khung), dev (danh mục trong content-cli/schema, test đếm), ios-dev (test đếm, chặng bản đồ Scientist), designer (icon chủ đề), pm (`syllabus.md` mục 5) · Tester: tester
+Trạng thái: done `e8b2066` + SK-100b done `7026a85` (02/12, Duy giữ 2 bài vi sinh vật: Scientist 67, app 228, `lesson_id` 132; commit chung SK-101) · SK-100 lần đầu (02/12, pm nghiệm thu theo tester: validate 0 lỗi, 65/65 tên khớp, iOS 644/645 với 1 đỏ có sẵn ngoài ticket ở `LessonCoversTests`; còn: #8 chờ Duy `cho-duy.md` 12, ảnh bản đồ Scientist cỡ thật chưa chụp) · Ngày: 2026-12-01 · Phụ trách: content-editor (tên bài EN/VI, `_topic.md` khung), dev (danh mục trong content-cli/schema, test đếm), ios-dev (test đếm, chặng bản đồ Scientist), designer (icon chủ đề), pm (`syllabus.md` mục 5) · Tester: tester
 Nguồn: Duy 01/12 (đích "xong hết topics và lessons ở cả 3 category"); `syllabus.md` mục 5 (9 chủ đề, 65 bài, "đề xuất, chờ Duy chốt"); `docs/syllabus-review-2026-11-18.md` mục 4.3 (danh sách bài); SK-062 (mẫu đổi danh mục Discoverer); SK-064 (chặng bản đồ: Scientist 4).
 
 ## Mục tiêu

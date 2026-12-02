@@ -1,6 +1,6 @@
 # SK-101 · Format bài Scientist: đoạn đọc dài, thí nghiệm tại nhà, câu hỏi mở
 
-Trạng thái: todo · Ngày: 2026-12-01 · Phụ trách: pm (spec, dưới) → designer (canvas iPhone + iPad dọc/ngang) · dev (schema, `rules.json › scientist`, content-cli) · tester (vector, luật) · ios-dev (app) · content-editor (TEMPLATE Scientist, bài mẫu) · Tester: tester
+Trạng thái: done `7026a85` (02/12, chung SK-100b; 3 vòng tester; pm nghiệm thu 5/5 tiêu chí: canvas 9 artboard, schema + 17 mã validate, vector 236/236 + Swift 14/14, bài mẫu đi trọn tới Thưởng trên iPhone 16 và iPad Air, không lưu dữ liệu bé tạo. Nợ không chặn: đoạn 5 bài mẫu thiếu ~21 pt khi bật VI trên iPhone → content-editor rút chữ; fixture iOS còn chữ lạc → ios-dev; nhãn thẻ Chơi/Tổng kết iPhone cắt một dòng → ios-dev, designer; ảnh tag fact iPad chưa chụp; VoiceOver, Giảm chuyển động, iPad ngang chưa kiểm máy; `min_app_version` theo chủ đề trước khi publish → dev) · Ngày: 2026-12-01 · Phụ trách: pm (spec, dưới) → designer (canvas iPhone + iPad dọc/ngang) · dev (schema, `rules.json › scientist`, content-cli) · tester (vector, luật) · ios-dev (app) · content-editor (TEMPLATE Scientist, bài mẫu) · Tester: tester
 Nguồn: Duy 01/12 ("xong hết topics và lessons ở cả 3 category"; Scientist cần "đoạn đọc dài hơn, thí nghiệm tại nhà, câu hỏi mở — team tự thiết kế"); `syllabus.md` mục 1, 5; `syllabus-progression.md` (DOK, ngưỡng); `prd.md` (trẻ < 13: không nội dung người dùng tạo, dữ liệu tối thiểu); SK-112 (iPad); SK-080 (`arrange_board`); SK-085 (nhịp quiz).
 
 ## Mục tiêu
@@ -588,3 +588,12 @@ Một lượt mỗi máy, đúng lệnh ở mục "ios-dev vòng 3"; một simul
 - VoiceOver, Giảm chuyển động, Dynamic Type lớn, iPad ngang, giao diện tiếng Việt toàn app (UI test ép `-AppleLanguages (en)`).
 - 41 case vector `key-point-pictures` ngoài 14 case đã chạy, `warmup-selection` (không có harness Swift; đã kiểm bằng `run-reference.mjs` ở vòng 1).
 - Phần vòng 1 (npm test ×3, `check-vectors`/`run-reference`, `validate`, `check-pack`, canvas, rà lưu dữ liệu) không chạy lại ở vòng này; chỉ `packages/content-schema` chạy lại vì dev sinh lại fixture.
+
+## ios-dev 02/12 · trả nợ (sau `7026a85`)
+
+Chưa commit; build chung lượt SK-112 A (`build-for-testing` generic iOS Simulator: `** TEST BUILD SUCCEEDED **`), chưa chạy test.
+- **(a) Fixture iOS còn "lạc":** `apps/ios/TestContent/scientist/fixture-scientist-blocks/01-fixture-scientist-blocks-lesson.json` lấy lại nguyên khối `experiment` từ `packages/content-schema/fixtures/variants/scientist-blocks.json` (dầu ăn: đồ dùng `paper, pencil, oil, apple`, khoá `exp_pred_oil`/`exp_obs_oil`, bước 2, việc người lớn, hình, giải thích); id/slug của bản chép giữ nguyên, ngoài `experiment` không đổi gì. Còn "lạc" ở ví dụ ăn của Khám phá và hình từ `fat` (dev giữ có chủ ý). Kèm sửa `ContentModelTests/ScientistBlocksTests`: mong đợi đồ dùng cũ `["paper", "pencil"]` → `["paper", "pencil", "oil", "apple"]` (test này đọc thẳng fixture của `packages`, sẽ đỏ nếu không sửa). Ảnh icon `Material-oil`, `Material-apple` đã có trong Assets.
+- **(b) Nhãn dài bị cắt (iPhone):** thẻ Ráp hình (`ArrangeCardFace`, `ArrangeBoardView.swift`): tên tối đa 3 dòng (`nameLines`), ưu tiên bố cục cho chữ, ảnh nhường chiều cao (`frame(minHeight: 0, maxHeight:)`), thẻ giữ nguyên cỡ ô, vẫn co tối đa `PlayLayout.minimumScale` 0,85 trước khi cắt. Ý chính Tổng kết (`RecapStep.keyPointCard`): bỏ trần 4 dòng (`RecapMetrics.keyPointLines` xoá), thẻ cao theo chữ, trang đã cuộn trong `PaperFrame(scrolls: true)`. → designer: không cần token mới; nếu muốn ảnh thẻ Ráp hình không co khi tên 3 dòng thì cần cho ô cao hơn (đổi geometry bảng).
+- **(c) Nhãn fact iPad "Em có biết?":** đã có từ vòng trước (`ScientistReadStep.swift:117` truyền `scientist: true` → `lesson.read.fact_tag`), không sửa thêm; chưa có ảnh iPad.
+- **Cho tester:** lượt iPhone 16 trong lệnh của SK-112 "Kết quả ios-dev mục A" (`SK101ScientistUITests`, `SK080ArrangeUITests`, `ContentModelTests/ScientistBlocksTests`); nhìn ảnh `sk101-22-experiment-explain` (không còn "peanut"), `sk101-35-sample-play` (đủ "Light packed in a small patch"), `sk101-38-sample-recap` (ý 2 đủ chữ).
+

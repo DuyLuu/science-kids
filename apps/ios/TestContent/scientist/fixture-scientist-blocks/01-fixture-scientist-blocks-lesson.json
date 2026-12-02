@@ -432,6 +432,22 @@
           "en": "pencil",
           "vi": "bút chì"
         }
+      },
+      {
+        "key": "exp_oil",
+        "material_id": "oil",
+        "label": {
+          "en": "cooking oil",
+          "vi": "dầu ăn"
+        }
+      },
+      {
+        "key": "exp_apple",
+        "material_id": "apple",
+        "label": {
+          "en": "apple",
+          "vi": "quả táo"
+        }
       }
     ],
     "predict": {
@@ -441,17 +457,17 @@
       },
       "options": [
         {
-          "key": "exp_pred_nut",
+          "key": "exp_pred_oil",
           "label": {
-            "en": "A peanut",
-            "vi": "Hạt lạc"
+            "en": "Cooking oil",
+            "vi": "Dầu ăn"
           },
           "image": {
             "alt": {
-              "en": "A peanut",
-              "vi": "Hạt lạc"
+              "en": "Cooking oil",
+              "vi": "Dầu ăn"
             },
-            "brief": "[hình vẽ] Hạt lạc, giấy cắt style E (SK-101)"
+            "brief": "[hình vẽ] Dầu ăn, giấy cắt style E (SK-101)"
           }
         },
         {
@@ -488,19 +504,19 @@
       {
         "key": "exp_s2",
         "text": {
-          "en": "Rub each food on its name.",
-          "vi": "Xoa mỗi món lên tên của nó."
+          "en": "Put a drop of oil and rub the apple on their names.",
+          "vi": "Nhỏ một giọt dầu và xoa táo lên tên của chúng."
         },
         "adult": {
-          "en": "A grown-up cuts the apple.",
-          "vi": "Người lớn cắt táo."
+          "en": "A grown-up cuts the apple and pours the oil.",
+          "vi": "Người lớn cắt táo và rót dầu."
         },
         "image": {
           "alt": {
-            "en": "Rubbing a peanut on paper",
-            "vi": "Xoa hạt lạc lên giấy"
+            "en": "A drop of oil on paper",
+            "vi": "Giọt dầu ăn trên giấy"
           },
-          "brief": "[hình vẽ] Xoa hạt lạc lên giấy, giấy cắt style E (SK-101)"
+          "brief": "[hình vẽ] Giọt dầu ăn trên giấy, giấy cắt style E (SK-101)"
         }
       },
       {
@@ -525,17 +541,17 @@
       },
       "options": [
         {
-          "key": "exp_obs_nut",
+          "key": "exp_obs_oil",
           "label": {
-            "en": "The peanut spot",
-            "vi": "Vết hạt lạc"
+            "en": "The oil spot",
+            "vi": "Vết dầu ăn"
           },
           "image": {
             "alt": {
-              "en": "The peanut spot",
-              "vi": "Vết hạt lạc"
+              "en": "The oil spot",
+              "vi": "Vết dầu ăn"
             },
-            "brief": "[hình vẽ] Vết hạt lạc, giấy cắt style E (SK-101)"
+            "brief": "[hình vẽ] Vết dầu ăn, giấy cắt style E (SK-101)"
           }
         },
         {
@@ -555,8 +571,8 @@
       ]
     },
     "explanation": {
-      "en": "Fat makes paper see-through. Peanuts have fat, so their spot lets light through.",
-      "vi": "Chất béo làm giấy trong hơn. Lạc có chất béo nên vết lạc cho ánh sáng đi qua."
+      "en": "Fat makes paper see-through. Cooking oil is fat, so its spot lets light through.",
+      "vi": "Chất béo làm giấy trong hơn. Dầu ăn là chất béo nên vết dầu cho ánh sáng đi qua."
     }
   },
   "quiz": [

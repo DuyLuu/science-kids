@@ -8,9 +8,10 @@ import UIKit
 
 /// Canvas sizes of Tổng kết with no token (SK-047, `Quiz-Dot1.html`, the `?shot=` id on each line).
 enum RecapMetrics {
-    /// `r-d1-a`: the key point picture (`136`, the 1 : 1 `learn_group` crop), at most 4 lines beside it.
+    /// `r-d1-a`: the key point picture (`136`, the 1 : 1 `learn_group` crop). The text beside it
+    /// has no line cap (SK-101 nợ: a Scientist key point ran past 4 lines and was cut); the card
+    /// grows and the page scrolls in its paper frame.
     static let keyPointPicture: CGFloat = 136
-    static let keyPointLines = 4
     /// `r-x1-a`: Explorer key point cards (`168`, two on top, one under them).
     static let explorerKeyPoint: CGFloat = 168
     /// `r-d2-a`: Na's face with the gỉ đồng arrows of the shake / nod around it (`img/na-shake.svg`,
@@ -409,7 +410,6 @@ struct RecapStep: View {
             VStack(alignment: .leading, spacing: Tokens.Space.s8) {
                 Text(verbatim: mode.sentence(point.text))
                     .typography(Tokens.Typography.itemTitle)
-                    .lineLimit(RecapMetrics.keyPointLines)
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .accessibilityIdentifier("lesson.recap.key_point.\(index + 1)")

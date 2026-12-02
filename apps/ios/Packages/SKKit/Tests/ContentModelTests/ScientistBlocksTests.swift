@@ -34,7 +34,7 @@ import Testing
 
         let experiment = try #require(lesson.experiment)
         #expect(experiment.minutes == 10)
-        #expect(experiment.materials.map(\.materialId) == ["paper", "pencil"])
+        #expect(experiment.materials.map(\.materialId) == ["paper", "pencil", "oil", "apple"], "dev 02/12: peanut out, oil + apple in")
         #expect(experiment.predict.options.count == 2)
         #expect(experiment.steps.count >= 3)
         #expect(experiment.steps[1].adult != nil)
