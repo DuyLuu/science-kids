@@ -36,7 +36,7 @@ vi: Em giải thích được trục Trái Đất nghiêng làm nên các mùa t
 
 ## Khởi động
 
-> Hai câu `true_false`, DOK một, đều `prior_knowledge` vì bài một tới ba của chủ đề chưa có file (chưa có `id` để trỏ). Khi bài ba có `id`, thêm w3 ôn bài ba (trọng lực giữ Trái Đất trên quỹ đạo), `recall_from.kind: lesson`.
+> Ba câu DOK một. w1, w2 `true_false`, `prior_knowledge` (soạn khi bài một tới ba chưa có file). w3 `single_choice` ôn bài ba (tốc độ cộng lực kéo thành quỹ đạo), `recall_from.kind: lesson`, thêm 02/12 (SK-102 lượt 6) khi bài ba đã có `id`; `id` của w3 để trống, dev chạy `ids`.
 > - w1: quỹ đạo gần tròn (Discoverer *Hệ Mặt Trời* bài 2, ô Quỹ đạo). Chuẩn bị bác ý "mùa do khoảng cách" ở q5.
 > - w2: hai nửa Trái Đất trái mùa (cùng bài Discoverer, ô Bắc và nam). Câu khẳng định, đáp án Sai.
 
@@ -90,9 +90,67 @@ feedback_true.vi: Nếu vậy thì tháng Bảy cả nước Úc và Nhật Bả
 > `explanation_correct` đứng một mình được (thẻ ôn "Ý sai → Ý đúng"). Gợi ý khác gợi ý câu q6 của bài Discoverer (bài đó dùng châu Âu).
 > [CẦN KIỂM] Tháng Bảy: Nhật Bản mùa hè, nước Úc mùa đông (tháng Sáu tới tháng Tám).
 
+### w3
+id: b1cf98c5-0d31-405f-8964-35f9386af3fa
+format: single_choice
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh
+prompt.en: Earth races along, and the Sun's gravity pulls it in. What path does Earth take?
+prompt.vi: Trái Đất lao đi rất nhanh, và trọng lực Mặt Trời kéo nó vào. Trái Đất đi theo đường nào?
+image.brief: Dùng lại hình `arrange_sun` ở bài `he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat`.
+image.alt.en: The glowing Sun against a black sky
+image.alt.vi: Mặt Trời rực sáng trên nền trời đen
+hint.en: Remember the ball swinging on a string.
+hint.vi: Em nhớ lại quả bóng buộc dây đang quay vòng nhé.
+explanation_correct.en: Yes. Speed and the Sun's pull together bend Earth's path into an orbit.
+explanation_correct.vi: Đúng rồi. Tốc độ và lực kéo của Mặt Trời cùng uốn đường đi của Trái Đất thành quỹ đạo.
+explanation_wrong.en: The answer is a loop around the Sun. That loop is Earth's orbit.
+explanation_wrong.vi: Đáp án là một vòng quanh Mặt Trời. Vòng ấy là quỹ đạo của Trái Đất.
+> Thêm 02/12 (SK-102, pm chốt lượt 6): ôn bài 3 (tốc độ cộng lực kéo thành quỹ đạo), khoảng một ngày sau. Khác câu q2 bài 3 (hỏi "hai điều gì giữ hành tinh", ở đây hỏi "đường đi ra sao"); bốn hình mượn bốn lựa chọn q2 bài 3, cùng khung lựa chọn. Hình câu hỏi trung tính (Mặt Trời), app ẩn vì mọi lựa chọn có hình.
+
+#### option w3_loop
+correct: true
+label.en: A loop around the Sun
+label.vi: Một vòng quanh Mặt Trời
+image.brief: Dùng lại hình `q2_both` ở bài `he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh`.
+image.alt.en: A planet moving around the Sun on a loop
+image.alt.vi: Hành tinh đi vòng quanh Mặt Trời
+
+#### option w3_into_sun
+correct: false
+feedback.en: Earth also moves sideways very fast, so it keeps missing the Sun.
+feedback.vi: Trái Đất còn lao ngang rất nhanh, nên cứ trượt qua Mặt Trời.
+label.en: Straight into the Sun
+label.vi: Lao thẳng vào Mặt Trời
+image.brief: Dùng lại hình `q2_pull_only` ở bài `he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh`.
+image.alt.en: A planet heading straight into the Sun
+image.alt.vi: Hành tinh lao thẳng vào Mặt Trời
+
+#### option w3_away
+correct: false
+feedback.en: That would happen only with no pull. The Sun's gravity bends the path.
+feedback.vi: Chỉ khi không có lực kéo mới như vậy. Trọng lực Mặt Trời uốn cong đường đi.
+label.en: Straight off into space
+label.vi: Bay thẳng ra ngoài vũ trụ
+image.brief: Dùng lại hình `q2_speed_only` ở bài `he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh`.
+image.alt.en: A planet flying away in a straight line
+image.alt.vi: Hành tinh bay ra xa theo đường thẳng
+
+#### option w3_wind
+correct: false
+feedback.en: Space has almost no air, so no wind can push Earth.
+feedback.vi: Vũ trụ gần như không có không khí, nên không có gió nào đẩy được Trái Đất.
+label.en: Wherever the wind pushes it
+label.vi: Theo hướng gió đẩy
+image.brief: Dùng lại hình `q2_wind` ở bài `he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh`.
+image.alt.en: A planet with swirls of wind and sun rays
+image.alt.vi: Hành tinh giữa những vòng gió và tia nắng
+
 ## Đọc
 
-> Năm đoạn, hai trăm bốn mươi lăm từ EN (đếm tay lại 02/12: bốn mươi hai, năm mươi, bốn mươi chín, năm mươi tư, năm mươi), mỗi đoạn tối đa năm mươi lăm từ, mỗi câu tối đa mười lăm từ. Số ký tự mỗi đoạn (bỏ dấu in đậm): EN tối đa khoảng hai trăm tám mươi ba (đoạn năm), VI tối đa khoảng hai trăm bảy mươi (đoạn hai); trong mức designer đo (EN khoảng hai trăm chín mươi, VI khoảng hai trăm bảy mươi). Mỗi đoạn một ý: câu hỏi mở đầu → trục nghiêng → bán cầu ngả về Mặt Trời (mùa hè) → bán cầu ngả ra xa (mùa đông) → gần xích đạo.
+> Năm đoạn, hai trăm ba mươi tám từ EN (đếm tay lại 02/12 sau khi rút đoạn năm, SK-102: bốn mươi hai, năm mươi, bốn mươi chín, năm mươi tư, bốn mươi ba), mỗi đoạn tối đa năm mươi lăm từ, mỗi câu tối đa mười lăm từ. Số ký tự mỗi đoạn (bỏ dấu in đậm): EN tối đa khoảng hai trăm tám mươi mốt (đoạn bốn; đoạn năm nay khoảng hai trăm bốn mươi sáu), VI tối đa khoảng hai trăm bảy mươi (đoạn hai; đoạn năm nay khoảng hai trăm mười hai); trong mức designer đo (EN khoảng hai trăm chín mươi, VI khoảng hai trăm bảy mươi). Mỗi đoạn một ý: câu hỏi mở đầu → trục nghiêng → bán cầu ngả về Mặt Trời (mùa hè) → bán cầu ngả ra xa (mùa đông) → gần xích đạo.
 > Dừng lại nghĩ sau đoạn ba: bé vừa đọc "Mặt Trời cao thì đất ấm nhanh", đoán điều ngược lại trước khi đọc đoạn bốn. Không chấm (D6).
 > Từ in đậm: season (đoạn một, từ thêm), axis, tilt, hemisphere (đoạn hai), slant (đoạn bốn, từ thêm), equator (đoạn năm). Mỗi từ in đậm một lần, ở lần gặp đầu.
 > Hình: bốn hình giấy cắt style E (đoạn một tới bốn là sơ đồ, ảnh không chụp được) và một ảnh chụp (đoạn năm). Đoạn hai có Trái Đất nhìn từ vũ trụ: theo ngoại lệ sơ đồ của Discoverer #7 (SK-065 Quyết định 3), pm đã nới sang mọi chủ đề Scientist mạch Trái Đất và bầu trời (SK-101 lượt 2 mục d).
@@ -157,12 +215,13 @@ fact.vi: Trái Đất ở gần Mặt Trời nhất vào đầu tháng Một. L�
 > Câu "Days are short too." đứng riêng để không nói "ngày ngắn nên là mùa đông" (ngày ngắn chỉ là một phần lý do).
 
 #### paragraph read_p5
-text.en: Near the **equator**, the Sun is high all year. The light hits directly, so there is no cold winter. Instead, many places there have a rainy season and a dry season. Southern Vietnam and northern Australia are like this. Places far from the equator, like Canada, have four clear seasons.
-text.vi: Gần xích đạo, quanh năm Mặt Trời đều lên cao. Nắng chiếu thẳng nên không có mùa đông lạnh. Thay vào đó, nhiều nơi ở đây có mùa mưa và mùa khô. Miền Nam Việt Nam và miền bắc nước Úc là như vậy. Những nơi xa xích đạo, như Ca-na-đa, có bốn mùa rõ rệt.
+text.en: Near the **equator**, the Sun stays high, so it is warm all year. Many places there have a rainy season and a dry season instead. Southern Vietnam and northern Australia are like this. Far from the equator, places like Canada have four clear seasons.
+text.vi: Gần xích đạo, Mặt Trời luôn lên cao, nên trời ấm quanh năm. Nhiều nơi ở vùng này lại có mùa mưa và mùa khô. Miền Nam Việt Nam và miền bắc nước Úc là như vậy. Xa xích đạo, những nơi như Ca-na-đa có bốn mùa rõ rệt.
 image.brief: [ảnh] Ruộng lúa vùng nhiệt đới ngập nước giữa mùa mưa, mây mưa xám thấp phủ trời, màn mưa ở xa; chụp từ xa; không người làm chủ thể, không nhà làm chủ thể, không biển báo, không chữ. Không cần là Việt Nam (ô nói ý chung, G5). Câu q4 dùng lại cho lựa chọn đúng. Designer đã chọn ảnh 02/12 (ruộng lúa ngập ở Chiang Rai, CC0). Từ khoá tìm ảnh (EN): monsoon rain rice field tropical
 image.alt.en: Rain clouds over flooded rice fields
 image.alt.vi: Mây mưa trên ruộng lúa ngập nước
 > Đoạn năm sửa 02/12 (SK-101 lượt 3): bỏ mệnh đề "so it stays warm, with no cold winter" thành "so there is no cold winter" để đoạn còn khoảng hai trăm tám mươi ba ký tự EN (trước hai trăm chín mươi sáu, tràn khung iPhone khi bật VI). Chữ đoạn chỉ nói "mùa mưa", không nói "mưa rào lớn", nên khớp ảnh ruộng ngập dưới mây mưa.
+> Đoạn năm sửa lần hai 02/12 (SK-102, nợ SK-101: bật VI trên iPhone 16 vẫn thiếu khoảng hai mươi mốt điểm): gộp câu một và hai ("Sun stays high, so it is warm all year"), bỏ câu "The light hits directly" (đoạn ba đã nói nắng thẳng), dời "instead" về cuối câu, rút câu Ca-na-đa. Còn bốn mươi ba từ; khoảng hai trăm bốn mươi sáu ký tự EN và hai trăm mười hai ký tự VI (đếm tay, trước khoảng 283 và 266), dưới đích 250 / 240. Giữ đủ ý: gần xích đạo nắng cao, ấm quanh năm; nhiều nơi có mùa mưa, mùa khô (miền Nam Việt Nam, miền bắc nước Úc); xa xích đạo bốn mùa (Ca-na-đa). Câu q4 (`hint` "how high the Sun gets", `explanation` "stays warm") vẫn khớp. VI "lại có" mang nghĩa "instead".
 > [CẦN KIỂM] (1) Gần xích đạo, Mặt Trời buổi trưa lên cao quanh năm, nhiệt độ ít đổi theo mùa. (2) Nhiều nơi nhiệt đới có mùa mưa và mùa khô (do vành đai mưa dịch theo Mặt Trời; chữ cho trẻ không nói lý do này). (3) Miền Nam Việt Nam: mùa mưa khoảng tháng Năm tới tháng Mười Một, mùa khô khoảng tháng Mười Hai tới tháng Tư. (4) Miền bắc nước Úc (vùng Darwin): mùa mưa khoảng tháng Mười Một tới tháng Tư, mùa khô khoảng tháng Năm tới tháng Mười. (5) Ca-na-đa có bốn mùa rõ. Nguồn (chưa mở): Bureau of Meteorology (Úc), "Climate of Darwin" hoặc trang mùa của người bản địa Top End, http://www.bom.gov.au/climate/ ; Met Office, "What are the tropics?"; nguồn Việt Nam cho mùa mưa Nam Bộ (Trung tâm Dự báo khí tượng thuỷ văn quốc gia). Người duyệt chuyên môn xem có cần nói "gần xích đạo" thay cho "vùng nhiệt đới" không (Darwin ở khoảng mười hai độ nam).
 > Miền Bắc Việt Nam (có mùa đông lạnh) không nhắc, để đoạn không rối; G5 giữ vì miền Nam Việt Nam đứng cạnh nước Úc và Ca-na-đa.
 
@@ -858,16 +917,16 @@ image.alt.vi: Mặt Trời trên biển và băng lúc nửa đêm
 | `exp_pred_*` | Dự đoán, Quan sát (cùng key đuôi) | 2 mỗi ảnh |
 | còn lại | một chỗ | 1 |
 
-- Trong lượt Khởi động cộng Quiz, ảnh hiện: `surface`, `q4_summer`, bốn thẻ q1, bốn lựa chọn q2, năm lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, `read_p2` (q6). Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ từ.
+- Trong lượt Khởi động cộng Quiz, ảnh hiện: `surface`, `q4_summer`, bốn lựa chọn w3 (mượn bốn lựa chọn q2 bài 3, thêm 02/12), bốn thẻ q1, bốn lựa chọn q2, năm lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, `read_p2` (q6). Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ từ.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` ×2 (`prior_knowledge`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, hai `think`, một `fact` ở đoạn bốn, sáu từ in đậm, trong đó `**tilted**{tilt}`), `word_list` (`new_words`, bốn từ core). Chơi: `arrange_board` `row` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt). Thí nghiệm: `home_experiment` (bốn đồ dùng trong thư viện, ba Dự đoán, bốn bước, `adult.*` ở bước hai, ba, ba Quan sát). Quiz: `fill_blank_bank`, `single_choice` ×3 (bốn lựa chọn), `multi_choice` (năm lựa chọn, hai đúng), `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `midnight_sun`.
+- **Block và format:** Khởi động `true_false` ×2 (`prior_knowledge`) + `single_choice` w3 (`recall_from.kind: lesson`, bài 3; thêm 02/12, `id` trống, chạy `ids`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, hai `think`, một `fact` ở đoạn bốn, sáu từ in đậm, trong đó `**tilted**{tilt}`), `word_list` (`new_words`, bốn từ core). Chơi: `arrange_board` `row` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt). Thí nghiệm: `home_experiment` (bốn đồ dùng trong thư viện, ba Dự đoán, bốn bước, `adult.*` ở bước hai, ba, ba Quan sát). Quiz: `fill_blank_bank`, `single_choice` ×3 (bốn lựa chọn), `multi_choice` (năm lựa chọn, hai đúng), `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `midnight_sun`.
 - **Fixture toàn đường:** bài này dùng được làm fixture SK-101 (đủ ba block, có Dừng lại nghĩ, có `fact`, có `{key}`). Build cần `--min-app-version 0.4.0`.
 - **Tham chiếu:** `misconception: seasons_from_distance` (q5), `tilt_brings_closer` (q6) → `_topic.md` (thêm 02/12, `id` trống, chạy `ids` cho `_topic.md` trước bài). Không có `recall_from.lesson`. Ảnh mượn: `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (`surface`), `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam` (`q4_summer`), `he-mat-troi/trai-dat-tu-quay-ngay-va-dem` (`q3_autumn`).
 - **Dùng lại hình của phần tử con mới:** brief "Dùng lại hình `read_p1`", `read_p2`, `read_p5`, `read_think_faster`, `q1`, `exp_pred_*` trỏ tới key của `#### paragraph`, `#### think`, `#### predict` và câu q1. Cần `images search` hiểu các key này (khoá ảnh đầy đủ có thể là `learn.read.read_p1`, `experiment.exp_pred_bigger`…); nếu chưa, dev báo để biên tập đổi cách viết.
 - **Màn Chơi, ví dụ để kiểm:** ô một có sẵn "Tilted axis". Bản đặt sai cho lần kiểm tra một: đổi chỗ `arrange_high` và `arrange_packed` → hai ô đó trả thẻ về kho, ô hai, năm, sáu khoá; bé bấm loa ở `arrange_packed` nghe "Light from high up hits directly. What does that do to its patch?". Lần hai đặt đúng → `messages.done`.
-- **Số từ (đếm tay lại 02/12, máy đếm lại):** năm đoạn 42 · 50 · 49 · 54 · 50 = 245 (150–250); ký tự mỗi đoạn EN tối đa khoảng 283, VI tối đa khoảng 270 (bỏ `**`, `{key}`); `alt.en` mọi hình ≤ 10 từ (sửa bảy chỗ `alt_words_en` 02/12); câu Dừng lại nghĩ 13; lựa chọn tối đa 4; mục tiêu thí nghiệm 6; bước dài nhất 21 (gồm `adult`); giải thích 34; câu hỏi mở 12; câu mẫu 23; ý dài nhất 5. Câu EN dài nhất 15 từ (`feedback` của `q5_farther`).
+- **Số từ (đếm tay lại 02/12, máy đếm lại):** năm đoạn 42 · 50 · 49 · 54 · 43 = 238 (150–250); ký tự mỗi đoạn EN tối đa khoảng 281 (đoạn bốn), VI tối đa khoảng 270 (đoạn hai); đoạn năm khoảng 246 EN, 212 VI sau khi rút (SK-102), ios-dev đo lại trên iPhone 16 bật VI (bỏ `**`, `{key}`); `alt.en` mọi hình ≤ 10 từ (sửa bảy chỗ `alt_words_en` 02/12); câu Dừng lại nghĩ 13; lựa chọn tối đa 4; mục tiêu thí nghiệm 6; bước dài nhất 21 (gồm `adult`); giải thích 34; câu hỏi mở 12; câu mẫu 23; ý dài nhất 5. Câu EN dài nhất 15 từ (`feedback` của `q5_farther`).
 - **Ghép ý chính ở Tổng kết:** `KeyPointPictures.match` chưa đọc `read_passage`. Đề xuất: lấy câu đầu mỗi đoạn làm "nhãn cộng câu chính" để ghép; khi đó ý một ↔ đoạn hai, ý hai ↔ đoạn ba, ý ba ↔ đoạn một (cùng "closer", "sun", "earth"). Cần dev hoặc ios-dev chốt.
 - **Giọng đọc:** VI không chữ số, không ký hiệu; nghe thử "ba mươi xăng-ti-mét", "Ca-na-đa", "bán cầu", "xích đạo". EN nghe thử "hemisphere", "equator", "thirty centimetres". Dấu chấm than ở `fact` đoạn bốn và thẻ thưởng.
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** imaginary, axis, tilted, hemisphere, equator, slant, packed, patch, overhead, Australia, Japan, Canada, Vietnam, torch, centimetres, squared paper, midnight, Pole.

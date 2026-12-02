@@ -302,14 +302,14 @@ Hình gốc ở chủ đề khác (đã có ảnh) ghi "Dùng lại hình `key` 
 | `khung-long/trai-dat-rat-lau-ve-truoc` `t_rex`: bộ xương khủng long bạo chúa trong bảo tàng (thay ảnh bộ xương mèo, rà chữ tester 13/11 N2; designer chép mục gốc) | — | 7 (`explore_backbone`, từ `backbone`) |
 | `ho-hap/vi-sao-ta-phai-tho` `tray_sparrow`: chim sẻ trên cành | — | 2 (q5_sparrow); 3 (q1_sparrow, tray_sparrow, từ `feathers`); 4 (w2); 5 (w1_sparrow); 7 (q1_sparrow, q5_sparrow). Bài 5 q6_sparrow có ảnh riêng (chim sẻ đứng trên gờ, thấy hai chân; designer 12/11) |
 | `ho-hap/vi-sao-ta-phai-tho` `tray_egret`: cò bay trên bãi cỏ | — | 1 (giỏ "Flies", q5_egret); 2 (q5_egret); 3 (tray_egret); 5 (`explore_wings`, từ `wing`, q4_egret); 6 (q5) |
-| `ho-hap/vi-sao-ta-phai-tho` `tray_shrimp`: tôm sống dưới nước | — | 7 (thẻ Chơi `arrange_shrimp`, q1_shrimp, từ `arthropod`) |
+| `ho-hap/vi-sao-ta-phai-tho` `tray_shrimp`: tôm sống dưới nước | — | 7 (q1_shrimp, từ `arthropod`). Thẻ Chơi `arrange_shrimp` bài 7 từ SK-115 (02/12) có ảnh riêng (tôm xanh nhìn ngang trên cát), xem dòng `con-trung-va-con-vat-nhieu-chan/arrange_shrimp` |
 | `ho-hap/vi-sao-ta-phai-tho` `q2_gills`, `q2_fins`: cận mang cá, vây cá | — | 4 (`explore_gills`, từ `gills`); 5 (từ `fin`) |
 | `ho-hap/vi-sao-ta-phai-tho` `w1`: lúa nghiêng theo gió | — | 1 (q2); 2 (q4); 3 (w1); 5 (q4) |
 | `ho-hap/vi-sao-ta-phai-tho` `q3`: sân nhà làng quê (hình vẽ) | — | 1 (q5); 2 (q5); 3 (q4); 4 (q5); 7 (q5); 8 (q5). Chỉ làm hình câu hỏi, không làm lựa chọn |
 | `con-vat-nuoi-trong-nha/w1`: hàng rào tre trước khu vườn | 1 | 2 (q1, q6); 3 (q1); 4 (w1, q3); 5 (q1, q3); 6 (w2); 7 (w1, q1); 8 (w1). Bài 2 q6 dùng hình này từ 12/11 vì không có ảnh mái tóc bạn nhỏ hợp lệ |
 | `con-vat-nuoi-trong-nha/w1_duck`: vịt cỏ trên bờ ao | 1 | 3 (`explore_birds`, giỏ "Bird", từ `bird`); 4 (q1_duck); 5 (q1_wings, q5_duck, thẻ Chơi `arrange_duck`); 6 (tray_duck) |
 | `con-vat-nuoi-trong-nha/explore_animals`: gà mẹ và gà con bới đất | 1 | 1 (từ `animal`); 6 (`explore_food`) |
-| `con-vat-nuoi-trong-nha/explore_pets`: chó vàng nằm trên hiên | 1 | 1 (tray_dog, q5_dog); 5 (q1_dog). Thẻ Chơi `arrange_dog` bài 5 (SK-114) dùng ảnh chó con đứng `lon-len/vat-song-nao-cung-co-vong-doi` `explore_grow` |
+| `con-vat-nuoi-trong-nha/explore_pets`: chó vàng nằm trên hiên | 1 | 1 (tray_dog, q5_dog); 5 (q1_dog). Thẻ Chơi `arrange_dog` bài 5 có ảnh riêng từ SK-115 (02/12), xem dòng `co-the-cac-con-vat/arrange_dog` (tới 02/12 dùng `lon-len/vat-song-nao-cung-co-vong-doi` `explore_grow`) |
 | `con-vat-nuoi-trong-nha/explore_wild`: voọc chà vá chân nâu | 1 | 1 (q2_douc, q6_douc); 2 (w2_douc); 3 (w2). Thẻ thưởng `douc_card` có ảnh voọc riêng (đợt 4) |
 | `con-vat-nuoi-trong-nha/tray_parakeet`: vẹt yến phụng | 1 | 1 (q5_parakeet, từ `pet`); 2 (w2_parakeet) |
 | `con-vat-nuoi-trong-nha/tray_goldfish`: cá vàng trong bể | 1 | 1 (q6_goldfish); 2 (w1, q4_goldfish); 4 (tray_goldfish, q2, q5_goldfish); 5 (w1_goldfish, q2); 8 (w2, q4_goldfish) |
@@ -340,7 +340,10 @@ Hình gốc ở chủ đề khác (đã có ảnh) ghi "Dùng lại hình `key` 
 | `con-vat-an-gi/explore_meat`: cò ngậm cá nhỏ | 6 | 6 (giỏ "Meat-eater", từ `carnivore`) |
 | `con-vat-an-gi/explore_both`: đĩa cơm có rau và cá | 6 | 6 (q4, giỏ "Eats both") |
 | `con-trung-va-con-vat-nhieu-chan/explore_spiders`: nhện trên mạng tơ | 7 | 7 (thẻ Chơi `arrange_spider`, q3); 8 (w1_spider) |
-| `con-trung-va-con-vat-nhieu-chan/q4_spider`: nhện nhỏ trên lá (ảnh mới, đợt 4) | 7 | 7 (lựa chọn q4, từ `spider`) |
+| `con-trung-va-con-vat-nhieu-chan/q4_spider`: nhện cam nhìn nghiêng trên nền xám (ảnh mới SK-115, 02/12; thay nhện trên lá quá nhỏ trong khung 5:2) | 7 | 7 (lựa chọn q4) |
+| `con-trung-va-con-vat-nhieu-chan/vocab.spider`: nhện linh miêu nhỏ trên lá (ảnh đợt 4, trước dùng chung với q4) | 7 | 7 (từ `spider`) |
+| `con-trung-va-con-vat-nhieu-chan/arrange_shrimp`: tôm xanh nhìn ngang trên cát (ảnh mới SK-115, 02/12) | 7 | 7 (thẻ Chơi `arrange_shrimp`) |
+| `co-the-cac-con-vat/arrange_dog`: chó con lông đốm đứng dưới gốc cây (ảnh mới SK-115, 02/12) | 5 | 5 (thẻ Chơi `arrange_dog`) |
 | `con-trung-va-con-vat-nhieu-chan/tray_ant`: kiến trên lá | 7 | 2 (q4_ant); 7 (q1_ant, q6); 8 (w1_ant) |
 | `con-trung-va-con-vat-nhieu-chan/q4_butterfly`: bướm đậu trên hoa (gốc trước SK-114 là thẻ Chơi `tray_butterfly`; từ SK-114 vòng 2 là lựa chọn câu q4) | 7 | chủ đề khác (`lon-len/con-vat-doi-hinh-dang`, `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho`) |
 | `con-trung-va-con-vat-nhieu-chan/explore_crabs`: cua đồng trên bùn | 7 | 7 (q5_crab, từ `crab`); 8 (q1_crab, q3_crab) |

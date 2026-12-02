@@ -324,11 +324,12 @@ feedback.vi: Em đếm chân ở cả hai bên nhé.
 #### card arrange_shrimp
 label.en: Shrimp
 label.vi: Con tôm
-image.brief: Dùng lại hình `tray_shrimp` ở bài `ho-hap/vi-sao-ta-phai-tho`. Cắt vuông lấy cả con tôm, thấy hàng chân dưới thân. Từ khoá tìm ảnh (EN): freshwater shrimp alive underwater side view
+image.brief: [ảnh] Một con tôm cảnh màu xanh sẫm nhìn ngang, đang bò trên nền cát sáng; trọn con từ râu tới đuôi, hàng chân bò sáng màu tách rõ trên nền cát; cắt vuông; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): blue shrimp side view walking on sand
 image.alt.en: A shrimp in water
 image.alt.vi: Con tôm dưới nước
 feedback.en: Count the legs under its body.
 feedback.vi: Em đếm chân dưới thân nó nhé.
+> SK-115 (content-editor 02/12, nháp AI): designer đổi ảnh (ảnh tôm *Hô hấp* chân trong suốt, khó đếm). Nay là hình gốc của chính bài, chỉ dùng ở thẻ này; `q1_shrimp` và từ `arthropod` vẫn dùng `tray_shrimp` *Hô hấp*. `alt` giữ (vẫn đúng).
 > Đã kiểm E2 (kiến thức phổ thông; ghi chú ô "Crabs and shrimps"): tôm thuộc bộ mười chân, có năm đôi chân bò, thêm các chân bơi nhỏ dưới bụng. Nhiều hơn tám chân của nhện, ít hơn cuốn chiếu.
 
 #### card arrange_millipede
@@ -484,11 +485,11 @@ feedback.en: A spider has eight legs and no backbone.
 feedback.vi: Nhện có tám chân và không có xương sống.
 label.en: spider
 label.vi: con nhện
-image.brief: [ảnh] Một con nhện nhỏ đứng trên lá xanh (không phải giữa mạng tơ), nhìn từ trên xuống hoặc nghiêng, thấy rõ cả tám chân; khác ảnh nhện vườn vàng đen của ô "Spiders" (khác loài thì tốt); không chụp quá cận, không thấy răng nanh, không phải nhện lông lá to; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): small spider on green leaf eight legs
-image.alt.en: A spider on a leaf
-image.alt.vi: Con nhện trên lá
-> SK-077 phần C (đợt 4): ảnh mới, brief mới cho designer. Dùng ở câu này và từ `spider`. SK-114 vòng 2: khoá giữ, nay là lựa chọn khung 5:2 (trước là thẻ thứ tự 1:1); mục `vocab.spider` đã có crop riêng.
-> `alt` ba lựa chọn tả đồng đều (tên con vật, chỗ đứng), không nói xương. Bỏ thẻ `q4_millipede` (designer: mục `arrange.arrange_millipede` đang `same_as` `q4.q4_millipede`; chép mục sang `arrange_millipede` trước khi bỏ).
+image.brief: [ảnh] Một con nhện màu cam chụp nghiêng trên nền xám trơn, thân chiếm khoảng một phần ba bề ngang khung 5:2, tám chân dài nổi rõ; khác loài, khác nền với nhện vườn của ô "Spiders"; không nanh to, không lông lá, không tay người, không chữ. Từ khoá tìm ảnh (EN): orange spider lateral view plain background
+image.alt.en: An orange spider
+image.alt.vi: Con nhện màu cam
+> SK-077 phần C (đợt 4): ảnh nhện thứ hai, khác ảnh ô Học. SK-114 vòng 2: khoá giữ, nay là lựa chọn khung 5:2. SK-115 (02/12): designer đổi ảnh vì nhện trên lá quá nhỏ trong khung 5:2; `alt` đổi theo ảnh mới. Ảnh này **chỉ dùng ở câu q4**; từ `spider` giữ ảnh nhện linh miêu trên lá cũ (mục `vocab.spider` riêng).
+> `alt` ba lựa chọn tả đồng đều (tên con vật và điều thấy được), không nói xương. Bỏ thẻ `q4_millipede` (designer: mục `arrange.arrange_millipede` đang `same_as` `q4.q4_millipede`; chép mục sang `arrange_millipede` trước khi bỏ).
 
 ### q5
 id: 53678001-d5e5-4e39-bdfe-b69c813ca4c1
@@ -592,10 +593,10 @@ term.en: spider
 term.vi: con nhện
 example.en: A spider has eight legs.
 example.vi: Con nhện có tám chân.
-image.brief: Dùng lại hình `q4_spider`. Từ khoá tìm ảnh (EN): small spider on green leaf eight legs
+image.brief: [ảnh] Một con nhện linh miêu nhỏ màu nhạt đứng trên lá xanh, thấy rõ tám chân, crop 2:1; khác ảnh nhện vườn của ô "Spiders"; không nanh to, không tay người, không chữ. Từ khoá tìm ảnh (EN): small spider on green leaf eight legs
 image.alt.en: A spider on a leaf
 image.alt.vi: Con nhện trên lá
-> SK-077 phần C (đợt 4): dùng ảnh nhện thứ hai của câu q4 (ảnh nhện ô Học đã đủ ba chỗ: ô Học, thẻ Chơi, câu q3).
+> SK-077 phần C (đợt 4): ảnh nhện thứ hai (ảnh nhện ô Học đã đủ ba chỗ: ô Học, thẻ Chơi, câu q3). SK-115 (02/12): câu q4 đổi sang ảnh nhện cam; từ này giữ ảnh nhện linh miêu trên lá (đã chọn ở `vocab.spider`), nên brief thôi "Dùng lại hình `q4_spider`".
 
 ### crab
 id: 10b07f2e-4ab9-4354-8834-24abf507bfb9
@@ -646,8 +647,9 @@ image.alt.vi: Đàn kiến vàng làm tổ bằng lá
 - **Dùng lại:** *Hô hấp* (`tray_sparrow`, `tray_egret`, `tray_shrimp`, `q3`), *Khủng long* (`t_rex` cho ô Xương sống và từ `backbone`, chép mục gốc; `w3_lizard`, `q4_frog`), bài 1 (`w1`), bài 2 (`explore_fur`, `q5_bat` dơi đang bay; trước SK-114 vòng 3 ghi nhầm `tray_bat`), bài 4 (`explore_fish`, `q1`).
 - **q4 (`single_choice`, từ SK-114 vòng 2, 01/12), không ảnh mới:** ba lựa chọn khung 5:2, con vật cùng cỡ trong khung: `q4_frog` (ếch đồng nhìn thẳng, chép mục `q4_frog` *Khủng long* như câu w3), `q4_butterfly` (bướm trên hoa, khoá giữ, crop 1:1 → 5:2), `q4_spider` (nhện trên lá, khoá giữ, crop 1:1 → 5:2). Designer: thêm `q4.q4_frog`; đổi crop `q4.q4_butterfly`, `q4.q4_spider`; bỏ `q4.q4_millipede`. **Hai việc trước khi đổi:** (1) `q4.q4_butterfly` là gốc `same_as` của sáu mục ở bài khác, đang dùng crop 1:1: tách crop 1:1 ra (chép mục vào các chỗ đó hoặc giữ một mục gốc 1:1 khác); (2) `arrange.arrange_millipede` đang `same_as` `q4.q4_millipede`: chép mục sang trước khi bỏ.
 - *(Lịch sử)* q4 `order_sequence` (tới 01/12): bướm, nhện (ảnh thứ hai), cuốn chiếu cắt cùng cỡ trong khung.
-- **Ảnh mới (đợt 4), một ảnh:** nhện nhỏ trên lá, thấy rõ tám chân, khác ảnh nhện vườn của ô "Spiders" (thẻ q4 và từ `spider`; brief ở thẻ `q4_spider`). Cùng luật "không gây sợ" như ảnh nhện cũ.
-- **Chơi `arrange_board` `axis` (SK-114 F1, 01/12), không ảnh mới:** bốn thẻ crop vuông 1:1 (khung `arrange_card`), toàn ảnh chụp, con vật chiếm cùng một phần khung, **thấy chân đếm được** (bé đếm chân để đặt): `tray_ant` (kiến, sáu chân), `arrange_spider` (nhện vườn `explore_spiders`, tám chân), `arrange_shrimp` (tôm `tray_shrimp` của *Hô hấp*, hàng chân dưới thân), `arrange_millipede` (cuốn chiếu `explore_millipedes`, hàng chân dày). Designer: chuyển `tray.tray_ant` → `arrange.tray_ant`, `tray.tray_butterfly` → `q4.q4_butterfly` (cùng ảnh); thêm `arrange.arrange_spider`, `arrange.arrange_shrimp`, `arrange.arrange_millipede` (dùng lại ảnh có sẵn, crop vuông); bỏ `tray.tray_six`, `tray.tray_more`, `tray.tray_spider`, `tray.tray_shrimp`. Ảnh tôm cắt vuông không thấy chân thì báo content-editor (phương án: đổi thẻ ba sang cua, khi đó bớt từ `crab` sang ảnh khác cho đủ luật ba chỗ).
+- **Ảnh mới (đợt 4), một ảnh:** nhện nhỏ trên lá, thấy rõ tám chân, khác ảnh nhện vườn của ô "Spiders". Cùng luật "không gây sợ" như ảnh nhện cũ. Từ SK-115 (02/12) ảnh này chỉ còn ở từ `spider`.
+- **Ảnh mới SK-115 (designer 02/12), hai ảnh:** nhện cam nhìn nghiêng trên nền xám (lựa chọn `q4_spider`, khung 5:2); tôm xanh nhìn ngang trên cát (thẻ Chơi `arrange_shrimp`, thay ảnh tôm *Hô hấp*).
+- **Chơi `arrange_board` `axis` (SK-114 F1, 01/12), không ảnh mới:** bốn thẻ crop vuông 1:1 (khung `arrange_card`), toàn ảnh chụp, con vật chiếm cùng một phần khung, **thấy chân đếm được** (bé đếm chân để đặt): `tray_ant` (kiến, sáu chân), `arrange_spider` (nhện vườn `explore_spiders`, tám chân), `arrange_shrimp` (tôm, hàng chân dưới thân; tới SK-115 là `tray_shrimp` của *Hô hấp*, từ 02/12 là ảnh tôm xanh riêng của bài), `arrange_millipede` (cuốn chiếu `explore_millipedes`, hàng chân dày). Designer: chuyển `tray.tray_ant` → `arrange.tray_ant`, `tray.tray_butterfly` → `q4.q4_butterfly` (cùng ảnh); thêm `arrange.arrange_spider`, `arrange.arrange_shrimp`, `arrange.arrange_millipede` (dùng lại ảnh có sẵn, crop vuông); bỏ `tray.tray_six`, `tray.tray_more`, `tray.tray_spider`, `tray.tray_shrimp`. Ảnh tôm cắt vuông không thấy chân thì báo content-editor (phương án: đổi thẻ ba sang cua, khi đó bớt từ `crab` sang ảnh khác cho đủ luật ba chỗ).
 - *(Lịch sử)* Màn giỏ SK-071 đợt 4 (27/11 tới 01/12): giỏ "Six legs" là châu chấu (thẻ: kiến, bướm), giỏ "More than six legs" là cuốn chiếu (thẻ: nhện, tôm).
 - **Màu** (rà chữ tester 13/11 N1): Học: xương sống `do_son`, côn trùng `vang_hoe`, nhện `nau_dat`, cua và tôm `cham`, rất nhiều chân `gi_dong`. Bảng ráp hình không có màu nhóm (app lo).
 - **Số chỗ dùng mỗi ảnh trong bài** (cập nhật SK-114, 01/12; chốt sau `images check`):
@@ -659,9 +661,11 @@ image.alt.vi: Đàn kiến vàng làm tổ bằng lá
   | `explore_insects` châu chấu | ô Học, từ `insect` | 2 | 0 |
   | `explore_millipedes` cuốn chiếu | ô Học, thẻ Chơi `arrange_millipede` | 2 | 0 |
   | `explore_crabs` cua | ô Học, q5_crab, từ `crab` | 3 | 1 |
-  | `tray_shrimp` tôm (*Hô hấp*) | thẻ Chơi `arrange_shrimp`, q1_shrimp, từ `arthropod` | 3 | 1 |
+  | `tray_shrimp` tôm (*Hô hấp*) | q1_shrimp, từ `arthropod` | 2 | 1 |
+  | ảnh mới `arrange_shrimp` tôm xanh nhìn ngang (SK-115) | thẻ Chơi `arrange_shrimp` | 1 | 0 |
   | `q4_butterfly` bướm (gốc từ SK-114) | q4_butterfly | 1 | 1 |
-  | ảnh mới `q4_spider` nhện trên lá | thẻ q4, từ `spider` | 2 | 1 |
+  | `q4_spider` nhện cam (ảnh mới SK-115) | lựa chọn q4 | 1 | 1 |
+  | `vocab.spider` nhện linh miêu trên lá (ảnh đợt 4) | từ `spider` | 1 | 0 |
   | `t_rex` bộ xương | ô Học "Backbone", từ `backbone` | 2 | 0 |
   | `tray_sparrow` chim sẻ | q1_sparrow | 1 | 1 |
   | `q4_frog` ếch | w3, q4_frog | 2 | 2 (w3 "ếch đẻ trứng dưới nước"; q4 "có xương sống") |

@@ -1,0 +1,368 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "q1_axis",
+      "lesson": "he-mat-troi-va-trong-luc/vi-sao-co-mua"
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jupiter_by_Cassini-Huygens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jupiter by Cassini-Huygens",
+      "author": "NASA/JPL/University of Arizona",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.86
+      },
+      "note": "SK-102 (designer 02/12 lượt 6): mục chép từ Discoverer he-mat-troi/cac-hanh-tinh-da tray.tray_jupiter (same_as không sang nhóm tuổi khác); đã xem lại ảnh như ảnh mới. Cassini (NASA/JPL/University of Arizona, PIA02873), màu thật, Vết Đỏ Lớn thấy rõ, PD. Chấm đen nhỏ là bóng mặt trăng Europa, không che quả cầu. Cắt 1,23:1."
+    },
+    "w3": {
+      "same_as": "q3",
+      "lesson": "he-mat-troi-va-trong-luc/to-va-xa-co-nao"
+    },
+    "w3.w3_football": {
+      "same_as": "q2",
+      "lesson": "he-mat-troi-va-trong-luc/to-va-xa-co-nao"
+    },
+    "w3.w3_lime": {
+      "same_as": "q2_lime",
+      "lesson": "he-mat-troi-va-trong-luc/to-va-xa-co-nao"
+    },
+    "w3.w3_grape": {
+      "same_as": "q2_grape",
+      "lesson": "he-mat-troi-va-trong-luc/to-va-xa-co-nao"
+    },
+    "w3.w3_rice": {
+      "same_as": "q2_rice",
+      "lesson": "he-mat-troi-va-trong-luc/to-va-xa-co-nao"
+    },
+    "learn.read.read_p1": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "e8f97a4d-5b42-4969-b744-191b0b92205d",
+      "source_url": "https://www.flickr.com/photos/51207680@N04/51814354224",
+      "file_url": "https://live.staticflickr.com/65535/51814354224_40bb7b51fe_b.jpg",
+      "title": "Into the vortex",
+      "author": "European Southern Observatory",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-102 (designer 02/12 lượt 6): vệt sao phơi sáng lâu xoay quanh một điểm trên trời đêm, đồi tối bên dưới; không người, không nhà."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A model with Earth in the middle of everything",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Mars making a loop across the night sky",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter-and-its-moons-amateur.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Jupiter-and-its-moons-amateur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jupiter and its moons through a small telescope",
+      "author": "user:salamander724",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Jupiter-and-its-moons-amateur.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.27,
+        "width": 1,
+        "height": 0.555
+      },
+      "note": "SK-102 (designer 02/12 lượt 6): ảnh nghiệp dư qua kính nhỏ, tác giả để phạm vi công cộng: Sao Mộc là đĩa sáng, các mặt trăng là chấm nhỏ; cắt 1,8:1 (vừa đoạn đọc 3:2 và câu hỏi mở 5:2), giữ Sao Mộc và các mặt trăng."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dark_side_of_the_Moon.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Dark_side_of_the_Moon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Moon passing in front of Earth, seen by DSCOVR",
+      "author": "NASA/EPIC",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dark_side_of_the_Moon.png",
+      "crop": {
+        "left": 0,
+        "top": 0.035,
+        "width": 1,
+        "height": 0.93
+      },
+      "note": "SK-102 (designer 02/12 lượt 6): ảnh NASA/EPIC (tàu DSCOVR, phạm vi công cộng) 16/7/2015: Mặt Trăng đi ngang trước Trái Đất; mặt Trái Đất là Thái Bình Dương và một phần Bắc Mỹ, không thấy Đông Nam Á/Biển Đông (đã phóng to kiểm)."
+    },
+    "learn.read.read_think_moons": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.learn.read.read_think_moons.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped planet with four tiny dots beside it",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "learn.read.read_think_stars": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.learn.read.read_think_stars.jpg",
+        "method": "drawn"
+      },
+      "title": "Stars on rings all around Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "learn.read.read_think_nothing": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.learn.read.read_think_nothing.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty circle of dark sky",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "arrange.arrange_watch": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.arrange.arrange_watch.jpg",
+        "method": "drawn"
+      },
+      "title": "Bright planets in the night sky over hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "arrange.arrange_change": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.arrange.arrange_change.jpg",
+        "method": "drawn"
+      },
+      "title": "A model with the Sun in the middle",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "arrange.arrange_test": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.arrange.arrange_test.jpg",
+        "method": "drawn"
+      },
+      "title": "A telescope on a stand under the stars",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "arrange.arrange_model": {
+      "same_as": "learn.read.read_p2"
+    },
+    "arrange.arrange_evidence": {
+      "same_as": "learn.read.read_think_moons"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark night sky over low hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q1": {
+      "same_as": "arrange.arrange_watch"
+    },
+    "q1.q1_evidence": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q1.q1_evidence.jpg",
+        "method": "drawn"
+      },
+      "title": "Four nights of a planet with moons moving around it",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q1.q1_model": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q1.q1_model.jpg",
+        "method": "drawn"
+      },
+      "title": "A table model with small balls on rings",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q1.q1_telescope": {
+      "same_as": "arrange.arrange_test"
+    },
+    "q1.q1_theory": {
+      "same_as": "arrange.arrange_change"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_sun_middle": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q2.q2_sun_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun in the middle of planet paths",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q2.q2_gravity": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q2.q2_gravity.jpg",
+        "method": "drawn"
+      },
+      "title": "An apple falling, with the Moon in the sky",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q2.q2_earth_middle": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q2.q2_earth_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth in the middle, with the Sun going around",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q2.q2_jupiter_moons": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q2.q2_jupiter_moons.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped planet with four moons going around it",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q3": {
+      "same_as": "arrange.arrange_watch"
+    },
+    "q3.q3_sun_moves": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q3.q3_sun_moves.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun at five places along a curve in the sky",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q3.q3_telescope": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q3.q3_telescope.jpg",
+        "method": "drawn"
+      },
+      "title": "A small telescope on a table by a window",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q3.q3_jupiter": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q3.q3_jupiter.jpg",
+        "method": "drawn"
+      },
+      "title": "Four small moons going around Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q3.q3_middle": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q3.q3_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth alone in the middle of the stars",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "Venus as a crescent, a half and nearly round",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q4.q4_around_sun": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q4.q4_around_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "Venus at four places on a path around the Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q4.q4_own_light": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q4.q4_own_light.jpg",
+        "method": "drawn"
+      },
+      "title": "Venus glowing all over",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q4.q4_bigger": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q4.q4_bigger.jpg",
+        "method": "drawn"
+      },
+      "title": "A huge Venus beside a small Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q4.q4_star": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q4.q4_star.jpg",
+        "method": "drawn"
+      },
+      "title": "One very bright dot low in the evening sky",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_think_nothing"
+    },
+    "q5.q5_jupiter": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q5.q5_jupiter.jpg",
+        "method": "drawn"
+      },
+      "title": "Four moons on a path around a striped planet",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q5.q5_sunrise": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q5.q5_sunrise.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun coming up behind the hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q5.q5_stars": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q5.q5_stars.jpg",
+        "method": "drawn"
+      },
+      "title": "Curved star trails over dark hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q5.q5_moon": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q5.q5_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "The Moon on a path around Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "q6": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-troi-o-giua.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun low over the hills in the evening",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai7.mjs"
+    },
+    "open_response.open": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.evidence": {
+      "same_as": "q1.q1_evidence"
+    },
+    "vocab.model": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.telescope": {
+      "same_as": "arrange.arrange_test"
+    },
+    "vocab.theory": {
+      "same_as": "arrange.arrange_change"
+    },
+    "reward.ganymede": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ganymede_g1_true-edit.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ganymede_g1_true-edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ganymede, a moon of Jupiter",
+      "author": "NASA/JPL",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ganymede_g1_true-edit.jpg",
+      "note": "SK-102 (designer 02/12 lượt 6): Ganymede chụp từ tàu Galileo, NASA/JPL (PIA00716), phạm vi công cộng."
+    }
+  }
+}

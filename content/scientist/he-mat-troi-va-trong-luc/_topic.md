@@ -25,9 +25,9 @@ vi: Hệ Mặt Trời và trọng lực
 > Tên theo `syllabus.md` mục 5, Scientist #1. `id` để trống: phiên chính gắn khi chạy `ids` sau khi dev dựng danh mục (SK-100).
 
 ## Câu hỏi lớn
-en: What keeps Earth, the Moon and the planets moving the way they do?
-vi: Điều gì giữ Trái Đất, Mặt Trăng và các hành tinh chuyển động như vậy?
-> Nháp, mười ba từ. Người soạn chủ đề (SK-102 trở đi) được sửa.
+en: How do gravity and the Sun shape Earth and its neighbours?
+vi: Trọng lực và Mặt Trời làm nên Trái Đất và các hàng xóm của nó thế nào?
+> Nháp, mười từ. Đổi 02/12 (SK-102, pm chốt lượt 6): câu cũ "What keeps Earth, the Moon and the planets moving the way they do?" chỉ hợp bài 2, 3, 5; câu mới phủ cả bài 6–8 (cỡ và khoảng cách, các ý tưởng, sự sống trên Sao Hoả).
 
 ## Misconceptions
 
@@ -51,6 +51,86 @@ correction.vi: Nghiêng đi chỉ đưa nửa của mình lại gần thêm mộ
 > [CẦN KIỂM] Khoảng dời tối đa vài nghìn ki-lô-mét so với khoảng một trăm năm mươi triệu ki-lô-mét. Ý sai này hay gặp sau khi trẻ vừa học "trục nghiêng": trẻ giữ ý "gần thì nóng" và gắn nó vào trục nghiêng. Nguồn đỡ một phần (chưa mở): các bài về ý sai mùa trong giáo dục khoa học (ví dụ Philips 1991, The Science Teacher); người duyệt chuyên môn xem.
 note: Ý sai mức Scientist, chỉ xuất hiện khi bé đã biết trục nghiêng. Sửa ở bài 4 (câu q6 lời Na; câu hỏi mở). Thêm 02/12 cho SK-101, nháp AI.
 
+### looks_flat_is_flat
+id: e45c8db1-e9c2-4ad2-ab59-e4283d3299ca
+statement.en: The ground looks flat wherever I go, so Earth must be flat.
+statement.vi: Đi đâu mặt đất cũng trông phẳng, nên Trái Đất phải phẳng.
+correction.en: Earth is so huge that the small part near you looks flat. Ships, eclipse shadows and the stars show that it is a sphere.
+correction.vi: Trái Đất rất lớn, nên phần nhỏ gần em trông phẳng. Con tàu, bóng khi nguyệt thực và các vì sao cho thấy Trái Đất là quả cầu.
+note: Bài 1 (câu q6 lời Na; đoạn một nêu, đoạn năm bác). Discoverer *Hệ Mặt Trời* bài 1 đã nói "to tới mức trông phẳng"; ở đây bé phải dùng bằng chứng. Thêm 02/12 cho SK-102, nháp AI.
+
+### heavy_falls_faster
+id: b7fd9e44-32e0-4281-bbb9-ec3d2bd4645c
+statement.en: Heavy things always fall faster than light things.
+statement.vi: Vật nặng bao giờ cũng rơi nhanh hơn vật nhẹ.
+correction.en: Gravity speeds up heavy and light things in the same way. Only air makes light, flat things fall more slowly.
+correction.vi: Trọng lực làm vật nặng và vật nhẹ rơi nhanh dần như nhau. Chỉ không khí làm vật nhẹ, dẹt rơi chậm hơn.
+> [CẦN KIỂM] Bỏ qua sức cản không khí, mọi vật rơi với cùng gia tốc. Nguồn (chưa mở): NASA Glenn Research Center, "Free Falling Object", https://www.grc.nasa.gov/www/k-12/airplane/ffall.html ; NASA NSSDCA, "The Apollo 15 Hammer-Feather Drop". Ý sai rất phổ biến ở trẻ và người lớn.
+note: Bài 2 (đoạn bốn nêu và bác, thí nghiệm "Cuộc đua rơi", câu q5 búa và lông chim trên Mặt Trăng). Bài 3 câu q5 dùng lại ở dạng "hành tinh nhẹ thì chạy nhanh hơn". Thêm 02/12 cho SK-102, nháp AI.
+
+### no_gravity_in_space
+id: e650789f-789a-478c-803b-494a1c8b945e
+statement.en: Astronauts float because there is no gravity in space.
+statement.vi: Phi hành gia lơ lửng vì ngoài vũ trụ không có trọng lực.
+correction.en: Gravity reaches far into space and holds the Moon near Earth. Astronauts float because they and their station are falling around Earth together.
+correction.vi: Trọng lực vươn rất xa vào vũ trụ và giữ Mặt Trăng ở gần Trái Đất. Phi hành gia lơ lửng vì họ cùng trạm đang rơi vòng quanh Trái Đất.
+> [CẦN KIỂM] Ở độ cao trạm vũ trụ quốc tế (khoảng bốn trăm ki-lô-mét), trọng lực còn khoảng chín mươi phần trăm. Nguồn (chưa mở): NASA, "What Is Microgravity?" (NASA Knows!).
+note: Bài 2 (đoạn năm bác, câu q6 lời Na). Bài 3 đi tiếp: rơi vòng quanh là quỹ đạo. Thêm 02/12 cho SK-102, nháp AI.
+
+### gravity_one_way
+id: 248e1fd6-aea2-47a9-8058-48701f098ea9
+statement.en: The Sun pulls on Earth, but Earth does not pull on the Sun.
+statement.vi: Mặt Trời kéo Trái Đất, nhưng Trái Đất không kéo Mặt Trời.
+correction.en: Earth pulls on the Sun too, as hard as the Sun pulls on Earth. The Sun has so much more mass that it hardly moves.
+correction.vi: Trái Đất cũng kéo Mặt Trời, mạnh đúng bằng Mặt Trời kéo Trái Đất. Mặt Trời có khối lượng lớn hơn rất nhiều nên gần như không nhúc nhích.
+> [CẦN KIỂM] Hai lực hút bằng nhau về độ lớn (định luật ba Niu-tơn). Nguồn (chưa mở): NASA Space Place, "What Is Gravity?"; NASA Science, "Orbits and Kepler's Laws". Bài 3 chữ cho trẻ chỉ nói "Earth pulls on the Sun too", không nói "bằng nhau"; correction nói bằng nhau cho người lớn đọc.
+note: Bài 3 (đoạn bốn bác, câu q6 lời Na), dựa trên bài 2 (mọi vật có khối lượng đều kéo). Bài 5 (thuỷ triều: Trái Đất kéo Mặt Trăng, Mặt Trăng kéo lại nước biển) có thể dùng lại. Thêm 02/12 cho SK-102, nháp AI.
+
+### one_high_tide_a_day
+id: 280b932b-5b8d-43cb-9f21-4bb467741c55
+statement.en: The Moon pulls only the side of Earth facing it, so there is one high tide a day.
+statement.vi: Mặt Trăng chỉ kéo phía Trái Đất hướng về nó, nên mỗi ngày chỉ có một lần triều lên.
+correction.en: The Moon pulls the near side hardest and the far side least, so the ocean bulges on both sides. Earth spins through both bulges, so most coasts get two high tides a day.
+correction.vi: Mặt Trăng kéo phía gần mạnh nhất, phía xa yếu nhất, nên nước biển phồng lên ở cả hai phía. Trái Đất quay qua cả hai khối nước phồng, nên phần lớn bờ biển có hai lần triều lên mỗi ngày.
+> [CẦN KIỂM] Mô hình thuỷ triều cân bằng; vài nơi chỉ có một lần triều lên mỗi ngày do hình dạng biển (miền bắc Việt Nam, một phần vịnh Mê-hi-cô). Nguồn (chưa mở): NOAA Ocean Service, "Tides and Water Levels", https://oceanservice.noaa.gov/education/tutorial_tides/ .
+note: Bài 5 (đoạn hai, ba bác; câu q6 lời Na). Discoverer *Đại dương* bài 3 cố ý không nói số lần triều và phía bên kia Trái Đất, nên đây là chỗ đầu tiên bé gặp ý này. Thêm 02/12 cho SK-102, nháp AI.
+
+### sun_no_tides
+id: 92e987de-75e3-4dc4-b611-4b059441c092
+statement.en: Only the Moon makes tides. The Sun is too far away to matter.
+statement.vi: Chỉ Mặt Trăng làm ra thuỷ triều. Mặt Trời ở xa quá nên không ảnh hưởng.
+correction.en: The Sun makes tides too, about half as big as the Moon's. When the Sun and Moon line up, their tides add up to big spring tides.
+correction.vi: Mặt Trời cũng tạo ra thuỷ triều, cỡ một nửa thuỷ triều do Mặt Trăng. Khi Mặt Trời và Mặt Trăng thẳng hàng, hai con triều cộng lại thành triều cường.
+> [CẦN KIỂM] Lực thuỷ triều của Mặt Trời khoảng bốn mươi sáu phần trăm của Mặt Trăng. Lưu ý cho người duyệt: lực **hút** của Mặt Trời lên Trái Đất lớn hơn Mặt Trăng rất nhiều; chỉ lực **thuỷ triều** (chênh lệch lực giữa hai phía Trái Đất) là nhỏ hơn. Nguồn (chưa mở): NOAA, "What is a spring tide?", https://oceanservice.noaa.gov/facts/springtide.html .
+note: Bài 5 (đoạn bốn bác; câu q5, lựa chọn "Only the Moon matters"). Thêm 02/12 cho SK-102, nháp AI.
+
+### planets_close_together
+id: 994343a6-16e2-459a-adbc-bcc79264b7bb
+statement.en: The planets are close together, like in pictures of the Solar System.
+statement.vi: Các hành tinh ở gần nhau, như trong hình vẽ Hệ Mặt Trời.
+correction.en: Pictures squeeze the planets together to fit a page. In a true scale model, the gaps are huge and space is mostly empty.
+correction.vi: Hình vẽ ép các hành tinh lại gần cho vừa trang giấy. Trong mô hình đúng tỉ lệ, khoảng cách rất lớn và vũ trụ phần lớn là khoảng trống.
+> [CẦN KIỂM] Trái Đất hai mi-li-mét thì Mặt Trời cách khoảng hai mươi ba phẩy năm mét, Sao Mộc cách Mặt Trời khoảng một trăm hai mươi hai mét. Nguồn (chưa mở): NASA, "Planetary Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/ .
+note: Bài 6 (đoạn năm bác; thí nghiệm mô hình tỉ lệ; câu q6 lời Na). Ý sai do chính hình trong sách tạo ra. Thêm 02/12 cho SK-102, nháp AI.
+
+### sun_circles_earth
+id: a9056c5a-f789-407d-bab6-532383f8480a
+statement.en: The Sun moves across the sky, so the Sun goes around Earth.
+statement.vi: Mặt Trời đi ngang bầu trời, nên Mặt Trời quay quanh Trái Đất.
+correction.en: The Sun only seems to move because Earth spins. Earth goes around the Sun once a year.
+correction.vi: Mặt Trời chỉ trông như di chuyển vì Trái Đất tự quay. Trái Đất đi quanh Mặt Trời mỗi năm một vòng.
+> Ý sai có tên trong ứng viên của SK-100 (dòng `>` đầu mục này). Discoverer *Hệ Mặt Trời* bài 1, 2 đã dạy Trái Đất tự quay và đi quanh Mặt Trời; ở đây bé phải dùng bằng chứng để bác.
+note: Bài 7 (đoạn một nêu vì sao người xưa nghĩ vậy, đoạn bốn đưa bằng chứng, câu q6 lời Na). Thêm 02/12 cho SK-102, nháp AI.
+
+### mars_no_water
+id: d1aaf952-e3a7-4e7d-8429-ac2f99e2778a
+statement.en: Mars is a dry desert, so there is no water on Mars at all.
+statement.vi: Sao Hoả là sa mạc khô, nên trên Sao Hoả không có chút nước nào.
+correction.en: Mars has lots of water, but most of it is frozen, in ice caps and under the ground. Long ago, Mars had liquid water.
+correction.vi: Sao Hoả có nhiều nước, nhưng phần lớn đã đóng băng, ở các chỏm băng và dưới lòng đất. Từ rất lâu trước đây, Sao Hoả từng có nước lỏng.
+> [CẦN KIỂM] Nguồn (chưa mở): NASA Science, "Mars Facts", https://science.nasa.gov/mars/facts/ .
+note: Bài 8 (đoạn bốn, năm bác; câu q6 lời Na). Bài 8 câu q5 có lựa chọn "It has no gravity at all" gần `no_gravity_in_space` nhưng khác câu (nói về một hành tinh, không về phi hành gia) nên không gắn key. Thêm 02/12 cho SK-102, nháp AI.
+
 ## Lộ trình
 
 > Nháp content-editor 01/12 (SK-100), thêm khối bài 4 ngày 02/12 (SK-101). Mới có khối của bài đã có file (bài 4); các bài khác thêm khối khi soạn, theo khuôn SK-081.
@@ -61,6 +141,30 @@ note: Ý sai mức Scientist, chỉ xuất hiện khi bé đã biết trục ngh
 > Format cả chủ đề cần đủ `single_choice`, `true_false`, `fill_blank_bank`, `order_sequence` (`rules.json › scientist.topic.required_formats`): bài 4 chưa có `order_sequence`, để bài khác (ví dụ bài 7, thứ tự các ý tưởng qua thời gian).
 > Đường bậc dự kiến (bảng bậc SK-081, cột Scientist): bài 1, 2 bậc 1; bài 3 tới 7 bậc 2 tới 3; bài 8 bậc 4, `capstone: true`. Bài 4 không được cùng dạng Chơi `arrange_board/row` với bài 3 và bài 5.
 
+### 01-lam-sao-biet-trai-dat-tron
+thinking_tool: sequence
+play: arrange_board/row
+q5: single_choice
+q6: true_false
+tier: 1
+> Bậc 1 (soạn 02/12, SK-102): Chơi `row` năm ô, có ô mốc, không nhãn mũi tên, năm khung cùng cảnh khác nhau rõ (con tàu khuất dần); câu 5 `single_choice` (Dễ theo cột Scientist). Cột Scientist của bảng bậc SK-081 xếp mọi `arrange_board` vào bậc 2, nên bậc 1 ở đây theo cách đọc thang Discoverer ("`row` không mắt trống, có mốc"): đề xuất pm chốt ở SK-102 Thảo luận. Khớp bài thật.
+
+### 02-trong-luc-giu-ta-tren-mat-dat
+thinking_tool: spectrum
+play: arrange_board/axis
+q5: single_choice
+q6: true_false
+tier: 1
+> Bậc 1 (soạn 02/12, SK-102): Chơi `axis` sáu ô, ô mốc ở đầu yếu, hai nhãn đầu trục, không số đo, sáu vật khác nhau rõ về cỡ (sỏi, voi, núi, Mặt Trăng, Trái Đất, Mặt Trời); câu 5 `single_choice`. Cùng lưu ý thang bậc với bài 1. Bài có thí nghiệm ("Cuộc đua rơi", sách và giấy). Khớp bài thật.
+
+### 03-trong-luc-giu-cac-hanh-tinh
+thinking_tool: layer
+play: arrange_board/stack
+q5: single_choice
+q6: true_false
+tier: 2
+> Bậc 2 (soạn 02/12, SK-102): Chơi `stack` năm tầng "ai đi quanh ai" (tâm Ngân Hà, Mặt Trời, Trái Đất, Mặt Trăng, tàu vũ trụ), ô mốc ở trên cùng, không nhãn tầng; câu 5 `single_choice` DOK 3. Khác dạng Chơi với bài 2 (`axis`) và bài 4 (`row`). Bài có câu q4 `order_sequence` (format bắt buộc của chủ đề; bài 7 vẫn có thể dùng). Khớp bài thật.
+
 ### 04-vi-sao-co-mua
 thinking_tool: causal_chain
 play: arrange_board/row
@@ -68,6 +172,39 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Bậc 2: Chơi `arrange_board` (Scientist bậc 2, chưa có `follow_up`); câu 5 `single_choice` là Dễ, nên bậc bài lấy theo Chơi. Câu 6 `true_false` lời Na (bắt ý sai), không tính bậc. Khớp bài thật, không có "Đích … Hiện tại".
+
+### 05-mat-trang-va-thuy-trieu
+thinking_tool: layer
+play: arrange_board/stack
+q5: single_choice
+q6: true_false
+tier: 2
+> Bậc 2 (soạn 02/12, SK-102): Chơi `stack` bốn mức nước trên một cột gỗ giữa biển (triều lên lúc trăng tròn, lúc trăng bán nguyệt, triều xuống lúc trăng bán nguyệt, lúc trăng tròn), không ô mốc, không nhãn ô; câu 5 `single_choice` DOK 3. Khác dạng Chơi với bài 4 (`row`) và bài 6 (`axis`); cùng `stack` với bài 3 nhưng không liền nhau (R2). `layer` vì các mức là vạch thật chồng trên một cột, đọc từ trên xuống; nếu pm thấy đây là `spectrum` thì đổi sang `axis` sẽ trùng bài 6. Dãy format: điền từ, chọn nhiều (ba đúng), chọn một, đúng sai, chọn một, đúng sai. Không thí nghiệm. Khớp bài thật.
+
+### 06-to-va-xa-co-nao
+thinking_tool: spectrum
+play: arrange_board/axis
+q5: single_choice
+q6: true_false
+tier: 2
+> Bậc 2 (soạn 02/12, SK-102): Chơi `axis` năm ô "gần Trái Đất → xa Trái Đất" (mây làm ô mốc, Mặt Trăng, Mặt Trời, Sao Mộc, các ngôi sao khác), hai nhãn đầu trục, không số đo; câu 5 `single_choice` DOK 3 (điều phải giữ nguyên trong mô hình tỉ lệ). Xếp theo **khoảng cách**, không lặp bài 2 (xếp theo cỡ) và Discoverer *Hệ Mặt Trời* bài 3 câu q5. Bài có thí nghiệm (mô hình tỉ lệ ngoài sân: quả bóng, hạt nhỏ, hạt muối, thước). Khớp bài thật.
+
+### 07-mat-troi-o-giua
+thinking_tool: feedback_loop
+play: arrange_board/cycle
+q5: single_choice
+q6: true_false
+tier: 2
+> Bậc 2 (soạn 02/12, SK-102): Chơi `cycle` năm ô "vòng khoa học" (quan sát làm ô mốc → dựng mô hình → quan sát lại bằng dụng cụ tốt hơn → bằng chứng mới → đổi mô hình), hình lấy từ chuyện của bài; câu 5 `single_choice` DOK 3 (bằng chứng nào bác ý cũ). Câu q2 `order_sequence` xếp các sự kiện theo thời gian (pm chốt; bài 3 cũng có `order_sequence`). Tên người chỉ ở phần Đọc (G2). Không thí nghiệm. Khớp bài thật.
+
+### 08-sao-hoa-co-su-song-khong
+thinking_tool: causal_chain
+play: arrange_board/row
+q5: single_choice
+q6: true_false
+tier: 4
+capstone: true
+> Bậc 4, capstone (soạn 02/12, SK-102): Chơi ráp hình lớn `row` sáu ô, Mặt Trời làm ô mốc, bé đặt năm thẻ, mỗi thẻ là ý của một bài trước: trọng lực giữ quỹ đạo (bài 2, 3) → khoảng cách vừa phải không đổi (bài 4, 6) → không quá nóng, không quá lạnh (bài 4) → nước lỏng → sinh vật. Câu 5 DOK 3 ghép khoảng cách và khí quyển. Nối ba mạch: trọng lực, khoảng cách và nắng, bằng chứng (R4 Scientist, ít nhất hai mạch). Không thí nghiệm. Khớp bài thật.
 
 ## Ghi chú
 

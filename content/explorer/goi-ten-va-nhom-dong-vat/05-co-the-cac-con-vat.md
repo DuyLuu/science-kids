@@ -274,12 +274,12 @@ feedback.vi: Em đếm số chân nó đứng nhé.
 #### card arrange_dog
 label.en: Puppy
 label.vi: Chó con
-image.brief: Dùng lại hình `explore_grow` ở bài `lon-len/vat-song-nao-cung-co-vong-doi`. Cắt vuông lấy cả chú chó con đang đứng, thấy đủ bốn chân. Từ khoá tìm ảnh (EN): puppy playing grass
-image.alt.en: A puppy standing on the grass
-image.alt.vi: Chú chó con đứng trên cỏ
+image.brief: [ảnh] Một chú chó con lông trắng đốm đen đứng nghiêng trên bờ đất dưới gốc cây, cả con trong khung, thấy tách rời đủ bốn chân; cắt vuông; không có con vật khác hay chân con khác lọt khung, không tay người, không chữ. Từ khoá tìm ảnh (EN): puppy standing side view
+image.alt.en: A spotted puppy standing outside
+image.alt.vi: Chú chó con lông đốm đứng ngoài trời
 feedback.en: Count its front and back legs.
 feedback.vi: Em đếm chân trước và chân sau của nó nhé.
-> Chó con đứng, không chó nằm (designer 01/12, SK-114 Thảo luận): ảnh chó nằm của bài một cắt vuông mất chân. `alt` theo đề xuất designer (ảnh thật là chó con đứng), khác `alt` "playing" ở bài gốc. Nhãn "Puppy" · "Chó con" cho khớp ảnh (app đọc nhãn sau khi chạm). Khoá giữ `arrange_dog` theo đề xuất designer.
+> Chó con đứng, không chó nằm (designer 01/12, SK-114 Thảo luận): ảnh chó nằm của bài một cắt vuông mất chân. SK-115 (02/12): designer đổi sang ảnh chó con đốm riêng của bài (ảnh `explore_grow` cũ lọt chân con vật khác, hai chân sau chập nhau); brief và `alt` theo ảnh mới. `alt` không đọc thành tiếng, không cần clip. Nhãn "Puppy" · "Chó con" cho khớp ảnh (app đọc nhãn sau khi chạm). Khoá giữ `arrange_dog` theo đề xuất designer.
 > Không dùng mèo (q6), ếch (q3, q5) cho ô bốn chân (trâu là thẻ q4 tới 01/12).
 > `feedback` ba thẻ năm hay sáu từ EN, chỉ chỗ cần nhìn hoặc việc cần làm (đếm chân), không nói số chân, không nói ô.
 
@@ -418,8 +418,9 @@ hint.en: Look for feathers on each one.
 hint.vi: Em tìm xem con nào có lông vũ nhé.
 explanation_correct.en: Yes! A bat has wings. It is a mammal.
 explanation_correct.vi: Đúng rồi! Dơi có cánh. Dơi là động vật có vú.
-explanation_wrong.en: The answer is the bat. It has fur.
-explanation_wrong.vi: Đáp án là con dơi. Dơi có lông, không có lông vũ.
+explanation_wrong.en: The answer is the bat. Its wings are thin skin, not feathers.
+explanation_wrong.vi: Đáp án là con dơi. Cánh dơi là lớp da mỏng, không có lông vũ.
+> SK-115 (content-editor 02/12, nháp AI): `explanation_wrong` cũ "It has fur." · "Dơi có lông…" nói điều không thấy trong ảnh (dơi bay ngược sáng, thân tối). Câu mới nói điều thấy được (cánh da mỏng) và khớp `hint` (tìm lông vũ). Chữ Spoken đổi: cần clip EN + VI mới.
 > SK-114 (content-editor 01/12, vòng 2, nháp AI; pm chốt 01/12 điểm 1, ngoại lệ có lý do với luật "lượt đổi Chơi không sửa Quiz"): câu cũ `order_sequence` "Tap from no legs to four legs." (cá rô đồng, chim cánh cụt, trâu) làm đúng việc của bảng Chơi `axis` không chân, hai chân, bốn chân, nên đổi sang `single_choice` như bài bốn (SK-081). Giữ vai câu q4 (so sánh) và DOK 2 (`syllabus-progression.md` mục 7).
 > DOK 2: so sánh cùng một bộ phận (cánh) trên ba con thuộc hai nhóm, đúng ý chính một ("Animals have different body parts") và câu chính ô "Wings" ("Wings help birds and bats fly."). Bé phải nhớ dơi là động vật có vú (bài hai) và chim cánh cụt vẫn là chim dù không bay (bài ba, `all_birds_fly`, không gắn key ở đây). Câu này song song với `fact` ô "Fins and tail" (cá heo có vây nhưng là động vật có vú): cùng bộ phận không có nghĩa là cùng nhóm. Câu không hỏi số chân, nên không lặp bảng Chơi hay câu q6.
 > Ba lựa chọn bé đều đã gặp: dơi (bài hai), cò (ô Học "Wings" hôm nay, lựa chọn sai), chim cánh cụt (bài ba). Đáp án không là hình duy nhất bé thấy ở Học hôm nay (luật 6 ở `_topic.md`).
@@ -433,7 +434,7 @@ label.vi: con dơi
 image.brief: Dùng lại hình `q5_bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`.
 image.alt.en: A bat flying with open wings
 image.alt.vi: Con dơi đang bay, dang rộng cánh
-> SK-114 vòng 3 (content-editor 01/12, nháp AI): designer thay ảnh dơi treo (`tray_bat`, ảnh dọc, cánh khép, cắt 5:2 không thấy cánh) bằng ảnh dơi quả đang bay dang cánh da (`q5_bat` bài hai); brief và `alt` sửa theo. Ảnh dơi bay cạnh cò bay: cả hai đều đang bay nên tư thế không báo đáp án; bé phải nhìn lông và cánh da.
+> SK-114 vòng 3 (content-editor 01/12, nháp AI): designer thay ảnh dơi treo (`tray_bat`, ảnh dọc, cánh khép, cắt 5:2 không thấy cánh) bằng ảnh dơi quả đang bay dang cánh da (`q5_bat` bài hai); brief và `alt` sửa theo. Ảnh dơi bay cạnh cò bay: cả hai đều đang bay nên tư thế không báo đáp án; bé phải nhìn cánh da và lông vũ. SK-115 (02/12): giữ ảnh (designer không tìm được ảnh dơi bay thấy rõ lông, hợp lệ); lời giải thích nói cánh da thay vì lông.
 
 #### option q4_egret
 correct: false
@@ -634,7 +635,7 @@ image.alt.vi: Chim bói cá đậu trên cành
 - **Loại hình:** toàn ảnh chụp thật.
 - **Ảnh cần tìm (bốn):** ghế đẩu gỗ bốn chân; vịt cao su vàng; hai bàn chân trần của bạn nhỏ trên sàn gạch (q6); chim bói cá (thẻ).
 - **Cần kiểm trên ảnh dùng lại:** chim sẻ thấy hai chân (q6); ba thẻ Chơi (dưới đây); dơi thấy cánh da ở khung 5:2 (q4). Chỗ nào không thấy rõ thì đã ghi phương án thay ngay dưới thẻ đó.
-- **Chơi `arrange_board` `axis` (SK-114 F1, 01/12), không ảnh mới:** ba thẻ crop vuông 1:1 (khung `arrange_card`), toàn ảnh chụp, con vật chiếm cùng một phần khung: `arrange_snake` (rắn của bài ba `q5`, thấy trọn thân), `arrange_duck` (vịt `w1_duck` của bài một, thấy hai chân cam), `arrange_dog` (chó con đứng `explore_grow` của *Lớn lên* bài một, thấy đủ bốn chân). Ba ảnh phải thấy đếm được số chân, vì bé đếm chân để đặt. Theo bảng designer ở SK-114 Thảo luận. Designer: thêm ba mục `arrange.arrange_snake`, `arrange.arrange_duck`, `arrange.arrange_dog` (dùng lại ảnh có sẵn, thêm crop vuông); bỏ `tray.tray_two`, `tray.tray_four`, `tray.tray_none`, `tray.tray_snake`, `tray.tray_hen`, `tray.tray_carp`, `tray.tray_cat`, `tray.tray_egret`, `tray.tray_frog`; **giữ** `tray.tray_stool`, `tray.tray_rubber_duck` (chủ đề khác còn trỏ, như cũ).
+- **Chơi `arrange_board` `axis` (SK-114 F1, 01/12), không ảnh mới:** ba thẻ crop vuông 1:1 (khung `arrange_card`), toàn ảnh chụp, con vật chiếm cùng một phần khung: `arrange_snake` (rắn của bài ba `q5`, thấy trọn thân), `arrange_duck` (vịt `w1_duck` của bài một, thấy hai chân cam), `arrange_dog` (chó con đứng, thấy đủ bốn chân; từ SK-115, 02/12, là ảnh chó con đốm riêng của bài, thôi dùng `explore_grow` của *Lớn lên*). Ba ảnh phải thấy đếm được số chân, vì bé đếm chân để đặt. Theo bảng designer ở SK-114 Thảo luận. Designer: thêm ba mục `arrange.arrange_snake`, `arrange.arrange_duck`, `arrange.arrange_dog` (dùng lại ảnh có sẵn, thêm crop vuông); bỏ `tray.tray_two`, `tray.tray_four`, `tray.tray_none`, `tray.tray_snake`, `tray.tray_hen`, `tray.tray_carp`, `tray.tray_cat`, `tray.tray_egret`, `tray.tray_frog`; **giữ** `tray.tray_stool`, `tray.tray_rubber_duck` (chủ đề khác còn trỏ, như cũ).
 - *(Lịch sử)* Màn giỏ SK-071 đợt 4 (27/11 tới 01/12): ba giỏ ảnh cá heo, vịt, chó nằm; sáu thẻ rắn, cá chép, gà mái, cò, mèo, ếch.
 - **q4 (`single_choice`, từ SK-114 vòng 2, 01/12), không ảnh mới:** ba lựa chọn khung 5:2, con vật cùng cỡ trong khung, thấy cánh: `q4_bat` (dơi quả đang bay dang cánh da, ảnh `q5_bat` bài hai; vòng 3 01/12, designer đổi từ ảnh dơi treo `tray_bat` vì cắt 5:2 không thấy cánh), `q4_egret` (cò bay, ảnh `tray_egret` *Hô hấp*, cùng ảnh ô Học "Wings"), `q4_penguin` (chim cánh cụt đứng trên đá, giữ khoá, đổi crop 1:1 → 5:2). Designer: thêm `q4.q4_bat`, `q4.q4_egret`; đổi crop `q4.q4_penguin`; bỏ `q4.q4_perch`, `q4.q4_buffalo` (**`q4.q4_buffalo` là gốc `same_as` của `tray.tray_buffalo` ở `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu`**: trỏ lại hoặc chép mục). Ảnh dơi treo cắt 5:2 không thấy cánh, nên designer đã dùng ảnh dơi thứ hai của bài hai (`q5_bat`, mục `q4.q4_bat` `same_as` `q5.q5_bat`); `alt` đã sửa (vòng 3).
 - *(Lịch sử)* q4 `order_sequence` (tới 01/12): cá rô đồng, chim cánh cụt, trâu cùng cỡ trong khung.
@@ -655,7 +656,7 @@ image.alt.vi: Chim bói cá đậu trên cành
   | `w3_lizard` thằn lằn | q6_lizard | 1 | 1 |
   | `w1_duck` vịt | thẻ Chơi `arrange_duck`, q1_wings, q5_duck | 3 | 2 (q1 "bộ phận giúp chim bay"; q5 "bơi bằng vây") |
   | `explore_pets` chó nằm (bài một) | q1_dog | 1 | 1 |
-  | `lon-len/vat-song-nao-cung-co-vong-doi` `explore_grow` chó con | thẻ Chơi `arrange_dog` | 1 | 0 |
+  | `arrange_dog` chó con đốm đứng (ảnh mới SK-115, gốc của bài) | thẻ Chơi `arrange_dog` | 1 | 0 |
   | `q4_frog` ếch | q3_legs, q5_frog | 2 | 2 (q3 "cá bơi bằng gì"; q5 "bơi bằng vây") |
   | `q3_turtle` rùa | q1_shell, từ `shell` | 2 | 1 |
   | `q5` rắn (bài ba) | thẻ Chơi `arrange_snake` | 1 | 0 |

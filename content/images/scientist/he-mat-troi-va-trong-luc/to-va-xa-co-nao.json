@@ -1,0 +1,464 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat.learn.explore.explore_size.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of tiny Earths across the huge Sun",
+      "note": "SK-102 (designer 02/12 lượt 6): mục chép từ Discoverer he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat learn.explore.explore_size (same_as không sang nhóm tuổi khác); đã xem lại ảnh như ảnh mới. SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "w2": {
+      "same_as": "read_p1",
+      "lesson": "he-mat-troi-va-trong-luc/vi-sao-co-mua"
+    },
+    "w3": {
+      "same_as": "read_p1",
+      "lesson": "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu"
+    },
+    "w3.w3_moon_gravity": {
+      "same_as": "q2_near_pull",
+      "lesson": "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu"
+    },
+    "w3.w3_moonlight": {
+      "same_as": "q5_bright",
+      "lesson": "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu"
+    },
+    "w3.w3_wind": {
+      "same_as": "q2_wind",
+      "lesson": "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu"
+    },
+    "w3.w3_rain": {
+      "same_as": "q5_more_water",
+      "lesson": "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu"
+    },
+    "learn.read.read_p1": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "2b07b77a-f3fc-4c41-8c29-234e26242b43",
+      "source_url": "https://www.flickr.com/photos/73449134@N04/32489970007",
+      "file_url": "https://live.staticflickr.com/7900/32489970007_e7df775671_b.jpg",
+      "title": "Full Moon Rising on the Vernal Equinox over Flag Mountain",
+      "author": "ikewinski",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-102 (designer 02/12 lượt 6): trăng tròn vừa nhô lên trên núi tuyết lúc chạng vạng, trời xanh thẫm; không người, không nhà, không chữ."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball, a tiny seed and a grain of salt",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth and the Moon, thirty faint Earths apart",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball and a dot at opposite ends of a pool",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A crowded picture of planets, and a nearly empty one",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "learn.read.read_think_ruler": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.learn.read.read_think_ruler.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball and a dot, one ruler apart",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "learn.read.read_think_room": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.learn.read.read_think_room.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball and a dot on two sides of a room",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "learn.read.read_think_pool": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.learn.read.read_think_pool.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball and a dot at two ends of a pool",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "arrange.arrange_cloud": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "5ed3f8e0-2b2d-43a2-b92f-002f4048cfdb",
+      "source_url": "https://www.flickr.com/photos/132795455@N08/18072340719",
+      "file_url": "https://live.staticflickr.com/8763/18072340719_c832b655c0_b.jpg",
+      "title": "Blue Sky and White Clouds",
+      "author": "Image Catalog",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-102 (designer 02/12 lượt 6): mây tích trắng trên trời xanh (không cắt: thẻ vuông tự cắt giữa, giữ khối mây)."
+    },
+    "arrange.arrange_jupiter": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jupiter_by_Cassini-Huygens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jupiter by Cassini-Huygens",
+      "author": "NASA/JPL/University of Arizona",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.86
+      },
+      "note": "SK-102 (designer 02/12 lượt 6): mục chép từ Discoverer he-mat-troi/cac-hanh-tinh-da tray.tray_jupiter (same_as không sang nhóm tuổi khác); đã xem lại ảnh như ảnh mới. Cassini (NASA/JPL/University of Arizona, PIA02873), màu thật, Vết Đỏ Lớn thấy rõ, PD. Chấm đen nhỏ là bóng mặt trăng Europa, không che quả cầu. Cắt 1,23:1."
+    },
+    "arrange.arrange_moon": {
+      "composed": {
+        "file": "content/images/composed/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.q1.q1_moon.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Full_Perigee_(not_Super!)_Moon_on_1-1-18_(39442516491).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Full_Perigee_%28not_Super%21%29_Moon_on_1-1-18_%2839442516491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Full Perigee (not Super!) Moon on 1-1-18 (39442516491)",
+            "author": "Stephen Rahn from Macon, GA, USA",
+            "license": "CC0 1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "title": "A bright full Moon in a black sky",
+      "note": "SK-102 (designer 02/12 lượt 6): mục chép từ Discoverer he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam q1.q1_moon (same_as không sang nhóm tuổi khác); đã xem lại ảnh như ảnh mới. SK-065 (designer 23/11): ảnh trăng tròn CC0 của Stephen Rahn (cùng ảnh Explorer bau-troi-ngay-va-dem/mat-trang-doi-hinh learn.explore.explore_full) đặt giữa khung 1,6:1 nền đen, đĩa trăng cao 60% khung (compose.mjs, padMoon): một file dùng được ở mọi khung của chủ đề (thẻ ba lựa chọn 5:2, thẻ bốn lự"
+    },
+    "arrange.arrange_stars": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stars_Great_Smoky_Mountains_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Stars_Great_Smoky_Mountains_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Stars Great Smoky Mountains (Unsplash)",
+      "author": "JD  Mason jmason",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-102 (designer 02/12 lượt 6): mục chép từ Discoverer he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat learn.explore.explore_far_suns (same_as không sang nhóm tuổi khác); đã xem lại ảnh như ảnh mới. SK-065 (designer 23/11): chép ảnh trời sao của Explorer bau-troi-ngay-va-dem/cac-vi-sao reward.starry_sky_card (CC0): bầu trời đầy sao trên rặng cây, đồi núi tối Great Smoky; không trăng, không người; dải Ngân Hà chỉ mờ."
+    },
+    "arrange.arrange_sun": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Solar_Prominence_STEREO_Behind.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Solar_Prominence_STEREO_Behind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Sun photographed from space",
+      "author": "NASA images courtesy Solar Terrestrial Relations Observatory (STEREO) science team",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Solar_Prominence_STEREO_Behind.jpg",
+      "note": "SK-102 (designer 02/12 lượt 6): mục chép từ Discoverer he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat learn.explore.explore_star (same_as không sang nhóm tuổi khác); đã xem lại ảnh như ảnh mới. SK-065 (designer 23/11): Mặt Trời chụp từ vũ trụ bằng máy đặc biệt (tàu STEREO của NASA, ánh sáng cực tím, phạm vi công cộng): quả cầu cam trọn vẹn trên nền đen, bề mặt lấm tấm, vài vùng sáng; không chữ, không khung ngày giờ."
+    },
+    "experiment.exp.exp_pred_big": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.experiment.exp.exp_pred_big.jpg",
+        "method": "drawn"
+      },
+      "title": "A yard with a big ball not far away",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "experiment.exp.exp_pred_small": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.experiment.exp.exp_pred_small.jpg",
+        "method": "drawn"
+      },
+      "title": "A yard with a small ball far away",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "experiment.exp.exp_pred_gone": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.experiment.exp.exp_pred_gone.jpg",
+        "method": "drawn"
+      },
+      "title": "A long, empty yard",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball at one end of a long yard",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny seed and salt grain beside a ball",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "Footprints leading away from a ball across a yard",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "A seed and a salt grain on a ruler",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "Looking from the ruler down the yard to the ball",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "experiment.exp.exp_obs_big": {
+      "same_as": "experiment.exp.exp_pred_big"
+    },
+    "experiment.exp.exp_obs_small": {
+      "same_as": "experiment.exp.exp_pred_small"
+    },
+    "experiment.exp.exp_obs_gone": {
+      "same_as": "experiment.exp.exp_pred_gone"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q1.q1_diameter": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q1.q1_diameter.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball with a strip straight across its middle",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q1.q1_distance": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q1.q1_distance.jpg",
+        "method": "drawn"
+      },
+      "title": "Two balls far apart on a long floor",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q1.q1_orbit": {
+      "same_as": "q1_orbit",
+      "lesson": "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu"
+    },
+    "q1.q1_axis": {
+      "same_as": "q1_axis",
+      "lesson": "he-mat-troi-va-trong-luc/vi-sao-co-mua"
+    },
+    "q2": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "2520f4c6-f9b4-440c-b516-06d460aecefa",
+      "source_url": "https://stocksnap.io/photo/still-items-KTQZYM7YXM",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/KTQZYM7YXM.jpg",
+      "title": "Still Items",
+      "author": "Markus Spiske",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-102 (designer 02/12 lượt 6): quả bóng đá trơn trên sân cỏ, khung thành mờ ở xa, không chữ đọc được."
+    },
+    "q2.q2_lime": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q2.q2_lime.jpg",
+        "method": "drawn"
+      },
+      "title": "A green lime",
+      "note": "vẽ thay ảnh: không có bộ bốn ảnh CC0/PD/CC BY cùng nền trắng"
+    },
+    "q2.q2_watermelon": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q2.q2_watermelon.jpg",
+        "method": "drawn"
+      },
+      "title": "A whole round watermelon",
+      "note": "vẽ"
+    },
+    "q2.q2_grape": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q2.q2_grape.jpg",
+        "method": "drawn"
+      },
+      "title": "One green grape",
+      "note": "vẽ"
+    },
+    "q2.q2_rice": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q2.q2_rice.jpg",
+        "method": "drawn"
+      },
+      "title": "Grains of white rice up close",
+      "note": "vẽ"
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark space with a few stars",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q3.q3_true": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q3.q3_true.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny Moon far from Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q3.q3_close": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q3.q3_close.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny Moon right next to Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q3.q3_big_far": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q3.q3_big_far.jpg",
+        "method": "drawn"
+      },
+      "title": "A large Moon far from Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q3.q3_same": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q3.q3_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A Moon as large as Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A coin on a sheet of paper",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q4.q4_door": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q4.q4_door.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow circle taller than a door",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q4.q4_plate": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q4.q4_plate.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow circle as wide as a plate",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q4.q4_coin": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q4.q4_coin.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow circle the size of a coin",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q4.q4_field": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q4.q4_field.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow circle filling a football field",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q5.q5_same_amount": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q5.q5_same_amount.jpg",
+        "method": "drawn"
+      },
+      "title": "The same three things, all shrunk by half",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q5.q5_same_size": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q5.q5_same_size.jpg",
+        "method": "drawn"
+      },
+      "title": "Three circles, all the same size",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q5.q5_short_gaps": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q5.q5_short_gaps.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball and two dots squeezed close together",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q5.q5_big_sun": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q5.q5_big_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A giant yellow curve and two tiny dots",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "q6": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "A picture with the Sun and planets close together",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/to-va-xa-co-nao.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow circle too big for its page",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai6.mjs"
+    },
+    "vocab.scale_model": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.diameter": {
+      "same_as": "q1.q1_diameter"
+    },
+    "vocab.distance": {
+      "same_as": "q1.q1_distance"
+    },
+    "vocab.kilometre": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.earthrise": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Earthrise",
+      "author": "NASA/Bill Anders",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+      "note": "SK-102 (designer 02/12 lượt 6): Earthrise, Apollo 8 (AS08-14-2383), NASA, phạm vi công cộng; Trái Đất nửa sáng trên chân trời Mặt Trăng; không thấy vùng Đông Nam Á (pm 02/12)."
+    }
+  }
+}

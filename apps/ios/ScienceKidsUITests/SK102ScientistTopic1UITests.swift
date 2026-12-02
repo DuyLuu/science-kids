@@ -1,0 +1,399 @@
+import XCTest
+
+/// SK-102 criterion "iPhone 16" on the built pack the app embeds (`content/.build/pack`, lượt 6
+/// `3d5e5f925b61`): Scientist #1 *The Solar System and gravity* (`earth-sun-and-moon`).
+///
+/// - `testTopicOnTheMapEightLessonsInOrder`: Home → Scientist → the topic on the map (not "Coming
+///   soon") → the topic screen lists lessons 1–8, each row "Lesson n: <syllabus title n>", none
+///   "soon".
+/// - `testLesson2WithExperimentToReward`: lesson 2 *Gravity keeps us on the ground* (experiment
+///   "the falling race") from Khởi động to Thưởng: Đọc, Chơi `arrange_board` axis, the whole
+///   experiment, the quiz, the open question, Tổng kết.
+/// - `testLesson3NoExperimentToReward`: lesson 3 *Gravity keeps the planets in orbit* (no
+///   experiment, quiz q4 `order_sequence`) to Thưởng.
+/// - `testLesson8CapstoneToReward`: lesson 8 *Is there life on Mars?* (capstone, `row` of 6) to
+///   Thưởng.
+/// - `testLesson4Paragraph5WithVIFits`: lesson 4 paragraph 5 with VI on fits above the bottom row
+///   with no scroll (the VI subtitle's last line and the card end above the arrow row).
+///
+/// Lessons, answers and keys are read from the pack (`Pack`), never written here. Muted
+/// (`SKApp.make()`, SK-113), English interface, Song ngữ test profile, Reduce Motion. Shots go to
+/// the attachments and, when `SK_SHOT_DIR` is set, to that folder. Run once on iPhone 16.
+@MainActor
+final class SK102ScientistTopic1UITests: XCTestCase {
+    static let topicKey = "earth-sun-and-moon"
+
+    private var pack: Pack!
+
+    override func setUp() async throws {
+        continueAfterFailure = false
+        pack = try Pack.load()
+    }
+
+    func testTopicOnTheMapEightLessonsInOrder() throws {
+        let titles = try SyllabusTitles.lessons(ofTopic: Self.topicKey)
+        XCTAssertEqual(titles.count, 8, "8 lessons in syllabus.json")
+        XCTAssertEqual(pack.lessons(ofTopic: Self.topicKey).map(\.number), Array(1...8), "all 8 lessons in the pack")
+        let app = PackPlay.launch()
+        PackPlay.openTopic(app, group: "scientist", key: Self.topicKey, test: self)
+        PackPlay.shot(self, "sk102-01-topic")
+        PackPlay.expectLessonRows(app, titles: titles, test: self, shotName: "sk102-02-topic-last")
+    }
+
+    func testLesson2WithExperimentToReward() throws {
+        let lesson = try lesson(2)
+        XCTAssertTrue(lesson.hasExperiment, "lesson 2 has the home experiment")
+        play(lesson, shotPrefix: "sk102-l2")
+    }
+
+    func testLesson3NoExperimentToReward() throws {
+        let lesson = try lesson(3)
+        XCTAssertFalse(lesson.hasExperiment)
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "order_sequence" }, "lesson 3 has an order_sequence question")
+        play(lesson, shotPrefix: "sk102-l3")
+    }
+
+    func testLesson8CapstoneToReward() throws {
+        let lesson = try lesson(8)
+        XCTAssertFalse(lesson.hasExperiment)
+        play(lesson, shotPrefix: "sk102-l8")
+    }
+
+    /// SK-102 nợ SK-101: lesson 4 paragraph 5 with VI on needs no scroll on iPhone 16.
+    func testLesson4Paragraph5WithVIFits() throws {
+        let lesson = try lesson(4)
+        let app = PackPlay.launch(openLesson: lesson.id)
+        PackPlay.warmup(lesson, in: app)
+        XCTAssertTrue(element(app, "lesson.read.paragraph.1").waitForExistence(timeout: 10), "Đọc; \(A2Lesson.screenNow(app))")
+        A2Lesson.toggle(app, "lesson.scientist.vi")
+        XCTAssertTrue(element(app, "lesson.read.vi").waitForExistence(timeout: 3), "VI subtitle on")
+        let last = lesson.paragraphCount
+        XCTAssertEqual(last, 5)
+        var turns = 0
+        while !element(app, "lesson.read.paragraph.\(last)").exists, turns < 10 {
+            A2Lesson.tap(app, "lesson.read.next")
+            turns += 1
+            _ = element(app, "lesson.read.paragraph.\(last)").waitForExistence(timeout: 1)
+        }
+        let card = element(app, "lesson.read.paragraph.\(last)")
+        XCTAssertTrue(card.exists, "paragraph \(last); \(A2Lesson.screenNow(app))")
+        usleep(800_000) // the picture refits (150 → 104) once the page is measured
+        let vi = element(app, "lesson.read.vi")
+        let next = app.buttons["lesson.read.next"].firstMatch
+        XCTAssertTrue(vi.exists && next.exists)
+        let window = app.windows.firstMatch.frame
+        let gap = next.frame.minY - vi.frame.maxY
+        let line = "SK102 fit (window \(Int(window.width))×\(Int(window.height)) pt) lesson 4 paragraph \(last) + VI: card \(Int(card.frame.minY))–\(Int(card.frame.maxY)), "
+            + "subtitle bottom \(Int(vi.frame.maxY)), bottom row top \(Int(next.frame.minY)), gap \(Int(gap)) pt"
+        print(line)
+        let attachment = XCTAttachment(string: line)
+        attachment.name = "sk102-40-fit"
+        attachment.lifetime = .keepAlways
+        add(attachment)
+        PackPlay.shot(self, "sk102-40-l4-p5-vi")
+        // No scroll: nothing swiped, the card starts on screen and the subtitle ends above the
+        // bottom row.
+        XCTAssertGreaterThanOrEqual(card.frame.minY, window.minY, "the card starts on screen: \(line)")
+        XCTAssertGreaterThanOrEqual(gap, 0, "the VI subtitle ends above the bottom row: \(line)")
+        XCTAssertLessThanOrEqual(card.frame.maxY, next.frame.minY + 0.5, "the card ends above the bottom row: \(line)")
+        XCTAssertTrue(vi.isHittable, "the subtitle is on screen")
+    }
+
+    // MARK: - One lesson, Khởi động to Thưởng
+
+    private func play(_ lesson: Pack.Lesson, shotPrefix: String) {
+        let app = PackPlay.launch(openLesson: lesson.id)
+        PackPlay.warmup(lesson, in: app)
+
+        // Đọc: every paragraph (Dừng lại nghĩ: one pick, not scored), then Từ vựng.
+        XCTAssertTrue(element(app, "lesson.read.paragraph.1").waitForExistence(timeout: 10), "Đọc did not open; \(A2Lesson.screenNow(app))")
+        let steps = lesson.hasExperiment ? 5 : 4
+        XCTAssertEqual(element(app, "lesson.steps").label, "Step 2 of \(steps): Read")
+        XCTAssertEqual(element(app, "lesson.read.indicator").label, "Paragraph 1 of \(lesson.paragraphCount)")
+        A2Lesson.toggle(app, "lesson.scientist.vi")
+        XCTAssertTrue(element(app, "lesson.read.vi").waitForExistence(timeout: 3), "VI subtitle on")
+        PackPlay.shot(self, "\(shotPrefix)-01-read-vi")
+        var turns = 0
+        while !element(app, "lesson.read.words").exists, turns < 14 {
+            turns += 1
+            if element(app, "lesson.read.stop").exists, let key = lesson.thinkKeys.first {
+                A2Lesson.tap(app, "lesson.read.think.\(key)")
+            }
+            A2Lesson.tap(app, "lesson.read.next")
+            _ = element(app, "lesson.read.words").waitForExistence(timeout: 1)
+        }
+        XCTAssertTrue(element(app, "lesson.read.words").exists, "Từ vựng after the last paragraph; \(A2Lesson.screenNow(app))")
+        A2Lesson.tap(app, "lesson.read.next")
+
+        // Chơi `arrange_board`: every free place, checked once.
+        PackPlay.arrangeBoard(lesson, in: app, test: self, shot: "\(shotPrefix)-02-play")
+
+        // Thí nghiệm, when the lesson has one: the whole way to Giải thích.
+        if lesson.hasExperiment {
+            XCTAssertTrue(element(app, "lesson.experiment.title").waitForExistence(timeout: 10), "Thí nghiệm; \(A2Lesson.screenNow(app))")
+            XCTAssertEqual(element(app, "lesson.steps").label, "Step 4 of 5: Experiment")
+            for key in lesson.materialKeys {
+                XCTAssertTrue(element(app, "lesson.experiment.material.\(key)").exists, "material \(key)")
+            }
+            PackPlay.shot(self, "\(shotPrefix)-03-experiment")
+            A2Lesson.toggle(app, "lesson.experiment.adult")
+            A2Lesson.tap(app, "lesson.experiment.next")
+            A2Lesson.tap(app, "lesson.experiment.predict.\(lesson.predictKeys[0])")
+            A2Lesson.tap(app, "lesson.experiment.next")
+            for step in 1...max(lesson.stepCount, 1) {
+                XCTAssertTrue(element(app, "lesson.experiment.step.\(step)").waitForExistence(timeout: 5), "step \(step); \(A2Lesson.screenNow(app))")
+                A2Lesson.tap(app, "lesson.experiment.next")
+            }
+            A2Lesson.tap(app, "lesson.experiment.observe.\(lesson.observeKeys[0])")
+            XCTAssertTrue(element(app, "lesson.experiment.explain").waitForExistence(timeout: 3), "Giải thích")
+            A2Lesson.tap(app, "lesson.experiment.next")
+        } else {
+            XCTAssertFalse(element(app, "lesson.experiment.title").exists, "no experiment in this lesson")
+        }
+
+        // Quiz, every question right on the first try.
+        A2Lesson.waitQuiz(app)
+        for (index, item) in lesson.quiz.enumerated() {
+            PackPlay.answerRight(item, in: app)
+            if item.format == "order_sequence" { PackPlay.shot(self, "\(shotPrefix)-04-quiz-order-q\(index + 1)") }
+            A2Lesson.next(app)
+        }
+
+        // Câu hỏi mở: the model answer, one idea ticked.
+        XCTAssertTrue(element(app, "lesson.open.prompt").waitForExistence(timeout: 10), "Câu hỏi mở; \(A2Lesson.screenNow(app))")
+        A2Lesson.tap(app, "lesson.open.reveal")
+        XCTAssertTrue(element(app, "lesson.open.sample").waitForExistence(timeout: 3), "the model answer")
+        if let key = lesson.pointKeys.first { A2Lesson.toggle(app, "lesson.open.point.\(key)") }
+        PackPlay.shot(self, "\(shotPrefix)-05-open")
+        A2Lesson.tap(app, "lesson.open.next")
+
+        // Tổng kết, Thưởng.
+        XCTAssertTrue(element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết; \(A2Lesson.screenNow(app))")
+        let recapNext = app.buttons["lesson.recap.next"].firstMatch
+        if recapNext.waitForExistence(timeout: 2) { recapNext.tap() }
+        A2Lesson.tap(app, "lesson.recap.to_reward")
+        XCTAssertTrue(element(app, "lesson.reward.title").waitForExistence(timeout: 10), "Thưởng did not open; \(A2Lesson.screenNow(app))")
+        PackPlay.shot(self, "\(shotPrefix)-06-reward")
+        app.terminate()
+    }
+
+    private func lesson(_ number: Int) throws -> Pack.Lesson {
+        try XCTUnwrap(pack.lessons(ofTopic: Self.topicKey).first { $0.number == number }?.lesson,
+                      "lesson \(number) of \(Self.topicKey) is not in content/.build/pack")
+    }
+
+    private func element(_ app: XCUIApplication, _ identifier: String) -> XCUIElement {
+        A2Lesson.element(app, identifier)
+    }
+}
+
+// MARK: - Shared by SK-102 and SK-095
+
+/// Playing a lesson of the embedded pack: launch, Khởi động, `arrange_board`, a question right,
+/// the topic on the map and its rows.
+@MainActor
+enum PackPlay {
+    /// English interface, Song ngữ test profile, fresh, no server, Reduce Motion, muted.
+    static func launch(openLesson: String? = nil) -> XCUIApplication {
+        let app = SKApp.make()
+        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
+                               "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKReduceMotion", "YES"]
+            + (openLesson.map { ["-SKOpenLesson", $0] } ?? [])
+            + PlayDrag.noHint + LearnGate.off + PlayDrag.probe
+        app.launch()
+        return app
+    }
+
+    /// Khởi động, every question right on the first try, then the arrow.
+    static func warmup(_ lesson: Pack.Lesson, in app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
+        for item in lesson.warmup {
+            answerRight(item, in: app, timeout: 20, file: file, line: line)
+            A2Lesson.next(app, file: file, line: line)
+        }
+    }
+
+    /// One question right on the first try (the content's answer; the screen shuffles).
+    static func answerRight(_ item: Pack.Item, in app: XCUIApplication, timeout: TimeInterval = 10,
+                            file: StaticString = #filePath, line: UInt = #line) {
+        switch item.format {
+        case "true_false": A2Lesson.tap(app, "lesson.tf.\(item.isTrue)", timeout: timeout, file: file, line: line)
+        case "fill_blank_bank":
+            for key in item.rightKeys { A2Lesson.tap(app, "lesson.bank.\(key)", timeout: timeout, file: file, line: line) }
+        case "order_sequence":
+            for key in item.answerOrder { A2Lesson.tap(app, "lesson.order.card.\(key)", timeout: timeout, file: file, line: line) }
+        case "picture_bar_chart": A2Lesson.tap(app, "lesson.bar.\(item.rightKeys[0])", timeout: timeout, file: file, line: line)
+        case "arrange_board":
+            for (card, slot) in item.arrangePlaces { put(app, card: card, slot: slot, file: file, line: line) }
+            A2Lesson.tap(app, "lesson.arrange.check", file: file, line: line)
+        case "multi_choice":
+            for key in item.rightKeys { A2Lesson.tap(app, "lesson.choice.\(key)", timeout: timeout, file: file, line: line) }
+            A2Lesson.tap(app, "lesson.check", file: file, line: line)
+        default: A2Lesson.tap(app, "lesson.choice.\(item.rightKeys.first ?? "")", timeout: timeout, file: file, line: line)
+        }
+        A2Lesson.waitResult(app, "\(item.key) (\(item.format))", file: file, line: line)
+    }
+
+    /// Chơi `arrange_board` (Discoverer and Scientist: tap a card, then its place; one check):
+    /// every free place right, checked, then the arrow.
+    static func arrangeBoard(_ lesson: Pack.Lesson, in app: XCUIApplication, test: XCTestCase, shot name: String,
+                             file: StaticString = #filePath, line: UInt = #line) {
+        let check = app.buttons["lesson.arrange.check"].firstMatch
+        XCTAssertTrue(check.waitForExistence(timeout: 10), "Chơi arrange_board; \(A2Lesson.screenNow(app))", file: file, line: line)
+        let places = lesson.arrangePlaces
+        XCTAssertFalse(places.isEmpty, "\(lesson.slug): no free place on the board", file: file, line: line)
+        for (card, slot) in places { put(app, card: card, slot: slot, file: file, line: line) }
+        shot(test, name)
+        XCTAssertTrue(check.isEnabled, "every place filled; \(A2Lesson.screenNow(app))", file: file, line: line)
+        check.tap()
+        A2Lesson.tap(app, "lesson.play.done", timeout: 10, file: file, line: line)
+    }
+
+    /// A card, then its place (a place hidden under the bank or the check is scrolled up by `tap`).
+    static func put(_ app: XCUIApplication, card: String, slot: String, file: StaticString = #filePath, line: UInt = #line) {
+        A2Lesson.tap(app, "lesson.arrange.card.\(card)", file: file, line: line)
+        usleep(300_000)
+        A2Lesson.tap(app, "lesson.arrange.slot.\(slot)", timeout: 3, file: file, line: line)
+        usleep(300_000)
+    }
+
+    /// Home → the age group's chip → the topic's stop on the map (scrolled to; never "Coming
+    /// soon") → the topic screen.
+    static func openTopic(_ app: XCUIApplication, group: String, key: String, test: XCTestCase,
+                          file: StaticString = #filePath, line: UInt = #line) {
+        let chip = app.buttons["home.group.\(group)"].firstMatch
+        XCTAssertTrue(chip.waitForExistence(timeout: 20), "Home; \(A2Lesson.screenNow(app))", file: file, line: line)
+        chip.tap()
+        let stop = app.buttons["home.topic.\(key)"].firstMatch
+        var swipes = 0
+        while !(stop.exists && stop.isHittable), swipes < 24 {
+            swipes < 10 ? app.swipeDown(velocity: .slow) : app.swipeUp(velocity: .slow)
+            swipes += 1
+        }
+        XCTAssertTrue(stop.exists && stop.isHittable, "the stop \(key) on the \(group) map; \(A2Lesson.screenNow(app))", file: file, line: line)
+        let soon = StringCatalogValue.en("home.journey.soon")
+        XCTAssertFalse(stop.label.contains(soon) || stop.label.contains("Sắp có"), "\(key) is not \"Coming soon\": \(stop.label)", file: file, line: line)
+        shot(test, "map-\(key)")
+        stop.tap()
+        XCTAssertTrue(app.staticTexts["topic.title"].waitForExistence(timeout: 5), "the topic opens; \(A2Lesson.screenNow(app))", file: file, line: line)
+    }
+
+    /// The topic screen lists lesson 1…n in order: row `topic.lesson.<n>` reads "Lesson n:
+    /// <title n>" (Song ngữ shows the Vietnamese title), no row "soon".
+    static func expectLessonRows(_ app: XCUIApplication, titles: [Int: String], test: XCTestCase, shotName: String,
+                                 file: StaticString = #filePath, line: UInt = #line) {
+        var lastY = -CGFloat.infinity
+        var lastSwipes = 0
+        for number in titles.keys.sorted() {
+            let row = app.buttons["topic.lesson.\(number)"].firstMatch
+            var swipes = 0
+            while !(row.exists && row.isHittable), swipes < 6 {
+                app.swipeUp(velocity: .slow)
+                swipes += 1
+            }
+            XCTAssertTrue(row.exists, "lesson \(number) row (written); \(A2Lesson.screenNow(app))", file: file, line: line)
+            XCTAssertFalse(app.buttons["topic.lesson.soon.\(number)"].exists, "lesson \(number) is not \"soon\"", file: file, line: line)
+            let title = titles[number] ?? ""
+            XCTAssertTrue(row.label.hasPrefix("Lesson \(number): ") && row.label.contains(title),
+                          "row \(number) is \"\(title)\": \(row.label)", file: file, line: line)
+            // Without a scroll in between, a later lesson sits below the one before.
+            if swipes == 0, lastSwipes == 0 {
+                XCTAssertGreaterThan(row.frame.minY, lastY, "lesson \(number) below lesson \(number - 1)", file: file, line: line)
+            }
+            lastY = row.frame.minY
+            lastSwipes = swipes
+        }
+        let soonRows = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'topic.lesson.soon.'"))
+        XCTAssertEqual(soonRows.count, 0, "no lesson \"soon\"", file: file, line: line)
+        shot(test, shotName)
+    }
+
+    static func shot(_ test: XCTestCase, _ name: String) {
+        let image = XCUIScreen.main.screenshot()
+        let attachment = XCTAttachment(screenshot: image)
+        attachment.name = name
+        attachment.lifetime = .keepAlways
+        test.add(attachment)
+        guard let dir = ProcessInfo.processInfo.environment["SK_SHOT_DIR"], !dir.isEmpty else { return }
+        try? FileManager.default.createDirectory(atPath: dir, withIntermediateDirectories: true)
+        try? image.pngRepresentation.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(name).png"))
+    }
+}
+
+/// The English value of a key of the app's string catalog (`StringCatalog`), "" when missing.
+enum StringCatalogValue {
+    static func en(_ key: String) -> String {
+        (try? StringCatalog.load())?.value(of: key).en ?? ""
+    }
+}
+
+/// Lesson titles of a syllabus topic (`content/syllabus.json`), Vietnamese (Song ngữ shows it),
+/// by number.
+enum SyllabusTitles {
+    static func lessons(ofTopic key: String, file: String = #filePath) throws -> [Int: String] {
+        var dir = URL(fileURLWithPath: file).deletingLastPathComponent()
+        while dir.path != "/", !FileManager.default.fileExists(atPath: dir.appendingPathComponent("content/syllabus.json").path) {
+            dir.deleteLastPathComponent()
+        }
+        let data = try Data(contentsOf: dir.appendingPathComponent("content/syllabus.json"))
+        let root = try XCTUnwrap(try JSONSerialization.jsonObject(with: data) as? [String: Any])
+        for group in root["groups"] as? [[String: Any]] ?? [] {
+            for topic in group["topics"] as? [[String: Any]] ?? [] where topic["key"] as? String == key {
+                var titles: [Int: String] = [:]
+                for entry in topic["lessons"] as? [[String: Any]] ?? [] {
+                    let title = entry["title"] as? [String: Any]
+                    titles[entry["number"] as? Int ?? 0] = (title?["vi"] as? String) ?? (title?["en"] as? String) ?? ""
+                }
+                return titles
+            }
+        }
+        throw XCTSkip("no topic \(key) in syllabus.json")
+    }
+}
+
+// MARK: - Pack readers for Scientist and arrange_board
+
+extension Pack.Item {
+    /// An `arrange_board` question: (card, place) of every free place.
+    var arrangePlaces: [(String, String)] { Pack.arrangePlaces(of: raw) }
+}
+
+extension Pack.Lesson {
+    private var playBlock: [String: Any] { raw["play"] as? [String: Any] ?? [:] }
+    /// Chơi `arrange_board`: (card, place) of every place the child fills (`fixed` left out).
+    var arrangePlaces: [(String, String)] {
+        playBlock["type"] as? String == "arrange_board" ? Pack.arrangePlaces(of: playBlock) : []
+    }
+    private var readBlock: [String: Any] {
+        learn.first { $0["type"] as? String == "read_passage" } ?? [:]
+    }
+    var paragraphCount: Int { (readBlock["paragraphs"] as? [Any])?.count ?? 0 }
+    var thinkKeys: [String] {
+        ((readBlock["stop_and_think"] as? [String: Any])?["options"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
+    }
+    private var experiment: [String: Any]? {
+        guard let value = raw["experiment"] as? [String: Any] else { return nil }
+        return value
+    }
+    var hasExperiment: Bool { experiment != nil }
+    var materialKeys: [String] { (experiment?["materials"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String } }
+    var predictKeys: [String] {
+        ((experiment?["predict"] as? [String: Any])?["options"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
+    }
+    var observeKeys: [String] {
+        ((experiment?["observe"] as? [String: Any])?["options"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
+    }
+    var stepCount: Int { (experiment?["steps"] as? [Any])?.count ?? 0 }
+    var pointKeys: [String] {
+        ((raw["open_response"] as? [String: Any])?["points"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
+    }
+}
+
+extension Pack {
+    static func arrangePlaces(of board: [String: Any]) -> [(String, String)] {
+        let fixed = Set(board["fixed"] as? [String] ?? [])
+        return (board["slots"] as? [[String: Any]] ?? []).compactMap { slot in
+            guard let key = slot["key"] as? String, let answer = slot["answer"] as? String, !fixed.contains(key) else { return nil }
+            return (answer, key)
+        }
+    }
+}

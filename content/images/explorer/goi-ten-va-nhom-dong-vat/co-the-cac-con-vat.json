@@ -484,20 +484,21 @@
       "note": "SK-114 F1 (designer 01/12): thẻ axis số chân, ô 2 (hai chân). Cùng ảnh w1.w1_duck bài con-vat-nuoi-trong-nha, crop vuông: cả con vịt, thấy rõ hai chân và hai bàn chân cam (gà mái Chicken Posing cắt vuông chỉ rõ một chân)."
     },
     "arrange.arrange_dog": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_puppy_standing.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Golden_Retriever_puppy_standing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Golden Retriever puppy standing",
-      "author": "Scott",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "Openverse/WordPress Photo Directory",
+      "openverse_id": "c685d035-a073-453d-b42f-a8bb32b02921",
+      "source_url": "https://wordpress.org/photos/photo/7386575778/",
+      "file_url": "https://pd.w.org/2023/12/7386575778016edf3.04853562-1536x2048.jpg",
+      "title": "A black and white puppy standing beside village pond under tree",
+      "author": "Safa Abbas Bahar Chowdhury",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.12,
-        "top": 0,
-        "width": 0.667,
-        "height": 1
+        "left": 0.125,
+        "top": 0.42,
+        "width": 0.75,
+        "height": 0.5625
       },
-      "note": "SK-114 F1 (designer 01/12): thẻ axis số chân, ô 3 (bốn chân). Chép mục learn.explore.explore_grow bài lon-len/vat-song-nao-cung-co-vong-doi (crop vuông): chó con đứng trên cỏ, thấy đủ bốn chân (ảnh chó nằm cắt vuông mất chân)."
+      "note": "SK-114 F1 (designer 01/12): thẻ axis số chân, ô 3 (bốn chân); trước chép ảnh Golden Retriever puppy standing (explore_grow Lớn lên 01). · SK-115 mục 3 (designer 02/12): đổi ảnh. Ảnh golden cắt vuông lọt bốn cái chân trắng mờ (chân ghế hoặc chó khác) ở góc trên trái và hai chân sau chập nhau; không crop vuông nào bỏ được góc đó mà giữ chân sau. Ảnh mới: chó con trắng đốm đen đứng nghiêng trên bờ đất, nền cây xanh, thấy tách rời đủ bốn chân (hai trước, hai sau), không con vật khác, không người, không chữ. Crop vuông 1152², chó con chiếm khoảng hai phần ba bề ngang."
     },
     "q4.q4_bat": {
       "same_as": "q5.q5_bat",

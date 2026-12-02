@@ -1,0 +1,359 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "read_p2",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p1"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth on its path around the Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball on a string, swinging in a circle",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth leaving its orbit in a straight line",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth's path bending around the Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guisard_-_Milky_Way.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Guisard_-_Milky_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Guisard - Milky Way",
+      "author": "ESO/S. Guisard (www.eso.org/~sguisard)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0715,
+        "top": 0,
+        "width": 0.857,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): vùng lõi Ngân Hà dày sao và vệt bụi tối; không người, không đèn, không chữ. ESO (CC BY 4.0, không phải ESA)."
+    },
+    "learn.read.read_think_straight": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.learn.read.read_think_straight.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball moving off in a straight line",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "learn.read.read_think_circle": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.learn.read.read_think_circle.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball still going around in a circle",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "learn.read.read_think_inward": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.learn.read.read_think_inward.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball moving in towards the middle",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "arrange.arrange_centre": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Guisard_-_Milky_Way.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Guisard_-_Milky_Way.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Guisard - Milky Way",
+      "author": "ESO/S. Guisard (www.eso.org/~sguisard)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.214,
+        "top": 0,
+        "width": 0.5726,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): cùng ảnh read_p5, bản cắt vuông quanh vùng lõi sáng."
+    },
+    "arrange.arrange_sun": {
+      "same_as": "arrange_sun",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "arrange.arrange_earth": {
+      "same_as": "arrange.arrange_earth",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "arrange.arrange_moon": {
+      "same_as": "arrange_moon",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "arrange.arrange_craft": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_Command_and_Service_Modules_Photographed_from_the_Lunar_Module_in_Orbit_MET_DP-15797-037.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Apollo_11_Command_and_Service_Modules_Photographed_from_the_Lunar_Module_in_Orbit_MET_DP-15797-037.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A spacecraft flying above the Moon's grey surface",
+      "author": "Creator:National Aeronautics and Space Administration (NASA)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.22,
+        "top": 0.235,
+        "width": 0.62,
+        "height": 0.5
+      },
+      "note": "SK-102 (designer 02/12): tàu chỉ huy Apollo 11 (AS11-37-5443) trên mặt Mặt Trăng, bản in của Metropolitan Museum (CC0). Cắt vuông bỏ lề giấy, logo NASA và số ảnh ở đầu tờ in; chữ trên thân tàu không đọc được."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Five layers of space, one above another",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q1.q1_orbit": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q1.q1_orbit.jpg",
+        "method": "drawn"
+      },
+      "title": "A small planet on a loop around the Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q1.q1_galaxy": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q1.q1_galaxy.jpg",
+        "method": "drawn"
+      },
+      "title": "A spiral of stars with a bright middle",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q1.q1_horizon": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q1.q1_horizon.jpg",
+        "method": "drawn"
+      },
+      "title": "A calm sea meeting the sky",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q1.q1_shadow": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q1.q1_shadow.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree with a long shadow on the grass",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_both": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q2.q2_both.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet moving around the Sun on a loop",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q2.q2_pull_only": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q2.q2_pull_only.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet heading straight into the Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q2.q2_speed_only": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q2.q2_speed_only.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet flying away in a straight line",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q2.q2_wind": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q2.q2_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet with swirls of wind and sun rays",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q3.q3_moon": {
+      "same_as": "arrange_moon",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "q3.q3_sun": {
+      "same_as": "arrange_sun",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "q3.q3_jupiter": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jupiter_by_Cassini-Huygens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jupiter by Cassini-Huygens",
+      "author": "NASA/JPL/University of Arizona",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "note": "SK-102 (designer 02/12): chép mục Discoverer he-mat-troi (cac-hanh-tinh-da tray.tray_jupiter; same_as không sang nhóm tuổi khác), crop mới cho khung Scientist. Cassini (NASA/JPL/University of Arizona, PIA02873), màu thật, Vết Đỏ Lớn thấy rõ, PD. Chấm đen nhỏ là bóng mặt trăng Europa, không che quả cầu. Cắt 1,23:1.",
+      "crop": {
+        "left": 0.03,
+        "top": 0,
+        "width": 0.94,
+        "height": 1
+      }
+    },
+    "q3.q3_saturn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saturn_PIA06077.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Saturn_PIA06077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Saturn PIA06077",
+      "author": "NASA / JPL / Space Science Institute",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Saturn_PIA06077.jpg",
+      "note": "SK-102 (designer 02/12): chép mục Discoverer he-mat-troi (cac-hanh-tinh-khong-lo learn.explore.explore_saturn; same_as không sang nhóm tuổi khác), crop mới cho khung Scientist. Cassini (NASA/JPL/Space Science Institute, PIA06077, 2004), màu tự nhiên, vành đai nghiêng nhìn hơi từ trên; không mặt trăng che, không chữ, PD.",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      }
+    },
+    "q4": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q4.q4_mercury": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mercury in true color",
+      "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+      "note": "SK-102 (designer 02/12): chép mục Discoverer he-mat-troi (cac-hanh-tinh-da learn.explore.explore_mercury; same_as không sang nhóm tuổi khác), crop mới cho khung Scientist. MESSENGER (NASA, PIA11364), màu gần tự nhiên, không phải bản màu tăng cường; credit NASA và các đơn vị của sứ mệnh, PD. Cắt 1,19:1 để vừa thẻ 5:2 và lưới 4:5 (cắt nhẹ mép trên, dưới quả cầu)."
+    },
+    "q4.q4_venus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Mariner_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Venus from Mariner 10",
+      "author": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+      "note": "SK-102 (designer 02/12): chép mục Discoverer he-mat-troi (cac-hanh-tinh-da learn.explore.explore_venus; same_as không sang nhóm tuổi khác), crop mới cho khung Scientist. Mariner 10 (NASA/JPL-Caltech, bản xử lý lại 2020 màu gần mắt thấy), mây vàng kem nhạt, PD. Không dùng bản Ricardo Nunes (bên thứ ba, 480 px) và bản UV xanh. Cắt 1,19:1."
+    },
+    "q4.q4_earth": {
+      "same_as": "arrange.arrange_earth",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "q4.q4_mars": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mars_23_aug_2003_hubble.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mars_23_aug_2003_hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mars 23 aug 2003 hubble",
+      "author": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mars_23_aug_2003_hubble.jpg",
+      "note": "SK-102 (designer 02/12): chép mục Discoverer he-mat-troi (cac-hanh-tinh-da learn.explore.explore_mars; same_as không sang nhóm tuổi khác), crop mới cho khung Scientist. Sao Hoả chụp bằng Hubble ngày 23/8/2003 (NASA, ESA, Hubble Heritage Team; bản phát hành của hubblesite.org, NASA, PD): quả cầu đỏ cam, vùng sẫm, chỏm băng trắng ở cực nam. Thay ảnh ghép Viking (màu vàng be, không ra đỏ cam ở ô nhỏ). Cắt 1,19:1."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun with two empty orbit paths",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q5.q5_closer": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q5.q5_closer.jpg",
+        "method": "drawn"
+      },
+      "title": "Mercury on the inner path, Earth on the outer",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q5.q5_lighter": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q5.q5_lighter.jpg",
+        "method": "drawn"
+      },
+      "title": "Small Mercury next to a bigger Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q5.q5_hotter": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q5.q5_hotter.jpg",
+        "method": "drawn"
+      },
+      "title": "Mercury glowing orange with heat",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q5.q5_no_moon": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q5.q5_no_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "Mercury alone, Earth with its Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p4"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "The Moon moving on its path around Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    },
+    "vocab.orbit": {
+      "same_as": "q1.q1_orbit"
+    },
+    "vocab.path": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.straight": {
+      "same_as": "learn.read.read_think_straight"
+    },
+    "vocab.galaxy": {
+      "same_as": "q1.q1_galaxy"
+    },
+    "vocab.milky_way": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.galactic_year": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.reward.galactic_year.jpg",
+        "method": "drawn"
+      },
+      "title": "A spiral galaxy with the Sun far from its centre",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    }
+  }
+}

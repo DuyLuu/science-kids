@@ -1,0 +1,394 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mars_23_aug_2003_hubble.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mars_23_aug_2003_hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mars 23 aug 2003 hubble",
+      "author": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mars_23_aug_2003_hubble.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.84
+      },
+      "note": "SK-102 (designer 02/12 lượt 6): mục chép từ Discoverer he-mat-troi/cac-hanh-tinh-da learn.explore.explore_mars (same_as không sang nhóm tuổi khác); đã xem lại ảnh như ảnh mới. Sao Hoả chụp bằng Hubble ngày 23/8/2003 (NASA, ESA, Hubble Heritage Team; bản phát hành của hubblesite.org, NASA, PD): quả cầu đỏ cam, vùng sẫm, chỏm băng trắng ở cực nam. Thay ảnh ghép Viking (màu vàng be, không ra đỏ cam ở ô nhỏ). Cắt 1,19:1."
+    },
+    "w2": {
+      "same_as": "read_p4",
+      "lesson": "he-mat-troi-va-trong-luc/vi-sao-co-mua"
+    },
+    "w3": {
+      "same_as": "arrange_test",
+      "lesson": "he-mat-troi-va-trong-luc/mat-troi-o-giua"
+    },
+    "w3.w3_sun_middle": {
+      "same_as": "arrange_change",
+      "lesson": "he-mat-troi-va-trong-luc/mat-troi-o-giua"
+    },
+    "w3.w3_earth_middle": {
+      "same_as": "arrange_model",
+      "lesson": "he-mat-troi-va-trong-luc/mat-troi-o-giua"
+    },
+    "w3.w3_jupiter_middle": {
+      "same_as": "read_think_moons",
+      "lesson": "he-mat-troi-va-trong-luc/mat-troi-o-giua"
+    },
+    "w3.w3_star_rings": {
+      "same_as": "read_think_stars",
+      "lesson": "he-mat-troi-va-trong-luc/mat-troi-o-giua"
+    },
+    "learn.read.read_p1": {
+      "source": "Openverse/WordPress Photo Directory",
+      "openverse_id": "b88d4a2d-fd9e-4d81-87bf-fe2b400215ff",
+      "source_url": "https://wordpress.org/photos/photo/645621a993/",
+      "file_url": "https://pd.w.org/2022/02/645621a993a0e1be3.41889269-2048x1536.jpg",
+      "title": "A serene forest scene with a clear stream reflecting the surrounding lush green trees. Moss-covered fallen trees are partially submerged in the water, and a rocky embankment lines the stream’s edge.…",
+      "author": "Rafel Jesús",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-102 (designer 02/12 lượt 6): suối trong giữa rừng xanh, đá phủ rêu; không người, không chữ."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun with Venus, Earth and Mars on their paths",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ISS-51_Moon,_Earth%27s_limb_and_the_thin_blue_atmosphere.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/ISS-51_Moon%2C_Earth%27s_limb_and_the_thin_blue_atmosphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "ISS-51 Moon, Earth's limb and the thin blue atmosphere",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:ISS-51_Moon,_Earth%27s_limb_and_the_thin_blue_atmosphere.jpg",
+      "note": "SK-102 (designer 02/12 lượt 6): ảnh NASA từ Trạm Vũ trụ (ISS-51), phạm vi công cộng: mép Trái Đất, lớp khí xanh mỏng, Mặt Trăng trên nền đen; dưới chỉ là biển và mây, không thấy đất liền, không thấy Đông Nam Á; không thấy thân trạm."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PIA16453-MarsCuriosityRover-RocknestPanorama-20121126.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/PIA16453-MarsCuriosityRover-RocknestPanorama-20121126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rocky ground on Mars seen by the Curiosity rover",
+      "author": "NASA/JPL-Caltech/Malin Space Science Systems",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:PIA16453-MarsCuriosityRover-RocknestPanorama-20121126.jpg",
+      "crop": {
+        "left": 0.33,
+        "top": 0,
+        "width": 0.329,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12 lượt 6): ảnh xe Curiosity ở Rocknest (PIA16453), credit NASA/JPL-Caltech/MSSS, phạm vi công cộng theo chính sách ảnh JPL; cắt 3:2 phần đồng bằng đá và đồi xa, không thấy thân xe."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eberswalde._Delta.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Eberswalde._Delta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "An ancient river delta on Mars seen from orbit",
+      "author": "NASA/JPL/Malin Space Science Systems",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Eberswalde._Delta.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.59
+      },
+      "note": "SK-102 (designer 02/12 lượt 6): châu thổ cổ trong hố Eberswalde chụp từ Mars Global Surveyor, credit NASA/JPL/Malin Space Science Systems (có NASA), phạm vi công cộng; cắt bỏ thước tỉ lệ."
+    },
+    "learn.read.read_think_ice": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.learn.read.read_think_ice.jpg",
+        "method": "drawn"
+      },
+      "title": "White ice on red rocky ground",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "learn.read.read_think_seas": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.learn.read.read_think_seas.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue sea between red rocks",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "learn.read.read_think_boils": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.learn.read.read_think_boils.jpg",
+        "method": "drawn"
+      },
+      "title": "A steaming pool on red rocky ground",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "arrange.arrange_sun": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.arrange.arrange_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun, glowing in dark space",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "arrange.arrange_liquid": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.arrange.arrange_liquid.jpg",
+        "method": "drawn"
+      },
+      "title": "A stream of water flowing between green banks",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "arrange.arrange_orbit": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.arrange.arrange_orbit.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth on its round path around the Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "arrange.arrange_life": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.arrange.arrange_life.jpg",
+        "method": "drawn"
+      },
+      "title": "Plants, a frog and a fish by a pond",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "arrange.arrange_warm": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.arrange.arrange_warm.jpg",
+        "method": "drawn"
+      },
+      "title": "A green meadow on a mild, sunny day",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "arrange.arrange_distance": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.arrange.arrange_distance.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth a good way from the Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q1.q1_atmosphere": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q1.q1_atmosphere.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth wrapped in a soft blue layer",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q1.q1_temperature": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q1.q1_temperature.jpg",
+        "method": "drawn"
+      },
+      "title": "A thermometer with a red column",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q1.q1_orbit": {
+      "same_as": "q1_orbit",
+      "lesson": "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu"
+    },
+    "q1.q1_axis": {
+      "same_as": "q1_axis",
+      "lesson": "he-mat-troi-va-trong-luc/vi-sao-co-mua"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_liquid"
+    },
+    "q2.q2_distance": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q2.q2_distance.jpg",
+        "method": "drawn"
+      },
+      "title": "Three Earths at three distances, the middle one bright",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q2.q2_atmosphere": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q2.q2_atmosphere.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick blue layers of air above Earth's curve",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q2.q2_moon": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q2.q2_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth and its Moon side by side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q2.q2_tilt": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q2.q2_tilt.jpg",
+        "method": "drawn"
+      },
+      "title": "A tilted Earth next to the Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q2.q2_wind": {
+      "same_as": "q2_wind",
+      "lesson": "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu"
+    },
+    "q3": {
+      "same_as": "learn.read.read_think_ice"
+    },
+    "q3.q3_once_water": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q3.q3_once_water.jpg",
+        "method": "drawn"
+      },
+      "title": "A dry, winding riverbed on red ground",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q3.q3_rivers_now": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q3.q3_rivers_now.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue river flowing across red ground",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q3.q3_life_now": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q3.q3_life_now.jpg",
+        "method": "drawn"
+      },
+      "title": "Green plants growing on red ground",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q3.q3_hotter": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q3.q3_hotter.jpg",
+        "method": "drawn"
+      },
+      "title": "Heat rising from red ground under a big Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A small planet very close to a big star",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q4.q4_too_hot": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q4.q4_too_hot.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing orange planet with no water",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q4.q4_frozen": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q4.q4_frozen.jpg",
+        "method": "drawn"
+      },
+      "title": "An icy white planet",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q4.q4_like_earth": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q4.q4_like_earth.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue and green planet with clouds",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q4.q4_no_gravity": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q4.q4_no_gravity.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey planet with rocks drifting away",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q5.q5_far_thin": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q5.q5_far_thin.jpg",
+        "method": "drawn"
+      },
+      "title": "Mars far from the Sun, with a thin air layer",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q5.q5_red": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q5.q5_red.jpg",
+        "method": "drawn"
+      },
+      "title": "A very red Mars with light bouncing off",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q5.q5_no_gravity": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q5.q5_no_gravity.jpg",
+        "method": "drawn"
+      },
+      "title": "Mars with rocks and ice drifting away",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q5.q5_spin": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.q5.q5_spin.jpg",
+        "method": "drawn"
+      },
+      "title": "Mars with blurred bands as if spinning fast",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p4"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey planet with no air, lit by the Sun",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "vocab.liquid": {
+      "same_as": "arrange.arrange_liquid"
+    },
+    "vocab.temperature": {
+      "same_as": "q1.q1_temperature"
+    },
+    "vocab.atmosphere": {
+      "same_as": "q1.q1_atmosphere"
+    },
+    "vocab.frozen": {
+      "same_as": "learn.read.read_think_ice"
+    },
+    "vocab.rover": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.vocab.rover.jpg",
+        "method": "drawn"
+      },
+      "title": "A six-wheeled rover on red rocky ground",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai8.mjs"
+    },
+    "reward.mars_ice_cap": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mars_Viking_MDIM21_ClrMosaic_65N90N_NPOLAR.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mars_Viking_MDIM21_ClrMosaic_65N90N_NPOLAR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The north polar ice cap of Mars",
+      "author": "NASA / Jet Propulsion Lab / USGS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mars_Viking_MDIM21_ClrMosaic_65N90N_NPOLAR.jpg",
+      "note": "SK-102 (designer 02/12 lượt 6): ảnh ghép Viking (NASA/JPL/USGS), phạm vi công cộng: chỏm băng trắng xoáy trên nền đất đỏ."
+    }
+  }
+}

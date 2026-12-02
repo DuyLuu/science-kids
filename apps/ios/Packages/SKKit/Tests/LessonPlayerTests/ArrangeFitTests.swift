@@ -186,7 +186,7 @@ import Testing
     func everyBoardOfThePackPlaysAndFitsIPhone16() async throws {
         let root = try #require(PackVoiceTests.builtPack)
         let pack = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
-        #expect(pack.rejected.isEmpty, "the 0.4.0 app opens every topic (SK-101 pack 2159434a3473): \(pack.rejected)")
+        #expect(pack.rejected.isEmpty, "the 0.4.0 app opens every topic (SK-101 pack 2159434a3473, lượt 6 pack 3d5e5f925b61): \(pack.rejected)")
         var explorer: [String: Int] = [:]
         var found: [String] = []
         for topic in pack.library.topics {

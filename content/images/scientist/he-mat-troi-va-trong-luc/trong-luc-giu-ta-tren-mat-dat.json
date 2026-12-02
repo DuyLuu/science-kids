@@ -1,0 +1,429 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "arrange_low",
+      "lesson": "he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron"
+    },
+    "w2": {
+      "same_as": "w1",
+      "lesson": "he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "Balls falling towards Earth from four sides",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A big Earth next to a much smaller Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon,_AS11-40-5877_(21472308758).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877_%2821472308758%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A boot print in grey Moon dust",
+      "author": "Buzz Aldrin",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Buzz_Aldrin%27s_bootprint_on_the_Moon,_AS11-40-5877_(21472308758).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.24,
+        "width": 1,
+        "height": 0.665
+      },
+      "note": "SK-102 (designer 02/12): vết giày Apollo 11 (AS11-40-5877, NASA, PD) trên bụi xám; không người, không chân, không chữ. Cắt 3:2 giữ trọn vết giày."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Two balls falling side by side, a feather drifting slowly",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:International_Space_Station_after_undocking_of_STS-132.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/International_Space_Station_after_undocking_of_STS-132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A space station high above Earth's clouds",
+      "author": "NASA/Crew of STS-132",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:International_Space_Station_after_undocking_of_STS-132.jpg",
+      "note": "SK-102 (designer 02/12): trạm ISS trọn với pin mặt trời, bên dưới là biển và mây (không đất liền, không bờ biển nhận ra được, không thấy Đông Nam Á; kiểm bằng mắt); chữ trên thân trạm quá nhỏ để đọc; không phi hành gia."
+    },
+    "learn.read.read_think_heavy": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.learn.read.read_think_heavy.jpg",
+        "method": "drawn"
+      },
+      "title": "Heavy ball landed, light ball still falling",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Heavy and light balls landing side by side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "learn.read.read_think_light": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.learn.read.read_think_light.jpg",
+        "method": "drawn"
+      },
+      "title": "Light ball landed, heavy ball still falling",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "arrange.arrange_pebble": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A pebble on the sand",
+      "author": "Foncea ( talk )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-102 (designer 02/12): cùng ảnh Discoverer ho-hap w1_stone (CC0). Khác brief: hòn sỏi vàng nhạt, không xám; không cắt (ảnh 640 px)."
+    },
+    "arrange.arrange_elephant": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "48bb762f-aece-4974-bae3-00315db249d8",
+      "source_url": "https://www.flickr.com/photos/13604536@N02/52277816507",
+      "file_url": "https://live.staticflickr.com/65535/52277816507_954113a3f7_b.jpg",
+      "title": "African Savanna Elephant",
+      "author": "danielle.brigida",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): voi châu Phi trưởng thành đứng trên cỏ khô, thấy trọn thân; không người, không xe. Kiểm tay trang Flickr: CC BY 2.0, tác giả danielle.brigida."
+    },
+    "arrange.arrange_mountain": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "ffb2f645-72e7-4951-8eeb-135507054fcc",
+      "source_url": "https://www.flickr.com/photos/155686653@N02/34557283993",
+      "file_url": "https://live.staticflickr.com/4250/34557283993_98fecd61ac_b.jpg",
+      "title": "Matterhorn",
+      "author": "Mangiafazula07",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): núi Matterhorn đứng riêng, đỉnh tuyết, trời xanh, hồ nhỏ phía trước; không nhà, không đường, không người. Kiểm tay trang Flickr: CC BY 2.0, tác giả Mangiafazula07."
+    },
+    "arrange.arrange_moon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Full_moon_by_Ram_Samudrala.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Full_moon_by_Ram_Samudrala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Full moon by Ram Samudrala",
+      "author": "Ram samudrala",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.105,
+        "top": 0,
+        "width": 0.791,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): trăng tròn rõ vùng tối sáng, nền đen; khác ảnh w1 bài 1. Cắt vuông."
+    },
+    "arrange.arrange_earth": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EPIC_View_of_Earth_(SVS30610_-_dscovr_epic_americas_dxm_crop).png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/EPIC_View_of_Earth_%28SVS30610_-_dscovr_epic_americas_dxm_crop%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The whole round Earth seen from space",
+      "author": "NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:EPIC_View_of_Earth_(SVS30610_-_dscovr_epic_americas_dxm_crop).png",
+      "crop": {
+        "left": 0.21875,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): cùng ảnh read_p5 bài 1 (DSCOVR EPIC châu Mỹ, PD), bản cắt vuông cho thẻ ráp; không thấy Đông Nam Á."
+    },
+    "arrange.arrange_sun": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SDO_20240810_000000_4096_HMIIC_(HMI).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/SDO_20240810_000000_4096_HMIIC_%28HMI%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The glowing Sun against a black sky",
+      "author": "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:SDO_20240810_000000_4096_HMIIC_(HMI).jpg",
+      "crop": {
+        "left": 0.02,
+        "top": 0.0,
+        "width": 0.96,
+        "height": 0.96
+      },
+      "note": "SK-102 (designer 02/12): Mặt Trời SDO/HMI ánh sáng thấy được, đĩa cam trọn, vài vết đen; cắt bỏ dòng chữ ngày giờ nhỏ ở góc dưới trái."
+    },
+    "experiment.exp.exp_pred_together": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.experiment.exp.exp_pred_together.jpg",
+        "method": "drawn"
+      },
+      "title": "A falling book with the paper still on top",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "experiment.exp.exp_pred_behind": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.experiment.exp.exp_pred_behind.jpg",
+        "method": "drawn"
+      },
+      "title": "A falling book, the paper drifting high above it",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "experiment.exp.exp_pred_off": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.experiment.exp.exp_pred_off.jpg",
+        "method": "drawn"
+      },
+      "title": "A falling book, the paper sliding off one side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A book and a sheet of paper side by side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "A book and a scrunched paper ball side by side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A flat sheet of paper on top of a book",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "Three drops of a book and paper, side by side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "experiment.exp.exp_obs_together": {
+      "same_as": "experiment.exp.exp_pred_together"
+    },
+    "experiment.exp.exp_obs_behind": {
+      "same_as": "experiment.exp.exp_pred_behind"
+    },
+    "experiment.exp.exp_obs_off": {
+      "same_as": "experiment.exp.exp_pred_off"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q1.q1_force": {
+      "source": "Openverse/Rawpixel",
+      "openverse_id": "4ca37e51-bb94-457e-8723-147335c8685f",
+      "source_url": "https://www.rawpixel.com/image/6018430/kite-the-sky-free-public-domain-cc0-photo",
+      "file_url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2Zyc2t5X2tpdGVzX2ZyZWVkb21fd2luZC1pbWFnZS1reWJhbmVqcC5qcGc.jpg",
+      "title": "Kite sky",
+      "author": "Unknown",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-102 (designer 02/12): chuỗi diều bay trên trời xanh, dây diều căng chạy ra khỏi mép ảnh; không người, không chữ. Khác brief: nhiều diều trên một dây."
+    },
+    "q1.q1_mass": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "69958ef0-9b29-4b65-aaf6-44568cad1c2b",
+      "source_url": "https://www.flickr.com/photos/185889755@N06/54379962020",
+      "file_url": "https://live.staticflickr.com/65535/54379962020_13a84f594b_b.jpg",
+      "title": "Glacial erratic",
+      "author": "jkiscycling",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): tảng đá lớn nằm riêng trên sườn cỏ; không người, không vật nhân tạo. Kiểm tay trang Flickr: CC BY 2.0, tác giả jkiscycling."
+    },
+    "q1.q1_horizon": {
+      "same_as": "q1_horizon",
+      "lesson": "he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron"
+    },
+    "q1.q1_shadow": {
+      "same_as": "q1_shadow",
+      "lesson": "he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with a red dot on its lower side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "q3.q3_centre": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q3.q3_centre.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball falling up the page onto Earth's lower side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "q3.q3_space": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q3.q3_space.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball moving down the page, away from Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "q3.q3_north": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q3.q3_north.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball sliding around Earth towards the top",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "q3.q3_still": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q3.q3_still.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball hanging still near Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "q4": {
+      "same_as": "experiment.exp.exp_s1"
+    },
+    "q4.q4_sheet": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q4.q4_sheet.jpg",
+        "method": "drawn"
+      },
+      "title": "A blank sheet of white paper",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs. Brief ghi [ảnh]: vẽ vì bốn ảnh thật không tìm được cùng nền trơn, cùng ánh sáng (luật khung 8); đề nghị content-editor đổi nhãn brief thành [hình vẽ]."
+    },
+    "q4.q4_crumpled": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q4.q4_crumpled.jpg",
+        "method": "drawn"
+      },
+      "title": "A crumpled ball of white paper",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs. Brief ghi [ảnh]: vẽ vì bốn ảnh thật không tìm được cùng nền trơn, cùng ánh sáng (luật khung 8); đề nghị content-editor đổi nhãn brief thành [hình vẽ]."
+    },
+    "q4.q4_pebble": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q4.q4_pebble.jpg",
+        "method": "drawn"
+      },
+      "title": "A small smooth stone",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs. Brief ghi [ảnh]: vẽ vì bốn ảnh thật không tìm được cùng nền trơn, cùng ánh sáng (luật khung 8); đề nghị content-editor đổi nhãn brief thành [hình vẽ]."
+    },
+    "q4.q4_apple": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q4.q4_apple.jpg",
+        "method": "drawn"
+      },
+      "title": "A red apple",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs. Brief ghi [ảnh]: vẽ vì bốn ảnh thật không tìm được cùng nền trơn, cùng ánh sáng (luật khung 8); đề nghị content-editor đổi nhãn brief thành [hình vẽ]."
+    },
+    "q5": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q5.q5_together": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q5.q5_together.jpg",
+        "method": "drawn"
+      },
+      "title": "A hammer and a feather lying side by side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "q5.q5_hammer": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q5.q5_hammer.jpg",
+        "method": "drawn"
+      },
+      "title": "Hammer on the ground, feather still in the air",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "q5.q5_floats": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q5.q5_floats.jpg",
+        "method": "drawn"
+      },
+      "title": "A feather floating high above the ground",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "q5.q5_neither": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.q5.q5_neither.jpg",
+        "method": "drawn"
+      },
+      "title": "A hammer and a feather both hanging in the air",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p5"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball bouncing low on Earth, high on the Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    },
+    "vocab.gravity": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.force": {
+      "same_as": "q1.q1_force"
+    },
+    "vocab.mass": {
+      "same_as": "q1.q1_mass"
+    },
+    "vocab.weight": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.astronaut": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.hammer_feather": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat.reward.hammer_feather.jpg",
+        "method": "drawn"
+      },
+      "title": "A hammer and feather falling side by side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
+    }
+  }
+}

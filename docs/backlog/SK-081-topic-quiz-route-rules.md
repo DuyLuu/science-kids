@@ -29,8 +29,8 @@ Mỗi chủ đề có nhiều dạng Chơi và Quiz khác nhau, độ khó tăng
 
 | Bậc | Explorer (luôn một việc một lúc) | Discoverer | Scientist |
 | --- | --- | --- | --- |
-| 1 | 2 lựa chọn · 2 giỏ, 4 thẻ dễ phân biệt · 3 thẻ có ô mốc | Dễ: SC, TF, điền từ · giỏ 3 giỏ ở bài 1–2 · `row` có mũi tên, không mắt trống | Dễ |
-| 2 | 3 lựa chọn · 2 giỏ, 4 thẻ gần nhau hơn · 3 thẻ, có hoặc không mốc | Vừa: OS, biểu đồ cột · giỏ ở giữa chủ đề (tiêu chí phải suy nghĩ, không chỉ nhìn hình) · `row` mắt trống · `stack`, `cycle`, `axis` ráp rồi chấm, không nhãn | Vừa: `arrange_board` |
+| 1 | 2 lựa chọn · 2 giỏ, 4 thẻ dễ phân biệt · 3 thẻ có ô mốc | Dễ: SC, TF, điền từ · giỏ 3 giỏ ở bài 1–2 · `row` có mũi tên, không mắt trống | Dễ · `row`/`axis` có mốc, không nhãn mũi tên, không số đo (pm 02/12, SK-102) |
+| 2 | 3 lựa chọn · 2 giỏ, 4 thẻ gần nhau hơn · 3 thẻ, có hoặc không mốc | Vừa: OS, biểu đồ cột · giỏ ở giữa chủ đề (tiêu chí phải suy nghĩ, không chỉ nhìn hình) · `row` mắt trống · `stack`, `cycle`, `axis` ráp rồi chấm, không nhãn | Vừa: `arrange_board` còn lại (`stack`, `cycle`, `row`/`axis` không mốc) |
 | 3 | 3 giỏ, 5 thẻ · 3 thẻ không mốc · lựa chọn gần giống nhau | Vừa có thẻ nhiễu · `stack` có nhãn tầng · `cycle` gắn tên mũi tên · `axis` có số đo | `arrange_board` + `follow_up` |
 | 4 | Ráp hình lớn: 3 giỏ, 6 thẻ, hoặc 4 thẻ ráp, lấy từ nhiều bài | Khó: `tree`, `table` · ráp hình lớn (`claim_check` là Khó nhưng ở câu 6, không tính bậc) | Khó: `balance`, `web_effect` · ráp hình lớn |
 

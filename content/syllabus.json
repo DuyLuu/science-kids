@@ -1823,7 +1823,8 @@
                 "the-function-of-roots",
                 "plants-without-roots"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "0c17212d-1e11-44b9-9dfa-05fafab73927"
             },
             {
               "number": 2,
@@ -1834,7 +1835,8 @@
               "oak_lessons": [
                 "how-water-is-transported-in-plants"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "b9db74d6-e188-49d8-a5fb-d56c13aad5f7"
             },
             {
               "number": 3,
@@ -1845,7 +1847,8 @@
               "oak_lessons": [
                 "the-function-of-leaves"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "8d34b089-624f-49e2-9c27-2db8ee10d5f9"
             },
             {
               "number": 4,
@@ -1860,7 +1863,8 @@
                 "what-plants-need-review",
                 "what-plants-need-final-review"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "113df26f-7f2d-4a53-a086-aef17aa96c21"
             },
             {
               "number": 5,
@@ -1873,7 +1877,8 @@
                 "the-parts-of-a-flower",
                 "pollination"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "c015c65b-d621-4aa0-ae30-9915e51aba9d"
             },
             {
               "number": 6,
@@ -1883,7 +1888,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "987bdfd1-26bc-4fc9-895d-ade990ebaff5"
             },
             {
               "number": 7,
@@ -1894,7 +1900,8 @@
               "oak_lessons": [
                 "seed-formation-and-seed-dispersal"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "9a159700-2718-4930-88b9-d95454061c51"
             },
             {
               "number": 8,
@@ -1904,7 +1911,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "adf0cbbf-726b-448d-ac6b-2e93bd6a239a"
             },
             {
               "number": 9,
@@ -1915,9 +1923,11 @@
               "oak_lessons": [
                 "comparing-what-plants-need-in-different-habitats"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "9794e6fd-ea85-4378-9877-bec6e52abbe5"
             }
-          ]
+          ],
+          "topic_id": "e3fa3f26-3275-4e0e-ba98-13502ee1e7af"
         },
         {
           "key": "introduction-to-light-and-shadows",
@@ -2253,7 +2263,8 @@
                 "the-shape-of-earth",
                 "the-shape-of-objects-in-space"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "0827b01c-8098-4134-9758-9e37b84f7fa2"
             },
             {
               "number": 2,
@@ -2264,7 +2275,8 @@
               "oak_lessons": [
                 "introduction-to-gravity"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "fdf2deba-29d8-4334-a6ff-7a701b42ad6b"
             },
             {
               "number": 3,
@@ -2275,7 +2287,8 @@
               "oak_lessons": [
                 "the-movement-of-the-planets-around-the-sun"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "59af5aa1-127c-4ce5-835a-35aa72accc07"
             },
             {
               "number": 4,
@@ -2296,7 +2309,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "f4de12d5-5335-41f3-93a4-3d0cbd8d11ad"
             },
             {
               "number": 6,
@@ -2307,7 +2321,8 @@
               "oak_lessons": [
                 "the-relative-sizes-of-the-earth-sun-and-moon-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "eb50829f-7e66-4960-9964-69fce294e6bb"
             },
             {
               "number": 7,
@@ -2318,7 +2333,8 @@
               "oak_lessons": [
                 "scientific-theories-from-the-past-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "4288b2f5-b58c-4b4c-9e39-b04f2418b179"
             },
             {
               "number": 8,
@@ -2328,7 +2344,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "c30126d6-b5fb-407f-8b17-5ea80818de29"
             }
           ],
           "topic_id": "fb0b4266-26c8-4c24-83ac-f59013a5c953"

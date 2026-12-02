@@ -20,6 +20,26 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "SK-101: chép từ Discoverer he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam q4.q4_summer. SK-065 (designer 23/11): bãi biển Matala (đảo Crete, Hy Lạp, nửa phía bắc) nắng gắt: cát vàng, biển xanh, vách đá vàng, trời xanh; không thấy người nhận ra được."
     },
+    "w3": {
+      "same_as": "arrange.arrange_sun",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "w3.w3_loop": {
+      "same_as": "q2.q2_both",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh"
+    },
+    "w3.w3_into_sun": {
+      "same_as": "q2.q2_pull_only",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh"
+    },
+    "w3.w3_away": {
+      "same_as": "q2.q2_speed_only",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh"
+    },
+    "w3.w3_wind": {
+      "same_as": "q2.q2_wind",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh"
+    },
     "learn.read.read_p1": {
       "own": {
         "file": "content/images/own/he-mat-troi-va-trong-luc/vi-sao-co-mua.learn.read.read_p1.jpg",

@@ -1,0 +1,333 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "read_p2",
+      "lesson": "he-mat-troi-va-trong-luc/vi-sao-co-mua"
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hopewell,_NB,_Canada_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hopewell%2C_NB%2C_Canada_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hopewell, NB, Canada - panoramio",
+      "author": "rokker",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-102 (designer 02/12 lượt 6): mục chép từ Discoverer dai-duong/song-va-thuy-trieu tray.tray_high_tide (same_as không sang nhóm tuổi khác); đã xem lại ảnh như ảnh mới. SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 13): Hopewell Rocks, vịnh Fundy (Ca-na-đa) lúc triều lên, mùa hè: nước biển nâu đỏ dâng bao quanh chân các cột đá có cây, không còn bãi; cắt bỏ lan can gỗ ở góc phải dưới. Cùng nơi, cùng mùa với tray_low_tide, chỉ khác mực nước."
+    },
+    "learn.read.read_p1": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "73e0bff5-1c6b-4bf3-bbb2-763f8329a772",
+      "source_url": "https://www.flickr.com/photos/9298216@N08/6423517527",
+      "file_url": "https://live.staticflickr.com/6225/6423517527_368ecc8889_b.jpg",
+      "title": "Southport beach in low tide",
+      "author": "Ben124.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-102 (designer 02/12 lượt 6): bãi cát ướt rộng lúc triều xuống ở Southport (Anh), mép nước ở rất xa, trời mây; không người làm chủ thể, không chữ."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth's ocean bulging on two sides, with the Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "One beach marked at four places as Earth spins",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Sun, Earth and Moon lined up, then at right angles",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "The Moon moves a little along its path each day",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "learn.read.read_think_bigger": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.learn.read.read_think_bigger.jpg",
+        "method": "drawn"
+      },
+      "title": "A beach with very high and very low water",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "learn.read.read_think_smaller": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.learn.read.read_think_smaller.jpg",
+        "method": "drawn"
+      },
+      "title": "A beach where the water rises and falls a little",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "learn.read.read_think_none": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.learn.read.read_think_none.jpg",
+        "method": "drawn"
+      },
+      "title": "A beach where the water stays at one level",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "arrange.arrange_low_half": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.arrange.arrange_low_half.jpg",
+        "method": "drawn"
+      },
+      "title": "A half Moon over a rock at low water",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "arrange.arrange_high_full": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.arrange.arrange_high_full.jpg",
+        "method": "drawn"
+      },
+      "title": "A full Moon over a rock at high water",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "arrange.arrange_low_full": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.arrange.arrange_low_full.jpg",
+        "method": "drawn"
+      },
+      "title": "A full Moon over a rock at low water",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "arrange.arrange_high_half": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.arrange.arrange_high_half.jpg",
+        "method": "drawn"
+      },
+      "title": "A half Moon over a rock at high water",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall wooden post standing in the sea",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "High sea water around a rocky shore",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q1.q1_bulge": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q1.q1_wave": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q1.q1_wave.jpg",
+        "method": "drawn"
+      },
+      "title": "A curling ocean wave",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q1.q1_orbit": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q1.q1_orbit.jpg",
+        "method": "drawn"
+      },
+      "title": "The Moon on its path around Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q1.q1_axis": {
+      "same_as": "q1_axis",
+      "lesson": "he-mat-troi-va-trong-luc/vi-sao-co-mua"
+    },
+    "q2": {
+      "same_as": "q6"
+    },
+    "q2.q2_near_pull": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q2.q2_near_pull.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea heaped up under a big Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q2.q2_two_bulges": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q2.q2_two_bulges.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with water bulging out on both sides",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q2.q2_spin": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q2.q2_spin.jpg",
+        "method": "drawn"
+      },
+      "title": "A small Earth with one beach marked twice",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q2.q2_wind": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q2.q2_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Palm trees bending in the wind by the sea",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q2.q2_moon_twice": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q2.q2_moon_twice.jpg",
+        "method": "drawn"
+      },
+      "title": "The Moon at two places on its path",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q3.q3_half_day": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q3.q3_half_day.jpg",
+        "method": "drawn"
+      },
+      "title": "A beach in the bulge away from the Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q3.q3_six_hours": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q3.q3_six_hours.jpg",
+        "method": "drawn"
+      },
+      "title": "A beach between the two bulges",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q3.q3_one_day": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q3.q3_one_day.jpg",
+        "method": "drawn"
+      },
+      "title": "A beach back in the bulge facing the Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q3.q3_one_month": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q3.q3_one_month.jpg",
+        "method": "drawn"
+      },
+      "title": "The Moon at many places around Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q4": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "ce913be6-b0b3-4748-be8f-fda8f7ae08d9",
+      "source_url": "https://www.flickr.com/photos/192850685@N07/51142952479",
+      "file_url": "https://live.staticflickr.com/65535/51142952479_9751549d4d_b.jpg",
+      "title": "A full Moon over the sea",
+      "author": "Poppy Thomas Hill",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-102 (designer 02/12 lượt 6): mục chép từ Discoverer he-mat-troi/mat-trang-trang-tron-trang-khuyet tray.tray_full_sea (same_as không sang nhóm tuổi khác); đã xem lại ảnh như ảnh mới. SK-065 (designer 23/11), khác brief một chút: trăng tròn trên mặt biển lúc trời xanh thẫm, chưa thấy rõ vệt sáng trên sóng; không thuyền, không người."
+    },
+    "q5": {
+      "same_as": "learn.read.read_think_bigger"
+    },
+    "q5.q5_line_up": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q5.q5_line_up.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun, Earth and Moon in a straight line",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q5.q5_only_moon": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q5.q5_only_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "The Moon very close to Earth",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q5.q5_bright": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q5.q5_bright.jpg",
+        "method": "drawn"
+      },
+      "title": "A big, bright full Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q5.q5_more_water": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q5.q5_more_water.jpg",
+        "method": "drawn"
+      },
+      "title": "Heavy rain falling on the sea",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "q6": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth and the Moon seen from above",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth and the Sun, with no Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+    },
+    "vocab.tide": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.bulge": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.spring_tide": {
+      "same_as": "learn.read.read_think_bigger"
+    },
+    "vocab.neap_tide": {
+      "same_as": "learn.read.read_think_smaller"
+    },
+    "vocab.gravity": {
+      "same_as": "q6"
+    },
+    "reward.tidal_bore": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Undular_bore_Araguari_River-Brazil-USGS-bws00026.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Undular_bore_Araguari_River-Brazil-USGS-bws00026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A tidal bore on the Araguari River, Brazil",
+      "author": "USGS: Susan Bartsch-Winkler and David K. Lynch",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Undular_bore_Araguari_River-Brazil-USGS-bws00026.jpg",
+      "crop": {
+        "left": 0.3,
+        "top": 0.3,
+        "width": 0.466,
+        "height": 0.7
+      },
+      "note": "SK-102 (designer 02/12 lượt 6): ảnh USGS (phạm vi công cộng), chụp từ máy bay: sóng triều nhiều gợn chạy ngược lên sông Araguari (Bra-xin); ảnh đen trắng; cắt bỏ cánh máy bay ở trên."
+    }
+  }
+}

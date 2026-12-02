@@ -58,9 +58,49 @@ import Testing
         #expect(opened.library.lesson(id: Sample.fixture.lessonID) == nil)
     }
 
+    /// SK-102 / SK-095 (lượt 6, pack `3d5e5f925b61`): every lesson of every `pack.json` in the
+    /// built pack decodes with the Swift model, nothing dropped (`skipped` empty: no block or quiz
+    /// format this app cannot render), and the library holds each one that is not archived or
+    /// sensitive. `ContentPack` itself only logs a lesson that does not decode, so `rejected`
+    /// alone would not catch it. Scientist #1 (8 lessons) and Discoverer #11 (9) by name.
+    @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackEveryLessonDecodes() async throws {
+        let root = try #require(TestPack.builtPack)
+        let opened = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
+        #expect(opened.rejected.isEmpty, "\(opened.rejected)")
+        let decoder = ContentDecoder()
+        var decoded = 0
+        var failures: [String] = []
+        for entry in opened.manifest.topics {
+            let data = try Data(contentsOf: root.appendingPathComponent(entry.path))
+            let object = try #require(try JSONSerialization.jsonObject(with: data) as? [String: Any], "\(entry.path)")
+            let topicObject = object["topic"] as? [String: Any] ?? [:]
+            let topicHidden = topicObject["archived"] as? Bool == true || topicObject["sensitive"] as? Bool == true
+            for (index, raw) in (object["lessons"] as? [Any] ?? []).enumerated() {
+                let place = "\(entry.slug) /lessons/\(index)"
+                do {
+                    let lesson = try decoder.decodeLesson(from: JSONSerialization.data(withJSONObject: raw))
+                    decoded += 1
+                    if !lesson.skipped.isEmpty { failures.append("\(place) \(lesson.slug): dropped \(lesson.skipped)") }
+                    if !topicHidden, !lesson.archived, !lesson.sensitive, opened.library.lesson(id: lesson.id) == nil {
+                        failures.append("\(place) \(lesson.slug): not in the library")
+                    }
+                } catch {
+                    failures.append("\(place): \(error)")
+                }
+            }
+        }
+        #expect(failures.isEmpty, "\(failures.joined(separator: "\n"))")
+        #expect(decoded > 0)
+        let scientist1 = try #require(opened.manifest.topics.first { $0.slug == "he-mat-troi-va-trong-luc" }, "SK-102 topic in the pack")
+        #expect(opened.library.topic(id: scientist1.id)?.lessons.count == 8, "Scientist #1: 8 lessons (SK-102)")
+        let plants = try #require(opened.manifest.topics.first { $0.slug == "cay-song-the-nao" }, "SK-095 topic in the pack")
+        #expect(opened.library.topic(id: plants.id)?.lessons.count == 9, "Discoverer #11: 9 lessons (SK-095)")
+    }
+
     static func expectOpens(_ root: URL, _ sample: Sample) async throws {
         // E4 30/11: the pack `68a72d33ba4c` needs app 0.3.0 (SK-080 `arrange_board`). SK-101: the pack
-        // `2159434a3473` is built with `--min-app-version 0.4.0` (Scientist blocks), the app's version.
+        // `2159434a3473` is built with `--min-app-version 0.4.0` (Scientist blocks), the app's version;
+        // lượt 6 pack `3d5e5f925b61` (SK-102 Scientist #1, SK-095 Discoverer #11) the same.
         let pack = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
         #expect(pack.rejected.isEmpty, "\(pack.rejected)")
         let topic = try #require(pack.library.topic(id: sample.topicID))

@@ -1,0 +1,442 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Full_Perigee_(not_Super!)_Moon_on_1-1-18_(39442516491).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Full_Perigee_%28not_Super%21%29_Moon_on_1-1-18_%2839442516491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A full Moon in a dark sky",
+      "author": "Stephen Rahn from Macon, GA, USA",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.125,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-102 (designer 02/12): cùng ảnh trăng rằm Discoverer mat-trang… q4_full (CC0), cắt 4:3 giữ trọn trăng; không cây, không nhà."
+    },
+    "w1.w1_earth_middle": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.w1.w1_earth_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "Sun, Earth and Moon in a line, Earth in the middle",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "w1.w1_moon_middle": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.w1.w1_moon_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "Sun, Moon and Earth in a line, Moon in the middle",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "w1.w1_cloud": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.w1.w1_cloud.jpg",
+        "method": "drawn"
+      },
+      "title": "A cloud covering half of the full Moon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "w1.w1_half": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.w1.w1_half.jpg",
+        "method": "drawn"
+      },
+      "title": "A Moon with its right half lit",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p1"
+    },
+    "learn.read.read_p1": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "6e1d39ac-1af0-48e5-a4b0-55579db2644a",
+      "source_url": "https://www.flickr.com/photos/14922165@N00/8994296058",
+      "file_url": "https://live.staticflickr.com/5350/8994296058_24d5d9e214_b.jpg",
+      "title": "Meadow Walk (1)",
+      "author": "Nicholas_T",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-102 (designer 02/12): đồng cỏ phẳng tới chân trời thẳng, trời xanh mây trắng; không người, không nhà, không đường (vài cây nhỏ ở chân trời). Kiểm tay trang Flickr: CC BY 2.0, tác giả Nicholas_T."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A curved sea hiding the bottom of a far ship",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Partial_Lunar_Eclipse_Panorama.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Partial_Lunar_Eclipse_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Partial Lunar Eclipse Panorama",
+      "author": "Dennis Chunikhin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.015,
+        "width": 1,
+        "height": 0.97
+      },
+      "note": "SK-102 (designer 02/12): nguyệt thực một phần, phần bóng đỏ sẫm, mép sáng phía dưới, ranh giới cong rõ; nền đen, không chữ. Khác ảnh tray_lunar_partial của Discoverer bài 8. Cắt nhẹ để tỉ lệ 1,07 (khung 3:2, ngưỡng 1,4)."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yb_southern_cross_cc.tif",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Yb_southern_cross_cc.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Yb southern cross cc",
+      "author": "ESO",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-102 (designer 02/12): chòm Nam Thập Tự cạnh tinh vân Túi Than tối, dải Ngân Hà; không đường nối sao, không nhãn, không chữ. ESO (CC BY 4.0, không phải ESA)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EPIC_View_of_Earth_(SVS30610_-_dscovr_epic_americas_dxm_crop).png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/EPIC_View_of_Earth_%28SVS30610_-_dscovr_epic_americas_dxm_crop%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The whole round Earth seen from space",
+      "author": "NASA's Scientific Visualization Studio - Marit Jentoft-Nilsen",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:EPIC_View_of_Earth_(SVS30610_-_dscovr_epic_americas_dxm_crop).png",
+      "crop": {
+        "left": 0.08,
+        "top": 0,
+        "width": 0.84,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): DSCOVR EPIC nhìn châu Mỹ (NASA, PD); quả cầu trọn trong khung, nền đen. Kiểm bằng mắt: không thấy Đông Nam Á/Biển Đông (tâm ảnh ở Bắc Mỹ, Đông Nam Á ở nửa bên kia). Khác ảnh surface (Blue Marble)."
+    },
+    "learn.read.read_think_round": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.learn.read.read_think_round.jpg",
+        "method": "drawn"
+      },
+      "title": "A round dark shadow on a wall",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "learn.read.read_think_line": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.learn.read.read_think_line.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin line of shadow on a wall",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "arrange.arrange_whole": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.arrange.arrange_whole.jpg",
+        "method": "drawn"
+      },
+      "title": "A whole sailing ship on the horizon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "arrange.arrange_low": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.arrange.arrange_low.jpg",
+        "method": "drawn"
+      },
+      "title": "A ship with its hull hidden below the horizon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "arrange.arrange_sails": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.arrange.arrange_sails.jpg",
+        "method": "drawn"
+      },
+      "title": "Only the top sail above the horizon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "arrange.arrange_mast": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.arrange.arrange_mast.jpg",
+        "method": "drawn"
+      },
+      "title": "Only a flag on the mast tip above the horizon",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "arrange.arrange_gone": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.arrange.arrange_gone.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty sea and sky",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q1.q1_evidence": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "101aad9d-aadc-4f38-aca3-1a20260e5bc6",
+      "source_url": "https://stocksnap.io/photo/footprints-sand-GBUFTJIRSS",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/GBUFTJIRSS.jpg",
+      "title": "Footprints Sand",
+      "author": "Sergei Gussev",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-102 (designer 02/12): hàng dấu chân trên cát ướt dọc mép sóng, đi xa dần; không người, không chữ."
+    },
+    "q1.q1_horizon": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "27045843-5d42-428f-8d2f-59f9b431e204",
+      "source_url": "https://stocksnap.io/photo/calm-sea-ZAN2P667WR",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/ZAN2P667WR.jpg",
+      "title": "Calm Sea",
+      "author": "Ghost Presenter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.32,
+        "top": 0,
+        "width": 0.68,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): biển lặng xanh, chân trời thẳng, trời xanh; cắt vuông lệch phải. Một đảo đá rất nhỏ ở chân trời (khác brief 'không đảo', chấp nhận vì nhỏ)."
+    },
+    "q1.q1_curve": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "efccd853-19bc-4814-b48d-e69e46713304",
+      "source_url": "https://www.flickr.com/photos/58411470@N00/54222366799",
+      "file_url": "https://live.staticflickr.com/65535/54222366799_06c00ec1f1_b.jpg",
+      "title": "The green ribbon",
+      "author": "kewl",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.3,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): cắt vuông vì ảnh dùng cả ô lựa chọn 4:5 và thẻ từ vựng 4:3; đường nhỏ uốn cong qua cánh đồng xanh, rừng và trời mây; không xe, không người. Khác brief: chụp ngang tầm mắt, không từ trên cao. Giấy phép CC BY 2.0 đã kiểm trên trang Flickr."
+    },
+    "q1.q1_shadow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schatten_eines_Baumes.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Schatten_eines_Baumes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Schatten eines Baumes",
+      "author": "Brataffe",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.667
+      },
+      "note": "SK-102 (designer 02/12): cùng ảnh vocab.shadow Discoverer bài 8; thân cây và bóng dài trên cỏ nắng, cắt vuông cho thẻ từ."
+    },
+    "q2": {
+      "same_as": "arrange.arrange_mast"
+    },
+    "q2.q2_curve": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q2.q2_curve.jpg",
+        "method": "drawn"
+      },
+      "title": "A ship's hull hidden behind a bulging sea",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q2.q2_sunk": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q2.q2_sunk.jpg",
+        "method": "drawn"
+      },
+      "title": "A ship tilting and sinking into a flat sea",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q2.q2_waves": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q2.q2_waves.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall wave in front of a ship",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q2.q2_tiny": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q2.q2_tiny.jpg",
+        "method": "drawn"
+      },
+      "title": "A whole ship, tiny and far away",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q3.q3_ship": {
+      "same_as": "arrange.arrange_low"
+    },
+    "q3.q3_shadow": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q3.q3_shadow.jpg",
+        "method": "drawn"
+      },
+      "title": "A Moon with a curved dark red shadow",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q3.q3_stars": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q3.q3_stars.jpg",
+        "method": "drawn"
+      },
+      "title": "A cross of four stars rising over hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q3.q3_flat": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q3.q3_flat.jpg",
+        "method": "drawn"
+      },
+      "title": "A flat green field under a blue sky",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q3.q3_sunrise": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q3.q3_sunrise.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun coming up over low hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Big_Meadows_Starry_Sky_(51834372833).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Big_Meadows_Starry_Sky_%2851834372833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A starry sky over a dark field",
+      "author": "ShenandoahNPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Big_Meadows_Starry_Sky_(51834372833).jpg",
+      "crop": {
+        "left": 0.055,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): trời sao, sao là chấm (không vệt quay), đồi tối ở đáy, một vệt sao băng nhỏ; không người, không đèn. NPS (PD). Hình câu bị ẩn (mọi lựa chọn có hình)."
+    },
+    "q4.q4_new": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q4.q4_new.jpg",
+        "method": "drawn"
+      },
+      "title": "An unfamiliar group of stars low over hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q4.q4_same": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q4.q4_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Seven stars in the shape of a ladle",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q4.q4_none": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q4.q4_none.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty dark sky over hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q4.q4_bigger": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q4.q4_bigger.jpg",
+        "method": "drawn"
+      },
+      "title": "Three very large stars over hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_think_round"
+    },
+    "q5.q5_every": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q5.q5_every.jpg",
+        "method": "drawn"
+      },
+      "title": "Three Moons, each with a curved shadow on a different side",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q5.q5_moon_round": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q5.q5_moon_round.jpg",
+        "method": "drawn"
+      },
+      "title": "A bright full Moon with no shadow",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q5.q5_dark": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q5.q5_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "A Moon almost hidden in a very dark shadow",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q5.q5_night": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.q5.q5_night.jpg",
+        "method": "drawn"
+      },
+      "title": "A small Moon high over dark hills",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "q6": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "5c6b3586-b5f1-42a7-a9e1-36f9733e1488",
+      "source_url": "https://www.flickr.com/photos/61063858@N02/10975287554",
+      "file_url": "https://live.staticflickr.com/5541/10975287554_acc356614a_b.jpg",
+      "title": "Driving Into The Storm",
+      "author": "mdalmuld",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-102 (designer 02/12): con đường thẳng qua đồng phẳng tới chân trời, mây lớn; không xe, không người, không biển báo có chữ. Kiểm tay trang Flickr: CC BY 2.0, tác giả mdalmuld."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A far ship, an eclipsed Moon and stars at dusk",
+      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai1.mjs"
+    },
+    "vocab.evidence": {
+      "same_as": "q1.q1_evidence"
+    },
+    "vocab.curve": {
+      "same_as": "q1.q1_curve"
+    },
+    "vocab.horizon": {
+      "same_as": "q1.q1_horizon"
+    },
+    "vocab.lunar_eclipse": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.sphere": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.earths_shadow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paranal_and_the_Shadow_of_the_Earth.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Paranal_and_the_Shadow_of_the_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Paranal and the Shadow of the Earth",
+      "author": "ESO/B. Tafreshi (twanight.org)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.6,
+        "top": 0,
+        "width": 0.345,
+        "height": 1
+      },
+      "note": "SK-102 (designer 02/12): dải xanh chàm (bóng Trái Đất) sát chân trời dưới dải hồng nhạt, trên đồi sa mạc; cắt vuông phần bên phải, không thấy đài thiên văn."
+    }
+  }
+}
