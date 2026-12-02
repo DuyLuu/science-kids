@@ -1,0 +1,384 @@
+{
+  "note": "SK-095 hat-di-xa: designer bài 6–9 (02/12 lượt 6).",
+  "images": {
+    "w1": {
+      "same_as": "explore_recall",
+      "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
+    },
+    "w2": {
+      "same_as": "explore_tubes",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "w2.w2_up": {
+      "same_as": "explore_up",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "w2.w2_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Soil_Health_NR_09_%2839041079692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dark, moist garden soil",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "crop": {
+        "left": 0.12,
+        "top": 0.299,
+        "width": 0.667,
+        "height": 0.402
+      },
+      "note": "Cùng ảnh với cay-song-the-nao/nuoc-di-trong-than-cay arrange.arrange_soil, crop riêng theo khung chỗ dùng (gợi ý images check, 02/12 lượt 6). SK-095 designer 02/12 (lượt 6): đất mặt nâu sẫm, ẩm, tơi (USDA NRCS, PD; ảnh đã dùng ở Đá và đất, Commons 02/12 không có ảnh đất ướt sau mưa tốt hơn). Cắt vuông; q3_soil bài 2, 3, 4 dùng lại."
+    },
+    "w2.w2_down": {
+      "same_as": "explore_roots",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "learn.explore.explore_space": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_beech_in_spruce_forest.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Young_beech_in_spruce_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young beech in spruce forest",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Cây dẻ gai non xanh sáng giữa rừng vân sam tối. Nguồn 3648x4864."
+    },
+    "learn.explore.explore_wind": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acer_saccharinum_samaras_Churchill_Woods_Glen_Ellyn_Illinois.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Acer_saccharinum_samaras_Churchill_Woods_Glen_Ellyn_Illinois.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Acer saccharinum samaras Churchill Woods Glen Ellyn Illinois",
+      "author": "Jason Sturner",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Chùm quả cánh phong bạc trên cành. Không crop: 4:3 hợp ô Học, giỏ và lựa chọn q1 (5:2, lệch 1,88). Nguồn 1280x960."
+    },
+    "learn.explore.explore_water": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coconut_germinating_on_Black_Sand_Beach,_Island_of_Hawaii.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Coconut_germinating_on_Black_Sand_Beach%2C_Island_of_Hawaii.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coconut germinating on Black Sand Beach, Island of Hawaii",
+      "author": "Wmpearl",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Coconut_germinating_on_Black_Sand_Beach,_Island_of_Hawaii.JPG",
+      "note": "Quả dừa nảy mầm trên bãi cát đen Hawaii. Nguồn 1944x2592."
+    },
+    "learn.explore.explore_animals": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cocklebur_(Xanthium_strumarium).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Cocklebur_%28Xanthium_strumarium%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cocklebur (Xanthium strumarium)",
+      "author": "MsMaphosa",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.12,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "Chùm quả ké đầu ngựa (Xanthium) phủ gai móc trên cây. Không tìm được ảnh CC0/PD/CC BY ké bám lông chó: alt cần sửa (xem ticket). Crop vuông giữa chùm quả. Nguồn 1920x2560."
+    },
+    "tray.tray_wind": {
+      "same_as": "learn.explore.explore_wind"
+    },
+    "tray.tray_water": {
+      "same_as": "learn.explore.explore_water"
+    },
+    "tray.tray_animals": {
+      "same_as": "learn.explore.explore_animals"
+    },
+    "tray.tray_dandelion": {
+      "same_as": "tray_seeds",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "tray.tray_kapok": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_361799979.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Ceiba_pentandra_361799979.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ceiba pentandra 361799979",
+      "author": "Светлана Царахова",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "Quả gòn nứt, bông trắng lộ ra, treo trên cành trụi nền trời. Cắt vuông phần trái. Nguồn 2048x1152."
+    },
+    "tray.tray_mangrove": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baby_red_mangrove_(Rhizophora_mangle).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Baby_red_mangrove_%28Rhizophora_mangle%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Baby red mangrove (Rhizophora mangle)",
+      "author": "Bob Peterson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Lệch brief và alt: là cây đước non (trụ mầm đã cắm) đứng trong nước biển nông, không phải trụ mầm đang trôi; Commons không có ảnh trụ mầm trôi hợp giấy phép (đã tìm 'Rhizophora propagule', 'mangrove propagule floating'). Cần content-editor sửa alt. Nguồn 1024x1024."
+    },
+    "tray.tray_lotus_pod": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_(sacred_lotus),_seed_head_(SaatPilot).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Nelumbo_nucifera_%28sacred_lotus%29%2C_seed_head_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nelumbo nucifera (sacred lotus), seed head (SaatPilot)",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Gương sen xanh trên cuống, nền lá sen. Nguồn 1402x1122."
+    },
+    "tray.tray_berries": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20250823_Sorbus_aucuparia_rowan_jarz%C4%99bina_Katowice.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/20250823_Sorbus_aucuparia_rowan_jarz%C4%99bina_Katowice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "20250823 Sorbus aucuparia rowan jarzębina Katowice",
+      "author": "Abraham",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "Chùm quả thanh lương trà đỏ trên cành. Cắt vuông. Nguồn 3000x4000."
+    },
+    "tray.tray_acorn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acorns_falling_onto_the_ground.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Acorns_falling_onto_the_ground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Acorns falling onto the ground",
+      "author": "Muffet",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.07,
+        "top": 0,
+        "width": 0.862,
+        "height": 1
+      },
+      "note": "Quả sồi có mũ trên lá khô. Cắt 4:3 để hợp giỏ (1:1) và lựa chọn q3 (4:5). Nguồn 3253x2102."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_space"
+    },
+    "q1.q1_maple": {
+      "same_as": "learn.explore.explore_wind"
+    },
+    "q1.q1_coconut": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coconut_germinating_on_Black_Sand_Beach,_Island_of_Hawaii.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Coconut_germinating_on_Black_Sand_Beach%2C_Island_of_Hawaii.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coconut germinating on Black Sand Beach, Island of Hawaii",
+      "author": "Wmpearl",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Coconut_germinating_on_Black_Sand_Beach,_Island_of_Hawaii.JPG",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.5625
+      },
+      "note": "Cùng ảnh explore_water, cắt 4:3 (quả và gốc mầm) cho lựa chọn ngang 5:2."
+    },
+    "q1.q1_burr": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cocklebur_(Xanthium_strumarium).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Cocklebur_%28Xanthium_strumarium%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cocklebur (Xanthium strumarium)",
+      "author": "MsMaphosa",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.345,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "Cùng ảnh với cay-song-the-nao/hat-di-xa learn.explore.explore_animals, crop riêng theo khung chỗ dùng (gợi ý images check, 02/12 lượt 6). Chùm quả ké đầu ngựa (Xanthium) phủ gai móc trên cây. Không tìm được ảnh CC0/PD/CC BY ké bám lông chó: alt cần sửa (xem ticket). Crop vuông giữa chùm quả. Nguồn 1920x2560."
+    },
+    "q2": {
+      "same_as": "tray.tray_acorn"
+    },
+    "q2.q2_wings": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dipterocarpus_obtusifolius_368791121.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Dipterocarpus_obtusifolius_368791121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dipterocarpus obtusifolius 368791121",
+      "author": "Wich’yanan (Jay) Limparungpatthanakij",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Quả dầu hai cánh dài rơi trên nền. Nguồn 1536x2048."
+    },
+    "q2.q2_hooks": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Burdock_burrs_2024.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Burdock_burrs_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Burdock burrs 2024",
+      "author": "NinjaRobotPirate",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.12,
+        "width": 1,
+        "height": 0.542
+      },
+      "note": "Quả ké (ngưu bàng) xanh phủ gai móc, cắt vuông. Nguồn 2836x5232."
+    },
+    "q2.q2_petals": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gerber_Daisy_On_White_With_Scattered_Plucked_Petals_(4083021200).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Gerber_Daisy_On_White_With_Scattered_Plucked_Petals_%284083021200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gerber Daisy On White With Scattered Plucked Petals (4083021200)",
+      "author": "Pink Sherbet Photography",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0.58,
+        "width": 0.6,
+        "height": 0.4
+      },
+      "note": "SK-095 designer 02/12 (lượt 6, sửa luật một câu một kiểu hình): thay q2_petals bài 1 (nay là hình vẽ) bằng ảnh chụp, vì các lựa chọn còn lại của câu đều là ảnh chụp. Ảnh gốc: một bông đồng tiền đã bứt cánh nằm trên nền trắng, cánh hồng đỏ rời rải quanh (Commons, FlickreviewR đã duyệt CC BY 2.0; nguồn 2848x4272). Cùng ảnh với ong-buom-giup-hoa q1_petals, crop riêng 1:1 cho thẻ từ: chỉ cánh hoa rời."
+    },
+    "q3": {
+      "same_as": "tray.tray_kapok"
+    },
+    "q3.q3_berries": {
+      "same_as": "tray.tray_berries"
+    },
+    "q3.q3_acorns": {
+      "same_as": "tray.tray_acorn"
+    },
+    "q3.q3_grass": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ventenata_seeds_in_clothing_(36968869441).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Ventenata_seeds_in_clothing_%2836968869441%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ventenata seeds in clothing (36968869441)",
+      "author": "USFWS Mountain Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ventenata_seeds_in_clothing_(36968869441).jpg",
+      "crop": {
+        "left": 0.42,
+        "top": 0.1,
+        "width": 0.56,
+        "height": 0.63
+      },
+      "note": "Hạt cỏ (Ventenata) mắc trên vạt áo vải, cạnh khuy áo; hạt nhỏ. Crop 4:3 quanh khuy áo. Nguồn 3008x2000."
+    },
+    "q3.q3_dandelion": {
+      "same_as": "tray_seeds",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hat-di-xa.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A palm tree leaning over the sea",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai7.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_land": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hat-di-xa.q4.q4_land.jpg",
+        "method": "drawn"
+      },
+      "title": "A coconut lying on an empty beach",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai7.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_sprout": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hat-di-xa.q4.q4_sprout.jpg",
+        "method": "drawn"
+      },
+      "title": "Green leaves growing out of a coconut",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai7.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_fall": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hat-di-xa.q4.q4_fall.jpg",
+        "method": "drawn"
+      },
+      "title": "A coconut at the water's edge under its palm",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai7.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_float": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hat-di-xa.q4.q4_float.jpg",
+        "method": "drawn"
+      },
+      "title": "A coconut bobbing on the open sea",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai7.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chestnuts_and_dry_leaves_as_a_symbol_of_autumn_(54018338650).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Chestnuts_and_dry_leaves_as_a_symbol_of_autumn_%2854018338650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chestnuts and dry leaves as a symbol of autumn (54018338650)",
+      "author": "AS Photography from Poland",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Hạt dẻ ngựa trong vỏ gai nằm trên lá khô. Nguồn 5326x3551."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fallen_apples_cover_the_ground_under_a_tree_in_an_orchard_during_autumn.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Fallen_apples_cover_the_ground_under_a_tree_in_an_orchard_during_autumn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fallen apples cover the ground under a tree in an orchard during autumn",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.5
+      },
+      "note": "Táo rụng đầy dưới gốc cây trong vườn; cắt 4:3 lấy gốc cây và táo. Nguồn 4016x6016."
+    },
+    "vocab.spread": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_beech_in_spruce_forest.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Young_beech_in_spruce_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young beech in spruce forest",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.4,
+        "width": 1,
+        "height": 0.5625
+      },
+      "note": "Cùng ảnh explore_space, cắt 4:3 cho thẻ từ (ảnh dọc vào khung 4:3 lệch 1,78 > 1,6)."
+    },
+    "vocab.hook": {
+      "same_as": "q2.q2_hooks"
+    },
+    "vocab.float": {
+      "same_as": "tray.tray_mangrove"
+    },
+    "vocab.parachute": {
+      "same_as": "tray_seeds",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "reward.squirting_cucumber_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ecballium_elaterium_RF.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ecballium_elaterium_RF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ecballium elaterium RF",
+      "author": "Robert Flogaus-Faust",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.32,
+        "top": 0,
+        "width": 0.587,
+        "height": 1
+      },
+      "note": "Cây dưa phun bò trên đá, có quả nhỏ xanh phủ lông. Cắt vuông. Nguồn 3646x2141."
+    }
+  }
+}

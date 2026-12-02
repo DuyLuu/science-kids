@@ -1,0 +1,305 @@
+{
+  "note": "SK-095 (designer 02/12, lượt 6). Discoverer #11 Cây sống thế nào? bài 2. Ảnh chỉ CC0, Public domain, CC BY (ghi công), kiểm giấy phép ở trang gốc khi images fetch; hình giấy cắt style E ở content/images/own/cay-song-the-nao/ (script design/illustrations/cay-song-the-nao/bai2.mjs, bộ mảnh kit15.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "q1_leaves",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "w2": {
+      "same_as": "explore_join",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "w3": {
+      "same_as": "explore_jar",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "w3.w3_water": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dirty_Raindrops_(56193806).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dirty_Raindrops_%2856193806%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dirty Raindrops",
+      "author": "Mediopathin",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh với nuoc-doi-dang/nong-len-lanh-di q2_rain, cắt riêng 5:2 cho thẻ lựa chọn; giọt mưa rơi xuống vũng nước."
+    },
+    "w3.w3_sunlight": {
+      "same_as": "tray_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "w3.w3_cloud": {
+      "same_as": "q2_cloud",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Awesome_Cover_Crops_started_in_Eastern_South_Dakota_(14941208038).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Awesome_Cover_Crops_started_in_Eastern_South_Dakota_%2814941208038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A young corn plant growing in a field of stubble",
+      "author": "USDA NRCS South Dakota",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Awesome_Cover_Crops_started_in_Eastern_South_Dakota_(14941208038).jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cây ngô non nhú giữa rơm rạ trên đất, chụp sát mặt đất ngước lên trời xanh; cắt vuông. Đất không ướt sẫm như brief."
+    },
+    "learn.explore.explore_up": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corn_tassels.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Corn_tassels.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tall corn stalks under a blue sky",
+      "author": "Huw Williams ( Huwmanbeing )",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Corn_tassels.png",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.77,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): thân ngô cao thẳng với lá to, chụp thấp ngước lên trời xanh; cắt 3:2 (dùng ở ô vuông, khung 5:2 và 4:3). Brief muốn khung dọc thân giữa; khung dùng chung buộc ngang."
+    },
+    "learn.explore.explore_tubes": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.explore.explore_tubes.jpg",
+        "method": "drawn"
+      },
+      "title": "A stem cut open, with thin tubes running up inside",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "learn.explore.explore_colour": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.learn.explore.explore_colour.jpg",
+        "method": "drawn"
+      },
+      "title": "White flowers with blue edges in a glass of blue water",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs; phương án thay ảnh: Commons không có ảnh hoa trắng nhuộm xanh hợp giấy phép (tìm 0 kết quả)"
+    },
+    "learn.explore.explore_tall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Looking_up_at_coast_redwood_trees_in_LandPaths_Grove_of_Old_Trees_west_of_Occidental,_California.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Looking_up_at_coast_redwood_trees_in_LandPaths_Grove_of_Old_Trees_west_of_Occidental%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coast redwood trees seen from below",
+      "author": "Thewellman",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.12,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): gỗ đỏ ven biển (Sequoia sempervirens) ngước lên tán; cắt 3:4 để thẻ từ oxygen bài 3 (4:3) không lệch khung."
+    },
+    "arrange.arrange_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Soil_Health_NR_09_%2839041079692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dark, moist garden soil",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): đất mặt nâu sẫm, ẩm, tơi (USDA NRCS, PD; ảnh đã dùng ở Đá và đất, Commons 02/12 không có ảnh đất ướt sau mưa tốt hơn). Cắt vuông; q3_soil bài 2, 3, 4 dùng lại."
+    },
+    "arrange.arrange_roots": {
+      "same_as": "explore_anchor",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "arrange.arrange_stem": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phyllostachys_pubescens_(moso_bamboo,_syn._Phyllostachys_edulis),_bamboo_grove_in_sunlight_(SaatPilot).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Phyllostachys_pubescens_%28moso_bamboo%2C_syn._Phyllostachys_edulis%29%2C_bamboo_grove_in_sunlight_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Phyllostachys pubescens (moso bamboo, syn. Phyllostachys edulis), bamboo grove in sunlight (SaatPilot)",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): thân tre xanh có đốt trong rừng tre; cắt vuông."
+    },
+    "arrange.arrange_leaves": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Big_taro_leaf_in_a_plantation_in_the_interior_of_Niue.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Big_taro_leaf_in_a_plantation_in_the_interior_of_Niue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A big green taro leaf",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Big_taro_leaf_in_a_plantation_in_the_interior_of_Niue.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.694
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): lá môn (khoai môn) xanh to rộng, trời sáng; cắt 4:3 (ô vuông, lựa chọn q3_leaf 4:5, bài 5 w2_leaves 5:2)."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_tall"
+    },
+    "q1.q1_stem": {
+      "same_as": "learn.explore.explore_up"
+    },
+    "q1.q1_roots": {
+      "same_as": "explore_roots",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "q1.q1_flower": {
+      "same_as": "q1_flower",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q3": {
+      "same_as": "arrange.arrange_stem"
+    },
+    "q3.q3_leaf": {
+      "same_as": "arrange.arrange_leaves"
+    },
+    "q3.q3_flower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:American_White_Waterlily_Nymphaea_Odorata_Moraine_Hills_State_Park_Illinois_2024-0133.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/American_White_Waterlily_Nymphaea_Odorata_Moraine_Hills_State_Park_Illinois_2024-0133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "American White Waterlily Nymphaea Odorata Moraine Hills State Park Illinois 2024-0133",
+      "author": "Prburley",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-095 designer 02/12 (lượt 6): hoa súng trắng nở to; giữ 3:2 vì dùng ở lựa chọn 4:5 (bài 2 q3) và 5:2 (bài 3, bài 5 q1)."
+    },
+    "q3.q3_roots": {
+      "same_as": "learn.explore.explore_water",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q3.q3_soil": {
+      "same_as": "arrange.arrange_soil"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A glass of blue water and a white flower",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "q4.q4_edges": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q4.q4_edges.jpg",
+        "method": "drawn"
+      },
+      "title": "A white flower with pale blue petal edges",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "q4.q4_white": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q4.q4_white.jpg",
+        "method": "drawn"
+      },
+      "title": "A white flower just put in blue water",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "q4.q4_blue": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q4.q4_blue.jpg",
+        "method": "drawn"
+      },
+      "title": "A flower with pale blue petals, water a little lower",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "q4.q4_stem": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q4.q4_stem.jpg",
+        "method": "drawn"
+      },
+      "title": "Thin blue lines up the stem, petals still white",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Celery standing in a glass of red water",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "q5.q5_dots": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q5.q5_dots.jpg",
+        "method": "drawn"
+      },
+      "title": "A celery slice with a row of red dots",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "q5.q5_plain": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q5.q5_plain.jpg",
+        "method": "drawn"
+      },
+      "title": "A plain green celery slice",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "q5.q5_all": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q5.q5_all.jpg",
+        "method": "drawn"
+      },
+      "title": "A celery slice that is red all over",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs"
+    },
+    "q6": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/nuoc-di-trong-than-cay.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "Celery with red leaves in red water",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai2.mjs; phương án thay của brief: không có ảnh cần tây ngả đỏ hợp giấy phép"
+    },
+    "vocab.stem": {
+      "same_as": "learn.explore.explore_up"
+    },
+    "vocab.tube": {
+      "same_as": "learn.explore.explore_tubes"
+    },
+    "vocab.travel": {
+      "same_as": "learn.explore.explore_colour"
+    },
+    "vocab.celery": {
+      "same_as": "q6"
+    },
+    "reward.redwood_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-101219-5523-Sequoia_sempervirens-trunk_and_bark-Waihou_Springs-Maui_(24939810922).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Starr-101219-5523-Sequoia_sempervirens-trunk_and_bark-Waihou_Springs-Maui_%2824939810922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr-101219-5523-Sequoia sempervirens-trunk and bark-Waihou Springs-Maui (24939810922)",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): thân gỗ đỏ ven biển vỏ nâu xù xì giữa rừng; cắt vuông. Không thấy rừng dương xỉ như brief."
+    }
+  }
+}

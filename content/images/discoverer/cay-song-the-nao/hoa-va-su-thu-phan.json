@@ -1,0 +1,336 @@
+{
+  "note": "SK-095 (designer 02/12, lượt 6). Discoverer #11 Cây sống thế nào? bài 5. Ảnh chỉ CC0, Public domain, CC BY (ghi công), kiểm giấy phép ở trang gốc khi images fetch; hình giấy cắt style E ở content/images/own/cay-song-the-nao/ (script design/illustrations/cay-song-the-nao/bai5.mjs, bộ mảnh kit15.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "explore_nutrients",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
+    },
+    "w2": {
+      "same_as": "explore_tubes",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "w2.w2_stem": {
+      "same_as": "explore_up",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "w2.w2_roots": {
+      "same_as": "learn.explore.explore_anchor",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "w2.w2_leaves": {
+      "same_as": "arrange_leaves",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "learn.explore.explore_seeds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_immature_Malus_domestica_Champion_apple_fruitlets_in_May,_by_baby-bear.org.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Young_immature_Malus_domestica_Champion_apple_fruitlets_in_May%2C_by_baby-bear.org.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young immature Malus domestica Champion apple fruitlets in May, by baby-bear.org",
+      "author": "Natalka Ukraine",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.5625
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cành táo có hai quả non xanh còn đài hoa khô ở đỉnh, giữa lá; cắt 4:3. Không còn cánh hoa sót như brief."
+    },
+    "learn.explore.explore_pollen": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macro_of_the_reproductive_organs_of_a_hibiscus_flower,_the_yellow_stamens_and_the_red_pistils.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Macro_of_the_reproductive_organs_of_a_hibiscus_flower%2C_the_yellow_stamens_and_the_red_pistils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Macro of the reproductive organs of a hibiscus flower, the yellow stamens and the red pistils",
+      "author": ". Ray in Manila",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.05,
+        "top": 0,
+        "width": 0.824,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): nhị hoa dâm bụt đỏ hồng phủ phấn vàng, macro; cắt 4:3."
+    },
+    "learn.explore.explore_animals": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bumblebee_covered_in_pollen_(51432998921).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bumblebee_covered_in_pollen_%2851432998921%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A bumblebee covered in yellow pollen on a flower",
+      "author": "U.S. Fish and Wildlife Service - Midwest Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bumblebee_covered_in_pollen_(51432998921).jpg",
+      "note": "SK-095 designer 02/12 (lượt 6): ong nghệ lấm tấm phấn vàng giữa bông hoa vàng (brief muốn hoa tím; ảnh này thấy phấn rõ nhất); giữ gần vuông."
+    },
+    "learn.explore.explore_wind": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.learn.explore.explore_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Grass flowers letting pollen blow away in the wind",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai5.mjs; sơ đồ thụ phấn nhờ gió (bông cỏ, bao phấn treo, phấn bay); Commons không có ảnh bao phấn cỏ hợp giấy phép"
+    },
+    "tray.tray_animals": {
+      "same_as": "explore_animals"
+    },
+    "tray.tray_wind": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dactylis_glomerata_anthers1_(6954899876).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Dactylis_glomerata_anthers1_%286954899876%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dactylis glomerata anthers1 (6954899876)",
+      "author": "Harry Rose",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.585,
+        "height": 0.78
+      },
+      "note": "SK-095 designer 02/12 (lượt 6, sửa luật một câu một kiểu hình): giỏ Gió của Chơi bỏ same_as explore_wind (hình vẽ) vì giỏ Con vật và sáu thẻ đều là ảnh chụp. Bông cỏ ống (cỏ lá ngón, Dactylis) đang trổ, bao phấn xanh nhạt treo lủng lẳng, nền trời xanh; khác cờ ngô, bông lúa, hoa bạch dương ở thẻ. Crop 1:1 phía trên, bỏ ngón tay cầm ở đáy ảnh. Commons, FlickreviewR đã duyệt CC BY 2.0. Nguồn 2592x1944."
+    },
+    "tray.tray_sunflower": {
+      "same_as": "tray_sunflower",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "tray.tray_hibiscus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pink_hibiscus_on_Paradise_Park,_Thailand.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pink_hibiscus_on_Paradise_Park%2C_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A pink hibiscus flower in bloom",
+      "author": "Jiafei Slay Queen",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): bông dâm bụt hồng nở to, nhuỵ đỏ giữa; cắt vuông."
+    },
+    "tray.tray_lotus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_flower_(978659).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lotus_flower_%28978659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A pink lotus flower in bloom",
+      "author": "Hong Zhang ( jennyzhh2008 )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.15,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): bông sen hồng nở trên nền lá tối; cắt vuông."
+    },
+    "tray.tray_corn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CLOSEUP_OF_THE_TASSEL_ON_A_STALK_OF_CORN_ON_FARMLAND_WITHIN_A_15-MILE_RADIUS_OF_NEW_ULM,_MINNESOTA,_COUNTY_SEAT..._-_NARA_-_558418.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CLOSEUP_OF_THE_TASSEL_ON_A_STALK_OF_CORN_ON_FARMLAND_WITHIN_A_15-MILE_RADIUS_OF_NEW_ULM%2C_MINNESOTA%2C_COUNTY_SEAT..._-_NARA_-_558418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A corn tassel above a corn field",
+      "author": "Flip Schulke",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:CLOSEUP_OF_THE_TASSEL_ON_A_STALK_OF_CORN_ON_FARMLAND_WITHIN_A_15-MILE_RADIUS_OF_NEW_ULM,_MINNESOTA,_COUNTY_SEAT..._-_NARA_-_558418.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.679
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cờ ngô trổ phấn trên ruộng ngô, nền trời nhạt; cắt vuông phần trên."
+    },
+    "tray.tray_rice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rice-flower,katori-city,japan.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Rice-flower%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rice-flower,katori-city,japan",
+      "author": "katorisi",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): bông lúa đang trổ giữa lá xanh, bao phấn trắng nhỏ; cắt vuông."
+    },
+    "tray.tray_birch": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Birch_catkins_-_Arlington,_MA.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Birch_catkins_-_Arlington%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Birch catkins hanging from a branch in spring",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.755
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): chùm hoa đuôi sóc bạch dương thõng giữa lá non; cắt vuông."
+    },
+    "q1": {
+      "same_as": "explore_seeds"
+    },
+    "q1.q1_flower": {
+      "same_as": "q3_flower",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "q1.q1_roots": {
+      "same_as": "explore_roots",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "q1.q1_leaves": {
+      "same_as": "q1_leaves",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q2": {
+      "same_as": "explore_animals"
+    },
+    "q2.q2_seeds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pasulj_mung.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Pasulj_mung.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mung beans",
+      "author": "Maduixa at Serbian Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pasulj_mung.JPG",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): đậu xanh khô (ảnh gốc của Explorer Cây mọc lên từ hạt). Không dùng lại q2_seeds bài 1 vì thẻ đó thành giấy cắt (câu q2 bài này toàn ảnh chụp). Cắt vuông."
+    },
+    "q2.q2_pollen": {
+      "same_as": "explore_pollen"
+    },
+    "q2.q2_petals": {
+      "same_as": "tray_hibiscus"
+    },
+    "q3": {
+      "same_as": "tray_lotus"
+    },
+    "q3.q3_butterfly": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tiger_Swallowtail_Butterfly_on_flower.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tiger_Swallowtail_Butterfly_on_flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A swallowtail butterfly on a pink rose",
+      "author": "J. M. Pearson",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.08,
+        "top": 0,
+        "width": 0.85,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): bướm phượng vàng cánh xoè đậu trên hoa hồng; cắt 4:3."
+    },
+    "q3.q3_wind": {
+      "same_as": "tray_air",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q3.q3_worm": {
+      "same_as": "earthworm",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "q3.q3_fish": {
+      "same_as": "explore_fresh",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho"
+    },
+    "q4": {
+      "same_as": "tray_corn"
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "An apple branch with white flowers",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai5.mjs"
+    },
+    "q5.q5_swell": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.q5.q5_swell.jpg",
+        "method": "drawn"
+      },
+      "title": "Petals gone, a tiny green fruit growing",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai5.mjs"
+    },
+    "q5.q5_visit": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.q5.q5_visit.jpg",
+        "method": "drawn"
+      },
+      "title": "A bee in a flower, getting yellow pollen",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai5.mjs"
+    },
+    "q5.q5_fruit": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.q5.q5_fruit.jpg",
+        "method": "drawn"
+      },
+      "title": "A ripe apple and a half showing seeds",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai5.mjs"
+    },
+    "q5.q5_next": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/hoa-va-su-thu-phan.q5.q5_next.jpg",
+        "method": "drawn"
+      },
+      "title": "The pollen-dusted bee in a second flower",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai5.mjs"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marigold_flowers_in_the_garden.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Marigold_flowers_in_the_garden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Marigold flowers in the garden",
+      "author": "S A, The Green Ark- Bostanie",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): luống vạn thọ cam nở rộ ngoài vườn, phía sau có hàng cọc tre; cắt 4:3."
+    },
+    "vocab.pollen": {
+      "same_as": "explore_pollen"
+    },
+    "vocab.petal": {
+      "same_as": "tray_hibiscus"
+    },
+    "vocab.pollination": {
+      "same_as": "explore_wind"
+    },
+    "vocab.nectar": {
+      "same_as": "q3_butterfly"
+    },
+    "reward.corpse_flower_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amorphophallus_titanum_in_bloom_JdP_20220415T1338.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Amorphophallus_titanum_in_bloom_JdP_20220415T1338.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Amorphophallus titanum in bloom JdP 20220415T1338",
+      "author": "Marie-Lan Taÿ Pamart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.667
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): hoa titan arum nở trong nhà kính, mo đỏ tía, trụ vàng; cắt vuông bỏ biển tên ở dưới."
+    }
+  }
+}

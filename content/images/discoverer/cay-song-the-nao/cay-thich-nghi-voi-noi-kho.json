@@ -1,0 +1,350 @@
+{
+  "note": "SK-095 cay-thich-nghi-voi-noi-kho: designer bài 6–9 (02/12 lượt 6).",
+  "images": {
+    "w1": {
+      "same_as": "explore_copy",
+      "lesson": "cay-song-the-nao/cay-moi-tu-canh-tu-cu"
+    },
+    "w2": {
+      "same_as": "explore_needs",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
+    },
+    "w2.w2_nutrients": {
+      "same_as": "explore_nutrients",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
+    },
+    "w2.w2_sugar": {
+      "same_as": "tray_sugar",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "w2.w2_moonlight": {
+      "same_as": "q3_moonlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Desert_Marigold_-_Flickr_-_treegrow_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Desert_Marigold_-_Flickr_-_treegrow_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Desert Marigold - Flickr - treegrow (1)",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Sườn sa mạc khô sỏi đá, vài khóm cúc sa mạc vàng (Baileya). Không crop: hợp ô Học và lựa chọn q5 (5:2). Nguồn 4000x3000."
+    },
+    "learn.explore.explore_cactus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_Saguaro_cactus_plant.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Carnegiea_gigantea_Saguaro_cactus_plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Carnegiea gigantea Saguaro cactus plant",
+      "author": "Gentry George, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_Saguaro_cactus_plant.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.93
+      },
+      "note": "USFWS (PD): xương rồng sa-gu-a-rô có tay nhánh giữa sa mạc, trời xanh. Cắt bỏ dải xám ở đáy. Nguồn 4256x2832."
+    },
+    "learn.explore.explore_mangrove": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Black Mangrove Pneumatophores - Flickr - treegrow (1)",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Rễ thở cây mắm đen (Avicennia) nhô lên khỏi bãi bùn cát; không phải rễ chống đước. Nguồn 4000x3000."
+    },
+    "learn.explore.explore_lily": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pink_and_white_Nymphaea_water_lily_flowers,_%D0%B1%D0%B5%D0%BB_%D0%B8_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2_%D0%BB%D0%BE%D1%82%D0%BE%D1%81.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pink_and_white_Nymphaea_water_lily_flowers%2C_%D0%B1%D0%B5%D0%BB_%D0%B8_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2_%D0%BB%D0%BE%D1%82%D0%BE%D1%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pink and white water lilies on a pond",
+      "author": "Делфина",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Lá súng tròn, hoa súng trắng và hồng. Nguồn 4000x3000."
+    },
+    "arrange.arrange_rice": {
+      "same_as": "q3_rice",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "arrange.arrange_pondweed": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elodea_canadiensis.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Elodea_canadiensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Elodea canadiensis",
+      "author": "Michel Royon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6, sửa luật một câu một kiểu hình): thay same_as explore_oxygen bài 3 (hình vẽ) vì bốn thẻ Chơi kia là ảnh chụp. Thảm rong Elodea mọc chìm hẳn dưới làn nước trong, đáy cát; không có bọt khí. Crop 1:1 giữa. Nguồn 4724x3543."
+    },
+    "arrange.arrange_cactus": {
+      "same_as": "q3_cactus",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "arrange.arrange_lotus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_leaves_in_Lotus_Pond_(Shinobazu_Pond)_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Nelumbo_nucifera_leaves_in_Lotus_Pond_%28Shinobazu_Pond%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nelumbo nucifera leaves in Lotus Pond (Shinobazu Pond) 02",
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0.45,
+        "width": 0.4,
+        "height": 0.533
+      },
+      "note": "Cùng ảnh với cay-song-the-nao/la-lam-thuc-an-cho-cay q4.q4_sunlight, crop riêng theo khung chỗ dùng (gợi ý images check, 02/12 lượt 6). SK-095 designer 02/12 (lượt 6): đầm sen lá tròn xoè trên mặt nước; cắt 5:2 phần dưới, bỏ nhà cao tầng ở mép trên."
+    },
+    "arrange.arrange_sunflower": {
+      "same_as": "tray_sunflower",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q1": {
+      "same_as": "q3_cactus",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q1.q1_stem": {
+      "same_as": "learn.explore.explore_cactus"
+    },
+    "q1.q1_flower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cactus_(4).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Cactus_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cactus (4)",
+      "author": "PEAK99",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "Hoa trắng vàng nở trên thân xương rồng phủ gai trắng. Nguồn 4752x3168."
+    },
+    "q1.q1_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sand_Avalanche_and_Ripples_%2839428290505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand Avalanche and Ripples (39428290505)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.35,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "Cùng ảnh với nuoc-doi-dang/the-ran-long-va-khi tray.tray_sand, crop riêng theo khung chỗ dùng (gợi ý images check, 02/12 lượt 6). Great Sand Dunes National Park and Preserve (NPS, PD): một dòng cát khô vừa trượt xuống sườn đồi cát thành hình quạt, gợn cát phía dưới; không người, dấu chân."
+    },
+    "q2": {
+      "same_as": "tray_sunflower",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q2.q2_petals": {
+      "same_as": "tray_hibiscus",
+      "lesson": "cay-song-the-nao/hoa-va-su-thu-phan"
+    },
+    "q2.q2_spines": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Echinopsis_candicans_(3).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Echinopsis_candicans_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Echinopsis candicans (3)",
+      "author": "William Warby from London, England",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.125,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "Thân xương rồng xanh có gân, chùm gai nhọn ở các chấm. Cắt vuông (thẻ từ q2, thẻ từ vựng spine). Nguồn 2736x3648."
+    },
+    "q2.q2_hooks": {
+      "same_as": "q2_hooks",
+      "lesson": "cay-song-the-nao/hat-di-xa"
+    },
+    "q3": {
+      "same_as": "q3_rice",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q3.q3_aloe": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr_011104-0040_Aloe_vera.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Starr_011104-0040_Aloe_vera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr 011104-0040 Aloe vera",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "Cây lô hội ngoài trời, lá dày mọng. Nguồn 1200x1600."
+    },
+    "q3.q3_roots": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_cedar_with_exposed_roots_on_a_sand_dune,_New_Hanover_County,_North_Carolina.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Old_cedar_with_exposed_roots_on_a_sand_dune%2C_New_Hanover_County%2C_North_Carolina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Old cedar with exposed roots on a sand dune, New Hanover County, North Carolina",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.05,
+        "top": 0.45,
+        "width": 0.9,
+        "height": 0.55
+      },
+      "note": "Lệch brief: rễ của một cây tuyết tùng già trên đồi cát ven biển (gió thổi cát lộ rễ), không phải cây sa mạc; rễ nông toả rộng trên cát đúng như alt. Không có ảnh rễ xương rồng lộ trên cát hợp giấy phép. Cắt phần rễ. Nguồn 3024x4032."
+    },
+    "q3.q3_mangrove": {
+      "same_as": "learn.explore.explore_mangrove"
+    },
+    "q3.q3_lily": {
+      "same_as": "learn.explore.explore_lily"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-thich-nghi-voi-noi-kho.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A cactus in the desert, a cloud far away",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai9.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_roots": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-thich-nghi-voi-noi-kho.q4.q4_roots.jpg",
+        "method": "drawn"
+      },
+      "title": "Water drops beside the cactus's wide, shallow roots",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai9.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_fat": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-thich-nghi-voi-noi-kho.q4.q4_fat.jpg",
+        "method": "drawn"
+      },
+      "title": "The cactus now looks fat and full",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai9.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_thin": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-thich-nghi-voi-noi-kho.q4.q4_thin.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin cactus with deep folds in hot sun",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai9.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_rain": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-thich-nghi-voi-noi-kho.q4.q4_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain falling around the thin cactus",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai9.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5": {
+      "same_as": "q4_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q5.q5_mud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mangere_Inlet_Fractal_Patterns_In_Mudflats.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Mangere_Inlet_Fractal_Patterns_In_Mudflats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mangere Inlet Fractal Patterns In Mudflats",
+      "author": "Ingolfson",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mangere_Inlet_Fractal_Patterns_In_Mudflats.jpg",
+      "note": "Bãi bùn xám ướt lúc nước ròng, Auckland. Không thấy bìa rừng ngập mặn. Nguồn 2000x1200."
+    },
+    "q5.q5_desert": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q5.q5_forest": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_beech_in_spruce_forest.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Young_beech_in_spruce_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young beech in spruce forest",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.35,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "Cùng ảnh với cay-song-the-nao/hat-di-xa learn.explore.explore_space, crop riêng theo khung chỗ dùng (gợi ý images check, 02/12 lượt 6). Cây dẻ gai non xanh sáng giữa rừng vân sam tối. Nguồn 3648x4864."
+    },
+    "q6": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "815085e3-9900-4271-8220-fb92d3b2e3d0",
+      "source_url": "https://www.flickr.com/photos/115357548@N08/14252609913",
+      "file_url": "https://live.staticflickr.com/5160/14252609913_31af6266a6_b.jpg",
+      "title": "Raindrop on silver cholla (Cylindropuntia echinocarpa)",
+      "author": "Joshua Tree National Park",
+      "license": "PDM 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "crop": {
+        "left": 0.11,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "Openverse/Flickr (Joshua Tree National Park): đã mở trang gốc 02/12, Flickr ghi license PDM 1.0. Một giọt mưa đọng ở đầu gai xương rồng cholla, chụp macro; không thấy cả cây (brief muốn cả cây đọng mưa). Crop 4:3. Nguồn 1024x683."
+    },
+    "vocab.adapt": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brittlebush_and_Saguaro_Cacti_-_DPLA_-_f61d64b9a78cb4e137d034a1f814c276.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Brittlebush_and_Saguaro_Cacti_-_DPLA_-_f61d64b9a78cb4e137d034a1f814c276.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Brittlebush and Saguaro Cacti - DPLA - f61d64b9a78cb4e137d034a1f814c276",
+      "author": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservation Training Center. 10/1997-8888",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Brittlebush_and_Saguaro_Cacti_-_DPLA_-_f61d64b9a78cb4e137d034a1f814c276.jpg",
+      "note": "USFWS (PD): bụi cúc vàng và xương rồng sa-gu-a-rô trên sườn đồi sa mạc. Nguồn 4256x2832."
+    },
+    "vocab.spine": {
+      "same_as": "q2.q2_spines"
+    },
+    "vocab.store": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr_011104-0040_Aloe_vera.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Starr_011104-0040_Aloe_vera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr 011104-0040 Aloe vera",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.5625
+      },
+      "note": "Cùng ảnh q3_aloe, cắt 4:3 cho thẻ từ."
+    },
+    "vocab.breathing_root": {
+      "same_as": "learn.explore.explore_mangrove"
+    },
+    "reward.welwitschia_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Welwitschia_in_the_Namibe_desert.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Welwitschia_in_the_Namibe_desert.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Welwitschia in the Namib desert",
+      "author": "Paulo César Santos",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Cây welwitschia hai lá dài rách tua trên cát, sa mạc Namib (Angola). Cắt vuông. Nguồn 4000x3000."
+    }
+  }
+}

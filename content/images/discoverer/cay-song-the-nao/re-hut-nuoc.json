@@ -1,0 +1,372 @@
+{
+  "note": "SK-095 (designer 02/12, lượt 6). Discoverer #11 Cây sống thế nào? bài 1. Ảnh chỉ CC0, Public domain, CC BY (ghi công), kiểm giấy phép ở trang gốc khi images fetch; hình giấy cắt style E ở content/images/own/cay-song-the-nao/ (script design/illustrations/cay-song-the-nao/bai1.mjs, bộ mảnh kit15.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "explore_fresh",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho"
+    },
+    "w2": {
+      "same_as": "explore_soak",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam"
+    },
+    "w3": {
+      "same_as": "explore_tunnels",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "w3.w3_roots": {
+      "same_as": "explore_roots",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "w3.w3_cloud": {
+      "same_as": "q2_cloud",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w3.w3_stone": {
+      "same_as": "w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "learn.explore.explore_recall": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.learn.explore.explore_recall.jpg",
+        "method": "drawn"
+      },
+      "title": "A young bean plant with roots, stem and leaves",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs; phương án thay ảnh: Commons không có ảnh cây đậu con nền trơn thấy đủ rễ"
+    },
+    "learn.explore.explore_anchor": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exposed_tree_roots_on_the_riverbank_above_clear_water,_Mersey_River,_Kejimkujik_National_Park,_Nova_Scotia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Exposed_tree_roots_on_the_riverbank_above_clear_water%2C_Mersey_River%2C_Kejimkujik_National_Park%2C_Nova_Scotia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tree roots gripping a riverbank",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-095 designer 02/12 (lượt 6): rễ cây to trơ ra ôm bờ đất ven suối; giữ 4:3 (ô Học 1:1, lựa chọn q1_roots 5:2 cùng dưới ngưỡng lệch). Dùng cho giỏ tray_soil, q1_roots, bài 2 arrange_roots."
+    },
+    "learn.explore.explore_hairs": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.learn.explore.explore_hairs.jpg",
+        "method": "drawn"
+      },
+      "title": "A young root covered in tiny hairs, deep in soil",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs"
+    },
+    "learn.explore.explore_water": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-110124-0224-Pistia_stratiotes-roots_in_water_with_baby_fish-Sacred_Garden_of_Maliko-Maui_(24445925113).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Starr-110124-0224-Pistia_stratiotes-roots_in_water_with_baby_fish-Sacred_Garden_of_Maliko-Maui_%2824445925113%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr-110124-0224-Pistia stratiotes-roots in water with baby fish-Sacred Garden of Maliko-Maui (24445925113)",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "note": "SK-095 designer 02/12 (lượt 6): bèo cái (Pistia stratiotes) nhìn qua thành bể kính trơn, chùm rễ lông chim thõng trong nước (phương án thay của brief); có vài cá con nhỏ."
+    },
+    "learn.explore.explore_moss": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cushion_of_yellow-green_moss_on_a_rock,_Beacon_Rock_State_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cushion_of_yellow-green_moss_on_a_rock%2C_Beacon_Rock_State_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A cushion of green moss on a rock",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-095 designer 02/12 (lượt 6): đệm rêu trên đá, ảnh dọc."
+    },
+    "tray.tray_soil": {
+      "same_as": "learn.explore.explore_anchor"
+    },
+    "tray.tray_water": {
+      "same_as": "learn.explore.explore_water"
+    },
+    "tray.tray_sunflower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_Test_(6076322962).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sunflower_Test_%286076322962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunflower Test (6076322962)",
+      "author": "Dwight Sipler from Stow, MA, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.665,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): ruộng hướng dương mọc trên đất; cắt vuông."
+    },
+    "tray.tray_dandelion": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taraxacum_officinale_plant1_(16376722765).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Taraxacum_officinale_plant1_%2816376722765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Taraxacum officinale plant1 (16376722765)",
+      "author": "Harry Rose from South West Rocks, Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cây bồ công anh có vòng lá sát đất giữa bãi cỏ; cắt vuông phần dưới."
+    },
+    "tray.tray_hyacinth": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eichhornia_crassipes_infestation6_(13920252951).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Eichhornia_crassipes_infestation6_%2813920252951%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eichhornia crassipes infestation6 (13920252951)",
+      "author": "Harry Rose from South West Rocks, Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): lục bình phủ kín mặt nước, vài hoa tím nhạt; cắt vuông."
+    },
+    "tray.tray_duckweed": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Duckweed_-_Individual_plants_consist_of_a_single,_flat_oval_leaf_(technically_a_modified_stem)_no_more_than_%C2%BC_of_an_inch_long_(f3a724e8-ae1c-43c1-8223-d1d6fb6c30b1).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Duckweed_-_Individual_plants_consist_of_a_single%2C_flat_oval_leaf_%28technically_a_modified_stem%29_no_more_than_%C2%BC_of_an_inch_long_%28f3a724e8-ae1c-43c1-8223-d1d6fb6c30b1%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Duckweed floating on dark pond water",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Duckweed_-_Individual_plants_consist_of_a_single,_flat_oval_leaf_(technically_a_modified_stem)_no_more_than_%C2%BC_of_an_inch_long_(f3a724e8-ae1c-43c1-8223-d1d6fb6c30b1).JPG",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): NPS (PD), bèo tấm lá tròn nhỏ trên mặt nước sẫm; cắt vuông."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q1.q1_roots": {
+      "same_as": "learn.explore.explore_anchor"
+    },
+    "q1.q1_leaves": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beech_leaves_-_Flickr_-_Stiller_Beobachter.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Beech_leaves_-_Flickr_-_Stiller_Beobachter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Beech leaves - Flickr - Stiller Beobachter",
+      "author": "Stiller Beobachter from Ansbach, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cành lá dẻ gai xanh tươi ngược nắng trên nền rừng tối, không thấy đất; cắt 5:2."
+    },
+    "q1.q1_flower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Hibiscus_Plants_and_flowers.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Red_Hibiscus_Plants_and_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A red hibiscus flower among green leaves",
+      "author": "Maina Tudu",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.24,
+        "width": 1,
+        "height": 0.225
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): dâm bụt đỏ; cắt dải 5:2 quanh bông hoa."
+    },
+    "q2": {
+      "same_as": "tray.tray_sunflower"
+    },
+    "q2.q2_petals": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q2.q2_petals.jpg",
+        "method": "drawn"
+      },
+      "title": "A few pink petals, close up",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs; cả ba thẻ q2 giấy cắt cùng nét (lông hút không có ảnh)"
+    },
+    "q2.q2_hairs": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q2.q2_hairs.jpg",
+        "method": "drawn"
+      },
+      "title": "A seedling root covered in fine white hairs",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs; không có ảnh lông hút thật hợp giấy phép (Commons 02/12), theo phương án thay của brief: cả ba thẻ q2 giấy cắt cùng nét"
+    },
+    "q2.q2_seeds": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q2.q2_seeds.jpg",
+        "method": "drawn"
+      },
+      "title": "A small pile of dry seeds",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs; cả ba thẻ q2 giấy cắt cùng nét (lông hút không có ảnh)"
+    },
+    "q3": {
+      "same_as": "tray.tray_dandelion"
+    },
+    "q3.q3_rice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_paddy_in_promise.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Young_paddy_in_promise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young paddy in promise",
+      "author": "Aerospectra",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-095 designer 02/12 (lượt 6): khóm lúa non xanh trong ruộng, ảnh dọc."
+    },
+    "q3.q3_lettuce": {
+      "same_as": "learn.explore.explore_water"
+    },
+    "q3.q3_cactus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barrel_Cactus_in_the_Turtle_Mountain_Wilderness_(53719238554).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Barrel_Cactus_in_the_Turtle_Mountain_Wilderness_%2853719238554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A barrel cactus growing on desert ground",
+      "author": "blmcalifornia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Barrel_Cactus_in_the_Turtle_Mountain_Wilderness_(53719238554).jpg",
+      "note": "SK-095 designer 02/12 (lượt 6): BLM (PD), xương rồng thùng mọc trên đất sa mạc."
+    },
+    "q3.q3_moss": {
+      "same_as": "learn.explore.explore_moss"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A young plant with its roots in soil",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs"
+    },
+    "q4.q4_hairs": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q4.q4_hairs.jpg",
+        "method": "drawn"
+      },
+      "title": "Water drops right beside the tiny root hairs",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs"
+    },
+    "q4.q4_rain": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q4.q4_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain falling on the ground beside a young plant",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs"
+    },
+    "q4.q4_root": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q4.q4_root.jpg",
+        "method": "drawn"
+      },
+      "title": "Water drops inside the main root",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs"
+    },
+    "q4.q4_soil": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/re-hut-nuoc.q4.q4_soil.jpg",
+        "method": "drawn"
+      },
+      "title": "Water drops between bits of soil, above the roots",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai1.mjs"
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mediterranean_grass_(b7fb9af5-7ae4-4512-84c6-2105c7dd22f0).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mediterranean_grass_%28b7fb9af5-7ae4-4512-84c6-2105c7dd22f0%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A clump of grass growing in dry cracked soil",
+      "author": "Andrew Cattoir (Lake Mead National Recreation Area)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mediterranean_grass_(b7fb9af5-7ae4-4512-84c6-2105c7dd22f0).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.33,
+        "width": 1,
+        "height": 0.5625
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): bụi cỏ mọc giữa đất khô nứt nẻ, chụp sát mặt đất; cắt 4:3."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Raindrops_on_Leaves_(8289343683).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Raindrops_on_Leaves_%288289343683%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Raindrops on Leaves (8289343683)",
+      "author": "~jar{} from Berkeley, CA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-095 designer 02/12 (lượt 6): giọt mưa đọng trên tán lá xanh."
+    },
+    "vocab.root_hair": {
+      "same_as": "learn.explore.explore_hairs"
+    },
+    "vocab.anchor": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tree_roots_over_rock_Owen_Pond_Trail_Lake_Placid_NY_2024-07-11_12-34-43_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Tree_roots_over_rock_Owen_Pond_Trail_Lake_Placid_NY_2024-07-11_12-34-43_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tree roots over rock Owen Pond Trail Lake Placid NY 2024-07-11 12-34-43 1",
+      "author": "G. Edward Johnson",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.45,
+        "width": 1,
+        "height": 0.5
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): rễ cây ôm chặt tảng đá bên đường mòn rừng (không có ảnh cây trên mỏm đá đẹp hơn); cắt 4:3 phần rễ."
+    },
+    "vocab.moss": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cushion_of_yellow-green_moss_on_a_rock,_Beacon_Rock_State_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cushion_of_yellow-green_moss_on_a_rock%2C_Beacon_Rock_State_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A cushion of green moss on a rock",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.22,
+        "width": 1,
+        "height": 0.562
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh explore_moss, cắt riêng 4:3 cho thẻ từ."
+    },
+    "vocab.taproot": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013-365-219_New_Garden_Harvest_(9464324056).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/2013-365-219_New_Garden_Harvest_%289464324056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "2013-365-219 New Garden Harvest (9464324056)",
+      "author": "cogdogblog",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.42,
+        "top": 0.2,
+        "width": 0.58,
+        "height": 0.65
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cà rốt còn lá trên bàn gỗ (không có ảnh cà rốt trên đất hợp giấy phép tốt hơn); cắt 4:3 bỏ bắp cải."
+    },
+    "reward.banyan_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_aerial_roots.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ficus_benghalensis_aerial_roots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ficus benghalensis aerial roots",
+      "author": "Too Tall Paul",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): gốc đa với nhiều rễ phụ đã cắm đất thành cột; cắt vuông."
+    }
+  }
+}

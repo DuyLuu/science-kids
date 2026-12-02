@@ -1,0 +1,261 @@
+{
+  "note": "SK-095 ong-buom-giup-hoa: designer bài 6–9 (02/12 lượt 6).",
+  "images": {
+    "w1": {
+      "same_as": "explore_wind",
+      "lesson": "cay-song-the-nao/hoa-va-su-thu-phan"
+    },
+    "w2": {
+      "same_as": "tray_dandelion",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "w2.w2_roots": {
+      "same_as": "explore_anchor",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "w2.w2_flower": {
+      "same_as": "q1_flower",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "w2.w2_leaves": {
+      "same_as": "q1_leaves",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honeybee_pollen_basket.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Honeybee_pollen_basket.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Honeybees with pollen on their legs",
+      "author": "Fifamed at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Honeybee_pollen_basket.JPG",
+      "note": "Ong mật trên hoa hồng tím, chân sau mang viên phấn vàng. Nguồn 943x1015."
+    },
+    "learn.explore.explore_nectar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Butterfly_sipping_some_nectar.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Butterfly_sipping_some_nectar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Butterfly sipping some nectar",
+      "author": "JHegueLyon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Bướm cải trắng duỗi vòi vào hoa cỏ linh lăng; thấy rõ vòi. Không crop: 3:2 hợp cả ô Học, lựa chọn q1 (5:2) và thẻ từ. Nguồn 2019x1348."
+    },
+    "learn.explore.explore_fruit": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cucurbita_close-up_of_flower_and_forming_fruit_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Cucurbita_close-up_of_flower_and_forming_fruit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cucurbita close-up of flower and forming fruit (cropped)",
+      "author": "Maja Dumat",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Quả bí non đang lớn ngay sau bông hoa vàng (bí, Cucurbita). Lệch brief: quả còn xanh, chưa cam; không tìm được ảnh bí ngô cam cạnh hoa hợp giấy phép. alt hiện tại 'A pumpkin growing beside a big yellow flower' tạm khớp (quả bí non). Nguồn 2355x2018."
+    },
+    "learn.explore.explore_fewer": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bl%C3%BChstreifen_001.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Bl%C3%BChstreifen_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A strip of wild flowers beside a field",
+      "author": "Sebastian Wallroth",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bl%C3%BChstreifen_001.jpg",
+      "note": "Dải hoa dại (cúc trắng, xa cúc lam) dọc bờ ruộng, Đức. Không thấy ong (ảnh không đủ gần). Nguồn 2848x2136."
+    },
+    "arrange.arrange_flowers": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/ong-buom-giup-hoa.arrange.arrange_flowers.jpg",
+        "method": "drawn"
+      },
+      "title": "Short grass with just one small flower",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai6.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_bees": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/ong-buom-giup-hoa.arrange.arrange_bees.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty sky with only one small bee",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai6.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_fruit": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/ong-buom-giup-hoa.arrange.arrange_fruit.jpg",
+        "method": "drawn"
+      },
+      "title": "An apple branch with just one small fruit",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai6.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_pollen": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/ong-buom-giup-hoa.arrange.arrange_pollen.jpg",
+        "method": "drawn"
+      },
+      "title": "Two apple flowers with no pollen in the middle",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai6.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_nectar": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/ong-buom-giup-hoa.arrange.arrange_nectar.jpg",
+        "method": "drawn"
+      },
+      "title": "One small flower with a tiny drop of nectar",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai6.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q1.q1_nectar": {
+      "same_as": "learn.explore.explore_nectar"
+    },
+    "q1.q1_petals": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gerber_Daisy_On_White_With_Scattered_Plucked_Petals_(4083021200).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Gerber_Daisy_On_White_With_Scattered_Plucked_Petals_%284083021200%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gerber Daisy On White With Scattered Plucked Petals (4083021200)",
+      "author": "Pink Sherbet Photography",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.6,
+        "width": 1,
+        "height": 0.267
+      },
+      "note": "SK-095 designer 02/12 (lượt 6, sửa luật một câu một kiểu hình): thay q2_petals bài 1 (nay là hình vẽ) bằng ảnh chụp, vì các lựa chọn còn lại của câu đều là ảnh chụp. Ảnh gốc: một bông đồng tiền đã bứt cánh nằm trên nền trắng, cánh hồng đỏ rời rải quanh (Commons, FlickreviewR đã duyệt CC BY 2.0; nguồn 2848x4272). Crop 5:2 phần dưới: chỉ thấy cánh hoa rời, mép trên còn chút đế hoa. Bài 8 q1_petals trỏ tới đây; bài 7 q2_petals là crop 1:1 riêng của cùng ảnh."
+    },
+    "q1.q1_rain": {
+      "same_as": "q6",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_fruit"
+    },
+    "q3.q3_mango": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 2310 Mangoes on the Tree",
+      "author": "Plant Industry, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.06,
+        "top": 0.3,
+        "width": 0.671,
+        "height": 0.399
+      },
+      "note": "Cùng ảnh với cay-song-the-nao/la-lam-thuc-an-cho-cay learn.explore.explore_store, crop riêng theo khung chỗ dùng (gợi ý images check, 02/12 lượt 6). SK-095 designer 02/12 (lượt 6): chùm xoài chín vỏ đỏ tím treo trên cành giữa lá; cắt vuông. Brief muốn xoài vàng; Commons không có ảnh xoài vàng trên cây hợp giấy phép."
+    },
+    "q3.q3_corn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CLOSEUP_OF_THE_TASSEL_ON_A_STALK_OF_CORN_ON_FARMLAND_WITHIN_A_15-MILE_RADIUS_OF_NEW_ULM,_MINNESOTA,_COUNTY_SEAT..._-_NARA_-_558418.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CLOSEUP_OF_THE_TASSEL_ON_A_STALK_OF_CORN_ON_FARMLAND_WITHIN_A_15-MILE_RADIUS_OF_NEW_ULM%2C_MINNESOTA%2C_COUNTY_SEAT..._-_NARA_-_558418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A corn tassel above a corn field",
+      "author": "Flip Schulke",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:CLOSEUP_OF_THE_TASSEL_ON_A_STALK_OF_CORN_ON_FARMLAND_WITHIN_A_15-MILE_RADIUS_OF_NEW_ULM,_MINNESOTA,_COUNTY_SEAT..._-_NARA_-_558418.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.271
+      },
+      "note": "Cùng ảnh với cay-song-the-nao/hoa-va-su-thu-phan tray.tray_corn, crop riêng theo khung chỗ dùng (gợi ý images check, 02/12 lượt 6). SK-095 designer 02/12 (lượt 6): cờ ngô trổ phấn trên ruộng ngô, nền trời nhạt; cắt vuông phần trên."
+    },
+    "q3.q3_sugarcane": {
+      "same_as": "tray_sugar",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q4": {
+      "same_as": "arrange.arrange_bees"
+    },
+    "q4.q4_hives": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apis_florea_-_Zwerghonigbiene,_Nest_185181920.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Apis_florea_-_Zwerghonigbiene%2C_Nest_185181920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Apis florea - Zwerghonigbiene, Nest 185181920",
+      "author": "Meghaa",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Tổ ong mật lùn (Apis florea) bám trên cành cây, lớp ong phủ kín bánh tổ; tổ ong ngoài thiên nhiên, không thùng nuôi. Nguồn 2048x1536."
+    },
+    "q4.q4_pollinators": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Swallowtail_butterfly_and_bee_on_thistle.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Swallowtail_butterfly_and_bee_on_thistle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Swallowtail butterfly and bee on thistle",
+      "author": "Hollingsworth John and Karen, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Swallowtail_butterfly_and_bee_on_thistle.jpg",
+      "note": "USFWS (PD): bướm phượng và ong cùng trên hoa kế. Không crop (3:2 vào khung 5:2 lệch 1,67). Nguồn 3658x2400."
+    },
+    "q4.q4_petals": {
+      "same_as": "tray_hibiscus",
+      "lesson": "cay-song-the-nao/hoa-va-su-thu-phan"
+    },
+    "q5.q5_meadow": {
+      "same_as": "learn.explore.explore_fewer"
+    },
+    "q5.q5_lawn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mown_lawn_insects_eye_view.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mown_lawn_insects_eye_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A short mown lawn",
+      "author": "Leon Brooks",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mown_lawn_insects_eye_view.jpg",
+      "note": "Bãi cỏ cắt ngắn nhìn sát mặt đất, không hoa. Nguồn 2560x1920."
+    },
+    "q5.q5_few": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bellis_perennis_108546207.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bellis_perennis_108546207.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bellis perennis 108546207",
+      "author": "Lars Willighagen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Bãi cỏ có vài bông cúc dại trắng nhỏ. Nguồn 2048x1363."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apple_blossom_time_in_Bemmel.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Apple_blossom_time_in_Bemmel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Apple trees in blossom in an orchard",
+      "author": "Lendskaip",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Vườn táo nở hoa trắng, Hà Lan; không người, không biển. Nguồn 4896x3264."
+    },
+    "vocab.nectar": {
+      "same_as": "learn.explore.explore_nectar"
+    },
+    "vocab.pollinator": {
+      "same_as": "q4.q4_pollinators"
+    },
+    "vocab.hive": {
+      "same_as": "q4.q4_hives"
+    },
+    "vocab.wildflower": {
+      "same_as": "learn.explore.explore_fewer"
+    },
+    "reward.hummingbird_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ruby-Throated_Hummingbird_Female_Feeding_on_Red_Flower_16.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Ruby-Throated_Hummingbird_Female_Feeding_on_Red_Flower_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ruby-Throated Hummingbird Female Feeding on Red Flower 16",
+      "author": "Amaury Laporte",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "Chim ruồi cái bay lượn hút mật hoa cúc Mexico đỏ cam; cắt vuông quanh chim và hoa. Lệch brief: hoa không hình ống. Nguồn 6000x4000."
+    }
+  }
+}

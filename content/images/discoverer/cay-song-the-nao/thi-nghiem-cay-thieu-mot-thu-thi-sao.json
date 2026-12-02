@@ -1,0 +1,256 @@
+{
+  "note": "SK-095 (designer 02/12, lượt 6). Discoverer #11 Cây sống thế nào? bài 4. Ảnh chỉ CC0, Public domain, CC BY (ghi công), kiểm giấy phép ở trang gốc khi images fetch; hình giấy cắt style E ở content/images/own/cay-song-the-nao/ (script design/illustrations/cay-song-the-nao/bai4.mjs, bộ mảnh kit15.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "explore_sun",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "w2": {
+      "same_as": "explore_setup",
+      "lesson": "da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon"
+    },
+    "w2.w2_water": {
+      "same_as": "tray_same_water",
+      "lesson": "da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon"
+    },
+    "w2.w2_soil": {
+      "same_as": "tray_sand_clay",
+      "lesson": "da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon"
+    },
+    "w2.w2_drips": {
+      "same_as": "tray_drips",
+      "lesson": "da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon"
+    },
+    "learn.explore.explore_needs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-110411-4910-Phaseolus_vulgaris-vegetable_garden-Hawea_Pl_Olinda-Maui_(24714782679).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Starr-110411-4910-Phaseolus_vulgaris-vegetable_garden-Hawea_Pl_Olinda-Maui_%2824714782679%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr-110411-4910-Phaseolus vulgaris-vegetable garden-Hawea Pl Olinda-Maui (24714782679)",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "note": "SK-095 designer 02/12 (lượt 6): vườn đậu nhiều luống trên đất nâu dưới nắng, có giàn cọc tre; giữ 4:3 (hình câu q1, q2 4:3)."
+    },
+    "learn.explore.explore_nutrients": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "bcae21ac-36b6-46dc-a18e-0ff155eb431a",
+      "source_url": "https://www.flickr.com/photos/33917831@N00/6171543997",
+      "file_url": "https://live.staticflickr.com/6151/6171543997_1110a0d07d_b.jpg",
+      "title": "Leaves are Litter",
+      "author": "Orin Zebest",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.055,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): lớp lá rụng nâu đang mục trên đất mùn sẫm; cùng ảnh da-va-dat/duoi-lop-dat-la-gi q5_humus, cắt riêng 4:3 (ô vuông, lựa chọn q1_nutrients, từ nutrient)."
+    },
+    "learn.explore.explore_fair": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.learn.explore.explore_fair.jpg",
+        "method": "drawn"
+      },
+      "title": "Two matching bean plants, one in a dark box",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "learn.explore.explore_result": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.learn.explore.explore_result.jpg",
+        "method": "drawn"
+      },
+      "title": "A green bean plant beside a pale, thin one",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "arrange.arrange_window": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.arrange.arrange_window.jpg",
+        "method": "drawn"
+      },
+      "title": "A green bean plant with medium leaves",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "arrange.arrange_dark": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.arrange.arrange_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale yellow bean plant, tall and thin",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "arrange.arrange_sun": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.arrange.arrange_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A bushy, dark green bean plant",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "arrange.arrange_dim": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.arrange.arrange_dim.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale green bean plant leaning to one side",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_needs"
+    },
+    "q1.q1_nutrients": {
+      "same_as": "learn.explore.explore_nutrients"
+    },
+    "q1.q1_sunlight": {
+      "same_as": "tray_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q1.q1_sugar": {
+      "same_as": "tray_sugar",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_needs"
+    },
+    "q2.q2_result": {
+      "same_as": "learn.explore.explore_result"
+    },
+    "q2.q2_fair_test": {
+      "same_as": "learn.explore.explore_fair"
+    },
+    "q2.q2_seedling": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.q2.q2_seedling.jpg",
+        "method": "drawn"
+      },
+      "title": "A small bean seedling with two first leaves",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "q3": {
+      "same_as": "arrange.arrange_sun"
+    },
+    "q3.q3_light": {
+      "same_as": "explore_recall",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q3.q3_water": {
+      "same_as": "q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "q3.q3_soil": {
+      "same_as": "arrange_soil",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "q3.q3_seeds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pasulj_mung.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Pasulj_mung.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mung beans",
+      "author": "Maduixa at Serbian Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pasulj_mung.JPG",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): đậu xanh khô (ảnh gốc của Explorer Cây mọc lên từ hạt). Không dùng lại q2_seeds bài 1 vì thẻ đó thành giấy cắt (câu q3 bài này toàn ảnh chụp). Cắt 4:5."
+    },
+    "q4": {
+      "same_as": "q5"
+    },
+    "q4.q4_water": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.q4.q4_water.jpg",
+        "method": "drawn"
+      },
+      "title": "The same water drops on both pots",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "q4.q4_compare": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.q4.q4_compare.jpg",
+        "method": "drawn"
+      },
+      "title": "A green plant and a pale plant side by side",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "q4.q4_same": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.q4.q4_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Two matching bean seedlings side by side",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "q4.q4_dark": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.q4.q4_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "One bean pot in sun, one in a dark box",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Three matching bean plants in pots",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai4.mjs"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Verticillium_wilt_dahliae.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Verticillium_wilt_dahliae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Verticillium wilt dahliae",
+      "author": "Howard F. Schwartz, Colorado State University, Bugwood.org",
+      "license": "CC BY 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.75,
+        "height": 0.86
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cây ngô non héo rũ trên đất khô; cắt 4:3 bỏ số ảnh ở góc phải dưới."
+    },
+    "vocab.fair_test": {
+      "same_as": "learn.explore.explore_fair"
+    },
+    "vocab.nutrient": {
+      "same_as": "learn.explore.explore_nutrients"
+    },
+    "vocab.result": {
+      "same_as": "learn.explore.explore_result"
+    },
+    "vocab.fertiliser": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Compost_pile.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Compost_pile.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A compost pile of grass and leaves",
+      "author": "Ksd5",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-095 designer 02/12 (lượt 6): đống phân trộn cỏ và lá héo trong thùng ủ xanh; giữ 4:3. Không thấy rõ vỏ rau."
+    },
+    "reward.sunflower_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_with_blue_sky_background1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sunflower_with_blue_sky_background1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A sunflower facing the sun under a blue sky",
+      "author": "javier velazquez",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sunflower_with_blue_sky_background1.jpg",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.6675,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): bông hướng dương to giữa trời xanh; cắt vuông."
+    }
+  }
+}

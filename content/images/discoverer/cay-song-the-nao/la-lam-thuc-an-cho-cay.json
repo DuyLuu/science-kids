@@ -1,0 +1,334 @@
+{
+  "note": "SK-095 (designer 02/12, lượt 6). Discoverer #11 Cây sống thế nào? bài 3. Ảnh chỉ CC0, Public domain, CC BY (ghi công), kiểm giấy phép ở trang gốc khi images fetch; hình giấy cắt style E ở content/images/own/cay-song-the-nao/ (script design/illustrations/cay-song-the-nao/bai3.mjs, bộ mảnh kit15.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "arrange_stem",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "w2": {
+      "same_as": "explore_drift",
+      "lesson": "dai-duong/sinh-vat-phu-du"
+    },
+    "w3": {
+      "same_as": "explore_sky",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "w3.w3_kites": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sky,_Cloud_and_Kite_(10359735263).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sky%2C_Cloud_and_Kite_%2810359735263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sky, Cloud and Kite (10359735263)",
+      "author": "Yoshikazu TAKADA from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh với nuoc-doi-dang/khong-khi-o-quanh-ta tray_kite, cắt riêng 5:2 cho thẻ lựa chọn; chuỗi diều trên trời mây."
+    },
+    "w3.w3_stone": {
+      "same_as": "w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "w3.w3_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mount Hood reflected in Mirror Lake, Oregon",
+      "author": "Oregon's Mt. Hood Territory.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.504
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh với nuoc-doi-dang/khong-khi-o-quanh-ta tray_still_lake, cắt riêng 5:2 cho thẻ lựa chọn; mặt hồ phẳng soi bóng núi."
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-100412-2421-Vaccinium_calycinum-backlit_leaf_and_veins-Waikamoi-Maui_(24397784864).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Starr-100412-2421-Vaccinium_calycinum-backlit_leaf_and_veins-Waikamoi-Maui_%2824397784864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr-100412-2421-Vaccinium calycinum-backlit leaf and veins-Waikamoi-Maui (24397784864)",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "note": "SK-095 designer 02/12 (lượt 6): lá xanh trên cành, nắng chiếu sau lưng, thấy rõ gân lá."
+    },
+    "learn.explore.explore_sun": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Briant_Park_Summit_NJ_June_2012_leaves_branches_9.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Briant_Park_Summit_NJ_June_2012_leaves_branches_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Green leaves glowing in bright sunlight",
+      "author": "Tomwsulcer",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.7
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): tán lá xanh ngước lên, nắng xuyên qua lá; cắt 4:3 để dùng được cả ô Học 1:1 và lựa chọn q1_leaves 5:2."
+    },
+    "learn.explore.explore_food": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/la-lam-thuc-an-cho-cay.learn.explore.explore_food.jpg",
+        "method": "drawn"
+      },
+      "title": "A leaf with sunlight, water and air coming in",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai3.mjs"
+    },
+    "learn.explore.explore_oxygen": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/la-lam-thuc-an-cho-cay.learn.explore.explore_oxygen.jpg",
+        "method": "drawn"
+      },
+      "title": "Pondweed under water giving off tiny air bubbles",
+      "note": "SK-095 designer vẽ 02/12 (lượt 6), giấy cắt style E, design/illustrations/cay-song-the-nao/bai3.mjs; Commons chỉ có ảnh máy sục khí và tranh cũ, không có ảnh rong nhả bọt hợp giấy phép (luật ảnh 10)"
+    },
+    "learn.explore.explore_store": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 2310 Mangoes on the Tree",
+      "author": "Plant Industry, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.06,
+        "top": 0,
+        "width": 0.671,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): chùm xoài chín vỏ đỏ tím treo trên cành giữa lá; cắt vuông. Brief muốn xoài vàng; Commons không có ảnh xoài vàng trên cây hợp giấy phép."
+    },
+    "tray.tray_uses": {
+      "same_as": "learn.explore.explore_sun"
+    },
+    "tray.tray_makes": {
+      "same_as": "learn.explore.explore_store"
+    },
+    "tray.tray_sunlight": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunbeams_through_storm_clouds_(late_afternoon,_30_June_2016)_(Pine_Ridge_area,_northern_Wyoming,_USA)_(31557278642).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Sunbeams_through_storm_clouds_%28late_afternoon%2C_30_June_2016%29_%28Pine_Ridge_area%2C_northern_Wyoming%2C_USA%29_%2831557278642%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunbeams through storm clouds (late afternoon, 30 June 2016) (Pine Ridge area, northern Wyoming, USA) (31557278642)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-095 designer 02/12 (lượt 6): tia nắng xuyên mây, không cây lá tiền cảnh; giữ 4:3 (thẻ Chơi 1:1, lựa chọn 4:5 và 5:2 ở bài 2, 3, 4 cùng dưới ngưỡng)."
+    },
+    "tray.tray_water": {
+      "same_as": "q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "tray.tray_air": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:USVI_IMG_5432_-_Gentle_wind_blows_through_tall_grasses_swaying_near_a_stone_path_overlooking_the_ocean_and_distant_hills_under_a_cloudy_sky.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/USVI_IMG_5432_-_Gentle_wind_blows_through_tall_grasses_swaying_near_a_stone_path_overlooking_the_ocean_and_distant_hills_under_a_cloudy_sky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tall grass and palm trees bending in the wind",
+      "author": "Category:Government of the United States Virgin Islands",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:USVI_IMG_5432_-_Gentle_wind_blows_through_tall_grasses_swaying_near_a_stone_path_overlooking_the_ocean_and_distant_hills_under_a_cloudy_sky.jpg",
+      "note": "SK-095 designer 02/12 (lượt 6): cỏ cao và hàng cọ ngả rạp theo gió bên bờ biển; giữ 3:2."
+    },
+    "tray.tray_sugar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sugarcane_field,_Cane_Farm_Road,_Alberton,_2022.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sugarcane_field%2C_Cane_Farm_Road%2C_Alberton%2C_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sugarcane field, Cane Farm Road, Alberton, 2022",
+      "author": "Kerry Raymond",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-095 designer 02/12 (lượt 6): ruộng mía xanh cao; giữ 4:3 (thẻ Chơi, thẻ từ, từ vựng, lựa chọn 5:2 bài 4)."
+    },
+    "tray.tray_oxygen": {
+      "same_as": "q5.q5_oxygen"
+    },
+    "q1": {
+      "same_as": "tray.tray_air"
+    },
+    "q1.q1_leaves": {
+      "same_as": "learn.explore.explore_sun"
+    },
+    "q1.q1_roots": {
+      "same_as": "explore_roots",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "q1.q1_flower": {
+      "same_as": "q3_flower",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_food"
+    },
+    "q3.q3_sunlight": {
+      "same_as": "tray.tray_sunlight"
+    },
+    "q3.q3_water": {
+      "same_as": "q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "q3.q3_air": {
+      "same_as": "tray.tray_air"
+    },
+    "q3.q3_soil": {
+      "same_as": "arrange_soil",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "q3.q3_moonlight": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moon_at_dawn_over_trees_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Moon_at_dawn_over_trees_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A full Moon above dark trees at night",
+      "author": "Brandon Morgan littleppl85",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-095 designer 02/12 (lượt 6): trăng tròn trên bóng tán cây, trời đêm có sao; giữ 3:2."
+    },
+    "q4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_banana_plant_8.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Young_banana_plant_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young banana plant 8",
+      "author": "Denis kasozi",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.055,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cây chuối non tàu lá to xoè giữa vườn, trời nắng; cắt 4:3 (app ẩn hình câu vì mọi lựa chọn có hình)."
+    },
+    "q4.q4_sunlight": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nelumbo_nucifera_leaves_in_Lotus_Pond_(Shinobazu_Pond)_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Nelumbo_nucifera_leaves_in_Lotus_Pond_%28Shinobazu_Pond%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nelumbo nucifera leaves in Lotus Pond (Shinobazu Pond) 02",
+      "author": "ノボホショコロトソ",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.45,
+        "width": 1,
+        "height": 0.533
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): đầm sen lá tròn xoè trên mặt nước; cắt 5:2 phần dưới, bỏ nhà cao tầng ở mép trên."
+    },
+    "q4.q4_rain": {
+      "same_as": "q6",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q4.q4_caterpillar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caterpillar_feeding_on_leaf_-_20140906_121127_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Caterpillar_feeding_on_leaf_-_20140906_121127_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A caterpillar eating the edge of a leaf",
+      "author": "Daniel Mietchen",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.09,
+        "width": 1,
+        "height": 0.82
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): sâu trắng đốm đen đang gặm mép lá xanh; cắt 5:2. Brief muốn sâu xanh."
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reflections_on_an_Aquatic_Canopy.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Reflections_on_an_Aquatic_Canopy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Reflections on an Aquatic Canopy",
+      "author": "Hibiscus Rosa Sinensis",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-095 designer 02/12 (lượt 6): mặt ao trong có súng nở và lá súng nổi; giữ 4:3. Brief muốn rong dưới đáy; Commons không có ảnh ao rong hợp giấy phép."
+    },
+    "q5.q5_sugar": {
+      "same_as": "tray.tray_sugar"
+    },
+    "q5.q5_oxygen": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Photosynthesis_in_action.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Photosynthesis_in_action.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Photosynthesis in action",
+      "author": "Rcaravit",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.44,
+        "top": 0.2,
+        "width": 0.5,
+        "height": 0.6667
+      },
+      "note": "SK-095 designer 02/12 (lượt 6, sửa luật một câu một kiểu hình): thay same_as explore_oxygen (hình vẽ) vì q5 còn lại toàn ảnh chụp. Ảnh dưới nước: cỏ nước dưới hồ nhả những chuỗi bọt khí nhỏ bay lên (mô tả gốc: oxygen bubbles do quang hợp, không phải máy sục khí). Crop 1:1 phía phải, nơi chuỗi bọt rõ nhất; bọt nhỏ, ở khung thẻ vẫn thấy được thành vệt chấm. Nguồn 4000x3000."
+    },
+    "q5.q5_sand": {
+      "same_as": "tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schwanheimer_D%C3%BCne,_meadow_with_single_tree.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Schwanheimer_D%C3%BCne%2C_meadow_with_single_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A big tree alone in a green meadow",
+      "author": "Gerda Arendt",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-095 designer 02/12 (lượt 6): cây sồi to đứng giữa đồng cỏ, trời xanh; giữ 4:3."
+    },
+    "vocab.sunlight": {
+      "same_as": "tray.tray_sunlight"
+    },
+    "vocab.sugar": {
+      "same_as": "tray.tray_sugar"
+    },
+    "vocab.oxygen": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Looking_up_at_coast_redwood_trees_in_LandPaths_Grove_of_Old_Trees_west_of_Occidental,_California.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Looking_up_at_coast_redwood_trees_in_LandPaths_Grove_of_Old_Trees_west_of_Occidental%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tall coast redwood trunks seen from below",
+      "author": "Thewellman",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.42
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh explore_tall bài 2, cắt riêng 4:3 cho thẻ từ."
+    },
+    "vocab.photosynthesis": {
+      "same_as": "learn.explore.explore_food"
+    },
+    "reward.giant_water_lily_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Victoria_amazonica_002.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Victoria_amazonica_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Victoria amazonica 002",
+      "author": "Willow",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-095 designer 02/12 (lượt 6): lá súng nia tròn mép dựng nổi kín mặt nước, nhìn từ trên; cắt vuông."
+    }
+  }
+}

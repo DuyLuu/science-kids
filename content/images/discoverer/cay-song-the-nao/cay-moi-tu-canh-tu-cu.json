@@ -1,0 +1,338 @@
+{
+  "note": "SK-095 cay-moi-tu-canh-tu-cu: designer bài 6–9 (02/12 lượt 6).",
+  "images": {
+    "w1": {
+      "same_as": "explore_animals",
+      "lesson": "cay-song-the-nao/hat-di-xa"
+    },
+    "w2": {
+      "same_as": "explore_store",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "w2.w2_roots": {
+      "same_as": "taproot",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "w2.w2_air": {
+      "same_as": "tray_air",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "w2.w2_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Soil_Health_NR_09_%2839041079692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dark, moist garden soil",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "crop": {
+        "left": 0.12,
+        "top": 0.299,
+        "width": 0.667,
+        "height": 0.402
+      },
+      "note": "Cùng ảnh với cay-song-the-nao/nuoc-di-trong-than-cay arrange.arrange_soil, crop riêng theo khung chỗ dùng (gợi ý images check, 02/12 lượt 6). SK-095 designer 02/12 (lượt 6): đất mặt nâu sẫm, ẩm, tơi (USDA NRCS, PD; ảnh đã dùng ở Đá và đất, Commons 02/12 không có ảnh đất ướt sau mưa tốt hơn). Cắt vuông; q3_soil bài 2, 3, 4 dùng lại."
+    },
+    "learn.explore.explore_seed": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "fe2cc9d5-3269-4c7f-82fb-352a0085afd4",
+      "source_url": "https://www.flickr.com/photos/60872595@N06/5688211369",
+      "file_url": "https://live.staticflickr.com/5224/5688211369_11bf885131_b.jpg",
+      "title": "Bean Sprout",
+      "author": "Brandon Giesbrecht",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.05,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Openverse/Flickr (Brandon Giesbrecht): đã mở trang gốc 02/12, Flickr ghi license CC BY 2.0. Hạt đậu vừa nảy mầm nhô khỏi đất trong khay ươm, thân cong, hai lá mầm mở; không thấy rễ. Crop vuông giữa hạt. Nguồn 1024x768."
+    },
+    "learn.explore.explore_cutting": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stickling_-_(Plectranthus_scutellarioides)_-_Palettblad_-_2023.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Stickling_-_%28Plectranthus_scutellarioides%29_-_Palettblad_-_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Stickling - (Plectranthus scutellarioides) - Palettblad - 2023",
+      "author": "Foto: Jonn Leffmann",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.7473
+      },
+      "note": "Một cành lá gấm cắm trong cốc thuỷ tinh nước, rễ trắng mảnh mọc ở đoạn ngập nước, nền xám trơn. Crop vuông bỏ bớt đáy cốc. Nguồn 1121x1500."
+    },
+    "learn.explore.explore_eyes": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "0a11d29f-c414-49ca-af0e-8cfc775bd686",
+      "source_url": "https://www.flickr.com/photos/32996142@N05/5434259453",
+      "file_url": "https://live.staticflickr.com/5177/5434259453_d6159f34cc_b.jpg",
+      "title": "Day 37 of 365 - Potato Eyes",
+      "author": "jesse?",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "Openverse/Flickr (jesse?): đã mở trang gốc 02/12, Flickr ghi license CC BY 2.0. Củ khoai tây mọc nhiều mầm ngắn xanh tím từ các mắt, đặt trên mặt đất đỏ. Crop vuông giữa củ. Nguồn 1024x683."
+    },
+    "learn.explore.explore_copy": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "808e7264-b05c-4d96-8bf9-ba8f48aa959d",
+      "source_url": "https://www.flickr.com/photos/37996646802@N01/3935583459",
+      "file_url": "https://live.staticflickr.com/3438/3935583459_4a9d7b3595_b.jpg",
+      "title": "Strawberry Runner",
+      "author": "cogdogblog",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.667
+      },
+      "note": "Openverse/Flickr (cogdogblog): đã mở trang gốc 02/12, Flickr ghi license CC0 1.0. Ngó dâu tây bò xuống giữa đá, đầu ngó là một cây con có lá dâu đã cắm vào đất; không thấy cây mẹ. Crop vuông phần dưới. Nguồn 683x1024."
+    },
+    "arrange.arrange_new": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%BF%D0%BB%D1%8F%D0%BD%D1%96_%D0%B1%D1%83%D0%BB%D1%8C%D0%B1%D0%B8_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%BF%D0%BB%D1%8F%D0%BD%D1%96_%D0%B1%D1%83%D0%BB%D1%8C%D0%B1%D0%B8_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Картопляні бульби 02",
+      "author": "Сарапулов",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "Khóm khoai tây vừa đào, nhiều củ mới còn dính đất. Cắt vuông. Nguồn 6000x4000."
+    },
+    "arrange.arrange_plant": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Potato_flowers1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Potato_flowers1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Potato plants in flower, growing in rows",
+      "author": "Игоревич",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Potato_flowers1.jpg",
+      "note": "Hàng khoai tây xanh có hoa trắng; xa xa có nhà nhỏ. Nguồn 1600x1200."
+    },
+    "arrange.arrange_tuber": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%BF%D0%BB%D1%8F%D0%BD%D1%96_%D0%B1%D1%83%D0%BB%D1%8C%D0%B1%D0%B8_03.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D0%BF%D0%BB%D1%8F%D0%BD%D1%96_%D0%B1%D1%83%D0%BB%D1%8C%D0%B1%D0%B8_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Картопляні бульби 03",
+      "author": "Сарапулов",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.585,
+        "top": 0.565,
+        "width": 0.2,
+        "height": 0.3
+      },
+      "note": "Crop một củ khoai tây đỏ vừa đào nằm trên đất ướt, thấy vài chỗ lõm (mắt) trên vỏ. Cùng loạt ảnh với arrange_new nhưng crop khác hẳn. Nguồn 6000x4000."
+    },
+    "arrange.arrange_shoot": {
+      "same_as": "learn.explore.explore_eyes"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-moi-tu-canh-tu-cu.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A garden bed above and below the ground",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai8.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q1": {
+      "same_as": "arrange.arrange_tuber"
+    },
+    "q1.q1_eyes": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "0a11d29f-c414-49ca-af0e-8cfc775bd686",
+      "source_url": "https://www.flickr.com/photos/32996142@N05/5434259453",
+      "file_url": "https://live.staticflickr.com/5177/5434259453_d6159f34cc_b.jpg",
+      "title": "Day 37 of 365 - Potato Eyes",
+      "author": "jesse?",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "Cùng ảnh với explore_eyes, crop riêng 5:2 cho thẻ lựa chọn. Openverse/Flickr (jesse?): đã mở trang gốc 02/12, Flickr ghi license CC BY 2.0. Củ khoai tây mọc nhiều mầm ngắn xanh tím từ các mắt, đặt trên mặt đất đỏ. Nguồn 1024x683."
+    },
+    "q1.q1_petals": {
+      "same_as": "q1_petals",
+      "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
+    },
+    "q1.q1_leaves": {
+      "same_as": "q1_leaves",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_plant"
+    },
+    "q2.q2_seed": {
+      "same_as": "learn.explore.explore_seed"
+    },
+    "q2.q2_cutting": {
+      "same_as": "learn.explore.explore_cutting"
+    },
+    "q2.q2_flower": {
+      "same_as": "tray_hibiscus",
+      "lesson": "cay-song-the-nao/hoa-va-su-thu-phan"
+    },
+    "q3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rose_Bush_in_Bloom_03.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Rose_Bush_in_Bloom_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rose Bush in Bloom 03",
+      "author": "Bigroger27509",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.5625
+      },
+      "note": "Khóm hồng đỏ thẫm ngoài vườn; cắt 4:3. Nguồn 1200x1600."
+    },
+    "q4": {
+      "same_as": "learn.explore.explore_copy"
+    },
+    "q4.q4_spider": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-080531-4965-Chlorophytum_comosum-hanging_basket-Commodore_Ave_around_residences_Sand_Island-Midway_Atoll_(24884730406).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Starr-080531-4965-Chlorophytum_comosum-hanging_basket-Commodore_Ave_around_residences_Sand_Island-Midway_Atoll_%2824884730406%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr-080531-4965-Chlorophytum comosum-hanging basket-Commodore Ave around residences Sand Island-Midway Atoll (24884730406)",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "crop": {
+        "left": 0,
+        "top": 0.62,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "Lan chi treo, cắt dải 5:2 phần dưới: các cọng rủ có cây con ở đầu (chậu đen trơn ở trên bị cắt). Nguồn 2112x2816."
+    },
+    "q4.q4_bee": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bumblebee_covered_in_pollen_(51432998921).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bumblebee_covered_in_pollen_%2851432998921%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A bumblebee covered in yellow pollen on a flower",
+      "author": "U.S. Fish and Wildlife Service - Midwest Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bumblebee_covered_in_pollen_(51432998921).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.284,
+        "width": 1,
+        "height": 0.432
+      },
+      "note": "Cùng ảnh với cay-song-the-nao/hoa-va-su-thu-phan learn.explore.explore_animals, crop riêng 5:2 (02/12 lượt 6). SK-095 designer 02/12 (lượt 6): ong nghệ lấm tấm phấn vàng giữa bông hoa vàng (brief muốn hoa tím; ảnh này thấy phấn rõ nhất); giữ gần vuông."
+    },
+    "q4.q4_leaves": {
+      "same_as": "explore_nutrients",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-moi-tu-canh-tu-cu.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A glass of water and a pot on a sunny sill",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai8.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5.q5_soil": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-moi-tu-canh-tu-cu.q5.q5_soil.jpg",
+        "method": "drawn"
+      },
+      "title": "The rooted stem now planted in a pot",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai8.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5.q5_glass": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-moi-tu-canh-tu-cu.q5.q5_glass.jpg",
+        "method": "drawn"
+      },
+      "title": "A leafy stem piece standing in a glass of water",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai8.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5.q5_plant": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-moi-tu-canh-tu-cu.q5.q5_plant.jpg",
+        "method": "drawn"
+      },
+      "title": "A bushy plant growing in the pot",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai8.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5.q5_roots": {
+      "own": {
+        "file": "content/images/own/cay-song-the-nao/cay-moi-tu-canh-tu-cu.q5.q5_roots.jpg",
+        "method": "drawn"
+      },
+      "title": "White roots growing from the stem in water",
+      "note": "SK-095 (designer bài 6–9, 02/12 lượt 6). Giấy cắt style E, script design/illustrations/cay-song-the-nao/render69.mjs (cảnh ở bai8.mjs, mảnh ở kit69.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q6": {
+      "same_as": "arrange.arrange_new"
+    },
+    "vocab.cutting": {
+      "same_as": "learn.explore.explore_cutting"
+    },
+    "vocab.tuber": {
+      "same_as": "arrange.arrange_tuber"
+    },
+    "vocab.eye": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "a9f55347-a9ba-4e09-a0ca-bd235456219b",
+      "source_url": "https://www.flickr.com/photos/14529257@N03/5219194331",
+      "file_url": "https://live.staticflickr.com/5010/5219194331_e8a786fa3d_b.jpg",
+      "title": "potato",
+      "author": "Steve A Johnson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.108,
+        "top": 0,
+        "width": 0.892,
+        "height": 1
+      },
+      "note": "Openverse/Flickr (Steve A Johnson): đã mở trang gốc 02/12, Flickr ghi license CC BY 2.0. Cận cảnh vỏ khoai tây đỏ: mắt khoai có mầm nhỏ hồng nhạt vừa nhú. Crop 4:3 quanh mắt. Nguồn 1024x685."
+    },
+    "vocab.runner": {
+      "same_as": "learn.explore.explore_copy"
+    },
+    "reward.mother_of_thousands_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kalanchoe_daigremontiana_-_Orto_botanico_-_Rome,_Italy_-_DSC00033.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Kalanchoe_daigremontiana_-_Orto_botanico_-_Rome%2C_Italy_-_DSC00033.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kalanchoe daigremontiana - Orto botanico - Rome, Italy - DSC00033",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.085,
+        "top": 0,
+        "width": 0.831,
+        "height": 1
+      },
+      "note": "Lá cây mẹ ngàn con, mép lá đầy cây con; nền tường trơn. Cắt vuông. Nguồn 2359x1960."
+    }
+  }
+}
