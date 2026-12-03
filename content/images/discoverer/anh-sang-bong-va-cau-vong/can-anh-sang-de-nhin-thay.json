@@ -1,0 +1,278 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "explore_lily",
+      "lesson": "cay-song-the-nao/cay-thich-nghi-voi-noi-kho"
+    },
+    "w2": {
+      "same_as": "explore_sun",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "w2.w2_sunlight": {
+      "same_as": "tray_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "w2.w2_rain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dirty_Raindrops_(56193806).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dirty_Raindrops_%2856193806%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dirty Raindrops",
+      "author": "Mediopathin",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.2792,
+        "top": 0.3,
+        "width": 0.4422,
+        "height": 0.4
+      },
+      "note": "SK-096 designer 03/12: ảnh q2.q2_rain của nuoc-doi-dang/nong-len-lanh-di, cắt riêng 5:2 cho thẻ ba lựa chọn; credit giữ nguyên."
+    },
+    "w2.w2_soil": {
+      "same_as": "explore_nutrients",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
+    },
+    "w3": {
+      "same_as": "explore_far_below",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "learn.explore.explore_light": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Painted_lady_butterfly_on_purple_coneflower,_Cathleen_Kuehl_Memorial_Wildflower_Meadow_2026-08-01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Painted_lady_butterfly_on_purple_coneflower%2C_Cathleen_Kuehl_Memorial_Wildflower_Meadow_2026-08-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Painted lady butterfly on purple coneflower, Cathleen Kuehl Memorial Wildflower Meadow 2026-08-01",
+      "author": "Peter Cooper Jr.",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.8
+      }
+    },
+    "learn.explore.explore_dim": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Short-Eared_Owl_on_Seedskadee_NWR_(23726668236).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Short-Eared_Owl_on_Seedskadee_NWR_%2823726668236%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Short-Eared Owl on Seedskadee NWR (23726668236)",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Short-Eared_Owl_on_Seedskadee_NWR_(23726668236).jpg"
+    },
+    "learn.explore.explore_dark": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Astyanax_fasciatus_(Mexican_blind_cavefish)_3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Astyanax_fasciatus_%28Mexican_blind_cavefish%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Astyanax fasciatus (Mexican blind cavefish) 3",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "learn.explore.explore_bounce": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay.learn.explore.explore_bounce.jpg",
+        "method": "drawn"
+      },
+      "title": "Sunlight bouncing off a flower into a frog's eye",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai1.mjs"
+    },
+    "arrange.arrange_starry": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starry_nebula_over_a_forest_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Starry_nebula_over_a_forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starry nebula over a forest (Unsplash)",
+      "author": "Jamison McAndie jamomca",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "arrange.arrange_noon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colors_Of_Spring_(109621705).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Colors_Of_Spring_%28109621705%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Colors Of Spring",
+      "author": "Ferdinand",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "arrange.arrange_dawn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pastel_Dawn_-_Flickr_-_bzaleski873.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Pastel_Dawn_-_Flickr_-_bzaleski873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pastel Dawn - Flickr - bzaleski873",
+      "author": "Bogdan Zaleski",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "arrange.arrange_moonlit": {
+      "same_as": "q3_moonlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q1": {
+      "same_as": "explore_rise",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "q1.q1_light": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Painted_lady_butterfly_on_purple_coneflower,_Cathleen_Kuehl_Memorial_Wildflower_Meadow_2026-08-01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Painted_lady_butterfly_on_purple_coneflower%2C_Cathleen_Kuehl_Memorial_Wildflower_Meadow_2026-08-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Painted lady butterfly on purple coneflower, Cathleen Kuehl Memorial Wildflower Meadow 2026-08-01",
+      "author": "Peter Cooper Jr.",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.12,
+        "width": 1,
+        "height": 0.32
+      }
+    },
+    "q1.q1_wind": {
+      "same_as": "tray_air",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q1.q1_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_seedling_of_tomato_emerging_from_soil_-_India.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Young_seedling_of_tomato_emerging_from_soil_-_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young seedling of tomato emerging from soil - India",
+      "author": "Ksheera Piraati",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "q2": {
+      "same_as": "explore_sunlit",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    },
+    "q2.q2_dim": {
+      "same_as": "learn.explore.explore_dim"
+    },
+    "q2.q2_salty": {
+      "same_as": "crystal",
+      "lesson": "dai-duong/vi-sao-nuoc-bien-man"
+    },
+    "q2.q2_sticky": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honey_dripper_load.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Honey_dripper_load.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Honey dripper load",
+      "author": "Matankic",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "q3": {
+      "same_as": "arrange.arrange_starry"
+    },
+    "q3.q3_cave": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Metro_Cave_Te_Ananui_Cave_entrance.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Metro_Cave_Te_Ananui_Cave_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Metro Cave Te Ananui Cave entrance",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "q3.q3_moonlit": {
+      "same_as": "q3_moonlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q3.q3_dawn": {
+      "same_as": "arrange.arrange_dawn"
+    },
+    "q3.q3_noon": {
+      "same_as": "arrange.arrange_noon"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun, a red flower and a frog",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai1.mjs"
+    },
+    "q4.q4_bounce": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay.q4.q4_bounce.jpg",
+        "method": "drawn"
+      },
+      "title": "A spot of light between the flower and frog",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai1.mjs"
+    },
+    "q4.q4_sun": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay.q4.q4_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A spot of light right next to the Sun",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai1.mjs"
+    },
+    "q4.q4_eye": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay.q4.q4_eye.jpg",
+        "method": "drawn"
+      },
+      "title": "A spot of light inside the frog's eye",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai1.mjs"
+    },
+    "q4.q4_flower": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay.q4.q4_flower.jpg",
+        "method": "drawn"
+      },
+      "title": "A spot of light on the red flower",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai1.mjs"
+    },
+    "q5": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barn_Owl_in_Flight1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Barn_Owl_in_Flight1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Barn Owl in Flight1",
+      "author": "Charlie Marshall",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "vocab.dim": {
+      "same_as": "learn.explore.explore_dim"
+    },
+    "vocab.darkness": {
+      "same_as": "learn.explore.explore_dark"
+    },
+    "vocab.bounce": {
+      "same_as": "learn.explore.explore_bounce"
+    },
+    "vocab.pupil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Green_cat_eyes_in_macro_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Green_cat_eyes_in_macro_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Green cat eyes in macro (Unsplash)",
+      "author": "Antonio Lapa alcqlapa",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.45,
+        "top": 0.1,
+        "width": 0.5,
+        "height": 0.58
+      }
+    },
+    "reward.tarsier_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tarsier_Hugs_Mossy_Branch.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Tarsier_Hugs_Mossy_Branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tarsier Hugs Mossy Branch",
+      "author": "Kok Leng Yeo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.75
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # SK-095 · Discoverer #11 *Cây sống thế nào?* (How plants live, 9 bài)
 
-Trạng thái: in_progress · Ngày: 2026-12-02 · Phụ trách: content-editor (`_topic.md`, 9 bài) → designer (ảnh, hình giấy cắt) → dev (ids, validate, images, tts, build) → tester · Tester: tester
+Trạng thái: done `cc3b191` (pm 03/12; còn nghe VI, `[CẦN KIỂM]` ở cho-duy) · Ngày: 2026-12-02 · Phụ trách: content-editor (`_topic.md`, 9 bài) → designer (ảnh, hình giấy cắt) → dev (ids, validate, images, tts, build) → tester · Tester: tester
 Nguồn: `content/syllabus.json` key `what-plants-do-and-what-they-need` (#11, 9 bài, tên bài theo danh mục); `syllabus.md` mục 4; [bản rà Discoverer 20/11](../discoverer-review-2026-11-20.md) mục 1 (G1–G5), mục "#11" (bài 9 đổi tên) và bảng dòng 259; ghi chép Oak Y3 *What plants do and what they need* ở `docs/oak/` nếu có; khuôn [SK-068](SK-068-discoverer-10-rivers-lakes-water-cycle.md) (mục A–K), [SK-067](SK-067-discoverer-9-states-of-water.md); `content/TEMPLATE.md` hiện hành (Chơi theo giỏ hoặc `arrange_board`, `fact`, `## Lộ trình`, `thinking_tool`); `content/rules.json › discoverer`; chính sách hình; ranh giới với Explorer #7 *Cây quanh em* (SK-051 dòng 99: quang hợp, rễ hút nước, thụ phấn để dành cho chủ đề này).
 
 ## Mục tiêu
@@ -19,7 +19,7 @@ Bé Discoverer 7–9 tuổi hiểu rễ hút nước, nước đi trong thân, l
 - [x] 9/9 bài, tên EN/VI khớp từng chữ danh mục (bài 9 theo tên trong `syllabus.json`); `_topic.md` đủ mục như khuôn SK-068.
 - [x] `validate` 0 lỗi; `topic_route_missing` 0, `topic_route_mismatch` 0 ở chủ đề này; 9/9 bài có Chơi mới.
 - [x] Mọi câu và lựa chọn có hình hợp giấy phép; `image_small` 0; không ảnh AI.
-- [~] Clip EN + VI đủ; `check-pack` exit 0, ảnh lỗi 0; clip VI máy đánh dấu ghi vào `cho-duy.md` mục 8. · *(tester 02/12: check-pack audio thiếu 0, ảnh lỗi 0 đạt; dòng `cho-duy.md` mục 8 cho 79 clip VI còn cờ CHƯA có — xem Tester lượt 6)*
+- [x] Clip EN + VI đủ; `check-pack` exit 0, ảnh lỗi 0; clip VI máy đánh dấu ghi vào `cho-duy.md` mục 8 (pm 03/12 đã ghi). · *(tester 02/12: check-pack audio thiếu 0, ảnh lỗi 0 đạt; dòng `cho-duy.md` mục 8 cho 79 clip VI còn cờ CHƯA có — xem Tester lượt 6)*
 - [x] iPhone 16: #11 mở được (không "Sắp có"), 2 bài chơi trọn tới Thưởng.
 
 ## Phụ thuộc

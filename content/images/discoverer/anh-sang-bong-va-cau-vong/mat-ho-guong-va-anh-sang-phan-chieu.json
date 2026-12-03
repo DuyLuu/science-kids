@@ -1,0 +1,343 @@
+{
+  "note": "SK-096 mat-ho-guong-va-anh-sang-phan-chieu: designer bài 5–8 (03/12 lượt 6).",
+  "images": {
+    "w1": {
+      "same_as": "explore_short",
+      "lesson": "anh-sang-bong-va-cau-vong/bong-doi-theo-gio"
+    },
+    "w2": {
+      "same_as": "explore_living",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "w2.w2_firefly": {
+      "source": "Openverse/iNaturalist",
+      "openverse_id": "1d96aa8b-f797-4705-9eca-8380dfdaa9b9",
+      "source_url": "https://www.inaturalist.org/photos/118530077",
+      "file_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118530077/original.jpeg",
+      "title": "fireflies, glow worms, lightningbugs, lightning bugs",
+      "author": "Nikolayevich Cannon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.475,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien tray_firefly; cắt riêng cho khung 5:2."
+    },
+    "w2.w2_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w2.w2_snow": {
+      "same_as": "tray_snow",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "learn.explore.explore_everything": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Layered_sandstone_strata_in_a_sea_cliff,_Torrey_Pines_State_Beach,_California.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Layered_sandstone_strata_in_a_sea_cliff%2C_Torrey_Pines_State_Beach%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Layered sandstone strata in a sea cliff, Torrey Pines State Beach, California",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.125,
+        "width": 1.0,
+        "height": 0.75
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3024x4032."
+    },
+    "learn.explore.explore_still": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_at_Centennial_Park_Lake_(30289030835).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Autumn_at_Centennial_Park_Lake_%2830289030835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Autumn at Centennial Park Lake (30289030835)",
+      "author": "James Mann from Moncton, New Brunswick, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.403,
+        "top": 0.0,
+        "width": 0.393,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 8506x3345."
+    },
+    "learn.explore.explore_mirror": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kitten_and_partial_reflection_in_mirror.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Kitten_and_partial_reflection_in_mirror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kitten and partial reflection in mirror",
+      "author": "Paul Reynolds",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 1485x1500."
+    },
+    "learn.explore.explore_ripples": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ripple_and_reflections_(47984764792).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ripple_and_reflections_%2847984764792%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ripple and reflections (47984764792)",
+      "author": "joanne clifford",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0.0,
+        "width": 0.8,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 1479x1183."
+    },
+    "tray.tray_clear": {
+      "same_as": "learn.explore.explore_still"
+    },
+    "tray.tray_broken": {
+      "same_as": "learn.explore.explore_everything"
+    },
+    "tray.tray_puddle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sky_and_forest_reflections_in_a_puddle,_Western_Serbia._April-2026.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Sky_and_forest_reflections_in_a_puddle%2C_Western_Serbia._April-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sky and forest reflections in a puddle, Western Serbia. April-2026",
+      "author": "Ljiljana Krupanj",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.167,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 5568x3712."
+    },
+    "tray.tray_heron": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea,_Hula_Valley_2020.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ardea_cinerea%2C_Hula_Valley_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ardea cinerea, Hula Valley 2020",
+      "author": "Nizzan Cohen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.156,
+        "top": 0.0,
+        "width": 0.688,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3759x2587."
+    },
+    "tray.tray_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Hooker_Glacier_Lake_with_Hooker_Glacier_terminus_and_Mount_Cook_in_the_background.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Frozen_Hooker_Glacier_Lake_with_Hooker_Glacier_terminus_and_Mount_Cook_in_the_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen Hooker Glacier Lake with Hooker Glacier terminus and Mount Cook in the background",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Hooker_Glacier_Lake_with_Hooker_Glacier_terminus_and_Mount_Cook_in_the_background.jpg",
+      "crop": {
+        "left": 0.117,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 4896x3264."
+    },
+    "tray.tray_windy": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Choppy_lake_surface_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Choppy_lake_surface_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Choppy lake surface (Unsplash)",
+      "author": "Josefin Brosche Hagsgård broschgard",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3968x2976."
+    },
+    "tray.tray_bark": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tree_bark_detailed.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tree_bark_detailed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tree bark detailed",
+      "author": "Titus Tscharntke",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tree_bark_detailed.jpg",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 2304x1728."
+    },
+    "tray.tray_sand": {
+      "same_as": "tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q1": {
+      "same_as": "explore_dew",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "q1.q1_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mount Hood reflected in Mirror Lake, Oregon",
+      "author": "Oregon's Mt. Hood Territory.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.42,
+        "width": 1,
+        "height": 0.504
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với nuoc-doi-dang/khong-khi-o-quanh-ta tray_still_lake; cắt riêng cho khung 5:2."
+    },
+    "q1.q1_moss": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cushion_of_yellow-green_moss_on_a_rock,_Beacon_Rock_State_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cushion_of_yellow-green_moss_on_a_rock%2C_Beacon_Rock_State_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A cushion of green moss on a rock",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.35,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với cay-song-the-nao/re-hut-nuoc explore_moss; cắt riêng cho khung 5:2."
+    },
+    "q1.q1_wool": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DSC_0878sheep_and_wool_2017_batch_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/DSC_0878sheep_and_wool_2017_batch_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "DSC 0878sheep and wool 2017 batch 2",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2,
+        "width": 1.0,
+        "height": 0.6
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 5:2. Nguồn 6000x4000."
+    },
+    "q2": {
+      "same_as": "explore_lily",
+      "lesson": "cay-song-the-nao/cay-thich-nghi-voi-noi-kho"
+    },
+    "q2.q2_reflect": {
+      "same_as": "learn.explore.explore_still"
+    },
+    "q2.q2_melt": {
+      "same_as": "q2_melt",
+      "lesson": "anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang"
+    },
+    "q2.q2_grow": {
+      "same_as": "tray_sunflower",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_mirror"
+    },
+    "q3.q3_windy": {
+      "same_as": "tray.tray_windy"
+    },
+    "q3.q3_puddle": {
+      "same_as": "tray.tray_puddle"
+    },
+    "q3.q3_sand": {
+      "same_as": "tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q3.q3_ice": {
+      "same_as": "tray.tray_ice"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A still lake with a tree reflected clearly",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai7.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_broken": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu.q4.q4_broken.jpg",
+        "method": "drawn"
+      },
+      "title": "Rings of ripples break the tree's reflection",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai7.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_calm": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu.q4.q4_calm.jpg",
+        "method": "drawn"
+      },
+      "title": "The duck floats on calm water, reflections clear",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai7.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_still": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu.q4.q4_still.jpg",
+        "method": "drawn"
+      },
+      "title": "A duck flying above a still lake",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai7.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_duck": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu.q4.q4_duck.jpg",
+        "method": "drawn"
+      },
+      "title": "The duck splashing down onto the lake",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai7.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5": {
+      "same_as": "tray.tray_heron"
+    },
+    "q6": {
+      "same_as": "tray.tray_bark"
+    },
+    "vocab.reflect": {
+      "same_as": "tray.tray_heron"
+    },
+    "vocab.mirror": {
+      "same_as": "learn.explore.explore_mirror"
+    },
+    "vocab.smooth": {
+      "same_as": "tray.tray_ice"
+    },
+    "vocab.ripple": {
+      "same_as": "learn.explore.explore_ripples"
+    },
+    "reward.salt_flat_mirror_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni-5_(53641294827).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Salar_de_Uyuni-5_%2853641294827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Salar de Uyuni-5 (53641294827)",
+      "author": "Otávio Nogueira from Fortaleza, BR",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.166,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 4140x2763."
+    }
+  }
+}

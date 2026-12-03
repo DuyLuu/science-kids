@@ -1,0 +1,332 @@
+{
+  "note": "SK-096 bong-doi-theo-gio: designer bài 5–8 (03/12 lượt 6).",
+  "images": {
+    "w1": {
+      "same_as": "explore_closer",
+      "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
+    },
+    "w1.w1_wall": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.w1.w1_wall.jpg",
+        "method": "drawn"
+      },
+      "title": "A moth resting on the cave wall",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): vẽ lại cảnh arrange_wall của bài 5 ở khổ 5:2 cho thẻ ba lựa chọn (bài 5 dùng 1:1)."
+    },
+    "w1.w1_middle": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.w1.w1_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "A moth halfway between the torch and wall",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): vẽ lại cảnh arrange_middle của bài 5 ở khổ 5:2 cho thẻ ba lựa chọn (bài 5 dùng 1:1)."
+    },
+    "w1.w1_torch": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.w1.w1_torch.jpg",
+        "method": "drawn"
+      },
+      "title": "A moth flying right by the torch",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): vẽ lại cảnh arrange_torch của bài 5 ở khổ 5:2 cho thẻ ba lựa chọn (bài 5 dùng 1:1)."
+    },
+    "w2": {
+      "same_as": "explore_rise",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "learn.explore.explore_path": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.explore.explore_path.jpg",
+        "method": "drawn"
+      },
+      "title": "Three Suns in an arc above a tree",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "learn.explore.explore_long": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Long_shadows_and_weasel_tracks_near_a_lone_tree.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Long_shadows_and_weasel_tracks_near_a_lone_tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Long shadows and weasel tracks near a lone tree",
+      "author": "Jacob W. Frank",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Long_shadows_and_weasel_tracks_near_a_lone_tree.jpg",
+      "crop": {
+        "left": 0.217,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 8511x5674."
+    },
+    "learn.explore.explore_short": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palm_trees_at_noon_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Palm_trees_at_noon_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Palm trees at noon (Unsplash)",
+      "author": "Clem Onojeghuo clemono2",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.137,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 5616x3744."
+    },
+    "learn.explore.explore_sides": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.learn.explore.explore_sides.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree's long shadow, morning one way, evening the other",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_morning": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.arrange.arrange_morning.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree with a long shadow pointing right",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_evening": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.arrange.arrange_evening.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree with a long shadow pointing left",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_night": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.arrange.arrange_night.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree at night with no shadow",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_noon": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.arrange.arrange_noon.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree with a short shadow right below it",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Sky colours of a whole day around a loop",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q1": {
+      "same_as": "tray_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q1.q1_noon": {
+      "same_as": "learn.explore.explore_short"
+    },
+    "q1.q1_dawn": {
+      "same_as": "arrange_dawn",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+    },
+    "q1.q1_night": {
+      "same_as": "arrange_starry",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+    },
+    "q2": {
+      "same_as": "explore_block",
+      "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
+    },
+    "q2.q2_length": {
+      "same_as": "learn.explore.explore_long"
+    },
+    "q2.q2_smell": {
+      "same_as": "q2_smell",
+      "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
+    },
+    "q2.q2_taste": {
+      "same_as": "crystal",
+      "lesson": "dai-duong/vi-sao-nuoc-bien-man"
+    },
+    "q3": {
+      "same_as": "explore_cloud",
+      "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
+    },
+    "q3.q3_cow": {
+      "source": "Openverse/Flickr",
+      "source_url": "https://www.flickr.com/photos/95352257@N06/9625523016",
+      "file_url": "https://live.staticflickr.com/7420/9625523016_a8c928c903_b.jpg",
+      "title": "Cattle at Dusk",
+      "author": "UnitedSoybeanBoard",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "openverse_id": "c9bb7906-c0ff-4aa2-a020-3e211ac3a845",
+      "crop": {
+        "left": 0.114,
+        "top": 0.0,
+        "width": 0.533,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:5. Nguồn 1024x682."
+    },
+    "q3.q3_rock": {
+      "source": "Openverse/Flickr",
+      "source_url": "https://www.flickr.com/photos/46076152@N05/10414581963",
+      "file_url": "https://live.staticflickr.com/5484/10414581963_e5e097e392_b.jpg",
+      "title": "Balos",
+      "author": "Miguel Virkkunen Carvalho",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "openverse_id": "2b5cb25a-2e22-4b4d-94c2-19f45c2a9a86",
+      "crop": {
+        "left": 0.183,
+        "top": 0.0,
+        "width": 0.534,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:5. Nguồn 1024x683."
+    },
+    "q3.q3_snow_tree": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cold_Shadows_(192158783).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Cold_Shadows_%28192158783%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cold Shadows",
+      "author": "Mark Howanessian",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.133,
+        "width": 1.0,
+        "height": 0.833
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:5. Nguồn 1365x2048."
+    },
+    "q3.q3_sunset": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cloudy_sunset_over_Finnish_lake_-_2026_12.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Cloudy_sunset_over_Finnish_lake_-_2026_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cloudy sunset over Finnish lake - 2026 12",
+      "author": "yrjö jyske",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.262,
+        "top": 0.0,
+        "width": 0.476,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:5. Nguồn 5804x3452."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A lone tree on a grassy field",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_late": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.q4.q4_late.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree with a short shadow",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_noon": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.q4.q4_noon.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree with a tiny shadow right below",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_early": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.q4.q4_early.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree with a very long shadow",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_mid": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-doi-theo-gio.q4.q4_mid.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree with a long shadow",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai6.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bancroft_Park_pair_of_trees_and_lawn,_wide_shot.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Bancroft_Park_pair_of_trees_and_lawn%2C_wide_shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bancroft Park pair of trees and lawn, wide shot",
+      "author": "Aenet",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.056,
+        "top": 0.0,
+        "width": 0.889,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:3. Nguồn 6000x4000."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Equus_quagga_granti_-_Opole1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Equus_quagga_granti_-_Opole1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Equus quagga granti - Opole1",
+      "author": "Pudelek (Marcin Szala)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:3. Nguồn 2192x1644."
+    },
+    "vocab.noon": {
+      "same_as": "learn.explore.explore_short"
+    },
+    "vocab.length": {
+      "same_as": "learn.explore.explore_long"
+    },
+    "vocab.opposite": {
+      "same_as": "learn.explore.explore_sides"
+    },
+    "vocab.sundial": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sculpture_Sundial_Frank_von_Bargen_Berlin_01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Sculpture_Sundial_Frank_von_Bargen_Berlin_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sculpture Sundial Frank von Bargen Berlin 01",
+      "author": "Singlespeedfahrer",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.006,
+        "top": 0.0,
+        "width": 0.889,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:3. Nguồn 6000x4000."
+    },
+    "reward.zero_shadow_day_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kiosko-at-LahainaNoon-2026.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Kiosko-at-LahainaNoon-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kiosko-at-LahainaNoon-2026",
+      "author": "Sam Trenholme",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.036,
+        "top": 0.0,
+        "width": 0.928,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3303x3064."
+    }
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "explore_living",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "w2": {
+      "same_as": "tray_total_solar",
+      "lesson": "he-mat-troi/nhat-thuc-va-nguyet-thuc"
+    },
+    "w2.w2_cloud": {
+      "same_as": "tray_cloud_sun",
+      "lesson": "he-mat-troi/nhat-thuc-va-nguyet-thuc"
+    },
+    "w2.w2_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w2.w2_earth": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Blue Marble",
+      "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.4
+      },
+      "note": "SK-096 designer 03/12: ảnh vocab.surface của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat, cắt riêng 5:2 cho thẻ ba lựa chọn; credit giữ nguyên."
+    },
+    "learn.explore.explore_beams": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunbeams_in_forest.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Sunbeams_in_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunbeams in forest",
+      "author": "Edward Dalmulder from Alphen aan den Rijn, The Netherlands",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "learn.explore.explore_corner": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peeking_Fox_(6371185953).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Peeking_Fox_%286371185953%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Peeking Fox (6371185953)",
+      "author": "Neil McIntosh from Cambridge, United Kingdom",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0.15,
+        "width": 0.45,
+        "height": 0.6
+      }
+    },
+    "learn.explore.explore_gaps": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunlight_and_shadow_in_Pine_woods._(51189235963).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Sunlight_and_shadow_in_Pine_woods._%2851189235963%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunlight and shadow in Pine woods. (51189235963)",
+      "author": "Phlips photos",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sunlight_and_shadow_in_Pine_woods._(51189235963).jpg",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      }
+    },
+    "learn.explore.explore_forest": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Daintree_Rainforest_4.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Daintree_Rainforest_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Daintree Rainforest 4",
+      "author": "Killerscene",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.12,
+        "width": 1,
+        "height": 0.75
+      }
+    },
+    "arrange.arrange_floor": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White_Gilled_Mushroom_in_the_Leaf_Litter_(54025423511).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/White_Gilled_Mushroom_in_the_Leaf_Litter_%2854025423511%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "White Gilled Mushroom in the Leaf Litter (54025423511)",
+      "author": "ShenandoahNPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:White_Gilled_Mushroom_in_the_Leaf_Litter_(54025423511).jpg"
+    },
+    "arrange.arrange_top": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Forest_on_Barro_Colorado.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Forest_on_Barro_Colorado.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Forest on Barro Colorado",
+      "author": "Photos courtesy of Christian Ziegler.",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5"
+    },
+    "arrange.arrange_shade": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plateau_Forest_(1)_(9249275015).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Plateau_Forest_%281%29_%289249275015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Plateau Forest (1) (9249275015)",
+      "author": "Nicholas A. Tonelli from Northeast Pennsylvania, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "arrange.arrange_middle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Expedi%C3%A7%C3%A3o_fotogr%C3%A1fica_(foto.wiki.br_-_nov_2023)_por_Alan_Glauco_(068).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Expedi%C3%A7%C3%A3o_fotogr%C3%A1fica_%28foto.wiki.br_-_nov_2023%29_por_Alan_Glauco_%28068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Expedição fotográfica (foto.wiki.br - nov 2023) por Alan Glauco (068)",
+      "author": "Rusephine",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A rainforest in four layers, brightest at the top",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai3.mjs"
+    },
+    "q1": {
+      "same_as": "explore_rise",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "q1.q1_straight": {
+      "same_as": "learn.explore.explore_beams"
+    },
+    "q1.q1_river": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Meandering_river_aerial_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meandering river aerial photography",
+      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg"
+    },
+    "q1.q1_drops": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dirty_Raindrops_(56193806).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dirty_Raindrops_%2856193806%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dirty Raindrops",
+      "author": "Mediopathin",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.2792,
+        "top": 0.3,
+        "width": 0.4422,
+        "height": 0.4
+      },
+      "note": "SK-096 designer 03/12: ảnh q2.q2_rain của nuoc-doi-dang/nong-len-lanh-di, cắt riêng 5:2 cho thẻ ba lựa chọn; credit giữ nguyên."
+    },
+    "q2": {
+      "same_as": "arrange.arrange_shade"
+    },
+    "q2.q2_block": {
+      "same_as": "learn.explore.explore_forest"
+    },
+    "q2.q2_melt": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Icicle_Drop_(32527373030).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Icicle_Drop_%2832527373030%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Icicle Drop (32527373030)",
+      "author": "Paul VanDerWerf from Brunswick, Maine, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "q2.q2_grow": {
+      "same_as": "tray_sunflower",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q3": {
+      "same_as": "arrange.arrange_top"
+    },
+    "q3.q3_clouds": {
+      "same_as": "tray_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q3.q3_spiral": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:To_Rent..._(8476622190).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/To_Rent..._%288476622190%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "To Rent... (8476622190)",
+      "author": "Ian Kirk from Broadstone, Dorset, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.07,
+        "top": 0,
+        "width": 0.86,
+        "height": 1
+      }
+    },
+    "q3.q3_underwater": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Whaleshark_Collection_at_Daedalus_Reef,_Red_Sea,_Egypt_whaleshark_and_sunlight_(6147233505).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/The_Whaleshark_Collection_at_Daedalus_Reef%2C_Red_Sea%2C_Egypt_whaleshark_and_sunlight_%286147233505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Whaleshark Collection at Daedalus Reef, Red Sea, Egypt whaleshark and sunlight (6147233505)",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "q3.q3_cave_beam": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shaft_of_light_at_natural_entrance._(8a25cd96-de5c-4e5d-ac1b-be268f59b891).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Shaft_of_light_at_natural_entrance._%288a25cd96-de5c-4e5d-ac1b-be268f59b891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CAVE7356_box02_pg07.tif",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Shaft_of_light_at_natural_entrance._(8a25cd96-de5c-4e5d-ac1b-be268f59b891).jpg",
+      "crop": {
+        "left": 0.12,
+        "top": 0.13,
+        "width": 0.68,
+        "height": 0.87
+      }
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "An owl on a branch, a rock and a log",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai3.mjs"
+    },
+    "q4.q4_behind": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang.q4.q4_behind.jpg",
+        "method": "drawn"
+      },
+      "title": "A mouse hiding behind the rock",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai3.mjs"
+    },
+    "q4.q4_front": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang.q4.q4_front.jpg",
+        "method": "drawn"
+      },
+      "title": "A mouse in front of the rock, in the open",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai3.mjs"
+    },
+    "q4.q4_log": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang.q4.q4_log.jpg",
+        "method": "drawn"
+      },
+      "title": "A mouse deep inside the hollow log",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai3.mjs"
+    },
+    "q5": {
+      "same_as": "q3_cave",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Northern_Spotted_Owls_(51982903806).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Northern_Spotted_Owls_%2851982903806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Northern Spotted Owls (51982903806)",
+      "author": "BLM Oregon & Washington",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Northern_Spotted_Owls_(51982903806).jpg",
+      "crop": {
+        "left": 0.3,
+        "top": 0.2,
+        "width": 0.6,
+        "height": 0.8
+      }
+    },
+    "vocab.straight": {
+      "same_as": "learn.explore.explore_beams"
+    },
+    "vocab.block": {
+      "same_as": "learn.explore.explore_forest"
+    },
+    "vocab.sunbeam": {
+      "same_as": "q3.q3_cave_beam"
+    },
+    "vocab.ray": {
+      "same_as": "q3.q3_underwater"
+    },
+    "reward.sun_dapples_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_of_2017_at_Enargy_Lake,_Kentucky_-_shadows_-_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Solar_eclipse_of_2017_at_Enargy_Lake%2C_Kentucky_-_shadows_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Solar eclipse of 2017 at Enargy Lake, Kentucky - shadows - 2",
+      "author": "Jarek Tuszyński",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.66,
+        "height": 1
+      }
+    }
+  }
+}

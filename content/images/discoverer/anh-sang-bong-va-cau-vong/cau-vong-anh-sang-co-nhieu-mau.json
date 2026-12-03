@@ -1,0 +1,320 @@
+{
+  "note": "SK-096 cau-vong-anh-sang-co-nhieu-mau: designer bài 5–8 (03/12 lượt 6).",
+  "images": {
+    "w1": {
+      "same_as": "explore_still",
+      "lesson": "anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu"
+    },
+    "w2": {
+      "same_as": "explore_rise",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "w2.w2_straight": {
+      "same_as": "tray_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "w2.w2_curvy": {
+      "same_as": "q1_river",
+      "lesson": "anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang"
+    },
+    "w2.w2_drops": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dirty_Raindrops_(56193806).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dirty_Raindrops_%2856193806%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dirty Raindrops",
+      "author": "Mediopathin",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với nuoc-doi-dang/nong-len-lanh-di q2_rain; cắt riêng cho khung 5:2."
+    },
+    "learn.explore.explore_white": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Prism_flat_rainbow_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Prism_flat_rainbow_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Prism flat rainbow (cropped)",
+      "author": "User:Kelvinsong",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3056x3056."
+    },
+    "learn.explore.explore_drops": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_camp_(8684623796).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Rainbow_over_camp_%288684623796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rainbow over camp (8684623796)",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_camp_(8684623796).jpg",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 2592x1944."
+    },
+    "learn.explore.explore_order": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_At_Dusk_(95667617).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Rainbow_At_Dusk_%2895667617%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rainbow At Dusk",
+      "author": "Craig Hurda",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.115,
+        "width": 1.0,
+        "height": 0.669
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 1371x2048."
+    },
+    "learn.explore.explore_more": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_near_of_Montmorency_waterfall_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rainbow_near_of_Montmorency_waterfall_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rainbow near of Montmorency waterfall - panoramio",
+      "author": "Jiaqian AirplaneFan",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.075,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 1632x1224."
+    },
+    "arrange.arrange_sun": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.arrange.arrange_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A rabbit with the Sun behind it, rain ahead",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai8.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_split": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.arrange.arrange_split.jpg",
+        "method": "drawn"
+      },
+      "title": "White light fanning into colours inside a raindrop",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai8.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_eyes": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.arrange.arrange_eyes.jpg",
+        "method": "drawn"
+      },
+      "title": "The rabbit looking at a rainbow over the rain",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai8.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_straight": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.arrange.arrange_straight.jpg",
+        "method": "drawn"
+      },
+      "title": "A straight beam of sunlight reaching the rain",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai8.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_bounce": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.arrange.arrange_bounce.jpg",
+        "method": "drawn"
+      },
+      "title": "Colours bouncing back out of a raindrop",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai8.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_enter": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau.arrange.arrange_enter.jpg",
+        "method": "drawn"
+      },
+      "title": "A beam of white light entering a raindrop",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai8.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_camp_(8684623796).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Rainbow_over_camp_%288684623796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rainbow over camp (8684623796)",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_camp_(8684623796).jpg",
+      "note": "SK-096 designer 03/12 (q1 đổi sang true_false): cùng ảnh, cùng credit với learn.explore.explore_drops; khung câu hỏi 4:3 = nguyên ảnh 2592x1944, không cắt."
+    },
+    "q2": {
+      "same_as": "explore_sun",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "q2.q2_mix": {
+      "same_as": "learn.explore.explore_white"
+    },
+    "q2.q2_shadow": {
+      "same_as": "explore_block",
+      "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
+    },
+    "q2.q2_cloud": {
+      "same_as": "q2_cloud",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3": {
+      "same_as": "explore_far_below",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q3.q3_cave": {
+      "same_as": "q3_cave",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+    },
+    "q3.q3_desert": {
+      "same_as": "explore_recall",
+      "lesson": "cay-song-the-nao/cay-thich-nghi-voi-noi-kho"
+    },
+    "q3.q3_waterfall": {
+      "same_as": "learn.explore.explore_more"
+    },
+    "q3.q3_night": {
+      "same_as": "arrange_starry",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+    },
+    "q4": {
+      "same_as": "explore_dew",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "q4.q4_green": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beech_leaves_-_Flickr_-_Stiller_Beobachter.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Beech_leaves_-_Flickr_-_Stiller_Beobachter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Beech leaves - Flickr - Stiller Beobachter",
+      "author": "Stiller Beobachter from Ansbach, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0.15,
+        "width": 0.4,
+        "height": 0.6
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với cay-song-the-nao/re-hut-nuoc q1_leaves; cắt riêng cho khung 1:1."
+    },
+    "q4.q4_violet": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lavender_field_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Lavender_field_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lavender field (Unsplash)",
+      "author": "Annie Spratt anniespratt",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.167,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 4000x2667."
+    },
+    "q4.q4_red": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Hibiscus_Plants_and_flowers.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Red_Hibiscus_Plants_and_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A red hibiscus flower among green leaves",
+      "author": "Maina Tudu",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.5625
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với cay-song-the-nao/re-hut-nuoc q1_flower; cắt riêng cho khung 1:1."
+    },
+    "q4.q4_blue": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Morpho_butterfly_(Morpho_peleides)_wings_open.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Blue_Morpho_butterfly_%28Morpho_peleides%29_wings_open.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Blue Morpho butterfly (Morpho peleides) wings open",
+      "author": "Alias 0591 from the Netherlands",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.166,
+        "top": 0.0,
+        "width": 0.668,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3032x2024."
+    },
+    "q4.q4_yellow": {
+      "same_as": "tray_sunflower",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q5": {
+      "same_as": "q4_rainbow",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SnowyTreeTops@SunnyMist2014.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/SnowyTreeTops%40SunnyMist2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "SnowyTreeTops@SunnyMist2014",
+      "author": "Gabriel Santiago",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.056,
+        "top": 0.0,
+        "width": 0.889,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:3. Nguồn 5184x3456."
+    },
+    "vocab.rainbow": {
+      "same_as": "learn.explore.explore_order"
+    },
+    "vocab.mix": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_in_Mongolia%27s_countryside.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Rainbow_in_Mongolia%27s_countryside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rainbow in Mongolia's countryside",
+      "author": "Yumjirdulam0501",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.233,
+        "top": 0.1,
+        "width": 0.533,
+        "height": 0.6
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien q4_rainbow; cắt riêng cho khung 4:3."
+    },
+    "vocab.split": {
+      "same_as": "learn.explore.explore_drops"
+    },
+    "vocab.prism": {
+      "same_as": "learn.explore.explore_white"
+    },
+    "reward.moonbow_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lunar_rainbow_graces_Victoria_Falls_(8366306).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Lunar_rainbow_graces_Victoria_Falls_%288366306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lunar rainbow graces Victoria Falls (8366306)",
+      "author": "U.S. Army photo by Staff Sgt. Luke Wilson",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Lunar_rainbow_graces_Victoria_Falls_(8366306).jpg",
+      "crop": {
+        "left": 0.129,
+        "top": 0.0,
+        "width": 0.642,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 1920x1232."
+    }
+  }
+}

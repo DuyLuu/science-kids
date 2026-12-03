@@ -1,0 +1,334 @@
+{
+  "note": "SK-096 bong-tu-dau-ra: designer bài 5–8 (03/12 lượt 6).",
+  "images": {
+    "w1": {
+      "same_as": "explore_opaque",
+      "lesson": "anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua"
+    },
+    "w1.w1_jelly": {
+      "same_as": "explore_jelly",
+      "lesson": "anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua"
+    },
+    "w1.w1_wing": {
+      "same_as": "tray_wing",
+      "lesson": "anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua"
+    },
+    "w1.w1_trunk": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ANF_Old-Growth_Forest_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/ANF_Old-Growth_Forest_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "ANF Old-Growth Forest (1)",
+      "author": "Nicholas",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.353,
+        "width": 1,
+        "height": 0.334
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua tray_trunk; cắt riêng cho khung 5:2."
+    },
+    "w2": {
+      "same_as": "explore_fair",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
+    },
+    "learn.explore.explore_block": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lone_Tree_(250844427).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lone_Tree_%28250844427%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lone Tree",
+      "author": "Francisco Anzola",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.167,
+        "top": 0.0,
+        "width": 0.665,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 2048x1362."
+    },
+    "learn.explore.explore_cloud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rolling_Hills_-_Wolf_Crossing,_Arizona.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Rolling_Hills_-_Wolf_Crossing%2C_Arizona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rolling Hills - Wolf Crossing, Arizona",
+      "author": "Romain Guy from San Francisco, USA",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 10880x8160."
+    },
+    "learn.explore.explore_shape": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Camel_Shadows_(4803940181).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Camel_Shadows_%284803940181%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Camel Shadows (4803940181)",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.217,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 2048x1365."
+    },
+    "learn.explore.explore_closer": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.learn.explore.explore_closer.jpg",
+        "method": "drawn"
+      },
+      "title": "A moth near a torch, then near the wall",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_wall": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.arrange.arrange_wall.jpg",
+        "method": "drawn"
+      },
+      "title": "A moth resting on the cave wall",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_torch": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.arrange.arrange_torch.jpg",
+        "method": "drawn"
+      },
+      "title": "A moth flying right by the torch",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_near_wall": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.arrange.arrange_near_wall.jpg",
+        "method": "drawn"
+      },
+      "title": "A moth flying a little way from the wall",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_middle": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.arrange.arrange_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "A moth halfway between the torch and wall",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q1": {
+      "same_as": "arrange_noon",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+    },
+    "q1.q1_block": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lone_Tree_(250844427).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lone_Tree_%28250844427%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lone Tree",
+      "author": "Francisco Anzola",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.279,
+        "width": 1.0,
+        "height": 0.601
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 5:2. Nguồn 2048x1362."
+    },
+    "q1.q1_water": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dirty_Raindrops_(56193806).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dirty_Raindrops_%2856193806%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dirty Raindrops",
+      "author": "Mediopathin",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với nuoc-doi-dang/nong-len-lanh-di q2_rain; cắt riêng cho khung 5:2."
+    },
+    "q1.q1_wind": {
+      "same_as": "tray_air",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q2": {
+      "same_as": "arrange_starry",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+    },
+    "q2.q2_outline": {
+      "same_as": "learn.explore.explore_shape"
+    },
+    "q2.q2_colour": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Hibiscus_Plants_and_flowers.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Red_Hibiscus_Plants_and_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A red hibiscus flower among green leaves",
+      "author": "Maina Tudu",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.5625
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với cay-song-the-nao/re-hut-nuoc q1_flower; cắt riêng cho khung 1:1."
+    },
+    "q2.q2_smell": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%27That_smells_familiar%27_(5585295930).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%27That_smells_familiar%27_%285585295930%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "'That smells familiar' (5585295930)",
+      "author": "Peter Trimming from Croydon, England",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.108,
+        "top": 0.0,
+        "width": 0.683,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 1142x780."
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_cloud"
+    },
+    "q3.q3_tortoise": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Max_The_Tortoise.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Max_The_Tortoise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Max The Tortoise",
+      "author": "Nimish Chawla",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.273,
+        "top": 0.15,
+        "width": 0.453,
+        "height": 0.85
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6): cùng ảnh, cùng credit với anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua tray_tortoise; cắt riêng cho khung 4:5."
+    },
+    "q3.q3_ice": {
+      "same_as": "q3_ice",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "q3.q3_leaf": {
+      "same_as": "explore_recall",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q3.q3_fog": {
+      "same_as": "tray_mist",
+      "lesson": "anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunny green field with a small tree",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_patch": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.q4.q4_patch.jpg",
+        "method": "drawn"
+      },
+      "title": "A cloud above the tree, its shadow covering it",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_sunny": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.q4.q4_sunny.jpg",
+        "method": "drawn"
+      },
+      "title": "A cloud at the far left, the tree in sun",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_gone": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.q4.q4_gone.jpg",
+        "method": "drawn"
+      },
+      "title": "A cloud at the far right, the tree in sun again",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_cloud": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.q4.q4_cloud.jpg",
+        "method": "drawn"
+      },
+      "title": "A cloud's shadow just left of the tree",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/bong-tu-dau-ra.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A frog sitting right in front of a torch",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Giấy cắt style E, script design/illustrations/anh-sang-bong-va-cau-vong/render58.mjs (cảnh ở bai5.mjs, mảnh ở kit58.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bat_colony_(Hatchet_Bay_Cave,_Eleuthera_Island,_Bahamas)_7_(8318327846).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bat_colony_%28Hatchet_Bay_Cave%2C_Eleuthera_Island%2C_Bahamas%29_7_%288318327846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bat colony (Hatchet Bay Cave, Eleuthera Island, Bahamas) 7 (8318327846)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.057,
+        "top": 0.0,
+        "width": 0.887,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:3. Nguồn 3008x2000."
+    },
+    "vocab.shadow": {
+      "same_as": "learn.explore.explore_block"
+    },
+    "vocab.outline": {
+      "same_as": "learn.explore.explore_shape"
+    },
+    "vocab.cast": {
+      "same_as": "learn.explore.explore_cloud"
+    },
+    "vocab.shade": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cattle_find_shade_in_rural_Llano_County,_Texas_LCCN2014633128.tif",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cattle_find_shade_in_rural_Llano_County%2C_Texas_LCCN2014633128.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cattle find shade in rural Llano County, Texas LCCN2014633128",
+      "author": "Carol M. Highsmith",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Cattle_find_shade_in_rural_Llano_County,_Texas_LCCN2014633128.tif",
+      "crop": {
+        "left": 0.055,
+        "top": 0.0,
+        "width": 0.89,
+        "height": 1.0
+      },
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 4:3. Nguồn 7360x4912."
+    },
+    "reward.black_heron_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_heron,_Egretta_ardesiaca_at_Marievale_-_how_it_fishes_(26342749189).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Black_heron%2C_Egretta_ardesiaca_at_Marievale_-_how_it_fishes_%2826342749189%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Black heron, Egretta ardesiaca at Marievale - how it fishes (26342749189)",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-096 designer bài 5–8 (03/12 lượt 6). Khung 1:1. Nguồn 3081x3081."
+    }
+  }
+}

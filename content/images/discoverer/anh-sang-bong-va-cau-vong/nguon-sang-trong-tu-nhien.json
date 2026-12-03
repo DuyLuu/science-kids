@@ -1,0 +1,329 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "explore_dark",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+    },
+    "w2": {
+      "same_as": "explore_fair",
+      "lesson": "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao"
+    },
+    "w2.w2_dark": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien.w2.w2_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale yellow bean plant, tall and thin",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai2.mjs: thẻ một chậu của cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao vẽ lại khung 5:2 (bản vuông lệch khung ×2,5)."
+    },
+    "w2.w2_sun": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien.w2.w2_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A bushy, dark green bean plant",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai2.mjs: thẻ một chậu của cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao vẽ lại khung 5:2 (bản vuông lệch khung ×2,5)."
+    },
+    "w2.w2_window": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien.w2.w2_window.jpg",
+        "method": "drawn"
+      },
+      "title": "A green bean plant with medium leaves",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai2.mjs: thẻ một chậu của cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao vẽ lại khung 5:2 (bản vuông lệch khung ×2,5)."
+    },
+    "w3": {
+      "same_as": "explore_sunlit",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    },
+    "learn.explore.explore_sun": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_sea_near_Sozopol_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sunset_over_the_sea_near_Sozopol_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunset over the sea near Sozopol 1",
+      "author": "Ivano Giambattista",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "learn.explore.explore_lightning": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lightning_over_the_Atlantic_-_Flickr_-_aparlette.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Lightning_over_the_Atlantic_-_Flickr_-_aparlette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lightning over the Atlantic - Flickr - aparlette",
+      "author": "Andrew Parlette from Elkridge,MD, US",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.667
+      }
+    },
+    "learn.explore.explore_living": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fireflies_(35082682316).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Fireflies_%2835082682316%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fireflies (35082682316)",
+      "author": "Bernd Thaller from Graz, Austria",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "learn.explore.explore_bounced": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Scenic_coastal_landscape_with_dramatic_rock_formations_near_Portim%C3%A3o,_Faro,_Portugal,_March_2025_(54450994171).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Scenic_coastal_landscape_with_dramatic_rock_formations_near_Portim%C3%A3o%2C_Faro%2C_Portugal%2C_March_2025_%2854450994171%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Scenic coastal landscape with dramatic rock formations near Portimão, Faro, Portugal, March 2025 (54450994171)",
+      "author": "Sergei Gussev",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.35,
+        "top": 0.3,
+        "width": 0.65,
+        "height": 0.7
+      }
+    },
+    "tray.tray_own": {
+      "same_as": "learn.explore.explore_sun"
+    },
+    "tray.tray_bounce": {
+      "same_as": "learn.explore.explore_bounced"
+    },
+    "tray.tray_firefly": {
+      "source": "Openverse/iNaturalist",
+      "openverse_id": "1d96aa8b-f797-4705-9eca-8380dfdaa9b9",
+      "source_url": "https://www.inaturalist.org/photos/118530077",
+      "file_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118530077/original.jpeg",
+      "title": "fireflies, glow worms, lightningbugs, lightning bugs",
+      "author": "Nikolayevich Cannon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.25,
+        "top": 0.4,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "note": "SK-096 designer 03/12 (lượt 6): đom đóm đuôi phát sáng đậu trên đá (iNaturalist, đã mở trang gốc 03/12: CC0)."
+    },
+    "tray.tray_lava": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lava_(14273645695).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Lava_%2814273645695%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lava (14273645695)",
+      "author": "George Alexander Ishida Newman from Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "tray.tray_storm": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_Horseshoe_Bend_on_Seedskadee_NWR_(14538796137).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lightning_striking_Horseshoe_Bend_on_Seedskadee_NWR_%2814538796137%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lightning striking Horseshoe Bend on Seedskadee NWR (14538796137)",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Lightning_striking_Horseshoe_Bend_on_Seedskadee_NWR_(14538796137).jpg"
+    },
+    "tray.tray_beetle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cassida_circumdata_Nov_9_2022.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Cassida_circumdata_Nov_9_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cassida circumdata Nov 9 2022",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "tray.tray_snow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pumori_Peak,_Nepal,_Asia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Pumori_Peak%2C_Nepal%2C_Asia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pumori Peak, Nepal, Asia",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "tray.tray_dew": {
+      "same_as": "explore_dew",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "q1": {
+      "same_as": "tray_cloud_sun",
+      "lesson": "he-mat-troi/nhat-thuc-va-nguyet-thuc"
+    },
+    "q1.q1_lightning": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lightning_over_the_Atlantic_-_Flickr_-_aparlette.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Lightning_over_the_Atlantic_-_Flickr_-_aparlette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lightning over the Atlantic - Flickr - aparlette",
+      "author": "Andrew Parlette from Elkridge,MD, US",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.33,
+        "width": 1,
+        "height": 0.27
+      }
+    },
+    "q1.q1_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q1.q1_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mount Hood reflected in Mirror Lake, Oregon",
+      "author": "Oregon's Mt. Hood Territory.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "crop": {
+        "left": 0.103,
+        "top": 0.33,
+        "width": 0.7939,
+        "height": 0.4
+      },
+      "note": "SK-096 designer 03/12: ảnh tray_still_lake của nuoc-doi-dang/khong-khi-o-quanh-ta, cắt riêng 5:2 (chân núi và bóng núi trên mặt hồ) cho thẻ ba lựa chọn; credit giữ nguyên."
+    },
+    "q2": {
+      "same_as": "tray.tray_storm"
+    },
+    "q2.q2_source": {
+      "same_as": "learn.explore.explore_living"
+    },
+    "q2.q2_rock": {
+      "same_as": "w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q2.q2_leaf": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beech_leaves_-_Flickr_-_Stiller_Beobachter.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Beech_leaves_-_Flickr_-_Stiller_Beobachter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Beech leaves - Flickr - Stiller Beobachter",
+      "author": "Stiller Beobachter from Ansbach, Germany",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-096 designer 03/12: ảnh q1_leaves của cay-song-the-nao/re-hut-nuoc, cắt riêng vuông cho thẻ từ; credit giữ nguyên."
+    },
+    "q3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20190626_Night_forest_07.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/20190626_Night_forest_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "20190626 Night forest 07",
+      "author": "Sergey A.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "q3.q3_mushroom": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PanellusStipticusAug12_2009.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/PanellusStipticusAug12_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "PanellusStipticusAug12 2009",
+      "author": "Ylem",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:PanellusStipticusAug12_2009.jpg"
+    },
+    "q3.q3_shell": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pinctada_margaritifera_(black-lipped_pearl_oyster)_(Tuamotu_Islands,_French_Polynesia,_Pacific_Ocean).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Pinctada_margaritifera_%28black-lipped_pearl_oyster%29_%28Tuamotu_Islands%2C_French_Polynesia%2C_Pacific_Ocean%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pinctada margaritifera (black-lipped pearl oyster) (Tuamotu Islands, French Polynesia, Pacific Ocean)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "q3.q3_waves": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meeresleuchten_auf_Norderney_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Meeresleuchten_auf_Norderney_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meeresleuchten auf Norderney 02",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "q3.q3_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Icicle_On_Twig.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Icicle_On_Twig.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Icicle On Twig",
+      "author": "Konstantine Gagua",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "q4": {
+      "same_as": "arrange_starry",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
+    },
+    "q4.q4_firefly": {
+      "source": "Openverse/iNaturalist",
+      "openverse_id": "1d96aa8b-f797-4705-9eca-8380dfdaa9b9",
+      "source_url": "https://www.inaturalist.org/photos/118530077",
+      "file_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118530077/original.jpeg",
+      "title": "fireflies, glow worms, lightningbugs, lightning bugs",
+      "author": "Nikolayevich Cannon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.5,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "SK-096 designer 03/12: cùng ảnh tray_firefly, cắt riêng 5:2 cho thẻ ba lựa chọn."
+    },
+    "q4.q4_rainbow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_in_Mongolia%27s_countryside.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Rainbow_in_Mongolia%27s_countryside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rainbow in Mongolia's countryside",
+      "author": "Yumjirdulam0501",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.6
+      }
+    },
+    "q4.q4_sunbeams": {
+      "same_as": "tray_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q5": {
+      "same_as": "explore_glow",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q6": {
+      "same_as": "tray.tray_snow"
+    },
+    "vocab.light_source": {
+      "same_as": "learn.explore.explore_sun"
+    },
+    "vocab.glow": {
+      "same_as": "q3.q3_waves"
+    },
+    "vocab.sparkle": {
+      "same_as": "learn.explore.explore_bounced"
+    },
+    "vocab.lava": {
+      "same_as": "tray.tray_lava"
+    },
+    "reward.glowworm_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Milky_Way_Glowworm_Cave.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Milky_Way_Glowworm_Cave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Milky Way Glowworm Cave",
+      "author": "Ian Fox at Waipu Caves Farm Park",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
+}

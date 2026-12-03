@@ -1,0 +1,291 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "explore_beams",
+      "lesson": "anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang"
+    },
+    "w2": {
+      "same_as": "explore_fog",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "w2.w2_drops": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SpiderWebWithDew.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SpiderWebWithDew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "SpiderWebWithDew",
+      "author": "Abhijitsmiles",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.245,
+        "top": 0.33,
+        "width": 0.5101,
+        "height": 0.339
+      },
+      "note": "SK-096 designer 03/12: ảnh learn.explore.explore_dew của nuoc-doi-dang/suong-may-va-giot-nuoc, cắt riêng 5:2 cho thẻ ba lựa chọn; credit giữ nguyên."
+    },
+    "w2.w2_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_close_up_-_Flickr_-_S._Rae.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sand_close_up_-_Flickr_-_S._Rae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand close up - Flickr - S. Rae",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1391,
+        "top": 0.3,
+        "width": 0.721,
+        "height": 0.4
+      },
+      "note": "SK-096 designer 03/12: ảnh w1.w1_sand của dai-duong/ca-voi-va-rua-bien-di-xa, cắt riêng 5:2 cho thẻ ba lựa chọn; credit giữ nguyên."
+    },
+    "w2.w2_salt": {
+      "same_as": "crystal",
+      "lesson": "dai-duong/vi-sao-nuoc-bien-man"
+    },
+    "learn.explore.explore_clear": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clear_water_flowing_over_stones_in_the_Jacques-Cartier_River.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Clear_water_flowing_over_stones_in_the_Jacques-Cartier_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Clear water flowing over stones in the Jacques-Cartier River",
+      "author": "Wilfredo Rodríguez",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "learn.explore.explore_jelly": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aurelia-aurita-3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Aurelia-aurita-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aurelia-aurita-3",
+      "author": "MartinThoma",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "learn.explore.explore_translucent": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sun_through_poppy_petal_(20085530918).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Sun_through_poppy_petal_%2820085530918%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sun through poppy petal (20085530918)",
+      "author": "terri_bateman",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "learn.explore.explore_opaque": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clear_Creek_Management_Area_(51187167250).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Clear_Creek_Management_Area_%2851187167250%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Clear Creek Management Area (51187167250)",
+      "author": "blmcalifornia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Clear_Creek_Management_Area_(51187167250).jpg"
+    },
+    "tray.tray_transparent": {
+      "same_as": "learn.explore.explore_jelly"
+    },
+    "tray.tray_translucent": {
+      "same_as": "explore_fog",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "tray.tray_opaque": {
+      "same_as": "w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_icicle": {
+      "same_as": "q3_ice",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "tray.tray_wing": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Libellulid_dragonfly_perched_on_a_twig,_Margarita_Island.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Libellulid_dragonfly_perched_on_a_twig%2C_Margarita_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Libellulid dragonfly perched on a twig, Margarita Island",
+      "author": "Wilfredo Rodríguez ( Wilfredor )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "tray.tray_leaf": {
+      "same_as": "explore_recall",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "tray.tray_mist": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foggy_Forest_(256920249).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Foggy_Forest_%28256920249%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Foggy Forest",
+      "author": "Phos4",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "tray.tray_tortoise": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Max_The_Tortoise.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Max_The_Tortoise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Max The Tortoise",
+      "author": "Nimish Chawla",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.85
+      }
+    },
+    "tray.tray_trunk": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ANF_Old-Growth_Forest_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/ANF_Old-Growth_Forest_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "ANF Old-Growth Forest (1)",
+      "author": "Nicholas",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.84
+      }
+    },
+    "q1": {
+      "same_as": "explore_far_below",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q1.q1_clear": {
+      "same_as": "learn.explore.explore_clear"
+    },
+    "q1.q1_stone": {
+      "same_as": "w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q1.q1_trunk": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ANF_Old-Growth_Forest_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/ANF_Old-Growth_Forest_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "ANF Old-Growth Forest (1)",
+      "author": "Nicholas",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.55,
+        "width": 1,
+        "height": 0.34
+      }
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_jelly"
+    },
+    "q2.q2_opaque": {
+      "same_as": "learn.explore.explore_opaque"
+    },
+    "q2.q2_wet": {
+      "same_as": "arrange_soil",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "q2.q2_soft": {
+      "same_as": "explore_moss",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q3": {
+      "same_as": "tray.tray_wing"
+    },
+    "q3.q3_petal": {
+      "same_as": "learn.explore.explore_translucent"
+    },
+    "q3.q3_ice": {
+      "same_as": "q3.q3_ice",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "q3.q3_fog": {
+      "same_as": "tray.tray_mist"
+    },
+    "q3.q3_tortoise": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Max_The_Tortoise.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Max_The_Tortoise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Max The Tortoise",
+      "author": "Nimish Chawla",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.273,
+        "top": 0.15,
+        "width": 0.453,
+        "height": 0.85
+      },
+      "note": "SK-096 designer 03/12: cùng ảnh tray_tortoise, cắt riêng 4:5 cho thẻ bốn lựa chọn."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun shining down on flat, empty ground",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai4.mjs"
+    },
+    "q4.q4_ice": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua.q4.q4_ice.jpg",
+        "method": "drawn"
+      },
+      "title": "A clear piece of ice in the sunbeam",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai4.mjs"
+    },
+    "q4.q4_leaf": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua.q4.q4_leaf.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin green leaf in the sunbeam",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai4.mjs"
+    },
+    "q4.q4_shell": {
+      "own": {
+        "file": "content/images/own/anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua.q4.q4_shell.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick brown shell in the sunbeam",
+      "note": "SK-096 designer vẽ 03/12 (lượt 6), giấy cắt style E, design/illustrations/anh-sang-bong-va-cau-vong/bai4.mjs"
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kinabatangan_River_(14154417142).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Kinabatangan_River_%2814154417142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kinabatangan River (14154417142)",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White_Cliffs_of_Dover,_Kent.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/White_Cliffs_of_Dover%2C_Kent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "White Cliffs of Dover, Kent",
+      "author": "Steven Penton",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "vocab.transparent": {
+      "same_as": "learn.explore.explore_clear"
+    },
+    "vocab.translucent": {
+      "same_as": "learn.explore.explore_translucent"
+    },
+    "vocab.opaque": {
+      "same_as": "learn.explore.explore_opaque"
+    },
+    "vocab.blurry": {
+      "same_as": "tray.tray_mist"
+    },
+    "reward.glass_frog_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Glass_frog_(4)_cropped.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Flickr_-_ggallice_-_Glass_frog_%284%29_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Flickr - ggallice - Glass frog (4) cropped",
+      "author": "Geoff Gallice from Gainesville, FL, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+  }
+}
