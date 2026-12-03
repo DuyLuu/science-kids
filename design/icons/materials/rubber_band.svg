@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · material icon · rubber_band · hai dây chun nằm chồng: vòng đỏ son to, vòng vàng hoè nhỏ hơn, vệt sáng (rubber band / dây chun). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1. Drawn by Science Kids designer (credit "Science Kids", changes: ["drawn"]), SK-101. -->
+  <g fill="#C9B993"><ellipse cx="32" cy="48" rx="25" ry="5"/></g>
+  <g fill="#B97F16"><path fill-rule="evenodd" d="M23 36 A17 11 0 1 0 57 36 A17 11 0 1 0 23 36 Z M26.4 36 A13.6 7.8 0 1 0 53.6 36 A13.6 7.8 0 1 0 26.4 36 Z" transform="rotate(-24 40 36)"/></g>
+  <g fill="#E2A52A"><path fill-rule="evenodd" d="M23 34.6 A17 11 0 1 0 57 34.6 A17 11 0 1 0 23 34.6 Z M26.4 34.6 A13.6 7.8 0 1 0 53.6 34.6 A13.6 7.8 0 1 0 26.4 34.6 Z" transform="rotate(-24 40 34.6)"/></g>
+  <g fill="#6E2216"><path fill-rule="evenodd" d="M6 30 A21 15 0 1 0 48 30 A21 15 0 1 0 6 30 Z M10 30 A17 11 0 1 0 44 30 A17 11 0 1 0 10 30 Z" transform="rotate(14 27 30)"/></g>
+  <g fill="#A93A27"><path fill-rule="evenodd" d="M6 28.4 A21 15 0 1 0 48 28.4 A21 15 0 1 0 6 28.4 Z M10 28.4 A17 11 0 1 0 44 28.4 A17 11 0 1 0 10 28.4 Z" transform="rotate(14 27 28.4)"/></g>
+  <g fill="#C9584A"><path d="M10.6 22 C 14 16.4, 20 13.6, 26 13.8 L25.8 15.8 C 20.4 15.8, 15.4 18.4, 12.4 23 Z"/></g>
+</svg>

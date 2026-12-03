@@ -106,7 +106,7 @@ note: Bài 8 (đoạn hai, ba bác; mô hình quả bóng bay; câu q6 lời Na)
 
 ## Lộ trình
 
-> Nháp content-editor 03/12 (SK-103). Khối bài 1–4 khớp bài thật (người soạn bài 1–4). Khối bài 5–8 đã khớp bài thật (người soạn bài 5–8, 03/12; giữ đúng khung dự kiến, bài 7 `cycle` bốn ô, thí nghiệm bài 7 thêm, tổng ba bài có thí nghiệm).
+> Nháp content-editor 03/12 (SK-103). Khối bài 1–4 khớp bài thật (người soạn bài 1–4). Khối bài 5–8 đã khớp bài thật (người soạn bài 5–8, 03/12; giữ đúng khung dự kiến, bài 7 `cycle` năm ô, thí nghiệm bài 7 thêm, tổng ba bài có thí nghiệm).
 > Mạch ý: sao sinh ra, sáng và tàn đi (bài 1) → màu sao cho biết sao nóng hay nguội (bài 2) → chòm sao là hình ta vẽ; bầu trời đêm quay theo đêm và theo năm (bài 3) → dải Ngân Hà là cái đĩa sao ta đang ở trong (bài 4) → ngoài Ngân Hà còn hàng tỉ thiên hà (bài 5) → ánh sáng đi mất thời gian, nhìn xa là nhìn quá khứ (bài 6) → nhiều ngôi sao có hành tinh riêng (bài 7) → vũ trụ đang nở ra, xưa kia mọi thứ ở gần nhau (bài 8, capstone).
 > Thứ tự giữ đúng `syllabus.md` và `syllabus.json` (đề xuất đổi thứ tự của SK-100 chưa được pm áp; không đổi ở đây). Bài 1 là bài trừu tượng nhất để mở màn, nên đoạn một bài 1 đi từ điều bé đã biết (Mặt Trời là một ngôi sao, Discoverer *Hệ Mặt Trời* bài 3) và từ trọng lực (Scientist #1 bài 2).
 > Stage: bài 1 opener; bài 2 tới 6 core; bài 7 apply; bài 8 review, capstone.
@@ -171,7 +171,7 @@ play: arrange_board/cycle
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (soạn 03/12, người soạn bài 5–8): Chơi `cycle` **bốn** ô một vòng quỹ đạo nhìn ngang (hành tinh đi qua trước sao, sao mờ đi, làm ô mốc → hành tinh ra khỏi mặt sao, sao sáng lại → hành tinh khuất sau sao → hành tinh quay về phía trước → về ô đầu). Bốn ô (trong `arrange_card_count`) để chiều quay chỉ có một cách đúng. Có thí nghiệm "Hành tinh đi ngang" (đèn pin, viên bi, quả bóng; người lớn cầm đèn ở bước một, đèn không chiếu vào mắt). Misconception `exoplanets_like_earth`; `multi_choice` ba đáp án đúng. Nối Scientist #1 bài 8. G2: kính thiên văn chỉ là cách ta biết, nằm trong phần Đọc. Khớp bài thật.
+> Bậc 2 (soạn 03/12, người soạn bài 5–8): Chơi `cycle` **năm** ô một vòng quỹ đạo nhìn ngang (hành tinh đi qua trước sao, sao mờ đi, làm ô mốc → hành tinh bắt đầu rời mặt sao → hành tinh ra khỏi mặt sao, sao sáng lại → hành tinh khuất sau sao → hành tinh quay về phía trước → về ô đầu): một ô mốc `arrange_front`, bé đặt bốn thẻ (trong `arrange_card_count`); nhãn "leave" và "swings back" giữ chiều quay chỉ có một cách đúng. Có thí nghiệm "Hành tinh đi ngang" (đèn pin, viên bi, quả bóng; người lớn cầm đèn ở bước một, đèn không chiếu vào mắt). Misconception `exoplanets_like_earth`; `multi_choice` ba đáp án đúng. Nối Scientist #1 bài 8. G2: kính thiên văn chỉ là cách ta biết, nằm trong phần Đọc. Khớp bài thật.
 
 ### 08-vu-tru-bat-dau-the-nao
 thinking_tool: causal_chain

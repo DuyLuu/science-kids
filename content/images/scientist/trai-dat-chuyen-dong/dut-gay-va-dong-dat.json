@@ -1,0 +1,418 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "Two plates meeting, with bright spots where they touch",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "Puzzle-like plates, each drifting a little",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Normal_fault_in_laminated_mudrock_(Emigsville_Member,_Kinzers_Formation,_Lower_Cambrian;_north_of_Lancaster,_Pennsylvania,_USA).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Normal_fault_in_laminated_mudrock_%28Emigsville_Member%2C_Kinzers_Formation%2C_Lower_Cambrian%3B_north_of_Lancaster%2C_Pennsylvania%2C_USA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Normal fault in laminated mudrock (Emigsville Member, Kinzers Formation, Lower Cambrian; north of Lancaster, Pennsylvania, USA)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.93
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (James St. John). Mẫu đá phiến bùn có lớp mỏng bị một đứt gãy thuận nhỏ cắt lệch, thấy rõ lớp nào nối lớp nào; là mặt đá mẫu (không phải vách núi), không người, không thước. Cắt bỏ mép trên."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of trees bending where it crosses a fault",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PSM_V69_D106_Land_separated_by_the_earthquake_fault.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/PSM_V69_D106_Land_separated_by_the_earthquake_fault.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "PSM V69 D106 Land separated by the earthquake fault",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:PSM_V69_D106_Land_separated_by_the_earthquake_fault.png",
+      "crop": {
+        "left": 0,
+        "top": 0.52,
+        "width": 1,
+        "height": 0.48
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, Public domain (Popular Science Monthly tập 69, 1906): hàng rào gỗ ở hạt Marin (Ca-li-phoóc-ni-a) bị đứt gãy San Andreas cắt lệch sau động đất 1906. Ảnh hàng rào của G. K. Gilbert (USGS) không có bản Commons; ảnh này cùng cảnh, cùng năm. Chỉ lấy nửa dưới (bỏ ảnh trên và chú thích in); xa xa còn mép vài ngôi nhà nguyên vẹn, không người, không nhà đổ."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Rings spreading from a bright spot deep underground",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Rings fading as they spread from the epicentre",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "learn.read.read_think_slip": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.learn.read.read_think_slip.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree row straight again, but split and shifted",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "learn.read.read_think_forever": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.learn.read.read_think_forever.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree row bent into a deep curve",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "learn.read.read_think_melt": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.learn.read.read_think_melt.jpg",
+        "method": "drawn"
+      },
+      "title": "Glowing lava filling the crack",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "arrange.arrange_push": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.arrange.arrange_push.jpg",
+        "method": "drawn"
+      },
+      "title": "Two blocks of rock being pushed along a fault",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "arrange.arrange_shake": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.arrange.arrange_shake.jpg",
+        "method": "drawn"
+      },
+      "title": "Trees shaking most near a red dot",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "arrange.arrange_slip": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.arrange.arrange_slip.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree row split and shifted at the fault",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "arrange.arrange_waves": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.arrange.arrange_waves.jpg",
+        "method": "drawn"
+      },
+      "title": "Rings spreading out from a spot deep in the rock",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "arrange.arrange_bend": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.arrange.arrange_bend.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree row bending across the stuck fault",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "experiment.exp.exp_pred_jump": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.experiment.exp.exp_pred_jump.jpg",
+        "method": "drawn"
+      },
+      "title": "A book that stayed put, then jumped forward",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "experiment.exp.exp_pred_smooth": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.experiment.exp.exp_pred_smooth.jpg",
+        "method": "drawn"
+      },
+      "title": "A book gliding along the table, smooth and steady",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "experiment.exp.exp_pred_still": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.experiment.exp.exp_pred_still.jpg",
+        "method": "drawn"
+      },
+      "title": "A book staying still on a long, stretched band",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A book tied with string, a rubber band looped on",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "The book on a table, the rubber band slack",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "The band stretching out while the book waits",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "same_as": "experiment.exp.exp_s2"
+    },
+    "experiment.exp.exp_obs_jump": {
+      "same_as": "experiment.exp.exp_pred_jump"
+    },
+    "experiment.exp.exp_obs_smooth": {
+      "same_as": "experiment.exp.exp_pred_smooth"
+    },
+    "experiment.exp.exp_obs_still": {
+      "same_as": "experiment.exp.exp_pred_still"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q1.q1_fault": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q1.q1_cave": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skyway_Lake,_stalactites,_Wind_Cave.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Skyway_Lake%2C_stalactites%2C_Wind_Cave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Skyway Lake, stalactites, Wind Cave",
+      "author": "National Park Service of the United States of America",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Skyway_Lake,_stalactites,_Wind_Cave.jpg",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, Public domain (NPS, Wind Cave National Park): lòng hang có nhũ đá và hồ nhỏ; đèn trắng, không người, không lối đi. Không có ánh sáng tự nhiên từ cửa hang (hang sâu)."
+    },
+    "q1.q1_crater": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barringer_Crater_aerial_photo_by_USGS.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Barringer_Crater_aerial_photo_by_USGS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Barringer Crater aerial photo by USGS",
+      "author": "USGS/D. Roddy",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Barringer_Crater_aerial_photo_by_USGS.jpg",
+      "crop": {
+        "left": 0.18,
+        "top": 0.42,
+        "width": 0.6,
+        "height": 0.56
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer he-mat-troi/sao-choi-thien-thach-va-sao-bang learn.explore.explore_crater (USGS/D. Roddy, public domain), kể cả crop."
+    },
+    "q1.q1_valley": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "7c1da6db-8468-456d-9ea7-6a54212b530f",
+      "source_url": "https://www.flickr.com/photos/10361931@N06/5473102289",
+      "file_url": "https://live.staticflickr.com/5260/5473102289_618312447e_b.jpg",
+      "title": "Winding mountain river flowing into the distance",
+      "author": "Horia Varlan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.147,
+        "top": 0.17,
+        "width": 0.853,
+        "height": 0.6
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (Horia Varlan, Flickr): thung lũng núi xanh, suối uốn ở đáy chạy ra xa giữa sườn rừng thông; cắt bỏ mép trái (có một chòi nhỏ) và phần bụi cây phía dưới; không người, không đường."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q3.q3_epicentre": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q3.q3_epicentre.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow star right on the red dot",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q3.q3_near": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q3.q3_near.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow star close to the red dot",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q3.q3_far": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q3.q3_far.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow star partway across, among thin rings",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q3.q3_very_far": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q3.q3_very_far.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow star at the far edge, rings almost gone",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q4": {
+      "same_as": "arrange.arrange_waves"
+    },
+    "q4.q4_spread": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q4.q4_spread.jpg",
+        "method": "drawn"
+      },
+      "title": "Even rings spreading all around a bright spot",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q4.q4_weaker": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q4.q4_weaker.jpg",
+        "method": "drawn"
+      },
+      "title": "Rings thinning and fading as they spread",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q4.q4_wind": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q4.q4_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Wind blowing across bending grass",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q4.q4_one_way": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q4.q4_one_way.jpg",
+        "method": "drawn"
+      },
+      "title": "Narrow ripples heading off one way only",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q4.q4_water": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q4.q4_water.jpg",
+        "method": "drawn"
+      },
+      "title": "Ripples on blue water, with no rock",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q5": {
+      "same_as": "arrange.arrange_push"
+    },
+    "q5.q5_building": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q5.q5_building.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree row bent deeply across the stuck fault",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q5.q5_dead": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q5.q5_dead.jpg",
+        "method": "drawn"
+      },
+      "title": "A straight row of trees, the fault almost hidden",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q5.q5_melted": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q5.q5_melted.jpg",
+        "method": "drawn"
+      },
+      "title": "Glowing lava where the fault was",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q5.q5_unbent": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.q5.q5_unbent.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree row only very slightly curved",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p3"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Two rough rock faces with bumps locked together",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs"
+    },
+    "vocab.fault": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.friction": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/dut-gay-va-dong-dat.vocab.friction.jpg",
+        "method": "drawn"
+      },
+      "title": "Two rough rock faces with bumps locked together",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai5.mjs. Cùng hình open_response.open (hai mặt đá cài răng) vẽ lại khung 4:3 cho thẻ từ vựng (khung 5:2 lệch ×1,87)."
+    },
+    "vocab.epicentre": {
+      "same_as": "q3.q3_epicentre"
+    },
+    "vocab.seismic_wave": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.aftershock": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.san_andreas": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial-SanAndreas-CarrizoPlain.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aerial-SanAndreas-CarrizoPlain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aerial-SanAndreas-CarrizoPlain",
+      "author": "John Wiley User:Jw4nvc - Santa Barbara, California",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.037,
+        "top": 0,
+        "width": 0.926,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0 (John Wiley, User:Jw4nvc): đứt gãy San Andreas trên đồng bằng Carrizo chụp từ máy bay, rãnh thẳng qua đồi khô, khe suối bị lệch. Không có ảnh R. E. Wallace (USGS) bản Commons cỡ đủ lớn; không người, không chữ."
+    }
+  }
+}

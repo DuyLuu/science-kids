@@ -1,0 +1,368 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_(Grand_Canyon_National_Park_Service).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Grand_Canyon_%28Grand_Canyon_National_Park_Service%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grand Canyon (Grand Canyon National Park Service)",
+      "author": "Grand Canyon National Park",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.15,
+        "top": 0,
+        "width": 0.7,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Vách Grand Canyon nhiều lớp đá đỏ, nâu, kem, trời xanh; không người, không lan can. Cắt 4:3 bỏ bụi cây mép phải."
+    },
+    "w2": {
+      "same_as": "w2.w2_waves"
+    },
+    "w2.w2_waves": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.w2.w2_waves.jpg",
+        "method": "drawn"
+      },
+      "title": "Curved waves passing through a cut-open Earth",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "w2.w2_dig": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.w2.w2_dig.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny shovel and a shallow hole in the crust",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "w2.w2_drill": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.w2.w2_drill.jpg",
+        "method": "drawn"
+      },
+      "title": "A drill tower with a thin hole in the crust",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "w2.w2_space": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.w2.w2_space.jpg",
+        "method": "drawn"
+      },
+      "title": "A small satellite floating above Earth",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A long tunnel cut through rock deep underground",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open: crust, mantle, outer and inner core",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MtBlackburn-KennicottGlacier.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/MtBlackburn-KennicottGlacier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "MtBlackburn-KennicottGlacier",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:MtBlackburn-KennicottGlacier.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.015,
+        "width": 1,
+        "height": 0.97
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. NPS: sông băng Kennicott uốn theo thung lũng dưới núi Blackburn, các dải đá vụn sẫm chạy dọc mặt băng. Cắt 3:2."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Warm rock rising and cool rock sinking in loops",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Stiff plates resting on slowly flowing rock below",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "learn.read.read_think_still": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.learn.read.read_think_still.jpg",
+        "method": "drawn"
+      },
+      "title": "A block of hot rock sitting perfectly still",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "learn.read.read_think_slow": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.learn.read.read_think_slow.jpg",
+        "method": "drawn"
+      },
+      "title": "The same rock block, gently bending and creeping",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "learn.read.read_think_splash": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.learn.read.read_think_splash.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange liquid splashing up in drops",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "arrange.arrange_crust": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.arrange.arrange_crust.jpg",
+        "method": "drawn"
+      },
+      "title": "A slab of rock with grass on top",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "arrange.arrange_stiff": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.arrange.arrange_stiff.jpg",
+        "method": "drawn"
+      },
+      "title": "A hard block of dark greenish rock",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "arrange.arrange_flowing": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.arrange.arrange_flowing.jpg",
+        "method": "drawn"
+      },
+      "title": "Red-orange rock with soft, curving bands",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "arrange.arrange_outer": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.arrange.arrange_outer.jpg",
+        "method": "drawn"
+      },
+      "title": "A pool of glowing orange liquid metal",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "arrange.arrange_inner": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.arrange.arrange_inner.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing ball of solid metal",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q1.q1_outer": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q1.q1_outer.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, with the outer core lit up",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q1.q1_inner": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q1.q1_inner.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, with the inner core lit up",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q1.q1_mantle": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q1.q1_mantle.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, with the mantle lit up",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q1.q1_crust": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q1.q1_crust.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, with the thin crust lit up",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_flowing"
+    },
+    "q2.q2_flow": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_melt": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Melt_-_Flickr_-_ksjantz.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Melt_-_Flickr_-_ksjantz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Melt - Flickr - ksjantz",
+      "author": "Kathy Jantz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.05,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 4.0. Viên đá lạnh đang tan trên mặt bàn gỗ, vũng nước quanh chân; không tay, không chữ. Khác brief: mặt bàn nâu ấm, không phải bàn sáng. Cắt vuông."
+    },
+    "q2.q2_sink": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "a46c33b6-9738-497f-a8f4-bab3c72f2e58",
+      "source_url": "https://www.flickr.com/photos/99624358@N00/4745760245",
+      "file_url": "https://live.staticflickr.com/4115/4745760245_e15f9cab62_b.jpg",
+      "title": "Under the Stream 4",
+      "author": "Heath Alseike (halseike)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang Flickr, ghi CC BY 2.0. Chụp ngang mặt nước suối trong: sỏi nằm dưới đáy, mặt nước phía trên. Khác brief: không có viên sỏi đang rơi và bọt khí (Commons không có ảnh CC0/CC BY nào như brief); ảnh vẫn cho thấy sỏi chìm xuống đáy nước. Cắt vuông."
+    },
+    "q2.q2_crack": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cracked_dry_mud_(24663229471).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cracked_dry_mud_%2824663229471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cracked dry mud (24663229471)",
+      "author": "USDAgov",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Cracked_dry_mud_(24663229471).jpg",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. USDA: mặt bùn khô nứt thành ô, chụp chéo từ trên, có cỏ khô ở góc trái; không người, không chữ."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q4": {
+      "same_as": "arrange.arrange_inner"
+    },
+    "q4.q4_inner": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q4.q4_inner.jpg",
+        "method": "drawn"
+      },
+      "title": "Close-up of hard, glowing yellow-white metal",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q4.q4_mantle": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q4.q4_mantle.jpg",
+        "method": "drawn"
+      },
+      "title": "Close-up of hot, solid red-orange rock",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q4.q4_outer": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q4.q4_outer.jpg",
+        "method": "drawn"
+      },
+      "title": "Close-up of rippling orange liquid metal",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q4.q4_lava": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q4.q4_lava.jpg",
+        "method": "drawn"
+      },
+      "title": "A stream of red-orange lava flowing",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q5.q5_stop": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q5.q5_stop.jpg",
+        "method": "drawn"
+      },
+      "title": "Plates sitting still on cold, grey rock",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q5.q5_faster": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q5.q5_faster.jpg",
+        "method": "drawn"
+      },
+      "title": "Plates with long blurry trails behind them",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q5.q5_melt": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q5.q5_melt.jpg",
+        "method": "drawn"
+      },
+      "title": "Plates dripping down into the rock below",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Plates on warm, flowing rock, just as now",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p2"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A glacier, and hot rock moving in slow loops",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+    },
+    "vocab.molten": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.vocab.molten.jpg",
+        "method": "drawn"
+      },
+      "title": "A stream of red-orange lava flowing",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs molten(). Cùng dòng dung nham của q4_lava nhưng vẽ ngang 4:3: dùng lại q4_lava (dọc 4:5) ở thẻ từ 4:3 lệch x1,67, quá ngưỡng 1,6."
+    },
+    "vocab.flow": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.dense": {
+      "same_as": "q2.q2_sink"
+    },
+    "vocab.convection": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.peridot": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peridot_crystal_(51742300233).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Peridot_crystal_%2851742300233%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Peridot crystal (51742300233)",
+      "author": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.8245
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Steve Jurvetson (Flickr): tinh thể pê-ri-đô xanh lục trong, nền trơn mờ; không chữ, không tay, không thước. Cắt vuông."
+    }
+  }
+}

@@ -63,7 +63,8 @@ import Testing
     /// format this app cannot render), and the library holds each one that is not archived or
     /// sensitive. `ContentPack` itself only logs a lesson that does not decode, so `rejected`
     /// alone would not catch it. Scientist #1 (8 lessons), Discoverer #11 (9), Scientist #2 (8,
-    /// SK-103) and Discoverer #12 (8, SK-096) by name.
+    /// SK-103), Discoverer #12 (8, SK-096), Scientist #3 (7, SK-104) and Discoverer #13 (7, SK-097)
+    /// by name.
     @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackEveryLessonDecodes() async throws {
         let root = try #require(TestPack.builtPack)
         let opened = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
@@ -96,13 +97,17 @@ import Testing
         #expect(opened.library.topic(id: scientist1.id)?.lessons.count == 8, "Scientist #1: 8 lessons (SK-102)")
         let plants = try #require(opened.manifest.topics.first { $0.slug == "cay-song-the-nao" }, "SK-095 topic in the pack")
         #expect(opened.library.topic(id: plants.id)?.lessons.count == 9, "Discoverer #11: 9 lessons (SK-095)")
-        // Lượt 7 pack `f454106ff4ce`: 25 topics, 175 lessons (a floor, the pack grows).
-        #expect(opened.manifest.topics.count >= 25, "at least 25 topics in the pack")
-        #expect(decoded >= 175, "at least 175 lessons decoded")
+        // Lượt 7 (03/12) pack `4bf4fcdeb163`: 27 topics, 189 lessons (a floor, the pack grows).
+        #expect(opened.manifest.topics.count >= 27, "at least 27 topics in the pack")
+        #expect(decoded >= 189, "at least 189 lessons decoded")
         let scientist2 = try #require(opened.manifest.topics.first { $0.slug == "cac-vi-sao-va-vu-tru" }, "SK-103 topic in the pack")
         #expect(opened.library.topic(id: scientist2.id)?.lessons.count == 8, "Scientist #2: 8 lessons (SK-103)")
         let light = try #require(opened.manifest.topics.first { $0.slug == "anh-sang-bong-va-cau-vong" }, "SK-096 topic in the pack")
         #expect(opened.library.topic(id: light.id)?.lessons.count == 8, "Discoverer #12: 8 lessons (SK-096)")
+        let scientist3 = try #require(opened.manifest.topics.first { $0.slug == "trai-dat-chuyen-dong" }, "SK-104 topic in the pack")
+        #expect(opened.library.topic(id: scientist3.id)?.lessons.count == 7, "Scientist #3: 7 lessons (SK-104)")
+        let sound = try #require(opened.manifest.topics.first { $0.slug == "am-thanh-quanh-ta" }, "SK-097 topic in the pack")
+        #expect(opened.library.topic(id: sound.id)?.lessons.count == 7, "Discoverer #13: 7 lessons (SK-097)")
     }
 
     static func expectOpens(_ root: URL, _ sample: Sample) async throws {

@@ -132,7 +132,7 @@
         "material_ids": [
           "apple", "ball", "balloon", "bowl", "book", "bottle", "coin", "cotton_wool", "crayons", "cup", "flour", "food_colouring",
           "glass_jar", "ice", "leaf", "lemon", "magnet", "marble", "mirror", "oil", "paper", "paper_towel", "pencil",
-          "plate", "rice", "ruler", "salt", "seeds", "soil", "sponge", "spoon", "squared_paper", "sticky_tape", "straw", "string",
+          "plate", "rice", "rubber_band", "ruler", "salt", "seeds", "soil", "sponge", "spoon", "squared_paper", "sticky_tape", "straw", "string",
           "sugar", "timer", "torch", "toy_car", "tray", "vinegar", "baking_soda", "water", "scissors"
         ],
         "material_label_requires": { "glass_jar": { "en": ["plastic"], "vi": ["nhựa"] } },

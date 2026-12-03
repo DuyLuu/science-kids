@@ -1267,6 +1267,24 @@
         }
       }
     },
+    "collectible.set.climates" : {
+      "comment" : "Name of the collectible set climates (Scientist #4 Khí hậu trên Trái Đất, SK-105).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Climate cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ khí hậu"
+          }
+        }
+      }
+    },
     "collectible.set.dinosaurs" : {
       "comment" : "Name of the collectible set dinosaurs.",
       "extractionState" : "manual",
@@ -1389,6 +1407,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Thẻ Trái Đất chuyển động"
+          }
+        }
+      }
+    },
+    "collectible.set.nature_keepers" : {
+      "comment" : "Name of the collectible set nature_keepers (Discoverer #14 Bảo vệ thiên nhiên, SK-098).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nature keepers cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ loài giữ thiên nhiên"
           }
         }
       }

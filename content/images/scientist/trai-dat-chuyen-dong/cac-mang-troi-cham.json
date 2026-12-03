@@ -1,0 +1,380 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "w1.w1_mantle"
+    },
+    "w1.w1_mantle": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.w1.w1_mantle.jpg",
+        "method": "drawn"
+      },
+      "title": "Plates resting on red-orange flowing rock",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "w1.w1_water": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.w1.w1_water.jpg",
+        "method": "drawn"
+      },
+      "title": "Plates floating on a layer of blue water",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "w1.w1_air": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.w1.w1_air.jpg",
+        "method": "drawn"
+      },
+      "title": "Plates hanging over an empty, airy gap",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "w1.w1_core": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.w1.w1_core.jpg",
+        "method": "drawn"
+      },
+      "title": "Plates sitting right on a glowing metal core",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Blue Marble",
+      "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. NASA Apollo 17 (The Blue Marble), bắc lên trên: thấy châu Phi, bán đảo Ả Rập, Nam Cực; không thấy Đông Nam Á, Biển Đông. Không chữ."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "South America and Africa with matching coastlines",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "The fossil skeleton of a small reptile in stone",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "One giant landmass made of many fitted pieces",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Close-up of fingernails on a hand",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Underwater mountains where new sea floor forms",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "learn.read.read_think_still": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.learn.read.read_think_still.jpg",
+        "method": "drawn"
+      },
+      "title": "Two pieces of land sitting still in the sea",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "learn.read.read_think_slow": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.learn.read.read_think_slow.jpg",
+        "method": "drawn"
+      },
+      "title": "Two pieces of land, each just a tiny bit moved",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "learn.read.read_think_fast": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.learn.read.read_think_fast.jpg",
+        "method": "drawn"
+      },
+      "title": "Two pieces of land leaving long, foamy trails",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "arrange.arrange_joined": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.arrange.arrange_joined.jpg",
+        "method": "drawn"
+      },
+      "title": "A solid stretch of land with hills and trees",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "arrange.arrange_crack": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.arrange.arrange_crack.jpg",
+        "method": "drawn"
+      },
+      "title": "Land bulging up in the middle, with cracks",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "arrange.arrange_valley": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.arrange.arrange_valley.jpg",
+        "method": "drawn"
+      },
+      "title": "A deep valley sunk between two steep walls",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "arrange.arrange_sea": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.arrange.arrange_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "A narrow sea between two pieces of land",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "arrange.arrange_ocean": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.arrange.arrange_ocean.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide ocean with underwater mountains in the middle",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "experiment.exp.exp_pred_match": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.experiment.exp.exp_pred_match.jpg",
+        "method": "drawn"
+      },
+      "title": "Two torn pieces fitted, with lines joining up",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "experiment.exp.exp_pred_rough": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.experiment.exp.exp_pred_rough.jpg",
+        "method": "drawn"
+      },
+      "title": "Two pieces nearly fitted, with lines out of step",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "experiment.exp.exp_pred_never": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.experiment.exp.exp_pred_never.jpg",
+        "method": "drawn"
+      },
+      "title": "Two torn pieces lying far apart",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A sheet with three crayon lines and two lizards",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "The sheet torn in two along a wavy edge",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "experiment.exp.exp_s3": {
+      "same_as": "experiment.exp.exp_pred_never"
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "Two torn pieces moved close, not yet joined",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "experiment.exp.exp_obs_match": {
+      "same_as": "experiment.exp.exp_pred_match"
+    },
+    "experiment.exp.exp_obs_rough": {
+      "same_as": "experiment.exp.exp_pred_rough"
+    },
+    "experiment.exp.exp_obs_never": {
+      "same_as": "experiment.exp.exp_pred_never"
+    },
+    "q1": {
+      "same_as": "arrange.arrange_ocean"
+    },
+    "q2": {
+      "same_as": "experiment.exp.exp_s2"
+    },
+    "q2.q2_evidence": {
+      "same_as": "experiment.exp.exp_pred_match"
+    },
+    "q2.q2_supercontinent": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_drift": {
+      "same_as": "learn.read.read_think_slow"
+    },
+    "q2.q2_ridge": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q2.q2_ridge.jpg",
+        "method": "drawn"
+      },
+      "title": "A low chain of mountains under the sea",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q3.q3_coasts": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q3.q3_coasts.jpg",
+        "method": "drawn"
+      },
+      "title": "Two coasts with shapes that fit together",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q3.q3_fossils": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q3.q3_fossils.jpg",
+        "method": "drawn"
+      },
+      "title": "The same small fossil on each coast",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q3.q3_rocks": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q3.q3_rocks.jpg",
+        "method": "drawn"
+      },
+      "title": "The same striped rock layers on each coast",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q3.q3_rain": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q3.q3_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey rain clouds above each coast",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q4.q4_nails": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q4.q4_nails.jpg",
+        "method": "drawn"
+      },
+      "title": "Close-up of fingernails on a hand",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs. Cùng hình đầu ngón tay của read_p4 nhưng vẽ lại ở khung dọc 4:5 (brief: cắt dọc quanh đầu ngón tay); cả bộ q4 vẽ giấy cắt vì không có ảnh móng tay hợp lệ."
+    },
+    "q4.q4_snail": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q4.q4_snail.jpg",
+        "method": "drawn"
+      },
+      "title": "A snail crawling along a green leaf",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q4.q4_walk": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q4.q4_walk.jpg",
+        "method": "drawn"
+      },
+      "title": "A line of footprints in wet sand",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q4.q4_car": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q4.q4_car.jpg",
+        "method": "drawn"
+      },
+      "title": "A small car on a winding road",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q5.q5_spread": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q5.q5_spread.jpg",
+        "method": "drawn"
+      },
+      "title": "New rock at the ridge, pushing the coasts apart",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q5.q5_shrink": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q5.q5_shrink.jpg",
+        "method": "drawn"
+      },
+      "title": "Two coasts closing in on a narrow sea",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q5.q5_rivers": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q5.q5_rivers.jpg",
+        "method": "drawn"
+      },
+      "title": "Rivers pouring sand into the sea from each coast",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q5.q5_still": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.q5.q5_still.jpg",
+        "method": "drawn"
+      },
+      "title": "A flat sea floor all one colour",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p1"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "An ocean with a ridge, between two coasts",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
+    },
+    "vocab.evidence": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.drift": {
+      "same_as": "learn.read.read_think_slow"
+    },
+    "vocab.supercontinent": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.mid_ocean_ridge": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.iceland_rift": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iceland_Rift.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Iceland_Rift.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Iceland Rift",
+      "author": "Rjglewis",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Iceland_Rift.JPG",
+      "crop": {
+        "left": 0.06,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. Khe nứt Þingvellir (Ai-xơ-len) mùa đông: vách đá ba-dan đen hai bên khe, tuyết, núi xa; không người, không lối đi, không biển báo. Khác brief: không phải góc chụp dọc lòng khe Almannagjá (các ảnh đó đều CC BY-SA hoặc có khách đi bộ). Cắt vuông."
+    }
+  }
+}

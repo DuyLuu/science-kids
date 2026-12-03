@@ -1,0 +1,344 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "w1.w1_magma"
+    },
+    "w1.w1_magma": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.w1.w1_magma.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing pocket of melted rock under a volcano",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "w1.w1_lava": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.w1.w1_lava.jpg",
+        "method": "drawn"
+      },
+      "title": "Red lava flowing down the outside of a volcano",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "w1.w1_ash": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.w1.w1_ash.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey cloud of ash above a volcano",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "w1.w1_sand": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.w1.w1_sand.jpg",
+        "method": "drawn"
+      },
+      "title": "A pile of pale sand at the volcano's foot",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "w2": {
+      "same_as": "read_p4",
+      "lesson": "trai-dat-chuyen-dong/nui-moc-len-the-nao"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A horseshoe of small volcanoes around a big ocean",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A globe split into plates, volcanoes along the edges",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "An ocean plate sliding under land, making a trench",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shishaldin_Isanotski_And_Roundtop_Volcanoes_In_The_Aleutian_Islands,_Alaska.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Shishaldin_Isanotski_And_Roundtop_Volcanoes_In_The_Aleutian_Islands%2C_Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Shishaldin Isanotski And Roundtop Volcanoes In The Aleutian Islands, Alaska",
+      "author": "Allan Shimada, NOAA NMFS/OST/AMD.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Shishaldin_Isanotski_And_Roundtop_Volcanoes_In_The_Aleutian_Islands,_Alaska.jpg",
+      "crop": {
+        "left": 0.13,
+        "top": 0,
+        "width": 0.788,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. NOAA Photo Library: núi lửa Shishaldin (đảo Unimak, chuỗi A-lê-út) hình nón cân đối phủ tuyết, làn hơi trắng trên đỉnh, núi Isanotski bên trái; không người, không nhà, không chữ. Cắt 3:2."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fissure_3_of_the_2022_Mauna_Loa_eruption_closeup.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Fissure_3_of_the_2022_Mauna_Loa_eruption_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fissure 3 of the 2022 Mauna Loa eruption closeup",
+      "author": "M. Patrick/USGS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Fissure_3_of_the_2022_Mauna_Loa_eruption_closeup.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. USGS (HVO, M. Patrick): vòi dung nham sáng phun từ khe nứt 3 trên sườn thoải Mauna Loa, đợt phun 2022, khói trắng bốc lên; không người, không nhà, không đường. Khác ảnh Kīlauea khe nứt 8 của Scientist #2. Khác brief: chụp ban ngày, không phải lúc chạng vạng. Cắt 3:2."
+    },
+    "learn.read.read_think_ocean": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.learn.read.read_think_ocean.jpg",
+        "method": "drawn"
+      },
+      "title": "The dark ocean plate bending down under the land",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "learn.read.read_think_land": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.learn.read.read_think_land.jpg",
+        "method": "drawn"
+      },
+      "title": "The brown land plate bending down under the ocean plate",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "learn.read.read_think_stop": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.learn.read.read_think_stop.jpg",
+        "method": "drawn"
+      },
+      "title": "Two plates touching edge to edge, both flat",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "arrange.arrange_volcano": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.arrange.arrange_volcano.jpg",
+        "method": "drawn"
+      },
+      "title": "A snow-capped volcano with a thin puff of steam",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "arrange.arrange_chamber": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.arrange.arrange_chamber.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing orange pocket inside grey rock",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "arrange.arrange_melting": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.arrange.arrange_melting.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark red rock with small orange drops of melt",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "arrange.arrange_slab": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.arrange.arrange_slab.jpg",
+        "method": "drawn"
+      },
+      "title": "A slanted grey-blue slab with drops of water",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "arrange.arrange_deep": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.arrange.arrange_deep.jpg",
+        "method": "drawn"
+      },
+      "title": "Red-orange rock with slow, looping bands",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Five bands of colour, from sky to deep rock",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q1.q1_boundaries": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q1.q1_boundaries.jpg",
+        "method": "drawn"
+      },
+      "title": "Red dots lined up along the edges of plates",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q1.q1_middle": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q1.q1_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "Red dots grouped in the middle of each plate",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q1.q1_poles": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q1.q1_poles.jpg",
+        "method": "drawn"
+      },
+      "title": "Red dots only at the top and bottom",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q1.q1_everywhere": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q1.q1_everywhere.jpg",
+        "method": "drawn"
+      },
+      "title": "Red dots scattered evenly all over the globe",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q2": {
+      "same_as": "learn.read.read_think_ocean"
+    },
+    "q2.q2_under": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q2.q2_under.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark plate diving under a brown plate",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q2.q2_apart": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q2.q2_apart.jpg",
+        "method": "drawn"
+      },
+      "title": "Two plates moving apart, with hot rock between",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q2.q2_past": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q2.q2_past.jpg",
+        "method": "drawn"
+      },
+      "title": "Two plates side by side, a row of trees offset",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q2.q2_still": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q2.q2_still.jpg",
+        "method": "drawn"
+      },
+      "title": "One flat plate with low hills and no edges",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q3": {
+      "same_as": "arrange.arrange_volcano"
+    },
+    "q3.q3_trench": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q3.q3_ridge": {
+      "same_as": "q2_ridge",
+      "lesson": "trai-dat-chuyen-dong/cac-mang-troi-cham"
+    },
+    "q3.q3_crater": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q3.q3_crater.jpg",
+        "method": "drawn"
+      },
+      "title": "The round bowl at the top of a volcano",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q3.q3_valley": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q3.q3_valley.jpg",
+        "method": "drawn"
+      },
+      "title": "A green valley with a small river",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q5": {
+      "same_as": "arrange.arrange_slab"
+    },
+    "q5.q5_sinking": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q5.q5_sinking.jpg",
+        "method": "drawn"
+      },
+      "title": "A sinking plate under a coast with volcanoes",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q5.q5_seawater": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q5.q5_seawater.jpg",
+        "method": "drawn"
+      },
+      "title": "Sea water seeping under the coast, no sinking plate",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q5.q5_apart": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q5.q5_apart.jpg",
+        "method": "drawn"
+      },
+      "title": "Two plates pulling apart under the coast",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q5.q5_dug": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q5.q5_dug.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock heaped from the trench towards the volcanoes",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p1"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A ring of volcanoes and a plate sinking below",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
+    },
+    "vocab.boundary": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.ring_of_fire": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.subduction": {
+      "same_as": "arrange.arrange_slab"
+    },
+    "vocab.trench": {
+      "same_as": "learn.read.read_p3"
+    },
+    "reward.mariana_trench": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Relicanthus_daphneae_2016.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Relicanthus_daphneae_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Relicanthus daphneae 2016",
+      "author": "NOAA Ocean Exploration, Deepwater Exploration of the Marianas",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Relicanthus_daphneae_2016.jpg",
+      "crop": {
+        "left": 0.14,
+        "top": 0,
+        "width": 0.564,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. NOAA Ocean Exploration (chuyến Deepwater Exploration of the Marianas 2016, ROV của tàu Okeanos Explorer): một con hải quỳ khổng lồ Relicanthus trên nền đá đáy biển sâu vùng Ma-ri-a-na; không chữ. Khác brief: đây là phương án dự phòng của brief (ảnh đáy biển sâu Okeanos); không có ảnh nổi địa hình rãnh Ma-ri-a-na nào không chữ, không nhãn với giấy phép hợp lệ. Cắt vuông."
+    }
+  }
+}

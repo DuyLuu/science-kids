@@ -2,7 +2,7 @@
 # Mỗi icon: khung 64 × 64, lớp giấy từ dưới lên, chỉ path / circle / ellipse / rect / g fill / transform (rotate, translate),
 # fill-rule evenodd. Không filter, không opacity, không chữ, không gradient, không clipPath, không use, không stroke
 # (cùng luật icon chủ đề, design/play-ui/journey-roadmap-spec.md mục 8). App thêm bóng shadow.paper_1.
-# Danh sách id: content/rules.json › scientist.authoring.home_experiment.material_ids (44 id) + `scissors` (kéo trẻ em
+# Danh sách id: content/rules.json › scientist.authoring.home_experiment.material_ids (45 id) + `scissors` (kéo trẻ em
 # đầu tròn, đề xuất thêm, pm 02/12 cho phép kéo).
 #
 #   python3 design/icons/make_materials.py      # ghi design/icons/materials/<id>.svg
@@ -263,6 +263,15 @@ add('rice', 'rice', 'gạo', 'đống gạo trắng, bông lúa vàng hoè', [
     (LOM_D, 'd', ''.join(f'<ellipse cx="{x}" cy="{y}" rx="0.9" ry="1.9" transform="rotate({r} {x} {y})"/>' for x, y, r in
                          ((28, 48, 30), (34, 45, -20), (40, 50, 60), (46, 54, 10), (24, 54, -50), (35, 53, 80), (42, 44, 40), (30, 56, 20)))
                 + ''.join(f'<ellipse cx="{x}" cy="{y}" rx="1.1" ry="2.2" transform="rotate({r} {x} {y})"/>' for x, y, r in ((8, 59, 70), (61, 57, -30), (58, 61, 40)))),
+])
+
+add('rubber_band', 'rubber band', 'dây chun', 'hai dây chun nằm chồng: vòng đỏ son to, vòng vàng hoè nhỏ hơn, vệt sáng', [
+    (LOM_D, 'p', '<ellipse cx="32" cy="48" rx="25" ry="5"/>'),
+    (VANG_D, 'p', ering(40, 36, 17, 11, 13.6, 7.8).replace('"/>', '" transform="rotate(-24 40 36)"/>')),
+    (VANG, 'p', ering(40, 34.6, 17, 11, 13.6, 7.8).replace('"/>', '" transform="rotate(-24 40 34.6)"/>')),
+    (DO_D, 'p', ering(27, 30, 21, 15, 17, 11).replace('"/>', '" transform="rotate(14 27 30)"/>')),
+    (DO, 'p', ering(27, 28.4, 21, 15, 17, 11).replace('"/>', '" transform="rotate(14 27 28.4)"/>')),
+    (RED_L, 'd', '<path d="M10.6 22 C 14 16.4, 20 13.6, 26 13.8 L25.8 15.8 C 20.4 15.8, 15.4 18.4, 12.4 23 Z"/>'),
 ])
 
 add('ruler', 'ruler', 'thước kẻ', 'thước gỗ, vạch nâu, không số', [

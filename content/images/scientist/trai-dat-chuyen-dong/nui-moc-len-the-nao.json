@@ -1,0 +1,428 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "read_p5",
+      "lesson": "trai-dat-chuyen-dong/cac-mang-troi-cham"
+    },
+    "w2": {
+      "same_as": "w2.w2_pressed"
+    },
+    "w2.w2_pressed": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Layered_sandstone_strata_in_a_sea_cliff,_Torrey_Pines_State_Beach,_California.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Layered_sandstone_strata_in_a_sea_cliff%2C_Torrey_Pines_State_Beach%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Layered sandstone strata in a sea cliff, Torrey Pines State Beach, California",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.03,
+        "width": 1,
+        "height": 0.9375
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC0. Vách đá cát ven biển Torrey Pines nhiều lớp nằm ngang màu kem, vàng, nâu; trời xanh; không người. Mục chép nguyên credit từ Discoverer anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu (không same_as sang nhóm tuổi khác); khác ảnh Grand Canyon bài 1 w1. Cắt 4:5."
+    },
+    "w2.w2_melted": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Molten_Lava_in_Pahoehoe_Skylight.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Molten_Lava_in_Pahoehoe_Skylight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Molten Lava in Pahoehoe Skylight",
+      "author": "USGS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Molten_Lava_in_Pahoehoe_Skylight.jpg",
+      "crop": {
+        "left": 0.24,
+        "top": 0,
+        "width": 0.533,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. USGS (HVO): dung nham đỏ cam lộ qua lỗ thủng trên lớp vỏ dung nham đen; chụp gần, không người. Khác ảnh Kīlauea khe nứt 8 của Scientist #2. Cắt 4:5."
+    },
+    "w2.w2_frozen": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Leaf_(6886708197).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Frozen_Leaf_%286886708197%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen Leaf (6886708197)",
+      "author": "Domenico Salvagnin from Legnaro, Italy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.44,
+        "top": 0,
+        "width": 0.534,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Mặt nước đóng băng có tinh thể băng và một chiếc lá nâu kẹt trong băng, chụp từ trên; không người, không chữ. Cắt 4:5 quanh chiếc lá."
+    },
+    "w2.w2_dried": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "e63b0b2e-181e-4c26-bdd9-c8c0b2af5f0a",
+      "source_url": "https://www.flickr.com/photos/51647007@N08/5014885644",
+      "file_url": "https://live.staticflickr.com/4129/5014885644_bda818ae2d_b.jpg",
+      "title": "line3446",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.23,
+        "top": 0,
+        "width": 0.534,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang Flickr, ghi CC BY 2.0 (ảnh NOAA). Vân gợn trên cát ướt ở lạch triều lúc nước ròng (Cape Henry, Virginia), chụp gần; không dấu chân, không người. Khác brief: không thấy vệt nước loang dưới nắng (ảnh CC0/CC BY như brief đều không có hoặc có người). Cắt 4:5."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Himalayas.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Himalayas",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Himalayas.jpg",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. NASA, chụp từ Trạm Vũ trụ Quốc tế: các đỉnh nhọn phủ tuyết của dãy Hi-ma-lay-a nhìn xiên, sườn dốc; không chữ, không nhãn, không đường biên (bản không chú thích, khác 'Himalaya annotated')."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Folded_Strata_of_Pay-Khoy_Ridge_in_Russia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Folded_Strata_of_Pay-Khoy_Ridge_in_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Folded Strata of Pay-Khoy Ridge in Russia",
+      "author": "Sergey Kotov ( https://imaggeo.egu.eu/user/kotov/ )",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.11,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0. Sergey Kotov (Imaggeo/EGU): vách núi ven sông lộ các lớp đá uốn cong thành nếp sóng rõ; không người, không búa, không thước, không chữ. Cắt 3:2 bỏ bớt trời."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Two plates pushing together, folding rock into peaks",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Huascaran.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Huascaran.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Huascaran",
+      "author": "Patricio Mena Vásconez",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Huascaran.JPG",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. Dãy Cordillera Blanca (Pê-ru) nhìn từ máy bay: đỉnh Huascarán và các đỉnh tuyết nối thành dãy dài, mây phía trên; không người, không nhà, không chữ. Khác brief: không thấy thung lũng phía trước (ảnh nhìn từ trên cao)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Newfound_Gap_-_October_2023_-_Sarah_Stierch_03.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Newfound_Gap_-_October_2023_-_Sarah_Stierch_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Newfound Gap - October 2023 - Sarah Stierch 03",
+      "author": "Missvain",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 4.0. Great Smoky Mountains (Newfound Gap): nhiều lớp sống núi tròn thấp phủ rừng, mờ dần xanh lam về phía xa; không người, không đường, không chữ. Khác brief: rừng mùa thu vàng cam ở cận cảnh, ảnh không phải của NPS. Cắt 3:2."
+    },
+    "learn.read.read_think_peaks": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.learn.read.read_think_peaks.jpg",
+        "method": "drawn"
+      },
+      "title": "Folded layers piled up into tall peaks",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "learn.read.read_think_sink": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.learn.read.read_think_sink.jpg",
+        "method": "drawn"
+      },
+      "title": "Folded layers lying low under the sea",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "learn.read.read_think_flat": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.learn.read.read_think_flat.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock layers lying flat again",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "arrange.arrange_flat": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.arrange.arrange_flat.jpg",
+        "method": "drawn"
+      },
+      "title": "Four flat rock layers between two grey blocks",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "arrange.arrange_ripple": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.arrange.arrange_ripple.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock layers with low, gentle waves",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "arrange.arrange_tight": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.arrange.arrange_tight.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock layers bent into tight, close folds",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "arrange.arrange_hills": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.arrange.arrange_hills.jpg",
+        "method": "drawn"
+      },
+      "title": "Folded layers pushed up into green hills",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "arrange.arrange_peaks": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.arrange.arrange_peaks.jpg",
+        "method": "drawn"
+      },
+      "title": "Layers piled into tall, sharp, snowy peaks",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "experiment.exp.exp_pred_folds": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.experiment.exp.exp_pred_folds.jpg",
+        "method": "drawn"
+      },
+      "title": "A stack of towels folded into hills between books",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "experiment.exp.exp_pred_flat": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.experiment.exp.exp_pred_flat.jpg",
+        "method": "drawn"
+      },
+      "title": "A flat stack of towels between two books",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "experiment.exp.exp_pred_slide": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.experiment.exp.exp_pred_slide.jpg",
+        "method": "drawn"
+      },
+      "title": "The towels hanging off the edge of the table",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "Four paper towels in a neat, flat stack",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "Two books standing at the ends of the stack",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A book sliding in, seen from the table's edge",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "The two books pushed closer together",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "experiment.exp.exp_obs_folds": {
+      "same_as": "experiment.exp.exp_pred_folds"
+    },
+    "experiment.exp.exp_obs_flat": {
+      "same_as": "experiment.exp.exp_pred_flat"
+    },
+    "experiment.exp.exp_obs_slide": {
+      "same_as": "experiment.exp.exp_pred_slide"
+    },
+    "q1": {
+      "same_as": "experiment.exp.exp_s2"
+    },
+    "q1.q1_collide": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q1.q1_fold": {
+      "same_as": "arrange.arrange_tight"
+    },
+    "q1.q1_uplift": {
+      "same_as": "arrange.arrange_peaks"
+    },
+    "q1.q1_drift": {
+      "same_as": "read_think_slow",
+      "lesson": "trai-dat-chuyen-dong/cac-mang-troi-cham"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2.q2_lifted": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q2.q2_lifted.jpg",
+        "method": "drawn"
+      },
+      "title": "Shells inside rock layers high on a mountain",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q2.q2_birds": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q2.q2_birds.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird flying past with a shell",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q2.q2_flood": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q2.q2_flood.jpg",
+        "method": "drawn"
+      },
+      "title": "Sea water rising almost to the peak",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q2.q2_climbers": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q2.q2_climbers.jpg",
+        "method": "drawn"
+      },
+      "title": "An orange backpack on the snow, with shells",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q4.q4_sea": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q4.q4_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "A shell lying on a sandy sea floor",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q4.q4_buried": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q4.q4_buried.jpg",
+        "method": "drawn"
+      },
+      "title": "The shell buried deep in layers of rock",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q4.q4_pushed": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q4.q4_pushed.jpg",
+        "method": "drawn"
+      },
+      "title": "The shell hidden inside rock in a mountain",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q4.q4_uncovered": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q4.q4_uncovered.jpg",
+        "method": "drawn"
+      },
+      "title": "The shell showing on a worn mountain slope",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q5.q5_older": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q5.q5_older.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain and wind on the low, rounded mountain",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q5.q5_younger": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q5.q5_younger.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny sprout at the foot of the low mountain",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "The two mountains under a calm, clear sky",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q5.q5_sun": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.q5.q5_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A big Sun right above the sharp mountain",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p4"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/nui-moc-len-the-nao.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A globe with mountains along the edges of plates",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai3.mjs"
+    },
+    "vocab.collide": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.fold": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.uplift": {
+      "same_as": "arrange.arrange_peaks"
+    },
+    "vocab.mountain_range": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.matterhorn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Matterhorn_sunset_2016_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Matterhorn_sunset_2016_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Matterhorn sunset 2016 (Unsplash)",
+      "author": "Sam Ferrara samferrara",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.09,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC0. Đỉnh Matterhorn hình tháp nhọn phủ tuyết; không người, không cáp treo, không nhà, không chữ. Khác brief: trời hoàng hôn hồng cam thay vì trời xanh (ảnh trời xanh trên Commons đều CC BY-SA). Cắt vuông."
+    }
+  }
+}

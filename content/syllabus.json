@@ -2180,7 +2180,8 @@
                 "comparing-different-food-chains",
                 "presenting-food-chains"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "81d513cd-6c98-48e6-8262-90af1d046274"
             },
             {
               "number": 2,
@@ -2191,7 +2192,8 @@
               "oak_lessons": [
                 "predators-and-prey-in-a-food-chain"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "9a91c0e2-0d63-4f75-99e2-eb8b79e217af"
             },
             {
               "number": 3,
@@ -2203,7 +2205,8 @@
                 "changes-in-food-chains-non-statutory",
                 "dangers-to-food-chains-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "70f96e29-4639-4ed8-9d46-ba79b114461d"
             },
             {
               "number": 4,
@@ -2215,7 +2218,8 @@
                 "changing-environments-land-development-and-deforestation",
                 "changing-environments-waste-creation-and-pollution"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "a6158007-2b79-4a79-8246-490116338df9"
             },
             {
               "number": 5,
@@ -2228,7 +2232,8 @@
                 "protecting-animals-in-decline-non-statutory-climate-change-and-sustainability",
                 "changing-environments-plants-in-danger"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "3c2994e6-90fe-4f16-ac5c-1bad88608b2d"
             },
             {
               "number": 6,
@@ -2241,9 +2246,11 @@
                 "changing-environments-reforestation-and-recycling",
                 "protecting-food-chains"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "e5420f75-84cc-4f6c-a108-9d57aa67a29d"
             }
-          ]
+          ],
+          "topic_id": "e5a6919d-5e8a-4112-9b36-b0dad82943f0"
         }
       ]
     },
@@ -2569,7 +2576,8 @@
                 "vi": "Thời tiết và khí hậu khác nhau thế nào?"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "da4e600b-71bc-445b-a96e-e3c5008aa3bf"
             },
             {
               "number": 2,
@@ -2578,7 +2586,8 @@
                 "vi": "Vì sao xích đạo nóng, hai cực lạnh?"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "d9405692-7fa4-4f21-bba3-8e12bcb2f595"
             },
             {
               "number": 3,
@@ -2587,7 +2596,8 @@
                 "vi": "Các đới khí hậu"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "d9b0af41-731d-4820-a11e-3480358b26df"
             },
             {
               "number": 4,
@@ -2596,7 +2606,8 @@
                 "vi": "Gió mùa: gió đổi chiều theo mùa"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "8f49a86c-8364-4a30-906f-a772ff47216a"
             },
             {
               "number": 5,
@@ -2605,7 +2616,8 @@
                 "vi": "Sa mạc hình thành thế nào?"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "f2e82af8-dae1-4ee0-8534-9e870ade624f"
             },
             {
               "number": 6,
@@ -2614,7 +2626,8 @@
                 "vi": "Dòng hải lưu"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "36881a97-3ae4-4a46-b0ea-7da3394d638b"
             },
             {
               "number": 7,
@@ -2623,7 +2636,8 @@
                 "vi": "Khí hậu quyết định nơi sống của sinh vật"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "fe13f449-c132-4702-a645-86a12ddc8988"
             }
           ],
           "topic_id": "e94a31ce-95d5-417e-97b7-27e801c28211"

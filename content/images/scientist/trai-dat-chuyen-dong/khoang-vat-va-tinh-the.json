@@ -1,0 +1,498 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p2",
+      "lesson": "trai-dat-chuyen-dong/dut-gay-va-dong-dat"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "w2.w2_basalt": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vesicular_basalt_(Quaternary;_Snake_River_Plain,_Idaho,_USA)_3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Vesicular_basalt_%28Quaternary%3B_Snake_River_Plain%2C_Idaho%2C_USA%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Vesicular basalt (Quaternary; Snake River Plain, Idaho, USA) 3",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer be-mat-trai-dat/nui-lua tray.tray_dark_rock (James St. John, CC BY 2.0)."
+    },
+    "w2.w2_sandstone": {
+      "composed": {
+        "file": "content/images/composed/da-va-dat/b02-tray.tray_sandstone.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Horizontally-laminated_sandstone_1.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Horizontally-laminated_sandstone_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Horizontally-laminated sandstone 1",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        ]
+      },
+      "title": "A yellow-brown rock",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer da-va-dat/nhin-ky-cac-loai-da tray.tray_sandstone (hình ghép, credit từng phần)."
+    },
+    "w2.w2_marble": {
+      "composed": {
+        "file": "content/images/composed/da-va-dat/b03-vocab.marble.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marble_(Murphy_Marble,_Ordovician;_quarry_near_Tate,_Georgia,_USA)_(16268833583).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Marble_%28Murphy_Marble%2C_Ordovician%3B_quarry_near_Tate%2C_Georgia%2C_USA%29_%2816268833583%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Marble (Murphy Marble, Ordovician; quarry near Tate, Georgia, USA) (16268833583)",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        ]
+      },
+      "title": "A white rock with grey lines",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer da-va-dat/da-nao-cung-hon vocab.marble (hình ghép, credit từng phần)."
+    },
+    "w2.w2_chalk": {
+      "composed": {
+        "file": "content/images/composed/da-va-dat/b03-vocab.chalk.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chalk_(Annona_Chalk,_Upper_Cretaceous;_White_Cliffs_of_the_Little_River,_Arkansas,_USA)_(40795385595).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Chalk_%28Annona_Chalk%2C_Upper_Cretaceous%3B_White_Cliffs_of_the_Little_River%2C_Arkansas%2C_USA%29_%2840795385595%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Chalk (Annona Chalk, Upper Cretaceous; White Cliffs of the Little River, Arkansas, USA) (40795385595)",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        ]
+      },
+      "title": "A white rock",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer da-va-dat/da-nao-cung-hon vocab.chalk (hình ghép, credit từng phần)."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%22Columbia_Pink_Granite%22_(porphyritic_granite,_Conway_Granite,_Jurassic;_east_of_Tinkerville,_New_Hampshire,_USA)_(14618798910).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/%22Columbia_Pink_Granite%22_%28porphyritic_granite%2C_Conway_Granite%2C_Jurassic%3B_east_of_Tinkerville%2C_New_Hampshire%2C_USA%29_%2814618798910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "\"Columbia Pink Granite\" (porphyritic granite, Conway Granite, Jurassic; east of Tinkerville, New Hampshire, USA) (14618798910)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (James St. John): mặt đá hoa cương cận cảnh, hạt hồng, trắng, đen thấy rõ; không chữ, không thước."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quartz_(Ellenville,_New_York_State,_USA)_18.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Quartz_%28Ellenville%2C_New_York_State%2C_USA%29_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Quartz (Ellenville, New York State, USA) 18",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (James St. John): cụm tinh thể thạch anh trong, đầu nhọn; nền xám nhạt (không phải nền sáng trơn), không chữ."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A salt cube, zoomed in to particles in neat rows",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A volcano: big crystals deep down, tiny ones on top",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amethyst_Geode_II.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Amethyst_Geode_II.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Amethyst Geode II",
+      "author": "Jan Schaumann",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.16,
+        "width": 1,
+        "height": 0.682
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 4.0 (Jan Schaumann): hốc đá bổ đôi lót tinh thể thạch anh tím; cắt bớt trên dưới."
+    },
+    "learn.read.read_think_big": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.learn.read.read_think_big.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock made of a few big crystals",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "learn.read.read_think_tiny": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.learn.read.read_think_tiny.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark rock with crystals too small to see",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "learn.read.read_think_none": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.learn.read.read_think_none.jpg",
+        "method": "drawn"
+      },
+      "title": "Shiny black glass with no crystals",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "arrange.arrange_mountain": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.arrange.arrange_mountain.jpg",
+        "method": "drawn"
+      },
+      "title": "A rounded grey granite mountain above pine trees",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "arrange.arrange_pattern": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.arrange.arrange_pattern.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny round particles in neat, repeating rows",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "arrange.arrange_grains": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.arrange.arrange_grains.jpg",
+        "method": "drawn"
+      },
+      "title": "Pink, white, grey and black grains fitted together",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "arrange.arrange_rock": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.arrange.arrange_rock.jpg",
+        "method": "drawn"
+      },
+      "title": "A speckled lump of granite",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "arrange.arrange_crystal": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.arrange.arrange_crystal.jpg",
+        "method": "drawn"
+      },
+      "title": "One clear, pointed crystal with flat faces",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Five layers, each with a faint lens circle",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "q1": {
+      "same_as": "arrange.arrange_rock"
+    },
+    "q1.q1_minerals": {
+      "composed": {
+        "file": "content/images/composed/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.q1.q1_minerals.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Quartz_20_(from_James_St._John).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Quartz_20_%28from_James_St._John%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Quartz 20 (from James St. John)",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Potassium_feldspar_6.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Potassium_feldspar_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Potassium feldspar 6",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Biotite_mica_1_(32075636786).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Biotite_mica_1_%2832075636786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Biotite mica 1 (32075636786)",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        ]
+      },
+      "title": "Pieces of clear, pink and shiny black minerals",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc từng ảnh (cả ba CC BY 2.0, James St. John). Ghép ba dải cận cảnh trên nền trắng ngà #F7F6F4: thạch anh trong, fenspat kali hồng, mi-ca đen bóng (ba khoáng vật của hoa cương); không chữ, không nhãn. Script ghép: sharp, cắt giữa mỗi ảnh."
+    },
+    "q1.q1_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_08_(24210667067).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Soil_Health_NR_08_%2824210667067%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Health NR 08 (24210667067)",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_08_(24210667067).jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.53,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, Public domain (USDA NRCS Montana): nắm đất nâu tơi trên cỏ (không phải nền trơn); không người, không tay, không chữ."
+    },
+    "q1.q1_wood": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tree_rings_pattern_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Tree_rings_pattern_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cut logs",
+      "author": "Aleksandar Radovanovic aleksandarr",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer da-va-dat/nhin-ky-cac-loai-da tray.tray_log (CC0)."
+    },
+    "q1.q1_plastic": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plastic_beads1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Plastic_beads1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Plastic beads1",
+      "author": "Aney",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.5 (Aney): một vốc hạt nhựa nhiều màu; không chữ."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_crystal": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_fossil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ammonite_fossil_(8606998286).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ammonite_fossil_%288606998286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ammonite fossil (8606998286)",
+      "author": "Becks",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.05,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (Becks): hoá thạch cúc đá xoắn trong đá; cắt vuông quanh vòng xoắn."
+    },
+    "q2.q2_pebble": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "f62c07f1-dfae-4935-98e8-0d573eb45bca",
+      "source_url": "https://www.flickr.com/photos/64097751@N00/2884973608",
+      "file_url": "https://live.staticflickr.com/3248/2884973608_a6c2c3afea_b.jpg",
+      "title": "Grainy Grey Rock",
+      "author": "Dominic's pics",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (Dominic's pics, Flickr): hòn cuội xám tròn nhẵn; không chữ."
+    },
+    "q2.q2_bubble": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soap_bubble_(3870491926).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Soap_bubble_%283870491926%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soap bubble (3870491926)",
+      "author": "Max Stotsky",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (Max Stotsky): bong bóng xà phòng óng ánh; cắt vuông."
+    },
+    "q3": {
+      "same_as": "arrange.arrange_grains"
+    },
+    "q3.q3_salt": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "269ea883-12d0-4cc3-b551-852e2e65f416",
+      "source_url": "https://www.flickr.com/photos/12357841@N02/40054041895",
+      "file_url": "https://live.staticflickr.com/4781/40054041895_17ce179b42_b.jpg",
+      "title": "Do These Look Like Ice Cubes?",
+      "author": "Me in ME",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer dai-duong/vi-sao-nuoc-bien-man vocab.crystal (Me in ME, CC BY 2.0)."
+    },
+    "q3.q3_glass": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glass_marble_MET_DP165134.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Glass_marble_MET_DP165134.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A glass marble",
+      "author": "Unknown",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer da-va-dat/thang-do-cung-mohs tray.tray_glass_marble (CC0)."
+    },
+    "q3.q3_plastic": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plastic_beads3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Plastic_beads3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Plastic beads3",
+      "author": "Aney",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.5,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.5 (Aney): hạt nhựa màu cận cảnh. Không tìm được ảnh CC0/PD/CC BY của một hạt nhựa đỏ nhiều mặt; ảnh này là một nhúm hạt nhựa (xem Thảo luận SK-104 → content-editor)."
+    },
+    "q3.q3_wood": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wooden_Button.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Wooden_Button.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A flat wooden button",
+      "author": "Northern-Virginia-Photographer",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.25,
+        "top": 0.15,
+        "width": 0.5,
+        "height": 0.65
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer he-mat-troi/trai-dat-tu-quay-ngay-va-dem q2.q2_button (CC0), kể cả crop."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q5": {
+      "same_as": "learn.read.read_think_big"
+    },
+    "q5.q5_deep": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.q5.q5_deep.jpg",
+        "method": "drawn"
+      },
+      "title": "A star beside the deep pool of magma",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "q5.q5_slope": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.q5.q5_slope.jpg",
+        "method": "drawn"
+      },
+      "title": "A star on lava running down the volcano",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "q5.q5_sea": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.q5.q5_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "A star where lava meets the sea",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "q5.q5_mud": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.q5.q5_mud.jpg",
+        "method": "drawn"
+      },
+      "title": "A star in the mud layers under a lake",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p1"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Coarse speckled granite beside smooth dark basalt",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai6.mjs"
+    },
+    "vocab.mineral": {
+      "composed": {
+        "file": "content/images/composed/trai-dat-chuyen-dong/khoang-vat-va-tinh-the.vocab.mineral.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Quartz_20_(from_James_St._John).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Quartz_20_%28from_James_St._John%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Quartz 20 (from James St. John)",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Potassium_feldspar_6.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Potassium_feldspar_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Potassium feldspar 6",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Biotite_mica_1_(32075636786).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Biotite_mica_1_%2832075636786%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Biotite mica 1 (32075636786)",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        ]
+      },
+      "title": "Pieces of clear, pink and shiny black minerals",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): cùng ba ảnh của q1.q1_minerals (đã mở trang gốc, CC BY 2.0, James St. John), ghép lại thành ba cột cho khung 4:3 của thẻ từ vựng (bản 4:5 lệch ×1,67); nền trắng ngà #F7F6F4, không chữ."
+    },
+    "vocab.crystal": {
+      "same_as": "arrange.arrange_crystal"
+    },
+    "vocab.particle": {
+      "same_as": "arrange.arrange_pattern"
+    },
+    "vocab.geode": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.quartz": {
+      "same_as": "learn.read.read_p2"
+    },
+    "reward.naica_crystals": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cristales_cueva_de_Naica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cristales cueva de Naica",
+      "author": "Alexander Van Driessche",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0 (Alexander Van Driessche): hang tinh thể Naica (Mê-hi-cô), cột thạch cao trắng đục khổng lồ; cắt vuông bên trái để bỏ người đứng ở góc phải."
+    }
+  }
+}

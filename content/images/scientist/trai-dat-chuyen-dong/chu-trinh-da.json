@@ -1,0 +1,377 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "arrange.arrange_rock",
+      "lesson": "trai-dat-chuyen-dong/khoang-vat-va-tinh-the"
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "Sharp snowy mountains beside low, rounded ones",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "w3": {
+      "same_as": "learn.read.read_p2",
+      "lesson": "trai-dat-chuyen-dong/dut-gay-va-dong-dat"
+    },
+    "w3.w3_fault": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Normal_fault_in_laminated_mudrock_(Emigsville_Member,_Kinzers_Formation,_Lower_Cambrian;_north_of_Lancaster,_Pennsylvania,_USA).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Normal_fault_in_laminated_mudrock_%28Emigsville_Member%2C_Kinzers_Formation%2C_Lower_Cambrian%3B_north_of_Lancaster%2C_Pennsylvania%2C_USA%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Normal fault in laminated mudrock (Emigsville Member, Kinzers Formation, Lower Cambrian; north of Lancaster, Pennsylvania, USA)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0.07,
+        "width": 0.392,
+        "height": 0.93
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (James St. John). Cùng ảnh bài 5 learn.read.read_p1, cắt dọc 4:5 quanh chỗ lớp đá lệch cho thẻ lựa chọn (dùng lại thẳng ảnh 2:1 thì lệch khung ×2,55)."
+    },
+    "w3.w3_cave": {
+      "same_as": "q1.q1_cave",
+      "lesson": "trai-dat-chuyen-dong/dut-gay-va-dong-dat"
+    },
+    "w3.w3_crater": {
+      "same_as": "q1.q1_crater",
+      "lesson": "trai-dat-chuyen-dong/dut-gay-va-dong-dat"
+    },
+    "w3.w3_valley": {
+      "same_as": "q1.q1_valley",
+      "lesson": "trai-dat-chuyen-dong/dut-gay-va-dong-dat"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "Three rocks: speckled, striped and wavy-banded",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Great_Western_Divide_viewed_from_Moro_Rock.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Great_Western_Divide_viewed_from_Moro_Rock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Great Western Divide viewed from Moro Rock",
+      "author": "carlfbagge",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (carlfbagge, Flickr): dãy Great Western Divide (Sierra Nevada, vườn quốc gia Sequoia) nhìn từ Moro Rock, đỉnh đá hoa cương xám trên rừng thông; không người, không chữ."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_(Grand_Canyon_National_Park_Service).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Grand_Canyon_%28Grand_Canyon_National_Park_Service%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grand Canyon (Grand Canyon National Park Service)",
+      "author": "Grand Canyon National Park",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.08,
+        "top": 0,
+        "width": 0.84,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0 (Grand Canyon National Park, Flickr của NPS): vách hẻm núi nhiều lớp đá màu; không người, không lan can."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock layers squeezed into wavy bands deep under a mountain",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A volcano, mountains, river and sea, with layers below",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "learn.read.read_think_changes": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.learn.read.read_think_changes.jpg",
+        "method": "drawn"
+      },
+      "title": "Stripes squeezed into tight, wavy grey bands",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "learn.read.read_think_soil": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.learn.read.read_think_soil.jpg",
+        "method": "drawn"
+      },
+      "title": "Crumbly brown soil with tiny roots",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Flat, straight stripes, just as before",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "arrange.arrange_magma": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.arrange.arrange_magma.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing pocket of magma deep in dark rock",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "arrange.arrange_sedimentary": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.arrange.arrange_sedimentary.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick, flat rock layers under the sea",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "arrange.arrange_deposit": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.arrange.arrange_deposit.jpg",
+        "method": "drawn"
+      },
+      "title": "A river dropping sand in thin layers at sea",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "arrange.arrange_metamorphic": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.arrange.arrange_metamorphic.jpg",
+        "method": "drawn"
+      },
+      "title": "Layers squeezed into wavy bands, deep and hot",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "arrange.arrange_igneous": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.arrange.arrange_igneous.jpg",
+        "method": "drawn"
+      },
+      "title": "Cooled dark lava and speckled granite in a volcano",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "arrange.arrange_worn": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.arrange.arrange_worn.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain and ice breaking a mountain top into bits",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_deposit"
+    },
+    "q2.q2_deposition": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_(17325108891).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_%2817325108891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A river flowing into the sea",
+      "author": "Olympic National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_(17325108891).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 0.72,
+        "height": 0.8
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer da-va-dat/da-bi-bao-mon-theo-thoi-gian q4 (NPS, public domain)."
+    },
+    "q2.q2_erosion": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Riverbank_Erosion_along_Nisqually_Road_(c937a3fa-155d-4519-3ebf-7b9d64979b93).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Riverbank_Erosion_along_Nisqually_Road_%28c937a3fa-155d-4519-3ebf-7b9d64979b93%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A riverbank falling in",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Riverbank_Erosion_along_Nisqually_Road_(c937a3fa-155d-4519-3ebf-7b9d64979b93).jpg",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer da-va-dat/da-bi-bao-mon-theo-thoi-gian q5 (NPS, public domain)."
+    },
+    "q2.q2_eruption": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lava_fountaining_(11_September_2023)_(summit_of_Kilauea_Volcano,_Hawaii)_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Lava_fountaining_%2811_September_2023%29_%28summit_of_Kilauea_Volcano%2C_Hawaii%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lava fountaining (11 September 2023) (summit of Kilauea Volcano, Hawaii) 1",
+      "author": "James St. John",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Lava_fountaining_(11_September_2023)_(summit_of_Kilauea_Volcano,_Hawaii)_1.jpg",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer be-mat-trai-dat/nui-lua q3.q3_magma (James St. John, public domain)."
+    },
+    "q2.q2_melting": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Pahoehoe_toe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pahoehoe toe",
+      "author": "Hawaii Volcano Observatory (DAS)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, Public domain (USGS Hawaiian Volcano Observatory): mép dung nham pahoehoe đỏ rực chảy trên đá dung nham nguội sẫm; không người, không chữ."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q3.q3_melt": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q3.q3_melt.jpg",
+        "method": "drawn"
+      },
+      "title": "Glowing magma beside a speckled rock",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q3.q3_squeeze": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q3.q3_squeeze.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped rock squeezed until its stripes bend",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q3.q3_layers": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q3.q3_layers.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock bits above, thin layers piled below",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q3.q3_polish": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q3.q3_polish.jpg",
+        "method": "drawn"
+      },
+      "title": "A smooth, shiny polished stone",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q3.q3_rain": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q3.q3_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey rock under a small rain cloud",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q4.q4_layers": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q4.q4_layers.jpg",
+        "method": "drawn"
+      },
+      "title": "Thin layers settling one on another underwater",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q4.q4_lava": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q4.q4_lava.jpg",
+        "method": "drawn"
+      },
+      "title": "Streams of lava running side by side",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q4.q4_crystals": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q4.q4_crystals.jpg",
+        "method": "drawn"
+      },
+      "title": "Three neat rows of pointed crystals",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q4.q4_plants": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q4.q4_plants.jpg",
+        "method": "drawn"
+      },
+      "title": "Green moss growing in lines on a rock",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q5.q5_lifted": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q5.q5_lifted.jpg",
+        "method": "drawn"
+      },
+      "title": "Granite at a peak, its old cover worn away",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q5.q5_lava": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q5.q5_lava.jpg",
+        "method": "drawn"
+      },
+      "title": "Lava cooling on top of the mountain",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q5.q5_river": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q5.q5_river.jpg",
+        "method": "drawn"
+      },
+      "title": "A river running down the mountain with pebbles",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q5.q5_grew": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.q5.q5_grew.jpg",
+        "method": "drawn"
+      },
+      "title": "Giant crystals sticking up from the peak",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "q6": {
+      "same_as": "arrange.arrange_worn"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/chu-trinh-da.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Folded mountains and a shifted fault, warm glow below",
+      "note": "SK-104 (designer 2, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai7.mjs"
+    },
+    "vocab.rock_cycle": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.igneous_rock": {
+      "same_as": "arrange.arrange_igneous"
+    },
+    "vocab.sedimentary_rock": {
+      "same_as": "arrange.arrange_sedimentary"
+    },
+    "vocab.metamorphic_rock": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.deposition": {
+      "same_as": "q2.q2_deposition"
+    },
+    "reward.the_wave": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Wave_-_Coyote_Buttes_North_(49996171457).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/The_Wave_-_Coyote_Buttes_North_%2849996171457%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Wave - Coyote Buttes North (49996171457)",
+      "author": "BLMUtah",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_Wave_-_Coyote_Buttes_North_(49996171457).jpg",
+      "crop": {
+        "left": 0.168,
+        "top": 0,
+        "width": 0.664,
+        "height": 1
+      },
+      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, Public domain (BLM Utah): The Wave, Coyote Buttes North (A-ri-dô-na), sọc sa thạch cam, kem uốn như sóng; cắt vuông giữa, không người."
+    }
+  }
+}

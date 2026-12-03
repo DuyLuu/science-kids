@@ -384,6 +384,10 @@ extension Pack.Lesson {
     }
     var hasExperiment: Bool { experiment != nil }
     var materialKeys: [String] { (experiment?["materials"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String } }
+    /// SK-104: the icon id (`material_id`) of every material, in order.
+    var materialIds: [String] { (experiment?["materials"] as? [[String: Any]] ?? []).compactMap { $0["material_id"] as? String } }
+    /// SK-104: the `layout` of an `arrange_board` Chơi (`row`, `axis`, `stack`, `cycle`), nil otherwise.
+    var playLayout: String? { playBlock["type"] as? String == "arrange_board" ? playBlock["layout"] as? String : nil }
     var predictKeys: [String] {
         ((experiment?["predict"] as? [String: Any])?["options"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
     }
