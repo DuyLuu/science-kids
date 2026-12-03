@@ -1,6 +1,6 @@
 # SK-102 · Scientist #1 *Hệ Mặt Trời và trọng lực*: 7 bài còn lại
 
-Trạng thái: in_progress · Ngày: 2026-12-02 · Phụ trách: content-editor (chữ) → designer (hình) → dev (ids, validate, images, tts, build) → tester · Tester: tester
+Trạng thái: done `2180eec` (pm 03/12; còn nghe VI, `[CẦN KIỂM]` ở cho-duy) · Ngày: 2026-12-02 · Phụ trách: content-editor (chữ) → designer (hình) → dev (ids, validate, images, tts, build) → tester · Tester: tester
 Nguồn: `syllabus.md` mục 5 (Scientist #1); `content/scientist/he-mat-troi-va-trong-luc/_topic.md` (danh sách 8 bài, lộ trình, lệch Oak); `content/TEMPLATE.md` phần Scientist; SK-101 (format, hợp đồng markdown, D1–D7, luật an toàn đồ dùng); bài mẫu `04-vi-sao-co-mua.md`; `syllabus-progression.md` (DOK, ngưỡng); chính sách hình (CC0/PD/CC BY, không AI; hình vẽ giấy cắt của designer được).
 
 ## Mục tiêu
@@ -19,7 +19,7 @@ Các chủ đề Scientist khác (SK-103 trở đi); publish gói lên server; n
 - [x] 8/8 file bài có trong `content/scientist/he-mat-troi-va-trong-luc/`, tên file và tên EN/VI khớp `_topic.md` và `syllabus.json`; mỗi bài có `lesson_id` sau `ids`.
 - [x] `validate content` 0 lỗi; không mã SK-101 nào báo lỗi ở chủ đề này; `experiment_topic_count` không cảnh báo (1 ≤ số bài có thí nghiệm ≤ 4); `required_formats` của chủ đề đủ (`single_choice`, `true_false`, `fill_blank_bank`, `order_sequence`); `topic_route_missing` 0, `topic_route_mismatch` 0 ở chủ đề này.
 - [x] Mỗi câu hỏi, lựa chọn, đoạn đọc, bước thí nghiệm có hình; ảnh thật đều CC0/PD/CC BY có credit; không ảnh AI; `image_small` 0 ở chủ đề này.
-- [~] Clip EN + VI đủ cho mọi chữ Spoken của 8 bài (`check-pack` audio thiếu 0); clip VI máy đánh dấu ghi vào `cho-duy.md` mục 8. · *(tester 02/12: audio thiếu 0 đạt; dòng `cho-duy.md` mục 8 cho 79 clip VI còn cờ CHƯA có — xem Tester lượt 6)*
+- [x] Clip EN + VI đủ cho mọi chữ Spoken của 8 bài (`check-pack` audio thiếu 0); clip VI máy đánh dấu ghi vào `cho-duy.md` mục 8 (pm 03/12 đã ghi). · *(tester 02/12: audio thiếu 0 đạt; dòng `cho-duy.md` mục 8 cho 79 clip VI còn cờ CHƯA có — xem Tester lượt 6)*
 - [x] `check-pack` exit 0, ảnh lỗi 0.
 - [x] Không bước thí nghiệm nào dùng đồ cấm (lửa, dao, điện lưới, nước nóng, hoá chất…), không bảo nếm/ngửi/ăn, không bảo chụp/quay/gửi; bước có kéo có `adult.*`.
 - [x] iPhone 16: mở chủ đề, 8 bài hiện đúng thứ tự trên bản đồ; ít nhất 2 bài mới (một bài có thí nghiệm) chơi trọn tới Thưởng; mọi bài trong gói decode được bằng model Swift (test tự động). Bài 4 đoạn 5 bật VI không cần cuộn trên iPhone 16.

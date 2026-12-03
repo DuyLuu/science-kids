@@ -1954,7 +1954,8 @@
               "oak_lessons": [
                 "light-and-seeing"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "0a8211cd-4ba3-4694-8b7d-1e5ee7e3596d"
             },
             {
               "number": 2,
@@ -1965,7 +1966,8 @@
               "oak_lessons": [
                 "light-sources"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "544810db-3b27-4dbf-bf7a-fab6a40d61ae"
             },
             {
               "number": 3,
@@ -1975,7 +1977,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "b2a3a36b-bd4f-410c-a4e8-e810cc8b21a8"
             },
             {
               "number": 4,
@@ -1986,7 +1989,8 @@
               "oak_lessons": [
                 "opaque-transparent-and-translucent"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "4ab4111a-d973-4126-aff3-d16470f0f94f"
             },
             {
               "number": 5,
@@ -1997,7 +2001,8 @@
               "oak_lessons": [
                 "making-shadows"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "7bcc8a68-8778-4cf3-abbc-bdda934f0ee6"
             },
             {
               "number": 6,
@@ -2010,7 +2015,8 @@
                 "shadow-size-do",
                 "shadow-size-review"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "58c50fd7-e071-4cc4-b14a-ee77100d48dd"
             },
             {
               "number": 7,
@@ -2022,7 +2028,8 @@
                 "reflected-light-plan",
                 "reflected-light-do-and-review"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "d8ee1cc6-651a-4f38-bb52-68b2a4497281"
             },
             {
               "number": 8,
@@ -2032,9 +2039,11 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "5eb458e1-2e99-4458-9303-505aa71b53d0"
             }
-          ]
+          ],
+          "topic_id": "eaf759a1-cf60-49ed-94b3-ce06e3ff44ae"
         },
         {
           "key": "introduction-to-sound",
@@ -2061,7 +2070,8 @@
               "oak_lessons": [
                 "how-sounds-are-made"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "f5fa7883-4428-4c0a-ab52-bccd3fa28005"
             },
             {
               "number": 2,
@@ -2073,7 +2083,8 @@
                 "how-vibrations-travel",
                 "vibrations-and-solid-materials"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "fa446674-01b3-4577-8b2f-b999cf5f10af"
             },
             {
               "number": 3,
@@ -2083,7 +2094,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "f69628d1-6a45-43f8-a627-e825382d5c16"
             },
             {
               "number": 4,
@@ -2097,7 +2109,8 @@
                 "distance-from-sounds-plan",
                 "distance-from-sounds-do-and-review"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "ddf606d2-3502-4620-869e-288652465f71"
             },
             {
               "number": 5,
@@ -2109,7 +2122,8 @@
                 "higher-and-lower-sounds",
                 "changing-the-pitch-of-sounds"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "89f37aec-3c8a-49e2-a298-fb520d069717"
             },
             {
               "number": 6,
@@ -2119,7 +2133,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "be0a9e44-5b78-400b-8f75-502b2e204c10"
             },
             {
               "number": 7,
@@ -2129,9 +2144,11 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "3b374a1a-4962-4187-a9a1-0fa46ac57ec6"
             }
-          ]
+          ],
+          "topic_id": "9b368b10-b100-4266-abbc-9bb66f960084"
         },
         {
           "key": "living-things-and-the-environment",
@@ -2370,7 +2387,8 @@
                 "vi": "Sao sinh ra và chết đi"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "c577fef6-658b-4b90-84d4-1b43672ae9b8"
             },
             {
               "number": 2,
@@ -2379,7 +2397,8 @@
                 "vi": "Sao có nhiều màu"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "6004d266-4ffc-46a1-a953-f5192502d03e"
             },
             {
               "number": 3,
@@ -2388,7 +2407,8 @@
                 "vi": "Chòm sao và bầu trời đêm đổi theo mùa"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "78dd8f80-bf29-4ad2-96a7-56a392a555b7"
             },
             {
               "number": 4,
@@ -2397,7 +2417,8 @@
                 "vi": "Dải Ngân Hà"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "5b14fef7-178a-42e5-8708-b44201918804"
             },
             {
               "number": 5,
@@ -2406,7 +2427,8 @@
                 "vi": "Thiên hà và vũ trụ"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "b557c075-402f-4fae-a19e-f0eb0fe01d00"
             },
             {
               "number": 6,
@@ -2415,7 +2437,8 @@
                 "vi": "Năm ánh sáng: nhìn sao là nhìn quá khứ"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "f68a08a0-08ed-48df-ab0f-47407bdaad90"
             },
             {
               "number": 7,
@@ -2424,7 +2447,8 @@
                 "vi": "Hành tinh quanh những ngôi sao khác"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "43086cf6-c28f-4d49-858b-b97660c4e94b"
             },
             {
               "number": 8,
@@ -2433,7 +2457,8 @@
                 "vi": "Vũ trụ bắt đầu thế nào?"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "519056eb-0785-4ed5-90f4-a4a669448d8d"
             }
           ],
           "topic_id": "40a4ba54-c579-4520-ae04-d59e8c182d83"
@@ -2458,7 +2483,8 @@
                 "vi": "Các lớp của Trái Đất"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "1fbf574f-c663-4485-8960-a63ecaf89162"
             },
             {
               "number": 2,
@@ -2467,7 +2493,8 @@
                 "vi": "Các mảng trôi chậm"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "a9a73abf-c1f2-44e1-ae90-ff411337f878"
             },
             {
               "number": 3,
@@ -2476,7 +2503,8 @@
                 "vi": "Núi mọc lên thế nào?"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "adc15f2c-f6f7-45ba-ab08-899baa11fdb5"
             },
             {
               "number": 4,
@@ -2485,7 +2513,8 @@
                 "vi": "Vành đai lửa: nơi các mảng gặp nhau"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "770ca023-0f1f-4d95-ac4a-c7b7bccbe6d4"
             },
             {
               "number": 5,
@@ -2494,25 +2523,28 @@
                 "vi": "Đứt gãy và động đất"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "9342c2cb-ed40-47d9-aefb-8bd28b736242"
             },
             {
               "number": 6,
-              "title": {
-                "en": "The rock cycle",
-                "vi": "Chu trình đá"
-              },
-              "oak_lessons": [],
-              "statutory": false
-            },
-            {
-              "number": 7,
               "title": {
                 "en": "Minerals and crystals",
                 "vi": "Khoáng vật và tinh thể"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "c7f121b0-7065-4f57-9f62-c54486a49066"
+            },
+            {
+              "number": 7,
+              "title": {
+                "en": "The rock cycle",
+                "vi": "Chu trình đá"
+              },
+              "oak_lessons": [],
+              "statutory": false,
+              "lesson_id": "c3b2ceda-9529-4dff-8def-3ad9c04e870f"
             }
           ],
           "topic_id": "b982eb06-d290-44b3-b689-7cce71097144"

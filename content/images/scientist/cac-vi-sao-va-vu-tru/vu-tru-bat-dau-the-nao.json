@@ -1,0 +1,354 @@
+{
+  "note": "SK-103 (designer bài 5–8, 03/12, lượt 6): chọn ảnh bài 8 Scientist #2. Ảnh thật đều đã mở trang gốc Commons (giấy phép, tác giả); hình vẽ giấy cắt ở content/images/own/cac-vi-sao-va-vu-tru/, nguồn design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs.",
+  "images": {
+    "w1": {
+      "same_as": "arrange_nebula",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w1.w1_nebula": {
+      "same_as": "read_p2",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w1.w1_comet": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Comet_McNaught_at_Paranal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Comet_McNaught_at_Paranal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Comet McNaught at Paranal",
+      "author": "ESO/Sebastian Deiries",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.04,
+        "top": 0,
+        "width": 0.533,
+        "height": 1
+      },
+      "note": "SK-103: chép nguyên mục learn.explore.explore_comet của Discoverer he-mat-troi/sao-choi-thien-thach-va-sao-bang (same_as không sang nhóm tuổi khác), thêm crop 4:5 giữ đầu sao chổi và gốc đuôi (lựa chọn 4:5; cắt giữa thì mất đầu sao chổi ở mép trái). Sao chổi McNaught trên chân trời lúc chạng vạng (ESO/Sebastian Deiries, CC BY 4.0): đầu sáng, đuôi dài toả một phía; mép dưới là mặt đất tối; không người, không chữ."
+    },
+    "w1.w1_planet": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mars_23_aug_2003_hubble.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mars_23_aug_2003_hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mars 23 aug 2003 hubble",
+      "author": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mars_23_aug_2003_hubble.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.84
+      },
+      "note": "SK-103: chép nguyên mục learn.explore.explore_mars của Discoverer he-mat-troi/cac-hanh-tinh-da (same_as không sang nhóm tuổi khác). Sao Hoả chụp bằng Hubble ngày 23/8/2003 (NASA, ESA, Hubble Heritage Team; bản phát hành của hubblesite.org, NASA, PD): quả cầu đỏ cam, vùng sẫm, chỏm băng trắng ở cực nam. Thay ảnh ghép Viking (màu vàng be, không ra đỏ cam ở ô nhỏ). Cắt 1,19:1."
+    },
+    "w1.w1_moon": {
+      "same_as": "arrange_moon",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "w2": {
+      "same_as": "read_p5",
+      "lesson": "cac-vi-sao-va-vu-tru/nam-anh-sang"
+    },
+    "w3": {
+      "same_as": "read_p3",
+      "lesson": "cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "Galaxies drifting outward, the farthest moving fastest",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A small balloon and a bigger one, dots spread apart",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A hot, bright glow filling everywhere, with no centre",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crop_of_the_GOODS-S_field-_JADES_(NIRCam_image,_clean)_(weic2317c).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Crop_of_the_GOODS-S_field-_JADES_%28NIRCam_image%2C_clean%29_%28weic2317c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Crop of the GOODS-S field- JADES (NIRCam image, clean) (weic2317c)",
+      "author": "ESA/Webb, NASA, ESA, CSA, B. Robertson (UC Santa Cruz), B. Johnson (CfA), S. Tacchella (Cambridge), M. Rieke (Univ. of Arizona), D. Eisenstein (CfA), A. Pagan (STScI)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Một vùng trường sâu JADES của kính Webb, bản 'clean' không chữ, không vòng đánh dấu (ESA/Webb weic2317c; Commons và trang gốc ESA/Webb ghi CC BY 4.0). Khác trường sâu đầu tiên của Webb (bài 5) và trường siêu sâu Hubble (bài 6). 1,31:1, không cắt."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HL_Tau_protoplanetary_disk.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/HL_Tau_protoplanetary_disk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "HL Tau protoplanetary disk",
+      "author": "ALMA (ESO/NAOJ/NRAO)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.083,
+        "width": 1,
+        "height": 0.833
+      },
+      "note": "Đĩa bụi tạo hành tinh quanh sao trẻ HL Tauri chụp bằng ALMA (ALMA (ESO/NAOJ/NRAO), CC BY 4.0; eso1436a): vòng cam đồng tâm xen khe tối. Bản không chữ. Cắt 1,2:1."
+    },
+    "learn.read.read_think_cooled": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.learn.read.read_think_cooled.jpg",
+        "method": "drawn"
+      },
+      "title": "A glow fading from white to dark, with first stars",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "learn.read.read_think_hotter": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.learn.read.read_think_hotter.jpg",
+        "method": "drawn"
+      },
+      "title": "An even brighter, whiter glow",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "The same hot, bright glow as before",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "arrange.arrange_hot": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.arrange.arrange_hot.jpg",
+        "method": "drawn"
+      },
+      "title": "A card filled with a hot, bright glow",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "arrange.arrange_galaxies": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.arrange.arrange_galaxies.jpg",
+        "method": "drawn"
+      },
+      "title": "Two small galaxies full of stars",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "arrange.arrange_cool": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.arrange.arrange_cool.jpg",
+        "method": "drawn"
+      },
+      "title": "A glow fading from orange to dark red",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "arrange.arrange_sun_earth": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.arrange.arrange_sun_earth.jpg",
+        "method": "drawn"
+      },
+      "title": "A young Sun with planets in a dusty disc",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "arrange.arrange_first_stars": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.arrange.arrange_first_stars.jpg",
+        "method": "drawn"
+      },
+      "title": "Three blue stars lighting up in purple gas",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "arrange.arrange_explode": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.arrange.arrange_explode.jpg",
+        "method": "drawn"
+      },
+      "title": "A star bursting, gas flying outwards",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_galaxies"
+    },
+    "q2.q2_expanding": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q2.q2_expanding.jpg",
+        "method": "drawn"
+      },
+      "title": "A small balloon and a bigger one, dots spread apart",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs. Bản vuông riêng của đoạn hai (hai bóng bay): ảnh 3:2 cắt vuông thì mất nửa mỗi quả bóng; bốn thẻ q2 cùng khung vuông."
+    },
+    "q2.q2_shrinking": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q2.q2_shrinking.jpg",
+        "method": "drawn"
+      },
+      "title": "A big balloon and a smaller one, dots closer",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q2.q2_still": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q2.q2_still.jpg",
+        "method": "drawn"
+      },
+      "title": "Two balloons exactly the same size",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q2.q2_exploding": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q2.q2_exploding.jpg",
+        "method": "drawn"
+      },
+      "title": "A balloon bursting into pieces",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_think_hotter"
+    },
+    "q3.q3_hot": {
+      "same_as": "arrange.arrange_hot"
+    },
+    "q3.q3_cold": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q3.q3_cold.jpg",
+        "method": "drawn"
+      },
+      "title": "A cold, dark, empty square",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q3.q3_galaxies": {
+      "same_as": "arrange.arrange_galaxies"
+    },
+    "q3.q3_planets": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q3.q3_planets.jpg",
+        "method": "drawn"
+      },
+      "title": "Several stars, each with tiny planets circling it",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs. Bản 4:5 riêng của sơ đồ đoạn một bài 7 (ba sao xếp dọc): ảnh 3:2 cắt 4:5 thì mất ba trong bốn ngôi sao."
+    },
+    "q4": {
+      "same_as": "learn.read.read_think_cooled"
+    },
+    "q4.q4_galaxies": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q4.q4_galaxies.jpg",
+        "method": "drawn"
+      },
+      "title": "Five small galaxies spread far apart",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q4.q4_constellation": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q4.q4_constellation.jpg",
+        "method": "drawn"
+      },
+      "title": "Seven stars in the shape of Orion",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q4.q4_planets": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q4.q4_planets.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun with planets on paths around it",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q4.q4_clouds": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q4.q4_clouds.jpg",
+        "method": "drawn"
+      },
+      "title": "White clouds drifting over green hills",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q5.q5_light": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q5.q5_light.jpg",
+        "method": "drawn"
+      },
+      "title": "A long strip of light from a far galaxy to Earth",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q5.q5_watched": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q5.q5_watched.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty chair on a hill at night",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q5.q5_rocks": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q5.q5_rocks.jpg",
+        "method": "drawn"
+      },
+      "title": "A cliff of layered rocks",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q5.q5_guess": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.q5.q5_guess.jpg",
+        "method": "drawn"
+      },
+      "title": "A coin spinning in the air",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p3"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A shining star, and galaxies spread far apart",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai8.mjs"
+    },
+    "vocab.evidence": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.expand": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.dense": {
+      "same_as": "arrange.arrange_hot"
+    },
+    "vocab.big_bang": {
+      "same_as": "learn.read.read_p3"
+    },
+    "reward.oldest_light": {
+      "composed": {
+        "file": "content/images/composed/cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao.reward.oldest_light.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:WMAP_2012.png",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/WMAP_2012.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "WMAP nine-year map of the microwave sky",
+            "author": "NASA / WMAP Science Team",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:WMAP_2012.png",
+            "note": "Bản đồ bức xạ phông vi sóng vũ trụ chín năm của WMAP (NASA / WMAP Science Team; PD). Không dùng bản đồ Planck của ESA."
+          }
+        ]
+      },
+      "title": "The oldest light: the WMAP map of the microwave sky",
+      "note": "designer bài 5–8 ghép 03/12: bản đồ WMAP bầu dục (cắt theo mép bầu dục, bỏ nền trắng) đặt giữa thẻ vuông nền đen; không chữ, không thang màu."
+    }
+  }
+}

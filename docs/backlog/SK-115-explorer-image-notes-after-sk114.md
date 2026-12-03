@@ -1,6 +1,6 @@
 # SK-115 · Explorer: bốn góp ý ảnh còn lại sau SK-114
 
-Trạng thái: in_progress · Ngày: 2026-12-02 · Phụ trách: designer (ảnh) · content-editor (chữ dơi) → dev (build chung lượt pipeline SK-102) → tester · Tester: tester
+Trạng thái: done `2180eec` (pm 03/12) · Ngày: 2026-12-02 · Phụ trách: designer (ảnh) · content-editor (chữ dơi) → dev (build chung lượt pipeline SK-102) → tester · Tester: tester
 Nguồn: SK-114 dòng trạng thái ở `docs/autopilot.md` dòng 7b ("Góp ý ảnh cho lượt sau"); chính sách hình (CC0/PD/CC BY, không AI, mọi lựa chọn có hình).
 
 ## Mục tiêu

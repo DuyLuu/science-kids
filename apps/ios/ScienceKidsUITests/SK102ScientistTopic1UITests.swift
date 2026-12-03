@@ -102,79 +102,7 @@ final class SK102ScientistTopic1UITests: XCTestCase {
     // MARK: - One lesson, Khởi động to Thưởng
 
     private func play(_ lesson: Pack.Lesson, shotPrefix: String) {
-        let app = PackPlay.launch(openLesson: lesson.id)
-        PackPlay.warmup(lesson, in: app)
-
-        // Đọc: every paragraph (Dừng lại nghĩ: one pick, not scored), then Từ vựng.
-        XCTAssertTrue(element(app, "lesson.read.paragraph.1").waitForExistence(timeout: 10), "Đọc did not open; \(A2Lesson.screenNow(app))")
-        let steps = lesson.hasExperiment ? 5 : 4
-        XCTAssertEqual(element(app, "lesson.steps").label, "Step 2 of \(steps): Read")
-        XCTAssertEqual(element(app, "lesson.read.indicator").label, "Paragraph 1 of \(lesson.paragraphCount)")
-        A2Lesson.toggle(app, "lesson.scientist.vi")
-        XCTAssertTrue(element(app, "lesson.read.vi").waitForExistence(timeout: 3), "VI subtitle on")
-        PackPlay.shot(self, "\(shotPrefix)-01-read-vi")
-        var turns = 0
-        while !element(app, "lesson.read.words").exists, turns < 14 {
-            turns += 1
-            if element(app, "lesson.read.stop").exists, let key = lesson.thinkKeys.first {
-                A2Lesson.tap(app, "lesson.read.think.\(key)")
-            }
-            A2Lesson.tap(app, "lesson.read.next")
-            _ = element(app, "lesson.read.words").waitForExistence(timeout: 1)
-        }
-        XCTAssertTrue(element(app, "lesson.read.words").exists, "Từ vựng after the last paragraph; \(A2Lesson.screenNow(app))")
-        A2Lesson.tap(app, "lesson.read.next")
-
-        // Chơi `arrange_board`: every free place, checked once.
-        PackPlay.arrangeBoard(lesson, in: app, test: self, shot: "\(shotPrefix)-02-play")
-
-        // Thí nghiệm, when the lesson has one: the whole way to Giải thích.
-        if lesson.hasExperiment {
-            XCTAssertTrue(element(app, "lesson.experiment.title").waitForExistence(timeout: 10), "Thí nghiệm; \(A2Lesson.screenNow(app))")
-            XCTAssertEqual(element(app, "lesson.steps").label, "Step 4 of 5: Experiment")
-            for key in lesson.materialKeys {
-                XCTAssertTrue(element(app, "lesson.experiment.material.\(key)").exists, "material \(key)")
-            }
-            PackPlay.shot(self, "\(shotPrefix)-03-experiment")
-            A2Lesson.toggle(app, "lesson.experiment.adult")
-            A2Lesson.tap(app, "lesson.experiment.next")
-            A2Lesson.tap(app, "lesson.experiment.predict.\(lesson.predictKeys[0])")
-            A2Lesson.tap(app, "lesson.experiment.next")
-            for step in 1...max(lesson.stepCount, 1) {
-                XCTAssertTrue(element(app, "lesson.experiment.step.\(step)").waitForExistence(timeout: 5), "step \(step); \(A2Lesson.screenNow(app))")
-                A2Lesson.tap(app, "lesson.experiment.next")
-            }
-            A2Lesson.tap(app, "lesson.experiment.observe.\(lesson.observeKeys[0])")
-            XCTAssertTrue(element(app, "lesson.experiment.explain").waitForExistence(timeout: 3), "Giải thích")
-            A2Lesson.tap(app, "lesson.experiment.next")
-        } else {
-            XCTAssertFalse(element(app, "lesson.experiment.title").exists, "no experiment in this lesson")
-        }
-
-        // Quiz, every question right on the first try.
-        A2Lesson.waitQuiz(app)
-        for (index, item) in lesson.quiz.enumerated() {
-            PackPlay.answerRight(item, in: app)
-            if item.format == "order_sequence" { PackPlay.shot(self, "\(shotPrefix)-04-quiz-order-q\(index + 1)") }
-            A2Lesson.next(app)
-        }
-
-        // Câu hỏi mở: the model answer, one idea ticked.
-        XCTAssertTrue(element(app, "lesson.open.prompt").waitForExistence(timeout: 10), "Câu hỏi mở; \(A2Lesson.screenNow(app))")
-        A2Lesson.tap(app, "lesson.open.reveal")
-        XCTAssertTrue(element(app, "lesson.open.sample").waitForExistence(timeout: 3), "the model answer")
-        if let key = lesson.pointKeys.first { A2Lesson.toggle(app, "lesson.open.point.\(key)") }
-        PackPlay.shot(self, "\(shotPrefix)-05-open")
-        A2Lesson.tap(app, "lesson.open.next")
-
-        // Tổng kết, Thưởng.
-        XCTAssertTrue(element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết; \(A2Lesson.screenNow(app))")
-        let recapNext = app.buttons["lesson.recap.next"].firstMatch
-        if recapNext.waitForExistence(timeout: 2) { recapNext.tap() }
-        A2Lesson.tap(app, "lesson.recap.to_reward")
-        XCTAssertTrue(element(app, "lesson.reward.title").waitForExistence(timeout: 10), "Thưởng did not open; \(A2Lesson.screenNow(app))")
-        PackPlay.shot(self, "\(shotPrefix)-06-reward")
-        app.terminate()
+        PackPlay.scientistToReward(lesson, test: self, shotPrefix: shotPrefix)
     }
 
     private func lesson(_ number: Int) throws -> Pack.Lesson {
@@ -305,6 +233,86 @@ enum PackPlay {
         let soonRows = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'topic.lesson.soon.'"))
         XCTAssertEqual(soonRows.count, 0, "no lesson \"soon\"", file: file, line: line)
         shot(test, shotName)
+    }
+
+    /// A Scientist lesson from Khởi động to Thưởng (SK-102, SK-103): Đọc with the VI subtitle,
+    /// Chơi `arrange_board`, the whole experiment when there is one, the quiz right, Câu hỏi mở,
+    /// Tổng kết.
+    static func scientistToReward(_ lesson: Pack.Lesson, test: XCTestCase, shotPrefix: String) {
+        func element(_ app: XCUIApplication, _ identifier: String) -> XCUIElement { A2Lesson.element(app, identifier) }
+        let app = launch(openLesson: lesson.id)
+        warmup(lesson, in: app)
+
+        // Đọc: every paragraph (Dừng lại nghĩ: one pick, not scored), then Từ vựng.
+        XCTAssertTrue(element(app, "lesson.read.paragraph.1").waitForExistence(timeout: 10), "Đọc did not open; \(A2Lesson.screenNow(app))")
+        let steps = lesson.hasExperiment ? 5 : 4
+        XCTAssertEqual(element(app, "lesson.steps").label, "Step 2 of \(steps): Read")
+        XCTAssertEqual(element(app, "lesson.read.indicator").label, "Paragraph 1 of \(lesson.paragraphCount)")
+        A2Lesson.toggle(app, "lesson.scientist.vi")
+        XCTAssertTrue(element(app, "lesson.read.vi").waitForExistence(timeout: 3), "VI subtitle on")
+        shot(test, "\(shotPrefix)-01-read-vi")
+        var turns = 0
+        while !element(app, "lesson.read.words").exists, turns < 14 {
+            turns += 1
+            if element(app, "lesson.read.stop").exists, let key = lesson.thinkKeys.first {
+                A2Lesson.tap(app, "lesson.read.think.\(key)")
+            }
+            A2Lesson.tap(app, "lesson.read.next")
+            _ = element(app, "lesson.read.words").waitForExistence(timeout: 1)
+        }
+        XCTAssertTrue(element(app, "lesson.read.words").exists, "Từ vựng after the last paragraph; \(A2Lesson.screenNow(app))")
+        A2Lesson.tap(app, "lesson.read.next")
+
+        // Chơi `arrange_board`: every free place, checked once.
+        arrangeBoard(lesson, in: app, test: test, shot: "\(shotPrefix)-02-play")
+
+        // Thí nghiệm, when the lesson has one: the whole way to Giải thích.
+        if lesson.hasExperiment {
+            XCTAssertTrue(element(app, "lesson.experiment.title").waitForExistence(timeout: 10), "Thí nghiệm; \(A2Lesson.screenNow(app))")
+            XCTAssertEqual(element(app, "lesson.steps").label, "Step 4 of 5: Experiment")
+            for key in lesson.materialKeys {
+                XCTAssertTrue(element(app, "lesson.experiment.material.\(key)").exists, "material \(key)")
+            }
+            shot(test, "\(shotPrefix)-03-experiment")
+            A2Lesson.toggle(app, "lesson.experiment.adult")
+            A2Lesson.tap(app, "lesson.experiment.next")
+            A2Lesson.tap(app, "lesson.experiment.predict.\(lesson.predictKeys[0])")
+            A2Lesson.tap(app, "lesson.experiment.next")
+            for step in 1...max(lesson.stepCount, 1) {
+                XCTAssertTrue(element(app, "lesson.experiment.step.\(step)").waitForExistence(timeout: 5), "step \(step); \(A2Lesson.screenNow(app))")
+                A2Lesson.tap(app, "lesson.experiment.next")
+            }
+            A2Lesson.tap(app, "lesson.experiment.observe.\(lesson.observeKeys[0])")
+            XCTAssertTrue(element(app, "lesson.experiment.explain").waitForExistence(timeout: 3), "Giải thích")
+            A2Lesson.tap(app, "lesson.experiment.next")
+        } else {
+            XCTAssertFalse(element(app, "lesson.experiment.title").exists, "no experiment in this lesson")
+        }
+
+        // Quiz, every question right on the first try.
+        A2Lesson.waitQuiz(app)
+        for (index, item) in lesson.quiz.enumerated() {
+            answerRight(item, in: app)
+            if item.format == "order_sequence" { shot(test, "\(shotPrefix)-04-quiz-order-q\(index + 1)") }
+            A2Lesson.next(app)
+        }
+
+        // Câu hỏi mở: the model answer, one idea ticked.
+        XCTAssertTrue(element(app, "lesson.open.prompt").waitForExistence(timeout: 10), "Câu hỏi mở; \(A2Lesson.screenNow(app))")
+        A2Lesson.tap(app, "lesson.open.reveal")
+        XCTAssertTrue(element(app, "lesson.open.sample").waitForExistence(timeout: 3), "the model answer")
+        if let key = lesson.pointKeys.first { A2Lesson.toggle(app, "lesson.open.point.\(key)") }
+        shot(test, "\(shotPrefix)-05-open")
+        A2Lesson.tap(app, "lesson.open.next")
+
+        // Tổng kết, Thưởng.
+        XCTAssertTrue(element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết; \(A2Lesson.screenNow(app))")
+        let recapNext = app.buttons["lesson.recap.next"].firstMatch
+        if recapNext.waitForExistence(timeout: 2) { recapNext.tap() }
+        A2Lesson.tap(app, "lesson.recap.to_reward")
+        XCTAssertTrue(element(app, "lesson.reward.title").waitForExistence(timeout: 10), "Thưởng did not open; \(A2Lesson.screenNow(app))")
+        shot(test, "\(shotPrefix)-06-reward")
+        app.terminate()
     }
 
     static func shot(_ test: XCTestCase, _ name: String) {

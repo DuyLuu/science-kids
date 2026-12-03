@@ -1,0 +1,367 @@
+{
+  "note": "SK-103 (designer bài 5–8, 03/12, lượt 6): chọn ảnh bài 7 Scientist #2. Ảnh thật đều đã mở trang gốc Commons (giấy phép, tác giả); hình vẽ giấy cắt ở content/images/own/cac-vi-sao-va-vu-tru/, nguồn design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs.",
+  "images": {
+    "w1": {
+      "same_as": "arrange_liquid",
+      "lesson": "he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong"
+    },
+    "w2": {
+      "same_as": "read_p3",
+      "lesson": "cac-vi-sao-va-vu-tru/nam-anh-sang"
+    },
+    "w2.w2_distance": {
+      "same_as": "q3_far",
+      "lesson": "cac-vi-sao-va-vu-tru/nam-anh-sang"
+    },
+    "w2.w2_age": {
+      "same_as": "q3_old",
+      "lesson": "cac-vi-sao-va-vu-tru/nam-anh-sang"
+    },
+    "w2.w2_shine": {
+      "same_as": "q3_shine",
+      "lesson": "cac-vi-sao-va-vu-tru/nam-anh-sang"
+    },
+    "w2.w2_bright": {
+      "same_as": "q3_bright",
+      "lesson": "cac-vi-sao-va-vu-tru/nam-anh-sang"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "Several stars, each with tiny planets circling it",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A bright lighthouse lamp and a tiny firefly",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny dark planet crossing in front of a star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A strip of light dipping three times, evenly spaced",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped gas giant, a red-hot planet and a blue one",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "learn.read.read_think_orbit": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.learn.read.read_think_orbit.jpg",
+        "method": "drawn"
+      },
+      "title": "A small planet on a ring around a star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "learn.read.read_think_dying": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.learn.read.read_think_dying.jpg",
+        "method": "drawn"
+      },
+      "title": "The star swelling up and turning red",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "learn.read.read_think_clouds": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.learn.read.read_think_clouds.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey cloud drifting across a star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "arrange.arrange_front": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.arrange.arrange_front.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet in front of its star, the glow smaller",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "arrange.arrange_edge": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.arrange.arrange_edge.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet half off the right edge of its star",
+      "note": "designer vẽ 03/12 (SK-103 thẻ mới), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs tcard(70, \"mid\")"
+    },
+    "arrange.arrange_behind": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.arrange.arrange_behind.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet peeking out from behind its star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "arrange.arrange_off": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.arrange.arrange_off.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet off to one side of a bright star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "arrange.arrange_back": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.arrange.arrange_back.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet on the far side, heading back round",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "experiment.exp.exp_pred_part": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.experiment.exp.exp_pred_part.jpg",
+        "method": "drawn"
+      },
+      "title": "A round patch of light with a small shadow",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "experiment.exp.exp_pred_black": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.experiment.exp.exp_pred_black.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark wall with no patch of light",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "experiment.exp.exp_pred_same": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.experiment.exp.exp_pred_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A round, bright patch of light on a wall",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A torch shining a beam onto a pale wall",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A marble held in the torch beam",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "A small ball held in the torch beam",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "experiment.exp.exp_obs_part": {
+      "same_as": "experiment.exp.exp_pred_part"
+    },
+    "experiment.exp.exp_obs_black": {
+      "same_as": "experiment.exp.exp_pred_black"
+    },
+    "experiment.exp.exp_obs_same": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q1.q1_exoplanets": {
+      "same_as": "learn.read.read_think_orbit"
+    },
+    "q1.q1_comets": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q1.q1_comets.jpg",
+        "method": "drawn"
+      },
+      "title": "A small comet with a long, glowing tail",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q1.q1_moons": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q1.q1_moons.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet with two small grey moons",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q1.q1_constellations": {
+      "same_as": "arrange_high",
+      "lesson": "cac-vi-sao-va-vu-tru/chom-sao"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2.q2_there": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q2.q2_there.jpg",
+        "method": "drawn"
+      },
+      "title": "A small dark dot in front of a star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q2.q2_size": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q2.q2_size.jpg",
+        "method": "drawn"
+      },
+      "title": "Two stars, one with a small planet, one big",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q2.q2_orbit": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q2.q2_orbit.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet moving round its orbit",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q2.q2_life": {
+      "same_as": "arrange_life",
+      "lesson": "he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong"
+    },
+    "q2.q2_colour": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q2.q2_colour.jpg",
+        "method": "drawn"
+      },
+      "title": "Three small planets in different colours",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q3": {
+      "same_as": "experiment.exp.exp_s4"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q4.q4_faint": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q4.q4_faint.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny planet lost in a star's glare",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q4.q4_daytime": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q4.q4_daytime.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue daytime sky over green hills",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q4.q4_clouds": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q4.q4_clouds.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick grey clouds covering the night sky",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q4.q4_own_light": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q4.q4_own_light.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet glowing brightly like a star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q5.q5_mild": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q5.q5_mild.jpg",
+        "method": "drawn"
+      },
+      "title": "A rocky blue planet a fair way from its star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q5.q5_gas": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q5.q5_gas.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped gas giant a fair way from its star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q5.q5_close": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q5.q5_close.jpg",
+        "method": "drawn"
+      },
+      "title": "A red-hot rocky planet right beside its star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q5.q5_far": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.q5.q5_far.jpg",
+        "method": "drawn"
+      },
+      "title": "An icy white planet far from its star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p1"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A strip of light with just one dip",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    },
+    "vocab.exoplanet": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.transit": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.dim": {
+      "same_as": "arrange.arrange_front"
+    },
+    "vocab.gas_giant": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.vocab.gas_giant.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped gas giant a fair way from its star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs. Bản 4:3 riêng của lựa chọn q5_gas: ảnh 4:5 ở thẻ từ 4:3 lệch 1,67 (vượt ngưỡng vocab 1,6)."
+    },
+    "reward.hot_jupiter": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac.reward.hot_jupiter.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing giant planet very close to its star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai7.mjs"
+    }
+  }
+}

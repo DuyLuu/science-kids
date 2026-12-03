@@ -1,0 +1,313 @@
+{
+  "note": "SK-103 (designer bài 5–8, 03/12, lượt 6): chọn ảnh bài 5 Scientist #2. Ảnh thật đều đã mở trang gốc Commons (giấy phép, tác giả); hình vẽ giấy cắt ở content/images/own/cac-vi-sao-va-vu-tru/, nguồn design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs.",
+  "images": {
+    "w1": {
+      "same_as": "read_p2",
+      "lesson": "cac-vi-sao-va-vu-tru/dai-ngan-ha"
+    },
+    "w2": {
+      "same_as": "read_p1",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "w2.w2_mass": {
+      "same_as": "q1_mass",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "w2.w2_force": {
+      "same_as": "q1_force",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "w2.w2_horizon": {
+      "same_as": "q1_horizon",
+      "lesson": "he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron"
+    },
+    "w2.w2_shadow": {
+      "same_as": "q1_shadow",
+      "lesson": "he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy_2023.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Andromeda_galaxy_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Andromeda Galaxy from the ground",
+      "author": "Taavi Niittee",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.089,
+        "top": 0,
+        "width": 0.8227,
+        "height": 1
+      },
+      "note": "Thiên hà Tiên Nữ chụp từ mặt đất (ảnh nghiệp dư, CC0): bầu dục nghiêng, lõi vàng, viền xanh mờ, hai thiên hà nhỏ đi kèm, nền sao. Khác ảnh tử ngoại GALEX ở thẻ thưởng. Cắt 1,25:1 để dùng được ở đoạn đọc 3:2, lựa chọn q3 4:5 và thẻ xếp bài 6 1:1."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A spiral, a smooth oval and a shapeless galaxy",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stephan%27s_Quintet_taken_by_James_Webb_Space_Telescope.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Stephan%27s_Quintet_taken_by_James_Webb_Space_Telescope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Stephan's Quintet seen by Webb",
+      "author": "NASA, ESA, CSA, and STScI",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Stephan%27s_Quintet_taken_by_James_Webb_Space_Telescope.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.869
+      },
+      "note": "Bộ Năm Stephan, kính Webb (NASA, ESA, CSA, STScI; Commons ghi phạm vi công cộng, tác phẩm NASA). Bản không chữ. Cắt 1,2:1 giữ đủ năm thiên hà (thiên hà dưới cùng sát mép)."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Webb%27s_First_Deep_Field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Webb's First Deep Field",
+      "author": "NASA, ESA, CSA, and STScI",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.12,
+        "width": 1,
+        "height": 0.754
+      },
+      "note": "Trường sâu đầu tiên của Webb, đám SMACS 0723 (NASA, ESA, CSA, STScI; PD). Bản không chữ, không thước. Cắt 1,3:1 (đoạn đọc 3:2 và hình câu q4 4:3)."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Countless galaxies of many shapes scattered through space",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "learn.read.read_think_galaxies": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.learn.read.read_think_galaxies.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark circle packed with tiny galaxies",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "learn.read.read_think_dark": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.learn.read.read_think_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "A plain dark circle with nothing in it",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "learn.read.read_think_stars": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.learn.read.read_think_stars.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark circle with a few bright stars",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "arrange.arrange_small": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.arrange.arrange_small.jpg",
+        "method": "drawn"
+      },
+      "title": "A small, patchy galaxy with a bright bar",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "arrange.arrange_milky": {
+      "same_as": "arrange_galaxy",
+      "lesson": "cac-vi-sao-va-vu-tru/dai-ngan-ha"
+    },
+    "arrange.arrange_group": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.arrange.arrange_group.jpg",
+        "method": "drawn"
+      },
+      "title": "Two spiral galaxies among a few tiny ones",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "arrange.arrange_cluster": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.arrange.arrange_cluster.jpg",
+        "method": "drawn"
+      },
+      "title": "Hundreds of small galaxies crowded into one swarm",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "arrange.arrange_universe": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.arrange.arrange_universe.jpg",
+        "method": "drawn"
+      },
+      "title": "A web of countless tiny galaxies",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_think_galaxies"
+    },
+    "q1.q1_universe": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q1.q1_milky": {
+      "same_as": "read_p3",
+      "lesson": "cac-vi-sao-va-vu-tru/dai-ngan-ha"
+    },
+    "q1.q1_cluster": {
+      "same_as": "arrange.arrange_cluster"
+    },
+    "q1.q1_nebula": {
+      "same_as": "arrange_nebula",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_elliptical": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Abell_S740,_cropped_to_ESO_325-G004.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Abell_S740%2C_cropped_to_ESO_325-G004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Elliptical galaxy ESO 325-G004",
+      "author": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA); J. Blakeslee (Washington State University)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Abell_S740,_cropped_to_ESO_325-G004.jpg",
+      "note": "Thiên hà elip ESO 325-G004 chụp bằng Hubble (NASA, ESA, Hubble Heritage Team; PD): khối bầu dục trơn vàng cam, sáng dần vào giữa. Không cắt (0,93:1), vừa lựa chọn 4:5 và thẻ từ 4:3."
+    },
+    "q2.q2_spiral": {
+      "same_as": "q1_galaxy",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q2.q2_irregular": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Irregular_galaxy_NGC_1427A_(captured_by_the_Hubble_Space_Telescope).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Irregular_galaxy_NGC_1427A_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Irregular galaxy NGC 1427A",
+      "author": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Irregular_galaxy_NGC_1427A_(captured_by_the_Hubble_Space_Telescope).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.887
+      },
+      "note": "Thiên hà không đều NGC 1427A chụp bằng Hubble (NASA, ESA, Hubble Heritage Team; PD): mảng sao xanh lam lổn nhổn, điểm hồng. Cắt vuông (lựa chọn 4:5, thẻ từ 4:3)."
+    },
+    "q2.q2_nebula": {
+      "same_as": "read_p2",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q3": {
+      "same_as": "arrange.arrange_group"
+    },
+    "q3.q3_andromeda": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q3.q3_lmc": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Magellanic_Cloud_over_Paranal_(2016-04-04-paranal-magellan-cc).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Magellanic_Cloud_over_Paranal_%282016-04-04-paranal-magellan-cc%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Magellanic Cloud over Paranal (2016-04-04-paranal-magellan-cc)",
+      "author": "ESO/P. Horálek",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.44,
+        "height": 0.78
+      },
+      "note": "Mây Ma-gien-lăng Lớn trên trời đêm Paranal (ESO/P. Horálek, CC BY 4.0, trang gốc Commons ghi rõ): đám sao mờ có điểm hồng, sườn đồi tối ở đáy. Cắt 4:5 bỏ mái vòm đài thiên văn bên phải và hàng đèn đường dưới chân đồi; không người, không chữ."
+    },
+    "q3.q3_orion": {
+      "same_as": "read_p1",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
+    },
+    "q3.q3_ring": {
+      "same_as": "read_p4",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q3.q3_sirius": {
+      "same_as": "read_p5",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q5": {
+      "same_as": "learn.read.read_think_dark"
+    },
+    "q5.q5_countless": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.q5.q5_countless.jpg",
+        "method": "drawn"
+      },
+      "title": "Six small patches, each packed with galaxies",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "q5.q5_edge": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.q5.q5_edge.jpg",
+        "method": "drawn"
+      },
+      "title": "Galaxies stopping at a flat grey wall",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "q5.q5_one_spot": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.q5.q5_one_spot.jpg",
+        "method": "drawn"
+      },
+      "title": "One crowded square in an empty circle",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "q5.q5_inside": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.q5.q5_inside.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny galaxies tucked inside one big spiral",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "q6": {
+      "same_as": "read_p1",
+      "lesson": "cac-vi-sao-va-vu-tru/dai-ngan-ha"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A sharp star, and a soft fuzzy smudge",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai5.mjs"
+    },
+    "vocab.universe": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.elliptical": {
+      "same_as": "q2.q2_elliptical"
+    },
+    "vocab.irregular": {
+      "same_as": "q2.q2_irregular"
+    },
+    "vocab.galaxy_cluster": {
+      "same_as": "arrange.arrange_cluster"
+    },
+    "reward.andromeda": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Andromeda_galaxy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Andromeda in ultraviolet light (GALEX)",
+      "author": "NASA/JPL/California Institute of Technology",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Andromeda_galaxy.jpg",
+      "note": "Thiên hà Tiên Nữ chụp ở ánh sáng tử ngoại bằng kính GALEX (NASA/JPL/Caltech, PIA04921; PD): xanh lam nhạt, vòng sao trẻ, nền đen. Thẻ vuông, không cắt."
+    }
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "note": "SK-103 (designer bài 5–8, 03/12, lượt 6): chọn ảnh bài 6 Scientist #2. Ảnh thật đều đã mở trang gốc Commons (giấy phép, tác giả); hình vẽ giấy cắt ở content/images/own/cac-vi-sao-va-vu-tru/, nguồn design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs.",
+  "images": {
+    "w1": {
+      "same_as": "read_think_galaxies",
+      "lesson": "cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru"
+    },
+    "w1.w1_galaxy": {
+      "same_as": "q1_galaxy",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w1.w1_star": {
+      "same_as": "w2_sun",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w1.w1_nebula": {
+      "same_as": "read_p2",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w1.w1_comet": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Comet_McNaught_at_Paranal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Comet_McNaught_at_Paranal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Comet McNaught at Paranal",
+      "author": "ESO/Sebastian Deiries",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.04,
+        "top": 0,
+        "width": 0.533,
+        "height": 1
+      },
+      "note": "SK-103: chép nguyên mục learn.explore.explore_comet của Discoverer he-mat-troi/sao-choi-thien-thach-va-sao-bang (same_as không sang nhóm tuổi khác), thêm crop 4:5 giữ đầu sao chổi và gốc đuôi (lựa chọn 4:5; cắt giữa thì mất đầu sao chổi ở mép trái). Sao chổi McNaught trên chân trời lúc chạng vạng (ESO/Sebastian Deiries, CC BY 4.0): đầu sáng, đuôi dài toả một phía; mép dưới là mặt đất tối; không người, không chữ."
+    },
+    "w2": {
+      "same_as": "read_p5",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin ribbon of light looping around Earth",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A long light strip from the Sun, a short one from the Moon",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A long strip of light from a small star to Earth",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Old light from a red star nearing Earth",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Hubble_ultra_deep_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Hubble Ultra Deep Field",
+      "author": "NASA and the European Space Agency.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.115,
+        "width": 1,
+        "height": 0.769
+      },
+      "note": "Trường siêu sâu Hubble (NASA, ESA; PD): nền đen kín thiên hà nhỏ, nhiều chấm đỏ rất xa. Khác trường sâu Webb bài 5. Cắt 1,3:1 (đoạn đọc 3:2, hình câu w2 bài 8 4:3)."
+    },
+    "learn.read.read_think_then": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.learn.read.read_think_then.jpg",
+        "method": "drawn"
+      },
+      "title": "A star inside an old, faded frame",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "learn.read.read_think_now": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.learn.read.read_think_now.jpg",
+        "method": "drawn"
+      },
+      "title": "A clear, bright star in tonight's sky",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "learn.read.read_think_future": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.learn.read.read_think_future.jpg",
+        "method": "drawn"
+      },
+      "title": "The same star bursting in a bright flash",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "arrange.arrange_shine": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.arrange.arrange_shine.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow star giving out light",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "arrange.arrange_change": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.arrange.arrange_change.jpg",
+        "method": "drawn"
+      },
+      "title": "The star has swollen into a red giant",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "arrange.arrange_see": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.arrange.arrange_see.jpg",
+        "method": "drawn"
+      },
+      "title": "The yellow star shining above dark hills",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "arrange.arrange_travel": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.arrange.arrange_travel.jpg",
+        "method": "drawn"
+      },
+      "title": "A small spark of light on a long path",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "arrange.arrange_arrive": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.arrange.arrange_arrive.jpg",
+        "method": "drawn"
+      },
+      "title": "A long strip of light just reaching Earth",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2.q2_light_years": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q2.q2_light_years.jpg",
+        "method": "drawn"
+      },
+      "title": "A long strip of light from a small star to Earth",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs. Bản vuông riêng của sơ đồ đoạn ba (sao đỏ góc trên trái, Trái Đất góc dưới phải, dải ba khấc): ảnh 3:2 của đoạn ba cắt vuông thì mất cả sao lẫn Trái Đất."
+    },
+    "q2.q2_years": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q2.q2_years.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth on its yearly path around the Sun",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q2.q2_kilometres": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q2.q2_kilometres.jpg",
+        "method": "drawn"
+      },
+      "title": "A long road with a blank marker post",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q2.q2_degrees": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q2.q2_degrees.jpg",
+        "method": "drawn"
+      },
+      "title": "A thermometer with a red column",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q3": {
+      "same_as": "arrange.arrange_shine"
+    },
+    "q3.q3_far": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q3.q3_far.jpg",
+        "method": "drawn"
+      },
+      "title": "A star and Earth joined by a long strip",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q3.q3_old": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q3.q3_old.jpg",
+        "method": "drawn"
+      },
+      "title": "A star growing older, from gas cloud to red",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q3.q3_shine": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q3.q3_shine.jpg",
+        "method": "drawn"
+      },
+      "title": "A star beside an hourglass",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q3.q3_bright": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q3.q3_bright.jpg",
+        "method": "drawn"
+      },
+      "title": "One bright star and one dim star",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q4.q4_moon": {
+      "same_as": "arrange_moon",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "q4.q4_sun": {
+      "same_as": "read_p3",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q4.q4_nearest": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alpha_Centauri_from_Paranal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Alpha_Centauri_from_Paranal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alpha Centauri from Paranal",
+      "author": "John Colosimo/ESO",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.09,
+        "top": 0.26,
+        "width": 0.4,
+        "height": 0.615
+      },
+      "note": "Sao Alpha Centauri (chấm vàng trắng rất sáng) trên nền Ngân Hà phương nam dày sao, chụp từ Paranal (John Colosimo/ESO, CC BY 4.0). Cắt vuông, phóng gần quanh sao sáng (sao ở giữa thẻ); không người, không đèn, không chữ."
+    },
+    "q4.q4_andromeda": {
+      "same_as": "read_p1",
+      "lesson": "cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru"
+    },
+    "q5": {
+      "same_as": "learn.read.read_think_now"
+    },
+    "q5.q5_past": {
+      "same_as": "learn.read.read_think_then"
+    },
+    "q5.q5_not_exploded": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q5.q5_not_exploded.jpg",
+        "method": "drawn"
+      },
+      "title": "A whole, steady red-orange star above hills",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q5.q5_tonight": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q5.q5_tonight.jpg",
+        "method": "drawn"
+      },
+      "title": "A star with a short new beam, beside a crescent Moon",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q5.q5_close": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.q5.q5_close.jpg",
+        "method": "drawn"
+      },
+      "title": "A huge red star almost touching the hills",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "q6": {
+      "same_as": "read_p1",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A faint line of light from a star to the hills",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "vocab.light_year": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.speed": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.instant": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/nam-anh-sang.vocab.instant.jpg",
+        "method": "drawn"
+      },
+      "title": "A torch lighting a round patch on a wall",
+      "note": "designer bài 5–8 vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai6.mjs"
+    },
+    "vocab.past": {
+      "same_as": "learn.read.read_think_then"
+    },
+    "reward.proxima_centauri": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:New_shot_of_Proxima_Centauri,_our_nearest_neighbour_(10581847073).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/New_shot_of_Proxima_Centauri%2C_our_nearest_neighbour_%2810581847073%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "New shot of Proxima Centauri, our nearest neighbour (10581847073)",
+      "author": "Hubble ESA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Sao Proxima Centauri chụp bằng Hubble (ESA/Hubble & NASA): sao đỏ cam sáng có tia nhiễu xạ. Bản 1280 px chép từ Flickr của ESA/Hubble, Commons ghi CC BY 2.0 (bản 604 px trên Commons ghi CC BY 4.0 quá nhỏ). Không cắt."
+    }
+  }
+}

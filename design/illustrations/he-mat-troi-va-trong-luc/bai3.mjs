@@ -5,6 +5,7 @@ import {
   R32, R52, SQ, P45, Q43, B56, K, PAL, T, C, doc, docLight, gD, pD, cD, rect, ell, P, r2, rng, at, poly, mix,
   starField, sunDisc, orbitBand, earth, planet, sunSky, leafyTree, tornBand, ball, redBall, fullMoon, ghost, fades, galaxy, flatSea, dayCloud, run,
 } from "./kit13.mjs";
+import { galaxyTop, galaxyTopPoint, sunDot, SUN_GAL } from "../cac-vi-sao-va-vu-tru/kit14.mjs";
 
 const L = "trong-luc-giu-cac-hanh-tinh";
 const ST32 = [[110, 100, 13, "star"], [930, 110, 12, "star"], [120, 590, 12, "star"], [900, 600, 13, "star"], [330, 70, 4.5, "dot"], [650, 80, 4, "dot"], [990, 360, 4, "dot"], [40, 330, 4, "dot"], [520, 640, 4.5, "dot"], [290, 620, 4, "dot"], [720, 620, 4, "dot"]];
@@ -197,19 +198,17 @@ function openQ() {
 }
 
 // ---------------------------------------------------------------------------
-// Thẻ thưởng (1:1): thiên hà xoắn ốc nhìn từ trên, chấm vàng hoè có quầng (Mặt Trời) cách lõi khoảng 2/3 bán kính,
-// dải quỹ đạo kem mảnh rất nhạt quanh lõi đi qua chấm đó.
+// Thẻ thưởng (1:1): Ngân Hà nhìn từ trên theo mẫu chung Scientist #2 (../cac-vi-sao-va-vu-tru/kit14.mjs galaxyTop,
+// bốn nhánh, dải bụi nâu), chấm vàng hoè có quầng (Mặt Trời) ở khoảng NỬA bán kính đĩa (pm chốt 03/12, SK-103; trước
+// đây 2/3), dải quỹ đạo kem mảnh rất nhạt quanh lõi đi qua chấm đó. Khớp bài 4 "Dải Ngân Hà" của Scientist #2.
 function reward() {
   const { W, H } = SQ;
   const cx = 512, cy = 512, R = 440, tilt = 0.8, rot = -18;
-  let s = starField({ W, H, stars: [[110, 110, 12, "star"], [920, 930, 13, "star"], [900, 110, 4, "dot"], [100, 930, 4, "dot"]] }) + galaxy(cx, cy, R, 23, { tilt, rot });
-  // vị trí trên cánh xoắn ~2/3 bán kính, tính trong hệ toạ độ đã nghiêng của thiên hà
-  const rr = R * 0.66, a = 150;
-  const [lx, ly] = at(0, 0, rr, a);
-  const ry = ly * tilt, ar = (rot * Math.PI) / 180;
-  const sx = cx + lx * Math.cos(ar) - ry * Math.sin(ar), sy = cy + lx * Math.sin(ar) + ry * Math.cos(ar);
+  let s = starField({ W, H, stars: [[110, 110, 12, "star"], [920, 930, 13, "star"], [900, 110, 4, "dot"], [100, 930, 4, "dot"]] }) + galaxyTop(cx, cy, R, { tilt, rot, sun: null });
+  const rr = R * SUN_GAL.r;
+  const [sx, sy] = galaxyTopPoint(cx, cy, R, { tilt, rot });
   s += `<g transform="rotate(${rot} ${cx} ${cy})">${gD(`<path d="M${r2(cx - rr - 4)} ${cy} A${r2(rr + 4)} ${r2((rr + 4) * tilt)} 0 1 0 ${r2(cx + rr + 4)} ${cy} A${r2(rr + 4)} ${r2((rr + 4) * tilt)} 0 1 0 ${r2(cx - rr - 4)} ${cy} Z M${r2(cx - rr + 4)} ${cy} A${r2(rr - 4)} ${r2((rr - 4) * tilt)} 0 1 1 ${r2(cx + rr - 4)} ${cy} A${r2(rr - 4)} ${r2((rr - 4) * tilt)} 0 1 1 ${r2(cx - rr + 4)} ${cy} Z" fill="${T.giay}" fill-rule="evenodd" opacity="0.45"/>`, "paperCut")}</g>`;
-  s += gD(cD(sx, sy, 34, T.vang_hoe_light, ' opacity="0.5"'), "paperFlat") + gD(cD(sx, sy, 16, T.vang_hoe)) + gD(cD(sx - 3, sy - 3, 9, PAL.sunCore), "paperCut");
+  s += sunDot(sx, sy, 16);
   return doc(W, H, s, { seed: 5 });
 }
 

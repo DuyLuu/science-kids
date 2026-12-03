@@ -1,0 +1,404 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p1",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh"
+    },
+    "w1.w1_centre": {
+      "same_as": "arrange.arrange_centre",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh"
+    },
+    "w1.w1_earth": {
+      "same_as": "arrange.arrange_earth",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "w1.w1_moon": {
+      "same_as": "arrange.arrange_moon",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
+    },
+    "w1.w1_jupiter": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jupiter_by_Cassini-Huygens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jupiter by Cassini-Huygens",
+      "author": "NASA/JPL/University of Arizona",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.86
+      },
+      "note": "Cassini (NASA/JPL/University of Arizona, PIA02873), màu thật, Vết Đỏ Lớn thấy rõ, PD. Chấm đen nhỏ là bóng mặt trăng Europa, không che quả cầu. Cắt 1,23:1. · chép nguyên từ discoverer he-mat-troi/cac-hanh-tinh-da (tray.tray_jupiter) cho SK-103 (same_as không sang nhóm tuổi khác)."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p1",
+      "lesson": "cac-vi-sao-va-vu-tru/chom-sao"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Milky_Way_Over_Rocky_Mountain_National_Park_(26367177284).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Milky_Way_Over_Rocky_Mountain_National_Park_%2826367177284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Milky Way Over Rocky Mountain National Park (26367177284)",
+      "author": "NPS/Jeremy M. White",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Milky_Way_Over_Rocky_Mountain_National_Park_(26367177284).jpg",
+      "crop": {
+        "left": 0.08,
+        "top": 0,
+        "width": 0.84,
+        "height": 1
+      },
+      "note": "SK-103 (designer 03/12): dải Ngân Hà vắt thành vòng cung trên rừng thông tối (NPS, PD); cắt 1,75:1 bỏ hai mép; khác ảnh vùng lõi ESO của Scientist #1 bài 3."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hubble_extrasolar_planet_search_field_in_Sagittarius_-full_ACS_view-_(heic0612d).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Hubble_extrasolar_planet_search_field_in_Sagittarius_-full_ACS_view-_%28heic0612d%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hubble extrasolar planet search field in Sagittarius -full ACS view- (heic0612d)",
+      "author": "NASA, ESA, K. Sahu (STScI) and the SWEEPS science team",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Hubble_extrasolar_planet_search_field_in_Sagittarius_-full_ACS_view-_(heic0612d).jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.8,
+        "height": 1
+      },
+      "note": "SK-103 (designer 03/12): trường sao dày ở vùng phình Ngân Hà hướng Nhân Mã (Hubble SWEEPS, NASA, ESA, K. Sahu), Commons ghi PD; khác ảnh cụm sao bài 2."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Our galaxy from above: a bright middle, spiral arms",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Our galaxy side-on: a thin disc, the Sun inside",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dark_Rift_2012.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Dark_Rift_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dark Rift 2012",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dark_Rift_2012.jpg",
+      "note": "SK-103 (designer 03/12): đoạn dải Ngân Hà có vệt bụi tối lớn chạy dọc (NASA, PD)."
+    },
+    "learn.read.read_think_band": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.learn.read.read_think_band.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick band of stars across a sparse sky",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "learn.read.read_think_even": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.learn.read.read_think_even.jpg",
+        "method": "drawn"
+      },
+      "title": "Stars spread evenly across the whole sky",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "learn.read.read_think_ball": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.learn.read.read_think_ball.jpg",
+        "method": "drawn"
+      },
+      "title": "A round clump of stars in an empty sky",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "arrange.arrange_galaxy": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.arrange.arrange_galaxy.jpg",
+        "method": "drawn"
+      },
+      "title": "A spiral galaxy seen from above",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "arrange.arrange_arm": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.arrange.arrange_arm.jpg",
+        "method": "drawn"
+      },
+      "title": "A curved, starry strip of a galaxy",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "arrange.arrange_nearby": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.arrange.arrange_nearby.jpg",
+        "method": "drawn"
+      },
+      "title": "A few scattered stars around a yellow one",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "arrange.arrange_solar": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.arrange.arrange_solar.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun with planets on paths around it",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "arrange.arrange_earth": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.arrange.arrange_earth.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth, a blue and green ball",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Five layers, each one cupping the one below",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "experiment.exp.exp_pred_line": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.experiment.exp.exp_pred_line.jpg",
+        "method": "drawn"
+      },
+      "title": "Rice grains crowded into a thin line",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "experiment.exp.exp_pred_round": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.experiment.exp.exp_pred_round.jpg",
+        "method": "drawn"
+      },
+      "title": "A round plate with rice spread evenly",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "experiment.exp.exp_pred_few": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.experiment.exp.exp_pred_few.jpg",
+        "method": "drawn"
+      },
+      "title": "A plate's edge with only a few grains",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A plate covered in a thin layer of rice",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "same_as": "experiment.exp.exp_pred_round"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A red dot level with a plate on a table",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "The round plate from above, and a blank side view",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "experiment.exp.exp_obs_line": {
+      "same_as": "experiment.exp.exp_pred_line"
+    },
+    "experiment.exp.exp_obs_round": {
+      "same_as": "experiment.exp.exp_pred_round"
+    },
+    "experiment.exp.exp_obs_few": {
+      "same_as": "experiment.exp.exp_pred_few"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2": {
+      "same_as": "experiment.exp.exp_s1"
+    },
+    "q2.q2_disc": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_bulge": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q2.q2_bulge.jpg",
+        "method": "drawn"
+      },
+      "title": "A bright, rounded glow packed with stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q2.q2_sphere": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q2.q2_sphere.jpg",
+        "method": "drawn"
+      },
+      "title": "A round ball made of stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q2.q2_nebula": {
+      "same_as": "arrange.arrange_nebula",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q3.q3_dust": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q3.q3_dust.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown dust cloud in front of the stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q3.q3_empty": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q3.q3_empty.jpg",
+        "method": "drawn"
+      },
+      "title": "A band of stars with an empty black gap",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q3.q3_moon": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q3.q3_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "The Moon with a grey shadow over the band",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q3.q3_clouds": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q3.q3_clouds.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey clouds drifting low in front of the stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q4": {
+      "same_as": "arrange.arrange_galaxy"
+    },
+    "q4.q4_inside": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q4.q4_inside.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow dot inside the disc, away from the middle",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q4.q4_centre": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q4.q4_centre.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow dot right in the bright middle",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q4.q4_above": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q4.q4_above.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow dot floating high above the disc",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q4.q4_edge": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q4.q4_edge.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow dot outside the edge of the disc",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q5": {
+      "same_as": "q1.q1_galaxy",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q5.q5_outside": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q5.q5_outside.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny spacecraft still inside the galaxy's disc",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q5.q5_not_spiral": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q5.q5_not_spiral.jpg",
+        "method": "drawn"
+      },
+      "title": "A smooth oval galaxy with no arms",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q5.q5_no_spirals": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q5.q5_no_spirals.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark, empty space with a few stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q5.q5_camera": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.q5.q5_camera.jpg",
+        "method": "drawn"
+      },
+      "title": "A camera pointing up at the stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p1"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/dai-ngan-ha.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A spiral disc, and a band of stars over hills",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai4.mjs"
+    },
+    "vocab.milky_way": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.disc": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.bulge": {
+      "same_as": "q2.q2_bulge"
+    },
+    "vocab.spiral_arm": {
+      "same_as": "arrange.arrange_arm"
+    },
+    "reward.galactic_centre": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Center of the Milky Way Galaxy IV – Composite",
+      "author": "NASA/JPL-Caltech/ESA/CXC/STScI",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg",
+      "crop": {
+        "left": 0.42,
+        "top": 0,
+        "width": 0.5,
+        "height": 1
+      },
+      "note": "SK-103 (designer 03/12): vùng tâm Ngân Hà, ảnh ghép Spitzer, Hubble, Chandra (NASA PD); cắt vuông quanh vùng sáng nhất."
+    }
+  }
+}

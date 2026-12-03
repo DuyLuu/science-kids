@@ -1,0 +1,352 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p3",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p1",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w2.w2_dwarf": {
+      "same_as": "arrange.arrange_dwarf",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w2.w2_giant": {
+      "same_as": "arrange.arrange_giant",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w2.w2_nebula": {
+      "same_as": "arrange.arrange_nebula",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "w2.w2_supernova": {
+      "same_as": "q4.q4_supernova",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orion_-_Flickr_-_gjdonatiello.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Orion_-_Flickr_-_gjdonatiello.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Orion - Flickr - gjdonatiello",
+      "author": "Giuseppe Donatiello from Oria (Brindisi), Italy",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0275,
+        "top": 0,
+        "width": 0.945,
+        "height": 1
+      },
+      "note": "SK-103 (designer 03/12): vùng Lạp Hộ phơi sáng có màu: Betelgeuse đỏ cam, Rigel trắng xanh, ba sao thắt lưng; ảnh xoay (Betelgeuse dưới trái, Rigel trên phải), có tinh vân đỏ quanh; không nét nối, không nhãn. CC0."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Pahoehoe_toe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pahoehoe toe",
+      "author": "Hawaii Volcano Observatory (DAS)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg",
+      "crop": {
+        "left": 0.03125,
+        "top": 0,
+        "width": 0.9375,
+        "height": 1
+      },
+      "note": "SK-103 (designer 03/12): ngón dung nham pahoehoe đang chảy, lõi vàng cam rực, mép đỏ sẫm rồi đen (HVO/USGS, PD). Ảnh gốc 800×500, cắt 3:2."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Omega_Centauri_(2009-25-2623).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Omega_Centauri_%282009-25-2623%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Omega Centauri (2009-25-2623)",
+      "author": "NASA, ESA, and the Hubble SM4 ERO Team",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Omega_Centauri_(2009-25-2623).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.11,
+        "width": 1,
+        "height": 0.777
+      },
+      "note": "SK-103 (designer 03/12): lõi cụm sao Omega Centauri (Hubble SM4 ERO, NASA PD), sao đỏ cam, vàng, trắng, xanh lam; cắt bớt trên dưới."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A giant star's edge, the Sun, and a tiny red star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sirius_%E2%80%93_2021-01-10_(55424824973).png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Sirius_%E2%80%93_2021-01-10_%2855424824973%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sirius – 2021-01-10 (55424824973)",
+      "author": "horizon_productions_sfl",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-103 (designer 03/12): Thiên Lang trắng xanh rất sáng giữa trường sao mờ (CC0). Không có đường chân trời như brief: ảnh Thiên Lang trên chân trời hợp giấy phép đều mờ hoặc có Sao Kim sáng hơn."
+    },
+    "learn.read.read_think_closer": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.learn.read.read_think_closer.jpg",
+        "method": "drawn"
+      },
+      "title": "A near white star and a far blue-white star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "learn.read.read_think_hotter": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.learn.read.read_think_hotter.jpg",
+        "method": "drawn"
+      },
+      "title": "A bright blue star beside a pale orange star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "learn.read.read_think_bigger": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.learn.read.read_think_bigger.jpg",
+        "method": "drawn"
+      },
+      "title": "A huge white star beside a small one",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "arrange.arrange_red": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.arrange.arrange_red.jpg",
+        "method": "drawn"
+      },
+      "title": "A red star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "arrange.arrange_orange": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.arrange.arrange_orange.jpg",
+        "method": "drawn"
+      },
+      "title": "An orange star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "arrange.arrange_yellow": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.arrange.arrange_yellow.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "arrange.arrange_white": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.arrange.arrange_white.jpg",
+        "method": "drawn"
+      },
+      "title": "A white star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "arrange.arrange_blue": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.arrange.arrange_blue.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q1.q1_hot": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q1.q1_hot.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing hot rock giving off heat",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q1.q1_far": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q1.q1_far.jpg",
+        "method": "drawn"
+      },
+      "title": "A straight road running far into the distance",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q1.q1_big": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q1.q1_big.jpg",
+        "method": "drawn"
+      },
+      "title": "Three grey circles, small to large",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q1.q1_planets": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q1.q1_planets.jpg",
+        "method": "drawn"
+      },
+      "title": "A small star with three planets around it",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_blue"
+    },
+    "q2.q2_temperature": {
+      "same_as": "vocab.lava"
+    },
+    "q2.q2_brightness": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Night_street_lights-other.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Night_street_lights-other.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Night street lights-other",
+      "author": "photos8.com",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-065 (designer 23/11): hàng đèn đường sáng dọc con đường ban đêm, đèn xa chỉ còn là chấm sáng; có vệt đèn xe phơi sáng lâu (không thấy xe), không biển hiệu, không người. · chép nguyên từ discoverer he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat (tray.tray_street_lamps) cho SK-103 (same_as không sang nhóm tuổi khác)."
+    },
+    "q2.q2_distance": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Long_road_into_the_mountains_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Long_road_into_the_mountains_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Long road into the mountains (Unsplash)",
+      "author": "Bruno Bergher bbergher",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1666,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "SK-103 (designer 03/12): con đường thẳng vắng qua đồng cỏ khô tới chân trời núi; không xe, không người, không biển báo. Cắt vuông."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun among four small grey stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q3.q3_blue": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q3.q3_blue.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue star above a dark hill",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q3.q3_white": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q3.q3_white.jpg",
+        "method": "drawn"
+      },
+      "title": "A white star above a dark hill",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q3.q3_red": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q3.q3_red.jpg",
+        "method": "drawn"
+      },
+      "title": "A red star above a dark hill",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q3.q3_orange": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q3.q3_orange.jpg",
+        "method": "drawn"
+      },
+      "title": "An orange star above a dark hill",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A deep red star in the night sky above hills",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q5.q5_cooler": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q5.q5_cooler.jpg",
+        "method": "drawn"
+      },
+      "title": "A red star and the Sun, side by side",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q5.q5_small": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q5.q5_small.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny red star next to a big Sun",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q5.q5_near": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q5.q5_near.jpg",
+        "method": "drawn"
+      },
+      "title": "A red star right next to Earth",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q5.q5_young": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.q5.q5_young.jpg",
+        "method": "drawn"
+      },
+      "title": "A red star inside a cloud of gas",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "q6": {
+      "same_as": "q5"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-co-nhieu-mau.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A bright red star and a faint blue star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai2.mjs"
+    },
+    "vocab.surface": {
+      "same_as": "learn.read.read_p3",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "vocab.temperature": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.red_dwarf": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.brightness": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.lava": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kilauea_Fissure_8_cone_erupting_on_6-28-2018.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kilauea_Fissure_8_cone_erupting_on_6-28-2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kilauea Fissure 8 cone erupting on 6-28-2018",
+      "author": "United States Geological Survey",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Kilauea_Fissure_8_cone_erupting_on_6-28-2018.jpg",
+      "note": "SK-103 (designer 03/12): núi lửa Kīlauea (khe nứt số 8) phun lúc chạng vạng, sông dung nham cam đỏ chảy qua sườn tối (USGS, PD)."
+    },
+    "reward.betelgeuse": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Betelgeuse_captured_by_ALMA.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Betelgeuse_captured_by_ALMA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Betelgeuse captured by ALMA",
+      "author": "ALMA (ESO/NAOJ/NRAO)/E. O’Gorman/P. Kervella",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-103 (designer 03/12): đĩa Betelgeuse đỏ cam chụp bằng ALMA, bản không chữ (ESO, CC BY 4.0)."
+    }
+  }
+}

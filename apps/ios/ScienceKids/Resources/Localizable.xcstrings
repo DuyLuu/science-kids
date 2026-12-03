@@ -1357,6 +1357,60 @@
         }
       }
     },
+    "collectible.set.light_colour" : {
+      "comment" : "Name of the collectible set light_colour (Discoverer #12 Ánh sáng, bóng và cầu vồng, SK-096).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light and colour cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ ánh sáng và màu sắc"
+          }
+        }
+      }
+    },
+    "collectible.set.moving_earth" : {
+      "comment" : "Name of the collectible set moving_earth (Scientist #3 Trái Đất chuyển động, SK-104).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Moving Earth cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ Trái Đất chuyển động"
+          }
+        }
+      }
+    },
+    "collectible.set.nature_sounds" : {
+      "comment" : "Name of the collectible set nature_sounds (Discoverer #13 Âm thanh quanh ta, SK-097).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nature sounds cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ âm thanh thiên nhiên"
+          }
+        }
+      }
+    },
     "collectible.set.ocean" : {
       "comment" : "Name of the collectible set ocean (Discoverer #8 Đại dương, SK-066).",
       "extractionState" : "manual",
@@ -1479,6 +1533,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Thẻ hệ Mặt Trời"
+          }
+        }
+      }
+    },
+    "collectible.set.universe" : {
+      "comment" : "Name of the collectible set universe (Scientist #2 Các vì sao và vũ trụ, SK-103).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Universe cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ vũ trụ"
           }
         }
       }

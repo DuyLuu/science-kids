@@ -62,7 +62,8 @@ import Testing
     /// built pack decodes with the Swift model, nothing dropped (`skipped` empty: no block or quiz
     /// format this app cannot render), and the library holds each one that is not archived or
     /// sensitive. `ContentPack` itself only logs a lesson that does not decode, so `rejected`
-    /// alone would not catch it. Scientist #1 (8 lessons) and Discoverer #11 (9) by name.
+    /// alone would not catch it. Scientist #1 (8 lessons), Discoverer #11 (9), Scientist #2 (8,
+    /// SK-103) and Discoverer #12 (8, SK-096) by name.
     @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackEveryLessonDecodes() async throws {
         let root = try #require(TestPack.builtPack)
         let opened = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
@@ -95,6 +96,13 @@ import Testing
         #expect(opened.library.topic(id: scientist1.id)?.lessons.count == 8, "Scientist #1: 8 lessons (SK-102)")
         let plants = try #require(opened.manifest.topics.first { $0.slug == "cay-song-the-nao" }, "SK-095 topic in the pack")
         #expect(opened.library.topic(id: plants.id)?.lessons.count == 9, "Discoverer #11: 9 lessons (SK-095)")
+        // Lượt 7 pack `f454106ff4ce`: 25 topics, 175 lessons (a floor, the pack grows).
+        #expect(opened.manifest.topics.count >= 25, "at least 25 topics in the pack")
+        #expect(decoded >= 175, "at least 175 lessons decoded")
+        let scientist2 = try #require(opened.manifest.topics.first { $0.slug == "cac-vi-sao-va-vu-tru" }, "SK-103 topic in the pack")
+        #expect(opened.library.topic(id: scientist2.id)?.lessons.count == 8, "Scientist #2: 8 lessons (SK-103)")
+        let light = try #require(opened.manifest.topics.first { $0.slug == "anh-sang-bong-va-cau-vong" }, "SK-096 topic in the pack")
+        #expect(opened.library.topic(id: light.id)?.lessons.count == 8, "Discoverer #12: 8 lessons (SK-096)")
     }
 
     static func expectOpens(_ root: URL, _ sample: Sample) async throws {

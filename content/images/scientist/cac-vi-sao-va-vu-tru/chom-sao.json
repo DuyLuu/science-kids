@@ -1,0 +1,383 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p1",
+      "lesson": "he-mat-troi-va-trong-luc/mat-troi-o-giua"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p3",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
+    },
+    "w2.w2_blue": {
+      "same_as": "q3.q3_blue",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
+    },
+    "w2.w2_red": {
+      "same_as": "q3.q3_red",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
+    },
+    "w2.w2_white": {
+      "same_as": "q3.q3_white",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
+    },
+    "w2.w2_orange": {
+      "same_as": "q3.q3_orange",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Big_Dipper_Constellation_Over_Dunes_(38836718054).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Big_Dipper_Constellation_Over_Dunes_%2838836718054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Big Dipper Constellation Over Dunes (38836718054)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Big_Dipper_Constellation_Over_Dunes_(38836718054).jpg",
+      "note": "SK-103 (designer 03/12): bảy sao Bắc Đẩu trên cồn cát và núi tuyết tối (NPS Great Sand Dunes, PD); không nét nối, không nhãn."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Star_stack_Star_trail.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Star_stack_Star_trail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Star stack Star trail",
+      "author": "Youniverse Multiverse",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-103 (designer 03/12): vệt sao đồng tâm quanh một điểm gần đứng yên trong khung, ngọn cây tối ở đáy (CC0); khác ảnh ESO 'Into the vortex' của Scientist #1 bài 7."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Orion's stars from Earth, and the same stars side-on",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth at two places around the Sun, facing different stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sirius,_Orion_and_Venus_(49788085662).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Sirius%2C_Orion_and_Venus_%2849788085662%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sirius, Orion and Venus (49788085662)",
+      "author": "Uroš Novina",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-103 (designer 03/12): trời chạng vạng còn ráng hồng, Lạp Hộ nhỏ trong khung trên rặng cây; có Sao Kim và Thiên Lang sáng, một mái nhà nhỏ tối ở góc dưới (không là chủ thể). CC BY 2.0."
+    },
+    "learn.read.read_think_west": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.learn.read.read_think_west.jpg",
+        "method": "drawn"
+      },
+      "title": "A star sinking towards the sunset glow",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "learn.read.read_think_stay": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.learn.read.read_think_stay.jpg",
+        "method": "drawn"
+      },
+      "title": "A star staying in the middle of the sky",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "learn.read.read_think_brighter": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.learn.read.read_think_brighter.jpg",
+        "method": "drawn"
+      },
+      "title": "A star growing bigger and brighter",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "arrange.arrange_high": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.arrange.arrange_high.jpg",
+        "method": "drawn"
+      },
+      "title": "Orion high in a dark night sky",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "arrange.arrange_west": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.arrange.arrange_west.jpg",
+        "method": "drawn"
+      },
+      "title": "Orion low above the sunset glow",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "arrange.arrange_hidden": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.arrange.arrange_hidden.jpg",
+        "method": "drawn"
+      },
+      "title": "A bright daytime sky with no stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "arrange.arrange_dawn": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.arrange.arrange_dawn.jpg",
+        "method": "drawn"
+      },
+      "title": "Orion rising in a pale dawn sky",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "arrange.arrange_east": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.arrange.arrange_east.jpg",
+        "method": "drawn"
+      },
+      "title": "Orion just rising in a dark evening sky",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A faint ring around a small Sun",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "experiment.exp.exp_pred_same": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.experiment.exp.exp_pred_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Five cups with paper stars still forming a W",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "experiment.exp.exp_pred_apart": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.experiment.exp.exp_pred_apart.jpg",
+        "method": "drawn"
+      },
+      "title": "Five cups spread out along the floor",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "experiment.exp.exp_pred_flip": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.experiment.exp.exp_pred_flip.jpg",
+        "method": "drawn"
+      },
+      "title": "Five paper stars in an upside-down W",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "Five torn paper squares, each with a crayon star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "Five upside-down cups, each with a paper star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "Five cups spread near and far on a floor",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "The five cups seen from a corner of the room",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "experiment.exp.exp_obs_same": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "experiment.exp.exp_obs_apart": {
+      "same_as": "experiment.exp.exp_pred_apart"
+    },
+    "experiment.exp.exp_obs_flip": {
+      "same_as": "experiment.exp.exp_pred_flip"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q1.q1_constellation": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q1.q1_galaxy": {
+      "same_as": "q1.q1_galaxy",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q1.q1_nebula": {
+      "same_as": "learn.read.read_p2",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q1.q1_comet": {
+      "same_as": "q1.q1_comet",
+      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth with a thin rod through its poles, among stars",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q2.q2_rise": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q2.q2_rise.jpg",
+        "method": "drawn"
+      },
+      "title": "Stars climbing up from behind the hills",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q2.q2_set": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q2.q2_set.jpg",
+        "method": "drawn"
+      },
+      "title": "Stars sinking down behind the hills",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q2.q2_circle": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q2.q2_circle.jpg",
+        "method": "drawn"
+      },
+      "title": "Curved star trails around one still star",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q2.q2_season": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q2.q2_season.jpg",
+        "method": "drawn"
+      },
+      "title": "Two halves of a sky with different star groups",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q3.q3_january": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q3.q3_january.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth at the top of its orbit, facing Orion",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q3.q3_june": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q3.q3_june.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth at the bottom of its orbit, Sun in between",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q3.q3_april": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q3.q3_april.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth a quarter of the way around its orbit",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q3.q3_october": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q3.q3_october.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth three quarters of the way around its orbit",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "Seven stars shaped like a ladle above hills",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q5": {
+      "same_as": "experiment.exp.exp_s3"
+    },
+    "q5.q5_spot": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q5.q5_spot.jpg",
+        "method": "drawn"
+      },
+      "title": "Five cups and a red dot marking one spot",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q5.q5_distance": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q5.q5_distance.jpg",
+        "method": "drawn"
+      },
+      "title": "Five cups in one straight row",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q5.q5_colour": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q5.q5_colour.jpg",
+        "method": "drawn"
+      },
+      "title": "Five cups with stars of different colours",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q5.q5_dark": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.q5.q5_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "Five cups in a dark room",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "q6": {
+      "same_as": "arrange.arrange_high"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/chom-sao.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Two night skies with different star groups",
+      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai3.mjs"
+    },
+    "vocab.pattern": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.constellation": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.north_star": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.glare": {
+      "same_as": "arrange.arrange_hidden"
+    },
+    "reward.orion": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Orion_Nebula_-_Hubble_2006_mosaic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Orion Nebula - Hubble 2006 mosaic",
+      "author": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic.jpg",
+      "note": "SK-103 (designer 03/12): tinh vân Lạp Hộ M42, ảnh ghép Hubble 2006 (NASA, ESA, M. Robberto), PD."
+    }
+  }
+}

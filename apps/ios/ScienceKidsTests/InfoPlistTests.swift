@@ -184,12 +184,14 @@ import UIKit
     /// SK-061 (Explorer #10 "Bầu trời ngày và đêm") `sky`, SK-065 (Discoverer #7 "Hệ Mặt Trời") `solar_system`,
     /// SK-066 (Discoverer #8 "Đại dương") `ocean`, SK-067 (Discoverer #9 "Nước đổi dạng") `water_states`,
     /// SK-068 (Discoverer #10 "Sông, hồ và vòng tuần hoàn nước") `rivers_lakes`,
-    /// SK-095 (Discoverer #11 "Cây sống thế nào") `plant_life`.
+    /// SK-095 (Discoverer #11 "Cây sống thế nào") `plant_life`, SK-096 (Discoverer #12 "Ánh sáng, bóng và cầu vồng") `light_colour`,
+    /// SK-103 (Scientist #2 "Các vì sao và vũ trụ") `universe`, SK-104 (Scientist #3 "Trái Đất chuyển động")
+    /// `moving_earth`, SK-097 (Discoverer #13 "Âm thanh quanh ta") `nature_sounds`.
     @Test(arguments: [
-        ("en", "Earth cards", "Food cards", "Dinosaur cards", "Life cycle cards", "Landform cards", "Sky cards", "Solar System cards", "Ocean cards", "Water and ice cards", "River and lake cards", "Plant life cards", "Cards"),
-        ("vi", "Thẻ Trái Đất", "Thẻ thực phẩm", "Thẻ khủng long", "Thẻ vòng đời", "Thẻ núi sông", "Thẻ bầu trời", "Thẻ hệ Mặt Trời", "Thẻ đại dương", "Thẻ nước và băng", "Thẻ sông và hồ", "Thẻ sự sống của cây", "Thẻ"),
+        ("en", "Earth cards", "Food cards", "Dinosaur cards", "Life cycle cards", "Landform cards", "Sky cards", "Solar System cards", "Ocean cards", "Water and ice cards", "River and lake cards", "Plant life cards", "Light and colour cards", "Universe cards", "Moving Earth cards", "Nature sounds cards", "Cards"),
+        ("vi", "Thẻ Trái Đất", "Thẻ thực phẩm", "Thẻ khủng long", "Thẻ vòng đời", "Thẻ núi sông", "Thẻ bầu trời", "Thẻ hệ Mặt Trời", "Thẻ đại dương", "Thẻ nước và băng", "Thẻ sông và hồ", "Thẻ sự sống của cây", "Thẻ ánh sáng và màu sắc", "Thẻ vũ trụ", "Thẻ Trái Đất chuyển động", "Thẻ âm thanh thiên nhiên", "Thẻ"),
     ])
-    func collectibleSetNames(language: String, earth: String, food: String, dinosaurs: String, lifeCycles: String, landforms: String, sky: String, solarSystem: String, ocean: String, waterStates: String, riversLakes: String, plantLife: String, generic: String) throws {
+    func collectibleSetNames(language: String, earth: String, food: String, dinosaurs: String, lifeCycles: String, landforms: String, sky: String, solarSystem: String, ocean: String, waterStates: String, riversLakes: String, plantLife: String, lightColour: String, universe: String, movingEarth: String, natureSounds: String, generic: String) throws {
         let bundle = try Self.bundle(language)
         func name(_ set: String) -> String {
             bundle.localizedString(forKey: CollectibleSetName.key(for: set, in: bundle), value: "<missing>", table: nil)
@@ -215,6 +217,14 @@ import UIKit
         #expect(name("rivers_lakes") == riversLakes)
         #expect(CollectibleSetName.key(for: "plant_life", in: bundle) == "collectible.set.plant_life")
         #expect(name("plant_life") == plantLife)
+        #expect(CollectibleSetName.key(for: "light_colour", in: bundle) == "collectible.set.light_colour")
+        #expect(name("light_colour") == lightColour)
+        #expect(CollectibleSetName.key(for: "universe", in: bundle) == "collectible.set.universe")
+        #expect(name("universe") == universe)
+        #expect(CollectibleSetName.key(for: "moving_earth", in: bundle) == "collectible.set.moving_earth")
+        #expect(name("moving_earth") == movingEarth)
+        #expect(CollectibleSetName.key(for: "nature_sounds", in: bundle) == "collectible.set.nature_sounds")
+        #expect(name("nature_sounds") == natureSounds)
         #expect(CollectibleSetName.key(for: "volcanoes", in: bundle) == CollectibleSetName.genericKey)
         #expect(name("volcanoes") == generic)
         #expect(name("") == generic)
