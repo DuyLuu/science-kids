@@ -1,0 +1,324 @@
+{
+  "note": "SK-097 doi-va-ca-heo-nhin-bang-am-thanh: designer bài 5–7 (03/12 lượt 7).",
+  "images": {
+    "w1": {
+      "same_as": "explore_speed",
+      "lesson": "am-thanh-quanh-ta/am-cao-va-am-thap"
+    },
+    "w2": {
+      "same_as": "explore_ripples",
+      "lesson": "anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu"
+    },
+    "w2.w2_heron": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea,_Hula_Valley_2020.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ardea_cinerea%2C_Hula_Valley_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ardea cinerea, Hula Valley 2020",
+      "author": "Nizzan Cohen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.156,
+        "top": 0.3,
+        "width": 0.688,
+        "height": 0.4
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu tray_heron, cắt riêng 5:2 cho thẻ ba lựa chọn; credit và file_url giữ như chỗ gốc."
+    },
+    "w2.w2_windy": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Choppy_lake_surface_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Choppy_lake_surface_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Choppy lake surface (Unsplash)",
+      "author": "Josefin Brosche Hagsgård broschgard",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0.3,
+        "width": 0.75,
+        "height": 0.4
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu tray_windy, cắt riêng 5:2 cho thẻ ba lựa chọn; credit và file_url giữ như chỗ gốc."
+    },
+    "w2.w2_bark": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tree_bark_detailed.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tree_bark_detailed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tree bark detailed",
+      "author": "Titus Tscharntke",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tree_bark_detailed.jpg",
+      "crop": {
+        "left": 0.125,
+        "top": 0.3,
+        "width": 0.75,
+        "height": 0.4
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu tray_bark, cắt riêng 5:2 cho thẻ ba lựa chọn; credit và file_url giữ như chỗ gốc."
+    },
+    "learn.explore.explore_echo": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.learn.explore.explore_echo.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat's sound rings bouncing back from a rock wall",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "learn.explore.explore_bat": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Natal_long-fingered_bats_(Miniopterus_natalensis)_in_flight._Note_that_these_are_the_same_images_with_the_correct_white_balance._(48979552292).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Natal_long-fingered_bats_%28Miniopterus_natalensis%29_in_flight._Note_that_these_are_the_same_images_with_the_correct_white_balance._%2848979552292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Natal long-fingered bats (Miniopterus natalensis) in flight. Note that these are the same images with the correct white balance. (48979552292)",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.622,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; dơi ăn côn trùng (Miniopterus natalensis) bay đêm, miệng mở, đèn chớp. Nguồn 2382x1481."
+    },
+    "learn.explore.explore_dolphin": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Isla_Socorro,_Mexico_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Isla_Socorro%2C_Mexico_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Isla Socorro, Mexico (Unsplash)",
+      "author": "Talia Cohen taliacohen",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.31,
+        "top": 0.18,
+        "width": 0.4415,
+        "height": 0.6
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; ba con cá heo bơi dưới biển xanh ngoài tự nhiên (đảo Socorro). Nguồn 4224x3108."
+    },
+    "learn.explore.explore_distance": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.learn.explore.explore_distance.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat, a near moth and a far moth",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_hear": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.arrange.arrange_hear.jpg",
+        "method": "drawn"
+      },
+      "title": "Echo rings reaching the bat's ears",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_click": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.arrange.arrange_click.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat clicking, small sound rings by its mouth",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_bounce": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.arrange.arrange_bounce.jpg",
+        "method": "drawn"
+      },
+      "title": "Echo rings moving from the moth back toward the bat",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_hit": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.arrange.arrange_hit.jpg",
+        "method": "drawn"
+      },
+      "title": "Sound rings from the bat reaching a moth",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A night sky over a forest edge and a cave",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q1": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q1.q1_bat": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bats_emerging_from_Davis_Cave_(9415987700).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Bats_emerging_from_Davis_Cave_%289415987700%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bats emerging from Davis Cave (9415987700)",
+      "author": "U.S. Fish and Wildlife Service Headquarters",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bats_emerging_from_Davis_Cave_(9415987700).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.17,
+        "width": 1,
+        "height": 0.267
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Cắt 5:2 cho thẻ ba lựa chọn; dơi bay ra khỏi hang Davis (Texas) lúc chạng vạng, trên tảng đá cửa hang. Nguồn 2304x3456."
+    },
+    "q1.q1_butterfly": {
+      "same_as": "q3_butterfly",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q1.q1_eagle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aquila_chrysaetos_USFWS.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Aquila_chrysaetos_USFWS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aquila chrysaetos USFWS",
+      "author": "Dewhurst, Donna",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Aquila_chrysaetos_USFWS.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.354,
+        "width": 1,
+        "height": 0.291
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong q3_eagle, cắt riêng 5:2 cho thẻ ba lựa chọn; credit và file_url giữ như chỗ gốc."
+    },
+    "q2": {
+      "same_as": "explore_ears",
+      "lesson": "am-thanh-quanh-ta/am-thanh-di-toi-tai"
+    },
+    "q2.q2_echo": {
+      "same_as": "learn.explore.explore_bat"
+    },
+    "q2.q2_colour": {
+      "same_as": "explore_reef",
+      "lesson": "am-thanh-quanh-ta/am-thanh-duoi-nuoc"
+    },
+    "q2.q2_smell": {
+      "same_as": "tray_lotus",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho",
+      "note": "w1_lotus ở bài Explorer (nhóm tuổi khác, same_as không trỏ được); dùng bản chép tray_lotus của Discoverer (SK-068)."
+    },
+    "q3": {
+      "same_as": "explore_whale",
+      "lesson": "am-thanh-quanh-ta/am-thanh-duoi-nuoc"
+    },
+    "q3.q3_dolphin": {
+      "same_as": "learn.explore.explore_dolphin"
+    },
+    "q3.q3_owl": {
+      "same_as": "q3_owl",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3.q3_beluga": {
+      "same_as": "tray_beluga",
+      "lesson": "am-thanh-quanh-ta/am-thanh-duoi-nuoc"
+    },
+    "q3.q3_swiftlet": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "99aee0fe-1dc1-4105-82fc-ebefe3e11ed0",
+      "source_url": "https://www.flickr.com/photos/70804987@N00/14157193435",
+      "file_url": "https://live.staticflickr.com/7309/14157193435_44b6c40f28_b.jpg",
+      "title": "Edible-nest Swiftlet",
+      "author": "Mike Prince",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.4,
+        "top": 0.2,
+        "width": 0.56,
+        "height": 0.7
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Cắt 4:5 cho lưới bốn lựa chọn; chim yến hang đậu cạnh tổ trong khe hang tối, không cảnh khai thác. Nguồn 1024x1024."
+    },
+    "q4": {
+      "same_as": "learn.explore.explore_distance"
+    },
+    "q4.q4_far": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.q4.q4_far.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat with a moth far above it",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_near": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.q4.q4_near.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat with a moth just above it",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_middle": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh.q4.q4_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat with a moth halfway up",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai6.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boto_imported_from_iNaturalist_photo_205031689_on_15_March_2024.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Boto_imported_from_iNaturalist_photo_205031689_on_15_March_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Boto imported from iNaturalist photo 205031689 on 15 March 2024",
+      "author": "no rights reserved",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.837,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 4:3; đúng loài cá heo sông Amazon (Inia geoffrensis) nhô đầu trong nước sông nâu. Nguồn 1951x1225."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Epomophorus_pusillus.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Epomophorus_pusillus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Epomophorus pusillus",
+      "author": "Irene",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.765
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 4:3; dơi ăn quả (Epomophorus pusillus) treo trên cành, mắt to. Nguồn 896x878."
+    },
+    "vocab.echo": {
+      "same_as": "learn.explore.explore_echo"
+    },
+    "vocab.click": {
+      "same_as": "learn.explore.explore_dolphin"
+    },
+    "vocab.murky": {
+      "same_as": "q5"
+    },
+    "vocab.moth": {
+      "same_as": "learn.explore.explore_distance"
+    },
+    "reward.oilbird_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Steatornis_caripensis_104822412.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Steatornis_caripensis_104822412.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Steatornis caripensis 104822412",
+      "author": "Christoph Moning",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0,
+        "width": 0.625,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; đúng loài chim dầu (Steatornis caripensis) đậu trên gờ đá. Nguồn 2048x1281."
+    }
+  }
+}

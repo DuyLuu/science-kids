@@ -1,0 +1,307 @@
+{
+  "note": "SK-097 am-cao-va-am-thap: designer bài 5–7 (03/12 lượt 7).",
+  "images": {
+    "w1": {
+      "same_as": "explore_far",
+      "lesson": "am-thanh-quanh-ta/to-va-nho-gan-va-xa"
+    },
+    "w2": {
+      "same_as": "tray_lotus",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho",
+      "note": "w1_lotus ở bài Explorer (nhóm tuổi khác, same_as không trỏ được); dùng bản chép tray_lotus của Discoverer (SK-068)."
+    },
+    "w2.w2_tadpoles": {
+      "same_as": "tray_tadpoles",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho"
+    },
+    "w2.w2_nymph": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dragonfly_Larva_-_Flickr_-_treegrow.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Dragonfly_Larva_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dragonfly Larva - Flickr - treegrow",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.533
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho tray_nymph, cắt riêng 5:2 cho thẻ ba lựa chọn; credit và file_url giữ như chỗ gốc."
+    },
+    "w2.w2_carp": {
+      "same_as": "tray_carp",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho"
+    },
+    "learn.explore.explore_birds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robin_Singing_(19001345083).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Robin_Singing_%2819001345083%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Robin Singing (19001345083)",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.05,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; chim cổ đỏ châu Âu (European robin) mỏ mở đang hót. Nguồn 2048x1536."
+    },
+    "learn.explore.explore_rumble": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Asian elephant calf nursing from its mother in Jim Corbett National Park",
+      "author": "Panchalmaulik01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.909
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; voi châu Á mẹ và con đứng sát nhau (voi con đang bú). Nguồn 3665x4032."
+    },
+    "learn.explore.explore_speed": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.explore.explore_speed.jpg",
+        "method": "drawn"
+      },
+      "title": "Close sound rings by a mosquito, wide rings by a frog",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai5.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "learn.explore.explore_size": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spring_Peeper_(49749992523).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Spring_Peeper_%2849749992523%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Spring Peeper (49749992523)",
+      "author": "U. S. Fish and Wildlife Service - Northeast Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Spring_Peeper_(49749992523).jpg",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; đúng loài ếch peeper mùa xuân (Pseudacris crucifer), túi kêu phồng. Nguồn 960x640."
+    },
+    "tray.tray_high": {
+      "same_as": "learn.explore.explore_birds"
+    },
+    "tray.tray_low": {
+      "same_as": "learn.explore.explore_rumble"
+    },
+    "tray.tray_mouse": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Micromys_minutus_(Eurasian_harvest_mouse),_Elst_(Gld),_the_Netherlands_-_3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Micromys_minutus_%28Eurasian_harvest_mouse%29%2C_Elst_%28Gld%29%2C_the_Netherlands_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Micromys minutus (Eurasian harvest mouse), Elst (Gld), the Netherlands - 3",
+      "author": "Bj.schoenmakers",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; chuột thu hoạch (Micromys minutus) trên cọng cỏ. Nguồn 800x600."
+    },
+    "tray.tray_nestlings": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%82%D0%B5%D0%BD%D1%86%D1%8B_%D1%80%D1%8F%D0%B1%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%B0._Nestlings_of_fieldfare.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D0%9F%D1%82%D0%B5%D0%BD%D1%86%D1%8B_%D1%80%D1%8F%D0%B1%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%B0._Nestlings_of_fieldfare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Птенцы рябинника. Nestlings of fieldfare",
+      "author": "Svetlana Egorova",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; chim non hét đồng (fieldfare) há mỏ trong tổ. Nguồn 1600x1200."
+    },
+    "tray.tray_cricket": {
+      "same_as": "explore_stop",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "tray.tray_bullfrog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:American_bullfrog_huntley_meadows_7.20.24_DSC_2775-topaz-denoiseraw.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/American_bullfrog_huntley_meadows_7.20.24_DSC_2775-topaz-denoiseraw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "American bullfrog huntley meadows 7.20.24 DSC 2775-topaz-denoiseraw",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.8,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; ễnh ương Mỹ nửa người dưới nước ở mép ao. Nguồn 2471x1977."
+    },
+    "tray.tray_alligator": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:American_alligator_in_water.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/American_alligator_in_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "American alligator in water",
+      "author": "Steve Hillebrand, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:American_alligator_in_water.jpg",
+      "crop": {
+        "left": 0.53,
+        "top": 0.25,
+        "width": 0.45,
+        "height": 0.675
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; cá sấu Mỹ nổi trên đầm, đầu ngẩng. Nguồn 3504x2336."
+    },
+    "tray.tray_lion": {
+      "same_as": "tray_lion",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q1": {
+      "same_as": "explore_ground",
+      "lesson": "am-thanh-quanh-ta/am-thanh-di-toi-tai"
+    },
+    "q1.q1_low": {
+      "same_as": "tray.tray_bullfrog"
+    },
+    "q1.q1_high": {
+      "same_as": "tray.tray_nestlings"
+    },
+    "q1.q1_shiny": {
+      "same_as": "tray_snow",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "q2": {
+      "same_as": "explore_air",
+      "lesson": "am-thanh-quanh-ta/am-thanh-di-toi-tai"
+    },
+    "q2.q2_alligator": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:American_alligator_in_water.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/American_alligator_in_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "American alligator in water",
+      "author": "Steve Hillebrand, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:American_alligator_in_water.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.22,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Cắt riêng 5:2 cho thẻ ba lựa chọn (cùng ảnh tray_alligator, khung 1:1). Nguồn 3504x2336."
+    },
+    "q2.q2_mouse": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Micromys_minutus_(Eurasian_harvest_mouse),_Elst_(Gld),_the_Netherlands_-_3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Micromys_minutus_%28Eurasian_harvest_mouse%29%2C_Elst_%28Gld%29%2C_the_Netherlands_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Micromys minutus (Eurasian harvest mouse), Elst (Gld), the Netherlands - 3",
+      "author": "Bj.schoenmakers",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.533
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Cắt riêng 5:2 cho thẻ ba lựa chọn (cùng ảnh tray_mouse, khung 1:1). Nguồn 800x600."
+    },
+    "q2.q2_cricket": {
+      "same_as": "explore_stop",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3": {
+      "same_as": "tray_hummingbird",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3.q3_mosquito": {
+      "same_as": "tray_mosquito",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3.q3_butterfly": {
+      "same_as": "q3_butterfly",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3.q3_owl": {
+      "same_as": "q3_owl",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3.q3_eagle": {
+      "same_as": "q3_eagle",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q4": {
+      "same_as": "learn.explore.explore_speed"
+    },
+    "q4.q4_big": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.q4.q4_big.jpg",
+        "method": "drawn"
+      },
+      "title": "A big frog calling on a lily pad",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai5.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_tiny": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.q4.q4_tiny.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny frog calling on a lily pad",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai5.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q4.q4_middle": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.q4.q4_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "A middle-sized frog calling on a lily pad",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai5.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_rumble"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_birds"
+    },
+    "vocab.high": {
+      "same_as": "tray.tray_nestlings"
+    },
+    "vocab.low": {
+      "same_as": "tray.tray_bullfrog"
+    },
+    "vocab.pitch": {
+      "same_as": "learn.explore.explore_speed"
+    },
+    "vocab.peep": {
+      "same_as": "learn.explore.explore_size"
+    },
+    "reward.coqui_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eleutherodactylus_coqui_212490894.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Eleutherodactylus_coqui_212490894.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eleutherodactylus coqui 212490894",
+      "author": "Nick Block",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.657,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; đúng loài ếch coquí (Eleutherodactylus coqui) trên lá xanh, không thấy túi kêu phồng (không có ảnh coquí đang kêu hợp giấy phép). Nguồn 1600x1052."
+    }
+  }
+}

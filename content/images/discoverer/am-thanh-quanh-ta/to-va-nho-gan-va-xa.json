@@ -1,0 +1,209 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_far",
+      "lesson": "am-thanh-quanh-ta/am-thanh-duoi-nuoc"
+    },
+    "w2": {
+      "same_as": "tray.tray_cloud_sun",
+      "lesson": "he-mat-troi/nhat-thuc-va-nguyet-thuc"
+    },
+    "w2.w2_snow": {
+      "same_as": "tray.tray_snow",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "w2.w2_firefly": {
+      "same_as": "w2.w2_firefly",
+      "lesson": "anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu"
+    },
+    "w2.w2_lava": {
+      "same_as": "tray.tray_lava",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "learn.explore.explore_big": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Smoke_that_Thunders,_Victoria_Falls,_Zimbabwe_(14532921781).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/The_Smoke_that_Thunders%2C_Victoria_Falls%2C_Zimbabwe_%2814532921781%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Smoke that Thunders, Victoria Falls, Zimbabwe (14532921781)",
+      "author": "ninara from Helsinki, Finland",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "learn.explore.explore_far": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Howling_wolf,_Blacktail_Deer_Plateau_(5f1fac9c-8649-4bf1-a8af-22dd12590ff8).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Howling_wolf%2C_Blacktail_Deer_Plateau_%285f1fac9c-8649-4bf1-a8af-22dd12590ff8%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Howling wolf, Blacktail Deer Plateau",
+      "author": "Neal Herbert",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Howling_wolf,_Blacktail_Deer_Plateau_(5f1fac9c-8649-4bf1-a8af-22dd12590ff8).jpg"
+    },
+    "learn.explore.explore_thunder": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunset_Thunderstorm_(53721202248).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Sunset_Thunderstorm_%2853721202248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunset thunderstorm",
+      "author": "Bob Hyatt, U.S. National Weather Service from USA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sunset_Thunderstorm_(53721202248).jpg"
+    },
+    "learn.explore.explore_count": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thunderstorm_at_sunset,_Swan_Lake_Flat_(18837881242).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Thunderstorm_at_sunset%2C_Swan_Lake_Flat_%2818837881242%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Thunderstorm at sunset, Swan Lake Flat",
+      "author": "Yellowstone National Park from Yellowstone NP, USA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Thunderstorm_at_sunset,_Swan_Lake_Flat_(18837881242).jpg"
+    },
+    "arrange.arrange_beside": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/to-va-nho-gan-va-xa.arrange.arrange_beside.jpg",
+        "method": "drawn"
+      },
+      "title": "A deer standing right beside a waterfall",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai4.mjs"
+    },
+    "arrange.arrange_hill": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/to-va-nho-gan-va-xa.arrange.arrange_hill.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny deer on a hill far from the waterfall",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai4.mjs"
+    },
+    "arrange.arrange_rock": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/to-va-nho-gan-va-xa.arrange.arrange_rock.jpg",
+        "method": "drawn"
+      },
+      "title": "A deer on a rock near the falls",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai4.mjs"
+    },
+    "arrange.arrange_forest": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/to-va-nho-gan-va-xa.arrange.arrange_forest.jpg",
+        "method": "drawn"
+      },
+      "title": "A small deer at the forest edge, farther away",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai4.mjs"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_cloud",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
+    },
+    "q1.q1_lightning": {
+      "same_as": "learn.explore.explore_lightning",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
+    },
+    "q1.q1_wind": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q1.q1_moon": {
+      "same_as": "q1.q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q2": {
+      "same_as": "tray.tray_wolf",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q2.q2_quiet": {
+      "same_as": "learn.explore.explore_far"
+    },
+    "q2.q2_bright": {
+      "same_as": "learn.explore.explore_sun",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "q2.q2_sticky": {
+      "same_as": "tray.tray_honey",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_recall",
+      "lesson": "cay-song-the-nao/cay-thich-nghi-voi-noi-kho"
+    },
+    "q3.q3_falls": {
+      "same_as": "learn.explore.explore_big"
+    },
+    "q3.q3_butterfly": {
+      "same_as": "q3.q3_butterfly",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3.q3_waves": {
+      "same_as": "learn.explore.explore_nature",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3.q3_snow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Falling_snow_in_a_forest_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Falling_snow_in_a_forest_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Falling snow in a forest",
+      "author": "Grant Lemons grantlemons",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "q4": {
+      "same_as": "q4.q4_flash"
+    },
+    "q4.q4_hear": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/to-va-nho-gan-va-xa.q4.q4_hear.jpg",
+        "method": "drawn"
+      },
+      "title": "Sound rings reaching the rabbit's ears",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai4.mjs"
+    },
+    "q4.q4_flash": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/to-va-nho-gan-va-xa.q4.q4_flash.jpg",
+        "method": "drawn"
+      },
+      "title": "Lightning striking far hills, a rabbit in front",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai4.mjs"
+    },
+    "q4.q4_travel": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/to-va-nho-gan-va-xa.q4.q4_travel.jpg",
+        "method": "drawn"
+      },
+      "title": "Sound rings rolling across the hills",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai4.mjs"
+    },
+    "q4.q4_see": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/to-va-nho-gan-va-xa.q4.q4_see.jpg",
+        "method": "drawn"
+      },
+      "title": "The rabbit looking up as the sky lights up",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai4.mjs"
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_count"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_thunder"
+    },
+    "vocab.loud": {
+      "same_as": "learn.explore.explore_big"
+    },
+    "vocab.quiet": {
+      "same_as": "learn.explore.explore_far"
+    },
+    "vocab.thunder": {
+      "same_as": "learn.explore.explore_thunder"
+    },
+    "vocab.distance": {
+      "same_as": "learn.explore.explore_count"
+    },
+    "reward.howler_monkey_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alouatta_guariba_clamitans_-_Paula_Romano_-_670613383.jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Alouatta_guariba_clamitans_-_Paula_Romano_-_670613383.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Brown howler monkey",
+      "author": "Paula Romano",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_ground",
+      "lesson": "am-thanh-quanh-ta/am-thanh-di-toi-tai"
+    },
+    "w2": {
+      "same_as": "tray.tray_turtle",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "w2.w2_nest": {
+      "same_as": "q1.q1_eggs",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "w2.w2_ice": {
+      "same_as": "w1.w1_icy",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "w2.w2_desert": {
+      "same_as": "q4.q4_desert",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "learn.explore.explore_whale": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Humpback_whales_in_singing_position_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Humpback_whales_in_singing_position_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Humpback whales in singing position (cropped)",
+      "author": "Dr. Louis M. Herman.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Humpback_whales_in_singing_position_(cropped).jpg"
+    },
+    "learn.explore.explore_reef": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Sea_fans_coral_reef_Pagan_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea fans on a coral reef",
+      "author": "NOAA Fisheries/Andrew Gray",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png"
+    },
+    "learn.explore.explore_far": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Underwater_(37209287981).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Humpback_Whale_Underwater_%2837209287981%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Humpback Whale Underwater (37209287981)",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Underwater_(37209287981).jpg"
+    },
+    "learn.explore.explore_above": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:King_Penguin_Colony_(15885669899).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/King_Penguin_Colony_%2815885669899%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "King Penguin Colony (15885669899)",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "tray.tray_water": {
+      "same_as": "learn.explore.explore_whale"
+    },
+    "tray.tray_air": {
+      "same_as": "learn.explore.explore_above"
+    },
+    "tray.tray_beluga": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anim1109_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Anim1109_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Beluga whale under water",
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Anim1109_-_Flickr_-_NOAA_Photo_Library.jpg"
+    },
+    "tray.tray_seal": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weddell_seal_swims_underwater_in_McMurdo_Sound_(Image_3).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Weddell_seal_swims_underwater_in_McMurdo_Sound_%28Image_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Weddell seal swims underwater in McMurdo Sound (Image 3)",
+      "author": "Steve Rupp",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Weddell_seal_swims_underwater_in_McMurdo_Sound_(Image_3).jpg"
+    },
+    "tray.tray_grouper": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Epinephelus_itajara_279042770.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Epinephelus_itajara_279042770.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Epinephelus itajara 279042770",
+      "author": "Dan Schofield",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.25,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      }
+    },
+    "tray.tray_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lithobates_clamitans_Cape_Breton_Highlands_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Lithobates_clamitans_Cape_Breton_Highlands_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lithobates clamitans Cape Breton Highlands National Park",
+      "author": "Barney Moss",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "tray.tray_sealion": {
+      "same_as": "tray.tray_sealion",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "tray.tray_gull": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mew_Gull_Calling_-_DPLA_-_655bdc4fcfdbd85021dd59c50b4f5af6.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Mew_Gull_Calling_-_DPLA_-_655bdc4fcfdbd85021dd59c50b4f5af6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mew gull calling",
+      "author": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservation Training Center. 10/1997-8888",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mew_Gull_Calling_-_DPLA_-_655bdc4fcfdbd85021dd59c50b4f5af6.jpg"
+    },
+    "q1": {
+      "same_as": "tray.tray_turtle",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "q1.q1_songs": {
+      "same_as": "learn.explore.explore_whale"
+    },
+    "q1.q1_stones": {
+      "same_as": "w1.w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q1.q1_shadows": {
+      "same_as": "learn.explore.explore_block",
+      "lesson": "anh-sang-bong-va-cau-vong/bong-tu-dau-ra"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_reef"
+    },
+    "q2.q2_water": {
+      "same_as": "learn.explore.explore_far"
+    },
+    "q2.q2_air": {
+      "same_as": "q1.q1_field",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "q2.q2_space": {
+      "same_as": "w2.w2_earth",
+      "lesson": "anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_migrate",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "q3.q3_beluga": {
+      "same_as": "tray.tray_beluga"
+    },
+    "q3.q3_starfish": {
+      "same_as": "tray.tray_starfish",
+      "lesson": "dai-duong/bo-bien-va-vung-trieu"
+    },
+    "q3.q3_grouper": {
+      "same_as": "tray.tray_grouper"
+    },
+    "q3.q3_reef": {
+      "same_as": "learn.explore.explore_reef"
+    },
+    "q4": {
+      "same_as": "q4.q4_call"
+    },
+    "q4.q4_hear": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-thanh-duoi-nuoc.q4.q4_hear.jpg",
+        "method": "drawn"
+      },
+      "title": "Sound rings reaching the mother whale",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai3.mjs"
+    },
+    "q4.q4_swim": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-thanh-duoi-nuoc.q4.q4_swim.jpg",
+        "method": "drawn"
+      },
+      "title": "The mother whale beside her calf",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai3.mjs"
+    },
+    "q4.q4_call": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-thanh-duoi-nuoc.q4.q4_call.jpg",
+        "method": "drawn"
+      },
+      "title": "A whale calf calling, its mother far away",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai3.mjs"
+    },
+    "q4.q4_travel": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-thanh-duoi-nuoc.q4.q4_travel.jpg",
+        "method": "drawn"
+      },
+      "title": "Sound rings spreading through the blue sea",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai3.mjs"
+    },
+    "q5": {
+      "same_as": "tray.tray_seal"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_humpback",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "vocab.underwater": {
+      "same_as": "learn.explore.explore_far"
+    },
+    "vocab.song": {
+      "same_as": "learn.explore.explore_humpback",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "vocab.call": {
+      "same_as": "learn.explore.explore_above"
+    },
+    "vocab.beluga": {
+      "same_as": "tray.tray_beluga"
+    },
+    "reward.snapping_shrimp_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gobi_and_shrimp.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Gobi_and_shrimp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gobi and shrimp",
+      "author": "Steve Childs",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.8,
+        "height": 1.0
+      }
+    }
+  }
+}

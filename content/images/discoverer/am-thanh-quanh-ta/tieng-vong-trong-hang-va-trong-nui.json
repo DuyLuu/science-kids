@@ -1,0 +1,293 @@
+{
+  "note": "SK-097 tieng-vong-trong-hang-va-trong-nui: designer bài 5–7 (03/12 lượt 7).",
+  "images": {
+    "w1": {
+      "same_as": "explore_dolphin",
+      "lesson": "am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh"
+    },
+    "w2": {
+      "same_as": "explore_recall",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui"
+    },
+    "w2.w2_gorge": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Verdon_Trescaire.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Verdon_Trescaire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Verdon Trescaire",
+      "author": "Benh LIEU SONG",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0,
+        "top": 0.295,
+        "width": 1,
+        "height": 0.41
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui tray_gorge, cắt riêng 5:2 cho thẻ ba lựa chọn; credit và file_url giữ như chỗ gốc."
+    },
+    "w2.w2_falls": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Whirinaki_Forest_Iconic_Waterfall.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Whirinaki_Forest_Iconic_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Whirinaki Forest Iconic Waterfall",
+      "author": "Graeme Churchard",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.35,
+        "width": 1,
+        "height": 0.299
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục nuoc-doi-dang/the-ran-long-va-khi q3_waterfall, cắt riêng 5:2 cho thẻ ba lựa chọn; credit và file_url giữ như chỗ gốc."
+    },
+    "w2.w2_rapids": {
+      "same_as": "q1_rapids",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui"
+    },
+    "learn.explore.explore_cliffs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_-_51670630053.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Yosemite_National_Park_-_51670630053.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Yosemite National Park - 51670630053",
+      "author": "RuggyBearLA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.753,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; thung lũng Yosemite, hai bên là vách đá granit (El Capitan bên trái). Nguồn 3000x2259."
+    },
+    "learn.explore.explore_own": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.learn.explore.explore_own.jpg",
+        "method": "drawn"
+      },
+      "title": "A wolf's howl bouncing back from a cliff",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai7.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "learn.explore.explore_cave": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "ba3ccd9a-4fae-46a0-ba9b-0feec33ae62a",
+      "source_url": "https://www.flickr.com/photos/44124370018@N01/43011379065",
+      "file_url": "https://live.staticflickr.com/1815/43011379065_4e180a23e2_b.jpg",
+      "title": "Sun beam into the Sentinel Cave",
+      "author": "daveynin",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.293,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; hang dung nham Sentinel (Lava Beds), vòm cao, cột nắng từ lỗ trần; cắt bỏ góc trái có người cầm điện thoại. Nguồn 1024x683."
+    },
+    "learn.explore.explore_soft": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Scene_from_the_first_snow,_near_mile_8_of_the_Denali_Park_Road,_on_Tuesday,_October_10,_2017._(c0f93981-ce54-46b2-9ed1-b8d44b6778ee).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Scene_from_the_first_snow%2C_near_mile_8_of_the_Denali_Park_Road%2C_on_Tuesday%2C_October_10%2C_2017._%28c0f93981-ce54-46b2-9ed1-b8d44b6778ee%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Snowy Forest",
+      "author": "NPS Photo / Emily Mesner",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Scene_from_the_first_snow,_near_mile_8_of_the_Denali_Park_Road,_on_Tuesday,_October_10,_2017._(c0f93981-ce54-46b2-9ed1-b8d44b6778ee).JPG",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.669,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; rừng vân sam phủ tuyết mới ở Denali. Nguồn 5331x3566."
+    },
+    "arrange.arrange_throat": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.arrange.arrange_throat.jpg",
+        "method": "drawn"
+      },
+      "title": "A howling wolf, small rings by its throat",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai7.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_back": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.arrange.arrange_back.jpg",
+        "method": "drawn"
+      },
+      "title": "Faint echo rings halfway back to the wolf",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai7.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_hit": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.arrange.arrange_hit.jpg",
+        "method": "drawn"
+      },
+      "title": "Big sound rings touching the cliff",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai7.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_hear": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.arrange.arrange_hear.jpg",
+        "method": "drawn"
+      },
+      "title": "A faint echo ring reaching the wolf's ear",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai7.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_out": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.arrange.arrange_out.jpg",
+        "method": "drawn"
+      },
+      "title": "Sound rings spreading from the wolf toward the cliff",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai7.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "arrange.arrange_bounce": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui.arrange.arrange_bounce.jpg",
+        "method": "drawn"
+      },
+      "title": "Echo rings starting back from the cliff",
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai7.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_cliffs"
+    },
+    "q2": {
+      "same_as": "explore_bat",
+      "lesson": "am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh"
+    },
+    "q2.q2_fade": {
+      "same_as": "learn.explore.explore_soft"
+    },
+    "q2.q2_bounce": {
+      "same_as": "explore_everything",
+      "lesson": "anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu"
+    },
+    "q2.q2_freeze": {
+      "same_as": "explore_freeze",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q3": {
+      "same_as": "explore_far",
+      "lesson": "am-thanh-quanh-ta/to-va-nho-gan-va-xa"
+    },
+    "q3.q3_canyon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colorado_River_as_Seen_from_Plateau_Point_off_the_Bright_Angel_Trail_-_Grand_Canyon_National_Park_2130.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Colorado_River_as_Seen_from_Plateau_Point_off_the_Bright_Angel_Trail_-_Grand_Canyon_National_Park_2130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Colorado River as Seen from Plateau Point off the Bright Angel Trail - Grand Canyon National Park 2130",
+      "author": "Grand Canyon NPS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.275,
+        "top": 0,
+        "width": 0.45,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui explore_canyon, cắt riêng 4:5 cho lưới bốn lựa chọn; credit và file_url giữ như chỗ gốc."
+    },
+    "q3.q3_field": {
+      "same_as": "explore_sky",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "q3.q3_cave": {
+      "same_as": "learn.explore.explore_cave"
+    },
+    "q3.q3_desert": {
+      "same_as": "explore_recall",
+      "lesson": "cay-song-the-nao/cay-thich-nghi-voi-noi-kho"
+    },
+    "q4": {
+      "same_as": "explore_wood",
+      "lesson": "am-thanh-quanh-ta/am-thanh-di-toi-tai"
+    },
+    "q4.q4_snow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Forest_near_the_entrance_of_Denali_National_Park_(1486715c-a47a-4aa2-bff2-8fae53b736c5).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Forest_near_the_entrance_of_Denali_National_Park_%281486715c-a47a-4aa2-bff2-8fae53b736c5%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Winter Scene",
+      "author": "NPS Photo / Tim Rains",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Forest_near_the_entrance_of_Denali_National_Park_(1486715c-a47a-4aa2-bff2-8fae53b736c5).jpg",
+      "crop": {
+        "left": 0.33,
+        "top": 0,
+        "width": 0.321,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; ảnh rừng tuyết thứ hai (không dùng lại explore_soft vì thẻ từ q2_fade đã hiện explore_soft trong cùng lượt Quiz, image_reused twice_in_run). Nguồn 11445x3673."
+    },
+    "q4.q4_rock": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retired_major-league_baseball_star_Lance_Berkman_and_his_daughter,_set_off_to_navigate_the_Rio_Grande_River,_past_the_sheer_rock_faces_of_Santa_Elena_Canyon,_deep_in_Big_Bend_National_Park_in_Brewster_LCCN2014630608.tif",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Retired_major-league_baseball_star_Lance_Berkman_and_his_daughter%2C_set_off_to_navigate_the_Rio_Grande_River%2C_past_the_sheer_rock_faces_of_Santa_Elena_Canyon%2C_deep_in_Big_Bend_National_Park_in_Brewster_LCCN2014630608.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sheer rock walls of Santa Elena Canyon",
+      "author": "Carol M. Highsmith",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Retired_major-league_baseball_star_Lance_Berkman_and_his_daughter,_set_off_to_navigate_the_Rio_Grande_River,_past_the_sheer_rock_faces_of_Santa_Elena_Canyon,_deep_in_Big_Bend_National_Park_in_Brewster_LCCN2014630608.tif",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.869,
+        "height": 0.58
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1, cắt phần trên: vách đá trơ dựng đứng ở hẻm Santa Elena (Big Bend); cắt bỏ thuyền và người ở nửa dưới. Ảnh public domain, đổi title cho trung tính. Nguồn 4912x7360."
+    },
+    "q4.q4_forest": {
+      "same_as": "explore_forest",
+      "lesson": "anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang"
+    },
+    "q5": {
+      "same_as": "tray_snow",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "q6": {
+      "same_as": "tray_wolf",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "vocab.wall": {
+      "same_as": "learn.explore.explore_cliffs"
+    },
+    "vocab.soak_up": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cushion_of_yellow-green_moss_on_a_rock,_Beacon_Rock_State_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cushion_of_yellow-green_moss_on_a_rock%2C_Beacon_Rock_State_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A cushion of green moss on a rock",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.219,
+        "width": 1,
+        "height": 0.562
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục cay-song-the-nao/re-hut-nuoc explore_moss, cắt riêng 4:3 cho thẻ từ vựng; credit và file_url giữ như chỗ gốc."
+    },
+    "vocab.fade": {
+      "same_as": "learn.explore.explore_own"
+    },
+    "vocab.howl": {
+      "same_as": "tray_wolf",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "reward.singing_dunes_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mojave_Preserve_Kelso_Dunes_(49531757693).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Mojave_Preserve_Kelso_Dunes_%2849531757693%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mojave Preserve Kelso Dunes (49531757693)",
+      "author": "Joshua Tree National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mojave_Preserve_Kelso_Dunes_(49531757693).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; cồn cát Kelso (Mojave), sườn trượt có vệt cát chảy, không người. Nguồn 6022x4019."
+    }
+  }
+}

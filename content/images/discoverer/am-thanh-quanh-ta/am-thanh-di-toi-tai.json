@@ -1,0 +1,219 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_vibration",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "w2": {
+      "same_as": "learn.explore.explore_around",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "w2.w2_bubbles": {
+      "same_as": "w3.w3_bubbles",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "w2.w2_pebbles": {
+      "same_as": "q1.q1_pebbles",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "w2.w2_stream": {
+      "same_as": "tray.tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "learn.explore.explore_air": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hylobates_lar_-_Kaeng_Krachan_WB.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Hylobates_lar_-_Kaeng_Krachan_WB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hylobates lar - Kaeng Krachan WB",
+      "author": "JJ Harrison (jjharrison89@facebook.com)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.5625,
+        "height": 1.0
+      }
+    },
+    "learn.explore.explore_ground": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kruger_National_Park,_Part_I_-_Kruger3647.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kruger_National_Park%2C_Part_I_-_Kruger3647.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kruger National Park, Part I - Kruger3647",
+      "author": "lumoplank",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "learn.explore.explore_wood": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White-headed_woodpecker_-_DPLA_-_4b3fd58955f50258ec762e7780d61ea9.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/White-headed_woodpecker_-_DPLA_-_4b3fd58955f50258ec762e7780d61ea9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "White-headed woodpecker",
+      "author": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservation Training Center. 10/1997-8888",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:White-headed_woodpecker_-_DPLA_-_4b3fd58955f50258ec762e7780d61ea9.jpg"
+    },
+    "learn.explore.explore_ears": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Fennec_Fox_Vulpes_zerda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fennec Fox Vulpes zerda",
+      "author": "Drew Avery",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "arrange.arrange_throat": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-thanh-di-toi-tai.arrange.arrange_throat.jpg",
+        "method": "drawn"
+      },
+      "title": "A frog on a lily pad, its throat puffed out",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai2.mjs"
+    },
+    "arrange.arrange_ear": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-thanh-di-toi-tai.arrange.arrange_ear.jpg",
+        "method": "drawn"
+      },
+      "title": "A rabbit on the bank, ears turned to the pond",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai2.mjs"
+    },
+    "arrange.arrange_spread": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-thanh-di-toi-tai.arrange.arrange_spread.jpg",
+        "method": "drawn"
+      },
+      "title": "Rings of shaking air spreading across the pond",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai2.mjs"
+    },
+    "arrange.arrange_air": {
+      "own": {
+        "file": "content/images/own/am-thanh-quanh-ta/am-thanh-di-toi-tai.arrange.arrange_air.jpg",
+        "method": "drawn"
+      },
+      "title": "Close rings of air shaking beside the frog",
+      "note": "SK-097 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/am-thanh-quanh-ta/bai2.mjs"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_air"
+    },
+    "q1.q1_air": {
+      "same_as": "q1.q1_field",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "q1.q1_sunlight": {
+      "same_as": "tray.tray_sunlight",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "q1.q1_cloud": {
+      "same_as": "q2.q2_cloud",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_around",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q2.q2_travel": {
+      "same_as": "learn.explore.explore_migrate",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "q2.q2_grow": {
+      "same_as": "tray.tray_sunflower",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q2.q2_sparkle": {
+      "same_as": "learn.explore.explore_bounced",
+      "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_recall",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui"
+    },
+    "q3.q3_elephant": {
+      "same_as": "learn.explore.explore_ground"
+    },
+    "q3.q3_snake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colubridae-_Lytorhynchus_diadema_diadema_(Crowned_Leafnose_Snake,_Diademed_Sand_Snake,_Awl-headed_Snake).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Colubridae-_Lytorhynchus_diadema_diadema_%28Crowned_Leafnose_Snake%2C_Diademed_Sand_Snake%2C_Awl-headed_Snake%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Colubridae- Lytorhynchus diadema diadema (Crowned Leafnose Snake, Diademed Sand Snake, Awl-headed Snake)",
+      "author": "Kristof Zyskowski &amp; Yulia Bereshpolova",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "q3.q3_eagle": {
+      "same_as": "q3.q3_eagle",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3.q3_dolphin": {
+      "same_as": "learn.explore.explore_breathe",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "q4": {
+      "same_as": "learn.explore.explore_far_below",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q4.q4_fox": {
+      "same_as": "learn.explore.explore_ears"
+    },
+    "q4.q4_seal": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harbor_Seal_(phoca_vitulina).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Harbor_Seal_%28phoca_vitulina%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Harbor Seal (phoca vitulina)",
+      "author": "Gregory Moine",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.06,
+        "width": 1.0,
+        "height": 0.602
+      }
+    },
+    "q4.q4_tortoise": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Close-up_of_the_tortoise%27s_head._-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Close-up_of_the_tortoise%27s_head._-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Close-up of the tortoise's head. - panoramio",
+      "author": "olekinderhook",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.25,
+        "width": 1.0,
+        "height": 0.533
+      }
+    },
+    "q5": {
+      "same_as": "vocab.surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_wood"
+    },
+    "vocab.travel": {
+      "same_as": "learn.explore.explore_air"
+    },
+    "vocab.solid": {
+      "same_as": "learn.explore.explore_solid",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "vocab.rumble": {
+      "same_as": "learn.explore.explore_ground"
+    },
+    "vocab.woodpecker": {
+      "same_as": "learn.explore.explore_wood"
+    },
+    "reward.golden_mole_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grant%27s_golden_mole_(Eremitalpa_granti)_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Grant%27s_golden_mole_%28Eremitalpa_granti%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grant's golden mole (Eremitalpa granti) 1",
+      "author": "no rights reserved",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  }
+}
