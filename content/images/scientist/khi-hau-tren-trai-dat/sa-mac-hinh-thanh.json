@@ -1,0 +1,343 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain clouds blowing in from the sea over land",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "Sunlight reaching a globe with white, icy poles",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p1": {
+      "composed": {
+        "file": "content/images/composed/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.learn.read.read_p1.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Erg_Chebbi_(4804565176).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Erg_Chebbi_%284804565176%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Erg Chebbi (4804565176)",
+            "author": "Mike Prince from Bangalore, India",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Bull_Pass_-_Antarctica.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bull_Pass_-_Antarctica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Bull Pass - Antarctica",
+            "author": "NSF/Josh Landis, employee 1999-2001",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:Bull_Pass_-_Antarctica.jpg"
+          }
+        ]
+      },
+      "title": "Hot sand dunes above, a bare, icy valley below",
+      "note": "SK-105 (designer 2, 03/12 lượt 7): hình ghép trên dưới, cùng chiều ngang: đồi cát Erg Chebbi (Xa-ha-ra, Ma-rốc, CC BY 2.0, Mike Prince) và đèo Bull Pass, thung lũng khô McMurdo (châu Nam Cực, NSF, phạm vi công cộng). Đã mở hai trang gốc. Không người, không lạc đà, không lều."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain on one side of a mountain, dry land beyond",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Desert dunes with a thin layer of snow",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs); brief [ảnh] nhưng không tìm được ảnh Gô-bi mùa đông CC0/CC BY trên mặt đất (Commons chỉ có ảnh vệ tinh MODIS; Openverse/Flickr không có ảnh tuyết), nên vẽ giấy cắt cùng cảnh: đồi cát, tuyết mỏng loang lổ, núi thấp xa; xem Thảo luận → content-editor."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A globe with a rainy middle and two dry belts",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_view_of_Antarctica%E2%80%99s_ice_sheet_and_mountains.jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/A_view_of_Antarctica%E2%80%99s_ice_sheet_and_mountains.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A view of Antarctica’s ice sheet and mountains",
+      "author": "NASA/Christy Hansen",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:A_view_of_Antarctica%E2%80%99s_ice_sheet_and_mountains.jpeg",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.711
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, phạm vi công cộng (NASA). Mặt băng Nam Cực trải tới chân trời, trời xanh; ảnh chụp từ máy bay, giữ dải băng phẳng và chân trời, cắt khoảng 1,875:1 để vừa cả khung đoạn đọc 3:2 lẫn khung câu hỏi mở 5:2 (dùng lại ở open_response; designer 2 04/12). Không người, không trạm. Khác ảnh thung lũng khô ở đoạn một."
+    },
+    "learn.read.read_think_dry": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.learn.read.read_think_dry.jpg",
+        "method": "drawn"
+      },
+      "title": "Thin, pale wind over dry land and a clear sky",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_wet": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.learn.read.read_think_wet.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick grey clouds raining over the land",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_salty": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.learn.read.read_think_salty.jpg",
+        "method": "drawn"
+      },
+      "title": "Wind carrying tiny white specks of sea spray",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_rain": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.arrange.arrange_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey clouds raining on the mountain's sea side",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_desert": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.arrange.arrange_desert.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry, sandy land behind the mountain",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_wind": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.arrange.arrange_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick, pale wind moving from the sea to the mountain",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_sink": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.arrange.arrange_sink.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin, pale wind sliding down the dry side",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_rise": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.arrange.arrange_rise.jpg",
+        "method": "drawn"
+      },
+      "title": "Pale wind climbing up the mountainside",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q1": {
+      "same_as": "arrange.arrange_desert"
+    },
+    "q1.q1_rain_shadow": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q1.q1_glacier": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q1.q1_glacier.jpg",
+        "method": "drawn"
+      },
+      "title": "A river of ice between grey mountains",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q1.q1_valley": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q1.q1_valley.jpg",
+        "method": "drawn"
+      },
+      "title": "A green valley with a stream between hills",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q1.q1_canyon": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q1.q1_canyon.jpg",
+        "method": "drawn"
+      },
+      "title": "A deep, red canyon with a thin river below",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q3": {
+      "same_as": "learn.read.read_think_dry"
+    },
+    "q3.q3_mountains": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q3.q3_mountains.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain clouds piled up against a tall mountain",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q3.q3_inland": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q3.q3_inland.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide brown plain with the sea far away",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q3.q3_equator": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q3.q3_equator.jpg",
+        "method": "drawn"
+      },
+      "title": "The middle band of a globe under rain clouds",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q3.q3_trees": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q3.q3_trees.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick forest of tall green trees",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q3.q3_sea_wind": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q3.q3_sea_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick wind carrying clouds onto flat land",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q4.q4_trip": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q4.q4_trip.jpg",
+        "method": "drawn"
+      },
+      "title": "A wind growing thinner as it crosses the land",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_sun": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q4.q4_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A huge Sun hanging close above a dune",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_sand": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q4.q4_sand.jpg",
+        "method": "drawn"
+      },
+      "title": "A cloud sinking into a sandy hill",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_always_hot": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q4.q4_always_hot.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange dunes shimmering under a fierce Sun",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "An island with tall mountains and wind from one side",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_west": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q5.q5_west.jpg",
+        "method": "drawn"
+      },
+      "title": "A star on the low land left of the mountains",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_east": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q5.q5_east.jpg",
+        "method": "drawn"
+      },
+      "title": "A star on the coast where the wind arrives",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_east_slope": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q5.q5_east_slope.jpg",
+        "method": "drawn"
+      },
+      "title": "A star on the mountain slope facing the wind",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Three stars spread across the whole island",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sossusvlei_Dunes_Namib.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Sossusvlei_Dunes_Namib.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sossusvlei Dunes Namib",
+      "author": "Vicartb",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC0. Đồi cát cam Sossusvlei (Na-míp) dưới trời xanh không mây, không người, không xe; khác ảnh Xa-ha-ra ở đoạn một."
+    },
+    "open_response.open": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.arid": {
+      "same_as": "q6"
+    },
+    "vocab.rain_shadow": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.inland": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.polar_desert": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.atacama": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Licancabur_and_Jurique_(alma-hh-12).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Licancabur_and_Jurique_%28alma-hh-12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Licancabur and Jurique (alma-hh-12)",
+      "author": "ALMA (ESO/NAOJ/NRAO)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 4.0 (ALMA/ESO). Đất đá nâu đỏ trơ trụi của A-ta-ca-ma, núi lửa Licancabur ở xa, trời xanh; không người, không xe, không đài thiên văn. Cắt vuông giữa."
+    }
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "images": {
+    "w1": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "04c445e2-4786-485f-816d-2b44f2b85fb2",
+      "source_url": "https://www.flickr.com/photos/26344495@N05/51366791351",
+      "file_url": "https://live.staticflickr.com/65535/51366791351_4f40fb022d_b.jpg",
+      "title": "Dark clouds gathering over a field with vehicle tire tracks",
+      "author": "Ivan Radic",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Cánh đồng xanh dưới mây mưa xám đen kéo tới; không người, không xe (chỉ vệt bánh xe mờ trên ruộng). Lệch brief: đồng ôn đới, không phải nhiệt đới."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p1"
+    },
+    "w2.w2_air": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.w2.w2_air.jpg",
+        "method": "drawn"
+      },
+      "title": "Ribbons of moving air sweeping over a hill",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "w2.w2_trees": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.w2.w2_trees.jpg",
+        "method": "drawn"
+      },
+      "title": "A big tree with its branches spread wide",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "w2.w2_clouds": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.w2.w2_clouds.jpg",
+        "method": "drawn"
+      },
+      "title": "Two clouds touching in the sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "w2.w2_sun": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.w2.w2_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "Sunbeams shining down on a hill",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "learn.read.read_p1": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "9736ebfb-d07c-48c4-a488-dc3fb9564cb1",
+      "source_url": "https://stocksnap.io/photo/landscape-storm-SCM67FL3DY",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/SCM67FL3DY.jpg",
+      "title": "Landscape Storm",
+      "author": "Matthew Smith",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC0 1.0. Đồng cỏ vàng còn nắng phía trước, mây giông xám đen phía sau; không người, nhà, xe, chữ."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Many days of weather squares turned into twelve typical months",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Up_in_the_clouds_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Up_in_the_clouds_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Up in the clouds - panoramio",
+      "author": "Edgar Torres",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 0.75,
+        "height": 0.75
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0. Mây mù trắng phủ đồi rừng mưa nhiệt đới El Yunque (Puerto Rico); crop bỏ cột ăng-ten ở mép phải. Không thấy hạt mưa rơi."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A graph with twelve orange bars and twelve blue bars",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Ice, desert and rainforest side by side",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "learn.read.read_think_weather": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.learn.read.read_think_weather.jpg",
+        "method": "drawn"
+      },
+      "title": "A palm tree with one small rain cloud passing",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "learn.read.read_think_climate": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.learn.read.read_think_climate.jpg",
+        "method": "drawn"
+      },
+      "title": "The same palm tree buried in thick snow",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "arrange.arrange_shower": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.arrange.arrange_shower.jpg",
+        "method": "drawn"
+      },
+      "title": "One small cloud with a few raindrops",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "arrange.arrange_today": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.arrange.arrange_today.jpg",
+        "method": "drawn"
+      },
+      "title": "One sky square, sunny then cloudy",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "arrange.arrange_week": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.arrange.arrange_week.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of seven small sky squares",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "arrange.arrange_season": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.arrange.arrange_season.jpg",
+        "method": "drawn"
+      },
+      "title": "A block of mostly rainy sky squares",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "arrange.arrange_climate": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.arrange.arrange_climate.jpg",
+        "method": "drawn"
+      },
+      "title": "A huge grid of tiny sky squares in a pattern",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_average": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q2.q2_average.jpg",
+        "method": "drawn"
+      },
+      "title": "Uneven bars with one strip across the middle",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q2.q2_rainfall": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q2.q2_rainfall.jpg",
+        "method": "drawn"
+      },
+      "title": "A cloud raining into a round puddle",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q2.q2_storm": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q2.q2_storm.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark storm cloud with a yellow lightning bolt",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q2.q2_sunrise": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q2.q2_sunrise.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun rising over distant hills",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q3.q3_measure": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q3.q3_measure.jpg",
+        "method": "drawn"
+      },
+      "title": "One sky square beside an open notebook",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q3.q3_years": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q3.q3_years.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall stack of notebooks",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q3.q3_average": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q3.q3_average.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of twelve typical sky squares",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q3.q3_graph": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q3.q3_graph.jpg",
+        "method": "drawn"
+      },
+      "title": "A small graph of orange and blue bars",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q4.q4_singapore": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q4.q4_singapore.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange bars all tall and even",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q4.q4_moscow": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q4.q4_moscow.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange bars very short at both ends",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q4.q4_rome": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q4.q4_rome.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange bars rising high in the middle months",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q4.q4_london": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q4.q4_london.jpg",
+        "method": "drawn"
+      },
+      "title": "Short orange bars with a gentle hump",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q5": {
+      "same_as": "arrange.arrange_week"
+    },
+    "q5.q5_notenough": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q5.q5_notenough.jpg",
+        "method": "drawn"
+      },
+      "title": "Seven rainy squares beside a big, empty grid",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q5.q5_wet": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q5.q5_wet.jpg",
+        "method": "drawn"
+      },
+      "title": "A big grid full of rainy squares",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q5.q5_month": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q5.q5_month.jpg",
+        "method": "drawn"
+      },
+      "title": "Many rows, each with rain in the same spot",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q5.q5_nextweek": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.q5.q5_nextweek.jpg",
+        "method": "drawn"
+      },
+      "title": "Two rows of seven rainy squares",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snow_on_windmill_palm_Vancouver_Canada_November_2005.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Snow_on_windmill_palm_Vancouver_Canada_November_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Snow on windmill palm Vancouver Canada November 2005",
+      "author": "Thomas Quine",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Tuyết đọng trên tàu lá cọ sau đợt tuyết hiếm (Vancouver); không người, không chữ."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "One sky square next to a giant grid of squares",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai1.mjs"
+    },
+    "vocab.climate": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.average": {
+      "same_as": "q2.q2_average"
+    },
+    "vocab.rainfall": {
+      "same_as": "q2.q2_rainfall"
+    },
+    "vocab.climate_graph": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.antarctic_plateau": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plateau-surface.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Plateau-surface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Plateau-surface",
+      "author": "Stephen Bannister",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 0.4,
+        "height": 0.6
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.5. Mặt tuyết phẳng của cao nguyên Nam Cực tới chân trời; crop vuông bên trái, bỏ xe kéo."
+    }
+  }
+}

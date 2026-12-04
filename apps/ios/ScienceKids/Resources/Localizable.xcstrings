@@ -1447,6 +1447,24 @@
         }
       }
     },
+    "collectible.set.new_life" : {
+      "comment" : "Name of the collectible set new_life (Scientist #5 Vòng đời và sinh sản, SK-106).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New life cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ sự sống mới"
+          }
+        }
+      }
+    },
     "collectible.set.ocean" : {
       "comment" : "Name of the collectible set ocean (Discoverer #8 Đại dương, SK-066).",
       "extractionState" : "manual",

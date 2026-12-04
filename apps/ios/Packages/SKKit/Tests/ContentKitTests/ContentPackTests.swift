@@ -97,9 +97,9 @@ import Testing
         #expect(opened.library.topic(id: scientist1.id)?.lessons.count == 8, "Scientist #1: 8 lessons (SK-102)")
         let plants = try #require(opened.manifest.topics.first { $0.slug == "cay-song-the-nao" }, "SK-095 topic in the pack")
         #expect(opened.library.topic(id: plants.id)?.lessons.count == 9, "Discoverer #11: 9 lessons (SK-095)")
-        // Lượt 7 (03/12) pack `4bf4fcdeb163`: 27 topics, 189 lessons (a floor, the pack grows).
-        #expect(opened.manifest.topics.count >= 27, "at least 27 topics in the pack")
-        #expect(decoded >= 189, "at least 189 lessons decoded")
+        // Lượt 7 tiếp (04/12) pack `330c8d3d4f14`: 29 topics, 202 lessons (a floor, the pack grows).
+        #expect(opened.manifest.topics.count >= 29, "at least 29 topics in the pack")
+        #expect(decoded >= 202, "at least 202 lessons decoded")
         let scientist2 = try #require(opened.manifest.topics.first { $0.slug == "cac-vi-sao-va-vu-tru" }, "SK-103 topic in the pack")
         #expect(opened.library.topic(id: scientist2.id)?.lessons.count == 8, "Scientist #2: 8 lessons (SK-103)")
         let light = try #require(opened.manifest.topics.first { $0.slug == "anh-sang-bong-va-cau-vong" }, "SK-096 topic in the pack")
@@ -108,6 +108,10 @@ import Testing
         #expect(opened.library.topic(id: scientist3.id)?.lessons.count == 7, "Scientist #3: 7 lessons (SK-104)")
         let sound = try #require(opened.manifest.topics.first { $0.slug == "am-thanh-quanh-ta" }, "SK-097 topic in the pack")
         #expect(opened.library.topic(id: sound.id)?.lessons.count == 7, "Discoverer #13: 7 lessons (SK-097)")
+        let scientist4 = try #require(opened.manifest.topics.first { $0.slug == "khi-hau-tren-trai-dat" }, "SK-105 topic in the pack")
+        #expect(opened.library.topic(id: scientist4.id)?.lessons.count == 7, "Scientist #4: 7 lessons (SK-105)")
+        let nature = try #require(opened.manifest.topics.first { $0.slug == "bao-ve-thien-nhien" }, "SK-098 topic in the pack")
+        #expect(opened.library.topic(id: nature.id)?.lessons.count == 6, "Discoverer #14: 6 lessons (SK-098)")
     }
 
     static func expectOpens(_ root: URL, _ sample: Sample) async throws {

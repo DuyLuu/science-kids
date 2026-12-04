@@ -1,0 +1,401 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "read_p3",
+      "lesson": "khi-hau-tren-trai-dat/dong-hai-luu"
+    },
+    "w2": {
+      "same_as": "arrange_rain",
+      "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
+    },
+    "w2.w2_rain_shadow": {
+      "same_as": "arrange_desert",
+      "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
+    },
+    "w2.w2_glacier": {
+      "same_as": "q1_glacier",
+      "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
+    },
+    "w2.w2_valley": {
+      "same_as": "q1_valley",
+      "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
+    },
+    "w2.w2_canyon": {
+      "same_as": "q1_canyon",
+      "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
+    },
+    "w3": {
+      "same_as": "arrange_today",
+      "lesson": "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "Sun and rain over plants, with animals that need them",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Forest_dominated_by_Gilbertiodendron_dewevrei_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Forest_dominated_by_Gilbertiodendron_dewevrei_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Forest dominated by Gilbertiodendron dewevrei 02",
+      "author": "Xander van der Burgt",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0. Bên trong rừng mưa gần Isiro (lưu vực Công-gô, CHDC Công-gô): thân cây to, nhiều tầng lá, ánh sáng lọt tán; không người, không đường. Khác ảnh rừng mưa bài 1, thẻ amazon_rainforest, q2_rainforest. Cắt 3:2."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tundra_in_bloom.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Tundra_in_bloom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tundra in bloom",
+      "author": "U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tundra_in_bloom.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.89
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, phạm vi công cộng (USFWS). Lãnh nguyên A-lát-xca mùa hè: cây lùn, rêu, hoa thấp, không cây gỗ, núi xa, trời rộng. Không người, không con vật. Cắt 3:2."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A mountain with grassland, cloud forest, bushes, rock and ice",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p5": {
+      "composed": {
+        "file": "content/images/composed/khi-hau-tren-trai-dat/khi-hau-va-su-song.learn.read.read_p5.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Organ_Pipe_Cactus_National_Monument_ORPI2070.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Organ_Pipe_Cactus_National_Monument_ORPI2070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Organ Pipe Cactus National Monument ORPI2070",
+            "author": "National Park Service Digital Image Archives",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:Organ_Pipe_Cactus_National_Monument_ORPI2070.jpg"
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Euphorbia_candelabrum_(1).JPG",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Euphorbia_candelabrum_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Euphorbia candelabrum (1)",
+            "author": "Philipp Weigell",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0"
+          }
+        ]
+      },
+      "title": "An American cactus above a look-alike African plant",
+      "note": "SK-105 (designer 2, 03/12 lượt 7): hình ghép hai ảnh đặt CẠNH NHAU (trái: xương rồng ống đàn, Organ Pipe Cactus NM, Arizona, NPS, phạm vi công cộng; phải: đại kích thân cột Euphorbia candelabrum, Serengeti, Tan-da-ni-a, CC BY 3.0, Philipp Weigell). Đã mở hai trang gốc. Hai cây thân cột cao nên xếp cạnh nhau thay vì trên dưới (lệch brief, ghi → content-editor). Cắt bỏ khung phim đen của ảnh NPS và mép trái ảnh đại kích."
+    },
+    "learn.read.read_think_colder": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.learn.read.read_think_colder.jpg",
+        "method": "drawn"
+      },
+      "title": "A slope turning green to grey, snow on top",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_hotter": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.learn.read.read_think_hotter.jpg",
+        "method": "drawn"
+      },
+      "title": "A slope turning orange, the top glowing hot",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A mountain the same green from bottom to top",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_cloud": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.arrange.arrange_cloud.jpg",
+        "method": "drawn"
+      },
+      "title": "Mossy green trees wrapped in white cloud",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_ice": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.arrange.arrange_ice.jpg",
+        "method": "drawn"
+      },
+      "title": "A white, icy summit under a dark blue sky",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_grass": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.arrange.arrange_grass.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry golden grass and flat-topped trees in sunshine",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_rock": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.arrange.arrange_rock.jpg",
+        "method": "drawn"
+      },
+      "title": "Bare grey rock above the clouds, with tiny tufts",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_bushes": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.arrange.arrange_bushes.jpg",
+        "method": "drawn"
+      },
+      "title": "Low bushes and tall, candle-shaped plants in mist",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall mountain split into five pale bands",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "same_as": "learn.read.read_think_colder"
+    },
+    "q2.q2_tundra": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_savanna": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Serengeti_-_plains.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Serengeti_-_plains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Serengeti - plains",
+      "author": "tommorphy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Đồng cỏ Serengeti mùa khô, cây keo tán dẹt, trời xanh; không người, không xe, không con vật làm chủ thể. Khác ảnh Masai Mara của Explorer. Cắt vuông."
+    },
+    "q2.q2_rainforest": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1336_Rainforest_Canopy.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/CSIRO_ScienceImage_1336_Rainforest_Canopy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 1336 Rainforest Canopy",
+      "author": "Robert Kerton, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.16,
+        "top": 0,
+        "width": 0.678,
+        "height": 1
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0 (CSIRO). Tán rừng mưa xanh rậm nhìn từ trên cao; khác ảnh bên trong rừng read_p2, khác ảnh rừng mưa bài 1 và thẻ amazon_rainforest. Cắt vuông."
+    },
+    "q2.q2_cloud_forest": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lascar_Exuberant_vegetation_(Montane_rainforests_biome)_(4460864208).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Lascar_Exuberant_vegetation_%28Montane_rainforests_biome%29_%284460864208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lascar Exuberant vegetation (Montane rainforests biome) (4460864208)",
+      "author": "Jorge Láscar from Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.664,
+        "height": 1
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Rừng mây mù trên núi: thân cây phủ rêu, dương xỉ, ánh sáng mờ sương; không người, không cầu, không đường. Cắt vuông."
+    },
+    "q3": {
+      "same_as": "arrange.arrange_grass"
+    },
+    "q3.q3_climate": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q3.q3_climate.jpg",
+        "method": "drawn"
+      },
+      "title": "Bare ground under the Sun and a rain cloud",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q3.q3_plants": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q3.q3_plants.jpg",
+        "method": "drawn"
+      },
+      "title": "Green grass and bushes covering the ground",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q3.q3_grazers": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q3.q3_grazers.jpg",
+        "method": "drawn"
+      },
+      "title": "Two antelopes grazing on the grass",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q3.q3_hunters": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q3.q3_hunters.jpg",
+        "method": "drawn"
+      },
+      "title": "A big cat watching the antelopes from the grass",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q4.q4_change": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q4.q4_change.jpg",
+        "method": "drawn"
+      },
+      "title": "A small mountain with different plants in each band",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_warmer": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q4.q4_warmer.jpg",
+        "method": "drawn"
+      },
+      "title": "A mountain top glowing warm orange",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_same": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q4.q4_same.jpg",
+        "method": "drawn"
+      },
+      "title": "One kind of tree covering the whole mountain",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_forest_top": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q4.q4_forest_top.jpg",
+        "method": "drawn"
+      },
+      "title": "Green jungle trees sitting on a snowy peak",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_top_rain": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q4.q4_top_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey rain cloud pouring onto the summit",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunny coast with a cold band of sea offshore",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_desert": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q5.q5_desert.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry sand with a few small bushes by the sea",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_rainforest": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q5.q5_rainforest.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick green forest right down to the sea",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_conifer": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q5.q5_conifer.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark, pointed pine trees along the coast",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_tundra": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q5.q5_tundra.jpg",
+        "method": "drawn"
+      },
+      "title": "Low moss and patches of snow by the sea",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q6": {
+      "same_as": "learn.read.read_p2"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Four places: wet forest, dry dunes, tundra and ice",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "vocab.biome": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.conifer": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snowy_boreal_forest_(53dac929-d078-4ffb-ade4-c9e49d895128).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Snowy_boreal_forest_%2853dac929-d078-4ffb-ade4-c9e49d895128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Boreal Forest",
+      "author": "NPS Photo / Tim Rains",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Snowy_boreal_forest_(53dac929-d078-4ffb-ade4-c9e49d895128).jpg",
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, phạm vi công cộng (NPS / Tim Rains, A-lát-xca). Rừng vân sam phủ tuyết dày; không người, không đường, không nhà."
+    },
+    "vocab.tundra": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.cloud_forest": {
+      "same_as": "arrange.arrange_cloud"
+    },
+    "reward.fog_beetle": {
+      "source": "Openverse/iNaturalist",
+      "openverse_id": "bbd7a3b7-e94d-4b2a-9d05-5457e9d8c471",
+      "source_url": "https://www.inaturalist.org/photos/348082923",
+      "file_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348082923/original.jpg",
+      "title": "Onymacris unguicularis unguicularis",
+      "author": "Elias Freyhof",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.02,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã kiểm 03/12 qua API iNaturalist (quan sát 197605691, research grade, Erongo, Na-míp): CC BY 4.0, Elias Freyhof. Đúng loài Onymacris unguicularis trên cát Na-míp; không tay, không người. Không có ảnh hợp lệ cảnh chúc đầu hứng sương, nên dùng ảnh con bọ trên cát. Cắt vuông quanh con bọ."
+    }
+  }
+}

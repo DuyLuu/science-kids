@@ -2667,7 +2667,8 @@
               "oak_lessons": [
                 "mammal-life-cycles"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "989c3996-66ed-4b8c-ade7-e08e605383f1"
             },
             {
               "number": 2,
@@ -2679,7 +2680,8 @@
                 "bird-life-cycles",
                 "comparing-the-life-cycles-of-mammals-and-birds"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "835bde0e-f186-4f11-9b15-ce2b7bcb6274"
             },
             {
               "number": 3,
@@ -2692,7 +2694,8 @@
                 "insect-life-cycles",
                 "comparing-the-life-cycles-of-amphibians-and-insects"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "e9269938-5b72-4298-aa1f-22d1a7f535bb"
             },
             {
               "number": 4,
@@ -2703,20 +2706,22 @@
               "oak_lessons": [
                 "animal-gestation-periods"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "35df83b7-5f23-4625-a11a-153ec52bf436"
             },
             {
               "number": 5,
               "title": {
                 "en": "Seeds or cuttings: two ways plants reproduce",
-                "vi": "Cây sinh sản bằng hoa, hạt và cành"
+                "vi": "Hạt hay cành: hai cách cây sinh sản"
               },
               "oak_lessons": [
                 "parts-of-a-flowering-plant-and-what-they-do",
                 "asexual-reproduction-in-plants",
                 "plant-life-cycles"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "287b0118-b1ab-4731-b0d7-a0945e40de68"
             },
             {
               "number": 6,
@@ -2727,7 +2732,8 @@
               "oak_lessons": [
                 "conservation-of-plants-using-seed-banks-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "e2522f79-bf74-4be9-b1e0-d6e84cd319d3"
             },
             {
               "number": 7,
@@ -2737,7 +2743,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "5488422d-f984-40a2-b660-1b1dfd8de821"
             },
             {
               "number": 8,
@@ -2749,7 +2756,8 @@
                 "endangered-animals-and-life-cycles-non-statutory",
                 "more-about-endangered-animals-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "8ed8b08c-4aaf-4654-9309-caceda5001e2"
             }
           ],
           "topic_id": "fb3d01bd-2bb7-4da9-92ca-f12e83885bf7"

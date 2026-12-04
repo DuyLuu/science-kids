@@ -107,7 +107,7 @@ explanation_wrong.vi: Đứt gãy là vết nứt trên vỏ Trái Đất, nơi 
 correct: true
 label.en: A crack where rocks move
 label.vi: Vết nứt nơi đá dịch chuyển
-image.brief: [ảnh] Cùng ảnh `read_p1` của bài `trai-dat-chuyen-dong/dut-gay-va-dong-dat` (mẫu đá phiến bùn có lớp lệch qua đứt gãy nhỏ, James St. John, CC BY 2.0), cắt dọc 4:5 thành mục ảnh riêng, giữ credit (ảnh gốc 2:1 đặt vào thẻ lựa chọn 4:5 lệch khung quá ngưỡng).
+image.brief: [ảnh] Cùng ảnh `read_p1` của bài `trai-dat-chuyen-dong/dut-gay-va-dong-dat` (mẫu đá phiến bùn có lớp lệch qua đứt gãy nhỏ, James St. John, CC BY 2.0), cắt dọc 4:5 thành mục ảnh riêng, giữ credit (ảnh gốc 2:1 đặt vào thẻ lựa chọn 4:5 lệch khung quá ngưỡng). Từ khoá tìm ảnh (EN): mudstone small fault offset layers
 image.alt.en: Rock layers broken and shifted along a crack
 image.alt.vi: Các lớp đá bị đứt và lệch nhau dọc một vết nứt
 

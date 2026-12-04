@@ -1,0 +1,413 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p3",
+      "lesson": "khi-hau-tren-trai-dat/vi-sao-xich-dao-nong"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "w2.w2_rain": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.w2.w2_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "A graph with its blue bars standing out",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "w2.w2_warm": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.w2.w2_warm.jpg",
+        "method": "drawn"
+      },
+      "title": "A graph with its orange bars standing out",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "w2.w2_wind": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.w2.w2_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Ribbons of wind sweeping across",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "w2.w2_sunny": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.w2.w2_sunny.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of sunny sky squares",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A globe striped with five coloured climate bands",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acacia_Kenya_Savannah.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Acacia_Kenya_Savannah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Acacia Kenya Savannah",
+      "author": "Kev Moses",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Xa-van Kenya: cỏ, cây keo tán bằng, đồi xanh; không người, không con vật. Lệch brief: không thấy mây mưa."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Five landscapes in a row, from rainforest to ice",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Three climate graphs: rainforest, desert and polar",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cotopaxi_Volcano_(236671257).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Cotopaxi_Volcano_%28236671257%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cotopaxi Volcano",
+      "author": "Eduardo Morillo",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.85,
+        "height": 0.85
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0. Núi lửa Cô-tô-pa-xi phủ tuyết (Ê-cu-a-đo), trời xanh; crop bỏ chữ ký tác giả góc dưới phải. Chân núi là đồng khô, không xanh."
+    },
+    "learn.read.read_think_snow": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.learn.read.read_think_snow.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall mountain with a snowy top",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "learn.read.read_think_forest": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.learn.read.read_think_forest.jpg",
+        "method": "drawn"
+      },
+      "title": "The same mountain covered in rainforest to the top",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "learn.read.read_think_sand": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.learn.read.read_think_sand.jpg",
+        "method": "drawn"
+      },
+      "title": "The same mountain with sand on top",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "arrange.arrange_polar": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.arrange.arrange_polar.jpg",
+        "method": "drawn"
+      },
+      "title": "White ice and a floating iceberg",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "arrange.arrange_cold": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.arrange.arrange_cold.jpg",
+        "method": "drawn"
+      },
+      "title": "Snowy pine forest under a grey sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "arrange.arrange_temperate": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.arrange.arrange_temperate.jpg",
+        "method": "drawn"
+      },
+      "title": "Green meadow with broad-leaved trees",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "arrange.arrange_dry": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.arrange.arrange_dry.jpg",
+        "method": "drawn"
+      },
+      "title": "Sand dunes with a few dry bushes",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "arrange.arrange_tropical": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.arrange.arrange_tropical.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick green rainforest in the rain",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Half a globe split into five pale bands",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q1.q1_tropical": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.q1.q1_tropical.jpg",
+        "method": "drawn"
+      },
+      "title": "A globe with its middle band lit up",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "q1.q1_temperate": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.q1.q1_temperate.jpg",
+        "method": "drawn"
+      },
+      "title": "A globe with two middle-latitude bands lit up",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "q1.q1_polar": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.q1.q1_polar.jpg",
+        "method": "drawn"
+      },
+      "title": "A globe with its top and bottom caps lit up",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "q1.q1_dry": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.q1.q1_dry.jpg",
+        "method": "drawn"
+      },
+      "title": "A globe with two sandy bands lit up",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_temperate"
+    },
+    "q2.q2_summer": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wildflower_Meadow_(6997737191).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Wildflower_Meadow_%286997737191%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wildflower Meadow (6997737191)",
+      "author": "Mount Rainier National Park from Ashford, WA, United States",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Wildflower_Meadow_(6997737191).jpg",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. NPS Mount Rainier: đồng hoa dại mùa hè, trời xanh; crop 4:5."
+    },
+    "q2.q2_frost": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frost_on_Dead_Grass_(50673046356).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Frost_on_Dead_Grass_%2850673046356%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frost on Dead Grass (50673046356)",
+      "author": "U. S. Fish and Wildlife Service - Northeast Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frost_on_Dead_Grass_(50673046356).jpg",
+      "crop": {
+        "left": 0.214,
+        "top": 0,
+        "width": 0.572,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. USFWS: cận cảnh sương giá trên cỏ; crop 4:5."
+    },
+    "q2.q2_autumn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_leaf_blanket_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Autumn_leaf_blanket_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Autumn leaf blanket (Unsplash)",
+      "author": "vision webagency vision",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.234,
+        "top": 0,
+        "width": 0.5316,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Thảm lá thu vàng cam; crop 4:5."
+    },
+    "q2.q2_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Greenland_Ice_Sheet.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Greenland_Ice_Sheet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Greenland Ice Sheet",
+      "author": "Jeremy Harbeck, NASA, 2024",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.275,
+        "top": 0,
+        "width": 0.45,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0. NASA (Jeremy Harbeck): tấm băng Grin-len trắng tới chân trời; crop 4:5."
+    },
+    "q2.q2_hot": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koh Mak (island), Thailand, Palm trees on the beach",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.4,
+        "top": 0.3,
+        "width": 0.3733,
+        "height": 0.7
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Hàng dừa trên bãi cát nắng; crop 4:5 tránh người ở mép phải và vật đỏ ở mép trái."
+    },
+    "q3": {
+      "same_as": "arrange.arrange_cold"
+    },
+    "q3.q3_cold": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snowy_forest_in_Denali_(db863b5b-ac90-45bb-90bb-2f600d864b48).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Snowy_forest_in_Denali_%28db863b5b-ac90-45bb-90bb-2f600d864b48%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Snowy forest in Denali",
+      "author": "NPS Photo / Tim Rains",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Snowy_forest_in_Denali_(db863b5b-ac90-45bb-90bb-2f600d864b48).jpg",
+      "crop": {
+        "left": 0.366,
+        "top": 0,
+        "width": 0.268,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Rừng thông phủ tuyết dày (Denali); crop 4:5 như mục gốc."
+    },
+    "q3.q3_polar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Icebergs._Southern_Ocean_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Icebergs._Southern_Ocean_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Icebergs. Southern Ocean - Flickr - NOAA Photo Library",
+      "author": "Lieutenant Elizabeth Crapo, NOAA Corps.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Icebergs._Southern_Ocean_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.532,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Băng trôi trên biển cực; crop 4:5."
+    },
+    "q3.q3_temperate": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nationalpark_S%C3%A4chsische_Schweiz_Lindigtstra%C3%9Fe_lub_2024-07-22_img05.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Nationalpark_S%C3%A4chsische_Schweiz_Lindigtstra%C3%9Fe_lub_2024-07-22_img05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nationalpark Sächsische Schweiz Lindigtstraße lub 2024-07-22 img05",
+      "author": "Lukas Beck",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 4.0. Rừng lá rộng xanh mùa hè (Đức); crop 4:5."
+    },
+    "q3.q3_tropical": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_rainforest_manaus_APA_Margem_Esquerda_do_Rio_Negro_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Amazon_rainforest_manaus_APA_Margem_Esquerda_do_Rio_Negro_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Amazon rainforest manaus APA Margem Esquerda do Rio Negro - panoramio",
+      "author": "James Martins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.533,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Sông chảy giữa rừng A-ma-dôn rậm nhìn từ trên cao, nắng; crop 4:5 bên trái (khúc sông). Khác ảnh thẻ thưởng bài 2."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A climate graph with orange and blue bars",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q5.q5_polar": {
+      "same_as": "arrange.arrange_polar"
+    },
+    "q5.q5_dry": {
+      "same_as": "arrange.arrange_dry"
+    },
+    "q5.q5_temperate": {
+      "same_as": "arrange.arrange_temperate"
+    },
+    "q5.q5_tropical": {
+      "same_as": "arrange.arrange_tropical"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p5"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/cac-doi-khi-hau.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped globe lit by parallel sunbeams",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai3.mjs"
+    },
+    "vocab.climate_zone": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.tropical": {
+      "same_as": "q1.q1_tropical"
+    },
+    "vocab.temperate": {
+      "same_as": "q1.q1_temperate"
+    },
+    "vocab.altitude": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.kilimanjaro": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "0531fbf7-bdaf-4180-bf6a-8421d9ae1f2b",
+      "source_url": "https://www.flickr.com/photos/150102727@N06/54133247451",
+      "file_url": "https://live.staticflickr.com/65535/54133247451_dbe16feb09_b.jpg",
+      "title": "Amboseli National Park, Kenya",
+      "author": "Ninara31",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Ki-li-man-gia-rô đỉnh tuyết trên đồng cỏ khô Amboseli; crop vuông; hai con đà điểu nhỏ ở xa, không làm chủ thể."
+    }
+  }
+}

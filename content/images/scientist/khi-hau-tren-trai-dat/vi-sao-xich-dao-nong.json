@@ -1,0 +1,388 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A field in low evening sunlight with long shadows",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "w2.w2_usual": {
+      "same_as": "arrange.arrange_climate",
+      "lesson": "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau"
+    },
+    "w2.w2_now": {
+      "same_as": "arrange.arrange_today",
+      "lesson": "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau"
+    },
+    "w2.w2_storm": {
+      "same_as": "q2.q2_storm",
+      "lesson": "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau"
+    },
+    "w2.w2_tomorrow": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.w2.w2_tomorrow.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale sky square, like a day not yet here",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "Straight light makes a small bright patch; slanted light spreads",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Amazon_rainforest_manaus_APA_Margem_Esquerda_do_Rio_Negro_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Amazon_rainforest_manaus_APA_Margem_Esquerda_do_Rio_Negro_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Amazon rainforest manaus APA Margem Esquerda do Rio Negro - panoramio",
+      "author": "James Martins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0.3,
+        "width": 0.7,
+        "height": 0.7
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Tán rừng A-ma-dôn nhìn từ máy bay, trời nắng; crop 3:2 phần tán rừng dưới phải, bỏ khúc sông."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Parallel sunbeams hitting a round Earth, straight and slanted",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Low sunbeams spreading over ice and bouncing off",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "The same icy land in summer sun and winter dark",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "learn.read.read_think_hot": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.learn.read.read_think_hot.jpg",
+        "method": "drawn"
+      },
+      "title": "Green polar land under a high, blazing Sun",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "learn.read.read_think_cool": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.learn.read.read_think_cool.jpg",
+        "method": "drawn"
+      },
+      "title": "White ice with the Sun just above the horizon",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "arrange.arrange_slant": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.arrange.arrange_slant.jpg",
+        "method": "drawn"
+      },
+      "title": "A low Sun sending a long, thin sunbeam",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "arrange.arrange_air": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.arrange.arrange_air.jpg",
+        "method": "drawn"
+      },
+      "title": "The sunbeam crossing a thick layer of sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "arrange.arrange_spread": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.arrange.arrange_spread.jpg",
+        "method": "drawn"
+      },
+      "title": "A long, pale patch of light on ice",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "arrange.arrange_reflect": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.arrange.arrange_reflect.jpg",
+        "method": "drawn"
+      },
+      "title": "Light bouncing back up off shiny white ice",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "arrange.arrange_cold": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.arrange.arrange_cold.jpg",
+        "method": "drawn"
+      },
+      "title": "Frosty ice under a pale sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q1": {
+      "same_as": "arrange.arrange_cold"
+    },
+    "q1.q1_equator": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Daintree_Rainforest_4.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Daintree_Rainforest_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Daintree Rainforest 4",
+      "author": "Killerscene",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.03,
+        "width": 1,
+        "height": 0.9375
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Nắng xuyên tán rừng mưa nhiệt đới Daintree (Úc), chụp từ dưới lên; crop 4:5. Không thấy tia sáng rõ."
+    },
+    "q1.q1_northpole": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ice_Cruising_in_the_Arctic_(20284630265).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ice_Cruising_in_the_Arctic_%2820284630265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ice Cruising in the Arctic (20284630265)",
+      "author": "Gary Bembridge from London, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2333,
+        "top": 0,
+        "width": 0.5333,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Biển băng Bắc Cực, mảng băng trắng xen nước thẫm; crop 4:5, không tàu, không người."
+    },
+    "q1.q1_southpole": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ross_Ice_Shelf_1997.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ross_Ice_Shelf_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ross Ice Shelf 1997",
+      "author": "Michael Van Woert, NOAA NESDIS, ORA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ross_Ice_Shelf_1997.jpg",
+      "crop": {
+        "left": 0.24,
+        "top": 0,
+        "width": 0.5184,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. NOAA: vách băng Ross sát biển, trời xanh; crop 4:5."
+    },
+    "q1.q1_seasons": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "3292af8e-9ec8-4dd4-bc80-f5e5b9dd0161",
+      "source_url": "https://stocksnap.io/photo/autumn-mountain-Y1ZI6TURXN",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/Y1ZI6TURXN.jpg",
+      "title": "Autumn Mountain",
+      "author": "JJ Skys the Limit",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC0 1.0. Rừng lá rụng mùa thu cam vàng phủ sườn núi, trời xanh; crop 4:5."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_latitude": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q2.q2_latitude.jpg",
+        "method": "drawn"
+      },
+      "title": "A globe with rings running across it",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q2.q2_temperature": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q2.q2_temperature.jpg",
+        "method": "drawn"
+      },
+      "title": "A thermometer with its red line halfway up",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q2.q2_season": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q2.q2_season.jpg",
+        "method": "drawn"
+      },
+      "title": "One tree showing all four seasons",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q2.q2_noon": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q2.q2_noon.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun right above a tree with a short shadow",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q3.q3_low": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q3.q3_low.jpg",
+        "method": "drawn"
+      },
+      "title": "A low Sun just above the icy horizon",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q3.q3_snow": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q3.q3_snow.jpg",
+        "method": "drawn"
+      },
+      "title": "Close-up of bright, sparkling white snow",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q3.q3_nosun": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q3.q3_nosun.jpg",
+        "method": "drawn"
+      },
+      "title": "Icy land under a dark night sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q3.q3_space": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q3.q3_space.jpg",
+        "method": "drawn"
+      },
+      "title": "Ribbons of wind coming down from a starry sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q5": {
+      "same_as": "arrange.arrange_reflect"
+    },
+    "q5.q5_warmer": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q5.q5_warmer.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark ground with small puddles under a low Sun",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q5.q5_colder": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q5.q5_colder.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick ice piled even higher",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "White ice, just as it is now",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q5.q5_highsun": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.q5.q5_highsun.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark ground with the Sun high overhead",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Blue Marble",
+      "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. NASA Apollo 17 (The Blue Marble), bắc lên trên: thấy châu Phi, bán đảo Ả Rập, Nam Cực; không thấy Đông Nam Á, Biển Đông. Không chữ."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/vi-sao-xich-dao-nong.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A low Sun circling just above icy land",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai2.mjs"
+    },
+    "vocab.latitude": {
+      "same_as": "q2.q2_latitude"
+    },
+    "vocab.absorb": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "d0077b92-f6e1-40b8-aedc-3ccb73da0be0",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/52332711253",
+      "file_url": "https://live.staticflickr.com/65535/52332711253_9c1b162475_b.jpg",
+      "title": "Columnar-jointed trachybasalt (Postpile Flow, Upper Pleistocene, 82 ka; Devils Postpile National Monument, eastern California, USA) 22",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.083,
+        "top": 0,
+        "width": 0.833,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Vách và đống đá ba-dan sẫm dưới nắng gắt, trời xanh; crop 4:3, không người."
+    },
+    "vocab.midnight_sun": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mitternachtssonne_im_Adventfjord,_Spitzbergen_(Svalbard).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Mitternachtssonne_im_Adventfjord%2C_Spitzbergen_%28Svalbard%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mitternachtssonne im Adventfjord, Spitzbergen (Svalbard)",
+      "author": "Roland4123",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.055,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 4.0. Mặt Trời nửa đêm thấp trên vịnh băng Svalbard; crop 4:3."
+    },
+    "vocab.polar_night": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.amazon_rainforest": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AMAZON_RAINFOREST_RIVER_AND_JUNGLE_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/AMAZON_RAINFOREST_RIVER_AND_JUNGLE_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "AMAZON RAINFOREST RIVER AND JUNGLE - panoramio",
+      "author": "James Martins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.6665
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0. Sông uốn giữa rừng A-ma-dôn chụp từ máy bay; crop vuông bỏ cánh máy bay ở mép trên."
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p5",
+      "lesson": "khi-hau-tren-trai-dat/cac-doi-khi-hau"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p5"
+    },
+    "w2.w2_cloud": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.w2.w2_cloud.jpg",
+        "method": "drawn"
+      },
+      "title": "Faint vapour rising and gathering into a cloud",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "w2.w2_wind": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.w2.w2_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Ribbons of wind sweeping across the sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "w2.w2_hotter": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.w2.w2_hotter.jpg",
+        "method": "drawn"
+      },
+      "title": "A hot orange glow in the sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "w2.w2_gone": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.w2.w2_gone.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty, clear blue sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "learn.read.read_p1": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "cfafd423-caa0-4c49-940d-ad1354e73430",
+      "source_url": "https://www.flickr.com/photos/183939796@N07/50772162733",
+      "file_url": "https://live.staticflickr.com/65535/50772162733_a54cde3488_b.jpg",
+      "title": "Shelf cloud",
+      "author": "otrow_photography",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.02,
+        "top": 0.0,
+        "width": 0.83,
+        "height": 1.0
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Dải mây thềm đen kéo vào từ biển; giữ crop gốc."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Matala_beach_cliff_Crete_Greece.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Matala_beach_cliff_Crete_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A sunny summer beach on Crete",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Bãi cát nắng, biển lặng xanh, trời xanh (có vách đá)."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Warm air rising over land as sea wind blows in",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monsoon_rains_over_the_Margella_Hills,_Islamabad,_Pakistan_2018.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Monsoon_rains_over_the_Margella_Hills%2C_Islamabad%2C_Pakistan_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Monsoon rains over the Margella Hills, Islamabad, Pakistan 2018",
+      "author": "Forbes Johnston",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): chép nguyên nguồn, tác giả, giấy phép từ mục đã có trong repo. Mưa gió mùa phủ đồi xanh; crop 3:2. Màn mưa mờ, không có ruộng."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry wind blowing from cool land out to sea",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "learn.read.read_think_in": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.learn.read.read_think_in.jpg",
+        "method": "drawn"
+      },
+      "title": "Wind ribbons moving from the sea onto land",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "learn.read.read_think_out": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.learn.read.read_think_out.jpg",
+        "method": "drawn"
+      },
+      "title": "Wind ribbons moving from the land out to sea",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "learn.read.read_think_still": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.learn.read.read_think_still.jpg",
+        "method": "drawn"
+      },
+      "title": "Land and sea with no wind",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "arrange.arrange_hot_land": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.arrange.arrange_hot_land.jpg",
+        "method": "drawn"
+      },
+      "title": "Hot orange land beside a cool blue sea",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "arrange.arrange_sea_wind": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.arrange.arrange_sea_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Wet wind moving from the sea onto land",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "arrange.arrange_rain": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.arrange.arrange_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Big grey clouds pouring rain on green land",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "arrange.arrange_cool_land": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.arrange.arrange_cool_land.jpg",
+        "method": "drawn"
+      },
+      "title": "Cool pale land beside a warmer sea",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "arrange.arrange_dry_wind": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.arrange.arrange_dry_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry wind moving from dry land out to sea",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Pale land and sea under an empty sky",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "experiment.exp.exp_pred_soil": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.experiment.exp.exp_pred_soil.jpg",
+        "method": "drawn"
+      },
+      "title": "The cup of soil glowing warm",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "experiment.exp.exp_pred_water": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.experiment.exp.exp_pred_water.jpg",
+        "method": "drawn"
+      },
+      "title": "The cup of water glowing warm",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "experiment.exp.exp_pred_same": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.experiment.exp.exp_pred_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Both cups glowing the same",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A cup of soil and a cup of water",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "Two cups sitting together in the sunshine",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A finger gently touching the soil",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "Two cups moved into the shade",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "The cup of soil cooling in the shade",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "experiment.exp.exp_obs_soil": {
+      "same_as": "experiment.exp.exp_pred_soil"
+    },
+    "experiment.exp.exp_obs_water": {
+      "same_as": "experiment.exp.exp_pred_water"
+    },
+    "experiment.exp.exp_obs_same": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2.q2_mumbai": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q2.q2_mumbai.jpg",
+        "method": "drawn"
+      },
+      "title": "Blue bars huge in the middle months only",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q2.q2_singapore": {
+      "same_as": "q4.q4_singapore",
+      "lesson": "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau"
+    },
+    "q2.q2_moscow": {
+      "same_as": "q4.q4_moscow",
+      "lesson": "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau"
+    },
+    "q2.q2_london": {
+      "same_as": "q4.q4_london",
+      "lesson": "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q3.q3_sea_wind": {
+      "same_as": "arrange.arrange_sea_wind"
+    },
+    "q3.q3_dry_wind": {
+      "same_as": "arrange.arrange_dry_wind"
+    },
+    "q3.q3_cool_land": {
+      "same_as": "arrange.arrange_cool_land"
+    },
+    "q3.q3_no_rain": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q3.q3_no_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of sunny days over dry land",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q3.q3_dry_river": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q3.q3_dry_river.jpg",
+        "method": "drawn"
+      },
+      "title": "A shrunken river crossing dry fields",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q4.q4_reverses": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q4.q4_reverses.jpg",
+        "method": "drawn"
+      },
+      "title": "Two wind ribbons going opposite ways",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q4.q4_stops": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q4.q4_stops.jpg",
+        "method": "drawn"
+      },
+      "title": "A wind ribbon lying still",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q4.q4_freezes": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q4.q4_freezes.jpg",
+        "method": "drawn"
+      },
+      "title": "A wind ribbon covered in ice",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q4.q4_spins": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q4.q4_spins.jpg",
+        "method": "drawn"
+      },
+      "title": "A wind ribbon curled into a spiral",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q5": {
+      "same_as": "arrange.arrange_hot_land"
+    },
+    "q5.q5_weaker": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q5.q5_weaker.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin, faint wind and small clouds",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q5.q5_stronger": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q5.q5_stronger.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick winds and huge rain clouds",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A normal sea wind with rain clouds",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q5.q5_land_wind": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.q5.q5_land_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry wind blowing off land under a high Sun",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p1"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/gio-mua.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Summer sea wind and winter land wind, side by side",
+      "note": "SK-105 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai4.mjs"
+    },
+    "vocab.monsoon": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.moist": {
+      "same_as": "arrange.arrange_sea_wind"
+    },
+    "vocab.downpour": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.reverse": {
+      "same_as": "q4.q4_reverses"
+    },
+    "reward.mawsynram": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Powerful_Nohkalikai_Waterfall.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Powerful_Nohkalikai_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Powerful Nohkalikai Waterfall",
+      "author": "Photos Worldwide",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC0. Thác Nohkalikai giữa đồi xanh đồi Khasi (Meghalaya) mùa mưa; crop vuông."
+    }
+  }
+}

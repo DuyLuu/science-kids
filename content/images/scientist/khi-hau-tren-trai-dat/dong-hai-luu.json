@@ -1,0 +1,410 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "q5",
+      "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "A forest beside a warm sea, the Sun high above",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phytoplankton_bloom_off_South_Africa_(6647579827).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Phytoplankton_bloom_off_South_Africa_%286647579827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Phytoplankton bloom off South Africa (6647579827)",
+      "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Phytoplankton_bloom_off_South_Africa_(6647579827).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.083,
+        "width": 1,
+        "height": 0.833
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, phạm vi công cộng (NASA). Xoáy sinh vật phù du xanh ngọc giữa biển khơi ngoài khơi Nam Phi (Đại Tây Dương/Nam Đại Dương), không thấy đất liền, không chữ. Cắt 3:2."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A big, shiny brown seed on wet sand",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs); brief [ảnh] nhưng không tìm được ảnh hạt đậu biển trôi dạt trên cát CC0/CC BY (ảnh có tay cầm, hạt bày trên bàn, hay hạt đã nảy mầm), nên vẽ giấy cắt cùng cảnh theo phương án brief."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Raftsund_Berge.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Raftsund_Berge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Raftsund Berge",
+      "author": "Clemensfranz",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.5. Eo Raftsund (Lofoten–Vesterålen, bắc Na Uy) mùa đông: núi tuyết hai bên, mặt nước xanh sẫm không đóng băng, trời xanh nhạt. Không người, không thuyền. Cắt 3:2."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atacama_coast_-_Flickr_-_Dick_Culbert_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Atacama_coast_-_Flickr_-_Dick_Culbert_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Atacama coast - Flickr - Dick Culbert (1)",
+      "author": "Dick Culbert from Gibsons, B.C., Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Vách đất trơ trụi bờ biển A-ta-ca-ma đổ xuống biển xám lạnh, có hơi sương; không người, không nhà. Khác ảnh thẻ thưởng atacama bài 5 (thung lũng trong đất liền). Cắt khoảng 1,875:1 (bỏ một dải trời trên và sóng dưới) để vừa cả khung đoạn đọc 3:2 lẫn khung câu hỏi mở 5:2 (dùng lại ở open_response; designer 2 04/12).",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.82
+      }
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Cold water sinking near ice and creeping along the seabed",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_sink": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.learn.read.read_think_sink.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark, cold water sinking down beside the ice",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_float": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.learn.read.read_think_float.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin, dark layer of water at the surface",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_freeze": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.learn.read.read_think_freeze.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea frozen into ice all the way down",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_sink": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.arrange.arrange_sink.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark water sinking below the edge of the ice",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_warm": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.arrange.arrange_warm.jpg",
+        "method": "drawn"
+      },
+      "title": "A warm band of water flowing under the Sun",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_floor": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.arrange.arrange_floor.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark band of water creeping along the seabed",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_cool": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.arrange.arrange_cool.jpg",
+        "method": "drawn"
+      },
+      "title": "Warm water fading to cold blue near floating ice",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_rise": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.arrange.arrange_rise.jpg",
+        "method": "drawn"
+      },
+      "title": "Deep water slowly rising towards the surface",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "An ocean from icy pole to sunny tropics",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_pred_sink": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.experiment.exp.exp_pred_sink.jpg",
+        "method": "drawn"
+      },
+      "title": "Blue streaks sinking from the ice cube to the bottom",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_pred_top": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.experiment.exp.exp_pred_top.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin blue layer around the ice at the top",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_pred_mix": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.experiment.exp.exp_pred_mix.jpg",
+        "method": "drawn"
+      },
+      "title": "The whole cup an even, pale blue",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "An ice cube tray filled with blue water",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "A clear cup of still water on a table",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue ice cube floating in clear water",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_s4": {
+      "same_as": "experiment.exp.exp_s3"
+    },
+    "experiment.exp.exp_obs_sink": {
+      "same_as": "experiment.exp.exp_pred_sink"
+    },
+    "experiment.exp.exp_obs_top": {
+      "same_as": "experiment.exp.exp_pred_top"
+    },
+    "experiment.exp.exp_obs_mix": {
+      "same_as": "experiment.exp.exp_pred_mix"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q1.q1_wind": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q1.q1_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Pale, even wind streaks over the sea",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q1.q1_moon": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q1.q1_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "A full Moon above the dark sea",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q1.q1_fish": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q1.q1_fish.jpg",
+        "method": "drawn"
+      },
+      "title": "A school of small silver fish",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q1.q1_river": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q1.q1_river.jpg",
+        "method": "drawn"
+      },
+      "title": "A small river flowing out into the sea",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q2": {
+      "same_as": "arrange.arrange_floor"
+    },
+    "q2.q2_deep_current": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q2.q2_warm_current": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q2.q2_warm_current.jpg",
+        "method": "drawn"
+      },
+      "title": "A warm, orange-tinted band along the sea surface",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q2.q2_wave": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q2.q2_wave.jpg",
+        "method": "drawn"
+      },
+      "title": "A wave curling over with white foam",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q2.q2_tide": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q2.q2_tide.jpg",
+        "method": "drawn"
+      },
+      "title": "A beach with a high and a low water line",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "Small pieces of ice floating on a dark polar sea",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q4.q4_heat": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q4.q4_heat.jpg",
+        "method": "drawn"
+      },
+      "title": "A warm band of water heading for snowy hills",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_cold": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q4.q4_cold.jpg",
+        "method": "drawn"
+      },
+      "title": "A cold band of water along a dry, sunny coast",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_seeds": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q4.q4_seeds.jpg",
+        "method": "drawn"
+      },
+      "title": "Brown seeds bobbing on the open sea",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_still": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q4.q4_still.jpg",
+        "method": "drawn"
+      },
+      "title": "A flat, still sea like a mirror",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q4.q4_storms": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q4.q4_storms.jpg",
+        "method": "drawn"
+      },
+      "title": "Tall waves under dark storm clouds",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Two snowy coasts that look just the same",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_milder": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q5.q5_milder.jpg",
+        "method": "drawn"
+      },
+      "title": "Snowy hills beside open water and a warm band",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_colder": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q5.q5_colder.jpg",
+        "method": "drawn"
+      },
+      "title": "Snowy hills beside a sea covered in ice",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Two halves of the same snowy coast, just alike",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q5.q5_tropical": {
+      "own": {
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q5.q5_tropical.jpg",
+        "method": "drawn"
+      },
+      "title": "Green hills and palm trees by a turquoise sea",
+      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+    },
+    "q6": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "84fe88e6-04c7-46ab-9c7e-ed8683ad5058",
+      "source_url": "https://www.flickr.com/photos/44667304@N02/4816692111",
+      "file_url": "https://live.staticflickr.com/4143/4816692111_ddf4561ab7_b.jpg",
+      "title": "Deep Blue",
+      "author": "krystian_o",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang Flickr 03/12: CC BY 2.0 (Krystian Olszanski). Biển khơi xanh phẳng tới chân trời, trời xanh mây trắng, không đất, không tàu, không người."
+    },
+    "open_response.open": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.ocean_current": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.warm_current": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.cold_current": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.deep_current": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.gulf_stream": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SST_Gulf_stream.jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/SST_Gulf_stream.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "SST Gulf stream",
+      "author": "NASA (data collected by the Moderate Resolution Imaging Spectroradiometer (MODIS) on NASA’s Aqua satellite=",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:SST_Gulf_stream.jpeg",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.615,
+        "height": 1
+      },
+      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, phạm vi công cộng (NASA MODIS). Nhiệt độ mặt biển dòng Gơn-xtrim: dải ấm uốn khúc có xoáy giữa nước lạnh, chỉ Đại Tây Dương; không chữ, không thang màu trong phần cắt. Cắt vuông giữa."
+    }
+  }
+}

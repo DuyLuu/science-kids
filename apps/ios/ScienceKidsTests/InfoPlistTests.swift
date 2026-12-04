@@ -188,12 +188,13 @@ import UIKit
     /// SK-103 (Scientist #2 "Các vì sao và vũ trụ") `universe`, SK-104 (Scientist #3 "Trái Đất chuyển động")
     /// `moving_earth`, SK-097 (Discoverer #13 "Âm thanh quanh ta") `nature_sounds`; locked ahead of their
     /// packs (lượt 7, 03/12): SK-105 (Scientist #4 "Khí hậu trên Trái Đất") `climates`, SK-098
-    /// (Discoverer #14 "Bảo vệ thiên nhiên") `nature_keepers`.
+    /// (Discoverer #14 "Bảo vệ thiên nhiên") `nature_keepers`; lượt 7 tiếp (04/12): SK-106 (Scientist #5
+    /// "Vòng đời và sinh sản") `new_life`.
     @Test(arguments: [
-        ("en", "Earth cards", "Food cards", "Dinosaur cards", "Life cycle cards", "Landform cards", "Sky cards", "Solar System cards", "Ocean cards", "Water and ice cards", "River and lake cards", "Plant life cards", "Light and colour cards", "Universe cards", "Moving Earth cards", "Nature sounds cards", "Climate cards", "Nature keepers cards", "Cards"),
-        ("vi", "Thẻ Trái Đất", "Thẻ thực phẩm", "Thẻ khủng long", "Thẻ vòng đời", "Thẻ núi sông", "Thẻ bầu trời", "Thẻ hệ Mặt Trời", "Thẻ đại dương", "Thẻ nước và băng", "Thẻ sông và hồ", "Thẻ sự sống của cây", "Thẻ ánh sáng và màu sắc", "Thẻ vũ trụ", "Thẻ Trái Đất chuyển động", "Thẻ âm thanh thiên nhiên", "Thẻ khí hậu", "Thẻ loài giữ thiên nhiên", "Thẻ"),
+        ("en", "Earth cards", "Food cards", "Dinosaur cards", "Life cycle cards", "Landform cards", "Sky cards", "Solar System cards", "Ocean cards", "Water and ice cards", "River and lake cards", "Plant life cards", "Light and colour cards", "Universe cards", "Moving Earth cards", "Nature sounds cards", "Climate cards", "Nature keepers cards", "New life cards", "Cards"),
+        ("vi", "Thẻ Trái Đất", "Thẻ thực phẩm", "Thẻ khủng long", "Thẻ vòng đời", "Thẻ núi sông", "Thẻ bầu trời", "Thẻ hệ Mặt Trời", "Thẻ đại dương", "Thẻ nước và băng", "Thẻ sông và hồ", "Thẻ sự sống của cây", "Thẻ ánh sáng và màu sắc", "Thẻ vũ trụ", "Thẻ Trái Đất chuyển động", "Thẻ âm thanh thiên nhiên", "Thẻ khí hậu", "Thẻ loài giữ thiên nhiên", "Thẻ sự sống mới", "Thẻ"),
     ])
-    func collectibleSetNames(language: String, earth: String, food: String, dinosaurs: String, lifeCycles: String, landforms: String, sky: String, solarSystem: String, ocean: String, waterStates: String, riversLakes: String, plantLife: String, lightColour: String, universe: String, movingEarth: String, natureSounds: String, climates: String, natureKeepers: String, generic: String) throws {
+    func collectibleSetNames(language: String, earth: String, food: String, dinosaurs: String, lifeCycles: String, landforms: String, sky: String, solarSystem: String, ocean: String, waterStates: String, riversLakes: String, plantLife: String, lightColour: String, universe: String, movingEarth: String, natureSounds: String, climates: String, natureKeepers: String, newLife: String, generic: String) throws {
         let bundle = try Self.bundle(language)
         func name(_ set: String) -> String {
             bundle.localizedString(forKey: CollectibleSetName.key(for: set, in: bundle), value: "<missing>", table: nil)
@@ -231,6 +232,8 @@ import UIKit
         #expect(name("climates") == climates)
         #expect(CollectibleSetName.key(for: "nature_keepers", in: bundle) == "collectible.set.nature_keepers")
         #expect(name("nature_keepers") == natureKeepers)
+        #expect(CollectibleSetName.key(for: "new_life", in: bundle) == "collectible.set.new_life")
+        #expect(name("new_life") == newLife)
         #expect(CollectibleSetName.key(for: "volcanoes", in: bundle) == CollectibleSetName.genericKey)
         #expect(name("volcanoes") == generic)
         #expect(name("") == generic)
