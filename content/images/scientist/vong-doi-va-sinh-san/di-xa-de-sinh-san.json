@@ -1,0 +1,354 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A long line of cranes flying over green hills",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "A green frog sitting on a lily pad",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A rich sea beside a quiet stream",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Round orange salmon eggs among stones in a stream",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20240814-FS-LW-SteepCreeksockeye-0008_(54091510845).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/20240814-FS-LW-SteepCreeksockeye-0008_%2854091510845%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "20240814-FS-LW-SteepCreeksockeye-0008 (54091510845)",
+      "author": "Forest Service Alaska Region, USDA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:20240814-FS-LW-SteepCreeksockeye-0008_(54091510845).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, Public domain. Cá hồi đỏ bơi thành đàn trong suối nông; không gấu, không xác cá."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Eggs safe in a stream, eggs at risk at sea",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_Tern_in_flight_(48772396761).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Arctic_Tern_in_flight_%2848772396761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Arctic Tern in flight (48772396761)",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Arctic_Tern_in_flight_(48772396761).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.14,
+        "width": 1,
+        "height": 0.722
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, Public domain. Nhạn biển Bắc Cực đang bay."
+    },
+    "learn.read.read_think_smell": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.learn.read.read_think_smell.jpg",
+        "method": "drawn"
+      },
+      "title": "A salmon near a river mouth, river water curling round",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_any": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.learn.read.read_think_any.jpg",
+        "method": "drawn"
+      },
+      "title": "A salmon facing three river mouths that look alike",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_moon": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.learn.read.read_think_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "A salmon at sea under a full Moon",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_eggs": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.arrange.arrange_eggs.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange eggs tucked among grey stones in a stream",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_sea": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.arrange.arrange_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "Big silver salmon swimming in the open sea",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_spawn": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.arrange.arrange_spawn.jpg",
+        "method": "drawn"
+      },
+      "title": "Two red salmon at a gravel nest in a stream",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_hatch": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.arrange.arrange_hatch.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny spotted young fish among stream stones",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_smell": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.arrange.arrange_smell.jpg",
+        "method": "drawn"
+      },
+      "title": "A big salmon at a river mouth",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_down": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.arrange.arrange_down.jpg",
+        "method": "drawn"
+      },
+      "title": "Small silver fish heading down a wide river",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A stream running down hills to the sea",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q1": {
+      "same_as": "arrange.arrange_eggs"
+    },
+    "q1.q1_spawn": {
+      "same_as": "arrange.arrange_spawn"
+    },
+    "q1.q1_hatch": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q1.q1_hatch.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny fish wriggling out of an orange egg",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q1.q1_migrate": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q1.q1_migrate.jpg",
+        "method": "drawn"
+      },
+      "title": "A long line of wildebeest crossing golden grass",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q1.q1_hibernate": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q1.q1_hibernate.jpg",
+        "method": "drawn"
+      },
+      "title": "A small animal curled up asleep under the snow",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2": {
+      "same_as": "arrange.arrange_sea"
+    },
+    "q2.q2_river_sea": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q2.q2_river_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "Small fish in a stream, big fish at sea",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_reverse": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q2.q2_reverse.jpg",
+        "method": "drawn"
+      },
+      "title": "Small fish at sea, big fish in a river",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_pond": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q2.q2_pond.jpg",
+        "method": "drawn"
+      },
+      "title": "A salmon circling in a small round pond",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_parents": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q2.q2_parents.jpg",
+        "method": "drawn"
+      },
+      "title": "Two big salmon leading a group of small ones",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_sea_eggs": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q2.q2_sea_eggs.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange eggs drifting in the dark blue sea",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q4": {
+      "same_as": "arrange.arrange_down"
+    },
+    "q4.q4_food": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q4.q4_food.jpg",
+        "method": "drawn"
+      },
+      "title": "A salmon surrounded by lots of small sea food",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_cold": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q4.q4_cold.jpg",
+        "method": "drawn"
+      },
+      "title": "A small salmon under a thin layer of ice",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_parents": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q4.q4_parents.jpg",
+        "method": "drawn"
+      },
+      "title": "A small salmon looking around in the wide sea",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_eggs": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q4.q4_eggs.jpg",
+        "method": "drawn"
+      },
+      "title": "A small salmon beside orange eggs at sea",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A toad crawling through a wood towards a pond",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_breed": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q5.q5_breed.jpg",
+        "method": "drawn"
+      },
+      "title": "Strings of toad eggs and tadpoles in the pond",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_food": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q5.q5_food.jpg",
+        "method": "drawn"
+      },
+      "title": "A toad by the pond with insects flying above",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_lost": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q5.q5_lost.jpg",
+        "method": "drawn"
+      },
+      "title": "A toad's zigzag trail through the wood",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_hot": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q5.q5_hot.jpg",
+        "method": "drawn"
+      },
+      "title": "A harsh Sun over a dry wood, a toad hiding",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salmon_attempting_to_jump_Brooks_Falls_(31799951538).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Salmon_attempting_to_jump_Brooks_Falls_%2831799951538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Salmon jumping up a waterfall",
+      "author": "Katmai National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Salmon_attempting_to_jump_Brooks_Falls_(31799951538).jpg",
+      "crop": {
+        "left": 0.055,
+        "top": 0,
+        "width": 0.89,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, Public domain. Cá hồi nhảy qua thác Brooks; trong khung không có gấu."
+    },
+    "open_response.open": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.spawn": {
+      "same_as": "arrange.arrange_spawn"
+    },
+    "vocab.instinct": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.upstream": {
+      "same_as": "q6"
+    },
+    "vocab.breeding_ground": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.red_crab": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gecarcoidea_natalis_248252577.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Gecarcoidea_natalis_248252577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gecarcoidea natalis 248252577",
+      "author": "Fernando Pérez Peralta",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.666,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC0 1.0. Cua đỏ đảo Giáng Sinh tụ dưới tảng đá (không phải cảnh di cư trên nền rừng)."
+    }
+  }
+}

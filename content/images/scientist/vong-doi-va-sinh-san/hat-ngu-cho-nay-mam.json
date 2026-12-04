@@ -1,0 +1,397 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "arrange_pollinate",
+      "lesson": "vong-doi-va-sinh-san/hat-hay-canh"
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "Fluffy dandelion seeds drifting away on the wind",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A split bean showing its coat, food store and embryo",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3224_Pulses_and_legumes.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/CSIRO_ScienceImage_3224_Pulses_and_legumes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 3224 Pulses and legumes",
+      "author": "division, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.01,
+        "top": 0,
+        "width": 0.977,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 3.0. Nhiều loại hạt khô; có cả đậu tách đôi (CSIRO)."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Death_Valley_Desrt-gold_red-hills.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Death_Valley_Desrt-gold_red-hills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Death Valley Desrt-gold red-hills",
+      "author": "Dcrjsr",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.005,
+        "width": 1,
+        "height": 0.989
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0. Sa mạc Death Valley nở hoa vàng sau mưa; chỉ có hoa vàng, không có hoa tím."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A swollen bean with a split coat, root and shoot",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seed_Pod_Lotus_BackYardEstates_Cary_NC185614.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Seed_Pod_Lotus_BackYardEstates_Cary_NC185614.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Seed Pod Lotus BackYardEstates Cary NC185614",
+      "author": "bobistraveling",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.375
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0. Gương sen khô có hạt trong các lỗ; cắt 2:1 để dùng chung cho câu hỏi mở 5:2."
+    },
+    "learn.read.read_think_sprout": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.learn.read.read_think_sprout.jpg",
+        "method": "drawn"
+      },
+      "title": "A seed sprouting in damp sand after rain",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_sleep": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.learn.read.read_think_sleep.jpg",
+        "method": "drawn"
+      },
+      "title": "The seed lying unchanged in the wet sand",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_rot": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.learn.read.read_think_rot.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark seed crumbling into bits in the sand",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_split": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.arrange.arrange_split.jpg",
+        "method": "drawn"
+      },
+      "title": "A swollen bean with a crack in its coat",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_shoot": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.arrange.arrange_shoot.jpg",
+        "method": "drawn"
+      },
+      "title": "A green shoot pushing up out of the soil",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_rest": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.arrange.arrange_rest.jpg",
+        "method": "drawn"
+      },
+      "title": "A small, dry, wrinkled bean in dry soil",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_root": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.arrange.arrange_root.jpg",
+        "method": "drawn"
+      },
+      "title": "A white root growing down from a split bean",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_soak": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.arrange.arrange_soak.jpg",
+        "method": "drawn"
+      },
+      "title": "A plump bean in damp soil with water drops",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_pred_damp": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.experiment.exp.exp_pred_damp.jpg",
+        "method": "drawn"
+      },
+      "title": "Sprouted beans on the damp towel, dry ones unchanged",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_pred_dry": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.experiment.exp.exp_pred_dry.jpg",
+        "method": "drawn"
+      },
+      "title": "Sprouted beans on the dry towel, damp ones unchanged",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_pred_both": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.experiment.exp.exp_pred_both.jpg",
+        "method": "drawn"
+      },
+      "title": "Sprouted beans on both plates",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "Two plates, each with a towel and five beans",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "One damp towel and one dry towel, beans unchanged",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "The two plates resting on a shelf indoors",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_s4": {
+      "same_as": "experiment.exp.exp_s2"
+    },
+    "experiment.exp.exp_obs_damp": {
+      "same_as": "experiment.exp.exp_pred_damp"
+    },
+    "experiment.exp.exp_obs_dry": {
+      "same_as": "experiment.exp.exp_pred_dry"
+    },
+    "experiment.exp.exp_obs_both": {
+      "same_as": "experiment.exp.exp_pred_both"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_soak"
+    },
+    "q2.q2_germinate": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2.q2_evaporate": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q2.q2_evaporate.jpg",
+        "method": "drawn"
+      },
+      "title": "A small puddle under the Sun, pale vapour rising",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_pollinate": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q2.q2_pollinate.jpg",
+        "method": "drawn"
+      },
+      "title": "A bee flying between two flowers with pollen",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_migrate": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q2.q2_migrate.jpg",
+        "method": "drawn"
+      },
+      "title": "A flock of birds in a V over the sea",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q3.q3_little_water": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q3.q3_little_water.jpg",
+        "method": "drawn"
+      },
+      "title": "A dry, split seed with a full food store",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3.q3_soil": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q3.q3_soil.jpg",
+        "method": "drawn"
+      },
+      "title": "A seed seeming to suck in bits of soil",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3.q3_rain": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q3.q3_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "A seed under a small, rainy cloud",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3.q3_coat": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q3.q3_coat.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing seed coat with little yellow dots",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4": {
+      "same_as": "arrange.arrange_rest"
+    },
+    "q4.q4_water": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q4.q4_water.jpg",
+        "method": "drawn"
+      },
+      "title": "A bean with clear water drops around it",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_warmth": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q4.q4_warmth.jpg",
+        "method": "drawn"
+      },
+      "title": "A bean wrapped in a soft, warm orange glow",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_air": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q4.q4_air.jpg",
+        "method": "drawn"
+      },
+      "title": "A bean with pale swirls of air around it",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_soil": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q4.q4_soil.jpg",
+        "method": "drawn"
+      },
+      "title": "A bean sitting on a small mound of soil",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_light": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q4.q4_light.jpg",
+        "method": "drawn"
+      },
+      "title": "A bean under bright yellow beams of light",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Two boxes of seeds: one frosty, one warm and damp",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_cold_dry": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q5.q5_cold_dry.jpg",
+        "method": "drawn"
+      },
+      "title": "The frosty box stands out, its seeds dry and whole",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_warm_damp": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q5.q5_warm_damp.jpg",
+        "method": "drawn"
+      },
+      "title": "The warm, damp box stands out",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_water": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q5.q5_water.jpg",
+        "method": "drawn"
+      },
+      "title": "The warm box stands out, covered in big drops",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-ngu-cho-nay-mam.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Both boxes standing out just the same",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai6.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pasulj_mung.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Pasulj_mung.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mung beans",
+      "author": "Maduixa at Serbian Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pasulj_mung.JPG",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, Public domain. Đống hạt đậu xanh khô (không có bát); cùng ảnh đã dùng ở Explorer/Discoverer."
+    },
+    "open_response.open": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.embryo": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.seed_coat": {
+      "same_as": "arrange.arrange_split"
+    },
+    "vocab.dormant": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.germinate": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.namaqualand_daisies": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "9d67ba38-efcd-41a7-b7bf-b479fce33a75",
+      "source_url": "https://www.flickr.com/photos/10239508@N07/3837152855",
+      "file_url": "https://live.staticflickr.com/3574/3837152855_d48f43be5f_b.jpg",
+      "title": "Namaqualand daisies",
+      "author": "mmmavocado",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0. Thảm cúc cam Namaqualand."
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A bee with yellow pollen on a flower",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "A potted plant beside a cutting rooting in water",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flower_Parts_(158407300).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Flower_Parts_%28158407300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Flower Parts (158407300)",
+      "author": "Audrey from Central Pennsylvania, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.055,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0. Hoa loa kèn cận cảnh, thấy rõ nhị và nhuỵ."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Inside a flower, a pollen tube reaches an ovule",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Five different seedlings grown from one pod's seeds",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p4": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "02ee9283-fa7b-48ab-903a-66de8771ea1f",
+      "source_url": "https://www.flickr.com/photos/37996646802@N01/20834906845",
+      "file_url": "https://live.staticflickr.com/5756/20834906845_3082ec8330_b.jpg",
+      "title": "Securing the Strawberry Runners",
+      "author": "cogdogblog",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0. Cây dâu tây có thân bò đã ghim xuống đất; không tay người."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Copies close to a parent, seeds drifting far away",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_differ": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.learn.read.read_think_differ.jpg",
+        "method": "drawn"
+      },
+      "title": "Five seedlings of slightly different heights and leaves",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_copies": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.learn.read.read_think_copies.jpg",
+        "method": "drawn"
+      },
+      "title": "Five identical seedlings beside a matching parent plant",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_pollen": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.learn.read.read_think_pollen.jpg",
+        "method": "drawn"
+      },
+      "title": "Five identical seedlings matching a far-off flowering plant",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_seed": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.arrange.arrange_seed.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown seed lying under the soil",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_flower": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.arrange.arrange_flower.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall plant with two pink flowers",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_spread": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.arrange.arrange_spread.jpg",
+        "method": "drawn"
+      },
+      "title": "A ripe pod opening, its seeds falling away",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_sprout": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.arrange.arrange_sprout.jpg",
+        "method": "drawn"
+      },
+      "title": "A small seedling with two leaves above the soil",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_pollinate": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.arrange.arrange_pollinate.jpg",
+        "method": "drawn"
+      },
+      "title": "Yellow pollen on the tip in a flower's middle",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_fertilise": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.arrange.arrange_fertilise.jpg",
+        "method": "drawn"
+      },
+      "title": "A young green fruit with new seeds inside",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale garden background with six blank spots",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q1": {
+      "same_as": "arrange.arrange_flower"
+    },
+    "q1.q1_stigma": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q1.q1_stigma.jpg",
+        "method": "drawn"
+      },
+      "title": "A flower with only its sticky middle tip bright",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q1.q1_stamen": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q1.q1_stamen.jpg",
+        "method": "drawn"
+      },
+      "title": "A flower with only its yellow stamens bright",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q1.q1_petal": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q1.q1_petal.jpg",
+        "method": "drawn"
+      },
+      "title": "A flower with only its pink petals bright",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q1.q1_ovary": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q1.q1_ovary.jpg",
+        "method": "drawn"
+      },
+      "title": "A flower with only its round base bright",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2": {
+      "same_as": "arrange.arrange_fertilise"
+    },
+    "q2.q2_ovule": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_stigma": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q2.q2_stigma.jpg",
+        "method": "drawn"
+      },
+      "title": "A single flower stalk with a sticky, pollen-dotted tip",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_stamen": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q2.q2_stamen.jpg",
+        "method": "drawn"
+      },
+      "title": "A single thin stalk tipped with yellow pollen",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_petal": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q2.q2_petal.jpg",
+        "method": "drawn"
+      },
+      "title": "A single curved pink petal",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q3.q3_garlic": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2499Garlic_sprouts_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/2499Garlic_sprouts_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "2499Garlic sprouts 02",
+      "author": "Judgefloro",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC0 1.0. Tép tỏi mọc mầm xanh."
+    },
+    "q3.q3_sweet_potato": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "e2afa79e-9fcc-43ea-9010-3af3048ab352",
+      "source_url": "https://www.flickr.com/photos/48439369@N00/15478404206",
+      "file_url": "https://live.staticflickr.com/5613/15478404206_5287fdabfd_b.jpg",
+      "title": "Medusa (283/365)",
+      "author": "Tim Pierce",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.077,
+        "top": 0.059,
+        "width": 0.82,
+        "height": 0.785
+      },
+      "note": "SK-106 (designer, 04/12 sửa tester lượt 2): thay Flickr 3125240819 (lọ còn nhãn sản phẩm, dây điện). Đã mở trang gốc Flickr (HTTP 200, \"license\":4 = CC BY 2.0, ownerNsid 48439369@N00 khớp tác giả; tag sweetpotato, sprouts, tuber). Một củ khoai lang đứng trong cốc inox trơn trên bàn gỗ, mầm dài tím đỏ mọc từ đỉnh; không chữ, không người, không tay. Crop 4:5 (choice_4 Scientist)."
+    },
+    "q3.q3_sunflower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_Helianthus_annuus_seeds_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Black_Helianthus_annuus_seeds_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Black Helianthus annuus seeds 2",
+      "author": "Amada44",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.531,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 3.0. Hạt hướng dương sọc; cắt bỏ thước đo ở góc phải."
+    },
+    "q3.q3_bean": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pisum_sativum_Early_Onward_(garden_pea),_harvested_pods_(SaatPilot).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Pisum_sativum_Early_Onward_%28garden_pea%29%2C_harvested_pods_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pisum sativum Early Onward (garden pea), harvested pods (SaatPilot)",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.8,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0. Quả đậu Hà Lan tách đôi lộ hàng hạt (đậu Hà Lan thay đậu xanh)."
+    },
+    "q3.q3_acorn": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "303681ec-7449-4a06-9619-261153c1b78d",
+      "source_url": "https://stocksnap.io/photo/acorns-leaves-JBTPKOZVBP",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/JBTPKOZVBP.jpg",
+      "title": "Acorns Leaves",
+      "author": "Nordwood Themes",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.23,
+        "top": 0,
+        "width": 0.533,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC0 1.0. Quả sồi có mũ trên lá khô."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Two strawberry patches: identical plants, and varied plants",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_seeds": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q5.q5_seeds.jpg",
+        "method": "drawn"
+      },
+      "title": "A varied patch where a few plants stay green",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_runners": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q5.q5_runners.jpg",
+        "method": "drawn"
+      },
+      "title": "A patch of identical runner plants standing out",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Both patches brown and wilted alike",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_neither": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/hat-hay-canh.q5.q5_neither.jpg",
+        "method": "drawn"
+      },
+      "title": "Both patches green and healthy, with red berries",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai5.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_microgreens_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Sunflower_microgreens_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunflower microgreens 02",
+      "author": "Pannet",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.04,
+        "width": 1,
+        "height": 0.916
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0. Khay cây con hướng dương vừa nhú, còn vỏ hạt trên lá mầm."
+    },
+    "open_response.open": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.stamen": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.stigma": {
+      "same_as": "q2.q2_stigma"
+    },
+    "vocab.ovary": {
+      "same_as": "arrange.arrange_fertilise"
+    },
+    "vocab.ovule": {
+      "same_as": "learn.read.read_p2"
+    },
+    "reward.pando": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:121003-FS-Fishlake-JZ-002_(30469976897).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/121003-FS-Fishlake-JZ-002_%2830469976897%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "121003-FS-Fishlake-JZ-002 (30469976897)",
+      "author": "Intermountain Forest Service, USDA Region 4 Photography",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:121003-FS-Fishlake-JZ-002_(30469976897).jpg",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.662,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, Public domain. Rừng dương rung Fishlake (Pando) mùa thu."
+    }
+  }
+}

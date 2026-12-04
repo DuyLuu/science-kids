@@ -1,0 +1,347 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A hen sitting in a straw nest",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs; không tìm được ảnh gà mái ấp ổ rơm CC0/CC BY (Commons, Openverse) → content-editor"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p5"
+    },
+    "w2.w2_inside": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.w2.w2_inside.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother cat with a faint kitten shape inside",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "w2.w2_egg": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.w2.w2_egg.jpg",
+        "method": "drawn"
+      },
+      "title": "One white egg in a grass nest",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "w2.w2_burrow": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.w2.w2_burrow.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty burrow under the ground",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "w2.w2_pond": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.w2.w2_pond.jpg",
+        "method": "drawn"
+      },
+      "title": "A small pond with round leaves",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hummingbird_Nest_-_Flickr_-_treegrow_(2).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Hummingbird_Nest_-_Flickr_-_treegrow_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hummingbird Nest - Flickr - treegrow (2)",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_eggs_in_nest_(4782183732).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Chicken_eggs_in_nest_%284782183732%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chicken eggs in nest (4782183732)",
+      "author": "brittgow",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spectacled_Eider_Incubating_(8684573384).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Spectacled_Eider_Incubating_%288684573384%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Spectacled Eider Incubating (8684573384)",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Spectacled_Eider_Incubating_(8684573384).jpg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, Public domain."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%82%D0%B5%D0%BD%D1%86%D1%8B_%D1%80%D1%8F%D0%B1%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%B0._Nestlings_of_fieldfare.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%D0%9F%D1%82%D0%B5%D0%BD%D1%86%D1%8B_%D1%80%D1%8F%D0%B1%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%B0._Nestlings_of_fieldfare.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Птенцы рябинника. Nestlings of fieldfare",
+      "author": "Svetlana Egorova",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A cat family and a bird family side by side",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "learn.read.read_think_hatch": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.learn.read.read_think_hatch.jpg",
+        "method": "drawn"
+      },
+      "title": "A chick breaking out of its egg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "learn.read.read_think_nothing": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.learn.read.read_think_nothing.jpg",
+        "method": "drawn"
+      },
+      "title": "A cold egg sitting in the nest",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "arrange.arrange_sparrow": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.arrange.arrange_sparrow.jpg",
+        "method": "drawn"
+      },
+      "title": "Bare, blind chicks with open beaks in a nest",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs; cả câu Chơi vẽ giấy cắt vì không có ảnh gà tây bụi Úc non hợp giấy phép (một câu một kiểu hình)"
+    },
+    "arrange.arrange_owl": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.arrange.arrange_owl.jpg",
+        "method": "drawn"
+      },
+      "title": "Fluffy white owl chicks sitting in a nest",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs; cả câu Chơi vẽ giấy cắt (một câu một kiểu hình)"
+    },
+    "arrange.arrange_penguin": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.arrange.arrange_penguin.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey, fluffy penguin chick standing on ice",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs; cả câu Chơi vẽ giấy cắt (một câu một kiểu hình)"
+    },
+    "arrange.arrange_hen_chick": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.arrange.arrange_hen_chick.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow chick pecking at the ground",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs; cả câu Chơi vẽ giấy cắt (một câu một kiểu hình)"
+    },
+    "arrange.arrange_brush_turkey": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.arrange.arrange_brush_turkey.jpg",
+        "method": "drawn"
+      },
+      "title": "A small brown chick on dry forest leaves",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs; không tìm được ảnh gà tây bụi Úc non CC0/CC BY"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q1.q1_yolk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q1.q1_yolk.jpg",
+        "method": "drawn"
+      },
+      "title": "Inside an egg, a big yellow yolk",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q1.q1_shell": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q1.q1_shell.jpg",
+        "method": "drawn"
+      },
+      "title": "Two empty halves of an eggshell",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q1.q1_worms": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q1.q1_worms.jpg",
+        "method": "drawn"
+      },
+      "title": "A beak holding a worm above an egg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q1.q1_milk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q1.q1_milk.jpg",
+        "method": "drawn"
+      },
+      "title": "A white drop of milk beside an egg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q2.q2_care": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q2.q2_care.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother cat and a mother duck with young",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q2.q2_grow": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q2.q2_grow.jpg",
+        "method": "drawn"
+      },
+      "title": "A kitten and a duckling growing into parents",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q2.q2_milk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q2.q2_milk.jpg",
+        "method": "drawn"
+      },
+      "title": "A kitten drinking milk and a duckling by milk",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q2.q2_feathers": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q2.q2_feathers.jpg",
+        "method": "drawn"
+      },
+      "title": "A feather between a kitten and a duckling",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q2.q2_inside": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q2.q2_inside.jpg",
+        "method": "drawn"
+      },
+      "title": "Cat with a kitten inside; duck beside an egg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ducklings_in_the_grass.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Ducklings_in_the_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ducklings in the grass",
+      "author": "Alex Lee from Miami, Fl, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q4.q4_fledgling": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q4.q4_fledgling.jpg",
+        "method": "drawn"
+      },
+      "title": "A young speckled bird hopping under a bush",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q4.q4_nest": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q4.q4_nest.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty nest in a bush",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q4.q4_shell": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q4.q4_shell.jpg",
+        "method": "drawn"
+      },
+      "title": "Pieces of pale blue eggshell on the ground",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q4.q4_feather": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q4.q4_feather.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown feather lying under a bush",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q5": {
+      "same_as": "q3"
+    },
+    "q5.q5_follow": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q5.q5_follow.jpg",
+        "method": "drawn"
+      },
+      "title": "Ducklings swimming after their mother across a pond",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q5.q5_stay": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q5.q5_stay.jpg",
+        "method": "drawn"
+      },
+      "title": "Ducklings in a ground nest, a fox far away",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q5.q5_no_food": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q5.q5_no_food.jpg",
+        "method": "drawn"
+      },
+      "title": "Ducklings beside an empty dish",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q5.q5_no_parents": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.q5.q5_no_parents.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother duck flying away from her ducklings",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p2"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird on its nest beside a resting cat",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs"
+    },
+    "vocab.fertilise": {
+      "same_as": "learn.read.read_think_hatch"
+    },
+    "vocab.incubate": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.yolk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-cua-chim.vocab.yolk.jpg",
+        "method": "drawn"
+      },
+      "title": "Inside an egg, a big yellow yolk",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai2.mjs; dựng lại q1_yolk theo khung 4:3 của thẻ từ"
+    },
+    "vocab.fledgling": {
+      "same_as": "q4.q4_fledgling"
+    },
+    "reward.kiwi": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TeTuatahianui.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/TeTuatahianui.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "TeTuatahianui",
+      "author": "Maungatautari Ecological Island Trust",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:TeTuatahianui.jpg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, Public domain."
+    }
+  }
+}

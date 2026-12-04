@@ -1,0 +1,383 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny mouse standing beside a huge elephant's foot",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "w2": {
+      "same_as": "read_think_smell",
+      "lesson": "vong-doi-va-sinh-san/di-xa-de-sinh-san"
+    },
+    "w3": {
+      "same_as": "arrange.arrange_elephant"
+    },
+    "w3.w3_few": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.w3.w3_few.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide grassland with only two animals left",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "w3.w3_far": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.w3.w3_far.jpg",
+        "method": "drawn"
+      },
+      "title": "A big herd far away on the horizon",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "w3.w3_big": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.w3.w3_big.jpg",
+        "method": "drawn"
+      },
+      "title": "One huge animal filling the grassland",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "w3.w3_meat": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.w3.w3_meat.jpg",
+        "method": "drawn"
+      },
+      "title": "A big cat resting on the grassland",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frog_spawn_Haukipudas_Oulu_20220515.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Frog_spawn_Haukipudas_Oulu_20220515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frog spawn Haukipudas Oulu 20220515",
+      "author": "Estormiz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.056,
+        "width": 1,
+        "height": 0.888
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC0 1.0. Trứng ếch ở mép ao; cùng ảnh đã dùng ở Explorer và bài 3 chủ đề này."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:African_elephant,_Dzanga_Sangha,_Central_African_Republic_(18322370163).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/African_elephant%2C_Dzanga_Sangha%2C_Central_African_Republic_%2818322370163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "African elephant, Dzanga Sangha, Central African Republic (18322370163)",
+      "author": "U.S. Fish and Wildlife Service Headquarters",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:African_elephant,_Dzanga_Sangha,_Central_African_Republic_(18322370163).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.056,
+        "width": 1,
+        "height": 0.888
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, Public domain. Voi mẹ và voi con châu Phi."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A herd of elephants, half of them pale and missing",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A grandmother, mother and calf elephant in a row",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p5": {
+      "source": "Openverse/Rawpixel",
+      "openverse_id": "980b1972-5fb6-4d27-ba1c-7320037223db",
+      "source_url": "https://www.rawpixel.com/image/6017341/english-oak-tree-free-public-domain-cc0-photo",
+      "file_url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZydHJlZV9pbmRpdmlkdWFsbHlfbWVhZG93X3Bhc3R1cmUtaW1hZ2Uta3liYWhyaWMuanBn.jpg",
+      "title": "English Oak tree",
+      "author": "Unknown",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.04,
+        "width": 1,
+        "height": 0.923
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC0 1.0. Cây sồi tán rộng giữa đồng cỏ."
+    },
+    "learn.read.read_think_mice": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.learn.read.read_think_mice.jpg",
+        "method": "drawn"
+      },
+      "title": "Lots of small grey mice on the grass",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_elephants": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.learn.read.read_think_elephants.jpg",
+        "method": "drawn"
+      },
+      "title": "A full herd of elephants with many calves",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Mice on one side, elephants on the other",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_deer": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.arrange.arrange_deer.jpg",
+        "method": "drawn"
+      },
+      "title": "A red deer with one spotted calf",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_mouse": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.arrange.arrange_mouse.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey mouse beside a nest of six young",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_elephant": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.arrange.arrange_elephant.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother elephant with one small calf",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_sparrow": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.arrange.arrange_sparrow.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown sparrow beside a nest of small eggs",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_albatross": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.arrange.arrange_albatross.jpg",
+        "method": "drawn"
+      },
+      "title": "A big white albatross sitting on one egg",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_albatross"
+    },
+    "q2.q2_population": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q2.q2_population.jpg",
+        "method": "drawn"
+      },
+      "title": "Many white albatrosses nesting on a rocky island",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_species": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q2.q2_species.jpg",
+        "method": "drawn"
+      },
+      "title": "Four different kinds of seabird in a row",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q2.q2_generation": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2.q2_habitat": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q2.q2_habitat.jpg",
+        "method": "drawn"
+      },
+      "title": "The same rocky island, empty of birds",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q3.q3_drought": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q3.q3_drought.jpg",
+        "method": "drawn"
+      },
+      "title": "A few thin elephants on dry, cracked land",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3.q3_few_calves": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q3.q3_few_calves.jpg",
+        "method": "drawn"
+      },
+      "title": "Three adult elephants with just one calf",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3.q3_grow": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q3.q3_grow.jpg",
+        "method": "drawn"
+      },
+      "title": "Young elephants now half the size of adults",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3.q3_breed": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q3.q3_breed.jpg",
+        "method": "drawn"
+      },
+      "title": "Two young female elephants, each with a calf",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q3.q3_back": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q3.q3_back.jpg",
+        "method": "drawn"
+      },
+      "title": "A full herd of elephants on green grass",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q4.q4_most_die": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q4.q4_most_die.jpg",
+        "method": "drawn"
+      },
+      "title": "Many tadpoles in a pond, but only one froglet",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_care": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q4.q4_care.jpg",
+        "method": "drawn"
+      },
+      "title": "A big frog holding one tadpole on a lily pad",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_all_grow": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q4.q4_all_grow.jpg",
+        "method": "drawn"
+      },
+      "title": "A pond corner crowded with adult frogs",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q4.q4_pregnant": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q4.q4_pregnant.jpg",
+        "method": "drawn"
+      },
+      "title": "A round-bellied frog sitting on a lily pad",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey birds and white birds, half of each faded",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_white": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q5.q5_white.jpg",
+        "method": "drawn"
+      },
+      "title": "The white birds' cliff, still half empty years later",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_grey": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q5.q5_grey.jpg",
+        "method": "drawn"
+      },
+      "title": "The grey birds' cliff standing out, half empty",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_big": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q5.q5_big.jpg",
+        "method": "drawn"
+      },
+      "title": "One big white bird with drooping wings",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Both cliffs standing out, each half empty",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elephant_Herd_Of_Elephants_African_Bush_Elephant.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Elephant_Herd_Of_Elephants_African_Bush_Elephant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Elephant Herd Of Elephants African Bush Elephant",
+      "author": "cocoparisienne",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.13,
+        "top": 0,
+        "width": 0.742,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC0 1.0. Đàn voi châu Phi có voi con."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/loai-de-it.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Bird eggs, an elephant calf, a flower, a runner",
+      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai8.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "vocab.population": {
+      "same_as": "q2.q2_population"
+    },
+    "vocab.recover": {
+      "same_as": "q3.q3_back"
+    },
+    "vocab.generation": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.vulnerable": {
+      "same_as": "learn.read.read_p3"
+    },
+    "reward.kakapo": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kakapo_Sirocco_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Kakapo_Sirocco_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kakapo Sirocco 1",
+      "author": "Department of Conservation",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0. Vẹt kakapo Sirocco."
+    }
+  }
+}

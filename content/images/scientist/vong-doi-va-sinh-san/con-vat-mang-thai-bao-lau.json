@@ -1,0 +1,307 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eastern_Grey_Kangaroo_(Macropus_giganteus)_(25395181874).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Eastern_Grey_Kangaroo_%28Macropus_giganteus%29_%2825395181874%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eastern Grey Kangaroo (Macropus giganteus) (25395181874)",
+      "author": "patrickkavanagh",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "w2": {
+      "same_as": "w1"
+    },
+    "w2.w2_parents": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.w2.w2_parents.jpg",
+        "method": "drawn"
+      },
+      "title": "A parent bird bringing a worm to bare chicks",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "w2.w2_milk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.w2.w2_milk.jpg",
+        "method": "drawn"
+      },
+      "title": "Bare chicks in a nest beside a drop of milk",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "w2.w2_alone": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.w2.w2_alone.jpg",
+        "method": "drawn"
+      },
+      "title": "A bare chick alone on the ground",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "w2.w2_yolk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.w2.w2_yolk.jpg",
+        "method": "drawn"
+      },
+      "title": "A bare chick beside a half eggshell",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Asian elephant calf nursing from its mother in Jim Corbett National Park",
+      "author": "Panchalmaulik01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.37,
+        "width": 1,
+        "height": 0.606
+      },
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cow_and_calf_brown.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Cow_and_calf_brown.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cow and calf brown",
+      "author": "Hubert Berberich ( HubiB )",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 3.0."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giraffen.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Giraffen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giraffen",
+      "author": "John Walker",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Giraffen.jpg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, Public domain."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wildebeest_Herd_and_Calf.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Wildebeest_Herd_and_Calf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wildebeest Herd and Calf",
+      "author": "nearsjasmine",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marry_Xmice.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Marry_Xmice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Marry Xmice",
+      "author": "Ekaterina Fomenko",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    },
+    "learn.read.read_think_run": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.learn.read.read_think_run.jpg",
+        "method": "drawn"
+      },
+      "title": "A wildebeest calf running beside its mother",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "learn.read.read_think_sleep": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.learn.read.read_think_sleep.jpg",
+        "method": "drawn"
+      },
+      "title": "A wildebeest calf lying asleep in the grass",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "learn.read.read_think_pouch": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.learn.read.read_think_pouch.jpg",
+        "method": "drawn"
+      },
+      "title": "A calf next to an open pouch shape",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "arrange.arrange_mouse": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apodemus_sylvaticus_(29548066155).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Apodemus_sylvaticus_%2829548066155%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Apodemus sylvaticus (29548066155)",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "arrange.arrange_cat": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White_and_grey_bicolor_cat_lying_down_in_the_sun.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/White_and_grey_bicolor_cat_lying_down_in_the_sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "White and grey bicolor cat lying down in the sun",
+      "author": "Catvoid",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC0 1.0."
+    },
+    "arrange.arrange_cow": {
+      "same_as": "learn.read.read_p2"
+    },
+    "arrange.arrange_giraffe": {
+      "same_as": "learn.read.read_p3"
+    },
+    "arrange.arrange_elephant": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q1.q1_inside": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q1.q1_inside.jpg",
+        "method": "drawn"
+      },
+      "title": "A giraffe mother with a faint calf shape inside",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q1.q1_milk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q1.q1_milk.jpg",
+        "method": "drawn"
+      },
+      "title": "A giraffe calf drinking milk from its mother",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q1.q1_egg": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q1.q1_egg.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird keeping its nest warm",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q1.q1_nymph": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q1.q1_nymph.jpg",
+        "method": "drawn"
+      },
+      "title": "A nymph on the bottom of a pond",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_cat"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q3.q3_newborn": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q3.q3_newborn.jpg",
+        "method": "drawn"
+      },
+      "title": "A wobbly giraffe calf beside its mother's legs",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q3.q3_pregnant": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q3.q3_pregnant.jpg",
+        "method": "drawn"
+      },
+      "title": "A giraffe mother with a round belly",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q3.q3_grown": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q3.q3_grown.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall adult giraffe eating leaves",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q3.q3_old": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q3.q3_old.jpg",
+        "method": "drawn"
+      },
+      "title": "An older giraffe resting under a tree",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q5": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q5.q5_size": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q5.q5_size.jpg",
+        "method": "drawn"
+      },
+      "title": "A big zebra beside a tiny rabbit",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q5.q5_grass": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q5.q5_grass.jpg",
+        "method": "drawn"
+      },
+      "title": "A zebra eating a big patch of grass",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q5.q5_burrow": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q5.q5_burrow.jpg",
+        "method": "drawn"
+      },
+      "title": "A rabbit sitting at the mouth of a burrow",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q5.q5_stripes": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.q5.q5_stripes.jpg",
+        "method": "drawn"
+      },
+      "title": "Close-up of a zebra's black and white stripes",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "q6": {
+      "same_as": "learn.read.read_p5"
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A wildebeest mother and calf on open grassland",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs"
+    },
+    "vocab.gestation": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau.vocab.gestation.jpg",
+        "method": "drawn"
+      },
+      "title": "A giraffe mother with a faint calf shape inside",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai4.mjs; dựng lại q1_inside theo khung 4:3 của thẻ từ"
+    },
+    "vocab.pregnant": {
+      "same_as": "q3.q3_pregnant"
+    },
+    "vocab.newborn": {
+      "same_as": "q3.q3_newborn"
+    },
+    "vocab.herd": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.opossum": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Didelphis_virginiana_189957925.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Didelphis_virginiana_189957925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Didelphis virginiana 189957925",
+      "author": "Lauren McLaurin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    }
+  }
+}

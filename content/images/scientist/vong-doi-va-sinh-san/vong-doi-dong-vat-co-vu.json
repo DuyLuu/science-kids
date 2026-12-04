@@ -1,0 +1,379 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kittens_Sleeping_(5239983825).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Kittens_Sleeping_%285239983825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kittens Sleeping (5239983825)",
+      "author": "Jennifer C.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "w2.w2_cow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cow_standing_on_a_field_in_Chastre_(DSC02477).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Cow_standing_on_a_field_in_Chastre_%28DSC02477%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cow standing on a field in Chastre (DSC02477)",
+      "author": "Trougnouf (Benoit Brummer)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    },
+    "w2.w2_hen": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hen_0001.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hen_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hen 0001",
+      "author": "Lilly M",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.5."
+    },
+    "w2.w2_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rana_esculenta_on_Nymphaea_edit.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Rana_esculenta_on_Nymphaea_edit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rana esculenta on Nymphaea edit",
+      "author": "Grand-Duc , Niabot (edit)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 3.0."
+    },
+    "w2.w2_crocodile": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Siamese_crocodile_in_the_wild,_Bueng_Boraphet_Non-hunting_Area.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Siamese_crocodile_in_the_wild%2C_Bueng_Boraphet_Non-hunting_Area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Siamese crocodile on a riverbank",
+      "author": "Philsacor",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC0 1.0."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_mother_and_her_little_newly_born_baby_kitten_of_the_Meitei_domestic_cat_breed_(Meitei_house_cat_variety).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/A_mother_and_her_little_newly_born_baby_kitten_of_the_Meitei_domestic_cat_breed_%28Meitei_house_cat_variety%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A mother and her little newly born baby kitten of the Meitei domestic cat breed (Meitei house cat variety)",
+      "author": "Haoreima",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC0 1.0."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother elephant with a faint calf shape inside",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elephant_calf_suckling_from_mother,_North_West_Province_(6253211894).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Elephant_calf_suckling_from_mother%2C_North_West_Province_%286253211894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Elephant calf suckling from mother, North West Province (6253211894)",
+      "author": "South African Tourism from South Africa",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Female_kangaroo_with_a_joey.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Female_kangaroo_with_a_joey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Female kangaroo with a joey",
+      "author": "PublicDomainPictures",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC0 1.0."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gentle_Giants,_A_Family_of_Five_Elephants_in_Maasai_Mara_-_Flickr_-_._Ray_in_Manila.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Gentle_Giants%2C_A_Family_of_Five_Elephants_in_Maasai_Mara_-_Flickr_-_._Ray_in_Manila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gentle Giants, A Family of Five Elephants in Maasai Mara - Flickr - . Ray in Manila",
+      "author": ". Ray in Manila",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_think_pouch": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.learn.read.read_think_pouch.jpg",
+        "method": "drawn"
+      },
+      "title": "A kangaroo mother with a rounded pouch",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "learn.read.read_think_nest": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.learn.read.read_think_nest.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty nest of dry leaves",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "learn.read.read_think_grass": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.learn.read.read_think_grass.jpg",
+        "method": "drawn"
+      },
+      "title": "Tall grass with nobody in it",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "arrange.arrange_inside": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.arrange.arrange_inside.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother elephant with a calf shape inside",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "arrange.arrange_milk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.arrange.arrange_milk.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny calf drinking milk under its mother",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "arrange.arrange_learn": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.arrange.arrange_learn.jpg",
+        "method": "drawn"
+      },
+      "title": "A young elephant walking with its family",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "arrange.arrange_adult": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.arrange.arrange_adult.jpg",
+        "method": "drawn"
+      },
+      "title": "A big adult elephant standing alone",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "arrange.arrange_calf": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.arrange.arrange_calf.jpg",
+        "method": "drawn"
+      },
+      "title": "A grown elephant beside a brand new calf",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2.q2_koala": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koala_Eating_(3337014192).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Koala_Eating_%283337014192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koala Eating (3337014192)",
+      "author": "Rennett Stowe from USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q2.q2_panda": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_panda_eating_bamboo.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Giant_panda_eating_bamboo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giant panda eating bamboo",
+      "author": "Kevin Dooley",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q2.q2_rabbit": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:European_Rabbit_09_05_2025_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/European_Rabbit_09_05_2025_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "European Rabbit 09 05 2025 02",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    },
+    "q2.q2_monkey": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Still_more_long_tailed_macaques_(11464516575).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Still_more_long_tailed_macaques_%2811464516575%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Still more long tailed macaques (11464516575)",
+      "author": "shankar s. from Dubai, united arab emirates",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q3.q3_baby": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.q3.q3_baby.jpg",
+        "method": "drawn"
+      },
+      "title": "A baby crawling",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q3.q3_child": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.q3.q3_child.jpg",
+        "method": "drawn"
+      },
+      "title": "A young child standing with a small bag",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q3.q3_teen": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.q3.q3_teen.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall teenager standing",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q3.q3_adult": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.q3.q3_adult.jpg",
+        "method": "drawn"
+      },
+      "title": "An adult standing",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q3.q3_older": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.q3.q3_older.jpg",
+        "method": "drawn"
+      },
+      "title": "An older adult with grey hair and a stick",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q4.q4_offspring": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fohlenweide_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Fohlenweide_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fohlenweide - panoramio",
+      "author": "Baden de",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 3.0."
+    },
+    "q4.q4_parents": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schuelpersiel_two_horses_and_oystercatcher_12.05.2011_20-13-00.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Schuelpersiel_two_horses_and_oystercatcher_12.05.2011_20-13-00.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Schuelpersiel two horses and oystercatcher 12.05.2011 20-13-00",
+      "author": "Dirk Ingo Franke",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 3.0."
+    },
+    "q4.q4_eggs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Common_Tern_Nest_with_Three_Eggs_(1)_(3592958713).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Common_Tern_Nest_with_Three_Eggs_%281%29_%283592958713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Common Tern Nest with Three Eggs (1) (3592958713)",
+      "author": "Michelle Kinsey Bruns",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q4.q4_nests": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WE_Empty_Nest_(5534080907).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/WE_Empty_Nest_%285534080907%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "WE Empty Nest (5534080907)",
+      "author": "Virginia State Parks staff",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q5": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q5.q5_milk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.q5.q5_milk.jpg",
+        "method": "drawn"
+      },
+      "title": "A calf drinking milk from its mother",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q5.q5_bigger": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.q5.q5_bigger.jpg",
+        "method": "drawn"
+      },
+      "title": "A calf beside a tiny baby turtle",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q5.q5_shell": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.q5.q5_shell.jpg",
+        "method": "drawn"
+      },
+      "title": "A calf next to an empty turtle shell",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q5.q5_eyes": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.q5.q5_eyes.jpg",
+        "method": "drawn"
+      },
+      "title": "A calf lying down with its eyes shut",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ornithorhynchus_anatinus_159364023.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ornithorhynchus_anatinus_159364023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ornithorhynchus anatinus 159364023",
+      "author": "Tim",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A kangaroo with joey beside an elephant with calf",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai1.mjs"
+    },
+    "vocab.reproduce": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.offspring": {
+      "same_as": "q4.q4_offspring"
+    },
+    "vocab.marsupial": {
+      "same_as": "q2.q2_koala"
+    },
+    "vocab.pouch": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.teenager": {
+      "same_as": "q3.q3_teen"
+    },
+    "reward.platypus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ornithorhynchus_anatinus_326485230.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Ornithorhynchus_anatinus_326485230.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ornithorhynchus anatinus 326485230",
+      "author": "Wairambar Rainforest",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    }
+  }
+}

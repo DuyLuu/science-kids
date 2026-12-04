@@ -1,0 +1,397 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pelophylax_ridibundus_JdP_2013-06-08_n05.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Pelophylax_ridibundus_JdP_2013-06-08_n05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pelophylax ridibundus JdP 2013-06-08 n05",
+      "author": "Marie-Lan Nguyen",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.5."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "w2.w2_warm": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.w2.w2_warm.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird sitting on its nest",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "w2.w2_water": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.w2.w2_water.jpg",
+        "method": "drawn"
+      },
+      "title": "An egg lying under the water",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "w2.w2_bury": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.w2.w2_bury.jpg",
+        "method": "drawn"
+      },
+      "title": "An egg buried in cold soil",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "w2.w2_milk": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.w2.w2_milk.jpg",
+        "method": "drawn"
+      },
+      "title": "A drop of milk falling onto an egg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frog_spawn_Haukipudas_Oulu_20220515.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Frog_spawn_Haukipudas_Oulu_20220515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frog spawn Haukipudas Oulu 20220515",
+      "author": "Estormiz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC0 1.0."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A young frog with a short tail leaving the water",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs; không tìm được ảnh ếch con còn đuôi CC0/CC BY"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chrysalis_to_Butterfly_(-3_of_5)_(6879979142).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Chrysalis_to_Butterfly_%28-3_of_5%29_%286879979142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chrysalis to Butterfly (-3 of 5) (6879979142)",
+      "author": "Sid Mosdell from New Zealand",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dragonfly_Larva_-_Flickr_-_treegrow.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Dragonfly_Larva_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dragonfly Larva - Flickr - treegrow",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grasshopper_Nymph_-_Flickr_-_treegrow.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Grasshopper_Nymph_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grasshopper Nymph - Flickr - treegrow",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_think_yes": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.learn.read.read_think_yes.jpg",
+        "method": "drawn"
+      },
+      "title": "A pupa hanging on a reed above a pond",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "learn.read.read_think_no": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.learn.read.read_think_no.jpg",
+        "method": "drawn"
+      },
+      "title": "A young dragonfly climbing straight up a reed",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "learn.read.read_think_tadpole": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.learn.read.read_think_tadpole.jpg",
+        "method": "drawn"
+      },
+      "title": "A tadpole swimming near a reed",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "arrange.arrange_eggs": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.arrange.arrange_eggs.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny eggs on a stem under the water",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "arrange.arrange_nymph": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.arrange.arrange_nymph.jpg",
+        "method": "drawn"
+      },
+      "title": "A small nymph crawling on the pond bottom",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "arrange.arrange_moult": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.arrange.arrange_moult.jpg",
+        "method": "drawn"
+      },
+      "title": "A bigger nymph beside its old empty skin",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "arrange.arrange_emerge": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.arrange.arrange_emerge.jpg",
+        "method": "drawn"
+      },
+      "title": "A dragonfly breaking out of its skin on a reed",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "arrange.arrange_lay": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.arrange.arrange_lay.jpg",
+        "method": "drawn"
+      },
+      "title": "A dragonfly dipping its tail into the pond",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale pond with thin reeds",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_eating_swan_plant_leaf.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Monarch_caterpillar_eating_swan_plant_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A caterpillar eating a leaf",
+      "author": "Pseudopanax at en.wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_eating_swan_plant_leaf.jpg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, Public domain."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2.q2_metamorphosis": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_migration": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CanadianGeeseFlyingInVFormation.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/CanadianGeeseFlyingInVFormation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CanadianGeeseFlyingInVFormation",
+      "author": "John Benson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q2.q2_hibernation": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Talveuinakul_lagritsad_Tallinna_Loomaaias.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Talveuinakul_lagritsad_Tallinna_Loomaaias.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Talveuinakul lagritsad Tallinna Loomaaias",
+      "author": "Kristel Nemvalts",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    },
+    "q2.q2_germination": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Germinaci%C3%B3_Phaseolus4.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Germinaci%C3%B3_Phaseolus4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Germinació Phaseolus4",
+      "author": "Victor M. Vicente Selvas",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Germinaci%C3%B3_Phaseolus4.JPG",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, Public domain."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q3.q3_eggs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ladybird_eggs_on_plum.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ladybird_eggs_on_plum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ladybird eggs on plum",
+      "author": "David Short from Windsor, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.15,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0. Designer 04/12 (sửa tester lượt 2): thêm crop vuông 1:1 quanh chùm trứng, bỏ dấu ngày giờ máy ảnh vàng góc dưới–phải (crop dừng ở x 81,7%, dấu bắt đầu ~x 87%); giữ hết chiều cao để cạnh ≥ 600 px (gốc chỉ 975×650)."
+    },
+    "q3.q3_larva": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harmonia_axyridis_larva_RF.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Harmonia_axyridis_larva_RF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Harmonia axyridis larva RF",
+      "author": "Robert Flogaus-Faust",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    },
+    "q3.q3_pupa": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harmonia_axyridis_pupa_-_Flickr_-_gailhampshire.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Harmonia_axyridis_pupa_-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Harmonia axyridis pupa - Flickr - gailhampshire",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q3.q3_adult": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_Ladybeetle_Harmonia_axyridis_2760.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Asian_Ladybeetle_Harmonia_axyridis_2760.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Asian Ladybeetle Harmonia axyridis 2760",
+      "author": "ImagePerson",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 4.0."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q4.q4_bee": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AD2009Aug08_Apis_mellifera_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/AD2009Aug08_Apis_mellifera_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "AD2009Aug08 Apis mellifera 02",
+      "author": "Bernie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:AD2009Aug08_Apis_mellifera_02.jpg",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, Public domain."
+    },
+    "q4.q4_mosquito": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Culex_pipiens_male.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Culex_pipiens_male.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Culex pipiens male",
+      "author": "Volkmar Becher",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC0 1.0."
+    },
+    "q4.q4_moth": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brown_Bark_Carpet_Moth_-_Horisme_intestinata,_Woodbridge,_Virginia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Brown_Bark_Carpet_Moth_-_Horisme_intestinata%2C_Woodbridge%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Brown Bark Carpet Moth - Horisme intestinata, Woodbridge, Virginia",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q4.q4_grasshopper": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Differential_grasshopper_(25673035101).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Differential_grasshopper_%2825673035101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Differential grasshopper (25673035101)",
+      "author": "Melissa McMasters from Memphis, TN, United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 2.0."
+    },
+    "q4.q4_shield_bug": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P1160808_Palomena_prasina.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/P1160808_Palomena_prasina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "P1160808 Palomena prasina",
+      "author": "Darius Baužys",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC BY 3.0."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty case hanging from a twig",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "q5.q5_four": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.q5.q5_four.jpg",
+        "method": "drawn"
+      },
+      "title": "A butterfly perched on a twig",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "q5.q5_dragonfly": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.q5.q5_dragonfly.jpg",
+        "method": "drawn"
+      },
+      "title": "A dragonfly perched on a twig",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "q5.q5_frog": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.q5.q5_frog.jpg",
+        "method": "drawn"
+      },
+      "title": "A small frog sitting on a twig",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "q5.q5_grasshopper": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.q5.q5_grasshopper.jpg",
+        "method": "drawn"
+      },
+      "title": "A grasshopper perched on a twig",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Libellulid_dragonfly_perched_on_a_twig,_Margarita_Island.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Libellulid_dragonfly_perched_on_a_twig%2C_Margarita_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Libellulid dragonfly perched on a twig, Margarita Island",
+      "author": "Wilfredo Rodríguez ( Wilfredor )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, CC0 1.0."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/vong-doi-ech-va-con-trung.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A butterfly by its pupa, a dragonfly by its skin",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai3.mjs"
+    },
+    "vocab.metamorphosis": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.larva": {
+      "same_as": "q1"
+    },
+    "vocab.pupa": {
+      "same_as": "q3.q3_pupa"
+    },
+    "vocab.nymph": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.mayfly": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Swarms_of_mayflies_can_be_a_nuisance,_but_they_do_not_bite;_most_insects_of_this_type_do_not_feed_in_their_short-lived_adult_(f5e18d7b-155d-4519-3e94-e59f2420a392).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Swarms_of_mayflies_can_be_a_nuisance%2C_but_they_do_not_bite%3B_most_insects_of_this_type_do_not_feed_in_their_short-lived_adult_%28f5e18d7b-155d-4519-3e94-e59f2420a392%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mayfly",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Swarms_of_mayflies_can_be_a_nuisance,_but_they_do_not_bite;_most_insects_of_this_type_do_not_feed_in_their_short-lived_adult_(f5e18d7b-155d-4519-3e94-e59f2420a392).JPG",
+      "note": "SK-106 (designer 1, 04/12 lượt 7): đã mở trang gốc, Public domain."
+    }
+  }
+}
