@@ -1,0 +1,244 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "explore_help",
+      "lesson": "bao-ve-thien-nhien/loai-dang-gap-nguy-hiem"
+    },
+    "w1.w1_orchid": {
+      "same_as": "tray_orchid",
+      "lesson": "bao-ve-thien-nhien/loai-dang-gap-nguy-hiem"
+    },
+    "w1.w1_koala": {
+      "same_as": "tray_koala",
+      "lesson": "bao-ve-thien-nhien/loai-dang-gap-nguy-hiem"
+    },
+    "w1.w1_tuna": {
+      "same_as": "tray_tuna",
+      "lesson": "bao-ve-thien-nhien/loai-dang-gap-nguy-hiem"
+    },
+    "w2": {
+      "same_as": "explore_animals",
+      "lesson": "cay-song-the-nao/hat-di-xa"
+    },
+    "learn.explore.explore_reserve": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kundhi_River_@_Silent_Valley_National_Park_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Kundhi_River_%40_Silent_Valley_National_Park_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kundhi River @ Silent Valley National Park - panoramio",
+      "author": "Jaseem Hamza",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Vườn quốc gia Silent Valley (Ấn Độ): thung lũng rừng phủ kín, sông uốn qua; không đường, không nhà, không người. Nguồn 1248x936."
+    },
+    "learn.explore.explore_plant": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "5268635d-2b78-4bef-a137-35e37fdc3cdf",
+      "source_url": "https://www.flickr.com/photos/148158860@N03/36537478442",
+      "file_url": "https://live.staticflickr.com/4430/36537478442_ce7cd17b8b_b.jpg",
+      "title": "Planted Rhizophora Seedling = 植栽後活着したRHIZOPHORA",
+      "author": "JIRCAS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.03,
+        "top": 0.1,
+        "width": 0.62,
+        "height": 0.82
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). JIRCAS: hàng cây đước (Rhizophora) non mới trồng đã bén rễ trên bãi bùn, rừng ngập mặn lớn phía sau. Cắt bỏ viền đen của phim và cọc đỏ bên phải; còn một cọc tre nhỏ không chữ. Nguồn 1024x712."
+    },
+    "learn.explore.explore_seeds": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "0abdf059-1b26-4483-9d3b-6309d222204b",
+      "source_url": "https://www.flickr.com/photos/44124348109@N01/47708032512",
+      "file_url": "https://live.staticflickr.com/65535/47708032512_da436465a8_b.jpg",
+      "title": "Seychelles Fruit Bat",
+      "author": "jurvetson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Dơi quả Seychelles (Pteropus seychellensis) treo trên cành, cầm một quả chín; hoang dã. Đang cầm quả, chưa thấy cắn (đề xuất sửa alt ở ticket). Nguồn 1024x804."
+    },
+    "learn.explore.explore_return": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Keel-billed_Toucan_(47081220814).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Keel-billed_Toucan_%2847081220814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Keel-billed Toucan (47081220814)",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Chim tu-căng mỏ sừng (keel-billed) đậu cành rêu giữa rừng xanh; không chuồng. Nguồn 3422x2738."
+    },
+    "arrange.arrange_tall": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/giu-thien-nhien.arrange.arrange_tall.jpg",
+        "method": "drawn"
+      },
+      "title": "The same hill with young trees grown tall",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai6.mjs."
+    },
+    "arrange.arrange_hill": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/giu-thien-nhien.arrange.arrange_hill.jpg",
+        "method": "drawn"
+      },
+      "title": "A bare brown hill with only dry grass",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai6.mjs."
+    },
+    "arrange.arrange_hunters": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/giu-thien-nhien.arrange.arrange_hunters.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick forest with an owl and a fox",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai6.mjs."
+    },
+    "arrange.arrange_saplings": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/giu-thien-nhien.arrange.arrange_saplings.jpg",
+        "method": "drawn"
+      },
+      "title": "Small young trees dotted across the bare hill",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai6.mjs."
+    },
+    "arrange.arrange_seeds": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/giu-thien-nhien.arrange.arrange_seeds.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird flying over tall trees and new seedlings",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai6.mjs."
+    },
+    "arrange.arrange_insects": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/giu-thien-nhien.arrange.arrange_insects.jpg",
+        "method": "drawn"
+      },
+      "title": "Butterflies, bees and small birds among the trees",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai6.mjs."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_reserve"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_return"
+    },
+    "q2.q2_replant": {
+      "same_as": "learn.explore.explore_plant"
+    },
+    "q2.q2_melt": {
+      "same_as": "explore_freeze",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q2.q2_bounce": {
+      "same_as": "explore_everything",
+      "lesson": "anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_seeds"
+    },
+    "q3.q3_native": {
+      "same_as": "explore_space",
+      "lesson": "cay-song-the-nao/hat-di-xa"
+    },
+    "q3.q3_cactus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saguaro_Cactus_-_Carnegiea_gigantea_(32707607733).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Saguaro_Cactus_-_Carnegiea_gigantea_%2832707607733%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Saguaro Cactus - Carnegiea gigantea (32707607733)",
+      "author": "Joyce Cory on Flickr as docentjoyce",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). Xương rồng saguaro cao giữa sa mạc Arizona, trời xanh, hoa dại vàng; không người, không đường. Cắt vuông cho lựa chọn 4:5. Nguồn 2984x2236."
+    },
+    "q3.q3_pine": {
+      "same_as": "q3_snow",
+      "lesson": "am-thanh-quanh-ta/to-va-nho-gan-va-xa"
+    },
+    "q3.q3_field": {
+      "same_as": "arrange_field",
+      "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
+    },
+    "q4": {
+      "same_as": "q4.q4_eat"
+    },
+    "q4.q4_sprout": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/giu-thien-nhien.q4.q4_sprout.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny fig tree sprouting on open ground",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai6.mjs."
+    },
+    "q4.q4_eat": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/giu-thien-nhien.q4.q4_eat.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird eating a fig on a tree",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai6.mjs."
+    },
+    "q4.q4_fly": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/giu-thien-nhien.q4.q4_fly.jpg",
+        "method": "drawn"
+      },
+      "title": "The bird flying over open ground",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai6.mjs."
+    },
+    "q5": {
+      "same_as": "explore_reef",
+      "lesson": "am-thanh-quanh-ta/am-thanh-duoi-nuoc"
+    },
+    "q6": {
+      "same_as": "arrange.arrange_hill"
+    },
+    "vocab.nature_reserve": {
+      "same_as": "learn.explore.explore_reserve"
+    },
+    "vocab.replant": {
+      "same_as": "learn.explore.explore_plant"
+    },
+    "vocab.native": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_beech_in_spruce_forest.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Young_beech_in_spruce_forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young beech in spruce forest",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). Ảnh mượn cay-song-the-nao/hat-di-xa learn.explore.explore_space, cắt riêng vuông phần dưới quanh cây dẻ non cho thẻ từ 4:3 (gốc dọc 3:4 lệch ×1,78). Lựa chọn q3_native vẫn same_as ảnh gốc."
+    },
+    "vocab.mangrove": {
+      "same_as": "tray_mangrove",
+      "lesson": "cay-song-the-nao/hat-di-xa"
+    },
+    "reward.cassowary_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casuarius_casuarius_346814464.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Casuarius_casuarius_346814464.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Casuarius casuarius 346814464",
+      "author": "Oscar Dove",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.33,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). Đà điểu đầu mào phương nam trong rừng mưa, thấy rõ mào, cổ xanh, yếm đỏ. Cắt vuông lệch phải giữ đầu và thân. Nguồn 2048x1365."
+    }
+  }
+}

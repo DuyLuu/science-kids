@@ -1,0 +1,268 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "explore_better",
+      "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
+    },
+    "w1.w1_wild": {
+      "same_as": "arrange_wild",
+      "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
+    },
+    "w1.w1_bare": {
+      "same_as": "arrange_bare",
+      "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
+    },
+    "w1.w1_field": {
+      "same_as": "arrange_field",
+      "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
+    },
+    "w2": {
+      "same_as": "tray.tray_turtle",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "learn.explore.explore_few": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "2df5f157-d984-4caf-b0df-14f07690391a",
+      "source_url": "https://www.flickr.com/photos/89926270@N00/5695817736",
+      "file_url": "https://live.staticflickr.com/2789/5695817736_93119b20af_b.jpg",
+      "title": "Baby Orangutan",
+      "author": "Ellen Munro",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Đười ươi mẹ ôm con trên thân cây trong rừng; không chuồng, không người. 3:2 hợp ô Học 1:1 và lựa chọn 5:2 q1. Nguồn 1024x686."
+    },
+    "learn.explore.explore_taken": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Manis_pentadactyla_pentadactyla_462300623.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Manis_pentadactyla_pentadactyla_462300623.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Manis pentadactyla pentadactyla 462300623",
+      "author": "Yung-Lun Lin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Tê tê Trung Hoa (có ở Việt Nam) bò trên lá khô ngoài tự nhiên (iNaturalist), thấy rõ vảy; không tay người, không lồng. Không có ảnh tê tê Java hoang dã đủ đẹp; fact chung cho tê tê nên đúng loài. Nguồn 2048x1367."
+    },
+    "learn.explore.explore_plants": {
+      "source": "Openverse/iNaturalist",
+      "openverse_id": "4065f2e9-3f74-4138-bd32-3d5ec5cc05f6",
+      "source_url": "https://www.inaturalist.org/photos/287083730",
+      "file_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287083730/original.jpg",
+      "title": "Paphiopedilum lowii",
+      "author": "Lexi Amico",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Lan hài Paphiopedilum lowii hoa vàng tím mọc trên đá có rêu; không chậu, không nhãn. Khác màu thẻ tray_orchid. Nguồn 2048x1672."
+    },
+    "learn.explore.explore_help": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_panda_eating_bamboo.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Giant_panda_eating_bamboo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giant panda eating bamboo",
+      "author": "Kevin Dooley",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Gấu trúc lớn ngồi ăn tre trên cỏ, nền đá; không chuồng, không người. Vuông. Nguồn 2592x2592."
+    },
+    "tray.tray_home": {
+      "same_as": "learn.explore.explore_few"
+    },
+    "tray.tray_taken": {
+      "same_as": "learn.explore.explore_taken"
+    },
+    "tray.tray_koala": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phascolarctos_cinereus_ssp._victor.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Phascolarctos_cinereus_ssp._victor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Phascolarctos cinereus ssp. victor",
+      "author": "Graeme Lunt",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Gấu túi ôm thân cây bạch đàn ngoài tự nhiên (Victoria); không người bế. 1,43 hợp thẻ 1:1 và lựa chọn 5:2 bài 6 w1. Nguồn 2048x1428."
+    },
+    "tray.tray_crane": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grus_antigone_-_01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Grus_antigone_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grus antigone - 01",
+      "author": "User:Nino Barbieri",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Sếu đầu đỏ đứng kiếm ăn trong vùng nước nông, đầu đỏ rõ; không người, không vòng chân. Khác ảnh sarus_crane_card của Explorer. Nguồn 3072x2048."
+    },
+    "tray.tray_redpanda": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red_Panda_%2824986761703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Red Panda (24986761703)",
+      "author": "Mathias Appel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Gấu trúc đỏ trên cành cây có rêu; không lưới, không người. 3:2 hợp thẻ 1:1 và từ rare 4:3. Nguồn 3900x2583."
+    },
+    "tray.tray_shark": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_shark_(Sphyrna_lewini)_Costa_Rica_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Scalloped_hammerhead_shark_%28Sphyrna_lewini%29_Costa_Rica_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Scalloped hammerhead shark (Sphyrna lewini) Costa Rica (cropped)",
+      "author": "Kris-Mikael Krister",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Cá mập đầu búa vây sò bơi trong nước xanh, thấy rõ đầu búa; không thợ lặn, không lưới. Nguồn 1633x1003."
+    },
+    "tray.tray_tuna": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GFNMS_bluefin_tuna_(49040302228).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/GFNMS_bluefin_tuna_%2849040302228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "GFNMS bluefin tuna (49040302228)",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:GFNMS_bluefin_tuna_(49040302228).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.667
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). NOAA vườn biển Greater Farallones (PD): đàn cá ngừ vây xanh đang bơi. Cắt 3:2 phần trên, bỏ biểu tượng ở góc dưới phải; hợp thẻ 1:1 và lựa chọn 5:2 bài 6 w1. Nguồn 1080x1080."
+    },
+    "tray.tray_orchid": {
+      "source": "Openverse/iNaturalist",
+      "openverse_id": "a656bd27-5fb8-4c09-835b-58c9d1df4807",
+      "source_url": "https://www.inaturalist.org/photos/206968022",
+      "file_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206968022/original.jpeg",
+      "title": "Paphiopedilum",
+      "author": "Elaine Fieth",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "crop": {
+        "left": 0.14,
+        "top": 0,
+        "width": 0.86,
+        "height": 1
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). Lan hài hoa trắng sọc xanh tía, lá xanh; khác màu ảnh explore_plants. Cắt bỏ sợi dây bên trái về 1,15:1 (vẫn hợp lựa chọn 5:2 bài 6 w1, lệch ×2,17); nền sau còn mờ lưới vườn. Nguồn 2048x1536."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_help"
+    },
+    "q1.q1_few": {
+      "same_as": "learn.explore.explore_few"
+    },
+    "q1.q1_many": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starling_Murmuration_-_%27The_face%27_(49014625696).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Starling_Murmuration_-_%27The_face%27_%2849014625696%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starling Murmuration - 'The face' (49014625696)",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Đàn sáo đá rất lớn uốn lượn trên trời chiều; không người, không nhà. Nguồn 4001x2667."
+    },
+    "q1.q1_fly": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aquila_chrysaetos_USFWS.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Aquila_chrysaetos_USFWS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aquila chrysaetos USFWS",
+      "author": "Dewhurst, Donna",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Aquila_chrysaetos_USFWS.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.18,
+        "width": 1,
+        "height": 0.63
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). Ảnh mượn, cắt riêng cho thẻ lựa chọn 5:2 (cùng nguồn, cùng title với chỗ gốc am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong q3.q3_eagle). Ảnh gốc dọc 764x1050; cắt ngang 1,15:1 giữ thân và gần hết hai cánh, lệch ×2,17."
+    },
+    "q2": {
+      "same_as": "tray_oak",
+      "lesson": "bao-ve-thien-nhien/luoi-thuc-an"
+    },
+    "q2.q2_endangered": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_tiger_in_the_Ranthambore_National_Park_(2019).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/A_tiger_in_the_Ranthambore_National_Park_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A tiger in the Ranthambore National Park (2019)",
+      "author": "Kandukuru Nagarjun from Bangalore, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Hổ hoang dã đi trong cỏ cao, vườn quốc gia Ranthambore; không xe, không người, không con mồi. 1,78 hợp thẻ từ 1:1 và từ 4:3. Nguồn 4317x2428."
+    },
+    "q2.q2_tiny": {
+      "same_as": "explore_small",
+      "lesson": "bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien"
+    },
+    "q2.q2_frozen": {
+      "same_as": "explore_freeze",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q3": {
+      "same_as": "tray.tray_koala"
+    },
+    "q3.q3_forest": {
+      "same_as": "explore_habitat",
+      "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
+    },
+    "q3.q3_beach": {
+      "same_as": "explore_babies",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "q3.q3_litter": {
+      "same_as": "q3_litter",
+      "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
+    },
+    "q3.q3_flowers": {
+      "same_as": "explore_fewer",
+      "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
+    },
+    "q4": {
+      "same_as": "explore_air",
+      "lesson": "am-thanh-quanh-ta/am-thanh-di-toi-tai"
+    },
+    "q4.q4_home": {
+      "same_as": "explore_forest",
+      "lesson": "bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song"
+    },
+    "q4.q4_caught": {
+      "same_as": "learn.explore.explore_taken"
+    },
+    "q4.q4_salt": {
+      "same_as": "explore_dried",
+      "lesson": "dai-duong/vi-sao-nuoc-bien-man"
+    },
+    "q5": {
+      "same_as": "explore_humpback",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_plants"
+    },
+    "vocab.endangered": {
+      "same_as": "q2.q2_endangered"
+    },
+    "vocab.rare": {
+      "same_as": "tray.tray_redpanda"
+    },
+    "vocab.wild": {
+      "same_as": "learn.explore.explore_help"
+    },
+    "vocab.orchid": {
+      "same_as": "tray.tray_orchid"
+    },
+    "reward.pangolin_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Manis_pentadactyla_I.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Manis_pentadactyla_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Manis pentadactyla I",
+      "author": "Licheng Shih",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). Tê tê Trung Hoa cuộn tròn trên lá rừng ngoài tự nhiên; không tay người. Cắt vuông. Khác ảnh explore_taken. Nguồn 2048x1536."
+    }
+  }
+}

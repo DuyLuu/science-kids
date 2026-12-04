@@ -1,0 +1,334 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "tray.tray_grass",
+      "lesson": "dai-duong/sinh-vat-phu-du"
+    },
+    "w1.w1_lily": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pink_and_white_Nymphaea_water_lily_flowers,_%D0%B1%D0%B5%D0%BB_%D0%B8_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2_%D0%BB%D0%BE%D1%82%D0%BE%D1%81.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pink_and_white_Nymphaea_water_lily_flowers%2C_%D0%B1%D0%B5%D0%BB_%D0%B8_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2_%D0%BB%D0%BE%D1%82%D0%BE%D1%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pink and white water lilies on a pond",
+      "author": "Делфина",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.533
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh tray_lily của bao-ve-thien-nhien/luoi-thuc-an, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): hoa súng trắng và hồng; giữ nguyên credit."
+    },
+    "w1.w1_caterpillar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_eating_swan_plant_leaf.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Monarch_caterpillar_eating_swan_plant_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A caterpillar eating a leaf",
+      "author": "Pseudopanax at en.wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_eating_swan_plant_leaf.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.533
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh tray_caterpillar của bao-ve-thien-nhien/luoi-thuc-an, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): sâu bướm gặm mép lá; giữ nguyên credit."
+    },
+    "w1.w1_heron": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_in_the_river.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Ardea_cinerea_in_the_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A grey heron in a river",
+      "author": "Joselodos",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.17,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh tray_heron của bao-ve-thien-nhien/luoi-thuc-an, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): diệc xám đứng cả thân; giữ nguyên credit."
+    },
+    "w2": {
+      "same_as": "learn.explore.explore_humpback",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "learn.explore.explore_hunt": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canadian_lynx_by_Keith_Williams.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Canadian_lynx_by_Keith_Williams.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Canadian lynx by Keith Williams",
+      "author": "kdee64 (Keith Williams)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.06,
+        "top": 0,
+        "width": 0.787,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1 (thẻ từ q1 1:1, w1 bài 3 crop riêng). Linh miêu Canada hoang gần hồ Annie, Yukon, bước trên tuyết, thấy rõ bàn chân to. Nguồn 1541x1213."
+    },
+    "learn.explore.explore_numbers": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "7fab5e94-bf39-4ad4-ab73-36dbf019623d",
+      "source_url": "https://www.flickr.com/photos/57557144@N06/6187109754",
+      "file_url": "https://live.staticflickr.com/6163/6187109754_eee4d0d977_b.jpg",
+      "title": "Snowshoe Hare",
+      "author": "DenaliNPS",
+      "license": "PDM 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "crop": {
+        "left": 0.15,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (04/12). Openverse/Flickr (Denali National Park, NPS): đã mở trang gốc 04/12, Flickr ghi license 10 = Public Domain Mark. Khung 1:1 (thẻ từ q1 1:1, từ prey 4:3). Thỏ tuyết (Lepus americanus) lông trắng mùa đông ngồi trên tuyết. Commons chỉ có ảnh thỏ tuyết trắng bị cành che. Nguồn 1024x683."
+    },
+    "learn.explore.explore_balance": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_and_grey_wolf_(female_from_Druid_pack,_%22Half_Black%22)_walking_in_snow_near_Lamar_River_bridge_(16054296980).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Black_and_grey_wolf_%28female_from_Druid_pack%2C_%22Half_Black%22%29_walking_in_snow_near_Lamar_River_bridge_%2816054296980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Black and grey wolf (female from Druid pack, \"Half Black\") walking in snow near Lamar River bridge (16054296980)",
+      "author": "Yellowstone National Park from Yellowstone NP, USA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Black_and_grey_wolf_(female_from_Druid_pack,_%22Half_Black%22)_walking_in_snow_near_Lamar_River_bridge_(16054296980).jpg",
+      "crop": {
+        "left": 0.27,
+        "top": 0,
+        "width": 0.669,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1 (hình câu q5 4:3, từ balance 4:3 lệch ×1,33). Sói xám bầy Druid đi trong tuyết gần cầu sông Lamar, Yellowstone (NPS/Jim Peaco 2003); không vòng cổ thấy được. Nguồn 2464x1648."
+    },
+    "learn.explore.explore_small": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ladybug_eating_aphids._(49485764276).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ladybug_eating_aphids._%2849485764276%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ladybug eating aphids. (49485764276)",
+      "author": "DAVID S. FERRY III from PLANT CITY,FL., U.S.A.",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.33,
+        "top": 0.1,
+        "width": 0.5,
+        "height": 0.609
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1. Bọ rùa đỏ trên ngọn cây non, đám rệp xanh bám kín đầu ngọn ngay phía trên. Nguồn 3380x2776."
+    },
+    "arrange.arrange_fewer_lynx": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.arrange.arrange_fewer_lynx.jpg",
+        "method": "drawn"
+      },
+      "title": "One lynx, two hares and young plants",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai2.mjs"
+    },
+    "arrange.arrange_many_hares": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.arrange.arrange_many_hares.jpg",
+        "method": "drawn"
+      },
+      "title": "Many white hares and one lynx far away",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai2.mjs"
+    },
+    "arrange.arrange_fewer_hares": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.arrange.arrange_fewer_hares.jpg",
+        "method": "drawn"
+      },
+      "title": "Three lynx and only two hares hiding",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai2.mjs"
+    },
+    "arrange.arrange_more_lynx": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.arrange.arrange_more_lynx.jpg",
+        "method": "drawn"
+      },
+      "title": "Many hares and three lynx at the forest edge",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai2.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A snowy pine forest",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai2.mjs"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_small"
+    },
+    "q1.q1_prey": {
+      "same_as": "learn.explore.explore_numbers"
+    },
+    "q1.q1_predator": {
+      "same_as": "learn.explore.explore_hunt"
+    },
+    "q1.q1_producer": {
+      "same_as": "learn.explore.explore_producers",
+      "lesson": "bao-ve-thien-nhien/luoi-thuc-an"
+    },
+    "q2": {
+      "same_as": "q4.q4_zebra",
+      "lesson": "bao-ve-thien-nhien/luoi-thuc-an"
+    },
+    "q2.q2_eagle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Eagle_Soaring_on_Seedskadee_NWR_(12780167083).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Golden_Eagle_Soaring_on_Seedskadee_NWR_%2812780167083%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Golden Eagle Soaring on Seedskadee NWR (12780167083)",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Golden_Eagle_Soaring_on_Seedskadee_NWR_(12780167083).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.606
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 5:2. Đại bàng vàng (Aquila chrysaetos) lượn, cánh dang rộng trên trời xanh, khu bảo tồn Seedskadee (Wyoming, USFWS). Thay ảnh mượn q3_eagle của am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong: ảnh đó dọc 0,73:1, đại bàng xoay cánh đứng, không crop được 5:2 hay 4:3. Nguồn 1538x1016."
+    },
+    "q2.q2_giraffe": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giraffe_at_her_breakfast_table_(52773174951).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Giraffe_at_her_breakfast_table_%2852773174951%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giraffe at her breakfast table (52773174951)",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.518
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh explore_consumers của bao-ve-thien-nhien/luoi-thuc-an, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): đầu hươu cao cổ ăn lá ngọn cây keo; giữ nguyên credit."
+    },
+    "q2.q2_bee": {
+      "same_as": "learn.explore.explore_vibration",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_recall",
+      "lesson": "bao-ve-thien-nhien/luoi-thuc-an"
+    },
+    "q3.q3_bare": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "0e2d50ed-d8de-4ae8-b1c7-a8b7344018a8",
+      "source_url": "https://www.flickr.com/photos/139791896@N06/34527089925",
+      "file_url": "https://live.staticflickr.com/4164/34527089925_40cd00773d_b.jpg",
+      "title": "Rabbit warren in herb-rich sward on mobile sand",
+      "author": "Mary Gillham Archive Project",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.622
+      },
+      "note": "SK-098 designer 1 (04/12). Openverse/Flickr (Mary Gillham Archive Project): đã mở trang gốc 04/12, CC BY 2.0. Thẻ 5:2, cắt bỏ dấu lưu trữ góc dưới trái. Bãi cỏ bị thỏ gặm trụi lộ đất, có lỗ hang thỏ; không con vật. Nguồn 1024x658."
+    },
+    "q3.q3_grass": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flocking_Back_to_the_Hills_of_Cronan_Ranch_(41210199325).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Flocking_Back_to_the_Hills_of_Cronan_Ranch_%2841210199325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Thick green grass in the sun",
+      "author": "blmcalifornia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Flocking_Back_to_the_Hills_of_Cronan_Ranch_(41210199325).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh tray_grass của dai-duong/sinh-vat-phu-du, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): bãi cỏ dày dưới nắng; giữ nguyên credit."
+    },
+    "q3.q3_flowers": {
+      "same_as": "learn.explore.explore_fewer",
+      "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
+    },
+    "q4": {
+      "same_as": "q4.q4_aphids"
+    },
+    "q4.q4_healthy": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.q4.q4_healthy.jpg",
+        "method": "drawn"
+      },
+      "title": "A healthy rose stem with new leaves and a bud",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai2.mjs"
+    },
+    "q4.q4_aphids": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.q4.q4_aphids.jpg",
+        "method": "drawn"
+      },
+      "title": "A rose stem covered in tiny green aphids",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai2.mjs"
+    },
+    "q4.q4_arrive": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien.q4.q4_arrive.jpg",
+        "method": "drawn"
+      },
+      "title": "Two ladybirds landing on the stem with aphids",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai2.mjs"
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_balance"
+    },
+    "q6": {
+      "same_as": "q6",
+      "lesson": "bao-ve-thien-nhien/luoi-thuc-an"
+    },
+    "vocab.predator": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Eagle_Soaring_on_Seedskadee_NWR_(12780167083).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Golden_Eagle_Soaring_on_Seedskadee_NWR_%2812780167083%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Golden Eagle Soaring on Seedskadee NWR (12780167083)",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Golden_Eagle_Soaring_on_Seedskadee_NWR_(12780167083).jpg",
+      "crop": {
+        "left": 0.06,
+        "top": 0,
+        "width": 0.881,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (04/12). Cùng ảnh đại bàng vàng lượn với q2_eagle, crop riêng 4:3 cho thẻ từ; thay ảnh mượn q3_eagle (dọc) như q2_eagle."
+    },
+    "vocab.prey": {
+      "same_as": "learn.explore.explore_numbers"
+    },
+    "vocab.balance": {
+      "same_as": "learn.explore.explore_balance"
+    },
+    "vocab.hare": {
+      "same_as": "arrange.arrange_many_hares"
+    },
+    "reward.wolf_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Junction_Butte_Pack_photographed_from_a_fixed-wing_during_wolf_study_(49235371881).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Junction_Butte_Pack_photographed_from_a_fixed-wing_during_wolf_study_%2849235371881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Junction Butte Pack photographed from a fixed-wing during wolf study (49235371881)",
+      "author": "Yellowstone National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Junction_Butte_Pack_photographed_from_a_fixed-wing_during_wolf_study_(49235371881).jpg",
+      "crop": {
+        "left": 0.18,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Bầy sói Junction Butte đi trên tuyết, chụp từ máy bay nghiên cứu (NPS/Dan Stahler), bóng sói dài trên tuyết. Nguồn 5880x3920."
+    }
+  }
+}

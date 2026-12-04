@@ -1,0 +1,356 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_soft",
+      "lesson": "am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui"
+    },
+    "w2": {
+      "same_as": "learn.explore.explore_sun",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay"
+    },
+    "w2.w2_food": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 2310 Mangoes on the Tree",
+      "author": "Plant Industry, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.24,
+        "width": 1,
+        "height": 0.596
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh explore_store của cay-song-the-nao/la-lam-thuc-an-cho-cay, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as vuông lệch ×2,5): chùm xoài trên cành, giữ nguyên credit."
+    },
+    "w2.w2_stone": {
+      "same_as": "w1.w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "w2.w2_rain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dirty_Raindrops_(56193806).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dirty_Raindrops_%2856193806%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dirty Raindrops",
+      "author": "Mediopathin",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh q2_rain của nuoc-doi-dang/nong-len-lanh-di, crop riêng 5:2 cho thẻ lựa chọn ba ô: giọt mưa trên vũng nước, giữ nguyên credit."
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_eaters",
+      "lesson": "dai-duong/sinh-vat-phu-du"
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_eating_dandelions.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Oryctolagus_cuniculus_eating_dandelions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oryctolagus cuniculus eating dandelions",
+      "author": "Gidzy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.669
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1 (câu q5 4:3 ×1,33). Thỏ châu Âu hoang, Yealand Redmayne (Anh), đang gặm cỏ lẫn bồ công anh. Nguồn 2592x3872."
+    },
+    "learn.explore.explore_producers": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kelp_Forest_(43863888325).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Kelp_Forest_%2843863888325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kelp Forest (43863888325)",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Kelp_Forest_(43863888325).jpg",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.665,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1. Rừng tảo bẹ khổng lồ, đàn cá nhỏ, nắng rọi; không thợ lặn. Nguồn 3008x2000."
+    },
+    "learn.explore.explore_consumers": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giraffe_at_her_breakfast_table_(52773174951).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Giraffe_at_her_breakfast_table_%2852773174951%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giraffe at her breakfast table (52773174951)",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0.06,
+        "width": 0.7,
+        "height": 0.906
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1. Hươu cao cổ hoang ở Zimanga (Nam Phi) ăn lá ngọn cây keo. Nguồn 6449x4983."
+    },
+    "learn.explore.explore_web": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/luoi-thuc-an.learn.explore.explore_web.jpg",
+        "method": "drawn"
+      },
+      "title": "Plants and animals joined by many thin paper strips",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai1.mjs"
+    },
+    "tray.tray_producer": {
+      "same_as": "learn.explore.explore_producers"
+    },
+    "tray.tray_consumer": {
+      "same_as": "learn.explore.explore_consumers"
+    },
+    "tray.tray_grass": {
+      "same_as": "tray.tray_grass",
+      "lesson": "dai-duong/sinh-vat-phu-du"
+    },
+    "tray.tray_lily": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pink_and_white_Nymphaea_water_lily_flowers,_%D0%B1%D0%B5%D0%BB_%D0%B8_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2_%D0%BB%D0%BE%D1%82%D0%BE%D1%81.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Pink_and_white_Nymphaea_water_lily_flowers%2C_%D0%B1%D0%B5%D0%BB_%D0%B8_%D1%80%D0%BE%D0%B7%D0%BE%D0%B2_%D0%BB%D0%BE%D1%82%D0%BE%D1%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pink and white water lilies on a pond",
+      "author": "Делфина",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Hoa súng trắng và hồng giữa lá tròn. Nguồn 4000x3000."
+    },
+    "tray.tray_oak": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20130425Quercus_robur01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/20130425Quercus_robur01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A lone oak tree in a meadow",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Cây sồi Anh (Quercus robur) đứng một mình giữa đồng cỏ. Nguồn 2000x1500."
+    },
+    "tray.tray_anemone": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_anemone_at_Kingman_Reef_NWR_(5123998300).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sea_anemone_at_Kingman_Reef_NWR_%285123998300%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A sea anemone",
+      "author": "U.S. Fish and Wildlife Service Headquarters",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_anemone_at_Kingman_Reef_NWR_(5123998300).jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.8,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Hải quỳ ở rạn Kingman (USFWS), không cá hề. Nguồn 1800x1438."
+    },
+    "tray.tray_caterpillar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_eating_swan_plant_leaf.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Monarch_caterpillar_eating_swan_plant_leaf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A caterpillar eating a leaf",
+      "author": "Pseudopanax at en.wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Monarch_caterpillar_eating_swan_plant_leaf.jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Sâu bướm vua gặm mép lá, thấy lá khuyết. Nguồn 2048x1536."
+    },
+    "tray.tray_heron": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_in_the_river.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Ardea_cinerea_in_the_river.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A grey heron in a river",
+      "author": "Joselodos",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Diệc xám đứng trong nước nông, không ngậm cá. Nguồn 12000x8000."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q1.q1_sunflower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Under_a_Deep_Blue_Sky_(9471211190).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Under_a_Deep_Blue_Sky_%289471211190%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Under a Deep Blue Sky (9471211190)",
+      "author": "cogdogblog",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-098 designer 1 (03/12 lượt 7). Lựa chọn 5:2 (×1,67). Một bông hướng dương dưới trời xanh. Nguồn 4051x2699."
+    },
+    "q1.q1_frog": {
+      "same_as": "learn.explore.explore_animal",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q1.q1_owl": {
+      "same_as": "q3.q3_owl",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q2": {
+      "same_as": "tray.tray_grass",
+      "lesson": "dai-duong/sinh-vat-phu-du"
+    },
+    "q2.q2_producer": {
+      "same_as": "learn.explore.explore_producers"
+    },
+    "q2.q2_consumer": {
+      "same_as": "learn.explore.explore_consumers"
+    },
+    "q2.q2_predator": {
+      "same_as": "tray.tray_wolf",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3": {
+      "same_as": "tray.tray_heron"
+    },
+    "q3.q3_ladybird": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_on_a_leaf.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Coccinella_septempunctata_on_a_leaf.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A seven-spot ladybird on a leaf",
+      "author": "Link89",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Coccinella_septempunctata_on_a_leaf.JPG",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Lựa chọn 4:5. Bọ rùa bảy chấm trên lá. Nguồn 2288x1712."
+    },
+    "q3.q3_whaleshark": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rhincodon_typus_fgbnms.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Rhincodon_typus_fgbnms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A whale shark",
+      "author": "FGBNMS/Eckert",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Rhincodon_typus_fgbnms.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.62,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Lựa chọn 4:5 (×1,16). Cá mập voi (FGBNMS/NOAA), giữ đầu và thân có chấm. Nguồn 1778x1185."
+    },
+    "q3.q3_moss": {
+      "same_as": "learn.explore.explore_moss",
+      "lesson": "cay-song-the-nao/re-hut-nuoc"
+    },
+    "q3.q3_bamboo": {
+      "same_as": "arrange.arrange_stem",
+      "lesson": "cay-song-the-nao/nuoc-di-trong-than-cay"
+    },
+    "q4": {
+      "same_as": "tray.tray_oak"
+    },
+    "q4.q4_lion": {
+      "same_as": "tray.tray_lion",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q4.q4_grass": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giraffe_and_her_calf_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Giraffe_and_her_calf_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Golden grass on the savanna",
+      "author": "Lisa H lh_photography",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.72,
+        "top": 0.2,
+        "width": 0.28,
+        "height": 0.42
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1, từ grassland 4:3. Masai Mara; cắt phần đồng cỏ vàng bên phải, không con vật. Nguồn 5184x3456."
+    },
+    "q4.q4_zebra": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grazing_zebra_(33534918701).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Grazing_zebra_%2833534918701%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grazing zebra (33534918701)",
+      "author": "Francisco Anzola from United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0.42,
+        "width": 0.348,
+        "height": 0.5
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Cắt một con ngựa vằn cúi gặm cỏ (hồ Nakuru). Nguồn 5747x4000."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_standing.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Vulpes_vulpes_standing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A red fox standing in a meadow",
+      "author": "Thiele, Jim",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_standing.jpg",
+      "note": "SK-098 designer 1 (03/12 lượt 7). Câu hỏi 4:3. Cáo đỏ đứng trên đồng cỏ (USFWS), không con mồi. Nguồn 1897x1261."
+    },
+    "vocab.food_web": {
+      "same_as": "learn.explore.explore_web"
+    },
+    "vocab.producer": {
+      "same_as": "tray.tray_oak"
+    },
+    "vocab.consumer": {
+      "same_as": "tray.tray_caterpillar"
+    },
+    "vocab.grassland": {
+      "same_as": "q4.q4_grass"
+    },
+    "reward.krill_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Euphausia_superba.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Euphausia_superba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "An Antarctic krill",
+      "author": "Dr. Wayne Trivelpiece",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Euphausia_superba.jpg",
+      "crop": {
+        "left": 0.16,
+        "top": 0,
+        "width": 0.68,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Tôm krill Nam Cực (NOAA, Wayne Trivelpiece), nền tối. Nguồn 4240x2893."
+    }
+  }
+}

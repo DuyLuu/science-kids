@@ -1,0 +1,275 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "explore_species",
+      "lesson": "bao-ve-thien-nhien/khi-mot-loai-bien-mat"
+    },
+    "w2": {
+      "same_as": "explore_hollow",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc"
+    },
+    "w2.w2_wetland": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sandhill_cranes_in_a_shallow_wetland_at_Sherburne_National_Wildlife_Refuge_(38413763761).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sandhill_cranes_in_a_shallow_wetland_at_Sherburne_National_Wildlife_Refuge_%2838413763761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sandhill cranes in a shallow wetland at Sherburne National Wildlife Refuge (38413763761)",
+      "author": "USFWS Midwest Region from United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Ảnh mượn, cắt riêng cho thẻ lựa chọn 5:2 (cùng nguồn, cùng title với chỗ gốc song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc learn.explore.explore_birds). Để nguyên khung 3:2 (gốc cắt vuông), lệch ×1,67."
+    },
+    "w2.w2_desert": {
+      "same_as": "explore_recall",
+      "lesson": "cay-song-the-nao/cay-thich-nghi-voi-noi-kho"
+    },
+    "w2.w2_glacier": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glacier Bay National Park Aerial Survey La Perouse Glacier-Alaska",
+      "author": "Forest Service Alaska Region, USDA",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Ảnh mượn, cắt riêng cho thẻ lựa chọn 5:2 (cùng nguồn, cùng title với chỗ gốc nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao learn.explore.explore_glacier). Để nguyên khung 4:3 (gốc cắt dọc), lệch ×1,88."
+    },
+    "learn.explore.explore_habitat": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "33ba2714-b48b-4983-a5a9-fc1e3ae67549",
+      "source_url": "https://www.flickr.com/photos/34615979@N00/15112557409",
+      "file_url": "https://live.staticflickr.com/5567/15112557409_b3bba17f31_b.jpg",
+      "title": "Tropical Stream",
+      "author": "~jar{}",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Suối nhỏ giữa rừng mưa rậm, dương xỉ, cây cao; không người, không lối đi. Tỉ lệ 1,25 hợp ô Học 1:1, thẻ từ 1:1, từ 4:3 và lựa chọn 4:5 ở bài 5 q3. Nguồn 1024x819."
+    },
+    "learn.explore.explore_forest": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "882e44ef-9e13-4239-a0ad-ffec005dc24d",
+      "source_url": "https://www.flickr.com/photos/47535825@N02/8764763012",
+      "file_url": "https://live.staticflickr.com/5334/8764763012_96cc8d036d_b.jpg",
+      "title": "patterns of deforestation in the jungle.",
+      "author": "sderle",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Chụp từ máy bay: mảng rừng xanh thẫm xen ô ruộng, ranh giới rõ; không lửa, không máy, không người. 4:3 hợp ô Học và lựa chọn 5:2 (q2, bài 5 q4). Nguồn 1024x768."
+    },
+    "learn.explore.explore_water": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "442efccb-7844-4879-a0c1-71fcb07e88d5",
+      "source_url": "https://www.flickr.com/photos/26344495@N05/52102838838",
+      "file_url": "https://live.staticflickr.com/65535/52102838838_977360b29e_b.jpg",
+      "title": "Plastic bottle on the river bank",
+      "author": "Ivan Radic",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.8,
+        "height": 1
+      },
+      "note": "SK-098 designer (04/12, sửa ảnh chai theo tester): thay ảnh cũ 49867094488 (nhãn \"PROTEIN\" + tên hãng đọc được). Một chai nhựa trong, nắp đỏ, không nhãn, không chữ, mắc trong cỏ khô sát mép nước; nước phản chiếu trời; không người, không con vật. Cắt bỏ 20% bên phải (cỏ trống) để chai gần giữa khi lấp ô Học 1:1, thẻ q1 và thẻ từ 4:3. Nguồn 1024x681."
+    },
+    "learn.explore.explore_better": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "17500fee-8982-4077-88d3-438f9fad3a5b",
+      "source_url": "https://www.flickr.com/photos/7656600@N06/16009567085",
+      "file_url": "https://live.staticflickr.com/8663/16009567085_27f135ec08_b.jpg",
+      "title": "Kingfisher before dark - explorered !",
+      "author": "coniferconifer",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.156,
+        "top": 0,
+        "width": 0.844,
+        "height": 1
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). Chim bói cá thường đậu ở bờ dốc sát mặt sông, thấy rõ nước; cắt bỏ phần mờ bên trái về 3:2. Ảnh không có cành (đề xuất sửa alt ở ticket). Nguồn 1024x576."
+    },
+    "arrange.arrange_park": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "0f98adf3-e1e3-4726-a4cc-2c6945398506",
+      "source_url": "https://www.flickr.com/photos/24350382@N07/3511323186",
+      "file_url": "https://live.staticflickr.com/3414/3511323186_3c951d8d02_b.jpg",
+      "title": "Leucothoe Pond, Leonardslee Gardens",
+      "author": "Leimenide",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Vườn Leonardslee: cây to, bụi hoa, ao có lau sậy ven bờ; không người, không ghế, không biển. Thẻ 1:1 lệch ×1,33. Nguồn 1024x768."
+    },
+    "arrange.arrange_wild": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dipterocarp_Forest_at_Danum_Valley_(13997709808).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Dipterocarp_Forest_at_Danum_Valley_%2813997709808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dipterocarp Forest at Danum Valley (13997709808)",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Rừng mưa nguyên sinh Danum (Bóc-nê-ô) nhiều tầng nhìn từ bìa rừng; không suối, không người. 4:3 hợp thẻ 1:1, từ 4:3 và lựa chọn 5:2 bài 5 w1. Nguồn 2048x1536."
+    },
+    "arrange.arrange_bare": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "7c801f8f-6b87-44ba-aabf-eb4d238b0811",
+      "source_url": "https://www.flickr.com/photos/15124919@N05/7015847821",
+      "file_url": "https://live.staticflickr.com/6060/7015847821_de6be6f8c2_b.jpg",
+      "title": "The Pilliga, land cleared for CSG well pad",
+      "author": "kateausburn",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Bãi đất đỏ vừa san phẳng, không cây cỏ, rừng bạch đàn ở xa; không máy, không người, không biển. Tên nguồn nhắc giếng khí, ảnh không có công trình. Nguồn 1024x682."
+    },
+    "arrange.arrange_field": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "c9887e0b-67b4-4863-97e0-e6239fc45a12",
+      "source_url": "https://www.flickr.com/photos/51251271@N00/494312811",
+      "file_url": "https://live.staticflickr.com/199/494312811_df075a1b89_b.jpg",
+      "title": "corn rows",
+      "author": "iowa_spirit_walker",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Ruộng ngô non thẳng hàng tới chân trời; không người, không máy. 4:3 hợp thẻ 1:1, lựa chọn 5:2 bài 5 w1 và lựa chọn 4:5 bài 6 q3. Nguồn 1024x768."
+    },
+    "q1": {
+      "same_as": "arrange.arrange_park"
+    },
+    "q1.q1_habitat": {
+      "same_as": "learn.explore.explore_habitat"
+    },
+    "q1.q1_litter": {
+      "same_as": "learn.explore.explore_water"
+    },
+    "q1.q1_rock": {
+      "same_as": "w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q2": {
+      "same_as": "arrange.arrange_wild"
+    },
+    "q2.q2_lose": {
+      "same_as": "learn.explore.explore_forest"
+    },
+    "q2.q2_food": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 2310 Mangoes on the Tree",
+      "author": "Plant Industry, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Ảnh mượn, cắt riêng cho thẻ lựa chọn 5:2 (cùng nguồn, cùng title với chỗ gốc cay-song-the-nao/la-lam-thuc-an-cho-cay learn.explore.explore_store). Để nguyên khung 3:2 (gốc cắt vuông), lệch ×1,68."
+    },
+    "q2.q2_rain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dirty_Raindrops_(56193806).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dirty_Raindrops_%2856193806%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dirty Raindrops",
+      "author": "Mediopathin",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Ảnh mượn, cắt riêng cho thẻ lựa chọn 5:2 (cùng nguồn, cùng title với chỗ gốc nuoc-doi-dang/nong-len-lanh-di q2.q2_rain). Để nguyên khung 3:2 (gốc cắt vuông), lệch ×1,67."
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_better"
+    },
+    "q3.q3_litter": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "ed7a17c6-38f5-4fc0-96c9-2d5a6aca73a9",
+      "source_url": "https://www.flickr.com/photos/39935127@N05/13048486434",
+      "file_url": "https://live.staticflickr.com/7301/13048486434_9a7079d567_b.jpg",
+      "title": "Trash and debris in Bread and Cheese Creek before our spring cleanup on 4/5/14",
+      "author": "Clean Bread and Cheese Creek",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Vài mẩu rác nhựa mắc trong lá khô ở mép suối (ảnh trước buổi dọn suối); không bãi rác, không con vật, không người. Khác ảnh explore_water. Nguồn 1024x768."
+    },
+    "q3.q3_frogs": {
+      "same_as": "explore_animal",
+      "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
+    },
+    "q3.q3_muddy": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sediment_runoff_NRCS_2016a.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sediment_runoff_NRCS_2016a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sediment runoff NRCS 2016a",
+      "author": "Natural Resources Conservation Service - New Mexico, U.S. Department of Agriculture.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sediment_runoff_NRCS_2016a.jpg",
+      "note": "SK-098 designer 2 (04/12 lượt 7). USDA NRCS (PD): dòng nước bùn nâu chảy tràn qua đất trống giữa ruộng sau mưa; không người, không máy. Không phải chân đồi trọc (đề xuất sửa alt ở ticket). Nguồn 834x596."
+    },
+    "q3.q3_trees": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "c9a5847b-6418-4f15-b9cc-78a26adc2472",
+      "source_url": "https://www.flickr.com/photos/50169152@N06/11327279793",
+      "file_url": "https://live.staticflickr.com/3738/11327279793_41caee4aa6_b.jpg",
+      "title": "Molalla River Recreation Area",
+      "author": "BLM Oregon & Washington",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Sông Molalla (Oregon) nước trong, rừng xanh hai bờ; không người, không thuyền, không chim. Khác ảnh explore_better. Nguồn 1024x768."
+    },
+    "q4": {
+      "same_as": "q4.q4_bank"
+    },
+    "q4.q4_sea": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song.q4.q4_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "The bottle lying where the waves meet the sand",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai4.mjs."
+    },
+    "q4.q4_bank": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song.q4.q4_bank.jpg",
+        "method": "drawn"
+      },
+      "title": "A plastic bottle lying on a grassy riverbank",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai4.mjs."
+    },
+    "q4.q4_float": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/con-nguoi-thay-doi-noi-song.q4.q4_float.jpg",
+        "method": "drawn"
+      },
+      "title": "The bottle floating in the middle of a river",
+      "note": "SK-098 designer 2 (04/12 lượt 7). Giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai4.mjs."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_better"
+    },
+    "q6": {
+      "same_as": "explore_recall",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "vocab.habitat": {
+      "same_as": "learn.explore.explore_habitat"
+    },
+    "vocab.pollution": {
+      "same_as": "q3.q3_muddy"
+    },
+    "vocab.litter": {
+      "same_as": "learn.explore.explore_water"
+    },
+    "vocab.shelter": {
+      "same_as": "arrange.arrange_wild"
+    },
+    "reward.beaver_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beaver_animal_in_water_castor_canadensis.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Beaver_animal_in_water_castor_canadensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Beaver animal in water castor canadensis",
+      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Beaver_animal_in_water_castor_canadensis.jpg",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-098 designer 2 (04/12 lượt 7). USFWS (PD): hải ly bơi trên mặt ao cạnh cành cây; không thấy đập (đề xuất sửa alt ở ticket). Cắt vuông quanh con vật. Nguồn 2100x1400."
+    }
+  }
+}

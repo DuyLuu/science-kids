@@ -1,0 +1,319 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_hunt",
+      "lesson": "bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien"
+    },
+    "w1.w1_hare": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "7fab5e94-bf39-4ad4-ab73-36dbf019623d",
+      "source_url": "https://www.flickr.com/photos/57557144@N06/6187109754",
+      "file_url": "https://live.staticflickr.com/6163/6187109754_eee4d0d977_b.jpg",
+      "title": "Snowshoe Hare",
+      "author": "DenaliNPS",
+      "license": "PDM 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.12,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh explore_numbers của bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): thỏ tuyết, giữ đầu, tai và thân trên; giữ nguyên credit."
+    },
+    "w1.w1_wolf": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_and_grey_wolf_(female_from_Druid_pack,_%22Half_Black%22)_walking_in_snow_near_Lamar_River_bridge_(16054296980).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Black_and_grey_wolf_%28female_from_Druid_pack%2C_%22Half_Black%22%29_walking_in_snow_near_Lamar_River_bridge_%2816054296980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Black and grey wolf (female from Druid pack, \"Half Black\") walking in snow near Lamar River bridge (16054296980)",
+      "author": "Yellowstone National Park from Yellowstone NP, USA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Black_and_grey_wolf_(female_from_Druid_pack,_%22Half_Black%22)_walking_in_snow_near_Lamar_River_bridge_(16054296980).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.598
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh explore_balance của bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): sói xám đi trong tuyết; giữ nguyên credit."
+    },
+    "w1.w1_ladybird": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ladybug_eating_aphids._(49485764276).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ladybug_eating_aphids._%2849485764276%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ladybug eating aphids. (49485764276)",
+      "author": "DAVID S. FERRY III from PLANT CITY,FL., U.S.A.",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.487
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh explore_small của bao-ve-thien-nhien/san-moi-va-can-bang-tu-nhien, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): bọ rùa và đầu ngọn có rệp; giữ nguyên credit."
+    },
+    "w2": {
+      "same_as": "learn.explore.explore_recall",
+      "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
+    },
+    "learn.explore.explore_species": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wild_Sea_Otter_(17348235490).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Wild_Sea_Otter_%2817348235490%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wild Sea Otter (17348235490)",
+      "author": "Rennett Stowe from USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.697,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1 (lựa chọn q1 5:2 crop riêng). Rái cá biển hoang nằm ngửa nổi trên mặt nước, hai chân trước trên ngực. Nguồn 1590x1108."
+    },
+    "learn.explore.explore_kelp": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leather_Star_And_Purple_Sea_Urchins_(40176629520).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Leather_Star_And_Purple_Sea_Urchins_%2840176629520%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Leather Star And Purple Sea Urchins (40176629520)",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Leather_Star_And_Purple_Sea_Urchins_(40176629520).jpg",
+      "crop": {
+        "left": 0.45,
+        "top": 0.175,
+        "width": 0.55,
+        "height": 0.825
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1. Nhím biển tím trên đá đáy rừng tảo bẹ, thân tảo bẹ phía sau, một con sao biển da (NOAA National Marine Sanctuaries); không thợ lặn. Nguồn 5616x3744."
+    },
+    "learn.explore.explore_gone": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kina_barrens_Shaun_Lee_52065449.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Kina_barrens_Shaun_Lee_52065449.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kina barrens Shaun Lee 52065449",
+      "author": "Shaun Lee",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.708,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1. Mép một vùng 'urchin barren' thật: nhím biển kina (Evechinus chloroticus) phủ đá trơ, chỉ còn vài gốc tảo, quần đảo Noises, vịnh Hauraki (New Zealand). Không có ảnh barren nhím tím hợp giấy phép trên Commons/Openverse; nhím ở đây màu sẫm. Nguồn 1968x1394."
+    },
+    "learn.explore.explore_return": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mother_sea_otter_with_rare_twin_baby_pups_(9137191341).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Mother_sea_otter_with_rare_twin_baby_pups_%289137191341%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mother sea otter with rare twin baby pups (9137191341)",
+      "author": "Mike Baird from Morro Bay, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.05,
+        "top": 0,
+        "width": 0.62,
+        "height": 0.93
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Khung 1:1, cắt bỏ dòng chữ ký góc dưới. Rái cá biển mẹ nằm ngửa ôm con trên bụng giữa tảo bẹ nổi, vịnh Morro (California) 2013. Nguồn 4033x2689."
+    },
+    "arrange.arrange_bare": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/khi-mot-loai-bien-mat.arrange.arrange_bare.jpg",
+        "method": "drawn"
+      },
+      "title": "Bare rocks covered in urchins, almost no kelp",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai3.mjs"
+    },
+    "arrange.arrange_gone": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/khi-mot-loai-bien-mat.arrange.arrange_gone.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick kelp forest with no otters above",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai3.mjs"
+    },
+    "arrange.arrange_fish": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/khi-mot-loai-bien-mat.arrange.arrange_fish.jpg",
+        "method": "drawn"
+      },
+      "title": "Two fish swimming away from the bare rocks",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai3.mjs"
+    },
+    "arrange.arrange_urchins": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/khi-mot-loai-bien-mat.arrange.arrange_urchins.jpg",
+        "method": "drawn"
+      },
+      "title": "Many purple urchins under a thick kelp forest",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai3.mjs"
+    },
+    "arrange.arrange_eat": {
+      "own": {
+        "file": "content/images/own/bao-ve-thien-nhien/khi-mot-loai-bien-mat.arrange.arrange_eat.jpg",
+        "method": "drawn"
+      },
+      "title": "Urchins climbing the kelp, which is getting thin",
+      "note": "SK-098 designer 1 vẽ 03/12, giấy cắt style E, design/illustrations/bao-ve-thien-nhien/bai3.mjs"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_kelp"
+    },
+    "q1.q1_kind": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wild_Sea_Otter_(17348235490).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Wild_Sea_Otter_%2817348235490%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wild Sea Otter (17348235490)",
+      "author": "Rennett Stowe from USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.574
+      },
+      "note": "SK-098 designer 1 (04/12). Mượn ảnh explore_species của bao-ve-thien-nhien/khi-mot-loai-bien-mat, crop riêng 5:2 cho thẻ lựa chọn ba ô (same_as lệch quá ngưỡng): rái cá biển nằm ngửa; giữ nguyên credit."
+    },
+    "q1.q1_home": {
+      "same_as": "learn.explore.explore_sponge",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc"
+    },
+    "q1.q1_rock": {
+      "same_as": "w1.w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_return"
+    },
+    "q2.q2_disappear": {
+      "same_as": "learn.explore.explore_gone"
+    },
+    "q2.q2_grow": {
+      "same_as": "learn.explore.explore_space",
+      "lesson": "cay-song-the-nao/hat-di-xa"
+    },
+    "q2.q2_swim": {
+      "same_as": "tray.tray_turtle",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_nectar",
+      "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
+    },
+    "q3.q3_fruit": {
+      "same_as": "learn.explore.explore_fruit",
+      "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
+    },
+    "q3.q3_moon": {
+      "same_as": "q1.q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q3.q3_flowers": {
+      "same_as": "learn.explore.explore_fewer",
+      "lesson": "cay-song-the-nao/ong-buom-giup-hoa"
+    },
+    "q3.q3_beeeater": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_pair_of_Bee-eaters_(14455289388).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/A_pair_of_Bee-eaters_%2814455289388%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A pair of Bee-eaters (14455289388)",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.5,
+        "top": 0.25,
+        "width": 0.4,
+        "height": 0.625
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 4:5 (bốn lựa chọn). Chim trảu châu Âu (Merops apiaster) đậu trên cành khô; cắt lấy một con bên phải của cặp. Nguồn 4002x3202."
+    },
+    "q4": {
+      "same_as": "tray.tray_grass",
+      "lesson": "dai-duong/sinh-vat-phu-du"
+    },
+    "q4.q4_rat": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Field_rats_infesting_rice_plants_(11058917815).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Field_rats_infesting_rice_plants_%2811058917815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Field rats infesting rice plants (11058917815)",
+      "author": "IRRI Photos",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.16,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 5:2 (ảnh gốc dọc, cắt dải đầu chuột: mõm, mắt, tai). Chuột đồng lúa (Rattus argentiventer) leo giữa thân lúa xanh (IRRI). Nguồn 2136x3216."
+    },
+    "q4.q4_eagle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crested_serpent_eagle_(Spilornis_cheela)_sitting_on_a_branch.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Crested_serpent_eagle_%28Spilornis_cheela%29_sitting_on_a_branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Crested serpent eagle (Spilornis cheela) sitting on a branch",
+      "author": "Pixel009",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 5:2, ảnh gốc ≈2:1 (lệch ×1,26), không cắt. Diều hoa Miến Điện (Spilornis cheela) đậu trên cành, khu bảo tồn hổ PTR (Ấn Độ, theo mô tả gốc); không con mồi. Nguồn 1697x857."
+    },
+    "q4.q4_rice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rice_field_in_Tehsil_Chunian,_Punjab,_Pakistan_-_panoramio_(7).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Rice_field_in_Tehsil_Chunian%2C_Punjab%2C_Pakistan_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rice field in Tehsil Chunian, Punjab, Pakistan - panoramio (7)",
+      "author": "Kamran sardar",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.29,
+        "width": 1,
+        "height": 0.71
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 5:2. Ruộng lúa xanh đang lên, Punjab (Pakistan, châu Á); không người. Nguồn 2200x1238."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_producers",
+      "lesson": "bao-ve-thien-nhien/luoi-thuc-an"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_return"
+    },
+    "vocab.species": {
+      "same_as": "learn.explore.explore_species"
+    },
+    "vocab.disappear": {
+      "same_as": "learn.explore.explore_gone"
+    },
+    "vocab.kelp": {
+      "same_as": "learn.explore.explore_kelp"
+    },
+    "vocab.sea_urchin": {
+      "same_as": "arrange.arrange_urchins"
+    },
+    "reward.sea_otter_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Group_of_sea_otters_enhydra_lutris.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Group_of_sea_otters_enhydra_lutris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Group of sea otters enhydra lutris",
+      "author": "Karney Lee, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Group_of_sea_otters_enhydra_lutris.jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.79,
+        "height": 1
+      },
+      "note": "SK-098 designer 1 (03/12 lượt 7). Thẻ 1:1. Một bè rái cá biển nằm ngửa sát nhau trên mặt nước (USFWS/Karney Lee). Nguồn 3000x2371."
+    }
+  }
+}
