@@ -137,8 +137,8 @@ color: cham
 sentence.en: When it gets very cold, water freezes into ice.
 sentence.vi: Khi trời rất lạnh, nước đóng băng.
 image.brief: [ảnh] Một chú chim cánh cụt đi trên mặt băng biển phủ tuyết trải dài tới chân trời ở Nam Cực (designer đã chọn `Corp2458 - Flickr - NOAA Photo Library.jpg`, phạm vi công cộng, Michael Van Woert, NOAA); không người, tàu, chữ. Từ khoá tìm ảnh (EN): penguin walking sea ice Antarctica NOAA
-image.alt.en: A penguin walking on snowy sea ice that stretches far away
-image.alt.vi: Chú chim cánh cụt đi trên mặt băng biển phủ tuyết trải dài tít tắp
+image.alt.en: A penguin walking across wide, snowy sea ice
+image.alt.vi: Chú chim cánh cụt đi trên mặt băng biển rộng phủ tuyết
 examples.1.en: the Arctic and Antarctica are very cold
 examples.1.vi: Bắc Cực và Nam Cực rất lạnh
 examples.2.en: the tops of tall mountains can have snow
@@ -155,7 +155,7 @@ label.vi: Băng quanh năm
 color: gi_dong
 sentence.en: At the poles and high mountains, ice stays all year.
 sentence.vi: Ở hai cực và trên núi rất cao, băng và tuyết còn quanh năm.
-image.brief: [ảnh] Mùa hè trên núi cao: đồng cỏ xanh có hoa ở phía trước, phía sau là những đỉnh núi phủ tuyết và băng trắng (như dãy An-pơ, hay núi ở A-lát-xca), trời xanh; thấy rõ mùa hè và băng cùng một khung; không người, nhà, cáp treo, đường, chữ. Kệ (`tray_summer_peaks`) dùng lại. Từ khoá tìm ảnh (EN): summer alpine meadow glacier peaks
+image.brief: [ảnh] Mùa hè trên núi cao: đồng cỏ xanh có hoa ở phía trước, phía sau là những đỉnh núi phủ tuyết và băng trắng (như dãy An-pơ, hay núi ở A-lát-xca), trời xanh; thấy rõ mùa hè và băng cùng một khung; không người, nhà, cáp treo, đường, chữ. Từ khoá tìm ảnh (EN): summer alpine meadow glacier peaks
 image.alt.en: Green summer meadow below icy peaks
 image.alt.vi: Đồng cỏ xanh mùa hè dưới những đỉnh núi phủ băng
 examples.1.en: snow piles up and presses into ice
@@ -215,7 +215,7 @@ label.vi: Tan nhanh hơn
 color: do_son
 sentence.en: Today, ice in many places is melting faster than before.
 sentence.vi: Ngày nay, băng ở nhiều nơi đang tan nhanh hơn trước.
-image.brief: [ảnh] Chân một sông băng trên núi: dòng nước băng tan màu trong xám chảy ra từ mép băng, hai bên là đá cuội, núi phía sau; chụp xa vừa; ưu tiên ảnh NPS (phạm vi công cộng); không người, biển báo, cột mốc ghi năm, chữ; không ảnh so sánh "trước và sau", không gấu, không chim cánh cụt. Hình câu q3 dùng lại. Từ khoá tìm ảnh (EN): glacier terminus meltwater stream NPS
+image.brief: [ảnh] Chân một sông băng trên núi: dòng nước băng tan màu trong xám chảy ra từ mép băng, hai bên là đá cuội, núi phía sau; chụp xa vừa; ưu tiên ảnh NPS (phạm vi công cộng); không người, biển báo, cột mốc ghi năm, chữ; không ảnh so sánh "trước và sau", không gấu, không chim cánh cụt. Hình câu q3, thẻ Chơi `arrange_meltwater` dùng lại. Từ khoá tìm ảnh (EN): glacier terminus meltwater stream NPS
 image.alt.en: A stream flowing out from the end of a glacier
 image.alt.vi: Dòng suối chảy ra từ chân một sông băng
 examples.1.en: when you are older, you can find out why
@@ -233,96 +233,97 @@ term_keys: glacier, iceberg, float
 
 ## Chơi
 
-> "Tìm nơi băng còn quanh năm". Bé chọn hai nơi: một nơi ở vùng cực, một ngọn núi cao. Nơi ấm (sa mạc, ruộng lúa) là nhóm `limit`. Trò chơi dùng ngay ý chính một. Ruộng lúa là ví dụ Việt Nam, đứng cạnh sa mạc (G5).
-> Cả kệ là ảnh chụp (sáu ảnh, năm dùng lại, một là ảnh ô Học của bài này).
+> SK-117 lô 2 (content-editor 05/12, nháp AI): **bài cuối, ráp hình lớn bậc 4.** Khay cũ đổi sang bảng xếp `arrange_board`, `layout: row` sáu ô, một ô mốc đầu "Icy peak" · "Đỉnh núi phủ băng" (bài 7). Bé đặt năm thẻ lần theo nước từ băng trên đỉnh núi, qua ba thể, rồi trở lại thành tuyết trên núi: suối băng tan (bài 3: tan chảy) → sông chảy ra biển (bài 1: chất lỏng chảy) → nắng sưởi ấm biển (bài 5: bay hơi) → mây trên đỉnh núi (bài 6: ngưng tụ) → tuyết mới rơi (bài 3, 7: đóng băng, tuyết dồn thành băng). Như Bảng rà, ráp ý bài 3, 5, 6, 7 (thêm bài 1).
+> Chuỗi có điểm cuối là tuyết trở lại trên núi, nhưng dạng `row` không vẽ vòng và chữ bé nghe **không dùng** "cycle", "vòng", "tuần hoàn": vòng tuần hoàn của nước là bài của *Sông hồ* bài 6 (`cycle`). **Để pm biết:** ý chồng một phần với *Sông hồ* bài 6 (bay hơi → mây → mưa) và bài 1 (sông bắt nguồn từ băng tan); ở đây trục là *băng đổi dạng*, không phải nước đi đâu.
+> Bỏ cả kệ cũ (hai cực, núi cao, nơi ấm): ý "băng còn quanh năm ở hai cực và núi cao" đã có ở ô Học, câu q1; giỏ, bảng Discoverer không có bẫy. **Ảnh gốc chuyển chỗ:** `tray_penguins` → từ `pole`. Các món còn lại là "Dùng lại hình", bỏ không ảnh hưởng gốc. Thẻ `tray_peak_cloud` giữ ảnh gốc chuyển từ kệ bài 6 (cùng khoá).
+> Sáu thẻ đều ảnh chụp, không ảnh mới; chỉ cần bản cắt vuông. Không thẻ nào là lựa chọn hay thẻ Quiz. `id` khay cũ `23fed60a-…` thôi dùng.
+> [CẦN KIỂM] Tuyết hình thành khi trong mây rất lạnh, hơi nước đọng thành tinh thể băng, lớn dần rồi rơi xuống (NOAA SciJinks, mục "How do snowflakes form?"). Chữ cho trẻ chỉ nói "mây lạnh trên núi cho tuyết rơi". Nước băng tan không nhất thiết là chính nước ấy bay hơi trở lại; chuỗi nói về nước nói chung.
 
-### tray
-id: 23fed60a-1b70-4ed6-9275-eefbf581bf1a
-type: build_tray
+### arrange
+id: 2b4417cf-6ac0-4ac1-9617-eee43a5253e8
+type: arrange_board
 version: 1
-prompt.en: Find places where ice stays all year
-prompt.vi: Tìm nơi băng còn quanh năm
-capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Pick two places that stay icy all year.
-messages.start.vi: Em chọn hai nơi băng còn quanh năm nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Poles and high peaks keep their ice.
-messages.balanced.vi: Tuyệt! Hai cực và đỉnh núi cao giữ băng quanh năm.
-messages.has_limited.en: It is too warm there. Ice would melt.
-messages.has_limited.vi: Nơi đó quá ấm. Băng sẽ tan mất.
-messages.missing.tray_pole_group.en: You still need a cold polar place.
-messages.missing.tray_pole_group.vi: Em còn thiếu một nơi ở vùng cực.
-messages.missing.tray_peak_group.en: You still need a high, icy mountain.
-messages.missing.tray_peak_group.vi: Em còn thiếu một ngọn núi cao phủ băng.
+layout: row
+prompt.en: Where does ice from a high peak travel?
+prompt.vi: Băng trên đỉnh núi cao đi những đâu?
+fixed: arrange_s1
+messages.start.en: The icy peak is set. What happens next?
+messages.start.vi: Đỉnh núi phủ băng đã đặt sẵn. Chuyện gì xảy ra tiếp theo?
+messages.done.en: Great! Water changed form, then came back as snow.
+messages.done.vi: Tuyệt! Nước đổi dạng, rồi trở lại thành tuyết.
+> `prompt` tám từ; `start` năm và bốn từ (câu hai trùng chữ các bảng `row` khác, dùng lại clip nếu khớp từng chữ); `done` chín từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start` câu một, `done`, sáu nhãn thẻ, năm `feedback`).
 
-#### group tray_pole_group
-label.en: The poles
-label.vi: Hai cực
-color: cham
-role: required
+#### slot arrange_s1
+answer: arrange_icy_peak
 
-#### group tray_peak_group
-label.en: High mountains
-label.vi: Núi cao
-color: gi_dong
-role: required
+#### slot arrange_s2
+answer: arrange_meltwater
 
-#### group tray_warm_group
-label.en: Warm places
-label.vi: Nơi ấm áp
-color: do_son
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Hai cực, Núi cao · Nơi ấm áp".
+#### slot arrange_s3
+answer: arrange_river_sea
 
-#### item tray_penguins
-label.en: Icy Antarctica
-label.vi: Nam Cực phủ băng
-group: tray_pole_group
-image.brief: [ảnh] Ba chú chim cánh cụt Adélie đứng trên băng biển phủ tuyết ở Nam Cực (designer đã chọn `Three Adélie penguins.jpg`, CC BY 4.0, John Hardin); không người, tàu, chữ. Từ `pole` dùng lại. Từ khoá tìm ảnh (EN): Adelie penguins sea ice snow
-image.alt.en: Three penguins standing on snowy sea ice
-image.alt.vi: Ba chú chim cánh cụt đứng trên băng biển phủ tuyết
+#### slot arrange_s4
+answer: arrange_sun_sea
 
-#### item tray_rice
-label.en: Rice field
-label.vi: Ruộng lúa
-group: tray_warm_group
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
-image.alt.en: A green rice field
-image.alt.vi: Ruộng lúa xanh
+#### slot arrange_s5
+answer: tray_peak_cloud
 
-#### item tray_himalaya
-label.en: Snowy Himalayas
-label.vi: Dãy Hi-ma-lay-a phủ tuyết
-group: tray_peak_group
-image.brief: Dùng lại hình `tray_himalaya` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): Himalaya snowy mountain range
-image.alt.en: A range of high, snowy mountains
-image.alt.vi: Dãy núi cao phủ tuyết
+#### slot arrange_s6
+answer: arrange_new_snow
 
-#### item tray_sea_ice
-label.en: Frozen polar sea
-label.vi: Biển đóng băng vùng cực
-group: tray_pole_group
-image.brief: Dùng lại hình `q3_ice` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Arctic sea ice
-image.alt.en: Sea ice on a cold sea
-image.alt.vi: Băng nổi trên biển lạnh
+#### card arrange_icy_peak
+label.en: Icy peak
+label.vi: Đỉnh núi phủ băng
+image.brief: Dùng lại hình `tray_snow` ở bài `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien` (đỉnh Pumori; cắt vuông 1:1, đỉnh núi phủ tuyết băng trên trời xanh, bỏ nhóm người leo núi nhỏ ở ảnh gốc). Từ khoá tìm ảnh (EN): snowy mountain peak blue sky
+image.alt.en: A snowy mountain peak shining in the sun
+image.alt.vi: Đỉnh núi tuyết sáng loá dưới nắng
+> Thẻ ô mốc, không cần `feedback`. Designer lô 2 (05/12): không dùng `explore_all_year` vì cắt vuông chỉ còn hoa dại, đỉnh núi là dải mờ ở mép trên. `alt` chép đúng chữ của `tray_snow` (ảnh dùng chung).
 
-#### item tray_desert
-label.en: Hot desert
-label.vi: Sa mạc nóng
-group: tray_warm_group
-image.brief: Dùng lại hình `tray_desert` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`. Từ khoá tìm ảnh (EN): desert sand dunes sparse shrubs
-image.alt.en: Sand dunes in a dry desert
-image.alt.vi: Đồi cát giữa sa mạc khô
+#### card arrange_new_snow
+label.en: Fresh snow falls
+label.vi: Tuyết mới rơi
+feedback.en: Snow falls from cold clouds. What comes just before?
+feedback.vi: Tuyết rơi từ mây lạnh. Ngay trước đó là gì?
+image.brief: Dùng lại hình `tray_snow` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
+image.alt.en: Snowy hills in winter
+image.alt.vi: Đồi núi phủ tuyết mùa đông
 
-#### item tray_summer_peaks
-label.en: Icy peaks in summer
-label.vi: Đỉnh núi băng mùa hè
-group: tray_peak_group
-image.brief: Dùng lại hình `explore_all_year`. Từ khoá tìm ảnh (EN): summer alpine meadow glacier peaks
-image.alt.en: Green summer meadow below icy peaks
-image.alt.vi: Đồng cỏ xanh mùa hè dưới những đỉnh núi phủ băng
+#### card arrange_sun_sea
+label.en: Sun warms the sea
+label.vi: Nắng sưởi ấm biển
+feedback.en: Sun warms the water. What does warm water do?
+feedback.vi: Nắng sưởi ấm nước. Nước ấm lên thì thế nào?
+image.brief: Dùng lại hình `tray_sunny_sea` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): tropical sea sparkling sunlight noon
+image.alt.en: Sunlight sparkling on a warm sea
+image.alt.vi: Nắng lấp lánh trên mặt biển ấm
+
+#### card arrange_meltwater
+label.en: Meltwater stream
+label.vi: Suối băng tan
+feedback.en: Ice melts into a stream. Where is the ice from?
+feedback.vi: Băng tan thành dòng suối. Băng ấy từ đâu tới?
+image.brief: Dùng lại hình `explore_melting_faster` (cắt vuông 1:1, giữ mép băng và dòng nước chảy ra). Từ khoá tìm ảnh (EN): glacier terminus meltwater stream NPS
+image.alt.en: A stream flowing out from the end of a glacier
+image.alt.vi: Dòng suối chảy ra từ chân một sông băng
+
+#### card tray_peak_cloud
+label.en: Clouds on peaks
+label.vi: Mây trên đỉnh núi
+feedback.en: Water vapour cools up high. What does it make?
+feedback.vi: Hơi nước nguội đi trên cao. Nó tạo thành gì?
+image.brief: [ảnh] Mây trắng quấn quanh những đỉnh núi đá (dãy Ergaki, núi Sayan, Siberia, Nga), ảnh màu (designer vòng 2 đã chọn `Ergaki, Peak Ptitsa, Peak Zvezdny, Mountain ridge in clouds, Sayan Mountains, Siberia, Russia.jpg`, CC BY 4.0, Vyacheslav Argenberg); không người, nhà, chữ. Thẻ vuông 1:1: **cắt sát một đỉnh và đám mây quấn quanh** (bản cũ khó đọc ở cỡ thẻ, *Sông hồ* bài 6 ghi 29/11). Gốc chuyển từ món kệ bài 6 (SK-117 lô 2, 05/12, cùng khoá): designer chuyển mục chọn ảnh sang file của bài này. *Sông hồ* bài 6 (câu w2, hình câu q3) dùng lại. Từ khoá tìm ảnh (EN): clouds wrapping rocky mountain peak
+image.alt.en: White clouds wrapping a rocky mountain top
+image.alt.vi: Mây trắng quấn quanh đỉnh núi đá
+
+#### card arrange_river_sea
+label.en: River to the sea
+label.vi: Sông chảy ra biển
+feedback.en: Streams join a river. Where does a river end?
+feedback.vi: Suối nhập vào sông. Sông chảy về đâu?
+image.brief: Dùng lại hình `explore_water` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (cắt vuông 1:1, giữ chỗ sông gặp biển). Từ khoá tìm ảnh (EN): river mouth sea aerial
+image.alt.en: A river flowing into the sea
+image.alt.vi: Dòng sông chảy ra biển
+> Năm thẻ bé đặt, trong `arrange_card_count` Discoverer ba tới sáu (sáu tính cả ô mốc, như *Đại dương* bài 8). Nhãn thẻ EN dài nhất mười bảy ký tự, VI dài nhất mười bảy. `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
 
 ## Quiz
 
@@ -346,7 +347,7 @@ explanation_correct.en: Yes! High mountains stay cold enough to keep ice.
 explanation_correct.vi: Đúng rồi! Núi rất cao đủ lạnh để giữ băng.
 explanation_wrong.en: The answer is the high, snowy mountains.
 explanation_wrong.vi: Đáp án là dãy núi cao phủ tuyết.
-> DOK 1: nhớ lại ý chính một. Ba ảnh chụp, đều đã gặp ở chủ đề trước và ở kệ Chơi. Hình câu hỏi là nước đá trong cốc (vật được hỏi: băng), không phải lựa chọn nào.
+> DOK 1: nhớ lại ý chính một. Ba ảnh chụp, đều đã gặp ở chủ đề trước. Hình câu hỏi là nước đá trong cốc (vật được hỏi: băng), không phải lựa chọn nào.
 
 #### option q1_beach
 correct: false
@@ -396,7 +397,7 @@ explanation_correct.vi: Sông băng trôi chậm tới mức mắt ta không th�
 explanation_wrong.en: A glacier is thick ice sliding slowly downhill.
 explanation_wrong.vi: Sông băng là lớp băng dày trượt chậm xuống núi.
 > Câu Từ mới (SK-047): ô trống là từ core `glacier`. Câu EN không chứa gốc "glacier"; câu VI không chứa chữ "sông" (gợi ý cũng không nói "sông", vì tên VI "sông băng" sẽ lộ đáp án). Ba thẻ cùng là danh từ số ít chỉ một cảnh nước hay băng. Ba thẻ là ảnh chụp; hình câu hỏi là dãy núi tuyết (tình huống), không thấy rõ dòng sông băng, khác ảnh thẻ `q2_glacier`.
-> `tray_himalaya` ở bài này dùng ba chỗ (kệ, lựa chọn `q1_peaks`, hình câu q2); hình câu hỏi không phải lựa chọn hay thẻ, nên không phạm luật ảnh 3 (SK-067 mục E).
+> `tray_himalaya` ở bài này dùng hai chỗ (lựa chọn `q1_peaks`, hình câu q2; SK-117 lô 2 bỏ món kệ); hình câu hỏi không phải lựa chọn hay thẻ, nên không phạm luật ảnh 3 (SK-067 mục E).
 
 #### bank q2_iceberg
 label.en: iceberg
@@ -419,7 +420,7 @@ label.en: waterfall
 label.vi: thác nước
 feedback.en: A waterfall is fast water, not slow ice.
 feedback.vi: Thác nước là nước đổ nhanh, không phải băng trôi chậm.
-image.brief: Dùng lại hình `tray_waterfall` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): waterfall rocks forest
+image.brief: Dùng lại hình `q3_waterfall` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): waterfall rocks forest
 image.alt.en: A waterfall pouring over rocks
 image.alt.vi: Thác nước đổ qua vách đá
 
@@ -618,7 +619,7 @@ term.en: pole
 term.vi: vùng cực
 example.en: Both poles are icy all year.
 example.vi: Cả hai vùng cực đều phủ băng quanh năm.
-image.brief: Dùng lại hình `tray_penguins`. Từ khoá tìm ảnh (EN): Adelie penguins sea ice snow
+image.brief: [ảnh] Ba chú chim cánh cụt Adélie đứng trên băng biển phủ tuyết ở Nam Cực (designer đã chọn `Three Adélie penguins.jpg`, CC BY 4.0, John Hardin); không người, tàu, chữ. Khung 4:3 của thẻ từ. Gốc chuyển từ món kệ `tray_penguins` (SK-117 lô 2, 05/12): designer đổi khoá file chọn ảnh sang `pole`. Từ khoá tìm ảnh (EN): Adelie penguins sea ice snow
 image.alt.en: Three penguins standing on snowy sea ice
 image.alt.vi: Ba chú chim cánh cụt đứng trên băng biển phủ tuyết
 
@@ -655,25 +656,26 @@ image.alt.vi: Tảng băng trôi khổng lồ trắng xanh trên biển lặng
 
 - **Hình giấy cắt style E (năm, SK-067):** ô Học `explore_iceberg` (tảng băng trôi cắt ngang mặt nước, khung dọc 0,8 tới 0,89; **mẫu thứ hai gửi phiên chính xem trước**, SK-067 mục E; câu q5 dùng lại); câu q4 toàn giấy cắt: hình câu hỏi `q4` (vịnh biển lạnh dưới chân núi, chưa có tuyết, băng; khung 4:3) và ba thẻ dọc khoảng 0,72:1 `q4_snow`, `q4_glacier`, `q4_iceberg` (cùng vịnh, cùng dãy núi làm mốc, vẽ riêng từng thẻ). Không mũi tên, chữ, số.
 - **Ảnh mới cần tìm (bốn):** ô Học `explore_all_year` (mùa hè trên núi cao còn băng), `explore_glacier` (sông băng thung lũng, ứng viên La Perouse), `explore_melting_faster` (suối chảy ra từ chân sông băng, ảnh trung tính, không "trước và sau"); thẻ thưởng `iceberg_card` (tảng băng trôi lớn).
+- **Bảng Chơi `row` sáu ô (SK-117 lô 2):** sáu thẻ ảnh chụp, cắt vuông 1:1, không ảnh mới: `arrange_icy_peak` (từ `tray_snow` đỉnh Pumori của *Nguồn sáng trong tự nhiên*, cắt bỏ người leo núi; ô mốc), `arrange_meltwater` (từ `explore_melting_faster`), `arrange_river_sea` (từ `explore_water` của *Đất và nước trên Trái Đất*), `arrange_sun_sea` (từ `tray_sunny_sea` của *Mùa mưa bão*), `tray_peak_cloud` (ảnh gốc Ergaki chuyển từ kệ bài 6; cắt sát một đỉnh để đọc được ở cỡ thẻ), `arrange_new_snow` (từ `tray_snow` của *Trái Đất quay quanh Mặt Trời*). Từ `pole` nhận ảnh gốc ba chú chim cánh cụt (trước là món kệ `tray_penguins`).
 - **Dùng lại trong chủ đề** (key theo `_topic.md` mục "Hình dùng chung"): bài 1 `tray_sand` (câu w2), `q3_ice` (hình câu q6); bài 3 `tray_frozen_puddle` (câu w3); bài 6 `tray_dew_grass` (câu w1), `explore_fog` (lựa chọn `q3_fog`).
-- **Dùng lại từ chủ đề khác:** *Các châu lục và đại dương* `explore_more_oceans` (designer vòng 2, 24/11: `explore_frozen`, `tray_penguins`, từ `pole` nay là ảnh riêng, không dùng lại `tray_antarctica`); *Vỏ Trái Đất* `tray_himalaya`, `tray_iceberg`, `tray_deep_ocean`; *Núi lửa* `q1_ice` (`q3_rain` nay là ảnh riêng giọt mưa xuống vũng nước, designer vòng 2); *Đại dương* bài 3 `tray_waterfall`; *Biển và đại dương* (Explorer) `q3_ice`; *Bãi biển, đảo và vịnh* (Explorer) `explore_sandy`; *Trái Đất rất lâu về trước* `q2_rice`; *Các loại đất ở Việt Nam* `tray_desert`; *Trái Đất quay quanh Mặt Trời* `tray_snow`.
-- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `tray_antarctica` (ô đầu, kệ, từ `pole`); `explore_all_year` (ô Học, kệ); `explore_glacier` (ô Học, thẻ `q2_glacier`, từ `glacier`); `explore_iceberg` (ô Học, hình câu q5); `explore_melting_faster` (ô Học, hình câu q3); `tray_himalaya` (kệ, lựa chọn `q1_peaks`, hình câu q2); `tray_iceberg` (thẻ `q2_iceberg`, từ `iceberg`); `explore_more_oceans` (lựa chọn `q3_iceberg`, từ `float`); `q2_rice` (kệ, lựa chọn `q1_rice`). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác.
+- **Dùng lại từ chủ đề khác:** *Các châu lục và đại dương* `explore_more_oceans` (designer vòng 2, 24/11: `explore_frozen`, từ `pole` là ảnh riêng); *Vỏ Trái Đất* `tray_himalaya`, `tray_iceberg`, `tray_deep_ocean`; *Núi lửa* `q1_ice` (`q3_rain` nay là ảnh riêng giọt mưa xuống vũng nước, designer vòng 2); *Đại dương* bài 3 `q3_waterfall` (trước SK-117 khoá `tray_waterfall`); *Bãi biển, đảo và vịnh* (Explorer) `explore_sandy`; *Trái Đất rất lâu về trước* `q2_rice`; *Trái Đất quay quanh Mặt Trời* `tray_snow`; *Nguồn sáng trong tự nhiên* `tray_snow` (đỉnh Pumori, thẻ ô mốc); *Đất và nước trên Trái Đất* `explore_water`; *Mùa mưa bão* `tray_sunny_sea`. SK-117 lô 2 bỏ món kệ dùng lại `q3_ice` (*Biển và đại dương*), `tray_desert`.
+- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** ảnh ba chú chim cánh cụt (từ `pole`, một); `explore_all_year` (ô Học, một); ảnh Pumori (thẻ ô mốc, một); `explore_glacier` (ô Học, thẻ `q2_glacier`, từ `glacier`); `explore_iceberg` (ô Học, hình câu q5); `explore_melting_faster` (ô Học, hình câu q3, thẻ Chơi `arrange_meltwater`: ba); `tray_himalaya` (lựa chọn `q1_peaks`, hình câu q2); `tray_iceberg` (thẻ `q2_iceberg`, từ `iceberg`); `explore_more_oceans` (lựa chọn `q3_iceberg`, từ `float`); `q2_rice` (lựa chọn `q1_rice`); `tray_snow` (thẻ Chơi, từ `snow`). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác; không thẻ Chơi nào là lựa chọn hay thẻ Quiz.
 - **Không dùng:** gấu Bắc Cực gầy, đứng trên mảnh băng vụn; ảnh "băng tan vì khí hậu" có ý xấu, ảnh so sánh "trước và sau", cột mốc ghi năm; người leo băng, trượt tuyết; tàu phá băng, thuyền du lịch; bản đồ, quả địa cầu, ảnh vệ tinh (nhất là thấy vùng Đông Nam Á).
-- **Màu:** Học: Nước đóng băng `cham`, Băng quanh năm `gi_dong`, Sông băng `nau_dat`, Tảng băng trôi `vang_hoe`, Tan nhanh hơn `do_son`. Chơi: Hai cực `cham`, Núi cao `gi_dong`, nhóm `limit` Nơi ấm áp `do_son`.
+- **Màu:** Học: Nước đóng băng `cham`, Băng quanh năm `gi_dong`, Sông băng `nau_dat`, Tảng băng trôi `vang_hoe`, Tan nhanh hơn `do_son`. Chơi: hàng `row` không màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: glacier, iceberg, float).
-  - Chơi: `build_tray` (`tray`): hai chỗ, hai nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, sáu món.
+  - Chơi: `arrange_board` (`arrange`, `layout: row`, `id:` trống, SK-117 lô 2): sáu ô, `fixed: arrange_s1`, năm thẻ có `feedback`; bài cuối, bậc 4 (ráp hình lớn). `id` khay cũ `23fed60a-1b70-4ed6-9275-eefbf581bf1a` thôi dùng.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: nuoc-doi-dang/suong-may-va-giot-nuoc`; w2 Đúng, `recall_from.lesson: nuoc-doi-dang/the-ran-long-va-khi`; w3 Sai, `recall_from.lesson: nuoc-doi-dang/bang-tan-nuoc-dong-bang`). DOK 1.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Sai; q6 Sai, `speaker: na`, `misconception: ice_sinks_in_water`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** Khởi động trỏ bài 6, bài 1, bài 3: chạy `ids` cho các bài đó trước bài này.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Nam Cực phủ băng, Dãy Hi-ma-lay-a phủ tuyết → đạt;
-  - chạm Sa mạc nóng → `has_limited`;
-  - chạm Nam Cực phủ băng, Biển đóng băng vùng cực → `missing.tray_peak_group`; chạm Đỉnh núi băng mùa hè → `full`; bỏ Biển đóng băng vùng cực, đặt Đỉnh núi băng mùa hè → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Hai cực, Núi cao · Nơi ấm áp".
+  - mở màn: Đỉnh núi phủ băng đã nằm ở ô một, đọc `start`;
+  - đặt Mây trên đỉnh núi vào ô hai → thẻ bật về, hiện `feedback` "Water vapour cools up high. What does it make?";
+  - xếp Suối băng tan → Sông chảy ra biển → Nắng sưởi ấm biển → Mây trên đỉnh núi → Tuyết mới rơi → `done`.
+- **Nhãn dài:** "Sun warms the sea", "Đỉnh núi phủ băng", "Sông chảy ra biển" (mười bảy ký tự, đúng ngưỡng). Nhờ tester xem sáu ô trên iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:** Học khoảng ba mươi sáu từ (mục tiêu mười, hướng dẫn ba, năm nhãn chín, câu dài nhất mười, ô Từ mới khoảng bốn), hơi quá ba mươi như #7, #8. Quiz nhiều chữ nhất: q6 (khoảng hai mươi mốt), q3 (câu hỏi bốn, hướng dẫn năm, bốn nhãn sáu).
 - **Từ EN có thể ngoài Starters/Movers:** glacier, iceberg, float, pole, Antarctica, Arctic, Greenland, Alaska, Alps, Himalayas, Patagonia, frost, meadow, slide, downhill, drift.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "sông băng", "tảng băng trôi", "A-lát-xca", "An-pơ", "Hi-ma-lay-a", "Pa-ta-gô-ni-a", "Grin-len", "băng giá". Nghe thử EN "glacier", "iceberg", "Greenland", "Patagonia", "Himalayas".

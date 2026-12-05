@@ -236,124 +236,74 @@ term_keys: wave, tide, high_tide, low_tide
 
 ## Chơi
 
-> "Tìm sóng, triều lên và triều xuống". Bé chọn một cảnh sóng (do gió), một cảnh triều lên, một cảnh triều xuống. Không chọn nước ngọt trên đất liền. Trò chơi dùng ngay ba ý chính; lời nhắn `balanced` nói lại hai nguyên nhân (gió làm ra sóng, Mặt Trăng kéo nước làm ra thuỷ triều).
-> Hai món bẫy là nước chảy mạnh trên đất liền (thác, suối): cũng là nước chuyển động, nhưng không phải biển.
-> Cả kệ là ảnh chụp. `tray_high_tide` và `tray_low_tide` là cặp ảnh Hopewell Rocks cùng nơi, cùng mùa (đổi 23/11, tester vòng 1 lỗi 13), chỉ khác mực nước (ô `explore_tide` đã là hình giấy cắt, designer 23/11).
+> SK-117 lô 1 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `67c74c71-…` thôi dùng) đổi sang ráp vòng `arrange_board` `cycle` (`feedback_loop`), **bậc 2**: bốn ô, ô mốc "High tide", ba thẻ bé đặt, **không nhãn mũi tên**, không hình nền. Theo chiều mũi tên: Triều lên → Nước rút dần → Triều xuống → Nước dâng dần → quay về Triều lên (ý chính hai: mỗi ngày nước dâng lên rồi rút xuống, lặp lại).
+> **Cách phân biệt hai thẻ giữa** (cùng mực nước lưng chừng): thẻ "Water going out" có lớp cát ướt sẫm màu phía trên mép nước và hai vũng nước nhỏ (nước vừa rút khỏi đó); thẻ "Water coming in" có hai lưỡi sóng viền bọt trắng tràn lên cát khô màu nhạt, không có lớp cát ướt phía trên. Bé phải nhìn bằng chứng trên bãi cát (kỹ năng dùng bằng chứng), nhãn thẻ đỡ thêm. `start` nhắc chỗ cần nhìn.
+> [CẦN KIỂM] Lúc triều đang rút, phần bãi phía trên mép nước còn ướt vì vừa bị nước phủ; lúc triều đang lên, phần bãi phía trên mép nước đã ráo bớt sau nhiều giờ lộ ra. Đây là cách nói đơn giản cho bé (ở bãi cát mịn, cát có thể còn ẩm lâu); hình vẽ làm rõ chênh lệch.
+> Bốn thẻ là **giấy cắt style E cùng một cảnh với `explore_tide`** (luật ảnh 8: chuỗi so sánh phải cùng cảnh; không có bốn ảnh thật cùng chỗ, cùng góc). Không dùng cặp ảnh Hopewell Rocks (một bảng một kiểu hình; Hopewell chỉ có hai lúc).
+> Tên gọi: "Triều lên" · "Triều xuống" là tên của high tide · low tide trong cả chủ đề (`_topic.md` Tên gọi); hai thẻ quá trình gọi "Nước rút dần" · "Nước dâng dần" để không trùng.
+> Lệch Bảng rà: ô mốc gọi "High tide" · "Triều lên" thay "triều cao", để khớp Tên gọi. Bỏ tám món khay cũ: sóng (ý chính một ở câu q2, q3, q4), thác, suối (bẫy nước ngọt; câu q3 vẫn có thác), cặp Hopewell. Ảnh gốc chuyển chỗ: `tray_breaking_wave` → `q2_wave`, `tray_low_tide` → `q2_tide`, `tray_low_rocks` → `q3_low_rocks`, `tray_waterfall` → `q3_waterfall`, `tray_high_tide` → `q5_high`; brief bài khác đã trỏ theo khoá mới.
 
-### tray
-id: 67c74c71-abec-44fc-a6fc-3ff21b1897f2
-type: build_tray
+### arrange
+id: 20f62634-49c5-46cc-a81b-972301bfb230
+type: arrange_board
 version: 1
-prompt.en: Find waves, high tide and low tide
-prompt.vi: Tìm sóng, triều lên và triều xuống
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a wave, a high tide and a low tide.
-messages.start.vi: Em tìm một con sóng, một cảnh triều lên và một cảnh triều xuống nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Wind makes waves. The Moon's pull makes tides.
-messages.balanced.vi: Tuyệt! Gió làm ra sóng. Mặt Trăng kéo nước làm ra thuỷ triều.
-messages.has_limited.en: That is fresh water on land, not the sea.
-messages.has_limited.vi: Đó là nước ngọt trên đất liền, không phải biển.
-messages.missing.tray_wave_group.en: You still need a wave.
-messages.missing.tray_wave_group.vi: Em còn thiếu một con sóng.
-messages.missing.tray_high_group.en: You still need a high tide.
-messages.missing.tray_high_group.vi: Em còn thiếu cảnh triều lên.
-messages.missing.tray_low_group.en: You still need a low tide.
-messages.missing.tray_low_group.vi: Em còn thiếu cảnh triều xuống.
+layout: cycle
+prompt.en: Finish the loop of the tide.
+prompt.vi: Em ghép tiếp vòng thuỷ triều nhé.
+fixed: arrange_s1
+messages.start.en: High tide is set. Look at the sand: wet or dry?
+messages.start.vi: Triều lên đã đặt sẵn. Em nhìn bãi cát: ướt hay khô?
+messages.done.en: Great! Every day the sea goes out and comes back.
+messages.done.vi: Tuyệt! Mỗi ngày nước biển rút ra rồi lại dâng vào.
+> `prompt` sáu từ; `start` bốn và sáu từ; `done` mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, bốn nhãn thẻ, ba `feedback`). `done` không nói số lần mỗi ngày (Quyết định 3).
 
-#### group tray_wave_group
-label.en: Waves
-label.vi: Sóng
-color: gi_dong
-role: required
+#### slot arrange_s1
+answer: arrange_high
 
-#### group tray_high_group
-label.en: High tide
-label.vi: Triều lên
-color: cham
-role: required
+#### slot arrange_s2
+answer: arrange_going_out
 
-#### group tray_low_group
+#### slot arrange_s3
+answer: arrange_low
+
+#### slot arrange_s4
+answer: arrange_coming_in
+
+#### card arrange_low
 label.en: Low tide
 label.vi: Triều xuống
-color: vang_hoe
-role: required
+feedback.en: Here the water is farthest from the rock.
+feedback.vi: Ở đây nước ở xa tảng đá nhất.
+image.brief: [hình vẽ] Giấy cắt style E (SK-066), thẻ vuông 1:1, **cùng cảnh với `explore_tide`**, dựng lại từ cùng bộ mảnh (không cắt từ khung 780×420 cũ, quá dẹt cho thẻ vuông): bãi cát nhìn ngang dốc từ biển bên trái lên bờ bên phải, tảng đá có cây nhỏ trên đỉnh làm mốc, hàng cây trên bờ; mép nước lùi xa nhất, lớp cát ướt sẫm chạy dọc mặt bãi từ mép nước lên tới đường triều lên cao nhất, ba vũng nước nhỏ. Không Mặt Trăng, không Mặt Trời, không người, không mũi tên, không chữ, không số.
+image.alt.en: The beach with the sea far out
+image.alt.vi: Bãi biển, nước rút ra rất xa
 
-#### group tray_land_water_group
-label.en: Not the sea
-label.vi: Không phải biển
-color: nau_dat
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Sóng, Triều lên, Triều xuống · Không phải biển".
+#### card arrange_coming_in
+label.en: Water coming in
+label.vi: Nước dâng dần
+feedback.en: The sand above the water is dry. What happened before?
+feedback.vi: Cát phía trên mép nước còn khô. Trước đó đã có gì?
+image.brief: [hình vẽ] Giấy cắt style E (SK-066), thẻ vuông 1:1, cùng cảnh, cùng mốc: mép nước ở lưng chừng bãi (cùng độ cao với `arrange_going_out`); cát **khô, màu nhạt** xuống tận mép nước; hai lưỡi sóng mỏng viền bọt giấy trắng tràn lên cát khô ngay trên mép nước; không lớp cát ướt, không vũng nước. Không mũi tên, không chữ, không số.
+image.alt.en: Small waves running up onto dry sand
+image.alt.vi: Sóng nhỏ tràn lên bãi cát khô
 
-#### item tray_breaking_wave
-label.en: Breaking wave
-label.vi: Sóng đang vỡ
-group: tray_wave_group
-image.brief: [ảnh] Một con sóng lớn đang cuộn và vỡ bọt trắng gần bờ, nước xanh, chụp ngang từ bãi; không người lướt sóng, không người tắm, thuyền, chữ. Thẻ `q2_wave`, lựa chọn `q3_wave` dùng lại. Từ khoá tìm ảnh (EN): breaking wave ocean shore
-image.alt.en: A big wave breaking near the shore
-image.alt.vi: Con sóng lớn vỡ gần bờ
+#### card arrange_high
+label.en: High tide
+label.vi: Triều lên
+image.brief: [hình vẽ] Giấy cắt style E (SK-066), thẻ vuông 1:1, cùng cảnh với `explore_tide`, dựng lại từ cùng bộ mảnh (không cắt từ khung cũ): nước dâng phủ bãi tới chân tảng đá có cây nhỏ, chỉ còn dải cát khô sát hàng cây. Không mũi tên, không chữ, không số.
+image.alt.en: The sea right up to the rock
+image.alt.vi: Nước biển dâng sát chân tảng đá
+> Thẻ ô mốc, không cần `feedback`.
 
-#### item tray_waterfall
-label.en: Waterfall
-label.vi: Thác nước
-group: tray_land_water_group
-image.brief: [ảnh] Một thác nước đổ qua vách đá giữa rừng xanh, chụp từ xa vừa; không người, cầu, biển chỉ dẫn, chữ. Lựa chọn `q3_waterfall` dùng lại. Từ khoá tìm ảnh (EN): waterfall rocks forest
-image.alt.en: A waterfall pouring over rocks
-image.alt.vi: Thác nước đổ qua vách đá
-
-#### item tray_high_tide
-label.en: Water up high
-label.vi: Nước dâng cao
-group: tray_high_group
-image.brief: [ảnh] Hopewell Rocks (vịnh Fundy, Ca-na-đa) mùa hè lúc triều lên: nước biển nâu đỏ bao quanh chân các cột đá có cây trên đỉnh; **cùng nơi, cùng mùa với `tray_low_tide`** (cây xanh như nhau, chỉ khác mực nước). Nguồn: Commons "Hopewell, NB, Canada - panoramio" (rokker, CC BY 3.0); cắt bỏ lan can gỗ ở góc phải dưới. Không người, thuyền làm chủ thể, chữ. Lựa chọn `q5_high`, hình câu q6, từ `high_tide` dùng lại; bài 4 câu w1 dùng lại. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
-image.alt.en: Sea water all around tall rocks at high tide
-image.alt.vi: Nước biển dâng quanh các cột đá lúc triều lên
-> Đổi ảnh 23/11 (tester vòng 1 lỗi 13): cặp ảnh cũ khác mùa (một ảnh có tuyết, một ảnh nắng), bé dễ phân nhóm theo thời tiết thay vì mực nước.
-
-#### item tray_low_rocks
-label.en: Seaweedy rocks out of water
-label.vi: Bãi đá phủ rong lộ ra
-group: tray_low_group
-image.brief: [ảnh] Bãi đá phủ rong nâu xanh lộ ra lúc triều xuống, có vài vũng nước nhỏ giữa đá, mép biển ở xa; khác chỗ với cặp `tray_high_tide`, `tray_low_tide`; không người, không chữ. Lựa chọn `q3_low_rocks` dùng lại; bài 7 có thể dùng lại. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
-image.alt.en: Seaweedy rocks out of the water
-image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
-
-#### item tray_whitecaps
-label.en: White-topped waves
-label.vi: Sóng bạc đầu
-group: tray_wave_group
-image.brief: Dùng lại hình `explore_wind`. Từ khoá tìm ảnh (EN): windy sea whitecaps spray
-image.alt.en: Windy sea with white-topped waves
-image.alt.vi: Biển ngày gió, sóng bạc đầu
-
-#### item tray_stream
-label.en: Mountain stream
-label.vi: Suối trên núi
-group: tray_land_water_group
-image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
-image.alt.en: A small clear stream
-image.alt.vi: Con suối nhỏ nước trong
-> `alt` như món `tray_stream` của bài 2 (đổi so với chỗ gốc).
-
-#### item tray_low_tide
-label.en: Wet sea floor
-label.vi: Đáy biển ướt lộ ra
-group: tray_low_group
-image.brief: [ảnh] Hopewell Rocks mùa hè lúc triều xuống, cùng nơi với `tray_high_tide`: các cột đá có cây đứng trên đáy biển lộ ra, gờ đá phủ rong, mép nước lùi xa. Nguồn: Commons "Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks" (Z3lvs, CC0). Không người, thuyền làm chủ thể, chữ. Thẻ `q2_tide`, lựa chọn `q5_low`, từ `low_tide` dùng lại; bài 7 câu q2 dùng lại. Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
-image.alt.en: Wet sea floor around tall rocks at low tide
-image.alt.vi: Đáy biển ướt lộ ra quanh các cột đá lúc triều xuống
-> Nhãn đổi 23/11 từ "Wide wet sand" · "Bãi cát ướt rộng" cho khớp ảnh mới (đáy biển, gờ đá phủ rong, không phải bãi cát).
-
-#### item tray_high_shore
-label.en: Sea up to the trees
-label.vi: Nước lên sát hàng cây
-group: tray_high_group
-image.brief: [ảnh] Một bãi biển khác lúc triều lên cao: nước và những con sóng nhỏ lên sát chân hàng cây (dừa, phi lao) hay mép cỏ, không còn thấy bãi cát khô; không người, nhà, thuyền, chữ. Từ khoá tìm ảnh (EN): high tide water reaching trees beach
-image.alt.en: The sea right up to the trees
-image.alt.vi: Nước biển lên sát hàng cây
+#### card arrange_going_out
+label.en: Water going out
+label.vi: Nước rút dần
+feedback.en: Look above the water. Is the sand still wet?
+feedback.vi: Em nhìn phía trên mép nước. Cát còn ướt không?
+image.brief: [hình vẽ] Giấy cắt style E (SK-066), thẻ vuông 1:1, cùng cảnh, cùng mốc: mép nước ở lưng chừng bãi; phía trên mép nước là **một lớp cát ướt sẫm màu** chạy dọc mặt bãi, từ mép nước lên tới đường triều lên cao nhất, và hai vũng nước nhỏ đọng lại; cát khô màu nhạt chỉ còn phía trên đường đó, sát hàng cây. Không mũi tên, không chữ, không số.
+image.alt.en: The sea halfway out, with wet sand above it
+image.alt.vi: Nước rút còn lưng chừng, phía trên là cát ướt
+> `feedback` mọi thẻ tối đa mười từ, không gọi tên ô. Thẻ xếp lẫn trong kho. `alt` không có chữ "tide" để VoiceOver không đọc thẳng tên thẻ.
 
 ## Quiz
 
@@ -370,8 +320,8 @@ prompt.vi: Phần lớn sóng biển do cái gì tạo ra?
 image.brief: Dùng lại hình `q3_waves` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`. Từ khoá tìm ảnh (EN): rough sea big waves stormy sky
 image.alt.en: Big waves on a rough sea
 image.alt.vi: Sóng lớn trên biển động
-hint.en: Think of the sea on a calm day.
-hint.vi: Em nghĩ tới mặt biển ngày lặng gió nhé.
+hint.en: Look at the waves. What pushes on the water?
+hint.vi: Em nhìn những con sóng. Cái gì đẩy lên mặt nước nhỉ?
 explanation_correct.en: Yes! Stronger wind makes bigger waves.
 explanation_correct.vi: Đúng rồi! Gió càng mạnh, sóng càng to.
 explanation_wrong.en: The answer is the wind blowing over the sea.
@@ -432,14 +382,14 @@ label.en: wave
 label.vi: sóng
 feedback.en: A wave comes and goes in a moment.
 feedback.vi: Một con sóng đến rồi đi trong chốc lát.
-image.brief: Dùng lại hình `tray_breaking_wave`. Từ khoá tìm ảnh (EN): breaking wave ocean shore
+image.brief: [ảnh] Một con sóng lớn đang cuộn và vỡ bọt trắng gần bờ, nước xanh, chụp ngang từ bãi; không người lướt sóng, không người tắm, thuyền, chữ. Lựa chọn `q3_wave` dùng lại. (Gốc cũ là món kệ `tray_breaking_wave`, chuyển về đây ở SK-117.) Từ khoá tìm ảnh (EN): breaking wave ocean shore
 image.alt.en: A big wave breaking near the shore
 image.alt.vi: Con sóng lớn vỡ gần bờ
 
 #### bank q2_tide
 label.en: tide
 label.vi: thuỷ triều
-image.brief: Dùng lại hình `tray_low_tide`. Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
+image.brief: [ảnh] Hopewell Rocks mùa hè lúc triều xuống, cùng nơi, cùng mùa với `q5_high`: các cột đá có cây đứng trên đáy biển lộ ra, gờ đá phủ rong, mép nước lùi xa. Nguồn: Commons "Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks" (Z3lvs, CC0). Không người, thuyền làm chủ thể, chữ. Lựa chọn `q5_low`, từ `low_tide` dùng lại; bài 7 câu q2 dùng lại. (Gốc cũ là món kệ `tray_low_tide`, chuyển về đây ở SK-117.) Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
 image.alt.en: Wet sea floor around tall rocks at low tide
 image.alt.vi: Đáy biển ướt lộ ra quanh các cột đá lúc triều xuống
 
@@ -478,7 +428,7 @@ feedback.en: Wind makes this wave, not the Moon.
 feedback.vi: Gió làm ra con sóng này, không phải Mặt Trăng.
 label.en: breaking wave
 label.vi: sóng đang vỡ
-image.brief: Dùng lại hình `tray_breaking_wave`. Từ khoá tìm ảnh (EN): breaking wave ocean shore
+image.brief: Dùng lại hình `q2_wave`. Từ khoá tìm ảnh (EN): breaking wave ocean shore
 image.alt.en: A big wave breaking near the shore
 image.alt.vi: Con sóng lớn vỡ gần bờ
 
@@ -486,7 +436,7 @@ image.alt.vi: Con sóng lớn vỡ gần bờ
 correct: true
 label.en: rocks out at low tide
 label.vi: bãi đá lộ ra khi triều xuống
-image.brief: Dùng lại hình `tray_low_rocks`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
+image.brief: [ảnh] Bãi đá phủ rong nâu xanh lộ ra lúc triều xuống, có vài vũng nước nhỏ giữa đá, mép biển ở xa; khác chỗ với cặp `q5_high`, `q2_tide`; không người, không chữ. Bài 7 và các bài khác dùng lại. (Gốc cũ là món kệ `tray_low_rocks`, chuyển về đây ở SK-117.) Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 
@@ -506,7 +456,7 @@ feedback.en: A waterfall is river water falling over rocks.
 feedback.vi: Thác nước là nước sông đổ qua vách đá.
 label.en: waterfall
 label.vi: thác nước
-image.brief: Dùng lại hình `tray_waterfall`. Từ khoá tìm ảnh (EN): waterfall rocks forest
+image.brief: [ảnh] Một thác nước đổ qua vách đá giữa rừng xanh, chụp từ xa vừa; không người, cầu, biển chỉ dẫn, chữ. Chủ đề *Nước đổi dạng* dùng lại. (Gốc cũ là món kệ `tray_waterfall`, chuyển về đây ở SK-117.) Từ khoá tìm ảnh (EN): waterfall rocks forest
 image.alt.en: A waterfall pouring over rocks
 image.alt.vi: Thác nước đổ qua vách đá
 
@@ -575,7 +525,7 @@ feedback.en: Here the water is up high. That is high tide.
 feedback.vi: Ở đây nước dâng cao. Đó là lúc triều lên.
 label.en: water up high
 label.vi: nước dâng cao
-image.brief: Dùng lại hình `tray_high_tide`. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
+image.brief: [ảnh] Hopewell Rocks (vịnh Fundy, Ca-na-đa) mùa hè lúc triều lên: nước biển nâu đỏ bao quanh chân các cột đá có cây trên đỉnh; **cùng nơi, cùng mùa với `q2_tide`** (cây xanh như nhau, chỉ khác mực nước). Nguồn: Commons "Hopewell, NB, Canada - panoramio" (rokker, CC BY 3.0); cắt bỏ lan can gỗ ở góc phải dưới. Không người, thuyền làm chủ thể, chữ. Hình câu q6, từ `high_tide` dùng lại; bài 4 câu w1 dùng lại. (Gốc cũ là món kệ `tray_high_tide`, chuyển về đây ở SK-117.) Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
 image.alt.en: Sea water all around tall rocks
 image.alt.vi: Nước biển dâng quanh các cột đá
 
@@ -583,7 +533,7 @@ image.alt.vi: Nước biển dâng quanh các cột đá
 correct: true
 label.en: wet sea floor
 label.vi: đáy biển ướt lộ ra
-image.brief: Dùng lại hình `tray_low_tide`. Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
+image.brief: Dùng lại hình `q2_tide`. Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
 image.alt.en: Wet sea floor around tall rocks
 image.alt.vi: Đáy biển ướt lộ ra quanh các cột đá
 
@@ -615,7 +565,7 @@ labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
-image.brief: Dùng lại hình `tray_high_tide`. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
+image.brief: Dùng lại hình `q5_high`. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
 image.alt.en: Sea water all around tall rocks at high tide
 image.alt.vi: Nước biển dâng quanh các cột đá lúc triều lên
 hint.en: Think about calm days with no wind at all.
@@ -662,7 +612,7 @@ term.en: high tide
 term.vi: triều lên
 example.en: At high tide, the sea covers most of the beach.
 example.vi: Lúc triều lên, nước biển phủ gần hết bãi.
-image.brief: Dùng lại hình `tray_high_tide`. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
+image.brief: Dùng lại hình `q5_high`. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
 image.alt.en: Sea water all around tall rocks at high tide
 image.alt.vi: Nước biển dâng quanh các cột đá lúc triều lên
 
@@ -673,7 +623,7 @@ term.en: low tide
 term.vi: triều xuống
 example.en: At low tide, wide sand and rocks appear.
 example.vi: Lúc triều xuống, bãi cát và bãi đá rộng lộ ra.
-image.brief: Dùng lại hình `tray_low_tide`. Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
+image.brief: Dùng lại hình `q2_tide`. Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
 image.alt.en: Wet sea floor around tall rocks at low tide
 image.alt.vi: Đáy biển ướt lộ ra quanh các cột đá lúc triều xuống
 
@@ -701,7 +651,7 @@ tag.en: Made by wind
 tag.vi: Do gió tạo ra
 fact.en: A wave can cross a whole ocean to a beach.
 fact.vi: Một con sóng có thể đi qua cả đại dương tới một bãi biển.
-image.brief: [ảnh] Một con sóng lớn đang cuộn tròn, nước xanh trong, bọt trắng trên ngọn, chụp ngang mặt nước; khác ảnh `tray_breaking_wave`; không người lướt sóng, không người, thuyền, chữ. Thẻ vuông: con sóng nằm giữa khung. Từ khoá tìm ảnh (EN): big curling ocean wave
+image.brief: [ảnh] Một con sóng lớn đang cuộn tròn, nước xanh trong, bọt trắng trên ngọn, chụp ngang mặt nước; khác ảnh `q2_wave`; không người lướt sóng, không người, thuyền, chữ. Thẻ vuông: con sóng nằm giữa khung. Từ khoá tìm ảnh (EN): big curling ocean wave
 image.alt.en: A big curling wave
 image.alt.vi: Con sóng lớn đang cuộn
 > [CẦN KIỂM] Sóng lừng sinh ra từ bão ở vùng biển gần Nam Cực có thể đi hàng nghìn ki-lô-mét qua Thái Bình Dương tới bờ bên kia (biên tập nhớ, chưa tra nguồn cụ thể). Không người lướt sóng (SK-066 thẻ thưởng bài 3).
@@ -709,27 +659,24 @@ image.alt.vi: Con sóng lớn đang cuộn
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (hai, SK-066 mục E, Quyết định 5):** ô `explore_grown_up` (bạn nhỏ và người lớn nắm tay trên bãi cát khô, vẽ từ phía sau, không ai ở dưới nước); ô `explore_tide` (chuỗi hai khung cùng một bờ biển, trên triều lên, dưới triều xuống; designer 23/11 dùng phương án dự phòng vì không có cặp ảnh thật cùng chỗ hợp lệ). Xem `explore_tide` ở khung 0,8 và 0,89 trước khi giao.
-- **Ảnh triều ở kệ:** `tray_high_tide` và `tray_low_tide` vẫn là ảnh chụp (không còn ghép thành ô Học). Từ 23/11 là cặp Hopewell Rocks cùng mùa hè, cùng cây xanh, chỉ khác mực nước; không dùng cặp khác mùa (bé phân nhóm theo thời tiết).
+- **Ảnh triều ở Quiz:** `q5_high` và `q2_tide` (trước 05/12 khoá `tray_high_tide`, `tray_low_tide`) vẫn là ảnh chụp (không còn ghép thành ô Học). Từ 23/11 là cặp Hopewell Rocks cùng mùa hè, cùng cây xanh, chỉ khác mực nước; không dùng cặp khác mùa (bé phân nhóm theo thời tiết).
 - **Không vẽ, không dùng** sơ đồ Trái Đất và Mặt Trăng, "bọc nước phồng", mũi tên chỉ nước lên xuống (Quyết định 3). Không ảnh người lướt sóng, người tắm biển, thuyền làm chủ thể.
-- **Ảnh mới cần tìm (mười):** ô Học `explore_moving` (hàng sóng xô vào bãi, nhìn từ trên cao), `explore_wind` (sóng bạc đầu ngày gió); kệ Chơi `tray_breaking_wave`, `tray_waterfall`, `tray_high_tide`, `tray_low_rocks`, `tray_low_tide`, `tray_high_shore`; thẻ q4 `q4_calm`, `q4_small`; thẻ `big_wave_card`. (Mười một nếu đếm cả thẻ.)
+- **Ảnh mới cần tìm (mười):** ô Học `explore_moving` (hàng sóng xô vào bãi, nhìn từ trên cao), `explore_wind` (sóng bạc đầu ngày gió); ảnh của khay cũ, nay gốc ở Quiz: `q2_wave`, `q3_waterfall`, `q5_high`, `q3_low_rocks`, `q2_tide` (`tray_high_shore` bỏ ở SK-117); thẻ q4 `q4_calm`, `q4_small`; thẻ `big_wave_card`. (Mười một nếu đếm cả thẻ.)
 - **Dùng lại từ bài khác:** *Đất và nước trên Trái Đất* `explore_water`, `tray_stream`; *Trái Đất quay quanh Mặt Trời* `q1_moon`; *Mặt Trăng: trăng tròn, trăng khuyết* `tray_full_sea`; *Mùa mưa bão* `q3_wind`, `q3_waves`; *Núi lửa* `q1_rain`.
-- **Dùng lại trong bài:** `explore_moving` (hình câu q2, q5), `explore_wind` (món kệ, lựa chọn q3, từ `wave`), `tray_breaking_wave` (thẻ q2, lựa chọn q3), `tray_high_tide` (lựa chọn q5, hình câu q6, từ `high_tide`), `tray_low_tide` (thẻ q2, lựa chọn q5, từ `low_tide`), `tray_low_rocks` (lựa chọn q3), `tray_waterfall` (lựa chọn q3).
-- **Bài sau dùng lại:** bài 4 câu w1 `tray_high_tide`; bài 7 có thể dùng `tray_low_rocks`, `tray_high_tide`, `tray_low_tide`.
-- **Màu:** Học: Biển chuyển động `cham`, Sóng do gió `gi_dong`, Thuỷ triều `vang_hoe`, Mặt Trăng kéo `do_son`, Cùng người lớn `nau_dat`. Chơi: Sóng `gi_dong`, Triều lên `cham`, Triều xuống `vang_hoe`, nhóm `limit` `nau_dat`.
+- **Dùng lại trong bài (sau SK-117):** `explore_moving` (hình câu q2, q5), `explore_wind` (lựa chọn q3, từ `wave`), `q2_wave` (gốc ảnh sóng vỡ; lựa chọn q3), `q5_high` (gốc ảnh Hopewell triều lên; hình câu q6, từ `high_tide`), `q2_tide` (gốc ảnh Hopewell triều xuống; lựa chọn q5, từ `low_tide`), `q3_low_rocks`, `q3_waterfall` (gốc, mỗi ảnh một chỗ trong bài).
+- **Bài sau dùng lại:** bài 4 câu w1 `q5_high`; bài 7 `q3_low_rocks`, `q2_tide`; *Nước đổi dạng* bài 5, 6, 7 `q3_waterfall`, `q3_low_rocks`; *Sông hồ* bài 7 `q3_low_rocks`; Scientist *Mặt Trăng và thuỷ triều* `q5_high`.
+- **Chơi `arrange_board` `cycle` (SK-117, 05/12):** bốn thẻ **giấy cắt style E** vuông 1:1, cùng cảnh, cùng mốc với `explore_tide` (tảng đá có cây nhỏ, hàng cây trên bờ): **bốn hình mới**, dựng lại từ cùng bộ mảnh (khung 780×420 cũ quá dẹt, không cắt được thẻ vuông; mã vẽ `design/illustrations/dai-duong/sk117.mjs`): `arrange_high` (ô mốc, nước phủ bãi tới chân tảng đá), `arrange_going_out` (nước lưng chừng, lớp cát ướt sẫm từ mép nước lên tới đường triều lên cao nhất, hai vũng nhỏ), `arrange_low` (nước xa nhất, lớp cát ướt sẫm, ba vũng nhỏ) và `arrange_coming_in` (nước lưng chừng, cát khô nhạt xuống tận mép nước, hai lưỡi sóng viền bọt trắng). Hai thẻ giữa cùng mực nước, chỉ khác lớp cát ướt và lưỡi sóng; designer đã xem bốn thẻ cạnh nhau ở cỡ 60–96 pt. Không hình nền. **Đổi khoá file chọn ảnh:** `tray.tray_breaking_wave` → `q2.q2_wave`, `tray.tray_low_tide` → `q2.q2_tide`, `tray.tray_low_rocks` → `q3.q3_low_rocks`, `tray.tray_waterfall` → `q3.q3_waterfall`, `tray.tray_high_tide` → `q5.q5_high` (mục gốc); mục `same_as` trỏ theo. Bỏ ảnh `tray_high_shore` (không chỗ nào dùng).
+- **Màu:** Học: Biển chuyển động `cham`, Sóng do gió `gi_dong`, Thuỷ triều `vang_hoe`, Mặt Trăng kéo `do_son`, Cùng người lớn `nau_dat`. Chơi: bảng ráp hình dùng màu của app.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm, nhóm năm là ô "Cùng người lớn"), `word_list` (`new_words`, bốn từ core: wave, tide, high tide, low tide).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, tám món.
+  - Chơi (SK-117): `arrange_board` (`arrange`, `layout: cycle`): bốn ô, ô mốc `arrange_s1`, ba thẻ bé đặt, không nhãn mũi tên, không hình nền. Khối mới, `id` để trống.
   - Khởi động: `true_false` (w1 Đúng, `recall_from.lesson: dai-duong/vi-sao-nuoc-bien-man`; w2 Đúng, `recall_from.lesson: he-mat-troi/mat-trang-trang-tron-trang-khuyet`; w3 Sai, `recall_from.lesson: thoi-tiet-va-thien-tai/mua-mua-bao`). DOK 1.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `order_sequence` (q4, ba thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: tide_made_by_wind`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài 2 (bài mới): chạy `ids` cho bài 2 trước bài này. Bài 4 trỏ bài này ở câu w1.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Sóng đang vỡ, Nước dâng cao, Đáy biển ướt lộ ra → đạt;
-  - chạm Thác nước → `has_limited`;
-  - chạm Sóng bạc đầu, Sóng đang vỡ, Nước lên sát hàng cây (thiếu triều xuống) → `missing.tray_low_group`; chạm Bãi đá phủ rong lộ ra → `full`; bỏ Sóng đang vỡ, đặt Bãi đá phủ rong lộ ra → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Sóng, Triều lên, Triều xuống · Không phải biển".
+- **Màn Chơi, ví dụ để kiểm (SK-117, Discoverer `check_all`):** ô mốc "High tide" đặt sẵn. Bé đặt "Water coming in" vào ô hai, "Low tide" vào ô ba, "Water going out" vào ô bốn, bấm kiểm tra → ô ba khoá, hai thẻ kia về kho; loa "Nghe gợi ý" của "Water going out" đọc "Look above the water. Is the sand still wet?". Lần hai đặt đúng → `done`.
 - **Số từ EN trên một màn:** Học khoảng ba mươi tám từ (mục tiêu tám, hướng dẫn ba, năm nhãn mười, câu dài nhất mười, ô Từ mới khoảng bảy), quá ba mươi; bài có ô "Cùng người lớn" được vượt (SK-065 Quyết định PM 2). Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai), q3 (câu hỏi mười, hướng dẫn năm, bốn nhãn mười một).
 - **Từ EN có thể ngoài Starters/Movers:** wave, tide, high tide, low tide, pull, ripple, tsunami, typhoon, whitecap (chỉ ở nhãn "white-topped"), seaweedy, waterfall, stream, storm, Canada.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "thuỷ triều", "Ca-na-đa", "rất, rất cao", "gợn lăn tăn". Nghe thử EN "tide", "seaweedy", "Canada".

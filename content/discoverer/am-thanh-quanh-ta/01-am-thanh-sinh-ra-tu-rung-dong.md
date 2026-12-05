@@ -376,7 +376,7 @@ feedback.en: A still lake is silent. Nothing in it shakes.
 feedback.vi: Mặt hồ lặng thì im ắng. Không có gì rung cả.
 label.en: something keeping still
 label.vi: một vật đứng yên
-image.brief: Dùng lại hình `tray_still_lake` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): still lake reflection mirror calm
+image.brief: Dùng lại hình `q1_water` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (trước SK-117 khoá `tray_still_lake`). Từ khoá tìm ảnh (EN): still lake reflection mirror calm
 image.alt.en: A still lake like a mirror
 image.alt.vi: Mặt hồ phẳng lặng như gương
 

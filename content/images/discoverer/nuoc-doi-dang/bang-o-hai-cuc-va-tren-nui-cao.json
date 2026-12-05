@@ -2,7 +2,7 @@
   "note": "SK-067 (designer 24/11). Discoverer #9 Nước đổi dạng. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh cơ quan Mỹ đọc dòng credit (NPS Alaska Region trên Flickr là CC BY 2.0). Hình giấy cắt style E ở content/images/own/nuoc-doi-dang/ (script design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs).",
   "images": {
     "w1": {
-      "same_as": "tray.tray_dew_grass",
+      "same_as": "arrange.tray_dew_grass",
       "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
     },
     "w2": {
@@ -85,52 +85,102 @@
       },
       "note": "Ethan Sahagun (CC BY 4.0): chân sông băng Athabasca, dòng nước băng tan xám đục chảy ra giữa bãi đá cuội, núi tuyết phía sau; không người, biển báo, cột mốc năm."
     },
-    "tray.tray_penguins": {
-      "same_as": "learn.explore.explore_poles",
-      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
-    },
-    "tray.tray_rice": {
-      "same_as": "q2.q2_rice",
-      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
-    },
-    "tray.tray_himalaya": {
-      "same_as": "tray.tray_himalaya",
-      "lesson": "da-va-dat/vo-trai-dat"
-    },
-    "tray.tray_sea_ice": {
+    "arrange.arrange_icy_peak": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_ice.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Arctic_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Arctic ice",
-      "author": "Patrick Kelley",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pumori_Peak,_Nepal,_Asia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Pumori_Peak%2C_Nepal%2C_Asia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pumori Peak, Nepal, Asia",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.4,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 0.9
+      },
+      "note": "SK-117 lô 2 (designer 05/12): ô mốc \"Đỉnh núi phủ băng\". Lệch brief (Dùng lại explore_all_year): ảnh đó là hoa dại tiền cảnh, đỉnh núi chỉ là dải mờ ở mép trên, không đọc được ở cỡ thẻ. Dùng ảnh đỉnh Pumori phủ tuyết băng của anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien tray_snow (chép nguyên credit), crop vuông lệch phải bỏ nhóm người leo núi nhỏ ở giữa ảnh gốc."
+    },
+    "arrange.arrange_new_snow": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "9a430aa0-e962-4f49-b446-2655c356965f",
+      "source_url": "https://www.flickr.com/photos/40883175@N06/52323730905",
+      "file_url": "https://live.staticflickr.com/65535/52323730905_123e013f77_b.jpg",
+      "title": "Snow Gums",
+      "author": "blachswan",
       "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
-        "left": 0.1676,
+        "left": 0.1667,
         "top": 0.0,
-        "width": 0.6647,
+        "width": 0.6667,
         "height": 1.0
       },
-      "note": "Chép mục noi-song-tren-trai-dat/bac-cuc q3.q3_ice (explorer), cắt riêng cho kệ 1:1."
+      "note": "SK-117 lô 2 (designer 05/12): cùng ảnh tray_snow của he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam (chép nguyên credit), crop vuông giữa: cây bạch đàn tuyết oằn trong tuyết đang rơi."
     },
-    "tray.tray_desert": {
+    "arrange.arrange_sun_sea": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Low_dunes_with_scattered_shrubs_below_a_brown_ridge,_Mesquite_Flat_Sand_Dunes,_Death_Valley_National_Park.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Low_dunes_with_scattered_shrubs_below_a_brown_ridge%2C_Mesquite_Flat_Sand_Dunes%2C_Death_Valley_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Low dunes with scattered shrubs below a brown ridge, Mesquite Flat Sand Dunes, Death Valley National Park",
-      "author": "Z3lvs",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Andaman_Sea,_Andaman_Islands.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Andaman_Sea%2C_Andaman_Islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Andaman Sea, Andaman Islands",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.125,
+        "left": 0.1668,
         "top": 0.0,
-        "width": 0.75,
+        "width": 0.6664,
         "height": 1.0
       },
-      "note": "Chép mục da-va-dat/cac-loai-dat-o-viet-nam tray.tray_desert (discoverer), cắt riêng cho kệ 1:1."
+      "note": "SK-117 lô 2 (designer 05/12): cùng ảnh tray_sunny_sea của thoi-tiet-va-thien-tai/mua-mua-bao (chép nguyên credit), crop vuông giữa: biển xanh nắng trưa, mây nhỏ."
     },
-    "tray.tray_summer_peaks": {
-      "same_as": "learn.explore.explore_all_year"
+    "arrange.arrange_meltwater": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meltwater_at_the_terminus_of_the_Athabasca_Glacier,_Jasper_National_Park,_Alberta,_Canada.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Meltwater_at_the_terminus_of_the_Athabasca_Glacier%2C_Jasper_National_Park%2C_Alberta%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meltwater at the terminus of the Athabasca Glacier, Jasper National Park, Alberta, Canada",
+      "author": "Ethan Sahagun",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.157,
+        "top": 0.0,
+        "width": 0.686,
+        "height": 1.0
+      },
+      "note": "SK-117 lô 2 (designer 05/12): cùng ảnh explore_melting_faster (chép nguyên credit), crop vuông cao trọn ảnh: núi băng phía trên, dòng nước băng tan chảy ra giữa bãi đá."
+    },
+    "arrange.tray_peak_cloud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ergaki,_Peak_Ptitsa,_Peak_Zvezdny,_Mountain_ridge_in_clouds,_Sayan_Mountains,_Siberia,_Russia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ergaki%2C_Peak_Ptitsa%2C_Peak_Zvezdny%2C_Mountain_ridge_in_clouds%2C_Sayan_Mountains%2C_Siberia%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ergaki, Peak Ptitsa, Peak Zvezdny, Mountain ridge in clouds, Sayan Mountains, Siberia, Russia",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0234,
+        "top": 0.0,
+        "width": 0.4844,
+        "height": 0.7268
+      },
+      "note": "Vyacheslav Argenberg (CC BY 4.0), dãy Ergaki (Xi-bia): mây trắng vắt ngang đỉnh núi đá xám, ảnh màu; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh đen trắng. SK-117 lô 2 (designer 05/12): mục gốc chuyển từ món kệ bài 6 (suong-may-va-giot-nuoc tray.tray_peak_cloud) sang thẻ Chơi bài này (cùng khoá); crop mới vuông sát đỉnh Ptitsa và đám mây quấn quanh (bản cũ khó đọc ở cỡ thẻ). Sông hồ bài 6 (w2, q3) trỏ tới đây."
+    },
+    "arrange.arrange_river_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Klamath_River_mouth_aerial_view.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Klamath_River_mouth_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Klamath River mouth aerial view",
+      "author": "U.S. Army Corps of Engineers, photographer not specified or unknown",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Klamath_River_mouth_aerial_view.jpg",
+      "crop": {
+        "left": 0.17,
+        "top": 0.0,
+        "width": 0.6673,
+        "height": 1.0
+      },
+      "note": "SK-117 lô 2 (designer 05/12): cùng ảnh explore_water của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat (chép nguyên credit), crop vuông giữ cửa sông gặp biển."
     },
     "q1": {
       "same_as": "q1.q1_ice",

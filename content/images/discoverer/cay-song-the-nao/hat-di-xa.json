@@ -89,7 +89,7 @@
       "same_as": "learn.explore.explore_animals"
     },
     "tray.tray_dandelion": {
-      "same_as": "tray_seeds",
+      "same_as": "q3.q3_seeds",
       "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
     },
     "tray.tray_kapok": {
@@ -269,7 +269,7 @@
       "note": "Hạt cỏ (Ventenata) mắc trên vạt áo vải, cạnh khuy áo; hạt nhỏ. Crop 4:3 quanh khuy áo. Nguồn 3008x2000."
     },
     "q3.q3_dandelion": {
-      "same_as": "tray_seeds",
+      "same_as": "q3.q3_seeds",
       "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
     },
     "q4": {
@@ -361,7 +361,7 @@
       "same_as": "tray.tray_mangrove"
     },
     "vocab.parachute": {
-      "same_as": "tray_seeds",
+      "same_as": "q3.q3_seeds",
       "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
     },
     "reward.squirting_cucumber_card": {

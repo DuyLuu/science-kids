@@ -85,23 +85,7 @@
       },
       "note": "Chép mục lon-len/con-vat-de-trung tray.tray_turtles (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop 0,9:1 cho ô Học."
     },
-    "tray.tray_desert": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Erg_chebbi_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Erg chebbi sunrise",
-      "author": "JanSuchy",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
-      "crop": {
-        "left": 0.1506,
-        "top": 0,
-        "width": 0.6988,
-        "height": 1
-      },
-      "note": "Chép mục noi-song-tren-trai-dat/sa-mac learn.explore.explore_sahara (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop vuông cho ô kệ."
-    },
-    "tray.tray_tail": {
+    "arrange.tray_tail": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Tail_Dive_Tongass_HEH_19b_(52502029662).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Humpback_Whale_Tail_Dive_Tongass_HEH_19b_%2852502029662%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -117,60 +101,28 @@
       },
       "note": "USDA Forest Service Alaska (PD), Tongass: đuôi cá voi lưng gù trên biển xám, núi tuyết phía sau; không thuyền, không người. Crop vuông."
     },
-    "tray.tray_nest": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Round white eggs in a hole in the sand",
-      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg",
-      "crop": {
-        "left": 0.1667,
-        "top": 0,
-        "width": 0.6667,
-        "height": 1
-      },
-      "note": "U.S. Fish and Wildlife Service (Steve Hillebrand, PD): trứng rùa biển trong hố cát nhìn từ trên; không tay, không thước. Trang gốc nói hố là tổ dời chỗ (ảnh chỉ thấy trứng trong cát). Crop vuông."
-    },
-    "tray.tray_icy_sea": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_ice.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Arctic_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Arctic ice",
-      "author": "Patrick Kelley",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.168,
-        "top": 0,
-        "width": 0.6641,
-        "height": 1
-      },
-      "note": "Chép mục noi-song-tren-trai-dat/bac-cuc q3.q3_ice (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop vuông (mục gốc là 5:2)."
-    },
-    "tray.tray_pond": {
-      "same_as": "tray_pond",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
-    },
-    "tray.tray_calf": {
+    "arrange.tray_calf": {
       "same_as": "learn.explore.explore_humpback"
     },
-    "tray.tray_tracks": {
+    "arrange.arrange_swim_away": {
+      "same_as": "whale",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "arrange.arrange_swim_back": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_turtle_crawl_(5343670110).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sea_turtle_crawl_%285343670110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Turtle tracks across a sandy beach",
-      "author": "U. S. Fish and Wildlife Service - Northeast Region",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_And_Calf_At_Surface_(30896113778).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Humpback_Whale_And_Calf_At_Surface_%2830896113778%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Humpback whale and calf at the surface",
+      "author": "National Marine Sanctuaries",
       "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_turtle_crawl_(5343670110).jpg",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_And_Calf_At_Surface_(30896113778).jpg",
       "crop": {
-        "left": 0,
-        "top": 0.175,
-        "width": 1,
-        "height": 0.75
+        "left": 0.28,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
       },
-      "note": "U.S. Fish and Wildlife Service (PD), Back Bay NWR: vệt rùa biển bò lên bãi từ mép nước; không con rùa, không người, không cọc. Crop vuông."
+      "note": "SK-117 lô 1 (designer 05/12): NOAA Hawaiian Islands Humpback Whale National Marine Sanctuary (PD trên Commons), chụp từ trên cao: cá voi mẹ và con bơi sát nhau cùng hướng trên mặt biển khơi xanh lam thẫm; khác hẳn explore_humpback (dưới nước, xanh ngọc). Crop vuông bỏ con thứ ba mờ ở góc dưới trái; không chữ, không thuyền, không người."
     },
     "q1": {
       "same_as": "tray.tray_atlantic",
@@ -225,14 +177,40 @@
       "note": "Cùng ảnh tray_nest, crop 5:2."
     },
     "q2": {
-      "same_as": "tray.tray_tracks"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_turtle_crawl_(5343670110).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sea_turtle_crawl_%285343670110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Turtle tracks across a sandy beach",
+      "author": "U. S. Fish and Wildlife Service - Northeast Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_turtle_crawl_(5343670110).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.175,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "U.S. Fish and Wildlife Service (PD), Back Bay NWR: vệt rùa biển bò lên bãi từ mép nước; không con rùa, không người, không cọc. Crop vuông."
     },
     "q2.q2_wave": {
       "same_as": "explore_wind",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "q2.q2_nest": {
-      "same_as": "tray.tray_nest"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Round white eggs in a hole in the sand",
+      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg",
+      "crop": {
+        "left": 0.1667,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "U.S. Fish and Wildlife Service (Steve Hillebrand, PD): trứng rùa biển trong hố cát nhìn từ trên; không tay, không thước. Trang gốc nói hố là tổ dời chỗ (ảnh chỉ thấy trứng trong cát). Crop vuông."
     },
     "q2.q2_cave": {
       "source": "Wikimedia Commons",
@@ -354,7 +332,7 @@
       "note": "Chép mục lon-len/con-vat-de-trung tray.tray_turtles (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Brief: cắt dọc 0,72 quanh rùa con (mục gốc không crop)."
     },
     "q4.q4_eggs": {
-      "same_as": "tray.tray_nest"
+      "same_as": "q2.q2_nest"
     },
     "q5": {
       "same_as": "learn.explore.explore_babies"
@@ -420,13 +398,26 @@
       "note": "Giấy cắt style E (SK-066), designer bài 1–4 vẽ 23/11 (script design/illustrations/dai-duong/render.mjs, bộ mảnh sea.mjs); designer bài 5–8 nối mục own. Không mũi tên, chữ, số. Bản 4:3 cắt riêng cho thẻ từ vựng (_topic.md Quy ước hình), không same_as tới ô Học."
     },
     "vocab.journey": {
-      "same_as": "tray.tray_tail"
+      "same_as": "arrange.tray_tail"
     },
     "vocab.nest": {
-      "same_as": "tray.tray_nest"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loggerhead_turtle_eggs.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Loggerhead_turtle_eggs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Loggerhead turtle eggs in a sand nest",
+      "author": "Dawsey Sarah, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Loggerhead_turtle_eggs.jpg",
+      "crop": {
+        "left": 0.13,
+        "top": 0.3,
+        "width": 0.7,
+        "height": 0.7
+      },
+      "note": "SK-117 lô 1 (designer 05/12): gỡ image_reused places_in_lesson (q1_eggs/tray_nest 4 chỗ): ảnh khác cùng ý cho từ nest. Trứng rùa tròn trắng trong hố cát (USFWS, PD trên Commons); crop 4:3 phần dưới, bỏ phần thân rùa phía trên; không chữ, không người."
     },
     "vocab.humpback_whale": {
-      "same_as": "learn.explore.explore_humpback"
+      "same_as": "arrange.arrange_swim_back"
     },
     "vocab.hatch": {
       "source": "Wikimedia Commons",

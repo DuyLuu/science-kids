@@ -60,7 +60,7 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-066 (designer 23/11): James St. John: hõm đá ven biển ở Green Cay (Ba-ha-ma) nơi nước biển do sóng bão tạt vào khô đi, để lại muối trắng kết tinh giữa hõm; không người, không chữ."
     },
-    "tray.tray_rain_rocks": {
+    "arrange.tray_rain_rocks": {
       "source": "Openverse/Flickr",
       "openverse_id": "390080b5-7c8f-4c8b-9776-cf69bba1e37f",
       "source_url": "https://www.flickr.com/photos/88123769@N02/31037186080",
@@ -71,46 +71,30 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "SK-066 (designer 23/11): Bernard Spragg (CC0): vách đá ướt sau mưa ở Milford Sound (Niu Di-lân), nước mưa chảy thành dòng trên mặt đá; không người, nhà, đường, chữ."
     },
-    "tray.tray_whale": {
-      "same_as": "tray_pacific",
-      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
-    },
-    "tray.tray_stream": {
+    "arrange.tray_stream": {
       "same_as": "tray_stream",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
-    "tray.tray_open_sea": {
-      "same_as": "tray_deep_ocean",
-      "lesson": "da-va-dat/vo-trai-dat"
-    },
-    "tray.tray_rocky_peaks": {
-      "same_as": "tray_andes",
-      "lesson": "da-va-dat/vo-trai-dat"
-    },
-    "tray.tray_fish_school": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "cfbac205-e29e-4270-9c28-e6c738a55ab1",
-      "source_url": "https://www.flickr.com/photos/93242958@N00/5712995037",
-      "file_url": "https://live.staticflickr.com/2700/5712995037_842c8207c0_b.jpg",
-      "title": "Mixed school of fish, probably striped chub (Kyphosus analogus) and rainbow chub (Sectator ocyurus), Galapagos Islands, Ecuador",
-      "author": "Derek Keats",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "crop": {
-        "left": 0.045,
-        "top": 0.045,
-        "width": 0.93,
-        "height": 0.9
-      },
-      "note": "SK-066 (designer 23/11): Derek Keats: một đàn cá biển (cá chub) bơi dày đặc giữa làn nước xanh ở Ga-la-pa-gốt, chụp dưới nước, không phải bể nuôi; cắt bỏ viền đen quanh ảnh; không người, lưới, chữ."
-    },
-    "tray.tray_big_river": {
+    "arrange.tray_big_river": {
       "same_as": "tray_river",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
-    "tray.tray_clear_sea": {
-      "same_as": "tray_shallows",
-      "lesson": "dai-duong/day-bien-co-gi"
+    "arrange.arrange_salt_stays": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "d4f891e3-f383-42cc-89fe-9911aba42174",
+      "source_url": "https://www.flickr.com/photos/29001414@N00/10494737573",
+      "file_url": "https://live.staticflickr.com/3678/10494737573_c25c649728_b.jpg",
+      "title": "Dead Sea Salt-2",
+      "author": "zeevveez",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-117 lô 1 (designer 05/12): cùng ảnh explore_salt_stays (chép nguyên credit), crop vuông quanh khối muối cho thẻ ráp hình 1:1.",
+      "crop": {
+        "left": 0.19,
+        "top": 0.05,
+        "width": 0.6,
+        "height": 0.8996
+      }
     },
     "q1": {
       "same_as": "q4",
@@ -193,7 +177,21 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "q3.q3_fish": {
-      "same_as": "tray.tray_fish_school"
+      "source": "Openverse/Flickr",
+      "openverse_id": "cfbac205-e29e-4270-9c28-e6c738a55ab1",
+      "source_url": "https://www.flickr.com/photos/93242958@N00/5712995037",
+      "file_url": "https://live.staticflickr.com/2700/5712995037_842c8207c0_b.jpg",
+      "title": "Mixed school of fish, probably striped chub (Kyphosus analogus) and rainbow chub (Sectator ocyurus), Galapagos Islands, Ecuador",
+      "author": "Derek Keats",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.045,
+        "top": 0.045,
+        "width": 0.93,
+        "height": 0.9
+      },
+      "note": "SK-066 (designer 23/11): Derek Keats: một đàn cá biển (cá chub) bơi dày đặc giữa làn nước xanh ở Ga-la-pa-gốt, chụp dưới nước, không phải bể nuôi; cắt bỏ viền đen quanh ảnh; không người, lưới, chữ."
     },
     "q4": {
       "same_as": "learn.explore.explore_salt_stays"
@@ -207,14 +205,14 @@
       "lesson": "da-va-dat/vo-trai-dat"
     },
     "q4.q4_rock": {
-      "same_as": "tray.tray_rain_rocks"
+      "same_as": "arrange.tray_rain_rocks"
     },
     "q5": {
       "same_as": "tray_river",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q6": {
-      "same_as": "tray.tray_fish_school"
+      "same_as": "q3.q3_fish"
     },
     "vocab.salt": {
       "same_as": "learn.explore.explore_dried"

@@ -87,6 +87,29 @@
       },
       "note": "SK-066 (designer 23/11): Surtsey đang mọc lên từ biển năm 1963, chụp từ máy bay: nón núi lửa sẫm giữa biển, cột hơi nước trắng, không dung nham đỏ; Commons ghi phạm vi công cộng (NOAA NGDC, Howell Williams). Cắt bỏ mép cánh máy bay đỏ ở bên trái."
     },
+    "tray.tray_shelf_group": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koh_Mak_(island),_Thailand,_Palm_trees_on_the_beach.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Koh_Mak_%28island%29%2C_Thailand%2C_Palm_trees_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koh Mak (island), Thailand, Palm trees on the beach",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.45,
+        "top": 0.55,
+        "width": 0.3,
+        "height": 0.45
+      },
+      "note": "SK-117 lô 1 (designer 05/12): ảnh giỏ 'Thềm nông', cùng ảnh explore_sandy Explorer / q5_here bài 6 (chép nguyên credit, same_as không sang nhóm tuổi khác); crop vuông riêng lấy bãi cát nhạt bên nước nông lặng, gốc dừa phía sau, bỏ chòi có ghế đỏ và mấy người nhỏ ở xa (crop 5:2 của q5_here lệch ×2,5 ở giỏ 1:1)."
+    },
+    "tray.tray_deep_group": {
+      "same_as": "learn.explore.explore_far_below",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "tray.tray_mount_group": {
+      "same_as": "learn.explore.explore_volcano_island"
+    },
     "tray.tray_shallows": {
       "source": "Openverse/Flickr",
       "openverse_id": "6291e5e4-18b0-41f9-bdd4-50b15e27c1f7",
@@ -97,10 +120,6 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-066 (designer 23/11): nước biển nông trong vắt gần La Paz (Mê-hi-cô): nắng thành vệt sáng lăn tăn trên đáy cát trắng; không người, không chữ."
-    },
-    "tray.tray_land_mountain": {
-      "same_as": "q1.q1_mountain",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "tray.tray_dark_floor": {
       "same_as": "q2_ocean_floor",
@@ -120,10 +139,6 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-066 (designer 23/11): NOAA Photo Library sanc0209: thảm cỏ biển xanh dày ở Florida Keys National Marine Sanctuary, nước xanh trong; photographer Heather Dine (nhiếp ảnh gia của khu bảo tồn NOAA), trang Flickr ghi CC BY 2.0."
     },
-    "tray.tray_desert": {
-      "same_as": "tray_desert",
-      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"
-    },
     "tray.tray_deep_mud": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Campagne_BIOZAIRE_2_-_Holothurie_rampante_blanche_(Ifremer_00557-66904).jpg",
@@ -134,8 +149,21 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "note": "SK-066 (designer 23/11): Ifremer, chiến dịch BIOZAIRE 2 (biển sâu Đại Tây Dương ngoài khơi châu Phi): một con hải sâm trắng trên đáy bùn xám phẳng trong vùng đèn, xung quanh tối; không cánh tay máy, không chữ. Không có ảnh NOAA hợp lệ (ảnh NOAA tìm được có credit đối tác hoặc không có đáy bùn); ảnh này CC BY 4.0 ở Commons."
     },
-    "tray.tray_volcano_island": {
-      "same_as": "learn.explore.explore_volcano_island"
+    "tray.tray_seamount_peak": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Expl0005_(9734068017).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Expl0005_%289734068017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Basalt ridge on a seamount",
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Expl0005_(9734068017).jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0.05,
+        "width": 0.523,
+        "height": 0.93
+      },
+      "note": "SK-117 lô 1 (designer 05/12): ảnh NOAA Photo Library expl0005 (Mountains in the Sea 2004, New England Seamount Chain), PD trên Commons; sống đá basalt sẫm dốc lên trong nước tối, vài san hô và một bọt biển vàng, khác hẳn explore_seamount phủ đầy san hô. Crop vuông bỏ dải đen trên, không chữ, không chấm laser, không tay máy."
     },
     "q1": {
       "same_as": "tray_deep_ocean",

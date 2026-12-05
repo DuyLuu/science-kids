@@ -104,7 +104,7 @@ recall_from.kind: lesson
 recall_from.lesson: nuoc-doi-dang/suong-may-va-giot-nuoc
 prompt.en: Clouds are tiny drops made from invisible water vapour.
 prompt.vi: Mây là những giọt nước nhỏ, sinh ra từ hơi nước không nhìn thấy được.
-image.brief: Dùng lại hình `tray_peak_cloud` ở bài `nuoc-doi-dang/suong-may-va-giot-nuoc`. Từ khoá tìm ảnh (EN): clouds wrapping rocky mountain peak
+image.brief: Dùng lại hình `tray_peak_cloud` ở bài `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`. Từ khoá tìm ảnh (EN): clouds wrapping rocky mountain peak
 image.alt.en: White clouds wrapping a rocky mountain top
 image.alt.vi: Mây trắng quấn quanh đỉnh núi đá
 answer: true
@@ -457,7 +457,7 @@ prompt.en: Which ones are water as solid ice?
 prompt.vi: Những hình nào là nước ở thể rắn, là băng?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-image.brief: Dùng lại hình `tray_peak_cloud` ở bài `nuoc-doi-dang/suong-may-va-giot-nuoc`. Từ khoá tìm ảnh (EN): clouds wrapping rocky mountain peak
+image.brief: Dùng lại hình `tray_peak_cloud` ở bài `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`. Từ khoá tìm ảnh (EN): clouds wrapping rocky mountain peak
 image.alt.en: White clouds wrapping a rocky mountain top
 image.alt.vi: Mây trắng quấn quanh đỉnh núi đá
 hint.en: Look for water that is hard and cold.

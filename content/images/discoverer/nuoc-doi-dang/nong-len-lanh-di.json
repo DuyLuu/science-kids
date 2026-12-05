@@ -85,39 +85,11 @@
       "title": "A grown-up at the stove, a child far back",
       "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
     },
-    "tray.tray_drip": {
-      "same_as": "tray.tray_drip",
-      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
-    },
-    "tray.tray_frozen_lake": {
-      "same_as": "learn.explore.explore_freeze",
-      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
-    },
-    "tray.tray_lava": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Stromboli_sciara_del_fuoco_2014-09-19.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Stromboli_sciara_del_fuoco_2014-09-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Stromboli sciara del fuoco 2014-09-19",
-      "author": "Unukorno",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.167,
-        "top": 0.0,
-        "width": 0.666,
-        "height": 1.0
-      },
-      "note": "Chép mục be-mat-trai-dat/nui-lua q4.q4_slope (discoverer), cắt riêng cho kệ 1:1."
-    },
-    "tray.tray_rice": {
-      "same_as": "w1",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
-    },
-    "tray.tray_frozen_puddle": {
+    "arrange.tray_frozen_puddle": {
       "same_as": "tray.tray_frozen_puddle",
       "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
     },
-    "tray.tray_hot_spring": {
+    "arrange.tray_hot_spring": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Geysers_steam_boiling_Yellowstone.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Geysers_steam_boiling_Yellowstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -132,6 +104,27 @@
         "height": 1.0
       },
       "note": "Jon Sullivan (PD), Yellowstone: vũng suối nước nóng tự nhiên sủi bọt, làn trắng mỏng; không người, lối đi, biển báo. Kệ toàn ảnh chụp nên không dùng lại hình vẽ explore_boil (một kệ một kiểu hình)."
+    },
+    "arrange.arrange_beach": {
+      "same_as": "tray.tray_shelf_group",
+      "lesson": "dai-duong/day-bien-co-gi",
+      "note": "SK-117 lô 2 (designer 05/12): ảnh Koh Mak của explore_sandy (Explorer) đã có bản cắt vuông ở Discoverer (dai-duong/day-bien-co-gi tray_shelf_group, lô 1): bãi cát và nước nông, bỏ chòi và người; same_as không sang được nhóm tuổi khác."
+    },
+    "arrange.arrange_lake_thaw": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Breaking Up of the Ice on the Teno River - 51260424877",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.28,
+        "top": 0.0,
+        "width": 0.6664,
+        "height": 1.0
+      },
+      "note": "SK-117 lô 2 (designer 05/12): cùng ảnh explore_three của bài the-ran-long-va-khi (chép nguyên credit), crop vuông lệch phải cho thẻ ráp hình 1:1: mảng băng vỡ và nước hở ở giữa khung, bớt bờ đá."
     },
     "q1": {
       "same_as": "learn.explore.explore_melt",

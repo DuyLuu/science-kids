@@ -2,7 +2,7 @@
   "note": "SK-066 (designer 23/11). Discoverer #8 Đại dương. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh NOAA đọc dòng credit (loại ảnh đối tác, 'courtesy of' người ngoài NOAA); không rawpixel. Hình giấy cắt style E ở content/images/own/dai-duong/ (script design/illustrations/dai-duong/render.mjs).",
   "images": {
     "w1": {
-      "same_as": "tray_high_tide",
+      "same_as": "q5.q5_high",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "w1.w1_wind": {
@@ -81,6 +81,17 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-066 (designer 23/11): rùa biển bơi trên rạn san hô Great Barrier, quanh có cá nhỏ; không người, thợ lặn, san hô trắng bệch, chữ."
     },
+    "tray.tray_coral_group": {
+      "same_as": "learn.explore.explore_polyp"
+    },
+    "tray.tray_fish_group": {
+      "same_as": "q3.q3_fish",
+      "lesson": "dai-duong/vi-sao-nuoc-bien-man"
+    },
+    "tray.tray_other_group": {
+      "same_as": "tray.tray_starfish",
+      "lesson": "dai-duong/bo-bien-va-vung-trieu"
+    },
     "tray.tray_branch_coral": {
       "source": "Openverse/Flickr",
       "openverse_id": "7b38e25b-7429-4c71-89be-b0cc9919922e",
@@ -91,10 +102,6 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-066 (designer 23/11): USFWS: san hô nhánh sừng hươu vàng nâu còn sống và đàn cá thia ở Palmyra Atoll NWR, nước nông có nắng; không trắng bệch, không người."
-    },
-    "tray.tray_polar_bear": {
-      "same_as": "tray_arctic",
-      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
     },
     "tray.tray_reef_fish": {
       "source": "Openverse/Flickr",
@@ -131,10 +138,6 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-066 (designer 23/11): cá vẹt sọc xanh nhiều màu bơi sát rạn, thấy rõ miệng như mỏ vẹt; không người, chữ."
-    },
-    "tray.tray_penguins": {
-      "same_as": "tray_antarctica",
-      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
     },
     "tray.tray_shrimp": {
       "source": "Openverse/Flickr",
@@ -247,10 +250,23 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q6": {
-      "same_as": "tray.tray_branch_coral"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FKNMS_staghorn_coral_(48770939486).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/FKNMS_staghorn_coral_%2848770939486%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Staghorn coral in the Florida Keys",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:FKNMS_staghorn_coral_(48770939486).jpg",
+      "crop": {
+        "left": 0.03,
+        "top": 0,
+        "width": 0.874,
+        "height": 1
+      },
+      "note": "SK-117 lô 1 (designer 05/12): gỡ image_reused places_in_lesson (tray_branch_coral 5 chỗ): ảnh khác cùng ý cho hình câu q6 và từ coral. San hô sừng hươu sống màu nâu vàng, nước xanh thẫm, vài con cá nhỏ (Florida Keys National Marine Sanctuary, Greg McFall/NOAA; PD trên Commons). Crop 4:3, không chữ, không người."
     },
     "vocab.coral": {
-      "same_as": "tray.tray_branch_coral"
+      "same_as": "q6"
     },
     "vocab.reef": {
       "same_as": "q4.q4_reef"
@@ -259,12 +275,18 @@
       "same_as": "q2.q2_polyp"
     },
     "vocab.skeleton": {
-      "same_as": "learn.explore.explore_skeleton"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Montastraea_cavernosa,_Colombia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Montastraea_cavernosa%2C_Colombia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Montastraea cavernosa, Colombia",
+      "author": "Ryan McMinds",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-117 lô 1 (designer 05/12): gỡ image_reused places_in_lesson (explore_skeleton 4 chỗ): ảnh khác cùng ý cho từ skeleton. Cận cảnh san hô sao lớn còn sống, mặt cứng có nhiều ô tròn (Cartagena; Commons CC BY 2.0), 4:3 sẵn; không chữ."
     },
     "vocab.algae": {
-      "same_as": "tray.tray_green",
-      "lesson": "dai-duong/sinh-vat-phu-du",
-      "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 14): thẻ từ algae dùng ảnh tảo xanh tí hon phóng to của bài 8 (CSIRO, Dunaliella), thấy rõ tảo; thay same_as explore_warm (ảnh rạn, không thấy tảo)."
+      "same_as": "arrange.tray_green",
+      "lesson": "dai-duong/sinh-vat-phu-du"
     },
     "reward.brain_coral_card": {
       "source": "Openverse/Flickr",

@@ -112,8 +112,8 @@ explanation_wrong.vi: Đáp án là những cánh diều. Không khí chuyển �
 correct: true
 label.en: kites in the sky
 label.vi: diều trên trời
-image.brief: Dùng lại ảnh `tray_kite` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`, cắt riêng một mục cho vừa khung 5:2 (designer 02/12). Từ khoá tìm ảnh (EN): kites flying high cloudy sky
-image.alt.en: A long string of kites flying high in a cloudy sky
+image.brief: Dùng lại ảnh `q3_kite` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (trước SK-117 khoá `tray_kite`), cắt riêng một mục cho vừa khung 5:2 (designer 02/12). Từ khoá tìm ảnh (EN): kites flying high cloudy sky
+image.alt.en: A long string of kites high in a cloudy sky
 image.alt.vi: Một dây diều dài bay cao trên trời nhiều mây
 
 #### option w3_stone
@@ -132,7 +132,7 @@ feedback.en: The lake lies flat and still. Nothing is pushing it.
 feedback.vi: Mặt hồ phẳng lặng. Không có gì đẩy mặt nước.
 label.en: a still lake
 label.vi: mặt hồ phẳng lặng
-image.brief: Dùng lại ảnh `tray_still_lake` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`, cắt riêng một mục cho vừa khung 5:2 (designer 02/12). Từ khoá tìm ảnh (EN): still lake mirror reflection
+image.brief: Dùng lại ảnh `q1_water` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (trước SK-117 khoá `tray_still_lake`), cắt riêng một mục cho vừa khung 5:2 (designer 02/12). Từ khoá tìm ảnh (EN): still lake mirror reflection
 image.alt.en: A still lake like a mirror
 image.alt.vi: Mặt hồ phẳng lặng như gương
 
@@ -683,7 +683,7 @@ image.alt.vi: Lá súng nia tròn khổng lồ, mép dựng lên, nổi trên n�
 
 - **Hình giấy cắt style E (một, SK-095):** ô Học `explore_food`: chiếc lá to, dải giấy vàng hoe xiên xuống (nắng, không đầu mũi tên), chấm nước gỉ đồng ở cuống, hạt không khí trong suốt quanh lá, vài hạt trắng như hạt đường trong lá. Không mũi tên, không chữ, không số. Bản 4:3 cho từ `photosynthesis`.
 - **Ảnh mới cần tìm (mười ba):** ô Học `explore_recall` (gân lá ngược sáng), `explore_sun` (tán lá đón nắng), `explore_oxygen` (rong có bọt khí; phải là bọt do rong), `explore_store` (xoài chín trên cây); thẻ Chơi `tray_sunlight` (tia nắng qua mây), `tray_water` (giọt mưa trên mặt nước), `tray_air` (cỏ rạp theo gió), `tray_sugar` (ruộng mía); lựa chọn `q3_moonlight` (trăng tròn trên tán cây), `q4_sunlight` (lá sen xoè dưới nắng), `q4_caterpillar` (sâu xanh ăn lá); hình câu q4 (cây chuối non), q5 (ao trong có rong), q6 (cây to giữa đồng); thẻ `giant_water_lily_card`.
-- **Ảnh mượn:** bài 2 `arrange_stem` (w1), `q3_flower` (q1), `arrange_soil` (q3), `explore_tall` (từ `oxygen`); bài 1 `q6` (q4); *Sinh vật phù du* `explore_drift` (w2); *Không khí ở quanh ta* `explore_sky` (w3, hình câu app ẩn), `tray_kite`, `tray_still_lake` (lựa chọn w3); *Vì sao ta phải thở?* `w1_stone` (lựa chọn w3); *Thế nào là đất tốt* `explore_roots` (q1); *Thể rắn, lỏng và khí* `tray_sand` (q5).
+- **Ảnh mượn:** bài 2 `arrange_stem` (w1), `q3_flower` (q1), `arrange_soil` (q3), `explore_tall` (từ `oxygen`); bài 1 `q6` (q4); *Sinh vật phù du* `explore_drift` (w2); *Không khí ở quanh ta* `explore_sky` (w3, hình câu app ẩn), `q3_kite`, `q1_water` (trước SK-117 lô 2 khoá `tray_kite`, `tray_still_lake`; lựa chọn w3); *Vì sao ta phải thở?* `w1_stone` (lựa chọn w3); *Thế nào là đất tốt* `explore_roots` (q1); *Thể rắn, lỏng và khí* `tray_sand` (q5).
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba; không ảnh nào hiện hai lần trong lượt):**
   - `explore_recall`: ô Học, hình câu q2 (hai).
   - `explore_sun`: ô Học, giỏ `tray_uses`, lựa chọn `q1_leaves` (ba).

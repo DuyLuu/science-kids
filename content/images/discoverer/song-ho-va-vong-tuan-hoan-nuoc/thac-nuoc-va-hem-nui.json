@@ -76,9 +76,21 @@
       "note": "SK-068 (designer 24/11). Benh LIEU SONG (CC BY 2.5), hẻm Verdon, Pháp (không có ảnh hẻm Tu Sản giấy phép hợp lệ). Câu tả ảnh thật: \"A narrow, deep gorge with a river far below\" · \"Hẻm núi hẹp, sâu, dòng sông tít dưới đáy\"."
     },
     "tray.tray_falls": {
-      "same_as": "tray.tray_waterfall",
-      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc",
-      "note": "Designer 29/11 chiều (SK-079 lô 2): giỏ \"Thác nước\" đổi từ hình giấy cắt lát cắt thác (explore_steps) sang ảnh chụp một thác nước trong rừng (Waterfall Forest, crop vuông có sẵn), để giỏ cùng kiểu ảnh chụp với bốn thẻ; khác ảnh thẻ tray_forest_falls (thác Whirinaki) và tray_iguazu. Cần content-editor sửa image.brief và alt của #### group tray_falls theo ảnh mới."
+      "source": "Openverse/StockSnap",
+      "openverse_id": "a5965540-a4c2-4f15-b448-38cf87385967",
+      "source_url": "https://stocksnap.io/photo/waterfall-forest-I9KYDCMQK0",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/I9KYDCMQK0.jpg",
+      "title": "Waterfall Forest",
+      "author": "Bonnie Moreland",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1672,
+        "top": 0.0,
+        "width": 0.6656,
+        "height": 1.0
+      },
+      "note": "Designer 29/11 chiều (SK-079 lô 2): giỏ \"Thác nước\" đổi từ hình giấy cắt lát cắt thác (explore_steps) sang ảnh chụp một thác nước trong rừng (Waterfall Forest, crop vuông có sẵn), để giỏ cùng kiểu ảnh chụp với bốn thẻ; khác ảnh thẻ tray_forest_falls (thác Whirinaki) và tray_iguazu. Cần content-editor sửa image.brief và alt của #### group tray_falls theo ảnh mới. SK-117 lô 2 (designer 05/12): món kệ tray_waterfall của nuoc-doi-dang/suong-may-va-giot-nuoc bỏ; chép mục bản cắt vuông cũ (Waterfall Forest, cùng ảnh gốc q3_waterfall của dai-duong/song-va-thuy-trieu) về đây, giữ nguyên crop."
     },
     "tray.tray_canyon": {
       "same_as": "reward.canyon_card",
@@ -127,7 +139,7 @@
         "width": 0.7939,
         "height": 0.4
       },
-      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/khong-khi-o-quanh-ta tray.tray_still_lake (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Oregon's Mt. Hood Territory (PD): mặt hồ Mirror phẳng lặng soi bóng núi tuyết và rừng thông; không người, thuyền."
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/khong-khi-o-quanh-ta tray.tray_still_lake (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Oregon's Mt. Hood Territory (PD): mặt hồ Mirror phẳng lặng soi bóng núi tuyết và rừng thông; không người, thuyền. SK-117 lô 2 (designer 05/12): ở khong-khi-o-quanh-ta mục gốc nay là q1_water (món kệ cũ bỏ); mục này là bản chép riêng, không đổi."
     },
     "q1.q1_falls": {
       "source": "Wikimedia Commons",

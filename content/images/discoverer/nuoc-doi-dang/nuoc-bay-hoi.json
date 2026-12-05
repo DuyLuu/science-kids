@@ -18,7 +18,7 @@
       "note": "Cùng ảnh learn.explore.explore_zero của bài nong-len-lanh-di, cắt riêng cho hình câu 4:3."
     },
     "w2": {
-      "same_as": "tray.tray_low_rocks",
+      "same_as": "q3.q3_low_rocks",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "w3": {
@@ -94,17 +94,35 @@
       },
       "note": "Joe Parks (CC BY 2.0), lòng chảo muối Badwater, thung lũng Chết: mặt muối trắng phẳng nứt thành ô, núi xa lúc chạng vạng; không người, lối đi, biển. Brief ưu tiên ảnh NPS: ảnh NPS tìm được có biển chỉ dẫn hay lối ván."
     },
-    "tray.tray_bright_sun": {
+    "tray.tray_sun_group": {
       "same_as": "q3.q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "lesson": "be-mat-trai-dat/nui-lua",
+      "note": "SK-117 lô 2 (designer 05/12): ảnh giỏ Nắng (trước là món tray_bright_sun)."
+    },
+    "tray.tray_wind_group": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho",
+      "note": "SK-117 lô 2 (designer 05/12): ảnh giỏ Gió (trước là món tray_windy_field)."
+    },
+    "tray.tray_slow_group": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Nicholas_T_-_Water_Hole.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Flickr_-_Nicholas_T_-_Water_Hole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Flickr - Nicholas T - Water Hole",
+      "author": "Nicholas A. Tonelli from Pennsylvania, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.25,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "SK-117 lô 2 (designer 05/12): Nicholas A. Tonelli (CC BY 2.0), rừng West Branch (Pennsylvania): vũng nước mùa xuân lặng trong bóng râm dày dưới tán rừng, dương xỉ và cỏ quanh mép, không vệt nắng, không giọt mưa; không người, ủng, bánh xe, chữ, dấu ngày giờ (đã mở trang Commons, phóng bốn góc). Khác tray_puddle (vũng ngoài trời trống). Nước màu nâu trà (lá mục), mặt nước soi bóng cây. Crop vuông lệch phải vào mặt nước."
     },
     "tray.tray_rain": {
       "same_as": "q2.q2_rain",
       "lesson": "nuoc-doi-dang/nong-len-lanh-di"
-    },
-    "tray.tray_windy_field": {
-      "same_as": "w1",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
     "tray.tray_hot_desert": {
       "source": "Wikimedia Commons",
@@ -121,6 +139,11 @@
         "height": 1.0
       },
       "note": "Chép mục da-va-dat/cac-loai-dat-o-viet-nam tray.tray_desert (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_sunny_noon": {
+      "same_as": "arrange.arrange_noon",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay",
+      "note": "SK-117 lô 2 (designer 05/12): thẻ Trưa nắng."
     },
     "tray.tray_cloudy": {
       "source": "Openverse/Flickr",
@@ -155,6 +178,11 @@
         "height": 1.0
       },
       "note": "Chép mục dai-duong/song-va-thuy-trieu learn.explore.explore_wind (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_windy_grass": {
+      "same_as": "tray.tray_air",
+      "lesson": "cay-song-the-nao/la-lam-thuc-an-cho-cay",
+      "note": "SK-117 lô 2 (designer 05/12): thẻ Cỏ ngả theo gió."
     },
     "q1": {
       "same_as": "tray.tray_lake",
@@ -318,7 +346,7 @@
       "lesson": "da-va-dat/vo-trai-dat"
     },
     "vocab.dry": {
-      "same_as": "tray.tray_low_rocks",
+      "same_as": "q3.q3_low_rocks",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "vocab.puddle": {

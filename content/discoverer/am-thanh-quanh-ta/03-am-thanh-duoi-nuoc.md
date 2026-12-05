@@ -85,7 +85,7 @@ explanation_wrong.vi: Đáp án là để đẻ trứng trong cát.
 correct: true
 label.en: to lay eggs
 label.vi: để đẻ trứng
-image.brief: Dùng lại hình `tray_nest` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.brief: Dùng lại hình `q1_eggs` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
 image.alt.en: Round white eggs in a hole in the sand
 image.alt.vi: Những quả trứng tròn trắng trong hố cát
 
@@ -95,7 +95,7 @@ feedback.en: Sea turtles like warm seas, not ice.
 feedback.vi: Rùa biển thích biển ấm, không thích băng.
 label.en: to find ice
 label.vi: để tìm băng
-image.brief: Dùng lại hình `tray_icy_sea` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): Arctic sea ice
+image.brief: Dùng lại hình `q3_ice` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Arctic sea ice
 image.alt.en: Sea ice on a cold sea
 image.alt.vi: Băng nổi trên biển lạnh
 
@@ -620,7 +620,7 @@ image.alt.vi: Con tôm có một càng rất to, nằm cạnh một chú cá nh�
 
 - **Hình giấy cắt style E (bốn):** câu q4, bốn thẻ dọc khoảng 0,72:1 cùng cảnh biển xanh: cá voi con gọi (hai vòng cung sát đầu), vòng cung lan giữa biển, vòng cung chạm cá voi mẹ, mẹ con bơi sát nhau. Cá voi vẽ hình dáng cá voi lưng gù đơn giản. **Không mũi tên, không chữ, không số.**
 - **Ảnh mới cần tìm (mười):** ô Học `explore_whale` (hai cá voi lưng gù bơi chếch), `explore_reef` (rạn san hô), `explore_far` (cá voi cỡ vừa giữa biển xanh), `explore_above` (đàn chim cánh cụt vua trên bờ tuyết); thẻ Chơi `tray_beluga`, `tray_seal`, `tray_grouper`, `tray_frog`, `tray_gull`; thẻ `snapping_shrimp_card`.
-- **Ảnh mượn:** `explore_ground`, `tray_sealion` (bài 2, bài 1); `explore_turtle`, `tray_nest`, `tray_icy_sea`, `explore_migrate`, `explore_humpback` (*Cá voi và rùa biển đi xa*); `explore_sahara` (*Sa mạc*, Explorer); `w1_stone` (*Vì sao ta phải thở*); `explore_block` (*Bóng từ đâu ra?*); `explore_sky` (*Không khí ở quanh ta*); `surface` (*Đất và nước trên Trái Đất*); `tray_starfish` (*Bờ biển và vùng triều*).
+- **Ảnh mượn:** `explore_ground`, `tray_sealion` (bài 2, bài 1); `explore_turtle`, `q1_eggs`, `explore_migrate`, `explore_humpback` (*Cá voi và rùa biển đi xa*); `q3_ice` (*Biển và đại dương*, Explorer); `explore_sahara` (*Sa mạc*, Explorer); `w1_stone` (*Vì sao ta phải thở*); `explore_block` (*Bóng từ đâu ra?*); `explore_sky` (*Không khí ở quanh ta*); `surface` (*Đất và nước trên Trái Đất*); `tray_starfish` (*Bờ biển và vùng triều*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_whale` ba (ô Học, giỏ, thẻ từ q1); `explore_above` ba (ô Học, giỏ, từ call); `explore_far` ba (ô Học, lựa chọn q2, từ underwater); `explore_reef` ba (ô Học, hình câu q2 ẩn, lựa chọn q3); `tray_beluga` ba (thẻ Chơi, lựa chọn q3, từ beluga); `tray_seal` hai; `tray_grouper` hai; `explore_humpback` hai (hình câu q6, từ song); `explore_turtle` hai (hình câu w2 và q1, đều ẩn); `explore_migrate` một (hình câu q3, ẩn); hình câu q4 (ẩn) dùng lại thẻ `q4_call`.
 - **Ảnh giỏ khác loài với thẻ:** giỏ Qua nước là cá voi lưng gù, thẻ là cá voi trắng (trắng, đầu tròn, không vây dài) nên khác hình; giỏ Qua không khí là chim cánh cụt, thẻ chim là hải âu đậu trên khúc gỗ (nhãn đổi thành "Gull on a log" 03/12 cho khớp ảnh).
 - **Đúng khoa học:** hải cẩu ở `tray_seal` phải dưới nước; sư tử biển ở `tray_sealion` trên đá; ếch `tray_frog` đầu trên mặt nước; cá voi trắng ảnh hoang dã, không bể.

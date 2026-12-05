@@ -27,7 +27,7 @@
         "width": 1,
         "height": 0.6
       },
-      "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh với nuoc-doi-dang/khong-khi-o-quanh-ta tray_kite, cắt riêng 5:2 cho thẻ lựa chọn; chuỗi diều trên trời mây."
+      "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh với nuoc-doi-dang/khong-khi-o-quanh-ta tray_kite, cắt riêng 5:2 cho thẻ lựa chọn; chuỗi diều trên trời mây. SK-117 lô 2 (designer 05/12): ở khong-khi-o-quanh-ta mục gốc nay là q3_kite (món kệ cũ bỏ); mục này là bản chép riêng, không đổi."
     },
     "w3.w3_stone": {
       "same_as": "w1_stone",
@@ -47,7 +47,7 @@
         "width": 1,
         "height": 0.504
       },
-      "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh với nuoc-doi-dang/khong-khi-o-quanh-ta tray_still_lake, cắt riêng 5:2 cho thẻ lựa chọn; mặt hồ phẳng soi bóng núi."
+      "note": "SK-095 designer 02/12 (lượt 6): cùng ảnh với nuoc-doi-dang/khong-khi-o-quanh-ta tray_still_lake, cắt riêng 5:2 cho thẻ lựa chọn; mặt hồ phẳng soi bóng núi. SK-117 lô 2 (designer 05/12): ở khong-khi-o-quanh-ta mục gốc nay là q1_water (món kệ cũ bỏ); mục này là bản chép riêng, không đổi."
     },
     "learn.explore.explore_recall": {
       "source": "Wikimedia Commons",

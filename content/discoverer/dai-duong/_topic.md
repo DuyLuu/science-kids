@@ -45,8 +45,8 @@ statement.en: Sea animals make the sea salty.
 statement.vi: Con vật biển làm cho nước biển mặn.
 correction.en: Sea salt comes from rocks on land, carried by rivers.
 correction.vi: Muối biển đến từ đất đá trên cạn, do sông mang ra.
-> [CẦN KIỂM] Chưa tìm được nghiên cứu ghi nhận đích danh quan niệm này. Biên tập giữ key của ticket vì đây là câu trẻ hay đoán (và câu đùa phổ biến "cá làm biển mặn"), và vì kệ Chơi bài hai dùng con vật biển làm món bẫy. Nguồn muối chính là đất đá bị mưa bào mòn, sông mang ra biển; một phần nhỏ từ miệng phun dưới đáy biển (chỉ ở dòng `>`). Chuyên môn có nguồn tốt hơn thì đổi key trước khi chạy `ids`.
-note: Bài hai (*Vì sao nước biển mặn?*): ý chính hai, ba; kệ Chơi (nhóm `limit` là con vật biển, lời nhắn `has_limited` nói đúng câu sửa); câu q3 (cá voi, đàn cá là lựa chọn sai); câu q6 gắn key (Na chưa đúng: "Sea animals live in salty water. They must make the salt."). `explanation_correct` câu q6 đúng chữ `correction`. Nháp AI 23/11/2026.
+> [CẦN KIỂM] Chưa tìm được nghiên cứu ghi nhận đích danh quan niệm này. Biên tập giữ key của ticket vì đây là câu trẻ hay đoán (và câu đùa phổ biến "cá làm biển mặn"), và vì đây là câu q3, q6 bài hai (khay cũ dùng con vật biển làm món bẫy; SK-117 đã bỏ khay). Nguồn muối chính là đất đá bị mưa bào mòn, sông mang ra biển; một phần nhỏ từ miệng phun dưới đáy biển (chỉ ở dòng `>`). Chuyên môn có nguồn tốt hơn thì đổi key trước khi chạy `ids`.
+note: Bài hai (*Vì sao nước biển mặn?*): ý chính hai, ba; Chơi `row` (muối đi từ đất đá qua sông ra biển rồi ở lại, SK-117); câu q3 (cá voi, đàn cá là lựa chọn sai); câu q6 gắn key (Na chưa đúng: "Sea animals live in salty water. They must make the salt."). `explanation_correct` câu q6 đúng chữ `correction`. Nháp AI 23/11/2026.
 
 ### tide_made_by_wind
 id: e3bfefda-b8a1-47a3-9ce1-de161fbabd48
@@ -73,7 +73,7 @@ statement.vi: Dưới đáy biển sâu tối tăm vẫn có cây mọc.
 correction.en: With no sunlight, plants and algae cannot grow there.
 correction.vi: Không có ánh nắng, cây và tảo không mọc được ở đó.
 > [CẦN KIỂM] Ánh sáng đủ cho tảo chỉ xuống tới khoảng hai trăm mét.
-note: Bài năm (*Biển sâu tối tăm*): ô `explore_no_plants` (câu chính gần đúng chữ `correction`); kệ Chơi (nhóm `limit` Cần ánh nắng: rong, cỏ biển, rạn san hô); câu q1 (lựa chọn sai "đầy rong"); câu q6 gắn key (Na chưa đúng: "Plants love water. So the deep sea must be full of plants."), `explanation_correct` đúng chữ `correction`. Bài sáu w1 ôn lại. Nháp AI 23/11/2026.
+note: Bài năm (*Biển sâu tối tăm*): ô `explore_no_plants` (câu chính gần đúng chữ `correction`); Chơi `stack` (thẻ rong biển cao thuộc tầng nắng trên cùng, SK-117); câu q1 (lựa chọn sai "đầy rong"); câu q6 gắn key (Na chưa đúng: "Plants love water. So the deep sea must be full of plants."), `explanation_correct` đúng chữ `correction`. Bài sáu w1 ôn lại. Nháp AI 23/11/2026.
 
 ### sea_turtles_live_on_beach
 id: 61935d35-d3a0-47e1-bc67-20d18ce860f2
@@ -107,71 +107,72 @@ note: Bài tám (*Sinh vật phù du*): ý chính ba; ô `explore_eaters`; câu 
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật (bài `none` lấy bậc câu 5); dạng đích (SK-079 bảng rà) ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12".
 > Cả tám bài còn khay cũ (chủ đề ngoài pilot). Đường bậc hiện có: 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 (phẳng). Cảnh báo dự kiến: `topic_play_variety` (không bài nào có Chơi), `topic_quiz_same_sequence` 01–02, 03–04, 04–05, 05–06, `topic_last_not_capstone`, `warmup_same_format` bài 2, 3 (ba câu TF).
+> **SK-117 lô 1 (content-editor 05/12, nháp AI):** cả tám bài đã đổi khay cũ sang Chơi mới; tám khối dưới đây ghi lại `play`, `thinking_tool`, `tier` theo bài thật. Dạng Chơi: giỏ · `row` · `cycle` · giỏ · `stack` · `cycle` · giỏ · `row` (bốn dạng, không hai bài liền nhau cùng dạng). Đường bậc: 1 · 1 · 2 · 2 · 2 · 2 · 2 · 4 (không giảm; bài cuối capstone bậc 4). `q5`, `q6` giữ như cũ (không sửa Quiz). Cảnh báo Quiz và Khởi động ở trên chưa gỡ (ngoài phạm vi SK-117).
 
 ### 01-day-bien-co-gi
 thinking_tool: cluster
-play: none
+play: sort_into_groups
 q5: true_false
 q6: true_false
 tier: 1
-> Hiện tại: khay cũ, câu 5 TF. Đích (SK-079): 3 giỏ cùng lúc Thềm nông · Đáy sâu · Núi ở biển (bậc 1).
+> SK-117: ba giỏ cùng lúc Shallow shelf · Deep floor · Sea mountain, sáu thẻ (bậc 1). Như Bảng rà.
 
 ### 02-vi-sao-nuoc-bien-man
 thinking_tool: sequence
-play: none
+play: arrange_board/row
 q5: true_false
 q6: true_false
 tier: 1
-> Hiện tại: khay cũ, câu 5 TF; dãy Quiz SC · FBB · MC · OS · TF · TF trùng bài 1; Khởi động ba câu TF. Đích (SK-079): `arrange_board/row` đất đá → sông suối → biển, có mũi tên, không mắt trống (bậc 1).
+> SK-117: `row` bốn ô, ô mốc "Rain on rocks", ba thẻ bé đặt: suối nhỏ → sông rộng → muối ở lại biển; không nhãn mũi tên (bậc 1). Lệch Bảng rà: thêm ô "muối ở lại biển" để chuỗi tới ý chính ba.
 
 ### 03-song-va-thuy-trieu
-thinking_tool: cluster
-play: none
+thinking_tool: feedback_loop
+play: arrange_board/cycle
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC; Khởi động ba câu TF. Đích (SK-079): 3 giỏ cùng lúc Sóng · Triều lên · Triều xuống (bậc 2).
+tier: 2
+> SK-117: `cycle` bốn ô, ô mốc "High tide · Triều lên", không nhãn mũi tên: nước rút dần → triều xuống → nước dâng dần (bậc 2). Bốn thẻ giấy cắt cùng cảnh `explore_tide`.
 
 ### 04-ran-san-ho
 thinking_tool: cluster
-play: none
+play: sort_into_groups
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC; dãy Quiz SC · FBB · MC · OS · SC · TF trùng bài 3, 5, 6. Đích (SK-079): 3 giỏ cùng lúc San hô · Cá rạn · Con vật khác (bậc 2); liền bài 3 cùng giỏ.
+tier: 2
+> SK-117: ba giỏ cùng lúc Coral · Fish · Other animals, sáu thẻ (bậc 2: giỏ "Other animals" ngầm nói san hô là con vật). Tên giỏ ngắn hơn Bảng rà ("Fish" thay "Cá rạn").
 
 ### 05-bien-sau-toi-tam
 thinking_tool: layer
-play: none
+play: arrange_board/stack
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC. Đích (SK-079): `arrange_board/stack` tầng có nhãn: nắng tới → tối dần → đáy lạnh (bậc 3).
+tier: 2
+> SK-117: `stack` ba tầng **không nhãn** trên nền giấy cắt (sáng có nắng · xanh thẫm mờ · tối, đáy bùn); ba thẻ sinh vật: rong biển cao → cá rìu phát sáng → hải sâm (bậc 2).
 
 ### 06-ca-voi-va-rua-bien-di-xa
 thinking_tool: feedback_loop
-play: none
+play: arrange_board/cycle
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC. Đích (SK-079): `arrange_board/cycle` cá voi biển lạnh → biển ấm → biển lạnh, gắn tên mũi tên (bậc 3).
+tier: 2
+> SK-117: `cycle` bốn ô, ô mốc "Food in cold sea", **không nhãn mũi tên**: bơi đi rất xa → cá voi con ra đời → mẹ con bơi về (bậc 2). Liền bài 5 khác dạng; cách bài 3 một bài.
 
 ### 07-bo-bien-va-vung-trieu
 thinking_tool: cluster
-play: none
+play: sort_into_groups
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC. Đích (SK-079): 3 giỏ cùng lúc Đóng chặt · Bám chặt · Trốn kín (bậc 2); sau bài 6 bậc 3 thì gãy R1, cần chọn lại.
+tier: 2
+> SK-117: ba giỏ cùng lúc Shuts tight · Clings on · Hides away, sáu thẻ chỉ gọi tên con vật (bậc 2). Như Bảng rà.
 
 ### 08-sinh-vat-phu-du
 thinking_tool: sequence
-play: none
+play: arrange_board/row
 q5: single_choice
 q6: true_false
-tier: 1
+tier: 4
 capstone: true
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1; bài cuối chưa ráp hình lớn. Đích (SK-079): `arrange_board/row` phù du giống cây → phù du con vật → cá voi, mắt giữa trống (bậc 2); bậc 4 cần ráp hình lớn, ví dụ `stack` hay `table` vùng biển × sinh vật, thẻ bài 1–7.
+> SK-117: capstone `row` sáu ô, ô mốc "Sunlight on top", năm thẻ: phù du xanh → phù du con vật → cá nhỏ → mẩu vụn chìm → hải sâm (bậc 4; ráp ý bài 1, 5, 8). Lệch Bảng rà: bỏ "cá lớn → cá voi" (cá voi không ăn cá lớn, ngược `big_animals_eat_big_food`, và trùng câu q4), thay bằng nhánh xuống đáy sâu.
 
 ## Ghi chú
 
@@ -339,19 +340,21 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-066 mụ
 | 1 | `q4_shelf`, `q4_plain`, `q4_trench` | Ba thẻ dọc 768×1024 (thẻ khoảng 0,72:1) cắt riêng (không `same_as`) từ bộ mảnh của `explore_trench`: thềm nông sát bờ (nước sáng); đồng bằng sâu phẳng (nước chàm); vực hẹp rất sâu (nước chàm sẫm nhất) | — |
 | 1 | từ `trench` | Bản 4:3 cắt riêng (file chọn ảnh ghi `own`, không `same_as` tới `q4_trench`): vực ở giữa, đáy vực không chạm mép | — |
 | 3 | `explore_grown_up` | Ô Cùng người lớn: bạn nhỏ và người lớn nắm tay, đứng trên bãi cát khô nhìn ra biển có sóng nhỏ, vẽ từ phía sau; không ai ở dưới nước | — |
-| 3 | `explore_tide` | **Đã vẽ (designer 23/11):** không có cặp ảnh thật cùng chỗ, cùng góc với giấy phép nhận được. Hai khung xếp trên dưới cùng một bãi cát nhìn ngang, mốc chung là một tảng đá có cây nhỏ trên đỉnh và hàng cây trên bờ: trên triều lên (nước dâng sát chân tảng đá, gần như không còn bãi), dưới triều xuống (lộ bãi cát ướt rộng, vài vũng nước). Không Mặt Trăng, không Mặt Trời. `tray_high_tide`, `tray_low_tide` vẫn là ảnh chụp (Hopewell Rocks, cùng nơi; từ 23/11 cùng mùa hè, chỉ khác mực nước) | — |
+| 3 | `explore_tide` | **Đã vẽ (designer 23/11):** không có cặp ảnh thật cùng chỗ, cùng góc với giấy phép nhận được. Hai khung xếp trên dưới cùng một bãi cát nhìn ngang, mốc chung là một tảng đá có cây nhỏ trên đỉnh và hàng cây trên bờ: trên triều lên (nước dâng sát chân tảng đá, gần như không còn bãi), dưới triều xuống (lộ bãi cát ướt rộng, vài vũng nước). Không Mặt Trăng, không Mặt Trời. `q5_high`, `q2_tide` (trước SK-117 khoá `tray_high_tide`, `tray_low_tide`) vẫn là ảnh chụp (Hopewell Rocks, cùng nơi; từ 23/11 cùng mùa hè, chỉ khác mực nước) | Bốn thẻ Chơi bài 3 (SK-117) dựng lại từ cùng bộ mảnh |
 | 2 | `q2_freeze`, `q2_dissolve`, `q2_burn` | Ba thẻ từ câu q2 (1:1): cốc nước có đá; thìa đổ muối vào cốc, hạt muối chìm xuống nhỏ dần, mờ dần; một cây nến cháy. Vẽ vì không có ảnh chụp muối đang tan hợp lệ (một câu một kiểu hình) | từ `dissolve` (theo `q2_dissolve`) |
 | 2 | `q2` | Hình câu hỏi câu q2 (content-editor thêm 23/11 theo luật một câu một kiểu hình; trước là ảnh `tray_shallows`): cùng bộ mảnh, một cốc thuỷ tinh đầy nước trong, không muối, thìa, đá, lửa; khung 4:3. **Designer cần vẽ thêm** | — |
 | 4 | — | Không có hình vẽ | — |
 | 5 | `explore_light` | **Sơ đồ mẫu thứ hai** (đã qua phiên chính 23/11; đầu mực bo tròn, lớp trên tươi hơn): 1024×1024, chủ thể trong khung dọc 0,8, cột nước từ mặt biển xuống sâu; tia nắng giấy vàng hoè ngắn dần rồi tắt; các lớp nước gỉ đồng sáng, xanh lam, chàm, chàm sẫm gần đen; lớp trên có rong và đàn cá nhỏ, lớp giữa một con mực nhạt, lớp đáy chỉ một chấm sáng của cá lồng đèn | Phương án thay câu q4 bài 5 nếu không có ảnh `q4_dim` (ba thẻ cắt dọc từ bộ mảnh này, cả câu thành giấy cắt) |
-| 5 | `explore_glow` | **Thêm 23/11 (tester vòng 1 lỗi 3, ảnh sứa thật quá nhỏ cho ô Học):** đã vẽ, 1024×1024, chủ thể trong x 150 tới 880; nền nước chàm gần đen (hai lớp); một con cá nhỏ thân dẹt có hàng tám đốm sáng xanh nhạt dọc bụng (giống cá rìu); một con sứa dù trong mờ, vành có đốm sáng vàng hoè, xúc tu mảnh; hai đốm sáng xa, chấm sáng li ti. `alt` "Deep sea animals with glowing spots in the dark". Ánh sáng là đốm giấy trên chính con vật, không tia chiếu vào. Ảnh sứa thật chuyển sang món kệ `tray_glow_jelly` | từ `glow` dùng bản 4:3 cắt riêng |
+| 5 | `explore_glow` | **Thêm 23/11 (tester vòng 1 lỗi 3, ảnh sứa thật quá nhỏ cho ô Học):** đã vẽ, 1024×1024, chủ thể trong x 150 tới 880; nền nước chàm gần đen (hai lớp); một con cá nhỏ thân dẹt có hàng tám đốm sáng xanh nhạt dọc bụng (giống cá rìu); một con sứa dù trong mờ, vành có đốm sáng vàng hoè, xúc tu mảnh; hai đốm sáng xa, chấm sáng li ti. `alt` "Deep sea animals with glowing spots in the dark". Ánh sáng là đốm giấy trên chính con vật, không tia chiếu vào. Ảnh sứa thật chuyển sang món kệ `tray_glow_jelly`, nay là lựa chọn `q3_jelly` (SK-117) | từ `glow` dùng bản 4:3 cắt riêng |
 | 6 | `explore_migrate` | Khung dọc, nhìn nghiêng từ trên xuống mặt biển: nửa trên biển lạnh (chàm nhạt, băng trôi, chấm hồng là thức ăn), nửa dưới biển ấm (gỉ đồng sáng, đảo tròn không giống nơi thật); dải đường đi kem nhạt cong nối hai vùng; ba cá voi lưng gù (vẽ nhìn ngang cho dễ nhận) mờ dần theo chiều lạnh tới ấm, bản rõ nhất có cá voi con; biển ấm chỉ thể hiện bằng màu nước (bỏ Mặt Trời giấy 23/11, tester vòng 1 lỗi 9). Không bản đồ, đất liền thật, mũi tên | từ `migrate` dùng bản 4:3 cắt riêng `vocab.migrate` (file `ca-voi-va-rua-bien-di-xa.vocab.migrate.jpg`), không `same_as` |
 | 7 | `explore_zone` | Khung dọc, chuỗi hai khung xếp trên dưới, cùng một mặt cắt bờ đá có một tảng đá nhọn làm mốc: trên là triều lên (nước gỉ đồng phủ kín); dưới là triều xuống (đá lộ ra phủ rong, hõm đá còn vũng nước có sao biển, ốc). Không vẽ Mặt Trăng | — |
-| 7 | `explore_safe` | Ô Cùng người lớn (vẽ lại 23/11, nền bờ đá): dải đá ướt sẫm có rong sát mép nước, phiến đá khô sáng gần người xem, vũng triều trong hõm đá có sao biển, ốc; người lớn (áo gỉ đồng) và bạn nhỏ (áo đỏ son) ngồi xổm quay lưng, chỉ nhìn, không chạm nước hay con vật; biển lặng ở xa. `alt` "A grown-up and child by a tide pool on the rocks" | — |
+| 7 | `explore_safe` | Ô Cùng người lớn (vẽ lại 23/11, nền bờ đá): dải đá ướt sẫm có rong sát mép nước, phiến đá khô sáng gần người xem, vũng triều trong hõm đá có sao biển, ốc; người lớn (áo gỉ đồng) và bạn nhỏ (áo đỏ son) ngồi xổm quay lưng, chỉ nhìn, không chạm nước hay con vật; biển lặng ở xa. `alt` "A grown-up and child by a rocky tide pool" | — |
 | 8 | — | Không có hình vẽ mới. Ô `explore_two_kinds` là hình ghép hai ảnh phóng to (`tray_green` trên, `tray_copepod` dưới), khung dọc | — |
+| 3 | `arrange_high`, `arrange_going_out`, `arrange_low`, `arrange_coming_in` | **SK-117 (05/12), đã vẽ:** bốn thẻ Chơi `cycle` vuông 1024, cùng cảnh `explore_tide`, cả bốn dựng lại từ cùng bộ mảnh (khung cũ quá dẹt, không cắt được): triều lên (nước tới chân tảng đá), nước rút (lớp cát ướt sẫm, hai vũng), triều xuống (lớp cát ướt sẫm, ba vũng), nước dâng (cát khô xuống tận mép nước, hai lưỡi sóng bọt trắng). Mã vẽ `sk117.mjs`. Brief ở bài 3 | — |
+| 5 | `arrange.background_image` | **SK-117 (05/12), đã vẽ:** nền Chơi `stack` 5:6 (854×1024), cùng màu `explore_light`, ba tầng cao bằng nhau: gỉ đồng sáng có bốn tia nắng; xanh lam thẫm có một tia ngắn tắt dần; chàm gần đen có tuyết biển li ti rơi trên đáy bùn nâu. Không con vật, không rong, không chấm sáng của con vật | — |
 
 - File giấy cắt: `content/images/own/dai-duong/<slug bài>.<khoá hình>.jpg`, script `design/illustrations/dai-duong/render.mjs` (bộ mảnh `sea.mjs`).
-- Bài 5 tới 8 thêm năm hình giấy cắt ở ô Học (thêm `explore_glow` bài 5 ngày 23/11) và hai bản 4:3 cho từ `migrate`, `glow`. Mọi câu Khởi động, Quiz và mọi kệ Chơi của bài 5 tới 8 là ảnh chụp (ảnh phóng to tính là ảnh chụp).
+- Bài 5 tới 8 thêm năm hình giấy cắt ở ô Học (thêm `explore_glow` bài 5 ngày 23/11) và hai bản 4:3 cho từ `migrate`, `glow`. Mọi câu Khởi động, Quiz và mọi thẻ Chơi của bài 5 tới 8 là ảnh chụp (ảnh phóng to tính là ảnh chụp); riêng nền `stack` bài 5 là giấy cắt (SK-117).
 
 ### Hình dùng chung (gốc ở bài 1 tới 7 và các chủ đề trước, để bài sau dùng lại)
 
@@ -369,26 +372,26 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-066 mụ
 | `tray_seagrass` · bài 1 | Cỏ biển vùng nước nông | Green seagrass in bright, shallow water · Cỏ biển xanh trong làn nước nông, sáng |
 | `tray_deep_mud` · bài 1 | Hải sâm trên đáy bùn biển sâu (NOAA) | A sea cucumber on flat, dark mud · Hải sâm trên đáy bùn phẳng, tối |
 | `explore_dried` · bài 2 | Muối trắng đọng trên đá khi vũng nước biển khô | White salt left on a dry rock · Muối trắng đọng lại trên tảng đá khô |
-| `tray_fish_school` · bài 2 | Đàn cá biển | A school of fish in the blue sea · Đàn cá bơi giữa biển xanh |
+| `q3_fish` · bài 2 (trước SK-117: `tray_fish_school`) | Đàn cá biển (bài 4 ảnh giỏ "Fish" dùng lại) | A school of fish in the blue sea · Đàn cá bơi giữa biển xanh |
 | `explore_wind` · bài 3 | Sóng bạc đầu ngày gió | Windy sea with white-topped waves · Biển ngày gió, sóng bạc đầu |
-| `tray_high_tide`, `tray_low_tide` · bài 3 | Hopewell Rocks mùa hè lúc triều lên, triều xuống (cùng nơi, cùng mùa; đổi 23/11) | Sea water all around tall rocks at high tide · Nước biển dâng quanh các cột đá lúc triều lên; Wet sea floor around tall rocks at low tide · Đáy biển ướt lộ ra quanh các cột đá lúc triều xuống. Ở câu mà chữ câu hỏi có "high tide", "low tide" thì bỏ vế "at high tide", "at low tide" (bài 3 q5) |
-| `tray_low_rocks` · bài 3 | Bãi đá phủ rong lộ ra lúc triều xuống, có vũng nước | Seaweedy rocks out of the water · Bãi đá phủ rong lộ khỏi mặt nước |
+| `q5_high`, `q2_tide` · bài 3 (trước SK-117: `tray_high_tide`, `tray_low_tide`) | Hopewell Rocks mùa hè lúc triều lên, triều xuống (cùng nơi, cùng mùa; đổi 23/11) | Sea water all around tall rocks at high tide · Nước biển dâng quanh các cột đá lúc triều lên; Wet sea floor around tall rocks at low tide · Đáy biển ướt lộ ra quanh các cột đá lúc triều xuống. Ở câu mà chữ câu hỏi có "high tide", "low tide" thì bỏ vế "at high tide", "at low tide" (bài 3 q5) |
+| `q3_low_rocks` · bài 3 (trước SK-117: `tray_low_rocks`) | Bãi đá phủ rong lộ ra lúc triều xuống, có vũng nước | Seaweedy rocks out of the water · Bãi đá phủ rong lộ khỏi mặt nước |
 | `explore_polyp` · bài 4 | Cận cảnh pô-líp san hô | Close-up of tiny coral polyps · Cận cảnh những pô-líp san hô tí hon |
 | `explore_reef_home` · bài 4 | Rạn san hô đông cá, có rùa | A busy reef with fish and a turtle · Rạn san hô đông vui với cá và rùa |
 | `tray_turtle` · bài 4 | Rùa biển bơi trên rạn | A sea turtle swimming over a reef · Rùa biển bơi trên rạn san hô |
-| `tray_reef_fish` · bài 4 | Đàn cá rạn nhiều màu quanh san hô (NOAA); bài 5 `tray_reef`, `q1_warm`, `q2_reef`, bài 7 `w1_reef` dùng lại | Colourful fish around coral · Những con cá nhiều màu quanh san hô |
+| `tray_reef_fish` · bài 4 | Đàn cá rạn nhiều màu quanh san hô (NOAA); bài 5 `q1_warm`, `q2_reef`, bài 7 `w1_reef` dùng lại | Colourful fish around coral · Những con cá nhiều màu quanh san hô |
 | `explore_far_below` · bài 5 | Nắng ở trên, nước xanh thẳm sẫm dần xuống dưới (ảnh chụp ngước lên mặt nước) | Sunlight fading into deep blue water · Nắng nhạt dần trong làn nước xanh thẳm |
 | `explore_cold` · bài 5 | Bạch tuộc Dumbo sát đáy bùn (NOAA) | A soft, pale octopus with fins like ears · Con bạch tuộc mềm, màu nhạt, có vây như đôi tai |
 | `q4_bright` · bài 5 | Tia nắng dưới mặt biển | Sunbeams shining down into blue water · Tia nắng chiếu xuống làn nước xanh |
 | `q3_silver_fish` · bài 5 | Đàn cá vảy bạc lấp lánh | Silver fish flashing in the sunlight · Đàn cá vảy bạc lấp lánh dưới nắng |
 | `tray_hatchetfish` · bài 5 | Cá rìu biển sâu phát sáng xanh ở bụng | A small fish glowing blue in the dark · Con cá nhỏ phát sáng xanh trong bóng tối |
 | `explore_humpback` · bài 6 | Cá voi lưng gù mẹ và con | A big whale and a baby whale swimming · Cá voi mẹ và cá voi con bơi cạnh nhau |
-| `q1_food` · bài 6 | Đàn tôm tí hon (krill) | A swarm of tiny pink shrimp · Một đàn tôm tí hon màu hồng |
-| `tray_nest` · bài 6 | Tổ trứng rùa | Round white eggs in a hole in the sand · Những quả trứng tròn trắng trong hố cát |
-| `tray_tracks` · bài 6 | Vệt rùa bò | Turtle tracks across a sandy beach · Vết rùa bò ngang bãi cát |
+| `q1_food` · bài 6 | Đàn tôm tí hon (krill), bản cắt 5:2. Cùng ảnh, bản cắt vuông giữ ở mục gốc `q4_krill` bài 8 (SK-117) | A swarm of tiny pink shrimp · Một đàn tôm tí hon màu hồng |
+| `q1_eggs` · bài 6 (trước SK-117: `tray_nest`) | Tổ trứng rùa (bản cắt 5:2). Cùng ảnh, bản cắt vuông cũ giữ ở mục gốc `q2_nest` bài 6 (thẻ `q4_eggs` bài 6, `q2_nest` bài 7 trỏ `q2_nest`). Từ `nest` bài 6 là ảnh khác từ SK-117 | Round white eggs in a hole in the sand · Những quả trứng tròn trắng trong hố cát |
+| `q2` · bài 6 (hình câu q2; trước SK-117: `tray_tracks`) | Vệt rùa bò | Turtle tracks across a sandy beach · Vết rùa bò ngang bãi cát |
 | `w1_sand` · bài 6 | Cát chụp gần | Grains of sand up close · Những hạt cát chụp gần |
 | `explore_pool` · bài 7 | Vũng triều (không có ốc mượn hồn) | A rocky pool full of sea life · Vũng nước giữa đá đầy sinh vật biển |
-| `tray_starfish` · bài 7 | Một con sao biển màu cam trên đá (kệ, q3, từ `cling`) | An orange starfish holding on to a wet rock · Con sao biển màu cam bám trên tảng đá ướt |
+| `tray_starfish` · bài 7 | Một con sao biển màu cam trên đá (thẻ Chơi, q3, từ `cling`; bài 4 ảnh giỏ "Other animals") | An orange starfish holding on to a wet rock · Con sao biển màu cam bám trên tảng đá ướt |
 | `q1_cling` · bài 7 | Một con sao biển màu tím trên đá, ảnh khác, cắt 5:2 (q1, q5 bài 7; w1 bài 8) | A purple starfish holding on to a wet rock · Con sao biển màu tím bám trên tảng đá ướt |
 | `tray_hermit` · bài 7 | Ốc mượn hồn trong vỏ | A hermit crab tucked inside a shell · Ốc mượn hồn thu mình trong vỏ ốc |
 | `tray_barnacles` · bài 7 | Hà trên đá | Many small white barnacles on a rock · Rất nhiều con hà trắng nhỏ bám trên đá |
@@ -508,7 +511,7 @@ Key `ocean`, tên "Ocean cards" · "Thẻ đại dương" (SK-066 Quyết địn
 ### Còn mở
 
 1. *(phiên chính, bước H2)* `level` chấm ra 3, danh mục đang ghi 2: đổi `content/syllabus.json` khối `new-oceans` thành `level: 3`.
-2. *(chuyên môn)* Key `sea_animals_make_salt` chưa có nguồn nghiên cứu (SK-066 câu hỏi mở 4). Biên tập giữ key vì khớp kệ Chơi và câu q3, q6 bài 2; có nguồn tốt hơn thì đổi trước khi chạy `ids`.
+2. *(chuyên môn)* Key `sea_animals_make_salt` chưa có nguồn nghiên cứu (SK-066 câu hỏi mở 4). Biên tập giữ key vì khớp câu q3, q6 bài 2; có nguồn tốt hơn thì đổi trước khi chạy `ids`.
 3. *(designer)* Sơ đồ mẫu mặt cắt đáy biển (`explore_trench` bài 1) là một trong hai mẫu gửi phiên chính xem trước (SK-066 mục E). Ba thẻ q4 và hình câu hỏi `q4` dựng từ cùng bộ mảnh sau khi mẫu được duyệt.
 4. *(xong 23/11)* Bài 3 `explore_tide`: designer dùng phương án giấy cắt (không có cặp ảnh thật cùng chỗ hợp lệ); brief đã sửa theo hình. Bài 2 câu q2 cũng chuyển sang giấy cắt; hình câu hỏi `q2` (cốc nước trong) là hình mới designer cần vẽ thêm.
 5. *(PM)* Số từ EN trên màn Học của bài 1 tới 4 khoảng ba mươi tư tới ba mươi tám (năm ô ở bài 1, 2, 3; bốn ô ở bài 4), hơi quá ba mươi như #7 (SK-065 Quyết định PM 2). Ghi ở Ghi chú cho dev từng bài.

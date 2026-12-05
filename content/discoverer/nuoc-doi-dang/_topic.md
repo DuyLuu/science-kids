@@ -99,64 +99,65 @@ note: Bài bảy (*Băng ở hai cực và trên núi cao*): ý chính ba, ô `e
 ## Lộ trình
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật (bài `none` lấy bậc câu 5); dạng đích (SK-079 bảng rà) ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12".
-> Cả bảy bài còn khay cũ (chủ đề ngoài pilot). Đường bậc hiện có: 1 · 1 · 1 · 1 · 1 · 1 · 1 (phẳng). Cảnh báo dự kiến: `topic_play_variety` (không bài nào có Chơi), `topic_quiz_same_sequence` 02–03, 03–04, 06–07, `topic_last_not_capstone`, `warmup_same_format` bài 1, 4, 5, 6, 7 (ba câu TF).
+> **SK-117 lô 2 (content-editor 05/12, nháp AI):** cả bảy bài đã đổi khay cũ sang Chơi mới; bảy khối dưới đây ghi lại `play`, `thinking_tool`, `tier` theo bài thật. Dạng Chơi: giỏ · `row` · giỏ · `axis` · giỏ · `stack` · `row` (bốn dạng, không hai bài liền nhau cùng dạng). Đường bậc: 1 · 1 · 2 · 2 · 2 · 3 · 4 (không giảm; bài cuối capstone bậc 4). `q5`, `q6` giữ như cũ (không sửa Quiz). Cảnh báo Quiz và Khởi động ở dòng dưới chưa gỡ (ngoài phạm vi SK-117).
+> Trước SK-117: cả bảy bài còn khay cũ, đường bậc 1 · 1 · 1 · 1 · 1 · 1 · 1. Cảnh báo còn dự kiến: `topic_quiz_same_sequence` 02–03, 03–04, 06–07, `warmup_same_format` bài 1, 4, 5, 6, 7 (ba câu TF).
 
 ### 01-the-ran-long-va-khi
 thinking_tool: cluster
-play: none
+play: sort_into_groups
 q5: true_false
 q6: true_false
 tier: 1
-> Hiện tại: khay cũ, câu 5 TF; câu 4, 5, 6 đều TF; Khởi động ba câu TF. Đích (SK-079): 3 giỏ cùng lúc Rắn · Lỏng · Khí (bậc 1).
+> SK-117: ba giỏ cùng lúc Solid · Liquid · Gas, sáu thẻ (bậc 1). Như Bảng rà.
 
 ### 02-khong-khi-o-quanh-ta
-thinking_tool: cluster
-play: none
+thinking_tool: causal_chain
+play: arrange_board/row
 q5: true_false
 q6: true_false
 tier: 1
-> Hiện tại: khay cũ, câu 5 TF. Đích (SK-079): 3 giỏ Bọt khí · Gió · Không thấy dấu vết, 7 thẻ (bậc 1).
+> SK-117: `row` bốn ô, ô mốc "Dry sand", ba thẻ bé đặt: sóng tràn lên cát → bọt khí sủi lên → cát ướt đẫm (bậc 1). Lệch Bảng rà: cát bãi biển thay cái chai úp chậu nước (chai chỉ ở ô Học và câu q6; Chơi bằng chai làm lộ đáp án q6; chai úp thẳng không sủi bọt); vẫn dạy ý "không khí chiếm chỗ" (lý do đủ ở bài 2).
 
 ### 03-bang-tan-nuoc-dong-bang
 thinking_tool: cluster
-play: none
+play: sort_into_groups
 q5: true_false
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 TF; dãy Quiz SC · FBB · MC · OS · TF · TF trùng bài 2 và bài 4. Đích (SK-079): 2 giỏ Tan chảy · Đóng băng (bậc 2; lưỡng lự `cycle` hai bước).
+tier: 2
+> SK-117: hai giỏ cùng lúc Melting · Freezing, sáu thẻ, cả sáu đều có băng (bậc 2). Như Bảng rà.
 
 ### 04-nong-len-lanh-di
 thinking_tool: spectrum
-play: none
+play: arrange_board/axis
 q5: true_false
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 TF; Khởi động ba câu TF. Đích (SK-079): `arrange_board/axis` thang nhiệt độ có số đo: băng (dưới không độ) → nước → sôi (một trăm độ) → dung nham (bậc 3).
+tier: 2
+> SK-117: `axis` Very cold → Very hot, **không mốc số đo**, không ô mốc, bốn thẻ: vũng đóng băng → băng hồ đang tan → bãi biển nắng → suối nước nóng (bậc 2). Lệch Bảng rà: thẻ là nơi có nước, không phải "nước mát, nước ấm, nước sôi" (ảnh suối, biển nông đã là lựa chọn q1; nồi nước sôi không vào Chơi).
 
 ### 05-nuoc-bay-hoi
 thinking_tool: cluster
-play: none
+play: sort_into_groups
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC; Khởi động ba câu TF. Đích (SK-079): 3 giỏ Nắng · Gió · Làm lâu khô (bậc 2); sau bài 4 bậc 3 thì gãy R1, cần chọn lại.
+tier: 2
+> SK-117: ba giỏ cùng lúc Sunshine · Wind · Slow drying, sáu thẻ (bậc 2). Như Bảng rà; hết gãy R1 vì bài 4 ở bậc 2.
 
 ### 06-suong-may-va-giot-nuoc
-thinking_tool: cluster
-play: none
+thinking_tool: layer
+play: arrange_board/stack
 q5: true_false
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 TF; Khởi động ba câu TF. Đích (SK-079): 3 giỏ cùng lúc Giọt sương · Sương mù · Mây (bậc 2).
+tier: 3
+> SK-117: `stack` ba tầng **có nhãn** theo độ cao (High in the sky · Near the ground · On plants), nền giấy cắt, ba thẻ: mây · sương mù · giọt sương (bậc 3). Như Bảng rà.
 
 ### 07-bang-o-hai-cuc-va-tren-nui-cao
-thinking_tool: cluster
-play: none
+thinking_tool: causal_chain
+play: arrange_board/row
 q5: true_false
 q6: true_false
-tier: 1
+tier: 4
 capstone: true
-> Hiện tại: khay cũ, câu 5 TF, nên bậc 1; bài cuối chưa ráp hình lớn; dãy Quiz trùng bài 6; Khởi động ba câu TF. Đích (SK-079): 3 giỏ Vùng cực · Núi cao · Nơi ấm (bậc 2); bậc 4 cần ráp hình lớn, ví dụ `arrange_board/cycle` ba thể của nước, thẻ bài 3–6.
+> SK-117: ráp hình lớn `row` sáu ô, ô mốc "Icy peak": suối băng tan → sông chảy ra biển → nắng sưởi ấm biển → mây trên đỉnh núi → tuyết mới rơi (bậc 4; ráp ý bài 1, 3, 5, 6, 7). Như Bảng rà. Không `cycle`, không chữ "vòng tuần hoàn" (bài của *Sông hồ* bài 6).
 
 ## Ghi chú
 
@@ -394,13 +395,15 @@ Ranh giới phần bài 5–7 (từ ghi chú biên tập viên bài 5–7):
 | `q3_waterfall` · bài 1 | Thác nước đổ xuống vách đá | A waterfall pouring over a cliff · Thác nước đổ xuống vách đá |
 | `explore_sky` · bài 2 | Trời xanh trong trên cánh đồng cỏ phẳng | A clear sky over a flat, grassy field · Bầu trời trong trên cánh đồng cỏ phẳng |
 | `explore_signs` · bài 2 | Suối chảy xiết sủi bọt trắng | White, bubbly water rushing over rocks · Nước suối sủi bọt trắng chảy qua đá |
-| `tray_still_lake` · bài 2 | Mặt hồ phẳng lặng như gương | A still lake like a mirror · Mặt hồ phẳng lặng như gương |
+| `q1_water` · bài 2 (trước SK-117 lô 2 khoá `tray_still_lake`) | Mặt hồ phẳng lặng như gương | A still lake like a mirror · Mặt hồ phẳng lặng như gương |
+| `q3_kite`, `q3_seeds` · bài 2 (trước SK-117 lô 2 khoá `tray_kite`, `tray_seeds`) | Chuỗi diều trên trời nhiều mây; hạt bồ công anh sắp bay | xem bài 2 |
+| `tray_peak_cloud` · bài 7 (trước SK-117 lô 2 ở kệ bài 6) | Mây quấn đỉnh núi đá Ergaki | White clouds wrapping a rocky mountain top · Mây trắng quấn quanh đỉnh núi đá |
 | `q6` · bài 2 (hình câu q6) | Chai thuỷ tinh rỗng, không nhãn | An empty glass bottle · Cái chai thuỷ tinh rỗng |
 | `explore_melt` · bài 3 | Tuyết tan thành suối đầu xuân | Melting snow running into a stream · Tuyết tan chảy thành dòng suối nhỏ |
 | `explore_freeze` · bài 3 | Hồ đóng băng giữa mùa đông | A frozen lake in winter · Mặt hồ đóng băng giữa mùa đông |
 | `tray_drip` · bài 3 | Cận cảnh đầu cột băng có giọt nước | An icicle with a drop of water · Cột băng có một giọt nước ở đầu |
 | `tray_frozen_puddle` · bài 3 | Vũng nước đóng băng có hoa văn | A frozen puddle with icy patterns · Vũng nước đóng băng có hoa văn |
-| `explore_poles` · bài 3 | Ba chú chim cánh cụt Adélie trên băng biển (`Three Adélie penguins.jpg`, designer vòng 2; bài 7 `tray_penguins` cùng ảnh) | Three penguins standing on snowy sea ice · Ba chú chim cánh cụt đứng trên băng biển phủ tuyết |
+| `explore_poles` · bài 3 | Ba chú chim cánh cụt Adélie trên băng biển (`Three Adélie penguins.jpg`, designer vòng 2; bài 7 từ `pole` cùng ảnh, trước SK-117 lô 2 là món kệ `tray_penguins`) | Three penguins standing on snowy sea ice · Ba chú chim cánh cụt đứng trên băng biển phủ tuyết |
 | `q3_snow` · bài 3 | Tuyết trên cành thông | Snow on green pine branches · Tuyết phủ trên cành thông xanh |
 | `explore_zero` · bài 4 | Lớp băng mỏng ở mép nước lạnh | Thin ice at the edge of cold water · Lớp băng mỏng ở mép nước lạnh |
 | `explore_boil` · bài 4 | Giấy cắt nồi nước sôi, bọt to (phiên chính 24/11) | Water boiling hard with big bubbles · Nước sôi sùng sục, bọt to |

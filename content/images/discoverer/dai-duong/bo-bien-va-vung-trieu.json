@@ -18,7 +18,7 @@
       "lesson": "dai-duong/bien-sau-toi-tam"
     },
     "w2": {
-      "same_as": "tray_low_rocks",
+      "same_as": "q3.q3_low_rocks",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "w3": {
@@ -38,7 +38,7 @@
       "note": "Chép mục nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_rocky (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop ngang 1,6 cho hình câu Đúng/Sai."
     },
     "learn.explore.explore_tides": {
-      "same_as": "tray_low_rocks",
+      "same_as": "q3.q3_low_rocks",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "learn.explore.explore_zone": {
@@ -105,6 +105,54 @@
       "title": "A grown-up and child looking at a tide pool",
       "note": "Giấy cắt style E (SK-066), designer bài 1–4 vẽ 23/11 (script design/illustrations/dai-duong/render.mjs, bộ mảnh sea.mjs); designer bài 5–8 nối mục own. Không mũi tên, chữ, số."
     },
+    "tray.tray_shut_group": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saccostrea_glomerata_510103663.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Saccostrea_glomerata_510103663.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Saccostrea glomerata 510103663",
+      "author": "Saryu",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.165,
+        "top": 0,
+        "width": 0.6665,
+        "height": 1
+      },
+      "note": "SK-117 lô 1 (designer 05/12): hàu đá Sydney (Saccostrea glomerata) khép chặt vỏ, dính trên đá bờ biển New Zealand, mép vỏ xù tím sẫm (Commons, ảnh iNaturalist CC BY 4.0). Khác loài thẻ vẹm, ốc. Không dao, không tay người, không chữ."
+    },
+    "tray.tray_cling_group": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Patella-caerulea.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Patella-caerulea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Patella-caerulea",
+      "author": "Holger Krisp",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.01,
+        "top": 0,
+        "width": 0.7,
+        "height": 1
+      },
+      "note": "SK-117 lô 1 (designer 05/12): hai con ốc nón (Patella caerulea) bám sát mặt đá granite ướt, có rong xanh (Sardinia; Commons CC BY 3.0). Khác loài thẻ sao biển, hà. Không tay người, không chữ."
+    },
+    "tray.tray_hide_group": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tentacled_blenny_(Parablennius_tentacularis).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Tentacled_blenny_%28Parablennius_tentacularis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tentacled blenny in its hole",
+      "author": "Pierre mkrs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.08,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-117 lô 1 (designer 05/12): cá bống đá có râu (Parablennius tentacularis) chỉ ló đầu và mắt khỏi hốc đá phủ rong, nước nông Hy Lạp (Commons CC0). Khác loài thẻ cua, ốc mượn hồn. Không tay người, không chữ."
+    },
     "tray.tray_crab": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Crab_standing_in_rock_crevice_(Niue).jpg",
@@ -120,22 +168,6 @@
         "height": 1
       },
       "note": "Pseudopanax (PD), Niue: cua đá đứng trong khe đá; không người. Crop vuông."
-    },
-    "tray.tray_carp": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%BF.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%D0%9A%D0%B0%D1%80%D0%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A carp swimming",
-      "author": "Роман АлексеевичЕ",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.2488,
-        "top": 0,
-        "width": 0.5625,
-        "height": 1
-      },
-      "note": "Chép mục goi-ten-va-nhom-dong-vat/ca-va-luong-cu tray.tray_carp (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Giữ crop vuông của mục gốc."
     },
     "tray.tray_starfish": {
       "source": "Wikimedia Commons",
@@ -184,22 +216,6 @@
         "height": 0.8389
       },
       "note": "Tyler Ekholm, iNaturalist (CC BY 4.0): ốc mượn hồn thu mình trong vỏ ốc trên cát dưới làn nước nông, chỉ ló càng, chân. Crop vuông."
-    },
-    "tray.tray_tadpoles": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles-338633.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tadpoles-338633.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tadpoles-338633",
-      "author": "Huskyherz",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0219,
-        "top": 0.023,
-        "width": 0.8162,
-        "height": 0.924
-      },
-      "note": "Chép mục goi-ten-va-nhom-dong-vat/ca-va-luong-cu learn.explore.explore_tadpoles (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Giữ crop của mục gốc (cả nhóm nòng nọc)."
     },
     "tray.tray_snail": {
       "source": "Wikimedia Commons",
@@ -285,11 +301,11 @@
       "note": "NOAA Ocean Explorer (PD): dải rong mơ (sargassum) đứt rời nổi trên mặt biển xanh, chụp từ tàu (không thấy tàu). Ảnh 600×800, crop 5:2 chỉ còn 600×240 px: mềm."
     },
     "q2": {
-      "same_as": "tray_low_tide",
+      "same_as": "q2.q2_tide",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "q2.q2_nest": {
-      "same_as": "tray.tray_nest",
+      "same_as": "q2.q2_nest",
       "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
     },
     "q2.q2_shell": {
@@ -341,7 +357,7 @@
       "same_as": "tray.tray_hermit"
     },
     "q4": {
-      "same_as": "tray_low_rocks",
+      "same_as": "q3.q3_low_rocks",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "q4.q4_top": {
@@ -409,7 +425,7 @@
       "same_as": "learn.explore.explore_pool"
     },
     "vocab.shore": {
-      "same_as": "tray_low_rocks",
+      "same_as": "q3.q3_low_rocks",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "vocab.tide_pool": {

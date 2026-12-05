@@ -233,121 +233,73 @@ term_keys: salt, salty, dissolve
 
 ## Chơi
 
-> "Lần theo muối, từ đất đá ra biển". Bé chọn một cảnh đất đá (nơi muối bắt đầu), một con sông hay con suối (đường muối đi), một cảnh biển (nơi muối đổ về). Không chọn con vật biển. Trò chơi dùng ngay ý chính hai, ba; nhóm `limit` là con vật biển, lời nhắn `has_limited` nói đúng câu sửa `sea_animals_make_salt`.
-> Cả kệ là ảnh chụp.
+> SK-117 lô 1 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `60c3231e-…` thôi dùng) đổi sang ráp hình `arrange_board` `row` (`sequence`), **bậc 1**: bốn ô có mũi tên, ô một là ô mốc "Rain on rocks", ba thẻ bé đặt, **không nhãn mũi tên**, không mắt trống. Chuỗi: Mưa trên đá → Con suối nhỏ → Dòng sông rộng → Muối ở lại trong biển (ý chính hai, ba).
+> Lệch Bảng rà (đất đá → sông suối → biển, ba ô): thêm ô cuối "Salt stays in sea" (ảnh ô Học muối đọng bên Biển Chết) và tách sông suối thành suối nhỏ, sông rộng, để bảng có ba thẻ bé đặt sau ô mốc và chở luôn ý chính ba (muối ở lại).
+> **Trùng với câu q4 (cho PM):** câu q4 `order_sequence` "Put the salt's trip in order." xếp đất đá → sông → biển, trùng một phần chuỗi này (khác ở ô suối và ô muối ở lại). Không sửa Quiz trong lượt đổi Chơi; đề xuất khi mở lại Quiz đổi q4 sang câu khác (ví dụ xếp ba vũng nước theo lượng muối còn lại khi khô).
+> Bỏ năm món khay cũ: cá voi, đàn cá (nhóm `limit` con vật biển; ý `sea_animals_make_salt` vẫn có ở câu q3, q6), biển khơi, núi đá, nước biển trong. Ảnh gốc `tray_fish_school` chuyển sang lựa chọn `q3_fish` (câu q6 trỏ theo).
+> Cả bảng là ảnh chụp; bốn ảnh đều có sẵn (không ảnh mới).
 
-### tray
-id: 60c3231e-32df-4d82-8fa6-ed9e4deda010
-type: build_tray
+### arrange
+id: 9b93bdfd-58c0-408f-a919-585ea86148dd
+type: arrange_board
 version: 1
-prompt.en: Follow the salt from rock to sea
-prompt.vi: Lần theo muối, từ đất đá ra biển
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick rocks, a river and the sea.
-messages.start.vi: Em chọn đất đá, sông suối và biển nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Salt travels from rocks, down rivers, to the sea.
-messages.balanced.vi: Tuyệt! Muối đi từ đất đá, theo sông suối, ra biển.
-messages.has_limited.en: Sea animals do not make the sea salty.
-messages.has_limited.vi: Con vật biển không làm nước biển mặn.
-messages.missing.tray_rock_group.en: You still need rocks, where the salt starts.
-messages.missing.tray_rock_group.vi: Em còn thiếu đất đá, nơi muối bắt đầu.
-messages.missing.tray_river_group.en: You still need a river to carry it.
-messages.missing.tray_river_group.vi: Em còn thiếu sông suối mang muối đi.
-messages.missing.tray_sea_group.en: You still need the sea, where salt ends up.
-messages.missing.tray_sea_group.vi: Em còn thiếu biển, nơi muối đổ về.
+layout: row
+prompt.en: Follow the salt from rock to sea.
+prompt.vi: Em lần theo muối, từ đất đá ra biển.
+fixed: arrange_s1
+messages.start.en: Rain on rocks is first. Where does the water go?
+messages.start.vi: Mưa trên đá ở ô đầu. Nước chảy đi đâu?
+messages.done.en: Great! Rivers carry salt to the sea, and it stays.
+messages.done.vi: Tuyệt! Sông mang muối ra biển, và muối ở lại.
+> `prompt` bảy từ; `start` năm và năm từ; `done` mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, bốn nhãn thẻ, ba `feedback`).
 
-#### group tray_rock_group
-label.en: Rocks
-label.vi: Đất đá
-color: nau_dat
-role: required
+#### slot arrange_s1
+answer: tray_rain_rocks
 
-#### group tray_river_group
-label.en: Rivers
-label.vi: Sông suối
-color: gi_dong
-role: required
+#### slot arrange_s2
+answer: tray_stream
 
-#### group tray_sea_group
-label.en: Sea
-label.vi: Biển
-color: cham
-role: required
+#### slot arrange_s3
+answer: tray_big_river
 
-#### group tray_animal_group
-label.en: Sea animals
-label.vi: Con vật biển
-color: do_son
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Đất đá, Sông suối, Biển · Con vật biển".
+#### slot arrange_s4
+answer: arrange_salt_stays
 
-#### item tray_rain_rocks
-label.en: Rain on rocks
-label.vi: Mưa trên đá
-group: tray_rock_group
-image.brief: [ảnh] Mưa rơi trên một vách đá hoặc sườn núi đá trơ, nước mưa chảy thành những dòng nhỏ trên mặt đá ướt; không người, nhà, đường, chữ. Câu q4 (thẻ `q4_rock`) dùng lại. Từ khoá tìm ảnh (EN): rain water running down rock face
-image.alt.en: Rain running down bare rock
-image.alt.vi: Nước mưa chảy trên mặt đá
-
-#### item tray_whale
-label.en: Whale
-label.vi: Cá voi
-group: tray_animal_group
-image.brief: Dùng lại hình `tray_pacific` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): humpback whale breaching ocean
-image.alt.en: A whale in a wide blue ocean
-image.alt.vi: Cá voi giữa đại dương xanh
-
-#### item tray_stream
-label.en: Stream
-label.vi: Con suối
-group: tray_river_group
-image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
-image.alt.en: A small clear stream
-image.alt.vi: Con suối nhỏ nước trong
-> `alt` đổi so với chỗ gốc ("A small stream over rocks"), như *Làm quen với đá* đã làm, để VoiceOver không đọc chữ "rocks" ở kệ có nhóm Đất đá.
-
-#### item tray_open_sea
-label.en: Open sea
-label.vi: Biển khơi
-group: tray_sea_group
-image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
-image.alt.en: Deep blue ocean with no land
-image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
-
-#### item tray_rocky_peaks
-label.en: Rocky mountains
-label.vi: Núi đá
-group: tray_rock_group
-image.brief: Dùng lại hình `tray_andes` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): Andes rocky mountain range
-image.alt.en: A range of tall, rocky mountains
-image.alt.vi: Dãy núi đá cao
-
-#### item tray_fish_school
-label.en: School of fish
-label.vi: Đàn cá
-group: tray_animal_group
-image.brief: [ảnh] Một đàn cá biển nhỏ bơi dày đặc thành khối giữa làn nước xanh, chụp dưới nước; ưu tiên NOAA (phạm vi công cộng); không người, không lưới, không thuyền, không chữ; không cá trong bể nuôi. Câu q3, q6 dùng lại. Từ khoá tìm ảnh (EN): school of fish blue ocean underwater NOAA
-image.alt.en: A school of fish in the blue sea
-image.alt.vi: Đàn cá bơi giữa biển xanh
-
-#### item tray_big_river
+#### card tray_big_river
 label.en: Wide river
 label.vi: Dòng sông rộng
-group: tray_river_group
+feedback.en: Many streams join to make this. Which comes first?
+feedback.vi: Nhiều con suối gộp lại thành sông. Cái nào có trước?
 image.brief: Dùng lại hình `tray_river` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river boat countryside Vietnam
 image.alt.en: A river with a small boat
 image.alt.vi: Dòng sông có con đò nhỏ
 
-#### item tray_clear_sea
-label.en: Clear sea water
-label.vi: Nước biển trong
-group: tray_sea_group
-image.brief: Dùng lại hình `tray_shallows` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): shallow sea sandy bottom sunlight underwater
-image.alt.en: Sunlight on a shallow sandy sea floor
-image.alt.vi: Nắng chiếu trên đáy cát nông
+#### card tray_rain_rocks
+label.en: Rain on rocks
+label.vi: Mưa trên đá
+image.brief: [ảnh] Mưa rơi trên một vách đá hoặc sườn núi đá trơ, nước mưa chảy thành những dòng nhỏ trên mặt đá ướt; không người, nhà, đường, chữ. Thẻ vuông 1:1 ở Chơi; câu q4 (thẻ `q4_rock`) dùng lại. Từ khoá tìm ảnh (EN): rain water running down rock face
+image.alt.en: Rain running down bare rock
+image.alt.vi: Nước mưa chảy trên mặt đá
+> Thẻ ô mốc, không cần `feedback`. Giữ khoá `tray_rain_rocks` (ảnh gốc mà câu q4 trỏ tới), như tiền lệ `tray_bat` của Explorer *Động vật có vú*.
+
+#### card arrange_salt_stays
+label.en: Salt stays in sea
+label.vi: Muối ở lại biển
+feedback.en: Where does river water end up at last?
+feedback.vi: Nước sông cuối cùng chảy về đâu?
+image.brief: Dùng lại hình `explore_salt_stays`, cắt vuông 1:1 riêng (mục riêng trong file chọn ảnh, chép nguyên credit). Từ khoá tìm ảnh (EN): Dead Sea salt formations shore
+image.alt.en: White salt piled up by a very salty sea
+image.alt.vi: Muối trắng đọng thành khối bên một vùng biển rất mặn
+
+#### card tray_stream
+label.en: Small stream
+label.vi: Con suối nhỏ
+feedback.en: A stream is small. Does the water grow or shrink?
+feedback.vi: Suối thì nhỏ. Đi tiếp, dòng nước to lên hay nhỏ đi?
+image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
+image.alt.en: A small clear stream
+image.alt.vi: Con suối nhỏ nước trong
+> `alt` đổi so với chỗ gốc ("A small stream over rocks"), như *Làm quen với đá* đã làm. `feedback` mọi thẻ tối đa mười từ, không gọi tên ô. Thẻ xếp lẫn trong kho.
 
 ## Quiz
 
@@ -510,7 +462,7 @@ feedback.en: Fish swim in salty water, but make no salt.
 feedback.vi: Cá bơi trong nước mặn, nhưng không làm ra muối.
 label.en: fish
 label.vi: đàn cá
-image.brief: Dùng lại hình `tray_fish_school`. Từ khoá tìm ảnh (EN): school of fish blue ocean underwater NOAA
+image.brief: [ảnh] Một đàn cá biển nhỏ bơi dày đặc thành khối giữa làn nước xanh, chụp dưới nước; ưu tiên NOAA (phạm vi công cộng); không người, không lưới, không thuyền, không chữ; không cá trong bể nuôi. Hình câu q6, giỏ "Fish" ở Chơi bài 4 dùng lại. Từ khoá tìm ảnh (EN): school of fish blue ocean underwater NOAA
 image.alt.en: A school of fish in the blue sea
 image.alt.vi: Đàn cá bơi giữa biển xanh
 
@@ -594,7 +546,7 @@ labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
-image.brief: Dùng lại hình `tray_fish_school`. Từ khoá tìm ảnh (EN): school of fish blue ocean underwater NOAA
+image.brief: Dùng lại hình `q3_fish`. Từ khoá tìm ảnh (EN): school of fish blue ocean underwater NOAA
 image.alt.en: A school of fish in the blue sea
 image.alt.vi: Đàn cá bơi giữa biển xanh
 hint.en: Remember where rain and rivers flow first.
@@ -688,25 +640,22 @@ image.alt.vi: Tinh thể muối biển trên đá ven biển
 
 - **Hình giấy cắt style E (bốn, SK-066, designer 23/11):** câu q2 toàn giấy cắt vì không có ảnh chụp hợp lệ cảnh muối tan trong cốc nước: ba thẻ `q2_freeze` (nước đá trong cốc), `q2_dissolve` (thìa rắc muối vào cốc nước, hạt muối mờ dần), `q2_burn` (nến đang cháy), ba thẻ vuông 1:1; cộng hình câu hỏi `q2` (cốc nước trong, không muối, khung 4:3; **hình mới, designer vẽ thêm**). Cùng bộ mảnh với ba thẻ. Từ `dissolve` dùng `q2_dissolve`. Còn lại là ảnh chụp và một hình ghép từ ảnh (`explore_fresh_salty`).
 - **Hình ghép (một):** `explore_fresh_salty`: hai ảnh có sẵn (`tray_deep_ocean`, `tray_lake`) xếp **trên dưới** cho vừa khung dọc 0,8 tới 0,89 của trang Học (luật khung 1 ở `TEMPLATE.md`); xem ở khung 0,8 và 0,89 trước khi giao.
-- **Ảnh mới cần tìm (năm):** ô Học `explore_salt_stays` (muối bên Biển Chết), `explore_dried` (muối trên hõm đá khô); kệ Chơi `tray_rain_rocks` (mưa chảy trên đá), `tray_fish_school` (đàn cá, NOAA); từ `crystal` (tinh thể muối). Cộng thẻ `sea_salt_card`: sáu.
+- **Ảnh mới cần tìm (năm):** ô Học `explore_salt_stays` (muối bên Biển Chết), `explore_dried` (muối trên hõm đá khô); thẻ Chơi `tray_rain_rocks` (mưa chảy trên đá); lựa chọn `q3_fish` (đàn cá, NOAA; trước 05/12 khoá `tray_fish_school`); từ `crystal` (tinh thể muối). Cộng thẻ `sea_salt_card`: sáu.
 - **Không ruộng muối, không đống muối do người gom** ở mọi ảnh (Quyết định 4, G2). Ảnh Biển Chết không có người tắm, ghế, ô, khách sạn.
 - **Dùng lại từ bài khác:** bài 1 `explore_seamount`, `tray_shallows`; *Vỏ Trái Đất* `tray_deep_ocean`, `tray_andes`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_river`, `tray_stream`, `explore_water`, `q4`; *Các châu lục và đại dương* `tray_atlantic`, `tray_pacific`; *Núi lửa* `q1_rain`, `q3_sun`.
-- **Dùng lại trong bài:** `tray_rain_rocks` (thẻ `q4_rock`), `tray_fish_school` (lựa chọn q3, hình câu q6), `explore_salt_stays` (hình câu q4), `explore_dried` (từ `salt`), `q2_dissolve` (từ `dissolve`).
-- **Màu:** Học: Ngọt hay mặn `cham`, Hoà tan `gi_dong`, Từ đất đá `nau_dat`, Muối ở lại `vang_hoe`, Khô đi `do_son`. Chơi: Đất đá `nau_dat`, Sông suối `gi_dong`, Biển `cham`, nhóm `limit` `do_son`.
+- **Dùng lại trong bài:** `tray_rain_rocks` (thẻ ô mốc Chơi, thẻ `q4_rock`), `q3_fish` (gốc mới của ảnh đàn cá, trước là `tray_fish_school`; hình câu q6), `explore_salt_stays` (thẻ Chơi `arrange_salt_stays`, hình câu q4), `explore_dried` (từ `salt`), `q2_dissolve` (từ `dissolve`).
+- **Chơi `arrange_board` `row` (SK-117, 05/12):** bốn thẻ ảnh chụp vuông 1:1, đều có sẵn: `tray_rain_rocks` (ô mốc), `tray_stream`, `tray_big_river` (ảnh `tray_river` của *Đất và nước trên Trái Đất*), `arrange_salt_stays` (ảnh `explore_salt_stays`, cắt vuông). Không ảnh mới. **Đổi khoá file chọn ảnh:** `tray.tray_fish_school` → `q3.q3_fish` (ảnh gốc), câu q6 `same_as` `q3_fish`; `tray.tray_rain_rocks`, `tray.tray_stream`, `tray.tray_big_river` thành mục của `play.cards`.
+- **Màu:** Học: Ngọt hay mặn `cham`, Hoà tan `gi_dong`, Từ đất đá `nau_dat`, Muối ở lại `vang_hoe`, Khô đi `do_son`. Chơi: bảng ráp hình dùng màu của app.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: salt, salty, dissolve).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, tám món.
+  - Chơi (SK-117): `arrange_board` (`arrange`, `layout: row`): bốn ô, ô mốc `arrange_s1`, ba thẻ bé đặt, không nhãn mũi tên. Khối mới, `id` để trống.
   - Khởi động: `true_false` (w1 Đúng, `recall_from.lesson: dai-duong/day-bien-co-gi`; w2 Đúng, `recall_from.lesson: be-mat-trai-dat/cac-chau-luc-va-dai-duong`; w3 Sai, `prior_knowledge`). DOK 1.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: sea_animals_make_salt`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài 1 (bài mới): chạy `ids` cho bài 1 trước bài này. Bài 3 trỏ bài này ở câu w1.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Mưa trên đá, Con suối, Biển khơi → đạt;
-  - chạm Cá voi → `has_limited`;
-  - chạm Mưa trên đá, Núi đá, Con suối (thiếu biển) → `missing.tray_sea_group`; chạm Nước biển trong → `full`; bỏ Núi đá, đặt Nước biển trong → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Đất đá, Sông suối, Biển · Con vật biển".
+- **Màn Chơi, ví dụ để kiểm (SK-117, Discoverer `check_all`):** ô mốc "Rain on rocks" đặt sẵn. Bé đặt "Wide river" vào ô hai, "Small stream" vào ô ba, "Salt stays in sea" vào ô bốn, bấm kiểm tra → ô bốn khoá, hai thẻ sông và suối về kho; loa "Nghe gợi ý" của "Small stream" đọc "A stream is small. Does the water grow or shrink?". Lần hai đặt đúng → `done`.
 - **Số từ EN trên một màn:** Học khoảng ba mươi sáu từ (mục tiêu tám, hướng dẫn ba, năm nhãn mười, câu dài nhất mười, ô Từ mới khoảng năm), hơi quá ba mươi (SK-065 Quyết định PM 2). Quiz nhiều chữ nhất: q3 (câu hỏi bảy, hướng dẫn năm, năm nhãn sáu), q6 (khoảng hai mươi hai).
 - **Từ EN có thể ngoài Starters/Movers:** salt, salty, dissolve, fresh water, crystal, cube, stir, wear away, puddle, Dead Sea, Amazon, Mekong, stream, school of fish, candle.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "A-ma-dôn", "Mê Công", "Biển Chết", "rất, rất lâu". Nghe thử EN "dissolve", "Mekong", "Dead Sea".

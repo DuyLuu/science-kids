@@ -139,80 +139,37 @@
       },
       "note": "Chép mục da-va-dat/dat-gom-nhung-gi vocab.soil (discoverer), cắt riêng cho ô Học dọc 0,85."
     },
-    "tray.tray_pond_bubbles": {
-      "same_as": "learn.explore.explore_gas",
-      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
-    },
-    "tray.tray_still_lake": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Mount Hood reflected in Mirror Lake, Oregon",
-      "author": "Oregon's Mt. Hood Territory.",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
-      "crop": {
-        "left": 0.103,
-        "top": 0.0,
-        "width": 0.7939,
-        "height": 1.0
+    "arrange.arrange_dry_sand": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.arrange.arrange_dry_sand.jpg",
+        "method": "drawn"
       },
-      "note": "Oregon's Mt. Hood Territory (PD): mặt hồ Mirror phẳng lặng soi bóng núi tuyết và rừng thông; không người, thuyền."
+      "title": "Pale, dry sand with the sea far behind",
+      "note": "SK-117 lô 2 (designer 05/12): thẻ vuông 1024 giấy cắt style E, cùng bộ mảnh và bờ cát với explore_space và hình q4: bãi cát khô vàng kem, biển xa phía trên; không vỏ ốc, con vật, người, chữ, mũi tên. design/illustrations/nuoc-doi-dang/sk117.mjs."
     },
-    "tray.tray_kite": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sky,_Cloud_and_Kite_(10359735263).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sky%2C_Cloud_and_Kite_%2810359735263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sky, Cloud and Kite (10359735263)",
-      "author": "Yoshikazu TAKADA from Tokyo, Japan",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.2667,
-        "top": 0.0,
-        "width": 0.6666,
-        "height": 1.0
+    "arrange.arrange_wave_in": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.arrange.arrange_wave_in.jpg",
+        "method": "drawn"
       },
-      "note": "Yoshikazu TAKADA (CC BY 2.0), Tokyo: chuỗi diều tam giác nhiều màu bay cao trên nền trời mây; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh bạn nhỏ thả diều (người là chủ thể)."
+      "title": "Small waves coming up a sandy shore",
+      "note": "SK-117 lô 2 (designer 05/12): hình câu q4 dựng lại ở khung vuông 1024 (cùng bộ mảnh, không cắt từ khung 4:3): lưỡi sóng nhạt viền bọt giấy trắng tràn lên cát. sk117.mjs."
     },
-    "tray.tray_foam": {
-      "same_as": "learn.explore.explore_signs"
-    },
-    "tray.tray_raindrops": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_Drop.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lotus_Drop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lotus Drop",
-      "author": "Daichungus",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.0,
-        "width": 0.75,
-        "height": 1.0
+    "arrange.arrange_sand_bubbles": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.arrange.arrange_sand_bubbles.jpg",
+        "method": "drawn"
       },
-      "note": "Daichungus (CC BY 4.0): giọt nước tròn lớn đọng trên lá sen xanh, chụp gần; không người, côn trùng."
+      "title": "Little bubbles rising from sand under shallow water",
+      "note": "SK-117 lô 2 (designer 05/12): thẻ vuông 1024 giấy cắt: lớp nước nông gỉ đồng nhạt phủ cát, bảy cột bọt khí tròn màu kem sủi lên từ khắp mặt cát; không vỏ ốc (khác q4_bubbles). sk117.mjs."
     },
-    "tray.tray_rice_wind": {
-      "same_as": "w1",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
-    },
-    "tray.tray_seeds": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Borrowing_the_sky_-_Flickr_-_frankieleon.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Borrowing_the_sky_-_Flickr_-_frankieleon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Borrowing the sky - Flickr - frankieleon",
-      "author": "frankieleon",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.125,
-        "top": 0.0,
-        "width": 0.75,
-        "height": 1.0
+    "arrange.arrange_wet_sand": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.arrange.arrange_wet_sand.jpg",
+        "method": "drawn"
       },
-      "note": "frankieleon (CC BY 2.0): cụm hạt bồ công anh lông trắng to trên nền trời xanh, vài hạt đã rời. Lệch brief nhẹ: hạt chưa bay tung (ảnh hạt bay đều có người thổi; tìm 24/11)."
+      "title": "Dark, wet sand with a thin layer of water",
+      "note": "SK-117 lô 2 (designer 05/12): thẻ vuông 1024 giấy cắt: cát nâu sẫm ướt đẫm, lớp nước mỏng trong mờ đã rút còn nửa trái, vệt bóng nước, vài lỗ li ti; không bọt khí. sk117.mjs."
     },
     "q1": {
       "same_as": "learn.explore.explore_gas",
@@ -232,7 +189,7 @@
         "width": 1.0,
         "height": 0.5038
       },
-      "note": "Cùng ảnh tray.tray_still_lake, cắt riêng cho lựa chọn 5:2."
+      "note": "Cùng ảnh tray.tray_still_lake, cắt riêng cho lựa chọn 5:2. SK-117 lô 2 (designer 05/12): món kệ tray_still_lake bỏ; q1_water là mục gốc của ảnh Mirror Lake ở bài này (các bài khác đã chép mục riêng, không trỏ tới)."
     },
     "q1.q1_air": {
       "source": "Wikimedia Commons",
@@ -286,14 +243,40 @@
       "same_as": "learn.explore.explore_breathe"
     },
     "q3.q3_kite": {
-      "same_as": "tray.tray_kite"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sky,_Cloud_and_Kite_(10359735263).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sky%2C_Cloud_and_Kite_%2810359735263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sky, Cloud and Kite (10359735263)",
+      "author": "Yoshikazu TAKADA from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2667,
+        "top": 0.0,
+        "width": 0.6666,
+        "height": 1.0
+      },
+      "note": "Yoshikazu TAKADA (CC BY 2.0), Tokyo: chuỗi diều tam giác nhiều màu bay cao trên nền trời mây; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh bạn nhỏ thả diều (người là chủ thể). SK-117 lô 2 (designer 05/12): mục gốc chuyển từ món kệ tray.tray_kite (kệ bỏ) sang lựa chọn q3_kite, giữ nguyên ảnh và crop."
     },
     "q3.q3_pebble": {
       "same_as": "w1.w1_stone",
       "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
     "q3.q3_seeds": {
-      "same_as": "tray.tray_seeds"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Borrowing_the_sky_-_Flickr_-_frankieleon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Borrowing_the_sky_-_Flickr_-_frankieleon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Borrowing the sky - Flickr - frankieleon",
+      "author": "frankieleon",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "frankieleon (CC BY 2.0): cụm hạt bồ công anh lông trắng to trên nền trời xanh, vài hạt đã rời. Lệch brief nhẹ: hạt chưa bay tung (ảnh hạt bay đều có người thổi; tìm 24/11). SK-117 lô 2 (designer 05/12): mục gốc chuyển từ món kệ tray.tray_seeds sang lựa chọn q3_seeds, giữ nguyên ảnh và crop."
     },
     "q3.q3_turtle": {
       "source": "Openverse/Flickr",
@@ -405,7 +388,7 @@
       "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
     "vocab.breeze": {
-      "same_as": "tray.tray_seeds"
+      "same_as": "q3.q3_seeds"
     },
     "reward.air_bubbles_card": {
       "own": {

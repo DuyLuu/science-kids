@@ -281,7 +281,7 @@ messages.done.vi: Tuyệt! Dòng sông đã tạo nên cả hai.
 label.en: Waterfall
 label.vi: Thác nước
 color: cham
-image.brief: Dùng lại hình `tray_waterfall` ở bài `nuoc-doi-dang/suong-may-va-giot-nuoc` (ảnh chụp *Waterfall Forest*, bản cắt vuông có sẵn). Khác ảnh hai thẻ thác (I-goa-xu, thác giữa rừng).
+image.brief: Dùng lại hình `q3_waterfall` ở bài `dai-duong/song-va-thuy-trieu` (ảnh chụp *Waterfall Forest*; bản cắt vuông trước nằm ở món kệ `tray_waterfall` của *Nước đổi dạng* bài 6, món đó bỏ ở SK-117 lô 2, designer giữ bản cắt vuông theo khoá mới). Khác ảnh hai thẻ thác (I-goa-xu, thác giữa rừng).
 image.alt.en: A wide waterfall pouring into a dark pool in a mossy forest
 image.alt.vi: Thác nước rộng đổ xuống vực nước tối giữa rừng rêu
 > 29/11 tối: giỏ đổi từ hình giấy cắt `explore_steps` sang ảnh chụp (designer, SK-080 mục C). Ảnh này một chỗ trong bài.
@@ -377,7 +377,7 @@ feedback.en: A still lake does not fall anywhere.
 feedback.vi: Mặt hồ phẳng lặng, nước không đổ đi đâu cả.
 label.en: still lake
 label.vi: hồ phẳng lặng
-image.brief: Dùng lại hình `tray_still_lake` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): calm lake mirror reflection mountains
+image.brief: Dùng lại hình `q1_water` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (trước SK-117 khoá `tray_still_lake`). Từ khoá tìm ảnh (EN): calm lake mirror reflection mountains
 image.alt.en: A still lake like a mirror
 image.alt.vi: Mặt hồ phẳng lặng như gương
 

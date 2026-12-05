@@ -328,7 +328,7 @@ explanation_wrong.vi: Mặt hồ lặng. Rêu và len không nhẵn.
 correct: true
 label.en: a still lake
 label.vi: mặt hồ phẳng lặng
-image.brief: Dùng lại hình `tray_still_lake` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): still lake reflection mirror calm
+image.brief: Dùng lại hình `q1_water` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (trước SK-117 khoá `tray_still_lake`). Từ khoá tìm ảnh (EN): still lake reflection mirror calm
 image.alt.en: A still lake like a mirror
 image.alt.vi: Mặt hồ phẳng lặng như gương
 

@@ -189,7 +189,7 @@ label.vi: Cá voi lưng gù
 color: cham
 sentence.en: Humpback whales feed in cold seas. They swim to warm seas to have babies.
 sentence.vi: Cá voi lưng gù kiếm ăn ở biển lạnh. Chúng bơi tới biển ấm để sinh con.
-image.brief: [ảnh] Cá voi lưng gù mẹ và cá voi con bơi sát nhau dưới làn nước xanh trong của vùng biển ấm, chụp dưới nước; ảnh NOAA Fisheries phạm vi công cộng (thường chụp theo giấy phép nghiên cứu; đọc dòng credit, loại ảnh "Courtesy of" người ngoài); không người, không thuyền, không chữ, không số giấy phép in trên ảnh. Món kệ `tray_calf`, lựa chọn câu q1, từ `humpback_whale`, món kệ bài 8 dùng lại. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
+image.brief: [ảnh] Cá voi lưng gù mẹ và cá voi con bơi sát nhau dưới làn nước xanh trong của vùng biển ấm, chụp dưới nước; ảnh NOAA Fisheries phạm vi công cộng (thường chụp theo giấy phép nghiên cứu; đọc dòng credit, loại ảnh "Courtesy of" người ngoài); không người, không thuyền, không chữ, không số giấy phép in trên ảnh. Thẻ Chơi `tray_calf`, lựa chọn câu q1, từ `humpback_whale` dùng lại. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
 image.alt.en: A big whale and a baby whale swimming
 image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
 examples.1.en: cold seas are full of food
@@ -253,111 +253,76 @@ term_keys: migrate, journey, nest
 
 ## Chơi
 
-> "Ba chặng của hành trình": kệ bảy ảnh chụp, khay ba chỗ. Ba nhóm `required`: Biển lạnh để kiếm ăn (ý hai), Biển ấm để sinh con (ý hai), Bãi biển để rùa đẻ trứng (ý ba). Một nhóm `limit` "Không có trên hành trình" có hai bẫy: đồi cát sa mạc (có cát như bãi biển nhưng không có biển), cái ao nhỏ (có nước nhưng là nước ngọt, nhỏ). Bé phải nghĩ mỗi nơi dùng để làm gì trên hành trình.
-> Cả kệ là ảnh chụp.
+> SK-117 lô 1 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `f1cbb999-…` thôi dùng) đổi sang ráp vòng `arrange_board` `cycle` "Một năm của cá voi lưng gù", **bậc 2**: bốn ô, ô mốc "Food in cold sea", ba thẻ bé đặt, **không nhãn mũi tên**, không hình nền. Theo chiều mũi tên: Ăn ở biển lạnh → Bơi đi rất xa → Cá voi con ra đời → Mẹ con bơi về → quay về Ăn ở biển lạnh (ý chính một: di cư là đi xa rồi quay về, năm nào cũng lặp lại; ý chính hai: cá voi kiếm ăn ở biển lạnh, sinh con ở biển ấm).
+> **Cách phân biệt hai thẻ "bơi":** thẻ "Swims far away" là **một** con cá voi; thẻ "Swim back together" là cá voi mẹ **và** cá voi con đã lớn hơn. Bé phải nghĩ "cá voi con có trước hay sau chuyến đi", không chỉ nhìn nước. Thẻ "Baby whale born" (cá voi con rất nhỏ sát mẹ dưới nước trong) nằm giữa hai thẻ bơi.
+> Kiểm trùng Quiz: câu q4 xếp bốn bước của **rùa biển** (mẹ lên bãi, trứng, nở, bò ra biển); Chơi là vòng của **cá voi**, không thẻ nào trùng. Câu q1 hỏi "cá voi bơi tới biển ấm để làm gì" (DOK 1); vòng Chơi dùng lại ý đó trong cả chuỗi, bé không chọn lại một đáp án.
+> Lệch Bảng rà: ô mốc dùng ảnh đuôi cá voi ở biển lạnh có núi tuyết (`tray_tail`, có sẵn) thay một cảnh "biển lạnh nhiều thức ăn"; ô bốn tách riêng "mẹ con bơi về" để vòng khép lại đúng ý "quay về". Phần rùa biển ở lại câu q4 và ô Học, không đưa vào vòng (hai vòng đời trên một bảng sẽ rối).
+> Bỏ khay cũ: ảnh gốc `tray_nest` chuyển sang lựa chọn `q1_eggs` (bản cắt 5:2) và thẻ `q2_nest` (bản cắt vuông cũ; `q4_eggs`, bài 7 trỏ `q2_nest`, *Âm thanh dưới nước* trỏ `q1_eggs`; từ `nest` nay là ảnh khác); ảnh gốc `tray_tracks` chuyển sang hình câu q2 (bài 7 trỏ theo nếu có); `tray_desert`, `tray_icy_sea`, `tray_pond` là "Dùng lại hình", bỏ không ảnh hưởng gốc (*Âm thanh dưới nước* trước trỏ `tray_icy_sea`, nay trỏ thẳng `q3_ice`).
+> Bốn thẻ ảnh chụp (một kiểu): hai giữ khoá cũ, một dùng lại ảnh `whale` của *Vì sao ta phải thở*, **một ảnh mới** (`arrange_swim_back`).
 
-### tray
-id: f1cbb999-3bde-47cc-bf67-87929eac267e
-type: build_tray
+### arrange
+id: a4bd402e-d791-46fe-813b-e816e53202b8
+type: arrange_board
 version: 1
-prompt.en: Find three places on their journeys
-prompt.vi: Tìm ba nơi trên hành trình của cá voi và rùa biển
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Whales need two seas. Turtles need a beach.
-messages.start.vi: Cá voi cần hai vùng biển. Rùa cần một bãi biển.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Cold sea, warm sea and a nesting beach.
-messages.balanced.vi: Tuyệt! Biển lạnh, biển ấm và bãi biển đẻ trứng.
-messages.has_limited.en: That place is not on their journey.
-messages.has_limited.vi: Nơi đó không có trên hành trình của chúng.
-messages.missing.tray_cold_group.en: You still need the cold sea where whales feed.
-messages.missing.tray_cold_group.vi: Em còn thiếu vùng biển lạnh nơi cá voi kiếm ăn.
-messages.missing.tray_warm_group.en: You still need the warm sea for whale babies.
-messages.missing.tray_warm_group.vi: Em còn thiếu vùng biển ấm để cá voi sinh con.
-messages.missing.tray_beach_group.en: You still need a beach for turtle eggs.
-messages.missing.tray_beach_group.vi: Em còn thiếu bãi biển để rùa đẻ trứng.
+layout: cycle
+prompt.en: Follow a humpback whale through the year.
+prompt.vi: Em theo chân cá voi lưng gù suốt một năm nhé.
+fixed: arrange_s1
+messages.start.en: Feeding in the cold sea comes first. What happens next?
+messages.start.vi: Ăn ở biển lạnh là bước đầu. Tiếp theo là gì?
+messages.done.en: Great! Every year, whales swim away and come back.
+messages.done.vi: Tuyệt! Năm nào cá voi cũng bơi đi xa rồi quay về.
+> `prompt` bảy từ; `start` bảy và ba từ; `done` chín từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, bốn nhãn thẻ, ba `feedback`).
 
-#### group tray_cold_group
-label.en: Cold sea for food
-label.vi: Biển lạnh để kiếm ăn
-color: cham
-role: required
+#### slot arrange_s1
+answer: tray_tail
 
-#### group tray_warm_group
-label.en: Warm sea for babies
-label.vi: Biển ấm để sinh con
-color: vang_hoe
-role: required
+#### slot arrange_s2
+answer: arrange_swim_away
 
-#### group tray_beach_group
-label.en: Beach for turtle eggs
-label.vi: Bãi biển để rùa đẻ trứng
-color: nau_dat
-role: required
+#### slot arrange_s3
+answer: tray_calf
 
-#### group tray_not_group
-label.en: Not on their journey
-label.vi: Không có trên hành trình
-color: do_son
-role: limit
+#### slot arrange_s4
+answer: arrange_swim_back
 
-#### item tray_desert
-label.en: Sand dunes in a desert
-label.vi: Đồi cát giữa sa mạc
-group: tray_not_group
-image.brief: Dùng lại hình `explore_sahara` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Sahara dunes
-image.alt.en: Big sand dunes in the Sahara
-image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
-
-#### item tray_tail
-label.en: Whale tail in cold water
-label.vi: Đuôi cá voi giữa biển lạnh
-group: tray_cold_group
-image.brief: [ảnh] Đuôi cá voi lưng gù nhô lên khỏi mặt biển xám lạnh, phía xa có núi phủ tuyết hay sông băng để thấy rõ đây là vùng lạnh; ảnh NOAA (A-lát-xca) hay Nam Cực, phạm vi công cộng; không thuyền, không người, không chữ, không số giấy phép in trên ảnh. Từ `journey` dùng lại. Từ khoá tìm ảnh (EN): humpback whale fluke cold water glacier
-image.alt.en: A whale tail rising from a cold, grey sea
-image.alt.vi: Đuôi cá voi nhô lên giữa biển lạnh, xám
-
-#### item tray_nest
-label.en: Eggs in a sandy nest
-label.vi: Trứng trong tổ cát
-group: tray_beach_group
-image.brief: [ảnh] Tổ rùa biển mở trong cát, thấy nhiều quả trứng tròn trắng như quả bóng bàn; ảnh U.S. Fish and Wildlife Service, NPS hay NOAA phạm vi công cộng, hay CC BY; không tay người, không găng tay, không thước, không cọc, biển báo, không chữ. Lựa chọn câu q1, thẻ câu q4, thẻ ngân hàng câu q2, từ `nest` dùng lại; bài 7 câu q2 dùng lại. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
-image.alt.en: Round white eggs in a hole in the sand
-image.alt.vi: Những quả trứng tròn trắng trong hố cát
-
-#### item tray_icy_sea
-label.en: Icy sea
-label.vi: Biển có băng
-group: tray_cold_group
-image.brief: Dùng lại hình `q3_ice` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Arctic sea ice
-image.alt.en: Sea ice on a cold sea
-image.alt.vi: Băng nổi trên biển lạnh
-
-#### item tray_pond
-label.en: Small pond
-label.vi: Cái ao nhỏ
-group: tray_not_group
-image.brief: Dùng lại hình `tray_pond` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): pond village lotus leaves
-image.alt.en: A small pond with lotus leaves
-image.alt.vi: Cái ao nhỏ có lá sen
-
-#### item tray_calf
-label.en: Mother and baby whale
-label.vi: Cá voi mẹ và cá voi con
-group: tray_warm_group
+#### card tray_calf
+label.en: Baby whale born
+label.vi: Cá voi con ra đời
+feedback.en: Where must the mother swim before the baby comes?
+feedback.vi: Cá voi mẹ phải bơi đi đâu trước khi sinh con?
 image.brief: Dùng lại hình `explore_humpback`. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
 image.alt.en: A big whale and a baby whale swimming
 image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
 
-#### item tray_tracks
-label.en: Turtle tracks on a beach
-label.vi: Vết rùa bò trên bãi cát
-group: tray_beach_group
-image.brief: [ảnh] Vệt bò rộng của một con rùa biển mẹ in trên bãi cát, từ mép nước kéo lên phía bờ (vệt hai hàng dấu chân chèo và rãnh giữa); không con rùa, không người, không dấu chân người, không cọc đánh dấu, không chữ. Hình câu hỏi q2, câu w1 bài 7 dùng lại. Từ khoá tìm ảnh (EN): sea turtle tracks beach sand
-image.alt.en: Turtle tracks across a sandy beach
-image.alt.vi: Vết rùa bò ngang bãi cát
+#### card arrange_swim_back
+label.en: Swim back together
+label.vi: Mẹ con bơi về
+feedback.en: The calf swims too. Is it born already?
+feedback.vi: Cá voi con cũng đang bơi. Nó đã ra đời chưa?
+image.brief: [ảnh] Cá voi lưng gù mẹ và cá voi con **đã lớn hơn** bơi sát nhau ở mặt biển ngoài khơi, nhìn từ trên, cả hai cùng hướng về một phía trên nền nước xanh lam thẫm (không xanh ngọc trong như ảnh `explore_humpback`); ảnh National Marine Sanctuaries (NOAA), phạm vi công cộng; không người, không thuyền, không chữ, không số giấy phép in trên ảnh. Khác hẳn ảnh `explore_humpback` khi đặt cạnh nhau. Thẻ vuông 1:1; từ `humpback_whale` dùng lại. Từ khoá tìm ảnh (EN): humpback whale mother and calf swimming open ocean NOAA
+image.alt.en: A mother whale and her bigger calf swimming
+image.alt.vi: Cá voi mẹ và cá voi con đã lớn bơi bên nhau
+> [CẦN KIỂM] Cá voi con lưng gù ở vùng biển ấm vài tháng, bú sữa và lớn nhanh, rồi theo mẹ bơi về vùng biển lạnh kiếm ăn (ví dụ bốn ô Cá voi lưng gù).
+
+#### card tray_tail
+label.en: Food in cold sea
+label.vi: Ăn ở biển lạnh
+image.brief: [ảnh] Đuôi cá voi lưng gù nhô lên khỏi mặt biển xám lạnh, phía xa có núi phủ tuyết hay sông băng để thấy rõ đây là vùng lạnh; ảnh NOAA (A-lát-xca) hay Nam Cực, phạm vi công cộng; không thuyền, không người, không chữ, không số giấy phép in trên ảnh. Ô mốc của vòng Chơi; từ `journey` dùng lại. Từ khoá tìm ảnh (EN): humpback whale fluke cold water glacier
+image.alt.en: A whale tail rising from a cold, grey sea
+image.alt.vi: Đuôi cá voi nhô lên giữa biển lạnh, xám
+> Ô mốc, không cần `feedback`. Cá voi hất đuôi lên trước khi lặn xuống kiếm ăn; nhãn nói việc làm ở chặng này.
+
+#### card arrange_swim_away
+label.en: Swims far away
+label.vi: Bơi đi rất xa
+feedback.en: Only one whale here. Is the baby born yet?
+feedback.vi: Ở đây chỉ có một con. Cá voi con đã ra đời chưa?
+image.brief: Dùng lại hình `whale` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): whale blow spout surface NOAA
+image.alt.en: A whale breathing out at the top of the sea
+image.alt.vi: Cá voi thở ra trên mặt biển
+> Bốn thẻ, ba thẻ bé đặt (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất mười tám ký tự ("Swim back together"), VI dài nhất mười bảy ("Cá voi con ra đời"). `feedback` dài nhất chín từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
+> Ảnh `whale` dùng hai chỗ trong bài (ô Học `explore_air`, thẻ này).
 
 ## Quiz
 
@@ -389,7 +354,7 @@ feedback.en: Whales find most of their food in cold seas.
 feedback.vi: Cá voi kiếm được nhiều thức ăn nhất ở biển lạnh.
 label.en: to find food
 label.vi: để kiếm ăn
-image.brief: [ảnh] Một đàn tôm tí hon (nhuyễn thể, krill) dày đặc màu hồng trong làn nước lạnh, chụp dưới nước, thấy rõ từng con nhỏ; ảnh NOAA phạm vi công cộng hay CC BY; không lưới, không xô, không tay người, không chữ. Món kệ và thẻ câu q4 bài 8, từ `krill` bài 8 dùng lại. Từ khoá tìm ảnh (EN): Antarctic krill swarm underwater
+image.brief: [ảnh] Một đàn tôm tí hon (nhuyễn thể, krill) dày đặc màu hồng trong làn nước lạnh, chụp dưới nước, thấy rõ từng con nhỏ; ảnh NOAA phạm vi công cộng hay CC BY; không lưới, không xô, không tay người, không chữ. Thẻ câu q4 bài 8, từ `krill` bài 8 dùng lại. Từ khoá tìm ảnh (EN): Antarctic krill swarm underwater
 image.alt.en: A swarm of tiny pink shrimp
 image.alt.vi: Một đàn tôm tí hon màu hồng
 
@@ -407,7 +372,7 @@ feedback.en: Whales do not lay eggs. Their babies are born in water.
 feedback.vi: Cá voi không đẻ trứng. Cá voi con sinh ra dưới nước.
 label.en: to lay eggs
 label.vi: để đẻ trứng
-image.brief: Dùng lại hình `tray_nest`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.brief: [ảnh] Tổ rùa biển mở trong cát, thấy nhiều quả trứng tròn trắng như quả bóng bàn; ảnh U.S. Fish and Wildlife Service, NPS hay NOAA phạm vi công cộng, hay CC BY; không tay người, không găng tay, không thước, không cọc, biển báo, không chữ. Lựa chọn này là bản cắt 5:2 riêng. Cùng ảnh, bản cắt vuông cũ của `tray_nest` giữ mục gốc ở thẻ `q2_nest` (thẻ câu q4 và bài 7 câu q2 trỏ `q2_nest`); *Âm thanh dưới nước* trỏ lựa chọn này. Từ `nest` dùng ảnh khác từ SK-117. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
 image.alt.en: Round white eggs in a hole in the sand
 image.alt.vi: Những quả trứng tròn trắng trong hố cát
 
@@ -418,7 +383,7 @@ version: 1
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `tray_tracks`. Từ khoá tìm ảnh (EN): sea turtle tracks beach sand
+image.brief: [ảnh] Vệt bò rộng của một con rùa biển mẹ in trên bãi cát, từ mép nước kéo lên phía bờ (vệt hai hàng dấu chân chèo và rãnh giữa); không con rùa, không người, không dấu chân người, không cọc đánh dấu, không chữ. Câu w1 bài 7 dùng lại. Gốc chuyển từ món kệ `tray_tracks` (SK-117, 05/12): designer đổi khoá file chọn ảnh. Từ khoá tìm ảnh (EN): sea turtle tracks beach sand
 image.alt.en: Turtle tracks across a sandy beach
 image.alt.vi: Vết rùa bò ngang bãi cát
 sentence.en: A mother turtle lays her eggs in a {1}.
@@ -445,7 +410,7 @@ image.alt.vi: Biển ngày gió, sóng bạc đầu
 #### bank q2_nest
 label.en: nest
 label.vi: tổ
-image.brief: Dùng lại hình `tray_nest`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.brief: Cùng ảnh tổ trứng rùa của `q1_eggs`, bản cắt vuông (mục gốc ở đây, giữ bản cắt cũ của `tray_nest`; thẻ câu q4 và bài 7 câu q2 trỏ về đây). Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
 image.alt.en: Round white eggs in a hole in the sand
 image.alt.vi: Những quả trứng tròn trắng trong hố cát
 
@@ -551,7 +516,7 @@ image.alt.vi: Rùa con bò trên cát
 #### item q4_eggs
 label.en: eggs in a nest
 label.vi: trứng trong tổ
-image.brief: Dùng lại hình `tray_nest`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.brief: Dùng lại hình `q2_nest`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
 image.alt.en: Round white eggs in a hole in the sand
 image.alt.vi: Những quả trứng tròn trắng trong hố cát
 
@@ -665,9 +630,9 @@ term.en: nest
 term.vi: tổ
 example.en: A sea turtle digs her nest in the sand.
 example.vi: Rùa biển đào tổ trong cát.
-image.brief: Dùng lại hình `tray_nest`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
-image.alt.en: Round white eggs in a hole in the sand
-image.alt.vi: Những quả trứng tròn trắng trong hố cát
+image.brief: [ảnh] Trứng rùa biển tròn trắng trong hố cát; ảnh U.S. Fish and Wildlife Service, phạm vi công cộng. Ảnh khác `q1_eggs` (SK-117: gỡ lỗi ảnh tổ trứng dùng bốn chỗ trong bài). Từ khoá tìm ảnh (EN): loggerhead turtle eggs nest
+image.alt.en: Sea turtle eggs in a sandy nest
+image.alt.vi: Trứng rùa biển trong tổ cát
 
 ### humpback_whale
 id: 6d857fed-f7a6-48ba-8098-2d72fc21a327
@@ -676,9 +641,9 @@ term.en: humpback whale
 term.vi: cá voi lưng gù
 example.en: A humpback whale has very long flippers.
 example.vi: Cá voi lưng gù có đôi vây ngực rất dài.
-image.brief: Dùng lại hình `explore_humpback`. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
-image.alt.en: A big whale and a baby whale swimming
-image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
+image.brief: Dùng lại hình `arrange_swim_back` (SK-117: gỡ lỗi ảnh `explore_humpback` dùng bốn chỗ trong bài). Từ khoá tìm ảnh (EN): humpback whale mother and calf swimming open ocean NOAA
+image.alt.en: A mother whale and her bigger calf swimming
+image.alt.vi: Cá voi mẹ và cá voi con đã lớn bơi bên nhau
 
 ### hatch
 id: bf4a2510-9304-4718-906d-37c1b5cd8d1d
@@ -712,26 +677,26 @@ image.alt.vi: Cá voi có đôi vây ngực trắng rất dài
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E mới (một, SK-066):** `explore_migrate`, biển lạnh và biển ấm nối bằng dải đường đi, cá voi ở ba vị trí mờ dần, khung dọc. Không bản đồ, không đất liền thật, không mũi tên, không chữ, không số (SK-066 mục E). Từ `migrate` dùng lại.
-- **Ảnh mới cần tìm (mười):** `explore_humpback` (cá voi mẹ và con dưới nước), `tray_tail` (đuôi cá voi ở biển lạnh có núi tuyết), `tray_nest` (tổ trứng rùa), `tray_tracks` (vệt rùa bò), `q1_food` (đàn tôm tí hon), `q3_crab` (cua cát), `q4_hatch` (rùa con chui lên khỏi cát), `q4_mother` (rùa mẹ bò lên bãi), `w1_sand` (cát chụp gần), `humpback_whale_card`. Ảnh rùa đẻ trứng ban đêm có đèn chớp, có người cầm đèn, có người chạm rùa: loại (mục E).
-- **Dùng lại:** *Vỏ Trái Đất* `tray_deep_ocean`; bài 1 `tray_deep_mud`; bài 2 `explore_dried`, bài 3 `explore_wind`, bài 5 `q4_bright`, `explore_far_below`; *Hô hấp* `whale`; Explorer *Nơi sống trên Trái Đất* bài 5 `ocean`, `explore_open_sea`, `tray_sea_turtle`, `tray_dolphin`, `q3_ice`; Explorer *Sa mạc* `explore_sahara`; *Đất và nước trên Trái Đất* `tray_pond`; Explorer *Lớn lên* `tray_turtles`; Explorer *Sông và hồ* `explore_river`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy`; Explorer *Hang động* `explore_cave`.
+- **Ảnh mới SK-117 (hai):** thẻ Chơi `arrange_swim_back` (cá voi mẹ và cá voi con đã lớn hơn bơi ở mặt biển khơi, National Marine Sanctuaries, phạm vi công cộng; khác hẳn `explore_humpback`; từ `humpback_whale` dùng lại); từ `nest` (trứng rùa trong hố cát, U.S. Fish and Wildlife Service, phạm vi công cộng). Hai ảnh này gỡ lỗi `explore_humpback` và ảnh tổ trứng dùng bốn chỗ trong bài.
+- **Đổi khoá file chọn ảnh SK-117:** `tray_nest` → `q1_eggs` (bản cắt 5:2) và `q2_nest` (bản cắt vuông cũ, mục gốc riêng; `q4_eggs` và bài 7 câu q2 trỏ `q2_nest`); `tray_tracks` → `q2` (hình câu q2).
+- **Ảnh mới cần tìm (mười, đã chọn ở SK-066):** `explore_humpback` (cá voi mẹ và con dưới nước), `tray_tail` (đuôi cá voi ở biển lạnh có núi tuyết), `q1_eggs` (tổ trứng rùa), `q2` (vệt rùa bò), `q1_food` (đàn tôm tí hon), `q3_crab` (cua cát), `q4_hatch` (rùa con chui lên khỏi cát), `q4_mother` (rùa mẹ bò lên bãi), `w1_sand` (cát chụp gần), `humpback_whale_card`. Ảnh rùa đẻ trứng ban đêm có đèn chớp, có người cầm đèn, có người chạm rùa: loại (mục E).
+- **Dùng lại:** *Vỏ Trái Đất* `tray_deep_ocean`; bài 1 `tray_deep_mud`; bài 2 `explore_dried`, bài 3 `explore_wind`, bài 5 `q4_bright`, `explore_far_below`; *Hô hấp* `whale`; Explorer *Nơi sống trên Trái Đất* bài 5 `ocean`, `explore_open_sea`, `tray_sea_turtle`, `tray_dolphin`; Explorer *Lớn lên* `tray_turtles`; Explorer *Sông và hồ* `explore_river`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy`; Explorer *Hang động* `explore_cave`.
 - **Thẻ `order_sequence` (q4):** bốn ảnh cắt dọc khoảng 0,72 trên 1. `q4_to_sea` lấy ảnh ngang của Explorer: thêm `crop` ở file chọn ảnh bài này, không sửa mục gốc.
-- **Một câu, một kệ, một kiểu hình:** kệ Chơi và mọi câu Khởi động, Quiz là ảnh chụp. Hình giấy cắt duy nhất ở ô Học `explore_migrate` và từ `migrate`.
+- **Một câu, một bảng, một kiểu hình:** bốn thẻ Chơi và mọi câu Khởi động, Quiz là ảnh chụp. Hình giấy cắt duy nhất ở ô Học `explore_migrate` và từ `migrate`.
 - **Không dùng:** bản đồ, đường di cư vẽ trên bản đồ; thiết bị theo dõi gắn trên mai rùa hay lưng cá voi; thuyền xem cá voi; rùa nuôi, trạm cứu hộ; rùa con trong tay người, trong xô.
-- **Màu ô Học:** Thở bằng không khí `gi_dong`, Di cư `vang_hoe`, Cá voi lưng gù `cham`, Rùa biển `do_son`, Rùa con `nau_dat`. **Chơi:** Biển lạnh `cham`, Biển ấm `vang_hoe`, Bãi biển `nau_dat`, nhóm `limit` `do_son`.
+- **Màu ô Học:** Thở bằng không khí `gi_dong`, Di cư `vang_hoe`, Cá voi lưng gù `cham`, Rùa biển `do_son`, Rùa con `nau_dat`. **Chơi:** vòng `cycle` không màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: migrate, journey, nest).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` (hai, một, hai món), một nhóm `limit` hai món, bảy món.
+  - Chơi: `arrange_board` (`arrange`, id mới để trống; id khay cũ `f1cbb999-…` thôi dùng) `layout: cycle`, bốn ô, `fixed: arrange_s1`, không nhãn mũi tên, không hình nền; ba thẻ bé đặt có `feedback`. `thinking_tool: feedback_loop`.
   - Khởi động: `fill_blank_bank` (w1), `true_false` (w2 Đúng, w3 Đúng). DOK 1.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, ba lựa chọn, một đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: sea_turtles_live_on_beach`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ `dai-duong/bien-sau-toi-tam` (bài 5), `ho-hap/moi-loai-tho-mot-kieu`, `dai-duong/day-bien-co-gi` (bài 1). Hình dùng lại trỏ bài 2 `explore_dried`, bài 3 `explore_wind` (key lấy từ bảng Hình dùng chung của `_topic.md`; bài đổi key thì sửa brief ở đây).
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Biển có băng, Cá voi mẹ và cá voi con, Trứng trong tổ cát → `balanced`;
-  - chạm Đồi cát giữa sa mạc → `has_limited`;
-  - chạm Đuôi cá voi giữa biển lạnh, Biển có băng, Vết rùa bò → `missing.tray_warm_group` (khay đủ ba món); chạm Cá voi mẹ và cá voi con → `full`; bỏ một món biển lạnh, đặt Cá voi mẹ và cá voi con → `balanced`.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Biển lạnh, Biển ấm, Bãi biển · Không: Không có trên hành trình".
+  - ô một đặt sẵn Ăn ở biển lạnh; kéo Mẹ con bơi về vào ô hai → thẻ bật lại, hiện `feedback` của thẻ đó; kéo Cá voi con ra đời vào ô hai → `feedback` của thẻ đó;
+  - ô hai Bơi đi rất xa, ô ba Cá voi con ra đời, ô bốn Mẹ con bơi về → `done`.
 - **Số từ EN trên màn Học:** khoảng ba mươi chín (mục tiêu 9, hướng dẫn 3, năm nhãn 9, chữ dài nhất là ô Cá voi lưng gù 14 (hai câu sáu và tám từ), ô Từ mới 3). Quá ba mươi như #7 (SK-065 Quyết định PM 2); mỗi câu vẫn tối đa mười từ. Nếu PM muốn gần ba mươi: bỏ ô Thở bằng không khí, đưa câu nhắc lại vào ví dụ một ô Di cư (bớt hai từ nhãn); không gộp hai câu của ô Cá voi lưng gù vì gộp sẽ quá mười từ.
 - **Từ EN có thể ngoài Starters, Movers:** migrate, migration, journey, nest, hatch, humpback, calf, flippers, ashore, Antarctica, Alaska, Hawaii, Costa Rica, Australia. Nghe thử giọng EN "humpback", "Costa Rica"; giọng VI "lưng gù", "A-lát-xca", "Ha-oai", "Cô-xta Ri-ca", "Côn Đảo", "nước Úc".
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—".

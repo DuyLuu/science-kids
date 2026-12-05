@@ -141,8 +141,13 @@
       },
       "note": "Chép mục be-mat-trai-dat/nui-lua learn.explore.explore_new_rock (discoverer), cắt riêng cho ô Học dọc 0,85."
     },
-    "tray.tray_frozen_lake": {
-      "same_as": "learn.explore.explore_freeze"
+    "tray.tray_melt_group": {
+      "same_as": "learn.explore.explore_melt",
+      "note": "SK-117 lô 2 (designer 05/12): ảnh giỏ Tan chảy = tuyết tan thành suối (ô Học)."
+    },
+    "tray.tray_freeze_group": {
+      "same_as": "learn.explore.explore_freeze",
+      "note": "SK-117 lô 2 (designer 05/12): ảnh giỏ Đóng băng = hồ đóng băng (ô Học)."
     },
     "tray.tray_drip": {
       "source": "Wikimedia Commons",
@@ -160,9 +165,26 @@
       },
       "note": "Serge Melki (CC BY 2.0): đầu một cột băng đang nhỏ giọt, giọt nước treo ở đầu; không mái nhà trong khung, người. Lệch brief nhẹ: không thấy mỏm đá."
     },
-    "tray.tray_pebbles": {
-      "same_as": "learn.explore.explore_solid",
-      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    "tray.tray_hail": {
+      "same_as": "learn.explore.explore_ice",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set",
+      "note": "SK-117 lô 2 (designer 05/12): thẻ mưa đá đang tan trên cỏ."
+    },
+    "tray.tray_frozen_falls": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20221205-FS-MK-Ice-Waterfall-Winter-Tongass-0007_(53336356868).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/20221205-FS-MK-Ice-Waterfall-Winter-Tongass-0007_%2853336356868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "20221205-FS-MK-Ice-Waterfall-Winter-Tongass-0007 (53336356868)",
+      "author": "Forest Service Alaska Region, USDA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:20221205-FS-MK-Ice-Waterfall-Winter-Tongass-0007_(53336356868).jpg",
+      "crop": {
+        "left": 0.17,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "SK-117 lô 2 (designer 05/12): USDA Forest Service Alaska Region (Melissa Kulack, PD), Trail of Time, rừng quốc gia Tongass: thác nước đóng băng, những cột băng dài rủ theo vách đá, thông và cây trụi lá phía trên, tuyết trên băng; không người, biển báo, chữ, dấu ngày giờ (đã mở trang Commons, phóng bốn góc). Khác hẳn frozen_waterfall_card bài 4 (Zapata Falls). Lệch brief nhẹ: chụp gần từ dưới lên, không thấy trọn thác từ xa (ảnh thác đóng băng giữa rừng hợp lệ khác đều có người hoặc là hẻm đá trống). Crop vuông quanh chùm cột băng."
     },
     "tray.tray_frozen_puddle": {
       "source": "Wikimedia Commons",
@@ -180,12 +202,15 @@
       },
       "note": "Gerda Arendt (CC0): vũng nước trên đường đất đã đóng băng, viền băng trắng, lá khô quanh mép, chụp từ trên; không chân người, bánh xe."
     },
-    "tray.tray_snowmelt": {
-      "same_as": "learn.explore.explore_melt"
+    "tray.tray_spring_ice": {
+      "same_as": "learn.explore.explore_three",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi",
+      "note": "SK-117 lô 2 (designer 05/12): băng vỡ trôi trên sông khi xuân về."
     },
-    "tray.tray_sand": {
-      "same_as": "tray.tray_sand",
-      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    "tray.tray_icy_edge": {
+      "same_as": "learn.explore.explore_zero",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di",
+      "note": "SK-117 lô 2 (designer 05/12): băng mỏng đang đóng ở mép suối."
     },
     "q1": {
       "same_as": "learn.explore.explore_poles"

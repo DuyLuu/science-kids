@@ -459,7 +459,7 @@ label.en: tide
 label.vi: thuỷ triều
 feedback.en: Tides rise and fall in the sea, not streams.
 feedback.vi: Thuỷ triều lên xuống ở biển, không ở suối.
-image.brief: Dùng lại hình `tray_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
+image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 
@@ -733,7 +733,7 @@ image.alt.vi: Thú mỏ vịt bơi trên mặt sông sẫm
 - **Designer đợt 2 (24/11):** đã chọn đủ ảnh; `alt`, brief đã sửa 25/11 theo câu tả ảnh thật. Thay ảnh mượn: `tray_pond` (có người trên cầu) bằng `Water lily pads ponds.jpg` cho `q3_pond` và nửa dưới hình ghép; `explore_fish` (nghi bể nuôi) bằng ảnh cá chép riêng `tray_carp`; `explore_tadpoles` (dưới sáu trăm điểm ảnh) bằng ảnh nòng nọc riêng `tray_tadpoles`.
 - **Designer sửa theo tester vòng 2 (25/11); `alt`, brief đã sửa cùng ngày:** ao Crosagny thay `Water lily pads ponds` (`q3_pond` mục riêng 5:2, nửa dưới hình ghép ghép lại); cột `q4_bar_pond` dùng ảnh ao rộng Friends Pond thay cận cảnh bông sen `w1_lotus` (ba cột cùng kiểu cảnh rộng); từ `dragonfly` dùng ảnh chuồn chuồn đậu cành của câu q6 thay ảnh vừa lột xác; `tray_nymph` cắt vuông sát con vật.
 - **Ảnh "chưa chắc đúng khoa học" (luật ảnh 9), tester đối chiếu:** `explore_young` và `tray_nymph` phải đúng chuồn chuồn (bộ Chuồn chuồn), không phải phù du, cà cuống, ve sầu; `explore_fresh`, `tray_pond_fish` là cá ngoài tự nhiên, không bể kính; `platypus_card` không trong bể kính.
-- **Dùng lại từ chủ đề khác (mở lại, phóng to, xét như ảnh mới, luật ảnh 10):** *Trái Đất rất lâu về trước* `tray_frog`, `tray_dragonfly`; #9 bài 3 `explore_freeze`; #9 bài 1 `explore_around`; #9 bài 2 `explore_signs`; *Đất và nước trên Trái Đất* `tray_stream` (`tray_pond` không dùng nữa); *Vỏ Trái Đất* `tray_deep_ocean`; *Các châu lục và đại dương* `tray_pacific`; *Rạn san hô* `tray_turtle`, `tray_reef_fish`; *Sóng và thuỷ triều* `tray_low_rocks`, `explore_wind`; *Bờ biển và vùng triều* `explore_pool`, `tray_starfish`; Explorer *Cá và lưỡng cư* `explore_fish`, `explore_tadpoles`; Explorer *Con vật nuôi trong nhà* `w1_lotus`. Dùng lại trong chủ đề: bài 5 `explore_oasis` (câu w3).
+- **Dùng lại từ chủ đề khác (mở lại, phóng to, xét như ảnh mới, luật ảnh 10):** *Trái Đất rất lâu về trước* `tray_frog`, `tray_dragonfly`; #9 bài 3 `explore_freeze`; #9 bài 1 `explore_around`; #9 bài 2 `explore_signs`; *Đất và nước trên Trái Đất* `tray_stream` (`tray_pond` không dùng nữa); *Vỏ Trái Đất* `tray_deep_ocean`; *Các châu lục và đại dương* `tray_pacific`; *Rạn san hô* `tray_turtle`, `tray_reef_fish`; *Sóng và thuỷ triều* `q3_low_rocks` (trước SK-117 khoá `tray_low_rocks`), `explore_wind`; *Bờ biển và vùng triều* `explore_pool`, `tray_starfish`; Explorer *Cá và lưỡng cư* `explore_fish`, `explore_tadpoles`; Explorer *Con vật nuôi trong nhà* `w1_lotus`. Dùng lại trong chủ đề: bài 5 `explore_oasis` (câu w3).
 - **Số chỗ dùng mỗi ảnh trong bài (TEMPLATE luật khung 7; không ảnh nào quá ba chỗ):**
 
 | Ảnh | Chỗ dùng | Số chỗ |

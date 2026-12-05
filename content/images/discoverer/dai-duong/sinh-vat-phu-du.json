@@ -74,10 +74,10 @@
         "file": "content/images/composed/dai-duong/sinh-vat-phu-du.learn.explore.explore_two_kinds.jpg",
         "parts": [
           {
-            "same_as": "tray.tray_green"
+            "same_as": "arrange.tray_green"
           },
           {
-            "same_as": "tray.tray_copepod"
+            "same_as": "arrange.tray_copepod"
           }
         ]
       },
@@ -116,79 +116,23 @@
       },
       "note": "Stephan Sprinz (CC BY 4.0), Norderney: sóng sáng xanh vì phù du phát sáng trên bãi biển đêm, trời sao; phơi sáng lâu. Ánh cam mờ ở chân trời là đèn xa. Crop 0,85:1."
     },
-    "tray.tray_humpbacks": {
-      "same_as": "learn.explore.explore_humpback",
-      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
-    },
-    "tray.tray_diatoms": {
+    "arrange.arrange_sun": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Back_to_the_basics.png",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Back_to_the_basics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tiny glassy shapes, magnified many times",
-      "author": "Nicholas Wedige",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Back_to_the_basics.png",
-      "crop": {
-        "left": 0.0149,
-        "top": 0,
-        "width": 0.5702,
-        "height": 1
-      },
-      "note": "Nicholas Wedige (PD): vỏ tảo silic hình tam giác, thoi, que dưới kính hiển vi, nền xám trơn; không vạch tỉ lệ. Crop vuông."
-    },
-    "tray.tray_grass": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Flocking_Back_to_the_Hills_of_Cronan_Ranch_(41210199325).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Flocking_Back_to_the_Hills_of_Cronan_Ranch_%2841210199325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Thick green grass in the sun",
-      "author": "blmcalifornia",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Flocking_Back_to_the_Hills_of_Cronan_Ranch_(41210199325).jpg",
-      "crop": {
-        "left": 0.1678,
-        "top": 0,
-        "width": 0.6645,
-        "height": 1
-      },
-      "note": "BLM California (PD), Cronan Ranch: cỏ xanh dày trên đồi dưới nắng, chụp sát mặt cỏ; crop bỏ đàn cừu, người ở xa. Crop vuông."
-    },
-    "tray.tray_krill": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Krill_swarm.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Krill_swarm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A swarm of tiny pink shrimp",
-      "author": "Jamie Hall",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Krill_swarm.jpg",
-      "crop": {
-        "left": 0.157,
-        "top": 0,
-        "width": 0.6859,
-        "height": 1
-      },
-      "note": "Cùng ảnh q1_food bài 6 (NOAA), crop vuông (kệ, thẻ xếp, từ vựng)."
-    },
-    "tray.tray_copepod": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Aerjalgne_(Copepoda).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Aerjalgne_%28Copepoda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Aerjalgne (Copepoda)",
-      "author": "Janek Lass",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_(Ifremer_00378-48922_-_913).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_%28Ifremer_00378-48922_-_913%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soleil à travers un paysage sous-marin de Bretagne (Ifremer 00378-48922 - 913)",
+      "author": "Olivier Dugornay",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.1667,
+        "left": 0.18,
         "top": 0,
-        "width": 0.6665,
+        "width": 0.6672,
         "height": 1
       },
-      "note": "Janek Lass (CC BY 4.0): giáp xác chân chèo dưới kính, nền tối, thấy râu dài, chân, chấm mắt. Mẫu lấy ở ao (nước ngọt); ảnh chỉ dùng để thấy hình con vật. Crop vuông."
+      "note": "SK-117 lô 1 (designer 05/12): cùng ảnh q5_top (chép nguyên credit), crop vuông quanh Mặt Trời nhìn từ dưới nước cho ô mốc ráp hình 1:1."
     },
-    "tray.tray_grasshopper": {
-      "same_as": "tray.tray_grasshopper",
-      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
-    },
-    "tray.tray_green": {
+    "arrange.tray_green": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_7595_Dunaliella.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/CSIRO_ScienceImage_7595_Dunaliella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -204,9 +148,33 @@
       },
       "note": "CSIRO ScienceImage 7595 (CC BY 3.0): tảo lục Dunaliella (sống ở nước mặn) dưới kính, nhiều tế bào xanh vàng trên nền sáng trơn; không vạch tỉ lệ, không chữ. Crop vuông (kệ, hình câu q5, phần trên hình ghép explore_two_kinds). Designer bài 1–4 (tester vòng 2 lỗi 4, 23/11): crop bắt đầu từ 0,012 chiều cao để bỏ 2–3 hàng điểm ảnh sẫm ở mép trên của ảnh gốc, vẫn vuông. Hình ghép explore_two_kinds làm từ bản cũ, không đổi (dải sẫm nằm ngoài ô trên của hình ghép)."
     },
-    "tray.tray_fish": {
+    "arrange.tray_copepod": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerjalgne_(Copepoda).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Aerjalgne_%28Copepoda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aerjalgne (Copepoda)",
+      "author": "Janek Lass",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1667,
+        "top": 0,
+        "width": 0.6665,
+        "height": 1
+      },
+      "note": "Janek Lass (CC BY 4.0): giáp xác chân chèo dưới kính, nền tối, thấy râu dài, chân, chấm mắt. Mẫu lấy ở ao (nước ngọt); ảnh chỉ dùng để thấy hình con vật. Crop vuông."
+    },
+    "arrange.tray_fish": {
       "same_as": "q3.q3_silver_fish",
       "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "arrange.arrange_sinking": {
+      "same_as": "q5",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "arrange.arrange_sea_cucumber": {
+      "same_as": "tray_deep_mud",
+      "lesson": "dai-duong/day-bien-co-gi"
     },
     "q1": {
       "same_as": "tray.tray_atlantic",
@@ -249,7 +217,7 @@
       "lesson": "ho-hap/moi-loai-tho-mot-kieu"
     },
     "q2": {
-      "same_as": "tray.tray_diatoms"
+      "same_as": "q4.q4_plankton"
     },
     "q2.q2_fly": {
       "source": "Wikimedia Commons",
@@ -331,13 +299,39 @@
       "note": "NOAA OAR/NURP (PD): cá ngừ vây vàng bơi giữa làn nước xanh ở dòng Gulf Stream, không lưới, không người. Crop dọc 0,72 quanh một con."
     },
     "q4.q4_plankton": {
-      "same_as": "tray.tray_diatoms"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Back_to_the_basics.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Back_to_the_basics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tiny glassy shapes, magnified many times",
+      "author": "Nicholas Wedige",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Back_to_the_basics.png",
+      "crop": {
+        "left": 0.0149,
+        "top": 0,
+        "width": 0.5702,
+        "height": 1
+      },
+      "note": "Nicholas Wedige (PD): vỏ tảo silic hình tam giác, thoi, que dưới kính hiển vi, nền xám trơn; không vạch tỉ lệ. Crop vuông."
     },
     "q4.q4_krill": {
-      "same_as": "tray.tray_krill"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Krill_swarm.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Krill_swarm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A swarm of tiny pink shrimp",
+      "author": "Jamie Hall",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Krill_swarm.jpg",
+      "crop": {
+        "left": 0.157,
+        "top": 0,
+        "width": 0.6859,
+        "height": 1
+      },
+      "note": "Cùng ảnh q1_food bài 6 (NOAA), crop vuông (kệ, thẻ xếp, từ vựng)."
     },
     "q5": {
-      "same_as": "tray.tray_green"
+      "same_as": "arrange.tray_green"
     },
     "q5.q5_floor": {
       "source": "Wikimedia Commons",
@@ -386,7 +380,7 @@
       "note": "Cùng ảnh explore_eaters, không crop (ảnh 3:2 cho hình câu Na)."
     },
     "vocab.plankton": {
-      "same_as": "tray.tray_copepod"
+      "same_as": "arrange.tray_copepod"
     },
     "vocab.drift": {
       "same_as": "q2.q2_deep_sea",
@@ -396,7 +390,7 @@
       "same_as": "learn.explore.explore_eaters"
     },
     "vocab.krill": {
-      "same_as": "tray.tray_krill"
+      "same_as": "q4.q4_krill"
     },
     "vocab.magnify": {
       "same_as": "learn.explore.explore_drift"

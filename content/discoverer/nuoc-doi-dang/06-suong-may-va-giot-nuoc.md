@@ -177,7 +177,7 @@ label.vi: Sương
 color: cham
 sentence.en: In the early morning, dew forms on leaves and webs.
 sentence.vi: Sáng sớm, giọt sương đọng trên lá cây và mạng nhện.
-image.brief: [ảnh] Một mạng nhện giăng giữa cành cây hay ngọn cỏ lúc sáng sớm, đọng đầy giọt sương tròn lấp lánh, nền xanh mờ; con nhện (nếu có) nhỏ, ở góc, không phải chủ thể; không người, chữ. Kệ (`tray_dew_web`) và câu q1 (lựa chọn `q1_dew`) dùng lại. Từ khoá tìm ảnh (EN): dew drops spider web morning
+image.brief: [ảnh] Một mạng nhện giăng giữa cành cây hay ngọn cỏ lúc sáng sớm, đọng đầy giọt sương tròn lấp lánh, nền xanh mờ; con nhện (nếu có) nhỏ, ở góc, không phải chủ thể; không người, chữ. Câu q1 (lựa chọn `q1_dew`) dùng lại. Từ khoá tìm ảnh (EN): dew drops spider web morning
 image.alt.en: Shiny drops on a spider web
 image.alt.vi: Những giọt nước lấp lánh trên mạng nhện
 examples.1.en: at night, leaves and grass get cool
@@ -197,7 +197,7 @@ label.vi: Mây và sương mù
 color: nau_dat
 sentence.en: Clouds and fog are tiny droplets made from water vapour.
 sentence.vi: Mây và sương mù là vô số giọt nước nhỏ, sinh ra từ hơi nước.
-image.brief: [ảnh] Sương mù trắng dày phủ kín một thung lũng núi lúc sáng sớm, chụp từ trên cao nhìn xuống, đỉnh đồi và ngọn cây nhô lên khỏi biển sương; ưu tiên thung lũng ở dãy An-pơ hay dãy An-đét; không người, nhà, đường, cầu, chữ. Kệ (`tray_valley_fog`) và hình câu q5 dùng lại; bài 7 câu q3 (lựa chọn `q3_fog`) dùng lại. Từ khoá tìm ảnh (EN): valley fog morning mountains
+image.brief: [ảnh] Sương mù trắng dày phủ kín một thung lũng núi lúc sáng sớm, chụp từ trên cao nhìn xuống, đỉnh đồi và ngọn cây nhô lên khỏi biển sương; ưu tiên thung lũng ở dãy An-pơ hay dãy An-đét; không người, nhà, đường, cầu, chữ. Thẻ Chơi `arrange_fog` và hình câu q5 dùng lại; bài 7 câu q3 (lựa chọn `q3_fog`) dùng lại. Từ khoá tìm ảnh (EN): valley fog morning mountains
 image.alt.en: White fog filling a valley below hills
 image.alt.vi: Sương mù trắng phủ kín thung lũng dưới chân đồi
 examples.1.en: fog is a cloud close to the ground
@@ -221,121 +221,69 @@ term_keys: condense, dew, droplet
 
 ## Chơi
 
-> "Tìm giọt nước sinh ra từ hơi nước". Bé chọn ba cảnh: một cảnh giọt sương, một cảnh sương mù, một cảnh mây. Nước chảy trên mặt đất (suối, thác) là nhóm `limit`: nước đó không ngưng tụ từ không khí. Trò chơi dùng ngay ý chính hai và ba.
-> Cả kệ là ảnh chụp.
+> SK-117 lô 2 (content-editor 05/12, nháp AI): khay cũ đổi sang bảng xếp `arrange_board`, `layout: stack` ba tầng **có nhãn** theo độ cao (bậc 3, như Bảng rà): "High in the sky" · "Trên trời cao", "Near the ground" · "Sát mặt đất", "On plants" · "Đọng trên cây cỏ". Ba thẻ ảnh chụp, không ô mốc: mây · sương mù · giọt sương. Nhãn tầng nói *chỗ*, không nói tên thẻ; bé phải nối "giọt nước sinh ra ở đâu" với tên của nó.
+> Trò chơi dùng ngay ý chính hai (sương đọng trên lá, cỏ) và ý chính ba (mây và sương mù cùng là giọt nước nhỏ, chỉ khác độ cao; ví dụ một ô Mây và sương mù). Thẻ sát ranh giới: sương mù thung lũng chụp từ trên cao trông như mây; `feedback` chỉ vào đồi nhô lên trên nó.
+> Bỏ nhóm `limit` "Nước trên mặt đất" (suối, thác): giỏ, bảng Discoverer không có bẫy; ý "nước chảy trên mặt đất không lơ lửng" đã có ở lựa chọn sai `q3_river`. Bỏ các món dùng lại (`tray_dew_web`, `tray_stream`, `tray_valley_fog`, `tray_white_cloud`, `tray_waterfall`). **Ảnh gốc chuyển chỗ:** `tray_sea_fog` → từ `fog` (bài này); `tray_peak_cloud` → thẻ Chơi bài 7 (cùng khoá).
+> Trùng một phần với câu q5 (sương mù và mây cùng một thứ): Chơi hỏi *chỗ* hình thành, q5 hỏi *chất*; giữ cả hai (khuôn lô 1, không sửa Quiz). Nền giấy cắt mới (một hình); ba thẻ ảnh chụp, không ảnh thẻ mới. `id` khay cũ `fa314c9e-…` thôi dùng.
 
-### tray
-id: fa314c9e-ae92-4549-80ee-1652294b3621
-type: build_tray
+### arrange
+id: 83aed777-a405-4408-9d4c-d194297192ad
+type: arrange_board
 version: 1
-prompt.en: Find drops made from water vapour
-prompt.vi: Tìm giọt nước sinh ra từ hơi nước
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick three kinds of drops from the air.
-messages.start.vi: Em chọn ba kiểu giọt nước từ không khí nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Dew, fog and clouds all come from water vapour.
-messages.balanced.vi: Tuyệt! Sương, sương mù và mây đều sinh ra từ hơi nước.
-messages.has_limited.en: This water flows on land. It did not condense.
-messages.has_limited.vi: Nước này chảy trên mặt đất, không phải ngưng tụ từ không khí.
-messages.missing.tray_dew_group.en: You still need dew from a cool night.
-messages.missing.tray_dew_group.vi: Em còn thiếu giọt sương của đêm mát.
-messages.missing.tray_fog_group.en: You still need fog near the ground.
-messages.missing.tray_fog_group.vi: Em còn thiếu sương mù sát mặt đất.
-messages.missing.tray_cloud_group.en: You still need a cloud up high.
-messages.missing.tray_cloud_group.vi: Em còn thiếu một đám mây trên cao.
+layout: stack
+prompt.en: Where does each kind of drop form?
+prompt.vi: Mỗi kiểu giọt nước sinh ra ở đâu?
+background_image.brief: [hình vẽ] Nền giấy cắt style E mới (SK-117 lô 2), khung 5:6, ba tầng cao bằng nhau từ trên xuống: (1) trời xanh nhạt rộng, một Mặt Trời giấy vàng hoe nhỏ ở góc; (2) khoảng không khí nhạt giữa hai sườn đồi xanh thẫm, đáy thung lũng có vệt sông nhỏ; (3) cận cảnh mặt đất với những ngọn cỏ và vài lá to, màu xanh lá. **Không vẽ mây, sương mù hay giọt nước** ở bất kỳ tầng nào (đó là thẻ bé đặt). Không chữ, không mũi tên, không người, không nét viền. Nền khác loại với thẻ (thẻ là ảnh chụp), như các bảng `stack` khác.
+background_image.alt.en: Sky, valley air and grass, from top to bottom
+background_image.alt.vi: Bầu trời, khoảng không thung lũng và ngọn cỏ, từ trên xuống
+messages.start.en: Vapour cools high up, near the ground, or on plants.
+messages.start.vi: Hơi nước nguội đi trên cao, sát mặt đất, hay trên cây cỏ.
+messages.done.en: Great! Clouds, fog and dew are all drops from vapour.
+messages.done.vi: Tuyệt! Mây, sương mù và sương đều là giọt nước sinh ra từ hơi nước.
+> `prompt` bảy từ; `start` mười từ (một câu liệt kê ba nhãn tầng; 05/12 bỏ chữ "Water" cho vừa giới hạn); `done` mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, nền `alt`, `start`, `done`, ba nhãn tầng, ba nhãn thẻ, ba `feedback`).
 
-#### group tray_dew_group
+#### slot arrange_s1
+answer: arrange_cloud
+label.en: High in the sky
+label.vi: Trên trời cao
+
+#### slot arrange_s2
+answer: arrange_fog
+label.en: Near the ground
+label.vi: Sát mặt đất
+
+#### slot arrange_s3
+answer: tray_dew_grass
+label.en: On plants
+label.vi: Đọng trên cây cỏ
+
+#### card tray_dew_grass
 label.en: Dew
 label.vi: Giọt sương
-color: cham
-role: required
-
-#### group tray_fog_group
-label.en: Fog
-label.vi: Sương mù
-color: nau_dat
-role: required
-
-#### group tray_cloud_group
-label.en: Clouds
-label.vi: Mây
-color: gi_dong
-role: required
-
-#### group tray_ground_group
-label.en: Water on land
-label.vi: Nước trên mặt đất
-color: do_son
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Giọt sương, Sương mù, Mây · Nước trên mặt đất". Nhóm sương VI gọi "Giọt sương" để khỏi đứng sát "Sương mù" mà nghe giống nhau.
-
-#### item tray_dew_web
-label.en: Dew on a web
-label.vi: Sương trên mạng nhện
-group: tray_dew_group
-image.brief: Dùng lại hình `explore_dew`. Từ khoá tìm ảnh (EN): dew drops spider web morning
-image.alt.en: Shiny drops on a spider web
-image.alt.vi: Những giọt nước lấp lánh trên mạng nhện
-
-#### item tray_stream
-label.en: Stream
-label.vi: Con suối
-group: tray_ground_group
-image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
-image.alt.en: A small clear stream
-image.alt.vi: Con suối nhỏ nước trong
-> `alt` như *Đại dương* bài 2 đã đổi so với chỗ gốc.
-
-#### item tray_valley_fog
-label.en: Fog in a valley
-label.vi: Sương mù thung lũng
-group: tray_fog_group
-image.brief: Dùng lại hình `explore_fog`. Từ khoá tìm ảnh (EN): valley fog morning mountains
-image.alt.en: White fog filling a valley below hills
-image.alt.vi: Sương mù trắng phủ kín thung lũng dưới chân đồi
-
-#### item tray_white_cloud
-label.en: White cloud
-label.vi: Đám mây trắng
-group: tray_cloud_group
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cloud white blue sky
-image.alt.en: A white cloud in the sky
-image.alt.vi: Đám mây trắng trên trời
-
-#### item tray_dew_grass
-label.en: Dew on grass
-label.vi: Sương trên cỏ
-group: tray_dew_group
-image.brief: [ảnh] Những ngọn cỏ xanh lúc sáng sớm đọng đầy giọt sương tròn trong veo, chụp gần sát mặt cỏ, nền xanh mờ, ánh nắng sớm; không người, chân người, côn trùng lớn, chữ. Từ `dew` dùng lại; bài 7 câu w1 dùng lại. Từ khoá tìm ảnh (EN): dew drops grass blades morning
+feedback.en: Tiny drops sit on the grass. Where did they form?
+feedback.vi: Giọt nước nhỏ nằm trên cỏ. Chúng sinh ra ở đâu?
+image.brief: [ảnh] Những ngọn cỏ xanh lúc sáng sớm đọng đầy giọt sương tròn trong veo, chụp gần sát mặt cỏ, nền xanh mờ, ánh nắng sớm; không người, chân người, côn trùng lớn, chữ. Thẻ vuông 1:1. Từ `dew` dùng lại; bài 7 câu w1 dùng lại. Từ khoá tìm ảnh (EN): dew drops grass blades morning
 image.alt.en: Dew drops on blades of grass
 image.alt.vi: Giọt sương đọng trên những ngọn cỏ
 
-#### item tray_waterfall
-label.en: Waterfall
-label.vi: Thác nước
-group: tray_ground_group
-image.brief: Dùng lại hình `tray_waterfall` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): waterfall rocks forest
-image.alt.en: A waterfall pouring over rocks
-image.alt.vi: Thác nước đổ qua vách đá
+#### card arrange_cloud
+label.en: Cloud
+label.vi: Đám mây
+feedback.en: Look where it floats. Is it near the ground?
+feedback.vi: Em xem nó trôi ở đâu. Có sát mặt đất không?
+image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (cắt vuông 1:1, đám mây ở giữa khung, chỉ thấy trời). Từ khoá tìm ảnh (EN): cloud white blue sky
+image.alt.en: A white cloud in the sky
+image.alt.vi: Đám mây trắng trên trời
 
-#### item tray_sea_fog
-label.en: Fog over the sea
-label.vi: Sương mù trên biển
-group: tray_fog_group
-image.brief: [ảnh] Sương mù dày trôi vào một bờ biển đá, che mờ vách đá và mặt nước, chụp từ bờ; không cầu, tàu, nhà, đèn biển, người, chữ. Từ `fog` dùng lại. Từ khoá tìm ảnh (EN): sea fog rolling rocky coast
-image.alt.en: Thick fog over a rocky coast
-image.alt.vi: Sương mù dày trên bờ biển đá
-
-#### item tray_peak_cloud
-label.en: Cloud on a mountain
-label.vi: Mây trên đỉnh núi
-group: tray_cloud_group
-image.brief: [ảnh] Mây trắng quấn quanh những đỉnh núi đá (dãy Ergaki, núi Sayan, Siberia, Nga), ảnh màu (designer vòng 2 đã chọn `Ergaki, Peak Ptitsa, Peak Zvezdny, Mountain ridge in clouds, Sayan Mountains, Siberia, Russia.jpg`, CC BY 4.0, Vyacheslav Argenberg; thay ảnh đen trắng dùng lại của *Vỏ Trái Đất*); không người, nhà, chữ. Từ khoá tìm ảnh (EN): clouds wrapping rocky mountain peak
-image.alt.en: White clouds wrapping a rocky mountain top
-image.alt.vi: Mây trắng quấn quanh đỉnh núi đá
+#### card arrange_fog
+label.en: Fog
+label.vi: Sương mù
+feedback.en: Hills poke out above it. Is it high or low?
+feedback.vi: Đồi nhô lên phía trên nó. Nó ở cao hay thấp?
+image.brief: Dùng lại hình `explore_fog` (cắt vuông 1:1, giữ cả đỉnh đồi nhô lên và biển sương bên dưới). Từ khoá tìm ảnh (EN): valley fog morning mountains
+image.alt.en: White fog filling a valley below hills
+image.alt.vi: Sương mù trắng phủ kín thung lũng dưới chân đồi
+> Ba thẻ bé đặt, thứ tự ô từ trên xuống (luật T2 SK-080). Nhãn tầng EN dài nhất mười lăm ký tự, VI mười sáu; nhãn thẻ ngắn để khỏi đè nhãn tầng. `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói tầng nào.
 
 ## Quiz
 
@@ -423,7 +371,7 @@ image.alt.vi: Vũng nước nhỏ, quanh mép còn vệt ướt sẫm màu
 label.en: condense
 label.vi: ngưng tụ
 image.brief: [ảnh] Một cốc nước đá, mặt ngoài cốc mờ hơi lạnh và lấm tấm giọt nước, chụp gần (designer vòng 2 đã chọn `Cold water (1733066814).jpg`, CC BY 2.0, くーさん; khác ảnh hình câu q6); không nhãn hiệu, ống hút, lát chanh, đồ uống có màu, tay người, chữ. Từ `condense` dùng lại. Từ khoá tìm ảnh (EN): glass of ice water condensation
-image.alt.en: A glass of ice water, misty and dotted with drops outside
+image.alt.en: A misty glass of ice water with drops outside
 image.alt.vi: Cốc nước đá mờ hơi lạnh, giọt nước đọng bên ngoài
 
 #### bank q2_melt
@@ -598,7 +546,7 @@ term.vi: ngưng tụ
 example.en: Water vapour condenses on a cold window.
 example.vi: Hơi nước ngưng tụ trên cửa kính lạnh.
 image.brief: Dùng lại hình `q2_condense`. Từ khoá tìm ảnh (EN): glass of ice water condensation
-image.alt.en: A glass of ice water, misty and dotted with drops outside
+image.alt.en: A misty glass of ice water with drops outside
 image.alt.vi: Cốc nước đá mờ hơi lạnh, giọt nước đọng bên ngoài
 
 ### dew
@@ -631,7 +579,7 @@ term.en: fog
 term.vi: sương mù
 example.en: Thick fog hides the rocks along the coast.
 example.vi: Sương mù dày che khuất bờ đá ven biển.
-image.brief: Dùng lại hình `tray_sea_fog`. Từ khoá tìm ảnh (EN): sea fog rolling rocky coast
+image.brief: [ảnh] Sương mù dày trôi vào một bờ biển đá, che mờ vách đá và mặt nước, chụp từ bờ; không cầu, tàu, nhà, đèn biển, người, chữ. Khung 4:3 của thẻ từ. Gốc chuyển từ món kệ `tray_sea_fog` (SK-117 lô 2, 05/12): designer đổi khoá file chọn ảnh sang `fog`. Từ khoá tìm ảnh (EN): sea fog rolling rocky coast
 image.alt.en: Thick fog over a rocky coast
 image.alt.vi: Sương mù dày trên bờ biển đá
 
@@ -666,26 +614,25 @@ image.alt.vi: Những giọt sương tròn lấp lánh chụp gần
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (bốn, SK-067):** câu q4 toàn giấy cắt: hình câu hỏi `q4` (mạng nhện giữa hai cành, không giọt, không Mặt Trời, khung 4:3) và ba thẻ dọc khoảng 0,72:1 `q4_dawn` (đầy giọt sương, Mặt Trời vừa nhô, trời hồng nhạt), `q4_morning` (vài giọt, Mặt Trời giữa khung, trời vàng nhạt), `q4_noon` (khô, Mặt Trời cao, trời xanh sáng). Cùng mạng nhện, cùng hai cành làm mốc; vẽ riêng từng thẻ. Không mũi tên, chữ, số; không vẽ làn trắng hay làn khói bốc lên (Quyết định 5).
-- **Ảnh mới cần tìm (bảy):** ô Học `explore_condense` (bò rừng bison thở ra làn trắng sáng giá lạnh, designer đã chọn), `explore_dew` (sương trên mạng nhện), `explore_fog` (sương mù thung lũng, nhìn từ trên cao); kệ `tray_dew_grass` (sương trên ngọn cỏ), `tray_sea_fog` (sương mù bờ biển đá, không cầu); thẻ từ `q2_condense` (cốc nước đá đọng giọt ngoài, không nhãn hiệu); thẻ thưởng `dewdrops_card` (giọt sương trên lá, macro).
+- **Nền Chơi `stack` (SK-117 lô 2, hình mới):** giấy cắt 5:6, ba tầng trời · khoảng không thung lũng · ngọn cỏ; không mây, sương mù, giọt nước (brief ở `background_image.brief`).
+- **Ảnh mới cần tìm (bảy):** ô Học `explore_condense` (bò rừng bison thở ra làn trắng sáng giá lạnh, designer đã chọn), `explore_dew` (sương trên mạng nhện), `explore_fog` (sương mù thung lũng, nhìn từ trên cao); thẻ Chơi `tray_dew_grass` (sương trên ngọn cỏ); từ `fog` (sương mù bờ biển đá, không cầu; gốc trước là món kệ `tray_sea_fog`, SK-117 lô 2); thẻ từ `q2_condense` (cốc nước đá đọng giọt ngoài, không nhãn hiệu); thẻ thưởng `dewdrops_card` (giọt sương trên lá, macro). Ảnh `tray_peak_cloud` (dãy Ergaki) chuyển gốc sang thẻ Chơi bài 7 (cùng khoá).
 - **Dùng lại trong chủ đề:** bài 5 `explore_evaporate` (ô đầu, thẻ `q2_evaporate`), `explore_faster` (câu w1); bài 3 `explore_melt` (thẻ `q2_melt`); bài 2 `explore_sky` (câu w2). Key bài 2, 3 theo `_topic.md` mục "Hình dùng chung".
-- **Dùng lại từ chủ đề khác:** *Nắng, mưa, gió, mây* `explore_cloudy`; *Bầu trời ngày và đêm* (Explorer) `explore_sunrise`; *Đại dương* bài 6 `w1_sand`, bài 2 `crystal`, bài 3 `tray_waterfall`; *Núi lửa* `q1_ice`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_river`, `tray_stream`, `q2_cloud`; *Trái Đất quay quanh Mặt Trời* `tray_snow`. (Designer vòng 2, 24/11: `tray_peak_cloud` nay là ảnh riêng dãy Ergaki, không dùng lại `tray_clouds` của *Vỏ Trái Đất*.)
-- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_dew` (ô Học, kệ, lựa chọn `q1_dew`); `explore_fog` (ô Học, kệ, hình câu q5); `explore_condense` (ô Học, lựa chọn `q3_breath`, từ `mist`); `q2_condense` (thẻ q2, từ `condense`; designer vòng 2 đổi sang `Cold water (1733066814).jpg`, hình câu q6 giữ ảnh cũ `川越 水` làm ảnh riêng); `explore_cloudy` của #5 (câu w3, lựa chọn `q3_cloud`, từ `droplet`); `tray_dew_grass` (kệ, từ `dew`); `tray_sea_fog` (kệ, từ `fog`). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác.
+- **Dùng lại từ chủ đề khác:** *Nắng, mưa, gió, mây* `explore_cloudy`; *Bầu trời ngày và đêm* (Explorer) `explore_sunrise`; *Đại dương* bài 6 `w1_sand`, bài 2 `crystal`; *Núi lửa* `q1_ice`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_river`, `q2_cloud` (thẻ Chơi `arrange_cloud`, cắt vuông); *Trái Đất quay quanh Mặt Trời* `tray_snow`. SK-117 lô 2 bỏ món `tray_stream`, `tray_waterfall` (không còn dùng `q3_waterfall` của *Đại dương* bài 3 ở bài này).
+- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_dew` (ô Học, lựa chọn `q1_dew`); `explore_fog` (ô Học, thẻ Chơi `arrange_fog`, hình câu q5); `explore_condense` (ô Học, lựa chọn `q3_breath`, từ `mist`); `q2_condense` (thẻ q2, từ `condense`; designer vòng 2 đổi sang `Cold water (1733066814).jpg`, hình câu q6 giữ ảnh cũ `川越 水` làm ảnh riêng); `explore_cloudy` của #5 (câu w3, lựa chọn `q3_cloud`, từ `droplet`); `tray_dew_grass` (thẻ Chơi, từ `dew`); ảnh sương mù bờ biển (từ `fog`, một chỗ). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác; không thẻ Chơi nào là lựa chọn hay thẻ Quiz.
 - **Không dùng:** nồi, ấm, bếp, làn trắng trên nồi (bài không có ô "Cùng người lớn"); đồ uống có nhãn hiệu; ảnh cầu Cổng Vàng hay công trình nổi tiếng trong sương mù; bản đồ, ảnh vệ tinh.
-- **Màu:** Học: Vào không khí `vang_hoe`, Ngưng tụ `gi_dong`, Sương `cham`, Mây và sương mù `nau_dat`. Chơi: Giọt sương `cham`, Sương mù `nau_dat`, Mây `gi_dong`, nhóm `limit` Nước trên mặt đất `do_son`.
+- **Màu:** Học: Vào không khí `vang_hoe`, Ngưng tụ `gi_dong`, Sương `cham`, Mây và sương mù `nau_dat`. Chơi: bảng `stack` không màu nhóm; màu ba tầng nằm ở nền.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: condense, dew, droplet).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, tám món.
+  - Chơi: `arrange_board` (`arrange`, `layout: stack`, `id:` trống, SK-117 lô 2): ba tầng có nhãn, có `background_image`, không ô mốc, ba thẻ có `feedback`. `id` khay cũ `fa314c9e-ae92-4549-80ee-1652294b3621` thôi dùng.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: nuoc-doi-dang/nuoc-bay-hoi`; w2 Sai, `recall_from.lesson: nuoc-doi-dang/the-ran-long-va-khi`; w3 Đúng, `recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK 1.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 **Đúng**, `speaker: na`, `misconception: cold_glass_leaks`). Năm format. DOK 1, 1, 2, 2, 2, 3.
-- **Tham chiếu:** câu w1 trỏ bài 5, câu w2 trỏ bài 1: chạy `ids` cho bài 1 và bài 5 trước bài này. Bài 7 trỏ bài này ở câu w1 và dùng lại `tray_dew_grass`, `explore_fog`.
+- **Tham chiếu:** câu w1 trỏ bài 5, câu w2 trỏ bài 1: chạy `ids` cho bài 1 và bài 5 trước bài này. Bài 7 trỏ bài này ở câu w1 và dùng lại `tray_dew_grass`, `explore_fog`; thẻ Chơi bài 7 giữ ảnh gốc `tray_peak_cloud` (trước ở kệ bài này).
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Sương trên mạng nhện, Sương mù thung lũng, Đám mây trắng → đạt;
-  - chạm Thác nước → `has_limited`;
-  - chạm Sương trên cỏ, Sương trên mạng nhện, Mây trên đỉnh núi (thiếu sương mù) → `missing.tray_fog_group`; chạm Sương mù trên biển → `full`; bỏ Sương trên cỏ, đặt Sương mù trên biển → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Giọt sương, Sương mù, Mây · Nước trên mặt đất".
+  - đặt Sương mù vào tầng "High in the sky" → thẻ bật về, hiện `feedback` "Hills poke out above it. Is it high or low?";
+  - đặt Đám mây → Trên trời cao, Sương mù → Sát mặt đất, Giọt sương → Đọng trên cây cỏ → `done`.
 - **Số từ EN trên một màn:** Học khoảng ba mươi bốn từ (mục tiêu mười, hướng dẫn ba, bốn nhãn bảy, câu dài nhất mười ba ở ô Ngưng tụ (hai câu chín và bốn), ô Từ mới khoảng năm), hơi quá ba mươi như #7, #8. Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai), q3 (câu hỏi chín, hướng dẫn năm, bốn nhãn năm).
 - **Từ EN có thể ngoài Starters/Movers:** condense, dew, droplet, fog, mist, vapour, web, valley, dawn, noon, Alps, Andes.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "ngưng tụ", "sương" và "sương mù" đứng gần nhau, "giọt sương", "làn sương trắng", "An-pơ", "An-đét". Nghe thử EN "condense", "droplet", "dewdrops", "Alps", "Andes".

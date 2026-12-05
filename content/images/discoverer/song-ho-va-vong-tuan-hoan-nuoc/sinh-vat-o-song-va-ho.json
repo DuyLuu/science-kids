@@ -154,7 +154,7 @@
       "same_as": "tray.tray_water_lily"
     },
     "q2.q2_tide": {
-      "same_as": "tray_low_rocks",
+      "same_as": "q3.q3_low_rocks",
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "q2.q2_current": {

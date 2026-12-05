@@ -101,7 +101,15 @@
       "same_as": "tray_deep_mud",
       "lesson": "dai-duong/day-bien-co-gi"
     },
-    "tray.tray_kelp": {
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/dai-duong/bien-sau-toi-tam.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea in three layers, from bright to dark",
+      "note": "SK-117 lô 1 (designer 05/12): nền bảng stack 5:6 (854×1024), giấy cắt style E cùng màu, cùng tia nắng với explore_light: dải mặt nước sóng giấy, ba tầng cao bằng nhau (gỉ đồng sáng có bốn tia nắng, xanh lam thẫm có một tia ngắn tắt dần, chàm sẫm gần đen có tuyết biển li ti), đáy bùn nâu phẳng. Không con vật, rong, chấm sáng, chữ, số, mũi tên. design/illustrations/dai-duong/sk117.mjs."
+    },
+    "arrange.tray_kelp": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:MBNMS_-_kelp_forest_(28127778655).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/MBNMS_-_kelp_forest_%2828127778655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -117,7 +125,7 @@
       },
       "note": "NOAA MBNMS (Chad King/NOAA, PD): rừng tảo bẹ có nắng xuyên, vài con cá, không thợ lặn. Crop vuông."
     },
-    "tray.tray_hatchetfish": {
+    "arrange.tray_hatchetfish": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Hatchetfish_bioluminescence.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hatchetfish_bioluminescence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -133,44 +141,7 @@
       },
       "note": "HulloThere (CC BY 4.0): cá rìu biển sâu (Argyropelecus olfersii) phát ánh xanh từ các đốm sáng dọc bụng, nền tối; ánh sáng là của chính con cá. Ảnh hơi mờ (chụp trong tối). Thay cá lồng đèn: không có ảnh cá lồng đèn sống hợp lệ (phiên chính chốt 23/11). Crop vuông (kệ, q3 4:5, từ vựng)."
     },
-    "tray.tray_seagrass": {
-      "same_as": "tray_seagrass",
-      "lesson": "dai-duong/day-bien-co-gi"
-    },
-    "tray.tray_dumbo": {
-      "same_as": "learn.explore.explore_cold"
-    },
-    "tray.tray_snow": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Marine_snow.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Marine_snow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Marine snow",
-      "author": "NOAA National Ocean Service",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Marine_snow.jpg",
-      "note": "NOAA National Ocean Service (PD): tuyết biển, những mẩu trắng lơ lửng trong nước xanh; vuông 720 px, không chữ. Nước xanh sáng hơn brief (không tìm được ảnh tuyết biển tối hợp lệ)."
-    },
-    "tray.tray_reef": {
-      "same_as": "tray.tray_reef_fish",
-      "lesson": "dai-duong/ran-san-ho"
-    },
-    "tray.tray_glow_jelly": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Expl2285 - Flickr - NOAA Photo Library",
-      "author": "IFE, URI-IAO, UW, Lost City Science Party; NOAA/OAR/OER; The Lost City 2005 Expedition.",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg",
-      "crop": {
-        "left": 0.4375,
-        "top": 0.0407,
-        "width": 0.1771,
-        "height": 0.3704
-      },
-      "note": "NOAA Photo Library expl2285 (Lost City 2005, NOAA/OAR/OER cùng IFE, URI-IAO, UW; trang ghi PD): \"a lone bioluminescent jellyfish\" trong nước tối. Khung video nhỏ, crop chặt quanh con sứa (khoảng 227×267 px sau fetch): ảnh mềm, chỉ dùng ở ô kệ, thẻ 4:5 q3, thẻ xếp q4 (ô nhỏ). Trước đây là nguồn của ô Học explore_glow (nay là giấy cắt)."
-    },
-    "tray.tray_sea_cucumber": {
+    "arrange.tray_sea_cucumber": {
       "same_as": "tray_deep_mud",
       "lesson": "dai-duong/day-bien-co-gi"
     },
@@ -264,10 +235,23 @@
       "same_as": "learn.explore.explore_far_below"
     },
     "q3.q3_hatchetfish": {
-      "same_as": "tray.tray_hatchetfish"
+      "same_as": "arrange.tray_hatchetfish"
     },
     "q3.q3_jelly": {
-      "same_as": "tray.tray_glow_jelly"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Expl2285 - Flickr - NOAA Photo Library",
+      "author": "IFE, URI-IAO, UW, Lost City Science Party; NOAA/OAR/OER; The Lost City 2005 Expedition.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "crop": {
+        "left": 0.4375,
+        "top": 0.0407,
+        "width": 0.1771,
+        "height": 0.3704
+      },
+      "note": "NOAA Photo Library expl2285 (Lost City 2005, NOAA/OAR/OER cùng IFE, URI-IAO, UW; trang ghi PD): \"a lone bioluminescent jellyfish\" trong nước tối. Khung video nhỏ, crop chặt quanh con sứa (khoảng 227×267 px sau fetch): ảnh mềm, chỉ dùng ở ô kệ, thẻ 4:5 q3, thẻ xếp q4 (ô nhỏ). Trước đây là nguồn của ô Học explore_glow (nay là giấy cắt)."
     },
     "q3.q3_moon": {
       "same_as": "q1.q1_moon",
@@ -294,7 +278,7 @@
       "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
     },
     "q4.q4_black": {
-      "same_as": "tray.tray_glow_jelly"
+      "same_as": "q3.q3_jelly"
     },
     "q4.q4_bright": {
       "source": "Wikimedia Commons",
@@ -329,7 +313,14 @@
       "note": "Ifremer (Olivier Dugornay, CC BY 4.0), cùng loạt ảnh Bretagne với q4_bright nhưng ảnh khác (907): crop 0,72 ở mép trái phía dưới, chỉ còn tia nắng nhạt ở góc trên, nước xanh thẫm tối dần; không thấy mặt nước, không thấy Mặt Trời, không cá (sửa lỗi 1 tester vòng 1)."
     },
     "q5": {
-      "same_as": "tray.tray_snow"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marine_snow.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Marine_snow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Marine snow",
+      "author": "NOAA National Ocean Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Marine_snow.jpg",
+      "note": "NOAA National Ocean Service (PD): tuyết biển, những mẩu trắng lơ lửng trong nước xanh; vuông 720 px, không chữ. Nước xanh sáng hơn brief (không tìm được ảnh tuyết biển tối hợp lệ)."
     },
     "q5.q5_turtle": {
       "source": "Wikimedia Commons",
@@ -368,7 +359,7 @@
       "note": "Chép mục noi-song-tren-trai-dat/bien-va-dai-duong tray.tray_clownfish (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop 5:2 quanh cá hề."
     },
     "q6": {
-      "same_as": "tray.tray_kelp"
+      "same_as": "arrange.tray_kelp"
     },
     "vocab.deep_sea": {
       "same_as": "q2.q2_deep_sea"
@@ -385,10 +376,10 @@
       "note": "Giấy cắt style E (SK-066), designer bài 1–4 23/11 (tester vòng 2 lỗi 5): bản 4:3 cắt riêng của explore_glow cho thẻ từ, cá rìu trên trái, sứa bên phải, xúc tu không chạm mép dưới; không same_as tới ô Học vuông."
     },
     "vocab.seaweed": {
-      "same_as": "tray.tray_kelp"
+      "same_as": "arrange.tray_kelp"
     },
     "vocab.hatchetfish": {
-      "same_as": "tray.tray_hatchetfish"
+      "same_as": "arrange.tray_hatchetfish"
     },
     "reward.dumbo_octopus_card": {
       "source": "Wikimedia Commons",

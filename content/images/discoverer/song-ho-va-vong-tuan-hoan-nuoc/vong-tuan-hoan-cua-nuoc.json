@@ -6,14 +6,14 @@
       "lesson": "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam"
     },
     "w2": {
-      "same_as": "tray_peak_cloud",
-      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+      "same_as": "arrange.tray_peak_cloud",
+      "lesson": "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao"
     },
     "w3": {
       "same_as": "learn.explore.explore_clouds"
     },
     "learn.explore.explore_recall": {
-      "same_as": "tray_dew_grass",
+      "same_as": "arrange.tray_dew_grass",
       "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
     },
     "learn.explore.explore_evaporate": {
@@ -120,8 +120,8 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q3": {
-      "same_as": "tray_peak_cloud",
-      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+      "same_as": "arrange.tray_peak_cloud",
+      "lesson": "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao"
     },
     "q3.q3_hail": {
       "source": "Wikimedia Commons",
@@ -305,7 +305,12 @@
       "author": "HO JJ from Taipei, Taiwan",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {"left": 0.2, "top": 0, "width": 0.667, "height": 1},
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
       "note": "Designer 29/11 tối (SK-080): thẻ ráp hình đổi từ tray_peak_cloud (đỉnh núi lẫn mây, khó đọc ở cỡ kho) sang đám mây trắng trời xanh của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat q2.q2_cloud; crop vuông 1:1 cả chiều cao quanh tháp mây chính; ghi đủ nguồn vì same_as không mang crop riêng."
     },
     "arrange.arrange_river": {
@@ -325,7 +330,7 @@
       "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (sông đổ ra biển ở giữa) từ ảnh của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat learn.explore.explore_water; ghi đủ nguồn vì same_as không mang crop riêng."
     },
     "q5.q5_drops": {
-      "same_as": "tray.tray_dew_grass",
+      "same_as": "arrange.tray_dew_grass",
       "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc",
       "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
     },

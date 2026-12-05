@@ -111,8 +111,20 @@
       "same_as": "learn.explore.explore_consumers"
     },
     "tray.tray_grass": {
-      "same_as": "tray.tray_grass",
-      "lesson": "dai-duong/sinh-vat-phu-du"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flocking_Back_to_the_Hills_of_Cronan_Ranch_(41210199325).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Flocking_Back_to_the_Hills_of_Cronan_Ranch_%2841210199325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Thick green grass in the sun",
+      "author": "blmcalifornia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Flocking_Back_to_the_Hills_of_Cronan_Ranch_(41210199325).jpg",
+      "crop": {
+        "left": 0.1678,
+        "top": 0,
+        "width": 0.6645,
+        "height": 1
+      },
+      "note": "BLM California (PD), Cronan Ranch: cỏ xanh dày trên đồi dưới nắng, chụp sát mặt cỏ; crop bỏ đàn cừu, người ở xa. Crop vuông."
     },
     "tray.tray_lily": {
       "source": "Wikimedia Commons",
@@ -216,8 +228,7 @@
       "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
     },
     "q2": {
-      "same_as": "tray.tray_grass",
-      "lesson": "dai-duong/sinh-vat-phu-du"
+      "same_as": "tray.tray_grass"
     },
     "q2.q2_producer": {
       "same_as": "learn.explore.explore_producers"

@@ -317,7 +317,7 @@ label.vi: Núi tuyết
 group: tray_bounce
 feedback.en: Snow is bright in sun. What about at night?
 feedback.vi: Tuyết sáng dưới nắng. Còn ban đêm thì sao?
-image.brief: [ảnh] Một đỉnh núi phủ tuyết trắng sáng loá dưới nắng, trời xanh đậm, chụp xa; không người, không cáp treo, không chữ. Thẻ vuông 1:1. Hình câu q6 dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): snowy mountain peak bright sunshine blue sky
+image.brief: [ảnh] Một đỉnh núi phủ tuyết trắng sáng loá dưới nắng, trời xanh đậm, chụp xa; không người, không cáp treo, không chữ. Thẻ vuông 1:1. Hình câu q6 dùng lại (hai chỗ trong bài); *Nước đổi dạng* bài 7 thẻ Chơi `arrange_icy_peak` dùng lại (SK-117 lô 2, cắt bỏ người leo núi). Từ khoá tìm ảnh (EN): snowy mountain peak bright sunshine blue sky
 image.alt.en: A snowy mountain peak shining in the sun
 image.alt.vi: Đỉnh núi tuyết sáng loá dưới nắng
 
@@ -379,7 +379,7 @@ feedback.en: A lake only shines when light falls on it.
 feedback.vi: Mặt hồ chỉ sáng khi có ánh sáng chiếu vào.
 label.en: a still lake
 label.vi: mặt hồ phẳng lặng
-image.brief: Dùng lại hình `tray_still_lake` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): still lake reflection mirror calm
+image.brief: Dùng lại hình `q1_water` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (trước SK-117 khoá `tray_still_lake`). Từ khoá tìm ảnh (EN): still lake reflection mirror calm
 image.alt.en: A still lake like a mirror
 image.alt.vi: Mặt hồ phẳng lặng như gương
 

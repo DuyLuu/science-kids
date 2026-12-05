@@ -48,7 +48,7 @@ recall_from.kind: lesson
 recall_from.lesson: bao-ve-thien-nhien/luoi-thuc-an
 prompt.en: Which one is a producer?
 prompt.vi: Sinh vật nào là sinh vật sản xuất?
-image.brief: Dùng lại hình `tray_grass` ở bài `dai-duong/sinh-vat-phu-du`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
+image.brief: Dùng lại hình `tray_grass` ở bài `bao-ve-thien-nhien/luoi-thuc-an`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
 image.alt.en: Thick green grass in the sun
 image.alt.vi: Cỏ xanh mọc dày dưới nắng
 hint.en: Which one needs only sunlight, water and air?
@@ -410,7 +410,7 @@ feedback.en: More rabbits means more mouths eating the grass.
 feedback.vi: Nhiều thỏ hơn là nhiều miệng ăn cỏ hơn.
 label.en: The grass grows thicker
 label.vi: Cỏ mọc dày hơn
-image.brief: Dùng lại hình `tray_grass` ở bài `dai-duong/sinh-vat-phu-du`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
+image.brief: Dùng lại hình `tray_grass` ở bài `bao-ve-thien-nhien/luoi-thuc-an`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
 image.alt.en: Thick green grass in the sun
 image.alt.vi: Cỏ xanh mọc dày dưới nắng
 
@@ -589,7 +589,7 @@ image.alt.vi: Một bầy sói xám đi trên tuyết
   - Câu q4, ba thẻ dọc khoảng 0,72:1 cùng cành hồng: nhiều rệp; bọ rùa tới; ít rệp, lá non và nụ.
   - **Không mũi tên, không chữ, không số.** Thỏ tuyết trắng, linh miêu nâu xám có chỏm lông tai đen để bé nhận ra.
 - **Ảnh mới cần tìm (tám):** ô Học `explore_hunt` (linh miêu trên tuyết), `explore_numbers` (thỏ tuyết lông trắng), `explore_balance` (sói xám Yellowstone), `explore_small` (bọ rùa ăn rệp); lựa chọn `q3_bare` (đất bị thỏ gặm trụi có hang), `q2_eagle` (đại bàng vàng lượn, cũng là từ `predator`); thẻ `wolf_card` (bầy sói).
-- **Ảnh mượn:** `tray_lily`, `tray_caterpillar`, `tray_heron`, `explore_producers`, `explore_consumers`, `explore_recall`, `q4_zebra`, `q6` (bài 1, cáo đỏ); `tray_grass` (*Sinh vật phù du*); `explore_humpback` (*Cá voi và rùa biển đi xa*); `explore_vibration` (#13/1); `explore_fewer` (*Ong bướm giúp hoa*).
+- **Ảnh mượn:** `tray_lily`, `tray_caterpillar`, `tray_heron`, `explore_producers`, `explore_consumers`, `explore_recall`, `q4_zebra`, `q6` (bài 1, cáo đỏ), `tray_grass` (bài 1, gốc chuyển từ *Sinh vật phù du* ở SK-117); `explore_humpback` (*Cá voi và rùa biển đi xa*); `explore_vibration` (#13/1); `explore_fewer` (*Ong bướm giúp hoa*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_numbers` ba (ô Học, thẻ từ q1, từ prey); `explore_balance` ba (ô Học, hình câu q5, từ balance); `explore_hunt` hai (ô Học, thẻ từ q1); `explore_small` hai (ô Học, hình câu q1 ẩn); `q2_eagle` hai (lựa chọn q2, từ predator); `tray_grass` (mượn) hai (hình câu w1 ẩn, lựa chọn q3); `arrange_many_hares` hai (thẻ Chơi, từ hare).
 - **Đúng khoa học, giọng:** linh miêu đúng loài Canada (Lynx canadensis), thỏ đúng thỏ tuyết (Lepus americanus) lông trắng mùa đông; không ảnh con mồi bị bắt.
 - **Màu:** Học: Con săn mồi và con mồi `do_son`, Lên rồi xuống `vang_hoe`, Cân bằng `gi_dong`, Thợ săn tí hon `cham`.

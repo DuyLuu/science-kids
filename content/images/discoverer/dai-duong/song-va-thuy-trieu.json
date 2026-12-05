@@ -55,82 +55,37 @@
       "title": "A child and a grown-up on the beach",
       "note": "SK-066 (designer 23/11): giấy cắt style E: người lớn (áo gỉ đồng) và bạn nhỏ (áo đỏ son) nắm tay đứng trên cát khô nhìn ra biển có sóng nhỏ, vẽ từ phía sau, không nét mặt, không ai dưới nước, không Mặt Trời trong khung."
     },
-    "tray.tray_breaking_wave": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "7583a258-b66f-4f7c-82b7-a658925d2aa6",
-      "source_url": "https://www.flickr.com/photos/17228441@N00/2551854931",
-      "file_url": "https://live.staticflickr.com/3108/2551854931_d42dfb56df_b.jpg",
-      "title": "Curling waves",
-      "author": "Killian77",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "SK-066 (designer 23/11): những con sóng cuộn và vỡ bọt trắng gần bờ, chụp ngang; không người lướt sóng, không thuyền, chữ."
-    },
-    "tray.tray_waterfall": {
-      "source": "Openverse/StockSnap",
-      "openverse_id": "a5965540-a4c2-4f15-b448-38cf87385967",
-      "source_url": "https://stocksnap.io/photo/waterfall-forest-I9KYDCMQK0",
-      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/I9KYDCMQK0.jpg",
-      "title": "Waterfall Forest",
-      "author": "Bonnie Moreland",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-066 (designer 23/11): thác nước đổ qua vách đá giữa rừng xanh, CC0 (StockSnap); không người, cầu, biển chỉ dẫn, chữ."
-    },
-    "tray.tray_high_tide": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hopewell,_NB,_Canada_-_panoramio.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hopewell%2C_NB%2C_Canada_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Hopewell, NB, Canada - panoramio",
-      "author": "rokker",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.12,
-        "top": 0.0,
-        "width": 0.6,
-        "height": 1.0
+    "arrange.arrange_low": {
+      "own": {
+        "file": "content/images/own/dai-duong/song-va-thuy-trieu.arrange.arrange_low.jpg",
+        "method": "drawn"
       },
-      "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 13): Hopewell Rocks, vịnh Fundy (Ca-na-đa) lúc triều lên, mùa hè: nước biển nâu đỏ dâng bao quanh chân các cột đá có cây, không còn bãi; cắt bỏ lan can gỗ ở góc phải dưới. Cùng nơi, cùng mùa với tray_low_tide, chỉ khác mực nước."
+      "title": "The beach with the sea far out",
+      "note": "SK-117 lô 1 (designer 05/12): triều xuống: mép nước lùi xa nhất, lớp cát ướt sẫm dọc bãi, ba vũng nước. giấy cắt style E, cùng cảnh explore_tide (bãi cát nhìn ngang, tảng đá có cây nhỏ làm mốc, hàng cây trên bờ), dựng lại vuông 1024 từ cùng bộ mảnh bằng design/illustrations/dai-duong/sk117.mjs; không chữ, số, mũi tên, người, Mặt Trăng, Mặt Trời."
     },
-    "tray.tray_low_rocks": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "40f49549-cbda-4bf0-a7eb-f2c09aef4dbe",
-      "source_url": "https://www.flickr.com/photos/38869431@N00/155631429",
-      "file_url": "https://live.staticflickr.com/66/155631429_226f6fe493_b.jpg",
-      "title": "Overlooking the bay (low tide)",
-      "author": "juhansonin",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "SK-066 (designer 23/11): bãi đá phủ rong lộ ra lúc triều xuống, vũng nước giữa đá, mép biển ở xa; khác chỗ với cặp Hopewell Rocks; không người, không chữ."
+    "arrange.arrange_coming_in": {
+      "own": {
+        "file": "content/images/own/dai-duong/song-va-thuy-trieu.arrange.arrange_coming_in.jpg",
+        "method": "drawn"
+      },
+      "title": "Small waves running up onto dry sand",
+      "note": "SK-117 lô 1 (designer 05/12): nước dâng dần: mép nước lưng chừng bãi, cát khô nhạt xuống tận mép nước, hai lưỡi sóng viền bọt trắng; không cát ướt, không vũng. giấy cắt style E, cùng cảnh explore_tide (bãi cát nhìn ngang, tảng đá có cây nhỏ làm mốc, hàng cây trên bờ), dựng lại vuông 1024 từ cùng bộ mảnh bằng design/illustrations/dai-duong/sk117.mjs; không chữ, số, mũi tên, người, Mặt Trăng, Mặt Trời."
     },
-    "tray.tray_whitecaps": {
-      "same_as": "learn.explore.explore_wind"
+    "arrange.arrange_high": {
+      "own": {
+        "file": "content/images/own/dai-duong/song-va-thuy-trieu.arrange.arrange_high.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea right up to the rock",
+      "note": "SK-117 lô 1 (designer 05/12): triều lên: nước dâng tới chân tảng đá, giấy nước trong mờ phủ bãi. giấy cắt style E, cùng cảnh explore_tide (bãi cát nhìn ngang, tảng đá có cây nhỏ làm mốc, hàng cây trên bờ), dựng lại vuông 1024 từ cùng bộ mảnh bằng design/illustrations/dai-duong/sk117.mjs; không chữ, số, mũi tên, người, Mặt Trăng, Mặt Trời."
     },
-    "tray.tray_stream": {
-      "same_as": "tray_stream",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
-    },
-    "tray.tray_low_tide": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide%2C_Hopewell_Rocks%2C_Hopewell_Cape%2C_New_Brunswick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks, Hopewell Cape, New Brunswick",
-      "author": "Z3lvs",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 13): Hopewell Rocks, vịnh Fundy lúc triều xuống, mùa hè: các cột đá có cây đứng trên đáy biển lộ ra, gờ đá phủ rong, mép nước lùi ra xa; cùng nơi, cùng mùa với tray_high_tide; không người, không chữ."
-    },
-    "tray.tray_high_shore": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "ddc3c6aa-b893-4042-8101-2d517d507549",
-      "source_url": "https://www.flickr.com/photos/22979102@N04/38087600862",
-      "file_url": "https://live.staticflickr.com/4487/38087600862_b7409a4189_b.jpg",
-      "title": "Dennis Beach, NB at high tide",
-      "author": "James P. Mann",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "SK-066 (designer 23/11): James P. Mann: bãi Dennis (New Brunswick, Ca-na-đa) lúc triều lên, sóng nhỏ lên sát chân bờ rong và đá, không còn bãi cát khô; không người, nhà, thuyền, chữ. (Ảnh Nai Harn chọn lúc đầu: trang Flickr gốc đã mất (404), không kiểm được giấy phép, đã bỏ.)"
+    "arrange.arrange_going_out": {
+      "own": {
+        "file": "content/images/own/dai-duong/song-va-thuy-trieu.arrange.arrange_going_out.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea halfway out, with wet sand above it",
+      "note": "SK-117 lô 1 (designer 05/12): nước rút dần: mép nước lưng chừng bãi (ngang thẻ nước dâng dần), phía trên là lớp cát ướt sẫm tới đường triều cao, hai vũng nước; cát khô chỉ còn sát hàng cây. giấy cắt style E, cùng cảnh explore_tide (bãi cát nhìn ngang, tảng đá có cây nhỏ làm mốc, hàng cây trên bờ), dựng lại vuông 1024 từ cùng bộ mảnh bằng design/illustrations/dai-duong/sk117.mjs; không chữ, số, mũi tên, người, Mặt Trăng, Mặt Trời."
     },
     "q1": {
       "same_as": "q3_waves",
@@ -164,10 +119,25 @@
       "same_as": "learn.explore.explore_moving"
     },
     "q2.q2_wave": {
-      "same_as": "tray.tray_breaking_wave"
+      "source": "Openverse/Flickr",
+      "openverse_id": "7583a258-b66f-4f7c-82b7-a658925d2aa6",
+      "source_url": "https://www.flickr.com/photos/17228441@N00/2551854931",
+      "file_url": "https://live.staticflickr.com/3108/2551854931_d42dfb56df_b.jpg",
+      "title": "Curling waves",
+      "author": "Killian77",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): những con sóng cuộn và vỡ bọt trắng gần bờ, chụp ngang; không người lướt sóng, không thuyền, chữ."
     },
     "q2.q2_tide": {
-      "same_as": "tray.tray_low_tide"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide%2C_Hopewell_Rocks%2C_Hopewell_Cape%2C_New_Brunswick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks, Hopewell Cape, New Brunswick",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 13): Hopewell Rocks, vịnh Fundy lúc triều xuống, mùa hè: các cột đá có cây đứng trên đáy biển lộ ra, gờ đá phủ rong, mép nước lùi ra xa; cùng nơi, cùng mùa với tray_high_tide; không người, không chữ."
     },
     "q2.q2_wind": {
       "same_as": "q3_wind",
@@ -178,16 +148,32 @@
       "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
     },
     "q3.q3_wave": {
-      "same_as": "tray.tray_breaking_wave"
+      "same_as": "q2.q2_wave"
     },
     "q3.q3_low_rocks": {
-      "same_as": "tray.tray_low_rocks"
+      "source": "Openverse/Flickr",
+      "openverse_id": "40f49549-cbda-4bf0-a7eb-f2c09aef4dbe",
+      "source_url": "https://www.flickr.com/photos/38869431@N00/155631429",
+      "file_url": "https://live.staticflickr.com/66/155631429_226f6fe493_b.jpg",
+      "title": "Overlooking the bay (low tide)",
+      "author": "juhansonin",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): bãi đá phủ rong lộ ra lúc triều xuống, vũng nước giữa đá, mép biển ở xa; khác chỗ với cặp Hopewell Rocks; không người, không chữ."
     },
     "q3.q3_whitecaps": {
       "same_as": "learn.explore.explore_wind"
     },
     "q3.q3_waterfall": {
-      "same_as": "tray.tray_waterfall"
+      "source": "Openverse/StockSnap",
+      "openverse_id": "a5965540-a4c2-4f15-b448-38cf87385967",
+      "source_url": "https://stocksnap.io/photo/waterfall-forest-I9KYDCMQK0",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/I9KYDCMQK0.jpg",
+      "title": "Waterfall Forest",
+      "author": "Bonnie Moreland",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-066 (designer 23/11): thác nước đổ qua vách đá giữa rừng xanh, CC0 (StockSnap); không người, cầu, biển chỉ dẫn, chữ."
     },
     "q4": {
       "same_as": "q3_wind",
@@ -223,17 +209,30 @@
       "same_as": "learn.explore.explore_moving"
     },
     "q5.q5_high": {
-      "same_as": "tray.tray_high_tide"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hopewell,_NB,_Canada_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hopewell%2C_NB%2C_Canada_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hopewell, NB, Canada - panoramio",
+      "author": "rokker",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 13): Hopewell Rocks, vịnh Fundy (Ca-na-đa) lúc triều lên, mùa hè: nước biển nâu đỏ dâng bao quanh chân các cột đá có cây, không còn bãi; cắt bỏ lan can gỗ ở góc phải dưới. Cùng nơi, cùng mùa với tray_low_tide, chỉ khác mực nước."
     },
     "q5.q5_low": {
-      "same_as": "tray.tray_low_tide"
+      "same_as": "q2.q2_tide"
     },
     "q5.q5_storm": {
       "same_as": "q3_waves",
       "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
     },
     "q6": {
-      "same_as": "tray.tray_high_tide"
+      "same_as": "q5.q5_high"
     },
     "vocab.wave": {
       "same_as": "learn.explore.explore_wind"
@@ -243,10 +242,10 @@
       "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
     },
     "vocab.high_tide": {
-      "same_as": "tray.tray_high_tide"
+      "same_as": "q5.q5_high"
     },
     "vocab.low_tide": {
-      "same_as": "tray.tray_low_tide"
+      "same_as": "q2.q2_tide"
     },
     "vocab.wind": {
       "same_as": "q3_wind",

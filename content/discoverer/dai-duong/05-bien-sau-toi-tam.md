@@ -192,7 +192,7 @@ label.vi: Lạnh và đè nặng
 color: gi_dong
 sentence.en: Deep down, the water is very cold and presses hard.
 sentence.vi: Dưới biển sâu, nước rất lạnh và đè rất nặng.
-image.brief: [ảnh] Một con bạch tuộc biển sâu thân mềm, màu nhạt, có hai vây như đôi tai trên đầu (Grimpoteuthis), lơ lửng sát đáy bùn trong làn nước tối, chụp tại chỗ dưới biển; ảnh NOAA phạm vi công cộng, đọc dòng credit ở trang gốc (loại ảnh đối tác như Schmidt Ocean Institute, MBARI); cắt bỏ dải chữ, giờ, toạ độ và hai chấm laser đỏ; cánh tay máy, đèn tàu không ở giữa hình; không chữ. Món kệ `tray_dumbo` dùng lại; bài 7 lựa chọn `q3_dumbo` dùng lại. Thẻ thưởng `dumbo_octopus_card` là ảnh khác, cùng loài vật. Từ khoá tìm ảnh (EN): dumbo octopus deep sea NOAA
+image.brief: [ảnh] Một con bạch tuộc biển sâu thân mềm, màu nhạt, có hai vây như đôi tai trên đầu (Grimpoteuthis), lơ lửng sát đáy bùn trong làn nước tối, chụp tại chỗ dưới biển; ảnh NOAA phạm vi công cộng, đọc dòng credit ở trang gốc (loại ảnh đối tác như Schmidt Ocean Institute, MBARI); cắt bỏ dải chữ, giờ, toạ độ và hai chấm laser đỏ; cánh tay máy, đèn tàu không ở giữa hình; không chữ. Bài 7 lựa chọn `q3_dumbo` dùng lại. Thẻ thưởng `dumbo_octopus_card` là ảnh khác, cùng loài vật. Từ khoá tìm ảnh (EN): dumbo octopus deep sea NOAA
 image.alt.en: A soft, pale octopus with fins like ears
 image.alt.vi: Con bạch tuộc mềm, màu nhạt, có vây như đôi tai
 examples.1.en: almost as cold as a fridge
@@ -222,7 +222,7 @@ examples.3.vi: có loài mực và loài sứa cũng phát sáng
 examples.4.en: flashes help them find each other
 examples.4.vi: những chớp sáng giúp chúng tìm thấy nhau
 > Không dùng "bioluminescence", "phát quang sinh học" (luật chung 4). Ví dụ hai nói cá nhỏ bơi lại gần, không tả cảnh ăn (luật chung 10).
-> Đổi sang giấy cắt 23/11 (SK-066, tester vòng 1 lỗi 3): ảnh sứa chụp thật chỉ còn khoảng hai trăm hai mươi bảy nhân hai trăm sáu mươi bảy điểm ảnh, quá mờ ở ô Học. Ảnh đó nay là nguồn của món kệ `tray_glow_jelly` (thẻ nhỏ); lựa chọn `q3_jelly`, thẻ `q4_black` dùng lại `tray_glow_jelly`. Con cá trong hình vẽ giống cá rìu (đốm sáng dọc bụng), con sứa giống ảnh sứa thật, để bé nhận ra hai con vật ở kệ và câu q3.
+> Đổi sang giấy cắt 23/11 (SK-066, tester vòng 1 lỗi 3): ảnh sứa chụp thật chỉ còn khoảng hai trăm hai mươi bảy nhân hai trăm sáu mươi bảy điểm ảnh, quá mờ ở ô Học. Ảnh đó nay là nguồn của lựa chọn `q3_jelly` (thẻ nhỏ; trước SK-117 là món kệ `tray_glow_jelly`); thẻ `q4_black` dùng lại. Con cá trong hình vẽ giống cá rìu (đốm sáng dọc bụng), con sứa giống ảnh sứa thật, để bé nhận ra hai con vật ở thẻ Chơi và câu q3.
 > [CẦN KIỂM] Đốm sáng trên đầu cá lồng đèn (con cái) dụ cá nhỏ lại gần; nhiều con vật biển sâu dùng chớp sáng để nhận ra bạn cùng loài.
 
 #### group explore_no_plants
@@ -253,124 +253,67 @@ term_keys: deep_sea, sunlight, glow
 
 ## Chơi
 
-> "Lấp đầy biển sâu": kệ tám ảnh chụp, khay ba chỗ. Ba nhóm `required` theo ba ý của bài: Tự phát sáng (ý ba), Thân mềm, nước lạnh (ý hai), Thức ăn từ trên xuống (ô Không có cây). Một nhóm `limit` "Cần ánh nắng" có ba bẫy: rong biển cao, thảm cỏ biển, rạn san hô (bé phải dùng ý một để loại). Đây là cách sửa `plants_grow_in_deep_sea` bằng tay.
-> Cả kệ là ảnh chụp.
+> SK-117 lô 1 (content-editor 05/12, nháp AI): khay cũ `build_tray` đổi sang `arrange_board` `stack` "Ai sống ở tầng nào?". Ba tầng nước từ trên xuống trên nền giấy cắt (sáng có nắng · xanh thẫm mờ · tối, đáy bùn), không nhãn tầng, không ô mốc, ba thẻ ảnh chụp bé đặt: rong biển cao (tầng sáng), cá rìu phát sáng (tầng mờ tối), hải sâm (đáy tối). Bậc 2 theo lộ trình `_topic.md`.
+> Trò chơi dùng ngay ý chính một (nắng chỉ ở lớp trên, rong cần nắng: sửa `plants_grow_in_deep_sea` bằng tay), ý ba (con vật tự phát sáng ở chỗ tối) và ô Không có cây (hải sâm ở đáy, ăn thức ăn rơi xuống).
+> Lệch Bảng rà: tầng là sinh vật (thẻ), không phải màu nước. Kiểm trùng Quiz: câu q4 xếp ba ảnh **màu nước** từ trên xuống; Chơi đặt **sinh vật** vào tầng của nó trên nền đã có sẵn màu nước, nên bé không xếp lại q4 mà dùng nó. Vẫn chồng một phần ý (trên sáng, dưới tối), ghi cho PM.
+> Bỏ khay cũ: ảnh gốc `tray_glow_jelly` chuyển sang lựa chọn `q3_jelly` (thẻ `q4_black` trỏ theo); ảnh gốc `tray_snow` chuyển sang hình câu q5; `tray_seagrass`, `tray_reef`, `tray_dumbo` là "Dùng lại hình", bỏ không ảnh hưởng gốc. Ý "cần nắng thì không sống dưới sâu" (nhóm `limit` cũ) nay là thẻ rong ở tầng sáng; ý "thân mềm, nước lạnh" đã ở ô Học và thẻ thưởng.
+> Nền giấy cắt (hình mới); ba thẻ ảnh chụp (một kiểu cho thẻ), không ảnh mới.
 
-### tray
-id: 9dca319a-730c-4def-b83b-570ee0e7705a
-type: build_tray
+### arrange
+id: 358cdec9-e0c3-4b96-87e2-932f2efdc938
+type: arrange_board
 version: 1
-prompt.en: Find three things in the deep sea
-prompt.vi: Tìm ba thứ có ở biển sâu
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Light, soft bodies and falling food. Find one of each!
-messages.start.vi: Ánh sáng, thân mềm và thức ăn rơi xuống. Em tìm mỗi thứ một nhé!
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! That is the dark, cold deep sea.
-messages.balanced.vi: Tuyệt! Đúng là biển sâu tối và lạnh.
-messages.has_limited.en: That needs sunlight. It cannot live down here.
-messages.has_limited.vi: Thứ đó cần ánh nắng. Nó không sống được dưới sâu.
-messages.missing.tray_glow_group.en: You still need an animal that makes light.
-messages.missing.tray_glow_group.vi: Em còn thiếu một con vật tự phát sáng.
-messages.missing.tray_soft_group.en: You still need a soft animal of the cold deep.
-messages.missing.tray_soft_group.vi: Em còn thiếu một con vật thân mềm của biển sâu lạnh giá.
-messages.missing.tray_falling_group.en: You still need food falling from above.
-messages.missing.tray_falling_group.vi: Em còn thiếu thức ăn từ trên rơi xuống.
+layout: stack
+prompt.en: Who lives in each layer of the sea?
+prompt.vi: Ai sống ở mỗi tầng của biển?
+background_image.brief: [hình vẽ] Nền giấy cắt style E, khung 5:6: mặt cắt một cột nước biển, ba tầng cao bằng nhau. Trên cùng là dải mặt nước có sóng giấy, tầng một màu gỉ đồng sáng có ba bốn dải giấy mảnh vàng hoe chiếu thẳng xuống; tầng hai màu xanh lam thẫm, chỉ một dải vàng hoe ngắn lọt xuống rồi tắt; tầng ba màu chàm sẫm gần đen, đáy là một dải bùn nâu đất phẳng, vài chấm trắng li ti đang rơi. Màu và cách cắt theo hình `explore_light` (designer có thể dùng lại bộ mảnh), nhưng **không con vật, không rong, không chấm sáng của con vật** (để không lộ đáp án). Không chữ, không số, không mũi tên, không thang đo, không tàu, không người.
+background_image.alt.en: The sea in three layers, from bright to dark
+background_image.alt.vi: Biển chia ba tầng, từ sáng tới tối
+messages.start.en: Put each card in its layer, top to bottom.
+messages.start.vi: Em đặt mỗi thẻ vào đúng tầng, từ trên xuống dưới.
+messages.done.en: Great! Plants stay near the light. Glowing animals live deeper.
+messages.done.vi: Tuyệt! Rong ở gần ánh nắng. Con vật phát sáng sống sâu hơn.
+> `prompt` tám từ; `start` chín từ; `done` mười từ (hai câu). Chữ mới, **cần clip** EN và VI (`prompt`, `done`, nền `alt`, ba nhãn thẻ, ba `feedback`; `start` trùng chữ bài *Ánh sáng đi theo đường thẳng*, dùng lại clip nếu khớp từng chữ).
 
-#### group tray_glow_group
-label.en: Makes its own light
-label.vi: Tự phát sáng
-color: vang_hoe
-role: required
+#### slot arrange_s1
+answer: tray_kelp
 
-#### group tray_soft_group
-label.en: Soft body, cold water
-label.vi: Thân mềm, nước lạnh
-color: cham
-role: required
+#### slot arrange_s2
+answer: tray_hatchetfish
 
-#### group tray_falling_group
-label.en: Food from above
-label.vi: Thức ăn từ trên xuống
-color: nau_dat
-role: required
+#### slot arrange_s3
+answer: tray_sea_cucumber
 
-#### group tray_sunlight_group
-label.en: Needs sunlight
-label.vi: Cần ánh nắng
-color: gi_dong
-role: limit
-
-#### item tray_kelp
+#### card tray_kelp
 label.en: Tall seaweed
 label.vi: Rong biển cao
-group: tray_sunlight_group
+feedback.en: Seaweed needs sunlight. Where is the sunlight?
+feedback.vi: Rong biển cần ánh nắng. Nắng ở đâu nhỉ?
 image.brief: [ảnh] Một rừng rong biển cao (tảo bẹ) mọc từ đáy lên gần mặt nước, nắng chiếu xuyên qua thành tia, chụp dưới nước; ảnh NOAA (khu bảo tồn biển) phạm vi công cộng hay CC BY; không người lặn, không chữ. Lựa chọn câu q1, hình câu hỏi q6, từ `seaweed` dùng lại. Từ khoá tìm ảnh (EN): kelp forest sunlight underwater NOAA
 image.alt.en: Tall seaweed swaying in the sea
 image.alt.vi: Rong biển cao đung đưa trong nước
 
-#### item tray_hatchetfish
-label.en: Glowing hatchetfish
+#### card tray_hatchetfish
+label.en: Glowing fish
 label.vi: Cá rìu phát sáng
-group: tray_glow_group
+feedback.en: It makes its own light. Is it bright there?
+feedback.vi: Nó tự phát sáng. Chỗ nó sống có sáng không?
 image.brief: [ảnh] Một con cá rìu biển sâu (hatchetfish) phát ánh sáng xanh ở bụng trong nước tối; ánh sáng là của chính con cá. Nguồn Commons `Hatchetfish_bioluminescence.jpg` (HulloThere, CC BY 4.0); ảnh hơi mờ. Lựa chọn câu q3, từ `hatchetfish` dùng lại. Từ khoá tìm ảnh (EN): hatchetfish bioluminescence
 image.alt.en: A small fish glowing blue in the dark
 image.alt.vi: Con cá nhỏ phát sáng xanh trong bóng tối
 > Thay cá lồng đèn (SK-066, 23/11): không có ảnh hợp lệ nào chụp cá lồng đèn còn sống có đốm sáng. Cá lồng đèn vẫn được nhắc bằng chữ ở ví dụ một ô Phát sáng, không cần hình.
 > [CẦN KIỂM] Cá rìu biển sâu (họ Sternoptychidae) sống ở vùng nước sâu, tối, khoảng hai trăm tới một nghìn mét; dọc bụng có các đốm tự phát ánh xanh, giúp nó lẫn vào ánh sáng mờ từ trên chiếu xuống nên con săn mồi bên dưới khó thấy. Chữ cho trẻ chỉ nói "phát sáng", không nói nó phát sáng để làm gì (ý ba nói "tìm mồi", không đúng với cá rìu). Tên "cá rìu" ở cửa hàng cá cảnh là một họ cá nước ngọt khác; ở bài này tên luôn đi cùng "phát sáng" hay "biển sâu".
 
-#### item tray_seagrass
-label.en: Seagrass meadow
-label.vi: Thảm cỏ biển
-group: tray_sunlight_group
-image.brief: Dùng lại hình `tray_seagrass` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): seagrass meadow shallow water sunlight
-image.alt.en: Green seagrass in bright, shallow water
-image.alt.vi: Cỏ biển xanh trong làn nước nông, sáng
-
-#### item tray_dumbo
-label.en: Soft, pale octopus
-label.vi: Bạch tuộc mềm, màu nhạt
-group: tray_soft_group
-image.brief: Dùng lại hình `explore_cold`. Từ khoá tìm ảnh (EN): dumbo octopus deep sea NOAA
-image.alt.en: A soft, pale octopus with fins like ears
-image.alt.vi: Con bạch tuộc mềm, màu nhạt, có vây như đôi tai
-
-#### item tray_snow
-label.en: Tiny bits sinking like snow
-label.vi: Mẩu tí hon chìm như tuyết
-group: tray_falling_group
-image.brief: [ảnh] "Tuyết biển": vô số đốm trắng nhỏ lơ lửng trong làn nước, chụp dưới biển bằng đèn tàu; ảnh NOAA phạm vi công cộng; không thấy tàu, tay máy, chấm laser, dải chữ; không con vật lớn ở giữa hình. Designer 23/11 chọn ảnh NOAA "Marine snow" nước xanh sáng (không tối như brief đầu), `alt` tả đúng ảnh đó. Hình câu hỏi q5 dùng lại. Từ khoá tìm ảnh (EN): marine snow deep sea NOAA
-image.alt.en: Tiny white bits floating in blue water
-image.alt.vi: Những mẩu trắng tí hon lơ lửng trong nước xanh
-> `alt` đổi 23/11 (tester vòng 1 lỗi 8): ảnh thật là nước xanh sáng, các vệt trắng không đọc ra "chìm xuống". Nhãn "sinking like snow" giữ (ý của ô Không có cây); nếu PM muốn nhãn khớp hình hơn thì tìm ảnh tuyết biển nền tối khác.
-
-#### item tray_reef
-label.en: Sunny coral reef
-label.vi: Rạn san hô đầy nắng
-group: tray_sunlight_group
-image.brief: Dùng lại hình `tray_reef_fish` ở bài `dai-duong/ran-san-ho`. Từ khoá tìm ảnh (EN): colorful reef fish around coral NOAA
-image.alt.en: Colourful fish around coral
-image.alt.vi: Những con cá nhiều màu quanh san hô
-> Đổi 23/11 (tester vòng 1 lỗi 4): trước trỏ `explore_reef` của Explorer (file PNG Commons bị chặn 429 khi tải); designer đã nối ảnh cá rạn của bài 4. Cùng đổi ở `q1_warm`, `q2_reef` bài này và `w1_reef` bài 7.
-
-#### item tray_glow_jelly
-label.en: Jellyfish glowing blue
-label.vi: Sứa phát sáng xanh
-group: tray_glow_group
-image.brief: [ảnh] Một con sứa nhỏ đang tự phát sáng xanh lam trong nước tối đen, ánh sáng phát ra từ chính thân con vật (không phải đèn tàu chiếu vào). Nguồn: NOAA Photo Library expl2285 (chuyến Lost City 2005, trang gốc ghi "a lone bioluminescent jellyfish"), phạm vi công cộng; Commons `Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg`. Ảnh nhỏ (khung video), chỉ dùng ở thẻ nhỏ: món kệ này, lựa chọn câu q3 `q3_jelly`, thẻ câu q4 `q4_black`. Không chữ, không chấm laser. Từ khoá tìm ảnh (EN): bioluminescent jellyfish glowing dark
-image.alt.en: A jellyfish glowing blue in the dark
-image.alt.vi: Con sứa phát sáng xanh trong bóng tối
-
-#### item tray_sea_cucumber
-label.en: Sea cucumber on deep mud
-label.vi: Hải sâm trên bùn biển sâu
-group: tray_soft_group
+#### card tray_sea_cucumber
+label.en: Sea cucumber
+label.vi: Hải sâm
+feedback.en: It lies on the mud. Where is the mud?
+feedback.vi: Nó nằm trên bùn. Bùn ở đâu nhỉ?
 image.brief: Dùng lại hình `tray_deep_mud` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): NOAA abyssal plain sea cucumber deep seafloor
 image.alt.en: A sea cucumber on flat, dark mud
 image.alt.vi: Hải sâm trên đáy bùn phẳng, tối
-> Lựa chọn đúng câu q5 dùng lại. Hải sâm vừa thân mềm (nhóm của món này) vừa ăn thức ăn rơi xuống; nhóm Thức ăn từ trên xuống chỉ có món `tray_snow`, nên bé vẫn phải chọn "tuyết biển".
+> Ba thẻ bé đặt, trong `arrange_card_count` Discoverer ba tới sáu. Nhãn thẻ EN dài nhất mười hai ký tự, VI dài nhất mười sáu. `feedback` dài nhất chín từ, hỏi cách nghĩ, không nói tầng nào. Thứ tự ô từ trên xuống (luật T2 của SK-080).
+> Ảnh `tray_deep_mud` dùng ba chỗ trong bài: ô Không có cây, thẻ này, lựa chọn `q5_sea_cucumber` (đủ giới hạn ba).
 
 ## Quiz
 
@@ -488,7 +431,7 @@ explanation_correct.en: Both animals make light inside their own bodies.
 explanation_correct.vi: Cả hai con vật đều tự tạo ra ánh sáng trong cơ thể.
 explanation_wrong.en: The hatchetfish and the jellyfish make their own light.
 explanation_wrong.vi: Cá rìu và con sứa tự phát ra ánh sáng.
-> DOK 2: phân loại "tự phát sáng" và "sáng nhờ ánh sáng khác chiếu vào". **Hai** đáp án đúng. Cá rìu là con vật mới bé chưa thấy ở ô Học (chỉ gặp ở kệ Chơi): bé áp dụng ý ba vào con vật đó. Con sứa là con vật của ô Phát sáng (hình vẽ ở ô Học, ảnh thật ở kệ Chơi `tray_glow_jelly`), không còn là con vật mới. Hai bẫy: Mặt Trăng (ôn câu w2), cá vảy bạc lấp lánh dưới nắng. Cả bốn ảnh chụp.
+> DOK 2: phân loại "tự phát sáng" và "sáng nhờ ánh sáng khác chiếu vào". **Hai** đáp án đúng. Cá rìu là con vật mới bé chưa thấy ở ô Học (chỉ gặp ở thẻ Chơi): bé áp dụng ý ba vào con vật đó. Con sứa là con vật của ô Phát sáng (hình vẽ ở ô Học, ảnh thật lần đầu ở câu này), không còn là con vật mới. Hai bẫy: Mặt Trăng (ôn câu w2), cá vảy bạc lấp lánh dưới nắng. Cả bốn ảnh chụp.
 > Đổi 23/11 (SK-066): cá lồng đèn và mực có chấm sáng không có ảnh hợp lệ, thay bằng cá rìu và con sứa.
 > `alt` hai lựa chọn đúng viết trung tính, không có chữ "glowing", "phát sáng" (tester vòng 1 lỗi 10: VoiceOver đọc thẳng đáp án). Không viết "deep sea" ở cả hai (thành dấu hiệu riêng của hai đáp án đúng); "dark" cũng có ở `alt` Mặt Trăng ("black sky") nên không riêng của đáp án đúng. Còn mở: hai ảnh đúng đều là vệt sáng xanh trên nền đen, bé có thể chọn theo màu nền; tester đề xuất đổi một đáp án đúng sang con vật phát sáng trông khác hẳn (ví dụ sóng phát sáng `explore_glow_sea` của bài 8). Chờ PM chốt.
 
@@ -514,10 +457,10 @@ image.alt.vi: Trăng tròn sáng trên nền trời đen
 correct: true
 label.en: deep sea jellyfish
 label.vi: sứa biển sâu
-image.brief: Dùng lại hình `tray_glow_jelly`. Từ khoá tìm ảnh (EN): bioluminescent jellyfish glowing dark
+image.brief: [ảnh] Một con sứa nhỏ đang tự phát sáng xanh lam trong nước tối đen, ánh sáng phát ra từ chính thân con vật (không phải đèn tàu chiếu vào). Nguồn: NOAA Photo Library expl2285 (chuyến Lost City 2005, trang gốc ghi "a lone bioluminescent jellyfish"), phạm vi công cộng; Commons `Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg`. Ảnh nhỏ (khung video), chỉ dùng ở thẻ nhỏ: lựa chọn này và thẻ câu q4 `q4_black`. Không chữ, không chấm laser. Gốc chuyển từ món kệ `tray_glow_jelly` (SK-117, 05/12): designer đổi khoá file chọn ảnh. Từ khoá tìm ảnh (EN): bioluminescent jellyfish glowing dark
 image.alt.en: A small jellyfish in dark water
 image.alt.vi: Con sứa nhỏ trong làn nước tối
-> [CẦN KIỂM] Con sứa trong ảnh `tray_glow_jelly` (NOAA, chuyến Lost City 2005, trang gốc ghi "a lone bioluminescent jellyfish") sống ở vùng nước sâu và tự phát sáng.
+> [CẦN KIỂM] Con sứa trong ảnh `q3_jelly` (NOAA, chuyến Lost City 2005, trang gốc ghi "a lone bioluminescent jellyfish") sống ở vùng nước sâu và tự phát sáng.
 
 #### option q3_silver_fish
 correct: false
@@ -525,7 +468,7 @@ feedback.en: Silver scales shine only when light falls on them.
 feedback.vi: Vảy bạc chỉ lấp lánh khi có ánh sáng chiếu vào.
 label.en: shiny silver fish
 label.vi: đàn cá vảy bạc lấp lánh
-image.brief: [ảnh] Đàn cá nhỏ vảy bạc bơi gần mặt nước, nắng chiếu vào làm vảy lấp lánh, chụp dưới nước; không lưới, không người, không chữ. Khác ảnh đàn cá `tray_fish_school` của bài 2 (ảnh này phải thấy rõ vảy lấp lánh vì nắng). Từ khoá tìm ảnh (EN): silver fish school sunlight underwater
+image.brief: [ảnh] Đàn cá nhỏ vảy bạc bơi gần mặt nước, nắng chiếu vào làm vảy lấp lánh, chụp dưới nước; không lưới, không người, không chữ. Khác ảnh đàn cá `q3_fish` của bài 2 (ảnh này phải thấy rõ vảy lấp lánh vì nắng). Từ khoá tìm ảnh (EN): silver fish school sunlight underwater
 image.alt.en: Silver fish flashing in the sunlight
 image.alt.vi: Đàn cá vảy bạc lấp lánh dưới nắng
 
@@ -552,7 +495,7 @@ explanation_wrong.vi: Trên cùng là nước xanh sáng, rồi xanh thẫm, r�
 #### item q4_black
 label.en: dark water with a glowing animal
 label.vi: nước tối có con vật phát sáng
-image.brief: Dùng lại hình `tray_glow_jelly`. Từ khoá tìm ảnh (EN): bioluminescent jellyfish glowing dark
+image.brief: Dùng lại hình `q3_jelly`. Từ khoá tìm ảnh (EN): bioluminescent jellyfish glowing dark
 image.alt.en: A jellyfish glowing blue in the dark
 image.alt.vi: Con sứa phát sáng xanh trong bóng tối
 
@@ -577,7 +520,7 @@ version: 1
 dok: 2
 prompt.en: Which animal eats food that falls from above?
 prompt.vi: Con vật nào ăn thức ăn từ trên rơi xuống?
-image.brief: Dùng lại hình `tray_snow`. Từ khoá tìm ảnh (EN): marine snow deep sea NOAA
+image.brief: [ảnh] "Tuyết biển": vô số đốm trắng nhỏ lơ lửng trong làn nước, chụp dưới biển bằng đèn tàu; ảnh NOAA phạm vi công cộng; không thấy tàu, tay máy, chấm laser, dải chữ; không con vật lớn ở giữa hình. Designer 23/11 chọn ảnh NOAA "Marine snow" nước xanh sáng (không tối như brief đầu), `alt` tả đúng ảnh đó. Gốc chuyển từ món kệ `tray_snow` (SK-117, 05/12): designer đổi khoá file chọn ảnh; thẻ `arrange_sinking` bài 8 dùng lại. Từ khoá tìm ảnh (EN): marine snow deep sea NOAA
 image.alt.en: Tiny white bits floating in blue water
 image.alt.vi: Những mẩu trắng tí hon lơ lửng trong nước xanh
 hint.en: Think which one lives where no plants grow.
@@ -696,7 +639,7 @@ example.vi: Cá rìu phát sáng màu xanh dọc phần bụng.
 image.brief: Dùng lại hình `tray_hatchetfish`. Từ khoá tìm ảnh (EN): hatchetfish bioluminescence
 image.alt.en: A small fish glowing blue in the dark
 image.alt.vi: Con cá nhỏ phát sáng xanh trong bóng tối
-> Thay từ `anglerfish` (23/11, SK-066): từ `extra` phải có hình con vật, mà cá lồng đèn không có ảnh hợp lệ. Giữ `id` cũ vì bài chưa phát hành. [CẦN KIỂM] như dòng `>` dưới món kệ `tray_hatchetfish` (đốm phát sáng dọc bụng).
+> Thay từ `anglerfish` (23/11, SK-066): từ `extra` phải có hình con vật, mà cá lồng đèn không có ảnh hợp lệ. Giữ `id` cũ vì bài chưa phát hành. [CẦN KIỂM] như dòng `>` dưới thẻ Chơi `tray_hatchetfish` (đốm phát sáng dọc bụng).
 
 ### seaweed
 id: e025b977-fb9c-4c6a-9691-19fe7c70a325
@@ -722,7 +665,7 @@ tag.en: Flapping in the deep
 tag.vi: Vẫy vây dưới biển sâu
 fact.en: It swims by flapping two fins, like ears.
 fact.vi: Nó bơi bằng cách vẫy hai chiếc vây trông như đôi tai.
-> Thay thẻ `anglerfish_card` (23/11, SK-066): không có ảnh hợp lệ chụp cá lồng đèn còn sống. Bé đã gặp con vật này ở ô Lạnh và đè nặng, món kệ `tray_dumbo`; thẻ cho bé tên gọi của nó. Key khác `octopus_card` của Explorer (bạch tuộc thường, đổi màu để ẩn nấp); "Em có biết?" không trùng ý. Giữ `id` cũ vì bài chưa phát hành.
+> Thay thẻ `anglerfish_card` (23/11, SK-066): không có ảnh hợp lệ chụp cá lồng đèn còn sống. Bé đã gặp con vật này ở ô Lạnh và đè nặng; thẻ cho bé tên gọi của nó. Key khác `octopus_card` của Explorer (bạch tuộc thường, đổi màu để ẩn nấp); "Em có biết?" không trùng ý. Giữ `id` cũ vì bài chưa phát hành.
 > [CẦN KIỂM] Bạch tuộc Dumbo (chi Grimpoteuthis) sống ở biển sâu, thường khoảng một nghìn tới bốn nghìn mét, có con gặp ở sâu hơn bảy nghìn mét; bơi chủ yếu bằng cách vẫy hai vây trên thân, giống đôi tai. Tên "Dumbo" lấy theo chú voi tai to trong phim hoạt hình; là tên thường gọi của loài vật, không phải nhãn hàng.
 image.brief: [ảnh] Bạch tuộc Dumbo còn sống bơi bằng hai vây trên đáy biển sâu, NOAA Okeanos Explorer, nguồn Commons `Mar22-1-hires.jpg` (phạm vi công cộng; ảnh cũ `Grimpoteuthis_bathynectes.jpg` chỉ còn 405 px sau khi cắt); con khác, dáng khác ảnh `explore_cold`. Cắt vuông quanh con vật, không chữ, không chấm laser. Từ khoá tìm ảnh (EN): dumbo octopus NOAA Okeanos hires
 image.alt.en: An octopus with two fins, swimming above the sea floor
@@ -731,28 +674,27 @@ image.alt.vi: Con bạch tuộc có hai chiếc vây đang bơi trên đáy bi�
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E mới (hai, SK-066):** `explore_light`, các lớp nước từ sáng tới tối, khung dọc. Đây là **mẫu thứ hai** gửi phiên chính xem trước khi vẽ hết (SK-066 mục E). Không chữ, không số, không mũi tên, không thang đo; nước càng sâu càng sẫm (gỉ đồng sáng tới chàm sẫm), như `_topic.md` Quy ước hình 4. `explore_glow` (thêm 23/11, tester vòng 1 lỗi 3): cá nhỏ có hàng đốm sáng dọc bụng và con sứa có đốm sáng trên nền chàm gần đen; từ `glow` dùng bản cắt riêng 4:3.
-- **Ảnh mới cần tìm (mười một):** `explore_far_below` (nắng nhạt dần trong nước xanh thẳm), `explore_cold` (bạch tuộc biển sâu thân mềm), `tray_glow_jelly` (sứa tự phát sáng, NOAA expl2285; trước 23/11 là ảnh của `explore_glow`), `tray_kelp` (rừng rong), `tray_hatchetfish` (cá rìu phát sáng, Commons `Hatchetfish_bioluminescence.jpg`), `tray_snow` (tuyết biển), `q3_silver_fish` (đàn cá vảy bạc lấp lánh), `q4_bright` (tia nắng dưới mặt biển), `q4_dim` (nước xanh thẫm tầng giữa), `q5_turtle` (rùa xanh gặm cỏ biển), `dumbo_octopus_card` (Commons `Grimpoteuthis_bathynectes.jpg`).
+- **Hình giấy cắt mới SK-117 (một):** nền Chơi `arrange.background_image` 5:6, ba tầng nước sáng, xanh thẫm, tối có đáy bùn; dùng bộ mảnh của `explore_light` nhưng bỏ hết con vật, rong và chấm sáng của con vật. Đã vẽ (designer 05/12, `sk117.mjs`, 854×1024): bốn tia nắng ở tầng trên, một tia ngắn tắt dần ở tầng giữa, tuyết biển li ti rơi trên đáy bùn ở tầng dưới; khớp brief.
+- **Ảnh mới cần tìm (mười một, đã chọn ở SK-066):** `explore_far_below` (nắng nhạt dần trong nước xanh thẳm), `explore_cold` (bạch tuộc biển sâu thân mềm), `q3_jelly` (sứa tự phát sáng, NOAA expl2285; trước 05/12 khoá `tray_glow_jelly`), `tray_kelp` (rừng rong), `tray_hatchetfish` (cá rìu phát sáng, Commons `Hatchetfish_bioluminescence.jpg`), `q5` (tuyết biển; trước 05/12 khoá `tray_snow`), `q3_silver_fish` (đàn cá vảy bạc lấp lánh), `q4_bright` (tia nắng dưới mặt biển), `q4_dim` (nước xanh thẫm tầng giữa), `q5_turtle` (rùa xanh gặm cỏ biển), `dumbo_octopus_card` (Commons `Grimpoteuthis_bathynectes.jpg`).
 - **Đổi khoá 23/11 (SK-066, không có ảnh hợp lệ cá lồng đèn sống, mực tự phát sáng):** `tray_anglerfish` → `tray_hatchetfish`; `q3_anglerfish` → `q3_hatchetfish`; `q3_squid` → `q3_jelly` (dùng lại `tray_glow_jelly`); từ `anglerfish` → `hatchetfish`; thẻ `anglerfish_card` → `dumbo_octopus_card`. Giấy cắt `explore_light` vẫn giữ chấm sáng cá lồng đèn ở lớp đáy (ví dụ một ô Phát sáng vẫn nhắc cá lồng đèn).
 - **Ảnh biển sâu từ khung video tàu lặn tự hành (ROV):** cắt bỏ dải chữ, giờ, toạ độ, hai chấm laser đỏ; tay máy, đèn tàu không ở giữa hình (`_topic.md` Quy ước hình 3). Loại ảnh đối tác của NOAA (Schmidt Ocean Institute, MBARI) trừ khi trang gốc ghi giấy phép nhận được.
-- **Ảnh "phát sáng":** phải là ánh sáng do con vật tự phát ra. Ảnh sứa sáng lên vì đèn tàu chiếu vào thì không dùng cho `tray_glow_jelly`, `tray_hatchetfish`.
-- **Dùng lại:** bài 1 `tray_shallows`, `tray_seagrass`, `tray_deep_mud` (món kệ, ô Không có cây, lựa chọn q5); bài 4 `tray_reef_fish` (món kệ `tray_reef`, lựa chọn q1 `q1_warm`, thẻ q2 `q2_reef`); Explorer *Nơi sống trên Trái Đất* bài 5 `ocean`, `q3_ice`, `explore_deep`, `tray_clownfish`; Explorer *Sông và hồ* `explore_river`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy`; Explorer *Ngày và đêm* `explore_owl`; *Hệ Mặt Trời* bài 2 `q1_moon`; *Mùa mưa bão* `tray_sunny_sea`.
-- **Một câu, một kệ, một kiểu hình:** cả kệ Chơi, mọi câu Khởi động và Quiz là ảnh chụp. Hình giấy cắt chỉ ở ô Học `explore_light`, `explore_glow` và thẻ từ `glow`.
+- **Ảnh "phát sáng":** phải là ánh sáng do con vật tự phát ra. Ảnh sứa sáng lên vì đèn tàu chiếu vào thì không dùng cho `q3_jelly`, `tray_hatchetfish`.
+- **Dùng lại:** bài 1 `tray_shallows`, `tray_deep_mud` (thẻ Chơi, ô Không có cây, lựa chọn q5); bài 4 `tray_reef_fish` (lựa chọn q1 `q1_warm`, thẻ q2 `q2_reef`); Explorer *Nơi sống trên Trái Đất* bài 5 `ocean`, `q3_ice`, `explore_deep`, `tray_clownfish`; Explorer *Sông và hồ* `explore_river`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy`; Explorer *Ngày và đêm* `explore_owl`; *Hệ Mặt Trời* bài 2 `q1_moon`; *Mùa mưa bão* `tray_sunny_sea`.
+- **Một câu, một bảng, một kiểu hình:** ba thẻ Chơi, mọi câu Khởi động và Quiz là ảnh chụp. Hình giấy cắt ở ô Học `explore_light`, `explore_glow`, thẻ từ `glow` và nền Chơi (nền khác loại với thẻ, như các bảng `stack` khác).
 - **Không dùng:** tàu lặn, người lặn, đèn pha tàu làm chủ thể; mẫu vật chết trong lọ; con vật trong bể; chữ, logo, chấm laser.
-- **Màu ô Học:** Tít dưới sâu `cham`, Ánh sáng nhạt dần `vang_hoe`, Lạnh và đè nặng `gi_dong`, Con vật phát sáng `do_son`, Không có cây `nau_dat`. **Chơi:** Tự phát sáng `vang_hoe`, Thân mềm `cham`, Thức ăn từ trên xuống `nau_dat`, nhóm `limit` Cần ánh nắng `gi_dong`.
+- **Màu ô Học:** Tít dưới sâu `cham`, Ánh sáng nhạt dần `vang_hoe`, Lạnh và đè nặng `gi_dong`, Con vật phát sáng `do_son`, Không có cây `nau_dat`. **Chơi:** bảng `stack` không màu nhóm; màu ba tầng nằm ở nền.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: deep_sea, sunlight, glow).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` (hai, hai, một món), một nhóm `limit` ba món, tám món.
+  - Chơi: `arrange_board` (`arrange`, id mới để trống; id khay cũ `9dca319a-…` thôi dùng) `layout: stack`, ba tầng, không nhãn, không `fixed`, có `background_image` 5:6, ba thẻ có `feedback`. `thinking_tool: layer`.
   - Khởi động: `single_choice` (w1), `true_false` (w2 Sai, w3 Đúng). DOK 1.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: plants_grow_in_deep_sea`). Năm format. DOK 1, 1, 2, 2, 2, 3.
-- **Tham chiếu:** `recall_from.lesson` trỏ `dai-duong/ran-san-ho` (bài 4 phải có id trước), `he-mat-troi/mat-trang-trang-tron-trang-khuyet`, `nao-bo-va-giac-quan/giac-quan-cua-con-vat`. Hình dùng lại trỏ bài 1 (`tray_shallows`, `tray_seagrass`, `tray_deep_mud`): ba key lấy từ bảng Hình dùng chung của `_topic.md`; nếu bài 1 đổi key thì sửa brief ở đây.
+- **Tham chiếu:** `recall_from.lesson` trỏ `dai-duong/ran-san-ho` (bài 4 phải có id trước), `he-mat-troi/mat-trang-trang-tron-trang-khuyet`, `nao-bo-va-giac-quan/giac-quan-cua-con-vat`. Hình dùng lại trỏ bài 1 (`tray_shallows`, `tray_deep_mud`): hai key lấy từ bảng Hình dùng chung của `_topic.md`; nếu bài 1 đổi key thì sửa brief ở đây.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Cá rìu phát sáng, Bạch tuộc mềm, Mẩu tí hon chìm như tuyết → `balanced`;
-  - chạm Rong biển cao → `has_limited`;
-  - chạm Sứa phát sáng xanh, Hải sâm trên bùn biển sâu → `missing.tray_falling_group`; chạm thêm Cá rìu phát sáng → khay đủ ba món, vẫn `missing.tray_falling_group`; chạm Mẩu tí hon → `full`; bỏ một món phát sáng, đặt Mẩu tí hon → `balanced`.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Tự phát sáng, Thân mềm nước lạnh, Thức ăn từ trên xuống · Không: Cần ánh nắng".
+  - kéo Hải sâm vào tầng trên → thẻ bật lại, hiện `feedback` của Hải sâm; kéo Rong biển cao vào tầng giữa → `feedback` của Rong;
+  - Rong tầng trên, Cá rìu tầng giữa, Hải sâm tầng dưới → `done`.
 - **Số từ EN trên màn Học:** khoảng ba mươi tư (mục tiêu 9, hướng dẫn 3, năm nhãn 11, câu dài nhất 8 cộng 4 của ô Ánh sáng nhạt dần, ô Từ mới 4). Hơi quá ba mươi như #7 (SK-065 Quyết định PM 2).
 - **Từ EN có thể ngoài Starters, Movers:** deep sea, sunlight, glow, algae, seaweed, anglerfish, hatchetfish, squid, jellyfish, octopus, Dumbo, sea cucumber, seagrass, presses, fades, sinking. Nghe thử giọng EN "anglerfish", "hatchetfish", "Dumbo octopus", "algae"; giọng VI "cá lồng đèn", "cá rìu", "bạch tuộc Dumbo", "hải sâm", "tảo".
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—".

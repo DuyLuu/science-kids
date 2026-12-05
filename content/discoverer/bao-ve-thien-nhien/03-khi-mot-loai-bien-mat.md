@@ -446,7 +446,7 @@ version: 1
 dok: 2
 prompt.en: Snakes vanish from rice fields. What grows in number?
 prompt.vi: Rắn biến mất khỏi ruộng lúa. Thứ gì sẽ nhiều lên?
-image.brief: Dùng lại hình `tray_grass` ở bài `dai-duong/sinh-vat-phu-du`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
+image.brief: Dùng lại hình `tray_grass` ở bài `bao-ve-thien-nhien/luoi-thuc-an`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
 image.alt.en: Thick green grass in the sun
 image.alt.vi: Cỏ xanh mọc dày dưới nắng
 hint.en: Think of what snakes like to eat.
@@ -606,7 +606,7 @@ image.alt.vi: Những con rái cá biển nổi sát bên nhau
 
 - **Hình giấy cắt style E (năm):** Chơi, năm thẻ vuông 1:1 cùng cảnh rừng tảo bẹ nhìn ngang: không rái cá ở mặt biển (tảo dày, vài nhím, nhiều cá); nhiều nhím biển (tảo vẫn dày); nhím bò lên gốc tảo (tảo thưa, dải đứt trôi); đáy đá trơ phủ nhím (gần hết tảo); hai con cá bơi ra xa. **Không mũi tên, không chữ, không số**, không rái cá chết.
 - **Ảnh mới cần tìm (chín):** ô Học `explore_species` (rái cá nằm ngửa), `explore_kelp` (nhím biển giữa tảo bẹ), `explore_gone` (đáy đá trơ đầy nhím), `explore_return` (rái cá mẹ và con giữa tảo); lựa chọn `q3_beeeater`, `q4_rat`, `q4_eagle`, `q4_rice`; thẻ `sea_otter_card`.
-- **Ảnh mượn:** `explore_hunt`, `explore_numbers`, `explore_balance`, `explore_small` (bài 2); `explore_producers` (bài 1); `explore_recall`, `explore_nectar`, `explore_fruit`, `explore_fewer` (*Ong bướm giúp hoa*); `explore_sponge` (*Hồ, đầm và vùng ngập nước*); `w1_stone` (*Vì sao ta phải thở*); `explore_space` (*Hạt đi xa*); `explore_turtle` (*Cá voi và rùa biển đi xa*); `q1_moon` (*Trái Đất quay quanh Mặt Trời một năm*); `tray_grass` (*Sinh vật phù du*).
+- **Ảnh mượn:** `explore_hunt`, `explore_numbers`, `explore_balance`, `explore_small` (bài 2); `explore_producers` (bài 1); `explore_recall`, `explore_nectar`, `explore_fruit`, `explore_fewer` (*Ong bướm giúp hoa*); `explore_sponge` (*Hồ, đầm và vùng ngập nước*); `w1_stone` (*Vì sao ta phải thở*); `explore_space` (*Hạt đi xa*); `explore_turtle` (*Cá voi và rùa biển đi xa*); `q1_moon` (*Trái Đất quay quanh Mặt Trời một năm*); `tray_grass` (bài 1, gốc chuyển từ *Sinh vật phù du* ở SK-117).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_species` ba (ô Học, lựa chọn q1, từ species); `explore_kelp` ba (ô Học, hình câu q1 ẩn, từ kelp); `explore_gone` ba (ô Học, thẻ từ q2, từ disappear); `explore_return` ba (ô Học, hình câu q2 ẩn, hình câu q6); `arrange_urchins` hai (thẻ Chơi, từ sea_urchin).
 - **Đúng khoa học:** nhím biển tím (Strongylocentrotus purpuratus) hay nhím biển đỏ đúng vùng tảo bẹ Thái Bình Dương; "urchin barren" là ảnh thật vùng nhím phủ đá; rái cá là rái cá biển (Enhydra lutris), không phải rái cá sông; chim trảu đúng loài bee-eater (Merops), diều hoa (Spilornis cheela) đúng loài ăn rắn.
 - **Màu:** Học: Một loài `do_son`, Rừng tảo bẹ `cham`, Khi một loài mất đi `vang_hoe`, Quay trở lại `gi_dong`.

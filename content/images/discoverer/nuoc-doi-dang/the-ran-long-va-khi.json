@@ -112,22 +112,6 @@
       },
       "note": "Matankic (CC0): mật ong vàng chảy thành dòng từ que lấy mật xuống lọ thuỷ tinh trơn, không nhãn. Lệch brief: không có ảnh hợp lệ mật ong nhỏ giọt từ tổ (tìm 24/11: chỉ có tổ ong khô, lọ có nhãn); ảnh này cho thấy rõ mật ong chảy (đúng ý chất lỏng)."
     },
-    "tray.tray_rainbow": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Elk_Meadow_off_Squaw_Pass_Rd.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Elk_Meadow_off_Squaw_Pass_Rd.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Elk Meadow off Squaw Pass Rd",
-      "author": "Ace2209 ( talk )",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Elk_Meadow_off_Squaw_Pass_Rd.JPG",
-      "crop": {
-        "left": 0.0,
-        "top": 0.075,
-        "width": 1.0,
-        "height": 0.75
-      },
-      "note": "Ace2209 (PD), Colorado: cầu vồng trên đồng cỏ và đồi xanh, trời mây xám; không người, nhà."
-    },
     "tray.tray_bubbles": {
       "same_as": "learn.explore.explore_gas"
     },
@@ -163,21 +147,18 @@
       },
       "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho kệ 1:1."
     },
-    "tray.tray_sunbeams": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sunlight_Through_The_Trees_(Unsplash).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Sunlight_Through_The_Trees_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sunlight Through The Trees (Unsplash)",
-      "author": "Darren Bockman bockman",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.167,
-        "top": 0.0,
-        "width": 0.666,
-        "height": 1.0
-      },
-      "note": "Chép mục he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat learn.explore.explore_light (discoverer), cắt riêng cho kệ 1:1."
+    "tray.tray_solid_group": {
+      "same_as": "q3.q3_ice",
+      "note": "SK-117 lô 2 (designer 05/12): ảnh giỏ Vật rắn = tảng băng trên bãi cát đen (lựa chọn q3_ice)."
+    },
+    "tray.tray_liquid_group": {
+      "same_as": "q3.q3_waterfall",
+      "note": "SK-117 lô 2 (designer 05/12): ảnh giỏ Chất lỏng = thác giữa rừng (lựa chọn q3_waterfall)."
+    },
+    "tray.tray_gas_group": {
+      "same_as": "learn.explore.explore_sky",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta",
+      "note": "SK-117 lô 2 (designer 05/12): ảnh giỏ Chất khí = trời trong của ô Học bài 2."
     },
     "tray.tray_wind": {
       "same_as": "w1",

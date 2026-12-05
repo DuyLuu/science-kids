@@ -98,7 +98,7 @@ recall_from.kind: lesson
 recall_from.lesson: dai-duong/vi-sao-nuoc-bien-man
 prompt.en: When sea water dries on a rock, salt is left.
 prompt.vi: Khi nước biển khô đi trên đá, muối còn đọng lại.
-image.brief: Dùng lại hình `tray_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
+image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 answer: true
@@ -156,7 +156,7 @@ label.vi: Thuỷ triều
 color: cham
 sentence.en: Each day, the sea comes in and goes out.
 sentence.vi: Mỗi ngày, nước biển lên rồi lại rút xuống.
-image.brief: Dùng lại hình `tray_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
+image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 examples.1.en: some beaches are sandy, some are rocky
@@ -217,7 +217,7 @@ examples.2.en: a starfish grips with many tiny feet
 examples.2.vi: sao biển bám bằng rất nhiều chân nhỏ
 examples.3.en: a crab squeezes into a crack between rocks
 examples.3.vi: cua lách vào khe giữa các tảng đá
-> Ba cách là ba nhóm `required` của kệ Chơi và ba câu q1, q4, q5. Explorer #9 bài 5 đã có "crabs hide between the rocks" (mức thấy); ở đây thêm lý do (tránh khô, tránh sóng).
+> Ba cách là ba giỏ Chơi và ba câu q1, q4, q5. Explorer #9 bài 5 đã có "crabs hide between the rocks" (mức thấy); ở đây thêm lý do (tránh khô, tránh sóng).
 
 #### group explore_pool
 label.en: Tide pools
@@ -246,7 +246,7 @@ color: nau_dat
 sentence.en: Look at tide pool animals, but leave them there.
 sentence.vi: Ngắm con vật ở vũng triều, rồi để chúng ở lại.
 image.brief: [hình vẽ] Giấy cắt style E (SK-066), khung dọc vừa khung ô Học: nền là **bờ đá**, không bãi cát. Sát mép nước là dải đá ướt sẫm màu có rong (chỗ trơn); gần người xem là các phiến đá khô sáng màu, góc cạnh. Vũng triều nằm trong một hõm đá, trong vũng có một sao biển cam, vài con ốc. Một người lớn (áo gỉ đồng) và một bạn nhỏ (áo đỏ son) ngồi xổm trên phiến đá khô cạnh vũng, quay lưng về phía người xem, không nét mặt; hai người chỉ nhìn, tay đặt trên đầu gối, không ai chạm vào nước hay con vật. Biển lặng ở xa phía sau, trời thu hẹp. Không ai ở dưới nước, không xô, vợt, không mũi tên, không chữ, không số.
-image.alt.en: A grown-up and child by a tide pool on the rocks
+image.alt.en: A grown-up and child by a rocky tide pool
 image.alt.vi: Người lớn và bạn nhỏ ngắm vũng triều trên bờ đá
 > Vẽ lại 23/11 (tester vòng 1 lỗi 2): bản trước vẽ vũng nước trên bãi cát, ngược với ví dụ một, hai của ô (bờ đá, đá ướt trơn).
 examples.1.en: go onto the rocks only with a grown-up
@@ -257,7 +257,7 @@ examples.3.en: never touch a jellyfish, even one on the sand
 examples.3.vi: không chạm vào sứa, kể cả sứa nằm trên cát
 examples.4.en: watch for the tide coming back in
 examples.4.vi: để ý nước triều đang lên lại
-> Ô an toàn duy nhất của bài (SK-066 mục D, G3), nhóm cuối của khối `explore`, nhãn và màu theo `_topic.md` An toàn. Câu chính đúng câu gợi ý của ticket. Không câu Khởi động, Quiz nào hỏi lại ô này; kệ Chơi không có món về an toàn.
+> Ô an toàn duy nhất của bài (SK-066 mục D, G3), nhóm cuối của khối `explore`, nhãn và màu theo `_topic.md` An toàn. Câu chính đúng câu gợi ý của ticket. Không câu Khởi động, Quiz nào hỏi lại ô này; Chơi không có thẻ về an toàn.
 > [CẦN KIỂM] Sứa chết dạt lên bờ vẫn có thể đốt; nước triều lên có thể rất nhanh ở bãi rộng, thoải.
 
 ### new_words
@@ -270,119 +270,107 @@ term_keys: shore, tide_pool, shell, cling
 
 ## Chơi
 
-> "Ba cách giữ mình lúc triều xuống": kệ tám ảnh chụp, khay ba chỗ. Ba nhóm `required` theo ý ba: Đóng chặt (ốc, vẹm), Bám chặt (sao biển, hà), Trốn kín (cua trong khe, ốc mượn hồn trong vỏ). Một nhóm `limit` "Sống ở nước ngọt" có hai bẫy bé đã gặp ở chủ đề trước: cá chép, nòng nọc (sống được dưới nước nhưng không chịu được nước mặn; nối bài 2).
-> Cả kệ là ảnh chụp.
+> SK-117 lô 1 (content-editor 05/12, nháp AI): khay cũ `build_tray` đổi sang xếp vào giỏ `sort_into_groups` (giữ id), ba giỏ mở cùng lúc theo ý chính ba: "Shuts tight" · "Đóng chặt", "Clings on" · "Bám chặt", "Hides away" · "Trốn kín". Sáu thẻ ảnh chụp, hai thẻ mỗi giỏ. Bậc 2: nhãn thẻ chỉ gọi tên con vật (không còn "Vẹm khép chặt vỏ", "Hà bám trên đá" như khay cũ), bé phải nhìn ảnh để biết con vật giữ mình bằng cách nào.
+> **Chồng lấn có chủ ý:** vẹm cũng bám vào đá, hà cũng khép được nắp vỏ. Ảnh thẻ cho thấy một cách rõ nhất (vẹm: hai mảnh vỏ khép kín; hà: dính kín mặt đá), `feedback` hướng bé nhìn vào đúng điều trong ảnh. Người duyệt thấy rối thì đổi thẻ vẹm sang hàu khép vỏ (khi đó ảnh giỏ Đóng chặt dùng vẹm).
+> Bỏ hai bẫy nước ngọt của khay cũ (cá chép, nòng nọc): ý "nước ngọt khác nước mặn" thuộc bài 2, không phải ý bài này. Ảnh giỏ là **ba ảnh mới**, khác loài với mọi thẻ (luật giỏ): hàu khép vỏ trên đá, ốc nón bám đá, cá bống đá ló đầu khỏi hốc đá. Ô Học `explore_hold` có cả sao biển (trùng thẻ) nên không dùng làm ảnh giỏ.
+> Kiểm trùng Quiz: q1, q4, q5 mỗi câu hỏi **một** con vật dùng cách nào (sao biển, cua, ốc); Chơi bắt bé phân cả sáu con, có ba con không có ở các câu đó (vẹm, hà, ốc mượn hồn). Trùng một phần, ghi cho PM.
 
 ### tray
 id: 6c663430-331c-4479-81cf-944e8d1273b7
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find three tide pool animals, each with its own trick
-prompt.vi: Tìm ba con vật vũng triều, mỗi con một cách riêng
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: One shuts, one clings, one hides. Find each!
-messages.start.vi: Một con đóng chặt, một con bám chặt, một con trốn kín. Em tìm đủ nhé!
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Each one survives low tide its own way.
-messages.balanced.vi: Tuyệt! Mỗi con vượt qua lúc triều xuống theo cách riêng.
-messages.has_limited.en: That one needs fresh water, not the salty sea.
-messages.has_limited.vi: Con đó cần nước ngọt, không sống ở biển mặn.
-messages.missing.tray_shut_group.en: You still need an animal that shuts tight.
-messages.missing.tray_shut_group.vi: Em còn thiếu một con vật đóng chặt vỏ.
-messages.missing.tray_cling_group.en: You still need an animal that clings to rock.
-messages.missing.tray_cling_group.vi: Em còn thiếu một con vật bám chặt vào đá.
-messages.missing.tray_hide_group.en: You still need an animal that hides away.
-messages.missing.tray_hide_group.vi: Em còn thiếu một con vật trốn kín.
+prompt.en: How does each animal stay safe at low tide?
+prompt.vi: Mỗi con vật giữ mình thế nào lúc triều xuống?
+messages.start.en: Does it shut tight, cling on, or hide away?
+messages.start.vi: Nó đóng chặt, bám chặt, hay trốn kín?
+messages.done.en: Great! Each one gets through low tide its own way.
+messages.done.vi: Tuyệt! Mỗi con vượt qua lúc triều xuống theo cách riêng.
+> `prompt` chín từ; `start` chín từ; `done` mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, sáu nhãn thẻ đổi chữ, sáu `feedback`). Ba tên giỏ giữ chữ cũ, dùng lại clip nếu có.
 
 #### group tray_shut_group
 label.en: Shuts tight
 label.vi: Đóng chặt
 color: vang_hoe
-role: required
+image.brief: [ảnh] Một con hàu khép chặt hai mảnh vỏ, dính trên tảng đá ở bờ biển lúc triều xuống, chụp gần; vỏ xù xì xám nâu; không dao, không tay người, không hàu đã tách vỏ, không hàu bày bán hay nuôi trên giàn, không chữ. Khác loài với thẻ vẹm và ốc. Từ khoá tìm ảnh (EN): oyster closed shell on rock low tide
+image.alt.en: An oyster shut tight on a rock
+image.alt.vi: Con hàu khép chặt vỏ trên đá
+> [CẦN KIỂM] Hàu khép chặt vỏ để giữ nước bên trong khi triều xuống (như vẹm).
 
 #### group tray_cling_group
 label.en: Clings on
 label.vi: Bám chặt
 color: do_son
-role: required
+image.brief: [ảnh] Vài con ốc nón (limpet) vỏ hình nón thấp bám sát mặt đá ướt ở bờ biển, chụp gần từ trên chéo xuống; không tay người, không dao cạy, không chữ. Khác loài với thẻ sao biển và hà. Từ khoá tìm ảnh (EN): limpets clinging rock low tide
+image.alt.en: Cone-shaped shells stuck tight to a rock
+image.alt.vi: Những vỏ ốc hình nón bám chặt vào đá
+> [CẦN KIỂM] Ốc nón (limpet) hút chặt vào đá bằng chân bụng, khó cạy ra, để không bị sóng cuốn và không bị khô.
 
 #### group tray_hide_group
 label.en: Hides away
 label.vi: Trốn kín
 color: cham
-role: required
-
-#### group tray_fresh_group
-label.en: Lives in fresh water
-label.vi: Sống ở nước ngọt
-color: nau_dat
-role: limit
+image.brief: [ảnh] Một con cá bống đá nhỏ (blenny) chỉ ló đầu và mắt ra khỏi một cái hốc tròn trên đá dưới nước nông, chụp gần; không tay người, không bể nuôi, không chữ. Khác loài với thẻ cua và ốc mượn hồn. Từ khoá tìm ảnh (EN): blenny peeking out of hole rock
+image.alt.en: A small fish peeking out of a rock hole
+image.alt.vi: Con cá nhỏ ló đầu ra từ hốc đá
+> [CẦN KIỂM] Cá bống đá (blenny) sống ở bờ đá, trốn trong hốc, khe đá khi triều xuống hay khi có sóng lớn.
 
 #### item tray_crab
-label.en: Crab in a crack
-label.vi: Cua trong khe đá
+label.en: Shore crab
+label.vi: Cua đá
 group: tray_hide_group
+feedback.en: Where is its body? Can you see it all?
+feedback.vi: Thân nó ở đâu? Em có thấy cả con không?
 image.brief: [ảnh] Một con cua đá nấp trong khe hẹp giữa hai tảng đá ở bờ biển, chỉ ló càng và mắt ra ngoài; chụp gần; không tay người, không chữ. Khác ảnh cua đồng `tray_crab` của *Hô hấp* bài 4 (cua nước ngọt trên bùn). Lựa chọn câu q4, q5 dùng lại. Từ khoá tìm ảnh (EN): shore crab hiding rock crevice
 image.alt.en: A crab peeking out of a rock crack
 image.alt.vi: Con cua ló ra từ khe đá
 
-#### item tray_carp
-label.en: Carp
-label.vi: Cá chép
-group: tray_fresh_group
-image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
-image.alt.en: A carp swimming
-image.alt.vi: Con cá chép đang bơi
-> Sửa theo tester 29/11 (SK-071 bước 2): thẻ cá chép `tray_carp` ở Explorer *Biển và đại dương* đã bỏ; trỏ thẳng ảnh gốc `explore_fish` (cùng ảnh, mục chọn ảnh ở bài này đã là bản chép, không đổi).
-
 #### item tray_starfish
-label.en: Starfish on a rock
-label.vi: Sao biển trên đá
+label.en: Starfish
+label.vi: Sao biển
 group: tray_cling_group
+feedback.en: It has many tiny feet. What do they do?
+feedback.vi: Nó có rất nhiều chân nhỏ. Chân ấy làm gì?
 image.brief: [ảnh] Một con sao biển màu cam bám chặt trên tảng đá ướt lúc triều xuống, chụp gần từ trên xuống, thấy rõ năm cánh; chỉ một con là chủ thể; ảnh NPS, NOAA phạm vi công cộng hay CC BY; không tay người, không chữ. Khác `explore_hold` (ảnh đó có nhiều con và ốc). Khác ảnh sao biển tím `q1_cling` (thẻ 5:2; con cam này mất cánh ở khung 5:2). Lựa chọn câu q3, từ `cling` dùng lại. Từ khoá tìm ảnh (EN): sea star clinging rock low tide
 image.alt.en: An orange starfish holding on to a wet rock
 image.alt.vi: Con sao biển màu cam bám trên tảng đá ướt
 
 #### item tray_mussels
-label.en: Mussels shut tight
-label.vi: Vẹm khép chặt vỏ
+label.en: Mussels
+label.vi: Vẹm
 group: tray_shut_group
+feedback.en: Look at the two shells. Open or closed?
+feedback.vi: Em nhìn hai mảnh vỏ. Đang mở hay đang khép?
 image.brief: [ảnh] Một cụm vẹm vỏ đen xanh khép chặt, bám trên đá lúc triều xuống, chụp gần; không người, không chữ, không vẹm bày bán. Hình câu hỏi q3 dùng lại. Từ khoá tìm ảnh (EN): mussels closed rocks low tide
 image.alt.en: Black mussels shut tight on a rock
 image.alt.vi: Cụm vẹm đen khép chặt vỏ trên đá
 > [CẦN KIỂM] Vẹm khép chặt vỏ để giữ nước khi triều xuống.
 
 #### item tray_hermit
-label.en: Hermit crab in its shell
-label.vi: Ốc mượn hồn trong vỏ
+label.en: Hermit crab
+label.vi: Ốc mượn hồn
 group: tray_hide_group
+feedback.en: Most of it is inside a shell. Why?
+feedback.vi: Gần hết thân nó nằm trong vỏ ốc. Vì sao nhỉ?
 image.brief: [ảnh] Một con ốc mượn hồn đang thụt gần hết vào vỏ ốc, chỉ ló càng, nằm trong vũng nước nông hay trên cát ướt; chụp gần; không tay người, không bể nuôi, không vỏ ốc sơn màu, không chữ. Lựa chọn câu q3, từ `hermit_crab`, câu w1 bài 8 dùng lại. Từ khoá tìm ảnh (EN): hermit crab in shell tide pool
 image.alt.en: A hermit crab tucked inside a shell
 image.alt.vi: Ốc mượn hồn thu mình trong vỏ ốc
 
-#### item tray_tadpoles
-label.en: Tadpoles
-label.vi: Nòng nọc
-group: tray_fresh_group
-image.brief: Dùng lại hình `explore_tadpoles` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
-image.alt.en: Tadpoles in water
-image.alt.vi: Nòng nọc dưới nước
-> [CẦN KIỂM] Nòng nọc phần lớn các loài ếch không sống được trong nước mặn (có vài loài ếch chịu được nước lợ; ảnh dùng lại là nòng nọc ở ao nước ngọt).
-
 #### item tray_snail
-label.en: Snail with its door shut
-label.vi: Ốc đóng nắp
+label.en: Sea snail
+label.vi: Ốc biển
 group: tray_shut_group
+feedback.en: Look at its door. What can it do?
+feedback.vi: Em nhìn cái nắp của nó. Nắp ấy để làm gì?
 image.brief: [ảnh] Cận cảnh một con ốc biển nhỏ lật ngửa trong vũng triều, thấy nắp vỏ (vảy miệng) gần kín miệng vỏ (ảnh tegula, peterwchen, CC BY 4.0); không tay người, không chữ. Thẻ ngân hàng câu q2, lựa chọn câu q5, từ `shell` dùng lại. Từ khoá tìm ảnh (EN): sea snail operculum closed rock low tide
 image.alt.en: A sea snail, seen from below, with its shell door
 image.alt.vi: Con ốc biển nhìn từ dưới lên, thấy nắp vỏ
 
 #### item tray_barnacles
-label.en: Barnacles on a rock
-label.vi: Hà bám trên đá
+label.en: Barnacles
+label.vi: Con hà
 group: tray_cling_group
+feedback.en: Can they walk away, or are they stuck there?
+feedback.vi: Chúng bò đi được, hay dính luôn ở đó?
 image.brief: [ảnh] Cận cảnh rất nhiều con hà trắng hình chóp nhỏ bám kín mặt đá ở bờ biển; không người, không chữ, không hà bám trên tàu thuyền. Từ `barnacle`, lựa chọn câu q3 bài 8, câu w1 bài 8 dùng lại. Từ khoá tìm ảnh (EN): barnacles on rock close up
 image.alt.en: Many small white barnacles on a rock
 image.alt.vi: Rất nhiều con hà trắng nhỏ bám trên đá
@@ -448,7 +436,7 @@ version: 1
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `tray_low_tide` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
+image.brief: Dùng lại hình `q2_tide` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): Hopewell Rocks low tide flowerpot
 image.alt.en: Wet sea floor around tall rocks at low tide
 image.alt.vi: Đáy biển ướt lộ ra quanh các cột đá lúc triều xuống
 sentence.en: At low tide, a snail hides inside its {1}.
@@ -467,7 +455,7 @@ label.en: nest
 label.vi: tổ
 feedback.en: A nest holds eggs. A snail carries its home.
 feedback.vi: Tổ là nơi chứa trứng. Ốc mang nhà theo mình.
-image.brief: Dùng lại hình `tray_nest` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.brief: Dùng lại hình `q2_nest` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa` (bản cắt vuông của ảnh tổ trứng rùa; cùng ảnh `q1_eggs` bài đó, khác bản cắt). Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
 image.alt.en: Round white eggs in a hole in the sand
 image.alt.vi: Những quả trứng tròn trắng trong hố cát
 
@@ -505,7 +493,7 @@ explanation_correct.en: Starfish, anemones and hermit crabs all live in tide poo
 explanation_correct.vi: Sao biển, hải quỳ và ốc mượn hồn đều sống ở vũng triều.
 explanation_wrong.en: The tide pool animals are starfish, anemones and hermit crabs.
 explanation_wrong.vi: Con vật ở vũng triều là sao biển, hải quỳ và ốc mượn hồn.
-> DOK 2: phân loại theo nơi sống, ôn trộn bài 5 (bạch tuộc Dumbo ở biển sâu: ô Lạnh và đè nặng, món kệ, thẻ thưởng bài 5). **Ba** đáp án đúng (`_topic.md` bảng `multi_choice`). Hình câu hỏi là cụm vẹm trên đá (một con vật vùng triều không có trong lựa chọn), `alt` không gọi tên lựa chọn nào.
+> DOK 2: phân loại theo nơi sống, ôn trộn bài 5 (bạch tuộc Dumbo ở biển sâu: ô Lạnh và đè nặng, thẻ thưởng bài 5). **Ba** đáp án đúng (`_topic.md` bảng `multi_choice`). Hình câu hỏi là cụm vẹm trên đá (một con vật vùng triều không có trong lựa chọn), `alt` không gọi tên lựa chọn nào.
 
 #### option q3_starfish
 correct: true
@@ -549,7 +537,7 @@ version: 1
 dok: 2
 prompt.en: The tide is out and the sun is hot. Where would a crab hide?
 prompt.vi: Triều đã xuống, nắng rất gắt. Cua sẽ trốn ở đâu?
-image.brief: Dùng lại hình `tray_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
+image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 hint.en: Think where it stays cool and damp.
@@ -676,7 +664,7 @@ term.en: shore
 term.vi: bờ biển
 example.en: At low tide, we can see the rocky shore.
 example.vi: Lúc triều xuống, ta thấy rõ bờ đá.
-image.brief: Dùng lại hình `tray_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
+image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 
@@ -757,25 +745,24 @@ image.alt.vi: Ốc mượn hồn mang vỏ bò đi
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E mới (hai, SK-066):** `explore_zone` (mặt cắt bờ đá lúc ngập và lúc khô, chuỗi hai khung xếp trên dưới, khung dọc) và `explore_safe` (ô Cùng người lớn: người lớn và bạn nhỏ ngồi xổm trên phiến đá khô cạnh vũng triều trong hõm đá, đá ướt có rong sát mép nước, vẽ từ phía sau, không ai chạm nước hay con vật; nền bờ đá, không bãi cát). Không mũi tên, không chữ, không số; nước gỉ đồng, đá nâu đất, rong nâu.
-- **Ảnh mới cần tìm (mười sáu):** `explore_tough` (sóng đập đá có vẹm, hà), `explore_hold` (sao biển và ốc trên đá), `explore_pool` (vũng triều có hải quỳ, sao biển; **không có ốc mượn hồn**), `tray_crab` (cua trong khe đá), `tray_starfish` (một con sao biển màu cam trên đá), `q1_cling` (sao biển màu tím, ảnh khác, cắt 5:2), `tray_mussels` (vẹm khép vỏ), `tray_hermit` (ốc mượn hồn trong vỏ), `tray_snail` (ốc đóng nắp), `tray_barnacles` (hà trên đá), `q1_swim` (cá nhỏ trong vũng triều), `q1_float` (rong nổi), `q2_fin` (vây cá), `q3_anemone` (hải quỳ, không cá hề), `q4_top` (mặt đá khô dưới nắng), `hermit_crab_card`.
+- **Ảnh mới SK-117 (ba, ảnh giỏ Chơi):** `tray_shut_group` (hàu khép vỏ trên đá), `tray_cling_group` (ốc nón bám đá), `tray_hide_group` (cá bống đá ló khỏi hốc). Mỗi ảnh khác loài với hai thẻ của giỏ; ảnh chụp như các thẻ.
+- **Ảnh mới cần tìm (mười sáu, đã chọn ở SK-066):** `explore_tough` (sóng đập đá có vẹm, hà), `explore_hold` (sao biển và ốc trên đá), `explore_pool` (vũng triều có hải quỳ, sao biển; **không có ốc mượn hồn**), `tray_crab` (cua trong khe đá), `tray_starfish` (một con sao biển màu cam trên đá), `q1_cling` (sao biển màu tím, ảnh khác, cắt 5:2), `tray_mussels` (vẹm khép vỏ), `tray_hermit` (ốc mượn hồn trong vỏ), `tray_snail` (ốc đóng nắp), `tray_barnacles` (hà trên đá), `q1_swim` (cá nhỏ trong vũng triều), `q1_float` (rong nổi), `q2_fin` (vây cá), `q3_anemone` (hải quỳ, không cá hề), `q4_top` (mặt đá khô dưới nắng), `hermit_crab_card`.
 - **Không dùng:** người cầm sao biển, cua, ốc ra khỏi nước; trẻ một mình ở bờ đá; xô, vợt; con vật trong bể; vỏ ốc sơn màu (ốc mượn hồn bày bán); sứa dạt bờ (ô an toàn chỉ nói bằng chữ); rác.
-- **Dùng lại:** bài 3 `tray_low_rocks`, `tray_low_tide`; bài 4 `tray_reef_fish` (lựa chọn w1 `w1_reef`); bài 5 `explore_cold` (bạch tuộc Dumbo, lựa chọn q3); bài 6 `tray_nest`; Explorer *Nơi sống trên Trái Đất* bài 5 `tray_sea_turtle`, `explore_deep`; Explorer *Gọi tên và nhóm động vật* `ca-va-luong-cu/explore_fish` (cá chép, thẻ `tray_carp`; sửa theo tester 29/11); Explorer *Bãi biển, đảo và vịnh* `explore_sandy`, `explore_rocky`; Explorer *Cá và lưỡng cư* `explore_tadpoles`.
-- **Một câu, một kệ, một kiểu hình:** kệ Chơi, mọi câu Khởi động và Quiz là ảnh chụp. Hình giấy cắt chỉ ở ô Học `explore_zone`, `explore_safe`.
-- **Màu ô Học:** Thuỷ triều `cham`, Vùng triều `vang_hoe`, Nơi ở khắc nghiệt `gi_dong`, Giữ mình `do_son`, Vũng triều `cham`, Cùng người lớn `nau_dat`. **Chơi:** Đóng chặt `vang_hoe`, Bám chặt `do_son`, Trốn kín `cham`, nhóm `limit` `nau_dat`.
+- **Dùng lại:** bài 3 `q3_low_rocks`, `q2_tide` (trước 05/12 khoá `tray_low_rocks`, `tray_low_tide`); bài 4 `tray_reef_fish` (lựa chọn w1 `w1_reef`); bài 5 `explore_cold` (bạch tuộc Dumbo, lựa chọn q3); bài 6 `q2_nest` (ảnh tổ trứng rùa, bản cắt vuông; trước 05/12 khoá `tray_nest`); Explorer *Nơi sống trên Trái Đất* bài 5 `tray_sea_turtle`, `explore_deep`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy`, `explore_rocky`.
+- **Một câu, một bảng, một kiểu hình:** giỏ và thẻ Chơi, mọi câu Khởi động và Quiz là ảnh chụp. Hình giấy cắt chỉ ở ô Học `explore_zone`, `explore_safe`.
+- **Màu ô Học:** Thuỷ triều `cham`, Vùng triều `vang_hoe`, Nơi ở khắc nghiệt `gi_dong`, Giữ mình `do_son`, Vũng triều `cham`, Cùng người lớn `nau_dat`. **Chơi:** giỏ Đóng chặt `vang_hoe`, Bám chặt `do_son`, Trốn kín `cham`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, sáu nhóm, nhóm cuối là ô Cùng người lớn), `word_list` (`new_words`, bốn từ core: shore, tide_pool, shell, cling).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, tám món.
+  - Chơi: `sort_into_groups` (`tray`, giữ id cũ): ba giỏ có ảnh, sáu thẻ, hai thẻ mỗi giỏ, mỗi thẻ có `feedback`. Không `role`, không thẻ bẫy.
   - Khởi động: `single_choice` (w1), `true_false` (w2 Đúng, w3 Đúng). DOK 1.
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, ba đúng), `true_false` (q6 **Đúng**, `speaker: na`, `misconception: tide_pool_animals_are_stuck`). Bốn format. DOK 1, 1, 2, 2, 2, 3.
-- **Tham chiếu:** `recall_from.lesson` trỏ `dai-duong/ca-voi-va-rua-bien-di-xa` (bài 6), `dai-duong/vi-sao-nuoc-bien-man` (bài 2), `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Hình dùng lại trỏ bài 3 `tray_low_rocks`, `tray_low_tide` (key lấy từ bảng Hình dùng chung của `_topic.md`; bài 3 đổi key thì sửa brief ở đây).
+- **Tham chiếu:** `recall_from.lesson` trỏ `dai-duong/ca-voi-va-rua-bien-di-xa` (bài 6), `dai-duong/vi-sao-nuoc-bien-man` (bài 2), `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Hình dùng lại trỏ bài 3 `q3_low_rocks`, `q2_tide` (key lấy từ bảng Hình dùng chung của `_topic.md`; bài 3 đổi key thì sửa brief ở đây).
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Ốc đóng nắp, Sao biển trên đá, Cua trong khe đá → `balanced`;
-  - chạm Cá chép → `has_limited`;
-  - chạm Vẹm khép chặt vỏ, Ốc đóng nắp, Hà bám trên đá → `missing.tray_hide_group` (khay đủ ba món); chạm Ốc mượn hồn trong vỏ → `full`; bỏ Vẹm, đặt Ốc mượn hồn → `balanced`.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Đóng chặt, Bám chặt, Trốn kín · Không: Sống ở nước ngọt".
+  - kéo Con hà vào giỏ Đóng chặt → thẻ bật lại, hiện `feedback` của Con hà; kéo Ốc mượn hồn vào giỏ Đóng chặt → `feedback` của Ốc mượn hồn;
+  - đủ sáu thẻ đúng giỏ (Ốc biển, Vẹm · Sao biển, Con hà · Cua đá, Ốc mượn hồn) → `done`.
 - **Số từ EN trên màn Học:** khoảng bốn mươi (mục tiêu 10, hướng dẫn 3, sáu nhãn 12, câu dài nhất 10, ô Từ mới 5). Bài có ô Cùng người lớn bắt buộc nên được vượt ba mươi (SK-065 Quyết định PM 2).
 - **Từ EN có thể ngoài Starters, Movers:** shore, tide, tide pool, cling, survive, crack, mussels, barnacles, hermit crab, anemone, slippery, grown-up, tricks. Nghe thử giọng EN "anemone", "barnacle"; giọng VI "ốc mượn hồn", "hải quỳ", "vùng triều", "vũng triều" (hai chữ gần nhau, nghe có tách được không).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—".

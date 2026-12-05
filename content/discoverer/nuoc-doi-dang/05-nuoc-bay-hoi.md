@@ -77,7 +77,7 @@ recall_from.kind: lesson
 recall_from.lesson: dai-duong/bo-bien-va-vung-trieu
 prompt.en: At low tide, the sun dries the rocks.
 prompt.vi: Lúc triều xuống, nắng làm khô bãi đá.
-image.brief: Dùng lại hình `tray_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
+image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 answer: true
@@ -238,96 +238,105 @@ term_keys: evaporate, water_vapour, dry
 
 ## Chơi
 
-> "Giúp vũng nước mau khô". Bé chọn hai thứ làm vũng nước khô nhanh: một cảnh nắng, một cảnh có gió. Mưa và trời nhiều mây là nhóm `limit` (làm lâu khô). Trò chơi dùng ngay ý chính hai. Không có lửa, bếp, máy sấy (G1).
-> Cả kệ là ảnh chụp (sáu ảnh dùng lại, không ảnh mới).
+> SK-117 lô 2 (content-editor 05/12, nháp AI): khay cũ `build_tray` đổi sang xếp vào giỏ `sort_into_groups`, ba giỏ mở cùng lúc: "Sunshine" · "Nắng", "Wind" · "Gió", "Slow drying" · "Lâu khô". Sáu thẻ ảnh chụp, hai thẻ mỗi giỏ (bậc 2, như Bảng rà). Trò chơi dùng ngay ý chính hai: bé hỏi "thứ này giúp nước bay hơi, hay không?". Không lửa, bếp, máy sấy (G1).
+> Giỏ "Lâu khô" nay là giỏ thật, không còn là nhóm `limit`: giỏ Discoverer không có bẫy, và biết điều gì làm nước lâu khô cũng là ý chính hai nhìn từ phía ngược lại.
+> Ảnh giỏ khác thẻ: Nắng là Mặt Trời chói trên trời (`q3_sun` của *Núi lửa*, trước là món `tray_bright_sun`), Gió là gió trên đồng lúa (`w1` của *Hô hấp*, trước là món `tray_windy_field`), Lâu khô là **ảnh mới** vũng nước trong bóng râm dưới tán rừng ngày xám. Hai thẻ mới dùng lại: trưa nắng (`arrange_noon` của *Cần ánh sáng để nhìn thấy*), cỏ ngả theo gió (`tray_air` của *Lá làm thức ăn cho cây*).
 
 ### tray
 id: 6240d47a-13be-45fb-af6d-570738cce0ad
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Help the puddle dry fast
-prompt.vi: Giúp vũng nước mau khô
-capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Pick two things that dry a puddle fast.
-messages.start.vi: Em chọn hai thứ làm vũng nước mau khô nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Sun and wind make water evaporate fast.
-messages.balanced.vi: Tuyệt! Nắng và gió làm nước bay hơi nhanh.
-messages.has_limited.en: Rain and clouds make drying slow.
-messages.has_limited.vi: Mưa và mây làm nước lâu khô.
-messages.missing.tray_sun_group.en: You still need warm sunshine.
-messages.missing.tray_sun_group.vi: Em còn thiếu nắng ấm.
-messages.missing.tray_wind_group.en: You still need some wind.
-messages.missing.tray_wind_group.vi: Em còn thiếu gió.
+prompt.en: What makes a puddle dry fast, or slow?
+prompt.vi: Điều gì làm vũng nước mau khô, hay lâu khô?
+messages.start.en: Does it help water evaporate, or not?
+messages.start.vi: Thứ này có giúp nước bay hơi không?
+messages.done.en: Great! Sun and wind dry puddles fast.
+messages.done.vi: Tuyệt! Nắng và gió làm vũng nước mau khô.
+> `prompt` tám từ; `start` sáu từ; `done` bảy từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, nhãn thẻ đổi, sáu `feedback`; tên ba giỏ giữ chữ cũ).
 
 #### group tray_sun_group
 label.en: Sunshine
 label.vi: Nắng
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời chói sáng trên trời
 
 #### group tray_wind_group
 label.en: Wind
 label.vi: Gió
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
+image.alt.en: Wind blowing over a rice field
+image.alt.vi: Gió thổi trên cánh đồng lúa
 
 #### group tray_slow_group
 label.en: Slow drying
 label.vi: Lâu khô
 color: cham
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Nắng, Gió · Lâu khô".
-
-#### item tray_bright_sun
-label.en: Bright sun
-label.vi: Nắng chói
-group: tray_sun_group
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
-image.alt.en: The bright sun in the sky
-image.alt.vi: Mặt Trời chói sáng trên trời
-
-#### item tray_rain
-label.en: Heavy rain
-label.vi: Mưa to
-group: tray_slow_group
-image.brief: [ảnh] Những giọt mưa rơi xuống một vũng nước, làm mặt nước nổi lên những vòng tròn, chụp gần (designer vòng 2 đã chọn `Dirty Raindrops (56193806).jpeg`, CC BY 3.0, Mediopathin; thay ảnh mưa có nhà gỗ làm chủ thể); không người, nhà, chữ. Lựa chọn `q3_rain` dùng lại. Từ khoá tìm ảnh (EN): raindrops puddle rings
-image.alt.en: Raindrops falling into a puddle, making rings
-image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
-
-#### item tray_windy_field
-label.en: Wind over a field
-label.vi: Gió trên đồng
-group: tray_wind_group
-image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
-image.alt.en: Wind blowing over a rice field
-image.alt.vi: Gió thổi trên cánh đồng lúa
+image.brief: [ảnh] Vũng nước lặng trong bóng râm dày dưới tán rừng: vũng rộng hơn một vũng mưa, mặt nước phẳng lặng màu nâu trà vì lá mục, dương xỉ và cỏ quanh mép, không vệt nắng, không giọt mưa đang rơi (khác thẻ `tray_rain`); không người, ủng, bánh xe, chữ. Ảnh giỏ, khung vuông 1:1. Khác ảnh `tray_puddle` của *Dưới lớp đất là gì* (vũng nước ngoài trời trống). Designer lô 2 (05/12): vũng nước mùa xuân trong rừng West Branch, Nicholas A. Tonelli, CC BY 2.0. Từ khoá tìm ảnh (EN): vernal pool shade forest ferns
+image.alt.en: A still brown pool in deep forest shade
+image.alt.vi: Vũng nước nâu lặng trong bóng râm của rừng
 
 #### item tray_hot_desert
-label.en: Hot desert sun
-label.vi: Nắng nóng sa mạc
+label.en: Desert sun
+label.vi: Nắng sa mạc
 group: tray_sun_group
+feedback.en: Hot sun all day. Would a puddle last long?
+feedback.vi: Nắng nóng cả ngày. Vũng nước có còn lâu không?
 image.brief: Dùng lại hình `tray_desert` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`. Từ khoá tìm ảnh (EN): desert sand dunes sparse shrubs
 image.alt.en: Sand dunes in a dry desert
 image.alt.vi: Đồi cát giữa sa mạc khô
 
-#### item tray_cloudy
-label.en: Cloudy sky
-label.vi: Trời nhiều mây
-group: tray_slow_group
-image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
-image.alt.en: White and grey clouds over the fields
-image.alt.vi: Mây trắng và mây xám trên cánh đồng
+#### item tray_sunny_noon
+label.en: Sunny noon
+label.vi: Trưa nắng
+group: tray_sun_group
+feedback.en: Strong midday sun. What does it do to water?
+feedback.vi: Nắng giữa trưa rất gắt. Nắng làm gì với nước?
+image.brief: Dùng lại hình `arrange_noon` ở bài `anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay`. Từ khoá tìm ảnh (EN): bright midday sun green field trees blue sky
+image.alt.en: A bright green field under the midday sun
+image.alt.vi: Cánh đồng xanh dưới nắng giữa trưa
 
 #### item tray_windy_sea
 label.en: Windy sea
 label.vi: Biển lộng gió
 group: tray_wind_group
+feedback.en: The air is moving fast here. What is it?
+feedback.vi: Không khí ở đây chuyển động mạnh. Đó là gì?
 image.brief: Dùng lại hình `explore_wind` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): windy sea whitecaps spray
 image.alt.en: Windy sea with white-topped waves
 image.alt.vi: Biển ngày gió, sóng bạc đầu
+
+#### item tray_windy_grass
+label.en: Grass in the wind
+label.vi: Cỏ ngả theo gió
+group: tray_wind_group
+feedback.en: Something pushes the grass over. What is it?
+feedback.vi: Có gì đó đẩy cỏ ngả xuống. Đó là gì?
+image.brief: Dùng lại hình `tray_air` ở bài `cay-song-the-nao/la-lam-thuc-an-cho-cay`. Từ khoá tìm ảnh (EN): tall grass blowing in wind hillside
+image.alt.en: Tall grass bending in the wind
+image.alt.vi: Cỏ cao ngả rạp theo gió
+
+#### item tray_rain
+label.en: Heavy rain
+label.vi: Mưa to
+group: tray_slow_group
+feedback.en: Rain adds more water. Can the puddle dry?
+feedback.vi: Mưa đổ thêm nước. Vũng nước có khô được không?
+image.brief: [ảnh] Những giọt mưa rơi xuống một vũng nước, làm mặt nước nổi lên những vòng tròn, chụp gần (designer vòng 2 đã chọn `Dirty Raindrops (56193806).jpeg`, CC BY 3.0, Mediopathin; thay ảnh mưa có nhà gỗ làm chủ thể); không người, nhà, chữ. Lựa chọn `q3_rain` dùng lại. Từ khoá tìm ảnh (EN): raindrops puddle rings
+image.alt.en: Raindrops falling into a puddle, making rings
+image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
+
+#### item tray_cloudy
+label.en: Cloudy sky
+label.vi: Trời nhiều mây
+group: tray_slow_group
+feedback.en: Clouds hide the sun. Is it warm and bright?
+feedback.vi: Mây che Mặt Trời. Trời có ấm và sáng không?
+image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
+image.alt.en: White and grey clouds over the fields
+image.alt.vi: Mây trắng và mây xám trên cánh đồng
 
 ## Quiz
 
@@ -456,7 +465,7 @@ feedback.en: A waterfall is water pouring down a cliff.
 feedback.vi: Thác nước là nước đổ xuống vách đá.
 label.en: waterfall
 label.vi: thác nước
-image.brief: Dùng lại hình `tray_waterfall` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): waterfall rocks forest
+image.brief: Dùng lại hình `q3_waterfall` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): waterfall rocks forest
 image.alt.en: A waterfall pouring over rocks
 image.alt.vi: Thác nước đổ qua vách đá
 
@@ -464,7 +473,7 @@ image.alt.vi: Thác nước đổ qua vách đá
 correct: true
 label.en: rocks at low tide
 label.vi: bãi đá lúc triều xuống
-image.brief: Dùng lại hình `tray_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
+image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 
@@ -619,7 +628,7 @@ term.en: dry
 term.vi: khô, làm khô
 example.en: In the sun, wet rocks soon dry.
 example.vi: Dưới nắng, đá ướt sẽ mau khô.
-image.brief: Dùng lại hình `tray_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
+image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 > `term.vi` có dấu phẩy: nhờ nghe thử giọng VI đọc "khô, làm khô".
@@ -667,26 +676,25 @@ image.alt.vi: Cánh đồng muối sáng loáng như tấm gương
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (tám, SK-067):** câu q4 toàn giấy cắt (hình câu hỏi `q4` dãy đồi khô dưới nắng, khung 4:3; ba thẻ dọc khoảng 0,72:1 `q4_lake`, `q4_shrink`, `q4_salt`, cùng dãy đồi và Mặt Trời làm mốc, vẽ riêng từng thẻ); câu q5 toàn giấy cắt (hình câu hỏi `q5` sân nửa nắng nửa râm, khung 4:3; ba lựa chọn 5:2 `q5_same`, `q5_sizes`, `q5_amounts`: cùng loại đĩa, cùng nét, cùng nền, khác nhau chỉ ở cỡ đồ đựng và mực nước). Không mũi tên, chữ, số, vạch đo, không vẽ làn khói cho hơi nước.
-- **Ảnh mới cần tìm (bốn):** ô Học `explore_evaporate` (vũng nước khô dần, mép còn vệt ướt), `explore_faster` (vũng nước mùa khô ở thảo nguyên châu Phi; dự phòng sông cạn Moonie, Ô-xtrây-li-a), `explore_salt_flat` (thung lũng Chết); thẻ thưởng `salt_flat_card` (Uy-u-ni).
+- **Ảnh mới cần tìm (năm):** ô Học `explore_evaporate` (vũng nước khô dần, mép còn vệt ướt), `explore_faster` (vũng nước mùa khô ở thảo nguyên châu Phi; dự phòng sông cạn Moonie, Ô-xtrây-li-a), `explore_salt_flat` (thung lũng Chết); thẻ thưởng `salt_flat_card` (Uy-u-ni); **ảnh giỏ `tray_slow_group`** (SK-117 lô 2: vũng nước lặng nâu trà, rộng hơn vũng mưa, trong bóng râm dày dưới tán rừng, dương xỉ quanh mép, không vệt nắng, không giọt mưa).
+- **Giỏ Chơi (SK-117 lô 2):** ba ảnh giỏ khác sáu thẻ. Hai thẻ mới dùng lại `arrange_noon` (*Cần ánh sáng để nhìn thấy*), `tray_air` (*Lá làm thức ăn cho cây*); cả hai đã là ảnh vuông 1:1. Bỏ món `tray_bright_sun`, `tray_windy_field` (ảnh của chúng nay là ảnh giỏ Nắng, Gió).
 - **Dùng lại từ bài 3, bài 4 của chủ đề** (key theo `_topic.md` mục "Hình dùng chung"): bài 4 `explore_zero` (câu w1); bài 3 `explore_freeze` (thẻ `q2_freeze`), `explore_melt` (thẻ `q2_melt`).
-- **Dùng lại từ chủ đề khác:** *Đại dương* bài 2 `explore_dried`; *Đại dương* bài 3 `tray_low_rocks`, `explore_wind`, `tray_waterfall`; *Núi lửa* `q3_sun` (designer vòng 2, 24/11: `tray_rain` nay là ảnh riêng giọt mưa xuống vũng nước, không dùng lại `q1_rain`); *Động đất và sóng thần* `q2`; *Vỏ Trái Đất* `tray_deep_ocean`; *Đất và nước trên Trái Đất* `tray_lake`; *Hô hấp* bài 1 `w1`; *Các loại đất ở Việt Nam* `tray_desert`; *Nắng, mưa, gió, mây* `explore_cloudy`; *Dưới lớp đất là gì* `tray_puddle` (ảnh chụp). Không dùng hình vẽ nét cũ của #1 tới #6.
-- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_evaporate` (ô Học, thẻ `q2_evaporate`, từ `evaporate`); `explore_faster` (ô Học, lựa chọn `q3_waterhole`, hình câu q6); `explore_salt_flat` (ô Học, lựa chọn `q3_salt_flat`, từ `salt_flat`); `tray_low_rocks` (câu w2, lựa chọn `q3_rocks`, từ `dry`); `tray_deep_ocean` (ô Vẫn còn đó, từ `water_vapour`); `q3_sun` (kệ, hình câu q2); `tray_rain` (kệ, lựa chọn `q3_rain`); `w1` của *Hô hấp* (kệ, hình câu q3). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác.
+- **Dùng lại từ chủ đề khác:** *Đại dương* bài 2 `explore_dried`; *Đại dương* bài 3 `q3_low_rocks`, `explore_wind`, `q3_waterfall` (trước SK-117 khoá `tray_low_rocks`, `tray_waterfall`); *Núi lửa* `q3_sun` (designer vòng 2, 24/11: `tray_rain` nay là ảnh riêng giọt mưa xuống vũng nước, không dùng lại `q1_rain`); *Động đất và sóng thần* `q2`; *Vỏ Trái Đất* `tray_deep_ocean`; *Đất và nước trên Trái Đất* `tray_lake`; *Hô hấp* bài 1 `w1`; *Các loại đất ở Việt Nam* `tray_desert`; *Nắng, mưa, gió, mây* `explore_cloudy`; *Dưới lớp đất là gì* `tray_puddle` (ảnh chụp). Không dùng hình vẽ nét cũ của #1 tới #6.
+- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_evaporate` (ô Học, thẻ `q2_evaporate`, từ `evaporate`); `explore_faster` (ô Học, lựa chọn `q3_waterhole`, hình câu q6); `explore_salt_flat` (ô Học, lựa chọn `q3_salt_flat`, từ `salt_flat`); `q3_low_rocks` của *Đại dương* bài 3 (câu w2, lựa chọn `q3_rocks`, từ `dry`); `tray_deep_ocean` (ô Vẫn còn đó, từ `water_vapour`); `q3_sun` (ảnh giỏ Nắng, hình câu q2); `tray_rain` (thẻ Chơi, lựa chọn `q3_rain`); `w1` của *Hô hấp* (ảnh giỏ Gió, hình câu q3); `explore_wind`, `tray_desert`, `explore_cloudy`, `arrange_noon`, `tray_air` (thẻ Chơi, một chỗ). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác.
 - **Không dùng:** ruộng muối, người làm muối (Quyết định 8); nồi, ấm, bếp, máy sấy; ảnh có thang nhiệt độ, nhiệt kế; làn khói hay làn trắng gợi "hơi nước" (Quyết định 5); bản đồ, ảnh vệ tinh.
-- **Màu:** Học: Muối còn lại `vang_hoe`, Bay hơi `gi_dong`, Nhanh hơn `do_son`, Vẫn còn đó `cham`, Cánh đồng muối `nau_dat`. Chơi: Nắng `vang_hoe`, Gió `gi_dong`, nhóm `limit` Lâu khô `cham`.
+- **Màu:** Học: Muối còn lại `vang_hoe`, Bay hơi `gi_dong`, Nhanh hơn `do_son`, Vẫn còn đó `cham`, Cánh đồng muối `nau_dat`. Chơi: giỏ Nắng `vang_hoe`, Gió `gi_dong`, Lâu khô `cham`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: evaporate, water_vapour, dry).
-  - Chơi: `build_tray` (`tray`): hai chỗ, hai nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, sáu món.
+  - Chơi: `sort_into_groups` (`tray`, giữ `id` khay cũ, SK-117 lô 2): ba giỏ mở cùng lúc, mỗi giỏ có ảnh; sáu thẻ, hai thẻ mỗi giỏ, thẻ nào cũng có `feedback`.
   - Khởi động: `true_false` (w1 Đúng, `recall_from.lesson: nuoc-doi-dang/nong-len-lanh-di`; w2 Đúng, `recall_from.lesson: dai-duong/bo-bien-va-vung-trieu`; w3 Sai, `recall_from.lesson: thoi-tiet-va-thien-tai/lu-lut-va-han-han`). DOK 1.
   - Quiz: `true_false` (q1 Sai; q6 Sai, `speaker: na`, `misconception: evaporated_water_is_gone`), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, ba đúng), `order_sequence` (q4, ba thẻ), `single_choice` (q5, ba lựa chọn). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài 4 (bài mới): chạy `ids` cho bài 4 trước bài này. Câu w1, thẻ `q2_freeze`, `q2_melt` dùng lại hình bài 4, bài 3 (`explore_zero`, `explore_freeze`, `explore_melt`). Bài 6 trỏ bài này ở câu w1 và dùng lại `explore_evaporate`, `explore_faster`.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Nắng chói, Gió trên đồng → đạt;
-  - chạm Mưa to → `has_limited`;
-  - chạm Nắng chói, Nắng nóng sa mạc → `missing.tray_wind_group`; chạm Biển lộng gió → `full`; bỏ Nắng nóng sa mạc, đặt Biển lộng gió → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Nắng, Gió · Lâu khô".
+  - thả Trời nhiều mây vào giỏ Nắng → thẻ bật về, hiện `feedback` "Clouds hide the sun. Is it warm and bright?";
+  - xếp Nắng sa mạc, Trưa nắng vào Nắng; Biển lộng gió, Cỏ ngả theo gió vào Gió; Mưa to, Trời nhiều mây vào Lâu khô → `done`.
 - **Số từ EN trên một màn:** Học khoảng ba mươi bảy từ (mục tiêu mười, hướng dẫn ba, năm nhãn chín, câu dài nhất mười, ô Từ mới khoảng năm), hơi quá ba mươi như #7, #8 (SK-065 Quyết định PM 2). Quiz nhiều chữ nhất: q3 (câu hỏi năm, hướng dẫn năm, năm nhãn mười bốn), q6 (khoảng hai mươi hai), q5 (câu hỏi chín, ba nhãn mười bảy).
 - **Từ EN có thể ngoài Starters/Movers:** evaporate, water vapour, puddle, salt flat, waterhole, drought, shrink, shade, fair, Celsius, degrees, Uyuni, Bolivia, icicles.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "không độ C", "bay hơi", "hơi nước", "Uy-u-ni", "Bô-li-vi-a", "một đĩa vơi", "khô, làm khô". Nghe thử EN "evaporate", "vapour", "Uyuni", "Celsius".

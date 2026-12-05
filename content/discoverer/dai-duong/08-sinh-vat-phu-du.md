@@ -60,7 +60,7 @@ explanation_correct.en: A hermit crab needs a bigger shell as it grows.
 explanation_correct.vi: Ốc mượn hồn cần vỏ to hơn khi lớn lên.
 explanation_wrong.en: The answer is the hermit crab.
 explanation_wrong.vi: Đáp án là ốc mượn hồn.
-> Ôn ví dụ ba ô Vũng triều và từ `hermit_crab` bài 7. Hình câu hỏi là vũng triều của bài 7 (designer đã chọn ảnh không có ốc mượn hồn, ghi ở brief gốc). Ba lựa chọn là ảnh kệ bài 7. Gợi ý không nói "mượn" vì tên VI "ốc mượn hồn" sẽ lộ đáp án.
+> Ôn ví dụ ba ô Vũng triều và từ `hermit_crab` bài 7. Hình câu hỏi là vũng triều của bài 7 (designer đã chọn ảnh không có ốc mượn hồn, ghi ở brief gốc). Ba lựa chọn là ảnh của bài 7 (thẻ Chơi, lựa chọn q1). Gợi ý không nói "mượn" vì tên VI "ốc mượn hồn" sẽ lộ đáp án.
 
 #### option w1_starfish
 correct: false
@@ -253,122 +253,102 @@ term_keys: plankton, drift, food_chain
 
 ## Chơi
 
-> "Một chuỗi thức ăn ở biển": kệ tám ảnh chụp, khay ba chỗ. Ba nhóm `required` theo ba ý của bài: Dùng ánh nắng (phù du giống cây), Con vật tí hon trôi theo nước (phù du động vật, tôm tí hon), Ăn phù du (cá voi lưng gù, đàn cá nhỏ). Một nhóm `limit` "Sống trên cạn" có hai bẫy của chuỗi thức ăn trên cạn bé đã học ở Explorer #3 (cỏ, châu chấu). Không mũi tên, không xếp thứ tự (thứ tự là câu q4).
-> Cả kệ là ảnh chụp.
+> SK-117 lô 1 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `56d8ba0c-…` thôi dùng) đổi sang ráp chuỗi `arrange_board` `row` (`sequence`), **capstone bậc 4** của chủ đề: sáu ô, ô một là ô mốc "Sunlight on top", năm thẻ bé đặt, **không nhãn mũi tên**. Chuỗi: Nắng ở mặt biển → Phù du xanh → Phù du con vật → Cá nhỏ → Mẩu vụn chìm → Hải sâm.
+> Ráp ý của nhiều bài: nắng chỉ ở lớp trên (bài 5 ý một), phù du hai loại (bài này ý hai), cá nhỏ ăn phù du (bài này ý ba), thức ăn chìm xuống cho con vật đáy sâu (bài 5 ô Không có cây), hải sâm trên đáy bùn (bài 1, bài 5). Bé đi từ mặt biển xuống tận đáy: một chuỗi thức ăn nối cả đại dương.
+> **Lệch Bảng rà:** Bảng rà ghi "phù du giống cây → phù du con vật → cá nhỏ ở rạn → cá lớn → cá voi". Bỏ đoạn "cá lớn → cá voi": cá voi lưng gù, cá voi xanh ăn phù du và tôm tí hon, **không** ăn cá lớn; đặt cá voi sau cá lớn là dạy ngược ô Thức ăn của nhiều loài và câu q6 (`big_animals_eat_big_food`). Đoạn "cá lớn" cũng trùng câu q4 (… cá nhỏ → cá ngừ). Thay bằng nhánh đi xuống đáy, nối bài 5 và bài 1 (đúng tinh thần ráp hình lớn nhiều bài).
+> Kiểm trùng Quiz: câu q4 xếp bốn thẻ phù du giống cây → tôm tí hon → cá nhỏ → cá ngừ; Chơi trùng ba mắt giữa (phù du xanh, phù du con vật, cá nhỏ) nhưng mở hai đầu mới (nắng, đáy sâu). Ghi cho PM (đề xuất ở ticket).
+> Bỏ khay cũ: ảnh gốc `tray_diatoms` chuyển sang thẻ `q4_plankton` (hình câu q2 trỏ theo); ảnh gốc `tray_grass` chuyển về thẻ `tray_grass` ở bài *Lưới thức ăn* (`bao-ve-thien-nhien/luoi-thuc-an`, ba bài *Bảo vệ thiên nhiên* trỏ theo); `tray_humpbacks`, `tray_krill`, `tray_grasshopper` là "Dùng lại hình", bỏ không ảnh hưởng gốc. Ý "chuỗi trên cạn khác chuỗi ở biển" (nhóm `limit` cũ) đã ở ô Chuỗi thức ăn.
+> Sáu thẻ ảnh chụp (ảnh phóng to tính là ảnh chụp), không ảnh mới: ba giữ khoá cũ, ba dùng lại.
 
-### tray
-id: 56d8ba0c-8b60-4c2a-b8a2-7ba2d00d74f3
-type: build_tray
+### arrange
+id: 17ecab75-fee9-4736-b1fb-a79d083a9b8c
+type: arrange_board
 version: 1
-prompt.en: Find three parts of one sea food chain
-prompt.vi: Tìm ba thành phần của một chuỗi thức ăn ở biển
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Start with sunlight users. End with a plankton eater.
-messages.start.vi: Bắt đầu từ loài dùng ánh nắng. Kết thúc bằng con vật ăn phù du.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! That is a sea food chain.
-messages.balanced.vi: Tuyệt! Đó là một chuỗi thức ăn ở biển.
-messages.has_limited.en: That lives on land, not in the sea.
-messages.has_limited.vi: Thứ đó sống trên cạn, không sống ở biển.
-messages.missing.tray_sun_group.en: You still need plankton that uses sunlight.
-messages.missing.tray_sun_group.vi: Em còn thiếu loại phù du dùng ánh nắng.
-messages.missing.tray_tiny_group.en: You still need a tiny animal drifter.
-messages.missing.tray_tiny_group.vi: Em còn thiếu một con vật tí hon trôi theo nước.
-messages.missing.tray_eater_group.en: You still need an animal that eats plankton.
-messages.missing.tray_eater_group.vi: Em còn thiếu một con vật ăn phù du.
+layout: row
+prompt.en: Food in the sea starts with sunlight. Where does it go?
+prompt.vi: Thức ăn ở biển bắt đầu từ ánh nắng. Rồi nó đi đâu?
+fixed: arrange_s1
+messages.start.en: Sunlight is first. What uses it next?
+messages.start.vi: Ánh nắng ở ô đầu. Ai dùng nó tiếp theo?
+messages.done.en: Great! Food from sunlight reaches all the way to the deep.
+messages.done.vi: Tuyệt! Thức ăn từ ánh nắng đi xuống tận biển sâu.
+> `prompt` sáu và năm từ; `start` ba và bốn từ; `done` mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, sáu nhãn thẻ, năm `feedback`).
 
-#### group tray_sun_group
-label.en: Uses sunlight
-label.vi: Dùng ánh nắng
-color: vang_hoe
-role: required
+#### slot arrange_s1
+answer: arrange_sun
 
-#### group tray_tiny_group
-label.en: Tiny animal drifter
-label.vi: Con vật tí hon trôi theo nước
-color: cham
-role: required
+#### slot arrange_s2
+answer: tray_green
 
-#### group tray_eater_group
-label.en: Eats plankton
-label.vi: Ăn phù du
-color: do_son
-role: required
+#### slot arrange_s3
+answer: tray_copepod
 
-#### group tray_land_group
-label.en: Lives on land
-label.vi: Sống trên cạn
-color: nau_dat
-role: limit
+#### slot arrange_s4
+answer: tray_fish
 
-#### item tray_humpbacks
-label.en: Humpback whales
-label.vi: Cá voi lưng gù
-group: tray_eater_group
-image.brief: Dùng lại hình `explore_humpback` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
-image.alt.en: A big whale and a baby whale swimming
-image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
-> Nhãn số nhiều vì ảnh có hai con (mẹ và con). [CẦN KIỂM] Cá voi lưng gù ăn krill và cá nhỏ thành đàn.
+#### slot arrange_s5
+answer: arrange_sinking
 
-#### item tray_diatoms
-label.en: Glassy plankton like tiny plants
-label.vi: Phù du giống cây tí hon, vỏ như thuỷ tinh
-group: tray_sun_group
-image.brief: [ảnh] Ảnh phóng to tảo silic: nhiều vỏ hình đĩa, hình que, hình thuyền trong suốt như thuỷ tinh, có màu vàng nâu bên trong; nền tối hay nền sáng trơn; ảnh NOAA phạm vi công cộng hay CC BY; không vạch tỉ lệ, không chữ. Khác `explore_drift` (ảnh này chỉ có tảo, không có con vật). Hình câu hỏi q2, thẻ câu q4 dùng lại. Từ khoá tìm ảnh (EN): diatoms microscope glass shapes
-image.alt.en: Tiny glassy shapes, magnified many times
-image.alt.vi: Những hình thù tí hon như thuỷ tinh, phóng to rất nhiều lần
+#### slot arrange_s6
+answer: arrange_sea_cucumber
 
-#### item tray_grass
-label.en: Grass in a field
-label.vi: Cỏ ngoài đồng
-group: tray_land_group
-image.brief: [ảnh] Bãi cỏ xanh mọc dày ngoài đồng, chụp gần ngang mặt cỏ, trời nắng; không người, không con vật, không hàng rào, không chữ. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
-image.alt.en: Thick green grass in the sun
-image.alt.vi: Cỏ xanh mọc dày dưới nắng
+#### card arrange_sinking
+label.en: Sinking bits
+label.vi: Mẩu vụn chìm
+feedback.en: Leftover bits sink down from above. What lives above?
+feedback.vi: Mẩu vụn từ phía trên chìm xuống. Phía trên có gì?
+image.brief: Dùng lại hình `q5` ở bài `dai-duong/bien-sau-toi-tam`. Từ khoá tìm ảnh (EN): marine snow deep sea NOAA
+image.alt.en: Tiny white bits floating in blue water
+image.alt.vi: Những mẩu trắng tí hon lơ lửng trong nước xanh
+> [CẦN KIỂM] "Tuyết biển" gồm xác phù du, phân của con vật ở lớp nước trên, chìm dần xuống đáy, là thức ăn của hải sâm và nhiều con vật đáy sâu.
 
-#### item tray_krill
-label.en: Krill
-label.vi: Tôm tí hon
-group: tray_tiny_group
-image.brief: Dùng lại hình `q1_food` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): Antarctic krill swarm underwater
-image.alt.en: A swarm of tiny pink shrimp
-image.alt.vi: Một đàn tôm tí hon màu hồng
-> [CẦN KIỂM] Krill được tính là phù du động vật (trôi theo dòng nước, bơi yếu so với dòng chảy).
-
-#### item tray_copepod
-label.en: Tiny animal plankton
-label.vi: Con vật phù du tí hon
-group: tray_tiny_group
+#### card tray_copepod
+label.en: Animal plankton
+label.vi: Phù du con vật
+feedback.en: This tiny animal eats green plankton. Which comes first?
+feedback.vi: Con vật tí hon này ăn phù du xanh. Cái nào có trước?
 image.brief: [ảnh] Ảnh phóng to một con giáp xác chân chèo (copepod) hay ấu trùng cua tí hon: thân trong suốt, râu dài, có chân, thấy chấm mắt; nền tối hay nền sáng trơn; ảnh NOAA phạm vi công cộng hay CC BY; không vạch tỉ lệ, không chữ. Phần dưới hình ghép `explore_two_kinds`, từ `plankton` dùng lại. Từ khoá tìm ảnh (EN): copepod microscope plankton
 image.alt.en: A tiny see-through animal with long feelers
 image.alt.vi: Con vật tí hon trong suốt có râu dài
 
-#### item tray_grasshopper
-label.en: Grasshopper
-label.vi: Con châu chấu
-group: tray_land_group
-image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
-image.alt.en: A grasshopper on a leaf
-image.alt.vi: Con châu chấu trên lá
-
-#### item tray_green
-label.en: Green plankton like tiny plants
-label.vi: Phù du xanh giống cây tí hon
-group: tray_sun_group
+#### card tray_green
+label.en: Green plankton
+label.vi: Phù du xanh
+feedback.en: It uses sunlight to make food. What does it need?
+feedback.vi: Nó dùng ánh nắng làm thức ăn. Nó cần gì trước?
 image.brief: [ảnh] Ảnh phóng to phù du thực vật màu xanh lục: những tế bào tròn hay chuỗi tế bào xanh, nền tối hay nền sáng trơn; ảnh NOAA phạm vi công cộng hay CC BY; không vạch tỉ lệ, không chữ; không ảnh vệt tảo trên mặt biển nhìn từ vệ tinh. Phần trên hình ghép `explore_two_kinds`, hình câu hỏi q5 dùng lại. Từ khoá tìm ảnh (EN): green phytoplankton microscope
 image.alt.en: Tiny green living things, magnified many times
 image.alt.vi: Sinh vật xanh tí hon, phóng to rất nhiều lần
 
-#### item tray_fish
-label.en: Small silver fish
-label.vi: Đàn cá nhỏ vảy bạc
-group: tray_eater_group
+#### card arrange_sun
+label.en: Sunlight on top
+label.vi: Nắng ở mặt biển
+image.brief: Dùng lại hình `q5_top`. Từ khoá tìm ảnh (EN): sunbeams underwater ocean surface
+image.alt.en: Sunlight shining through the top of the sea
+image.alt.vi: Nắng chiếu xuyên qua lớp nước trên mặt biển
+> Ô mốc, không cần `feedback`. Thẻ vuông 1:1: designer cắt riêng bản vuông từ cùng ảnh gốc (lựa chọn `q5_top` là bản 5:2).
+
+#### card arrange_sea_cucumber
+label.en: Sea cucumber
+label.vi: Hải sâm
+feedback.en: It lives on the deep mud. What falls to it?
+feedback.vi: Nó sống trên bùn đáy sâu. Thứ gì rơi xuống cho nó?
+image.brief: Dùng lại hình `tray_deep_mud` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): NOAA abyssal plain sea cucumber deep seafloor
+image.alt.en: A sea cucumber on flat, dark mud
+image.alt.vi: Hải sâm trên đáy bùn phẳng, tối
+> [CẦN KIỂM] Hải sâm biển sâu ăn chất hữu cơ lắng trong bùn, phần lớn từ "tuyết biển" chìm xuống (như dòng `>` câu q5 bài 5).
+
+#### card tray_fish
+label.en: Small fish
+label.vi: Cá nhỏ
+feedback.en: Small fish eat tiny animal plankton. Which comes first?
+feedback.vi: Cá nhỏ ăn phù du con vật. Cái nào có trước?
 image.brief: Dùng lại hình `q3_silver_fish` ở bài `dai-duong/bien-sau-toi-tam`. Từ khoá tìm ảnh (EN): silver fish school sunlight underwater
 image.alt.en: Silver fish flashing in the sunlight
 image.alt.vi: Đàn cá vảy bạc lấp lánh dưới nắng
-> [CẦN KIỂM] Đàn cá nhỏ (cá cơm, cá trích) ăn phù du.
+> [CẦN KIỂM] Đàn cá nhỏ (cá cơm, cá trích) ăn phù du, cả phù du con vật.
+> Sáu thẻ, năm thẻ bé đặt (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất mười lăm ký tự ("Sunlight on top"), VI dài nhất mười lăm ("Nắng ở mặt biển"); trong ngưỡng hàng sáu ô (SK-098: EN tối đa mười tám). `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
+> Số chỗ dùng ảnh trong bài (tối đa ba): `tray_green` ba (hình ghép `explore_two_kinds`, hình câu q5, thẻ này); `tray_copepod` ba (hình ghép, từ `plankton`, thẻ này); `q3_silver_fish` ba (lựa chọn q3, thẻ q4, thẻ này); `q5_top` hai; `tray_deep_mud` hai (lựa chọn q5, thẻ này); ảnh tuyết biển một.
 
 ## Quiz
 
@@ -430,14 +410,14 @@ version: 1
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `tray_diatoms`. Từ khoá tìm ảnh (EN): diatoms microscope glass shapes
+image.brief: Dùng lại hình `q4_plankton`. Từ khoá tìm ảnh (EN): diatoms microscope glass shapes
 image.alt.en: Tiny glassy shapes, magnified many times
 image.alt.vi: Những hình thù tí hon như thuỷ tinh, phóng to rất nhiều lần
 sentence.en: Plankton cannot swim far. They {1} with the water.
 sentence.vi: Phù du không bơi xa được. Chúng {1} theo dòng nước.
 answers: q2_drift
-hint.en: Think of a leaf floating down a stream.
-hint.vi: Em nghĩ tới chiếc lá trôi trên dòng suối nhé.
+hint.en: Think of a leaf on a moving stream.
+hint.vi: Em nghĩ tới chiếc lá nằm trên dòng suối đang chảy nhé.
 explanation_correct.en: Waves and currents carry plankton all over the ocean.
 explanation_correct.vi: Sóng và dòng nước mang phù du đi khắp đại dương.
 explanation_wrong.en: The answer is drift. Plankton go where water goes.
@@ -561,14 +541,14 @@ image.alt.vi: Con cá ngừ lớn bơi trong nước xanh
 #### item q4_plankton
 label.en: plankton like tiny plants
 label.vi: phù du giống cây tí hon
-image.brief: Dùng lại hình `tray_diatoms`. Từ khoá tìm ảnh (EN): diatoms microscope glass shapes
+image.brief: [ảnh] Ảnh phóng to tảo silic: nhiều vỏ hình đĩa, hình que, hình thuyền trong suốt như thuỷ tinh, có màu vàng nâu bên trong; nền tối hay nền sáng trơn; ảnh NOAA phạm vi công cộng hay CC BY; không vạch tỉ lệ, không chữ. Khác `explore_drift` (ảnh này chỉ có tảo, không có con vật). Thẻ dọc khoảng 0,72 trên 1; hình câu hỏi q2 dùng lại. Gốc chuyển từ món kệ `tray_diatoms` (SK-117, 05/12): designer đổi khoá file chọn ảnh. Từ khoá tìm ảnh (EN): diatoms microscope glass shapes
 image.alt.en: Tiny glassy shapes, magnified many times
 image.alt.vi: Những hình thù tí hon như thuỷ tinh, phóng to rất nhiều lần
 
 #### item q4_krill
 label.en: krill
 label.vi: tôm tí hon
-image.brief: Dùng lại hình `q1_food` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): Antarctic krill swarm underwater
+image.brief: Cùng ảnh đàn tôm tí hon của `q1_food` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`, nhưng mục gốc riêng ở đây: giữ bản cắt vuông cũ của `tray_krill` (thẻ dọc, khác bản cắt 5:2 của `q1_food`); từ `krill` trỏ về thẻ này. Từ khoá tìm ảnh (EN): Antarctic krill swarm underwater
 image.alt.en: A swarm of tiny pink shrimp
 image.alt.vi: Một đàn tôm tí hon màu hồng
 
@@ -695,7 +675,7 @@ term.en: krill
 term.vi: tôm tí hon
 example.en: Blue whales eat huge numbers of krill.
 example.vi: Cá voi xanh ăn rất nhiều tôm tí hon.
-image.brief: Dùng lại hình `q1_food` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): Antarctic krill swarm underwater
+image.brief: Dùng lại hình `q4_krill`. Từ khoá tìm ảnh (EN): Antarctic krill swarm underwater
 image.alt.en: A swarm of tiny pink shrimp
 image.alt.vi: Một đàn tôm tí hon màu hồng
 > "Tôm tí hon" là cách gọi VI của krill trong cả chủ đề (không dùng "nhuyễn thể" vì tiếng Việt thường ngày dùng chữ này cho ốc, trai, mực). Nghe thử.
@@ -733,26 +713,25 @@ image.alt.vi: Bờ biển đêm sáng lên vì sóng xanh
 ## Ghi chú cho hoạ sĩ
 
 - **Không có hình giấy cắt mới.** Ô `explore_two_kinds` là hình ghép hai ảnh phóng to (`tray_green` trên, `tray_copepod` dưới), xếp trên dưới cho vừa khung dọc 0,8 tới 0,89 trên 1 (luật khung 1, `TEMPLATE.md`).
-- **Ảnh mới cần tìm (mười hai):** `explore_drift` (nhiều loại phù du phóng to), `explore_eaters` (cá voi xanh), `explore_glow_sea` (sóng phát sáng), `tray_diatoms` (tảo silic), `tray_green` (phù du xanh), `tray_copepod` (giáp xác chân chèo), `tray_grass` (bãi cỏ), `q2_fly` (hải âu bay), `q2_dig` (cua đào hang), `q4_tuna` (cá ngừ bơi), `q5_top` (nắng xuyên mặt biển, Ifremer khung 913, cắt 5:2), `glowing_sea_card`. Ảnh phóng to: không vạch tỉ lệ, không chữ, không số in trên ảnh.
+- **Ảnh mới cần tìm (mười hai):** `explore_drift` (nhiều loại phù du phóng to), `explore_eaters` (cá voi xanh), `explore_glow_sea` (sóng phát sáng), `q4_plankton` (tảo silic; trước 05/12 khoá `tray_diatoms`), `tray_green` (phù du xanh), `tray_copepod` (giáp xác chân chèo), `q2_fly` (hải âu bay), `q2_dig` (cua đào hang), `q4_tuna` (cá ngừ bơi), `q5_top` (nắng xuyên mặt biển, Ifremer khung 913, cắt 5:2), `glowing_sea_card`. Ảnh phóng to: không vạch tỉ lệ, không chữ, không số in trên ảnh.
 - **Ảnh biển phát sáng:** nhiều ảnh là phơi sáng lâu, chỉnh màu mạnh; nhận được nếu giấy phép hợp lệ, nhưng loại ảnh ghép hay ảnh tô màu giả (ghi ở file chọn ảnh). Không ảnh có người đứng trong nước sáng.
 - **Không dùng:** tảo nở hoa, nước đỏ, vệt tảo nhìn từ vệ tinh (#14); cá trên boong, ở chợ, mắc câu; cá voi cạnh thuyền.
-- **Dùng lại:** bài 1 `tray_seagrass`, `tray_deep_mud` (lựa chọn q5, cắt 5:2); bài 5 `explore_far_below`, `q3_silver_fish`; bài 6 `q1_food`, `explore_humpback`, `w1_sand`; bài 7 `explore_pool`, `q1_cling` (sao biển tím, câu w1), `tray_hermit`, `tray_barnacles`; *Vỏ Trái Đất* `tray_deep_ocean`; *Hô hấp* bài 4 `q5_bubbles`; Explorer *Nơi sống trên Trái Đất* bài 5 `ocean`, `explore_reef`, `explore_deep`; Explorer *Côn trùng* `explore_insects`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy`.
-- **Một câu, một kệ, một kiểu hình:** kệ Chơi và mọi câu Khởi động, Quiz là ảnh chụp (ảnh phóng to tính là ảnh chụp).
-- **Màu ô Học:** Chuỗi thức ăn `nau_dat`, Trôi theo nước `cham`, Hai loại `vang_hoe`, Thức ăn của nhiều loài `do_son`, Sóng phát sáng `gi_dong`. **Chơi:** Dùng ánh nắng `vang_hoe`, Con vật tí hon `cham`, Ăn phù du `do_son`, nhóm `limit` `nau_dat`.
+- **SK-117 (Chơi `row` sáu thẻ):** không ảnh mới. Ảnh `tray_grass` (bãi cỏ) nay có gốc ở thẻ `tray_grass` bài *Lưới thức ăn* (`bao-ve-thien-nhien`); designer đổi chỗ ghi mục chọn ảnh. Thẻ `arrange_sun` cắt bản vuông 1:1 từ ảnh gốc của `q5_top` (Mặt Trời nhìn từ dưới nước; mục riêng, chép nguyên credit). Thẻ `q4_krill` là mục gốc giữ bản cắt vuông cũ của `tray_krill` (cùng ảnh `q1_food` bài 6, khác bản cắt), từ `krill` trỏ về đây; thẻ `arrange_sea_cucumber` dùng bản vuông sẵn có của `tray_deep_mud`.
+- **Dùng lại:** bài 1 `tray_seagrass`, `tray_deep_mud` (lựa chọn q5 cắt 5:2, thẻ Chơi); bài 5 `explore_far_below`, `q3_silver_fish`, `q5` (tuyết biển, thẻ `arrange_sinking`); bài 6 `q1_food`, `explore_humpback`, `w1_sand`; bài 7 `explore_pool`, `q1_cling` (sao biển tím, câu w1), `tray_hermit`, `tray_barnacles`; *Vỏ Trái Đất* `tray_deep_ocean`; *Hô hấp* bài 4 `q5_bubbles`; Explorer *Nơi sống trên Trái Đất* bài 5 `ocean`, `explore_reef`, `explore_deep`; Explorer *Côn trùng* `explore_insects`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy`.
+- **Một câu, một bảng, một kiểu hình:** sáu thẻ Chơi và mọi câu Khởi động, Quiz là ảnh chụp (ảnh phóng to tính là ảnh chụp).
+- **Màu ô Học:** Chuỗi thức ăn `nau_dat`, Trôi theo nước `cham`, Hai loại `vang_hoe`, Thức ăn của nhiều loài `do_son`, Sóng phát sáng `gi_dong`. **Chơi:** hàng `row` không màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: plankton, drift, food_chain).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, tám món.
+  - Chơi: `arrange_board` (`arrange`, id mới để trống; id khay cũ `56d8ba0c-…` thôi dùng) `layout: row`, sáu ô, `fixed: arrange_s1`, không nhãn mũi tên, không hình nền; năm thẻ bé đặt có `feedback`. `thinking_tool: sequence`, capstone bậc 4.
   - Khởi động: `single_choice` (w1), `true_false` (w2 Đúng, w3 Sai). DOK 1.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, ba đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: big_animals_eat_big_food`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ bài 7, bài 1, bài 4 cùng chủ đề (phải có id trước). Hình dùng lại trỏ bài 1, 5, 6, 7.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Phù du giống cây tí hon vỏ như thuỷ tinh, Tôm tí hon, Cá voi lưng gù → `balanced`;
-  - chạm Con châu chấu → `has_limited`;
-  - chạm Phù du xanh, Tôm tí hon, Con vật phù du tí hon → `missing.tray_eater_group` (khay đủ ba món); chạm Đàn cá nhỏ vảy bạc → `full`; bỏ Con vật phù du tí hon, đặt Đàn cá nhỏ → `balanced`.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Dùng ánh nắng, Con vật tí hon trôi theo nước, Ăn phù du · Không: Sống trên cạn".
+  - ô một đặt sẵn Nắng ở mặt biển; kéo Cá nhỏ vào ô hai → thẻ bật lại, hiện `feedback` của Cá nhỏ; kéo Hải sâm vào ô năm → `feedback` của Hải sâm;
+  - ô hai tới ô sáu: Phù du xanh, Phù du con vật, Cá nhỏ, Mẩu vụn chìm, Hải sâm → `done`.
 - **Số từ EN trên màn Học:** khoảng bốn mươi (mục tiêu 9, hướng dẫn 3, năm nhãn 11, chữ dài nhất là ô Hai loại 13 (hai câu chín và bốn từ), ô Từ mới 4). Quá ba mươi như #7 (SK-065 Quyết định PM 2); mỗi câu vẫn tối đa mười từ.
 - **Từ EN có thể ngoài Starters, Movers:** plankton, drift, drifter, algae, krill, magnify, magnified, barnacles, seagrass, tuna, currents, Maldives, Puerto Rico. Nghe thử giọng EN "plankton", "krill"; giọng VI "phù du", "tôm tí hon", "Man-đi-vơ", "Pu-éc-tô Ri-cô".
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—".

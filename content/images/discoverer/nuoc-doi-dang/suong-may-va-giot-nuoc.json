@@ -83,45 +83,15 @@
       },
       "note": "Thomas Bresson (CC BY 3.0), dãy Jura (Pháp): sương mù trắng phủ kín thung lũng, đồi rừng nhô lên, nhìn từ trên cao lúc sáng sớm; không người, nhà, đường."
     },
-    "tray.tray_dew_web": {
-      "same_as": "learn.explore.explore_dew"
-    },
-    "tray.tray_stream": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Creek_04109.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Coal_Creek_04109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Coal Creek 04109",
-      "author": "Walter Siegmund",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
-      "crop": {
-        "left": 0.0,
-        "top": 0.2252,
-        "width": 1.0,
-        "height": 0.7496
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/suong-may-va-giot-nuoc.arrange.background_image.jpg",
+        "method": "drawn"
       },
-      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho kệ 1:1."
+      "title": "Sky, valley air and grass, from top to bottom",
+      "note": "SK-117 lô 2 (designer 05/12): nền bảng stack 5:6 (854×1024), giấy cắt style E, ba tầng cao bằng nhau: trời xanh nhạt có Mặt Trời vàng hoè nhỏ ở góc · thung lũng giữa hai sườn đồi xanh thẫm, đáy có cỏ và vệt sông · cận cảnh ngọn cỏ ba lớp màu và ba lá to. Không mây, sương mù, giọt nước, chữ, mũi tên. design/illustrations/nuoc-doi-dang/sk117.mjs."
     },
-    "tray.tray_valley_fog": {
-      "same_as": "learn.explore.explore_fog"
-    },
-    "tray.tray_white_cloud": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cumulus congestus clouds (27075262952)",
-      "author": "HO JJ from Taipei, Taiwan",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.1665,
-        "top": 0.0,
-        "width": 0.6669,
-        "height": 1.0
-      },
-      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat q2.q2_cloud (discoverer), cắt riêng cho kệ 1:1."
-    },
-    "tray.tray_dew_grass": {
+    "arrange.tray_dew_grass": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Drops_of_Dew_on_Prairie_Cordgrass_(12757967783).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Drops_of_Dew_on_Prairie_Cordgrass_%2812757967783%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -137,54 +107,37 @@
       },
       "note": "USFWS Mountain-Prairie (PD): giọt sương tròn trong veo trên ngọn cỏ, nền xanh mờ."
     },
-    "tray.tray_waterfall": {
-      "source": "Openverse/StockSnap",
-      "openverse_id": "a5965540-a4c2-4f15-b448-38cf87385967",
-      "source_url": "https://stocksnap.io/photo/waterfall-forest-I9KYDCMQK0",
-      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/I9KYDCMQK0.jpg",
-      "title": "Waterfall Forest",
-      "author": "Bonnie Moreland",
+    "arrange.arrange_cloud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus congestus clouds (27075262952)",
+      "author": "HO JJ from Taipei, Taiwan",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.1672,
+        "left": 0.25,
         "top": 0.0,
-        "width": 0.6656,
+        "width": 0.6667,
         "height": 1.0
       },
-      "note": "Chép mục dai-duong/song-va-thuy-trieu tray.tray_waterfall (discoverer), cắt riêng cho kệ 1:1."
+      "note": "SK-117 lô 2 (designer 05/12): cùng ảnh q2_cloud của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat (chép nguyên credit), crop vuông quanh đám mây tích, chỉ thấy trời."
     },
-    "tray.tray_sea_fog": {
+    "arrange.arrange_fog": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bering_sea_in_mist_foggy_scenics.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bering_sea_in_mist_foggy_scenics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Bering sea in mist foggy scenics",
-      "author": "Sowls Art, U.S. Fish and Wildlife Service",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Bering_sea_in_mist_foggy_scenics.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vallee-brouillard.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Vallee-brouillard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Vallee-brouillard",
+      "author": "Thomas Bresson",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
-        "left": 0.0638,
+        "left": 0.1734,
         "top": 0.0,
-        "width": 0.6723,
+        "width": 0.6531,
         "height": 1.0
       },
-      "note": "Sowls Art, U.S. Fish and Wildlife Service (PD): sương mù dày phủ vách đá ven biển Bering, mặt nước mờ; không tàu, nhà, đèn biển, người."
-    },
-    "tray.tray_peak_cloud": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ergaki,_Peak_Ptitsa,_Peak_Zvezdny,_Mountain_ridge_in_clouds,_Sayan_Mountains,_Siberia,_Russia.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ergaki%2C_Peak_Ptitsa%2C_Peak_Zvezdny%2C_Mountain_ridge_in_clouds%2C_Sayan_Mountains%2C_Siberia%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Ergaki, Peak Ptitsa, Peak Zvezdny, Mountain ridge in clouds, Sayan Mountains, Siberia, Russia",
-      "author": "Vyacheslav Argenberg",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.0167,
-        "top": 0.0,
-        "width": 0.6666,
-        "height": 1.0
-      },
-      "note": "Vyacheslav Argenberg (CC BY 4.0), dãy Ergaki (Xi-bia): mây trắng vắt ngang đỉnh núi đá xám, ảnh màu; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh đen trắng."
+      "note": "SK-117 lô 2 (designer 05/12): cùng ảnh explore_fog (chép nguyên credit), crop vuông cho thẻ ráp hình: giữ đỉnh đồi rừng nhô lên và biển sương mù bên dưới."
     },
     "q1": {
       "source": "Wikimedia Commons",
@@ -398,14 +351,27 @@
       "same_as": "q2.q2_condense"
     },
     "vocab.dew": {
-      "same_as": "tray.tray_dew_grass"
+      "same_as": "arrange.tray_dew_grass"
     },
     "vocab.droplet": {
       "same_as": "learn.explore.explore_cloudy",
       "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
     },
     "vocab.fog": {
-      "same_as": "tray.tray_sea_fog"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bering_sea_in_mist_foggy_scenics.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bering_sea_in_mist_foggy_scenics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bering sea in mist foggy scenics",
+      "author": "Sowls Art, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bering_sea_in_mist_foggy_scenics.jpg",
+      "crop": {
+        "left": 0.0638,
+        "top": 0.0,
+        "width": 0.6723,
+        "height": 1.0
+      },
+      "note": "Sowls Art, U.S. Fish and Wildlife Service (PD): sương mù dày phủ vách đá ven biển Bering, mặt nước mờ; không tàu, nhà, đèn biển, người. SK-117 lô 2 (designer 05/12): mục gốc chuyển từ món kệ tray.tray_sea_fog (kệ bỏ) sang từ fog, giữ nguyên ảnh và crop."
     },
     "vocab.mist": {
       "source": "Wikimedia Commons",

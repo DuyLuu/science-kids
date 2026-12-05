@@ -152,7 +152,7 @@ label.vi: Vật rắn
 color: nau_dat
 sentence.en: A solid keeps its own shape.
 sentence.vi: Vật rắn giữ nguyên hình dạng của nó.
-image.brief: [ảnh] Bờ suối khô phủ đầy đá cuội tròn nhẵn đủ cỡ, đủ màu (xám, nâu, trắng), chụp gần từ trên xuống; không người, không tay, không chữ, không thước đo. Món kệ `tray_pebbles`, lựa chọn `q3_pebbles` dùng lại; bài 3 (món kệ, lựa chọn q1) dùng lại. Từ khoá tìm ảnh (EN): river pebbles stones close up
+image.brief: [ảnh] Bờ suối khô phủ đầy đá cuội tròn nhẵn đủ cỡ, đủ màu (xám, nâu, trắng), chụp gần từ trên xuống; không người, không tay, không chữ, không thước đo. Thẻ Chơi `tray_pebbles`, lựa chọn `q3_pebbles` dùng lại; bài 3 (lựa chọn q1) dùng lại. Từ khoá tìm ảnh (EN): river pebbles stones close up
 image.alt.en: Smooth pebbles of many sizes
 image.alt.vi: Những hòn cuội nhẵn đủ cỡ
 examples.1.en: pebbles, logs and ice
@@ -231,63 +231,53 @@ term_keys: solid, liquid, gas
 
 ## Chơi
 
-> "Tìm một vật rắn, một chất lỏng, một chất khí" (SK-067 mục B bài 1: ba nhóm `required` Rắn · Lỏng · Khí). Bé chọn đủ một món mỗi nhóm. Trò chơi dùng ngay ba ý chính.
-> Bẫy: cát (đổ được nhưng là vật rắn, ý của câu q6), gió (không thấy gì "ở trong hình", nhưng gió là không khí chuyển động, là chất khí). Nhóm `limit` "Chỉ là ánh sáng" (cầu vồng, tia nắng): thứ thấy được mà không phải vật rắn, chất lỏng hay chất khí.
-> Cả kệ là ảnh chụp.
-> [CẦN KIỂM] Ánh sáng không phải vật rắn, chất lỏng hay chất khí (cầu vồng là ánh sáng đi qua giọt nước; chữ cho trẻ chỉ nói "ánh sáng").
+> SK-117 lô 2 (content-editor 05/12, nháp AI): khay cũ `build_tray` đổi sang xếp vào giỏ `sort_into_groups`, ba giỏ mở cùng lúc: "Solid" · "Vật rắn", "Liquid" · "Chất lỏng", "Gas" · "Chất khí". Sáu thẻ ảnh chụp, hai thẻ mỗi giỏ (bậc 1, như Bảng rà). Trò chơi dùng ngay ba ý chính.
+> Thẻ sát ranh giới: cát (đổ được nhưng là vật rắn, ý của câu q6), mật ong (chảy chậm nhưng vẫn là chất lỏng), gió (không thấy gì trong hình, nhưng gió là không khí chuyển động).
+> Bỏ nhóm `limit` "Chỉ là ánh sáng" (cầu vồng, tia nắng): giỏ Discoverer không có bẫy, và ý "ánh sáng không phải vật rắn, chất lỏng hay chất khí" không phải ý chính của bài. Ảnh gốc `tray_rainbow` thôi dùng ở bài này (không bài nào khác trỏ tới); `tray_sunbeams` là "Dùng lại hình", bỏ không ảnh hưởng gốc.
+> Ảnh giỏ khác vật với mọi thẻ: Vật rắn là tảng băng trên bãi cát đen (`q3_ice`, cũng dạy băng là vật rắn), Chất lỏng là thác nước giữa rừng (`q3_waterfall`), Chất khí là bầu trời trong (`explore_sky` bài 2). Cả màn là ảnh chụp, không ảnh mới.
 
 ### tray
 id: 101e5e7b-4dad-4cd1-a7cd-277c0937eb6e
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find a solid, a liquid and a gas
-prompt.vi: Tìm một vật rắn, một chất lỏng và một chất khí
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one solid, one liquid and one gas.
-messages.start.vi: Em chọn một vật rắn, một chất lỏng và một chất khí nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You found all three kinds.
-messages.balanced.vi: Tuyệt! Em đã tìm đủ cả ba loại.
-messages.has_limited.en: Light is not a solid, a liquid or a gas.
-messages.has_limited.vi: Ánh sáng không phải vật rắn, chất lỏng hay chất khí.
-messages.missing.tray_solid_group.en: You still need a solid.
-messages.missing.tray_solid_group.vi: Em còn thiếu một vật rắn.
-messages.missing.tray_liquid_group.en: You still need a liquid.
-messages.missing.tray_liquid_group.vi: Em còn thiếu một chất lỏng.
-messages.missing.tray_gas_group.en: You still need a gas.
-messages.missing.tray_gas_group.vi: Em còn thiếu một chất khí.
+prompt.en: Which is each one: solid, liquid or gas?
+prompt.vi: Mỗi thứ là vật rắn, chất lỏng hay chất khí?
+messages.start.en: Does it keep its shape, flow, or spread out?
+messages.start.vi: Nó giữ nguyên hình dạng, chảy được, hay lan ra khắp nơi?
+messages.done.en: Great! Solids keep their shape. Liquids flow. Gases spread out.
+messages.done.vi: Tuyệt! Vật rắn giữ nguyên hình dạng. Chất lỏng chảy được. Chất khí lan ra.
+> `prompt` tám từ; `start` chín từ; `done` ba câu, mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, sáu nhãn thẻ, sáu `feedback`; tên ba giỏ giữ chữ cũ).
 
 #### group tray_solid_group
 label.en: Solid
 label.vi: Vật rắn
 color: nau_dat
-role: required
+image.brief: Dùng lại hình `q3_ice`. Từ khoá tìm ảnh (EN): ice chunk black sand beach
+image.alt.en: A chunk of ice on a black beach
+image.alt.vi: Tảng băng nằm trên bãi cát đen
 
 #### group tray_liquid_group
 label.en: Liquid
 label.vi: Chất lỏng
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `q3_waterfall`. Từ khoá tìm ảnh (EN): waterfall forest cliff
+image.alt.en: A waterfall pouring over a cliff
+image.alt.vi: Thác nước đổ xuống vách đá
 
 #### group tray_gas_group
 label.en: Gas
 label.vi: Chất khí
 color: vang_hoe
-role: required
-
-#### group tray_light_group
-label.en: Just light
-label.vi: Chỉ là ánh sáng
-color: cham
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Vật rắn, Chất lỏng, Chất khí · Chỉ là ánh sáng".
+image.brief: Dùng lại hình `explore_sky` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): clear blue sky flat grassy field
+image.alt.en: A clear sky over a flat, grassy field
+image.alt.vi: Bầu trời trong trên cánh đồng cỏ phẳng
 
 #### item tray_pebbles
 label.en: Pebbles
 label.vi: Đá cuội
 group: tray_solid_group
+feedback.en: Does a pebble keep its shape in your hand?
+feedback.vi: Hòn cuội nằm trong tay em có giữ nguyên hình dạng không?
 image.brief: Dùng lại hình `explore_solid`. Từ khoá tìm ảnh (EN): river pebbles stones close up
 image.alt.en: Smooth pebbles of many sizes
 image.alt.vi: Những hòn cuội nhẵn đủ cỡ
@@ -296,22 +286,18 @@ image.alt.vi: Những hòn cuội nhẵn đủ cỡ
 label.en: Honey
 label.vi: Mật ong
 group: tray_liquid_group
+feedback.en: It moves slowly. Does it drip and flow?
+feedback.vi: Nó chảy chậm. Nó có nhỏ giọt và chảy được không?
 image.brief: [ảnh] Mật ong vàng óng chảy thành dòng nhỏ từ que lấy mật xuống một lọ thuỷ tinh trơn, chụp gần (designer đã chọn `Honey dripper load.jpg`, CC0; không có ảnh hợp lệ mật nhỏ giọt từ tổ ong); lọ không nhãn, không người, không tay, không chữ. Lựa chọn `q1_honey`, từ `pour` dùng lại; bài 3 câu w3 dùng lại. Từ khoá tìm ảnh (EN): honey dripper jar close up
 image.alt.en: Golden honey dripping into a jar
 image.alt.vi: Mật ong vàng óng chảy xuống lọ
 
-#### item tray_rainbow
-label.en: Rainbow
-label.vi: Cầu vồng
-group: tray_light_group
-image.brief: [ảnh] Một cầu vồng rõ nét trên những ngọn đồi hay cánh đồng xanh sau cơn mưa, trời còn mây xám; không thác nước, không người, nhà, chữ. Từ khoá tìm ảnh (EN): rainbow over green hills
-image.alt.en: A rainbow over green hills
-image.alt.vi: Cầu vồng trên những ngọn đồi xanh
-
 #### item tray_bubbles
-label.en: Bubbles under water
+label.en: Underwater bubbles
 label.vi: Bọt khí dưới nước
 group: tray_gas_group
+feedback.en: What does a bubble under water hold?
+feedback.vi: Bọt khí dưới nước chứa gì bên trong?
 image.brief: Dùng lại hình `explore_gas`. Từ khoá tìm ảnh (EN): air bubbles underwater rising clear water
 image.alt.en: Bubbles rising through clear water
 image.alt.vi: Bọt khí nổi lên trong làn nước trong
@@ -320,7 +306,9 @@ image.alt.vi: Bọt khí nổi lên trong làn nước trong
 label.en: Sand
 label.vi: Cát
 group: tray_solid_group
-image.brief: [ảnh] Cát khô chảy thành dòng nhỏ xuống sườn một đồi cát (hay mép một gờ cát), chụp gần đủ thấy hạt cát; không người, chân, xô, xẻng, chữ. Ảnh chụp, khác hình vẽ `tray_sand` của *Đất gồm những gì* (kệ này toàn ảnh chụp). Lựa chọn `q3_sand` dùng lại (hình câu q6 nay là ảnh riêng); bài 2 (lựa chọn q1), bài 3 (món kệ, câu w1, hình câu q3) dùng lại. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
+feedback.en: Look at just one grain. Does it keep its shape?
+feedback.vi: Em nhìn một hạt cát thôi. Hạt cát có giữ nguyên hình dạng không?
+image.brief: [ảnh] Cát khô chảy thành dòng nhỏ xuống sườn một đồi cát (hay mép một gờ cát), chụp gần đủ thấy hạt cát; không người, chân, xô, xẻng, chữ. Ảnh chụp, khác hình vẽ `tray_sand` của *Đất gồm những gì* (kệ này toàn ảnh chụp). Lựa chọn `q3_sand` dùng lại (hình câu q6 nay là ảnh riêng); bài 2 (lựa chọn q1), bài 3 (câu w1, hình câu q3) dùng lại. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
 image.alt.en: Dry sand trickling down a dune
 image.alt.vi: Cát khô chảy xuống sườn đồi cát
 
@@ -328,22 +316,18 @@ image.alt.vi: Cát khô chảy xuống sườn đồi cát
 label.en: Stream water
 label.vi: Nước suối
 group: tray_liquid_group
+feedback.en: Does this water keep one shape, or run along?
+feedback.vi: Nước suối giữ một hình dạng, hay chảy đi?
 image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
 image.alt.en: A small stream over rocks
 image.alt.vi: Con suối nhỏ chảy qua đá
-
-#### item tray_sunbeams
-label.en: Sunbeams
-label.vi: Tia nắng
-group: tray_light_group
-image.brief: Dùng lại hình `explore_light` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): sunbeams forest morning light
-image.alt.en: Sunbeams shining down through a forest
-image.alt.vi: Tia nắng chiếu xuyên qua tán rừng
 
 #### item tray_wind
 label.en: Wind
 label.vi: Gió
 group: tray_gas_group
+feedback.en: Wind is moving air. Can you see air?
+feedback.vi: Gió là không khí chuyển động. Em có nhìn thấy không khí không?
 image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
@@ -663,7 +647,7 @@ image.alt.vi: Bông tuyết sáu nhánh chụp phóng to
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh mới cần tìm (mười một):** ô Học `explore_around` (suối trên núi, đá lớn, trời xanh), `explore_solid` (đá cuội đủ cỡ), `explore_gas` (bọt khí dưới nước, không phải nước có ga), `explore_three` (mảng băng trôi trên hồ đầu xuân, không sương mù dày); kệ Chơi `tray_honey` (mật ong nhỏ giọt từ tổ, không lọ có nhãn), `tray_sand` (cát khô chảy xuống sườn đồi cát, **ảnh chụp**), `tray_rainbow`; Quiz `q3_waterfall`, `q3_ice` (tảng băng trên bãi cát đen), `q4` (hốc đá khô); thẻ `snowflake_card`.
+- **Ảnh mới cần tìm (mười, trước SK-117 là mười một):** ô Học `explore_around` (suối trên núi, đá lớn, trời xanh), `explore_solid` (đá cuội đủ cỡ), `explore_gas` (bọt khí dưới nước, không phải nước có ga), `explore_three` (mảng băng trôi trên hồ đầu xuân, không sương mù dày); thẻ giỏ Chơi `tray_honey` (mật ong nhỏ giọt từ tổ, không lọ có nhãn), `tray_sand` (cát khô chảy xuống sườn đồi cát, **ảnh chụp**); Quiz `q3_waterfall`, `q3_ice` (tảng băng trên bãi cát đen), `q4` (hốc đá khô); thẻ `snowflake_card`.
 - **Không có hình vẽ mới.** Câu w3 dùng lại sơ đồ giấy cắt `explore_two_parts` của *Xuống tới lõi Trái Đất*.
 - **Không dùng lại hình vẽ nét cũ** trong kệ, câu toàn ảnh chụp: `tray_sand` của *Đất gồm những gì*, `tray_shadow` của *Nắng, mưa, gió, mây* là hình vẽ; bài này dùng ảnh chụp mới cho cát, ảnh tia nắng của *Mặt Trời là ngôi sao* thay bóng cây.
 - **Dùng lại từ bài khác:** *Sao chổi* `explore_comet`; *Nắng, mưa, gió, mây* `explore_cloudy`; *Xuống tới lõi* `explore_two_parts`; *Đất và nước trên Trái Đất* `tray_stream` (ô Học khung dọc: xem thử, cắt riêng bản dọc nếu chủ thể chạm mép); *Mặt Trời là ngôi sao* `explore_light`; *Vì sao ta phải thở* `w1` (lúa rạp theo gió), `w1_stone`; *Làm quen với đá* `q3_driftwood`; *Núi lửa* `q1_ice`, `q4_slope`; *Sóng và thuỷ triều* `explore_wind`.
@@ -675,17 +659,20 @@ image.alt.vi: Bông tuyết sáu nhánh chụp phóng to
   - `tray_sand`: món kệ, lựa chọn `q3_sand` (hai). Hình câu q6 là ảnh riêng (`Avalanche Slope on Dunes`, designer vòng 2).
   - `tray_honey`: món kệ, lựa chọn `q1_honey`, từ `pour` (ba).
   - `w1` (*Vì sao ta phải thở*): món `tray_wind`, thẻ `q2_gas`, từ `gas` (ba).
-  - `q3_ice`, `q3_waterfall`, `q4`: lựa chọn hoặc hình câu, cộng một từ vựng (hai).
+  - `q3_ice`, `q3_waterfall`: ảnh giỏ Chơi (SK-117), lựa chọn câu q3, một từ vựng (ba).
+  - `explore_sky` (bài 2): ảnh giỏ Chất khí (một).
+  - `q4`: hình câu, một từ vựng (hai).
   - Mọi ảnh khác: một chỗ.
+- **SK-117 (Chơi giỏ):** không ảnh mới. Ba ảnh giỏ dùng lại (`q3_ice`, `q3_waterfall`, `explore_sky` bài 2), khác vật với mọi thẻ. Ảnh `tray_rainbow` thôi dùng (bỏ khỏi file chọn ảnh hoặc để kho, designer quyết); món `tray_sunbeams` bỏ (ảnh mượn).
 - **Hai đáp án đúng không giống nhau (câu q3):** cát vàng, cuội xám, băng trong trên cát đen; khác màu, khác nền.
 - **Ảnh băng:** không gấu Bắc Cực gầy, không cảnh "băng tan vì khí hậu", không người leo băng.
-- **Màu:** Học: Quanh ta `cham`, Vật rắn `nau_dat`, Chất lỏng `gi_dong`, Chất khí `vang_hoe`, Ba dạng của nước `do_son`. Chơi: Vật rắn `nau_dat`, Chất lỏng `gi_dong`, Chất khí `vang_hoe`, nhóm `limit` `cham`.
+- **Màu:** Học: Quanh ta `cham`, Vật rắn `nau_dat`, Chất lỏng `gi_dong`, Chất khí `vang_hoe`, Ba dạng của nước `do_son`. Chơi (giỏ): Vật rắn `nau_dat`, Chất lỏng `gi_dong`, Chất khí `vang_hoe`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: solid, liquid, gas).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, tám món.
+  - Chơi: `sort_into_groups` (`tray`, giữ `id` khay cũ, đổi `type`; SK-117): ba giỏ mở cùng lúc, sáu thẻ, hai thẻ mỗi giỏ, mỗi thẻ có `feedback`. `thinking_tool: cluster`, bậc 1.
   - Khởi động: ba câu `true_false` (w1 Đúng, `recall_from.lesson: he-mat-troi/sao-choi-thien-thach-va-sao-bang`; w2 Sai, `thoi-tiet-va-thien-tai/nang-mua-gio-may`; w3 Sai, `da-va-dat/xuong-toi-loi-trai-dat`). DOK 1. Ba bài được trỏ đều đã có id.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, ba đúng), `true_false` (q4 Đúng, q5 Đúng, q6 Sai, `speaker: na`, `misconception: pours_so_liquid`). Bốn format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: nuoc-doi-dang` → `topic_id`; `misconception: pours_so_liquid` → `misconception_id` (key mới ở `_topic.md`, chạy `ids` cho `_topic.md` trước). Bài 2, 3 trỏ bài này ở Khởi động.
@@ -694,10 +681,9 @@ image.alt.vi: Bông tuyết sáu nhánh chụp phóng to
   - Lựa chọn: "A solid" · "Vật rắn"; "A liquid" · "Chất lỏng"; "I am not sure" · "Em chưa chắc".
   - Chưa có schema thì câu q6 kiểm đúng ý này sau bài học; bài 7 hỏi lại ở Khởi động bằng một câu thường.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Đá cuội, Mật ong, Gió → đạt;
-  - chạm Cầu vồng → `has_limited`;
-  - chạm Cát, Đá cuội, Nước suối (thiếu chất khí) → `missing.tray_gas_group`; chạm thêm Bọt khí dưới nước → `full`; bỏ Đá cuội, đặt Bọt khí dưới nước → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Vật rắn, Chất lỏng, Chất khí · Chỉ là ánh sáng".
+  - ba giỏ mở cùng lúc; nhấc Cát, thả vào giỏ Chất lỏng → thẻ nảy về, hiện `feedback` của Cát; thả lần hai vẫn sai → giỏ Vật rắn sáng lên;
+  - nhấc Mật ong, thả vào giỏ Chất lỏng → thẻ vào giỏ, khoá;
+  - xếp đủ sáu thẻ (Đá cuội, Cát vào Vật rắn; Mật ong, Nước suối vào Chất lỏng; Bọt khí dưới nước, Gió vào Chất khí) → `done`.
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm từ (mục tiêu chín, hướng dẫn ba, năm nhãn tám, câu dài nhất mười, ô Từ mới khoảng năm), hơi quá ba mươi như #7, #8. Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai), q4 (mười ba, cộng gợi ý mười).
 - **Từ EN có thể ngoài Starters/Movers:** solid, liquid, gas, container, shape, pour, pebble, honey, honeycomb, driftwood, lava, volcano, waterfall, rainbow, sunbeam, comet, core, vapour, grain, chunk.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "nhân ngoài", "chất khí", "thể rắn", "Ai-xơ-len" (chỉ ở brief). Nghe thử EN "vapour", "liquid", "solid".

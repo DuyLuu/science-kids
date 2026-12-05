@@ -50,7 +50,7 @@ recall_from.kind: lesson
 recall_from.lesson: dai-duong/song-va-thuy-trieu
 prompt.en: What makes the tide come in each day?
 prompt.vi: Cái gì làm nước triều lên mỗi ngày?
-image.brief: Dùng lại hình `tray_high_tide` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
+image.brief: Dùng lại hình `q5_high` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
 image.alt.en: Sea water all around tall rocks at high tide
 image.alt.vi: Nước biển dâng quanh các cột đá lúc triều lên
 hint.en: Think of high tide on a calm day.
@@ -199,7 +199,7 @@ label.vi: Bộ khung cứng
 color: nau_dat
 sentence.en: Each polyp builds a stony skeleton around itself.
 sentence.vi: Mỗi pô-líp xây quanh mình một bộ khung cứng như đá.
-image.brief: [ảnh] Cận cảnh một khối san hô cứng còn sống dưới nước (san hô khối hoặc san hô sao), thấy rõ mặt cứng có rất nhiều ô nhỏ tròn hay sao, mỗi ô là chỗ ở của một pô-líp; màu tự nhiên (nâu, vàng, xanh), **không trắng bệch**; ưu tiên NOAA; không tay người, không chữ. Khác ảnh thẻ `brain_coral_card` (san hô não). Món kệ `tray_hard_coral`, lựa chọn `q3_hard`, từ `skeleton` dùng lại. Từ khoá tìm ảnh (EN): hard coral close up corallites
+image.brief: [ảnh] Cận cảnh một khối san hô cứng còn sống dưới nước (san hô khối hoặc san hô sao), thấy rõ mặt cứng có rất nhiều ô nhỏ tròn hay sao, mỗi ô là chỗ ở của một pô-líp; màu tự nhiên (nâu, vàng, xanh), **không trắng bệch**; ưu tiên NOAA; không tay người, không chữ. Khác ảnh thẻ `brain_coral_card` (san hô não). Thẻ Chơi `tray_hard_coral`, lựa chọn `q3_hard`, từ `skeleton` dùng lại. Từ khoá tìm ảnh (EN): hard coral close up corallites
 image.alt.en: Hard coral with many tiny cups
 image.alt.vi: San hô cứng có rất nhiều ô nhỏ
 examples.1.en: the skeleton is hard, like stone
@@ -243,78 +243,63 @@ term_keys: coral, reef, polyp
 
 ## Chơi
 
-> "Dựng một rạn san hô đông vui". Bé chọn một khối san hô (thứ xây rạn), một con cá rạn, một con vật khác sống ở rạn. Không chọn con vật vùng băng giá. Trò chơi dùng ngay ý chính hai, ba (san hô xây rạn, nhiều con vật sống ở đó) và câu chính ô Biển ấm (lời nhắn `has_limited`).
-> Hai món bẫy là con vật biển ở vùng băng giá (gấu trắng, chim cánh cụt): cũng sống nhờ biển, nhưng không ở rạn san hô ấm.
-> Cả kệ là ảnh chụp.
+> SK-117 lô 1 (content-editor 05/12, nháp AI): khay cũ `build_tray` đổi sang xếp vào giỏ `sort_into_groups`, ba giỏ mở cùng lúc: "Coral" · "San hô", "Fish" · "Cá", "Other animals" · "Con vật khác". Sáu thẻ ảnh chụp, hai thẻ mỗi giỏ; mọi thẻ là con vật sống ở rạn (ý chính ba).
+> Bậc 2: giỏ "Other animals" ngầm nói san hô cũng là con vật (ý chính một, sửa `coral_is_a_plant` ngay ở Chơi); bé phải nghĩ "đây là loại con vật nào", không chỉ nhìn màu. Thẻ khó: cá vẹt (tên gọi như con chim, nhưng có vây, là cá), tôm sọc (sống dưới nước, có râu, chân, không phải cá), san hô cứng (trông như đá).
+> Lệch Bảng rà: tên giỏ "Fish" · "Cá" thay "Cá rạn", "Other animals" · "Con vật khác" thay "Con vật khác của rạn": ba tên cùng một dạng (loại con vật), ngắn hơn hai mươi ký tự, không lặp chữ "rạn".
+> Bỏ hai món bẫy của khay cũ (gấu trắng, chim cánh cụt: ý "rạn ở biển ấm" đã có ở câu w3, q5). Ảnh giỏ: San hô là ảnh pô-líp xoè xúc tu (`explore_polyp`, khác hẳn hai thẻ san hô nhánh và san hô cứng); Cá là đàn cá giữa biển xanh, không có san hô (lựa chọn `q3_fish` bài 2); Con vật khác là sao biển trên đá (bài 7). Ô Học `explore_reef_home` có cả cá lẫn rùa (giống thẻ) và đã dùng đủ ba chỗ, nên không làm ảnh giỏ. Cả màn là ảnh chụp, không ảnh mới.
 
 ### tray
 id: 29396ff3-ad08-44e7-ab08-712be35f2549
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Build a busy coral reef
-prompt.vi: Dựng một rạn san hô đông vui
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a coral, a reef fish and another animal.
-messages.start.vi: Em chọn san hô, cá rạn và một con vật khác nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Corals build the reef, and animals live there.
-messages.balanced.vi: Tuyệt! San hô xây rạn, và con vật sống ở đó.
-messages.has_limited.en: That animal lives in icy water, not on a reef.
-messages.has_limited.vi: Con vật đó sống ở vùng nước băng giá, không ở rạn san hô.
-messages.missing.tray_coral_group.en: You still need a coral to build the reef.
-messages.missing.tray_coral_group.vi: Em còn thiếu san hô để xây rạn.
-messages.missing.tray_fish_group.en: You still need a reef fish.
-messages.missing.tray_fish_group.vi: Em còn thiếu cá rạn.
-messages.missing.tray_other_group.en: You still need another reef animal.
-messages.missing.tray_other_group.vi: Em còn thiếu một con vật khác của rạn.
+prompt.en: Which kind of reef animal is each one?
+prompt.vi: Mỗi con là loại con vật nào của rạn?
+messages.start.en: Look closely. Is it a coral, a fish, or another animal?
+messages.start.vi: Em nhìn kỹ nhé. Đó là san hô, là cá, hay con vật khác?
+messages.done.en: Great! Corals, fish and many other animals share the reef.
+messages.done.vi: Tuyệt! San hô, cá và rất nhiều con vật khác cùng sống ở rạn.
+> `prompt` tám từ; `start` hai và tám từ; `done` mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, ba tên giỏ mới "Fish", "Other animals" và chữ VI, sáu nhãn thẻ đổi chữ, sáu `feedback`).
 
 #### group tray_coral_group
 label.en: Coral
 label.vi: San hô
 color: do_son
-role: required
+image.brief: Dùng lại hình `explore_polyp`. Từ khoá tìm ảnh (EN): coral polyps tentacles close up macro
+image.alt.en: Close-up of tiny coral polyps
+image.alt.vi: Cận cảnh những pô-líp san hô tí hon
 
 #### group tray_fish_group
-label.en: Reef fish
-label.vi: Cá rạn
+label.en: Fish
+label.vi: Cá
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `q3_fish` ở bài `dai-duong/vi-sao-nuoc-bien-man`. Từ khoá tìm ảnh (EN): school of fish blue ocean underwater NOAA
+image.alt.en: A school of fish in the blue sea
+image.alt.vi: Đàn cá bơi giữa biển xanh
 
 #### group tray_other_group
-label.en: Other reef animals
-label.vi: Con vật khác của rạn
+label.en: Other animals
+label.vi: Con vật khác
 color: cham
-role: required
-
-#### group tray_icy_group
-label.en: Icy places
-label.vi: Vùng băng giá
-color: nau_dat
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ San hô, Cá rạn, Con vật khác của rạn · Vùng băng giá".
+image.brief: Dùng lại hình `tray_starfish` ở bài `dai-duong/bo-bien-va-vung-trieu`. Từ khoá tìm ảnh (EN): sea star clinging rock low tide
+image.alt.en: An orange starfish holding on to a wet rock
+image.alt.vi: Con sao biển màu cam bám trên tảng đá ướt
 
 #### item tray_branch_coral
 label.en: Branching coral
 label.vi: San hô nhánh
 group: tray_coral_group
+feedback.en: It has branches, but tiny animals built it.
+feedback.vi: Nó có nhánh, nhưng do những con vật tí hon xây nên.
 image.brief: [ảnh] Một khối san hô nhánh còn sống (nhánh như sừng hươu), màu nâu vàng, tím hoặc xanh, dưới nước nông có nắng; **không trắng bệch**; ưu tiên NOAA; không người, không chữ. Lựa chọn `q3_branch`, thẻ `q4_coral`, hình câu q6, từ `coral` dùng lại. Từ khoá tìm ảnh (EN): branching staghorn coral living underwater
 image.alt.en: Coral with many branches
 image.alt.vi: San hô có nhiều nhánh
 
-#### item tray_polar_bear
-label.en: Polar bear
-label.vi: Gấu trắng
-group: tray_icy_group
-image.brief: Dùng lại hình `tray_arctic` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): polar bear sea ice
-image.alt.en: A polar bear on floating ice
-image.alt.vi: Gấu trắng trên tảng băng trôi
-
 #### item tray_reef_fish
-label.en: Colourful reef fish
-label.vi: Cá rạn nhiều màu
+label.en: Little bright fish
+label.vi: Đàn cá nhỏ sặc sỡ
 group: tray_fish_group
+feedback.en: Look for fins and a tail. What has those?
+feedback.vi: Em tìm vây và đuôi. Con vật nào có những thứ đó?
 image.brief: [ảnh] Một đàn cá rạn nhỏ nhiều màu (cá thia, cá bướm, cá bò) bơi quanh san hô, chụp dưới nước; ưu tiên NOAA; không người, không chữ; không cá trong bể nuôi. Lựa chọn `q3_fish`, hình câu q5 dùng lại. Từ khoá tìm ảnh (EN): colorful reef fish around coral NOAA
 image.alt.en: Colourful fish around coral
 image.alt.vi: Những con cá nhiều màu quanh san hô
@@ -323,6 +308,8 @@ image.alt.vi: Những con cá nhiều màu quanh san hô
 label.en: Sea turtle
 label.vi: Rùa biển
 group: tray_other_group
+feedback.en: It has a shell and flippers. Is it a fish?
+feedback.vi: Nó có mai và chân chèo. Nó có phải là cá không?
 image.brief: [ảnh] Một con rùa biển xanh đang bơi trên rạn san hô, chụp dưới nước, thấy cả mai và chân chèo; ưu tiên NOAA hoặc U.S. Fish and Wildlife Service; không người chạm, không thợ lặn, không chữ; không rùa trong bể nuôi. Lựa chọn `q3_turtle`, hình câu q4 dùng lại; bài 6 có thể dùng lại. Từ khoá tìm ảnh (EN): green sea turtle swimming coral reef
 image.alt.en: A sea turtle swimming over a reef
 image.alt.vi: Rùa biển bơi trên rạn san hô
@@ -331,6 +318,8 @@ image.alt.vi: Rùa biển bơi trên rạn san hô
 label.en: Hard coral
 label.vi: San hô cứng
 group: tray_coral_group
+feedback.en: It looks like stone. Look at the tiny cups.
+feedback.vi: Nó trông như đá. Em nhìn những ô nhỏ xíu kìa.
 image.brief: Dùng lại hình `explore_skeleton`. Từ khoá tìm ảnh (EN): hard coral close up corallites
 image.alt.en: Hard coral with many tiny cups
 image.alt.vi: San hô cứng có rất nhiều ô nhỏ
@@ -339,23 +328,19 @@ image.alt.vi: San hô cứng có rất nhiều ô nhỏ
 label.en: Parrotfish
 label.vi: Cá vẹt
 group: tray_fish_group
+feedback.en: Its name sounds like a bird. Does it have fins?
+feedback.vi: Tên nó nghe như con chim. Nó có vây không?
 image.brief: [ảnh] Một con cá vẹt nhiều màu (xanh lam, xanh lá, hồng) bơi sát san hô, chụp dưới nước, thấy rõ cái miệng như mỏ vẹt; ưu tiên NOAA; không người, không chữ. Từ khoá tìm ảnh (EN): parrotfish coral reef NOAA
 image.alt.en: A bright parrotfish by the coral
 image.alt.vi: Con cá vẹt sặc sỡ bên san hô
 > [CẦN KIỂM] Cá vẹt gặm san hô, thải ra cát trắng; nhiều bãi cát trắng ở vùng rạn có phần do cá vẹt (chỉ ở dòng `>`).
 
-#### item tray_penguins
-label.en: Penguins
-label.vi: Chim cánh cụt
-group: tray_icy_group
-image.brief: Dùng lại hình `tray_antarctica` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): penguins Antarctica rocks glacier
-image.alt.en: Penguins on icy land
-image.alt.vi: Chim cánh cụt trên vùng đất phủ băng
-
 #### item tray_shrimp
-label.en: Reef shrimp
-label.vi: Tôm ở rạn
+label.en: Striped shrimp
+label.vi: Tôm sọc
 group: tray_other_group
+feedback.en: Count its legs and feelers. Does a fish have those?
+feedback.vi: Em đếm chân và râu của nó. Cá có những thứ đó không?
 image.brief: [ảnh] Một con tôm sọc đỏ trắng (tôm dọn dẹp) đứng trên san hô hoặc hốc đá rạn, chụp gần dưới nước; ưu tiên NOAA; không tay người, không chữ. Từ khoá tìm ảnh (EN): cleaner shrimp coral reef close up
 image.alt.en: A striped shrimp on the coral
 image.alt.vi: Con tôm sọc trên san hô
@@ -476,7 +461,7 @@ explanation_correct.en: Corals build the reef from their stony skeletons.
 explanation_correct.vi: San hô xây rạn bằng bộ khung cứng của mình.
 explanation_wrong.en: Only the corals build it. The others live there.
 explanation_wrong.vi: Chỉ san hô xây rạn. Các con khác sống ở đó.
-> DOK 2: phân loại con vật của rạn thành "thợ xây" (ý chính hai) và "người ở" (ý chính ba); khác kệ Chơi (ở đó cả ba nhóm đều cần cho một rạn đông vui). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`): san hô nhánh, san hô cứng. Bốn ảnh chụp, đều đã gặp ở kệ Chơi hoặc ô Học. Hình câu hỏi không phải lựa chọn nào.
+> DOK 2: phân loại con vật của rạn thành "thợ xây" (ý chính hai) và "người ở" (ý chính ba); khác giỏ Chơi (ở đó xếp theo loại con vật: san hô, cá, con vật khác; ở đây hỏi việc làm: ai xây rạn). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`): san hô nhánh, san hô cứng. Bốn ảnh chụp, đều đã gặp ở thẻ Chơi hoặc ô Học. Hình câu hỏi không phải lựa chọn nào.
 
 #### option q3_branch
 correct: true
@@ -618,9 +603,9 @@ labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
-image.brief: Dùng lại hình `tray_branch_coral`. Từ khoá tìm ảnh (EN): branching staghorn coral living underwater
-image.alt.en: Coral with many branches
-image.alt.vi: San hô có nhiều nhánh
+image.brief: [ảnh] San hô sừng hươu sống màu nâu vàng trong nước xanh thẫm, vài con cá nhỏ; NOAA (Florida Keys National Marine Sanctuary), phạm vi công cộng. Ảnh khác `tray_branch_coral` (SK-117: gỡ lỗi ảnh đó dùng năm chỗ trong bài); từ `coral` dùng lại. Từ khoá tìm ảnh (EN): staghorn coral Florida Keys NOAA
+image.alt.en: Branching coral with a few small fish
+image.alt.vi: San hô nhiều nhánh, có vài con cá nhỏ
 hint.en: Think what a polyp does at night.
 hint.vi: Em nghĩ xem pô-líp làm gì vào ban đêm nhé.
 explanation_correct.en: Coral is made of tiny animals that catch food.
@@ -641,9 +626,9 @@ term.en: coral
 term.vi: san hô
 example.en: Coral looks like a plant, but it is an animal.
 example.vi: San hô trông như cây, nhưng là con vật.
-image.brief: Dùng lại hình `tray_branch_coral`. Từ khoá tìm ảnh (EN): branching staghorn coral living underwater
-image.alt.en: Coral with many branches
-image.alt.vi: San hô có nhiều nhánh
+image.brief: Dùng lại hình `q6`. Từ khoá tìm ảnh (EN): staghorn coral Florida Keys NOAA
+image.alt.en: Branching coral with a few small fish
+image.alt.vi: San hô nhiều nhánh, có vài con cá nhỏ
 
 ### reef
 id: cfaf59d0-4fb5-41b2-9779-2c04817fe635
@@ -676,9 +661,9 @@ term.en: skeleton
 term.vi: bộ khung
 example.en: A coral's skeleton is hard, like stone.
 example.vi: Bộ khung của san hô cứng như đá.
-image.brief: Dùng lại hình `explore_skeleton`. Từ khoá tìm ảnh (EN): hard coral close up corallites
-image.alt.en: Hard coral with many tiny cups
-image.alt.vi: San hô cứng có rất nhiều ô nhỏ
+image.brief: [ảnh] Cận cảnh khối san hô sao còn sống, mặt cứng có nhiều ô tròn nhỏ; ảnh khác `explore_skeleton` (SK-117: gỡ lỗi ảnh đó dùng bốn chỗ trong bài). Từ khoá tìm ảnh (EN): Montastraea cavernosa close up
+image.alt.en: Close-up of hard coral with many round cups
+image.alt.vi: San hô cứng chụp cận, có nhiều ô tròn nhỏ
 > *Hoá thạch kể chuyện khủng long* có từ `skeleton` nghĩa bộ xương; ở đây dịch "bộ khung" (tên gọi ở `_topic.md`).
 
 ### algae
@@ -715,27 +700,27 @@ image.alt.vi: Khối san hô não tròn có rãnh ngoằn ngoèo
 
 - **Không có hình vẽ.** Cả bài là ảnh chụp.
 - **San hô luôn còn sống, màu tự nhiên; không ảnh san hô trắng bệch** (dễ đọc thành tẩy trắng, Quyết định 7), không ảnh bộ khung san hô chết dạt bờ, không người chạm san hô, không thợ lặn, không con vật trong bể nuôi.
-- **Ảnh mới cần tìm (mười ba):** ô Học `explore_warm` (rạn nông đầy nắng), `explore_polyp` (nhiều pô-líp, macro), `explore_skeleton` (san hô cứng có ô nhỏ), `explore_reef_home` (rạn đông cá, có rùa); kệ Chơi `tray_branch_coral`, `tray_reef_fish`, `tray_turtle`, `tray_parrotfish`, `tray_shrimp`; thẻ q2 `q2_polyp` (một pô-líp), `q2_pebble`; thẻ q4 `q4_reef` (rạn nhìn từ trên cao); thẻ `brain_coral_card`.
+- **Ảnh mới cần tìm (mười ba):** ô Học `explore_warm` (rạn nông đầy nắng), `explore_polyp` (nhiều pô-líp, macro), `explore_skeleton` (san hô cứng có ô nhỏ), `explore_reef_home` (rạn đông cá, có rùa); thẻ Chơi `tray_branch_coral`, `tray_reef_fish`, `tray_turtle`, `tray_parrotfish`, `tray_shrimp`; thẻ q2 `q2_polyp` (một pô-líp), `q2_pebble`; thẻ q4 `q4_reef` (rạn nhìn từ trên cao); thẻ `brain_coral_card`.
 - **Ảnh rạn nhìn từ trên cao (`q4_reef`):** ảnh chụp từ máy bay hay flycam; không ảnh vệ tinh, không bản đồ, không thấy vùng Đông Nam Á.
-- **Dùng lại từ bài khác:** bài 1 `tray_seagrass`; bài 3 `tray_high_tide`; bài 8 `tray_green` (từ `algae`); *Vỏ Trái Đất* `tray_deep_ocean`, `tray_iceberg`; *Các châu lục và đại dương* `tray_arctic`, `tray_antarctica`; *Đất và nước trên Trái Đất* `tray_river`; *Núi lửa* `q1_rain`, `tray_shell`, `tray_shore_rocks`; *Trái Đất quay quanh Mặt Trời* `q1_moon`; *Mặt Trời là ngôi sao gần ta nhất* `explore_light`; *Mùa mưa bão* `q3_wind`.
-- **Dùng lại trong bài:** `explore_warm` (hình câu q2, lựa chọn q5), `explore_polyp` (lựa chọn q1), `explore_skeleton` (món kệ, lựa chọn q3, từ `skeleton`), `explore_reef_home` (hình câu q1, q3), `tray_branch_coral` (lựa chọn q3, thẻ q4, hình câu q6, từ `coral`), `tray_reef_fish` (lựa chọn q3, hình câu q5), `tray_turtle` (lựa chọn q3, hình câu q4), `q2_polyp` (thẻ q4, từ `polyp`), `q4_reef` (từ `reef`).
+- **Dùng lại từ bài khác:** bài 1 `tray_seagrass`; bài 2 `q3_fish` (ảnh giỏ Cá); bài 3 `q5_high`; bài 7 `tray_starfish` (ảnh giỏ Con vật khác); bài 8 `tray_green` (từ `algae`); *Vỏ Trái Đất* `tray_deep_ocean`, `tray_iceberg`; *Đất và nước trên Trái Đất* `tray_river`; *Núi lửa* `q1_rain`, `tray_shell`, `tray_shore_rocks`; *Trái Đất quay quanh Mặt Trời* `q1_moon`; *Mặt Trời là ngôi sao gần ta nhất* `explore_light`; *Mùa mưa bão* `q3_wind`.
+- **Dùng lại trong bài:** `explore_warm` (hình câu q2, lựa chọn q5), `explore_polyp` (lựa chọn q1, ảnh giỏ San hô), `explore_skeleton` (thẻ Chơi, lựa chọn q3), `explore_reef_home` (hình câu q1, q3), `tray_branch_coral` (lựa chọn q3, thẻ q4), `q6` (từ `coral`), `tray_reef_fish` (lựa chọn q3, hình câu q5), `tray_turtle` (lựa chọn q3, hình câu q4), `q2_polyp` (thẻ q4, từ `polyp`), `q4_reef` (từ `reef`).
+- **Ảnh mới SK-117 (hai, gỡ lỗi ảnh dùng quá ba chỗ trong bài):** hình câu `q6` (san hô sừng hươu sống, Florida Keys National Marine Sanctuary, NOAA, phạm vi công cộng; từ `coral` dùng lại) thay chỗ `tray_branch_coral` (trước năm chỗ); từ `skeleton` (cận cảnh san hô sao *Montastraea cavernosa*, Ryan McMinds, CC BY 2.0) thay chỗ `explore_skeleton` (trước bốn chỗ).
 - **Bài sau dùng lại:** bài 6 có thể dùng `tray_turtle`; bài 8 có thể dùng `explore_polyp`, `explore_warm`.
-- **Màu:** Học: Biển ấm `cham`, Con vật tí hon `do_son`, Bộ khung cứng `nau_dat`, Nhà của nhiều loài `vang_hoe`. Chơi: San hô `do_son`, Cá rạn `vang_hoe`, Con vật khác của rạn `cham`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: Biển ấm `cham`, Con vật tí hon `do_son`, Bộ khung cứng `nau_dat`, Nhà của nhiều loài `vang_hoe`. Chơi: giỏ San hô `do_son`, Cá `vang_hoe`, Con vật khác `cham`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: coral, reef, polyp).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, tám món.
+  - Chơi: `sort_into_groups` (`tray`, giữ id cũ): ba giỏ có ảnh, sáu thẻ, hai thẻ mỗi giỏ, mỗi thẻ có `feedback`. Không `role`, không thẻ bẫy.
   - Khởi động: `single_choice` (w1, `recall_from.lesson: dai-duong/song-va-thuy-trieu`), `true_false` (w2 Đúng, `recall_from.lesson: he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`; w3 Sai, `prior_knowledge`). DOK 1.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: coral_is_a_plant`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài 3 (bài mới): chạy `ids` cho bài 3 trước bài này.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm San hô nhánh, Cá rạn nhiều màu, Rùa biển → đạt;
-  - chạm Gấu trắng → `has_limited`;
-  - chạm San hô cứng, Cá vẹt, San hô nhánh (thiếu con vật khác) → `missing.tray_other_group`; chạm Tôm ở rạn → `full`; bỏ San hô nhánh, đặt Tôm ở rạn → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ San hô, Cá rạn, Con vật khác của rạn · Vùng băng giá".
+  - kéo Cá vẹt vào giỏ Con vật khác → thẻ bật lại, hiện `feedback` của Cá vẹt; kéo vào giỏ Cá → nằm yên;
+  - kéo Tôm sọc vào giỏ Cá → `feedback` của Tôm sọc; kéo San hô cứng vào giỏ Con vật khác → `feedback` của San hô cứng;
+  - đủ sáu thẻ đúng giỏ → `done`.
 - **Số từ EN trên một màn:** Học khoảng ba mươi bốn từ (mục tiêu tám, hướng dẫn ba, bốn nhãn tám, câu dài nhất mười, ô Từ mới khoảng năm), hơi quá ba mươi (SK-065 Quyết định PM 2). Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai), q3 (câu hỏi năm, hướng dẫn năm, bốn nhãn tám).
-- **Từ EN có thể ngoài Starters/Movers:** coral, reef, polyp, skeleton, algae, stony, branching, parrotfish, shrimp, pebble, polar bear, penguin, iceberg, Australia, Caribbean, Red Sea, Nha Trang, Con Dao.
+- **Từ EN có thể ngoài Starters/Movers:** coral, reef, polyp, skeleton, algae, stony, branching, parrotfish, shrimp, striped, pebble, iceberg, Australia, Caribbean, Red Sea, Nha Trang, Con Dao.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "pô-líp", "Ca-ri-bê", "Côn Đảo", "nước Úc". Nghe thử EN "polyp", "algae", "Caribbean", "Con Dao".
 - **Bộ thẻ:** `set: ocean`.

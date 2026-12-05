@@ -256,105 +256,75 @@ term_keys: air, bubble, invisible
 
 ## Chơi
 
-> "Tìm dấu vết của không khí". Bé chọn một dấu vết bọt khí và một dấu vết gió (ý chính ba). Nhóm `limit` "Chỉ có nước": cảnh có nước nhưng không có dấu vết không khí (mặt hồ phẳng lặng không gợn, giọt mưa trên lá). Lời nhắn `has_limited` nói rõ "không thấy dấu vết", không nói "không có không khí".
-> Bẫy: mặt hồ phẳng lặng (giống ảnh bọt khí vì cũng là nước); cánh diều và hạt bồ công anh (không thấy gió, chỉ thấy thứ gió đẩy).
-> Cả kệ là ảnh chụp.
+> SK-117 lô 2 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `f9145cb5-…` thôi dùng) đổi sang ráp chuỗi `arrange_board` `row` (`causal_chain`), bậc 1: bốn ô, ô một là ô mốc "Dry sand" · "Cát khô", ba thẻ bé đặt, **không nhãn mũi tên**. Chuỗi: Cát khô → Sóng tràn lên → Bọt khí sủi lên → Cát đầy nước. Nhắm thẳng ý chính hai ("chỗ trông như trống rỗng thật ra đầy không khí") và `empty_bottle_has_nothing`: đống cát khô trông đặc, nhưng khe giữa các hạt đầy không khí.
+> **Lệch Bảng rà:** Bảng rà ghi chuỗi cái chai "rỗng" úp xuống chậu nước. Đổi sang bãi cát vì ba lẽ: (1) luật chung chủ đề (`_topic.md`) chỉ cho cái chai ở ví dụ ô Học và câu q6, không làm cả màn Chơi; (2) câu q6 cần bé tự chuyển bằng chứng vỏ ốc sang cái chai (DOK 3), Chơi bằng cái chai sẽ làm lộ đáp án; (3) chai úp thẳng xuống nước thì không khí bị giữ lại, không sủi bọt (phải nghiêng chai), dễ dạy sai. Bãi cát là cảnh tự nhiên, cùng bờ biển với ô Chiếm chỗ.
+> Kiểm trùng Quiz: câu q4 xếp vỏ ốc khô → bọt khí thoát ra → nước đầy vỏ; Chơi cùng hình dạng chuỗi (khô → bọt → đầy nước) nhưng là vật khác (cát, không phải vỏ ốc), có thêm ô sóng tràn lên. Câu q5 (tưới nước lên đất khô thì sủi bọt) là cùng ý ở một chỗ thứ ba. Chủ ý: bé gặp một ý ở ba vật. Ghi cho pm (đề xuất ở ticket).
+> Bỏ khay cũ: ảnh gốc `tray_still_lake` chuyển sang lựa chọn `q1_water`, `tray_kite` sang `q3_kite`, `tray_seeds` sang `q3_seeds` (brief "Dùng lại hình" ở bài khác trỏ theo); ảnh `tray_raindrops` thôi dùng (không bài nào khác trỏ tới); `tray_pond_bubbles`, `tray_foam`, `tray_rice_wind` là ảnh mượn, bỏ không ảnh hưởng gốc. Ý "thấy dấu vết của gió" (nhóm Gió cũ) đã có ở câu q3.
+> Bốn thẻ giấy cắt style E vuông 1:1, cùng bộ mảnh và cùng bờ cát với `explore_space`, hình câu q4 (một bảng một kiểu hình).
+> [CẦN KIỂM] Khi sóng tràn lên cát khô, nước chiếm chỗ không khí trong khe giữa các hạt cát, không khí sủi lên thành bọt nhỏ, để lại những lỗ li ti trên mặt cát.
 
-### tray
-id: f9145cb5-f90c-498b-96f1-1f66f3d4aecb
-type: build_tray
+### arrange
+id: 52aa4fa9-637e-4029-8ef1-1b74bf6d3669
+type: arrange_board
 version: 1
-prompt.en: Find signs of air
-prompt.vi: Tìm dấu vết của không khí
-capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Find one bubble sign and one wind sign.
-messages.start.vi: Em tìm một dấu vết bọt khí và một dấu vết gió nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Air was there all along.
-messages.balanced.vi: Tuyệt! Không khí vẫn luôn ở đó.
-messages.has_limited.en: That shows water, but no sign of air.
-messages.has_limited.vi: Hình đó có nước, nhưng không thấy dấu vết của không khí.
-messages.missing.tray_bubble_group.en: You still need some bubbles.
-messages.missing.tray_bubble_group.vi: Em còn thiếu bọt khí.
-messages.missing.tray_wind_group.en: You still need a sign of wind.
-messages.missing.tray_wind_group.vi: Em còn thiếu dấu vết của gió.
+layout: row
+prompt.en: A wave washes over dry sand. What happens next?
+prompt.vi: Sóng tràn lên bãi cát khô. Chuyện gì xảy ra tiếp theo?
+fixed: arrange_s1
+messages.start.en: Dry sand is set. The gaps between grains hold air.
+messages.start.vi: Cát khô đã đặt sẵn. Khe giữa các hạt cát chứa không khí.
+messages.done.en: Great! Water got in only as the air bubbled out.
+messages.done.vi: Tuyệt! Nước chỉ vào được khi không khí sủi bọt thoát ra.
+> `prompt` hai câu, sáu và ba từ; `start` hai câu, bốn và sáu từ; `done` chín từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, bốn nhãn thẻ, ba `feedback`).
 
-#### group tray_bubble_group
-label.en: Bubbles
-label.vi: Bọt khí
-color: gi_dong
-role: required
+#### slot arrange_s1
+answer: arrange_dry_sand
 
-#### group tray_wind_group
-label.en: Wind
-label.vi: Gió
-color: vang_hoe
-role: required
+#### slot arrange_s2
+answer: arrange_wave_in
 
-#### group tray_water_group
-label.en: Just water
-label.vi: Chỉ có nước
-color: cham
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Bọt khí, Gió · Chỉ có nước".
+#### slot arrange_s3
+answer: arrange_sand_bubbles
 
-#### item tray_pond_bubbles
-label.en: Bubbles in a pond
-label.vi: Bọt khí trong hồ
-group: tray_bubble_group
-image.brief: Dùng lại hình `explore_gas` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): air bubbles underwater rising clear water
-image.alt.en: Bubbles rising through clear water
-image.alt.vi: Bọt khí nổi lên trong làn nước trong
+#### slot arrange_s4
+answer: arrange_wet_sand
 
-#### item tray_still_lake
-label.en: Still lake
-label.vi: Mặt hồ phẳng lặng
-group: tray_water_group
-image.brief: [ảnh] Mặt hồ phẳng lặng như gương, phản chiếu núi và trời, không một gợn sóng, không bọt, chụp lúc trời trong (không sương mù); không người, thuyền, cầu, chữ. Lựa chọn `q1_water` dùng lại. Từ khoá tìm ảnh (EN): calm lake mirror reflection mountains
-image.alt.en: A still lake like a mirror
-image.alt.vi: Mặt hồ phẳng lặng như gương
+#### card arrange_wet_sand
+label.en: Sand full of water
+label.vi: Cát đầy nước
+feedback.en: Now water fills every gap. What happened just before?
+feedback.vi: Giờ nước lấp đầy mọi khe. Ngay trước đó là gì?
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, cùng bộ mảnh và cùng bờ cát với `explore_space`, nhìn ngang: mặt cát sẫm màu, bóng nước, lớp nước mỏng đã rút một nửa, không còn bọt khí nào; vài lỗ li ti trên mặt cát. Không mũi tên, không chữ, không số, không vỏ ốc, không con vật, không người.
+image.alt.en: Dark, wet sand with a thin layer of water
+image.alt.vi: Cát sẫm màu, ướt đẫm, phủ lớp nước mỏng
 
-#### item tray_kite
-label.en: Kite
-label.vi: Cánh diều
-group: tray_wind_group
-image.brief: [ảnh] Một chuỗi diều dài nối nhau bay cao trên nền trời nhiều mây, không thấy người thả (designer đã chọn `Sky, Cloud and Kite (10359735263).jpg`, CC BY 2.0, Yoshikazu TAKADA; thay ảnh diều có bạn nhỏ là chủ thể); không người, chữ. Lựa chọn `q3_kite` dùng lại. Từ khoá tìm ảnh (EN): string of kites cloudy sky
-image.alt.en: A long string of kites flying high in a cloudy sky
-image.alt.vi: Một chuỗi diều dài bay cao trên trời nhiều mây
+#### card arrange_dry_sand
+label.en: Dry sand
+label.vi: Cát khô
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, cùng bộ mảnh và cùng bờ cát với `explore_space`, nhìn ngang: bãi cát khô màu kem nhạt, mép nước và sóng nhỏ ở xa phía trên thẻ; không vỏ ốc. Không mũi tên, không chữ, không số, không con vật, không người.
+image.alt.en: Pale, dry sand with the sea far behind
+image.alt.vi: Bãi cát khô màu nhạt, biển ở xa phía sau
+> Ô mốc, không cần `feedback`.
 
-#### item tray_foam
-label.en: Foamy stream
-label.vi: Suối sủi bọt
-group: tray_bubble_group
-image.brief: Dùng lại hình `explore_signs`. Từ khoá tìm ảnh (EN): white water stream foam rapids rocks
-image.alt.en: White, bubbly water rushing over rocks
-image.alt.vi: Nước suối sủi bọt trắng chảy qua đá
+#### card arrange_sand_bubbles
+label.en: Bubbles pop up
+label.vi: Bọt khí sủi lên
+feedback.en: Air in the gaps gets pushed out. What pushes it?
+feedback.vi: Không khí trong khe cát bị đẩy ra. Thứ gì đẩy nó?
+image.brief: [hình vẽ] Giấy cắt style E, thẻ vuông 1:1, cùng bộ mảnh và cùng bờ cát với `explore_space`, nhìn ngang: lớp nước nông gỉ đồng nhạt phủ trên cát, nhiều bọt khí tròn nhỏ màu kem nổi lên từ mặt cát qua lớp nước. Bọt khí là hình tròn giấy, không vẽ làn khói. Không mũi tên, không chữ, không số, không vỏ ốc, không con vật, không người.
+image.alt.en: Little bubbles rising from sand under shallow water
+image.alt.vi: Bọt khí nhỏ sủi lên từ cát dưới lớp nước nông
+> Khác thẻ `q4_bubbles` (vỏ ốc dưới nước, một chuỗi bọt từ miệng vỏ): ở đây không có vỏ ốc, bọt khí sủi lên khắp mặt cát.
 
-#### item tray_raindrops
-label.en: Raindrops on a leaf
-label.vi: Giọt mưa trên lá
-group: tray_water_group
-image.brief: [ảnh] Những giọt nước mưa tròn đọng trên một chiếc lá to (lá sen, lá khoai môn), chụp gần; không người, tay, côn trùng, chữ. Ảnh chụp, khác hình vẽ `tray_wet_leaf` của *Nắng, mưa, gió, mây* (kệ này toàn ảnh chụp). Từ khoá tìm ảnh (EN): raindrops on lotus leaf close up
-image.alt.en: Round raindrops on a big leaf
-image.alt.vi: Giọt mưa tròn trên chiếc lá to
-
-#### item tray_rice_wind
-label.en: Waving rice
-label.vi: Lúa rạp theo gió
-group: tray_wind_group
-image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
-image.alt.en: Wind blowing over a rice field
-image.alt.vi: Gió thổi trên cánh đồng lúa
-
-#### item tray_seeds
-label.en: Flying seeds
-label.vi: Hạt bồ công anh bay
-group: tray_wind_group
-image.brief: [ảnh] Một cụm hạt bồ công anh có túm lông trắng trên nền trời xanh, vài hạt đã rời ra sắp bay, chụp gần (designer đã chọn `Borrowing the sky - Flickr - frankieleon.jpg`, CC BY 2.0; ảnh hạt bay tung đều có người thổi); không người, tay, miệng thổi, chữ. Lựa chọn `q3_seeds`, từ `breeze` dùng lại. Từ khoá tìm ảnh (EN): dandelion seeds blowing wind sky
-image.alt.en: Fluffy dandelion seeds ready to fly
-image.alt.vi: Hạt bồ công anh sắp bay
+#### card arrange_wave_in
+label.en: A wave washes in
+label.vi: Sóng tràn lên
+feedback.en: Something must cover the dry sand first. What is it?
+feedback.vi: Phải có thứ gì phủ lên cát khô trước. Đó là gì?
+image.brief: Dùng lại hình `q4`. (Thẻ vuông 1:1: designer cắt riêng bản vuông từ hình câu q4, khung 4:3, giữ sóng nhỏ và mép nước ở giữa khung.)
+image.alt.en: Small waves coming up a sandy shore
+image.alt.vi: Sóng nhỏ đang tràn lên bờ cát
+> Bốn thẻ, ba thẻ bé đặt (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất mười tám ký tự ("Sand full of water"), VI dài nhất mười lăm ("Bọt khí sủi lên"). `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
 
 ## Quiz
 
@@ -385,7 +355,7 @@ feedback.en: Water is all around the bubble, not inside it.
 feedback.vi: Nước bao quanh bọt khí, không ở bên trong.
 label.en: water
 label.vi: nước
-image.brief: Dùng lại hình `tray_still_lake`. Từ khoá tìm ảnh (EN): calm lake mirror reflection mountains
+image.brief: [ảnh] Mặt hồ phẳng lặng như gương, phản chiếu núi và trời, không một gợn sóng, không bọt, chụp lúc trời trong (không sương mù); không người, thuyền, cầu, chữ. Gốc chuyển từ món kệ `tray_still_lake` (SK-117, 05/12): designer đổi khoá file chọn ảnh. Từ khoá tìm ảnh (EN): calm lake mirror reflection mountains
 image.alt.en: A still lake like a mirror
 image.alt.vi: Mặt hồ phẳng lặng như gương
 
@@ -477,8 +447,8 @@ explanation_wrong.vi: Cánh diều và hạt bồ công anh bay nhờ không kh�
 correct: true
 label.en: kite
 label.vi: cánh diều
-image.brief: Dùng lại hình `tray_kite`. Từ khoá tìm ảnh (EN): string of kites cloudy sky
-image.alt.en: A long string of kites flying high in a cloudy sky
+image.brief: [ảnh] Một chuỗi diều dài nối nhau bay cao trên nền trời nhiều mây, không thấy người thả (designer đã chọn `Sky, Cloud and Kite (10359735263).jpg`, CC BY 2.0, Yoshikazu TAKADA; thay ảnh diều có bạn nhỏ là chủ thể); không người, chữ. Gốc chuyển từ món kệ `tray_kite` (SK-117, 05/12): designer đổi khoá file chọn ảnh. Từ khoá tìm ảnh (EN): string of kites cloudy sky
+image.alt.en: A long string of kites high in a cloudy sky
 image.alt.vi: Một chuỗi diều dài bay cao trên trời nhiều mây
 
 #### option q3_pebble
@@ -495,7 +465,7 @@ image.alt.vi: Hòn đá cuội
 correct: true
 label.en: dandelion seeds
 label.vi: hạt bồ công anh
-image.brief: Dùng lại hình `tray_seeds`. Từ khoá tìm ảnh (EN): dandelion seeds blowing wind sky
+image.brief: [ảnh] Một cụm hạt bồ công anh có túm lông trắng trên nền trời xanh, vài hạt đã rời ra sắp bay, chụp gần (designer đã chọn `Borrowing the sky - Flickr - frankieleon.jpg`, CC BY 2.0; ảnh hạt bay tung đều có người thổi); không người, tay, miệng thổi, chữ. Từ `breeze` dùng lại. Gốc chuyển từ món kệ `tray_seeds` (SK-117, 05/12): designer đổi khoá file chọn ảnh. Từ khoá tìm ảnh (EN): dandelion seeds blowing wind sky
 image.alt.en: Fluffy dandelion seeds ready to fly
 image.alt.vi: Hạt bồ công anh sắp bay
 
@@ -648,7 +618,7 @@ term.en: breeze
 term.vi: làn gió nhẹ
 example.en: A soft breeze carries the seeds away.
 example.vi: Làn gió nhẹ mang những hạt cây bay đi.
-image.brief: Dùng lại hình `tray_seeds`. Từ khoá tìm ảnh (EN): dandelion seeds blowing wind sky
+image.brief: Dùng lại hình `q3_seeds`. Từ khoá tìm ảnh (EN): dandelion seeds blowing wind sky
 image.alt.en: Fluffy dandelion seeds ready to fly
 image.alt.vi: Hạt bồ công anh sắp bay
 
@@ -672,36 +642,34 @@ image.alt.vi: Bọt khí tròn nổi lên trong làn nước trong
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (năm, SK-067 mục E):** ô Học `explore_space` (hai khung trên dưới: vỏ ốc trên cát, rồi nước triều phủ, bọt khí thoát ra); hình câu q4 (bờ cát, sóng nhỏ tràn lên, chưa có vỏ ốc); ba thẻ q4 `q4_dry`, `q4_bubbles`, `q4_full` (thẻ dọc khoảng 0,72:1, dựng riêng từ bộ mảnh, không `same_as` tới `explore_space`). Không mũi tên, không chữ, không số, không tay người, không con vật trong vỏ. Bọt khí là hình tròn giấy màu kem, không vẽ làn khói.
-- **Ảnh mới cần tìm (tám):** ô Học `explore_breathe` (cá heo hoang dã ngoi lên thở), `explore_sky` (trời trong trên cánh đồng cỏ phẳng), `explore_signs` (suối chảy xiết sủi bọt trắng); kệ Chơi `tray_still_lake` (hồ phẳng lặng như gương), `tray_raindrops` (giọt mưa trên lá to, **ảnh chụp**), `tray_seeds` (hạt bồ công anh bay); Quiz `q6` (chai thuỷ tinh rỗng, không nhãn); thẻ `air_bubbles_card`.
+- **SK-117 (Chơi `row`, giấy cắt):** ba hình giấy cắt mới vuông 1:1 `arrange_dry_sand` (cát khô, biển xa), `arrange_sand_bubbles` (bọt khí sủi lên từ mặt cát dưới lớp nước nông, không vỏ ốc), `arrange_wet_sand` (cát sẫm ướt đẫm, không còn bọt); thẻ `arrange_wave_in` cắt bản vuông 1:1 từ hình câu q4. Cùng bộ mảnh, cùng bờ cát với `explore_space`. Không mũi tên, chữ, số, không vỏ ốc, con vật, người. Đổi khoá file chọn ảnh: `tray_still_lake` → `q1_water`, `tray_kite` → `q3_kite`, `tray_seeds` → `q3_seeds`; `tray_raindrops` thôi dùng.
+- **Ảnh mới cần tìm (tám, trước SK-117):** ô Học `explore_breathe` (cá heo hoang dã ngoi lên thở), `explore_sky` (trời trong trên cánh đồng cỏ phẳng), `explore_signs` (suối chảy xiết sủi bọt trắng); lựa chọn `q1_water` (hồ phẳng lặng như gương; trước là món kệ `tray_still_lake`), `q3_kite`, `q3_seeds` (trước là món kệ `tray_kite`, `tray_seeds`); Quiz `q6` (chai thuỷ tinh rỗng, không nhãn); thẻ `air_bubbles_card`. Ảnh `tray_raindrops` thôi dùng (SK-117).
 - **Dùng lại từ bài khác:** bài 1 `explore_gas`, `explore_around`, `tray_sand`; *Sóng và thuỷ triều* `explore_wind`; *Vỏ Trái Đất* `tray_deep_ocean`; *Vì sao ta phải thở* `w1`, `w1_balloon`, `w1_stone`, `tray_sparrow` (designer vòng 2, 24/11: `tray_kite` nay là ảnh riêng chuỗi diều, `air_bubbles_card` là giấy cắt); *Núi lửa* `tray_shell`; *Đất gồm những gì* `soil`; *Làm quen với đá* `q3_driftwood`; *Rạn san hô* `tray_turtle`.
 - **Không dùng lại hình vẽ nét cũ** `tray_wet_leaf`, `tray_puddle`, `tray_bending` của *Nắng, mưa, gió, mây*: kệ, câu của bài này toàn ảnh chụp.
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba):**
-  - `explore_gas` (bài 1): hình câu w1, món `tray_pond_bubbles`, hình câu q1 (ba).
+  - `explore_gas` (bài 1): hình câu w1, hình câu q1 (hai; món `tray_pond_bubbles` bỏ ở SK-117).
   - `explore_sky`: ô Học, lựa chọn `q1_air`, từ `air` (ba).
-  - `explore_signs`: ô Học, món `tray_foam`, từ `bubble` (ba).
-  - `w1` (*Vì sao ta phải thở*): món `tray_rice_wind`, thẻ `q2_invisible`, từ `invisible` (ba).
+  - `explore_signs`: ô Học, từ `bubble` (hai).
+  - `w1` (*Vì sao ta phải thở*): thẻ `q2_invisible`, từ `invisible` (hai).
   - `explore_breathe`: ô Học, hình câu q3 (hai).
-  - `tray_seeds`: món kệ, lựa chọn `q3_seeds`, từ `breeze` (ba).
-  - `tray_kite`: món kệ, lựa chọn `q3_kite` (hai).
-  - `tray_still_lake`: món kệ, lựa chọn `q1_water` (hai).
+  - `q3_seeds`: lựa chọn, từ `breeze` (hai).
+  - `q4` (giấy cắt bờ cát): hình câu q4, thẻ Chơi `arrange_wave_in` cắt vuông (hai).
   - `soil` (*Đất gồm những gì*): ô Học, hình câu q5 (hai).
   - Mọi ảnh khác: một chỗ.
 - **Hai đáp án đúng không giống nhau (câu q3):** chuỗi diều nhiều màu trên trời mây, cụm hạt bồ công anh trắng trên trời xanh; khác hình dáng, khác cỡ.
-- **Màu:** Học: Hít thở `do_son`, Không khí là chất khí `cham`, Chiếm chỗ `vang_hoe`, Dấu vết `gi_dong`, Không khí trong đất `nau_dat`. Chơi: Bọt khí `gi_dong`, Gió `vang_hoe`, nhóm `limit` `cham`.
+- **Màu:** Học: Hít thở `do_son`, Không khí là chất khí `cham`, Chiếm chỗ `vang_hoe`, Dấu vết `gi_dong`, Không khí trong đất `nau_dat`. Chơi: hàng `row` không màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: air, bubble, invisible).
-  - Chơi: `build_tray` (`tray`): hai chỗ, hai nhóm `required` (Bọt khí hai món, Gió ba món), một nhóm `limit` hai món, bảy món.
+  - Chơi: `arrange_board` (`arrange`, id mới để trống; id khay cũ `f9145cb5-…` thôi dùng; SK-117) `layout: row`, bốn ô, `fixed: arrange_s1`, không nhãn mũi tên, không hình nền; ba thẻ bé đặt có `feedback`. `thinking_tool: causal_chain`, bậc 1.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: nuoc-doi-dang/the-ran-long-va-khi`; w2 Đúng, `dai-duong/song-va-thuy-trieu`), `single_choice` (w3, `ho-hap/vi-sao-ta-phai-tho`). DOK 1. Bài 1 chủ đề này chưa có id: chạy `ids` cho bài 1 trước bài này.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 **Đúng**, `speaker: na`, `misconception: empty_bottle_has_nothing`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: nuoc-doi-dang`; `misconception: empty_bottle_has_nothing` (key mới ở `_topic.md`). Bài 3 trỏ bài này ở câu w1.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Bọt khí trong hồ, Cánh diều → đạt;
-  - chạm Mặt hồ phẳng lặng → `has_limited`;
-  - chạm Suối sủi bọt, Bọt khí trong hồ (thiếu gió) → `missing.tray_wind_group`; chạm thêm Lúa rạp theo gió → `full`; bỏ Bọt khí trong hồ, đặt Lúa rạp theo gió → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Bọt khí, Gió · Chỉ có nước".
+  - ô một đặt sẵn Cát khô; đặt Bọt khí sủi lên vào ô hai, Sóng tràn lên vào ô ba, Cát đầy nước vào ô bốn, bấm kiểm tra → ô bốn khoá, hai thẻ kia về kho, hiện `feedback` của Bọt khí sủi lên và Sóng tràn lên;
+  - ô hai tới ô bốn: Sóng tràn lên, Bọt khí sủi lên, Cát đầy nước → `done`.
 - **Số từ EN trên một màn:** Học khoảng bốn mươi từ (mục tiêu mười, hướng dẫn ba, năm nhãn mười hai, câu dài nhất mười một, ô Từ mới khoảng năm), hơi quá ba mươi như #7, #8. Quiz nhiều chữ nhất: q6 (khoảng hai mươi mốt), q2 (khoảng mười chín).
 - **Từ EN có thể ngoài Starters/Movers:** air (Starters có), bubble, invisible, breeze, lungs, dolphin, whale, foam, kite, dandelion, seeds, flippers, tunnel, gaps, pocket.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "bồ công anh", "sủi bọt", "không nhìn thấy được". Nghe thử EN "invisible", "breeze", "dandelion".

@@ -202,7 +202,7 @@ label.vi: Tan chảy
 color: vang_hoe
 sentence.en: When ice gets warm, it melts into water.
 sentence.vi: Băng gặp ấm thì tan thành nước.
-image.brief: [ảnh] Đầu mùa xuân trên núi: tuyết và băng đang tan, nước chảy thành dòng suối nhỏ len giữa những mảng tuyết còn sót, chụp gần vừa; không người, nhà, đường, chữ. Ô Học khung dọc: dòng nước và mảng tuyết ở giữa khung. Món kệ `tray_snowmelt`, lựa chọn `q1_melt` dùng lại; bài 4 (ô `explore_recall`, hình câu q1, q3) dùng lại. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
+image.brief: [ảnh] Đầu mùa xuân trên núi: tuyết và băng đang tan, nước chảy thành dòng suối nhỏ len giữa những mảng tuyết còn sót, chụp gần vừa; không người, nhà, đường, chữ. Ô Học khung dọc: dòng nước và mảng tuyết ở giữa khung. Ảnh giỏ `tray_melt_group`, lựa chọn `q1_melt` dùng lại; bài 4 (ô `explore_recall`, hình câu q1, q3) dùng lại. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
 image.alt.en: Melting snow running into a stream
 image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
 examples.1.en: in spring, snow on the Alps melts into streams
@@ -221,7 +221,7 @@ label.vi: Đóng băng
 color: gi_dong
 sentence.en: When water gets very cold, it freezes into ice.
 sentence.vi: Nước gặp rất lạnh thì đông lại thành băng.
-image.brief: [ảnh] Một hồ nước giữa mùa đông giá rét đã đóng băng, mặt băng phẳng có vết nứt trắng, bờ hồ có cây trơ lá hay cây thông phủ tuyết (ưu tiên hồ ở Ca-na-đa hay Nga, ví dụ hồ Bai-can); không người trượt băng, lều, xe, chữ. Món kệ `tray_frozen_lake`, lựa chọn `q1_frozen_lake` dùng lại; bài 4 (món kệ, lựa chọn q1, từ `degree`) dùng lại. Từ khoá tìm ảnh (EN): frozen lake winter ice cracks
+image.brief: [ảnh] Một hồ nước giữa mùa đông giá rét đã đóng băng, mặt băng phẳng có vết nứt trắng, bờ hồ có cây trơ lá hay cây thông phủ tuyết (ưu tiên hồ ở Ca-na-đa hay Nga, ví dụ hồ Bai-can); không người trượt băng, lều, xe, chữ. Ảnh giỏ `tray_freeze_group`, lựa chọn `q1_frozen_lake` dùng lại; bài 4 (lựa chọn q1, từ `degree`) dùng lại. Từ khoá tìm ảnh (EN): frozen lake winter ice cracks
 image.alt.en: A frozen lake in winter
 image.alt.vi: Mặt hồ đóng băng giữa mùa đông
 examples.1.en: lakes in Canada and Russia freeze in winter
@@ -281,97 +281,98 @@ term_keys: melt, freeze, ice
 
 ## Chơi
 
-> "Tìm cảnh băng tan và cảnh nước đóng băng". Bé chọn một cảnh tan chảy, một cảnh đóng băng (ý chính một, hai). Nhóm `limit` "Không phải nước": đá cuội, cát (vật rắn, nhưng không phải băng).
-> Bẫy: cột băng nhỏ giọt (có băng nhưng đang tan, thuộc Tan chảy); vũng nước đóng băng (có lá khô, giống mặt đất).
-> Cả kệ là ảnh chụp.
+> SK-117 lô 2 (content-editor 05/12, nháp AI): khay cũ `build_tray` đổi sang xếp vào giỏ `sort_into_groups`, hai giỏ mở cùng lúc: "Melting" · "Tan chảy", "Freezing" · "Đóng băng". Sáu thẻ ảnh chụp, ba thẻ mỗi giỏ (bậc 2, như Bảng rà). Trò chơi dùng ngay ý chính một, hai; bé phải hỏi "đang ấm lên hay đang rất lạnh?", không chỉ "có băng không?", vì cả sáu thẻ đều có băng.
+> Thẻ sát ranh giới: cột băng nhỏ giọt (là băng, nhưng đang tan), mưa đá đang tan (sinh ra trong mây lạnh, nhưng trong ảnh đang tan trên cỏ; nhãn nói rõ "đang tan"), băng mỏng ở mép suối (có cả nước, nhưng băng đang đóng thêm).
+> Bỏ nhóm `limit` "Không phải nước" (đá cuội, cát): giỏ Discoverer không có bẫy, ý "đá không tan" đã có ở lựa chọn sai `q1_pebbles`. Bỏ món `tray_frozen_lake`, `tray_snowmelt`: ảnh của chúng nay là ảnh giỏ (ảnh giỏ khác thẻ).
+> Ảnh giỏ: Tan chảy là tuyết tan thành suối (`explore_melt`), Đóng băng là hồ đóng băng (`explore_freeze`); không thẻ nào trùng hai ảnh này. Một ảnh mới: thẻ `tray_frozen_falls`.
 
 ### tray
 id: 1c58d81d-4f30-4e12-9137-8e770124f84a
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find melting and freezing
-prompt.vi: Tìm cảnh băng tan và cảnh nước đóng băng
-capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Find one melting scene and one freezing scene.
-messages.start.vi: Em tìm một cảnh băng tan và một cảnh nước đóng băng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Warm melts ice. Cold freezes water.
-messages.balanced.vi: Tuyệt! Ấm làm băng tan. Lạnh làm nước đóng băng.
-messages.has_limited.en: That is rock or sand. It is not ice or water.
-messages.has_limited.vi: Đó là đá hay cát, không phải băng hay nước.
-messages.missing.tray_melt_group.en: You still need a melting scene.
-messages.missing.tray_melt_group.vi: Em còn thiếu cảnh băng tan.
-messages.missing.tray_freeze_group.en: You still need a freezing scene.
-messages.missing.tray_freeze_group.vi: Em còn thiếu cảnh nước đóng băng.
+prompt.en: Is each one melting or freezing?
+prompt.vi: Mỗi cảnh là băng đang tan hay nước đang đóng băng?
+messages.start.en: Is it getting warmer, or very cold?
+messages.start.vi: Ở đó đang ấm lên, hay đang rất lạnh?
+messages.done.en: Great! Warm air melts ice. Very cold air freezes water.
+messages.done.vi: Tuyệt! Không khí ấm làm băng tan. Không khí rất lạnh làm nước đóng băng.
+> `prompt` sáu từ; `start` sáu từ; `done` mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, sáu nhãn thẻ, sáu `feedback`; tên hai giỏ giữ chữ cũ).
 
 #### group tray_melt_group
 label.en: Melting
 label.vi: Tan chảy
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_melt`. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
+image.alt.en: Melting snow running into a stream
+image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
 
 #### group tray_freeze_group
 label.en: Freezing
 label.vi: Đóng băng
 color: cham
-role: required
-
-#### group tray_not_water
-label.en: Not water
-label.vi: Không phải nước
-color: nau_dat
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Tan chảy, Đóng băng · Không phải nước".
-
-#### item tray_frozen_lake
-label.en: Frozen lake
-label.vi: Hồ đóng băng
-group: tray_freeze_group
 image.brief: Dùng lại hình `explore_freeze`. Từ khoá tìm ảnh (EN): frozen lake winter ice cracks
 image.alt.en: A frozen lake in winter
 image.alt.vi: Mặt hồ đóng băng giữa mùa đông
 
 #### item tray_drip
-label.en: Dripping icicles
+label.en: Dripping icicle
 label.vi: Cột băng nhỏ giọt
 group: tray_melt_group
-image.brief: [ảnh] Cận cảnh đầu một cột băng đang tan, một giọt nước treo ở đầu cột (designer đã chọn `Icicle - with water drop (3239749615).jpg`, CC BY 2.0; không thấy mỏm đá); không mái nhà, người, chữ. Khác ảnh thẻ `icicle_card` (thẻ: cột băng đứng yên, không nhỏ giọt). Thẻ `q2_melts`, từ `melt` dùng lại; bài 4 (món kệ, thẻ q2) dùng lại. Từ khoá tìm ảnh (EN): icicles dripping sunlight melting rock
+feedback.en: See the drop? Is the ice turning to water?
+feedback.vi: Em thấy giọt nước không? Băng đang thành nước à?
+image.brief: [ảnh] Cận cảnh đầu một cột băng đang tan, một giọt nước treo ở đầu cột (designer đã chọn `Icicle - with water drop (3239749615).jpg`, CC BY 2.0; không thấy mỏm đá); không mái nhà, người, chữ. Khác ảnh thẻ `icicle_card` (thẻ: cột băng đứng yên, không nhỏ giọt). Thẻ `q2_melts`, từ `melt` dùng lại; bài 4 (thẻ q2) dùng lại. Từ khoá tìm ảnh (EN): icicles dripping sunlight melting rock
 image.alt.en: An icicle with a drop of water
 image.alt.vi: Cột băng có một giọt nước ở đầu
 
-#### item tray_pebbles
-label.en: Pebbles
-label.vi: Đá cuội
-group: tray_not_water
-image.brief: Dùng lại hình `explore_solid` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): river pebbles stones close up
-image.alt.en: Smooth pebbles of many sizes
-image.alt.vi: Những hòn cuội nhẵn đủ cỡ
-
 #### item tray_frozen_puddle
 label.en: Frozen puddle
-label.vi: Vũng nước đóng băng
+label.vi: Vũng đóng băng
 group: tray_freeze_group
-image.brief: [ảnh] Một vũng nước trên đường đất đã đóng băng, mặt băng có hoa văn tinh thể trắng, vài chiếc lá khô bị giữ trong băng, chụp gần từ trên xuống; không chân người, bánh xe, chữ. Thẻ `q2_freezes`, từ `freeze` dùng lại; bài 4 (món kệ) dùng lại. Từ khoá tìm ảnh (EN): frozen puddle ice patterns leaves
+feedback.en: The leaves are stuck in ice. What made it hard?
+feedback.vi: Lá bị giữ chặt trong băng. Điều gì làm vũng nước cứng lại?
+image.brief: [ảnh] Một vũng nước trên đường đất đã đóng băng, mặt băng có hoa văn tinh thể trắng, vài chiếc lá khô bị giữ trong băng, chụp gần từ trên xuống; không chân người, bánh xe, chữ. Thẻ `q2_freezes`, từ `freeze` dùng lại; bài 4 (thẻ Chơi) dùng lại. Từ khoá tìm ảnh (EN): frozen puddle ice patterns leaves
 image.alt.en: A frozen puddle with icy patterns
 image.alt.vi: Vũng nước đóng băng có hoa văn
 
-#### item tray_snowmelt
-label.en: Melting snow
-label.vi: Tuyết đang tan
+#### item tray_hail
+label.en: Melting hail
+label.vi: Mưa đá đang tan
 group: tray_melt_group
-image.brief: Dùng lại hình `explore_melt`. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
-image.alt.en: Melting snow running into a stream
-image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
+feedback.en: It fell on warm grass. What happens to ice there?
+feedback.vi: Mưa đá rơi xuống cỏ ấm. Băng ở đó sẽ thế nào?
+image.brief: Dùng lại hình `explore_ice` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set` (ảnh gốc có vài hạt đang tan). Từ khoá tìm ảnh (EN): hailstones on green grass
+image.alt.en: Hailstones on the grass
+image.alt.vi: Hạt mưa đá trên bãi cỏ
 
-#### item tray_sand
-label.en: Sand
-label.vi: Cát
-group: tray_not_water
-image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
-image.alt.en: Dry sand trickling down a dune
-image.alt.vi: Cát khô chảy xuống sườn đồi cát
+#### item tray_frozen_falls
+label.en: Frozen waterfall
+label.vi: Thác đóng băng
+group: tray_freeze_group
+feedback.en: The falling water stopped. Was it warm or very cold?
+feedback.vi: Dòng thác đã đứng lại. Ở đó ấm hay rất lạnh?
+image.brief: [ảnh] Một thác nước nhỏ giữa rừng mùa đông đóng băng gần hết: những cột băng trắng rủ dài theo vách đá, không còn thấy dòng nước chảy, chụp gần từ dưới lên, thấy chùm cột băng và cây rừng phía trên; không người, dây leo băng, lều, biển báo, chữ. Phải khác ảnh thẻ `frozen_waterfall_card` bài 4 (*Zapata Falls*, khe đá xanh trắng): chọn thác khác, có rừng. Ảnh chụp, thẻ vuông 1:1, cắt quanh chùm cột băng. Designer lô 2 (05/12): thác băng trên Trail of Time, rừng Tongass, A-lát-xca (USDA Forest Service, phạm vi công cộng). Từ khoá tìm ảnh (EN): frozen waterfall forest winter snow
+image.alt.en: A frozen waterfall with long ice columns
+image.alt.vi: Thác nước đóng băng, có những cột băng dài
+
+#### item tray_spring_ice
+label.en: Spring lake ice
+label.vi: Băng hồ mùa xuân
+group: tray_melt_group
+feedback.en: Spring days get warmer. What happens to lake ice?
+feedback.vi: Ngày xuân ấm dần lên. Băng trên hồ sẽ thế nào?
+image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi` (ảnh gốc là băng vỡ trôi trên hồ khi xuân về). Từ khoá tìm ảnh (EN): ice floes river spring thaw
+image.alt.en: Ice floating on a cold lake
+image.alt.vi: Băng nổi trên mặt hồ lạnh
+
+#### item tray_icy_edge
+label.en: Icy stream edge
+label.vi: Băng ở mép suối
+group: tray_freeze_group
+feedback.en: A frosty morning. Is new ice growing at the edge?
+feedback.vi: Sáng giá lạnh. Băng mới có đang mọc ra ở mép nước không?
+image.brief: Dùng lại hình `explore_zero` ở bài `nuoc-doi-dang/nong-len-lanh-di`. Từ khoá tìm ảnh (EN): thin ice forming edge of stream cold morning
+image.alt.en: Thin ice at the edge of cold water
+image.alt.vi: Lớp băng mỏng ở mép nước lạnh
 
 ## Quiz
 
@@ -698,37 +699,36 @@ image.alt.vi: Những cột băng dài rủ xuống từ mỏm đá
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (bốn, SK-067 mục E):** hình câu q4 (tảng đá phẳng dưới nắng, chưa có băng) và ba thẻ `q4_block`, `q4_smaller`, `q4_puddle` (thẻ dọc khoảng 0,72:1, cùng tảng đá, cùng nắng, cùng góc). Đây là "chuỗi khung viên băng tan" của ticket: không tìm loạt ảnh thật cùng cảnh vì khó có ba ảnh cùng chỗ, cùng ánh sáng với giấy phép nhận được. Không mũi tên, không chữ, không số.
-- **Ảnh mới cần tìm (bảy):** ô Học `explore_melt` (tuyết tan thành suối đầu xuân), `explore_freeze` (hồ đóng băng giữa mùa đông, không người trượt băng); kệ Chơi `tray_drip` (cột băng nhỏ giọt dưới nắng, rủ từ mỏm đá, không mái nhà), `tray_frozen_puddle`; Quiz `q2` (ao cuối thu, chưa đóng băng), `q3_snow`; thẻ `icicle_card` (khác `tray_drip`: cột băng đứng yên).
-- **Dùng lại từ bài khác:** bài 1 `explore_around`, `explore_solid`, `explore_gas`, `explore_three`, `tray_sand`, `tray_honey`, `q3_ice`, `q3_waterfall`; bài 2 `q6`, `explore_sky`; *Giông, sấm và sét* `explore_ice`; *Núi lửa* `explore_new_rock`, `tray_shell`; *Đất và nước trên Trái Đất* `tray_stream`; *Vỏ Trái Đất* `tray_iceberg`. Designer vòng 2 (24/11) thay bằng ảnh riêng: `explore_poles` (`Three Adélie penguins.jpg`, trước dùng lại `tray_antarctica`), `q3_marble` (`Tennessee-marble-boulder-tn1.jpg`, trước dùng lại `marble` của *Đá nào cứng hơn*).
+- **Ảnh mới cần tìm (tám):** ô Học `explore_melt` (tuyết tan thành suối đầu xuân), `explore_freeze` (hồ đóng băng giữa mùa đông, không người trượt băng); thẻ Chơi `tray_drip` (cột băng nhỏ giọt dưới nắng, rủ từ mỏm đá, không mái nhà), `tray_frozen_puddle`, **`tray_frozen_falls`** (SK-117 lô 2: thác nhỏ giữa rừng đóng băng, chụp gần từ dưới lên thấy chùm cột băng và cây rừng phía trên, ảnh Tongass; khác hẳn `frozen_waterfall_card` bài 4); Quiz `q2` (ao cuối thu, chưa đóng băng), `q3_snow`; thẻ `icicle_card` (khác `tray_drip`: cột băng đứng yên).
+- **Dùng lại từ bài khác:** bài 1 `explore_around`, `explore_solid`, `explore_gas`, `explore_three`, `tray_sand`, `tray_honey`, `q3_ice`, `q3_waterfall`; bài 2 `q6`, `explore_sky`; bài 4 `explore_zero` (thẻ Chơi `tray_icy_edge`); *Giông, sấm và sét* `explore_ice`; *Núi lửa* `explore_new_rock`, `tray_shell`; *Đất và nước trên Trái Đất* `tray_stream`; *Vỏ Trái Đất* `tray_iceberg`. Designer vòng 2 (24/11) thay bằng ảnh riêng: `explore_poles` (`Three Adélie penguins.jpg`, trước dùng lại `tray_antarctica`), `q3_marble` (`Tennessee-marble-boulder-tn1.jpg`, trước dùng lại `marble` của *Đá nào cứng hơn*).
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba):**
-  - `explore_melt`: ô Học, món `tray_snowmelt`, lựa chọn `q1_melt` (ba).
-  - `explore_freeze`: ô Học, món `tray_frozen_lake`, lựa chọn `q1_frozen_lake` (ba).
-  - `explore_three` (bài 1): ô `explore_same`, hình câu q6 (hai).
+  - `explore_melt`: ô Học, ảnh giỏ Tan chảy, lựa chọn `q1_melt` (ba).
+  - `explore_freeze`: ô Học, ảnh giỏ Đóng băng, lựa chọn `q1_frozen_lake` (ba).
+  - `explore_three` (bài 1): ô `explore_same`, thẻ Chơi `tray_spring_ice`, hình câu q6 (ba).
+  - `explore_ice` (*Giông, sấm và sét*): hình câu w2, thẻ Chơi `tray_hail` (hai).
   - `explore_new_rock` (*Núi lửa*): ô `explore_lava`, hình câu q5 (hai).
   - `explore_poles` (ba chú chim cánh cụt): ô Học, hình câu q1 (hai).
-  - `tray_drip`: món kệ, thẻ `q2_melts`, từ `melt` (ba).
-  - `tray_frozen_puddle`: món kệ, thẻ `q2_freezes`, từ `freeze` (ba).
-  - `explore_solid` (bài 1): món `tray_pebbles`, lựa chọn `q1_pebbles` (hai).
-  - `tray_sand` (bài 1): món kệ, thẻ `w1_sand`, hình câu q3 (ba).
+  - `tray_drip`: thẻ Chơi, thẻ `q2_melts`, từ `melt` (ba).
+  - `tray_frozen_puddle`: thẻ Chơi, thẻ `q2_freezes`, từ `freeze` (ba).
+  - `explore_solid` (bài 1): lựa chọn `q1_pebbles` (một; SK-117 lô 2 bỏ món `tray_pebbles`).
+  - `tray_sand` (bài 1): thẻ `w1_sand`, hình câu q3 (hai; bỏ món kệ).
   - `tray_iceberg`, `q3_snow`: lựa chọn câu q3, cộng một từ vựng (hai).
   - Mọi ảnh khác: một chỗ.
 - **Hai đáp án đúng không giống nhau (câu q3):** tảng băng trôi xanh trắng giữa biển xanh thẫm; tuyết trắng xốp trên cành thông xanh.
 - **Ảnh băng:** không gấu Bắc Cực, không người trượt băng, leo băng; không mái nhà có cột băng (cảnh tự nhiên trước, G1).
-- **Màu:** Học: Hai cực băng giá `cham`, Tan chảy `vang_hoe`, Đóng băng `gi_dong`, Cùng là nước `do_son`, Đá cũng tan chảy `nau_dat`. Chơi: Tan chảy `vang_hoe`, Đóng băng `cham`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: Hai cực băng giá `cham`, Tan chảy `vang_hoe`, Đóng băng `gi_dong`, Cùng là nước `do_son`, Đá cũng tan chảy `nau_dat`. Chơi: Tan chảy `vang_hoe`, Đóng băng `cham`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: melt, freeze, ice).
-  - Chơi: `build_tray` (`tray`): hai chỗ, hai nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, sáu món.
+  - Chơi: `sort_into_groups` (`tray`, giữ `id` khay cũ, SK-117 lô 2): hai giỏ mở cùng lúc, mỗi giỏ có ảnh; sáu thẻ, ba thẻ mỗi giỏ, thẻ nào cũng có `feedback`.
   - Khởi động: `fill_blank_bank` (w1, `recall_from.lesson: nuoc-doi-dang/khong-khi-o-quanh-ta`), `true_false` (w2 Đúng, `thoi-tiet-va-thien-tai/giong-sam-va-set`), `single_choice` (w3, `nuoc-doi-dang/the-ran-long-va-khi`). DOK 1. Bài 1, 2 chủ đề này chưa có id: chạy `ids` theo thứ tự.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: ice_is_not_water`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: nuoc-doi-dang`; `misconception: ice_is_not_water` (key mới ở `_topic.md`). Bài 4 trỏ bài này ở câu w1.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Tuyết đang tan, Hồ đóng băng → đạt;
-  - chạm Đá cuội → `has_limited`;
-  - chạm Cột băng nhỏ giọt, Tuyết đang tan (thiếu đóng băng) → `full` và `missing.tray_freeze_group`; bỏ Tuyết đang tan, đặt Vũng nước đóng băng → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Tan chảy, Đóng băng · Không phải nước".
+  - thả Mưa đá đang tan vào giỏ Đóng băng → thẻ bật về, hiện `feedback` "It fell on warm grass…";
+  - xếp Cột băng nhỏ giọt, Mưa đá đang tan, Băng hồ mùa xuân vào Tan chảy; Vũng đóng băng, Thác đóng băng, Băng ở mép suối vào Đóng băng → `done`.
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm từ (mục tiêu chín, hướng dẫn ba, năm nhãn mười, câu dài nhất mười, ô Từ mới khoảng năm). Quiz nhiều chữ nhất: q6 (khoảng hai mươi mốt), q5 (mười một, cộng gợi ý bảy).
 - **Từ EN có thể ngoài Starters/Movers:** melt, freeze, ice, icicle, snow (Movers có), iceberg, marble, hail, lava, beeswax, freezer, Alps, Canada, Russia, pole, spike.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "An-pơ", "Ca-na-đa", "Bai-can" (chỉ ở brief), "cột băng rủ", "đông lại thành băng", "mưa đá". Nghe thử EN "icicle", "Alps".

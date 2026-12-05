@@ -69,7 +69,7 @@ recall_from.kind: lesson
 recall_from.lesson: dai-duong/song-va-thuy-trieu
 prompt.en: Strong winds are what make the tides.
 prompt.vi: Gió mạnh là thứ làm ra thuỷ triều.
-image.brief: Dùng lại hình `tray_high_tide` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
+image.brief: Dùng lại hình `q5_high` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): Hopewell Rocks high tide summer
 image.alt.en: Sea water all around tall rocks at high tide
 image.alt.vi: Nước biển dâng quanh các cột đá lúc triều lên
 answer: false
@@ -659,7 +659,7 @@ image.alt.vi: Một con sóng dài cuộn ngược lên sông
 - **Giấy cắt style E, không mũi tên, không chữ, không số** ở mọi hình vẽ. Lớp nước phồng là giấy xanh biển trong mờ, vẽ phóng đại. Dấu "chỗ em đứng" là mẩu giấy đỏ son nhỏ hình lá cờ; vị trí trước vẽ mờ hơn (thay mũi tên chuyển động).
 - **Cặp, chuỗi so sánh (luật khung 8):** `read_p2` và `read_p3` cùng sơ đồ; ba hình Dừng lại nghĩ cùng bãi, cùng mốc, chỉ khác mực nước; bốn lựa chọn q3 cùng sơ đồ, chỉ khác chỗ dấu; bốn thẻ Chơi cùng tảng đá, hai thẻ triều lên cùng mực nước, hai thẻ triều xuống cùng mực nước (để hình không lộ thứ tự).
 - **Chơi `stack`:** hình nền khung năm trên sáu (cột gỗ giữa biển); bốn ô xếp dọc trên cột. Thẻ vuông một trên một.
-- **Ảnh chụp:** mới `read_p1` (bãi triều lúc nước ròng), `tidal_bore` (thẻ thưởng); mượn `tray_high_tide` (w2, *Đại dương* bài 3), `tray_full_sea` (q4, *Hệ Mặt Trời* bài 4). Ảnh mượn xét lại như ảnh mới (luật khung 11).
+- **Ảnh chụp:** mới `read_p1` (bãi triều lúc nước ròng), `tidal_bore` (thẻ thưởng); mượn `q5_high` (w2, *Đại dương* bài 3; trước SK-117 khoá `tray_high_tide`), `tray_full_sea` (q4, *Hệ Mặt Trời* bài 4). Ảnh mượn xét lại như ảnh mới (luật khung 11).
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; lượt Khởi động cộng Quiz mỗi ảnh hiện một lần):
 
 | Ảnh | Chỗ dùng | Số chỗ |
@@ -672,13 +672,13 @@ image.alt.vi: Một con sóng dài cuộn ngược lên sông
 | `q6` | hình câu q6 (hiện), hình câu q2 (ẩn), từ `gravity` | 3 |
 | còn lại | một chỗ | 1 |
 
-- Trong lượt Khởi động cộng Quiz, ảnh hiện: `read_p2` bài 4 (w1), `tray_high_tide` (w2), hình câu q1, bốn thẻ q1, năm lựa chọn q2, bốn lựa chọn q3, `tray_full_sea` (q4), bốn lựa chọn q5, `q6`. Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ từ. `q1_axis` mượn bài 4 chỉ là thẻ từ ở bài này.
+- Trong lượt Khởi động cộng Quiz, ảnh hiện: `read_p2` bài 4 (w1), `q5_high` (w2), hình câu q1, bốn thẻ q1, năm lựa chọn q2, bốn lựa chọn q3, `tray_full_sea` (q4), bốn lựa chọn q5, `q6`. Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ từ. `q1_axis` mượn bài 4 chỉ là thẻ từ ở bài này.
 - **Số hình cần làm:** ảnh thật mới 2 (`read_p1`, `tidal_bore`); hình vẽ giấy cắt mới 30 (đoạn hai tới năm 4, Dừng lại nghĩ 3, nền Chơi 1, thẻ Chơi 4, hình câu q1 1, thẻ q1 2, lựa chọn q2 5, lựa chọn q3 4, lựa chọn q5 4, `q6` 1, câu hỏi mở 1); mượn 4.
 
 ## Ghi chú cho dev
 
 - **Block và format:** Khởi động `true_false` ×2 (`recall_from.kind: lesson`, bài 4 và `dai-duong/song-va-thuy-trieu`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn ba, năm từ in đậm, trong đó `**spring tides**{spring_tide}`, `**neap tides**{neap_tide}`), `word_list` (`new_words`, bốn từ core). Chơi: `arrange_board` `stack` (bốn ô, không ô mốc, có `background_image`). Không thí nghiệm. Quiz: `fill_blank_bank`, `multi_choice` (năm lựa chọn, ba đúng), `single_choice` ×2, `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `tidal_bore`.
-- **Tham chiếu:** `misconception: sun_no_tides` (q5), `one_high_tide_a_day` (q6) → `_topic.md` (thêm 02/12, `id` trống; chạy `ids` cho `_topic.md` trước bài). `recall_from.lesson`: `he-mat-troi-va-trong-luc/vi-sao-co-mua`, `dai-duong/song-va-thuy-trieu` (cả hai đã có `id`). Ảnh mượn: bài 4 (`read_p2`, `q1_axis`), `dai-duong/song-va-thuy-trieu` (`tray_high_tide`), `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (`tray_full_sea`).
+- **Tham chiếu:** `misconception: sun_no_tides` (q5), `one_high_tide_a_day` (q6) → `_topic.md` (thêm 02/12, `id` trống; chạy `ids` cho `_topic.md` trước bài). `recall_from.lesson`: `he-mat-troi-va-trong-luc/vi-sao-co-mua`, `dai-duong/song-va-thuy-trieu` (cả hai đã có `id`). Ảnh mượn: bài 4 (`read_p2`, `q1_axis`), `dai-duong/song-va-thuy-trieu` (`q5_high`), `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (`tray_full_sea`).
 - **Từ vựng cụm hai từ:** key `spring_tide`, `neap_tide`, `term.en` có dấu cách. Nếu máy không nhận `{spring_tide}` cho cụm "spring tides" thì báo biên tập.
 - **Màn Chơi, ví dụ để kiểm:** bản đặt sai cho lần kiểm tra một: đổi chỗ `arrange_high_full` và `arrange_high_half` (hai ô trên) → hai thẻ đó về kho, ô ba, bốn khoá; bé bấm loa ở `arrange_high_half` nghe "At half Moon, the pulls work in different directions." Lần hai đặt đúng → `messages.done`.
 - **Số từ (đếm tay, máy đếm lại):** năm đoạn 43 · 47 · 44 · 47 · 46 = 227; câu Dừng lại nghĩ 15; lựa chọn tối đa 4 từ; `fact` hai câu, 10 và 12 từ; câu hỏi mở 11; câu mẫu 24; ý dài nhất 6. Câu EN dài nhất 15 từ (đoạn ba câu hai, `stop.question`). `alt.en` tối đa 10 từ.

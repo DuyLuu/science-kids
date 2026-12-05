@@ -203,7 +203,7 @@ examples.2.vi: trong bọt là hơi nước, chất khí không nhìn thấy đ�
 examples.3.en: some hot springs bubble like this
 examples.3.vi: có suối nước nóng sôi sùng sục như thế
 > Câu chính là chỗ duy nhất (cùng ý chính hai) có "một trăm độ C" (Quyết định 4). Hình là giấy cắt nồi nước sôi (phiên chính chốt 24/11, vì ảnh suối nước nóng sôi ở khoảng chín mươi ba độ C dễ gây hiểu nhầm): không lửa, không người, không gợi bé tự đun; ví dụ ba vẫn nói suối nước nóng (chữ bé nghe giữ nguyên). Ví dụ hai là lần đầu hơi nước xuất hiện trong bài, kèm "không nhìn thấy được" (Quyết định 5); không "steam".
-> [CẦN KIỂM] Bọt trong nước đang sôi là hơi nước. Suối nước nóng ở Yellowstone (độ cao khoảng hai nghìn bốn trăm mét) sôi ở khoảng chín mươi ba độ C, thấp hơn một trăm; bọt ở vài suối nước nóng còn là khí khác thoát ra từ lòng đất. Chữ cho trẻ chỉ nói "có suối nước nóng sôi sùng sục như thế". Ảnh suối nước nóng nay chỉ ở món kệ `tray_hot_spring`.
+> [CẦN KIỂM] Bọt trong nước đang sôi là hơi nước. Suối nước nóng ở Yellowstone (độ cao khoảng hai nghìn bốn trăm mét) sôi ở khoảng chín mươi ba độ C, thấp hơn một trăm; bọt ở vài suối nước nóng còn là khí khác thoát ra từ lòng đất. Chữ cho trẻ chỉ nói "có suối nước nóng sôi sùng sục như thế". Ảnh suối nước nóng nay chỉ ở thẻ Chơi `tray_hot_spring`.
 
 #### group explore_different
 label.en: Not all the same
@@ -252,97 +252,76 @@ term_keys: temperature, thermometer, boil
 
 ## Chơi
 
-> "Dưới hay trên không độ C?". Bé chọn một nơi đang dưới không độ C (nước đã thành băng) và một nơi đang trên không độ C (băng đang tan, hay không có băng). Nhóm `limit` "Rất nóng": dung nham, suối nước nóng sôi, nóng hơn băng tan rất nhiều. Trò chơi dùng ngay ý chính một, ba.
-> Bẫy: cột băng nhỏ giọt (có băng nhưng đang tan: trên không độ C).
-> Cả kệ là ảnh chụp. Nhãn nhóm dùng "không độ C" (cùng mốc của ý chính một; Còn mở 3 ở `_topic.md`).
+> SK-117 lô 2 (content-editor 05/12, nháp AI): khay cũ đổi sang bảng xếp `arrange_board`, `layout: axis` lạnh → nóng, **không mốc số đo** (bậc 2, như Bảng rà). Bốn thẻ ảnh chụp, không ô mốc: bé tự xếp cả bốn nơi có nước, từ lạnh nhất tới nóng nhất. Trò chơi dùng ngay ý chính một, hai: dưới không độ C nước là băng, quanh không độ C băng đang tan, ấm thì là nước lỏng, rất nóng thì nước sủi bọt.
+> **Lệch Bảng rà** (băng → nước mát → nước ấm → nước sôi): thẻ là bốn *nơi có nước* ở bốn mức nóng, vì ảnh suối và biển nông đã là lựa chọn câu q1 (ảnh lựa chọn không được làm thẻ ở màn khác trong bài), còn nồi nước sôi không được vào Chơi (G3, chỉ ở ô Học). Thứ tự: vũng đóng băng (dưới không độ C) → băng hồ đang tan (quanh không độ C) → bãi biển nắng (nước ấm) → suối nước nóng sủi bọt (rất nóng). Không thẻ nào ghi số.
+> Không dùng cột băng nhỏ giọt (`tray_drip`) dù hợp ý: ảnh đó là thẻ câu q2. Bỏ dung nham (ý chính ba đã có ở câu q3, q4) và cánh đồng lúa (không thấy nước).
+> Trùng một phần với câu q4 (xếp lạnh nhất → nóng nhất), nhưng khác thẻ (q4 là ba hình giấy cắt hồ băng, cánh đồng, dung nham) và khác bộ hình. Không sửa Quiz (khuôn lô 1). `id` khay cũ `eeeea0b6-…` thôi dùng. Không ảnh mới.
 
-### tray
-id: eeeea0b6-499e-4932-9887-19be01769848
-type: build_tray
+### arrange
+id: 1357a02a-4cfa-4773-870e-7d729f91cf15
+type: arrange_board
 version: 1
-prompt.en: Below zero or above zero?
-prompt.vi: Dưới hay trên không độ C?
-capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Find one place below zero and one above zero.
-messages.start.vi: Em tìm một nơi dưới không độ C và một nơi trên không độ C nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Zero decides: ice or water.
-messages.balanced.vi: Tuyệt! Mốc không độ C quyết định: băng hay nước.
-messages.has_limited.en: That is far hotter than melting ice.
-messages.has_limited.vi: Chỗ đó nóng hơn băng tan rất rất nhiều.
-messages.missing.tray_below_group.en: You still need a place below zero.
-messages.missing.tray_below_group.vi: Em còn thiếu một nơi dưới không độ C.
-messages.missing.tray_above_group.en: You still need a place above zero.
-messages.missing.tray_above_group.vi: Em còn thiếu một nơi trên không độ C.
+layout: axis
+prompt.en: Order these places from coldest to hottest.
+prompt.vi: Xếp các nơi này từ lạnh nhất tới nóng nhất.
+axis.low.en: Very cold
+axis.low.vi: Rất lạnh
+axis.high.en: Very hot
+axis.high.vi: Rất nóng
+messages.start.en: Which one is below zero? Which one bubbles?
+messages.start.vi: Nơi nào dưới không độ C? Nơi nào sủi bọt?
+messages.done.en: Great! Cold water turns to ice. Very hot water bubbles.
+messages.done.vi: Tuyệt! Nước lạnh thì thành băng. Nước rất nóng thì sủi bọt.
+> `prompt` bảy từ; `start` năm và ba từ; `done` mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, hai đầu trục, `start`, `done`, bốn nhãn thẻ, bốn `feedback`). "Bubbles" chứ không "boils" (dòng `[CẦN KIỂM]` ô Nước sôi: suối nước nóng trên cao sôi dưới một trăm độ C).
 
-#### group tray_below_group
-label.en: Below zero
-label.vi: Dưới không độ C
-color: cham
-role: required
+#### slot arrange_s1
+answer: tray_frozen_puddle
 
-#### group tray_above_group
-label.en: Above zero
-label.vi: Trên không độ C
-color: vang_hoe
-role: required
+#### slot arrange_s2
+answer: arrange_lake_thaw
 
-#### group tray_very_hot
-label.en: Very hot
-label.vi: Rất nóng
-color: do_son
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Dưới không độ C, Trên không độ C · Rất nóng".
+#### slot arrange_s3
+answer: arrange_beach
 
-#### item tray_drip
-label.en: Dripping icicles
-label.vi: Cột băng nhỏ giọt
-group: tray_above_group
-image.brief: Dùng lại hình `tray_drip` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): icicles dripping sunlight melting rock
-image.alt.en: An icicle with a drop of water
-image.alt.vi: Cột băng có một giọt nước ở đầu
+#### slot arrange_s4
+answer: tray_hot_spring
 
-#### item tray_frozen_lake
-label.en: Frozen lake
-label.vi: Hồ đóng băng
-group: tray_below_group
-image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter ice cracks
-image.alt.en: A frozen lake in winter
-image.alt.vi: Mặt hồ đóng băng giữa mùa đông
+#### card tray_hot_spring
+label.en: Hot spring
+label.vi: Suối nước nóng
+feedback.en: Look at the bubbles. Is this water very hot?
+feedback.vi: Em nhìn bọt sủi lên kìa. Nước này có rất nóng không?
+image.brief: [ảnh] Một suối nước nóng tự nhiên ở Yellowstone đang sôi, nước sủi bọt và làn trắng bốc lên, chụp từ xa vừa (designer đã chọn `Geysers steam boiling Yellowstone.jpg`, phạm vi công cộng); không người, lối đi gỗ, biển báo, chữ. Ảnh chụp riêng, không dùng lại hình vẽ của ô Nước sôi (bảng Chơi toàn ảnh chụp). Thẻ vuông 1:1: mặt nước sủi bọt ở giữa khung. Từ khoá tìm ảnh (EN): boiling hot spring Yellowstone
+image.alt.en: A hot spring bubbling hard
+image.alt.vi: Suối nước nóng sủi bọt sùng sục
 
-#### item tray_lava
-label.en: Lava
-label.vi: Dung nham
-group: tray_very_hot
-image.brief: Dùng lại hình `q4_slope` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava flow volcano slope
-image.alt.en: Red-hot lava on a volcano
-image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
+#### card arrange_beach
+label.en: Sunny beach
+label.vi: Bãi biển nắng
+feedback.en: The water is warm, but is it bubbling?
+feedback.vi: Nước ở đây ấm, nhưng có sủi bọt không?
+image.brief: Dùng lại hình `tray_shelf_group` ở bài `dai-duong/day-bien-co-gi` (bản cắt vuông 1:1 có sẵn của ảnh Koh Mak `explore_sandy`, Explorer *Bãi biển, đảo và vịnh*; `same_as` không trỏ sang nhóm tuổi khác). Từ khoá tìm ảnh (EN): white sand beach calm shallow water
+image.alt.en: Soft, pale sand by calm water
+image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 
-#### item tray_rice
-label.en: Green rice field
-label.vi: Cánh đồng lúa xanh
-group: tray_above_group
-image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
-image.alt.en: Wind blowing over a rice field
-image.alt.vi: Gió thổi trên cánh đồng lúa
-
-#### item tray_frozen_puddle
+#### card tray_frozen_puddle
 label.en: Frozen puddle
-label.vi: Vũng nước đóng băng
-group: tray_below_group
-image.brief: Dùng lại hình `tray_frozen_puddle` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen puddle ice patterns leaves
+label.vi: Vũng đóng băng
+feedback.en: All the water turned to ice. How cold is that?
+feedback.vi: Cả vũng nước đã thành băng. Ở đó lạnh cỡ nào?
+image.brief: Dùng lại hình `tray_frozen_puddle` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): frozen puddle ice patterns leaves
 image.alt.en: A frozen puddle with icy patterns
 image.alt.vi: Vũng nước đóng băng có hoa văn
 
-#### item tray_hot_spring
-label.en: Bubbling hot spring
-label.vi: Suối nước nóng sủi bọt
-group: tray_very_hot
-image.brief: [ảnh] Một suối nước nóng tự nhiên ở Yellowstone đang sôi, nước sủi bọt và làn trắng bốc lên, chụp từ xa vừa (designer đã chọn `Geysers steam boiling Yellowstone.jpg`, phạm vi công cộng); không người, lối đi gỗ, biển báo, chữ. Ảnh chụp riêng, không dùng lại hình vẽ của ô Nước sôi (kệ toàn ảnh chụp). Từ khoá tìm ảnh (EN): boiling hot spring Yellowstone
-image.alt.en: A hot spring bubbling hard
-image.alt.vi: Suối nước nóng sủi bọt sùng sục
+#### card arrange_lake_thaw
+label.en: Melting lake ice
+label.vi: Băng hồ đang tan
+feedback.en: Ice and water side by side. Is it near zero?
+feedback.vi: Băng và nước nằm cạnh nhau. Ở đó có gần không độ C không?
+image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi` (cắt vuông 1:1, mảng băng và nước hở ở giữa khung). Từ khoá tìm ảnh (EN): ice floes river spring thaw
+image.alt.en: Ice floating on a cold lake
+image.alt.vi: Băng nổi trên mặt hồ lạnh
+> `feedback` mọi thẻ tối đa mười từ, hỏi cách nghĩ, không nói ô đúng.
 
 ## Quiz
 
@@ -680,34 +659,35 @@ image.alt.vi: Thác nước đóng băng thành những cột băng xanh trắng
   - hình câu q6 (khung 4:3 chia đôi: băng nhỏ ngoài nắng, băng to trong bóng râm).
   - hình câu q4 dùng lại `explore_thermometer`; từ `thermometer` dùng lại (cắt riêng bản 4:3 nếu cần).
   - Không mũi tên, không chữ, không số, không thang nhiệt độ, không màn hình số.
-- **Ảnh mới cần tìm (bốn):** ô Học `explore_zero` (lớp băng mỏng đang hình thành ở mép nước), `tray_hot_spring` (suối nước nóng Yellowstone, ảnh riêng; `explore_boil` nay là giấy cắt nồi nước sôi); Quiz `q3_chocolate` (sô-cô-la không vỏ, không nhãn hiệu); thẻ `frozen_waterfall_card` (thác đóng băng, không người leo băng).
-- **Dùng lại từ bài khác:** bài 1 `explore_three`; bài 3 `explore_melt`, `explore_freeze`, `tray_drip`, `tray_frozen_puddle`, `q3_snow`; *Mặt Trời là ngôi sao* `explore_star`, `explore_light`; *Núi lửa* `q3_sun`, `q4_slope`, `q1_ice`, `tray_dark_rock` (designer vòng 2, 24/11: `q2_rain` nay là ảnh riêng giọt mưa xuống vũng nước, không dùng lại `q1_rain`; thẻ `frozen_waterfall_card` ảnh mới Zapata Falls); *Vì sao ta phải thở* `w1`; *Đất và nước trên Trái Đất* `tray_stream`; *Đáy biển có gì* `tray_shallows`.
+- **Ảnh mới cần tìm (bốn):** ô Học `explore_zero` (lớp băng mỏng đang hình thành ở mép nước; bài 3 thẻ Chơi `tray_icy_edge` dùng lại), `tray_hot_spring` (suối nước nóng Yellowstone, ảnh riêng; `explore_boil` nay là giấy cắt nồi nước sôi); Quiz `q3_chocolate` (sô-cô-la không vỏ, không nhãn hiệu); thẻ `frozen_waterfall_card` (thác đóng băng, không người leo băng; bài 3 thẻ Chơi `tray_frozen_falls` là ảnh thác khác).
+- **Bảng Chơi `axis` (SK-117 lô 2):** bốn thẻ ảnh chụp, cắt vuông 1:1: `tray_frozen_puddle` (bài 3), `arrange_lake_thaw` (từ `explore_three` bài 1), `arrange_beach` (trỏ bản cắt vuông `tray_shelf_group` của *Đáy biển có gì*, cùng ảnh Koh Mak `explore_sandy` Explorer), `tray_hot_spring` (gốc ở bài này). Không ảnh mới; chỉ cần bản cắt vuông.
+- **Dùng lại từ bài khác:** bài 1 `explore_three`; bài 3 `explore_melt`, `explore_freeze`, `tray_drip`, `tray_frozen_puddle`, `q3_snow`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy` (qua bản cắt vuông `tray_shelf_group` của *Đáy biển có gì*); *Mặt Trời là ngôi sao* `explore_star`, `explore_light`; *Núi lửa* `q3_sun`, `q4_slope`, `q1_ice`, `tray_dark_rock` (designer vòng 2, 24/11: `q2_rain` nay là ảnh riêng giọt mưa xuống vũng nước, không dùng lại `q1_rain`; thẻ `frozen_waterfall_card` ảnh mới Zapata Falls); *Vì sao ta phải thở* `w1`; *Đất và nước trên Trái Đất* `tray_stream`; *Đáy biển có gì* `tray_shallows`.
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba; không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác):**
   - `explore_melt` (bài 3): ô `explore_recall`, hình câu q1, hình câu q3 (ba).
   - `explore_thermometer`: ô Học, hình câu q4, từ `thermometer` (ba).
   - `explore_zero`: ô Học, hình câu q2, từ `temperature` (ba).
-  - `explore_boil` (giấy cắt nồi nước sôi): ô Học, từ `boil` (hai). Món `tray_hot_spring` là ảnh chụp riêng (một chỗ).
-  - `q4_slope` (*Núi lửa*): ô `explore_different`, món `tray_lava`, từ `heat` (ba).
-  - `explore_freeze` (bài 3): món `tray_frozen_lake`, lựa chọn `q1_frozen_lake`, từ `degree` (ba).
-  - `tray_drip` (bài 3): món kệ, thẻ `q2_temperature` (hai).
-  - `w1` (*Vì sao ta phải thở*): món `tray_rice`, thẻ `q2_wind` (hai).
+  - `explore_boil` (giấy cắt nồi nước sôi): ô Học, từ `boil` (hai). Thẻ Chơi `tray_hot_spring` là ảnh chụp riêng (một chỗ).
+  - `q4_slope` (*Núi lửa*): ô `explore_different`, từ `heat` (hai; SK-117 lô 2 bỏ món `tray_lava`).
+  - `explore_freeze` (bài 3): lựa chọn `q1_frozen_lake`, từ `degree` (hai).
+  - `explore_three` (bài 1): hình câu w1, thẻ Chơi `arrange_lake_thaw` (hai).
+  - `tray_drip` (bài 3): thẻ `q2_temperature` (một).
+  - `w1` (*Vì sao ta phải thở*): thẻ `q2_wind` (một).
+  - Không ảnh nào vừa là thẻ Chơi vừa là lựa chọn hay thẻ Quiz.
   - Mọi ảnh khác: một chỗ.
 - **Ảnh nóng:** dung nham, suối nước nóng chụp từ xa vừa, không người, không lối đi gần; không ảnh nồi, ấm, bếp trong Quiz, Chơi.
-- **Màu:** Học: Tan và đóng băng `vang_hoe`, Nhiệt kế `gi_dong`, Không độ C `cham`, Nước sôi `do_son`, Mỗi thứ một khác `nau_dat`, Cùng người lớn `nau_dat`. Chơi: Dưới không độ C `cham`, Trên không độ C `vang_hoe`, nhóm `limit` `do_son`.
+- **Màu:** Học: Tan và đóng băng `vang_hoe`, Nhiệt kế `gi_dong`, Không độ C `cham`, Nước sôi `do_son`, Mỗi thứ một khác `nau_dat`, Cùng người lớn `nau_dat`. Chơi: bảng `axis` không màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, sáu nhóm; nhóm cuối là "Cùng người lớn"), `word_list` (`new_words`, ba từ core: temperature, thermometer, boil).
-  - Chơi: `build_tray` (`tray`): hai chỗ, hai nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, sáu món.
+  - Chơi: `arrange_board` (`arrange`, `layout: axis`, `id:` trống, SK-117 lô 2): bốn ô, không ô mốc, bốn thẻ có `feedback`. `id` khay cũ `eeeea0b6-499e-4932-9887-19be01769848` thôi dùng.
   - Khởi động: ba câu `true_false` (w1 Đúng, `recall_from.lesson: nuoc-doi-dang/bang-tan-nuoc-dong-bang`; w2 Sai, `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`; w3 Đúng, `thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK 1. Bài 3 chủ đề này chưa có id: chạy `ids` theo thứ tự.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: big_ice_melts_hotter`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: nuoc-doi-dang`; `misconception: big_ice_melts_hotter` (key mới ở `_topic.md`).
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Hồ đóng băng, Cột băng nhỏ giọt → đạt;
-  - chạm Dung nham → `has_limited`;
-  - chạm Hồ đóng băng, Vũng nước đóng băng (thiếu trên không độ C) → `full` và `missing.tray_above_group`; bỏ Vũng nước đóng băng, đặt Cánh đồng lúa xanh → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Dưới không độ C, Trên không độ C · Rất nóng".
+  - đặt Bãi biển nắng vào ô một (đầu Rất lạnh) → thẻ bật về, hiện `feedback` "The water is warm, but is it bubbling?";
+  - xếp Vũng đóng băng → Băng hồ đang tan → Bãi biển nắng → Suối nước nóng → `done`.
 - **Số từ EN trên một màn:** Học khoảng bốn mươi lăm từ (mục tiêu chín, hướng dẫn ba, sáu nhãn mười bốn, câu dài nhất chín, ô Từ mới khoảng năm), quá ba mươi; bài có ô "Cùng người lớn" được vượt (SK-067 luật chung 6). Quiz nhiều chữ nhất: q6 (khoảng hai mươi lăm), q5 (mười bốn, cộng gợi ý tám).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu ("độ C" viết bằng chữ, không "°C"), không dấu "—". Nghe thử VI "không độ C", "một trăm độ C", "sô-cô-la", "sùng sục", "nhiệt kế". Nghe thử EN "Celsius", "thermometer", "temperature", "degrees".
 - **Từ EN có thể ngoài Starters/Movers:** temperature, thermometer, boil, degree, Celsius, heat, melt, freeze, lava, chocolate, kettle, mist, burn, fair test, shade, icicle.

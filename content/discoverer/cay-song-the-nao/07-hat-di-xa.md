@@ -262,7 +262,7 @@ label.vi: Hạt bồ công anh
 group: tray_wind
 feedback.en: Each seed has a fluffy top, light as a feather.
 feedback.vi: Mỗi hạt có chùm lông tơ, nhẹ như chiếc lông chim.
-image.brief: Dùng lại hình `tray_seeds` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): dandelion seed head fluffy
+image.brief: Dùng lại hình `q3_seeds` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): dandelion seed head fluffy
 image.alt.en: Fluffy dandelion seeds ready to fly
 image.alt.vi: Hạt bồ công anh sắp bay
 
@@ -470,7 +470,7 @@ feedback.en: Dandelion seeds float on the wind, not on animals.
 feedback.vi: Hạt bồ công anh bay theo gió, không nhờ con vật.
 label.en: dandelion seeds
 label.vi: hạt bồ công anh
-image.brief: Dùng lại hình `tray_seeds` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (thẻ Chơi `tray_dandelion`). Từ khoá tìm ảnh (EN): dandelion seed head fluffy
+image.brief: Dùng lại hình `q3_seeds` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (thẻ Chơi `tray_dandelion`). Từ khoá tìm ảnh (EN): dandelion seed head fluffy
 image.alt.en: Fluffy dandelion seeds ready to fly
 image.alt.vi: Hạt bồ công anh sắp bay
 
@@ -616,7 +616,7 @@ term.en: parachute
 term.vi: chiếc dù
 example.en: Each dandelion seed hangs from a fluffy parachute.
 example.vi: Mỗi hạt bồ công anh treo dưới một chiếc dù lông tơ.
-image.brief: Dùng lại hình `tray_seeds` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (thẻ Chơi `tray_dandelion`). Từ khoá tìm ảnh (EN): dandelion seed head fluffy
+image.brief: Dùng lại hình `q3_seeds` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (thẻ Chơi `tray_dandelion`). Từ khoá tìm ảnh (EN): dandelion seed head fluffy
 image.alt.en: Fluffy dandelion seeds ready to fly
 image.alt.vi: Hạt bồ công anh sắp bay
 

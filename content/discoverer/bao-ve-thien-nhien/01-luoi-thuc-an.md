@@ -274,7 +274,7 @@ label.vi: Cỏ
 group: tray_producer
 feedback.en: Does grass eat anything? Think about sunlight.
 feedback.vi: Cỏ có ăn gì không? Em nghĩ tới ánh nắng.
-image.brief: Dùng lại hình `tray_grass` ở bài `dai-duong/sinh-vat-phu-du`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
+image.brief: [ảnh] Bãi cỏ xanh mọc dày ngoài đồng, chụp gần ngang mặt cỏ, trời nắng; không người, không con vật, không hàng rào, không chữ. Hình câu hỏi q2 bài này, bài *Săn mồi và cân bằng tự nhiên*, *Khi một loài biến mất* dùng lại. Gốc chuyển từ món kệ `tray_grass` bài `dai-duong/sinh-vat-phu-du` (SK-117, 05/12: khay đó đã bỏ); cùng khoá `tray_grass`, designer chuyển mục chọn ảnh sang bài này. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
 image.alt.en: Thick green grass in the sun
 image.alt.vi: Cỏ xanh mọc dày dưới nắng
 
@@ -387,7 +387,7 @@ version: 1
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `tray_grass` ở bài `dai-duong/sinh-vat-phu-du`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
+image.brief: Dùng lại hình `tray_grass`. Từ khoá tìm ảnh (EN): green grass meadow close up sunny
 image.alt.en: Thick green grass in the sun
 image.alt.vi: Cỏ xanh mọc dày dưới nắng
 sentence.en: Grass makes its own food, so it is a {1}.
@@ -644,7 +644,7 @@ image.alt.vi: Con tôm krill hồng trong suốt chụp gần
 
 - **Hình giấy cắt style E (một):** ô Học `explore_web`: đồng cỏ và bìa rừng, cây ở dưới, con ăn cây ở giữa, cáo và cú ở trên, nối bằng nhiều dải giấy mảnh đan chéo. **Không mũi tên, không chữ, không số**, không cảnh đang ăn thịt. Dải giấy không có đầu nhọn: lưới cho thấy "ai nối với ai", chiều ăn để bài 2, 3 nói bằng lời.
 - **Ảnh mới cần tìm (mười lăm):** ô Học `explore_recall` (thỏ gặm cỏ), `explore_producers` (rừng tảo bẹ), `explore_consumers` (hươu cao cổ ăn lá); thẻ Chơi `tray_lily`, `tray_oak`, `tray_anemone`, `tray_caterpillar`, `tray_heron`; lựa chọn `q1_sunflower`, `q3_ladybird`, `q3_whaleshark`; thẻ `q4_grass`, `q4_zebra`; hình câu `q6` (cáo đỏ); thẻ `krill_card`.
-- **Ảnh mượn:** `explore_soft` (#13/7); `explore_sun`, `explore_store` (*Lá làm thức ăn cho cây*); `w1_stone` (*Vì sao ta phải thở*); `q2_rain` (*Nóng lên, lạnh đi*); `explore_eaters`, `tray_grass` (*Sinh vật phù du*); `explore_animal`, `q3_owl`, `tray_wolf`, `tray_lion` (#13/1); `explore_moss` (*Rễ hút nước*); `arrange_stem` (*Nước đi trong thân cây*).
+- **Ảnh mượn:** `explore_soft` (#13/7); `explore_sun`, `explore_store` (*Lá làm thức ăn cho cây*); `w1_stone` (*Vì sao ta phải thở*); `q2_rain` (*Nóng lên, lạnh đi*); `explore_eaters` (*Sinh vật phù du*); `tray_grass` nay là ảnh gốc của bài này (SK-117, 05/12, chuyển từ *Sinh vật phù du*); `explore_animal`, `q3_owl`, `tray_wolf`, `tray_lion` (#13/1); `explore_moss` (*Rễ hút nước*); `arrange_stem` (*Nước đi trong thân cây*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_recall` ba (ô Học, hình câu q1 ẩn, hình câu q5); `explore_producers` ba (ô Học, giỏ, thẻ từ q2); `explore_consumers` ba (ô Học, giỏ, thẻ từ q2); `tray_oak` ba (thẻ Chơi, hình câu q4 ẩn, từ producer); `tray_caterpillar` hai (thẻ Chơi, từ consumer); `tray_heron` hai (thẻ Chơi, hình câu q3 ẩn); `tray_grass` (mượn) hai (thẻ Chơi, hình câu q2 ẩn); `explore_web` hai (ô Học, từ food_web); `q4_grass` hai (thẻ q4, từ grassland).
 - **Ảnh giỏ khác loài với thẻ:** giỏ Sinh vật sản xuất là tảo bẹ, thẻ là cỏ, hoa súng, cây sồi; giỏ Sinh vật tiêu thụ là hươu cao cổ, thẻ là hải quỳ, sâu bướm, diệc.
 - **Đúng khoa học, giọng:** không ảnh con vật đang ăn thịt, không xác; diệc đứng rình, không ngậm cá; sư tử chỉ gầm; hải quỳ không có cá hề (để bé xét chính con hải quỳ).
