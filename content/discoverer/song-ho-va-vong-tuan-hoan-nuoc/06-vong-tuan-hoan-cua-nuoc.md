@@ -491,7 +491,7 @@ image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
 correct: true
 label.en: snow
 label.vi: tuyết
-image.brief: Dùng lại hình `tray_snow` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
+image.brief: Dùng lại hình `q4_winter` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
 image.alt.en: Snowy hills in winter
 image.alt.vi: Đồi núi phủ tuyết mùa đông
 
@@ -716,7 +716,7 @@ term.en: snow
 term.vi: tuyết
 example.en: Snow falls when clouds are very cold.
 example.vi: Tuyết rơi khi mây rất lạnh.
-image.brief: Dùng lại hình `tray_snow` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
+image.brief: Dùng lại hình `q4_winter` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
 image.alt.en: Snowy hills in winter
 image.alt.vi: Đồi núi phủ tuyết mùa đông
 > [CẦN KIỂM] Tuyết hình thành khi mây đủ lạnh để tinh thể băng lớn lên; tuyết tới được mặt đất khi không khí bên dưới cũng đủ lạnh (NOAA SciJinks, "How do snowflakes form?"). Câu ví dụ nói gọn "mây rất lạnh".
@@ -751,7 +751,7 @@ image.alt.vi: Màn mưa rơi từ mây xuống biển
   - Khung nào không đọc được nếu thiếu mũi tên: ghi lệch vào ticket kèm ảnh, PM quyết.
 - **Ảnh mới cần tìm (ba):** ô `explore_clouds` (màn mưa rơi từ mây xuống núi, thấy rõ mưa), ô `explore_three` (hồ núi, đỉnh tuyết, mây cùng một khung), thẻ `rain_over_sea_card` (màn mưa trên biển khơi).
 - **Ảnh "chưa chắc đúng khoa học" (luật ảnh 9):** `explore_clouds`, `rain_over_sea_card` phải thấy rõ hạt hay màn mưa nối mây với mặt đất, mặt nước (không chỉ mây đen); `explore_three` phải thấy cả hồ, tuyết, mây trong một khung.
-- **Dùng lại từ chủ đề khác (mở lại, phóng to, xét như ảnh mới, luật ảnh 10):** #9 bài 6 `tray_dew_grass`, `tray_peak_cloud`; #9 bài 5 `tray_rain`; #9 bài 3 `q3_snow`, `explore_freeze`; #9 bài 7 `explore_glacier` (`explore_all_year` không dùng nữa từ 25/11: `q1_peaks` dùng ảnh Denali của bài 4); *Nắng, mưa, gió, mây* `explore_cloudy`; *Giông, sấm và sét* `explore_ice`; *Vỏ Trái Đất* `tray_deep_ocean`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_stream`, `explore_water` (ảnh từ máy bay: kiểm không phải ảnh vệ tinh, không thấy Đông Nam Á từ vũ trụ, không thuyền, không chữ; Quyết định 11); *Các loại đất ở Việt Nam* `tray_desert`; *Trái Đất quay quanh Mặt Trời* `tray_snow`; Explorer *Thời tiết hôm nay* `rainbow_card`. Dùng lại trong chủ đề: bài 5 `explore_soak` (câu w1); ảnh mưa Yellowstone của bài 1 (hình câu q6, mục riêng 4:3); ảnh Denali của bài 4 (`q1_peaks`).
+- **Dùng lại từ chủ đề khác (mở lại, phóng to, xét như ảnh mới, luật ảnh 10):** #9 bài 6 `tray_dew_grass`, `tray_peak_cloud`; #9 bài 5 `tray_rain`; #9 bài 3 `q3_snow`, `explore_freeze`; #9 bài 7 `explore_glacier` (`explore_all_year` không dùng nữa từ 25/11: `q1_peaks` dùng ảnh Denali của bài 4); *Nắng, mưa, gió, mây* `explore_cloudy`; *Giông, sấm và sét* `explore_ice`; *Vỏ Trái Đất* `tray_deep_ocean`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_stream`, `explore_water` (ảnh từ máy bay: kiểm không phải ảnh vệ tinh, không thấy Đông Nam Á từ vũ trụ, không thuyền, không chữ; Quyết định 11); *Các loại đất ở Việt Nam* `tray_desert`; *Trái Đất quay quanh Mặt Trời* `q4_winter` (trước SK-117 lô 3 là `tray_snow`); Explorer *Thời tiết hôm nay* `rainbow_card`. Dùng lại trong chủ đề: bài 5 `explore_soak` (câu w1); ảnh mưa Yellowstone của bài 1 (hình câu q6, mục riêng 4:3); ảnh Denali của bài 4 (`q1_peaks`).
 - **Số chỗ dùng mỗi ảnh trong bài (TEMPLATE luật khung 7; không ảnh nào quá ba chỗ):**
 
 | Ảnh | Chỗ dùng | Số chỗ |

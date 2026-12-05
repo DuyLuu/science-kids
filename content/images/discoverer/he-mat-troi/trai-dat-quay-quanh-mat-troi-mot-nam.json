@@ -39,7 +39,7 @@
             "same_as": "q4.q4_summer"
           },
           {
-            "same_as": "tray.tray_snow"
+            "same_as": "q4.q4_winter"
           }
         ]
       },
@@ -63,40 +63,6 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-065 (designer 23/11): cây phượng vĩ nở hoa đỏ kín tán bên một dãy nhà gạch thấp (Bamako, Ma-li); cắt bỏ phần lớn nhà; không người, không chữ."
-    },
-    "tray.tray_sunrise": {
-      "same_as": "explore_rise",
-      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
-    },
-    "tray.tray_geese": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "84bc7654-73b8-43a1-a566-0289411db169",
-      "source_url": "https://www.flickr.com/photos/58411470@N00/54319031615",
-      "file_url": "https://live.staticflickr.com/65535/54319031615_3aea370089_b.jpg",
-      "title": "A sign of spring",
-      "author": "kewl",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "SK-065 (designer 23/11): đàn chim bay thành hình chữ V trên trời xanh; không máy bay, không dây điện."
-    },
-    "tray.tray_snow": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "9a430aa0-e962-4f49-b446-2655c356965f",
-      "source_url": "https://www.flickr.com/photos/40883175@N06/52323730905",
-      "file_url": "https://live.staticflickr.com/65535/52323730905_123e013f77_b.jpg",
-      "title": "Snow Gums",
-      "author": "blachswan",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "SK-065 (designer 23/11): cây bạch đàn tuyết cong mình trên sườn đồi phủ tuyết ở Úc (nửa phía nam), trời xám sương; không người, không nhà."
-    },
-    "tray.tray_owl": {
-      "same_as": "learn.explore.explore_night",
-      "lesson": "nao-bo-va-giac-quan/giac-quan-cua-con-vat"
-    },
-    "tray.tray_autumn": {
-      "same_as": "q3_autumn",
-      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
     },
     "tray.tray_flood_season": {
       "source": "Wikimedia Commons",
@@ -128,6 +94,33 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-065 (designer 23/11): một bông bìm bìm tím xanh nở to dưới nắng, chụp gần; không người, không chữ."
+    },
+    "tray.tray_year_group": {
+      "same_as": "learn.explore.explore_orbit"
+    },
+    "tray.tray_day_group": {
+      "same_as": "explore_spin",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "tray.tray_night": {
+      "same_as": "q3_night",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "tray.tray_bats": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mexican_free-tailed_bats_exiting_Bracken_Bat_Cave_(8006844645).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Mexican_free-tailed_bats_exiting_Bracken_Bat_Cave_%288006844645%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mexican free-tailed bats exiting Bracken Bat Cave (8006844645)",
+      "author": "U.S. Fish and Wildlife Service Headquarters",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mexican_free-tailed_bats_exiting_Bracken_Bat_Cave_(8006844645).jpg",
+      "crop": {
+        "left": 0.05,
+        "top": 0.2,
+        "width": 0.533,
+        "height": 0.8
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ giỏ: đàn dơi bay ra lúc chạng vạng, dáng cánh in tối trên trời xanh tím nhạt dần, ngọn cây ở mép dưới (USFWS/Ann Froschauer, PD US FWS). Không cận mặt dơi, không người, không đèn. Cắt vuông góc trái nơi dơi to hơn."
     },
     "q1": {
       "same_as": "q3_night",
@@ -203,7 +196,15 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q4.q4_winter": {
-      "same_as": "tray.tray_snow"
+      "source": "Openverse/Flickr",
+      "openverse_id": "9a430aa0-e962-4f49-b446-2655c356965f",
+      "source_url": "https://www.flickr.com/photos/40883175@N06/52323730905",
+      "file_url": "https://live.staticflickr.com/65535/52323730905_123e013f77_b.jpg",
+      "title": "Snow Gums",
+      "author": "blachswan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-065 (designer 23/11): cây bạch đàn tuyết cong mình trên sườn đồi phủ tuyết ở Úc (nửa phía nam), trời xám sương; không người, không nhà. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_snow sang q4.q4_winter (cùng ảnh)."
     },
     "q4.q4_autumn": {
       "source": "Openverse/Flickr",
@@ -239,7 +240,7 @@
       "same_as": "q4.q4_summer"
     },
     "vocab.orbit": {
-      "same_as": "learn.explore.explore_orbit"
+      "same_as": "learn.explore.explore_system"
     },
     "vocab.year": {
       "same_as": "learn.explore.explore_year"

@@ -91,114 +91,69 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-065 sau tester lượt 1 (designer 23/11): nhìn qua cửa kính tàu (thấy vệt phản chiếu của kính) ra rừng thông và hồ tuyết (Flickr, CC BY 2.0, trang gốc đã đọc). Hợp alt hơn ảnh vệt màu cũ; ảnh tĩnh, không thấy cây nhoè vì chuyển động (không có ảnh hợp lệ nhoè thấy cả cửa sổ)."
     },
-    "tray.tray_lamp": {
+    "arrange.arrange_sunrise": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Retro_desk_lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Retro desk lamp",
-      "author": "WANGYIFAN2024",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunrise_over_the_hills,_Quebec_City.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sunrise_over_the_hills%2C_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunrise over the hills, Quebec City",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.56,
-        "top": 0.12,
-        "width": 0.44,
-        "height": 0.88
+        "left": 0.371,
+        "top": 0.25,
+        "width": 0.263,
+        "height": 0.42
       },
-      "note": "SK-065 (designer 23/11): chép mục tray.tray_lamp của Explorer bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am (same_as không sang nhóm tuổi khác): đèn bàn chao vàng đang bật, phòng tối."
+      "note": "SK-117 lô 3 (designer 05/12): ô mốc đầu chuỗi ngày: nửa đĩa Mặt Trời vừa nhô lên trên dải đồi xa, trời cam ửng (Wilfredor, CC0). Cắt vuông sát Mặt Trời, bỏ thị trấn và nhà thờ ở nửa dưới ảnh gốc; khác explore_rise (biển). Trời cam đậm hơn brief (\"vàng cam nhạt\") vì là ảnh đồi hợp lệ rõ đĩa nhất."
     },
-    "tray.tray_disc": {
+    "arrange.arrange_midday": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Empty_table_setting_plate_fork_knife_(42585288225).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Empty_table_setting_plate_fork_knife_%2842585288225%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Empty table setting plate fork knife (42585288225)",
-      "author": "Stock Catalog",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rice_Field_in_Vietnam_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Rice_Field_in_Vietnam_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rice Field in Vietnam - panoramio",
+      "author": "Gonzo Gooner",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
-        "left": 0.27,
-        "top": 0.02,
-        "width": 0.46,
-        "height": 0.96
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
       },
-      "note": "SK-065 sau tester lượt 1 (designer 23/11), KHÁC NHÃN, cần content-editor đổi: không tìm được ảnh đĩa bay đồ chơi trơn không chữ (ảnh hợp lệ đều in chữ thương hiệu). Dùng ảnh một cái đĩa sứ trắng trơn trên nền hồng (Commons, CC BY 2.0), cắt bỏ dao dĩa: vẫn là món bẫy tròn nhưng dẹt. Đề xuất nhãn \"Plate\" · \"Cái đĩa\"."
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông, chép mục khung-long/trai-dat-rat-lau-ve-truoc q2.q2_rice (cùng ảnh với q5 bài này) và cắt vuông giữa: đồng lúa xanh và dải núi, trời sáng; không đĩa Mặt Trời."
     },
-    "tray.tray_ball": {
+    "arrange.arrange_sunset": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Slam_ball_with_black_rubber_exterior.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Slam_ball_with_black_rubber_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A black rubber ball on grass",
-      "author": "JaredMcKenzie",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.12,
-        "top": 0.0,
-        "width": 0.76,
-        "height": 1.0
-      },
-      "note": "SK-065 sau tester lượt 1 (designer 23/11): thay quả bóng đỏ có logo, chữ in: một quả bóng cao su đen trơn có gân nổi, nằm trên cỏ (Commons, CC0); không chữ, không logo. q2_sphere, vocab.sphere dùng lại."
-    },
-    "tray.tray_toy_house": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Magda_Mautner_von_Markhof,_Puppenhaus2.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Magda_Mautner_von_Markhof%2C_Puppenhaus2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Magda Mautner von Markhof, Puppenhaus2",
-      "author": "Schiplagerheide",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunset-over-the-wheat-field-featured.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sunset-over-the-wheat-field-featured.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunset-over-the-wheat-field-featured",
+      "author": "Dreamy Pixel",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "SK-065 (designer 23/11, thay ảnh rawpixel): ngôi nhà đồ chơi (mô hình nhà búp bê) có mái, cửa sổ, hàng cây đồ chơi phía trước (Commons, CC BY 4.0). Khác brief: không phải nhà gỗ cỡ đầu ngón tay; không người, không chữ."
+      "crop": {
+        "left": 0.21,
+        "top": 0,
+        "width": 0.491,
+        "height": 0.6
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông từ ảnh q6: đĩa Mặt Trời lặn ở giữa khung, ngọn lúa mì vàng phía dưới."
     },
-    "tray.tray_fan": {
-      "same_as": "q3.q3_fan",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
-    },
-    "tray.tray_pomelo": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "5b564e98-7c6e-4ae9-8b4d-2c07d04f1cbc",
-      "source_url": "https://www.flickr.com/photos/57873306@N00/54243520072",
-      "file_url": "https://live.staticflickr.com/65535/54243520072_17f9758737_b.jpg",
-      "title": "A whole pomelo on a plate",
-      "author": "Kim Siever",
+    "arrange.arrange_night": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stars_Great_Smoky_Mountains_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Stars_Great_Smoky_Mountains_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Stars Great Smoky Mountains (Unsplash)",
+      "author": "JD  Mason jmason",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.18,
-        "top": 0.0,
-        "width": 0.6,
-        "height": 1.0
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
       },
-      "note": "SK-065 (designer 23/11): một quả bưởi tròn nguyên quả đặt trên đĩa giấy trên bàn gỗ; không nhãn, không tay người."
-    },
-    "tray.tray_torch": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Leuchtende_Taschenlampe.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Leuchtende_Taschenlampe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A flashlight switched on",
-      "author": "kaʁstn Disk / Cat",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Leuchtende_Taschenlampe.jpg",
-      "note": "SK-065 (designer 23/11): đèn pin kim loại đang bật, chùm sáng vàng hắt lên mặt phẳng, nền xám tối; không chữ, không tay người."
-    },
-    "tray.tray_box": {
-      "same_as": "w1_box",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
-    },
-    "tray.tray_sticker": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Red_pushpin_on_stack_of_dimensional_cards.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Red_pushpin_on_stack_of_dimensional_cards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A red push pin",
-      "author": "Slashme",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.31,
-        "top": 0.2,
-        "width": 0.3,
-        "height": 0.3
-      },
-      "note": "SK-065 (designer 23/11), KHÁC BRIEF, cần content-editor đổi nhãn: không tìm được ảnh hợp lệ miếng dán tròn trơn (ảnh có được đều có chữ, logo hoặc tay người), nên dùng ảnh một chiếc đinh ghim đầu tròn màu đỏ cắm trên xấp thẻ giấy (CC0): vẫn là vật nhỏ dùng để đánh dấu một chỗ. Đề xuất nhãn \"Push pin\" · \"Đinh ghim\". Sau tester lượt 1: cắt sát quanh đinh ghim, bỏ các vạch đen in trên thẻ (không tìm được ảnh đinh ghim hợp lệ trên nền trơn)."
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông từ ảnh explore_far_suns bài 3 (cùng crop với Explorer cac-vi-sao reward.starry_sky_card): trời đầy sao, viền cây tối ở mép dưới để đọc ra \"đêm\"."
     },
     "q1": {
       "own": {
@@ -241,7 +196,20 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q2.q2_sphere": {
-      "same_as": "tray.tray_ball"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Slam_ball_with_black_rubber_exterior.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Slam_ball_with_black_rubber_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A black rubber ball on grass",
+      "author": "JaredMcKenzie",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.12,
+        "top": 0.0,
+        "width": 0.76,
+        "height": 1.0
+      },
+      "note": "SK-065 sau tester lượt 1 (designer 23/11): thay quả bóng đỏ có logo, chữ in: một quả bóng cao su đen trơn có gân nổi, nằm trên cỏ (Commons, CC0); không chữ, không logo. q2_sphere, vocab.sphere dùng lại. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_ball sang q2.q2_sphere (cùng ảnh, cùng crop)."
     },
     "q2.q2_button": {
       "source": "Wikimedia Commons",
@@ -336,7 +304,7 @@
       "note": "SK-065 (designer 23/11): Mặt Trời lặn, đĩa cam sát dải đồi xa, ruộng lúa mì vàng phía trước (đồng bằng; ô explore_rise là biển); không người."
     },
     "vocab.sphere": {
-      "same_as": "tray.tray_ball"
+      "same_as": "q2.q2_sphere"
     },
     "vocab.space": {
       "same_as": "surface",

@@ -150,6 +150,15 @@
     "tray.tray_mars": {
       "same_as": "learn.explore.explore_mars"
     },
+    "tray.tray_rocky_group": {
+      "same_as": "vocab.granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "tray.tray_not_rocky": {
+      "same_as": "arrange.tray_saturn",
+      "lesson": "he-mat-troi/cac-hanh-tinh-khong-lo",
+      "note": "SK-117 lô 3 (designer 05/12): ảnh giỏ: bản cắt vuông của explore_saturn ở bài 6 (khung giỏ 1:1), cùng ảnh brief nêu."
+    },
     "q1": {
       "same_as": "tray_desert",
       "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"

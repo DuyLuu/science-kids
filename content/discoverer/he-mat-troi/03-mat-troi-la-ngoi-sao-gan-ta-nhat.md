@@ -153,7 +153,7 @@ label.vi: Một ngôi sao
 color: do_son
 sentence.en: The Sun is a star, a ball of hot gas.
 sentence.vi: Mặt Trời là một ngôi sao, một quả cầu khí rất nóng.
-image.brief: [ảnh] Mặt Trời chụp từ vũ trụ bằng máy ảnh đặc biệt (NASA SDO, phạm vi công cộng; đọc credit trang gốc): quả cầu vàng cam trọn vẹn trên nền đen, thấy bề mặt lấm tấm và vài vùng sáng ở mép; không có chữ, logo, khung ngày giờ, thông số (cắt bỏ nếu có). Kệ Chơi (`tray_sun_space`), lựa chọn `q3_sun_space`, thẻ `q5_sun`, hình câu q2, từ `glow` dùng lại; bài tám có thể dùng lại (Quyết định 7 chỉ cho bài 3, 8). Từ khoá tìm ảnh (EN): Sun SDO full disk NASA
+image.brief: [ảnh] Mặt Trời chụp từ vũ trụ bằng máy ảnh đặc biệt (NASA SDO, phạm vi công cộng; đọc credit trang gốc): quả cầu vàng cam trọn vẹn trên nền đen, thấy bề mặt lấm tấm và vài vùng sáng ở mép; không có chữ, logo, khung ngày giờ, thông số (cắt bỏ nếu có). Lựa chọn `q3_sun_space`, thẻ `q5_sun`, hình câu q2, từ `glow` dùng lại; bài tám có thể dùng lại (Quyết định 7 chỉ cho bài 3, 8). Từ khoá tìm ảnh (EN): Sun SDO full disk NASA
 image.alt.en: The Sun, photographed from space
 image.alt.vi: Mặt Trời chụp từ vũ trụ
 examples.1.en: it makes its own light
@@ -171,7 +171,7 @@ label.vi: Mặt trời ở xa
 color: cham
 sentence.en: Other stars are suns, too, but much farther away.
 sentence.vi: Các ngôi sao khác cũng là mặt trời, nhưng ở xa hơn rất nhiều.
-image.brief: [ảnh] Bầu trời đêm đầy sao trên một dãy đồi hoặc núi tối, trời quang; không thấy dải Ngân Hà rõ nét, không có Mặt Trăng, đèn thành phố, người, lều, chữ, không có nét nối chòm sao. Câu w3, q6 (hình câu hỏi), lựa chọn `q1_star`, món kệ `tray_starry`, từ `star` dùng lại; bài bốn dùng lại (lựa chọn `w1_night_star`, `q1_stars`, `q3_stars`). Từ khoá tìm ảnh (EN): starry night sky hills
+image.brief: [ảnh] Bầu trời đêm đầy sao trên một dãy đồi hoặc núi tối, trời quang; không thấy dải Ngân Hà rõ nét, không có Mặt Trăng, đèn thành phố, người, lều, chữ, không có nét nối chòm sao. Câu w3, q6 (hình câu hỏi), lựa chọn `q1_star`, từ `star` dùng lại; bài một dùng lại (thẻ Chơi `arrange_night`), bài bốn dùng lại (lựa chọn `w1_night_star`, `q1_stars`, `q3_stars`). Từ khoá tìm ảnh (EN): starry night sky hills
 image.alt.en: Countless stars above dark hills
 image.alt.vi: Vô số ngôi sao trên dãy đồi tối
 examples.1.en: far away, they look small and dim
@@ -236,114 +236,67 @@ term_keys: star, gas, huge
 
 ## Chơi
 
-> "Tìm ngôi sao của ta và các ngôi sao ở xa". Bé chọn ảnh Mặt Trời (ngôi sao của ta) và ảnh các ngôi sao ban đêm. Không chọn thứ sáng mà không phải sao. Trò chơi dùng ngay ý chính một, hai: Mặt Trời và các vì sao cùng là sao, chỉ khác gần và xa.
-> Ba món bẫy, mỗi món giống sao ở một điểm: trăng tròn (sáng trên trời đêm), đèn đường (chấm sáng ban đêm), đèn lồng giấy (tròn, sáng, ở phố cổ Hội An và nhiều lễ hội đèn lồng trên thế giới). Lời nhắn `has_limited` dùng định nghĩa của ý chính một ("quả cầu khí nóng khổng lồ"). Không dùng đom đóm, tia sét (SK-065 bài 3).
-> Cả kệ là ảnh chụp.
+> SK-117 lô 3 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `0b0b9fab-…` thôi dùng) đổi sang bảng xếp `arrange_board`, `layout: axis` gần → xa, **không số đo**, không ô mốc (bậc 2, như Bảng rà). Ba thẻ ảnh chụp: Mây → Mặt Trời → Sao ban đêm. Trò chơi dùng ngay ý chính hai (các ngôi sao khác cũng là mặt trời, nhưng ở xa hơn rất nhiều) và ví dụ bốn ô Mặt trời ở xa (Mặt Trời là ngôi sao gần ta nhất).
+> **Lệch Bảng rà** (Mặt Trăng → Mặt Trời → ngôi sao khác): đã mở bài kiểm như Bảng rà dặn. Ý chính hai có nói khoảng cách, nên giữ `axis`. Nhưng bài này chưa dạy Mặt Trăng gần hơn Mặt Trời (bài bốn, bài tám mới dạy), nên thay Mặt Trăng bằng **mây**: bé có bằng chứng ngay trên trời, mây che được Mặt Trời nên mây ở gần hơn. Ảnh trăng tròn `q1_moon` cũng đang là lựa chọn câu q1, q3, không làm thẻ được.
+> Kiểm trùng Quiz: câu q5 (`order_sequence`) xếp **cỡ** từ nhỏ tới to (núi, Mặt Trăng, Trái Đất, Mặt Trời); Chơi xếp **khoảng cách**, khác trục, không thẻ nào trùng ảnh. Câu q6 dùng ý "ở xa nên trông nhỏ"; Chơi dùng cùng bằng chứng nhưng không hỏi lại câu Na. Bé thấy cỡ và khoảng cách là hai chuyện khác nhau. Ghi cho pm (đề xuất ở ticket).
+> Bỏ khay cũ: Mặt Trời chụp từ vũ trụ, Mặt Trời đang mọc, Mặt Trời trên trời xanh, sao trên dãy đồi, sao trên sa mạc, trăng tròn, đèn đường, đèn lồng giấy. **Ảnh gốc chuyển chỗ:** `tray_street_lamps` → lựa chọn `q3_lamps`; `tray_stars_desert` → lựa chọn `q3_desert`. Ảnh `tray_lantern` thôi dùng (bài bốn cũng bỏ món dùng lại ảnh này). Các món còn lại là "Dùng lại hình", bỏ không ảnh hưởng gốc.
+> Ba thẻ ảnh chụp, cắt vuông 1:1. Không dùng `explore_star` (lựa chọn `q3_sun_space`), `explore_far_suns` (lựa chọn `q1_star`), `tray_stars_desert` (gốc của lựa chọn `q3_desert`) làm thẻ. Thẻ Mặt Trời dùng lại `q3_sun` của *Núi lửa* (ở bài này chỉ là hình câu q1); thẻ mây dùng lại ảnh mây trắng của *Giông, sấm và sét*; **một ảnh mới** (`arrange_far_stars`).
 
-### tray
-id: 0b0b9fab-9ec9-44bf-9713-563d9f0c3eaa
-type: build_tray
+### arrange
+id: 9b681e65-9339-483c-b4b3-d4379797d6dc
+type: arrange_board
 version: 1
-prompt.en: Find our star and far-away stars
-prompt.vi: Tìm ngôi sao của ta và các ngôi sao ở xa
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find our star and some far-away stars.
-messages.start.vi: Em tìm ngôi sao của ta và các ngôi sao ở xa nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Near or far, they are all stars.
-messages.balanced.vi: Tuyệt! Gần hay xa, chúng đều là sao.
-messages.has_limited.en: That one is not a giant ball of hot gas.
-messages.has_limited.vi: Thứ đó không phải quả cầu khí nóng khổng lồ.
-messages.missing.tray_our_star.en: You still need our own star, the Sun.
-messages.missing.tray_our_star.vi: Em còn thiếu ngôi sao của ta, Mặt Trời.
-messages.missing.tray_far_stars.en: You still need far-away stars.
-messages.missing.tray_far_stars.vi: Em còn thiếu các ngôi sao ở xa.
+layout: axis
+prompt.en: Order these from nearest to farthest from us.
+prompt.vi: Xếp các thứ này từ gần ta nhất tới xa ta nhất.
+axis.low.en: Near us
+axis.low.vi: Gần ta
+axis.high.en: Very far
+axis.high.vi: Rất xa
+messages.start.en: Which one can cover the others? Which looks tiniest?
+messages.start.vi: Thứ nào che được thứ khác? Thứ nào trông nhỏ xíu nhất?
+messages.done.en: Great! The Sun is our nearest star. Other stars are farther.
+messages.done.vi: Tuyệt! Mặt Trời là ngôi sao gần ta nhất. Các sao khác ở xa hơn nhiều.
+> `prompt` tám từ; `start` hai câu, sáu và ba từ; `done` ba câu, một, sáu và bốn từ. Chữ mới, **cần clip** EN và VI (`prompt`, hai đầu trục, `start`, `done`, ba nhãn thẻ, ba `feedback`).
+> [CẦN KIỂM] Mây ở cao vài trăm mét tới khoảng mười mấy ki-lô-mét; Mặt Trời cách ta khoảng một trăm năm mươi triệu ki-lô-mét; ngôi sao gần nhất sau Mặt Trời xa hơn khoảng hai trăm bảy mươi nghìn lần. Chữ cho trẻ không có số.
 
-#### group tray_our_star
-label.en: Our star
-label.vi: Ngôi sao của ta
-color: vang_hoe
-role: required
+#### slot arrange_s1
+answer: arrange_clouds
 
-#### group tray_far_stars
-label.en: Far-away stars
-label.vi: Những ngôi sao ở xa
-color: cham
-role: required
+#### slot arrange_s2
+answer: arrange_sun
 
-#### group tray_not_star
-label.en: Not a star
-label.vi: Không phải ngôi sao
-color: nau_dat
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Ngôi sao của ta, Những ngôi sao ở xa · Không phải ngôi sao". Hai nhóm bắt buộc, ba chỗ (như Explorer #10 bài 3 tới 6).
+#### slot arrange_s3
+answer: arrange_far_stars
 
-#### item tray_sun_space
-label.en: The Sun from space
-label.vi: Mặt Trời chụp từ vũ trụ
-group: tray_our_star
-image.brief: Dùng lại hình `explore_star`. Từ khoá tìm ảnh (EN): Sun SDO full disk NASA
-image.alt.en: The Sun, photographed from space
-image.alt.vi: Mặt Trời chụp từ vũ trụ
+#### card arrange_far_stars
+label.en: Night stars
+label.vi: Sao ban đêm
+feedback.en: These suns look like tiny dots. Why is that?
+feedback.vi: Những mặt trời này trông như chấm nhỏ xíu. Vì sao vậy?
+image.brief: [ảnh] Trời đêm đầy sao trên một mặt hồ lặng hay một rặng núi có rừng thông tối, sao phản chiếu mờ trên mặt nước nếu có; không thấy dải Ngân Hà rõ nét, không Mặt Trăng, đèn, người, lều, chữ, không nét nối chòm sao. Phải khác `explore_far_suns` (đồi trọc) và `tray_stars_desert` (đồi cát). Thẻ vuông 1:1. Ảnh đã chọn: trời sao trên núi có rừng bên hồ ở vườn quốc gia Glacier (NPS, PD). Từ khoá tìm ảnh (EN): starry sky over lake pine forest night
+image.alt.en: Stars over a dark mountain and lake
+image.alt.vi: Sao trên ngọn núi tối và mặt hồ
 
-#### item tray_street_lamps
-label.en: Street lamps at night
-label.vi: Đèn đường ban đêm
-group: tray_not_star
-image.brief: [ảnh] Một hàng đèn đường sáng trắng dọc một con đường lúc ban đêm, chụp từ xa để đèn xa nhất chỉ còn là chấm sáng; không có biển hiệu, chữ, xe, người. Lựa chọn `q3_lamps` dùng lại. Từ khoá tìm ảnh (EN): street lamps night row
-image.alt.en: A row of street lamps at night
-image.alt.vi: Hàng đèn đường sáng ban đêm
+#### card arrange_clouds
+label.en: Clouds
+label.vi: Mây
+feedback.en: Clouds can hide the Sun. Which is nearer, then?
+feedback.vi: Mây che được Mặt Trời. Vậy cái nào ở gần hơn?
+image.brief: Dùng lại hình `q1_white` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set` (cắt vuông 1:1, vài đám mây trắng trên trời xanh). Từ khoá tìm ảnh (EN): fair weather cumulus clouds
+image.alt.en: Small white clouds in a blue sky
+image.alt.vi: Mấy đám mây trắng nhỏ trên trời xanh
 
-#### item tray_starry
-label.en: Stars over the hills
-label.vi: Sao trên dãy đồi
-group: tray_far_stars
-image.brief: Dùng lại hình `explore_far_suns`. Từ khoá tìm ảnh (EN): starry night sky hills
-image.alt.en: Countless stars above dark hills
-image.alt.vi: Vô số ngôi sao trên dãy đồi tối
-
-#### item tray_sunrise
-label.en: The Sun rising
-label.vi: Mặt Trời đang mọc
-group: tray_our_star
-image.brief: Dùng lại hình `explore_rise` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): sunrise horizon sea sun disc
-image.alt.en: The Sun coming up over the horizon
-image.alt.vi: Mặt Trời nhô lên ở chân trời
-
-#### item tray_moon
-label.en: Full Moon
-label.vi: Trăng tròn
-group: tray_not_star
-image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
-image.alt.en: A bright full Moon in a black sky
-image.alt.vi: Trăng tròn sáng trên nền trời đen
-
-#### item tray_stars_desert
-label.en: Stars over the desert
-label.vi: Sao trên sa mạc
-group: tray_far_stars
-image.brief: [ảnh] Trời đêm đầy sao trên sa mạc, đồi cát tối ở phía dưới; không thấy dải Ngân Hà rõ nét, không có Mặt Trăng, người, xe, lều, chữ. Khác cảnh `explore_far_suns` (đồi cây). Lựa chọn `q3_desert` dùng lại. Từ khoá tìm ảnh (EN): stars over desert night
-image.alt.en: Stars above dark sand dunes
-image.alt.vi: Sao trên những đồi cát tối
-
-#### item tray_lantern
-label.en: Glowing paper lantern
-label.vi: Đèn lồng giấy đang sáng
-group: tray_not_star
-image.brief: [ảnh] Một đèn lồng giấy tròn đang sáng treo trên dây ban đêm (ảnh đã chọn: một đèn lồng xanh, bản Commons CC0); không có chữ trên đèn, biển hiệu, người nhận ra mặt. Bài bốn dùng lại ở kệ Chơi. Từ khoá tìm ảnh (EN): glowing paper lanterns night
-image.alt.en: A round paper lantern glowing at night
-image.alt.vi: Chiếc đèn lồng giấy tròn sáng ban đêm
-> SK-066 mục F2 (23/11): ảnh chỉ có một đèn (designer thay ảnh rawpixel ở SK-065), nên nhãn, `alt` và brief đổi sang số ít. **Chạy lại `tts`** cho `label.en`, `label.vi` (và `alt` nếu `alt` có tiếng).
-
-#### item tray_sun_sky
-label.en: The Sun in a blue sky
-label.vi: Mặt Trời trên trời xanh
-group: tray_our_star
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+#### card arrange_sun
+label.en: The Sun
+label.vi: Mặt Trời
+feedback.en: Our star looks big and bright. Near or far?
+feedback.vi: Ngôi sao của ta trông to và sáng. Gần hay xa?
+image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
+> Ba thẻ, không ô mốc (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất mười một ký tự ("Night stars"), VI dài nhất mười một ("Sao ban đêm"). `feedback` dài nhất chín từ. Hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
+> Ảnh `q3_sun` hai chỗ trong bài (hình câu q1, thẻ này). `alt` hai ảnh dùng lại chép đúng chữ ở bài gốc.
 
 ## Quiz
 
@@ -495,7 +448,7 @@ feedback.en: Street lamps are small, and people made them.
 feedback.vi: Đèn đường nhỏ, do con người làm ra.
 label.en: street lamps
 label.vi: đèn đường
-image.brief: Dùng lại hình `tray_street_lamps`. Từ khoá tìm ảnh (EN): street lamps night row
+image.brief: [ảnh] Một hàng đèn đường sáng trắng dọc một con đường lúc ban đêm, chụp từ xa để đèn xa nhất chỉ còn là chấm sáng; không có biển hiệu, chữ, xe, người. (SK-117 lô 3: ảnh gốc chuyển từ món khay cũ `tray_street_lamps` sang lựa chọn này, cùng ảnh, cùng bản cắt.) Từ khoá tìm ảnh (EN): street lamps night row
 image.alt.en: A row of street lamps at night
 image.alt.vi: Hàng đèn đường sáng ban đêm
 
@@ -503,7 +456,7 @@ image.alt.vi: Hàng đèn đường sáng ban đêm
 correct: true
 label.en: stars over the desert
 label.vi: sao trên sa mạc
-image.brief: Dùng lại hình `tray_stars_desert`. Từ khoá tìm ảnh (EN): stars over desert night
+image.brief: [ảnh] Trời đêm đầy sao trên sa mạc, đồi cát tối ở phía dưới; không thấy dải Ngân Hà rõ nét, không có Mặt Trăng, người, xe, lều, chữ. Khác cảnh `explore_far_suns` (đồi cây). (SK-117 lô 3: ảnh gốc chuyển từ món khay cũ `tray_stars_desert` sang lựa chọn này, cùng ảnh, cùng bản cắt.) Từ khoá tìm ảnh (EN): stars over desert night
 image.alt.en: Stars above dark sand dunes
 image.alt.vi: Sao trên những đồi cát tối
 
@@ -703,27 +656,26 @@ image.alt.vi: Mặt Trời chụp từ vũ trụ, có một vòng khí sáng
 
 - **Hình giấy cắt style E (sáu, SK-065 mục E):** ô `explore_size` (cung Mặt Trời rất lớn ở mép trái, một chấm Trái Đất nhỏ; vẽ lại 23/11 sau tester lượt 1), ô `explore_grown_up` (bạn nhỏ và người lớn từ phía sau, không ai nhìn lên trời, Mặt Trời không trong khung), hình câu hỏi `q4` (nền vũ trụ trơn) và ba lựa chọn câu q4 (`q4_huge_sun` đúng, kiểu cung Mặt Trời ở mép trái; `q4_same`, `q4_big_earth` cố ý sai tỉ lệ). Không mũi tên, không chữ, không số; Trái Đất theo bộ mảnh chung.
 - **Ảnh Mặt Trời chụp từ vũ trụ (Quyết định 7):** `explore_star`, `q2_gas`, thẻ `our_star_card` là ảnh NASA SDO (đọc credit trang gốc; cắt bỏ chữ, khung ngày giờ). Không dùng ảnh ESA thường (CC BY-SA 3.0 IGO). Không ảnh người nhìn thẳng Mặt Trời; không ảnh Mặt Trời chói trắng cả khung chụp từ mặt đất.
-- **Ảnh mới cần tìm (bảy):** ô Học `explore_light` (tia nắng xuyên rừng), `explore_star` (SDO), `explore_far_suns` (trời sao trên đồi); kệ Chơi: đèn đường ban đêm, trời sao trên sa mạc, đèn lồng giấy; thẻ q2 `q2_gas` (vòng khí sáng); thẻ `our_star_card`.
+- **Chơi (SK-117 lô 3):** bảng `axis` ba thẻ ảnh chụp cắt vuông 1:1. **Một ảnh mới** `arrange_far_stars` (trời sao trên hồ lặng hay rặng thông, khác `explore_far_suns` và `q3_desert`). Hai thẻ cắt vuông từ ảnh bài khác: `arrange_clouds` (từ `q1_white` *Giông, sấm và sét*), `arrange_sun` (từ `q3_sun` *Núi lửa*).
+- **Ảnh mới cần tìm:** ô Học `explore_light` (tia nắng xuyên rừng), `explore_star` (SDO), `explore_far_suns` (trời sao trên đồi); câu q3: đèn đường ban đêm (`q3_lamps`, ảnh gốc cũ của `tray_street_lamps`), trời sao trên sa mạc (`q3_desert`, ảnh gốc cũ của `tray_stars_desert`); bảng Chơi `arrange_far_stars`; thẻ q2 `q2_gas` (vòng khí sáng); thẻ `our_star_card`. Ảnh đèn lồng giấy (`tray_lantern`) thôi dùng từ SK-117 lô 3.
 - **Trời sao:** không thấy dải Ngân Hà rõ nét, không nét nối chòm sao, không chữ (SK-065 mục E).
-- **Dùng lại từ bài khác:** bài một `explore_rise`, `q6`, `q3_night`; bài hai `explore_orbit`, `q1_moon`; *Bề mặt Trái Đất* bài 1 `surface`, `tray_mountain`, `q4`; *Núi lửa* `q3_sun`; *Đá và đất* bài 2 `granite`.
-- **Dùng lại trong bài:** `explore_star` (hình câu q2, món kệ, lựa chọn `q3_sun_space`, thẻ `q5_sun`, từ `glow`), `explore_far_suns` (câu w3, q6, lựa chọn `q1_star`, món kệ, từ `star`), `tray_street_lamps` (lựa chọn `q3_lamps`), `tray_stars_desert` (lựa chọn `q3_desert`), `q2_gas` (từ `gas`), `explore_size` (từ `huge`).
-- **Bài sau dùng lại:** bài bốn `explore_far_suns`, `tray_lantern`; bài tám `explore_star`, `explore_far_suns`.
-- **Màu:** Học: Ánh nắng `vang_hoe`, Một ngôi sao `do_son`, Mặt trời ở xa `cham`, Khổng lồ `gi_dong`, Cùng người lớn `nau_dat`. Chơi: Ngôi sao của ta `vang_hoe`, Những ngôi sao ở xa `cham`, nhóm `limit` `nau_dat`.
+- **Dùng lại từ bài khác:** bài một `q6`, `q3_night`; bài hai `explore_orbit`, `q1_moon`; *Bề mặt Trái Đất* bài 1 `surface`, `tray_mountain`, `q4`; *Núi lửa* `q3_sun` (hình câu q1, thẻ Chơi `arrange_sun`); *Giông, sấm và sét* `q1_white` (thẻ Chơi `arrange_clouds`); *Đá và đất* bài 2 `granite`.
+- **Dùng lại trong bài:** `explore_star` (hình câu q2, lựa chọn `q3_sun_space`, thẻ `q5_sun`, từ `glow`), `explore_far_suns` (câu w3, q6, lựa chọn `q1_star`, từ `star`), `q2_gas` (từ `gas`), `explore_size` (từ `huge`).
+- **Bài khác dùng lại:** bài một `explore_far_suns` (thẻ Chơi); bài bốn `explore_far_suns`; bài tám `explore_star`, `explore_far_suns`.
+- **Màu:** Học: Ánh nắng `vang_hoe`, Một ngôi sao `do_son`, Mặt trời ở xa `cham`, Khổng lồ `gi_dong`, Cùng người lớn `nau_dat`. Chơi: bảng `axis` không có màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm, nhóm năm là ô "Cùng người lớn"), `word_list` (`new_words`, ba từ core: star, gas, huge).
-  - Chơi: `build_tray` (`tray`): ba chỗ, hai nhóm `required` (ba món và hai món), một nhóm `limit` ba món, tám món.
+  - Chơi (SK-117 lô 3): `arrange_board` (`arrange`), `layout: axis`, `axis.low` Near us, `axis.high` Very far, ba ô, không `fixed`, ba thẻ. Dòng `id:` để trống (chạy `ids`); `id` khay cũ `0b0b9fab-9ec9-44bf-9713-563d9f0c3eaa` thôi dùng.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`; w2 Đúng, `recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may`; w3 Sai, `prior_knowledge`). DOK 1.
   - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, ba đúng), `order_sequence` (q5, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: sun_not_a_star`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài hai (bài mới): chạy `ids` cho bài hai trước bài này. Bài bốn trỏ bài này ở câu w1.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Mặt Trời chụp từ vũ trụ, Sao trên dãy đồi → đạt;
-  - chạm Trăng tròn → `has_limited`;
-  - chạm Mặt Trời đang mọc, Mặt Trời trên trời xanh, Mặt Trời chụp từ vũ trụ (thiếu sao ở xa) → `missing.tray_far_stars`; chạm Sao trên sa mạc → `full`; bỏ Mặt Trời đang mọc, đặt Sao trên sa mạc → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Ngôi sao của ta, Những ngôi sao ở xa · Không phải ngôi sao".
+  - đặt Clouds, The Sun, Night stars từ đầu Near us tới đầu Very far → `done`;
+  - đặt Night stars vào ô một → thẻ bật lại, hiện `feedback` của Night stars.
 - **Số từ EN trên một màn:** Học khoảng ba mươi bốn từ (mục tiêu tám, hướng dẫn ba, năm nhãn chín, câu dài nhất chín, ô Từ mới năm). Quiz nhiều chữ nhất: q3 (câu hỏi bốn, hướng dẫn năm, năm nhãn mười bốn), q6 (khoảng hai mươi hai).
-- **Từ EN có thể ngoài Starters/Movers:** star, gas, huge, glow, glowing, warmth, sunbeam, binoculars, magnifying glass, sunglasses, street lamp, lantern, desert, planet, special camera.
+- **Từ EN có thể ngoài Starters/Movers:** star, gas, huge, glow, glowing, warmth, sunbeam, binoculars, magnifying glass, sunglasses, street lamp, desert, planet, special camera, nearest, farthest.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "ống nhòm", "kính lúp", "rất, rất nhiều" (giải thích sai câu q4). Nghe thử EN "binoculars", "magnifying glass".
 - **Bộ thẻ:** `set: solar_system`.

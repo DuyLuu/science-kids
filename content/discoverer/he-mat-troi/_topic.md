@@ -107,72 +107,73 @@ note: Bài tám (*Nhật thực và nguyệt thực*): ý chính ba; bằng ch�
 ## Lộ trình
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật (bài `none` lấy bậc câu 5); dạng đích (SK-079 bảng rà) ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12".
-> Cả tám bài còn khay cũ (chủ đề ngoài pilot, chưa tới lượt SK-079). Đường bậc hiện có: 1 · 1 · 2 · 1 · 1 · 2 · 1 · 1. Cảnh báo dự kiến: `topic_play_variety` (không bài nào có Chơi), `topic_curve_drop` 03 → 04 và 06 → 07, `topic_last_not_capstone`, `warmup_same_format` bài 3 (ba câu TF).
+> **SK-117 lô 3 (content-editor 05/12, nháp AI):** cả tám bài đã đổi khay cũ sang Chơi mới; tám khối dưới đây ghi lại `play`, `thinking_tool`, `tier` theo bài thật. Dạng Chơi: `row` · giỏ · `axis` · `cycle` · giỏ · `axis` · `row` · giỏ (bốn dạng, không hai bài liền nhau cùng dạng). Đường bậc: 1 · 1 · 2 · 2 · 2 · 2 · 2 · 4 (không giảm; bài cuối capstone bậc 4). `q5`, `q6` giữ như cũ (không sửa Quiz). Cảnh báo Khởi động ở dòng dưới chưa gỡ (ngoài phạm vi SK-117).
+> Trước SK-117: cả tám bài còn khay cũ, đường bậc 1 · 1 · 2 · 1 · 1 · 2 · 1 · 1. Cảnh báo còn dự kiến: `warmup_same_format` bài 3 (ba câu TF).
 
 ### 01-trai-dat-tu-quay-ngay-va-dem
-thinking_tool: feedback_loop
-play: none
+thinking_tool: sequence
+play: arrange_board/row
 q5: true_false
 q6: true_false
 tier: 1
-> Hiện tại: khay cũ, câu 5 TF, nên bậc 1. Đích (SK-079): `arrange_board/cycle` ngày → tối → đêm → sáng, có ô mốc, không tên mũi tên (bậc 2); làm vậy thì bài 1 bậc 2 cao hơn bài 2 (giỏ bậc 1), cần chọn lại (đề xuất ở SK-081).
+> SK-117: `row` bốn ô, ô mốc "Sunrise", ba thẻ bé đặt: giữa trưa chói nắng → Mặt Trời lặn → đêm tối (bậc 1). Lệch Bảng rà: bốn ảnh bầu trời thật thay bốn thẻ "nhà em quay về phía Mặt Trời…" (trùng sơ đồ câu q4), nên chuỗi theo thời gian và `thinking_tool` là `sequence` thay `causal_chain` (lý do đủ ở bài 1).
 
 ### 02-trai-dat-quay-quanh-mat-troi-mot-nam
 thinking_tool: cluster
-play: none
+play: sort_into_groups
 q5: true_false
 q6: true_false
 tier: 1
-> Hiện tại: khay cũ, câu 5 TF. Đích (SK-079): 2 giỏ Mỗi năm một lần · Mỗi ngày một lần (bậc 1).
+> SK-117: hai giỏ cùng lúc Once a year · Once a day, sáu thẻ (bậc 1). Như Bảng rà.
 
 ### 03-mat-troi-la-ngoi-sao-gan-ta-nhat
-thinking_tool: cluster
-play: none
+thinking_tool: spectrum
+play: arrange_board/axis
 q5: order_sequence
 q6: true_false
 tier: 2
-> Hiện tại: khay cũ, câu 5 OS, nên bậc 2. Khởi động ba câu đều TF. Đích (SK-079): 2 giỏ Là ngôi sao · Không phải ngôi sao (bậc 2).
+> SK-117: `axis` Near us → Very far, không mốc số đo, ba thẻ: mây → Mặt Trời → sao ban đêm (bậc 2). Lệch Bảng rà: mây thay Mặt Trăng (lý do ở bài 3). Câu q5 (OS) cũng xếp theo khoảng cách nhưng khác trục (ghi ở ticket).
 
 ### 04-mat-trang-trang-tron-trang-khuyet
 thinking_tool: feedback_loop
-play: none
+play: arrange_board/cycle
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1 (thấp hơn bài 3). Đích (SK-079): `arrange_board/cycle` pha trăng trong một tháng, gắn tên pha (bậc 3).
+tier: 2
+> SK-117: `cycle` bốn ô, ô mốc "Full Moon", ba thẻ: trăng đang khuyết → trăng lưỡi liềm → trăng đang tròn dần (bậc 2). Lệch Bảng rà: ô mốc là trăng tròn thay trăng non (trăng non không chụp được); nhãn hai thẻ bán nguyệt ghi "đang khuyết", "đang tròn dần" để chỉ một thứ tự đúng.
 
 ### 05-cac-hanh-tinh-da
 thinking_tool: cluster
-play: none
+play: sort_into_groups
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC. Đích (SK-079): 2 giỏ Hành tinh đá · Không phải hành tinh đá, 7 thẻ (bậc 2); sau bài 4 bậc 3 thì gãy R1, cần chọn lại.
+tier: 2
+> SK-117: hai giỏ cùng lúc Rocky planet · Not a rocky planet, bảy thẻ, ba thẻ sát ranh giới (Mặt Trăng, Sao Mộc, các vì sao) (bậc 2). Như Bảng rà.
 
 ### 06-cac-hanh-tinh-khong-lo
 thinking_tool: spectrum
-play: none
+play: arrange_board/axis
 q5: picture_bar_chart
 q6: true_false
 tier: 2
-> Hiện tại: khay cũ, câu 5 biểu đồ cột, nên bậc 2. Đích (SK-079): `arrange_board/axis` tám hành tinh theo thứ tự từ Mặt Trời, thẻ lấy cả bài 5, không số đo (bậc 2).
+> SK-117: `axis` Near the Sun → Far from the Sun, không mốc số đo, bốn thẻ: Sao Mộc → Sao Thổ → Sao Thiên Vương → Sao Hải Vương (bậc 2). Như Bảng rà (chỉ bốn hành tinh khổng lồ của bài).
 
 ### 07-sao-choi-thien-thach-va-sao-bang
-thinking_tool: cluster
-play: none
+thinking_tool: causal_chain
+play: arrange_board/row
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1 (thấp hơn bài 6). Đích (SK-079): 3 giỏ cùng lúc Sao chổi · Sao băng · Thiên thạch (bậc 2).
+tier: 2
+> SK-117: `row` năm ô, ô mốc đầu "Rock in space" và ô mốc cuối "Big ones make craters", ba thẻ: lao vào không khí → cháy sáng → rơi xuống đất (bậc 2). Gần như Bảng rà (đã kiểm ý chính hai, ba là một chuỗi); ô mốc cuối là hố thiên thạch (ô Học thứ năm) thay "thiên thạch trên mặt đất", vì thẻ "Rơi tới mặt đất" đã mang ảnh thiên thạch.
 
 ### 08-nhat-thuc-va-nguyet-thuc
 thinking_tool: comparison
-play: none
+play: sort_into_groups
 q5: single_choice
 q6: true_false
-tier: 1
+tier: 4
 capstone: true
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1; bài cuối chưa ráp hình lớn. Đích (SK-079): `arrange_board/table` Nhật thực · Nguyệt thực × Vật ở giữa · Thứ bị che · Thấy khi nào, thẻ lấy cả bài 1, 3, 4 (bậc 4, chờ SK-080 đợt 2).
+> SK-117: ráp hình lớn bằng giỏ, ba giỏ cùng lúc Solar eclipse · Lunar eclipse · Both, sáu thẻ giấy cắt lấy ý bài 1, 3, 4 (bậc 4). Như Bảng rà, trừ thẻ "ba vật thẳng hàng" đổi thành "Not every month" (ý thẳng hàng chuyển vào lời `done`).
 
 ## Ghi chú
 

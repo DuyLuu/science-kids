@@ -262,72 +262,49 @@ term_keys: planet, rocky, rust
 
 ## Chơi
 
-> "Tìm bốn hành tinh đá". Kệ bảy ảnh, khay bốn chỗ. Bốn nhóm `required` mỗi nhóm một hành tinh, nhãn nhóm là nét riêng bé vừa học (gần Mặt Trời nhất, nóng nhất, có biển và sự sống, đỏ vì gỉ sắt), nên dòng điều kiện là một bảng tóm tắt bài. Nhóm `limit` "Không phải hành tinh đá" có ba bẫy:
+> SK-117 lô 3 (content-editor 05/12, nháp AI): khay cũ `build_tray` đổi sang xếp vào giỏ `sort_into_groups`, **hai giỏ** mở cùng lúc: "Rocky planet" · "Hành tinh đá", "Not a rocky planet" · "Không là hành tinh đá". Bảy thẻ ảnh chụp, giữ đúng bảy món và khoá của khay cũ: bốn hành tinh đá (Sao Thuỷ, Sao Kim, Trái Đất, Sao Hoả) và ba thẻ sát ranh giới (bậc 2, như Bảng rà):
 > - Mặt Trăng: bằng đá, có hố như Sao Thuỷ, nhưng đi quanh Trái Đất (không phải hành tinh);
-> - Sao Mộc: là hành tinh, nhưng không phải hành tinh đá (mở đường bài 6);
-> - các vì sao lấp lánh: không phải hành tinh (nối câu q6, Sao Mai).
-> Cả kệ là ảnh chụp.
+> - Sao Mộc: là hành tinh, nhưng không có mặt đất đá (mở đường bài 6);
+> - các vì sao lấp lánh: không phải hành tinh, là những mặt trời ở xa (nối bài 3 và câu q6).
+> Lời `start` cho bé hai câu hỏi để tự kiểm mỗi thẻ (có phải hành tinh không, có bằng đá không), nên Mặt Trăng và Sao Mộc mỗi thẻ hỏng đúng một điều kiện.
+> Kiểm trùng Quiz: câu q3 (`multi_choice`, chọn hành tinh đá trong năm lựa chọn có Sao Mộc và Mặt Trăng) cùng ý với giỏ. Các ảnh hành tinh phải trùng với lựa chọn Quiz vì luật "cùng một vật thì dùng một ảnh" (một hành tinh chỉ có một ảnh trong chủ đề); khay cũ đã trùng y vậy (cảnh báo `option_and_card` có từ trước, không tăng). Ghi cho pm (đề xuất ở ticket).
+> Ảnh giỏ khác vật với mọi thẻ: Hành tinh đá là hòn đá xám `granite` của *Nhìn kỹ các loại đá* (đá, không phải hành tinh nào), Không là hành tinh đá là Sao Thổ `explore_saturn` của bài 6 (hành tinh khí, không có trong thẻ). Không dùng ảnh mặt đất Sao Hoả (`rocky`) cho giỏ vì trùng vật với thẻ Sao Hoả. Không ảnh mới.
 
 ### tray
 id: eab27e69-acc3-416b-9bc5-7f1f36f9b3cc
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find the four rocky planets
-prompt.vi: Tìm bốn hành tinh đá
-capacity: 4
-success_when: all_required_and_no_limit
-messages.start.en: Find the four rocky planets. They are nearest the Sun.
-messages.start.vi: Em tìm bốn hành tinh đá nhé. Chúng ở gần Mặt Trời nhất.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Mercury, Venus, Earth and Mars are rocky.
-messages.balanced.vi: Tuyệt! Sao Thuỷ, Sao Kim, Trái Đất và Sao Hoả là hành tinh đá.
-messages.has_limited.en: That is not a rocky planet.
-messages.has_limited.vi: Đó không phải hành tinh đá.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-messages.missing.tray_nearest.en: You still need the planet nearest the Sun.
-messages.missing.tray_nearest.vi: Em còn thiếu hành tinh gần Mặt Trời nhất.
-messages.missing.tray_hottest.en: You still need the hottest planet.
-messages.missing.tray_hottest.vi: Em còn thiếu hành tinh nóng nhất.
-messages.missing.tray_life.en: You still need the planet with seas and life.
-messages.missing.tray_life.vi: Em còn thiếu hành tinh có biển và sự sống.
-messages.missing.tray_red.en: You still need the red planet.
-messages.missing.tray_red.vi: Em còn thiếu hành tinh màu đỏ.
+prompt.en: Is it a rocky planet, or not?
+prompt.vi: Đây có phải hành tinh đá không?
+messages.start.en: Ask two things: is it a planet? Is it rocky?
+messages.start.vi: Em hỏi hai điều: có phải hành tinh không? Có bằng đá không?
+messages.done.en: Great! Mercury, Venus, Earth and Mars are rocky planets.
+messages.done.vi: Tuyệt! Sao Thuỷ, Sao Kim, Trái Đất và Sao Hoả là hành tinh đá.
+> `prompt` bảy từ; `start` hai câu, sáu và ba từ; `done` hai câu, một và tám từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, nhãn giỏ "Rocky planet", "Không là hành tinh đá", bảy `feedback`; bảy nhãn thẻ và nhãn EN "Not a rocky planet" giữ chữ cũ).
 
-#### group tray_nearest
-label.en: Nearest the Sun
-label.vi: Gần Mặt Trời nhất
+#### group tray_rocky_group
+label.en: Rocky planet
+label.vi: Hành tinh đá
 color: nau_dat
-role: required
-
-#### group tray_hottest
-label.en: Hottest
-label.vi: Nóng nhất
-color: vang_hoe
-role: required
-
-#### group tray_life
-label.en: Seas and life
-label.vi: Có biển và sự sống
-color: gi_dong
-role: required
-
-#### group tray_red
-label.en: Red with rust
-label.vi: Đỏ vì gỉ sắt
-color: do_son
-role: required
+image.brief: Dùng lại hình `granite` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): granite rock sample
+image.alt.en: A grey rock
+image.alt.vi: Hòn đá màu xám
 
 #### group tray_not_rocky
 label.en: Not a rocky planet
-label.vi: Không phải hành tinh đá
+label.vi: Không là hành tinh đá
 color: cham
-role: limit
+image.brief: Dùng lại thẻ vuông Sao Thổ `arrange.tray_saturn` ở bài `he-mat-troi/cac-hanh-tinh-khong-lo` (bài 6, cắt từ ảnh `explore_saturn`). Từ khoá tìm ảnh (EN): Saturn rings Cassini mosaic
+image.alt.en: A pale yellow planet with wide rings
+image.alt.vi: Hành tinh vàng nhạt có vành đai rộng
+> Nhãn VI "Không là hành tinh đá" (hai mươi mốt ký tự) thay "Không phải hành tinh đá" (hai mươi ba ký tự, quá ngưỡng thẻ SK-116 nếu giỏ dùng cùng ngưỡng). Nếu nhãn giỏ có chỗ rộng hơn nhãn thẻ thì giữ "Không phải hành tinh đá" (đọc tự nhiên hơn); hỏi ios-dev hay designer (ghi ở ticket). Ảnh `granite` cũng là lựa chọn `w2_rock` (Khởi động, không phải Quiz), hai chỗ trong bài.
 
 #### item tray_mercury
 label.en: Mercury
 label.vi: Sao Thuỷ
-group: tray_nearest
+group: tray_rocky_group
+feedback.en: Grey and full of craters. Is it solid rock?
+feedback.vi: Màu xám, đầy hố. Nó có phải đá rắn không?
 image.brief: Dùng lại hình `explore_mercury`. Từ khoá tìm ảnh (EN): Mercury planet MESSENGER global
 image.alt.en: A small grey planet covered in craters
 image.alt.vi: Hành tinh nhỏ màu xám, đầy hố
@@ -336,15 +313,19 @@ image.alt.vi: Hành tinh nhỏ màu xám, đầy hố
 label.en: The Moon
 label.vi: Mặt Trăng
 group: tray_not_rocky
+feedback.en: It is rock, but what does it go around?
+feedback.vi: Nó bằng đá, nhưng nó đi quanh cái gì?
 image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
 image.alt.en: A bright full Moon in a black sky
 image.alt.vi: Trăng tròn sáng trên nền trời đen
-> Bẫy giống Sao Thuỷ: bằng đá, có hố.
+> Thẻ sát ranh giới: bằng đá, có hố như Sao Thuỷ, nhưng không phải hành tinh.
 
 #### item tray_venus
 label.en: Venus
 label.vi: Sao Kim
-group: tray_hottest
+group: tray_rocky_group
+feedback.en: Under its thick clouds, is there rocky ground?
+feedback.vi: Dưới lớp mây dày, có mặt đất bằng đá không?
 image.brief: Dùng lại hình `explore_venus`. Từ khoá tìm ảnh (EN): Venus planet clouds Mariner 10
 image.alt.en: A planet wrapped in thick, pale clouds
 image.alt.vi: Hành tinh phủ kín mây dày, màu nhạt
@@ -353,6 +334,8 @@ image.alt.vi: Hành tinh phủ kín mây dày, màu nhạt
 label.en: Jupiter
 label.vi: Sao Mộc
 group: tray_not_rocky
+feedback.en: It is a planet. Does it have solid ground?
+feedback.vi: Đây là hành tinh. Nó có mặt đất rắn không?
 image.brief: [ảnh] Sao Mộc chụp từ vũ trụ, thấy trọn quả cầu có các dải mây nâu, kem, trắng và Vết Đỏ Lớn thấy rõ, nền đen (ảnh của tàu Cassini hay Juno, NASA, phạm vi công cộng; ảnh Hubble chỉ nhận bản ESA/Hubble CC BY 4.0; ảnh JunoCam do người ngoài xử lý chỉ nhận khi trang gốc ghi PD hay CC BY); không có mặt trăng che lên, không có chữ, logo. Bài 6 dùng lại ảnh này (ô `explore_jupiter`, kệ, câu q1, q3, q4, từ `giant`, `jupiter`). Từ khoá tìm ảnh (EN): Jupiter Great Red Spot Cassini
 image.alt.en: A huge striped planet with a red spot
 image.alt.vi: Hành tinh rất lớn có sọc và một vết đỏ
@@ -361,7 +344,9 @@ image.alt.vi: Hành tinh rất lớn có sọc và một vết đỏ
 #### item tray_earth
 label.en: Earth
 label.vi: Trái Đất
-group: tray_life
+group: tray_rocky_group
+feedback.en: Think of the ground under your feet.
+feedback.vi: Em nghĩ tới mặt đất dưới chân em nhé.
 image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
 image.alt.en: Earth seen from space
 image.alt.vi: Trái Đất nhìn từ vũ trụ
@@ -370,6 +355,8 @@ image.alt.vi: Trái Đất nhìn từ vũ trụ
 label.en: Twinkling stars
 label.vi: Các vì sao lấp lánh
 group: tray_not_rocky
+feedback.en: Are stars planets, or far-away suns?
+feedback.vi: Các vì sao là hành tinh, hay là những mặt trời ở xa?
 image.brief: Dùng lại hình `explore_twinkle` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): bright stars night sky
 image.alt.en: Bright dots on dark purple
 image.alt.vi: Chấm sáng trên nền tím thẫm
@@ -377,10 +364,13 @@ image.alt.vi: Chấm sáng trên nền tím thẫm
 #### item tray_mars
 label.en: Mars
 label.vi: Sao Hoả
-group: tray_red
+group: tray_rocky_group
+feedback.en: Its red comes from rusty rock. Rocky or not?
+feedback.vi: Màu đỏ là do đá có gỉ sắt. Có phải hành tinh đá không?
 image.brief: Dùng lại hình `explore_mars`. Từ khoá tìm ảnh (EN): Mars planet globe Viking
 image.alt.en: A red-orange planet
 image.alt.vi: Hành tinh màu đỏ cam
+> Bảy thẻ: bốn vào Hành tinh đá, ba vào Không là hành tinh đá. Nhãn EN dài nhất mười lăm ký tự ("Twinkling stars"), VI dài nhất mười chín ("Các vì sao lấp lánh"); từ EN dài nhất chín ký tự ("Twinkling"). `feedback` dài nhất tám từ, hỏi cách nghĩ, không gọi tên giỏ. Thẻ trong file xen kẽ hai giỏ.
 
 ## Quiz
 
@@ -767,26 +757,25 @@ image.alt.vi: Ngọn núi lửa tròn khổng lồ nhìn từ trên cao
 - **Hình giấy cắt:** không có hình mới. Ô `explore_family` và từ `planet` dùng lại mô hình `explore_system` của bài 2 (đề xuất cho designer: chấm Sao Mộc to nhất, Sao Thổ thứ hai, vì bài 5, 6 dùng lại).
 - **Ảnh mới cần tìm (tám):** Sao Thuỷ (`explore_mercury`), Sao Kim (`explore_venus`), Sao Hoả (`explore_mars`), Sao Mộc (`tray_jupiter`, ảnh gốc Sao Mộc cho cả chủ đề), đinh gỉ (`q2_rust`), trời rạng sáng có Sao Kim (câu q6), mặt đất Sao Hoả (từ `rocky`), núi lửa Olympus Mons (`mars_card`). Ảnh hành tinh: ưu tiên NASA phạm vi công cộng, đọc dòng credit ở trang gốc (mục E); ảnh Hubble chỉ nhận bản ESA/Hubble CC BY 4.0; loại CC BY-SA 3.0 IGO của ESA.
 - **Ảnh hành tinh cùng kiểu:** quả cầu trọn vẹn trên nền đen, cỡ gần bằng nhau trong khung (thẻ không cho thấy cỡ thật). Không ảnh nào có mặt trăng hay tàu trong khung.
-- **Dùng lại từ bài khác:** bài 2 `explore_system`, `q1_moon`; `surface`, `explore_land`, `tray_pond` (*Đất và nước trên Trái Đất*), `crust` (*Bên trong Trái Đất*), `q5_water`, `q1_ice` (*Núi lửa*), `salty` (*Các châu lục và đại dương*), `granite` (*Nhìn kỹ các loại đá*), `tray_iceberg` (*Vỏ Trái Đất*), `tray_desert` (*Các loại đất*), `explore_twinkle` (Explorer *Các vì sao*).
+- **Chơi (SK-117 lô 3):** giỏ hai giỏ, bảy thẻ giữ ảnh khay cũ; không ảnh mới. Ảnh giỏ: `granite` (*Nhìn kỹ các loại đá*) cho Hành tinh đá, `explore_saturn` (bài 6) cho Không là hành tinh đá.
+- **Dùng lại từ bài khác:** bài 2 `explore_system`, `q1_moon`; bài 6 `explore_saturn` (ảnh giỏ Chơi); `surface`, `explore_land`, `tray_pond` (*Đất và nước trên Trái Đất*), `crust` (*Bên trong Trái Đất*), `q5_water`, `q1_ice` (*Núi lửa*), `salty` (*Các châu lục và đại dương*), `granite` (*Nhìn kỹ các loại đá*), `tray_iceberg` (*Vỏ Trái Đất*), `tray_desert` (*Các loại đất*), `explore_twinkle` (Explorer *Các vì sao*).
 - **Một ô Học khác kiểu:** ô `explore_family` là giấy cắt, bốn ô hành tinh là ảnh chụp (ô Học được khác kiểu).
 - **Không dùng:** ảnh Mặt Trời (Quyết định 7 chỉ cho bài 3, 8); ảnh Trái Đất thấy vùng Đông Nam Á; ảnh có xe tự hành, tàu, cờ, phi hành gia; ảnh radar Sao Kim màu cam.
-- **Một câu, một kệ, một kiểu hình:** mọi câu Khởi động, Quiz và cả kệ Chơi là ảnh chụp.
-- **Màu:** Học: Tám hành tinh `cham`, Sao Thuỷ `nau_dat`, Sao Kim `vang_hoe`, Trái Đất `gi_dong`, Sao Hoả `do_son`. Chơi: bốn nhóm theo đúng màu ô Học của hành tinh đó, nhóm `limit` `cham`.
+- **Một câu, một kệ, một kiểu hình:** mọi câu Khởi động, Quiz và cả màn Chơi (hai ảnh giỏ, bảy thẻ) là ảnh chụp.
+- **Màu:** Học: Tám hành tinh `cham`, Sao Thuỷ `nau_dat`, Sao Kim `vang_hoe`, Trái Đất `gi_dong`, Sao Hoả `do_son`. Chơi: Hành tinh đá `nau_dat`, Không là hành tinh đá `cham`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: planet, rocky, rust).
-  - Chơi: `build_tray` (`tray`): bốn chỗ, bốn nhóm `required` mỗi nhóm một món, một nhóm `limit` ba món, bảy món.
+  - Chơi (SK-117 lô 3): `sort_into_groups` (`tray`, giữ `id` khay cũ, đổi `type`): hai giỏ mở cùng lúc, bảy thẻ (bốn và ba), mỗi thẻ có `feedback`, không bẫy.
   - Khởi động: `true_false` (w1 Đúng, w3 Sai), `single_choice` (w2). DOK 1.
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, ba đúng), `true_false` (q6 Sai, `speaker: na`, `misconception: venus_is_a_star`). Bốn format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (w1, bài 4 cùng chủ đề, phải có id trước), `da-va-dat/vo-trai-dat` (w2, có id), `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (w3, có id). Nếu bài 4 đổi slug thì sửa dòng w1.
 - **Misconception:** `venus_is_a_star` đã khai báo ở `_topic.md`. Lời Na câu q6 là một tình huống (chấm sáng lúc rạng sáng), không chép nguyên `statement`, để câu là DOK 3. `explanation_correct` dùng "lit by sunlight" (mười từ EN); `correction` ở `_topic.md` viết "lit by the Sun" là mười một từ, đề xuất sửa theo (ghi ở ticket).
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Sao Thuỷ, Sao Kim, Trái Đất, Sao Hoả → `balanced`;
-  - chạm Mặt Trăng → `has_limited`;
-  - chạm Sao Thuỷ, Sao Kim, Trái Đất, Sao Mộc → `has_limited`; bỏ Sao Mộc → `missing.tray_red`; đặt Sao Hoả → `balanced`.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Gần Mặt Trời nhất, Nóng nhất, Có biển và sự sống, Đỏ vì gỉ sắt · Không phải hành tinh đá".
+  - kéo Mercury, Venus, Earth, Mars vào Rocky planet; The Moon, Jupiter, Twinkling stars vào Not a rocky planet → `done`;
+  - kéo The Moon vào Rocky planet → thẻ bật lại, hiện `feedback` "It is rock, but what does it go around?".
 - **Số từ EN trên một màn:** Học khoảng hai mươi chín từ (mục tiêu 7, hướng dẫn 3, năm nhãn 6, câu dài nhất 8, ô Từ mới 5). Quiz nhiều chữ nhất: q6 (khoảng hai mươi lăm từ cả màn), q3 (khoảng hai mươi từ).
 - **Từ EN có thể ngoài Starters/Movers:** planet, rocky, rust, Mercury, Venus, Mars, Jupiter, crater, crust, dawn, dusk, Morning Star, Evening Star, nearest, freezing, volcano, valleys, circle (động từ). Nghe thử giọng EN đọc "Morning Star", "Evening Star"; giọng VI đọc "Sao Thuỷ", "Sao Mai", "Sao Hôm".
 - **Chính tả Anh:** "colour" (q2, q4).

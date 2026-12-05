@@ -128,7 +128,7 @@ label.vi: Quỹ đạo
 color: do_son
 sentence.en: Earth's path around the Sun is called its orbit.
 sentence.vi: Đường Trái Đất đi quanh Mặt Trời gọi là quỹ đạo.
-image.brief: [hình vẽ] Giấy cắt style E (SK-065), sơ đồ quỹ đạo nhìn từ trên xuống, không đúng tỉ lệ. Nền vũ trụ chàm sẫm có vài chấm sao. Giữa khung là Mặt Trời: một đĩa tròn vàng hoè lớn (to hơn Trái Đất nhiều lần), không vẽ mặt người. Quanh Mặt Trời là dải quỹ đạo: một dải giấy mảnh màu kem nhạt, khép kín, **gần như hình tròn**, nhìn thẳng từ trên xuống (không dùng bản elip nhìn nghiêng của bộ mảnh, không vẽ bầu dục dẹt, để không gợi ý Trái Đất lúc gần lúc xa Mặt Trời; đây là ý sai câu q6 của bài). Trái Đất (bộ mảnh chung: biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng) vẽ ở bốn chỗ dọc dải quỹ đạo, cách nhau một phần tư vòng: ba bản đầu bằng giấy trong mờ, càng cũ càng mờ, bản cuối rõ nhất (mục E cách hai); thứ tự từ mờ tới rõ theo chiều đi thật (ngược chiều kim đồng hồ khi nhìn từ trên cực Bắc). Mỗi bản Trái Đất có nửa quay về Mặt Trời tô giấy sáng, nửa kia chàm sẫm. Không mũi tên, không chữ, không số, không tên mùa, không tháng, không bản đồ, không bờ biển. Câu q5, từ `orbit` dùng lại; bài ba dùng lại ở câu w1.
+image.brief: [hình vẽ] Giấy cắt style E (SK-065), sơ đồ quỹ đạo nhìn từ trên xuống, không đúng tỉ lệ. Nền vũ trụ chàm sẫm có vài chấm sao. Giữa khung là Mặt Trời: một đĩa tròn vàng hoè lớn (to hơn Trái Đất nhiều lần), không vẽ mặt người. Quanh Mặt Trời là dải quỹ đạo: một dải giấy mảnh màu kem nhạt, khép kín, **gần như hình tròn**, nhìn thẳng từ trên xuống (không dùng bản elip nhìn nghiêng của bộ mảnh, không vẽ bầu dục dẹt, để không gợi ý Trái Đất lúc gần lúc xa Mặt Trời; đây là ý sai câu q6 của bài). Trái Đất (bộ mảnh chung: biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng) vẽ ở bốn chỗ dọc dải quỹ đạo, cách nhau một phần tư vòng: ba bản đầu bằng giấy trong mờ, càng cũ càng mờ, bản cuối rõ nhất (mục E cách hai); thứ tự từ mờ tới rõ theo chiều đi thật (ngược chiều kim đồng hồ khi nhìn từ trên cực Bắc). Mỗi bản Trái Đất có nửa quay về Mặt Trời tô giấy sáng, nửa kia chàm sẫm. Không mũi tên, không chữ, không số, không tên mùa, không tháng, không bản đồ, không bờ biển. Câu q5, giỏ Chơi `tray_year_group` dùng lại; bài ba dùng lại ở câu w1.
 image.alt.en: Earth at four places on a path around the Sun
 image.alt.vi: Trái Đất ở bốn chỗ trên đường đi quanh Mặt Trời
 examples.1.en: Earth never stops moving along it
@@ -166,7 +166,7 @@ label.vi: Bắc và nam
 color: cham
 sentence.en: When the north has summer, the south has winter.
 sentence.vi: Khi nửa phía bắc Trái Đất là mùa hè, nửa phía nam là mùa đông.
-image.brief: [sơ đồ ghép ảnh] Hai ảnh đặt cạnh nhau, cùng cỡ, trên nền kem: bên trái là bãi biển mùa hè nắng gắt `q4_summer`, bên phải là đồi núi phủ tuyết mùa đông `tray_snow`; không có chữ, không có mũi tên, không có bản đồ, không có tên tháng.
+image.brief: [sơ đồ ghép ảnh] Hai ảnh đặt cạnh nhau, cùng cỡ, trên nền kem: bên trái là bãi biển mùa hè nắng gắt `q4_summer`, bên phải là đồi núi phủ tuyết mùa đông `q4_winter`; không có chữ, không có mũi tên, không có bản đồ, không có tên tháng.
 image.alt.en: A summer beach next to winter snow
 image.alt.vi: Bãi biển mùa hè cạnh núi tuyết mùa đông
 examples.1.en: in July, Europe and Japan have summer
@@ -187,7 +187,7 @@ label.vi: Hệ Mặt Trời
 color: nau_dat
 sentence.en: Earth and other planets all go around the Sun.
 sentence.vi: Trái Đất và các hành tinh khác đều đi quanh Mặt Trời.
-image.brief: [hình vẽ] Giấy cắt style E (SK-065), mô hình hệ Mặt Trời nhìn từ trên xuống, không đúng tỉ lệ. Nền vũ trụ chàm sẫm có vài chấm sao. Giữa khung là đĩa Mặt Trời vàng hoè lớn, không vẽ mặt. Quanh đó là tám dải quỹ đạo mảnh màu kem nhạt, đồng tâm, gần tròn, cách nhau đều. Trên mỗi dải có một hành tinh là một chấm giấy tròn, nằm rải ở những góc khác nhau (không thẳng hàng): bốn chấm trong nhỏ (xám; vàng nhạt; Trái Đất ở dải thứ ba, vẽ như bộ mảnh chung, biển xanh và mảng đất xanh lá; đỏ nâu), bốn chấm ngoài to hơn hẳn: chấm dải thứ năm (cam có sọc) to nhất, chấm dải thứ sáu (vàng nhạt có vành mảnh) to thứ hai, rồi chấm xanh lơ, chấm xanh dương sẫm (đề xuất của biên tập viên bài 5–8, để hình khớp câu q1, q5 bài sáu). Không vẽ Mặt Trăng, sao chổi, vành đai đá nhỏ. Không mũi tên, không chữ, không số, không nhãn tên hành tinh. Từ `solar_system` dùng lại; bài năm, sáu có thể dùng lại.
+image.brief: [hình vẽ] Giấy cắt style E (SK-065), mô hình hệ Mặt Trời nhìn từ trên xuống, không đúng tỉ lệ. Nền vũ trụ chàm sẫm có vài chấm sao. Giữa khung là đĩa Mặt Trời vàng hoè lớn, không vẽ mặt. Quanh đó là tám dải quỹ đạo mảnh màu kem nhạt, đồng tâm, gần tròn, cách nhau đều. Trên mỗi dải có một hành tinh là một chấm giấy tròn, nằm rải ở những góc khác nhau (không thẳng hàng): bốn chấm trong nhỏ (xám; vàng nhạt; Trái Đất ở dải thứ ba, vẽ như bộ mảnh chung, biển xanh và mảng đất xanh lá; đỏ nâu), bốn chấm ngoài to hơn hẳn: chấm dải thứ năm (cam có sọc) to nhất, chấm dải thứ sáu (vàng nhạt có vành mảnh) to thứ hai, rồi chấm xanh lơ, chấm xanh dương sẫm (đề xuất của biên tập viên bài 5–8, để hình khớp câu q1, q5 bài sáu). Không vẽ Mặt Trăng, sao chổi, vành đai đá nhỏ. Không mũi tên, không chữ, không số, không nhãn tên hành tinh. Từ `solar_system`, từ `orbit` dùng lại; bài năm, sáu có thể dùng lại.
 image.alt.en: The Sun with planets on paths around it
 image.alt.vi: Mặt Trời và các hành tinh trên đường đi quanh nó
 examples.1.en: the Sun sits in the middle
@@ -211,137 +211,107 @@ term_keys: orbit, year, solar_system
 
 ## Chơi
 
-> "Tìm những điều trở lại mỗi năm một lần". Bé chọn một loài cây, một loài vật, một kiểu thời tiết hay sông nước lặp lại mỗi năm. Không chọn điều lặp lại mỗi ngày. Trò chơi dùng ngay ý chính hai (một vòng quanh Mặt Trời là một năm) và phân biệt với bài một (một vòng tự quay là một ngày).
-> Ba món bẫy là ba điều lặp lại mỗi ngày: Mặt Trời mọc, cú đi săn ban đêm, hoa bìm bìm nở mỗi sáng. Mỗi món bẫy giống một nhóm: hoa bìm bìm cũng là cây ra hoa, cú cũng là con vật, Mặt Trời mọc cũng là chuyện trời đất. Lời nhắn `has_limited` nói chung cho cả ba.
-> Ví dụ Việt Nam (hoa phượng, mùa nước nổi) đứng cạnh ví dụ nơi khác (lá mùa thu, chim bay tránh rét, cá hồi, tuyết), G5.
-> Cả kệ là ảnh chụp.
+> SK-117 lô 3 (content-editor 05/12, nháp AI): khay cũ `build_tray` đổi sang xếp vào giỏ `sort_into_groups`, **hai giỏ** mở cùng lúc: "Once a year" · "Mỗi năm một lần", "Once a day" · "Mỗi ngày một lần". Sáu thẻ ảnh chụp, ba thẻ mỗi giỏ (bậc 1, như Bảng rà). Trò chơi dùng ngay ý chính hai (một vòng quanh Mặt Trời là một năm) và nối bài một (một vòng tự quay là một ngày).
+> Ví dụ Việt Nam (hoa phượng, mùa nước nổi) đứng cạnh ví dụ nơi khác (cá hồi, dơi), G5. Thẻ mỗi ngày đều là chuyện tự nhiên (hoa nở, đêm xuống, dơi bay), không phải việc của người.
+> Kiểm trùng Quiz: câu q3 (`multi_choice`, "điều nào mỗi năm chỉ trở lại một lần?") cùng ý phân loại theo chu kỳ, nhưng khác cảnh (hoa anh đào, Mặt Trời mọc, trăng tròn, cú) và có thêm chu kỳ tháng; giỏ không thẻ nào trùng. Ghi cho pm (đề xuất ở ticket).
+> Bỏ khay cũ: chim bay tránh rét, tuyết mùa đông, lá chuyển vàng, Mặt Trời mọc, cú đi săn. Không lấy cú, Mặt Trời mọc làm thẻ vì ảnh của chúng là lựa chọn câu q3. **Ảnh gốc chuyển chỗ:** `tray_owl` → lựa chọn `q3_owl`; `tray_snow` → lựa chọn `q4_winter` (ô `explore_opposite` và brief "Dùng lại hình" ở *Sương, mây và giọt nước*, *Băng ở hai cực và trên núi cao*, *Vòng tuần hoàn của nước* trỏ theo). Ảnh `tray_geese` thôi dùng (không bài nào khác trỏ tới). `tray_autumn`, `tray_sunrise` là "Dùng lại hình", bỏ không ảnh hưởng gốc.
+> Ảnh giỏ khác vật với mọi thẻ: Mỗi năm một lần là sơ đồ quỹ đạo `explore_orbit` (một vòng quanh Mặt Trời), Mỗi ngày một lần là sơ đồ bốn khung `explore_spin` bài một (một vòng tự quay). Hai ảnh giỏ cùng là giấy cắt; sáu thẻ cùng là ảnh chụp. Để `explore_orbit` không quá ba chỗ, từ `orbit` đổi sang dùng lại `explore_system`. **Một ảnh mới** (`tray_bats`).
 
 ### tray
 id: 15500ea2-48ab-4c1a-9b67-322168c8bf0c
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find things that come back once a year
-prompt.vi: Tìm những điều trở lại mỗi năm một lần
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a plant, an animal and weather, once a year.
-messages.start.vi: Em tìm một loài cây, một loài vật và một kiểu thời tiết, mỗi năm một lần nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! These come back with each trip around the Sun.
-messages.balanced.vi: Tuyệt! Những điều này trở lại sau mỗi vòng quanh Mặt Trời.
-messages.has_limited.en: That happens every day, with each spin of Earth.
-messages.has_limited.vi: Việc đó lặp lại mỗi ngày, theo mỗi vòng tự quay của Trái Đất.
-messages.missing.tray_plants_group.en: You still need a plant, once a year.
-messages.missing.tray_plants_group.vi: Em còn thiếu một loài cây, mỗi năm một lần.
-messages.missing.tray_animals_group.en: You still need an animal, once a year.
-messages.missing.tray_animals_group.vi: Em còn thiếu một loài vật, mỗi năm một lần.
-messages.missing.tray_weather_group.en: You still need weather that comes once a year.
-messages.missing.tray_weather_group.vi: Em còn thiếu một kiểu thời tiết đến mỗi năm một lần.
-> Lời nhắn `start` mười từ EN. Nhóm "Thời tiết" gồm cả mùa nước sông lên (mùa mưa), nên lời nhắn VI nói "kiểu thời tiết".
+prompt.en: Does it happen once a day, or once a year?
+prompt.vi: Việc này xảy ra mỗi ngày một lần, hay mỗi năm một lần?
+messages.start.en: One spin is a day. One orbit is a year.
+messages.start.vi: Một vòng tự quay là một ngày. Một vòng quanh Mặt Trời là một năm.
+messages.done.en: Great! Each spin brings a day. Each orbit brings a year.
+messages.done.vi: Tuyệt! Mỗi vòng tự quay là một ngày. Mỗi vòng quanh Mặt Trời là một năm.
+> `prompt` chín từ; `start` hai câu, năm và năm từ; `done` ba câu, một, năm và năm từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, hai nhãn giỏ, sáu nhãn thẻ, sáu `feedback`).
 
-#### group tray_plants_group
-label.en: Plants, once a year
-label.vi: Cây cối, mỗi năm một lần
+#### group tray_year_group
+label.en: Once a year
+label.vi: Mỗi năm một lần
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_orbit`.
+image.alt.en: Earth at four places on a path around the Sun
+image.alt.vi: Trái Đất ở bốn chỗ trên đường đi quanh Mặt Trời
 
-#### group tray_animals_group
-label.en: Animals, once a year
-label.vi: Con vật, mỗi năm một lần
-color: nau_dat
-role: required
-
-#### group tray_weather_group
-label.en: Weather, once a year
-label.vi: Thời tiết, mỗi năm một lần
-color: cham
-role: required
-
-#### group tray_daily
-label.en: Every day, not every year
-label.vi: Mỗi ngày, không phải mỗi năm
-color: do_son
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Cây cối, mỗi năm một lần, Con vật, mỗi năm một lần, Thời tiết, mỗi năm một lần · Mỗi ngày, không phải mỗi năm".
+#### group tray_day_group
+label.en: Once a day
+label.vi: Mỗi ngày một lần
+color: vang_hoe
+image.brief: Dùng lại hình `explore_spin` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`.
+image.alt.en: Earth turning in four steps, with a tiny house
+image.alt.vi: Trái Đất quay qua bốn bước, có một ngôi nhà nhỏ
+> Hai nhãn giỏ cùng dạng "Once a …" · "Mỗi … một lần". Khoá giỏ mới (nhóm khay cũ có ba nhóm `required` và một nhóm `limit`, không nhóm nào khớp).
 
 #### item tray_flame_tree
 label.en: Flame trees in bloom
 label.vi: Hoa phượng nở đỏ
-group: tray_plants_group
+group: tray_year_group
+feedback.en: How long until these red flowers come back?
+feedback.vi: Bao lâu thì những bông hoa đỏ này mới nở lại?
 image.brief: [ảnh] Một cây phượng vĩ nở hoa đỏ rực kín tán, chụp từ xa vừa thấy cả cây, trời xanh; không có người nhận ra mặt, biển hiệu, chữ. Từ khoá tìm ảnh (EN): flame tree Delonix regia bloom
 image.alt.en: A tree covered in bright red flowers
 image.alt.vi: Cây phượng nở kín hoa đỏ
 > [CẦN KIỂM] Phượng vĩ nở rộ mỗi năm một lần vào đầu mùa hè (ở Việt Nam khoảng tháng Năm tới tháng Bảy); cây này cũng trồng nhiều ở các nước nhiệt đới khác.
 
-#### item tray_sunrise
-label.en: Sunrise
-label.vi: Mặt Trời mọc
-group: tray_daily
-image.brief: Dùng lại hình `explore_rise` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): sunrise horizon sea sun disc
-image.alt.en: The Sun coming up over the horizon
-image.alt.vi: Mặt Trời nhô lên ở chân trời
+#### item tray_night
+label.en: Night falls
+label.vi: Màn đêm buông xuống
+group: tray_day_group
+feedback.en: How often does night come?
+feedback.vi: Bao lâu thì màn đêm lại đến?
+image.brief: Dùng lại hình `q3_night` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): night falls hills first stars dusk
+image.alt.en: Hills under a dark blue sky
+image.alt.vi: Đồi dưới bầu trời xanh thẫm
+> Ảnh này cũng là hình câu q1 (hình câu hỏi, không phải lựa chọn), nên hai chỗ trong bài.
 
-#### item tray_geese
-label.en: Birds flying away for winter
-label.vi: Chim bay đi tránh rét
-group: tray_animals_group
-image.brief: [ảnh] Một đàn chim lớn (ngỗng trời hoặc sếu) bay thành hình chữ V trên nền trời, chụp ngửa lên; không có máy bay, dây điện, chữ. Từ khoá tìm ảnh (EN): geese flying V formation migration
-image.alt.en: A flock of birds flying in a V
-image.alt.vi: Đàn chim bay thành hình chữ V
-> [CẦN KIỂM] Ngỗng trời, sếu di cư mỗi năm theo mùa (bay đi khi trời lạnh, quay về khi ấm).
-
-#### item tray_snow
-label.en: Winter snow
-label.vi: Tuyết mùa đông
-group: tray_weather_group
-image.brief: [ảnh] Đồi núi phủ tuyết trắng vào mùa đông ở nửa phía nam Trái Đất (ví dụ vùng núi tuyết của nước Úc với những cây bạch đàn phủ tuyết, hoặc núi ở Niu Di-lân), trời xanh hoặc xám nhạt; không có người, nhà, xe, đường trượt tuyết, chữ. Ô `explore_opposite` (hình ghép) và lựa chọn `q4_winter` dùng lại. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
-image.alt.en: Snowy hills in winter
-image.alt.vi: Đồi núi phủ tuyết mùa đông
-> Ảnh nên chụp ở nửa phía nam để ô Bắc và nam đúng nghĩa (mùa đông phía nam). Không có ảnh hợp lệ thì dùng ảnh tuyết ở nơi khác và ghi lệch; chữ bé nghe không đổi.
-
-#### item tray_owl
-label.en: Owl hunting at night
-label.vi: Cú đi săn ban đêm
-group: tray_daily
-image.brief: [ảnh] Một con cú đậu trên cành vào ban đêm, mắt mở to, nền tối; không có người, chữ, không chói đèn flash. Lựa chọn `q3_owl` dùng lại. Từ khoá tìm ảnh (EN): owl night branch hunting
-image.alt.en: An owl on a branch at night
-image.alt.vi: Con cú đậu trên cành ban đêm
-
-#### item tray_autumn
-label.en: Leaves turning gold
-label.vi: Lá chuyển vàng
-group: tray_plants_group
-image.brief: Dùng lại hình `q3_autumn` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): autumn trees yellow red leaves
-image.alt.en: Trees with yellow and red leaves
-image.alt.vi: Hàng cây lá vàng, lá đỏ
+#### item tray_bats
+label.en: Bats fly out at dusk
+label.vi: Dơi bay ra buổi tối
+group: tray_day_group
+feedback.en: Bats wake up when it gets dark. How often?
+feedback.vi: Dơi thức dậy khi trời tối. Bao lâu một lần?
+image.brief: [ảnh] Một đàn dơi bay ra khỏi cửa hang hay bay qua bầu trời chạng vạng màu cam tím, thấy rõ dáng cánh dơi; không người, đèn, chữ; không chụp cận mặt dơi (tránh hình đáng sợ). Ảnh chụp, không phải hình vẽ dơi ở bài khác. Từ khoá tìm ảnh (EN): bats flying out of cave at dusk
+image.alt.en: Many bats flying across an evening sky
+image.alt.vi: Đàn dơi bay qua bầu trời chạng vạng
+> [CẦN KIỂM] Nhiều loài dơi ngủ ban ngày và bay ra kiếm ăn mỗi tối, lúc trời chạng vạng.
 
 #### item tray_flood_season
-label.en: Rivers rising in the rainy season
+label.en: Rainy season flood
 label.vi: Nước sông lên mùa mưa
-group: tray_weather_group
+group: tray_year_group
+feedback.en: The river rises each rainy season. How often is that?
+feedback.vi: Mùa mưa nào sông cũng lên. Bao lâu mới có một mùa mưa?
 image.brief: [ảnh] Cánh đồng và hàng cây ngập trong nước sông của mùa lũ hằng năm (mùa nước nổi ở đồng bằng sông Cửu Long, hoặc rừng ngập nước mùa mưa ở lưu vực sông A-ma-dôn), mặt nước phẳng lặng, chụp từ xa hay từ trên cao; không có nhà bị ngập, người gặp nạn, xuồng có chữ, biển hiệu. Từ khoá tìm ảnh (EN): seasonal flood plain Mekong delta
 image.alt.en: Fields and trees under calm river water
 image.alt.vi: Cánh đồng và hàng cây ngập nước sông phẳng lặng
 > Mùa nước nổi là chuyện tự nhiên hằng năm, không phải thiên tai; ảnh không có cảnh thiệt hại. [CẦN KIỂM] Mùa nước nổi ở đồng bằng sông Cửu Long khoảng tháng Tám tới tháng Mười Một.
 
 #### item tray_salmon
-label.en: Salmon swimming upriver
+label.en: Salmon swim upriver
 label.vi: Cá hồi bơi ngược dòng
-group: tray_animals_group
+group: tray_year_group
+feedback.en: Salmon make this trip in one season. How often?
+feedback.vi: Cá hồi đi chuyến này vào một mùa. Bao lâu một lần?
 image.brief: [ảnh] Cá hồi nhảy vượt một thác nước nhỏ trên sông, chụp gần vừa; không có người, cần câu, chữ; gấu nếu có thì ở xa, không chiếm khung. Từ khoá tìm ảnh (EN): salmon leaping waterfall upstream
 image.alt.en: A salmon leaping up a small waterfall
 image.alt.vi: Con cá hồi nhảy vượt thác nhỏ
 > [CẦN KIỂM] Cá hồi bơi ngược dòng về nơi sinh để đẻ trứng vào một mùa nhất định mỗi năm.
 
 #### item tray_morning_glory
-label.en: Morning glory opening
-label.vi: Hoa bìm bìm nở buổi sáng
-group: tray_daily
+label.en: Morning glory opens
+label.vi: Bìm bìm nở buổi sáng
+group: tray_day_group
+feedback.en: These open with the morning sun. How often is that?
+feedback.vi: Hoa này nở khi nắng sớm lên. Bao lâu lại có nắng sớm?
 image.brief: [ảnh] Những bông hoa bìm bìm tím xanh vừa nở dưới nắng sớm, còn đọng sương, chụp gần; không có người, chữ. Từ khoá tìm ảnh (EN): morning glory flowers dew morning
 image.alt.en: Purple flowers open in the morning sun
 image.alt.vi: Hoa tím nở dưới nắng sớm
 > [CẦN KIỂM] Hoa bìm bìm nở buổi sáng, khép lại trong ngày; ngày nào cũng có hoa mới nở.
+> Sáu thẻ, ba thẻ mỗi giỏ. Nhãn EN dài nhất hai mươi ký tự ("Flame trees in bloom", "Bats fly out at dusk"), VI dài nhất hai mươi mốt ("Cá hồi bơi ngược dòng", "Nước sông lên mùa mưa"); từ EN dài nhất bảy ký tự. `feedback` dài nhất mười từ, hỏi cách nghĩ, không gọi tên giỏ. Thẻ trong file xen kẽ hai giỏ.
 
 ## Quiz
 
@@ -495,7 +465,7 @@ feedback.en: Owls hunt every night.
 feedback.vi: Đêm nào cú cũng đi săn.
 label.en: an owl hunting
 label.vi: cú đi săn
-image.brief: Dùng lại hình `tray_owl`. Từ khoá tìm ảnh (EN): owl night branch hunting
+image.brief: [ảnh] Một con cú đậu trên cành vào ban đêm, mắt mở to, nền tối; không có người, chữ, không chói đèn flash. (SK-117 lô 3: ảnh gốc chuyển từ món khay cũ `tray_owl` sang lựa chọn này, cùng ảnh, cùng bản cắt.) Từ khoá tìm ảnh (EN): owl night branch hunting
 image.alt.en: An owl on a branch at night
 image.alt.vi: Con cú đậu trên cành ban đêm
 
@@ -524,7 +494,8 @@ feedback.en: Australia has winter in July, not January.
 feedback.vi: Nước Úc có mùa đông vào tháng Bảy, không phải tháng Một.
 label.en: winter
 label.vi: mùa đông
-image.brief: Dùng lại hình `tray_snow`. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
+image.brief: [ảnh] Đồi núi phủ tuyết trắng vào mùa đông ở nửa phía nam Trái Đất (ví dụ vùng núi tuyết của nước Úc với những cây bạch đàn phủ tuyết, hoặc núi ở Niu Di-lân), trời xanh hoặc xám nhạt; không có người, nhà, xe, đường trượt tuyết, chữ. Ô `explore_opposite` (hình ghép) dùng lại. (SK-117 lô 3: ảnh gốc chuyển từ món khay cũ `tray_snow` sang lựa chọn này, cùng ảnh, cùng bản cắt.) Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
+> Ảnh nên chụp ở nửa phía nam để ô Bắc và nam đúng nghĩa (mùa đông phía nam).
 image.alt.en: Snowy hills in winter
 image.alt.vi: Đồi núi phủ tuyết mùa đông
 
@@ -610,9 +581,10 @@ term.en: orbit
 term.vi: quỹ đạo
 example.en: Earth moves along its orbit all year long.
 example.vi: Trái Đất đi trên quỹ đạo của mình suốt cả năm.
-image.brief: Dùng lại hình `explore_orbit`.
-image.alt.en: Earth at four places on a path around the Sun
-image.alt.vi: Trái Đất ở bốn chỗ trên đường đi quanh Mặt Trời
+image.brief: Dùng lại hình `explore_system`.
+image.alt.en: The Sun with planets on paths around it
+image.alt.vi: Mặt Trời và các hành tinh trên đường đi quanh nó
+> SK-117 lô 3: đổi từ `explore_orbit` sang `explore_system` (cũng là các quỹ đạo quanh Mặt Trời), vì `explore_orbit` nay là ảnh giỏ Chơi và đã ở ba chỗ (ô Học, câu q5, giỏ).
 
 ### year
 id: 003cffc5-4b84-443f-83e7-1f3f6843e4f6
@@ -669,29 +641,28 @@ image.alt.vi: Trái Đất và Mặt Trăng ở ngoài vũ trụ
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (hai, SK-065 mục E):** `explore_orbit` (Mặt Trời là đĩa ở giữa, không phải cung ở mép; dải quỹ đạo **gần tròn**, không bầu dục dẹt; Trái Đất bốn chỗ mờ dần; mỗi bản nửa quay về Mặt Trời sáng) và `explore_system` (mô hình tám dải quỹ đạo, tám chấm hành tinh, không tên, không tỉ lệ). Không mũi tên, không chữ, không số. Trái Đất theo bộ mảnh chung (không châu lục thật).
-- **Hình ghép (một):** `explore_opposite` ghép `q4_summer` (bãi biển mùa hè nửa phía bắc) và `tray_snow` (tuyết mùa đông nửa phía nam). Không chữ, không tên tháng, không bản đồ.
-- **Ảnh mới cần tìm (mười hai):** ô Học `explore_year` (vòng gỗ); kệ Chơi: hoa phượng, đàn chim bay chữ V, tuyết mùa đông (ưu tiên nửa phía nam), cú ban đêm, mùa nước nổi hoặc rừng ngập nước, cá hồi vượt thác, hoa bìm bìm buổi sáng; câu q1: trăng tròn rõ nét (`q1_moon`, gốc dùng lại nhiều ở bài ba, bốn); câu q3: cây anh đào nở hoa; câu q4: bãi biển mùa hè (`q4_summer`); thẻ `earth_and_moon_card`.
+- **Hình ghép (một):** `explore_opposite` ghép `q4_summer` (bãi biển mùa hè nửa phía bắc) và `q4_winter` (tuyết mùa đông nửa phía nam). Không chữ, không tên tháng, không bản đồ.
+- **Chơi (SK-117 lô 3):** giỏ hai giỏ. Ảnh giỏ là hai hình giấy cắt có sẵn: Mỗi năm một lần `explore_orbit`, Mỗi ngày một lần `explore_spin` (bài một). Sáu thẻ ảnh chụp: năm ảnh có sẵn (hoa phượng, cá hồi, mùa nước nổi, bìm bìm, `q3_night` bài một) và **một ảnh mới** `tray_bats` (đàn dơi bay ra lúc chạng vạng, không cận mặt dơi).
+- **Ảnh mới cần tìm:** ô Học `explore_year` (vòng gỗ); giỏ Chơi: hoa phượng, mùa nước nổi hoặc rừng ngập nước, cá hồi vượt thác, hoa bìm bìm buổi sáng, đàn dơi lúc chạng vạng (`tray_bats`, mới ở SK-117 lô 3); câu q3: cú ban đêm (`q3_owl`, ảnh gốc cũ của `tray_owl`); câu q4: tuyết mùa đông (`q4_winter`, ảnh gốc cũ của `tray_snow`, ưu tiên nửa phía nam); ảnh đàn chim bay chữ V (`tray_geese`) thôi dùng; câu q1: trăng tròn rõ nét (`q1_moon`, gốc dùng lại nhiều ở bài ba, bốn); câu q3: cây anh đào nở hoa; câu q4: bãi biển mùa hè (`q4_summer`); thẻ `earth_and_moon_card`.
 - **Ảnh Trái Đất:** dùng lại `surface` (*Bề mặt Trái Đất* bài 1). Ảnh thẻ thưởng không thấy vùng Đông Nam Á.
 - **Không dùng ảnh Mặt Trời chụp từ vũ trụ** ở bài này (chỉ bài 3, 8, Quyết định 7); lựa chọn Mặt Trời là ảnh `q3_sun` của *Núi lửa*.
 - **Mùa nước nổi:** cảnh tự nhiên yên bình, không nhà ngập, không người gặp nạn.
-- **Dùng lại từ bài khác:** bài một `explore_spin`, `explore_rise`, `q3_night`, `q3_autumn`; *Bề mặt Trái Đất* bài 1 `surface`; *Núi lửa* `q3_sun`.
-- **Dùng lại trong bài:** `explore_year` (thẻ `q2_year`, hình câu q3, từ `year`), `explore_orbit` (hình câu q5, từ `orbit`), `explore_system` (từ `solar_system`), `q1_moon` (thẻ `q2_month`, lựa chọn `q3_full_moon`), `tray_owl` (lựa chọn `q3_owl`), `tray_snow` (ô `explore_opposite`, lựa chọn `q4_winter`), `q4_summer` (ô `explore_opposite`, hình câu q6).
-- **Màu:** Học: Các mùa `vang_hoe`, Quỹ đạo `do_son`, Một năm `gi_dong`, Bắc và nam `cham`, Hệ Mặt Trời `nau_dat`. Chơi: Cây cối `gi_dong`, Con vật `nau_dat`, Thời tiết `cham`, nhóm `limit` `do_son`.
+- **Dùng lại từ bài khác:** bài một `explore_spin` (câu w1, giỏ Chơi), `explore_rise`, `q3_night` (hình câu q1, thẻ Chơi `tray_night`), `q3_autumn`; *Bề mặt Trái Đất* bài 1 `surface`; *Núi lửa* `q3_sun`.
+- **Dùng lại trong bài:** `explore_year` (thẻ `q2_year`, hình câu q3, từ `year`), `explore_orbit` (hình câu q5, giỏ Chơi), `explore_system` (từ `solar_system`, từ `orbit`), `q1_moon` (thẻ `q2_month`, lựa chọn `q3_full_moon`), `q4_winter` (ô `explore_opposite`), `q4_summer` (ô `explore_opposite`, hình câu q6).
+- **Màu:** Học: Các mùa `vang_hoe`, Quỹ đạo `do_son`, Một năm `gi_dong`, Bắc và nam `cham`, Hệ Mặt Trời `nau_dat`. Chơi: Mỗi năm một lần `gi_dong`, Mỗi ngày một lần `vang_hoe`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: orbit, year, solar_system).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi (SK-117 lô 3): `sort_into_groups` (`tray`, giữ `id` khay cũ, đổi `type`): hai giỏ mở cùng lúc, sáu thẻ, mỗi thẻ có `feedback`, không bẫy.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: he-mat-troi/trai-dat-tu-quay-ngay-va-dem`; w2 Đúng, `prior_knowledge`). DOK 1.
   - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: seasons_from_distance`). Bốn format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài một (bài mới): chạy `ids` cho bài một trước bài này. Bài ba trỏ bài này ở câu w1.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Hoa phượng nở đỏ, Chim bay đi tránh rét, Tuyết mùa đông → đạt;
-  - chạm Cú đi săn ban đêm → `has_limited`;
-  - chạm Lá chuyển vàng, Cá hồi bơi ngược dòng, Hoa phượng nở đỏ (thiếu thời tiết) → `missing.tray_weather_group`; chạm Nước sông lên mùa mưa → `full`; bỏ Hoa phượng, đặt Nước sông lên mùa mưa → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Cây cối, mỗi năm một lần, Con vật, mỗi năm một lần, Thời tiết, mỗi năm một lần · Mỗi ngày, không phải mỗi năm". Nhãn nhóm dài; nếu dòng này tràn trên iPhone thì đề xuất rút nhãn thành "Plants" · "Cây cối", "Animals" · "Con vật", "Weather" · "Thời tiết" và để chữ "once a year" ở lệnh.
+  - kéo Flame trees in bloom, Salmon swim upriver, Rainy season flood vào Once a year; Morning glory opens, Night falls, Bats fly out at dusk vào Once a day → `done`;
+  - kéo Bats fly out at dusk vào Once a year → thẻ bật lại, hiện `feedback` của thẻ đó.
 - **Số từ EN trên một màn:** Học khoảng ba mươi hai từ (mục tiêu chín, hướng dẫn ba, năm nhãn tám, câu dài nhất mười, ô Từ mới năm). Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai), q3 (câu hỏi tám, hướng dẫn năm, bốn nhãn chín).
-- **Từ EN có thể ngoài Starters/Movers:** orbit, Solar System, planet, season, path, travel, ring, trunk, blossom, cherry, salmon, geese, morning glory, flame tree, Australia, Europe, Japan, January, July.
+- **Từ EN có thể ngoài Starters/Movers:** orbit, Solar System, planet, season, path, travel, ring, trunk, blossom, cherry, salmon, bats, dusk, upriver, flood, morning glory, flame tree, Australia, Europe, Japan, January, July.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "ba trăm sáu mươi lăm", "nước Úc", "bìm bìm", "mùa nước nổi" (chỉ ở brief). Nghe thử EN "three hundred and sixty-five", "Solar System".
 - **Bộ thẻ:** `set: solar_system`.

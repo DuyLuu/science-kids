@@ -71,7 +71,7 @@ recall_from.kind: lesson
 recall_from.lesson: anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien
 prompt.en: Which one only bounces light?
 prompt.vi: Thứ nào chỉ hắt ánh sáng lại?
-image.brief: Dùng lại hình `tray_cloud_sun` ở bài `he-mat-troi/nhat-thuc-va-nguyet-thuc`. Từ khoá tìm ảnh (EN): cloud covering sun rays
+image.brief: Dùng lại hình `q1_cloud` ở bài `he-mat-troi/nhat-thuc-va-nguyet-thuc`. Từ khoá tìm ảnh (EN): cloud covering sun rays
 image.alt.en: A thick cloud with sunlight around its edge
 image.alt.vi: Đám mây dày, nắng toả quanh mép mây
 hint.en: Would it still shine on a dark night?
@@ -601,7 +601,7 @@ image.alt.vi: Hai con khỉ rú ngồi trên cành cây
   - Câu q4, bốn thẻ dọc khoảng 0,72:1 cùng cảnh: đồi xa dưới mây giông, con thỏ nâu phía trước: chớp loé; thỏ ngẩng nhìn khi trời sáng; vòng cung lan qua đồi; vòng cung chạm tai thỏ.
   - **Không mũi tên, không chữ, không số.** Vòng cung âm thanh như bài 1, bài 2.
 - **Ảnh mới cần tìm (sáu):** ô Học `explore_big` (thác Victoria), `explore_far` (sói nhỏ xíu tru giữa thung lũng tuyết, ban ngày), `explore_thunder` (sét chẻ nhánh trên đồng), `explore_count` (giông xa lúc hoàng hôn, không thấy tia chớp); lựa chọn `q3_snow`; thẻ `howler_monkey_card` (hai con khỉ rú ngồi, ngậm miệng).
-- **Ảnh mượn:** `explore_far` (bài 3, w1); `tray_snow`, `tray_firefly`, `tray_lava`, `explore_sun` (*Nguồn sáng trong tự nhiên*); hình câu q4 (ẩn) nay dùng lại thẻ `q4_flash`; `tray_cloud_sun` (*Nhật thực và nguyệt thực*); `explore_cloud`, `explore_lightning` (*Giông, sấm và sét*); `w1` (*Vì sao ta phải thở*); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `tray_wolf`, `q3_butterfly`, `explore_nature` (bài 1); `tray_honey` (*Thể rắn, lỏng và khí*); `explore_recall` (*Cây thích nghi với nơi khó*).
+- **Ảnh mượn:** `explore_far` (bài 3, w1); `tray_snow`, `tray_firefly`, `tray_lava`, `explore_sun` (*Nguồn sáng trong tự nhiên*); hình câu q4 (ẩn) nay dùng lại thẻ `q4_flash`; `q1_cloud` (*Nhật thực và nguyệt thực*; SK-117 lô 3, khoá cũ `tray_cloud_sun`); `explore_cloud`, `explore_lightning` (*Giông, sấm và sét*); `w1` (*Vì sao ta phải thở*); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `tray_wolf`, `q3_butterfly`, `explore_nature` (bài 1); `tray_honey` (*Thể rắn, lỏng và khí*); `explore_recall` (*Cây thích nghi với nơi khó*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_big` ba (ô Học, lựa chọn q3, từ loud); `explore_far` ba (ô Học, thẻ từ q2, từ quiet); `explore_thunder` ba (ô Học, hình câu q6, từ thunder); `explore_count` ba (ô Học, hình câu q5, từ distance).
 - **Đúng khoa học:** ảnh `explore_big` phải là thác Victoria (vì `fact` nói tên thác); sét đánh xuống đồng trống, không đánh vào người, nhà, cây đơn độc; trong chuỗi q4 tia chớp và vòng âm thanh không cùng khung (ánh sáng tới trước).
 - **Màu:** Học: To và nhỏ `do_son`, Gần và xa `gi_dong`, Chớp rồi mới sấm `vang_hoe`, Đếm từng giây `cham`.

@@ -59,7 +59,24 @@ Bước 3 cần SK-080 đợt 2. Pipeline chạy lần lượt với Scientist (
   - `age_words_en`: *Nước đổi dạng* bài 6 `play` `messages.start.en` "Vapour cools high up, near the ground, or on plants." (mười từ; VI giữ).
   - `hint_reveals_answer`: *Đại dương* bài 3 q1 `hint` "Look at the waves. What pushes on the water?" · "Em nhìn những con sóng. Cái gì đẩy lên mặt nước nhỉ?" (bản cũ VI có chữ "gió"); bài 8 q2 `hint` "Think of a leaf on a moving stream." · "Em nghĩ tới chiếc lá nằm trên dòng suối đang chảy nhé." (bản cũ VI có chữ "trôi").
   - Không tăng `version` khối (để dev quyết theo quy ước pipeline nếu cần).
+- (content-editor 05/12) lô 3 *Hệ Mặt Trời* (8/8 bài, nháp AI): khay cũ thay bằng Chơi mới; `_topic.md` Lộ trình sửa `play`, `thinking_tool`, `tier` cả tám khối, thêm dòng tóm tắt. Dạng: `row` · giỏ · `axis` · `cycle` · giỏ · `axis` · `row` · giỏ capstone (ba giỏ có giỏ "Cả hai"); đường bậc 1·1·2·2·2·2·2·4. Ngưỡng SK-116: nhãn thẻ EN ≤ 22 / VI ≤ 21 ký tự, từ EN ≤ 10; `feedback` ≤ 10 từ, hỏi cách nghĩ, không nói ô hay giỏ; lời Chơi EN ≤ 78 / VI ≤ 100 ký tự, mỗi câu EN ≤ 10 từ. Lý do từng bài ở dòng `>` đầu mục Chơi.
+  - Giỏ giữ `id` khay cũ, đổi `type` (bài 2 `15500ea2-…`, bài 5 `eab27e69-…`, bài 8 `f4a5463c-…`); `arrange_board` để `id:` trống, `id` khay cũ thôi dùng (bài 1 `65cf0861-…`, bài 3 `0b0b9fab-…`, bài 4 `09fc7184-…`, bài 6 `01c74046-…`, bài 7 `f5a43ee7-…`).
+  - **Lệch Bảng rà:** bài 1 bốn ảnh bầu trời thật trong một ngày (mọc → trưa → lặn → đêm), không phải bốn thẻ "nhà em quay về phía Mặt Trời…" (đó là bốn khung sơ đồ của câu q4); vì chuỗi theo thời gian nên `thinking_tool: sequence` thay `causal_chain`, vẫn `row` bậc 1. Bài 3 trục gần → xa là mây → Mặt Trời → sao ban đêm (mây thay Mặt Trăng: bài 3 chưa dạy Mặt Trăng gần hơn Mặt Trời; mây che được Mặt Trời là bằng chứng bé thấy ngay). Bài 4 ô mốc là trăng tròn (trăng non không chụp được); hai thẻ bán nguyệt ghi "Shrinking Moon" · "Trăng đang khuyết" và "Growing Moon" · "Trăng đang tròn dần" để chỉ có một thứ tự đúng. Bài 7 ô mốc cuối là hố thiên thạch (ô Học thứ năm), thẻ "Lands on the ground" mang ảnh thiên thạch. Bài 8 thẻ "ba vật thẳng hàng" đổi thành "Not every month" · "Hiếm khi xảy ra" (thẻ thẳng hàng cùng hình với thẻ "Mặt Trăng ở giữa"); ý thẳng hàng chuyển vào lời `done`. Bài 2, 5, 6 như Bảng rà.
+  - Bỏ hết nhóm `limit` (đèn lồng, đèn hình cầu, đèn đường, cú, tuyết, tia sét, pháo hoa, hòn cuội, trăng lưỡi liềm, mây che Mặt Trời, hoàng hôn…); ý của chúng còn ở Học hoặc Quiz.
+  - **Ảnh gốc chuyển chỗ:** bài 1 `tray_ball` → `q2_sphere` (từ `sphere` trỏ theo); bài 2 `tray_owl` → `q3_owl`, `tray_snow` → `q4_winter` (ô Học `explore_opposite` trỏ theo; từ `orbit` đổi sang `explore_system`); bài 3 `tray_street_lamps` → `q3_lamps`, `tray_stars_desert` → `q3_desert`; bài 7 `tray_comet_two` → `q5_comet` (từ `tail` trỏ theo), `tray_iron_meteorite` → `q2_meteorite` (từ `meteorite` trỏ theo); bài 8 `tray_total_solar` → `q1`, `tray_lunar_red` → `q5`, `tray_cloud_sun` → `q1_cloud`, `tray_solar_partial` → `q3_solar`, `tray_lunar_partial` → `q3_lunar`. Ảnh thôi dùng: `tray_lantern` (bài 3), `tray_garden_lamp` (bài 4). Brief "Dùng lại hình" ở bài khác đã trỏ theo: *Nước đổi dạng* 06, 07 và *Sông hồ* 06 (`tray_snow` → `q4_winter`); Scientist *Sao có nhiều màu* (`q3_lamps`); *To và nhỏ, gần và xa*, *Nguồn sáng trong tự nhiên*, *Ánh sáng đi theo đường thẳng*, *Cầu vồng* (`q1_cloud`, `q1`); Scientist *Làm sao biết Trái Đất tròn* (`q3_lunar`).
+  - Không sửa Quiz (chỉ sửa dòng brief khi ảnh gốc chuyển về Quiz). **Đề xuất cho pm** (trùng một phần Chơi và Quiz, khác thẻ hoặc khác góc nhìn): bài 1 q4 (cùng chuỗi mọc → trưa → lặn → đêm nhưng là sơ đồ nhìn từ vũ trụ); bài 2 q3; bài 3 q5 (xếp cỡ, Chơi xếp khoảng cách, khác trục); bài 4 q4 (nửa vòng lớn dần, Chơi trọn vòng); bài 5 q3 (chọn hành tinh đá); bài 6 q4; bài 7 q4 (ba bước, Chơi năm bước); bài 8 q4 (thẻ "Mặt Trăng ở giữa", "Trái Đất ở giữa" cùng nhãn với lựa chọn `q4_solar`, `q4_lunar`, khác hình) và q5 (trăng tròn). Đề xuất giữ như lô 1, 2.
+  - Để pm biết: ảnh hành tinh bài 5, 6 và hai thẻ bài 7 (`tray_fireball`, `tray_meteorite`) trùng ảnh lựa chọn Quiz như khay cũ (cảnh báo `option_and_card` có từ trước, không tăng; luật "một vật một ảnh trong chủ đề"). Bài 8 ảnh nhật thực toàn phần, nguyệt thực toàn phần mỗi ảnh ở gốc cộng ba chỗ dùng lại (như khay cũ: gốc cộng ba).
+- (pm 05/12, lượt 9) Trả lời content-editor lô 3: (1) Nhận cả bốn chỗ lệch Bảng rà (bài 1 `sequence` ảnh trời thật, bài 3 mây thay Mặt Trăng, bài 4 mốc trăng tròn, bài 8 thẻ "Hiếm khi xảy ra") và lệch nhỏ bài 7. (2) Giữ chỗ Chơi trùng một phần Quiz như lô 1–2. (3) `option_and_card` và ảnh nhật/nguyệt thực gốc + ba: nhận nếu validate chỉ cảnh báo; nếu thành lỗi thì designer thêm một ảnh khác cho một chỗ dùng lại. (4) Giữ "Không là hành tinh đá" (21 ký tự, trong luật SK-116); đổi khi ios-dev xác nhận nhãn giỏ rộng hơn. (5) `[CẦN KIỂM]` bài 8 giữ cờ, không chặn.
 
+- (dev 05/12, lô 3 pipeline, lượt 9b, chạy chung SK-109) Không sửa chữ `.md` nào ngoài `id:`.
+  - `ids` *Hệ Mặt Trời*: **5 id mới**, đúng năm khối `arrange` trống (bài 1, 3, 4, 6, 7).
+  - `validate --min-app-version 0.4.0 --topic-summary --key-points`: **0 lỗi**, 10 cảnh báo (`md_needs_check` 9, `warmup_same_format` 1 ở bài 3: ba câu Khởi động cùng `true_false`). Lộ trình row · giỏ · axis · cycle · giỏ · axis · row · giỏ (4 dạng), bậc 1·1·2·2·2·2·2·4, dãy Quiz trùng 0, **`topic_route_mismatch` 0**. `--key-points` 24/24 ghép một ô. Không có `arrange_label_long`/`play_message_long` mới.
+  - `images fetch` 0 lỗi; `images check` lần đầu **image_small 5** (bài 7 `explore_meteorite`, `q3_meteorite`, `q4_ground` 512×358; bài 8 `w1_meteorite` 512×358, `q3_lunar` 512×514): ảnh cache là bản Commons nhỏ, crop hẹp. Chạy `images fetch --larger` cho chủ đề (12 ảnh tải lại bản Commons lớn hơn, cùng file nguồn và crop, không đổi file chọn ảnh) → **lệch khung 0 · image_small 0 · image_reused 54** (places_in_lesson 23, option_and_card 13, twice_in_run 18; pm đã nhận tới 61). Năm file chọn ảnh có `same_as` đổi (*To và nhỏ, gần và xa*, *Ánh sáng đi theo đường thẳng*, *Nguồn sáng trong tự nhiên*, *Vòng tuần hoàn của nước*, *Băng ở hai cực và trên núi cao*): check **lệch khung 0 · image_small 0 · image_reused 0**.
+  - `import` *Hệ Mặt Trời* và bốn chủ đề có `same_as` đổi (chỉ dòng brief đổi). TTS EN/VI `--no-review` cả năm: bốn chủ đề kia **0 clip mới** (chữ Spoken không đổi); *Hệ Mặt Trời* EN **84 mới**, VI **83 mới**, còn cờ 3 clip mới (cần nghe tai): bài 2 "Dơi bay ra buổi tối", "Dơi thức dậy khi trời tối. Bao lâu một lần?" (một lượt máy nghe "giời"), bài 5 "Các vì sao là hành tinh, hay là những mặt trời ở xa?" ("vị sao"). File cờ chung: `content/.build/tts/vi-asr-flags-sk109-sk117l3.md`.
+  - **Build** `--min-app-version 0.4.0`: **`content_version` `a4640f32a8dd`** · 33 chủ đề / 231 bài · 52.590 asset · 1.779,2 MB. `version` đổi so với `cc7854f05ce4`: `he-mat-troi` a279a4766d24 (Chơi mới), `nuoc-doi-dang` 6c5b60f81ee2 và `song-ho-va-vong-tuan-hoan-nuoc` aa7f38d1daec (`same_as` đổi), `be-mat-trai-dat` ff83ae22cb46, `da-va-dat` 1ca5d74cf030, `thoi-tiet-va-thien-tai` 9fec60f1f08a, `dai-duong` de94c412108c (ảnh dùng chung với *Hệ Mặt Trời* được `--larger` tải lại bản lớn hơn nên đổi hash; nội dung chữ không đổi), mới `di-truyen-va-thich-nghi`. `am-thanh-quanh-ta`, `anh-sang-bong-va-cau-vong` giữ `version`. **`check-pack.sh` exit 0**, ảnh lỗi 0, audio thiếu 0.
+  - Validate cả `content/`: `arrange_label_long` 106, `play_message_long` 5, bằng lần trước (lô 3 không thêm dòng nào); 14 lỗi đều ở SK-110 `trai-dat-dang-nong-len` (đang soạn, ngoài gói).
+  - → tester: kiểm Chơi mới tám bài *Hệ Mặt Trời* trên gói `a4640f32a8dd`; ảnh bảy chủ đề đổi `version` vì ảnh tải lại bản lớn hơn nên nhìn sắc hơn, không đổi khung (check lệch khung 0).
+- (ios-dev 05/12, lượt 9, lô 3, gói `a4640f32a8dd`) `apps/ios/ScienceKidsUITests/SK117DiscovererPlayUITests.swift` thêm ba test *Hệ Mặt Trời* (`new-solar-system`): `testSolarLesson4CycleToReward` (bài 4 `cycle` chơi trọn tới Thưởng), `testSolarLesson8ThreeBasketsToReward` (bài 8 capstone `sort_into_groups` ba giỏ: kiểm 3 giỏ cùng hiện, xếp hết thẻ, quiz, Tổng kết, Thưởng), `testEverySolarLessonOpensItsPlay` (8 bài mở thẳng Chơi, mỗi bài hiện giỏ hoặc bảng, không còn khay). Quyết định: tách phần mở-từng-bài thành helper `openEveryPlay` và phần quiz→Thưởng thành `quizToReward` dùng chung cho bảng và giỏ; test lô 1–2 giữ tên và hành vi. Chỉ `build-for-testing`, chưa chạy.
 ## Câu hỏi còn mở
 —
 
@@ -106,6 +123,110 @@ Bước 3 cần SK-080 đợt 2. Pipeline chạy lần lượt với Scientist (
   - `build` 249 file `--min-app-version 0.4.0` (không gồm `lich-su-trai-dat-va-su-song`); swap trước build 11139 / 12288 MB. Lần đầu lỗi credit ảnh dùng chung ở SK-107 (`title` lệch, đã sửa, xem SK-107 Thảo luận `dev (05/12, pipeline 2)`). Kết quả: **`content_version` 44778bfee12d** · 31 chủ đề · 218 bài · 48828 asset (audio vi 22285, en 21880, ảnh 4663) · 1633,7 MB (gói trước 4f574e0bd696: 30 · 210 · 46365 · 1530,9 MB). Đổi `version`: `dai-duong` 20f329d9ad2c, `nuoc-doi-dang` 0c57ee036d36, `song-ho-va-vong-tuan-hoan-nuoc` bf4dda62eb67 và `cay-song-the-nao` ab7787254582 (khoá ảnh dùng lại đổi theo "Ảnh gốc chuyển chỗ"; brief không vào gói), mới `da-dang-su-song` 0d9eb7cd636d. Các chủ đề khác giữ `version`. Build image_small trong lô: chỉ hai ảnh *Đại dương* 05 có từ trước.
   - **check-pack chưa xong (chỗ dừng):** lượt đầu chạy quá 10 phút ở bước kiểm ảnh (sips) và bị ngắt; phần đã in đều khớp (sha256 + size, tên asset = sha, 0 `brief`, audio thiếu file 0, en 21880 / vi 22285 / ảnh 4663 khớp manifest). Lượt hai (08:41) chưa xong khi hết lượt. Chạy lại `sh tools/content-cli/scripts/check-pack.sh content/.build/pack` (~15–20 phút) để lấy exit code và dòng "ảnh: … lỗi: N".
   - → ios-dev: gói chưa đổi định dạng; sàn `ContentPackTests` ≥ 31 chủ đề / ≥ 218 bài khớp gói này. → tester: kiểm Chơi mới của 15 bài theo tiêu chí; `KeyPointPicturesTests` có thể đỏ ở `da-dang-su-song` như SK-107 đã báo.
+- (content-editor 05/12, lô 3 *Hệ Mặt Trời*) → designer: hình mới cần làm, theo bài (brief đầy đủ ở từng thẻ trong bài; thẻ cắt vuông 1:1):
+  - Bài 1: một ảnh chụp, ô mốc `arrange_sunrise` (Mặt Trời mọc sau dãy đồi, khác `explore_rise` trên biển). Cắt vuông `arrange_midday` (từ `q5`), `arrange_sunset` (từ `q6`), `arrange_night` (từ `explore_far_suns` bài 3).
+  - Bài 2: một ảnh chụp, thẻ `tray_bats` (đàn dơi bay ra lúc chạng vạng, không cận mặt dơi). Ảnh giỏ dùng giấy cắt có sẵn `explore_orbit`, `explore_spin` (bài 1).
+  - Bài 3: một ảnh chụp, thẻ `arrange_far_stars` (trời sao trên hồ lặng hay rặng thông, khác `explore_far_suns`, `q3_desert`). Cắt vuông `arrange_clouds` (từ `q1_white` *Giông, sấm và sét*), `arrange_sun` (từ `q3_sun` *Núi lửa*).
+  - Bài 4: một ảnh chụp, thẻ `arrange_shrinking` (trăng cuối tháng sáng **bên trái**). Kiểm `tray_half_day` phải sáng **bên phải** (nếu ảnh đang chọn sáng bên trái thì thay ảnh cùng khoá, không lật ảnh).
+  - Bài 5: không hình mới (ảnh giỏ `granite` *Nhìn kỹ các loại đá*, `explore_saturn` bài 6).
+  - Bài 6: không hình mới; cắt vuông bốn hành tinh, quả cầu trọn vẹn giữa khung, cỡ gần bằng nhau.
+  - Bài 7: ba ảnh chụp: ô mốc đầu `arrange_space_rock` (tiểu hành tinh hay mặt trăng đá nhỏ thật, khác `q4_space`), `arrange_our_air` (lớp không khí mỏng ở mép Trái Đất chụp từ trạm vũ trụ; **không thấy vùng Đông Nam Á**, để khỏi vướng luật bản đồ), ô mốc cuối `arrange_crater` (hố thiên thạch khác Meteor Crater). Cắt vuông `tray_fireball`, `tray_meteorite`.
+  - Bài 8: kệ toàn **giấy cắt** style E khung vuông. Hai hình mới: `tray_dark_day` (cánh đồng ban ngày dưới trời tối sầm, đĩa đen có quầng sáng trắng, không người, không con vật ngẩng nhìn), `tray_full_moon_night` (trăng tròn trên mặt ao ban đêm). Bốn bản cắt vuông từ giấy cắt có sẵn: `tray_moon_middle` (từ `explore_solar`), `tray_earth_middle` (từ `explore_lunar`), `tray_blocked` (từ `explore_near_far`), `tray_rare` (từ `explore_moon_orbit` bài 4); hai bản đầu phải khác lựa chọn `q4_solar`, `q4_lunar` (còn mái nhà, nền có chấm sao). Ảnh giỏ dùng ảnh có sẵn `q1`, `q5`, `explore_star` (bài 3).
+  - Tổng: **7 ảnh chụp mới + 2 giấy cắt mới**, cộng các bản cắt vuông kể trên.
+  - Đổi khoá trong file chọn ảnh theo dòng "Ảnh gốc chuyển chỗ" lô 3 ở Quyết định đã ghi (bài 1, 2, 3, 7, 8 và các bài khác trỏ theo, kể cả `same_as` ở *To và nhỏ, gần và xa*, *Nguồn sáng trong tự nhiên*, *Ánh sáng đi theo đường thẳng*).
+- (content-editor 05/12, lô 3) → dev: tám bài có chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, nhãn giỏ, nhãn thẻ, `feedback`, hai đầu trục bài 3 và bài 6); danh sách chữ giữ cũ ghi ở dòng `>` sau `messages` từng bài. Năm khối `arrange` có `id:` trống (bài 1, 3, 4, 6, 7), chạy `ids` theo thứ tự `_topic.md`; `id` khay cũ thôi dùng như ghi ở Quyết định đã ghi. Bài 2, 5, 8 giữ `id` khối `tray`, đổi `type` sang `sort_into_groups`. Chưa chạy `content-cli`; nhờ chạy `validate --topic-summary` (mong `topic_route_mismatch` 0) và `images check` (số chỗ dùng ảnh, `option_and_card`).
+
+- (designer 05/12, lô 3) → content-editor: đề xuất sửa alt/brief cho khớp ảnh đã chọn (không sửa chữ trẻ đọc):
+  - Bài 1 `arrange_sunrise`: ảnh có trời cam đậm, không phải "vàng cam nhạt"; nên sửa brief thành "cam".
+  - Bài 3 `arrange_far_stars`: alt viết "pine trees", nhưng ảnh là núi có rừng bên hồ (Glacier). Đề xuất alt "Stars over a dark mountain and lake".
+  - Bài 4 `tray_half_day`: ảnh 028 cũ sáng phía trên bên trái, sai phía. Đã thay bằng trăng bán nguyệt sáng bên phải trên trời xanh chạng vạng, không phải trời trưa, nên alt cần nói "evening sky". `arrange_shrinking` là trăng hạ huyền (nửa), không phải trăng khuyết lồi; brief nên ghi "half Moon, lit on the left".
+  - Bài 5 `tray_not_rocky` trỏ thẳng thẻ vuông `arrange.tray_saturn` ở bài 6; brief nên ghi "dùng lại thẻ Sao Thổ bài 6".
+  - Bài 7: `arrange_space_rock` là tiểu hành tinh Eros (NEAR), `arrange_crater` là hố Tenoumer (Đức), không phải Wolfe Creek hay Lonar; brief nên ghi đúng tên. `arrange.tray_meteorite` là ô cắt từ `explore_meteorite`.
+  - Bài 8 `tray_rare` trỏ `explore_moon_orbit` (bài 4, đã vuông), không cắt riêng. `tray_blocked` vẽ lại vuông từ mã `explore_near_far`.
+  - Ảnh dùng lại tăng 4 dòng `places_in_lesson` (xem Kết quả designer lô 3). Cả bốn là thẻ hay giỏ dùng lại ảnh đúng theo brief. Nếu muốn về đúng số cũ, cần đổi brief để dùng ảnh khác cho `tray_solar_group`, `tray_lunar_group` (bài 8) và `arrange.tray_meteorite` (bài 7); designer sẽ tìm ảnh.
+- (content-editor 05/12, lượt 9) áp đề xuất designer lô 3: sửa alt `arrange_far_stars`, `tray_half_day`, `arrange_shrinking`; sửa brief bài 1, 3, 4, 5, 7, 8 theo ảnh đã chọn. Không đổi khoá, `id:`, đáp án, nhãn, `feedback`. Hố Tenoumer ghi ở Mauritania (không phải Đức), [CẦN KIỂM].
+
+## Kết quả designer lô 3 (05/12)
+
+Lô 3 *Hệ Mặt Trời*: file chọn ảnh khớp khoá mới ở cả tám bài, gồm các bài được trỏ theo. Kiểm bằng script: không có khoá `.md` nào thiếu hay thừa, và cả kho Discoverer không có `same_as` gãy. Không sửa `.md`, không build, không chạy tts, không commit.
+
+**Hình giấy cắt** (style E, không nét viền, không gradient, không chữ; bóng nướng sẵn). Mã vẽ ở `design/illustrations/he-mat-troi/sk117.mjs`, SVG trong `design/illustrations/he-mat-troi/svg/`, JPEG 1024 vuông lưu ở `content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.tray.*.jpg`.
+- Bài 8, hai hình mới:
+  - `tray_dark_day`: trời giữa ngày tối lại, Mặt Trời bị che còn vành nhật hoa.
+  - `tray_full_moon_night`: đêm trăng tròn đỏ sẫm.
+- Bài 8, ba thẻ vẽ lại vuông, cùng bộ mảnh với hình explore:
+  - `tray_moon_middle` (từ `explore_solar`)
+  - `tray_earth_middle` (từ `explore_lunar`)
+  - `tray_blocked` (từ `explore_near_far`)
+
+**Ảnh mới** (8 ảnh, đều qua `images fetch`; không có chữ, logo, dấu ngày hay mặt người):
+
+| Khoá | Ảnh | Giấy phép |
+| --- | --- | --- |
+| bài 1 `arrange_sunrise` | Sunrise over the hills, Quebec City (Wilfredor) | CC0 |
+| bài 2 `tray_bats` | Bracken Bat Cave (USFWS) | PD |
+| bài 3 `arrange_far_stars` | Glacier NP, sao trên núi (NPS/Jacob W. Frank) | PD |
+| bài 4 `arrange_shrinking` | Last Quarter 3-27-19 (StephenGA) | CC0 |
+| bài 4 `arrange.tray_half_day` (thay ảnh) | Waxing half moon, Ecclefechan (James Johnstone) | CC BY 2.0 |
+| bài 7 `arrange_space_rock` | 433 Eros (NASA/NEAR) | PD |
+| bài 7 `arrange_our_air` | ISS-51, Trăng và lớp khí quyển mỏng trên Thái Bình Dương (NASA) | PD |
+| bài 7 `arrange_crater` | Tenoumer Krater (Michael Dennig) | PD |
+
+- `arrange_our_air` chụp trên Thái Bình Dương; ô cắt bỏ Mặt Trăng. Đã loại ảnh "Top of Atmosphere" vì chụp trên Biển Đông.
+- Ảnh cũ của `tray_half_day` sáng phía trên bên trái, sai phía, nên đã thay. Ảnh mới sáng bên phải.
+
+**Thẻ vuông chép credit + crop** (ảnh gốc 5:2 giữ nguyên):
+- Bài 1: `arrange_midday`, `arrange_sunset`, `arrange_night`.
+- Bài 3: `arrange_clouds`, `arrange_sun`.
+- Bài 6: `arrange.tray_jupiter`, `arrange.tray_saturn`.
+- Bài 7: `arrange.tray_meteorite`, `arrange.tray_fireball`.
+- Bài 8: bốn thẻ vẽ, xem phần Hình giấy cắt.
+
+**Đổi khoá theo "Ảnh gốc chuyển chỗ"**:
+- Bài 1: `q2.q2_sphere`.
+- Bài 2: `q4.q4_winter`.
+- Bài 3: `q3_lamps`, `q3_desert`.
+- Bài 4: `arrange.tray_full_sea`, `arrange.tray_crescent_dawn`, `arrange.tray_half_day`.
+- Bài 6: `arrange.tray_uranus`, `arrange.tray_neptune`.
+- Bài 7: `q5.q5_fireball`, `q5.q5_comet`, `q2.q2_meteorite`.
+- Bài 8: `q1`, `q5`, `q1.q1_cloud`, `q3.q3_solar`, `q3.q3_lunar`.
+- `same_as` và phần `composed` trong file đã trỏ theo khoá mới.
+- Giỏ mới trỏ ảnh có sẵn:
+  - Bài 2: `tray_year_group`, `tray_day_group`, `tray_night`.
+  - Bài 5: `tray_rocky_group`, `tray_not_rocky`.
+  - Bài 8: `tray_solar_group`, `tray_lunar_group`, `tray_both`.
+
+**Bài khác trỏ theo**:
+- `am-thanh-quanh-ta/to-va-nho-gan-va-xa`: `q1.q1_cloud`.
+- `anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang`: `q1`, `q1.q1_cloud`.
+- `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien`: `q1.q1_cloud`.
+- `song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc` và `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`: `q4.q4_winter`.
+- `dai-duong/song-va-thuy-trieu` không cần sửa, vì khoá ngắn `tray_full_sea` vẫn khớp `arrange.tray_full_sea`.
+
+**Lệnh đã chạy** (tuần tự, chỉ `images fetch` và `images check`; không build, không tts): `fetch` cho he-mat-troi, năm file trỏ theo và dai-duong, 0 lỗi; `check` trên 14 file.
+
+| Chỉ số | Trước (HEAD) | Sau |
+| --- | --- | --- |
+| Lệch khung | 0 | 0 |
+| Chưa kiểm | 0 | 0 |
+| `image_small` | 5 | 5 |
+| `image_reused` | 57 | 61 |
+| · `places_in_lesson` | 20 | 24 |
+| · `option_and_card` | 17 | 17 |
+| · `twice_in_run` | 20 | 20 |
+
+- `image_small` vẫn là năm ảnh cũ: `w1_meteorite`, `q3_lunar`, `explore_meteorite`, `q3_meteorite`, `q4_ground`.
+- Bốn dòng `places_in_lesson` tăng thêm đều do thẻ hay giỏ dùng lại ảnh theo brief:
+  - Bài 8 `tray_solar_group`: ảnh `q1`, 4 chỗ.
+  - Bài 8 `tray_lunar_group`: ảnh `q5`, 4 chỗ.
+  - Bài 7 `arrange.tray_meteorite`: chỗ thứ tư của `explore_meteorite`.
+  - Bài 5: ảnh Mặt Trăng (`w1`, `tray.tray_moon`, `q3_moon`, `q4`) giờ có giỏ được đếm.
+- Cả bốn chỉ là cảnh báo. Theo pm lượt 9 mục (3) thì nhận được; nếu pm muốn về 57 thì xem đề xuất ở Thảo luận.
+
+**Còn lại**:
+- dev chạy `validate --topic-summary`, `build` và clip khi tester xong xcodebuild.
+- content-editor xem đề xuất alt/brief ở Thảo luận.
+- tester nhìn thẻ ở cỡ 60–96 pt. Cần kiểm kỹ `arrange_crater`, vì mép ngoài vành hố chạm khung, và hai hình vẽ bài 8.
 
 ## Kết quả designer lô 2 (05/12)
 
@@ -302,3 +423,22 @@ Kết luận: **lô 1 và lô 2 đạt, đã commit** (ticket còn mở cho lô 
 - Thẻ `arrange_wet_sand` (*Nước đổi dạng* bài 2): nửa trái là một mảng xám ô-liu phẳng (lớp nước mỏng đã rút). Ở cỡ thẻ 60–96 pt mảng này dễ đọc thành "vết bẩn" hơn là nước; cân nhắc thêm một vệt sáng mảnh ở mép như thẻ "bọt" → designer.
 - Nền `stack` lô 2 bài 6: Mặt Trời ở góc phải bị mặt thẻ tầng một che gần hết (xem `sk117-w6-00-board`); nếu muốn trẻ thấy nắng thì dời Mặt Trời sang trái ~120 px → designer.
 - Hai cảnh báo còn lại của hai chủ đề (`topic_quiz_same_sequence`, `warmup_same_format`) pm đã chấp nhận; `image_small` 2 và `places_in_lesson` cũ vẫn còn, để lượt riêng.
+
+## Tester (05/12, vòng 1 — lô 3 *Hệ Mặt Trời*)
+
+Kết luận: **lô 3 đạt, commit** (ticket còn mở cho lô 4–6). Gói `a4640f32a8dd`. Một máy iPhone 16 `3E0435D8…`, **một lượt** test chung với SK-109, `simctl shutdown` sau khi xong (iPhone 16 Pro của Duy để nguyên, không đụng). Swap trống trước lượt **1,24 GB**; không có job nặng song song. Log: `scratchpad/l9t/test.log`, `validate.txt`, `checkpack.txt`.
+
+### Tiêu chí nghiệm thu
+
+- [x] **Không còn khay cũ, `topic_route_mismatch` 0.** `validate content --min-app-version 0.4.0 --topic-summary`: *Hệ Mặt Trời* **0 lỗi**, cảnh báo chỉ `md_needs_check` 8 file + `warmup_same_format` 1 (bài 3, có từ trước lô 3, Khởi động không bị lô này đụng). Chơi trong bài **trùng khít** Chơi lộ trình: row · giỏ · axis · cycle · giỏ · axis · row · giỏ (4 dạng), bậc 1·1·2·2·2·2·2·4 → route 0. Trong gói, 8/8 bài có `play.type` là `arrange_board` (1, 3, 4, 6, 7) hay `sort_into_groups` (2, 5, 8); `build_tray` 0. Cả kho Discoverer còn 6 `topic_route_mismatch`, **tất cả ở *Sông hồ*** (bài 2–7, lô 6), không có dòng nào của lô 3.
+- [x] **8 ảnh mới hợp lệ, hình vẽ mới đạt; `check-pack` exit 0.** Giấy phép đọc máy trên 8 file chọn ảnh *Hệ Mặt Trời*: 0 mục BY-SA / NC / ND. Xem mắt 8 ảnh mới: `arrange_sunrise` (mặt trời mọc sau đồi), `tray_bats` (đàn dơi lúc chạng vạng), `arrange_far_stars` (sao trên núi và hồ), `arrange_shrinking` (trăng sáng **bên trái**) và `arrange.tray_half_day` (trăng sáng **bên phải**) — hai ảnh trăng phân biệt rõ và đúng phía, `arrange_space_rock` (433 Eros), `arrange_crater` (hố Tenoumer nhìn từ trên), `arrange_our_air` — **không thấy bờ biển hay vùng Đông Nam Á**, chỉ lớp khí xanh mỏng trên mây và biển mờ, không Mặt Trăng; không ảnh nào có chữ, logo, dấu ngày giờ, mặt người.
+- [x] **Hai hình vẽ mới bài 8 ở cỡ thẻ (xem ở 150 px).** `tray_dark_day`: đĩa đen + vành nhật hoa trên trời chàm, cánh đồng vẫn xanh → đọc được ngay là "ban ngày tối sầm". `tray_full_moon_night`: trăng tròn sáng trên mặt ao, có vệt trăng trên nước → đúng alt "A full Moon above a pond at night" và đúng ý thẻ "Only at full Moon" (ghi chú designer trong ticket viết "trăng tròn đỏ sẫm" là tả nhầm; hình thật **không** đỏ, và đỏ mới là sai vì thẻ này là trăng tròn thường). Ba thẻ vẽ lại vuông (`tray_moon_middle`, `tray_earth_middle`, `tray_blocked`) giữ đúng mảnh và quy ước mái nhà của `explore_*` cũ; Trái Đất là mảng lục địa tượng trưng, **không phải bản đồ**.
+- [x] **iPhone 16: chơi trọn ≥ 1 bài, mọi bài decode.** `SK117DiscovererPlayUITests` **6/6 đạt** (499 s): `testSolarLesson4CycleToReward` (cycle 4 ô, 1 ô mốc, tới Thưởng, 88 s), `testSolarLesson8ThreeBasketsToReward` (**3 giỏ hiện cùng lúc**, xếp hết 6 thẻ, quiz, Tổng kết, Thưởng, 107 s), `testEverySolarLessonOpensItsPlay` (8/8 bài mở thẳng Chơi, 41 s) + 3 test lô 1–2 vẫn xanh. `ContentPackTests.builtPackEveryLessonDecodes` xanh (33 chủ đề / 231 bài), `KeyPointPicturesTests` 2/2, `InfoPlistTests` + `MaterialIconTests` 17/17.
+- [x] **Nhãn thẻ theo SK-116.** Đọc máy cả 8 bài: **0 nhãn vượt** EN 22 / VI 21 ký tự, không từ EN nào trên 10 ký tự; `feedback` 0 câu quá 10 từ; `messages` 0 câu quá 78 EN / 100 VI. (Quét `fit85` trên máy không chạy lại lượt này — lô 1–2 đã quét cả gói ở SK-116 và nhãn lô 3 ngắn hơn trần.)
+
+### Góp ý (không chặn)
+
+- `tray_blocked` ở cỡ thẻ (~150 px) đọc khó: đầu bé (mảng nâu sẫm) và ngón tay cùng tông, ngọn đèn sau ngón chỉ là quầng rất nhạt. Cân nhắc tăng tương phản quầng đèn hoặc cắt sát ngón tay hơn → designer.
+- Ghi chú designer lô 3 trong ticket tả `tray_full_moon_night` là "đêm trăng tròn đỏ sẫm"; hình thật (đúng) là trăng sáng. Sửa một dòng ghi chú cho khỏi gây hiểu nhầm lượt sau → designer.
+- `arrange_crater`: ảnh chụp chéo nên hố thành hình bầu dục, alt nói "round crater"; ở cỡ thẻ vẫn đọc ra hố, nên giữ, chỉ ghi nhận.
+- `md_needs_check` 8 file *Hệ Mặt Trời* (gồm hố Tenoumer ở Mauritania) vẫn còn: chờ người duyệt chuyên môn, không chặn lô này.

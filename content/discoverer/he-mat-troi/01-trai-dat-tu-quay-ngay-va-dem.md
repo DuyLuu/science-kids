@@ -162,7 +162,7 @@ label.vi: Mọc và lặn
 color: vang_hoe
 sentence.en: Each day, we see the Sun rise, then set.
 sentence.vi: Mỗi ngày, mình thấy Mặt Trời mọc, rồi lặn.
-image.brief: [ảnh] Mặt Trời vừa nhô lên khỏi đường chân trời trên biển hoặc trên một đồng bằng rộng, trời cam hồng; thấy đĩa Mặt Trời nhỏ sát chân trời, không chói trắng cả khung; không có người, nhà, thuyền ở gần, không có chữ; cảnh ở đâu trên thế giới cũng được. Câu w3, câu q3 (`q3_sunrise`), từ `east` dùng lại; bài hai dùng lại ở kệ Chơi, câu q2, q3; bài ba dùng lại ở kệ Chơi. Từ khoá tìm ảnh (EN): sunrise horizon sea sun disc
+image.brief: [ảnh] Mặt Trời vừa nhô lên khỏi đường chân trời trên biển hoặc trên một đồng bằng rộng, trời cam hồng; thấy đĩa Mặt Trời nhỏ sát chân trời, không chói trắng cả khung; không có người, nhà, thuyền ở gần, không có chữ; cảnh ở đâu trên thế giới cũng được. Câu w3, câu q3 (`q3_sunrise`), từ `east` dùng lại; bài hai dùng lại ở câu q2, q3 (SK-117 lô 3: kệ Chơi bài hai, bài ba thôi dùng ảnh này). Từ khoá tìm ảnh (EN): sunrise horizon sea sun disc
 image.alt.en: The Sun coming up over the horizon
 image.alt.vi: Mặt Trời nhô lên ở chân trời
 examples.1.en: by day, the sky is bright
@@ -264,134 +264,75 @@ term_keys: sphere, space, spin
 
 ## Chơi
 
-> "Tìm đồ để làm mô hình ngày và đêm". Bé chọn một thứ chiếu sáng như Mặt Trời, một quả cầu như Trái Đất, một dấu nhỏ đánh dấu nhà em (như mái nhà vàng ở ô Học). Đạt khi đủ ba nhóm và không chọn thứ không hợp mô hình. Trò chơi dùng ngay ý chính một (Trái Đất là quả cầu) và ô Hai nửa; lời nhắn `balanced` nói bước tiếp theo (xoay quả cầu cạnh đèn thì thấy ngày rồi đêm).
-> Ba món bẫy, mỗi món giống một nhóm ở một điểm: cái đĩa (tròn, nhưng dẹt), hộp các-tông (một vật để đặt, nhưng vuông, có góc), quạt điện (đồ dùng điện như đèn, nhưng không chiếu sáng). Lời nhắn `has_limited` nói chung cho cả ba.
-> Ví dụ quả bưởi (quen với trẻ Việt Nam) đứng cạnh quả bóng (ở đâu cũng có), G5.
-> Cả kệ là ảnh chụp. Không món nào là đồ có nhãn hiệu.
+> SK-117 lô 3 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `65cf0861-…` thôi dùng) đổi sang ráp chuỗi `arrange_board` `row` (`sequence`), **bậc 1**: bốn ô có mũi tên, ô một là ô mốc "Sunrise" · "Mặt Trời mọc", ba thẻ bé đặt, **không nhãn mũi tên**, không mắt trống. Chuỗi một vòng quay: Mặt Trời mọc → Giữa trưa chói nắng → Mặt Trời lặn → Đêm tối. Trò chơi dùng ngay ý chính hai (mỗi vòng quay là một ngày và một đêm) và ô Như đang đi; `feedback` mỗi thẻ nối cảnh bầu trời với chỗ của nhà em trên Trái Đất (mô hình ở ô Tự quay).
+> **Lệch Bảng rà:** Bảng rà ghi bốn thẻ "nhà em quay về phía Mặt Trời → ban ngày → nhà em quay ra xa → ban đêm" (`causal_chain`). Thẻ "nhà em quay về phía…" chính là bốn khung sơ đồ của câu q4 (không lấy thẻ Quiz làm thẻ Chơi), nên bảng dùng bốn **ảnh bầu trời thật** trong một vòng; phần "nhà em quay" nằm ở `feedback`. Chuỗi theo thời gian, nên `thinking_tool` là `sequence` (không phải `causal_chain` như Bảng rà).
+> Kiểm trùng Quiz: câu q4 xếp bốn khung sơ đồ (mái nhà vàng trên quả cầu) cùng thứ tự mọc → trưa → lặn → đêm. Chơi là cảnh bé thấy từ mặt đất, câu q4 là cùng chuỗi nhìn từ vũ trụ: bé gặp một ý ở hai góc nhìn. Ghi cho pm (đề xuất ở ticket). Câu q3 (điều nào xảy ra vì Trái Đất quay) không trùng thẻ.
+> Bỏ khay cũ: đèn bàn, đèn pin, quả bóng, quả bưởi, ngôi nhà đồ chơi, đinh ghim, cái đĩa, quạt điện, hộp các-tông. Ý "làm mô hình bằng đèn và quả cầu" còn ở gợi ý câu q1 (đèn pin chiếu quả bóng). **Ảnh gốc chuyển chỗ:** `tray_ball` → thẻ từ `q2_sphere` (từ `sphere` trỏ theo). `tray_box` là "Dùng lại hình", bỏ không ảnh hưởng gốc. Bảy ảnh còn lại thôi dùng (không bài nào khác trỏ tới).
+> Bốn thẻ ảnh chụp, cắt vuông 1:1 (một bảng một kiểu hình). Hai thẻ dùng lại hình câu q5, q6; thẻ đêm dùng lại `explore_far_suns` của bài ba; **một ảnh mới** (`arrange_sunrise`). Không dùng `explore_rise` cho ô mốc: ảnh đó đã ở bốn chỗ và là lựa chọn `q3_sunrise`; không dùng `q3_night` cho thẻ đêm (lựa chọn câu q3).
+> Ô mốc là Mặt Trời mọc, nên hai ảnh bình minh và hoàng hôn trông giống nhau không làm bé lẫn: bé chỉ đặt thẻ hoàng hôn, nhãn nói rõ "Sunset".
 
-### tray
-id: 65cf0861-203f-457c-b232-a52061a997b5
-type: build_tray
+### arrange
+id: 0102547f-d991-43c2-bb46-65ac94a997cb
+type: arrange_board
 version: 1
-prompt.en: Find things to build a day-and-night model
-prompt.vi: Tìm đồ để làm mô hình ngày và đêm
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a light, a sphere and a home marker.
-messages.start.vi: Em tìm một thứ chiếu sáng, một quả cầu và một dấu nhà em nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Spin the sphere by the light. Day, then night!
-messages.balanced.vi: Tuyệt! Em xoay quả cầu cạnh ngọn đèn, sẽ thấy ngày rồi tới đêm.
-messages.has_limited.en: That one is flat, has corners, or gives no light.
-messages.has_limited.vi: Thứ đó dẹt, có góc, hoặc không chiếu sáng.
-messages.missing.tray_light_group.en: You still need something that shines.
-messages.missing.tray_light_group.vi: Em còn thiếu một thứ chiếu sáng.
-messages.missing.tray_ball_group.en: You still need a sphere, like Earth.
-messages.missing.tray_ball_group.vi: Em còn thiếu một quả cầu, như Trái Đất.
-messages.missing.tray_home_group.en: You still need a marker for your home.
-messages.missing.tray_home_group.vi: Em còn thiếu một dấu cho nhà em.
+layout: row
+prompt.en: Follow one spin of Earth, from sunrise.
+prompt.vi: Em lần theo một vòng quay của Trái Đất, từ lúc Mặt Trời mọc.
+fixed: arrange_s1
+messages.start.en: Sunrise is set. Earth keeps turning. What comes next?
+messages.start.vi: Mặt Trời mọc đã đặt sẵn. Trái Đất quay tiếp. Rồi tới lúc nào?
+messages.done.en: Great! One spin of Earth gives a day and a night.
+messages.done.vi: Tuyệt! Một vòng quay của Trái Đất cho ta một ngày và một đêm.
+> `prompt` bảy từ; `start` ba câu, ba, ba và ba từ; `done` mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, bốn nhãn thẻ, ba `feedback`). Không nói giờ, đồng hồ (luật bài 1).
 
-#### group tray_light_group
-label.en: Shines like the Sun
-label.vi: Chiếu sáng như Mặt Trời
-color: vang_hoe
-role: required
+#### slot arrange_s1
+answer: arrange_sunrise
 
-#### group tray_ball_group
-label.en: A sphere, like Earth
-label.vi: Quả cầu, như Trái Đất
-color: cham
-role: required
+#### slot arrange_s2
+answer: arrange_midday
 
-#### group tray_home_group
-label.en: Marks your home
-label.vi: Đánh dấu nhà em
-color: do_son
-role: required
+#### slot arrange_s3
+answer: arrange_sunset
 
-#### group tray_not_model
-label.en: Not for this model
-label.vi: Không hợp mô hình
-color: nau_dat
-role: limit
-> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại, không gọi tên món bẫy. Dòng điều kiện sẽ là "Cần đủ Chiếu sáng như Mặt Trời, Quả cầu, như Trái Đất, Đánh dấu nhà em · Không hợp mô hình".
+#### slot arrange_s4
+answer: arrange_night
 
-#### item tray_lamp
-label.en: Desk lamp, switched on
-label.vi: Đèn bàn đang bật
-group: tray_light_group
-image.brief: [ảnh] Một cái đèn bàn đang bật, ánh sáng vàng ấm, đặt trên bàn trong phòng hơi tối, chụp ngang; không có nhãn hiệu, chữ, người. Từ khoá tìm ảnh (EN): desk lamp switched on dark room
-image.alt.en: A desk lamp shining in a dim room
-image.alt.vi: Đèn bàn sáng trong căn phòng tối
+#### card arrange_night
+label.en: Dark night
+label.vi: Đêm tối
+feedback.en: Home faces away from the Sun. Has it set yet?
+feedback.vi: Nhà em quay lưng với Mặt Trời. Mặt Trời đã lặn chưa?
+image.brief: Dùng lại hình `explore_far_suns` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (cắt vuông 1:1, giữ viền đồi tối ở mép dưới để đọc ra "đêm", không phải "vũ trụ"). Khác `q3_night` (trời vừa tối, xanh thẫm, vài sao đầu tiên): ảnh này tối hẳn, nhiều sao. Từ khoá tìm ảnh (EN): starry night sky hills
+image.alt.en: Countless stars above dark hills
+image.alt.vi: Vô số ngôi sao trên dãy đồi tối
 
-#### item tray_disc
-label.en: Dish
-label.vi: Cái đĩa
-group: tray_not_model
-image.brief: [ảnh] Một cái đĩa sứ trắng trơn, tròn và dẹt, đặt trên bàn, cắt sát quanh đĩa; không có hoa văn, chữ, logo, người. Từ khoá tìm ảnh (EN): plain white plate table
-image.alt.en: A plain white dish
-image.alt.vi: Cái đĩa sứ trắng trơn
-> Designer 23/11 (sau tester lượt 1, C2): không có ảnh đĩa bay trơn hợp lệ (ảnh nào cũng in chữ thương hiệu), nên đổi sang cái đĩa sứ trắng; nhãn, brief, `alt` đổi theo. Vẫn là bẫy "tròn nhưng dẹt"; lời nhắn `has_limited` ("dẹt, có góc, hoặc không chiếu sáng") vẫn đúng. Nhãn EN là "Dish", không dùng "plate" (tester lượt 2): *Bề mặt Trái Đất* bài 5 dùng "plate" nghĩa mảng vỏ Trái Đất. Nhãn VI "Cái đĩa". Chạy lại `tts` EN, VI cho nhãn và `alt`.
+#### card arrange_sunrise
+label.en: Sunrise
+label.vi: Mặt Trời mọc
+image.brief: [ảnh] Mặt Trời vừa nhô lên sau một dãy đồi hay rặng cây (không phải trên biển, để khác `explore_rise`), trời cam đậm, thấy đĩa Mặt Trời nhỏ, không chói trắng cả khung; không người, nhà, chữ. Thẻ vuông 1:1, đĩa Mặt Trời ở giữa khung. Từ khoá tìm ảnh (EN): sunrise over hills sun disc morning
+image.alt.en: The Sun coming up behind the hills
+image.alt.vi: Mặt Trời nhô lên sau dãy đồi
+> Ô mốc, không cần `feedback`.
 
-#### item tray_ball
-label.en: Ball
-label.vi: Quả bóng
-group: tray_ball_group
-image.brief: [ảnh] Một quả bóng cao su đen trơn có gân nổi, nằm trên bãi cỏ, chụp gần; không có chữ, logo, nhãn dán, người. Thẻ `q2_sphere`, từ `sphere` dùng lại. Từ khoá tìm ảnh (EN): black rubber ball grass plain
-image.alt.en: A round black rubber ball
-image.alt.vi: Quả bóng cao su đen tròn
-> Designer 23/11 (sau tester lượt 1, C2): ảnh `w1_ball` của *Bề mặt Trái Đất* có logo chữ, nên #7 dùng ảnh riêng; brief, `alt` đổi theo. Nhãn "Ball" · "Quả bóng" giữ.
+#### card arrange_sunset
+label.en: Sunset
+label.vi: Mặt Trời lặn
+feedback.en: The Sun is low again. Before night, or after?
+feedback.vi: Mặt Trời lại xuống thấp. Trước đêm hay sau đêm?
+image.brief: Dùng lại hình `q6` (cắt vuông 1:1, đĩa Mặt Trời ở giữa khung). Từ khoá tìm ảnh (EN): sunset sun disc horizon orange
+image.alt.en: The Sun going down, orange and low
+image.alt.vi: Mặt Trời lặn, đỏ cam, sát chân trời
 
-#### item tray_toy_house
-label.en: Toy house
-label.vi: Ngôi nhà đồ chơi
-group: tray_home_group
-image.brief: [ảnh] Một ngôi nhà đồ chơi (mô hình nhà búp bê) có mái, cửa sổ, vài cây đồ chơi phía trước, chụp ngang; không có chữ, logo, người. Từ khoá tìm ảnh (EN): toy house dollhouse model
-image.alt.en: A toy house with a roof and windows
-image.alt.vi: Ngôi nhà đồ chơi có mái và cửa sổ
-> Tester lượt 1 mục 8 (23/11): ảnh designer chọn là nhà búp bê khá lớn, không phải nhà "tí hon"; nhãn, brief, `alt` đổi theo ảnh, bỏ chữ "tiny" · "tí hon". Giữ nhóm "Đánh dấu nhà em": ngôi nhà đồ chơi là dấu "nhà em" trên mô hình, như ngôi nhà nhỏ của sơ đồ ô Học. Khoá giữ. Chạy lại `tts` EN, VI cho nhãn.
-
-#### item tray_fan
-label.en: Electric fan
-label.vi: Quạt điện
-group: tray_not_model
-image.brief: [ảnh] Một cái quạt điện đứng một màu, cánh quạt đang quay hơi mờ, đặt trong phòng; không có nhãn hiệu, chữ, người. Từ khoá tìm ảnh (EN): electric fan standing room
-image.alt.en: An electric fan with spinning blades
-image.alt.vi: Quạt điện cánh đang quay
-
-#### item tray_pomelo
-label.en: Pomelo
-label.vi: Quả bưởi
-group: tray_ball_group
-image.brief: [ảnh] Một quả bưởi xanh tròn đặt trên nền trơn, chụp ngang; không có nhãn dán, chữ, tay người. Từ khoá tìm ảnh (EN): pomelo fruit whole round
-image.alt.en: A round green pomelo
-image.alt.vi: Quả bưởi xanh tròn
-
-#### item tray_torch
-label.en: Torch, switched on
-label.vi: Đèn pin đang bật
-group: tray_light_group
-image.brief: [ảnh] Một cái đèn pin đang bật đặt trên bàn hoặc nền trơn, chùm sáng chiếu ra trong phòng tối; không có tay người, nhãn hiệu, chữ. Từ khoá tìm ảnh (EN): flashlight on beam dark
-image.alt.en: A torch shining a beam of light
-image.alt.vi: Đèn pin chiếu một chùm sáng
-
-#### item tray_box
-label.en: Cardboard box
-label.vi: Hộp các-tông
-group: tray_not_model
-image.brief: Dùng lại hình `w1_box` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cardboard box closed brown
-image.alt.en: A square box
-image.alt.vi: Cái hộp vuông
-
-#### item tray_sticker
-label.en: Push pin
-label.vi: Đinh ghim
-group: tray_home_group
-image.brief: [ảnh] Một cái đinh ghim đầu tròn màu đỏ cắm trên tờ giấy, chụp gần, nền trơn; không có chữ, tay người. Từ khoá tìm ảnh (EN): red push pin paper close up
-image.alt.en: A red push pin in paper
-image.alt.vi: Đinh ghim đầu đỏ cắm trên giấy
-> Designer 23/11: không có ảnh hợp lệ miếng dán tròn vàng; đổi nhãn theo ảnh đinh ghim. Vẫn đúng nhóm "Đánh dấu nhà em": cắm đinh ghim lên quả bóng, quả bưởi là đánh dấu chỗ em đứng trên mô hình. Khoá `tray_sticker` giữ để file chọn ảnh không đổi. Chạy lại `tts` EN, VI cho nhãn.
+#### card arrange_midday
+label.en: Bright midday
+label.vi: Giữa trưa chói nắng
+feedback.en: Home faces right at the Sun. Is it high up?
+feedback.vi: Nhà em quay thẳng về phía Mặt Trời. Mặt Trời có lên cao không?
+image.brief: Dùng lại hình `q5` (cắt vuông 1:1, giữ cả đồng lúa và trời xanh). Từ khoá tìm ảnh (EN): rice field midday Vietnam sunny
+image.alt.en: Green rice fields on a sunny day
+image.alt.vi: Cánh đồng lúa xanh ngày nắng
+> Bốn thẻ, ba thẻ bé đặt (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất mười ba ký tự ("Bright midday"), VI dài nhất mười tám ("Giữa trưa chói nắng"); từ EN dài nhất bảy ký tự. `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
+> Ảnh `q6` thành ba chỗ trong bài (câu q6, từ `west`, thẻ này); ảnh `q5` hai chỗ.
 
 ## Quiz
 
@@ -478,7 +419,7 @@ image.alt.vi: Cái hộp vuông
 #### bank q2_sphere
 label.en: sphere
 label.vi: quả cầu
-image.brief: Dùng lại hình `tray_ball`. Từ khoá tìm ảnh (EN): black rubber ball grass plain
+image.brief: [ảnh] Một quả bóng cao su đen trơn có gân nổi, nằm trên bãi cỏ, chụp gần; không có chữ, logo, nhãn dán, người. Từ `sphere` dùng lại. (SK-117 lô 3: ảnh gốc chuyển từ món khay cũ `tray_ball` sang thẻ này, cùng ảnh, cùng bản cắt.) Từ khoá tìm ảnh (EN): black rubber ball grass plain
 image.alt.en: A round black rubber ball
 image.alt.vi: Quả bóng cao su đen tròn
 
@@ -533,7 +474,7 @@ image.alt.vi: Mưa to đang rơi
 correct: true
 label.en: night falling
 label.vi: màn đêm buông xuống
-image.brief: [ảnh] Đồi hoặc cánh đồng lúc trời vừa tối hẳn: bầu trời xanh thẫm, vài ngôi sao đầu tiên, viền đồi đen; không có Mặt Trăng to, không đèn thành phố, không người, không chữ; không thấy dải Ngân Hà rõ nét. Bài hai (hình câu q1), bài ba (hình câu q5), bài bốn (hình câu w1, q4) dùng lại ảnh này. Từ khoá tìm ảnh (EN): night falls hills first stars dusk
+image.brief: [ảnh] Đồi hoặc cánh đồng lúc trời vừa tối hẳn: bầu trời xanh thẫm, vài ngôi sao đầu tiên, viền đồi đen; không có Mặt Trăng to, không đèn thành phố, không người, không chữ; không thấy dải Ngân Hà rõ nét. Bài hai (hình câu q1, thẻ Chơi `tray_night`), bài ba (hình câu q5), bài bốn (hình câu w1, q4) dùng lại ảnh này. Từ khoá tìm ảnh (EN): night falls hills first stars dusk
 image.alt.en: Hills under a dark blue sky
 image.alt.vi: Đồi dưới bầu trời xanh thẫm
 
@@ -543,7 +484,7 @@ feedback.en: Leaves change over months, not in one day.
 feedback.vi: Lá đổi màu qua nhiều tháng, không phải trong một ngày.
 label.en: leaves turning gold
 label.vi: lá chuyển vàng
-image.brief: [ảnh] Hàng cây lá chuyển vàng, đỏ vào mùa thu bên đường hoặc ven rừng, trời trong; không có người, xe, biển hiệu, chữ. Bài hai dùng lại (ô Học `explore_seasons`, kệ Chơi, câu w2, câu q4). Từ khoá tìm ảnh (EN): autumn trees yellow red leaves
+image.brief: [ảnh] Hàng cây lá chuyển vàng, đỏ vào mùa thu bên đường hoặc ven rừng, trời trong; không có người, xe, biển hiệu, chữ. Bài hai dùng lại (ô Học `explore_seasons`, câu w2, câu q4). Từ khoá tìm ảnh (EN): autumn trees yellow red leaves
 image.alt.en: Trees with yellow and red leaves
 image.alt.vi: Hàng cây lá vàng, lá đỏ
 
@@ -658,7 +599,7 @@ term.en: sphere
 term.vi: quả cầu
 example.en: A ball is a sphere, and so is Earth.
 example.vi: Quả bóng là một quả cầu, Trái Đất cũng vậy.
-image.brief: Dùng lại hình `tray_ball`. Từ khoá tìm ảnh (EN): black rubber ball grass plain
+image.brief: Dùng lại hình `q2_sphere`. Từ khoá tìm ảnh (EN): black rubber ball grass plain
 image.alt.en: A round black rubber ball
 image.alt.vi: Quả bóng cao su đen tròn
 
@@ -731,20 +672,21 @@ image.alt.vi: Trái Đất từ vũ trụ, nửa sáng, nửa chìm trong đêm
   - Bộ mảnh chung: nền vũ trụ chàm sẫm có vài chấm sao; cung Mặt Trời vàng hoè ở **mép trái**; Trái Đất nhìn từ trên (biển xanh, mảng đất xanh lá tròn méo không giống châu lục thật nào, dải mây trắng); nửa sáng tô giấy sáng, nửa tối chàm sẫm; mái nhà nhỏ vàng hoè là dấu "chỗ em đứng".
   - Vị trí mái nhà theo chiều quay thật (nhìn từ trên cực Bắc, Mặt Trời bên trái): Mặt Trời mọc ở mép trên, giữa trưa ở giữa mép trái, Mặt Trời lặn ở mép dưới, nửa đêm ở giữa mép phải.
   - Không mũi tên, không chữ, không số, không trục, không cực, không bản đồ, không bờ biển, không mặt người lên Mặt Trời. Ô nào thấy không đọc được nếu thiếu mũi tên thì ghi lệch vào ticket, không tự thêm.
-- **Ảnh mới cần tìm (mười ba):** ô Học `explore_rise` (bình minh), `explore_seems` (cảnh ngoài cửa sổ tàu); kệ Chơi: đèn bàn đang bật, cái đĩa sứ trắng, ngôi nhà đồ chơi, quạt điện, quả bưởi, đèn pin đang bật, đinh ghim; thẻ q2: cúc áo; câu q3: đồi lúc trời vừa tối (`q3_night`), hàng cây mùa thu (`q3_autumn`); câu q5: cánh đồng lúa giữa trưa; câu q6: Mặt Trời lặn; từ `spin`: con quay gỗ; thẻ `earth_from_space_card`. (Mười sáu ảnh nếu đếm cả ba ảnh câu q5, q6 và thẻ.)
+- **Chơi (SK-117 lô 3):** bảng `row` bốn thẻ ảnh chụp cắt vuông 1:1. Một ảnh mới: ô mốc `arrange_sunrise` (Mặt Trời mọc sau dãy đồi, khác `explore_rise` trên biển). Ba thẻ cắt vuông từ ảnh có sẵn: `arrange_midday` (từ `q5`), `arrange_sunset` (từ `q6`), `arrange_night` (từ `explore_far_suns` bài ba, trời đêm đầy sao, khác `q3_night`). Không chữ, không người nhìn Mặt Trời.
+- **Ảnh mới cần tìm:** ô Học `explore_rise` (bình minh), `explore_seems` (cảnh ngoài cửa sổ tàu); bảng Chơi: `arrange_sunrise`; thẻ q2: quả bóng cao su (`q2_sphere`, ảnh gốc cũ của món khay `tray_ball`), cúc áo; câu q3: đồi lúc trời vừa tối (`q3_night`), hàng cây mùa thu (`q3_autumn`); câu q5: cánh đồng lúa giữa trưa; câu q6: Mặt Trời lặn; từ `spin`: con quay gỗ; thẻ `earth_from_space_card`. Ảnh kệ Chơi cũ (đèn bàn, cái đĩa, ngôi nhà đồ chơi, quạt điện, quả bưởi, đèn pin, đinh ghim) thôi dùng từ SK-117 lô 3.
 - **Ảnh Trái Đất:** dùng lại `surface` của *Bề mặt Trái Đất* bài 1 (đã kiểm không thấy vùng Đông Nam Á). Ảnh thẻ thưởng (Trái Đất nửa sáng nửa tối) quay về châu Mỹ, Đại Tây Dương, không thấy Đông Nam Á kể cả ở mép.
-- **Bình minh và hoàng hôn:** `explore_rise` (Mặt Trời mọc) và `q6` (Mặt Trời lặn) không đứng chung một câu hay một kệ; một ảnh trên biển thì ảnh kia trên đồng bằng để khác nhau rõ.
+- **Bình minh và hoàng hôn:** `explore_rise` (Mặt Trời mọc) và `q6` (Mặt Trời lặn) không đứng chung một câu hay một kệ; một ảnh trên biển thì ảnh kia trên đồng bằng để khác nhau rõ. Riêng bảng Chơi có cả mọc (`arrange_sunrise`, sau dãy đồi) và lặn (`arrange_sunset`): mọc là ô mốc có nhãn, bé không phải đoán ảnh.
 - **Không có người nhìn thẳng vào Mặt Trời** trong mọi ảnh; không chụp Mặt Trời chói trắng cả khung.
-- **Dùng lại từ bài khác:** *Bề mặt Trái Đất* bài 1 `surface`, `model`, `w1_box` (`explore_globe`, `w1_ball` đã thay bằng ảnh riêng không chữ của #7, designer 23/11); *Núi lửa* `q1_rain`; *Đá và đất* bài 14 `explore_two_parts`.
-- **Dùng lại trong bài:** `explore_rise` (câu w3, lựa chọn `q3_sunrise`, từ `east`), `q1` (hình câu q4), `q6` (từ `west`), `tray_ball` (thẻ `q2_sphere`, từ `sphere`), `w1_box` (lựa chọn `w2_box`, món kệ `tray_box`, thẻ `q2_box`), `surface` (hình câu w2, q2, q3, ô `explore_ball`, từ `space`).
-- **Bài sau dùng lại ảnh của bài này:** `explore_rise` (bài 2, 3), `q6` (bài 3), `q3_night` (bài 2, 3, 4), `q3_autumn` (bài 2), `explore_spin` (bài 2 câu w1).
-- **Màu:** Học: Mọc và lặn `vang_hoe`, Quả cầu `cham`, Tự quay `do_son`, Hai nửa `gi_dong`, Như đang đi `nau_dat`. Chơi: Chiếu sáng như Mặt Trời `vang_hoe`, Quả cầu như Trái Đất `cham`, Đánh dấu nhà em `do_son`, nhóm `limit` `nau_dat`.
+- **Dùng lại từ bài khác:** bài ba `explore_far_suns` (thẻ Chơi `arrange_night`, SK-117 lô 3); *Bề mặt Trái Đất* bài 1 `surface`, `model`, `w1_box` (`explore_globe`, `w1_ball` đã thay bằng ảnh riêng không chữ của #7, designer 23/11); *Núi lửa* `q1_rain`; *Đá và đất* bài 14 `explore_two_parts`.
+- **Dùng lại trong bài:** `explore_rise` (câu w3, lựa chọn `q3_sunrise`, từ `east`), `q1` (hình câu q4), `q6` (từ `west`, thẻ Chơi `arrange_sunset`; ba chỗ), `q5` (thẻ Chơi `arrange_midday`), `q2_sphere` (từ `sphere`), `w1_box` (lựa chọn `w2_box`, thẻ `q2_box`), `surface` (hình câu w2, q2, q3, ô `explore_ball`, từ `space`).
+- **Bài sau dùng lại ảnh của bài này:** `explore_rise` (bài 2), `q6` (bài 3), `q3_night` (bài 2 hình câu q1 và thẻ Chơi, bài 3, 4), `q3_autumn` (bài 2), `explore_spin` (bài 2 câu w1, ảnh giỏ Chơi).
+- **Màu:** Học: Mọc và lặn `vang_hoe`, Quả cầu `cham`, Tự quay `do_son`, Hai nửa `gi_dong`, Như đang đi `nau_dat`. Chơi: bảng `row` không có màu nhóm (màu khung theo design tokens của bảng).
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: sphere, space, spin).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi (SK-117 lô 3): `arrange_board` (`arrange`), `layout: row`, bốn ô, `fixed: arrange_s1`, ba thẻ bé đặt, không nhãn mũi tên. Dòng `id:` để trống (chạy `ids`); `id` khay cũ `65cf0861-203f-457c-b232-a52061a997b5` thôi dùng.
   - Khởi động: `true_false` (w1 Đúng, w3 Sai), `single_choice` (w2). DOK 1. w1 `recall_from.lesson` trỏ `da-va-dat/xuong-toi-loi-trai-dat`, w2 trỏ `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (cả hai đã có id); w3 `prior_knowledge`.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q5 Sai; q6 Sai, `speaker: na`, `misconception: sun_moves_around_earth`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: he-mat-troi` → `topic_id`; `misconception: sun_moves_around_earth` → `misconception_id` (key mới ở `_topic.md`, chạy `ids` cho `_topic.md` trước). Bài hai trỏ bài này ở câu w1.
@@ -753,11 +695,9 @@ image.alt.vi: Trái Đất từ vũ trụ, nửa sáng, nửa chìm trong đêm
   - Lựa chọn: "Yes, everywhere" · "Có, ở mọi nơi"; "No, some places have night" · "Không, có nơi đang là đêm"; "I am not sure" · "Em chưa chắc".
   - Chưa có schema thì câu q5 kiểm đúng ý này sau bài học; bài tám hỏi lại ở Khởi động bằng một câu thường.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Đèn bàn đang bật, Quả bóng, Ngôi nhà đồ chơi → đạt;
-  - chạm Cái đĩa → `has_limited`;
-  - chạm Đèn bàn đang bật, Đèn pin đang bật, Quả bưởi (thiếu dấu nhà) → `missing.tray_home_group`; chạm Đinh ghim → `full`; bỏ Đèn pin, đặt Đinh ghim → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Chiếu sáng như Mặt Trời, Quả cầu, như Trái Đất, Đánh dấu nhà em · Không hợp mô hình".
+  - ô một đã có "Sunrise"; đặt Bright midday, Sunset, Dark night vào ô hai, ba, bốn → `done`;
+  - đặt Dark night vào ô hai → thẻ bật lại, hiện `feedback` của Dark night.
 - **Số từ EN trên một màn:** Học khoảng ba mươi sáu từ (mục tiêu chín, hướng dẫn ba, năm nhãn chín, câu dài nhất mười, ô Từ mới năm), hơi quá ba mươi như #5 bài 2 (năm ô). Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai), q4 (câu hỏi tám, bốn nhãn mười bốn, gợi ý chín).
-- **Từ EN có thể ngoài Starters/Movers:** sphere, space, spin, globe, model, surface, horizon (chỉ ở `alt`), inner core, torch, pomelo, sticker, flying disc, button, lunchtime, midday, the Americas, Australia, Europe.
-- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "nước Úc", "châu Mỹ", "con cù" (chỉ ở brief), câu giải thích q4 có dấu hai chấm. Nghe thử EN "sphere", "pomelo", "torch".
+- **Từ EN có thể ngoài Starters/Movers:** sphere, space, spin, globe, model, surface, horizon (chỉ ở `alt`), inner core, torch, button, lunchtime, midday, the Americas, Australia, Europe.
+- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "nước Úc", "châu Mỹ", "con cù" (chỉ ở brief), câu giải thích q4 có dấu hai chấm. Nghe thử EN "sphere", "torch".
 - **Bộ thẻ:** `set: solar_system` (bộ mới); ios-dev thêm khoá `collectible.set.solar_system` (SK-065 mục I).

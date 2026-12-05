@@ -99,14 +99,55 @@
       },
       "note": "Hố Meteor Crater (bang A-ri-dô-na) chụp từ máy bay (USGS/D. Roddy, PD). Cắt sát lòng hố và vành, bỏ phần lớn đồng bằng và núi xa; không thấy toà nhà, bãi xe ở mép."
     },
-    "tray.tray_comet": {
-      "same_as": "learn.explore.explore_comet"
+    "arrange.tray_meteorite": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miller_Range,_Antarctica_-_Meteorite_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Miller_Range%2C_Antarctica_-_Meteorite_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Miller Range, Antarctica - Meteorite (1)",
+      "author": "NASA/Cindy Evans",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Miller_Range,_Antarctica_-_Meteorite_(1).jpg",
+      "crop": {
+        "left": 0.3,
+        "top": 0.565,
+        "width": 0.29,
+        "height": 0.435
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông từ ảnh explore_meteorite: hòn thiên thạch sẫm nằm trên băng giữa khung, bỏ găng tay, thẻ số và thước đo ở trên (mép trên hòn đá chạm khung). fetch tải bản Commons lớn nên thẻ đủ 1024 px."
     },
-    "tray.tray_lightning": {
-      "same_as": "explore_lightning",
-      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
+    "arrange.arrange_space_rock": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:433eros.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/433eros.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "433eros",
+      "author": "NASA/NEAR Project (JHU/APL).",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:433eros.jpg",
+      "crop": {
+        "left": 0.115,
+        "top": 0,
+        "width": 0.675,
+        "height": 1
+      },
+      "note": "SK-117 lô 3 (designer 05/12): ô mốc đầu: tiểu hành tinh Eros chụp bởi tàu NEAR Shoemaker ngày 14/02/2001 (NASA/JHU APL, PD NASA), khối đá xám dài lồi lõm có hố, nửa trong bóng, trên nền đen. Khác q4_space (Bennu, dáng con quay). Cắt vuông hết chiều cao ảnh gốc 1024×691 để giữ trọn khối đá và đủ 691 px."
     },
-    "tray.tray_fireball": {
+    "arrange.arrange_our_air": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ISS-51_Moon,_Earth's_limb_and_the_thin_blue_atmosphere.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/ISS-51_Moon%2C_Earth%27s_limb_and_the_thin_blue_atmosphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "ISS-51 Moon, Earth's limb and the thin blue atmosphere",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:ISS-51_Moon,_Earth%27s_limb_and_the_thin_blue_atmosphere.jpg",
+      "crop": {
+        "left": 0.55,
+        "top": 0.21,
+        "width": 0.4,
+        "height": 0.6
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ \"Lao vào không khí\": ảnh phi hành đoàn Expedition 51 (NASA, PD, 08/05/2017) trên Thái Bình Dương: mặt biển và mây trắng xanh, phía trên là lớp không khí mỏng xanh lam, rồi vũ trụ đen. Chỉ có biển và mây, không thấy đất liền nào (không vướng luật bản đồ). Cắt vuông nửa phải, bỏ Mặt Trăng ở giữa phía trên ảnh gốc; không có phần trạm, chữ, khung ngày giờ. Không dùng ảnh Top of Atmosphere: chụp trên Biển Đông."
+    },
+    "arrange.tray_fireball": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Zdar_nad_Sazavou_fireball_(fireball_zdar-cc).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Zdar_nad_Sazavou_fireball_%28fireball_zdar-cc%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -114,53 +155,29 @@
       "author": "Astronomical Institute of the Czech Academy of Sciences.",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Sao băng rất sáng, vệt dày loé trắng xanh trên trời chạng vạng, mép dưới có cây in tối (Astronomical Institute of the Czech Academy of Sciences, CC BY 4.0); ảnh mắt cá nên chân trời cong."
-    },
-    "tray.tray_meteorite": {
-      "same_as": "learn.explore.explore_meteorite"
-    },
-    "tray.tray_fireworks": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Sevierville,_Tennessee_on_4th_of_July_-_1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Fireworks_in_Sevierville%2C_Tennessee_on_4th_of_July_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Fireworks in Sevierville, Tennessee on 4th of July - 1",
-      "author": "Roc0ast3r",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Chép mục Explorer bau-troi-ngay-va-dem/cac-vi-sao tray.tray_fireworks (same_as không sang nhóm tuổi khác). SK-061 (designer 19/11): pháo hoa vàng và xanh nở trên trời đêm; không người."
-    },
-    "tray.tray_comet_two": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_Phot-mar14-hbs-2.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Comet_Hale-Bopp_Phot-mar14-hbs-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Comet Hale-Bopp Phot-mar14-hbs-2",
-      "author": "ESO/E. Slawik",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0,
-        "top": 0.15,
-        "width": 1,
-        "height": 0.79
+        "left": 0.31,
+        "top": 0,
+        "width": 0.605,
+        "height": 1
       },
-      "note": "Sao chổi Hale-Bopp 1997 có hai đuôi (đuôi xanh lam thẳng, đuôi trắng cong) trên nền sao (ESO/E. Slawik, CC BY 4.0). Lệch brief: không có rặng cây in đen ở mép dưới (chỉ trời sao)."
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông từ ảnh gốc q5.q5_fireball (khoá thẻ giữ tên món khay cũ): vệt sao băng sáng rực trọn trong khung, rặng cây tối ở mép."
     },
-    "tray.tray_pebble": {
-      "same_as": "w1_stone",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
-    },
-    "tray.tray_iron_meteorite": {
+    "arrange.arrange_crater": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Henbury_meteorite.png",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Henbury_meteorite.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Henbury meteorite",
-      "author": "Steve Jurvetson",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Thiên thạch sắt Henbury, mặt nhiều vết lõm, nền đen trơn (Steve Jurvetson, CC BY 2.0). Lệch brief: màu nâu gỉ cam hơn 'nâu sẫm', nền đen thay vì nền sáng."
-    },
-    "tray.tray_meteor": {
-      "same_as": "learn.explore.explore_shooting_star"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tenoumer_Krater.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Tenoumer_Krater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tenoumer Krater",
+      "author": "Michael Dennig",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tenoumer_Krater.jpg",
+      "crop": {
+        "left": 0.218,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-117 lô 3 (designer 05/12): ô mốc cuối: hố thiên thạch Tenoumer (Mauritania) chụp từ máy bay lúc nắng sớm (Michael Dennig, PD-self): lòng hố tròn và vành nhô cao trên sa mạc; không người, nhà, đường, chữ. Khác Meteor Crater của explore_crater. Ảnh gốc chỉ cao 1125 px nên khung vuông giữ trọn lòng hố, mép ngoài vành trái phải chạm khung. Không chọn Wolfe Creek (ảnh có biển báo chữ) và Pingualuit (ảnh của người ngoài NASA, giấy phép chưa chắc)."
     },
     "q1": {
       "same_as": "explore_far_suns",
@@ -188,7 +205,14 @@
       "lesson": "he-mat-troi/cac-hanh-tinh-da"
     },
     "q2.q2_meteorite": {
-      "same_as": "tray.tray_iron_meteorite"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Henbury_meteorite.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Henbury_meteorite.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Henbury meteorite",
+      "author": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Thiên thạch sắt Henbury, mặt nhiều vết lõm, nền đen trơn (Steve Jurvetson, CC BY 2.0). Lệch brief: màu nâu gỉ cam hơn 'nâu sẫm', nền đen thay vì nền sáng. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_iron_meteorite sang q2.q2_meteorite (cùng ảnh)."
     },
     "q3": {
       "same_as": "soil",
@@ -237,14 +261,34 @@
       "note": "Chép mục Explorer bau-troi-ngay-va-dem/cac-vi-sao learn.explore.explore_starry (same_as không sang nhóm tuổi khác). SK-061 (designer 19/11): bầu trời đầy sao trên đồng cỏ có rặng thông in đen (ảnh NPS, Public domain); không người, không đèn."
     },
     "q5.q5_comet": {
-      "same_as": "tray.tray_comet_two"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_Phot-mar14-hbs-2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Comet_Hale-Bopp_Phot-mar14-hbs-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Comet Hale-Bopp Phot-mar14-hbs-2",
+      "author": "ESO/E. Slawik",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.79
+      },
+      "note": "Sao chổi Hale-Bopp 1997 có hai đuôi (đuôi xanh lam thẳng, đuôi trắng cong) trên nền sao (ESO/E. Slawik, CC BY 4.0). Lệch brief: không có rặng cây in đen ở mép dưới (chỉ trời sao). SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_comet_two sang q5.q5_comet (cùng ảnh)."
     },
     "q5.q5_venus": {
       "same_as": "q6",
       "lesson": "he-mat-troi/cac-hanh-tinh-da"
     },
     "q5.q5_fireball": {
-      "same_as": "tray.tray_fireball"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zdar_nad_Sazavou_fireball_(fireball_zdar-cc).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Zdar_nad_Sazavou_fireball_%28fireball_zdar-cc%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Zdar nad Sazavou fireball (fireball zdar-cc)",
+      "author": "Astronomical Institute of the Czech Academy of Sciences.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Sao băng rất sáng, vệt dày loé trắng xanh trên trời chạng vạng, mép dưới có cây in tối (Astronomical Institute of the Czech Academy of Sciences, CC BY 4.0); ảnh mắt cá nên chân trời cong. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_fireball sang q5.q5_fireball (cùng ảnh, không crop); thẻ Chơi arrange.tray_fireball là bản cắt vuông riêng."
     },
     "q6": {
       "same_as": "learn.explore.explore_shooting_star"
@@ -256,13 +300,13 @@
       "same_as": "learn.explore.explore_shooting_star"
     },
     "vocab.meteorite": {
-      "same_as": "tray.tray_iron_meteorite"
+      "same_as": "q2.q2_meteorite"
     },
     "vocab.tail": {
-      "same_as": "tray.tray_comet_two"
+      "same_as": "q5.q5_comet"
     },
     "vocab.meteor_shower": {
-      "same_as": "tray.tray_fireball"
+      "same_as": "q5.q5_fireball"
     },
     "reward.comet_card": {
       "source": "Wikimedia Commons",

@@ -335,7 +335,7 @@ image.alt.vi: Những giọt nước lấp lánh trên mạng nhện
 ## Quiz
 
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, **hai** đáp án đúng), `true_false` (q5 Đúng, q6 Sai lời Na). Toàn ảnh chụp.
-> Ảnh hiện trong lượt không lặp: w1 `explore_dark`, w2 bốn hình giấy cắt, w3 `explore_sunlit`; q1 `tray_cloud_sun` và ba ảnh; q2 bốn ảnh; q3 năm ảnh mới; q4 bốn ảnh; q5 `explore_glow`; q6 `tray_snow`.
+> Ảnh hiện trong lượt không lặp: w1 `explore_dark`, w2 bốn hình giấy cắt, w3 `explore_sunlit`; q1 `q1_cloud` (bài *Nhật thực*) và ba ảnh; q2 bốn ảnh; q3 năm ảnh mới; q4 bốn ảnh; q5 `explore_glow`; q6 `tray_snow`.
 
 ### q1
 id: f41237b4-74ab-46dd-aede-702dab18fc3b
@@ -344,7 +344,7 @@ version: 1
 dok: 1
 prompt.en: Which one makes its own light?
 prompt.vi: Thứ nào tự phát ra ánh sáng?
-image.brief: Dùng lại hình `tray_cloud_sun` ở bài `he-mat-troi/nhat-thuc-va-nguyet-thuc`. Từ khoá tìm ảnh (EN): thick cloud sunlight edge silver lining
+image.brief: Dùng lại hình `q1_cloud` ở bài `he-mat-troi/nhat-thuc-va-nguyet-thuc`. Từ khoá tìm ảnh (EN): thick cloud sunlight edge silver lining
 image.alt.en: A thick cloud with sunlight around its edge
 image.alt.vi: Đám mây dày, nắng toả quanh mép mây
 hint.en: Which one would shine on a dark night?
@@ -651,7 +651,7 @@ image.alt.vi: Những đốm sáng xanh nhỏ phủ kín trần hang
 
 - **Hình giấy cắt:** không có hình mới; w2 mượn bốn hình giấy cắt của *Thí nghiệm: cây thiếu một thứ thì sao?*.
 - **Ảnh mới cần tìm (mười bốn):** ô Học `explore_sun` (Mặt Trời lặn mờ trên biển), `explore_lightning`, `explore_living` (đom đóm phơi sáng), `explore_bounced` (nắng lấp lánh trên biển); thẻ Chơi `tray_firefly`, `tray_lava`, `tray_storm`, `tray_beetle`, `tray_snow`; hình câu q3 (rừng tối); lựa chọn `q3_mushroom`, `q3_shell`, `q3_waves`, `q3_ice`, `q4_rainbow`; thẻ `glowworm_card`.
-- **Ảnh mượn:** `explore_dark`, `arrange_starry` (bài 1); bốn hình giấy cắt *Thí nghiệm: cây thiếu một thứ*; `explore_sunlit` (*Mặt Trăng tròn khuyết*); `tray_cloud_sun` (*Nhật thực*); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `tray_still_lake` (*Không khí ở quanh ta*); `w1_stone` (*Vì sao ta phải thở*); `q1_leaves` (*Rễ hút nước*); `tray_sunlight` (*Lá làm thức ăn cho cây*); `explore_glow` (*Biển sâu tối tăm*); `explore_dew` (*Sương, mây và giọt nước*).
+- **Ảnh mượn:** `explore_dark`, `arrange_starry` (bài 1); bốn hình giấy cắt *Thí nghiệm: cây thiếu một thứ*; `explore_sunlit` (*Mặt Trăng tròn khuyết*); `q1_cloud` (*Nhật thực*; SK-117 lô 3, khoá cũ `tray_cloud_sun`); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `tray_still_lake` (*Không khí ở quanh ta*); `w1_stone` (*Vì sao ta phải thở*); `q1_leaves` (*Rễ hút nước*); `tray_sunlight` (*Lá làm thức ăn cho cây*); `explore_glow` (*Biển sâu tối tăm*); `explore_dew` (*Sương, mây và giọt nước*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_sun` ba (ô Học, giỏ, từ); `explore_bounced` ba (ô Học, giỏ, từ); `explore_living` hai (ô Học, thẻ `q2_source`); `explore_lightning` hai; `tray_firefly` hai (thẻ Chơi, lựa chọn q4); `tray_storm` hai (thẻ Chơi, hình câu q2 ẩn); `tray_snow` hai; `tray_lava` hai; `q3_waves` hai.
 - **Ảnh khó:** đom đóm ảnh thật hợp giấy phép (nhiều ảnh phơi sáng ở Commons, tránh ảnh ghép); nấm phát sáng (Mycena, Panellus; chọn ảnh không chỉnh màu quá đà); sóng phát sáng (nhiều ảnh Maldives, California). Hang ấu trùng phát sáng: ưu tiên ảnh Commons hay của cơ quan bảo tồn.
 - **An toàn:** ảnh Mặt Trời chỉ lúc lặn, mờ qua mây; không ảnh người nhìn Mặt Trời; không lửa trại, không nến.

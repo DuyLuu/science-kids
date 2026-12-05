@@ -5,11 +5,11 @@
       "lesson": "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien"
     },
     "w2": {
-      "same_as": "tray_total_solar",
+      "same_as": "q1",
       "lesson": "he-mat-troi/nhat-thuc-va-nguyet-thuc"
     },
     "w2.w2_cloud": {
-      "same_as": "tray_cloud_sun",
+      "same_as": "q1.q1_cloud",
       "lesson": "he-mat-troi/nhat-thuc-va-nguyet-thuc"
     },
     "w2.w2_moon": {

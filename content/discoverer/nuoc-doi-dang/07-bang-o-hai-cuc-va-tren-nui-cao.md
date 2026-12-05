@@ -284,7 +284,7 @@ label.en: Fresh snow falls
 label.vi: Tuyết mới rơi
 feedback.en: Snow falls from cold clouds. What comes just before?
 feedback.vi: Tuyết rơi từ mây lạnh. Ngay trước đó là gì?
-image.brief: Dùng lại hình `tray_snow` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
+image.brief: Dùng lại hình `q4_winter` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
 image.alt.en: Snowy hills in winter
 image.alt.vi: Đồi núi phủ tuyết mùa đông
 
@@ -630,7 +630,7 @@ term.en: snow
 term.vi: tuyết
 example.en: Snow piles up on high mountains.
 example.vi: Tuyết dồn thành lớp trên núi cao.
-image.brief: Dùng lại hình `tray_snow` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
+image.brief: Dùng lại hình `q4_winter` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
 image.alt.en: Snowy hills in winter
 image.alt.vi: Đồi núi phủ tuyết mùa đông
 > Ticket gợi ý `snow` là từ `extra` của cả bài 3 và bài 7. Nếu bài 3 đã dùng `snow`, phiên chính giữ ở cả hai bài (cùng từ, khác câu ví dụ) hoặc đổi từ này thành `frozen`; báo lại trong ticket.
@@ -658,7 +658,7 @@ image.alt.vi: Tảng băng trôi khổng lồ trắng xanh trên biển lặng
 - **Ảnh mới cần tìm (bốn):** ô Học `explore_all_year` (mùa hè trên núi cao còn băng), `explore_glacier` (sông băng thung lũng, ứng viên La Perouse), `explore_melting_faster` (suối chảy ra từ chân sông băng, ảnh trung tính, không "trước và sau"); thẻ thưởng `iceberg_card` (tảng băng trôi lớn).
 - **Bảng Chơi `row` sáu ô (SK-117 lô 2):** sáu thẻ ảnh chụp, cắt vuông 1:1, không ảnh mới: `arrange_icy_peak` (từ `tray_snow` đỉnh Pumori của *Nguồn sáng trong tự nhiên*, cắt bỏ người leo núi; ô mốc), `arrange_meltwater` (từ `explore_melting_faster`), `arrange_river_sea` (từ `explore_water` của *Đất và nước trên Trái Đất*), `arrange_sun_sea` (từ `tray_sunny_sea` của *Mùa mưa bão*), `tray_peak_cloud` (ảnh gốc Ergaki chuyển từ kệ bài 6; cắt sát một đỉnh để đọc được ở cỡ thẻ), `arrange_new_snow` (từ `tray_snow` của *Trái Đất quay quanh Mặt Trời*). Từ `pole` nhận ảnh gốc ba chú chim cánh cụt (trước là món kệ `tray_penguins`).
 - **Dùng lại trong chủ đề** (key theo `_topic.md` mục "Hình dùng chung"): bài 1 `tray_sand` (câu w2), `q3_ice` (hình câu q6); bài 3 `tray_frozen_puddle` (câu w3); bài 6 `tray_dew_grass` (câu w1), `explore_fog` (lựa chọn `q3_fog`).
-- **Dùng lại từ chủ đề khác:** *Các châu lục và đại dương* `explore_more_oceans` (designer vòng 2, 24/11: `explore_frozen`, từ `pole` là ảnh riêng); *Vỏ Trái Đất* `tray_himalaya`, `tray_iceberg`, `tray_deep_ocean`; *Núi lửa* `q1_ice` (`q3_rain` nay là ảnh riêng giọt mưa xuống vũng nước, designer vòng 2); *Đại dương* bài 3 `q3_waterfall` (trước SK-117 khoá `tray_waterfall`); *Bãi biển, đảo và vịnh* (Explorer) `explore_sandy`; *Trái Đất rất lâu về trước* `q2_rice`; *Trái Đất quay quanh Mặt Trời* `tray_snow`; *Nguồn sáng trong tự nhiên* `tray_snow` (đỉnh Pumori, thẻ ô mốc); *Đất và nước trên Trái Đất* `explore_water`; *Mùa mưa bão* `tray_sunny_sea`. SK-117 lô 2 bỏ món kệ dùng lại `q3_ice` (*Biển và đại dương*), `tray_desert`.
+- **Dùng lại từ chủ đề khác:** *Các châu lục và đại dương* `explore_more_oceans` (designer vòng 2, 24/11: `explore_frozen`, từ `pole` là ảnh riêng); *Vỏ Trái Đất* `tray_himalaya`, `tray_iceberg`, `tray_deep_ocean`; *Núi lửa* `q1_ice` (`q3_rain` nay là ảnh riêng giọt mưa xuống vũng nước, designer vòng 2); *Đại dương* bài 3 `q3_waterfall` (trước SK-117 khoá `tray_waterfall`); *Bãi biển, đảo và vịnh* (Explorer) `explore_sandy`; *Trái Đất rất lâu về trước* `q2_rice`; *Trái Đất quay quanh Mặt Trời* `q4_winter` (trước SK-117 lô 3 là `tray_snow`); *Nguồn sáng trong tự nhiên* `tray_snow` (đỉnh Pumori, thẻ ô mốc); *Đất và nước trên Trái Đất* `explore_water`; *Mùa mưa bão* `tray_sunny_sea`. SK-117 lô 2 bỏ món kệ dùng lại `q3_ice` (*Biển và đại dương*), `tray_desert`.
 - **Dùng lại trong bài (không ảnh nào quá ba chỗ):** ảnh ba chú chim cánh cụt (từ `pole`, một); `explore_all_year` (ô Học, một); ảnh Pumori (thẻ ô mốc, một); `explore_glacier` (ô Học, thẻ `q2_glacier`, từ `glacier`); `explore_iceberg` (ô Học, hình câu q5); `explore_melting_faster` (ô Học, hình câu q3, thẻ Chơi `arrange_meltwater`: ba); `tray_himalaya` (lựa chọn `q1_peaks`, hình câu q2); `tray_iceberg` (thẻ `q2_iceberg`, từ `iceberg`); `explore_more_oceans` (lựa chọn `q3_iceberg`, từ `float`); `q2_rice` (lựa chọn `q1_rice`); `tray_snow` (thẻ Chơi, từ `snow`). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác; không thẻ Chơi nào là lựa chọn hay thẻ Quiz.
 - **Không dùng:** gấu Bắc Cực gầy, đứng trên mảnh băng vụn; ảnh "băng tan vì khí hậu" có ý xấu, ảnh so sánh "trước và sau", cột mốc ghi năm; người leo băng, trượt tuyết; tàu phá băng, thuyền du lịch; bản đồ, quả địa cầu, ảnh vệ tinh (nhất là thấy vùng Đông Nam Á).
 - **Màu:** Học: Nước đóng băng `cham`, Băng quanh năm `gi_dong`, Sông băng `nau_dat`, Tảng băng trôi `vang_hoe`, Tan nhanh hơn `do_son`. Chơi: hàng `row` không màu nhóm.

@@ -84,10 +84,10 @@
         "file": "content/images/composed/he-mat-troi/cac-hanh-tinh-khong-lo.learn.explore.explore_no_ground.jpg",
         "parts": [
           {
-            "same_as": "tray.tray_uranus"
+            "same_as": "arrange.tray_uranus"
           },
           {
-            "same_as": "tray.tray_neptune"
+            "same_as": "arrange.tray_neptune"
           }
         ]
       },
@@ -104,14 +104,39 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
       "note": "New Horizons (NASA/JHUAPL/SwRI, nhóm sứ mệnh xử lý màu), màu gần tự nhiên, vùng trái tim sáng, không Charon, PD. Cắt 1,19:1."
     },
-    "tray.tray_jupiter": {
-      "same_as": "tray_jupiter",
-      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    "arrange.tray_jupiter": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jupiter_by_Cassini-Huygens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jupiter by Cassini-Huygens",
+      "author": "NASA/JPL/University of Arizona",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "crop": {
+        "left": 0.03,
+        "top": 0,
+        "width": 0.94,
+        "height": 1
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ trục vuông, chép mục cac-hanh-tinh-da tray.tray_jupiter (cùng ảnh Cassini PIA02873) với crop gần vuông như Scientist trong-luc-giu-cac-hanh-tinh q3.q3_jupiter: quả cầu gần kín khung (ảnh gốc đã sát mép), mép trái phải cắt rất ít."
     },
-    "tray.tray_pluto": {
-      "same_as": "learn.explore.explore_pluto"
+    "arrange.tray_saturn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saturn_PIA06077.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Saturn_PIA06077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Saturn PIA06077",
+      "author": "NASA / JPL / Space Science Institute",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Saturn_PIA06077.jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ trục vuông từ ảnh explore_saturn (crop như Scientist q3.q3_saturn): thân hành tinh giữa khung, vành đai chạm hai mép. Giỏ \"Không là hành tinh đá\" bài 5 dùng lại bản vuông này."
     },
-    "tray.tray_uranus": {
+    "arrange.tray_uranus": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Uranus2.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -119,20 +144,9 @@
       "author": "NASA/JPL-Caltech",
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Uranus2.jpg",
-      "note": "Voyager 2 (NASA/JPL-Caltech, PIA18182), xanh lơ nhạt, mặt nhẵn, PD. Không crop (không dùng ở thẻ 5:2); cùng cỡ quả cầu trong khung với tray_neptune."
+      "note": "Voyager 2 (NASA/JPL-Caltech, PIA18182), xanh lơ nhạt, mặt nhẵn, PD. Không crop (không dùng ở thẻ 5:2); cùng cỡ quả cầu trong khung với tray_neptune. SK-117 lô 3: khoá đổi tray.tray_uranus → arrange.tray_uranus (thẻ trục, đã vuông, quả cầu trọn giữa khung)."
     },
-    "tray.tray_mars": {
-      "same_as": "explore_mars",
-      "lesson": "he-mat-troi/cac-hanh-tinh-da"
-    },
-    "tray.tray_saturn": {
-      "same_as": "learn.explore.explore_saturn"
-    },
-    "tray.tray_earth": {
-      "same_as": "tray.tray_earth",
-      "lesson": "he-mat-troi/cac-hanh-tinh-da"
-    },
-    "tray.tray_neptune": {
+    "arrange.tray_neptune": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -140,7 +154,7 @@
       "author": "NASA",
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
-      "note": "Voyager 2 (NASA/JPL), bản màu tăng cường xanh thẫm có Vết Tối Lớn và mây trắng, PD. Chọn bản này (không chọn bản xử lý lại gần màu thật) để khác rõ Sao Thiên Vương ở ô kệ nhỏ; ghi chú khoa học: màu thật nhạt hơn."
+      "note": "Voyager 2 (NASA/JPL), bản màu tăng cường xanh thẫm có Vết Tối Lớn và mây trắng, PD. Chọn bản này (không chọn bản xử lý lại gần màu thật) để khác rõ Sao Thiên Vương ở ô kệ nhỏ; ghi chú khoa học: màu thật nhạt hơn. SK-117 lô 3: khoá đổi tray.tray_neptune → arrange.tray_neptune (thẻ trục, đã vuông)."
     },
     "q1": {
       "same_as": "explore_far_suns",
@@ -159,7 +173,7 @@
       "lesson": "he-mat-troi/cac-hanh-tinh-da"
     },
     "q2": {
-      "same_as": "tray.tray_neptune"
+      "same_as": "arrange.tray_neptune"
     },
     "q2.q2_craters": {
       "same_as": "explore_moon_rock",
@@ -200,7 +214,7 @@
       "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
     },
     "q3.q3_neptune": {
-      "same_as": "tray.tray_neptune"
+      "same_as": "arrange.tray_neptune"
     },
     "q4": {
       "same_as": "tray_ice",
@@ -210,7 +224,7 @@
       "same_as": "learn.explore.explore_saturn"
     },
     "q4.q4_neptune": {
-      "same_as": "tray.tray_neptune"
+      "same_as": "arrange.tray_neptune"
     },
     "q4.q4_mars": {
       "same_as": "explore_mars",
@@ -244,10 +258,10 @@
       "same_as": "learn.explore.explore_saturn"
     },
     "vocab.uranus": {
-      "same_as": "tray.tray_uranus"
+      "same_as": "arrange.tray_uranus"
     },
     "vocab.neptune": {
-      "same_as": "tray.tray_neptune"
+      "same_as": "arrange.tray_neptune"
     },
     "reward.saturn_card": {
       "source": "Wikimedia Commons",

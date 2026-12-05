@@ -101,7 +101,7 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Mare_Marginis_AS16-P-5676.jpg",
       "note": "SK-065 (designer 23/11): ảnh NASA chụp mặt Trăng từ trên cao (Apollo 16, vùng Mare Marginis): các vùng tối phẳng nằm cạnh vùng sáng đầy hố tròn; cắt bỏ viền phim."
     },
-    "tray.tray_full_sea": {
+    "arrange.tray_full_sea": {
       "source": "Openverse/Flickr",
       "openverse_id": "ce913be6-b0b3-4748-be8f-fda8f7ae08d9",
       "source_url": "https://www.flickr.com/photos/192850685@N07/51142952479",
@@ -110,40 +110,25 @@
       "author": "Poppy Thomas Hill",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-065 (designer 23/11), khác brief một chút: trăng tròn trên mặt biển lúc trời xanh thẫm, chưa thấy rõ vệt sáng trên sóng; không thuyền, không người."
+      "note": "SK-065 (designer 23/11), khác brief một chút: trăng tròn trên mặt biển lúc trời xanh thẫm, chưa thấy rõ vệt sáng trên sóng; không thuyền, không người. SK-117 lô 3: khoá đổi tray.tray_full_sea → arrange.tray_full_sea (thẻ Chơi, cùng ảnh, không crop: trăng nằm giữa khung nên cắt vuông giữa vẫn giữ trọn)."
     },
-    "tray.tray_crescent_dusk": {
-      "same_as": "learn.explore.explore_shapes"
-    },
-    "tray.tray_lantern": {
-      "same_as": "tray_lantern",
-      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
-    },
-    "tray.tray_half_day": {
+    "arrange.arrange_shrinking": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:028_Moon_in_Blue_Sky_(9022584780).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/028_Moon_in_Blue_Sky_%289022584780%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "028 Moon in Blue Sky (9022584780)",
-      "author": "Photo Dharma from Sadao, Thailand",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "SK-065 (designer 23/11): chép ảnh Explorer bau-troi-ngay-va-dem/tren-bau-troi-co-gi reward.day_moon_card: nửa vầng trăng trắng nhạt giữa trời xanh ban ngày."
-    },
-    "tray.tray_full_dark": {
-      "same_as": "q1_moon",
-      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
-    },
-    "tray.tray_garden_lamp": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sphere_lamp.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sphere_lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A round glowing lamp",
-      "author": "Wilfredor",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Last_Quarter_Moon_on_3-27-19_-_Flickr_-_StephenGA.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Last_Quarter_Moon_on_3-27-19_-_Flickr_-_StephenGA.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Last Quarter Moon on 3-27-19 - Flickr - StephenGA",
+      "author": "Stephen Rahn from Macon, GA, USA",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-065 (designer 23/11), khác brief, đề xuất content-editor đổi nhãn thành \"Round lamp\" · \"Đèn hình cầu\": không có ảnh hợp lệ đèn vườn hình cầu đang sáng lúc đêm; dùng ảnh một chiếc đèn hình cầu khảm kính đang sáng trên nền đen (CC0), vẫn là vật tự phát sáng trông như vầng trăng tròn."
+      "crop": {
+        "left": 0.09,
+        "top": 0.11,
+        "width": 0.75,
+        "height": 0.75
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ \"Trăng đang khuyết\": trăng hạ huyền chụp rõ nét trên nền đen, nửa sáng ở bên trái (StephenGA, CC0, cùng tác giả với explore_sunlit, q1_moon, q4_gibbous). Không chữ, không chữ ký. Đúng nửa (brief cho phép \"gần tròn hoặc đúng nửa\"); ngược phía với explore_sunlit và tray_half_day. Chọn ảnh chụp thay vì ảnh dựng hình LRO của NASA."
     },
-    "tray.tray_crescent_dawn": {
+    "arrange.tray_crescent_dawn": {
       "source": "Openverse/Flickr",
       "openverse_id": "079baa4a-32d6-4a0f-b29f-62198ae85479",
       "source_url": "https://www.flickr.com/photos/13497267@N04/52634352151",
@@ -158,10 +143,23 @@
         "width": 0.72,
         "height": 0.94
       },
-      "note": "SK-065 (designer 23/11): trăng lưỡi liềm mảnh trên trời rạng sáng xanh, chân trời ửng hồng, cây và mái nhà in bóng tối; không người, không chữ. Cắt bỏ viền trắng của ảnh gốc."
+      "note": "SK-065 (designer 23/11): trăng lưỡi liềm mảnh trên trời rạng sáng xanh, chân trời ửng hồng, cây và mái nhà in bóng tối; không người, không chữ. Cắt bỏ viền trắng của ảnh gốc. SK-117 lô 3: khoá đổi tray.tray_crescent_dawn → arrange.tray_crescent_dawn (cùng ảnh, cùng crop gần vuông)."
     },
-    "tray.tray_half_dark": {
-      "same_as": "learn.explore.explore_sunlit"
+    "arrange.tray_half_day": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waxing_half_moon,_Ecclefechan.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Waxing_half_moon%2C_Ecclefechan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Waxing half moon, Ecclefechan",
+      "author": "James Johnstone from Ecclefechan, Scotland",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.161,
+        "top": 0.135,
+        "width": 0.2575,
+        "height": 0.5
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ \"Trăng đang tròn dần\": trăng thượng huyền đúng nửa, nửa sáng ở bên phải, trên trời xanh, ngọn lá cây in tối ở mép dưới (James Johnstone, CC BY 2.0). Thay ảnh cũ 028 Moon in Blue Sky (Photo Dharma): ảnh đó sáng phía trên bên trái, sai hướng với nhãn. Trời xanh lam lúc chập tối (khoảng 22 giờ mùa hè Scotland), sẫm hơn \"trời xanh ban ngày\" của brief; ảnh trăng ban ngày sáng bên phải hợp lệ đều quá nhỏ hoặc sai hướng."
     },
     "q1": {
       "same_as": "q1_moon",

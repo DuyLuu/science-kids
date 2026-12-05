@@ -386,7 +386,7 @@ label.en: brightness
 label.vi: độ sáng
 feedback.en: Brightness in our sky depends on distance too, not only on the star.
 feedback.vi: Độ sáng trên bầu trời còn phụ thuộc khoảng cách, không chỉ do ngôi sao.
-image.brief: [ảnh] Chép nguyên ảnh `tray_street_lamps` của Discoverer bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`, giữ crop và credit (photos8.com, CC BY 2.0); `same_as` không sang nhóm tuổi khác. Hàng đèn đường dọc con đường ban đêm, đèn xa chỉ còn chấm sáng. Từ khoá tìm ảnh (EN): row of street lamps at night
+image.brief: [ảnh] Chép nguyên ảnh `q3_lamps` (trước SK-117 lô 3 là `tray_street_lamps`) của Discoverer bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`, giữ crop và credit (photos8.com, CC BY 2.0); `same_as` không sang nhóm tuổi khác. Hàng đèn đường dọc con đường ban đêm, đèn xa chỉ còn chấm sáng. Từ khoá tìm ảnh (EN): row of street lamps at night
 image.alt.en: A row of street lamps at night
 image.alt.vi: Hàng đèn đường sáng ban đêm
 > Hàng đèn: đèn gần sáng chói, đèn xa chỉ còn chấm sáng (độ sáng và khoảng cách). Không dùng `read_p5` vì câu q4 hiện ảnh đó.

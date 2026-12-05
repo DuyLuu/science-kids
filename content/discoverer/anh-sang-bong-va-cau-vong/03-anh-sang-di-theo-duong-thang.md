@@ -70,7 +70,7 @@ recall_from.kind: lesson
 recall_from.lesson: he-mat-troi/nhat-thuc-va-nguyet-thuc
 prompt.en: In a solar eclipse, what blocks the Sun?
 prompt.vi: Khi có nhật thực, thứ gì che Mặt Trời?
-image.brief: Dùng lại hình `tray_total_solar` ở bài `he-mat-troi/nhat-thuc-va-nguyet-thuc`. Từ khoá tìm ảnh (EN): total solar eclipse corona
+image.brief: Dùng lại hình `q1` ở bài `he-mat-troi/nhat-thuc-va-nguyet-thuc`. Từ khoá tìm ảnh (EN): total solar eclipse corona
 image.alt.en: A black disc with a white glow around it
 image.alt.vi: Đĩa đen tròn có quầng sáng trắng bao quanh
 hint.en: It moves between the Sun and Earth.
@@ -87,7 +87,7 @@ feedback.en: Clouds hide the Sun often. An eclipse is rarer.
 feedback.vi: Mây hay che Mặt Trời. Nhật thực thì hiếm hơn.
 label.en: a cloud
 label.vi: đám mây
-image.brief: Dùng lại hình `tray_cloud_sun` ở bài `he-mat-troi/nhat-thuc-va-nguyet-thuc`. Từ khoá tìm ảnh (EN): thick cloud sunlight edge silver lining
+image.brief: Dùng lại hình `q1_cloud` ở bài `he-mat-troi/nhat-thuc-va-nguyet-thuc`. Từ khoá tìm ảnh (EN): thick cloud sunlight edge silver lining
 image.alt.en: A thick cloud with sunlight around its edge
 image.alt.vi: Đám mây dày, nắng toả quanh mép mây
 
@@ -599,7 +599,7 @@ image.alt.vi: Những đốm nắng lưỡi liềm nhỏ dưới tán cây
 
 - **Hình giấy cắt style E (năm):** nền Chơi `arrange.background_image` 5:6 (rừng mưa bốn tầng, dải sáng thẳng ngắn dần); hình câu q4 và ba lựa chọn `q4_front`, `q4_behind`, `q4_log` (cú trên cành, tảng đá, khúc gỗ rỗng; chuột ở ba chỗ). Không chữ, không mũi tên, không số.
 - **Ảnh mới cần tìm (mười ba):** ô Học `explore_beams`, `explore_corner` (cáo ló dưới khúc gỗ đổ), `explore_gaps` (đốm nắng tròn), `explore_forest`; thẻ Chơi `arrange_top`, `arrange_middle`, `arrange_shade`, `arrange_floor`; lựa chọn `q1_river`, `q3_spiral`, `q3_underwater`, `q3_cave_beam`; thẻ `q2_melt`; hình câu q6 (cú sau thân cây); thẻ `sun_dapples_card`.
-- **Ảnh mượn:** `explore_living`, `q3_cave` (bài 1, 2 chủ đề này); `tray_total_solar`, `tray_cloud_sun` (*Nhật thực*); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `surface` (*Đất và nước trên Trái Đất*); `explore_rise` (*Trái Đất tự quay*); `tray_rain` (*Nước bay hơi*); `tray_sunflower` (*Rễ hút nước*); `tray_sunlight` (*Lá làm thức ăn cho cây*).
+- **Ảnh mượn:** `explore_living`, `q3_cave` (bài 1, 2 chủ đề này); `q1`, `q1_cloud` (*Nhật thực*; SK-117 lô 3, khoá cũ `tray_total_solar`, `tray_cloud_sun`); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `surface` (*Đất và nước trên Trái Đất*); `explore_rise` (*Trái Đất tự quay*); `tray_rain` (*Nước bay hơi*); `tray_sunflower` (*Rễ hút nước*); `tray_sunlight` (*Lá làm thức ăn cho cây*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_beams` ba (ô Học, thẻ từ q1, từ straight); `q3_cave_beam` hai (lựa chọn q3, từ sunbeam); `explore_forest` ba (ô Học, thẻ q2, từ block); `q3_underwater` hai; `arrange_shade` hai (thẻ Chơi, hình câu q2 ẩn); `arrange_top` hai (thẻ Chơi, hình câu q3 ẩn).
 - **Ảnh khó:** cáo ló sau thân cây (có thể thay chồn, sóc, nai; sửa label và alt theo); cột nắng vào hang (nhiều ảnh hang Thái Lan, Mexico, xem giấy phép); đốm nắng lưỡi liềm không lộ bóng người.
 - **Đúng khoa học:** tia nắng phải thẳng thật, không ảnh chỉnh hiệu ứng tia; con cú q6 thật sự nấp sau thân cây (một phần bị che).

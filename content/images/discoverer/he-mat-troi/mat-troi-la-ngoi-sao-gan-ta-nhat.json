@@ -58,59 +58,53 @@
       "title": "A child and a grown-up looking at a book",
       "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
     },
-    "tray.tray_sun_space": {
-      "same_as": "learn.explore.explore_star"
-    },
-    "tray.tray_street_lamps": {
+    "arrange.arrange_far_stars": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Night_street_lights-other.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Night_street_lights-other.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Night street lights-other",
-      "author": "photos8.com",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "SK-065 (designer 23/11): hàng đèn đường sáng dọc con đường ban đêm, đèn xa chỉ còn là chấm sáng; có vệt đèn xe phơi sáng lâu (không thấy xe), không biển hiệu, không người."
-    },
-    "tray.tray_starry": {
-      "same_as": "learn.explore.explore_far_suns"
-    },
-    "tray.tray_sunrise": {
-      "same_as": "explore_rise",
-      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
-    },
-    "tray.tray_moon": {
-      "same_as": "q1_moon",
-      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
-    },
-    "tray.tray_stars_desert": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dunes,_Crestone_Peaks_and_Stars_on_a_Quarter_Moon_Night_(16992313172).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dunes%2C_Crestone_Peaks_and_Stars_on_a_Quarter_Moon_Night_%2816992313172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Dunes, Crestone Peaks and Stars on a Quarter Moon Night (16992313172)",
-      "author": "Great Sand Dunes National Park and Preserve",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starry_constellations_over_Glacier_National_Park_(26368402193).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Starry_constellations_over_Glacier_National_Park_%2826368402193%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starry constellations over Glacier National Park (26368402193)",
+      "author": "Jacob W. Frank, National Park Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Starry_constellations_over_Glacier_National_Park_(26368402193).jpg",
       "crop": {
-        "left": 0.2,
-        "top": 0.0,
-        "width": 0.6,
-        "height": 1.0
+        "left": 0.4333,
+        "top": 0.05,
+        "width": 0.5667,
+        "height": 0.85
       },
-      "note": "SK-065 sau tester lượt 1 (designer 23/11): thay ảnh trời xanh nhạt (ở ô kệ đọc như ban ngày) bằng ảnh đồi cát Great Sand Dunes dưới trời đêm tối nhiều sao, dãy núi tuyết xa (Commons, CC BY 2.0); không trăng, không người."
+      "note": "SK-117 lô 3 (designer 05/12): ô xa nhất của trục: trời đầy sao trên hồ McDonald lặng, núi rừng in tối, sao phản chiếu trên mặt nước (NPS/Jacob W. Frank, PD). Cắt vuông nửa phải để dải Ngân Hà chỉ còn mờ ở mép trái; không Mặt Trăng, đèn, người. Khác explore_far_suns (rặng cây) và q3_desert (đồi cát). Núi rừng tối thay cho \"rặng thông\" của brief."
     },
-    "tray.tray_lantern": {
+    "arrange.arrange_clouds": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Tone_(Unsplash).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Blue_Tone_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A glowing paper lantern at night",
-      "author": "Vero Photoart verophotoart",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_Humilis_Clouds_-_Tennessee,_USA_-_July_7,_2014.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cumulus_Humilis_Clouds_-_Tennessee%2C_USA_-_July_7%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus Humilis Clouds - Tennessee, USA - July 7, 2014",
+      "author": "Lee Ann Ratledge",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.6664,
+        "height": 1
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông, chép mục thoi-tiet-va-thien-tai/giong-sam-va-set tray.tray_white_cloud (ảnh của lựa chọn q1_white) và cắt vuông: vài đám mây trắng xốp trên trời xanh."
+    },
+    "arrange.arrange_sun": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_sun_shines_back_from_the_blue_skies.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_sun_shines_back_from_the_blue_skies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The sun shines back from the blue skies",
+      "author": "Philsacor",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-065 (designer 23/11, thay ảnh rawpixel): một đèn lồng giấy tròn xanh đang sáng treo trên dây giữa nền đêm (Unsplash, bản Commons CC0). Khác brief: một đèn, không phải nhiều đèn; không chữ, không người. Bài 4 kệ Chơi dùng lại (món bẫy tự phát sáng trông như trăng)."
-    },
-    "tray.tray_sun_sky": {
-      "same_as": "q3_sun",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "crop": {
+        "left": 0.24,
+        "top": 0.02,
+        "width": 0.62,
+        "height": 0.465
+      },
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông, chép mục be-mat-trai-dat/nui-lua q3.q3_sun (cùng ảnh với q1 bài này) và cắt vuông quanh Mặt Trời: đĩa sáng chói giữa khung, ngọn cây ở mép dưới, bỏ lan can."
     },
     "q1": {
       "same_as": "q3_sun",
@@ -179,10 +173,30 @@
       "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
     },
     "q3.q3_lamps": {
-      "same_as": "tray.tray_street_lamps"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Night_street_lights-other.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Night_street_lights-other.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Night street lights-other",
+      "author": "photos8.com",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-065 (designer 23/11): hàng đèn đường sáng dọc con đường ban đêm, đèn xa chỉ còn là chấm sáng; có vệt đèn xe phơi sáng lâu (không thấy xe), không biển hiệu, không người. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_street_lamps sang q3.q3_lamps (cùng ảnh)."
     },
     "q3.q3_desert": {
-      "same_as": "tray.tray_stars_desert"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dunes,_Crestone_Peaks_and_Stars_on_a_Quarter_Moon_Night_(16992313172).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dunes%2C_Crestone_Peaks_and_Stars_on_a_Quarter_Moon_Night_%2816992313172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dunes, Crestone Peaks and Stars on a Quarter Moon Night (16992313172)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-065 sau tester lượt 1 (designer 23/11): thay ảnh trời xanh nhạt (ở ô kệ đọc như ban ngày) bằng ảnh đồi cát Great Sand Dunes dưới trời đêm tối nhiều sao, dãy núi tuyết xa (Commons, CC BY 2.0); không trăng, không người. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_stars_desert sang q3.q3_desert (cùng ảnh)."
     },
     "q4": {
       "own": {

@@ -14,12 +14,23 @@ import XCTest
 ///   (`-SKOpenAtPlay`): every one shows its baskets or its board (no lesson skips Chơi any more,
 ///   which is what an old tray did after SK-078); the pack's `play` of each is one of the two.
 ///
+/// SK-117 lô 3 (pack `a4640f32a8dd`, 05/12): Discoverer #7 *The Solar System* (`new-solar-system`,
+/// slug `he-mat-troi`, 8 lessons).
+///
+/// - `testSolarLesson4CycleToReward`: lesson 4 *The Moon: full and crescent* (`cycle` board) to
+///   Thưởng.
+/// - `testSolarLesson8ThreeBasketsToReward`: lesson 8 (capstone, `sort_into_groups` with three
+///   baskets) to Thưởng: every card into its basket, the quiz all right, Tổng kết.
+/// - `testEverySolarLessonOpensItsPlay`: the 8 lessons opened right at Chơi, each shows its baskets
+///   or its board (no tray left).
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
 final class SK117DiscovererPlayUITests: XCTestCase {
     static let oceansKey = "new-oceans"
     static let waterKey = "introduction-to-states-of-matter-and-changing-states"
+    static let solarKey = "new-solar-system"
 
     private var pack: Pack!
 
@@ -43,9 +54,46 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         playToReward(lesson, shotPrefix: "sk117-w6")
     }
 
+    func testSolarLesson4CycleToReward() throws {
+        let lesson = try lesson(Self.solarKey, 4)
+        XCTAssertEqual(lesson.playLayout, "cycle", "he-mat-troi lesson 4 plays a cycle board")
+        XCTAssertFalse(lesson.arrangePlaces.isEmpty, "free places on the board")
+        playToReward(lesson, shotPrefix: "sk117-s4")
+    }
+
+    func testSolarLesson8ThreeBasketsToReward() throws {
+        let lesson = try lesson(Self.solarKey, 8)
+        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "he-mat-troi lesson 8 plays baskets")
+        let groups = Set(lesson.sortCards.map(\.group))
+        XCTAssertEqual(groups.count, 3, "he-mat-troi lesson 8: three baskets, got \(groups.sorted())")
+        let app = PackPlay.launch(openLesson: lesson.id)
+        PackPlay.warmup(lesson, in: app)
+        A2Lesson.learn(app)
+        for group in groups.sorted() {
+            XCTAssertTrue(app.buttons["lesson.sort.basket.\(group)"].waitForExistence(timeout: 10),
+                          "basket \(group); \(A2Lesson.screenNow(app))")
+        }
+        usleep(PlayDrag.settle)
+        PackPlay.shot(self, "sk117-s8-00-baskets")
+        PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug)
+        quizToReward(lesson, in: app, shotPrefix: "sk117-s8")
+    }
+
+    func testEverySolarLessonOpensItsPlay() throws {
+        XCTAssertEqual(openEveryPlay([(Self.solarKey, 8)], tag: { _ in "s" }), 8, "8 lessons opened")
+    }
+
     func testEveryLessonOfBothTopicsOpensItsPlay() throws {
+        let seen = openEveryPlay([(Self.oceansKey, 8), (Self.waterKey, 7)], tag: { $0 == Self.oceansKey ? "o" : "w" })
+        XCTAssertEqual(seen, 15, "15 lessons opened")
+    }
+
+    // MARK: Helpers
+
+    /// Every lesson of the topics opened right at Chơi: its baskets or its board. Returns how many.
+    private func openEveryPlay(_ topics: [(String, Int)], tag: (String) -> String) -> Int {
         var seen = 0
-        for (key, count) in [(Self.oceansKey, 8), (Self.waterKey, 7)] {
+        for (key, count) in topics {
             let lessons = pack.lessons(ofTopic: key)
             XCTAssertEqual(lessons.map(\.number), Array(1...count), "\(key): lessons 1–\(count) in the pack")
             for (number, lesson) in lessons {
@@ -65,15 +113,13 @@ final class SK117DiscovererPlayUITests: XCTestCase {
                                   "\(name): no basket \(group); \(A2Lesson.screenNow(app))")
                 }
                 usleep(PlayDrag.settle)
-                PackPlay.shot(self, "sk117-play-\(key == Self.oceansKey ? "o" : "w")\(number)")
+                PackPlay.shot(self, "sk117-play-\(tag(key))\(number)")
                 app.terminate()
                 seen += 1
             }
         }
-        XCTAssertEqual(seen, 15, "15 lessons opened")
+        return seen
     }
-
-    // MARK: Helpers
 
     /// Khởi động, Học, the board right at the first check, the quiz all right, Tổng kết, Thưởng.
     private func playToReward(_ lesson: Pack.Lesson, shotPrefix: String) {
@@ -84,6 +130,11 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         usleep(PlayDrag.settle)
         PackPlay.shot(self, "\(shotPrefix)-00-board")
         PackPlay.arrangeBoard(lesson, in: app, test: self, shot: "\(shotPrefix)-01-board-filled")
+        quizToReward(lesson, in: app, shotPrefix: shotPrefix)
+    }
+
+    /// The quiz all right, Tổng kết, Thưởng.
+    private func quizToReward(_ lesson: Pack.Lesson, in app: XCUIApplication, shotPrefix: String) {
         A2Lesson.waitQuiz(app)
         for (index, item) in lesson.quiz.enumerated() {
             PackPlay.answerRight(item, in: app)

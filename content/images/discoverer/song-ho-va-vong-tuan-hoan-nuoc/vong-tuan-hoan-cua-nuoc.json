@@ -144,7 +144,7 @@
       "lesson": "nuoc-doi-dang/nong-len-lanh-di"
     },
     "q3.q3_snow": {
-      "same_as": "tray_snow",
+      "same_as": "q4.q4_winter",
       "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
     },
     "q3.q3_stream": {
@@ -252,7 +252,7 @@
       "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Mục riêng (luật 10, không sửa thoi-tiet-va-thien-tai/giong-sam-va-set explore_ice): cùng ảnh \"A field of hailstones\" (PD), cắt sát góc dưới để thấy rõ từng viên đá tròn (tester vòng 2: ở cỡ thẻ trông như hoa trắng trên cỏ). Cắt 4:3. Nguồn 1920x2560. Câu tả ảnh thật: \"Round white hailstones lying on green grass\" · \"Những viên mưa đá tròn trắng nằm trên cỏ xanh\"."
     },
     "vocab.snow": {
-      "same_as": "tray_snow",
+      "same_as": "q4.q4_winter",
       "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
     },
     "reward.rain_over_sea_card": {

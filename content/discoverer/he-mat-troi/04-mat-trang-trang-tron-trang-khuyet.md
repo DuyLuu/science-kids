@@ -161,7 +161,7 @@ label.vi: Hình dạng
 color: cham
 sentence.en: The Moon can look thin, half or round.
 sentence.vi: Trăng có hôm mảnh, có hôm nửa vầng, có hôm tròn.
-image.brief: [ảnh] Trăng lưỡi liềm mảnh lúc chạng vạng, thấp trên đường chân trời (đồi, hàng cây hay mặt biển in bóng tối), phần sáng ở phía dưới bên phải (trăng đầu tháng nhìn từ nửa phía bắc Trái Đất), trời xanh thẫm chuyển cam ở chân trời; không có người, nhà gần, chữ. Câu w3, q6 (hình câu hỏi), thẻ `q4_crescent`, món kệ `tray_crescent_dusk` dùng lại. Từ khoá tìm ảnh (EN): crescent moon dusk evening sky
+image.brief: [ảnh] Trăng lưỡi liềm mảnh lúc chạng vạng, thấp trên đường chân trời (đồi, hàng cây hay mặt biển in bóng tối), phần sáng ở phía dưới bên phải (trăng đầu tháng nhìn từ nửa phía bắc Trái Đất), trời xanh thẫm chuyển cam ở chân trời; không có người, nhà gần, chữ. Câu w3, q6 (hình câu hỏi), thẻ `q4_crescent` dùng lại. Từ khoá tìm ảnh (EN): crescent moon dusk evening sky
 image.alt.en: A thin curve of Moon at dusk
 image.alt.vi: Vầng trăng mảnh lúc chạng vạng
 examples.1.en: sometimes we see it by day, too
@@ -181,7 +181,7 @@ label.vi: Nhờ ánh Mặt Trời
 color: vang_hoe
 sentence.en: The Moon makes no light; sunlight makes it shine.
 sentence.vi: Mặt Trăng không tự phát sáng, trăng sáng nhờ ánh Mặt Trời.
-image.brief: [ảnh] Trăng bán nguyệt đầu tháng (nửa bên phải sáng, đúng nửa hình tròn) chụp rõ nét trên nền trời đen, thấy những hố nổi rõ dọc đường ranh sáng tối, nửa còn lại chìm hẳn vào nền đen; ưu tiên ảnh public domain của NASA; không có chữ, logo. Thẻ `q4_half`, món kệ `tray_half_dark`, từ `half_moon` dùng lại. Từ khoá tìm ảnh (EN): first quarter moon half lit
+image.brief: [ảnh] Trăng bán nguyệt đầu tháng (nửa bên phải sáng, đúng nửa hình tròn) chụp rõ nét trên nền trời đen, thấy những hố nổi rõ dọc đường ranh sáng tối, nửa còn lại chìm hẳn vào nền đen; ưu tiên ảnh public domain của NASA; không có chữ, logo. Thẻ `q4_half`, từ `half_moon` dùng lại. Từ khoá tìm ảnh (EN): first quarter moon half lit
 image.alt.en: Half of the Moon, bright on one side
 image.alt.vi: Nửa vầng trăng sáng một bên
 examples.1.en: the Moon is grey rock
@@ -267,123 +267,75 @@ term_keys: new_moon, half_moon, crater
 
 ## Chơi
 
-> "Xếp các hình dạng của trăng". Bé chọn một ảnh trăng lưỡi liềm, một ảnh trăng bán nguyệt, một ảnh trăng tròn. Không chọn thứ tự phát sáng. Trò chơi dùng ngay ý chính một (trăng không tự phát sáng: lời nhắn `has_limited`) và ý chính ba (mỗi hình là một phần của nửa sáng: lời nhắn `balanced`).
-> Khác kệ Explorer #10 bài 4 (tròn, mảnh): thêm trăng bán nguyệt, ảnh trăng ban ngày và rạng sáng; món bẫy là thứ **tự phát sáng** trông giống trăng (đèn lồng tròn, đèn vườn hình cầu), không phải thứ "ở gần".
-> Cả kệ là ảnh chụp. Hai ảnh mỗi nhóm khác cảnh (chạng vạng, rạng sáng; đêm, ngày; nền đen, trên biển).
+> SK-117 lô 3 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `09fc7184-…` thôi dùng) đổi sang ráp vòng `arrange_board` `cycle` "Trăng trong một tháng", **bậc 2**: bốn ô, ô mốc "Full Moon" · "Trăng tròn", ba thẻ bé đặt, **không nhãn mũi tên**, không hình nền. Theo chiều mũi tên: Trăng tròn → Trăng đang khuyết → Trăng lưỡi liềm → Trăng đang tròn dần → quay về Trăng tròn. Trò chơi dùng ngay ý chính ba (ta thấy nửa sáng lúc nhiều, lúc ít) và ô Phần sáng ta thấy; vòng khép lại đúng câu "trăng khuyết dần rồi lại tròn".
+> **Lệch Bảng rà** (ô mốc trăng non): trăng non không chụp được (bé không thấy trăng), nên ô mốc là trăng tròn; hình giấy cắt trăng non `q5_between` là lựa chọn câu q5, không làm thẻ. Hai thẻ bán nguyệt, gần tròn nếu chỉ ghi "Half Moon" thì xếp được theo hai chiều (trăng bán nguyệt có cả lúc đang khuyết và lúc đang tròn dần), nên nhãn thẻ nói **đang khuyết** và **đang tròn dần**: bé phải nhớ sau trăng tròn là khuyết, rồi mới tròn lại. Không dùng chữ "waxing", "waning" (ngoài từ vựng Discoverer).
+> Kiểm trùng Quiz: câu q4 (`order_sequence`) xếp bốn ảnh trăng **lớn dần** (lưỡi liềm → bán nguyệt → gần tròn → tròn), là một nửa của vòng này. Chơi đi trọn một vòng, có nửa khuyết dần, và không thẻ nào trùng ảnh câu q4. Ghi cho pm (đề xuất ở ticket). Câu q6 (trăng mảnh không do bóng Trái Đất) không trùng.
+> Bỏ khay cũ: đèn lồng giấy, đèn hình cầu (nhóm `limit` "Tự phát sáng"; ý trăng không tự phát sáng còn ở câu q1, q3), trăng tròn ban đêm, trăng mảnh lúc chạng vạng, trăng bán nguyệt ban đêm. Ảnh `tray_garden_lamp` thôi dùng; `tray_lantern`, `tray_full_dark`, `tray_crescent_dusk`, `tray_half_dark` là "Dùng lại hình", bỏ không ảnh hưởng gốc. Không dùng `explore_shapes` (đã ở bốn chỗ), `explore_sunlit` (ba chỗ), `q1_moon` (lựa chọn câu q3) làm thẻ.
+> Bốn thẻ ảnh trăng thật, cắt vuông 1:1: ba thẻ giữ khoá ảnh của khay cũ (`tray_full_sea`, `tray_crescent_dawn`, `tray_half_day`), **một ảnh mới** (`arrange_shrinking`).
 
-### tray
-id: 09fc7184-d0d2-4259-9f0a-65ec0aea3495
-type: build_tray
+### arrange
+id: 85a57089-bbae-488d-9c87-54218a46dc19
+type: arrange_board
 version: 1
-prompt.en: Sort the Moon's shapes
-prompt.vi: Xếp các hình dạng của trăng
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a crescent, a half Moon and a full Moon.
-messages.start.vi: Em tìm trăng lưỡi liềm, trăng bán nguyệt và trăng tròn nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Each shows a different part of the lit half.
-messages.balanced.vi: Tuyệt! Mỗi hình cho thấy một phần khác của nửa được chiếu sáng.
-messages.has_limited.en: That makes its own light. The Moon does not.
-messages.has_limited.vi: Thứ đó tự phát sáng. Mặt Trăng thì không.
-messages.missing.tray_crescent_group.en: You still need a crescent.
-messages.missing.tray_crescent_group.vi: Em còn thiếu trăng lưỡi liềm.
-messages.missing.tray_half_group.en: You still need a half Moon.
-messages.missing.tray_half_group.vi: Em còn thiếu trăng bán nguyệt.
-messages.missing.tray_full_group.en: You still need a full Moon.
-messages.missing.tray_full_group.vi: Em còn thiếu trăng tròn.
+layout: cycle
+prompt.en: Follow the Moon's shapes through one month.
+prompt.vi: Em theo các hình dạng của trăng trong một tháng.
+fixed: arrange_s1
+messages.start.en: The full Moon is set. What does it look like next?
+messages.start.vi: Trăng tròn đã đặt sẵn. Sau đó trăng trông thế nào?
+messages.done.en: Great! Each month, the Moon shrinks and grows again.
+messages.done.vi: Tuyệt! Tháng nào trăng cũng khuyết dần rồi lại tròn.
+> `prompt` bảy từ; `start` hai câu, năm và sáu từ; `done` ba câu tính cả "Great!", dài nhất tám từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, bốn nhãn thẻ, ba `feedback`).
+> [CẦN KIỂM] Nhìn từ nửa phía bắc Trái Đất: trăng đang tròn dần sáng bên phải, trăng đang khuyết sáng bên trái; trăng lưỡi liềm lúc rạng sáng là trăng cuối tháng (sắp tới trăng non).
 
-#### group tray_crescent_group
-label.en: Crescent
-label.vi: Trăng lưỡi liềm
-color: cham
-role: required
+#### slot arrange_s1
+answer: tray_full_sea
 
-#### group tray_half_group
-label.en: Half Moon
-label.vi: Trăng bán nguyệt
-color: gi_dong
-role: required
+#### slot arrange_s2
+answer: arrange_shrinking
 
-#### group tray_full_group
+#### slot arrange_s3
+answer: tray_crescent_dawn
+
+#### slot arrange_s4
+answer: tray_half_day
+
+#### card tray_half_day
+label.en: Growing Moon
+label.vi: Trăng đang tròn dần
+feedback.en: We see more each night. What comes after it?
+feedback.vi: Mỗi đêm ta thấy phần sáng nhiều hơn. Sau đó là trăng gì?
+image.brief: [ảnh] Trăng bán nguyệt trên nền trời xanh chạng vạng, rõ đúng nửa hình tròn, **nửa sáng ở bên phải** (trăng đầu tháng nhìn từ nửa phía bắc); không có người, máy bay, chữ. Thẻ vuông 1:1. Ảnh đã chọn: trăng bán nguyệt đầu tháng ở Ecclefechan (James Johnstone, CC BY 2.0), thay ảnh cũ sáng sai phía. Từ khoá tìm ảnh (EN): first quarter moon evening sky
+image.alt.en: A half Moon in the evening sky
+image.alt.vi: Nửa vầng trăng trên trời chạng vạng
+
+#### card tray_full_sea
 label.en: Full Moon
 label.vi: Trăng tròn
-color: vang_hoe
-role: required
-
-#### group tray_own_light
-label.en: Makes its own light
-label.vi: Tự phát sáng
-color: do_son
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Trăng lưỡi liềm, Trăng bán nguyệt, Trăng tròn · Tự phát sáng". Nhãn `limit` gọi tên loại (thứ tự phát sáng), không gọi tên món bẫy.
-
-#### item tray_full_sea
-label.en: Round Moon over the sea
-label.vi: Trăng tròn trên biển
-group: tray_full_group
-image.brief: [ảnh] Trăng tròn sáng trên mặt biển ban đêm, có một vệt sáng lấp lánh trên sóng; không có thuyền gần, người, chữ. Khác ảnh thẻ `full_moon_card` (trăng vừa mọc lúc chạng vạng). Từ khoá tìm ảnh (EN): full moon over sea night
+image.brief: [ảnh] Trăng tròn sáng trên mặt biển ban đêm, có một vệt sáng lấp lánh trên sóng; không có thuyền gần, người, chữ. Khác ảnh thẻ `full_moon_card` (trăng vừa mọc lúc chạng vạng). *Đại dương* bài 3 và Scientist *Mặt Trăng và thuỷ triều* dùng lại. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): full moon over sea night
 image.alt.en: A full Moon above the night sea
 image.alt.vi: Trăng tròn trên mặt biển đêm
+> Ô mốc, không cần `feedback`. Khoá giữ để các bài trỏ tới không đổi.
 
-#### item tray_crescent_dusk
-label.en: Thin Moon at dusk
-label.vi: Trăng mảnh lúc chạng vạng
-group: tray_crescent_group
-image.brief: Dùng lại hình `explore_shapes`. Từ khoá tìm ảnh (EN): crescent moon dusk evening sky
-image.alt.en: A thin curve of Moon at dusk
-image.alt.vi: Vầng trăng mảnh lúc chạng vạng
+#### card arrange_shrinking
+label.en: Shrinking Moon
+label.vi: Trăng đang khuyết
+feedback.en: Right after full, do we see more or less?
+feedback.vi: Ngay sau trăng tròn, ta thấy phần sáng nhiều hơn hay ít hơn?
+image.brief: [ảnh] Trăng hạ huyền cuối tháng, đúng nửa hình tròn (half Moon, lit on the left), **nửa sáng ở bên trái** (nhìn từ nửa phía bắc), chụp rõ nét trên nền trời đen; không chữ, logo, người. Phải khác `explore_sunlit` (sáng bên phải) và `q4_gibbous` (gần tròn, sáng bên phải): ảnh này sáng bên trái. Thẻ vuông 1:1. Ảnh đã chọn: "Last Quarter 3-27-19" (StephenGA, CC0). Từ khoá tìm ảnh (EN): last quarter moon
+image.alt.en: A half Moon lit on the left
+image.alt.vi: Nửa vầng trăng sáng ở bên trái
 
-#### item tray_lantern
-label.en: Glowing paper lantern
-label.vi: Đèn lồng giấy đang sáng
-group: tray_own_light
-image.brief: Dùng lại hình `tray_lantern` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): glowing paper lanterns night
-image.alt.en: A round paper lantern glowing at night
-image.alt.vi: Chiếc đèn lồng giấy tròn sáng ban đêm
-> SK-066 mục F2 (23/11): nhãn, `alt` đổi sang số ít như chỗ gốc ở bài ba (ảnh chỉ có một đèn). **Chạy lại `tts`** cho `label.en`, `label.vi` (và `alt` nếu `alt` có tiếng).
-
-#### item tray_half_day
-label.en: Half Moon in a blue sky
-label.vi: Trăng bán nguyệt trên trời xanh
-group: tray_half_group
-image.brief: [ảnh] Trăng bán nguyệt trắng mờ trên nền trời xanh ban ngày, rõ đúng nửa hình tròn; có thể có ngọn cây ở mép ảnh; không có người, máy bay, chữ. Từ khoá tìm ảnh (EN): half moon blue sky daytime
-image.alt.en: A pale half Moon in a blue sky
-image.alt.vi: Nửa vầng trăng mờ trên trời xanh
-
-#### item tray_full_dark
-label.en: Round Moon at night
-label.vi: Trăng tròn ban đêm
-group: tray_full_group
-image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
-image.alt.en: A bright full Moon in a black sky
-image.alt.vi: Trăng tròn sáng trên nền trời đen
-
-#### item tray_garden_lamp
-label.en: Round lamp
-label.vi: Đèn hình cầu
-group: tray_own_light
-image.brief: [ảnh] Một ngọn đèn hình quả cầu màu trắng **đang sáng**, chụp gần vừa, nền tối hoặc trơn (trông như một vầng trăng tròn); không có chữ, nhãn hiệu, người. Từ khoá tìm ảnh (EN): glowing globe lamp round white
-image.alt.en: A round white lamp glowing
-image.alt.vi: Ngọn đèn tròn màu trắng đang sáng
-> Designer 23/11: không có ảnh hợp lệ đèn vườn; đổi nhãn theo ảnh đèn hình cầu. Vẫn đúng nhóm `limit` "Tự phát sáng" với điều kiện ảnh cho thấy đèn **đang bật**; nếu ảnh là đèn tắt thì designer báo lại để đổi ảnh. Khoá `tray_garden_lamp` giữ. Chạy lại `tts` EN, VI cho nhãn.
-
-#### item tray_crescent_dawn
-label.en: Thin Moon before sunrise
-label.vi: Trăng mảnh trước bình minh
-group: tray_crescent_group
-image.brief: [ảnh] Trăng lưỡi liềm mảnh trên trời rạng sáng, phần sáng ở phía dưới bên trái (trăng cuối tháng nhìn từ nửa phía bắc), chân trời ửng hồng, cây hoặc đồi tối ở dưới; không có người, chữ. Từ khoá tìm ảnh (EN): waning crescent moon dawn
+#### card tray_crescent_dawn
+label.en: Thin crescent
+label.vi: Trăng lưỡi liềm
+feedback.en: We see only a little lit half. When is that?
+feedback.vi: Ta chỉ thấy một chút nửa sáng. Đó là lúc nào?
+image.brief: [ảnh] Trăng lưỡi liềm mảnh trên trời rạng sáng, phần sáng ở phía dưới bên trái (trăng cuối tháng nhìn từ nửa phía bắc), chân trời ửng hồng, cây hoặc đồi tối ở dưới; không có người, chữ. Thẻ vuông 1:1, vầng trăng ở giữa khung. Từ khoá tìm ảnh (EN): waning crescent moon dawn
 image.alt.en: A thin Moon in the pink dawn sky
 image.alt.vi: Trăng mảnh trên trời rạng sáng hồng
-
-#### item tray_half_dark
-label.en: Half Moon at night
-label.vi: Trăng bán nguyệt ban đêm
-group: tray_half_group
-image.brief: Dùng lại hình `explore_sunlit`. Từ khoá tìm ảnh (EN): first quarter moon half lit
-image.alt.en: Half of the Moon, bright on one side
-image.alt.vi: Nửa vầng trăng sáng một bên
+> Bốn thẻ, ba thẻ bé đặt (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất mười bốn ký tự ("Shrinking Moon"), từ EN dài nhất chín ký tự ("Shrinking"); VI dài nhất mười tám ("Trăng đang tròn dần"). `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
+> Ba thẻ nhìn từ nửa phía bắc như các ảnh trăng khác của bài (Quy ước hình mục chín ở `_topic.md`). Ba ảnh khác cảnh (biển đêm, trời sáng hồng, trời xanh ban ngày) nên bé phải đọc hình dạng vầng sáng, không đọc màu trời.
 
 ## Quiz
 
@@ -757,28 +709,28 @@ image.alt.vi: Trăng tròn vàng cam mọc lúc chạng vạng
   - Không mũi tên, không chữ, không số, không tên pha, không mặt người lên trăng; Trái Đất theo bộ mảnh chung (không châu lục thật).
 - **Hình ghép (một):** ô `explore_phases` ghép ba ảnh trăng thật thành một hàng (lưỡi liềm `explore_shapes` cắt vuông, bán nguyệt `explore_sunlit`, tròn `q1_moon` của bài hai), cùng cỡ trăng, nền chàm trơn, không chữ, không mũi tên. Đây là cách phiên chính chốt cho ý "ta thấy phần sáng nhiều hay ít": ảnh thật đặt ngay sau sơ đồ.
 - **Ảnh trăng thật (Quy ước hình mục chín ở `_topic.md`):** `explore_sunlit` (trăng bán nguyệt đầu tháng, sáng bên phải), `q4_gibbous` (gần tròn, sáng bên phải), `q1_moon` (bài hai, trăng tròn) cùng nền đen, cùng cỡ trăng trong khung, để bốn thẻ câu q4 đọc như một dãy. `explore_shapes` (trăng lưỡi liềm lúc chạng vạng, sáng phía dưới bên phải) có chân trời: cắt khung vuông cho thẻ câu q4 nếu cần.
-- **Ảnh mới cần tìm (chín):** ô Học `explore_shapes`, `explore_sunlit`, `explore_moon_rock`; kệ Chơi: trăng tròn trên biển, trăng bán nguyệt trên trời xanh, đèn vườn hình cầu, trăng lưỡi liềm rạng sáng; thẻ câu q4 `q4_gibbous`; từ `moon_rock` (mẫu đá Mặt Trăng); thẻ `full_moon_card`. (Mười ảnh nếu đếm thẻ.)
+- **Chơi (SK-117 lô 3):** bảng `cycle` bốn thẻ ảnh trăng thật cắt vuông 1:1, không hình nền. Ba ảnh có sẵn: ô mốc `tray_full_sea`, `tray_crescent_dawn` (sáng phía dưới bên trái), `tray_half_day` (**phải sáng bên phải**; ảnh đang chọn sáng bên trái thì thay ảnh cùng khoá, không lật ảnh). **Một ảnh mới** `arrange_shrinking` (trăng cuối tháng gần tròn hoặc bán nguyệt, sáng bên trái).
+- **Ảnh mới cần tìm:** ô Học `explore_shapes`, `explore_sunlit`, `explore_moon_rock`; bảng Chơi: trăng tròn trên biển, trăng bán nguyệt trên trời xanh (sáng bên phải), trăng lưỡi liềm rạng sáng, trăng đang khuyết `arrange_shrinking` (mới ở SK-117 lô 3); thẻ câu q4 `q4_gibbous`; từ `moon_rock` (mẫu đá Mặt Trăng); thẻ `full_moon_card`. Ảnh đèn hình cầu (`tray_garden_lamp`) thôi dùng từ SK-117 lô 3.
 - **Không dùng:** phi hành gia, cờ, dấu chân, xe trên Mặt Trăng; tên chương trình bay; ảnh Trung thu có mặt người (bài không có ảnh Trung thu, chỉ có chữ ở ví dụ).
 - **Không dùng ảnh Mặt Trời chụp từ vũ trụ** ở bài này (Quyết định 7 chỉ cho bài 3, 8): ba lựa chọn "Mặt Trời" (câu w1, q1, q3) là ảnh `q3_sun` của *Núi lửa*, chụp từ mặt đất.
-- **Dùng lại từ bài khác:** bài một `q3_night`; bài hai `q1_moon`; bài ba `explore_far_suns`, `tray_lantern`; *Núi lửa* `q3_sun`; *Bề mặt Trái Đất* bài 1 `surface`, `tray_lake`; *Giông, sấm và sét* `tray_white_cloud`; *Vỏ Trái Đất* `tray_deep_ocean`.
-- **Dùng lại trong bài:** `explore_shapes` (câu w3, q6, món kệ, thẻ `q4_crescent`), `explore_sunlit` (món kệ, thẻ `q4_half`, từ `half_moon`), `explore_moon_rock` (thẻ `q2_craters`, từ `crater`), `explore_phases` (từ `phase`), `q5_between` (từ `new_moon`).
-- **Màu:** Học: Hình dạng `cham`, Nhờ ánh Mặt Trời `vang_hoe`, Quanh Trái Đất `do_son`, Phần sáng ta thấy `gi_dong`, Đá Mặt Trăng `nau_dat`. Chơi: Trăng lưỡi liềm `cham`, Trăng bán nguyệt `gi_dong`, Trăng tròn `vang_hoe`, nhóm `limit` `do_son`.
+- **Dùng lại từ bài khác:** bài một `q3_night`; bài hai `q1_moon`; bài ba `explore_far_suns`; *Núi lửa* `q3_sun`; *Bề mặt Trái Đất* bài 1 `surface`, `tray_lake`; *Giông, sấm và sét* `q1_white`; *Vỏ Trái Đất* `tray_deep_ocean`.
+- **Dùng lại trong bài:** `explore_shapes` (câu w3, q6, thẻ `q4_crescent`), `explore_sunlit` (thẻ `q4_half`, từ `half_moon`), `explore_moon_rock` (thẻ `q2_craters`, từ `crater`), `explore_phases` (từ `phase`), `q5_between` (từ `new_moon`).
+- **Bài khác dùng lại:** `tray_full_sea` (*Đại dương* bài 3, Scientist *Mặt Trăng và thuỷ triều*); `explore_moon_orbit` (bài tám, thẻ Chơi `tray_rare` cắt vuông).
+- **Màu:** Học: Hình dạng `cham`, Nhờ ánh Mặt Trời `vang_hoe`, Quanh Trái Đất `do_son`, Phần sáng ta thấy `gi_dong`, Đá Mặt Trăng `nau_dat`. Chơi: bảng `cycle` không có màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: new_moon, half_moon, crater).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, tám món.
+  - Chơi (SK-117 lô 3): `arrange_board` (`arrange`), `layout: cycle`, bốn ô, `fixed: arrange_s1`, ba thẻ bé đặt, không nhãn mũi tên, không `background_image`. Dòng `id:` để trống (chạy `ids`); `id` khay cũ `09fc7184-d0d2-4259-9f0a-65ec0aea3495` thôi dùng.
   - Khởi động: `single_choice` (w1, `recall_from.lesson: he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`), `true_false` (w2 Đúng, `recall_from.lesson: da-va-dat/vo-trai-dat`; w3 Đúng, `prior_knowledge`). DOK 1.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: moon_phases_earth_shadow`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài ba (bài mới): chạy `ids` cho bài ba trước bài này. `da-va-dat/vo-trai-dat` đã có id.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Trăng mảnh lúc chạng vạng, Trăng bán nguyệt ban đêm, Trăng tròn trên biển → đạt;
-  - chạm Đèn hình cầu → `has_limited`;
-  - chạm Trăng mảnh lúc chạng vạng, Trăng mảnh trước bình minh, Trăng tròn ban đêm (thiếu bán nguyệt) → `missing.tray_half_group`; chạm Trăng bán nguyệt trên trời xanh → `full`; bỏ Trăng mảnh trước bình minh, đặt Trăng bán nguyệt trên trời xanh → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Trăng lưỡi liềm, Trăng bán nguyệt, Trăng tròn · Tự phát sáng".
+  - ô một đã có "Full Moon"; đặt Shrinking Moon, Thin crescent, Growing Moon theo chiều mũi tên → `done`;
+  - đặt Growing Moon vào ô hai → thẻ bật lại, hiện `feedback` của Growing Moon.
 - **Chạy thử:** SK-065 mục H7 gợi ý chơi bài này trên iPhone 16 (có cả ảnh trăng thật và sơ đồ giấy cắt).
 - **Số từ EN trên một màn:** Học khoảng ba mươi hai từ (mục tiêu tám, hướng dẫn ba, năm nhãn tám, câu dài nhất chín, ô Từ mới sáu). Quiz nhiều chữ nhất: q5 (câu hỏi mười, ba nhãn mười sáu), q3 (câu hỏi mười, hướng dẫn năm, bốn nhãn bảy), q6 (khoảng hai mươi mốt).
-- **Từ EN có thể ngoài Starters/Movers:** crescent, half Moon, new Moon, full Moon, crater, phase, Moon rock, lit, lava, patch, scientist, torch, lantern, Mid-Autumn, Korea, Japan.
+- **Từ EN có thể ngoài Starters/Movers:** crescent, half Moon, new Moon, full Moon, crater, phase, Moon rock, lit, lava, patch, scientist, torch, shrinking, Mid-Autumn, Korea, Japan.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "bán nguyệt", "lưỡi liềm", "chạng vạng", "rạng sáng". Nghe thử EN "crescent", "Mid-Autumn".
 - **Bộ thẻ:** `set: solar_system`.

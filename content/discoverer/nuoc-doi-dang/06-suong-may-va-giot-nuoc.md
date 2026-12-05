@@ -418,7 +418,7 @@ feedback.en: Snow is ice on the ground, not floating drops.
 feedback.vi: Tuyết là băng nằm trên mặt đất, không phải giọt nước lơ lửng.
 label.en: snow
 label.vi: tuyết
-image.brief: Dùng lại hình `tray_snow` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
+image.brief: Dùng lại hình `q4_winter` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): winter snow Australian Alps snow gums
 image.alt.en: Snowy hills in winter
 image.alt.vi: Đồi núi phủ tuyết mùa đông
 
@@ -617,7 +617,7 @@ image.alt.vi: Những giọt sương tròn lấp lánh chụp gần
 - **Nền Chơi `stack` (SK-117 lô 2, hình mới):** giấy cắt 5:6, ba tầng trời · khoảng không thung lũng · ngọn cỏ; không mây, sương mù, giọt nước (brief ở `background_image.brief`).
 - **Ảnh mới cần tìm (bảy):** ô Học `explore_condense` (bò rừng bison thở ra làn trắng sáng giá lạnh, designer đã chọn), `explore_dew` (sương trên mạng nhện), `explore_fog` (sương mù thung lũng, nhìn từ trên cao); thẻ Chơi `tray_dew_grass` (sương trên ngọn cỏ); từ `fog` (sương mù bờ biển đá, không cầu; gốc trước là món kệ `tray_sea_fog`, SK-117 lô 2); thẻ từ `q2_condense` (cốc nước đá đọng giọt ngoài, không nhãn hiệu); thẻ thưởng `dewdrops_card` (giọt sương trên lá, macro). Ảnh `tray_peak_cloud` (dãy Ergaki) chuyển gốc sang thẻ Chơi bài 7 (cùng khoá).
 - **Dùng lại trong chủ đề:** bài 5 `explore_evaporate` (ô đầu, thẻ `q2_evaporate`), `explore_faster` (câu w1); bài 3 `explore_melt` (thẻ `q2_melt`); bài 2 `explore_sky` (câu w2). Key bài 2, 3 theo `_topic.md` mục "Hình dùng chung".
-- **Dùng lại từ chủ đề khác:** *Nắng, mưa, gió, mây* `explore_cloudy`; *Bầu trời ngày và đêm* (Explorer) `explore_sunrise`; *Đại dương* bài 6 `w1_sand`, bài 2 `crystal`; *Núi lửa* `q1_ice`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_river`, `q2_cloud` (thẻ Chơi `arrange_cloud`, cắt vuông); *Trái Đất quay quanh Mặt Trời* `tray_snow`. SK-117 lô 2 bỏ món `tray_stream`, `tray_waterfall` (không còn dùng `q3_waterfall` của *Đại dương* bài 3 ở bài này).
+- **Dùng lại từ chủ đề khác:** *Nắng, mưa, gió, mây* `explore_cloudy`; *Bầu trời ngày và đêm* (Explorer) `explore_sunrise`; *Đại dương* bài 6 `w1_sand`, bài 2 `crystal`; *Núi lửa* `q1_ice`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_river`, `q2_cloud` (thẻ Chơi `arrange_cloud`, cắt vuông); *Trái Đất quay quanh Mặt Trời* `q4_winter` (trước SK-117 lô 3 là `tray_snow`). SK-117 lô 2 bỏ món `tray_stream`, `tray_waterfall` (không còn dùng `q3_waterfall` của *Đại dương* bài 3 ở bài này).
 - **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_dew` (ô Học, lựa chọn `q1_dew`); `explore_fog` (ô Học, thẻ Chơi `arrange_fog`, hình câu q5); `explore_condense` (ô Học, lựa chọn `q3_breath`, từ `mist`); `q2_condense` (thẻ q2, từ `condense`; designer vòng 2 đổi sang `Cold water (1733066814).jpg`, hình câu q6 giữ ảnh cũ `川越 水` làm ảnh riêng); `explore_cloudy` của #5 (câu w3, lựa chọn `q3_cloud`, từ `droplet`); `tray_dew_grass` (thẻ Chơi, từ `dew`); ảnh sương mù bờ biển (từ `fog`, một chỗ). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác; không thẻ Chơi nào là lựa chọn hay thẻ Quiz.
 - **Không dùng:** nồi, ấm, bếp, làn trắng trên nồi (bài không có ô "Cùng người lớn"); đồ uống có nhãn hiệu; ảnh cầu Cổng Vàng hay công trình nổi tiếng trong sương mù; bản đồ, ảnh vệ tinh.
 - **Màu:** Học: Vào không khí `vang_hoe`, Ngưng tụ `gi_dong`, Sương `cham`, Mây và sương mù `nau_dat`. Chơi: bảng `stack` không màu nhóm; màu ba tầng nằm ở nền.

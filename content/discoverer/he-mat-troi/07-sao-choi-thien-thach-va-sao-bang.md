@@ -202,7 +202,7 @@ label.vi: Sao chổi
 color: gi_dong
 sentence.en: A comet is a ball of ice and dust.
 sentence.vi: Sao chổi là một khối băng lẫn bụi.
-image.brief: [ảnh] Một sao chổi sáng trên bầu trời đêm hay lúc chạng vạng: đầu sáng mờ, đuôi dài toả ra một phía, chụp từ mặt đất; mép dưới khung có đồi, rặng cây hay núi in đen; không người, không đèn thành phố gần, không chữ, không khung ngày giờ (ví dụ ảnh sao chổi năm 2020 hay năm 1997 có giấy phép PD hay CC BY; ảnh ESO ghi CC BY 4.0 được nhận). Món kệ `tray_comet`, lựa chọn câu q1, q3, q5, thẻ câu q2, câu w1 bài 8 và từ `comet` dùng lại ảnh này. Từ khoá tìm ảnh (EN): comet tail night sky landscape
+image.brief: [ảnh] Một sao chổi sáng trên bầu trời đêm hay lúc chạng vạng: đầu sáng mờ, đuôi dài toả ra một phía, chụp từ mặt đất; mép dưới khung có đồi, rặng cây hay núi in đen; không người, không đèn thành phố gần, không chữ, không khung ngày giờ (ví dụ ảnh sao chổi năm 2020 hay năm 1997 có giấy phép PD hay CC BY; ảnh ESO ghi CC BY 4.0 được nhận). Lựa chọn câu q1, q3, thẻ câu q2, câu w1 bài 8 và từ `comet` dùng lại ảnh này. Từ khoá tìm ảnh (EN): comet tail night sky landscape
 image.alt.en: A fuzzy light with a long glowing tail
 image.alt.vi: Đốm sáng mờ có cái đuôi dài phát sáng
 examples.1.en: it goes around the Sun, too
@@ -242,7 +242,7 @@ label.vi: Thiên thạch
 color: nau_dat
 sentence.en: A space rock that reaches the ground is a meteorite.
 sentence.vi: Hòn đá từ vũ trụ rơi tới mặt đất gọi là thiên thạch.
-image.brief: [ảnh] Một hòn thiên thạch sẫm màu, vỏ đen mỏng, nằm trên nền băng tuyết trắng ở Nam Cực, chụp gần vừa; có thể thấy mép găng tay hay dụng cụ ở mép khung, không thấy mặt người; không có thẻ số, nhãn, chữ, thước đo trong khung (ảnh NASA, phạm vi công cộng; nếu ảnh có thẻ số trên băng thì cắt khung bỏ). Món kệ `tray_meteorite`, lựa chọn câu q3, thẻ câu q4, câu w1 bài 8 dùng lại ảnh này. Từ khoá tìm ảnh (EN): meteorite on ice Antarctica NASA
+image.brief: [ảnh] Một hòn thiên thạch sẫm màu, vỏ đen mỏng, nằm trên nền băng tuyết trắng ở Nam Cực, chụp gần vừa; có thể thấy mép găng tay hay dụng cụ ở mép khung, không thấy mặt người; không có thẻ số, nhãn, chữ, thước đo trong khung (ảnh NASA, phạm vi công cộng; nếu ảnh có thẻ số trên băng thì cắt khung bỏ). Thẻ Chơi `tray_meteorite`, lựa chọn câu q3, thẻ câu q4, câu w1 bài 8 dùng lại ảnh này. Từ khoá tìm ảnh (EN): meteorite on ice Antarctica NASA
 image.alt.en: A dark rock lying on white ice
 image.alt.vi: Hòn đá sẫm màu nằm trên băng trắng
 examples.1.en: most are small, like pebbles
@@ -286,133 +286,85 @@ term_keys: comet, shooting_star, meteorite
 
 ## Chơi
 
-> "Tìm một sao chổi, một sao băng và một thiên thạch". Kệ chín ảnh, khay ba chỗ. Ba nhóm `required` (mỗi nhóm hai ảnh khác nhau), một nhóm `limit` "Không đến từ vũ trụ" có ba bẫy, mỗi bẫy giống một nhóm:
-> - tia sét: vệt sáng ngoằn ngoèo trên trời đêm, giống sao băng (nối *Giông, sấm và sét*);
-> - pháo hoa: những vệt sáng có đuôi trên trời đêm, giống sao chổi, sao băng (nối Explorer *Các vì sao*);
-> - hòn cuội: hòn đá trên mặt đất, giống thiên thạch.
-> Cả kệ là ảnh chụp.
+> SK-117 lô 3 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `f5a43ee7-…` thôi dùng) đổi sang ráp chuỗi `arrange_board` `row` (`causal_chain`), **bậc 2, mắt giữa trống**: năm ô, hai ô mốc ở hai đầu ("Rock in space" · "Hòn đá ngoài vũ trụ" và "Big ones make craters" · "Đá lớn tạo ra hố"), bé đặt ba thẻ ở giữa, **không nhãn mũi tên**. Chuỗi: Hòn đá ngoài vũ trụ → Lao vào không khí → Cháy sáng rực → Rơi tới mặt đất → Đá lớn tạo ra hố. Trò chơi dùng ngay ý chính hai, ba và ô Hố thiên thạch: sao băng và thiên thạch là **cùng một hòn đá** ở hai lúc khác nhau.
+> **Đã kiểm ý chính như Bảng rà dặn:** ý chính hai ("hòn đá nhỏ cháy sáng trong không khí") và ý ba ("rơi tới mặt đất là thiên thạch") đúng là một chuỗi, nên giữ `row`. Sao chổi (ý chính một) không ở trong chuỗi; ý đó còn ở câu q1, q2, q3, q5. Chuỗi thêm ô mốc cuối "hố" (ô Học thứ năm) để hai đầu đều cố định, đúng dạng mắt giữa trống của Bảng rà.
+> Kiểm trùng Quiz: câu q4 (`order_sequence`) xếp ba bước ngoài vũ trụ → vệt sáng → trên mặt đất, trùng ba ô của chuỗi. Chơi dài hơn (thêm ô lao vào không khí và ô hố), không thẻ nào trùng ảnh câu q4 (ô mốc đầu là ảnh tiểu hành tinh khác `q4_space`, ô cháy sáng là ảnh sao băng rất sáng, không phải `explore_shooting_star`). Vẫn là trùng một phần; ghi cho pm (đề xuất ở ticket). Hai thẻ `tray_fireball`, `tray_meteorite` giữ ảnh của món khay cũ, vốn là ảnh của lựa chọn câu q5, q3 (cảnh báo `option_and_card` có từ trước, không tăng).
+> Bỏ khay cũ: hai sao chổi, sao băng mảnh, thiên thạch sắt (nhóm sao chổi, sao băng, thiên thạch cũ) và tia sét, pháo hoa, hòn cuội (nhóm `limit`). **Ảnh gốc chuyển chỗ:** `tray_comet_two` → lựa chọn `q5_comet` (từ `tail` trỏ theo); `tray_iron_meteorite` → thẻ từ `q2_meteorite` (từ `meteorite` trỏ theo). `tray_comet`, `tray_meteor`, `tray_lightning`, `tray_fireworks`, `tray_pebble` là "Dùng lại hình", bỏ không ảnh hưởng gốc.
+> Năm thẻ ảnh chụp, cắt vuông 1:1: hai thẻ giữ khoá ảnh khay cũ, **ba ảnh mới** (`arrange_space_rock`, `arrange_our_air`, `arrange_crater`). Không dùng `explore_crater` (lựa chọn `q3_crater`), `q4_space` (thẻ câu q4).
+> [CẦN KIỂM] Phần lớn hòn đá cháy hết trên cao; chỉ hòn lớn hơn mới còn sót phần rơi tới mặt đất; chỉ hòn rất lớn mới tạo ra hố. Nhãn "Big ones make craters" nói rõ "hòn lớn"; `feedback` thẻ "Lands on the ground" nói "còn sót một phần". Ảnh tiểu hành tinh ở ô mốc to hơn hòn đá thành sao băng rất nhiều; thẻ chỉ minh hoạ "đá ngoài vũ trụ" (như `q4_space`).
 
-### tray
-id: f5a43ee7-8ee2-4ade-a8d7-9e7a136e7e60
-type: build_tray
+### arrange
+id: f07ca931-3537-4dce-a06f-ba02bde4b319
+type: arrange_board
 version: 1
-prompt.en: Find a comet, a shooting star and a meteorite
-prompt.vi: Tìm một sao chổi, một sao băng và một thiên thạch
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one of each. Some lights are not from space.
-messages.start.vi: Em chọn mỗi loại một hình nhé. Có ánh sáng không đến từ vũ trụ.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! All three come from space.
-messages.balanced.vi: Tuyệt! Cả ba đều đến từ vũ trụ.
-messages.has_limited.en: That one is not from space.
-messages.has_limited.vi: Thứ đó không đến từ vũ trụ.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-messages.missing.tray_comet_group.en: You still need an icy comet with a tail.
-messages.missing.tray_comet_group.vi: Em còn thiếu một sao chổi có đuôi.
-messages.missing.tray_shooting_group.en: You still need a shooting star.
-messages.missing.tray_shooting_group.vi: Em còn thiếu một sao băng.
-messages.missing.tray_meteorite_group.en: You still need a space rock on the ground.
-messages.missing.tray_meteorite_group.vi: Em còn thiếu một hòn đá vũ trụ nằm trên mặt đất.
+layout: row
+prompt.en: Follow a space rock all the way to Earth.
+prompt.vi: Em lần theo hòn đá từ vũ trụ tới tận Trái Đất.
+fixed: arrange_s1, arrange_s5
+messages.start.en: The rock in space and the crater are set.
+messages.start.vi: Hòn đá ngoài vũ trụ và cái hố đã đặt sẵn.
+messages.done.en: Great! The same rock is a shooting star, then a meteorite.
+messages.done.vi: Tuyệt! Cùng một hòn đá, lúc đầu là sao băng, sau đó là thiên thạch.
+> `prompt` tám từ; `start` chín từ; `done` hai câu, một và mười từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, năm nhãn thẻ, ba `feedback`).
 
-#### group tray_comet_group
-label.en: Comet
-label.vi: Sao chổi
-color: gi_dong
-role: required
+#### slot arrange_s1
+answer: arrange_space_rock
 
-#### group tray_shooting_group
-label.en: Shooting star
-label.vi: Sao băng
-color: vang_hoe
-role: required
+#### slot arrange_s2
+answer: arrange_our_air
 
-#### group tray_meteorite_group
-label.en: Meteorite
-label.vi: Thiên thạch
-color: nau_dat
-role: required
+#### slot arrange_s3
+answer: tray_fireball
 
-#### group tray_not_space
-label.en: Not from space
-label.vi: Không đến từ vũ trụ
-color: do_son
-role: limit
+#### slot arrange_s4
+answer: tray_meteorite
 
-#### item tray_comet
-label.en: Comet with a long tail
-label.vi: Sao chổi đuôi dài
-group: tray_comet_group
-image.brief: Dùng lại hình `explore_comet`. Từ khoá tìm ảnh (EN): comet tail night sky landscape
-image.alt.en: A fuzzy light with a long glowing tail
-image.alt.vi: Đốm sáng mờ có cái đuôi dài phát sáng
+#### slot arrange_s5
+answer: arrange_crater
 
-#### item tray_lightning
-label.en: Lightning
-label.vi: Tia sét
-group: tray_not_space
-image.brief: Dùng lại hình `explore_lightning` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): lightning bolt night sky field
-image.alt.en: A lightning bolt in the night sky
-image.alt.vi: Tia sét trên bầu trời đêm
-
-#### item tray_fireball
-label.en: Very bright shooting star
-label.vi: Sao băng rất sáng
-group: tray_shooting_group
-image.brief: [ảnh] Một sao băng rất sáng, vệt dày, đầu vệt loé xanh lục hay trắng, vạch qua bầu trời đêm trên núi hay mặt hồ; khác ảnh `explore_shooting_star` (vệt to, sáng hơn, cảnh khác); chỉ một vệt chính; không người, không chữ, không vệt máy bay (ảnh PD hay CC BY). Câu q5 (lựa chọn đúng) và từ `meteor_shower` dùng lại ảnh này. Từ khoá tìm ảnh (EN): bright fireball meteor night sky
-image.alt.en: A very bright streak over the mountains
-image.alt.vi: Vệt sáng rực vụt qua trên dãy núi
-
-#### item tray_meteorite
-label.en: Meteorite on ice
-label.vi: Thiên thạch trên băng
-group: tray_meteorite_group
-image.brief: Dùng lại hình `explore_meteorite`. Từ khoá tìm ảnh (EN): meteorite on ice Antarctica NASA
+#### card tray_meteorite
+label.en: Lands on the ground
+label.vi: Rơi tới mặt đất
+feedback.en: Some rock is left. Where does it end up?
+feedback.vi: Còn sót lại một phần đá. Nó dừng lại ở đâu?
+image.brief: Ô cắt vuông 1:1 từ ảnh `explore_meteorite` (chép credit, chỉ thêm crop; hòn đá sẫm ở giữa khung). Từ khoá tìm ảnh (EN): meteorite on ice Antarctica NASA
 image.alt.en: A dark rock lying on white ice
 image.alt.vi: Hòn đá sẫm màu nằm trên băng trắng
 
-#### item tray_fireworks
-label.en: Fireworks
-label.vi: Pháo hoa
-group: tray_not_space
-image.brief: Dùng lại hình `tray_fireworks` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): fireworks night sky
-image.alt.en: Bursts of coloured sparks
-image.alt.vi: Những chùm tia lửa nhiều màu
+#### card arrange_space_rock
+label.en: Rock in space
+label.vi: Hòn đá ngoài vũ trụ
+image.brief: [ảnh] Ảnh chụp thật một tiểu hành tinh nhỏ hay một mặt trăng đá nhỏ xù xì ngoài vũ trụ, trên nền đen (ảnh tàu thăm dò NASA hay ESA ghi PD hoặc CC BY, ví dụ Eros, Itokawa, Ryugu, Phobos; đọc dòng credit ở trang gốc); **phải khác ảnh `q4_space`** đã chọn (khác vật, khác dáng); không phải tranh vẽ, không có Trái Đất, tàu, chữ, logo. Thẻ vuông 1:1, khối đá trọn vẹn giữa khung. Ảnh đã chọn: tiểu hành tinh 433 Eros do tàu NEAR của NASA chụp (PD). Từ khoá tìm ảnh (EN): asteroid Eros photo NASA OR Itokawa
+image.alt.en: A lumpy grey rock floating in space
+image.alt.vi: Hòn đá xám lồi lõm trôi trong vũ trụ
+> Ô mốc đầu, không cần `feedback`.
 
-#### item tray_comet_two
-label.en: Comet with two tails
-label.vi: Sao chổi hai đuôi
-group: tray_comet_group
-image.brief: [ảnh] Một sao chổi sáng có hai đuôi thấy rõ (một đuôi xanh lam thẳng, một đuôi trắng hơi cong) trên bầu trời đêm, mép dưới có rặng cây hay đồi in đen; khác ảnh `explore_comet` (cảnh khác, hai đuôi); không người, không chữ, không khung ngày giờ (ảnh PD hay CC BY). Từ `tail` dùng lại ảnh này. Từ khoá tìm ảnh (EN): comet two tails blue white night
-image.alt.en: A glowing ball with two long tails
-image.alt.vi: Đốm sáng có hai cái đuôi dài
-> [CẦN KIỂM] Sao chổi có thể có hai đuôi: đuôi khí (xanh lam, thẳng) và đuôi bụi (trắng, cong). Chữ cho trẻ chỉ nói "hai đuôi".
+#### card tray_fireball
+label.en: Burns bright
+label.vi: Cháy sáng rực
+feedback.en: Rushing through air makes it hot. Then what?
+feedback.vi: Lao qua không khí làm nó nóng lên. Rồi sao nữa?
+image.brief: [ảnh] Một sao băng rất sáng, vệt dày, đầu vệt loé xanh lục hay trắng, vạch qua bầu trời đêm trên núi hay mặt hồ; khác ảnh `explore_shooting_star` (vệt to, sáng hơn, cảnh khác); chỉ một vệt chính; không người, không chữ, không vệt máy bay (ảnh PD hay CC BY). Câu q5 (lựa chọn đúng) và từ `meteor_shower` dùng lại ảnh này. Thẻ vuông 1:1, giữ đầu vệt sáng trong khung. Từ khoá tìm ảnh (EN): bright fireball meteor night sky
+image.alt.en: A very bright streak over the mountains
+image.alt.vi: Vệt sáng rực vụt qua trên dãy núi
 
-#### item tray_pebble
-label.en: Pebble from a stream
-label.vi: Hòn cuội ở suối
-group: tray_not_space
-image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
-image.alt.en: A smooth stone
-image.alt.vi: Hòn đá cuội
+#### card arrange_crater
+label.en: Big ones make craters
+label.vi: Đá lớn tạo ra hố
+image.brief: [ảnh] Một hố thiên thạch tròn khác Meteor Crater của `explore_crater`. Ảnh đã chọn: hố Tenoumer ở Mauritania (Michael Dennig, PD), chụp từ trên cao hay từ vành hố, thấy rõ lòng hố tròn và vành nhô lên; không toà nhà, đường lớn, xe, người, chữ, logo (ảnh PD hay CC BY; ảnh vệ tinh NASA nếu rõ). Thẻ vuông 1:1, cả vành hố nằm trong khung. Từ khoá tìm ảnh (EN): Tenoumer crater aerial
+image.alt.en: A round crater with a raised rim
+image.alt.vi: Cái hố tròn có vành nhô cao
+> Ô mốc cuối, không cần `feedback`. [CẦN KIỂM] Hố Tenoumer ở Mauritania, rộng khoảng một ki-lô-mét chín (designer ghi "Đức" ở Thảo luận, có lẽ vì tên ảnh tiếng Đức "Krater"). Chữ cho trẻ không nêu tên, số.
 
-#### item tray_iron_meteorite
-label.en: Iron meteorite
-label.vi: Thiên thạch sắt
-group: tray_meteorite_group
-image.brief: [ảnh] Một khối thiên thạch sắt màu nâu sẫm, mặt có nhiều vết lõm tròn như dấu ngón tay ấn, đặt trên nền trơn sáng, chụp gần; không có thẻ tên, nhãn số, chữ, thước đo, tay người (ảnh PD hay CC BY; ảnh thiên thạch sắt trong bài lưu kho *Nhà địa chất làm gì?* câu q6 có thể dùng lại nếu giấy phép đúng). Thẻ câu q2 và từ `meteorite` dùng lại ảnh này. Từ khoá tìm ảnh (EN): iron meteorite specimen thumbprints
-image.alt.en: A heavy brown metal rock with dents
-image.alt.vi: Khối kim loại nâu sẫm nặng, có nhiều vết lõm
-> Ảnh thiên thạch sắt của bài lưu kho `da-va-dat/nha-dia-chat-lam-gi` (q6, mảnh Sikhote-Alin) đã có trong file chọn ảnh của bài đó; designer chép mục ảnh sang file chọn ảnh bài này nếu hợp (bài đang dùng không "Dùng lại hình" của bài lưu kho, theo `_topic.md` *Đá và đất*).
-
-#### item tray_meteor
-label.en: Shooting star
-label.vi: Sao băng
-group: tray_shooting_group
-image.brief: Dùng lại hình `explore_shooting_star`. Từ khoá tìm ảnh (EN): meteor streak night sky Perseid
-image.alt.en: A bright streak across the night sky
-image.alt.vi: Vệt sáng vụt qua bầu trời đêm
+#### card arrange_our_air
+label.en: Hits our air
+label.vi: Lao vào không khí
+feedback.en: Before it can burn, what must it rush into?
+feedback.vi: Trước khi cháy, nó phải lao vào đâu?
+image.brief: [ảnh] Ảnh chụp thật từ trạm vũ trụ quốc tế (NASA, phạm vi công cộng): mép cong của Trái Đất, phía trên là **lớp không khí mỏng phát sáng xanh lam** viền quanh, rồi tới nền vũ trụ đen; không thấy vùng Đông Nam Á, không có phần nào của trạm, tấm pin, chữ, khung ngày giờ. Thẻ vuông 1:1, viền xanh nằm ngang giữa khung. Từ khoá tìm ảnh (EN): Earth atmosphere limb ISS photo blue layer
+image.alt.en: A thin blue layer of air around Earth
+image.alt.vi: Lớp không khí mỏng màu xanh bao quanh Trái Đất
+> Năm thẻ, ba thẻ bé đặt (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất hai mươi mốt ký tự ("Big ones make craters"), từ EN dài nhất bảy ký tự; VI dài nhất mười chín ("Hòn đá ngoài vũ trụ"). `feedback` dài nhất chín từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
 
 ## Quiz
 
@@ -508,7 +460,7 @@ image.alt.vi: Hành tinh màu đỏ cam
 #### bank q2_meteorite
 label.en: meteorite
 label.vi: thiên thạch
-image.brief: Dùng lại hình `tray_iron_meteorite`. Từ khoá tìm ảnh (EN): iron meteorite specimen thumbprints
+image.brief: [ảnh] Một khối thiên thạch sắt màu nâu sẫm, mặt có nhiều vết lõm tròn như dấu ngón tay ấn, đặt trên nền trơn sáng, chụp gần; không có thẻ tên, nhãn số, chữ, thước đo, tay người (ảnh PD hay CC BY). Từ `meteorite` dùng lại ảnh này. (SK-117 lô 3: ảnh gốc chuyển từ món khay cũ `tray_iron_meteorite` sang thẻ này, cùng ảnh, cùng bản cắt.) Từ khoá tìm ảnh (EN): iron meteorite specimen thumbprints
 image.alt.en: A heavy brown metal rock with dents
 image.alt.vi: Khối kim loại nâu sẫm nặng, có nhiều vết lõm
 
@@ -628,7 +580,7 @@ explanation_correct.en: A shooting star burns up in a flash.
 explanation_correct.vi: Sao băng cháy hết chỉ trong chớp mắt.
 explanation_wrong.en: A shooting star flashes by and is gone.
 explanation_wrong.vi: Sao băng vụt qua rồi tắt ngay.
-> DOK 2: so sánh ba vật sáng theo thời gian bé thấy được: sao băng (ví dụ ba ô Sao băng), sao chổi (ví dụ bốn ô Sao chổi), Sao Mai (bài 5, câu q6). Ba ảnh khác ảnh câu q1 ở lựa chọn đúng (ảnh sao băng rất sáng của kệ), để câu không lặp câu q1.
+> DOK 2: so sánh ba vật sáng theo thời gian bé thấy được: sao băng (ví dụ ba ô Sao băng), sao chổi (ví dụ bốn ô Sao chổi), Sao Mai (bài 5, câu q6). Ba ảnh khác ảnh câu q1 ở lựa chọn đúng (ảnh sao băng rất sáng `tray_fireball`, nay là thẻ Chơi), để câu không lặp câu q1.
 
 #### option q5_comet
 correct: false
@@ -636,9 +588,10 @@ feedback.en: A comet stays in the sky for many nights.
 feedback.vi: Sao chổi ở trên trời nhiều đêm liền.
 label.en: comet
 label.vi: sao chổi
-image.brief: Dùng lại hình `tray_comet_two`. Từ khoá tìm ảnh (EN): comet two tails blue white night
+image.brief: [ảnh] Một sao chổi sáng có hai đuôi thấy rõ (một đuôi xanh lam thẳng, một đuôi trắng hơi cong) trên bầu trời đêm, mép dưới có rặng cây hay đồi in đen; khác ảnh `explore_comet` (cảnh khác, hai đuôi); không người, không chữ, không khung ngày giờ (ảnh PD hay CC BY). Từ `tail` dùng lại ảnh này. (SK-117 lô 3: ảnh gốc chuyển từ món khay cũ `tray_comet_two` sang lựa chọn này, cùng ảnh, cùng bản cắt.) Từ khoá tìm ảnh (EN): comet two tails blue white night
 image.alt.en: A glowing ball with two long tails
 image.alt.vi: Đốm sáng có hai cái đuôi dài
+> [CẦN KIỂM] Sao chổi có thể có hai đuôi: đuôi khí (xanh lam, thẳng) và đuôi bụi (trắng, cong). Chữ cho trẻ chỉ nói "hai đuôi".
 
 #### option q5_venus
 correct: false
@@ -722,7 +675,7 @@ term.en: meteorite
 term.vi: thiên thạch
 example.en: This heavy meteorite is made of metal.
 example.vi: Hòn thiên thạch nặng này làm bằng kim loại.
-image.brief: Dùng lại hình `tray_iron_meteorite`. Từ khoá tìm ảnh (EN): iron meteorite specimen thumbprints
+image.brief: Dùng lại hình `q2_meteorite`. Từ khoá tìm ảnh (EN): iron meteorite specimen thumbprints
 image.alt.en: A heavy brown metal rock with dents
 image.alt.vi: Khối kim loại nâu sẫm nặng, có nhiều vết lõm
 > Ba từ core, trong giới hạn Discoverer. [Nghe thử] giọng EN đọc "meteorite".
@@ -734,7 +687,7 @@ term.en: tail
 term.vi: đuôi
 example.en: Near the Sun, the comet grows a tail.
 example.vi: Tới gần Mặt Trời, sao chổi mọc ra đuôi.
-image.brief: Dùng lại hình `tray_comet_two`. Từ khoá tìm ảnh (EN): comet two tails blue white night
+image.brief: Dùng lại hình `q5_comet`. Từ khoá tìm ảnh (EN): comet two tails blue white night
 image.alt.en: A glowing ball with two long tails
 image.alt.vi: Đốm sáng có hai cái đuôi dài
 
@@ -771,28 +724,26 @@ image.alt.vi: Sao chổi sáng có đuôi dài
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt:** không có hình mới. Câu w2 dùng lại bốn hình giấy cắt của bài 1, 2 (`q1`, `explore_spin` ở bài 1; `explore_orbit`, `explore_system` ở bài 2): cả câu là giấy cắt.
-- **Ảnh mới cần tìm (chín):** sao chổi (`explore_comet`), sao chổi hai đuôi (`tray_comet_two`), sao băng (`explore_shooting_star`), sao băng rất sáng (`tray_fireball`), thiên thạch trên băng Nam Cực (`explore_meteorite`), thiên thạch sắt (`tray_iron_meteorite`), hố thiên thạch ở sa mạc (`explore_crater`), tiểu hành tinh thật (`q4_space`), sao chổi cho thẻ (`comet_card`). Ưu tiên NASA, Cục Địa chất Hoa Kỳ (phạm vi công cộng), ESO (CC BY 4.0); đọc dòng credit ở trang gốc.
-- **Ba ảnh sao chổi** khác nhau rõ (cảnh, số đuôi). **Hai ảnh sao băng** khác nhau rõ (vệt mảnh trên trời sao, vệt rất sáng trên núi). Không ảnh nào là ảnh ghép nhiều vệt sao băng (ảnh ghép nhiều lần chụp không phải điều mắt thấy).
-- **Kệ Chơi chín ảnh**, khi che nhãn vẫn chia được ba nhóm và ba bẫy: tia sét (vệt ngoằn ngoèo, có mây) khác sao băng (vệt thẳng, trời sao); pháo hoa (chùm tia nhiều màu, gần mái nhà) khác sao chổi; hòn cuội (nhẵn, sáng màu, ở suối) khác thiên thạch (sẫm, vỏ đen, trên băng hay nền trơn).
-- **Dùng lại:** bài 3 `explore_far_suns`; bài 4 `explore_shapes`; bài 5 `explore_mars`, `tray_jupiter`, `q6`; bài 6 `explore_saturn`; bài 1 `q1`, `explore_spin`; bài 2 `explore_orbit`, `explore_system`; *Vì sao khủng long biến mất?* `explore_rock`; *Giông, sấm và sét* `explore_lightning`; Explorer *Các vì sao* `tray_fireworks`, `explore_starry`; *Vì sao ta phải thở?* `w1_stone`; *Các loại đất* `tray_desert`; *Đất gồm những gì?* `soil`.
+- **Chơi (SK-117 lô 3):** bảng `row` năm thẻ ảnh chụp cắt vuông 1:1, hai ô mốc ở hai đầu. **Ba ảnh mới:** ô mốc đầu `arrange_space_rock` (tiểu hành tinh hay mặt trăng đá nhỏ thật, khác `q4_space`), `arrange_our_air` (lớp không khí xanh mỏng ở mép Trái Đất chụp từ trạm vũ trụ, không thấy Đông Nam Á, không thấy trạm), ô mốc cuối `arrange_crater` (hố thiên thạch khác Meteor Crater; đã chọn hố Tenoumer). Hai thẻ cắt vuông từ ảnh có sẵn: `tray_fireball`, `tray_meteorite` (từ `explore_meteorite`).
+- **Ảnh mới cần tìm:** sao chổi (`explore_comet`), sao chổi hai đuôi (`q5_comet`, ảnh gốc cũ của `tray_comet_two`), sao băng (`explore_shooting_star`), sao băng rất sáng (`tray_fireball`), thiên thạch trên băng Nam Cực (`explore_meteorite`), thiên thạch sắt (`q2_meteorite`, ảnh gốc cũ của `tray_iron_meteorite`), hố thiên thạch ở sa mạc (`explore_crater`), tiểu hành tinh thật (`q4_space`), sao chổi cho thẻ (`comet_card`), ba ảnh bảng Chơi ở trên. Ưu tiên NASA, Cục Địa chất Hoa Kỳ (phạm vi công cộng), ESO (CC BY 4.0); đọc dòng credit ở trang gốc.
+- **Ba ảnh sao chổi** khác nhau rõ (cảnh, số đuôi). **Hai ảnh sao băng** khác nhau rõ (vệt mảnh trên trời sao, vệt rất sáng trên núi). **Hai ảnh tiểu hành tinh** (`q4_space`, `arrange_space_rock`) và **hai ảnh hố** (`explore_crater`, `arrange_crater`) khác nhau rõ. Không ảnh nào là ảnh ghép nhiều vệt sao băng (ảnh ghép nhiều lần chụp không phải điều mắt thấy).
+- **Dùng lại:** bài 3 `explore_far_suns`; bài 4 `explore_shapes`; bài 5 `explore_mars`, `tray_jupiter`, `q6`; bài 6 `explore_saturn`; bài 1 `q1`, `explore_spin`; bài 2 `explore_orbit`, `explore_system`; *Vì sao khủng long biến mất?* `explore_rock`; Explorer *Các vì sao* `explore_starry`; *Các loại đất* `tray_desert`; *Đất gồm những gì?* `soil`. Kệ cũ dùng lại `explore_lightning`, `tray_fireworks`, `w1_stone`; SK-117 lô 3 bỏ các món đó.
 - **Không dùng:** tranh va chạm, cảnh cháy nổ, cảnh khủng long chết; ảnh người cầm thiên thạch thấy mặt; ảnh có thẻ số, thước đo, biển tên bảo tàng; vệt máy bay, vệ tinh giả làm sao băng.
-- **Một câu, một kệ, một kiểu hình:** mọi câu Quiz, câu w1 và kệ là ảnh chụp; câu w3 là tranh (một hình, không có lựa chọn); câu w2 toàn giấy cắt.
-- **Màu:** Học: Bầu trời đêm `cham`, Sao chổi `gi_dong`, Sao băng `vang_hoe`, Thiên thạch `nau_dat`, Hố thiên thạch `do_son`. Chơi: Sao chổi `gi_dong`, Sao băng `vang_hoe`, Thiên thạch `nau_dat`, nhóm `limit` `do_son`.
+- **Một câu, một bảng, một kiểu hình:** mọi câu Quiz, câu w1 và bảng Chơi là ảnh chụp; câu w3 là tranh (một hình, không có lựa chọn); câu w2 toàn giấy cắt.
+- **Màu:** Học: Bầu trời đêm `cham`, Sao chổi `gi_dong`, Sao băng `vang_hoe`, Thiên thạch `nau_dat`, Hố thiên thạch `do_son`. Chơi: bảng `row` không có màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: comet, shooting_star, meteorite).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi (SK-117 lô 3): `arrange_board` (`arrange`), `layout: row`, năm ô, `fixed: arrange_s1, arrange_s5`, ba thẻ bé đặt ở giữa, không nhãn mũi tên. Dòng `id:` để trống (chạy `ids`); `id` khay cũ `f5a43ee7-8ee2-4ade-a8d7-9e7a136e7e60` thôi dùng.
   - Khởi động: `single_choice` (w1), `fill_blank_bank` (w2), `true_false` (w3 Đúng). DOK 1.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `order_sequence` (q4, ba thẻ), `true_false` (q6 **Đúng**, `speaker: na`, `misconception: shooting_star_is_a_star`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ `he-mat-troi/cac-hanh-tinh-khong-lo` (w1, bài 6), `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam` (w2, bài 2), `khung-long/vi-sao-khung-long-bien-mat` (w3, có id). Bài 2, 6 phải có id trước.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Sao chổi đuôi dài, Sao băng, Thiên thạch trên băng → `balanced`;
-  - chạm Tia sét → `has_limited`;
-  - chạm Sao chổi hai đuôi, Sao chổi đuôi dài, Sao băng rất sáng (thiếu thiên thạch) → `missing.tray_meteorite_group`; chạm Hòn cuội → `full`; bỏ Sao chổi hai đuôi, đặt Thiên thạch sắt → `balanced`.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Sao chổi, Sao băng, Thiên thạch · Không đến từ vũ trụ".
+  - ô một "Rock in space" và ô năm "Big ones make craters" đã có; đặt Hits our air, Burns bright, Lands on the ground vào ô hai, ba, bốn → `done`;
+  - đặt Lands on the ground vào ô hai → thẻ bật lại, hiện `feedback` của thẻ đó.
 - **Số từ EN trên một màn:** Học khoảng ba mươi bốn từ (mục tiêu 9, hướng dẫn 3, năm nhãn 7, câu dài nhất 10, ô Từ mới 5), vượt ba mươi vì năm ô và mục tiêu dài (ba tên vật). Nếu PM muốn đúng ba mươi thì bỏ nhãn "Night sky" thành "Sky" và rút mục tiêu thành "I can tell comets and shooting stars apart." (khi đó thiên thạch không ở mục tiêu). Quiz nhiều chữ nhất: q6 (khoảng hai mươi tư từ), q3 (khoảng hai mươi từ).
-- **Từ EN có thể ngoài Starters/Movers:** comet, shooting star, meteorite, meteor shower, tail, crater, streak, flash, dusty, icy, burning up, Namibia, America, museums, fireworks, lightning, pebble, dents. Nghe thử giọng EN đọc "meteorite", "Namibia"; giọng VI đọc "thiên thạch", "Na-mi-bi-a".
+- **Từ EN có thể ngoài Starters/Movers:** comet, shooting star, meteorite, meteor shower, tail, crater, streak, flash, dusty, icy, burning up, Namibia, America, museums, rush, rim, dents. Nghe thử giọng EN đọc "meteorite", "Namibia"; giọng VI đọc "thiên thạch", "Na-mi-bi-a".
 - **Chính tả Anh:** "coloured" (alt dùng lại của Explorer).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—".

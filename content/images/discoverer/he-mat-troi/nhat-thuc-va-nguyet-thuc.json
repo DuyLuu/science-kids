@@ -86,11 +86,62 @@
       "title": "A grown-up and child watch an eclipse on paper",
       "note": "Giấy cắt style E (SK-065): người lớn và bạn nhỏ từ phía sau, quay lưng về Mặt Trời (bóng đổ về phía trước), người lớn cầm hộp giấy có lỗ kim, hình lưỡi liềm sáng hiện trên tờ giấy trắng bạn nhỏ cầm; không ai ngẩng nhìn trời; Mặt Trời không có trong khung."
     },
-    "tray.tray_crescent": {
-      "same_as": "explore_shapes",
-      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    "tray.tray_solar_group": {
+      "same_as": "q1"
     },
-    "tray.tray_total_solar": {
+    "tray.tray_lunar_group": {
+      "same_as": "q5"
+    },
+    "tray.tray_both": {
+      "same_as": "learn.explore.explore_star",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "tray.tray_moon_middle": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.tray.tray_moon_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "The Moon between the Sun and Earth",
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông 1024 giấy cắt style E, dựng lại explore_solar ở khung vuông bằng cùng bộ mảnh (kit.mjs) và cùng màu: cung Mặt Trời mép trái, Mặt Trăng giữa, Trái Đất phải to hơn bản 4:3, dải bóng hẹp và đốm tối có mái nhà vàng hoè; còn chấm sao và mái nhà nên khác q4_solar. Không mũi tên, chữ, số. design/illustrations/he-mat-troi/sk117.mjs."
+    },
+    "tray.tray_earth_middle": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.tray.tray_earth_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth between the Sun and a dark red Moon",
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông 1024 giấy cắt style E, dựng lại explore_lunar ở khung vuông: cung Mặt Trời mép trái, Trái Đất giữa có mái nhà ở nửa tối, dải bóng chàm kéo sang phải, Mặt Trăng đỏ nâu trong bóng; khác q4_lunar (còn mái nhà, chấm sao). Không mũi tên, chữ, số. sk117.mjs."
+    },
+    "tray.tray_blocked": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.tray.tray_blocked.jpg",
+        "method": "drawn"
+      },
+      "title": "A thumb close up hides a faraway lamp",
+      "note": "SK-117 lô 3 (designer 05/12): thẻ vuông 1024: cùng mảnh giấy cắt với explore_near_far (vẽ lại từ cùng mã, cắt khung vuông 640 quanh ngón cái): ngón tay cái che ngọn đèn xa, quầng sáng hé quanh mép ngón tay, bớt đường và đồng hai bên. Không mũi tên, chữ, số. sk117.mjs."
+    },
+    "tray.tray_dark_day": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.tray.tray_dark_day.jpg",
+        "method": "drawn"
+      },
+      "title": "Green fields under a dark daytime sky",
+      "note": "SK-117 lô 3 (designer 05/12): hình mới, thẻ vuông 1024 giấy cắt style E: cánh đồng cỏ xanh, cây to bên trái, hai cây nhỏ và một nhà thấp ở xa có cửa sổ sáng đèn vàng; trời chàm sẫm; cao trên trời là đĩa đen có quầng sáng trắng mảnh; vài chấm sao; hai con chim bay ngang về phía cây; dải cam nhạt sát chân trời. Không người, không con vật ngẩng nhìn, không mũi tên, chữ, số. sk117.mjs."
+    },
+    "tray.tray_full_moon_night": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/nhat-thuc-va-nguyet-thuc.tray.tray_full_moon_night.jpg",
+        "method": "drawn"
+      },
+      "title": "A full Moon above a pond at night",
+      "note": "SK-117 lô 3 (designer 05/12): hình mới, thẻ vuông 1024 giấy cắt style E: trời chàm sẫm có vài chấm sao, trăng tròn trọn vẹn màu giấy sáng (không mép tối, không đỏ, vài mảng hơi sẫm đặt lệch, không thành mặt người) trên rặng cây bên kia ao; mặt ao có vệt trăng là các mẩu giấy sáng nằm ngang; lau sậy ở hai góc. Khác q1_moon bài 2 (ảnh chụp) và tray_full_sea bài 4. sk117.mjs."
+    },
+    "tray.tray_rare": {
+      "same_as": "explore_moon_orbit",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet",
+      "note": "SK-117 lô 3 (designer 05/12): explore_moon_orbit đã là khung vuông 1024 (trọn vòng tám Mặt Trăng, Trái Đất giữa, cung Mặt Trời mép trái) nên dùng lại thẳng, không cần bản cắt riêng."
+    },
+    "q1": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(NHQ201708210100)_-_square_crop.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/2017_Total_Solar_Eclipse_%28NHQ201708210100%29_-_square_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -98,19 +149,9 @@
       "author": "Aubrey Gemignani",
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:2017_Total_Solar_Eclipse_(NHQ201708210100)_-_square_crop.jpg",
-      "note": "Nhật thực toàn phần 21/8/2017 (NASA/Aubrey Gemignani, nhiếp ảnh gia NASA, PD): đĩa đen giữa quầng sáng trắng, nền trời tối; không người, không chữ."
+      "note": "Nhật thực toàn phần 21/8/2017 (NASA/Aubrey Gemignani, nhiếp ảnh gia NASA, PD): đĩa đen giữa quầng sáng trắng, nền trời tối; không người, không chữ. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_total_solar sang q1 (cùng ảnh, cùng crop)."
     },
-    "tray.tray_lunar_red": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:US_Navy_041027-N-9500T-001_The_moon_turns_red_and_orange_during_a_total_lunar_eclipse.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/US_Navy_041027-N-9500T-001_The_moon_turns_red_and_orange_during_a_total_lunar_eclipse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "US Navy 041027-N-9500T-001 The moon turns red and orange during a total lunar eclipse",
-      "author": "U.S. Navy photo by Photographer's Mate 2nd Class Scott Taylor",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:US_Navy_041027-N-9500T-001_The_moon_turns_red_and_orange_during_a_total_lunar_eclipse.jpg",
-      "note": "Nguyệt thực toàn phần 2004, trăng đỏ cam trên nền đen (U.S. Navy, PD)."
-    },
-    "tray.tray_cloud_sun": {
+    "q1.q1_cloud": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Sun_rays_beaming_over_clouds_behind_tree_cover.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Sun_rays_beaming_over_clouds_behind_tree_cover.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -118,49 +159,7 @@
       "author": "Arc is Cool",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Đám mây dày che Mặt Trời ban ngày, nắng toả quanh mép mây, chân khung là rặng cây in tối (Arc is Cool, CC BY 4.0); không thấy đĩa Mặt Trời, không người."
-    },
-    "tray.tray_lunar_partial": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lunar_Eclipse_Partial_(5837608448).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lunar_Eclipse_Partial_%285837608448%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lunar Eclipse Partial (5837608448)",
-      "author": "Farhan Perdana (Blek) from Jakarta, Indonesia",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.47,
-        "top": 0.03,
-        "width": 0.4,
-        "height": 0.6
-      },
-      "note": "Nguyệt thực một phần: phần lớn trăng đỏ sẫm, một mép sáng trắng, ranh giới cong (Farhan Perdana, CC BY 2.0). Cắt sát trăng."
-    },
-    "tray.tray_sunset": {
-      "same_as": "q6",
-      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
-    },
-    "tray.tray_solar_partial": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Partial_Eclipse_through_solar_filter_(10657703813).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Partial_Eclipse_through_solar_filter_%2810657703813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Partial Eclipse through solar filter (10657703813)",
-      "author": "Matt Hecht",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Partial_Eclipse_through_solar_filter_(10657703813).jpg",
-      "crop": {
-        "left": 0.2,
-        "top": 0,
-        "width": 0.6,
-        "height": 0.9
-      },
-      "note": "Nhật thực một phần chụp qua kính lọc: đĩa Mặt Trời cam trên nền đen, mép dưới bị đĩa Mặt Trăng che thành đường cong (Matt Hecht, tác giả tự đặt Public domain)."
-    },
-    "q1": {
-      "same_as": "tray.tray_total_solar"
-    },
-    "q1.q1_cloud": {
-      "same_as": "tray.tray_cloud_sun"
+      "note": "Đám mây dày che Mặt Trời ban ngày, nắng toả quanh mép mây, chân khung là rặng cây in tối (Arc is Cool, CC BY 4.0); không thấy đĩa Mặt Trời, không người. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_cloud_sun sang q1.q1_cloud (cùng ảnh, cùng crop)."
     },
     "q1.q1_moon": {
       "same_as": "q1_moon",
@@ -175,10 +174,10 @@
       "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "q2.q2_solar": {
-      "same_as": "tray.tray_total_solar"
+      "same_as": "q1"
     },
     "q2.q2_lunar": {
-      "same_as": "tray.tray_lunar_red"
+      "same_as": "q5"
     },
     "q2.q2_full_moon": {
       "same_as": "q1_moon",
@@ -189,14 +188,40 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "q3.q3_solar": {
-      "same_as": "tray.tray_solar_partial"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Partial_Eclipse_through_solar_filter_(10657703813).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Partial_Eclipse_through_solar_filter_%2810657703813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Partial Eclipse through solar filter (10657703813)",
+      "author": "Matt Hecht",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Partial_Eclipse_through_solar_filter_(10657703813).jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6,
+        "height": 0.9
+      },
+      "note": "Nhật thực một phần chụp qua kính lọc: đĩa Mặt Trời cam trên nền đen, mép dưới bị đĩa Mặt Trăng che thành đường cong (Matt Hecht, tác giả tự đặt Public domain). SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_solar_partial sang q3.q3_solar (cùng ảnh, cùng crop)."
     },
     "q3.q3_crescent": {
       "same_as": "explore_shapes",
       "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
     },
     "q3.q3_lunar": {
-      "same_as": "tray.tray_lunar_partial"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lunar_Eclipse_Partial_(5837608448).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Lunar_Eclipse_Partial_%285837608448%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lunar Eclipse Partial (5837608448)",
+      "author": "Farhan Perdana (Blek) from Jakarta, Indonesia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.47,
+        "top": 0.03,
+        "width": 0.4,
+        "height": 0.6
+      },
+      "note": "Nguyệt thực một phần: phần lớn trăng đỏ sẫm, một mép sáng trắng, ranh giới cong (Farhan Perdana, CC BY 2.0). Cắt sát trăng. SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_lunar_partial sang q3.q3_lunar (cùng ảnh, cùng crop)."
     },
     "q3.q3_sunset": {
       "same_as": "q6",
@@ -231,7 +256,14 @@
       "note": "Giấy cắt style E (SK-065), khung 5:2: Trái Đất ở giữa, Mặt Trăng phía trên ngoài dải bóng, trăng bán nguyệt sáng (cố ý sai)."
     },
     "q5": {
-      "same_as": "tray.tray_lunar_red"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:US_Navy_041027-N-9500T-001_The_moon_turns_red_and_orange_during_a_total_lunar_eclipse.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/US_Navy_041027-N-9500T-001_The_moon_turns_red_and_orange_during_a_total_lunar_eclipse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "US Navy 041027-N-9500T-001 The moon turns red and orange during a total lunar eclipse",
+      "author": "U.S. Navy photo by Photographer's Mate 2nd Class Scott Taylor",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:US_Navy_041027-N-9500T-001_The_moon_turns_red_and_orange_during_a_total_lunar_eclipse.jpg",
+      "note": "Nguyệt thực toàn phần 2004, trăng đỏ cam trên nền đen (U.S. Navy, PD). SK-117 lô 3: mục gốc chuyển từ món khay cũ tray.tray_lunar_red sang q5 (cùng ảnh, cùng crop)."
     },
     "q5.q5_half": {
       "source": "Openverse/Flickr",
@@ -263,10 +295,10 @@
       "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "vocab.solar_eclipse": {
-      "same_as": "tray.tray_total_solar"
+      "same_as": "q1"
     },
     "vocab.lunar_eclipse": {
-      "same_as": "tray.tray_lunar_red"
+      "same_as": "q5"
     },
     "vocab.block": {
       "same_as": "learn.explore.explore_near_far"

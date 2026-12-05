@@ -219,7 +219,7 @@ label.vi: Sao Thổ
 color: vang_hoe
 sentence.en: Saturn has wide rings made of ice and rock.
 sentence.vi: Sao Thổ có vành đai rộng làm bằng băng và đá.
-image.brief: [ảnh] Sao Thổ chụp từ vũ trụ, thấy trọn quả cầu vàng nhạt có dải mây mờ và vành đai rộng nhìn hơi chếch từ trên xuống, nền đen (ảnh ghép của tàu Cassini, NASA, phạm vi công cộng); không có mặt trăng che lên, không có chữ, logo. Món kệ `tray_saturn`, lựa chọn câu q1, q3, q4 và từ `saturn` dùng lại ảnh này. Từ khoá tìm ảnh (EN): Saturn rings Cassini mosaic
+image.brief: [ảnh] Sao Thổ chụp từ vũ trụ, thấy trọn quả cầu vàng nhạt có dải mây mờ và vành đai rộng nhìn hơi chếch từ trên xuống, nền đen (ảnh ghép của tàu Cassini, NASA, phạm vi công cộng); không có mặt trăng che lên, không có chữ, logo. Thẻ Chơi `tray_saturn`, lựa chọn câu q1, q3, thẻ câu q4 và từ `saturn` dùng lại ảnh này; bài 5 dùng lại làm ảnh giỏ Chơi "Not a rocky planet". Từ khoá tìm ảnh (EN): Saturn rings Cassini mosaic
 image.alt.en: A pale yellow planet with wide rings
 image.alt.vi: Hành tinh vàng nhạt có vành đai rộng
 examples.1.en: the rings are many, many pieces
@@ -259,7 +259,7 @@ label.vi: Hành tinh lùn
 color: do_son
 sentence.en: Pluto is a dwarf planet, smaller than our Moon.
 sentence.vi: Diêm Vương là hành tinh lùn, nhỏ hơn cả Mặt Trăng.
-image.brief: [ảnh] Diêm Vương chụp từ vũ trụ, thấy trọn quả cầu màu nâu nhạt, trắng, có vùng sáng hình trái tim, nền đen (ảnh của tàu New Horizons, NASA, phạm vi công cộng); không có mặt trăng Charon trong khung, không có chữ, logo. Món kệ `tray_pluto`, hình câu q6 và từ `dwarf_planet` dùng lại ảnh này. Từ khoá tìm ảnh (EN): Pluto New Horizons heart
+image.brief: [ảnh] Diêm Vương chụp từ vũ trụ, thấy trọn quả cầu màu nâu nhạt, trắng, có vùng sáng hình trái tim, nền đen (ảnh của tàu New Horizons, NASA, phạm vi công cộng); không có mặt trăng Charon trong khung, không có chữ, logo. Hình câu q6 và từ `dwarf_planet` dùng lại ảnh này. Từ khoá tìm ảnh (EN): Pluto New Horizons heart
 image.alt.en: A pale, icy world with a heart shape
 image.alt.vi: Một thế giới băng giá có vùng hình trái tim
 examples.1.en: it goes around the Sun, far past Neptune
@@ -284,124 +284,77 @@ term_keys: giant, ring, dwarf_planet
 
 ## Chơi
 
-> "Tìm bốn hành tinh khổng lồ". Kệ bảy ảnh, khay bốn chỗ. Bốn nhóm `required`, mỗi nhóm một hành tinh, nhãn nhóm là tên hành tinh (bài 5 dùng nét riêng làm nhãn; bài này dùng tên để bé ghép tên với hình vừa thấy). Nhóm `limit` "Không phải hành tinh khổng lồ" có ba bẫy:
-> - Diêm Vương: đi quanh Mặt Trời, ở rất xa như các hành tinh khổng lồ, nhưng là hành tinh lùn (nối câu q6);
-> - Sao Hoả: hành tinh, nhưng là hành tinh đá;
-> - Trái Đất: hành tinh, nhưng nhỏ hơn rất nhiều.
-> Cả kệ là ảnh chụp.
+> SK-117 lô 3 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `01c74046-…` thôi dùng) đổi sang bảng xếp `arrange_board`, `layout: axis` gần → xa Mặt Trời, **không số đo**, không ô mốc (bậc 2). Bốn thẻ ảnh chụp, giữ khoá ảnh của khay cũ: Sao Mộc → Sao Thổ → Sao Thiên Vương → Sao Hải Vương. Trò chơi dùng ngay ý chính một (bốn hành tinh khổng lồ ở xa hơn Sao Hoả) và ví dụ hai, ba ô Bốn khổng lồ (thứ tự; càng xa càng lạnh).
+> **Theo Bảng rà, đã thu gọn:** dạng đích cũ ghi tám hành tinh, quá `arrange_card_count` sáu và không vừa iPhone, nên chỉ xếp bốn hành tinh của bài (Bảng rà đã ghi).
+> Kiểm trùng Quiz: câu q4 (`order_sequence`) xếp **ấm → lạnh** bốn thẻ Sao Hoả, Sao Mộc, Sao Thổ, Sao Hải Vương; cùng thứ tự với trục gần → xa, ba thẻ trùng ảnh. Chơi có Sao Thiên Vương, không có Sao Hoả, và hỏi khoảng cách, câu q4 hỏi nhiệt độ (bé dùng luật "càng xa càng lạnh" để nối hai câu). Vẫn là trùng một phần; ghi cho pm (đề xuất ở ticket: khi mở lại Quiz có thể đổi q4 sang dạng khác). Ảnh hành tinh trùng lựa chọn câu q1, q3 vì luật "cùng một vật thì dùng một ảnh"; khay cũ đã trùng y vậy (cảnh báo có từ trước, không tăng).
+> Bỏ khay cũ: Diêm Vương, Sao Hoả, Trái Đất (nhóm `limit`; ý Diêm Vương là hành tinh lùn còn ở ô Học và câu q6). Ba món đều là "Dùng lại hình", bỏ không ảnh hưởng gốc. `tray_uranus`, `tray_neptune` vẫn là ảnh gốc (ô `explore_no_ground`, câu q2, q3, q4, từ vựng trỏ tới), giữ khoá. Không ảnh mới.
 
-### tray
-id: 01c74046-4710-41dc-aa3e-4e7bfd4980d6
-type: build_tray
+### arrange
+id: 3abd780f-6752-436a-b94d-72f44662a5d2
+type: arrange_board
 version: 1
-prompt.en: Find the four giant planets
-prompt.vi: Tìm bốn hành tinh khổng lồ
-capacity: 4
-success_when: all_required_and_no_limit
-messages.start.en: Find the four giants. They are far past Mars.
-messages.start.vi: Em tìm bốn hành tinh khổng lồ nhé. Chúng ở xa hơn Sao Hoả.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! All four are much bigger than Earth.
-messages.balanced.vi: Tuyệt! Cả bốn đều to hơn Trái Đất rất nhiều.
-messages.has_limited.en: That is not a giant planet.
-messages.has_limited.vi: Đó không phải hành tinh khổng lồ.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-messages.missing.tray_jupiter_group.en: You still need the biggest planet.
-messages.missing.tray_jupiter_group.vi: Em còn thiếu hành tinh to nhất.
-messages.missing.tray_saturn_group.en: You still need the planet with the widest rings.
-messages.missing.tray_saturn_group.vi: Em còn thiếu hành tinh có vành đai rộng nhất.
-messages.missing.tray_uranus_group.en: You still need the pale blue giant.
-messages.missing.tray_uranus_group.vi: Em còn thiếu hành tinh khổng lồ màu xanh nhạt.
-messages.missing.tray_neptune_group.en: You still need the farthest planet.
-messages.missing.tray_neptune_group.vi: Em còn thiếu hành tinh xa nhất.
+layout: axis
+prompt.en: Order the giants from near the Sun to far.
+prompt.vi: Xếp các hành tinh khổng lồ từ gần Mặt Trời tới xa Mặt Trời.
+axis.low.en: Near the Sun
+axis.low.vi: Gần Mặt Trời
+axis.high.en: Far from the Sun
+axis.high.vi: Xa Mặt Trời
+messages.start.en: They all come after Mars. Which one is first?
+messages.start.vi: Cả bốn đều ở sau Sao Hoả. Hành tinh nào đứng đầu?
+messages.done.en: Great! Jupiter, Saturn, Uranus, then Neptune, farthest of all.
+messages.done.vi: Tuyệt! Sao Mộc, Sao Thổ, Sao Thiên Vương, rồi Sao Hải Vương xa nhất.
+> `prompt` chín từ; `start` hai câu, năm và bốn từ; `done` hai câu, một và tám từ. Chữ mới, **cần clip** EN và VI (`prompt`, hai đầu trục, `start`, `done`, bốn `feedback`; bốn nhãn thẻ giữ chữ cũ).
 
-#### group tray_jupiter_group
+#### slot arrange_s1
+answer: tray_jupiter
+
+#### slot arrange_s2
+answer: tray_saturn
+
+#### slot arrange_s3
+answer: tray_uranus
+
+#### slot arrange_s4
+answer: tray_neptune
+
+#### card tray_jupiter
 label.en: Jupiter
 label.vi: Sao Mộc
-color: nau_dat
-role: required
-
-#### group tray_saturn_group
-label.en: Saturn
-label.vi: Sao Thổ
-color: vang_hoe
-role: required
-
-#### group tray_uranus_group
-label.en: Uranus
-label.vi: Sao Thiên Vương
-color: gi_dong
-role: required
-
-#### group tray_neptune_group
-label.en: Neptune
-label.vi: Sao Hải Vương
-color: cham
-role: required
-
-#### group tray_not_giant
-label.en: Not a giant planet
-label.vi: Không phải hành tinh khổng lồ
-color: do_son
-role: limit
-
-#### item tray_jupiter
-label.en: Jupiter
-label.vi: Sao Mộc
-group: tray_jupiter_group
-image.brief: Dùng lại hình `tray_jupiter` ở bài `he-mat-troi/cac-hanh-tinh-da`. Từ khoá tìm ảnh (EN): Jupiter Great Red Spot Cassini
+feedback.en: Which giant comes right after the rocky planets?
+feedback.vi: Hành tinh khổng lồ nào đứng ngay sau các hành tinh đá?
+image.brief: Dùng lại hình `tray_jupiter` ở bài `he-mat-troi/cac-hanh-tinh-da` (thẻ vuông 1:1). Từ khoá tìm ảnh (EN): Jupiter Great Red Spot Cassini
 image.alt.en: A huge striped planet with a red spot
 image.alt.vi: Hành tinh rất lớn có sọc và một vết đỏ
 
-#### item tray_pluto
-label.en: Pluto
-label.vi: Diêm Vương
-group: tray_not_giant
-image.brief: Dùng lại hình `explore_pluto`. Từ khoá tìm ảnh (EN): Pluto New Horizons heart
-image.alt.en: A pale, icy world with a heart shape
-image.alt.vi: Một thế giới băng giá có vùng hình trái tim
-
-#### item tray_uranus
+#### card tray_uranus
 label.en: Uranus
 label.vi: Sao Thiên Vương
-group: tray_uranus_group
+feedback.en: Pale blue Uranus is not the farthest. Who is?
+feedback.vi: Sao Thiên Vương xanh nhạt chưa phải xa nhất. Hành tinh nào xa nhất?
 image.brief: [ảnh] Sao Thiên Vương chụp từ vũ trụ, thấy trọn quả cầu màu xanh lơ nhạt, gần như không có nét gì trên mặt, nền đen (ảnh của tàu Voyager 2, NASA, phạm vi công cộng; không chọn ảnh hồng ngoại có vành đai, cực màu giả); cùng cỡ trong khung với `tray_neptune`; không có chữ, logo. Ô `explore_no_ground` (hình ghép) và từ `uranus` dùng lại ảnh này. Từ khoá tìm ảnh (EN): Uranus Voyager 2 true color
 image.alt.en: A smooth, pale blue planet
 image.alt.vi: Hành tinh màu xanh lơ nhạt, mặt nhẵn
 
-#### item tray_mars
-label.en: Mars
-label.vi: Sao Hoả
-group: tray_not_giant
-image.brief: Dùng lại hình `explore_mars` ở bài `he-mat-troi/cac-hanh-tinh-da`. Từ khoá tìm ảnh (EN): Mars planet globe Viking
-image.alt.en: A red-orange planet
-image.alt.vi: Hành tinh màu đỏ cam
-
-#### item tray_saturn
+#### card tray_saturn
 label.en: Saturn
 label.vi: Sao Thổ
-group: tray_saturn_group
-image.brief: Dùng lại hình `explore_saturn`. Từ khoá tìm ảnh (EN): Saturn rings Cassini mosaic
+feedback.en: Saturn sits between two giants. Which two?
+feedback.vi: Sao Thổ nằm giữa hai hành tinh khổng lồ. Đó là hai hành tinh nào?
+image.brief: Dùng lại hình `explore_saturn` (thẻ vuông 1:1, giữ trọn vành đai). Từ khoá tìm ảnh (EN): Saturn rings Cassini mosaic
 image.alt.en: A pale yellow planet with wide rings
 image.alt.vi: Hành tinh vàng nhạt có vành đai rộng
 
-#### item tray_earth
-label.en: Earth
-label.vi: Trái Đất
-group: tray_not_giant
-image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
-image.alt.en: Earth seen from space
-image.alt.vi: Trái Đất nhìn từ vũ trụ
-
-#### item tray_neptune
+#### card tray_neptune
 label.en: Neptune
 label.vi: Sao Hải Vương
-group: tray_neptune_group
+feedback.en: Neptune is very cold and dark. Near or far?
+feedback.vi: Sao Hải Vương rất lạnh và tối. Nó ở gần hay xa Mặt Trời?
 image.brief: [ảnh] Sao Hải Vương chụp từ vũ trụ, thấy trọn quả cầu màu xanh thẫm, có thể thấy một vết tối và vài dải mây trắng nhỏ, nền đen (ảnh của tàu Voyager 2, NASA, phạm vi công cộng; bản màu gần tự nhiên nếu có); cùng cỡ trong khung với `tray_uranus`, khác rõ màu (thẫm hơn); không có chữ, logo. Ô `explore_no_ground` (hình ghép), hình câu q2, lựa chọn câu q3, q4 và từ `neptune` dùng lại ảnh này. Từ khoá tìm ảnh (EN): Neptune Voyager 2 Great Dark Spot
 image.alt.en: A deep blue planet with white clouds
 image.alt.vi: Hành tinh xanh thẫm có mây trắng
 > [CẦN KIỂM] Ảnh Voyager 2 cũ của Sao Hải Vương được tăng màu xanh; bản xử lý lại năm 2024 gần màu thật hơn (xanh nhạt gần giống Sao Thiên Vương). Designer chọn bản nào thì giữ hai ảnh `tray_uranus`, `tray_neptune` khác nhau rõ khi che nhãn; nếu chọn bản màu gần thật mà hai ảnh quá giống thì báo PM.
+> Bốn thẻ, không ô mốc (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất bảy ký tự ("Jupiter", "Neptune"), VI dài nhất mười lăm ("Sao Thiên Vương"). `feedback` dài nhất tám từ, hỏi cách nghĩ, không nói ô nào; `feedback` Sao Hải Vương không nói "lạnh nhất" (Sao Thiên Vương có lúc lạnh hơn, xem `[CẦN KIỂM]` ô Bốn khổng lồ). Thẻ trong file không theo thứ tự đúng. Bốn thẻ cắt vuông 1:1, quả cầu trọn vẹn giữa khung.
 
 ## Quiz
 
@@ -832,23 +785,22 @@ image.alt.vi: Sao Thổ và vành đai nhìn từ trên cao
 - **Ảnh hành tinh cùng kiểu** với bài 5: quả cầu trọn vẹn trên nền đen, cỡ gần bằng nhau trong khung.
 - **Dùng lại:** bài 2 `explore_system`, `q1_moon`; bài 4 `explore_moon_rock`; bài 5 `tray_jupiter`, `explore_mars`, `explore_venus`; *Đất và nước trên Trái Đất* `surface`, `tray_sea`, `explore_land`; *Xuống tới lõi Trái Đất* `tray_iron_ball`, `tray_molten_iron`; *Nhìn kỹ các loại đá* `granite`; *Bão sinh ra thế nào?* `tray_cloud_tower`, `tray_rain_clouds`, `tray_ice`; *Vì sao khủng long biến mất?* `q1_storm`.
 - **Không dùng:** ảnh tàu thăm dò, ảnh có mặt trăng che hành tinh, ảnh hồng ngoại màu giả, tranh xếp hành tinh sát nhau.
-- **Một câu, một kệ, một kiểu hình:** mọi câu và cả kệ là ảnh chụp; ô `explore_giants` là giấy cắt (ô Học được khác kiểu).
-- **Màu:** Học: Bốn khổng lồ `cham`, Sao Mộc `nau_dat`, Sao Thổ `vang_hoe`, Không có mặt đất `gi_dong`, Hành tinh lùn `do_son`. Chơi: Sao Mộc `nau_dat`, Sao Thổ `vang_hoe`, Sao Thiên Vương `gi_dong`, Sao Hải Vương `cham`, nhóm `limit` `do_son`.
+- **Chơi (SK-117 lô 3):** bảng `axis` bốn thẻ ảnh hành tinh có sẵn (`tray_jupiter` bài 5, `explore_saturn`, `tray_uranus`, `tray_neptune`), cắt vuông 1:1, quả cầu trọn vẹn giữa khung, cỡ gần bằng nhau (thẻ không cho thấy cỡ thật). Không ảnh mới. Sao Thiên Vương và Sao Hải Vương đứng cạnh nhau trên bảng, nên càng phải khác màu rõ.
+- **Một câu, một bảng, một kiểu hình:** mọi câu và cả bảng Chơi là ảnh chụp; ô `explore_giants` là giấy cắt (ô Học được khác kiểu).
+- **Màu:** Học: Bốn khổng lồ `cham`, Sao Mộc `nau_dat`, Sao Thổ `vang_hoe`, Không có mặt đất `gi_dong`, Hành tinh lùn `do_son`. Chơi: bảng `axis` không có màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: giant, ring, dwarf_planet).
-  - Chơi: `build_tray` (`tray`): bốn chỗ, bốn nhóm `required` mỗi nhóm một món, một nhóm `limit` ba món, bảy món.
+  - Chơi (SK-117 lô 3): `arrange_board` (`arrange`), `layout: axis`, `axis.low` Near the Sun, `axis.high` Far from the Sun, bốn ô, không `fixed`, bốn thẻ. Dòng `id:` để trống (chạy `ids`); `id` khay cũ `01c74046-4710-41dc-aa3e-4e7bfd4980d6` thôi dùng.
   - Khởi động: `true_false` (w1 Đúng), `single_choice` (w2, w3). DOK 1.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, hai đúng), `order_sequence` (q4, bốn thẻ), `picture_bar_chart` (q5, bốn cột, giá trị 1, 11, 9, 4), `true_false` (q6 Sai, `speaker: na`, `misconception: pluto_is_a_planet`). Sáu format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ `he-mat-troi/cac-hanh-tinh-da` (w1, bài 5, phải có id trước), `da-va-dat/xuong-toi-loi-trai-dat` (w2, có id), `thoi-tiet-va-thien-tai/mua-mua-bao` (w3, có id).
 - **Misconception:** `pluto_is_a_planet` đã khai báo ở `_topic.md`. Lời Na câu q6 là một lập luận ("Pluto circles the Sun, so it is a planet."), không chép nguyên `statement` ("There are nine planets. Pluto is the ninth."), để câu là DOK 3; cùng một ý sai.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Sao Mộc, Sao Thổ, Sao Thiên Vương, Sao Hải Vương → `balanced`;
-  - chạm Diêm Vương → `has_limited`;
-  - chạm Sao Mộc, Sao Thổ, Sao Hải Vương, Trái Đất → `has_limited`; bỏ Trái Đất → `missing.tray_uranus_group`; đặt Sao Thiên Vương → `balanced`.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Sao Mộc, Sao Thổ, Sao Thiên Vương, Sao Hải Vương · Không phải hành tinh khổng lồ".
+  - đặt Jupiter, Saturn, Uranus, Neptune từ đầu Near the Sun tới đầu Far from the Sun → `done`;
+  - đặt Neptune vào ô một → thẻ bật lại, hiện `feedback` của Neptune.
 - **Câu q5 (biểu đồ):** giá trị mười một vượt mười, app vẽ cột liền (không khối đếm). Nhờ ios-dev xem bốn cột (1, 11, 9, 4) trên iPhone hẹp: cột Trái Đất cao một phần mười một vẫn chạm được.
 - **Số từ EN trên một màn:** Học khoảng ba mươi hai từ (mục tiêu 7, hướng dẫn 3, năm nhãn 8, câu dài nhất 10, ô Từ mới 4 cộng tiêu đề 2), vượt ba mươi hai từ vì năm ô; nếu PM muốn đúng ba mươi thì rút nhãn "Four giants" thành "Giants". Quiz nhiều chữ nhất: q5 (câu hỏi 7, đơn vị 7, bốn nhãn cột 4, bốn lựa chọn 4, khoảng hai mươi hai từ).
 - **Từ EN có thể ngoài Starters/Movers:** giant, ring, dwarf planet, Jupiter, Saturn, Uranus, Neptune, Pluto, liquid, solid, core, typhoon, chunks, grains, faint, bath, float, circles (động từ). Nghe thử giọng EN đọc "Uranus", "Neptune", "Pluto"; giọng VI đọc "Sao Thiên Vương", "Sao Hải Vương", "Diêm Vương".

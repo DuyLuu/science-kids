@@ -148,7 +148,7 @@
       "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
     },
     "q1": {
-      "same_as": "tray_cloud_sun",
+      "same_as": "q1.q1_cloud",
       "lesson": "he-mat-troi/nhat-thuc-va-nguyet-thuc"
     },
     "q1.q1_lightning": {
