@@ -222,8 +222,8 @@ image.alt.en: Orange eggs tucked among grey stones in a stream
 image.alt.vi: Trứng cam nằm giữa sỏi xám trong suối
 
 #### card arrange_sea
-label.en: They feed and grow big at sea for years
-label.vi: Chúng kiếm ăn, lớn lên ngoài biển nhiều năm
+label.en: They grow big at sea
+label.vi: Lớn lên ngoài biển
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: biển xanh sẫm rộng, ba con cá hồi bạc to khoẻ bơi giữa đàn cá nhỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): big silver salmon in open ocean illustration
 image.alt.en: Big silver salmon swimming in the open sea
 image.alt.vi: Cá hồi bạc to bơi giữa biển khơi
@@ -231,8 +231,8 @@ feedback.en: Young salmon must reach the sea before they can feed there.
 feedback.vi: Cá hồi con phải ra tới biển rồi mới kiếm ăn ở đó được.
 
 #### card arrange_spawn
-label.en: They swim upstream and spawn in the gravel
-label.vi: Chúng bơi ngược dòng và đẻ trứng trong sỏi
+label.en: They spawn upstream
+label.vi: Ngược dòng, đẻ trứng
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: hai con cá hồi đỏ thẫm ở đáy suối nông, đang dùng đuôi khoét một hố sỏi nhỏ, vài trứng cam trong hố. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): red salmon making nest in stream gravel illustration
 image.alt.en: Two red salmon at a gravel nest in a stream
 image.alt.vi: Hai con cá hồi đỏ bên ổ sỏi trong suối
@@ -240,8 +240,8 @@ feedback.en: First they must find the right river. How do they do that?
 feedback.vi: Trước hết chúng phải tìm đúng con sông. Chúng làm thế nào?
 
 #### card arrange_hatch
-label.en: Young salmon hatch and grow in the stream
-label.vi: Cá hồi con nở ra và lớn trong suối
+label.en: Young salmon hatch
+label.vi: Cá hồi con nở ra
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: vài con cá hồi con nhỏ có chấm sẫm hai bên thân bơi giữa sỏi trong suối. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): young salmon fry in stream illustration
 image.alt.en: Tiny spotted young fish among stream stones
 image.alt.vi: Những cá con nhỏ có chấm giữa sỏi suối
@@ -249,8 +249,8 @@ feedback.en: Everything starts with the eggs in the stream. What comes out of th
 feedback.vi: Mọi thứ bắt đầu từ trứng trong suối. Từ trứng nở ra gì?
 
 #### card arrange_smell
-label.en: Adults smell their way back to their home river
-label.vi: Cá trưởng thành lần theo mùi về đúng con sông
+label.en: Smell leads them home
+label.vi: Lần theo mùi về sông
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: một con cá hồi to ở cửa sông, vài dải nước mờ xanh lục từ sông lan ra uốn quanh đầu cá. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): adult salmon at river mouth illustration
 image.alt.en: A big salmon at a river mouth
 image.alt.vi: Cá hồi to ở cửa sông

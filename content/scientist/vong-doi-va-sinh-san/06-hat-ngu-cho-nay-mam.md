@@ -224,8 +224,8 @@ feedback.en: In a bean, the root comes out before the shoot.
 feedback.vi: Ở hạt đậu, rễ ra trước chồi.
 
 #### card arrange_rest
-label.en: A dry seed rests, using almost no food
-label.vi: Hạt khô nằm ngủ, gần như không tiêu thức ăn
+label.en: A dry seed rests
+label.vi: Hạt khô nằm ngủ
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: hạt đậu nhỏ, nhăn, khô nằm trong đất nâu khô nứt nhẹ, không có giọt nước. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dry wrinkled bean in dry soil illustration
 image.alt.en: A small, dry, wrinkled bean in dry soil
 image.alt.vi: Hạt đậu nhỏ, khô, nhăn trong đất khô

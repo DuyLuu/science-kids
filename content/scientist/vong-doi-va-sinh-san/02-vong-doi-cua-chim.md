@@ -259,8 +259,8 @@ feedback.en: This chick has warm fluff, but it waits in the nest for food.
 feedback.vi: Chim non này có lông tơ ấm, nhưng vẫn nằm chờ mồi trong tổ.
 
 #### card arrange_penguin
-label.en: Penguin chick: walks, but parents feed it
-label.vi: Chim cánh cụt non: đi được, nhưng vẫn được mớm
+label.en: Penguin: walks, is fed
+label.vi: Cánh cụt: được mớm
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), thẻ vuông, cùng kiểu: một chim cánh cụt hoàng đế non lông tơ xám, đầu đen, mặt trắng, đứng trên băng. Không người, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): emperor penguin chick ice illustration
 image.alt.en: A grey, fluffy penguin chick standing on ice
 image.alt.vi: Chim cánh cụt non lông tơ xám đứng trên băng
@@ -268,8 +268,8 @@ feedback.en: It can walk about, but can it catch its own fish yet?
 feedback.vi: Nó đi lại được, nhưng đã tự bắt được cá chưa?
 
 #### card arrange_hen_chick
-label.en: Hen's chick: walks and pecks its own food
-label.vi: Gà con: tự đi, tự mổ thức ăn
+label.en: Chick: feeds itself
+label.vi: Gà con: tự mổ thức ăn
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), thẻ vuông, cùng kiểu: một gà con lông vàng cúi mổ thóc trên sân đất. Không người, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): chick pecking grain illustration
 image.alt.en: A yellow chick pecking at the ground
 image.alt.vi: Gà con lông vàng đang mổ dưới đất
@@ -277,8 +277,8 @@ feedback.en: This chick finds its own food, but its mother still keeps it warm.
 feedback.vi: Gà con tự tìm thức ăn, nhưng gà mẹ vẫn ủ ấm cho nó.
 
 #### card arrange_brush_turkey
-label.en: Brush-turkey chick: flies within a day, alone
-label.vi: Gà tây bụi Úc non: tự bay sau một ngày
+label.en: Brush-turkey: alone
+label.vi: Gà tây bụi: tự lập
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), thẻ vuông, cùng kiểu: một gà tây bụi Úc non lông nâu, chân dài, đứng trên lá khô. Không người, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): brush-turkey chick dry leaves illustration
 image.alt.en: A small brown chick on dry forest leaves
 image.alt.vi: Một chim non lông nâu trên lá khô trong rừng

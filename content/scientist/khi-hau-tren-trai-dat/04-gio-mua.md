@@ -251,8 +251,8 @@ image.alt.en: Hot orange land beside a cool blue sea
 image.alt.vi: Đất liền cam nóng bên biển xanh mát
 
 #### card arrange_sea_wind
-label.en: Moist wind blows in from the sea
-label.vi: Gió ẩm thổi từ biển vào
+label.en: Moist wind off the sea
+label.vi: Gió ẩm từ biển vào
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng sơ đồ: hai dải gió kem có giọt nước nhỏ đi từ biển vào đất liền, bản mờ chỉ chiều. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): moist wind from sea to land illustration
 image.alt.en: Wet wind moving from the sea onto land
 image.alt.vi: Gió ẩm đi từ biển vào đất liền
@@ -517,8 +517,8 @@ explanation_wrong.vi: Chỉ một điều đúng: gió ẩm thổi từ biển v
 
 #### option q3_sea_wind
 correct: true
-label.en: Moist wind blows in from the sea
-label.vi: Gió ẩm thổi từ biển vào
+label.en: Moist wind off the sea
+label.vi: Gió ẩm từ biển vào
 image.brief: Dùng lại hình `arrange_sea_wind`.
 image.alt.en: Wet wind moving from the sea onto land
 image.alt.vi: Gió ẩm đi từ biển vào đất liền

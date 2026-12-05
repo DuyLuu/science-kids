@@ -254,8 +254,8 @@ image.alt.en: Tiny eggs on a stem under the water
 image.alt.vi: Trứng nhỏ bám trên thân cỏ dưới nước
 
 #### card arrange_nymph
-label.en: Nymph hunts underwater
-label.vi: Thiếu trùng săn mồi dưới nước
+label.en: Nymph hunts in water
+label.vi: Thiếu trùng săn mồi
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng góc ao: một thiếu trùng nhỏ nâu xanh bò trên đáy ao, phía trước có vài con bọ gậy li ti. Không cảnh ăn thịt, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small dragonfly nymph on pond bottom illustration
 image.alt.en: A small nymph crawling on the pond bottom
 image.alt.vi: Thiếu trùng nhỏ bò dưới đáy ao
@@ -263,8 +263,8 @@ feedback.en: Something hatches from the eggs and stays underwater. What is it ca
 feedback.vi: Có một con vật nở ra từ trứng và ở lại dưới nước. Nó gọi là gì?
 
 #### card arrange_moult
-label.en: Nymph sheds its skin and grows
-label.vi: Thiếu trùng lột xác và lớn lên
+label.en: Nymph sheds its skin
+label.vi: Thiếu trùng lột xác
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng góc ao: một thiếu trùng to hơn hẳn bên cạnh một lớp vỏ cũ rỗng màu nhạt, cả hai dưới nước. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): bigger nymph beside shed skin illustration
 image.alt.en: A bigger nymph beside its old empty skin
 image.alt.vi: Thiếu trùng lớn hơn bên lớp vỏ cũ rỗng

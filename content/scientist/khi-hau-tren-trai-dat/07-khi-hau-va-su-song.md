@@ -301,8 +301,8 @@ feedback.en: Above the clouds, the air is cold and dry. It is just below the icy
 feedback.vi: Trên tầng mây, không khí lạnh và khô. Dải này ở ngay dưới đỉnh băng.
 
 #### card arrange_bushes
-label.en: Low bushes and giant plants: cool and misty
-label.vi: Bụi thấp và cây khổng lồ: mát, nhiều sương
+label.en: Bushes: cool and misty
+label.vi: Bụi thấp: nhiều sương
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng thẻ: phóng vào dải bụi thấp xanh xám, có hai ba cây khổng lồ thân cột (cây cúc bạc khổng lồ, dáng như cây nến xanh), sương mù mỏng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): giant groundsel heath moorland mist illustration
 image.alt.en: Low bushes and tall, candle-shaped plants in mist
 image.alt.vi: Bụi thấp và cây cao hình cây nến trong sương

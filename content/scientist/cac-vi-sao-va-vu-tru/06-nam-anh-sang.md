@@ -266,8 +266,8 @@ feedback.en: This is the last step. The light shows the star's past.
 feedback.vi: Đây là bước cuối. Ánh sáng cho thấy quá khứ của ngôi sao.
 
 #### card arrange_travel
-label.en: The light crosses space for centuries
-label.vi: Ánh sáng băng qua vũ trụ hàng trăm năm
+label.en: Light crosses space
+label.vi: Ánh sáng đi rất lâu
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng nền: một dải giấy kem dài, mảnh chạy chéo qua thẻ giữa những chấm sao, giữa dải có một đốm sáng vàng nhỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): light travelling through space
 image.alt.en: A small spark of light on a long path
 image.alt.vi: Một đốm sáng nhỏ trên con đường dài

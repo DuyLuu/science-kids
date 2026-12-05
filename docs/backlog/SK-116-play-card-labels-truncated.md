@@ -24,6 +24,29 @@ Bé đọc đủ nhãn mọi thẻ Chơi `arrange_board` và câu mascot trên i
 
 - (pm 05/12, sau tester vòng 1) Vòng 2 cho ios-dev: 4 lỗi tester (`showCard` hittability, `ArrangeFitTests:160`, `ArrangeLongLabelsTests:65`, probe in đè chữ) + cập nhật hai bảng ghim cũ (`WordFitLayoutTests` 198 kho, `KeyPointPicturesTests` `lam-sao-biet-trai-dat-tron`) để bộ thu hẹp xanh. **Rút nhãn:** vì app co chữ tới 0,85 nên thẻ ~38 ký tự vẫn in đủ; validate giữ warning 22/21 cho nội dung mới (in đủ không co), còn 149 thẻ cũ chỉ bắt buộc rút những thẻ mà lượt quét cả gói trên iPhone 16 (probe đo **sau** co chữ) báo cắt. ios-dev cho probe báo cả hai trạng thái `fits@1.0` và `fits@0.85`; tiêu chí nghiệm thu 1 dùng `fits@0.85`.
 
+- (content-editor 05/12) Rút đủ **43 nhãn / 19 bài** của bảng `fit85=cut` (tester vòng 2) về EN ≤ 22, VI ≤ 21 ký tự, từ EN ≤ 10 (bỏ "sedimentary", "metamorphic" 11 ký tự và "underwater" khỏi nhãn); giữ khoá thẻ, `answer` của ô, thứ tự, `id:`, DOK. Thẻ không có trong bảng (vd `arrange_west`, `arrange_sink`, `arrange_owl`) chưa đụng. Chi tiết bỏ khỏi nhãn đã có sẵn trong `feedback` của thẻ hoặc đoạn Đọc, chỉ đổi thêm một `messages.start` (bài 8 bên dưới). **Bài đã đổi chữ Spoken (dev sinh clip EN + VI lại):**
+  - `discoverer/am-thanh-quanh-ta/07-tieng-vong-trong-hang-va-trong-nui.md`: `arrange_out` "The howl spreads out" · "Tiếng tru lan ra".
+  - `scientist/cac-vi-sao-va-vu-tru/03-chom-sao.md`: `arrange_dawn` "East, before dawn" · "Phía đông, rạng sáng"; `arrange_east` "East, in the evening" · "Phía đông, đầu tối".
+  - `scientist/cac-vi-sao-va-vu-tru/06-nam-anh-sang.md`: `arrange_travel` "Light crosses space" · "Ánh sáng đi rất lâu".
+  - `scientist/cac-vi-sao-va-vu-tru/07-hanh-tinh-quanh-sao-khac.md`: `arrange_back` "It swings round again" · "Vòng lại phía trước" (sửa cả ghi chú dòng 288).
+  - `scientist/cac-vi-sao-va-vu-tru/08-vu-tru-bat-dau-the-nao.md`: `arrange_explode` "Old stars explode" · "Sao già nổ tung".
+  - `scientist/khi-hau-tren-trai-dat/02-vi-sao-xich-dao-nong.md`: `arrange_cold` EN "Ground stays frozen" (VI giữ).
+  - `scientist/khi-hau-tren-trai-dat/03-cac-doi-khi-hau.md`: `arrange_temperate` "Temperate: mild" · "Đới ôn hoà: dịu mát".
+  - `scientist/khi-hau-tren-trai-dat/04-gio-mua.md`: `arrange_sea_wind` "Moist wind off the sea" · "Gió ẩm từ biển vào"; **đồng bộ** lựa chọn Quiz `q3_sea_wind` (dùng lại thẻ) cùng chữ EN + VI.
+  - `scientist/khi-hau-tren-trai-dat/06-dong-hai-luu.md`: `arrange_warm` "Warms, flows to a pole" · "Ấm lên, chảy về cực"; `arrange_floor` "Creeps along the floor" · "Bò chậm dọc đáy biển"; `arrange_cool` "Cools near the pole" · "Lạnh dần gần cực"; `arrange_rise` "Far away, it rises" · "Nơi xa, nước trồi lên".
+  - `scientist/khi-hau-tren-trai-dat/07-khi-hau-va-su-song.md`: `arrange_bushes` "Bushes: cool and misty" · "Bụi thấp: nhiều sương".
+  - `scientist/trai-dat-chuyen-dong/04-vanh-dai-lua.md`: `arrange_deep` "Deep, flowing mantle" · "Lớp manti sâu".
+  - `scientist/trai-dat-chuyen-dong/05-dut-gay-va-dong-dat.md`: `arrange_shake` "The ground shakes" · "Mặt đất rung"; `arrange_slip` "Rocks suddenly slip" · "Đá đột ngột trượt"; `arrange_waves` "Seismic waves spread" · "Sóng địa chấn lan ra".
+  - `scientist/trai-dat-chuyen-dong/07-chu-trinh-da.md`: `arrange_magma` "Rock melts into magma" · "Đá chảy thành mác-ma"; `arrange_sedimentary` "Layers press into rock" · "Các lớp nén thành đá"; `arrange_deposit` "Rivers drop the bits" · "Sông thả mảnh vụn"; `arrange_metamorphic` "Buried rock changes" · "Vùi sâu, đá biến đổi"; `arrange_igneous` "Magma cools into rock" · "Mác-ma nguội thành đá"; `arrange_worn` "Lifted rock wears away" · "Đá lộ ra, bị bào mòn". Tên ba loại đá vẫn ở đoạn Đọc, từ vựng và `feedback`.
+  - `scientist/vong-doi-va-sinh-san/02-vong-doi-cua-chim.md`: `arrange_penguin` "Penguin: walks, is fed" · "Cánh cụt: được mớm"; `arrange_hen_chick` EN "Chick: feeds itself" · VI "Gà con: tự mổ thức ăn"; `arrange_brush_turkey` "Brush-turkey: alone" · "Gà tây bụi: tự lập".
+  - `scientist/vong-doi-va-sinh-san/03-vong-doi-ech-va-con-trung.md`: `arrange_nymph` "Nymph hunts in water" · "Thiếu trùng săn mồi"; `arrange_moult` "Nymph sheds its skin" · "Thiếu trùng lột xác".
+  - `scientist/vong-doi-va-sinh-san/05-hat-hay-canh.md`: `arrange_fertilise` "Ovules become seeds" · "Noãn thành hạt"; `arrange_flower` EN "The plant flowers" (VI giữ); `arrange_spread` "The seeds spread" · "Hạt phát tán"; `arrange_sprout` "A seedling sprouts" · "Hạt nảy mầm".
+  - `scientist/vong-doi-va-sinh-san/06-hat-ngu-cho-nay-mam.md`: `arrange_rest` "A dry seed rests" · "Hạt khô nằm ngủ".
+  - `scientist/vong-doi-va-sinh-san/07-di-xa-de-sinh-san.md`: `arrange_hatch` "Young salmon hatch" · "Cá hồi con nở ra"; `arrange_sea` "They grow big at sea" · "Lớn lên ngoài biển"; `arrange_smell` "Smell leads them home" · "Lần theo mùi về sông"; `arrange_spawn` "They spawn upstream" · "Ngược dòng, đẻ trứng".
+  - `scientist/vong-doi-va-sinh-san/08-loai-de-it.md`: `arrange_mouse` "Mouse: dozens a year" · "Chuột: hàng chục con"; `arrange_sparrow` "Sparrow: twelve eggs" · "Sẻ: mười hai trứng"; `arrange_deer` "Red deer: one a year" · "Hươu đỏ: năm một con"; `arrange_albatross` "Albatross: few eggs" · "Hải âu lớn: ít trứng"; `arrange_elephant` "Elephant: fewest young" · "Voi: ít con nhất"; **`messages.start`** EN "Look at the pictures. How many young does each animal have in a year?" · VI "Em nhìn hình nhé. Mỗi năm, mỗi con vật có bao nhiêu con non?". Lý do: nhãn hai số không thể vừa 22/21; số con mỗi năm một mình đã xếp đúng cả năm thẻ, tuổi bắt đầu sinh sản đã có sẵn trong `feedback` từng thẻ; ghi chú capstone trong bài đã cập nhật. → pm: bài capstone nay bé gộp "tuổi bắt đầu" qua phản hồi thay vì đọc trên nhãn; nếu muốn giữ hai số trên nhãn thì cần thêm chỗ hiển thị (ngoài phạm vi content).
+  - Chưa chạy validate/build/tts (theo lệnh). Đếm ký tự bằng tay; dài nhất EN 22 (`arrange_warm`, `arrange_floor`, `arrange_worn`, `arrange_sedimentary`, `arrange_penguin`, `arrange_sea_wind`, `arrange_elephant`, `arrange_bushes`), VI 21 (`arrange_cold`, `arrange_hen_chick`, `arrange_rise`, `arrange_bushes`); nhờ dev chạy `validate` để xác nhận 0 `arrange_label_long` / `arrange_word_long` ở 19 bài này.
+- (dev 05/12, pipeline lượt 9) Nhãn rút của content-editor đã qua import → TTS EN/VI → build. Clip mới cho 5 chủ đề có nhãn: `vong-doi-va-sinh-san` EN 19 / VI 18, `trai-dat-chuyen-dong` 10/10, `khi-hau-tren-trai-dat` 8/7, `cac-vi-sao-va-vu-tru` 5/5, `am-thanh-quanh-ta` 1/1. Cờ VI trong clip mới: 2 ("Hươu đỏ: năm một con" máy nghe "hưu đỏ"; "Tiếng tru lan ra" máy nghe "tiếng chù") → `content/.build/tts/vi-asr-flags-sk108-sk116.md`. Gói **`cc7854f05ce4`** (32 chủ đề / 225 bài, kèm SK-108), `check-pack.sh` **exit 0**. Version mới: `am-thanh-quanh-ta` `1dfc611a3d99`, `cac-vi-sao-va-vu-tru` `d1960110b455`, `trai-dat-chuyen-dong` `7c3ed9c65a42`, `khi-hau-tren-trai-dat` `12af13da78e0`, `vong-doi-va-sinh-san` `85bc9f9fbab4`. **Validate cả 32 chủ đề** (`--min-app-version 0.4.0`): `arrange_label_long` **106** (trước 149), `arrange_word_long` **1** (trước 3; `cay-song-the-nao/06` "butterflies"), `play_message_long` **5** (không đổi: `cac-vi-sao/04`, `khi-hau/07`, `trai-dat-chuyen-dong/07`, `vong-doi/05`, `vong-doi/08`). Đối chiếu bảng 43 thẻ `fit85=cut` (`scratchpad/l8-dd/sk116-cut.tsv`): **0/43 còn cảnh báo**. 106 cảnh báo còn lại là thẻ vượt ngưỡng validate nhưng máy đo không cắt (chủ yếu Scientist: `khi-hau` 23, `cac-vi-sao` 18, `he-mat-troi-va-trong-luc` 16, `vong-doi` 15, `trai-dat-chuyen-dong` 13; Discoverer `am-thanh` 10, `anh-sang` 6, `song-ho` 3, `bao-ve` 1, `cay-song` 1). Tester cần đo lại 43 thẻ trên iPhone 16 với gói này.
+
 ## Đo thêm (tester 04/12, lượt 2 — SK-106, gói `c0db1e5d1c43`, iPhone 16)
 
 - **Bài 8 *Vì sao loài đẻ ít dễ bị đe doạ?* (axis, băng 5 thẻ): cả năm nhãn bị cắt.** "Mouse: dozens of babi…", "Sparrow: about twelve…", "Red deer: one cal…", "Albatros s: one egg ev…" (ngắt giữa từ "Albatross"), "Elephant : one calf every f…". Nhãn gốc 25–31 ký tự EN. Ảnh: scratchpad `t2-shots/sk106-l8-02-play.png`.
@@ -447,3 +470,34 @@ Quét ba chủ đề mới (`da-dang-su-song`, `dai-duong`, `nuoc-doi-dang`): **
 ### Chưa kiểm
 
 iPad (S8 vùng bảng cuộn), iPhone 16e / Pro Max, Dynamic Type lớn, VoiceOver của băng cuộn.
+
+## Tester (05/12, vòng 3 — pha rút nhãn, lượt tự chạy 9)
+
+Kết luận: **cả ba tiêu chí nghiệm thu đạt trên cả gói; SK-116 done.** Gói `cc7854f05ce4` (32 chủ đề / 225 bài, có nhãn đã rút + SK-107 + SK-108). Một máy iPhone 16 `3E0435D8…`, **một lượt chung với SK-107 và SK-108**, không chạy lại; `simctl shutdown` sau khi xong; iPhone 16 Pro của Duy để nguyên. Swap trống trước lượt 0,97 GB. Tắt tiếng `TEST_RUNNER_SK_MUTE_AUDIO=1` + `SKApp.make()`.
+
+### Tiêu chí nghiệm thu
+
+- [x] **1. Không nhãn nào bị cắt trên iPhone 16 (quét cả gói, `fit85`).** `SK116ArrangeLabelsUITests` **7/7 đạt**, gồm cả ba bài quét:
+  - `testEveryExplorerBoard`: 11 bảng · 0 tên đo · **0 problem**
+  - `testEveryDiscovererBoard`: 31 bảng · 248 tên · **0 problem · 0 nhãn cắt** (vòng 2: 1 cắt)
+  - `testEveryScientistBoard`: 53 bảng · 507 tên · **0 problem · 0 nhãn cắt** (vòng 2: 46 bảng / 438 tên / 42 cắt)
+  - Tổng **95 bảng · 755 tên · 0 cắt**, so vòng 2 là 43 cắt / 19 bài. Số bảng tăng vì gói có thêm `da-dang-su-song` và `lich-su-trai-dat-va-su-song`: **hai chủ đề mới không thêm nhãn cắt nào**.
+- [x] **2. Bong bóng mascot đủ câu EN và VI.** Cùng lượt quét: mỗi bảng đọc `lesson.play.message.first` và `.second`, tiêu chí `fit85=whole`; **0 problem trên cả 95 bảng** (problem của bong bóng và của ảnh `stack` nằm chung bộ đếm `problems`).
+- [x] **3. `stack` ảnh mỗi thẻ ≥ 60 %.** `testSK105Lesson7StackLandscape` đạt (probe `….picture` trả `ok`), và quét cả gói không bảng `stack` nào báo `picture` khác `ok`.
+- [x] **Bốn test lẻ chứng thực**: `testSK098Lesson6ShortNamesWhole`, `testSK106Lesson6RowStrip`, `testSK106Lesson8AxisStaggered`, `testExplorerBubble` đều đạt.
+
+### Đối chiếu chữ đã rút (máy)
+
+- `git diff` 19 bài: **chỉ đổi `label.en` (44 dòng), `label.vi` (42 dòng), một `messages.start` của `vong-doi/08` và ba dòng ghi chú `>`** — không đụng `id:`, DOK, đáp án, khoá thẻ, thứ tự. 44/42 lớn hơn 43 thẻ vì `khi-hau/04` đồng bộ thêm lựa chọn Quiz `q3_sea_wind`.
+- Độ dài sau khi rút: **dài nhất EN đúng 22, VI đúng 21**, từ EN dài nhất ≤ 10 — 0 vi phạm.
+- `validate content/ --min-app-version 0.4.0`: `arrange_label_long` **106** (trước 149), `arrange_word_long` **1** (`cay-song-the-nao/06` "butterflies"), `play_message_long` **5** — đối chiếu máy với bảng 43 thẻ `fit85=cut`: **0/43 còn cảnh báo**, khớp số dev báo.
+- 15 lỗi của `validate` cả kho đều **ngoài ba ticket này**: 10 của `scientist/di-truyen-va-thich-nghi` (SK-109 đang soạn) và 5 của `discoverer/he-mat-troi` (SK-117 lô 3 đang soạn) — đều là `md_id_missing` / `md_ref_unknown`, chưa chạy `ids`.
+
+### Còn lại cho pm
+
+- 106 cảnh báo `arrange_label_long` còn lại là thẻ vượt ngưỡng validate nhưng **máy đo không cắt** (chữ co 0,85). Khi chuyển ba mã sang `error` thì 106 thẻ này sẽ thành lỗi: cần chốt rút tiếp hay nâng ngưỡng (ghi chú ngưỡng 22/21 là ngưỡng "in đủ ở cỡ 1,0", trẻ thấy cắt quanh 27 ký tự EN).
+- `play_message_long` 5 câu chưa rút (`cac-vi-sao/04`, `khi-hau/07`, `trai-dat-chuyen-dong/07`, `vong-doi/05`, `vong-doi/08` — câu `done.en` của bài 8 nay là `start` đã rút, `done` vẫn 97 ký tự); bong bóng **không cắt** trên máy nên không chặn.
+
+### Chưa kiểm
+
+iPad (S8 vùng bảng cuộn), iPhone 16e / Pro Max, Dynamic Type lớn, VoiceOver của băng cuộn — không có máy khác trong lượt này.

@@ -219,8 +219,8 @@ image.alt.en: Dark water sinking below the edge of the ice
 image.alt.vi: Dải nước sẫm chìm xuống dưới mép băng
 
 #### card arrange_warm
-label.en: Warmed by the Sun, it flows towards a pole
-label.vi: Được nắng sưởi ấm, nước chảy về phía một cực
+label.en: Warms, flows to a pole
+label.vi: Ấm lên, chảy về cực
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng thẻ: phóng vào mặt biển nhiệt đới, Mặt Trời vàng phía trên, một dải nước xanh nhạt ánh cam chảy ngang sát mặt về phía mép trái. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): warm surface current under sun illustration
 image.alt.en: A warm band of water flowing under the Sun
 image.alt.vi: Dải nước ấm chảy dưới nắng
@@ -228,8 +228,8 @@ feedback.en: The water must reach the sunny surface before the Sun can warm it.
 feedback.vi: Nước phải lên tới mặt biển đầy nắng thì nắng mới sưởi ấm được.
 
 #### card arrange_floor
-label.en: It creeps along the deep ocean floor
-label.vi: Nước bò chậm dọc đáy đại dương sâu
+label.en: Creeps along the floor
+label.vi: Bò chậm dọc đáy biển
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng thẻ: phóng vào đáy biển nâu sẫm, một dải nước xanh sẫm nằm sát đáy, vẽ ba bản nối nhau theo chiều ngang (bản sau rõ hơn). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): deep water flowing along seabed illustration
 image.alt.en: A dark band of water creeping along the seabed
 image.alt.vi: Dải nước sẫm bò dọc đáy biển
@@ -237,8 +237,8 @@ feedback.en: Water that has just sunk is down at the bottom. What does it do the
 feedback.vi: Nước vừa chìm xuống thì đang ở dưới đáy. Ở đó nó làm gì?
 
 #### card arrange_cool
-label.en: Near the pole, it loses heat and gets cold
-label.vi: Gần cực, nước mất hơi ấm và lạnh dần
+label.en: Cools near the pole
+label.vi: Lạnh dần gần cực
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng thẻ: phóng vào mặt biển gần mép băng, dải nước ánh cam nhạt dần thành xanh lạnh, vài mảnh băng nhỏ trôi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): surface water cooling near ice illustration
 image.alt.en: Warm water fading to cold blue near floating ice
 image.alt.vi: Dải nước ấm nhạt dần thành xanh lạnh gần băng trôi
@@ -246,8 +246,8 @@ feedback.en: Water can only cool near a pole after a current carries it there.
 feedback.vi: Nước chỉ lạnh đi ở gần cực sau khi dòng hải lưu đưa nó tới đó.
 
 #### card arrange_rise
-label.en: Far away, it slowly rises to the surface
-label.vi: Tới nơi xa, nước từ từ trồi lên mặt
+label.en: Far away, it rises
+label.vi: Nơi xa, nước trồi lên
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng thẻ: phóng vào giữa đại dương, một dải nước xanh sẫm đi từ đáy lên gần mặt, nhạt dần khi lên. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): deep water rising to surface illustration
 image.alt.en: Deep water slowly rising towards the surface
 image.alt.vi: Nước dưới sâu từ từ trồi lên gần mặt

@@ -233,7 +233,7 @@ term_keys: population, recover, generation, vulnerable
 ## Chơi
 
 > **Ráp hình lớn của chủ đề** `arrange_board` / `axis` (khớp `thinking_tool: spectrum`): năm con vật từ "hồi lại nhanh hơn" tới "hồi lại chậm hơn" sau một năm khó khăn. Năm ô, **không ô mốc**, bé đặt cả năm thẻ: chuột nhắt → chim sẻ → hươu đỏ → hải âu lớn → voi. Hai nhãn đầu trục. Chế độ `check_all`.
-> Bậc 4 (`_topic.md` Lộ trình, capstone; bảng SK-081 Scientist bậc 4 "ráp hình lớn"): mỗi thẻ là một vòng đời thu gọn lấy kiểu số liệu của bài 1 (thú đẻ con), bài 2 (chim đẻ trứng), bài 4 (bao lâu mới có con): tuổi bắt đầu sinh sản và số con mỗi năm. Bé phải gộp **hai** số mới xếp được (con nào đẻ sớm hơn và nhiều hơn thì hồi nhanh hơn); hai cặp phải suy: chim sẻ đứng trước hươu (sớm hơn và nhiều hơn), hải âu đứng trước voi (đẻ sớm hơn và dày hơn một chút). Năm thẻ bé đặt nằm trong `arrange_card_count`.
+> Bậc 4 (`_topic.md` Lộ trình, capstone; bảng SK-081 Scientist bậc 4 "ráp hình lớn"): mỗi thẻ là một vòng đời thu gọn lấy kiểu số liệu của bài 1 (thú đẻ con), bài 2 (chim đẻ trứng), bài 4 (bao lâu mới có con): tuổi bắt đầu sinh sản và số con mỗi năm. Bé phải gộp **hai** số mới xếp được (con nào đẻ sớm hơn và nhiều hơn thì hồi nhanh hơn); hai cặp phải suy: chim sẻ đứng trước hươu (sớm hơn và nhiều hơn), hải âu đứng trước voi (đẻ sớm hơn và dày hơn một chút). (SK-116, 05/12: nhãn rút còn số con mỗi năm; tuổi bắt đầu chuyển sang `feedback` của thẻ, nên bé gộp hai số khi đọc phản hồi, không còn đọc cả hai trên nhãn.) Năm thẻ bé đặt nằm trong `arrange_card_count`.
 > Năm thẻ vuông giấy cắt cùng mẫu `lifePace` (một kiểu hình): mỗi thẻ một con vật trưởng thành và số con non (hay trứng) của nó trong một năm, vẽ bằng hình (nhiều chuột con; một ổ trứng; một hươu con; nửa quả trứng mờ; một voi con nhỏ mờ). Không trùng câu Quiz: q3 xếp chuỗi hồi lại của một đàn voi theo thời gian, q5 so hai loài chim mới, không hỏi lại trục này.
 > Kề nhau: bài 7 `cycle`. Dãy Chơi bài 5–8: cycle · row · cycle · axis.
 
@@ -248,8 +248,8 @@ axis.low.en: Recovers faster
 axis.low.vi: Hồi lại nhanh hơn
 axis.high.en: Recovers slower
 axis.high.vi: Hồi lại chậm hơn
-messages.start.en: Look at two things: how young they start, and how many young they have.
-messages.start.vi: Em xem hai điều: bắt đầu sinh sản từ mấy tuổi, và mỗi năm có bao nhiêu con.
+messages.start.en: Look at the pictures. How many young does each animal have in a year?
+messages.start.vi: Em nhìn hình nhé. Mỗi năm, mỗi con vật có bao nhiêu con non?
 messages.done.en: Yes! Mouse, sparrow, deer, albatross, elephant: the slower the breeding, the slower the recovery.
 messages.done.vi: Đúng rồi! Chuột, chim sẻ, hươu, hải âu, voi: sinh sản càng chậm thì hồi lại càng chậm.
 
@@ -269,8 +269,8 @@ answer: arrange_albatross
 answer: arrange_elephant
 
 #### card arrange_deer
-label.en: Red deer: one calf a year, from about age three
-label.vi: Hươu đỏ: mỗi năm một con, từ khoảng ba tuổi
+label.en: Red deer: one a year
+label.vi: Hươu đỏ: năm một con
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), thẻ vuông mẫu `lifePace`: một con hươu đỏ cái nâu đỏ đứng trên cỏ, một hươu con có đốm trắng bên cạnh. Năm thẻ cùng nền cỏ, cùng khung, mỗi thẻ một con vật và con non của nó trong một năm. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): red deer hind with spotted calf illustration
 image.alt.en: A red deer with one spotted calf
 image.alt.vi: Hươu đỏ với một hươu con có đốm
@@ -278,8 +278,8 @@ feedback.en: One calf a year from age three: slower than sparrows, faster than a
 feedback.vi: Mỗi năm một con từ ba tuổi thì chậm hơn chim sẻ, nhanh hơn hải âu.
 
 #### card arrange_mouse
-label.en: Mouse: dozens of babies a year, from two months old
-label.vi: Chuột nhắt: mỗi năm hàng chục con, từ hai tháng tuổi
+label.en: Mouse: dozens a year
+label.vi: Chuột: hàng chục con
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: một con chuột nhắt xám mẹ cạnh một ổ cỏ khô có sáu chuột con xám nhỏ (lông đã mọc, không hồng trụi). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): mouse with nest of young illustration
 image.alt.en: A grey mouse beside a nest of six young
 image.alt.vi: Chuột xám bên ổ có sáu chuột con
@@ -287,8 +287,8 @@ feedback.en: Mice start breeding at two months and have the most young. Which en
 feedback.vi: Chuột sinh sản từ hai tháng tuổi và có nhiều con nhất. Đó là đầu nào?
 
 #### card arrange_elephant
-label.en: Elephant: one calf every four years, from about age twelve
-label.vi: Voi: bốn năm một con, từ khoảng mười hai tuổi
+label.en: Elephant: fewest young
+label.vi: Voi: ít con nhất
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: một voi mẹ xám và một voi con nhỏ đứng sát chân mẹ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): mother elephant with small calf illustration
 image.alt.en: A mother elephant with one small calf
 image.alt.vi: Voi mẹ với một voi con nhỏ
@@ -296,8 +296,8 @@ feedback.en: Elephants start latest and have young least often. They recover slo
 feedback.vi: Voi bắt đầu muộn nhất và ít có con nhất. Voi hồi lại chậm nhất.
 
 #### card arrange_sparrow
-label.en: Sparrow: about twelve eggs a year, from age one
-label.vi: Chim sẻ: mỗi năm khoảng mười hai trứng, từ một tuổi
+label.en: Sparrow: twelve eggs
+label.vi: Sẻ: mười hai trứng
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: một con chim sẻ nâu đậu cạnh tổ có năm quả trứng nhỏ lốm đốm. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sparrow beside nest with small eggs illustration
 image.alt.en: A brown sparrow beside a nest of small eggs
 image.alt.vi: Chim sẻ nâu bên tổ có trứng nhỏ
@@ -305,14 +305,14 @@ feedback.en: Sparrows breed at one with many eggs, but mice breed sooner and mor
 feedback.vi: Chim sẻ sinh sản từ một tuổi với nhiều trứng, nhưng chuột còn sớm hơn và nhiều hơn.
 
 #### card arrange_albatross
-label.en: Albatross: one egg every two years, from about age ten
-label.vi: Hải âu lớn: hai năm một trứng, từ khoảng mười tuổi
+label.en: Albatross: few eggs
+label.vi: Hải âu lớn: ít trứng
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: một con hải âu lớn trắng cánh dài ngồi trên ổ đất trên cỏ, một quả trứng trắng to dưới bụng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): albatross sitting on single egg nest illustration
 image.alt.en: A big white albatross sitting on one egg
 image.alt.vi: Hải âu trắng to ngồi ấp một quả trứng
 feedback.en: An albatross starts at ten; an elephant starts later and breeds less often.
 feedback.vi: Hải âu bắt đầu từ mười tuổi; voi bắt đầu muộn hơn và ít sinh hơn.
-> Thẻ trong file không theo thứ tự đúng. `feedback` so với con bên cạnh trên trục, không nói ô số mấy. `prompt` mười bốn từ (hai câu), `start` mười bốn từ, `done` mười bốn từ; nhãn dài nhất mười một từ; `feedback` dài nhất mười bốn từ (`arrange_sparrow`, `arrange_mouse`).
+> Thẻ trong file không theo thứ tự đúng. `feedback` so với con bên cạnh trên trục, không nói ô số mấy. `prompt` mười bốn từ (hai câu), `start` mười ba từ (hai câu), `done` mười bốn từ; nhãn dài nhất ba từ, hai mươi hai ký tự (SK-116, content-editor 05/12: nhãn cũ có hai số bị cắt trên iPhone 16, nay nhãn chỉ giữ số con mỗi năm, tuổi bắt đầu sinh sản nằm trong `feedback`; số con mỗi năm một mình đã xếp đúng cả năm thẻ, ảnh gánh phần so sánh); `feedback` dài nhất mười bốn từ (`arrange_sparrow`, `arrange_mouse`).
 > [CẦN KIỂM] Số trên thẻ (làm tròn cho trẻ): chuột nhắt nhà sinh sản từ khoảng sáu tới tám tuần, mỗi năm nhiều lứa, mỗi lứa khoảng năm tới tám con; chim sẻ nhà sinh sản từ một tuổi, hai tới bốn lứa mỗi năm, mỗi lứa khoảng bốn tới năm trứng; hươu đỏ cái thường đẻ lứa đầu khoảng hai tới bốn tuổi, mỗi năm một con; hải âu lớn bắt đầu khoảng mười tuổi, hai năm một trứng; voi châu Phi đẻ lứa đầu khoảng mười hai tuổi, cách khoảng bốn tới năm năm. Nguồn (chưa mở): Animal Diversity Web, "Mus musculus", "Passer domesticus", "Cervus elaphus", "Diomedea exulans", "Loxodonta africana"; RSPB, "House sparrow"; British Antarctic Survey, "Wandering albatross". Số voi, chuột khớp đoạn hai, ba và bài 4 (người A).
 
 ## Quiz

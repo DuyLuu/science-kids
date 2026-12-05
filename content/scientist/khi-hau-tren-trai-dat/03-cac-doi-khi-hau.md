@@ -259,8 +259,8 @@ feedback.en: This zone has snowy pine forests, next to the icy lands.
 feedback.vi: Đới này có rừng thông phủ tuyết, nằm sát vùng băng giá.
 
 #### card arrange_temperate
-label.en: Temperate: warm summers, cool winters
-label.vi: Đới ôn hoà: hè ấm, đông mát
+label.en: Temperate: mild
+label.vi: Đới ôn hoà: dịu mát
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: đồng cỏ xanh lá non và hai cây lá rộng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): green meadow broadleaf trees illustration
 image.alt.en: Green meadow with broad-leaved trees
 image.alt.vi: Đồng cỏ xanh có cây lá rộng

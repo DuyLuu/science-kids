@@ -218,8 +218,8 @@ feedback.en: Everything starts with the plates. They push slowly, all the time.
 feedback.vi: Mọi chuyện bắt đầu từ các mảng. Chúng đẩy từ từ, lúc nào cũng đẩy.
 
 #### card arrange_shake
-label.en: The ground shakes, most near the epicentre
-label.vi: Mặt đất rung, mạnh nhất gần tâm chấn
+label.en: The ground shakes
+label.vi: Mặt đất rung
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng thẻ vuông `faultBlock`: mặt cỏ trên khối có các vòng giấy kem quanh một chấm đỏ (tâm chấn), cây gần chấm nghiêng lắc (vẽ hai bản chồng lệch nhẹ), cây xa đứng yên. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): ground shaking near epicentre trees diagram
 image.alt.en: Trees shaking most near a red dot
 image.alt.vi: Cây rung mạnh nhất gần một chấm đỏ
@@ -227,8 +227,8 @@ feedback.en: The ground shakes when the waves arrive, so the waves come first.
 feedback.vi: Mặt đất rung khi sóng tới nơi, nên sóng phải có trước.
 
 #### card arrange_slip
-label.en: The rocks suddenly slip and spring back
-label.vi: Đá đột ngột trượt đi và bật lại
+label.en: Rocks suddenly slip
+label.vi: Đá đột ngột trượt
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng thẻ vuông: hàng cây thẳng lại nhưng bị cắt lệch ở đường đứt gãy; dọc đường đứt gãy có một vệt sáng vàng cam mảnh (chỗ vừa trượt). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): fault slip offset diagram
 image.alt.en: The tree row split and shifted at the fault
 image.alt.vi: Hàng cây bị tách và lệch nhau ở đứt gãy
@@ -236,8 +236,8 @@ feedback.en: Rocks only slip after bending so much that friction lets go.
 feedback.vi: Đá chỉ trượt sau khi đã cong tới mức ma sát không giữ nổi.
 
 #### card arrange_waves
-label.en: Seismic waves spread out from the slip
-label.vi: Sóng địa chấn lan ra từ chỗ trượt
+label.en: Seismic waves spread
+label.vi: Sóng địa chấn lan ra
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng thẻ vuông nhưng nhìn mặt cắt nghiêng để thấy bên trong khối: một đốm vàng cam sâu trong khối, quanh đó các vòng giấy kem đồng tâm lan ra, chạm lên tới mặt cỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): seismic waves spreading from fault slip
 image.alt.en: Rings spreading out from a spot deep in the rock
 image.alt.vi: Vòng sóng lan ra từ một điểm sâu trong đá

@@ -278,8 +278,8 @@ feedback.en: This plate dives down, carrying sea water with it.
 feedback.vi: Mảng này lao xuống, mang theo nước biển.
 
 #### card arrange_deep
-label.en: Deep, slowly flowing mantle
-label.vi: Lớp manti sâu chảy chậm
+label.en: Deep, flowing mantle
+label.vi: Lớp manti sâu
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng nền: một khối đá đỏ cam đất có dải vòng cong mềm. **Khác** thẻ `arrange_flowing` của bài 1 (dải vòng thay cho vân trườn, màu sẫm hơn). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): deep mantle rock swirling illustration
 image.alt.en: Red-orange rock with slow, looping bands
 image.alt.vi: Đá đỏ cam có những dải vòng chậm

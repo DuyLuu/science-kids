@@ -310,8 +310,8 @@ feedback.en: Gravity pulls gas into clumps that light up as stars, like in a neb
 feedback.vi: Trọng lực kéo khí thành cục rồi sáng lên thành sao, như trong tinh vân.
 
 #### card arrange_explode
-label.en: Old stars explode and spread new stuff
-label.vi: Sao già nổ tung, rải chất mới
+label.en: Old stars explode
+label.vi: Sao già nổ tung
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), thẻ vuông nền chàm sẫm: một chấm trắng chói ở giữa, quanh là vòng khí và tia giấy vàng, cam, đỏ toả ra (siêu tân tinh, cùng kiểu `q4_supernova` bài 1, vẽ lại thẻ vuông). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): supernova explosion illustration
 image.alt.en: A star bursting, gas flying outwards
 image.alt.vi: Một ngôi sao nổ tung, khí bay ra mọi phía

@@ -265,7 +265,7 @@ feedback.en: Light must land on the ice before it can bounce off.
 feedback.vi: Ánh sáng phải chạm băng rồi mới bật ngược lên được.
 
 #### card arrange_cold
-label.en: The ground stays freezing cold
+label.en: Ground stays frozen
 label.vi: Mặt đất vẫn lạnh cóng
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng mặt cắt: mặt băng phủ sương giá trắng, vài khe nứt xanh nhạt, trời xanh nhạt, Mặt Trời vẫn sát mép trái, không có dải nắng nổi bật. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): frosty polar ice illustration
 image.alt.en: Frosty ice under a pale sky

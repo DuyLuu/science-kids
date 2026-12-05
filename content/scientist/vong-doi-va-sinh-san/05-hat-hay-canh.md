@@ -221,7 +221,7 @@ image.alt.en: A brown seed lying under the soil
 image.alt.vi: Hạt nâu nằm dưới lớp đất
 
 #### card arrange_flower
-label.en: The grown plant makes flowers
+label.en: The plant flowers
 label.vi: Cây đã lớn ra hoa
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: cây đã lớn, nhiều lá, hai bông hoa hồng nở trên ngọn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): grown plant with flowers illustration
 image.alt.en: A tall plant with two pink flowers
@@ -230,8 +230,8 @@ feedback.en: A plant must grow big before it can make flowers.
 feedback.vi: Cây phải lớn lên rồi mới ra hoa được.
 
 #### card arrange_spread
-label.en: The fruit ripens and its seeds spread
-label.vi: Quả chín và hạt phát tán
+label.en: The seeds spread
+label.vi: Hạt phát tán
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: quả đã chín nứt ra trên cây khô dần, vài hạt rơi và bay ra xa trên mặt đất. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): ripe pod opening seeds falling illustration
 image.alt.en: A ripe pod opening, its seeds falling away
 image.alt.vi: Quả chín nứt ra, hạt rơi ra xa
@@ -239,8 +239,8 @@ feedback.en: Seeds can only spread once they have formed inside a fruit.
 feedback.vi: Hạt chỉ phát tán được khi đã hình thành trong quả.
 
 #### card arrange_sprout
-label.en: It sprouts and grows into a seedling
-label.vi: Hạt nảy mầm thành cây con
+label.en: A seedling sprouts
+label.vi: Hạt nảy mầm
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: rễ trắng mọc xuống trong đất, một cây con hai lá mầm xanh nhô lên khỏi mặt đất. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): seedling sprouting from soil illustration
 image.alt.en: A small seedling with two leaves above the soil
 image.alt.vi: Cây con hai lá nhô lên khỏi mặt đất
@@ -257,8 +257,8 @@ feedback.en: Pollen needs an open flower to land on.
 feedback.vi: Phấn hoa cần một bông hoa đã nở để rơi lên.
 
 #### card arrange_fertilise
-label.en: Pollen joins ovules, and seeds form in a fruit
-label.vi: Phấn kết hợp với noãn, hạt hình thành trong quả
+label.en: Ovules become seeds
+label.vi: Noãn thành hạt
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: cánh hoa đã rụng, bầu nhuỵ phình thành quả xanh, bổ dọc thấy ba hạt non bên trong. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): young fruit with seeds forming cross section illustration
 image.alt.en: A young green fruit with new seeds inside
 image.alt.vi: Quả xanh non có hạt mới bên trong

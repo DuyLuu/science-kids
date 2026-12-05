@@ -268,15 +268,15 @@ answer: arrange_sedimentary
 answer: arrange_metamorphic
 
 #### card arrange_magma
-label.en: Deep down, rock melts into magma
-label.vi: Dưới sâu, đá nóng chảy thành mác-ma
+label.en: Rock melts into magma
+label.vi: Đá chảy thành mác-ma
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), thẻ vuông mẫu `rockCycleScene` thu nhỏ: phóng vào đáy cảnh, một túi mác-ma cam đỏ phát sáng giữa đá nâu sẫm. Sáu thẻ cùng khung vuông, cùng bộ màu, mỗi thẻ phóng một góc cảnh. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): magma pocket underground illustration
 image.alt.en: A glowing pocket of magma deep in dark rock
 image.alt.vi: Túi mác-ma phát sáng sâu trong đá sẫm
 
 #### card arrange_sedimentary
-label.en: The layers press into sedimentary rock
-label.vi: Các lớp bị nén thành đá trầm tích
+label.en: Layers press into rock
+label.vi: Các lớp nén thành đá
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng thẻ: phóng vào đáy biển, các lớp trầm tích (bộ màu chung) đã thành đá rắn, phẳng, xếp chồng dày; phía trên là nước biển xanh. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sedimentary rock layers under sea illustration
 image.alt.en: Thick, flat rock layers under the sea
 image.alt.vi: Những lớp đá phẳng, dày dưới đáy biển
@@ -284,8 +284,8 @@ feedback.en: Layers must pile up first. Then their weight presses them into rock
 feedback.vi: Các lớp phải chồng lên nhau trước. Rồi sức nặng mới nén chúng thành đá.
 
 #### card arrange_deposit
-label.en: Rivers drop the bits in layers
-label.vi: Sông thả mảnh vụn thành từng lớp
+label.en: Rivers drop the bits
+label.vi: Sông thả mảnh vụn
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng thẻ: phóng vào cửa sông, dòng sông xanh đổ ra biển, cát và sỏi nhỏ lắng thành các lớp mỏng mới trên đáy. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): river mouth sediment deposition layers illustration
 image.alt.en: A river dropping sand in thin layers at sea
 image.alt.vi: Dòng sông thả cát thành những lớp mỏng ra biển
@@ -293,8 +293,8 @@ feedback.en: Rivers can only drop bits that were worn off rock first.
 feedback.vi: Sông chỉ thả được những mảnh vụn đã bị bào mòn ra từ đá trước đó.
 
 #### card arrange_metamorphic
-label.en: Buried deep, it changes into metamorphic rock
-label.vi: Bị vùi sâu, đá đổi thành đá biến chất
+label.en: Buried rock changes
+label.vi: Vùi sâu, đá biến đổi
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng thẻ: phóng vào dưới chân núi, các lớp trầm tích bị ép uốn lượn thành dải xám trắng, nền ánh đỏ cam ấm. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): metamorphic rock bands deep under mountain illustration
 image.alt.en: Layers squeezed into wavy bands, deep and hot
 image.alt.vi: Lớp đá bị ép thành dải uốn lượn, ở sâu và nóng
@@ -302,8 +302,8 @@ feedback.en: Only rock that has formed can be buried and squeezed. Which rock ca
 feedback.vi: Chỉ đá đã hình thành mới bị vùi và ép được. Ngay trước đó là loại đá nào?
 
 #### card arrange_igneous
-label.en: Magma cools into igneous rock
-label.vi: Mác-ma nguội thành đá mác-ma
+label.en: Magma cools into rock
+label.vi: Mác-ma nguội thành đá
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng thẻ: phóng vào núi lửa nhỏ, dòng dung nham phía dưới đã sẫm lại thành đá đen; trong sườn núi lộ một khối đá lốm đốm hồng, trắng, đen (hoa cương). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cooled lava and granite igneous rock illustration
 image.alt.en: Cooled dark lava and speckled granite in a volcano
 image.alt.vi: Dung nham nguội sẫm màu và đá hoa cương lốm đốm trong núi lửa
@@ -311,8 +311,8 @@ feedback.en: Magma comes first. When it cools, igneous rock forms.
 feedback.vi: Mác-ma có trước. Khi mác-ma nguội đi, đá mác-ma hình thành.
 
 #### card arrange_worn
-label.en: Lifted high, the rock is worn into bits
-label.vi: Bị nâng lên cao, đá bị bào mòn thành mảnh vụn
+label.en: Lifted rock wears away
+label.vi: Đá lộ ra, bị bào mòn
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng thẻ: phóng vào đỉnh núi xám, đám mây có mưa và một vệt băng trắng trong khe; dưới chân vách là đống mảnh đá vụn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): mountain weathering rock fragments rain ice illustration
 image.alt.en: Rain and ice breaking a mountain top into bits
 image.alt.vi: Mưa và băng làm đỉnh núi vỡ thành mảnh vụn

@@ -271,8 +271,8 @@ feedback.en: When the Sun sits in Orion's part of the sky, sunlight hides it.
 feedback.vi: Khi Mặt Trời nằm ở vùng trời của Lạp Hộ, ánh nắng che mất nó.
 
 #### card arrange_dawn
-label.en: Rising in the east before dawn
-label.vi: Mọc ở phía đông trước bình minh
+label.en: East, before dawn
+label.vi: Phía đông, rạng sáng
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng cảnh: trời rạng sáng, ráng hồng nhạt ở mép trái sát đồi; chòm sao vừa nhô lên trên đồi phía bên trái, trong nền trời còn chàm nhạt. Không mũi tên, không chữ. Ráng ở phía đối diện thẻ `arrange_west`. Từ khoá tìm ảnh (EN): Orion rising before dawn
 image.alt.en: Orion rising in a pale dawn sky
 image.alt.vi: Chòm Lạp Hộ mọc trên trời rạng sáng
@@ -280,8 +280,8 @@ feedback.en: Leaving the Sun's glare, Orion first appears just before sunrise.
 feedback.vi: Ra khỏi ánh chói Mặt Trời, Lạp Hộ hiện ra trước tiên ngay trước lúc Mặt Trời mọc.
 
 #### card arrange_east
-label.en: Rising in the east in the evening
-label.vi: Mọc ở phía đông lúc tối
+label.en: East, in the evening
+label.vi: Phía đông, đầu tối
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng cảnh: trời đêm chàm sẫm, không ráng; chòm sao vừa nhô lên trên đồi phía bên trái. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): Orion rising in the east at night
 image.alt.en: Orion just rising in a dark evening sky
 image.alt.vi: Chòm Lạp Hộ vừa mọc trên trời tối

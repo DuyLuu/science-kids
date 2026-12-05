@@ -282,8 +282,8 @@ image.alt.en: A faint echo ring reaching the wolf's ear
 image.alt.vi: Vòng tiếng vọng nhạt chạm tới tai sói
 
 #### card arrange_out
-label.en: The howl travels through the air
-label.vi: Tiếng tru đi qua không khí
+label.en: The howl spreads out
+label.vi: Tiếng tru lan ra
 feedback.en: Right after the throat shakes, what moves out?
 feedback.vi: Ngay sau khi cổ họng rung, cái gì lan ra?
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1, cùng cảnh: vòng cung vàng hoe to dần ở khoảng giữa sói và vách, chưa chạm vách. Không chữ, không mũi tên, không số.

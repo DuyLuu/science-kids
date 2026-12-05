@@ -268,8 +268,8 @@ feedback.en: Once it has left the star's face, the planet moves off. The star br
 feedback.vi: Khi đã rời khỏi mặt ngôi sao, hành tinh đi khỏi. Ngôi sao sáng lại.
 
 #### card arrange_back
-label.en: It swings back towards the front
-label.vi: Nó vòng trở lại phía trước
+label.en: It swings round again
+label.vi: Vòng lại phía trước
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng sơ đồ: hành tinh nằm trên dải quỹ đạo ở **mép trái**, cách xa đĩa sao; quầng sao **lớn**. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): edge-on planet orbit far side diagram
 image.alt.en: A planet on the far side, heading back round
 image.alt.vi: Hành tinh ở phía bên kia, đang vòng trở lại
@@ -285,7 +285,7 @@ image.alt.vi: Hành tinh nằm vắt ngang mép ngôi sao
 feedback.en: Right after crossing the middle, the planet reaches the star's edge.
 feedback.vi: Ngay sau khi đi qua giữa ngôi sao, hành tinh tới mép ngôi sao.
 > Thẻ trong file không theo thứ tự đúng. `feedback` nói điều xảy ra trước, không nói ô số mấy. `prompt` mười hai từ (hai câu), `start` mười ba từ (hai câu), `done` mười hai từ; `feedback` dài nhất mười ba từ (hai câu, `arrange_off`).
-> Ba thẻ `arrange_edge`, `arrange_off`, `arrange_back` khác nhau ở chỗ hành tinh (mép phải đĩa sao, xa bên phải, xa bên trái); cách chạy quanh vòng là theo chiều kim đồng hồ khi nhìn ngang: trước → mép phải → phải → sau → trái. Nhãn nói "starts to leave", "moves off" và "swings back towards the front" để bé phân biệt bằng chữ, không bằng bên. Thẻ `arrange_edge` nói "leave" nên không đặt được ở cuối vòng (lúc hành tinh sắp vào lại đĩa sao).
+> Ba thẻ `arrange_edge`, `arrange_off`, `arrange_back` khác nhau ở chỗ hành tinh (mép phải đĩa sao, xa bên phải, xa bên trái); cách chạy quanh vòng là theo chiều kim đồng hồ khi nhìn ngang: trước → mép phải → phải → sau → trái. Nhãn nói "starts to leave", "moves off" và "swings round again" (SK-116 rút từ "swings back towards the front"; VI "Vòng lại phía trước") để bé phân biệt bằng chữ, không bằng bên. Thẻ `arrange_edge` nói "leave" nên không đặt được ở cuối vòng (lúc hành tinh sắp vào lại đĩa sao).
 
 ## Thí nghiệm
 
