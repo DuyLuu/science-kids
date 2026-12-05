@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Discoverer/Scientist · Chơi: nhãn thẻ dài, bong bóng đủ câu (SK-116)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Phudu:wght@500;700;900&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#A93A27}a:hover{color:#1E1B18}
+@keyframes eLay { from { opacity: 0; translate: 0 -12px; scale: 1.03; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes eRise { from { translate: 0 105%; } to { translate: 0 0; } }
+@keyframes eStamp { 0% { opacity: 0; scale: 1.7; } 55% { opacity: 1; scale: 0.9; } 78% { scale: 1.06; } 100% { opacity: 1; scale: 1; } }
+@keyframes ePop { 0% { opacity: 0; scale: 0.4; } 70% { opacity: 1; scale: 1.12; } 100% { opacity: 1; scale: 1; } }
+@keyframes eFall { 0% { opacity: 0; translate: 0 -70px; rotate: -50deg; } 15% { opacity: 1; } 100% { opacity: 1; translate: 0 0; rotate: 0deg; } }
+@keyframes eSlide { from { opacity: 0; translate: 28px 0; } to { opacity: 1; translate: 0 0; } }
+@keyframes eGrow { from { scale: 1 0; } to { scale: 1 1; } }
+@keyframes eSway { 0%, 100% { rotate: -3deg; } 50% { rotate: 3deg; } }
+@keyframes eNudge { 0%, 100% { translate: 0 0; } 20% { translate: 0 -5px; } 40% { translate: 0 0; } }
+.e-lay { animation: eLay 460ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-rise { animation: eRise 440ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-stamp { animation: eStamp 520ms cubic-bezier(.3, .7, .3, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-pop { animation: ePop 380ms cubic-bezier(.3, .7, .3, 1.2) backwards; animation-delay: var(--d, 0ms); }
+.e-fall { animation: eFall 950ms cubic-bezier(.2, .7, .3, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-slide { animation: eSlide 360ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-grow { animation: eGrow 620ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); transform-origin: 50% 100%; }
+.e-sway { animation: eSway 3.6s ease-in-out infinite; transform-origin: 50% 100%; }
+.e-nudge { animation: eNudge 2.8s ease-in-out 1.2s infinite; }
+.e-svg { transform-box: fill-box; transform-origin: 50% 50%; }
+.e-press { transition: translate 120ms ease, box-shadow 160ms ease, background-color 160ms ease; }
+.e-press:active { translate: 0 3px; }
+.e-flip { transition: rotate 560ms cubic-bezier(.3, .7, .3, 1), translate 120ms ease; transform-style: preserve-3d; }
+/* Riêng màn ráp hình arrange_board (SK-080 đợt 0). eHop, eMove, eHint1 chép từ màn giỏ SK-071/SK-084, số ms khớp spec trong SK-080. */
+@keyframes eHint1 { 0% { scale: 1; } 17.3% { scale: 1.06; } 40% { scale: 1; } 60% { scale: 1; } 77.3% { scale: 1.06; } 100% { scale: 1; } }
+@keyframes eHop { 0% { translate: 0 0; } 36% { translate: var(--hx, 0px) var(--hy, -28px); } 100% { translate: 0 0; } }
+@keyframes eMove { from { translate: var(--fx, 0px) var(--fy, 0px); scale: var(--fs, 1); opacity: var(--fo, 1); } to { translate: 0 0; scale: 1; opacity: 1; } }
+.e-hint1 { animation: eHint1 750ms cubic-bezier(.4, 0, .6, 1) backwards; animation-delay: var(--hd, 0ms); }
+.e-hop { animation: eHop 440ms cubic-bezier(.2, .8, .2, 1); }
+.e-move { animation: eMove var(--ms, 280ms) cubic-bezier(.2, .8, .2, 1) backwards; }
+.rm .e-lay, .rm .e-rise, .rm .e-stamp, .rm .e-pop, .rm .e-sway, .rm .e-nudge, .rm .e-hint1, .rm .e-hop, .rm .e-move { animation: none !important; }
+.rm .e-press { transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .e-lay, .e-rise, .e-stamp, .e-pop, .e-fall, .e-slide, .e-grow, .e-sway, .e-nudge { animation: none !important; }
+  .e-press, .e-flip { transition: none !important; }
+  .e-hint1, .e-hop, .e-move { animation: none !important; }
+}
+</style>
+</helmet>
+<div class="{{rootClass}}" style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #F0E6CF; font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif; color: #1E1B18">
+  <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+    <defs>
+      <filter id="paperE" x="-10%" y="-10%" width="120%" height="135%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"></feDisplacementMap>
+        <feDropShadow in="d" dx="0" dy="2.5" stdDeviation="1.8" flood-color="#5B3B17" flood-opacity="0.32"></feDropShadow>
+      </filter>
+      <symbol id="m-body" viewBox="0 0 100 100">
+        <rect x="48.5" y="9" width="3" height="18" rx="1.5" fill="#1E1B18"></rect>
+        <g filter="url(#paperE)"><circle cx="50" cy="9" r="6.5" fill="#E2A52A"></circle></g>
+        <g filter="url(#paperE)"><circle cx="50" cy="58" r="36" fill="#3B6E6A"></circle></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="73" rx="21" ry="14" fill="#F0E6CF"></ellipse></g>
+        <circle cx="27" cy="62" r="4.5" fill="#A93A27" opacity="0.55"></circle><circle cx="73" cy="62" r="4.5" fill="#A93A27" opacity="0.55"></circle>
+      </symbol>
+      <symbol id="m-talk" viewBox="0 0 100 100">
+        <use href="#m-body"></use>
+        <g filter="url(#paperE)"><circle cx="38" cy="50" r="9.5" fill="#FBF6EA"></circle><circle cx="62" cy="50" r="9.5" fill="#FBF6EA"></circle></g>
+        <circle cx="40" cy="52" r="4.2" fill="#1E1B18"></circle><circle cx="64" cy="52" r="4.2" fill="#1E1B18"></circle>
+        <ellipse cx="50" cy="69.5" rx="7" ry="6" fill="#1E1B18"></ellipse><ellipse cx="50" cy="72.6" rx="4" ry="2.3" fill="#A93A27"></ellipse>
+      </symbol>
+      <symbol id="m-happy" viewBox="0 0 100 100">
+        <use href="#m-body"></use>
+        <path d="M29 54 Q38 39 47 54 Q38 47 29 54 Z" fill="#1E1B18"></path><path d="M53 54 Q62 39 71 54 Q62 47 53 54 Z" fill="#1E1B18"></path>
+        <path d="M38 64 Q50 83 62 64 Q50 70 38 64 Z" fill="#1E1B18"></path>
+      </symbol>
+      <symbol id="i-speaker" viewBox="0 0 24 24">
+        <path d="M3 9.5h4.2L13 4.8v14.4l-5.8-4.7H3z" fill="currentColor"></path>
+        <path d="M16.2 8.6a4.6 4.6 0 0 1 0 6.8M18.8 6a8.4 8.4 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+      </symbol>
+      <symbol id="p-mouse" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M70 66 Q92 64 90 46 Q88 38 82 40 Q86 46 84 54 Q80 62 68 60 Z" fill="#7D7368"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="52" cy="62" rx="24" ry="16" fill="#9C9184"></ellipse></g>
+        <g filter="url(#paperE)" fill="#9C9184"><circle cx="30" cy="42" r="10"></circle></g>
+        <circle cx="30" cy="42" r="5.5" fill="#E9C3B5"></circle>
+        <g filter="url(#paperE)"><path d="M18 64 Q22 48 38 50 Q42 60 34 66 Z" fill="#9C9184"></path></g>
+        <circle cx="27" cy="57" r="2.4" fill="#1E1B18"></circle><circle cx="17" cy="63" r="2.6" fill="#A93A27"></circle>
+      </symbol>
+      <symbol id="p-elephant" viewBox="0 0 100 100">
+        <g filter="url(#paperE)" fill="#7D8385"><rect x="34" y="62" width="11" height="26" rx="4"></rect><rect x="66" y="62" width="11" height="26" rx="4"></rect></g>
+        <g filter="url(#paperE)"><ellipse cx="60" cy="56" rx="30" ry="22" fill="#8E9496"></ellipse></g>
+        <g filter="url(#paperE)"><path d="M30 44 Q14 50 16 70 Q14 82 22 86 Q26 80 22 74 Q24 62 34 58 Z" fill="#8E9496"></path></g>
+        <g filter="url(#paperE)"><circle cx="34" cy="44" r="15" fill="#8E9496"></circle></g>
+        <g filter="url(#paperE)"><ellipse cx="46" cy="46" rx="11" ry="15" fill="#7D8385"></ellipse></g>
+        <path d="M24 56 Q18 60 22 64 Q24 60 28 59 Z" fill="#FBF6EA"></path>
+        <circle cx="30" cy="40" r="2.6" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-hen" viewBox="0 0 100 100">
+        <g fill="#E2A52A"><rect x="44" y="76" width="4" height="15" rx="2"></rect><rect x="56" y="76" width="4" height="15" rx="2"></rect></g>
+        <g filter="url(#paperE)"><path d="M70 50 Q92 28 88 18 Q80 30 66 40 Z M72 58 Q96 46 94 34 Q84 46 68 50 Z" fill="#6E2216"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="54" cy="60" rx="27" ry="20" fill="#B5653A"></ellipse></g>
+        <g filter="url(#paperE)"><circle cx="33" cy="36" r="13" fill="#B5653A"></circle></g>
+        <g filter="url(#paperE)"><path d="M25 25 Q28 15 33 22 Q36 13 40 23 Q44 18 43 28 Z" fill="#A93A27"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="58" cy="60" rx="14" ry="9" fill="#8F4A28"></ellipse></g>
+        <path d="M20 35 L10 38 L20 41 Z" fill="#E2A52A"></path>
+        <path d="M24 43 Q22 52 27 50 Z" fill="#A93A27"></path>
+        <circle cx="29" cy="33" r="2.6" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-dog" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><ellipse cx="50" cy="77" rx="24" ry="15" fill="#D9A066"></ellipse></g>
+        <g filter="url(#paperE)"><circle cx="50" cy="42" r="22" fill="#D9A066"></circle></g>
+        <g filter="url(#paperE)" fill="#8A5E3B"><path d="M31 28 Q16 34 21 58 Q31 54 33 42 Z"></path><path d="M69 28 Q84 34 79 58 Q69 54 67 42 Z"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="53" rx="10" ry="8" fill="#EFD9B8"></ellipse></g>
+        <ellipse cx="50" cy="49" rx="4" ry="3" fill="#1E1B18"></ellipse>
+        <circle cx="42" cy="39" r="3.6" fill="#1E1B18"></circle><circle cx="58" cy="39" r="3.6" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-duck" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M0 74 Q25 68 50 74 T100 74 V100 H0 Z" fill="#6E93AE"></path></g>
+        <g filter="url(#paperE)"><path d="M26 62 Q30 80 56 80 Q82 80 86 60 Q70 66 58 60 Z" fill="#FBF8F1"></path></g>
+        <g filter="url(#paperE)"><path d="M48 62 Q62 52 80 58 Q70 68 52 68 Z" fill="#E9E2D2"></path></g>
+        <g filter="url(#paperE)"><circle cx="36" cy="44" r="13" fill="#FBF8F1"></circle></g>
+        <g filter="url(#paperE)"><path d="M22 46 L10 49 L23 52 Z" fill="#E2A52A"></path></g>
+        <circle cx="32" cy="41" r="2.6" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-cloud" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M18 66 Q8 66 8 56 Q8 44 22 44 Q24 28 42 28 Q54 18 68 30 Q86 28 88 46 Q96 50 94 60 Q92 68 82 68 Z" fill="#E2E8EA"></path></g>
+        <g filter="url(#paperE)"><path d="M24 60 Q14 60 15 52 Q16 44 26 46 Q28 34 42 35 Q54 26 64 37 Q80 36 80 50 Q88 52 86 58 Q84 62 78 62 Z" fill="#FBF6EA"></path></g>
+        <g fill="#6E93AE"><path d="M34 72 Q30 80 34 82 Q38 80 34 72 Z"></path><path d="M54 74 Q50 82 54 84 Q58 82 54 74 Z"></path><path d="M72 72 Q68 80 72 82 Q76 80 72 72 Z"></path></g>
+      </symbol>
+      <symbol id="p-lake" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M0 50 L22 22 L40 44 L60 16 L86 46 L100 36 V56 H0 Z" fill="#7D8A8C"></path></g>
+        <path d="M54 24 L60 16 L66 24 L62 23 L60 26 L57 23 Z" fill="#FBF6EA"></path>
+        <g filter="url(#paperE)"><path d="M0 52 Q50 46 100 52 V90 Q50 98 0 90 Z" fill="#4F7A92"></path></g>
+        <path d="M14 66 H40 V69 H14 Z M54 74 H86 V77 H54 Z" fill="#8FB0C4"></path>
+        <g filter="url(#paperE)"><path d="M0 88 Q50 82 100 88 V100 H0 Z" fill="#6F9A4E"></path></g>
+      </symbol>
+      <symbol id="p-spring" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M4 76 L42 18 L80 76 Z" fill="#7D8A8C"></path></g>
+        <path d="M33 32 L42 18 L51 32 L46 30 L42 35 L38 30 Z" fill="#FBF6EA"></path>
+        <g filter="url(#paperE)"><path d="M0 70 Q40 60 100 68 V100 H0 Z" fill="#6F9A4E"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="56" cy="72" rx="13" ry="5" fill="#6E93AE"></ellipse></g>
+        <path d="M62 76 Q70 84 66 92 Q76 86 70 76 Z" fill="#6E93AE"></path>
+      </symbol>
+      <symbol id="p-stream" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M44 0 Q30 24 50 46 Q68 66 50 100 H62 Q80 66 62 44 Q44 24 56 0 Z" fill="#6E93AE"></path></g>
+        <g filter="url(#paperE)" fill="#9C9184"><ellipse cx="34" cy="40" rx="7" ry="4.5"></ellipse><ellipse cx="72" cy="72" rx="8" ry="5"></ellipse><ellipse cx="40" cy="84" rx="6" ry="4"></ellipse></g>
+        <g filter="url(#paperE)" fill="#3F7A33"><circle cx="16" cy="20" r="9"></circle><circle cx="84" cy="30" r="8"></circle></g>
+      </symbol>
+      <symbol id="p-pond" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><ellipse cx="50" cy="62" rx="42" ry="20" fill="#5F86A0"></ellipse></g>
+        <g filter="url(#paperE)"><path d="M58 62 A9 5 0 1 0 72 60 L65 61 Z" fill="#3F7A33"></path></g>
+        <g filter="url(#paperE)" fill="#5E8A3A"><rect x="14" y="30" width="3" height="30" rx="1.5"></rect><rect x="20" y="24" width="3" height="34" rx="1.5"></rect><rect x="82" y="32" width="3" height="28" rx="1.5"></rect></g>
+        <g fill="#8A5E3B"><rect x="19" y="18" width="5" height="12" rx="2.5"></rect><rect x="13" y="26" width="5" height="10" rx="2.5"></rect></g>
+      </symbol>
+      <symbol id="bg-mountain" viewBox="0 0 350 360" preserveAspectRatio="xMidYMid slice">
+        <rect width="350" height="360" fill="#CFDDE0"></rect>
+        <g filter="url(#paperE)"><path d="M0 360 Q60 300 110 190 Q140 120 160 60 Q172 30 186 60 Q206 120 236 200 Q280 300 350 340 V360 Z" fill="#E9DFC6"></path></g>
+        <g filter="url(#paperE)"><path d="M150 82 Q172 30 194 82 Q184 76 172 86 Q162 76 150 82 Z" fill="#FBF6EA"></path></g>
+        <g filter="url(#paperE)"><path d="M118 176 Q140 150 172 160 Q206 150 232 184 Q246 214 254 232 Q200 218 172 226 Q130 216 100 236 Q110 206 118 176 Z" fill="#B9AE98"></path></g>
+        <g filter="url(#paperE)"><path d="M84 262 Q130 238 176 248 Q224 240 276 270 Q300 290 318 304 Q240 292 176 300 Q110 292 56 312 Q70 284 84 262 Z" fill="#8FA87A"></path></g>
+        <g filter="url(#paperE)"><path d="M0 330 Q90 306 180 318 Q270 310 350 338 V360 H0 Z" fill="#C9B26A"></path></g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <svg width="390" height="844" aria-hidden="true" style="position: absolute; left: 0; top: 0; z-index: 0">
+    <filter id="fiberE" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.02 0.5" numOctaves="2" seed="4"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.35  0 0 0 0 0.2  0 0 0 0.9 -0.35"></feColorMatrix></filter>
+    <filter id="diepE" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed="21"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 11 -7.2"></feColorMatrix></filter>
+    <rect width="390" height="844" filter="url(#fiberE)" opacity="0.25"></rect>
+    <rect width="390" height="844" filter="url(#diepE)" opacity="0.8"></rect>
+  </svg>
+  <div style="position: relative; z-index: 1; height: 844px; box-sizing: border-box; padding: 16px 20px 20px 20px; display: flex; flex-direction: column; gap: 10px">
+    <!-- Header 56 (Discoverer; Scientist cùng bố cục, màu thế giới chàm) -->
+    <div class="e-lay" style="display: flex; align-items: center; gap: 10px; height: 56px; flex-shrink: 0">
+      <a href="Discoverer-Learn.dc.html" class="e-press" aria-label="Quay lại phần Học" style="display: block; width: 56px; height: 56px; flex-shrink: 0">
+        <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g filter="url(#paperE)"><circle cx="28" cy="27" r="25" fill="#FBF6EA"></circle></g><path d="M31 18L21 27.5l10 9.5" fill="none" stroke="#1E1B18" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      </a>
+      <div role="img" aria-label="Bước 3 trên 4: Chơi" style="flex: 1; display: flex; gap: 7px; justify-content: center">
+        <span style="width: 20px; height: 20px; border-radius: 2px; background: #3F7A33; box-shadow: 0 2px 2px rgba(91, 59, 23, 0.28)"></span>
+        <span style="width: 20px; height: 20px; border-radius: 2px; background: #3F7A33; box-shadow: 0 2px 2px rgba(91, 59, 23, 0.28)"></span>
+        <span style="width: 20px; height: 20px; border-radius: 2px; background: #E2A52A; box-shadow: 0 2px 2px rgba(91, 59, 23, 0.28)"></span>
+        <span style="width: 20px; height: 20px; border-radius: 2px; background: #E2D4B4; box-shadow: inset 0 2px 3px rgba(91, 59, 23, 0.22)"></span>
+      </div>
+      <span style="height: 40px; box-sizing: border-box; padding: 0 10px; flex-shrink: 0; border-radius: 3px; background: #FBF6EA; box-shadow: 0 2px 3px rgba(91, 59, 23, 0.28); display: flex; align-items: center; font-family: 'Phudu', sans-serif; font-weight: 700; font-size: 18px">+10 XP</span>
+    </div>
+
+    <!-- Hàng lời: cao = câu dài nhất của màn (đo trước mọi câu start, check, done, feedback), không cắt; EN ≤ 4 dòng, VI ≤ 4 dòng -->
+    <div class="e-lay" style="--d: 60ms; display: flex; align-items: center; gap: 6px; height: {{msgH}}; flex-shrink: 0">
+      <span aria-hidden="true" class="e-sway" style="display: block; width: 52px; height: 52px; flex-shrink: 0; align-self: flex-end; animation-name: {{swayName}}">
+        <svg width="52" height="52" viewBox="0 0 100 100"><use href="{{face}}"></use></svg>
+      </span>
+      <button class="e-press" aria-label="{{msg.en}}" style="flex: 1; min-width: 0; height: 100%; box-sizing: border-box; border: none; border-radius: 10px 10px 10px 3px; background: #FBF6EA; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22); padding: 8px 12px; display: flex; flex-direction: column; justify-content: center; gap: 3px; text-align: left; font-family: inherit; color: #1E1B18; cursor: pointer">
+        <span style="font-size: 16px; font-weight: 700; line-height: 1.22">{{msg.en}}</span>
+        <span style="font-size: 14px; line-height: 1.28; color: #4E4336">{{msg.vi}}</span>
+      </button>
+      <button class="e-press" aria-label="Nghe lại lời nhắn" style="width: 56px; height: 56px; flex-shrink: 0; border: none; background: transparent; padding: 0; cursor: pointer; color: #FBF6EA">
+        <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g filter="url(#paperE)"><circle cx="28" cy="27" r="25" fill="#3B6E6A"></circle></g><svg x="14.2" y="13" width="27.6" height="27.6" viewBox="0 0 24 24"><use href="#i-speaker"></use></svg></svg>
+      </button>
+    </div>
+
+    <!-- Bảng -->
+    <div class="e-lay" role="group" aria-label="{{boardLabel}}" style="--d: 120ms; position: relative; width: 350px; height: {{boardH}}; flex-shrink: 0">
+      <sc-if value="{{bg.on}}"><svg width="350" height="{{bg.h}}" viewBox="0 0 350 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; left: 0; top: 0; border-radius: 10px; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.25)"><use href="#bg-mountain"></use></svg></sc-if>
+      <svg width="350" height="{{boardHnum}}" aria-hidden="true" style="position: absolute; left: 0; top: 0; overflow: visible">
+        <sc-for list="{{decor}}" as="dc"><g filter="url(#paperE)"><path d="{{dc.d}}" fill="{{dc.fill}}"></path></g></sc-for>
+      </svg>
+      <sc-for list="{{tags}}" as="tg">
+        <span aria-hidden="true" style="position: absolute; left: {{tg.x}}; top: {{tg.y}}; translate: {{tg.tr}}; padding: 3px 7px; border-radius: 3px; background: #FBF6EA; box-shadow: 0 2px 2px rgba(91, 59, 23, 0.3); display: flex; flex-direction: column; align-items: {{tg.align}}; white-space: nowrap">
+          <span style="font-family: 'Phudu', sans-serif; font-size: 13px; font-weight: 700; line-height: 1.1; color: #1E1B18">{{tg.en}}</span>
+          <span style="font-size: 12px; font-weight: 600; line-height: 1.2; color: #4E4336">{{tg.vi}}</span>
+        </span>
+      </sc-for>
+      <sc-for list="{{slots}}" as="sl">
+        <div style="position: absolute; left: {{sl.x}}; top: {{sl.y}}; width: {{sl.w}}; height: {{sl.h}}">
+          <sc-if value="{{sl.empty}}">
+            <button aria-label="{{sl.label}}" class="e-press" style="position: absolute; inset: 0; border: none; padding: 0; cursor: pointer; border-radius: 10px; background: #E2D4B4; box-shadow: inset 0 2px 5px rgba(91, 59, 23, 0.28)"></button>
+          </sc-if>
+          <sc-if value="{{sl.filled}}">
+            <button aria-label="{{sl.label}}" class="e-press" style="position: absolute; inset: 0; box-sizing: border-box; border: none; cursor: pointer; border-radius: 10px; padding: 5px; display: flex; flex-direction: {{sl.dir}}; align-items: center; gap: {{sl.gap}}; background: {{sl.fill}}; box-shadow: {{sl.shadow}}; font-family: inherit; color: #1E1B18">
+              <svg width="{{sl.picW}}" height="{{sl.picH}}" viewBox="0 0 100 74" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; flex: {{sl.picFlex}}; border-radius: 7px"><rect width="100" height="74" fill="{{sl.bgc}}"></rect><svg x="10" y="0" width="80" height="74" viewBox="0 0 100 100"><use href="{{sl.pic}}"></use></svg></svg>
+              <span style="flex: 0 0 auto; width: {{sl.nameW}}; text-align: {{sl.align}}; font-size: 13px; font-weight: 700; line-height: 1.22">{{sl.name}}</span>
+            </button>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+
+    <!-- Kho: 5–6 thẻ là băng cuộn ngang, thẻ 96 × 104, ló thẻ thứ tư tới mép màn -->
+    <sc-if value="{{showKho}}">
+      <div role="group" aria-label="Kho thẻ" style="margin: -10px -20px -10px -10px; padding: 10px 0 10px 10px; height: 104px; flex-shrink: 0; overflow-x: auto; overflow-y: visible; scrollbar-width: none">
+        <div style="display: flex; gap: 10px; width: max-content; padding-right: 20px; height: 104px">
+          <sc-for list="{{kho}}" as="k">
+            <div class="e-lay" style="--d: {{k.d}}; position: relative; width: 96px; height: 104px; flex-shrink: 0">
+              <sc-if value="{{k.hole}}"><span aria-hidden="true" style="position: absolute; inset: 0; border-radius: 10px; background: #E6D9BC; box-shadow: inset 0 2px 5px rgba(91, 59, 23, 0.28)"></span></sc-if>
+              <sc-if value="{{k.show}}">
+                <button aria-label="{{k.label}}" aria-pressed="{{k.pressed}}" class="e-press" style="position: absolute; inset: 0; box-sizing: border-box; border: none; cursor: pointer; border-radius: 10px; padding: 5px; display: flex; flex-direction: column; gap: 3px; font-family: inherit; color: #1E1B18; {{k.style}}">
+                  <svg width="86" height="100%" viewBox="0 0 100 74" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; flex: 1 1 0; min-height: 40px; border-radius: 7px"><rect width="100" height="74" fill="{{k.bgc}}"></rect><svg x="10" y="0" width="80" height="74" viewBox="0 0 100 100"><use href="{{k.pic}}"></use></svg></svg>
+                  <span style="flex: 0 0 auto; text-align: center; font-size: 13px; font-weight: 700; line-height: 1.22">{{k.name}}</span>
+                </button>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- Nút chấm -->
+    <button class="e-press" aria-label="{{check.label}}" aria-disabled="{{check.off}}" style="position: relative; height: 66px; flex-shrink: 0; border: none; padding: 0; background: transparent; cursor: pointer">
+      <span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 6px; bottom: 0; border-radius: 10px; background: {{check.under}}"></span>
+      <span aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 0; bottom: 6px; border-radius: 10px; background: {{check.face}}; display: flex; align-items: center; justify-content: center; color: {{check.icon}}"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M4 10.5h10.2l-4.1-4.1 2.1-2.1L20 12l-7.8 7.7-2.1-2.1 4.1-4.1H4z" fill="currentColor"></path></svg></span>
+    </button>
+    <div style="flex: 1"></div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"state": {"editor": "enum", "options": ["1 · axis 5 so le: bắt đầu, kho băng cuộn", "2 · axis 5: đặt 3 thẻ, nhấc một thẻ", "3 · stack 5: mặt thẻ ngang, hiện đáp án"], "default": "1 · axis 5 so le: bắt đầu, kho băng cuộn"}, "reduceMotion": {"editor": "boolean", "default": false}, "$preview": {"width": 390, "height": 844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const reduced = !!this.props.reduceMotion;
+    const st = String(this.props.state || '1');
+    const n = st.charAt(0);
+    // SK-116 (designer 04/12). Nhãn mẫu đã rút theo ngưỡng EN ≤ 22, VI ≤ 21, từ EN ≤ 10 ký tự; chữ thật do content-editor chốt.
+    const C = {
+      mouse: ['Mouse: dozens a year', 'Chuột: hàng chục con', '#p-mouse', '#EFE6D3'],
+      sparrow: ['Sparrow: about 12 eggs', 'Sẻ: chừng 12 trứng', '#p-hen', '#EDE4D0'],
+      deer: ['Deer: one calf a year', 'Hươu: một con mỗi năm', '#p-dog', '#EFE3C8'],
+      albatross: ['Albatross: few eggs', 'Hải âu: 2 năm 1 trứng', '#p-duck', '#D5E3EA'],
+      elephant: ['Elephant: fewest young', 'Voi: 4 năm một con', '#p-elephant', '#E3E6DE'],
+      ice: ['Ice and snow', 'Băng và tuyết', '#p-cloud', '#E6ECEE'],
+      rock: ['Bare rock: cold, dry', 'Đá trơ: lạnh, khô', '#p-lake', '#DCE0DE'],
+      bush: ['Low bushes, misty', 'Bụi thấp, nhiều sương', '#p-spring', '#DCE6E4'],
+      forest: ['Cloud forest: wettest', 'Rừng mây: mưa nhất', '#p-stream', '#CFE0C4'],
+      grass: ['Grassland: dry season', 'Đồng cỏ: có mùa khô', '#p-pond', '#E8E0C4']
+    };
+    const face = n === '3' ? '#m-happy' : '#m-talk';
+    let msg, msgH, boardH, decor = [], tags = [], slots = [], kho = [], showKho = true, bg = { on: false }, boardLabel;
+    const cardShadow = '0 3px 4px rgba(91, 59, 23, 0.22)';
+
+    if (n !== '3') {
+      // axis 5 so le: ô 104 × 108, bước 61,5; ô chẵn hàng trên (y 8), ô lẻ hàng dưới (y 150); nêm y 126 cao 14; chân giấy 6 × 10.
+      msg = { en: 'Look at two things: how young they start, and how many young they have.', vi: 'Em xem hai điều: bắt đầu sinh sản từ mấy tuổi, và mỗi năm có bao nhiêu con.' };
+      msgH = '152px'; boardH = 300; boardLabel = 'Xếp từ hồi lại nhanh tới hồi lại chậm';
+      const order = ['mouse', 'sparrow', 'deer', 'albatross', 'elephant'];
+      const placed = n === '2' ? { 0: 'mouse', 1: 'sparrow', 3: 'albatross' } : {};
+      decor.push({ d: 'M0 131.5 L350 126 L350 140 L0 134.5 Z', fill: '#C9B993' });
+      for (let i = 0; i < 5; i++) {
+        const x = i * 61.5, up = i % 2 === 0, y = up ? 8 : 150, cx = x + 52;
+        decor.push({ d: up ? `M${cx - 3} 115 h6 v12 h-6 Z` : `M${cx - 3} 139 h6 v12 h-6 Z`, fill: '#C9B993' });
+        const c = placed[i];
+        slots.push(c ? { x: x + 'px', y: y + 'px', w: '104px', h: '108px', empty: false, filled: true, label: C[c][0] + ', chạm để lấy ra', dir: 'column', gap: '3px', fill: '#FBF6EA', shadow: cardShadow, picW: '94', picH: '100%', picFlex: '1 1 0', nameW: '94px', align: 'center', name: C[c][0], pic: C[c][2], bgc: C[c][3] }
+          : { x: x + 'px', y: y + 'px', w: '104px', h: '108px', empty: true, filled: false, label: 'Ô ' + (i + 1) + ' trên 5, trống' });
+      }
+      tags.push({ x: '0px', y: '262px', tr: '0 0', align: 'flex-start', en: 'Recovers faster', vi: 'Hồi lại nhanh hơn' });
+      tags.push({ x: '350px', y: '262px', tr: '-100% 0', align: 'flex-end', en: 'Recovers slower', vi: 'Hồi lại chậm hơn' });
+      const used = new Set(Object.values(placed));
+      kho = ['deer', 'elephant', 'mouse', 'albatross', 'sparrow'].map((c, i) => {
+        const sel = n === '2' && c === 'deer';
+        return { d: (200 + 40 * i) + 'ms', hole: used.has(c), show: !used.has(c), name: C[c][0], pic: C[c][2], bgc: C[c][3],
+          label: C[c][0] + (sel ? ', đang nhấc' : ''), pressed: sel ? 'true' : 'false',
+          style: sel ? 'background: #FBF6EA; box-shadow: 5px 6px 0 #E2A52A, 0 8px 10px rgba(91, 59, 23, 0.28); translate: 0 -6px; rotate: -3deg; scale: 1.06;' : 'background: #FBF6EA; box-shadow: ' + cardShadow + ';' };
+      });
+    } else {
+      // stack 5: bảng giữ rộng 350, chỉ co cao (tầng 84 → 72); ô 150 × 64 bên phải, mặt ngang: ảnh vuông 54 trái, tên phải ≤ 3 dòng.
+      msg = { en: 'Yes! Higher up, it gets colder, and fewer plants can grow.', vi: 'Đúng rồi! Càng lên cao càng lạnh, và càng ít cây mọc được.' };
+      msgH = '132px'; boardH = 360; boardLabel = 'Xếp các vùng từ đỉnh núi xuống chân núi'; showKho = false;
+      bg = { on: true, h: 360 };
+      ['ice', 'rock', 'bush', 'forest', 'grass'].forEach((c, i) => {
+        const y = i * 72 + 4;
+        slots.push({ x: '192px', y: y + 'px', w: '150px', h: '64px', empty: false, filled: true, label: C[c][0] + ', đã khoá', dir: 'row', gap: '6px', fill: '#FBF6EA', shadow: '0 3px 0 #3F7A33, 0 4px 5px rgba(91, 59, 23, 0.25)', picW: '54', picH: '54', picFlex: '0 0 54px', nameW: '80px', align: 'left', name: C[c][0], pic: C[c][2], bgc: C[c][3] });
+      });
+    }
+
+    const check = n === '3' ? { label: 'Sang phần Quiz', off: 'false', under: '#6E2216', face: '#A93A27', icon: '#FBF6EA' }
+      : { label: 'Xong, kiểm tra (đặt đủ thẻ trước)', off: 'true', under: '#C9B993', face: '#E2D4B4', icon: '#4E4336' };
+    return {
+      rootClass: reduced ? 'rm' : '', face, swayName: n === '3' ? 'none' : 'eSway', msg, msgH,
+      boardLabel, boardH: boardH + 'px', boardHnum: boardH, bg, decor, tags, slots, showKho, kho, check
+    };
+  }
+}
+</script>
+</body>
+</html>

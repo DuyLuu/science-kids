@@ -15,6 +15,13 @@ import Foundation
 /// - `row` / `axis` never shrink the board (A3: 5–6 places make a two-row snake that fits);
 ///   the bank and message row steps still apply when over.
 ///
+/// SK-116 (designer 04/12 S6, S7): Discoverer banks of 5–6 cards are one horizontal strip
+/// (cards 96 × 104, `stripFrom`), so the bank is always one row. The message row is at least the
+/// measured height of the longest line the screen can show (`messageNeed`, measured once), so no
+/// line is ever cut: the rows' 118 / 100 (Explorer 112) are floors under it. Still over after the
+/// board's shrink steps: the page scrolls. `stack` shrinks its tiers' height only (the board keeps
+/// its width, `ArrangeBoardGeometry` `heightScale`).
+///
 /// The Explorer message row is the `PlayBubbleRow`, whose speaker column (72 + 4 + 36) and
 /// bubble (least 112) make it 112 high whatever the line (two lines EN + two VI = 105): the
 /// designer's 122 → 108 cannot happen in that component, so the sums use its real 112 (ios-dev
@@ -56,13 +63,19 @@ public struct ArrangeFit: Equatable, Sendable {
         public static let messageRowMost: CGFloat = 118
         public static let messageRowLeast: CGFloat = 100
         public static let bankMost: CGFloat = 104
-        /// Six cards or more (two rows): 96 from the start.
+        /// The bank cell when the page is short (SK-116: also the strip of 5–6 cards; the two-row
+        /// bank of six that started at 96 is gone).
         public static let bankLeast: CGFloat = 96
         public static let boardFirstScale: CGFloat = 360.0 / 420.0
         public static let boardLeastScale: CGFloat = 300.0 / 420.0
     }
 
     public static func gap(isExplorer: Bool) -> CGFloat { isExplorer ? Explorer.gap : Discoverer.gap }
+
+    /// SK-116 S6: a Discoverer bank of this many cards or more is a horizontal strip on iPhone.
+    public static let stripFrom = 5
+    /// SK-116 S6: a card of the strip (its height is `bankCell`, 104 → 96).
+    public static let stripCardWidth: CGFloat = 96
 
     /// The bank's columns: Explorer one row up to 4 cards, else 3; Discoverer one row up to 5.
     public static func bankColumns(count: Int, isExplorer: Bool) -> Int {
@@ -87,16 +100,21 @@ public struct ArrangeFit: Equatable, Sendable {
 
     /// `height`: the page's height for the content (`nil` before it is measured, and on iPad:
     /// canvas sizes). `bankCount`: the cards in the bank (fixed places have none).
+    /// `messageNeed`: the measured height of the message row's longest line (SK-116 S7; `nil`
+    /// before it is measured).
     public static func of(height: CGFloat?, layout: String, slotCount: Int, bankCount: Int, isExplorer: Bool,
-                          named: Bool = false, ticks: Bool = false) -> ArrangeFit {
+                          named: Bool = false, ticks: Bool = false, messageNeed: CGFloat? = nil) -> ArrangeFit {
         let canvas = canvasBoardHeight(layout: layout, slotCount: slotCount, isExplorer: isExplorer, named: named, ticks: ticks)
-        let columns = bankColumns(count: bankCount, isExplorer: isExplorer)
+        let strip = !isExplorer && bankCount >= stripFrom
+        let columns = strip ? bankCount : bankColumns(count: bankCount, isExplorer: isExplorer)
         let rows = max(1, Int((Double(bankCount) / Double(columns)).rounded(.up)))
-        let many = isExplorer ? bankCount > 3 : bankCount >= 6
-        let bankMost = isExplorer ? (many ? Explorer.bankMostMany : Explorer.bankMostFew) : (many ? Discoverer.bankLeast : Discoverer.bankMost)
+        let many = isExplorer ? bankCount > 3 : false
+        let bankMost = isExplorer ? (many ? Explorer.bankMostMany : Explorer.bankMostFew) : Discoverer.bankMost
         let bankLeast = isExplorer ? (many ? Explorer.bankLeastMany : Explorer.bankLeastFew) : Discoverer.bankLeast
-        var fit = ArrangeFit(messageRow: isExplorer ? Explorer.messageRow : Discoverer.messageRowMost, board: canvas, boardScale: 1,
-                             bankCell: bankMost, bankColumns: columns, bankRows: rows, fits: true)
+        let need = (messageNeed ?? 0).rounded(.up)
+        let messageLeast = max(Discoverer.messageRowLeast, need)
+        var fit = ArrangeFit(messageRow: isExplorer ? max(Explorer.messageRow, need) : max(Discoverer.messageRowMost, need), board: canvas,
+                             boardScale: 1, bankCell: bankMost, bankColumns: columns, bankRows: rows, fits: true)
         guard let height, height > 0 else { return fit }
         let shrinks = layout == "cycle" || layout == "stack"
         func over() -> CGFloat { fit.height(isExplorer: isExplorer) - height }
@@ -112,7 +130,7 @@ public struct ArrangeFit: Equatable, Sendable {
             shrinkBoard(to: Explorer.boardLeastScale)
         } else {
             shrinkBoard(to: Discoverer.boardFirstScale)
-            if over() > 0 { fit.messageRow = max(Discoverer.messageRowLeast, (fit.messageRow - over()).rounded(.down)) }
+            if over() > 0 { fit.messageRow = max(messageLeast, (fit.messageRow - over()).rounded(.down)) }
             shrinkBoard(to: Discoverer.boardLeastScale)
         }
         fit.fits = over() <= fitTolerance

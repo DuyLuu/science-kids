@@ -12,7 +12,7 @@ import { briefKeywords, composedPartSearches, composedReuses, crossReuse, findRe
 import { displayPointer, getAt } from "../json-pointer.ts";
 import { collectSpoken, locateCommon, type ContentKind } from "../spoken.ts";
 import { blockFirstAppVersion, firstAppVersion, playFirstAppVersion } from "./format-renderers.ts";
-import { checkExperimentTopic, checkScientistLesson, scientistBlocks } from "./scientist-rules.ts";
+import { charsOf, checkExperimentTopic, checkScientistLesson, scientistBlocks } from "./scientist-rules.ts";
 import { keyPointPictures, keyPointScores, keyPointWarnings, type KeyPointGroup } from "./key-points.ts";
 
 export type Severity = "error" | "warning";
@@ -49,6 +49,9 @@ export type IssueCode =
   | "arrange_feedback_required"
   | "arrange_layout_mismatch"
   | "arrange_slot_count_explorer"
+  | "arrange_label_long"
+  | "arrange_word_long"
+  | "play_message_long"
   | "hint_missing"
   | "hint_reveals_answer"
   | "hint_too_long"
@@ -125,6 +128,12 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   // SK-080 (designer/tester 29/11): an Explorer board with more places than the app draws at a 72 pt
   // touch target on iPhone (axis does not fold); a warning, the app still draws it.
   arrange_slot_count_explorer: "warning",
+  // SK-116 (designer spec S2, pm 05/12): characters of a card name (arrange_label_max_chars,
+  // arrange_label_max_word_chars_en) and of what the mascot says in Chơi (play_message_max_chars).
+  // Warnings while content-editor shortens the S10 list; pm turns them into errors when it is empty.
+  arrange_label_long: "warning",
+  arrange_word_long: "warning",
+  play_message_long: "warning",
   // SK-084: `hint` of a warm-up or quiz item (every age group); approximations, so warnings.
   hint_missing: "warning",
   hint_reveals_answer: "warning",
@@ -368,6 +377,7 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
       checkScientistLesson(lesson, authoring, group, push);
       if ((lesson.data.play as { type?: string } | undefined)?.type === "arrange_board") checkArrange(lesson, lesson.data.play as ArrangeBoard, "/play", "Chơi", authoring, group, push);
       checkLayoutMismatch(lesson, push);
+      if (authoring?.play_message_max_chars) checkPlayMessages(lesson, authoring.play_message_max_chars, group, push);
       checkSort(lesson, lesson.data.play as Sort | undefined, authoring, group, { topic: String(topic.data.slug), slug: String(lesson.data.slug), order: Number(lesson.data.order) }, push);
       if (authoring?.vocab_item_uses_lesson_word === true) checkVocabItems(lesson, push);
       checkCoverImage(lesson, push);
@@ -571,7 +581,7 @@ function checkSort(doc: AgeDoc, play: Sort | undefined, authoring: Authoring | u
   });
 }
 
-type ArrangeCard = { key: string; image?: ImageNode; feedback?: unknown };
+type ArrangeCard = { key: string; label?: { en?: string; vi?: string }; image?: ImageNode; feedback?: unknown };
 type ArrangeBoard = { type?: string; format?: string; layout?: string; slots?: { key: string; answer: string }[]; cards?: ArrangeCard[]; fixed?: string[] };
 
 /**
@@ -615,6 +625,7 @@ function checkArrange(doc: AgeDoc, board: ArrangeBoard, pointer: string, where: 
   if (slotMax !== undefined && slotCount > slotMax) {
     push(doc, `${pointer}/slots`, "arrange_slot_count_explorer", `arrange_board layout ${board.layout} có ${slotCount} ô; Explorer nên ≤ ${slotMax} ô (ô nhỏ hơn vùng chạm 72 pt trên iPhone; designer/tester SK-080)`);
   }
+  checkArrangeLabels(doc, cards, pointer, authoring, group, push);
   if (pointer === "/play" && authoring) {
     const missing = cards.flatMap((card, j) => (card.image === undefined ? [{ pointer: `${pointer}/cards/${j}`, slot: "arrange_card" as const, key: card.key }] : []));
     reportMissing(doc, missing, authoring, group, push);
@@ -624,6 +635,66 @@ function checkArrange(doc: AgeDoc, board: ArrangeBoard, pointer: string, where: 
   cards.forEach((card, j) => {
     if (!fixedCards.has(card.key) && card.feedback === undefined) push(doc, `${pointer}/cards/${j}`, "arrange_feedback_required", `thẻ ${card.key} thiếu feedback.en/feedback.vi (gợi ý khi đặt sai, ${maxWords === undefined ? "" : `≤ ${maxWords} từ EN, `}không nói đáp án, SK-080)`);
   });
+}
+
+/**
+ * Words of an EN card name as the card face can break it (SK-116, arrange_word_long): split on
+ * spaces and after a hyphen; punctuation stuck to a word stays with it (it takes room on that line).
+ */
+export function labelWords(text: string): string[] {
+  return text.normalize("NFC").split(/\s+|(?<=-)/u).filter((word) => word !== "");
+}
+
+/**
+ * SK-116 (designer spec S2), every card of an arrange_board (Chơi and Quiz, fixed cards too: they are
+ * drawn on the board), only when the group has the keys (Discoverer, Scientist; Explorer cards show
+ * no name). Characters: charsOf (Unicode after NFC, spaces and punctuation included).
+ * - arrange_label_long (warning): label.en / label.vi longer than arrange_label_max_chars; one line per card.
+ * - arrange_word_long (warning): an EN word longer than arrange_label_max_word_chars_en (breaks mid-word).
+ */
+function checkArrangeLabels(doc: AgeDoc, cards: ArrangeCard[], pointer: string, authoring: Authoring | undefined, group: string, push: Push) {
+  const max = authoring?.arrange_label_max_chars;
+  const maxWord = authoring?.arrange_label_max_word_chars_en;
+  cards.forEach((card, j) => {
+    if (max) {
+      const over = (["en", "vi"] as const).flatMap((lang) => {
+        const text = card.label?.[lang];
+        const n = text === undefined ? 0 : charsOf(text);
+        return n > max[lang] ? [`label.${lang} ${n} > ${max[lang]}`] : [];
+      });
+      if (over.length > 0) push(doc, `${pointer}/cards/${j}/label`, "arrange_label_long", `${card.key}: ${over.join(", ")} ký tự (tên thẻ cắt "…" trên iPhone; nhóm ${group}, arrange_label_max_chars, SK-116); rút còn tên + một ý ngắn, chi tiết sang feedback`);
+    }
+    if (maxWord !== undefined && card.label?.en !== undefined) {
+      const long = labelWords(card.label.en).filter((word) => [...word].length > maxWord);
+      if (long.length > 0) push(doc, `${pointer}/cards/${j}/label/en`, "arrange_word_long", `${card.key}: từ EN ${long.map((word) => `"${word}" ${[...word].length}`).join(", ")} > ${maxWord} ký tự (gãy giữa từ trên mặt thẻ; arrange_label_max_word_chars_en, SK-116)`);
+    }
+  });
+}
+
+type PlayLines = { messages?: Record<string, { en?: string; vi?: string } | undefined>; cards?: { key: string; feedback?: { en?: string; vi?: string } }[]; items?: { key: string; feedback?: { en?: string; vi?: string } }[] };
+
+/**
+ * SK-116 (designer spec S2, S7) play_message_long (warning): what the mascot bubble of ## Chơi says,
+ * every `messages.*` and every card `feedback` (arrange_board cards, sort_into_groups items), longer
+ * than play_message_max_chars of the group (Discoverer, Scientist EN 78 / VI 100; Explorer 66 / 80).
+ * One line per sentence and language.
+ */
+function checkPlayMessages(lesson: AgeDoc, max: { en: number; vi: number }, group: string, push: Push) {
+  const play = lesson.data.play as PlayLines | undefined;
+  if (!play) return;
+  const lines: { pointer: string; what: string; text?: { en?: string; vi?: string } }[] = [];
+  for (const [name, text] of Object.entries(play.messages ?? {})) lines.push({ pointer: `/play/messages/${name}`, what: `messages.${name}`, text });
+  for (const field of ["cards", "items"] as const) {
+    (play[field] ?? []).forEach((entry, j) => entry.feedback && lines.push({ pointer: `/play/${field}/${j}/feedback`, what: `${entry.key} feedback`, text: entry.feedback }));
+  }
+  for (const line of lines) {
+    for (const lang of ["en", "vi"] as const) {
+      const text = line.text?.[lang];
+      if (text === undefined) continue;
+      const n = charsOf(text);
+      if (n > max[lang]) push(lesson, `${line.pointer}/${lang}`, "play_message_long", `${line.what}.${lang} ${n} > ${max[lang]} ký tự (bong bóng lời màn Chơi; nhóm ${group}, play_message_max_chars, SK-116)`);
+    }
+  }
 }
 
 /** SK-080: layouts (and formats) that draw each thinking tool; a tool not listed is not checked. */

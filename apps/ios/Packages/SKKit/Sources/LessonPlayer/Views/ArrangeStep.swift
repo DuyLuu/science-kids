@@ -23,6 +23,12 @@ import SwiftUI
 /// - Sizes: `ArrangeFit` from the page's height (designer 29/11 chiều A), so `cycle` / `stack`
 ///   fit iPhone 16 (719) and 5–6 places on a `row` make a two-row snake.
 ///   Done either way: `messages.done` (or the reveal line), the chip stamps, the arrow to Quiz.
+/// - SK-116 S7 (designer 04/12): the bubble never cuts a line (Discoverer EN 4 + VI 4 lines,
+///   Explorer 3 + 3); the message row is as high as the longest line the screen can show
+///   (`messages.start`, `messages.done`, the check and reveal lines, Explorer's card `feedback`),
+///   measured once at the row's width (`messageNeed`), so the board never jumps when the line
+///   changes. Short of room the page scrolls. iPad: the board's zone scrolls rather than shrink a
+///   named place under 80 (S8).
 /// - The voice opens with `autoplayUtterance(.play)`; Reduce Motion: no hop, no lift, no pop.
 struct ArrangeStep<Header: View>: View {
     let session: LessonSession
@@ -40,6 +46,8 @@ struct ArrangeStep<Header: View>: View {
     @State private var checks = 0
     /// Designer 29/11 chiều A: the page's height for the content (the board fits it).
     @State private var pageHeight: CGFloat?
+    /// SK-116 S7: the height of the message row's longest line, measured once.
+    @State private var messageNeed: CGFloat?
     @Environment(\.speechPlayer) private var speech
     @Environment(\.layoutMetrics) private var metrics
     @Environment(\.ageGroup) private var ageGroup
@@ -65,7 +73,55 @@ struct ArrangeStep<Header: View>: View {
         let board = arrange.board
         return ArrangeFit.of(height: pageHeight, layout: board.layout.rawValue, slotCount: board.slots.count,
                              bankCount: board.bankCards.count, isExplorer: session.isExplorer,
-                             named: !board.arrows.isEmpty, ticks: !(board.axis?.ticks ?? []).isEmpty)
+                             named: !board.arrows.isEmpty, ticks: !(board.axis?.ticks ?? []).isEmpty, messageNeed: messageNeed)
+    }
+
+    /// SK-116 S7: lines of each language on the bubble.
+    private var bubbleLines: (first: Int, second: Int) { session.isExplorer ? (3, 3) : (4, 4) }
+
+    /// The message row's height: the fit's (iPhone), else the least height over the measured need.
+    private var messageRowHeight: CGFloat {
+        if let fit { return fit.messageRow }
+        let least = session.isExplorer ? ArrangeFit.Explorer.messageRow : DiscovererSortLayout.messageRowMost
+        return max(least, (messageNeed ?? 0).rounded(.up))
+    }
+
+    /// SK-116 S7: every line the bubble can show on this screen.
+    private var possibleLines: [Spoken] {
+        var lines = [arrange.messages.start, arrange.messages.done]
+        if !oneAtATime {
+            lines += [ArrangeAppLine.checkPartial(), ArrangeAppLine.revealed()]
+        } else {
+            // Explorer: a wrong card puts its `feedback` on the bubble (Discoverer's feedback goes
+            // to the speaker only, so it never sets the row's height).
+            lines += arrange.board.cards.compactMap(\.feedback)
+        }
+        return lines
+    }
+
+    /// Hidden rows, one per possible line, at the message row's width; the tallest sets
+    /// `messageNeed` (only ever grows, so the row settles after one pass).
+    private var messageMeasures: some View {
+        ZStack(alignment: .topLeading) {
+            ForEach(Array(possibleLines.enumerated()), id: \.offset) { _, line in
+                if session.isExplorer {
+                    PlayBubbleRow.MeasuredRow(text: line, mode: mode, showsSecond: showsSecond, layout: layout,
+                                              firstLines: bubbleLines.first, secondLines: bubbleLines.second, onHeight: noteMessage)
+                } else {
+                    DiscovererPlayMessageRow.MeasuredRow(text: line, mode: mode, showsSecond: showsSecond,
+                                                         firstLines: bubbleLines.first, secondLines: bubbleLines.second, onHeight: noteMessage)
+                }
+            }
+        }
+        .frame(maxWidth: .infinity, maxHeight: 1, alignment: .topLeading)
+        .hidden()
+        .accessibilityHidden(true)
+        .allowsHitTesting(false)
+    }
+
+    private func noteMessage(_ height: CGFloat) {
+        let rounded = height.rounded(.up)
+        if rounded > (messageNeed ?? 0) { messageNeed = rounded }
     }
 
     private var mood: ExplorerMood {
@@ -153,9 +209,17 @@ struct ArrangeStep<Header: View>: View {
                         // SK-112 T5: the board within the height its zone is given (portrait: the
                         // rest after the words, the bank and the button), so it never runs under
                         // the bank. The reader sits inside `.ipadPlay`, so it reads the zone's size.
+                        // SK-116 S8: a board that cannot shrink further (named places ≥ 80) scrolls
+                        // in its zone; one that fits stays centred and does not move.
                         GeometryReader { proxy in
-                            boardView(state, parts: .board, heightLimit: proxy.size.height)
-                                .frame(width: proxy.size.width, height: proxy.size.height)
+                            ScrollView(.vertical) {
+                                boardView(state, parts: .board, heightLimit: proxy.size.height)
+                                    .frame(width: proxy.size.width)
+                                    .frame(minHeight: proxy.size.height)
+                            }
+                            .scrollBounceBehavior(.basedOnSize)
+                            .scrollIndicators(.hidden)
+                            .frame(width: proxy.size.width, height: proxy.size.height)
                         }
                         .reveal(order: 2)
                         .ipadPlay(.content, play)
@@ -200,19 +264,29 @@ struct ArrangeStep<Header: View>: View {
         let text = session.arrangeBubble ?? arrange.messages.start
         let feedback = state?.message == .checkPartial && returnedHint != nil
         let listen = feedback ? (returnedHint ?? session.utterance("play.message", text)) : session.utterance("play.arrange.message.\(state?.message.code ?? "start")", text)
-        if session.isExplorer {
-            PlayBubbleRow(text: text, mode: mode, showsSecond: showsSecond, listen: listen, layout: layout,
-                          bubbleIdentifier: "lesson.play.message")
-                .id(state?.message.code)
-        } else {
-            DiscovererPlayMessageRow(
-                text: text, mode: mode, showsSecond: showsSecond, listen: listen,
-                feedback: feedback, feedbackCount: checks, mood: mood,
-                sways: !done && !feedback && state?.hinted.isEmpty != false,
-                height: fit?.messageRow ?? DiscovererSortLayout.messageRowMost, bubbleIdentifier: "lesson.play.message"
-            )
+        Group {
+            if session.isExplorer {
+                PlayBubbleRow(text: text, mode: mode, showsSecond: showsSecond, listen: listen, layout: layout,
+                              bubbleIdentifier: "lesson.play.message", firstLines: bubbleLines.first, secondLines: bubbleLines.second,
+                              minHeight: messageRowHeight, probes: true)
+                    .id(state?.message.code)
+            } else {
+                DiscovererPlayMessageRow(
+                    text: text, mode: mode, showsSecond: showsSecond, listen: listen,
+                    feedback: feedback, feedbackCount: checks, mood: mood,
+                    sways: !done && !feedback && state?.hinted.isEmpty != false,
+                    height: messageRowHeight, bubbleIdentifier: "lesson.play.message",
+                    firstLines: bubbleLines.first, secondLines: bubbleLines.second
+                )
+            }
         }
+        .background(alignment: .topLeading) { messageMeasures.id(messageKey) }
+        .onChange(of: messageKey) { messageNeed = nil }
     }
+
+    /// SK-116 (tester 05/12 góp ý 2): `messageNeed` only grows within one lesson and one language
+    /// mode; a view reused for another lesson or mode measures again from nothing.
+    private var messageKey: String { "\(session.lesson.id)|\(mode.rawValue)|\(showsSecond)" }
 
     // MARK: Check (Discoverer)
 

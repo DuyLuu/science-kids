@@ -64,10 +64,61 @@ struct PlayBubbleRow: View {
     /// (`lesson.play.message`, `lesson.play.hint`), not on the whole row, so the speaker keeps
     /// `lesson.explorer.listen` and the "VI" button `listen.vi.<id>`.
     var bubbleIdentifier = "lesson.explorer.bubble"
+    /// SK-116 S7: lines of each language (Chơi `arrange_board`: 3 + 3; the baskets keep 2 + 2).
+    var firstLines = 2
+    var secondLines = 2
+    /// SK-116 S7: the bubble's least height (the measured longest line of the screen), over
+    /// `layout.bubbleMinHeight`.
+    var minHeight: CGFloat? = nil
+    /// SK-116 S9: the debug probes `<bubble id>.first` / `.second` (`-SKPlayProbe YES`).
+    var probes = false
+    #if DEBUG
+    @State private var firstLineMeasure: BubbleLineMeasure?
+    @State private var secondLineMeasure: BubbleLineMeasure?
+    #endif
     @Environment(\.speechPlayer) private var speech
     @Environment(\.ageGroup) private var ageGroup
 
     private var speaking: Bool { speech?.speaking != nil }
+
+    /// SK-116 S7: the row's height for `text`, measured: the bubble's lines as drawn (at 1.0)
+    /// beside the speaker column, never under the row's least height.
+    struct MeasuredRow: View {
+        let text: Spoken
+        let mode: LanguageMode
+        let showsSecond: Bool
+        let layout: PlayLayout
+        var firstLines = 2
+        var secondLines = 2
+        let onHeight: (CGFloat) -> Void
+        @Environment(\.ageGroup) private var ageGroup
+
+        var body: some View {
+            HStack(alignment: .top, spacing: Tokens.Space.s8) {
+                VStack(alignment: .leading, spacing: Tokens.Space.s2) {
+                    Text(verbatim: mode.sentence(text))
+                        .typography(PlayLayout.firstLine)
+                        .lineLimit(firstLines)
+                        .fixedSize(horizontal: false, vertical: true)
+                    if showsSecond {
+                        Text(verbatim: mode.secondSentence(text))
+                            .typography(PlayLayout.secondLine)
+                            .lineLimit(secondLines)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                }
+                .multilineTextAlignment(.leading)
+                .padding(PlayLayout.bubbleInsets)
+                .frame(maxWidth: .infinity, alignment: .topLeading)
+                .fixedSize(horizontal: false, vertical: true)
+                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { onHeight(max($0, layout.bubbleMinHeight)) }
+                Color.clear.frame(width: max(layout.speaker, ageGroup.touchTarget), height: 1)
+            }
+            .hidden()
+            .accessibilityHidden(true)
+            .allowsHitTesting(false)
+        }
+    }
 
     var body: some View {
         HStack(alignment: .top, spacing: Tokens.Space.s8) {
@@ -78,19 +129,25 @@ struct PlayBubbleRow: View {
                     Text(verbatim: mode.sentence(text))
                         .typography(PlayLayout.firstLine)
                         .foregroundStyle(Tokens.Role.textPrimary)
-                        .lineLimit(2)
+                        .lineLimit(firstLines)
                         .minimumScaleFactor(PlayLayout.minimumScale)
+                        #if DEBUG
+                        .background { if probes, PlayProbe.isOn { BubbleLineProbe(text: mode.sentence(text), typography: PlayLayout.firstLine, lines: firstLines, measure: $firstLineMeasure) } }
+                        #endif
                     if showsSecond {
                         Text(verbatim: mode.secondSentence(text))
                             .typography(PlayLayout.secondLine)
                             .foregroundStyle(Tokens.Role.textSecondary)
-                            .lineLimit(2)
+                            .lineLimit(secondLines)
                             .minimumScaleFactor(PlayLayout.minimumScale)
+                            #if DEBUG
+                            .background { if probes, PlayProbe.isOn { BubbleLineProbe(text: mode.secondSentence(text), typography: PlayLayout.secondLine, lines: secondLines, measure: $secondLineMeasure) } }
+                            #endif
                     }
                 }
                 .multilineTextAlignment(.leading)
                 .padding(PlayLayout.bubbleInsets)
-                .frame(maxWidth: .infinity, minHeight: layout.bubbleMinHeight, alignment: .topLeading)
+                .frame(maxWidth: .infinity, minHeight: max(layout.bubbleMinHeight, minHeight ?? 0), alignment: .topLeading)
                 .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, in: UnevenRoundedRectangle(
                     topLeadingRadius: PlayLayout.bubbleRadius, bottomLeadingRadius: PlayLayout.bubbleRadius,
                     bottomTrailingRadius: PlayLayout.bubbleRadius, topTrailingRadius: PlayLayout.bubbleTailRadius, style: .continuous
@@ -144,6 +201,14 @@ struct PlayBubbleRow: View {
                 }
             }
         }
+        #if DEBUG
+        .overlay(alignment: .topLeading) {
+            if probes, PlayProbe.isOn {
+                BubbleProbeMarkers(identifier: bubbleIdentifier, first: firstLineMeasure, second: showsSecond ? secondLineMeasure : nil,
+                                   secondShown: showsSecond)
+            }
+        }
+        #endif
     }
 }
 
@@ -170,8 +235,13 @@ struct DiscovererPlayMessageRow: View {
     /// SK-079 (designer 29/11 §2.1, PM 29/11 trưa): an app hint line prints one language only;
     /// in "Cả hai" that is EN (rule A2), the voice still reads EN then VI.
     var isHint = false
+    /// SK-116 S7: lines of each language in "Cả hai" (Chơi `arrange_board`: 4 + 4; the baskets
+    /// keep 2 + 2). One language: `oneLanguageLines`.
+    var firstLines = 2
+    var secondLines = 2
     #if DEBUG
     @State private var firstLineMeasure: BubbleLineMeasure?
+    @State private var secondLineMeasure: BubbleLineMeasure?
     #endif
     @Environment(\.speechPlayer) private var speech
     @Environment(\.ageGroup) private var ageGroup
@@ -210,19 +280,52 @@ struct DiscovererPlayMessageRow: View {
         .frame(height: height)
         #if DEBUG
         .overlay(alignment: .topLeading) {
-            if PlayProbe.isOn, let firstLine = firstLineMeasure {
-                Text(verbatim: " ")
-                    .font(.system(size: 1))
-                    .frame(width: 1, height: 1)
-                    .opacity(0.01)
-                    .accessibilityElement(children: .ignore)
-                    .accessibilityLabel(Text(verbatim: "play probe"))
-                    .accessibilityValue(Text(verbatim: "\(firstLine.fits ? "whole" : "cut");second=\(secondShown);shown=\(Int(firstLine.shown));needs=\(Int(firstLine.needs.rounded(.up)))"))
-                    .accessibilityIdentifier("\(bubbleIdentifier).first")
-                    .allowsHitTesting(false)
+            if PlayProbe.isOn {
+                BubbleProbeMarkers(identifier: bubbleIdentifier, first: firstLineMeasure, second: secondShown ? secondLineMeasure : nil,
+                                   secondShown: secondShown)
             }
         }
         #endif
+    }
+
+    /// SK-116 S7: the row's height for `text`, measured: the bubble's text column (its lines as
+    /// drawn, at 1.0) with the row's mascot and speaker beside it, never under the speaker.
+    struct MeasuredRow: View {
+        let text: Spoken
+        let mode: LanguageMode
+        let showsSecond: Bool
+        var firstLines = 2
+        var secondLines = 2
+        let onHeight: (CGFloat) -> Void
+        @Environment(\.ageGroup) private var ageGroup
+
+        var body: some View {
+            let second = showsSecond && mode.secondSentence(text) != mode.sentence(text)
+            HStack(alignment: .top, spacing: DiscovererPlayMessageRow.gap) {
+                Color.clear.frame(width: DiscovererPlayMessageRow.mascot, height: 1)
+                VStack(alignment: .leading, spacing: DiscovererPlayMessageRow.linesGap) {
+                    Text(verbatim: mode.sentence(text))
+                        .typography(DiscovererPlayMessageRow.firstLine)
+                        .lineLimit(second ? firstLines : DiscovererPlayMessageRow.oneLanguageLines)
+                        .fixedSize(horizontal: false, vertical: true)
+                    if second {
+                        Text(verbatim: mode.secondSentence(text))
+                            .typography(DiscovererPlayMessageRow.secondLine)
+                            .lineLimit(secondLines)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                }
+                .multilineTextAlignment(.leading)
+                .padding(DiscovererPlayMessageRow.insets)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .fixedSize(horizontal: false, vertical: true)
+                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { onHeight(max($0, ageGroup.touchTarget)) }
+                Color.clear.frame(width: ageGroup.touchTarget, height: 1)
+            }
+            .hidden()
+            .accessibilityHidden(true)
+            .allowsHitTesting(false)
+        }
     }
 
     private var bubble: some View {
@@ -233,17 +336,20 @@ struct DiscovererPlayMessageRow: View {
                 Text(verbatim: mode.sentence(text))
                     .typography(Self.firstLine)
                     .foregroundStyle(Tokens.Role.textPrimary)
-                    .lineLimit(secondShown ? 2 : Self.oneLanguageLines)
+                    .lineLimit(secondShown ? firstLines : Self.oneLanguageLines)
                     .minimumScaleFactor(PlayLayout.minimumScale)
                     #if DEBUG
-                    .background { if PlayProbe.isOn { BubbleLineProbe(text: mode.sentence(text), typography: Self.firstLine, measure: $firstLineMeasure) } }
+                    .background { if PlayProbe.isOn { BubbleLineProbe(text: mode.sentence(text), typography: Self.firstLine, lines: secondShown ? firstLines : Self.oneLanguageLines, measure: $firstLineMeasure) } }
                     #endif
                 if secondShown {
                     Text(verbatim: mode.secondSentence(text))
                         .typography(Self.secondLine)
                         .foregroundStyle(Tokens.Role.textSecondary)
-                        .lineLimit(2)
+                        .lineLimit(secondLines)
                         .minimumScaleFactor(PlayLayout.minimumScale)
+                        #if DEBUG
+                        .background { if PlayProbe.isOn { BubbleLineProbe(text: mode.secondSentence(text), typography: Self.secondLine, lines: secondLines, measure: $secondLineMeasure) } }
+                        #endif
                 }
             }
             .multilineTextAlignment(.leading)
@@ -293,29 +399,79 @@ struct DiscovererPlayMessageRow: View {
 /// The bubble is a button (its children are not in the accessibility tree), so the row shows the
 /// result beside it: `<bubble id>.first`, value `whole` or `cut`, then `;second=<true|false>`
 /// (the second-language line shows) and the two heights.
+/// SK-116 S9: `<bubble id>.first` (as before) and `<bubble id>.second` (the second language,
+/// when it shows), same values.
+struct BubbleProbeMarkers: View {
+    let identifier: String
+    let first: BubbleLineMeasure?
+    let second: BubbleLineMeasure?
+    let secondShown: Bool
+
+    var body: some View {
+        VStack(spacing: 0) {
+            if let first {
+                ProbeMarker(identifier: "\(identifier).first", value: value(first))
+            }
+            if let second {
+                ProbeMarker(identifier: "\(identifier).second", value: value(second))
+            }
+        }
+    }
+
+    private func value(_ line: BubbleLineMeasure) -> String {
+        "\(line.fits ? "whole" : "cut");fit85=\(line.fits85 ? "whole" : "cut");second=\(secondShown)"
+            + ";shown=\(Int(line.shown));needs=\(Int(line.needs.rounded(.up)))"
+    }
+}
+
+/// `shown`/`needs`: the line at 1.0, its line limit against the whole sentence; `shownWide` /
+/// `needsWide`: the same at 1.0 in `width / 0.85`, which wraps as the line shrunk to 0.85 in
+/// `width` (SK-116 vòng 2: `fit85` is what the child sees, the bubble shrinks to 0.85).
 struct BubbleLineMeasure: Equatable {
     var shown: CGFloat
     var needs: CGFloat
+    var shownWide: CGFloat
+    var needsWide: CGFloat
     var fits: Bool { needs <= shown + 1 }
+    var fits85: Bool { fits || needsWide <= shownWide + 1 }
 }
 
 struct BubbleLineProbe: View {
     let text: String
     let typography: Tokens.Typography
+    /// The line's limit on screen.
+    let lines: Int
     @Binding var measure: BubbleLineMeasure?
+    @State private var heights: [Int: CGFloat] = [:]
 
     var body: some View {
-        GeometryReader { shown in
-            Text(verbatim: text)
-                .typography(typography)
-                .fixedSize(horizontal: false, vertical: true)
-                .frame(width: shown.size.width, alignment: .leading)
-                .hidden()
-                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { needs in
-                    measure = BubbleLineMeasure(shown: shown.size.height, needs: needs)
-                }
+        GeometryReader { proxy in
+            let width = proxy.size.width
+            ZStack(alignment: .topLeading) {
+                measured(lines: lines, width: width, slot: 0)
+                measured(lines: nil, width: width, slot: 1)
+                measured(lines: lines, width: width / PlayLayout.minimumScale, slot: 2)
+                measured(lines: nil, width: width / PlayLayout.minimumScale, slot: 3)
+            }
+            .frame(width: 1, height: 1, alignment: .topLeading)
+            .clipped()
+            .hidden()
         }
+        .accessibilityHidden(true)
         .allowsHitTesting(false)
+    }
+
+    private func measured(lines: Int?, width: CGFloat, slot: Int) -> some View {
+        Text(verbatim: text)
+            .typography(typography)
+            .lineLimit(lines)
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(width: width, alignment: .leading)
+            .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { height in
+                heights[slot] = height
+                guard let shown = heights[0], let needs = heights[1], let shownWide = heights[2], let needsWide = heights[3] else { return }
+                measure = BubbleLineMeasure(shown: shown, needs: needs, shownWide: shownWide, needsWide: needsWide)
+            }
     }
 }
 #endif

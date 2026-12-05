@@ -58,6 +58,8 @@ const WARMUP_FORMATS = ["single_choice", "multi_choice", "true_false", "fill_bla
  * Scientist only (Explorer has neither format).
  */
 const SK047 = { multi_choice_correct_spread: 0.5, vocab_item_uses_lesson_word: true };
+/** SK-116 (designer spec S2, pm 05/12): card names and Chơi bubble, Discoverer and Scientist alike. */
+const SK116 = { arrange_label_max_chars: { en: 22, vi: 21 }, arrange_label_max_word_chars_en: 10, play_message_max_chars: { en: 78, vi: 100 } };
 /** SK-033 (Duy 9/11): every question, option and bank word should have a picture; a warning until Duy approves the pilot lesson. SK-078: tray_item left with the tray. */
 const IMAGE_EXPECTED = ["question", "choice_option", "sequence_item", "bank_word"];
 /** SK-101: the three Scientist block rules as rules.json has them (their values are pinned in test/scientist.test.ts). */
@@ -83,6 +85,7 @@ const AUTHORING = {
     misconception_items: [1, 1],
     min_formats: 2,
     max_words_en: 8,
+    play_message_max_chars: { en: 66, vi: 80 }, // SK-116: Explorer cards show no name, so no label keys
   },
   discoverer: {
     quiz_formats: V1_FORMATS,
@@ -102,6 +105,7 @@ const AUTHORING = {
     misconception_items: [1, 1],
     min_formats: 3,
     max_words_en: 10,
+    ...SK116,
     ...SK047,
   },
   scientist: {
@@ -120,6 +124,7 @@ const AUTHORING = {
     misconception_items: [1, 2],
     min_formats: 3,
     max_words_en: 15,
+    ...SK116,
     ...SK047,
     // SK-101 (pm chốt 02/12, D3): Đọc, Thí nghiệm, Câu hỏi mở; values pinned in test/scientist.test.ts.
     ...SK101,

@@ -744,6 +744,83 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // lead sentence; pm (f)), as `LessonSession.recapGroups` reads them. Same result as
         // `keyPointPictures` of `reference-engine.mjs` on the pack of 02/12 (0-based [1, 2, 0]).
         "he-mat-troi-va-trong-luc/vi-sao-co-mua": [2, 3, 1],
+        // SK-116 vòng 2 (ios-dev 05/12): the rows the content tickets SK-097…SK-106 did not add
+        // (Discoverer #12–#14, Scientist #2–#7), pinned from the pack of 05/12. Each row is what
+        // the app's matcher gives: the 60 values of the failing run of 05/12 (tester, xcresult
+        // `t116-unit`) and `keyPointPictures` of `reference-engine.mjs` on every lesson of
+        // `content/.build/pack` agree row for row. Lessons open on a context group or paragraph
+        // that no key point names, so the key points take later groups. Not read line by line
+        // against the pictures (content-editor / designer may reword a group later).
+        "am-thanh-quanh-ta/am-cao-va-am-thap": [1, 3, 4],
+        "am-thanh-quanh-ta/am-thanh-di-toi-tai": [1, 2, 4],
+        "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong": [1, 2, 4],
+        "am-thanh-quanh-ta/doi-va-ca-heo-nhin-bang-am-thanh": [2, 3, 4],
+        "am-thanh-quanh-ta/tieng-vong-trong-hang-va-trong-nui": [1, 3, 4],
+        "anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang": [1, 2, 4],
+        "anh-sang-bong-va-cau-vong/bong-tu-dau-ra": [1, 3, 4],
+        "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay": [1, 2, 4],
+        "anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu": [1, 2, 4],
+        "anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien": [1, 3, 4],
+        "anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua": [1, 3, 4],
+        "bao-ve-thien-nhien/giu-thien-nhien": [1, 2, 4],
+        "bao-ve-thien-nhien/khi-mot-loai-bien-mat": [1, 3, 4],
+        "bao-ve-thien-nhien/loai-dang-gap-nguy-hiem": [1, 2, 4],
+        "bao-ve-thien-nhien/luoi-thuc-an": [2, 3, 4],
+        "cac-vi-sao-va-vu-tru/chom-sao": [1, 3, 4],
+        "cac-vi-sao-va-vu-tru/dai-ngan-ha": [2, 3, 4],
+        "cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac": [1, 3, 5],
+        "cac-vi-sao-va-vu-tru/nam-anh-sang": [1, 3, 4],
+        "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau": [1, 3, 5],
+        "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di": [2, 3, 5],
+        "cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru": [2, 3, 5],
+        "cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao": [1, 3, 4],
+        "cay-song-the-nao/cay-moi-tu-canh-tu-cu": [2, 3, 4],
+        "cay-song-the-nao/cay-thich-nghi-voi-noi-kho": [2, 3, 4],
+        "cay-song-the-nao/hat-di-xa": [1, 2, 4],
+        "cay-song-the-nao/la-lam-thuc-an-cho-cay": [2, 3, 4],
+        "cay-song-the-nao/nuoc-di-trong-than-cay": [2, 3, 5],
+        "cay-song-the-nao/ong-buom-giup-hoa": [2, 3, 4],
+        "cay-song-the-nao/re-hut-nuoc": [2, 3, 5],
+        "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao": [1, 3, 4],
+        "he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron": [2, 3, 5],
+        "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu": [2, 3, 4],
+        "he-mat-troi-va-trong-luc/mat-troi-o-giua": [2, 4, 5],
+        "he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong": [1, 2, 4],
+        "he-mat-troi-va-trong-luc/to-va-xa-co-nao": [2, 4, 5],
+        "he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh": [3, 4, 5],
+        "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat": [3, 2, 4],
+        "khi-hau-tren-trai-dat/cac-doi-khi-hau": [1, 3, 5],
+        "khi-hau-tren-trai-dat/dong-hai-luu": [1, 3, 5],
+        "khi-hau-tren-trai-dat/gio-mua": [2, 3, 5],
+        "khi-hau-tren-trai-dat/khi-hau-va-su-song": [1, 4, 5],
+        "khi-hau-tren-trai-dat/sa-mac-hinh-thanh": [1, 2, 4],
+        "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau": [1, 2, 4],
+        "khi-hau-tren-trai-dat/vi-sao-xich-dao-nong": [2, 3, 4],
+        "trai-dat-chuyen-dong/cac-lop-cua-trai-dat": [1, 3, 4],
+        "trai-dat-chuyen-dong/cac-mang-troi-cham": [1, 2, 4],
+        "trai-dat-chuyen-dong/chu-trinh-da": [1, 2, 4],
+        "trai-dat-chuyen-dong/dut-gay-va-dong-dat": [1, 2, 4],
+        "trai-dat-chuyen-dong/khoang-vat-va-tinh-the": [1, 3, 4],
+        "trai-dat-chuyen-dong/nui-moc-len-the-nao": [2, 3, 5],
+        "trai-dat-chuyen-dong/vanh-dai-lua": [2, 3, 4],
+        "vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau": [2, 3, 4],
+        "vong-doi-va-sinh-san/di-xa-de-sinh-san": [1, 2, 4],
+        "vong-doi-va-sinh-san/hat-hay-canh": [1, 3, 4],
+        "vong-doi-va-sinh-san/hat-ngu-cho-nay-mam": [1, 2, 4],
+        "vong-doi-va-sinh-san/loai-de-it": [1, 3, 4],
+        "vong-doi-va-sinh-san/vong-doi-cua-chim": [2, 3, 5],
+        "vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu": [2, 3, 5],
+        "vong-doi-va-sinh-san/vong-doi-ech-va-con-trung": [2, 3, 4],
+        // SK-107 (pack 44778bfee12d, 05/12): Scientist #8 `da-dang-su-song`, read against
+        // `keyPointPictures` of reference-engine.mjs on every lesson of the pack (154 rows move);
+        // lesson 6 `xep-nhom-vi-sinh-vat` keeps 1, 2, 3.
+        "da-dang-su-song/vi-sao-xep-nhom": [2, 4, 5],
+        "da-dang-su-song/dong-vat-co-xuong-song": [2, 3, 4],
+        "da-dang-su-song/dong-vat-khong-xuong-song": [1, 3, 5],
+        "da-dang-su-song/xep-nhom-thuc-vat": [1, 2, 5],
+        "da-dang-su-song/vi-sinh-vat": [1, 3, 5],
+        "da-dang-su-song/khoa-phan-loai": [1, 2, 4],
+        "da-dang-su-song/tim-loai-moi": [1, 3, 4],
     ]
 
     @Test func wordsAndStems() {

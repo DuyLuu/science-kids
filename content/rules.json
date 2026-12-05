@@ -36,7 +36,8 @@
       "first_item_dok": 1,
       "misconception_items": [1, 1],
       "min_formats": 2,
-      "max_words_en": 8
+      "max_words_en": 8,
+      "play_message_max_chars": { "en": 66, "vi": 80 }
     },
     "topic": { "min_play_types": 3, "curve": "rising", "required_formats": ["single_choice", "true_false"] }
   },
@@ -77,6 +78,9 @@
       "misconception_items": [1, 1],
       "min_formats": 3,
       "max_words_en": 10,
+      "arrange_label_max_chars": { "en": 22, "vi": 21 },
+      "arrange_label_max_word_chars_en": 10,
+      "play_message_max_chars": { "en": 78, "vi": 100 },
       "multi_choice_correct_spread": 0.5,
       "vocab_item_uses_lesson_word": true
     },
@@ -119,6 +123,9 @@
       "misconception_items": [1, 2],
       "min_formats": 3,
       "max_words_en": 15,
+      "arrange_label_max_chars": { "en": 22, "vi": 21 },
+      "arrange_label_max_word_chars_en": 10,
+      "play_message_max_chars": { "en": 78, "vi": 100 },
       "multi_choice_correct_spread": 0.5,
       "vocab_item_uses_lesson_word": true,
       "read_passage": { "paragraph_count": [3, 5], "words_total": [150, 250], "paragraph_max_words": 55, "stop_question_max_words": 15, "stop_option_max_words": 6, "max_facts": 1, "paragraph_max_chars": { "en": 300, "vi": 280 } },

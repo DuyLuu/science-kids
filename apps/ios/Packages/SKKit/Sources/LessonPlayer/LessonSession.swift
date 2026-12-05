@@ -284,6 +284,13 @@ public final class LessonSession {
         for item in (lesson.warmup + lesson.quiz) where !item.answer.hasRenderer(for: context.presentation) {
             log.notice("question \(item.key, privacy: .public) (\(item.format, privacy: .public)) has no \(context.presentation.rawValue, privacy: .public) screen: left out")
         }
+        #if DEBUG
+        // SK-116 S9: `-SKOpenAtPlay YES` opens a fresh attempt on Chơi (UI tests that walk every
+        // board of the pack without playing Khởi động and Học first).
+        if Self.opensAtPlay, steps.contains(.play), progress.step == steps.first {
+            progress.step = .play
+        }
+        #endif
         prepareStep()
         if progress.step.finishesTheAttempt {
             finish()
@@ -383,6 +390,14 @@ public final class LessonSession {
         }
         return phases.firstIndex(of: phase) ?? phases.count - 1
     }
+
+    #if DEBUG
+    static let opensAtPlay: Bool = {
+        let arguments = ProcessInfo.processInfo.arguments
+        guard let index = arguments.firstIndex(of: "-SKOpenAtPlay"), index + 1 < arguments.count else { return false }
+        return ["yes", "1", "true"].contains(arguments[index + 1].lowercased())
+    }()
+    #endif
 
     /// Goes to the next step. The step after the last quiz question is Tổng kết (SK-047), which
     /// finishes the attempt on the way in: a child who closes the app there keeps the lesson.

@@ -32,6 +32,14 @@ public struct ArrangeBoardGeometry: Equatable, Sendable {
     public var scale: CGFloat
     /// `row` with 5 places or more: two rows (the snake), the places in `slots[]` order along it.
     public var snake: Bool = false
+    /// SK-116 S4: the snake's columns (3; Discoverer `row` 4 on iPhone folds 2 × 2).
+    public var columns: Int = 0
+    /// SK-116 S5 (Discoverer `axis` 5–6 on iPhone): places on two staggered rows either side of
+    /// the wedge, each joined to it by a paper foot (`feet`, filled, no stroke).
+    public var staggered: Bool = false
+    public var feet: [CGRect] = []
+    /// `axis`: the top of the line under the board for the ticks and the two end words.
+    public var axisFoot: CGFloat? = nil
 
     public struct Arrow: Equatable, Sendable {
         public var from: Int
@@ -53,41 +61,73 @@ public struct ArrangeBoardGeometry: Equatable, Sendable {
 
     /// `width`: the board's width; `count`: the places; `named`: the board has named arrows
     /// (row: a line of tags under the places); `ticks`: axis marks.
+    ///
+    /// SK-116 S4 (designer 04/12): on iPhone (`!isRegular`) the Discoverer boards give every card
+    /// face a name column ≥ 66 pt: `row` 4 folds 2 × 2, `axis` 4 places 80 × 112, `axis` 5–6
+    /// staggered on two rows, `cycle` 5 places 100 × 112, `stack` places 150 wide (a landscape
+    /// face). `heightScale` (Discoverer `stack` on iPhone): the fit shrinks only the tiers' height,
+    /// the board keeps its width. iPad and Explorer keep their SK-080 / SK-112 sizes.
     public static func of(layout: String, count: Int, width: CGFloat, isExplorer: Bool, isRegular: Bool,
-                          named: Bool = false, ticks: Bool = false) -> ArrangeBoardGeometry {
+                          named: Bool = false, ticks: Bool = false, heightScale: CGFloat = 1) -> ArrangeBoardGeometry {
         of(layout: layout, count: count, width: width, isExplorer: isExplorer, scaleMost: isRegular ? regularScaleMost : 1,
-           named: named, ticks: ticks)
+           named: named, ticks: ticks, phone: !isRegular, heightScale: heightScale)
     }
+
+    /// SK-116 S8 (iPad): a shrunk Discoverer board never gives a card face a name narrower than
+    /// this (the name column 70); short of room, the board's zone scrolls.
+    public static let leastNamedSlotWidth: CGFloat = 80
+
+    /// The narrowest place of the board.
+    public var narrowestSlot: CGFloat { slots.map(\.width).min() ?? 0 }
 
     /// SK-112 T5 (iPad): the board kept within `height` (its zone), as wide as `width`. The
     /// scale goes down until the board fits (never under 0.5); `nil`: no limit.
     public static func of(layout: String, count: Int, width: CGFloat, isExplorer: Bool, isRegular: Bool,
-                          named: Bool = false, ticks: Bool = false, heightLimit: CGFloat?) -> ArrangeBoardGeometry {
+                          named: Bool = false, ticks: Bool = false, heightScale: CGFloat = 1, heightLimit: CGFloat?) -> ArrangeBoardGeometry {
         var most: CGFloat = isRegular ? regularScaleMost : 1
-        var geometry = of(layout: layout, count: count, width: width, isExplorer: isExplorer, scaleMost: most, named: named, ticks: ticks)
+        func make() -> ArrangeBoardGeometry {
+            of(layout: layout, count: count, width: width, isExplorer: isExplorer, scaleMost: most, named: named, ticks: ticks,
+               phone: !isRegular, heightScale: heightScale)
+        }
+        var geometry = make()
         guard let heightLimit, heightLimit > 0 else { return geometry }
         // The height follows the scale (stack, cycle, snake) or nearly (a row narrowed by its
         // width), so a few passes settle it.
         for _ in 0..<4 where geometry.size.height > heightLimit + 0.5 && geometry.scale > 0.5 {
             most = max(geometry.scale * heightLimit / geometry.size.height, 0.5)
-            geometry = of(layout: layout, count: count, width: width, isExplorer: isExplorer, scaleMost: most, named: named, ticks: ticks)
+            // SK-116 S8: names stay readable (a place ≥ 80); the zone scrolls instead.
+            if !isExplorer, geometry.narrowestSlot > 0 {
+                most = max(most, geometry.scale * leastNamedSlotWidth / geometry.narrowestSlot)
+            }
+            guard most < geometry.scale - 0.001 else { break }
+            geometry = make()
         }
         return geometry
     }
 
     private static func of(layout: String, count: Int, width: CGFloat, isExplorer: Bool, scaleMost: CGFloat,
-                           named: Bool, ticks: Bool) -> ArrangeBoardGeometry {
+                           named: Bool, ticks: Bool, phone: Bool, heightScale: CGFloat) -> ArrangeBoardGeometry {
         let count = max(count, 1)
         let scale = min(scaleMost, max(width / canvasWidth, 0.5))
+        // SK-116 S4: the wider Discoverer faces on iPhone.
+        let wide = phone && !isExplorer
         switch layout {
-        case "cycle": return cycle(count: count, width: width, scale: scale, isExplorer: isExplorer)
-        case "stack": return stack(count: count, width: width, scale: scale, isExplorer: isExplorer)
+        case "cycle": return cycle(count: count, width: width, scale: scale, isExplorer: isExplorer, wide: wide)
+        case "stack": return stack(count: count, width: width, scale: scale, isExplorer: isExplorer, wide: wide,
+                                   heightScale: wide ? min(max(heightScale, 0.5), 1) : 1)
         default:
             if layout != "axis", count >= snakeFrom {
                 return snake(count: count, width: width, scale: scale, isExplorer: isExplorer, named: named)
             }
+            if wide, layout != "axis", count == 4 {
+                return snake(count: count, width: width, scale: scale, isExplorer: false, named: named, columns: 2,
+                             cellSize: CGSize(width: 132, height: 112))
+            }
+            if wide, layout == "axis", count >= 5 {
+                return staggeredAxis(count: count, width: width, scale: scale, ticks: ticks)
+            }
             return row(count: count, width: width, scale: scale, isExplorer: isExplorer,
-                       axis: layout == "axis", named: named, ticks: ticks)
+                       axis: layout == "axis", named: named, ticks: ticks, wide: wide)
         }
     }
 
@@ -96,8 +136,12 @@ public struct ArrangeBoardGeometry: Equatable, Sendable {
     static let snakeColumns = 3
 
     /// Designer A3: three columns, rows going back and forth; the canvas sizes scaled to the width.
-    private static func snake(count: Int, width: CGFloat, scale: CGFloat, isExplorer: Bool, named: Bool) -> ArrangeBoardGeometry {
-        let cell = CGSize(width: (isExplorer ? 96 : 92) * scale, height: (isExplorer ? 100 : 112) * scale)
+    /// SK-116 S4: `columns` 2 and a cell of 132 × 112 for the Discoverer `row` 4 on iPhone
+    /// (columns 86 apart, the turn straight down in the right column).
+    private static func snake(count: Int, width: CGFloat, scale: CGFloat, isExplorer: Bool, named: Bool,
+                              columns snakeColumns: Int = snakeColumns, cellSize: CGSize? = nil) -> ArrangeBoardGeometry {
+        let base = cellSize ?? CGSize(width: isExplorer ? 96 : 92, height: isExplorer ? 100 : 112)
+        let cell = CGSize(width: base.width * scale, height: base.height * scale)
         let columnGap = (canvasWidth * scale - CGFloat(snakeColumns) * cell.width) / CGFloat(snakeColumns - 1)
         let rowGap = (isExplorer ? 44 : (named ? 48 : 40)) * scale
         let top = 8 * scale
@@ -116,17 +160,48 @@ public struct ArrangeBoardGeometry: Equatable, Sendable {
         if named { height += arrowTagRoom * scale }
         let arrows = (0..<(count - 1)).map { Arrow(from: $0, to: $0 + 1, curved: false) }
         return ArrangeBoardGeometry(slots: slots, size: CGSize(width: width, height: height), arrows: arrows, wedge: nil, tiers: [],
-                                    scale: scale, snake: true)
+                                    scale: scale, snake: true, columns: snakeColumns)
     }
 
-    private static func row(count: Int, width: CGFloat, scale: CGFloat, isExplorer: Bool, axis: Bool, named: Bool, ticks: Bool) -> ArrangeBoardGeometry {
+    /// SK-116 S5 (canvas `Discoverer-Arrange-LongLabels`, state 1–2): `axis` 5–6 on iPhone. Places
+    /// 104 × 108 (5) / 92 × 108 (6), centres spread evenly across the canvas width; places 1, 3,
+    /// 5 (reading order) on the top row (y 8), 2, 4, 6 on the bottom row (y 150); the wedge between
+    /// them (y 126, 14 high, the whole width); a paper foot 6 wide joins each place to the wedge;
+    /// the end words under the bottom row. Board 300 (326 with ticks).
+    private static func staggeredAxis(count: Int, width: CGFloat, scale: CGFloat, ticks: Bool) -> ArrangeBoardGeometry {
+        let cell = CGSize(width: (count == 5 ? 104 : 92) * scale, height: 108 * scale)
+        let rowWidth = canvasWidth * scale
+        let left = (width - rowWidth) / 2
+        let step = count > 1 ? (rowWidth - cell.width) / CGFloat(count - 1) : 0
+        let wedge = CGRect(x: left, y: 126 * scale, width: rowWidth, height: wedgeHeight * scale)
+        let foot = CGSize(width: 6 * scale, height: 12 * scale)
+        var slots: [CGRect] = []
+        var feet: [CGRect] = []
+        for index in 0..<count {
+            let top = index.isMultiple(of: 2)
+            let slot = CGRect(x: left + CGFloat(index) * step, y: (top ? 8 : 150) * scale, width: cell.width, height: cell.height)
+            slots.append(slot)
+            // The foot overlaps the wedge by 2, so the two read as one piece of paper.
+            feet.append(CGRect(x: slot.midX - foot.width / 2, y: top ? slot.maxY : wedge.maxY - 2 * scale,
+                               width: foot.width, height: foot.height))
+        }
+        let height = (300 + (ticks ? tickRoom : 0)) * scale
+        return ArrangeBoardGeometry(slots: slots, size: CGSize(width: width, height: height), arrows: [], wedge: wedge, tiers: [],
+                                    scale: scale, staggered: true, feet: feet, axisFoot: 266 * scale)
+    }
+
+    private static func row(count: Int, width: CGFloat, scale: CGFloat, isExplorer: Bool, axis: Bool, named: Bool, ticks: Bool,
+                            wide: Bool) -> ArrangeBoardGeometry {
         // Explorer with 4 places or more: the arrow room narrows (31 → 18) so a place stays ≥ 72.
         // Designer 29/11 chiều A3: `axis` has no arrows, its gap is 12 (Explorer) / 10.
+        // SK-116 S4: the Discoverer `axis` 4 on iPhone: places 80 × 112, 6 apart.
+        let axisFour = wide && axis && count == 4
         let arrowGap: CGFloat = isExplorer ? (count >= 4 ? 18 : 31) : 23
-        let gap = (axis ? (isExplorer ? 12 : 10) : arrowGap) * scale
-        let most = CGSize(width: (isExplorer ? 96 : 70) * scale, height: (isExplorer ? 100 : 120) * scale)
+        let gap = (axis ? (isExplorer ? 12 : (axisFour ? 6 : 10)) : arrowGap) * scale
+        let most = axisFour ? CGSize(width: 80 * scale, height: 112 * scale)
+            : CGSize(width: (isExplorer ? 96 : 70) * scale, height: (isExplorer ? 100 : 120) * scale)
         let w = min(most.width * (count <= 3 ? 1.15 : 1), (width - CGFloat(count - 1) * gap) / CGFloat(count))
-        let h = max(w * most.height / most.width, w)
+        let h = axisFour ? most.height : max(w * most.height / most.width, w)
         let rowWidth = CGFloat(count) * w + CGFloat(count - 1) * gap
         let left = (width - rowWidth) / 2
         let top = 8 * scale
@@ -140,16 +215,17 @@ public struct ArrangeBoardGeometry: Equatable, Sendable {
             height += arrowTagRoom * scale
         }
         let arrows = axis ? [] : (0..<(count - 1)).map { Arrow(from: $0, to: $0 + 1, curved: false) }
-        return ArrangeBoardGeometry(slots: slots, size: CGSize(width: width, height: height), arrows: arrows, wedge: wedge, tiers: [], scale: scale)
+        return ArrangeBoardGeometry(slots: slots, size: CGSize(width: width, height: height), arrows: arrows, wedge: wedge, tiers: [], scale: scale,
+                                    axisFoot: wedge.map { $0.maxY + 10 * scale })
     }
 
-    private static func cycle(count: Int, width: CGFloat, scale: CGFloat, isExplorer: Bool) -> ArrangeBoardGeometry {
+    private static func cycle(count: Int, width: CGFloat, scale: CGFloat, isExplorer: Bool, wide: Bool) -> ArrangeBoardGeometry {
         let height = (isExplorer ? 440 : 420) * scale
         let slot = CGSize(width: 100 * scale, height: (isExplorer ? 100 : 122) * scale)
         let inset = 14 * scale
         let center = CGPoint(x: width / 2, y: height / 2)
         var centres: [CGPoint]
-        if let preset = cyclePreset(count: count, isExplorer: isExplorer) {
+        if let preset = cyclePreset(count: count, isExplorer: isExplorer, wide: wide) {
             // Designer A3: centres in the 350-wide canvas, scaled and centred across the width.
             let left = (width - canvasWidth * scale) / 2
             let side = CGSize(width: preset.side.width * scale, height: preset.side.height * scale)
@@ -181,7 +257,9 @@ public struct ArrangeBoardGeometry: Equatable, Sendable {
     /// Designer 29/11 chiều A3: `cycle` 5 (Explorer 92, Discoverer 88 × 108) and 6 (Explorer 84)
     /// places, centres in the canvas (Explorer 350 × 440, Discoverer 350 × 420), from the top,
     /// clockwise.
-    static func cyclePreset(count: Int, isExplorer: Bool) -> (side: CGSize, centres: [CGPoint])? {
+    /// SK-116 S4 (`wide`, Discoverer on iPhone): `cycle` 5 places 100 × 112 round the same centres;
+    /// `cycle` 6 a hexagon of 100 × 112.
+    static func cyclePreset(count: Int, isExplorer: Bool, wide: Bool = false) -> (side: CGSize, centres: [CGPoint])? {
         switch (isExplorer, count) {
         case (true, 5):
             return (CGSize(width: 92, height: 92), [CGPoint(x: 175, y: 60), CGPoint(x: 300, y: 196), CGPoint(x: 250, y: 374),
@@ -190,14 +268,23 @@ public struct ArrangeBoardGeometry: Equatable, Sendable {
             return (CGSize(width: 84, height: 84), [CGPoint(x: 175, y: 50), CGPoint(x: 296, y: 150), CGPoint(x: 296, y: 290),
                                                     CGPoint(x: 175, y: 390), CGPoint(x: 54, y: 290), CGPoint(x: 54, y: 150)])
         case (false, 5):
-            return (CGSize(width: 88, height: 108), [CGPoint(x: 175, y: 62), CGPoint(x: 296, y: 186), CGPoint(x: 250, y: 350),
+            return (wide ? CGSize(width: 100, height: 112) : CGSize(width: 88, height: 108), [CGPoint(x: 175, y: 62), CGPoint(x: 296, y: 186), CGPoint(x: 250, y: 350),
                                                      CGPoint(x: 100, y: 350), CGPoint(x: 54, y: 186)])
+        case (false, 6) where wide:
+            // SK-116 (ios-dev 05/12): the even ellipse put places 1 and 2 of six 95 apart for a
+            // place 100 wide (they overlapped); a hexagon like Explorer's, places 100 × 112.
+            return (CGSize(width: 100, height: 112), [CGPoint(x: 175, y: 62), CGPoint(x: 296, y: 166), CGPoint(x: 296, y: 298),
+                                                      CGPoint(x: 175, y: 358), CGPoint(x: 54, y: 298), CGPoint(x: 54, y: 166)])
         default: return nil
         }
     }
 
-    private static func stack(count: Int, width: CGFloat, scale: CGFloat, isExplorer: Bool) -> ArrangeBoardGeometry {
-        let tier = (isExplorer ? (count <= 3 ? 150 : 112) : (count <= 4 ? 105 : 84)) * scale
+    /// SK-116 S4 (`wide`, Discoverer on iPhone): places 150 wide, 8 from the right edge, for a
+    /// landscape face (picture left, name right); the fit shrinks the tiers' height only
+    /// (`heightScale`), a place never under 56 high (the touch target, × `scale` on iPad, never
+    /// shrunk under 56) while the tier allows.
+    private static func stack(count: Int, width: CGFloat, scale: CGFloat, isExplorer: Bool, wide: Bool, heightScale: CGFloat) -> ArrangeBoardGeometry {
+        let tier = (isExplorer ? (count <= 3 ? 150 : 112) : (count <= 4 ? 105 : 84)) * scale * heightScale
         let height = tier * CGFloat(count)
         var slots: [CGRect] = []
         var tiers: [CGRect] = []
@@ -207,6 +294,9 @@ public struct ArrangeBoardGeometry: Equatable, Sendable {
             if isExplorer {
                 let side = min(110 * scale, tier - 16 * scale)
                 slots.append(CGRect(x: band.midX - side / 2, y: band.midY - side / 2, width: side, height: side))
+            } else if wide {
+                let size = CGSize(width: 150 * scale, height: max(min(96 * scale, tier - 9 * scale), min(max(56, 56 * scale), tier)))
+                slots.append(CGRect(x: width - size.width - 8 * scale, y: band.midY - size.height / 2, width: size.width, height: size.height))
             } else {
                 let size = CGSize(width: 120 * scale, height: min(96 * scale, tier - 9 * scale))
                 slots.append(CGRect(x: width - size.width - 8 * scale, y: band.midY - size.height / 2, width: size.width, height: size.height))

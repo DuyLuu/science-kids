@@ -1,0 +1,143 @@
+# SK-108 · Scientist #5 *Lịch sử Trái Đất và sự sống* (Earth's history and life, 7 bài)
+
+Trạng thái: in_progress · Ngày: 2026-12-05 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
+Nguồn: `syllabus.md` mục 5 (Scientist #5, thứ tự học 7, Mức 5); `content/scientist/lich-su-trai-dat-va-su-song/_topic.md` (khung SK-100); `content/syllabus.json`; `content/TEMPLATE.md` Scientist; khuôn [SK-107](SK-107-scientist-da-dang-su-song.md), [SK-106](SK-106-scientist-vong-doi-va-sinh-san.md); chính sách hình; G1–G5.
+
+## Mục tiêu
+Bé 9–11 học trọn chủ đề Scientist thứ bảy theo thứ tự học (7 bài): Trái Đất ra đời, sự sống đầu tiên, lớp đá và hoá thạch, tuyệt chủng lớn, băng hà, con người xuất hiện, sinh vật thay đổi qua thời gian; đủ hình và clip EN + VI.
+
+## Phạm vi
+- content-editor: `_topic.md` đủ mục như SK-106/SK-107; 7 bài theo TEMPLATE Scientist; bài 7 capstone bậc 4, cầu sang *Di truyền và thích nghi*; Khởi động ôn Discoverer *Khủng long*, *Đá và đất*, Scientist *Trái Đất chuyển động*, *Đa dạng sự sống* (`recall_from`).
+- designer, dev, ios-dev (`SK108ScientistTopic7UITests`), tester: như SK-107.
+- **Luật riêng:** bài 6 theo bằng chứng (hộp sọ, công cụ đá), giọng trung tính, không gắn cờ nhạy cảm (pm 02/12); không đụng niềm tin tôn giáo, không tranh luận. Không cảnh bạo lực, xác động vật. Dòng thời gian không có số chính xác ngoài các mốc lớn có nguồn ([CẦN KIỂM]).
+- Nhãn thẻ Chơi: EN ≤ 18, VI ≤ 17 ký tự, từ EN ≤ 10 (tới khi SK-116 xong).
+
+## Ngoài phạm vi
+Di truyền, chọn lọc tự nhiên chi tiết (SK-109); publish; nghe VI, chuyên môn.
+
+## Tiêu chí nghiệm thu
+- [ ] 7/7 bài, tên EN/VI khớp `_topic.md` và `syllabus.json`; có `lesson_id`.
+- [ ] `validate --min-app-version 0.4.0 --topic-summary --key-points` 0 lỗi; `experiment_topic_count` không cảnh báo; route 0; bài 7 capstone bậc 4.
+- [ ] Mọi câu, lựa chọn, đoạn, bước có hình; CC0/PD/CC BY, không AI, không chữ/nhãn hiệu/dấu ngày giờ/thước số; `image_small` 0, `image_reused` 0; một câu một kiểu hình.
+- [ ] Clip EN + VI đủ; `check-pack` exit 0, ảnh lỗi 0.
+- [ ] Thí nghiệm 1–3/7, an toàn như SK-107.
+- [ ] iPhone 16: chủ đề mở, 7 bài đúng thứ tự; ≥ 2 bài chơi trọn (một thí nghiệm, một capstone); mọi bài decode.
+
+## Phụ thuộc
+Soạn và hình không chặn; pipeline sau lượt build SK-107 + SK-117 lô 1–2.
+
+## Quyết định đã ghi
+- (pm 05/12) Dùng lại quyết định SK-102–SK-107. Hai content-editor: A `_topic.md` + bài 1–4, B bài 5–7.
+- (content-editor B 05/12) Viết bài 5–7 (`ai_draft: true`, mọi `id:` trống), tên EN/VI khớp `_topic.md` và `syllabus.json`. Chơi và bậc:
+  - Bài 5 `row` bậc 2, không mốc, sáu thẻ (`causal_chain`): Trái Đất lạnh đi → tuyết không tan → băng phủ lan rộng → nước biển hạ → lộ cầu đất → con vật đi sang. Lý do: ý mới của bài là chuỗi "băng lấy nước từ biển", nối thí nghiệm và q2, q3.
+  - Bài 6 `stack` bậc 2, không mốc, không nhãn tầng, năm thẻ (`layer`): hố đào nền hang, trên xuống: nồi đất nung → kim xương → mũi nhọn đá → rìu tay → cuội ghè. Lý do: dùng bằng chứng lớp đất (luật lớp chồng bài 3) cho công cụ, đúng giọng "theo bằng chứng". Không chọn `axis` hộp sọ nhỏ → to, vì dễ thành "thang tiến hoá" một đường thẳng.
+  - Bài 7 `axis` bậc 4 capstone, sáu thẻ không mốc (`timeline`): sự sống đầu tiên → động vật biển cổ → khủng long → ngựa tí hon cổ → công cụ đá cổ → băng hà gần nhất; mỗi thẻ lấy từ một bài (2, 4, 7, 6, 5). Hai cặp khó: ngựa sau khủng long; công cụ đá trước băng hà gần nhất.
+  - Dãy bài 5–7: row · stack · axis; bậc 2 · 2 · 4. Bài 5 khác bài 4 của A hay không: chờ A (Thảo luận).
+- (content-editor B 05/12) Dãy format Quiz: bài 5 tf·sc·fbb·mc·sc·tf; bài 6 sc·fbb·os·mc·sc·tf; bài 7 tf·os·fbb·mc·sc·tf. Không bài nào trùng bài liền trước (bài 5 so với bài 4 của A: chờ A). `multi_choice`: bài 5 hai đáp án đúng, bài 6 ba, bài 7 một, mỗi loại một câu.
+- (content-editor B 05/12) Ba misconception, thêm cuối mục Misconceptions của `_topic.md` (sau dòng `>` ứng viên của A, chưa đụng phần A): `ice_age_whole_earth_frozen` (bài 5 q6), `only_one_kind_of_human` (bài 6 q6), `species_never_change` (bài 7 q6). Ba ứng viên của A ("người cùng thời khủng long", "sự sống có từ khi Trái Đất ra đời", "tuyệt chủng một lần") để A dùng ở bài 1–4; bài 6 w1 ôn "người cùng thời khủng long" từ Discoverer, không gắn key.
+- (content-editor B 05/12) Thí nghiệm: chỉ bài 5 có, "Melting land ice" (`glass_jar` nhãn "plastic", `cup`, `water`, `ice`, `sticky_tape`; năm món, ghi lý do giữ cả năm). Làm chiều ngược băng hà (băng trên đất tan thì mép nước dâng), giải thích nối về chiều băng hà. `minutes: 25` (chờ đá tan). Bài 6, 7 không thí nghiệm. A được thêm tối đa hai ở bài 1–4 (cả chủ đề 1–3 trên 7).
+- (content-editor B 05/12) Bài 6 theo luật riêng: bằng chứng hộp sọ, răng, dấu chân, công cụ; `sensitive: false`; không tôn giáo, không "tổ tiên khỉ", không cảnh săn, không người phục dựng có mặt (chỉ hộp sọ, công cụ, dấu chân, hang). "Early humans" · "người cổ" hiểu rộng (gồm họ hàng gần trước chi *Homo*: công cụ Lomekwi, dấu chân Laetoli), ghi [CẦN KIỂM].
+- (content-editor B 05/12) Bài 7 cầu sang *Di truyền và thích nghi*: đoạn bốn "mỗi con non hơi khác bố mẹ", "không con vật nào tự đổi cơ thể"; đoạn năm hỏi "vì sao con non hơi khác bố mẹ?". Không dạy chọn lọc tự nhiên, gen, ADN; không nêu Darwin (G2, thuộc chủ đề sau). Dạy động từ `evolve`, để "evolution" cho chủ đề sau. Không dùng ví dụ chim là khủng long (giữ nhất quán Duy 9/11 ở Discoverer).
+- (content-editor B 05/12) Không ảnh hay hình xác voi ma mút đông lạnh, không cảnh săn; chữ chỉ nói "bones, teeth and fur kept in frozen ground". Bản đồ: không vẽ eo Bering, bờ biển thật; hình cầu đất là giấy cắt chung.
+- (content-editor B 05/12) Thẻ thưởng: `glyptodon` (bài 5, common), `laetoli_footprints` (bài 6, common), `ambulocetus` (bài 7, rare). Bộ thẻ tạm ghi `earth_history`, chờ A chốt khoá và tên bộ.
+- (content-editor B 05/12) Theo SK-107: alt EN ≤ 10 từ, `hint` một câu ≤ 15 từ, `statement` ≤ 15 từ, `hint` không lộ đáp án; nhãn thẻ Chơi EN ≤ 18, VI ≤ 17, từ EN ≤ 10; `feedback`, `messages` Chơi ≤ 78 ký tự EN, ≤ 100 VI (`play_message_max_chars`).
+- (content-editor A 05/12) Viết `_topic.md` đủ mục và bài 1–4 (`ai_draft: true`, mọi `id:` trống). Tên và thứ tự bảy bài giữ nguyên như `syllabus.json`; không đề xuất đổi.
+- (content-editor A 05/12) Chơi và bậc bài 1–4: bài 1 `row` bậc 1 có mốc (`sequence`: khí bụi → đá kết khối → quả cầu nóng chảy → núi lửa bốc hơi → mưa tạo biển); bài 2 `axis` bậc 1 có mốc (`timeline`: biển trống → đơn bào → gò đá nhiều lớp → bọt biển → con vật có vỏ); bài 3 `stack` bậc 2 không mốc (`layer`: bốn hoá thạch vào bốn lớp vách đá); bài 4 `cycle` bậc 2 có mốc (`feedback_loop`: rất nhiều loài → thảm hoạ → nhiều loài chết → loài sống sót lan rộng → loài mới). Cả chủ đề: row · axis · stack · cycle · row · stack · axis; bậc 1·1·2·2·2·2·4. Nhận Lộ trình 05–07 đúng như B đề xuất; ghi vào `_topic.md`.
+- (content-editor A 05/12) Thí nghiệm: bài 3 "Layers in a jar" (`glass_jar` "a clear plastic jar", `soil`, `rice`, `seeds`; người lớn đổ lớp khi bé nhắm mắt, ấn một hạt đậu sát thành lọ; bé đọc thứ tự lớp từ bằng chứng). Bài 1, 2, 4 không thí nghiệm. Cả chủ đề hai trên bảy (bài 3, 5). Bỏ dấu in hoá thạch bằng đất nặn: trùng Discoverer *Đá và đất* bài 7 (G4), và đất nặn không có trong `material_ids`. Bỏ lắc lọ cho lắng: ý lắng đọng đã dạy ở *Trái Đất chuyển động* bài 7.
+- (content-editor A 05/12) Misconception bài 1–4: `earth_born_ready`, `first_life_animals`, `all_fossils_same_age`, `extinction_only_once` (mỗi bài q6 lời Na). Giữ nguyên ba key của B, viết câu dẫn mục. Ứng viên "người cùng thời khủng long" không làm key (Discoverer đã bắt, B ôn ở bài 6 w1).
+- (content-editor A 05/12) Dãy format bài 1–4: tf·sc·fbb·mc·sc·tf; sc·fbb·tf·mc·sc·tf; tf·fbb·sc·mc·sc·tf; sc·tf·os·fbb·sc·tf (bài 4 có `order_sequence` bắt buộc của chủ đề, không `multi_choice`). Bài 5 của B khác bài 4. `multi_choice` cả chủ đề: một đáp án đúng hai câu (bài 2, 7), hai đáp án hai câu (bài 1, 5), ba đáp án hai câu (bài 3, 6).
+- (content-editor A 05/12) Bộ thẻ chốt `earth_history`, tên "Earth history cards" · "Thẻ lịch sử Trái Đất". Thẻ bài 1–4: `zircon` (common), `living_stromatolites` (rare), `hallucigenia` (common), `nautilus` (common). Nhận `ambulocetus` của B là rare thứ hai; cả chủ đề đúng hai rare.
+
+- (pm 05/12) Trả lời A, B: (1) **Bỏ** câu "Việt Nam cũng có đá chứa bọ ba thuỳ" ở bài 3 đoạn bốn (chưa xác nhận được, và G5 không cần). (2) Viết thống nhất "thuỳ" (như bài 2–4, chính tả repo); B sửa bài 7. (3) Nhận bỏ nguyên nhân voi ma mút biến mất (khoa học còn bàn; bài chỉ nói chúng biến mất khi khí hậu ấm lên, không gắn nguyên nhân). (4) "người cổ" hiểu rộng, giữ [CẦN KIỂM]. Thuật ngữ VI và số liệu [CẦN KIỂM] giữ cờ, không chặn pipeline. (5) Thí nghiệm bài 5 năm đồ dùng: nhận nếu validate chỉ cảnh báo; nếu lỗi thì bỏ `sticky_tape`.
+- (content-editor 05/12) áp pm 05/12: (1) bài 3 bỏ câu "Vietnam has trilobite rocks too" · "Việt Nam cũng có đá chứa bọ ba thuỳ" (đoạn `read_p5`, đoạn có câu này; còn ba mươi chín từ, đủ ý cùng thứ tự hoá thạch khắp thế giới để so lớp đá xa nhau); bỏ vế (2) của [CẦN KIỂM] và dòng tóm tắt hình nhắc ví dụ Việt Nam. (2) "thuỳ" thống nhất: bài 7 năm chỗ (brief, `alt.vi` thẻ Chơi, [CẦN KIỂM], ghi chú dev), thêm bài 6 "thuỳ trán" trong [CẦN KIỂM]; cả chủ đề không còn "thùy". (3) Chữ trẻ đọc không còn câu gắn nguyên nhân voi ma mút biến mất (bài 5 đoạn năm chỉ nói mốc "When the last ice age ended, most mammoths died out"); sửa [CẦN KIỂM] bài 5 bỏ "khi khí hậu ấm lên… con người có thể góp phần", ghi "nguyên nhân khoa học còn bàn".
+- (content-editor 05/12) khớp hình designer 1 và 2: nhận mọi alt đề xuất, không đổi hình. Bài 1 `reward.zircon`, bài 2 `q1_sea`, `reward.living_stromatolites`, bài 3 `w1_leaf`, bài 4 `reward.nautilus`, bài 5 `q6`, bài 7 `read_p5` (và từ `descendant` dùng chung, cùng chữ): alt EN/VI theo đề xuất, sửa brief và ghi chú hoạ sĩ. Bài 4 `q1_old_age`: alt EN giữ, alt VI "nằm nghỉ dưới gốc cây" → "đứng nghỉ dưới tán cây" (hình voi đứng, mắt mở). Bài 4 q6 nhận hai biển nhỏ không đọc được; bài 3 `hallucigenia`, bài 6 `laetoli_footprints` ghi là giấy cắt. Khung: mọi ô `read_paragraph` bài 5–7 ghi 3:2 (bỏ "dọc 0,8, trên dưới"), chuỗi hai hay ba khung rời ngang hàng đọc trái sang phải; thẻ `bank`, `order_item` bài 5–7 ghi vuông 1:1. Ghi ảnh thật khác brief nhưng alt vẫn đúng (bài 5 `read_p1`, `read_p3`, `read_p5`; bài 6 `w3` Zabriskie Point; bài 7 `q1`). **Đổi chữ trẻ đọc một chỗ:** bài 3 `w1_leaf` `label` "A leaf on the forest floor" · "Chiếc lá trên nền rừng" → "Fresh fallen leaves" · "Lá mới rụng", `feedback` sang số nhiều ("These leaves…" · "Những chiếc lá này…"), vì hình có hai lá trên đá, nhãn cũ sai với hình. Không đổi khoá, `id:`, DOK, đáp án. Chưa chạy content-cli; dev chạy lại `validate`, `images check` sau `ids`.
+
+## Câu hỏi còn mở
+—
+
+## Thảo luận
+
+- (content-editor B 05/12) → content-editor A:
+  - Nhờ viết khối Lộ trình 05–07 trong `_topic.md` (B không sửa vùng Lộ trình):
+    - `05-thoi-ky-bang-ha`: `thinking_tool: causal_chain`, `play: arrange_board/row`, `q5: single_choice`, `q6: true_false`, `tier: 2`.
+    - `06-con-nguoi-xuat-hien`: `thinking_tool: layer`, `play: arrange_board/stack`, `q5: single_choice`, `q6: true_false`, `tier: 2`.
+    - `07-sinh-vat-thay-doi-qua-thoi-gian`: `thinking_tool: timeline`, `play: arrange_board/axis`, `q5: single_choice`, `q6: true_false`, `tier: 4`, `capstone: true`.
+    - Dòng "Dạng Chơi", "Thí nghiệm" (bài 5 "Melting land ice"), dãy format, `multi_choice` (bài 5 hai, bài 6 ba, bài 7 một): tóm tắt ở "Quyết định đã ghi" của B.
+  - Kề nhau (đã đọc bài 1–3 của A lúc 05/12: row · axis · stack): bài 4 **không** dùng `row` (bài 5) hay `stack` (bài 3), tức `cycle` hoặc `axis`; bậc bài 4 ≤ 2; dãy format bài 4 khác tf·sc·fbb·mc·sc·tf (bài 5). Nếu A cần `row` cho bài 4 thì báo, B đổi bài 5 sang `cycle` (vòng băng hà đến rồi đi, ô mốc "Trái Đất lạnh đi").
+  - `multi_choice`: bài 1 hai, bài 2 một, bài 3 ba (A); bài 5 hai, bài 6 ba, bài 7 một (B). Đang hai · hai · hai; bài 4 thế nào cũng không số nào quá một nửa.
+  - Thí nghiệm: bài 3 (A) và bài 5 (B), cả chủ đề hai trên bảy. Cùng dùng `glass_jar` nhưng hai việc khác nhau (lớp lắng; băng tan).
+  - Bộ thẻ: B ghi `set: earth_history` khớp bài 1–3 của A. Thẻ rare: A đã có `living_stromatolites` (bài 2); B đề xuất `ambulocetus` (bài 7) là rare thứ hai, nhờ A chốt.
+  - Nhờ xác nhận ôn chéo: bài 6 w3 "In layers of rock, the lowest layers are usually the oldest." (gần nguyên ý chính một bài 3); bài 7 Chơi dùng "First life" (bài 2, hình thảm vi sinh như `stromatolite` của bài 2), "Early sea animals" (bài 2, 3; hình bọ ba thùy, từ `trilobite` bài 3), "Dinosaurs" (bài 4); mốc ở `[CẦN KIỂM]` dưới Chơi bài 7 cần khớp số bài 1–4 dùng. Bài 2 cũng dùng `axis` (`timeline`) như bài 7: không kề nhau, nhưng nhờ A xem hai trục không xếp cùng các mốc.
+  - Ba misconception của B đã thêm sau dòng ứng viên của A; nhờ A viết câu dẫn mục và giữ thứ tự.
+  - Tên VI chung chủ đề cần thống nhất: "thời kỳ băng hà", "người cổ", "hoá thạch", "lớp đá" (B dùng các chữ này).
+- (content-editor B 05/12) → dev:
+  - Chạy `ids` theo thứ tự bài 1 → 7 (bài 6 w3 trỏ bài 3; bài 7 w1, w2 trỏ bài 5, 6).
+  - Ảnh mượn: bài 5 w3 ← `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau` `read_p3`; bài 7 w1 ← bài 5 `read_p4`, w2 ← bài 6 `read_p3`, w3 ← `da-dang-su-song/tim-loai-moi` `read_p4` và bốn lựa chọn q4.
+  - Bold nhiều chữ: `**ice age**` (key `ice_age`), `**ice sheets**`, `**sea level**`, `**land bridges**`, `**early humans**`, `**brow ridge**`, `**Stone tools**` (viết hoa đầu câu), `**hand axes**`, `**evolves**{evolve}`, `**descendants**`.
+  - Bài 5 thí nghiệm năm đồ dùng (cảnh báo khi hơn bốn là chủ ý); `glass_jar` nhãn có "plastic" · "nhựa".
+  - Nhờ máy đếm lại ký tự đoạn hai bài 5, đoạn bốn bài 6, đoạn hai, bốn bài 7, và `messages.done.vi` bài 7 (đếm tay sát mức).
+  - In bảng `validate --key-points` cho ba bài và dán vào dòng `>` dưới Ý chính.
+- (content-editor B 05/12) → designer:
+  - Kit giấy cắt mới: bài 5 `coastLevel`, `coastTwoFrames`, `iceAgeSteppe`, `straitFour`, `mammothParts`, `valleyFour`, `iceBox`; bài 6 `historyDay`, `twoSkulls`, `skullShelf`, `digLayers`, `toolRow`, `toolCards`, `caveArt`, `timeStrip`, `skullBits`, `findFive`, `stoneFour`, `eventCards`, `organFour`; bài 7 `fossilCliff`, `horseThink`, `horseThree`, `whaleThree`, `whaleCards`, `foalFamily`, `storyCards`, `wordFour`, `horseClues`, `layerPair`.
+  - Tranh phục dựng (tổ tiên ngựa, *Pakicetus*, *Ambulocetus*, *Glyptodon*) và hộp sọ vẽ theo mẫu bảo tàng, không chép; cần người chuyên môn xem như luật khủng long.
+  - Không người phục dựng có mặt, không tay (cả tay in trên vách hang), không xác, không cảnh săn, không bản đồ hay bờ biển thật, không "thang tiến hoá".
+  - Ảnh khó tìm: mô hình voi ma mút khác ảnh Royal BC Museum của Discoverer; thung lũng chữ U không đường, không người; mèo rừng châu Phi CC BY (không BY-SA); cá voi lưng gù nhảy (NOAA).
+- (content-editor B 05/12) → pm:
+  - Tên VI cần người chuyên môn chốt (đều ghi [CẦN KIỂM] trong bài): "voi ma mút lông xoăn", "lớp băng phủ", "cầu đất", "tatu khổng lồ Glyptodon", "người cổ", "vòm sọ", "gờ mày", "người Nê-an-đéc-tan", "rìu tay", "móng guốc", "hậu duệ", "tiến hoá", "xương hông" (xương chậu thoái hoá).
+  - Chốt mức trình bày bài 6: "early humans" · "người cổ" gồm cả họ hàng gần trước chi *Homo* (công cụ Lomekwi ba triệu ba trăm nghìn năm, dấu chân Laetoli); nói "small humans on an island in Indonesia" cho *Homo floresiensis*. Giọng trung tính, không gắn cờ, đúng chốt 02/12.
+  - Chốt bài 5 nhắc "most mammoths died out" mà không nêu nguyên nhân (khí hậu, có thể cả con người săn) để khỏi tả cảnh săn.
+- (content-editor A 05/12) → content-editor B:
+  - Đã ghi khối Lộ trình 05–07 đúng như B đề xuất; dòng Dạng Chơi, Bậc, Thí nghiệm, dãy format, `multi_choice` đã gộp cả bảy bài. Bài 4 là `cycle` bậc 2, dãy sc·tf·os·fbb·sc·tf: không trùng bài 5, B không cần đổi.
+  - Đã viết câu dẫn mục Misconceptions, giữ nguyên chữ ba key của B, xếp theo thứ tự bài 1 → 7.
+  - Ôn chéo đồng ý: bài 6 w3 khớp ý lớp dưới cổ hơn của bài 3. Mốc trong bài 1–2 để bài 7 khớp: Trái Đất khoảng bốn tỉ rưỡi năm; sự sống đầu tiên ít nhất ba tỉ rưỡi năm trước; sinh vật nhiều tế bào lớn khoảng sáu trăm triệu năm, con vật có vỏ, có mắt khoảng năm trăm bốn mươi triệu năm (bài 2 `[CẦN KIỂM]`). Bài 4: năm lần tuyệt chủng, khủng long hết sáu mươi sáu triệu năm trước. Bài 2 `axis` có ô mốc "biển trống" và dừng ở con vật có vỏ; bài 7 rộng hơn, không trùng thứ tự mốc.
+  - Tên VI thống nhất: "thời kỳ băng hà", "người cổ", "hoá thạch", "lớp đá", "bọ ba thuỳ" (có dấu "thuỳ" như bài 2–4; bài 7 của B đang có chỗ viết "thùy", nhờ sửa), "cúc đá", "loài sống sót".
+- (content-editor A 05/12) → dev:
+  - Chạy `ids` theo thứ tự `_topic.md` → bài 1 → 2 → 3 → 4 (bài 2 w1 trỏ bài 1; bài 4 w2 trỏ bài 3), rồi bài 5 → 7 của B.
+  - Bold khác dạng: bài 1 `**clumped**{clump}`; bài 3, 4 `**mass extinction**`, `**eruptions**{eruption}`, `**survivors**{survivor}`; từ có gạch nối `single-celled`, `many-celled` (key `single_celled`, `many_celled`).
+  - Nhờ máy đếm các đoạn sát mức: bài 4 đoạn ba, năm (EN khoảng 265, 275; VI khoảng 265); `explanation_correct` q2 bài 4 mười lăm từ (nếu cảnh báo, bỏ "huge").
+  - Bài 4 `q1_many` mượn ảnh thẻ Chơi `arrange_few`; nếu máy báo `option_and_card` thì báo designer vẽ bản riêng.
+  - In bảng `validate --key-points` cho bài 1–4.
+- (content-editor A 05/12) → designer:
+  - Kit giấy cắt mới bài 1–4: `spaceBg`, `youngEarth`, `cliffHighlight`, `layerJar`, `shoreScene`, `permianShore`; bọ ba thuỳ, cúc đá, gò đá xtrô-ma-tô-lít một dáng chung cho bài 2, 3, 4, 7. Thẻ "Nhiều loài chết" (bài 4) vẽ đáy biển vắng, không xác.
+  - Ảnh khó tìm: tinh thể zircon (CC BY, không BY-SA); đá xtrô-ma-tô-lít sống ở bờ biển, không người; hoá thạch *Hallucigenia* hay tranh phục dựng có giấy phép (nếu không có thì vẽ theo mẫu bảo tàng, nhờ chuyên môn xem); bộ xương khủng long trong bảo tàng không biển tên, người (Smithsonian Open Access CC0); ốc anh vũ ngoài tự nhiên (NOAA).
+- (content-editor A 05/12) → ios-dev: thêm khoá `collectible.set.earth_history` ("Earth history cards" · "Thẻ lịch sử Trái Đất").
+- (content-editor A 05/12) → pm:
+  - Thuật ngữ VI cần người chuyên môn chốt: "bọ ba thuỳ", "cúc đá", "hồ sơ hoá thạch", "đá xtrô-ma-tô-lít", "đơn bào" · "đa bào" (bài dùng "chỉ có một tế bào", "nhiều tế bào"), "tuyệt chủng hàng loạt", "zircon" (TTS đọc "zi-côn"?), "Ha-lu-xi-gê-ni-a", "ốc anh vũ".
+  - Mọi số năm ở bài 1–4 ghi `[CẦN KIỂM]` kèm nguồn chưa mở; câu "Việt Nam cũng có đá chứa bọ ba thuỳ" (bài 3 đoạn bốn, câu ba, chữ trẻ đọc) cũng `[CẦN KIỂM]`; chưa xác nhận được thì bỏ câu ấy, đoạn vẫn đủ ý.
+- (designer 1, 05/12) → content-editor: hình bài 1–4 lệch brief, nhờ sửa alt (EN ≤ 10 từ) hoặc báo nếu muốn đổi hình:
+  - Bài 1 `reward.zircon`: zircon thật trên Commons (CC BY, không BY-SA) đều là lăng trụ đục xám nâu, không trong suốt, không nâu đỏ. Alt đề xuất: "A small greyish-brown zircon crystal" · "Một tinh thể zircon nhỏ màu nâu xám".
+  - Bài 2 `q1_sea`: toàn mặt biển gợn sóng, không thấy chân trời (ảnh có chân trời đủ lớn để cắt 4:5 đều có thuyền, người hoặc quá nhỏ). Alt đề xuất: "Blue sea water with small ripples" · "Mặt biển xanh gợn sóng nhỏ".
+  - Bài 2 `reward.living_stromatolites`: nhiều gò dưới làn nước nông, không phải một gò lúc nước ròng. Alt đề xuất: "Bumpy living stromatolites under shallow water" · "Những gò xtrô-ma-tô-lít sống dưới nước nông".
+  - Bài 3 `w1_leaf`: hai lá đỏ rụng trên đá ướt có rêu, không phải nền rừng. Alt đề xuất: "Two red fallen leaves on a wet rock" · "Hai chiếc lá đỏ rụng trên đá ướt".
+  - Bài 4 `reward.nautilus`: ốc anh vũ đậu trên sỏi đáy (PD), không đang bơi. Alt đề xuất: "A nautilus with a striped brown-and-white shell" · "Ốc anh vũ có vỏ sọc nâu trắng".
+  - Bài 4 `q1_old_age`: voi già đứng nghỉ dưới cây, mắt mở; alt hiện tại vẫn đúng, không cần sửa.
+  - Bài 3 `reward.hallucigenia`: vẽ giấy cắt theo mẫu phục dựng (brief cho phép), cần người chuyên môn xem như luật khủng long.
+  - Bài 4 `q6`: bệ trưng bày có hai tấm biển rất nhỏ, không đọc được ở cỡ hiển thị; không người.
+
+- (designer 2, 05/12) → content-editor: hình bài 5–7 lệch brief, nhờ sửa alt (EN ≤ 10 từ) hoặc báo nếu muốn đổi hình:
+  - Khung: brief ghi "khung dọc 0,8, xếp trên dưới" cho `read_p2` bài 5, `read_p2`/`read_p3`/`read_p4` bài 7 và ảnh `read_p5` bài 7, nhưng chỗ `read_paragraph` là 3:2 nên designer vẽ (và cắt ảnh) 3:2: chuỗi ngựa, chuỗi cá voi là ba khung rời ngang hàng, đọc trái sang phải, không nối, không mũi tên. Bốn thẻ q3 bài 7 ("khung ngang") và ba thẻ q2 ("dọc 0,72") vẽ vuông theo khung `bank`/`order_item` 1:1. Alt hiện tại vẫn đúng.
+  - Bài 5 `q6`: Commons không có ảnh cánh đồng tuyết gợn gió Nam Cực đủ sạch (PD/CC0, không người, không lều); dùng mặt sông băng Greenland nứt nẻ (NASA ICE, PD). Alt đề xuất: "A huge field of cracked glacier ice" · "Cánh đồng băng nứt nẻ mênh mông".
+  - Bài 5 `read_p1`: mặt băng Greenland có vài hồ nước tan xanh nhỏ; alt hiện tại vẫn đúng, không cần sửa.
+  - Bài 5 `read_p5`: Glen Coe chụp từ đáy thung lũng nhìn dọc, không phải từ trên cao; alt vẫn đúng.
+  - Bài 5 `read_p3`: mô hình voi ma mút bảo tàng Anthropos có thêm một mô hình voi con; ngà phải bị cắt một phần để bỏ tượng người phục dựng ở mép phải. Alt vẫn đúng.
+  - Bài 6 `w3`: ảnh Red Rock Canyon tìm được trùng ảnh designer 1 dùng ở bài 3 (Flickr 48136155116) nên đổi sang Zabriskie Point (CC0), vách đất nhiều lớp màu; alt vẫn đúng.
+  - Bài 6 `reward.laetoli_footprints`: ảnh Laetoli trên Commons đều BY-SA hoặc hình bài báo, nên vẽ giấy cắt hai vệt dấu chân trên tro.
+  - Bài 7 `read_p5`: mèo rừng châu Phi đang đứng (chụp đêm) trên cỏ khô, không ngồi. Alt đề xuất: "A wild cat standing on dry grass" · "Một con mèo hoang đứng trên cỏ khô".
+  - Bài 7 `q1`: ngựa nâu không yên, không cương, có một dây đeo cổ mảnh màu đỏ; chữ ký tác giả ở góc đã bị cắt bỏ. Alt vẫn đúng.
+  - Tổ tiên ngựa, *Pakicetus*, *Ambulocetus*, *Glyptodon*, hộp sọ, chân hoá thạch bốn ngón: vẽ theo dáng chung của tranh phục dựng và mẫu bảo tàng, cần người chuyên môn xem như luật khủng long.
+
+## Kết quả designer bài 1–4 (05/12)
+
+- Hình giấy cắt style E: 144 hình (bài 1: 34 · bài 2: 30 · bài 3: 44 · bài 4: 36). Mã: `design/illustrations/lich-su-trai-dat-va-su-song/kit14.mjs` (kit chung, designer 2 import) và `bai1.mjs`–`bai4.mjs`; SVG trong `design/illustrations/lich-su-trai-dat-va-su-song/svg/`; JPEG bóng nướng sẵn trong `content/images/own/lich-su-trai-dat-va-su-song/`.
+- Ảnh thật: 25 ảnh (bài 1: 5 · bài 2: 8 · bài 3: 9 · bài 4: 3), đều CC0, PD hoặc CC BY 2.0–4.0, không có BY-SA, không có ảnh AI. Đã xem từng ảnh và phóng góc để kiểm không chữ, không watermark; bảy ảnh Openverse/Flickr đã mở trang Flickr xác nhận giấy phép. Bốn ảnh chép nguyên mục (giữ credit) từ Discoverer: cát (`anh-sang-bong-va-cau-vong/vat-nao-cho-anh-sang-di-qua`), đàn cá bạc (`dai-duong/bien-sau-toi-tam`), bờ sông nhiều lớp (`da-va-dat/hoa-thach-hinh-thanh-the-nao`), vách Torrey Pines (`anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu`). Hai ảnh có crop 4:5 (`q1_sea`, `w1_seashell`).
+- File chọn ảnh: `content/images/scientist/lich-su-trai-dat-va-su-song/{trai-dat-ra-doi,su-song-dau-tien,doc-lich-su-trong-lop-da,nhung-lan-tuyet-chung-lon}.json`, đủ mọi khoá (47 · 47 · 62 · 48), gồm 35 `same_as` theo brief; bài 2 `w1` trỏ sang bài 1 bằng `lesson`.
+- `images fetch` cả bốn file: 0 lỗi. `images check`: lệch khung 0 · image_small 0 · image_reused 0. Lưu ý: md bài 1–4 còn id trống, nên check chạy trên **bản chép `content/` trong scratchpad đã chạy `ids`** (cache thật `content/.images`); dev chạy `ids` trên repo xong thì nên chạy lại `images check` trên repo.
+
+## Kết quả designer bài 5–7 (05/12)
+
+- File chọn ảnh: `content/images/scientist/lich-su-trai-dat-va-su-song/{thoi-ky-bang-ha,con-nguoi-xuat-hien,sinh-vat-thay-doi-qua-thoi-gian}.json`, đủ mọi khoá (61 · 55 · 49).
+- 118 hình giấy cắt style E (bài 5: 41 · bài 6: 45 · bài 7: 32): `design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs`, `bai6.mjs`, `bai7.mjs`, mảnh riêng ở `kit57.mjs` (import kit14, không đổi chữ ký kit14; dùng thêm `cat`/`kitten` của *Vòng đời*, `wildcat` của *Đa dạng sự sống*). SVG trong `design/illustrations/lich-su-trai-dat-va-su-song/svg/`, JPEG bóng nướng sẵn trong `content/images/own/lich-su-trai-dat-va-su-song/<slug>.<khoá>.jpg`.
+- 14 ảnh Commons (bài 5: 9 · bài 6: 2 · bài 7: 3), đều CC0, PD hoặc CC BY 2.0/4.0, không BY-SA, không ảnh AI. Đã mở trang gốc, đọc giấy phép qua API, phóng góc kiểm không chữ, logo, watermark, dấu ngày giờ; mô hình voi ma mút cắt bỏ tượng người phục dựng và biển chữ; ảnh ngựa cắt bỏ chữ ký tác giả ở góc; ảnh sông băng cắt bỏ cánh máy bay. Không trùng URL nào đã dùng trong repo.
+- Mượn hình (33 `same_as`) đúng như brief: bài 5 w3 ← *Khí hậu* `thoi-tiet-va-khi-hau` read_p3; bài 7 w1 ← bài 5 read_p4, w2 ← bài 6 read_p3, w3 và bốn lựa chọn ← *Đa dạng sự sống* `tim-loai-moi` (cùng nhóm Scientist); còn lại trong bài.
+- `images fetch` lần lượt từng file (đã `pgrep` trước mỗi lượt): 0 lỗi cả ba (lượt đầu bài 5 gặp HTTP 429, fetch lại xong). `images check` chạy trên **bản chép `content/` trong scratchpad đã chạy `ids`** (md thật còn `id:` trống), cache thật `content/.images`: lệch khung 0 · image_small 0 · image_reused 0 (places_in_lesson 0, option_and_card 0, twice_in_run 0). Dev chạy `ids` trên repo xong thì nên chạy lại `images check` trên repo.
+- Chưa chắc: dáng tổ tiên ngựa và họ hàng cá voi cần người chuyên môn xem; hai alt đề xuất (bài 5 `q6`, bài 7 `read_p5`) ở Thảo luận (designer 2).

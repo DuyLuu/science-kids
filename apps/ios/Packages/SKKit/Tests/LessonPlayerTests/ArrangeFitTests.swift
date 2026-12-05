@@ -13,10 +13,13 @@ import Testing
     static let iPhoneSE: CGFloat = 607
 
     /// The board as `ArrangeBoardView` draws it on a compact page `width` wide with this fit.
+    /// SK-116 S4: the Discoverer `stack` shrinks its tiers' height only, at the page's width.
     static func geometry(_ fit: ArrangeFit, layout: String, count: Int, isExplorer: Bool, width: CGFloat = 361, named: Bool = false) -> ArrangeBoardGeometry {
-        let shrinks = fit.boardScale < 1 && (layout == "cycle" || layout == "stack")
+        let heightOnly = layout == "stack" && !isExplorer
+        let shrinks = fit.boardScale < 1 && (layout == "cycle" || layout == "stack") && !heightOnly
         let boardWidth = shrinks ? min(width, ArrangeBoardGeometry.canvasWidth * fit.boardScale) : width
-        return ArrangeBoardGeometry.of(layout: layout, count: count, width: boardWidth, isExplorer: isExplorer, isRegular: false, named: named)
+        return ArrangeBoardGeometry.of(layout: layout, count: count, width: boardWidth, isExplorer: isExplorer, isRegular: false, named: named,
+                                       heightScale: heightOnly ? fit.boardScale : 1)
     }
 
     static func expectTouchTargets(_ geometry: ArrangeBoardGeometry, isExplorer: Bool, _ name: String) {
@@ -154,7 +157,7 @@ import Testing
             }
         }
         let discoverer = ArrangeBoardGeometry.of(layout: "cycle", count: 5, width: 350, isExplorer: false, isRegular: false)
-        #expect(discoverer.slots.allSatisfy { $0.width == 88 && $0.height == 108 })
+        #expect(discoverer.slots.allSatisfy { $0.width == 100 && $0.height == 112 }, "SK-116 S4: Discoverer cycle 5 on iPhone, 100 × 112")
         let six = ArrangeBoardGeometry.of(layout: "cycle", count: 6, width: 350, isExplorer: true, isRegular: false)
         #expect(six.slots.allSatisfy { $0.width == 84 })
     }

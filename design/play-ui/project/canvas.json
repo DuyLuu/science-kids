@@ -1044,6 +1044,15 @@
       "title": "Scientist · Câu hỏi mở · open_response · iPad ngang (SK-101)",
       "radius": 24,
       "is_interactive": true
+    },
+    "Discoverer-Arrange-LongLabels.dc.html": {
+      "x": 1880,
+      "y": 20354,
+      "w": 390,
+      "h": 844,
+      "title": "Discoverer/Scientist · Ráp hình nhãn dài (SK-116): axis 5 so le, kho băng cuộn, stack mặt ngang, bong bóng đủ câu",
+      "radius": 24,
+      "is_interactive": true
     }
   },
   "order": [
@@ -1125,6 +1134,7 @@
     "Discoverer-Arrange-Cycle.dc.html",
     "Discoverer-Arrange-Axis.dc.html",
     "Discoverer-Arrange-Stack.dc.html",
+    "Discoverer-Arrange-LongLabels.dc.html",
     "Art-SongHo-Arrange-BG.dc.html",
     "iPad-Learn-Portrait.dc.html",
     "iPad-Learn-Landscape.dc.html",

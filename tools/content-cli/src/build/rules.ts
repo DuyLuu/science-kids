@@ -49,6 +49,12 @@ export type Authoring = {
   arrange_layouts?: string[];
   /** SK-080: cards the child places (cards − fixed) of an arrange_board (arrange_card_count); absent = content schema limits only. */
   arrange_card_count?: Range;
+  /** SK-116: characters of an arrange_board card name, EN and VI (arrange_label_long, warning); absent = not checked (Explorer). */
+  arrange_label_max_chars?: { en: number; vi: number };
+  /** SK-116: characters of the longest EN word of a card name (arrange_word_long, warning); absent = not checked. */
+  arrange_label_max_word_chars_en?: number;
+  /** SK-116: characters of each messages.* and card feedback of ## Chơi (play_message_long, warning); absent = not checked. */
+  play_message_max_chars?: { en: number; vi: number };
   /** SK-069: alt.en word limit (alt_words_en); absent = ALT_MAX_WORDS_EN (10). */
   alt_max_words_en?: number;
   /** SK-084: false turns the four hint_* warnings off; absent = on. */

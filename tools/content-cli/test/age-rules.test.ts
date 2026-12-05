@@ -10,7 +10,7 @@ import { after, before, describe, test } from "node:test";
 import { validateDocuments } from "@science-kids/content-schema/validate";
 import { loadRules } from "../src/build/rules.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
-import { checkAgeRules, reuseLookupOf, correctSpreadLimit, countWords, EXPLORER_ARRANGE_MAX_SLOTS, FACT_NUMBER_RULES, FACT_UNITS_VI, factDegreesVi, factNumbers, factUnits, factUnitsVi, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
+import { checkAgeRules, reuseLookupOf, correctSpreadLimit, countWords, EXPLORER_ARRANGE_MAX_SLOTS, labelWords, FACT_NUMBER_RULES, FACT_UNITS_VI, factDegreesVi, factNumbers, factUnits, factUnitsVi, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
 import { firstAppVersion, FORMAT_FIRST_APP_VERSION, FORMAT_FIRST_APP_VERSION_BY_GROUP, playFirstAppVersion, QUIZ_FORMATS } from "../src/validate/format-renderers.ts";
 import { CLI_ROOT, LESSON_FILE, rulesFileWithoutLaterWarnings, TOPIC_FILE, withOrderSequence, withoutLaterWarnings } from "./helpers.ts";
 
@@ -81,6 +81,10 @@ describe("bảng mã và bảng format → bản app", () => {
       arrange_layout_mismatch: "warning",
       // SK-080: Explorer board with more places than the layout fits at 72 pt (axis > 4, cycle > 5, stack > 4).
       arrange_slot_count_explorer: "warning",
+      // SK-116: card names and Chơi bubble length, warnings until the S10 list is empty.
+      arrange_label_long: "warning",
+      arrange_word_long: "warning",
+      play_message_long: "warning",
       // SK-084: hint of a warm-up or quiz item, every age group.
       hint_missing: "warning",
       hint_reveals_answer: "warning",
@@ -1060,5 +1064,111 @@ describe("cover_image_unknown và lesson_order_duplicate (topic-lessons-spec 2.5
     assert.deepEqual(codes(twin((lesson) => (lesson.archived = true)), "lesson_order_duplicate"), []);
     assert.deepEqual(codes(twin((lesson) => (lesson.order = 2)), "lesson_order_duplicate"), []);
     assert.deepEqual(codes(twin((lesson) => (lesson.topic_id = "00000000-0000-4000-8000-0000000000bb")), "lesson_order_duplicate"), []);
+  });
+});
+
+// SK-116 (designer spec S2, pm 05/12): card names of arrange_board and the Chơi bubble, by characters
+// (Unicode after NFC, spaces and punctuation included), with the real rules.json; warnings for now.
+describe("SK-116: độ dài tên thẻ arrange_board và lời màn Chơi", () => {
+  const VARIANTS = path.resolve(CLI_ROOT, "../../packages/content-schema/fixtures/variants");
+  const SK116_CODES = new Set(["arrange_label_long", "arrange_word_long", "play_message_long"]);
+  const docsOf = (variant: string, edit: (lesson: any, topic: any) => void = () => {}) => {
+    const docs = [path.relative(CLI_ROOT, TOPIC_FILE), path.relative(CLI_ROOT, path.join(VARIANTS, variant))].map(doc);
+    edit(docs[1]!.data, docs[0]!.data);
+    return docs;
+  };
+  const sk116 = (docs: AgeDoc[], mode: "build" | "validate" = "validate") =>
+    checkAgeRules(docs, rules!, { minAppVersion: "0.4.0", mode, rulesDisplay: "content/rules.json" }).filter((issue) => SK116_CODES.has(issue.code));
+  const brief = (issues: Issue[]) => issues.map(({ pointer, code, severity }) => ({ pointer, code, severity }));
+
+  test("biến thể hợp lệ (nhãn ngắn, lời ngắn) không có cảnh báo nào", () => {
+    assert.deepEqual(sk116(docsOf("play-arrange-board.json")), []);
+    assert.deepEqual(sk116(docsOf("quiz-arrange-board-axis.json")), []);
+  });
+
+  test("arrange_label_long: EN > 22 hoặc VI > 21 ký tự (đúng ngưỡng thì không báo), một dòng mỗi thẻ, Chơi và Quiz, thẻ ô mốc cũng tính", () => {
+    const docs = docsOf("play-arrange-board.json", (lesson) => {
+      lesson.play.cards[0].label = { en: "A".repeat(22), vi: "Ă".repeat(21) }; // at the limit
+      lesson.play.cards[1].label = { en: "Mouse: dozens a year!!", vi: "Chuột: vài chục con một năm" }; // en 22, vi 27
+      lesson.play.cards[2].label = { en: "Elephant: one every four years", vi: "Voi: bốn năm một con" }; // en 30, vi 20
+      lesson.play.cards[3].label = { en: "Albatross: one every two years", vi: "Hải âu lớn: hai năm một con" }; // both over
+      lesson.play.fixed = ["arrange_s4"];
+    });
+    const issues = sk116(docs).filter((issue) => issue.code === "arrange_label_long");
+    assert.deepEqual(brief(issues), [
+      { pointer: "/play/cards/1/label", code: "arrange_label_long", severity: "warning" },
+      { pointer: "/play/cards/2/label", code: "arrange_label_long", severity: "warning" },
+      { pointer: "/play/cards/3/label", code: "arrange_label_long", severity: "warning" },
+    ]);
+    assert.equal(issues[2]!.message, 'arrange_bowl: label.en 30 > 22, label.vi 27 > 21 ký tự (tên thẻ cắt "…" trên iPhone; nhóm discoverer, arrange_label_max_chars, SK-116); rút còn tên + một ý ngắn, chi tiết sang feedback');
+    // Characters after NFC: a decomposed "ế" counts as one.
+    const nfd = docsOf("play-arrange-board.json", (lesson) => (lesson.play.cards[0].label = { en: "Seeds", vi: "Hạt giống nảy mầm nhanh".normalize("NFD") })); // 23 after NFC
+    assert.deepEqual(brief(sk116(nfd)), [{ pointer: "/play/cards/0/label", code: "arrange_label_long", severity: "warning" }]);
+    const fitsNfc = docsOf("play-arrange-board.json", (lesson) => (lesson.play.cards[0].label = { en: "Seeds", vi: "Hạt giống nảy mầm".normalize("NFD") })); // 17 after NFC
+    assert.deepEqual(sk116(fitsNfc), []);
+    // Quiz item (Scientist too), and build does not stop on it.
+    const quiz = docsOf("quiz-arrange-board-axis.json", (lesson, topic) => {
+      topic.age_group = "scientist";
+      lesson.quiz[4].cards[0].label = { en: "Water from the tap at home", vi: "Nước" };
+    });
+    assert.deepEqual(brief(sk116(quiz, "build")), [{ pointer: "/quiz/4/cards/0/label", code: "arrange_label_long", severity: "warning" }]);
+  });
+
+  test("arrange_word_long: từ EN > 10 ký tự (tách theo dấu cách và sau gạch nối; dấu câu dính từ tính vào)", () => {
+    const withLabel = (en: string) => sk116(docsOf("play-arrange-board.json", (lesson) => (lesson.play.cards[0].label = { en, vi: "Thẻ" })));
+    assert.deepEqual(withLabel("Sedimentary"), [
+      { file: path.relative(CLI_ROOT, path.join(VARIANTS, "play-arrange-board.json")), pointer: "/play/cards/0/label/en", code: "arrange_word_long", severity: "warning", message: 'arrange_seed: từ EN "Sedimentary" 11 > 10 ký tự (gãy giữa từ trên mặt thẻ; arrange_label_max_word_chars_en, SK-116)' },
+    ]);
+    assert.deepEqual(withLabel("Albatross:"), []); // 10 with the colon
+    assert.equal(withLabel("Albatrosses:")[0]!.message.includes('"Albatrosses:" 12'), true);
+    assert.deepEqual(withLabel("Brush-turkey"), []); // breaks after the hyphen: "Brush-" 6, "turkey" 6
+    assert.deepEqual(withLabel("Rice, then cooked rice"), []);
+    // A label both too long and with a long word: one line per code.
+    assert.deepEqual(withLabel("A metamorphic rock forms").map((issue) => issue.code), ["arrange_label_long", "arrange_word_long"]);
+    assert.deepEqual(labelWords("Brush-turkey  lays eggs:"), ["Brush-", "turkey", "lays", "eggs:"]);
+  });
+
+  test("play_message_long: messages.* và feedback thẻ của Chơi, Discoverer/Scientist EN 78 / VI 100, Explorer 66 / 80; Quiz không tính", () => {
+    const long = (n: number) => "a".repeat(n);
+    const docs = docsOf("play-arrange-board.json", (lesson) => {
+      lesson.play.messages.start = { en: long(78), vi: long(100) }; // at the limit
+      lesson.play.messages.done = { en: long(79), vi: "Giỏi quá!" };
+      lesson.play.cards[2].feedback = { en: "Short.", vi: long(101) };
+    });
+    assert.deepEqual(brief(sk116(docs)), [
+      { pointer: "/play/messages/done/en", code: "play_message_long", severity: "warning" },
+      { pointer: "/play/cards/2/feedback/vi", code: "play_message_long", severity: "warning" },
+    ]);
+    assert.equal(sk116(docs)[0]!.message, "messages.done.en 79 > 78 ký tự (bong bóng lời màn Chơi; nhóm discoverer, play_message_max_chars, SK-116)");
+    assert.equal(sk116(docs)[1]!.message, "arrange_grain feedback.vi 101 > 100 ký tự (bong bóng lời màn Chơi; nhóm discoverer, play_message_max_chars, SK-116)");
+    // Explorer: tighter bubble (66 / 80); card names are not checked (Explorer cards show no name).
+    const explorer = docsOf("play-arrange-board.json", (lesson, topic) => {
+      topic.age_group = "explorer";
+      lesson.play.messages.start = { en: long(67), vi: long(80) };
+      lesson.play.cards[0].label = { en: "Albatross: one every two years", vi: "Hải âu lớn: hai năm một con" };
+    });
+    assert.deepEqual(brief(sk116(explorer)), [{ pointer: "/play/messages/start/en", code: "play_message_long", severity: "warning" }]);
+    // sort_into_groups (Explorer valid fixture): item feedback counts too.
+    const sortFiles = EXPECTED.valid.find((row) => row.group === "explorer")!.files;
+    const sortDocs = sortFiles.map(doc);
+    (sortDocs[1]!.data.play as any).items[0].feedback = { en: long(70), vi: "Ngắn." };
+    assert.deepEqual(brief(sk116(sortDocs)), [{ pointer: "/play/items/0/feedback/en", code: "play_message_long", severity: "warning" }]);
+    // Quiz explanations are not the Chơi bubble.
+    const quiz = docsOf("quiz-arrange-board-axis.json", (lesson) => (lesson.quiz[4].explanation_correct = { en: long(120), vi: long(150) }));
+    assert.deepEqual(sk116(quiz), []);
+  });
+
+  test("thiếu khoá trong rules.json thì không kiểm (mọi nhóm)", () => {
+    const loose = structuredClone(rules!) as any;
+    for (const group of ["explorer", "discoverer", "scientist"]) {
+      delete loose[group].authoring.arrange_label_max_chars;
+      delete loose[group].authoring.arrange_label_max_word_chars_en;
+      delete loose[group].authoring.play_message_max_chars;
+    }
+    const docs = docsOf("play-arrange-board.json", (lesson) => {
+      lesson.play.cards[0].label = { en: "Albatross: one every two years", vi: "Hải âu lớn: hai năm một con" };
+      lesson.play.messages.done = { en: "a".repeat(200), vi: "Giỏi quá!" };
+    });
+    assert.deepEqual(checkAgeRules(docs, loose, { minAppVersion: "0.4.0", mode: "validate", rulesDisplay: "x" }).filter((issue) => SK116_CODES.has(issue.code)), []);
   });
 });

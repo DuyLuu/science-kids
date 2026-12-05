@@ -419,11 +419,17 @@ describe("content/syllabus.json (file thật)", () => {
         [8, ["discovering-and-naming-new-species"], true, false],
       ],
     );
-    // Every lesson has en and vi. SK-100b (pm 02/12): only lesson 4 of the first topic has a lesson_id, the
-    // sample lesson content/scientist/he-mat-troi-va-trong-luc/04-vi-sao-co-mua.md (SK-101), so the map opens it.
+    // Every lesson has en and vi. tester 05/12: SK-100b chỉ gắn lesson_id cho bài 4 của chủ đề 1, nhưng từ
+    // SK-102 tới SK-107 nhiều chủ đề Scientist đã soạn xong và có lesson_id, nên không ghim danh sách nữa.
+    // Luật thay thế: mỗi lesson_id trỏ tới đúng file bài cùng số trong thư mục của chủ đề đó.
     assert.ok(scientist.topics.every((topic) => topic.lessons.every((lesson) => lesson.title.vi)));
-    const written = scientist.topics.flatMap((topic) => topic.lessons.filter((lesson) => lesson.lesson_id !== undefined).map((lesson) => [topic.key, lesson.number, lesson.lesson_id]));
-    assert.deepEqual(written, [["earth-sun-and-moon", 4, "1ab2572a-882b-4887-aaf0-35ad26c852c4"]]);
+    const fileOf = new Map(content.lessons.map((lesson) => [lesson.id, lesson.file]));
+    const written = scientist.topics.flatMap((topic) => topic.lessons.filter((lesson) => lesson.lesson_id !== undefined).map((lesson) => [slugOf.get(topic.topic_id), lesson.number, fileOf.get(lesson.lesson_id)]));
+    assert.ok(written.length > 0, "không chủ đề Scientist nào gắn lesson_id");
+    for (const [slug, number, file] of written) {
+      const expected = new RegExp(`^content/scientist/${slug}/${String(number).padStart(2, "0")}-`);
+      assert.match(file ?? "", expected, `lesson_id của ${slug} bài ${number} trỏ tới ${file ?? "không bài nào"}`);
+    }
   });
 
   test("SK-062: không ô nào trỏ tới nội dung lưu kho, và nội dung lưu kho không gây syllabus_unlisted", async () => {

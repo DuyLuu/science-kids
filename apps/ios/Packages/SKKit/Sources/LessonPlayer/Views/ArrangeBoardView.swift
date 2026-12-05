@@ -63,16 +63,28 @@ struct ArrangeBoardView: View {
     private var radius: CGFloat { isExplorer ? Tokens.Radius.explorer : Tokens.Radius.discoverer }
     private var width: CGFloat { max(metrics.contentWidth - metrics.gridTrailingInset, 120) }
 
+    /// SK-116 S4: the Discoverer `stack` on iPhone shrinks its tiers' height only (landscape faces
+    /// 150 wide need the width; the background picture is cut top and bottom).
+    private var stackShrinksHeight: Bool { board.layout == .stack && !isExplorer && !metrics.isRegular }
+
     /// A `cycle` / `stack` board shrunk by the fit keeps its canvas shape: narrower, centred.
     private var boardWidth: CGFloat {
-        guard let fit, fit.boardScale < 1, board.layout == .cycle || board.layout == .stack else { return width }
+        guard let fit, fit.boardScale < 1, board.layout == .cycle || board.layout == .stack, !stackShrinksHeight else { return width }
         return min(width, ArrangeBoardGeometry.canvasWidth * fit.boardScale)
     }
 
     private var geometry: ArrangeBoardGeometry {
         ArrangeBoardGeometry.of(layout: board.layout.rawValue, count: board.slots.count, width: boardWidth, isExplorer: isExplorer,
                                 isRegular: metrics.isRegular, named: !board.arrows.isEmpty, ticks: !(board.axis?.ticks ?? []).isEmpty,
-                                heightLimit: heightLimit)
+                                heightScale: stackShrinksHeight ? (fit?.boardScale ?? 1) : 1, heightLimit: heightLimit)
+    }
+
+    /// SK-116 S3: the `stack` places on iPhone show a landscape face (picture left, name right).
+    private var landscapeFaces: Bool { stackShrinksHeight }
+
+    /// SK-116 S6: a Discoverer bank of 5–6 cards on iPhone is one horizontal strip.
+    private var strip: Bool {
+        !isExplorer && !metrics.isRegular && ipadBank == nil && bank.count >= ArrangeFit.stripFrom
     }
 
     private var hasBackground: Bool {
@@ -114,6 +126,14 @@ struct ArrangeBoardView: View {
                     .frame(width: wedge.width, height: wedge.height)
                     .offset(x: wedge.minX, y: wedge.minY)
                     .accessibilityHidden(true)
+                // SK-116 S5: the paper feet joining the staggered places to the wedge.
+                ForEach(Array(geometry.feet.enumerated()), id: \.offset) { _, foot in
+                    Rectangle()
+                        .fill(Tokens.Palette.giayLomDeep)
+                        .frame(width: foot.width, height: foot.height)
+                        .offset(x: foot.minX, y: foot.minY)
+                        .accessibilityHidden(true)
+                }
                 axisEnds(geometry, wedge: wedge)
             }
             tierWords(geometry)
@@ -176,7 +196,15 @@ struct ArrangeBoardView: View {
         ForEach(Array(geometry.arrows.enumerated()), id: \.offset) { _, arrow in
             if board.slots.indices.contains(arrow.to), let named = board.arrow(into: board.slots[arrow.to].key),
                let path = geometry.arrowPath(arrow) {
-                if !arrow.curved, abs(path.start.x - path.end.x) < 1 {
+                if !arrow.curved, geometry.columns == 2, abs(path.start.y - path.end.y) < 1 {
+                    // SK-116 S4 (`row` 4 folded 2 × 2): the tag on the arrow between the columns,
+                    // clear of the turn's tag in the gap under the top row.
+                    ArrangeWordTag(text: named.label, mode: mode, scale: geometry.scale, big: false)
+                        .frame(maxWidth: max(abs(path.end.x - path.start.x) + 8, 60))
+                        .fixedSize(horizontal: false, vertical: true)
+                        .position(path.control)
+                        .accessibilityHidden(true)
+                } else if !arrow.curved, abs(path.start.x - path.end.x) < 1 {
                     // The snake's turn (designer A3): the tag in the gap, left of the arrow.
                     let room = max(path.start.x - 8 * geometry.scale, 60)
                     ArrangeWordTag(text: named.label, mode: mode, scale: geometry.scale, big: false)
@@ -199,7 +227,7 @@ struct ArrangeBoardView: View {
 
     /// `axis`: Explorer a small and a big paper dot at the ends; Discoverer the two end words.
     @ViewBuilder private func axisEnds(_ geometry: ArrangeBoardGeometry, wedge: CGRect) -> some View {
-        let y = wedge.maxY + 10 * geometry.scale
+        let y = geometry.axisFoot ?? (wedge.maxY + 10 * geometry.scale)
         if isExplorer {
             Circle().fill(Tokens.Palette.nauDat).frame(width: 10, height: 10)
                 .position(x: wedge.minX + 5, y: y + 6).accessibilityHidden(true)
@@ -231,18 +259,20 @@ struct ArrangeBoardView: View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
         let card = state.card(in: slot.key).flatMap(board.card)
         if board.isFixed(slot.key), let card {
-            ArrangeCardFace(card: card, size: size, showsName: !isExplorer, mode: mode, fill: nil)
+            ArrangeCardFace(card: card, size: size, showsName: !isExplorer, mode: mode, fill: nil, landscape: landscapeFaces)
                 .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, in: shape)
                 .overlay(alignment: .top) { pin }
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(Text("lesson.arrange.a11y.fixed \(mode.spokenName(card.label))", bundle: .main))
                 .accessibilityIdentifier("lesson.arrange.slot.\(slot.key)")
+                .modifier(ArrangeFaceProbes(card: card, size: size, showsName: !isExplorer, landscape: landscapeFaces, mode: mode,
+                                            identifier: "lesson.arrange.slot.\(slot.key)"))
         } else if let card {
             let locked = state.isLocked(slot.key)
             Button {
                 tapPlace(slot.key, filled: true)
             } label: {
-                ArrangeCardFace(card: card, size: size, showsName: !isExplorer, mode: mode, fill: nil)
+                ArrangeCardFace(card: card, size: size, showsName: !isExplorer, mode: mode, fill: nil, landscape: landscapeFaces)
                     .paperSurface(Tokens.Role.surfacePaper, shadow: locked ? Tokens.Shadow.offsetCorrect : Tokens.Shadow.paper2, in: shape)
                     .overlay(alignment: .topTrailing) {
                         if locked, !isExplorer {
@@ -259,13 +289,17 @@ struct ArrangeBoardView: View {
             .accessibilityLabel(Text(locked ? "lesson.arrange.a11y.locked \(mode.spokenName(card.label))" : "lesson.arrange.a11y.filled \(mode.spokenName(card.label))", bundle: .main))
             .accessibilityHint(arrowHint(slot.key))
             .accessibilityIdentifier("lesson.arrange.slot.\(slot.key)")
+            .modifier(ArrangeFaceProbes(card: card, size: size, showsName: !isExplorer, landscape: landscapeFaces, mode: mode,
+                                        identifier: "lesson.arrange.slot.\(slot.key)"))
         } else if reveal, let answer = board.card(slot.answer) {
             // Out of checks: the right card, on vàng hoè nhạt (not the child's own lá tre).
-            ArrangeCardFace(card: answer, size: size, showsName: !isExplorer, mode: mode, fill: Tokens.Role.feedbackMissed)
+            ArrangeCardFace(card: answer, size: size, showsName: !isExplorer, mode: mode, fill: Tokens.Role.feedbackMissed, landscape: landscapeFaces)
                 .paperSurface(Tokens.Role.feedbackMissed, shadow: Tokens.Shadow.offsetAccent, in: shape)
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(Text("lesson.arrange.a11y.shown \(mode.spokenName(answer.label))", bundle: .main))
                 .accessibilityIdentifier("lesson.arrange.slot.\(slot.key)")
+                .modifier(ArrangeFaceProbes(card: answer, size: size, showsName: !isExplorer, landscape: landscapeFaces, mode: mode,
+                                            identifier: "lesson.arrange.slot.\(slot.key)"))
         } else {
             let lit = slot.key == litSlot
             let takes = !oneAtATime && selected != nil && editable
@@ -331,10 +365,61 @@ struct ArrangeBoardView: View {
         if let ipadBank { return ipadBank.cell.height }
         if metrics.isRegular { return 150 }
         if let fit { return fit.bankCell }
-        return isExplorer ? (bank.count <= 3 ? 108 : 100) : (bank.count >= 6 ? 96 : 104)
+        return isExplorer ? (bank.count <= 3 ? 108 : 100) : (bank.count >= 6 && !strip ? 96 : ArrangeFit.Discoverer.bankMost)
     }
 
-    private var bankView: some View {
+    @ViewBuilder private var bankView: some View {
+        if strip {
+            stripView
+        } else {
+            gridView
+        }
+    }
+
+    /// SK-116 S6 (canvas `Discoverer-Arrange-LongLabels`, state 1–2): the cards in one row that
+    /// scrolls sideways, no bar, no fade, no arrow. The strip runs to the screen's right edge (over
+    /// the grid inset and the page margin) so three cards show and the fourth peeks out, which
+    /// says "more". Not clipped, so a lifted card and its shadow show whole; a placed card leaves
+    /// its hole, the strip never closes up. Nothing scrolls by itself when a card goes in or comes
+    /// out, except a card sent back by a check that is off screen (no animation under Reduce
+    /// Motion). The system drag starts with a long press, so it does not fight the swipe.
+    private var stripView: some View {
+        let extra = metrics.gridTrailingInset + metrics.contentInsets.trailing
+        let gap = Tokens.Space.s10
+        return ScrollViewReader { proxy in
+            ScrollView(.horizontal) {
+                HStack(spacing: gap) {
+                    ForEach(Array(bank.enumerated()), id: \.element.key) { order, card in
+                        bankCard(card)
+                            .frame(width: ArrangeFit.stripCardWidth, height: cardHeight)
+                            .id(card.key)
+                            .reveal(order: 3 + order, step: Tokens.Motion.Stagger.stepDense)
+                    }
+                }
+            }
+            .scrollIndicators(.hidden)
+            .contentMargins(.trailing, Tokens.Space.s20, for: .scrollContent)
+            .scrollClipDisabled()
+            .frame(width: width + extra, height: cardHeight, alignment: .leading)
+            .padding(.trailing, -extra)
+            .onChange(of: state) { old, new in
+                guard new.tries > old.tries else { return }
+                let back = old.placed.map(\.card).filter { new.slot(of: $0) == nil }
+                guard let first = bank.first(where: { back.contains($0.key) }) else { return }
+                if reduced {
+                    proxy.scrollTo(first.key)
+                } else {
+                    withAnimation(.easeOut(duration: 0.25)) { proxy.scrollTo(first.key) }
+                }
+            }
+        }
+        .frame(width: width, height: cardHeight, alignment: .leading)
+        .accessibilityElement(children: .contain)
+        .accessibilityLabel(Text("lesson.arrange.a11y.bank", bundle: .main))
+        .accessibilityIdentifier("lesson.arrange.bank")
+    }
+
+    private var gridView: some View {
         let gap = ipadBank == nil ? Tokens.Space.s10 : IPadMetrics.arrangeBankGap
         let item = ipadBank.map { GridItem(.fixed($0.cell.width), spacing: gap) } ?? GridItem(.flexible(), spacing: gap)
         let grid = Array(repeating: item, count: ipadBank.map { max(min($0.columns, bank.count), 1) } ?? columns)
@@ -399,6 +484,9 @@ struct ArrangeBoardView: View {
             .accessibilityHint(hint == .strong ? ChoiceHintLook.accessibilityHint(hint) : Text(verbatim: ""))
             .modifier(PutInActions(actions: putInActions(card.key)))
             .accessibilityIdentifier("lesson.arrange.card.\(card.key)")
+            .modifier(ArrangeFaceProbes(card: card, size: CGSize(width: strip ? ArrangeFit.stripCardWidth : 0, height: cardHeight),
+                                        showsName: !isExplorer, landscape: false, mode: mode,
+                                        identifier: "lesson.arrange.card.\(card.key)", measuresWidth: !strip))
         }
     }
 
@@ -457,41 +545,251 @@ struct ArrangeBoardView: View {
 
 /// A card's face: its picture, and (Discoverer) its name under it, one language (A2: English in
 /// "Cả hai").
+///
+/// SK-116 S3 (designer 04/12): the name is `SortStepMetrics.cardName` (Bold 13 / 1.22), at most
+/// three lines, broken at words; `minimumScaleFactor 0.85` is only slack for Dynamic Type (the
+/// fixed box grows to × 1.12): at the default size a name within the rules prints whole at 1.0.
+/// Portrait face (bank; `row`, `axis`, `cycle` places): padding 5, picture on top, name under
+/// it, gap 3; the picture takes the height the name leaves, never under 40. Landscape face
+/// (`stack` places on iPhone): a square picture at the left, side min(height − 10, 56), gap 6,
+/// the name at the right, leading, centred vertically: the picture always shows whole.
 struct ArrangeCardFace: View {
     let card: ArrangeCard
     let size: CGSize
     let showsName: Bool
     let mode: LanguageMode
     let fill: Color?
+    var landscape = false
 
-    static let nameLines = 3
+    nonisolated static let nameLines = 3
+    nonisolated static let padding: CGFloat = 5
+    nonisolated static let landscapeGap: CGFloat = 6
+    nonisolated static let landscapePictureMost: CGFloat = 56
+    nonisolated static let leastPicture: CGFloat = 40
+
+    /// The landscape face's picture side.
+    nonisolated static func landscapePicture(height: CGFloat) -> CGFloat {
+        max(0, min(height - 2 * padding, landscapePictureMost))
+    }
+
+    /// The width the name has on a face of `size`.
+    nonisolated static func nameWidth(size: CGSize, landscape: Bool) -> CGFloat {
+        let inner = size.width - 2 * padding
+        guard landscape else { return max(inner, 0) }
+        return max(inner - landscapePicture(height: size.height) - landscapeGap, 0)
+    }
 
     var body: some View {
-        let nameRoom: CGFloat = showsName ? 34 : 0
-        let picture = max(0, min(size.width, size.height - nameRoom) - 10)
-        // SK-101 nợ: a long name ("Light packed in a small patch") was cut at two lines. The name
-        // now takes up to three lines first (layout priority) and the picture gives up the height,
-        // so the card keeps its size and no word is cut.
-        VStack(spacing: 3) {
-            ContentPicture(image: card.image, color: nil, size: picture, box: .fillWidth)
-                .frame(minHeight: 0, maxHeight: picture)
-                .clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
-            if showsName {
-                Text(verbatim: mode.sentence(card.label))
-                    .typography(SortStepMetrics.cardName, fixedBox: true)
-                    .foregroundStyle(Tokens.Role.textPrimary)
-                    .multilineTextAlignment(.center)
-                    .lineLimit(Self.nameLines)
-                    .minimumScaleFactor(PlayLayout.minimumScale)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .frame(maxWidth: .infinity)
-                    .layoutPriority(1)
+        if landscape {
+            let side = Self.landscapePicture(height: size.height)
+            HStack(spacing: Self.landscapeGap) {
+                ContentPicture(image: card.image, color: nil, size: side, box: .fillWidth)
+                    .frame(width: side, height: side)
+                    .clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
+                if showsName {
+                    name
+                        .multilineTextAlignment(.leading)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                }
             }
+            .padding(Self.padding)
+            .frame(width: size.width, height: size.height)
+        } else {
+            let nameRoom: CGFloat = showsName ? 34 : 0
+            let picture = max(0, min(size.width, size.height - nameRoom) - 2 * Self.padding)
+            // SK-101 nợ: a long name ("Light packed in a small patch") was cut at two lines. The
+            // name takes up to three lines first (layout priority) and the picture gives up the
+            // height, so the card keeps its size and no word is cut.
+            VStack(spacing: 3) {
+                ContentPicture(image: card.image, color: nil, size: picture, box: .fillWidth)
+                    .frame(minHeight: min(Self.leastPicture, picture), maxHeight: picture)
+                    .clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
+                if showsName {
+                    name
+                        .multilineTextAlignment(.center)
+                        .frame(maxWidth: .infinity)
+                        .layoutPriority(1)
+                }
+            }
+            .padding(Self.padding)
+            .frame(width: size.width, height: size.height)
         }
-        .padding(5)
-        .frame(width: size.width, height: size.height)
+    }
+
+    private var name: some View {
+        Text(verbatim: mode.sentence(card.label))
+            .typography(SortStepMetrics.cardName, fixedBox: true)
+            .foregroundStyle(Tokens.Role.textPrimary)
+            .lineLimit(Self.nameLines)
+            .minimumScaleFactor(PlayLayout.minimumScale)
+            .fixedSize(horizontal: false, vertical: true)
     }
 }
+
+/// SK-116 S9: the debug probes of a card face (`-SKPlayProbe YES`, debug builds only); nothing
+/// in release. A face sits inside a button, whose children are not in the accessibility tree, so
+/// the probes are small invisible elements beside it:
+///
+/// - `<id>.name`: value `whole|cut;shown=<h>;needs=<h>;width=<w>;word=fits|breaks`: the name at
+///   1.0 (no shrink) in three lines against the whole name, in the face's name column; `word`
+///   tells whether the longest word fits one line (else it breaks inside the word).
+/// - `<id>.picture` (landscape faces): value `ok|short;side=<s>;least=<l>`, the picture's side
+///   against 0.6 × (height − 10) (criterion 3: ≥ 60 % of the picture shows).
+struct ArrangeFaceProbes: ViewModifier {
+    let card: ArrangeCard
+    let size: CGSize
+    let showsName: Bool
+    let landscape: Bool
+    let mode: LanguageMode
+    let identifier: String
+    /// The face's width is its own (a grid cell): measured, not given.
+    var measuresWidth = false
+
+    func body(content: Content) -> some View {
+        #if DEBUG
+        if PlayProbe.isOn, showsName {
+            if measuresWidth {
+                content.overlay {
+                    GeometryReader { proxy in
+                        probes(width: ArrangeCardFace.nameWidth(size: proxy.size, landscape: landscape), height: proxy.size.height)
+                    }
+                }
+            } else {
+                content.overlay { probes(width: ArrangeCardFace.nameWidth(size: size, landscape: landscape), height: size.height) }
+            }
+        } else {
+            content
+        }
+        #else
+        content
+        #endif
+    }
+
+    #if DEBUG
+    private func probes(width: CGFloat, height: CGFloat) -> some View {
+        ZStack(alignment: .topLeading) {
+            ArrangeNameProbe(text: mode.sentence(card.label), width: width, identifier: "\(identifier).name")
+            if landscape {
+                let side = ArrangeCardFace.landscapePicture(height: height)
+                let least = 0.6 * (height - 2 * ArrangeCardFace.padding)
+                ProbeMarker(identifier: "\(identifier).picture",
+                            value: "\(side + 0.5 >= least ? "ok" : "short");side=\(Int(side.rounded()));least=\(Int(least.rounded(.up)))")
+            }
+        }
+        .allowsHitTesting(false)
+    }
+    #endif
+}
+
+#if DEBUG
+/// An invisible element for a UI test: its value says what the eye cannot measure.
+struct ProbeMarker: View {
+    let identifier: String
+    let value: String
+
+    var body: some View {
+        Text(verbatim: " ")
+            .font(.system(size: 1))
+            .frame(width: 1, height: 1)
+            .opacity(0.01)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(Text(verbatim: "probe"))
+            .accessibilityValue(Text(verbatim: value))
+            .accessibilityIdentifier(identifier)
+            .allowsHitTesting(false)
+    }
+}
+
+/// SK-116 S9: a card's name measured in `width`: three lines against the whole name, at 1.0 and
+/// at the shrink the face allows (`PlayLayout.minimumScale`, 0.85). The text at 0.85 in `width`
+/// wraps as the text at 1.0 in `width / 0.85`, so both are measured at 1.0 (pm 05/12, tester
+/// vòng 1: the sweep's criterion is `fit85`, what the child sees).
+///
+/// Every measuring text is `hidden()` (laid out, never drawn) inside a 1 × 1 clipped box, so
+/// nothing shows on the face (tester 05/12 lỗi 4: the longest word drew over the name).
+struct ArrangeNameProbe: View {
+    let text: String
+    let width: CGFloat
+    let identifier: String
+    @State private var shown: CGFloat?
+    @State private var needs: CGFloat?
+    @State private var needsWide: CGFloat?
+    @State private var shownWide: CGFloat?
+    @State private var longestWord: CGFloat?
+
+    private static var scale: CGFloat { PlayLayout.minimumScale }
+
+    /// The longest word, split as `content-cli validate` does (`labelWords`): at spaces and after
+    /// a hyphen ("Brush-turkey" → "Brush-", "turkey"), tester 05/12 góp ý 1.
+    static func longestWord(_ text: String) -> String {
+        var words: [String] = []
+        for spaced in text.split(whereSeparator: { $0.isWhitespace }) {
+            var current = ""
+            for character in spaced {
+                current.append(character)
+                if character == "-" || character == "\u{2010}" || character == "\u{2011}" {
+                    words.append(current)
+                    current = ""
+                }
+            }
+            if !current.isEmpty { words.append(current) }
+        }
+        return words.max { $0.count < $1.count } ?? text
+    }
+
+    var body: some View {
+        ZStack(alignment: .topLeading) {
+            Group {
+                measured(lines: ArrangeCardFace.nameLines, width: width) { shown = $0 }
+                measured(lines: nil, width: width) { needs = $0 }
+                measured(lines: ArrangeCardFace.nameLines, width: width / Self.scale) { shownWide = $0 }
+                measured(lines: nil, width: width / Self.scale) { needsWide = $0 }
+                Text(verbatim: Self.longestWord(text))
+                    .typography(SortStepMetrics.cardName, fixedBox: true)
+                    .fixedSize()
+                    .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { longestWord = $0 }
+            }
+            .hidden()
+            .accessibilityHidden(true)
+            if let shown, let needs, let shownWide, let needsWide {
+                ProbeMarker(identifier: identifier, value: Self.value(shown: shown, needs: needs, shownWide: shownWide,
+                                                                     needsWide: needsWide, word: longestWord ?? 0, width: width))
+            }
+        }
+        .hiddenMeasures()
+        .allowsHitTesting(false)
+    }
+
+    /// `whole|cut;fit85=whole|cut;shown=…;needs=…;width=…;word=fits|breaks;word85=fits|breaks`
+    /// (the first token stays the 1.0 result, as SK-116 vòng 1 read it).
+    static func value(shown: CGFloat, needs: CGFloat, shownWide: CGFloat, needsWide: CGFloat, word: CGFloat, width: CGFloat) -> String {
+        let whole = needs <= shown + 1
+        let whole85 = whole || needsWide <= shownWide + 1
+        let fits = word <= width + 0.5
+        let fits85 = word * scale <= width + 0.5
+        return "\(whole ? "whole" : "cut");fit85=\(whole85 ? "whole" : "cut");shown=\(Int(shown.rounded()));needs=\(Int(needs.rounded(.up)))"
+            + ";width=\(Int(width.rounded(.down)));word=\(fits ? "fits" : "breaks");word85=\(fits85 ? "fits" : "breaks")"
+    }
+
+    private func measured(lines: Int?, width: CGFloat, action: @escaping (CGFloat) -> Void) -> some View {
+        Text(verbatim: text)
+            .typography(SortStepMetrics.cardName, fixedBox: true)
+            .multilineTextAlignment(.center)
+            .lineLimit(lines)
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(width: width)
+            .onGeometryChange(for: CGFloat.self, of: { $0.size.height }, action: action)
+    }
+}
+
+private extension View {
+    /// The measuring texts draw nothing, take no room in the face and are clipped to 1 × 1.
+    func hiddenMeasures() -> some View {
+        frame(width: 1, height: 1, alignment: .topLeading)
+            .clipped()
+    }
+}
+#endif
 
 /// A word on a paper tag (a tier's name, a named arrow, the axis's ends): EN Phudu and, in
 /// "Cả hai", VI under it.

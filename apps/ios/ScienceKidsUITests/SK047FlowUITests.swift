@@ -822,6 +822,21 @@ struct Pack {
             .sorted { $0.number < $1.number }
     }
 
+    /// SK-116: every lesson the app shows whose Chơi is an `arrange_board`, with its age group,
+    /// topic and number, in syllabus order (age group, topic, lesson).
+    func arrangeLessons() -> [(group: String, topic: String, number: Int, lesson: Lesson)] {
+        let order = ["explorer", "discoverer", "scientist"]
+        var found: [(group: String, topic: String, number: Int, lesson: Lesson)] = []
+        for group in order {
+            for topic in groups[group] ?? [] {
+                for (number, lesson) in lessons(ofTopic: topic.key) where (lesson.raw["play"] as? [String: Any])?["type"] as? String == "arrange_board" {
+                    found.append((group, topic.key, number, lesson))
+                }
+            }
+        }
+        return found
+    }
+
     func topicKey(of lesson: Lesson) throws -> String {
         guard let place = places[lesson.id] else {
             throw NSError(domain: "Pack", code: 3, userInfo: [NSLocalizedDescriptionKey: "lesson \(lesson.slug) is in no topic of syllabus.json"])
@@ -836,7 +851,7 @@ struct Pack {
         return place.number
     }
 
-    private static func repoRoot(from file: String) throws -> URL {
+    static func repoRoot(from file: String = #filePath) throws -> URL {
         var dir = URL(fileURLWithPath: file).deletingLastPathComponent()
         while dir.path != "/" {
             if FileManager.default.fileExists(atPath: dir.appendingPathComponent("content/syllabus.json").path) { return dir }

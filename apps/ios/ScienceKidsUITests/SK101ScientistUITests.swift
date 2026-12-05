@@ -210,6 +210,7 @@ final class SK101ScientistUITests: XCTestCase {
         for (card, slot) in lesson.arrangeAnswers {
             let target = app.buttons["lesson.arrange.card.\(card)"].firstMatch
             XCTAssertTrue(target.waitForExistence(timeout: 5), "card \(card); \(A2Lesson.screenNow(app))")
+            PackPlay.showCard(app, card)
             A2Lesson.tap(app, "lesson.arrange.card.\(card)")
             usleep(300_000)
             // An empty place is a button (the tester's tree of vòng 2); scrolled up when the bank

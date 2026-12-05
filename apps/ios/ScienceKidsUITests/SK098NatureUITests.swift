@@ -85,6 +85,10 @@ final class SK098NatureUITests: XCTestCase {
     private func expectWhole(_ element: XCUIElement, contains text: String, in app: XCUIApplication, name: String,
                              file: StaticString = #filePath, line: UInt = #line) {
         XCTAssertTrue(element.waitForExistence(timeout: 10), "\(name): no element; \(A2Lesson.screenNow(app))", file: file, line: line)
+        // SK-116 S6: a card of the strip may sit off screen until swiped in.
+        if element.identifier.hasPrefix("lesson.arrange.card.") {
+            PackPlay.showCard(app, String(element.identifier.dropFirst("lesson.arrange.card.".count)))
+        }
         let frame = element.frame
         let window = app.windows.firstMatch.frame
         XCTAssertTrue(element.label.contains(text), "\(name): label '\(element.label)' lacks '\(text)'", file: file, line: line)

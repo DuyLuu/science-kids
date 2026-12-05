@@ -164,6 +164,7 @@ final class SK080ArrangeUITests: XCTestCase {
     private func put(_ app: XCUIApplication, _ cardKey: String, _ slotKey: String) {
         let target = card(app, cardKey)
         XCTAssertTrue(target.waitForExistence(timeout: 5), "card \(cardKey); \(A2Lesson.screenNow(app))")
+        PackPlay.showCard(app, cardKey)
         target.tap()
         usleep(300_000)
         slot(app, slotKey).tap()

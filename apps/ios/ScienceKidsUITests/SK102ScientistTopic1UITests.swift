@@ -177,11 +177,56 @@ enum PackPlay {
     }
 
     /// A card, then its place (a place hidden under the bank or the check is scrolled up by `tap`).
+    /// SK-116: a card off screen in the strip of 5–6 cards is scrolled to first.
     static func put(_ app: XCUIApplication, card: String, slot: String, file: StaticString = #filePath, line: UInt = #line) {
+        showCard(app, card, file: file, line: line)
         A2Lesson.tap(app, "lesson.arrange.card.\(card)", file: file, line: line)
         usleep(300_000)
         A2Lesson.tap(app, "lesson.arrange.slot.\(slot)", timeout: 3, file: file, line: line)
         usleep(300_000)
+    }
+
+    /// SK-116 S6: the Discoverer bank of 5–6 cards is a strip that scrolls sideways; a card off
+    /// screen is dragged into view (no-op for the grid bank and for a card on screen).
+    ///
+    /// Tester 05/12 lỗi 1: `isHittable` throws ("Activation point invalid") on a card the strip
+    /// has not scrolled to, so only frames are read: the card is in view when its frame lies
+    /// inside the window. The drag runs on the strip's part inside the window (a coordinate
+    /// press-and-drag, not `swipeLeft` on an element that may sit past the edge). Out of drags →
+    /// `XCTFail` with the frames (tester góp ý 4).
+    static func showCard(_ app: XCUIApplication, _ key: String, file: StaticString = #filePath, line: UInt = #line) {
+        let card = app.buttons["lesson.arrange.card.\(key)"].firstMatch
+        let strip = A2Lesson.element(app, "lesson.arrange.bank")
+        guard card.waitForExistence(timeout: 5), strip.exists else { return }
+        let window = app.windows.firstMatch.frame
+        let view = window.insetBy(dx: 2, dy: 2)
+        func inView(_ frame: CGRect) -> Bool { !frame.isEmpty && view.contains(frame) }
+        let origin = app.coordinate(withNormalizedOffset: .zero)
+        let most = 8
+        var drags = 0
+        while !inView(card.frame) {
+            guard drags < most else {
+                XCTFail("card \(key) not in view after \(most) drags: card \(card.frame), strip \(strip.frame), window \(window); "
+                        + A2Lesson.screenNow(app), file: file, line: line)
+                return
+            }
+            drags += 1
+            let band = strip.frame.intersection(view)
+            // The strip below the screen (or under the check): scroll the page up first.
+            if band.isNull || band.height < 40 || strip.frame.maxY > view.maxY {
+                app.swipeUp(velocity: .slow)
+                continue
+            }
+            let frame = card.frame
+            let y = band.midY
+            let left = band.minX + band.width * 0.2
+            let right = band.minX + band.width * 0.8
+            // A card past the right edge (or with no frame yet): drag right → left; else left → right.
+            let toLeft = frame.isEmpty || frame.midX > view.midX
+            let start = origin.withOffset(CGVector(dx: toLeft ? right : left, dy: y))
+            let end = origin.withOffset(CGVector(dx: toLeft ? left : right, dy: y))
+            start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .slow, thenHoldForDuration: 0.1)
+        }
     }
 
     /// Home → the age group's chip → the topic's stop on the map (scrolled to; never "Coming

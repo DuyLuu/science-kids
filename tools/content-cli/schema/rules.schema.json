@@ -186,6 +186,25 @@
           "description": "SK-079: [min, max] số thẻ của sort_into_groups ở nhóm này; ngoài khoảng là lỗi sort_count. Content schema đặt giới hạn chung cho mọi nhóm (block.schema.json SortIntoGroups.items, 4–8 từ SK-079; phải rộng bằng khoảng rộng nhất ở đây). Thiếu khoá thì chỉ theo content schema. Explorer [4, 6] (SK-071), Discoverer [4, 8] (SK-079)",
           "$ref": "#/$defs/Range"
         },
+        "arrange_label_max_chars": {
+          "description": "SK-116 (designer spec S2, 04/12): số ký tự tối đa tên thẻ (card.label) của arrange_board ở Chơi và Quiz, EN và VI riêng (ký tự Unicode sau NFC, kể cả dấu cách, dấu câu; mọi bố cục, 3–6 thẻ, kể cả thẻ ô mốc). Vượt thì cảnh báo arrange_label_long (pm đổi thành lỗi khi danh sách S10 về 0). Thiếu khoá = không kiểm (Explorer: thẻ không in tên). Discoverer, Scientist { en: 22, vi: 21 }",
+          "type": "object",
+          "required": ["en", "vi"],
+          "additionalProperties": false,
+          "properties": { "en": { "type": "integer", "minimum": 1 }, "vi": { "type": "integer", "minimum": 1 } }
+        },
+        "arrange_label_max_word_chars_en": {
+          "description": "SK-116: số ký tự tối đa một từ EN của tên thẻ arrange_board (tách theo dấu cách và sau gạch nối; dấu câu dính từ tính vào từ). Vượt thì cảnh báo arrange_word_long (từ gãy giữa chừng trên mặt thẻ). Thiếu khoá = không kiểm. Discoverer, Scientist 10",
+          "type": "integer",
+          "minimum": 1
+        },
+        "play_message_max_chars": {
+          "description": "SK-116 (spec S2, S7): số ký tự tối đa mỗi câu linh vật nói ở màn Chơi (mọi messages.* và feedback của thẻ), EN và VI riêng. Vượt thì cảnh báo play_message_long. Thiếu khoá = không kiểm. Discoverer, Scientist { en: 78, vi: 100 }; Explorer { en: 66, vi: 80 }",
+          "type": "object",
+          "required": ["en", "vi"],
+          "additionalProperties": false,
+          "properties": { "en": { "type": "integer", "minimum": 1 }, "vi": { "type": "integer", "minimum": 1 } }
+        },
         "alt_max_words_en": {
           "description": "SK-069 mục 3: số từ tối đa của alt.en mọi hình (từ có gạch nối tính hai); vượt thì cảnh báo alt_words_en. Thiếu khoá = 10 (content-cli ALT_MAX_WORDS_EN)",
           "type": "integer",
