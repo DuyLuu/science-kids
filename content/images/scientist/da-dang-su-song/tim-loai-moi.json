@@ -1,0 +1,364 @@
+{
+  "note": "SK-107 Scientist #8 bài 8. Designer 2 chọn 05/12/2026. Ảnh thật chỉ CC0, Public domain, CC BY, đã mở trang gốc; còn lại là hình giấy cắt style E.",
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p4",
+      "lesson": "da-dang-su-song/khoa-phan-loai"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p5",
+      "lesson": "da-dang-su-song/vi-sinh-vat"
+    },
+    "w3": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.w3.jpg",
+        "method": "drawn"
+      },
+      "title": "Cows, goats and birds together on a meadow",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w3.w3_bat": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.w3.w3_bat.jpg",
+        "method": "drawn"
+      },
+      "title": "A furry brown bat hanging upside down",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w3.w3_penguin": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.w3.w3_penguin.jpg",
+        "method": "drawn"
+      },
+      "title": "A penguin standing on ice",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w3.w3_shark": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.w3.w3_shark.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey shark swimming with its mouth closed",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w3.w3_frog": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.w3.w3_frog.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown frog sitting at a pond's edge",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_98_Mist_in_a_Rainforest_Valley.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/CSIRO_ScienceImage_98_Mist_in_a_Rainforest_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 98 Mist in a Rainforest Valley",
+      "author": "division, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 3.0. Thung lũng rừng mưa phủ sương, CSIRO."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A saola, a giant muntjac and a tiny frog",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A museum drawer with rows of similar beetles",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiger and a lion standing side by side",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Six groups shrinking down to just one tiger",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_compare": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.learn.read.read_think_compare.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue beetle beside a row of similar beetles",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_name": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.learn.read.read_think_name.jpg",
+        "method": "drawn"
+      },
+      "title": "The blue beetle alone beside a blank card",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_colour": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.learn.read.read_think_colour.jpg",
+        "method": "drawn"
+      },
+      "title": "The blue beetle with its bright blue back",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_mammals": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.arrange.arrange_mammals.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat, a monkey, a cow and a small saola",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_saola": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.arrange.arrange_saola.jpg",
+        "method": "drawn"
+      },
+      "title": "One saola standing alone",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_living": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.arrange.arrange_living.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree, a mushroom, microbes, a fish, a bird, a saola",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_cattle": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.arrange.arrange_cattle.jpg",
+        "method": "drawn"
+      },
+      "title": "A cow, a goat, an antelope and a small saola",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_animals": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.arrange.arrange_animals.jpg",
+        "method": "drawn"
+      },
+      "title": "A fish, a bee, a bird, a frog and a small saola",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_vertebrates": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.arrange.arrange_vertebrates.jpg",
+        "method": "drawn"
+      },
+      "title": "A fish, a bird, a frog and a small saola",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_specimen": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q2.q2_specimen.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny frog resting in a small wooden box",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_fossil": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q2.q2_fossil.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey stone with a spiral shell print",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_habitat": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q2.q2_habitat.jpg",
+        "method": "drawn"
+      },
+      "title": "A damp forest corner with moss and a puddle",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_predator": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q2.q2_predator.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown owl perched on a branch",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q3.q3_spot": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q3.q3_spot.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue beetle on a leaf in a forest",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3.q3_collect": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q3.q3_collect.jpg",
+        "method": "drawn"
+      },
+      "title": "The blue beetle in a small clear box",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3.q3_compare": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q3.q3_compare.jpg",
+        "method": "drawn"
+      },
+      "title": "The blue beetle beside a drawer of similar beetles",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3.q3_check": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q3.q3_check.jpg",
+        "method": "drawn"
+      },
+      "title": "Three magnifying glasses looking at the blue beetle",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3.q3_name": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q3.q3_name.jpg",
+        "method": "drawn"
+      },
+      "title": "The blue beetle beside a card with two blank parts",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q4.q4_genus": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q4.q4_genus.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiger and a lion together on one patch",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_place": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q4.q4_place.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiger in a forest, a lion on grassland",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_day": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q4.q4_day.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiger and a lion under one sun",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_species": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q4.q4_species.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiger and a lion with matching reflections",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny pale eight-legged animal on a cave wall",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_arachnids": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q5.q5_arachnids.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown spider and a small scorpion on a rock",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_insects": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q5.q5_insects.jpg",
+        "method": "drawn"
+      },
+      "title": "A beetle and a bee on a rock",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_crustaceans": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q5.q5_crustaceans.jpg",
+        "method": "drawn"
+      },
+      "title": "A red-brown crab on a rock",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_mammals": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/tim-loai-moi.q5.q5_mammals.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown bat hanging from a rock ceiling",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai8.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pieris_rapae_(White_butterfly).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pieris_rapae_%28White_butterfly%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pieris rapae (White butterfly)",
+      "author": "Sara De Carli",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 4.0. Bướm trắng đậu trên hoa; không crop."
+    },
+    "open_response.open": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.relative": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.specimen": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.scientific_name": {
+      "same_as": "q3.q3_name"
+    },
+    "vocab.genus": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.olinguito": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bassaricyon_neblina_1054582.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Bassaricyon_neblina_1054582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bassaricyon neblina 1054582",
+      "author": "Roland Kays",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6665,
+        "height": 1
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC0 1.0. Olinguito trên cành; crop vuông."
+    }
+  }
+}

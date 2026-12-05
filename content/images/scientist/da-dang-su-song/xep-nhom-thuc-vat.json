@@ -1,0 +1,387 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "w1.w1_flower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Hibiscus_Plants_and_flowers.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Red_Hibiscus_Plants_and_flowers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A red hibiscus flower among green leaves",
+      "author": "Maina Tudu",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC0 1.0."
+    },
+    "w1.w1_root": {
+      "source": "Openverse/Flickr",
+      "source_url": "https://www.flickr.com/photos/94837166@N00/4945357350",
+      "file_url": "https://live.staticflickr.com/4127/4945357350_82e02f6d39_b.jpg",
+      "title": "9: Uprooted plant ready to be plated",
+      "author": "fra-NCIS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "openverse_id": "f7ad7577-8b72-492a-b1a4-0b44fd16ea00",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC BY 2.0."
+    },
+    "w1.w1_stem": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young_seedling_of_tomato_emerging_from_soil_-_India.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Young_seedling_of_tomato_emerging_from_soil_-_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Young seedling of tomato emerging from soil - India",
+      "author": "Ksheera Piraati",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC BY 4.0."
+    },
+    "w1.w1_leaf": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leaf_1_web.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Leaf_1_web.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Leaf 1 web",
+      "author": "Jon Sullivan",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Leaf_1_web.jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cushion_of_yellow-green_moss_on_a_rock,_Beacon_Rock_State_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cushion_of_yellow-green_moss_on_a_rock%2C_Beacon_Rock_State_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A cushion of green moss on a rock",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh SK-095 (bài Rễ hút nước, Discoverer), chép nguyên credit, CC0 1.0."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_Field_(7848091146).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Sunflower_Field_%287848091146%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunflower Field (7848091146)",
+      "author": "Audrey from Central Pennsylvania, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pine_cones_on_a_branch,_Quebec_City.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pine_cones_on_a_branch%2C_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pine cones on a branch, Quebec City",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-180723-0261-Sphaeropteris_cooperi-frond_underside_with_sori-Kipahulu_Forest_Reserve-Maui_(44654950642).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Starr-180723-0261-Sphaeropteris_cooperi-frond_underside_with_sori-Kipahulu_Forest_Reserve-Maui_%2844654950642%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr-180723-0261-Sphaeropteris cooperi-frond underside with sori-Kipahulu Forest Reserve-Maui (44654950642)",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 3.0 us."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Natural_Bridge_State_Park_(30337339174).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Natural_Bridge_State_Park_%2830337339174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Natural Bridge State Park (30337339174)",
+      "author": "vastateparksstaff",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p5": {
+      "source": "Openverse/Flickr",
+      "source_url": "https://www.flickr.com/photos/14922165@N00/9499807178",
+      "file_url": "https://live.staticflickr.com/3769/9499807178_a41b77e816_b.jpg",
+      "title": "Close-Knit (1)",
+      "author": "Nicholas_T",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "openverse_id": "cb1ee05f-9073-4f51-87ba-a2b5dd7b8032",
+      "note": "SK-107 (designer 2, 05/12): thay tranh Levitan (lỗi tester 1). Ảnh chụp rừng thông trắng (Pinus strobus), dương xỉ dày dưới gốc, thảm lá thông; đã mở trang Flickr, CC BY 2.0; phóng 4 góc: không chữ, không chữ ký, không watermark, không người."
+    },
+    "learn.read.read_think_spores": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-thuc-vat.learn.read.read_think_spores.jpg",
+        "method": "drawn"
+      },
+      "title": "A fern leaf with brown dots underneath",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai4.mjs"
+    },
+    "learn.read.read_think_roots": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-thuc-vat.learn.read.read_think_roots.jpg",
+        "method": "drawn"
+      },
+      "title": "A fern with a small shoot from its roots",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai4.mjs"
+    },
+    "learn.read.read_think_cannot": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-thuc-vat.learn.read.read_think_cannot.jpg",
+        "method": "drawn"
+      },
+      "title": "One fern alone on the forest floor",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai4.mjs"
+    },
+    "arrange.arrange_moss": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moss-covered_log,_Seldom_Seen,_2021-01-02,_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Moss-covered_log%2C_Seldom_Seen%2C_2021-01-02%2C_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Moss-covered log, Seldom Seen, 2021-01-02, 02",
+      "author": "Cbaile19",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "arrange.arrange_fern": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Common_bracken_(Pteridium_aquilinum)_frond_among_low_forest-floor_plants,_Big_Dam_Lake_Trail,_Kejimkujik_National_Park,_Nova_Scotia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Common_bracken_%28Pteridium_aquilinum%29_frond_among_low_forest-floor_plants%2C_Big_Dam_Lake_Trail%2C_Kejimkujik_National_Park%2C_Nova_Scotia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Common bracken (Pteridium aquilinum) frond among low forest-floor plants, Big Dam Lake Trail, Kejimkujik National Park, Nova Scotia",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "arrange.arrange_pine": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Galder_Kerzelseweg_Pinus_sylvestris_2025-06-30.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Galder_Kerzelseweg_Pinus_sylvestris_2025-06-30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Galder Kerzelseweg Pinus sylvestris 2025-06-30",
+      "author": "Renée Kools",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "arrange.arrange_sunflower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_head_2015_G3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sunflower_head_2015_G3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunflower head 2015 G3",
+      "author": "George Chernilevsky",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sunflower_head_2015_G3.jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q1.q1_pine": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_branch_cones.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Pinus_ponderosa_branch_cones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pinus ponderosa branch cones",
+      "author": "USDA-NRCS PLANTS Database / Herman, D.E. et al. 1996. North Dakota tree handbook. USDA NRCS ND State Soil Conservation Committee; NDSU Extension and Western Area Power Admin., Bismarck, ND.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_branch_cones.jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "q1.q1_mango": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CSIRO_ScienceImage_2310_Mangoes_on_the_Tree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 2310 Mangoes on the Tree",
+      "author": "Plant Industry, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC BY 3.0."
+    },
+    "q1.q1_fern": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cyatheales_reunion_island.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cyatheales_reunion_island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cyatheales reunion island",
+      "author": "Parchaco",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "q1.q1_rose": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Knock-Out-OriginalIMG_3830_Edit.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Knock-Out-OriginalIMG_3830_Edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Knock-Out-OriginalIMG 3830 Edit",
+      "author": "Hubertl",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "q2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_Saguaro_cactus_plant.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Carnegiea_gigantea_Saguaro_cactus_plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Carnegiea gigantea Saguaro cactus plant",
+      "author": "Gentry George, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_Saguaro_cactus_plant.jpg",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, Public domain."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q3.q3_spores": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sporophyte_(245892221).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Sporophyte_%28245892221%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sporophyte",
+      "author": "Paul Garais",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 3.0."
+    },
+    "q3.q3_cones": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pine_tree_cones_in_torrent_bed.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pine_tree_cones_in_torrent_bed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pine tree cones in torrent bed",
+      "author": "Snorrringman",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "q3.q3_fruits": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_%27Brandywine_Red%27_(tomato),_ripe_fruits_on_the_plant_(SaatPilot).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Solanum_lycopersicum_%27Brandywine_Red%27_%28tomato%29%2C_ripe_fruits_on_the_plant_%28SaatPilot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Solanum lycopersicum 'Brandywine Red' (tomato), ripe fruits on the plant (SaatPilot)",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "q3.q3_petals": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-061109-1478-Bauhinia_x_blakeana-flowers_on_ground-Kokomo_Rd_Haiku-Maui_(24573297100).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Starr-061109-1478-Bauhinia_x_blakeana-flowers_on_ground-Kokomo_Rd_Haiku-Maui_%2824573297100%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr-061109-1478-Bauhinia x blakeana-flowers on ground-Kokomo Rd Haiku-Maui (24573297100)",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q4.q4_fern": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fern_and_lichens_growing_on_rock._(ee9b945b4c7b41798d7c7f4671b8484e).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Fern_and_lichens_growing_on_rock._%28ee9b945b4c7b41798d7c7f4671b8484e%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alpine Lady Fern",
+      "author": "Steve Redman ( MORA )",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Fern_and_lichens_growing_on_rock._(ee9b945b4c7b41798d7c7f4671b8484e).JPG",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "q4.q4_coconut": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corong_Corong_Beach,_Coconut_palm_trees,_El_Nido,_Palawan_Island,_Philippines.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Corong_Corong_Beach%2C_Coconut_palm_trees%2C_El_Nido%2C_Palawan_Island%2C_Philippines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Corong Corong Beach, Coconut palm trees, El Nido, Palawan Island, Philippines",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "q4.q4_rice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3439_Rice_panicle.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/CSIRO_ScienceImage_3439_Rice_panicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 3439 Rice panicle",
+      "author": "Carl Davies, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 3.0."
+    },
+    "q4.q4_bamboo": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bamboo_grove_-_Eish%C5%8D-ji_-_Kamakura,_Kanagawa,_Japan_-_DSC08169.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Bamboo_grove_-_Eish%C5%8D-ji_-_Kamakura%2C_Kanagawa%2C_Japan_-_DSC08169.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bamboo grove - Eishō-ji - Kamakura, Kanagawa, Japan - DSC08169",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "q5": {
+      "same_as": "learn.read.read_think_spores"
+    },
+    "q5.q5_spores": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-thuc-vat.q5.q5_spores.jpg",
+        "method": "drawn"
+      },
+      "title": "A fern leaf turned up to show brown dots",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai4.mjs"
+    },
+    "q5.q5_today": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-thuc-vat.q5.q5_today.jpg",
+        "method": "drawn"
+      },
+      "title": "A plant with only green leaves",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai4.mjs"
+    },
+    "q5.q5_shade": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-thuc-vat.q5.q5_shade.jpg",
+        "method": "drawn"
+      },
+      "title": "A plant in the shade of a big tree",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai4.mjs"
+    },
+    "q5.q5_green": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-thuc-vat.q5.q5_green.jpg",
+        "method": "drawn"
+      },
+      "title": "A plant with one big green leaf",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai4.mjs"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lady_Fern_Fiddleheads.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Lady_Fern_Fiddleheads.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lady Fern Fiddleheads",
+      "author": "WindBorneListener",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-thuc-vat.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A shady, mossy stream beside dry, sunny ground",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai4.mjs"
+    },
+    "vocab.non_flowering": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.cone": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.spore": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.frond": {
+      "same_as": "q4.q4_fern"
+    },
+    "reward.bristlecone_pine": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gnarly_Bristlecone_Pine.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Gnarly_Bristlecone_Pine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gnarly Bristlecone Pine",
+      "author": "Rick Goldwaser from Flagstaff, AZ, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    }
+  }
+}

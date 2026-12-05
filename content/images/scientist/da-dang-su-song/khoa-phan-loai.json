@@ -1,0 +1,463 @@
+{
+  "note": "SK-107 Scientist #8 bài 7. Designer 2 chọn 05/12/2026. Ảnh thật chỉ CC0, Public domain, CC BY, đã mở trang gốc; còn lại là hình giấy cắt style E.",
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snake_skeleton.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Snake_skeleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Snake skeleton",
+      "author": "dbking",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Bộ xương rắn; không crop (lệch khung 1,34 trong giới hạn)."
+    },
+    "w2": {
+      "same_as": "arrange.arrange_decompose",
+      "lesson": "da-dang-su-song/xep-nhom-vi-sinh-vat"
+    },
+    "w2.w2_fungi": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.w2.w2_fungi.jpg",
+        "method": "drawn"
+      },
+      "title": "Two brown mushrooms growing on a log",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w2.w2_plants": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.w2.w2_plants.jpg",
+        "method": "drawn"
+      },
+      "title": "A young green plant growing from the soil",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w2.w2_algae": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.w2.w2_algae.jpg",
+        "method": "drawn"
+      },
+      "title": "Round green algae and a golden alga",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w2.w2_animals": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.w2.w2_animals.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown rabbit hopping on grass",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w3": {
+      "same_as": "learn.read.read_p3"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Violet_Ground_Beetle_-_Carabus_violaceus_(41034078941).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Violet_Ground_Beetle_-_Carabus_violaceus_%2841034078941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Violet Ground Beetle - Carabus violaceus (41034078941)",
+      "author": "Ben Sale from Stevenage, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.792
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Bọ cánh cứng tím trên nền đất."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A group of four animals splitting into two pairs",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zelen_pajek_-_Green_spider_on_green_(6246845243).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Zelen_pajek_-_Green_spider_on_green_%286246845243%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Zelen pajek - Green spider on green (6246845243)",
+      "author": "Gorupka from Tomaj, Slovenia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.066,
+        "width": 1,
+        "height": 0.867
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Nhện xanh trên lá xanh."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Three frogs of one kind: small, big green, big grey",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Four leaves sorted into pairs in two different ways",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_easy": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.learn.read.read_think_easy.jpg",
+        "method": "drawn"
+      },
+      "title": "A bright green frog on a lily pad",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_varies": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.learn.read.read_think_varies.jpg",
+        "method": "drawn"
+      },
+      "title": "Two frogs of one kind, one green, one grey",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_big": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.learn.read.read_think_big.jpg",
+        "method": "drawn"
+      },
+      "title": "One very big green frog filling a lily pad",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_frog": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.arrange.arrange_frog.jpg",
+        "method": "drawn"
+      },
+      "title": "A green frog in mid-hop",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_fern": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.arrange.arrange_fern.jpg",
+        "method": "drawn"
+      },
+      "title": "A green fern with feathery leaves",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_spider": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.arrange.arrange_spider.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown spider standing on its eight legs",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_mushroom": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.arrange.arrange_mushroom.jpg",
+        "method": "drawn"
+      },
+      "title": "Brown mushrooms growing on a log",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_bacterium": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.arrange.arrange_bacterium.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny rod-shaped bacteria in a bright circle",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Five paper layers stacked from top to bottom",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_pred_flat": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.experiment.exp.exp_pred_flat.jpg",
+        "method": "drawn"
+      },
+      "title": "A flat seed beside a plump, round bean",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_pred_pretty": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.experiment.exp.exp_pred_pretty.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped sunflower seed with a little sparkle",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_pred_dark": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.experiment.exp.exp_pred_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "Two beans of one shape in two close browns",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A plate with four small piles of different seeds",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "Four different seeds set out on white paper",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "The seeds moved into two pairs beside a pencil",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "Four seeds now each in their own spot",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "One seed hidden under a small paper cup",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "experiment.exp.exp_obs_flat": {
+      "same_as": "experiment.exp.exp_pred_flat"
+    },
+    "experiment.exp.exp_obs_pretty": {
+      "same_as": "experiment.exp.exp_pred_pretty"
+    },
+    "experiment.exp.exp_obs_dark": {
+      "same_as": "experiment.exp.exp_pred_dark"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q2.q2_list": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q2.q2_list.jpg",
+        "method": "drawn"
+      },
+      "title": "A bee, a butterfly, a spider and a worm together",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_feature": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q2.q2_feature.jpg",
+        "method": "drawn"
+      },
+      "title": "The same four animals, the wings standing out",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_question": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q2.q2_question.jpg",
+        "method": "drawn"
+      },
+      "title": "The animals splitting into two pairs on two branches",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_repeat": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q2.q2_repeat.jpg",
+        "method": "drawn"
+      },
+      "title": "Each pair branching again into smaller parts",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_done": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q2.q2_done.jpg",
+        "method": "drawn"
+      },
+      "title": "Four animals, each alone at a branch end",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q3.q3_identify": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q3.q3_identify.jpg",
+        "method": "drawn"
+      },
+      "title": "A beetle on a log and a key ending at it",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3.q3_decompose": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q3.q3_decompose.jpg",
+        "method": "drawn"
+      },
+      "title": "A crumbling brown leaf with white mould threads",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3.q3_pollinate": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q3.q3_pollinate.jpg",
+        "method": "drawn"
+      },
+      "title": "A bee with pollen on its legs on a flower",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3.q3_hibernate": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q3.q3_hibernate.jpg",
+        "method": "drawn"
+      },
+      "title": "A hedgehog curled up asleep in dry leaves",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A frog and a lizard sitting on one rock",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_scales": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q4.q4_scales.jpg",
+        "method": "drawn"
+      },
+      "title": "A frog and a lizard, the lizard's scales standing out",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_backbone": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q4.q4_backbone.jpg",
+        "method": "drawn"
+      },
+      "title": "A frog and a lizard, each with a pale stripe for a spine",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_legs": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q4.q4_legs.jpg",
+        "method": "drawn"
+      },
+      "title": "A frog and a lizard, their four legs standing out",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_green": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q4.q4_green.jpg",
+        "method": "drawn"
+      },
+      "title": "A green frog beside a green lizard",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_eyes": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q4.q4_eyes.jpg",
+        "method": "drawn"
+      },
+      "title": "A frog and a lizard, their eyes standing out",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A bee, a butterfly, a spider and a scorpion in a row",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_wings": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q5.q5_wings.jpg",
+        "method": "drawn"
+      },
+      "title": "The bee's and butterfly's wings standing out",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_pretty": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q5.q5_pretty.jpg",
+        "method": "drawn"
+      },
+      "title": "The butterfly standing out with a little sparkle",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_legs": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q5.q5_legs.jpg",
+        "method": "drawn"
+      },
+      "title": "All four animals with their legs standing out",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_black": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q5.q5_black.jpg",
+        "method": "drawn"
+      },
+      "title": "The black spider and black scorpion standing out",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q6": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "Four different fallen leaves laid out flat",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "open_response.open": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.classification_key": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.identify": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.split": {
+      "same_as": "q2.q2_question"
+    },
+    "vocab.observable": {
+      "same_as": "experiment.exp.exp_pred_flat"
+    },
+    "reward.leafy_seadragon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phycodurus_eques_Gunther.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Phycodurus_eques_Gunther.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Phycodurus eques Gunther",
+      "author": "sarahemcc",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.664,
+        "height": 1
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Rồng biển lá; crop vuông."
+    }
+  }
+}

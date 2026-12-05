@@ -1,0 +1,393 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "w1.w1_butterfly": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tiger_Swallowtail_Butterfly_on_flower.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tiger_Swallowtail_Butterfly_on_flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A swallowtail butterfly on a pink rose",
+      "author": "J. M. Pearson",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC0 1.0."
+    },
+    "w1.w1_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rana_temporaria_in_nature_park_Trho%C5%88_in_2014_(2).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Rana_temporaria_in_nature_park_Trho%C5%88_in_2014_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rana temporaria in nature park Trhoň in 2014 (2)",
+      "author": "Chmee2",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 3.0."
+    },
+    "w1.w1_sparrow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eurasian_tree_sparrow,_R%C5%BCuch%C3%B3w,_%C5%9Awi%C4%99tokrzyskie_Voivodeship,_20250421_1151_4165.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Eurasian_tree_sparrow%2C_R%C5%BCuch%C3%B3w%2C_%C5%9Awi%C4%99tokrzyskie_Voivodeship%2C_20250421_1151_4165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eurasian tree sparrow, Rżuchów, Świętokrzyskie Voivodeship, 20250421 1151 4165",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC BY 4.0."
+    },
+    "w1.w1_mouse": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Striped_field_mouse_(51554361125).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Striped_field_mouse_%2851554361125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Striped field mouse (51554361125)",
+      "author": "Andrey Gulivanov",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC BY 2.0."
+    },
+    "w2": {
+      "same_as": "read_p4",
+      "lesson": "da-dang-su-song/dong-vat-co-xuong-song"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tidal_pool_at_San_Simeon_Point_with_purple_starfish_and_green_sea_anemones_(19590418240).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Tidal_pool_at_San_Simeon_Point_with_purple_starfish_and_green_sea_anemones_%2819590418240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tidal pool at San Simeon Point with purple starfish and green sea anemones (19590418240)",
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tidal_pool_at_San_Simeon_Point_with_purple_starfish_and_green_sea_anemones_(19590418240).jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crab_standing_in_rock_crevice_(Niue).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Crab_standing_in_rock_crevice_%28Niue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Crab standing in rock crevice (Niue)",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Crab_standing_in_rock_crevice_(Niue).jpg",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, Public domain."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cicada_exuvia,_Gorongosa_National_Park,_Mozambique_(28742706958).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Cicada_exuvia%2C_Gorongosa_National_Park%2C_Mozambique_%2828742706958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cicada exuvia, Gorongosa National Park, Mozambique (28742706958)",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snail-wiki-120-Zachi-Evenor.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Snail-wiki-120-Zachi-Evenor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Snail-wiki-120-Zachi-Evenor",
+      "author": "Zachi Evenor",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oniscus_asellus_170679798.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Oniscus_asellus_170679798.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oniscus asellus 170679798",
+      "author": "Katja Schulz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "learn.read.read_think_new": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.learn.read.read_think_new.jpg",
+        "method": "drawn"
+      },
+      "title": "A crab beside a smaller empty shell",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "learn.read.read_think_stretch": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.learn.read.read_think_stretch.jpg",
+        "method": "drawn"
+      },
+      "title": "A crab with a bulging shell",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Two crabs of the very same size",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "arrange.arrange_fits": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.arrange.arrange_fits.jpg",
+        "method": "drawn"
+      },
+      "title": "A crab in a shell that fits well",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "arrange.arrange_tight": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.arrange.arrange_tight.jpg",
+        "method": "drawn"
+      },
+      "title": "A crab squeezed inside a tight shell",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "arrange.arrange_split": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.arrange.arrange_split.jpg",
+        "method": "drawn"
+      },
+      "title": "A crab shell with a crack across the back",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "arrange.arrange_out": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.arrange.arrange_out.jpg",
+        "method": "drawn"
+      },
+      "title": "A soft crab backing out of its old shell",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "arrange.arrange_harden": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.arrange.arrange_harden.jpg",
+        "method": "drawn"
+      },
+      "title": "A bigger crab beside its empty old shell",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale sandy seabed with a few rocks",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_arachnids": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harvestman_Daddy_Longlegs_(Opiliones)_(6725947471).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Harvestman_Daddy_Longlegs_%28Opiliones%29_%286725947471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Harvestman Daddy Longlegs (Opiliones) (6725947471)",
+      "author": "Thomas Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "q2.q2_insects": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gastrophysa-viridula-04-fws.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Gastrophysa-viridula-04-fws.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gastrophysa-viridula-04-fws",
+      "author": "Francisco Welter-Schultes",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "q2.q2_crustaceans": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palaemon_serratus_Croazia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Palaemon_serratus_Croazia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Palaemon serratus Croazia",
+      "author": "Etrusko25",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Palaemon_serratus_Croazia.jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "q2.q2_molluscs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:California_Mussels_002.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/California_Mussels_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "California Mussels 002",
+      "author": "Sharon Mollerus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC BY 2.0."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q3.q3_worm": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aporrectodea_rosea_258682963.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Aporrectodea_rosea_258682963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aporrectodea rosea 258682963",
+      "author": "Поляков Александр",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "q3.q3_ant": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ant_peering_over_the_edge_of_a_leaf_(14323115387).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ant_peering_over_the_edge_of_a_leaf_%2814323115387%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ant peering over the edge of a leaf (14323115387)",
+      "author": "photochem_PA from State College, PA, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "q3.q3_spider": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_jumping_spider_(Salticidae)_on_a_leaf_(27495234210).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Close-up_of_a_jumping_spider_%28Salticidae%29_on_a_leaf_%2827495234210%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Close-up of a jumping spider (Salticidae) on a leaf (27495234210)",
+      "author": "Ivan Radic",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "q3.q3_crab": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Midway_ghost_crab_(52460098422).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Midway_ghost_crab_%2852460098422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Midway ghost crab (52460098422)",
+      "author": "USFWS Pacific",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Midway_ghost_crab_(52460098422).jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "q3.q3_woodlouse": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Porcellio_scaber_98497366.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Porcellio_scaber_98497366.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Porcellio scaber 98497366",
+      "author": "Alexis",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q4.q4_slug": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Banana_Slug_(46491531655).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Banana_Slug_%2846491531655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Banana Slug (46491531655)",
+      "author": "Will Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "q4.q4_centipede": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tiger_centipede_(Scolopendra_polymorpha).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tiger_centipede_%28Scolopendra_polymorpha%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tiger centipede (Scolopendra polymorpha)",
+      "author": "Jbjensen1",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "q4.q4_jellyfish": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lion%27s_mane_jellyfish_in_Gullmarn_fjord_at_S%C3%A4mstad_3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Lion%27s_mane_jellyfish_in_Gullmarn_fjord_at_S%C3%A4mstad_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lion's mane jellyfish in Gullmarn fjord at Sämstad 3",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC0 1.0."
+    },
+    "q4.q4_starfish": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starfish_underwater_free_photo_Creative_Commons_Attribution_-_Mediterranean_red_sea_star_starfish_species_in_Valencia_Aquarium.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Starfish_underwater_free_photo_Creative_Commons_Attribution_-_Mediterranean_red_sea_star_starfish_species_in_Valencia_Aquarium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starfish underwater free photo Creative Commons Attribution - Mediterranean red sea star starfish species in Valencia Aquarium",
+      "author": "Marek Ślusarczyk ( Tupungato ) Photo portfolio",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 3.0."
+    },
+    "q5": {
+      "same_as": "learn.read.read_think_new"
+    },
+    "q5.q5_soft": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.q5.q5_soft.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale soft crab tucked under a rock",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "q5.q5_legs": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.q5.q5_legs.jpg",
+        "method": "drawn"
+      },
+      "title": "A crab with only a few legs",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "q5.q5_shade": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.q5.q5_shade.jpg",
+        "method": "drawn"
+      },
+      "title": "A crab in the shade on a sunny day",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "q5.q5_old": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.q5.q5_old.jpg",
+        "method": "drawn"
+      },
+      "title": "A crab standing beside its empty old shell",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_orb_weaver_-_late_summer_in_Georgia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Red_orb_weaver_-_late_summer_in_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Red orb weaver - late summer in Georgia",
+      "author": "Mayaluk",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC BY 4.0."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/dong-vat-khong-xuong-song.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A big crab and its smaller old shell",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai3.mjs"
+    },
+    "vocab.invertebrate": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.exoskeleton": {
+      "same_as": "q2.q2_insects"
+    },
+    "vocab.moult": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.arachnid": {
+      "same_as": "q2.q2_arachnids"
+    },
+    "vocab.crustacean": {
+      "same_as": "q2.q2_crustaceans"
+    },
+    "reward.coconut_crab": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crabe_cocotiers_Birgus_latro_(Linnaeus_1777).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Crabe_cocotiers_Birgus_latro_%28Linnaeus_1777%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Crabe cocotiers Birgus latro (Linnaeus 1777)",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    }
+  }
+}

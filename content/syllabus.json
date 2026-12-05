@@ -2787,7 +2787,8 @@
               "oak_lessons": [
                 "comparing-characteristics-of-living-things"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "4e4ad115-7891-4199-b689-4e14c1c984fb"
             },
             {
               "number": 2,
@@ -2798,7 +2799,8 @@
               "oak_lessons": [
                 "how-and-why-we-group-animals"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "8f8f4038-01ea-4d0e-bc84-99c5654f6f8e"
             },
             {
               "number": 3,
@@ -2808,7 +2810,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "81750c70-59d3-497d-b3a4-f231e740e555"
             },
             {
               "number": 4,
@@ -2819,7 +2822,8 @@
               "oak_lessons": [
                 "how-and-why-we-group-plants"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "303252b1-5958-40ef-9d64-3aba0c56f356"
             },
             {
               "number": 5,
@@ -2830,7 +2834,8 @@
               "oak_lessons": [
                 "micro-organisms-are-living-things"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "1024beec-04e3-4ef9-a9a7-e814d1a1db6b"
             },
             {
               "number": 6,
@@ -2841,7 +2846,8 @@
               "oak_lessons": [
                 "grouping-micro-organisms"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "92a6a020-4ace-4558-9a03-b6740792a582"
             },
             {
               "number": 7,
@@ -2851,7 +2857,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "4d6e4679-3579-49de-b6c2-32ab409227cd"
             },
             {
               "number": 8,
@@ -2862,7 +2869,8 @@
               "oak_lessons": [
                 "discovering-and-naming-new-species"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "bd5777b4-4546-47f4-9ffb-b09e7b3e2335"
             }
           ],
           "topic_id": "d44ea8c9-6060-4a83-bdcc-76c4c8d4676a"

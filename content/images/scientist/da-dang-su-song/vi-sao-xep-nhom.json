@@ -1,0 +1,446 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grazing_zebra_(33534918701).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Grazing_zebra_%2833534918701%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grazing zebra (33534918701)",
+      "author": "Francisco Anzola from United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC BY 2.0."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p5"
+    },
+    "w2.w2_rice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rice_field_in_Nandigram_village_Gouripur.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Rice_field_in_Nandigram_village_Gouripur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rice field in Nandigram village Gouripur",
+      "author": "Md Abu Naeem",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "w2.w2_lotus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_leafs_(6454116849).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Lotus_leafs_%286454116849%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lotus leafs (6454116849)",
+      "author": "Maarten Heerlien from Voorschoten, The Netherlands",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "w2.w2_taro": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Big_taro_leaf_in_a_plantation_in_the_interior_of_Niue.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Big_taro_leaf_in_a_plantation_in_the_interior_of_Niue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A big green taro leaf",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Big_taro_leaf_in_a_plantation_in_the_interior_of_Niue.jpg",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, Public domain."
+    },
+    "w2.w2_maple": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maple_Leaf_(152334005).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Maple_Leaf_%28152334005%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Maple Leaf",
+      "author": "Christopher Herbst",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 3.0."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Sea_fans_coral_reef_Pagan_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea fans on a coral reef",
+      "author": "NOAA Fisheries/Andrew Gray",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Fur, a feather, a leaf and a six-legged beetle",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Choeronycteris_mexicana,_Mexican_long-tongued_bat_(7371567444)_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Choeronycteris_mexicana%2C_Mexican_long-tongued_bat_%287371567444%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Choeronycteris mexicana, Mexican long-tongued bat (7371567444) 2",
+      "author": "U.S. Fish and Wildlife Service Headquarters",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Choeronycteris_mexicana,_Mexican_long-tongued_bat_(7371567444)_2.jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A fox, a young plant and mushrooms on a log",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mixed_breed_goat_with_kids.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Mixed_breed_goat_with_kids.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mixed breed goat with kids",
+      "author": "Myself ( Adrian Pingstone ).",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mixed_breed_goat_with_kids.jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "learn.read.read_think_yes": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.learn.read.read_think_yes.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat, a bird and a bee on one branch",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "learn.read.read_think_no": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.learn.read.read_think_no.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat, a bird and a bee kept apart",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "learn.read.read_think_two": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.learn.read.read_think_two.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat and a bird together, a bee apart",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "arrange.arrange_mango": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mango_tree_(Mangifera_indica)_spotted_near_Garida.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Mango_tree_%28Mangifera_indica%29_spotted_near_Garida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mango tree (Mangifera indica) spotted near Garida",
+      "author": "Adityamadhav83",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
+    },
+    "arrange.arrange_beetle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lucanus_cervus_male_2017_G1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Lucanus_cervus_male_2017_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lucanus cervus male 2017 G1",
+      "author": "George Chernilevsky",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Lucanus_cervus_male_2017_G1.jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "arrange.arrange_eagle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crested_serpent_eagle_(Spilornis_cheela)_sitting_on_a_branch.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Crested_serpent_eagle_%28Spilornis_cheela%29_sitting_on_a_branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Crested serpent eagle (Spilornis cheela) sitting on a branch",
+      "author": "Pixel009",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC0 1.0."
+    },
+    "arrange.arrange_dog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boxer_dog_posing_on_the_grass.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Boxer_dog_posing_on_the_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Boxer dog posing on the grass",
+      "author": "Joselodos",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "arrange.arrange_tiger": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_tiger_in_the_Ranthambore_National_Park_(2019).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/A_tiger_in_the_Ranthambore_National_Park_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A tiger in the Ranthambore National Park (2019)",
+      "author": "Kandukuru Nagarjun from Bangalore, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC BY 2.0."
+    },
+    "experiment.exp.exp_pred_same": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.experiment.exp.exp_pred_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Two sheets with the same two leaf piles",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "experiment.exp.exp_pred_change": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.experiment.exp.exp_pred_change.jpg",
+        "method": "drawn"
+      },
+      "title": "Two sheets where some leaves sit in other piles",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "experiment.exp.exp_pred_all": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.experiment.exp.exp_pred_all.jpg",
+        "method": "drawn"
+      },
+      "title": "Two sheets where every leaf has swapped piles",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "Eight different leaves on a table",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "One pile of smooth leaves, one of jagged leaves",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "Leaf outlines drawn in two groups on paper",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "One pile of big leaves, one of small leaves",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "Two sheets of leaf drawings side by side",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "experiment.exp.exp_obs_same": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "experiment.exp.exp_obs_change": {
+      "same_as": "experiment.exp.exp_pred_change"
+    },
+    "experiment.exp.exp_obs_all": {
+      "same_as": "experiment.exp.exp_pred_all"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2.q2_feathers": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q2.q2_feathers.jpg",
+        "method": "drawn"
+      },
+      "title": "A single blue feather",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q2.q2_water": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q2.q2_water.jpg",
+        "method": "drawn"
+      },
+      "title": "A pond with a frog, a duck and a fish",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q2.q2_size": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q2.q2_size.jpg",
+        "method": "drawn"
+      },
+      "title": "A big elephant beside a tiny mouse",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q2.q2_pet": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q2.q2_pet.jpg",
+        "method": "drawn"
+      },
+      "title": "A cat lying on a rug by a window",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q3": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q3.q3_kingdom": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q3.q3_kingdom.jpg",
+        "method": "drawn"
+      },
+      "title": "A rabbit, a young plant and a mushroom",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q3.q3_habitat": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q3.q3_habitat.jpg",
+        "method": "drawn"
+      },
+      "title": "A quiet pond edge with reeds",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q3.q3_forest": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q3.q3_forest.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of green forest trees",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q3.q3_season": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q3.q3_season.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree with green and falling orange leaves",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q4.q4_jellyfish": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monterey_Aquarium._Jellyfish._(8113900798).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Monterey_Aquarium._Jellyfish._%288113900798%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jellyfish in blue water",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC0 1.0."
+    },
+    "q4.q4_sponge": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_Tube_Sponge_(Aplysina_fistularis)_-_Bonaire_-_2021.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Yellow_Tube_Sponge_%28Aplysina_fistularis%29_-_Bonaire_-_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Yellow Tube Sponge (Aplysina fistularis) - Bonaire - 2021",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    },
+    "q4.q4_mushroom": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mushrooms_growing_on_a_decaying_log_(c38034ff-a26d-4099-9c65-5b8cfa02e9d6).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Mushrooms_growing_on_a_decaying_log_%28c38034ff-a26d-4099-9c65-5b8cfa02e9d6%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mushrooms growing on a decaying log",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mushrooms_growing_on_a_decaying_log_(c38034ff-a26d-4099-9c65-5b8cfa02e9d6).jpg",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, Public domain."
+    },
+    "q4.q4_cactus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barrel_Cactus_in_the_Turtle_Mountain_Wilderness_(53719238554).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Barrel_Cactus_in_the_Turtle_Mountain_Wilderness_%2853719238554%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A barrel cactus growing on desert ground",
+      "author": "blmcalifornia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Barrel_Cactus_in_the_Turtle_Mountain_Wilderness_(53719238554).jpg",
+      "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, Public domain."
+    },
+    "q5": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q5.q5_mammal": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q5.q5_mammal.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat, a whale, a cow and a cat",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q5.q5_cat": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q5.q5_cat.jpg",
+        "method": "drawn"
+      },
+      "title": "A wild cat standing side-on",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q5.q5_cold": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q5.q5_cold.jpg",
+        "method": "drawn"
+      },
+      "title": "A snowy slope with a few pine trees",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q5.q5_eggs": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.q5.q5_eggs.jpg",
+        "method": "drawn"
+      },
+      "title": "Two small eggs in a grass nest",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bee_in_flight.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Bee_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bee in flight",
+      "author": "John D. from Pasadena, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A pond shared by a frog, duck, fish and dragonfly",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "vocab.classify": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.characteristic": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sao-xep-nhom.vocab.characteristic.jpg",
+        "method": "drawn"
+      },
+      "title": "A single blue feather",
+      "note": "SK-107 (designer 1, 05/12): giấy cắt style E khung 4:3 cho thẻ từ (cùng lông vũ q2_feathers), design/illustrations/da-dang-su-song/bai1.mjs"
+    },
+    "vocab.kingdom": {
+      "same_as": "q3.q3_kingdom"
+    },
+    "vocab.fungus": {
+      "same_as": "q4.q4_mushroom"
+    },
+    "reward.okapi": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Saint-Aignan_%28Loir-et-Cher%29._Okapi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Saint-Aignan (Loir-et-Cher). Okapi",
+      "author": "Daniel Jolivet",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
+    }
+  }
+}

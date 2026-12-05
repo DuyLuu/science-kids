@@ -1,0 +1,405 @@
+{
+  "note": "SK-107 Scientist #8 bài 6. Designer 2 chọn 05/12/2026. Ảnh thật chỉ CC0, Public domain, CC BY, đã mở trang gốc; còn lại là hình giấy cắt style E.",
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/da-va-dat/b11-tray_rotting_leaves.jpg",
+        "method": "drawn"
+      },
+      "title": "A pile of rotting leaves",
+      "note": "SK-107 (designer 2, 05/12): chép hình vẽ cũ của bài Discoverer da-va-dat (same_as khác nhóm tuổi không được)."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p2",
+      "lesson": "da-dang-su-song/vi-sinh-vat"
+    },
+    "w2.w2_cell": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.w2.w2_cell.jpg",
+        "method": "drawn"
+      },
+      "title": "One single round cell",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w2.w2_bones": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.w2.w2_bones.jpg",
+        "method": "drawn"
+      },
+      "title": "A heap of tiny white bones",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w2.w2_sand": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.w2.w2_sand.jpg",
+        "method": "drawn"
+      },
+      "title": "A few yellow-brown grains of sand",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "w2.w2_leaves": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.w2.w2_leaves.jpg",
+        "method": "drawn"
+      },
+      "title": "A bunch of little green leaves",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "Three circles: bacteria, tiny fungi and tiny algae",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mycelium-001_(8260778720).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Mycelium-001_%288260778720%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mycelium-001 (8260778720)",
+      "author": "Leslie Seaton from Seattle, WA, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Sợi nấm trắng lan trong đất mùn."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Star_stick_diatom.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Star_stick_diatom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Star stick diatom",
+      "author": "John R. Dolan, NOAA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Star_stick_diatom.jpg",
+      "crop": {
+        "left": 0.0135,
+        "top": 0,
+        "width": 0.9729,
+        "height": 0.86
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, Public domain. Tảo silic hình sao dưới kính hiển vi, NOAA; crop bỏ thước đo có số ở góc dưới."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Craisin_bread_dough.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Craisin_bread_dough.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Craisin bread dough",
+      "author": "Ruth Hartnup",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.089,
+        "width": 1,
+        "height": 0.9105
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Khối bột bánh mì đã nở nhờ men."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree, a cow and a bird among many tiny microbes",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_decompose": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.learn.read.read_think_decompose.jpg",
+        "method": "drawn"
+      },
+      "title": "Thin, crumbling leaves with white threads on them",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_wind": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.learn.read.read_think_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Wind lifting every leaf off the forest floor",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_animals": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.learn.read.read_think_animals.jpg",
+        "method": "drawn"
+      },
+      "title": "A deer eating fallen leaves on the forest floor",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_leaf": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.arrange.arrange_leaf.jpg",
+        "method": "drawn"
+      },
+      "title": "A fresh green leaf on a branch",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_soil": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.arrange.arrange_soil.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark, crumbly soil dotted with tiny yellow specks",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_decompose": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.arrange.arrange_decompose.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown leaf with white mould threads and holes",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_roots": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.arrange.arrange_roots.jpg",
+        "method": "drawn"
+      },
+      "title": "Tree roots spreading through soil with yellow specks",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_fall": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.arrange.arrange_fall.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow-brown leaf falling to the forest floor",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree with fallen leaves and roots in the soil",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q1.q1_yeast": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q1.q1_yeast.jpg",
+        "method": "drawn"
+      },
+      "title": "A cluster of oval yeast cells, two budding",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q1.q1_alga": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q1.q1_alga.jpg",
+        "method": "drawn"
+      },
+      "title": "A chain of round green algae",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q1.q1_bacterium": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q1.q1_bacterium.jpg",
+        "method": "drawn"
+      },
+      "title": "A few curly orange bacteria",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q1.q1_moss": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q1.q1_moss.jpg",
+        "method": "drawn"
+      },
+      "title": "A soft green cushion of moss on a stone",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A fallen log covered in moss and small mushrooms",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_decompose": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q2.q2_decompose.jpg",
+        "method": "drawn"
+      },
+      "title": "A half-rotted log crumbling into soft brown bits",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_germinate": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q2.q2_germinate.jpg",
+        "method": "drawn"
+      },
+      "title": "A bean sprouting a root and a green shoot",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_evaporate": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q2.q2_evaporate.jpg",
+        "method": "drawn"
+      },
+      "title": "A small puddle in sunshine, pale vapour rising",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_migrate": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q2.q2_migrate.jpg",
+        "method": "drawn"
+      },
+      "title": "Geese flying in a V over distant hills",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Penicillium_digitatum_75779358.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Penicillium_digitatum_75779358.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Penicillium digitatum 75779358",
+      "author": "megachile",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.5625
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC0 1.0. Quả cam mốc xanh, cận cảnh."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q4.q4_leaves": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q4.q4_leaves.jpg",
+        "method": "drawn"
+      },
+      "title": "Rotting brown leaves with fine white threads",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_oxygen": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q4.q4_oxygen.jpg",
+        "method": "drawn"
+      },
+      "title": "Sunny sea water full of tiny specks and bubbles",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_yoghurt": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q4.q4_yoghurt.jpg",
+        "method": "drawn"
+      },
+      "title": "A glass of thick white yoghurt beside a jug of milk",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_salt": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q4.q4_salt.jpg",
+        "method": "drawn"
+      },
+      "title": "Blue waves beside white salt crystals",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_green": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q4.q4_green.jpg",
+        "method": "drawn"
+      },
+      "title": "A branch of bright green leaves in sunshine",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A small forest with a thin layer of leaves",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_pile": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q5.q5_pile.jpg",
+        "method": "drawn"
+      },
+      "title": "Leaves piled high round pale, thin trees",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_faster": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q5.q5_faster.jpg",
+        "method": "drawn"
+      },
+      "title": "Three tall trees with thick green crowns",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_oxygen": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q5.q5_oxygen.jpg",
+        "method": "drawn"
+      },
+      "title": "The same forest under a grey, dark sky",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_nothing": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.q5.q5_nothing.jpg",
+        "method": "drawn"
+      },
+      "title": "The forest looking just the same as before",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plain_Yogurt.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Plain_Yogurt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Plain Yogurt",
+      "author": "Alabama Extension",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.085,
+        "top": 0,
+        "width": 0.8557,
+        "height": 1
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC0 1.0. Bát sữa chua trắng, không nhãn."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/xep-nhom-vi-sinh-vat.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Mould on a leaf, yeast cells and two mushrooms",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai6.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "vocab.algae": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.decompose": {
+      "same_as": "q2.q2_decompose"
+    },
+    "vocab.mould": {
+      "same_as": "arrange.arrange_decompose"
+    },
+    "vocab.yeast": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.lichen": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lichen_(3984176241).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Lichen_%283984176241%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lichen (3984176241)",
+      "author": "Becks",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Địa y trên vỏ cây; crop vuông."
+    }
+  }
+}

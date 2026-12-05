@@ -1,0 +1,390 @@
+{
+  "note": "SK-107 Scientist #8 bài 5. Designer 2 chọn 05/12/2026. Ảnh thật chỉ CC0, Public domain, CC BY, đã mở trang gốc; còn lại là hình giấy cắt style E.",
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fis01016_(28136522286).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Fis01016_%2828136522286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fis01016 (28136522286)",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Chép đủ từ discoverer dai-duong/sinh-vat-phu-du explore_drift (same_as khác nhóm tuổi không được). Giáp xác phù du dưới kính phóng to, NOAA; không crop vì ảnh đã 4:3."
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tree_canopy_seen_from_below_in_the_Parc_du_Bois-de-Coulonge.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Tree_canopy_seen_from_below_in_the_Parc_du_Bois-de-Coulonge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tree canopy seen from below in the Parc du Bois-de-Coulonge",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0556,
+        "top": 0,
+        "width": 0.8889,
+        "height": 1
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC0 1.0. Tán lá xanh chụp từ dưới lên, trời xanh."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moss-covered_decaying_log_on_a_forest_floor.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Moss-covered_decaying_log_on_a_forest_floor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Moss-covered decaying log on a forest floor",
+      "author": "Krishna k. sahh",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.056,
+        "width": 1,
+        "height": 0.887
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC0 1.0. Khúc gỗ mục phủ rêu trên nền rừng (nơi vi sinh vật sống)."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:E._coli_-_1111122.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/E._coli_-_1111122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "E. coli - 1111122",
+      "author": "NIAID",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.04,
+        "width": 1,
+        "height": 0.922
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Ảnh hiển vi điện tử vi khuẩn hình que, NIAID; không tên bệnh, không chữ."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Algae_Covered_Pond_Conservancy_Farm_Superior_Township_Michigan.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Algae_Covered_Pond_Conservancy_Farm_Superior_Township_Michigan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Algae Covered Pond Conservancy Farm Superior Township Michigan",
+      "author": "Dwight Burdette",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 3.0. Ao phủ tảo xanh."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Rod-shaped bacteria with thin tails swimming towards food",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_and_boardwalk.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Grand_Prismatic_Spring_and_boardwalk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grand Prismatic Spring and boardwalk",
+      "author": "Yellowstone National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_and_boardwalk.jpg",
+      "crop": {
+        "left": 0.03,
+        "top": 0.14,
+        "width": 0.64,
+        "height": 0.64
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, Public domain. Suối nước nóng nhiều màu do vi sinh vật; crop bỏ cầu gỗ và người."
+    },
+    "learn.read.read_think_algae": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.learn.read.read_think_algae.jpg",
+        "method": "drawn"
+      },
+      "title": "A green pond full of tiny green dots",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_dust": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.learn.read.read_think_dust.jpg",
+        "method": "drawn"
+      },
+      "title": "Wind blowing a cloud of green dust over a pond",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "learn.read.read_think_itself": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.learn.read.read_think_itself.jpg",
+        "method": "drawn"
+      },
+      "title": "Pond water evenly green, with nothing inside it",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_yeast": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.arrange.arrange_yeast.jpg",
+        "method": "drawn"
+      },
+      "title": "Oval yeast cells, one with a small bud",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_earthworm": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.arrange.arrange_earthworm.jpg",
+        "method": "drawn"
+      },
+      "title": "A long pink earthworm on damp soil",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_bacterium": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.arrange.arrange_bacterium.jpg",
+        "method": "drawn"
+      },
+      "title": "A few tiny rod-shaped bacteria, one with a tail",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_ladybird": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.arrange.arrange_ladybird.jpg",
+        "method": "drawn"
+      },
+      "title": "A red ladybird with black spots on a leaf",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.arrange_alga": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.arrange.arrange_alga.jpg",
+        "method": "drawn"
+      },
+      "title": "A round, golden alga with spoke-like lines",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Five paper layers, the lower ones like bright lenses",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Two_cows_grazing_in_the_Czech_Republic.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Two_cows_grazing_in_the_Czech_Republic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Two cows grazing in the Czech Republic",
+      "author": "Martin Vorel",
+      "license": "Public domain",
+      "license_url": "https://web.archive.org/web/20230926203737/https://creativecommons.org/licenses/publicdomain/",
+      "crop": {
+        "left": 0.0556,
+        "top": 0,
+        "width": 0.8889,
+        "height": 1
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, Public domain. Hai con bò gặm cỏ (ảnh câu hỏi bị ẩn khi mọi lựa chọn có hình)."
+    },
+    "q2.q2_microbes": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q2.q2_microbes.jpg",
+        "method": "drawn"
+      },
+      "title": "A cow's stomach full of grass and tiny dots",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_teeth": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q2.q2_teeth.jpg",
+        "method": "drawn"
+      },
+      "title": "A cow chewing grass with flat teeth",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_sun": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q2.q2_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "Bright sunlight shining down on a cow's back",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q2.q2_soil": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q2.q2_soil.jpg",
+        "method": "drawn"
+      },
+      "title": "A cow pulling up grass with soil on the roots",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q3.q3_bacteria": {
+      "same_as": "arrange.arrange_bacterium"
+    },
+    "q3.q3_seeds": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q3.q3_seeds.jpg",
+        "method": "drawn"
+      },
+      "title": "A few round brown seeds lying still",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3.q3_insects": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q3.q3_insects.jpg",
+        "method": "drawn"
+      },
+      "title": "Two brown ants crawling",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q3.q3_crystals": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q3.q3_crystals.jpg",
+        "method": "drawn"
+      },
+      "title": "A few white, cube-shaped salt crystals",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4": {
+      "same_as": "arrange.arrange_bacterium"
+    },
+    "q4.q4_food": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q4.q4_food.jpg",
+        "method": "drawn"
+      },
+      "title": "A bacterium swimming towards a cluster of food",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_split": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q4.q4_split.jpg",
+        "method": "drawn"
+      },
+      "title": "A long bacterium pinching in the middle to split",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_tiny": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q4.q4_tiny.jpg",
+        "method": "drawn"
+      },
+      "title": "One very small bacterium in an empty circle",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_rod": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q4.q4_rod.jpg",
+        "method": "drawn"
+      },
+      "title": "A bacterium beside a stick of the same shape",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q4.q4_water": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q4.q4_water.jpg",
+        "method": "drawn"
+      },
+      "title": "A bacterium and a small twig floating in water",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A green pond and a clear jar of its water",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_split": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q5.q5_split.jpg",
+        "method": "drawn"
+      },
+      "title": "Green cells splitting in two, seen up close",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_far": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q5.q5_far.jpg",
+        "method": "drawn"
+      },
+      "title": "A small green pond seen far off over a hill",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Three jars of green water that look exactly alike",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q5.q5_float": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.q5.q5_float.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin green layer lying on top of clear water",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:20190415_Yehliu_geopark_tide_pool-1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/20190415_Yehliu_geopark_tide_pool-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "20190415 Yehliu geopark tide pool-1",
+      "author": "Balon Greyjoy",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0556,
+        "top": 0,
+        "width": 0.8889,
+        "height": 1
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC0 1.0. Vũng nước triều trên đá bờ biển."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Bacteria swimming, feeding and splitting in a strip of water",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "vocab.microorganism": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.bacteria": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.cell": {
+      "same_as": "arrange.arrange_yeast"
+    },
+    "vocab.microscope": {
+      "own": {
+        "file": "content/images/own/da-dang-su-song/vi-sinh-vat.vocab.microscope.jpg",
+        "method": "drawn"
+      },
+      "title": "A light microscope standing on a table",
+      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai5.mjs (mảnh riêng ở kit58.mjs)."
+    },
+    "reward.watermelon_snow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pink_snow_from_cryophilic_algae_(Upper_Meadow,_Lassen_Volcano_National_Park,_California,_USA)_5.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Pink_snow_from_cryophilic_algae_%28Upper_Meadow%2C_Lassen_Volcano_National_Park%2C_California%2C_USA%29_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pink snow from cryophilic algae (Upper Meadow, Lassen Volcano National Park, California, USA) 5",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.17,
+        "top": 0,
+        "width": 0.665,
+        "height": 1
+      },
+      "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC BY 2.0. Tuyết hồng do tảo ưa lạnh; crop vuông."
+    }
+  }
+}
