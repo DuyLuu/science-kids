@@ -97,10 +97,10 @@ import Testing
         #expect(opened.library.topic(id: scientist1.id)?.lessons.count == 8, "Scientist #1: 8 lessons (SK-102)")
         let plants = try #require(opened.manifest.topics.first { $0.slug == "cay-song-the-nao" }, "SK-095 topic in the pack")
         #expect(opened.library.topic(id: plants.id)?.lessons.count == 9, "Discoverer #11: 9 lessons (SK-095)")
-        // SK-108 (lượt 9, 05/12) pack `cc7854f05ce4`: 32 topics, 225 lessons with Scientist #5
-        // (a floor, the pack grows); was 31 / 218 (SK-107), 30 / 210 on `c0db1e5d1c43`.
-        #expect(opened.manifest.topics.count >= 32, "at least 32 topics in the pack")
-        #expect(decoded >= 225, "at least 225 lessons decoded")
+        // SK-109 (lượt 9, 05/12) pack `a4640f32a8dd`: 33 topics, 231 lessons with Scientist #6
+        // (a floor, the pack grows); was 32 / 225 (SK-108 `cc7854f05ce4`), 31 / 218 (SK-107).
+        #expect(opened.manifest.topics.count >= 33, "at least 33 topics in the pack")
+        #expect(decoded >= 231, "at least 231 lessons decoded")
         let scientist2 = try #require(opened.manifest.topics.first { $0.slug == "cac-vi-sao-va-vu-tru" }, "SK-103 topic in the pack")
         #expect(opened.library.topic(id: scientist2.id)?.lessons.count == 8, "Scientist #2: 8 lessons (SK-103)")
         let light = try #require(opened.manifest.topics.first { $0.slug == "anh-sang-bong-va-cau-vong" }, "SK-096 topic in the pack")
@@ -119,6 +119,8 @@ import Testing
         #expect(opened.library.topic(id: scientist6.id)?.lessons.count == 8, "Scientist #8: 8 lessons (SK-107)")
         let scientist7 = try #require(opened.manifest.topics.first { $0.slug == "lich-su-trai-dat-va-su-song" }, "SK-108 topic in the pack")
         #expect(opened.library.topic(id: scientist7.id)?.lessons.count == 7, "Scientist #5: 7 lessons (SK-108)")
+        let scientist8 = try #require(opened.manifest.topics.first { $0.slug == "di-truyen-va-thich-nghi" }, "SK-109 topic in the pack")
+        #expect(opened.library.topic(id: scientist8.id)?.lessons.count == 6, "Scientist #6: 6 lessons (SK-109)")
     }
 
     static func expectOpens(_ root: URL, _ sample: Sample) async throws {

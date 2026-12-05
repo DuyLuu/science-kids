@@ -1,0 +1,387 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Black_Mangrove_Pneumatophores_-_Flickr_-_treegrow_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Black Mangrove Pneumatophores - Flickr - treegrow (1)",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-109 (designer 2, 05/12): cùng ảnh với discoverer/cay-song-the-nao/cay-thich-nghi-voi-noi-kho learn.explore.explore_mangrove (same_as không trỏ khác nhóm tuổi nên chép nguyên mục). Rễ thở cây mắm đen nhô khỏi bùn. Nguồn 4000×3000."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p3",
+      "lesson": "vong-doi-va-sinh-san/hat-hay-canh"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_young_sequoia_sprouts_from_the_forest_floor._(1cbad632-b9ff-42e8-8fe0-dfc0abfde0ce).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_young_sequoia_sprouts_from_the_forest_floor._%281cbad632-b9ff-42e8-8fe0-dfc0abfde0ce%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A young sequoia sprouts from the forest floor. (1cbad632-b9ff-42e8-8fe0-dfc0abfde0ce)",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:A_young_sequoia_sprouts_from_the_forest_floor._(1cbad632-b9ff-42e8-8fe0-dfc0abfde0ce).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.844,
+        "height": 1
+      },
+      "note": "SK-109 (designer 2, 05/12): Cây cự sam con vừa nhú giữa lá kim rụng cạnh khúc gỗ cháy, chụp sát mặt đất; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. NPS, phạm vi công cộng. Cắt 3:2 giữ cây con. Nguồn 6000×3376."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_drop_at_the_tip_of_a_leaf_in_the_Parc_du_Bois-de-Coulonge.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Water_drop_at_the_tip_of_a_leaf_in_the_Parc_du_Bois-de-Coulonge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Water drop at the tip of a leaf in the Parc du Bois-de-Coulonge",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.03,
+        "width": 1,
+        "height": 0.9246
+      },
+      "note": "SK-109 (designer 2, 05/12): Giọt nước treo ở chóp lá; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. CC0. Cắt 3:2. Nguồn 4054×2923."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AerialGardenBranch_-_Flickr_-_Eye_Steel_Film.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/AerialGardenBranch_-_Flickr_-_Eye_Steel_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "AerialGardenBranch - Flickr - Eye Steel Film",
+      "author": "Eye Steel Film from Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.078,
+        "top": 0,
+        "width": 0.8438,
+        "height": 1
+      },
+      "note": "SK-109 (designer 2, 05/12): Dương xỉ và rêu mọc bám trên cành cây lớn, nhìn từ dưới lên thấy tán phía trên; không thấy phong lan (đề xuất alt ở Thảo luận → content-editor); đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Cắt 3:2. Nguồn 8000×4500."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pitcher_Plant_(Nepenthaceae)_Nepenthes_Veitchii_Pink_(49360096312).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Pitcher_Plant_%28Nepenthaceae%29_Nepenthes_Veitchii_Pink_%2849360096312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pitcher Plant (Nepenthaceae) Nepenthes Veitchii Pink (49360096312)",
+      "author": "geoff mckay from Palmerston North, New Zealand",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-109 (designer 2, 05/12): Nắp ấm Nepenthes veitchii, nắp mở, cận cảnh (chụp trong nhà kính, không thấy chậu hay nhãn); đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Đúng 3:2, không cắt. Nguồn 9504×6336."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Seeds fall; those in damp forest grow into many plants",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_think_climb": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.learn.read.read_think_climb.jpg",
+        "method": "drawn"
+      },
+      "title": "A green vine winding up a dark tree trunk",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_think_perch": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.learn.read.read_think_perch.jpg",
+        "method": "drawn"
+      },
+      "title": "A small flowering plant sitting on a high branch",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_think_stay": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.learn.read.read_think_stay.jpg",
+        "method": "drawn"
+      },
+      "title": "A small plant in the shade at the tree's foot",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_leaves": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.arrange.arrange_leaves.jpg",
+        "method": "drawn"
+      },
+      "title": "A low plant with huge, heart-shaped leaves in shade",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_seedling": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.arrange.arrange_seedling.jpg",
+        "method": "drawn"
+      },
+      "title": "A tiny tree seedling among dark fallen leaves",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_giant": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.arrange.arrange_giant.jpg",
+        "method": "drawn"
+      },
+      "title": "A huge tree crown in the sunshine above other trees",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_orchid": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.arrange.arrange_orchid.jpg",
+        "method": "drawn"
+      },
+      "title": "An orchid clinging to a branch among sunny leaves",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Four rainforest layers, from bright top to dark floor",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/. Mẫu rainLayers: các tầng rừng mưa (nền rừng, tầng dưới, tán, cây vượt tán) bằng lớp giấy chồng."
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "Shiny rainforest leaves in the rain",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q1.q1_shed": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q1.q1_shed.jpg",
+        "method": "drawn"
+      },
+      "title": "Water drops sliding off a long leaf tip",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q1.q1_catch": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q1.q1_catch.jpg",
+        "method": "drawn"
+      },
+      "title": "A fly flying near a pitcher plant's cup",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q1.q1_store": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q1.q1_store.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick, swollen leaf full of water",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q1.q1_climb": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q1.q1_climb.jpg",
+        "method": "drawn"
+      },
+      "title": "A green tendril wrapped around a brown trunk",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "Two orchids growing on a big branch",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_epiphytes": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q2.q2_epiphytes.jpg",
+        "method": "drawn"
+      },
+      "title": "A fern and a small plant clinging to a branch",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_drip_tips": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q2.q2_drip_tips.jpg",
+        "method": "drawn"
+      },
+      "title": "Three leaves with long tips, each holding a drop",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_seedlings": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q2.q2_seedlings.jpg",
+        "method": "drawn"
+      },
+      "title": "Three small seedlings growing from brown soil",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_pitcher_plants": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q2.q2_pitcher_plants.jpg",
+        "method": "drawn"
+      },
+      "title": "Two pitcher plant cups on wet, boggy ground",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin sunbeam shining into a dark forest",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_leaves": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q4.q4_leaves.jpg",
+        "method": "drawn"
+      },
+      "title": "One very wide leaf under a small patch of light",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_perch": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q4.q4_perch.jpg",
+        "method": "drawn"
+      },
+      "title": "A strap-leaved plant up on a sunny branch",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_climb": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q4.q4_climb.jpg",
+        "method": "drawn"
+      },
+      "title": "A vine climbing a trunk up into the sunlight",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_cup": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q4.q4_cup.jpg",
+        "method": "drawn"
+      },
+      "title": "A single pitcher plant cup with a shiny rim",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_tip": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q4.q4_tip.jpg",
+        "method": "drawn"
+      },
+      "title": "A twig with four long-tipped leaves",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Many rainforest plants, all with long-tipped leaves",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_seeds": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q5.q5_seeds.jpg",
+        "method": "drawn"
+      },
+      "title": "A drip-tip plant surrounded by many young plants like it",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_grew": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q5.q5_grew.jpg",
+        "method": "drawn"
+      },
+      "title": "A round-leaved plant in the rain, stretching one leaf",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_rain": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q5.q5_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Slanting rain falling on a round leaf",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_all": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.q5.q5_all.jpg",
+        "method": "drawn"
+      },
+      "title": "A needle-leaved tree, a grass and a drip-tip plant",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Venus_Flytrap_-_Dionaea_muscipula,_Green_Swamp,_Supply,_North_Carolina,_October_18,_2021_(51693075042).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Venus_Flytrap_-_Dionaea_muscipula%2C_Green_Swamp%2C_Supply%2C_North_Carolina%2C_October_18%2C_2021_%2851693075042%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Venus Flytrap - Dionaea muscipula, Green Swamp, Supply, North Carolina, October 18, 2021 (51693075042)",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0556,
+        "top": 0,
+        "width": 0.8889,
+        "height": 1
+      },
+      "note": "SK-109 (designer 2, 05/12): Cụm cây bẫy ruồi ngoài tự nhiên (Green Swamp), nhiều bẫy mở có viền gai mềm, không thấy côn trùng rõ; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Cắt 4:3. Nguồn 6720×4480."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thuc-vat-thich-nghi.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide rainforest with tall trees and plants below",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai4.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "vocab.drip_tip": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.canopy": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1336_Rainforest_Canopy.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/CSIRO_ScienceImage_1336_Rainforest_Canopy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 1336 Rainforest Canopy",
+      "author": "Robert Kerton, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.048,
+        "top": 0,
+        "width": 0.9038,
+        "height": 1
+      },
+      "note": "SK-109 (designer 2, 05/12): Tán rừng mưa nhìn từ trên cao; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Cắt 4:3. Nguồn 2657×1801."
+    },
+    "vocab.epiphyte": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.carnivorous": {
+      "same_as": "q6"
+    },
+    "vocab.pitcher_plant": {
+      "same_as": "q2.q2_pitcher_plants"
+    },
+    "reward.nepenthes_rajah": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nepenthes_rajah_(14236430842).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Nepenthes_rajah_%2814236430842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nepenthes rajah (14236430842)",
+      "author": "Dick Culbert from Gibsons, B.C., Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.13,
+        "top": 0,
+        "width": 0.8192,
+        "height": 1
+      },
+      "note": "SK-109 (designer 2, 05/12): Nepenthes rajah ngoài tự nhiên trên núi Kinabalu, nắp to màu đỏ tía nằm trên nền đất rừng (không hẳn nền rêu: đề xuất alt ở Thảo luận); đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Cắt vuông. Nguồn 1200×983."
+    }
+  }
+}

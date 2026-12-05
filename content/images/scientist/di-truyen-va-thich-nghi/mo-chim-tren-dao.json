@@ -1,0 +1,351 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p4",
+      "lesson": "lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p4",
+      "lesson": "di-truyen-va-thich-nghi/thuc-vat-thich-nghi"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Medium_ground_finch_on_Floreana_Island_in_the_Gal%C3%A1pagos_Islands.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Medium_ground_finch_on_Floreana_Island_in_the_Gal%C3%A1pagos_Islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Medium ground finch on Floreana Island in the Galápagos Islands",
+      "author": "Andrew Katsis",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-109 (designer 2, 05/12): Chim sẻ đất cỡ vừa (Geospiza fortis) trống, lông đen, đứng nghiêng thấy rõ mỏ dày, trên nền sỏi núi lửa nâu đỏ ở Floreana (không phải đá đen: đề xuất alt ở Thảo luận); không vòng chân; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Đúng 3:2, không cắt. Nguồn 6000×4000."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Three finches: deep beak, thin beak and long beak",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:00002IMG_00002_BURST20170115090545_COVER.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/00002IMG_00002_BURST20170115090545_COVER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "00002IMG 00002 BURST20170115090545 COVER",
+      "author": "Inas",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.8889
+      },
+      "note": "SK-109 (designer 2, 05/12): Đảo Daphne Major nhìn từ biển: hòn đảo đá trơ, đỉnh bằng, giữa biển xanh, trời xanh; không thuyền; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. CC0. Cắt 3:2. Không dùng bản vẽ dự phòng. Nguồn 4048×3036."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A deep-beaked finch cracking a hard seed on dry ground",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Deep-beaked finch parents with deep-beaked chicks in a nest",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_think_big": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.learn.read.read_think_big.jpg",
+        "method": "drawn"
+      },
+      "title": "A deep-beaked finch on dry ground with big seeds",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_think_small": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.learn.read.read_think_small.jpg",
+        "method": "drawn"
+      },
+      "title": "A small-beaked finch on dry ground with big seeds",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A deep-beaked and a small-beaked finch side by side",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_crack": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.arrange.arrange_crack.jpg",
+        "method": "drawn"
+      },
+      "title": "A deep beak splitting a big, spiky seed",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_young": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.arrange.arrange_young.jpg",
+        "method": "drawn"
+      },
+      "title": "Two deep-beaked chicks in a grass nest",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_no_rain": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.arrange.arrange_no_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "A hot sun over cracked, dry ground",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_survive": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.arrange.arrange_survive.jpg",
+        "method": "drawn"
+      },
+      "title": "Five finches on a dry branch, most with deep beaks",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_hard_left": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.arrange.arrange_hard_left.jpg",
+        "method": "drawn"
+      },
+      "title": "Only big, spiky seeds lying on dry ground",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_small_gone": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.arrange.arrange_small_gone.jpg",
+        "method": "drawn"
+      },
+      "title": "A dry bush with just a few tiny seeds left",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "A long-beaked finch on a flowering cactus",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/. Vẽ thay ảnh: Commons không có ảnh CC0/CC BY nào chụp chim sẻ xương rồng (Geospiza scandens) trên cây lê gai có hoa; ảnh gần nhất (Andrew Katsis, CC BY 4.0) chụp chim đậu trên cọc bê tông có sắt nên loại. Chim mỏ dài (beak long) đậu trên bẹ Opuntia có hoa vàng."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "Small insects crawling on green leaves",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_thin": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q2.q2_thin.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird's head with a thin, pointed beak",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_deep": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q2.q2_deep.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird's head with a big, deep beak",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_flat": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q2.q2_flat.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird's head with a flat, wide beak",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_hooked": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q2.q2_hooked.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird's head with a sharp, hooked beak",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "A finch standing on a rock beside hard seeds",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3.q3_beak": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q3.q3_beak.jpg",
+        "method": "drawn"
+      },
+      "title": "A finch with its beak picked out in orange",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3.q3_wing": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q3.q3_wing.jpg",
+        "method": "drawn"
+      },
+      "title": "A finch with its wing picked out in orange",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3.q3_tail": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q3.q3_tail.jpg",
+        "method": "drawn"
+      },
+      "title": "A finch with its tail picked out in orange",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3.q3_foot": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q3.q3_foot.jpg",
+        "method": "drawn"
+      },
+      "title": "A finch with its feet picked out in orange",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry, cracked island ground with a few spiky seeds",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_beak": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q4.q4_beak.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown finch with a slightly deeper beak",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_feathers": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q4.q4_feathers.jpg",
+        "method": "drawn"
+      },
+      "title": "A finch with bright yellow chest feathers",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_tail": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q4.q4_tail.jpg",
+        "method": "drawn"
+      },
+      "title": "A finch with an extra-long tail",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_song": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q4.q4_song.jpg",
+        "method": "drawn"
+      },
+      "title": "A finch singing with its beak open",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A green island covered in plants with tiny seeds",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_smaller": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q5.q5_smaller.jpg",
+        "method": "drawn"
+      },
+      "title": "Finches on green grass, most with small beaks",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_bigger": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q5.q5_bigger.jpg",
+        "method": "drawn"
+      },
+      "title": "A flock of finches, all with huge beaks",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_shrink": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q5.q5_shrink.jpg",
+        "method": "drawn"
+      },
+      "title": "The same finch twice, its beak smaller the second time",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_stop": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.q5.q5_stop.jpg",
+        "method": "drawn"
+      },
+      "title": "Deep-beaked parents with chicks of mixed beak shapes",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Large_ground_finch_(4229035966).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Large_ground_finch_%284229035966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Large ground finch (4229035966)",
+      "author": "Peter Wilton",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1135,
+        "top": 0,
+        "width": 0.8865,
+        "height": 1
+      },
+      "note": "SK-109 (designer 2, 05/12): Cận cảnh chim sẻ đất lớn (Geospiza magnirostris), mỏ rất dày nhìn nghiêng, nền xanh mờ; không vòng chân; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Cắt 4:3 bỏ bớt mép trái. Nguồn 3008×2000."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A dry year, then deep-beaked parents with deep-beaked young",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "vocab.finch": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.beak": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.crack": {
+      "same_as": "arrange.arrange_crack"
+    },
+    "vocab.record": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.vocab.record.jpg",
+        "method": "drawn"
+      },
+      "title": "An open notebook with drawings of three beaks",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "reward.woodpecker_finch": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/mo-chim-tren-dao.reward.woodpecker_finch.jpg",
+        "method": "drawn"
+      },
+      "title": "A small finch holding a thin spine in its beak",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai5.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/. Vẽ thay ảnh: không có ảnh CC0/CC BY nào chụp chim sẻ gõ kiến đang ngậm que hay gai (ảnh Katsis CC BY 4.0 ở Los Gemelos không có dụng cụ). Chim mỏ mảnh ngậm một chiếc gai xương rồng, đậu trên cành."
+    }
+  }
+}

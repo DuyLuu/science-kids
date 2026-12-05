@@ -603,6 +603,25 @@
           ],
           "chosen_at": "2026-12-04T05:31:50.012Z"
         },
+        "Biến thái là sự đổi dáng lớn của một con vật khi nó lớn lên.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "biến thái là sự đổi dáng lớn của một con vật khi nó lớn lên",
+            "biến thái là sự đổi dáng lớn của một con vật khi nó lớn lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.793Z"
+        },
         "Biết bay chỉ là một việc làm được. Dơi có lông mao, còn ong có sáu chân.": {
           "variant": 1,
           "flags_before": [
@@ -2569,6 +2588,25 @@
           ],
           "chosen_at": "2026-11-26T08:55:24.251Z"
         },
+        "Bướm nhạt cố gắng ẩn nấp hơn": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bướm nhạc cố gắng ẩn nấp hơn",
+            "bướm nhạc cố gắng ẩn nấp hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.795Z"
+        },
         "Bướm nếm vị bằng chân đấy!": {
           "variant": 1,
           "flags_before": [
@@ -2902,6 +2940,27 @@
           ],
           "chosen_at": "2026-11-19T23:12:23.960Z"
         },
+        "Bầy là một nhóm chim hay cừu đi cùng nhau.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "bày là một nhóm chim hay cừu đi cùng nhau",
+            "bày là một nhóm chim hay cừu đi cùng nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.656Z"
+        },
         "Bậc đá cạnh giếng ngày nào cũng bị ướt và bị cọ rửa. Thứ nào hợp nhất?": {
           "variant": 1,
           "flags_before": [
@@ -2960,6 +3019,25 @@
             4
           ],
           "chosen_at": "2026-11-29T20:05:32.014Z"
+        },
+        "Bắt chước là điều con vật học được. Hình dạng tai và bộ lông thì không học được.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bắt trước là điều con vật học được hình dạng tai và bộ lông thì không học được",
+            "bắt trước là điều con vật học được hình dạng tai và bộ lông thì không học được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.653Z"
         },
         "Bắt đầu từ buổi sáng. Em xếp theo thứ tự nhé.": {
           "variant": 1,
@@ -3294,6 +3372,25 @@
           ],
           "chosen_at": "2026-12-04T11:45:54.460Z"
         },
+        "Bọ cánh cứng ẩn mình": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bọ cánh cứng ẩn mình",
+            "bọ cánh cứng ẩn mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.782Z"
+        },
         "Bọ hứng sương": {
           "variant": 4,
           "flags_before": [
@@ -3312,6 +3409,27 @@
             4
           ],
           "chosen_at": "2026-12-04T06:43:28.310Z"
+        },
+        "Bọ nâu thường khó thấy hơn trên đất nâu. Vì vậy mỗi vòng còn lại nhiều bọ nâu hơn. Mỗi con còn lại sinh một con cùng màu. Sau vài vòng, phần lớn bọ có màu nâu. Chọn lọc tự nhiên cũng diễn ra như vậy, qua rất nhiều thế hệ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "bọ nâu thường khó thấy hơn trên đất nâu vì vậy mỗi vòng còn lại nhiều bọ nâu hơn mỗi con còn lại sinh một con cùng màu sau vài vòng phần lớn bọ có màu nâu chọn lọc tự nhiên cũng diễn ra như vậy qua rất nhiều thế hệ",
+            "bỏ nâu thường khó thấy hơn trên đất nâu vì vậy mỗi vòng còn lại nhiều bỏ nâu hơn mỗi con còn lại sinh một con cùng màu sau vài vòng phần lớn bỏ có màu nâu chọn lọc tự nhiên cũng diễn ra như vậy qua rất nhiều thế hệ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.791Z"
         },
         "Bọ rùa": {
           "variant": 3,
@@ -3590,6 +3708,27 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.849Z"
+        },
+        "Bộ lông nâu của con cú là nguỵ trang khi đậu trên vỏ cây.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "bộ lông nâu của con cú là nguy trang khi đậu trên vỏ cây",
+            "bộ lông nâu của con cú là nguy trang khi đậu trên vỏ cây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.727Z"
         },
         "Bộ não ghép ba tin lại để nhận ra dâu tây.": {
           "variant": 3,
@@ -4603,6 +4742,25 @@
           ],
           "chosen_at": "2026-12-04T12:13:57.318Z"
         },
+        "Chim non xám nở ra": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim non xám nở ra",
+            "chim non sám nở ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.679Z"
+        },
         "Chim non đang lớn cần gì để lớn tiếp?": {
           "variant": 0,
           "flags_before": [
@@ -4621,6 +4779,27 @@
             4
           ],
           "chosen_at": "2026-12-04T11:08:11.865Z"
+        },
+        "Chim non ửng hồng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "chim non ứng hồng",
+            "chim non ứng hồng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.681Z"
         },
         "Chim ruồi": {
           "variant": 0,
@@ -4724,6 +4903,44 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.880Z"
+        },
+        "Chim sẻ là những chú chim nhỏ, chủ yếu ăn hạt. Hơn mười loài chim sẻ sống trên quần đảo Ga-la-pa-gốt, giữa Thái Bình Dương. Chúng gần giống nhau về cỡ và màu lông. Khác biệt lớn nhất là hình dáng cái mỏ.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim sẻ là những chú chim nhỏ chủ yếu ăn hạt hơn mười loài chim sẻ sống trên quần đảo galapagos giữa thái bình dương chúng gần giống nhau về cỡ và màu lông khác biệt lớn nhất là hình dáng cái mỏ",
+            "chim sẻ là những chú chim nhỏ chủ yếu ăn hạt hơn mười loài chim sẻ sống trên quần đảo galapagos giữa thái bình dương chúng gần giống nhau về cỡ và màu lông khác biệt lớn nhất là hình dáng cái mỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.757Z"
+        },
+        "Chim sẻ mỏ to sống sót qua hạn hán": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim sẽ mỏ to sống sót qua hạng hán",
+            "chim sẽ mỏ to sống sót qua hạng háng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.795Z"
         },
         "Chim sẻ non nở ra trụi lông và nhắm mắt. Nó lấy thức ăn bằng cách nào?": {
           "variant": 3,
@@ -4944,6 +5161,25 @@
             4
           ],
           "chosen_at": "2026-11-10T17:03:49.033Z"
+        },
+        "Chiếc nắp ấm to nhất của nó cao hơn cây thước kẻ ở trường và chứa được hai lít!": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chiếc nắp ấm to nhất của nó cao hơn cây thước kẻ ở trường và chứa được hai lít",
+            "chiếc nắp ấm to nhất của nó cao hơn cây thước kẻ ở trường và chứa được hai lít"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.753Z"
         },
         "Chiếc răng nhọn này là manh mối cho biết con khủng long đã ăn gì.": {
           "variant": 4,
@@ -8220,6 +8456,27 @@
           ],
           "chosen_at": "2026-11-24T18:06:46.583Z"
         },
+        "Con non thừa hưởng đặc điểm từ bố mẹ, nhưng mỗi con hơi khác. Những con thích nghi tốt nhất sống sót và sinh con. Qua rất nhiều thế hệ, chọn lọc tự nhiên làm cả nhóm hợp với nơi sống.": {
+          "variant": 0,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [
+            "long_pause"
+          ],
+          "heard": [
+            "con non thừa hưởng đặc điểm từ bố mẹ nhưng mỗi con hơi khác những con thích nghi tốt nhất sống sót và sinh con qua rất nhiều thế hệ chọn lọc tự nhiên làm cả nhóm hợp với nơi sống",
+            "con non thừa hưởng đặc điểm từ bố mẹ nhưng mỗi con hơi khác những con thích nghi tốt nhất sống sót và sinh con qua rất nhiều thế hệ chọn lọc tự nhiên làm cả nhóm hợp với nơi sống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.799Z"
+        },
         "Con nào bơi dưới biển vào thời khủng long?": {
           "variant": 3,
           "flags_before": [
@@ -8779,6 +9036,25 @@
           ],
           "chosen_at": "2026-11-16T11:17:45.003Z"
         },
+        "Con nó nở ra màu xám": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con nó nở ra màu xám",
+            "con nó nở ra màu xám"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.683Z"
+        },
         "Con ong là một con vật thụ phấn chăm chỉ.": {
           "variant": 2,
           "flags_before": [
@@ -9136,6 +9412,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.897Z"
+        },
+        "Con thích nghi tốt nhất mới sống sót, không phải lúc nào cũng là con khoẻ nhất. Một con vật nhỏ, khéo ẩn mình có thể sống sót tốt nhất.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con thích nghi tốt nhất mới sống sót không phải lúc nào cũng là con khỏe nhất một con vật nhỏ khéo ẩn mình có thể sống sót tốt nhất",
+            "con thích nghi tốt nhất mới sống sót không phải lúc nào cũng là con khỏe nhất một con vật nhỏ khéo ẩn mình có thể sống sót tốt nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.798Z"
         },
         "Con thỏ ăn thịt.": {
           "variant": 1,
@@ -10694,6 +10989,25 @@
             4
           ],
           "chosen_at": "2026-12-04T13:47:25.253Z"
+        },
+        "Cá hồi đi chuyến này vào một mùa. Bao lâu một lần?": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cá hồi đi chuyến này vào một mùa bao lâu một lần",
+            "cá hồi đi chuyến này vào một mùa bao lâu một lần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.984Z"
         },
         "Cá là mồi của khủng long ăn thịt răng nhọn.": {
           "variant": 2,
@@ -12562,6 +12876,27 @@
           ],
           "chosen_at": "2026-12-03T03:36:28.442Z"
         },
+        "Các vì sao là hành tinh, hay là những mặt trời ở xa?": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "các vị sao là hành tinh hay là những mặt trời ở xa",
+            "các vì sao là hành tinh hay là những mặt trời ở xa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.985Z"
+        },
         "Các vì sao lấp lánh": {
           "variant": 0,
           "flags_before": [
@@ -13678,6 +14013,27 @@
           ],
           "chosen_at": "2026-11-16T11:17:45.034Z"
         },
+        "Cáo kit": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cáo kích",
+            "cáo kích"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.715Z"
+        },
         "Cát chỉ phủ lên xương lúc đầu thôi.": {
           "variant": 1,
           "flags_before": [
@@ -14087,6 +14443,25 @@
           ],
           "chosen_at": "2026-11-19T23:12:23.969Z"
         },
+        "Câu này sai. Cây làm thức ăn nhờ ánh nắng, còn côn trùng bù chất khoáng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "câu này sai cây làm thức ăn nhờ ánh nắng còn côn trùng bù chất khoáng",
+            "câu này sai cây làm thức ăn nhờ ánh nắng còn công trùng bù chất khoáng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.743Z"
+        },
         "Câu này sai. Cây tự làm ra thức ăn, còn con người phải ăn.": {
           "variant": 0,
           "flags_before": [
@@ -14206,6 +14581,25 @@
             4
           ],
           "chosen_at": "2026-12-03T01:50:37.953Z"
+        },
+        "Câu này sai. Hạt mang thông tin di truyền, không mang chỗ cong do gió.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "câu này sai hạt mang thông tin di truyền không mang chỗ cong do gió",
+            "câu này sai hạt mang thông tin di truyền không mang chỗ cong do gió"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.697Z"
         },
         "Câu này sai. Lá cây che bớt nước mưa rơi vào ống.": {
           "variant": 1,
@@ -15272,6 +15666,25 @@
           ],
           "chosen_at": "2026-12-04T07:29:01.723Z"
         },
+        "Câu này đúng. Phần lớn trứng ếch và nòng nọc không thành ếch trưởng thành.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "câu này đúng phần lớn chứng ếch và nòng nọc không thành ếch trưởng thành",
+            "câu này đúng phần lớn trứng ếch và nòng nọc không thành ếch trưởng thành"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.775Z"
+        },
         "Câu này đúng. Thiên Lang trông sáng hơn Ri-gen vì nó ở gần hơn nhiều.": {
           "variant": 4,
           "flags_before": [
@@ -15706,6 +16119,84 @@
           ],
           "chosen_at": "2026-11-14T05:58:42.008Z"
         },
+        "Cây bẫy ruồi là một loài cây ăn thịt.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cây bẫy rùi là một loài cây ăn thịt",
+            "cây bẫy rùi là một loài cây ăn thịt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.751Z"
+        },
+        "Cây bị gió mạnh uốn cong sẽ cho hạt mọc thành cây cong.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cây bị gió mạnh uống cong sẽ cho hạt mọc thành cây cong",
+            "cây bị gió mạnh uống cong sẽ cho hạt mọc thành cây cong"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.699Z"
+        },
+        "Cây cao xoè lá thành một mái che dày, gọi là tầng tán. Vài cây khổng lồ vươn cao hơn cả tầng tán. Bên dưới trời tối, nên nhiều cây mọc lá thật to để hứng chút ánh sáng yếu. Cây biểu sinh, như nhiều loài phong lan, mọc trên cành cao mà không chạm đất.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cây cao xòe lá thành một mái che dày gọi là tầng tán vài cây khổng lồ vương cao hơn cả tầng tán bên dưới trời tối nên nhiều cây mọc lá thật to để hứng chút ánh sáng yếu cây biểu sinh như nhiều loài phong lan mọc trên cành cao mà không chạm đất",
+            "cây cao xòe lá thành một mái che dày gọi là tầng tán vài cây khổng lồ vương cao hơn cả tầng tán bên dưới trời tối nên nhiều cây mọc lá thật to để hứng chút ánh sáng yếu cây biểu sinh như nhiều loài phong lan mọc trên cành cao mà không chạm đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.736Z"
+        },
+        "Cây cho thấy điều này rất rõ. Lấy hai cành giâm từ một cây, nên chúng giống hệt nhau. Trồng một cành ở chỗ nắng, một cành ở chỗ rất râm. Cành ở chỗ râm mọc cao, mảnh và nhợt nhạt. Cùng thông tin, khác môi trường, nên hai cây trông khác nhau.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cây cho thấy điều này rất rõ lấy hai cành dâm từ một cây nên chúng giống hệt nhau trồng một cành ở chỗ nắng một cành ở chỗ rất râm cành ở chỗ râm mọc cao mảnh và nhợt nhạt cùng thông tin khác môi trường nên hai cây trông khác nhau",
+            "cây cho thấy điều này rất rõ lấy hai cành dâm từ một cây nên chúng giống hệt nhau trồng một cành ở chỗ nắng một cành ở chỗ rất râm cành ở chỗ râm mọc cao mảnh và nhợt nhạt cùng thông tin khác môi trường nên hai cây trông khác nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.676Z"
+        },
         "Cây chà là mọc ở ốc đảo.": {
           "variant": 3,
           "flags_before": [
@@ -15806,6 +16297,44 @@
             4
           ],
           "chosen_at": "2026-11-10T02:15:02.198Z"
+        },
+        "Cây dương xỉ mọc trên cành là một cây biểu sinh.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cây dương sỉ mọc trên cành là một cây biểu sinh",
+            "cây dương sỉ mọc trên cành là một cây biểu sinh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.751Z"
+        },
+        "Cây gia đình cho thấy đặc điểm truyền qua các thế hệ thế nào. Các đường nối ông bà với bố mẹ, rồi bố mẹ với con. Em hãy nhìn một gia đình ngựa. Ngựa bà, ngựa mẹ và ngựa con đều có một vệt trắng trên mặt. Những đặc điểm khác thì đổi đi một chút qua mỗi đời.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cây gia đình cho thấy đặc điểm truyền qua các thế hệ thế nào các đường nối ông bà với bố mẹ rồi bố mẹ với con em hãy nhìn một gia đình ngựa ngựa bà ngựa mẹ và ngựa con đều có một vệt trắng trên mặt những đặc điểm khác thì đổi đi một chút qua mỗi đời",
+            "cây gia đình cho thấy đặc điểm truyền qua các thế hệ thế nào các đường nối ông bà với bố mẹ rồi bố mẹ với con em hãy nhìn một gia đình ngựa ngựa bà ngựa mẹ và ngựa con đều có một vệt trắng trên mặt những đặc điểm khác thì đổi đi một chút qua mỗi đời"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.632Z"
         },
         "Cây già": {
           "variant": 2,
@@ -15987,6 +16516,25 @@
             4
           ],
           "chosen_at": "2026-11-18T09:41:13.464Z"
+        },
+        "Cây này bám trên cành, gần ánh sáng, không cần đất.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cây này bám trên cành gần ánh sáng không cần đất",
+            "cây này bám trên cành gần ánh sáng không cần đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.742Z"
         },
         "Cây này mọc trên đất khô nứt nẻ. Rễ của nó tìm được rất nhiều nước.": {
           "variant": 1,
@@ -16633,6 +17181,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.919Z"
         },
+        "Có cây được tưới nhiều nước hơn": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có cây được tưới nhiều nước hơn",
+            "có cây được tưới nhiều nước hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.665Z"
+        },
         "Có dấu chân hoá thạch cho thấy cả đàn đi cùng nhau.": {
           "variant": 1,
           "flags_before": [
@@ -16847,6 +17414,27 @@
             4
           ],
           "chosen_at": "2026-11-27T08:17:41.211Z"
+        },
+        "Có loài cây biểu sinh giữ nước mưa trong một chiếc cốc bằng lá. Ếch tí hon còn nuôi nòng nọc trong đó!": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "có loài cây biểu sinh giữ nước mưa trong một chiếc cốc bằng lá ếch tí hòn còn nuôi nòng nọc trong đó",
+            "có loài cây biểu sinh giữ nước mưa trong một chiếc cốc bằng lá ếch tí hòn còn nuôi nòng nọc trong đó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.738Z"
         },
         "Có loài khủng long nhỏ còn có lông vũ.": {
           "variant": 0,
@@ -17297,6 +17885,44 @@
           ],
           "chosen_at": "2026-12-02T16:25:12.616Z"
         },
+        "Có thẻ đúng cho cả hai. Em nghĩ kỹ từng thẻ nhé.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có thẻ đúng cho cả hai em nghĩ kỹ từng thẻ nhé",
+            "có thẻ đúng cho cả hai em nghĩ kỹ từng thẻ nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.987Z"
+        },
+        "Có thể chúng thừa hưởng cỡ người khác nhau từ bố mẹ. Cũng có thể chúng ăn lượng thức ăn khác nhau. Cả bố mẹ và môi trường đều có thể góp phần.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có thể chúng thừa hưởng cỡ người khác nhau từ bố mẹ cũng có thể chúng ăn lượng thức ăn khác nhau cả bố mẹ và môi trường đều có thể góp phần",
+            "có thể chúng thừa hưởng cỡ người khác nhau từ bố mẹ cũng có thể chúng ăn lượng thức ăn khác nhau cả bố mẹ và môi trường đều có thể góp phần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.701Z"
+        },
         "Có vài vùng bờ biển mỗi ngày chỉ có một lần triều lên. Miền bắc Việt Nam và một phần vịnh Mê-hi-cô là như vậy.": {
           "variant": 0,
           "flags_before": [
@@ -17552,6 +18178,25 @@
             4
           ],
           "chosen_at": "2026-12-05T08:35:22.872Z"
+        },
+        "Cùng bố mẹ, mà mỗi mèo con một khác. Đó là biến dị!": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cùng bố mẹ mà mỗi mèo con một khác đó là biến dị",
+            "cùng bố mẹ mà mỗi mèo con một khác đó là biến dị"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.649Z"
         },
         "Cùng một lượng ánh sáng trải ra nhiều ô hơn, nên mỗi ô nhận ít sáng hơn. Nắng mùa đông chiếu thấp cũng trải ra như vậy. Mỗi chỗ trên mặt đất nhận ít hơi ấm hơn, nên ấm lên chậm hơn.": {
           "variant": 1,
@@ -18346,6 +18991,25 @@
             8
           ],
           "chosen_at": "2026-12-03T03:30:09.954Z"
+        },
+        "Cẩm tú cầu": {
+          "variant": 2,
+          "flags_before": [
+            "engine_retry"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cẩm tú cầu",
+            "cẩm tú cầu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.703Z"
         },
         "Cắm bông hoa trắng vào nước pha màu xanh. Cánh hoa sẽ ngả xanh.": {
           "variant": 1,
@@ -20835,6 +21499,27 @@
           ],
           "chosen_at": "2026-11-25T15:23:24.359Z"
         },
+        "Dơi bay ra buổi tối": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dơi bay ra buổi tối",
+            "giời bay ra buổi tối"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.981Z"
+        },
         "Dơi biết bay. Điều gì làm dơi là động vật có vú?": {
           "variant": 0,
           "flags_before": [
@@ -21047,6 +21732,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:28.013Z"
+        },
+        "Dơi thức dậy khi trời tối. Bao lâu một lần?": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dơi thức dậy khi trời tối bao lâu một lần",
+            "giời thức dậy khi trời tối bao lâu một lần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.982Z"
         },
         "Dơi treo mình được trên một cành cây mảnh.": {
           "variant": 2,
@@ -23250,6 +23956,25 @@
           ],
           "chosen_at": "2026-12-05T00:31:47.265Z"
         },
+        "Em lần theo một vòng quay của Trái Đất, từ lúc Mặt Trời mọc.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em lần theo một vòng quay của trái đất từ lúc mặt trời mọc",
+            "em lần theo một vòng quay của trái đất từ lúc mặt trời mọc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.978Z"
+        },
         "Em lần theo ánh Mặt Trời đi qua từng hình nhé.": {
           "variant": 1,
           "flags_before": [
@@ -24420,6 +25145,25 @@
           ],
           "chosen_at": "2026-11-17T18:08:12.604Z"
         },
+        "Em nghĩ tới những con bọ nâu nhỏ trên đất nâu.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ tới những con bọ nâu nhỏ trên đất nâu",
+            "em nghĩ tới những con bọ nâu nhỏ trên đất nâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.797Z"
+        },
         "Em nghĩ tới những gợn sóng trên mặt ao.": {
           "variant": 0,
           "flags_before": [
@@ -25269,6 +26013,27 @@
           ],
           "chosen_at": "2026-11-18T20:03:42.042Z"
         },
+        "Em nghĩ xem chỗ cong ấy từ đâu ra, và hạt mang theo điều gì.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "em nghĩ xem chỗ cong ấy từ đâu ra và hạt mang theo điều gì",
+            "em nghĩ xem chỗ công ấy từ đâu ra và hạt mang theo điều gì"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.695Z"
+        },
         "Em nghĩ xem con nào có lông mao và nuôi con bằng sữa.": {
           "variant": 0,
           "flags_before": [
@@ -25471,6 +26236,25 @@
           ],
           "chosen_at": "2026-12-05T07:14:34.518Z"
         },
+        "Em nghĩ xem em sẽ dùng dụng cụ gì để gắp một vật nhỏ xíu.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem em sẽ dùng dụng cụ gì để gắp một vật nhỏ xíu",
+            "em nghĩ xem em sẽ dùng dụng cụ gì để gắp một vật nhỏ xíu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.762Z"
+        },
         "Em nghĩ xem hơi nước gặp lạnh thì tạo ra gì nhé.": {
           "variant": 0,
           "flags_before": [
@@ -25628,6 +26412,25 @@
             4
           ],
           "chosen_at": "2026-12-03T10:47:14.371Z"
+        },
+        "Em nghĩ xem mỗi hạt nhận đặc điểm từ đâu, và cây nào cho nhiều hạt hơn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem mỗi hạt nhận đặc điểm từ đâu và cây nào cho nhiều hạt hơn",
+            "em nghĩ xem mỗi hạt nhận đặc điểm từ đâu và cây nào cho nhiều hạt hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.746Z"
         },
         "Em nghĩ xem mỗi loại nguội đi ở đâu.": {
           "variant": 4,
@@ -26148,6 +26951,27 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:44.956Z"
+        },
+        "Em nghĩ xem vì sao bọ nâu dần phủ kín đất nâu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "em nghĩ xem vì sao bỏ nâu dần phủ kính đất nâu",
+            "em nghĩ xem vì sao bọ nâu dần phủ kính đất nâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.791Z"
         },
         "Em nghĩ xem vì sao hòn đá nặng chìm được trong mật ong, mà không chìm qua cục đá lạnh.": {
           "variant": 2,
@@ -26741,6 +27565,25 @@
             4
           ],
           "chosen_at": "2026-11-28T22:06:47.746Z"
+        },
+        "Em nhìn kỹ nhé. Lông mèo con này phần lớn đen hay trắng?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nhìn kỹ nhé lông mèo con này phần lớn đen hay trắng",
+            "em nhìn kỹ nhé lông mèo con này phần lớn đen hay trắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.633Z"
         },
         "Em nhìn kỹ nhé. Mỗi thứ ở đâu?": {
           "variant": 0,
@@ -30072,6 +30915,25 @@
           ],
           "chosen_at": "2026-12-02T23:33:54.889Z"
         },
+        "Em xếp các mèo con lên trục, từ ít lông trắng tới nhiều lông trắng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em xếp các mèo con lên chục từ ít lông trắng tới nhiều lông trắng",
+            "em xếp các mèo con lên trục từ ít lông trắng tới nhiều lông trắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.632Z"
+        },
         "Em xếp các nơi theo loại đất ở đó nhé.": {
           "variant": 1,
           "flags_before": [
@@ -32429,6 +33291,25 @@
           ],
           "chosen_at": "2026-12-04T10:38:58.339Z"
         },
+        "Gần Mặt Trời": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gần mặt trời",
+            "gần mặt trời"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.987Z"
+        },
         "Gần hết thân nó nằm trong vỏ ốc. Vì sao nhỉ?": {
           "variant": 0,
           "flags_before": [
@@ -32447,6 +33328,25 @@
             4
           ],
           "chosen_at": "2026-12-05T00:45:04.683Z"
+        },
+        "Gần như trắng hết, chỉ có đuôi đen. Em so với các mèo con khác nhé.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gần như trắng hết chỉ có đuôi đen em so với các mèo con khác nhé",
+            "gần như trắng hết chỉ có đuôi đen em so với các mèo con khác nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.644Z"
         },
         "Gần xích đạo, Mặt Trời buổi trưa ở cao trên trời quanh năm. Nắng chiếu xuống mặt đất gần như thẳng đứng. Vì vậy tháng nào cũng ấm hay nóng. Rừng mưa ở A-ma-dôn, Công-gô và In-đô-nê-xi-a không bao giờ có mùa lạnh.": {
           "variant": 1,
@@ -37602,6 +38502,25 @@
           ],
           "chosen_at": "2026-11-12T06:30:07.179Z"
         },
+        "Không con vật nào chọn được đặc điểm của mình. Nó sinh ra đã có.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "không con vật nào chọn được đặc điểm của mình nó sinh ra đã có",
+            "không con vật nào chọn được đặc điểm của mình nó sinh ra đã có"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.653Z"
+        },
         "Không có gió, chẳng có gì đẩy diều lên.": {
           "variant": 0,
           "flags_before": [
@@ -38098,6 +39017,25 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:45.001Z"
+        },
+        "Không, da lành lặn": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "không da lành lặng",
+            "không da lành lặng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.679Z"
         },
         "Khúc gỗ cổ": {
           "variant": 1,
@@ -39528,6 +40466,25 @@
           ],
           "chosen_at": "2026-11-14T13:04:33.617Z"
         },
+        "Leo lên phía ánh sáng": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "leo lên phía ánh sáng",
+            "leo lên phía ánh sáng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.740Z"
+        },
         "Leo một ngọn núi cao giống như đi về phía một cực. Càng lên cao, trời càng lạnh. Trên núi Ki-li-man-gia-rô gần xích đạo, chân núi nóng, khô, có đồng cỏ. Lên cao hơn, mây hình thành và rừng mây mù mọc lên. Trên tầng mây là sa mạc đá lạnh và khô. Đỉnh núi phủ băng.": {
           "variant": 0,
           "flags_before": [
@@ -39666,6 +40623,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.900Z"
+        },
+        "Loài hoa đổi màu theo đất": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "loài hoa đổi màu theo đất",
+            "loài hoa đổi màu theo đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.703Z"
         },
         "Loài người chúng ta bắt đầu ở châu Phi khoảng ba trăm nghìn năm trước. Dần dần, con người đi tới mọi châu lục, trừ châu Nam Cực. Họ còn làm ra tranh. Có những bức vẽ trên vách hang ở In-đô-nê-xi-a đã hơn bốn mươi nghìn năm tuổi.": {
           "variant": 0,
@@ -40295,6 +41271,26 @@
           ],
           "chosen_at": "2026-12-04T06:54:23.795Z"
         },
+        "Lá xanh của cây vẫn làm thức ăn nhờ ánh nắng. Côn trùng bù chất khoáng còn thiếu.": {
+          "variant": 1,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lá xanh của cây vẫn làm thức ăn nhờ ánh nắng côn trùng bù chất khoáng còn thiếu",
+            "lá xanh của cây vẫn làm thức ăn nhờ ánh nắng công trùng bù chất khoáng còn thiếu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.746Z"
+        },
         "Lá xanh xoè rộng để hứng ánh nắng.": {
           "variant": 2,
           "flags_before": [
@@ -40507,6 +41503,44 @@
             4
           ],
           "chosen_at": "2026-11-14T13:04:33.613Z"
+        },
+        "Lông sáng màu hơn": {
+          "variant": 3,
+          "flags_before": [
+            "cut_end"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lông sáng màu hơn",
+            "lông sáng màu hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.764Z"
+        },
+        "Lông trắng rất nổi trên cát vàng. Và cái nóng mới là chuyện lớn hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lông trắng rất nổi trên cát vàng và cái nóng mới là chuyện lớn hơn",
+            "lông trắng rất nổi trên cát vàng và cái nóng mới là chuyện lớn hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.727Z"
         },
         "Lông vịt không thấm nước.": {
           "variant": 1,
@@ -40817,6 +41851,27 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:45.028Z"
+        },
+        "Lạc đà sống ở sa mạc nóng và khô. Bàn chân rộng giúp nó không lún xuống cát. Lông mi dài che cho cát khỏi bay vào mắt. Cái bướu trữ mỡ, nên nó có thể nhịn ăn nhiều ngày. Mỗi đặc điểm ấy giúp lạc đà sống được ở nơi của nó.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "lạc đà sống ở sa mạc nóng và khô bàn chân rộng giúp nó không lúng xuống cát lông mi dài che cho cát khỏi bay vào mắt cái bướu chữ mỡ nên nó có thể nhìn ăn nhiều ngày mỗi đặc điểm ấy giúp lạc đà sống được ở nơi của nó",
+            "lạc đà sống ở sa mạc nóng và khô bàn chân rộng giúp nó không lúng xuống cát lông mi dài che cho cát khỏi bay vào mắt cái bướu chữ mỡ nên nó có thể nhìn ăn nhiều ngày mỗi đặc điểm ấy giúp lạc đà sống được ở nơi của nó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.704Z"
         },
         "Lạp Hộ là một chòm sao mà gần như ở đâu ta cũng thấy được.": {
           "variant": 0,
@@ -42578,6 +43633,27 @@
           ],
           "chosen_at": "2026-11-10T17:03:49.017Z"
         },
+        "Màu hồng mới ửng nhẹ. Chim đã ăn lâu rồi, hay mới một thời gian?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "màu hồng mới ứng nhẹ chim đã ăn lâu rồi hay mới một thời gian",
+            "màu hồng mới ứng nhẹ chim đã ăn lâu rồi hay mới một thời gian"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.681Z"
+        },
         "Màu đỏ luôn nằm ở mép ngoài cầu vồng.": {
           "variant": 0,
           "flags_before": [
@@ -42617,6 +43693,25 @@
             4
           ],
           "chosen_at": "2026-12-02T13:51:25.485Z"
+        },
+        "Màu đỏ là do đá có gỉ sắt. Có phải hành tinh đá không?": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "màu đỏ là do đá có dĩ sắc có phải hành tinh đá không",
+            "màu đỏ là do đá có dĩ sắc có phải hành tinh đá không"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.987Z"
         },
         "Mác-ma có trước. Khi mác-ma nguội đi, đá mác-ma hình thành.": {
           "variant": 1,
@@ -43637,6 +44732,122 @@
           ],
           "chosen_at": "2026-11-14T13:55:59.694Z"
         },
+        "Mèo con cằm trắng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mèo con cầm trắng",
+            "mèo con cầm trắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.633Z"
+        },
+        "Mèo con của cùng một cặp bố mẹ lúc nào cũng giống hệt nhau.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo con của cùng một cặp bố mẹ lúc nào cũng giống hệt nhau",
+            "mèo con của cùng một cặp bố mẹ lúc nào cũng giống hệt nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.665Z"
+        },
+        "Mèo con lớn lên thành mèo, không bao giờ thành chó. Con luôn cùng loài với bố mẹ. Con cũng trông rất giống bố mẹ. Ngựa con có chân dài và bờm, cũng như ngựa bố và ngựa mẹ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo con lớn lên thành mèo không bao giờ thành chó con luôn cùng loài với bố mẹ con cũng trông rất giống bố mẹ ngựa con có chân dài và bờm cũng như ngựa bố và ngựa mẹ",
+            "mèo con lớn lên thành mèo không bao giờ thành chó con luôn cùng loài với bố mẹ con cũng trông rất giống bố mẹ ngựa con có chân dài và bờm cũng như ngựa bố và ngựa mẹ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.628Z"
+        },
+        "Mèo con đi tất trắng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo con đi tất trắng",
+            "mèo con đi tất trắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.633Z"
+        },
+        "Mèo con đuôi đen": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo con đuôi đen",
+            "mèo con đuôi đen"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.638Z"
+        },
+        "Mèo con đốm đen": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo con đốm đen",
+            "mèo con đốm đen"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.637Z"
+        },
         "Mèo có bốn chân.": {
           "variant": 2,
           "flags_before": [
@@ -43733,6 +44944,44 @@
             4
           ],
           "chosen_at": "2026-12-04T10:38:58.325Z"
+        },
+        "Mèo mẹ": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo mẹ",
+            "mèo mẹ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.637Z"
+        },
+        "Mèo mẹ đã đặt sẵn. Mèo con nào ít lông trắng hơn mẹ?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo mẹ đã đặt sẵn mèo con nào ít lông trắng hơn mẹ",
+            "mèo mẹ đã đặt sẵn mèo con nào ít lông trắng hơn mẹ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.646Z"
         },
         "Mèo mẹ, lợn mẹ đẻ ra con.": {
           "variant": 0,
@@ -45930,6 +47179,48 @@
           ],
           "chosen_at": "2026-12-05T07:14:34.510Z"
         },
+        "Mỏ quặp là mỏ của loài chim săn những con vật lớn hơn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mỏ quạp là mỏ của loài chim săn những con vật lớn hơn",
+            "mỏ quạp là mỏ của loài chim săn những con vật lớn hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.763Z"
+        },
+        "Mỏ quặp, sắc": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mỏ quạp sắt",
+            "mỏ quạp sắc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.762Z"
+        },
         "Mỗi bộ phận bên trong làm một việc riêng.": {
           "variant": 2,
           "flags_before": [
@@ -46265,6 +47556,25 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.959Z"
+        },
+        "Mỗi mèo con nhận một kiểu pha trộn đặc điểm riêng từ cả bố và mẹ. Vì vậy các mèo con trong một lứa khác nhau.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mỗi mèo con nhận một kiểu pha trộn đặc điểm riêng từ cả bố và mẹ vì vậy các mèo con trong một lứa khác nhau",
+            "mỗi mèo con nhận một kiểu pha trộn đặc điểm riêng từ cả bố và mẹ vì vậy các mèo con trong một lứa khác nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.665Z"
         },
         "Mỗi mùa đông trên Sao Hoả, một phần không khí đóng băng phủ lên các chỏm băng!": {
           "variant": 2,
@@ -46694,6 +48004,27 @@
           ],
           "chosen_at": "2026-12-04T06:43:28.280Z"
         },
+        "Một chú chó con có tai cụp giống mẹ và lông xoăn giống bố. Vì sao?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "một chú chó con có tai cực giống mẹ và lông xoăn giống bố vì sao",
+            "một chú chó con có tai cực giống mẹ và lông xoăn giống bố vì sao"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.653Z"
+        },
         "Một chú ong nhỏ có trốn vào trong được không?": {
           "variant": 0,
           "flags_before": [
@@ -46736,6 +48067,27 @@
           ],
           "chosen_at": "2026-12-04T07:11:07.862Z"
         },
+        "Một con thằn lằn sa mạc lần lượt nhấc chân lên cho mát trên cát nóng. Đây là gì?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "một con thằng lằn sa mạc lần lượt nhất chân lên cho mát trên cát nóng đây là gì",
+            "một con thằng lặng sa mạc lần lượt nhất chân lên cho mát trên cát nóng đây là gì"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.721Z"
+        },
         "Một con vật chết là chuyện bình thường. Tuyệt chủng hàng loạt làm mất cả loài.": {
           "variant": 0,
           "flags_before": [
@@ -46775,6 +48127,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.838Z"
+        },
+        "Một cái ao không nuôi nổi hàng nghìn con ếch, nên phần lớn không lớn nổi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một cái ao không nuôi nổi hàng nghìn con ếch nên phần lớn không lớn nổi",
+            "một cái ao không nuôi nổi hàng nghìn con ếch nên phần lớn không lớn nổi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.775Z"
         },
         "Một cái ao trong vắt ngả màu xanh sau vài tuần trời ấm và nắng. Chuyện gì đã xảy ra?": {
           "variant": 2,
@@ -47010,6 +48381,25 @@
             4
           ],
           "chosen_at": "2026-12-05T08:35:22.887Z"
+        },
+        "Một loài, hai màu": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một loài hai màu",
+            "một loài hai màu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.800Z"
         },
         "Một lần mờ có thể do điều khác gây ra. Hành tinh cứ quay mãi, nên nó đi ngang hết lần này tới lần khác. Những lần mờ lặp lại cách đều nhau cho thấy có hành tinh.": {
           "variant": 3,
@@ -47550,6 +48940,27 @@
           ],
           "chosen_at": "2026-11-10T16:09:30.460Z"
         },
+        "Na chưa đúng. Chim sẻ mỏ to hơn sống sót; không con nào tự mọc mỏ mới.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nà chưa đúng chim sẽ mỏ to hơn sống sót không con nào tự mọc mỏ mới",
+            "nà chưa đúng chim sẽ mỏ to hơn sống sót không con nào tự mọc mỏ mới"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.768Z"
+        },
         "Na chưa đúng. Châu Á là một châu lục, có nhiều quốc gia.": {
           "variant": 0,
           "flags_before": [
@@ -47570,6 +48981,27 @@
             4
           ],
           "chosen_at": "2026-11-09T09:10:02.279Z"
+        },
+        "Na chưa đúng. Chỉ cây có bố mẹ mang bẫy mới bắt được côn trùng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nà chưa đúng chỉ cây có bố mẹ mang bẫy mới bắt được côn trùng",
+            "nà chưa đúng chỉ cây có bố mẹ mang bẫy mới bắt được côn trùng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.748Z"
         },
         "Na chưa đúng. Chỉ những gì từng sống mới thành hoá thạch.": {
           "variant": 4,
@@ -48764,6 +50196,25 @@
           ],
           "chosen_at": "2026-11-02T07:27:17.369Z"
         },
+        "Ngay cả mèo con sinh cùng một ngày cũng có bộ lông và cỡ người khác nhau.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngay cả mèo con sinh cùng một ngày cũng có bộ lông và cỡ người khác nhau",
+            "ngay cả mèo con sinh cùng một ngày cũng có bộ lông và cỡ người khác nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.668Z"
+        },
         "Ngay ngày đầu tiên, gà con đã biết đi và biết mổ.": {
           "variant": 0,
           "flags_before": [
@@ -49118,6 +50569,48 @@
           ],
           "chosen_at": "2026-12-03T06:57:27.300Z"
         },
+        "Nguỵ trang": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nguy trang",
+            "nguyễn trang"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.723Z"
+        },
+        "Nguỵ trang là màu sắc hay hoa văn giúp con vật ẩn mình.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nguy trang là màu sắc hay hoa văn giúp con vật ẩn mình",
+            "nguyễn trang là màu sắc hay hoa văn giúp con vật ẩn mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.723Z"
+        },
         "Ngà là chiếc răng dài của voi ma mút. Nó không liên quan tới biển.": {
           "variant": 1,
           "flags_before": [
@@ -49317,6 +50810,27 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.945Z"
+        },
+        "Ngày xưa, nhà khoa học Sác-lơ Đác-uyn từng thu thập vài con chim sẻ này. Rất lâu sau, các nhà khoa học khác ghi chép mọi con chim sẻ trên một hòn đảo nhỏ. Năm nào họ cũng đo từng chiếc mỏ, ghi lại mỗi con ăn gì. Nhờ vậy, khi thời tiết đổi, họ thấy được chuyện gì xảy ra.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ngày xưa nhà khoa học sackler darwin từng thu thập vài con chim sẻ này rất lâu sau các nhà khoa học khác ghi chép mọi con chim sẻ trên một hòn đảo nhỏ năm nào họ cũng đo từng chiếc mỏ ghi lại mỗi con ăn gì nhờ vậy khi thời tiết đổi họ thấy được chuyện gì xảy ra",
+            "ngày xưa nhà khoa học sackler darwin từng thu thập vài con chim sẻ này rất lâu sau các nhà khoa học khác ghi chép mọi con chim sẻ trên một hòn đảo nhỏ năm nào họ cũng đo từng chiếc mỏ ghi lại mỗi con ăn gì nhờ vậy khi thời tiết đổi họ thấy được chuyện gì xảy ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.757Z"
         },
         "Ngó dâu tây chạm đất ở đâu là ra rễ ở đó.": {
           "variant": 0,
@@ -49854,6 +51368,26 @@
           ],
           "chosen_at": "2026-12-04T08:02:46.732Z"
         },
+        "Ngồi ngoài nắng": {
+          "variant": 1,
+          "flags_before": [
+            "asr",
+            "cut_end"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngồi ngoài nắng",
+            "ngồi ngoài nắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.710Z"
+        },
         "Ngủ ban ngày": {
           "variant": 3,
           "flags_before": [
@@ -50308,6 +51842,25 @@
             4
           ],
           "chosen_at": "2026-12-04T05:31:50.024Z"
+        },
+        "Nhiều đặc điểm phụ thuộc vào cả hai. Hạt hướng dương mang thông tin để cây mọc cao. Nhưng thiếu nước và ánh sáng, cây vẫn thấp. Cỡ to nhỏ của chó con vừa do bố mẹ, vừa do thức ăn. Để thử xem điều nào quan trọng, nhà khoa học đổi một thứ, giữ nguyên mọi thứ khác.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nhiều đặc điểm phụ thuộc vào cả hai hạt hướng dương mang thông tin để cây mọc cao nhưng thiếu nước và ánh sáng cây vẫn thấp cỡ to nhỏ của chó con vừa do bố mẹ vừa do thức ăn để thử xem điều nào quan trọng nhà khoa học đổi một thứ giữ nguyên mọi thứ khác",
+            "nhiều đặc điểm phụ thuộc vào cả hai hạt hướng dương mang thông tin để cây mọc cao nhưng thiếu nước và ánh sáng cây vẫn thấp cỡ to nhỏ của chó con vừa do bố mẹ vừa do thức ăn để thử xem điều nào quan trọng nhà khoa học đổi một thứ giữ nguyên mọi thứ khác"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.678Z"
         },
         "Nhiệt kế cho biết không khí nóng tới mức nào.": {
           "variant": 1,
@@ -52139,6 +53692,27 @@
           ],
           "chosen_at": "2026-12-04T11:45:54.443Z"
         },
+        "Nòng nọc có đuôi và chưa có chân. Nó còn thay đổi nhiều.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nọc nọc có đuôi và chưa có chân nó còn thay đổi nhiều",
+            "nòng nọc có đuôi và chưa có chân nó còn thay đổi nhiều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.621Z"
+        },
         "Nòng nọc có đuôi và không có chân. Nó trông rất khác con ếch.": {
           "variant": 0,
           "flags_before": [
@@ -52390,6 +53964,27 @@
           ],
           "chosen_at": "2026-11-24T18:06:46.588Z"
         },
+        "Nòng nọc trông khác con ếch": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nồng nọc trông khác con ếch",
+            "nòng nọc trông khác con ếch"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.661Z"
+        },
         "Nòng nọc trông y như một con ếch nhỏ.": {
           "variant": 0,
           "flags_before": [
@@ -52427,6 +54022,27 @@
             4
           ],
           "chosen_at": "2026-12-04T11:45:54.475Z"
+        },
+        "Nòng nọc và ếch là cùng một con vật ở hai độ tuổi.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nồng nọc và ếch là cùng một con vật ở hai độ tuổi",
+            "nòng nọc và ếch là cùng một con vật ở hai độ tuổi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.663Z"
         },
         "Nó bay ngoài vũ trụ, cháy sáng trong không khí, rồi rơi xuống đất.": {
           "variant": 1,
@@ -52682,6 +54298,25 @@
             4
           ],
           "chosen_at": "2026-12-03T10:47:14.377Z"
+        },
+        "Nó ngậm một chiếc gai xương rồng để khều côn trùng ra khỏi gỗ!": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nó ngậm một chiếc gai sương rồng để khều công trùng ra khỏi gỗ",
+            "nó ngậm một chiếc gai sương rồng để khều côn trùng ra khỏi gỗ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.771Z"
         },
         "Nó ngọ nguậy. Nó có phải con vật không?": {
           "variant": 1,
@@ -53458,6 +55093,25 @@
           ],
           "chosen_at": "2026-11-24T18:06:46.449Z"
         },
+        "Nơi lạnh hơn": {
+          "variant": 1,
+          "flags_before": [
+            "cut_end"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nơi lạnh hơn",
+            "nơi lạnh hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.718Z"
+        },
         "Nơi mình sống chỉ là phần nhỏ của Trái Đất.": {
           "variant": 0,
           "flags_before": [
@@ -53535,6 +55189,25 @@
             4
           ],
           "chosen_at": "2026-12-04T07:50:44.966Z"
+        },
+        "Nơi sống là chỗ con vật ở. Chỉ mặt hồ thì không nhuộm hồng được.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nơi sống là chỗ con vật ở chỉ mặt hồ thì không nhuộm hồng được",
+            "nơi sống là chỗ con vật ở chỉ mặc hồ thì không nhuộm hồng được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.693Z"
         },
         "Nơi xa, nước trồi lên": {
           "variant": 1,
@@ -54077,6 +55750,25 @@
             4
           ],
           "chosen_at": "2026-11-29T06:53:11.289Z"
+        },
+        "Nước mưa chảy khỏi lá. Mưa không kéo được lá thành hình mới.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nước mưa chảy khỏi lá mưa không kéo được lá thành hình mới",
+            "nước mưa chảy khỏi lá mưa không kéo được lá thành hình mới"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.748Z"
         },
         "Nước mưa thấm vào lớp đất rừng mềm xốp.": {
           "variant": 3,
@@ -58540,6 +60232,25 @@
           ],
           "chosen_at": "2026-11-10T02:15:02.161Z"
         },
+        "Rơi tới mặt đất": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "rơi tới mặt đất",
+            "rơi tới mặt đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.987Z"
+        },
         "Rơm giữ ẩm cho đất, rễ cây giữ đất lại.": {
           "variant": 0,
           "flags_before": [
@@ -59944,6 +61655,25 @@
           ],
           "chosen_at": "2026-12-03T00:25:52.956Z"
         },
+        "Sao Thiên Vương xanh nhạt chưa phải xa nhất. Hành tinh nào xa nhất?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sao thiên vương xanh nhạt chưa phải xa nhất hành tinh nào xa nhất",
+            "sao thiên vương xanh nhạt chưa phải xa nhất hành tinh nào xa nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.987Z"
+        },
         "Sao Thổ chủ yếu là khí nhẹ. Nếu có một bồn nước khổng lồ, nó sẽ nổi!": {
           "variant": 0,
           "flags_before": [
@@ -60296,6 +62026,27 @@
           ],
           "chosen_at": "2026-12-03T01:01:14.643Z"
         },
+        "Sau ba vòng, bọ màu nào nhiều nhất?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "sau ba vòng bọ màu nào nhiều nhất",
+            "sau ba vòng bỏ màu nào nhiều nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.786Z"
+        },
         "Sau bông hoa là gì?": {
           "variant": 1,
           "flags_before": [
@@ -60587,6 +62338,25 @@
             4
           ],
           "chosen_at": "2026-12-05T05:57:23.417Z"
+        },
+        "Sinh vật sinh ra nhiều con hơn số có thể sống sót, và mỗi con hơi khác nhau. Một con rùa biển đẻ khoảng một trăm trứng mỗi lần. Một cây bồ công anh cho hàng trăm hạt. Tất cả cạnh tranh để giành thức ăn và chỗ ở. Có rùa con bò nhanh hơn những con khác một chút.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sinh vật sinh ra nhiều con hơn số có thể sống sót và mỗi con hơi khác nhau một con rùa biển đẻ khoảng một trăm trứng mỗi lần một cây bồ công anh cho hàng trăm hạt tất cả cạnh tranh để dành thức ăn và chỗ ở có rùa con bò nhanh hơn những con khác một chút",
+            "sinh vật sinh ra nhiều con hơn số có thể sống sót và mỗi con hơi khác nhau một con rùa biển đẻ khoảng một trăm trứng mỗi lần một cây bồ công anh cho hàng trăm hạt tất cả cạnh tranh để dành thức ăn và chỗ ở có rùa con bò nhanh hơn những con khác một chút"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.778Z"
         },
         "Sinh vật thay đổi rất chậm, qua rất nhiều thế hệ. Mỗi con non hơi khác bố mẹ nó một chút. Không con vật nào tự đổi cơ thể để hợp với nơi sống. Những khác biệt nhỏ dần dần cộng lại. Khi một nhóm sinh vật thay đổi như vậy, ta nói nhóm đó tiến hoá.": {
           "variant": 2,
@@ -60998,6 +62768,25 @@
           ],
           "chosen_at": "2026-11-22T10:24:11.841Z"
         },
+        "Sâu bướm phải hoá thành bướm rồi mới giống bố mẹ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sâu bướm phải hóa thành bướm rồi mới giống bố mẹ",
+            "sâu bướm phải hóa thành bướm rồi mới giống bố mẹ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.624Z"
+        },
         "Sâu bọ cần lá và hoa. Khi nào thì có nhiều?": {
           "variant": 1,
           "flags_before": [
@@ -61073,6 +62862,25 @@
             4
           ],
           "chosen_at": "2026-12-03T10:47:14.366Z"
+        },
+        "Sâu non của nó trông y hệt một cành cây nhỏ, nên chim bay ngang qua mà không thấy!": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sâu non của nó trông y hệt một cành cây nhỏ nên chim bay ngang qua mà không thấy",
+            "sâu non của nó trông y hệt một cành cây nhỏ nên chim bay ngang qua mà không thấy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.800Z"
         },
         "Sâu non nở ra ngay trên lá cải.": {
           "variant": 1,
@@ -62191,6 +63999,25 @@
           ],
           "chosen_at": "2026-11-16T11:17:45.013Z"
         },
+        "Sư tử trắng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sư tử trắng",
+            "sư tử trắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.668Z"
+        },
         "Sương chỉ lấp lánh dưới nắng sớm.": {
           "variant": 1,
           "flags_before": [
@@ -63230,6 +65057,25 @@
           ],
           "chosen_at": "2026-12-05T06:40:33.139Z"
         },
+        "Tai nhỏ, nhiều lông rất ít mất nhiệt. Điều đó giúp nhiều nhất ở đâu?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tai nhỏ nhiều lông rất ít mất nhiệt điều đó giúp nhiều nhất ở đâu",
+            "tai nhỏ nhiều lông rất ít mất nhiệt điều đó giúp nhiều nhất ở đâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.712Z"
+        },
         "Tai thỏ đón lấy tiếng kêu": {
           "variant": 0,
           "flags_before": [
@@ -63270,6 +65116,25 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:45.023Z"
+        },
+        "Tai to giúp toả nhiệt. Nhưng đây có phải đôi tai to nhất không?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tai to giúp tỏa nhiệt nhưng đây có phải đôi tai to nhất không",
+            "tai to giúp tỏa nhiệt nhưng đây có phải đôi tai to nhất không"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.717Z"
         },
         "Tai to và da trơn làm mất nhiệt. Voi ma mút sống nơi giá lạnh.": {
           "variant": 2,
@@ -63331,6 +65196,25 @@
             4
           ],
           "chosen_at": "2026-12-05T06:40:33.140Z"
+        },
+        "Tai và bộ lông của nó cỡ vừa. Em so với các con cáo khác nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tai và bộ lông của nó cỡ vừa em so với các con cáo khác nhé",
+            "tai và bộ lông của nó cỡ vừa em so với các con cáo khác nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.714Z"
         },
         "Tai để nghe, mắt để nhìn, mũi để ngửi.": {
           "variant": 4,
@@ -64061,6 +65945,27 @@
           ],
           "chosen_at": "2026-12-04T04:37:34.949Z"
         },
+        "Thân cong vì gió là đặc điểm có được trong đời sống. Hạt của cây vẫn có thể mọc thẳng.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thân cong vì gió là đặc điểm có được trong đời sống hạt của cây vẫn có thể mọc thẳng",
+            "thân công vì gió là đặc điểm có được trong đời sống hạt của cây vẫn có thể mọc thẳng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.696Z"
+        },
         "Thân cây sa-gu-a-rô phình to ra sau mỗi trận mưa.": {
           "variant": 3,
           "flags_before": [
@@ -64117,6 +66022,27 @@
             4
           ],
           "chosen_at": "2026-12-03T11:10:16.119Z"
+        },
+        "Thân màu xanh, hình chiếc lá giúp bọ lá trốn khỏi chim đói. Đó là …": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thân màu xanh hình chiếc lá giúp bỏ lá trốn khỏi chim đói đó là",
+            "thân màu xanh hình chiếc lá giúp bỏ lá trốn khỏi chim đói đó là"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.721Z"
         },
         "Thân mềm": {
           "variant": 3,
@@ -64939,6 +66865,27 @@
           ],
           "chosen_at": "2026-11-12T09:13:38.810Z"
         },
+        "Thằn lằn đang dùng một bộ phận đặc biệt, hay đang làm một việc?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thằng lằn đang dùng một bộ phận đặc biệt hay đang làm một việc",
+            "thằng lăng đang dùng một bộ phận đặc biệt hay đang làm một việc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.721Z"
+        },
         "Thẻ nhiều thỏ đã đặt sẵn. Tiếp theo là gì?": {
           "variant": 1,
           "flags_before": [
@@ -65443,6 +67390,27 @@
             4
           ],
           "chosen_at": "2026-11-19T03:35:52.033Z"
+        },
+        "Thụ phấn đưa phấn hoa từ hoa này sang hoa khác để tạo hạt.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thụ phấn đưa phấn hoa từ hoa này sang hoa khác để tạo hạt",
+            "thủ phấn đưa phấn hoa từ hoa này sang hoa khác để tạo hạt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.794Z"
         },
         "Thụ tinh là phấn kết hợp với noãn. Noãn đó thành hạt.": {
           "variant": 1,
@@ -66703,6 +68671,25 @@
           ],
           "chosen_at": "2026-12-03T13:03:52.906Z"
         },
+        "Tiếng hót không bổ được hạt. Năm hạn hán, cái khó là thức ăn.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tiếng hót không bổ được hạt năm hạn hán cái khó là thức ăn",
+            "tiếng hót không bổ được hạt năm hạn hán cái khó là thức ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.768Z"
+        },
         "Tiếng kêu hai nốt của nó nghe giống tên nó, \"cô-kí\".": {
           "variant": 0,
           "flags_before": [
@@ -67330,6 +69317,25 @@
             4
           ],
           "chosen_at": "2026-12-03T01:01:14.660Z"
+        },
+        "Trong một trận hạn hán, chim sẻ mỏ to hơn sống sót và sinh con. Có một năm, trên đảo gần như không có mưa. Hạt nhỏ, mềm hết dần, chỉ còn hạt to và cứng. Chim sẻ có mỏ to hơn một chút bổ được những hạt ấy. Nhiều con khác không sống nổi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trong một trận hạn háng chim sẽ mỏ to hơn sống sót và sinh con có một năm trên đảo gần như không có mưa hạt nhỏ mềm hết dần chỉ còn hạt to và cứng chim sẽ có mỏ to hơn một chút bổ được những hạt ấy nhiều con khác không sống nổi",
+            "trong một trận hạn háng chim sẽ mỏ to hơn sống sót và sinh con có một năm trên đảo gần như không có mưa hạt nhỏ mềm hết dần chỉ còn hạt to và cứng chim sẽ có mỏ to hơn một chút bổ được những hạt ấy nhiều con khác không sống nổi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.759Z"
         },
         "Trong mờ": {
           "variant": 3,
@@ -68765,6 +70771,67 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.412Z"
         },
+        "Trốn trong hang ban ngày": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "trốn trong hang ba ngày",
+            "trốn trong hang ba ngày"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.708Z"
+        },
+        "Trốn trong hang ban ngày là một tập tính giúp con vật sa mạc.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "chốn trong hàng ba ngày là một tập tính giúp con vật sa mạc",
+            "chốn trong hàng ban ngày là một tập tính giúp con vật sa mạc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.729Z"
+        },
+        "Trồng cây nào vào đất nghèo chất, cây đó cũng sẽ bắt đầu bắt côn trùng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trồng cây nào vào đất nghèo chất cây đó cũng sẽ bắt đầu bắt công trùng",
+            "trồng cây nào vào đất nghèo chất cây đó cũng sẽ bắt đầu bắt công trùng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.749Z"
+        },
         "Trộn mọi màu ánh sáng của cầu vồng lại sẽ được ánh sáng trắng.": {
           "variant": 0,
           "flags_before": [
@@ -69049,6 +71116,25 @@
             8
           ],
           "chosen_at": "2026-12-04T14:32:04.100Z"
+        },
+        "Trữ nước bên trong": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chữ nước bên trong",
+            "chữ nước bên trong"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.742Z"
         },
         "Tuyết dưa hấu": {
           "variant": 0,
@@ -70345,6 +72431,25 @@
           ],
           "chosen_at": "2026-11-10T17:03:48.989Z"
         },
+        "Tìm chiều dài gặp nhiều nhất. Có hai hạt nào dài bằng hệt nhau không?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tìm chiều dài gặp nhiều nhất có hai hạt nào dài bằng hệt nhau không",
+            "tìm chiều dài gặp nhiều nhất có hai hạt nào dài bằng hệt nhau không"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.653Z"
+        },
         "Tìm kỹ trên bãi cuội": {
           "variant": 0,
           "flags_before": [
@@ -70567,6 +72672,25 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:44.989Z"
+        },
+        "Tô nâu hai mươi mảnh và tô xanh hai mươi mảnh. Đó là những con bọ của em.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tô nâu hai mươi mảnh và tô xanh hai mươi mảnh đó là những con bọ của em",
+            "tô nâu hai mươi mảnh và tô xanh hai mươi mảnh đó là những con bọ của em"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.786Z"
         },
         "Tôm krill": {
           "variant": 1,
@@ -70987,6 +73111,25 @@
           ],
           "chosen_at": "2026-11-14T12:41:07.829Z"
         },
+        "Tổ là chỗ ở con vật làm ra. Tổ không phải một nhóm con non.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tổ là chỗ ở con vật làm ra tổ không phải một nhóm con non",
+            "tổ là chỗ ở con vật làm ra tổ không phải một nhóm con non"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.658Z"
+        },
         "Tổ ong là nhà của ong, không phải con vật giúp hoa.": {
           "variant": 4,
           "flags_before": [
@@ -71145,6 +73288,25 @@
           ],
           "chosen_at": "2026-12-03T06:57:27.287Z"
         },
+        "Từ cần điền là chế độ ăn. Thức ăn của nó chứa sắc tố hồng.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "từ cần điền là chế độ ăn thức ăn của nó chứa sắc tố hồng",
+            "từ cần điền là chế độ ăn thức ăn của nó chứa sắc tố hồng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.691Z"
+        },
         "Từ cần điền là dòng hải lưu sâu. Nó chảy chậm, ở rất sâu dưới mặt biển.": {
           "variant": 2,
           "flags_before": [
@@ -71241,6 +73403,27 @@
             4
           ],
           "chosen_at": "2026-12-02T13:51:25.445Z"
+        },
+        "Từ cần điền là lứa. Lứa là những con non cùng một mẹ sinh ra một lúc.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "từ cân điền là lứa lứa là những con non cùng một mẹ sinh ra một lúc",
+            "từ cân điền là lứa lứa là những con non cùng một mẹ sinh ra một lúc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.653Z"
         },
         "Từ cần điền là lực. Mọi cái đẩy và cái kéo đều là lực.": {
           "variant": 4,
@@ -71340,6 +73523,27 @@
             4
           ],
           "chosen_at": "2026-12-03T02:38:01.666Z"
+        },
+        "Từ cần điền là nguỵ trang. Màu và hình dạng giúp nó lẫn vào xung quanh.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "từ cần điền là nguyễn trang màu và hình dạng giúp nó lẫn vào xung quanh",
+            "từ cần điền là nguyễn trang màu và hình dạng giúp nó lẫn vào xung quanh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.719Z"
         },
         "Từ cần điền là nhiệt độ. Màu xanh lam nghĩa là bề mặt nóng nhất.": {
           "variant": 4,
@@ -73572,6 +75776,25 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.415Z"
         },
+        "Vài khác biệt nhỏ ấy có ích ở một nơi sống nhất định. Hãy tưởng tượng bọ cánh cứng sống trên đất nâu. Chim khó nhìn thấy con bọ màu nâu. Con màu xanh thì nổi bật. Vì vậy, nhiều bọ nâu sống đủ lâu để sinh con hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vài khác biệt nhỏ ấy có ích ở một nơi sống nhất định hãy tưởng tượng bọ cánh cứng sống trên đất nâu chim khó nhìn thấy con bọ màu nâu con màu xanh thì nổi bật vì vậy nhiều bọ nâu sống đủ lâu để sinh con hơn",
+            "vài khác biệt nhỏ ấy có ích ở một nơi sống nhất định hãy tưởng tượng bọ cánh cứng sống trên đất nâu chim khó nhìn thấy con bọ màu nâu con màu xanh thì nổi bật vì vậy nhiều bọ nâu sống đủ lâu để sinh con hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.779Z"
+        },
         "Vài loài ếch phồng túi kêu ở cổ như quả bóng.": {
           "variant": 2,
           "flags_before": [
@@ -74925,6 +77148,27 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.453Z"
         },
+        "Vằn của hổ con": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vằn của hổ con",
+            "vẳng của hổ con"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.686Z"
+        },
         "Vẹt Ka-ka-pô": {
           "variant": 0,
           "flags_before": [
@@ -75006,6 +77250,25 @@
             4
           ],
           "chosen_at": "2026-12-03T09:30:14.159Z"
+        },
+        "Vết sẹo đến từ một vết thương trong đời. Con ngựa không sinh ra đã có.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vết xẹo đến từ một vết thương trong đời con ngựa không sinh ra đã có",
+            "vết xẹo đến từ một vết thương trong đời con ngựa không sinh ra đã có"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.688Z"
         },
         "Vết xước cho thấy đá mềm hơn móng tay.": {
           "variant": 0,
@@ -75650,6 +77913,25 @@
           ],
           "chosen_at": "2026-12-03T03:08:02.091Z"
         },
+        "Xa Mặt Trời": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "xa mặt trời",
+            "xa mặt trời"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T12:29:07.987Z"
+        },
         "Xa xưa nhất": {
           "variant": 1,
           "flags_before": [
@@ -76106,6 +78388,25 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.676Z"
+        },
+        "Xếp các hạt đậu lên giấy, từ hạt ngắn nhất tới hạt dài nhất.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "xếp các hạt đậu lên giấy từ hạt ngắn nhất tới hạt dài nhất",
+            "xếp các hạt đậu lên giấy từ hạt ngắn nhất tới hạt dài nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.651Z"
         },
         "Xếp hành trình của thiên thạch theo thứ tự.": {
           "variant": 1,
@@ -77048,6 +79349,27 @@
             4
           ],
           "chosen_at": "2026-11-19T23:12:23.957Z"
+        },
+        "bầy chim": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "bày chim",
+            "bầy chim"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.656Z"
         },
         "bậc thềm": {
           "variant": 1,
@@ -85423,6 +87745,27 @@
           ],
           "chosen_at": "2026-11-24T09:21:38.621Z"
         },
+        "nguỵ trang": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nguyễn trang",
+            "nguyễn trang"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.721Z"
+        },
         "ngà": {
           "variant": 0,
           "flags_before": [
@@ -89800,6 +92143,27 @@
           ],
           "chosen_at": "2026-11-12T06:30:07.114Z"
         },
+        "thước kẻ có vạch mi-li-mét": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thước kẻ có vạch mm",
+            "thước kẽ có vạch mm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.651Z"
+        },
         "thạch anh, hoạt thạch, kim cương": {
           "variant": 2,
           "flags_before": [
@@ -92232,6 +94596,25 @@
           ],
           "chosen_at": "2026-11-12T06:30:07.213Z"
         },
+        "Ánh nắng không nhuộm được lông. Màu hồng vào theo cách khác.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ánh nắng không nhuộm được lông màu hồng vào theo cách khác",
+            "ánh nắng không nhuộm được lông màu hồng vào theo cách khác"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.695Z"
+        },
         "Ánh nắng là một … của nhiều màu.": {
           "variant": 1,
           "flags_before": [
@@ -93121,6 +95504,25 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.884Z"
         },
+        "Ăn tôm nhỏ và tảo": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ăn tôm nhỏ và tảo",
+            "ăn tôm nhỏ và tảo"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.681Z"
+        },
         "Đang Tết. Là mùa nào?": {
           "variant": 1,
           "flags_before": [
@@ -93355,6 +95757,25 @@
           ],
           "chosen_at": "2026-12-03T08:42:52.963Z"
         },
+        "Đo các hạt đậu cùng một loại để thấy biến dị.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đo các hạt đậu cùng một loại để thấy biến dị",
+            "đo các hạt đậu cùng một loại để thấy biến dị"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.651Z"
+        },
         "Đo thời tiết mỗi ngày": {
           "variant": 0,
           "flags_before": [
@@ -93577,6 +95998,27 @@
             4
           ],
           "chosen_at": "2026-12-04T08:02:46.734Z"
+        },
+        "Đàn bò là một nhóm con vật lớn ăn cỏ, như bò hay hươu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đàn bò là một nhóm con vật lớn ăn cỏ như bò hay hưu",
+            "đàn bò là một nhóm con vật lớn ăn cỏ như bò hay hưu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.654Z"
         },
         "Đàn cá nhỏ sặc sỡ": {
           "variant": 1,
@@ -97873,6 +100315,27 @@
           ],
           "chosen_at": "2026-11-19T23:12:23.975Z"
         },
+        "Đáp án là vằn của hổ con. Hổ con sinh ra đã có vằn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đáp án là vằn của hổ con hổ con sinh ra đã có vằn",
+            "đáp án là vẳng của hổ con hổ con sinh ra đã có vẳng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.685Z"
+        },
         "Đáp án là vỏ Trái Đất. Đó là lớp ngoài cùng của Trái Đất.": {
           "variant": 0,
           "flags_before": [
@@ -98420,6 +100883,25 @@
             4
           ],
           "chosen_at": "2026-12-05T04:23:24.653Z"
+        },
+        "Đâu là những ví dụ về chọn lọc tự nhiên?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đâu là những ví dụ về chọn lọc tự nhiên",
+            "đâu là những ví dụ về chọn lọc tự nhiên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.795Z"
         },
         "Đâu là thứ đứng đầu chuỗi thức ăn?": {
           "variant": 1,
@@ -103349,6 +105831,25 @@
           ],
           "chosen_at": "2026-11-12T06:30:07.256Z"
         },
+        "Đúng rồi. Bàn chân rộng, lông mi dài và bướu mỡ đều giúp lạc đà sống sót.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi bàn chân rộng lông mi dài và bướu mỡ đều giúp lạc đà sống sót",
+            "đúng rồi bàn chân rộng lông mi dài và bướu mỡ đều giúp lạc đà sống sót"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.718Z"
+        },
         "Đúng rồi. Bọ ba thuỳ sống suốt hàng trăm triệu năm, rồi tuyệt chủng.": {
           "variant": 0,
           "flags_before": [
@@ -103869,6 +106370,46 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.931Z"
         },
+        "Đúng rồi. Hạt có thể mọc cao, nhưng đất khô và râm đã kìm cây lại.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi hạt có thể mọc cao nhưng đất khô và râm đã kìm cây lại",
+            "đúng rồi hạt có thể mọc cao nhưng đất khô và râm đã kìm cây lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.695Z"
+        },
+        "Đúng rồi. Hổ con sinh ra đã có vằn, thừa hưởng từ bố mẹ.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi hổ con sinh ra đã có vằn thừa hưởng từ bố mẹ",
+            "đúng rồi hổ con sinh ra đã có vẳng thừa hưởng từ bố mẹ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.685Z"
+        },
         "Đúng rồi. Hổ và sư tử cùng chi Pan te ra, nên chúng là họ hàng gần.": {
           "variant": 2,
           "flags_before": [
@@ -103954,6 +106495,25 @@
             4
           ],
           "chosen_at": "2026-12-05T06:40:33.136Z"
+        },
+        "Đúng rồi. Lông dày, lớp mỡ dưới da và tai nhỏ đều giúp giữ hơi ấm.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi lông dày lớp mỡ dưới da và tai nhỏ đều giúp giữ hơi ấm",
+            "đúng rồi lông dày lớp mỡ dưới da và tai nhỏ đều giúp giữ hơi ấm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.726Z"
         },
         "Đúng rồi. Lông giữ hơi ấm, còn tai nhỏ ít làm mất nhiệt.": {
           "variant": 2,
@@ -104076,6 +106636,44 @@
             4
           ],
           "chosen_at": "2026-12-03T01:25:16.845Z"
+        },
+        "Đúng rồi. Mỏ dày bổ hạt, mỏ mảnh mổ côn trùng, mỏ dài thò vào hoa.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi mỏ dày bổ hạt mỏ mảnh mổ côn trùng mỏ dài thò vào hoa",
+            "đúng rồi mỏ dày bổ hạt mỏ mảnh mổ công trùng mỏ dài thò vào hoa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.759Z"
+        },
+        "Đúng rồi. Mỏ mảnh, nhọn giống như cái nhíp để gắp côn trùng nhỏ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi mỏ mảnh nhọn giống như cái nhíp để gắp côn trùng nhỏ",
+            "đúng rồi mỏ mảnh nhọn giống như cái nhíp để gắp côn trùng nhỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.762Z"
         },
         "Đúng rồi. Mỗi hạt pha trộn đặc điểm của hai cây, nên mỗi cây con một khác.": {
           "variant": 0,
@@ -104235,6 +106833,27 @@
           ],
           "chosen_at": "2026-12-03T10:47:14.336Z"
         },
+        "Đúng rồi. Nguỵ trang giúp con vật lẫn vào xung quanh, nên khó bị nhìn thấy.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi nguyễn trang giúp con vật lẫn vào xung quanh nên khó bị nhìn thấy",
+            "đúng rồi nguyễn trang giúp con vật lẫn vào xung quanh nên khó bị nhìn thấy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.718Z"
+        },
         "Đúng rồi. Người Nê-an-đéc-tan và các loại khác đã biến mất. Nay chỉ còn loài người ta.": {
           "variant": 1,
           "flags_before": [
@@ -104253,6 +106872,27 @@
             4
           ],
           "chosen_at": "2026-12-05T07:14:34.498Z"
+        },
+        "Đúng rồi. Nhấc chân là việc thằn lằn làm, nên đó là một tập tính.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi nhắc chân là việc thằng lằn làm nên đó là một tập tính",
+            "đúng rồi nhất chân là việc thằng lằn làm nên đó là một tập tính"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.723Z"
         },
         "Đúng rồi. Những nét như lông mao, lông vũ và sáu chân giúp xếp nhóm sinh vật.": {
           "variant": 0,
@@ -104570,6 +107210,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.974Z"
         },
+        "Đúng rồi. Thức ăn giàu sắc tố hồng dần dần nhuộm hồng bộ lông.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi thức ăn giàu sắc tố hồng dần dần nhuộm hồng bộ lông",
+            "đúng rồi thức ăn giàu sắc tố hồng dần dần nhuộm hồng bộ lông"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.689Z"
+        },
         "Đúng rồi. Tiên Nữ và đám Mây Ma-gien-lăng Lớn đều là cả một thiên hà.": {
           "variant": 0,
           "flags_before": [
@@ -104590,6 +107249,25 @@
             4
           ],
           "chosen_at": "2026-12-03T01:50:37.950Z"
+        },
+        "Đúng rồi. Trong ngần ấy trứng, chỉ vài quả thành ếch trưởng thành.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi trong ngần ấy chứng chỉ vài quả thành ếch trưởng thành",
+            "đúng rồi trong ngần ấy trứng chỉ vài quả thành ếch trưởng thành"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.774Z"
         },
         "Đúng rồi. Trái Đất hình thành khoảng bốn tỉ rưỡi năm trước, cùng thời với Mặt Trời.": {
           "variant": 0,
@@ -105485,6 +108163,25 @@
           ],
           "chosen_at": "2026-12-04T11:45:54.446Z"
         },
+        "Đất lầy có ít chất khoáng, nên những cây này lấy từ côn trùng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đất lầy có ít chất khoáng nên những cây này lấy từ côn trùng",
+            "đất lầy có ít chất khoáng nên những cây này lấy từ công trùng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.755Z"
+        },
         "Đất mặt sẫm màu, tơi xốp, có rễ cây.": {
           "variant": 1,
           "flags_before": [
@@ -105938,6 +108635,27 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.852Z"
         },
+        "Đặc điểm di truyền, như hình dạng lá hay màu mắt, đến từ bố mẹ. Con nhện sinh ra đã có tám chân. Hổ con sinh ra đã có vằn, giống như bố mẹ. Những đặc điểm này do thông tin từ bố mẹ truyền lại quyết định.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đặc điểm di truyền như hình dạng lá hay màu mắt đến từ bố mẹ con nhện sinh ra đã có tám chân hổ con sinh ra đã có phần giống như bố mẹ những đặc điểm này do thông tin từ bố mẹ truyền lại quyết định",
+            "đặc điểm di truyền như hình dạng lá hay màu mắt đến từ bố mẹ con nhện sinh ra đã có tám chân hổ con sinh ra đã có vằn giống như bố mẹ những đặc điểm này do thông tin từ bố mẹ truyền lại quyết định"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.670Z"
+        },
         "Đặc điểm là một nét em kiểm tra được, như lông mao hay sáu chân.": {
           "variant": 0,
           "flags_before": [
@@ -105958,6 +108676,28 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.837Z"
+        },
+        "Đặc điểm thích nghi có thể là bộ phận cơ thể hoặc cách hành động. Hải cẩu giữ ấm nhờ lớp mỡ dày dưới da. Tai to và mỏng giúp toả nhiệt ở nơi nóng. Nguỵ trang là màu sắc hay hoa văn giúp con vật lẫn vào xung quanh. Bọ que trông giống một cành cây nhỏ.": {
+          "variant": 2,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đặc điểm thích nghi có thể là bộ phận cơ thể hoặc cách hành động hải cẩu giữ ấm nhờ lớp mỡ dày dưới da tai to và mỏng giúp tỏa nhiệt ở nơi nóng nguy trang là màu sắc hay hoa văn giúp con vật lẫn vào xung quanh bỏ que trông giống một cành cây nhỏ",
+            "đặc điểm thích nghi có thể là bộ phận cơ thể hoặc cách hành động hải cẩu giữ ấm nhờ lớp mỡ dày dưới da tai to và mỏng giúp tỏa nhiệt ở nơi nóng nguy trang là màu sắc hay hoa văn giúp con vật lẫn vào xung quanh bỏ que trông giống một cành cây nhỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.707Z"
         },
         "Đặt cốc tránh xa cửa ra vào và bậc thềm, để không ai vấp ngã.": {
           "variant": 0,
@@ -106015,6 +108755,27 @@
             4
           ],
           "chosen_at": "2026-12-03T09:30:14.146Z"
+        },
+        "Đặt từng hạt đậu dọc theo thước. Đo chiều dài hạt bằng mi-li-mét.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đặt từng hạt đậu dọc theo thước đo chiều dài hạt bằng mm",
+            "đặt từng hạt đậu dọc theo thước đo chiều dài hạt bằng mm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.651Z"
         },
         "Đặt ống đo mưa dưới cây to vẫn đo đúng.": {
           "variant": 1,
@@ -108878,6 +111639,27 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.960Z"
         },
+        "Ếch rừng": {
+          "variant": 2,
+          "flags_before": [
+            "cut_end"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ếch rừng",
+            "ếch trừng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.730Z"
+        },
         "Ếch sống ở ao. Voọc sống trong rừng.": {
           "variant": 0,
           "flags_before": [
@@ -108993,6 +111775,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.975Z"
+        },
+        "Ếch đẻ hàng nghìn trứng, nhưng phần lớn không lớn nổi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ếch đẻ hàng nghìn chứng nhưng phần lớn không lớn nổi",
+            "ếch đẻ hàng nghìn trứng nhưng phần lớn không lớn nổi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.771Z"
         },
         "Ếch đẻ trứng dưới ao.": {
           "variant": 1,
@@ -110030,6 +112831,27 @@
             4
           ],
           "chosen_at": "2026-12-03T01:25:16.851Z"
+        },
+        "Ở đất lầy nghèo chất, cây ăn thịt bắt côn trùng để lấy chất khoáng. Cây nắp ấm nhốt côn trùng trong một chiếc cốc trơn. Cây bẫy ruồi gập lá lại thật nhanh. Côn trùng bù chất khoáng mà đất thiếu. Những cây này vẫn tự làm thức ăn trong lá nhờ ánh nắng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ở đất lầy nghèo chất cây ăn thịt bắt côn trùng để lấy chất khoáng cây nắp ấm nhốt côn trùng trong một chiếc cốc trơn cây bẫy rùi gập lá lại thật nhanh côn trùng bù chất khoáng mà đất thiếu những cây này vẫn tự làm thức ăn trong lá nhờ ánh nắng",
+            "ở đất lầy nghèo chất cây ăn thịt bắt côn trùng để lấy chất khoáng cây nắp ấm nhốt côn trùng trong một chiếc cốc trơn cây bẫy rùi gập lá lại thật nhanh côn trùng bù chất khoáng mà đất thiếu những cây này vẫn tự làm thức ăn trong lá nhờ ánh nắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-05T15:05:34.738Z"
         },
         "ở Ca-na-đa, có vịnh nước dâng lên rất, rất cao": {
           "variant": 0,

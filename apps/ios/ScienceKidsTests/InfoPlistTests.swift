@@ -242,10 +242,12 @@ import UIKit
     }
 
     /// SK-108 (Scientist #5 "Lịch sử Trái Đất và sự sống") `earth_history`; locked ahead of its pack
-    /// (lượt 9, 05/12): SK-109 (Scientist #6 "Di truyền và thích nghi") `adaptations`.
+    /// (lượt 9, 05/12): SK-109 (Scientist #6 "Di truyền và thích nghi") `adaptations`, SK-110
+    /// `green_planet`.
     @Test(arguments: [
         ("en", "earth_history", "Earth history cards"), ("vi", "earth_history", "Thẻ lịch sử Trái Đất"),
         ("en", "adaptations", "Adaptation cards"), ("vi", "adaptations", "Thẻ thích nghi"),
+        ("en", "green_planet", "Green planet cards"), ("vi", "green_planet", "Thẻ hành tinh xanh"),
     ])
     func collectibleSetNamesScientistLate(language: String, set: String, expected: String) throws {
         let bundle = try Self.bundle(language)

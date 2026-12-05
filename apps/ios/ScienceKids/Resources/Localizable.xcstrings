@@ -1375,6 +1375,24 @@
         }
       }
     },
+    "collectible.set.green_planet" : {
+      "comment" : "Name of the collectible set green_planet (SK-110; locked ahead of its pack).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Green planet cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ hành tinh xanh"
+          }
+        }
+      }
+    },
     "collectible.set.landforms" : {
       "comment" : "Name of the collectible set landforms (Explorer #9 Núi, sông và biển, SK-058).",
       "extractionState" : "manual",

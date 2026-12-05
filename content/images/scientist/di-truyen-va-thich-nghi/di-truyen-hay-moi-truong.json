@@ -1,0 +1,421 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A puppy sitting on the grass",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "w1.w1_both": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.w1.w1_both.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother dog and a father dog with their puppy",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "w1.w1_mother": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.w1.w1_mother.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother dog standing alone",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "w1.w1_food": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.w1.w1_food.jpg",
+        "method": "drawn"
+      },
+      "title": "A bowl full of dog food",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "w1.w1_bed": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.w1.w1_bed.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty round dog bed",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Porcelain_teapot_on_windowsill_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Porcelain_teapot_on_windowsill_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Porcelain teapot on windowsill (Unsplash)",
+      "author": "Nathan Fertig nathanfertig",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.05,
+        "top": 0.4,
+        "width": 0.42,
+        "height": 0.494
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung. Cắt lấy chậu cây lá xanh trên bậu cửa có nắng, bỏ ấm trà."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Siberian_Tiger_Mom_with_Cub_(30547501491).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Siberian_Tiger_Mom_with_Cub_%2830547501491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Siberian Tiger Mom with Cub (30547501491)",
+      "author": "Mathias Appel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0. Hổ mẹ và hổ con, nền tự nhiên, không chuồng trong khung."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caribbean_flamingo5.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Caribbean_flamingo5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Caribbean flamingo5",
+      "author": "Martin Pettitt from Bury St Edmunds, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0. Hồng hạc con xám cạnh hồng hạc lớn hồng; vòng chân không có chữ đọc được."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "One plant bushy in sun, its copy tall and pale in shade",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A resting mare with a healed scar beside her smooth foal",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall sunflower in good soil, a short one in dry shade",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A mare and foal with the same leg scar",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_think_none": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.learn.read.read_think_none.jpg",
+        "method": "drawn"
+      },
+      "title": "A mare with a leg scar, her foal with none",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_think_smaller": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.learn.read.read_think_smaller.jpg",
+        "method": "drawn"
+      },
+      "title": "A mare with a scar, her foal with a tiny one",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_hatch": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.arrange.arrange_hatch.jpg",
+        "method": "drawn"
+      },
+      "title": "A fluffy grey chick on a mud nest",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_eat": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.arrange.arrange_eat.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey young flamingo feeding on tiny shrimps",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_pinkish": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.arrange.arrange_pinkish.jpg",
+        "method": "drawn"
+      },
+      "title": "A young flamingo with a faint pink blush",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_adult": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.arrange.arrange_adult.jpg",
+        "method": "drawn"
+      },
+      "title": "A bright pink grown-up flamingo",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_new_chick": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.arrange.arrange_new_chick.jpg",
+        "method": "drawn"
+      },
+      "title": "A pink parent beside its new grey chick",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunny meadow with animals far away",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q1.q1_stripes": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q1.q1_stripes.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped tiger cub sitting",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q1.q1_scar": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q1.q1_scar.jpg",
+        "method": "drawn"
+      },
+      "title": "A horse with a pale mark on its leg",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q1.q1_pink": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q1.q1_pink.jpg",
+        "method": "drawn"
+      },
+      "title": "A pink flamingo standing tall",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q1.q1_haircut": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q1.q1_haircut.jpg",
+        "method": "drawn"
+      },
+      "title": "A dog with neatly trimmed curly fur",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "Bean seeds, two pots and a watering can",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q3.q3_seeds": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q3.q3_seeds.jpg",
+        "method": "drawn"
+      },
+      "title": "An open bean pod with its seeds",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q3.q3_sow": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q3.q3_sow.jpg",
+        "method": "drawn"
+      },
+      "title": "Two matching pots of soil, each with a bean",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q3.q3_place": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q3.q3_place.jpg",
+        "method": "drawn"
+      },
+      "title": "One pot in sunlight, one pot in shade",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q3.q3_compare": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q3.q3_compare.jpg",
+        "method": "drawn"
+      },
+      "title": "Two grown bean plants side by side",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A flamingo feeding in shallow water",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4.q4_diet": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q4.q4_diet.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny pink shrimps and green algae",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4.q4_habitat": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q4.q4_habitat.jpg",
+        "method": "drawn"
+      },
+      "title": "A shallow lake with a pale shore",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4.q4_sunlight": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q4.q4_sunlight.jpg",
+        "method": "drawn"
+      },
+      "title": "A bright sun shining in the sky",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4.q4_family": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q4.q4_family.jpg",
+        "method": "drawn"
+      },
+      "title": "Two pink flamingos standing close together",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall sunflower behind short ones in dry shade",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5.q5_environment": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q5.q5_environment.jpg",
+        "method": "drawn"
+      },
+      "title": "A short sunflower in dry, shaded soil",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5.q5_parents": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q5.q5_parents.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall sunflower beside a small one",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5.q5_kind": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q5.q5_kind.jpg",
+        "method": "drawn"
+      },
+      "title": "A small daisy growing in dry soil",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5.q5_no_need": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q5.q5_no_need.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunflower pot inside a dark box",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Windswept_tree_South_England.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Windswept_tree_South_England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Windswept tree South England",
+      "author": "Margaret Anne Clarke",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Two dogs from one litter, one much bigger",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "vocab.environment": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Green_and_gold_frog_on_lily_pad_(16009639445).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Green_and_gold_frog_on_lily_pad_%2816009639445%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Green and gold frog on lily pad (16009639445)",
+      "author": "John Tann from Sydney, Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "vocab.diet": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_Panda_Eating.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Giant_Panda_Eating.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giant Panda Eating",
+      "author": "Chen Wu from Shanghai, China",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.056,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "vocab.pigment": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carrot_harvest.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Carrot_harvest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Carrot harvest",
+      "author": "woodleywonderworks",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.125,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "vocab.scar": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.vocab.scar.jpg",
+        "method": "drawn"
+      },
+      "title": "A horse's leg with a pale, healed scar",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "reward.hydrangea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_pink_and_blue.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Hydrangea_macrophylla_pink_and_blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hydrangea macrophylla pink and blue",
+      "author": "Gustamons",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.044,
+        "width": 1,
+        "height": 0.956
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung."
+    }
+  }
+}

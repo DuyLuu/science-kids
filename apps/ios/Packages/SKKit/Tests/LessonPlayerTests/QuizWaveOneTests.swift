@@ -821,6 +821,23 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "da-dang-su-song/vi-sinh-vat": [1, 3, 5],
         "da-dang-su-song/khoa-phan-loai": [1, 2, 4],
         "da-dang-su-song/tim-loai-moi": [1, 3, 4],
+        // SK-108 (pack cc7854f05ce4) and SK-109 (pack a4640f32a8dd, 05/12): Scientist #5
+        // `lich-su-trai-dat-va-su-song` 7/7 and Scientist #6 `di-truyen-va-thich-nghi` 6/6 move,
+        // read against `keyPointPictures` of reference-engine.mjs on every lesson of the pack
+        // (167 rows, the 154 before unchanged; the 8 archived rows above still left out).
+        "lich-su-trai-dat-va-su-song/trai-dat-ra-doi": [2, 3, 5],
+        "lich-su-trai-dat-va-su-song/su-song-dau-tien": [2, 4, 5],
+        "lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da": [2, 3, 5],
+        "lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon": [2, 3, 5],
+        "lich-su-trai-dat-va-su-song/thoi-ky-bang-ha": [1, 3, 5],
+        "lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien": [1, 3, 4],
+        "lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian": [1, 4, 5],
+        "di-truyen-va-thich-nghi/con-giong-bo-me": [2, 3, 4],
+        "di-truyen-va-thich-nghi/di-truyen-hay-moi-truong": [1, 2, 4],
+        "di-truyen-va-thich-nghi/dong-vat-thich-nghi": [2, 3, 5],
+        "di-truyen-va-thich-nghi/thuc-vat-thich-nghi": [2, 4, 5],
+        "di-truyen-va-thich-nghi/mo-chim-tren-dao": [2, 4, 5],
+        "di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot": [1, 3, 5],
     ]
 
     @Test func wordsAndStems() {

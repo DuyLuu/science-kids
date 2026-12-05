@@ -1,0 +1,445 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p3",
+      "lesson": "di-truyen-va-thich-nghi/mo-chim-tren-dao"
+    },
+    "w2": {
+      "same_as": "q4",
+      "lesson": "lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian"
+    },
+    "w2.w2_toes": {
+      "same_as": "q4.q4_toes",
+      "lesson": "lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian"
+    },
+    "w2.w2_colours": {
+      "same_as": "q4.q4_colours",
+      "lesson": "lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian"
+    },
+    "w2.w2_foal": {
+      "same_as": "q4.q4_foal",
+      "lesson": "lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian"
+    },
+    "w2.w2_fast": {
+      "same_as": "q4.q4_fast",
+      "lesson": "lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian"
+    },
+    "w3": {
+      "same_as": "learn.read.read_p1",
+      "lesson": "vong-doi-va-sinh-san/loai-de-it"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Olive_Ridley_Sea_Turtle_Hatchlings.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Olive_Ridley_Sea_Turtle_Hatchlings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Olive Ridley Sea Turtle Hatchlings",
+      "author": "Bethany McCarter",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.8889
+      },
+      "note": "SK-109 (designer 2, 05/12): Rùa biển Olive Ridley con bò trên cát về phía mép sóng, chụp thấp sát cát, phía xa nhiều con khác; không thấy người, tay, đèn hay chim săn; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Cắt 3:2. Nguồn 4032×3024."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Brown beetles blend into brown soil; green ones stand out",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A big green beetle shows; a small brown one hides",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Pale and dark moths on pale bark and dark bark",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Horse fossils in rock layers beside finches with different beaks",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_think_brown": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.learn.read.read_think_brown.jpg",
+        "method": "drawn"
+      },
+      "title": "Two brown beetles with four brown young",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_think_green": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.learn.read.read_think_green.jpg",
+        "method": "drawn"
+      },
+      "title": "Two brown beetles with four green young",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "learn.read.read_think_random": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.learn.read.read_think_random.jpg",
+        "method": "drawn"
+      },
+      "title": "Two brown beetles with young of four colours",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_survive": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.arrange.arrange_survive.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird flies over; mostly brown beetles remain",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_change": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.arrange.arrange_change.jpg",
+        "method": "drawn"
+      },
+      "title": "A crowd of beetles, almost all brown",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_differ": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.arrange.arrange_differ.jpg",
+        "method": "drawn"
+      },
+      "title": "Five young beetles from green to dark brown",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_many": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.arrange.arrange_many.jpg",
+        "method": "drawn"
+      },
+      "title": "Lots of tiny beetles hatching from eggs on soil",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_pass": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.arrange.arrange_pass.jpg",
+        "method": "drawn"
+      },
+      "title": "Two brown beetles beside three brown young",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.arrange_suit": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.arrange.arrange_suit.jpg",
+        "method": "drawn"
+      },
+      "title": "Brown beetles hidden on soil, green ones easy to see",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Brown soil with a ring of six empty spaces",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/. Mẫu selectionRing: vòng các mảnh giấy khác màu quanh tâm, mảnh hợp nền nhiều dần, không mũi tên."
+    },
+    "experiment.exp.exp_pred_brown": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.experiment.exp.exp_pred_brown.jpg",
+        "method": "drawn"
+      },
+      "title": "A soil tray with mostly brown paper beetles",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "experiment.exp.exp_pred_green": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.experiment.exp.exp_pred_green.jpg",
+        "method": "drawn"
+      },
+      "title": "A soil tray with mostly green paper beetles",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "experiment.exp.exp_pred_same": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.experiment.exp.exp_pred_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A soil tray with equal brown and green beetles",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A tray of soil beside a pile of torn paper",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "A pile of brown and a pile of green paper pieces",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "Brown and green paper beetles scattered on the soil",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "Ten paper beetles left, the picked ones in a pile",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "Each beetle left now has a new one beside it",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "experiment.exp.exp_obs_brown": {
+      "same_as": "experiment.exp.exp_pred_brown"
+    },
+    "experiment.exp.exp_obs_green": {
+      "same_as": "experiment.exp.exp_pred_green"
+    },
+    "experiment.exp.exp_obs_same": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dandelion_Seed_Head_(Taraxacum_officinale)_(3560536510).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Dandelion_Seed_Head_%28Taraxacum_officinale%29_%283560536510%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dandelion Seed Head (Taraxacum officinale) (3560536510)",
+      "author": "Phil Sellens from East Sussex",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.03,
+        "width": 1,
+        "height": 0.7396
+      },
+      "note": "SK-109 (designer 2, 05/12): Quả bồ công anh tròn trắng đầy hạt có lông tơ, nền cỏ xanh mờ; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Cắt 4:3. Nguồn 2067×2096."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_half": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q2.q2_half.jpg",
+        "method": "drawn"
+      },
+      "title": "Twelve beetles on soil, six green and six brown",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_more": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q2.q2_more.jpg",
+        "method": "drawn"
+      },
+      "title": "Twelve beetles on soil, four green and eight brown",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_most": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q2.q2_most.jpg",
+        "method": "drawn"
+      },
+      "title": "Twelve beetles on soil, two green and ten brown",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q2.q2_all": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q2.q2_all.jpg",
+        "method": "drawn"
+      },
+      "title": "Twelve beetles on soil, nearly all brown",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "Deep-beaked finches by big seeds; a small-beaked one flies off",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3.q3_natural_selection": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q3.q3_natural_selection.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird flies over hidden brown beetles and one green",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3.q3_metamorphosis": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q3.q3_metamorphosis.jpg",
+        "method": "drawn"
+      },
+      "title": "A green caterpillar on a leaf beside a butterfly",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3.q3_germination": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q3.q3_germination.jpg",
+        "method": "drawn"
+      },
+      "title": "A bean seed splitting open with a root and shoot",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q3.q3_pollination": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q3.q3_pollination.jpg",
+        "method": "drawn"
+      },
+      "title": "A bee with pollen on a yellow flower",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A meadow with small birds, moths and beetles",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_moths": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q4.q4_moths.jpg",
+        "method": "drawn"
+      },
+      "title": "Three dark moths on black tree bark",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_finches": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q4.q4_finches.jpg",
+        "method": "drawn"
+      },
+      "title": "Two deep-beaked birds on dry, cracked ground",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_trick": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q4.q4_trick.jpg",
+        "method": "drawn"
+      },
+      "title": "A dog sitting with one front paw raised",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q4.q4_tall": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q4.q4_tall.jpg",
+        "method": "drawn"
+      },
+      "title": "A young tree beside the same tree, now taller",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale tree trunk under a clear sky",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_hidden": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q5.q5_hidden.jpg",
+        "method": "drawn"
+      },
+      "title": "Pale moth hidden on pale bark, dark moth showing",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_turned": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q5.q5_turned.jpg",
+        "method": "drawn"
+      },
+      "title": "The same moth twice, first dark, then pale",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_stopped": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q5.q5_stopped.jpg",
+        "method": "drawn"
+      },
+      "title": "A bird flying away from moths on bark",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q5.q5_tried": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q5.q5_tried.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale moth squeezed into a crack in the bark",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Xylotrupes_ulysses_(15252809674).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Xylotrupes_ulysses_%2815252809674%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Xylotrupes ulysses (15252809674)",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-109 (designer 2, 05/12): Bọ hung tê giác Xylotrupes đực, sừng dài, thấy cả con, đứng trên mặt gỗ (không có ảnh CC0/CC BY nào đậu trên cành; không hộp nuôi, không tay); đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Đúng 4:3, không cắt. Nguồn 4000×3000."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Beetles, plants and finches, each with young like them",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+    },
+    "vocab.compete": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.natural_selection": {
+      "same_as": "arrange.arrange_suit"
+    },
+    "vocab.pass_on": {
+      "same_as": "arrange.arrange_pass"
+    },
+    "vocab.evolution": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.best_suited": {
+      "same_as": "learn.read.read_p3"
+    },
+    "reward.peppered_moth": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.reward.peppered_moth.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale and a dark peppered moth on bark",
+      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/. Vẽ thay ảnh: trên Commons không có ảnh CC0/CC BY nào có cả dạng nhạt và dạng sẫm trong một khung (ảnh CC BY của Ben Sale, gailhampshire chỉ một con mỗi ảnh, nhiều ảnh khác CC BY-SA). Hai bướm cạnh nhau trên một vỏ cây trung tính, bố cục khác hình đoạn bốn."
+    }
+  }
+}

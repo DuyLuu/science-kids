@@ -2987,7 +2987,8 @@
                 "offspring-similar-but-not-identical",
                 "family-trees-non-statutory"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "0c5d0069-4f92-4e82-a2c6-548f3d1bfc86"
             },
             {
               "number": 2,
@@ -2998,7 +2999,8 @@
               "oak_lessons": [
                 "inherited-characteristics"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "e2c41a20-8702-4089-8b02-114cd93a5065"
             },
             {
               "number": 3,
@@ -3009,7 +3011,8 @@
               "oak_lessons": [
                 "animal-adaptations"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "959c93b8-eeb3-43f2-815d-8abe4e97fb53"
             },
             {
               "number": 4,
@@ -3021,7 +3024,8 @@
                 "plant-adaptations",
                 "more-about-plant-adaptations"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "587b23df-ec6f-4a75-b249-13e9f6f18e51"
             },
             {
               "number": 5,
@@ -3032,7 +3036,8 @@
               "oak_lessons": [
                 "charles-darwin-and-finches"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "dcefe782-61f6-4135-9a7b-6b76bf859c2c"
             },
             {
               "number": 6,
@@ -3045,7 +3050,8 @@
                 "evolution-evidence",
                 "evolution-presentation"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "c4651cf4-47ae-4b20-915a-b43d66dda5b4"
             }
           ],
           "topic_id": "5b7aed1b-bd3b-48fb-a17d-01332900dda5"

@@ -1,0 +1,553 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fall_morning_at_Ridgefield_National_Wildlife_Refuge_(51583351205).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Fall_morning_at_Ridgefield_National_Wildlife_Refuge_%2851583351205%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fall morning at Ridgefield National Wildlife Refuge (51583351205)",
+      "author": "USFWS Pacific",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Fall_morning_at_Ridgefield_National_Wildlife_Refuge_(51583351205).jpg",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung. Đồng cỏ ven nước buổi sáng, không con vật."
+    },
+    "w1.w1_foal": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Assateague_foal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Assateague_foal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Assateague foal",
+      "author": "Ben Stephenson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.21,
+        "top": 0,
+        "width": 0.518,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung. Ngựa con một mình, khác ảnh đoạn một."
+    },
+    "w1.w1_tadpole": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mountain-yellow_legged_frog_tadpole_after_release_(43000822602).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mountain-yellow_legged_frog_tadpole_after_release_%2843000822602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mountain-yellow legged frog tadpole after release (43000822602)",
+      "author": "Pacific Southwest Region USFWS from Sacramento, US",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mountain-yellow_legged_frog_tadpole_after_release_(43000822602).jpg",
+      "crop": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.461,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+    },
+    "w1.w1_caterpillar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spicebush_Swallowtail_Caterpillar_(51371359326).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Spicebush_Swallowtail_Caterpillar_%2851371359326%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Spicebush Swallowtail Caterpillar (51371359326)",
+      "author": "U. S. Fish and Wildlife Service - Northeast Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Spicebush_Swallowtail_Caterpillar_(51371359326).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.032,
+        "width": 1,
+        "height": 0.937
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+    },
+    "w1.w1_ladybird_larva": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ladybird_larva_-_Flickr_-_gailhampshire.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ladybird_larva_-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ladybird larva - Flickr - gailhampshire",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.036,
+        "top": 0,
+        "width": 0.928,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung. Ấu trùng bọ rùa một mình, không có bọ rùa trưởng thành."
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "A plant cutting in a glass of water, with new white roots",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mother_and_son._(26792964608).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mother_and_son._%2826792964608%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mother and son. (26792964608)",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0. Ngựa mẹ và ngựa con đứng cạnh nhau."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A red cow, a black bull and their white-faced calf",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:4_Kittens.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/4_Kittens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "4 Kittens",
+      "author": "Pieter Lanser from The Netherlands",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0. Bốn mèo con lông khác nhau (brief ghi bốn tới sáu)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A horse family tree with a face stripe passed down",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zebras_In_The_Wild.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Zebras_In_The_Wild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Zebras In The Wild",
+      "author": "safaritravelplus",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.078,
+        "top": 0,
+        "width": 0.844,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother cat with five identical kittens",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_think_different": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.learn.read.read_think_different.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother cat with five different kittens",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "learn.read.read_think_mum": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.learn.read.read_think_mum.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother cat with five tiny copies of herself",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_chin": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.arrange.arrange_chin.jpg",
+        "method": "drawn"
+      },
+      "title": "A black kitten with only a white chin",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_socks": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.arrange.arrange_socks.jpg",
+        "method": "drawn"
+      },
+      "title": "A black kitten with white paws and chest",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_mum": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.arrange.arrange_mum.jpg",
+        "method": "drawn"
+      },
+      "title": "A black-and-white mother cat, about half white",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_patches": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.arrange.arrange_patches.jpg",
+        "method": "drawn"
+      },
+      "title": "A mostly white kitten with black patches",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "arrange.arrange_tail": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.arrange.arrange_tail.jpg",
+        "method": "drawn"
+      },
+      "title": "A white kitten with a black tail and cap",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "experiment.exp.exp_pred_same": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.experiment.exp.exp_pred_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Ten beans in a row, all the same length",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "experiment.exp.exp_pred_little": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.experiment.exp.exp_pred_little.jpg",
+        "method": "drawn"
+      },
+      "title": "Ten beans in a row, a little different",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "experiment.exp.exp_pred_very": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.experiment.exp.exp_pred_very.jpg",
+        "method": "drawn"
+      },
+      "title": "Ten beans in a row, from tiny to huge",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "Ten beans beside a small cloth bag",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "A bean lying along a ruler",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "Pencil marks in a column on squared paper",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "Beans lined up from shortest to longest",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "The row of beans, three middle ones lit up",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "experiment.exp.exp_obs_same": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "experiment.exp.exp_obs_little": {
+      "same_as": "experiment.exp.exp_pred_little"
+    },
+    "experiment.exp.exp_obs_very": {
+      "same_as": "experiment.exp.exp_pred_very"
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Duck_and_ducklings_(8753798853).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Duck_and_ducklings_%288753798853%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Duck and ducklings (8753798853)",
+      "author": "Mark Harkin",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.056,
+        "top": 0,
+        "width": 0.888,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A puppy with floppy ears and curly fur",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q2.q2_inherited": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q2.q2_inherited.jpg",
+        "method": "drawn"
+      },
+      "title": "A floppy-eared mum, a curly dad and their puppy",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q2.q2_copied": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q2.q2_copied.jpg",
+        "method": "drawn"
+      },
+      "title": "A puppy watching two grown dogs walk ahead",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q2.q2_food": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q2.q2_food.jpg",
+        "method": "drawn"
+      },
+      "title": "A puppy eating from a bowl",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q2.q2_chose": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q2.q2_chose.jpg",
+        "method": "drawn"
+      },
+      "title": "A puppy in front of paper ears and fur",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "A mother rabbit with six tiny babies in a nest",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q3.q3_litter": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q3.q3_litter.jpg",
+        "method": "drawn"
+      },
+      "title": "Newborn puppies sleeping in a pile",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q3.q3_herd": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q3.q3_herd.jpg",
+        "method": "drawn"
+      },
+      "title": "A group of grown cows grazing",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q3.q3_flock": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q3.q3_flock.jpg",
+        "method": "drawn"
+      },
+      "title": "A group of birds flying together",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q3.q3_nest": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q3.q3_nest.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty bird nest on a branch",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "Four penguins of one kind standing in a row",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4.q4_puppies": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q4.q4_puppies.jpg",
+        "method": "drawn"
+      },
+      "title": "Three puppies, each with a different spot pattern",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4.q4_snails": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q4.q4_snails.jpg",
+        "method": "drawn"
+      },
+      "title": "Four snails on a leaf with varied shell bands",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4.q4_cat_dog": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q4.q4_cat_dog.jpg",
+        "method": "drawn"
+      },
+      "title": "A cat and a dog sitting side by side",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q4.q4_tadpole": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q4.q4_tadpole.jpg",
+        "method": "drawn"
+      },
+      "title": "A tadpole in water below a frog",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Five sunflowers of different heights in one bed",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5.q5_mix": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q5.q5_mix.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunflower above five slightly different seeds",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5.q5_water": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q5.q5_water.jpg",
+        "method": "drawn"
+      },
+      "title": "A watering can pouring on just one plant",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5.q5_tried": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q5.q5_tried.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunflower stretching up very tall",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q5.q5_kinds": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q5.q5_kinds.jpg",
+        "method": "drawn"
+      },
+      "title": "Four very different kinds of seeds",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Black_and_white_cat_lying_on_step_with_eyes_closed.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Black_and_white_cat_lying_on_step_with_eyes_closed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Black and white cat lying on step with eyes closed",
+      "author": "999real",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.751,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Two horses with face stripes, a foal hidden behind grass",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "vocab.inherit": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kitten_%26_mother_(9228724821).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kitten_%26_mother_%289228724821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kitten & mother (9228724821)",
+      "author": "Jeanne Menjoulet from Paris, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.055,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "vocab.variation": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Harmonia_axyridis_imagines_20090801.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Harmonia_axyridis_imagines_20090801.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Harmonia axyridis imagines 20090801",
+      "author": "Pbech",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.031,
+        "width": 1,
+        "height": 0.778
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung. Tám bọ rùa châu Á cùng loài, màu và số chấm khác nhau; đậu trên tường xám (brief ghi lá hay vỏ cây, alt không nói nền nên vẫn khớp)."
+    },
+    "vocab.litter": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Fox_cubs.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Red_Fox_cubs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Red Fox cubs",
+      "author": "Mike Baird from Morro Bay, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.055,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "vocab.family_tree": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.vocab.family_tree.jpg",
+        "method": "drawn"
+      },
+      "title": "A small family tree of horses",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+    },
+    "reward.white_lion": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White_Lion_2_(5017741363).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/White_Lion_2_%285017741363%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "White Lion 2 (5017741363)",
+      "author": "Tony Hisgett from Birmingham, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.93
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung. Sư tử trắng nằm trên cỏ xanh (brief ghi cỏ khô): đề xuất alt ở Thảo luận SK-109."
+    }
+  }
+}

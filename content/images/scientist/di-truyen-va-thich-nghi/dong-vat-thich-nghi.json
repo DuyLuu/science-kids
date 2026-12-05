@@ -1,0 +1,442 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty ice floe on a dark sea",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "w1.w1_fur_fat": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.w1.w1_fur_fat.jpg",
+        "method": "drawn"
+      },
+      "title": "A round polar bear with thick white fur",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "w1.w1_big_ears": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.w1.w1_big_ears.jpg",
+        "method": "drawn"
+      },
+      "title": "A white bear with big, thin ears",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "w1.w1_thin_fur": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.w1.w1_thin_fur.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin white bear with short fur",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "w1.w1_bare_skin": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.w1.w1_bare_skin.jpg",
+        "method": "drawn"
+      },
+      "title": "A bear shape with bare, pink skin",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Herd_of_Mongolian_Wild_Horse_(8367788369).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Herd_of_Mongolian_Wild_Horse_%288367788369%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Herd of Mongolian Wild Horse (8367788369)",
+      "author": "A. Omer Karamollaoglu from Ankara, Turkey",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0. Đàn ngựa hoang Mông Cổ (Przewalski) gặm cỏ trên thảo nguyên, không hàng rào, không người."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dromedary_in_Israel.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Dromedary_in_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dromedary in Israel",
+      "author": "Tamar Assaf",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dromedary_in_Israel.jpg",
+      "crop": {
+        "left": 0.06,
+        "top": 0.12,
+        "width": 0.75,
+        "height": 0.75
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung. Lạc đà một bướu nhìn nghiêng, không yên cương. Nền là sa mạc sỏi (brief ghi đồi cát); một biển xanh nhỏ mờ rất xa, không đọc được chữ nào."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A polar bear on ice beside a camel on sand",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phasmatodea_-_NZAC06002296.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Phasmatodea_-_NZAC06002296.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Phasmatodea - NZAC06002296",
+      "author": "Department of Scientific and Industrial Research",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.006,
+        "top": 0,
+        "width": 0.989,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung. Bọ que nâu bám dọc cành có lá, nền trắng (ảnh mẫu bảo tàng NZAC)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A frog resting in mud under dry, cracked ground",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Three generations of camels walking in a line",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "learn.read.read_think_burrow": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.learn.read.read_think_burrow.jpg",
+        "method": "drawn"
+      },
+      "title": "A desert mouse asleep in a cool burrow",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "learn.read.read_think_sun": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.learn.read.read_think_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A desert mouse sitting on a rock at noon",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "learn.read.read_think_run": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.learn.read.read_think_run.jpg",
+        "method": "drawn"
+      },
+      "title": "A desert mouse running on hot sand",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "arrange.arrange_arctic": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.arrange.arrange_arctic.jpg",
+        "method": "drawn"
+      },
+      "title": "A fox with thick white fur and tiny ears",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "arrange.arrange_red": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.arrange.arrange_red.jpg",
+        "method": "drawn"
+      },
+      "title": "A red fox with medium, pointed ears",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "arrange.arrange_kit": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.arrange.arrange_kit.jpg",
+        "method": "drawn"
+      },
+      "title": "A slim grey fox with big ears",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "arrange.arrange_fennec": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.arrange.arrange_fennec.jpg",
+        "method": "drawn"
+      },
+      "title": "A small cream fox with huge ears",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snow_leopard_in_Afghanistan.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Snow_leopard_in_Afghanistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Snow leopard in Afghanistan",
+      "author": "USAID Afghanistan",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Snow_leopard_in_Afghanistan.jpg",
+      "crop": {
+        "left": 0.025,
+        "top": 0.01,
+        "width": 0.951,
+        "height": 0.98
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung. Báo tuyết hoang dã (ảnh bẫy ảnh USAID), không chuồng; cắt bỏ viền mảnh của ảnh, không có dấu giờ. Sườn núi đá có cỏ, không có tuyết: đề xuất alt ở Thảo luận SK-109."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A green insect among green leaves",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q2.q2_camouflage": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q2.q2_camouflage.jpg",
+        "method": "drawn"
+      },
+      "title": "A butterfly that looks like a dry leaf",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q2.q2_blubber": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q2.q2_blubber.jpg",
+        "method": "drawn"
+      },
+      "title": "A seal cut away to show its thick fat",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q2.q2_behaviour": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q2.q2_behaviour.jpg",
+        "method": "drawn"
+      },
+      "title": "A desert mouse going into its burrow",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q2.q2_diet": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q2.q2_diet.jpg",
+        "method": "drawn"
+      },
+      "title": "A small bird eating red berries",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "A lizard lifting two feet off hot sand",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q3.q3_behaviour": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q3.q3_behaviour.jpg",
+        "method": "drawn"
+      },
+      "title": "Penguins huddled close together in the wind",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q3.q3_body": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q3.q3_body.jpg",
+        "method": "drawn"
+      },
+      "title": "A camel's wide, padded foot on sand",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q3.q3_camouflage": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q3.q3_camouflage.jpg",
+        "method": "drawn"
+      },
+      "title": "An owl blending into a tree trunk",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q3.q3_diet": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q3.q3_diet.jpg",
+        "method": "drawn"
+      },
+      "title": "A lizard looking at a small beetle",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A snowy, windy land with no trees",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q4.q4_thick_fur": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q4.q4_thick_fur.jpg",
+        "method": "drawn"
+      },
+      "title": "A musk ox with long, shaggy fur",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q4.q4_blubber": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q4.q4_blubber.jpg",
+        "method": "drawn"
+      },
+      "title": "A plump walrus lying on ice",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q4.q4_small_ears": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q4.q4_small_ears.jpg",
+        "method": "drawn"
+      },
+      "title": "A pika with small, round ears",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q4.q4_huge_ears": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q4.q4_huge_ears.jpg",
+        "method": "drawn"
+      },
+      "title": "A hare with very long, thin ears",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q4.q4_thin_fur": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q4.q4_thin_fur.jpg",
+        "method": "drawn"
+      },
+      "title": "A gazelle with short, smooth fur",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A polar bear standing on a hot sand dune",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q5.q5_heat": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q5.q5_heat.jpg",
+        "method": "drawn"
+      },
+      "title": "A bear's thick fur and fat wrapped in heat",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q5.q5_grow_thin": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q5.q5_grow_thin.jpg",
+        "method": "drawn"
+      },
+      "title": "A white bear with thin fur on sand",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q5.q5_hide": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q5.q5_hide.jpg",
+        "method": "drawn"
+      },
+      "title": "A white bear standing out on golden sand",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q5.q5_seals": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.q5.q5_seals.jpg",
+        "method": "drawn"
+      },
+      "title": "A seal resting on an ice floe",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Starr-151214-0087-Prosopis_pallida-wetland_with_some_water_left_and_mud_cracks-Lua_Kealialalo-Kahoolawe_(26284974925).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Starr-151214-0087-Prosopis_pallida-wetland_with_some_water_left_and_mud_cracks-Lua_Kealialalo-Kahoolawe_%2826284974925%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Starr-151214-0087-Prosopis pallida-wetland with some water left and mud cracks-Lua Kealialalo-Kahoolawe (26284974925)",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 us",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 3.0 us. Vũng đất ngập đang cạn, nước còn ở giữa, bùn nứt nẻ quanh bờ."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/dong-vat-thich-nghi.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A desert at dusk with a small burrow",
+      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai3.mjs (mảnh dùng chung ở kit13.mjs)."
+    },
+    "vocab.adaptation": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marrocos_(23151856245).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Marrocos_%2823151856245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Marrocos (23151856245)",
+      "author": "Lunna Campos",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.38,
+        "top": 0.2,
+        "width": 0.6,
+        "height": 0.68
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung. Cận cảnh chân và bàn chân rộng lạc đà trên cát; cắt bỏ phần lớn phân lạc đà ở góc trái."
+    },
+    "vocab.blubber": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bearded_Seal,_Hornsund,_South_Svalbard,_Norway_(52466404859).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bearded_Seal%2C_Hornsund%2C_South_Svalbard%2C_Norway_%2852466404859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bearded Seal, Hornsund, South Svalbard, Norway (52466404859)",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0. Hải cẩu râu tròn trịa nằm trên tảng băng, không thẻ đánh dấu."
+    },
+    "vocab.camouflage": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Camouflaged_Great_Horned_Owl_(46615964685).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Camouflaged_Great_Horned_Owl_%2846615964685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Camouflaged Great Horned Owl (46615964685)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Camouflaged_Great_Horned_Owl_(46615964685).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.28,
+        "width": 1,
+        "height": 0.5
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung. Cú sừng lớn ngủ sát thân cây bông, gần như lẫn vào vỏ cây (ảnh NPS)."
+    },
+    "vocab.behaviour": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suricata_suricatta_006.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Suricata_suricatta_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Suricata suricatta 006",
+      "author": "Amada44",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Suricata_suricatta_006.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung. Đàn chồn đất hoang dã đứng canh trên gò cát cạnh hang ở Kalahari, không chuồng."
+    },
+    "reward.wood_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wood_Frog_-_Lithobates_sylvaticus,_Lake_Accotink_Park,_Springfield,_Virginia_(39440713811).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Wood_Frog_-_Lithobates_sylvaticus%2C_Lake_Accotink_Park%2C_Springfield%2C_Virginia_%2839440713811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wood Frog - Lithobates sylvaticus, Lake Accotink Park, Springfield, Virginia (39440713811)",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.087,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung. Ếch rừng nâu có vệt sẫm quanh mắt, ngồi trên lá khô; cắt vuông."
+    }
+  }
+}
