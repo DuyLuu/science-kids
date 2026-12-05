@@ -1213,6 +1213,24 @@
         }
       }
     },
+    "collectible.set.adaptations" : {
+      "comment" : "Name of the collectible set adaptations (Scientist #6 Di truyền và thích nghi, SK-109; locked ahead of its pack).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adaptation cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ thích nghi"
+          }
+        }
+      }
+    },
     "collectible.set.animals" : {
       "comment" : "Name of the collectible set animals (Explorer #1 Gọi tên và nhóm động vật, SK-041).",
       "extractionState" : "manual",
@@ -1317,6 +1335,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Thẻ Trái Đất"
+          }
+        }
+      }
+    },
+    "collectible.set.earth_history" : {
+      "comment" : "Name of the collectible set earth_history (Scientist #5 Lịch sử Trái Đất và sự sống, SK-108).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earth history cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ lịch sử Trái Đất"
           }
         }
       }
@@ -1605,6 +1641,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Thẻ vũ trụ"
+          }
+        }
+      }
+    },
+    "collectible.set.variety_of_life" : {
+      "comment" : "Name of the collectible set variety_of_life (Scientist #8 Đa dạng sự sống, SK-107).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Variety of life cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ đa dạng sự sống"
           }
         }
       }

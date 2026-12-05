@@ -1,0 +1,359 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p5",
+      "lesson": "lich-su-trai-dat-va-su-song/trai-dat-ra-doi"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "w2.w2_cells": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.w2.w2_cells.jpg",
+        "method": "drawn"
+      },
+      "title": "Many round units packed close together",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "w2.w2_crystals": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.w2.w2_crystals.jpg",
+        "method": "drawn"
+      },
+      "title": "A cluster of pointed purple crystals",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "w2.w2_grains": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.w2.w2_grains.jpg",
+        "method": "drawn"
+      },
+      "title": "Big, uneven grains of sand",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "w2.w2_drops": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.w2.w2_drops.jpg",
+        "method": "drawn"
+      },
+      "title": "A few clear drops of water",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A bare rocky shore under an orange sky",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny round and rod-shaped life in shallow water",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamelin_Pool_(Stromatolites)_(2051681949).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hamelin_Pool_%28Stromatolites%29_%282051681949%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hamelin Pool (Stromatolites) (2051681949)",
+      "author": "Phil Whitehouse from London, United Kingdom",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Green mats in sunny water, with bubbles rising",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "An old seafloor with sponges and shelled animals",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "learn.read.read_think_rocks": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.learn.read.read_think_rocks.jpg",
+        "method": "drawn"
+      },
+      "title": "A rock mound cut open, showing thin layers",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "learn.read.read_think_bones": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.learn.read.read_think_bones.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny white bones lying on sand",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "learn.read.read_think_tracks": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.learn.read.read_think_tracks.jpg",
+        "method": "drawn"
+      },
+      "title": "A line of small footprints in mud",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "arrange.arrange_empty": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.arrange.arrange_empty.jpg",
+        "method": "drawn"
+      },
+      "title": "Clear sea water over a bare, sandy bottom",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "arrange.arrange_cells": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.arrange.arrange_cells.jpg",
+        "method": "drawn"
+      },
+      "title": "A few tiny round and rod shapes floating",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "arrange.arrange_mounds": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.arrange.arrange_mounds.jpg",
+        "method": "drawn"
+      },
+      "title": "Low rock mounds covered in green mats",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "arrange.arrange_sponges": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.arrange.arrange_sponges.jpg",
+        "method": "drawn"
+      },
+      "title": "Soft orange tube sponges on the seabed",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "arrange.arrange_shelled": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.arrange.arrange_shelled.jpg",
+        "method": "drawn"
+      },
+      "title": "Two small shelled animals with eyes on sand",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q1.q1_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Black_Sea_is_blue_(AP4P0834)_(11194872836).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/The_Black_Sea_is_blue_%28AP4P0834%29_%2811194872836%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Black Sea is blue (AP4P0834) (11194872836)",
+      "author": "Alexandru Panoiu from Bucharest, Romania",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
+      },
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0, cắt 4:5. Toàn mặt nước, không thấy chân trời; đã ghi Thảo luận → content-editor."
+    },
+    "q1.q1_forest": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "8de1d8d4-0ebd-4734-a2c6-282132356157",
+      "source_url": "https://www.flickr.com/photos/94359914@N06/52284293145",
+      "file_url": "https://live.staticflickr.com/65535/52284293145_06bae338f0_b.jpg",
+      "title": "Sun Peaking Through the Trees",
+      "author": "John Brighenti",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "q1.q1_desert": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Virgin_Dune_-_Flickr_-_Hamed_Saber.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Virgin_Dune_-_Flickr_-_Hamed_Saber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Virgin Dune - Flickr - Hamed Saber",
+      "author": "Hamed Saber from Tehran, Iran",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "q1.q1_mountain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Black_Mountains_and_the_valley_floor_from_near_Coffin_Peak._(202000ff-9bbc-49d0-8cca-67398a5ba986).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/A_view_of_the_Black_Mountains_and_the_valley_floor_from_near_Coffin_Peak._%28202000ff-9bbc-49d0-8cca-67398a5ba986%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Black Mountains",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Black_Mountains_and_the_valley_floor_from_near_Coffin_Peak._(202000ff-9bbc-49d0-8cca-67398a5ba986).JPG",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; Public domain."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2.q2_stromatolites": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_stromatolites.jpg",
+        "method": "drawn"
+      },
+      "title": "Layered rock mounds rising from shallow water",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q2.q2_volcanoes": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_volcanoes.jpg",
+        "method": "drawn"
+      },
+      "title": "Two volcanoes rising out of the sea",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q2.q2_crystals": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_crystals.jpg",
+        "method": "drawn"
+      },
+      "title": "Pointed purple crystals on a rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q2.q2_icebergs": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_icebergs.jpg",
+        "method": "drawn"
+      },
+      "title": "Two white icebergs floating in the sea",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q4": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q4.q4_tiny_life": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q4.q4_tiny_life.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin green mat in sunny water",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q4.q4_volcano": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q4.q4_volcano.jpg",
+        "method": "drawn"
+      },
+      "title": "A small volcano on the seabed puffing dark smoke",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q4.q4_shelled": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q4.q4_shelled.jpg",
+        "method": "drawn"
+      },
+      "title": "Two shelled animals crawling on the seabed",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q4.q4_sponge": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q4.q4_sponge.jpg",
+        "method": "drawn"
+      },
+      "title": "Two soft orange sponges on the seabed",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q5": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q5.q5_life": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q5.q5_life.jpg",
+        "method": "drawn"
+      },
+      "title": "A green mat on a low rock in water",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q5.q5_shells": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q5.q5_shells.jpg",
+        "method": "drawn"
+      },
+      "title": "A shelled animal crawling beside a rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q5.q5_volcano": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q5.q5_volcano.jpg",
+        "method": "drawn"
+      },
+      "title": "A small volcano puffing smoke by the water",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q5.q5_no_sea": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q5.q5_no_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry, cracked rocky ground with no water",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jack_mackerel_school.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jack_mackerel_school.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Silver fish flashing in the sunlight",
+      "author": "NMFS/Southwest Fisheries Science Center",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Jack_mackerel_school.jpg",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; Public domain."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Green mats making bubbles beside early sea animals",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "vocab.single_celled": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.vocab.single_celled.jpg",
+        "method": "drawn"
+      },
+      "title": "One tiny rod-shaped living thing, magnified",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "vocab.stromatolite": {
+      "same_as": "q2.q2_stromatolites"
+    },
+    "vocab.many_celled": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aplysina_fistularis_270856690.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Aplysina_fistularis_270856690.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aplysina fistularis 270856690",
+      "author": "Addshore",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 4.0."
+    },
+    "vocab.ancient": {
+      "same_as": "learn.read.read_p3"
+    },
+    "reward.living_stromatolites": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hamelin_Pool_(Stromatolites)_(2051682115).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hamelin_Pool_%28Stromatolites%29_%282051682115%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hamelin Pool (Stromatolites) (2051682115)",
+      "author": "Phil Whitehouse from London, United Kingdom",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    }
+  }
+}

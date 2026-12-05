@@ -1,0 +1,483 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "w1.w1_footprint": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grallator_(dinosaur_footprint)_(Cow_Branch_Formation,_Upper_Triassic;_Solite_Quarry,_Pittsylvania_County-Rockingham_County_border,_Virginia-North_Carolina_border,_USA)_19_(51384049395).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Grallator_%28dinosaur_footprint%29_%28Cow_Branch_Formation%2C_Upper_Triassic%3B_Solite_Quarry%2C_Pittsylvania_County-Rockingham_County_border%2C_Virginia-North_Carolina_border%2C_USA%29_19_%2851384049395%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grallator (dinosaur footprint) (Cow Branch Formation, Upper Triassic; Solite Quarry, Pittsylvania County-Rockingham County border, Virginia-North Carolina border, USA) 19 (51384049395)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "w1.w1_pebble": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "6bf26447-222b-40e6-a2d1-cc8aad52ae0b",
+      "source_url": "https://www.flickr.com/photos/99624358@N00/4746400516",
+      "file_url": "https://live.staticflickr.com/4077/4746400516_c62d059bd9_b.jpg",
+      "title": "Under the Stream",
+      "author": "halseike",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "w1.w1_seashell": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seashell_in_wet_sand_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Seashell_in_wet_sand_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Seashell in wet sand (Unsplash)",
+      "author": "Wynand van Poortvliet wwwynand",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.32,
+        "top": 0,
+        "width": 0.45,
+        "height": 1
+      },
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC0 1.0."
+    },
+    "w1.w1_leaf": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "7dd76a4d-1764-48ca-88cd-9b9b5dcfeab7",
+      "source_url": "https://www.flickr.com/photos/14922165@N00/9695262485",
+      "file_url": "https://live.staticflickr.com/7370/9695262485_e4355c5031_b.jpg",
+      "title": "Local Hike (7)",
+      "author": "Nicholas_T",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0, đã mở trang Flickr xác nhận. Hai lá đỏ trên đá ướt, lệch brief; đã ghi Thảo luận → content-editor."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "w2.w2_sedimentary": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.w2.w2_sedimentary.jpg",
+        "method": "drawn"
+      },
+      "title": "A block of rock with flat, coloured stripes",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "w2.w2_igneous": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.w2.w2_igneous.jpg",
+        "method": "drawn"
+      },
+      "title": "A speckled block of pink, white and black rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "w2.w2_metamorphic": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.w2.w2_metamorphic.jpg",
+        "method": "drawn"
+      },
+      "title": "A rock block with wavy, squeezed bands",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "w2.w2_crystal": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.w2.w2_crystal.jpg",
+        "method": "drawn"
+      },
+      "title": "A clear, pointed quartz crystal on a rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "learn.read.read_p1": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "0b9470e0-0a4c-4d59-9b3e-a12d3aaa78f8",
+      "source_url": "https://www.flickr.com/photos/99003655@N00/48136155116",
+      "file_url": "https://live.staticflickr.com/65535/48136155116_6606872dfd_b.jpg",
+      "title": "Red Rock Canyon State Park",
+      "author": "docentjoyce",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Mud and sand settling in layers under water",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock layers holding a shell low and a bone higher",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A cliff with different fossils in different layers",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Two faraway cliffs with fossils in the same order",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "learn.read.read_think_shell": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.learn.read.read_think_shell.jpg",
+        "method": "drawn"
+      },
+      "title": "Cliff layers with the low shell lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "learn.read.read_think_bone": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.learn.read.read_think_bone.jpg",
+        "method": "drawn"
+      },
+      "title": "Cliff layers with the high bone lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Cliff layers with the shell and bone both lit",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "arrange.arrange_mammal": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.arrange.arrange_mammal.jpg",
+        "method": "drawn"
+      },
+      "title": "A small mammal jaw and bone in rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "arrange.arrange_dinosaur": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.arrange.arrange_dinosaur.jpg",
+        "method": "drawn"
+      },
+      "title": "A big dinosaur leg bone in rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "arrange.arrange_trilobite": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.arrange.arrange_trilobite.jpg",
+        "method": "drawn"
+      },
+      "title": "Two trilobite fossils in grey rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "arrange.arrange_mounds": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.arrange.arrange_mounds.jpg",
+        "method": "drawn"
+      },
+      "title": "A rock mound cut open, with curved thin layers",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A cliff cut open, showing four flat layers",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "experiment.exp.exp_pred_bottom": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.experiment.exp.exp_pred_bottom.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar of layers with the bottom one lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "experiment.exp.exp_pred_top": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.experiment.exp.exp_pred_top.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar of layers with the top one lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "experiment.exp.exp_pred_middle": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.experiment.exp.exp_pred_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar of layers with the middle rice lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar with one thin layer of soil",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar with soil, then rice on top",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar with soil, rice, a bean, then soil",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "The jar of layers seen from the side",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "The jar beside three small pencil sketches",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "experiment.exp.exp_obs_bottom": {
+      "same_as": "experiment.exp.exp_pred_bottom"
+    },
+    "experiment.exp.exp_obs_top": {
+      "same_as": "experiment.exp.exp_pred_top"
+    },
+    "experiment.exp.exp_obs_middle": {
+      "same_as": "experiment.exp.exp_pred_middle"
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sediment_Layers_at_Crandberry_Bend_(27401667208).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Sediment_Layers_at_Crandberry_Bend_%2827401667208%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Layers of mud and sand on a riverbank",
+      "author": "USFWSmidwest",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sediment_Layers_at_Crandberry_Bend_(27401667208).jpg",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; Public domain."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q2.q2_trilobites": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_trilobites.jpg",
+        "method": "drawn"
+      },
+      "title": "Two segmented sea animals crawling on sand",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q2.q2_ammonites": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_ammonites.jpg",
+        "method": "drawn"
+      },
+      "title": "Two swimming animals with coiled shells",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q2.q2_jellyfish": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_jellyfish.jpg",
+        "method": "drawn"
+      },
+      "title": "Two see-through jellyfish drifting",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q2.q2_sponges": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_sponges.jpg",
+        "method": "drawn"
+      },
+      "title": "Two orange sponges on the seabed",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q3.q3_fish_first": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q3.q3_fish_first.jpg",
+        "method": "drawn"
+      },
+      "title": "Cliff layers with the low fish fossil lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q3.q3_fern_first": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q3.q3_fern_first.jpg",
+        "method": "drawn"
+      },
+      "title": "Cliff layers with the high fern fossil lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q3.q3_same": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q3.q3_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Cliff layers with both fossils lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q3.q3_nothing": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q3.q3_nothing.jpg",
+        "method": "drawn"
+      },
+      "title": "Cliff layers hidden behind white mist",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q4.q4_what_lived": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q4.q4_what_lived.jpg",
+        "method": "drawn"
+      },
+      "title": "A trilobite crawling on an old seabed",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q4.q4_order": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q4.q4_order.jpg",
+        "method": "drawn"
+      },
+      "title": "Three fossils stacked in rock, low to high",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q4.q4_gone": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q4.q4_gone.jpg",
+        "method": "drawn"
+      },
+      "title": "A dinosaur fossil under a meadow of deer",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q4.q4_sound": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q4.q4_sound.jpg",
+        "method": "drawn"
+      },
+      "title": "A dinosaur with its mouth open, calling",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A cliff with trilobites above dinosaur bones",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q5.q5_folded": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q5.q5_folded.jpg",
+        "method": "drawn"
+      },
+      "title": "Coloured rock layers folded over, squeezed from both sides",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q5.q5_later": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q5.q5_later.jpg",
+        "method": "drawn"
+      },
+      "title": "A trilobite crawling beside a dinosaur's foot",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q5.q5_dug": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q5.q5_dug.jpg",
+        "method": "drawn"
+      },
+      "title": "A small dinosaur digging at a burrow",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q5.q5_floated": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q5.q5_floated.jpg",
+        "method": "drawn"
+      },
+      "title": "A trilobite fossil floating between rock layers",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Layered_sandstone_strata_in_a_sea_cliff,_Torrey_Pines_State_Beach,_California.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Layered_sandstone_strata_in_a_sea_cliff%2C_Torrey_Pines_State_Beach%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Layered sandstone strata in a sea cliff, Torrey Pines State Beach, California",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC0 1.0."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A long cliff with a different fossil in each layer",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "vocab.bury": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.vocab.bury.jpg",
+        "method": "drawn"
+      },
+      "title": "A shell half buried under mud on the seabed",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "vocab.trilobite": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trilobite_Fossil.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Trilobite_Fossil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Trilobite Fossil",
+      "author": "Anonymsiy",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC0 1.0."
+    },
+    "vocab.ammonite": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "a4d2213d-d89c-4c43-95f4-4d7b6f52597e",
+      "source_url": "https://www.flickr.com/photos/16176711@N02/52286881071",
+      "file_url": "https://live.staticflickr.com/65535/52286881071_ebe5d2703d_b.jpg",
+      "title": "Ammonite",
+      "author": "conall..",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "vocab.fossil_record": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.hallucigenia": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.reward.hallucigenia.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin sea worm with spikes and many legs",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    }
+  }
+}

@@ -189,6 +189,32 @@ describe("viết tắt, công thức, từ mượn", () => {
     assert.deepEqual(codes("Mary Anning"), []);
     assert.equal(read("Bà Mary tìm thấy hoá thạch."), "Bà Me ri tìm thấy hoá thạch.");
   });
+  test("bảng đọc ép: Panthera tigris, Panthera leo đọc phiên âm; leo một mình giữ nguyên (SK-107)", () => {
+    const source = "Hổ là Panthera tigris. Sư tử là Panthera leo.";
+    assert.equal(read(source), "Hổ là Pan te ra ti gơ rít. Sư tử là Pan te ra lê ô.");
+    assert.deepEqual(codes(source), []);
+    assert.equal(read("Chữ thứ hai khác nhau, tigris và leo, nên đó là hai loài."), "Chữ thứ hai khác nhau, ti gơ rít và lê ô, nên đó là hai loài.");
+    assert.equal(read("Hổ và sư tử cùng chi Panthera."), "Hổ và sư tử cùng chi Pan te ra.");
+    assert.equal(read("Con mèo leo lên cây."), "Con mèo leo lên cây.");
+    assert.equal(read("Chồn olinguito"), "Chồn ô lin ghi tô");
+    assert.deepEqual(codes("Chồn olinguito"), []);
+  });
+  test("bảng đọc ép: tên riêng chủ đề Lịch sử Trái Đất (SK-108)", () => {
+    const cases: [string, string][] = [
+      ["Tinh thể zircon", "Tinh thể di côn"],
+      ["đá xtrô-ma-tô-lít", "đá xơ trô-ma-tô-lít"],
+      ["Sông tạc ra hình chữ V hẹp.", "Sông tạc ra hình chữ vê hẹp."],
+      ["Một lớp băng phủ vẫn che gần hết Greenland.", "Một lớp băng phủ vẫn che gần hết Gơ rin len."],
+      ["Tatu khổng lồ Glyptodon", "Ta tu khổng lồ Gơ líp tô đôn"],
+      ["Dấu chân Laetoli", "Dấu chân La ê tô li"],
+      ["Cá voi biết đi Ambulocetus", "Cá voi biết đi Am bu lô xê tút"],
+    ];
+    for (const [source, expected] of cases) {
+      assert.equal(read(source), expected);
+      assert.deepEqual(codes(source), []);
+    }
+    assert.equal(read("Chữ viết đẹp."), "Chữ viết đẹp.");
+  });
   test("từ không theo âm tiết tiếng Việt thì cảnh báo", () => {
     assert.ok(codes("Từ mới: nutrient").includes("loanword"));
     assert.equal(isVietnameseSyllable("nghiêng"), true);

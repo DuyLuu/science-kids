@@ -1,0 +1,350 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A forest under a dark, dusty sky",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "w2.w2_bottom": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.w2.w2_bottom.jpg",
+        "method": "drawn"
+      },
+      "title": "Four rock layers, the bottom one lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "w2.w2_top": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.w2.w2_top.jpg",
+        "method": "drawn"
+      },
+      "title": "Four rock layers, the top one lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "w2.w2_middle": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.w2.w2_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "Four rock layers, a middle one lit up",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "w2.w2_same": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.w2.w2_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Four rock layers, all lit up the same",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall cliff with five dark lines across it",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock layers where many fossils stop at one line",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Long cracks in the land pouring out lava and smoke",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "An icy shore above, a falling space rock below",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Many kinds of small mammals across a meadow",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Five space rocks heading towards a planet",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "learn.read.read_think_different": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_think_different.jpg",
+        "method": "drawn"
+      },
+      "title": "A volcano, a sheet of ice and a space rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "learn.read.read_think_unknown": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_think_unknown.jpg",
+        "method": "drawn"
+      },
+      "title": "Rock layers hidden behind thick mist",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "arrange.arrange_many": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.arrange.arrange_many.jpg",
+        "method": "drawn"
+      },
+      "title": "A shallow sea crowded with many kinds of life",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "arrange.arrange_disaster": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.arrange.arrange_disaster.jpg",
+        "method": "drawn"
+      },
+      "title": "A volcano erupting behind the shore",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "arrange.arrange_few": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.arrange.arrange_few.jpg",
+        "method": "drawn"
+      },
+      "title": "A nearly empty seabed with two small creatures",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "arrange.arrange_survivors": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.arrange.arrange_survivors.jpg",
+        "method": "drawn"
+      },
+      "title": "Small snails and sponges spreading across the seabed",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "arrange.arrange_new": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.arrange.arrange_new.jpg",
+        "method": "drawn"
+      },
+      "title": "A seabed full of new and different life",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty shore beside a shallow sea",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q1.q1_many": {
+      "same_as": "arrange.arrange_few"
+    },
+    "q1.q1_old_age": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q1.q1_old_age.jpg",
+        "method": "drawn"
+      },
+      "title": "An old elephant resting under a tree",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q1.q1_move": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q1.q1_move.jpg",
+        "method": "drawn"
+      },
+      "title": "A flock of birds flying in a V",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q1.q1_new": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q1.q1_new.jpg",
+        "method": "drawn"
+      },
+      "title": "A small, unusual frog on a leaf",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A space rock streaking towards a planet",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q3.q3_erupt": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q3.q3_erupt.jpg",
+        "method": "drawn"
+      },
+      "title": "Lava pours out beside a clear, busy sea",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q3.q3_warm": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q3.q3_warm.jpg",
+        "method": "drawn"
+      },
+      "title": "The same shore under a hot orange sky",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q3.q3_oxygen": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q3.q3_oxygen.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea turns dull grey with fewer creatures",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q3.q3_sea_life": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q3.q3_sea_life.jpg",
+        "method": "drawn"
+      },
+      "title": "The seabed is almost empty",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q4.q4_survivors": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q4.q4_survivors.jpg",
+        "method": "drawn"
+      },
+      "title": "Two small mammals peeping out of a burrow",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q4.q4_giants": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q4.q4_giants.jpg",
+        "method": "drawn"
+      },
+      "title": "A giant woolly animal beside a small tree",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q4.q4_fossils": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q4.q4_fossils.jpg",
+        "method": "drawn"
+      },
+      "title": "A fossil jaw bone in grey rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q4.q4_plants": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q4.q4_plants.jpg",
+        "method": "drawn"
+      },
+      "title": "A leafy bush and a few ferns",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q5": {
+      "same_as": "w1"
+    },
+    "q5.q5_burrower": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q5.q5_burrower.jpg",
+        "method": "drawn"
+      },
+      "title": "A small mammal by its burrow with seeds",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q5.q5_giant": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q5.q5_giant.jpg",
+        "method": "drawn"
+      },
+      "title": "A long-necked giant eating leaves from a tree",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q5.q5_hunter": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q5.q5_hunter.jpg",
+        "method": "drawn"
+      },
+      "title": "A large meat-eating dinosaur standing still",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q5.q5_sea_reptile": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q5.q5_sea_reptile.jpg",
+        "method": "drawn"
+      },
+      "title": "A huge sea reptile swimming alone",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "q6": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "84745e8d-1213-435e-b2a9-f119f094e076",
+      "source_url": "https://www.flickr.com/photos/96541566@N06/54891066856",
+      "file_url": "https://live.staticflickr.com/65535/54891066856_694598c8a6_b.jpg",
+      "title": "2025-09-23_16-42-48_CZ_Prague_National_museum_JH_N9",
+      "author": "Juhele_CZ",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC0 1.0. Bệ trưng bày có hai tấm biển rất nhỏ, không đọc được ở cỡ hiển thị; không người."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide, empty land with two small mammals",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+    },
+    "vocab.mass_extinction": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.eruption": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alaska%E2%80%99s_Pavlof_Volcano-_NASA%E2%80%99s_View_from_Space_(8815682068).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Alaska%E2%80%99s_Pavlof_Volcano-_NASA%E2%80%99s_View_from_Space_%288815682068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alaska’s Pavlof Volcano- NASA’s View from Space (8815682068)",
+      "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Alaska%E2%80%99s_Pavlof_Volcano-_NASA%E2%80%99s_View_from_Space_(8815682068).jpg",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; Public domain."
+    },
+    "vocab.survivor": {
+      "same_as": "q4.q4_survivors"
+    },
+    "vocab.spread": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.nautilus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nautilus-JB-01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Nautilus-JB-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nautilus-JB-01",
+      "author": "J. Baecker",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Nautilus-JB-01.jpg",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; Public domain."
+    }
+  }
+}

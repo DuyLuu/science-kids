@@ -1,0 +1,367 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "read_p4",
+      "lesson": "lich-su-trai-dat-va-su-song/thoi-ky-bang-ha"
+    },
+    "w2": {
+      "same_as": "read_p3",
+      "lesson": "lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien"
+    },
+    "w3": {
+      "same_as": "read_p4",
+      "lesson": "da-dang-su-song/tim-loai-moi"
+    },
+    "w3.w3_relatives": {
+      "same_as": "q4_genus",
+      "lesson": "da-dang-su-song/tim-loai-moi"
+    },
+    "w3.w3_place": {
+      "same_as": "q4_place",
+      "lesson": "da-dang-su-song/tim-loai-moi"
+    },
+    "w3.w3_species": {
+      "same_as": "q4_species",
+      "lesson": "da-dang-su-song/tim-loai-moi"
+    },
+    "w3.w3_day": {
+      "same_as": "q4_day",
+      "lesson": "da-dang-su-song/tim-loai-moi"
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A cliff of rock layers, each holding different fossils",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Three horses, from fox-sized ancestor to today's horse",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A land walker, a short-legged swimmer and a whale",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A mare with foals that each look a little different",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Felis_lybica_270414532.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Felis_lybica_270414532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Felis lybica 270414532",
+      "author": "Justin Ponder",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.054,
+        "width": 1,
+        "height": 0.892
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; CC BY 4.0, cắt 3:2. Mèo rừng châu Phi chụp đêm trên cỏ khô, thấy cả con."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Two horses exactly alike, side by side",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_little": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.learn.read.read_think_little.jpg",
+        "method": "drawn"
+      },
+      "title": "A horse beside a slightly smaller horse",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_very": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.learn.read.read_think_very.jpg",
+        "method": "drawn"
+      },
+      "title": "A horse beside a small, fox-sized forest animal",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_dinosaurs": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.arrange.arrange_dinosaurs.jpg",
+        "method": "drawn"
+      },
+      "title": "A long-necked dinosaur among ferns",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_ice_age": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.arrange.arrange_ice_age.jpg",
+        "method": "drawn"
+      },
+      "title": "A mammoth on snowy grassland near the ice",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_first_life": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.arrange.arrange_first_life.jpg",
+        "method": "drawn"
+      },
+      "title": "Low, round mounds in shallow sea water",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_tools": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.arrange.arrange_tools.jpg",
+        "method": "drawn"
+      },
+      "title": "Two chipped pebbles on dry ground",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_sea_animals": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.arrange.arrange_sea_animals.jpg",
+        "method": "drawn"
+      },
+      "title": "A trilobite and jellyfish on the old seabed",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_horse": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.arrange.arrange_horse.jpg",
+        "method": "drawn"
+      },
+      "title": "A fox-sized early horse among forest leaves",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Horse_posing_in_the_grass.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Horse_posing_in_the_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Horse posing in the grass",
+      "author": "Joselodos",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.12,
+        "top": 0.09,
+        "width": 0.75,
+        "height": 0.844
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; CC0 1.0, cắt 4:3. Ảnh có chữ ký tác giả mờ ở góc dưới phải: vùng cắt (trái 0,12–0,87, trên 0,09–0,934) bỏ hẳn góc đó; ngựa có dây đeo cổ mảnh màu đỏ, không yên, không cương, không người."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_walker": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q2.q2_walker.jpg",
+        "method": "drawn"
+      },
+      "title": "A four-legged animal on a rocky bank",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2.q2_swimmer": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q2.q2_swimmer.jpg",
+        "method": "drawn"
+      },
+      "title": "A long animal with short legs swimming",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2.q2_whale": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q2.q2_whale.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey whale swimming in the open sea",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "A cat, her grown kittens and their own kittens",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_generations": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q3.q3_generations.jpg",
+        "method": "drawn"
+      },
+      "title": "Three cats in a row: grandmother, mother, kitten",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_ancestors": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q3.q3_ancestors.jpg",
+        "method": "drawn"
+      },
+      "title": "A striped wild cat among dry bushes",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_descendants": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q3.q3_descendants.jpg",
+        "method": "drawn"
+      },
+      "title": "Five small kittens playing together",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_fossils": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q3.q3_fossils.jpg",
+        "method": "drawn"
+      },
+      "title": "A small fish skeleton printed in grey stone",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A herd of horses of many colours grazing",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_toes": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q4.q4_toes.jpg",
+        "method": "drawn"
+      },
+      "title": "A four-toed fossil foot beside a one-hoofed foot",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_colours": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q4.q4_colours.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown, a black and a white horse",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_foal": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q4.q4_foal.jpg",
+        "method": "drawn"
+      },
+      "title": "A foal beside a grown horse with the same markings",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_fast": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q4.q4_fast.jpg",
+        "method": "drawn"
+      },
+      "title": "A horse galloping with its mane flying",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Two similar fossils in a low and a high layer",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_descendant": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q5.q5_descendant.jpg",
+        "method": "drawn"
+      },
+      "title": "A small fossil below, a longer-legged one above",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_one_animal": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q5.q5_one_animal.jpg",
+        "method": "drawn"
+      },
+      "title": "The same animal stretching its legs in two layers",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_deeper_younger": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q5.q5_deeper_younger.jpg",
+        "method": "drawn"
+      },
+      "title": "A longer-legged fossil below, a small one above",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_same_day": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q5.q5_same_day.jpg",
+        "method": "drawn"
+      },
+      "title": "Two similar fossils side by side in one layer",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_-_humpback_whale_breaching_(31458927013).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/HIHWNMS_-_humpback_whale_breaching_%2831458927013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "HIHWNMS - humpback whale breaching (31458927013)",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_-_humpback_whale_breaching_(31458927013).jpg",
+      "crop": {
+        "left": 0.056,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; Public domain, cắt 4:3."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide cliff of rock layers, each holding different fossils",
+      "note": "SK-108 (designer, 05/12): vẽ riêng đúng khung để hết lệch khung, giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "vocab.ancestor": {
+      "same_as": "arrange.arrange_horse"
+    },
+    "vocab.descendant": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.generation": {
+      "same_as": "q3.q3_generations"
+    },
+    "vocab.evolve": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.hoof": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.vocab.hoof.jpg",
+        "method": "drawn"
+      },
+      "title": "A four-toed fossil foot beside a one-hoofed foot",
+      "note": "SK-108 (designer, 05/12): vẽ riêng đúng khung để hết lệch khung, giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "reward.ambulocetus": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.reward.ambulocetus.jpg",
+        "method": "drawn"
+      },
+      "title": "A long-bodied whale relative standing at the water's edge",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    }
+  }
+}

@@ -1,0 +1,351 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cone_Nebula_(NGC_2264)_Star-Forming_Pillar_of_Gas_and_Dust.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Cone_Nebula_%28NGC_2264%29_Star-Forming_Pillar_of_Gas_and_Dust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cone Nebula (NGC 2264) Star-Forming Pillar of Gas and Dust",
+      "author": "NASA, H. Ford (JHU), G. Illingworth (UCSC/LO), M.Clampin (STScI), G. Hartig (STScI), the ACS Science Team, and ESA The ACS Science Team: H. Ford, G. Illingworth, M. Clampin, G. Hartig, T. Allen, K. A…",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 4.0."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "w2.w2_core": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.w2.w2_core.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut in half, its centre glowing",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "w2.w2_mantle": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.w2.w2_mantle.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut in half, a thick middle layer glowing",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "w2.w2_crust": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.w2.w2_crust.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut in half, its thin outer skin glowing",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "w2.w2_ocean": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.w2.w2_ocean.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut in half, a patch of sea glowing",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A young Sun inside a flat, spinning disc of dust",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Dust and rocks clumping into a growing ball",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing young Earth with heavy drops sinking inward",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A big rock hits Earth, and a ring of bits forms",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Volcanoes puffing steam as heavy rain fills low land",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "learn.read.read_think_hotter": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.learn.read.read_think_hotter.jpg",
+        "method": "drawn"
+      },
+      "title": "A young Earth glowing orange and red",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "learn.read.read_think_colder": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.learn.read.read_think_colder.jpg",
+        "method": "drawn"
+      },
+      "title": "A young Earth covered in white ice",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A young Earth of plain grey rock",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "arrange.arrange_cloud": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.arrange.arrange_cloud.jpg",
+        "method": "drawn"
+      },
+      "title": "A soft cloud of gas and dust",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "arrange.arrange_clumps": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.arrange.arrange_clumps.jpg",
+        "method": "drawn"
+      },
+      "title": "Rocks of many sizes sticking together",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "arrange.arrange_melted": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.arrange.arrange_melted.jpg",
+        "method": "drawn"
+      },
+      "title": "A round planet glowing orange and red",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "arrange.arrange_volcanoes": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.arrange.arrange_volcanoes.jpg",
+        "method": "drawn"
+      },
+      "title": "Small volcanoes puffing white steam",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "arrange.arrange_rain": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.arrange.arrange_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Heavy rain falling on a wide grey sea",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_melted": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q2.q2_melted.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing planet with dark drops near its middle",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q2.q2_rain": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q2.q2_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey planet wrapped in rain clouds",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q2.q2_moon": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q2.q2_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey planet with a small Moon close by",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q2.q2_frozen": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q2.q2_frozen.jpg",
+        "method": "drawn"
+      },
+      "title": "A planet covered in cracked white ice",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q3.q3_impact": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q3.q3_impact.jpg",
+        "method": "drawn"
+      },
+      "title": "A rock striking a planet with a bright flash",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q3.q3_cloud": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q3.q3_cloud.jpg",
+        "method": "drawn"
+      },
+      "title": "A white puffy cloud",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q3.q3_ocean": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q3.q3_ocean.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide blue ocean with waves",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q3.q3_volcano": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q3.q3_volcano.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown volcano puffing grey smoke",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q4.q4_steam": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q4.q4_steam.jpg",
+        "method": "drawn"
+      },
+      "title": "Two dark volcanoes puffing tall white steam",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q4.q4_rain": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q4.q4_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick rain pouring into a low hollow",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q4.q4_snow": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q4.q4_snow.jpg",
+        "method": "drawn"
+      },
+      "title": "Snowy mountains with melting streams",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q4.q4_plants": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q4.q4_plants.jpg",
+        "method": "drawn"
+      },
+      "title": "Green plants with drops of water on leaves",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q5": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q5.q5_from_earth": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q5.q5_from_earth.jpg",
+        "method": "drawn"
+      },
+      "title": "A trail of rock bits linking Earth and the Moon",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q5.q5_older": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q5.q5_older.jpg",
+        "method": "drawn"
+      },
+      "title": "A cratered Moon alone in a dusty disc",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q5.q5_star": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q5.q5_star.jpg",
+        "method": "drawn"
+      },
+      "title": "A small ball glowing like a star",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q5.q5_drifted": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q5.q5_drifted.jpg",
+        "method": "drawn"
+      },
+      "title": "A Moon with a long faint trail from far away",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Ocean_waves_crashing_on_rocky_shore_near_Lavadores,_Canidelo,_Vila_Nova_de_Gaia,_Porto,_Portugal,_January_2024_(53523185299).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Atlantic_Ocean_waves_crashing_on_rocky_shore_near_Lavadores%2C_Canidelo%2C_Vila_Nova_de_Gaia%2C_Porto%2C_Portugal%2C_January_2024_%2853523185299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Atlantic Ocean waves crashing on rocky shore near Lavadores, Canidelo, Vila Nova de Gaia, Porto, Portugal, January 2024 (53523185299)",
+      "author": "Sergei Gussev",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing young Earth with rocks flying towards it",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+    },
+    "vocab.billion": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_close_up_-_Flickr_-_S._Rae.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sand_close_up_-_Flickr_-_S._Rae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand close up - Flickr - S. Rae",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "vocab.clump": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.impact": {
+      "same_as": "q3.q3_impact"
+    },
+    "vocab.iron": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "bdc5d31f-722b-4882-8c5f-43e3b2e5f5ca",
+      "source_url": "https://www.flickr.com/photos/44124348109@N01/51992838578",
+      "file_url": "https://live.staticflickr.com/65535/51992838578_66cbde28cd_b.jpg",
+      "title": "A Henbury Meteoritic Masterpiece",
+      "author": "jurvetson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    },
+    "reward.zircon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zircon-210383.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Zircon-210383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Zircon-210383",
+      "author": "Carles Millan",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 3.0. Zircon thật thường đục, xám nâu; lệch brief (trong suốt, nâu đỏ), đã ghi Thảo luận → content-editor."
+    }
+  }
+}

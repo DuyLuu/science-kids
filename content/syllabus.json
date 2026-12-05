@@ -2895,7 +2895,8 @@
                 "vi": "Trái Đất ra đời"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "0751806b-2e7e-4f41-bc20-961ca2e483a2"
             },
             {
               "number": 2,
@@ -2904,7 +2905,8 @@
                 "vi": "Sự sống đầu tiên trong biển"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "857c1f13-e045-46fd-a6c9-e4f1ed1e381b"
             },
             {
               "number": 3,
@@ -2913,7 +2915,8 @@
                 "vi": "Đọc lịch sử trong các lớp đá"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "4a218d1f-08a1-45f1-be14-158093e1a134"
             },
             {
               "number": 4,
@@ -2922,7 +2925,8 @@
                 "vi": "Những lần tuyệt chủng lớn"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "270b3002-d6ab-46cd-bf4f-6f59d9cb30cd"
             },
             {
               "number": 5,
@@ -2931,7 +2935,8 @@
                 "vi": "Thời kỳ băng hà và voi ma mút"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "b13839c7-ecf1-4773-964c-b3912cb5037e"
             },
             {
               "number": 6,
@@ -2940,7 +2945,8 @@
                 "vi": "Con người xuất hiện"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "fc7cbdff-cb3e-4087-bb61-1f95e1fe190a"
             },
             {
               "number": 7,
@@ -2949,7 +2955,8 @@
                 "vi": "Sinh vật thay đổi qua thời gian"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "407760ba-2238-40b6-a017-02c3f3071a6c"
             }
           ],
           "topic_id": "7981e712-4a5a-4a52-a376-5096099a4261"

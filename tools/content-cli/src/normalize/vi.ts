@@ -71,7 +71,37 @@ export const READINGS: Record<string, string> = {
   mohs: "Mốt",
   mary: "Me ri",
   anning: "An ninh",
+  // da-dang-su-song bài 8 (SK-107, pm 05/12 quyết định 4): Latin names read in Vietnamese
+  // transliteration on the VI voice ("Pan-te-ra ti-grít", written "ti gơ rít" because "grít" is not one
+  // Vietnamese syllable and the engine would guess it in English); the screen text keeps "Panthera tigris".
+  panthera: "pan te ra",
+  tigris: "ti gơ rít",
+  // da-dang-su-song bài 8 thẻ thưởng "Chồn olinguito" (SK-107 dev 05/12): engine read it as English.
+  olinguito: "ô lin ghi tô",
+  // lich-su-trai-dat-va-su-song (SK-108 dev 05/12): names on reward cards and in examples, read in
+  // Vietnamese transliteration (no Vietnamese syllable starts with "z", so "zircon" is "di côn";
+  // "xtrô-ma-tô-lít" keeps its hyphens, only the cluster "xtr" is split).
+  zircon: "di côn",
+  xtrô: "xơ trô",
+  greenland: "gơ rin len",
+  tatu: "ta tu",
+  glyptodon: "gơ líp tô đôn",
+  laetoli: "la ê tô li",
+  ambulocetus: "am bu lô xê tút",
 };
+
+/**
+ * Forced readings that only apply inside a phrase, for a word that is also plain Vietnamese on
+ * its own: "leo" is "leo cây" elsewhere, but "lê ô" in "Panthera leo" and "tigris và leo"
+ * (SK-107 bài 8). Applied before READINGS, case-insensitive, whole words; a capital first letter
+ * is kept.
+ */
+const PHRASE_READINGS: [string, string][] = [
+  ["panthera leo", "pan te ra lê ô"],
+  ["tigris và leo", "ti gơ rít và lê ô"],
+  // SK-108 bài 5: "hình chữ V" (a valley shape); a lone "V" elsewhere is left alone.
+  ["chữ v", "chữ vê"],
+];
 
 const TONE_MARKS = "̣̀́̃̉"; // huyền sắc ngã hỏi nặng
 const VI_LETTER = "a-zA-ZàáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđĐÀ-Ỹ";
@@ -137,6 +167,10 @@ export function normalizeVi(input: string, options: ViOptions = DEFAULT_VI_OPTIO
   // 3. Abbreviations, formulas, forced readings.
   for (const [pattern, words] of ABBREVIATIONS) text = text.replace(pattern, words);
   for (const [pattern, words] of FORMULAS) text = text.replace(pattern, words);
+  for (const [phrase, reading] of PHRASE_READINGS) {
+    const pattern = new RegExp(`(?<![${VI_LETTER}])${phrase.replace(/ /g, "\\s+")}(?![${VI_LETTER}])`, "giu");
+    text = text.replace(pattern, (match) => (/^\p{Lu}/u.test(match) ? reading.charAt(0).toUpperCase() + reading.slice(1) : reading));
+  }
   text = text.replace(new RegExp(`(?<![${VI_LETTER}])([${VI_LETTER}]+)(?![${VI_LETTER}])`, "g"), (word) => {
     const reading = READINGS[word.toLowerCase()];
     if (!reading) return word;

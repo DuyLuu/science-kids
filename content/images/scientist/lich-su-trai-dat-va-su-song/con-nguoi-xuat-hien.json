@@ -1,0 +1,425 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A long-necked dinosaur in a forest of ferns",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "A plain bike helmet on a wooden table",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "w2.w2_brain": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.w2.w2_brain.jpg",
+        "method": "drawn"
+      },
+      "title": "A pink brain seen from the side",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "w2.w2_heart": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.w2.w2_heart.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark red heart",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "w2.w2_lungs": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.w2.w2_lungs.jpg",
+        "method": "drawn"
+      },
+      "title": "A pair of pale pink lungs",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "w2.w2_stomach": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.w2.w2_stomach.jpg",
+        "method": "drawn"
+      },
+      "title": "A curved, bag-shaped stomach",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "w3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sedimentary_Rock_Layers_Zabriskie_Point_Death_Valley_USA.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sedimentary_Rock_Layers_Zabriskie_Point_Death_Valley_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sedimentary Rock Layers Zabriskie Point Death Valley USA",
+      "author": "Brigitte Werner (werner22brigitte)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.056,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; CC0 1.0, cắt 4:3. Khác ảnh lớp đá bài 3 của designer 1 (Red Rock Canyon, Flickr 48136155116)."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth's history as one day, with humans at the end",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Two skulls side by side, one modern and one older",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Three skulls of different sizes on a museum shelf",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A chipped pebble, a hand axe and a bone needle",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A red animal painting on a cave wall",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_deep": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.learn.read.read_think_deep.jpg",
+        "method": "drawn"
+      },
+      "title": "A chipped stone in the bottom layer of soil",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_top": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.learn.read.read_think_top.jpg",
+        "method": "drawn"
+      },
+      "title": "A chipped stone in the top layer of soil",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_any": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.learn.read.read_think_any.jpg",
+        "method": "drawn"
+      },
+      "title": "Chipped stones scattered through every layer",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_hand_axe": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.arrange.arrange_hand_axe.jpg",
+        "method": "drawn"
+      },
+      "title": "A stone hand axe shaped on both sides",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_pot": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.arrange.arrange_pot.jpg",
+        "method": "drawn"
+      },
+      "title": "A round brown clay pot",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_pebble": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.arrange.arrange_pebble.jpg",
+        "method": "drawn"
+      },
+      "title": "A round pebble chipped sharp at one end",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_needle": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.arrange.arrange_needle.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin bone needle with an eye",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_point": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.arrange.arrange_point.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin, leaf-shaped stone point",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Five layers of a cave floor, darker going down",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q1.q1_300k": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q1.q1_300k.jpg",
+        "method": "drawn"
+      },
+      "title": "A time strip with a dot at the very end",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q1.q1_300m": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q1.q1_300m.jpg",
+        "method": "drawn"
+      },
+      "title": "A time strip with a dot two thirds along",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q1.q1_dinosaurs": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q1.q1_dinosaurs.jpg",
+        "method": "drawn"
+      },
+      "title": "A time strip with a dot beside a dinosaur",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q1.q1_start": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q1.q1_start.jpg",
+        "method": "drawn"
+      },
+      "title": "A time strip with a dot at the very start",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_brow_ridge": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q2.q2_brow_ridge.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick bony ridge above an old skull's eye",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2.q2_braincase": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q2.q2_braincase.jpg",
+        "method": "drawn"
+      },
+      "title": "A skull with its rounded top lit up",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2.q2_stone_tool": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q2.q2_stone_tool.jpg",
+        "method": "drawn"
+      },
+      "title": "A sharp grey flake of stone on the ground",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2.q2_footprint": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q2.q2_footprint.jpg",
+        "method": "drawn"
+      },
+      "title": "One bare footprint in fine grey ash",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q3.q3_dinosaurs": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q3.q3_dinosaurs.jpg",
+        "method": "drawn"
+      },
+      "title": "A dinosaur under a dark, dusty sky",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_first_tools": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q3.q3_first_tools.jpg",
+        "method": "drawn"
+      },
+      "title": "Chipped pebbles and flakes on dry ground",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_our_species": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q3.q3_our_species.jpg",
+        "method": "drawn"
+      },
+      "title": "A modern human skull on a rock in grassland",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_cave_art": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q3.q3_cave_art.jpg",
+        "method": "drawn"
+      },
+      "title": "Two small red animal paintings in a cave",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A shallow dig with small brushes beside it",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_skull": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q4.q4_skull.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown fossil skull lying on rock",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_footprints": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q4.q4_footprints.jpg",
+        "method": "drawn"
+      },
+      "title": "Two bare footprints set in hard grey ash",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_hand_axe": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q4.q4_hand_axe.jpg",
+        "method": "drawn"
+      },
+      "title": "A teardrop-shaped stone hand axe",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_dino_egg": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q4.q4_dino_egg.jpg",
+        "method": "drawn"
+      },
+      "title": "A round, cracked fossil egg",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_fern": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q4.q4_fern.jpg",
+        "method": "drawn"
+      },
+      "title": "A fern leaf pressed into grey stone",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Many stones on a dry stream bed",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_hand_axe": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q5.q5_hand_axe.jpg",
+        "method": "drawn"
+      },
+      "title": "A neat, even hand axe on gravel",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_frost": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q5.q5_frost.jpg",
+        "method": "drawn"
+      },
+      "title": "A rock cracked in two with frost on it",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_river": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q5.q5_river.jpg",
+        "method": "drawn"
+      },
+      "title": "A smooth, round river pebble",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_fallen": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q5.q5_fallen.jpg",
+        "method": "drawn"
+      },
+      "title": "A stone with one rough chip on a corner",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Russell_Cave_Entrance_RUCA9323.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Russell_Cave_Entrance_RUCA9323.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Russell Cave Entrance RUCA9323",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Russell_Cave_Entrance_RUCA9323.jpg",
+      "crop": {
+        "left": 0.066,
+        "top": 0,
+        "width": 0.868,
+        "height": 1
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; Public domain, cắt 4:3."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A skull and a hand axe in a deep layer",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "vocab.early_human": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.braincase": {
+      "same_as": "q2.q2_braincase"
+    },
+    "vocab.brow_ridge": {
+      "same_as": "q2.q2_brow_ridge"
+    },
+    "vocab.stone_tool": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.hand_axe": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.vocab.hand_axe.jpg",
+        "method": "drawn"
+      },
+      "title": "A teardrop-shaped stone hand axe on a flat rock",
+      "note": "SK-108 (designer, 05/12): vẽ riêng đúng khung để hết lệch khung, giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "reward.laetoli_footprints": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.reward.laetoli_footprints.jpg",
+        "method": "drawn"
+      },
+      "title": "Two trails of footprints in hard grey ash",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    }
+  }
+}

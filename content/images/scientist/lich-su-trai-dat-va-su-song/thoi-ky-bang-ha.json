@@ -1,0 +1,510 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A woolly mammoth standing on a snowy grassland",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snowy_mountain_range.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Snowy_mountain_range.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Snowy mountain range",
+      "author": "MonikaP",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.189,
+        "top": 0,
+        "width": 0.622,
+        "height": 1
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; CC0 1.0, cắt 4:3."
+    },
+    "w2.w2_glacier": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fraser_Glacier_(21587068536).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Fraser_Glacier_%2821587068536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fraser Glacier (21587068536)",
+      "author": "National Park Service, Alaska Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Fraser_Glacier_(21587068536).jpg",
+      "crop": {
+        "left": 0.233,
+        "top": 0,
+        "width": 0.533,
+        "height": 1
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; Public domain, cắt 4:5."
+    },
+    "w2.w2_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alpine_Lake_(48920694036).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Alpine_Lake_%2848920694036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alpine Lake (48920694036)",
+      "author": "GlacierNPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Alpine_Lake_(48920694036).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.167,
+        "width": 1,
+        "height": 0.833
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; Public domain, cắt 4:5. Ảnh dọc, cắt phần dưới (hồ và thung lũng)."
+    },
+    "w2.w2_iceberg": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rikr0119_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rikr0119_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rikr0119 - Flickr - NOAA Photo Library",
+      "author": "Dr. Robert Ricker, NOAA/NOS/ORR.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Rikr0119_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "crop": {
+        "left": 0.227,
+        "top": 0,
+        "width": 0.546,
+        "height": 1
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; Public domain, cắt 4:5."
+    },
+    "w2.w2_snowfall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Spruce_trees_in_falling_snow_(52827884596).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Spruce_trees_in_falling_snow_%2852827884596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Spruce trees in falling snow (52827884596)",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Spruce_trees_in_falling_snow_(52827884596).jpg",
+      "crop": {
+        "left": 0.289,
+        "top": 0,
+        "width": 0.534,
+        "height": 1
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; Public domain, cắt 4:5."
+    },
+    "w3": {
+      "same_as": "read_p3",
+      "lesson": "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Greenland_melt_pond_2_(7637755560).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Greenland_melt_pond_2_%287637755560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Greenland melt pond 2 (7637755560)",
+      "author": "NASA ICE",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Greenland_melt_pond_2_(7637755560).jpg",
+      "crop": {
+        "left": 0.022,
+        "top": 0,
+        "width": 0.955,
+        "height": 1
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; Public domain, cắt 3:2. Mặt băng Greenland có hồ nước tan xanh; đã ghi Thảo luận → content-editor."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "One coast twice: sea high, then sea low with land",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mammoth_model_I.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mammoth_model_I.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mammoth model I",
+      "author": "Mammoth_model.JPG: HTO derivative work: Millenium187 (talk)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mammoth_model_I.JPG",
+      "crop": {
+        "left": 0.036,
+        "top": 0.08,
+        "width": 0.779,
+        "height": 0.92
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; Public domain, cắt 3:2. Mô hình voi ma mút trong bảo tàng Anthropos (Brno); cắt bỏ tượng người phục dựng ở mép phải và biển chữ phía trên; ngà phải bị cắt một phần."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Mammoths, a woolly rhino and giant deer on cold grassland",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:U_shaped_glacial_valley_Glen_Coe_(15250526462).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/U_shaped_glacial_valley_Glen_Coe_%2815250526462%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "U shaped glacial valley Glen Coe (15250526462)",
+      "author": "Brian Gratwicke from DC, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.0,
+        "width": 1,
+        "height": 1.0
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; CC BY 2.0, cắt 3:2. Chụp từ đáy thung lũng (không phải từ trên cao); đã ghi Thảo luận → content-editor."
+    },
+    "learn.read.read_think_lower": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.learn.read.read_think_lower.jpg",
+        "method": "drawn"
+      },
+      "title": "A rocky shore with the water far down",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_higher": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.learn.read.read_think_higher.jpg",
+        "method": "drawn"
+      },
+      "title": "The same shore with the water up high",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "The same shore with the water in the middle",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_sea": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.arrange.arrange_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "A shore with the sea pulled far back",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_cross": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.arrange.arrange_cross.jpg",
+        "method": "drawn"
+      },
+      "title": "Mammoths walking along a narrow strip of land",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_cool": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.arrange.arrange_cool.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale sun over a frosty grassland",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_bridge": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.arrange.arrange_bridge.jpg",
+        "method": "drawn"
+      },
+      "title": "A new strip of land joining two shores",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_snow": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.arrange.arrange_snow.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick snow still lying under a summer sun",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "arrange.arrange_ice": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.arrange.arrange_ice.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick white ice sheet spreading over hills",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_pred_up": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.experiment.exp.exp_pred_up.jpg",
+        "method": "drawn"
+      },
+      "title": "Water in the box sitting above the tape",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_pred_down": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.experiment.exp.exp_pred_down.jpg",
+        "method": "drawn"
+      },
+      "title": "Water in the box sitting below the tape",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_pred_same": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.experiment.exp.exp_pred_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Water in the box level with the tape",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A cup upside down in an empty clear box",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "Water half covering the upside-down cup",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A strip of tape marking the water line",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "Ice cubes piled on top of the cup",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "The ice has melted away from the cup",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "experiment.exp.exp_obs_up": {
+      "same_as": "experiment.exp.exp_pred_up"
+    },
+    "experiment.exp.exp_obs_down": {
+      "same_as": "experiment.exp.exp_pred_down"
+    },
+    "experiment.exp.exp_obs_same": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p1"
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A mammoth on a cold shore looking across the sea",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2.q2_bridge": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q2.q2_bridge.jpg",
+        "method": "drawn"
+      },
+      "title": "Two shores joined by a strip of dry land",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2.q2_frozen": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q2.q2_frozen.jpg",
+        "method": "drawn"
+      },
+      "title": "Two shores with cracked sea ice between them",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2.q2_swim": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q2.q2_swim.jpg",
+        "method": "drawn"
+      },
+      "title": "Two shores with wide open sea between them",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q2.q2_drift": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q2.q2_drift.jpg",
+        "method": "drawn"
+      },
+      "title": "Two shores pushed close together",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q3.q3_sea_level": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q3.q3_sea_level.jpg",
+        "method": "drawn"
+      },
+      "title": "The flat surface of the sea against a cliff",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_land_bridge": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q3.q3_land_bridge.jpg",
+        "method": "drawn"
+      },
+      "title": "A narrow strip of land between two seas",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_ice_age": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q3.q3_ice_age.jpg",
+        "method": "drawn"
+      },
+      "title": "Hills and mountains buried under white ice",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q3.q3_tusk": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q3.q3_tusk.jpg",
+        "method": "drawn"
+      },
+      "title": "One long, curved mammoth tusk",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A woolly mammoth standing in falling snow",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_fur": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q4.q4_fur.jpg",
+        "method": "drawn"
+      },
+      "title": "Close-up of long, thick brown fur",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_small_ears": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q4.q4_small_ears.jpg",
+        "method": "drawn"
+      },
+      "title": "A mammoth's head with a small, furry ear",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_big_ears": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q4.q4_big_ears.jpg",
+        "method": "drawn"
+      },
+      "title": "An African elephant with huge, wide ears",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q4.q4_bare_skin": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q4.q4_bare_skin.jpg",
+        "method": "drawn"
+      },
+      "title": "Close-up of wrinkly grey skin with little hair",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A green valley with scratched grey rocks",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_ice": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q5.q5_ice.jpg",
+        "method": "drawn"
+      },
+      "title": "The same valley filled with white ice",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_river": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q5.q5_river.jpg",
+        "method": "drawn"
+      },
+      "title": "The same valley with a fast, muddy river",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_mammoths": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q5.q5_mammoths.jpg",
+        "method": "drawn"
+      },
+      "title": "The same valley with two grazing mammoths",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q5.q5_always": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.q5.q5_always.jpg",
+        "method": "drawn"
+      },
+      "title": "The same green valley, just as it is",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Southwest_Greenland_glacier_(13899456901).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Southwest_Greenland_glacier_%2813899456901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Southwest Greenland glacier (13899456901)",
+      "author": "NASA ICE",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Southwest_Greenland_glacier_(13899456901).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-108 (designer 2, 05/12): đã mở trang gốc, phóng góc kiểm không chữ, không logo, không watermark, không dấu ngày giờ; Public domain, cắt 4:3. Cắt bên trái để bỏ cánh máy bay ở mép phải."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A mammoth standing on an island in the sea",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "vocab.ice_age": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.ice_sheet": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.sea_level": {
+      "same_as": "q3.q3_sea_level"
+    },
+    "vocab.land_bridge": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.tusk": {
+      "same_as": "q3.q3_tusk"
+    },
+    "reward.glyptodon": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/thoi-ky-bang-ha.reward.glyptodon.jpg",
+        "method": "drawn"
+      },
+      "title": "A Glyptodon with a round, patterned shell on grassland",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai5.mjs (mảnh riêng ở kit57.mjs)."
+    }
+  }
+}
