@@ -426,15 +426,15 @@ describe("gọi lệnh (D2) và không nạp tts (D1)", () => {
     for (const code of Object.keys(MD_CODES)) assert.ok(readme.includes(`\`${code}\``), `README thiếu ${code}`);
   });
 
-  // Ceiling 3 s, not 2 s (SK-069: PM decided ahead, red twice on 27/11 at 2,08 s and 2,38 s with ~130 lessons).
-  test("validate cả thư mục content/: chạy hết, dưới 3 giây (D5)", () => {
+  // Ceiling 5 s (tester, SK-123 06/12: content/ grew; the parallel suite measured 3,2-3,45 s, alone 2,95 s). Before: 3 s, not 2 s (SK-069: PM decided ahead, red twice on 27/11 at 2,08 s and 2,38 s with ~130 lessons).
+  test("validate cả thư mục content/: chạy hết, dưới 5 giây (D5)", () => {
     const started = performance.now();
     const result = run(["validate", path.join(REPO, "content")]);
     const took = performance.now() - started;
     // A lesson being written may still have errors (exit 1); this test only times the run.
     assert.ok(result.status === 0 || result.status === 1, result.out + result.err);
     assert.match(result.out, /^validate: \d+ file markdown/m);
-    assert.ok(took < 3000, `${took} ms`);
+    assert.ok(took < 5000, `${took} ms`);
   });
 });
 

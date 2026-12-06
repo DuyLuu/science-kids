@@ -10,6 +10,9 @@
 //                                  the .webp.) Source pictures (SK-033: pictures chosen in content/images/…, fetched into content/.images;
 //                                  composed pictures from content/images/composed/…, own pictures from
 //                                  content/images/own/…, dev 10/11)
+// SK-123 (--split / --bundle-topics / --bundle-config): <out>/remote/ = the tree above for every topic + topics/<id>/<version>/files.json
+//   (pack.json + every asset of the topic, sha256 + bytes), <out>/bundle/ = the same layout holding only the bundled topics and the
+//   audio the manifest itself names (topic titles). Both carry the same manifest.json (bundled, files_path, files_sha256, download_bytes per topic).
 // Read only on the inputs, the clip cache, the image selection files and the image cache. Same
 // inputs -> same bytes everywhere except manifest.generated_at.
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -50,11 +53,13 @@ import { aspectWarnings, aspectWarningText, loadSlotTable, type AspectSource, ty
 import { countUsageWarning, usageCountsText, usedImage } from "../images/aspect-report.ts";
 import { imageMaxPerRun, imageUsageWarnings, usageWarningText, type UsedImage } from "../images/usage.ts";
 import { AGE_GROUPS, authoringOf, loadRules, type Rules } from "./rules.ts";
+import { assetHashesIn, buildFilesJson, downloadBytes, filesPathOf, resolveBundleTopics, type FilesJson } from "./split.ts";
 
 export const CATALOG_PATH = "catalog/v1/manifest.json";
 /** Hex characters kept of a sha256 for `version` and `content_version`. */
 const VERSION_LENGTH = 12;
 const PACK_ENTRIES = new Set(["catalog", "topics", "assets"]);
+const SPLIT_ENTRIES = new Set(["bundle", "remote"]);
 const IGNORED_ENTRIES = new Set([".DS_Store"]);
 /**
  * SK-078: lowest app version of every topic of a pack built by this content-cli. A lesson may have no
@@ -99,6 +104,12 @@ export type BuildOptions = {
   webpConcurrency?: number;
   /** SK-120: pause the encode while free swap is below this many GB (default 0.5). */
   minFreeSwapGb?: number;
+  /**
+   * SK-123: slugs of the topics shipped inside the app. Given: `--out` gets `bundle/` (manifest + those topics + the
+   * manifest's own audio) and `remote/` (the whole tree + a files.json per topic version) instead of one flat pack.
+   * Absent: the flat pack of SK-015 (no files.json, no new manifest fields).
+   */
+  bundleTopics?: string[];
   /** Paths are printed relative to this. */
   display: (target: string) => string;
   /** Slot ratios for the picture-shape warning (Duy 13/11, SK-043), default tools/content-cli/image-slots.json. */
@@ -139,6 +150,13 @@ export type ManifestTopic = {
   sha256: string;
   size: number;
   min_app_version: string;
+  /** SK-123, only in a split build. true = the topic's files are inside `bundle/` (shipped with the app). */
+  bundled?: boolean;
+  /** SK-123: `topics/<id>/<version>/files.json` and its sha256. */
+  files_path?: string;
+  files_sha256?: string;
+  /** SK-123: bytes of pack.json + every asset the topic uses (what the app downloads for it). */
+  download_bytes?: number;
 };
 export type Manifest = {
   schema_version: number;
@@ -160,10 +178,17 @@ const json = (value: unknown) => `${JSON.stringify(value, null, 2)}\n`;
 const shortHash = (value: unknown) => sha256Bytes(canonicalJson(value)).slice(0, VERSION_LENGTH);
 
 /** Why `out` cannot be replaced, or undefined when it is missing, empty or an earlier pack. */
-export function outDirProblem(out: string): string | undefined {
+export function outDirProblem(out: string, split = false): string | undefined {
   if (!existsSync(out)) return undefined;
   if (!statSync(out).isDirectory()) return "không phải thư mục";
   const entries = readdirSync(out).filter((name) => !IGNORED_ENTRIES.has(name));
+  if (split) {
+    if (entries.length === 0) return undefined;
+    const stray = entries.filter((name) => !SPLIT_ENTRIES.has(name));
+    if (stray.length > 0) return `có ${stray.join(", ")}, ngoài bundle/ và remote/ của build tách gói; chọn thư mục khác hoặc tự xoá`;
+    if (!existsSync(path.join(out, "remote", CATALOG_PATH))) return `không có remote/${CATALOG_PATH}, không phải gói tách do build tạo; chọn thư mục khác hoặc tự xoá`;
+    return undefined;
+  }
   if (entries.length === 0) return undefined;
   const strangers = entries.filter((name) => !PACK_ENTRIES.has(name));
   if (strangers.length > 0) return `có ${strangers.map((name) => JSON.stringify(name)).join(", ")}, không phải gói do build tạo; chọn thư mục khác hoặc tự xoá`;
@@ -174,7 +199,8 @@ export function outDirProblem(out: string): string | undefined {
 export async function runBuild(options: BuildOptions): Promise<number> {
   const log = (line: string) => console.log(line);
   const outDir = path.resolve(options.out);
-  const outProblem = outDirProblem(outDir);
+  const split = options.bundleTopics !== undefined;
+  const outProblem = outDirProblem(outDir, split);
   if (outProblem) {
     console.error(`--out ${options.display(outDir)}: ${outProblem}. build thay cả thư mục này.`);
     return 2;
@@ -660,6 +686,30 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     return 1;
   }
 
+  // 5b. SK-123: split. files.json per topic version (pack.json + every asset the topic uses); manifest topics get
+  //     bundled, files_path, files_sha256, download_bytes. bundle/ = bundled topics + the audio the manifest itself names.
+  const filesJsons = new Map<string, { path: string; text: string; data: FilesJson }>();
+  const bundleAssets = new Set<string>();
+  const bundleTopicIds = new Set<string>();
+  if (split) {
+    const resolved = resolveBundleTopics(options.bundleTopics!, packs.map(({ entry }) => entry));
+    if (resolved.error) {
+      console.error(`${resolved.error}. Đổi danh sách --bundle-topics / bundle-topics.json.`);
+      return 1;
+    }
+    for (const id of resolved.ids) bundleTopicIds.add(id);
+    assetHashesIn(packs.map(({ entry }) => entry.title), assets, bundleAssets);
+    for (const pack of packs) {
+      const hashes = assetHashesIn(JSON.parse(pack.text), assets);
+      const data = buildFilesJson(pack.entry.id, pack.entry.version, { path: pack.entry.path, text: pack.text }, hashes, assets);
+      const text = json(data);
+      const filesPath = filesPathOf(pack.entry.id, pack.entry.version);
+      filesJsons.set(pack.entry.id, { path: filesPath, text, data });
+      Object.assign(pack.entry, { bundled: bundleTopicIds.has(pack.entry.id), files_path: filesPath, files_sha256: sha256Bytes(text), download_bytes: downloadBytes(data) });
+      if (bundleTopicIds.has(pack.entry.id)) for (const hash of hashes) bundleAssets.add(hash);
+    }
+  }
+
   // 6. Manifest.
   const assetList = [...assets.values()].sort((a, b) => a.sha256.localeCompare(b.sha256));
   const body = {
@@ -679,31 +729,52 @@ export async function runBuild(options: BuildOptions): Promise<number> {
   const manifestText = json(manifest);
 
   // 7. Write into a sibling temp folder, check it, then swap it in for --out.
+  //    Flat: the pack at the root of --out. Split (SK-123): <out>/remote = everything, <out>/bundle = the app's part.
+  type TreeFile = { relative: string; data: string | Buffer; sha256: string; size: number };
+  const packFile = (pack: (typeof packs)[number]): TreeFile => ({ relative: pack.entry.path, data: pack.text, sha256: pack.entry.sha256, size: pack.entry.size });
+  const assetFile = (asset: (typeof assetList)[number]): TreeFile => ({ relative: asset.path, data: asset.bytes, sha256: asset.sha256, size: asset.size });
+  const trees = new Map<string, TreeFile[]>();
+  if (!split) {
+    trees.set("", [...packs.map(packFile), ...assetList.map(assetFile)]);
+  } else {
+    const filesJsonFile = (pack: (typeof packs)[number]): TreeFile => {
+      const entry = filesJsons.get(pack.entry.id)!;
+      return { relative: entry.path, data: entry.text, sha256: pack.entry.files_sha256!, size: Buffer.byteLength(entry.text) };
+    };
+    trees.set("remote", [...packs.map(packFile), ...packs.map(filesJsonFile), ...assetList.map(assetFile)]);
+    trees.set("bundle", [...packs.filter((pack) => bundleTopicIds.has(pack.entry.id)).map(packFile), ...assetList.filter((asset) => bundleAssets.has(asset.sha256)).map(assetFile)]);
+  }
   const parent = path.dirname(outDir);
   mkdirSync(parent, { recursive: true });
   const staging = path.join(parent, `.${path.basename(outDir)}.tmp-${process.pid}`);
   const retired = path.join(parent, `.${path.basename(outDir)}.old-${process.pid}`);
   rmSync(staging, { recursive: true, force: true });
   try {
-    const write = (relative: string, data: string | Buffer) => {
-      const file = path.join(staging, relative);
-      mkdirSync(path.dirname(file), { recursive: true });
-      writeFileSync(file, data);
-    };
-    write(CATALOG_PATH, manifestText);
-    for (const pack of packs) write(pack.entry.path, pack.text);
-    for (const asset of assetList) write(asset.path, asset.bytes);
-
-    const expected = new Map<string, { sha256: string; size: number }>([
-      ...packs.map((pack) => [pack.entry.path, pack.entry] as const),
-      ...assetList.map((asset) => [asset.path, asset] as const),
-    ]);
-    const onDisk = listFiles(staging).filter((relative) => relative !== CATALOG_PATH);
-    if (onDisk.length !== expected.size) throw new Error(`gói tạm có ${onDisk.length} file, manifest liệt kê ${expected.size}`);
-    for (const relative of onDisk) {
-      const want = expected.get(relative);
-      const bytes = readFileSync(path.join(staging, relative));
-      if (!want || want.size !== bytes.length || want.sha256 !== sha256Bytes(bytes)) throw new Error(`${relative} không khớp manifest`);
+    for (const [name, treeFiles] of trees) {
+      const root = path.join(staging, name);
+      const write = (relative: string, data: string | Buffer) => {
+        const file = path.join(root, relative);
+        mkdirSync(path.dirname(file), { recursive: true });
+        writeFileSync(file, data);
+      };
+      write(CATALOG_PATH, manifestText);
+      for (const file of treeFiles) write(file.relative, file.data);
+      const expected = new Map(treeFiles.map((file) => [file.relative, file] as const));
+      const onDisk = listFiles(root).filter((relative) => relative !== CATALOG_PATH);
+      if (onDisk.length !== expected.size) throw new Error(`gói tạm ${name || "."} có ${onDisk.length} file, cần ${expected.size}`);
+      for (const relative of onDisk) {
+        const want = expected.get(relative);
+        const bytes = readFileSync(path.join(root, relative));
+        if (!want || want.size !== bytes.length || want.sha256 !== sha256Bytes(bytes)) throw new Error(`${name ? `${name}/` : ""}${relative} không khớp manifest`);
+      }
+    }
+    // Every file of a topic's files.json is in remote/ with that sha (the contract the app downloads by).
+    const remote = new Map((trees.get("remote") ?? []).map((file) => [file.relative, file] as const));
+    for (const { data } of filesJsons.values()) {
+      for (const file of data.files) {
+        const have = remote.get(file.path);
+        if (!have || have.sha256 !== file.sha256 || have.size !== file.bytes) throw new Error(`files.json của ${data.topic_id}: ${file.path} không khớp remote/`);
+      }
     }
 
     rmSync(retired, { recursive: true, force: true });
@@ -715,8 +786,12 @@ export async function runBuild(options: BuildOptions): Promise<number> {
   }
 
   // 8. Report.
-  const files = listFiles(outDir);
-  const total = files.reduce((sum, relative) => sum + statSync(path.join(outDir, relative)).size, 0);
+  const dirSize = (dir: string) => {
+    const list = listFiles(dir);
+    return { count: list.length, bytes: list.reduce((sum, relative) => sum + statSync(path.join(dir, relative)).size, 0) };
+  };
+  const { count: fileCount, bytes: total } = dirSize(split ? path.join(outDir, "remote") : outDir);
+  const bundleSize = split ? dirSize(path.join(outDir, "bundle")) : undefined;
   const assetBytes = assetList.reduce((sum, asset) => sum + asset.size, 0);
   const composedAssets = assetList.filter((asset) => asset.kind === "image" && asset.credit.source === "composed").length;
   const ownAssets = assetList.filter((asset) => asset.kind === "image" && isOwnCredit(asset.credit)).length;
@@ -738,8 +813,14 @@ export async function runBuild(options: BuildOptions): Promise<number> {
       ? [`WebP (SK-120): ${webpStats.assets} ảnh · JPEG nguồn ${formatBytes(webpStats.jpegBytes)} -> WebP ${formatBytes(webpStats.webpBytes)} · ${[...webpStats.byEdge].sort((a, b) => b[0] - a[0]).map(([edge, t]) => `${edge}px ${t.count} (${formatBytes(t.bytes)})`).join(", ")}`]
       : []),
     `Rules: ${Object.keys(manifest.rules).join(", ")} (từ ${rulesDisplay})`,
-    `Tổng dung lượng gói: ${formatBytes(total)} (${nf.format(total)} byte, ${files.length} file) · asset ${formatBytes(assetBytes)} · manifest ${formatBytes(Buffer.byteLength(manifestText))}`,
-    `Gói: ${options.display(outDir)} (manifest: ${CATALOG_PATH})`,
+    `Tổng dung lượng gói: ${formatBytes(total)} (${nf.format(total)} byte, ${fileCount} file) · asset ${formatBytes(assetBytes)} · manifest ${formatBytes(Buffer.byteLength(manifestText))}`,
+    ...(bundleSize
+      ? [
+          `Tách gói (SK-123): remote/ ${formatBytes(total)} (${fileCount} file) · bundle/ ${formatBytes(bundleSize.bytes)} (${bundleSize.count} file)`,
+          ...packs.map((pack) => `  ${pack.entry.bundled ? "đóng sẵn" : "tải về  "} ${pack.entry.age_group} #${pack.entry.order} ${pack.entry.slug}: tải ${formatBytes(pack.entry.download_bytes!)}`),
+        ]
+      : []),
+    `Gói: ${options.display(outDir)} (manifest: ${CATALOG_PATH}${split ? ", trong bundle/ và remote/" : ""})`,
     `Cảnh báo: ${warnings.length}`,
     ...warnings.map((warning) => `  ${warning}`),
   ];

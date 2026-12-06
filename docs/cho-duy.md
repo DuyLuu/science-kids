@@ -1,6 +1,6 @@
 # Cho Duy · việc cần Duy quyết hoặc tự làm
 
-Cập nhật: 05/12/2026 (lượt 9) · PM · Hàng đợi team: [autopilot.md](autopilot.md)
+Cập nhật: 06/12/2026 (lượt 13: mục 1c đã chốt R2, có việc Duy làm) · PM · Hàng đợi team: [autopilot.md](autopilot.md)
 
 Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, Apple, production) và việc chỉ người làm được (nghe clip, thử máy thật, chuyên môn). Team không đứng chờ các mục này. Trả lời bằng số mục là đủ, ví dụ "1a, 2 theo khuyến nghị".
 
@@ -25,9 +25,25 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 ### 1d. Nghe clip Opus trên máy thật (SK-119, không chặn)
 - Gói `5689896353cb` dùng Opus 16 kbps + cắt lặng như mẫu Duy duyệt. Simulator chỉ chứng minh giải mã được (chạy tắt tiếng). Duy nghe vài bài EN và VI trên iPhone thật khi build lại máy. 3 clip mẫu EN không trùng bit với mẫu Duy đã nghe (cùng thông số, cùng thời lượng, lệch 0,2–0,6% kích thước); VI trùng. Nếu nghe EN thấy khác mẫu, báo để dev rà.
 
-### 1c. Hosting và băng thông khi tách gói tải theo chủ đề (SK-121)
-- Khi gói nội dung tải theo chủ đề từ Supabase Storage (thay vì nằm trong bản cài), dung lượng lưu trữ và băng thông tải xuống sẽ tính tiền theo gói Supabase. Cần Duy chọn: (a) Supabase Storage + CDN của Supabase (gói Pro, tính theo GB egress); (b) CDN khác (Cloudflare R2, egress miễn phí, có phí lưu trữ); (c) giữ toàn bộ nội dung trong bản cài tới sau beta.
-- **Khuyến nghị:** (c) tới beta (sau SK-119 + SK-120 bản cài dự kiến còn dưới ~700 MB), quyết (a)/(b) trước khi mở SK-121. Team chưa làm gì tốn tiền.
+### 1c. Hosting gói tải theo chủ đề (SK-121) · **ĐÃ CHỐT 06/12: Cloudflare R2**
+- ~~Chọn (a) Supabase Storage, (b) Cloudflare R2, (c) giữ hết trong bản cài.~~ **Duy chốt 06/12: (b) Cloudflare R2.** Team đang làm SK-123 (tách gói + `content-cli publish` cho R2, chỉ chạy thử) và SK-124 (app tải theo chủ đề), test bằng server local. Chưa gửi gì lên Cloudflare.
+- **Việc Duy tự làm (agent không tạo tài khoản, không nhập secret):**
+  1. Tạo tài khoản Cloudflare (dash.cloudflare.com), vào **R2 Object Storage**, bật R2 (gói free 10 GB, egress 0; Cloudflare có thể đòi thẻ thanh toán để bật R2).
+  2. **Create bucket**: tên gợi ý `science-kids-content`, location Automatic (hoặc gợi ý APAC).
+  3. Bật đọc công khai: bucket → Settings → **Public access** → bật **R2.dev subdomain** (dùng thử được ngay) hoặc **Custom Domains** (ví dụ `content.<domain của Duy>`, nên dùng khi lên store vì r2.dev có giới hạn tốc độ). Ghi lại URL công khai, ví dụ `https://pub-xxxx.r2.dev`.
+  4. R2 → **Manage R2 API Tokens** → Create API token: quyền **Object Read & Write**, **chỉ áp cho bucket vừa tạo**, không đặt hạn hoặc hạn dài. Chép Access Key ID và Secret Access Key (secret chỉ hiện một lần). Account ID ở trang tổng quan R2.
+  5. Tạo file `tools/content-cli/.env` (đã gitignore, không commit; mẫu ở `tools/content-cli/.env.example` sau SK-123) với đúng 5 biến:
+     ```
+     R2_ACCOUNT_ID=<account id>
+     R2_ACCESS_KEY_ID=<access key id>
+     R2_SECRET_ACCESS_KEY=<secret access key>
+     R2_BUCKET=science-kids-content
+     R2_PUBLIC_BASE_URL=https://pub-xxxx.r2.dev
+     ```
+  6. Báo team bằng cách ghi một dòng ngay dưới đây: "R2 xong, cho upload lần đầu" (kèm ngày). Khi đó dev chạy `content-cli publish --confirm` lần đầu, rồi điền `SK_CONTENT_BASE_URL = <R2_PUBLIC_BASE_URL>` vào `apps/ios/Config/Local.xcconfig` để app tải thật.
+- **Xác nhận upload lần đầu:** (Duy ghi ở đây, team chưa upload khi dòng này trống)
+- App chỉ có URL đọc công khai; secret chỉ nằm ở `.env` trên máy Duy. Tải chỉ là `GET` file tĩnh theo hash, không gửi dữ liệu bé.
+- Chi phí dự kiến: gói hiện ~470 MB toàn bộ, dưới 10 GB free lưu trữ; egress 0. Thao tác ghi/đọc có hạn mức free hàng tháng (Class A/B), nhiều hơn mức beta cần.
 
 ## Tiền và gói Premium
 

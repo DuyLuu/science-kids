@@ -1,6 +1,6 @@
 # content-cli
 
-CLI cho pipeline nội dung của Science Kids ở MVP (technical-plan.md B8.0). Hiện có ba lệnh: `tts` sinh clip giọng đọc cho mọi chuỗi `Spoken` của file topic/lesson, chạy trên máy, rồi ghi bản sao JSON có `audio.en` / `audio.vi`: tiếng Anh bằng **Kokoro-82M v1.0** ([SK-014](../../docs/backlog/SK-014-content-cli-tts-en.md)), tiếng Việt bằng **VieNeu-TTS v3 Turbo**, giọng Kim Thanh ([SK-024](../../docs/backlog/SK-024-content-cli-tts-vi.md), mục "Tiếng Việt" bên dưới); `build` gói topic, bài và clip thành thư mục gói nội dung có manifest và sha256 cho app nhúng ([SK-015](../../docs/backlog/SK-015-content-cli-build-pack.md)); `validate` kiểm file JSON bằng content-schema rồi theo luật soạn của nhóm tuổi ([SK-026](../../docs/backlog/SK-026-quiz-formats-by-age.md), mục "validate: luật theo nhóm tuổi" bên dưới). `validate`, `import`, `ids` đọc thẳng bài markdown của biên tập, báo lỗi theo file và số dòng, ghi JSON schema v1 và điền id ([SK-027](../../docs/backlog/SK-027-content-cli-import-markdown.md), mục "Markdown: validate, import, ids" bên dưới). Các lệnh `assets`, `publish` làm sau.
+CLI cho pipeline nội dung của Science Kids ở MVP (technical-plan.md B8.0). Hiện có ba lệnh: `tts` sinh clip giọng đọc cho mọi chuỗi `Spoken` của file topic/lesson, chạy trên máy, rồi ghi bản sao JSON có `audio.en` / `audio.vi`: tiếng Anh bằng **Kokoro-82M v1.0** ([SK-014](../../docs/backlog/SK-014-content-cli-tts-en.md)), tiếng Việt bằng **VieNeu-TTS v3 Turbo**, giọng Kim Thanh ([SK-024](../../docs/backlog/SK-024-content-cli-tts-vi.md), mục "Tiếng Việt" bên dưới); `build` gói topic, bài và clip thành thư mục gói nội dung có manifest và sha256 cho app nhúng ([SK-015](../../docs/backlog/SK-015-content-cli-build-pack.md)); `validate` kiểm file JSON bằng content-schema rồi theo luật soạn của nhóm tuổi ([SK-026](../../docs/backlog/SK-026-quiz-formats-by-age.md), mục "validate: luật theo nhóm tuổi" bên dưới). `validate`, `import`, `ids` đọc thẳng bài markdown của biên tập, báo lỗi theo file và số dòng, ghi JSON schema v1 và điền id ([SK-027](../../docs/backlog/SK-027-content-cli-import-markdown.md), mục "Markdown: validate, import, ids" bên dưới). `publish` đẩy gói tách (`build --split`) lên Cloudflare R2 ([SK-123](../../docs/backlog/SK-123-pack-split-r2-publish.md), mục "Tách gói và publish lên R2"). Lệnh `assets` làm sau.
 
 ## Cần có
 
@@ -164,6 +164,8 @@ Lỗi in mỗi dòng `<file> <JSON pointer> <thông báo>`, ví dụ `…/01-thu
 | `--webp-cache <thư mục>` | Cache WebP, mặc định `content/.images-webp` (cạnh `--image-cache`) |
 | `--webp-jobs <n>` | Số ảnh mã hoá song song, 1–16, mặc định 3 |
 | `--min-free-swap-gb <n>` | Tạm dừng mã hoá WebP khi swap trống < n GB (số >= 0), mặc định 0.5 |
+| `--split` | SK-123: tách gói thành `<out>/bundle/` và `<out>/remote/`, chủ đề đóng sẵn đọc từ `tools/content-cli/bundle-topics.json`. `--out` mặc định thành `content/.build/pack-split`. Mục "Tách gói" |
+| `--bundle-config <file>` / `--bundle-topics <slug,slug>` | Như `--split`, danh sách slug từ file khác hoặc ngay trên dòng lệnh (không dùng cùng nhau) |
 
 Exit `0` = xong, `1` = lỗi nội dung (chưa ghi gì), `2` = sai cách gọi hoặc `--out` không an toàn.
 
@@ -287,6 +289,58 @@ Một nguồn cho `rules` (B5.3). Khoá cấp 1 là nhóm tuổi; mỗi nhóm:
 Định dạng ở `schema/rules.schema.json`, mọi object đều đóng (khoá gõ sai là lỗi). `authoring` là khoá tuỳ chọn (thiếu thì validate và build báo `age_rules_missing`). Đổi giá trị do Duy chốt; đổi phần luật chấm thì sửa `default_rules` ở cả 6 file vector cùng lúc (tester), nếu không `npm test` đỏ.
 
 GĐ 0 **chưa** đặt `xp_*` = 0 cho Explorer (D1 của SK-026): server lấy `rules` theo nhóm của hồ sơ (`submit_attempts` → `rules_for(child.age_group)`), app lấy theo nhóm của chủ đề, nên bé lớp 1 học thử Discoverer sẽ lệch XP. Chờ chốt câu "rules của nhóm nào" ở SK-026.
+
+## Tách gói và publish lên R2 (SK-123)
+
+Bản cài chỉ đóng sẵn vài chủ đề; các chủ đề khác app tải từ Cloudflare R2 khi bé mở (epic SK-121). Một lần `build --split` ra hai cây cùng bố cục B4.3:
+
+```sh
+cd tools/content-cli
+npm run build -- $(find ../../content/.build/tts/explorer ../../content/.build/tts/discoverer ../../content/.build/tts/scientist -name '*.json' | sort) \
+                 --split --min-app-version 0.4.0 --require-lang en,vi
+# ra content/.build/pack-split/{bundle,remote}
+```
+
+| Thư mục | Chứa | Dùng để |
+| --- | --- | --- |
+| `bundle/` | `catalog/v1/manifest.json` đầy đủ mọi chủ đề, `pack.json` + asset của chủ đề đóng sẵn, audio tên chủ đề (thẻ chủ đề chưa tải vẫn đọc được tên). Không có `files.json` | Xcode nhúng vào `.app` (`SK_CONTENT_PACK_DIR`) |
+| `remote/` | Cây đầy đủ mọi chủ đề (kể cả chủ đề đóng sẵn, để cập nhật qua mạng) + `topics/<id>/<version>/files.json` | `publish` đẩy lên R2 |
+
+Hai manifest giống từng byte. Chủ đề đóng sẵn nằm ở `tools/content-cli/bundle-topics.json` (`{ "topics": ["<slug>", ...] }`, chọn theo slug; slug lạ hoặc trùng là lỗi, build không ghi gì). Mỗi topic trong manifest có thêm `bundled`, `files_path`, `files_sha256`, `download_bytes`; `schema_version` vẫn 1. `files.json` (bất biến theo version) liệt kê `pack.json` và mọi asset chủ đề dùng: `{ "topic_id", "version", "files": [ { "path", "sha256", "bytes" } ] }`. App bỏ qua file đã có theo sha256. Không có cờ tách thì `build` ra gói phẳng như trước, không `files.json`, không trường mới.
+
+Kiểm: `sh tools/content-cli/scripts/check-pack.sh content/.build/pack-split/remote` (thêm bước `files.json`: sha256 = `files_sha256`, mọi dòng khớp file thật, `download_bytes` đúng) và `sh tools/content-cli/scripts/check-bundle.sh content/.build/pack-split` (bundle/ đúng bằng tập mong đợi, không chủ đề tải về nào lọt vào, mọi file khớp manifest).
+
+### publish
+
+```sh
+node src/cli.ts publish --dry-run                     # liệt kê, không upload
+node src/cli.ts publish --out-dir ../../content/.build/r2-dryrun
+node src/cli.ts publish --confirm                     # upload thật, cần .env
+```
+
+| Cờ | Ý nghĩa |
+| --- | --- |
+| `--pack <thư mục>` | Gốc build tách gói (có `remote/`), mặc định `content/.build/pack-split` |
+| `--dry-run` | In số file và byte theo nhóm (asset, `pack.json` + `files.json`, manifest), file đã có thì "bỏ qua". **Không có `tools/content-cli/.env` thì không gọi mạng**, coi như bucket trống. Có `.env`: HEAD từng file (chỉ đọc) để biết cái nào đã có |
+| `--out-dir <thư mục>` | Chép `remote/` thành cây y hệt bucket (phục vụ bằng `python3 -m http.server`). Không cần `.env`, không gọi mạng. Thay cả thư mục (chỉ khi trống hoặc là lần `--out-dir` trước) |
+| `--confirm` | Upload thật. Không có cờ này thì không bao giờ upload. Cần `.env` đủ khoá; không dùng cùng `--dry-run` |
+| `--list` | In từng file (khoá, byte, Content-Type, Cache-Control) |
+| `--env <file>` | Mặc định `tools/content-cli/.env` |
+| `--concurrency <n>` | Request song song, 1–32, mặc định 8 |
+
+**Cấu hình R2.** Sao chép `tools/content-cli/.env.example` thành `tools/content-cli/.env` (gitignore, chỉ ở máy bạn) và điền `R2_ACCOUNT_ID`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, `R2_PUBLIC_BASE_URL`. Giá trị không bao giờ được in. Endpoint S3 là `https://<R2_ACCOUNT_ID>.r2.cloudflarestorage.com`, region `auto`, ký SigV4 bằng `node:crypto` (không thêm thư viện; kiểm bằng vector của tài liệu AWS). `R2_PUBLIC_BASE_URL` là địa chỉ đọc công khai (`r2.dev` hoặc tên miền riêng); app đặt `SK_CONTENT_BASE_URL` bằng giá trị này và đọc `<base>/catalog/v1/manifest.json`.
+
+**Trước khi upload**, `publish` kiểm `remote/` với chính manifest và `files.json` của nó (sha256, bytes, không file thừa hay thiếu); lệch thì exit 1 và không đẩy gì. **Thứ tự**: asset, rồi `pack.json` + `files.json`, manifest cuối cùng (đổi manifest là bước chuyển phiên bản, nên chỉ đẩy khi mọi file trước nó đã lên). File đã có thì bỏ qua (HEAD theo tên, tên là hash; manifest luôn đẩy). Chạy lại sau lỗi giữa chừng là tiếp tục được.
+
+| Loại file | Content-Type | Cache-Control |
+| --- | --- | --- |
+| `assets/*.caf` | `audio/x-caf` | `public, max-age=31536000, immutable` |
+| `assets/*.webp` | `image/webp` | như trên |
+| `assets/*.m4a` | `audio/mp4` | như trên |
+| `topics/**/pack.json`, `files.json` | `application/json` | như trên |
+| `catalog/v1/manifest.json` | `application/json` | `public, max-age=300` |
+
+Exit `0` = xong, `1` = `remote/` lỗi hoặc request lỗi (đã in khoá lỗi, không in secret), `2` = sai cách gọi hoặc thiếu `.env`.
 
 ## Markdown: validate, import, ids
 
@@ -1004,7 +1058,10 @@ schema/image-selection.schema.json  định dạng file chọn ảnh
 src/app-version.ts         so sánh MAJOR.MINOR.PATCH
 scripts/make-age-fixtures.ts  sinh test/fixtures/age-rules/
 schema/rules.schema.json   định dạng content/rules.json
-scripts/check-pack.sh      kiểm gói bằng shasum/jq, độc lập với code build
+scripts/check-pack.sh      kiểm gói bằng shasum/jq, độc lập với code build (gói phẳng và remote/ của tách gói)
+scripts/check-bundle.sh    SK-123: kiểm bundle/ của tách gói
+src/build/split.ts         SK-123: chọn chủ đề đóng sẵn, files.json; bundle-topics.json: danh sách slug đóng sẵn
+src/publish/               SK-123: publish lên R2: env.ts (.env), plan.ts (kiểm remote/, thứ tự, header), sigv4.ts, s3.ts (HEAD, PUT), command.ts
 src/normalize/             chuẩn hoá EN (en.ts) và VI (vi.ts), số thành chữ
 src/spoken.ts              lấy Spoken (và Image, AssetHash, AppVersion) theo schema (schema-walk.ts)
 src/cache.ts               khoá cache, index.json

@@ -12,7 +12,7 @@ if (major < 22 || (major === 22 && minor < 18) || (major === 23 && minor < 6)) {
 
 const { parseArgs } = await import("node:util");
 const path = await import("node:path");
-const { DEFAULT_AUDIO_DIR, DEFAULT_PACK_DIR, DEFAULT_REVIEW_DIR, DEFAULT_RULES_FILE, display } = await import("./paths.ts");
+const { DEFAULT_AUDIO_DIR, DEFAULT_PACK_DIR, DEFAULT_REVIEW_DIR, DEFAULT_SPLIT_PACK_DIR, CLI_ROOT, DEFAULT_RULES_FILE, display } = await import("./paths.ts");
 const { parseAppVersion } = await import("./app-version.ts");
 
 /** tts defaults shown in the usage text; loaded only for tts, fetch-model and help. */
@@ -127,6 +127,7 @@ function usage(defaults: { DEFAULT_DTYPE: string; DEFAULT_VOICE: string; DEFAULT
   node src/cli.ts ids <thư mục hoặc file .md>...
   node src/cli.ts tts <file.json>... --out <thư mục> [tuỳ chọn]
   node src/cli.ts build <topic.json> <lesson.json>... [--out <thư mục>] [tuỳ chọn]
+  node src/cli.ts publish [--dry-run] [--out-dir <thư mục>] [--confirm]                  (SK-123, đẩy gói lên R2)
   node src/cli.ts validate <topic.json> <lesson.json>... [--rules <file>] [--min-app-version <x.y.z>]
   node src/cli.ts images search|fetch …                             (ảnh, xem dưới)
   node src/cli.ts ui-voice build [tuỳ chọn]                        (chữ giao diện có giọng, xem dưới)
@@ -164,7 +165,11 @@ tts: sinh clip cho mọi chuỗi Spoken (en hoặc vi) của các file topic/les
 build: gói topic + bài (JSON đầu ra của tts, có audio.en, audio.vi) + clip trong cache + ảnh đã fetch thành thư mục
      catalog/v1/manifest.json, topics/<topic_id>/<version>/pack.json, assets/<sha256>.caf (SK-119: Opus 16 kbps, cắt lặng), assets/<sha256>.webp (SK-120).
      Thay toàn bộ --out (chỉ khi --out trống hoặc là gói build trước đó).
-  --out <thư mục>      nơi ghi gói, mặc định content/.build/pack
+  --out <thư mục>      nơi ghi gói, mặc định content/.build/pack (build tách gói: content/.build/pack-split)
+  --split              SK-123: tách gói thành <out>/bundle/ (đóng sẵn trong app) và <out>/remote/ (cây đầy đủ + files.json mỗi chủ đề,
+                       để publish lên R2); danh sách chủ đề đóng sẵn đọc từ tools/content-cli/bundle-topics.json
+  --bundle-config <file>  như --split, danh sách slug từ file này ({ "topics": ["<slug>", ...] })
+  --bundle-topics <slug,slug>  như --split, danh sách slug ngay trên dòng lệnh
   --cache <thư mục>    cache clip, mặc định content/.audio (chỉ đọc)
   --rules <file>       luật chấm, mặc định content/rules.json
   --min-app-version <x.y.z>  bản app thấp nhất cho mọi chủ đề, mặc định ${DEFAULT_MIN_APP_VERSION}
@@ -184,6 +189,17 @@ build: gói topic + bài (JSON đầu ra của tts, có audio.en, audio.vi) + cl
   --require-assets     mọi Image bắt buộc có ảnh (thiếu thì lỗi)
      build cũng chạy luật soạn theo nhóm tuổi như validate; có lỗi thì exit 1, không ghi gói.
      Ảnh lệch tỉ lệ khung của chỗ dùng (tools/content-cli/image-slots.json, SK-043): chỉ cảnh báo, gợi ý crop.
+
+publish: SK-123, đẩy <pack>/remote của build --split lên Cloudflare R2 (API S3). Không có --confirm thì không bao giờ upload.
+  node src/cli.ts publish [--pack <thư mục>] [--dry-run] [--out-dir <thư mục>] [--confirm] [--list] [--env <file>] [--concurrency <n>]
+  --pack <thư mục>     gốc build tách gói (có remote/), mặc định content/.build/pack-split
+  --dry-run            liệt kê file sẽ đẩy, file bỏ qua, tổng byte. Không có tools/content-cli/.env: không gọi mạng, coi như bucket trống.
+                       Có .env: HEAD từng file để biết cái nào đã có trên bucket (chỉ đọc)
+  --out-dir <thư mục>  chép remote/ thành cây y hệt bucket (phục vụ bằng python3 -m http.server); không cần .env, không gọi mạng
+  --confirm            upload thật (cần .env). Thứ tự asset -> pack.json + files.json -> manifest cuối cùng; bỏ qua file đã có (HEAD theo tên)
+  --list               in từng file, không chỉ tổng theo nhóm
+  --env <file>         mặc định tools/content-cli/.env (R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET, R2_PUBLIC_BASE_URL)
+  --concurrency <n>    số request song song, mặc định 8
 
 validate: kiểm file topic/lesson JSON bằng content-schema, rồi luật soạn theo nhóm tuổi
      (rules.<age_group>.authoring của --rules, SK-026). Mỗi dòng: <file> <JSON pointer> [<mã>] <thông báo>.
@@ -325,6 +341,9 @@ async function main(): Promise<number> {
           images: { type: "string" },
           "image-cache": { type: "string" },
           "require-assets": { type: "boolean", default: false },
+          split: { type: "boolean", default: false },
+          "bundle-topics": { type: "string" },
+          "bundle-config": { type: "string" },
           help: { type: "boolean", short: "h", default: false },
         },
       });
@@ -376,7 +395,31 @@ async function main(): Promise<number> {
       console.error(`--opus-jobs ${values["opus-jobs"]} không hợp lệ (1–32).`);
       return 2;
     }
+    // SK-123: split build when any of --split / --bundle-topics / --bundle-config is given.
+    let bundleTopics: string[] | undefined;
+    if (values.split || values["bundle-topics"] !== undefined || values["bundle-config"] !== undefined) {
+      if (values["bundle-topics"] !== undefined && values["bundle-config"] !== undefined) {
+        console.error("--bundle-topics và --bundle-config không dùng cùng lúc.");
+        return 2;
+      }
+      if (values["bundle-topics"] !== undefined) {
+        bundleTopics = values["bundle-topics"].split(",").map((slug) => slug.trim()).filter(Boolean);
+        if (bundleTopics.length === 0 || new Set(bundleTopics).size !== bundleTopics.length) {
+          console.error(`--bundle-topics ${values["bundle-topics"]} không hợp lệ (danh sách slug, không trùng).`);
+          return 2;
+        }
+      } else {
+        const { loadBundleConfig, BUNDLE_CONFIG_FILE } = await import("./build/split.ts");
+        try {
+          bundleTopics = loadBundleConfig(values["bundle-config"] ? fromUser(values["bundle-config"]) : path.join(CLI_ROOT, BUNDLE_CONFIG_FILE));
+        } catch (error) {
+          console.error((error as Error).message);
+          return 2;
+        }
+      }
+    }
     return runBuild({
+      bundleTopics,
       audioFormat,
       opusDir: values["opus-cache"] ? fromUser(values["opus-cache"]) : undefined,
       opusConcurrency: opusJobs,
@@ -386,13 +429,56 @@ async function main(): Promise<number> {
       minFreeSwapGb,
       requireLangs: requireLangs as ("en" | "vi")[],
       files: positionals.map(fromUser),
-      out: values.out ? fromUser(values.out) : DEFAULT_PACK_DIR,
+      out: values.out ? fromUser(values.out) : bundleTopics ? DEFAULT_SPLIT_PACK_DIR : DEFAULT_PACK_DIR,
       cacheDir: values.cache ? fromUser(values.cache) : DEFAULT_AUDIO_DIR,
       rulesFile: values.rules ? fromUser(values.rules) : DEFAULT_RULES_FILE,
       minAppVersion: values["min-app-version"],
       selectionDir: values.images ? fromUser(values.images) : undefined,
       imageCacheDir: values["image-cache"] ? fromUser(values["image-cache"]) : undefined,
       requireAssets: values["require-assets"],
+      display: shown,
+    });
+  }
+  if (command === "publish") {
+    let parsed;
+    try {
+      parsed = parseArgs({
+        args: rest,
+        allowPositionals: false,
+        options: {
+          pack: { type: "string" },
+          "dry-run": { type: "boolean", default: false },
+          "out-dir": { type: "string" },
+          confirm: { type: "boolean", default: false },
+          env: { type: "string" },
+          list: { type: "boolean", default: false },
+          concurrency: { type: "string", default: "8" },
+          help: { type: "boolean", short: "h", default: false },
+        },
+      });
+    } catch (error) {
+      console.error(`${(error as Error).message}\n\n${await fullUsage()}`);
+      return 2;
+    }
+    const { values } = parsed;
+    if (values.help) {
+      console.log(await fullUsage());
+      return 0;
+    }
+    const concurrency = Number(values.concurrency);
+    if (!Number.isInteger(concurrency) || concurrency < 1 || concurrency > 32) {
+      console.error(`--concurrency ${values.concurrency} không hợp lệ (1–32).`);
+      return 2;
+    }
+    const { runPublish } = await import("./publish/command.ts");
+    return runPublish({
+      pack: values.pack ? fromUser(values.pack) : DEFAULT_SPLIT_PACK_DIR,
+      dryRun: values["dry-run"],
+      confirm: values.confirm,
+      outDir: values["out-dir"] ? fromUser(values["out-dir"]) : undefined,
+      envFile: values.env ? fromUser(values.env) : path.join(CLI_ROOT, ".env"),
+      list: values.list,
+      concurrency,
       display: shown,
     });
   }

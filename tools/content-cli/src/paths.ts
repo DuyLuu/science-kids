@@ -14,6 +14,8 @@ export const DEFAULT_AUDIO_DIR = path.join(REPO_ROOT, "content", ".audio");
 export const DEFAULT_REVIEW_DIR = path.join(REPO_ROOT, "content", ".build", "tts");
 /** Content pack written by `build` (gitignored); the iOS app embeds this folder (SK-016). */
 export const DEFAULT_PACK_DIR = path.join(REPO_ROOT, "content", ".build", "pack");
+/** SK-123: split build (`build --split`): <dir>/bundle (inside the app) and <dir>/remote (pushed to R2). */
+export const DEFAULT_SPLIT_PACK_DIR = path.join(REPO_ROOT, "content", ".build", "pack-split");
 /** Single source of `rules` (technical-plan.md B5.3). */
 export const DEFAULT_RULES_FILE = path.join(REPO_ROOT, "content", "rules.json");
 

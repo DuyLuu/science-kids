@@ -14,7 +14,7 @@ trap 'rm -rf "$TMP"' EXIT
 fail=0
 
 # 1. sha256 + size của mọi file thật (trừ manifest) so với manifest (pack.json của từng chủ đề + assets).
-( cd "$PACK" && find . -type f ! -path ./catalog/v1/manifest.json | sed 's|^\./||' | LC_ALL=C sort | while read -r f; do
+( cd "$PACK" && find . -type f ! -path ./catalog/v1/manifest.json ! -path './topics/*/*/files.json' | sed 's|^\./||' | LC_ALL=C sort | while read -r f; do
     printf '%s %s %s\n' "$(shasum -a 256 "$f" | cut -d' ' -f1)" "$(stat -f %z "$f")" "$f"
   done ) > "$TMP/disk"
 jq -r '(.topics[] | "\(.sha256) \(.size) \(.path)"), (.assets[] | "\(.sha256) \(.size) \(.path)")' "$MANIFEST" | LC_ALL=C sort -k3 > "$TMP/manifest"
@@ -22,6 +22,31 @@ if diff "$TMP/manifest" "$TMP/disk" > "$TMP/diff"; then
   echo "sha256 + size: $(wc -l < "$TMP/disk" | tr -d ' ') file thật khớp manifest ($(jq '.topics | length' "$MANIFEST") pack.json, $(jq '.assets | length' "$MANIFEST") asset); không file nào thừa hay thiếu"
 else
   echo "sha256 + size: LỆCH (< manifest, > file thật)"; cat "$TMP/diff"; fail=1
+fi
+
+# 1a. SK-123: gói tách (remote/): mỗi topic có files_path, sha256 của files.json = files_sha256, mọi file nó liệt kê có thật
+#     với đúng sha256 + bytes, download_bytes = tổng bytes. Gói phẳng (manifest không có files_path): bỏ qua bước này, và
+#     không được có files.json nào.
+if [ "$(jq '[.topics[] | select(has("files_path"))] | length' "$MANIFEST")" = 0 ]; then
+  stray_files=$(find "$PACK/topics" -type f -name files.json | wc -l | tr -d ' ')
+  [ "$stray_files" = 0 ] || { echo "files.json: gói phẳng mà có $stray_files files.json"; fail=1; }
+else
+  bad_files=0; files_total=0
+  for t in $(jq -r '.topics[] | @base64' "$MANIFEST"); do
+    row() { printf '%s' "$t" | base64 -d | jq -r "$1"; }
+    fp=$(row '.files_path // ""'); want_sha=$(row '.files_sha256 // ""'); want_bytes=$(row '.download_bytes // -1')
+    [ -f "$PACK/$fp" ] || { echo "  thiếu files.json: $fp"; bad_files=$((bad_files + 1)); continue; }
+    [ "$(shasum -a 256 "$PACK/$fp" | cut -d' ' -f1)" = "$want_sha" ] || { echo "  $fp: sha256 khác files_sha256 của manifest"; bad_files=$((bad_files + 1)); }
+    jq -r '.files[] | "\(.sha256) \(.bytes) \(.path)"' "$PACK/$fp" > "$TMP/files-json"
+    sum=0
+    while read -r sha bytes f; do
+      files_total=$((files_total + 1)); sum=$((sum + bytes))
+      [ -f "$PACK/$f" ] && [ "$(stat -f %z "$PACK/$f")" = "$bytes" ] && [ "$(shasum -a 256 "$PACK/$f" | cut -d' ' -f1)" = "$sha" ] || { echo "  $fp: $f thiếu hoặc lệch sha256/bytes"; bad_files=$((bad_files + 1)); }
+    done < "$TMP/files-json"
+    [ "$sum" = "$want_bytes" ] || { echo "  $fp: tổng bytes $sum, manifest download_bytes $want_bytes"; bad_files=$((bad_files + 1)); }
+  done
+  echo "files.json: $(jq '.topics | length' "$MANIFEST") chủ đề, $files_total dòng file khớp file thật (sha256 + bytes), download_bytes đúng · lỗi: $bad_files"
+  [ "$bad_files" = 0 ] || fail=1
 fi
 
 # 1b. SK-119: audio là Opus trong .caf; không còn .m4a; mọi audio trong manifest là .caf kèm duration_ms > 0.

@@ -2,7 +2,7 @@
   "name": "@science-kids/content-cli",
   "version": "0.1.0",
   "private": true,
-  "description": "Science Kids content pipeline CLI (MVP): validate / import / ids on markdown lessons, tts (EN via Kokoro, VI via VieNeu), build (content pack), validate (content schema + authoring rules per age group), images search / fetch (licence-checked pictures, SK-033). publish comes later.",
+  "description": "Science Kids content pipeline CLI (MVP): validate / import / ids on markdown lessons, tts (EN via Kokoro, VI via VieNeu), build (content pack), validate (content schema + authoring rules per age group), images search / fetch (licence-checked pictures, SK-033). publish (SK-123) pushes the split pack to Cloudflare R2.",
   "type": "module",
   "engines": {
     "node": "^22.18.0 || >=23.6.0"
@@ -10,6 +10,7 @@
   "scripts": {
     "tts": "node src/cli.ts tts",
     "build": "node src/cli.ts build",
+    "publish": "node src/cli.ts publish",
     "validate": "node src/cli.ts validate",
     "import": "node src/cli.ts import",
     "ids": "node src/cli.ts ids",
