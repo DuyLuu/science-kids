@@ -1,6 +1,6 @@
 # SK-108 · Scientist #5 *Lịch sử Trái Đất và sự sống* (Earth's history and life, 7 bài)
 
-Trạng thái: in_progress · Ngày: 2026-12-05 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
+Trạng thái: done `4b97543` (05/12, lượt 9; gói `cc7854f05ce4`, `SK108ScientistTopic7UITests` 3/3; nợ: `KeyPointPicturesTests` thiếu 7 dòng của chủ đề → ios-dev lượt 10) · Ngày: 2026-12-05 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
 Nguồn: `syllabus.md` mục 5 (Scientist #5, thứ tự học 7, Mức 5); `content/scientist/lich-su-trai-dat-va-su-song/_topic.md` (khung SK-100); `content/syllabus.json`; `content/TEMPLATE.md` Scientist; khuôn [SK-107](SK-107-scientist-da-dang-su-song.md), [SK-106](SK-106-scientist-vong-doi-va-sinh-san.md); chính sách hình; G1–G5.
 
 ## Mục tiêu

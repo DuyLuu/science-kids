@@ -1,0 +1,357 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p2",
+      "lesson": "khi-hau-tren-trai-dat/gio-mua"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p1",
+      "lesson": "trai-dat-dang-nong-len/nang-luong-tu-anh-nang"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reeds_in_the_Wind_(2126858432).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Reeds_in_the_Wind_%282126858432%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Reeds in the Wind (2126858432)",
+      "author": "Sharon Mollerus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.077,
+        "top": 0,
+        "width": 0.846,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (Sharon Mollerus): bông cỏ cao rạp nghiêng theo gió trên nền trời xanh mây trắng; cắt 3:2."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_White_Stork_Flying_Over_Temara,_Morocco.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/A_White_Stork_Flying_Over_Temara%2C_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A White Stork Flying Over Temara, Morocco",
+      "author": "Moroccan spotter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC0 1.0 (Moroccan spotter): cò trắng sải cánh lượn trên trời xanh, chụp từ dưới lên; khung đã 3:2."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Warm air rising over a field as cool air flows in",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Steady winds blowing towards the cloudy middle of Earth",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wind_turbines_on_a_hill_in_Southern_Washington.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Wind_turbines_on_a_hill_in_Southern_Washington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wind turbines on a hill in Southern Washington",
+      "author": "Roc0ast3r",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.185,
+        "top": 0,
+        "width": 0.306,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC0 1.0 (Roc0ast3r): ảnh dải dài, cắt 3:2 lấy ba tua-bin trắng trên đỉnh đồi; tua-bin rất nhỏ, không đọc được chữ hay logo. Đồi cỏ khô vàng nâu (không xanh): đề xuất sửa alt ở Thảo luận."
+    },
+    "learn.read.read_think_light": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.learn.read.read_think_light.jpg",
+        "method": "drawn"
+      },
+      "title": "Warm ribbons of air curling up from sunny ground",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_think_trees": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.learn.read.read_think_trees.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of swaying trees under ribbons of air",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_think_birds": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.learn.read.read_think_birds.jpg",
+        "method": "drawn"
+      },
+      "title": "Two birds flapping above ribbons of air",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_sink": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.arrange.arrange_sink.jpg",
+        "method": "drawn"
+      },
+      "title": "Pale blue ribbons of air coming down",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_wind": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.arrange.arrange_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Pale ribbons of air sweeping low over the grass",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_warm": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.arrange.arrange_warm.jpg",
+        "method": "drawn"
+      },
+      "title": "Sunbeams warming a brown field",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_rise": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.arrange.arrange_rise.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange ribbons of warm air curling upwards",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_cool": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.arrange.arrange_cool.jpg",
+        "method": "drawn"
+      },
+      "title": "High air ribbons turning from orange to blue",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunny field with a ring of five empty spaces",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "A grassy hill with one tree under a pale sky",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1.q1_air": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q1.q1_air.jpg",
+        "method": "drawn"
+      },
+      "title": "Ribbons of air sweeping over a hill",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1.q1_clouds": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q1.q1_clouds.jpg",
+        "method": "drawn"
+      },
+      "title": "White clouds above a hill",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1.q1_rain": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q1.q1_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain falling straight down on a hill",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1.q1_dust": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q1.q1_dust.jpg",
+        "method": "drawn"
+      },
+      "title": "A haze of brown dust near the ground",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown ploughed field beside a blue lake",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Brief xin [ảnh] nhưng không tìm được ảnh CC0/PD/CC BY đúng cảnh (đã tìm Commons và Openverse) nên vẽ thay; ghi ở Quyết định đã ghi SK-110."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "Three big birds circling high above a sunny field",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_soar": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q3.q3_soar.jpg",
+        "method": "drawn"
+      },
+      "title": "An eagle gliding with wide, still wings",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_dive": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q3.q3_dive.jpg",
+        "method": "drawn"
+      },
+      "title": "An eagle diving with its wings tucked in",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_perch": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q3.q3_perch.jpg",
+        "method": "drawn"
+      },
+      "title": "An eagle sitting on a dry branch",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_swim": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q3.q3_swim.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue lake with small ripples",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "An open meadow with a few young plants",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_dandelion": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q4.q4_dandelion.jpg",
+        "method": "drawn"
+      },
+      "title": "Fluffy white seeds drifting in the sky",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_burr": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q4.q4_burr.jpg",
+        "method": "drawn"
+      },
+      "title": "Spiky burrs caught in a dog's brown fur",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_mango": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q4.q4_mango.jpg",
+        "method": "drawn"
+      },
+      "title": "A yellow mango falling from a branch",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_pea": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q4.q4_pea.jpg",
+        "method": "drawn"
+      },
+      "title": "A dry pea pod splitting and flinging seeds",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty beach under the Sun",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_afternoon": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q5.q5_afternoon.jpg",
+        "method": "drawn"
+      },
+      "title": "Beach grass bent hard on a sunny afternoon",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_bend": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q5.q5_bend.jpg",
+        "method": "drawn"
+      },
+      "title": "A tall palm tree bending in the wind",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_invisible": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q5.q5_invisible.jpg",
+        "method": "drawn"
+      },
+      "title": "A still, empty beach with clear sky",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_cloudy": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q5.q5_cloudy.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey, cloudy beach with grass leaning",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q6": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of trees bending in a strong wind",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Brief xin [ảnh] nhưng không tìm được ảnh CC0/PD/CC BY đúng cảnh (đã tìm Commons và Openverse) nên vẽ thay; ghi ở Quyết định đã ghi SK-110."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-gio.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Warm air rising over a field as cool air flows in",
+      "note": "SK-110 (designer 2, 06/12 lượt 9): giấy cắt style E, cùng cảnh đoạn ba vẽ lại khung 5:2 cho câu hỏi mở; mã design/illustrations/trai-dat-dang-nong-len/bai6.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Thay same_as learn.read.read_p3 vì lệch khung (3:2 vs 5:2)."
+    },
+    "vocab.gust": {
+      "same_as": "q6"
+    },
+    "vocab.soar": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.uneven": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.trade_wind": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.wind_turbine": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.wandering_albatross": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wandering_Albatross_(37174049305).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Wandering_Albatross_%2837174049305%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wandering Albatross (37174049305)",
+      "author": "Ed Dunens",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6666,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (Ed Dunens): hải âu lớn lông trắng cánh dài lượn sát mặt biển có sóng; cắt vuông, chim giữa khung. Không tàu, không vòng chân."
+    }
+  }
+}

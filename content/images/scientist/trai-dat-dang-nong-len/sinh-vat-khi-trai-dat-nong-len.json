@@ -1,0 +1,445 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Sea_fans_coral_reef_Pagan_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea fans coral reef Pagan 2022",
+      "author": "NOAA Fisheries/Andrew Gray",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
+      "crop": {
+        "left": 0.062,
+        "top": 0.0,
+        "width": 0.876,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+    },
+    "w1.w1_animals": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pink_coral,_polyps_extended_at_Fanous_East_Reef,_Red_Sea,_Egypt_-SCUBA_-UNDERWATER_-PICTURES_(6536735139).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Pink_coral%2C_polyps_extended_at_Fanous_East_Reef%2C_Red_Sea%2C_Egypt_-SCUBA_-UNDERWATER_-PICTURES_%286536735139%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pink coral, polyps extended at Fanous East Reef, Red Sea, Egypt -SCUBA -UNDERWATER -PICTURES (6536735139)",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.187,
+        "top": 0.0,
+        "width": 0.627,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "w1.w1_stones": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.w1.w1_stones.jpg",
+        "method": "drawn"
+      },
+      "title": "White and grey pebbles under shallow water",
+      "note": "SK-110 (designer 1, 05/12): Commons không có ảnh sỏi trắng xám dưới nước nông hợp giấy phép; vẽ giấy cắt style E (bai4.mjs, khoá w1.w1_stones)."
+    },
+    "w1.w1_plants": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seagrass_Zostera_marina_(Dzharylhach_island).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Seagrass_Zostera_marina_%28Dzharylhach_island%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Seagrass Zostera marina (Dzharylhach island)",
+      "author": "Sofia Sadogurska",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung. Khác ảnh Posidonia bài 8 đoạn ba của designer 2."
+    },
+    "w1.w1_shells": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_couple_of_sea_shells_on_the_sand_(9273501160).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/A_couple_of_sea_shells_on_the_sand_%289273501160%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A couple of sea shells on the sand (9273501160)",
+      "author": "David Whelan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "A mountain: forest at the bottom, snow on top",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A reef, a meadow and a mountain under a warm sun",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bleached_brain_corals_staghorn_corals_Sombrero_Key_Reef_summer_2023.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Bleached_brain_corals_staghorn_corals_Sombrero_Key_Reef_summer_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bleached brain corals staghorn corals Sombrero Key Reef summer 2023",
+      "author": "Ananda Ellis/NOAA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bleached_brain_corals_staghorn_corals_Sombrero_Key_Reef_summer_2023.png",
+      "crop": {
+        "left": 0.0,
+        "top": 0.06,
+        "width": 1.0,
+        "height": 0.88
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Flowers and butterflies high on a mountain, near the snow",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "A branch in full bloom, a bee still far away",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A strip of forest linking two big forests",
+      "note": "SK-110 (designer 1, 05/12): Commons không có ảnh dải rừng nối hai khu rừng từ trên cao không đường, không nhà, không phải ảnh vệ tinh; vẽ giấy cắt style E (bai4.mjs, corridor())."
+    },
+    "learn.read.read_think_earlier": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.learn.read.read_think_earlier.jpg",
+        "method": "drawn"
+      },
+      "title": "A spring branch with its blossoms open",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_later": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.learn.read.read_think_later.jpg",
+        "method": "drawn"
+      },
+      "title": "The same branch with tight, closed buds",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_never": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.learn.read.read_think_never.jpg",
+        "method": "drawn"
+      },
+      "title": "The same branch, bare, with no buds",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_hot": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.arrange.arrange_hot.jpg",
+        "method": "drawn"
+      },
+      "title": "Coral in warm, orange-tinted water under a big sun",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_push": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.arrange.arrange_push.jpg",
+        "method": "drawn"
+      },
+      "title": "Green algae drifting out of fading coral",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_white": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.arrange.arrange_white.jpg",
+        "method": "drawn"
+      },
+      "title": "The coral, now white, in warm water",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_cool": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.arrange.arrange_cool.jpg",
+        "method": "drawn"
+      },
+      "title": "White coral in cool, blue water",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_back": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.arrange.arrange_back.jpg",
+        "method": "drawn"
+      },
+      "title": "Green algae drifting back into pale coral",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_colour": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.arrange.arrange_colour.jpg",
+        "method": "drawn"
+      },
+      "title": "The coral full of colour in cool water",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue sea with a ring of six empty spaces",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "Coral in a warm sea under a big sun",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1.q1_white": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q1.q1_white.jpg",
+        "method": "drawn"
+      },
+      "title": "The coral has turned white",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1.q1_bigger": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q1.q1_bigger.jpg",
+        "method": "drawn"
+      },
+      "title": "The coral grown twice as big",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1.q1_float": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q1.q1_float.jpg",
+        "method": "drawn"
+      },
+      "title": "The coral floating near the surface",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1.q1_red": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q1.q1_red.jpg",
+        "method": "drawn"
+      },
+      "title": "The coral in bright red",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Argentina_-_Bariloche_trekking_079_-_determined_alpine_flowers_(6797918503).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Argentina_-_Bariloche_trekking_079_-_determined_alpine_flowers_%286797918503%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Argentina - Bariloche trekking 079 - determined alpine flowers (6797918503)",
+      "author": "McKay Savage from London, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.056,
+        "top": 0.0,
+        "width": 0.889,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange butterflies spreading across a long meadow",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_range": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q3.q3_range.jpg",
+        "method": "drawn"
+      },
+      "title": "A green patch where many butterflies live",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_timing": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q3.q3_timing.jpg",
+        "method": "drawn"
+      },
+      "title": "An opening bud beside a small hourglass",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_heatwave": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q3.q3_heatwave.jpg",
+        "method": "drawn"
+      },
+      "title": "A big orange sun over dry ground",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_wing": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q3.q3_wing.jpg",
+        "method": "drawn"
+      },
+      "title": "One orange butterfly wing",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A sea, a meadow and a slope under a warm sun",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_flowers": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q4.q4_flowers.jpg",
+        "method": "drawn"
+      },
+      "title": "Blossoms open while thin snow lies below",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_fish": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q4.q4_fish.jpg",
+        "method": "drawn"
+      },
+      "title": "Fish swimming from warm water into cold water",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_downhill": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q4.q4_downhill.jpg",
+        "method": "drawn"
+      },
+      "title": "Mountain flowers low down, near the foot of a slope",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_fur": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q4.q4_fur.jpg",
+        "method": "drawn"
+      },
+      "title": "A fox with very thick, fluffy fur",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Caterpillars on oak leaves beside a nest of eggs",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_late": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q5.q5_late.jpg",
+        "method": "drawn"
+      },
+      "title": "Chicks in the nest, with only one caterpillar left",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_extra": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q5.q5_extra.jpg",
+        "method": "drawn"
+      },
+      "title": "Chicks beside leaves full of caterpillars",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_wait": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q5.q5_wait.jpg",
+        "method": "drawn"
+      },
+      "title": "Caterpillars lined up beside a nest of eggs",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A nest of eggs on a leafy branch",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coral_bleaching_Florida_Keys_2023.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Coral_bleaching_Florida_Keys_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coral bleaching Florida Keys 2023",
+      "author": "NOAA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Coral_bleaching_Florida_Keys_2023.jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.013,
+        "width": 1.0,
+        "height": 0.975
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A strip of forest from valley to mountain, a river and a reef",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "vocab.heatwave": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len.vocab.heatwave.jpg",
+        "method": "drawn"
+      },
+      "title": "A big orange sun over a calm, warm sea",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai4.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "vocab.bleach": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.range": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.timing": {
+      "same_as": "learn.read.read_p4"
+    },
+    "reward.snowshoe_hare": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Snowshoe_hare_(52869234367).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Snowshoe_hare_%2852869234367%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Snowshoe hare (52869234367)",
+      "author": "USFWS Midwest Region from Midwest Region, United States",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Snowshoe_hare_(52869234367).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.117,
+        "width": 1.0,
+        "height": 0.667
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+    }
+  }
+}

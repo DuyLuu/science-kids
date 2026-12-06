@@ -1,7 +1,7 @@
 import XCTest
 
 /// SK-109 criterion "iPhone 16" on the built pack the app embeds (`content/.build/pack`, lượt 9
-/// 05/12 `a4640f32a8dd`): Scientist #6 *Inheritance and adaptation* (`evolution-and-inheritance`,
+/// 05/12 `7880853e65ce`, still in the lượt 10 pack `8c007520b447`): Scientist #6 *Inheritance and adaptation* (`evolution-and-inheritance`,
 /// slug `di-truyen-va-thich-nghi`), eighth Scientist topic in learning order.
 ///
 /// - `testTopicOnTheMapSixLessonsInOrder`: Home → Scientist → the topic on the map (not "Coming

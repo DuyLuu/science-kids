@@ -1,0 +1,384 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p2",
+      "lesson": "trai-dat-dang-nong-len/nhien-lieu-hoa-thach"
+    },
+    "w2": {
+      "same_as": "learn.read.read_p2",
+      "lesson": "khi-hau-tren-trai-dat/vi-sao-xich-dao-nong"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meadow-338211.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Meadow-338211.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meadow-338211",
+      "author": "By danfador from Pixabay",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.03,
+        "top": 0,
+        "width": 0.9375,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC0 1.0 (By danfador from Pixabay): nắng thấp chiếu ngược sau một cây đứng giữa đồng cỏ, bóng cỏ dài; cắt 3:2. Không người, không nhà, không chữ."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "A young tree catching sunlight, with sugar inside",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunlit plant, a caterpillar and a flying bird",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Male_Agama_Lizard_(2405318648).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Male_Agama_Lizard_%282405318648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Male Agama Lizard (2405318648)",
+      "author": "William Warby from London, England",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (William Warby from London, England): thằn lằn agama đực phơi nắng trên tảng đá sáng, thấy cả con nhìn nghiêng; cắt 3:2."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sheep_under_solar_panels_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Sheep_under_solar_panels_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sheep under solar panels 2",
+      "author": "Aschroet",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.111,
+        "width": 1,
+        "height": 0.889
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC0 1.0 (Aschroet): cừu gặm cỏ cạnh các hàng tấm pin thấp; đã xem bản 1280 px: không logo, không chữ, không biển báo, không người; có dây rào thấp không chữ. Cắt 3:2 bớt trời."
+    },
+    "learn.read.read_think_soil": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.learn.read.read_think_soil.jpg",
+        "method": "drawn"
+      },
+      "title": "A caterpillar on a leaf above brown soil",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_think_sun": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.learn.read.read_think_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A caterpillar on a leaf under the Sun",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_think_rain": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.learn.read.read_think_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "A caterpillar on a leaf under a rain cloud",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_eat": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.arrange.arrange_eat.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown rabbit nibbling grass",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_sun": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.arrange.arrange_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun shining down on an empty meadow",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_hop": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.arrange.arrange_hop.jpg",
+        "method": "drawn"
+      },
+      "title": "The rabbit leaping across the meadow",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_sugar": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.arrange.arrange_sugar.jpg",
+        "method": "drawn"
+      },
+      "title": "Grass blades with tiny sugar grains inside",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_absorb": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.arrange.arrange_absorb.jpg",
+        "method": "drawn"
+      },
+      "title": "Sunbeams falling on bright green grass",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rocky_shore._Lake_Tekapo._NZ_(24694582399).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Rocky_shore._Lake_Tekapo._NZ_%2824694582399%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rocky shore. Lake Tekapo. NZ (24694582399)",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.06,
+        "top": 0,
+        "width": 0.871,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC0 1.0 (Bernard Spragg. NZ from Christchurch, New Zealand): bờ đá hồ Tekapo dưới nắng, mặt hồ xanh, núi xa; cắt 4:3. Không người, không thuyền."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunny garden corner with grass and leaves",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_mango": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q2.q2_mango.jpg",
+        "method": "drawn"
+      },
+      "title": "A leafy mango tree with yellow fruit",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_mushroom": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q2.q2_mushroom.jpg",
+        "method": "drawn"
+      },
+      "title": "Two brown mushrooms on a rotting log",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_goat": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q2.q2_goat.jpg",
+        "method": "drawn"
+      },
+      "title": "A white goat standing on grass",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_butterfly": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q2.q2_butterfly.jpg",
+        "method": "drawn"
+      },
+      "title": "An orange butterfly resting on a flower",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "A sandy riverbank with flat rocks at sunrise",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_bask": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q3.q3_bask.jpg",
+        "method": "drawn"
+      },
+      "title": "A crocodile lying in the sun on sand",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_hide": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q3.q3_hide.jpg",
+        "method": "drawn"
+      },
+      "title": "A crocodile resting in the shade of bushes",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_dig": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q3.q3_dig.jpg",
+        "method": "drawn"
+      },
+      "title": "A crocodile's snout poking out of a muddy hole",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_sleep": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q3.q3_sleep.jpg",
+        "method": "drawn"
+      },
+      "title": "A crocodile with closed eyes in water at night",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty wooden tray in soft sunlight",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_banana": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q4.q4_banana.jpg",
+        "method": "drawn"
+      },
+      "title": "A ripe yellow banana",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_coal": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q4.q4_coal.jpg",
+        "method": "drawn"
+      },
+      "title": "A shiny black lump of coal",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_pebble": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q4.q4_pebble.jpg",
+        "method": "drawn"
+      },
+      "title": "A smooth grey pebble",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_nail": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q4.q4_nail.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey iron nail",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Bats hanging asleep inside a dark cave",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_insects": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q5.q5_insects.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat flying out towards moths near a bush",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_rock": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q5.q5_rock.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat clinging to grey cave rock",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_dark": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q5.q5_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "A bat hanging alone in deep darkness",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_none": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.q5.q5_none.jpg",
+        "method": "drawn"
+      },
+      "title": "Three bats asleep, wrapped in their wings",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exposed_mango_tree_roots.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Exposed_mango_tree_roots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Exposed mango tree roots",
+      "author": "Aaron Escobar",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.007,
+        "top": 0,
+        "width": 0.985,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (Aaron Escobar): cây xoài to bờ đất lở, rễ to lộ ra quanh gốc; cắt 4:3. Không người, không chữ."
+    },
+    "open_response.open": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Male_Agama_Lizard_(2405318648).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Male_Agama_Lizard_%282405318648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Male Agama Lizard (2405318648)",
+      "author": "William Warby from London, England",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.533
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (William Warby from London, England): cùng ảnh đoạn bốn (thằn lằn agama phơi nắng), cắt riêng 5:2 cho khung câu hỏi mở thay vì same_as ảnh 3:2."
+    },
+    "vocab.bask": {
+      "same_as": "q3.q3_bask"
+    },
+    "vocab.run_out": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-anh-nang.vocab.run_out.jpg",
+        "method": "drawn"
+      },
+      "title": "A shiny black lump of coal",
+      "note": "SK-110 (designer 2, 06/12 lượt 9): giấy cắt style E, cùng cục than q4_coal trên mặt kem, khung 4:3 riêng cho thẻ từ; mã design/illustrations/trai-dat-dang-nong-len/bai5.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Thay same_as q4.q4_coal vì lệch khung (4:5 vs 4:3)."
+    },
+    "vocab.renewable": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.solar": {
+      "same_as": "arrange.arrange_sun"
+    },
+    "vocab.solar_panel": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.giant_sequoia": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sequoia_Tree_Groove_at_Sequoia_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Sequoia_Tree_Groove_at_Sequoia_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sequoia Tree Groove at Sequoia National Park",
+      "author": "Daniel G. Rego",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1667,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC0 1.0 (Daniel G. Rego): nhìn từ gốc lên hai thân cự sam vỏ nâu đỏ ở Vườn quốc gia Sequoia, tán xanh trên cao; cắt vuông. Không người, không biển."
+    }
+  }
+}

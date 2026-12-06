@@ -1,6 +1,6 @@
 # SK-116 · Nhãn thẻ Chơi và bong bóng mascot bị cắt trên iPhone 16
 
-Trạng thái: todo · Ngày: 2026-12-04 · Phụ trách: designer (quy tắc chữ thẻ) → ios-dev → tester · Tester: tester
+Trạng thái: done `d4f8284` (05/12, lượt 9: quét `fit85` cả gói `cc7854f05ce4` 95 bảng / 755 tên / 0 cắt; `SK116ArrangeLabelsUITests` 7/7. pm: giữ 3 luật nhãn ở mức warning — 106 cảnh báo `arrange_label_long` còn lại máy đo không cắt; chỉ chuyển sang error nếu ngưỡng validate được chỉnh khớp `fit85`) · Ngày: 2026-12-04 · Phụ trách: designer (quy tắc chữ thẻ) → ios-dev → tester · Tester: tester
 Nguồn: tester 04/12 (SK-105, SK-098), ảnh `sk098-l6-00-bank.png`, `sk105-l4-02-play.png`, `sk105-l7-02-play.png` (scratchpad `t-shots/`); `apps/ios/Packages/SKKit/Sources/LessonPlayer/Views/ArrangeBoardView.swift:467` (`nameLines = 3` + `minimumScaleFactor`).
 
 ## Mục tiêu

@@ -3081,7 +3081,8 @@
               "oak_lessons": [
                 "fossil-fuels-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "05fe9c40-ca25-4d1d-b1a1-de42f07d7853"
             },
             {
               "number": 2,
@@ -3092,7 +3093,8 @@
               "oak_lessons": [
                 "what-carbon-is-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "341f9c06-3622-4be2-92bf-437e0586c3be"
             },
             {
               "number": 3,
@@ -3102,7 +3104,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "c89f7bde-b5da-4bfb-9ee0-77ea27aaea12"
             },
             {
               "number": 4,
@@ -3112,7 +3115,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "76dd2de6-6884-440f-aef7-fa3d013f2247"
             },
             {
               "number": 5,
@@ -3123,7 +3127,8 @@
               "oak_lessons": [
                 "the-sun-as-an-energy-source-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "df200358-cc28-4746-bfed-f3609dafcde0"
             },
             {
               "number": 6,
@@ -3134,7 +3139,8 @@
               "oak_lessons": [
                 "the-wind-as-an-energy-source-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "baf22580-38f8-4407-99e4-6f130b311680"
             },
             {
               "number": 7,
@@ -3146,7 +3152,8 @@
                 "water-as-an-energy-source-non-statutory",
                 "sustainable-sources-of-electricity-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "e5ccf846-043f-41dd-93a1-fbf32a8cdc8e"
             },
             {
               "number": 8,
@@ -3158,7 +3165,8 @@
                 "carbon-capture-non-statutory",
                 "reducing-our-carbon-footprint-non-statutory"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "528b9e16-d79f-4aed-9e22-5f602eba0a79"
             }
           ],
           "topic_id": "8711c67a-7697-40b0-87cb-68f9cc9002f2"

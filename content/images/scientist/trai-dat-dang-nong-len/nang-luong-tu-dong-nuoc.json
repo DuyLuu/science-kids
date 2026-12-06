@@ -1,0 +1,462 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.explore.explore_evaporate.jpg",
+        "method": "drawn"
+      },
+      "title": "Sun shining on the sea, a lake and wet land",
+      "note": "SK-110 (designer 2, 05/12): cùng hình với discoverer/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc learn.explore.explore_evaporate (same_as không trỏ sang nhóm tuổi khác nên chép nguyên mục). SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "w2": {
+      "same_as": "learn.read.read_p1",
+      "lesson": "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu"
+    },
+    "w3": {
+      "same_as": "learn.read.read_p1",
+      "lesson": "trai-dat-dang-nong-len/nang-luong-tu-gio"
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:McKeldin_Rapids_-_Patapsco_Valley_State_Park_(52450039317).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/McKeldin_Rapids_-_Patapsco_Valley_State_Park_%2852450039317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "McKeldin Rapids - Patapsco Valley State Park (52450039317)",
+      "author": "Andrew Parlette from Elkridge,MD, US",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (Andrew Parlette from Elkridge,MD, US): ghềnh McKeldin: nước trắng xoá chảy qua đá giữa rừng thu; đã xem bản 1280 px, không người, không cầu, không biển; khung đã 3:2."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Sea water lifted into clouds, then flowing down a mountain",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Long, even lines of swell on the open ocean",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Brief xin [ảnh] nhưng không tìm được ảnh CC0/PD/CC BY đúng cảnh (đã tìm Commons và Openverse) nên vẽ thay; ghi ở Quyết định đã ghi SK-110."
+    },
+    "learn.read.read_p4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reversing_Rapids_in_Canada%27s_Arctic.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Reversing_Rapids_in_Canada%27s_Arctic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Reversing Rapids in Canada's Arctic",
+      "author": "Mike Beauregard",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.04,
+        "width": 1,
+        "height": 0.9167
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 4.0 (Mike Beauregard): Reversing Rapids (ghềnh đảo chiều theo thuỷ triều) ở Bắc Cực Canada: nước triều chảy xiết giữa hai bờ đá; cắt 3:2. Không thuyền, không người."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trinity_lake_California.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Trinity_lake_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Trinity lake California",
+      "author": "Blake, Tupper Ansel, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Trinity_lake_California.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.993
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, Public domain (Blake, Tupper Ansel, U.S. Fish and Wildlife Service): ảnh USFWS chụp từ trên cao hồ Trinity giữa núi rừng, tường đập nhỏ ở góc dưới phải; đã xem bản 1280 px, không chữ, không logo. Khung 3:2."
+    },
+    "learn.read.read_think_wind": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.learn.read.read_think_wind.jpg",
+        "method": "drawn"
+      },
+      "title": "Big waves on a beach under ribbons of wind",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_think_moon": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.learn.read.read_think_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "Big waves on a beach under a full Moon",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_think_fish": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.learn.read.read_think_fish.jpg",
+        "method": "drawn"
+      },
+      "title": "Big waves on a beach with fish below",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_pebbles": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.arrange.arrange_pebbles.jpg",
+        "method": "drawn"
+      },
+      "title": "Pebbles rolling along a quick stream bed",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_still": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.arrange.arrange_still.jpg",
+        "method": "drawn"
+      },
+      "title": "Calm water with sand and pebbles lying still",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_rocks": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.arrange.arrange_rocks.jpg",
+        "method": "drawn"
+      },
+      "title": "Fast, foamy water pushing a big rock along",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_sand": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.arrange.arrange_sand.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny sand grains drifting in slow water",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "experiment.exp.exp_pred_more": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.experiment.exp.exp_pred_more.jpg",
+        "method": "drawn"
+      },
+      "title": "Rice splashed far across a wet tray",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "experiment.exp.exp_pred_less": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.experiment.exp.exp_pred_less.jpg",
+        "method": "drawn"
+      },
+      "title": "A rice heap almost whole in a little water",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "experiment.exp.exp_pred_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.experiment.exp.exp_pred_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Two rice heaps spread out by the same amount",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "A small heap of rice in the middle of a tray",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "A full cup held just above the rice heap",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "Water pouring from low down onto the rice",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "A fresh heap of rice and a full cup",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "Water falling from high up onto the rice",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "experiment.exp.exp_obs_more": {
+      "same_as": "experiment.exp.exp_pred_more"
+    },
+    "experiment.exp.exp_obs_less": {
+      "same_as": "experiment.exp.exp_pred_less"
+    },
+    "experiment.exp.exp_obs_same": {
+      "same_as": "experiment.exp.exp_pred_same"
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "A river with rough rapids, then calm water",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Brief xin [ảnh] nhưng không tìm được ảnh CC0/PD/CC BY đúng cảnh (đã tìm Commons và Openverse) nên vẽ thay; ghi ở Quyết định đã ghi SK-110."
+    },
+    "q2": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_sun": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q2.q2_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun shining on a blue sea",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_vapour": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q2.q2_vapour.jpg",
+        "method": "drawn"
+      },
+      "title": "Faint vapour rising and forming a cloud",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_rain": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q2.q2_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey cloud raining on a mountain top",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_river": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q2.q2_river.jpg",
+        "method": "drawn"
+      },
+      "title": "A foamy stream rushing down a rocky slope",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "Long, even waves rolling onto a calm beach",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_swell": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q3.q3_swell.jpg",
+        "method": "drawn"
+      },
+      "title": "Long, parallel waves across the open ocean",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_tide": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q3.q3_tide.jpg",
+        "method": "drawn"
+      },
+      "title": "A rocky shore with the sea below its high-water line",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_current": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q3.q3_current.jpg",
+        "method": "drawn"
+      },
+      "title": "A darker band of water flowing through a flat sea",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_puddle": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q3.q3_puddle.jpg",
+        "method": "drawn"
+      },
+      "title": "A small puddle on a dirt path",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A coast with mountains, a river and the sea",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_river": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q4.q4_river.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue river racing between green hills",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_waves": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q4.q4_waves.jpg",
+        "method": "drawn"
+      },
+      "title": "White-topped waves curling on a blue sea",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_cloud": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q4.q4_cloud.jpg",
+        "method": "drawn"
+      },
+      "title": "A big grey cloud pouring rain",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4.q4_tide": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q4.q4_tide.jpg",
+        "method": "drawn"
+      },
+      "title": "High sea water around a rock under the Moon",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A steep stream and a gentle stream on one hill",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_steep": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q5.q5_steep.jpg",
+        "method": "drawn"
+      },
+      "title": "The steep, foamy stream rolling a big stone",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_gentle": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q5.q5_gentle.jpg",
+        "method": "drawn"
+      },
+      "title": "The gentle, calm stream with stones lying still",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_longer": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q5.q5_longer.jpg",
+        "method": "drawn"
+      },
+      "title": "The long, winding path of the gentle stream",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Both streams on the hill lit up the same",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai7.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waves_Crashing_on_Rocks_(910358858).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Waves_Crashing_on_Rocks_%28910358858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Waves Crashing on Rocks (910358858)",
+      "author": "Jason Hollinger",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.05,
+        "top": 0,
+        "width": 0.889,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (Jason Hollinger): sóng lớn bạc đầu vỗ tung bọt vào đá dưới trời mây sẫm; cắt 4:3. Không trăng, không người."
+    },
+    "open_response.open": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:McKeldin_Rapids_-_Patapsco_Valley_State_Park_(52450039317).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/McKeldin_Rapids_-_Patapsco_Valley_State_Park_%2852450039317%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "McKeldin Rapids - Patapsco Valley State Park (52450039317)",
+      "author": "Andrew Parlette from Elkridge,MD, US",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (Andrew Parlette from Elkridge,MD, US): cùng ảnh đoạn một (ghềnh McKeldin), cắt riêng 5:2 cho khung câu hỏi mở thay vì same_as ảnh 3:2."
+    },
+    "vocab.rapids": {
+      "same_as": "q1"
+    },
+    "vocab.swell": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.tidal": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.dam": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.atlantic_salmon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salmon_leaping_at_Falls_of_Shin_Scotland.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Salmon_leaping_at_Falls_of_Shin_Scotland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Salmon leaping at Falls of Shin Scotland",
+      "author": "Roy Lathwell from Hemel Hempstead, United Kingdom",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.02,
+        "width": 1,
+        "height": 0.959
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (Roy Lathwell from Hemel Hempstead, United Kingdom): cá hồi nhảy vọt trước thác nước trắng ở Falls of Shin, Scotland: đây là cá hồi Đại Tây Dương (Salmo salar), đúng loài, không cần đổi; cắt vuông. Không người, không lưới."
+    },
+    "w3.w3_sun": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.w3.w3_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "Sun warming a field more than the lake beside it",
+      "note": "SK-110 (designer, 06/12, lượt 10): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai78w.mjs (kit chung kit58.mjs, kit14.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "w3.w3_trees": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.w3.w3_trees.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of trees with bending branches by the lake",
+      "note": "SK-110 (designer, 06/12, lượt 10): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai78w.mjs (kit chung kit58.mjs, kit14.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "w3.w3_moon": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.w3.w3_moon.jpg",
+        "method": "drawn"
+      },
+      "title": "A full Moon over the field and lake at night",
+      "note": "SK-110 (designer, 06/12, lượt 10): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai78w.mjs (kit chung kit58.mjs, kit14.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "w3.w3_clouds": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc.w3.w3_clouds.jpg",
+        "method": "drawn"
+      },
+      "title": "Big white clouds over the field and lake",
+      "note": "SK-110 (designer, 06/12, lượt 10): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai78w.mjs (kit chung kit58.mjs, kit14.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    }
+  }
+}

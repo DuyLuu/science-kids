@@ -1,6 +1,6 @@
 # SK-109 · Scientist #6 *Di truyền và thích nghi* (Inheritance and adaptation, 6 bài)
 
-Trạng thái: in_progress · Ngày: 2026-12-05 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
+Trạng thái: done `28e5976` (06/12, lượt 9, tester 2 vòng; gói `7880853e65ce`, `SK109ScientistTopic8UITests` 3/3, fit85 0 cắt) · Ngày: 2026-12-05 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
 Nguồn: `syllabus.md` mục 5 (Scientist #6, thứ tự học 8, Mức 5, mạch Thực vật & động vật); `content/scientist/di-truyen-va-thich-nghi/_topic.md` (khung SK-100); `content/syllabus.json`; `content/TEMPLATE.md` Scientist; khuôn [SK-108](SK-108-scientist-lich-su-trai-dat-va-su-song.md), [SK-107](SK-107-scientist-da-dang-su-song.md); chính sách hình; G1–G5.
 
 ## Mục tiêu

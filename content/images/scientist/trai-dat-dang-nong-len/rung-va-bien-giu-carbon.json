@@ -1,0 +1,516 @@
+{
+  "images": {
+    "w1": {
+      "same_as": "learn.read.read_p4",
+      "lesson": "trai-dat-dang-nong-len/khi-nha-kinh"
+    },
+    "w2": {
+      "composed": {
+        "file": "content/images/composed/dai-duong/sinh-vat-phu-du.learn.explore.explore_two_kinds.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_7595_Dunaliella.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/CSIRO_ScienceImage_7595_Dunaliella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "CSIRO ScienceImage 7595 Dunaliella",
+            "author": "CSIRO, CSIRO",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "crop": {
+              "left": 0.183,
+              "top": 0.012,
+              "width": 0.634,
+              "height": 0.976
+            },
+            "note": "CSIRO ScienceImage 7595 (CC BY 3.0): tảo lục Dunaliella (sống ở nước mặn) dưới kính, nhiều tế bào xanh vàng trên nền sáng trơn; không vạch tỉ lệ, không chữ. Crop vuông (kệ, hình câu q5, phần trên hình ghép explore_two_kinds). Designer bài 1–4 (tester vòng 2 lỗi 4, 23/11): crop bắt đầu từ 0,012 chiều cao để bỏ 2–3 hàng điểm ảnh sẫm ở mép trên của ảnh gốc, vẫn vuông. Hình ghép explore_two_kinds làm từ bản cũ, không đổi (dải sẫm nằm ngoài ô trên của hình ghép)."
+          },
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Aerjalgne_(Copepoda).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Aerjalgne_%28Copepoda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Aerjalgne (Copepoda)",
+            "author": "Janek Lass",
+            "license": "CC BY 4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0",
+            "crop": {
+              "left": 0.1667,
+              "top": 0,
+              "width": 0.6665,
+              "height": 1
+            },
+            "note": "Janek Lass (CC BY 4.0): giáp xác chân chèo dưới kính, nền tối, thấy râu dài, chân, chấm mắt. Mẫu lấy ở ao (nước ngọt); ảnh chỉ dùng để thấy hình con vật. Crop vuông."
+          }
+        ]
+      },
+      "title": "Two kinds of plankton, magnified many times",
+      "note": "SK-110 (designer 2, 05/12): cùng hình với discoverer/dai-duong/sinh-vat-phu-du learn.explore.explore_two_kinds (hình ghép; hai ảnh thành phần chép nguyên mục) (same_as không trỏ sang nhóm tuổi khác nên chép nguyên mục). Designer ghép 23/11: tray_green (trên) và tray_copepod (dưới) xếp dọc, cách nhau dải giấy điệp, khung 0,85:1; không chữ, nhãn, mũi tên, vạch tỉ lệ."
+    },
+    "w3": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "5268635d-2b78-4bef-a137-35e37fdc3cdf",
+      "source_url": "https://www.flickr.com/photos/148158860@N03/36537478442",
+      "file_url": "https://live.staticflickr.com/4430/36537478442_ce7cd17b8b_b.jpg",
+      "title": "Planted Rhizophora Seedling = 植栽後活着したRHIZOPHORA",
+      "author": "JIRCAS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.03,
+        "top": 0.1,
+        "width": 0.62,
+        "height": 0.82
+      },
+      "note": "SK-110 (designer 2, 05/12): cùng hình với discoverer/bao-ve-thien-nhien/giu-thien-nhien learn.explore.explore_plant (same_as không trỏ sang nhóm tuổi khác nên chép nguyên mục). SK-098 designer 2 (04/12 lượt 7). JIRCAS: hàng cây đước (Rhizophora) non mới trồng đã bén rễ trên bãi bùn, rừng ngập mặn lớn phía sau. Cắt bỏ viền đen của phim và cọc đỏ bên phải; còn một cọc tre nhỏ không chữ. Nguồn 1024x712."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lowland_forests,_like_this_one_at_Longmire,_are_are_dominated_by_western_hemlock,_Douglas_fir,_and_western_red_cedar._(ca31fd8f-155d-4519-3e14-985fd1396a22).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Lowland_forests%2C_like_this_one_at_Longmire%2C_are_are_dominated_by_western_hemlock%2C_Douglas_fir%2C_and_western_red_cedar._%28ca31fd8f-155d-4519-3e14-985fd1396a22%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lowland forests, like this one at Longmire, are are dominated by western hemlock, Douglas fir, and western red cedar. (ca31fd8f-155d-4519-3e14-985fd1396a22)",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Lowland_forests,_like_this_one_at_Longmire,_are_are_dominated_by_western_hemlock,_Douglas_fir,_and_western_red_cedar._(ca31fd8f-155d-4519-3e14-985fd1396a22).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.35,
+        "width": 1,
+        "height": 0.5
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, Public domain (NPS): rừng đất thấp Longmire (Mount Rainier): thân cây cổ thụ to, khúc gỗ đổ phủ rêu, nắng qua tán; cắt 3:2. Không người, không lối có biển."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Air meeting the sea, with plankton sinking to the seabed",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_p3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Posidonia_oceanica_meadow_-_Underwater_observation_and_exploration_-_Calanque_de_Sormiou_-_2022.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Posidonia_oceanica_meadow_-_Underwater_observation_and_exploration_-_Calanque_de_Sormiou_-_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Posidonia oceanica meadow - Underwater observation and exploration - Calanque de Sormiou - 2022",
+      "author": "Karim saari",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 4.0 (Karim saari): đồng cỏ biển Posidonia xanh dưới nước nông, ánh nắng xuyên mặt nước; khung đã 3:2. Không thợ lặn."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Air, a tree, a rabbit, rotting leaves and coal below",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "Young trees growing back on a hillside below old forest",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Brief xin [ảnh] nhưng không tìm được ảnh CC0/PD/CC BY đúng cảnh (đã tìm Commons và Openverse) nên vẽ thay; ghi ở Quyết định đã ghi SK-110."
+    },
+    "learn.read.read_think_air": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.learn.read.read_think_air.jpg",
+        "method": "drawn"
+      },
+      "title": "A fallen log, with gas rising and bits sinking",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_think_vanish": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.learn.read.read_think_vanish.jpg",
+        "method": "drawn"
+      },
+      "title": "A faint outline where the log used to be",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "learn.read.read_think_rain": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.learn.read.read_think_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain falling on the fallen log",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_coal": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.arrange.arrange_coal.jpg",
+        "method": "drawn"
+      },
+      "title": "A black coal layer deep in the rock",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_air": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.arrange.arrange_air.jpg",
+        "method": "drawn"
+      },
+      "title": "Small grey-blue gas balls floating in the sky",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_burn": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.arrange.arrange_burn.jpg",
+        "method": "drawn"
+      },
+      "title": "Glowing coal giving off grey-blue gas balls",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_leaves": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.arrange.arrange_leaves.jpg",
+        "method": "drawn"
+      },
+      "title": "Green leaves drawing in grey-blue gas balls",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_buried": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.arrange.arrange_buried.jpg",
+        "method": "drawn"
+      },
+      "title": "Fallen trees sinking into dark swamp mud",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.arrange_wood": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.arrange.arrange_wood.jpg",
+        "method": "drawn"
+      },
+      "title": "A tree trunk with grey-blue balls inside the wood",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Sky, a forest and rock, with six empty spaces",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "A single leafy tree on a grassy hill",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1.q1_wood": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q1.q1_wood.jpg",
+        "method": "drawn"
+      },
+      "title": "The tree with its trunk and roots lit up",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1.q1_sun": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q1.q1_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "Bright sunbeams falling on the tree",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1.q1_rain": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q1.q1_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Raindrops resting on the tree's leaves",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q1.q1_shade": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q1.q1_shade.jpg",
+        "method": "drawn"
+      },
+      "title": "A dark patch of shade under the tree",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A shallow sea with an empty muddy floor",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_seagrass": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q2.q2_seagrass.jpg",
+        "method": "drawn"
+      },
+      "title": "Long, thin green blades growing from muddy sand",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_coral": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q2.q2_coral.jpg",
+        "method": "drawn"
+      },
+      "title": "Orange and purple coral on a rock",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_kelp": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q2.q2_kelp.jpg",
+        "method": "drawn"
+      },
+      "title": "Tall brown kelp rising from a rock",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q2.q2_sand": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q2.q2_sand.jpg",
+        "method": "drawn"
+      },
+      "title": "A rippled heap of pale sand underwater",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q3.q3_mix": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q3.q3_mix.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey-blue gas balls dipping into the sea surface",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_plankton": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q3.q3_plankton.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny green plankton in sunlit water",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_sink": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q3.q3_sink.jpg",
+        "method": "drawn"
+      },
+      "title": "Pale brown specks drifting down through dark water",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q3.q3_seabed": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q3.q3_seabed.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark seabed mud covered in a thin brown layer",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Morro_Strand_State_Beach_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Morro_Strand_State_Beach_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Morro Strand State Beach (1)",
+      "author": "Mike Baird from Morro Bay, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.074,
+        "width": 0.54,
+        "height": 0.6075
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (Mike Baird from Morro Bay, USA): bờ biển hoang Morro Strand: cồn cát có cỏ, đầm cỏ, biển, trời và núi đá Morro; cắt 4:3 phần trái, bỏ dòng chữ ký tên ở đáy ảnh, vệt đỏ ở mép trên và mấy chấm người rất xa trên bãi."
+    },
+    "q4.q4_bog": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "f64d5271-31b8-4315-991d-15e8dc8ab265",
+      "source_url": "https://www.flickr.com/photos/8473570@N02/5051694245",
+      "file_url": "https://live.staticflickr.com/4130/5051694245_ef217c3764_b.jpg",
+      "title": "Lahemaa peat bog",
+      "author": "frans16611",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.533,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): Openverse/Flickr CC BY 2.0 (frans16611): đầm lầy than bùn Lahemaa (Estonia), rêu xanh nâu đỏ quanh vũng nước sẫm, cây thông thưa; cắt 4:5 cho cửa sổ tròn. Không người, không lối gỗ. Nguồn 1024x683."
+    },
+    "q4.q4_seabed": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Psychropotes_semperiana.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Psychropotes_semperiana.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Psychropotes semperiana",
+      "author": "Ifremer - Nautile/Nodinaut",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.523,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 4.0 (Ifremer - Nautile/Nodinaut): Ifremer, tàu lặn Nautile: hải sâm Psychropotes trên đáy biển sâu có trầm tích và các cục khoáng; cắt khung 4:5 cho cửa sổ tròn. Không thấy thiết bị, không chữ. Đáy là trầm tích lẫn cục khoáng, không hẳn là bùn mịn: đề xuất sửa alt ở Thảo luận."
+    },
+    "q4.q4_dune": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_Dune_Ripples_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sand_Dune_Ripples_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand Dune Ripples (Unsplash)",
+      "author": "Todd Vogel slipacre",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.3,
+        "top": 0,
+        "width": 0.533,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC0 1.0 (Todd Vogel slipacre): cồn cát trơ trụi có gợn gió dưới trời xanh; cắt 4:5. Không dấu chân, không người."
+    },
+    "q4.q4_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NRCSIA99344_-_Iowa_(3381)(NRCS_Photo_Gallery).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/NRCSIA99344_-_Iowa_%283381%29%28NRCS_Photo_Gallery%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "NRCSIA99344 - Iowa (3381)(NRCS Photo Gallery)",
+      "author": "Photo by Lynn Betts, USDA Natural Resources Conservation Service.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:NRCSIA99344_-_Iowa_(3381)(NRCS_Photo_Gallery).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.893
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, Public domain (Photo by Lynn Betts, USDA Natural Resources Conservation Service.): USDA NRCS: mặt cắt lớp đất đen dày ở Iowa, cây xanh trên cùng; cắt 4:5. Không người, không xẻng, không thước. Cây trên cùng là cây lúa non (họ cỏ), không phải thảm cỏ: đề xuất sửa alt ở Thảo luận."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A wet bog beside a dry, cracked, drained bog",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_air": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q5.q5_air.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey-blue gas balls rising from cracked dry peat",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_locked": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q5.q5_locked.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey-blue balls lying still inside the dry peat",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_coal": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q5.q5_coal.jpg",
+        "method": "drawn"
+      },
+      "title": "A shiny black patch in the dry peat",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q5.q5_water": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.q5.q5_water.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin stream of water flowing out along the ditch",
+      "note": "SK-110 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Penn_Lann_-_headland_with_tree_(48586922821).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Penn_Lann_-_headland_with_tree_%2848586922821%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Penn Lann - headland with tree (48586922821)",
+      "author": "Mike Finn from Worcester, United Kingdom",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.082,
+        "top": 0,
+        "width": 0.7026,
+        "height": 0.79
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC BY 2.0 (Mike Finn from Worcester, United Kingdom): Penn Lann: một cây thông tán rộng trên mỏm đá cao, biển rộng bên dưới; cắt 4:3, bỏ phần đáy ảnh có người trên bãi."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Air, a tree, a rabbit, rotting leaves and coal below",
+      "note": "SK-110 (designer 2, 06/12 lượt 9): giấy cắt style E, cùng cảnh đoạn bốn vẽ lại khung 5:2 cho câu hỏi mở; mã design/illustrations/trai-dat-dang-nong-len/bai8.mjs (kit chung kit58.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/. Thay same_as learn.read.read_p4 vì lệch khung (3:2 vs 5:2)."
+    },
+    "vocab.carbon_sink": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.seagrass": {
+      "same_as": "learn.read.read_p3"
+    },
+    "vocab.release": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.restore": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.peat_moss": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blushing_Peat_Moss_iNaturalist.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Blushing_Peat_Moss_iNaturalist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Blushing Peat Moss iNaturalist",
+      "author": "iNaturalist user (no rights reserved)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-110 (designer 2, 05/12 lượt 9): đã mở trang gốc, CC0 1.0 (no rights reserved): iNaturalist CC0: thảm rêu than bùn Sphagnum đỏ hồng xen xanh, thấy rõ ngọn rêu hình sao; cắt vuông."
+    },
+    "w1.w1_more": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.w1.w1_more.jpg",
+        "method": "drawn"
+      },
+      "title": "A clear box with three grey balls",
+      "note": "SK-110 (designer, 06/12, lượt 10): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai78w.mjs (kit chung kit58.mjs, kit14.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "w1.w1_less": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.w1.w1_less.jpg",
+        "method": "drawn"
+      },
+      "title": "A clear box with one grey ball",
+      "note": "SK-110 (designer, 06/12, lượt 10): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai78w.mjs (kit chung kit58.mjs, kit14.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "w1.w1_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.w1.w1_same.jpg",
+        "method": "drawn"
+      },
+      "title": "A clear box with two grey balls",
+      "note": "SK-110 (designer, 06/12, lượt 10): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai78w.mjs (kit chung kit58.mjs, kit14.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    },
+    "w1.w1_gone": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/rung-va-bien-giu-carbon.w1.w1_gone.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty clear box",
+      "note": "SK-110 (designer, 06/12, lượt 10): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai78w.mjs (kit chung kit58.mjs, kit14.mjs), SVG trong design/illustrations/trai-dat-dang-nong-len/svg/."
+    }
+  }
+}

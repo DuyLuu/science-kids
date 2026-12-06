@@ -97,10 +97,11 @@ import Testing
         #expect(opened.library.topic(id: scientist1.id)?.lessons.count == 8, "Scientist #1: 8 lessons (SK-102)")
         let plants = try #require(opened.manifest.topics.first { $0.slug == "cay-song-the-nao" }, "SK-095 topic in the pack")
         #expect(opened.library.topic(id: plants.id)?.lessons.count == 9, "Discoverer #11: 9 lessons (SK-095)")
-        // SK-109 (lượt 9, 05/12) pack `a4640f32a8dd`: 33 topics, 231 lessons with Scientist #6
-        // (a floor, the pack grows); was 32 / 225 (SK-108 `cc7854f05ce4`), 31 / 218 (SK-107).
-        #expect(opened.manifest.topics.count >= 33, "at least 33 topics in the pack")
-        #expect(decoded >= 231, "at least 231 lessons decoded")
+        // SK-110 (lượt 10, 06/12) pack `8c007520b447`: 34 topics, 239 lessons with Scientist #9
+        // (a floor, the pack grows); was 33 / 231 (SK-109, lượt 9 pack `7880853e65ce`), 32 / 225
+        // (SK-108 `cc7854f05ce4`), 31 / 218 (SK-107).
+        #expect(opened.manifest.topics.count >= 34, "at least 34 topics in the pack")
+        #expect(decoded >= 239, "at least 239 lessons decoded")
         let scientist2 = try #require(opened.manifest.topics.first { $0.slug == "cac-vi-sao-va-vu-tru" }, "SK-103 topic in the pack")
         #expect(opened.library.topic(id: scientist2.id)?.lessons.count == 8, "Scientist #2: 8 lessons (SK-103)")
         let light = try #require(opened.manifest.topics.first { $0.slug == "anh-sang-bong-va-cau-vong" }, "SK-096 topic in the pack")
@@ -121,6 +122,37 @@ import Testing
         #expect(opened.library.topic(id: scientist7.id)?.lessons.count == 7, "Scientist #5: 7 lessons (SK-108)")
         let scientist8 = try #require(opened.manifest.topics.first { $0.slug == "di-truyen-va-thich-nghi" }, "SK-109 topic in the pack")
         #expect(opened.library.topic(id: scientist8.id)?.lessons.count == 6, "Scientist #6: 6 lessons (SK-109)")
+        let scientist9 = try #require(opened.manifest.topics.first { $0.slug == "trai-dat-dang-nong-len" }, "SK-110 topic in the pack")
+        #expect(opened.library.topic(id: scientist9.id)?.lessons.count == 8, "Scientist #9: 8 lessons (SK-110)")
+    }
+
+    /// SK-117 (lượt 10, 06/12, pack `8c007520b447`): every Discoverer lesson that is shown (topic and
+    /// lesson not archived or sensitive) plays the new Chơi (`sort_into_groups` or `arrange_board`);
+    /// none is left on the old `build_tray`. 97 lessons at least (a floor, the pack grows).
+    @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackDiscovererHasNoBuildTray() async throws {
+        let root = try #require(TestPack.builtPack)
+        let opened = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.4.0")
+        var shown = 0
+        var trays: [String] = []
+        var playTypes: [String: Int] = [:]
+        for entry in opened.manifest.topics {
+            let data = try Data(contentsOf: root.appendingPathComponent(entry.path))
+            let object = try #require(try JSONSerialization.jsonObject(with: data) as? [String: Any], "\(entry.path)")
+            let topicObject = object["topic"] as? [String: Any] ?? [:]
+            guard topicObject["age_group"] as? String == "discoverer" else { continue }
+            if topicObject["archived"] as? Bool == true || topicObject["sensitive"] as? Bool == true { continue }
+            for raw in object["lessons"] as? [[String: Any]] ?? [] {
+                if raw["archived"] as? Bool == true || raw["sensitive"] as? Bool == true { continue }
+                shown += 1
+                let play = raw["play"] as? [String: Any] ?? [:]
+                let type = play["type"] as? String ?? "none"
+                playTypes[type, default: 0] += 1
+                if type == "build_tray" || type == "none" { trays.append("\(entry.slug)/\(raw["slug"] as? String ?? "?"): \(type)") }
+            }
+        }
+        #expect(shown >= 97, "at least 97 Discoverer lessons shown, found \(shown) \(playTypes)")
+        #expect(trays.isEmpty, "Discoverer lessons without the new Chơi:\n\(trays.joined(separator: "\n"))")
+        #expect(Set(playTypes.keys).isSubset(of: ["sort_into_groups", "arrange_board"]), "\(playTypes)")
     }
 
     static func expectOpens(_ root: URL, _ sample: Sample) async throws {

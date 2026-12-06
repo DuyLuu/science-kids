@@ -1,0 +1,500 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A block of ice in the sea, mostly underwater",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "A sloping coast with icy land beside the sea",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w2.w2_dropped": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.w2.w2_dropped.jpg",
+        "method": "drawn"
+      },
+      "title": "The same coast with the sea much lower",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w2.w2_rose": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.w2.w2_rose.jpg",
+        "method": "drawn"
+      },
+      "title": "The same coast with the sea higher up",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w2.w2_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.w2.w2_same.jpg",
+        "method": "drawn"
+      },
+      "title": "The same coast with the sea at its usual level",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w2.w2_dry": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.w2.w2_dry.jpg",
+        "method": "drawn"
+      },
+      "title": "The same coast with a dry, cracked seabed",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick ice sheet on land, thin sea ice offshore",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Greenlandic_melt_water_stream_(7638364560).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Greenlandic_melt_water_stream_%287638364560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Greenlandic melt water stream (7638364560)",
+      "author": "NASA ICE",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Greenlandic_melt_water_stream_(7638364560).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.002,
+        "width": 1.0,
+        "height": 0.995
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Floating ice in a cup, then melted, same water line",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Flat fields and a low island, just above the sea",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mangrove_roots_in_the_Laguna_de_La_Restinga.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Mangrove_roots_in_the_Laguna_de_La_Restinga.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mangrove roots in the Laguna de La Restinga",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.007,
+        "width": 1.0,
+        "height": 0.986
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung."
+    },
+    "learn.read.read_think_rises": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.learn.read.read_think_rises.jpg",
+        "method": "drawn"
+      },
+      "title": "A low shore with the sea much higher",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "The same shore with the sea at its usual level",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_drops": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.learn.read.read_think_drops.jpg",
+        "method": "drawn"
+      },
+      "title": "The same shore with the sea much lower",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_sea_ice": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.arrange.arrange_sea_ice.jpg",
+        "method": "drawn"
+      },
+      "title": "Thin, flat pieces of ice floating on the sea",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_glaciers": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.arrange.arrange_glaciers.jpg",
+        "method": "drawn"
+      },
+      "title": "A narrow glacier between rocky mountain slopes",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_greenland": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.arrange.arrange_greenland.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick ice sheet over wide land, reaching the sea",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_antarctic": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.arrange.arrange_antarctic.jpg",
+        "method": "drawn"
+      },
+      "title": "A vast ice sheet stretching to the horizon",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "experiment.exp.exp_pred_above": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.experiment.exp.exp_pred_above.jpg",
+        "method": "drawn"
+      },
+      "title": "The water line above the tape",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "experiment.exp.exp_pred_at": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.experiment.exp.exp_pred_at.jpg",
+        "method": "drawn"
+      },
+      "title": "The water line right at the tape",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "experiment.exp.exp_pred_below": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.experiment.exp.exp_pred_below.jpg",
+        "method": "drawn"
+      },
+      "title": "The water line below the tape",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "experiment.exp.exp_s1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.experiment.exp.exp_s1.jpg",
+        "method": "drawn"
+      },
+      "title": "Three ice cubes in an empty plastic cup",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "experiment.exp.exp_s2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.experiment.exp.exp_s2.jpg",
+        "method": "drawn"
+      },
+      "title": "Ice cubes floating in a cup of water",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "experiment.exp.exp_s3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.experiment.exp.exp_s3.jpg",
+        "method": "drawn"
+      },
+      "title": "A strip of tape at the water line",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "experiment.exp.exp_s4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.experiment.exp.exp_s4.jpg",
+        "method": "drawn"
+      },
+      "title": "Smaller ice cubes still floating, beside a timer",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "experiment.exp.exp_s5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.experiment.exp.exp_s5.jpg",
+        "method": "drawn"
+      },
+      "title": "The cup seen from the side at eye level",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "experiment.exp.exp_obs_above": {
+      "same_as": "experiment.exp.exp_pred_above"
+    },
+    "experiment.exp.exp_obs_at": {
+      "same_as": "experiment.exp.exp_pred_at"
+    },
+    "experiment.exp.exp_obs_below": {
+      "same_as": "experiment.exp.exp_pred_below"
+    },
+    "q1": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Welcome_to_Reyðarfjörður_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Welcome_to_Rey%C3%B0arfj%C3%B6r%C3%B0ur_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Welcome to Reyðarfjörður (Unsplash)",
+      "author": "Genevieve Perron-Migneron gen035",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.317,
+        "top": 0.225,
+        "width": 0.667,
+        "height": 0.75
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung. Cắt bỏ ngôi nhà ở mép trái."
+    },
+    "q2.q2_glacier": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sofia_Massif_and_Sofia_Glacier,_Karachay-Cherkessia,_Caucasus_Mountains.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sofia_Massif_and_Sofia_Glacier%2C_Karachay-Cherkessia%2C_Caucasus_Mountains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sofia Massif and Sofia Glacier, Karachay-Cherkessia, Caucasus Mountains",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.195,
+        "top": 0.0,
+        "width": 0.45,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
+    },
+    "q2.q2_iceberg": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Danmark_O,_Fohn_Fjord,_Renodde.70°N_26°W_(76566707).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Danmark_O%2C_Fohn_Fjord%2C_Renodde.70%C2%B0N_26%C2%B0W_%2876566707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Danmark O, Fohn Fjord, Renodde.70°N 26°W (76566707)",
+      "author": "Rita Willaert from 9890 Gavere, Belgium",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.284,
+        "top": 0.0,
+        "width": 0.532,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "q2.q2_pond": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oberauroff,_fish_pond_frozen_with_reflections.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Oberauroff%2C_fish_pond_frozen_with_reflections.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oberauroff, fish pond frozen with reflections",
+      "author": "Gerda Arendt",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung."
+    },
+    "q2.q2_frost": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baden-Baden-Herbstblatt_mit_Raureif-02-2016-gje.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Baden-Baden-Herbstblatt_mit_Raureif-02-2016-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Baden-Baden-Herbstblatt mit Raureif-02-2016-gje",
+      "author": "Gerd Eichmann",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.133,
+        "top": 0.0,
+        "width": 0.533,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q3.q3_low_lying": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q3.q3_low_lying.jpg",
+        "method": "drawn"
+      },
+      "title": "Flat green land just above the sea",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_hilly": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q3.q3_hilly.jpg",
+        "method": "drawn"
+      },
+      "title": "Tall green hills by the sea",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_rocky": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q3.q3_rocky.jpg",
+        "method": "drawn"
+      },
+      "title": "A shore of jagged grey rocks",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_frozen": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q3.q3_frozen.jpg",
+        "method": "drawn"
+      },
+      "title": "A white, frozen shore by the sea",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "Waves rolling in towards a low, empty shore",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_mangrove": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q4.q4_mangrove.jpg",
+        "method": "drawn"
+      },
+      "title": "Mangrove roots with small waves breaking in front",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_marsh": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q4.q4_marsh.jpg",
+        "method": "drawn"
+      },
+      "title": "Low marsh grass with winding creeks",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_reef": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q4.q4_reef.jpg",
+        "method": "drawn"
+      },
+      "title": "Waves breaking on a reef, calm water behind it",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_cleared": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q4.q4_cleared.jpg",
+        "method": "drawn"
+      },
+      "title": "A bare muddy shore with a few stumps",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A rocky shore with the sea a little higher",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_warm": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q5.q5_warm.jpg",
+        "method": "drawn"
+      },
+      "title": "Two cups: the warm one's water sits a little higher",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_seaice": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q5.q5_seaice.jpg",
+        "method": "drawn"
+      },
+      "title": "Thin pieces of sea ice getting smaller",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_fish": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q5.q5_fish.jpg",
+        "method": "drawn"
+      },
+      "title": "A big school of silver fish",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_waves": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.q5.q5_waves.jpg",
+        "method": "drawn"
+      },
+      "title": "Big waves with white tops",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antarctic_mountains,_pack_ice_and_ice_floes.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Antarctic_mountains%2C_pack_ice_and_ice_floes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Antarctic mountains, pack ice and ice floes",
+      "author": "Jason Auch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.056,
+        "top": 0.0,
+        "width": 0.889,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "Ice melting at sea, and ice melting on a rock",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai3.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "vocab.sea_ice": {
+      "same_as": "q6"
+    },
+    "vocab.meltwater": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.low_lying": {
+      "same_as": "learn.read.read_p4"
+    },
+    "vocab.salt_marsh": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cedar_Creek_Salt_Marsh_Detail_(50927386348).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Cedar_Creek_Salt_Marsh_Detail_%2850927386348%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cedar Creek Salt Marsh Detail (50927386348)",
+      "author": "James Loesch from Trenton, New Jersey, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.749,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "reward.sundarbans": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sundarban_Mudflats_during_low_tide,_Sundarban_Tiger_Reserve,_West_Bengal,_India_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Sundarban_Mudflats_during_low_tide%2C_Sundarban_Tiger_Reserve%2C_West_Bengal%2C_India_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sundarban Mudflats during low tide, Sundarban Tiger Reserve, West Bengal, India 02",
+      "author": "Kingshuk Mondal",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.167,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
+    }
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "images": {
+    "w1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.w1.jpg",
+        "method": "drawn"
+      },
+      "title": "A swamp with four mud layers below it",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w1.w1_bottom": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.w1.w1_bottom.jpg",
+        "method": "drawn"
+      },
+      "title": "Swamp mud layers with the bottom one lit up",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w1.w1_top": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.w1.w1_top.jpg",
+        "method": "drawn"
+      },
+      "title": "Swamp mud layers with the top one lit up",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w1.w1_middle": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.w1.w1_middle.jpg",
+        "method": "drawn"
+      },
+      "title": "Swamp mud layers with a middle one lit up",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w1.w1_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.w1.w1_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Swamp mud layers, all lit up the same",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunlight_Through_Leaves.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Sunlight_Through_Leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunlight Through Leaves",
+      "author": "Hana Kirana",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.056,
+        "top": 0.0,
+        "width": 0.889,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "learn.read.read_p1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bituminous_Coal.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Bituminous_Coal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bituminous Coal",
+      "author": "Amcyrus2012",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "An ancient swamp forest, with peat and coal below",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny sea life sinking, with oil deep in rock",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Glowing coal giving off grey smoke",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin coal layer deep underground, and sun, wind, stream",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_dinosaurs": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.learn.read.read_think_dinosaurs.jpg",
+        "method": "drawn"
+      },
+      "title": "A long-necked dinosaur walking on land",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_plankton": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.learn.read.read_think_plankton.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny living specks drifting in the sea",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_trees": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.learn.read.read_think_trees.jpg",
+        "method": "drawn"
+      },
+      "title": "Three giant trees in a forest",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_plants": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.arrange.arrange_plants.jpg",
+        "method": "drawn"
+      },
+      "title": "Fresh green fern leaves on mud",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_peat": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.arrange.arrange_peat.jpg",
+        "method": "drawn"
+      },
+      "title": "A spongy brown block full of plant bits",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_brown": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.arrange.arrange_brown.jpg",
+        "method": "drawn"
+      },
+      "title": "A crumbly dark brown lump with faint wood lines",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_black": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.arrange.arrange_black.jpg",
+        "method": "drawn"
+      },
+      "title": "A dull black lump with thin layers",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_shiny": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.arrange.arrange_shiny.jpg",
+        "method": "drawn"
+      },
+      "title": "A glassy, shiny black lump",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sandstone-coal-tonsteins_(Ericson_Sandstone_over_Rock_Springs_Formation,_Upper_Cretaceous;_hairpin_curve_roadcut_along_Superior_Cutoff_Road,_east_of_Superior,_Wyoming,_USA)_13_(48961366151).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Sandstone-coal-tonsteins_%28Ericson_Sandstone_over_Rock_Springs_Formation%2C_Upper_Cretaceous%3B_hairpin_curve_roadcut_along_Superior_Cutoff_Road%2C_east_of_Superior%2C_Wyoming%2C_USA%29_13_%2848961366151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sandstone-coal-tonsteins (Ericson Sandstone over Rock Springs Formation, Upper Cretaceous; hairpin curve roadcut along Superior Cutoff Road, east of Superior, Wyoming, USA) 13 (48961366151)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.157,
+        "top": 0.0,
+        "width": 0.686,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A cold, mossy bog with a thick brown layer",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2.q2_peat": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q2.q2_peat.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown block with moss on top",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2.q2_sand": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q2.q2_sand.jpg",
+        "method": "drawn"
+      },
+      "title": "A small pile of yellow sand",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2.q2_clay": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q2.q2_clay.jpg",
+        "method": "drawn"
+      },
+      "title": "A smooth lump of grey clay",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2.q2_ash": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q2.q2_ash.jpg",
+        "method": "drawn"
+      },
+      "title": "A small pile of cold grey ash",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "A calm, sunny sea long ago",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_live": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q3.q3_live.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny plankton near the sunny sea surface",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_sink": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q3.q3_sink.jpg",
+        "method": "drawn"
+      },
+      "title": "Specks falling onto the seabed",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_bury": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q3.q3_bury.jpg",
+        "method": "drawn"
+      },
+      "title": "Mud layers covering the seabed specks",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_squeeze": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q3.q3_squeeze.jpg",
+        "method": "drawn"
+      },
+      "title": "A deep layer glowing warm under thick rock",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3.q3_oil": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q3.q3_oil.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark oil and pale gas pockets in rock",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4": {
+      "same_as": "learn.read.read_p4"
+    },
+    "q4.q4_heat": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q4.q4_heat.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing coal giving off warm waves",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_co2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q4.q4_co2.jpg",
+        "method": "drawn"
+      },
+      "title": "Clear bubbles of gas rising into the sky",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_oxygen": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q4.q4_oxygen.jpg",
+        "method": "drawn"
+      },
+      "title": "A green leaf giving off tiny bubbles",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_newfuel": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q4.q4_newfuel.jpg",
+        "method": "drawn"
+      },
+      "title": "A neat pile of fresh coal lumps",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A split lump of coal with a fern print",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_plants": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q5.q5_plants.jpg",
+        "method": "drawn"
+      },
+      "title": "Giant ferns growing in an ancient swamp",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_growing": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q5.q5_growing.jpg",
+        "method": "drawn"
+      },
+      "title": "A small fern sprouting from a lump of coal",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_drawn": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q5.q5_drawn.jpg",
+        "method": "drawn"
+      },
+      "title": "A coal lump with a drawn leaf, beside a pencil",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_bones": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q5.q5_bones.jpg",
+        "method": "drawn"
+      },
+      "title": "A big fossil dinosaur bone in rock",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q6": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "A big shiny drop of black oil on rock",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/nhien-lieu-hoa-thach.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin coal layer deep underground, and sun, wind, stream",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai1.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "vocab.fossil_fuel": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.peat": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peat_bog.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Peat_bog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Peat bog",
+      "author": "markjhandel",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung."
+    },
+    "vocab.carbon_dioxide": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soda_bubbles_macro.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Soda_bubbles_macro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soda bubbles macro",
+      "author": "en:User:Spiff",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soda_bubbles_macro.jpg",
+      "crop": {
+        "left": 0.056,
+        "top": 0.0,
+        "width": 0.889,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+    },
+    "vocab.non_renewable": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.scale_tree": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lepidodendron_bark,_Carboniferous_(Pennsylvanian),_Lackawanna_County,_Pennsylvania,_USA_-_Houston_Museum_of_Natural_Science_-_DSC01753.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Lepidodendron_bark%2C_Carboniferous_%28Pennsylvanian%29%2C_Lackawanna_County%2C_Pennsylvania%2C_USA_-_Houston_Museum_of_Natural_Science_-_DSC01753.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lepidodendron bark, Carboniferous (Pennsylvanian), Lackawanna County, Pennsylvania, USA - Houston Museum of Natural Science - DSC01753",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.28,
+        "top": 0.139,
+        "width": 0.6,
+        "height": 0.382
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung. Cắt sát vân vỏ, bỏ kẹp giá trưng bày ở mép trái."
+    }
+  }
+}

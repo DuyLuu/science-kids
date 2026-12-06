@@ -838,6 +838,17 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "di-truyen-va-thich-nghi/thuc-vat-thich-nghi": [2, 4, 5],
         "di-truyen-va-thich-nghi/mo-chim-tren-dao": [2, 4, 5],
         "di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot": [1, 3, 5],
+        // SK-110 (pack 8c007520b447, 06/12, lượt 10): Scientist #9 `trai-dat-dang-nong-len` 8/8
+        // move, read against `keyPointPictures` of reference-engine.mjs on every lesson of the pack
+        // (175 rows, the 167 before unchanged, SK-117 lô 4–5 included).
+        "trai-dat-dang-nong-len/nhien-lieu-hoa-thach": [2, 3, 4],
+        "trai-dat-dang-nong-len/khi-nha-kinh": [2, 3, 4],
+        "trai-dat-dang-nong-len/bang-tan-nuoc-bien-dang": [2, 3, 4],
+        "trai-dat-dang-nong-len/sinh-vat-khi-trai-dat-nong-len": [2, 3, 4],
+        "trai-dat-dang-nong-len/nang-luong-tu-anh-nang": [1, 2, 5],
+        "trai-dat-dang-nong-len/nang-luong-tu-gio": [1, 3, 5],
+        "trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc": [1, 2, 5],
+        "trai-dat-dang-nong-len/rung-va-bien-giu-carbon": [1, 2, 4],
     ]
 
     @Test func wordsAndStems() {

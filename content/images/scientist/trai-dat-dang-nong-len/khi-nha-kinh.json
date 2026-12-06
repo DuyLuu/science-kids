@@ -1,0 +1,421 @@
+{
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:French_Countryside_(215837655).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/French_Countryside_%28215837655%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "French Countryside",
+      "author": "Noel Demulier",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.056,
+        "top": 0.0,
+        "width": 0.889,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 3.0, cắt theo khung."
+    },
+    "w1.w1_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Plowed_field,_Ehrenbach.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Plowed_field%2C_Ehrenbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Plowed field, Ehrenbach",
+      "author": "Gerda Arendt",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.3,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung."
+    },
+    "w1.w1_snow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Himalayas,_Nepal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Himalayas%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Himalayas, Nepal",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.183,
+        "top": 0.0,
+        "width": 0.534,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
+    },
+    "w1.w1_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beach_on_the_island,_Tropical_cyclone,_Gili_Meno_Island,_Indonesia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Beach_on_the_island%2C_Tropical_cyclone%2C_Gili_Meno_Island%2C_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Beach on the island, Tropical cyclone, Gili Meno Island, Indonesia",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.63,
+        "top": 0.55,
+        "width": 0.24,
+        "height": 0.45
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung. Cắt phần dưới bên phải: bãi cát trắng và mép sóng, bỏ trời mây giông và một chấm nhỏ ngoài khơi."
+    },
+    "w1.w1_salt": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alvord_Desert_(22608689215).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Alvord_Desert_%2822608689215%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alvord Desert (22608689215)",
+      "author": "Bureau of Land Management Oregon and Washington",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Alvord_Desert_(22608689215).jpg",
+      "crop": {
+        "left": 0.233,
+        "top": 0.0,
+        "width": 0.535,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "A lump of coal, half of it glowing",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.learn.read.read_p1.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunny dirt path through a meadow at noon",
+      "note": "SK-110 (designer 1, 05/12): Commons không có ảnh đường đất giữa đồng cỏ không người, không xe, không biển; vẽ giấy cắt style E (bai2.mjs, khoá read_p1)."
+    },
+    "learn.read.read_p2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.learn.read.read_p2.jpg",
+        "method": "drawn"
+      },
+      "title": "Sunlight comes in; some heat bounces back from the sky",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p3": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.learn.read.read_p3.jpg",
+        "method": "drawn"
+      },
+      "title": "The same valley, frozen on one side, green on the other",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.learn.read.read_p4.jpg",
+        "method": "drawn"
+      },
+      "title": "Two air samples: one with two balls, one with three",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_p5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.learn.read.read_p5.jpg",
+        "method": "drawn"
+      },
+      "title": "A wobbly line that climbs from left to right",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_warmer": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.learn.read.read_think_warmer.jpg",
+        "method": "drawn"
+      },
+      "title": "The green valley with a warm orange glow",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_cooler": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.learn.read.read_think_cooler.jpg",
+        "method": "drawn"
+      },
+      "title": "The valley covered in frost, with a cold blue tint",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "learn.read.read_think_same": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.learn.read.read_think_same.jpg",
+        "method": "drawn"
+      },
+      "title": "The green valley looking just as usual",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_sun": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.arrange.arrange_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "Bands of sunlight shining down onto a meadow",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_ground": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.arrange.arrange_ground.jpg",
+        "method": "drawn"
+      },
+      "title": "The ground glowing warm orange",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_glow": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.arrange.arrange_glow.jpg",
+        "method": "drawn"
+      },
+      "title": "Wavy bands of heat rising from the ground",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_trap": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.arrange.arrange_trap.jpg",
+        "method": "drawn"
+      },
+      "title": "The sky layer sending some heat back down",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "arrange.arrange_warm": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.arrange.arrange_warm.jpg",
+        "method": "drawn"
+      },
+      "title": "At dusk, the air near the ground still glows warm",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "A meadow under a faint layer high in the sky",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1.q1_trap": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q1.q1_trap.jpg",
+        "method": "drawn"
+      },
+      "title": "Some rising heat bounces back down from the sky",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1.q1_make": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q1.q1_make.jpg",
+        "method": "drawn"
+      },
+      "title": "The sky layer glowing red like a heater",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1.q1_block": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q1.q1_block.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick dark layer stopping the sunlight",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q1.q1_rain": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q1.q1_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey clouds raining onto the meadow",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A blank sheet of paper and a pencil",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2.q2_line_graph": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q2.q2_line_graph.jpg",
+        "method": "drawn"
+      },
+      "title": "A simple graph with one wavy line",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2.q2_food_web": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q2.q2_food_web.jpg",
+        "method": "drawn"
+      },
+      "title": "Grass, a rabbit, a fox and a bird joined by strips",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2.q2_family_tree": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q2.q2_family_tree.jpg",
+        "method": "drawn"
+      },
+      "title": "A family tree of horse heads in circles",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q2.q2_climate_graph": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q2.q2_climate_graph.jpg",
+        "method": "drawn"
+      },
+      "title": "Two rows of orange and blue columns",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q3": {
+      "same_as": "learn.read.read_p5"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "One air sample with two grey balls",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_add": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q4.q4_add.jpg",
+        "method": "drawn"
+      },
+      "title": "More grey balls going into an air sample",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_forest": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q4.q4_forest.jpg",
+        "method": "drawn"
+      },
+      "title": "A hillside of young new trees",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_remove": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q4.q4_remove.jpg",
+        "method": "drawn"
+      },
+      "title": "A grey ball leaving an air sample",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q4.q4_sun": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q4.q4_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "Bright sun over sunflowers, beside a cold coal pile",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "Two lines, grey and orange, both rising",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_gas": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q5.q5_gas.jpg",
+        "method": "drawn"
+      },
+      "title": "A thicker sky layer sending more heat back",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_sun": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q5.q5_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A huge, very bright Sun",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_ozone": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q5.q5_ozone.jpg",
+        "method": "drawn"
+      },
+      "title": "A pale sky layer with a round hole",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q5.q5_volcano": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.q5.q5_volcano.jpg",
+        "method": "drawn"
+      },
+      "title": "Two volcanoes sending up grey ash",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Neckar_valley_near_Bad_Wimpfen.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/View_of_the_Neckar_valley_near_Bad_Wimpfen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "View of the Neckar valley near Bad Wimpfen",
+      "author": "Salwa Farwaneh Dameh",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.052,
+        "top": 0.38,
+        "width": 0.537,
+        "height": 0.62
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC0 1.0, cắt theo khung. Cắt nửa trái dưới: sông, bãi cỏ, rừng; bỏ làng ở mép trên và bên phải."
+    },
+    "open_response.open": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.open_response.open.jpg",
+        "method": "drawn"
+      },
+      "title": "No layer, a thin layer, and a thick layer",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "vocab.greenhouse_gas": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.trap": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.vocab.trap.jpg",
+        "method": "drawn"
+      },
+      "title": "A thick folded blanket on a chair",
+      "note": "SK-110 (designer 1, 05/12): Commons không có ảnh chăn len gấp trên ghế mà không người, không nhãn; vẽ giấy cắt style E (bai2.mjs, khoá vocab.trap)."
+    },
+    "vocab.global_warming": {
+      "own": {
+        "file": "content/images/own/trai-dat-dang-nong-len/khi-nha-kinh.vocab.global_warming.jpg",
+        "method": "drawn"
+      },
+      "title": "One snowy peak in three frames, snow shrinking",
+      "note": "SK-110 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/trai-dat-dang-nong-len/bai2.mjs (mảnh riêng ở kit14.mjs)."
+    },
+    "vocab.line_graph": {
+      "same_as": "learn.read.read_p5"
+    },
+    "reward.ice_core": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_EastGRIP_ice_core_freshly_cut_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/The_EastGRIP_ice_core_freshly_cut_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The EastGRIP ice core freshly cut 2",
+      "author": "Helle Astrid Kjær",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.117,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-110 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 4.0, cắt theo khung."
+    }
+  }
+}

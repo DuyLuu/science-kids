@@ -1,6 +1,6 @@
 # SK-107 · Scientist #8 *Đa dạng sự sống: phân loại sinh vật* (Variety of life, 8 bài)
 
-Trạng thái: in_progress · Ngày: 2026-12-04 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
+Trạng thái: done `2406be2` (05/12, lượt 9; gói `cc7854f05ce4`, `SK107ScientistTopic6UITests` 3/3) · Ngày: 2026-12-04 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
 Nguồn: `syllabus.md` mục 5 (Scientist #8, thứ tự học 6, Mức 4, mạch Thực vật & động vật); `content/scientist/da-dang-su-song/_topic.md` (khung SK-100, có 2 bài vi sinh vật Duy giữ 02/12, `cho-duy.md` mục 12); `content/syllabus.json` khoá `why-we-group-and-classify-living-things`; `content/TEMPLATE.md` Scientist; khuôn [SK-106](SK-106-scientist-vong-doi-va-sinh-san.md) (done `0ed178a`); chính sách hình; G1–G5.
 
 ## Mục tiêu
