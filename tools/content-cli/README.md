@@ -157,12 +157,19 @@ Lỗi in mỗi dòng `<file> <JSON pointer> <thông báo>`, ví dụ `…/01-thu
 | `--images <thư mục>` | Gốc các file chọn ảnh, mặc định `content/images` |
 | `--image-cache <thư mục>` | Cache ảnh của `images fetch`, mặc định `content/.images`. Build chỉ đọc |
 | `--require-assets` | Mọi `Image` phải có ảnh; thiếu thì lỗi (dùng khi bài đã chọn đủ ảnh) |
+| `--audio-format <caf\|m4a>` | `caf` (mặc định, SK-119): clip gói là Opus `.caf`; `m4a`: chép clip AAC của cache như cũ (dự phòng). Mục "Audio gói" |
+| `--opus-cache <thư mục>` | Cache Opus, mặc định `content/.audio-opus` (cạnh `--cache`) |
+| `--opus-jobs <n>` | Số `ffmpeg` chạy song song, 1–32, mặc định 6 |
+| `--image-format <webp\|jpeg>` | `webp` (mặc định, SK-120): ảnh gói là WebP theo vai trò; `jpeg`: giữ JPEG 1024 của SK-033 (dự phòng). Mục "Ảnh gói" |
+| `--webp-cache <thư mục>` | Cache WebP, mặc định `content/.images-webp` (cạnh `--image-cache`) |
+| `--webp-jobs <n>` | Số ảnh mã hoá song song, 1–16, mặc định 3 |
+| `--min-free-swap-gb <n>` | Tạm dừng mã hoá WebP khi swap trống < n GB (số >= 0), mặc định 0.5 |
 
 Exit `0` = xong, `1` = lỗi nội dung (chưa ghi gì), `2` = sai cách gọi hoặc `--out` không an toàn.
 
 **Chạy lại** với cùng input và cùng cache cho ra đúng từng byte, trừ `generated_at` của manifest. Clip chỉ chép từ cache, không sinh lại; sinh lại clip (`tts --force`, xoá cache) thì hash đổi vì `afconvert` ghi ngày giờ vào m4a, và gói đổi theo.
 
-Kiểm một gói độc lập với code build (dùng `shasum`, `stat`, `jq`, `grep`; ảnh thêm `sips` của macOS): sha256 và size, tên file = sha256, không còn `brief`, mọi `audio.*` và `image.asset` có file, số file = số hash audio + số hash ảnh; mỗi ảnh là JPEG, không EXIF/ICC, cạnh dài ≤ 1024, `width`/`height` đúng file; ảnh nguồn ngoài: `credit` đủ 6 trường, giấy phép hợp quy tắc, URL https; hình ghép và hình tự vẽ kiểm theo mục của chúng:
+Kiểm một gói độc lập với code build (dùng `shasum`, `stat`, `jq`, `grep`; ảnh thêm `sips` của macOS): sha256 và size, tên file = sha256, không còn `brief`, mọi `audio.*` và `image.asset` có file, số file = số hash audio + số hash ảnh; mỗi ảnh là WebP (magic RIFF…WEBP; JPEG khi `CHECK_PACK_IMAGE=jpg`), không EXIF/ICCP/XMP, cạnh dài ≤ trần của vai trò (800/640/512); mỗi audio là `.caf` Opus 960 frames/packet, `width`/`height` đúng file; ảnh nguồn ngoài: `credit` đủ 6 trường, giấy phép hợp quy tắc, URL https; hình ghép và hình tự vẽ kiểm theo mục của chúng:
 
 ```sh
 sh tools/content-cli/scripts/check-pack.sh content/.build/pack   # từ gốc repo
@@ -174,8 +181,8 @@ sh tools/content-cli/scripts/check-pack.sh content/.build/pack   # từ gốc re
 <out>/
 ├── catalog/v1/manifest.json                  danh mục: chủ đề, rules, asset
 ├── topics/<topic_id>/<version>/pack.json     một chủ đề: topic + mọi bài có trong input
-├── assets/<sha256>.m4a                       clip, tên là sha256 của bytes
-└── assets/<sha256>.jpg                       ảnh (SK-033), tên là sha256 của bytes
+├── assets/<sha256>.caf                       clip Opus (SK-119); `.m4a` khi build --audio-format m4a
+└── assets/<sha256>.webp                      ảnh (SK-120); `.jpg` khi build --image-format jpeg
 ```
 
 Mọi đường dẫn trong manifest tính từ gốc gói, dùng `/`. Gói này là bản app nhúng ở mốc 1 (SK-016) và cũng là bố cục sẽ tải về ở GĐ 1, nên ContentKit chỉ đổi nguồn đọc.
@@ -775,6 +782,34 @@ Cảnh báo, không chặn (SK-069 Quyết định 1). Một hàm chung (`src/im
 - **`images check <file chọn ảnh | thư mục>... [--cache <thư mục>] [--rules <file>]`**: phần cảnh báo cuối lượt của `images fetch` (lệch khung, `image_small`, `image_reused`) trên ảnh đã có trong cache. Dòng `image_small`/`image_reused` mở đầu bằng `<file .md>:<dòng>` (dòng của mục hình trong markdown, như `validate`). Dòng tổng cuối tách `image_reused` theo lý do: `image_reused 449 (places_in_lesson 257, option_and_card 93, twice_in_run 99)`. Không gọi mạng, không ghi gì; ảnh chưa fetch thì bỏ qua. Dùng để đếm cả `content/images` (SK-069 mục 8) hay so một bản chép cũ của `content/` (`--cache content/.images`). `--rules` (cả ở `images fetch`, SK-069 mục 10): file luật để đọc markdown và lấy `authoring.image_max_per_run`, mặc định `content/rules.json`.
 - **Crop nhỏ (mục 5):** khi `crop` làm cạnh dài sau cắt dưới 1000 px trên bản Commons đang tải (1280, hoặc 960 cho ảnh gốc 961–1280 px), `images fetch` hỏi Commons bản lớn hơn: 1920 hoặc 3840 px (cỡ chuẩn, có sẵn trong cache của Wikimedia), hay bản gốc khi cần hơn 3840 hoặc ảnh gốc nhỏ hơn cỡ chuẩn đủ dùng; rồi mới cắt. Thêm một lượt imageinfo qua cùng hàng đợi lịch sự (SK-056, SK-066). Ảnh đã có trong cache từ trước luật này (crop, cạnh dài < 1000, tải từ bản thu nhỏ Commons dưới 3840 px) **chỉ tải lại khi có `--larger`**: chạy từng chủ đề, vì 27/11 có 575 ảnh như vậy, tải hết một lượt dễ gặp HTTP 429. Không có `--larger` thì cuối lượt in số ảnh còn có thể tải bản lớn hơn.
 - StockSnap: không tải được bản lớn hơn `img-thumbs/960w` bằng máy (27/11: `cdn.stocksnap.io/img-thumbs/1280w|1920w|2880w/…` trả 404; `stocksnap.io/download-photo/<id>` trả 403 cho máy). Giữ bản 960 px; ảnh StockSnap mà crop nhỏ thì đổi ảnh khác.
+
+## Audio gói: cắt lặng + Opus `.caf` (SK-119)
+
+`build` (mặc định `--audio-format caf`) không chép clip AAC của `content/.audio` mà chuyển từng clip: m4a nguồn (chỉ đọc) -> `afconvert` ra WAV 16 bit mono -> cắt lặng -> `ffmpeg` (libopus, 16 kbps, `application voip`, mono) -> `assets/<sha256 của .caf>.caf`. Cần `ffmpeg` có libopus và muxer `caf` (thiếu thì lỗi sớm). Gói 1,54 GB -> 298 MB (49.379 clip).
+
+- **Cắt lặng:** giữ từ mẫu đầu tiên có `|s| > 300` trừ 50 ms đến mẫu cuối cùng như vậy cộng 150 ms, mờ dần tuyến tính 10 ms hai đầu. Clip toàn lặng giữ 200 ms.
+- **Một lần `ffmpeg`, hai đầu ra:** `.caf` cho iOS (đúng 960 frames/packet, mức CoreAudio chấp nhận; remux từ ogg ra 961–968 nên `AVAudioPlayer` không phát được, đó là lỗi bước 1) và `.ogg` cho Android sau này (nằm trong cache, không vào gói). `ffmpeg` chạy `+bitexact`, không metadata nên cùng input ra cùng byte.
+- **Cache** `content/.audio-opus/` (ngoài git): `caf/<khoá>.caf`, `ogg/<khoá>.ogg`, `index.json` (`format science-kids/opus-clip@1`). Khoá = sha256(canonical{format, sha256 byte m4a nguồn, tham số cắt/mã hoá, `OPUS_STEP_VERSION`}); đổi tham số hoặc tăng phiên bản bước thì clip sinh lại, không cần xoá tay. Build chỉ mã hoá clip chưa có trong `index.json` (hoặc thiếu file/sai số byte). Dọn cache cũ: xoá entry có `step_version` thấp hơn bản hiện tại cùng file `.caf`/`.ogg` của chúng, rồi ghi lại `index.json`.
+- `audio.<lang>` trong JSON bài vẫn là sha256 của m4a nguồn (từ `tts`); trong manifest, asset audio có `path` `assets/<sha256 caf>.caf`, `sha256`/`size` của file `.caf` và `duration_ms` (afinfo, > 0). App lấy `path` từ manifest, không tự ghép đuôi.
+- `check-pack.sh` kiểm: không còn `.m4a`, mọi audio là `.caf`, 960 frames/packet, `duration_ms > 0`. `CHECK_PACK_AUDIO=m4a` cho gói cũ (chỉ test).
+- Chưa đổi: clip `ui-voice` (mục dưới) vẫn là m4a, nhúng riêng trong app.
+
+## Ảnh gói: WebP theo vai trò (SK-120)
+
+`build` (mặc định `--image-format webp`) lấy JPEG 1024 của `images fetch` (`content/.images`, chỉ đọc), thu về cạnh dài theo vai trò ảnh đóng trong bài rồi mã hoá WebP lossy (sharp/libwebp, effort 4, Lanczos3, `fit: inside`, không phóng to, sRGB 8 bit, nền trắng, không alpha, không metadata): `assets/<sha256 của .webp>.webp`. `width`/`height`/`sha256`/`size` trong manifest theo file mới; credit, giấy phép, `changes` giữ nguyên.
+
+| Cạnh dài | Vai trò (đường JSON, `*` = chỉ số bất kỳ) |
+| --- | --- |
+| 800 | `/learn/*/groups/*/image`, `/learn/*/paragraphs/*/image`, `/experiment/steps/*/image`, `/open_response/image`, `/play/background_image`, ảnh bìa bài (`cover_image`), đường lạ |
+| 640 | `/quiz/*/image`, `/warmup/*/image`, ảnh lựa chọn (`/quiz/*/options/*`, `/warmup/*/options/*`, `/learn/*/stop_and_think/options/*`, `/experiment/predict/options/*`, `/experiment/observe/options/*`), `/play/items/*/image`, `/reward/collectible/image` |
+| 512 | `/vocab/*/image`, `/play/cards/*/image`, `/play/groups/*/image`, `/quiz/*/bank/*`, `/warmup/*/bank/*`, `/quiz/*/items/*`, `/quiz/*/cards/*`, `/quiz/*/chart/bars/*` |
+
+- Một ảnh dùng ở nhiều chỗ chỉ thành một file, cỡ = vai trò lớn nhất. Bảng nằm ở `ROLE_EDGES` trong `src/images-webp.ts`.
+- **Chất lượng (q):** ảnh thật và hình ghép q80 ở 800, q75 ở 640/512; hình tự vẽ (`own`, "drawn") q85.
+- **Cache** `content/.images-webp/` (ngoài git): `webp/<khoá>.webp` + `index.json`; khoá = sha256(canonical{format, sha256 JPEG nguồn, cạnh dài, q, tham số, phiên bản bước}). Chạy lại trúng cache thì không mã hoá lại.
+- `--webp-jobs <n>` (mặc định 3) số ảnh mã hoá song song; `--min-free-swap-gb <n>` (mặc định 0.5) tạm dừng khi swap trống thấp hơn n. Hạ xuống (vd `0.2`) khi swap "đã dùng" là trang cũ của app khác mà `memory_pressure` vẫn còn RAM trống.
+- **Ngân sách:** ảnh gói hiện 158,7 MB (5.659 ảnh, từ 392,6 MB JPEG). Mốc thiết kế là <= 160 MB. Vượt mốc thì hạ q của ảnh thật 640/512 xuống q70 (sửa `webpQuality` rồi build lại); **chưa có van tự động trong code**, đây là bước làm tay.
+- `--image-format jpeg` quay về JPEG 1024 của SK-033 (dự phòng). `check-pack.sh`: `CHECK_PACK_IMAGE_COUNT=<n>` bắt buộc đúng n ảnh (hiện `5659`), `CHECK_PACK_IMAGE=jpg` cho gói JPEG (chỉ test).
 
 ## ui-voice: chữ giao diện có giọng (SK-059)
 

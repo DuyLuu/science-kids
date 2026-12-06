@@ -162,7 +162,7 @@ tts: sinh clip cho mọi chuỗi Spoken (en hoặc vi) của các file topic/les
   --check-all          vi: tự kiểm mọi clip của lần chạy, kể cả clip đã có trong cache (kết quả lưu vào index.json)
 
 build: gói topic + bài (JSON đầu ra của tts, có audio.en, audio.vi) + clip trong cache + ảnh đã fetch thành thư mục
-     catalog/v1/manifest.json, topics/<topic_id>/<version>/pack.json, assets/<sha256>.caf (SK-119: Opus 16 kbps, cắt lặng), assets/<sha256>.jpg.
+     catalog/v1/manifest.json, topics/<topic_id>/<version>/pack.json, assets/<sha256>.caf (SK-119: Opus 16 kbps, cắt lặng), assets/<sha256>.webp (SK-120).
      Thay toàn bộ --out (chỉ khi --out trống hoặc là gói build trước đó).
   --out <thư mục>      nơi ghi gói, mặc định content/.build/pack
   --cache <thư mục>    cache clip, mặc định content/.audio (chỉ đọc)
