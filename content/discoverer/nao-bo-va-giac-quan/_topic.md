@@ -108,11 +108,11 @@ tier: 1
 
 ### 02-day-than-kinh-truyen-tin
 thinking_tool: sequence
-play: none
+play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 1
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Đích (SK-079): `arrange_board/row` chỗ cảm thấy → dây thần kinh → não, có mũi tên, không mắt trống (bậc 1); pilot loại (b), chưa có Chơi tới mốc 16/1.
+> SK-117 lô 5: `row` bốn ô, ô mốc đầu "Muỗi đậu trên tay", ba thẻ bé đặt: dây thần kinh → não → tay gãi ngứa (bậc 1), có mũi tên, không nhãn mũi tên. Lệch Bảng rà: con muỗi của bài thay "cốc nóng" (lý do ở bài 2).
 
 ### 03-giac-quan-gui-tin-ve-nao
 thinking_tool: cluster
@@ -212,7 +212,7 @@ capstone: true
    - Não, dây thần kinh, tuỷ sống, tim, dạ dày, bộ phận cơ thể người (tai, mắt, mũi, lưỡi, bàn tay, ngón chân) và người đang đội mũ: `[hình vẽ]` (hình tự vẽ). Lý do: ảnh thật của não, tim là ảnh mổ xẻ, không hợp trẻ; ảnh tai, mắt, mũi, lưỡi của người thật dễ lộ mặt; mô hình nhựa thường có số, nhãn chữ.
    - Ba bộ hình vẽ dùng chung, mỗi bộ cùng một nét, cùng nền kem trơn, cùng cỡ trong khung:
      - **Bộ khuôn người nhìn nghiêng** (gốc: bài một câu q1): một bạn nhỏ đứng nhìn nghiêng, chỉ là khuôn màu nâu nhạt, không vẽ nét mặt, không tóc chi tiết; bản tô sáng một vùng (đầu, ngực, bụng, dọc lưng) bằng màu vàng nghệ. Dùng ở bài một (q1), bài hai (q2, q5; `explore_nerves` và `q2_back` vẽ trên cùng khuôn), bài bốn (ba hình đội mũ ở câu q4 vẽ trên khuôn đầu và vai).
-     - **Bộ cơ quan** (gốc: bài một bộ não `q2_brain` và hộp sọ `q2`, bài hai dây thần kinh `q4_nerve`; trái tim, dạ dày dùng lại `tray_heart`, `tray_stomach` của bài `ho-hap/duong-di-cua-khong-khi`, rà chữ tester 10/11): kiểu tranh minh hoạ y học cho trẻ, màu dịu; không nhãn, không số, không máu; hình tim thật, không phải hình trái tim biểu tượng. Bộ não, hộp sọ, dây thần kinh vẽ cùng nét hai hình của *Hô hấp*. Dùng ở bài một (q2, q4, thẻ thưởng, từ `brain`, `skull`), bài hai (q4, món Chơi, từ `nerve`), bài ba (w1, q2, q3). Tuỷ sống trong xương sống (bài hai, `tray_spinal`) vẽ cùng nét.
+     - **Bộ cơ quan** (gốc: bài một bộ não `q2_brain` và hộp sọ `q2`, bài hai dây thần kinh `q4_nerve`; trái tim, dạ dày dùng lại `heart` của bài `ho-hap/tho-khi-chay-nhay` và `stomach` của bài `ho-hap/duong-di-cua-khong-khi`, rà chữ tester 10/11): kiểu tranh minh hoạ y học cho trẻ, màu dịu; không nhãn, không số, không máu; hình tim thật, không phải hình trái tim biểu tượng. Bộ não, hộp sọ, dây thần kinh vẽ cùng nét hai hình của *Hô hấp*. Dùng ở bài một (q2, q4, thẻ thưởng, từ `brain`, `skull`), bài hai (q4, món Chơi, từ `nerve`), bài ba (w1, q2, q3). Tuỷ sống trong xương sống (bài hai, `tray_spinal`) vẽ cùng nét.
      - **Bộ giác quan** (gốc: bài một mắt, tai; bài hai bàn tay, bàn chân, đầu ngón tay; bài ba lưỡi; mũi dùng lại `tray_nose` của bài `ho-hap/duong-di-cua-khong-khi`): vẽ cận, chỉ thấy đúng bộ phận đó (mắt: một con mắt mở và lông mày, không thấy cả khuôn mặt; lưỡi: lưỡi thè ra khỏi môi, không thấy mắt), cùng nét hình mũi của *Hô hấp*. Dùng ở cả bốn bài.
    - Kệ Chơi bài hai: sáu hình vẽ mới (da cánh tay có con muỗi, đầu ngón tay, dây điện còn nguyên vỏ, gân xanh ở cổ tay, tuỷ sống, điện thoại ống bơ) vẽ cùng nét hai bộ trên.
    - Trong một câu, mọi lựa chọn cùng một loại hình. **Một kệ `build_tray` dùng một loại hình cho cả kệ; nếu món bắt buộc chỉ vẽ được thì món bẫy cũng vẽ** (tester 10/11 chấp nhận cho kệ bài hai, đề xuất PM ghi vào TEMPLATE). Theo hình designer 10/11: kệ bài một, hai, bốn cả kệ là hình vẽ; kệ bài ba cả kệ là ảnh chụp (rút kinh nghiệm SK-033, kệ bài năm *Khủng long* có một hình vẽ duy nhất giữa các ảnh). *(SK-079, 29/11: bài một, ba, bốn đổi sang giỏ, không còn món bẫy. Kệ thẻ vẫn một loại hình: bài một sáu hình vẽ, bài ba và bài bốn sáu ảnh chụp. Kệ bài bốn thật ra là ảnh chụp từ SK-063. Ảnh giỏ: bài một hai hình vẽ và một ảnh chụp, bài ba ba hình vẽ bộ giác quan, bài bốn ba ảnh chụp. Bài hai còn khay cũ, chờ SK-080 `row`.)*
@@ -251,8 +251,8 @@ capstone: true
    | `nao-dieu-khien-co-the/explore_head`: đầu có bộ não trong hộp sọ | 1 | 4 (câu q3) |
    | `day-than-kinh-truyen-tin/q4_nerve`: hình vẽ một dây thần kinh | 2 | 3 (q2_nerves, q3_nerve) |
    | `day-than-kinh-truyen-tin/q5_hand`: hình vẽ bàn tay | 2 | 3 (`explore_five`, giỏ "Skin" từ SK-079) |
-   | `day-than-kinh-truyen-tin/tray_veins`: hình vẽ gân xanh ở cổ tay | 2 | 3 (câu w2, q2_veins, q3_veins) |
-   | `day-than-kinh-truyen-tin/tray_wire`: hình vẽ dây điện | 2 | 3 (q2_wires) |
+   | `giac-quan-gui-tin-ve-nao/w2`: hình vẽ gân xanh ở cổ tay (gốc chuyển từ `tray_veins` bài 2, SK-117 lô 5) | 3 | 3 (câu w2, q2_veins, q3_veins) |
+   | `giac-quan-gui-tin-ve-nao/q2_wires`: hình vẽ dây điện (gốc chuyển từ `tray_wire` bài 2, SK-117 lô 5) | 3 | 1 |
    | `giac-quan-gui-tin-ve-nao/q1_tongue`: hình vẽ lưỡi | 3 | 4 (w1_tongue) |
    | `giac-quan-gui-tin-ve-nao/tray_rain_roof`: mưa trên mái nhà | 3 | 4 (câu w1) |
    | `giac-quan-gui-tin-ve-nao/explore_send`: trống trường | 3 | 4 (câu q5) |
@@ -266,9 +266,9 @@ capstone: true
    | `vi-sao-ta-phai-tho/q1`: hình vẽ bạn nhỏ ngủ trong màn | 1 (`explore_always`, câu q3, giỏ "Without thinking" từ SK-079); 2 (câu w1); 4 (câu w3, `explore_dream`, từ `dream`) |
    | `tho-khi-chay-nhay/q3_hammock`: võng trống | 1 (câu q6); 4 (tray_nap, từ `nap`) |
    | `duong-di-cua-khong-khi/tray_nose`: hình vẽ mũi nghiêng | 1 (w1_nose); 3 (`explore_five`, từ `blocked_nose`, giỏ "Nose" từ SK-079); 4 (w1_nose) |
-   | `duong-di-cua-khong-khi/tray_heart`: hình vẽ trái tim | 1 (q2_heart, q4_heart); 2 (q4_heart); 3 (w1_heart) |
-   | `duong-di-cua-khong-khi/tray_stomach`: hình vẽ dạ dày | 1 (q2_stomach, q4_stomach); 2 (q4_stomach); 3 (w1_stomach) |
-   | ~~`giu-phoi-khoe/explore_dust`, `explore_mask`, `q1_hat`, `q1_raincoat`~~ | ~~1 (câu w3 và ba lựa chọn)~~ SK-063: câu w3 bài một nay dùng lại `vi-sao-ta-phai-tho/w1`, `tray_sparrow` (và `khung-long/khung-long-la-gi/w3_cat`, `khung-long/trai-dat-rat-lau-ve-truoc/tray_frog`) |
+   | `tho-khi-chay-nhay/heart`: hình vẽ trái tim | 1 (q2_heart, q4_heart); 2 (q4_heart); 3 (w1_heart) |
+   | `duong-di-cua-khong-khi/stomach`: hình vẽ dạ dày | 1 (q2_stomach, q4_stomach); 2 (q4_stomach); 3 (w1_stomach) |
+   | ~~`giu-phoi-khoe/explore_dust`, `explore_mask`, `q1_hat`, `q1_raincoat`~~ | ~~1 (câu w3 và ba lựa chọn)~~ SK-063: câu w3 bài một nay dùng lại `vi-sao-ta-phai-tho/w1`, `tray_sparrow` (và `khung-long/khung-long-la-gi/w3_cat`, `khung-long/trai-dat-rat-lau-ve-truoc/q3_frog`) |
    | `tho-khi-chay-nhay/q1`, `tray_book`, `tray_rope`, `q1_sleeping` | 2 (câu w2 và ba lựa chọn) |
    | ~~`vi-sao-ta-phai-tho/tray_egret` (SK-063)~~ | ~~4 mới (món `tray_egret_wings`)~~ SK-079: món bẫy đã bỏ, bài bốn không còn dùng ảnh này |
    **Bài bốn mới (SK-063).** Cột "Bài dùng lại" ghi "4" ở hai bảng trên là bài bốn cũ (lưu kho), trừ: `giac-quan-gui-tin-ve-nao/tray_rain_roof` (w1), `q1_tongue` (w1, q4), `nao-dieu-khien-co-the/w1_ear` (w1, q4), `vi-sao-ta-phai-tho/q1` (w3), `duong-di-cua-khong-khi/tray_nose` (w1): bài mới vẫn dùng. Bài mới dùng lại thêm:

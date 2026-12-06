@@ -149,7 +149,7 @@ image.alt.vi: Con mèo trên bậc thềm
 correct: true
 label.en: frog
 label.vi: con ếch
-image.brief: Dùng lại hình `tray_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
+image.brief: Dùng lại hình `q3_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
 image.alt.en: A frog on a lotus leaf
 image.alt.vi: Con ếch trên lá sen
 
@@ -439,7 +439,7 @@ explanation_wrong.vi: Hộp sọ bao quanh bộ não của em.
 #### bank q2_brain
 label.en: brain
 label.vi: bộ não
-image.brief: [hình vẽ] Bộ não người vẽ kiểu tranh minh hoạ y học cho trẻ, nhìn nghiêng, màu hồng xám dịu, thấy rõ các nếp gấp; không tô màu từng vùng, không có số, không có nhãn, không có chữ, không có máu; nền kem trơn; cùng nét, cùng cỡ với hình trái tim `tray_heart` và dạ dày `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`. Câu q4, từ `brain`, thẻ thưởng, bài hai và bài ba dùng lại hình này.
+image.brief: [hình vẽ] Bộ não người vẽ kiểu tranh minh hoạ y học cho trẻ, nhìn nghiêng, màu hồng xám dịu, thấy rõ các nếp gấp; không tô màu từng vùng, không có số, không có nhãn, không có chữ, không có máu; nền kem trơn; cùng nét, cùng cỡ với hình trái tim `heart` ở bài `ho-hap/tho-khi-chay-nhay` và dạ dày `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`. Câu q4, từ `brain`, thẻ thưởng, bài hai và bài ba dùng lại hình này.
 image.alt.en: A brain
 image.alt.vi: Bộ não
 
@@ -448,7 +448,7 @@ label.en: heart
 label.vi: trái tim
 feedback.en: Your ribs keep your heart safe, in your chest.
 feedback.vi: Tim nằm trong ngực, có xương sườn che chở.
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`
+image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`
 image.alt.en: A heart
 image.alt.vi: Trái tim
 
@@ -457,7 +457,7 @@ label.en: stomach
 label.vi: dạ dày
 feedback.en: Your stomach is in your tummy, far from your skull.
 feedback.vi: Dạ dày nằm trong bụng, xa hộp sọ.
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 
@@ -553,7 +553,7 @@ feedback.en: His heart pumps blood to his legs.
 feedback.vi: Tim bơm máu tới đôi chân của Nam.
 label.en: his heart
 label.vi: trái tim
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`
+image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`
 image.alt.en: A heart
 image.alt.vi: Trái tim
 
@@ -563,7 +563,7 @@ feedback.en: His stomach breaks down his breakfast.
 feedback.vi: Dạ dày lo tiêu hoá bữa sáng của Nam.
 label.en: his stomach
 label.vi: dạ dày
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 
@@ -735,9 +735,9 @@ image.alt.vi: Bộ não
 - **Ba bộ hình vẽ gốc ở bài này**, mỗi bộ cùng nét, cùng nền kem trơn, cùng cỡ trong khung:
   - bộ giác quan: `w1_eye`, `w1_ear` (mũi dùng lại `tray_nose` của *Hô hấp*; vẽ mắt, tai cùng nét hình mũi đó; bài hai thêm bàn tay, bàn chân, đầu ngón tay; bài ba thêm lưỡi);
   - bộ khuôn người nhìn nghiêng: hình câu q1 và ba bản tô vàng `q1_chest`, `q1_head`, `q1_tummy` (bài hai thêm bản tô lưng và bản có dây thần kinh; bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm* vẽ ba cách đội mũ trên khuôn đầu và vai). Designer vẽ một khuôn rồi tô, ra bốn file;
-  - bộ cơ quan: `q2_brain` và hộp sọ `q2` (rà chữ 10/11: hình vẽ, thay ảnh mô hình nhựa); trái tim, dạ dày dùng lại `tray_heart`, `tray_stomach` của *Hô hấp*, nên vẽ bộ não, hộp sọ cùng nét hai hình đó (bài hai thêm một dây thần kinh, cùng nét).
+  - bộ cơ quan: `q2_brain` và hộp sọ `q2` (rà chữ 10/11: hình vẽ, thay ảnh mô hình nhựa); trái tim, dạ dày dùng lại `heart` (*Thở khí chạy nhảy*), `stomach` (*Đường đi của không khí*) của *Hô hấp*, nên vẽ bộ não, hộp sọ cùng nét hai hình đó (bài hai thêm một dây thần kinh, cùng nét).
   - `explore_head` vẽ cùng khuôn đầu với bộ khuôn người, hộp sọ bên trong cùng nét hình `q2`.
-- **Dùng chung với *Hô hấp*** (rà chữ tester 10/11): `explore_always` (bạn ngủ trong màn) là `q1` của bài `ho-hap/vi-sao-ta-phai-tho`; `q6` (võng trống) là `q3_hammock` của bài `ho-hap/tho-khi-chay-nhay`; `w1_nose`, `q2_heart`, `q2_stomach`, `q4_heart`, `q4_stomach` là `tray_nose`, `tray_heart`, `tray_stomach` của bài `ho-hap/duong-di-cua-khong-khi`; câu w3 (SK-063, 22/11) dùng lại `w1`, `tray_sparrow` của bài `ho-hap/vi-sao-ta-phai-tho`, `tray_frog` của bài `khung-long/trai-dat-rat-lau-ve-truoc`, `w3_cat` của bài `khung-long/khung-long-la-gi` (trước dùng bốn hình của bài lưu kho `ho-hap/giu-phoi-khoe`).
+- **Dùng chung với *Hô hấp*** (rà chữ tester 10/11): `explore_always` (bạn ngủ trong màn) là `q1` của bài `ho-hap/vi-sao-ta-phai-tho`; `q6` (võng trống) là `q3_hammock` của bài `ho-hap/tho-khi-chay-nhay`; `w1_nose`, `q2_heart`, `q2_stomach`, `q4_heart`, `q4_stomach` là `tray_nose` và `stomach` của bài `ho-hap/duong-di-cua-khong-khi`, `heart` của bài `ho-hap/tho-khi-chay-nhay` (lô 4 SK-117 đổi khoá); câu w3 (SK-063, 22/11) dùng lại `w1`, `tray_sparrow` của bài `ho-hap/vi-sao-ta-phai-tho`, `q3_frog` của bài `khung-long/trai-dat-rat-lau-ve-truoc`, `w3_cat` của bài `khung-long/khung-long-la-gi` (trước dùng bốn hình của bài lưu kho `ho-hap/giu-phoi-khoe`).
 - **An toàn:** không có trẻ nhận ra mặt (ảnh chụp từ phía sau, chỉ thấy tay, chân; hình vẽ không vẽ nét mặt). Hình bộ não, hộp sọ, trái tim không có máu, không mổ xẻ; hốc mắt hộp sọ vẽ nhạt. Bạn nhỏ đạp xe đội mũ bảo hiểm đã cài quai.
 - **Các lựa chọn trong một câu cùng kiểu:** w1 ba hình vẽ giác quan; w3 ba ảnh con vật cả con (SK-063); q1 ba bản tô của cùng một khuôn; q2 ba hình vẽ cơ quan, hình câu hỏi cũng là hình vẽ; q3 bốn hình vẽ của kệ Chơi; q4 ba hình vẽ cơ quan; q5 ba ảnh đồ vật trên nền trơn. Kệ Chơi sáu hình vẽ (theo hình designer 10/11; SK-079 bỏ ba hình bẫy).
 - **Ảnh chụp (sáu, theo file chọn ảnh 10/11):** gà trống gáy (cận đầu), hoa nhài (Khởi động); đá bóng (Học, giỏ "Move"); gối, mũ vải (câu q5). SK-063: lựa chọn đúng của câu q5 đổi từ mũ bảo hiểm sang nửa quả dừa (`q5_coconut`, ảnh mới cần tìm).

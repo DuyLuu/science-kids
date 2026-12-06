@@ -364,7 +364,7 @@ feedback.en: Heat and pressure changed soapstone deep down.
 feedback.vi: Sức nóng và sức ép biến đổi đá xà phòng sâu dưới đất.
 label.en: soapstone
 label.vi: đá xà phòng
-image.brief: Dùng lại hình `tray_soapstone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): soapstone rock sample
+image.brief: Dùng lại hình `q4_soapstone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): soapstone rock sample
 image.alt.en: A grey-green rock
 image.alt.vi: Hòn đá màu xám xanh
 
@@ -691,7 +691,7 @@ image.alt.vi: Đá cẩm thạch trắng có vân xám
 - **Hình tự vẽ (ba, cộng hai bản ở mục "Hình vẽ mới cho câu w2"):** `q5_settle`, `q5_pile`, `q5_press`, cùng nét, cùng chỗ đáy biển, cùng khung với bộ "Mặt cắt lòng đất" (bài bảy).
 - **Hình ghép (một):** `explore_clues` (ba mẫu đá bài hai thành một hàng trên nền kem).
 - **Hình vẽ mới cho câu w2 (hai, tester SK-063 N2, 22/11):** `w2_lava`, `w2_ash`, hai bản mới của sơ đồ `explore_magma` *Núi lửa*, cùng khung, nét, màu với `q4_underground` (đáp án). Bản dung nham giữ rõ dòng dung nham bên ngoài; bản tro giữ rõ cột tro; cả hai làm nhạt túi mác-ma. Câu w2 nay toàn hình vẽ.
-- **Dùng lại từ bài khác:** *Núi lửa* `q1`, `explore_magma`, `q4_underground`, `explore_new_rock`, `explore_erupt`, `q1_rain`, `tray_dark_rock`; *Bên trong Trái Đất* `q5_hot`; bài một `explore_slow` (hình mới của bài một sau SK-063); bài hai `pumice`, `granite`, `tray_sandstone`, `tray_slate`; bài ba `explore_properties`, `chalk`, `marble`, `tray_soapstone`; bài tám `tray_sand`.
+- **Dùng lại từ bài khác:** *Núi lửa* `q1`, `explore_magma`, `q4_underground`, `explore_new_rock`, `explore_erupt`, `q1_rain`, `tray_dark_rock`; *Bên trong Trái Đất* `q5_hot`; bài một `explore_slow` (hình mới của bài một sau SK-063); bài hai `pumice`, `granite`, `tray_sandstone`, `tray_slate`; bài ba `explore_properties`, `chalk`, `marble`, `q4_soapstone`; bài tám `tray_sand`.
 - **Dùng lại trong bài:** `explore_clues` (hình câu q2, từ `form`); `explore_changed` (lựa chọn `q4_changed`, giỏ "Changed rock"); `q2_pressure` (từ `pressure`).
 - **Màn giỏ (SK-079):** ba ảnh giỏ là ba ảnh ô Học (`nui-lua/explore_new_rock`, `lam-quen-voi-da/explore_slow`, `explore_changed`), không trùng thẻ. SK-079 bỏ ba món bẫy dùng lại của bài một, bài hai (`tray_brick`, `tray_concrete`, `tray_rock_sugar`); mục gốc ở bài đó không đổi vì bài này chỉ dùng lại. Khung giỏ gần vuông: dải vân uốn cong và các lớp vách đá phải rõ ở cỡ 90 × 78.
 - **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):

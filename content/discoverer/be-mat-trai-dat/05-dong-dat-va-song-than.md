@@ -281,130 +281,101 @@ term_keys: earthquake, tsunami, plate, shake
 
 ## Chơi
 
-> SK-063: trò chơi mới, dạy ý tự nhiên thay cho ba bước an toàn cũ (G3). Bé xếp ba bước của một trận động đất dưới biển: mảng trượt, rung lắc, sóng thần. Đạt khi có đủ ba bước và không chọn thứ do gió hay mưa làm ra. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay ba ô Học đầu và nối ba ý chính thành một chuỗi nguyên nhân, kết quả:
-> - nhóm Mảng trượt: đá trượt sâu dưới đất, đáy biển trượt (ý một, hai);
-> - nhóm Rung lắc: nước trong cốc rung, đèn treo đung đưa (ý hai; ví dụ hai ô Động đất);
-> - nhóm Sóng thần: sóng lớn từ đáy biển, biển rút ra rất xa (ý ba; ví dụ ba ô Sóng thần);
-> - nhóm `limit` "Not from plates" · "Không do mảng trượt": sóng do gió thổi (bẫy của `tsunami_from_wind`, trông giống sóng thần), mưa to (bẫy "thiên tai nào cũng giống nhau").
-> Tám món cùng là hình vẽ (ba món dùng lại hình vẽ của bài, năm hình vẽ mới), cùng nét, để kiểu hình không báo đúng sai. Không có người trong món nào.
-> Vì sao là `build_tray`: ở phần Chơi, schema v1 và app hiện tại chỉ có block này. Lời nhắn không gọi tên vật chứa. Khối `tray` giữ `id`, lên `version` 2; mọi nhóm, món, lời nhắn là mới.
-> Khi thiếu nhiều bước, lời nhắc theo thứ tự các `#### group`: mảng trượt, rung lắc, sóng thần, cũng là thứ tự xảy ra.
+> SK-117 lô 4 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `6e4e5c30-…` thôi dùng) đổi sang **ráp hình lớn bậc 4**, `arrange_board` `row` (`causal_chain`), **capstone** của chủ đề: sáu ô, ô một là ô mốc "Plates move slowly", năm thẻ bé đặt, **không nhãn mũi tên**. Chuỗi: Mảng chuyển động chậm → Mảng trượt đột ngột → Động đất dưới biển → Sóng lớn bắt đầu → Sóng lớn lan qua biển → Sóng thần vào tới bờ.
+> Ráp ý của cả chủ đề: ba ô Học (ô Các mảng: chuyển động rất chậm, rồi có lúc trượt đột ngột; ô Động đất; ô Sóng thần: đáy biển chuyển động, cả khối nước bị đẩy lên) và bài 1, 2 (sóng đi qua đại dương). Bé thấy một chuỗi nguyên nhân dài từ chuyện chậm tới chuyện nhanh. Gỡ `last_not_capstone` và `curve_drop` 04 → 05.
+> **Lệch Bảng rà:** Bảng rà ghi ô mốc "Lớp trong nóng" và chuỗi mảng trượt → rung lắc → động đất dưới đáy biển → sóng lớn đi qua đại dương → sóng thần vào bờ. Bài này không dạy "lớp manti nóng đẩy các mảng" (bài 3 không nói manti chuyển động; bài 5 chỉ nói các mảng chuyển động rất chậm), nên ô mốc là "Mảng chuyển động chậm" (ô Học `explore_plates`, ví dụ ba). Bỏ bước "rung lắc" riêng (trùng bước động đất dưới biển), thêm hai bước nước đi ra (sóng bắt đầu, sóng lan) để đủ sáu ô mà vẫn một chuỗi nhân quả. Thẻ "tới bờ" là hình vẽ nhẹ, không người, không nhà, không đổ nát.
+> Kiểm trùng Quiz: không câu `order_sequence`; câu q3 hỏi "cái gì gây ra sóng thần" (một đáp án), câu q4 `fill_blank_bank`. Không trùng thứ tự.
+> Bỏ khay cũ: đèn treo đung đưa (`tray_lamp`) và bãi biển nước rút xa (`tray_drawback`) thôi dùng (không bài nào khác trỏ tới; ý nước rút "có thể" vẫn ở ô Sóng thần ví dụ ba); cốc nước rung (`q1_shake`), mưa to (`q1_rain`) là "Dùng lại hình", bỏ không ảnh hưởng gốc; bẫy "mưa to" và "sóng do gió" bỏ (giỏ Discoverer không có bẫy; ý `tsunami_from_wind` vẫn ở ô Sóng thần ví dụ bốn và câu q6). **Ảnh gốc chuyển chỗ:** `tray_wind_waves` → lựa chọn `q2_waves` (hình câu q6 trỏ theo). Giữ khoá `tray_rocks`, `tray_seafloor` cho hai thẻ vì ảnh gốc nằm ở thẻ đó (`tray_seafloor`: lựa chọn `q3_seafloor`, từ `sea_floor` trỏ vào). Thẻ dùng lại ảnh có sẵn đổi khoá `arrange_`: `arrange_plates` (từ `explore_plates`), `arrange_wave` (từ `explore_tsunami`; thay `tray_tsunami`).
+> Sáu thẻ hình vẽ (một kiểu hình, cùng nét); hai hình vẽ mới (`arrange_cross`, `arrange_shore`), bốn thẻ có sẵn (hai cắt vuông từ ô Học).
 
-### tray
-id: 6e4e5c30-14c3-4247-b05f-3d88de941789
-type: build_tray
-version: 2
-prompt.en: Find three steps, from plates to a tsunami
-prompt.vi: Tìm ba bước, từ mảng trượt tới sóng thần
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one picture for each step: slip, shake, tsunami.
-messages.start.vi: Em chọn một hình cho mỗi bước: trượt, rung, sóng thần nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Plates slip, things shake, and a tsunami can come.
-messages.balanced.vi: Tuyệt! Mảng trượt, mọi thứ rung lắc, rồi sóng thần có thể tới.
-messages.has_limited.en: Wind or rain made that one, not plates.
-messages.has_limited.vi: Gió hoặc mưa làm ra thứ đó, không phải các mảng.
-messages.missing.tray_slip.en: You still need plates that slip.
-messages.missing.tray_slip.vi: Em còn thiếu bước các mảng trượt.
-messages.missing.tray_shake.en: You still need something that shakes.
-messages.missing.tray_shake.vi: Em còn thiếu bước rung lắc.
-messages.missing.tray_waves.en: You still need a picture of a tsunami.
-messages.missing.tray_waves.vi: Em còn thiếu bước sóng thần.
-> Lời nhắn đạt nói lại cả ba ý chính theo thứ tự, ngay trước Quiz. Lời nhắn `has_limited` nói lý do, đúng cho cả hai món bẫy. Lời nhắn thiếu bước không dùng "Add" hay "Thêm", vì ba chỗ có thể đã đầy khi còn thiếu bước (như bài một).
+### arrange
+id: c49c209e-cf80-4969-ac2b-6775bf28a115
+type: arrange_board
+version: 1
+layout: row
+prompt.en: Put the steps in order, from plates to a tsunami.
+prompt.vi: Em xếp các bước theo thứ tự, từ mảng tới sóng thần.
+fixed: arrange_s1
+messages.start.en: Plates move slowly first. What comes next?
+messages.start.vi: Các mảng chuyển động chậm trước. Rồi tới bước nào?
+messages.done.en: Great! A slip under the sea can start a tsunami.
+messages.done.vi: Tuyệt! Mảng trượt dưới biển có thể gây ra sóng thần.
+> `prompt` mười từ; `start` hai câu, năm và ba từ; `done` hai câu, một và chín từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, sáu nhãn thẻ, năm `feedback`).
 
-#### group tray_slip
-label.en: Plates slip
-label.vi: Mảng trượt
-color: nau_dat
-role: required
+#### slot arrange_s1
+answer: arrange_plates
 
-#### group tray_shake
-label.en: Shaking
-label.vi: Rung lắc
-color: do_son
-role: required
+#### slot arrange_s2
+answer: tray_rocks
 
-#### group tray_waves
-label.en: Tsunami
-label.vi: Sóng thần
-color: cham
-role: required
+#### slot arrange_s3
+answer: tray_seafloor
 
-#### group tray_not_plates
-label.en: Not from plates
-label.vi: Không do mảng trượt
-color: vang_hoe
-role: limit
-> Nhãn `limit` gọi tên loại, không gọi tên món bẫy, cùng kiểu với nhóm `limit` của bài bốn ("Not from volcanoes"). Dòng điều kiện trên nút sẽ là "Cần đủ Mảng trượt, Rung lắc, Sóng thần · Không do mảng trượt".
+#### slot arrange_s4
+answer: arrange_wave
 
-#### item tray_rocks
-label.en: Rocks slip deep down
-label.vi: Đá trượt sâu dưới đất
-group: tray_slip
+#### slot arrange_s5
+answer: arrange_cross
+
+#### slot arrange_s6
+answer: arrange_shore
+
+#### card arrange_cross
+label.en: Waves cross the sea
+label.vi: Sóng lớn lan qua biển
+feedback.en: How far has the wave travelled from the start?
+feedback.vi: Con sóng đã đi xa nơi bắt đầu chưa?
+image.brief: [hình vẽ] Mặt biển khơi nhìn từ trên cao xuống chếch: một dải sóng dài, thấp, trải rộng từ giữa khung ra hai bên, không có bọt trắng dữ dội, không có đỉnh nhọn; nước xanh thẫm, không có bờ, không có thuyền, người, nhà, không có chữ. Gợi "sóng lớn lan đi rất xa" nhẹ nhàng, không gây sợ; cùng nét các hình vẽ khác của bảng (sơ đồ `explore_tsunami`, `tray_seafloor`). Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): wide low ocean swell aerial illustration
+image.alt.en: A long, low wave spreading across the open sea
+image.alt.vi: Con sóng dài, thấp lan rộng trên biển khơi
+
+#### card arrange_plates
+label.en: Plates move slowly
+label.vi: Mảng chuyển động chậm
+image.brief: Dùng lại hình `explore_plates` (cắt vuông 1:1, quả trứng luộc nứt vỏ trên mặt bàn). Từ khoá tìm ảnh (EN): boiled egg cracked shell
+image.alt.en: A cracked boiled egg
+image.alt.vi: Quả trứng luộc nứt vỏ
+> Ô mốc, không cần `feedback`.
+
+#### card arrange_shore
+label.en: Wave reaches shore
+label.vi: Sóng vào tới bờ
+feedback.en: Where does a wave from the sea end up?
+feedback.vi: Con sóng từ biển cuối cùng đi tới đâu?
+image.brief: [hình vẽ] Một bãi biển vắng lúc ban ngày: nước biển dâng cao hơn thường, một con sóng lớn nhưng êm, mặt nước loang lên cát và mấy tảng đá, dừa ở xa; không có người, nhà, thuyền, xe, không có đồ đổ nát, không có bọt trắng dữ dội, không có chữ. Không phải cảnh thảm hoạ (không có người gặp nạn); cùng nét `tray_drawback` cũ và `explore_tsunami`. Thẻ vuông 1:1. Từ khoá tìm ảnh (EN): calm beach high water wave rocks illustration
+image.alt.en: A big, gentle wave rolling onto an empty beach
+image.alt.vi: Con sóng lớn, êm, tràn lên bãi biển vắng
+
+#### card arrange_wave
+label.en: A big wave starts
+label.vi: Sóng lớn bắt đầu
+feedback.en: The water above is pushed up. What pushes it?
+feedback.vi: Nước phía trên bị đẩy lên. Cái gì đẩy nó?
+image.brief: Dùng lại hình `explore_tsunami` (cắt vuông 1:1, sơ đồ mặt cắt biển, sóng lớn sinh ra từ đáy biển). Từ khoá tìm ảnh (EN): tsunami diagram generation NOAA
+image.alt.en: A big wave starts from the sea floor
+image.alt.vi: Con sóng lớn sinh ra từ đáy biển
+
+#### card tray_rocks
+label.en: Plates slip suddenly
+label.vi: Mảng trượt đột ngột
+feedback.en: Slow plates get stuck. What happens when they let go?
+feedback.vi: Mảng chậm bị kẹt lại. Khi chúng thoát ra thì sao?
 image.brief: [hình vẽ] Mặt cắt dưới lòng đất: hai khối đá lớn áp sát nhau, hai mũi tên nhỏ ngược chiều ở chỗ tiếp giáp cho thấy hai bên trượt; phía trên là một dải đất có cỏ và vài cái cây, không có nhà, không có người; vẽ lại theo ý sơ đồ của ô `explore_quake`, cùng nét các hình vẽ khác của kệ; không có chữ, không có nhãn.
 image.alt.en: Two blocks of rock slip under the ground
 image.alt.vi: Hai khối đá trượt dưới lòng đất
 
-#### item tray_wind_waves
-label.en: Waves from the wind
-label.vi: Sóng do gió thổi
-group: tray_not_plates
-image.brief: [hình vẽ] Mặt biển một ngày gió to: sóng bạc đầu nối nhau, hàng dừa trên bờ nghiêng theo gió, mây bay nhanh; vẽ từ trên bờ nhìn ra; không có người, thuyền, nhà, không có chữ; cùng nét các hình vẽ khác của kệ. Hình này không giống sơ đồ sóng thần (không có mặt cắt, không thấy đáy biển). Câu q6 dùng lại hình này.
-image.alt.en: Big waves on a windy day
-image.alt.vi: Sóng lớn trong ngày gió to
-> Bẫy chính của `tsunami_from_wind`.
-
-#### item tray_glass
-label.en: Water shakes in a glass
-label.vi: Nước trong cốc rung
-group: tray_shake
-image.brief: Dùng lại hình `q1_shake`. Từ khoá tìm ảnh (EN): glass water ripples table
-image.alt.en: Water shaking in a glass
-image.alt.vi: Nước trong cốc đang rung
-
-#### item tray_seafloor
-label.en: The sea floor slips
-label.vi: Đáy biển trượt
-group: tray_slip
+#### card tray_seafloor
+label.en: Quake under the sea
+label.vi: Động đất dưới biển
+feedback.en: The sea floor moves. What moved it?
+feedback.vi: Đáy biển chuyển động. Cái gì làm nó chuyển động?
 image.brief: [hình vẽ] Mặt cắt một vùng biển: dưới đáy biển hai mảng đá áp sát, một mảng trượt xuống dưới mảng kia, hai mũi tên nhỏ chỉ hướng trượt, chỗ tiếp giáp sáng lên; mặt biển phía trên còn phẳng, chưa có sóng lớn (khác sơ đồ `explore_tsunami`); không có người, nhà, thuyền, không có chữ; cùng nét sơ đồ `explore_tsunami`. Câu q3 và từ `sea_floor` dùng lại hình này.
 image.alt.en: The sea floor slips under a calm sea
 image.alt.vi: Đáy biển trượt dưới mặt biển còn yên
 
-#### item tray_rain
-label.en: Heavy rain
-label.vi: Mưa to
-group: tray_not_plates
-image.brief: Dùng lại hình `q1_rain`. Từ khoá tìm ảnh (EN): heavy rain house garden
-image.alt.en: Heavy rain
-image.alt.vi: Mưa to
-
-#### item tray_lamp
-label.en: A hanging lamp swings
-label.vi: Đèn treo đung đưa
-group: tray_shake
-image.brief: [hình vẽ] Một căn phòng gọn gàng, chiếc đèn treo trên trần lệch sang một bên như đang đung đưa, vài nét rung nhỏ quanh đèn; đồ đạc nằm yên, không có gì rơi đổ, không có người, không có chữ; cùng nét hình cốc nước `q1_shake`.
-image.alt.en: A lamp swinging from the ceiling
-image.alt.vi: Chiếc đèn treo đang đung đưa
-
-#### item tray_tsunami
-label.en: A big wave from the sea floor
-label.vi: Sóng lớn từ đáy biển
-group: tray_waves
-image.brief: Dùng lại hình `explore_tsunami`. Từ khoá tìm ảnh (EN): tsunami diagram generation NOAA
-image.alt.en: A big wave starts from the sea floor
-image.alt.vi: Con sóng lớn sinh ra từ đáy biển
-
-#### item tray_drawback
-label.en: The sea pulls far back
-label.vi: Biển rút ra rất xa
-group: tray_waves
-image.brief: [hình vẽ] Một bãi biển vắng khi nước biển rút ra rất xa, lộ một dải cát ướt rộng, vài tảng đá và vũng nước; mặt biển phẳng ở xa, không có sóng lớn; không có người, nhà, thuyền, không có chữ; cùng nét các hình vẽ khác của kệ; không gây sợ.
-image.alt.en: A beach where the sea has pulled far back
-image.alt.vi: Bãi biển lúc nước rút ra rất xa
-> [CẦN KIỂM] như ví dụ ba ô Sóng thần (nước không phải lúc nào cũng rút trước).
+> Sáu thẻ, năm thẻ bé đặt (trong `arrange_card_count` Discoverer ba tới sáu). Nhãn EN dài nhất hai mươi ký tự ("Plates slip suddenly"), VI dài nhất hai mươi mốt ("Mảng chuyển động chậm", "Sóng lớn lan qua biển"); trong ngưỡng SK-116 (EN ≤ 22, VI ≤ 21). `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
+> Số chỗ dùng ảnh trong bài (tối đa ba): `explore_plates` bốn (ô Học, `q2_plates`, từ `plate`, thẻ này); `explore_tsunami` bốn (ô Học, `q4_tsunami`, từ `tsunami`, thẻ này; như khay cũ, không tăng); `tray_seafloor` ba (thẻ này, `q3_seafloor`, từ `sea_floor`). Nếu `images check` báo `places_in_lesson` ở `explore_plates`, designer cho phương án khác cho ô mốc.
+> [CẦN KIỂM] "Mảng trượt đột ngột" rồi "đáy biển chuyển động" là cách giản lược của ý chính hai, ba ("When plates slip suddenly…", "An earthquake under the sea can make a tsunami"). Sóng thần cũng có thể do núi lửa hay sạt lở dưới biển; lời `done` nói "có thể" ("can start a tsunami") và không nói "chỉ".
 
 ## Quiz
 
@@ -497,7 +468,7 @@ label.en: waves
 label.vi: con sóng
 feedback.en: Waves move across the sea, not under the ground.
 feedback.vi: Sóng chạy trên mặt biển, không ở dưới đất.
-image.brief: Dùng lại hình `tray_wind_waves`.
+image.brief: [hình vẽ] Mặt biển một ngày gió to: sóng bạc đầu nối nhau, hàng dừa trên bờ nghiêng theo gió, mây bay nhanh; vẽ từ trên bờ nhìn ra; không có người, thuyền, nhà, không có chữ; cùng nét các hình vẽ khác của bài. Hình này không giống sơ đồ sóng thần (không có mặt cắt, không thấy đáy biển). Câu q6 dùng lại hình này. (SK-117 lô 4: ảnh gốc chuyển từ món khay cũ `tray_wind_waves` sang thẻ này, cùng hình, cùng bản cắt.)
 image.alt.en: Big waves on a windy day
 image.alt.vi: Sóng lớn trong ngày gió to
 > SK-063 (tester lượt 1, N3): trước dùng lại ảnh chụp `wave` (các bạn nhỏ chơi ở mép sóng), nên thẻ đúng `q2_plates` (hình vẽ quả trứng nứt) là hình vẽ duy nhất giữa một ảnh chụp và một hình vẽ. Nay cả ba thẻ là hình tự vẽ của bài, cùng nét: quả trứng nứt (`explore_plates`), sóng do gió (`tray_wind_waves`), núi lửa phun (`q1_lava`). Sóng do gió giữ cùng vai sai như ở kệ Chơi. Nhãn, `feedback` không đổi; không cần chạy lại `tts`.
@@ -524,8 +495,9 @@ image.alt.en: The wide blue sea
 image.alt.vi: Biển xanh rộng
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-hint.en: Remember the three steps you just played.
-hint.vi: Em nhớ lại ba bước vừa chơi nhé.
+hint.en: Remember the steps you just put in order.
+hint.vi: Em nhớ lại các bước em vừa xếp nhé.
+> SK-117 lô 4 (06/12): gợi ý cũ nói "ba bước vừa chơi" (khay cũ ba nhóm); Chơi mới có sáu ô, nên đổi chữ. Chữ Spoken đổi, **cần clip lại** EN và VI. Không đổi đáp án, DOK, lựa chọn.
 explanation_correct.en: Slipping plates push up all the water above them.
 explanation_correct.vi: Mảng trượt đẩy cả khối nước phía trên lên.
 explanation_wrong.en: The sea floor slipping can start a tsunami.
@@ -643,7 +615,7 @@ feedback.en: The flesh is like the mantle, under the crust.
 feedback.vi: Thịt bơ giống lớp manti, nằm dưới lớp vỏ.
 label.en: the flesh
 label.vi: thịt bơ
-image.brief: Dùng lại hình `tray_avocado_flesh` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): avocado halved seed
+image.brief: [ảnh] Ảnh gốc nửa quả bơ bổ dọc còn hạt, nhìn thẳng mặt cắt trên nền trơn: vỏ xanh thẫm mỏng ở ngoài, thịt bơ vàng xanh, hạt nâu tròn ở giữa; không có dao, tay người hay chữ. Ba lựa chọn `q5_flesh`, `q5_skin`, `q5_seed` dùng cùng ảnh gốc này; bản này designer giữ rõ phần thịt bơ vàng xanh, làm nhạt vỏ và hạt. (SK-117 lô 4: ảnh gốc chuyển từ thẻ `tray_avocado_flesh` bài 3 sang lựa chọn này, cùng ảnh, cùng bản chỉnh.) Từ khoá tìm ảnh (EN): avocado halved seed
 image.alt.en: Half an avocado, the soft flesh
 image.alt.vi: Nửa quả bơ, phần thịt bơ
 
@@ -651,7 +623,7 @@ image.alt.vi: Nửa quả bơ, phần thịt bơ
 correct: true
 label.en: the skin
 label.vi: vỏ bơ
-image.brief: Dùng lại hình `tray_avocado_skin` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): avocado halved seed
+image.brief: [ảnh] Cùng ảnh gốc nửa quả bơ của lựa chọn `q5_flesh`; bản này designer giữ rõ viền vỏ xanh thẫm, làm nhạt thịt bơ và hạt. Không có chữ. (SK-117 lô 4: ảnh gốc chuyển từ thẻ `tray_avocado_skin` bài 3, cùng ảnh, cùng bản chỉnh.) Từ khoá tìm ảnh (EN): avocado halved seed
 image.alt.en: Half an avocado, the thin skin
 image.alt.vi: Nửa quả bơ, lớp vỏ mỏng
 
@@ -661,7 +633,7 @@ feedback.en: The seed is like the core, deep in the middle.
 feedback.vi: Hạt bơ giống nhân Trái Đất, nằm sâu ở giữa.
 label.en: the seed
 label.vi: hạt bơ
-image.brief: Dùng lại hình `tray_avocado_seed` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): avocado halved seed
+image.brief: [ảnh] Cùng ảnh gốc nửa quả bơ của lựa chọn `q5_flesh`; bản này designer giữ rõ hạt bơ nâu tròn ở giữa, làm nhạt vỏ và thịt bơ. Không có chữ. (SK-117 lô 4: ảnh gốc chuyển từ thẻ `tray_avocado_seed` bài 3, cùng ảnh, cùng bản chỉnh.) Từ khoá tìm ảnh (EN): avocado halved seed
 image.alt.en: Half an avocado, the seed in the middle
 image.alt.vi: Nửa quả bơ, hạt bơ ở giữa
 
@@ -673,7 +645,7 @@ dok: 3
 misconception: tsunami_from_wind
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
-image.brief: Dùng lại hình `tray_wind_waves`.
+image.brief: Dùng lại hình `q2_waves`.
 image.alt.en: Big waves on a windy day
 image.alt.vi: Sóng lớn trong ngày gió to
 instruction.en: Challenge: check Na's idea
@@ -801,7 +773,7 @@ image.alt.vi: Máy đo động đất vẽ đường nhấp nhô
   - Sau khi đổi: câu w1 ba hình vẽ; câu q2 ba hình vẽ (quả trứng nứt, sóng do gió, núi lửa phun). Kiểm lại cắt khung thẻ từ 2:1 của `tray_wind_waves` ở câu q2.
 - **SK-063 (22/11): việc hình của bài sửa.**
   - **Hình tự vẽ mới (sáu)**, cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người):
-    - kệ Chơi: `tray_rocks` (hai khối đá trượt dưới lòng đất, vẽ lại theo ý sơ đồ `explore_quake`), `tray_seafloor` (đáy biển trượt, mặt biển còn yên; cùng nét `explore_tsunami`), `tray_lamp` (đèn treo đung đưa, đồ đạc nằm yên), `tray_drawback` (bãi biển lúc nước rút xa, không người), `tray_wind_waves` (biển ngày gió to, sóng bạc đầu, dừa nghiêng);
+    - bảng Chơi (SK-117 lô 4, sau khi bỏ khay): hai hình vẽ mới `arrange_cross` (sóng dài, thấp lan trên biển khơi), `arrange_shore` (sóng lớn êm tràn lên bãi biển vắng); giữ `tray_rocks`, `tray_seafloor`; `tray_lamp`, `tray_drawback` thôi dùng; `tray_wind_waves` chuyển thành `q2_waves`. Danh sách cũ của kệ: `tray_rocks` (hai khối đá trượt dưới lòng đất, vẽ lại theo ý sơ đồ `explore_quake`), `tray_seafloor` (đáy biển trượt, mặt biển còn yên; cùng nét `explore_tsunami`), `tray_lamp` (đèn treo đung đưa, đồ đạc nằm yên), `tray_drawback` (bãi biển lúc nước rút xa, không người), `tray_wind_waves` (biển ngày gió to, sóng bạc đầu, dừa nghiêng);
     - Quiz: `q3_ship` (tàu chở hàng lớn, vệt sóng nhỏ phía sau, không cờ, không tên tàu).
   - **Dùng lại trong bài:** `q1_shake` (món tray_glass), `q1_rain` (món tray_rain, lựa chọn q3_rain), `explore_tsunami` (món tray_tsunami), `tray_seafloor` (lựa chọn q3_seafloor, từ `sea_floor`), `tray_wind_waves` (hình câu q6), `explore_quake` (hình câu q5).
   - **Dùng lại từ bài khác:** bài một `tray_sea` (hình câu q3); bài ba `tray_avocado_flesh`, `tray_avocado_skin`, `tray_avocado_seed` (ba lựa chọn q5, ảnh chụp).
@@ -827,7 +799,7 @@ image.alt.vi: Máy đo động đất vẽ đường nhấp nhô
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm, `version` 2), `word_list` (`new_words`, bốn từ core).
-  - Chơi: `build_tray` (`tray`, `version` 2): ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món; mọi key nhóm, món là mới.
+  - Chơi (SK-117 lô 4): `arrange_board` (`arrange`), `layout: row`, sáu ô, một ô mốc (`fixed: arrange_s1`), năm thẻ bé đặt, không nhãn mũi tên, bậc 4 capstone. Khối `id:` trống (chạy `ids`; `id` khay cũ `6e4e5c30-…` thôi dùng).
   - Khởi động: `single_choice` ×2 (w1, w2), `true_false` (w3, đáp án Sai); cả ba `recall_from.kind: lesson`, không đổi.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` ×2 (q2; q4 hai chỗ trống), `multi_choice` (q3, ba lựa chọn, một đúng), `true_false` (q6, `speaker: na`, Na đúng). Bốn format.
   - DOK từ q1 đến q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1).
@@ -840,13 +812,7 @@ image.alt.vi: Máy đo động đất vẽ đường nhấp nhô
   - `group:` trỏ nhóm của `tray`; `term_keys` trỏ Từ vựng; `answers: q2_plates` và `answers: q4_shakes, q4_tsunami` trỏ `#### bank`.
   - Mọi key duy nhất trong bài.
 - **Bài khác trỏ vào bài này:** `khung-long/trai-dat-rat-lau-ve-truoc` w2 (ý chính một, không đổi); `thoi-tiet-va-thien-tai/mua-mua-bao` w2 (ý chính ba, không đổi; còn dùng lại `q1_rain`, `q1_shake`, `q4_lava`, đều giữ); `thoi-tiet-va-thien-tai/lu-lut-va-han-han` (dùng lại `q2`, giữ); `khung-long/vi-sao-khung-long-bien-mat` (dùng lại `q1_rain`, giữ); `ho-hap/moi-loai-tho-mot-kieu` (dùng lại `w2`, `q2`). Hai bài lưu kho trỏ `q3`, `tray_window` (xem Ghi chú cho hoạ sĩ).
-- **Màn Chơi, ví dụ để kiểm:**
-  - mở màn, chưa chạm gì → `start`;
-  - chạm Đáy biển trượt, Nước trong cốc rung, Sóng lớn từ đáy biển → đạt (`balanced`);
-  - chạm Sóng do gió thổi → `has_limited`;
-  - chạm Đá trượt sâu dưới đất, Đáy biển trượt, Đèn treo đung đưa (đủ ba chỗ, thiếu nhóm Sóng thần) → `missing.tray_waves`;
-  - rồi chạm Biển rút ra rất xa → `full`;
-  - bỏ Đá trượt sâu dưới đất, đặt Biển rút ra rất xa → đạt.
+- **Màn Chơi, ví dụ để kiểm:** ô một sáng sẵn "Mảng chuyển động chậm". Đặt cả năm thẻ đúng thứ tự (mảng trượt đột ngột, động đất dưới biển, sóng lớn bắt đầu, sóng lớn lan qua biển, sóng vào tới bờ) rồi kiểm tra → đạt (`done`). Đổi chỗ "Động đất dưới biển" và "Sóng vào tới bờ" → lần một: bốn ô đúng khoá, hai thẻ về kho, `feedback` của hai thẻ đó đọc khi bé bấm "Nghe gợi ý".
 - **Câu q4 có hai chỗ trống** (không đổi): app có xử lý (`QuestionViews.swift` so `keys.count` với `fill.answers.count`).
 - **Câu q3 `multi_choice` một đáp án đúng:** `instruction` vẫn "Pick all the right answers." (SK-047). Luật `multi_choice_correct_spread` của chủ đề: năm câu MC, số đáp án đúng 1, 3, 2, 2, 1; không số nào quá một nửa.
 - **Số từ EN trên một màn** (đếm như bài một: trạng thái nhiều chữ nhất, món ví dụ ở Học không tính):

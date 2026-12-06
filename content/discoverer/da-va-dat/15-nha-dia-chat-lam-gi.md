@@ -646,7 +646,7 @@ feedback.en: Solid rock lies much deeper down.
 feedback.vi: Đá liền khối nằm sâu hơn nhiều.
 label.en: solid rock
 label.vi: đá liền khối
-image.brief: Dùng lại hình `tray_limestone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): limestone rock sample
+image.brief: Dùng lại hình `q3_limestone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): limestone rock sample
 image.alt.en: A pale grey rock
 image.alt.vi: Hòn đá màu xám nhạt
 > Rà chữ tester 11/11 (n14): đổi từ ảnh mỏ đá chụp rộng sang mẫu đá vôi chụp gần của bài 3, để ba lựa chọn cùng khung chụp gần. Nhãn giữ "solid rock" · "đá liền khối" (không đổi thành "a block of rock" như tester gợi ý), để ba nhãn cùng dạng không có mạo từ ("small stones", "dark soil with roots").
@@ -793,7 +793,7 @@ image.alt.vi: Hòn đá xám từ Mặt Trăng
   - Khởi động, Quiz (bốn): mặt đá vôi rãnh sâu (w2); bình tưới trên cỏ (q1); đống sỏi nhỏ (q5); mảnh thiên thạch sắt trên nền sáng (q6).
   - Từ vựng (một): búa địa chất trên tảng đá.
 - **Hình tự vẽ (hai):** khay mẫu đá (`explore_samples`); hòn đá trên cân (câu q3, `q3_weigh`, bộ "Bàn tay thử đá"). Hình nhỏ nước lên đá dùng lại `explore_water` của bài 5.
-- **Dùng lại từ bài khác:** `explore_setup` (bài 14); `soil`, `explore_organic`, `explore_jar`, `q6` (bài 11); `q4_grey`, `q4_pale`, `q4_dark` (bài 12); `explore_erosion` (bài 7); `granite`, `magnifying_glass` (bài 2); `explore_scratch`, `tray_limestone` (bài 3); `diamond`, `quartz`, `tray_talc`, `geologist` (bài 4); `explore_water` (bài 5); `weather_box` (*Thời tiết* bài hai); `ha_long`, `tray_pond` (*Bề mặt Trái Đất* bài một); `explore_erupt`, `q1_rain`, `tray_dark_rock` (*Bề mặt Trái Đất* bài bốn); `q2_rice` (*Khủng long* bài một).
+- **Dùng lại từ bài khác:** `explore_setup` (bài 14); `soil`, `explore_organic`, `explore_jar`, `q6` (bài 11); `q4_grey`, `q4_pale`, `q4_dark` (bài 12); `explore_erosion` (bài 7); `granite`, `magnifying_glass` (bài 2); `explore_scratch`, `q3_limestone` (bài 3); `diamond`, `quartz`, `tray_talc`, `geologist` (bài 4); `explore_water` (bài 5); `weather_box` (*Thời tiết* bài hai); `ha_long`, `tray_pond` (*Bề mặt Trái Đất* bài một); `explore_erupt`, `q1_rain`, `tray_dark_rock` (*Bề mặt Trái Đất* bài bốn); `q2_rice` (*Khủng long* bài một).
 - **Người trong hình:** chỉ hình vẽ nhà địa chất `geologist` của bài 4 (hình câu hỏi q1, vẽ từ phía sau); kệ Chơi không có người.
 - **Thiên nhiên dữ dội:** sườn đồi sạt lở chụp từ rất xa, cây xanh xung quanh, không nhà đổ, không người, không xe (Quy ước hình mục chín).
 - **Nối với *Thời tiết*:** ảnh sườn đồi sạt lở (`tray_slope`) là hình gốc ở bài này (*Thời tiết* năm bài không có ảnh sạt lở); trạm khí tượng dùng lại `weather_box` của *Thời tiết*.

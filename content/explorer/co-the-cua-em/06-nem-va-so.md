@@ -84,7 +84,7 @@ explanation_wrong.vi: Đáp án là trái tim. Tim nằm trong lồng ngực.
 correct: true
 label.en: heart
 label.vi: trái tim
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`.
 image.alt.en: A heart
 image.alt.vi: Trái tim
 
@@ -94,7 +94,7 @@ feedback.en: Your stomach is inside your tummy.
 feedback.vi: Dạ dày nằm trong bụng em.
 label.en: stomach
 label.vi: dạ dày
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 
@@ -641,7 +641,7 @@ image.alt.vi: Đôi bàn chân trần trên bãi cỏ
   - Trong chủ đề: `tray_burnt`, `explore_bread` ở bài `co-the-cua-em/nhin-ngui-va-nghe` (w1, q1); `tray_sugar`, `explore_touch` ở bài `co-the-cua-em/nam-giac-quan-cua-em` (q1, q2, q5, thẻ).
   - *Não bộ và giác quan* bài 3 `giac-quan-gui-tin-ve-nao`: `q1` chanh (ô Tastes, kệ, q1, q4, từ `sour`), `explore_join` xoài chín (ô Many senses, kệ, từ `taste`), `q5` sạp hoa quả (ô Ask first), `explore_taste` bát phở (q6, `alt` riêng).
   - *Não bộ và giác quan* bài 1 `nao-dieu-khien-co-the`: `q5_pillow` (q3, từ `touch`).
-  - *Hô hấp* `duong-di-cua-khong-khi`: `tray_heart`, `tray_stomach` (w2, hình vẽ).
+  - *Hô hấp* `tho-khi-chay-nhay/heart`, `duong-di-cua-khong-khi/stomach` (w2, hình vẽ).
   - *Gọi tên và nhóm động vật* bài 1: `w1` hàng rào tre (hình câu w2, q1, q3, q4), `q4_banana` nải chuối (kệ, q4).
   - *Sinh vật sống ở đâu?*: `tray_marble` bi thuỷ tinh (kệ).
   - *Chuỗi thức ăn* bài 1: `explore_fed` (w3).

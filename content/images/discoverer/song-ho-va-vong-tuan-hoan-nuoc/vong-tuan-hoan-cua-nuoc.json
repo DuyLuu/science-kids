@@ -335,8 +335,8 @@
       "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
     },
     "q5.q5_puddle": {
-      "same_as": "tray.tray_puddle",
-      "lesson": "da-va-dat/duoi-lop-dat-la-gi",
+      "same_as": "vocab.puddle",
+      "lesson": "nuoc-doi-dang/nuoc-bay-hoi",
       "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
     },
     "q5.q5_pond": {

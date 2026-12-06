@@ -21,7 +21,7 @@ vi: Em kể được các lớp từ đất mặt xuống tới đá gốc.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-063 bảng A, ngày 22/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` sau bài mười một (câu w1 trỏ bài mười một).
 > Nối bài tám (đất gồm những gì: mảnh đá, chất hữu cơ) và bài sáu (phong hoá làm đá vỡ dần), không dạy lại hai bài đó: ô Đá vụn chỉ nhắc "đá đang vỡ dần thành đất". Ô Đất mặt dùng chữ "mùn" của bài mười.
 > Ảnh thật là chính (SK-063 mục E: bài 12 nên dùng ảnh thật vách đất, bờ sông lở, giếng đào). Hình giấy cắt chỉ là phương án thay khi không có ảnh hợp lệ (dòng `>` dưới ô `explore_topsoil`); 22/11 designer đã dùng phương án thay cho bốn ô Học (cùng ba thẻ q2, thẻ thưởng), các chỗ khác vẫn là ảnh thật.
-> Misconception mới `soil_goes_down_forever` (`_topic.md`): sửa ở ý chính ba, ô Đá gốc, kệ Chơi (nơi đất bị cắt ra đều thấy đá ở dưới) và câu q6 (gắn key, Na chưa đúng). Không dùng `inside_is_lava` (đã dùng ở *Bên trong Trái Đất*).
+> Misconception mới `soil_goes_down_forever` (`_topic.md`): sửa ở ý chính ba, ô Đá gốc, Chơi (thẻ Đá gốc nằm dưới cùng) và câu q6 (gắn key, Na chưa đúng). Không dùng `inside_is_lava` (đã dùng ở *Bên trong Trái Đất*).
 
 ## Ý chính
 1.en: Topsoil on top is dark and full of humus.
@@ -163,7 +163,7 @@ image.alt.vi: Giọt mưa rơi xuống đất
 ## Học
 
 > Bốn ô, từ trên xuống dưới, mỗi ô một lớp. Bốn ô dùng **cùng một hình gốc** mặt cắt đất đá (hình giấy cắt style E, phương án thay đã dùng 22/11; dòng `>` dưới ô `explore_topsoil`), mỗi bản designer giữ rõ một lớp và làm nhạt các lớp còn lại, như cách làm ảnh quả bơ của *Bên trong Trái Đất*. Bé thấy cả bốn lớp nằm chồng lên nhau và vị trí của từng lớp.
-> Nơi thấy được các lớp (vách đất ven đường, bờ sông lở, hố đào) dạy ở kệ Chơi, không chiếm ô Học.
+> Nơi thấy được các lớp (vách đất ven đường, hố đào) chỉ còn ở hình câu hỏi Quiz và từ `layer`; Chơi (SK-117 lô 5) là thứ tự bốn lớp.
 
 ### explore
 id: 6f5a84bf-9d7e-46e3-b3a6-fc6ef8ae6543
@@ -257,130 +257,76 @@ term_keys: topsoil, subsoil, bedrock
 
 ## Chơi
 
-> "Tìm ba nơi thấy được các lớp đất đá". Bé chọn một vách đất ven đường, một bờ sông lở, một hố đào. Không chọn mặt đất phẳng, nơi các lớp bị che kín. Trò chơi dùng ngay ba ý chính: các lớp nằm dưới mặt đất, chỉ thấy khi đất bị cắt ra.
-> - Mỗi nhóm có một ảnh ở nơi khác trên thế giới và một ảnh hợp cảnh Việt Nam nếu có ảnh hợp lệ (G5): vách đồi bị xẻ làm đường và vách đất đỏ ven đường; bờ sông lở và bờ suối; hố đào giữa ruộng và hố đào tròn (brief cũ là giếng đào; không có ảnh hợp lệ, designer 22/11).
-> - Ba món bẫy là mặt đất phẳng, mỗi món giống một nhóm ở một điểm: bãi cỏ (cũng ven đường), vũng nước trên đường đất (cũng có nước như bờ sông), ruộng lúa phẳng (cũng là chỗ người ta làm đất). Nhãn bẫy tả vật, cùng dạng với nhãn món đúng.
-> - Cả kệ là ảnh chụp. Không có người, không có cảnh sạt lở có nhà, xe (mục Thiên nhiên dữ dội ở `_topic.md`).
+> SK-117 lô 5 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `0c3679be-…` thôi dùng) đổi sang bảng xếp `arrange_board`, `layout: stack` **bốn tầng không nhãn, có nền** (bậc 2, như Bảng rà). Bốn thẻ từ trên xuống: Đất mặt → Lớp đất dưới → Đá vụn → Đá gốc. Trò chơi dùng ngay ba ý chính (các lớp xếp từ trên xuống) và bốn ô Học; tầng không có nhãn, bé nhớ thứ tự từ ô Học để đặt.
+> **Lệch Bảng rà:** Bảng rà viết "bốn tầng không nhãn" cho bậc 2; giữ không nhãn **tầng**, nhưng thẻ mang tên lớp (EN ≤ 11 ký tự: "Topsoil", "Subsoil", "Broken rock", "Bedrock") để chữ khớp ô Học. Nền không tô sẵn tên lớp: bốn dải nâu từ sẫm đến nâu đá, không rễ, giun, mảnh đá nên không lộ đáp án.
+> Bỏ khay cũ: sáu ảnh nơi thấy các lớp (vách đồi, vách đất đỏ, bờ sông lở, bờ suối, hai hố đào) và ba món bẫy mặt đất phẳng (bảng Discoverer không có bẫy; ý "đất phẳng che các lớp" đã có ở hình câu q1, bãi cỏ). **Ảnh gốc chuyển chỗ:** `tray_road_cut` → hình câu hỏi `q3` (từ `layer` trỏ theo); `tray_lawn` → hình câu hỏi `q1`; `tray_soil_pit` → hình câu hỏi `q2`; `tray_well` → hình câu hỏi `q4` (giữ nội dung "hố đào tròn"); `tray_puddle` → từ `puddle` của `nuoc-doi-dang/nuoc-bay-hoi` (chỗ dùng lại duy nhất còn sống; *Sông hồ* 05, 06 trỏ theo). Ảnh thôi dùng: `tray_riverbank`, `tray_red_cut`, `tray_stream_bank` (grep 06/12: không bài nào trỏ). Brief "Dùng lại hình" ở bài khác trỏ theo: bài 13 (`tray_road_cut` → `q3`), bài 14 (`tray_soil_pit` → `q2`, `tray_well` → `q4`).
+> Kiểm trùng Quiz: câu q4 là `order_sequence` bốn lớp từ trên xuống, **cùng thứ tự** với Chơi (nhưng q4 dùng bốn ảnh chụp gần, Chơi dùng bản cắt giấy từ hình gốc ô Học): trùng một phần, giữ như các lô trước; ghi cho pm (đề xuất ở ticket), có thể đổi q4 sang dạng khác khi gỡ `topic_quiz_same_sequence`.
+> Bốn thẻ là **bản cắt vuông 1:1 của hình giấy cắt gốc** ô `explore_topsoil` (mỗi thẻ giữ đúng một dải lớp, không làm nhạt), một nền mới 5:6. Không ảnh chụp mới. Thẻ khác bản "tô rõ một lớp" của thẻ `q2_*` (đó là cả mặt cắt tô rõ một lớp); `option_and_card` có thể báo, như `q2`. [CẦN KIỂM] như ô Học: thứ tự đất mặt, đất dưới, đá vụn, đá gốc (bốn lớp giản lược).
 
-### tray
-id: 0c3679be-f273-4421-ba53-79580dfb44b1
-type: build_tray
+### arrange
+id: 8d9ee863-3f96-4432-8a89-80926bb7ace2
+type: arrange_board
 version: 1
-prompt.en: Find three places where soil layers show
-prompt.vi: Tìm ba nơi thấy được các lớp đất đá
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a road cut, a riverbank and a dug hole.
-messages.start.vi: Em tìm một vách đất ven đường, một bờ sông lở và một hố đào nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Where the ground is cut open, layers show.
-messages.balanced.vi: Tuyệt! Chỗ nào đất bị cắt ra, chỗ đó thấy các lớp.
-messages.has_limited.en: Flat ground hides the layers underneath.
-messages.has_limited.vi: Mặt đất phẳng che kín các lớp bên dưới.
-messages.missing.tray_road_group.en: You still need a road cut.
-messages.missing.tray_road_group.vi: Em còn thiếu một vách đất ven đường.
-messages.missing.tray_river_group.en: You still need a worn riverbank.
-messages.missing.tray_river_group.vi: Em còn thiếu một bờ sông lở.
-messages.missing.tray_hole_group.en: You still need a dug hole.
-messages.missing.tray_hole_group.vi: Em còn thiếu một hố đào.
+layout: stack
+prompt.en: Stack the layers from top to bottom.
+prompt.vi: Em xếp các lớp từ trên xuống dưới.
+background_image.brief: [hình vẽ] Nền giấy cắt style E mới (SK-117 lô 5), khung 5:6, một mặt cắt ngang của đất nhìn thẳng: dải cỏ xanh rất mảnh sát mép trên, rồi **bốn dải ngang cao bằng nhau** tô màu đất phẳng chuyển dần từ nâu sẫm (trên) qua nâu vàng, nâu xám tới nâu đá (dưới cùng), cùng bảng màu hình gốc ô Học. **Không rễ, giun, mảnh đá hay chi tiết nào** trong các dải (đó là việc của thẻ). Không chữ, không mũi tên, không nét viền, không người, không bản đồ.
+background_image.alt.en: Layers of ground, from top to bottom
+background_image.alt.vi: Các lớp đất đá, từ trên xuống dưới
+messages.start.en: Dig down. What is the first layer you meet?
+messages.start.vi: Em đào xuống. Lớp đầu tiên em gặp là lớp nào?
+messages.done.en: Great! Bedrock is the solid layer at the bottom.
+messages.done.vi: Tuyệt! Đá gốc là lớp đá rắn nằm dưới cùng.
+> `prompt` bảy từ; `start` hai câu, hai và bảy từ; `done` chín từ. Chữ mới, **cần clip** EN và VI (`prompt`, nền `alt`, `start`, `done`, bốn nhãn thẻ, bốn `feedback`).
 
-#### group tray_road_group
-label.en: Road cuts
-label.vi: Vách đất ven đường
-color: vang_hoe
-role: required
+#### slot arrange_s1
+answer: arrange_topsoil
 
-#### group tray_river_group
-label.en: Riverbanks
-label.vi: Bờ sông lở
-color: cham
-role: required
+#### slot arrange_s2
+answer: arrange_subsoil
 
-#### group tray_hole_group
-label.en: Dug holes
-label.vi: Hố đào
-color: do_son
-role: required
+#### slot arrange_s3
+answer: arrange_broken_rock
 
-#### group tray_flat_group
-label.en: No layers showing
-label.vi: Không thấy các lớp
-color: nau_dat
-role: limit
+#### slot arrange_s4
+answer: arrange_bedrock
 
-#### item tray_road_cut
-label.en: Hill cut for a road
-label.vi: Đồi bị xẻ làm đường
-group: tray_road_group
-image.brief: [ảnh] Một quả đồi bị xẻ ngang để làm đường, vách xẻ cao thấy rõ lớp đất trên cùng và nhiều lớp đá bên dưới, chụp từ bên kia đường; ưu tiên ảnh USGS (phạm vi công cộng); không có xe, không có người, không có biển báo có chữ. Từ `layer` dùng lại ảnh này. Từ khoá tìm ảnh (EN): road cut rock layers hillside
-image.alt.en: A hill cut open beside a road
-image.alt.vi: Quả đồi bị xẻ bên đường
+#### card arrange_topsoil
+label.en: Topsoil
+label.vi: Đất mặt
+feedback.en: Which layer do roots and worms live in?
+feedback.vi: Rễ cây và giun sống ở lớp nào?
+image.brief: [hình vẽ] Bản cắt vuông 1:1 của hình gốc `explore_topsoil`, chỉ giữ dải đất mặt nâu sẫm có rễ trắng mảnh và con giun, không làm nhạt; không chữ, không mũi tên.
+image.alt.en: Dark soil with roots and a worm
+image.alt.vi: Đất sẫm màu có rễ cây và con giun
 
-#### item tray_lawn
-label.en: Grass lawn
-label.vi: Bãi cỏ
-group: tray_flat_group
-image.brief: [ảnh] Một bãi cỏ xanh phẳng, chụp chéo gần mặt đất, không thấy đất bên dưới; không có người, không có đồ vật, không có chữ. Câu q1 dùng lại ảnh này (hình câu hỏi). Từ khoá tìm ảnh (EN): flat green grass lawn
-image.alt.en: A flat green lawn
-image.alt.vi: Bãi cỏ xanh phẳng
+#### card arrange_subsoil
+label.en: Subsoil
+label.vi: Lớp đất dưới
+feedback.en: It is paler than the top. What comes next?
+feedback.vi: Lớp này nhạt hơn lớp trên cùng. Tiếp theo là gì?
+image.brief: [hình vẽ] Bản cắt vuông 1:1 của hình gốc `explore_topsoil`, chỉ giữ dải đất dưới vàng nâu nhạt, không làm nhạt; không chữ, không mũi tên.
+image.alt.en: Pale yellow-brown soil
+image.alt.vi: Đất màu vàng nâu nhạt
 
-#### item tray_riverbank
-label.en: Worn riverbank
-label.vi: Bờ sông bị lở
-group: tray_river_group
-image.brief: [ảnh] Một bờ sông bị nước bào thành vách đứng, chụp gần vừa từ phía sông, thấy rõ lớp đất sẫm màu trên cùng có rễ cỏ thòng xuống và các lớp đất, cát nhạt màu bên dưới; khác ảnh `explore_erosion` của bài sáu (ảnh đó chụp xa); không có nhà, không có người, không có thuyền, không có cảnh lũ. Từ khoá tìm ảnh (EN): eroded riverbank soil layers close
-image.alt.en: A steep riverbank with layers
-image.alt.vi: Bờ sông dựng đứng có nhiều lớp
+#### card arrange_broken_rock
+label.en: Broken rock
+label.vi: Đá vụn
+feedback.en: Rock chunks break apart. Are they high or low?
+feedback.vi: Mảnh đá vỡ dần. Chúng nằm ở cao hay thấp?
+image.brief: [hình vẽ] Bản cắt vuông 1:1 của hình gốc `explore_topsoil`, chỉ giữ dải đá vụn góc cạnh lẫn đất, không làm nhạt; không chữ, không mũi tên.
+image.alt.en: Chunks of broken rock mixed with soil
+image.alt.vi: Mảnh đá vụn lẫn đất
 
-#### item tray_soil_pit
-label.en: Deep pit in a field
-label.vi: Hố đào sâu giữa đồng
-group: tray_hole_group
-image.brief: [ảnh] Một hố đào sâu hình chữ nhật giữa cánh đồng, nhìn chéo xuống thành hố thấy các lớp đất màu khác nhau từ trên xuống; ưu tiên ảnh hố khảo sát đất của USDA NRCS (phạm vi công cộng); không có người trong hố, không có thước, xẻng, nhãn hay chữ. Câu q2 dùng lại ảnh này (hình câu hỏi). Từ khoá tìm ảnh (EN): soil pit profile field USDA
-image.alt.en: A deep pit dug in a field
-image.alt.vi: Hố đào sâu giữa đồng
-
-#### item tray_puddle
-label.en: Puddle on a dirt path
-label.vi: Vũng nước trên đường đất
-group: tray_flat_group
-image.brief: [ảnh] Một vũng nước mưa đọng trên con đường đất phẳng, chụp chéo gần mặt đất; không có người, không có xe, không có dấu chân lộn xộn, không có chữ. Từ khoá tìm ảnh (EN): puddle on dirt path
-image.alt.en: A puddle on a flat dirt path
-image.alt.vi: Vũng nước trên đường đất phẳng
-
-#### item tray_red_cut
-label.en: Red earth bank by a road
-label.vi: Vách đất đỏ ven đường
-group: tray_road_group
-image.brief: [ảnh] Vách đất đỏ ven một con đường đồi vùng nhiệt đới (Tây Nguyên hay nơi khác có đất đỏ), thấy lớp đất đỏ dày bên trên và đá vụn màu khác ở chân vách, chụp gần vừa; không có xe, không có người, không có chữ. Không có ảnh Việt Nam hợp giấy phép thì lấy vách đất đỏ ở nước khác, ghi ở file chọn ảnh. Từ khoá tìm ảnh (EN): red soil road cut laterite bank
-image.alt.en: A red earth bank beside a road
-image.alt.vi: Vách đất đỏ bên đường
-
-#### item tray_stream_bank
-label.en: Stream bank
-label.vi: Bờ suối
-group: tray_river_group
-image.brief: [ảnh] Một con suối nhỏ khoét vào bờ đất, chụp gần, thấy rễ cây lộ ra và lớp đất trên cùng nằm trên lớp sỏi đá; không có người, không có chữ. Từ khoá tìm ảnh (EN): stream cut bank exposed roots soil
-image.alt.en: A small stream cutting into its bank
-image.alt.vi: Con suối nhỏ khoét vào bờ đất
-
-#### item tray_rice_field
-label.en: Flat rice field
-label.vi: Ruộng lúa phẳng
-group: tray_flat_group
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
-image.alt.en: A green rice field
-image.alt.vi: Ruộng lúa xanh
-
-#### item tray_well
-label.en: Round dug hole
-label.vi: Hố đào tròn
-group: tray_hole_group
-image.brief: [ảnh] Nhìn từ miệng xuống một cái giếng đất vừa đào, chưa xây thành, thấy vách giếng có các lớp đất màu khác nhau; không có người, không có dây, gàu có chữ, không có nhãn. Ảnh khó tìm: không có thì lấy một hố đào tròn sâu thấy vách đất nhiều lớp (hố trồng cây lớn, hố khảo sát), nhãn đổi thành "Round dug hole" · "Hố đào tròn" và ghi vào file chọn ảnh. Từ khoá tìm ảnh (EN): hand dug well unlined soil wall
-image.alt.en: Looking down into a deep, round dug hole
-image.alt.vi: Nhìn xuống một hố đào tròn, sâu
-> Ảnh thật (designer 22/11, SK-063): không có ảnh giếng đất mới đào mà không có người, nên dùng phương án thay của brief: hố đào tròn sâu nhìn từ miệng xuống. Nhãn đổi từ "Newly dug well" · "Giếng mới đào" sang "Round dug hole" · "Hố đào tròn"; `alt` sửa theo ảnh. Key `tray_well` giữ (file chọn ảnh và bài mười bốn trỏ vào). Chạy lại `tts` cho hai chuỗi nhãn.
+#### card arrange_bedrock
+label.en: Bedrock
+label.vi: Đá gốc
+feedback.en: Solid rock in one piece. Is it at the top?
+feedback.vi: Khối đá rắn liền. Nó có nằm trên cùng không?
+image.brief: [hình vẽ] Bản cắt vuông 1:1 của hình gốc `explore_topsoil`, chỉ giữ khối đá gốc nâu đá liền một khối, không làm nhạt; không chữ, không mũi tên.
+image.alt.en: A solid block of rock
+image.alt.vi: Một khối đá rắn liền
+> Bốn thẻ bé đặt, thứ tự ô từ trên xuống (luật T2 SK-080); thẻ trong file không theo thứ tự đúng. Nhãn EN dài nhất mười một ký tự, VI mười hai. `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói tầng nào.
 
 ## Quiz
 
@@ -394,7 +340,7 @@ version: 1
 dok: 1
 prompt.en: Which one is topsoil?
 prompt.vi: Đâu là đất mặt?
-image.brief: Dùng lại hình `tray_lawn`. Từ khoá tìm ảnh (EN): flat green grass lawn
+image.brief: [ảnh] Một bãi cỏ xanh phẳng, chụp chéo gần mặt đất, không thấy đất bên dưới; không có người, không có đồ vật, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_lawn` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn. Từ khoá tìm ảnh (EN): flat green grass lawn
 image.alt.en: A flat green lawn
 image.alt.vi: Bãi cỏ xanh phẳng
 hint.en: Think where roots and worms live.
@@ -441,7 +387,7 @@ version: 1
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `tray_soil_pit`. Từ khoá tìm ảnh (EN): soil pit profile field USDA
+image.brief: [ảnh] Một hố đào sâu hình chữ nhật giữa cánh đồng, nhìn chéo xuống thành hố thấy các lớp đất màu khác nhau từ trên xuống; ưu tiên ảnh hố khảo sát đất của USDA NRCS (phạm vi công cộng); không có người trong hố, không có thước, xẻng, nhãn hay chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_soil_pit` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn; bài 14 dùng lại hình này. Từ khoá tìm ảnh (EN): soil pit profile field USDA
 image.alt.en: A deep pit dug in a field
 image.alt.vi: Hố đào sâu giữa đồng
 sentence.en: The solid layer at the very bottom is {1}.
@@ -489,7 +435,7 @@ prompt.en: What would you find in the topsoil?
 prompt.vi: Trong lớp đất mặt, em sẽ thấy những gì?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-image.brief: Dùng lại hình `tray_road_cut`. Từ khoá tìm ảnh (EN): road cut rock layers hillside
+image.brief: [ảnh] Một quả đồi bị xẻ ngang để làm đường, vách xẻ cao thấy rõ lớp đất trên cùng và nhiều lớp đá bên dưới, chụp từ bên kia đường; ưu tiên ảnh USGS (phạm vi công cộng); không có xe, không có người, không có biển báo có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_road_cut` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn; từ `layer` và bài 13 dùng lại hình này. Từ khoá tìm ảnh (EN): road cut rock layers hillside
 image.alt.en: A hill cut open beside a road
 image.alt.vi: Quả đồi bị xẻ bên đường
 hint.en: Think where living things can dig and grow.
@@ -533,7 +479,7 @@ version: 2
 dok: 2
 prompt.en: Put the layers in order, from top to bottom.
 prompt.vi: Xếp các lớp theo thứ tự, từ trên xuống dưới.
-image.brief: Dùng lại hình `tray_well`. Từ khoá tìm ảnh (EN): hand dug well unlined soil wall
+image.brief: [ảnh] Nhìn từ miệng xuống một hố đào tròn sâu (hố trồng cây lớn, hố khảo sát), thấy vách đất có các lớp màu khác nhau; không có người, không có dây, gàu, nhãn hay chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_well` về đây (SK-117 lô 5), giữ đúng ảnh designer đã chọn 22/11; bài 14 dùng lại hình này. Từ khoá tìm ảnh (EN): hand dug well unlined soil wall
 image.alt.en: Looking down into a deep, round dug hole
 image.alt.vi: Nhìn xuống một hố đào tròn, sâu
 answer: q4_topsoil, q4_subsoil, q4_broken, q4_bedrock
@@ -541,7 +487,7 @@ hint.en: Start with the layer where roots grow.
 hint.vi: Em bắt đầu từ lớp có rễ cây mọc nhé.
 explanation_correct.en: Dig a deep hole, and you pass all four.
 explanation_correct.vi: Đào một hố thật sâu là đi qua cả bốn lớp.
-> 22/11: `explanation_correct` đổi "well" · "giếng" thành "hole" · "hố" cho khớp món kệ `tray_well` nay là hố đào tròn (hình câu hỏi dùng lại ảnh đó). Chạy lại `tts` cho hai chuỗi.
+> 22/11: `explanation_correct` đổi "well" · "giếng" thành "hole" · "hố" cho khớp hình câu hỏi `q4` là hố đào tròn (ảnh gốc từ món khay cũ `tray_well`). Chạy lại `tts` cho hai chuỗi.
 explanation_wrong.en: Topsoil, subsoil, broken rock, then bedrock at the bottom.
 explanation_wrong.vi: Đất mặt, lớp đất dưới, đá vụn, rồi đá gốc dưới cùng.
 > DOK 2: xếp bốn lớp theo thứ tự, mỗi thẻ là ảnh chụp gần một lớp (không cho thấy vị trí). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. Gợi ý chỉ bước đầu, không nói cả chuỗi.
@@ -696,7 +642,7 @@ term.en: layer
 term.vi: lớp
 example.en: A road cut shows many layers.
 example.vi: Vách đất ven đường cho thấy nhiều lớp.
-image.brief: Dùng lại hình `tray_road_cut`. Từ khoá tìm ảnh (EN): road cut rock layers hillside
+image.brief: Dùng lại hình `q3`. Từ khoá tìm ảnh (EN): road cut rock layers hillside
 image.alt.en: A hill cut open beside a road
 image.alt.vi: Quả đồi bị xẻ bên đường
 > Ôn có chủ ý: `layer` là từ core ở *Bên trong Trái Đất*.
@@ -735,29 +681,27 @@ image.alt.vi: Vách đất, tô rõ lớp sẫm màu trên cùng
 - **Loại hình:** ảnh chụp thật (SK-063 mục E: bài 12 ưu tiên vách đất, bờ sông lở, giếng đào), trừ bốn ô Học, ba thẻ câu q2, thẻ `topsoil_card` là hình giấy cắt style E (phương án thay đã dùng 22/11, vì không có ảnh vách đất hợp lệ thấy đủ bốn lớp).
 - **Hình gốc mặt cắt đất** (một hình giấy cắt, bốn bản làm nổi): ô `explore_topsoil`, `explore_subsoil`, `explore_broken_rock`, `explore_bedrock`; ba thẻ câu q2 và thẻ `topsoil_card` dùng lại. Mỗi bản giữ rõ một lớp, các lớp khác làm nhạt hẳn (như ba bản quả bơ của *Bên trong Trái Đất*). Đá vụn, đá gốc tô nâu đá, cùng màu lớp vỏ ở *Bên trong Trái Đất* và bài mười ba, mười bốn.
 - **Ảnh chụp gần từng lớp (bốn):** `q1_topsoil`, `q4_subsoil`, `q1_broken`, `q1_bedrock`, cùng khung vuông, cùng cỡ, không thấy vị trí trên dưới. Dùng ở câu q1, q4, từ vựng, thẻ thưởng.
-- **Ảnh nơi thấy các lớp (kệ Chơi, sáu):** đồi xẻ làm đường, vách đất đỏ ven đường, bờ sông lở chụp gần, bờ suối, hố đào giữa đồng, hố đào tròn (`tray_well`; phương án thay của brief giếng mới đào, designer 22/11). Ba món bẫy: bãi cỏ, vũng nước trên đường đất (ảnh mới), ruộng lúa (dùng lại).
+- **Chơi (SK-117 lô 5): không ảnh chụp mới**, chỉ bốn bản cắt vuông 1:1 của hình giấy cắt gốc `explore_topsoil` (mỗi bản một dải lớp) và **một nền giấy cắt mới 5:6** (bốn dải đất phẳng, không chi tiết). **Ảnh gốc chuyển chỗ:** `tray_lawn` → hình câu `q1`; `tray_soil_pit` → `q2`; `tray_road_cut` → `q3` (từ `layer`, bài 13 trỏ theo); `tray_well` → `q4` (bài 14 trỏ theo); `tray_puddle` → từ `puddle` của `nuoc-doi-dang/nuoc-bay-hoi`. Ảnh thôi dùng: `tray_riverbank`, `tray_red_cut`, `tray_stream_bank`.
 - **Ảnh khác (hai):** cát vàng nhạt chụp gần, sỏi xám chụp gần (lựa chọn sai câu q5).
 - **Dùng lại từ bài khác:** bài một `quarry`; bài sáu `explore_slow`; bài tám `explore_jar`, `tray_sand`, `tray_rotting_leaves`, `tray_rain`, `clay`, `explore_organic`, `q6`; bài chín `q4_pale`, `q4_dark`; bài mười `earthworm`, `explore_roots`, `explore_humus`; bài mười một `explore_setup`; *Khủng long* bài một `q2_rice`.
-- **Dùng lại trong bài:** `tray_lawn` (hình câu q1), `tray_soil_pit` (hình câu q2), `tray_road_cut` (hình câu q3, từ `layer`), `tray_well` (hình câu q4), các bản hình giấy cắt mặt cắt đất (thẻ q2, thẻ thưởng), bốn ảnh chụp gần (q1, q4, từ vựng).
+- **Dùng lại trong bài:** `q1` (bãi cỏ), `q2` (hố khảo sát), `q3` (vách đồi xẻ, từ `layer`), `q4` (hố đào tròn), các bản hình giấy cắt mặt cắt đất (thẻ q2, thẻ thưởng), bốn ảnh chụp gần (q1, q4, từ vựng).
 - **Cùng kiểu trong một câu:** w1 ba hình vẽ (bài tám, chín); w3 ba hình vẽ kệ Chơi bài tám; q1, q4, q5 ảnh chụp gần cùng khung; q2 ba bản hình giấy cắt; q3 ba ảnh chụp.
 - **Thiên nhiên dữ dội:** bờ sông lở, vách đồi chụp không có nhà, người, xe; không cảnh sạt lở có thiệt hại (mục Thiên nhiên dữ dội ở `_topic.md`).
-- **Màu:** Học: Đất mặt `gi_dong`, Lớp đất dưới `vang_hoe`, Đá vụn `cham`, Đá gốc `do_son`. Chơi: Vách đất ven đường `vang_hoe`, Bờ sông lở `cham`, Hố đào `do_son`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: Đất mặt `gi_dong`, Lớp đất dưới `vang_hoe`, Đá vụn `cham`, Đá gốc `do_son`. Chơi `stack` không dùng màu giỏ.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: topsoil, subsoil, bedrock).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi: `arrange_board` `stack` (`arrange`, SK-117 lô 5): bốn tầng không nhãn, có `background_image` 5:6, bốn thẻ bé đặt, một cách xếp đúng. Khối `id:` để trống, chạy `ids`; `id` khay cũ `0c3679be-…` thôi dùng.
   - Khởi động: `single_choice` (w1, w3), `true_false` (w2, Đúng). DOK 1.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, ba lựa chọn, hai đúng), `order_sequence` (q4, `version` 2, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: soil_goes_down_forever`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon` (w1), `da-va-dat/da-bi-bao-mon-theo-thoi-gian` (w2), `da-va-dat/dat-gom-nhung-gi` (w3); cả ba đã có id. Misconception mới ở `_topic.md`, `id:` trống.
 - **Hình dùng lại từ bài mười** (`earthworm`, `explore_roots`, `explore_humus`): key mới của bài mười sau SK-063; designer làm bài mười trước hay cùng lúc.
 - **Bài `extension`** (SK-062 bảng 1c): `oak_lessons: []`.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Đồi bị xẻ làm đường, Bờ sông bị lở, Hố đào sâu giữa đồng → đạt;
-  - chạm Bãi cỏ → `has_limited`;
-  - chạm Vách đất đỏ ven đường, Bờ suối, Đồi bị xẻ làm đường (thiếu hố đào) → `missing.tray_hole_group`; chạm Hố đào tròn → `full`; bỏ Đồi bị xẻ làm đường, đặt Hố đào tròn → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Vách đất ven đường, Bờ sông lở, Hố đào · Không thấy các lớp".
+  - xếp Đất mặt, Lớp đất dưới, Đá vụn, Đá gốc từ trên xuống → `done`;
+  - đặt Đá gốc vào tầng trên cùng → thẻ nảy về, hiện `feedback`.
 - **Số từ EN trên một màn:** Học khoảng hai mươi bảy từ (mục tiêu 10, hướng dẫn 3, bốn nhãn 5, câu dài nhất 10, ô Từ mới 3). Quiz nhiều chữ nhất: q4 (câu hỏi 9, bốn thẻ 7, gợi ý 7), q6 (khoảng mười bảy).
 - **Từ EN có thể ngoài Starters/Movers:** topsoil, subsoil, bedrock, humus, layer, crust, crumbly, chunk, road cut, riverbank, pit, puddle, lawn, quarry, paler.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử EN "subsoil", "bedrock".

@@ -513,7 +513,7 @@ feedback.en: A dragonfly flies over ponds. It does not dig.
 feedback.vi: Chuồn chuồn bay trên ao, không đào đất.
 label.en: dragonfly
 label.vi: chuồn chuồn
-image.brief: Dùng lại hình `tray_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
+image.brief: Dùng lại hình `q3_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
 image.alt.en: A dragonfly
 image.alt.vi: Con chuồn chuồn
 
@@ -749,7 +749,7 @@ image.alt.vi: Con giun đất trên đất ẩm
   | `dat-gom-nhung-gi/tray_rotting_twig` cành mục | giỏ | 1 |
   | `dat-gom-nhung-gi/tray_rotting_leaves` lá mục | thẻ, hình câu q1 | 2 |
   | `tray_earthworm`, `tray_ants`, `tray_tree_roots`, `tray_rotting_log`, `tray_grass_roots` | thẻ | 1 mỗi ảnh |
-- **Dùng lại từ bài khác:** bài một `quarry`, `q1_rock`; lá khô `q2_leaves` (29/11: món gốc `tray_dry_leaf` của bài bảy đã bỏ ở SK-079, brief gốc chuyển về Explorer *Sinh vật sống ở đâu* bài ba `explore_dead`; designer trỏ `same_as` sang đó, hoặc chép mục nếu `same_as` không sang được nhóm tuổi khác); bài tám `soil`, `explore_organic`, `tray_rotting_leaves`, `tray_rotting_twig` (giỏ, SK-079), `q6`; bài chín `alluvial_soil`, `tray_coffee`, `tray_casuarina`, `q4_dark`, `q4_pale`, `q4_red`, `tray_desert`; *Khủng long* `q2_rice`, `tray_dragonfly`; *Hô hấp* bài một `w1`, `w1_balloon`, `w1_stone`.
+- **Dùng lại từ bài khác:** bài một `quarry`, `q1_rock`; lá khô `q2_leaves` (29/11: món gốc `tray_dry_leaf` của bài bảy đã bỏ ở SK-079, brief gốc chuyển về Explorer *Sinh vật sống ở đâu* bài ba `explore_dead`; designer trỏ `same_as` sang đó, hoặc chép mục nếu `same_as` không sang được nhóm tuổi khác); bài tám `soil`, `explore_organic`, `tray_rotting_leaves`, `tray_rotting_twig` (giỏ, SK-079), `q6`; bài chín `alluvial_soil`, `tray_coffee`, `tray_casuarina`, `q4_dark`, `q4_pale`, `q4_red`, `tray_desert`; *Khủng long* `q2_rice`, `q3_dragonfly`; *Hô hấp* bài một `w1`, `w1_balloon`, `w1_stone`.
 - **Gốc cho bài sau:** `earthworm` (bài mười một câu w1, bài mười hai câu q3); `explore_roots` (bài mười hai câu q3); `explore_humus` (bài mười hai câu q5, từ `humus`).
 - **Màu:** Học: Sống trong đất `vang_hoe`, Đường hầm `cham`, Rễ cây `gi_dong`, Mùn `do_son`. Giỏ: Con vật đào đất `cham`, Rễ cây `gi_dong`, Thứ đang mục `do_son`.
 

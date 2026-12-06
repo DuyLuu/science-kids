@@ -22,11 +22,11 @@
       "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "w2.w2_reading": {
-      "same_as": "tray.tray_book",
+      "same_as": "q1.q1_reading",
       "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "w2.w2_skipping": {
-      "same_as": "tray.tray_rope",
+      "same_as": "q1.q1_skipping",
       "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "w2.w2_sleeping": {
@@ -67,60 +67,37 @@
       "title": "A hand catching a falling ruler",
       "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Không có ảnh tay bắt thước rơi hợp giấy phép (Commons, lượt tìm 10/11), nên vẽ theo phương án trong brief; thước trơn, không vạch số."
     },
-    "tray.tray_arm": {
+    "arrange.tray_arm": {
       "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.tray.tray_arm.jpg",
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.arrange.tray_arm.jpg",
         "method": "drawn"
       },
       "title": "A mosquito on the skin of an arm",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người."
+      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (640 px) của hình tay có muỗi, ô mốc của Chơi `row`; `q3_bite` dùng lại. Khoá gốc cũ tray.tray_arm."
     },
-    "tray.tray_wire": {
+    "arrange.tray_nerves": {
       "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.tray.tray_wire.jpg",
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.arrange.tray_nerves.jpg",
         "method": "drawn"
       },
-      "title": "A piece of electric wire",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người."
+      "title": "A nerve with thin branches",
+      "note": "SK-117 lô 5 (designer 06/12): bản vuông 1:1 của `q4_nerve` (thêm nền kem hai dải trên dưới, giữ nguyên hình dây thần kinh)."
     },
-    "tray.tray_nerves": {
-      "same_as": "q4.q4_nerve"
-    },
-    "tray.tray_veins": {
+    "arrange.tray_brain": {
       "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.tray.tray_veins.jpg",
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.arrange.tray_brain.jpg",
         "method": "drawn"
       },
-      "title": "Blue lines under the skin of a wrist",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người."
+      "title": "A brain",
+      "note": "SK-117 lô 5 (designer 06/12): bản vuông 1:1 của `nao-dieu-khien-co-the/q2_brain` (thêm nền kem hai dải trên dưới)."
     },
-    "tray.tray_spinal": {
+    "arrange.arrange_scratch": {
       "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.tray.tray_spinal.jpg",
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.arrange.arrange_scratch.jpg",
         "method": "drawn"
       },
-      "title": "The spinal cord inside the backbone",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người."
-    },
-    "tray.tray_fingertip": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.tray.tray_fingertip.jpg",
-        "method": "drawn"
-      },
-      "title": "A fingertip touching a table",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người."
-    },
-    "tray.tray_can_phone": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.tray.tray_can_phone.jpg",
-        "method": "drawn"
-      },
-      "title": "Two tin cans joined by a string",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người."
-    },
-    "tray.tray_brain": {
-      "same_as": "q2.q2_brain",
-      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
+      "title": "A hand scratching an arm",
+      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (640 px) của `explore_from_brain`: bàn tay đang gãi và cánh tay."
     },
     "q1": {
       "same_as": "learn.explore.explore_nerves"
@@ -177,7 +154,7 @@
       "same_as": "learn.explore.explore_nerves"
     },
     "q3.q3_bite": {
-      "same_as": "tray.tray_arm",
+      "same_as": "arrange.tray_arm",
       "note": "Dùng lại hình vẽ con muỗi trên cánh tay của kệ Chơi (thay ảnh explore_to_brain) để bốn lựa chọn câu q3 cùng là hình vẽ."
     },
     "q3.q3_scratch": {
@@ -208,11 +185,11 @@
       "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Hình câu hỏi: không có ảnh bàn chân tâng cầu hợp giấy phép mà không lộ mặt; vẽ đôi chân bạn nhỏ đá cầu lông gà trên sân gạch. Ba lựa chọn của câu cũng là hình vẽ."
     },
     "q4.q4_heart": {
-      "same_as": "tray.tray_heart",
-      "lesson": "ho-hap/duong-di-cua-khong-khi"
+      "same_as": "vocab.heart",
+      "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "q4.q4_stomach": {
-      "same_as": "tray.tray_stomach",
+      "same_as": "vocab.stomach",
       "lesson": "ho-hap/duong-di-cua-khong-khi"
     },
     "q4.q4_nerve": {
@@ -270,7 +247,12 @@
       "same_as": "q1.q1_messages"
     },
     "vocab.spinal_cord": {
-      "same_as": "tray.tray_spinal"
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.vocab.spinal_cord.jpg",
+        "method": "drawn"
+      },
+      "title": "The spinal cord inside the backbone",
+      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_spinal` chuyển về từ `spinal_cord`."
     },
     "vocab.backbone": {
       "same_as": "q2.q2_back"

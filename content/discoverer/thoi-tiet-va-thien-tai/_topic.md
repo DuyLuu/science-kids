@@ -142,11 +142,11 @@ tier: 2
 
 ### 04-lu-lut-va-han-han
 thinking_tool: causal_chain
-play: none
+play: arrange_board/row
 q5: true_false
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 TF, nên bậc 1 (thấp hơn bài 3). Đích (SK-079): `arrange_board/row` mưa to nơi xa → nước đổ về sông → sông tràn ngập ở đây, mắt giữa trống (bậc 2); pilot loại (b), chưa có Chơi tới mốc 16/1.
+tier: 2
+> SK-117 lô 5: `row` năm ô, hai ô mốc hai đầu (mưa to ở nơi xa · sông tràn bờ), ba thẻ giữa bé đặt: nước chảy xuống suối → sông mang nước đi xa → sông đầy nước (bậc 2, không nhãn mũi tên). Như Bảng rà; câu 5 TF vẫn bậc 1, bài tính bậc 2.
 
 ### 05-sat-lo-dat-va-lu-quet
 thinking_tool: cluster

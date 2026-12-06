@@ -119,7 +119,7 @@ feedback.en: Your stomach holds and mixes your food.
 feedback.vi: Dạ dày chứa và nhào trộn thức ăn.
 label.en: stomach
 label.vi: dạ dày
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 

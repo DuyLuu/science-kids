@@ -398,7 +398,7 @@ feedback.en: A puddle is rain lying on top of the ground.
 feedback.vi: Vũng nước là nước mưa đọng trên mặt đất.
 label.en: puddle
 label.vi: vũng nước
-image.brief: Dùng lại hình `tray_puddle` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): puddle on dirt path
+image.brief: Dùng lại hình `puddle` ở bài `nuoc-doi-dang/nuoc-bay-hoi`. Từ khoá tìm ảnh (EN): puddle on dirt path
 image.alt.en: A puddle on a flat dirt path
 image.alt.vi: Vũng nước trên đường đất phẳng
 

@@ -63,119 +63,59 @@
       "title": "Three rocks in a row",
       "note": "Designer (agent) 11/11 tách nền từng ảnh, đặt thành một hàng ngang trên cùng nền kem, cùng cỡ; không chữ, không số, không mũi tên. Trái sang phải: đá phấn, đá cẩm thạch, đá hoa cương. SK-047 16/11 (designer, sửa lại sau khi tester kiểm iPhone 16): hình vuông 1024, hàng ba hòn đá rộng 740 ở giữa. Trang Học Discoverer là khung dọc 0,78–0,9:1 (đo từ code ExplorerLearnStep.pagePicture), nên ảnh 4:3 chỉ còn thấy 600–680 px giữa; bản 4:3 cũ (hàng 991 px) và bản 4:3 rộng 760 đều mất mép hòn đầu và hòn cuối. Hình vuông thấy ít nhất 795 px giữa ở trang Học, thấy trọn ở thẻ ý chính 136, khung Từ mới 4:3 và câu Đ/S w2 của bài 4 (329×224). Câu q1 không hiện hình câu hỏi (ba lựa chọn đều có hình)."
     },
-    "tray.tray_marble": {
-      "same_as": "vocab.marble"
-    },
-    "tray.tray_tofu": {
+    "arrange.tray_marble": {
       "composed": {
-        "file": "content/images/composed/da-va-dat/b03-tray.tray_tofu.jpg",
+        "file": "content/images/composed/da-va-dat/da-nao-cung-hon.arrange.tray_marble.jpg",
         "parts": [
           {
             "source": "Wikimedia Commons",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Northern_tofu.jpg",
-            "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Northern_tofu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "title": "Northern tofu",
-            "author": "Fumikas Sagisavas",
-            "license": "CC0 1.0",
-            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "crop": {
-              "left": 0.07,
-              "top": 0.53,
-              "width": 0.29,
-              "height": 0.32
-            }
-          }
-        ]
-      },
-      "title": "A white block of tofu",
-      "note": "Designer (agent) 12/11: cắt một ô đậu phụ của tấm đậu lớn (ảnh CC0, không có chữ), bo góc thành một miếng, đặt trên nền trắng ngà như các mẫu đá của kệ; không bao bì, không chữ."
-    },
-    "tray.tray_dark_rock": {
-      "same_as": "tray_dark_rock",
-      "lesson": "be-mat-trai-dat/nui-lua"
-    },
-    "tray.tray_soapstone": {
-      "composed": {
-        "file": "content/images/composed/da-va-dat/b03-tray.tray_soapstone.jpg",
-        "parts": [
-          {
-            "source": "Wikimedia Commons",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Soapstone_1_(14805103732).jpg",
-            "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Soapstone_1_%2814805103732%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "title": "Soapstone 1 (14805103732)",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Marble_(Murphy_Marble,_Ordovician;_quarry_near_Tate,_Georgia,_USA)_(16268833583).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Marble_%28Murphy_Marble%2C_Ordovician%3B_quarry_near_Tate%2C_Georgia%2C_USA%29_%2816268833583%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Marble (Murphy Marble, Ordovician; quarry near Tate, Georgia, USA) (16268833583)",
             "author": "James St. John",
             "license": "CC BY 2.0",
             "license_url": "https://creativecommons.org/licenses/by/2.0"
           }
         ]
       },
-      "title": "A grey-green rock",
-      "note": "Designer (agent) 11/11 tách mẫu khỏi nền ảnh gốc, đặt giữa nền trắng ngà #F7F6F4 có bóng mềm, để mọi mẫu trong một câu, một kệ cùng nền (Quy ước hình mục ba); không chữ, không nhãn. Designer (agent) 11/11: ảnh gốc là cận cảnh mặt đá (không có ảnh mẫu cầm tay hợp lệ), nên cắt mặt đá theo hình một hòn đá, thêm sáng tối nhẹ và bóng, đặt trên nền trắng ngà như các mẫu khác (Quy ước hình mục ba)."
+      "title": "A white rock with grey lines",
+      "note": "SK-117 lô 5 (designer 06/12): bản vuông 1:1 của mẫu đá (thêm nền trắng ngà hai dải trên dưới, giữ nguyên mẫu), cùng các phần ảnh nguồn như bản 4:3 `vocab.marble`. Khoá gốc cũ tray.tray_marble."
     },
-    "tray.tray_candle": {
+    "arrange.tray_chalk": {
       "composed": {
-        "file": "content/images/composed/da-va-dat/b03-tray.tray_candle.jpg",
+        "file": "content/images/composed/da-va-dat/da-nao-cung-hon.arrange.tray_chalk.jpg",
         "parts": [
           {
             "source": "Wikimedia Commons",
-            "source_url": "https://commons.wikimedia.org/wiki/File:White_candle_(transparent).png",
-            "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/White_candle_%28transparent%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "title": "White candle (transparent)",
-            "author": "Original image by: William Warby Extended and background removal with Pixelcut/Pixa by: Perquirius",
-            "license": "CC BY 2.0",
-            "license_url": "https://creativecommons.org/licenses/by/2.0",
-            "crop": {
-              "left": 0,
-              "top": 0.33,
-              "width": 1,
-              "height": 0.67
-            }
-          }
-        ]
-      },
-      "title": "A white candle",
-      "note": "Designer (agent) 11/11: cắt bỏ ngọn lửa của ảnh nến, tách nền, đặt trên nền trắng ngà như các mẫu đá của kệ."
-    },
-    "tray.tray_chalk": {
-      "same_as": "vocab.chalk"
-    },
-    "tray.tray_granite": {
-      "same_as": "granite",
-      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
-    },
-    "tray.tray_eraser": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Eraser_(4360428119).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Eraser_%284360428119%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Eraser (4360428119)",
-      "author": "sarah.mckenzie11",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Cục tẩy hồng không in chữ trên nền trơn (đề xuất đổi brief \"trắng\" thành \"hồng\")."
-    },
-    "tray.tray_limestone": {
-      "composed": {
-        "file": "content/images/composed/da-va-dat/b03-tray.tray_limestone.jpg",
-        "parts": [
-          {
-            "source": "Wikimedia Commons",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Limestone_(Sisson_Member,_St._Louis_Limestone,_Middle_Mississippian;_Putnam_County,_Indiana,_USA)_(34806273141).jpg",
-            "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Limestone_%28Sisson_Member%2C_St._Louis_Limestone%2C_Middle_Mississippian%3B_Putnam_County%2C_Indiana%2C_USA%29_%2834806273141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "title": "Limestone (Sisson Member, St. Louis Limestone, Middle Mississippian; Putnam County, Indiana, USA) (34806273141)",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Chalk_(Annona_Chalk,_Upper_Cretaceous;_White_Cliffs_of_the_Little_River,_Arkansas,_USA)_(40795385595).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Chalk_%28Annona_Chalk%2C_Upper_Cretaceous%3B_White_Cliffs_of_the_Little_River%2C_Arkansas%2C_USA%29_%2840795385595%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Chalk (Annona Chalk, Upper Cretaceous; White Cliffs of the Little River, Arkansas, USA) (40795385595)",
             "author": "James St. John",
             "license": "CC BY 2.0",
-            "license_url": "https://creativecommons.org/licenses/by/2.0",
-            "crop": {
-              "left": 0.4,
-              "top": 0.25,
-              "width": 0.24,
-              "height": 0.37
-            }
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
           }
         ]
       },
-      "title": "A pale grey rock",
-      "note": "Designer (agent) 11/11 tách mẫu khỏi nền ảnh gốc, đặt giữa nền trắng ngà #F7F6F4 có bóng mềm, để mọi mẫu trong một câu, một kệ cùng nền (Quy ước hình mục ba); không chữ, không nhãn. Cắt mặt một hòn ở giữa ảnh nhiều hòn đá vôi, tạo hình hòn đá (nền ảnh gốc cùng màu đá, không tách được)."
+      "title": "A white rock",
+      "note": "SK-117 lô 5 (designer 06/12): bản vuông 1:1 của mẫu đá (thêm nền trắng ngà hai dải trên dưới, giữ nguyên mẫu), cùng các phần ảnh nguồn như bản 4:3 `vocab.chalk`. Khoá gốc cũ tray.tray_chalk."
+    },
+    "arrange.tray_granite": {
+      "composed": {
+        "file": "content/images/composed/da-va-dat/da-nao-cung-hon.arrange.tray_granite.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Barre_Granite_(granodiorite,_Barre_Pluton,_~380_Ma,_Devonian;_Barre_Granite_Quarry_District,_Washington_County,_Vermont,_USA)_(14620311659).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Barre_Granite_%28granodiorite%2C_Barre_Pluton%2C_~380_Ma%2C_Devonian%3B_Barre_Granite_Quarry_District%2C_Washington_County%2C_Vermont%2C_USA%29_%2814620311659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Barre Granite (granodiorite, Barre Pluton, ~380 Ma, Devonian; Barre Granite Quarry District, Washington County, Vermont, USA) (14620311659)",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        ]
+      },
+      "title": "A grey rock",
+      "note": "SK-117 lô 5 (designer 06/12): bản vuông 1:1 của mẫu đá (thêm nền trắng ngà hai dải trên dưới, giữ nguyên mẫu), cùng các phần ảnh nguồn như bản 4:3 `vocab.granite`. Khoá gốc cũ tray.tray_granite."
     },
     "q1": {
       "same_as": "learn.explore.explore_properties"
@@ -244,7 +184,28 @@
       "same_as": "q1.q1_spoon"
     },
     "q3.q3_limestone": {
-      "same_as": "tray.tray_limestone"
+      "composed": {
+        "file": "content/images/composed/da-va-dat/b03-tray.tray_limestone.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Limestone_(Sisson_Member,_St._Louis_Limestone,_Middle_Mississippian;_Putnam_County,_Indiana,_USA)_(34806273141).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Limestone_%28Sisson_Member%2C_St._Louis_Limestone%2C_Middle_Mississippian%3B_Putnam_County%2C_Indiana%2C_USA%29_%2834806273141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Limestone (Sisson Member, St. Louis Limestone, Middle Mississippian; Putnam County, Indiana, USA) (34806273141)",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "crop": {
+              "left": 0.4,
+              "top": 0.25,
+              "width": 0.24,
+              "height": 0.37
+            }
+          }
+        ]
+      },
+      "title": "A pale grey rock",
+      "note": "Designer (agent) 11/11 tách mẫu khỏi nền ảnh gốc, đặt giữa nền trắng ngà #F7F6F4 có bóng mềm, để mọi mẫu trong một câu, một kệ cùng nền (Quy ước hình mục ba); không chữ, không nhãn. Cắt mặt một hòn ở giữa ảnh nhiều hòn đá vôi, tạo hình hòn đá (nền ảnh gốc cùng màu đá, không tách được). SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_limestone` chuyển về lựa chọn `q3_limestone`."
     },
     "q3.q3_chalk": {
       "same_as": "vocab.chalk"
@@ -261,7 +222,22 @@
       "lesson": "da-va-dat/nhin-ky-cac-loai-da"
     },
     "q4.q4_soapstone": {
-      "same_as": "tray.tray_soapstone"
+      "composed": {
+        "file": "content/images/composed/da-va-dat/b03-tray.tray_soapstone.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Soapstone_1_(14805103732).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Soapstone_1_%2814805103732%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Soapstone 1 (14805103732)",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        ]
+      },
+      "title": "A grey-green rock",
+      "note": "Designer (agent) 11/11 tách mẫu khỏi nền ảnh gốc, đặt giữa nền trắng ngà #F7F6F4 có bóng mềm, để mọi mẫu trong một câu, một kệ cùng nền (Quy ước hình mục ba); không chữ, không nhãn. Designer (agent) 11/11: ảnh gốc là cận cảnh mặt đá (không có ảnh mẫu cầm tay hợp lệ), nên cắt mặt đá theo hình một hòn đá, thêm sáng tối nhẹ và bóng, đặt trên nền trắng ngà như các mẫu khác (Quy ước hình mục ba). SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_soapstone` chuyển về lựa chọn `q4_soapstone`."
     },
     "q4.q4_granite": {
       "same_as": "granite",

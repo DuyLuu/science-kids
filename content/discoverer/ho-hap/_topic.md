@@ -96,7 +96,7 @@ note: Ba bài đầu chủ đề dạy phổi của người, nên trẻ dễ co
 ## Lộ trình
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12". Bài `04-giu-phoi-khoe` lưu kho, không có khối.
-> Đường bậc hiện có: 1 · 1 · 1 · 2. Cảnh báo dự kiến: `topic_play_variety` (một dạng), `topic_format_unused` (`order_sequence`), `topic_last_not_capstone`.
+> Đường bậc sau SK-117 lô 4 (06/12): 1 · 1 · 2 · 2; ba dạng Chơi (`sort_into_groups`, `arrange_board/row`, `arrange_board/axis`). Cảnh báo dự kiến: `topic_format_unused` (`order_sequence`), `topic_last_not_capstone` (bài 04 giữ capstone ở dòng riêng, bậc 2, như SK-081).
 
 ### 01-vi-sao-ta-phai-tho
 thinking_tool: cluster
@@ -108,19 +108,19 @@ tier: 1
 
 ### 02-duong-di-cua-khong-khi
 thinking_tool: sequence
-play: none
+play: arrange_board/row
 q5: true_false
 q6: true_false
 tier: 1
-> Hiện tại: khay cũ, câu 5 TF, nên bậc 1. Đích (SK-079): `arrange_board/row` lối vào → khí quản → phổi, có mũi tên, không mắt trống (bậc 1); pilot loại (b), chưa có Chơi tới mốc 16/1.
+> SK-117 lô 4 (06/12): Chơi `arrange_board/row` ba thẻ mũi → khí quản → phổi, có mũi tên, không ô mốc (bậc 1).
 
 ### 03-tho-khi-chay-nhay
 thinking_tool: spectrum
-play: none
+play: arrange_board/axis
 q5: true_false
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 TF, nên bậc 1. Đích (SK-079): `arrange_board/axis` ngồi yên → đi bộ → chạy, thở chậm → nhanh, không số đo (bậc 2); pilot loại (b).
+tier: 2
+> SK-117 lô 4 (06/12): Chơi `arrange_board/axis` bốn ô, một ô mốc: đọc truyện → đi bộ → nhảy dây → chạy thi, thở chậm → thở nhanh, không số đo (bậc 2). Lệch Bảng rà: thêm thẻ nhảy dây (xem bài).
 
 ### 04-moi-loai-tho-mot-kieu
 thinking_tool: cluster
@@ -242,7 +242,7 @@ capstone: true
 | `khung-long-la-gi/w3_cat`: mèo mướp trên bậc thềm | — | 1 (tray_cat); 2 (w1_cat) |
 | `khung-long-la-gi/w3_hen`: gà mái trong sân | — | 1 (q3_hen) |
 | `trai-dat-rat-lau-ve-truoc/w1_buffalo`: con trâu bên suối | — | 1 (tray_buffalo); 3 (câu w2) |
-| `trai-dat-rat-lau-ve-truoc/tray_frog`: ếch trên lá sen | — | 1 (q3_frog) |
+| `trai-dat-rat-lau-ve-truoc/q3_frog`: ếch trên lá sen | — | 1 (q3_frog) |
 | `trai-dat-rat-lau-ve-truoc/t_rex`: bộ xương khủng long bạo chúa | — | 1 (câu w2) |
 | `trai-dat-rat-lau-ve-truoc/q1`: đồng hồ cát | — | 3 (`explore_count`, câu q2, từ `breath`) |
 | `trai-dat-rat-lau-ve-truoc/w1_elephant`: voi châu Á non | — | 2 (thẻ `elephant`) |
@@ -255,20 +255,20 @@ capstone: true
 | `vi-sao-ta-phai-tho/tray_sparrow`: chim sẻ | 1 | 2 (w1_sparrow) |
 | `vi-sao-ta-phai-tho/q3_pinwheel`: chong chóng | 1 | 1 (câu q6); 2 (câu q5) |
 | `duong-di-cua-khong-khi/explore_nose`, `explore_windpipe`, `explore_lungs`: sơ đồ đường thở tô mũi, khí quản, phổi | 2 | 2 (q3, từ vựng; không còn ở q1 từ rà chữ 10/11 N1); 3 (w1) |
-| `duong-di-cua-khong-khi/tray_nose`, `tray_heart`, `tray_stomach`: hình vẽ mũi nhìn nghiêng, tim, dạ dày | 2 | chủ đề *Não bộ và giác quan* (SK-037) dùng lại; main session chốt 10/11 (tester n13) |
-| `duong-di-cua-khong-khi/tray_windpipe`, `tray_food_pipe`, `tray_stomach`: hình vẽ khí quản, thực quản, dạ dày | 2 | 2 (q2, từ `stomach`); 4 (q5) |
-| `duong-di-cua-khong-khi/tray_heart`: hình vẽ trái tim | 2 | 3 (từ `heart`) |
+| `duong-di-cua-khong-khi/tray_nose`, `tho-khi-chay-nhay/heart`, `duong-di-cua-khong-khi/stomach`: hình vẽ mũi nhìn nghiêng, tim, dạ dày (SK-117 lô 4: tim và dạ dày đổi chỗ gốc, trước là `tray_heart`, `tray_stomach`) | 2 · 3 | chủ đề *Não bộ và giác quan* (SK-037) dùng lại; main session chốt 10/11 (tester n13). Con trỏ ở chủ đề đó đã đổi khoá (06/12) |
+| `duong-di-cua-khong-khi/tray_windpipe`, `q2_food_pipe`, `stomach`: hình vẽ khí quản, thực quản, dạ dày (lô 4: thực quản trước là `tray_food_pipe`) | 2 | 2 (q2, từ `stomach`); 4 (q5) |
+| `tho-khi-chay-nhay/heart`: hình vẽ trái tim (lô 4: gốc chuyển từ `duong-di-cua-khong-khi/tray_heart`) | 3 | *Não bộ và giác quan* |
 | `duong-di-cua-khong-khi/tray_lungs`: hình vẽ hai lá phổi | 2 | 3 (thẻ `busy_lungs`) |
 | `duong-di-cua-khong-khi/q6`: bạn nhỏ nằm ngửa, gấu bông trên bụng | 2 | 4 (câu w2) |
 | `tho-khi-chay-nhay/tray_rope`: dây nhảy | 3 | 3 (q1, q2_jumps); 4 (w1_skipping, tray_rope) |
-| `tho-khi-chay-nhay/tray_ball`: quả bóng trên sân cỏ | 3 | 4 (tray_ball, từ `healthy`) |
+| `tho-khi-chay-nhay/tray_ball`: quả bóng trên sân cỏ (**lô 4: món bỏ khỏi Chơi bài ba, chưa có chỗ gốc**) | 3 | chỉ bài bốn lưu kho `04-giu-phoi-khoe` còn trỏ |
 | `tho-khi-chay-nhay/q3_chess`, `q3_hammock`: bàn cờ vua, cái võng | 3 | 4 (w1) |
 | `tho-khi-chay-nhay/q1`: sân trường vắng | 3 | 3 (q3); 4 (w1) |
 | `vi-sao-ta-phai-tho/q2_gills`: cận mang cá | 1 | 4 mới (ô `explore_gills`, thẻ q2_gills; SK-063) |
 | `vi-sao-ta-phai-tho/whale`: cá voi thở trên mặt biển | 1 | 4 mới (ô `explore_all`, món tray_whale; SK-063) |
 | `vi-sao-ta-phai-tho/tray_shrimp`, `q4`, `tray_sparrow`, `w1` | 1 | 4 mới (q3_shrimp, hình câu q3); *Não bộ* bài một (w3_sparrow, hình câu w3; SK-063) |
 | `moi-loai-tho-mot-kieu/explore_skin`, `explore_holes`, `q3_shark` (ảnh mới SK-063) | 4 mới | 4 mới (q4, thẻ q2_holes, từ `skin`, `breathing_holes`, `gills`) |
-| Hình của chủ đề khác dùng ở bài bốn mới (SK-063) | — | `khung-long/trai-dat-rat-lau-ve-truoc/tray_frog`, `tray_dragonfly`; `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat/explore_land`, `tray_sea`, `q5_same`, `tray_pond`; `be-mat-trai-dat/dong-dat-va-song-than/w2`, `q2`; Explorer `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/tray_goldfish`, `con-trung-va-con-vat-nhieu-chan/tray_ant`, `explore_crabs`, `explore_insects`, `con-vat-an-gi/q1_worm`, `ca-va-luong-cu/explore_tadpoles`, `noi-song-tren-trai-dat/bien-va-dai-duong/tray_sea_turtle`, `sa-mac/explore_sahara` |
+| Hình của chủ đề khác dùng ở bài bốn mới (SK-063) | — | `khung-long/trai-dat-rat-lau-ve-truoc/q3_frog`, `q3_dragonfly`; `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat/explore_land`, `tray_sea`, `q5_same`, `tray_pond`; `be-mat-trai-dat/dong-dat-va-song-than/w2`, `q2`; Explorer `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/tray_goldfish`, `con-trung-va-con-vat-nhieu-chan/tray_ant`, `explore_crabs`, `explore_insects`, `con-vat-an-gi/q1_worm`, `ca-va-luong-cu/explore_tadpoles`, `noi-song-tren-trai-dat/bien-va-dai-duong/tray_sea_turtle`, `sa-mac/explore_sahara` |
 
 **Đáp án Đúng/Sai** (rút kinh nghiệm SK-031 N1: không theo một kiểu; đã đối chiếu `answer` của bốn bài)
 

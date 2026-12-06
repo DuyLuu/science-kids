@@ -743,7 +743,7 @@ image.alt.vi: Bên trong động Phong Nha
   | `tray_banyan` | thẻ, q3_banyan | 2 |
   | `tray_wind_rock` | thẻ | 1 |
   | `q1_digger`, `q1_chisel` | q1 | 1 mỗi ảnh |
-- **Dùng lại từ bài khác:** SK-063: w1 nay dùng `q4` của *Đất và nước trên Trái Đất* (hình câu hỏi), `marble`, `chalk` (bài ba), `tray_slate` (bài hai); bỏ bột xi măng `q2` và `laterite` của bài lưu kho *Đá dùng làm gì?*. Giữ: `tray_limestone`, `explore_scratch` (bài ba); `granite`, `tray_sandstone` (bài hai); `explore_erupt` (*Núi lửa*); `tray_rock_print` (*Hoá thạch kể chuyện khủng long*).
+- **Dùng lại từ bài khác:** SK-063: w1 nay dùng `q4` của *Đất và nước trên Trái Đất* (hình câu hỏi), `marble`, `chalk` (bài ba), `tray_slate` (bài hai); bỏ bột xi măng `q2` và `laterite` của bài lưu kho *Đá dùng làm gì?*. Giữ: `q3_limestone`, `explore_scratch` (bài ba); `granite`, `tray_sandstone` (bài hai); `explore_erupt` (*Núi lửa*); `tray_rock_print` (*Hoá thạch kể chuyện khủng long*).
 - **Bài khác dùng lại hình của bài này** (bảng Hình dùng chung): `explore_weathering` (bài tám w1, bài mười lăm w2), `explore_erosion` (bài tám w1, bài mười hai, bài mười lăm w2). Không dùng `explore_weathering` làm hình câu w2 bài mười một.
 - **Cùng kiểu trong một câu:** w1 ba ảnh đá (cận cảnh tường đá ong cắt sát); q1 ba hình vẽ của Học và Chơi; q2 ba ảnh cận mặt đá; q3 bốn hình vẽ kệ Chơi; q4 ba ảnh phong cảnh; q5 ba hình vẽ bờ sông.
 - **Màu:** Học: lực tự nhiên `vang_hoe`, phong hoá `gi_dong`, xói mòn `cham`, làm chậm lại `do_son`. Giỏ: nước `cham`, gió `vang_hoe`, cây `gi_dong`.

@@ -19,7 +19,7 @@ vi: Đường đi của không khí: mũi, khí quản, phổi
 en: I can say how air gets to my lungs.
 vi: Em kể được không khí đi tới phổi như thế nào.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-036, ngày 10/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` sau bài một (câu w1, w2 trỏ về bài một).
-> Bài cốt lõi (`core`) và là bài sửa misconception chính của chủ đề, `air_goes_to_belly`: ý chính ba, ô Phổi, ô Thức ăn và không khí, nhóm `limit` ở phần Chơi (dạ dày, thực quản), lựa chọn sai ở câu q1 và q4, và câu q6 (gắn key, Na nói đúng).
+> Bài cốt lõi (`core`) và là bài sửa misconception chính của chủ đề, `air_goes_to_belly`: ý chính ba, ô Phổi, ô Thức ăn và không khí, lựa chọn sai ở câu q1 và q4, và câu q6 (gắn key, Na nói đúng).
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, câu ô Học một câu tối đa mười hai chữ. Nháp AI.
 
 ## Ý chính
@@ -164,7 +164,7 @@ examples.3.vi: cuối ống chia thành hai ống nhỏ hơn
 examples.4.en: food goes down another tube
 examples.4.vi: thức ăn đi xuống một ống khác
 > [CẦN KIỂM] Khí quản có những vòng sụn hình chữ C; sờ nhẹ phía trước cổ thấy được (biên tập nhớ). Hai ống nhỏ là phế quản (ý chính hai).
-> Ví dụ bốn chuẩn bị ô Thức ăn và không khí và món bẫy thực quản ở phần Chơi.
+> Ví dụ bốn chuẩn bị ô Thức ăn và không khí và các lựa chọn thực quản, dạ dày ở Quiz.
 
 #### group explore_lungs
 label.en: Lungs
@@ -215,131 +215,62 @@ term_keys: nostril, windpipe, lungs
 
 ## Chơi
 
-> Bé dựng đường đi của không khí: chọn một lối vào (mũi hoặc miệng), một ống dẫn (khí quản), một nơi không khí tới (phổi). Đạt khi đủ ba nhóm và không chọn bộ phận nào không nằm trên đường của không khí. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay bốn ô Học:
-> - thực quản là bẫy chính: cũng là một ống, cũng bắt đầu từ họng (ô Khí quản, ví dụ bốn);
-> - dạ dày là bẫy của misconception `air_goes_to_belly`;
-> - tim và xương sườn nằm ngay cạnh phổi, nhưng không khí không đi qua.
-> - Hai nhóm "Ống dẫn khí" và "Nơi không khí tới" mỗi nhóm chỉ có một món, vì đường thở chỉ có một ống chính và một nơi tới. Bé vẫn phải chọn giữa khí quản và thực quản, giữa phổi và dạ dày.
->
-> Mọi món là hình tự vẽ cùng nét (bộ phận bên trong cơ thể), kể cả mũi và miệng.
+> SK-117 lô 4 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `1f63f7dc-…` thôi dùng) đổi sang `arrange_board` `row` có mũi tên (`sequence`): mũi → khí quản → phổi. Ba thẻ hình tự vẽ có sẵn, không ô mốc, không nhãn mũi tên, bậc theo `_topic.md` (xem Lộ trình).
+> Trò chơi dùng ngay ý chính hai và bốn ô Học: không khí đi vào mũi, xuống khí quản, tới phổi. Ba hình dùng lại, **không hình mới**; hình tự vẽ cùng nét (bộ phận bên trong cơ thể).
+> **Lệch Bảng rà:** không có. Thực quản, dạ dày, tim, xương sườn, miệng bỏ khỏi Chơi (chúng là bẫy của khay cũ). `air_goes_to_belly` vẫn được bắt ở câu q6 (Quiz) và ô Học "Thức ăn và không khí"; Chơi không còn thẻ dạ dày.
+> **Ảnh gốc chuyển chỗ:** `tray_stomach` → từ `stomach`; `tray_food_pipe` → lựa chọn `q2_food_pipe`; `tray_ribs` → từ `ribs`; `tray_heart` → từ `heart` của bài *Thở khi chạy nhảy*. `tray_mouth` không còn dùng ở đâu, bỏ hẳn. Giữ khoá `tray_nose`, `tray_windpipe`, `tray_lungs` cho ba thẻ vì ảnh gốc nằm ở thẻ đó.
+> Ba thẻ hình vẽ, cắt vuông 1:1 (nền kem trơn, cùng nét).
 
-### tray
-id: 1f63f7dc-5692-4d92-9e9e-82b6521ac39d
-type: build_tray
+### arrange
+id: 7a3f079a-9172-4a5e-beaa-d7f9b1c03072
+type: arrange_board
 version: 1
-prompt.en: Help the air get to the lungs
-prompt.vi: Giúp không khí đi tới phổi
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a way in, a tube, and where air goes.
-messages.start.vi: Em chọn một lối vào, một ống dẫn và nơi không khí tới nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! That is the journey of air.
-messages.balanced.vi: Tuyệt! Đó là đường đi của không khí.
-messages.has_limited.en: Air does not go there.
-messages.has_limited.vi: Không khí không đi tới đó.
-> Một lời nhắn chung cho bốn món bẫy, nói lý do. Riêng dạ dày, câu q6 nói rõ hơn vì sao bụng nhấp nhô. Rà chữ tester 10/11 (n4): bỏ vế "Tap it to take it off" · "Em chạm vào để bỏ ra nhé", vì trùng `messages.full` và ba bài kia chỉ nói lý do.
-messages.missing.tray_in.en: You still need a way for air to get in.
-messages.missing.tray_in.vi: Em còn thiếu một lối cho không khí đi vào.
-messages.missing.tray_tube.en: You still need the tube for air.
-messages.missing.tray_tube.vi: Em còn thiếu cái ống dẫn không khí.
-messages.missing.tray_end.en: You still need the place air goes to.
-messages.missing.tray_end.vi: Em còn thiếu nơi không khí đi tới.
+layout: row
+prompt.en: Put the air path in order.
+prompt.vi: Em xếp đường đi của không khí theo thứ tự.
+messages.start.en: Which part lets the air in first?
+messages.start.vi: Bộ phận nào cho không khí vào đầu tiên?
+messages.done.en: Great! Nose first, then windpipe, then lungs.
+messages.done.vi: Tuyệt! Mũi trước, rồi khí quản, rồi phổi.
+> `prompt` sáu từ; `start` bảy từ; `done` hai câu, một và sáu từ (EN bốn mươi bốn ký tự). Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, ba nhãn thẻ, ba `feedback`).
 
-#### group tray_in
-label.en: Way in
-label.vi: Lối vào
-color: cham
-role: required
+#### slot arrange_s1
+answer: tray_nose
 
-#### group tray_tube
-label.en: Air tube
-label.vi: Ống dẫn khí
-color: vang_hoe
-role: required
+#### slot arrange_s2
+answer: tray_windpipe
 
-#### group tray_end
-label.en: Where air goes
-label.vi: Nơi không khí tới
-color: do_son
-role: required
+#### slot arrange_s3
+answer: tray_lungs
 
-#### group tray_not
-label.en: Not on the air path
-label.vi: Không phải đường của không khí
-color: nau_dat
-role: limit
-> Nhãn `limit` dạng "Không …", gọi tên loại, không gọi tên món bẫy. Dòng điều kiện sẽ là "Cần đủ Lối vào, Ống dẫn khí, Nơi không khí tới · Không phải đường của không khí". Nhờ tester xem dòng này trên iPhone bề rộng nhỏ nhất.
-
-#### item tray_nose
+#### card tray_nose
 label.en: Nose
 label.vi: Mũi
-group: tray_in
-image.brief: [hình vẽ] Cái mũi của một bạn nhỏ vẽ nghiêng, cắt sát từ dưới mắt tới môi trên, thấy lỗ mũi; không vẽ mắt, không có chữ; nền kem trơn, cùng nét với bảy món kia.
+feedback.en: Where does air come in from outside?
+feedback.vi: Không khí từ bên ngoài vào qua đâu?
+image.brief: [hình vẽ] Cái mũi của một bạn nhỏ vẽ nghiêng, cắt sát từ dưới mắt tới môi trên, thấy lỗ mũi; không vẽ mắt, không có chữ; nền kem trơn, cùng nét với hình khí quản và phổi.
 image.alt.en: A nose
 image.alt.vi: Cái mũi
 > Hình gốc dùng chung với *Não bộ và giác quan* (SK-037 dùng lại; main session chốt 10/11, tester n13). Brief không đổi.
 
-#### item tray_stomach
-label.en: Stomach
-label.vi: Dạ dày
-group: tray_not
-image.brief: [hình vẽ] Dạ dày vẽ riêng, hình túi cong, màu hồng nâu dịu, có đoạn ống ngắn ở trên; kiểu tranh giải phẫu cho trẻ, không có máu, không có chữ; nền kem trơn. Câu q2 và từ stomach của bài này, câu q5 bài bốn dùng lại hình này.
-image.alt.en: A stomach
-image.alt.vi: Dạ dày
-> Hình gốc dùng chung với *Não bộ và giác quan* (SK-037 dùng lại; main session chốt 10/11, tester n13). Brief không đổi.
-
-#### item tray_windpipe
+#### card tray_windpipe
 label.en: Windpipe
 label.vi: Khí quản
-group: tray_tube
+feedback.en: Where does air go after the nose?
+feedback.vi: Sau mũi, không khí đi tiếp qua đâu?
 image.brief: [hình vẽ] Khí quản vẽ riêng, một ống thẳng có những vòng sụn xếp đều, cuối ống chia làm hai nhánh ngắn; màu trắng hồng dịu; không có phổi, không có chữ; nền kem trơn. Câu q2, từ windpipe và câu q5 bài bốn dùng lại hình này.
 image.alt.en: A windpipe
 image.alt.vi: Khí quản
 
-#### item tray_heart
-label.en: Heart
-label.vi: Tim
-group: tray_not
-image.brief: [hình vẽ] Trái tim người vẽ riêng (hình dạng thật, không phải biểu tượng hình trái tim), màu đỏ son dịu, vài mạch máu ngắn ở trên; không có máu chảy, không có chữ; nền kem trơn. Từ heart ở bài ba dùng lại hình này.
-image.alt.en: A heart
-image.alt.vi: Trái tim
-> Hình gốc dùng chung với *Não bộ và giác quan* (SK-037 dùng lại; main session chốt 10/11, tester n13). Brief không đổi.
-
-#### item tray_mouth
-label.en: Mouth
-label.vi: Miệng
-group: tray_in
-image.brief: [hình vẽ] Cái miệng hơi hé của một bạn nhỏ vẽ nghiêng, cắt sát từ dưới mũi tới cằm; không vẽ mắt, không có chữ; nền kem trơn, cùng nét với hình mũi.
-image.alt.en: A mouth
-image.alt.vi: Cái miệng
-
-#### item tray_food_pipe
-label.en: Food pipe
-label.vi: Thực quản
-group: tray_not
-image.brief: [hình vẽ] Thực quản vẽ riêng, một ống mềm, trơn, không có vòng sụn, hơi cong ở đầu dưới; màu hồng nâu dịu, cùng màu với dạ dày; không có chữ; nền kem trơn. Phải khác rõ hình khí quản (khí quản có vòng, thực quản trơn), vì hai thẻ đứng cạnh nhau ở câu q2. Câu q2 bài này và câu q5 bài bốn dùng lại hình này.
-image.alt.en: A food pipe
-image.alt.vi: Thực quản
-
-#### item tray_lungs
+#### card tray_lungs
 label.en: Lungs
 label.vi: Phổi
-group: tray_end
+feedback.en: Where does the air end up?
+feedback.vi: Cuối cùng không khí tới đâu?
 image.brief: [hình vẽ] Hai lá phổi vẽ riêng, lá trái nhỏ hơn lá phải một chút, màu hồng đỏ son dịu, mặt xốp, khí quản ngắn ở trên; không có tim, không có chữ; nền kem trơn. Thẻ thưởng bài ba dùng lại hình này.
 image.alt.en: Two lungs
 image.alt.vi: Hai lá phổi
 > [CẦN KIỂM] Lá phổi trái nhỏ hơn để chừa chỗ cho tim (thẻ thưởng bài ba không nói ý này; nếu thêm thẻ phổi sau thì dùng).
-
-#### item tray_ribs
-label.en: Ribs
-label.vi: Xương sườn
-group: tray_not
-image.brief: [hình vẽ] Lồng xương sườn vẽ riêng, nhìn thẳng, các xương sườn cong đều màu trắng ngà; không có phổi bên trong, không có chữ; nền kem trơn. Từ ribs dùng lại hình này.
-image.alt.en: A set of ribs
-image.alt.vi: Lồng xương sườn
 
 ## Quiz
 
@@ -413,7 +344,7 @@ explanation_correct.en: From the windpipe, the air goes on into your lungs.
 explanation_correct.vi: Từ khí quản, không khí đi tiếp vào phổi.
 explanation_wrong.en: Air goes in your nose, then down your windpipe.
 explanation_wrong.vi: Không khí vào mũi, rồi đi xuống khí quản.
-> Câu nhớ lại ý chính một và hai, theo đúng thứ tự trên đường đi. Hai ô trống, cùng thứ tự ở câu EN và câu VI. Thực quản và dạ dày là hai thẻ sai, nối với hai món bẫy ở phần Chơi.
+> Câu nhớ lại ý chính một và hai, theo đúng thứ tự trên đường đi. Hai ô trống, cùng thứ tự ở câu EN và câu VI. Thực quản và dạ dày là hai thẻ sai (bẫy của misconception).
 > Rà chữ tester 10/11 (N7): câu cũ "Air goes from your {1}, down your {2}, to your lungs." mười một từ, quá luật mười từ. Câu mới mười từ, theo đề xuất của tester; ý "tới phổi" nằm ở giải thích khi đúng.
 > Hình câu hỏi là hơi thở của con vật (bài một): gợi "không khí" mà không cho thấy bộ phận nào.
 
@@ -422,7 +353,8 @@ label.en: food pipe
 label.vi: thực quản
 feedback.en: The food pipe carries food to your stomach.
 feedback.vi: Thực quản đưa thức ăn xuống dạ dày.
-image.brief: Dùng lại hình `tray_food_pipe`.
+image.brief: [hình vẽ] Thực quản vẽ riêng, một ống mềm, trơn, không có vòng sụn, hơi cong ở đầu dưới; màu hồng nâu dịu, cùng màu với dạ dày; không có chữ; nền kem trơn. Phải khác rõ hình khí quản (khí quản có vòng, thực quản trơn), vì hai thẻ đứng cạnh nhau ở câu q2. Câu q5 bài bốn dùng lại hình này.
+> Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_food_pipe` của khay cũ.
 image.alt.en: A food pipe
 image.alt.vi: Thực quản
 
@@ -438,7 +370,7 @@ label.en: stomach
 label.vi: dạ dày
 feedback.en: Your stomach holds food, not air.
 feedback.vi: Dạ dày chứa thức ăn, không chứa không khí.
-image.brief: Dùng lại hình `tray_stomach`.
+image.brief: Dùng lại hình `stomach`.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 
@@ -654,9 +586,10 @@ term.en: ribs
 term.vi: xương sườn
 example.en: Your ribs keep your lungs safe.
 example.vi: Xương sườn che chở cho phổi.
-image.brief: Dùng lại hình `tray_ribs`.
+image.brief: [hình vẽ] Lồng xương sườn vẽ riêng, nhìn thẳng, các xương sườn cong đều màu trắng ngà; không có phổi bên trong, không có chữ; nền kem trơn.
 image.alt.en: A set of ribs
 image.alt.vi: Lồng xương sườn
+> Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_ribs` của khay cũ.
 
 ### stomach
 id: 5c737032-503f-4df8-b69a-cf317aead6dc
@@ -665,9 +598,10 @@ term.en: stomach
 term.vi: dạ dày
 example.en: Food goes down to your stomach.
 example.vi: Thức ăn đi xuống dạ dày.
-image.brief: Dùng lại hình `tray_stomach`.
+image.brief: [hình vẽ] Dạ dày vẽ riêng, hình túi cong, màu hồng nâu dịu, có đoạn ống ngắn ở trên; kiểu tranh giải phẫu cho trẻ, không có máu, không có chữ; nền kem trơn. Câu q2 bài này và câu q5 bài bốn dùng lại hình này; *Não bộ và giác quan* cũng dùng chung.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
+> Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_stomach` của khay cũ.
 
 ## Thưởng
 
@@ -700,21 +634,21 @@ image.alt.vi: Con voi với chiếc vòi dài
   - ba bản tô **vùng cơ thể** cho câu q1 (rà chữ tester 10/11, N1): `q1_neck` (vùng cổ), `q1_chest` (vùng ngực), `q1_belly` (vùng bụng). Cùng một lớp màu vàng hoe trong suốt, mọi cơ quan bên trong giữ màu nhạt như bản gốc, không tô riêng cơ quan nào. Bản `q1_belly` cũ (tô dạ dày) bỏ;
   - bốn bản của câu q4 (ngực nở, dạ dày căng, phổi căng, phổi xẹp; có mũi tên nhỏ, không có chữ).
   - Bản `explore_nose`, `explore_windpipe`, `explore_lungs` dùng lại ở q3, từ vựng và câu w1 bài ba, với `alt` riêng ở từng chỗ; không còn dùng ở q1.
-- **Bộ phận vẽ riêng cho kệ Chơi (tám):** mũi, miệng (vẽ nghiêng, cắt sát, không vẽ mắt), khí quản (có vòng), thực quản (trơn, không vòng, khác rõ khí quản), phổi, tim (hình dạng thật), dạ dày, lồng xương sườn. Cùng nét, cùng cỡ trong ô, nền kem trơn.
+- **Bộ phận vẽ riêng (tám, như cũ, nay chuyển chỗ ở lô 4):** mũi, khí quản (có vòng) và phổi ở ba thẻ Chơi; thực quản ở lựa chọn `q2_food_pipe`; dạ dày ở từ `stomach`; xương sườn ở từ `ribs`; tim ở từ `heart` bài *Thở khi chạy nhảy*; hình miệng không còn dùng, không cần vẽ. Cùng nét, cùng cỡ trong ô, nền kem trơn.
 - **Cảnh có trẻ, tự vẽ (hai):** câu q3 Lan cầm khăn tay lên mũi (vẽ nghiêng từ sau vai); câu q6 bạn nhỏ nằm ngửa có gấu bông trên bụng (vẽ từ phía chân lên). Không vẽ nét mặt.
 - **Ảnh cần tìm (một):** ống nghe trên bàn gỗ (câu q1). Câu w1 dùng lại ảnh cái ao `tray_pond` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (designer 10/11).
 - **Dùng lại:** từ bài một: `tray_sparrow` (w1), `explore_in_out` (w2), `explore_breath_out` (q2), `w1` lúa gió (q4), `q3_pinwheel` (q5). Từ chủ đề *Khủng long*: `w3_cat`, `q1_fish` (w1), `w1_elephant` (thẻ thưởng).
-- **Bài khác dùng lại hình của bài này:** `explore_nose`, `explore_windpipe`, `explore_lungs` (bài ba w1); `tray_windpipe`, `tray_food_pipe`, `tray_stomach` (bài bốn q5); `tray_heart` (bài ba, từ `heart`); `tray_lungs` (bài ba, thẻ thưởng); `q6` (bài bốn w2).
-- **Dùng chung với *Não bộ và giác quan* (main session chốt 10/11, tester n13):** designer *Hô hấp* vẽ `tray_nose` (mũi nhìn nghiêng), `tray_heart` (tim), `tray_stomach` (dạ dày); SK-037 dùng lại ba hình này. Vẽ sao cho hợp cả hai chủ đề: mũi thấy rõ lỗ mũi và sống mũi, cắt từ dưới mắt tới môi trên.
+- **Bài khác dùng lại hình của bài này:** `explore_nose`, `explore_windpipe`, `explore_lungs` (bài ba w1); `tray_windpipe`, `q2_food_pipe`, `stomach` (bài bốn q5); `tray_lungs` (bài ba, thẻ thưởng); `heart` đã chuyển sang bài ba; `q6` (bài bốn w2).
+- **Dùng chung với *Não bộ và giác quan* (main session chốt 10/11, tester n13):** designer *Hô hấp* vẽ `tray_nose` (mũi nhìn nghiêng), tim (nay là `heart` ở bài ba), dạ dày (nay là `stomach` ở bài này); SK-037 dùng lại ba hình này (con trỏ ở *Não bộ và giác quan* đã đổi sang `tho-khi-chay-nhay/heart` và `duong-di-cua-khong-khi/stomach`, 06/12). Vẽ sao cho hợp cả hai chủ đề: mũi thấy rõ lỗ mũi và sống mũi, cắt từ dưới mắt tới môi trên.
 - **Các lựa chọn trong một câu cùng kiểu:** mọi lựa chọn và thẻ từ của bài là hình tự vẽ (câu w1 là ba ảnh dùng lại). Câu q2: thẻ khí quản và thẻ thực quản phải khác rõ bằng mắt (vòng sụn).
 - **An toàn:** không có máu, không phổi bệnh, không bệnh viện. Ống nghe chỉ là đồ vật trên bàn.
-- **Màu:** Học: mũi `cham`, khí quản `vang_hoe`, phổi `do_son`, thức ăn và không khí `nau_dat`. Chơi: lối vào `cham`, ống dẫn khí `vang_hoe`, nơi không khí tới `do_son`, nhóm "Không phải đường của không khí" `nau_dat`.
+- **Màu:** Học: mũi `cham`, khí quản `vang_hoe`, phổi `do_son`, thức ăn và không khí `nau_dat`. Chơi: ba thẻ trên hàng, không có màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: nostril, windpipe, lungs).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` (hai nhóm chỉ có một món), một nhóm `limit` bốn món, tám món.
+  - Chơi (SK-117 lô 4): `arrange_board` (`id:` rỗng), `layout: row`, ba ô, ba thẻ, không `fixed`, không nhãn mũi tên, `check_all`. Không còn nhóm, `limit`, `missing.*`. Cần clip EN và VI cho `prompt`, `start`, `done`, ba nhãn, ba `feedback`.
   - Khởi động: `single_choice` (w1), `true_false` (w2, Đúng). Cả hai `recall_from.lesson: ho-hap/vi-sao-ta-phai-tho`, DOK một.
   - Quiz: `single_choice` (q1, q3), `fill_blank_bank` (q2, hai ô trống, bốn thẻ có hình), `multi_choice` (q4, bốn lựa chọn, hai đúng), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
@@ -723,12 +657,10 @@ image.alt.vi: Con voi với chiếc vòi dài
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
 - **Màn Chơi, ví dụ để kiểm:**
   - mở màn → `start`;
-  - Mũi, Khí quản, Phổi → `balanced`;
-  - Miệng, Khí quản, Phổi → `balanced`;
-  - Thực quản → `has_limited`;
-  - Mũi, Miệng, Khí quản (thiếu nơi không khí tới) → `missing.tray_end`;
-  - rồi chạm Phổi → `full`; bỏ Miệng, đặt Phổi → `balanced`.
-- **Ô lựa chọn có nhãn dài:** "stomach fills with air" · "dạ dày đầy không khí" (q4) và nhãn `limit` "Không phải đường của không khí". Nhờ ios-dev hoặc tester xem trong ô hình và trên dòng điều kiện ở iPhone bề rộng nhỏ nhất.
+  - xếp Mũi, Khí quản, Phổi → `done`;
+  - đặt Phổi ở ô hai, rồi Kiểm tra → thẻ về kho, in `feedback` "Where does the air end up?" (hoặc câu của thẻ khác).
+- **Màn Chơi cũ (khay, `limit`):** đã rút ở SK-117 lô 4; không còn dòng điều kiện.
+- **Ô lựa chọn có nhãn dài:** "stomach fills with air" · "dạ dày đầy không khí" (q4). Nhờ ios-dev hoặc tester xem trong ô hình ở iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:** Học khoảng hai mươi tám (mục tiêu 9, hướng dẫn 3, bốn nhãn 6, câu dài nhất 10, ô Từ mới 5). Nhiều chữ nhất ở Quiz là q3 (khoảng hai mươi bảy: câu hỏi 15, ba nhãn 3, giải thích sai 11). Câu q6 sau rà chữ tester 10/11 (n3) còn khoảng hai mươi mốt: câu hỏi 3, hướng dẫn 4, lời Na 9, hai nhãn 2, giải thích đúng 11 (trước là ba mươi).
 - **Từ EN có thể ngoài Starters/Movers:** từ mới nostril, windpipe, lungs; ribs, stomach, food pipe, tube, sponge, blocked, skip, path, journey, muscle, hanky (chỉ ở `alt`), stethoscope (chỉ ở `alt`), trunk.
 - **Giọng đọc:** VI tiêu đề có dấu hai chấm; nghe thử chỗ ngắt. EN nghe thử "windpipe", "nostrils".

@@ -49,7 +49,7 @@ recall_from.kind: lesson
 recall_from.lesson: da-va-dat/duoi-lop-dat-la-gi
 prompt.en: Which layer is under the soil and broken rock?
 prompt.vi: Lớp nào nằm dưới đất và đá vụn?
-image.brief: Dùng lại hình `tray_road_cut` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): road cut rock layers hillside
+image.brief: Dùng lại hình `q3` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): road cut rock layers hillside
 image.alt.en: A hill cut open beside a road
 image.alt.vi: Quả đồi bị xẻ bên đường
 hint.en: Remember digging down in the last lesson.
@@ -261,131 +261,63 @@ term_keys: ocean_floor, thick, thin, drill
 
 ## Chơi
 
-> "Tìm một nơi cho mỗi kiểu vỏ Trái Đất". Bé chọn một nơi vỏ dày nhất (dãy núi lớn), một nơi vỏ dày (đất liền phẳng), một nơi vỏ mỏng (đại dương sâu). Không chọn thứ không phải lớp vỏ đá của Trái Đất. Trò chơi dùng ngay ý chính hai và ví dụ một ô Chỗ dày, chỗ mỏng.
-> - Bé không nhìn thấy lớp vỏ; bé xếp theo nơi chốn trên mặt đất, đúng cách nhà khoa học nói "dưới núi lớn vỏ dày nhất".
-> - Ba món bẫy giống ba nhóm ở một điểm: mặt đất Mặt Trăng (cũng là đá, nhưng không phải Trái Đất), mây phủ trên đỉnh núi (trông như núi), tảng băng trôi (trông như núi, nhưng là băng nổi trên biển).
-> - Mỗi nhóm có ví dụ thế giới; ruộng lúa đồng bằng là ví dụ Việt Nam đứng cạnh đồng cỏ phẳng (G5).
-> - Cả kệ là ảnh chụp. Ảnh Mặt Trăng của NASA (phạm vi công cộng), không logo.
+> SK-117 lô 5 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `a98e38eb-…` thôi dùng) đổi sang bảng xếp `arrange_board`, `layout: axis` vỏ mỏng → vỏ dày, **không số đo**, không ô mốc (bậc 2, như Bảng rà). Ba thẻ ảnh chụp nơi chốn: Đại dương sâu, xa bờ → Đồng cỏ phẳng rộng → Dãy núi cao phủ tuyết. Trò chơi dùng ngay ý chính hai và ví dụ một, hai ô Chỗ dày, chỗ mỏng. Bé không thấy lớp vỏ; bé xếp theo nơi chốn trên mặt đất, đúng cách nhà khoa học nói "dưới núi lớn vỏ dày nhất, dưới đại dương mỏng hơn".
+> Bỏ khay cũ: ba món bẫy không phải vỏ Trái Đất (mặt đất Mặt Trăng, mây phủ đỉnh núi, tảng băng trôi; bảng Discoverer không có bẫy), dãy núi đá cao, ruộng lúa đồng bằng, cá voi giữa đại dương (cùng mức với thẻ còn lại, thêm thẻ làm trục dài hơn năm thẻ khó phân biệt). **Giữ khoá** `tray_himalaya`, `tray_plain`, `tray_deep_ocean` làm ba thẻ (ô Học, Quiz và bài 14 đã trỏ theo; cảnh báo `option_and_card` có từ trước, không tăng). **Ảnh gốc chuyển chỗ:** `tray_andes` → lựa chọn q2; `tray_whale_ocean` → lựa chọn q3 (xem hai món dưới). Ảnh thôi dùng: `tray_moon`, `tray_clouds`, `tray_iceberg` (grep 06/12: không bài nào trỏ).
+> Không hình mới, không bản cắt mới nếu ảnh đã vuông; thẻ cắt vuông 1:1. Nhãn giữ chữ cũ: EN dài nhất hai mươi ký tự, VI hai mươi mốt. `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
+> Kiểm trùng Quiz: câu q3 (chọn nơi vỏ dày nhất) dùng cùng ảnh; Chơi xếp thứ tự ba nơi. Ghi cho pm (đề xuất ở ticket). [CẦN KIỂM] như ô Chỗ dày, chỗ mỏng: vỏ dưới đại dương sâu mỏng nhất, dưới đồng bằng dày hơn, dưới các dãy núi lớn dày nhất.
 
-### tray
-id: a98e38eb-68fa-4920-8eec-7c2f045aebbe
-type: build_tray
+### arrange
+id: f83e10f0-639a-4b64-ae7c-74cc9033c1d0
+type: arrange_board
 version: 1
-prompt.en: Find a place for each kind of crust
-prompt.vi: Tìm một nơi cho mỗi kiểu vỏ Trái Đất
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find the thickest crust, thick crust and thin crust.
-messages.start.vi: Em tìm nơi vỏ dày nhất, nơi vỏ dày và nơi vỏ mỏng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Crust is thick under land and thin under oceans.
-messages.balanced.vi: Tuyệt! Vỏ dày dưới đất liền, mỏng dưới đại dương.
-messages.has_limited.en: That is not Earth's rocky crust.
-messages.has_limited.vi: Thứ đó không phải lớp vỏ đá của Trái Đất.
-messages.missing.tray_thickest_group.en: You still need a place with the thickest crust.
-messages.missing.tray_thickest_group.vi: Em còn thiếu một nơi có vỏ dày nhất.
-messages.missing.tray_thick_group.en: You still need a place with thick crust.
-messages.missing.tray_thick_group.vi: Em còn thiếu một nơi có vỏ dày.
-messages.missing.tray_thin_group.en: You still need a place with thin crust.
-messages.missing.tray_thin_group.vi: Em còn thiếu một nơi có vỏ mỏng.
+layout: axis
+prompt.en: Order these places from thin crust to thick.
+prompt.vi: Em xếp các nơi này từ vỏ mỏng tới vỏ dày.
+axis.low.en: Thin crust
+axis.low.vi: Vỏ mỏng
+axis.high.en: Thick crust
+axis.high.vi: Vỏ dày
+messages.start.en: Sea, plain or mountain? Where is the crust thinnest?
+messages.start.vi: Biển, đồng bằng hay núi? Vỏ mỏng nhất ở đâu?
+messages.done.en: Great! Crust is thin under oceans and thickest under mountains.
+messages.done.vi: Tuyệt! Vỏ mỏng dưới đại dương và dày nhất dưới núi lớn.
+> `prompt` tám từ; `start` hai câu, bốn và năm từ; `done` hai câu, một và chín từ. Chữ mới, **cần clip** EN và VI (`prompt`, hai đầu trục, `start`, `done`, ba `feedback`; nhãn thẻ giữ chữ cũ).
 
-#### group tray_thickest_group
-label.en: Thickest crust
-label.vi: Vỏ dày nhất
-color: do_son
-role: required
+#### slot arrange_s1
+answer: tray_deep_ocean
 
-#### group tray_thick_group
-label.en: Thick crust
-label.vi: Vỏ dày
-color: vang_hoe
-role: required
+#### slot arrange_s2
+answer: tray_plain
 
-#### group tray_thin_group
-label.en: Thin crust
-label.vi: Vỏ mỏng
-color: cham
-role: required
+#### slot arrange_s3
+answer: tray_himalaya
 
-#### group tray_not_crust
-label.en: Not Earth's crust
-label.vi: Không phải vỏ Trái Đất
-color: nau_dat
-role: limit
-
-#### item tray_himalaya
+#### card tray_himalaya
 label.en: High snowy mountains
 label.vi: Dãy núi cao phủ tuyết
-group: tray_thickest_group
+feedback.en: Big mountains stand high. What is under them?
+feedback.vi: Núi lớn đứng rất cao. Bên dưới có gì?
 image.brief: [ảnh] Một dãy núi rất cao phủ tuyết trắng (như dãy Hy-ma-lay-a), chụp xa, trời xanh; không có người, không có lều, không có cờ, không có chữ. Ô `explore_thick_thin` (hình ghép), câu q3 và từ `thick` dùng lại ảnh này. Từ khoá tìm ảnh (EN): Himalaya snowy mountain range
 image.alt.en: A range of high, snowy mountains
 image.alt.vi: Dãy núi cao phủ tuyết
 
-#### item tray_moon
-label.en: Rocky ground on the Moon
-label.vi: Mặt đất đá trên Mặt Trăng
-group: tray_not_crust
-image.brief: [ảnh] Mặt đất xám đầy đá và hố trên Mặt Trăng, chụp từ mặt đất Mặt Trăng (ảnh NASA, phạm vi công cộng); không có nhà du hành, không có cờ, không có xe, không có logo, không có chữ. Từ khoá tìm ảnh (EN): lunar surface rocks NASA Apollo
-image.alt.en: Grey, rocky ground on the Moon
-image.alt.vi: Mặt đất xám đầy đá trên Mặt Trăng
-
-#### item tray_plain
+#### card tray_plain
 label.en: Wide flat grassland
 label.vi: Đồng cỏ phẳng rộng
-group: tray_thick_group
+feedback.en: Not a mountain, not the sea. How thick is it?
+feedback.vi: Không phải núi, cũng không phải biển. Vỏ dày cỡ nào?
 image.brief: [ảnh] Một đồng cỏ phẳng rộng tới chân trời, không thấy núi, không thấy biển, chụp ngang tầm mắt; không có người, không có nhà, không có đường dây điện, không có chữ. Câu q3 dùng lại ảnh này. Từ khoá tìm ảnh (EN): flat grassland prairie horizon
 image.alt.en: Flat grassland that goes on and on
 image.alt.vi: Đồng cỏ phẳng trải dài
 
-#### item tray_deep_ocean
+#### card tray_deep_ocean
 label.en: Deep open ocean
 label.vi: Đại dương sâu, xa bờ
-group: tray_thin_group
+feedback.en: How thick is the crust under deep sea?
+feedback.vi: Lớp vỏ dưới biển sâu dày hay mỏng?
 image.brief: [ảnh] Mặt đại dương xanh thẫm trải tới chân trời, không thấy đất liền, đảo hay thuyền, chụp ngang; không có người, không có chữ. Khác ảnh biển khơi `tray_sea` của *Đất và nước trên Trái Đất* (ảnh đó có thuyền đánh cá). Ô `explore_thick_thin` (hình ghép) và câu q3 dùng lại ảnh này. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
 image.alt.en: Deep blue ocean with no land
 image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
-
-#### item tray_clouds
-label.en: Clouds over a peak
-label.vi: Mây phủ trên đỉnh núi
-group: tray_not_crust
-image.brief: [ảnh] Một đám mây trắng dày phủ kín đỉnh núi, gần như chỉ thấy mây, chụp xa; không có người, không có chữ. Từ khoá tìm ảnh (EN): thick clouds covering mountain peak
-image.alt.en: Thick clouds over a mountain top
-image.alt.vi: Mây dày phủ trên đỉnh núi
-
-#### item tray_andes
-label.en: Tall rocky mountains
-label.vi: Dãy núi đá cao
-group: tray_thickest_group
-image.brief: [ảnh] Một dãy núi đá cao, sườn trơ đá, đỉnh có chút tuyết (như dãy An-đét hay An-pơ), chụp xa; khác ảnh `tray_himalaya`; không có người, không có đường, không có chữ. Câu q2 dùng lại ảnh này (thẻ sai). Từ khoá tìm ảnh (EN): Andes rocky mountain range
-image.alt.en: A range of tall, rocky mountains
-image.alt.vi: Dãy núi đá cao
-
-#### item tray_rice
-label.en: Delta rice fields
-label.vi: Ruộng lúa đồng bằng
-group: tray_thick_group
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
-image.alt.en: A green rice field
-image.alt.vi: Ruộng lúa xanh
-> [CẦN KIỂM] Đồng bằng sông Cửu Long, sông Hồng nằm trên vỏ lục địa (vỏ dày).
-
-#### item tray_iceberg
-label.en: Floating iceberg
-label.vi: Tảng băng trôi
-group: tray_not_crust
-image.brief: [ảnh] Một tảng băng trôi trắng nổi trên biển xanh, chụp xa; không có tàu, không có người, không có chữ. Từ khoá tìm ảnh (EN): iceberg floating sea
-image.alt.en: An iceberg floating in the sea
-image.alt.vi: Tảng băng trôi trên biển
-
-#### item tray_whale_ocean
-label.en: Whale in the open ocean
-label.vi: Cá voi giữa đại dương
-group: tray_thin_group
-image.brief: [ảnh] Đuôi một con cá voi nhô lên giữa đại dương xanh, không thấy đất liền, chụp xa; ưu tiên ảnh NOAA (phạm vi công cộng), không logo; không có thuyền, không có người, không có chữ. Câu q3 dùng lại ảnh này. Từ khoá tìm ảnh (EN): whale tail open ocean NOAA
-image.alt.en: A whale's tail in the open ocean
-image.alt.vi: Đuôi cá voi giữa đại dương
 
 ## Quiz
 
@@ -464,7 +396,7 @@ label.en: mountains
 label.vi: núi
 feedback.en: Crust is thickest under big mountains.
 feedback.vi: Vỏ dày nhất ở dưới những dãy núi lớn.
-image.brief: Dùng lại hình `tray_andes`. Từ khoá tìm ảnh (EN): Andes rocky mountain range
+image.brief: [ảnh] Một dãy núi đá cao, sườn trơ đá, đỉnh có chút tuyết (như dãy An-đét hay An-pơ), chụp xa; khác ảnh `tray_himalaya`; không có người, không có đường, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_andes` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn. Từ khoá tìm ảnh (EN): Andes rocky mountain range
 image.alt.en: A range of tall, rocky mountains
 image.alt.vi: Dãy núi đá cao
 
@@ -536,7 +468,7 @@ feedback.en: Far out at sea, the crust is thin.
 feedback.vi: Ở giữa biển khơi, lớp vỏ mỏng.
 label.en: whale in the open ocean
 label.vi: cá voi giữa đại dương
-image.brief: Dùng lại hình `tray_whale_ocean`. Từ khoá tìm ảnh (EN): whale tail open ocean NOAA
+image.brief: [ảnh] Đuôi một con cá voi nhô lên giữa đại dương xanh, không thấy đất liền, chụp xa; ưu tiên ảnh NOAA (phạm vi công cộng), không logo; không có thuyền, không có người, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_whale_ocean` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn. Từ khoá tìm ảnh (EN): whale tail open ocean NOAA
 image.alt.en: A whale's tail in the open ocean
 image.alt.vi: Đuôi cá voi giữa đại dương
 
@@ -745,27 +677,25 @@ image.alt.vi: Ngọn núi với lớp vỏ cắm sâu bên dưới
 
 - **Hình giấy cắt style E (năm, Duy cho phép 20/11, SK-063 mục E):** ô `explore_under_feet`; ba lựa chọn câu q4 (`q4_right`, `q4_same`, `q4_flipped`, cùng khung, cùng màu); thẻ `mountain_roots_card`. Luật: không nét viền, không chữ, không số; không châu lục, bản đồ, bờ biển; lớp manti trông như đá nóng, không chảy, không sủi bọt (giữ cách vẽ của *Bên trong Trái Đất*). Câu q4 toàn hình giấy cắt; không câu nào trộn giấy cắt với ảnh chụp.
 - **Hình vẽ gần thực tế (ba):** nửa quả trứng, nửa quả cam, miếng dưa hấu (câu q5), cùng nét, cùng cỡ, nền kem.
-- **Ảnh mới cần tìm (mười):** kệ Chơi: dãy núi phủ tuyết (`tray_himalaya`), dãy núi đá (`tray_andes`), đồng cỏ phẳng (`tray_plain`), đại dương xa bờ (`tray_deep_ocean`), đuôi cá voi giữa đại dương (`tray_whale_ocean`), mặt đất Mặt Trăng (`tray_moon`, NASA), mây phủ đỉnh núi (`tray_clouds`), tảng băng trôi (`tray_iceberg`); đáy biển sâu (`q2_ocean_floor`, NOAA); tàu khoa học giữa đại dương (câu q6, NOAA).
+- **Ảnh nguồn (SK-117 lô 5: Chơi `axis` dùng ba ảnh có sẵn, cắt vuông 1:1, không ảnh mới):** thẻ dãy núi phủ tuyết (`tray_himalaya`), đồng cỏ phẳng (`tray_plain`), đại dương xa bờ (`tray_deep_ocean`). **Ảnh gốc chuyển chỗ:** `tray_andes` → lựa chọn q2; `tray_whale_ocean` → lựa chọn q3. Ảnh thôi dùng: `tray_moon`, `tray_clouds`, `tray_iceberg`. Ảnh khác: đáy biển sâu (`q2_ocean_floor`, NOAA); tàu khoa học giữa đại dương (câu q6, NOAA).
 - **Hình ghép (một):** `explore_thick_thin` (ảnh `tray_himalaya` cạnh ảnh `tray_deep_ocean`).
 - **Dùng lại từ bài khác:** *Bên trong Trái Đất* `explore_crust`, `deep_hole`, `w2`, `crust`, `q2`; *Núi lửa* `q4_slope`, `tray_dark_rock`, `q5_water`; bài hai `granite`, `tray_sandstone`; bài ba `marble`; bài tám `soil`; bài chín `tray_desert` (ảnh mới của bài chín sau SK-063); bài mười hai `tray_road_cut`, `q1_bedrock`, `q1_topsoil`, `q4_subsoil`; *Khủng long* bài một `q2_rice`.
-- **Dùng lại trong bài:** `explore_under_feet` (hình câu q3, từ `crust`); `explore_eggshell` (hình câu q2); `explore_thick_thin` (hình câu q4); các món kệ `tray_himalaya`, `tray_plain`, `tray_deep_ocean`, `tray_whale_ocean` (câu q3), `tray_andes` (thẻ q2), `tray_himalaya` (từ `thick`); `q2_ocean_floor` (từ `ocean_floor`); `q5_egg` (từ `thin`).
+- **Dùng lại trong bài:** `explore_under_feet` (hình câu q3, từ `crust`); `explore_eggshell` (hình câu q2); `explore_thick_thin` (hình câu q4); ba thẻ Chơi `tray_himalaya`, `tray_plain`, `tray_deep_ocean` (cũng là lựa chọn q3), `tray_whale_ocean` (lựa chọn q3), `tray_andes` (lựa chọn q2), `tray_himalaya` (từ `thick`); `q2_ocean_floor` (từ `ocean_floor`); `q5_egg` (từ `thin`).
 - **Không dùng:** ảnh Trái Đất từ vũ trụ, quả địa cầu có châu lục, bản đồ; ảnh Mặt Trời. Ảnh tàu khoa học không đọc được tên tàu, logo.
-- **Màu:** Học: Dưới chân em `nau_dat`, Mỏng như vỏ trứng `vang_hoe`, Chỗ dày chỗ mỏng `cham`, Hố khoan sâu nhất `do_son`. Chơi: Vỏ dày nhất `do_son`, Vỏ dày `vang_hoe`, Vỏ mỏng `cham`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: Dưới chân em `nau_dat`, Mỏng như vỏ trứng `vang_hoe`, Chỗ dày chỗ mỏng `cham`, Hố khoan sâu nhất `do_son`. Chơi `axis` không dùng màu giỏ.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core: ocean_floor, thick, thin, drill).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi: `arrange_board` `axis` (`arrange`, SK-117 lô 5): ba thẻ, không ô mốc, không số đo, một cách xếp đúng. Khối `id:` để trống, chạy `ids`; `id` khay cũ `a98e38eb-…` thôi dùng.
   - Khởi động: `single_choice` (w1, w3), `true_false` (w2, Sai). DOK 1.
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q6 Đúng, `speaker: na`, `misconception: crust_same_thickness`). Bốn format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/duoi-lop-dat-la-gi` (w1, bài mới, phải có id trước), `be-mat-trai-dat/ben-trong-trai-dat` (w2, có id), `da-va-dat/da-sinh-ra-the-nao` (w3, bài mới, phải có id trước). Thứ tự `ids`: `_topic.md`, bài 4, bài 12, bài 13, bài 14.
 - **Bài `extension`** (SK-062 bảng 1c): `oak_lessons: []`.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Dãy núi cao phủ tuyết, Đồng cỏ phẳng rộng, Đại dương sâu xa bờ → đạt;
-  - chạm Tảng băng trôi → `has_limited`;
-  - chạm Dãy núi đá cao, Ruộng lúa đồng bằng, Dãy núi cao phủ tuyết (thiếu vỏ mỏng) → `missing.tray_thin_group`; chạm Cá voi giữa đại dương → `full`; bỏ Dãy núi đá cao, đặt Cá voi giữa đại dương → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Vỏ dày nhất, Vỏ dày, Vỏ mỏng · Không phải vỏ Trái Đất".
+  - xếp Đại dương sâu, Đồng cỏ phẳng rộng, Dãy núi cao phủ tuyết từ vỏ mỏng tới vỏ dày → `done`;
+  - đặt Dãy núi cao phủ tuyết vào đầu vỏ mỏng → thẻ nảy về, hiện `feedback`.
 - **Số từ EN trên một màn:** Học khoảng hai mươi chín từ (mục tiêu 9, hướng dẫn 3, bốn nhãn 10, câu dài nhất 10, ô Từ mới 5). Quiz nhiều chữ nhất: q4 (câu hỏi 8, ba nhãn 18; nhãn dài vì tả hình), q6 (khoảng mười sáu).
 - **Nhãn dài:** ba nhãn câu q4 (sáu, bảy từ EN); nhờ ios-dev xem ô hình ba cột trên iPhone hẹp. Nếu bị cắt thì rút thành "thick land, thin sea" · "đất liền dày, biển mỏng" và hai nhãn kia cùng khuôn.
 - **Từ EN có thể ngoài Starters/Movers:** crust, mantle, ocean floor, thick, thin, drill, bedrock, topsoil, subsoil, basalt, granite, sandstone, marble, iceberg, grassland, peel, rind, eggshell.

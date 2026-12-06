@@ -211,134 +211,64 @@ term_keys: hardness, scratch, property
 
 ## Chơi
 
-> Bé chọn ba hòn đá: một hòn móng tay cào xước được (mềm), một hòn chỉ thìa mới cào xước được (vừa), một hòn cào không xước (cứng). Không được chọn thứ mềm mà không phải đá.
-> - Ba món bẫy: miếng đậu phụ, cây nến, cục tẩy. Cả ba đều mềm, móng tay cào được, nên giống nhóm "Fingernail scratches it"; bé phải nhớ đó không phải đá. Rà chữ tester 11/11 (N6): bánh xà phòng của `_topic.md` đổi thành cục đất nặn, vì kệ nay có "đá xà phòng"; main session 11/11 đổi tiếp đất nặn thành đậu phụ (không có ảnh đất nặn hợp lệ).
-> - Nhóm mềm: đá phấn và đá xà phòng (trước là thạch cao; thạch cao chuyển hẳn sang bài bốn làm khoáng vật).
-> - Nhãn nhóm thứ hai sửa chữ thành "Only a spoon scratches it" · "Chỉ thìa mới cào xước được" (giữ ý), vì thìa cũng cào xước được đá mềm; chữ "only" giúp bé hiểu đây là mức vừa.
-> - Nhãn món là tên đá; nhãn ba món bẫy là tên đồ vật, cùng một dạng. `alt` mẫu đá chỉ tả màu, không tả độ cứng.
-> - Cả kệ là ảnh chụp; sáu mẫu đá cùng nền kem của Bộ mẫu đá.
+> SK-117 lô 5 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `cf8ab27a-…` thôi dùng) đổi sang bảng xếp `arrange_board`, `layout: axis` mềm → cứng, **không số đo**, không ô mốc (bậc 2, như Bảng rà). Ba thẻ ảnh mẫu đá: Đá phấn → Đá cẩm thạch → Đá hoa cương, đúng ba hòn ở ô Tính chất và đúng ba mức của ví dụ ô Đá mềm, Đá cứng ("thìa cào xước được đá cẩm thạch, nhưng không xước đá hoa cương"). Trò chơi dùng ngay ý chính hai (đá mềm dễ xước, đá cứng thì không) và ý chính ba (độ cứng giúp xếp nhóm đá).
+> Bỏ khay cũ: ba món bẫy không phải đá (đậu phụ, cây nến, cục tẩy; bảng Discoverer không có bẫy; ý "mềm nhưng không phải đá" đã có ở lựa chọn Quiz), đá xà phòng, đá vôi, đá ba-dan (cùng mức với thẻ còn lại, thêm thẻ làm trục thành bốn hay sáu thẻ khó phân biệt thứ tự). **Ảnh gốc chuyển chỗ:** `tray_soapstone` → lựa chọn `q4_soapstone`; `tray_limestone` → lựa chọn `q3_limestone`. Ảnh thôi dùng: `tray_tofu`, `tray_eraser`, `tray_candle` (bài bốn lưu kho còn một dòng "Dùng lại hình `tray_candle`", ngoài phạm vi; ghi cho pm). Brief "Dùng lại hình" ở bài khác trỏ theo: bài 4 `da-sinh-ra-the-nao`, bài 5 `da-nao-tham-nuoc` (cả `tray_soapstone`, bài 5 cả `tray_limestone`).
+> Thẻ dùng lại ảnh có sẵn (`chalk`, `marble`, `granite`), cắt vuông 1:1, **không hình mới**. Nhãn EN dài nhất chín ký tự, VI mười hai. `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
+> Kiểm trùng Quiz: không có câu Quiz xếp độ cứng; q3 (đá nào mềm) dùng lại cùng ảnh `chalk`, `marble`: cảnh báo `option_and_card` có từ trước (khay cũ cũng dùng ba ảnh này), không tăng.
+> [CẦN KIỂM] Đá phấn mềm nhất trong ba hòn (móng tay cào được), đá cẩm thạch cần cào bằng thìa (khoảng bậc ba thang Mohs), đá hoa cương thìa không cào xước (khoảng bậc sáu); chữ cho trẻ không có số.
 
-### tray
-id: cf8ab27a-40e8-4ded-a9aa-45050628d9dc
-type: build_tray
+### arrange
+id: 5663ea4a-2780-41e4-81b1-007f92fc6ef8
+type: arrange_board
 version: 1
-prompt.en: Find three rocks: soft, medium and hard
-prompt.vi: Tìm ba hòn đá: mềm, vừa và cứng
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one soft, one medium and one hard rock.
-messages.start.vi: Em chọn một hòn đá mềm, một hòn vừa và một hòn cứng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Some rocks are soft, and some are hard.
-messages.balanced.vi: Tuyệt! Có loại đá mềm, có loại đá cứng.
-messages.has_limited.en: That is soft, but it is not a rock.
-messages.has_limited.vi: Thứ đó mềm, nhưng không phải là đá.
-messages.missing.tray_nail.en: You still need a rock a fingernail can scratch.
-messages.missing.tray_nail.vi: Em còn thiếu một hòn đá móng tay cào xước được.
-messages.missing.tray_spoon.en: You still need a rock only a spoon can scratch.
-messages.missing.tray_spoon.vi: Em còn thiếu một hòn đá chỉ thìa mới cào xước được.
-messages.missing.tray_no_scratch.en: You still need a rock too hard to scratch.
-messages.missing.tray_no_scratch.vi: Em còn thiếu một hòn đá cào không xước.
+layout: axis
+prompt.en: Order these rocks from soft to hard.
+prompt.vi: Em xếp các hòn đá từ mềm tới cứng.
+axis.low.en: Soft
+axis.low.vi: Mềm
+axis.high.en: Hard
+axis.high.vi: Cứng
+messages.start.en: Which rock scratches easily? Which one does not?
+messages.start.vi: Hòn đá nào dễ bị xước? Hòn nào thì không?
+messages.done.en: Great! A soft rock scratches easily. A hard rock does not.
+messages.done.vi: Tuyệt! Đá mềm dễ bị cào xước. Đá cứng thì không.
+> `prompt` bảy từ; `start` hai câu, bốn và bốn từ; `done` ba câu, một, năm và bốn từ. Chữ mới, **cần clip** EN và VI (`prompt`, hai đầu trục, `start`, `done`, ba `feedback`; nhãn thẻ giữ chữ cũ của khay: "Chalk", "Marble", "Granite").
 
-#### group tray_nail
-label.en: Fingernail scratches it
-label.vi: Móng tay cào xước được
-color: vang_hoe
-role: required
+#### slot arrange_s1
+answer: tray_chalk
 
-#### group tray_spoon
-label.en: Only a spoon scratches it
-label.vi: Chỉ thìa mới cào xước được
-color: cham
-role: required
+#### slot arrange_s2
+answer: tray_marble
 
-#### group tray_no_scratch
-label.en: Too hard to scratch
-label.vi: Cào không xước
-color: do_son
-role: required
+#### slot arrange_s3
+answer: tray_granite
 
-#### group tray_not_rocks
-label.en: Not rocks
-label.vi: Không phải đá
-color: nau_dat
-role: limit
-
-#### item tray_marble
+#### card tray_marble
 label.en: Marble
 label.vi: Đá cẩm thạch
-group: tray_spoon
-image.brief: Dùng lại hình `marble`. Từ khoá tìm ảnh (EN): white marble rock sample
+feedback.en: Try a fingernail first. What about a spoon?
+feedback.vi: Thử móng tay trước. Còn cái thìa thì sao?
+image.brief: Dùng lại hình `marble` (cắt vuông 1:1, một hòn đá cẩm thạch giữa khung). Từ khoá tìm ảnh (EN): white marble rock sample
 image.alt.en: A white sparkly rock
 image.alt.vi: Hòn đá trắng lấp lánh
 
-#### item tray_tofu
-label.en: Tofu
-label.vi: Miếng đậu phụ
-group: tray_not_rocks
-image.brief: [ảnh] Một miếng đậu phụ trắng hình khối vuông, còn nguyên, đặt trên nền trơn hay thớt sáng màu, chụp chéo; designer tách nền, đặt trên nền trắng ngà như các mẫu đá của kệ; không có bao bì, không có nhãn hiệu, không có tay người, không có chữ. Từ khoá tìm ảnh (EN): tofu block plain background
-image.alt.en: A white block of tofu
-image.alt.vi: Miếng đậu phụ trắng
-> Main session chốt 11/11: món bẫy cục đất nặn (không có ảnh hợp lệ) đổi thành miếng đậu phụ. Đậu phụ mềm, móng tay cào được, trắng như đá phấn nên có sức hút, nhưng không phải đá. Cùng dạng nhãn với hai món bẫy kia (tên một vật).
-
-#### item tray_dark_rock
-label.en: Basalt
-label.vi: Đá ba-dan
-group: tray_no_scratch
-image.brief: Dùng lại hình `tray_dark_rock` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): basalt vesicular rock sample
-image.alt.en: A dark rock with tiny holes
-image.alt.vi: Hòn đá sẫm màu có lỗ nhỏ
-> `alt` giữ như chỗ gốc: bài này hỏi độ cứng, không hỏi lỗ.
-
-#### item tray_soapstone
-label.en: Soapstone
-label.vi: Đá xà phòng
-group: tray_nail
-image.brief: [sơ đồ ghép ảnh] Bộ mẫu đá: ảnh cận cảnh mặt đá xà phòng xám xanh, mịn, bóng như sáp (ảnh James St. John, CC BY 2.0), cắt theo hình một hòn đá, thêm sáng tối nhẹ và bóng, đặt giữa nền trắng ngà chung (không có ảnh mẫu cầm tay hợp lệ); không có nhãn số, thước, tay người, chữ; không phải đồ chạm khắc. Câu q4 dùng lại hình này; bài bốn vẽ tảng đá câu q6 theo hình này. Từ khoá tìm ảnh (EN): soapstone rock sample
-image.alt.en: A grey-green rock
-image.alt.vi: Hòn đá màu xám xanh
-> Rà chữ tester 11/11 (N6): món mới thay `tray_gypsum`. [CẦN KIỂM] Đá xà phòng (steatit) là đá, gồm chủ yếu là khoáng vật hoạt thạch, rất mềm (khoảng bậc một tới hai), móng tay cào xước được; tên tiếng Việt "đá xà phòng" (có sách gọi "steatit"; không dùng "đá tan" vì "tan" dễ nghe thành "tan chảy").
-
-#### item tray_candle
-label.en: Candle
-label.vi: Cây nến
-group: tray_not_rocks
-image.brief: [sơ đồ ghép ảnh] Ảnh một cây nến trắng (CC BY 2.0) cắt bỏ ngọn lửa, tách nền, đặt đứng trên nền trắng ngà như các mẫu đá của kệ; không có chân nến có hoa văn, không có chữ, không có lửa. Bài bốn (món bẫy "Not minerals") dùng lại hình này. Từ khoá tìm ảnh (EN): white candle unlit plain background
-image.alt.en: A white candle
-image.alt.vi: Cây nến trắng
-
-#### item tray_chalk
-label.en: Chalk
-label.vi: Đá phấn
-group: tray_nail
-image.brief: Dùng lại hình `chalk`. Từ khoá tìm ảnh (EN): chalk rock sample
-image.alt.en: A white rock
-image.alt.vi: Hòn đá màu trắng
-
-#### item tray_granite
+#### card tray_granite
 label.en: Granite
 label.vi: Đá hoa cương
-group: tray_no_scratch
-image.brief: Dùng lại hình `granite` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): granite rock sample
+feedback.en: Would even a spoon scratch this one?
+feedback.vi: Cào bằng thìa thì hòn này có xước không?
+image.brief: Dùng lại hình `granite` ở bài `da-va-dat/nhin-ky-cac-loai-da` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): granite rock sample
 image.alt.en: A grey rock
 image.alt.vi: Hòn đá màu xám
 
-#### item tray_eraser
-label.en: Eraser
-label.vi: Cục tẩy
-group: tray_not_rocks
-image.brief: [ảnh] Một cục tẩy hồng hình chữ nhật, không in chữ, không có vỏ giấy, đặt trên nền trơn, chụp chéo; không có nhãn hiệu. Từ khoá tìm ảnh (EN): white eraser plain background
-image.alt.en: An eraser
-image.alt.vi: Cục tẩy
-
-#### item tray_limestone
-label.en: Limestone
-label.vi: Đá vôi
-group: tray_spoon
-image.brief: [sơ đồ ghép ảnh] Bộ mẫu đá: một hòn đá vôi xám nhạt cắt từ ảnh nhiều hòn đá vôi (ảnh James St. John, CC BY 2.0), tạo hình hòn đá, đặt giữa nền trắng ngà chung, có bóng mềm; mặt đá mịn hơi sần; không có nhãn số, thước, tay người, chữ. Câu q3, bài bốn câu q3, bài sáu (từ limestone), bài bảy câu w1 dùng lại hình này. Từ khoá tìm ảnh (EN): limestone rock sample
-image.alt.en: A pale grey rock
-image.alt.vi: Hòn đá màu xám nhạt
+#### card tray_chalk
+label.en: Chalk
+label.vi: Đá phấn
+feedback.en: Can a fingernail scratch this rock?
+feedback.vi: Móng tay có cào xước được hòn đá này không?
+image.brief: Dùng lại hình `chalk` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): chalk rock sample
+image.alt.en: A white rock
+image.alt.vi: Hòn đá màu trắng
 
 ## Quiz
 
@@ -467,7 +397,7 @@ explanation_wrong.vi: Thìa cào xước được đá vôi, đá phấn và đ�
 correct: true
 label.en: limestone
 label.vi: đá vôi
-image.brief: Dùng lại hình `tray_limestone`. Từ khoá tìm ảnh (EN): limestone rock sample
+image.brief: [sơ đồ ghép ảnh] Bộ mẫu đá: một hòn đá vôi xám nhạt cắt từ ảnh nhiều hòn đá vôi (ảnh James St. John, CC BY 2.0), tạo hình hòn đá, đặt giữa nền trắng ngà chung, có bóng mềm; mặt đá mịn hơi sần; không có nhãn số, thước, tay người, chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_limestone` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn; bài 5 `da-nao-tham-nuoc` dùng lại hình này. Từ khoá tìm ảnh (EN): limestone rock sample
 image.alt.en: A pale grey rock
 image.alt.vi: Hòn đá màu xám nhạt
 
@@ -522,7 +452,7 @@ explanation_wrong.vi: Đá xà phòng mềm, móng tay cào xước được.
 correct: true
 label.en: soapstone
 label.vi: đá xà phòng
-image.brief: Dùng lại hình `tray_soapstone`. Từ khoá tìm ảnh (EN): soapstone rock sample
+image.brief: [sơ đồ ghép ảnh] Bộ mẫu đá: ảnh cận cảnh mặt đá xà phòng xám xanh, mịn, bóng như sáp (ảnh James St. John, CC BY 2.0), cắt theo hình một hòn đá, thêm sáng tối nhẹ và bóng, đặt giữa nền trắng ngà chung; không có nhãn số, thước, tay người, chữ; không phải đồ chạm khắc. Ảnh gốc chuyển chỗ từ món khay cũ `tray_soapstone` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn; bài 4 và bài 5 dùng lại hình này, bài bốn lưu kho vẽ tảng đá theo hình này. Từ khoá tìm ảnh (EN): soapstone rock sample
 image.alt.en: A grey-green rock
 image.alt.vi: Hòn đá màu xám xanh
 
@@ -709,7 +639,7 @@ image.alt.vi: Vách đá phấn trắng bên bờ biển
 ## Ghi chú cho hoạ sĩ
 
 - **Loại hình (theo hình designer 11/11):** kệ Chơi, câu q3, q4, q6 và thẻ q2 là ảnh (mẫu đá, cây nến, thẻ vết xước là hình ghép một phần trên nền trắng ngà); câu w1, q1, hình câu q2, câu q5, ô `explore_scratch` là hình tự vẽ; `explore_properties` là hình ghép. Mỗi câu một loại hình. Hình không có chữ, không có số. Danh sách dưới đây là danh sách lúc soạn; số thật: hai ảnh nguồn mới, mười hình vẽ, bảy hình ghép, cộng ảnh đậu phụ cần tìm.
-- **Bộ mẫu đá (gốc ở bài này):** `chalk`, `marble`, `tray_soapstone`, `tray_limestone`. Cùng nền kem, cùng góc chụp với năm mẫu của bài hai. Rà chữ tester 11/11 (N6): `tray_gypsum` (tinh thể thạch cao) không còn ở bài này; gốc chuyển sang bài bốn.
+- **Bộ mẫu đá (gốc ở bài này, sau SK-117 lô 5):** `chalk`, `marble`, `q4_soapstone` (từ `tray_soapstone`), `q3_limestone` (từ `tray_limestone`); thẻ Chơi dùng bản cắt vuông của `chalk`, `marble`, `granite`, không hình mới; `tray_tofu`, `tray_eraser`, `tray_candle` thôi dùng. Cùng nền kem, cùng góc chụp với năm mẫu của bài hai. Rà chữ tester 11/11 (N6): `tray_gypsum` (tinh thể thạch cao) không còn ở bài này; gốc chuyển sang bài bốn.
 - **Ảnh cần tìm (mười bốn):**
   - Khởi động: ống nhòm, kính râm (w1).
   - Chơi: mẫu đá xà phòng xám xanh, mẫu đá vôi xám nhạt; miếng đậu phụ trắng (còn thiếu, cần tìm), cây nến trắng, cục tẩy hồng (không chữ).
@@ -718,7 +648,7 @@ image.alt.vi: Vách đá phấn trắng bên bờ biển
   - Thưởng: vách đá phấn bên biển.
 - **Hình tự vẽ (năm):** `explore_scratch`; câu q5 (hình câu hỏi và ba hòn đá `q5_two`, `q5_one`, `q5_none`, cùng hình dáng, chỉ khác số vết xước).
 - **Hình ghép (một):** `explore_properties` (đá phấn, đá cẩm thạch, đá hoa cương thành một hàng).
-- **Dùng lại trong bài:** `tray_soapstone` (q4); `chalk` (ô `explore_soft`, hình ghép, món, q3, q6); `marble` (hình ghép, món, q3); `tray_limestone` (q3); `q1_spoon` (q3); `explore_properties` (q1, từ `hardness`); `explore_scratch` (từ `scratch`).
+- **Dùng lại trong bài:** `q4_soapstone` (q4); `chalk` (ô `explore_soft`, hình ghép, thẻ Chơi, q3, q6); `marble` (hình ghép, thẻ Chơi, q3); `q3_limestone` (q3); `q1_spoon` (q3); `explore_properties` (q1, từ `hardness`); `explore_scratch` (từ `scratch`).
 - **Dùng lại từ bài khác:** bài hai `tray_pink_granite` (w1), `magnifying_glass` (w1), `q1_magnifier` (q1), `pumice`, `tray_sandstone` (thẻ q2), `granite` (ô `explore_hard`, hình ghép, món, q4), `tray_slate` (q4), `q1` (q4, từ `property`); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (w2); *Bề mặt Trái Đất* `nui-lua/tray_dark_rock` (món, q3).
 - **Gốc cho bài sau thêm:** `q1_water` (cốc nhựa đựng nước, bài năm câu q1).
 - **Khó tìm và phương án thay:**
@@ -726,13 +656,13 @@ image.alt.vi: Vách đá phấn trắng bên bờ biển
   - Cục tẩy, đậu phụ (hay có bao bì in chữ): chọn ảnh không chữ, hoặc cắt góc.
   - Đá xà phòng: chỉ lấy mẫu đá thô, không lấy đồ chạm khắc (tượng, bát).
 - **Cùng kiểu trong một câu:** w1 ba dụng cụ trên nền trơn; q1 ba dụng cụ trên nền trơn; q2 ba mẫu đá cùng nền kem; q3, q4 mẫu đá cùng nền kem; q5 bốn hình vẽ cùng bộ.
-- **Màu:** Học: thử cào `gi_dong`, đá mềm `vang_hoe`, đá cứng `do_son`, tính chất `cham`. Chơi: móng tay cào xước được `vang_hoe`, chỉ thìa mới cào xước được `cham`, cào không xước `do_son`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: thử cào `gi_dong`, đá mềm `vang_hoe`, đá cứng `do_son`, tính chất `cham`. Chơi `axis` không dùng màu giỏ.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi: `arrange_board` `axis` (`arrange`, SK-117 lô 5): ba thẻ, không ô mốc, không số đo, một cách xếp đúng. Khối `id:` để trống, chạy `ids`; `id` khay cũ `cf8ab27a-…` thôi dùng.
   - Khởi động: `single_choice` (w1, ôn bài hai), `true_false` (w2, ôn bài một, đáp án Đúng).
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3, ba đáp án đúng), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `all_rocks_are_hard`.
@@ -740,9 +670,8 @@ image.alt.vi: Vách đá phấn trắng bên bờ biển
 - **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/nhin-ky-cac-loai-da` (w1), `da-va-dat/lam-quen-voi-da` (w2); hai bài đó phải có id trước.
 - **`version` (tester SK-063 N1, 22/11):** `explore` lên 2 (ví dụ ba ô Đá cứng đổi sang kim cương). Câu, khối khác giữ.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Đá phấn, Đá vôi, Đá hoa cương → đạt;
-  - chạm Miếng đậu phụ → `has_limited`;
-  - chạm Đá phấn, Đá xà phòng, Đá ba-dan (thiếu mức vừa) → `missing.tray_spoon`; chạm Đá cẩm thạch → `full`; bỏ Đá xà phòng, đặt Đá cẩm thạch → đạt.
+  - xếp Đá phấn, Đá cẩm thạch, Đá hoa cương từ mềm tới cứng → `done`;
+  - đặt Đá hoa cương vào đầu mềm → thẻ nảy về, hiện `feedback`.
 - **Dòng điều kiện màn Chơi:** "Cần đủ Móng tay cào xước được, Chỉ thìa mới cào xước được, Cào không xước · Không phải đá". Nhãn nhóm thứ hai dài (năm từ EN); nên xem trên iPhone hẹp nhất.
 - **Số từ EN trên một màn:**
   - Học khoảng ba mươi mốt từ: mục tiêu 9, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10, ô Từ mới 2.

@@ -105,15 +105,15 @@ note: Trẻ hình dung khối đá rơi đè lên từng con khủng long, chưa
 ## Lộ trình
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12), cùng cách đọc như *Bề mặt Trái Đất*: `play`, `q5`, `q6` đúng bài thật; khay cũ ghi `play: none`; bậc theo bài thật; dạng đích ở dòng `>`; việc cần đổi ở SK-081 mục "content-editor 02/12".
-> Đường bậc hiện có: 1 · 1 · 2 · 2 · 1. Cảnh báo dự kiến: `topic_play_repeat` 02–03, 03–04 (chấp nhận, R2 phương án 1), `topic_play_variety` (một dạng), `topic_quiz_same_sequence` 01–02, `topic_format_unused` (`fill_blank_bank`, `order_sequence`), `topic_curve_drop` 04 → 05, `topic_last_not_capstone`.
+> Đường bậc sau SK-117 lô 4 (06/12): 1 · 1 · 2 · 2 · 4; ba dạng Chơi (`arrange_board/row`, `sort_into_groups`, `arrange_board/axis`). Cảnh báo dự kiến: `topic_play_repeat` 02–03, 03–04 (chấp nhận, R2 phương án 1), `topic_quiz_same_sequence` 01–02, `topic_format_unused` (`fill_blank_bank`, `order_sequence`). Hết `topic_curve_drop`, `topic_last_not_capstone`, `topic_play_variety`.
 
 ### 01-trai-dat-rat-lau-ve-truoc
-thinking_tool: timeline
-play: none
+thinking_tool: sequence
+play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 1
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Đích (SK-079): `arrange_board/axis` dòng thời gian thời khủng long → voi ma mút → con người (bậc 2); làm vậy thì bài 1 bậc 2 cao hơn bài 2 (giỏ bậc 1), cần có ô mốc để giữ bậc 1, hoặc đổi thứ tự dạng (đề xuất ở SK-081).
+> SK-117 lô 4 (06/12): Chơi `arrange_board/row` ba thẻ khủng long cổ dài → voi ma mút → bạn nhỏ thả diều, không ô mốc (bậc 1). Thay dòng đích SK-079 (`axis`, bậc 2): hàng ba thẻ giữ bài 1 bậc 1, không vượt bài 2.
 
 ### 02-khung-long-la-gi
 thinking_tool: cluster
@@ -140,13 +140,13 @@ tier: 2
 > Chơi: 2 giỏ Ăn thực vật · Ăn thịt, 8 thẻ (bậc 2). Câu 5 `multi_choice` (dạng cũ, quyết định 13: đổi khi mở lại bài). Cùng dạng Chơi với bài 3.
 
 ### 05-vi-sao-khung-long-bien-mat
-thinking_tool: causal_chain
-play: none
+thinking_tool: timeline
+play: arrange_board/axis
 q5: single_choice
 q6: true_false
-tier: 1
+tier: 4
 capstone: true
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1; bài cuối chưa ráp hình lớn. Đích (SK-079): Chơi `arrange_board/row` đá đâm → bụi che nắng → cây chết → khủng long hết thức ăn, mắt giữa trống (bậc 2); bậc 4 cần ráp hình lớn, ví dụ dòng thời gian lớn lấy thẻ bài 1–5 (đề xuất ở SK-081).
+> SK-117 lô 4 (06/12): Chơi chốt `arrange_board/axis` sáu ô, một ô mốc (khủng long sống tốt), thứ tự: khối đá → bụi che nắng → dương xỉ khô → khủng long đói → vài loài sống sót; hai đầu trục "Long ago" · "Today" (bậc 4, capstone). Thay dòng đích SK-079 (`row`, bậc 2). Nếu iPhone 16 xấu thì đổi `row` sáu ô và `thinking_tool: causal_chain` (ghi lý do ở ticket).
 
 ## Ghi chú
 
@@ -314,14 +314,14 @@ capstone: true
     | Hình gốc (`<slug bài>/<key>`) | Bài phụ trách | Bài dùng lại |
     | --- | --- | --- |
     | `trai-dat-rat-lau-ve-truoc/w1`: đôi tay chải đá ở bãi đào | 1 | 1 (q3); 2 (q5) |
-    | `trai-dat-rat-lau-ve-truoc/w1_buffalo`: con trâu chụp ngang | 1 | 1 (tray_buffalo, q1, q3); 3 (w3_buffalo) |
-    | `trai-dat-rat-lau-ve-truoc/w1_triceratops`: mô hình khủng long ba sừng ở công viên | 1 | 1 (tray_triceratops, q5, từ `dinosaur`); 4 (q5_triceratops, từ `herbivore`); 5 (q3_trike) |
+    | `trai-dat-rat-lau-ve-truoc/w1_buffalo`: con trâu chụp ngang | 1 | 1 (q1, q3); 3 (w3_buffalo) |
+    | `trai-dat-rat-lau-ve-truoc/w1_triceratops`: mô hình khủng long ba sừng ở công viên | 1 | 1 (q5, từ `dinosaur`); 4 (q5_triceratops, từ `herbivore`); 5 (q3_trike) |
     | `trai-dat-rat-lau-ve-truoc/tray_longneck`: mô hình khủng long cổ dài ở công viên | 1 | 1 (q1, q5, `explore_people`, bốn sơ đồ q4); 3 (q4_model); 4 (q5_long_neck) |
     | `trai-dat-rat-lau-ve-truoc/tray_mammoth`: mô hình voi ma mút | 1 | 1 (q3, q5, `explore_people`); 3 (w3_mammoth) |
-    | `trai-dat-rat-lau-ve-truoc/tray_fern`: bụi dương xỉ | 1 | 1 (từ `fern`); 4 (tray_fern, q3_fern, câu q5); 5 (w1_fern) |
-    | `trai-dat-rat-lau-ve-truoc/tray_cycad`: cây vạn tuế trên bãi cỏ | 1 | 1 (q3); 3 (câu w3); 4 (tray_cycad); 5 (tray_green) |
-    | `trai-dat-rat-lau-ve-truoc/tray_frog`: ếch đồng trên lá sen | 1 | 3 (w3_frog); 5 (q3_frog) |
-    | `trai-dat-rat-lau-ve-truoc/tray_dragonfly`: chuồn chuồn đậu trên cành | 1 | 1 (q3); 2 (q1_insects) |
+    | `trai-dat-rat-lau-ve-truoc/fern`: bụi dương xỉ (SK-117 lô 4: ảnh gốc chuyển từ món Chơi cũ `tray_fern` sang từ `fern`) | 1 | 4 (tray_fern, q3_fern, câu q5); 5 (w1_fern) |
+    | `trai-dat-rat-lau-ve-truoc/q3_cycad`: cây vạn tuế trên bãi cỏ (lô 4: gốc chuyển từ `tray_cycad`) | 1 | 3 (câu w3); 4 (tray_cycad) |
+    | `trai-dat-rat-lau-ve-truoc/q3_frog`: ếch đồng trên lá sen (lô 4: gốc chuyển từ `tray_frog`) | 1 | 3 (w3_frog); 5 (q3_frog); `ho-hap` 1, 4 |
+    | `trai-dat-rat-lau-ve-truoc/q3_dragonfly`: chuồn chuồn đậu trên cành (lô 4: gốc chuyển từ `tray_dragonfly`) | 1 | 2 (q1_insects) |
     | `trai-dat-rat-lau-ve-truoc/q2_ferns`: rừng dương xỉ | 1 | 2 (câu w1, q2_land); 5 (một phần của hình ghép `explore_food` và câu q1) |
     | `trai-dat-rat-lau-ve-truoc/q2_rice`: ruộng lúa xanh | 1 | 3 (q2_field); 5 (từ `sunlight`) |
     | `trai-dat-rat-lau-ve-truoc/q5`: sảnh bảo tàng thiên nhiên | 1 | 2 (câu q3) |
@@ -332,7 +332,7 @@ capstone: true
     | `khung-long-la-gi/w3_cat`: mèo mướp trên bậc thềm | 2 | 3 (giỏ "Không phải hoá thạch", SK-079) |
     | `khung-long-la-gi/tray_long_neck`: tranh khủng long cổ dài nền kem | 2 | 2 (w1_dinosaurs, `explore_kinds`); 5 (câu w1) |
     | `khung-long-la-gi/tray_triceratops`: tranh khủng long ba sừng nền kem | 2 | 2 (câu q2); 3 (w1_triceratops); 5 (một phần của hình ghép `explore_food` và câu q1) |
-    | `khung-long-la-gi/tray_t_rex`: tranh khủng long bạo chúa nền kem | 2 | 1 (khung ba `explore_dinosaurs`); 2 (`explore_kinds`); 5 (một phần của hình ghép `tray_meat_eater`) |
+    | `khung-long-la-gi/tray_t_rex`: tranh khủng long bạo chúa nền kem | 2 | 1 (khung ba `explore_dinosaurs`); 2 (`explore_kinds`); (bài 5: hình ghép `tray_meat_eater` đã bỏ ở lô 4) |
     | `khung-long-la-gi/tray_stegosaurus`: tranh khủng long phiến sừng nền kem | 2 | 1 (khung hai `explore_dinosaurs`); 2 (q3). SK-079: món bỏ khỏi phần Chơi bài hai, brief gốc chuyển sang `q3_stegosaurus`; giữ mục chọn ảnh `tray.tray_stegosaurus` cho bài một |
     | `khung-long-la-gi/tray_pterosaur`: tranh thằn lằn bay nền kem | 2 | 2 (câu q6, từ `pterosaur`, một phần của hình ghép `explore_not_dinosaurs`); 3 (w1_flying); 4 (câu w3) |
     | `khung-long-la-gi/tray_sea_reptile`: tranh bò sát biển nền kem | 2 | 2 (q3, từ `sea_reptile`, một phần của hình ghép `explore_not_dinosaurs`); 3 (w1_sea) |

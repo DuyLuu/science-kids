@@ -156,11 +156,11 @@
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q3.q3_fern": {
-      "same_as": "tray_fern",
+      "same_as": "vocab.fern",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q3.q3_dragonfly": {
-      "same_as": "tray_dragonfly",
+      "same_as": "q3.q3_dragonfly",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q3.q3_fish": {

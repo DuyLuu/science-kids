@@ -640,10 +640,10 @@ term.en: puddle
 term.vi: vũng nước
 example.en: After rain, a puddle forms on the path.
 example.vi: Sau mưa, trên lối đi có một vũng nước.
-image.brief: Dùng lại hình `tray_puddle` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): puddle on dirt path
+image.brief: [ảnh] Một vũng nước mưa đọng trên con đường đất phẳng, chụp chéo gần mặt đất; không có người, không có xe, không có dấu chân lộn xộn, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_puddle` bài `da-va-dat/duoi-lop-dat-la-gi` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn; *Sông hồ* bài 5, 6 dùng lại hình này. Từ khoá tìm ảnh (EN): puddle on dirt path
 image.alt.en: A puddle on a flat dirt path
 image.alt.vi: Vũng nước trên đường đất phẳng
-> Từ `extra` này đã có ở *Thời tiết và thiên tai* bài 1. Hình là ảnh chụp của *Dưới lớp đất là gì*, không dùng hình vẽ nét cũ `tray_puddle` của #5 (`_topic.md` Quy ước hình 3).
+> Từ `extra` này đã có ở *Thời tiết và thiên tai* bài 1. Hình là ảnh chụp (gốc cũ ở khay *Dưới lớp đất là gì*), không dùng hình vẽ nét cũ `tray_puddle` của #5 (`_topic.md` Quy ước hình 3).
 
 ### salt_flat
 id: 729f8333-6e68-4099-846f-cda4dccb1ecb

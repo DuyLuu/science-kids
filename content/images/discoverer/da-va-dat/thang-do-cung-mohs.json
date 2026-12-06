@@ -135,8 +135,28 @@
       "same_as": "vocab.diamond"
     },
     "tray.tray_candle": {
-      "same_as": "tray_candle",
-      "lesson": "da-va-dat/da-nao-cung-hon"
+      "composed": {
+        "file": "content/images/composed/da-va-dat/b03-tray.tray_candle.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:White_candle_(transparent).png",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/White_candle_%28transparent%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "White candle (transparent)",
+            "author": "Original image by: William Warby Extended and background removal with Pixelcut/Pixa by: Perquirius",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0",
+            "crop": {
+              "left": 0,
+              "top": 0.33,
+              "width": 1,
+              "height": 0.67
+            }
+          }
+        ]
+      },
+      "title": "A white candle",
+      "note": "Designer (agent) 11/11: cắt bỏ ngọn lửa của ảnh nến, tách nền, đặt trên nền trắng ngà như các mẫu đá của kệ. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_candle` chuyển về chỗ dùng còn lại."
     },
     "tray.tray_quartz": {
       "same_as": "vocab.quartz"
@@ -179,7 +199,7 @@
       "same_as": "tray.tray_talc"
     },
     "q3.q3_limestone": {
-      "same_as": "tray_limestone",
+      "same_as": "q3.q3_limestone",
       "lesson": "da-va-dat/da-nao-cung-hon"
     },
     "q3.q3_gypsum": {

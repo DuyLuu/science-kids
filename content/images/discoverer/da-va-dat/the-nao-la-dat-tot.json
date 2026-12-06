@@ -198,7 +198,7 @@
       "same_as": "vocab.earthworm"
     },
     "q3.q3_dragonfly": {
-      "same_as": "tray.tray_dragonfly",
+      "same_as": "q3.q3_dragonfly",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q5.q5_rock": {

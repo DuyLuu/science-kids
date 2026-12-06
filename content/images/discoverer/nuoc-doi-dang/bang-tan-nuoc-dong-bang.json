@@ -306,8 +306,21 @@
       "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
     },
     "q3.q3_iceberg": {
-      "same_as": "tray.tray_iceberg",
-      "lesson": "da-va-dat/vo-trai-dat"
+      "source": "Openverse/StockSnap",
+      "openverse_id": "497100cb-0f9f-4354-ab79-0f643f454b15",
+      "source_url": "https://stocksnap.io/photo/iceberg-ocean-SADCRYGJ8O",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/SADCRYGJ8O.jpg",
+      "title": "Iceberg Ocean",
+      "author": "Travel Photographer",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.287,
+        "top": 0.0,
+        "width": 0.666,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: tảng băng trôi trắng nổi trên biển xanh, chụp xa (StockSnap, CC0; Openverse); không tàu, không người. Cắt vuông quanh tảng băng. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_iceberg` chuyển về chỗ dùng còn lại."
     },
     "q3.q3_marble": {
       "source": "Wikimedia Commons",
@@ -416,8 +429,7 @@
       "same_as": "tray.tray_frozen_puddle"
     },
     "vocab.ice": {
-      "same_as": "tray.tray_iceberg",
-      "lesson": "da-va-dat/vo-trai-dat"
+      "same_as": "q3.q3_iceberg"
     },
     "vocab.icicle": {
       "same_as": "reward.icicle_card"

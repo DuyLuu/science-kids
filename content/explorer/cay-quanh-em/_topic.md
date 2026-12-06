@@ -360,7 +360,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | `co-the-cua-em/nem-va-so` `explore_feel` | A jackfruit · Quả mít | 1 (w2) |
 | `co-the-cua-em/nem-va-so` `tray_green_mango` | A green mango · Quả xoài xanh | 4 (tray, q3); 5 (q5); 6 (tray) |
 | `co-the-cua-em/nam-giac-quan-cua-em` `tray_lime` | A lime cut in half · Quả chanh cắt đôi | 5 (w2). Trỏ thẳng về ảnh gốc ở bài 4; mục ở `co-the-cua-em/nem-va-so` là `same_as`, không trỏ qua đó |
-| Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `tray_fern` | A fern · Cây dương xỉ | 7 (ô `explore_no_flowers`, tray, từ `fern`, thẻ). **Chép mục** (`same_as` không sang nhóm tuổi khác), như *Sinh vật sống ở đâu?* bài 5 đã làm |
+| Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `fern` | A fern · Cây dương xỉ | 7 (ô `explore_no_flowers`, tray, từ `fern`, thẻ). **Chép mục** (`same_as` không sang nhóm tuổi khác), như *Sinh vật sống ở đâu?* bài 5 đã làm |
 
 - **SK-071 bước 2 (29/11), đổi khay sang giỏ:** hai bảng trên ghi chỗ dùng **trước** 29/11; chỗ dùng mới ở bảng "Số chỗ dùng mỗi ảnh" trong Ghi chú cho hoạ sĩ từng bài.
   - Không còn dùng ở Chơi (thẻ bỏ, khoá ở bài này là "Dùng lại hình", gốc ở chủ đề khác vẫn còn): `tray_car`, `tray_stick` (bài 2); `tray_sparrow`, `tray_cicada` (bài 3); `explore_eggs`, `tray_marble` (bài 4); `explore_eggs`, `q4_fish` (bài 5); `w1_lotus`, `tray_green_mango` (bài 6); `explore_summer`, `explore_tet` (bài 7). Bài 1 (khay chờ SK-080) giữ `tray_marble`; thẻ `tray_ball` bài 1 nay trỏ `q1_ball` ở `cay-quanh-em/cay-can-gi-de-lon` (nơi giữ brief gốc từ 29/11).

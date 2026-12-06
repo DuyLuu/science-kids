@@ -52,70 +52,6 @@
       "title": "Body drawing, food path and air path coloured",
       "note": "designer vẽ 10/11 (SVG, SK-036)"
     },
-    "tray.tray_nose": {
-      "own": {
-        "file": "content/images/own/ho-hap/nose-side.jpg",
-        "method": "drawn"
-      },
-      "title": "A nose, side view",
-      "note": "designer vẽ 10/11 (SVG, SK-036); hình gốc, Não bộ và giác quan dùng lại"
-    },
-    "tray.tray_stomach": {
-      "own": {
-        "file": "content/images/own/ho-hap/stomach.jpg",
-        "method": "drawn"
-      },
-      "title": "A stomach",
-      "note": "designer vẽ 10/11 (SVG, SK-036); hình gốc, Não bộ và giác quan dùng lại"
-    },
-    "tray.tray_windpipe": {
-      "own": {
-        "file": "content/images/own/ho-hap/windpipe.jpg",
-        "method": "drawn"
-      },
-      "title": "A windpipe",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_heart": {
-      "own": {
-        "file": "content/images/own/ho-hap/heart.jpg",
-        "method": "drawn"
-      },
-      "title": "A heart",
-      "note": "designer vẽ 10/11 (SVG, SK-036); hình gốc, Não bộ và giác quan dùng lại"
-    },
-    "tray.tray_mouth": {
-      "own": {
-        "file": "content/images/own/ho-hap/mouth-side.jpg",
-        "method": "drawn"
-      },
-      "title": "A mouth, side view",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_food_pipe": {
-      "own": {
-        "file": "content/images/own/ho-hap/food-pipe.jpg",
-        "method": "drawn"
-      },
-      "title": "A food pipe",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_lungs": {
-      "own": {
-        "file": "content/images/own/ho-hap/lungs.jpg",
-        "method": "drawn"
-      },
-      "title": "Two lungs",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_ribs": {
-      "own": {
-        "file": "content/images/own/ho-hap/ribs.jpg",
-        "method": "drawn"
-      },
-      "title": "A set of ribs",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
     "q1": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Stethoscope_No.120.JPG",
@@ -155,16 +91,31 @@
       "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
     "q2.q2_food_pipe": {
-      "same_as": "tray.tray_food_pipe"
+      "own": {
+        "file": "content/images/own/ho-hap/food-pipe.jpg",
+        "method": "drawn"
+      },
+      "title": "A food pipe",
+      "note": "designer vẽ 10/11 (SVG, SK-036)"
     },
     "q2.q2_nose": {
-      "same_as": "tray.tray_nose"
+      "own": {
+        "file": "content/images/own/ho-hap/nose-side.jpg",
+        "method": "drawn"
+      },
+      "title": "A nose, side view",
+      "note": "SK-117 lô 4: bản 4:3 của hình tự vẽ tray_nose, giờ nằm ở q2.q2_nose; thẻ vuông ở khối Chơi là arrange.tray_nose. designer vẽ 10/11 (SVG, SK-036); hình gốc, Não bộ và giác quan dùng lại"
     },
     "q2.q2_stomach": {
-      "same_as": "tray.tray_stomach"
+      "same_as": "vocab.stomach"
     },
     "q2.q2_windpipe": {
-      "same_as": "tray.tray_windpipe"
+      "own": {
+        "file": "content/images/own/ho-hap/windpipe.jpg",
+        "method": "drawn"
+      },
+      "title": "A windpipe",
+      "note": "SK-117 lô 4: bản 4:3 của hình tự vẽ tray_windpipe, giờ nằm ở q2.q2_windpipe; thẻ vuông ở khối Chơi là arrange.tray_windpipe. designer vẽ 10/11 (SVG, SK-036)"
     },
     "q3": {
       "own": {
@@ -235,20 +186,54 @@
       "same_as": "learn.explore.explore_nose"
     },
     "vocab.windpipe": {
-      "same_as": "tray.tray_windpipe"
+      "same_as": "q2.q2_windpipe"
     },
     "vocab.lungs": {
       "same_as": "learn.explore.explore_lungs"
     },
     "vocab.ribs": {
-      "same_as": "tray.tray_ribs"
+      "own": {
+        "file": "content/images/own/ho-hap/ribs.jpg",
+        "method": "drawn"
+      },
+      "title": "A set of ribs",
+      "note": "designer vẽ 10/11 (SVG, SK-036)"
     },
     "vocab.stomach": {
-      "same_as": "tray.tray_stomach"
+      "own": {
+        "file": "content/images/own/ho-hap/stomach.jpg",
+        "method": "drawn"
+      },
+      "title": "A stomach",
+      "note": "designer vẽ 10/11 (SVG, SK-036); hình gốc, Não bộ và giác quan dùng lại"
     },
     "reward.elephant": {
       "same_as": "w1_elephant",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "arrange.tray_nose": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.arrange.tray_nose.jpg",
+        "method": "drawn"
+      },
+      "title": "A nose, side view",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ cái mũi nhìn nghiêng."
+    },
+    "arrange.tray_windpipe": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.arrange.tray_windpipe.jpg",
+        "method": "drawn"
+      },
+      "title": "A windpipe",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ khí quản."
+    },
+    "arrange.tray_lungs": {
+      "own": {
+        "file": "content/images/own/ho-hap/duong-di-cua-khong-khi.arrange.tray_lungs.jpg",
+        "method": "drawn"
+      },
+      "title": "Two lungs",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ hai lá phổi; thẻ thưởng reward.busy_lungs của bài 3 trỏ thẳng bản vuông (khung thưởng 1:1)."
     }
   }
 }

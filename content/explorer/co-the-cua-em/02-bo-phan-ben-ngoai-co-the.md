@@ -286,7 +286,7 @@ feedback.vi: Khi em bước, bộ phận nào chạm đất?
 label.en: Finger
 label.vi: Ngón tay
 group: tray_hold
-image.brief: Dùng lại hình `tray_fingertip` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
+image.brief: [hình vẽ] Đầu ngón trỏ của một bạn nhỏ chạm nhẹ lên mặt bàn gỗ, vẽ cận cảnh gần thực tế, chỉ thấy ngón trỏ và một phần bàn tay; không có chữ; nền kem trơn, cùng nét với bộ giác quan. Ảnh gốc chuyển chỗ từ món khay cũ `tray_fingertip` bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin` về đây (SK-117 lô 5, khay Discoverer bỏ), giữ đúng hình đã vẽ.
 image.alt.en: A fingertip touching a table
 image.alt.vi: Đầu ngón tay chạm mặt bàn
 feedback.en: Try picking up one grain of rice.
@@ -578,7 +578,7 @@ term.en: finger
 term.vi: ngón tay
 example.en: I hold a pencil with my fingers.
 example.vi: Em cầm bút chì bằng các ngón tay.
-image.brief: Dùng lại hình `tray_fingertip` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
+image.brief: Dùng lại hình `tray_finger`.
 image.alt.en: A fingertip touching a table
 image.alt.vi: Đầu ngón tay chạm mặt bàn
 
@@ -594,7 +594,7 @@ tag.en: Hold and pick up
 tag.vi: Cầm và nhặt đồ vật
 fact.en: Nobody else has fingerprints like yours.
 fact.vi: Không ai có dấu vân tay giống hệt em.
-image.brief: Dùng lại hình `tray_fingertip` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
+image.brief: Dùng lại hình `tray_finger`.
 image.alt.en: A fingertip touching a table
 image.alt.vi: Đầu ngón tay chạm mặt bàn
 > [CẦN KIỂM] Dấu vân tay mỗi người là riêng, kể cả anh chị em sinh đôi cùng trứng.
@@ -602,13 +602,13 @@ image.alt.vi: Đầu ngón tay chạm mặt bàn
 
 ## Ghi chú cho hoạ sĩ
 
-- **Loại hình:** bộ phận cơ thể là hình vẽ gần thực tế, cùng nét, nền kem trơn với bộ giác quan và bộ khuôn người của *Não bộ và giác quan* (`w1_eye`, `w1_ear`, `q5_hand`, `q5_toe`, `tray_fingertip`, `q1`). Cả kệ Chơi là hình vẽ; mọi lựa chọn và thẻ quiz là hình vẽ. Ô Học được khác loại (ô Legs and feet là ảnh). Không vết xước, không băng, không vẽ nét mặt, không chữ, không mũi tên.
+- **Loại hình:** bộ phận cơ thể là hình vẽ gần thực tế, cùng nét, nền kem trơn với bộ giác quan và bộ khuôn người của *Não bộ và giác quan* (`w1_eye`, `w1_ear`, `q5_hand`, `q5_toe`, `tray_finger`, `q1`). Cả kệ Chơi là hình vẽ; mọi lựa chọn và thẻ quiz là hình vẽ. Ô Học được khác loại (ô Legs and feet là ảnh). Không vết xước, không băng, không vẽ nét mặt, không chữ, không mũi tên.
 - **Hình vẽ mới (năm):** `tray_elbow` (cánh tay co ở khuỷu; món Chơi, q5, từ `elbow`, bài 5 w2), `tray_knee` (chân co ở đầu gối; món Chơi, q4, q5, từ `knee`, bài 3 w1), `explore_bend` (khuôn người nhìn nghiêng của `q1`, tư thế bước lên bậc, tô vàng nghệ khuỷu tay và đầu gối), `tray_glove` (găng tay len), `tray_sandals` (đôi dép quai hậu). Phiên chính chốt 17/11: designer vẽ găng tay và đôi dép (phương án thay ghi dưới hai món).
-- **Hình dùng lại:** *Não bộ và giác quan* bài một: `explore_think` (ô Hands), `explore_move` (ô Legs and feet, ảnh), `tray_bike` (ô Working together), `q1_head` (q2), `w1_ear` (q1, q4), `w1_eye` (q3); bài hai: `q5_hand` (món Chơi, q1), `q5_toe` (món Chơi, q1, q3, q4, q5, từ `toe`), `tray_fingertip` (món Chơi, từ `finger`, thẻ thưởng), `q3_run` (món Chơi). *Hô hấp*: `tray_mouth` (q3), `explore_faster` (q6, ảnh). *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), ghế đẩu (w1; gốc cũ `tray_stool` của bài năm đã bỏ, nay trỏ `q1_stool` của bài một chủ đề này, 29/11). *Khủng long*: `w3_cat` (w1), `w3_hen` (w2).
+- **Hình dùng lại:** *Não bộ và giác quan* bài một: `explore_think` (ô Hands), `explore_move` (ô Legs and feet, ảnh), `tray_bike` (ô Working together), `q1_head` (q2), `w1_ear` (q1, q4), `w1_eye` (q3); bài hai: `q5_hand` (món Chơi, q1), `q5_toe` (món Chơi, q1, q3, q4, q5, từ `toe`), `tray_finger` (món Chơi, từ `finger`, thẻ thưởng), `q3_run` (món Chơi). *Hô hấp*: `tray_mouth` (q3), `explore_faster` (q6, ảnh). *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), ghế đẩu (w1; gốc cũ `tray_stool` của bài năm đã bỏ, nay trỏ `q1_stool` của bài một chủ đề này, 29/11). *Khủng long*: `w3_cat` (w1), `w3_hen` (w2).
 - **Khung:** hình vẽ của Discoverer (1024×768, nền kem) dùng ở thẻ ba lựa chọn 5:2, thẻ hai lựa chọn 17:10, thẻ từ 2:1: làm mục riêng đệm nền kem hai bên, không cắt mất bộ phận. Thẻ `order_sequence` và món Chơi vuông.
 - **Màu:** Học: Hands `vang_hoe`, Elbows and knees `cham`, Legs and feet `gi_dong`, Working together `nau_dat`. Chơi (giỏ, SK-071): Để cầm nắm `vang_hoe`, Để co duỗi `cham`, Để đi lại `gi_dong` (khớp màu ô Học cùng ý).
 - **Chơi từ SK-071 bước 2 (29/11, nháp AI):** ba giỏ, ảnh giỏ là ba ô Học: "For holding" `explore_think` (đôi tay ghép tranh), "For bending" `explore_bend` (hình vẽ bước lên bậc), "For walking" `explore_move` (đôi chân đá bóng). Thẻ: bàn tay, ngón tay; khuỷu tay, đầu gối; bàn chân (năm hình vẽ cùng nét). Bỏ thẻ găng tay, đôi dép (hình vẽ gốc, nếu đã vẽ thì để trong kho, không bài nào trỏ) và đôi chân đang chạy (giống ảnh giỏ đá bóng). Không cần ảnh mới. Mục chọn ảnh (designer): thêm `tray.tray_hold` (`same_as` `explore_think`), `tray.tray_bend` (`same_as` `explore.explore_bend`), `tray.tray_walk` (`same_as` `explore_move`), crop vuông; bỏ `tray.tray_glove`, `tray.tray_sandals`, `tray.tray_legs` nếu không còn chỗ trỏ. Ảnh giỏ phải thấy bộ phận đang làm việc (đôi tay cầm mảnh ghép, khuỷu tay và đầu gối gập, chân chạm bóng).
-- **Số chỗ dùng mỗi ảnh (luật 7, sau SK-071; chốt sau `images check`):** `explore_think`, `explore_bend`, `explore_move` mỗi ảnh hai chỗ (ô Học, giỏ); `q3_run` không còn dùng ở bài này; `q5_hand` (thẻ, q1) hai; `tray_fingertip` (thẻ, từ `finger`, thẻ thưởng) ba; `tray_elbow` (thẻ, q5, từ `elbow`) ba; `tray_knee` (thẻ, q4, q5, từ `knee`) bốn và `q5_toe` (thẻ, q1, q3, q4, q5, từ `toe`) sáu có từ trước, không do giỏ (SK-077).
+- **Số chỗ dùng mỗi ảnh (luật 7, sau SK-071; chốt sau `images check`):** `explore_think`, `explore_bend`, `explore_move` mỗi ảnh hai chỗ (ô Học, giỏ); `q3_run` không còn dùng ở bài này; `q5_hand` (thẻ, q1) hai; `tray_finger` (thẻ, từ `finger`, thẻ thưởng) ba; `tray_elbow` (thẻ, q5, từ `elbow`) ba; `tray_knee` (thẻ, q4, q5, từ `knee`) bốn và `q5_toe` (thẻ, q1, q3, q4, q5, từ `toe`) sáu có từ trước, không do giỏ (SK-077).
 
 ## Ghi chú cho dev
 

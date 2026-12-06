@@ -87,7 +87,7 @@ feedback.en: Soapstone is so soft a fingernail scratches it.
 feedback.vi: Đá xà phòng mềm tới mức móng tay cào xước được.
 label.en: soapstone
 label.vi: đá xà phòng
-image.brief: Dùng lại hình `tray_soapstone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): soapstone rock sample
+image.brief: Dùng lại hình `q4_soapstone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): soapstone rock sample
 image.alt.en: A grey-green rock
 image.alt.vi: Hòn đá màu xám xanh
 
@@ -124,7 +124,7 @@ recall_from.kind: lesson
 recall_from.lesson: da-va-dat/da-sinh-ra-the-nao
 prompt.en: What can slowly change limestone into marble?
 prompt.vi: Điều gì có thể dần biến đá vôi thành đá cẩm thạch?
-image.brief: Dùng lại hình `tray_limestone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): limestone rock sample
+image.brief: Dùng lại hình `q3_limestone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): limestone rock sample
 image.alt.en: A pale grey rock
 image.alt.vi: Hòn đá màu xám nhạt
 hint.en: Think of what happens deep under the ground.
@@ -750,7 +750,7 @@ image.alt.vi: Nước chảy ra từ cây bơm tay của giếng khoan
 - **Hình tự vẽ (mười chín):** bốn ô Học (`explore_water`, `explore_permeable`, `explore_bubbles`, `explore_impermeable`); chín món Chơi (SK-079: còn tám thẻ, bỏ `tray_drop_chalk`; thêm hai hình vẽ giỏ, xem dưới); hình câu q4 (ba hòn đá khô) và ba lựa chọn q4 (`q4_round`, `q4_gone`, `q4_runoff`: cùng ba hòn đá sau khi nhỏ giọt, chỉ khác vòng khoanh; vòng phải đủ dày để thấy rõ trên iPhone hẹp nhất); hình câu q5 (ba cốc nước), lựa chọn `q5_none`. Rà chữ tester 11/11 (N1): thêm ba hình lựa chọn q4.
 - **Hình tự vẽ thêm (hai, theo hình designer 11/11):** ống nhỏ giọt bằng nhựa (q1); cây bơm tay giếng khoan (thẻ `groundwater_card`). Bài này không còn ảnh nào cần tìm; tổng hai mươi mốt hình vẽ.
 - **Dùng lại trong bài:** `explore_water` (q2); `explore_permeable` (thẻ đúng q2, từ `permeable`); `explore_impermeable` (thẻ q2, từ `impermeable`); `explore_bubbles` (từ `bubble`); `tray_bubbles_chalk`, `tray_granite_bubbles` (q5). Hai ảnh giỏ (SK-079) là hình mới, không dùng lại.
-- **Dùng lại từ bài khác:** bài hai `magnifying_glass` (w2), `q1_magnifier`, `q1_torch` (q1), `q1` (q3), `tray_sandstone` (q3, q6, từ `sandstone`), `tray_slate` (q3, từ `slate`); bài ba `marble`, `chalk` (q3), `q5_none` (thẻ q2), `q1_water` (q1), `explore_scratch`, `tray_soapstone` (w1, SK-063), `tray_limestone` (w3); bài hai `granite` (w1, SK-063); bài bốn mới `explore_changed`, `q2_wind` (w3); *Núi lửa* `q1_rain` (w3). SK-063: bỏ bốn hình của bài lưu kho *Thang độ cứng Mohs* (`geologist`, `diamond`, `quartz`, `tray_gypsum`); ảnh kim cương thô nay là ảnh riêng của lựa chọn `w1_diamond`.
+- **Dùng lại từ bài khác:** bài hai `magnifying_glass` (w2), `q1_magnifier`, `q1_torch` (q1), `q1` (q3), `tray_sandstone` (q3, q6, từ `sandstone`), `tray_slate` (q3, từ `slate`); bài ba `marble`, `chalk` (q3), `q5_none` (thẻ q2), `q1_water` (q1), `explore_scratch`, `q4_soapstone` (w1, SK-063), `q3_limestone` (w3); bài hai `granite` (w1, SK-063); bài bốn mới `explore_changed`, `q2_wind` (w3); *Núi lửa* `q1_rain` (w3). SK-063: bỏ bốn hình của bài lưu kho *Thang độ cứng Mohs* (`geologist`, `diamond`, `quartz`, `tray_gypsum`); ảnh kim cương thô nay là ảnh riêng của lựa chọn `w1_diamond`.
 - **Cùng kiểu trong một câu:** w1, q3 mẫu đá, khoáng vật cùng nền trắng ngà; q1 ba hình vẽ dụng cụ; q2, q4, q5 toàn hình vẽ cùng bộ.
 - **Màn giỏ (SK-079):** hai giỏ, tám thẻ (kệ ba hàng, spec designer). Ảnh giỏ là **hai hình vẽ mới** của bộ "Bàn tay thử đá" (brief ở giỏ `tray_permeable`, `tray_impermeable`): mặt cắt phóng to trong ô tròn, sa thạch có khe giữa các hạt và giọt nước len vào; đá cẩm thạch tinh thể khít chặt, giọt nước nằm trên. Hai hình cùng khung, cùng cỡ, chỉ khác bên trong. Không trùng, không giống thẻ. Mục chọn ảnh `tray.tray_drop_chalk` không còn chỗ trỏ (designer bỏ được).
 - **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):

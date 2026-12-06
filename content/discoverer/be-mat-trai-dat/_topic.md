@@ -95,7 +95,8 @@ note: Trẻ thấy sóng to khi trời gió, mùa bão, và nghe chữ "sóng th
 ## Lộ trình
 
 > SK-081 (content-editor 02/12, nháp AI, chưa duyệt). Bảng ghi **trạng thái hiện có** của bài (đọc file 02/12): `play`, `q5`, `q6` đúng bài thật, nên `topic_route_mismatch` dự kiến 0. Khay cũ `build_tray` ghi `play: none` (cách máy tính, SK-078). Bậc tính theo bài thật, thang Discoverer của SK-081 (giỏ bài 1–2 bậc 1, giỏ từ bài 3 bậc 2; SC, TF, điền từ bậc 1; bài `none` lấy bậc câu 5). Dạng đích (SK-079 bảng rà) ghi ở dòng `>` từng khối; việc cần đổi ghi ở SK-081 mục "content-editor 02/12".
-> Đường bậc hiện có: 1 · 1 · 1 · 2 · 1. Cảnh báo dự kiến: `topic_play_repeat` 01–02 (chấp nhận, Duy 29/11 sáng R2 phương án 1), `topic_play_variety` (một dạng), `topic_format_unused` (`order_sequence`), `topic_curve_drop` 04 → 05, `topic_last_not_capstone`.
+> Đường bậc hiện có (trước SK-117 lô 4): 1 · 1 · 1 · 2 · 1. Cảnh báo dự kiến lúc đó: `topic_play_repeat` 01–02 (chấp nhận, Duy 29/11 sáng R2 phương án 1), `topic_play_variety` (một dạng), `topic_format_unused` (`order_sequence`), `topic_curve_drop` 04 → 05, `topic_last_not_capstone`.
+> **SK-117 lô 4 (content-editor 06/12, nháp AI):** bài 3 và bài 5 đã đổi khay cũ sang Chơi mới; hai khối dưới đây ghi lại `play`, `tier` theo bài thật. Dạng Chơi: giỏ · giỏ · `stack` · giỏ · `row` (ba dạng). Đường bậc: 1 · 1 · 2 · 2 · 4 (không giảm; bài cuối capstone bậc 4). Gỡ `topic_play_variety`, `topic_curve_drop` 04 → 05, `topic_last_not_capstone`; còn `topic_play_repeat` 01–02 (đã chấp nhận) và `topic_format_unused` (không sửa Quiz).
 
 ### 01-dat-va-nuoc-tren-trai-dat
 thinking_tool: cluster
@@ -115,11 +116,11 @@ tier: 1
 
 ### 03-ben-trong-trai-dat
 thinking_tool: layer
-play: none
+play: arrange_board/stack
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Đích (SK-079): `arrange_board/stack` ba lớp vỏ · manti · nhân, không nhãn tầng, bậc 2; pilot loại (b), chưa có Chơi tới mốc 16/1 (Duy đã chấp nhận).
+tier: 2
+> SK-117 lô 4: `stack` ba tầng không nhãn trên nền giấy cắt mặt cắt Trái Đất, ba thẻ: vỏ trứng, lòng trắng, lòng đỏ (bậc 2). Lệch Bảng rà: thẻ là ba phần quả trứng (ô Học), nền mới là Trái Đất, vì ba bản tô của cùng một mặt cắt khó phân biệt ở cỡ thẻ (lý do ở bài 3).
 
 ### 04-nui-lua
 thinking_tool: cluster
@@ -131,12 +132,12 @@ tier: 2
 
 ### 05-dong-dat-va-song-than
 thinking_tool: causal_chain
-play: none
+play: arrange_board/row
 q5: single_choice
 q6: true_false
-tier: 1
+tier: 4
 capstone: true
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1; bài cuối chưa ráp hình lớn. Đích (SK-079): Chơi `arrange_board/row` mảng trượt → rung lắc → sóng thần, mắt giữa trống (bậc 2); bậc 4 cần thêm phần ráp hình lớn lấy thẻ bài 1–4 (đề xuất ở SK-081).
+> SK-117 lô 4: ráp hình lớn `row` sáu ô, ô mốc "Plates move slowly", năm thẻ: mảng trượt đột ngột → động đất dưới biển → sóng lớn bắt đầu → sóng lớn lan qua biển → sóng vào tới bờ (bậc 4, capstone). Lệch Bảng rà: ô mốc là mảng chuyển động chậm (không phải "lớp trong nóng", bài không dạy manti đẩy mảng), bỏ bước "rung lắc" riêng (lý do ở bài 5).
 
 ## Ghi chú
 

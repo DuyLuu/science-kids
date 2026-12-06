@@ -129,11 +129,11 @@
     },
     "tray.tray_finger": {
       "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/day-than-kinh-truyen-tin.tray.tray_fingertip.jpg",
+        "file": "content/images/own/co-the-cua-em/bo-phan-ben-ngoai-co-the.tray.tray_finger.jpg",
         "method": "drawn"
       },
       "title": "A fingertip touching a table",
-      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/day-than-kinh-truyen-tin tray.tray_fingertip (same_as không trỏ sang nhóm tuổi khác hoặc khung khác)"
+      "note": "SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_fingertip` (Discoverer *Não bộ và giác quan* bài 2) nay nằm ở đây, file chuyển sang thư mục Explorer. Trước đó: Chép mục gốc discoverer/nao-bo-va-giac-quan/day-than-kinh-truyen-tin tray.tray_fingertip."
     },
     "tray.tray_sandals": {
       "own": {
@@ -305,7 +305,7 @@
         "method": "drawn"
       },
       "title": "A fingertip touching a table",
-      "note": "Designer (agent) 17/11: bản khung 2:1 của nao-bo-va-giac-quan/day-than-kinh-truyen-tin.tray.tray_fingertip.jpg (cắt dải giữa, không mất bộ phận); cùng hình, cùng nét."
+      "note": "Designer (agent) 17/11: bản khung 2:1 của hình tray_finger (trước SK-117 lô 5 là nao-bo-va-giac-quan/day-than-kinh-truyen-tin.tray.tray_fingertip.jpg, nay co-the-cua-em/bo-phan-ben-ngoai-co-the.tray.tray_finger.jpg) (cắt dải giữa, không mất bộ phận); cùng hình, cùng nét."
     },
     "reward.fingers_card": {
       "same_as": "tray.tray_finger"

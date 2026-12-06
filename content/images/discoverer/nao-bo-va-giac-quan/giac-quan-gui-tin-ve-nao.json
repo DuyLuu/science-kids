@@ -6,20 +6,24 @@
       "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
     },
     "w1.w1_heart": {
-      "same_as": "tray.tray_heart",
-      "lesson": "ho-hap/duong-di-cua-khong-khi"
+      "same_as": "vocab.heart",
+      "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "w1.w1_brain": {
       "same_as": "q2.q2_brain",
       "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
     },
     "w1.w1_stomach": {
-      "same_as": "tray.tray_stomach",
+      "same_as": "vocab.stomach",
       "lesson": "ho-hap/duong-di-cua-khong-khi"
     },
     "w2": {
-      "same_as": "tray.tray_veins",
-      "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "Blue lines under the skin of a wrist",
+      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_veins` (bài Dây thần kinh truyền tin) chuyển về `w2` của bài này."
     },
     "learn.explore.explore_five": {
       "composed": {
@@ -34,7 +38,7 @@
             "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
           },
           {
-            "same_as": "tray.tray_nose",
+            "same_as": "q2.q2_nose",
             "lesson": "ho-hap/duong-di-cua-khong-khi"
           },
           {
@@ -190,15 +194,18 @@
       "same_as": "learn.explore.explore_send"
     },
     "q2.q2_veins": {
-      "same_as": "tray.tray_veins",
-      "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
+      "same_as": "w2"
     },
     "q2.q2_senses": {
       "same_as": "learn.explore.explore_five"
     },
     "q2.q2_wires": {
-      "same_as": "tray.tray_wire",
-      "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.q2.q2_wires.jpg",
+        "method": "drawn"
+      },
+      "title": "A piece of electric wire",
+      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_wire` chuyển về lựa chọn `q2_wires`."
     },
     "q3": {
       "source": "Wikimedia Commons",
@@ -222,8 +229,7 @@
       "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
     },
     "q3.q3_veins": {
-      "same_as": "tray.tray_veins",
-      "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
+      "same_as": "w2"
     },
     "q4": {
       "own": {
@@ -314,7 +320,7 @@
       "same_as": "q1.q1_tongue"
     },
     "vocab.blocked_nose": {
-      "same_as": "tray.tray_nose",
+      "same_as": "q2.q2_nose",
       "lesson": "ho-hap/duong-di-cua-khong-khi"
     },
     "reward.tongue_card": {
@@ -325,7 +331,7 @@
       "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
     },
     "tray.tray_nose": {
-      "same_as": "tray.tray_nose",
+      "same_as": "q2.q2_nose",
       "lesson": "ho-hap/duong-di-cua-khong-khi"
     },
     "tray.tray_skin": {

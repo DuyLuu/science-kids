@@ -458,7 +458,7 @@ image.alt.vi: Khủng long đồ chơi trên bàn
 correct: true
 label.en: fern
 label.vi: cây dương xỉ
-image.brief: Dùng lại hình `tray_fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
+image.brief: Dùng lại hình `fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
 image.alt.en: A fern
 image.alt.vi: Cây dương xỉ
 
@@ -466,7 +466,7 @@ image.alt.vi: Cây dương xỉ
 correct: true
 label.en: dragonfly
 label.vi: con chuồn chuồn
-image.brief: Dùng lại hình `tray_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
+image.brief: Dùng lại hình `q3_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
 image.alt.en: A dragonfly
 image.alt.vi: Con chuồn chuồn
 
@@ -747,7 +747,7 @@ image.alt.vi: Cúc đá cắt đôi
   | `explore_amber` côn trùng trong hổ phách | ô Học, thẻ | 2 |
   | `tray_leaf_fossil`, `tray_stone_wood` | thẻ, một từ vựng (`imprint`, `minerals`) | 2 mỗi ảnh |
   | `tray_ammonite`, `tray_leaf_print`, `tray_amber_spider` | thẻ | 1 mỗi ảnh |
-- **Dùng lại từ bài khác:** `explore_erosion`, `explore_weathering` (bài sáu); `explore_erupt`, `tray_red_soil`, `q4_slope` (*Núi lửa*); `tray_stream` (*Đất và nước trên Trái Đất*); `q4`, `q2_museum`, `q1_mud` (*Hoá thạch kể chuyện khủng long*); `q2_rice`, `q6`, `tray_fern`, `tray_dragonfly` (*Trái Đất rất lâu về trước*); `q1_fish` (*Khủng long là gì*).
+- **Dùng lại từ bài khác:** `explore_erosion`, `explore_weathering` (bài sáu); `explore_erupt`, `tray_red_soil`, `q4_slope` (*Núi lửa*); `tray_stream` (*Đất và nước trên Trái Đất*); `q4`, `q2_museum`, `q1_mud` (*Hoá thạch kể chuyện khủng long*); `q2_rice`, `q6`, `fern`, `q3_dragonfly` (*Trái Đất rất lâu về trước*); `q1_fish` (*Khủng long là gì*).
 - **Bài khác dùng lại hình của bài này:** `tray_leaf_fossil`, `tray_ammonite` (bài lưu kho); `resin` (bài tám câu w1, SK-063); bộ "Mặt cắt lòng đất" (cùng nét, bài bốn câu q5).
 - **Màu:** Học: Không chỉ khủng long `gi_dong`, Hoá thành đá `cham`, Dấu in `do_son`, Trong hổ phách `vang_hoe`. Giỏ: Hoá thành đá `cham`, Dấu in `do_son`, Trong hổ phách `vang_hoe`.
 

@@ -372,7 +372,7 @@ image.alt.vi: Ruộng lúa xanh
 label.en: Football
 label.vi: Đá bóng
 group: tray_move
-image.brief: Dùng lại hình `tray_ball` ở bài `ho-hap/tho-khi-chay-nhay`. Từ khoá tìm ảnh (EN): football on grass close up
+image.brief: [ảnh] Quả bóng đá trên bãi cỏ, chụp gần; không người, không chữ (bài lưu kho: ảnh gốc ở bài `ho-hap/tho-khi-chay-nhay` đã bỏ, SK-117 lô 4; nếu bài sống lại thì tìm ảnh mới). Từ khoá tìm ảnh (EN): football on grass close up
 image.alt.en: A football on the grass
 image.alt.vi: Quả bóng trên sân cỏ
 
@@ -730,7 +730,7 @@ term.en: healthy
 term.vi: khoẻ mạnh
 example.en: Run and play to keep your lungs healthy.
 example.vi: Chạy nhảy vui chơi giúp phổi em khoẻ mạnh.
-image.brief: Dùng lại hình `tray_ball` ở bài `ho-hap/tho-khi-chay-nhay`. Từ khoá tìm ảnh (EN): football on grass close up
+image.brief: [ảnh] Quả bóng đá trên bãi cỏ, chụp gần; không người, không chữ (bài lưu kho: ảnh gốc ở bài `ho-hap/tho-khi-chay-nhay` đã bỏ, SK-117 lô 4; nếu bài sống lại thì tìm ảnh mới). Từ khoá tìm ảnh (EN): football on grass close up
 image.alt.en: A football on the grass
 image.alt.vi: Quả bóng trên sân cỏ
 
@@ -767,7 +767,7 @@ image.alt.vi: Cây đa cổ thụ
   - **Đường bụi mù** (`explore_dust`): thay được bằng công trường bụi từ xa; không có thì `[hình vẽ]`. Hình này còn ở q1, q2, q5 và từ `dust`; nếu đổi sang hình vẽ thì xem lại kiểu hình các thẻ q2 (bụi, khói, ô-xi cùng ảnh chụp).
   - **Thành phố mù bụi** (`explore_tiny_dust`): ảnh Hà Nội trên Commons phần lớn CC BY-SA (bị loại); dùng được thành phố khác, miễn không có chữ.
   - **Bếp than tổ ong, đốt rơm rạ:** ảnh có giấy phép có thể hiếm; không có thì Duy chọn thay bằng "Đốt rác" (mục Còn mở ở `_topic.md`), không vẽ.
-- **Dùng lại:** từ bài một từ `oxygen`, bể cá có máy sục khí (thẻ q2_oxygen; đổi từ ảnh thợ lặn, rà chữ tester 10/11 n14); từ bài hai `q6` (câu w2), `tray_food_pipe`, `tray_windpipe`, `tray_stomach` (q5); từ bài ba `q1` (câu w1), `q3_chess`, `q3_hammock`, `tray_rope` (w1, kệ Chơi), `tray_ball` (kệ Chơi, từ `healthy`); từ chủ đề *Bề mặt Trái Đất* `nui-lua/q1` (câu w3). Trong bài: `explore_dust`, `explore_smoke`, `explore_mask`, `explore_tiny_dust`, `tray_park`, `q2`, `q3_road`.
+- **Dùng lại:** từ bài một từ `oxygen`, bể cá có máy sục khí (thẻ q2_oxygen; đổi từ ảnh thợ lặn, rà chữ tester 10/11 n14); từ bài hai `q6` (câu w2), `q2_food_pipe`, `tray_windpipe`, `stomach` (q5); từ bài ba `q1` (câu w1), `q3_chess`, `q3_hammock`, `tray_rope` (w1, kệ Chơi), ~~`tray_ball` (kệ Chơi, từ `healthy`)~~ (ảnh gốc đã bỏ); từ chủ đề *Bề mặt Trái Đất* `nui-lua/q1` (câu w3). Trong bài: `explore_dust`, `explore_smoke`, `explore_mask`, `explore_tiny_dust`, `tray_park`, `q2`, `q3_road`.
 - **An toàn:**
   - không có người hút thuốc, không tay cầm điếu thuốc, không bao thuốc;
   - không có mặt người ở đường phố, công trường; không đọc được biển số;

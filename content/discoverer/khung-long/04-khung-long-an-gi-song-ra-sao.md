@@ -300,7 +300,7 @@ label.vi: Dương xỉ
 group: tray_plants
 feedback.en: Which dinosaurs chewed leaves like these?
 feedback.vi: Khủng long nào nhai lá như thế này?
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_fern`
+image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/fern`
 image.alt.en: A green fern
 image.alt.vi: Cây dương xỉ xanh
 
@@ -363,7 +363,7 @@ label.vi: Cây vạn tuế
 group: tray_plants
 feedback.en: Could sharp teeth or flat teeth chew this?
 feedback.vi: Răng nhọn hay răng dẹt nhai được cây này?
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_cycad`
+image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/q3_cycad`
 image.alt.en: A cycad plant
 image.alt.vi: Cây vạn tuế
 > `feedback` tám thẻ sáu tới chín từ EN, không có chữ của nhãn giỏ ("plant", "meat", "eat"; VI "ăn", "thực vật", "thịt"), chỉ trỏ cách nghĩ: răng dùng để làm gì, ai nhai lá, ai đuổi bắt con vật, tự vệ trước ai.
@@ -492,7 +492,7 @@ explanation_wrong.vi: Răng dẹt là răng ăn thực vật, như dương xỉ.
 correct: true
 label.en: fern
 label.vi: cây dương xỉ
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_fern`
+image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/fern`
 image.alt.en: A green fern
 image.alt.vi: Cây dương xỉ xanh
 
@@ -573,7 +573,7 @@ prompt.en: Which dinosaurs ate plants?
 prompt.vi: Những loài khủng long nào ăn thực vật?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_fern` (ô explore_plants chỉ có ảnh hộp sọ, không có nửa dương xỉ và vạn tuế để cắt như brief đầu)
+image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/fern` (ô explore_plants chỉ có ảnh hộp sọ, không có nửa dương xỉ và vạn tuế để cắt như brief đầu)
 image.alt.en: Green ferns
 image.alt.vi: Những bụi dương xỉ xanh
 hint.en: Look for clues: teeth, horns and armour.
@@ -776,11 +776,11 @@ image.alt.vi: Trứng khủng long hoá thạch nằm trong đá
   | --- | --- | --- |
   | `explore_meat` hộp sọ khủng long bạo chúa | ô Học, q2_sharp (cắt cận), câu q6, từ `carnivore` | 4 (quá ba từ trước, không do giỏ; chuyển SK-077) |
   | `hoa-thach-ke-chuyen-khung-long/tray_rock_nest` ổ trứng | ô Học `explore_eggs`, q1_nest, từ `nest` | 3 |
-  | `trai-dat-rat-lau-ve-truoc/tray_fern` dương xỉ | thẻ, q3_fern, hình câu q5 | 3 |
+  | `trai-dat-rat-lau-ve-truoc/fern` dương xỉ | thẻ, q3_fern, hình câu q5 | 3 |
   | `explore_plants` hộp sọ khủng long cổ dài | ô Học, giỏ | 2 |
   | `tray_flat_teeth`, `tray_pencil_teeth`, `tray_sharp_tooth` | thẻ, và q2_flat, q2_pencil, từ `clue` | 2 mỗi ảnh |
   | `khung-long-la-gi/q1_fish`, `khung-long-la-gi/w3_lizard` | thẻ, q3_fish, q3_lizard | 2 mỗi ảnh |
-  | `trai-dat-rat-lau-ve-truoc/t_rex`, `tray_cycad`, `tray_tail_club`, `explore_safe` | giỏ, thẻ, thẻ, ô Học | 1 mỗi ảnh |
+  | `trai-dat-rat-lau-ve-truoc/t_rex`, `q3_cycad`, `tray_tail_club`, `explore_safe` | giỏ, thẻ, thẻ, ô Học | 1 mỗi ảnh |
 - **Ba tranh câu q4** cùng bối cảnh bãi bùn ven hồ, cùng góc nhìn ngang, chỉ khác số con và việc chúng làm. 10/11: designer ghép cả ba từ một tranh CC0 khủng long cổ dài (Brontosaurus) đặt lên nền bãi bùn ven hồ tự vẽ; ổ trứng ở q4_nest do designer vẽ thêm.
 - **Bốn mô hình câu q5** cùng kiểu chụp ngang cả con, ở công viên, nền cây cối tương tự. Hai mô hình dùng lại bài một (khủng long ba sừng `w1_triceratops`, khủng long cổ dài `tray_longneck`); hai mô hình tìm mới (khủng long bạo chúa, khủng long bọc giáp) phải hợp kiểu với hai ảnh đó.
 - **Ảnh cần tìm (mười tám; rà chéo 9/11 ghi mười chín, 10/11 bỏ ảnh quả dừa):**
@@ -790,9 +790,9 @@ image.alt.vi: Trứng khủng long hoá thạch nằm trong đá
   - Quiz, chín: q1_pond, q1_leaf, hộp sọ khủng long mỏ vịt (q3), bãi dấu chân thứ hai (q4), ba tranh q4, mô hình khủng long bạo chúa, mô hình khủng long bọc giáp (q5);
   - Từ vựng, hai: hatch, herd;
   - Thưởng, không: thẻ dùng lại nguyên ảnh `tray_rock_egg` của bài ba, không ghép quả dừa (Duy chốt 10/11).
-- **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `khung-long-an-gi-song-ra-sao/<key>`"): SK-033 đổi: explore_plants chỉ còn ảnh hộp sọ, tray_pencil_teeth là ảnh riêng (q2_pencil cắt từ đó), hình câu q5 dùng lại dương xỉ `tray_fern` của bài một; explore_meat (q2_sharp cắt cận đoạn hàm, q6, từ carnivore); explore_safe (dự phòng cho q4; SK-079 bỏ món `tray_herd_tracks`); explore_plants (giỏ "Ăn thực vật", SK-079); tray_flat_teeth (q2_flat); tray_sharp_tooth (từ clue); từ `hatch` (hình câu q1).
+- **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `khung-long-an-gi-song-ra-sao/<key>`"): SK-033 đổi: explore_plants chỉ còn ảnh hộp sọ, tray_pencil_teeth là ảnh riêng (q2_pencil cắt từ đó), hình câu q5 dùng lại dương xỉ `fern` của bài một; explore_meat (q2_sharp cắt cận đoạn hàm, q6, từ carnivore); explore_safe (dự phòng cho q4; SK-079 bỏ món `tray_herd_tracks`); explore_plants (giỏ "Ăn thực vật", SK-079); tray_flat_teeth (q2_flat); tray_sharp_tooth (từ clue); từ `hatch` (hình câu q1).
 - **Dùng lại từ bài khác** (bảng hình dùng chung ở `_topic.md`, Quy ước hình mục mười):
-  - bài một: dương xỉ `tray_fern` (tray_fern, q3_fern), vạn tuế `tray_cycad` (tray_cycad), mô hình khủng long ba sừng `w1_triceratops` (q5_triceratops, từ herbivore), mô hình khủng long cổ dài `tray_longneck` (q5_long_neck), khủng long đồ chơi `q6` (w1_toy; cùng ảnh với món `tray_toy` bài ba);
+  - bài một: dương xỉ `fern` (tray_fern, q3_fern), vạn tuế `q3_cycad` (tray_cycad), mô hình khủng long ba sừng `w1_triceratops` (q5_triceratops, từ herbivore), mô hình khủng long cổ dài `tray_longneck` (q5_long_neck), khủng long đồ chơi `q6` (w1_toy; cùng ảnh với món `tray_toy` bài ba);
   - bài hai: thằn lằn `w3_lizard` (tray_lizard, q3_lizard), cá chép `q1_fish` (tray_fish, q3_fish), tranh thằn lằn bay `tray_pterosaur` (câu w3; SK-033 thay bản cắt nửa trên của `explore_not_dinosaurs`);
   - bài ba: dụng cụ ở bãi đào `q4` (câu w1, q2), `tray_sand_prints` (nay là dấu chân chó), `tray_rock_print` (ba lựa chọn w1), xương đùi `tray_rock_bone` (câu w2), quả trứng `tray_rock_egg` (thẻ thưởng), ổ trứng `tray_rock_nest` (`explore_eggs`, q1_nest, từ nest).
 - **Cho bài năm:** câu w1 bài năm (khủng long cổ dài ăn gì: con cá, dương xỉ, con thằn lằn nhỏ) dùng cùng ba hình gốc với câu q3 bài này.

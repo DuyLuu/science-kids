@@ -709,10 +709,10 @@ term.en: limestone
 term.vi: đá vôi
 example.en: Ha Long Bay has many limestone islands.
 example.vi: Vịnh Hạ Long có nhiều đảo đá vôi.
-image.brief: Dùng lại hình `tray_limestone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): limestone rock sample
+image.brief: Dùng lại hình `q3_limestone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): limestone rock sample
 image.alt.en: A pale grey rock
 image.alt.vi: Hòn đá màu xám nhạt
-> [CẦN KIỂM] Các đảo ở vịnh Hạ Long phần lớn là đá vôi (biên tập nhớ). Ảnh mẫu đá vôi theo bảng Hình dùng chung (`tray_limestone` bài ba).
+> [CẦN KIỂM] Các đảo ở vịnh Hạ Long phần lớn là đá vôi (biên tập nhớ). Ảnh mẫu đá vôi theo bảng Hình dùng chung (`q3_limestone` bài ba).
 
 ### laterite
 id: d78c2551-7a7b-44a5-8534-019ebcce4f03
@@ -761,7 +761,7 @@ image.alt.vi: Cổng làng cổ Đường Lâm
 - **Hình tự vẽ (mười bốn):** tám món kệ Chơi; hình câu q2 (bột xi măng), q4 (gàu nước), q5 (mảnh vườn), q6 (nhà chưa có mái); lựa chọn `q3_basket`, `q3_concrete`.
 - **Dùng lại trong bài:** `laterite` (lựa chọn q5_laterite); `explore_limestone`, `explore_laterite` (thẻ q2); `tray_white_wall`, `tray_laterite_well`, `tray_worktop` (q1); `tray_wood_table`, `tray_cement_yard` (q3); hình câu q2 (từ `cement`).
 - **Dùng lại từ bài khác:**
-  - chủ đề này (người soạn A): `marble`, `chalk`, `tray_limestone` (bài ba); `tray_slate`, `tray_sandstone`, `granite`, `pumice`, `magnifying_glass` (bài hai); `tray_talc`, `tray_gypsum` (bài bốn); `quarry`, `tray_brick`, `tray_steps` (bài một). `alt` của `marble`, `tray_brick`, `tray_steps` ở bài này đã theo bảng designer 11/11; A sửa `alt` gốc theo cùng chữ.
+  - chủ đề này (người soạn A): `marble`, `chalk`, `q3_limestone` (bài ba); `tray_slate`, `tray_sandstone`, `granite`, `pumice`, `magnifying_glass` (bài hai); `tray_talc`, `tray_gypsum` (bài bốn); `quarry`, `tray_brick`, `tray_steps` (bài một). `alt` của `marble`, `tray_brick`, `tray_steps` ở bài này đã theo bảng designer 11/11; A sửa `alt` gốc theo cùng chữ.
   - chủ đề khác: cốc nước `q4` (*Đất và nước trên Trái Đất*), `ha_long` (cùng bài đó), hòn cuội `w1_stone` (*Vì sao ta phải thở*), đá ba-dan `tray_dark_rock` (*Núi lửa*).
 - **Một hình một vai trong bài:** đá phấn là hình câu w2 và lựa chọn sai q5 (không trái nhau); sa thạch chỉ ở w1 (đáp án); đá hoa cương mẫu chỉ ở q4 (đáp án); ảnh bậc thềm đá hoa cương là thẻ sai q2, ô Học và từ `suitable` (không có ở câu nào làm đáp án).
 - **Cùng kiểu trong một câu:** w1, q4, q5 là ảnh mẫu đá (q5 có ảnh cận cảnh tường đá ong cắt sát); q1 là hình vẽ đồ vật của kệ Chơi; q3 là bốn hình vẽ đồ vật; thẻ q2 là ba ảnh cảnh.

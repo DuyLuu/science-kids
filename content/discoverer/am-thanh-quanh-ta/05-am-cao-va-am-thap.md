@@ -85,7 +85,7 @@ explanation_wrong.vi: Đáp án là nòng nọc. Chúng lớn lên thành ếch.
 correct: true
 label.en: tadpoles
 label.vi: nòng nọc
-image.brief: Dùng lại hình `tray_tadpoles` ở bài `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho`. Từ khoá tìm ảnh (EN): tadpoles shallow lake water
+image.brief: Dùng lại hình của từ `tadpole` (trước là kệ `tray_tadpoles`) ở bài `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho`. Từ khoá tìm ảnh (EN): tadpoles shallow lake water
 image.alt.en: Many black tadpoles in clear, shallow lake water
 image.alt.vi: Rất nhiều nòng nọc đen trong làn nước hồ nông
 
@@ -105,7 +105,7 @@ feedback.en: A carp is a fish. It stays a fish.
 feedback.vi: Cá chép là cá. Nó lớn lên vẫn là cá.
 label.en: a carp
 label.vi: cá chép
-image.brief: Dùng lại hình `tray_carp` ở bài `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho`. Từ khoá tìm ảnh (EN): common carp swimming lake water
+image.brief: Dùng lại hình `q1_carp` (trước là kệ `tray_carp`) ở bài `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho`. Từ khoá tìm ảnh (EN): common carp swimming lake water
 image.alt.en: A carp swimming in green water
 image.alt.vi: Cá chép bơi trong làn nước xanh
 
@@ -625,7 +625,7 @@ image.alt.vi: Chú ếch nhỏ màu nâu trên chiếc lá xanh
   - Câu q4, ba ô khung 5:2 (câu ba lựa chọn): cùng lá súng, cùng màu ếch, ba cỡ ếch (to, vừa, tí hon). **Không vòng âm thanh** (bé suy từ cỡ).
   - **Không mũi tên, không chữ, không số.**
 - **Ảnh mới cần tìm (tám):** ô Học `explore_birds` (chim hót), `explore_rumble` (voi con đang bú voi mẹ), `explore_size` (ếch peeper); thẻ Chơi `tray_mouse`, `tray_nestlings`, `tray_bullfrog`, `tray_alligator`; thẻ `coqui_card`.
-- **Ảnh mượn:** `explore_far` (bài 4); `tray_tadpoles`, `tray_nymph`, `tray_carp` (*Sinh vật ở sông và hồ*); `w1_lotus` (*Con vật nuôi trong nhà*); `explore_ground`, `explore_air` (bài 2); `explore_stop`, `tray_lion`, `tray_hummingbird`, `tray_mosquito`, `q3_butterfly`, `q3_owl`, `q3_eagle` (bài 1); `tray_snow` (*Nguồn sáng trong tự nhiên*).
+- **Ảnh mượn:** `explore_far` (bài 4); `tadpole` (từ, trước là `tray_tadpoles`), `tray_nymph`, `q1_carp` (trước là `tray_carp`) (*Sinh vật ở sông và hồ*); `w1_lotus` (*Con vật nuôi trong nhà*); `explore_ground`, `explore_air` (bài 2); `explore_stop`, `tray_lion`, `tray_hummingbird`, `tray_mosquito`, `q3_butterfly`, `q3_owl`, `q3_eagle` (bài 1); `tray_snow` (*Nguồn sáng trong tự nhiên*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_birds` ba (ô Học, giỏ, q6); `explore_rumble` ba (ô Học, giỏ, q5); `explore_speed` ba (ô Học, hình câu q4, từ pitch); `tray_bullfrog` ba (thẻ, thẻ từ q1, từ low); `tray_nestlings` ba (thẻ, thẻ từ q1, từ high); `explore_size` hai; `tray_mouse`, `tray_alligator`, `explore_stop` (thẻ dế) hai.
 - **Đúng khoa học:** ảnh `explore_size` phải là ếch peeper (vì `fact`); ảnh `explore_rumble` có cả voi mẹ và voi con (câu q5); chim non không có tay người.
 - **Màu:** Học: Cao và thấp `vang_hoe`, Thấp thật thấp `gi_dong`, Nhanh và chậm `do_son`, Nhỏ và to `cham`. Giỏ: Tiếng cao `vang_hoe`, Tiếng thấp `gi_dong`.

@@ -6,12 +6,17 @@
       "lesson": "am-thanh-quanh-ta/to-va-nho-gan-va-xa"
     },
     "w2": {
-      "same_as": "tray_lotus",
-      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho",
-      "note": "w1_lotus ở bài Explorer (nhóm tuổi khác, same_as không trỏ được); dùng bản chép tray_lotus của Discoverer (SK-068)."
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_flower_(978659).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lotus_flower_%28978659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lotus flower (978659)",
+      "author": "Hong Zhang ( jennyzhh2008 )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11): chép mục goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha w1.w1_lotus (nhóm tuổi khác, same_as không trỏ được; luật ảnh 10: đã mở lại). SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_lotus` chuyển về chỗ dùng còn lại."
     },
     "w2.w2_tadpoles": {
-      "same_as": "tray_tadpoles",
+      "same_as": "vocab.tadpole",
       "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho"
     },
     "w2.w2_nymph": {
@@ -31,7 +36,7 @@
       "note": "SK-097 designer bài 5–7 (03/12 lượt 7): chép mục song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho tray_nymph, cắt riêng 5:2 cho thẻ ba lựa chọn; credit và file_url giữ như chỗ gốc."
     },
     "w2.w2_carp": {
-      "same_as": "tray_carp",
+      "same_as": "q1.q1_carp",
       "lesson": "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho"
     },
     "learn.explore.explore_birds": {

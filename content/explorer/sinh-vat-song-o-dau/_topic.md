@@ -269,7 +269,7 @@ Chỉ liệt kê hình dùng từ hai chỗ trở lên trong chủ đề này (c
 | `khung-long/khung-long-la-gi` `w3_cat`: mèo mướp trên bậc thềm | — | 1 (q1_cat); 2 (tray_cat, q1_cat) |
 | `khung-long/khung-long-la-gi` `q4_frog`: ếch đồng nhìn thẳng | — | 1 (w1_frog, tray_frog, q4_frog, từ `living_thing`); 2 (w2_frog); 4 (tray_frog, q1_frog) |
 | `khung-long/trai-dat-rat-lau-ve-truoc` `q6`: khủng long đồ chơi bằng nhựa | — | 1 (tray_dinosaur, q4_dinosaur); 2 (tray_dinosaur) |
-| `khung-long/trai-dat-rat-lau-ve-truoc` `tray_fern`: khóm dương xỉ | — | 5 (tray_fern, q1_fern, q5_fern) |
+| `khung-long/trai-dat-rat-lau-ve-truoc` `fern`: khóm dương xỉ | — | 5 (tray_fern, q1_fern, q5_fern) |
 | `khung-long/trai-dat-rat-lau-ve-truoc` `q2_ferns`: rừng nhiều dương xỉ | — | 5 (`explore_shade_plants`, q4_ferns, từ `shade`) |
 | `ho-hap/vi-sao-ta-phai-tho` `w1_balloon`: bóng bay đỏ | — | 1 (q6_balloon); 2 (tray_balloon, q6_balloon); 4 (w2) |
 | `ho-hap/vi-sao-ta-phai-tho` `w1_stone`: hòn đá cuội trên cát | — | 3 (`explore_never`, tray_stone, q6, từ `never_alive`) |

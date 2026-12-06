@@ -442,7 +442,7 @@ feedback.en: Insects are small, with six legs.
 feedback.vi: Côn trùng nhỏ và có sáu chân.
 label.en: insects
 label.vi: côn trùng
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_dragonfly`
+image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/q3_dragonfly`
 image.alt.en: A dragonfly
 image.alt.vi: Con chuồn chuồn
 
@@ -814,7 +814,7 @@ image.alt.vi: Tranh vẽ thằn lằn bay khổng lồ
   - q6 dùng tray_pterosaur (SK-033: thay bản cắt nửa trên của `explore_not_dinosaurs`); q4 (câu hỏi) và q4_lizard là hai ảnh riêng, không cắt từ `explore_reptiles`; ngược lại, `explore_reptiles` ghép từ q4_lizard và ảnh gốc của q4 (10/11); `explore_not_dinosaurs` ghép từ tray_pterosaur và tray_sea_reptile (10/11);
   - `explore_kinds` ghép từ tray_long_neck, tray_t_rex, tray_chicken_size, w3_hen và một hình tự vẽ xe buýt (10/11 tối);
   - từ `reptile` dùng w3_lizard; `pterosaur`, `sea_reptile`, `mammoth` dùng ba thẻ giỏ "Không phải khủng long".
-- **Dùng lại từ bài một:** rừng dương xỉ `q2_ferns` (câu w1, q2_land), bộ xương khủng long bạo chúa `t_rex` (câu q1), chuồn chuồn `tray_dragonfly` (q1_insects), sảnh bảo tàng `q5` (câu q3), bãi đào `w1` (câu q5).
+- **Dùng lại từ bài một:** rừng dương xỉ `q2_ferns` (câu w1, q2_land), bộ xương khủng long bạo chúa `t_rex` (câu q1), chuồn chuồn `q3_dragonfly` (q1_insects), sảnh bảo tàng `q5` (câu q3), bãi đào `w1` (câu q5).
 - **Bài khác dùng lại hình của bài này** (bảng hình dùng chung ở `_topic.md`, Quy ước hình mục mười): w3_lizard, w3_hen, tray_long_neck, tray_triceratops, tray_t_rex, tray_stegosaurus (SK-079: món đã bỏ, mục chọn ảnh giữ, brief ở q3_stegosaurus), tray_pterosaur, tray_sea_reptile, q1_fish, q1_reptiles. Hình ghép `explore_not_dinosaurs` không còn dùng ở bài khác: câu w3 bài bốn dùng thẳng tray_pterosaur, như câu q6 bài này. Kệ Chơi phải cùng kiểu tranh nền kem, vì bài một ghép tray_stegosaurus và tray_t_rex vào ô `explore_dinosaurs`, bài ba dùng ba tranh làm lựa chọn câu w1.
 - **Màu:**
   - Học: "Nhiều loài" `nau_dat`, "Bò sát trên cạn" `gi_dong`, "Không phải khủng long" `cham`.

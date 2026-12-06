@@ -247,7 +247,7 @@ label.vi: Hai mùa
 color: do_son
 sentence.en: Rainy seasons can bring floods, and dry seasons droughts.
 sentence.vi: Mùa mưa có thể gây lũ, mùa khô có thể gây hạn.
-image.brief: [sơ đồ ghép ảnh] Hai nửa ghép cạnh nhau theo một đường thẳng đứng: bên trái là hình vẽ cánh đồng ngập nước `explore_flood`, bên phải là hình vẽ ruộng khô nứt nẻ `tray_cracked`; cắt hai hình cho cùng chiều cao; không có chữ, không có mũi tên, không có nhãn mùa.
+image.brief: [sơ đồ ghép ảnh] Hai nửa ghép cạnh nhau theo một đường thẳng đứng: bên trái là hình vẽ cánh đồng ngập nước `explore_flood`, bên phải là hình vẽ ruộng khô nứt nẻ `q1_cracked`; cắt hai hình cho cùng chiều cao; không có chữ, không có mũi tên, không có nhãn mùa.
 > Theo hình designer 11/11: nửa phải đổi từ ảnh đất nứt của *Động đất và sóng thần* sang hình vẽ ruộng nứt nẻ của kệ Chơi, để hai nửa cùng là hình vẽ (ô Lũ lụt nay là hình vẽ). Alt giữ.
 image.alt.en: A flooded field next to a dry field
 image.alt.vi: Ruộng ngập nước bên cạnh đất khô nứt nẻ
@@ -260,7 +260,7 @@ examples.3.vi: một nơi có thể gặp cả hai trong một năm
 examples.4.en: families store water for dry days
 examples.4.vi: nhiều nhà trữ nước cho những ngày hạn
 > [CẦN KIỂM] Ví dụ ba: nhiều vùng ở Việt Nam (miền Trung, đồng bằng sông Cửu Long) có thể gặp lũ vào mùa mưa và hạn vào mùa khô.
-> Ví dụ bốn chuẩn bị nhóm "Trữ nước" ở phần Chơi (chum hứng nước mưa, bồn chứa nước).
+> Ví dụ bốn nối từ `store` (chum hứng nước mưa); phần Chơi cũ có nhóm "Trữ nước", Chơi mới (SK-117 lô 5) là chuỗi mưa → sông tràn bờ và không còn nhóm này.
 
 #### group explore_grown_up
 label.en: With grown-ups
@@ -293,129 +293,81 @@ term_keys: flood, drought, rise
 
 ## Chơi
 
-> Bé tìm một cảnh lũ lụt, một cảnh hạn hán và một cách trữ nước. Đạt khi đủ ba nhóm và không chọn việc làm phí nước. Chạm hình đã chọn để bỏ ra.
-> Ba món bẫy đều là việc với nước, gần nhóm "Trữ nước" nhưng làm phí nước: vòi nước để chảy mãi, ống nước bị rò, xịt nước ra đường. Lời nhắn `has_limited` nói đúng lý do cho cả ba và nối với hạn hán.
-> Cả kệ là hình vẽ (`_topic.md`, Quy ước hình mục hai): bồn chứa nước và ống nước thật hay có nhãn hiệu, cảnh lũ có người. Vì vậy ruộng ngập nước và ruộng khô nứt nẻ trên kệ là hình vẽ riêng, khác ảnh ở ô Học.
+> SK-117 lô 5 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `d7e5c03a-…` thôi dùng) đổi sang ráp chuỗi `arrange_board` `row` (`causal_chain`), **bậc 2, mắt giữa trống** (đúng Bảng rà): năm ô, hai ô mốc ở hai đầu ("Mưa to ở nơi xa" và "Sông tràn bờ"), bé đặt ba thẻ ở giữa, **không nhãn mũi tên**. Chuỗi: Mưa to ở nơi xa → Nước chảy xuống suối → Sông mang nước đi xa → Sông đầy nước → Sông tràn bờ. Trò chơi dùng ngay ý chính ba (mưa ở nơi xa làm sông ở đây dâng lũ) và ô Mưa ở nơi xa; gỡ `curve_drop` 03 → 04 vì bài lên bậc 2.
+> Bỏ khay cũ: ruộng ngập, ruộng khô nứt, ao cạn, chum, bồn nước (nhóm "Lũ lụt", "Hạn hán", "Trữ nước") và ba món bẫy phí nước (vòi nước, ống rò, xịt đường). Ý hạn hán đã có ở ô Hạn hán, câu q1, q2; ý "trữ nước" chỉ còn ở ô Hai mùa. **Ảnh gốc chuyển chỗ:** `tray_cracked` → lựa chọn `q1_cracked` (ô Hai mùa trỏ theo); `tray_dry_pond` → hình câu hỏi `q2`; `tray_jar` → từ `store`; `tray_river_over` giữ khoá, thành thẻ ô mốc cuối (từ `rise`, `q2_flood` trỏ theo). Ảnh thôi dùng: `tray_fields`, `tray_tap`, `tray_leak`, `tray_hose`, `tray_tank`.
+> Kiểm trùng Quiz: câu q4 (đoán chỗ ngập, ba bản của một hình đồi núi, sông, ruộng trũng) cùng ý "nước đổ về chỗ thấp" nhưng khác việc làm (chọn chỗ, không xếp chuỗi); câu q6 (lũ đến khi trời nắng) nối thẳng từ chuỗi này. Giữ như các lô trước.
+> Năm ảnh vẽ cùng nét với `explore_far_rain`: hai bản cắt vuông của chính tranh đó (trái: núi có mưa; phải: sông lớn chảy ra xa), `tray_river_over` có sẵn, **hai hình vẽ mới** (`arrange_streams`, `arrange_river_full`). Không phải bản đồ, không chữ, không người, nhà cửa nguyên vẹn (`_topic.md`, Quy ước hình mục bốn). Nhãn EN dài nhất hai mươi ký tự, VI hai mươi. `feedback` dài nhất chín từ, hỏi cách nghĩ, không nói ô nào.
+> [CẦN KIỂM] như `flood_only_where_it_rains` ở `_topic.md`: ở sườn dốc nước mưa chảy thành suối nhỏ rồi nhập vào sông lớn; khi nước đổ về nhiều hơn lòng sông chứa được, sông tràn bờ.
 
-### tray
-id: d7e5c03a-88d1-4b68-949c-84cc4a422957
-type: build_tray
+### arrange
+id: f20e60bf-6302-43c7-8588-0c87264f10ad
+type: arrange_board
 version: 1
-prompt.en: Too much or too little water?
-prompt.vi: Quá nhiều hay quá ít nước?
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a flood and a drought. Then find a way to save water.
-messages.start.vi: Em tìm một cảnh lũ lụt và một cảnh hạn hán. Rồi tìm một cách trữ nước nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You can spot too much and too little water.
-messages.balanced.vi: Tuyệt! Em đã nhận ra khi nào quá nhiều, khi nào quá ít nước.
-messages.has_limited.en: That wastes water. Keep it for dry days.
-messages.has_limited.vi: Làm vậy phí nước. Mình giữ nước cho những ngày hạn nhé.
-messages.missing.tray_flood.en: You still need a flood.
-messages.missing.tray_flood.vi: Em còn thiếu một cảnh lũ lụt.
-messages.missing.tray_drought.en: You still need a drought.
-messages.missing.tray_drought.vi: Em còn thiếu một cảnh hạn hán.
-messages.missing.tray_store.en: You still need a way to save water.
-messages.missing.tray_store.vi: Em còn thiếu một cách trữ nước.
+layout: row
+prompt.en: Follow far-away rain to a flood here.
+prompt.vi: Em lần theo mưa ở nơi xa tới cơn lũ ở đây.
+fixed: arrange_s1, arrange_s5
+messages.start.en: The rain far away and the flood here are set.
+messages.start.vi: Mưa ở nơi xa và cơn lũ ở đây đã đặt sẵn.
+messages.done.en: Great! Rain far away can flood a river here.
+messages.done.vi: Tuyệt! Mưa ở nơi xa cũng có thể làm sông ở đây dâng lũ.
+> `prompt` bảy từ; `start` chín từ; `done` hai câu, một và tám từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, năm nhãn thẻ, ba `feedback`).
 
-#### group tray_flood
-label.en: Flood
-label.vi: Lũ lụt
-color: cham
-role: required
+#### slot arrange_s1
+answer: arrange_far_rain
 
-#### group tray_drought
-label.en: Drought
-label.vi: Hạn hán
-color: vang_hoe
-role: required
+#### slot arrange_s2
+answer: arrange_streams
 
-#### group tray_store
-label.en: Saving water
-label.vi: Trữ nước
-color: gi_dong
-role: required
+#### slot arrange_s3
+answer: arrange_river_far
 
-#### group tray_waste
-label.en: Not saving water
-label.vi: Không giữ nước
-color: do_son
-role: limit
-> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại, không gọi tên món bẫy. Dòng điều kiện sẽ là "Cần đủ Lũ lụt, Hạn hán, Trữ nước · Không giữ nước".
+#### slot arrange_s4
+answer: arrange_river_full
 
-#### item tray_fields
-label.en: Fields under water
-label.vi: Ruộng ngập nước
-group: tray_flood
-image.brief: [hình vẽ] Những thửa ruộng ngập nước đục màu nâu, chỉ còn thấy ngọn lúa và bờ ruộng lấp ló, hàng cây ở xa, trời xám; không có người, không có nhà đổ, không có chữ.
-image.alt.en: Rice fields under brown water
-image.alt.vi: Ruộng lúa ngập nước đục
+#### slot arrange_s5
+answer: tray_river_over
 
-#### item tray_tap
-label.en: A tap left running
-label.vi: Vòi nước để chảy mãi
-group: tray_waste
-image.brief: [hình vẽ] Một vòi nước ngoài sân đang mở, nước chảy tràn qua chậu đầy xuống nền gạch, không có ai ở gần; không có người, không có tay, không có chữ, không có nhãn hiệu.
-image.alt.en: A tap running over a full bowl
-image.alt.vi: Vòi nước chảy tràn qua chậu đầy
+#### card arrange_far_rain
+label.en: Heavy rain far away
+label.vi: Mưa to ở nơi xa
+image.brief: Dùng lại hình `explore_far_rain` (cắt vuông 1:1 phần bên trái: dãy núi có mây đen và mưa xám; không lấy dòng sông ở mép phải). Từ khoá tìm ảnh (EN): rain on mountains landscape
+image.alt.en: Rain on the mountains
+image.alt.vi: Mưa trên dãy núi
 
-#### item tray_cracked
-label.en: A cracked field
-label.vi: Ruộng khô nứt nẻ
-group: tray_drought
-image.brief: [hình vẽ] Một thửa ruộng khô nứt nẻ dưới nắng, vài gốc rạ khô, bờ ruộng trơ đất; không có người, không có con vật, không có chữ. Lựa chọn q1_cracked và nửa phải ô "Hai mùa" dùng lại hình này.
-image.alt.en: A dry, cracked rice field
-image.alt.vi: Thửa ruộng khô nứt nẻ
+#### card arrange_streams
+label.en: Water in streams
+label.vi: Nước chảy xuống suối
+feedback.en: Where does water on a hillside run to?
+feedback.vi: Nước trên sườn đồi chảy đi đâu?
+image.brief: [hình vẽ] Hình vẽ mới (SK-117 lô 5), cùng nét, cùng bảng màu với `explore_far_rain`, khung vuông 1:1: sườn núi xanh sau cơn mưa, mấy dòng suối nhỏ nước trong lấp lánh chảy xuống giữa đá và cây, mưa đã tạnh, trời xám nhạt; không phải bản đồ, không người, không nhà, không chữ, không mũi tên. Từ khoá tìm ảnh (EN): mountain streams flowing downhill illustration
+image.alt.en: Small streams running down a hillside
+image.alt.vi: Mấy dòng suối nhỏ chảy xuống sườn đồi
 
-#### item tray_jar
-label.en: A jar to catch rain
-label.vi: Chum hứng nước mưa
-group: tray_store
-image.brief: [hình vẽ] Một cái chum sành to đặt dưới máng nước của mái ngói, nước mưa từ máng chảy vào chum; không có người, không có chữ. Từ store dùng lại hình này.
-image.alt.en: A clay jar catching rain from a roof
-image.alt.vi: Chum sành hứng nước mưa từ mái nhà
+#### card arrange_river_far
+label.en: River carries it far
+label.vi: Sông mang nước đi xa
+feedback.en: Streams join one big water path. What is it?
+feedback.vi: Các suối nhập lại thành đường nước lớn. Đó là gì?
+image.brief: Dùng lại hình `explore_far_rain` (cắt vuông 1:1 phần bên phải: con sông lớn uốn khúc chảy ra xa về phía đồng bằng; không lấy núi có mưa ở mép trái). Từ khoá tìm ảnh (EN): winding river plain landscape
+image.alt.en: A big river winding away to the plain
+image.alt.vi: Con sông lớn uốn khúc chảy ra đồng bằng
 
-#### item tray_river_over
-label.en: A river over its banks
+#### card arrange_river_full
+label.en: River fills up
+label.vi: Sông đầy nước
+feedback.en: More water comes down. What happens to the river?
+feedback.vi: Nước đổ về nhiều. Con sông sẽ ra sao?
+image.brief: [hình vẽ] Hình vẽ mới (SK-117 lô 5), cùng nét, cùng bảng màu với `tray_river_over`, khung vuông 1:1: con sông nước nâu dâng cao gần đầy tới mép bờ, bờ cỏ và hàng cây ven sông vẫn khô, nước **chưa** tràn ra ngoài; cùng góc nhìn với `tray_river_over`, để thấy rõ hai hình là hai lúc của một con sông; không nhà, không người, không thuyền, không chữ, không mũi tên. Từ khoá tìm ảnh (EN): brown river high water near banks illustration
+image.alt.en: A brown river full to its banks
+image.alt.vi: Dòng sông nước nâu đầy sát mép bờ
+
+#### card tray_river_over
+label.en: River over its banks
 label.vi: Sông tràn bờ
-group: tray_flood
-image.brief: [hình vẽ] Một con sông nước nâu dâng cao tràn qua bờ, ngập bãi cỏ và hàng cây ven sông; không có nhà gần bờ, không có người, không có thuyền, không có chữ. Từ rise dùng lại hình này.
+image.brief: [hình vẽ] Một con sông nước nâu dâng cao tràn qua bờ, ngập bãi cỏ và hàng cây ven sông; không có nhà gần bờ, không có người, không có thuyền, không có chữ. Thẻ vuông 1:1, ô mốc cuối. Từ rise và `q2_flood` dùng lại hình này.
 image.alt.en: A brown river spilling over its banks
 image.alt.vi: Dòng sông nước nâu tràn qua bờ
-
-#### item tray_leak
-label.en: A leaking pipe
-label.vi: Ống nước bị rò
-group: tray_waste
-image.brief: [hình vẽ] Một đoạn ống nước dưới bồn rửa bị rò, nước nhỏ giọt thành vũng trên nền nhà; không có người, không có chữ, không có nhãn hiệu.
-image.alt.en: A pipe dripping water on the floor
-image.alt.vi: Ống nước nhỏ giọt xuống nền nhà
-
-#### item tray_dry_pond
-label.en: A dried-up pond
-label.vi: Ao cạn khô
-group: tray_drought
-image.brief: [hình vẽ] Một cái ao làng cạn trơ đáy bùn khô, chỉ còn một vũng nước nhỏ ở giữa, bờ ao cỏ úa; không có cá chết, không có người, không có chữ. Câu q2 dùng lại hình này làm hình câu hỏi.
-image.alt.en: A pond with almost no water
-image.alt.vi: Cái ao gần cạn hết nước
-
-#### item tray_hose
-label.en: Hosing the road
-label.vi: Xịt nước ra đường
-group: tray_waste
-image.brief: [hình vẽ] Một ống tưới nước nằm trên mặt đường trước cổng nhà, nước phun thành tia chảy ra đường; không có người, không có tay, không có chữ.
-image.alt.en: A hose spraying water on a road
-image.alt.vi: Ống tưới xịt nước ra đường
-
-#### item tray_tank
-label.en: A water tank
-label.vi: Bồn chứa nước
-group: tray_store
-image.brief: [hình vẽ] Một bồn chứa nước bằng inox đặt trên mái một ngôi nhà, vẽ từ dưới nhìn lên, trời xanh; không có nhãn hiệu, không có chữ, không có người.
-image.alt.en: A water tank on a roof
-image.alt.vi: Bồn chứa nước trên mái nhà
 
 ## Quiz
 
@@ -447,7 +399,7 @@ feedback.en: Cracked ground means too little water, not too much.
 feedback.vi: Đất nứt nẻ là do thiếu nước, không phải thừa.
 label.en: a cracked field
 label.vi: ruộng khô nứt nẻ
-image.brief: Dùng lại hình `tray_cracked`.
+image.brief: [hình vẽ] Một thửa ruộng khô nứt nẻ dưới nắng, vài gốc rạ khô, bờ ruộng trơ đất; không có người, không có con vật, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_cracked` về đây (SK-117 lô 5), giữ đúng hình đã vẽ; nửa phải ô "Hai mùa" dùng lại hình này.
 image.alt.en: A dry, cracked rice field
 image.alt.vi: Thửa ruộng khô nứt nẻ
 
@@ -494,7 +446,7 @@ explanation_wrong.vi: Quá ít mưa trong thời gian dài thì có hạn hán.
 #### bank q2_drought
 label.en: drought
 label.vi: hạn hán
-image.brief: Dùng lại hình `tray_dry_pond`.
+image.brief: [hình vẽ] Một cái ao làng cạn trơ đáy bùn khô, chỉ còn một vũng nước nhỏ ở giữa, bờ ao cỏ úa; không có cá chết, không có người, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_dry_pond` về đây (SK-117 lô 5), giữ đúng hình đã vẽ.
 image.alt.en: A pond with almost no water
 image.alt.vi: Cái ao gần cạn hết nước
 
@@ -734,7 +686,7 @@ term.en: store
 term.vi: trữ, cất giữ
 example.en: We store rainwater in a big jar.
 example.vi: Nhà em trữ nước mưa trong chum to.
-image.brief: Dùng lại hình `tray_jar`.
+image.brief: [hình vẽ] Một cái chum sành to đặt dưới máng nước của mái ngói, nước mưa từ máng chảy vào chum; không có người, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_jar` về đây (SK-117 lô 5), giữ đúng hình đã vẽ.
 image.alt.en: A clay jar catching rain from a roof
 image.alt.vi: Chum sành hứng nước mưa từ mái nhà
 > `term.vi` có dấu phẩy: nhờ nghe thử giọng VI. "Store" ở đây là động từ (trữ), không phải cửa hàng; câu ví dụ và hình làm rõ nghĩa.
@@ -765,10 +717,10 @@ image.alt.vi: Cánh đồng mùa nước nổi ở đồng bằng sông Cửu Lo
 - **Hình tự vẽ (hai mươi mốt):**
   - Học (hai): cánh đồng và đường làng ngập nước đục (`explore_flood`); tranh phong cảnh mưa trên núi chảy xuống sông (`explore_far_rain`).
   - Thưởng (một): cánh đồng mùa nước nổi, hai hàng cây nhô lên, xuồng nhỏ ở xa.
-  - Chơi (chín): ruộng ngập nước; vòi nước chảy tràn chậu; ruộng khô nứt nẻ; chum hứng nước mưa dưới máng mái ngói; sông tràn bờ; ống nước rò dưới bồn rửa; ao cạn; ống tưới xịt nước ra đường; bồn nước inox trên mái.
+  - Chơi (SK-117 lô 5, hai hình mới): `arrange_streams` (mấy dòng suối nhỏ chảy xuống sườn núi sau mưa), `arrange_river_full` (sông nước nâu đầy sát mép bờ, cùng góc nhìn `tray_river_over`). Cắt vuông 1:1 hai lần từ `explore_far_rain` (`arrange_far_rain` trái, `arrange_river_far` phải). `tray_river_over` giữ khoá, làm thẻ ô mốc cuối. **Ảnh gốc chuyển chỗ:** `tray_cracked` → `q1_cracked`; `tray_dry_pond` → hình câu `q2`; `tray_jar` → từ `store`. Ảnh thôi dùng (đã vẽ, không cần thêm): `tray_fields`, `tray_tap`, `tray_leak`, `tray_hose`, `tray_tank`.
   - Quiz (chín): phố ngập nước, ao tràn nước, giếng gần cạn, đồng cỏ úa vàng (q3; hai hình sau thay sông cạn và luống ngô theo rà chữ tester 11/11, n8); phong cảnh đồi núi, sông, ruộng trũng, đường đắp cao, đồi nhỏ, và ba bản đánh dấu một chỗ (q4, bốn hình); dòng sông nước nâu ngày nắng (q6).
-- **Hình ghép (một):** `explore_seasons`, ghép `explore_flood` (trái) với `tray_cracked` (phải), hai nửa đều là hình vẽ.
-- **Dùng lại:** từ *Bề mặt Trái Đất* `dong-dat-va-song-than/q2` (ô Hạn hán, từ `drought`), `dat-va-nuoc-tren-trai-dat/tray_sea`, `tray_mountain`, `tray_forest`, `tray_lake`, `tray_pond`, `tray_river` (w1, w2, hình câu q1, q5), `nui-lua/q1_rain`, `q3_sun` (w3, q2, q3); từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (q2), `giu-phoi-khoe/tray_rice` (q1_green, hình vẽ); từ *Khủng long* `trai-dat-rat-lau-ve-truoc/q2_rice` (từ `crop`); từ bài một `explore_cloudy` (w2); từ bài ba `q6` (w1, SK-063: thay `explore_forecast`, bài ba đã bỏ ô "Dự báo"), `explore_storm` (thẻ q2_storm); từ bài lưu kho `an-toan-khi-co-bao-lu` `tray_dry` (ô Cùng người lớn, SK-063). Trong bài: `explore_flood` (q1, từ `flood`, ô Hai mùa), `tray_cracked` (q1_cracked, ô Hai mùa), `tray_dry_pond` (q2), `tray_river_over` (từ `rise`), `tray_jar` (từ `store`).
+- **Hình ghép (một):** `explore_seasons`, ghép `explore_flood` (trái) với `q1_cracked` (phải), hai nửa đều là hình vẽ.
+- **Dùng lại:** từ *Bề mặt Trái Đất* `dong-dat-va-song-than/q2` (ô Hạn hán, từ `drought`), `dat-va-nuoc-tren-trai-dat/tray_sea`, `tray_mountain`, `tray_forest`, `tray_lake`, `tray_pond`, `tray_river` (w1, w2, hình câu q1, q5), `nui-lua/q1_rain`, `q3_sun` (w3, q2, q3); từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (q2), `giu-phoi-khoe/tray_rice` (q1_green, hình vẽ); từ *Khủng long* `trai-dat-rat-lau-ve-truoc/q2_rice` (từ `crop`); từ bài một `explore_cloudy` (w2); từ bài ba `q6` (w1, SK-063: thay `explore_forecast`, bài ba đã bỏ ô "Dự báo"), `explore_storm` (thẻ q2_storm); từ bài lưu kho `an-toan-khi-co-bao-lu` `tray_dry` (ô Cùng người lớn, SK-063). Trong bài: `explore_flood` (q1, từ `flood`, ô Hai mùa), `q1_cracked` (ô Hai mùa), `q2` (hình câu hỏi), `tray_river_over` (thẻ Chơi, `q2_flood`, từ `rise`), `explore_far_rain` (ô Học, hai thẻ Chơi), `store` (từ).
 - **SK-063, hình:** không cần hình mới. Hai chỗ đổi trong file chọn ảnh `lu-lut-va-han-han.json`: `w1` đổi `same_as` sang `q6` ở bài `mua-mua-bao`; thêm `learn.explore.explore_grown_up` `same_as` `tray_dry` ở bài `an-toan-khi-co-bao-lu`.
 - **Bài khác dùng lại hình của bài này:** bài năm mới câu w1 (`q6`, hình câu hỏi). *Đá và đất* `the-nao-la-dat-tot` dùng `explore_seasons` (giữ nguyên).
 - **Không gây sợ** (`_topic.md`, Quy ước hình mục bốn): cảnh lũ không có người lội nước, không có nhà đổ, xe trôi, con vật chết; cảnh hạn không có cá chết, con vật gầy; nhà cửa nguyên vẹn.
@@ -781,7 +733,7 @@ image.alt.vi: Cánh đồng mùa nước nổi ở đồng bằng sông Cửu Lo
 - **SK-063 (22/11):** đổi câu w1 (`version` 3) và khối `explore` (`version` 2, thêm nhóm `explore_grown_up`); không có dòng `id:` mới. Chạy lại `tts` EN và VI cho câu w1, ô "Cùng người lớn" và hai thẻ sai của câu w1 (feedback đổi chữ "storms" thành "typhoons").
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm: bốn ô tự nhiên và ô "Cùng người lớn"), `word_list` (`new_words`, ba từ core: flood, drought, rise).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, chín món.
+  - Chơi: `arrange_board` `row` (`arrange`, SK-117 lô 5): năm ô, hai ô `fixed` (s1, s5), ba thẻ bé đặt, một cách xếp đúng, không nhãn mũi tên. Khối `id:` để trống, chạy `ids`; `id` khay cũ `d7e5c03a-…` thôi dùng.
   - Khởi động: `fill_blank_bank` (w1, `recall_from.lesson: thoi-tiet-va-thien-tai/mua-mua-bao`), `single_choice` (w2, `recall_from.lesson: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`, đã có id), `true_false` (w3 Đúng, `recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK một.
   - Quiz: `single_choice` (q1; q4 ba bản của một hình vẽ), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
@@ -789,13 +741,8 @@ image.alt.vi: Cánh đồng mùa nước nổi ở đồng bằng sông Cửu Lo
 - **Tham chiếu:** chạy `ids` cho bài một, bài ba trước bài này.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 - **q2 (15/11, SK-047):** câu Từ mới "drought", `version` 2.
-- **Màn Chơi, ví dụ để kiểm:**
-  - mở màn → `start`;
-  - Ruộng ngập nước, Ruộng khô nứt nẻ, Chum hứng nước mưa → `balanced`;
-  - Vòi nước để chảy mãi → `has_limited`;
-  - Ruộng ngập nước, Sông tràn bờ, Bồn chứa nước (thiếu hạn hán) → `missing.tray_drought`;
-  - rồi chạm Ao cạn khô → `full`; bỏ Sông tràn bờ, đặt Ao cạn khô → `balanced`.
-- **Nhãn dài:** "A river over its banks", "Vòi nước để chảy mãi" (món Chơi), "đường phố ngập nước", "streets fill with water" (q3), "con đường đắp cao" (q4). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
+- **Màn Chơi, ví dụ để kiểm:** mở màn → `start` (hai đầu đã đặt); đặt Nước chảy xuống suối, Sông mang nước đi xa, Sông đầy nước theo thứ tự → `done`; đặt Sông đầy nước vào ô thứ hai → thẻ nảy về, hiện `feedback`.
+- **Nhãn dài:** "River carries it far", "Sông mang nước đi xa" (thẻ Chơi), "đường phố ngập nước", "streets fill with water" (q3), "con đường đắp cao" (q4). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Câu q4:** như câu q4 bài hai, ba bản của một hình, đánh dấu bằng vầng sáng; nhãn gọi tên chỗ. Nhờ tester xem ba bản đủ khác nhau trên iPhone.
 - **Số từ EN trên một màn:** Học khoảng ba mươi sáu (mục tiêu 9, hướng dẫn 3, năm nhãn 9, câu dài nhất 10, ô Từ mới 5); hai từ thêm là nhãn ô "Cùng người lớn" (SK-063), như bài hai, ba, năm. Nhiều chữ nhất ở Quiz là q3 (khoảng ba mươi: câu hỏi 7, hướng dẫn 5, bốn nhãn 12, giải thích 8 đến 10) và q4 (khoảng hai mươi lăm).
 - **Từ EN có thể ngoài Starters/Movers:** từ mới flood, drought, rise, crop, store; covers, usually, mountains, streams, spreads, seasons, tap, leaking, pipe, hosing, tank, banks, overflow, wells, Mekong, farmers, mud.

@@ -15,7 +15,7 @@
       "lesson": "khung-long/khung-long-la-gi"
     },
     "w1.w1_fern": {
-      "same_as": "tray_fern",
+      "same_as": "vocab.fern",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "w2": {
@@ -50,39 +50,6 @@
       "author": "This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่…",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0"
-    },
-    "tray.tray_dark": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sequoia_Trees_at_Sequoia_National_Park.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sequoia_Trees_at_Sequoia_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sequoia Trees at Sequoia National Park",
-      "author": "Daniel G. Rego",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Khác ý brief: ảnh rừng ngày nay thay cho tranh rừng thời khủng long. Alt đề xuất: EN «A dark forest in the daytime» · VI «Khu rừng tối mờ giữa ban ngày»."
-    },
-    "tray.tray_bare_tree": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dead_Pine_Trees_-_panoramio.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Dead_Pine_Trees_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Dead Pine Trees - panoramio",
-      "author": "YourWorldExplorer",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0"
-    },
-    "tray.tray_sunny": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Blue_sky_and_sun.png",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Blue_sky_and_sun.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Blue sky and sun",
-      "author": "Matt R",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
-    },
-    "tray.tray_green": {
-      "same_as": "tray_cycad",
-      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
-      "note": "Khác ý brief: brief cần ảnh mới (vạn tuế ra vòng lá non trong nắng); không tìm được nên dùng lại tray_cycad của bài một. Alt giữ được nếu ảnh bài một là cây vạn tuế xanh."
     },
     "q1.q1_rock": {
       "composed": {
@@ -127,7 +94,7 @@
       "note": "Designer (agent) 10/11 chiều vẽ bằng SVG, xuất JPEG (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Vẽ thêm để ba lựa chọn của câu q2 cùng kiểu với q2_food (dương xỉ khô, hình tự vẽ): Mặt Trời trắng chói, quầng sáng và tia mềm trên trời xanh, vài gợn mây trắng thấp. Món tray_sunny của kệ Chơi vẫn là ảnh chụp. 1024×768."
     },
     "q3.q3_frog": {
-      "same_as": "tray_frog",
+      "same_as": "q3.q3_frog",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q3.q3_turtle": {
@@ -238,9 +205,6 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "Ảnh chụp thật (Anh, 16/10/2017, bụi Sahara): nhìn ngước lên bầu trời đầy bụi vàng xám, Mặt Trời chỉ còn một đốm tròn mờ, tán cây lá kim và cây lá rộng ở mép. Không lửa, không con vật, không chữ. Khác ý brief «tranh phục dựng»: alt đề xuất EN «A dusty sky hides the Sun» · VI «Bầu trời đầy bụi che Mặt Trời»."
     },
-    "tray.tray_dust": {
-      "same_as": "learn.explore.explore_dust"
-    },
     "learn.explore.explore_food": {
       "composed": {
         "file": "content/images/composed/khung-long/vi-sao-khung-long-bien-mat.learn.explore.explore_food.jpg",
@@ -257,36 +221,6 @@
       },
       "title": "Triceratops among dry ferns",
       "note": "Ghép (designer 10/11): tranh CC0 «Triceratops 2026» tách nền, đặt trước ảnh dương xỉ thân gỗ Cyathea (public domain) đã đổi màu sang nâu khô và phủ lớp xám mờ. Cùng con, cùng chỗ với hình q1 (cặp trước và sau)."
-    },
-    "tray.tray_plant_eater": {
-      "same_as": "learn.explore.explore_food"
-    },
-    "tray.tray_meat_eater": {
-      "composed": {
-        "file": "content/images/composed/khung-long/vi-sao-khung-long-bien-mat.tray.tray_meat_eater.jpg",
-        "parts": [
-          {
-            "same_as": "tray.tray_t_rex",
-            "lesson": "khung-long/khung-long-la-gi"
-          },
-          {
-            "same_as": "tray.tray_bare_tree"
-          }
-        ]
-      },
-      "title": "T. rex in a bare forest",
-      "note": "Ghép (designer 10/11): tranh CC0 «Tyrannosaurus 2026» tách nền, nghiêng đầu xuống một chút, đặt trong ảnh rừng thông chết (CC BY 3.0, lật ngang, giảm màu). Tranh gốc miệng hơi hé thấy răng; lưng ngang, đuôi không chạm đất."
-    },
-    "tray.tray_dry_fern": {
-      "own": {
-        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.tray.tray_dry_fern.jpg",
-        "method": "drawn"
-      },
-      "title": "A dry brown fern",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bụi dương xỉ khô héo màu nâu, lá quăn, trên nền đất khô nứt."
-    },
-    "tray.tray_lots_food": {
-      "same_as": "q1"
     },
     "q1": {
       "composed": {
@@ -306,7 +240,12 @@
       "note": "Ghép (designer 10/11): tranh CC0 «Triceratops 2026» tách nền, đặt trước ảnh dương xỉ thân gỗ Cyathea xanh tốt (public domain). Không thấy trời và khối đá."
     },
     "q2.q2_food": {
-      "same_as": "tray.tray_dry_fern"
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.tray.tray_dry_fern.jpg",
+        "method": "drawn"
+      },
+      "title": "A dry brown fern",
+      "note": "SK-117 lô 4: bản 4:3 của hình dương xỉ khô, giờ nằm ở lựa chọn q2_food. designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bụi dương xỉ khô héo màu nâu, lá quăn, trên nền đất khô nứt."
     },
     "q2.q2_rain": {
       "same_as": "q1.q1_rain",
@@ -368,6 +307,96 @@
         "height": 0.373
       },
       "note": "Designer (agent) 10/11 chiều: mô hình khủng long ba sừng ở công viên Anava (Modi'in, Israel; cùng công viên với tray_longneck bài một), cắt vuông quanh diềm cổ có vảy, mắt, vai và lưng (mép dưới thấy mấy gai diềm của mô hình con nhỏ); thấy rõ da có vảy. Khác ý brief: không thấy chân sau và hông (chân sau bị mô hình con nhỏ che); không người, không chữ, không biển tên. Alt «A close look at a dinosaur model's scaly skin» · «Nhìn gần lớp da có vảy của mô hình khủng long» vẫn đúng."
+    },
+    "arrange.arrange_rock": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Psyche_asteroid_(Artist%27s_Concept)_(5)_rock_and_metal_intimately_mixed.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Psyche_asteroid_%28Artist%27s_Concept%29_%285%29_rock_and_metal_intimately_mixed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Psyche asteroid (Artist's Concept) (5) rock and metal intimately mixed",
+      "author": "Maxar/ASU/P.Rubin/NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Psyche_asteroid_(Artist%27s_Concept)_(5)_rock_and_metal_intimately_mixed.jpg",
+      "note": "SK-117 lô 4 (designer 06/12): thẻ vuông 1:1, chép mục explore_rock (tranh NASA tiểu hành tinh Psyche) và cắt vuông giữa.",
+      "crop": {
+        "left": 0.049,
+        "top": 0,
+        "width": 0.902,
+        "height": 1
+      }
+    },
+    "arrange.arrange_dust": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017_(Day_289_-_16th_Oct)-_The_day_the_sky_turned_yellow_(37061950033).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2017_%28Day_289_-_16th_Oct%29-_The_day_the_sky_turned_yellow_%2837061950033%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "2017 (Day 289 - 16th Oct)- The day the sky turned yellow (37061950033)",
+      "author": "Tim Walker from United Kingdom",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-117 lô 4 (designer 06/12): thẻ vuông 1:1, chép mục explore_dust và cắt vuông giữa (đốm Mặt Trời mờ ở giữa).",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      }
+    },
+    "arrange.arrange_survivors": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Siamese_Crocodiles_at_Samphran_Elephant_Ground_%26_Zoo_(II).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Siamese_Crocodiles_at_Samphran_Elephant_Ground_%26_Zoo_%28II%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Siamese Crocodiles at Samphran Elephant Ground & Zoo (II)",
+      "author": "This Photo was taken by Supanut Arunoprayote . Feel free to use any of my images, but please mention me as the author and may send me a message. (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่…",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.18,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-117 lô 4 (designer 06/12): thẻ vuông 1:1, chép mục explore_survivors và cắt vuông, giữ đầu cá sấu; đuôi cắt bớt."
+    },
+    "arrange.arrange_alive": {
+      "composed": {
+        "file": "content/images/composed/khung-long/vi-sao-khung-long-bien-mat.arrange.arrange_alive.jpg",
+        "parts": [
+          {
+            "same_as": "tray.tray_triceratops",
+            "lesson": "khung-long/khung-long-la-gi"
+          },
+          {
+            "same_as": "q2.q2_ferns",
+            "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+          }
+        ]
+      },
+      "title": "Triceratops among green ferns",
+      "note": "SK-117 lô 4 (designer 06/12): thẻ vuông 1:1 dựng từ hình ghép q1 (khủng long ba sừng giữa rừng dương xỉ xanh): kéo thêm 256 px ở trên bằng lá rừng soi gương và làm mờ như ngoài tiêu cự, phần ảnh gốc giữ nguyên để không cắt cụt đầu và đuôi con vật."
+    },
+    "arrange.arrange_hungry": {
+      "composed": {
+        "file": "content/images/composed/khung-long/vi-sao-khung-long-bien-mat.arrange.arrange_hungry.jpg",
+        "parts": [
+          {
+            "same_as": "tray.tray_triceratops",
+            "lesson": "khung-long/khung-long-la-gi"
+          },
+          {
+            "same_as": "q2.q2_ferns",
+            "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+          }
+        ]
+      },
+      "title": "Triceratops among dry ferns",
+      "note": "SK-117 lô 4 (designer 06/12): thẻ vuông 1:1 dựng từ hình ghép learn.explore.explore_food (cùng con khủng long giữa rừng dương xỉ khô nâu): kéo thêm 256 px ở trên bằng lá rừng soi gương và làm mờ như ngoài tiêu cự, phần ảnh gốc giữ nguyên để không cắt cụt đầu và đuôi con vật."
+    },
+    "arrange.tray_dry_fern": {
+      "own": {
+        "file": "content/images/own/khung-long/vi-sao-khung-long-bien-mat.arrange.tray_dry_fern.jpg",
+        "method": "drawn"
+      },
+      "title": "A dry brown fern",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ tray_dry_fern."
     }
   }
 }

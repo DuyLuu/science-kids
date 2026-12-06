@@ -214,7 +214,7 @@ fact.en: Young fern leaves are curled like a snail.
 fact.vi: Lá dương xỉ non cuộn tròn như con ốc.
 > Đã kiểm SK-111 (NYBG, UF IFAS Extension) Lá non của dương xỉ mọc ra cuộn tròn (đọt cuộn, "fiddlehead"), rồi duỗi dần. Nguồn (đã mở 26/11): New York Botanical Garden, Steere Herbarium, The Hand Lens, https://sweetgum.nybg.org/science/the-hand-lens/explore/narratives-details/?irn=7484 ("Marvel for a moment at a fiddlehead, the new frond of a fern." · "It coils inward on itself"); University of Florida IFAS Extension, Escambia County, "Weekly What Is It: Ferns", https://blogs.ifas.ufl.edu/escambiaco/2023/06/27/weekly-what-is-it-ferns/ ("They emerge from the ground in springtime as thin, upright stems with curled tops."). "Như con ốc" là phép so sánh.
 > Không nói mệnh đề sửa của câu q6 (`all_plants_have_flowers`, "Some plants, like ferns, have no flowers"; Quyết định 26): bằng chứng là câu chính ô này. Không trùng `fact` thẻ dương xỉ ("Ferns lived before the dinosaurs.") và `fact` lô 1 #2 bài 5 ("Ferns are older than the dinosaurs."). Không rủ bé hái đọt dương xỉ. Luật 7: ảnh dương xỉ (`tray_fern`) có thể không thấy đọt cuộn; designer xem.
-image.brief: Dùng lại hình `tray_fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
+image.brief: Dùng lại hình `fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
 image.alt.en: A fern
 image.alt.vi: Cây dương xỉ
 examples.1.en: ferns like shady, damp places
@@ -223,7 +223,7 @@ examples.2.en: moss grows on old, damp walls
 examples.2.vi: rêu mọc trên tường cũ, ẩm
 examples.3.en: they are plants, too
 examples.3.vi: chúng cũng là cây
-> Ô sửa `all_plants_have_flowers`. Chỉ dương xỉ, rêu làm ví dụ cây không có hoa (SK-051). Hình chép mục Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `tray_fern` (`same_as` không sang nhóm tuổi khác), như *Sinh vật sống ở đâu?* bài 5.
+> Ô sửa `all_plants_have_flowers`. Chỉ dương xỉ, rêu làm ví dụ cây không có hoa (SK-051). Hình chép mục Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `fern` (`same_as` không sang nhóm tuổi khác), như *Sinh vật sống ở đâu?* bài 5.
 > [CẦN KIỂM] Dương xỉ và rêu không có hoa.
 
 ### new_words
@@ -658,5 +658,5 @@ image.alt.vi: Cây dương xỉ
 - **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm màu `required`, nhóm `limit` No flowers, bảy món; ví dụ kiểm cũ không còn dùng.
 - **Khoá Chơi đổi 29/11 (SK-071 bước 2):** nhóm `limit` `tray_no_flowers` thành giỏ thật (mở đầu); thẻ `tray_fern` thành ảnh giỏ `tray_no_flowers` (cùng ảnh `explore_no_flowers`); bỏ nhóm `tray_red`, thẻ `tray_flame`, `tray_apricot`; nhãn giỏ `tray_pink`, `tray_yellow` đổi thành "Pink flowers", "Yellow flowers".
 - **Khởi động trỏ:** w1 → `cay-quanh-em/la-cay-nhieu-hinh-nhieu-co` (bài 6 phải có id trước), w2 → `cay-quanh-em/cay-to-re-than-canh-la`, w3 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (đã có id).
-- **Hình chép từ Discoverer:** ô `explore_no_flowers` dùng `tray_fern` của `khung-long/trai-dat-rat-lau-ve-truoc`; file chọn ảnh chép mục.
+- **Hình chép từ Discoverer:** ô `explore_no_flowers` dùng `fern` của `khung-long/trai-dat-rat-lau-ve-truoc`; file chọn ảnh chép mục.
 - **Từ EN có thể ngoài Starters/Movers:** petal, colour, bloom, fern, moss, sunflower, bougainvillea, peach blossoms, yellow apricot blossoms, thorns, damp, shady.

@@ -69,23 +69,47 @@
       "title": "A cut in the ground, the solid rock at the bottom",
       "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/duoi-lop-dat-la-gi.learn.explore.*.svg. Phương án thay ở brief ô explore_topsoil (designer đã tìm 22/11 trên Commons, Openverse: 'soil profile', 'soil horizons', 'soil over bedrock', 'road cut soil', 'saprolite', 'regolith'; ảnh có thì thiếu lớp, có thước đo, người hay bảng chữ; không ảnh hợp lệ nào thấy đủ bốn lớp). Mặt cắt khoảnh đất: cỏ, đất mặt nâu sẫm có rễ trắng mảnh và một con giun, lớp đất dưới vàng nâu nhạt, đá vụn góc cạnh lẫn đất, đá gốc liền khối dưới cùng. Đá vụn, đá gốc tô cùng màu nâu đá của vỏ Trái Đất (#6F4C2C, mảng sáng xám nâu) thay vì xám như brief, để khớp vỏ Trái Đất ở bài 13, 14 và Bên trong Trái Đất (đá gốc là phần trên của vỏ). 1024×1024. Bản này giữ rõ đá gốc, các lớp khác nhạt đi (pha 64 % màu giấy)."
     },
-    "tray.tray_road_cut": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Structurally_tilted_sedimentary_rocks_(Price_Formation,_Lower_Mississippian;_Cloyds_Mountain_roadcut,_Valley_Coalfield,_Virginia,_USA)_4_(30461823815).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Structurally_tilted_sedimentary_rocks_%28Price_Formation%2C_Lower_Mississippian%3B_Cloyds_Mountain_roadcut%2C_Valley_Coalfield%2C_Virginia%2C_USA%29_4_%2830461823815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Structurally tilted sedimentary rocks (Price Formation, Lower Mississippian; Cloyds Mountain roadcut, Valley Coalfield, Virginia, USA) 4 (30461823815)",
-      "author": "James St. John",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.22,
-        "top": 0.0,
-        "width": 0.659,
-        "height": 1.0
+    "arrange.arrange_topsoil": {
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.arrange.arrange_topsoil.jpg",
+        "method": "drawn"
       },
-      "note": "Designer (agent) 22/11: vách đồi bị xẻ bên đường (Virginia, Hoa Kỳ), các lớp đá nghiêng, cây trên đỉnh, mép đường ở dưới; không xe, không người, không biển chữ. Cắt vuông. Dùng cho câu q3 (ẩn vì lựa chọn có hình) và từ layer."
+      "title": "Dark soil with roots and a worm",
+      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (768 px, dựng lại từ SVG) của dải đất mặt trong `explore_topsoil`; mã design/illustrations/da-va-dat/sk117-lo5.mjs."
     },
-    "tray.tray_lawn": {
+    "arrange.arrange_subsoil": {
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.arrange.arrange_subsoil.jpg",
+        "method": "drawn"
+      },
+      "title": "Pale yellow-brown soil",
+      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (768 px, dựng lại từ SVG) của dải đất dưới trong `explore_subsoil`."
+    },
+    "arrange.arrange_broken_rock": {
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.arrange.arrange_broken_rock.jpg",
+        "method": "drawn"
+      },
+      "title": "Chunks of broken rock mixed with soil",
+      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (768 px, dựng lại từ SVG) của dải đá vụn trong `explore_broken_rock`."
+    },
+    "arrange.arrange_bedrock": {
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.arrange.arrange_bedrock.jpg",
+        "method": "drawn"
+      },
+      "title": "A solid block of rock",
+      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (768 px, dựng lại từ SVG) của dải đá gốc trong `explore_bedrock`."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Layers of ground, from top to bottom",
+      "note": "SK-117 lô 5 (designer 06/12): nền `stack` 5:6 (854×1024), dải cỏ mảnh và bốn dải đất phẳng cao bằng nhau, không chi tiết trong dải; xuất từ SVG bằng sharp, bóng paperE nướng sẵn."
+    },
+    "q1": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Lawn_of_grass.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Lawn_of_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -99,111 +123,7 @@
         "width": 0.562,
         "height": 1.0
       },
-      "note": "Designer (agent) 22/11: bãi cỏ xanh phẳng chụp chéo, không thấy đất, không người, không đồ vật. Cắt vuông."
-    },
-    "tray.tray_riverbank": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Gulkana_cutbanks_(46708921855).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Gulkana_cutbanks_%2846708921855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Gulkana cutbanks (46708921855)",
-      "author": "BLM Alaska",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Gulkana_cutbanks_(46708921855).jpg",
-      "crop": {
-        "left": 0.57,
-        "top": 0.33,
-        "width": 0.43,
-        "height": 0.615
-      },
-      "note": "Designer (agent) 22/11: bờ sông Gulkana (Alaska) bị nước bào thành vách đứng, lớp đất sẫm và rễ cây trên cùng, các lớp đất bên dưới, mặt sông ở chân vách (ảnh BLM, phạm vi công cộng). Ảnh gốc có hai thuyền kayak và người ở nửa trái dưới: cắt vuông góc phải trên, không còn người, thuyền."
-    },
-    "tray.tray_soil_pit": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Profile_Showing_1912_ash_layer_and_ash_C,_Archeological_Compliance_Excavation_Near_Brooks_Camp_Visitor_Center_(13542983894).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Soil_Profile_Showing_1912_ash_layer_and_ash_C%2C_Archeological_Compliance_Excavation_Near_Brooks_Camp_Visitor_Center_%2813542983894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Soil Profile Showing 1912 ash layer and ash C, Archeological Compliance Excavation Near Brooks Camp Visitor Center (13542983894)",
-      "author": "Katmai National Park and Preserve",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Profile_Showing_1912_ash_layer_and_ash_C,_Archeological_Compliance_Excavation_Near_Brooks_Camp_Visitor_Center_(13542983894).jpg",
-      "crop": {
-        "left": 0.113,
-        "top": 0.1,
-        "width": 0.675,
-        "height": 0.9
-      },
-      "note": "Designer (agent) 22/11: nhìn chéo xuống thành một hố khảo sát đào vuông, thấy các lớp đất màu khác nhau (có một lớp tro núi lửa trắng; Alaska, ảnh NPS, phạm vi công cộng). Không người, không thước; cắt bỏ cờ đánh dấu hồng ở mép trên. Ảnh hố khảo sát USDA NRCS trên Commons đều có người, thước hay bảng chữ."
-    },
-    "tray.tray_puddle": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Puddle_on_the_track_...Portugal_(33302067164).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Puddle_on_the_track_...Portugal_%2833302067164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Puddle on the track ...Portugal (33302067164)",
-      "author": "peterichman from York, Yorkshire",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.288,
-        "top": 0.0,
-        "width": 0.664,
-        "height": 1.0
-      },
-      "note": "Designer (agent) 22/11: vũng nước mưa trên đường đất phẳng giữa đồng (Bồ Đào Nha), chụp chéo; không người, không xe. Cắt vuông quanh vũng nước."
-    },
-    "tray.tray_red_cut": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "058ea098-5c7b-4919-8220-dbe0d20daca5",
-      "source_url": "https://www.flickr.com/photos/59724445@N07/52603673699",
-      "file_url": "https://live.staticflickr.com/65535/52603673699_55e591e77b_b.jpg",
-      "title": "Red soils of Oklahoma City",
-      "author": "vlitvinov",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.4,
-        "top": 0.3,
-        "width": 0.371,
-        "height": 0.638
-      },
-      "note": "Designer (agent) 22/11: vách đất đỏ dày bên một con đường (Oklahoma, Hoa Kỳ; CC0), chụp từ bên kia đường; cắt vuông sát vách đất, bỏ biển báo ở mép trái (ảnh gốc 1024 px nên bản cắt chỉ 380 px, đủ cho ô kệ). Không có ảnh vách đất đỏ Tây Nguyên hợp giấy phép (ảnh đất đỏ Việt Nam trên Commons, Openverse không thấy vách ven đường). Không xe, không người."
-    },
-    "tray.tray_stream_bank": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cut_bank_at_the_Hidden_Valley_Rockshelter.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Cut_bank_at_the_Hidden_Valley_Rockshelter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cut bank at the Hidden Valley Rockshelter",
-      "author": "Nyttend",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Cut_bank_at_the_Hidden_Valley_Rockshelter.jpg",
-      "crop": {
-        "left": 0.288,
-        "top": 0.0,
-        "width": 0.664,
-        "height": 1.0
-      },
-      "note": "Designer (agent) 22/11: con suối nhỏ, bờ đất bên phải bị nước khoét thành vách thấp có rễ cây lộ ra (Hidden Valley Rockshelter, Ohio, Hoa Kỳ; Nyttend, phạm vi công cộng). Cắt vuông lấy dòng suối và bờ khoét."
-    },
-    "tray.tray_rice_field": {
-      "same_as": "q2.q2_rice",
-      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
-    },
-    "tray.tray_well": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hole_112.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hole_112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Hole 112",
-      "author": "УмныйПёс",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.27,
-        "width": 1,
-        "height": 0.73
-      },
-      "note": "Designer (agent) 22/11: phương án thay của brief (không có ảnh giếng đất mới đào chưa xây thành mà không có người: ảnh Commons 'Women digging the well' có hai người dưới đáy). Ảnh này: nhìn từ miệng xuống một hố đào tròn sâu trong đất, vách đất thấy rõ, đáy tối; cắt bỏ hộp diêm có chữ ở mép trên. Đề nghị content-editor đổi nhãn thành «Round dug hole» · «Hố đào tròn» và alt (brief đã ghi phương án này), cùng câu messages/ghi chú dev nhắc «Giếng mới đào»."
-    },
-    "q1": {
-      "same_as": "tray.tray_lawn"
+      "note": "Designer (agent) 22/11: bãi cỏ xanh phẳng chụp chéo, không thấy đất, không người, không đồ vật. Cắt vuông. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_lawn` chuyển về hình câu `q1`."
     },
     "q1.q1_topsoil": {
       "source": "Wikimedia Commons",
@@ -255,7 +175,20 @@
       "note": "Designer (agent) 22/11: mảnh đá góc cạnh to nhỏ lẫn đất nâu nhạt, chụp từ trên xuống; không cỏ, không tay. Cắt 5:2 cho thẻ ba lựa chọn; q4.q4_broken là bản vuông của cùng ảnh."
     },
     "q2": {
-      "same_as": "tray.tray_soil_pit"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Profile_Showing_1912_ash_layer_and_ash_C,_Archeological_Compliance_Excavation_Near_Brooks_Camp_Visitor_Center_(13542983894).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Soil_Profile_Showing_1912_ash_layer_and_ash_C%2C_Archeological_Compliance_Excavation_Near_Brooks_Camp_Visitor_Center_%2813542983894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Profile Showing 1912 ash layer and ash C, Archeological Compliance Excavation Near Brooks Camp Visitor Center (13542983894)",
+      "author": "Katmai National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Profile_Showing_1912_ash_layer_and_ash_C,_Archeological_Compliance_Excavation_Near_Brooks_Camp_Visitor_Center_(13542983894).jpg",
+      "crop": {
+        "left": 0.113,
+        "top": 0.1,
+        "width": 0.675,
+        "height": 0.9
+      },
+      "note": "Designer (agent) 22/11: nhìn chéo xuống thành một hố khảo sát đào vuông, thấy các lớp đất màu khác nhau (có một lớp tro núi lửa trắng; Alaska, ảnh NPS, phạm vi công cộng). Không người, không thước; cắt bỏ cờ đánh dấu hồng ở mép trên. Ảnh hố khảo sát USDA NRCS trên Commons đều có người, thước hay bảng chữ. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_soil_pit` chuyển về hình câu `q2`."
     },
     "q2.q2_topsoil": {
       "same_as": "learn.explore.explore_topsoil"
@@ -267,7 +200,20 @@
       "same_as": "learn.explore.explore_subsoil"
     },
     "q3": {
-      "same_as": "tray.tray_road_cut"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Structurally_tilted_sedimentary_rocks_(Price_Formation,_Lower_Mississippian;_Cloyds_Mountain_roadcut,_Valley_Coalfield,_Virginia,_USA)_4_(30461823815).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Structurally_tilted_sedimentary_rocks_%28Price_Formation%2C_Lower_Mississippian%3B_Cloyds_Mountain_roadcut%2C_Valley_Coalfield%2C_Virginia%2C_USA%29_4_%2830461823815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Structurally tilted sedimentary rocks (Price Formation, Lower Mississippian; Cloyds Mountain roadcut, Valley Coalfield, Virginia, USA) 4 (30461823815)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0.0,
+        "width": 0.659,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: vách đồi bị xẻ bên đường (Virginia, Hoa Kỳ), các lớp đá nghiêng, cây trên đỉnh, mép đường ở dưới; không xe, không người, không biển chữ. Cắt vuông. Dùng cho câu q3 (ẩn vì lựa chọn có hình) và từ layer. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_road_cut` chuyển về hình câu `q3` (từ `layer` trỏ theo)."
     },
     "q3.q3_worm": {
       "same_as": "vocab.earthworm",
@@ -295,7 +241,20 @@
       "lesson": "da-va-dat/lam-quen-voi-da"
     },
     "q4": {
-      "same_as": "tray.tray_well"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hole_112.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hole_112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hole 112",
+      "author": "УмныйПёс",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.27,
+        "width": 1,
+        "height": 0.73
+      },
+      "note": "Designer (agent) 22/11: phương án thay của brief (không có ảnh giếng đất mới đào chưa xây thành mà không có người: ảnh Commons 'Women digging the well' có hai người dưới đáy). Ảnh này: nhìn từ miệng xuống một hố đào tròn sâu trong đất, vách đất thấy rõ, đáy tối; cắt bỏ hộp diêm có chữ ở mép trên. Đề nghị content-editor đổi nhãn thành «Round dug hole» · «Hố đào tròn» và alt (brief đã ghi phương án này), cùng câu messages/ghi chú dev nhắc «Giếng mới đào». SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_well` chuyển về hình câu `q4`."
     },
     "q4.q4_broken": {
       "source": "Wikimedia Commons",
@@ -469,7 +428,7 @@
       "note": "Cùng ảnh q1_bedrock, cắt 4:3 cho thẻ từ."
     },
     "vocab.layer": {
-      "same_as": "tray.tray_road_cut"
+      "same_as": "q3"
     },
     "vocab.humus": {
       "same_as": "learn.explore.explore_humus",

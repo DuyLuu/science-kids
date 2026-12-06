@@ -327,7 +327,7 @@ image.alt.vi: Mẩu nhỏ trong suốt
 label.en: Candle
 label.vi: Cây nến
 group: tray_not_minerals
-image.brief: Dùng lại hình `tray_candle` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): white candle unlit plain background
+image.brief: [ảnh] Một cây nến trắng chưa đốt, tách nền trên nền trắng ngà, cùng kiểu kệ với các mẫu khác (bài lưu kho: ảnh gốc `tray_candle` ở bài `da-va-dat/da-nao-cung-hon` đã bỏ, SK-117 lô 5; nếu bài sống lại thì tìm ảnh mới). Từ khoá tìm ảnh (EN): white candle unlit plain background
 image.alt.en: A white candle
 image.alt.vi: Cây nến trắng
 > Main session 11/11 cho đổi món hạt cườm nhựa (không có ảnh hợp lệ). Không lấy "hạt cườm thuỷ tinh" designer gợi ý, vì kệ đã có viên bi thuỷ tinh (hai món bẫy cùng là thuỷ tinh, trùng ý). Dùng lại ảnh cây nến của bài ba (ảnh tách nền trên nền trắng ngà, cùng kiểu kệ): nến trắng, mềm, bóng như sáp, giống hoạt thạch của nhóm Mềm, nên mỗi món bẫy giống một nhóm (đường phèn giống thạch anh, bi thuỷ tinh giống kim cương, nến giống hoạt thạch); nến do con người làm ra, đúng lời nhắn `has_limited`.
@@ -486,7 +486,7 @@ feedback.en: Limestone is a bit harder than your fingernail.
 feedback.vi: Đá vôi cứng hơn móng tay em một chút.
 label.en: limestone
 label.vi: đá vôi
-image.brief: Dùng lại hình `tray_limestone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): limestone rock sample
+image.brief: Dùng lại hình `q3_limestone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): limestone rock sample
 image.alt.en: A pale grey rock
 image.alt.vi: Hòn đá màu xám nhạt
 
@@ -622,7 +622,7 @@ labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: true
-image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một tảng đá xà phòng to màu xám xanh, mặt mịn như sáp (vẽ theo ảnh `tray_soapstone` của bài ba), cỡ gần bằng quả bưởi, đặt trên bàn; bên cạnh là bàn tay một bạn nhỏ, cho thấy tảng đá to và nặng so với bàn tay; mặt đá chưa có vết xước; nền kem trơn; chỉ thấy bàn tay, không vẽ nét mặt, không có chữ.
+image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một tảng đá xà phòng to màu xám xanh, mặt mịn như sáp (vẽ theo ảnh `q4_soapstone` của bài ba), cỡ gần bằng quả bưởi, đặt trên bàn; bên cạnh là bàn tay một bạn nhỏ, cho thấy tảng đá to và nặng so với bàn tay; mặt đá chưa có vết xước; nền kem trơn; chỉ thấy bàn tay, không vẽ nét mặt, không có chữ.
 image.alt.en: A big rock next to a child's hand
 image.alt.vi: Tảng đá to bên bàn tay bạn nhỏ
 hint.en: Think about which test Na used.
@@ -724,10 +724,10 @@ image.alt.vi: Mẩu màu đỏ
   - Chơi: hoạt thạch, thạch cao tinh thể trong, thạch anh tím, hồng ngọc thô, viên bi thuỷ tinh (ảnh riêng); cây nến dùng lại của bài ba.
   - Quiz: cái gối, quả bóng cao su, cốc nhựa, bát sứ trắng (q5).
   - Từ vựng: cụm khoáng vật (`mineral`), nhà địa chất từ phía sau (`geologist`), kim cương thô (`diamond`), thạch anh trắng (`quartz`).
-- **Hình tự vẽ (ba):** `explore_scale` (cầu thang mười bậc, sáu khoáng vật); `explore_heavy` (cân đĩa, tảng đá to và hòn đá nhỏ); hình câu q6 (tảng đá xà phòng to bên bàn tay trẻ, vẽ theo ảnh `tray_soapstone` của bài ba).
+- **Hình tự vẽ (ba):** `explore_scale` (cầu thang mười bậc, sáu khoáng vật); `explore_heavy` (cân đĩa, tảng đá to và hòn đá nhỏ); hình câu q6 (tảng đá xà phòng to bên bàn tay trẻ, vẽ theo ảnh `q4_soapstone` của bài ba).
 - **Hình ghép (ba):** câu q4, ba hàng hoạt thạch, thạch anh, kim cương theo ba thứ tự khác nhau, cùng cỡ.
 - **Dùng lại trong bài:** `diamond` (món, q1, hình ghép q4); `quartz` (món, q1, hình ghép q4); `tray_ruby` (q1, thẻ `ruby_card`); `tray_talc` (q3, hình ghép q4); `tray_gypsum` (q3); `tray_amethyst` (q3); `tray_glass_marble` (thẻ q2); `mineral` (thẻ q2); `geologist` (q4); `explore_scale` (từ `scale`).
-- **Dùng lại từ bài khác:** bài một `w1` (q5); bài ba `tray_candle` (món bẫy); bài hai `q1` (w1), `granite` (w1, ô `explore_minerals`), `tray_pink_granite` (q1), `tray_rock_sugar` (món bẫy, thẻ q2); bài ba `chalk` (w1), `explore_properties` (w2), `explore_scratch` (ô `explore_check`), `tray_limestone` (q3), `q2` (q3); *Bề mặt Trái Đất* `nui-lua/tray_dark_rock` (w1); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (q2).
+- **Dùng lại từ bài khác:** bài một `w1` (q5); bài ba ~~`tray_candle`~~ (món bẫy; ảnh gốc đã bỏ); bài hai `q1` (w1), `granite` (w1, ô `explore_minerals`), `tray_pink_granite` (q1), `tray_rock_sugar` (món bẫy, thẻ q2); bài ba `chalk` (w1), `explore_properties` (w2), `explore_scratch` (ô `explore_check`), `q3_limestone` (q3), `q2` (q3); *Bề mặt Trái Đất* `nui-lua/tray_dark_rock` (w1); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (q2).
 - **Gốc cho bài sau:** `diamond`, `quartz`, `geologist`, `tray_gypsum` (bài năm w1); `tray_talc`, `tray_gypsum` (bài sáu câu q4; B cần trỏ `tray_gypsum` về bài này và chép `alt` mới).
 - **Khó tìm và phương án thay:**
   - Kim cương thô, hồng ngọc thô có giấy phép hợp lệ: ưu tiên Smithsonian (CC0), USGS. Không có thì để designer báo; không dùng ảnh nhẫn, đá đã mài.

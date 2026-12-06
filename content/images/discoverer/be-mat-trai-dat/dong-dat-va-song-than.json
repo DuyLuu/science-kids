@@ -85,55 +85,6 @@
       "title": "A child under a desk holds on",
       "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; lớp học có bảng xanh trống: bạn nhỏ quỳ dưới gầm bàn, một tay vòng che đầu và gáy, tay kia nắm chân bàn; vẽ nhìn ngang, mặt cúi, không có nét mặt. Không tìm được tranh FEMA/USGS/ready.gov public domain trên Commons/Openverse (Duy 10/11 cho tự vẽ khi thiếu)."
     },
-    "tray.tray_rocks": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_rocks.jpg",
-        "method": "drawn"
-      },
-      "title": "Two blocks of rock slip under the ground",
-      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Mặt cắt dưới đất theo ý sơ đồ `explore_quake`: hai khối đất đá nhiều lớp áp sát, khối phải tụt xuống nên các lớp lệch nhau ở khe nứt; hai mũi tên kem ngược chiều dọc khe (một lên, một xuống); trên mặt đất có cỏ, hai cây, vài bụi; không nhà, không người."
-    },
-    "tray.tray_wind_waves": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_wind_waves.jpg",
-        "method": "drawn"
-      },
-      "title": "Big waves on a windy day",
-      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Nhìn từ bãi cát ra biển ngày gió to: nhiều hàng sóng bạc đầu, hàng gần to hơn và tung bọt; hai cây dừa trên bờ nghiêng theo gió, tàu lá bay về một phía; mây kéo dài, vài vệt gió. Không mặt cắt, không thấy đáy biển (khác sơ đồ sóng thần); không người, thuyền, nhà. Câu q6 dùng lại."
-    },
-    "tray.tray_glass": {
-      "same_as": "q1.q1_shake"
-    },
-    "tray.tray_seafloor": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_seafloor.jpg",
-        "method": "drawn"
-      },
-      "title": "The sea floor slips under a calm sea",
-      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Cùng bố cục, cùng màu sơ đồ `explore_tsunami`: mảng đáy biển (xám nâu) chui xuống dưới mảng đất liền (nâu, cỏ xanh trên bờ), chỗ tiếp giáp có ngôi sao vàng phát sáng, hai mũi tên kem ngược chiều (mảng biển trượt xuống, mép đất liền bật lên); mặt biển phẳng lặng, không có sóng; không người, nhà, thuyền. Lựa chọn q3_seafloor và từ `sea_floor` dùng lại."
-    },
-    "tray.tray_rain": {
-      "same_as": "q1.q1_rain"
-    },
-    "tray.tray_lamp": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_lamp.jpg",
-        "method": "drawn"
-      },
-      "title": "A lamp swinging from the ceiling",
-      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Phòng khách gọn gàng tường kem: đèn treo chụp nâu đỏ lệch sang một bên trên dây treo nghiêng, bốn nét rung nâu nhạt hai bên đèn (cùng kiểu nét rung của `q1_shake`); tủ gỗ thấp, chậu cây, hai cuốn sách nằm (không chữ), tranh phong cảnh nhỏ, thảm; mọi đồ nằm yên, không rơi đổ; không người."
-    },
-    "tray.tray_tsunami": {
-      "same_as": "learn.explore.explore_tsunami"
-    },
-    "tray.tray_drawback": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_drawback.jpg",
-        "method": "drawn"
-      },
-      "title": "A beach where the sea has pulled far back",
-      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Bãi biển vắng: mặt biển phẳng chỉ còn một dải xa ở chân trời, lộ dải cát ướt rộng có vệt sáng, ba vũng nước, mấy tảng đá có rong; gần ta là cát khô với vệt rong đánh dấu chỗ nước thường lên tới; trời xanh, nắng nhẹ; không sóng lớn, không người, nhà, thuyền; không gây sợ."
-    },
     "q1": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Aerial-SanAndreas-CarrizoPlain.jpg",
@@ -182,8 +133,12 @@
       "same_as": "learn.explore.explore_plates"
     },
     "q2.q2_waves": {
-      "same_as": "tray.tray_wind_waves",
-      "note": "SK-063 (designer 22/11, tester N3): ba thẻ câu q2 cùng là hình vẽ (quả trứng nứt, sóng do gió, núi lửa phun)."
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_wind_waves.jpg",
+        "method": "drawn"
+      },
+      "title": "Big waves on a windy day",
+      "note": "SK-117 lô 4: ảnh gốc chuyển từ khay cũ tray_wind_waves sang lựa chọn q2_waves (q6 trỏ theo). Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Nhìn từ bãi cát ra biển ngày gió to: nhiều hàng sóng bạc đầu, hàng gần to hơn và tung bọt; hai cây dừa trên bờ nghiêng theo gió, tàu lá bay về một phía; mây kéo dài, vài vệt gió. Không mặt cắt, không thấy đáy biển (khác sơ đồ sóng thần); không người, thuyền, nhà. Câu q6 dùng lại."
     },
     "q2.q2_volcanoes": {
       "same_as": "q1.q1_lava"
@@ -197,7 +152,12 @@
       "same_as": "q1.q1_rain"
     },
     "q3.q3_seafloor": {
-      "same_as": "tray.tray_seafloor"
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_seafloor.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea floor slips under a calm sea",
+      "note": "SK-117 lô 4: bản 4:3 của hình tray_seafloor cũ, giờ nằm ở lựa chọn q3_seafloor; thẻ vuông ở khối Chơi là arrange.tray_seafloor. "
     },
     "q3.q3_ship": {
       "own": {
@@ -233,19 +193,64 @@
       "note": "SK-063: câu q5 mới dùng sơ đồ đứt gãy của ô Động đất (không có quả bơ, không lộ đáp án)."
     },
     "q5.q5_flesh": {
-      "same_as": "tray.tray_avocado_flesh",
-      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+      "composed": {
+        "file": "content/images/composed/be-mat-trai-dat/dong-dat-va-song-than.q5.q5_flesh.jpg",
+        "parts": [
+          {
+            "source": "Openverse/Flickr",
+            "openverse_id": "6c93bc5b-61fe-4802-82b5-d420b18b60ec",
+            "source_url": "https://www.flickr.com/photos/65647869@N05/7338661312",
+            "file_url": "https://live.staticflickr.com/7240/7338661312_63d3beb6dd_b.jpg",
+            "title": "Avocado",
+            "author": "realitysadream",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/"
+          }
+        ]
+      },
+      "title": "Half an avocado, the soft flesh",
+      "note": "Designer (agent) 10/11 chiều: ảnh gốc nửa quả bơ còn hạt trên nền trắng (Flickr, CC BY 2.0, đã mở trang gốc 10/11: license id 4 = CC BY 2.0); cắt lấy nửa có hạt, đặt trên giấy kem như bộ quả đào q4; bản này giữ rõ thịt bơ, các phần khác nhạt đi (phủ giấy 74 %). Không dao, không tay, không chữ. 1024×768."
     },
     "q5.q5_skin": {
-      "same_as": "tray.tray_avocado_skin",
-      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+      "composed": {
+        "file": "content/images/composed/be-mat-trai-dat/dong-dat-va-song-than.q5.q5_skin.jpg",
+        "parts": [
+          {
+            "source": "Openverse/Flickr",
+            "openverse_id": "6c93bc5b-61fe-4802-82b5-d420b18b60ec",
+            "source_url": "https://www.flickr.com/photos/65647869@N05/7338661312",
+            "file_url": "https://live.staticflickr.com/7240/7338661312_63d3beb6dd_b.jpg",
+            "title": "Avocado",
+            "author": "realitysadream",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/"
+          }
+        ]
+      },
+      "title": "Half an avocado, the thin skin",
+      "note": "Designer (agent) 10/11 chiều: ảnh gốc nửa quả bơ còn hạt trên nền trắng (Flickr, CC BY 2.0, đã mở trang gốc 10/11: license id 4 = CC BY 2.0); cắt lấy nửa có hạt, đặt trên giấy kem như bộ quả đào q4; bản này giữ rõ viền vỏ xanh thẫm, các phần khác nhạt đi (phủ giấy 74 %). Không dao, không tay, không chữ. 1024×768."
     },
     "q5.q5_seed": {
-      "same_as": "tray.tray_avocado_seed",
-      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+      "composed": {
+        "file": "content/images/composed/be-mat-trai-dat/dong-dat-va-song-than.q5.q5_seed.jpg",
+        "parts": [
+          {
+            "source": "Openverse/Flickr",
+            "openverse_id": "6c93bc5b-61fe-4802-82b5-d420b18b60ec",
+            "source_url": "https://www.flickr.com/photos/65647869@N05/7338661312",
+            "file_url": "https://live.staticflickr.com/7240/7338661312_63d3beb6dd_b.jpg",
+            "title": "Avocado",
+            "author": "realitysadream",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0/"
+          }
+        ]
+      },
+      "title": "Half an avocado, the seed in the middle",
+      "note": "Designer (agent) 10/11 chiều: ảnh gốc nửa quả bơ còn hạt trên nền trắng (Flickr, CC BY 2.0, đã mở trang gốc 10/11: license id 4 = CC BY 2.0); cắt lấy nửa có hạt, đặt trên giấy kem như bộ quả đào q4; bản này giữ rõ hạt bơ, các phần khác nhạt đi (phủ giấy 74 %). Không dao, không tay, không chữ. 1024×768."
     },
     "q6": {
-      "same_as": "tray.tray_wind_waves",
+      "same_as": "q2.q2_waves",
       "note": "SK-063: câu q6 mới (Na nói sóng thần do gió) dùng hình sóng do gió, không dùng sơ đồ sóng thần."
     },
     "vocab.earthquake": {
@@ -277,7 +282,7 @@
       "note": "Khác ý brief. Alt đề xuất: EN «Children playing at the edge of the waves» · VI «Các bạn nhỏ chơi ở mép sóng». Câu ví dụ «Mình nhảy qua những con sóng nhỏ ở bãi biển.» vẫn hợp; nếu muốn khớp ảnh hơn: «Mình chơi ở mép sóng trên bãi biển.» (content-editor quyết). Openverse/StockSnap CC0: trang gốc chặn bot, CẦN MỞ TAY xác nhận trước khi fetch."
     },
     "vocab.sea_floor": {
-      "same_as": "tray.tray_seafloor"
+      "same_as": "q3.q3_seafloor"
     },
     "reward.seismograph": {
       "source": "Wikimedia Commons",
@@ -294,6 +299,54 @@
         "height": 0.75
       },
       "note": "Trống giấy của máy đo động đất trong bảo tàng, thấy rõ đường nhấp nhô. Cắt bỏ biển «Do not touch · Seismograph» bên phải và nhãn nhỏ ở dưới; không người."
+    },
+    "arrange.arrange_plates": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.arrange.arrange_plates.jpg",
+        "method": "drawn"
+      },
+      "title": "A cracked boiled egg",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình ô Học explore_plates (hình 4:3 giữ ở ô Học, câu q2 và từ plate)."
+    },
+    "arrange.arrange_wave": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.arrange.arrange_wave.jpg",
+        "method": "drawn"
+      },
+      "title": "A big wave starts from the sea floor",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của sơ đồ ô Học explore_tsunami (hình 4:3 giữ ở ô Học, câu q4, từ tsunami)."
+    },
+    "arrange.tray_rocks": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.arrange.tray_rocks.jpg",
+        "method": "drawn"
+      },
+      "title": "Two blocks of rock slip under the ground",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ tray_rocks cũ (không bài nào khác dùng, file 4:3 cũ thôi dùng)."
+    },
+    "arrange.tray_seafloor": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.arrange.tray_seafloor.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea floor slips under a calm sea",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ tray_seafloor cũ; bản 4:3 chuyển sang q3.q3_seafloor (khung lựa chọn ngang) và từ sea_floor trỏ theo."
+    },
+    "arrange.arrange_cross": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.arrange.arrange_cross.jpg",
+        "method": "drawn"
+      },
+      "title": "A long, low wave spreading across the open sea",
+      "note": "SK-117 lô 4 (designer 06/12): hình giấy cắt style E, 1024 vuông: mặt biển khơi nhìn chếch từ trên, nhiều tờ nước xanh thẫm xếp dần, một dải sóng dài thấp ở giữa trải ra hai bên. Không bờ, thuyền, người, bọt. Mã vẽ: design/illustrations/be-mat-trai-dat/sk117.mjs."
+    },
+    "arrange.arrange_shore": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.arrange.arrange_shore.jpg",
+        "method": "drawn"
+      },
+      "title": "A big, gentle wave rolling onto an empty beach",
+      "note": "SK-117 lô 4 (designer 06/12): hình giấy cắt style E, 1024 vuông: ban ngày, sóng lớn êm tràn lên bãi cát vắng, vài tảng đá, một cây dừa nhỏ ở xa. Không người, nhà, thuyền, đồ đổ nát, bọt dữ dội. Mã vẽ: design/illustrations/be-mat-trai-dat/sk117.mjs."
     }
   }
 }

@@ -88,7 +88,7 @@
       "note": "Ảnh trong bài báo khoa học (Xing và cộng sự), cắt ô A. Dự phòng: «Trachodon-teeth» (public domain, đen trắng, rõ mặt nghiền hơn nhưng lệch kiểu màu với hai lựa chọn kia của q2). A2 14/11 (designer, SK-043): hình ghép một phần (đệm khung, không cắt vật chính). Lấy 60% bên trái dải răng (ô A của hình gốc, không chữ), đặt giữa ô vuông nền trắng. Ảnh nhỏ (346 px): nên thay ảnh hàm răng phẳng chụp gần khi có mạng."
     },
     "tray.tray_fern": {
-      "same_as": "tray_fern",
+      "same_as": "vocab.fern",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "tray.tray_sharp_tooth": {
@@ -164,7 +164,7 @@
       "lesson": "khung-long/khung-long-la-gi"
     },
     "tray.tray_cycad": {
-      "same_as": "tray_cycad",
+      "same_as": "q3.q3_cycad",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q1": {
@@ -277,7 +277,7 @@
       "note": "Răng dẹt nằm phía trong hàm nên ở cỡ nhỏ chỉ thấy mỏ và hàm, chưa thấy rõ mặt răng."
     },
     "q3.q3_fern": {
-      "same_as": "tray_fern",
+      "same_as": "vocab.fern",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q3.q3_fish": {
@@ -307,7 +307,7 @@
       "note": "Ghép (designer 10/11): tranh CC0 «Brontosaurus TD» tách nền trắng, đặt lên nền bãi bùn ven hồ vẽ (trời, hồ, bãi bùn, bóng đổ). Thay bản nền trắng Duy duyệt 10/11 để ba lựa chọn của q4 cùng tranh, cùng bối cảnh (brief). Muốn giữ bản cũ thì trả về mục ảnh nguồn «Brontosaurus TD»."
     },
     "q5": {
-      "same_as": "tray_fern",
+      "same_as": "vocab.fern",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
       "note": "Brief muốn nửa phải sơ đồ explore_plants (dương xỉ + vạn tuế). explore_plants chưa ghép được nên dùng ảnh dương xỉ của bài một. Alt đề xuất: EN «Green ferns» · VI «Những bụi dương xỉ xanh»."
     },
@@ -344,7 +344,7 @@
       "note": "Nền sân đá, cây trụi lá, không phải cây cối xanh như ba mô hình kia. Miệng mở khá rộng nhưng quay sang bên. Alt giữ được: «A model of a T. rex»."
     },
     "q5.q5_long_neck": {
-      "same_as": "tray_longneck",
+      "same_as": "q1.q1_dinosaur",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q5.q5_armoured": {
@@ -396,12 +396,12 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0,
-        "top": 0.35,
-        "width": 1,
-        "height": 0.55
+        "left": 0.175,
+        "top": 0.3,
+        "width": 0.65,
+        "height": 0.65
       },
-      "note": "Khác ý brief: đàn trâu rừng ở Sri Lanka trên đồng cỏ, không phải bờ đê ruộng lúa. Alt giữ được: «A herd of buffaloes»."
+      "note": "Khác ý brief: đàn trâu rừng ở Sri Lanka trên đồng cỏ, không phải bờ đê ruộng lúa. Alt giữ được: «A herd of buffaloes». SK-117 lô 4 (designer 06/12): crop đổi từ 5:2 sang 4:3 (thẻ từ vựng), giữ cả đàn; gỡ cảnh báo lệch khung có từ trước."
     },
     "vocab.clue": {
       "same_as": "tray.tray_sharp_tooth"

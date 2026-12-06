@@ -14,7 +14,7 @@
       "lesson": "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam"
     },
     "learn.explore.explore_recall": {
-      "same_as": "tray_frog",
+      "same_as": "q3.q3_frog",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "learn.explore.explore_fresh": {
@@ -62,19 +62,53 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:River_Otter_(Lontra_canadensis).jpg",
       "note": "SK-068 (designer 24/11). Neal Herbert / NPS (PD), Yellowstone. Lệch brief: bơi trên nước, không ngồi trên đá. Câu tả ảnh thật: \"A river otter swimming with its head above the water\" · \"Rái cá bơi, đầu nhô trên mặt nước\"."
     },
-    "tray.tray_starfish": {
-      "same_as": "tray_starfish",
-      "lesson": "dai-duong/bo-bien-va-vung-trieu"
+    "tray.tray_running": {
+      "same_as": "q5",
+      "note": "SK-117 lô 5 (designer 06/12): giỏ \"Nước chảy\" dùng lại hình câu `q5` (suối xiết)."
     },
-    "tray.tray_lotus": {
+    "tray.tray_still": {
+      "same_as": "q4.q4_bar_pond",
+      "note": "SK-117 lô 5 (designer 06/12): giỏ \"Nước lặng\" dùng lại cột `q4_bar_pond` (ao rộng nước lặng)."
+    },
+    "tray.tray_both": {
+      "same_as": "q4.q4_bar_river",
+      "note": "SK-117 lô 5 (designer 06/12): giỏ \"Ở cả hai\" dùng lại cột `q4_bar_river` (khúc sông lặng có ghềnh nhỏ)."
+    },
+    "tray.tray_iguazu": {
+      "same_as": "learn.explore.explore_waterfall",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui",
+      "note": "SK-117 lô 5 (designer 06/12): thẻ dùng lại ảnh `explore_waterfall` (đã vuông 1:1)."
+    },
+    "tray.tray_forest_falls": {
+      "same_as": "q3.q3_waterfall",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi",
+      "note": "SK-117 lô 5 (designer 06/12): thẻ dùng lại ảnh thác giữa rừng (trỏ thẳng chỗ gốc `q3_waterfall`, vì `tray_forest_falls` của bài thác chỉ là bản trỏ)."
+    },
+    "tray.tray_oxbow": {
+      "same_as": "tray.tray_oxbow",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc",
+      "note": "SK-117 lô 5 (designer 06/12): thẻ dùng lại ảnh hồ móng ngựa của bài hồ, đầm."
+    },
+    "tray.tray_crater": {
+      "same_as": "learn.explore.explore_hollow",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc",
+      "note": "SK-117 lô 5 (designer 06/12): thẻ dùng lại ảnh Hồ Crater (trỏ thẳng chỗ gốc `explore_hollow`)."
+    },
+    "tray.tray_otter": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_flower_(978659).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lotus_flower_%28978659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lotus flower (978659)",
-      "author": "Hong Zhang ( jennyzhh2008 )",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-068 (designer 24/11): chép mục goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha w1.w1_lotus (nhóm tuổi khác, same_as không trỏ được; luật ảnh 10: đã mở lại). SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
+      "source_url": "https://commons.wikimedia.org/wiki/File:River_Otter_(Lontra_canadensis).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/River_Otter_%28Lontra_canadensis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "River Otter (Lontra canadensis)",
+      "author": "Neal Herbert",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:River_Otter_(Lontra_canadensis).jpg",
+      "note": "SK-117 lô 5 (designer 06/12): thẻ giỏ \"Ở cả hai\" vuông 1:1, chép mục `explore_bank` (cùng ảnh nguồn, rái cá bơi, đầu nhô trên mặt nước) và cắt vuông quanh đầu; khác bản 4:3 của từ `otter`.",
+      "crop": {
+        "left": 0.32,
+        "top": 0.2,
+        "width": 0.4734,
+        "height": 0.71
+      }
     },
     "tray.tray_nymph": {
       "source": "Wikimedia Commons",
@@ -92,50 +126,6 @@
         "height": 0.6667
       }
     },
-    "tray.tray_carp": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Karpfen_(159381151).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Karpfen_%28159381151%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Karpfen",
-      "author": "Sven Riewe",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-068 (designer 24/11). Sven Riewe (CC0, nguồn 500px). Thay ảnh 'Карп' (ca-va-luong-cu explore_fish: nền đen, nghi trong bể nuôi). Câu tả ảnh thật: \"A carp swimming in green lake water\" · \"Cá chép bơi trong nước hồ xanh\"."
-    },
-    "tray.tray_reef_fish": {
-      "same_as": "tray_reef_fish",
-      "lesson": "dai-duong/ran-san-ho"
-    },
-    "tray.tray_water_lily": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:American_White_Waterlily_Nymphaea_Odorata_Moraine_Hills_State_Park_Illinois_2024-0133.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/American_White_Waterlily_Nymphaea_Odorata_Moraine_Hills_State_Park_Illinois_2024-0133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "American White Waterlily Nymphaea Odorata Moraine Hills State Park Illinois 2024-0133",
-      "author": "Prburley",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "SK-068 (designer 24/11). Prburley (CC BY 4.0), Nymphaea odorata, Illinois; nhìn từ trên xuống. Câu tả ảnh thật: \"A white water lily among floating leaves\" · \"Hoa súng trắng giữa những lá nổi\"."
-    },
-    "tray.tray_tadpoles": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tadpoles in Viksjoen Ale municipality Vastergotland Sweden on May 16 2024",
-      "author": "R. Henrik Nilsson",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "SK-068 (designer 24/11). R. Henrik Nilsson (CC BY 4.0), hồ Viksjön, Thuỵ Điển. Thay ảnh Tadpoles-338633 (ca-va-luong-cu explore_tadpoles: bản xử lý chỉ 576–597 px, dưới ngưỡng 600). Câu tả ảnh thật: \"Many black tadpoles in clear, shallow lake water\" · \"Rất nhiều nòng nọc đen trong nước hồ nông, trong\"."
-    },
-    "tray.tray_pond_fish": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bluegill_fish_lepomis_macrochirus_freshwater_fish_underwater_in_natural_habitat.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bluegill_fish_lepomis_macrochirus_freshwater_fish_underwater_in_natural_habitat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Bluegill fish lepomis macrochirus freshwater fish underwater in natural habitat",
-      "author": "Tetzner Tom, U.S. Fish and Wildlife Service",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Bluegill_fish_lepomis_macrochirus_freshwater_fish_underwater_in_natural_habitat.jpg",
-      "note": "SK-068 (designer 24/11). Tom Tetzner / USFWS (PD). Nước ngả vàng; không thấy cây thuỷ sinh. Câu tả ảnh thật: \"A bluegill sunfish swimming in golden water\" · \"Cá thái dương bơi trong làn nước vàng\"."
-    },
     "q1": {
       "same_as": "learn.explore.explore_fresh"
     },
@@ -144,14 +134,28 @@
       "lesson": "dai-duong/ran-san-ho"
     },
     "q1.q1_carp": {
-      "same_as": "tray.tray_carp"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Karpfen_(159381151).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Karpfen_%28159381151%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Karpfen",
+      "author": "Sven Riewe",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11). Sven Riewe (CC0, nguồn 500px). Thay ảnh 'Карп' (ca-va-luong-cu explore_fish: nền đen, nghi trong bể nuôi). Câu tả ảnh thật: \"A carp swimming in green lake water\" · \"Cá chép bơi trong nước hồ xanh\". SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_carp` chuyển về lựa chọn `q1_carp`."
     },
     "q1.q1_whale": {
       "same_as": "tray_pacific",
       "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
     },
     "q2": {
-      "same_as": "tray.tray_water_lily"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:American_White_Waterlily_Nymphaea_Odorata_Moraine_Hills_State_Park_Illinois_2024-0133.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/American_White_Waterlily_Nymphaea_Odorata_Moraine_Hills_State_Park_Illinois_2024-0133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "American White Waterlily Nymphaea Odorata Moraine Hills State Park Illinois 2024-0133",
+      "author": "Prburley",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-068 (designer 24/11). Prburley (CC BY 4.0), Nymphaea odorata, Illinois; nhìn từ trên xuống. Câu tả ảnh thật: \"A white water lily among floating leaves\" · \"Hoa súng trắng giữa những lá nổi\". SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_water_lily` chuyển về hình câu `q2`."
     },
     "q2.q2_tide": {
       "same_as": "q3.q3_low_rocks",
@@ -267,14 +271,14 @@
       "note": "SK-068 (designer 24/11). G. Edward Johnson (CC BY 3.0), Cascade Creek, Grand Teton. Câu tả ảnh thật: \"A fast stream foaming over rocks in a forest\" · \"Suối chảy xiết sủi bọt qua đá giữa rừng\"."
     },
     "q6": {
-      "same_as": "tray_dragonfly",
+      "same_as": "q3.q3_dragonfly",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "vocab.freshwater": {
       "same_as": "learn.explore.explore_fresh"
     },
     "vocab.dragonfly": {
-      "same_as": "tray_dragonfly",
+      "same_as": "q3.q3_dragonfly",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
       "note": "SK-068 designer sửa theo tester vòng 2 (25/11): thẻ từ dragonfly dùng ảnh chuồn chuồn trưởng thành đậu cành (q6, cùng trỏ tray_dragonfly của khung-long/trai-dat-rat-lau-ve-truoc) thay con vừa lột xác chụp đêm; ảnh lột xác chỉ còn ở ô Học explore_young."
     },
@@ -283,7 +287,14 @@
       "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
     },
     "vocab.tadpole": {
-      "same_as": "tray.tray_tadpoles"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tadpoles in Viksjoen Ale municipality Vastergotland Sweden on May 16 2024",
+      "author": "R. Henrik Nilsson",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-068 (designer 24/11). R. Henrik Nilsson (CC BY 4.0), hồ Viksjön, Thuỵ Điển. Thay ảnh Tadpoles-338633 (ca-va-luong-cu explore_tadpoles: bản xử lý chỉ 576–597 px, dưới ngưỡng 600). Câu tả ảnh thật: \"Many black tadpoles in clear, shallow lake water\" · \"Rất nhiều nòng nọc đen trong nước hồ nông, trong\". SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_tadpoles` chuyển về từ `tadpole`."
     },
     "vocab.otter": {
       "same_as": "learn.explore.explore_bank"

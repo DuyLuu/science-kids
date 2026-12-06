@@ -24,6 +24,22 @@ import XCTest
 /// - `testEverySolarLessonOpensItsPlay`: the 8 lessons opened right at Chơi, each shows its baskets
 ///   or its board (no tray left).
 ///
+/// SK-117 lô 4 and lô 5 (pack `8c007520b447`, 06/12, lượt 10): the last 13 trays; with them
+/// Discoverer is 97/97 on the new Chơi (`ContentPackTests.builtPackDiscovererHasNoBuildTray`).
+/// Lô 4: *Earth's surface* (`new-earth-surface`) lessons 3, 5 · *Dinosaurs* (`new-dinosaurs`)
+/// lessons 1, 5 · *Breathing* (`new-breathing`) lessons 2, 3. Lô 5: *Brain* (`new-brain`) lesson 2 ·
+/// *Weather* (`new-weather`) lesson 4 · *Rocks and soils* (`rocks-and-soils`) lessons 3, 12, 13,
+/// 14 · *Rivers and lakes* (`new-rivers-and-lakes`) lesson 7.
+///
+/// - `testDinosaursLesson5AxisSixToReward`: *khung-long* lesson 5 (`axis` of 6 places, staggered)
+///   to Thưởng; before the check every card name, in the bank and in its place, prints whole at
+///   0.85 (the SK-116 probe, `SK116ArrangeLabelsUITests.seenWhole`): the six-place axis kept (pm
+///   lượt 10, `row` the fallback).
+/// - `testRocksLesson14StackFiveToReward`: *da-va-dat* lesson 14 (`stack` of 5 tiers on a
+///   background picture) to Thưởng; every tier's picture probe `ok` (shows whole).
+/// - `testEveryBatch4LessonOpensItsPlay` (6 lessons), `testEveryBatch5LessonOpensItsPlay` (7):
+///   each opened right at Chơi shows its baskets or its board.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -31,6 +47,14 @@ final class SK117DiscovererPlayUITests: XCTestCase {
     static let oceansKey = "new-oceans"
     static let waterKey = "introduction-to-states-of-matter-and-changing-states"
     static let solarKey = "new-solar-system"
+    /// Lô 4 and lô 5: (syllabus key, lesson numbers, shot tag).
+    static let batch4: [(String, [Int], String)] = [
+        ("new-earth-surface", [3, 5], "es"), ("new-dinosaurs", [1, 5], "dn"), ("new-breathing", [2, 3], "br"),
+    ]
+    static let batch5: [(String, [Int], String)] = [
+        ("new-brain", [2], "bn"), ("new-weather", [4], "wt"), ("rocks-and-soils", [3, 12, 13, 14], "rs"),
+        ("new-rivers-and-lakes", [7], "rl"),
+    ]
 
     private var pack: Pack!
 
@@ -88,7 +112,116 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         XCTAssertEqual(seen, 15, "15 lessons opened")
     }
 
+    // MARK: Lô 4 and lô 5
+
+    func testDinosaursLesson5AxisSixToReward() throws {
+        let lesson = try lesson("new-dinosaurs", 5)
+        XCTAssertEqual(lesson.playLayout, "axis", "khung-long lesson 5 plays an axis board")
+        XCTAssertEqual(slotCount(lesson), 6, "khung-long lesson 5: 6 places")
+        let app = PackPlay.launch(openLesson: lesson.id)
+        PackPlay.warmup(lesson, in: app)
+        A2Lesson.learn(app)
+        XCTAssertTrue(A2Lesson.element(app, "lesson.arrange.board").waitForExistence(timeout: 10), "the board; \(A2Lesson.screenNow(app))")
+        usleep(PlayDrag.settle)
+        PackPlay.shot(self, "sk117-d5-00-board")
+        let bank = probes(app, suffix: ".name", prefix: "lesson.arrange.card.")
+        XCTAssertGreaterThan(bank.count, 0, "name probes on the bank (is -SKPlayProbe on?), \(lesson.arrangeCards.count) cards")
+        for (card, slot) in lesson.arrangePlaces { PackPlay.put(app, card: card, slot: slot) }
+        usleep(PlayDrag.settle)
+        PackPlay.shot(self, "sk117-d5-01-board-filled")
+        let places = probes(app, suffix: ".name", prefix: "lesson.arrange.slot.")
+        XCTAssertGreaterThan(places.count, 0, "name probes on the places")
+        let cut = (bank + places).filter { !SK116ArrangeLabelsUITests.seenWhole($0.value) }
+        XCTAssertTrue(cut.isEmpty, "names cut on the six-place axis:\n" + cut.map { "\($0.id) \($0.value)" }.joined(separator: "\n"))
+        let check = app.buttons["lesson.arrange.check"].firstMatch
+        XCTAssertTrue(check.isEnabled, "every place filled; \(A2Lesson.screenNow(app))")
+        check.tap()
+        A2Lesson.tap(app, "lesson.play.done", timeout: 10)
+        quizToReward(lesson, in: app, shotPrefix: "sk117-d5")
+    }
+
+    func testRocksLesson14StackFiveToReward() throws {
+        let lesson = try lesson("rocks-and-soils", 14)
+        XCTAssertEqual(lesson.playLayout, "stack", "da-va-dat lesson 14 plays a stack board")
+        XCTAssertEqual(slotCount(lesson), 5, "da-va-dat lesson 14: 5 tiers")
+        XCTAssertNotNil(play(lesson)["background_image"], "da-va-dat lesson 14: the stack has a background picture")
+        let app = PackPlay.launch(openLesson: lesson.id)
+        PackPlay.warmup(lesson, in: app)
+        A2Lesson.learn(app)
+        XCTAssertTrue(A2Lesson.element(app, "lesson.arrange.board").waitForExistence(timeout: 10), "the board; \(A2Lesson.screenNow(app))")
+        usleep(PlayDrag.settle)
+        PackPlay.shot(self, "sk117-r14-00-board")
+        for (card, slot) in lesson.arrangePlaces { PackPlay.put(app, card: card, slot: slot) }
+        usleep(PlayDrag.settle)
+        PackPlay.shot(self, "sk117-r14-01-board-filled")
+        let pictures = probes(app, suffix: ".picture", prefix: "lesson.arrange.slot.")
+        XCTAssertEqual(pictures.count, 5, "a picture probe per stack tier")
+        let short = pictures.filter { !$0.value.hasPrefix("ok") }
+        XCTAssertTrue(short.isEmpty, "stack pictures not whole: \(short)")
+        let check = app.buttons["lesson.arrange.check"].firstMatch
+        XCTAssertTrue(check.isEnabled, "every tier filled; \(A2Lesson.screenNow(app))")
+        check.tap()
+        A2Lesson.tap(app, "lesson.play.done", timeout: 10)
+        quizToReward(lesson, in: app, shotPrefix: "sk117-r14")
+    }
+
+    func testEveryBatch4LessonOpensItsPlay() throws {
+        XCTAssertEqual(openEveryPlay(lessonsOf: Self.batch4), 6, "6 lessons of lô 4 opened")
+    }
+
+    func testEveryBatch5LessonOpensItsPlay() throws {
+        XCTAssertEqual(openEveryPlay(lessonsOf: Self.batch5), 7, "7 lessons of lô 5 opened")
+    }
+
     // MARK: Helpers
+
+    /// The given lessons of the topics opened right at Chơi. Returns how many.
+    private func openEveryPlay(lessonsOf batch: [(String, [Int], String)]) -> Int {
+        var seen = 0
+        for (key, numbers, tag) in batch {
+            for number in numbers {
+                guard let lesson = pack.lessons(ofTopic: key).first(where: { $0.number == number })?.lesson else {
+                    XCTFail("lesson \(number) of \(key) is not in content/.build/pack")
+                    continue
+                }
+                if openPlay(lesson, name: "\(key)/\(number) \(lesson.slug)", shot: "sk117-play-\(tag)\(number)") { seen += 1 }
+            }
+        }
+        return seen
+    }
+
+    /// One lesson opened right at Chơi: its baskets or its board. False when it has neither.
+    @discardableResult
+    private func openPlay(_ lesson: Pack.Lesson, name: String, shot: String) -> Bool {
+        let type = play(lesson)["type"] as? String
+        XCTAssertTrue(type == "sort_into_groups" || type == "arrange_board", "\(name): play is \(type ?? "none")")
+        let app = launchAtPlay(lesson)
+        defer { app.terminate() }
+        if type == "arrange_board" {
+            guard A2Lesson.element(app, "lesson.arrange.board").waitForExistence(timeout: 20) else {
+                XCTFail("\(name): no board; \(A2Lesson.screenNow(app))"); return false
+            }
+            XCTAssertTrue(app.buttons["lesson.arrange.check"].firstMatch.waitForExistence(timeout: 5),
+                          "\(name): no check; \(A2Lesson.screenNow(app))")
+        } else {
+            let group = lesson.sortCards.first?.group ?? ""
+            XCTAssertFalse(group.isEmpty, "\(name): no card in the baskets")
+            guard app.buttons["lesson.sort.basket.\(group)"].firstMatch.waitForExistence(timeout: 20) else {
+                XCTFail("\(name): no basket \(group); \(A2Lesson.screenNow(app))"); return false
+            }
+        }
+        usleep(PlayDrag.settle)
+        PackPlay.shot(self, shot)
+        return true
+    }
+
+    /// The SK-116 probes (`-SKPlayProbe YES`): (identifier, value) of every element whose
+    /// identifier starts with `prefix` and ends with `suffix`.
+    private func probes(_ app: XCUIApplication, suffix: String, prefix: String) -> [(id: String, value: String)] {
+        let query = app.descendants(matching: .any)
+            .matching(NSPredicate(format: "identifier BEGINSWITH %@ AND identifier ENDSWITH %@", prefix, suffix))
+        return query.allElementsBoundByIndex.map { ($0.identifier, $0.value as? String ?? "") }
+    }
 
     /// Every lesson of the topics opened right at Chơi: its baskets or its board. Returns how many.
     private func openEveryPlay(_ topics: [(String, Int)], tag: (String) -> String) -> Int {

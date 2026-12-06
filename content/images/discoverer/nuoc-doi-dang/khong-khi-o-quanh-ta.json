@@ -12,7 +12,7 @@
       "note": "Cùng ảnh learn.explore.explore_gas của bài the-ran-long-va-khi, cắt riêng cho hình câu 4:3."
     },
     "w2": {
-      "same_as": "tray.tray_deep_ocean",
+      "same_as": "arrange.tray_deep_ocean",
       "lesson": "da-va-dat/vo-trai-dat"
     },
     "w3": {
@@ -228,7 +228,7 @@
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "q2.q2_blue": {
-      "same_as": "tray.tray_deep_ocean",
+      "same_as": "arrange.tray_deep_ocean",
       "lesson": "da-va-dat/vo-trai-dat"
     },
     "q2.q2_invisible": {

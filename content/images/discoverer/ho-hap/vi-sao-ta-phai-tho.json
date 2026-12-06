@@ -108,7 +108,7 @@
       "note": "chim sẻ đậu trên cành"
     },
     "tray.tray_buffalo": {
-      "same_as": "tray_buffalo",
+      "same_as": "w1.w1_buffalo",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
       "note": "A2 14/11 (designer, SK-043): trỏ sang tray_buffalo (crop cũ) vì w1_buffalo nay cắt 5:2."
     },
@@ -223,7 +223,7 @@
       "note": "designer vẽ 10/11 (SVG, SK-036); không có ảnh sân nhà làng quê Việt Nam hợp lệ"
     },
     "q3.q3_frog": {
-      "same_as": "tray_frog",
+      "same_as": "q3.q3_frog",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q3.q3_fan": {

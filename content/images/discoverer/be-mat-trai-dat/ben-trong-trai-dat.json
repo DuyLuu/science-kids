@@ -37,7 +37,11 @@
             "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
           },
           {
-            "same_as": "tray.tray_eggshell"
+            "own": {
+              "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_eggshell.jpg",
+              "method": "drawn"
+            },
+            "title": "Half a boiled egg, the shell"
           }
         ]
       },
@@ -58,7 +62,11 @@
             "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
           },
           {
-            "same_as": "tray.tray_egg_white"
+            "own": {
+              "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_egg_white.jpg",
+              "method": "drawn"
+            },
+            "title": "Half a boiled egg, the egg white"
           }
         ]
       },
@@ -79,45 +87,16 @@
             "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
           },
           {
-            "same_as": "tray.tray_egg_yolk"
+            "own": {
+              "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_egg_yolk.jpg",
+              "method": "drawn"
+            },
+            "title": "Half a boiled egg, the yolk"
           }
         ]
       },
       "title": "Earth's core next to an egg yolk",
       "note": "Trái: sơ đồ mặt cắt (bản làm nổi của q1_core, dựng lại từ SVG gốc, xem note của q2). Phải: hình tự vẽ nửa quả trứng luộc (tray.tray_egg_yolk). Giữ rõ nhân và lòng đỏ, các phần khác nhạt đi. Không có chữ. Hình vuông 1024."
-    },
-    "tray.tray_eggshell": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_eggshell.jpg",
-        "method": "drawn"
-      },
-      "title": "Half a boiled egg, the shell",
-      "note": "Agent (designer) vẽ 10/11 bằng SVG theo brief (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ): nửa quả trứng gà luộc còn vỏ, bổ dọc, nhìn thẳng mặt cắt, thấy một mép vỏ ở dưới; màu chuyển nhẹ, bóng mềm, không viền; nền giấy #FBF6EA; 1024×768. Bản giữ rõ vỏ trứng. Các phần khác nhạt đi (phủ giấy 74 %)."
-    },
-    "tray.tray_melted_sea": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_summit_eruption_fissures_within_Halema%27uma%27u_crater_lava_lake_(96756).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/K%C4%ABlauea_summit_eruption_fissures_within_Halema%27uma%27u_crater_lava_lake_%2896756%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Kīlauea summit eruption fissures within Halema'uma'u crater lava lake (96756)",
-      "author": "USGS Hawaiian Volcano Observatory",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_summit_eruption_fissures_within_Halema%27uma%27u_crater_lava_lake_(96756).jpg"
-    },
-    "tray.tray_egg_yolk": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_egg_yolk.jpg",
-        "method": "drawn"
-      },
-      "title": "Half a boiled egg, the yolk",
-      "note": "Agent (designer) vẽ 10/11 bằng SVG theo brief (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ): nửa quả trứng gà luộc còn vỏ, bổ dọc, nhìn thẳng mặt cắt, thấy một mép vỏ ở dưới; màu chuyển nhẹ, bóng mềm, không viền; nền giấy #FBF6EA; 1024×768. Bản giữ rõ lòng đỏ. Các phần khác nhạt đi (phủ giấy 74 %)."
-    },
-    "tray.tray_egg_white": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_egg_white.jpg",
-        "method": "drawn"
-      },
-      "title": "Half a boiled egg, the egg white",
-      "note": "Agent (designer) vẽ 10/11 bằng SVG theo brief (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ): nửa quả trứng gà luộc còn vỏ, bổ dọc, nhìn thẳng mặt cắt, thấy một mép vỏ ở dưới; màu chuyển nhẹ, bóng mềm, không viền; nền giấy #FBF6EA; 1024×768. Bản giữ rõ lòng trắng. Các phần khác nhạt đi (phủ giấy 74 %)."
     },
     "q1.q1_crust": {
       "composed": {
@@ -254,7 +233,12 @@
       "same_as": "learn.explore.explore_core"
     },
     "q5.q5_middle": {
-      "same_as": "tray.tray_egg_yolk"
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_egg_yolk.jpg",
+        "method": "drawn"
+      },
+      "title": "Half a boiled egg, the yolk",
+      "note": "SK-117 lô 4: giữ bản 4:3 của hình lòng đỏ cho câu q5 (khung lựa chọn ngang); thẻ vuông ở khối Chơi là arrange.tray_egg_yolk. "
     },
     "q5.q5_under": {
       "own": {
@@ -314,7 +298,7 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0"
     },
     "vocab.centre": {
-      "same_as": "tray.tray_egg_yolk"
+      "same_as": "q5.q5_middle"
     },
     "vocab.melt": {
       "source": "Wikimedia Commons",
@@ -360,63 +344,6 @@
     "q1": {
       "same_as": "w2"
     },
-    "tray.tray_avocado_seed": {
-      "composed": {
-        "file": "content/images/composed/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_avocado_seed.jpg",
-        "parts": [
-          {
-            "source": "Openverse/Flickr",
-            "openverse_id": "6c93bc5b-61fe-4802-82b5-d420b18b60ec",
-            "source_url": "https://www.flickr.com/photos/65647869@N05/7338661312",
-            "file_url": "https://live.staticflickr.com/7240/7338661312_63d3beb6dd_b.jpg",
-            "title": "Avocado",
-            "author": "realitysadream",
-            "license": "CC BY 2.0",
-            "license_url": "https://creativecommons.org/licenses/by/2.0/"
-          }
-        ]
-      },
-      "title": "Half an avocado, the seed in the middle",
-      "note": "Designer (agent) 10/11 chiều: ảnh gốc nửa quả bơ còn hạt trên nền trắng (Flickr, CC BY 2.0, đã mở trang gốc 10/11: license id 4 = CC BY 2.0); cắt lấy nửa có hạt, đặt trên giấy kem như bộ quả đào q4; bản này giữ rõ hạt bơ, các phần khác nhạt đi (phủ giấy 74 %). Không dao, không tay, không chữ. 1024×768."
-    },
-    "tray.tray_avocado_flesh": {
-      "composed": {
-        "file": "content/images/composed/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_avocado_flesh.jpg",
-        "parts": [
-          {
-            "source": "Openverse/Flickr",
-            "openverse_id": "6c93bc5b-61fe-4802-82b5-d420b18b60ec",
-            "source_url": "https://www.flickr.com/photos/65647869@N05/7338661312",
-            "file_url": "https://live.staticflickr.com/7240/7338661312_63d3beb6dd_b.jpg",
-            "title": "Avocado",
-            "author": "realitysadream",
-            "license": "CC BY 2.0",
-            "license_url": "https://creativecommons.org/licenses/by/2.0/"
-          }
-        ]
-      },
-      "title": "Half an avocado, the soft flesh",
-      "note": "Designer (agent) 10/11 chiều: ảnh gốc nửa quả bơ còn hạt trên nền trắng (Flickr, CC BY 2.0, đã mở trang gốc 10/11: license id 4 = CC BY 2.0); cắt lấy nửa có hạt, đặt trên giấy kem như bộ quả đào q4; bản này giữ rõ thịt bơ, các phần khác nhạt đi (phủ giấy 74 %). Không dao, không tay, không chữ. 1024×768."
-    },
-    "tray.tray_avocado_skin": {
-      "composed": {
-        "file": "content/images/composed/be-mat-trai-dat/ben-trong-trai-dat.tray.tray_avocado_skin.jpg",
-        "parts": [
-          {
-            "source": "Openverse/Flickr",
-            "openverse_id": "6c93bc5b-61fe-4802-82b5-d420b18b60ec",
-            "source_url": "https://www.flickr.com/photos/65647869@N05/7338661312",
-            "file_url": "https://live.staticflickr.com/7240/7338661312_63d3beb6dd_b.jpg",
-            "title": "Avocado",
-            "author": "realitysadream",
-            "license": "CC BY 2.0",
-            "license_url": "https://creativecommons.org/licenses/by/2.0/"
-          }
-        ]
-      },
-      "title": "Half an avocado, the thin skin",
-      "note": "Designer (agent) 10/11 chiều: ảnh gốc nửa quả bơ còn hạt trên nền trắng (Flickr, CC BY 2.0, đã mở trang gốc 10/11: license id 4 = CC BY 2.0); cắt lấy nửa có hạt, đặt trên giấy kem như bộ quả đào q4; bản này giữ rõ viền vỏ xanh thẫm, các phần khác nhạt đi (phủ giấy 74 %). Không dao, không tay, không chữ. 1024×768."
-    },
     "vocab.crust": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Ky_Co_-_Nhon_Ly_-_Quy_Nhon_-_Binh_Dinh_-_Viet_Nam.jpg",
@@ -459,6 +386,38 @@
       },
       "title": "Salt going into a glass of water",
       "note": "Designer (agent) 10/11 chiều vẽ bằng SVG, xuất JPEG (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Thìa muối nghiêng đổ hạt muối trắng vào cốc nước trong, hạt muối chìm dần và đọng ở đáy; cán thìa đi ra mép phải (không có tay); nền sáng trơn, mặt bàn kem. Commons và Openverse không có ảnh hợp giấy phép (tìm «salt dissolving water glass», «pouring salt into water», «salt spoon glass of water», «salt glass of water», «dissolving salt water»). 1024×768."
+    },
+    "arrange.tray_eggshell": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.arrange.tray_eggshell.jpg",
+        "method": "drawn"
+      },
+      "title": "Half a boiled egg, the shell",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ gốc (file 4:3 cũ giữ ở ô Học và câu q5); cắt rộng, thấy cả vành vỏ trứng. Không chữ."
+    },
+    "arrange.tray_egg_white": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.arrange.tray_egg_white.jpg",
+        "method": "drawn"
+      },
+      "title": "Half a boiled egg, the egg white",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ gốc (file 4:3 cũ giữ ở ô Học và câu q5); cắt vừa, lòng trắng chiếm gần hết khung. Không chữ."
+    },
+    "arrange.tray_egg_yolk": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.arrange.tray_egg_yolk.jpg",
+        "method": "drawn"
+      },
+      "title": "Half a boiled egg, the yolk",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ gốc (file 4:3 cũ giữ ở ô Học và câu q5); cắt sát quanh lòng đỏ. Không chữ."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/ben-trong-trai-dat.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open in three layers",
+      "note": "SK-117 lô 4 (designer 06/12): nền stack 5:6 giấy cắt style E, ba tầng cao bằng nhau: vỏ nâu có mép đồi nhấp nhô, manti cam đỏ sẫm, nhân vàng hoè có vòm tròn giữa. Không chữ, không nhãn, không mũi tên, không bản đồ, không quả trứng. Mã vẽ: design/illustrations/be-mat-trai-dat/sk117.mjs."
     }
   }
 }

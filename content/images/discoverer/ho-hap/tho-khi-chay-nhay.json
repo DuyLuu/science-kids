@@ -17,7 +17,7 @@
       "lesson": "ho-hap/duong-di-cua-khong-khi"
     },
     "w2": {
-      "same_as": "tray_buffalo",
+      "same_as": "w1.w1_buffalo",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
       "note": "A2 14/11 (designer, SK-043): trỏ sang tray_buffalo (crop cũ) vì w1_buffalo nay cắt 5:2."
     },
@@ -57,78 +57,6 @@
       "same_as": "q1",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
-    "tray.tray_rope": {
-      "own": {
-        "file": "content/images/own/ho-hap/rope.jpg",
-        "method": "drawn"
-      },
-      "title": "A skipping rope",
-      "note": "designer vẽ 10/11 (SVG, SK-036); kệ Chơi vẽ đủ chín món cho cùng kiểu"
-    },
-    "tray.tray_book": {
-      "own": {
-        "file": "content/images/own/ho-hap/book.jpg",
-        "method": "drawn"
-      },
-      "title": "A book on a table",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_shuttlecock": {
-      "own": {
-        "file": "content/images/own/ho-hap/jianzi.jpg",
-        "method": "drawn"
-      },
-      "title": "A shuttlecock for kicking",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_crayons": {
-      "own": {
-        "file": "content/images/own/ho-hap/crayons.jpg",
-        "method": "drawn"
-      },
-      "title": "Crayons and paper",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_hopscotch": {
-      "own": {
-        "file": "content/images/own/ho-hap/hopscotch.jpg",
-        "method": "drawn"
-      },
-      "title": "A hopscotch drawn on the ground",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_ball": {
-      "own": {
-        "file": "content/images/own/ho-hap/football.jpg",
-        "method": "drawn"
-      },
-      "title": "A football on the grass",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_fishing": {
-      "own": {
-        "file": "content/images/own/ho-hap/fishing.jpg",
-        "method": "drawn"
-      },
-      "title": "A fishing rod by a pond",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_track": {
-      "own": {
-        "file": "content/images/own/ho-hap/track.jpg",
-        "method": "drawn"
-      },
-      "title": "An empty running track",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_baton": {
-      "own": {
-        "file": "content/images/own/ho-hap/baton.jpg",
-        "method": "drawn"
-      },
-      "title": "A relay baton on a track",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
     "q1": {
       "own": {
         "file": "content/images/own/ho-hap/schoolyard.jpg",
@@ -138,7 +66,12 @@
       "note": "designer vẽ 10/11 (SVG, SK-036); không cờ, không chữ"
     },
     "q1.q1_skipping": {
-      "same_as": "tray.tray_rope"
+      "own": {
+        "file": "content/images/own/ho-hap/rope.jpg",
+        "method": "drawn"
+      },
+      "title": "A skipping rope",
+      "note": "SK-117 lô 4: bản 4:3 của hình tự vẽ tray_rope, giờ nằm ở q1.q1_skipping; thẻ vuông ở khối Chơi là arrange.tray_rope. designer vẽ 10/11 (SVG, SK-036); kệ Chơi vẽ đủ chín món cho cùng kiểu"
     },
     "q1.q1_sleeping": {
       "own": {
@@ -149,15 +82,24 @@
       "note": "designer vẽ 10/11 (SVG, SK-036)"
     },
     "q1.q1_reading": {
-      "same_as": "tray.tray_book"
+      "own": {
+        "file": "content/images/own/ho-hap/book.jpg",
+        "method": "drawn"
+      },
+      "title": "A book on a table",
+      "note": "SK-117 lô 4: bản 4:3 của hình tự vẽ tray_book, giờ nằm ở q1.q1_reading; thẻ vuông ở khối Chơi là arrange.tray_book. designer vẽ 10/11 (SVG, SK-036)"
     },
     "q2": {
       "same_as": "q1",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q2.q2_jumps": {
-      "same_as": "tray.tray_hopscotch",
-      "note": "SK-047 16/11 (designer): trước trỏ tray.tray_rope, mà dây nhảy là đáp án đúng ở q1. Nay là ô lò cò vẽ trên sân (cùng kiểu hình vẽ với hai thẻ kia); khung thẻ từ 1:1 cắt giữa vẫn thấy trọn các ô."
+      "own": {
+        "file": "content/images/own/ho-hap/hopscotch.jpg",
+        "method": "drawn"
+      },
+      "title": "A hopscotch drawn on the ground",
+      "note": "designer vẽ 10/11 (SVG, SK-036)"
     },
     "q2.q2_steps": {
       "own": {
@@ -239,7 +181,12 @@
       "note": "designer vẽ 10/11 (SVG, SK-036)"
     },
     "q5": {
-      "same_as": "tray.tray_track"
+      "own": {
+        "file": "content/images/own/ho-hap/track.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty running track",
+      "note": "SK-117 lô 4: bản 4:3 của hình tự vẽ tray_track, giờ nằm ở q5; thẻ vuông ở khối Chơi là arrange.tray_track. designer vẽ 10/11 (SVG, SK-036)"
     },
     "q6": {
       "same_as": "learn.explore.explore_faster"
@@ -259,16 +206,64 @@
       "note": "designer vẽ 10/11 (SVG, SK-036)"
     },
     "vocab.heart": {
-      "same_as": "tray_heart",
-      "lesson": "ho-hap/duong-di-cua-khong-khi"
+      "own": {
+        "file": "content/images/own/ho-hap/heart.jpg",
+        "method": "drawn"
+      },
+      "title": "A heart",
+      "note": "SK-117 lô 4: ảnh gốc chuyển từ khay cũ tray_heart (bài Đường đi của không khí) sang từ heart. designer vẽ 10/11 (SVG, SK-036); hình gốc, Não bộ và giác quan dùng lại"
     },
     "vocab.breath": {
-      "same_as": "q1",
-      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hourglass_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Hourglass_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hourglass on a wooden table",
+      "author": "Suohros",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.13,
+        "top": 0.27,
+        "width": 0.5,
+        "height": 0.5
+      },
+      "note": "SK-117 lô 4 (designer 06/12): bản crop ngang 4:3 của ảnh đồng hồ cát q1 (bài Trái Đất rất lâu về trước, crop dọc) cho thẻ từ vựng 4:3; gỡ cảnh báo lệch khung có từ trước."
     },
     "reward.busy_lungs": {
-      "same_as": "tray_lungs",
+      "same_as": "arrange.tray_lungs",
       "lesson": "ho-hap/duong-di-cua-khong-khi"
+    },
+    "arrange.tray_book": {
+      "own": {
+        "file": "content/images/own/ho-hap/tho-khi-chay-nhay.arrange.tray_book.jpg",
+        "method": "drawn"
+      },
+      "title": "A book on a table",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ tray_book."
+    },
+    "arrange.tray_rope": {
+      "own": {
+        "file": "content/images/own/ho-hap/tho-khi-chay-nhay.arrange.tray_rope.jpg",
+        "method": "drawn"
+      },
+      "title": "A skipping rope",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ tray_rope."
+    },
+    "arrange.tray_track": {
+      "own": {
+        "file": "content/images/own/ho-hap/tho-khi-chay-nhay.arrange.tray_track.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty running track",
+      "note": "SK-117 lô 4 (designer 06/12): bản cắt vuông 1:1 của hình tự vẽ tray_track."
+    },
+    "arrange.arrange_walk": {
+      "own": {
+        "file": "content/images/own/ho-hap/tho-khi-chay-nhay.arrange.arrange_walk.jpg",
+        "method": "drawn"
+      },
+      "title": "A pair of sandals on a brick path",
+      "note": "SK-117 lô 4 (designer 06/12): hình giấy cắt style E, 1024 vuông: đôi dép quai hậu đặt cạnh nhau trên lối gạch, nhìn từ trên xuống; không người, không chân, không chữ, không nhãn hiệu. Mã vẽ: design/illustrations/ho-hap/sk117.mjs."
     }
   }
 }

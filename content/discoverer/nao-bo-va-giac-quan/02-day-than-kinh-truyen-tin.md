@@ -19,7 +19,7 @@ vi: Dây thần kinh truyền tin
 en: I can say how nerves carry messages around my body.
 vi: Em kể được dây thần kinh truyền tin đi khắp cơ thể ra sao.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-037, ngày 10/11/2026. Đã chạy `ids`. Sửa theo rà chữ tester 10/11 (ticket SK-037, mục "content-editor 10/11 · sửa theo tester").
-> Bài `core`. Sửa `nerve_messages_slow` ở ý chính ba, ô "Very fast", câu q5 dẫn vào q6 (gắn key, Na nói đúng). Món bẫy gân xanh ở phần Chơi chạm `veins_are_nerves`, không gắn key.
+> Bài `core`. Sửa `nerve_messages_slow` ở ý chính ba, ô "Very fast", câu q5 dẫn vào q6 (gắn key, Na nói đúng). Phần Chơi (SK-117 lô 5) không còn món bẫy gân xanh; `veins_are_nerves` vẫn ở bài 3.
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, lời Na và câu ô Học một câu tối đa mười hai chữ. Nháp AI.
 
 ## Ý chính
@@ -226,127 +226,70 @@ term_keys: nerve, message, spinal_cord
 
 ## Chơi
 
-> Con muỗi đậu trên tay. Bé dựng đường đi của tin bằng ba chỗ: chỗ cảm thấy (da trên cánh tay hoặc đầu ngón tay), đường mang tin (dây thần kinh hoặc tuỷ sống), chỗ nhận tin (bộ não). Không được chọn thứ không thuộc đường đi này.
-> - Ba món bẫy đều "giống đường truyền": dây điện (dẫn điện), gân xanh ở cổ tay (`veins_are_nerves`: tiếng Việt gọi là "gân", nhìn thấy được, chạy dưới da), điện thoại ống bơ (cũng truyền tiếng đi theo sợi dây).
-> - Cả kệ là hình vẽ (Quy ước hình, mục hai ở `_topic.md`): dây thần kinh, tuỷ sống, bộ não chỉ vẽ được, nên ba món bẫy và hai món "cảm thấy" cũng vẽ cùng nét, để bé không chọn theo kiểu hình.
-> - Lời nhắn không gọi tên vật chứa. Thứ tự nhắc thiếu nhóm: cảm thấy, mang tin, nhận tin, đúng chiều tin đi.
+> SK-117 lô 5 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `a080b584-…` thôi dùng) đổi sang ráp chuỗi `arrange_board` `row` (`sequence`), **bậc 1**, bốn ô, **ô đầu là mốc** ("Muỗi đậu trên tay"), bé đặt ba thẻ: Dây thần kinh dẫn tin → Não nhận tin → Tay gãi ngứa. App vẽ mũi tên giữa các ô, **không nhãn mũi tên** (nhãn mũi tên là bậc 3). Trò chơi dùng ngay ý chính một, hai (tin đi về não, não gửi tin ngược lại) và ví dụ con muỗi ở ô Học.
+> **Lệch Bảng rà:** Bảng rà gợi ý "tay chạm cốc nóng"; biên tập giữ **con muỗi** của chính bài (ô `explore_to_brain`, `explore_from_brain`, câu q1, q3, q4 đều nói muỗi), nhẹ nhàng hơn; phản xạ rụt tay chỉ là ví dụ ở ô Rất nhanh. Chuỗi đủ bốn thẻ như Bảng rà. Chuỗi gộp "tin đi lên" và "tin đi xuống" qua cùng một dây; lời `done` nói "về não và ngược lại", không vẽ hai lần dây.
+> Bỏ khay cũ: dây điện, gân xanh ở cổ tay, điện thoại ống bơ (nhóm `limit`; bảng Discoverer không có bẫy; ý "gân xanh không phải dây thần kinh" đã có ở bài 3 w2, q2, q3, key `veins_are_nerves`), đầu ngón tay (cùng ý với thẻ muỗi trên da). **Ảnh gốc chuyển chỗ:** `tray_spinal` → từ `spinal_cord` (bài này); `tray_veins` → `w2` bài 3 `giac-quan-gui-tin-ve-nao`; `tray_wire` → `q2_wires` bài 3; `tray_fingertip` → thẻ `tray_finger` Explorer `co-the-cua-em/bo-phan-ben-ngoai-co-the`. Ảnh thôi dùng: `tray_can_phone`. Giữ khoá `tray_arm`, `tray_nerves`, `tray_brain`; thẻ tay gãi là bản cắt vuông của `explore_from_brain` (ảnh ba chỗ trong bài: ô Học, lựa chọn `q3_scratch`, thẻ; thêm một cảnh báo `option_and_card` như các lô trước).
+> Ba thẻ bé đặt, ô đầu cố định; bốn ảnh vẽ cùng nét (Quy ước hình). Nhãn EN dài nhất mười lăm ký tự, VI hai mươi mốt. `feedback` hỏi cách nghĩ, không nói ô nào, dài nhất tám từ.
 
-### tray
-id: a080b584-898b-4b03-ad08-f97bc999bb9b
-type: build_tray
+### arrange
+id: cc2f909a-0f7f-4fc5-95f5-dc98e76d2ac6
+type: arrange_board
 version: 1
-prompt.en: Build the path of a message
-prompt.vi: Dựng đường đi của tin
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: A mosquito lands on your arm. Build the message path.
-messages.start.vi: Con muỗi đậu trên tay em. Em dựng đường đi của tin nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Skin feels it, nerves carry it, the brain gets it.
-messages.balanced.vi: Tuyệt! Da cảm thấy, dây thần kinh mang tin, bộ não nhận tin.
-> Lời nhắn khi đạt đúng với mọi cảnh đạt: chọn đầu ngón tay thay da cánh tay, hay tuỷ sống thay dây thần kinh, câu vẫn đúng (đầu ngón tay cũng là da; tuỷ sống cũng là dây thần kinh).
-messages.has_limited.en: That does not carry nerve messages.
-messages.has_limited.vi: Cái đó không mang tin của dây thần kinh.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-messages.missing.tray_feel.en: You still need a part that feels it.
-messages.missing.tray_feel.vi: Em còn thiếu chỗ cảm thấy.
-messages.missing.tray_carry.en: You still need something that carries the message.
-messages.missing.tray_carry.vi: Em còn thiếu đường mang tin.
-messages.missing.tray_get.en: You still need something that gets the message.
-messages.missing.tray_get.vi: Em còn thiếu chỗ nhận tin.
-> Rà chữ tester 10/11 (n2): "the part" đổi thành "something", để lời nhắc không nói trước là chỉ có một món. Nhóm `tray_get` có một món (bộ não) là cố ý: bộ não là chỗ duy nhất nhận tin, thêm món thứ hai dễ sai khoa học. Kệ lệch 2-2-1, nhóm `limit` ba món.
+layout: row
+prompt.en: Put the message steps in order.
+prompt.vi: Em xếp các bước đi của tin theo thứ tự.
+fixed: arrange_s1
+messages.start.en: A mosquito lands on your arm. What happens next?
+messages.start.vi: Con muỗi đậu trên tay em. Chuyện gì xảy ra tiếp theo?
+messages.done.en: Great! Nerves carry messages to the brain and back.
+messages.done.vi: Tuyệt! Dây thần kinh mang tin về não và mang tin ngược lại.
+> `prompt` sáu từ; `start` hai câu, sáu và ba từ; `done` hai câu, một và tám từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, ba nhãn thẻ mới, ba `feedback`; nhãn thẻ muỗi cũng là chữ mới).
 
-#### group tray_feel
-label.en: Feels it
-label.vi: Chỗ cảm thấy
-color: vang_hoe
-role: required
+#### slot arrange_s1
+answer: tray_arm
 
-#### group tray_carry
-label.en: Carries it
-label.vi: Đường mang tin
-color: cham
-role: required
+#### slot arrange_s2
+answer: tray_nerves
 
-#### group tray_get
-label.en: Gets it
-label.vi: Chỗ nhận tin
-color: nau_dat
-role: required
+#### slot arrange_s3
+answer: tray_brain
 
-#### group tray_not_path
-label.en: Not part of the path
-label.vi: Không thuộc đường đi này
-color: do_son
-role: limit
+#### slot arrange_s4
+answer: arrange_scratch
 
-#### item tray_arm
-label.en: Skin on your arm
-label.vi: Da trên cánh tay
-group: tray_feel
-image.brief: [hình vẽ] Một đoạn cánh tay trẻ em vẽ gần thực tế, nằm ngang, trên da có một con muỗi nhỏ đang đậu; không có vết đỏ, không có máu; nền kem trơn, cùng nét với bộ giác quan; không có chữ. Lựa chọn `q3_bite` dùng lại hình này.
+#### card tray_arm
+label.en: Mosquito lands
+label.vi: Muỗi đậu trên tay
+image.brief: [hình vẽ] Một đoạn cánh tay trẻ em vẽ gần thực tế, nằm ngang, trên da có một con muỗi nhỏ đang đậu; không có vết đỏ, không có máu; nền kem trơn, cùng nét với bộ giác quan; không có chữ. Thẻ vuông 1:1, ô mốc. Lựa chọn `q3_bite` dùng lại hình này.
 image.alt.en: A mosquito on the skin of an arm
 image.alt.vi: Con muỗi đậu trên da cánh tay
 
-#### item tray_wire
-label.en: Electric wire
-label.vi: Dây điện
-group: tray_not_path
-image.brief: [hình vẽ] Một đoạn dây điện bọc nhựa màu trắng cuộn nhẹ, vỏ còn nguyên, không lộ lõi đồng; một đầu là phích cắm nhựa trơn không nhãn hiệu, đầu kia khuất trong cuộn dây; vẽ gần thực tế; không có tia điện, không có ổ cắm, không có chữ; nền kem trơn, cùng nét với các món khác của kệ.
-> Rà chữ tester 10/11 (n15): bỏ hình dây hở lõi đồng, để không mời trẻ bắt chước.
-image.alt.en: A piece of electric wire
-image.alt.vi: Một đoạn dây điện
-
-#### item tray_nerves
-label.en: Nerves
-label.vi: Dây thần kinh
-group: tray_carry
-image.brief: Dùng lại hình `day-than-kinh-truyen-tin/q4_nerve`
+#### card tray_nerves
+label.en: Nerves carry it
+label.vi: Dây thần kinh dẫn tin
+feedback.en: What carries the message from skin to brain?
+feedback.vi: Cái gì mang tin từ da về não?
+image.brief: Dùng lại hình `q4_nerve` (cắt vuông 1:1, một dây thần kinh có nhiều nhánh mảnh). Từ khoá tìm ảnh (EN): nerve illustration
 image.alt.en: A nerve with thin branches
 image.alt.vi: Một dây thần kinh có nhiều nhánh mảnh
 
-#### item tray_veins
-label.en: Blue lines on the wrist
-label.vi: Gân xanh ở cổ tay
-group: tray_not_path
-image.brief: [hình vẽ] Mặt trong cổ tay và lòng bàn tay của một người, vẽ gần thực tế, thấy vài đường gân xanh mờ dưới da; không có vết thương, không có máu, không có kim tiêm; nền kem trơn, cùng nét với các món khác; không có chữ. Câu w2 bài `giac-quan-gui-tin-ve-nao` dùng lại hình này.
-image.alt.en: Blue lines under the skin of a wrist
-image.alt.vi: Những đường gân xanh dưới da cổ tay
-> Món bẫy của `veins_are_nerves`. [CẦN KIỂM] như ghi chú ở `_topic.md`.
-
-#### item tray_spinal
-label.en: Spinal cord
-label.vi: Tuỷ sống
-group: tray_carry
-image.brief: [hình vẽ] Một đoạn xương sống gồm năm sáu đốt xương màu trắng ngà xếp chồng, vẽ như cắt dọc một nửa để thấy tuỷ sống màu vàng nghệ chạy bên trong, vài nhánh dây thần kinh vàng mảnh đi ra hai bên; kiểu tranh minh hoạ y học cho trẻ, cùng nét bộ cơ quan; không có máu, không có nhãn, không có chữ; nền kem trơn. Từ `spinal_cord` dùng lại hình này.
-image.alt.en: The spinal cord inside the backbone
-image.alt.vi: Tuỷ sống nằm trong xương sống
-
-#### item tray_fingertip
-label.en: Fingertips
-label.vi: Đầu ngón tay
-group: tray_feel
-image.brief: [hình vẽ] Đầu ngón trỏ của một bạn nhỏ chạm nhẹ lên mặt bàn gỗ, vẽ cận cảnh gần thực tế, chỉ thấy ngón trỏ và một phần bàn tay; không có chữ; nền kem trơn, cùng nét với bộ giác quan và các món khác của kệ.
-image.alt.en: A fingertip touching a table
-image.alt.vi: Đầu ngón tay chạm mặt bàn
-> Rà chữ tester 10/11 (n1): hình vẽ riêng, không dùng lại `q5_hand` nữa. Hình bàn tay là lựa chọn sai ở câu q5 mà ở kệ lại là món đúng, và `alt` "Một bàn tay" không khớp nhãn "Đầu ngón tay".
-
-#### item tray_can_phone
-label.en: Tin-can phone
-label.vi: Điện thoại ống bơ
-group: tray_not_path
-image.brief: [hình vẽ] Hai cái lon thiếc rỗng nối với nhau bằng một sợi dây căng, đồ chơi "điện thoại ống bơ", vẽ gần thực tế; lon trơn, không có nhãn, không có chữ; không có người; nền kem trơn, cùng nét với các món khác.
-image.alt.en: Two tin cans joined by a string
-image.alt.vi: Hai cái lon nối với nhau bằng sợi dây
-
-#### item tray_brain
-label.en: Brain
-label.vi: Bộ não
-group: tray_get
-image.brief: Dùng lại hình `nao-dieu-khien-co-the/q2_brain`
+#### card tray_brain
+label.en: Brain gets it
+label.vi: Não nhận tin
+feedback.en: Where must the message arrive for you to know?
+feedback.vi: Tin phải tới đâu thì em mới biết?
+image.brief: Dùng lại hình `nao-dieu-khien-co-the/q2_brain` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): brain illustration
 image.alt.en: A brain
 image.alt.vi: Bộ não
+
+#### card arrange_scratch
+label.en: Hand scratches
+label.vi: Tay gãi ngứa
+feedback.en: The brain answers. What does the hand do?
+feedback.vi: Não gửi tin trả lời. Bàn tay làm gì?
+image.brief: Dùng lại hình `explore_from_brain` (cắt vuông 1:1, giữ bàn tay đang gãi và cánh tay). Từ khoá tìm ảnh (EN): hand scratching arm close up
+image.alt.en: A hand scratching an arm
+image.alt.vi: Bàn tay đang gãi cánh tay
 
 ## Quiz
 
@@ -529,7 +472,7 @@ feedback.en: The heart pumps blood, not messages.
 feedback.vi: Tim bơm máu, không mang tin.
 label.en: heart
 label.vi: trái tim
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`
+image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`
 image.alt.en: A heart
 image.alt.vi: Trái tim
 
@@ -539,7 +482,7 @@ feedback.en: The stomach breaks down food.
 feedback.vi: Dạ dày lo tiêu hoá thức ăn.
 label.en: stomach
 label.vi: dạ dày
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 
@@ -662,7 +605,7 @@ term.en: spinal cord
 term.vi: tuỷ sống
 example.en: Your spinal cord is inside your backbone.
 example.vi: Tuỷ sống nằm bên trong xương sống.
-image.brief: Dùng lại hình `day-than-kinh-truyen-tin/tray_spinal`
+image.brief: [hình vẽ] Một đoạn xương sống gồm năm sáu đốt xương màu trắng ngà xếp chồng, vẽ như cắt dọc một nửa để thấy tuỷ sống màu vàng nghệ chạy bên trong, vài nhánh dây thần kinh vàng mảnh đi ra hai bên; kiểu tranh minh hoạ y học cho trẻ, cùng nét bộ cơ quan; không có máu, không có nhãn, không có chữ; nền kem trơn. Ảnh gốc chuyển chỗ từ món khay cũ `tray_spinal` về đây (SK-117 lô 5), giữ đúng hình đã vẽ.
 image.alt.en: The spinal cord inside the backbone
 image.alt.vi: Tuỷ sống nằm trong xương sống
 > [Nghe thử] giọng EN đọc "spinal cord".
@@ -698,30 +641,28 @@ image.alt.vi: Bạn nhỏ có dây thần kinh vẽ khắp cơ thể
 ## Ghi chú cho hoạ sĩ
 
 - **Loại hình** (Quy ước hình ở `_topic.md`): cảnh và đồ vật là ảnh chụp; dây thần kinh, tuỷ sống, bộ phận cơ thể là hình tự vẽ. Hình không có chữ.
-- **Cả kệ Chơi là hình vẽ**, cùng nét với bộ cơ quan và bộ giác quan: da cánh tay có con muỗi, đầu ngón tay, dây điện còn nguyên vỏ, gân xanh ở cổ tay, tuỷ sống, điện thoại ống bơ (sáu hình vẽ mới); dây thần kinh, bộ não (dùng lại). Lý do: món bắt buộc chỉ vẽ được, nên món bẫy cũng vẽ, để bé không chọn theo kiểu hình (tester 10/11 chấp nhận, đề xuất PM ghi thành luật).
-- **Hình vẽ gốc ở bài này (mười sáu, theo file chọn ảnh 10/11):** `explore_nerves`, `explore_from_brain`, `explore_fast`, `q2_back`, `q3_rain`, `q3_run`, hình câu q4 (chân đá cầu), `q4_nerve`, `q5_toe`, `q5_hand`, sáu món kệ ở trên.
+- **Chơi (SK-117 lô 5): bốn thẻ đều là hình vẽ có sẵn, không hình mới**, cùng nét: `tray_arm` (muỗi trên da, ô mốc), `tray_nerves` (cắt vuông từ `q4_nerve`), `tray_brain` (cắt vuông từ `q2_brain` bài một), `arrange_scratch` (cắt vuông từ `explore_from_brain`). Cần bốn bản cắt vuông 1:1. **Ảnh gốc chuyển chỗ:** `tray_spinal` → từ `spinal_cord`; `tray_veins` → `w2` bài 3; `tray_wire` → `q2_wires` bài 3; `tray_fingertip` → `tray_finger` Explorer `co-the-cua-em/bo-phan-ben-ngoai-co-the`. Ảnh thôi dùng: `tray_can_phone`.
+- **Hình vẽ gốc ở bài này (theo file chọn ảnh 10/11, sau SK-117 lô 5):** `explore_nerves`, `explore_from_brain`, `explore_fast`, `q2_back`, `q3_rain`, `q3_run`, hình câu q4 (chân đá cầu), `q4_nerve`, `q5_toe`, `q5_hand`, `tray_arm`, `spinal_cord` (từ `tray_spinal`); `tray_fingertip`, `tray_veins`, `tray_wire` chuyển chỗ như ghi trên.
 - **Ảnh chụp (năm):** con muỗi trên tay (`explore_to_brain`); bát cơm, cốc nước, lá thư (câu q1); các bạn nhỏ đi chân trần nhìn từ sau (câu q6).
 - **An toàn:** không máu, không vết đỏ do muỗi, không vết thương; không kim tiêm ở hình gân xanh; dây điện không hở lõi. Không thấy mặt người. Ảnh chân đá cầu, chân chạy không thấy logo giày.
 - **Các lựa chọn trong một câu cùng kiểu:** w1 ba hình vẽ kệ Chơi bài một; w2 ba hình vẽ đồ vật của *Hô hấp* (quyển truyện, dây nhảy, gối và chăn); q1 ba ảnh đồ vật trên nền trơn; q2 ba bản tô của cùng khuôn người; q3 bốn hình vẽ cận da, tay, chân; q4 ba hình vẽ bộ cơ quan; q5 ba hình vẽ bộ giác quan.
-- **Dùng lại trong bài:** `explore_nerves` (câu q1, q3, thẻ thưởng); `tray_arm` (lựa chọn `q3_bite`), `explore_from_brain` (câu q3); `q4_nerve` (món `tray_nerves`, từ `nerve`); `tray_spinal` (từ `spinal_cord`); `q1_messages` (từ `message`); `q2_back` (từ `backbone`).
-- **Dùng lại từ bài khác:** bài một `tray_pulse`, `tray_bike`, `tray_book` (w1), `q1`, `q1_chest`, `q1_tummy` (q2, q5), `q2_brain` (món `tray_brain`), `w1_ear` (q5). *Hô hấp*: `vi-sao-ta-phai-tho/q1` (câu w1), `tho-khi-chay-nhay/q1`, `tray_book`, `tray_rope`, `q1_sleeping` (câu w2), `duong-di-cua-khong-khi/tray_heart`, `tray_stomach` (q4). Không còn dùng hình *Khủng long* (w2 cũ đã thay).
-- **Màu:** Học: dây thần kinh `cham`, tin về não `vang_hoe`, tin từ não `do_son`, rất nhanh `gi_dong`. Chơi: cảm thấy `vang_hoe`, mang tin `cham`, nhận tin `nau_dat`, nhóm `limit` `do_son`.
+- **Dùng lại trong bài:** `explore_nerves` (câu q1, q3, thẻ thưởng); `tray_arm` (thẻ Chơi, lựa chọn `q3_bite`), `explore_from_brain` (câu q3, thẻ `arrange_scratch`); `q4_nerve` (thẻ `tray_nerves`, từ `nerve`); `q1_messages` (từ `message`); `q2_back` (từ `backbone`).
+- **Dùng lại từ bài khác:** bài một `tray_pulse`, `tray_bike`, `tray_book` (w1), `q1`, `q1_chest`, `q1_tummy` (q2, q5), `q2_brain` (món `tray_brain`), `w1_ear` (q5). *Hô hấp*: `vi-sao-ta-phai-tho/q1` (câu w1), `tho-khi-chay-nhay/q1`, `tray_book`, `tray_rope`, `q1_sleeping` (câu w2), `tho-khi-chay-nhay/heart`, `duong-di-cua-khong-khi/stomach` (q4). Không còn dùng hình *Khủng long* (w2 cũ đã thay).
+- **Màu:** Học: dây thần kinh `cham`, tin về não `vang_hoe`, tin từ não `do_son`, rất nhanh `gi_dong`. Chơi `row` không dùng màu giỏ.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Kệ lệch có chủ ý: nhóm bắt buộc 2-2-1 (nhóm `tray_get` chỉ có bộ não), nhóm `limit` ba món; có bốn cách xếp đạt.
+  - Chơi: `arrange_board` `row` (`arrange`, SK-117 lô 5): bốn ô, ô đầu `fixed`, ba thẻ bé đặt, một cách xếp đúng, không nhãn mũi tên. Khối `id:` để trống, chạy `ids`; `id` khay cũ `a080b584-…` thôi dùng. Bài cần clip mới (xem Thảo luận ticket).
   - Khởi động: `single_choice` (w1 ôn bài một, w2 ôn *Hô hấp* bài ba). w2 giữ `id` cũ nhưng là câu mới (rà chữ 10/11); nếu phiên chính muốn id mới thì xoá dòng `id:` của w2 rồi chạy `ids`.
   - Quiz: `fill_blank_bank` (q1, một ô trống, ba thẻ từ có hình), `single_choice` (q2, q4, q5), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Đúng). Bốn format.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `nerve_messages_slow`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
 - **Tham chiếu:** `recall_from.lesson: nao-bo-va-giac-quan/nao-dieu-khien-co-the` (w1) và `ho-hap/tho-khi-chay-nhay` (w2); cả hai đã có id.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Da trên cánh tay, Dây thần kinh, Bộ não → đạt;
-  - chạm Gân xanh ở cổ tay → `has_limited`;
-  - chạm Đầu ngón tay, Da trên cánh tay, Tuỷ sống (thiếu chỗ nhận tin) → `missing.tray_get`; chạm Bộ não → `full`; bỏ Da trên cánh tay, đặt Bộ não → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Chỗ cảm thấy, Đường mang tin, Chỗ nhận tin · Không thuộc đường đi này".
+  - ô đầu đặt sẵn muỗi; đặt Dây thần kinh, Não, Tay gãi ngứa theo thứ tự → đạt;
+  - đặt Tay gãi ngứa vào ô thứ hai → thẻ nảy về, hiện `feedback`.
 - **Số từ EN trên một màn:**
   - Học khoảng ba mươi hai từ: mục tiêu 10, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10, ô Từ mới 5.
   - Nhiều nhất ở Quiz là q3 (khoảng hai mươi chín: câu hỏi 6, hướng dẫn 5, bốn nhãn 18 sau rà chữ N5). Giải thích sai đã rút còn "The answers are the mosquito and the cold rain." (chín từ) để màn không dài thêm.

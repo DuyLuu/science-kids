@@ -14,7 +14,7 @@
       "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "w1.w1_skipping": {
-      "same_as": "tray.tray_rope",
+      "same_as": "q1.q1_skipping",
       "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "w2": {
@@ -98,7 +98,7 @@
       "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
     "tray.tray_skin": {
-      "same_as": "tray.tray_frog",
+      "same_as": "q3.q3_frog",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "tray.tray_ant": {
@@ -182,7 +182,7 @@
       "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_insects` của Explorer `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
     },
     "q1": {
-      "same_as": "tray.tray_frog",
+      "same_as": "q3.q3_frog",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q2": {
@@ -196,7 +196,7 @@
       "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
     "q2.q2_wings": {
-      "same_as": "tray.tray_dragonfly",
+      "same_as": "q3.q3_dragonfly",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q3": {

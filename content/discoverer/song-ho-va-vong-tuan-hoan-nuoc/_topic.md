@@ -114,7 +114,7 @@ tier: 1
 ### 02-thac-nuoc-va-hem-nui
 thinking_tool: cluster
 play: sort_into_groups
-q5: single_choice
+q5: true_false
 q6: true_false
 tier: 1
 > Chơi (29/11): 2 giỏ cùng lúc Thác nước · Hẻm núi, 4 thẻ (bậc 1). 11.3 ghi "thác / hẻm núi / cả hai": chưa có ảnh nào thấy cả thác lẫn hẻm núi (brief ở SK-079), nên giỏ "cả hai" để sau; dạng, bậc không đổi. Câu 5 hiện là TF (chờ đổi SC).
@@ -122,7 +122,7 @@ tier: 1
 ### 03-song-boi-dat
 thinking_tool: causal_chain
 play: arrange_board/row
-q5: fill_blank_bank
+q5: true_false
 q6: true_false
 tier: 2
 > Chơi: chuỗi nhân quả, mắt giữa trống: nước chảy chậm → ? → châu thổ. Hiện tại (29/11, SK-080 đợt 1): `row` 5 ô, 2 ô mốc hai đầu (suối xiết cuốn bùn · châu thổ lớn dần), 3 thẻ bé đặt (sông chậm · bùn lắng · phù sa bồi ở cửa sông) theo PM 29/11 trưa. Câu 5 còn TF (chờ đổi sang điền từ).
@@ -130,15 +130,15 @@ tier: 2
 ### 04-ho-dam-va-vung-ngap-nuoc
 thinking_tool: cluster
 play: sort_into_groups
-q5: order_sequence
-q6: claim_check
+q5: true_false
+q6: true_false
 tier: 2
 > Chơi (29/11): 3 giỏ cùng lúc theo cách hình thành: sông băng · núi lửa · **dòng sông** (hồ hình móng ngựa; Duy 29/11 sáng: theo ý chính một, không "người đắp"). 5 thẻ. Bậc 2: thẻ "Ngũ Đại Hồ" có sông đổ vào mà do sông băng khoét, thẻ "Hồ nhỏ nước đục" không giống núi lửa; bé phải nghĩ nguyên nhân. Câu 5 hiện là TF, câu 6 TF (chờ đổi).
 
 ### 05-nuoc-ngam
 thinking_tool: layer
 play: arrange_board/stack
-q5: picture_bar_chart
+q5: true_false
 q6: true_false
 tier: 3
 > Chơi: 4 tầng có nhãn: mặt đất · đất · tầng nước ngầm · đá. Hiện tại (29/11, SK-080 đợt 1): `stack` 4 tầng có nhãn, 4 thẻ (nước mưa · rễ cây · cát ướt · đá gốc), nền `nuoc-ngam.svg`. Câu 5 còn TF (chờ đổi sang biểu đồ cột).
@@ -147,18 +147,18 @@ tier: 3
 thinking_tool: feedback_loop
 play: arrange_board/cycle
 q5: arrange_board/axis
-q6: claim_check
+q6: true_false
 tier: 3
 > Chơi: vòng 4 bước, gắn tên mũi tên: bay hơi, ngưng tụ, mưa, chảy. Hiện tại (29/11, SK-080 đợt 1): `cycle` 4 ô, ô mốc biển, 3 thẻ (hơi nước · mây · sông), 4 nhãn mũi tên, nền `vong-tuan-hoan-nuoc.svg`; câu 5 đã là `arrange_board` `axis` (ít → nhiều nước). Câu 6 còn TF (chờ `claim_check`). Oak ý sáu (vòng chạy cả khi lạnh) rời câu 5, còn ở ô Học và bài 7 câu w1: PM sửa dòng ý 6 bảng "Sáu ý bắt buộc" nếu đồng ý.
 
 ### 07-sinh-vat-o-song-va-ho
 thinking_tool: comparison
-play: arrange_board/table
-q5: arrange_board/tree
-q6: claim_check
+play: sort_into_groups
+q5: true_false
+q6: true_false
 tier: 4
 capstone: true
-> Ráp hình lớn: bảng nơi sống × sinh vật, thẻ lấy từ bài 1–6. Câu 5: khoá có/không. Hiện tại: khay cũ (chờ SK-080 đợt 2).
+> Ráp hình lớn: ba giỏ cùng lúc Nước chảy · Nước lặng · Ở cả hai, sáu thẻ lấy từ bài 1–6 (thác, hẻm, hồ móng ngựa, hồ miệng núi lửa) cộng hai sinh vật bài này. Hiện tại (content-editor 06/12, SK-117 lô 5): đã đổi từ khay cũ sang giỏ; dạng `table` ghi trước đó đổi sang `sort_into_groups` vì một bảng hai chiều quá nặng cho bé Discoverer, ba giỏ giữ ý so sánh. Câu 5, 6 là `true_false` như bài thật (khoá có/không và `claim_check` ghi cũ chưa làm).
 
 ## Ghi chú
 

@@ -212,122 +212,65 @@ term_keys: crust, mantle, core, layer
 
 ## Chơi
 
-> Bé làm mô hình ba lớp của Trái Đất bằng các phần của quả trứng luộc và quả bơ, mỗi lớp một phần. Khay ba chỗ đạt khi có đủ một phần cho vỏ, một phần cho lớp manti, một phần cho nhân, và không có "biển đá nóng chảy". Chạm hình trong khay để bỏ ra.
-> Trò chơi dùng ngay phần Học. Quả trứng đã gặp ở Học. Quả bơ là vật mới: vỏ bơ mỏng ở ngoài, thịt bơ dày ở giữa, hạt bơ tròn ở chính giữa, nên bé tự ghép sang ba lớp. Ghép lẫn trứng và bơ (ví dụ vỏ trứng, thịt bơ, lòng đỏ) vẫn đạt, vì mỗi phần vẫn đúng một lớp.
-> "Biển đá nóng chảy" là bẫy có chủ ý cho misconception `inside_is_lava`: bé nghĩ dưới lớp vỏ là dung nham sẽ chọn hình này cho lớp manti. Lời nhắn sửa ngay. Chữ dùng "melted rock" (từ `melt` của bài), chưa dùng "lava", vì "lava" là từ mới của bài bốn.
-> Chọn quả bơ thay quả đào (gợi ý ở ticket) vì bơ quen hơn với trẻ cả ba miền và được trồng nhiều ở Tây Nguyên. Quả đào để ở câu q4. Không dùng bánh trung thu: "nhân bánh" ở giữa ứng với lớp manti, trùng chữ "nhân" của nhân Trái Đất, dễ nhầm.
-> Thứ tự nhắc khi thiếu nhóm theo thứ tự các `#### group`: vỏ, manti, nhân. Kệ có bảy hình (sáu phần của hai mô hình và một bẫy), lý do ở Ghi chú cho dev.
+> SK-117 lô 4 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `f0737ea7-…` thôi dùng) đổi sang `arrange_board` `stack` "Ghép quả trứng với Trái Đất". Ba tầng **không nhãn** (vỏ · manti · nhân) trên nền giấy cắt mặt cắt Trái Đất; ba thẻ bé đặt là ba phần quả trứng luộc của ô Học: vỏ trứng, lòng trắng, lòng đỏ. Không ô mốc. Bậc 2 theo Bảng rà.
+> Trò chơi dùng ngay ba ô Học (mô hình quả trứng ghép ba lớp). Bé đi từ ngoài vào trong: tầng trên là lớp ngoài cùng, tầng dưới cùng là chính giữa. Tên ba lớp Trái Đất (vỏ, manti, nhân) có ở lời `done`, nền và nhãn tầng không viết tên để bé tự nối.
+> **Lệch Bảng rà:** Bảng rà ghi thẻ là vỏ · manti · nhân và dặn "không dùng ba bản tô màu của cùng một mặt cắt" (designer, SK-080 mục 9). Thẻ ở đây là ba phần quả trứng (bản làm rõ khác nhau của hình vẽ trứng, không phải mặt cắt Trái Đất), còn **nền** mới là mặt cắt Trái Đất, nên bé phải ghép mô hình sang vật thật (đúng việc của bài). Nhờ designer cắt sát từng phần (vỏ ở rìa, lòng trắng ở lớp giữa, lòng đỏ ở tâm) để ba thẻ nhìn khác nhau ở cỡ thẻ; nếu vẫn quá giống thì báo lại.
+> Bỏ khay cũ: quả bơ (ba thẻ) và "biển đá nóng chảy" (bẫy `inside_is_lava`; ý này vẫn có ở câu q6, ô Lớp manti "phần lớn vẫn rắn", giỏ Discoverer không có bẫy). **Ảnh gốc chuyển chỗ:** `tray_avocado_skin`, `tray_avocado_flesh`, `tray_avocado_seed` → ba lựa chọn `q5_skin`, `q5_flesh`, `q5_seed` của bài *Động đất và sóng thần* (bài 5 trỏ theo). Ảnh `tray_melted_sea` thôi dùng (không bài nào khác trỏ tới). Giữ khoá `tray_eggshell`, `tray_egg_white`, `tray_egg_yolk` cho ba thẻ vì ảnh gốc nằm ở thẻ đó (ba ô Học, `q5_middle`, `q5_under`, từ `centre` trỏ vào).
+> Kiểm trùng Quiz: câu q2 và q3 nói ba lớp bằng sơ đồ; Chơi ghép bằng quả trứng, không lặp thứ tự. Ba thẻ ảnh vẽ (một kiểu hình); một nền giấy cắt mới.
 
-### tray
-id: f0737ea7-636d-403c-a608-081c7dd44897
-type: build_tray
+### arrange
+id: f762ef95-6b5a-4a5b-b9a7-2fddc84ea2f3
+type: arrange_board
 version: 1
-prompt.en: Make a model of Earth's three layers
-prompt.vi: Làm mô hình ba lớp của Trái Đất
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one part for each layer of Earth. Eggs and avocados have three layers too.
-messages.start.vi: Em chọn một phần cho mỗi lớp của Trái Đất. Quả trứng và quả bơ cũng có ba lớp.
-> SK-044 (14/11, A2): đảo thứ tự. Câu đầu (in trong bong bóng) là việc cần làm, tự đứng được; câu về trứng và bơ thành câu chỉ đọc.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-> Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"), như bài một. Rà chữ 9/11: "tap one", "chạm vào để bỏ ra" như nhãn của app (ios-dev 9/11).
-messages.balanced.en: Great! Your model has all three layers.
-messages.balanced.vi: Tuyệt! Mô hình của em có đủ ba lớp rồi.
-messages.has_limited.en: There is no sea of melted rock just below us.
-messages.has_limited.vi: Ngay dưới chân mình không có biển đá nóng chảy đâu.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-> [CẦN KIỂM] "Ngay dưới chân mình không có biển đá nóng chảy": ngay dưới chân là vỏ Trái Đất bằng đất đá rắn; lớp manti phần lớn rắn; đá chỉ nóng chảy ở một số nơi (bài bốn). Cùng ý với correction của `inside_is_lava` trong `_topic.md` và câu q6.
-> Rà chữ 9/11 (tester, lỗi nhỏ 6): câu cũ "There is no sea of melted rock under the crust" nói tuyệt đối, trong khi bài bốn dạy mác-ma có ở một số nơi sâu dưới đất. Câu mới bám câu q6 ("just below us"), vẫn không nói "inside Earth", để không mâu thuẫn với nhân ngoài là kim loại lỏng.
-messages.missing.tray_crust.en: You still need a part for the crust.
-messages.missing.tray_crust.vi: Em còn thiếu một phần cho vỏ Trái Đất.
-messages.missing.tray_mantle.en: You still need a part for the mantle.
-messages.missing.tray_mantle.vi: Em còn thiếu một phần cho lớp manti.
-messages.missing.tray_core.en: You still need a part for the core.
-messages.missing.tray_core.vi: Em còn thiếu một phần cho nhân Trái Đất.
-> Lời nhắn thiếu nhóm không dùng "Add/Thêm", vì khay ba chỗ có thể đã đầy khi còn thiếu nhóm (như bài một).
+layout: stack
+prompt.en: Match each egg part to a layer of Earth.
+prompt.vi: Em ghép mỗi phần quả trứng với một lớp của Trái Đất.
+background_image.brief: [hình vẽ] Nền giấy cắt style E, khung 5:6: mặt cắt Trái Đất, ba tầng cao bằng nhau từ trên xuống (không đúng tỉ lệ thật). Tầng trên cùng là dải đất đá nâu mỏng có vài nét đồi nhấp nhô ở mép trên; tầng giữa dày màu cam đỏ sẫm như đá nóng, không sủi bọt, không chảy như dung nham; tầng dưới cùng màu vàng hoe, hình vòm tròn ở chính giữa, không có ngọn lửa. Màu theo ba ô Học (`nau_dat`, `do_son`, `vang_hoe`). Không nhãn, không chữ, không số, không mũi tên; không bản đồ, không thấy vùng Đông Nam Á, không người, không quả trứng.
+background_image.alt.en: Earth cut open in three layers
+background_image.alt.vi: Trái Đất cắt ra thành ba lớp
+messages.start.en: Go from the outside to the middle.
+messages.start.vi: Em đi từ lớp ngoài cùng vào chính giữa nhé.
+messages.done.en: Great! Earth has a crust, a mantle and a core.
+messages.done.vi: Tuyệt! Trái Đất có vỏ, lớp manti và nhân.
+> `prompt` tám từ; `start` bảy từ; `done` hai câu, một và chín từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, nền `alt`, ba nhãn thẻ, ba `feedback`).
+> [CẦN KIỂM] Tên ba lớp ở `done` theo bảng Tên gọi (vỏ Trái Đất, lớp manti, nhân); trong câu đã rõ là Trái Đất nên nói gọn "vỏ", "nhân".
 
-#### group tray_crust
-label.en: Crust
-label.vi: Vỏ Trái Đất
-color: nau_dat
-role: required
+#### slot arrange_s1
+answer: tray_eggshell
 
-#### group tray_mantle
-label.en: Mantle
-label.vi: Lớp manti
-color: do_son
-role: required
+#### slot arrange_s2
+answer: tray_egg_white
 
-#### group tray_core
-label.en: Core
-label.vi: Nhân Trái Đất
-color: vang_hoe
-role: required
+#### slot arrange_s3
+answer: tray_egg_yolk
 
-#### group tray_melted
-label.en: Not a layer of Earth
-label.vi: Không phải lớp của Trái Đất
-color: cham
-role: limit
-> Rà chữ 9/11 (tester N6): nhãn cũ "No sea of melted rock · Không chọn biển đá nóng chảy" hiện trên dòng điều kiện trước khi bé chọn và gọi đúng tên món bẫy, nên bé tránh được mà không cần hiểu. Nhãn mới không gọi tên món nào, cùng kiểu với nhóm `limit` của bài bốn ("Not from volcanoes"). Bé tin dưới vỏ Trái Đất có biển đá nóng chảy sẽ vẫn chọn món bẫy, và lời nhắn `has_limited` sửa ngay.
-> Chỗ chưa chắc: vỏ trứng, quả bơ cũng không phải lớp của Trái Đất, chỉ là phần của mô hình. Lời nhắn `start` đã nói rõ quả trứng và quả bơ dùng để làm mô hình; nhờ tester xem trên máy bé có hiểu nhầm không.
-
-#### item tray_avocado_seed
-label.en: Avocado seed
-label.vi: Hạt bơ
-group: tray_core
-image.brief: [ảnh] Ảnh gốc nửa quả bơ bổ dọc còn hạt, nhìn thẳng mặt cắt trên nền trơn: vỏ xanh thẫm mỏng ở ngoài, thịt bơ vàng xanh, hạt nâu tròn ở giữa; không có dao, tay người hay chữ. Ba món tray_avocado_skin, tray_avocado_flesh, tray_avocado_seed dùng cùng ảnh gốc này; bản này designer giữ rõ hạt bơ, làm nhạt vỏ và thịt bơ. Từ khoá tìm ảnh (EN): avocado halved seed
-image.alt.en: Half an avocado, the seed in the middle
-image.alt.vi: Nửa quả bơ, hạt bơ ở giữa
-
-#### item tray_eggshell
+#### card tray_eggshell
 label.en: Eggshell
 label.vi: Vỏ trứng
-group: tray_crust
-image.brief: [hình vẽ] Hình vẽ gốc nửa quả trứng gà luộc còn vỏ, bổ dọc, nhìn thẳng mặt cắt trên nền trơn, màu và bóng gần như thật: thấy rõ viền vỏ, lòng trắng, lòng đỏ ở giữa; không có dao, tay người hay chữ; không vẽ trứng đã bóc vỏ. Ba món tray_eggshell, tray_egg_white, tray_egg_yolk và ba ô Học dùng cùng hình vẽ gốc này; bản này designer giữ rõ viền vỏ trứng, làm nhạt lòng trắng và lòng đỏ. Từ khoá tìm ảnh (EN): boiled egg halved shell
+feedback.en: A shell wraps the whole egg. What wraps Earth?
+feedback.vi: Vỏ bọc cả quả trứng. Lớp nào bọc quanh Trái Đất?
+image.brief: [hình vẽ] Hình vẽ gốc nửa quả trứng gà luộc còn vỏ, bổ dọc, nhìn thẳng mặt cắt trên nền trơn, màu và bóng gần như thật: thấy rõ viền vỏ, lòng trắng, lòng đỏ ở giữa; không có dao, tay người hay chữ; không vẽ trứng đã bóc vỏ. Ba thẻ tray_eggshell, tray_egg_white, tray_egg_yolk và ba ô Học dùng cùng hình vẽ gốc này; bản này designer giữ rõ viền vỏ trứng, làm nhạt lòng trắng và lòng đỏ, cắt sát phần rìa (thẻ vuông 1:1, nhìn khác hai thẻ kia). Từ khoá tìm ảnh (EN): boiled egg halved shell
 image.alt.en: Half a boiled egg, the shell
 image.alt.vi: Nửa quả trứng luộc, phần vỏ trứng
 
-#### item tray_melted_sea
-label.en: Sea of melted rock
-label.vi: Biển đá nóng chảy
-group: tray_melted
-image.brief: [ảnh] Mặt một hồ dung nham rộng màu đỏ cam, chụp từ trên cao xuống gần, thấy những vệt nứt vàng sáng giữa các mảng vỏ đen mỏng nổi trên mặt; chỉ thấy mặt đá nóng chảy, không thấy miệng hay sườn núi lửa (núi lửa để dành bài bốn); không có người, nhà cửa, không có chữ; ưu tiên ảnh public domain của USGS (hồ dung nham ở Hawaii), không kèm logo. Từ khoá tìm ảnh (EN): lava lake surface close-up
-image.alt.en: A sea of red hot melted rock
-image.alt.vi: Biển đá nóng chảy đỏ rực
-
-#### item tray_avocado_flesh
-label.en: Avocado flesh
-label.vi: Thịt quả bơ
-group: tray_mantle
-image.brief: [ảnh] Cùng ảnh gốc nửa quả bơ của món `tray_avocado_seed`; bản này designer giữ rõ phần thịt bơ vàng xanh, làm nhạt vỏ và hạt. Không có chữ. Từ khoá tìm ảnh (EN): avocado halved seed
-image.alt.en: Half an avocado, the soft flesh
-image.alt.vi: Nửa quả bơ, phần thịt bơ
-
-#### item tray_egg_yolk
+#### card tray_egg_yolk
 label.en: Egg yolk
 label.vi: Lòng đỏ
-group: tray_core
-image.brief: [hình vẽ] Cùng hình vẽ gốc nửa quả trứng luộc còn vỏ của món `tray_eggshell`; bản này designer giữ rõ lòng đỏ ở giữa, làm nhạt vỏ và lòng trắng. Không có chữ. Từ khoá tìm ảnh (EN): boiled egg halved shell
+feedback.en: Which part is in the middle of the egg?
+feedback.vi: Phần nào nằm chính giữa quả trứng nhỉ?
+image.brief: [hình vẽ] Cùng hình vẽ gốc nửa quả trứng luộc còn vỏ của thẻ `tray_eggshell`; bản này designer giữ rõ lòng đỏ ở giữa, làm nhạt vỏ và lòng trắng, cắt sát quanh lòng đỏ (thẻ vuông 1:1). Không có chữ. Từ khoá tìm ảnh (EN): boiled egg halved shell
 image.alt.en: Half a boiled egg, the yolk
 image.alt.vi: Nửa quả trứng luộc, phần lòng đỏ
 
-#### item tray_avocado_skin
-label.en: Avocado skin
-label.vi: Vỏ quả bơ
-group: tray_crust
-image.brief: [ảnh] Cùng ảnh gốc nửa quả bơ của món `tray_avocado_seed`; bản này designer giữ rõ viền vỏ xanh thẫm, làm nhạt thịt bơ và hạt. Không có chữ. Từ khoá tìm ảnh (EN): avocado halved seed
-image.alt.en: Half an avocado, the thin skin
-image.alt.vi: Nửa quả bơ, lớp vỏ mỏng
-
-#### item tray_egg_white
+#### card tray_egg_white
 label.en: Egg white
 label.vi: Lòng trắng
-group: tray_mantle
-image.brief: [hình vẽ] Cùng hình vẽ gốc nửa quả trứng luộc còn vỏ của món `tray_eggshell`; bản này designer giữ rõ lòng trắng, làm nhạt vỏ và lòng đỏ. Không có chữ. Từ khoá tìm ảnh (EN): boiled egg halved shell
+feedback.en: It sits between the shell and the yolk. So where?
+feedback.vi: Nó nằm giữa vỏ và lòng đỏ. Vậy nó ở đâu nhỉ?
+image.brief: [hình vẽ] Cùng hình vẽ gốc nửa quả trứng luộc còn vỏ của thẻ `tray_eggshell`; bản này designer giữ rõ lòng trắng, làm nhạt vỏ và lòng đỏ, cắt sát phần lòng trắng ở giữa (thẻ vuông 1:1). Không có chữ. Từ khoá tìm ảnh (EN): boiled egg halved shell
 image.alt.en: Half a boiled egg, the egg white
 image.alt.vi: Nửa quả trứng luộc, phần lòng trắng
+> Ba thẻ bé đặt, không ô mốc (trong `arrange_card_count` Discoverer ba tới sáu; có nền nên đủ nhẹ cho iPhone). Nhãn EN dài nhất chín ký tự ("Egg white", "Eggshell"), VI dài nhất mười ("Lòng trắng"). `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói tầng nào. Thẻ trong file không theo thứ tự đúng.
 
 ## Quiz
 
@@ -741,7 +684,7 @@ image.alt.vi: Tháp khoan và một hố khoan rất sâu
   - không tách nhân trong và nhân ngoài: sơ đồ có tách thì designer tô chung một màu;
   - **lớp manti trông như đá nóng** (đỏ, cam sẫm), không sủi bọt, không chảy như dung nham, để không củng cố misconception `inside_is_lava`. Nhân không có ngọn lửa.
 - **Quả trứng:** một hình vẽ nửa quả trứng gà luộc **còn vỏ**, bổ dọc, lòng đỏ ở giữa (tả ở món `tray_eggshell`; không có ảnh miễn phí hợp lệ nên designer vẽ, Duy 10/11). Hình này cho ra bốn bản (giữ rõ vỏ, lòng trắng, lòng đỏ, và bản giữ rõ vỏ cùng lòng trắng cho lựa chọn `q5_under`), dùng ở ba ô Học, ba món kệ Chơi, từ `centre` và câu q5. Ảnh trứng đã bóc vỏ không dùng được, vì vỏ trứng là món `tray_eggshell`. Ảnh nửa quả bơ tả ở món `tray_avocado_seed`.
-- **Kệ Chơi** có bảy hình. Sáu hình là ba bản của hình vẽ nửa quả trứng và ba bản của ảnh nửa quả bơ; mỗi bản giữ rõ một phần, phần còn lại làm nhạt hẳn. Ở ô nhỏ trên iPhone vẫn phải nhìn ra phần nào đang rõ. Nếu cách làm nhạt khó nhìn thì đề xuất cách khác, nhưng phải giữ vị trí của phần đó (ngoài, giữa, chính giữa), vì bé ghép theo vị trí.
+- **Chơi (SK-117 lô 4, `stack`):** một nền giấy cắt mới (mặt cắt Trái Đất ba tầng, không chữ, tả ở `background_image.brief`) và ba thẻ là ba bản của hình vẽ nửa quả trứng (`tray_eggshell`, `tray_egg_white`, `tray_egg_yolk`, cắt vuông 1:1 sát từng phần cho ba thẻ nhìn khác nhau). Ảnh nửa quả bơ (ba bản) **chuyển sang bài 5** làm ba lựa chọn `q5_skin`, `q5_flesh`, `q5_seed` (ảnh gốc chuyển chỗ); `tray_melted_sea` thôi dùng.
 - **Biển đá nóng chảy** (món bẫy): ảnh mặt hồ dung nham chụp gần, không thấy núi lửa (để dành bài bốn), không người, không nhà; không dùng ảnh có người hay cảnh tàn phá.
 - **Quả bơ** bổ dọc còn hạt: vỏ xanh thẫm mỏng, thịt vàng xanh, hạt nâu tròn. **Quả đào** (q4) bổ đôi, hạt nằm rõ ở chính giữa; là hình tự vẽ (Duy 10/11); câu hỏi dùng hình vẽ gốc, ba lựa chọn là ba bản giữ rõ một phần.
 - **Không lộ đáp án:** ảnh câu w2 không dùng Trái Đất từ vũ trụ (là hình của thẻ `w2_surface`); ảnh câu q1, q3 không có nhà cửa vẽ trên lớp vỏ; ảnh câu q6 chỉ là bàn chân trên mặt đất.
@@ -775,7 +718,7 @@ image.alt.vi: Tháp khoan và một hố khoan rất sâu
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, ba nhóm), `word_list` (`new_words`, bốn từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món.
+  - Chơi (SK-117 lô 4): `arrange_board` (`arrange`), `layout: stack`, ba ô, ba thẻ, `background_image` (nền giấy cắt 5:6, hình mới). Khối `id:` trống.
   - Khởi động: `single_choice` (w1, trỏ bài hai), `fill_blank_bank` (w2, trỏ bài một); cả hai `recall_from.kind: lesson`, DOK 1.
   - Quiz: `single_choice` ×3 (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6, `speaker: na`). Bốn format, đều hiện được ở app 0.1.0.
   - DOK q1 đến q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Câu có `misconception`: q6, key `inside_is_lava`; từ rà chữ 9/11 đáp án là "Na đúng" (`answer: true`).
@@ -786,14 +729,8 @@ image.alt.vi: Tháp khoan và một hố khoan rất sâu
   - `group:` trỏ nhóm của `tray`; `term_keys` trỏ Từ vựng; `answers: w2_surface`, `answers: q2_core` trỏ `#### bank`. Mọi key duy nhất trong bài.
 - **Câu w1 thay thế:** không cần nữa, vì bài hai đã có id (rà chéo 9/11).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn, kho thẻ từ và kệ Chơi).
-- **Kệ bảy món, không phải tám:** món thứ tám phải là bẫy thứ hai hợp cùng lời nhắn `has_limited` ("There is no sea of melted rock just below us"). Biên tập không tìm được món nào vừa hợp vừa đúng khoa học. Ví dụ bát canh nóng sai, vì nhân ngoài là kim loại lỏng nên "chất lỏng nóng" không sai với mọi lớp. Nhờ ios-dev kiểm lưới bốn cột với bảy món trên iPhone và iPad (hàng hai có ba món).
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm vỏ trứng, lòng trắng, lòng đỏ → đạt (`balanced`);
-  - chạm vỏ bơ, lòng trắng, hạt bơ → đạt (ghép hai mô hình vẫn đạt);
-  - chạm biển đá nóng chảy → `has_limited`;
-  - chạm vỏ trứng, vỏ bơ, lòng đỏ (đủ ba chỗ, thiếu lớp manti) → `missing.tray_mantle`;
-  - rồi chạm lòng trắng → `full`;
-  - bỏ vỏ bơ ra, đặt lòng trắng vào → đạt.
+- **Chơi (SK-117 lô 4, 06/12):** `arrange_board` `stack`, `id:` trống (chạy `ids`; `id` khay cũ `f0737ea7-…` thôi dùng). Ba tầng không nhãn, nền `background_image` giấy cắt, ba thẻ, không ô mốc. Kệ cũ bảy món không còn.
+- **Màn Chơi, ví dụ để kiểm:** đặt vỏ trứng vào tầng trên, lòng trắng tầng giữa, lòng đỏ tầng dưới rồi kiểm tra → đạt (`done`); đặt lòng trắng tầng trên, vỏ trứng tầng giữa, lòng đỏ tầng dưới → lần một: tầng dưới khoá, hai thẻ về kho, `feedback` của hai thẻ đó hiện khi bấm "Nghe gợi ý".
 - **Bộ thẻ `set: earth`:** app đã có khoá `collectible.set.earth` "Earth cards · Thẻ Trái Đất" (ios-dev 9/11). Không cần tạm xoá khối `### deep_hole`.
 - **Chữ giao diện màn Chơi và kệ:** ios-dev đã đổi sang chữ chung và kệ trung tính, xáo thứ tự mỗi lượt học (9/11, SK-031 Quyết định đã ghi).
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`): bài này cũng hợp làm ví dụ.

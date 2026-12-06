@@ -72,7 +72,7 @@
             "same_as": "learn.explore.explore_flood"
           },
           {
-            "same_as": "tray.tray_cracked"
+            "same_as": "q1.q1_cracked"
           }
         ]
       },
@@ -84,85 +84,57 @@
       "lesson": "thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu",
       "note": "SK-063 (designer 22/11): ô Cùng người lớn mới, dùng lại hình vẽ bạn nhỏ trên bậc cao khô ráo của bài lưu kho."
     },
-    "tray.tray_fields": {
+    "arrange.arrange_far_rain": {
       "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.tray.tray_fields.jpg",
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_far_rain.jpg",
         "method": "drawn"
       },
-      "title": "Rice fields under brown water",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "title": "Rain on the mountains",
+      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (640 px) nửa trái của `explore_far_rain`: dãy núi có mây đen và mưa."
     },
-    "tray.tray_tap": {
+    "arrange.arrange_streams": {
       "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.tray.tray_tap.jpg",
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_streams.jpg",
         "method": "drawn"
       },
-      "title": "A tap running over a full bowl",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "title": "Small streams running down a hillside",
+      "note": "SK-117 lô 5 (designer 06/12): hình giấy cắt mới (style E, bóng nướng sẵn): ba dòng suối nhỏ chảy xuống sườn đồi sau mưa, gộp dần; vẽ bằng design/illustrations/thoi-tiet-va-thien-tai/sk117-lo5.mjs. Bảng màu lấy từ explore_far_rain; hai hình cũ là hình vẽ màu chuyển nhẹ nên nét hơi khác."
     },
-    "tray.tray_cracked": {
+    "arrange.arrange_river_far": {
       "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.tray.tray_cracked.jpg",
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_river_far.jpg",
         "method": "drawn"
       },
-      "title": "A dry, cracked rice field",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "title": "A big river winding away to the plain",
+      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (640 px) nửa phải của `explore_far_rain`: con sông lớn uốn khúc ra đồng bằng."
     },
-    "tray.tray_jar": {
+    "arrange.arrange_river_full": {
       "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.tray.tray_jar.jpg",
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.arrange_river_full.jpg",
         "method": "drawn"
       },
-      "title": "A clay jar catching rain from a roof",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "title": "A brown river full to its banks",
+      "note": "SK-117 lô 5 (designer 06/12): hình giấy cắt mới (style E, bóng nướng sẵn): sông nước nâu dâng sát mép bờ, bờ cỏ và cây còn khô, chưa tràn; cùng bảng màu và góc nhìn đồng phẳng với `tray_river_over`; vẽ bằng design/illustrations/thoi-tiet-va-thien-tai/sk117-lo5.mjs."
     },
-    "tray.tray_river_over": {
+    "arrange.tray_river_over": {
       "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.tray.tray_river_over.jpg",
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.arrange.tray_river_over.jpg",
         "method": "drawn"
       },
       "title": "A brown river spilling over its banks",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_leak": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.tray.tray_leak.jpg",
-        "method": "drawn"
-      },
-      "title": "A pipe dripping water on the floor",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_dry_pond": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.tray.tray_dry_pond.jpg",
-        "method": "drawn"
-      },
-      "title": "A pond with almost no water",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_hose": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.tray.tray_hose.jpg",
-        "method": "drawn"
-      },
-      "title": "A hose spraying water on a road",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_tank": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.tray.tray_tank.jpg",
-        "method": "drawn"
-      },
-      "title": "A water tank on a roof",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "note": "SK-117 lô 5 (designer 06/12): bản cắt vuông 1:1 (768 px) của hình sông tràn bờ (giữa khung), ô mốc cuối; bản 4:3 gốc ở `q2_flood`. Khoá gốc cũ tray.tray_river_over."
     },
     "q1": {
       "same_as": "tray_river",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q1.q1_cracked": {
-      "same_as": "tray.tray_cracked",
-      "note": "Câu q1 toàn hình vẽ vì ô Lũ là hình vẽ."
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q1.q1_cracked.jpg",
+        "method": "drawn"
+      },
+      "title": "A dry, cracked rice field",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_cracked` chuyển về lựa chọn `q1_cracked`."
     },
     "q1.q1_flooded": {
       "same_as": "learn.explore.explore_flood"
@@ -177,10 +149,20 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "q2.q2_drought": {
-      "same_as": "tray.tray_dry_pond"
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q2.q2_drought.jpg",
+        "method": "drawn"
+      },
+      "title": "A pond with almost no water",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_dry_pond` chuyển về `q2_drought`."
     },
     "q2.q2_flood": {
-      "same_as": "tray.tray_river_over"
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.q2.q2_flood.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown river spilling over its banks",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-117 lô 5 (designer 06/12): ảnh gốc 4:3 của món khay cũ `tray_river_over` chuyển về lựa chọn `q2_flood` (từ `rise` trỏ theo); thẻ Chơi dùng bản cắt vuông `arrange.tray_river_over`."
     },
     "q2.q2_storm": {
       "same_as": "learn.explore.explore_storm",
@@ -274,14 +256,19 @@
       "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
     },
     "vocab.rise": {
-      "same_as": "tray.tray_river_over"
+      "same_as": "q2.q2_flood"
     },
     "vocab.crop": {
       "same_as": "q2_rice",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "vocab.store": {
-      "same_as": "tray.tray_jar"
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/lu-lut-va-han-han.vocab.store.jpg",
+        "method": "drawn"
+      },
+      "title": "A clay jar catching rain from a roof",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_jar` chuyển về từ `store`."
     },
     "reward.floating_season": {
       "own": {

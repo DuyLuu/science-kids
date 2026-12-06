@@ -58,7 +58,7 @@
       "note": "Cùng ảnh tray_plain của bài vo-trai-dat, cắt 5:2 cho thẻ ba lựa chọn."
     },
     "w3": {
-      "same_as": "tray.tray_soil_pit",
+      "same_as": "q2",
       "lesson": "da-va-dat/duoi-lop-dat-la-gi"
     },
     "w3.w3_bedrock": {
@@ -105,7 +105,44 @@
       "title": "Quake waves travelling through Earth",
       "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.learn.explore.*.svg. Cùng hình gốc, các lớp nhạt đều (pha 50 %); một ngôi sao nhỏ vàng hoè tâm đỏ son ở mặt ngoài (chỗ động đất), sáu dải giấy cong màu giấy sáng toả ra: hai dải qua manti rồi lên lại mặt đất, hai dải dừng ở mép nhân ngoài, hai dải đi tiếp qua nhân. 1024×1024."
     },
-    "tray.tray_molten_iron": {
+    "arrange.arrange_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Soil_Health_NR_09_%2839041079692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Health NR 09 (39041079692)",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "crop": {
+        "left": 0.14,
+        "top": 0.12,
+        "width": 0.5,
+        "height": 0.755
+      },
+      "note": "SK-117 lô 5 (designer 06/12): thẻ vuông 1:1 chép mục `q1_topsoil` của bài 12 (cùng ảnh nguồn, cắt vuông thay cho dải 2,5:1): đất sẫm xốp, một chút cỏ khô ở mép trên."
+    },
+    "arrange.arrange_crust": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "49a26633-0179-44ec-bb95-87fcaf5bb70e",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/51943242913",
+      "file_url": "https://live.staticflickr.com/65535/51943242913_4e7a62b656_b.jpg",
+      "title": "Schist (Hartland Formation, Cambrian-Ordovician; Manhattan, New York State, USA) 15",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0.08,
+        "width": 0.625,
+        "height": 0.835
+      },
+      "note": "SK-117 lô 5 (designer 06/12): thẻ vuông 1:1 chép mục `q1_bedrock` của bài 12 (cùng ảnh nguồn, cắt vuông thay cho dải 2,5:1): mặt đá sẫm liền khối."
+    },
+    "arrange.arrange_mantle": {
+      "same_as": "q5.q5_mantle",
+      "note": "SK-117 lô 5 (designer 06/12): `q5_mantle` đã vuông 1:1 nên thẻ dùng thẳng."
+    },
+    "arrange.tray_molten_iron": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Molten_Metal_Pouring_from_a_Ladle.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Molten_Metal_Pouring_from_a_Ladle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -121,23 +158,7 @@
       },
       "note": "Designer (agent) 22/11: dòng kim loại nóng chảy cam vàng rực đang rót từ gầu trong xưởng đúc, nền tối (Mnooralam11, CC BY 4.0; trang Commons ghi CC BY 4.0, đã mở kiểm 22/11). Cắt vuông quanh dòng rót, bỏ chữ nhỏ trên khung gầu ở mép trên; không người, không logo. Thay ảnh rawpixel trước đó (trang gốc chặn bằng màn chống bot, không kiểm được giấy phép)."
     },
-    "tray.tray_water_glass": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Glass_of_Water_(50838445027).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Glass_of_Water_%2850838445027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Glass of Water (50838445027)",
-      "author": "Alabama Extension",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.07,
-        "width": 1,
-        "height": 0.862
-      },
-      "note": "Designer (agent) 22/11: cùng ảnh w1_water của bài ho-hap/vi-sao-ta-phai-tho (brief: dùng lại), cắt vuông riêng cho ô kệ (bản 5:2 của bài đó lệch khung vuông ×2,5)."
-    },
-    "tray.tray_iron_ball": {
+    "arrange.tray_iron_ball": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Shot_put_ball.JPG",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Shot_put_ball.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -153,90 +174,13 @@
       },
       "note": "Designer (agent) 22/11: quả tạ cầu bằng sắt đặc nằm trên nền sỏi, chụp gần; không chữ khắc, không tay. Quả tạ đã gỉ nên màu nâu sắt, không xám bóng như alt: đề nghị content-editor đổi alt thành «A heavy solid iron ball» · «Quả cầu sắt đặc, nặng» (không tìm được ảnh quả cầu sắt xám bóng, đặc, hợp giấy phép)."
     },
-    "tray.tray_seismograph": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Seismometer_at_Lick_Observatory.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Seismometer_at_Lick_Observatory.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Seismometer at Lick Observatory",
-      "author": "Oleg Alexandrov",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Seismometer_at_Lick_Observatory.JPG",
-      "crop": {
-        "left": 0.12,
-        "top": 0.36,
-        "width": 0.74,
-        "height": 0.605
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.arrange.background_image.jpg",
+        "method": "drawn"
       },
-      "note": "Designer (agent) 22/11: máy ghi động đất kiểu trống quay trong tủ kính, kim vẽ các đường gợn sóng trên giấy quấn quanh trống (Đài thiên văn Lick, California; phạm vi công cộng). Cắt vuông bỏ biển chữ phía trên; chữ nhỏ trên mặt máy không đọc được ở cỡ ô kệ. Không người."
-    },
-    "tray.tray_granite": {
-      "same_as": "vocab.granite",
-      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
-    },
-    "tray.tray_crucible": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Foundry_ladle_pour.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Foundry_ladle_pour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Foundry ladle pour",
-      "author": "Unknown author",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Foundry_ladle_pour.jpg",
-      "crop": {
-        "left": 0.0,
-        "top": 0.44,
-        "width": 0.62,
-        "height": 0.442
-      },
-      "note": "Designer (agent) 22/11: một gầu đúc lớn chứa kim loại nóng chảy sáng rực ở miệng gầu, trong xưởng đúc (phạm vi công cộng). Không có ảnh nồi nung đất chịu lửa chụp từ trên xuống hợp lệ (ảnh trên Openverse giống tranh AI nên bỏ); cắt vuông bỏ người thợ đứng trên giàn bên phải. Nhãn «Melted metal in a pot» · «Kim loại chảy trong nồi nung» vẫn hợp (gầu là nồi lớn); content-editor xem có đổi «nồi nung» thành «gầu đúc» không."
-    },
-    "tray.tray_hot_bar": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Blacksmith_hammering_iron_(29901113240).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Blacksmith_hammering_iron_%2829901113240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Blacksmith hammering iron (29901113240)",
-      "author": "David Whelan",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.233,
-        "top": 0.0,
-        "width": 0.766,
-        "height": 1.0
-      },
-      "note": "Designer (agent) 22/11: thanh sắt nung đỏ rực trên mỏ đe, vẫn giữ hình thanh (đã uốn cong một đầu), đầu búa ở mép trên; không thấy người, không lửa lớn, không chữ (CC0). Cắt vuông."
-    },
-    "tray.tray_ice": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ice_cubes_on_water.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ice_cubes_on_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Ice cubes on water",
-      "author": "Cleiton Andrade Andrade from Alfenas, Brasil",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.42,
-        "top": 0.2,
-        "width": 0.58,
-        "height": 0.386
-      },
-      "note": "Designer (agent) 22/11: cùng ảnh q1_ice của bài be-mat-trai-dat/nui-lua (brief: dùng lại), cắt vuông riêng cho ô kệ (bản 5:2 của bài đó lệch khung vuông ×2,5)."
-    },
-    "tray.tray_quake_lines": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "95d5312a-eb5b-468e-af54-cddd64875df0",
-      "source_url": "https://www.flickr.com/photos/47445767@N05/52480556869",
-      "file_url": "https://live.staticflickr.com/65535/52480556869_c18050ee09_b.jpg",
-      "title": "Mid-Atlantic Ridge magnitude 5.2 earthquake (2:51 AM, 6 November 2022) 1",
-      "author": "James St. John",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "crop": {
-        "left": 0.1,
-        "top": 0.08,
-        "width": 0.54,
-        "height": 0.771
-      },
-      "note": "Designer (agent) 22/11: bản ghi sóng động đất (động đất sống núi giữa Đại Tây Dương, 6/11/2022): đường gợn sóng xanh lúc nhỏ lúc lớn trên nền trắng; cắt vuông trong khung đồ thị, bỏ hết chữ, số, ngày giờ ở trục. Là bản in từ máy ghi số, không phải băng giấy của máy trống quay (không tìm được ảnh băng giấy hợp lệ không có chữ viết tay)."
+      "title": "Layers from the ground down to Earth's centre",
+      "note": "SK-117 lô 5 (designer 06/12): nền `stack` 5:6 (854×1024), dải cỏ mảnh và năm dải phẳng cao bằng nhau (nâu đất, nâu đá, đỏ cam sẫm, cam vàng, vàng nhạt), không chi tiết trong dải; xuất từ SVG bằng sharp, bóng paperE nướng sẵn."
     },
     "q1": {
       "same_as": "learn.explore.explore_two_parts"
@@ -269,10 +213,10 @@
       "same_as": "learn.explore.explore_inner"
     },
     "q2.q2_liquid": {
-      "same_as": "tray.tray_molten_iron"
+      "same_as": "arrange.tray_molten_iron"
     },
     "q2.q2_solid": {
-      "same_as": "tray.tray_iron_ball"
+      "same_as": "arrange.tray_iron_ball"
     },
     "q2.q2_hollow": {
       "source": "Wikimedia Commons",
@@ -374,31 +318,14 @@
       "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.q4.*.svg. Cùng khung với q4_layers: đặc một màu nâu xám như đá (#7A6B5C) với vài mảng đá sáng tối, không có lớp."
     },
     "q5": {
-      "same_as": "tray.tray_well",
+      "same_as": "q4",
       "lesson": "da-va-dat/duoi-lop-dat-la-gi"
     },
     "q5.q5_outer": {
-      "same_as": "tray.tray_molten_iron"
-    },
-    "q5.q5_crust": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "49a26633-0179-44ec-bb95-87fcaf5bb70e",
-      "source_url": "https://www.flickr.com/photos/47445767@N05/51943242913",
-      "file_url": "https://live.staticflickr.com/65535/51943242913_4e7a62b656_b.jpg",
-      "title": "Schist (Hartland Formation, Cambrian-Ordovician; Manhattan, New York State, USA) 15",
-      "author": "James St. John",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "crop": {
-        "left": 0.126,
-        "top": 0.0,
-        "width": 0.748,
-        "height": 1.0
-      },
-      "note": "Cùng ảnh q1_bedrock của bài duoi-lop-dat-la-gi (brief: dùng lại), cắt vuông cho thẻ xếp thứ tự (bản 5:2 lệch khung vuông quá ×2,2)."
+      "same_as": "arrange.tray_molten_iron"
     },
     "q5.q5_inner": {
-      "same_as": "tray.tray_iron_ball"
+      "same_as": "arrange.tray_iron_ball"
     },
     "q5.q5_mantle": {
       "source": "Wikimedia Commons",
@@ -439,16 +366,29 @@
       "same_as": "learn.explore.explore_inner"
     },
     "vocab.liquid": {
-      "same_as": "tray.tray_molten_iron"
+      "same_as": "arrange.tray_molten_iron"
     },
     "vocab.solid": {
-      "same_as": "tray.tray_iron_ball"
+      "same_as": "arrange.tray_iron_ball"
     },
     "vocab.earthquake": {
       "same_as": "learn.explore.explore_quake_waves"
     },
     "vocab.metal": {
-      "same_as": "tray.tray_hot_bar"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blacksmith_hammering_iron_(29901113240).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Blacksmith_hammering_iron_%2829901113240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Blacksmith hammering iron (29901113240)",
+      "author": "David Whelan",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.233,
+        "top": 0.0,
+        "width": 0.766,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: thanh sắt nung đỏ rực trên mỏ đe, vẫn giữ hình thanh (đã uốn cong một đầu), đầu búa ở mép trên; không thấy người, không lửa lớn, không chữ (CC0). Cắt vuông. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_hot_bar` chuyển về từ `metal`."
     },
     "reward.inner_core_card": {
       "own": {

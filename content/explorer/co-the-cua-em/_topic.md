@@ -410,7 +410,7 @@ Câu chính (`sentence`) và nhãn là bản chốt. "Ví dụ bắt buộc" ph�
 | Bài | `core` (vào `word_list`) | `extra` |
 | --- | --- | --- |
 | 1 | `human` human · con người (hình `explore_humans`); `feature` feature · đặc điểm (hình `explore_fur` thỏ trắng; ví dụ gợi ý "Soft fur is a feature of a rabbit." · "Bộ lông mềm là một đặc điểm của con thỏ.") | `mammal` mammal · động vật có vú (hình `explore_mammals`; cố ý trùng từ `core` của *Gọi tên và nhóm động vật* bài 2, để ôn); `hair` hair · tóc (hình vẽ mới `hair`) |
-| 2 | `elbow` elbow · khuỷu tay (`tray_elbow`); `knee` knee · đầu gối (`tray_knee`) | `toe` toe · ngón chân (`q5_toe`); `finger` finger · ngón tay (`tray_fingertip`) |
+| 2 | `elbow` elbow · khuỷu tay (`tray_elbow`); `knee` knee · đầu gối (`tray_knee`) | `toe` toe · ngón chân (`q5_toe`); `finger` finger · ngón tay (`tray_finger`) |
 | 3 | `heart` heart · trái tim (`tray_heart`); `lungs` lungs · phổi (`explore_lungs` của *Hô hấp*); `stomach` stomach · dạ dày (`explore_food`) | `brain` brain · bộ não (`q2_brain`); `inside` inside · bên trong (`explore_inside`) |
 | 4 | `sense` sense · giác quan (`explore_five`); `tongue` tongue · lưỡi (`q1_tongue`); `skin` skin · da (`explore_touch`) | `feel` feel · cảm nhận (`tray_water`, đôi bàn tay hứng nước) |
 | 5 | `smell` smell · mùi, ngửi (`w2` hoa nhài); `sound` sound · tiếng (`w1` gà trống); `danger` danger · nguy hiểm (`explore_smoke`) | `siren` siren · còi xe cứu thương (`tray_siren`) |
@@ -483,9 +483,9 @@ Key ảnh gốc là **bắt buộc**: người viết bài phụ trách đặt �
 | `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song` `tray_marble` | ảnh · bi thuỷ tinh | glass marbles close up | Glass marbles · Những viên bi thuỷ tinh | 6 (tray_marbles) |
 | `chuoi-thuc-an/con-vat-kiem-an-the-nao` `explore_fed` | ảnh · bàn tay rải thóc cho gà | hand feeding chickens grain yard | A hand feeding rice to hens · Bàn tay rải thóc cho gà | 6 (w3) |
 | `ho-hap/vi-sao-ta-phai-tho` `w1_water` | ảnh · cốc nước trên bàn gỗ | glass of water wooden table | A glass of water · Cốc nước | 1 (q1_water) |
-| `ho-hap/duong-di-cua-khong-khi` `tray_heart` | hình vẽ · trái tim (hình dạng thật) | — | A heart · Trái tim | 3 (q3_heart, tray_heart, từ `heart`, thẻ `heart_card`); 6 (w2_heart) |
+| `ho-hap/tho-khi-chay-nhay` `heart` | hình vẽ · trái tim (hình dạng thật) | — | A heart · Trái tim | 3 (q3_heart, tray_heart, từ `heart`, thẻ `heart_card`); 6 (w2_heart) |
 | `ho-hap/duong-di-cua-khong-khi` `tray_lungs` | hình vẽ · hai lá phổi | — | Two lungs · Hai lá phổi | 3 (q1_lungs, q3_lungs, tray_lungs); 4 (w1_lungs) |
-| `ho-hap/duong-di-cua-khong-khi` `tray_stomach` | hình vẽ · dạ dày | — | A stomach · Dạ dày | 3 (q1_stomach, q2, q4_stomach, tray_stomach); 6 (w2_stomach) |
+| `ho-hap/duong-di-cua-khong-khi` `stomach` | hình vẽ · dạ dày | — | A stomach · Dạ dày | 3 (q1_stomach, q2, q4_stomach, tray_stomach); 6 (w2_stomach) |
 | `ho-hap/duong-di-cua-khong-khi` `tray_nose` | hình vẽ · mũi nhìn nghiêng | — | A nose · Cái mũi | 3 (tray_nose); 4 (`explore_smell`, q1_nose, q5_nose); 5 (w1_nose, thẻ `nose_card`) |
 | `ho-hap/duong-di-cua-khong-khi` `tray_mouth` | hình vẽ · miệng nhìn nghiêng | — | A mouth · Cái miệng | 2 (q3_mouth); 3 (q4_mouth) |
 | `ho-hap/duong-di-cua-khong-khi` `explore_lungs` | hình vẽ · sơ đồ thân trên, tô hai lá phổi | — | A body drawing with the lungs coloured · Hình vẽ cơ thể, tô màu hai lá phổi | 3 (`explore_breathe`, từ `lungs`); gốc của bản tô dạ dày `explore_food` |
@@ -509,7 +509,7 @@ Key ảnh gốc là **bắt buộc**: người viết bài phụ trách đặt �
 | `nao-bo-va-giac-quan/nao-dieu-khien-co-the` `q5_pillow` | ảnh · cái gối trắng (CC0) | white pillow plain background | A pillow · Cái gối | 6 (q3_pillow, từ `touch`) |
 | `nao-bo-va-giac-quan/day-than-kinh-truyen-tin` `q5_hand` | hình vẽ · bàn tay xoè | — | A hand · Một bàn tay | 2 (q1_hand, tray_hand); 3 (w1_hand, tray_hand); 4 (q4_hand, q6) |
 | `nao-bo-va-giac-quan/day-than-kinh-truyen-tin` `q5_toe` | hình vẽ · bàn chân có các ngón | — | A foot with toes · Một bàn chân có các ngón chân | 2 (q1_foot, q3_foot, q4_foot, q5_foot, tray_foot, từ `toe`) |
-| `nao-bo-va-giac-quan/day-than-kinh-truyen-tin` `tray_fingertip` | hình vẽ · đầu ngón tay chạm mặt bàn | — | A fingertip touching a table · Đầu ngón tay chạm mặt bàn | 2 (tray_finger, từ `finger`, thẻ `fingers_card`) |
+| `nao-bo-va-giac-quan/day-than-kinh-truyen-tin` `tray_fingertip` (từ SK-117 lô 5: gốc ở thẻ `tray_finger` của bài này) | hình vẽ · đầu ngón tay chạm mặt bàn | — | A fingertip touching a table · Đầu ngón tay chạm mặt bàn | 2 (tray_finger, từ `finger`, thẻ `fingers_card`) |
 | `nao-bo-va-giac-quan/day-than-kinh-truyen-tin` `q3_run` | hình vẽ · đôi chân đang chạy | child legs running path close up | Legs running · Đôi chân đang chạy | 2 (tray_legs) |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `q1_tongue` | hình vẽ · lưỡi thè giữa hai môi, không chia vùng | — | A tongue · Cái lưỡi | 4 (`explore_taste`, q3_tongue, q4_tongue, q5_tongue, từ `tongue`) |
 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao` `explore_five` | hình ghép · mắt, tai, mũi, lưỡi, bàn tay | — | An eye, an ear, a nose, a tongue and a hand · Mắt, tai, mũi, lưỡi và bàn tay | 4 (từ `sense`); 5 (q6) |
@@ -745,7 +745,7 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 
 | Nhóm | Món |
 | --- | --- |
-| `tray_hold` · Hold · Cầm nắm · `vang_hoe` · required | `tray_hand` Hand · Bàn tay (`q5_hand`); `tray_finger` Finger · Ngón tay (`tray_fingertip`) |
+| `tray_hold` · Hold · Cầm nắm · `vang_hoe` · required | `tray_hand` Hand · Bàn tay (`q5_hand`); `tray_finger` Finger · Ngón tay (`tray_finger`) |
 | `tray_bend` · Bend · Co duỗi · `cham` · required | `tray_elbow` Elbow · Khuỷu tay (hình vẽ mới); `tray_knee` Knee · Đầu gối (hình vẽ mới) |
 | `tray_walk` · Walk · Đi lại · `gi_dong` · required | `tray_foot` Foot · Bàn chân (`q5_toe`); `tray_legs` Legs · Đôi chân (`q3_run`) |
 | `tray_not` · Not a body part · Không phải bộ phận cơ thể · `do_son` · limit | `tray_glove` Glove · Găng tay (hình vẽ mới); `tray_sandals` Sandals · Đôi dép (hình vẽ mới) |
@@ -757,8 +757,8 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 | Nhóm | Món |
 | --- | --- |
 | `tray_head` · In your head · Trong đầu · `gi_dong` · required | `tray_brain` Brain · Bộ não (`q2_brain`) |
-| `tray_chest` · In your chest · Trong lồng ngực · `cham` · required | `tray_heart` Heart · Trái tim (`tray_heart` của *Hô hấp*); `tray_lungs` Lungs · Phổi (`tray_lungs` của *Hô hấp*) |
-| `tray_tummy` · In your tummy · Trong bụng · `vang_hoe` · required | `tray_stomach` Stomach · Dạ dày (`tray_stomach` của *Hô hấp*) |
+| `tray_chest` · In your chest · Trong lồng ngực · `cham` · required | `tray_heart` Heart · Trái tim (`heart` của *Hô hấp*, bài `tho-khi-chay-nhay`); `tray_lungs` Lungs · Phổi (`tray_lungs` của *Hô hấp*) |
+| `tray_tummy` · In your tummy · Trong bụng · `vang_hoe` · required | `tray_stomach` Stomach · Dạ dày (`stomach` của *Hô hấp*, bài `duong-di-cua-khong-khi`) |
 | `tray_outside` · On the outside · Ở bên ngoài · `do_son` · limit | `tray_ear` Ear · Tai (`w1_ear`); `tray_nose` Nose · Mũi (`tray_nose` của *Hô hấp*); `tray_hand` Hand · Bàn tay (`q5_hand`) |
 
 - Bẫy là bộ phận bên ngoài, cùng chỗ với nhóm bắt buộc (tai, mũi ở đầu như bộ não): bé phải nghĩ trong hay ngoài (sửa `body_parts_only_outside`). Bảy món, cả kệ hình vẽ. Key món trùng key hình gốc của *Hô hấp* (`tray_heart`, `tray_lungs`, `tray_stomach`, `tray_nose`): `brief` vẫn phải ghi đủ "Dùng lại hình `<key>` ở bài `ho-hap/duong-di-cua-khong-khi`".
@@ -805,7 +805,7 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 | Bài | Key · tên EN · VI | `rarity` | `tag` EN · VI | Em có biết? (`fact`) EN · VI | Hình |
 | --- | --- | --- | --- | --- | --- |
 | 1 | `hair_card` Hair · Tóc | common | A mammal feature · Đặc điểm của động vật có vú | Your hair grows a little every day. · Tóc của em dài ra một chút mỗi ngày. | `hair` (hình vẽ mới) |
-| 2 | `fingers_card` Fingers · Ngón tay | common | Hold and pick up · Cầm và nhặt đồ vật | Nobody else has fingerprints like yours. · Không ai có dấu vân tay giống hệt em. | `tray_fingertip` |
+| 2 | `fingers_card` Fingers · Ngón tay | common | Hold and pick up · Cầm và nhặt đồ vật | Nobody else has fingerprints like yours. · Không ai có dấu vân tay giống hệt em. | `tray_finger` |
 | 3 | `heart_card` Heart · Trái tim | rare | Pumps blood all day · Bơm máu suốt ngày đêm | Make a fist. Your heart is that big. · Em nắm bàn tay lại. Tim em to cỡ chừng ấy. | `tray_heart` |
 | 4 | `eyes_card` Eyes · Đôi mắt | common | See colours and shapes · Nhìn màu sắc và hình dạng | Blinking keeps your eyes clean and wet. · Chớp mắt giúp mắt em sạch và ẩm. | `w1_eye` |
 | 5 | `nose_card` Nose · Cái mũi | common | Knows many smells · Nhận ra rất nhiều mùi | Your nose knows thousands of different smells. · Mũi em nhận ra hàng nghìn mùi khác nhau. | `tray_nose` |

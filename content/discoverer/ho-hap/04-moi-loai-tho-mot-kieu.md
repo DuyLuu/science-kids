@@ -303,7 +303,7 @@ image.alt.vi: Cận cảnh mang cá
 label.en: Wet skin
 label.vi: Da ẩm
 color: gi_dong
-image.brief: Dùng lại hình `tray_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
+image.brief: Dùng lại hình `q3_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
 image.alt.en: A frog on a lotus leaf
 image.alt.vi: Con ếch trên lá sen
 > Cùng ảnh với hình câu q1 bài này (ếch thở qua da; vai đúng, không trái nhau).
@@ -384,7 +384,7 @@ version: 1
 dok: 1
 prompt.en: Frogs can breathe through their skin.
 prompt.vi: Ếch có thể thở qua da.
-image.brief: Dùng lại hình `tray_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
+image.brief: Dùng lại hình `q3_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
 image.alt.en: A frog on a lotus leaf
 image.alt.vi: Con ếch trên lá sen
 answer: true
@@ -441,7 +441,7 @@ label.en: wings
 label.vi: cánh
 feedback.en: Wings help insects fly, not breathe.
 feedback.vi: Cánh giúp côn trùng bay, không giúp thở.
-image.brief: Dùng lại hình `tray_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
+image.brief: Dùng lại hình `q3_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
 image.alt.en: A dragonfly with clear wings
 image.alt.vi: Con chuồn chuồn với đôi cánh trong
 > `alt` thêm "with clear wings" · "với đôi cánh trong" so với chỗ gốc ("A dragonfly"), để thẻ từ "cánh" tả đúng điều cần nhìn.
@@ -723,7 +723,7 @@ image.alt.vi: Cá thòi lòi trên bãi bùn ướt
   - Thưởng: `mudskipper` (cá thòi lòi trên bùn).
 - **Dùng lại** (mọi "Dùng lại hình" trỏ thẳng hình gốc):
   - *Hô hấp*: `vi-sao-ta-phai-tho/q2_gills` (ô Mang, thẻ q2_gills), `whale` (ô Con nào cũng cần ô-xi; món tray_whale bỏ ở SK-079), `tray_shrimp` (q3), `q4` (hình câu q3); `duong-di-cua-khong-khi/q6` (w2); `tho-khi-chay-nhay/q1`, `q3_chess`, `q3_hammock`, `tray_rope` (w1).
-  - *Khủng long*: `trai-dat-rat-lau-ve-truoc/tray_frog` (giỏ "Wet skin" từ SK-079, trước là món tray_frog; câu q1), `tray_dragonfly` (thẻ q2_wings).
+  - *Khủng long*: `trai-dat-rat-lau-ve-truoc/q3_frog` (giỏ "Wet skin" từ SK-079, trước là món tray_frog; câu q1), `q3_dragonfly` (thẻ q2_wings; trước là `tray_dragonfly`).
   - *Bề mặt Trái Đất*: `dat-va-nuoc-tren-trai-dat/explore_land`, `tray_sea`, `q5_same`, `tray_pond` (w3, q4); `dong-dat-va-song-than/w2`, `q2` (w3, q4).
   - Explorer: `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/tray_goldfish`, `con-trung-va-con-vat-nhieu-chan/tray_ant`, `explore_crabs`, `explore_insects`, `con-vat-an-gi/q1_worm`, `ca-va-luong-cu/explore_tadpoles`; `noi-song-tren-trai-dat/bien-va-dai-duong/tray_sea_turtle`, `sa-mac/explore_sahara`.
   - Trong bài: `explore_skin` (q4, từ `skin`), `explore_holes` (thẻ q2_holes, từ `breathing_holes`), `q3_shark` (từ `gills`).
@@ -731,7 +731,7 @@ image.alt.vi: Cá thòi lòi trên bãi bùn ướt
 - **Vai của một ảnh trong bài:** rùa biển sai ở q3 (SK-079: không còn ở phần Chơi); con kiến đúng ở kệ Chơi, là hình câu q6 (không là lựa chọn); ảnh mang cá là ô Học và thẻ sai q2 (Học không có vai đúng sai).
 - **Không lộ đáp án:** hình câu q3 là rạn san hô không có con vật trong lựa chọn; hình câu q4 là con ếch, nền không thấy ao; ảnh ao ở q4 không có ếch (xem dòng `>` dưới `q4_pond`); hình câu q6 là con kiến, không thấy lỗ thở.
 - **An toàn:** không cá chết, cá trên thớt, máu; cá mập không há miệng thấy răng; sâu bướm không phải loài có lông độc; không có người nhận ra mặt.
-- **Màn giỏ (SK-079):** không cần ảnh mới. Ảnh giỏ: "Gills" cận cảnh mang cá (ô Học, `vi-sao-ta-phai-tho/q2_gills`); "Wet skin" ếch trên lá sen (`khung-long/trai-dat-rat-lau-ve-truoc/tray_frog`, trước là thẻ "Frog"); "Tiny holes" con bướm (`nao-bo-va-giac-quan/giac-quan-cua-con-vat/q1_butterfly`; cùng ảnh món cũ `giac-quan-gui-tin-ve-nao/tray_butterfly`, sửa theo tester 29/11). Bỏ hai món bẫy cá voi, rùa biển (cá voi vẫn ở ô Học "Oxygen for all", rùa biển vẫn ở câu q3). Kệ năm thẻ toàn ảnh chụp. Khung giỏ gần vuông: mang cá thấy rõ khe mang; bướm thấy cả thân.
+- **Màn giỏ (SK-079):** không cần ảnh mới. Ảnh giỏ: "Gills" cận cảnh mang cá (ô Học, `vi-sao-ta-phai-tho/q2_gills`); "Wet skin" ếch trên lá sen (`khung-long/trai-dat-rat-lau-ve-truoc/q3_frog`, trước là thẻ "Frog"); "Tiny holes" con bướm (`nao-bo-va-giac-quan/giac-quan-cua-con-vat/q1_butterfly`; cùng ảnh món cũ `giac-quan-gui-tin-ve-nao/tray_butterfly`, sửa theo tester 29/11). Bỏ hai món bẫy cá voi, rùa biển (cá voi vẫn ở ô Học "Oxygen for all", rùa biển vẫn ở câu q3). Kệ năm thẻ toàn ảnh chụp. Khung giỏ gần vuông: mang cá thấy rõ khe mang; bướm thấy cả thân.
 - **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
@@ -739,7 +739,7 @@ image.alt.vi: Cá thòi lòi trên bãi bùn ướt
   | `vi-sao-ta-phai-tho/q2_gills` mang cá | ô Học, thẻ từ q2_gills, giỏ "Gills" | 3 |
   | `explore_skin` ếch da bóng | ô Học, hình câu q4, từ `skin` | 3 |
   | `explore_holes` sâu bướm | ô Học, thẻ từ q2_holes, từ `breathing_holes` | 3 |
-  | `trai-dat-rat-lau-ve-truoc/tray_frog` ếch trên lá sen | hình câu q1, giỏ "Wet skin" | 2 |
+  | `trai-dat-rat-lau-ve-truoc/q3_frog` ếch trên lá sen | hình câu q1, giỏ "Wet skin" | 2 |
   | `giac-quan-cua-con-vat/q1_butterfly` bướm | giỏ "Tiny holes" | 1 |
   | `vi-sao-ta-phai-tho/whale` cá voi | ô Học "Oxygen for all" | 1 (thẻ bẫy bỏ) |
   | `bien-va-dai-duong/tray_sea_turtle` rùa biển | q3_turtle | 1 (thẻ bẫy bỏ) |

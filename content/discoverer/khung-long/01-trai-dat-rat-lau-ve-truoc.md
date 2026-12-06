@@ -249,143 +249,65 @@ term_keys: dinosaur, million, timeline
 
 ## Chơi
 
-> Bé chọn hình từ kệ vào ba chỗ để dựng một cảnh thời khủng long. Đạt khi có đủ một loài cây thời đó (dương xỉ hoặc vạn tuế), một con khủng long (cổ dài hoặc ba sừng), một con vật nhỏ thời đó (ếch hoặc chuồn chuồn), và không có thứ gì xuất hiện muộn hơn nhiều. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay bốn ô Học: cây và con vật nhỏ ở ô Thời xa xưa, khủng long ở ô Khủng long, voi ma mút và con người ở ô Con người.
-> - Bẫy chính là voi ma mút: to, cổ xưa, lông dày, nhưng có muộn hơn khủng long rất nhiều.
-> - Bạn nhỏ thả diều là bẫy của misconception `people_with_dinosaurs`. Con trâu là con vật quen của trẻ Việt Nam, cũng có muộn hơn nhiều.
-> - Điều bất ngờ: ếch và chuồn chuồn đã có từ thời khủng long. Lời nhắn khi đạt nói ý này.
-> - Cảnh đạt chỉ có một con khủng long, nên không bao giờ có hai loài khác thời chung một cảnh (`all_dinosaurs_same_time`).
->
-> Vì sao là `build_tray`: ở phần Chơi, schema v1 và app 0.1.0 chỉ có block này. Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"). Khi thiếu nhiều nhóm, lời nhắc theo thứ tự các `#### group`: cây, khủng long, con vật nhỏ.
+> SK-117 lô 4 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `3c3e505e-…` thôi dùng) đổi sang `arrange_board` `row` có mũi tên (`sequence`): khủng long cổ dài → voi ma mút → bạn nhỏ thả diều. Ba thẻ ảnh, không ô mốc, không nhãn mũi tên (bậc 1, như Bảng rà).
+> Trò chơi dùng ngay ý chính ba và ô Con người (trục thời gian: khủng long có trước, voi ma mút xuất hiện hàng triệu năm sau, con người rất muộn). Mỗi thẻ một hình riêng: không có người và khủng long còn sống trong cùng một hình (luật chủ đề). Sửa `people_with_dinosaurs` bằng tay: bé tự đặt con người ở cuối.
+> **Lệch Bảng rà:** Bảng rà ghi "ba hoặc bốn thẻ" và ước một hình mới. Dùng ba thẻ và **không hình mới** (ba ảnh có sẵn của bài). `thinking_tool` của bài ghi `sequence` (Bảng rà ghi `timeline → sequence`), `play: arrange_board/row`, bậc 1 (giữ nhịp R1 trước bài 2). Thẻ "con người" là bạn nhỏ thả diều chụp từ phía sau, ở xa, không nhận ra mặt.
+> Kiểm trùng Quiz: câu q1 ("Which one lived on Earth first?") dùng cùng hình khủng long và bạn nhỏ thả diều, cộng con trâu; Chơi xếp ba thẻ theo thứ tự thời gian, q1 chọn một: gần như ôn trước. Không `order_sequence` ở bài này. Ghi cho PM (đề xuất ở ticket).
+> Bỏ khay cũ: bốn món cảnh thời khủng long (dương xỉ, vạn tuế, ếch, chuồn chuồn), con trâu, khủng long ba sừng; ý "ếch và chuồn chuồn đã có từ thời khủng long" nay ở ô Thời xa xưa (ví dụ ba) và câu q3. **Ảnh gốc chuyển chỗ:** `tray_frog` → lựa chọn `q3_frog`; `tray_cycad` → `q3_cycad`; `tray_dragonfly` → `q3_dragonfly`; `tray_fern` → từ `fern`. `tray_buffalo`, `tray_triceratops` là "Dùng lại hình" (gốc `w1_buffalo`, `w1_triceratops`), bỏ không ảnh hưởng gốc. Giữ khoá `tray_longneck`, `tray_mammoth`, `tray_kite` cho ba thẻ vì ảnh gốc nằm ở thẻ đó.
+> Ba thẻ ảnh chụp, cắt vuông 1:1 (ảnh mô hình và ảnh chụp, một kiểu cho thẻ).
 
-### tray
-id: 3c3e505e-9ec5-4722-9a68-5b07bec9588f
-type: build_tray
+### arrange
+id: 8213ec46-d978-4c03-b281-187b05f8938b
+type: arrange_board
 version: 1
-prompt.en: Build a scene from dinosaur times
-prompt.vi: Dựng cảnh thời khủng long
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a plant, a dinosaur and a small animal.
-messages.start.vi: Em chọn một cây, một khủng long, một con vật nhỏ nhé.
-> SK-044 (14/11, A2): câu VI cũ mười bảy tiếng, nay mười hai; "của thời đó" đã có ở lệnh và ba chip nhóm, như bản EN.
-> Câu EN không nhắc lại "from dinosaur times" để giữ dưới mười từ; lệnh ngay trên đã nói "Build a scene from dinosaur times", và ba chip nhóm có chữ "of that time". Bản VI thêm "của thời đó" vì câu tiếng Việt vẫn ngắn.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Frogs and dragonflies lived in dinosaur times, too.
-messages.balanced.vi: Tuyệt! Ếch và chuồn chuồn cũng đã có từ thời khủng long đấy.
-> Lời nhắn khi đạt nói điều bất ngờ của bài, đúng với mọi cảnh đạt (cảnh nào cũng có ếch hoặc chuồn chuồn). [CẦN KIỂM] như ví dụ ba của ô Thời xa xưa.
-messages.has_limited.en: That one is not from dinosaur times.
-messages.has_limited.vi: Cái em vừa chọn chưa có vào thời khủng long.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. "Cái em vừa chọn" vẫn đúng: câu phát ngay khi bé đưa món vào. Sinh lại hai clip.
-> Một lời nhắn chung cho cả ba món của nhóm `limit`, cùng ý với nhãn "Không phải thời khủng long". Riêng bạn nhỏ thả diều, câu q6 nói rõ hơn ("Khủng long đã tuyệt chủng hàng triệu năm trước khi có con người").
-messages.missing.tray_plants.en: You still need a plant from back then.
-messages.missing.tray_plants.vi: Em còn thiếu một loài cây thời đó.
-messages.missing.tray_dinos.en: You still need a dinosaur.
-messages.missing.tray_dinos.vi: Em còn thiếu một con khủng long.
-messages.missing.tray_small.en: You still need a small animal from back then.
-messages.missing.tray_small.vi: Em còn thiếu một con vật nhỏ thời đó.
-> Lời nhắn thiếu nhóm nói theo đặc điểm, không dùng "Add" hay "Thêm", vì ba chỗ có thể đã đầy khi còn thiếu nhóm.
+layout: row
+prompt.en: Put them in order, from oldest to newest.
+prompt.vi: Em xếp theo thứ tự, từ xa xưa nhất tới mới nhất.
+messages.start.en: Which one lived the longest ago?
+messages.start.vi: Loài nào có từ xa xưa nhất nhỉ?
+messages.done.en: Great! Dinosaurs first, then mammoths, then people.
+messages.done.vi: Tuyệt! Khủng long có trước, rồi voi ma mút, rồi con người.
+> `prompt` tám từ; `start` sáu từ; `done` hai câu, một và sáu từ. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, ba nhãn thẻ, ba `feedback`).
+> [CẦN KIỂM] Thứ tự theo lúc xuất hiện: khủng long (tuyệt chủng khoảng sáu mươi sáu triệu năm trước), voi ma mút (hàng triệu năm trước), con người (khoảng ba trăm nghìn năm trước, như `explore_people`). Voi ma mút từng sống cùng thời với con người; chữ chỉ nói "có trước", không nói voi ma mút mất trước khi có người.
 
-#### group tray_plants
-label.en: Plants of that time
-label.vi: Cây thời đó
-color: gi_dong
-role: required
+#### slot arrange_s1
+answer: tray_longneck
 
-#### group tray_dinos
-label.en: Dinosaurs
-label.vi: Khủng long
-color: nau_dat
-role: required
+#### slot arrange_s2
+answer: tray_mammoth
 
-#### group tray_small
-label.en: Small animals of that time
-label.vi: Con vật nhỏ thời đó
-color: cham
-role: required
+#### slot arrange_s3
+answer: tray_kite
 
-#### group tray_later
-label.en: Not from dinosaur times
-label.vi: Không phải thời khủng long
-color: do_son
-role: limit
-> Rà chéo 9/11: đổi từ "Came much later" · "Có muộn hơn nhiều" theo luật nhãn `limit` của cả chủ đề (`_topic.md`, mục "Khi soạn năm bài"): nhãn có "Not" · "Không", nên dòng điều kiện "Cần đủ Cây thời đó, Khủng long, Con vật nhỏ thời đó · Không phải thời khủng long" không bị đọc thành một điều kiện cần có. Nhãn vẫn gọi tên loại, không gọi tên món bẫy. `messages.has_limited` đổi theo cùng ý.
-
-#### item tray_fern
-label.en: Fern
-label.vi: Cây dương xỉ
-group: tray_plants
-image.brief: [ảnh] Một khóm dương xỉ xanh mọc dưới tán rừng ẩm, nhìn gần, thấy rõ lá xẻ như lông chim; nền rừng tối mờ; không có người, không có chữ. Từ khoá tìm ảnh (EN): fern plant close up forest floor
-image.alt.en: A fern
-image.alt.vi: Cây dương xỉ
-
-#### item tray_mammoth
+#### card tray_mammoth
 label.en: Mammoth
 label.vi: Voi ma mút
-group: tray_later
+feedback.en: It came after dinosaurs, but long before today.
+feedback.vi: Nó có sau khủng long, nhưng trước ngày nay rất lâu.
 image.brief: [ảnh mô hình] Mô hình voi ma mút lông dài cỡ thật trong bảo tàng (Royal BC Museum, Canada), chụp hơi chéo từ phía trước, thấy rõ cặp ngà cong và bộ lông nâu dày; phía sau là phông vẽ trời và đồng cỏ; không có người, không thấy biển tên. Từ khoá tìm ảnh (EN): woolly mammoth life size model museum
 image.alt.en: A model of a mammoth
 image.alt.vi: Mô hình voi ma mút
 > Không gọi voi ma mút là khủng long ở bất cứ chỗ nào, kể cả `alt` và `brief` (bảng Tên gọi). Bài hai dạy ý "voi ma mút không phải khủng long".
 
-#### item tray_frog
-label.en: Frog
-label.vi: Con ếch
-group: tray_small
-image.brief: [ảnh] Con ếch xanh ngồi trên lá sen đã úa, nhìn ngang, thấy rõ cả con; không phải ếch đồng Việt Nam; không có người, không có chữ. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
-image.alt.en: A frog on a lotus leaf
-image.alt.vi: Con ếch trên lá sen
-
-#### item tray_longneck
+#### card tray_longneck
 label.en: Long-necked dinosaur
 label.vi: Khủng long cổ dài
-group: tray_dinos
+feedback.en: It died out millions of years ago. First or last?
+feedback.vi: Nó tuyệt chủng từ hàng triệu năm trước. Đầu hay cuối?
 image.brief: [ảnh mô hình] Mô hình khủng long cổ dài cỡ thật ở công viên (Anava, Israel), đứng trên bãi cỏ, chụp ngang cả con, cổ dài vươn cao, đuôi khuất sau thân; nhà cửa ở rất xa bên phải; không có người, không thấy biển tên hay nhãn hiệu. Từ khoá tìm ảnh (EN): Brachiosaurus life size model side view park
 image.alt.en: A model of a long-necked dinosaur
 image.alt.vi: Mô hình khủng long cổ dài
 > [CẦN KIỂM] Loài trong ảnh (biên tập gợi ý Brachiosaurus, kỷ Jura) và mô hình đúng hiểu biết hiện nay. Tên loài chỉ ghi ở `brief`. Hình gốc, dùng lại ở ô Con người, câu q1, q4, q5, và ở bài ba (q4_model, "model in a park"), bài bốn (q5_long_neck).
 
-#### item tray_kite
+#### card tray_kite
 label.en: Child flying a kite
 label.vi: Bạn nhỏ thả diều
-group: tray_later
+feedback.en: Which one is closest to today?
+feedback.vi: Cái nào gần với ngày nay nhất?
 image.brief: [ảnh] Bạn nhỏ đứng quay lưng trên bãi cỏ rộng, cánh diều lớn bay cao; không thấy mặt; ở xa có một người lớn rất nhỏ, không nhận ra mặt; không có chữ. Bãi cỏ thay cho bờ đê ruộng lúa của brief đầu. Từ khoá tìm ảnh (EN): child flying kite field back view
 image.alt.en: A child flying a kite
 image.alt.vi: Bạn nhỏ thả diều
 > Không có trẻ em nhận ra được (Quy ước hình, mục sáu): chụp từ phía sau, ở xa.
-
-#### item tray_cycad
-label.en: Cycad
-label.vi: Cây vạn tuế
-group: tray_plants
-image.brief: [ảnh] Cây vạn tuế thân thấp, vòng lá cứng xoè ra, mọc trên bãi cỏ, cắt sát cây; không phải sân chùa như brief đầu; không có người, không có chữ. Từ khoá tìm ảnh (EN): cycad Cycas revoluta plant garden
-image.alt.en: A cycad
-image.alt.vi: Cây vạn tuế
-
-#### item tray_dragonfly
-label.en: Dragonfly
-label.vi: Con chuồn chuồn
-group: tray_small
-image.brief: [ảnh] Con chuồn chuồn đậu trên một cành cây, nhìn ngang, thấy rõ bốn cánh trong và thân dài; nền xanh mờ; không có chữ. Không có ảnh chuồn chuồn đậu trên lá dương xỉ hợp giấy phép. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
-image.alt.en: A dragonfly
-image.alt.vi: Con chuồn chuồn
-
-#### item tray_buffalo
-label.en: Water buffalo
-label.vi: Con trâu
-group: tray_later
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/w1_buffalo`
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
-
-#### item tray_triceratops
-label.en: Triceratops
-label.vi: Khủng long ba sừng
-group: tray_dinos
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/w1_triceratops`
-image.alt.en: A model of a Triceratops
-image.alt.vi: Mô hình khủng long ba sừng
 
 ## Quiz
 
@@ -450,7 +372,7 @@ prompt.vi: Cảnh nào đã có vào thời khủng long?
 image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/explore_long_ago`
 image.alt.en: A painting of Earth long ago, with the land joined
 image.alt.vi: Tranh vẽ Trái Đất thời xa xưa, các vùng đất nối liền
-hint.en: Think of the plants in your dinosaur scene.
+hint.en: Think of the plants in the old painting.
 hint.vi: Em nhớ lại những cây trong cảnh thời khủng long em vừa dựng.
 explanation_correct.en: Ferns are very old plants, and they still grow today.
 explanation_correct.vi: Dương xỉ là cây rất cổ, ngày nay vẫn còn mọc.
@@ -525,26 +447,28 @@ image.alt.vi: Mô hình voi ma mút
 correct: true
 label.en: dragonfly
 label.vi: con chuồn chuồn
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_dragonfly`
+image.brief: [ảnh] Con chuồn chuồn đậu trên một cành cây, nhìn ngang, thấy rõ bốn cánh trong và thân dài; nền xanh mờ; không có chữ. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
 image.alt.en: A dragonfly
 image.alt.vi: Con chuồn chuồn
+> Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_dragonfly` của kệ Chơi cũ.
 
 #### option q3_frog
 correct: true
 label.en: frog
 label.vi: con ếch
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_frog`
+image.brief: [ảnh] Con ếch xanh ngồi trên lá sen đã úa, nhìn ngang, thấy rõ cả con; không phải ếch đồng Việt Nam; không có người, không có chữ. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
 image.alt.en: A frog on a lotus leaf
 image.alt.vi: Con ếch trên lá sen
-> SK-047 (15/11): thay `q3_buffalo`; hình kệ Chơi, không cần hình mới.
+> SK-047 (15/11): thay `q3_buffalo`. Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_frog` của kệ Chơi cũ.
 
 #### option q3_cycad
 correct: true
 label.en: cycad
 label.vi: cây vạn tuế
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_cycad`
+image.brief: [ảnh] Cây vạn tuế thân thấp, vòng lá cứng xoè ra, mọc trên bãi cỏ, cắt sát cây; không phải sân chùa như brief đầu; không có người, không có chữ. Từ khoá tìm ảnh (EN): cycad Cycas revoluta plant garden
 image.alt.en: A cycad
 image.alt.vi: Cây vạn tuế
+> Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_cycad` của kệ Chơi cũ.
 
 ### q4
 id: b766ec4e-07cc-474c-aec5-fa87f62fbb0b
@@ -724,7 +648,8 @@ term.en: fern
 term.vi: cây dương xỉ
 example.en: Ferns grew in dinosaur times, and they still grow today.
 example.vi: Dương xỉ đã mọc từ thời khủng long, và ngày nay vẫn còn mọc.
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_fern`
+image.brief: [ảnh] Bụi dương xỉ lá xẻ nhiều, mọc ở bờ ẩm trong rừng, cắt sát cây, thấy rõ các lá non cuộn tròn; không có người, không có chữ. Từ khoá tìm ảnh (EN): fern fronds forest floor close up
+> Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_fern` của kệ Chơi cũ; nay là hình riêng của từ `fern`. Bài năm (`tray_dry_fern`) dùng lại ảnh này.
 image.alt.en: A fern
 image.alt.vi: Cây dương xỉ
 > [CẦN KIỂM] như ví dụ một của ô Thời xa xưa.
@@ -788,7 +713,7 @@ image.alt.vi: Bộ xương khủng long bạo chúa trong bảo tàng
 - **Ảnh cần tìm (hai mươi ba)**, cộng bốn sơ đồ q4 designer dựng lại từ `explore_people` (rà chéo 9/11):
   - Khởi động (năm): bãi đào; con voi; mô hình khủng long ba sừng; con trâu; Trái Đất nhìn từ vũ trụ.
   - Học (bốn): tranh Trái Đất thời xa xưa (10/11 tối: hình tự vẽ theo khuôn USGS, không cần tìm); tranh Plateosaurus cho khung một của `explore_dinosaurs` (khung hai, ba dùng lại tranh bài hai); cánh diều cho trục thời gian (10/11 tối: ảnh diều thoi CC0 riêng, không cắt từ `tray_kite`); hai cuốn lịch xé (SK-033: thay bằng ảnh đồng hồ treo tường của chủ đề một, không cần tìm).
-  - Chơi (bảy): dương xỉ, vạn tuế, mô hình khủng long cổ dài, ếch, chuồn chuồn, bạn nhỏ thả diều, mô hình voi ma mút.
+  - Chơi (ba thẻ, lô 4): mô hình khủng long cổ dài, mô hình voi ma mút, bạn nhỏ thả diều. Ảnh dương xỉ, vạn tuế, ếch, chuồn chuồn chuyển sang từ `fern` và các lựa chọn q3 (xem "Ảnh gốc chuyển chỗ"); món cũ con trâu, khủng long ba sừng chỉ còn ở w1.
   - Quiz (sáu): đồng hồ cát (q1); rừng dương xỉ, ruộng lúa, sân chơi (q2); sảnh bảo tàng (q5); khủng long đồ chơi (q6).
   - Thưởng (một): bộ xương khủng long bạo chúa.
 - **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `trai-dat-rat-lau-ve-truoc/<key>`"):
@@ -814,7 +739,7 @@ image.alt.vi: Bộ xương khủng long bạo chúa trong bảo tàng
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, chín món.
+  - Chơi (SK-117 lô 4): `arrange_board` (`id:` rỗng), `layout: row`, ba chỗ, ba thẻ, bậc 1, `check_all`. Không còn nhóm, `limit` hay `missing.*`; bỏ các ví dụ kiểm kệ cũ: xếp đúng (khủng long cổ dài, voi ma mút, bạn nhỏ thả diều) → đạt; đảo bất kỳ hai thẻ → `feedback` của thẻ sai.
   - Khởi động: `single_choice` (w1, `prior_knowledge`), `true_false` (w2, đáp án Đúng, `recall_from.kind: lesson`).
   - Quiz: `single_choice` ×4 (q1, q2, q4, q5), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Sai). Ba format, đều hiện được ở app 0.1.0. Không có `fill_blank_bank` (Duy 9/11), không có `order_sequence` (app chưa hiện).
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1).
@@ -822,7 +747,7 @@ image.alt.vi: Bộ xương khủng long bạo chúa trong bảo tàng
 - **Hình bắt buộc** (Duy 9/11; `content/rules.json` của Discoverer để `image_required: []` nên máy chưa kiểm, biên tập tự kiểm):
   - câu hỏi có `image`: w1, w2, q1 tới q6 (tám câu);
   - mọi `#### option` có `image`: w1 (ba), q1 (ba), q2 (ba), q3 (bốn), q4 (ba), q5 (ba);
-  - chín `#### item`, bốn `#### group` của `explore`, năm từ vựng, thẻ thưởng đều có `image`.
+  - ba `#### card`, bốn `#### group` của `explore`, năm từ vựng, thẻ thưởng đều có `image`.
 - **Tham chiếu:**
   - `topic: khung-long` → `topic_id`.
   - `recall_from.lesson: be-mat-trai-dat/dong-dat-va-song-than` (w2) trỏ bài năm chủ đề một, đã có id.
@@ -831,13 +756,10 @@ image.alt.vi: Bộ xương khủng long bạo chúa trong bảo tàng
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kệ Chơi). Lưu ý q4: ba lựa chọn từng xếp theo thứ tự thời gian (trước, cùng, sau); app nay xáo, nên nhãn tự nói thời điểm, không dựa vào thứ tự.
 - **q3 (15/11, SK-047):** `multi_choice` ba đáp án đúng, `version` 2.
 - **Màn Chơi, ví dụ để kiểm:**
-  - mở màn, chưa chạm gì → `start`;
-  - chạm Cây dương xỉ, Khủng long cổ dài, Con ếch → đạt (`balanced`);
-  - chạm Voi ma mút → `has_limited`;
-  - chạm Cây dương xỉ, Cây vạn tuế, Khủng long ba sừng (đủ ba chỗ, thiếu con vật nhỏ) → `missing.tray_small`;
-  - rồi chạm Con chuồn chuồn → `full`;
-  - bỏ Cây vạn tuế ra, đặt Con chuồn chuồn vào → đạt.
-- **Dòng điều kiện màn Chơi** sẽ là "Cần đủ Cây thời đó, Khủng long, Con vật nhỏ thời đó · Không phải thời khủng long" (rà chéo 9/11 đổi nhãn `limit` sang dạng "Không …"). Nhờ tester xem dòng này trên iPhone bề rộng nhỏ nhất: nhãn `limit` giữ liền một khối.
+  - mở màn → `start`;
+  - xếp Khủng long cổ dài, Voi ma mút, Bạn nhỏ thả diều → `done`;
+  - đặt Voi ma mút vào chỗ một → `feedback` của thẻ voi ma mút.
+- **Màn Chơi cũ (kệ, `limit`):** đã rút ở SK-117 lô 4; không còn dòng điều kiện.
 - **Câu phân loại w1:** ba lựa chọn có nhãn tả đặc điểm, theo thứ tự trong file: "a long trunk", "three horns", "two curved horns". Selector UI theo key lựa chọn (`w1_elephant`, `w1_triceratops`, `w1_buffalo`) không đổi; chỉ thứ tự đổi (rà chữ tester 9/11 n1).
 - **Bộ thẻ `set: dinosaurs`:** ios-dev đã thêm khoá `collectible.set.dinosaurs` "Dinosaur cards" · "Thẻ khủng long" (SK-033, 9/11).
 - **Giọng đọc:**

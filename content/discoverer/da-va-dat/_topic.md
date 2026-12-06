@@ -253,11 +253,11 @@ tier: 1
 
 ### 03-da-nao-cung-hon
 thinking_tool: spectrum
-play: none
+play: arrange_board/axis
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Cùng dãy Quiz với bài 2. Đích (SK-079): `arrange_board/axis` mềm → cứng, móng tay cào được · thìa cào được · không cào xước, không số đo (bậc 2); pilot loại (b), chưa có Chơi tới mốc 16/1.
+tier: 2
+> SK-117 lô 5: `axis` Mềm → Cứng, không số đo, ba thẻ: đá phấn (móng tay cào được) → đá cẩm thạch (thìa cào được) → đá hoa cương (không cào xước), bậc 2. Như Bảng rà; ba hòn dùng ba ảnh sẵn của ô Tính chất.
 
 ### 04-da-sinh-ra-the-nao
 thinking_tool: cluster
@@ -325,28 +325,28 @@ tier: 2
 
 ### 12-duoi-lop-dat-la-gi
 thinking_tool: layer
-play: none
+play: arrange_board/stack
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1 (thấp hơn bài 11). Đích (SK-079): `arrange_board/stack` bốn tầng có nhãn đất mặt → đất nhạt → đá vụn → đá gốc (bậc 3); pilot loại (b).
+tier: 2
+> SK-117 lô 5: `stack` bốn tầng **không nhãn tầng**, có nền, bốn thẻ mang tên lớp: đất mặt → lớp đất dưới → đá vụn → đá gốc (bậc 2). Lệch Bảng rà: Bảng rà ghi "có nhãn" ở dòng đích (bậc 3) nhưng ở bảng tổng và lời giao ghi "không nhãn, bậc 2"; theo lời giao, không nhãn tầng (khỏi lộ đáp án).
 
 ### 13-vo-trai-dat
 thinking_tool: spectrum
-play: none
+play: arrange_board/axis
 q5: single_choice
 q6: true_false
-tier: 1
-> Hiện tại: khay cũ, câu 5 SC, nên bậc 1. Đích (SK-079): `arrange_board/axis` vỏ mỏng → dày (đáy đại dương sâu → đồng bằng → dãy núi lớn), bậc 3 nếu có số đo [CẦN KIỂM], không có số thì bậc 2; pilot loại (b).
+tier: 2
+> SK-117 lô 5: `axis` vỏ mỏng → vỏ dày, **không số đo** (nên bậc 2), ba thẻ ảnh chụp: đại dương sâu xa bờ → đồng cỏ phẳng rộng → dãy núi cao phủ tuyết. Như Bảng rà.
 
 ### 14-xuong-toi-loi-trai-dat
 thinking_tool: layer
-play: none
-q5: order_sequence
+play: arrange_board/stack
+q5: fill_blank_bank
 q6: true_false
-tier: 2
+tier: 4
 capstone: true
-> Hiện tại: khay cũ, câu 5 OS, nên bậc 2; bài cuối chưa ráp hình lớn. Đích (SK-079): `arrange_board/stack` ráp hình lớn từ mặt đất tới tâm (đất · vỏ · manti · nhân ngoài · nhân trong), thẻ lấy từ bài 12–14 và *Bên trong Trái Đất* (bậc 4); pilot loại (b).
+> SK-117 lô 5: `stack` ráp hình lớn năm tầng không nhãn, có nền, từ mặt đất tới tâm (đất · vỏ · manti · nhân ngoài · nhân trong), thẻ lấy từ bài 12, 14 và *Bên trong Trái Đất* (bậc 4, bài cuối). Câu q5 trước là `order_sequence` cùng thứ tự, cùng ảnh với Chơi; đổi 06/12 (lượt 10) sang `fill_blank_bank` hỏi vật liệu lớp manti, DOK 2 giữ.
 
 ## Ghi chú
 
@@ -458,7 +458,7 @@ Mười bốn câu Đúng, mười bốn câu Sai; mỗi bài đúng một câu 
 - Vị trí đáp án đúng: hết hiệu lực 15/11 (SK-047, app xáo).
 - `single_choice` bốn lựa chọn: bài 9 q4, bài 10 w1; các câu khác ba lựa chọn.
 - `multi_choice` (mười bốn câu q3): **một** đáp án đúng ở bài 14; **hai** ở bài 1, 2, 4, 5, 9, 12, 13 (bảy câu, đúng một nửa); **ba** ở bài 3, 6, 7, 8, 10, 11 (sáu câu). Không số nào quá một nửa (`multi_choice_correct_spread`).
-- `order_sequence` (`version` 2): bài 4 q5 (ba thẻ), bài 7 q4 (bốn thẻ), bài 12 q4 (bốn thẻ), bài 14 q5 (bốn thẻ).
+- `order_sequence` (`version` 2): bài 4 q5 (ba thẻ), bài 7 q4 (bốn thẻ), bài 12 q4 (bốn thẻ). Bài 14 q5 đã đổi sang `fill_blank_bank` (06/12).
 - Câu Từ mới (`fill_blank_bank` q2): bài 1 `material` (giữ), bài 4 `pressure`, bài 7 `sediment` (giữ), bài 9 `alluvial soil` (giữ), bài 10 `tunnel`, bài 12 `bedrock`, bài 13 `ocean floor`, bài 14 `solid`.
 
 #### Bộ thẻ `set: rocks` (mười bốn thẻ hiện trong app)
@@ -674,7 +674,7 @@ Mỗi bài theo đúng khung dưới đây: Khởi động hai tới ba câu; H�
 - Học: "Scratch test" · "Thử cào" (móng tay, cán thìa inox, có người lớn ở bên); "Soft rocks" · "Đá mềm" (đá phấn, thạch cao); "Hard rocks" · "Đá cứng" (đá hoa cương, đá ba-dan); "Properties" · "Tính chất" (cứng hay mềm, màu, nặng hay nhẹ: nhìn, sờ hoặc đo được).
 - Từ vựng: core `hardness`, `scratch`, `property`; extra `chalk`, `marble`.
 - q6: `all_rocks_are_hard`, Na chưa đúng.
-- Chơi: "Find three rocks: soft, medium and hard" · "Tìm ba hòn đá: mềm, vừa và cứng". Bắt buộc: "Fingernail scratches it" · "Móng tay cào xước được" (`chalk`, `tray_gypsum`), "Spoon scratches it" · "Thìa cào xước được" (`marble`, `tray_limestone`), "Too hard to scratch" · "Cào không xước" (dùng lại `granite` bài 2, `tray_dark_rock` của *Núi lửa*). `limit` "Not rocks" · "Không phải đá": bánh xà phòng, cây nến, cục tẩy (mềm, cào được, nhưng không phải đá). Kệ ảnh chụp.
+- Chơi: "Find three rocks: soft, medium and hard" · "Tìm ba hòn đá: mềm, vừa và cứng". Bắt buộc: "Fingernail scratches it" · "Móng tay cào xước được" (`chalk`, `tray_gypsum`), "Spoon scratches it" · "Thìa cào xước được" (`marble`, `q3_limestone`), "Too hard to scratch" · "Cào không xước" (dùng lại `granite` bài 2, `tray_dark_rock` của *Núi lửa*). `limit` "Not rocks" · "Không phải đá": bánh xà phòng, cây nến, cục tẩy (mềm, cào được, nhưng không phải đá). Kệ ảnh chụp.
 - Thẻ: `chalk_card` "Chalk cliffs" · "Vách đá phấn".
 - Quiz gợi ý: q4 dự đoán hòn đá nào bị móng tay cào xước; q5 đọc kết quả thử cào của Mai (hình). Không hỏi thang Mohs, không hỏi "nặng hay cứng" (bài 4).
 - Lệch Oak: Oak thử cào bằng đinh; app dùng móng tay và cán thìa inox, không dùng đinh, dao (mục An toàn). Ví dụ quiz của Oak (giá tiền, đá xà phòng, mặt bàn bếp) không dùng; mặt bàn bếp đá hoa cương để bài 6.
@@ -1173,7 +1173,7 @@ Mỗi hình chỉ tìm hay vẽ một lần, ở bài phụ trách. **Bài phụ
 | 3 · `chalk` (từ vựng) | mẫu đá phấn trắng | `[ảnh]` | 3 (q6); 4 (w1); 6 (q6, nếu cần) |
 | 3 · `marble` (từ vựng) | mẫu đá cẩm thạch trắng vân xám | `[ảnh]` | 6 (w1) |
 | 3 · `tray_gypsum` | mẫu thạch cao | `[ảnh]` | 4 (món Chơi); 5 (w1) |
-| 3 · `tray_limestone` | mẫu đá vôi | `[ảnh]` | 6 (từ `limestone`); 7 (w1) |
+| 3 · `q3_limestone` | mẫu đá vôi | `[ảnh]` | 6 (từ `limestone`); 7 (w1) |
 | 3 · `explore_scratch` | bàn tay trẻ cào móng lên đá phấn | `[hình vẽ]` | 4 (ô "Check your test") |
 | 4 · `diamond` (từ vựng) | kim cương thô | `[ảnh]` | 5 (w1) |
 | 4 · `quartz` (từ vựng) | tinh thể thạch anh trắng | `[ảnh]` | 5 (w1) |

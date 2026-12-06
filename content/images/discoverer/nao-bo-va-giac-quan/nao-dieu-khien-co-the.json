@@ -20,7 +20,7 @@
       "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người."
     },
     "w1.w1_nose": {
-      "same_as": "tray.tray_nose",
+      "same_as": "q2.q2_nose",
       "lesson": "ho-hap/duong-di-cua-khong-khi"
     },
     "w1.w1_ear": {
@@ -50,7 +50,7 @@
       "lesson": "khung-long/khung-long-la-gi"
     },
     "w3.w3_frog": {
-      "same_as": "tray.tray_frog",
+      "same_as": "q3.q3_frog",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "w3.w3_sparrow": {
@@ -209,11 +209,11 @@
       "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người."
     },
     "q2.q2_heart": {
-      "same_as": "tray.tray_heart",
-      "lesson": "ho-hap/duong-di-cua-khong-khi"
+      "same_as": "vocab.heart",
+      "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "q2.q2_stomach": {
-      "same_as": "tray.tray_stomach",
+      "same_as": "vocab.stomach",
       "lesson": "ho-hap/duong-di-cua-khong-khi"
     },
     "q3": {
@@ -239,11 +239,11 @@
       "same_as": "q2.q2_brain"
     },
     "q4.q4_heart": {
-      "same_as": "tray.tray_heart",
-      "lesson": "ho-hap/duong-di-cua-khong-khi"
+      "same_as": "vocab.heart",
+      "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "q4.q4_stomach": {
-      "same_as": "tray.tray_stomach",
+      "same_as": "vocab.stomach",
       "lesson": "ho-hap/duong-di-cua-khong-khi"
     },
     "q5": {

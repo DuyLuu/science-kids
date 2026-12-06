@@ -448,7 +448,7 @@ explanation_wrong.vi: Ếch và gà là vật sống, nên chúng cần thở.
 correct: true
 label.en: frog
 label.vi: con ếch
-image.brief: Dùng lại hình `tray_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
+image.brief: Dùng lại hình `q3_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
 image.alt.en: A frog on a lotus leaf
 image.alt.vi: Con ếch trên lá sen
 
@@ -695,7 +695,7 @@ image.alt.vi: Cá voi thở ra trên mặt biển
   - Thưởng (một): cá voi thở trên mặt biển (NOAA).
   - Tổng: hai mươi tám ảnh.
 - **Hình tự vẽ (hai):** q1 bạn nhỏ ngủ trong màn (vẽ từ sau lưng); q5 Mai cạnh cửa kính lạnh (vẽ từ sau lưng, kính còn trong).
-- **Dùng lại từ chủ đề *Khủng long*:** `khung-long-la-gi/q1_fish` (ô Con vật, món cá chép), `khung-long-la-gi/w3_cat`, `khung-long-la-gi/w3_hen`, `trai-dat-rat-lau-ve-truoc/tray_frog`, `trai-dat-rat-lau-ve-truoc/t_rex`. SK-079: bài này thôi dùng `trai-dat-rat-lau-ve-truoc/w1_buffalo` (bỏ thẻ con trâu).
+- **Dùng lại từ chủ đề *Khủng long*:** `khung-long-la-gi/q1_fish` (ô Con vật, món cá chép), `khung-long-la-gi/w3_cat`, `khung-long-la-gi/w3_hen`, `trai-dat-rat-lau-ve-truoc/q3_frog`, `trai-dat-rat-lau-ve-truoc/t_rex`. SK-079: bài này thôi dùng `trai-dat-rat-lau-ve-truoc/w1_buffalo` (bỏ thẻ con trâu).
 - **Dùng lại trong bài:** `w1_balloon` (thẻ bóng bay); `w1_stone`, `explore_in_out` (hai giỏ, SK-079); `q3_pinwheel` (câu q6); `explore_breath_out`, `explore_in_out` (từ `breathe`, `chest`); `q2_gills` (từ `gills`). Từ `oxygen` có ảnh riêng (bể cá có máy sục khí) từ rà chữ 10/11.
 - **Bài khác dùng lại hình của bài này:** câu `w1` (bài hai q4, bài ba w1), `explore_in_out` (bài hai w2, bài ba q2_breaths), từ `oxygen` (bài bốn q2_oxygen), `explore_breath_out` (bài hai q2), `tray_sparrow` (bài hai w1), `q3_pinwheel` (bài hai q5). Bảng Hình dùng chung ở `_topic.md`.
 - **Các lựa chọn trong một câu cùng khung, cùng kiểu:**

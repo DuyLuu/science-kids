@@ -292,7 +292,7 @@ feedback.vi: Em sờ thử. Nó nằm trên đầu em chứ?
 label.en: Heart
 label.vi: Trái tim
 group: tray_inside
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`.
 image.alt.en: A heart
 image.alt.vi: Trái tim
 feedback.en: Can you see it, or only feel it?
@@ -313,7 +313,7 @@ feedback.vi: Em soi gương xem. Em thấy nó chứ?
 label.en: Stomach
 label.vi: Dạ dày
 group: tray_inside
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 feedback.en: Look at your tummy. Can you see it?
@@ -368,7 +368,7 @@ feedback.en: Your stomach holds the food you eat.
 feedback.vi: Dạ dày chứa thức ăn em ăn vào.
 label.en: stomach
 label.vi: dạ dày
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 
@@ -389,7 +389,7 @@ version: 1
 dok: 1
 prompt.en: Your stomach is inside your tummy.
 prompt.vi: Dạ dày nằm bên trong bụng em.
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 answer: true
@@ -410,7 +410,7 @@ version: 1
 dok: 1
 prompt.en: You breathe with your heart.
 prompt.vi: Em thở bằng trái tim.
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`.
 image.alt.en: A heart
 image.alt.vi: Trái tim
 answer: false
@@ -447,7 +447,7 @@ explanation_wrong.vi: Thứ tự là quả chuối, miệng, rồi dạ dày.
 #### item q4_stomach
 label.en: stomach
 label.vi: dạ dày
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 
@@ -545,7 +545,7 @@ term.en: heart
 term.vi: trái tim
 example.en: Your heart beats all day and night.
 example.vi: Tim em đập suốt ngày đêm.
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`.
 image.alt.en: A heart
 image.alt.vi: Trái tim
 
@@ -605,7 +605,7 @@ tag.en: Pumps blood all day
 tag.vi: Bơm máu suốt ngày đêm
 fact.en: Make a fist. Your heart is that big.
 fact.vi: Em nắm bàn tay lại. Tim em to cỡ chừng ấy.
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`.
 image.alt.en: A heart
 image.alt.vi: Trái tim
 > [CẦN KIỂM] Tim của mỗi người to cỡ nắm tay của chính người đó.

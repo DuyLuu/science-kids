@@ -261,7 +261,7 @@ feedback.vi: Em nhìn mặt ruộng quanh nó nhé.
 label.en: Fern
 label.vi: Cây dương xỉ
 group: tray_land
-image.brief: Dùng lại hình `tray_fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
+image.brief: Dùng lại hình `fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
 image.alt.en: A fern
 image.alt.vi: Cây dương xỉ
 feedback.en: Where did you see ferns today?
@@ -323,7 +323,7 @@ feedback.en: A fern grows in damp shade.
 feedback.vi: Dương xỉ mọc ở chỗ râm, ẩm.
 label.en: fern
 label.vi: dương xỉ
-image.brief: Dùng lại hình `tray_fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
+image.brief: Dùng lại hình `fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
 image.alt.en: A fern
 image.alt.vi: Cây dương xỉ
 > Hoa sen bé đã gặp nhiều lần; xương rồng, dương xỉ bé vừa gặp ở Học và kệ Chơi hôm nay, nên đáp án không là "hình quen duy nhất" theo cách gây lối tắt: cả ba bé đều đã thấy hôm nay.
@@ -467,7 +467,7 @@ image.alt.vi: Cây xương rồng trên cát
 correct: true
 label.en: fern
 label.vi: dương xỉ
-image.brief: Dùng lại hình `tray_fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
+image.brief: Dùng lại hình `fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
 image.alt.en: A fern
 image.alt.vi: Cây dương xỉ
 

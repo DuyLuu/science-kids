@@ -219,131 +219,81 @@ term_keys: exercise, muscle, blood, breath
 
 ## Chơi
 
-> Bé chọn ba trò chơi làm mình thở nhanh: một trò nhảy, một trò đá, một trò chạy. Đạt khi đủ ba nhóm và không chọn trò nào phải ngồi yên. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay ô Nhanh hơn và ô Cơ bắp: trò nào làm cơ bắp hoạt động mạnh thì làm em thở nhanh. Ba món bẫy là việc ngồi yên một chỗ, đều là việc vui bé hay làm, nên không có món nào "xấu". Câu cá có sức hút vì là việc ngoài trời.
-> Mọi món là ảnh đồ vật của trò chơi, không có người, nên không có mặt trẻ em. Nhãn món là tên trò chơi.
+> SK-117 lô 4 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `da928152-…` thôi dùng) đổi sang `arrange_board` `axis` (`spectrum`), bốn ô, một ô mốc: đọc truyện (đặt sẵn, thở chậm) → đi bộ → nhảy dây → chạy thi (thở nhanh). Bậc 2 (ô mốc, bốn ô). Hai đầu trục có nhãn chữ, **không số đo** (không đếm nhịp thở).
+> Trò chơi dùng ngay ý chính một và ba: việc càng làm cơ bắp hoạt động mạnh, em càng thở nhanh. Mọi thẻ là hình đồ vật tự vẽ, không có người (Quy ước hình).
+> **Lệch Bảng rà:** Bảng rà ghi "ngồi yên → đi bộ → chạy" (ba thẻ). Dùng bốn thẻ, thêm "nhảy dây" ở giữa đi bộ và chạy thi, vì ảnh sợi dây nhảy có sẵn (khỏi vẽ mới và giữ khoá `tray_rope` cho mọi bài đang trỏ tới). Một thẻ hình mới: `arrange_walk` (đôi dép). **Chỗ chưa chắc:** nhảy dây và chạy thi cùng là vận động mạnh; trẻ có thể đảo hai thẻ này. `feedback` của hai thẻ hỏi "việc nào làm cơ bắp hoạt động mạnh hơn", không nói đáp án. Nếu tester thấy hai thẻ này gây tranh cãi, rút còn ba thẻ (đọc truyện, đi bộ, chạy thi).
+> Bỏ khay cũ: nhảy lò cò, đá cầu, đá bóng, tô màu, câu cá, chạy tiếp sức; không còn `limit`. **Ảnh gốc chuyển chỗ:** `tray_hopscotch` → lựa chọn `q2_jumps`; `tray_crayons` → lựa chọn của câu q1 (xem bên dưới). `tray_ball` (bóng đá) **mất chỗ gốc** (xem ghi chú dev). Giữ khoá `tray_rope`, `tray_book`, `tray_track` cho ba thẻ vì ảnh gốc nằm ở thẻ đó. `tray_shuttlecock`, `tray_fishing`, `tray_baton` không bài nào khác trỏ tới, thôi dùng.
+> Bốn thẻ hình vẽ, cắt vuông 1:1.
 
-### tray
-id: da928152-cf23-4d75-8d21-a5d305f96ee7
-type: build_tray
+### arrange
+id: f9ea57ea-312d-44a0-b9a3-656fd92a5a68
+type: arrange_board
 version: 1
-prompt.en: Pick three games that make you breathe fast
-prompt.vi: Chọn ba trò chơi làm em thở nhanh
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a jumping, a kicking and a running game.
-messages.start.vi: Em chọn một trò nhảy, một trò đá và một trò chạy nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! All three make your muscles work hard.
-messages.balanced.vi: Tuyệt! Cả ba trò đều làm cơ bắp hoạt động mạnh.
-messages.has_limited.en: You sit still for that one. Breathing stays slow.
-messages.has_limited.vi: Trò này em ngồi yên một chỗ. Hơi thở vẫn chậm.
-> Lời nhắn `has_limited` nói lý do, đúng cho cả ba món bẫy. Lời nhắn khi đạt nối với ý chính ba (cơ bắp).
-messages.missing.tray_jump.en: You still need a jumping game.
-messages.missing.tray_jump.vi: Em còn thiếu một trò nhảy.
-messages.missing.tray_kick.en: You still need a kicking game.
-messages.missing.tray_kick.vi: Em còn thiếu một trò đá.
-messages.missing.tray_run.en: You still need a running game.
-messages.missing.tray_run.vi: Em còn thiếu một trò chạy.
+layout: axis
+prompt.en: Order the games from slow to fast breathing.
+prompt.vi: Em xếp các hoạt động từ thở chậm tới thở nhanh.
+fixed: arrange_s1
+axis.low.en: Slow breathing
+axis.low.vi: Thở chậm
+axis.high.en: Fast breathing
+axis.high.vi: Thở nhanh
+messages.start.en: Reading is set. Which comes next?
+messages.start.vi: Đọc truyện đã đặt sẵn. Hoạt động nào tiếp theo?
+messages.done.en: Great! The harder you move, the faster you breathe.
+messages.done.vi: Tuyệt! Em vận động càng mạnh, càng thở nhanh.
+> `prompt` tám từ; `start` ba và bốn từ; `done` hai câu, một và tám từ (EN năm mươi hai ký tự). Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, hai nhãn đầu trục, bốn nhãn thẻ, ba `feedback`).
 
-#### group tray_jump
-label.en: Jumping
-label.vi: Trò nhảy
-color: vang_hoe
-role: required
+#### slot arrange_s1
+answer: tray_book
 
-#### group tray_kick
-label.en: Kicking
-label.vi: Trò đá
-color: gi_dong
-role: required
+#### slot arrange_s2
+answer: arrange_walk
 
-#### group tray_run
-label.en: Running
-label.vi: Trò chạy
-color: cham
-role: required
+#### slot arrange_s3
+answer: tray_rope
 
-#### group tray_still
-label.en: Not moving much
-label.vi: Không vận động nhiều
-color: do_son
-role: limit
-> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại. Dòng điều kiện sẽ là "Cần đủ Trò nhảy, Trò đá, Trò chạy · Không vận động nhiều".
+#### slot arrange_s4
+answer: tray_track
 
-#### item tray_rope
+#### card tray_book
+label.en: Reading
+label.vi: Đọc truyện
+feedback.en: Does your body move much here?
+feedback.vi: Ở đây cơ thể có vận động nhiều không?
+image.brief: [hình vẽ] Một quyển truyện mở úp trên mặt bàn gỗ, bìa trơn một màu; không đọc được chữ nào (không thấy trang chữ, bìa không có tên sách), không có người. Câu q1 dùng lại ảnh này. Từ khoá tìm ảnh (EN): open book face down wooden table
+image.alt.en: A book on a table
+image.alt.vi: Quyển truyện trên bàn
+> Thẻ mốc, đặt sẵn ở ô một (`fixed`).
+
+#### card arrange_walk
+label.en: Walking
+label.vi: Đi bộ
+feedback.en: Do your muscles work harder than at rest?
+feedback.vi: Cơ bắp có làm việc nhiều hơn lúc nghỉ không?
+image.brief: [hình vẽ] Đôi dép quai hậu đặt cạnh nhau trên lối đi lát gạch, vẽ từ trên xuống, cùng nét với các hình đồ vật khác của bài (cuốn truyện, dây nhảy, đường chạy); không có người, không có chân, không có chữ, không có nhãn hiệu. Hình mới duy nhất của trò chơi. Từ khoá tìm ảnh (EN): pair of sandals on brick path top view
+image.alt.en: A pair of sandals
+image.alt.vi: Đôi dép
+> Hình tự vẽ (designer), không có ảnh miễn phí hợp lệ vừa là đồ vật vừa gợi "đi bộ" mà không có người.
+
+#### card tray_rope
 label.en: Skipping
 label.vi: Nhảy dây
-group: tray_jump
+feedback.en: Which one makes your muscles work harder?
+feedback.vi: Việc nào làm cơ bắp hoạt động mạnh hơn?
 image.brief: [hình vẽ] Một sợi dây nhảy có hai tay cầm bằng gỗ, cuộn trên sân xi măng, vẽ từ trên xuống; không có người, không có chữ, không có nhãn hiệu. Câu q1, thẻ q2_jumps, câu w1 và món Chơi bài bốn dùng lại ảnh này. Từ khoá tìm ảnh (EN): skipping rope wooden handles ground
 image.alt.en: A skipping rope
 image.alt.vi: Sợi dây nhảy
 
-#### item tray_book
-label.en: Reading
-label.vi: Đọc truyện
-group: tray_still
-image.brief: [hình vẽ] Một quyển truyện mở úp trên mặt bàn gỗ, bìa trơn một màu; không đọc được chữ nào (không thấy trang chữ, bìa không có tên sách), không có người. Câu q1 dùng lại ảnh này. Từ khoá tìm ảnh (EN): open book face down wooden table
-image.alt.en: A book on a table
-image.alt.vi: Quyển truyện trên bàn
-
-#### item tray_shuttlecock
-label.en: Kicking a shuttlecock
-label.vi: Đá cầu
-group: tray_kick
-image.brief: [hình vẽ] Một quả cầu đá (lông vũ cắm trên đế cao su tròn) nằm trên sân gạch, vẽ gần; không có người, không có chữ. Ưu tiên quả cầu kiểu Việt Nam. Từ khoá tìm ảnh (EN): jianzi shuttlecock kick feathers
-image.alt.en: A shuttlecock for kicking
-image.alt.vi: Quả cầu để đá
-
-#### item tray_crayons
-label.en: Colouring
-label.vi: Tô màu
-group: tray_still
-image.brief: [hình vẽ] Một hộp bút sáp màu mở nắp cạnh tờ giấy vẽ trắng, trên giấy có vài nét màu nguệch ngoạc, vẽ từ trên xuống; không có chữ, không có nhãn hiệu trên bút, không có tay người. Từ khoá tìm ảnh (EN): crayons drawing paper table top view
-image.alt.en: Crayons and paper
-image.alt.vi: Bút sáp màu và tờ giấy vẽ
-
-#### item tray_hopscotch
-label.en: Hopscotch
-label.vi: Nhảy lò cò
-group: tray_jump
-image.brief: [hình vẽ] Các ô nhảy lò cò vẽ bằng phấn trên sân xi măng, nhìn chéo từ trên xuống; không có chữ số trong ô, không có người, không có chữ. Từ khoá tìm ảnh (EN): hopscotch chalk pavement
-image.alt.en: A hopscotch drawn on the ground
-image.alt.vi: Ô nhảy lò cò vẽ trên sân
-> Theo hình designer làm (SK-036, designer 10/11): cả chín món của kệ Chơi là hình tự vẽ, nên ô lò cò vẽ không có số; không cần thay bằng "Nhảy bao bố".
-
-#### item tray_ball
-label.en: Football
-label.vi: Đá bóng
-group: tray_kick
-image.brief: [hình vẽ] Một quả bóng đá nằm trên sân cỏ, vẽ gần ngang mặt cỏ; không có logo, không có chữ trên bóng, không có người. Món Chơi và từ healthy ở bài bốn dùng lại ảnh này. Từ khoá tìm ảnh (EN): football on grass close up
-image.alt.en: A football on the grass
-image.alt.vi: Quả bóng trên sân cỏ
-
-#### item tray_fishing
-label.en: Fishing
-label.vi: Câu cá
-group: tray_still
-image.brief: [hình vẽ] Một chiếc cần câu tre gác trên bờ ao làng, dây câu thả xuống mặt nước phẳng, chiếc ghế nhựa nhỏ để trống bên cạnh; không có người, không có chữ. Từ khoá tìm ảnh (EN): fishing rod pond bank
-image.alt.en: A fishing rod by a pond
-image.alt.vi: Cần câu bên bờ ao
-
-#### item tray_track
+#### card tray_track
 label.en: Running race
 label.vi: Chạy thi
-group: tray_run
+feedback.en: Which one makes you breathe the fastest?
+feedback.vi: Việc nào làm em thở nhanh nhất?
 image.brief: [hình vẽ] Đường chạy điền kinh vắng, nhìn dọc theo các làn, vạch trắng rõ; không có số làn, không có người, không có chữ, không có biển quảng cáo. Câu q5 dùng lại ảnh này. Từ khoá tìm ảnh (EN): empty running track lanes
 image.alt.en: An empty running track
 image.alt.vi: Đường chạy vắng
 
-#### item tray_baton
-label.en: Relay race
-label.vi: Chạy tiếp sức
-group: tray_run
-image.brief: [hình vẽ] Một chiếc gậy chạy tiếp sức đặt trên vạch xuất phát của đường chạy, vẽ gần; không có người, không có chữ, không có số. Từ khoá tìm ảnh (EN): relay baton on running track
-image.alt.en: A relay baton on a track
-image.alt.vi: Gậy chạy tiếp sức trên đường chạy
+> Bốn thẻ hình vẽ, cắt vuông 1:1; nền khác nhau (bàn gỗ, lối gạch, sân xi măng, đường chạy) nhưng cùng nét.
 
 ## Quiz
 
@@ -423,10 +373,10 @@ label.en: jumps
 label.vi: lần nhảy
 feedback.en: This count happens before any skipping starts.
 feedback.vi: Lúc này em chưa bắt đầu nhảy dây.
-image.brief: Dùng lại hình `tray_hopscotch`. Từ khoá tìm ảnh (EN): hopscotch chalk pavement
+image.brief: [hình vẽ] Các ô nhảy lò cò vẽ bằng phấn trên sân xi măng, nhìn chéo từ trên xuống; không có chữ số trong ô, không có người, không có chữ. Từ khoá tìm ảnh (EN): hopscotch chalk pavement
 image.alt.en: A hopscotch drawn on the ground
 image.alt.vi: Ô nhảy lò cò vẽ trên sân
-> SK-047 (16/11, nháp AI, quét cùng loại): thẻ sai này trước dùng hình `tray_rope` (sợi dây nhảy), mà hình đó là đáp án đúng `q1_skipping` của câu q1, nên một hình vừa đúng vừa sai trong bài. Nay dùng hình ô lò cò của kệ Chơi (cũng là hình vẽ, cũng là một kiểu nhảy, chưa là lựa chọn ở câu nào). Nhãn, `feedback` giữ nguyên, không cần sinh lại giọng. `version` 2. Designer: trỏ key `q2.q2_jumps` sang ảnh `tray_hopscotch`.
+> SK-047 (16/11, nháp AI, quét cùng loại): thẻ sai này trước dùng hình `tray_rope` (sợi dây nhảy), mà hình đó là đáp án đúng `q1_skipping` của câu q1, nên một hình vừa đúng vừa sai trong bài. Nay dùng hình ô lò cò (cũng là hình vẽ, cũng là một kiểu nhảy). Nhãn, `feedback` giữ nguyên, không cần sinh lại giọng. `version` 2. Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_hopscotch` của khay cũ; designer đổi khoá file chọn ảnh sang `q2.q2_jumps`.
 
 #### bank q2_steps
 label.en: steps
@@ -490,10 +440,10 @@ feedback.en: When you colour, you sit and your legs rest.
 feedback.vi: Tô màu thì em ngồi, chân được nghỉ.
 label.en: colouring
 label.vi: tô màu
-image.brief: Dùng lại hình `tray_crayons`. Từ khoá tìm ảnh (EN): crayons drawing paper table top view
+image.brief: [hình vẽ] Một hộp bút sáp màu mở nắp cạnh tờ giấy vẽ trắng, trên giấy có vài nét màu nguệch ngoạc, vẽ từ trên xuống; không có chữ, không có nhãn hiệu trên bút, không có tay người. Từ khoá tìm ảnh (EN): crayons drawing paper table top view
 image.alt.en: Crayons and paper
 image.alt.vi: Bút sáp màu và tờ giấy vẽ
-> SK-047 (15/11, nháp AI): thay `q3_bike` (đạp xe, đúng). Hình kệ Chơi, cùng nét vẽ đồ vật với ba lựa chọn kia; không cần hình mới.
+> SK-047 (15/11, nháp AI): thay `q3_bike` (đạp xe, đúng). Cùng nét vẽ đồ vật với ba lựa chọn kia. Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_crayons` của khay cũ; designer đổi khoá file chọn ảnh sang `q3.q3_crayons`.
 
 #### option q3_chess
 correct: false
@@ -659,9 +609,10 @@ term.en: heart
 term.vi: tim
 example.en: Your heart beats faster when you run.
 example.vi: Tim em đập nhanh hơn khi em chạy.
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: [hình vẽ] Trái tim người vẽ riêng (hình dạng thật, không phải biểu tượng hình trái tim), màu đỏ son dịu, vài mạch máu ngắn ở trên; không có máu chảy, không có chữ; nền kem trơn, cùng nét với hình dạ dày và phổi của bài *Đường đi của không khí*.
 image.alt.en: A heart
 image.alt.vi: Trái tim
+> Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_heart` của khay cũ ở bài *Đường đi của không khí*; *Não bộ và giác quan* cũng dùng chung (con trỏ ở đó đã đổi thành `tho-khi-chay-nhay/heart`, 06/12).
 
 ### breath
 id: c01ff292-8346-455e-a2be-ac12b300b51f
@@ -703,22 +654,22 @@ image.alt.vi: Hai lá phổi
   - Quiz (bảy): sân trường vắng (q1); gối và chăn trên chiếu (q1); dấu chân trần trên cát ướt (q2); võng trống, cầu thang, xe đạp, bàn cờ vua (q3).
 - **Hình tự vẽ (năm):** biểu đồ cột của câu q4 (bản câu hỏi và ba bản đánh dấu một cột, cùng một hình gốc, cột không đánh dấu thành xám nhạt); sơ đồ mạch máu (từ `blood`, cùng nét sơ đồ đường thở bài hai).
   - Rà chữ tester 10/11 (N3): biểu đồ vẽ lại. Ba cột **cùng một màu** xanh chàm (trước là đỏ, xanh, vàng); cột bên trái cao nhất, cột ở giữa thấp nhất, cột bên phải cao vừa (trước: cột giữa cao nhất). Ba bản lựa chọn đổi key thành `q4_left`, `q4_middle`, `q4_right` (trước `q4_yellow`, `q4_blue`, `q4_red`); mỗi bản cột được đánh dấu giữ màu chàm đậm, hai cột kia xám nhạt.
-- **Dùng lại:** từ bài một `w1` (câu w1), `explore_in_out` (thẻ q2_breaths); từ bài hai `explore_lungs`, `explore_nose`, `explore_windpipe` (w1), `tray_heart` (từ `heart`), `tray_lungs` (thẻ thưởng); từ chủ đề *Khủng long* `w1_buffalo` (câu w2), `q1` đồng hồ cát (ô Thử đếm, câu q2, từ `breath`).
-- **Bài bốn dùng lại hình của bài này:** `tray_rope`, `tray_ball` (kệ Chơi và từ vựng), `q3_chess`, `q3_hammock`, `q1` (câu w1).
+- **Dùng lại:** từ bài một `w1` (câu w1), `explore_in_out` (thẻ q2_breaths); từ bài hai `explore_lungs`, `explore_nose`, `explore_windpipe` (w1), `tray_lungs` (thẻ thưởng); hình tim là hình gốc của từ `heart` bài này (chuyển từ bài hai); từ chủ đề *Khủng long* `w1_buffalo` (câu w2), `q1` đồng hồ cát (ô Thử đếm, câu q2, từ `breath`).
+- **Bài bốn dùng lại hình của bài này:** `tray_rope`, `q3_chess`, `q3_hammock`, `q1` (câu w1). **Chưa có chỗ gốc:** `tray_ball` (bóng đá, bài bốn lưu kho `04-giu-phoi-khoe` còn trỏ tới, ba chỗ); bài lưu kho, không ảnh hưởng gói, nhưng `image_reuse_target_missing` có thể cảnh báo; đề xuất PM xoá con trỏ hoặc bỏ cả bài lưu kho.
 - **Các lựa chọn trong một câu cùng khung, cùng kiểu:**
   - q1: ba ảnh đồ vật chụp gần, nền thật.
   - q2: ba thẻ đều là ảnh chụp (dây nhảy, dấu chân, bàn tay trên ngực).
   - q3: bốn ảnh đồ vật hay chỗ, không có người, cùng kiểu chụp ngang hoặc chéo.
   - q4: ba bản của cùng một biểu đồ, chỉ khác cột được đánh dấu.
 - **Không có chữ, không có số:** số làn trên đường chạy, số trong ô lò cò, chữ trên quyển truyện, logo trên bóng, giày, xe đạp, bút sáp: cắt bỏ, xoá, hoặc chọn ảnh khác.
-- **Kệ Chơi:** chín món đều là hình vẽ đồ vật (designer 10/11), ba món bẫy cũng vậy, để kiểu hình không báo đúng sai.
-- **Màu:** Học: nhanh hơn `do_son`, nghỉ ngơi `cham`, cơ bắp `vang_hoe`, thử đếm `gi_dong`. Chơi: trò nhảy `vang_hoe`, trò đá `gi_dong`, trò chạy `cham`, nhóm "Không vận động nhiều" `do_son`. Biểu đồ q4 dùng một màu `cham`; nhãn lựa chọn theo vị trí cột (trái, giữa, phải), không theo màu.
+- **Chơi (lô 4):** bốn thẻ hình vẽ đồ vật (một hình mới `arrange_walk`), cùng nét, để kiểu hình không báo đúng sai.
+- **Màu:** Học: nhanh hơn `do_son`, nghỉ ngơi `cham`, cơ bắp `vang_hoe`, thử đếm `gi_dong`. Chơi: bốn thẻ trên trục, không có màu nhóm. Biểu đồ q4 dùng một màu `cham`; nhãn lựa chọn theo vị trí cột (trái, giữa, phải), không theo màu.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core: exercise, muscle, blood, breath; `breath` thêm 15/11, SK-047).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, chín món.
+  - Chơi (SK-117 lô 4): `arrange_board` (`id:` rỗng), `layout: axis`, bốn ô, `fixed: arrange_s1`, `axis.low` "Slow breathing", `axis.high` "Fast breathing", ba thẻ bé đặt, không `tick`, không số đo, `check_all`, bậc 2. Không còn nhóm, `limit`, `missing.*`. Cần clip EN và VI.
   - Khởi động: `single_choice` (w1, `recall_from.lesson: ho-hap/duong-di-cua-khong-khi`), `true_false` (w2, `recall_from.lesson: ho-hap/vi-sao-ta-phai-tho`, đáp án Sai). DOK một.
   - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, một đúng từ 15/11), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
@@ -728,12 +679,11 @@ image.alt.vi: Hai lá phổi
 - **Key đổi sau rà chữ (10/11):** câu q4 bỏ `q4_yellow`, `q4_blue`, `q4_red`, thêm `q4_left`, `q4_middle`, `q4_right`. Bài chưa phát hành nên đổi key được; file chọn ảnh và clip của ba key cũ bỏ.
 - **Màn Chơi, ví dụ để kiểm:**
   - mở màn → `start`;
-  - Nhảy dây, Đá cầu, Chạy thi → `balanced`;
-  - Câu cá → `has_limited`;
-  - Nhảy dây, Nhảy lò cò, Đá bóng (thiếu trò chạy) → `missing.tray_run`;
-  - rồi chạm Chạy tiếp sức → `full`; bỏ Nhảy lò cò, đặt Chạy tiếp sức → `balanced`.
-- **Nhãn món dài:** "Kicking a shuttlecock" (EN ba từ), "Không vận động nhiều" (chip `limit`). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
+  - xếp Đi bộ, Nhảy dây, Chạy thi sau Đọc truyện → `done`;
+  - đặt Chạy thi ở ô hai, rồi Kiểm tra → thẻ về kho, in `feedback` "Which one makes you breathe the fastest?";
+  - ô một (Đọc truyện) không kéo ra được.
+- **Màn Chơi cũ (kệ, `limit`):** đã rút ở SK-117 lô 4.
 - **Số từ EN trên một màn:** Học khoảng hai mươi chín (mục tiêu 10, hướng dẫn 3, bốn nhãn 4, câu dài nhất 9, ô Từ mới 5); ví dụ bốn của ô Nghỉ ngơi là một câu chín từ, không tính vào số này như các món ví dụ khác. Nhiều chữ nhất ở Quiz là q4 (khoảng hai mươi lăm: câu hỏi 12, ba nhãn 6, giải thích đúng 11) và q6 (khoảng hai mươi tám).
-- **Từ EN có thể ngoài Starters/Movers:** từ mới exercise, muscle, blood; breath, heart, shuttlecock, hopscotch, relay, baton (chỉ ở `alt`), hammock, chess, stairs, deeper, slows, compare, grown-up, bar.
+- **Từ EN có thể ngoài Starters/Movers:** từ mới exercise, muscle, blood; breath, heart, hopscotch, sandals (chỉ ở `alt`), hammock, chess, stairs, deeper, slows, compare, grown-up, bar.
 - **Giọng đọc:** EN nghe thử "shuttlecock", "hopscotch", "20,000". VI "ô-xi" hai âm tiết. Không có ký hiệu, không có dấu "—" trong chuỗi VI.
 - **Asset:** không có audio, `asset` trong markdown.

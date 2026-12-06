@@ -13,7 +13,7 @@ ai_draft: true
 ## Tiêu đề
 en: Down to Earth's core
 vi: Xuống tới lõi Trái Đất
-> Khớp từng chữ SK-062 bảng 1c, bài 14. Bài `extension` cuối chuỗi ba bài cấu tạo Trái Đất, thay chỗ bài lưu kho `15-nha-dia-chat-lam-gi.md`. Bài cuối chủ đề nên `stage: review`: Khởi động ôn trộn (bài mười ba, bài mười hai, *Bên trong Trái Đất*), câu q5 xếp lại cả bốn lớp.
+> Khớp từng chữ SK-062 bảng 1c, bài 14. Bài `extension` cuối chuỗi ba bài cấu tạo Trái Đất, thay chỗ bài lưu kho `15-nha-dia-chat-lam-gi.md`. Bài cuối chủ đề nên `stage: review`: Khởi động ôn trộn (bài mười ba, bài mười hai, *Bên trong Trái Đất*), câu q5 nhớ lại lớp manti là đá nóng (điền từ, ảnh vật liệu).
 > **Tên gọi:** tên bài dùng "lõi Trái Đất" (danh mục SK-062). *Bên trong Trái Đất* và sách Địa lí lớp sáu dùng "nhân Trái Đất" [CẦN KIỂM tên theo sách]. Bài này nối hai chữ ở Mục tiêu và ô Học đầu tiên ("lõi Trái Đất, tức nhân Trái Đất"), rồi dùng "nhân ngoài", "nhân trong" trong cả bài, cho khớp bài bé đã học. Đề xuất PM ở mục Còn mở của `_topic.md`.
 
 ## Mục tiêu
@@ -22,7 +22,7 @@ vi: Em mô tả được lõi Trái Đất và vì sao ta biết về nó.
 > Sửa 22/11 (cảnh báo `age_words_en`): Mục tiêu EN rút còn chín từ; câu VI giữ. Chạy lại `tts` cho chuỗi EN.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-063 bảng A, ngày 22/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` sau bài mười hai, mười ba (câu w2, w3 trỏ hai bài đó).
 > **Không dạy lại tên ba lớp, không dùng `inside_is_lava`** (khuyến nghị 5). Câu w1 gọi lại lớp manti của *Bên trong Trái Đất* ("đá rất nóng, phần lớn vẫn rắn"), không dạy lại. Ý mới: nhân có hai phần (lỏng ngoài, rắn trong), nhân là kim loại, nhân trong nóng gần bằng bề mặt Mặt Trời, và vì sao nhà khoa học biết (sóng động đất). *Bên trong Trái Đất* để dành ý "nhân trong, nhân ngoài" cho nhóm lớn hơn; Duy chốt 20/11 đưa ý này vào đây ở mức biết.
-> Misconception mới `cannot_know_core` (`_topic.md`), gắn câu q6 (Na chưa đúng). Bài sửa ở ý chính ba, ô Sóng động đất, nhóm "Manh mối ta dùng" của kệ Chơi và câu q3.
+> Misconception mới `cannot_know_core` (`_topic.md`), gắn câu q6 (Na chưa đúng). Bài sửa ở ý chính ba, ô Sóng động đất và câu q3 (Chơi mới không còn nhóm "Manh mối").
 
 ## Ý chính
 1.en: The outer core is hot liquid metal.
@@ -123,7 +123,7 @@ recall_from.kind: lesson
 recall_from.lesson: da-va-dat/duoi-lop-dat-la-gi
 prompt.en: What is the solid rock under all the soil?
 prompt.vi: Khối đá rắn dưới tất cả các lớp đất là gì?
-image.brief: Dùng lại hình `tray_soil_pit` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): soil pit profile field USDA
+image.brief: Dùng lại hình `q2` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): soil pit profile field USDA
 image.alt.en: A deep pit dug in a field
 image.alt.vi: Hố đào sâu giữa đồng
 hint.en: Remember digging down through the layers.
@@ -258,135 +258,92 @@ term_keys: outer_core, inner_core, liquid, solid
 
 ## Chơi
 
-> "Tìm hai phần của nhân và một manh mối". Bé chọn một thứ giống nhân ngoài (kim loại lỏng, rất nóng), một thứ giống nhân trong (kim loại rắn), một manh mối nhà khoa học dùng (sóng động đất ghi trên máy). Trò chơi dùng ngay ba ý chính.
-> - Ba món bẫy, mỗi món giống một nhóm ở một điểm: cốc nước (lỏng, nhưng không phải kim loại, không nóng), hòn đá hoa cương (rắn, nhưng là đá), nước đá (rắn, nhưng lạnh). Lời nhắn `has_limited` nói nhân là kim loại rất nóng.
-> - Cả kệ là ảnh chụp. Ảnh sắt nóng chảy, thanh sắt nung đỏ: không có người nhận ra mặt, không logo xưởng.
+> SK-117 lô 5 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `1aa794e9-…` thôi dùng) đổi sang ráp hình lớn `arrange_board`, `layout: stack` **năm tầng, có nền, không nhãn tầng**, bài cuối (capstone, bậc 4, `layer`). Năm thẻ từ mặt đất tới tâm, lấy từ bài 12, 13, 14 và *Bên trong Trái Đất*: Đất → Vỏ Trái Đất → Lớp manti → Nhân ngoài → Nhân trong. Trò chơi dùng ngay ba ý chính của bài (nhân ngoài lỏng, nhân trong rắn) và nối chuỗi bài 12 → 14: từ đất mặt xuống tới tâm.
+> **Lệch Bảng rà:** Bảng rà viết "đất · vỏ · manti · nhân ngoài · nhân trong" và thẻ lấy từ bài 12–14; biên tập giữ đúng năm tầng đó, mỗi thẻ là ảnh **vật liệu** của lớp (như thẻ câu q5), nhãn thẻ là tên lớp bé đã học. Bỏ nhóm "manh mối" (sóng động đất, máy ghi): ý đó còn ở ô Sóng động đất, câu q3 và q6 (`cannot_know_core`); hình lớn xếp lớp không có chỗ cho một thẻ "manh mối".
+> Bỏ khay cũ: cốc nước, đá hoa cương, nước đá (ba bẫy; bảng Discoverer không có bẫy), gầu kim loại nóng chảy (cùng ý với thẻ nhân ngoài), máy ghi động đất. **Giữ khoá** `tray_molten_iron` (nhân ngoài), `tray_iron_ball` (nhân trong): thẻ q2, q5, từ `liquid`, `solid` và *Hệ Mặt Trời* bài 6 đã trỏ vào. **Ảnh gốc chuyển chỗ:** `tray_quake_lines` → lựa chọn q3; `tray_hot_bar` → từ `metal`. Ảnh thôi dùng: `tray_seismograph`, `tray_crucible` (grep 06/12: không bài nào trỏ). Ba thẻ còn lại dùng lại ảnh có sẵn: Đất (`q1_topsoil` bài 12), Vỏ Trái Đất (`q1_bedrock` bài 12), Lớp manti (`q5_mantle`).
+> **Trùng Quiz (đã xử lý 06/12, lượt 10):** q5 cũ (`order_sequence`) xếp bốn lớp **cùng thứ tự và cùng ảnh** với Chơi. pm đồng ý đổi; q5 nay là `fill_blank_bank` hỏi lớp manti là đá nóng (vật liệu, không xếp thứ tự), DOK 2 giữ, `id:` giữ.
+> Năm thẻ ảnh chụp, bé đặt cả năm, **một nền giấy cắt mới 5:6** (năm dải đất đá phẳng). `stack` tối đa năm thẻ khi có nền. Nhãn EN dài nhất mười một ký tự ("Outer core", "Inner core"), VI mười một. `feedback` dài nhất chín từ, hỏi cách nghĩ, không nói tầng nào. [CẦN KIỂM] như ô Học: thứ tự lớp; nền không vẽ tỉ lệ thật.
 
-### tray
-id: 1aa794e9-edf0-4761-be11-21c869d5ccb7
-type: build_tray
+### arrange
+id: 125895cf-3957-4cf5-8e99-49f421c773f4
+type: arrange_board
 version: 1
-prompt.en: Find the two parts of the core and a clue
-prompt.vi: Tìm hai phần của nhân và một manh mối
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find something like each core part, and a clue.
-messages.start.vi: Em tìm thứ giống từng phần của nhân, và một manh mối nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Liquid outside, solid inside, and waves tell us.
-messages.balanced.vi: Tuyệt! Ngoài lỏng, trong rắn, và sóng cho ta biết điều đó.
-messages.has_limited.en: The core is very hot metal, not that.
-messages.has_limited.vi: Nhân là kim loại rất nóng, không phải thứ đó.
-messages.missing.tray_outer_group.en: You still need something like the outer core.
-messages.missing.tray_outer_group.vi: Em còn thiếu thứ giống nhân ngoài.
-messages.missing.tray_inner_group.en: You still need something like the inner core.
-messages.missing.tray_inner_group.vi: Em còn thiếu thứ giống nhân trong.
-messages.missing.tray_clue_group.en: You still need a clue we use.
-messages.missing.tray_clue_group.vi: Em còn thiếu một manh mối ta dùng.
+layout: stack
+prompt.en: Stack Earth's layers from the ground down.
+prompt.vi: Em xếp các lớp của Trái Đất từ mặt đất xuống.
+background_image.brief: [hình vẽ] Nền giấy cắt style E mới (SK-117 lô 5), khung 5:6, một mặt cắt đi từ mặt đất xuống tâm Trái Đất, **năm dải ngang cao bằng nhau**, màu chuyển dần từ nâu đất sẫm (trên cùng, kèm một đường cỏ xanh mảnh sát mép trên) qua nâu đá, đỏ cam sẫm, cam vàng, tới vàng nhạt (dưới cùng), cùng bảng màu hình gốc ô `explore_two_parts`. **Không** chi tiết nào trong dải (không rễ, không đá vụn, không dòng chảy, không ngọn lửa); không nói tỉ lệ thật. Không chữ, số, mũi tên, nét viền, người, bản đồ, châu lục, bờ biển.
+background_image.alt.en: Layers from the ground down to Earth's centre
+background_image.alt.vi: Các lớp từ mặt đất xuống tâm Trái Đất
+messages.start.en: Start at your garden and dig down.
+messages.start.vi: Em bắt đầu từ khu vườn và đào xuống.
+messages.done.en: Great! From soil to inner core, Earth has layers.
+messages.done.vi: Tuyệt! Từ lớp đất tới nhân trong, Trái Đất có nhiều lớp.
+> `prompt` bảy từ; `start` bảy từ; `done` hai câu, một và tám từ. Chữ mới, **cần clip** EN và VI (`prompt`, nền `alt`, `start`, `done`, nhãn "Soil" · "Đất" và năm `feedback`; nhãn "Crust", "Mantle", "Outer core", "Inner core" trùng chữ có sẵn ở bài: "Mantle", "Outer core", "Inner core" ở q5, "Crust" ở bài 12 và 13).
 
-#### group tray_outer_group
-label.en: Like the outer core
-label.vi: Giống nhân ngoài
-color: do_son
-role: required
+#### slot arrange_s1
+answer: arrange_soil
 
-#### group tray_inner_group
-label.en: Like the inner core
-label.vi: Giống nhân trong
-color: gi_dong
-role: required
+#### slot arrange_s2
+answer: arrange_crust
 
-#### group tray_clue_group
-label.en: A clue we use
-label.vi: Manh mối ta dùng
-color: cham
-role: required
+#### slot arrange_s3
+answer: arrange_mantle
 
-#### group tray_not_core
-label.en: Not like the core
-label.vi: Không giống nhân
-color: nau_dat
-role: limit
+#### slot arrange_s4
+answer: tray_molten_iron
 
-#### item tray_molten_iron
-label.en: Melted iron pouring
-label.vi: Sắt nóng chảy đang rót
-group: tray_outer_group
+#### slot arrange_s5
+answer: tray_iron_ball
+
+#### card arrange_soil
+label.en: Soil
+label.vi: Đất
+feedback.en: Dig down from the garden. What comes first?
+feedback.vi: Đào xuống từ khu vườn. Lớp nào đến trước?
+image.brief: Dùng lại hình `q1_topsoil` ở bài `da-va-dat/duoi-lop-dat-la-gi` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): topsoil dark soil close up
+image.alt.en: Dark, crumbly soil
+image.alt.vi: Đất sẫm màu, tơi xốp
+
+#### card arrange_crust
+label.en: Crust
+label.vi: Vỏ Trái Đất
+feedback.en: Solid rock under the soil. Which layer is it?
+feedback.vi: Đá rắn nằm dưới lớp đất. Đó là lớp nào?
+image.brief: Dùng lại hình `q1_bedrock` ở bài `da-va-dat/duoi-lop-dat-la-gi` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): bedrock surface close up solid rock
+image.alt.en: A dark grey surface of solid rock
+image.alt.vi: Mặt đá xám sẫm liền khối
+
+#### card arrange_mantle
+label.en: Mantle
+label.vi: Lớp manti
+feedback.en: Hot rock, mostly solid. Is it near the top?
+feedback.vi: Đá rất nóng, phần lớn còn rắn. Nó có gần mặt đất không?
+image.brief: Dùng lại hình `q5_mantle` (cắt vuông 1:1, mẫu đá xanh lục từ rất sâu). Từ khoá tìm ảnh (EN): peridotite mantle xenolith basalt
+image.alt.en: A green rock from deep down
+image.alt.vi: Hòn đá xanh lục từ rất sâu
+
+#### card tray_molten_iron
+label.en: Outer core
+label.vi: Nhân ngoài
+feedback.en: Liquid metal. Is it below the hot rock?
+feedback.vi: Kim loại lỏng. Nó nằm dưới lớp đá nóng không?
 image.brief: [ảnh] Dòng sắt nóng chảy màu cam vàng rực đang rót từ một cái gầu xuống khuôn trong xưởng đúc, chụp gần vừa; không có người nhận ra mặt (chỉ thấy găng tay hay không có người), không có logo, không có chữ. Thẻ câu q2, thẻ câu q5 và từ `liquid` dùng lại ảnh này. Từ khoá tìm ảnh (EN): molten iron pouring foundry
 image.alt.en: Glowing melted iron being poured
 image.alt.vi: Sắt nóng chảy rực sáng đang rót
 
-#### item tray_water_glass
-label.en: Glass of water
-label.vi: Cốc nước
-group: tray_not_core
-image.brief: Dùng lại hình `w1_water` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): glass of water wooden table
-image.alt.en: A glass of water
-image.alt.vi: Cốc nước
-
-#### item tray_iron_ball
-label.en: Solid iron ball
-label.vi: Quả cầu sắt đặc
-group: tray_inner_group
+#### card tray_iron_ball
+label.en: Inner core
+label.vi: Nhân trong
+feedback.en: Solid metal, squeezed very hard. Deep or shallow?
+feedback.vi: Kim loại rắn, bị ép rất chặt. Nằm sâu hay nông?
 image.brief: [ảnh] Một quả cầu sắt đặc màu xám bóng (như quả tạ cầu hay viên bi sắt lớn) đặt trên nền trơn, chụp gần; không có chữ khắc, không có nhãn, không có tay người. Thẻ câu q2, thẻ câu q5 và từ `solid` dùng lại ảnh này. Từ khoá tìm ảnh (EN): solid iron ball plain background
 image.alt.en: A heavy, solid iron ball
 image.alt.vi: Quả cầu sắt đặc, nặng
 > Ảnh thật (designer 22/11, SK-063): quả tạ sắt đặc đã gỉ nâu, không phải xám bóng như brief. Giữ ảnh, `alt` bỏ chữ "grey" (thẻ q2, q5, từ `solid` chép theo). Nhãn "Solid iron ball" · "Quả cầu sắt đặc" vẫn đúng; chữ bé nghe không đổi.
 
-#### item tray_seismograph
-label.en: Quake-recording machine
-label.vi: Máy ghi động đất
-group: tray_clue_group
-image.brief: [ảnh] Một máy ghi động đất kiểu trống quay, kim vẽ đường gợn sóng trên giấy, chụp gần vừa; ưu tiên ảnh USGS (phạm vi công cộng); không đọc được chữ, số hay logo trên máy (cắt hoặc làm mờ), không có người. Từ khoá tìm ảnh (EN): seismograph drum recording USGS
-image.alt.en: A machine drawing wavy lines on paper
-image.alt.vi: Máy vẽ đường gợn sóng trên giấy
-
-#### item tray_granite
-label.en: Granite
-label.vi: Đá hoa cương
-group: tray_not_core
-image.brief: Dùng lại hình `granite` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): granite rock sample
-image.alt.en: A grey rock
-image.alt.vi: Hòn đá màu xám
-
-#### item tray_crucible
-label.en: Melted metal in a pot
-label.vi: Kim loại chảy trong gầu đúc
-group: tray_outer_group
-image.brief: [ảnh] Kim loại nóng chảy sáng rực trong một cái nồi nung bằng đất chịu lửa, chụp từ trên xuống gần; không có người nhận ra mặt, không có logo, không có chữ. Từ khoá tìm ảnh (EN): molten metal crucible glowing
-image.alt.en: Glowing melted metal in a big foundry ladle
-image.alt.vi: Kim loại nóng chảy rực sáng trong gầu đúc
-> Ảnh thật (designer 22/11, SK-063): gầu đúc lớn chứa kim loại nóng chảy, không phải nồi nung (không có ảnh nồi nung hợp lệ). Giữ ảnh. Nhãn VI đổi "nồi nung" thành "gầu đúc"; nhãn EN "pot" vẫn hợp (gầu đúc là một cái nồi lớn có lót gạch chịu lửa), không đổi để khỏi thêm từ khó "ladle". `alt` sửa theo ảnh. Chạy lại `tts` cho `label.vi`.
-
-#### item tray_hot_bar
-label.en: Red-hot iron bar
-label.vi: Thanh sắt nung đỏ
-group: tray_inner_group
-image.brief: [ảnh] Một thanh sắt nung đỏ rực nằm trên đe, vẫn giữ hình thanh (rắn), chụp gần; không có người nhận ra mặt (chỉ thấy kìm hay không có tay), không có lửa lớn, không có chữ. Khác hình tự vẽ `q5_hot` của *Bên trong Trái Đất* (kệ này toàn ảnh chụp). Từ `metal` dùng lại ảnh này. Từ khoá tìm ảnh (EN): red hot iron bar anvil
-image.alt.en: A red-hot iron bar on an anvil
-image.alt.vi: Thanh sắt nung đỏ trên đe
-
-#### item tray_ice
-label.en: Ice cubes
-label.vi: Nước đá
-group: tray_not_core
-image.brief: Dùng lại hình `q1_ice` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): ice cubes glass
-image.alt.en: Ice in a glass
-image.alt.vi: Nước đá trong cốc
-
-#### item tray_quake_lines
-label.en: Wavy lines of a quake
-label.vi: Đường sóng động đất
-group: tray_clue_group
-image.brief: [ảnh] Cận cảnh một băng giấy ghi động đất có đường gợn sóng lúc nhỏ lúc lớn, chụp gần; ưu tiên ảnh USGS (phạm vi công cộng); không đọc được chữ, số, ngày giờ trên giấy (cắt hoặc làm mờ). Câu q3 dùng lại ảnh này. Từ khoá tìm ảnh (EN): seismogram paper record close up
-image.alt.en: Wavy lines of an earthquake record
-image.alt.vi: Đường gợn sóng ghi động đất
-> Ảnh thật (designer 22/11, SK-063): bản ghi sóng động đất từ máy số (đường xanh trên nền trắng, đã cắt hết chữ số), không phải băng giấy máy trống. Giữ ảnh, `alt` bỏ chữ "paper" (câu q3 chép theo). Nhãn "Wavy lines of a quake" · "Đường sóng động đất" vẫn đúng; chữ bé nghe không đổi.
-
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, một đáp án đúng), `order_sequence` (q5, `version` 2), `true_false` (q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình; một câu một kiểu hình.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1, q4), `fill_blank_bank` (q2, q5), `multi_choice` (q3, một đáp án đúng), `true_false` (q6). Bốn format. Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ có hình; một câu một kiểu hình.
 > Kiểu hình: q1, q4 toàn hình giấy cắt; q2, q3, q5, q6 toàn ảnh chụp.
 
 ### q1
@@ -508,7 +465,7 @@ explanation_wrong.vi: Sóng động đất giúp ta tìm hiểu về nhân.
 correct: true
 label.en: earthquake waves
 label.vi: sóng động đất
-image.brief: Dùng lại hình `tray_quake_lines`. Từ khoá tìm ảnh (EN): seismogram paper record close up
+image.brief: [ảnh] Cận cảnh một bản ghi sóng động đất có đường gợn sóng lúc nhỏ lúc lớn (đường xanh trên nền trắng); ưu tiên ảnh USGS (phạm vi công cộng); không đọc được chữ, số, ngày giờ trên bản ghi (cắt hoặc làm mờ). Ảnh gốc chuyển chỗ từ món khay cũ `tray_quake_lines` về đây (SK-117 lô 5), giữ đúng ảnh designer đã chọn 22/11. Từ khoá tìm ảnh (EN): seismogram record close up
 image.alt.en: Wavy lines of an earthquake record
 image.alt.vi: Đường gợn sóng ghi động đất
 
@@ -580,45 +537,44 @@ image.alt.vi: Quả cầu toàn đá
 
 ### q5
 id: e435e27b-1b23-4067-a280-eaedb80acc82
-format: order_sequence
-version: 2
+format: fill_blank_bank
+version: 3
 dok: 2
-prompt.en: Put them in order, from the outside to the centre.
-prompt.vi: Xếp theo thứ tự, từ ngoài vào chính giữa.
-image.brief: Dùng lại hình `tray_well` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): hand dug well unlined soil wall
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: Dùng lại hình `q4` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): hand dug well unlined soil wall
 image.alt.en: Looking down into a deep, round dug hole
 image.alt.vi: Nhìn xuống một hố đào tròn, sâu
-answer: q5_crust, q5_mantle, q5_outer, q5_inner
-hint.en: Start with the layer we live on.
-hint.vi: Em bắt đầu từ lớp mình đang sống nhé.
-explanation_correct.en: Going down: rock, hot rock, liquid metal, solid metal.
-explanation_correct.vi: Đi xuống: đá, đá nóng, kim loại lỏng, kim loại rắn.
-explanation_wrong.en: Crust, mantle, outer core, then inner core.
-explanation_wrong.vi: Vỏ, lớp manti, nhân ngoài, rồi nhân trong.
-> DOK 2, ôn cả chủ đề: mỗi thẻ là ảnh **vật liệu** của một lớp (không phải sơ đồ có vị trí), bé phải nhớ lớp nào làm bằng gì rồi mới xếp. Nhãn gọi tên lớp. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. Bài không dạy lại tên ba lớp; câu này chỉ dùng lại tên bé đã học.
+sentence.en: The hot rock under the crust is the {1}.
+sentence.vi: Lớp đá nóng nằm dưới vỏ Trái Đất là {1}.
+answers: q5_mantle
+hint.en: It is rock, not metal.
+hint.vi: Em nhớ lớp này là đá, không phải kim loại nhé.
+explanation_correct.en: The mantle is very hot rock, mostly solid.
+explanation_correct.vi: Lớp manti là đá rất nóng, phần lớn vẫn rắn.
+explanation_wrong.en: The mantle is hot rock between the crust and the core.
+explanation_wrong.vi: Lớp manti là đá nóng, nằm giữa vỏ và nhân.
+> Đổi 06/12 (SK-117 lô 5, content-editor, nháp AI, chờ pm duyệt): q5 cũ là `order_sequence` xếp bốn lớp cùng thứ tự, cùng ảnh với Chơi; nay là `fill_blank_bank`, DOK 2 giữ nguyên, `id:` giữ. Câu hỏi về **vật liệu** của lớp: bé phải nhớ manti là đá nóng, còn hai phần nhân là kim loại (lỏng, rắn). Không còn thứ tự năm tầng, nên Chơi không bị lặp. Ba thẻ là ba ảnh vật liệu có sẵn (mẫu đá manti, sắt nóng chảy, quả cầu sắt), cùng là ảnh chụp, đã dùng ở Chơi và q2. Thẻ `q5_crust` bỏ (ảnh `q1_bedrock` vẫn là thẻ Chơi), vì câu đã nói "dưới vỏ Trái Đất". Câu EN chín từ kể cả ô trống; câu VI đọc xuôi với nhãn "lớp manti", "nhân ngoài", "nhân trong". Ba thẻ khác nhau rõ: một đá, hai kim loại.
 
-#### item q5_outer
+#### bank q5_outer
 label.en: outer core
 label.vi: nhân ngoài
+feedback.en: The outer core is liquid metal, not rock.
+feedback.vi: Nhân ngoài là kim loại lỏng, không phải đá.
 image.brief: Dùng lại hình `tray_molten_iron`. Từ khoá tìm ảnh (EN): molten iron pouring foundry
 image.alt.en: Glowing melted iron being poured
 image.alt.vi: Sắt nóng chảy rực sáng đang rót
 
-#### item q5_crust
-label.en: crust
-label.vi: vỏ Trái Đất
-image.brief: Dùng lại hình `q1_bedrock` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): bedrock surface close up solid rock
-image.alt.en: A dark grey surface of solid rock
-image.alt.vi: Mặt đá xám sẫm liền khối
-
-#### item q5_inner
+#### bank q5_inner
 label.en: inner core
 label.vi: nhân trong
+feedback.en: The inner core is solid metal, not rock.
+feedback.vi: Nhân trong là kim loại rắn, không phải đá.
 image.brief: Dùng lại hình `tray_iron_ball`. Từ khoá tìm ảnh (EN): solid iron ball plain background
 image.alt.en: A heavy, solid iron ball
 image.alt.vi: Quả cầu sắt đặc, nặng
 
-#### item q5_mantle
+#### bank q5_mantle
 label.en: mantle
 label.vi: lớp manti
 image.brief: [ảnh] Mẫu đá xanh lục lấm tấm (đá từ lớp manti được núi lửa đưa lên, nằm trong đá dung nham đen), chụp gần trên nền trơn; ưu tiên ảnh USGS hay Smithsonian (phạm vi công cộng, CC0); không có nhãn mẫu vật, thước, chữ. Từ khoá tìm ảnh (EN): peridotite mantle xenolith basalt
@@ -657,7 +613,7 @@ explanation_wrong.en: Earthquake waves carry clues from deep inside.
 explanation_wrong.vi: Sóng động đất mang manh mối từ sâu bên trong.
 feedback_true.en: Scientists learn a lot from quake waves.
 feedback_true.vi: Nhà khoa học biết rất nhiều nhờ sóng động đất.
-> DOK 3: bắt lỗi một lập luận về cách biết (vế đầu đúng: chưa ai xuống tới nhân; kết luận sai: vậy không biết gì). Bé phải dùng ý chính ba và nhóm "Manh mối" ở kệ Chơi. Lời Na mười từ; cả màn khoảng mười bảy từ EN. Đáp án Sai (câu `true_false` Khởi động của bài là Đúng); `explanation_correct` đứng một mình được.
+> DOK 3: bắt lỗi một lập luận về cách biết (vế đầu đúng: chưa ai xuống tới nhân; kết luận sai: vậy không biết gì). Bé phải dùng ý chính ba và ô Sóng động đất. Lời Na mười từ; cả màn khoảng mười bảy từ EN. Đáp án Sai (câu `true_false` Khởi động của bài là Đúng); `explanation_correct` đứng một mình được.
 > Hình là tình huống (một hố sâu tối, không thấy đáy), không phải bằng chứng.
 
 ## Từ vựng
@@ -726,7 +682,7 @@ term.en: metal
 term.vi: kim loại
 example.en: Iron is a metal. Earth's core is mostly iron.
 example.vi: Sắt là một kim loại. Nhân Trái Đất chủ yếu là sắt.
-image.brief: Dùng lại hình `tray_hot_bar`. Từ khoá tìm ảnh (EN): red hot iron bar anvil
+image.brief: [ảnh] Một thanh sắt nung đỏ rực nằm trên đe, vẫn giữ hình thanh (rắn), chụp gần; không có người nhận ra mặt (chỉ thấy kìm hay không có tay), không có lửa lớn, không có chữ. Khác hình tự vẽ `q5_hot` của *Bên trong Trái Đất*. Ảnh gốc chuyển chỗ từ món khay cũ `tray_hot_bar` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn. Từ khoá tìm ảnh (EN): red hot iron bar anvil
 image.alt.en: A red-hot iron bar on an anvil
 image.alt.vi: Thanh sắt nung đỏ trên đe
 > [CẦN KIỂM] Nhân chủ yếu là sắt (cùng ni-ken).
@@ -751,29 +707,27 @@ image.alt.vi: Nhân trong rắn nằm giữa nhân ngoài lỏng
 ## Ghi chú cho hoạ sĩ
 
 - **Hình giấy cắt style E (chín, Duy cho phép 20/11, SK-063 mục E):** bốn ô Học (một hình gốc mặt cắt Trái Đất cắt bỏ một góc và ba bản làm nổi), lựa chọn `q1_mantle` (bản làm nổi lớp manti), ba lựa chọn câu q4 (quả cầu bổ đôi: nhiều lớp, rỗng, toàn đá), thẻ `inner_core_card`. Luật: không nét viền, không chữ, không số; không châu lục, bản đồ, bờ biển (mặt ngoài Trái Đất một màu trơn); lớp manti như đá nóng, không chảy, không sủi bọt; nhân không có lửa. Câu q1, q4 toàn giấy cắt; không câu nào trộn giấy cắt với ảnh chụp.
-- **Ảnh mới cần tìm (mười):** kệ Chơi: sắt nóng chảy đang rót, kim loại chảy trong nồi nung, quả cầu sắt đặc, thanh sắt nung đỏ trên đe, máy ghi động đất kiểu trống quay (USGS), băng giấy ghi động đất (USGS); thẻ q2: nửa gáo dừa rỗng; câu q3: miệng hang sâu, kính thiên văn lớn; thẻ q5: mẫu đá manti xanh lục; câu q6: nhìn xuống giếng khoan sâu.
+- **Chơi (SK-117 lô 5): không ảnh chụp mới**, năm thẻ vuông 1:1 từ ảnh có sẵn (đất, đá vỏ, đá manti, sắt nóng chảy, quả cầu sắt) và **một nền giấy cắt mới 5:6** (năm dải đất đá phẳng). **Ảnh gốc chuyển chỗ:** `tray_quake_lines` → lựa chọn q3; `tray_hot_bar` → từ `metal`. Ảnh thôi dùng: `tray_seismograph`, `tray_crucible`, `tray_water_glass`, `tray_granite`, `tray_ice` (ba ảnh cuối chỉ là "Dùng lại hình"). Ảnh khác: thẻ q2: nửa gáo dừa rỗng; câu q3: miệng hang sâu, kính thiên văn lớn; thẻ q5: mẫu đá manti xanh lục; câu q6: nhìn xuống giếng khoan sâu.
 - **Ảnh, hình thật khác brief (designer 22/11), giữ, chữ đã sửa theo:** `tray_crucible` là gầu đúc (nhãn VI "gầu đúc"); `tray_iron_ball` là quả tạ sắt gỉ nâu; `tray_quake_lines` (+ `q3_waves`) là bản ghi từ máy số, không phải băng giấy; câu q6 là giếng mỏ khung gỗ; mặt ngoài quả cầu giấy cắt tô chàm như *Bên trong Trái Đất*. `alt` từng chỗ đã sửa; dòng `>` ghi ở từng chỗ.
 - **Ảnh xưởng đúc, lò rèn:** không có mặt người, không có logo, không có cảnh nguy hiểm (người đứng sát kim loại chảy); chỉ thấy kim loại, gầu, nồi, đe, kìm.
 - **Dùng lại từ bài khác:** *Bên trong Trái Đất* `q1_mantle`, `deep_hole`, `q2`, `q1_core`; *Núi lửa* `q1_ice`; *Hô hấp* bài một `w1_water`; bài hai `granite`; bài mười hai `tray_soil_pit`, `tray_well`, `q1_bedrock`, `q1_topsoil`, `q1_broken`; bài mười ba `tray_deep_ocean`, `tray_himalaya`, `tray_plain`.
-- **Dùng lại trong bài:** `explore_two_parts` (hình câu q1), `explore_outer` (`q1_outer`, từ `outer_core`), `explore_inner` (`q1_inner`, hình câu q2, từ `inner_core`), `explore_quake_waves` (từ `earthquake`); món kệ `tray_molten_iron`, `tray_iron_ball` (thẻ q2, thẻ q5, từ `liquid`, `solid`), `tray_quake_lines` (câu q3), `tray_hot_bar` (từ `metal`).
+- **Dùng lại trong bài:** `explore_two_parts` (hình câu q1), `explore_outer` (`q1_outer`, từ `outer_core`), `explore_inner` (`q1_inner`, hình câu q2, từ `inner_core`), `explore_quake_waves` (từ `earthquake`); thẻ Chơi `tray_molten_iron`, `tray_iron_ball` (cũng là thẻ q2, thẻ q5, từ `liquid`, `solid`), `q3` option quake lines (gốc chuyển từ `tray_quake_lines`), `metal` (gốc chuyển từ `tray_hot_bar`); thẻ Chơi mới dùng lại `q1_topsoil`, `q1_bedrock` (bài 12), `q5_mantle`.
 - **Không dùng:** ảnh Mặt Trời (kể cả qua kính lọc), quả địa cầu có châu lục, bản đồ, ảnh người bị nạn động đất, nhà sập.
-- **Màu:** Học: Hai phần `vang_hoe`, Nhân ngoài `do_son`, Nhân trong `gi_dong`, Sóng động đất `cham`. Chơi: Giống nhân ngoài `do_son`, Giống nhân trong `gi_dong`, Manh mối ta dùng `cham`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: Hai phần `vang_hoe`, Nhân ngoài `do_son`, Nhân trong `gi_dong`, Sóng động đất `cham`. Chơi `stack` không dùng màu giỏ.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core: outer_core, inner_core, liquid, solid).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi: `arrange_board` `stack` (`arrange`, SK-117 lô 5): năm tầng không nhãn, có `background_image` 5:6, năm thẻ bé đặt, một cách xếp đúng. Khối `id:` để trống, chạy `ids`; `id` khay cũ `1aa794e9-…` thôi dùng.
   - Khởi động: `true_false` (w1, Đúng), `single_choice` (w2, w3). DOK 1.
-  - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, ba lựa chọn, một đúng), `order_sequence` (q5, `version` 2, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: cannot_know_core`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+  - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2, q5 `version` 3, ba thẻ, đáp án `q5_mantle`), `multi_choice` (q3, ba lựa chọn, một đúng), `true_false` (q6 Sai, `speaker: na`, `misconception: cannot_know_core`). Bốn format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ `be-mat-trai-dat/ben-trong-trai-dat` (w1, có id), `da-va-dat/vo-trai-dat` (w2, bài mới), `da-va-dat/duoi-lop-dat-la-gi` (w3, bài mới). Thứ tự `ids`: `_topic.md`, bài 4, 12, 13, 14.
 - **Bài `extension`** (SK-062 bảng 1c): `oak_lessons: []`. Phiên chính chạy thử bài này trọn tới màn Thưởng trên iPhone 16 (SK-063 mục F).
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Sắt nóng chảy đang rót, Quả cầu sắt đặc, Máy ghi động đất → đạt;
-  - chạm Nước đá → `has_limited`;
-  - chạm Kim loại chảy trong gầu đúc, Thanh sắt nung đỏ, Sắt nóng chảy đang rót (thiếu manh mối) → `missing.tray_clue_group`; chạm Đường sóng động đất → `full`; bỏ Sắt nóng chảy đang rót, đặt Đường sóng động đất → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Giống nhân ngoài, Giống nhân trong, Manh mối ta dùng · Không giống nhân".
-- **Số từ EN trên một màn:** Học khoảng ba mươi từ (mục tiêu 10, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10, ô Từ mới 6). Quiz nhiều chữ nhất: q5 (câu hỏi 10, bốn thẻ 7, gợi ý 7), q3 (câu hỏi 8, hướng dẫn 5, bốn nhãn 10), q6 (khoảng mười bảy).
+  - xếp Đất, Vỏ Trái Đất, Lớp manti, Nhân ngoài, Nhân trong từ trên xuống → `done`;
+  - đặt Nhân trong vào tầng trên cùng → thẻ nảy về, hiện `feedback`.
+- **Số từ EN trên một màn:** Học khoảng ba mươi từ (mục tiêu 10, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10, ô Từ mới 6). Quiz nhiều chữ nhất: q5 (câu 9 kể cả ô trống, ba thẻ 6, gợi ý 5), q3 (câu hỏi 8, hướng dẫn 5, bốn nhãn 10), q6 (khoảng mười bảy).
 - **Từ EN có thể ngoài Starters/Movers:** core, outer core, inner core, liquid, solid, metal, iron, mantle, crust, bedrock, earthquake, wave, record, telescope, hollow, coconut shell, crucible (chỉ ở brief).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI ô Hai phần (dấu phẩy, dấu hai chấm), "manti", "ni-ken" không có trong chữ bé nghe.
 - **Bộ thẻ:** `set: rocks`, thẻ `inner_core_card` mới.

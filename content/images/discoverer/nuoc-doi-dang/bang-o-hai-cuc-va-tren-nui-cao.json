@@ -235,12 +235,12 @@
       "note": "Chép mục khung-long/trai-dat-rat-lau-ve-truoc q2.q2_rice (discoverer), cắt riêng cho lựa chọn 5:2."
     },
     "q2": {
-      "same_as": "tray.tray_himalaya",
+      "same_as": "arrange.tray_himalaya",
       "lesson": "da-va-dat/vo-trai-dat"
     },
     "q2.q2_iceberg": {
-      "same_as": "tray.tray_iceberg",
-      "lesson": "da-va-dat/vo-trai-dat"
+      "same_as": "q3.q3_iceberg",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
     },
     "q2.q2_glacier": {
       "same_as": "learn.explore.explore_glacier"
@@ -266,7 +266,7 @@
       "same_as": "learn.explore.explore_melting_faster"
     },
     "q3.q3_sea": {
-      "same_as": "tray.tray_deep_ocean",
+      "same_as": "arrange.tray_deep_ocean",
       "lesson": "da-va-dat/vo-trai-dat"
     },
     "q3.q3_iceberg": {
@@ -343,8 +343,8 @@
       "note": "Cùng ảnh learn.explore.explore_glacier, cắt riêng cho thẻ từ vựng 4:3."
     },
     "vocab.iceberg": {
-      "same_as": "tray.tray_iceberg",
-      "lesson": "da-va-dat/vo-trai-dat"
+      "same_as": "q3.q3_iceberg",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
     },
     "vocab.float": {
       "same_as": "learn.explore.explore_more_oceans",

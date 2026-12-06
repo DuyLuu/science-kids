@@ -93,7 +93,7 @@ image.alt.vi: Con thằn lằn nhỏ trên tảng đá
 correct: true
 label.en: ferns
 label.vi: dương xỉ
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_fern`
+image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/fern`
 image.alt.en: Green ferns
 image.alt.vi: Những bụi dương xỉ xanh
 
@@ -201,7 +201,7 @@ sentence.vi: Bụi lan khắp Trái Đất và che ánh nắng Mặt Trời.
 image.brief: [ảnh] Nhìn ngước lên bầu trời đầy bụi màu vàng xám, Mặt Trời chỉ còn là một đốm tròn mờ; tán cây lá kim và cây lá rộng ở mép ảnh; bầu trời chiếm phần lớn khung hình; không có con vật, không có lửa, không có chữ. Ảnh chụp thật ngày nay (ngày trời nước Anh vàng đục vì bụi, tháng mười năm 2017), thay tranh phục dựng rừng thời khủng long của brief đầu (chưa có tranh hợp giấy phép). Từ khoá tìm ảnh (EN): dusty yellow sky dim sun trees
 image.alt.en: A dusty sky hides the Sun
 image.alt.vi: Bầu trời đầy bụi che Mặt Trời
-> SK-033 (10/11): ảnh chụp thật thay tranh phục dựng; alt đổi theo (trước: "A painting of a dusty sky over a forest" · "Tranh vẽ bầu trời đầy bụi trên khu rừng"). Câu của ô nói bụi thời khủng long; ảnh chỉ để bé thấy bụi dày che Mặt Trời trông ra sao. Món `tray_dust` dùng lại ảnh này.
+> SK-033 (10/11): ảnh chụp thật thay tranh phục dựng; alt đổi theo (trước: "A painting of a dusty sky over a forest" · "Tranh vẽ bầu trời đầy bụi trên khu rừng"). Câu của ô nói bụi thời khủng long; ảnh chỉ để bé thấy bụi dày che Mặt Trời trông ra sao. Thẻ `arrange_dust` dùng lại ảnh này.
 examples.1.en: dust flew high into the sky
 examples.1.vi: bụi bay lên rất cao
 examples.2.en: dark, cold days
@@ -265,142 +265,106 @@ term_keys: extinct, asteroid, dust
 
 ## Chơi
 
-> Trò "Chuyện gì xảy ra tiếp theo?". Khối đá đã đâm vào Trái Đất; bé chọn hình từ kệ vào ba chỗ: một cho bầu trời, một cho cây cối, một cho khủng long. Đạt khi đủ ba nhóm và không có món nào thuộc nhóm "Không xảy ra lúc đó". Chạm hình đã chọn để bỏ ra.
-> - Mỗi nhóm bắt buộc có hai món, cùng một ý nhưng khác hình.
-> - Ba món bẫy, mỗi món "đối" với một nhóm: trời nắng chói chang (bầu trời), cây cối xanh tốt (cây cối), khủng long có thật nhiều thức ăn (khủng long).
-> - Rà chữ tester 9/11 (N5): món bẫy cũ "People run away" · "Con người chạy trốn" (bóng người đang chạy) đã bỏ. Chữ "chạy trốn" trái mục tiêu nhẹ nhàng, không gây sợ, và hình người vẫn gợi ý có người lúc đó. Biên tập chọn món không có người thay cho "Con người ngước nhìn bầu trời", vì món có người, dù vẽ thế nào, vẫn đặt con người vào lúc khối đá đâm xuống. Món mới đối đúng với nhóm "Khủng long", như hai món bẫy kia đối với nhóm của mình. `people_with_dinosaurs` vẫn được nhắc ở câu w2 và câu q5.
-> - Nhãn nhóm `limit` gọi tên loại, không gọi tên món bẫy: "Did not happen then" · "Không xảy ra lúc đó" (`_topic.md`).
-> - Nhóm bắt buộc thứ ba gọi là "Khủng long" thay cho "con vật" như bảng kế hoạch, vì cả hai món đều là khủng long; lời nhắc thiếu nhóm vì vậy rõ hơn.
-> Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"). Khi thiếu nhiều nhóm, lời nhắc theo thứ tự các `#### group`: bầu trời, cây cối, khủng long, cũng là thứ tự của chuỗi nguyên nhân.
+> SK-117 lô 4 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `6018174f-…` thôi dùng) đổi sang `arrange_board` `axis` sáu ô: **Chơi chốt chủ đề, bậc 4, capstone** (`capstone: true`). Bé xếp chuỗi nguyên nhân của cả bài theo thời gian, từ rất xa xưa tới ngày nay: khủng long sống tốt (ô mốc, đặt sẵn) → khối đá khổng lồ → bụi che Mặt Trời → dương xỉ khô héo → khủng long bị đói → vài loài vật sống sót. `thinking_tool: timeline` (trục), hai đầu trục có nhãn "Long ago" · "Ngày nay".
+> **Lệch Bảng rà:** Bảng rà cho phép `row` nếu `axis` sáu ô xấu trên iPhone. Chọn `axis` vì iOS đã có `staggeredAxis` cho sáu ô ở Discoverer trên iPhone. **Nếu iPhone 16 thấy thẻ chen nhau hoặc nhãn cắt, đổi sang `layout: row`** (sáu ô nhân quả, có mũi tên), giữ nguyên thẻ và chữ, ghi lý do vào ticket; khi đó `_topic.md` đổi `thinking_tool` sang `causal_chain`.
+> Hình có sẵn hết: năm thẻ dùng lại ảnh ô Học và hình câu q1, **không hình mới**; chỉ `tray_dry_fern` giữ khoá vì ảnh gốc (hình vẽ) nằm ở thẻ này. Không có người, không lửa, không con vật chết (mục "Không gây sợ").
+> Bỏ khay cũ: món bẫy trời nắng, cây xanh, khủng long nhiều thức ăn; món trời tối, cây trụi lá, khủng long ăn thịt thiếu mồi; không còn `limit`. Ý "cảnh nào đúng sau khi đá đâm" nay nằm ở thứ tự: thẻ "Dinosaurs live well" đứng trước thẻ khối đá.
+> Kiểm trùng Quiz: q2 hỏi "vì sao tuyệt chủng" (chọn một); Chơi xếp cả chuỗi, ôn thêm chứ không lặp câu hỏi nào.
+> **Ảnh gốc chuyển chỗ:** không có. `tray_dry_fern` giữ khoá. `tray_bare_tree` chỉ được `tray_meat_eater` dùng, cả hai cùng bỏ. `tray_green` dùng lại `tray_cycad` bài một (`q3_cycad` nay), bỏ không ảnh hưởng gốc.
 
-### tray
-id: 6018174f-dc34-4325-9b7a-3de6cac8b851
-type: build_tray
+### arrange
+id: b1d99c52-352f-4b76-8364-9657ea1cfb5d
+type: arrange_board
 version: 1
-prompt.en: What happened next?
-prompt.vi: Chuyện gì xảy ra tiếp theo?
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find what happened to the sky, plants and dinosaurs. The space rock had just hit Earth.
-messages.start.vi: Em tìm xem bầu trời, cây cối, khủng long ra sao nhé. Lúc đó khối đá từ vũ trụ vừa đâm vào Trái Đất.
-> SK-044 (14/11, A2): câu VI cũ hai câu, hai mươi tám tiếng. Câu in trong bong bóng nay là việc cần làm (chín từ, mười hai tiếng); câu ngữ cảnh khối đá thành câu chỉ đọc.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Dust hid the Sun. Plants died. Dinosaurs went hungry.
-messages.balanced.vi: Tuyệt! Bụi che Mặt Trời. Cây cối chết. Khủng long bị đói.
-> Lời nhắn khi đạt đọc lại cả chuỗi nguyên nhân theo đúng thứ tự ba nhóm.
-messages.has_limited.en: That did not happen then.
-messages.has_limited.vi: Lúc đó không có chuyện này.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-> Ba món bẫy dùng chung một lời nhắn (schema chỉ có một `has_limited`); câu đúng cho cả ba: sau khi khối đá đâm xuống, trời không còn nắng chói, cây không còn xanh tốt, khủng long không còn nhiều thức ăn.
-messages.missing.tray_sky.en: You still need a picture of the sky.
-messages.missing.tray_sky.vi: Em còn thiếu hình về bầu trời.
-messages.missing.tray_plants.en: You still need a picture of the plants.
-messages.missing.tray_plants.vi: Em còn thiếu hình về cây cối.
-messages.missing.tray_dinos.en: You still need a picture of the dinosaurs.
-messages.missing.tray_dinos.vi: Em còn thiếu hình về khủng long.
-> Lời nhắc thiếu nhóm nói "You still need…" · "Em còn thiếu…", không nói "Add" · "Thêm", vì ba chỗ có thể đã đầy khi còn thiếu nhóm.
+layout: axis
+prompt.en: Put the story in order, from long ago to today.
+prompt.vi: Em xếp câu chuyện theo thứ tự, từ rất xa xưa tới ngày nay.
+fixed: arrange_s1
+axis.low.en: Long ago
+axis.low.vi: Xa xưa
+axis.high.en: Today
+axis.high.vi: Ngày nay
+messages.start.en: Dinosaurs live well. What happens next?
+messages.start.vi: Khủng long đang sống tốt. Rồi chuyện gì xảy ra?
+messages.done.en: Great! A rock hit, dust rose, plants died. Some animals lived on.
+messages.done.vi: Tuyệt! Khối đá đâm xuống, bụi bay lên, cây chết. Vài loài vật sống sót.
+> `prompt` mười từ; `start` bốn và bốn từ; `done` mỗi câu không quá năm từ; EN sáu mươi bốn ký tự. Chữ mới, **cần clip** EN và VI (`prompt`, `start`, `done`, hai nhãn đầu trục, sáu nhãn thẻ, năm `feedback`).
+> [CẦN KIỂM] Thứ tự đúng với bài: khủng long sống tới cuối thời của chúng, rồi khối đá khổng lồ, bụi che nắng, cây chết, khủng long đói; về sau một số loài sống sót tới ngày nay (cá sấu, rùa, ếch, chim, nói theo nhóm). "Today" ở cuối trục nói về những loài sống sót, không nói về khủng long.
 
-#### group tray_sky
-label.en: Sky
-label.vi: Bầu trời
-color: cham
-role: required
+#### slot arrange_s1
+answer: arrange_alive
 
-#### group tray_plants
-label.en: Plants
-label.vi: Cây cối
-color: gi_dong
-role: required
+#### slot arrange_s2
+answer: arrange_rock
 
-#### group tray_dinos
-label.en: Dinosaurs
-label.vi: Khủng long
-color: nau_dat
-role: required
+#### slot arrange_s3
+answer: arrange_dust
 
-#### group tray_not_then
-label.en: Did not happen then
-label.vi: Không xảy ra lúc đó
-color: do_son
-role: limit
+#### slot arrange_s4
+answer: tray_dry_fern
 
-#### item tray_dust
+#### slot arrange_s5
+answer: arrange_hungry
+
+#### slot arrange_s6
+answer: arrange_survivors
+
+#### card arrange_alive
+label.en: Dinosaurs live well
+label.vi: Khủng long sống tốt
+feedback.en: This is before the rock. Does it come first?
+feedback.vi: Đây là lúc trước khối đá. Có phải bước đầu không?
+image.brief: Dùng lại hình `vi-sao-khung-long-bien-mat/q1`
+image.alt.en: A painting of a Triceratops among green ferns
+image.alt.vi: Tranh vẽ khủng long ba sừng giữa dương xỉ xanh
+> Thẻ mốc, đặt sẵn ở ô một (`fixed`), nên `feedback` hiếm khi hiện.
+
+#### card arrange_rock
+label.en: Giant space rock
+label.vi: Khối đá từ vũ trụ
+feedback.en: The rock came before the dust. What comes after it?
+feedback.vi: Khối đá tới trước bụi. Sau nó là gì?
+image.brief: Dùng lại hình `vi-sao-khung-long-bien-mat/explore_rock`
+image.alt.en: A painting of a giant space rock
+image.alt.vi: Tranh vẽ khối đá khổng lồ trong vũ trụ
+
+#### card arrange_dust
 label.en: Dust hides the Sun
-label.vi: Bụi dày che Mặt Trời
-group: tray_sky
+label.vi: Bụi che Mặt Trời
+feedback.en: The dust came first. Then plants lacked sunlight.
+feedback.vi: Bụi bay lên trước. Sau đó cây thiếu ánh nắng.
 image.brief: Dùng lại hình `vi-sao-khung-long-bien-mat/explore_dust`
 image.alt.en: A dusty sky hides the Sun
 image.alt.vi: Bầu trời đầy bụi che Mặt Trời
 
-#### item tray_dark
-label.en: Dark in the daytime
-label.vi: Ban ngày mà trời tối
-group: tray_sky
-image.brief: [ảnh] Rừng cây lá kim rất cao ngày nay (rừng sequoia ở Mỹ), tối mờ giữa ban ngày, không thấy bầu trời và Mặt Trời; không có con vật, không có lửa, không có người, không có chữ. Ảnh chụp thay tranh rừng thời khủng long của brief đầu. Từ khoá tìm ảnh (EN): dim sequoia forest daytime
-image.alt.en: A dark forest in the daytime
-image.alt.vi: Khu rừng tối mờ giữa ban ngày
-> Hình này phải khác rõ hình `tray_dust`: `tray_dust` nhìn ngước lên, thấy bầu trời bụi và đốm Mặt Trời; hình này nhìn ngang vào rừng, không thấy Mặt Trời.
-> SK-033: ảnh Duy duyệt không thấy bầu trời, nên nhãn EN đổi "Dark sky in the daytime" thành "Dark in the daytime". Nhãn VI "Ban ngày mà trời tối" giữ nguyên, vì "trời tối" là nói chung cảnh tối, không chỉ bầu trời. Nhãn vẫn nói về ánh sáng, để bé xếp món này vào nhóm "Bầu trời", không nhầm là cây cối.
-
-#### item tray_dry_fern
+#### card tray_dry_fern
 label.en: Ferns dry up
 label.vi: Dương xỉ khô héo
-group: tray_plants
+feedback.en: Plants died after the dust hid the Sun.
+feedback.vi: Cây chết sau khi bụi che Mặt Trời.
 image.brief: [hình vẽ] Một bụi dương xỉ khô héo màu nâu, lá quăn lại, trên nền đất khô nứt, vẽ gần như thật; không có chữ. Không có ảnh dương xỉ khô hợp giấy phép, nên designer vẽ (Duy 10/11). Từ khoá tìm ảnh (EN): dried brown fern close up
 image.alt.en: A dry brown fern
 image.alt.vi: Cây dương xỉ khô héo
+> Hình gốc, giữ khoá `tray_dry_fern` vì ảnh nằm ở thẻ này; lựa chọn `q2_food` dùng lại.
 
-#### item tray_bare_tree
-label.en: Trees lose their leaves
-label.vi: Cây trụi lá
-group: tray_plants
-image.brief: [ảnh] Mấy cây thông chết đã rụng hết lá kim, cành trơ trụi, đứng dưới trời xám; nhiều cây chứ không một cây đứng riêng như brief đầu; không thấy lửa, không có người, không có chữ. Từ khoá tìm ảnh (EN): dead bare pine trees grey sky
-image.alt.en: Bare trees under a grey sky
-image.alt.vi: Những cây trụi lá dưới trời xám
-
-#### item tray_plant_eater
-label.en: Plant-eaters go hungry
-label.vi: Khủng long ăn thực vật bị đói
-group: tray_dinos
+#### card arrange_hungry
+label.en: Dinosaurs go hungry
+label.vi: Khủng long bị đói
+feedback.en: Dinosaurs went hungry after the plants died.
+feedback.vi: Khủng long bị đói sau khi cây chết.
 image.brief: Dùng lại hình `vi-sao-khung-long-bien-mat/explore_food`
 image.alt.en: A painting of a Triceratops among dry ferns
 image.alt.vi: Tranh vẽ khủng long ba sừng giữa đám dương xỉ khô
 
-#### item tray_meat_eater
-label.en: Meat-eaters find little food
-label.vi: Khủng long ăn thịt thiếu mồi
-group: tray_dinos
-image.brief: [sơ đồ ghép ảnh] Tranh khủng long bạo chúa của món `khung-long-la-gi/tray_t_rex` tách khỏi nền, đầu hơi cúi xuống như đang tìm kiếm, đặt vào ảnh rừng cây trụi lá của món `vi-sao-khung-long-bien-mat/tray_bare_tree` (lật ngang, giảm màu); lưng nằm ngang, đuôi không chạm đất; miệng hơi hé thấy răng như tranh gốc, không gầm; không có con mồi, không có máu, không có xác con vật, không có chữ (designer ghép 10/11).
-image.alt.en: A painting of a T. rex in a bare forest
-image.alt.vi: Tranh vẽ khủng long bạo chúa trong rừng cây trụi lá
-> Khủng long bạo chúa và khủng long ba sừng sống cùng thời, cùng nơi ở cuối thời khủng long [CẦN KIỂM], nên hai hình đặt cạnh nhau không phạm `all_dinosaurs_same_time`.
-
-#### item tray_sunny
-label.en: Bright, sunny sky
-label.vi: Trời nắng chói chang
-group: tray_not_then
-image.brief: [ảnh] Bầu trời xanh trong, Mặt Trời sáng chói, vài gợn mây trắng; không có người, không có chữ. Từ khoá tìm ảnh (EN): bright sun blue sky few clouds
-image.alt.en: A bright sun in a blue sky
-image.alt.vi: Mặt Trời sáng chói trên bầu trời xanh
-
-#### item tray_green
-label.en: Plants grow well
-label.vi: Cây cối xanh tốt
-group: tray_not_then
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_cycad` (cây vạn tuế xanh trên bãi cỏ; không có ảnh vạn tuế ra vòng lá non trong nắng hợp giấy phép như brief đầu)
-image.alt.en: A green cycad in the sun
-image.alt.vi: Cây vạn tuế xanh tốt trong nắng
-> [CẦN KIỂM] Biên tập nhớ sau khi bụi tan, dương xỉ mọc lại rất nhanh và phủ kín nhiều nơi trước các cây khác. Vì vậy món này dùng cây vạn tuế, không dùng dương xỉ, và nhãn nhóm nói "lúc đó" (ngay sau khi khối đá đâm).
-
-#### item tray_lots_food
-label.en: Dinosaurs have lots of food
-label.vi: Khủng long có thật nhiều thức ăn
-group: tray_not_then
-image.brief: Dùng lại hình `vi-sao-khung-long-bien-mat/q1`
-image.alt.en: A painting of a Triceratops among green ferns
-image.alt.vi: Tranh vẽ khủng long ba sừng giữa dương xỉ xanh
-> Món mới thay món "People run away" · "Con người chạy trốn" (rà chữ tester 9/11, N5; key cũ `tray_people` bỏ). Hình là cảnh trước khi khối đá tới (hình câu q1): cùng con khủng long ba sừng, cùng góc với món `tray_plant_eater` (hình ô `explore_food`), nhưng dương xỉ xanh tốt, không phủ lớp xám. Che nhãn vẫn phân biệt được bằng màu: xanh tươi và nắng, hay khô nâu và xám. Bé phải tự hỏi "sau khi khối đá đâm xuống thì cảnh nào đúng". Không có người, không có con vật chết.
+#### card arrange_survivors
+label.en: Some animals live on
+label.vi: Vài loài vật sống sót
+feedback.en: Which one is closest to today?
+feedback.vi: Thẻ nào gần với ngày nay nhất?
+image.brief: Dùng lại hình `vi-sao-khung-long-bien-mat/explore_survivors`
+image.alt.en: A crocodile resting by the water
+image.alt.vi: Cá sấu nằm nghỉ bên bờ nước
+> Sáu thẻ ảnh, tranh và hình vẽ, cắt vuông 1:1, không thẻ nào có chữ. Nhờ designer xem sáu thẻ cạnh nhau trên trục.
 
 ## Quiz
 
@@ -418,7 +382,7 @@ image.brief: [sơ đồ ghép ảnh] Cảnh yên bình cuối thời khủng lon
 image.alt.en: A painting of a Triceratops among green ferns
 image.alt.vi: Tranh vẽ khủng long ba sừng giữa dương xỉ xanh
 > SK-033 (10/11): alt đổi theo hình ghép (trước: "A painting of a Triceratops eating ferns" · "Tranh vẽ khủng long ba sừng ăn dương xỉ"), vì con vật đứng giữa dương xỉ, không đang ăn. Designer đề xuất "A Triceratops among green ferns" · "Khủng long ba sừng giữa dương xỉ xanh"; biên tập giữ "A painting of" · "Tranh vẽ", vì con khủng long trong hình là tranh, và Quy ước hình mục năm của `_topic.md` đòi alt của tranh nói rõ là tranh (nối với `dinosaur_pictures_are_photos`). Ô explore_food và món tray_plant_eater cũng giữ "A painting of". Món `tray_lots_food` dùng cùng alt.
-> Hình câu hỏi là bối cảnh trước khi khối đá tới, không phải hình của đáp án. Hình gốc; món bẫy `tray_lots_food` ở phần Chơi dùng lại (rà chữ tester 9/11, N5).
+> Hình câu hỏi là bối cảnh trước khi khối đá tới, không phải hình của đáp án. Hình gốc; thẻ `arrange_alive` ở phần Chơi dùng lại.
 hint.en: It flew a long way before it hit Earth.
 hint.vi: Nó đã bay một quãng rất xa rồi mới đâm vào Trái Đất.
 explanation_correct.en: The rock was bigger than the tallest mountain.
@@ -479,10 +443,10 @@ feedback.en: Dust hid the Sun, so there was less sunshine.
 feedback.vi: Bụi che Mặt Trời, nên nắng ít đi.
 label.en: too much sunshine
 label.vi: quá nhiều nắng
-image.brief: [hình vẽ] Mặt Trời trắng chói trên trời xanh, có quầng sáng và tia nắng mềm, vài gợn mây trắng thấp; vẽ gần như thật, cùng nét với hình dương xỉ khô của lựa chọn `q2_food`; không có người, không có chữ. Món `tray_sunny` ở kệ Chơi vẫn là ảnh chụp. Từ khoá tìm ảnh (EN): bright sun blue sky few clouds
+image.brief: [hình vẽ] Mặt Trời trắng chói trên trời xanh, có quầng sáng và tia nắng mềm, vài gợn mây trắng thấp; vẽ gần như thật, cùng nét với hình dương xỉ khô của lựa chọn `q2_food`; không có người, không có chữ. Từ khoá tìm ảnh (EN): bright sun blue sky few clouds
 image.alt.en: A bright sun in a blue sky
 image.alt.vi: Mặt Trời sáng chói trên bầu trời xanh
-> SK-033 (10/11 tối): hình tự vẽ thay ảnh dùng lại `tray_sunny`, để ba lựa chọn của câu q2 cùng là hình vẽ (đáp án đúng `q2_food` là hình vẽ dương xỉ khô). Alt giữ.
+> SK-033 (10/11 tối): hình tự vẽ thay ảnh dùng lại `tray_sunny`, để ba lựa chọn của câu q2 cùng là hình vẽ (đáp án đúng `q2_food` là hình vẽ dương xỉ khô). Alt giữ. (Món `tray_sunny` đã bỏ ở lô 4.)
 
 #### option q2_food
 correct: true
@@ -533,7 +497,7 @@ feedback.en: A frog has smooth, wet skin, not scales.
 feedback.vi: Ếch có da trơn và ướt, không có vảy.
 label.en: frog
 label.vi: con ếch
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_frog`
+image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/q3_frog`
 image.alt.en: A frog on a lotus leaf
 image.alt.vi: Con ếch trên lá sen
 
@@ -781,9 +745,9 @@ image.alt.vi: Cá sấu nằm trên bờ sông
 ## Ghi chú cho hoạ sĩ
 
 - **Loại hình** (Quy ước hình của `_topic.md`, Duy 9/11, chốt thêm 10/11): ảnh chụp thật, ảnh mô hình, tranh phục dựng khoa học, hoặc sơ đồ ghép từ ảnh có sẵn (`[sơ đồ ghép ảnh]`). Đồ vật không có ảnh miễn phí hợp lệ thì designer vẽ minh hoạ gần thực tế (hình tự vẽ, `[hình vẽ]`, credit "Science Kids"). Không hoạt hình, không giấy cắt cho hình nội dung; không lấy hình AI từ nguồn ngoài, kể cả trên kho ảnh có nhãn AI. Hình không có chữ. Na và giao diện vẫn theo phong cách E.
-  - Bài này (designer làm 10/11): ba hình ghép (`explore_food`, `tray_meat_eater`, câu q1); sáu hình tự vẽ (`tray_dry_fern`, bốn hình cây đậu ở q4, `q5_photos`). Thêm 10/11 tối: hình tự vẽ `q2_sun`; `q2_rain` dùng lại hình tự vẽ mưa to của chủ đề một.
+  - Bài này (designer làm 10/11; `tray_meat_eater` đã bỏ ở SK-117 lô 4): hai hình ghép (`explore_food`, câu q1); sáu hình tự vẽ (`tray_dry_fern`, bốn hình cây đậu ở q4, `q5_photos`). Thêm 10/11 tối: hình tự vẽ `q2_sun`; `q2_rain` dùng lại hình tự vẽ mưa to của chủ đề một.
   - Câu q2: trước đây lựa chọn đúng q2_food (dương xỉ khô, hình vẽ) là hình vẽ duy nhất giữa hai ảnh chụp. Đã xử lý 10/11 tối: q2_sun là hình tự vẽ, q2_rain dùng lại hình tự vẽ `q1_rain` của bài *Động đất và sóng thần*, nên ba lựa chọn cùng là hình vẽ. Chữ của câu không đổi.
-  - **Kệ Chơi, đề xuất cho designer (10/11 tối):** `tray_dry_fern` là hình vẽ duy nhất giữa tám hình còn lại (năm ảnh chụp, ba hình ghép từ tranh và ảnh). Món này không phải món đúng duy nhất của nhóm "Cây cối": nhóm còn `tray_bare_tree` (ảnh chụp), nên không lộ trọn đáp án. Nhưng món này là món đúng, nên bé chọn "hình trông khác" vẫn được một chỗ đúng cho nhóm cây cối. Đề xuất vẽ lại món bẫy `tray_green` (cây vạn tuế xanh tốt trong nắng) cùng nét với `tray_dry_fern`: hai hình vẽ cây, một khô một xanh, một đúng một bẫy, như cặp `tray_plant_eater` và `tray_lots_food`. Khi đó kiểu hình không còn báo đúng hay sai. Không vẽ dương xỉ xanh cho `tray_green` (xem [CẦN KIỂM] ở món đó). Cách khác: tìm ảnh chụp dương xỉ khô hợp giấy phép cho `tray_dry_fern`. Chữ của kệ không cần đổi.
+  - **Chơi (SK-117 lô 4):** sáu thẻ vuông 1:1 trên trục, không còn bẫy nên kiểu hình không báo đúng sai; ý đề xuất cũ về `tray_green` hết hiệu lực.
 - **Không gây sợ** (bài này nói về tuyệt chủng):
   - không lửa, không vệt cháy, không vụ nổ, không cháy rừng;
   - khối đá luôn còn ở xa Trái Đất, chưa chạm;
@@ -792,38 +756,39 @@ image.alt.vi: Cá sấu nằm trên bờ sông
   - không hình nào gợi ý chuyện này xảy ra ngày nay (không thành phố, không nhà cửa dưới bầu trời bụi).
 - **Đúng khoa học** [CẦN KIỂM, người có chuyên môn xem từng hình trước khi phát hành]:
   - khủng long bạo chúa lưng nằm ngang, đuôi không chạm đất;
-  - khủng long ba sừng và khủng long bạo chúa cùng sống ở cuối thời khủng long, nên đặt được cạnh nhau ở kệ Chơi;
+  - khủng long ba sừng và khủng long bạo chúa cùng sống ở cuối thời khủng long, nên hai hình đặt cạnh nhau không phạm `all_dinosaurs_same_time` (khủng long ăn thịt đã bỏ khỏi Chơi ở lô 4);
   - ảnh `explore_rock` Duy duyệt (SK-033) là tranh tiểu hành tinh Psyche của NASA, không có Trái Đất; nếu sau này đặt vẽ tranh có Trái Đất thì vẽ các lục địa theo vị trí sáu mươi sáu triệu năm trước, quay về phía châu Mỹ, không thấy vùng Đông Nam Á;
   - ảnh bão ở `q1_storm` chỉ có mây và biển, không thấy đất liền vùng Đông Nam Á.
 - **Hình không lộ đáp án:** không có chữ trên hình (cắt biển tên bảo tàng, chữ trên bìa và gáy sách ở q5_books). Hình câu hỏi là bối cảnh: q1 là cảnh trước khi khối đá tới; w1 là tranh khủng long cổ dài nền kem của bài hai, không có cây; w3 là dấu chân còn mới trên bùn, chưa phải hoá thạch.
 - **Cặp trước và sau:** hình câu q1 (khủng long ba sừng giữa dương xỉ xanh tốt) và hình ô `explore_food` (cùng con, cùng chỗ, dương xỉ khô nâu, phủ lớp xám). Bé thấy ngay cái gì đã đổi. 10/11: cả hai là hình ghép từ tranh `khung-long-la-gi/tray_triceratops` và ảnh rừng dương xỉ `trai-dat-rat-lau-ve-truoc/q2_ferns`.
 - **Ba hình cây đậu ở q4** cùng một cốc nhựa, cùng góc vẽ, cùng nền; chỉ khác cây. Hình câu hỏi cũng dùng cốc đó. 10/11: cả bốn hình là hình tự vẽ.
-- **Kệ Chơi:** chín hình phải khác rõ nhau khi che nhãn. Chú ý cặp `tray_dust` (nhìn ngước lên trời bụi, có đốm Mặt Trời mờ) và `tray_dark` (nhìn ngang vào rừng tối, không thấy Mặt Trời); cặp `tray_dry_fern` (chỉ có cây dương xỉ khô) và `tray_plant_eater` (khủng long ba sừng là chính); cặp `tray_plant_eater` và `tray_lots_food` (cùng con, cùng góc; một bên dương xỉ khô và phủ xám, một bên dương xỉ xanh tốt).
+- **Chơi (trục sáu thẻ):** sáu hình phải khác rõ nhau. Chú ý cặp `arrange_alive` (khủng long ba sừng giữa dương xỉ xanh, hình câu q1) và `arrange_hungry` (cùng con, dương xỉ khô, phủ xám, hình `explore_food`): cặp trước và sau, bé thấy ngay cái gì đã đổi.
 - **Ảnh cần tìm (hai mươi sáu; rà chữ tester 9/11: bỏ ảnh bóng người chạy, thêm ảnh chồng sách cổ):**
   - Học (bốn): `explore_rock`, `explore_dust`, `explore_food`, `explore_survivors`;
   - Khởi động (một): dấu chân trên bùn (w3);
-  - Chơi (sáu): `tray_dark`, `tray_dry_fern`, `tray_bare_tree`, `tray_meat_eater`, `tray_sunny`, `tray_green` (`tray_lots_food` dùng lại hình câu q1);
+  - Chơi (lô 4): không ảnh mới; `tray_dry_fern` giữ ở thẻ cùng khoá, năm thẻ còn lại dùng lại ảnh ô Học và hình câu q1;
   - Quiz (mười bốn): cảnh khủng long ba sừng gặm dương xỉ (q1), bão nhìn từ vũ trụ, mưa đá, mưa to trên rừng, da có vảy của mô hình (q3), con rùa, bốn hình cây đậu (q4), bầu trời đêm (q5), xấp ảnh cũ, chồng sách cổ, vách đá nhiều lớp;
   - Từ vựng (một): `dust`.
 - **Dùng lại từ bài khác** (bảng hình dùng chung ở `_topic.md`, Quy ước hình mục mười):
-  - bài một: dương xỉ `tray_fern` (w1_fern), bộ xương khủng long bạo chúa `t_rex` (câu w2, câu q2, từ `extinct`), mô hình khủng long ba sừng `w1_triceratops` (q3_trike), ếch `tray_frog` (q3_frog), ruộng lúa `q2_rice` (từ `sunlight`);
+  - bài một: dương xỉ `fern` (w1_fern), bộ xương khủng long bạo chúa `t_rex` (câu w2, câu q2, từ `extinct`), mô hình khủng long ba sừng `w1_triceratops` (q3_trike), ếch `q3_frog` (q3_frog), ruộng lúa `q2_rice` (từ `sunlight`);
   - bài hai: tranh khủng long cổ dài `tray_long_neck` (câu w1), cá chép `q1_fish` (w1_fish), thằn lằn `w3_lizard` (w1_lizard), cá sấu Xiêm `q1_reptiles` (thẻ `crocodile`, q3_croc);
   - chủ đề *Bề mặt Trái Đất*: hình tự vẽ mưa to `q1_rain` của bài *Động đất và sóng thần* (q2_rain, 10/11 tối).
 - **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `vi-sao-khung-long-bien-mat/<key>`"):
   - `explore_rock`: lựa chọn q1_rock, câu q6, từ `asteroid`;
-  - `explore_dust`: món `tray_dust`;
-  - `explore_food`: món `tray_plant_eater`;
+  - `explore_dust`: thẻ `arrange_dust`;
+  - `explore_food`: thẻ `arrange_hungry`;
   - `explore_survivors`: từ `survive`;
-  - `tray_dry_fern`: lựa chọn q2_food (từ 10/11 tối `q2_sun` là hình tự vẽ riêng, không dùng lại `tray_sunny`);
-  - hình câu q1 (khủng long ba sừng giữa dương xỉ xanh): món `tray_lots_food`.
-- **Ảnh và alt đổi 10/11** (sau khi designer làm hình): `explore_dust` và `tray_dust` là ảnh chụp bầu trời bụi ngày nay, alt "A dusty sky hides the Sun" · "Bầu trời đầy bụi che Mặt Trời"; câu q1 và `tray_lots_food` alt "A painting of a Triceratops among green ferns" · "Tranh vẽ khủng long ba sừng giữa dương xỉ xanh"; `q2_rain` lượt 10/11 dùng lại ảnh mưa to của bài *Núi lửa*.
+  - `tray_dry_fern` (thẻ Chơi): lựa chọn q2_food (`q2_sun` là hình tự vẽ riêng);
+  - `explore_survivors`: thẻ `arrange_survivors`, từ `survive`;
+  - hình câu q1 (khủng long ba sừng giữa dương xỉ xanh): thẻ `arrange_alive`.
+- **Ảnh và alt đổi 10/11** (sau khi designer làm hình): `explore_dust` (và thẻ `arrange_dust`) là ảnh chụp bầu trời bụi ngày nay, alt "A dusty sky hides the Sun" · "Bầu trời đầy bụi che Mặt Trời"; câu q1 (và thẻ `arrange_alive`) alt "A painting of a Triceratops among green ferns" · "Tranh vẽ khủng long ba sừng giữa dương xỉ xanh"; `q2_rain` lượt 10/11 dùng lại ảnh mưa to của bài *Núi lửa*.
 - **Ảnh và alt đổi 10/11 tối** (designer làm nốt hình; chữ bé nghe không đổi):
   - `q2_sun`: hình tự vẽ Mặt Trời trên trời xanh, alt giữ;
   - `q2_rain`: dùng lại hình tự vẽ `q1_rain` của bài *Động đất và sóng thần* (mưa to trên nhà mái ngói), alt chép chỗ gốc "Heavy rain" · "Mưa to";
   - câu q3: ảnh CC0 mô hình khủng long ba sừng ở công viên Anava, cận diềm cổ, mắt, lưng có vảy, không thấy chân; brief bỏ ý chân sau và hông, alt giữ.
 - **Màu:**
   - Học: khối đá `nau_dat`, bụi `cham`, thiếu thức ăn `gi_dong`, sống sót `vang_hoe`.
-  - Chơi: bầu trời `cham`, cây cối `gi_dong`, khủng long `nau_dat`, không xảy ra lúc đó `do_son`.
+  - Chơi: sáu thẻ trên trục, không có màu nhóm (không còn nhóm).
 - **Ý chính** chưa có trường hình trong schema v1. Gợi ý nếu sau này có màn tóm tắt: khối đá bay tới Trái Đất; bầu trời bụi; khủng long ba sừng giữa dương xỉ khô; cá sấu phơi nắng.
 - **Ảnh cần tìm ở trên là danh sách 9/11.** Từ 10/11 không cần tìm: `explore_food`, `tray_meat_eater`, câu q1 (hình ghép từ hình đã có), `tray_dry_fern`, bốn hình cây đậu, xấp ảnh cũ, Mặt Trời ở q2_sun (hình tự vẽ), mưa to (dùng lại hình tự vẽ của bài *Động đất và sóng thần*, 10/11 tối).
 
@@ -831,7 +796,7 @@ image.alt.vi: Cá sấu nằm trên bờ sông
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: extinct, asteroid, dust).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, chín món (mỗi nhóm bắt buộc hai món, nhóm `limit` ba món).
+  - Chơi (SK-117 lô 4): `arrange_board` (`id:` rỗng), `layout: axis`, sáu ô, `fixed: arrange_s1`, `axis.low` "Long ago", `axis.high` "Today", năm thẻ bé đặt, không `tick`, bậc 4, `check_all`, `capstone: true`. Không còn nhóm, `limit`, `missing.*`. Cần clip: `prompt`, `start`, `done`, hai nhãn đầu trục, sáu nhãn thẻ, năm `feedback`. Nếu iPhone 16 xấu: đổi sang `layout: row` (xem đầu mục Chơi).
   - Khởi động: `single_choice` (w1), `true_false` ×2 (w2 đáp án Sai, w3 đáp án Đúng). Cả ba `recall_from.kind: lesson`, DOK một.
   - Quiz: `single_choice` ×4 (q1, q2, q4, q5), `multi_choice` (q3), `true_false` (q6, `speaker: na`). Ba format, đều hiện được ở app 0.1.0. Không dùng `fill_blank_bank`, `order_sequence`, `picture_bar_chart`.
   - DOK từ q1 đến q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1).
@@ -839,22 +804,20 @@ image.alt.vi: Cá sấu nằm trên bờ sông
 - **Tham chiếu:**
   - `recall_from.lesson: khung-long/khung-long-an-gi-song-ra-sao` (w1, bài bốn), `khung-long/trai-dat-rat-lau-ve-truoc` (w2, bài một), `khung-long/hoa-thach-ke-chuyen-khung-long` (w3, bài ba). Ba bài đã có id; slug đúng (rà chéo 9/11; thứ tự đã đổi: ba là hoá thạch, bốn là ăn gì).
   - `misconception: space_rock_hit_every_dinosaur` → `misconception_id`.
-  - `group:` trỏ nhóm của `tray`; `term_keys` trỏ Từ vựng. Mọi key duy nhất trong bài.
-- **Luật hình (Duy 9/11), máy chưa kiểm** (`image_required: []` của Discoverer). Biên tập đã tự kiểm: có `image` ở câu hỏi của cả ba câu Khởi động và sáu câu Quiz (kể cả ba câu `true_false`); có `image` ở mọi lựa chọn (w1 ba, q1 ba, q2 ba, q3 bốn, q4 ba, q5 ba); có `image` ở chín món Chơi, bốn ô Học, năm từ vựng và thẻ thưởng. Mọi `brief` của hình mới mở đầu bằng loại hình trong ngoặc vuông và kết thúc bằng "Từ khoá tìm ảnh (EN): …"; hình dùng lại ghi "Dùng lại hình `<slug bài>/<key>`" (`_topic.md`, Quy ước hình mục ba), nên `validate` có thể cảnh báo thiếu từ khoá ở những dòng đó.
+  - `answer:` của ô trỏ khoá thẻ; `fixed:` trỏ ô mốc; `term_keys` trỏ Từ vựng. Mọi key duy nhất trong bài.
+- **Luật hình (Duy 9/11), máy chưa kiểm** (`image_required: []` của Discoverer). Biên tập đã tự kiểm: có `image` ở câu hỏi của cả ba câu Khởi động và sáu câu Quiz (kể cả ba câu `true_false`); có `image` ở mọi lựa chọn (w1 ba, q1 ba, q2 ba, q3 bốn, q4 ba, q5 ba); có `image` ở sáu thẻ Chơi, bốn ô Học, năm từ vựng và thẻ thưởng. Mọi `brief` của hình mới mở đầu bằng loại hình trong ngoặc vuông và kết thúc bằng "Từ khoá tìm ảnh (EN): …"; hình dùng lại ghi "Dùng lại hình `<slug bài>/<key>`" (`_topic.md`, Quy ước hình mục ba), nên `validate` có thể cảnh báo thiếu từ khoá ở những dòng đó.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kệ Chơi). Key q5 từng đổi `q5_toys` thành `q5_books` (rà chữ 9/11).
 - **q3 (15/11, SK-047):** `multi_choice` một đáp án đúng (rùa), `version` 2; `q3_croc` bỏ, thêm `q3_pterosaur`.
 - **Màn Chơi, ví dụ để kiểm:**
-  - mở màn, chưa chạm gì → `start`;
-  - chạm Bụi dày che Mặt Trời, Dương xỉ khô héo, Khủng long ăn thực vật bị đói → đạt (`balanced`);
-  - chạm Trời nắng chói chang (hoặc Khủng long có thật nhiều thức ăn) → `has_limited` (đứng trước `missing`);
-  - chạm Bụi dày che Mặt Trời, Ban ngày mà trời tối, Dương xỉ khô héo (đủ ba chỗ, hai món bầu trời) → `missing.tray_dinos`;
-  - rồi chạm Khủng long ăn thịt thiếu mồi → `full`;
-  - bỏ Ban ngày mà trời tối ra, đặt Khủng long ăn thịt thiếu mồi vào → đạt.
-- **Dòng điều kiện màn Chơi** (`PlayStep.swift`, `requirement`) sẽ đọc "Cần đủ Bầu trời, Cây cối, Khủng long · Không xảy ra lúc đó". Rà chéo 9/11 chốt luật cho cả chủ đề: nhãn `limit` dùng dạng "Không …" · "Not …" để không đọc nhầm thành điều kiện cần. Nhãn của bài này đã có "Không", giữ nguyên; bài một và bài bốn đã đổi theo.
+  - mở màn → `start` (ô một đã có thẻ khủng long sống tốt);
+  - xếp đúng thứ tự sáu thẻ → `done`;
+  - đặt "Dust hides the Sun" ở ô hai, rồi Kiểm tra → thẻ về kho, in `feedback` "The dust came first. Then plants lacked sunlight." (câu này đúng khi bé đặt thẻ bụi sai chỗ: bụi đứng sau khối đá);
+  - ô một không kéo ra được.
+- **Màn Chơi cũ (kệ, `limit`):** đã rút ở SK-117 lô 4; không còn dòng điều kiện.
 - **Số từ EN trên một màn** (đếm như *Bề mặt Trái Đất*: trạng thái nhiều chữ nhất, món ví dụ ở Học không tính):
   - Học khoảng ba mươi ba từ: mục tiêu 8, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10 (`explore_rock`), ô Từ mới 5. Vượt ba mươi vì có ô thứ tư và câu "Scientists found that…"; nếu PM muốn đúng ba mươi thì bỏ tiêu đề "New words".
   - Khởi động và Quiz: từ khoảng mười chín tới ba mươi mốt từ. Nhiều nhất là q4 (khoảng ba mươi mốt: câu hỏi 15, ba lựa chọn 9, giải thích sai 9) và q3 (khoảng hai mươi tám: câu hỏi 9, hướng dẫn 5, bốn lựa chọn 4, giải thích sai 10). q6 khoảng hai mươi chín: câu hỏi 3, hướng dẫn 4, lời Na 11, hai nhãn 2, giải thích đúng 9.
-  - Chơi khoảng sáu mươi từ: chín tên 32 (món `tray_lots_food` dài hơn món cũ hai từ), ba chip 3, dòng điều kiện khoảng 8, lời nhắn dài nhất 14 (`start`), lệnh 3. Vẫn chờ PM chốt cách đếm màn Chơi.
+  - Chơi (trục sáu thẻ, lô 4): sáu nhãn 18, hai nhãn đầu trục 3, lệnh 9, lời nhắn dài nhất 11 (`done`), `feedback` dài nhất 8. Vẫn chờ PM chốt cách đếm màn Chơi.
 - **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ của biên tập, cần đối chiếu danh sách Cambridge):
   - từ mới của bài: extinct, asteroid, dust, sunlight, survive;
   - từ của các bài trước: dinosaur, long-necked, fern, lizard, footprint, fossil, mud, timeline, reptile, scales, plant-eater, meat-eater, clue, Triceratops, T. rex;

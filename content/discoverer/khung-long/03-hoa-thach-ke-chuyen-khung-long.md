@@ -119,7 +119,7 @@ recall_from.kind: lesson
 recall_from.lesson: khung-long/trai-dat-rat-lau-ve-truoc
 prompt.en: Which animal lived in dinosaur times?
 prompt.vi: Con nào đã có từ thời khủng long?
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_cycad`
+image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/q3_cycad`
 image.alt.en: A cycad tree
 image.alt.vi: Cây vạn tuế
 hint.en: Think of the timeline. Which animals came much later?
@@ -134,7 +134,7 @@ explanation_wrong.vi: Ếch có từ lâu, trước voi ma mút và trâu.
 correct: true
 label.en: frog
 label.vi: con ếch
-image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_frog`
+image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/q3_frog`
 image.alt.en: A frog
 image.alt.vi: Con ếch
 
@@ -796,7 +796,7 @@ image.alt.vi: Phân khủng long hoá thạch
   - khung một, hai của `explore_forms`: từ 10/11 là hai file vẽ riêng, hình câu q3 (khung một) và hình câu q1 (khung hai); lựa chọn q3_covered dùng lại hình câu q1; lựa chọn q3_dig là khung ba xuất thành file riêng (10/11 tối); từ vựng `palaeontologist` nay là ảnh chụp riêng (ảnh cũ của q3_dig), không dùng lại hình nào;
   - `tray_rock_trackway` cho `explore_tracks`; `tray_rock_print` cho từ vựng `footprint`; ảnh câu q6 cho từ vựng `fossil`; `q2_museum` cho từ vựng `museum`.
 - **Dùng lại từ bài khác:**
-  - bài một: bộ xương khủng long bạo chúa `t_rex` (`explore_bones`, từ `skeleton`; từ 10/11 tối câu q2 và q3_museum không dùng ảnh này nữa); con trâu `w1_buffalo`, mô hình voi ma mút `tray_mammoth`, ếch `tray_frog`, cây vạn tuế `tray_cycad` (câu w3); ruộng lúa `q2_rice` (q2_field); mô hình khủng long cổ dài `tray_longneck` (q4_model); khủng long đồ chơi `q6` (món `tray_toy`, dùng nguyên ảnh). `explore_pictures` nay là một ảnh riêng có cả bộ xương và mô hình (SK-033), không dùng lại `w1_triceratops`;
+  - bài một: bộ xương khủng long bạo chúa `t_rex` (`explore_bones`, từ `skeleton`; từ 10/11 tối câu q2 và q3_museum không dùng ảnh này nữa); con trâu `w1_buffalo`, mô hình voi ma mút `tray_mammoth`, ếch `q3_frog`, cây vạn tuế `q3_cycad` (câu w3); ruộng lúa `q2_rice` (q2_field); mô hình khủng long cổ dài `tray_longneck` (q4_model); khủng long đồ chơi `q6` (món `tray_toy`, dùng nguyên ảnh). `explore_pictures` nay là một ảnh riêng có cả bộ xương và mô hình (SK-033), không dùng lại `w1_triceratops`;
   - bài hai: ba tranh nền kem `tray_pterosaur`, `tray_sea_reptile`, `tray_triceratops` (ba lựa chọn w1); gà mái `w3_hen` (câu w2); con mèo `w3_cat` (giỏ "Không phải hoá thạch", SK-079).
   - bài một (SK-079): `t_rex` thêm chỗ dùng ở giỏ "Hoá thạch".
 - **Bài bốn dùng lại hình của bài này** (bảng hình dùng chung ở `_topic.md`): `tray_rock_print`, `tray_sand_prints`, `tray_rock_bone`, `tray_rock_egg`, `tray_rock_nest`, câu q4 (dụng cụ ở bãi đào). Khủng long đồ chơi (lựa chọn w1_toy bài bốn) trỏ thẳng về ảnh gốc `q6` bài một, không qua món `tray_toy`. Thẻ thưởng bài bốn ("Trứng khủng long", key `long_neck_egg`) dùng nguyên ảnh `tray_rock_egg` (trứng Dendroolithus), không ghép với vật nào để so kích thước (Duy chốt 10/11).

@@ -561,7 +561,7 @@ feedback.en: A fern is a plant. It grows in shade.
 feedback.vi: Dương xỉ là cây, mọc ở chỗ râm.
 label.en: fern
 label.vi: dương xỉ
-image.brief: Dùng lại hình `tray_fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
+image.brief: Dùng lại hình `fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
 image.alt.en: A fern
 image.alt.vi: Cây dương xỉ
 

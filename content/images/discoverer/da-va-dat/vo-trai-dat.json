@@ -2,7 +2,7 @@
   "note": "SK-063 (designer, agent) 22/11: bài 13 mới. Năm hình giấy cắt style E theo brief (explore_under_feet, ba lựa chọn q4, thẻ mountain_roots_card), ba hình vẽ q5 (trứng, cam, dưa hấu, cùng nét giấy cắt), ảnh chụp cho kệ Chơi, đáy biển, tàu; hình ghép explore_thick_thin. Mỗi câu một kiểu hình.",
   "images": {
     "w1": {
-      "same_as": "tray.tray_road_cut",
+      "same_as": "q3",
       "lesson": "da-va-dat/duoi-lop-dat-la-gi"
     },
     "w1.w1_bedrock": {
@@ -66,10 +66,10 @@
         "file": "content/images/composed/da-va-dat/vo-trai-dat.learn.explore.explore_thick_thin.jpg",
         "parts": [
           {
-            "same_as": "tray.tray_himalaya"
+            "same_as": "arrange.tray_himalaya"
           },
           {
-            "same_as": "tray.tray_deep_ocean"
+            "same_as": "arrange.tray_deep_ocean"
           }
         ]
       },
@@ -80,7 +80,7 @@
       "same_as": "reward.deep_hole",
       "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
     },
-    "tray.tray_himalaya": {
+    "arrange.tray_himalaya": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Himalayas,_Cholatse,_Nepal.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Himalayas%2C_Cholatse%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -96,23 +96,7 @@
       },
       "note": "Designer (agent) 22/11: dãy Hy-ma-lay-a (vùng núi Cholatse, Nepal) phủ tuyết, trời xanh, chụp xa; không người, lều, cờ. Cắt vuông lấy đỉnh lớn."
     },
-    "tray.tray_moon": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_15_St._2_boulder.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Apollo_15_St._2_boulder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Apollo 15 St. 2 boulder",
-      "author": "NASA",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Apollo_15_St._2_boulder.jpg",
-      "crop": {
-        "left": 0.02,
-        "top": 0.22,
-        "width": 0.7,
-        "height": 0.7
-      },
-      "note": "Designer (agent) 22/11: mặt đất Mặt Trăng xám đầy đá với một tảng đá lớn (Apollo 15, ảnh NASA, phạm vi công cộng); cắt vuông bỏ que đo màu ở mép phải; không nhà du hành, cờ, xe, logo. (Ảnh Apollo 14 nhỏ 904 px bị Commons trả HTTP 429 khi tải gốc nên đổi.)"
-    },
-    "tray.tray_plain": {
+    "arrange.tray_plain": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_(f640b4aeb8354a1a9561ce0e74d4d4a8).JPG",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_%28f640b4aeb8354a1a9561ce0e74d4d4a8%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -128,7 +112,7 @@
       },
       "note": "Designer (agent) 22/11: đồng cỏ phẳng rộng tới chân trời (Comanche National Grassland, Colorado; ảnh National Trails Office, phạm vi công cộng); không núi, không biển, không người, nhà, dây điện. Cắt vuông."
     },
-    "tray.tray_deep_ocean": {
+    "arrange.tray_deep_ocean": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_(1).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -143,75 +127,6 @@
         "height": 1.0
       },
       "note": "Designer (agent) 22/11: mặt Thái Bình Dương xanh thẫm tới chân trời, không đất liền, đảo hay thuyền. Cắt vuông."
-    },
-    "tray.tray_clouds": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cloud-shrouded_mountain_in_Banff_(Unsplash).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Cloud-shrouded_mountain_in_Banff_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cloud-shrouded mountain in Banff (Unsplash)",
-      "author": "Chris Osmond chrisosmond",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.177,
-        "top": 0.0,
-        "width": 0.646,
-        "height": 1.0
-      },
-      "note": "Designer (agent) 22/11: mây trắng dày phủ gần kín một ngọn núi (Banff, Canada; Unsplash, CC0), chụp xa; không người, không chữ. Cắt vuông."
-    },
-    "tray.tray_andes": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2._El_Aconcagua_nevado_desde_un_avi%C3%B3n._Cordillera_de_los_Andes._Argentina.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/2._El_Aconcagua_nevado_desde_un_avi%C3%B3n._Cordillera_de_los_Andes._Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "2. El Aconcagua nevado desde un avión. Cordillera de los Andes. Argentina",
-      "author": "CARLOS TEIXIDOR CADENAS",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.225,
-        "top": 0.0,
-        "width": 0.75,
-        "height": 1.0
-      },
-      "note": "Designer (agent) 22/11: dãy An-đét (quanh đỉnh Aconcagua, Ác-hen-ti-na) chụp từ máy bay: núi đá trơ, đỉnh có tuyết; khác ảnh tray_himalaya (không phủ tuyết dày); không người, không đường. Cắt vuông."
-    },
-    "tray.tray_rice": {
-      "same_as": "q2.q2_rice",
-      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
-    },
-    "tray.tray_iceberg": {
-      "source": "Openverse/StockSnap",
-      "openverse_id": "497100cb-0f9f-4354-ab79-0f643f454b15",
-      "source_url": "https://stocksnap.io/photo/iceberg-ocean-SADCRYGJ8O",
-      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/SADCRYGJ8O.jpg",
-      "title": "Iceberg Ocean",
-      "author": "Travel Photographer",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.287,
-        "top": 0.0,
-        "width": 0.666,
-        "height": 1.0
-      },
-      "note": "Designer (agent) 22/11: tảng băng trôi trắng nổi trên biển xanh, chụp xa (StockSnap, CC0; Openverse); không tàu, không người. Cắt vuông quanh tảng băng."
-    },
-    "tray.tray_whale_ocean": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sperm_whale_starting_to_dive_(1).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sperm_whale_starting_to_dive_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sperm whale starting to dive (1)",
-      "author": "David Csepp, NOAA/NMFS/AKFSC/ABL",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Sperm_whale_starting_to_dive_(1).jpg",
-      "crop": {
-        "left": 0.124,
-        "top": 0.0,
-        "width": 0.592,
-        "height": 1.0
-      },
-      "note": "Designer (agent) 22/11: đuôi cá nhà táng nhô lên giữa đại dương trước khi lặn (ảnh NOAA, phạm vi công cộng); không đất liền, thuyền, người. Cắt vuông quanh đuôi."
     },
     "q1": {
       "same_as": "vocab.crust",
@@ -234,7 +149,20 @@
       "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
     },
     "q2.q2_mountains": {
-      "same_as": "tray.tray_andes"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2._El_Aconcagua_nevado_desde_un_avi%C3%B3n._Cordillera_de_los_Andes._Argentina.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/2._El_Aconcagua_nevado_desde_un_avi%C3%B3n._Cordillera_de_los_Andes._Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "2. El Aconcagua nevado desde un avión. Cordillera de los Andes. Argentina",
+      "author": "CARLOS TEIXIDOR CADENAS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.225,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: dãy An-đét (quanh đỉnh Aconcagua, Ác-hen-ti-na) chụp từ máy bay: núi đá trơ, đỉnh có tuyết; khác ảnh tray_himalaya (không phủ tuyết dày); không người, không đường. Cắt vuông. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_andes` chuyển về lựa chọn `q2_mountains`."
     },
     "q2.q2_ocean_floor": {
       "source": "Wikimedia Commons",
@@ -260,16 +188,29 @@
       "same_as": "learn.explore.explore_under_feet"
     },
     "q3.q3_mountains": {
-      "same_as": "tray.tray_himalaya"
+      "same_as": "arrange.tray_himalaya"
     },
     "q3.q3_ocean": {
-      "same_as": "tray.tray_deep_ocean"
+      "same_as": "arrange.tray_deep_ocean"
     },
     "q3.q3_plain": {
-      "same_as": "tray.tray_plain"
+      "same_as": "arrange.tray_plain"
     },
     "q3.q3_whale": {
-      "same_as": "tray.tray_whale_ocean"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sperm_whale_starting_to_dive_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sperm_whale_starting_to_dive_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sperm whale starting to dive (1)",
+      "author": "David Csepp, NOAA/NMFS/AKFSC/ABL",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sperm_whale_starting_to_dive_(1).jpg",
+      "crop": {
+        "left": 0.124,
+        "top": 0.0,
+        "width": 0.592,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: đuôi cá nhà táng nhô lên giữa đại dương trước khi lặn (ảnh NOAA, phạm vi công cộng); không đất liền, thuyền, người. Cắt vuông quanh đuôi. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_whale_ocean` chuyển về lựa chọn `q3_whale`."
     },
     "q4": {
       "same_as": "learn.explore.explore_thick_thin"
@@ -346,7 +287,7 @@
       "same_as": "q2.q2_ocean_floor"
     },
     "vocab.thick": {
-      "same_as": "tray.tray_himalaya"
+      "same_as": "arrange.tray_himalaya"
     },
     "vocab.thin": {
       "own": {

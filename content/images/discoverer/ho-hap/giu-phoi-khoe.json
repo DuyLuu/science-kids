@@ -21,7 +21,7 @@
       "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "w1.w1_skipping": {
-      "same_as": "tray_rope",
+      "same_as": "q1.q1_skipping",
       "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "w2": {
@@ -87,7 +87,7 @@
       "note": "designer vẽ 10/11 (SVG, SK-036); kệ Chơi vẽ đủ chín món cho cùng kiểu"
     },
     "tray.tray_rope": {
-      "same_as": "tray_rope",
+      "same_as": "q1.q1_skipping",
       "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "tray.tray_cigarette": {
@@ -113,10 +113,6 @@
       },
       "title": "A green rice field",
       "note": "designer vẽ 10/11 (SVG, SK-036)"
-    },
-    "tray.tray_ball": {
-      "same_as": "tray_ball",
-      "lesson": "ho-hap/tho-khi-chay-nhay"
     },
     "tray.tray_coal": {
       "own": {
@@ -253,8 +249,12 @@
       "same_as": "tray.tray_park"
     },
     "vocab.healthy": {
-      "same_as": "tray_ball",
-      "lesson": "ho-hap/tho-khi-chay-nhay"
+      "own": {
+        "file": "content/images/own/ho-hap/football.jpg",
+        "method": "drawn"
+      },
+      "title": "A football on the grass",
+      "note": "SK-117 lô 4: bài 3 bỏ món bóng đá nên ảnh gốc chuyển sang từ healthy của bài lưu kho 04. designer vẽ 10/11 (SVG, SK-036)"
     },
     "reward.banyan": {
       "source": "Wikimedia Commons",

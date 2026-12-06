@@ -75,7 +75,7 @@
       "note": "Hka1987 (CC0), vũng nước Okaukuejo, Etosha (Na-mi-bi-a) mùa khô: vũng nước nhỏ giữa bãi đá khô, cây keo, thú ở xa rất nhỏ; không người, xe."
     },
     "learn.explore.explore_still_there": {
-      "same_as": "tray.tray_deep_ocean",
+      "same_as": "arrange.tray_deep_ocean",
       "lesson": "da-va-dat/vo-trai-dat"
     },
     "learn.explore.explore_salt_flat": {
@@ -342,7 +342,7 @@
       "note": "Cùng ảnh learn.explore.explore_evaporate, cắt riêng cho thẻ từ vựng 4:3."
     },
     "vocab.water_vapour": {
-      "same_as": "tray.tray_deep_ocean",
+      "same_as": "arrange.tray_deep_ocean",
       "lesson": "da-va-dat/vo-trai-dat"
     },
     "vocab.dry": {
@@ -350,8 +350,20 @@
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "vocab.puddle": {
-      "same_as": "tray.tray_puddle",
-      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puddle_on_the_track_...Portugal_(33302067164).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Puddle_on_the_track_...Portugal_%2833302067164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Puddle on the track ...Portugal (33302067164)",
+      "author": "peterichman from York, Yorkshire",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.288,
+        "top": 0.0,
+        "width": 0.664,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: vũng nước mưa trên đường đất phẳng giữa đồng (Bồ Đào Nha), chụp chéo; không người, không xe. Cắt vuông quanh vũng nước. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_puddle` (Đá và đất bài 12) chuyển về từ `puddle`."
     },
     "vocab.salt_flat": {
       "source": "Wikimedia Commons",

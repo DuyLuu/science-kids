@@ -28,15 +28,15 @@
       "lesson": "khung-long/khung-long-la-gi"
     },
     "w3": {
-      "same_as": "tray_cycad",
+      "same_as": "q3.q3_cycad",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "w3.w3_frog": {
-      "same_as": "tray_frog",
+      "same_as": "q3.q3_frog",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "w3.w3_mammoth": {
-      "same_as": "tray_mammoth",
+      "same_as": "q3.q3_mammoth",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "w3.w3_buffalo": {
@@ -296,7 +296,7 @@
       "note": "Khác ý brief: hộp sọ trưng bày trên nền đá trong tủ, không phải nằm trong đá ở bãi đào. Alt giữ được: «A skull with horns, partly in rock» (hộp sọ nằm lẫn trong đá, cây)."
     },
     "q4.q4_model": {
-      "same_as": "tray_longneck",
+      "same_as": "q1.q1_dinosaur",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q4.q4_hen_eggs": {

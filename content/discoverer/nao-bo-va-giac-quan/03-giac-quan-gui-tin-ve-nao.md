@@ -62,7 +62,7 @@ feedback.en: The heart pumps blood, not messages.
 feedback.vi: Tim bơm máu, không mang tin.
 label.en: heart
 label.vi: trái tim
-image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`
+image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`
 image.alt.en: A heart
 image.alt.vi: Trái tim
 
@@ -80,7 +80,7 @@ feedback.en: The stomach breaks down food.
 feedback.vi: Dạ dày lo tiêu hoá thức ăn.
 label.en: stomach
 label.vi: dạ dày
-image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`
+image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
 
@@ -93,7 +93,7 @@ recall_from.kind: lesson
 recall_from.lesson: nao-bo-va-giac-quan/day-than-kinh-truyen-tin
 prompt.en: The blue lines on your wrist are nerves.
 prompt.vi: Gân xanh ở cổ tay là dây thần kinh.
-image.brief: Dùng lại hình `day-than-kinh-truyen-tin/tray_veins`
+image.brief: [hình vẽ] Mặt trong cổ tay và lòng bàn tay của một người, vẽ gần thực tế, thấy vài đường gân xanh mờ dưới da; không có vết thương, không có máu, không có kim tiêm; nền kem trơn, cùng nét với bộ giác quan; không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_veins` bài `day-than-kinh-truyen-tin` về đây (SK-117 lô 5), giữ đúng hình đã vẽ; lựa chọn `q2_veins`, `q3_veins` dùng lại hình này.
 image.alt.en: Blue lines under the skin of a wrist
 image.alt.vi: Những đường gân xanh dưới da cổ tay
 answer: false
@@ -390,7 +390,7 @@ label.en: veins
 label.vi: mạch máu
 feedback.en: Veins carry blood around your body.
 feedback.vi: Mạch máu chở máu đi khắp người.
-image.brief: Dùng lại hình `day-than-kinh-truyen-tin/tray_veins`
+image.brief: Dùng lại hình `w2`
 image.alt.en: Blue lines under the skin of a wrist
 image.alt.vi: Những đường gân xanh dưới da cổ tay
 
@@ -407,7 +407,7 @@ label.en: wires
 label.vi: dây điện
 feedback.en: Wires carry electricity in a house, not a body.
 feedback.vi: Dây điện dẫn điện trong nhà, không ở trong người.
-image.brief: Dùng lại hình `day-than-kinh-truyen-tin/tray_wire`
+image.brief: [hình vẽ] Một đoạn dây điện bọc nhựa màu trắng cuộn nhẹ, vỏ còn nguyên, không lộ lõi đồng; một đầu là phích cắm nhựa trơn không nhãn hiệu, đầu kia khuất trong cuộn dây; vẽ gần thực tế; không có tia điện, không có ổ cắm, không có chữ; nền kem trơn, cùng nét với bộ giác quan. Ảnh gốc chuyển chỗ từ món khay cũ `tray_wire` bài `day-than-kinh-truyen-tin` về đây (SK-117 lô 5), giữ đúng hình đã vẽ.
 image.alt.en: A piece of electric wire
 image.alt.vi: Một đoạn dây điện
 
@@ -464,7 +464,7 @@ feedback.en: Veins carry blood, not messages.
 feedback.vi: Mạch máu chở máu, không mang tin.
 label.en: veins
 label.vi: mạch máu
-image.brief: Dùng lại hình `day-than-kinh-truyen-tin/tray_veins`
+image.brief: Dùng lại hình `w2`
 image.alt.en: Blue lines under the skin of a wrist
 image.alt.vi: Những đường gân xanh dưới da cổ tay
 
@@ -698,7 +698,7 @@ image.alt.vi: Cái lưỡi
 - **Cùng kiểu trong một câu:** w1 ba hình vẽ bộ cơ quan; q1 ba hình vẽ bộ giác quan; q2 ba hình vẽ của bài hai; q3 bốn hình vẽ cùng nét (lưỡi, mắt, dây thần kinh, gân xanh); q4 ba hình vẽ riêng, một vật nguyên cái, nền trơn; q5 ba hình vẽ quả nguyên, nền trơn, cùng cỡ.
 - **An toàn:** đèn giao thông không có số đếm ngược, không có xe biển số. Ảnh ngô nướng, sạp hoa quả không thấy mặt người bán. Bát phở không có biển quán. Bạn nhỏ bịt mắt chụp từ sau.
 - **Dùng lại trong bài:** `explore_send` (câu q2), `explore_taste` (câu q6, từ `taste`), `explore_five` (từ `sense`), `q1_tongue` (ô `explore_five`, câu q3, từ `tongue`, thẻ thưởng). `explore_join` không còn dùng lại ở câu q5 (rà chữ 10/11, N8).
-- **Dùng lại từ bài khác:** bài một `w1` (gà gáy), `w2` (hoa nhài, cả từ `smell`), `explore_move` (w1), `q2_brain` (w1), `w1_ear`, `w1_eye` (q1, q3); bài hai `tray_veins` (w2, q2, q3), `q4_nerve` (q2, q3), `tray_wire` (q2), `q5_hand` (ô `explore_five`); *Hô hấp* `duong-di-cua-khong-khi/tray_heart`, `tray_stomach` (w1), `tray_nose` (ô `explore_five`, từ `blocked_nose`).
+- **Dùng lại từ bài khác:** bài một `w1` (gà gáy), `w2` (hoa nhài, cả từ `smell`), `explore_move` (w1), `q2_brain` (w1), `w1_ear`, `w1_eye` (q1, q3); bài hai `q4_nerve` (q2, q3), `q5_hand` (ô `explore_five`); *Hô hấp* `tho-khi-chay-nhay/heart`, `duong-di-cua-khong-khi/stomach` (w1), `tray_nose` (ô `explore_five`, từ `blocked_nose`).
 - **Màu:** Học: năm giác quan `vang_hoe`, gửi về não `cham`, ghép lại `gi_dong`, mũi giúp nếm `do_son`. Giỏ: tai `cham`, mũi `vang_hoe`, da `gi_dong`.
 
 ## Ghi chú cho dev
