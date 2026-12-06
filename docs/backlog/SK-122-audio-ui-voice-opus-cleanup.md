@@ -1,6 +1,6 @@
 # SK-122 · Nợ nhỏ SK-119/SK-120: giọng mascot `ui-voice` sang Opus, README content-cli, dọn cache hỏng
 
-Trạng thái: done (lượt 12) · Ngày: 2026-12-06 · Phụ trách: dev (content-cli) + ios-dev (phát clip app-line) → tester · Tester: tester
+Trạng thái: done `697e633` (lượt 12) · Ngày: 2026-12-06 · Phụ trách: dev (content-cli) + ios-dev (phát clip app-line) → tester · Tester: tester
 Nguồn: lệnh Duy 06/12 (lượt 12); nợ ghi ở [SK-119](SK-119-audio-opus-trim-silence.md) dòng trạng thái và [SK-120](SK-120-shrink-images-heic.md).
 
 ## Mục tiêu

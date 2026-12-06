@@ -1,6 +1,6 @@
 # SK-120 · Thu nhỏ ảnh trong gói (HEIC hoặc JPEG nén lại)
 
-Trạng thái: done (lượt 12; hash commit pm điền) · Ngày: 2026-12-06 · Phụ trách: dev (content-cli) + ios-dev (giải mã) → tester · Tester: tester
+Trạng thái: done `c1f14a8` (lượt 12, tester 1 vòng; WebP 800/640/512, ảnh 392,6 → 158,7 MB, gói `1aabbff1478e`, `.app` Debug 880 → 657 MiB; còn: chưa xem iPad 13", lề trần 160 MB còn ~1,3 MB, check-pack ~19 phút) · Ngày: 2026-12-06 · Phụ trách: dev (content-cli) + ios-dev (giải mã) → tester · Tester: tester
 Nguồn: lệnh Duy 06/12 (thứ tự audio → ảnh → tách gói); [SK-119](SK-119-audio-opus-trim-silence.md).
 
 ## Mục tiêu
