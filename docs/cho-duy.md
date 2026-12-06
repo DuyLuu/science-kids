@@ -22,6 +22,9 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 - Lúc tester chạy lượt SK-118 trên iPhone 16 (`3E0435D8…`), CoreSimulator chết (Mach error -308, máy thiếu RAM: free swap 0,8–1,0 GB). iPhone 16 Pro `C8DEBDCD-…` trước đó Booted, sau đó Shutdown. Tester không gọi shutdown máy này; nhiều khả năng do CoreSimulator chết kéo theo. Duy kiểm lại phiên test app khác trên máy đó.
 - Đề nghị: khởi động lại Mac khi tiện (xem mục SK-118 bên dưới). Team đã hoãn lượt chạy lại SK-118 và gộp vào lượt test của ticket audio (SK-119) để chỉ dùng simulator một lần.
 
+### 1d. Nghe clip Opus trên máy thật (SK-119, không chặn)
+- Gói `5689896353cb` dùng Opus 16 kbps + cắt lặng như mẫu Duy duyệt. Simulator chỉ chứng minh giải mã được (chạy tắt tiếng). Duy nghe vài bài EN và VI trên iPhone thật khi build lại máy. 3 clip mẫu EN không trùng bit với mẫu Duy đã nghe (cùng thông số, cùng thời lượng, lệch 0,2–0,6% kích thước); VI trùng. Nếu nghe EN thấy khác mẫu, báo để dev rà.
+
 ### 1c. Hosting và băng thông khi tách gói tải theo chủ đề (SK-121)
 - Khi gói nội dung tải theo chủ đề từ Supabase Storage (thay vì nằm trong bản cài), dung lượng lưu trữ và băng thông tải xuống sẽ tính tiền theo gói Supabase. Cần Duy chọn: (a) Supabase Storage + CDN của Supabase (gói Pro, tính theo GB egress); (b) CDN khác (Cloudflare R2, egress miễn phí, có phí lưu trữ); (c) giữ toàn bộ nội dung trong bản cài tới sau beta.
 - **Khuyến nghị:** (c) tới beta (sau SK-119 + SK-120 bản cài dự kiến còn dưới ~700 MB), quyết (a)/(b) trước khi mở SK-121. Team chưa làm gì tốn tiền.

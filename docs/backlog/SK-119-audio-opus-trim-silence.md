@@ -1,6 +1,6 @@
 # SK-119 · Giảm dung lượng audio của gói: cắt lặng + Opus 16 kbps
 
-Trạng thái: done · Ngày: 2026-12-06 · Phụ trách: dev (content-cli) + ios-dev (phát `.caf` Opus) → tester · Tester: tester
+Trạng thái: done `e4d9ab5` (06/12, tester 2 vòng: vòng 1 chặn header caf 967 frames/packet do remux Ogg → caf, vòng 2 mã hoá thẳng ra caf 960; gói `5689896353cb`, audio 297.840.331 byte; nợ nhỏ: `ui-voice` còn m4a, README content-cli chưa có mục Opus, dọn ~800 MB cache bước 1 trong `content/.audio-opus`) · Ngày: 2026-12-06 · Phụ trách: dev (content-cli) + ios-dev (phát `.caf` Opus) → tester · Tester: tester
 Nguồn: Duy chốt 06/12/2026 sau khi nghe mẫu (`docs/audio-samples/`, không commit, không xoá); `technical-plan.md` B9 (dòng "Chuẩn hoá text trước TTS", sửa 06/12); [SK-113](SK-113-mute-audio-in-agent-runs.md) (cờ tắt tiếng).
 
 ## Mục tiêu

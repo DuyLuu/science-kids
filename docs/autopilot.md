@@ -16,8 +16,8 @@ Trạng thái: `todo` · `đang làm` · `done <hash>` · `chờ Duy` (xem `cho-
 
 | # | Ticket | Việc | Agent | Trạng thái |
 | --- | --- | --- | --- | --- |
-| A1 | [SK-118](backlog/SK-118-image-debt-after-target.md) | 9 brief con trỏ ảnh, `vocab.resin` crop, `tray_book` + `tray_blocked` vẽ/cắt lại, luật `cover_image_alt_missing` | dev, content-editor, designer, tester | **review**: gói `0c8f9aab8c8f`, validate 0 lỗi, images lệch 28 → 27; lượt iPhone 16 hỏng do CoreSimulator chết (thiếu RAM) → chạy lại trong lượt test SK-119, commit SK-118 trước |
-| A2 | [SK-119](backlog/SK-119-audio-opus-trim-silence.md) | **Duy ưu tiên 06/12:** audio gói cắt lặng + Opus 16 kbps (`.caf`), ≤ 350 MB (từ 1.466 MB) | dev, ios-dev, tester | đang làm |
+| A1 | [SK-118](backlog/SK-118-image-debt-after-target.md) | 9 brief con trỏ ảnh, `vocab.resin` crop, `tray_book` + `tray_blocked` vẽ/cắt lại, luật `cover_image_alt_missing` | dev, content-editor, designer, tester | **done `35e9a00`** (validate 0 lỗi, images lệch 28 → 27; lượt iPhone 16 đầu hỏng do CoreSimulator chết, phần SK-118 đạt trong lượt chung với SK-119) |
+| A2 | [SK-119](backlog/SK-119-audio-opus-trim-silence.md) | **Duy ưu tiên 06/12:** audio gói cắt lặng + Opus 16 kbps (`.caf`), ≤ 350 MB (từ 1.466 MB) | dev, ios-dev, tester | **done `e4d9ab5`** (2 vòng; gói `5689896353cb`; audio 1.537.590.753 → 297.840.331 byte, `pack/` 1,96 → 0,72 GB; iPhone 16: UI 9/9 + package 27/27, clip caf của gói `prepareToPlay` EN + VI). Nợ nhỏ: `ui-voice` còn m4a, README Opus, dọn cache bước 1 |
 | A3 | [SK-120](backlog/SK-120-shrink-images-heic.md) | Thu nhỏ ảnh trong gói (HEIC/JPEG nén lại) | dev, designer, ios-dev, tester | todo, sau A2 |
 | A4 | [SK-121](backlog/SK-121-download-pack-per-topic.md) | Tách gói tải theo chủ đề | dev, ios-dev, designer, tester | todo, sau A3; hosting/băng thông chờ Duy (`cho-duy.md` 1c) |
 | A5 | — | Nợ chất lượng còn lại: SK-112 mục E; 27 lệch khung; `image_small` 43; `last_not_capstone`, `topic_play_variety`; xoá `own/` lô 4 | | todo, sau A2 (Duy: không mở ticket nợ mới trước audio) |
@@ -159,6 +159,7 @@ Cây làm việc sạch (`git status` 0 dòng); mọi việc tới `0696bc3` đ�
 | 05/12 (lượt 9) | SK-117 lô 3 | content-editor, designer, dev gói `a4640f32a8dd`, ios-dev, tester | `bdef03b` |
 | 05–06/12 (lượt 9) | SK-109 | 2 content-editor, 2 designer, dev 2 lượt, ios-dev, tester 2 vòng (vòng 1 chặn `syllabus.json` thiếu `lesson_id`). Commit ghi đồng tác giả "Claude Opus 5" (cấu hình phiên tester), không amend | `28e5976` |
 | 05–06/12 (lượt 9) | SK-110 | 2 content-editor, 3 lượt designer, dev ids + validate; chưa tts/build | — |
+| 06/12 (lượt 11) | SK-118, SK-119 | SK-118: dev liệt kê, content-editor 9 brief, designer 3 ảnh, dev luật + build `0c8f9aab8c8f`; lượt iPhone 16 đầu CoreSimulator chết. SK-119 (Duy ưu tiên): dev Opus + build, ios-dev sniff `.caf`, tester vòng 1 bắt clip gói không phát (967 frames/packet), dev vòng 2, tester đạt | `35e9a00`, `e4d9ab5` |
 | 06/12 (lượt 10) | SK-110, SK-117 lô 4–5 | designer 8 hình Khởi động; 2 content-editor + 1 sửa con trỏ/q5; 2 designer (4 + 8 hình mới, 2 nền, ~35 bản cắt); dev SK-110 tts (EN 902 / VI 896), pipeline lô 4–5 + build `8c007520b447` (34/239), check-pack exit 0; ios-dev test; tester 12 UI + 14 Swift Testing pass / 0 fail. **Chạm đích 3 nhóm** | `942cad0`, `944e440` |
 | 02/12 (lượt 4) | SK-101 + SK-100b | designer 9 artboard, 15 token, 45 icon đồ dùng, 39 hình bài mẫu; dev schema + 17 mã + vector + gói `2159434a3473`; content-editor TEMPLATE + bài mẫu + #8 thêm 2 bài (Duy "Giữ cả 2"); ios-dev 3 vòng; tester 3 vòng | `7026a85` |
 
