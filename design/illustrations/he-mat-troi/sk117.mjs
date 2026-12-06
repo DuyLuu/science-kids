@@ -131,8 +131,8 @@ function nearFar43() {
   return doc(W, H, s, { seed: 13, bg: T.cham_deep });
 }
 function blocked() {
-  // khung vuông 640 quanh ngón cái (x 600, đèn y 436): bỏ bớt đường và cánh đồng hai bên, còn mép tóc bạn nhỏ ở góc trái dưới
-  const side = 640, x0 = 300, y0 = 128;
+  // SK-118: khung vuông 400 sát ngón cái (x 600, đèn y 436): ngón tay và quầng sáng chiếm giữa khung, bỏ tóc bạn nhỏ
+  const side = 400, x0 = 425, y0 = 270; // SK-118: cắt sát ngón cái và quầng đèn (trước 640 @ 300,128)
   return nearFar43().replace(`width="${W43}" height="${H43}" viewBox="0 0 ${W43} ${H43}"`, `width="${SQ}" height="${SQ}" viewBox="${x0} ${y0} ${side} ${side}"`);
 }
 

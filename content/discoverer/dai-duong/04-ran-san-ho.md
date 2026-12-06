@@ -563,7 +563,7 @@ feedback.en: Icy water is too cold for reef corals.
 feedback.vi: Nước băng giá quá lạnh với san hô tạo rạn.
 label.en: icy sea
 label.vi: biển băng giá
-image.brief: Dùng lại hình `tray_iceberg` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): iceberg floating sea
+image.brief: Dùng lại hình `q3_iceberg` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): iceberg floating sea
 image.alt.en: An iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trên biển
 

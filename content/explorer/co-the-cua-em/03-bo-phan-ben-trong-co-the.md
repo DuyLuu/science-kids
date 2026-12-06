@@ -461,7 +461,7 @@ image.alt.vi: Quả chuối chín
 #### item q4_mouth
 label.en: mouth
 label.vi: miệng
-image.brief: Dùng lại hình `tray_mouth` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: Dùng lại hình `q3_mouth` ở bài `co-the-cua-em/bo-phan-ben-ngoai-co-the`.
 image.alt.en: A mouth
 image.alt.vi: Cái miệng
 

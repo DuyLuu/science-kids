@@ -495,7 +495,7 @@ explanation_wrong.vi: Tảng băng trôi và tuyết là nước đã đóng bă
 correct: true
 label.en: iceberg
 label.vi: tảng băng trôi
-image.brief: Dùng lại hình `tray_iceberg` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): iceberg floating sea
+image.brief: Ảnh thật một tảng băng trôi nổi trên mặt biển, vách băng trắng, trời sáng; ảnh StockSnap CC0 `iceberg-ocean-SADCRYGJ8O`; không tàu, người, chữ. Từ khoá tìm ảnh (EN): iceberg floating sea
 image.alt.en: An iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trên biển
 
@@ -652,7 +652,7 @@ term.en: ice
 term.vi: băng
 example.en: An iceberg is a huge piece of ice.
 example.vi: Tảng băng trôi là một khối băng khổng lồ.
-image.brief: Dùng lại hình `tray_iceberg` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): iceberg floating sea
+image.brief: Dùng lại hình `q3_iceberg`. Từ khoá tìm ảnh (EN): iceberg floating sea
 image.alt.en: An iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trên biển
 > Explorer *Bắc Cực* có `ice` ở `core` (mức thấy); Discoverer chưa có. VI "băng" cho băng tự nhiên (Tên gọi).

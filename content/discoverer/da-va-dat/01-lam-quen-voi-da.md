@@ -466,7 +466,7 @@ feedback.en: An iceberg is frozen water, not rock.
 feedback.vi: Tảng băng là nước đông lại, không phải đá.
 label.en: iceberg
 label.vi: tảng băng trôi
-image.brief: Dùng lại hình `tray_iceberg` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): iceberg floating sea
+image.brief: Dùng lại hình `q3_iceberg` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): iceberg floating sea
 image.alt.en: An iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trên biển
 

@@ -308,7 +308,13 @@
       "author": "USDAgov",
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Cedar_Fire-California_(20160824-FS-LSC-1116).jpg",
-      "note": "Nhựa cây vàng cam trên vỏ cây (USDA, public domain); đổi tên trung tính."
+      "note": "Nhựa cây vàng cam trên vỏ cây (USDA, public domain); đổi tên trung tính. SK-118 (designer 06/12): ảnh gốc dọc 2:3 nên cắt dải ngang 4:3 quanh cục nhựa (top 0.38, cao 0.5) cho thẻ từ vựng.",
+      "crop": {
+        "left": 0,
+        "top": 0.38,
+        "width": 1,
+        "height": 0.5
+      }
     },
     "vocab.amber": {
       "source": "Wikimedia Commons",

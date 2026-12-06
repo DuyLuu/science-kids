@@ -59,6 +59,7 @@ export type IssueCode =
   | "alt_words_en"
   | "key_point_picture"
   | "cover_image_unknown"
+  | "cover_image_alt_missing"
   | "lesson_order_duplicate"
   | "lesson_block_age_group"
   | "read_passage_count"
@@ -145,6 +146,8 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   // Topic list thumbnail (design/play-ui/topic-lessons-spec.md 2.4-2.5): frontmatter cover_image names
   // an image key the lesson does not have. An error: build could not fill the asset.
   cover_image_unknown: "error",
+  // SK-118: the cover Image has no alt.en or alt.vi (the pack ships it as the topic list thumbnail).
+  cover_image_alt_missing: "error",
   // Two live lessons of one topic with the same `order`: list order and "Bài n" become ambiguous.
   // Archived lessons (SK-062) are left out, so a live lesson may reuse the number of an archived one.
   lesson_order_duplicate: "error",
@@ -288,7 +291,14 @@ function checkCoverImage(lesson: AgeDoc, push: Push): void {
   if (typeof cover?.image_key !== "string") return;
   const key = cover.image_key;
   const refs = imageRefs("lesson", lesson.data);
-  if (refs.some((ref) => ref.key === key)) return;
+  const found = refs.find((ref) => ref.key === key);
+  if (found) {
+    const alt = found.image.alt as { en?: unknown; vi?: unknown } | undefined;
+    const blank = (v: unknown) => typeof v !== "string" || v.trim() === "";
+    const missing = [blank(alt?.en) ? "alt.en" : "", blank(alt?.vi) ? "alt.vi" : ""].filter(Boolean);
+    if (missing.length) push(lesson, "/cover_image", "cover_image_alt_missing", `cover_image: ${key}: hình này thiếu ${missing.join(" và ")}; điền alt EN và VI cho hình trước khi dùng làm ảnh bìa`);
+    return;
+  }
   const hint = findRef(refs, key.slice(key.lastIndexOf(".") + 1));
   const legacy = legacyTrayKeyRefs(lesson.data).some((ref) => ref.key === key);
   const why = legacy ? "đây là hình của khay cũ đã bỏ (SK-078), không vào gói" : "bài không có hình mang khoá này";

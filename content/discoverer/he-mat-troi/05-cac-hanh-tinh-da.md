@@ -100,7 +100,7 @@ feedback.en: Ice floats on the sea, above the crust.
 feedback.vi: Băng nổi trên biển, nằm bên trên lớp vỏ.
 label.en: ice
 label.vi: băng
-image.brief: Dùng lại hình `tray_iceberg` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): iceberg floating sea
+image.brief: Dùng lại hình `q3_iceberg` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): iceberg floating sea
 image.alt.en: An iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trên biển
 

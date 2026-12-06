@@ -410,7 +410,7 @@ feedback.en: Your mouth helps you eat and talk.
 feedback.vi: Miệng giúp em ăn và nói.
 label.en: mouth
 label.vi: miệng
-image.brief: Dùng lại hình `tray_mouth` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.brief: [hình vẽ] Miệng nhìn nghiêng, nguồn `own/co-the-cua-em/mouth.5x2.jpg`.
 image.alt.en: A mouth
 image.alt.vi: Cái miệng
 

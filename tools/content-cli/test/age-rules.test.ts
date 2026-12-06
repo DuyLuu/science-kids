@@ -8,6 +8,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { after, before, describe, test } from "node:test";
 import { validateDocuments } from "@science-kids/content-schema/validate";
+import { imageRefs } from "../src/images/slots.ts";
 import { loadRules } from "../src/build/rules.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
 import { checkAgeRules, reuseLookupOf, correctSpreadLimit, countWords, EXPLORER_ARRANGE_MAX_SLOTS, labelWords, FACT_NUMBER_RULES, FACT_UNITS_VI, factDegreesVi, factNumbers, factUnits, factUnitsVi, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
@@ -95,6 +96,7 @@ describe("bảng mã và bảng format → bản app", () => {
       key_point_picture: "warning",
       // Topic list thumbnails (topic-lessons-spec 2.5): cover_image key, two live lessons with one order.
       cover_image_unknown: "error",
+      cover_image_alt_missing: "error",
       lesson_order_duplicate: "error",
       // SK-101: Scientist blocks (levels pinned with reasons in test/scientist.test.ts).
       lesson_block_age_group: "warning",
@@ -1043,6 +1045,24 @@ describe("cover_image_unknown và lesson_order_duplicate (topic-lessons-spec 2.5
     const legacy = codes(tray, "cover_image_unknown");
     assert.equal(legacy.length, 1);
     assert.match(legacy[0]!.message, /khay cũ đã bỏ/);
+  });
+
+  test("cover_image_alt_missing (SK-118): hình bìa có alt en+vi thì không báo; thiếu hoặc rỗng một trong hai thì lỗi ở /cover_image", () => {
+    const run = (edit: (image: Record<string, any>) => void) => {
+      const list = docs();
+      list[1]!.data.cover_image = { image_key: "learn.explore.explore_carb" };
+      const ref = imageRefs("lesson", list[1]!.data).find((r) => r.key === "learn.explore.explore_carb")!;
+      edit(ref.image as Record<string, any>);
+      return codes(list, "cover_image_alt_missing");
+    };
+    assert.deepEqual(run(() => {}), []);
+    const noVi = run((image) => (image.alt.vi = "  "));
+    assert.deepEqual(noVi.map(({ pointer, severity }) => [pointer, severity]), [["/cover_image", "error"]]);
+    assert.match(noVi[0]!.message, /thiếu alt\.vi;/);
+    assert.match(run((image) => (image.alt.en = ""))[0]!.message, /thiếu alt\.en;/);
+    assert.match(run((image) => (image.alt = { en: "", vi: "" }))[0]!.message, /thiếu alt\.en và alt\.vi;/);
+    // No cover_image: nothing to report, even if the picture has no alt.
+    assert.deepEqual(codes(docs(), "cover_image_alt_missing"), []);
   });
 
   test("order trùng trong chủ đề: lỗi ở /order của cả hai bài; bài lưu kho không tính; chủ đề khác không tính", () => {

@@ -404,7 +404,7 @@ label.en: iceberg
 label.vi: tảng băng trôi
 feedback.en: An iceberg floats in the sea. It does not slide.
 feedback.vi: Tảng băng trôi nổi trên biển, không trượt xuống núi.
-image.brief: Dùng lại hình `tray_iceberg` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): iceberg floating sea
+image.brief: Dùng lại hình `q3_iceberg` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): iceberg floating sea
 image.alt.en: An iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trên biển
 
@@ -597,7 +597,7 @@ term.en: iceberg
 term.vi: tảng băng trôi
 example.en: An iceberg floats with most of it underwater.
 example.vi: Tảng băng trôi nổi, phần lớn nằm dưới nước.
-image.brief: Dùng lại hình `tray_iceberg` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): iceberg floating sea
+image.brief: Dùng lại hình `q3_iceberg` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): iceberg floating sea
 image.alt.en: An iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trên biển
 
