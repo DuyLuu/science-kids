@@ -405,13 +405,16 @@ struct TestPack {
         let width: Int
         let height: Int
         let credit: [String: Any]?
+        /// File extension in the pack (`jpg` before SK-120, `webp` from SK-120).
+        var ext: String = "jpg"
 
         var sha256: String { ContentPack.sha256Hex(data) }
+        var path: String { "assets/\(sha256).\(ext)" }
     }
 
     /// A pack written the way content-cli writes one (SK-015 format), from the schema fixtures:
     /// every string of the topic title, lesson title and objective gets a fake "clip" (some
-    /// bytes) named by its sha256. SK-033: `images` go in as `assets/<sha256>.jpg`, `kind:
+    /// bytes) named by its sha256. SK-033: `images` go in as `assets/<sha256>.<ext>` (`jpg`, or `webp` SK-120), `kind:
     /// "image"`, with `width`, `height` and `credit`; `lessonEdit` points the lesson's pictures at them.
     static func made(
         images: [Image] = [],
@@ -448,7 +451,7 @@ struct TestPack {
         lesson["title"] = try voiced(lesson["title"])
         lesson["objective"] = try voiced(lesson["objective"])
         for image in images {
-            let path = "assets/\(image.sha256).jpg"
+            let path = image.path
             try image.data.write(to: root.appendingPathComponent(path))
             var entry: [String: Any] = [
                 "sha256": image.sha256, "size": image.data.count, "kind": "image", "path": path,

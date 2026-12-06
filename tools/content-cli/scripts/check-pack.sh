@@ -1,5 +1,7 @@
 #!/bin/sh
 # Kiểm một gói do `content-cli build` tạo, độc lập với code của build (shasum, stat, jq, grep; ảnh: sips của macOS).
+# SK-120: ảnh là WebP (CHECK_PACK_IMAGE=jpg cho gói cũ build --image-format jpeg, chỉ dùng cho test của content-cli);
+#   CHECK_PACK_IMAGE_COUNT=<n>: số ảnh phải đúng n (SK-120: 5659, đổi chỉ khi gói thay đổi hợp lệ).
 # Ảnh: nguồn ngoài (6 trường credit), hình ghép (source "composed") và hình tự vẽ (source "Science Kids").
 # Cách dùng: sh tools/content-cli/scripts/check-pack.sh [thư mục gói, mặc định content/.build/pack]
 # Exit 0 = khớp hết, 1 = có chỗ lệch.
@@ -92,7 +94,9 @@ for p in $(jq -r '.topics[].path' "$MANIFEST"); do
   [ "$briefs" = 0 ] && [ "$missing" = 0 ] || fail=1
 done
 jq -r '.. | objects | select(has("audio")) | .audio | to_entries[] | .value' $(jq -r '.topics[].path' "$MANIFEST" | sed "s|^|$PACK/|") "$MANIFEST" | LC_ALL=C sort -u > "$TMP/all-audio"
-# Image (SK-033) = object có "alt"; asset của nó là sha256 của assets/<sha256>.jpg.
+# Image (SK-033) = object có "alt"; asset của nó là sha256 của assets/<sha256>.webp (SK-120; .jpg với CHECK_PACK_IMAGE=jpg).
+IMG_EXT=${CHECK_PACK_IMAGE:-webp}
+[ "$IMG_EXT" = webp ] || [ "$IMG_EXT" = jpg ] || { echo "CHECK_PACK_IMAGE phải là webp hoặc jpg"; exit 1; }
 jq -r '.. | objects | select(has("alt")) | .asset // empty' $(jq -r '.topics[].path' "$MANIFEST" | sed "s|^|$PACK/|") | LC_ALL=C sort -u > "$TMP/all-images"
 files=0
 [ -d "$PACK/assets" ] && files=$(find "$PACK/assets" -type f | wc -l | tr -d ' ')
@@ -109,8 +113,10 @@ for lang in $(jq -r '.assets[] | select(.kind == "audio") | .lang' "$MANIFEST" |
   [ "$in_manifest" = "$in_packs" ] || fail=1
 done
 
-# 5. Ảnh (SK-033): mỗi image.asset trong pack.json có dòng kind image trong manifest và file .jpg; manifest không thừa ảnh.
-#    Mỗi ảnh: JPEG, không EXIF/ICC, cạnh dài <= 1024, width/height đúng file, credit đủ 6 trường, giấy phép hợp quy tắc.
+# 5. Ảnh (SK-033, SK-120): mỗi image.asset trong pack.json có dòng kind image trong manifest và file .webp; manifest không thừa ảnh.
+#    Mỗi ảnh: WebP (RIFF....WEBP), không EXIF/ICC/XMP, cạnh dài <= trần theo vai trò (800/640/512, xem ROLE_EDGES trong
+#    src/images-webp.ts; asset nhiều vai trò lấy trần lớn nhất; vai trò lạ 800), width/height đúng file, giải mã được,
+#    credit đủ 6 trường, giấy phép hợp quy tắc.
 #    Hình ghép (credit.source = "composed", dev 10/11): title, author, license; changes có "composed";
 #    parts không rỗng, mỗi part đủ 6 trường, giấy phép hợp quy tắc, URL https, không phải hình ghép;
 #    part tự vẽ (source "Science Kids"): title, author/license "Science Kids", không URL;
@@ -128,20 +134,45 @@ LICENSE_RE='^(CC0 1\.0|Public domain|PDM 1\.0|CC BY [1-4]\.[05]( [a-z]{2,}(-[a-z
 OWN='Science Kids'
 OWN_METHODS='["drawn"]'
 bad_images=0
-jq -r '.assets[] | select(.kind == "image") | [.path, .width, .height] | @tsv' "$MANIFEST" > "$TMP/image-rows"
-while IFS="$(printf '\t')" read -r p w h; do
+# Trần cạnh dài theo vai trò (độc lập với code build): đường JSON của mỗi Image trong pack.json -> trần; mỗi hash lấy max.
+# Trần của cover_image (có asset, không có alt) là 800.
+for p in $(jq -r '.topics[].path' "$MANIFEST"); do
+  jq -r '
+    def edge: if . == "/learn/*/groups/*/image" or . == "/learn/*/paragraphs/*/image" or . == "/experiment/steps/*/image" or . == "/open_response/image" or . == "/play/background_image" then 800
+      elif . == "/quiz/*/image" or . == "/warmup/*/image" or . == "/quiz/*/options/*/image" or . == "/warmup/*/options/*/image" or . == "/learn/*/stop_and_think/options/*/image" or . == "/experiment/predict/options/*/image" or . == "/experiment/observe/options/*/image" or . == "/play/items/*/image" or . == "/reward/collectible/image" then 640
+      elif . == "/vocab/*/image" or . == "/play/cards/*/image" or . == "/play/groups/*/image" or . == "/quiz/*/bank/*/image" or . == "/warmup/*/bank/*/image" or . == "/quiz/*/items/*/image" or . == "/quiz/*/cards/*/image" or . == "/quiz/*/chart/bars/*/image" then 512
+      else 800 end;
+    . as $root
+    | [paths(type == "object" and has("asset") and (has("alt") or (.image_key? != null)))] | .[]
+    | . as $path | ($root | getpath($path)) as $node
+    | ($path | map(tostring)) as $parts
+    | (if ($parts | last) == "cover_image" then 800 else ("/" + ($parts | join("/") | gsub("/[0-9]+(?=/|$)"; "/*"))) | edge end) as $e
+    | "\($node.asset)\t\($e)"' "$PACK/$p"
+done | LC_ALL=C sort | awk -F'\t' '{ if (!($1 in m) || $2 + 0 > m[$1] + 0) m[$1] = $2 } END { for (h in m) print h "\t" m[h] }' > "$TMP/ceilings"
+# Chỉ phần ảnh của manifest (nhỏ hơn nhiều: audio chiếm ~90% asset) cho các jq theo từng ảnh bên dưới.
+IMGMAN="$TMP/images-manifest.json"
+jq '{assets: [.assets[] | select(.kind == "image")]}' "$MANIFEST" > "$IMGMAN"
+jq -r '.assets[] | select(.kind == "image") | [.path, .width, .height, .sha256] | @tsv' "$MANIFEST" | awk -F'\t' 'NR == FNR { c[$1] = $2; next } { print $1 "\t" $2 "\t" $3 "\t" $4 "\t" (($4 in c) ? c[$4] : "?") }' "$TMP/ceilings" - > "$TMP/image-rows"
+while IFS="$(printf '\t')" read -r p w h sha ceil; do
   f="$PACK/$p"
   problem=""
-  case "$p" in assets/*.jpg) ;; *) problem="$problem đuôi không phải .jpg;" ;; esac
+  case "$p" in assets/*."$IMG_EXT") ;; *) problem="$problem đuôi không phải .$IMG_EXT;" ;; esac
   [ -f "$f" ] || { echo "  $p: thiếu file"; bad_images=$((bad_images + 1)); continue; }
-  [ "$(head -c 3 "$f" | od -An -tx1 | tr -d ' \n')" = "ffd8ff" ] || problem="$problem không phải JPEG;"
-  if head -c 65536 "$f" | LC_ALL=C grep -a -q -e 'Exif' -e 'ICC_PROFILE'; then problem="$problem còn EXIF hoặc ICC;"; fi
+  if [ "$IMG_EXT" = webp ]; then
+    # RIFF....WEBP: 52494646, 4 byte cỡ, 57454250
+    [ "$(head -c 12 "$f" | od -An -tx1 | tr -d ' \n' | sed 's/^\(........\)........\(........\)$/\1\2/')" = "5249464657454250" ] || problem="$problem không phải WebP (RIFF....WEBP);"
+    if head -c 65536 "$f" | LC_ALL=C grep -a -q -e 'EXIF' -e 'ICCP' -e 'XMP '; then problem="$problem còn EXIF, ICC hoặc XMP;"; fi
+    if [ "$ceil" = "?" ]; then problem="$problem không tìm thấy vai trò trong pack.json;"; elif [ "$w" -gt "$ceil" ] || [ "$h" -gt "$ceil" ]; then problem="$problem cạnh dài ${w}x${h} > trần vai trò $ceil;"; fi
+  else
+    [ "$(head -c 3 "$f" | od -An -tx1 | tr -d ' \n')" = "ffd8ff" ] || problem="$problem không phải JPEG;"
+    if head -c 65536 "$f" | LC_ALL=C grep -a -q -e 'Exif' -e 'ICC_PROFILE'; then problem="$problem còn EXIF hoặc ICC;"; fi
+    [ "$w" -le 1024 ] && [ "$h" -le 1024 ] || problem="$problem cạnh dài > 1024;"
+  fi
   if command -v sips > /dev/null 2>&1; then
     dims=$(sips -g pixelWidth -g pixelHeight "$f" 2> /dev/null | awk '/pixelWidth/ { w = $2 } /pixelHeight/ { h = $2 } END { print w " " h }')
     [ "$dims" = "$w $h" ] || problem="$problem manifest ghi ${w}x${h}, file là ${dims};"
   fi
-  [ "$w" -le 1024 ] && [ "$h" -le 1024 ] || problem="$problem cạnh dài > 1024;"
-  source=$(jq -r --arg p "$p" '.assets[] | select(.path == $p) | .credit.source // ""' "$MANIFEST")
+  source=$(jq -r --arg p "$p" '.assets[] | select(.path == $p) | .credit.source // ""' "$IMGMAN")
   if [ "$source" = "composed" ]; then
     composed_problem=$(jq -r --arg p "$p" --arg re "$LICENSE_RE" --arg own "$OWN" '
       def filled: type == "string" and length > 0;
@@ -174,7 +205,7 @@ while IFS="$(printf '\t')" read -r p w h; do
                 (if .source == "composed" then " part \"\($t)\" lại là hình ghép;" else empty end)
               end),
           (if $has_by and (($c.license | by) | not) then " có part CC BY mà giấy phép hình ghép là \"\($c.license)\" (phải là CC BY);" else empty end)
-        ] | join("")' "$MANIFEST")
+        ] | join("")' "$IMGMAN")
     problem="$problem$composed_problem"
   elif [ "$source" = "$OWN" ]; then
     own_problem=$(jq -r --arg p "$p" --arg own "$OWN" --argjson methods "$OWN_METHODS" '
@@ -186,10 +217,10 @@ while IFS="$(printf '\t')" read -r p w h; do
           (if ($c.license_url | blank) and ($c.source_url | blank) then empty else " hình tự vẽ không có license_url hay source_url;" end),
           (if ($c | has("parts")) then " hình tự vẽ không có parts;" else empty end),
           (if (($c.changes | type) == "array") and ([$c.changes[] | . as $m | $methods | index($m)] | any) then empty else " changes của hình tự vẽ thiếu cách làm (\($methods | join(", ")));" end)
-        ] | join("")' "$MANIFEST")
+        ] | join("")' "$IMGMAN")
     problem="$problem$own_problem"
   else
-    credit=$(jq -r --arg p "$p" '.assets[] | select(.path == $p) | .credit | [.title, .author, .license, .license_url, .source, .source_url] | map(. // "" | tostring) | @tsv' "$MANIFEST")
+    credit=$(jq -r --arg p "$p" '.assets[] | select(.path == $p) | .credit | [.title, .author, .license, .license_url, .source, .source_url] | map(. // "" | tostring) | @tsv' "$IMGMAN")
     license=$(printf '%s' "$credit" | cut -f3)
     printf '%s' "$credit" | awk -F'\t' '{ for (i = 1; i <= 6; i++) if ($i == "") exit 1 }' || problem="$problem credit thiếu trường;"
     printf '%s\n' "$license" | grep -E -q "$LICENSE_RE" || problem="$problem giấy phép \"$license\" không hợp quy tắc;"
@@ -206,8 +237,38 @@ kinds=""
 [ "$own_count" = 0 ] || kinds="${kinds:+$kinds; }$own_count hình tự vẽ"
 composed_note=""
 [ -z "$kinds" ] || composed_note=" ($kinds)"
-echo "ảnh: $(wc -l < "$TMP/image-rows" | tr -d ' ') file kiểm JPEG, metadata, kích thước, credit, giấy phép$composed_note · lỗi: $bad_images"
+echo "ảnh: $(wc -l < "$TMP/image-rows" | tr -d ' ') file kiểm định dạng $IMG_EXT, metadata, trần cạnh dài, kích thước, credit, giấy phép$composed_note · lỗi: $bad_images"
 [ "$bad_images" = 0 ] || fail=1
+
+# 5b. SK-120: không còn ảnh đuôi khác; số ảnh đúng (CHECK_PACK_IMAGE_COUNT); giải mã thật ~100 ảnh đều khoảng cách
+#     (dwebp, hoặc sips nếu không có dwebp), và kích thước giải mã đúng manifest; thống kê dung lượng theo cạnh dài.
+if [ "$IMG_EXT" = webp ]; then OTHER_IMG=jpg; else OTHER_IMG=webp; fi
+other_img_files=$(find "$PACK/assets" -type f -name "*.$OTHER_IMG" 2> /dev/null | wc -l | tr -d ' ')
+img_files=$(find "$PACK/assets" -type f -name "*.$IMG_EXT" 2> /dev/null | wc -l | tr -d ' ')
+img_assets=$(jq '[.assets[] | select(.kind == "image")] | length' "$MANIFEST")
+echo "ảnh: $img_files file .$IMG_EXT · $other_img_files file .$OTHER_IMG · $img_assets asset ảnh trong manifest"
+[ "$other_img_files" = 0 ] && [ "$img_files" = "$img_assets" ] || { echo "ảnh: còn .$OTHER_IMG hoặc số .$IMG_EXT khác manifest"; fail=1; }
+if [ -n "${CHECK_PACK_IMAGE_COUNT:-}" ]; then
+  [ "$img_assets" = "$CHECK_PACK_IMAGE_COUNT" ] && echo "ảnh: số ảnh = $CHECK_PACK_IMAGE_COUNT như yêu cầu" || { echo "ảnh: có $img_assets ảnh, yêu cầu $CHECK_PACK_IMAGE_COUNT (chỉ đổi khi gói thay đổi hợp lệ, ghi lý do vào ticket)"; fail=1; }
+fi
+if [ "$IMG_EXT" = webp ] && { command -v dwebp > /dev/null 2>&1 || command -v sips > /dev/null 2>&1; }; then
+  total_img=$(wc -l < "$TMP/image-rows" | tr -d ' ')
+  step=$(( total_img / 100 )); [ "$step" -ge 1 ] || step=1
+  awk -F'\t' -v s="$step" 'NR % s == 1 || s == 1 { print $1 "\t" $2 "\t" $3 }' "$TMP/image-rows" > "$TMP/image-sample"
+  decoded=0; bad_dec=0
+  while IFS="$(printf '\t')" read -r p w h; do
+    decoded=$((decoded + 1))
+    if command -v dwebp > /dev/null 2>&1; then
+      info=$(dwebp -quiet -o "$TMP/dec.png" "$PACK/$p" 2>&1 && sips -g pixelWidth -g pixelHeight "$TMP/dec.png" 2> /dev/null | awk '/pixelWidth/ { w = $2 } /pixelHeight/ { h = $2 } END { print w " " h }') || info="lỗi giải mã"
+    else
+      info=$(sips -g pixelWidth -g pixelHeight "$PACK/$p" 2> /dev/null | awk '/pixelWidth/ { w = $2 } /pixelHeight/ { h = $2 } END { print w " " h }')
+    fi
+    [ "$info" = "$w $h" ] || { echo "  $p: giải mã -> \"$info\", manifest ${w}x${h}"; bad_dec=$((bad_dec + 1)); }
+  done < "$TMP/image-sample"
+  echo "ảnh: giải mã thử $decoded ảnh WebP (đều khoảng cách), kích thước đúng manifest · lỗi: $bad_dec"
+  [ "$decoded" -ge 1 ] && [ "$bad_dec" = 0 ] || fail=1
+fi
+jq -r '.assets[] | select(.kind == "image") | [(if .width > .height then .width else .height end), .size] | @tsv' "$MANIFEST" | awk -F'\t' '{ k = ($1 > 640) ? "641-800" : ($1 > 512 ? "513-640" : "<=512"); n[k]++; b[k] += $2; tn++; tb += $2 } END { for (e in n) printf "  cạnh dài %s: %d ảnh, %.1f MB\n", e, n[e], b[e] / 1e6; printf "  tổng: %d ảnh, %.1f MB\n", tn, tb / 1e6 }' | LC_ALL=C sort
 
 [ "$fail" = 0 ] && echo "OK" || echo "CÓ LỖI"
 exit "$fail"

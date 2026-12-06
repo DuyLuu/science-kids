@@ -10,7 +10,7 @@ public protocol PictureLoader: Sendable {
     /// Whether the pack lists `hash` as an image (no file read). The screens draw the picture
     /// when it does, the stand-in art (`PlaceholderArt`) when it does not.
     func hasPicture(_ hash: String) -> Bool
-    /// The checked bytes of the picture (a JPEG).
+    /// The checked bytes of the picture (WebP from SK-120, JPEG before; ImageIO reads both by content).
     func pictureData(for hash: String) async throws -> Data
 }
 
@@ -32,7 +32,7 @@ public final class DecodedPicture: @unchecked Sendable {
 /// Reads, decodes and keeps the content pictures (SK-033).
 ///
 /// - Bytes come from a `PictureLoader` (the pack's checked assets). A picture that fails (missing,
-///   refused by the sha256 check, not a JPEG) is remembered: from then on `hasPicture` is false
+///   refused by the sha256 check, not a picture ImageIO can decode) is remembered: from then on `hasPicture` is false
 ///   and the screens draw the stand-in art, without reading the file again.
 /// - Decoding uses ImageIO's thumbnail path at the size the picture is drawn (never the full
 ///   1024 px file for a 50pt cell) and decodes right away (`ShouldCacheImmediately`), so drawing
@@ -97,6 +97,9 @@ public final class PictureStore: Sendable {
         log.error("picture \(key.prefix(12), privacy: .public)… not shown (stand-in art instead): \(reason, privacy: .public)")
     }
 
+    /// SK-120: decode intervals for Instruments (see `decode`).
+    static let signposter = OSSignposter(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "pictures")
+
     // MARK: Sizes
 
     /// The decode size for a box of `size` points on a screen of `scale`: the box's longer side in
@@ -115,7 +118,13 @@ public final class PictureStore: Sendable {
     /// longer side is `shortSide` is covered when the picture fills it (aspect fill). Never larger
     /// than the file; EXIF orientation applied (the contract strips EXIF, but a stray one must not
     /// turn the picture).
+    ///
+    /// SK-120: each decode is an `os_signpost` interval "decode" (subsystem = bundle id, category
+    /// "pictures"), so Instruments (Points of Interest / os_signpost) shows how long the shelf and
+    /// grid pictures take on a device; signposts cost nothing when no tool records them.
     static func decode(_ data: Data, shortSide: Int) -> DecodedPicture? {
+        let state = signposter.beginInterval("decode", id: signposter.makeSignpostID(), "\(data.count) B to \(shortSide) px")
+        defer { signposter.endInterval("decode", state) }
         guard shortSide > 0,
               let source = CGImageSourceCreateWithData(data as CFData, [kCGImageSourceShouldCache: false] as CFDictionary),
               CGImageSourceGetCount(source) > 0

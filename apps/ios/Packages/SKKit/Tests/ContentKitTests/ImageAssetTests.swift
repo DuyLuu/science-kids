@@ -280,6 +280,49 @@ import UniformTypeIdentifiers
         #expect(try await pack.imageData(for: two.sha256) == two.data)
     }
 
+    /// SK-120: the pack's pictures are lossy WebP (`assets/<sha256>.webp`). The app takes `path`
+    /// from the manifest (no extension added), checks the bytes, and ImageIO reads them.
+    @Test("SK-120: a WebP image (assets/<sha>.webp) is listed, read, checked and decodable")
+    func webpImage() async throws {
+        let leaf = TestPack.Image(data: try #require(Data(base64Encoded: Self.webp48x32)), width: 48, height: 32,
+                                  credit: Self.fullCredit, ext: "webp")
+        let old = TestPack.Image(data: try TestJPEG.make(width: 20, height: 20, rgb: (0.1, 0.5, 0.2)), width: 20, height: 20, credit: nil)
+        let made = try TestPack.made(images: [leaf, old], lessonEdit: { lesson in
+            try Self.setOptionAsset(&lesson, item: 2, option: 0, hash: leaf.sha256)
+        })
+        defer { made.remove() }
+        let pack = try await ContentPack.load(from: DirectoryPackSource(root: made.root), appVersion: nil)
+        #expect(pack.rejected.isEmpty)
+        let entry = try #require(pack.images.first { $0.sha256 == leaf.sha256 })
+        #expect(entry.path == "assets/\(leaf.sha256).webp")
+        #expect(pack.hasImage(leaf.sha256))
+        let data = try await pack.imageData(for: leaf.sha256)
+        #expect(data == leaf.data)
+        #expect(data.prefix(4) == Data("RIFF".utf8) && data.dropFirst(8).prefix(4) == Data("WEBP".utf8))
+        let source = try #require(CGImageSourceCreateWithData(data as CFData, nil))
+        let image = try #require(CGImageSourceCreateImageAtIndex(source, 0, nil))
+        #expect(image.width == 48 && image.height == 32)
+        // A JPEG of an older pack in the same pack still reads.
+        #expect(try await pack.imageData(for: old.sha256) == old.data)
+
+        // One byte changed: refused like a JPEG.
+        try TestPack.flipOneByte(of: made.root.appendingPathComponent(leaf.path))
+        let again = try await ContentPack.load(from: DirectoryPackSource(root: made.root), appVersion: nil)
+        do {
+            _ = try await again.imageData(for: leaf.sha256)
+            Issue.record("a changed WebP was accepted")
+        } catch {
+            guard case .mismatch(let path, _, _, _, _) = error else {
+                Issue.record("expected .mismatch, got \(error)")
+                return
+            }
+            #expect(path == leaf.path)
+        }
+    }
+
+    /// A 48 × 32 one-colour lossy WebP (76 bytes, `cwebp -q 75`); ImageIO cannot write WebP.
+    static let webp48x32 = "UklGRkQAAABXRUJQVlA4IDgAAAAwAwCdASowACAAPpFGnkslo6KhpWgAsBIJZwB2AABrXVfQAP7Qyv/Daqytv//hWt7PYHqOAAAAAA=="
+
     /// `quiz[item].options[option].image.asset = hash` in a lesson file's JSON.
     static func setOptionAsset(_ lesson: inout [String: Any], item: Int, option: Int, hash: String) throws {
         var quiz = try #require(lesson["quiz"] as? [[String: Any]])

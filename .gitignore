@@ -15,6 +15,10 @@ apps/ios/Config/Local.xcconfig
 content/.audio/
 # SK-119: Opus/CAF dẫn xuất từ content/.audio (chuyển mã khi build)
 content/.audio-opus/
+# SK-120: WebP dẫn xuất từ content/.images (chuyển mã khi build)
+content/.images-webp/
+# SK-120: ảnh mẫu so sánh codec, không commit
+docs/image-samples/
 content/.build/
 # SK-033: ảnh đã tải và xử lý (images fetch dựng lại từ content/images/)
 content/.images/

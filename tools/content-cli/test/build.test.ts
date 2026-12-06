@@ -22,7 +22,7 @@ const sha = (data: string | Buffer) => createHash("sha256").update(data).digest(
 const NO_IMAGES = mkdtempSync(path.join(tmpdir(), "content-cli-no-images-"));
 process.on("exit", () => rmSync(NO_IMAGES, { recursive: true, force: true }));
 const runCli = (...args: string[]) =>
-  spawnSync(process.execPath, [cli, "build", ...args, ...(args.includes("--images") ? [] : ["--images", NO_IMAGES, "--image-cache", NO_IMAGES]), ...(args.includes("--audio-format") ? [] : ["--audio-format", "m4a"])], { encoding: "utf8" });
+  spawnSync(process.execPath, [cli, "build", ...args, ...(args.includes("--images") ? [] : ["--images", NO_IMAGES, "--image-cache", NO_IMAGES]), ...(args.includes("--audio-format") ? [] : ["--audio-format", "m4a"]), ...(args.includes("--image-format") ? [] : ["--image-format", "jpeg"])], { encoding: "utf8" });
 const readJsonFile = (file: string) => JSON.parse(readFileSync(file, "utf8"));
 
 /** SK-078: the former tray of lesson 1 (content-schema keeps it as data since the sample lost its Chơi). */
@@ -325,7 +325,7 @@ describe("build (cache giả, không cần model)", () => {
     assert.deepEqual(Object.keys(group).slice(-2), ["examples", "fact"]);
     assert.equal(pack.lessons[0].learn[b].groups[1].fact, undefined, "a group without fact has no fact key");
     assert.ok(existsSync(path.join(out, "assets", `${group.fact.audio.en}.m4a`)));
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
 
     delete lesson.learn[b].groups[0].fact.audio;
@@ -531,6 +531,82 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
   });
   after(() => rmSync(root, { recursive: true, force: true }));
 
+  test("SK-120: --image-format webp (mặc định): assets/<sha256>.webp theo cỡ vai trò, hash trong pack.json là hash WebP, credit giữ nguyên; check-pack.sh OK, bắt ảnh quá trần và đuôi .jpg", async () => {
+    writeSelection({
+      "tray.tray_rice": PICK_A,
+      "q1.q1_rice": { same_as: "tray_rice" },
+      "q5.q5_rice": { same_as: "tray.tray_rice" },
+      "learn.explore.explore_carb": PICK_A,
+      w2: PICK_B,
+    });
+    const out = path.join(root, "pack-webp");
+    const webpCache = path.join(root, "webp-cache");
+    const run = build(out, "--image-format", "webp", "--webp-cache", webpCache);
+    assert.equal(run.status, 0, run.stderr);
+    assert.match(run.stdout, /WebP \(SK-120\): 2 ảnh · JPEG nguồn .* -> WebP .* · 800px 1 \(/);
+    const manifest = readJsonFile(path.join(out, "catalog/v1/manifest.json"));
+    const images = manifest.assets.filter((asset: { kind: string }) => asset.kind === "image");
+    assert.equal(images.length, 2);
+    for (const asset of images) {
+      const bytes = readFileSync(path.join(out, asset.path));
+      assert.equal(asset.path, `assets/${asset.sha256}.webp`);
+      assert.equal(sha(bytes), asset.sha256);
+      assert.equal(bytes.toString("latin1", 0, 4) + bytes.toString("latin1", 8, 12), "RIFFWEBP");
+      assert.notEqual(asset.sha256, sha256Of.get(PICK_A.file_url));
+      assert.notEqual(asset.sha256, sha256Of.get(PICK_B.file_url));
+      const meta = await sharp(bytes).metadata();
+      assert.deepEqual([asset.width, asset.height], [meta.width, meta.height]);
+    }
+    // A (tray, q1, q5, learn group): play item 640, option 640, learn group 800 -> 800: 1024x768 -> 800x600.
+    const a = images.find((asset: { credit: { title: string } }) => asset.credit.title === PICK_A.title);
+    const b = images.find((asset: { credit: { title: string } }) => asset.credit.title === PICK_B.title);
+    assert.deepEqual([a.width, a.height], [800, 600]);
+    // B only at /warmup/1/image (640): 683x1024 -> 427x640.
+    assert.deepEqual([b.width, b.height], [427, 640]);
+    assert.deepEqual(a.credit, { ...creditOf(PICK_A), changes: ["resized"] });
+    assert.deepEqual(b.credit.changes, ["cropped", "resized"]);
+    const [topic] = manifest.topics;
+    const pack = JSON.parse(readFileSync(path.join(out, topic.path), "utf8")).lessons[0];
+    const at = (pointer: string) => pointer.slice(1).split("/").reduce((node: any, token) => node[token], pack);
+    assert.equal(at("/play/items/0/image").asset, a.sha256);
+    assert.equal(at("/learn/0/groups/0/image").asset, a.sha256);
+    assert.equal(at("/warmup/1/image").asset, b.sha256);
+
+    const checkWith = (dir: string, env: Record<string, string> = {}) => spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", ...env } });
+    const check = checkWith(out, { CHECK_PACK_IMAGE_COUNT: "2" });
+    assert.equal(check.status, 0, check.stdout + check.stderr);
+    assert.match(check.stdout, /ảnh: 2 file \.webp · 0 file \.jpg · 2 asset ảnh trong manifest/);
+    assert.match(check.stdout, /ảnh: số ảnh = 2 như yêu cầu/);
+    assert.match(check.stdout, /ảnh: giải mã thử 2 ảnh WebP .* lỗi: 0/);
+    assert.match(check.stdout, /ảnh: 2 file kiểm định dạng webp, metadata, trần cạnh dài/);
+    assert.match(check.stdout, /^OK$/m);
+    assert.equal(checkWith(out, { CHECK_PACK_IMAGE_COUNT: "3" }).status, 1);
+
+    // The same cache serves a second build (no new encodes) with the same bytes.
+    const again = build(path.join(root, "pack-webp-2"), "--image-format", "webp", "--webp-cache", webpCache);
+    assert.equal(again.status, 0, again.stderr);
+    assert.doesNotMatch(again.stdout, /Chuyển WebP:/);
+    const manifest2 = readJsonFile(path.join(root, "pack-webp-2", "catalog/v1/manifest.json"));
+    assert.deepEqual(manifest2.assets.filter((x: { kind: string }) => x.kind === "image").map((x: { sha256: string }) => x.sha256).sort(), images.map((x: { sha256: string }) => x.sha256).sort());
+
+    // check-pack catches a picture above its role ceiling (A is 800, so a manifest that says 900 and a file that is 900 wide fail).
+    const wide = path.join(root, "pack-webp-wide");
+    cpSync(out, wide, { recursive: true });
+    const wideManifest = readJsonFile(path.join(wide, "catalog/v1/manifest.json"));
+    wideManifest.assets.find((x: { sha256: string }) => x.sha256 === b.sha256).height = 700;
+    writeFileSync(path.join(wide, "catalog/v1/manifest.json"), JSON.stringify(wideManifest, null, 2));
+    const wideCheck = checkWith(wide);
+    assert.equal(wideCheck.status, 1);
+    assert.match(wideCheck.stdout, /trần vai trò 640|giải mã/);
+    // ... and a .jpg asset in a webp pack.
+    const jpg = path.join(root, "pack-webp-jpg");
+    cpSync(out, jpg, { recursive: true });
+    writeFileSync(path.join(jpg, "assets", `${"0".repeat(64)}.jpg`), "x");
+    const jpgCheck = checkWith(jpg);
+    assert.equal(jpgCheck.status, 1);
+    assert.match(jpgCheck.stdout, /ảnh: 2 file \.webp · 1 file \.jpg/);
+  });
+
   test("điền image.asset, chép assets/<sha256>.jpg, manifest kind image + credit; mỗi ảnh một file; check-pack.sh OK", () => {
     writeSelection({
       "tray.tray_rice": PICK_A,
@@ -582,10 +658,10 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.equal(at("/play/items/1/image").asset, undefined);
     assert.doesNotMatch(readFileSync(path.join(out, topic.path), "utf8"), /"brief"/);
 
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
     assert.match(check.stdout, /ảnh: 2 hash trong pack\.json = 2 dòng kind image trong manifest/);
-    assert.match(check.stdout, /ảnh: 2 file kiểm JPEG, metadata, kích thước, credit, giấy phép · lỗi: 0/);
+    assert.match(check.stdout, /ảnh: 2 file kiểm định dạng jpg, metadata, trần cạnh dài, kích thước, credit, giấy phép · lỗi: 0/);
     assert.match(check.stdout, /^OK$/m);
 
     // check-pack catches a manifest that lies about the picture.
@@ -596,7 +672,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     entry.width = 999;
     entry.credit.license = "CC BY-SA 4.0";
     writeFileSync(path.join(broken, "catalog/v1/manifest.json"), JSON.stringify(brokenManifest, null, 2));
-    const bad = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), broken], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
+    const bad = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), broken], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     assert.equal(bad.status, 1, bad.stdout);
     assert.match(bad.stdout, /manifest ghi 999x/);
     assert.match(bad.stdout, /giấy phép "CC BY-SA 4\.0" không hợp quy tắc/);
@@ -621,7 +697,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     const good = buildWith("cover-good", "learn.explore.explore_carb");
     assert.equal(good.run.status, 0, good.run.stderr);
     assert.deepEqual(packLesson(good.out).cover_image, { image_key: "learn.explore.explore_carb", asset: sha256Of.get(PICK_A.file_url) });
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), good.out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), good.out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
 
     const noPicture = buildWith("cover-none", "learn.explore.explore_protein");
@@ -705,7 +781,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.equal(play.items[rice].image.asset, sha256Of.get(PICK_A.file_url));
     assert.ok(play.items.every((item: any) => typeof item.feedback.audio.en === "string"));
     assert.ok(existsSync(path.join(out, "assets", `${play.items[0].feedback.audio.en}.m4a`)));
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
 
     writeSelection({ "tray.tray_carb": PICK_A, "tray.tray_rice": PICK_A });
@@ -811,9 +887,9 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.equal(pack.learn[0].groups[0].image.asset, composed.sha256);
     assert.equal(pack.quiz[0].options[1].image.asset, composed.sha256, "same_as tới hình ghép");
     assert.equal(pack.play.items[0].image.asset, sha256Of.get(PICK_A.file_url));
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
-    assert.match(check.stdout, /ảnh: 3 file kiểm JPEG, metadata, kích thước, credit, giấy phép \(1 hình ghép, kiểm cả parts\) · lỗi: 0/);
+    assert.match(check.stdout, /ảnh: 3 file kiểm định dạng jpg, metadata, trần cạnh dài, kích thước, credit, giấy phép \(1 hình ghép, kiểm cả parts\) · lỗi: 0/);
 
     // check-pack catches a composed credit that lies.
     const broken = (name: string, edit: (credit: any) => void) => {
@@ -822,7 +898,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
       const brokenManifest = readJsonFile(path.join(dir, "catalog/v1/manifest.json"));
       edit(brokenManifest.assets.find((asset: { credit?: { source: string } }) => asset.credit?.source === "composed").credit);
       writeFileSync(path.join(dir, "catalog/v1/manifest.json"), JSON.stringify(brokenManifest, null, 2));
-      return spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
+      return spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     };
     const cases: [string, (credit: any) => void, RegExp][] = [
       ["cc0", (credit) => ((credit.license = "CC0 1.0"), (credit.license_url = PICK_B.license_url)), /có part CC BY mà giấy phép hình ghép là "CC0 1\.0" \(phải là CC BY\)/],
@@ -932,9 +1008,9 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.equal(pack.quiz[0].options[1].image.asset, drawn.sha256, "same_as tới hình tự vẽ");
     assert.equal(pack.learn[0].groups[0].image.asset, carb.sha256);
     assert.equal(pack.warmup[1].image.asset, plate.sha256);
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
-    assert.match(check.stdout, /ảnh: 4 file kiểm JPEG, metadata, kích thước, credit, giấy phép \(2 hình ghép, kiểm cả parts; 1 hình tự vẽ\) · lỗi: 0/);
+    assert.match(check.stdout, /ảnh: 4 file kiểm định dạng jpg, metadata, trần cạnh dài, kích thước, credit, giấy phép \(2 hình ghép, kiểm cả parts; 1 hình tự vẽ\) · lỗi: 0/);
 
     // check-pack catches an own credit (or an own part) that lies.
     const broken = (name: string, title: string, edit: (credit: any) => void) => {
@@ -943,7 +1019,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
       const brokenManifest = readJsonFile(path.join(dir, "catalog/v1/manifest.json"));
       edit(brokenManifest.assets.find((asset: { credit?: { title: string } }) => asset.credit?.title === title).credit);
       writeFileSync(path.join(dir, "catalog/v1/manifest.json"), JSON.stringify(brokenManifest, null, 2));
-      return spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
+      return spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a", CHECK_PACK_IMAGE: "jpg" } });
     };
     const cases: [string, string, (credit: any) => void, RegExp][] = [
       ["author", "Bread roll drawing", (credit) => (credit.author = "Someone"), /hình tự vẽ phải có author và license "Science Kids"/],

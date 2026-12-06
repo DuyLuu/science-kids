@@ -5,7 +5,9 @@
 //   <out>/assets/<sha256>.caf     (SK-119: Opus 16 kbps in CAF, silence trimmed; --audio-format m4a keeps the
 //                                  source AAC clips as assets/<sha256>.m4a. The audio.<lang> hash in pack.json is
 //                                  then the sha256 of the .caf, not of the source m4a.)
-//   <out>/assets/<sha256>.jpg     (SK-033: pictures chosen in content/images/…, fetched into content/.images;
+//   <out>/assets/<sha256>.webp    (SK-120: WebP lossy, size by role, quality by kind; --image-format jpeg keeps the
+//                                  SK-033 JPEGs as assets/<sha256>.jpg. The image hash in pack.json is then the sha256 of
+//                                  the .webp.) Source pictures (SK-033: pictures chosen in content/images/…, fetched into content/.images;
 //                                  composed pictures from content/images/composed/…, own pictures from
 //                                  content/images/own/…, dev 10/11)
 // Read only on the inputs, the clip cache, the image selection files and the image cache. Same
@@ -17,6 +19,7 @@ import { maxAppVersion } from "../app-version.ts";
 import { sha256Bytes } from "../audio.ts";
 import { AudioCache, canonicalJson, type ClipEntry } from "../cache.ts";
 import { DEFAULT_OPUS_DIR_NAME, ensureOpus, opusKey, OpusCache, type OpusJob } from "../audio-opus.ts";
+import { COVER_EDGE, DEFAULT_WEBP_DIR_NAME, ensureWebp, RoleSizes, webpKey, webpQuality, WebpCache, type WebpJob } from "../images-webp.ts";
 import { displayPointer, getAt } from "../json-pointer.ts";
 import { collectSpoken, locateCommon, type ContentKind, type Lang, type SpokenNode } from "../spoken.ts";
 import { checkAgeRules, formatIssue, IMAGE_WARNING_CODES, issueText } from "../validate/age-rules.ts";
@@ -88,6 +91,14 @@ export type BuildOptions = {
   opusDir?: string;
   /** SK-119: parallel ffmpeg jobs for the transcode (default 6). */
   opusConcurrency?: number;
+  /** SK-120: "webp" (default) = WebP lossy by role; "jpeg" = the SK-033 JPEGs as they are. */
+  imageFormat?: "webp" | "jpeg";
+  /** SK-120: derived WebP cache (default content/.images-webp, next to the image cache dir). */
+  webpDir?: string;
+  /** SK-120: parallel encodes (default 3). */
+  webpConcurrency?: number;
+  /** SK-120: pause the encode while free swap is below this many GB (default 0.5). */
+  minFreeSwapGb?: number;
   /** Paths are printed relative to this. */
   display: (target: string) => string;
   /** Slot ratios for the picture-shape warning (Duy 13/11, SK-043), default tools/content-cli/image-slots.json. */
@@ -111,6 +122,7 @@ export type ComposedImageCredit = { title: string; author: string; license: stri
  * source "Science Kids", changes [<method>] ("drawn"). No source_url.
  */
 export type OwnImageCredit = OwnCredit & { changes: Change[] };
+type ImageSource = { file: string; kind: "real" | "drawn" };
 type ImageAsset = { sha256: string; size: number; kind: "image"; path: string; width: number; height: number; credit: ImageCredit | ComposedImageCredit | OwnImageCredit; bytes: Buffer };
 type Asset = AudioAsset | ImageAsset;
 type WithoutBytes<T> = T extends unknown ? Omit<T, "bytes"> : never;
@@ -312,6 +324,8 @@ export async function runBuild(options: BuildOptions): Promise<number> {
   const imageCache = new ImageCache(path.resolve(options.imageCacheDir ?? DEFAULT_IMAGE_CACHE_DIR));
   const imageCacheDisplay = options.display(imageCache.dir);
   const assetOfImage = new Map<Input, Map<string, string>>();
+  const roleSizes = new RoleSizes();
+  const imageSourceOf = new Map<string, ImageSource>();
   let imagesWithAsset = 0;
   let imagesWithoutAsset = 0;
   const selectionsUsed = new Set<string>();
@@ -415,6 +429,8 @@ export async function runBuild(options: BuildOptions): Promise<number> {
         continue;
       }
       chosen.set(ref.pointer, entry.sha256);
+      roleSizes.add(entry.sha256, ref.pointer);
+      imageSourceOf.set(entry.sha256, { file: imageCache.filePath(entry), kind: isOwnEntry(entry) ? "drawn" : "real" });
       sized.push({ key: ref.key, pointer: ref.pointer, size: { width: entry.width, height: entry.height } });
       used.push(usedImage(ref.key, ref.pointer, entry));
       imagesWithAsset++;
@@ -521,6 +537,51 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     }
   }
 
+  // 4d. SK-120: source JPEG (content/.images, read only) -> WebP by role, derived cache keyed by the JPEG sha256 + size + quality.
+  //     One asset, one size: the largest edge over every role that refers to it (the lesson cover counts as a learn picture).
+  const imageRewrite = new Map<string, string>();
+  const imageAssets = [...assets.values()].filter((asset): asset is ImageAsset => asset.kind === "image");
+  const webpStats = { assets: 0, jpegBytes: 0, webpBytes: 0, byEdge: new Map<number, { count: number; bytes: number }>() };
+  if ((options.imageFormat ?? "webp") === "webp" && imageAssets.length > 0) {
+    for (const input of inputs) {
+      const cover = input.data.kind === "lesson" ? (input.data.cover_image as { image_key?: string } | undefined) : undefined;
+      if (typeof cover?.image_key !== "string") continue;
+      const ref = imageRefs("lesson", input.data).find((candidate) => candidate.key === cover.image_key);
+      const sha = ref ? assetOfImage.get(input)?.get(ref.pointer) : undefined;
+      if (sha !== undefined) roleSizes.bump(sha, COVER_EDGE);
+    }
+    const webpCache = new WebpCache(path.resolve(options.webpDir ?? path.join(path.dirname(imageCache.dir), DEFAULT_WEBP_DIR_NAME)));
+    const jobs: WebpJob[] = imageAssets.map((asset) => ({ srcSha256: asset.sha256, srcFile: imageSourceOf.get(asset.sha256)!.file, edge: roleSizes.edgeOf(asset.sha256), kind: imageSourceOf.get(asset.sha256)!.kind }));
+    let encoded;
+    try {
+      encoded = await ensureWebp(webpCache, jobs, { concurrency: options.webpConcurrency, minFreeSwapGb: options.minFreeSwapGb, log });
+    } catch (error) {
+      console.error(`Chuyển WebP lỗi: ${(error as Error).message}`);
+      return 1;
+    }
+    for (const asset of imageAssets) {
+      const srcSha = asset.sha256;
+      const edge = roleSizes.edgeOf(srcSha);
+      const entry = encoded.get(webpKey(srcSha, edge, webpQuality(imageSourceOf.get(srcSha)!.kind, edge)))!;
+      const bytes = readFileSync(path.join(webpCache.dir, entry.file));
+      const webpSha = sha256Bytes(bytes);
+      if (webpSha !== entry.sha256) {
+        console.error(`${options.display(path.join(webpCache.dir, entry.file))} có sha256 ${webpSha.slice(0, 12)}…, index.json ghi ${entry.sha256.slice(0, 12)}…; xoá file đó rồi build lại`);
+        return 1;
+      }
+      assets.delete(srcSha);
+      imageRewrite.set(srcSha, webpSha);
+      assets.set(webpSha, { ...asset, sha256: webpSha, size: bytes.length, path: `assets/${webpSha}.webp`, width: entry.width, height: entry.height, bytes });
+      webpStats.assets++;
+      webpStats.jpegBytes += asset.size;
+      webpStats.webpBytes += bytes.length;
+      const tier = webpStats.byEdge.get(edge) ?? { count: 0, bytes: 0 };
+      tier.count++;
+      tier.bytes += bytes.length;
+      webpStats.byEdge.set(edge, tier);
+    }
+  }
+
   // 5. pack.json per topic: topic + its lessons (by order), Image.brief removed (SK-001), and the
   //    authoring-only legacy_tray_images (SK-078: image keys of the dropped markdown tray).
   const strip = (input: Input): Doc => {
@@ -535,7 +596,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
       const image = getAt(copy, pointer) as { brief?: string; asset?: string };
       delete image.brief;
       const asset = assetOfImage.get(input)?.get(pointer);
-      if (asset !== undefined) image.asset = asset;
+      if (asset !== undefined) image.asset = imageRewrite.get(asset) ?? asset;
     }
     // Topic list thumbnail: cover_image.image_key names an Image of this lesson (validate checked it,
     // cover_image_unknown); the pack gets that Image's asset. No picture yet: no asset, the app picks one.
@@ -543,7 +604,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     if (input.data.kind === "lesson" && typeof cover?.image_key === "string") {
       const ref = imageRefs("lesson", input.data).find((candidate) => candidate.key === cover.image_key);
       const asset = ref ? assetOfImage.get(input)?.get(ref.pointer) : undefined;
-      if (asset !== undefined) cover.asset = asset;
+      if (asset !== undefined) cover.asset = imageRewrite.get(asset) ?? asset;
       else warnings.push(`${input.display} /cover_image: hình ${cover.image_key} chưa có ảnh; gói không có cover_image.asset, app tự chọn ảnh thu nhỏ`);
     }
     return copy;
@@ -673,6 +734,9 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     ...packs.map((pack) => `  ${pack.entry.age_group} #${pack.entry.order} ${pack.entry.slug}: ${pack.lessons.length} bài · version ${pack.entry.version} · min_app_version ${pack.entry.min_app_version} · pack.json ${formatBytes(pack.entry.size)}`),
     `Hình: ${assetList.filter((asset) => asset.kind === "image").length} file ảnh${imageKinds ? ` (${imageKinds})` : ""} cho ${imagesWithAsset} Image · ${imagesWithoutAsset} Image chưa có ảnh (app vẽ hình giữ chỗ); đã bỏ brief` +
       (selectionsUsed.size > 0 ? ` · file chọn ảnh: ${[...selectionsUsed].join(", ")}` : ""),
+    ...(webpStats.assets > 0
+      ? [`WebP (SK-120): ${webpStats.assets} ảnh · JPEG nguồn ${formatBytes(webpStats.jpegBytes)} -> WebP ${formatBytes(webpStats.webpBytes)} · ${[...webpStats.byEdge].sort((a, b) => b[0] - a[0]).map(([edge, t]) => `${edge}px ${t.count} (${formatBytes(t.bytes)})`).join(", ")}`]
+      : []),
     `Rules: ${Object.keys(manifest.rules).join(", ")} (từ ${rulesDisplay})`,
     `Tổng dung lượng gói: ${formatBytes(total)} (${nf.format(total)} byte, ${files.length} file) · asset ${formatBytes(assetBytes)} · manifest ${formatBytes(Buffer.byteLength(manifestText))}`,
     `Gói: ${options.display(outDir)} (manifest: ${CATALOG_PATH})`,

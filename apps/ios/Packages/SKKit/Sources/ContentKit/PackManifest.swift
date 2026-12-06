@@ -42,14 +42,16 @@ public struct PackManifest: Decodable, Sendable, Equatable {
 
     /// One file of `assets/`, named by the sha256 of its bytes.
     ///
-    /// SK-033 (image contract, 9/11): `kind: "image"` is a JPEG (`assets/<sha256>.jpg`) with its
+    /// SK-033 (image contract, 9/11): `kind: "image"` is a picture file (`assets/<sha256>.webp` lossy WebP
+    /// from SK-120, `assets/<sha256>.jpg` JPEG before; the app takes `path` as listed and ImageIO
+    /// decodes either by content) with its
     /// pixel `width`, `height` and the `credit` the "Image credits" screen lists. The three keys
     /// are optional: a pack built before images still opens, and a `credit` the app cannot read
     /// (wrong type) leaves that asset without credit instead of closing the pack.
     public struct AssetEntry: Decodable, Sendable, Equatable {
         public let sha256: String
         public let size: Int
-        /// `audio` (clips: `.caf` Opus from SK-119, `.m4a` AAC before) or `image` (JPEG, SK-033).
+        /// `audio` (clips: `.caf` Opus from SK-119, `.m4a` AAC before) or `image` (WebP from SK-120, JPEG before; SK-033).
         public let kind: String
         /// Language of an audio clip (`en`, `vi`).
         public let lang: String?

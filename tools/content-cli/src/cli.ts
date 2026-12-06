@@ -174,6 +174,11 @@ build: gói topic + bài (JSON đầu ra của tts, có audio.en, audio.vi) + cl
                              dẫn xuất content/.audio-opus; m4a: chép clip AAC của cache như cũ
   --opus-cache <thư mục>     cache Opus, mặc định content/.audio-opus (cạnh --cache)
   --opus-jobs <n>            số ffmpeg chạy song song, mặc định 6
+  --image-format <webp|jpeg> webp (mặc định, SK-120): JPEG 1024 của images fetch -> WebP cạnh dài 800/640/512 theo vai trò,
+                             q80/q75 ảnh thật, q85 hình vẽ -> assets/<sha256>.webp; jpeg: giữ JPEG như SK-033
+  --webp-cache <thư mục>     cache WebP, mặc định content/.images-webp (cạnh --image-cache)
+  --webp-jobs <n>            số ảnh mã hoá song song, mặc định 3
+  --min-free-swap-gb <n>     tạm dừng chuyển mã WebP khi swap trống < n GB, mặc định 0.5 (hạ khi swap "đã dùng" là trang cũ, bộ nhớ hệ thống còn trống)
   --images <thư mục>   file chọn ảnh, mặc định content/images (SK-033)
   --image-cache <dir>  ảnh đã fetch, mặc định content/.images (chỉ đọc)
   --require-assets     mọi Image bắt buộc có ảnh (thiếu thì lỗi)
@@ -313,6 +318,10 @@ async function main(): Promise<number> {
           "audio-format": { type: "string", default: "caf" },
           "opus-cache": { type: "string" },
           "opus-jobs": { type: "string", default: "6" },
+          "image-format": { type: "string", default: "webp" },
+          "webp-cache": { type: "string" },
+          "webp-jobs": { type: "string", default: "3" },
+          "min-free-swap-gb": { type: "string", default: "0.5" },
           images: { type: "string" },
           "image-cache": { type: "string" },
           "require-assets": { type: "boolean", default: false },
@@ -347,6 +356,21 @@ async function main(): Promise<number> {
       console.error(`--audio-format ${audioFormat} không hợp lệ (caf hoặc m4a).`);
       return 2;
     }
+    const imageFormat = values["image-format"];
+    if (imageFormat !== "webp" && imageFormat !== "jpeg") {
+      console.error(`--image-format ${imageFormat} không hợp lệ (webp hoặc jpeg).`);
+      return 2;
+    }
+    const webpJobs = Number(values["webp-jobs"]);
+    if (!Number.isInteger(webpJobs) || webpJobs < 1 || webpJobs > 16) {
+      console.error(`--webp-jobs ${values["webp-jobs"]} không hợp lệ (1–16).`);
+      return 2;
+    }
+    const minFreeSwapGb = Number(values["min-free-swap-gb"]);
+    if (!Number.isFinite(minFreeSwapGb) || minFreeSwapGb < 0) {
+      console.error(`--min-free-swap-gb ${values["min-free-swap-gb"]} không hợp lệ (số >= 0).`);
+      return 2;
+    }
     const opusJobs = Number(values["opus-jobs"]);
     if (!Number.isInteger(opusJobs) || opusJobs < 1 || opusJobs > 32) {
       console.error(`--opus-jobs ${values["opus-jobs"]} không hợp lệ (1–32).`);
@@ -356,6 +380,10 @@ async function main(): Promise<number> {
       audioFormat,
       opusDir: values["opus-cache"] ? fromUser(values["opus-cache"]) : undefined,
       opusConcurrency: opusJobs,
+      imageFormat,
+      webpDir: values["webp-cache"] ? fromUser(values["webp-cache"]) : undefined,
+      webpConcurrency: webpJobs,
+      minFreeSwapGb,
       requireLangs: requireLangs as ("en" | "vi")[],
       files: positionals.map(fromUser),
       out: values.out ? fromUser(values.out) : DEFAULT_PACK_DIR,
