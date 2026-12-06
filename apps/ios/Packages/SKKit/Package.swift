@@ -59,7 +59,8 @@ let package = Package(
         .testTarget(name: "LessonEngineTests", dependencies: ["LessonEngine"]),
         .testTarget(name: "ContentKitTests", dependencies: ["ContentKit"]),
         .testTarget(name: "LessonPlayerTests", dependencies: ["LessonPlayer", "LessonEngine", "ContentModel", "ContentKit", "Profiles", "AudioKit", "DesignSystem"]),
-        .testTarget(name: "AudioKitTests", dependencies: ["AudioKit"]),
+        // SK-119: real clips (Opus `.caf`, AAC `.m4a`) decoded by the app's player class.
+        .testTarget(name: "AudioKitTests", dependencies: ["AudioKit"], resources: [.copy("Fixtures")]),
         .testTarget(name: "ProfilesTests", dependencies: ["Profiles"]),
         .testTarget(name: "SyncTests", dependencies: ["Sync", "Profiles"]),
     ]

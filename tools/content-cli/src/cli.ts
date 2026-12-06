@@ -162,7 +162,7 @@ tts: sinh clip cho mọi chuỗi Spoken (en hoặc vi) của các file topic/les
   --check-all          vi: tự kiểm mọi clip của lần chạy, kể cả clip đã có trong cache (kết quả lưu vào index.json)
 
 build: gói topic + bài (JSON đầu ra của tts, có audio.en, audio.vi) + clip trong cache + ảnh đã fetch thành thư mục
-     catalog/v1/manifest.json, topics/<topic_id>/<version>/pack.json, assets/<sha256>.m4a, assets/<sha256>.jpg.
+     catalog/v1/manifest.json, topics/<topic_id>/<version>/pack.json, assets/<sha256>.caf (SK-119: Opus 16 kbps, cắt lặng), assets/<sha256>.jpg.
      Thay toàn bộ --out (chỉ khi --out trống hoặc là gói build trước đó).
   --out <thư mục>      nơi ghi gói, mặc định content/.build/pack
   --cache <thư mục>    cache clip, mặc định content/.audio (chỉ đọc)
@@ -170,6 +170,10 @@ build: gói topic + bài (JSON đầu ra của tts, có audio.en, audio.vi) + cl
   --min-app-version <x.y.z>  bản app thấp nhất cho mọi chủ đề, mặc định ${DEFAULT_MIN_APP_VERSION}
   --require-lang <en,vi>     thứ tiếng mọi chuỗi Spoken bắt buộc có clip, mặc định en
                              (audio.vi có mặt thì luôn được kiểm và chép vào gói)
+  --audio-format <caf|m4a>   caf (mặc định, SK-119): m4a nguồn -> cắt lặng -> Opus 16 kbps -> assets/<sha256>.caf, cache
+                             dẫn xuất content/.audio-opus; m4a: chép clip AAC của cache như cũ
+  --opus-cache <thư mục>     cache Opus, mặc định content/.audio-opus (cạnh --cache)
+  --opus-jobs <n>            số ffmpeg chạy song song, mặc định 6
   --images <thư mục>   file chọn ảnh, mặc định content/images (SK-033)
   --image-cache <dir>  ảnh đã fetch, mặc định content/.images (chỉ đọc)
   --require-assets     mọi Image bắt buộc có ảnh (thiếu thì lỗi)
@@ -306,6 +310,9 @@ async function main(): Promise<number> {
           rules: { type: "string" },
           "min-app-version": { type: "string", default: DEFAULT_MIN_APP_VERSION },
           "require-lang": { type: "string", default: "en" },
+          "audio-format": { type: "string", default: "caf" },
+          "opus-cache": { type: "string" },
+          "opus-jobs": { type: "string", default: "6" },
           images: { type: "string" },
           "image-cache": { type: "string" },
           "require-assets": { type: "boolean", default: false },
@@ -335,7 +342,20 @@ async function main(): Promise<number> {
       console.error(`--require-lang ${values["require-lang"]} không hợp lệ (en, vi hoặc en,vi).`);
       return 2;
     }
+    const audioFormat = values["audio-format"];
+    if (audioFormat !== "caf" && audioFormat !== "m4a") {
+      console.error(`--audio-format ${audioFormat} không hợp lệ (caf hoặc m4a).`);
+      return 2;
+    }
+    const opusJobs = Number(values["opus-jobs"]);
+    if (!Number.isInteger(opusJobs) || opusJobs < 1 || opusJobs > 32) {
+      console.error(`--opus-jobs ${values["opus-jobs"]} không hợp lệ (1–32).`);
+      return 2;
+    }
     return runBuild({
+      audioFormat,
+      opusDir: values["opus-cache"] ? fromUser(values["opus-cache"]) : undefined,
+      opusConcurrency: opusJobs,
       requireLangs: requireLangs as ("en" | "vi")[],
       files: positionals.map(fromUser),
       out: values.out ? fromUser(values.out) : DEFAULT_PACK_DIR,

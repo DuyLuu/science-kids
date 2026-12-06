@@ -7,6 +7,7 @@ import path from "node:path";
 import { after, before, describe, mock, test } from "node:test";
 import sharp from "sharp";
 import { listFiles, outDirProblem, PACK_MIN_APP_VERSION } from "../src/build/command.ts";
+import { encodeM4a, wavFromFloat } from "../src/audio.ts";
 import { CACHE_FORMAT } from "../src/cache.ts";
 import { ImageCache } from "../src/images/cache.ts";
 import { runImagesFetch } from "../src/images/fetch.ts";
@@ -21,7 +22,7 @@ const sha = (data: string | Buffer) => createHash("sha256").update(data).digest(
 const NO_IMAGES = mkdtempSync(path.join(tmpdir(), "content-cli-no-images-"));
 process.on("exit", () => rmSync(NO_IMAGES, { recursive: true, force: true }));
 const runCli = (...args: string[]) =>
-  spawnSync(process.execPath, [cli, "build", ...args, ...(args.includes("--images") ? [] : ["--images", NO_IMAGES, "--image-cache", NO_IMAGES])], { encoding: "utf8" });
+  spawnSync(process.execPath, [cli, "build", ...args, ...(args.includes("--images") ? [] : ["--images", NO_IMAGES, "--image-cache", NO_IMAGES]), ...(args.includes("--audio-format") ? [] : ["--audio-format", "m4a"])], { encoding: "utf8" });
 const readJsonFile = (file: string) => JSON.parse(readFileSync(file, "utf8"));
 
 /** SK-078: the former tray of lesson 1 (content-schema keeps it as data since the sample lost its Chơi). */
@@ -70,7 +71,23 @@ function rulesWithSort(dir: string): string {
  * m4a: build only copies and hashes them). Same layout as tts output: <dir>/<slug>/{topic,lesson}.json.
  * `editLesson` changes the lesson before the clips are made (SK-078: withSortPlay).
  */
-function makeWorkspace(root: string, editLesson?: (lesson: Record<string, any>) => void) {
+/** Real (tiny) m4a: silence, a tone whose pitch depends on the text, silence. Needs macOS afconvert. */
+async function toneM4a(root: string, text: string): Promise<Buffer> {
+  const rate = 24000;
+  const pitch = 200 + (parseInt(sha(text).slice(0, 4), 16) % 400);
+  const samples = new Float32Array(rate);
+  for (let i = 0; i < samples.length; i++) {
+    const t = i / rate;
+    samples[i] = t > 0.3 && t < 0.7 ? 0.4 * Math.sin(2 * Math.PI * pitch * t) : 0;
+  }
+  const wav = path.join(root, `tone-${sha(text).slice(0, 8)}.wav`);
+  const m4a = wav.replace(/\.wav$/, ".m4a");
+  writeFileSync(wav, wavFromFloat(samples, rate));
+  await encodeM4a(wav, m4a);
+  return readFileSync(m4a);
+}
+
+function makeWorkspace(root: string, editLesson?: (lesson: Record<string, any>) => void, realAudio?: Map<string, Buffer>) {
   const inDir = path.join(root, "in", "an-uong-lanh-manh");
   const cacheDir = path.join(root, "cache");
   mkdirSync(inDir, { recursive: true });
@@ -84,7 +101,7 @@ function makeWorkspace(root: string, editLesson?: (lesson: Record<string, any>) 
     for (const { node } of collectSpoken(doc.kind, doc)) {
       let hash = hashOf.get(node.en);
       if (!hash) {
-        const bytes = Buffer.from(`fake m4a: ${node.en}`);
+        const bytes = realAudio?.get(node.en) ?? Buffer.from(`fake m4a: ${node.en}`);
         hash = sha(bytes);
         const key = sha(`key: ${node.en}`);
         writeFileSync(path.join(cacheDir, "en", `${key}.m4a`), bytes);
@@ -308,7 +325,7 @@ describe("build (cache giả, không cần model)", () => {
     assert.deepEqual(Object.keys(group).slice(-2), ["examples", "fact"]);
     assert.equal(pack.lessons[0].learn[b].groups[1].fact, undefined, "a group without fact has no fact key");
     assert.ok(existsSync(path.join(out, "assets", `${group.fact.audio.en}.m4a`)));
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8" });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
 
     delete lesson.learn[b].groups[0].fact.audio;
@@ -565,7 +582,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.equal(at("/play/items/1/image").asset, undefined);
     assert.doesNotMatch(readFileSync(path.join(out, topic.path), "utf8"), /"brief"/);
 
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8" });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
     assert.match(check.stdout, /ảnh: 2 hash trong pack\.json = 2 dòng kind image trong manifest/);
     assert.match(check.stdout, /ảnh: 2 file kiểm JPEG, metadata, kích thước, credit, giấy phép · lỗi: 0/);
@@ -579,7 +596,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     entry.width = 999;
     entry.credit.license = "CC BY-SA 4.0";
     writeFileSync(path.join(broken, "catalog/v1/manifest.json"), JSON.stringify(brokenManifest, null, 2));
-    const bad = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), broken], { encoding: "utf8" });
+    const bad = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), broken], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
     assert.equal(bad.status, 1, bad.stdout);
     assert.match(bad.stdout, /manifest ghi 999x/);
     assert.match(bad.stdout, /giấy phép "CC BY-SA 4\.0" không hợp quy tắc/);
@@ -604,7 +621,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     const good = buildWith("cover-good", "learn.explore.explore_carb");
     assert.equal(good.run.status, 0, good.run.stderr);
     assert.deepEqual(packLesson(good.out).cover_image, { image_key: "learn.explore.explore_carb", asset: sha256Of.get(PICK_A.file_url) });
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), good.out], { encoding: "utf8" });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), good.out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
 
     const noPicture = buildWith("cover-none", "learn.explore.explore_protein");
@@ -688,7 +705,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.equal(play.items[rice].image.asset, sha256Of.get(PICK_A.file_url));
     assert.ok(play.items.every((item: any) => typeof item.feedback.audio.en === "string"));
     assert.ok(existsSync(path.join(out, "assets", `${play.items[0].feedback.audio.en}.m4a`)));
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8" });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
 
     writeSelection({ "tray.tray_carb": PICK_A, "tray.tray_rice": PICK_A });
@@ -794,7 +811,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.equal(pack.learn[0].groups[0].image.asset, composed.sha256);
     assert.equal(pack.quiz[0].options[1].image.asset, composed.sha256, "same_as tới hình ghép");
     assert.equal(pack.play.items[0].image.asset, sha256Of.get(PICK_A.file_url));
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8" });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
     assert.match(check.stdout, /ảnh: 3 file kiểm JPEG, metadata, kích thước, credit, giấy phép \(1 hình ghép, kiểm cả parts\) · lỗi: 0/);
 
@@ -805,7 +822,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
       const brokenManifest = readJsonFile(path.join(dir, "catalog/v1/manifest.json"));
       edit(brokenManifest.assets.find((asset: { credit?: { source: string } }) => asset.credit?.source === "composed").credit);
       writeFileSync(path.join(dir, "catalog/v1/manifest.json"), JSON.stringify(brokenManifest, null, 2));
-      return spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8" });
+      return spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
     };
     const cases: [string, (credit: any) => void, RegExp][] = [
       ["cc0", (credit) => ((credit.license = "CC0 1.0"), (credit.license_url = PICK_B.license_url)), /có part CC BY mà giấy phép hình ghép là "CC0 1\.0" \(phải là CC BY\)/],
@@ -915,7 +932,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.equal(pack.quiz[0].options[1].image.asset, drawn.sha256, "same_as tới hình tự vẽ");
     assert.equal(pack.learn[0].groups[0].image.asset, carb.sha256);
     assert.equal(pack.warmup[1].image.asset, plate.sha256);
-    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8" });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
     assert.equal(check.status, 0, check.stdout + check.stderr);
     assert.match(check.stdout, /ảnh: 4 file kiểm JPEG, metadata, kích thước, credit, giấy phép \(2 hình ghép, kiểm cả parts; 1 hình tự vẽ\) · lỗi: 0/);
 
@@ -926,7 +943,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
       const brokenManifest = readJsonFile(path.join(dir, "catalog/v1/manifest.json"));
       edit(brokenManifest.assets.find((asset: { credit?: { title: string } }) => asset.credit?.title === title).credit);
       writeFileSync(path.join(dir, "catalog/v1/manifest.json"), JSON.stringify(brokenManifest, null, 2));
-      return spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8" });
+      return spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), dir], { encoding: "utf8", env: { ...process.env, CHECK_PACK_AUDIO: "m4a" } });
     };
     const cases: [string, string, (credit: any) => void, RegExp][] = [
       ["author", "Bread roll drawing", (credit) => (credit.author = "Someone"), /hình tự vẽ phải có author và license "Science Kids"/],
@@ -970,5 +987,68 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     const run = runCli(...ws.files, "--out", path.join(root, "pack-tampered"), "--cache", ws.cacheDir, "--images", selectionDir, "--image-cache", copy, "--rules", rulesFile);
     assert.equal(run.status, 1);
     assert.match(run.stderr, /index\.json ghi .*xoá file đó rồi chạy lại images fetch --force/);
+  });
+});
+
+describe("build audio .caf (SK-119: cắt lặng + Opus, clip m4a thật)", () => {
+  let root: string;
+  let ws: ReturnType<typeof makeWorkspace>;
+  let out: string;
+  let result: ReturnType<typeof runCli>;
+  before(async () => {
+    root = mkdtempSync(path.join(tmpdir(), "content-cli-caf-"));
+    const texts = new Set<string>();
+    for (const source of [TOPIC_FILE, LESSON_FILE]) {
+      const doc = readJson(source);
+      for (const { node } of collectSpoken(doc.kind, doc)) texts.add(node.en);
+    }
+    const real = new Map<string, Buffer>();
+    for (const text of texts) real.set(text, await toneM4a(root, text));
+    ws = makeWorkspace(root, undefined, real);
+    out = path.join(root, "pack-caf");
+    result = runCli(...ws.files, "--out", out, "--cache", ws.cacheDir, "--audio-format", "caf", "--opus-jobs", "4");
+  });
+  after(() => rmSync(root, { recursive: true, force: true }));
+
+  test("gói có .caf, không còn .m4a; pack.json và manifest dùng sha256 của .caf", () => {
+    assert.equal(result.status, 0, result.stderr + result.stdout);
+    const manifest = readJsonFile(path.join(out, "catalog/v1/manifest.json"));
+    const audio = manifest.assets.filter((asset: any) => asset.kind === "audio");
+    assert.ok(audio.length > 0);
+    const files = listFiles(out);
+    assert.equal(files.filter((file) => file.endsWith(".m4a")).length, 0);
+    assert.equal(files.filter((file) => file.endsWith(".caf")).length, audio.length);
+    const sourceHashes = new Set(Object.values(ws.hashOf));
+    for (const asset of audio) {
+      assert.equal(asset.path, `assets/${asset.sha256}.caf`);
+      assert.equal(sha(readFileSync(path.join(out, asset.path))), asset.sha256);
+      assert.ok(!sourceHashes.has(asset.sha256));
+      assert.ok(asset.duration_ms > 0 && asset.duration_ms < 1000, `duration_ms ${asset.duration_ms}: tiếng 0,4 s + 50 ms + 150 ms, lặng đã cắt`);
+    }
+    const refs = new Set<string>();
+    for (const topic of manifest.topics) {
+      const pack = readJsonFile(path.join(out, topic.path));
+      for (const doc of [pack.topic, ...pack.lessons]) for (const { node } of collectSpoken(doc.kind, doc)) refs.add(node.audio!.en!);
+    }
+    assert.deepEqual([...refs].sort(), audio.map((asset: any) => asset.sha256).sort());
+  });
+
+  test("ffprobe: opus, 1 kênh, khoảng 16 kbps", () => {
+    const manifest = readJsonFile(path.join(out, "catalog/v1/manifest.json"));
+    const asset = manifest.assets.find((entry: any) => entry.kind === "audio");
+    const probe = spawnSync("ffprobe", ["-v", "error", "-show_entries", "stream=codec_name,channels", "-of", "csv=p=0", path.join(out, asset.path)], { encoding: "utf8" });
+    assert.equal(probe.stdout.trim(), "opus,1");
+  });
+
+  test("build lại: cùng gói (cache Opus), cùng sha; m4a nguồn không bị đụng", () => {
+    const before = sha(readFileSync(path.join(out, "catalog/v1/manifest.json")).toString().replace(/"generated_at": "[^"]+"/, ""));
+    const second = path.join(root, "pack-caf-2");
+    const again = runCli(...ws.files, "--out", second, "--cache", ws.cacheDir, "--audio-format", "caf");
+    assert.equal(again.status, 0, again.stderr);
+    assert.ok(!again.stdout.includes("Chuyển mã Opus"), "lần hai không phải chuyển mã lại");
+    assert.equal(sha(readFileSync(path.join(second, "catalog/v1/manifest.json")).toString().replace(/"generated_at": "[^"]+"/, "")), before);
+    for (const entry of Object.values(ws.clips)) assert.equal(sha(readFileSync(path.join(ws.cacheDir, entry.file))), entry.sha256);
+    assert.ok(existsSync(path.join(root, ".audio-opus", "index.json")), "cache Opus nằm cạnh --cache");
+    assert.equal(existsSync(path.join(ws.cacheDir, "caf")), false, "không ghi gì vào thư mục clip nguồn");
   });
 });

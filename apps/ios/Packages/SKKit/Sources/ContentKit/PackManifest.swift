@@ -49,7 +49,7 @@ public struct PackManifest: Decodable, Sendable, Equatable {
     public struct AssetEntry: Decodable, Sendable, Equatable {
         public let sha256: String
         public let size: Int
-        /// `audio` (m4a clips) or `image` (JPEG, SK-033).
+        /// `audio` (clips: `.caf` Opus from SK-119, `.m4a` AAC before) or `image` (JPEG, SK-033).
         public let kind: String
         /// Language of an audio clip (`en`, `vi`).
         public let lang: String?

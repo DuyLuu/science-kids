@@ -13,6 +13,8 @@ apps/ios/Config/Local.xcconfig
 
 # content-cli (SK-014): clip, gói build, model TTS
 content/.audio/
+# SK-119: Opus/CAF dẫn xuất từ content/.audio (chuyển mã khi build)
+content/.audio-opus/
 content/.build/
 # SK-033: ảnh đã tải và xử lý (images fetch dựng lại từ content/images/)
 content/.images/

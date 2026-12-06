@@ -1,6 +1,8 @@
 # SK-118 · Nợ ảnh sau đích: con trỏ ảnh mất, ảnh lệch khung/mờ/khó đọc, `cover_image` thiếu `alt`
 
-Trạng thái: review (agent xong, tester đạt mọi tiêu chí trừ lượt iPhone 16: CoreSimulator chết giữa lượt 06/12; chạy lại gộp vào lượt test SK-119, commit SK-118 trước) · Ngày: 2026-12-06 · Phụ trách: dev (liệt kê) → content-editor + designer → dev (pipeline) → tester · Tester: tester
+Trạng thái: done 35e9a00 · Ngày: 2026-12-06 · Phụ trách: dev (liệt kê) → content-editor + designer → dev (pipeline) → tester · Tester: tester
+
+tester 06/12: đạt, commit 35e9a00 (lượt iPhone 16 gộp vào SK-119; lỗi PackClipDecodeTests thuộc SK-119)
 Nguồn: `docs/progress-2026-12-06.md` mục "Kế sau đích" (Duy duyệt làm tiếp 06/12, lượt 11); [SK-117](SK-117-discoverer-play-remaining-35.md) dòng nợ P4; luật ảnh `CLAUDE.md` (CC0/PD/CC BY, không AI).
 
 ## Mục tiêu

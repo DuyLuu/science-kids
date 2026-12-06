@@ -9,7 +9,7 @@
 # UNLOCALIZED_RESOURCES_FOLDER_PATH.
 #
 # SK-059: also copies the app-line voice clips (`content-cli`, `content/.build/ui-voice/`:
-# `manifest.json` + `<key>.<lang>.m4a`) as `ui-voice/`. Missing: a warning, the lines are printed only.
+# `manifest.json` + `<key>.<lang>.caf`, `.m4a` before SK-119) as `ui-voice/`. Missing: a warning, the lines are printed only.
 set -eu
 
 voice_src="${SK_UI_VOICE_DIR:-}"
@@ -18,8 +18,9 @@ rm -rf "${voice_dst}"
 if [ -n "${voice_src}" ] && [ -f "${voice_src}/manifest.json" ]; then
   mkdir -p "${voice_dst}"
   cp "${voice_src}/manifest.json" "${voice_dst}/"
-  find "${voice_src}" -maxdepth 1 -name '*.m4a' -exec cp {} "${voice_dst}/" \;
-  echo "note: App-line voice embedded from ${voice_src} ($(find "${voice_dst}" -name '*.m4a' | wc -l | tr -d ' ') clips)."
+  # SK-119: clips are Opus `.caf`; older builds of ui-voice have AAC `.m4a`. Copy both.
+  find "${voice_src}" -maxdepth 1 \( -name '*.caf' -o -name '*.m4a' \) -exec cp {} "${voice_dst}/" \;
+  echo "note: App-line voice embedded from ${voice_src} ($(find "${voice_dst}" \( -name '*.caf' -o -name '*.m4a' \) | wc -l | tr -d ' ') clips)."
 else
   echo "warning: App-line voice not found at ${voice_src}. App lines (Chơi hint) are printed without voice (SK-059)."
 fi

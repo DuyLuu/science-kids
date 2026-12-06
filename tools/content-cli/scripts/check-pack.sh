@@ -22,6 +22,59 @@ else
   echo "sha256 + size: LỆCH (< manifest, > file thật)"; cat "$TMP/diff"; fail=1
 fi
 
+# 1b. SK-119: audio là Opus trong .caf; không còn .m4a; mọi audio trong manifest là .caf kèm duration_ms > 0.
+#     CHECK_PACK_AUDIO=m4a: gói cũ (build --audio-format m4a), chỉ dùng cho test của content-cli.
+AUDIO_EXT=${CHECK_PACK_AUDIO:-caf}
+OTHER_EXT=m4a
+[ "$AUDIO_EXT" = caf ] || OTHER_EXT=caf
+other_files=$(find "$PACK/assets" -type f -name "*.$OTHER_EXT" 2> /dev/null | wc -l | tr -d ' ')
+audio_files=$(find "$PACK/assets" -type f -name "*.$AUDIO_EXT" 2> /dev/null | wc -l | tr -d ' ')
+audio_assets=$(jq '[.assets[] | select(.kind == "audio")] | length' "$MANIFEST")
+bad_audio=$(jq -r --arg e "$AUDIO_EXT" '.assets[] | select(.kind == "audio") | select((.path | endswith("." + $e) | not) or ($e == "caf" and ((.duration_ms // 0) <= 0))) | .path' "$MANIFEST")
+echo "audio: $audio_files file .$AUDIO_EXT · $other_files file .$OTHER_EXT · $audio_assets asset audio trong manifest"
+[ "$other_files" = 0 ] && [ "$audio_files" = "$audio_assets" ] && [ -z "$bad_audio" ] || { echo "audio: còn .$OTHER_EXT, số .$AUDIO_EXT khác manifest, hoặc asset audio sai đuôi / thiếu duration_ms: $bad_audio"; fail=1; }
+if [ "$AUDIO_EXT" = caf ] && command -v ffprobe > /dev/null 2>&1; then
+  sample=$(find "$PACK/assets" -type f -name '*.caf' | LC_ALL=C sort | head -1)
+  if [ -n "$sample" ]; then
+    probe=$(ffprobe -v error -show_entries stream=codec_name,channels -of csv=p=0 "$sample")
+    echo "audio: ffprobe $(basename "$sample") -> $probe"
+    [ "$probe" = "opus,1" ] || { echo "audio: clip mẫu không phải opus mono"; fail=1; }
+  fi
+fi
+
+# 1c. SK-119 vòng 2: CoreAudio chỉ nhận Opus 960 frames/packet (remux ffmpeg từng ghi 967/968 -> app im lặng).
+#     afinfo 200 clip đều khoảng cách (hoặc toàn bộ nếu ít hơn); giải mã thử 5 clip bằng afconvert ra WAV,
+#     thời lượng WAV (audio packets = số mẫu, /48000) lệch duration_ms của manifest <= 30 ms. Chỉ chạy khi có afinfo/afconvert (macOS).
+if [ "$AUDIO_EXT" = caf ] && command -v afinfo > /dev/null 2>&1 && command -v afconvert > /dev/null 2>&1; then
+  find "$PACK/assets" -type f -name '*.caf' | LC_ALL=C sort > "$TMP/cafs"
+  total=$(wc -l < "$TMP/cafs" | tr -d ' ')
+  step=$(( total / 200 )); [ "$step" -ge 1 ] || step=1
+  awk -v s="$step" 'NR % s == 1 || s == 1' "$TMP/cafs" > "$TMP/caf-sample"
+  checked=0; bad_fpp=0
+  while read -r f; do
+    checked=$((checked + 1))
+    fpp=$(afinfo "$f" 2> /dev/null | sed -n 's/.* \([0-9]*\) frames\/packet.*/\1/p')
+    [ "$fpp" = 960 ] || { echo "  $(basename "$f"): $fpp frames/packet (cần 960)"; bad_fpp=$((bad_fpp + 1)); }
+  done < "$TMP/caf-sample"
+  echo "audio: afinfo $checked/$total clip .caf -> 960 frames/packet · lỗi: $bad_fpp"
+  [ "$bad_fpp" = 0 ] && [ "$checked" -ge "$(( total < 20 ? total : 20 ))" ] || fail=1
+  decoded=0; bad_dec=0
+  for f in $(awk 'NR % 7 == 1' "$TMP/caf-sample" | head -5); do
+    h=$(basename "$f" .caf)
+    want=$(jq -r --arg h "$h" '.assets[] | select(.kind == "audio" and (.path | endswith($h + ".caf"))) | .duration_ms' "$MANIFEST")
+    if afconvert -f WAVE -d LEI16 "$f" "$TMP/dec.wav" 2> /dev/null; then
+      got=$(afinfo "$TMP/dec.wav" | sed -n 's/^audio packets: \([0-9]*\).*/\1/p')
+      diff_ms=$(awk -v g="$got" -v w="$want" 'BEGIN { d = g / 48 - w; if (d < 0) d = -d; printf "%d", d + 0.999 }')
+      [ "$diff_ms" -le 30 ] || { echo "  $h: WAV $got mẫu, manifest duration_ms $want (lệch $diff_ms ms)"; bad_dec=$((bad_dec + 1)); }
+    else
+      echo "  $h: afconvert không giải mã được"; bad_dec=$((bad_dec + 1))
+    fi
+    decoded=$((decoded + 1))
+  done
+  echo "audio: giải mã thử $decoded clip bằng afconvert, thời lượng khớp duration_ms <= 30 ms · lỗi: $bad_dec"
+  [ "$decoded" -ge 1 ] && [ "$bad_dec" = 0 ] || fail=1
+fi
+
 # 2. Tên asset = sha256 của nội dung.
 bad=$(awk '{ n=$3; sub(/^assets\//, "", n); sub(/\.[a-z0-9]+$/, "", n); if ($3 ~ /^assets\// && n != $1) print $3 }' "$TMP/disk")
 if [ -z "$bad" ]; then echo "tên asset = sha256 nội dung: đúng cho mọi file trong assets/"; else echo "tên asset sai: $bad"; fail=1; fi
@@ -34,7 +87,7 @@ for p in $(jq -r '.topics[].path' "$MANIFEST"); do
   LC_ALL=C sort -u "$TMP/audio" > "$TMP/audio-unique"
   unique=$(wc -l < "$TMP/audio-unique" | tr -d ' ')
   missing=0
-  while read -r h; do [ -f "$PACK/assets/$h.m4a" ] || { echo "  thiếu assets/$h.m4a"; missing=$((missing + 1)); }; done < "$TMP/audio-unique"
+  while read -r h; do [ -f "$PACK/assets/$h.$AUDIO_EXT" ] || { echo "  thiếu assets/$h.$AUDIO_EXT"; missing=$((missing + 1)); }; done < "$TMP/audio-unique"
   echo "$p: grep -c '\"brief\"' = $briefs · audio: $refs chỗ dùng, $unique hash khác nhau, thiếu file: $missing"
   [ "$briefs" = 0 ] && [ "$missing" = 0 ] || fail=1
 done

@@ -18,6 +18,14 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 - **Khuyến nghị:** (b) nếu định bán Premium dưới tên công ty; (c) nếu chưa có pháp nhân. App cho trẻ em (Kids Category) nên dùng tên tổ chức để chính sách quyền riêng tư rõ người chịu trách nhiệm.
 - Team làm trước phần không tốn tiền (scheme Release, privacy manifest, tài liệu bước) ở autopilot dòng 27.
 
+### 1b. iPhone 16 Pro của Duy bị tắt khi CoreSimulator chết (06/12, lượt 11)
+- Lúc tester chạy lượt SK-118 trên iPhone 16 (`3E0435D8…`), CoreSimulator chết (Mach error -308, máy thiếu RAM: free swap 0,8–1,0 GB). iPhone 16 Pro `C8DEBDCD-…` trước đó Booted, sau đó Shutdown. Tester không gọi shutdown máy này; nhiều khả năng do CoreSimulator chết kéo theo. Duy kiểm lại phiên test app khác trên máy đó.
+- Đề nghị: khởi động lại Mac khi tiện (xem mục SK-118 bên dưới). Team đã hoãn lượt chạy lại SK-118 và gộp vào lượt test của ticket audio (SK-119) để chỉ dùng simulator một lần.
+
+### 1c. Hosting và băng thông khi tách gói tải theo chủ đề (SK-121)
+- Khi gói nội dung tải theo chủ đề từ Supabase Storage (thay vì nằm trong bản cài), dung lượng lưu trữ và băng thông tải xuống sẽ tính tiền theo gói Supabase. Cần Duy chọn: (a) Supabase Storage + CDN của Supabase (gói Pro, tính theo GB egress); (b) CDN khác (Cloudflare R2, egress miễn phí, có phí lưu trữ); (c) giữ toàn bộ nội dung trong bản cài tới sau beta.
+- **Khuyến nghị:** (c) tới beta (sau SK-119 + SK-120 bản cài dự kiến còn dưới ~700 MB), quyết (a)/(b) trước khi mở SK-121. Team chưa làm gì tốn tiền.
+
 ## Tiền và gói Premium
 
 ### 3. SK-088 Premium + IAP
@@ -88,3 +96,6 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 - ~~**Cần Duy trả lời:** chủ đề #8 *Đa dạng sự sống* bỏ hai lesson Oak bắt buộc về vi sinh vật? (a) bỏ; (b) giữ một bài; (c) giữ cả hai, #8 thành 8 bài.~~ **Đã trả lời 02/12: Duy "Giữ cả 2" → (c).** #8 thành 8 bài, Scientist 67 bài, cả app 228. Hai bài vi sinh vật viết theo G1–G5 (kiến thức tự nhiên, không bài an toàn/vệ sinh). #8 soạn theo thứ tự bình thường. Ghi ở SK-100.
 - **Xác nhận không chặn:** 16 tên bài đổi theo G1–G5 (bỏ địa danh, tên người, bài dụng cụ/an toàn/lối sống). Bị thay có hai bài Duy từng nhắc ở bản rà 18/11 mục 3.3: "Kính thiên văn" và "Con người bay vào vũ trụ: Phạm Tuân, trạm vũ trụ". Muốn giữ thì nói. Danh sách đủ ở SK-100 mục "Kết quả content-editor".
 - **Xác nhận không chặn:** thứ tự học Scientist đổi thành 1, 2, 3, 4, 7, 8, 5, 6, 9 (Mức đi đều, sinh sản trước phân loại và tiến hoá như Oak).
+
+### SK-118: lượt simulator hỏng do thiếu RAM (tester 06/12)
+- Swap dùng ~12-13 GB / 13-14 GB, free 0,8-1,0 GB; CoreSimulator chết giữa lượt test (Mach error -308). Đề nghị Duy khởi động lại máy (hoặc đóng app nặng) rồi tester chạy lại lượt iPhone 16 cho SK-118. Không chặn việc khác.

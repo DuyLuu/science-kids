@@ -365,7 +365,7 @@ describe("tts theo đoạn, build xuất block mới (cache giả)", () => {
     }
     writeFileSync(path.join(cacheDir, "index.json"), `${JSON.stringify({ format: CACHE_FORMAT, clips }, null, 2)}\n`);
     const build = (out: string, version: string) =>
-      spawnSync(process.execPath, [cli, "build", ...files, "--out", out, "--cache", cacheDir, "--rules", rulesFile, "--min-app-version", version, "--images", noImages, "--image-cache", noImages], { encoding: "utf8" });
+      spawnSync(process.execPath, [cli, "build", ...files, "--out", out, "--cache", cacheDir, "--rules", rulesFile, "--min-app-version", version, "--images", noImages, "--image-cache", noImages, "--audio-format", "m4a"], { encoding: "utf8" });
 
     const old = build(path.join(root, "pack-old"), "0.3.0");
     assert.equal(old.status, 1, old.stdout);

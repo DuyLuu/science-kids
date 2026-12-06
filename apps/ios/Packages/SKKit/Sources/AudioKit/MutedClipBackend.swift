@@ -22,8 +22,8 @@ public final class MutedClipBackend: ClipBackend {
     /// Clips muted so far (tests, logs).
     public private(set) var mutedCount = 0
 
-    /// - Parameter clipDuration: by default reads the m4a header with an `AVAudioPlayer` that is
-    ///   never played (as `AVClipBackend.duration(of:)` does).
+    /// - Parameter clipDuration: by default reads the clip header (`.caf` or `.m4a`) with an
+    ///   `AVAudioPlayer` that is never played (as `AVClipBackend.duration(of:)` does).
     public init(
         clipDuration: @escaping (Data) -> TimeInterval? = MutedClipBackend.headerDuration,
         fallbackDuration: TimeInterval = 0.5
@@ -66,7 +66,7 @@ public final class MutedClipBackend: ClipBackend {
 
     /// The length an `AVAudioPlayer` reads from the clip, without playing it.
     public nonisolated static func headerDuration(_ data: Data) -> TimeInterval? {
-        guard let player = try? AVAudioPlayer(data: data, fileTypeHint: AVFileType.m4a.rawValue), player.duration > 0 else { return nil }
+        guard let player = try? ClipFormat.player(for: data), player.duration > 0 else { return nil }
         return player.duration
     }
 }

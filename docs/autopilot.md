@@ -12,6 +12,16 @@ Trạng thái: `todo` · `đang làm` · `done <hash>` · `chờ Duy` (xem `cho-
 
 **06/12 (lượt 10): ĐÃ CHẠM ĐÍCH.** Gói `8c007520b447` (34 chủ đề / 239 bài, check-pack exit 0): Explorer **10/64**, Discoverer **14/97** (Chơi mới **97/97**, 0 khay), Scientist **9/67**; khớp `syllabus.md` mục 1 (tester đếm manifest, trừ chủ đề/bài archived). iPhone 16 chơi trọn mỗi nhóm một bài (Explorer `SK084ExplorerHintUITests`, Discoverer `SK117DiscovererPlayUITests` lô 4–5, Scientist `SK110ScientistTopic9UITests`). Commit `942cad0` (SK-110), `944e440` (SK-117 lô 4–5). Còn lại thuộc Duy: máy thật, nghe clip VI, chuyên môn `[CẦN KIỂM]` (`cho-duy.md` mục 7–9); nợ chất lượng xếp ở P2/P4.
 
+## Ưu tiên sau đích (lượt 11, 06/12)
+
+| # | Ticket | Việc | Agent | Trạng thái |
+| --- | --- | --- | --- | --- |
+| A1 | [SK-118](backlog/SK-118-image-debt-after-target.md) | 9 brief con trỏ ảnh, `vocab.resin` crop, `tray_book` + `tray_blocked` vẽ/cắt lại, luật `cover_image_alt_missing` | dev, content-editor, designer, tester | **review**: gói `0c8f9aab8c8f`, validate 0 lỗi, images lệch 28 → 27; lượt iPhone 16 hỏng do CoreSimulator chết (thiếu RAM) → chạy lại trong lượt test SK-119, commit SK-118 trước |
+| A2 | [SK-119](backlog/SK-119-audio-opus-trim-silence.md) | **Duy ưu tiên 06/12:** audio gói cắt lặng + Opus 16 kbps (`.caf`), ≤ 350 MB (từ 1.466 MB) | dev, ios-dev, tester | đang làm |
+| A3 | [SK-120](backlog/SK-120-shrink-images-heic.md) | Thu nhỏ ảnh trong gói (HEIC/JPEG nén lại) | dev, designer, ios-dev, tester | todo, sau A2 |
+| A4 | [SK-121](backlog/SK-121-download-pack-per-topic.md) | Tách gói tải theo chủ đề | dev, ios-dev, designer, tester | todo, sau A3; hosting/băng thông chờ Duy (`cho-duy.md` 1c) |
+| A5 | — | Nợ chất lượng còn lại: SK-112 mục E; 27 lệch khung; `image_small` 43; `last_not_capstone`, `topic_play_variety`; xoá `own/` lô 4 | | todo, sau A2 (Duy: không mở ticket nợ mới trước audio) |
+
 Cập nhật sau mỗi chủ đề. "Có Chơi mới" = Chơi theo giỏ hoặc `arrange_board` (khay bỏ ở SK-078).
 
 | Nhóm | # | Chủ đề | Bài | Trạng thái 01/12 |

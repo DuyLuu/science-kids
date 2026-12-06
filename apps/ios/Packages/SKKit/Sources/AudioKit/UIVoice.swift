@@ -5,7 +5,7 @@ import os
 /// SK-059: the voice of the app's own lines (the Chơi hint first), not of a lesson. `dev` builds
 /// the clips with `content-cli` (same voices as the lessons: Kokoro EN, Kim Thanh VI) into
 /// `content/.build/ui-voice/`, the "Embed content pack" build phase copies them into the bundle
-/// as `ui-voice/` (`manifest.json` + `<key>.<lang>.m4a`). A line is found by its string-catalog
+/// as `ui-voice/` (`manifest.json` + `<key>.<lang>.caf`, `.m4a` before SK-119). A line is found by its string-catalog
 /// key; a clip is played like a lesson clip, by its sha256 (`UIVoiceClips`). No folder or no
 /// clip for a line: the line is only printed.
 public struct UIVoiceCatalog: Sendable, Equatable {

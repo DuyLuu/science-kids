@@ -2,7 +2,9 @@
 // a content pack laid out as technical-plan.md B4.3:
 //   <out>/catalog/v1/manifest.json
 //   <out>/topics/<topic_id>/<version>/pack.json
-//   <out>/assets/<sha256>.m4a
+//   <out>/assets/<sha256>.caf     (SK-119: Opus 16 kbps in CAF, silence trimmed; --audio-format m4a keeps the
+//                                  source AAC clips as assets/<sha256>.m4a. The audio.<lang> hash in pack.json is
+//                                  then the sha256 of the .caf, not of the source m4a.)
 //   <out>/assets/<sha256>.jpg     (SK-033: pictures chosen in content/images/…, fetched into content/.images;
 //                                  composed pictures from content/images/composed/…, own pictures from
 //                                  content/images/own/…, dev 10/11)
@@ -14,6 +16,7 @@ import { validateDocuments } from "@science-kids/content-schema/validate";
 import { maxAppVersion } from "../app-version.ts";
 import { sha256Bytes } from "../audio.ts";
 import { AudioCache, canonicalJson, type ClipEntry } from "../cache.ts";
+import { DEFAULT_OPUS_DIR_NAME, ensureOpus, opusKey, OpusCache, type OpusJob } from "../audio-opus.ts";
 import { displayPointer, getAt } from "../json-pointer.ts";
 import { collectSpoken, locateCommon, type ContentKind, type Lang, type SpokenNode } from "../spoken.ts";
 import { checkAgeRules, formatIssue, IMAGE_WARNING_CODES, issueText } from "../validate/age-rules.ts";
@@ -79,6 +82,12 @@ export type BuildOptions = {
   imageCacheDir?: string;
   /** --require-assets: every Image must get a picture (else an error per Image). */
   requireAssets?: boolean;
+  /** SK-119: "caf" (default) = trim silence + Opus in .caf; "m4a" = copy the cached AAC clips as they are. */
+  audioFormat?: "caf" | "m4a";
+  /** SK-119: derived Opus cache (default content/.audio-opus, next to the clip cache dir). */
+  opusDir?: string;
+  /** SK-119: parallel ffmpeg jobs for the transcode (default 6). */
+  opusConcurrency?: number;
   /** Paths are printed relative to this. */
   display: (target: string) => string;
   /** Slot ratios for the picture-shape warning (Duy 13/11, SK-043), default tools/content-cli/image-slots.json. */
@@ -89,7 +98,7 @@ type Doc = Record<string, unknown> & { kind: ContentKind; id: string };
 type Input = { path: string; display: string; text: string; data: Doc };
 type Problem = { file: string; pointer: string; message: string };
 type AudioRef = { input: Input; pointer: string; lang: Lang; hash: string; en: string };
-type AudioAsset = { sha256: string; size: number; kind: "audio"; lang: Lang; path: string; bytes: Buffer };
+type AudioAsset = { sha256: string; size: number; kind: "audio"; lang: Lang; path: string; /** SK-119: only for .caf. */ duration_ms?: number; bytes: Buffer };
 /** SK-033 contract: credit = title, author, license, license_url, source, source_url (+ changes: what fetch did to the source picture). */
 export type ImageCredit = Credit & { changes: Change[] };
 /**
@@ -248,6 +257,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
   const cacheDisplay = options.display(cache.dir);
   const bySha = cache.bySha256();
   const assets = new Map<string, Asset>();
+  const sourceFileOf = new Map<string, string>();
   const refsByHash = new Map<string, AudioRef[]>();
   for (const ref of audioRefs) refsByHash.set(ref.hash, [...(refsByHash.get(ref.hash) ?? []), ref]);
   for (const [hash, refs] of refsByHash) {
@@ -291,6 +301,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     }
     const assetPath = `assets/${hash}.m4a`;
     assets.set(hash, { sha256: hash, size: chosen!.bytes.length, kind: "audio", lang, path: assetPath, bytes: chosen!.bytes });
+    sourceFileOf.set(hash, path.join(cache.dir, chosen!.entry.file));
   }
 
   // 4b. Pictures (SK-033): image key -> selection file -> image cache (content/.images). The
@@ -481,11 +492,45 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     return 1;
   }
 
+  // 4c. SK-119: source m4a (read only) -> trimmed Opus in .caf, derived cache keyed by the m4a sha256.
+  //     assets/ then holds the .caf under the sha256 of its own bytes; pack.json gets those hashes.
+  const audioRewrite = new Map<string, string>();
+  const audioAssets = [...assets.values()].filter((asset): asset is AudioAsset => asset.kind === "audio");
+  if ((options.audioFormat ?? "caf") === "caf" && audioAssets.length > 0) {
+    const opusCache = new OpusCache(path.resolve(options.opusDir ?? path.join(path.dirname(cache.dir), DEFAULT_OPUS_DIR_NAME)));
+    const jobs: OpusJob[] = audioAssets.map((asset) => ({ lang: asset.lang, srcSha256: asset.sha256, srcFile: sourceFileOf.get(asset.sha256)! }));
+    let opus;
+    try {
+      opus = await ensureOpus(opusCache, jobs, { concurrency: options.opusConcurrency, log });
+    } catch (error) {
+      console.error(`Chuyển mã Opus lỗi: ${(error as Error).message}`);
+      return 1;
+    }
+    for (const asset of audioAssets) {
+      const srcSha = asset.sha256;
+      const entry = opus.get(opusKey(srcSha))!;
+      const bytes = readFileSync(path.join(opusCache.dir, entry.caf));
+      const cafSha = sha256Bytes(bytes);
+      if (cafSha !== entry.caf_sha256) {
+        console.error(`${options.display(path.join(opusCache.dir, entry.caf))} có sha256 ${cafSha.slice(0, 12)}…, index.json ghi ${entry.caf_sha256.slice(0, 12)}…; xoá file đó rồi build lại`);
+        return 1;
+      }
+      assets.delete(srcSha);
+      audioRewrite.set(srcSha, cafSha);
+      assets.set(cafSha, { sha256: cafSha, size: bytes.length, kind: "audio", lang: asset.lang, path: `assets/${cafSha}.caf`, duration_ms: entry.duration_ms, bytes });
+    }
+  }
+
   // 5. pack.json per topic: topic + its lessons (by order), Image.brief removed (SK-001), and the
   //    authoring-only legacy_tray_images (SK-078: image keys of the dropped markdown tray).
   const strip = (input: Input): Doc => {
     const copy = structuredClone(input.data);
     delete copy.legacy_tray_images;
+    if (audioRewrite.size > 0) {
+      for (const { node } of collectSpoken(copy.kind, copy)) {
+        for (const lang of Object.keys(node.audio ?? {}) as Lang[]) node.audio![lang] = audioRewrite.get(node.audio![lang]!) ?? node.audio![lang]!;
+      }
+    }
     for (const pointer of imagesByInput.get(input) ?? []) {
       const image = getAt(copy, pointer) as { brief?: string; asset?: string };
       delete image.brief;

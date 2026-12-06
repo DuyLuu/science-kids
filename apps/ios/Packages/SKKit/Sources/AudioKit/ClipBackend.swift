@@ -4,8 +4,8 @@ import os
 /// What sounds a clip. `AVClipBackend` on a device; tests use a fake that records the calls.
 @MainActor
 public protocol ClipBackend: AnyObject {
-    /// Plays `data` (an m4a clip) from the start, stopping anything playing. Calls `onFinish`
-    /// once, when the clip ends by itself (not after `stop()`).
+    /// Plays `data` (a `.caf` Opus or `.m4a` AAC clip, `ClipFormat`) from the start, stopping
+    /// anything playing. Calls `onFinish` once, when the clip ends by itself (not after `stop()`).
     func play(_ data: Data, onFinish: @escaping @MainActor () -> Void) throws
     func stop()
     /// Players sounding now (0 or 1 by design).
@@ -40,7 +40,7 @@ public final class AVClipBackend: NSObject, ClipBackend {
     public func play(_ data: Data, onFinish: @escaping @MainActor () -> Void) throws {
         stop()
         policy.activate(log: log)
-        let player = try AVAudioPlayer(data: data, fileTypeHint: AVFileType.m4a.rawValue)
+        let player = try ClipFormat.player(for: data)
         player.delegate = self
         guard player.play() else { throw ClipBackendError.didNotStart }
         slots.add(player, onFinish: onFinish)
@@ -63,7 +63,7 @@ public final class AVClipBackend: NSObject, ClipBackend {
     }
 
     public func duration(of data: Data) -> TimeInterval? {
-        guard let player = try? AVAudioPlayer(data: data, fileTypeHint: AVFileType.m4a.rawValue), player.duration > 0 else { return nil }
+        guard let player = try? ClipFormat.player(for: data), player.duration > 0 else { return nil }
         return player.duration
     }
 
