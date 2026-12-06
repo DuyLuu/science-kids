@@ -1,6 +1,6 @@
 # SK-117 · Discoverer: Chơi mới cho 35 bài cũ (#1–#9) và *Sông hồ* bài 7
 
-Trạng thái: in_progress · Ngày: 2026-12-04 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
+Trạng thái: done `944e440` (06/12, lượt 10; lô 1–2 `84b8e17`, lô 3 `bdef03b`, lô 4–5 `944e440`; Discoverer Chơi mới 97/97; nợ P4: `last_not_capstone` 3, 9 `image_reuse_target_missing`, `vocab.resin` lệch khung, `tray_book`) · Ngày: 2026-12-04 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
 Nguồn: [SK-081](SK-081-topic-quiz-route-rules.md) (danh sách lệch R1–R5 theo bài, đếm 35/60), [SK-079](SK-079-discoverer-play-by-topic-route.md) (giỏ Discoverer, spec, lô pilot), [SK-080](SK-080-arrange-board-and-thinking-tool.md) (`arrange_board` và đợt 2 `table`, `tree`, `groups`), `content/TEMPLATE.md`, `docs/autopilot.md` P2 dòng 11–13. Gộp phần nội dung của SK-079 còn lại và SK-099 (đếm Chơi mới theo chủ đề).
 
 ## Mục tiêu

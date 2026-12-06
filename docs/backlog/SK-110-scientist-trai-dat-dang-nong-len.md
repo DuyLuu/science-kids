@@ -1,6 +1,6 @@
 # SK-110 · Scientist #9 *Trái Đất đang nóng lên* (Our warming planet, 8 bài)
 
-Trạng thái: in_progress (lượt 10, 06/12) · Ngày: 2026-12-05 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
+Trạng thái: done `942cad0` (06/12, lượt 10; gói `8c007520b447`; còn nghe 113 cờ ASR VI + [CẦN KIỂM] → Duy) · Ngày: 2026-12-05 · Phụ trách: content-editor → designer → dev → ios-dev → tester · Tester: tester
 Nguồn: `syllabus.md` mục 5 (Scientist #9, thứ tự học 9, Mức 5, mạch Sinh vật & môi trường); `content/scientist/trai-dat-dang-nong-len/_topic.md` (khung SK-100); `content/syllabus.json`; `content/TEMPLATE.md` Scientist; khuôn [SK-109](SK-109-scientist-di-truyen-va-thich-nghi.md), [SK-105](SK-105-scientist-khi-hau-tren-trai-dat.md); chính sách hình; G1–G5.
 
 ## Mục tiêu
