@@ -19,12 +19,21 @@ public struct LessonRing: View {
     private let pieces: [Piece]
     private let diameter: CGFloat
     private let thickness: CGFloat
+    private let doneColor: Color
+    private let todoColor: Color
 
     /// `thickness`: 7 for the topic of "Học tiếp", 6 for another topic under way.
-    public init(pieces: [Piece], diameter: CGFloat, thickness: CGFloat) {
+    /// SK-124: the download ring draws done pieces in gỉ đồng on giấy lõm deep (designer spec:
+    /// lá tre is only for "correct").
+    public init(
+        pieces: [Piece], diameter: CGFloat, thickness: CGFloat,
+        doneColor: Color = Tokens.Role.feedbackCorrect, todoColor: Color = Tokens.Role.surfaceInactive
+    ) {
         self.pieces = pieces
         self.diameter = diameter
         self.thickness = thickness
+        self.doneColor = doneColor
+        self.todoColor = todoColor
     }
 
     public var body: some View {
@@ -32,14 +41,14 @@ public struct LessonRing: View {
         ZStack {
             ForEach(Array(zip(pieces, sectors).enumerated()), id: \.offset) { _, pair in
                 if pair.0 == .todo {
-                    RingSector(degrees: pair.1, thickness: thickness).fill(Tokens.Role.surfaceInactive)
+                    RingSector(degrees: pair.1, thickness: thickness).fill(todoColor)
                 }
             }
             ZStack {
                 ForEach(Array(zip(pieces, sectors).enumerated()), id: \.offset) { _, pair in
                     if pair.0 != .todo {
                         RingSector(degrees: pair.1, thickness: thickness)
-                            .fill(pair.0 == .done ? Tokens.Role.feedbackCorrect : Tokens.Role.stateCurrent)
+                            .fill(pair.0 == .done ? doneColor : Tokens.Role.stateCurrent)
                     }
                 }
             }

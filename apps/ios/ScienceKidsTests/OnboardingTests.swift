@@ -335,23 +335,102 @@ import UIKit
         #expect(content.library.topic(id: Self.topicID) == nil, "rebuild the pack: Ăn uống lành mạnh is archived (SK-062)")
     }
 
-    /// The UI tests read the sample lesson from `content/.build/pack` through `#filePath`
-    /// (`LessonFixture`): the pack the app embeds must be that one, built before the app (SK-062:
-    /// was "pack and fixtures carry the same lesson", when the UI tests read the fixture).
-    @Test(.enabled(if: hasPack)) func packIsWhatTheUITestsRead() async throws {
-        let packLesson = try #require(await Self.library().lesson(id: Self.earthLesson)?.lesson)
-        var dir = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
-        while dir.path != "/", !FileManager.default.fileExists(atPath: dir.appendingPathComponent("content/.build/pack/catalog/v1/manifest.json").path) {
+    /// The repo's build folder (`content/.build/<sub>`), found from `#filePath`; nil when not built.
+    static func repoBuild(_ sub: String, filePath: String = #filePath) -> URL? {
+        var dir = URL(fileURLWithPath: filePath).deletingLastPathComponent()
+        while dir.path != "/" {
+            let candidate = dir.appendingPathComponent("content/.build/\(sub)")
+            if FileManager.default.fileExists(atPath: candidate.appendingPathComponent("catalog/v1/manifest.json").path) {
+                return candidate
+            }
             dir.deleteLastPathComponent()
         }
-        let repoPack = dir.appendingPathComponent("content/.build/pack")
-        let built = try await ContentPack.load(from: DirectoryPackSource(root: repoPack), appVersion: nil)
-        let builtLesson = try #require(built.library.lesson(id: Self.earthLesson)?.lesson, "no sample lesson in \(repoPack.path)")
+        return nil
+    }
+
+    /// SK-124: the "server" half of the split build (`content-cli build --split`): every topic
+    /// of the manifest. The bundle embeds `pack-split/bundle` (4 topics, same manifest).
+    static func remoteRoot() throws -> URL {
+        try #require(repoBuild("pack-split/remote"), "no content/.build/pack-split/remote: run content-cli build --split")
+    }
+
+    /// SK-124: what the app holds once every topic is downloaded: the full manifest's topics
+    /// (`pack-split/remote`) on the bundled syllabus. The whole journey (every topic, every lesson
+    /// slot) is checked on this; the bundle alone has only the topics of `bundle-topics.json`.
+    static func fullContent() async throws -> AppContent {
+        let pack = try await ContentPack.load(from: DirectoryPackSource(root: try remoteRoot()), appVersion: nil)
+        return AppContent(
+            library: pack.library, source: .pack(contentVersion: pack.manifest.contentVersion),
+            rulesData: pack.rulesData, pack: pack, syllabus: BundledContent.bundledSyllabus()
+        )
+    }
+
+    /// SK-124: the topic slugs the split build puts in the bundle (`tools/content-cli/bundle-topics.json`).
+    static func bundleTopicSlugs(filePath: String = #filePath) throws -> Set<String> {
+        var dir = URL(fileURLWithPath: filePath).deletingLastPathComponent()
+        while dir.path != "/", !FileManager.default.fileExists(atPath: dir.appendingPathComponent("tools/content-cli/bundle-topics.json").path) {
+            dir.deleteLastPathComponent()
+        }
+        struct Config: Decodable { let topics: [String] }
+        let data = try Data(contentsOf: dir.appendingPathComponent("tools/content-cli/bundle-topics.json"))
+        return Set(try JSONDecoder().decode(Config.self, from: data).topics)
+    }
+
+    /// The bundle embeds `pack-split/bundle`, whose manifest is the server's (`pack-split/remote`,
+    /// same `content_version`): an older embedded pack means the app was not built again after
+    /// `build --split`. The UI tests read the sample lesson from `content/.build/pack` through
+    /// `#filePath` (`LessonFixture`): the bundled sample lesson must read the same (SK-124: the
+    /// versions differ, the split build re-encodes media; the lesson's words do not).
+    @Test(.enabled(if: hasPack)) func packIsWhatTheUITestsRead() async throws {
+        let packLesson = try #require(await Self.library().lesson(id: Self.earthLesson)?.lesson)
+        let remote = try await ContentPack.load(from: DirectoryPackSource(root: try Self.remoteRoot()), appVersion: nil)
         let embedded = try #require(await BundledContent.load().ready?.pack)
-        #expect(embedded.manifest.contentVersion == built.manifest.contentVersion, "the app embeds an older pack: build the app again")
-        #expect(packLesson.title.en == builtLesson.title.en)
-        #expect(packLesson.quiz.map(\.key) == builtLesson.quiz.map(\.key))
-        #expect(packLesson.quiz.map(\.prompt.en) == builtLesson.quiz.map(\.prompt.en))
+        #expect(embedded.manifest.contentVersion == remote.manifest.contentVersion, "the app embeds an older pack: build the app again")
+        #expect(Set(embedded.manifest.topics.map(\.id)) == Set(remote.manifest.topics.map(\.id)), "the bundle lists every topic of the manifest")
+        var sources = [("pack-split/remote", remote)]
+        if let repoPack = Self.repoBuild("pack") {
+            sources.append(("pack", try await ContentPack.load(from: DirectoryPackSource(root: repoPack), appVersion: nil)))
+        }
+        for (name, built) in sources {
+            let builtLesson = try #require(built.library.lesson(id: Self.earthLesson)?.lesson, "no sample lesson in content/.build/\(name)")
+            #expect(packLesson.title.en == builtLesson.title.en, "\(name)")
+            #expect(packLesson.quiz.map(\.key) == builtLesson.quiz.map(\.key), "\(name)")
+            #expect(packLesson.quiz.map(\.prompt.en) == builtLesson.quiz.map(\.prompt.en), "\(name)")
+        }
+    }
+
+    /// SK-124: the bundle opens exactly the topics of `bundle-topics.json` (4), each with all its
+    /// lessons; every other topic the syllabus lists and the manifest has is on the journey in its
+    /// slot, not on the device (no content), with the manifest entry its card downloads.
+    @Test(.enabled(if: hasPack)) func bundleHasTheConfiguredTopicsAndTheRestToDownload() async throws {
+        let content = try #require(await BundledContent.load().ready)
+        let slugs = try Self.bundleTopicSlugs()
+        #expect(slugs.count == 4)
+        #expect(Set(content.library.topics.map(\.topic.slug)) == slugs, "the bundle opens the topics of bundle-topics.json")
+        let pack = try #require(content.pack)
+        let manifestIDs = Set(pack.manifest.topics.map(\.id))
+        let syllabus = try #require(content.syllabus)
+        let full = try await Self.fullContent()
+        var toDownload = 0
+        for group in Topic.AgeGroup.known {
+            for entry in syllabus.topics(for: group) {
+                let topic = try #require(content.journeyTopic(key: entry.key), "\(entry.key)")
+                guard let id = entry.topicId, manifestIDs.contains(id) else { continue }
+                if let written = topic.content {
+                    #expect(slugs.contains(written.topic.slug), "\(entry.key): on the device but not bundled")
+                    #expect(
+                        Set(written.lessons.map(\.id)) == Set(full.library.topic(id: id)?.lessons.map(\.id) ?? []),
+                        "\(entry.key): the bundled topic has every lesson of the server's"
+                    )
+                } else {
+                    toDownload += 1
+                    #expect(content.remoteEntry(for: topic)?.id == id, "\(entry.key): no manifest entry to download")
+                    #expect(topic.firstPlayable == nil, "\(entry.key): nothing to play before the download")
+                }
+            }
+        }
+        #expect(toDownload > 0)
+        #expect(content.journeyTopic(key: "new-earth-surface")?.content?.id == Self.earthTopicID, "the sample topic is bundled")
     }
 
     /// SK-030: `content/syllabus.json` is in the bundle and decodes.
@@ -416,8 +495,10 @@ import UIKit
     /// *Đại dương*, 8 lessons, 53 to play on #1–#8. SK-067 (pack of 24/11): #9 *Nước đổi dạng*,
     /// 7 lessons, 60 to play on #1–#9. SK-068 (pack of 25/11): #10 *Sông, hồ và vòng tuần hoàn
     /// nước*, 7 lessons, 67 to play on #1–#10.
+    /// SK-124: checked on the full manifest (`fullContent`, every topic downloaded): the bundle has
+    /// 4 topics (`bundleHasTheConfiguredTopicsAndTheRestToDownload`).
     @Test(.enabled(if: hasPack)) func packLessonsTakeTheirSlots() async throws {
-        let content = try #require(await BundledContent.load().ready)
+        let content = try await Self.fullContent()
         let syllabus = try #require(content.syllabus)
         for group in Topic.AgeGroup.known {
             for entry in syllabus.topics(for: group) {
@@ -470,8 +551,10 @@ import UIKit
         #expect(sample?.number == 1)
         #expect(sample?.count == (Self.hasPack ? 5 : 1))
         if Self.hasPack {
-            let rocks = try #require(content.journeyTopic(key: "rocks-and-soils")?.content?.id)
-            let fossil = content.journeyPlace(topicID: rocks, lessonID: Self.fossilLesson)
+            // SK-124: Đá và đất is not bundled: its place once downloaded (full manifest).
+            let full = try await Self.fullContent()
+            let rocks = try #require(full.journeyTopic(key: "rocks-and-soils")?.content?.id)
+            let fossil = full.journeyPlace(topicID: rocks, lessonID: Self.fossilLesson)
             #expect(fossil?.number == 7)
             #expect(fossil?.count == 14)
         }

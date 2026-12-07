@@ -31,6 +31,11 @@ struct JourneyMap: View {
     /// SK-112 A (iPad landscape): only these stages, by number (the map's two columns); `nil`
     /// draws every stage and the flag.
     var segments: Set<Int>? = nil
+    /// SK-124: the card of a topic not on the device (download, progress, error…); `.ready` for
+    /// the others, drawn as before.
+    var cardState: (JourneyTopic) -> TopicCardState = { _ in .ready }
+    /// SK-124: a topic downloaded in this run whose seal has not been stamped yet.
+    var justReady: (JourneyTopic) -> Bool = { _ in false }
     let open: (String) -> Void
 
     @Environment(\.prefersAccessibilityTextLayout) private var accessibilityText
@@ -69,7 +74,8 @@ struct JourneyMap: View {
             MapStopRow(
                 stop: stop, stopIndex: stopIndex, style: style, mode: mode, avatar: avatar,
                 stampsSeal: freshlyDone.contains(stop.topic.key),
-                revealDelay: JourneyMapGeometry.revealDelay(index: entry.index)
+                revealDelay: JourneyMapGeometry.revealDelay(index: entry.index),
+                card: cardState(stop.topic), justReady: justReady(stop.topic)
             ) {
                 open(stop.topic.key)
             }
@@ -297,10 +303,16 @@ private struct MapStopRow: View {
     let avatar: AvatarChoice
     let stampsSeal: Bool
     let revealDelay: TimeInterval
+    /// SK-124: `.ready` unless the topic is not on the device.
+    var card: TopicCardState = .ready
+    var justReady = false
     let action: () -> Void
 
     private var topic: JourneyTopic { stop.topic }
     private var discOnLeft: Bool { JourneyMapGeometry.discOnLeft(style, stopIndex: stopIndex) }
+    private var isDull: Bool {
+        card == .ready ? stop.state == .comingSoon : card == .unavailable
+    }
 
     var body: some View {
         Button(action: action) {
@@ -321,21 +333,34 @@ private struct MapStopRow: View {
         }
         .buttonStyle(.paperPress)
         .accessibilityLabel(accessibilityText)
+        .accessibilityHint(accessibilityHint)
+        .accessibilityAddTraits(card.isBusy ? .updatesFrequently : [])
+        // SK-124 (vòng 2): a card not on the device (`.unavailable`) stays a button: it is the
+        // same tappable card, and its label already says "Chưa có trên máy" (no value or hint on
+        // top, VoiceOver would read the state twice). Only a card under way drops the trait.
+        .accessibilityRemoveTraits(card.isBusy ? .isButton : [])
         .accessibilityIdentifier("home.topic.\(topic.key)")
     }
 
     private var disc: some View {
-        StopDisc(
-            stop: stop, style: style, discOnLeft: discOnLeft, avatar: avatar,
-            stampsSeal: stampsSeal, revealDelay: revealDelay
-        )
+        Group {
+            if card == .ready {
+                StopDisc(
+                    stop: stop, style: style, discOnLeft: discOnLeft, avatar: avatar,
+                    stampsSeal: stampsSeal, revealDelay: revealDelay, justReady: justReady
+                )
+            } else {
+                DownloadDisc(topic: topic, card: card, style: style)
+            }
+        }
     }
 
     private var text: some View {
         VStack(alignment: discOnLeft ? .leading : .trailing, spacing: ScreenMetrics.stopTextGap) {
             Text(verbatim: mode.name(topic.title))
                 .typography(Tokens.Typography.itemTitle)
-                .foregroundStyle(stop.state == .comingSoon ? Tokens.Role.textSecondary : Tokens.Role.textPrimary)
+                // SK-124: a topic waiting for its download is not "Sắp có": its title stays primary.
+                .foregroundStyle(isDull ? Tokens.Role.textSecondary : Tokens.Role.textPrimary)
                 .fixedSize(horizontal: false, vertical: true)
             status
         }
@@ -348,6 +373,18 @@ private struct MapStopRow: View {
     /// bold đỏ son on the topic of "Học tiếp", plain `text_secondary` on another topic under way;
     /// "Mức 2 · 0/2 bài" or "Chủ đề mới · 0/5 bài"; "Sắp có".
     @ViewBuilder private var status: some View {
+        if card != .ready {
+            DownloadStatus(card: card, alignment: discOnLeft ? .leading : .trailing)
+        } else if justReady {
+            Text("topic.card.ready")
+                .typography(ScreenMetrics.stopStatusStrong)
+                .foregroundStyle(Tokens.Role.textPrimary)
+        } else {
+            readyStatus
+        }
+    }
+
+    @ViewBuilder private var readyStatus: some View {
         let done = stop.doneCount
         let total = stop.lessonCount
         switch stop.state {
@@ -387,7 +424,18 @@ private struct MapStopRow: View {
     /// "Khủng long và Trái Đất thời xa xưa. Đã xong, 5 trên 5 bài, 3 sao" (spec 10). A title that
     /// ends a sentence takes no extra full stop: "Cây sống thế nào? Sắp có" (`SpokenJoin`).
     private var accessibilityText: Text {
-        Text(verbatim: SpokenJoin.sentence(mode.name(topic.title))) + accessibilityState
+        if card != .ready {
+            return DownloadStatus.accessibilityLabel(card, title: mode.name(topic.title))
+        }
+        return Text(verbatim: SpokenJoin.sentence(mode.name(topic.title))) + accessibilityState
+    }
+
+    /// SK-124: big topics carry the parent's Wi-Fi hint (never blocks).
+    private var accessibilityHint: Text {
+        if card.isLarge, case .notDownloaded(let bytes) = card {
+            return Text("topic.parent.wifi.body \(TopicDownloads.megabytes(bytes))")
+        }
+        return Text(verbatim: "")
     }
 
     private var accessibilityState: Text {
@@ -420,6 +468,9 @@ private struct StopDisc: View {
     let avatar: AvatarChoice
     let stampsSeal: Bool
     let revealDelay: TimeInterval
+    /// SK-124: just downloaded: the lá tre seal stamped once (preset `stamp`), gone after 1.2 s.
+    var justReady = false
+    @State private var readySealShown = true
 
     var body: some View {
         let diameter = JourneyMapGeometry.discDiameter(style, isCurrent: stop.isCurrent)
@@ -440,6 +491,17 @@ private struct StopDisc: View {
                 Seal(icon: .check, size: .medium, tone: .correct, animated: stampsSeal, delay: revealDelay + ScreenMetrics.stopSealDelay)
                     .offset(x: ScreenMetrics.stopSealOffset.width, y: ScreenMetrics.stopSealOffset.height)
                     .allowsHitTesting(false)
+            }
+        }
+        .overlay(alignment: .bottomTrailing) {
+            if justReady, stop.state != .done, readySealShown {
+                Seal(icon: .check, size: .medium, tone: .correct, animated: true)
+                    .offset(x: ScreenMetrics.stopSealOffset.width, y: ScreenMetrics.stopSealOffset.height)
+                    .allowsHitTesting(false)
+                    .task {
+                        try? await Task.sleep(for: .seconds(ScreenMetrics.readySealSeconds))
+                        readySealShown = false
+                    }
             }
         }
         .overlay(alignment: discOnLeft ? .topLeading : .topTrailing) {

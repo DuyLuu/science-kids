@@ -75,6 +75,14 @@ targets:
           - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/ui-voice
         script: |
           sh "${SRCROOT}/scripts/embed-content-pack.sh"
+      # SK-124: Debug builds may load topics from a server on the Mac (`http://localhost:8765`,
+      # SK_CONTENT_BASE_URL); App Transport Security gets NSAllowsLocalNetworking in Debug only.
+      # Release keeps ATS whole (https only). Info.plist is shared, so the key is added to the
+      # built copy, before signing.
+      - name: Debug ATS for localhost
+        basedOnDependencyAnalysis: false
+        script: |
+          sh "${SRCROOT}/scripts/debug-ats-localhost.sh"
     dependencies:
       - package: SKKit
         product: DesignSystem
@@ -105,7 +113,9 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         # SK-016: the content pack to embed (`content-cli build --out`). Override on the command
         # line to try another pack, or a missing one: `xcodebuild … SK_CONTENT_PACK_DIR=/nowhere`.
-        SK_CONTENT_PACK_DIR: $(SRCROOT)/../../content/.build/pack
+        # SK-124: the `bundle/` half of the split pack of SK-123 (`build --split`): the manifest of
+        # every topic, the packs and assets of the bundled topics only; the rest is downloaded.
+        SK_CONTENT_PACK_DIR: $(SRCROOT)/../../content/.build/pack-split/bundle
         # SK-059: app-line voice clips (`content-cli`, Chơi hint), embedded as `ui-voice/`.
         SK_UI_VOICE_DIR: $(SRCROOT)/../../content/.build/ui-voice
         # "Embed content pack" copies a tree whose files are not known before the build. The user

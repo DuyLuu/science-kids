@@ -90,6 +90,12 @@ final class AppModel {
     @ObservationIgnored private var historyCache: (version: Int, records: [AttemptRecord])?
     @ObservationIgnored private var inProgressCache: (version: Int, child: UUID, attempts: [AttemptProgress])?
     @ObservationIgnored private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "profile")
+    /// SK-124: topics downloaded on demand; a downloader only when the build has a content base
+    /// URL and no debug content override.
+    let downloads: TopicDownloads
+    /// The store of downloaded topics (Application Support); `nil` in tests and with a debug
+    /// content override (`-SKContentPack`, `-SKContentFolder`).
+    @ObservationIgnored var contentStore: ContentStore?
     /// Debug: a folder of content files read instead of the bundle (`-SKContentFolder`).
     @ObservationIgnored var contentFolder: URL?
     /// Debug: a content pack on the Mac opened instead of the bundle's (`-SKContentPack`, SK-033).
@@ -105,8 +111,10 @@ final class AppModel {
 
     init(
         store: ProfileStore?, content: ContentState, attempts: AttemptStore? = nil,
-        speech: SpeechPlayer = SpeechPlayer(), sync: SyncEngine? = nil, words: WordMemoryStore? = nil, now: Date = Date()
+        speech: SpeechPlayer = SpeechPlayer(), sync: SyncEngine? = nil, words: WordMemoryStore? = nil,
+        downloads: TopicDownloads? = nil, now: Date = Date()
     ) {
+        self.downloads = downloads ?? TopicDownloads(downloader: nil)
         self.store = store
         self.content = content
         self.attempts = attempts
@@ -126,6 +134,7 @@ final class AppModel {
             profile = nil
         }
         sync?.onSettled = { [weak self] settled in self?.serverSettled(settled) }
+        self.downloads.onInstalled = { [weak self] entry in await self?.topicInstalled(entry) ?? false }
         if let ready = content.ready { use(ready, now: now) }
         applyVoiceSplit()
     }
@@ -163,10 +172,92 @@ final class AppModel {
             BundledContent.log.notice("opening the content pack \(contentPack.path, privacy: .public) (launch argument)")
             state = await BundledContent.load(packAt: contentPack, bundle: bundle)
         } else {
-            state = await BundledContent.load(bundle: bundle)
+            let loaded = await BundledContent.load(bundle: bundle, store: contentStore, busyLessons: busyLessons())
+            state = loaded.state
+            updates = loaded.updates
         }
         content = state
         if let ready = state.ready { use(ready, now: Date()) }
+        refreshFromServer()
+    }
+
+    // MARK: Downloads (SK-124)
+
+    /// Topics opened at an older version while the manifest's waits on the server: downloaded
+    /// quietly after launch; the switch happens on a later launch (B4.3).
+    @ObservationIgnored private var updates: [PackManifest.TopicEntry] = []
+
+    /// Lessons under way of the profile in use: their topics keep their version at launch.
+    private func busyLessons(now: Date = Date()) -> Set<UUID> {
+        guard let profile, let attempts else { return [] }
+        return Set(attempts.allInProgress(childId: profile.id, now: now).map(\.lessonId))
+    }
+
+    /// After the content opens: the server's manifest (saved for the next launch, never
+    /// blocking), then the quiet updates.
+    private func refreshFromServer() {
+        guard let downloader = downloads.downloader, let store = contentStore else { return }
+        let updates = self.updates
+        let base = downloader.baseURL
+        Task { [weak self] in
+            do {
+                let outcome = try await ManifestFetcher.fetch(baseURL: base, store: store)
+                BundledContent.log.notice("server manifest: \(String(describing: outcome), privacy: .public)")
+            } catch {
+                BundledContent.log.notice("server manifest not fetched: \(String(describing: error), privacy: .public)")
+            }
+            for entry in updates {
+                self?.downloads.start(entry, title: entry.slug, quiet: true)
+            }
+        }
+    }
+
+    /// The card of a journey topic (SK-124).
+    func cardState(for topic: JourneyTopic) -> TopicCardState {
+        guard let entry = content.ready?.remoteEntry(for: topic) else { return .ready }
+        return downloads.state(for: entry)
+    }
+
+    /// A topic downloaded in this run whose seal has not been stamped yet.
+    func isJustReady(_ topic: JourneyTopic) -> Bool {
+        guard let id = topic.content?.id else { return false }
+        return downloads.justReady.contains(id)
+    }
+
+    /// The child tapped a topic's card: opens it when it is on the device, else what its state
+    /// says (download, try again, the offline notice); nothing while it downloads.
+    func tapTopic(_ key: String) {
+        guard let ready = content.ready, let topic = ready.journeyTopic(key: key) else {
+            openTopic(key)
+            return
+        }
+        guard let entry = ready.remoteEntry(for: topic) else {
+            if let id = topic.content?.id { downloads.markReadyShown(id) }
+            openTopic(key)
+            return
+        }
+        let name = profile?.languageMode.name(topic.title) ?? topic.title.en
+        downloads.tap(entry, title: name)
+    }
+
+    /// A topic just installed in the store: opened into the content (the cards and "Học tiếp"
+    /// read it at once). `false` when its pack does not open (logged; the card shows the error).
+    private func topicInstalled(_ entry: PackManifest.TopicEntry) async -> Bool {
+        guard let ready = content.ready, let pack = ready.pack else { return false }
+        if ready.remoteEntry(forID: entry.id) == nil {
+            // An update of a topic already open: used from the next launch.
+            return true
+        }
+        let appVersion = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String
+        do {
+            let grown = try await pack.opening(entry, appVersion: appVersion)
+            guard let current = content.ready else { return false }
+            content = .ready(current.replacingPack(grown))
+            return true
+        } catch {
+            BundledContent.log.error("downloaded topic not opened: \(error.description, privacy: .public)")
+            return false
+        }
     }
 
     private func use(_ ready: AppContent, now: Date) {
@@ -242,11 +333,21 @@ final class AppModel {
         #if DEBUG
         if options.assumesVoiceOver { speech.isVoiceOverRunning = { true } }
         #endif
+        // SK-124: the store of downloaded topics and the downloader (none with a debug content
+        // override: that content is all there already).
+        let overridesContent = options.contentFolder != nil || options.contentPack != nil
+        let contentStore = overridesContent ? nil : try? ContentStore.applicationSupport()
+        if options.resetsDownloads || options.resetsProfile { try? contentStore?.removeAll() }
+        let downloader: TopicDownloader? = {
+            guard let contentStore, let base = Self.contentBaseURL(options: options) else { return nil }
+            return TopicDownloader(baseURL: base, store: contentStore, bundleRoot: Bundle.main.url(forResource: BundledContent.packFolderName, withExtension: nil))
+        }()
         let model = AppModel(
             store: store, content: .loading, attempts: attempts, speech: speech,
             sync: syncStore.map { SyncEngine(transport: Self.transport(options: options), store: $0) },
-            words: words
+            words: words, downloads: TopicDownloads(downloader: downloader)
         )
+        model.contentStore = contentStore
         model.contentFolder = options.contentFolder.map { URL(filePath: $0, directoryHint: .isDirectory) }
         model.contentPack = options.contentPack.map { URL(filePath: $0, directoryHint: .isDirectory) }
         model.openLessonAtLaunch = options.openLesson
@@ -261,6 +362,37 @@ final class AppModel {
             }
         }
         return model
+    }
+
+    /// Where topics are downloaded from (SK-124): Info.plist's `SKContentBaseURL` (from
+    /// `SK_CONTENT_BASE_URL` of the xcconfig), or in Debug `-SKContentBaseURL` / env
+    /// `SK_CONTENT_BASE_URL` (`none`: off). `nil`: empty, not a URL, or `http` outside Debug.
+    static func contentBaseURL(options: LaunchOptions, bundle: Bundle = .main) -> URL? {
+        let log = Logger(subsystem: bundle.bundleIdentifier ?? "ScienceKids", category: "download")
+        var text = (bundle.object(forInfoDictionaryKey: "SKContentBaseURL") as? String ?? "")
+        #if DEBUG
+        if let override = options.contentBaseURL { text = override == "none" ? "" : override }
+        #endif
+        text = text.trimmingCharacters(in: .whitespaces)
+        while text.hasSuffix("/") { text.removeLast() }
+        guard !text.isEmpty else {
+            log.notice("downloads off: no SK_CONTENT_BASE_URL in this build")
+            return nil
+        }
+        guard let url = URL(string: text), let scheme = url.scheme?.lowercased(), url.host != nil, url.query == nil else {
+            log.error("downloads off: SK_CONTENT_BASE_URL is not a URL")
+            return nil
+        }
+        #if DEBUG
+        let allowed = scheme == "https" || scheme == "http"
+        #else
+        let allowed = scheme == "https"
+        #endif
+        guard allowed else {
+            log.error("downloads off: SK_CONTENT_BASE_URL must be https")
+            return nil
+        }
+        return url
     }
 
     /// Supabase from Info.plist (`SKSupabaseURL`, `SKSupabasePublishableKey`, filled from the

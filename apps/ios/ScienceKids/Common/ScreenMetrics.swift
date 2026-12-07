@@ -113,6 +113,38 @@ enum ScreenMetrics {
         textCase: Tokens.Typography.captionS.textCase
     )
 
+    // MARK: Topic downloads (SK-124, designer spec in the ticket)
+
+    /// The decorative chip on a disc not on the device (download, retry, offline): 28 (26 on map B).
+    static let downloadChip: CGFloat = 28
+    static let downloadChipTrail: CGFloat = 26
+    static let downloadChipIcon: CGFloat = 16
+    /// The download ring (10 paper pieces) and the icon behind it at 0.55.
+    static let downloadRing: CGFloat = 6
+    static let downloadRingPieces = 10
+    static let downloadIconOpacity: Double = 0.55
+    /// The MB tag for parents: 18 tall, 6 each side, 6 after the status text.
+    static let sizeTagHeight: CGFloat = 18
+    static let sizeTagPaddingX: CGFloat = Tokens.Space.s6
+    static let sizeTagGap: CGFloat = Tokens.Space.s6
+    /// The "Thử lại" label of a card that failed: 32 tall.
+    static let retryTagHeight: CGFloat = 32
+    static let retryTagPaddingX: CGFloat = Tokens.Space.s12
+    /// The seal of a topic just downloaded stays this long.
+    static let readySealSeconds: Double = 1.2
+    /// The notice sheet: art 160 × 120, padding 20, 20 above the bottom; 480 wide on iPad.
+    static let noticeArt = CGSize(width: 160, height: 120)
+    static let noticePadding: CGFloat = Tokens.Space.s20
+    static let noticeBottom: CGFloat = Tokens.Space.s20
+    static let noticeIpadWidth: CGFloat = 480
+    static let noticeGap: CGFloat = Tokens.Space.s12
+    static let noticeWellPadding: CGFloat = Tokens.Space.s12
+    static let noticeWellRadius: CGFloat = 8
+    /// The scrim behind a notice: than tre at 0.45 (pm 06/12: a local value, a token later).
+    static let noticeScrimOpacity: Double = 0.45
+    /// Download strip of "Học tiếp" for a topic not on the device: 6 tall.
+    static let continueStripHeight: CGFloat = 6
+
     // MARK: Home iPad (SK-013; SK-112 A replaced layout A, sizes under "iPad own layouts")
 
     /// A tab row of the iPad sidebar is at least 58 tall (`min-height: 58px`).

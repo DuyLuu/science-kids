@@ -21,5 +21,11 @@ CODE_SIGN_STYLE = Automatic
 SK_SUPABASE_URL =
 SK_SUPABASE_PUBLISHABLE_KEY =
 
+// Where topics not in the app are downloaded from (SK-124): the root of the content tree of
+// `content-cli publish` (R2 public URL, or `--out-dir` served on the Mac). Read from Info.plist
+// (SKContentBaseURL). Empty: only the topics bundled in the app, the others say "Chưa có trên
+// máy" without a download. Set it in Config/Local.xcconfig.
+SK_CONTENT_BASE_URL =
+
 // Per-machine overrides, not in git (see Local.xcconfig.example).
 #include? "Local.xcconfig"

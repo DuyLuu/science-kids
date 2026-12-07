@@ -60,6 +60,11 @@ public struct ContentPack: Sendable {
     public let library: ContentLibrary
     /// Topics that were not opened, and why.
     public let rejected: [Rejected]
+    /// SK-124: topics of the manifest whose `pack.json` is not on the device (not downloaded
+    /// yet), with the manifest's entry: what the downloader fetches.
+    public let notOnDevice: [PackManifest.TopicEntry]
+    /// Version opened of each topic (an older one than the manifest's while an update waits).
+    public let openedVersions: [UUID: String]
     /// The manifest's `rules` object as JSON: `{ "<age_group>": { … } }`, the shape of
     /// `content/rules.json` (`LessonRules.load(from:ageGroup:)`).
     public let rulesData: Data?
@@ -87,30 +92,70 @@ public struct ContentPack: Sendable {
         decoder: ContentDecoder = ContentDecoder(),
         log: Logger = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "content")
     ) async throws(ContentPackError) -> ContentPack {
+        let (manifest, manifestData) = try await readManifest(from: source)
+        return await open(
+            manifest: manifest, rulesData: rulesData(of: manifestData), source: source,
+            appVersion: appVersion, decoder: decoder, log: log
+        )
+    }
+
+    /// The manifest of `source`, decoded and of a schema this app reads, with its bytes.
+    public static func readManifest(from source: any PackSource) async throws(ContentPackError) -> (PackManifest, Data) {
         let manifestData: Data
         do {
             manifestData = try await source.data(at: PackManifest.path)
         } catch {
             throw Self.packError(error, path: PackManifest.path)
         }
+        return (try decodeManifest(manifestData), manifestData)
+    }
+
+    /// A manifest's bytes, decoded and of a schema this app reads.
+    public static func decodeManifest(_ data: Data) throws(ContentPackError) -> PackManifest {
         let manifest: PackManifest
         do {
-            manifest = try JSONDecoder().decode(PackManifest.self, from: manifestData)
+            manifest = try JSONDecoder().decode(PackManifest.self, from: data)
         } catch {
             throw .manifestUnreadable(reason: ContentDecodingError.describe(error))
         }
         guard manifest.schemaVersion == PackManifest.supportedSchemaVersion else {
             throw .unsupportedSchema(path: PackManifest.path, found: manifest.schemaVersion)
         }
-        let rulesData = Self.rulesData(of: manifestData)
+        return manifest
+    }
 
+    /// Opens every topic of `manifest` from `source` (SK-124: the store of downloaded topics laid
+    /// over the bundle).
+    ///
+    /// - `entries`: the version to open of some topics, instead of the manifest's (a version
+    ///   installed earlier while the manifest's is not on the device yet, `ContentCatalog`).
+    /// - A topic whose `pack.json` is not in `source` is not rejected: it is `notOnDevice` (not
+    ///   downloaded yet, or not in this build), with the manifest's entry, for the downloader.
+    /// - `extraAssets`: asset entries of another manifest (the bundle's), so an older version of
+    ///   a topic still finds the assets the current manifest dropped.
+    public static func open(
+        manifest: PackManifest,
+        rulesData: Data?,
+        source: any PackSource,
+        appVersion: String?,
+        entries: [UUID: PackManifest.TopicEntry] = [:],
+        extraAssets: [PackManifest.AssetEntry] = [],
+        decoder: ContentDecoder = ContentDecoder(),
+        log: Logger = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "content")
+    ) async -> ContentPack {
         var topics: [TopicContent] = []
         var rejected: [Rejected] = []
-        for entry in manifest.topics.sorted(by: { ($0.order, $0.slug) < ($1.order, $1.slug) }) {
+        var notOnDevice: [PackManifest.TopicEntry] = []
+        var opened: [UUID: String] = [:]
+        for current in manifest.topics.sorted(by: { ($0.order, $0.slug) < ($1.order, $1.slug) }) {
+            let entry = entries[current.id] ?? current
             do {
                 if let topic = try await openTopic(entry, from: source, appVersion: appVersion, decoder: decoder, log: log) {
                     topics.append(topic)
+                    opened[entry.id] = entry.version
                 }
+            } catch ContentPackError.missingFile(let path) where path == entry.path {
+                notOnDevice.append(current)
             } catch {
                 let reason = Self.packError(error, path: entry.path)
                 rejected.append(Rejected(topicID: entry.id, slug: entry.slug, error: reason))
@@ -119,17 +164,46 @@ public struct ContentPack: Sendable {
         }
 
         var assets: [String: PackManifest.AssetEntry] = [:]
+        for asset in extraAssets { assets[asset.sha256.lowercased()] = asset }
         for asset in manifest.assets { assets[asset.sha256.lowercased()] = asset }
-        log.notice("pack opened: content_version \(manifest.contentVersion, privacy: .public), \(topics.count) topic(s), \(rejected.count) rejected, \(assets.count) asset(s)")
+        log.notice("pack opened: content_version \(manifest.contentVersion, privacy: .public), \(topics.count) topic(s), \(notOnDevice.count) not on the device, \(rejected.count) rejected, \(assets.count) asset(s)")
         return ContentPack(
             manifest: manifest, library: ContentLibrary(topics: topics), rejected: rejected,
+            notOnDevice: notOnDevice, openedVersions: opened,
+            rulesData: rulesData, source: source, assets: assets, log: log
+        )
+    }
+
+    /// This pack with one more topic opened (SK-124: a topic just downloaded into the store that
+    /// `source` reads). Throws when its `pack.json` is missing or fails its checks; the pack is
+    /// then unchanged.
+    public func opening(
+        _ entry: PackManifest.TopicEntry, appVersion: String?, decoder: ContentDecoder = ContentDecoder()
+    ) async throws(ContentPackError) -> ContentPack {
+        let topic: TopicContent?
+        do {
+            topic = try await Self.openTopic(entry, from: source, appVersion: appVersion, decoder: decoder, log: log)
+        } catch {
+            throw Self.packError(error, path: entry.path)
+        }
+        var topics = library.topics.filter { $0.id != entry.id }
+        var opened = openedVersions
+        if let topic {
+            topics.append(topic)
+            opened[entry.id] = entry.version
+        }
+        log.notice("pack topic \(entry.slug, privacy: .public) opened at version \(entry.version, privacy: .public)")
+        return ContentPack(
+            manifest: manifest, library: ContentLibrary(topics: topics),
+            rejected: rejected.filter { $0.topicID != entry.id },
+            notOnDevice: notOnDevice.filter { $0.id != entry.id }, openedVersions: opened,
             rulesData: rulesData, source: source, assets: assets, log: log
         )
     }
 
     /// Version of a topic's pack (`topics[].version`), for `content_version` of an attempt.
     public func topicVersion(for topicID: UUID) -> String? {
-        manifest.topics.first { $0.id == topicID }?.version
+        openedVersions[topicID] ?? manifest.topics.first { $0.id == topicID }?.version
     }
 
     /// The bytes of an asset, after checking them against the manifest (size, then sha256, which
@@ -290,7 +364,7 @@ public struct ContentPack: Sendable {
         SHA256.hash(data: data).map { String(format: "%02x", $0) }.joined()
     }
 
-    static func rulesData(of manifestData: Data) -> Data? {
+    public static func rulesData(of manifestData: Data) -> Data? {
         guard let root = try? JSONSerialization.jsonObject(with: manifestData) as? [String: Any],
               let rules = root["rules"] as? [String: Any]
         else { return nil }

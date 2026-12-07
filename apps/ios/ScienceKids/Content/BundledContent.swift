@@ -31,14 +31,40 @@ struct AppContent: Sendable {
     /// (every picture draws its stand-in art).
     let pictures: PictureStore?
 
-    init(library: ContentLibrary, source: Source, rulesData: Data?, pack: ContentPack?, syllabus: Syllabus?) {
+    /// SK-124: topics of the manifest not on the device yet, by topic id (what a card downloads).
+    let remoteTopics: [UUID: PackManifest.TopicEntry]
+
+    init(
+        library: ContentLibrary, source: Source, rulesData: Data?, pack: ContentPack?, syllabus: Syllabus?,
+        pictures: PictureStore? = nil
+    ) {
         self.library = library
         self.source = source
         self.rulesData = rulesData
         self.pack = pack
         self.syllabus = syllabus
-        self.journeys = Journey.all(syllabus: syllabus, library: library)
-        self.pictures = pack.map { PictureStore(loader: PackPictures(pack: $0)) }
+        let remote = pack?.notOnDevice ?? []
+        self.remoteTopics = Dictionary(remote.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        self.journeys = Journey.all(syllabus: syllabus, library: library, remote: remote)
+        self.pictures = pictures ?? pack.map { PictureStore(loader: PackPictures(pack: $0)) }
+    }
+
+    /// The same content with `pack` grown by a topic just downloaded (SK-124). The picture
+    /// store is new (its loader holds the pack); pictures read again on demand.
+    func replacingPack(_ pack: ContentPack) -> AppContent {
+        AppContent(
+            library: pack.library, source: source, rulesData: rulesData, pack: pack, syllabus: syllabus
+        )
+    }
+
+    func remoteEntry(forID id: UUID) -> PackManifest.TopicEntry? {
+        remoteTopics[id]
+    }
+
+    /// The manifest entry of a journey topic that is not on the device yet.
+    func remoteEntry(for topic: JourneyTopic) -> PackManifest.TopicEntry? {
+        guard topic.content == nil, let id = topic.topicID else { return nil }
+        return remoteTopics[id]
     }
 
     /// The journey of an age group, by topic number.
@@ -163,12 +189,24 @@ enum BundledContent {
     /// A pack that is there but fails its checks is not replaced by the fixtures: the app says
     /// the lessons cannot open (`failed`). A topic of the pack that fails is left out with a log
     /// line; if no topic is left, that is a failure too.
+    ///
+    /// SK-124: with a `store`, the downloaded topics are laid over the bundle's
+    /// (`StorePackSource`); the manifest is the later of the bundle's and the one saved from the
+    /// server, and each topic opens at the version on the device (`ContentCatalog`). `busyLessons`:
+    /// lessons under way, whose topic keeps its version.
     static func load(bundle: Bundle = .main) async -> ContentState {
+        await load(bundle: bundle, store: nil, busyLessons: []).state
+    }
+
+    static func load(
+        bundle: Bundle, store: ContentStore?, busyLessons: Set<UUID>
+    ) async -> (state: ContentState, updates: [PackManifest.TopicEntry]) {
         guard let root = bundle.url(forResource: packFolderName, withExtension: nil) else {
             log.warning("no content pack in the app: playing the schema fixtures, without audio")
-            return .ready(fixtures(bundle: bundle))
+            return (.ready(fixtures(bundle: bundle)), [])
         }
-        return await load(packAt: root, bundle: bundle)
+        guard let store else { return (await load(packAt: root, bundle: bundle), []) }
+        return await load(bundleRoot: root, store: store, bundle: bundle, busyLessons: busyLessons)
     }
 
     /// The pack in the folder `root` (the bundle's `pack/`, or with `-SKContentPack` a pack built
@@ -177,19 +215,81 @@ enum BundledContent {
         let appVersion = bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String
         do {
             let pack = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: appVersion)
-            if pack.library.topics.isEmpty, !pack.rejected.isEmpty {
-                let reason = pack.rejected.map(\.description).joined(separator: "; ")
-                log.error("content pack has no topic to open: \(reason, privacy: .public)")
-                return .failed(reason: reason)
-            }
-            return .ready(AppContent(
-                library: pack.library, source: .pack(contentVersion: pack.manifest.contentVersion),
-                rulesData: pack.rulesData, pack: pack, syllabus: bundledSyllabus(bundle: bundle)
-            ))
+            return ready(pack, bundle: bundle)
         } catch {
             log.error("content pack not opened: \(error.description, privacy: .public)")
             return .failed(reason: error.description)
         }
+    }
+
+    /// SK-124: the bundle's pack with the store over it.
+    static func load(
+        bundleRoot: URL, store: ContentStore, bundle: Bundle, busyLessons: Set<UUID>
+    ) async -> (state: ContentState, updates: [PackManifest.TopicEntry]) {
+        let appVersion = bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String
+        var bundled: (manifest: PackManifest, data: Data)?
+        do {
+            bundled = try await ContentPack.readManifest(from: DirectoryPackSource(root: bundleRoot))
+        } catch {
+            log.error("bundle manifest unreadable: \(error.description, privacy: .public)")
+        }
+        guard let current = ContentCatalog.currentManifest(bundle: bundled, saved: store.savedManifest()?.data, log: log) else {
+            return (.failed(reason: "\(PackManifest.path): unreadable"), [])
+        }
+        repairIfBuildChanged(store: store, bundleRoot: bundleRoot, manifest: current.manifest, bundle: bundle)
+        let syllabus = bundledSyllabus(bundle: bundle)
+        let busyTopics = topics(of: busyLessons, syllabus: syllabus)
+        let resolved = ContentCatalog.resolve(
+            current: current.manifest, currentData: current.data, fromServer: current.fromServer,
+            bundle: bundled?.manifest, store: store, busyTopics: busyTopics
+        )
+        let pack = await ContentPack.open(
+            manifest: resolved.manifest, rulesData: ContentPack.rulesData(of: resolved.manifestData),
+            source: StorePackSource(store: store, bundleRoot: bundleRoot), appVersion: appVersion,
+            entries: resolved.entries, extraAssets: resolved.extraAssets, log: log
+        )
+        ContentCatalog.cleanUp(store: store, manifest: resolved.manifest, opened: pack.openedVersions)
+        if current.fromServer {
+            log.notice("manifest from the server: content_version \(current.manifest.contentVersion, privacy: .public)")
+        }
+        return (ready(pack, bundle: bundle, syllabus: syllabus), resolved.updates)
+    }
+
+    private static func ready(_ pack: ContentPack, bundle: Bundle, syllabus: Syllabus?? = nil) -> ContentState {
+        if pack.library.topics.isEmpty, !pack.rejected.isEmpty {
+            let reason = pack.rejected.map(\.description).joined(separator: "; ")
+            log.error("content pack has no topic to open: \(reason, privacy: .public)")
+            return .failed(reason: reason)
+        }
+        return .ready(AppContent(
+            library: pack.library, source: .pack(contentVersion: pack.manifest.contentVersion),
+            rulesData: pack.rulesData, pack: pack, syllabus: syllabus ?? bundledSyllabus(bundle: bundle)
+        ))
+    }
+
+    /// Topics with a lesson in `lessons`, by the syllabus (lesson ids are stable across versions).
+    static func topics(of lessons: Set<UUID>, syllabus: Syllabus?) -> Set<UUID> {
+        guard !lessons.isEmpty, let syllabus else { return [] }
+        var topics = Set<UUID>()
+        for group in Topic.AgeGroup.known {
+            for entry in syllabus.topics(for: group) {
+                if let id = entry.topicId, entry.lessons.contains(where: { $0.lessonId.map(lessons.contains) ?? false }) {
+                    topics.insert(id)
+                }
+            }
+        }
+        return topics
+    }
+
+    /// After an app update (another bundle manifest or build), checks that every installed
+    /// topic still has all its files (`ContentCatalog.repair`). Once per change.
+    private static func repairIfBuildChanged(store: ContentStore, bundleRoot: URL, manifest: PackManifest, bundle: Bundle) {
+        let build = bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "?"
+        let stamp = "\(build) \(manifest.contentVersion)"
+        let file = store.root.appendingPathComponent("checked-build.txt")
+        if (try? String(contentsOf: file, encoding: .utf8)) == stamp { return }
+        ContentCatalog.repair(store: store, bundleRoot: bundleRoot, manifest: manifest, log: log)
+        try? stamp.write(to: file, atomically: true, encoding: .utf8)
     }
 
     /// The fixtures folder of the bundle, with `rules.json`.

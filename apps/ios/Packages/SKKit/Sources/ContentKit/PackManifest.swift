@@ -13,8 +13,27 @@ public struct PackManifest: Decodable, Sendable, Equatable {
     /// Version of the whole catalog; changes with any topic. Not a cache key for a topic (use
     /// `TopicEntry.version`).
     public let contentVersion: String
+    /// When content-cli built the catalog (ISO 8601, UTC). SK-124: of the bundle's manifest and a
+    /// manifest downloaded earlier, the app opens the later one.
+    public let generatedAt: String?
     public let topics: [TopicEntry]
     public let assets: [AssetEntry]
+
+    public init(
+        schemaVersion: Int = PackManifest.supportedSchemaVersion, contentVersion: String, generatedAt: String? = nil,
+        topics: [TopicEntry], assets: [AssetEntry]
+    ) {
+        self.schemaVersion = schemaVersion
+        self.contentVersion = contentVersion
+        self.generatedAt = generatedAt
+        self.topics = topics
+        self.assets = assets
+    }
+
+    /// The entry of a topic.
+    public func topic(id: UUID) -> TopicEntry? {
+        topics.first { $0.id == id }
+    }
 
     /// One topic of the catalog and where its `pack.json` is.
     public struct TopicEntry: Decodable, Sendable, Equatable {
@@ -31,12 +50,60 @@ public struct PackManifest: Decodable, Sendable, Equatable {
         public let size: Int
         /// Lowest app version that opens this topic (`MAJOR.MINOR.PATCH`).
         public let minAppVersion: String?
+        /// SK-123/SK-124: `pack.json` and every asset of the topic are in the app's bundle. `nil`
+        /// in a manifest built before SK-123 (a flat pack: everything is there).
+        public let bundled: Bool?
+        /// `topics/<id>/<version>/files.json`: the files a download of this version needs.
+        public let filesPath: String?
+        /// sha256 hex of the exact bytes of `files.json`.
+        public let filesSHA256: String?
+        /// Sum of `bytes` of every line of `files.json` (`pack.json` and the assets).
+        public let downloadBytes: Int?
 
         enum CodingKeys: String, CodingKey {
-            case id, slug, order, title, version, path, sha256, size
+            case id, slug, order, title, version, path, sha256, size, bundled
             case ageGroup = "age_group"
             case isFree = "is_free"
             case minAppVersion = "min_app_version"
+            case filesPath = "files_path"
+            case filesSHA256 = "files_sha256"
+            case downloadBytes = "download_bytes"
+        }
+
+        public init(
+            id: UUID, slug: String, ageGroup: Topic.AgeGroup, order: Int, title: Spoken, isFree: Bool = true,
+            version: String, path: String, sha256: String, size: Int, minAppVersion: String? = nil,
+            bundled: Bool? = nil, filesPath: String? = nil, filesSHA256: String? = nil, downloadBytes: Int? = nil
+        ) {
+            self.id = id
+            self.slug = slug
+            self.ageGroup = ageGroup
+            self.order = order
+            self.title = title
+            self.isFree = isFree
+            self.version = version
+            self.path = path
+            self.sha256 = sha256
+            self.size = size
+            self.minAppVersion = minAppVersion
+            self.bundled = bundled
+            self.filesPath = filesPath
+            self.filesSHA256 = filesSHA256
+            self.downloadBytes = downloadBytes
+        }
+
+        /// The same topic at another version of its pack (one installed earlier, SK-124).
+        public func at(version: String, path: String, sha256: String, size: Int) -> TopicEntry {
+            TopicEntry(
+                id: id, slug: slug, ageGroup: ageGroup, order: order, title: title, isFree: isFree,
+                version: version, path: path, sha256: sha256, size: size, minAppVersion: minAppVersion,
+                bundled: false, filesPath: nil, filesSHA256: nil, downloadBytes: nil
+            )
+        }
+
+        /// The topic can be downloaded: the manifest says where its file list is.
+        public var isDownloadable: Bool {
+            filesPath != nil && filesSHA256 != nil
         }
     }
 
@@ -236,6 +303,7 @@ public struct PackManifest: Decodable, Sendable, Equatable {
         case topics, assets
         case schemaVersion = "schema_version"
         case contentVersion = "content_version"
+        case generatedAt = "generated_at"
     }
 }
 

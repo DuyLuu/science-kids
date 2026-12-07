@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120"><!-- hình hộp báo hết dung lượng: hộp gỗ nâu đất đầy, nắp giấy điệp hở, mảnh vàng hoè nhô ra -->
+<defs><filter id="paperE" x="-10%" y="-10%" width="120%" height="135%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/><feDropShadow in="d" dx="0" dy="2.5" stdDeviation="1.8" flood-color="#5B3B17" flood-opacity="0.32"/></filter></defs>
+<g filter="url(#paperE)"><path d="M30 52h100l-8 56H38z" fill="#8A5E3B"/></g>
+<g filter="url(#paperE)"><path d="M54 52l8-26 22 8 16-22 18 30z" fill="#E2A52A"/></g>
+<g filter="url(#paperE)"><path d="M42 40h76v20H42z" fill="#3B6E6A"/></g>
+<g filter="url(#paperE)"><path d="M22 44h116v14H22z" fill="#A93A27"/></g>
+<g filter="url(#paperE)"><path d="M52 70h56v10H52z" fill="#FBF6EA"/></g>
+</svg>

@@ -77,6 +77,13 @@ struct LaunchOptions: Equatable {
     /// Every UI test sets it (`SKApp.make()`); for a debug run by hand:
     /// `xcrun simctl launch booted vn.sciencekids.app -SKMuteAudio YES`.
     var mutesAudio = false
+    /// `-SKContentBaseURL <url>` or environment `SK_CONTENT_BASE_URL` (SK-124): where topics are
+    /// downloaded from, over Info.plist's `SKContentBaseURL`; `none` turns downloads off for the
+    /// run. For the UI tests and a tester's run with `python3 -m http.server` without editing
+    /// `Local.xcconfig`.
+    var contentBaseURL: String?
+    /// `-SKResetDownloads YES` (SK-124): delete the downloaded topics (the store) at launch.
+    var resetsDownloads = false
 
     init(arguments: [String], environment: [String: String] = [:]) {
         #if DEBUG
@@ -100,7 +107,12 @@ struct LaunchOptions: Equatable {
         showsSyncProbe = Self.flag("-SKSyncProbe", in: arguments)
         syncUnreachable = Self.flag("-SKSyncUnreachable", in: arguments)
         contentFolder = Self.value("-SKContentFolder", in: arguments)
-        contentPack = Self.value("-SKContentPack", in: arguments)
+        // SK-124: `SK_CONTENT_PACK` (set by every UI test, `SKApp.make()`): the full content tree
+        // (`content/.build/pack-split/remote`), so the lesson UI tests of topics that are not
+        // bundled any more still find them; the SK-124 tests clear it to test the bundle.
+        contentPack = Self.value("-SKContentPack", in: arguments) ?? environment["SK_CONTENT_PACK"].flatMap { $0.isEmpty ? nil : $0 }
+        contentBaseURL = Self.value("-SKContentBaseURL", in: arguments) ?? environment["SK_CONTENT_BASE_URL"]
+        resetsDownloads = Self.flag("-SKResetDownloads", in: arguments)
         openLesson = Self.value("-SKOpenLesson", in: arguments).flatMap(UUID.init(uuidString:))
         openTopic = Self.value("-SKOpenTopic", in: arguments)
         mutesAudio = AudioMute.isRequested(arguments: arguments, environment: environment)

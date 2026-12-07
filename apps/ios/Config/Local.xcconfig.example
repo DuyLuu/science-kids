@@ -9,3 +9,9 @@
 // "//" starts a comment in an xcconfig file, so write the URL with $() between the slashes.
 // SK_SUPABASE_URL = https:/$()/<project-ref>.supabase.co
 // SK_SUPABASE_PUBLISHABLE_KEY = sb_publishable_xxxxxxxxxxxxxxxxxxxxxxxx
+
+// Content download (SK-124): root of the published content tree, no trailing slash.
+// R2 (once Duy confirms, cho-duy.md 1c): SK_CONTENT_BASE_URL = https:/$()/<public-bucket-host>
+// Local test server (Debug only, ATS allows localhost in Debug):
+//   cd content/.build/r2-dryrun && python3 -m http.server 8765
+// SK_CONTENT_BASE_URL = http:/$()/localhost:8765

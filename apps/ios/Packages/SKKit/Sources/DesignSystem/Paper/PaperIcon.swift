@@ -47,6 +47,12 @@ public enum PaperIcon: String, CaseIterable, Sendable {
     /// Filled pieces only; the glint is cut out, so the disc colour shows through. 24 box; the
     /// design draws it at 1.1× so it weighs as much as the speaker.
     case hint
+    /// Download mark: shaft, filled arrow head, tray (SK-124, `design/icons/download/icon-download.svg`).
+    /// 24 box.
+    case download
+    /// No network: a filled cloud struck through (SK-124, `icon-offline.svg`; the canvas paints
+    /// a paper-coloured gap around the stroke, cut out here). 24 box.
+    case offline
 
     /// Side of the SVG view box the path is written in.
     var viewBox: CGFloat {
@@ -241,6 +247,22 @@ public enum PaperIcon: String, CaseIterable, Sendable {
                 .union(ray(CGRect(x: 4.7, y: 3.4, width: 1.7, height: 2.8), turn: -45))
                 .union(ray(CGRect(x: 17.6, y: 3.4, width: 1.7, height: 2.8), turn: 45))
             p = bulb.subtracting(glint).union(neck).union(rays)
+        case .download:
+            // M6.6 11.6h10.8L12 17.6z
+            p.addLines([pt(6.6, 11.6), pt(17.4, 11.6), pt(12, 17.6)])
+            p.closeSubpath()
+        case .offline:
+            // Cloud M7.2 18.5a4.6 4.6 0 0 1-.5-9.2 5.8 5.8 0 0 1 11 1.4 3.9 3.9 0 0 1-.4 7.8z as
+            // three discs and a base, the slash's paper gap (width 5) cut out.
+            var cloud = Self.circle(7.2, 13.9, 4.6)
+                .union(Self.circle(12.2, 10.6, 5.8))
+                .union(Self.circle(17.0, 14.6, 3.9))
+                .union(Path(CGRect(x: 7.2, y: 13.9, width: 9.8, height: 4.6)))
+            cloud = cloud.intersection(Path(CGRect(x: 2.6, y: 4.8, width: 18.3, height: 13.7)))
+            var slash = Path()
+            slash.move(to: pt(4.5, 4.5))
+            slash.addLine(to: pt(19.5, 19.5))
+            p = cloud.subtracting(slash.strokedPath(StrokeStyle(lineWidth: 5, lineCap: .round)))
         case .tick, .close:
             break
         }
@@ -274,6 +296,17 @@ public enum PaperIcon: String, CaseIterable, Sendable {
             // A7 7 0 1 1 from (6.6, 8.4) to (5, 13).
             p.addRelativeArc(center: pt(12, 12.856), radius: 7, startAngle: .degrees(-140.5), delta: .degrees(319.3))
             return (p, 2.8)
+        case .download:
+            // M12 4v9 and M5 20h14, stroke 2.6 round.
+            p.move(to: pt(12, 4))
+            p.addLine(to: pt(12, 13))
+            p.move(to: pt(5, 20))
+            p.addLine(to: pt(19, 20))
+            return (p, 2.6)
+        case .offline:
+            p.move(to: pt(4.5, 4.5))
+            p.addLine(to: pt(19.5, 19.5))
+            return (p, 2.6)
         case .check, .arrowForward, .arrowBack, .lock, .shield, .star, .flame, .flameCore, .journey, .cards,
              .badge, .book, .more, .leaf, .gear, .hint:
             return nil

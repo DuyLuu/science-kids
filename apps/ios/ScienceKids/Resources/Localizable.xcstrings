@@ -9504,6 +9504,402 @@
           }
         }
       }
+    },
+    "topic.card.notDownloaded" : {
+      "comment" : "Topic card, topic not on the device (child): tap the card to download it. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap to get it"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạm để tải về"
+          }
+        }
+      }
+    },
+    "topic.card.downloading %lld" : {
+      "comment" : "Topic card and Học tiếp button while a topic downloads: percent of its bytes checked. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Getting it… %lld%%"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang tải… %lld%%"
+          }
+        }
+      }
+    },
+    "topic.card.ready" : {
+      "comment" : "Topic card, a topic just downloaded. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ready!"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sẵn sàng!"
+          }
+        }
+      }
+    },
+    "topic.card.error" : {
+      "comment" : "Topic card and Học tiếp: the download stopped, tap to try again (a picture of a button). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thử lại"
+          }
+        }
+      }
+    },
+    "topic.card.offline" : {
+      "comment" : "Topic card, not downloaded and no network. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Needs internet"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cần có mạng"
+          }
+        }
+      }
+    },
+    "topic.card.unavailable" : {
+      "comment" : "Topic card, not on the device and this build downloads nothing (no button). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not on this device"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa có trên máy"
+          }
+        }
+      }
+    },
+    "topic.card.size %lld" : {
+      "comment" : "Topic card, size of the download for parents, whole MB rounded up. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld MB"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld MB"
+          }
+        }
+      }
+    },
+    "topic.alert.error.title" : {
+      "comment" : "Topic card, first line when the download failed (child). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oops, that did not work"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa tải được rồi"
+          }
+        }
+      }
+    },
+    "topic.alert.offline.title" : {
+      "comment" : "Notice title: no network (child). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No internet right now"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bây giờ chưa có mạng"
+          }
+        }
+      }
+    },
+    "topic.alert.offline.body" : {
+      "comment" : "Notice body: no network, ask a grown-up (child). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ask a grown-up to check the internet."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em nhờ bố mẹ xem giúp mạng nhé."
+          }
+        }
+      }
+    },
+    "topic.parent.label" : {
+      "comment" : "Notice: label above the text for parents. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "For parents"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dành cho bố mẹ"
+          }
+        }
+      }
+    },
+    "topic.parent.storage.title" : {
+      "comment" : "Notice title: not enough free space (parents). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough space"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Máy chưa đủ chỗ"
+          }
+        }
+      }
+    },
+    "topic.parent.storage.body %lld" : {
+      "comment" : "Notice: the MB the download needs free (parents). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This topic needs %lld MB free. Please make some room."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chủ đề này cần trống %lld MB. Bố mẹ giúp em dọn bớt chỗ nhé."
+          }
+        }
+      }
+    },
+    "topic.parent.storage.button" : {
+      "comment" : "Notice button that closes it (offline and storage notices). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã hiểu"
+          }
+        }
+      }
+    },
+    "topic.parent.wifi.body %lld" : {
+      "comment" : "VoiceOver hint on a big topic not downloaded (> 25 MB; never blocks). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This topic is big, about %lld MB. Wi-Fi is a good choice."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chủ đề này khá lớn, khoảng %lld MB. Dùng Wi-Fi sẽ tiện hơn."
+          }
+        }
+      }
+    },
+    "topic.a11y.notDownloaded %@ %lld" : {
+      "comment" : "VoiceOver, topic card not downloaded: topic title, MB. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@. Not on this device yet. Double tap to get it. About %2$lld megabytes."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@. Chưa có trên máy. Chạm hai lần để tải về. Khoảng %2$lld megabyte."
+          }
+        }
+      }
+    },
+    "topic.a11y.downloading %@ %lld" : {
+      "comment" : "VoiceOver, topic downloading: title, percent (label, and announced at 25/50/75). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@. Getting it, %2$lld percent."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@. Đang tải, %2$lld phần trăm."
+          }
+        }
+      }
+    },
+    "topic.a11y.ready %@" : {
+      "comment" : "VoiceOver, topic ready. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. Ready. Double tap to open."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. Sẵn sàng. Chạm hai lần để mở."
+          }
+        }
+      }
+    },
+    "topic.a11y.error %@" : {
+      "comment" : "VoiceOver, download failed (label and announcement). SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. Could not get it. Double tap to try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. Chưa tải được. Chạm hai lần để thử lại."
+          }
+        }
+      }
+    },
+    "topic.a11y.offline %@" : {
+      "comment" : "VoiceOver, not downloaded and no network. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. Needs internet."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. Cần có mạng."
+          }
+        }
+      }
+    },
+    "topic.a11y.unavailable %@" : {
+      "comment" : "VoiceOver, not on the device, no download in this build. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. Not on this device."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. Chưa có trên máy."
+          }
+        }
+      }
+    },
+    "topic.a11y.done.announce %@" : {
+      "comment" : "VoiceOver announcement when a topic finished downloading. SK-124 (content-editor 06/12). ",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ is ready."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ đã sẵn sàng."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

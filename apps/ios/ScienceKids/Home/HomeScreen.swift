@@ -35,6 +35,12 @@ struct HomeScreen: View {
     @Environment(\.layoutMetrics) private var metrics
 
     var body: some View {
+        homeBody
+            // SK-124: the offline / storage notice, over the whole Home.
+            .overlay { DownloadNoticeOverlay(downloads: app.downloads) }
+    }
+
+    @ViewBuilder private var homeBody: some View {
         if let zones = metrics.ipadZones {
             IPadHome(app: app, profile: profile, zones: zones)
         } else {
@@ -320,9 +326,11 @@ private struct HomeJourneyMap: View {
             mode: profile.languageMode,
             avatar: .of(profile.avatar),
             freshlyDone: app.freshlyDoneTopics(in: progress),
-            segments: segments
+            segments: segments,
+            cardState: { app.cardState(for: $0) },
+            justReady: { app.isJustReady($0) }
         ) { key in
-            app.openTopic(key)
+            app.tapTopic(key)
         }
         .frame(maxWidth: JourneyMapGeometry.maxWidth)
         .frame(maxWidth: .infinity)
@@ -525,7 +533,16 @@ private struct ContinueSlot: View {
     var wide = false
 
     var body: some View {
-        if let next = progress.next, let stop = progress.stops.first(where: { $0.topic.key == next.topic.key }) {
+        // SK-124: the first topic of the journey with something left to do: a lesson not done, or
+        // a topic not on the device that can be downloaded.
+        let target = progress.stops.first { stop in
+            if stop.next != nil { return true }
+            let card = app.cardState(for: stop.topic)
+            return card != .ready && card != .unavailable
+        }
+        if let target, target.next == nil {
+            DownloadContinueCard(app: app, profile: profile, topic: target.topic, card: app.cardState(for: target.topic))
+        } else if let next = progress.next, let stop = progress.stops.first(where: { $0.topic.key == next.topic.key }) {
             ContinueCard(app: app, profile: profile, stop: stop, lesson: next.lesson, wide: wide)
         } else if progress.allDone {
             AllDoneCard()

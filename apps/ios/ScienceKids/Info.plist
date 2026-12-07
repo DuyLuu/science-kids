@@ -29,6 +29,8 @@
 	<string>$(SK_SUPABASE_URL)</string>
 	<key>SKSupabasePublishableKey</key>
 	<string>$(SK_SUPABASE_PUBLISHABLE_KEY)</string>
+	<key>SKContentBaseURL</key>
+	<string>$(SK_CONTENT_BASE_URL)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>UIAppFonts</key>

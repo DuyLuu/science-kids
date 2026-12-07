@@ -12,8 +12,8 @@ Bản cài iPhone Debug 532 MB: gói 468 MB (audio Opus ~298 MB, ảnh WebP ~159
 ## Chia ticket con
 | Ticket | Việc | Agent |
 | --- | --- | --- |
-| [SK-123](SK-123-pack-split-r2-publish.md) | `build` tách gói đóng sẵn + phần đẩy R2; manifest có danh sách file theo chủ đề; `publish` cho R2 (S3 API) có `--dry-run` / `--out-dir`, chưa upload thật | dev → tester |
-| [SK-124](SK-124-ios-topic-downloader.md) | App: bộ tải theo chủ đề (sha, nguyên tử, tải tiếp, offline, hết dung lượng), `SK_CONTENT_BASE_URL`, trạng thái thẻ chủ đề | designer, content-editor → ios-dev → tester |
+| [SK-123](SK-123-pack-split-r2-publish.md) **done `a91cdcc`** | `build` tách gói đóng sẵn + phần đẩy R2; manifest có danh sách file theo chủ đề; `publish` cho R2 (S3 API) có `--dry-run` / `--out-dir`, chưa upload thật | dev → tester |
+| [SK-124](SK-124-ios-topic-downloader.md) **review, chờ lượt simulator** | App: bộ tải theo chủ đề (sha, nguyên tử, tải tiếp, offline, hết dung lượng), `SK_CONTENT_BASE_URL`, trạng thái thẻ chủ đề | designer, content-editor → ios-dev → tester |
 
 Mỗi ticket con một commit sau khi tester đạt, không push. Epic done khi hai ticket con done; lần upload R2 đầu tiên và bật URL thật trong app là việc sau khi Duy xác nhận (`cho-duy.md` mục 1c).
 

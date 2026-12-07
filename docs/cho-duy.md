@@ -118,3 +118,7 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 
 ### SK-118: lượt simulator hỏng do thiếu RAM (tester 06/12)
 - Swap dùng ~12-13 GB / 13-14 GB, free 0,8-1,0 GB; CoreSimulator chết giữa lượt test (Mach error -308). Đề nghị Duy khởi động lại máy (hoặc đóng app nặng) rồi tester chạy lại lượt iPhone 16 cho SK-118. Không chặn việc khác.
+
+### SK-124: lượt simulator chưa chạy do thiếu RAM (tester 06/12)
+- `sysctl vm.swapusage` trước lượt: used 10848 MB / total 11264 MB, **free 415 MB** (< 0,5 GB), nên tester không boot simulator, không build. SK-124 chưa commit, chưa kiểm unit/UI/dung lượng .app.
+- Đề nghị Duy khởi động lại máy (hoặc đóng app nặng) rồi chạy lại lượt tester SK-124 (một lần `xcodebuild test` gồm TopicDownloaderTests, SK124DownloadUITests, OnboardingUITests, SK047FlowUITests, SK095PlantsUITests).

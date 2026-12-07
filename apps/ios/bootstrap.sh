@@ -32,15 +32,19 @@ echo "==> Package versions pinned from Package.resolved"
 
 # SK-016: the content pack (with the voice clips) is built by content-cli, not kept in git.
 # Without it the app still builds and runs on the schema fixtures, silently.
-pack="../../content/.build/pack/catalog/v1/manifest.json"
+# SK-124: the app embeds the `bundle/` half of the split pack (SK-123, `build --split`); the
+# lesson UI tests open the full `remote/` tree (SKApp.make()).
+pack="../../content/.build/pack-split/bundle/catalog/v1/manifest.json"
 if [[ -f "$pack" ]]; then
-  echo "==> Content pack found: content/.build/pack (embedded at build time)"
+  echo "==> Content pack found: content/.build/pack-split/bundle (embedded at build time)"
+  [[ -f "../../content/.build/pack-split/remote/catalog/v1/manifest.json" ]] \
+    || echo "warning: no content/.build/pack-split/remote: the UI tests of topics not bundled will not find them." >&2
 else
-  echo "warning: no content pack at content/.build/pack: the app will run on the fixtures, without audio." >&2
+  echo "warning: no content pack at content/.build/pack-split/bundle: the app will run on the fixtures, without audio." >&2
   echo "         The fixture topic is no longer in the syllabus (SK-062): it shows after the listed topics," >&2
   echo "         and the lesson UI tests need the pack. Build it with tools/content-cli for every topic of" >&2
   echo "         content/ (tools/content-cli/README.md, \"Đường đi đầy đủ\": import, tts --lang en," >&2
-  echo "         tts --lang vi, build; no network once content/.audio has the clips)." >&2
+  echo "         tts --lang vi, build --split; no network once content/.audio has the clips)." >&2
   echo "         Then build the app again (the build phase \"Embed content pack\" copies it)." >&2
 fi
 

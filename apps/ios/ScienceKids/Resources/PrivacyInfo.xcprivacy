@@ -14,10 +14,13 @@
   - Other Data Types: grade, avatar choice, language mode, voice mode, time zone of the profile.
   To be reviewed with the legal check of B12 before beta (guest progress before parental consent).
 
-  NSPrivacyAccessedAPITypes stays empty: neither the app nor supabase-swift's Auth / PostgREST
-  call a required-reason API (UserDefaults, file timestamps, boot time, disk space, keyboards);
-  swift-crypto ships its own privacy manifests. Add an entry in the ticket that starts using one,
-  for example UserDefaults: NSPrivacyAccessedAPICategoryUserDefaults, reason CA92.1.
+  NSPrivacyAccessedAPITypes: SK-124 reads the free disk space
+  (volumeAvailableCapacityForImportantUsage) before downloading a topic, and says how much room
+  is needed when there is not enough: NSPrivacyAccessedAPICategoryDiskSpace, reason E174.1 (check
+  there is room to write files; the value never leaves the device). Nothing else: no UserDefaults,
+  file timestamps (file sizes are read with URLResourceValues.fileSize), boot time or keyboards;
+  supabase-swift's Auth / PostgREST call none; swift-crypto ships its own privacy manifests. Add an
+  entry in the ticket that starts using another one.
 -->
 <plist version="1.0">
 <dict>
@@ -77,6 +80,15 @@
 		</dict>
 	</array>
 	<key>NSPrivacyAccessedAPITypes</key>
-	<array/>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>E174.1</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>

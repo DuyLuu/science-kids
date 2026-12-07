@@ -22,10 +22,13 @@ public struct JourneyTopic: Sendable, Equatable, Identifiable {
     /// topic only the content has. Data of the syllabus: no longer used to cut the journey map into
     /// stages (SK-064; it was from SK-034).
     public let oakYear: Int?
+    /// The content topic's id: the syllabus's `topic_id`, or the written topic's. SK-124: how a
+    /// topic not on the device yet finds its manifest entry (download).
+    public let topicID: UUID?
 
     public init(
         ageGroup: Topic.AgeGroup, key: String, number: Int, title: Syllabus.Title, strand: Topic.Strand,
-        level: Int?, content: TopicContent?, lessons: [JourneyLesson], oakYear: Int? = nil
+        level: Int?, content: TopicContent?, lessons: [JourneyLesson], oakYear: Int? = nil, topicID: UUID? = nil
     ) {
         self.ageGroup = ageGroup
         self.key = key
@@ -36,6 +39,7 @@ public struct JourneyTopic: Sendable, Equatable, Identifiable {
         self.content = content
         self.lessons = lessons
         self.oakYear = oakYear
+        self.topicID = topicID ?? content?.id
     }
 
     public var id: String { key }
@@ -88,8 +92,17 @@ public struct JourneyLesson: Sendable, Equatable, Identifiable {
 ///   topics, with its lessons in `lesson.order`. Without a syllabus (`nil`) the journey is the
 ///   library's topics alone.
 public enum Journey {
+    ///
+    /// SK-124: `remote` are topics of the manifest not on the device (`ContentPack.notOnDevice`).
+    /// With a syllabus, a remote topic is on the journey only when the syllabus lists it (its
+    /// `topic_id`): it takes its syllabus slot, whose card offers the download. One the syllabus
+    /// does not list is left out: the manifest carries archived topics (SK-062, e.g.
+    /// `an-uong-lanh-manh`) and has no `archived` flag, so the syllabus is the catalog of what is
+    /// live. Without a syllabus (`nil`) there is nothing to check against: remote topics of the
+    /// group come after the library's, by manifest `order`, with no lesson.
     public static func topics(
-        for ageGroup: Topic.AgeGroup, syllabus: Syllabus?, library: ContentLibrary
+        for ageGroup: Topic.AgeGroup, syllabus: Syllabus?, library: ContentLibrary,
+        remote: [PackManifest.TopicEntry] = []
     ) -> [JourneyTopic] {
         var journey: [JourneyTopic] = []
         var listed = Set<UUID>()
@@ -105,14 +118,30 @@ public enum Journey {
                 content: content, lessons: unlisted(content.lessons, after: 0)
             ))
         }
+        // SK-124 (tester, lượt 13): a syllabus topic already holds its remote topic (`topicID`);
+        // a remote topic the syllabus does not list is archived or not live yet.
+        guard syllabus == nil else { return journey }
+        let shown = Set(journey.compactMap(\.topicID))
+        let unlistedRemote = remote
+            .filter { $0.ageGroup == ageGroup && !shown.contains($0.id) }
+            .sorted { ($0.order, $0.slug) < ($1.order, $1.slug) }
+        for entry in unlistedRemote {
+            journey.append(JourneyTopic(
+                ageGroup: ageGroup, key: entry.slug, number: journey.count + 1,
+                title: Syllabus.Title(entry.title), strand: Topic.Strand(rawValue: ""), level: nil,
+                content: nil, lessons: [], topicID: entry.id
+            ))
+        }
         return journey
     }
 
     /// The journeys of every known age group.
-    public static func all(syllabus: Syllabus?, library: ContentLibrary) -> [Topic.AgeGroup: [JourneyTopic]] {
+    public static func all(
+        syllabus: Syllabus?, library: ContentLibrary, remote: [PackManifest.TopicEntry] = []
+    ) -> [Topic.AgeGroup: [JourneyTopic]] {
         var journeys: [Topic.AgeGroup: [JourneyTopic]] = [:]
         for group in Topic.AgeGroup.known {
-            journeys[group] = topics(for: group, syllabus: syllabus, library: library)
+            journeys[group] = topics(for: group, syllabus: syllabus, library: library, remote: remote)
         }
         return journeys
     }
@@ -148,7 +177,7 @@ public enum Journey {
             title: content.map { Syllabus.Title($0.topic.title) } ?? entry.title,
             strand: content?.topic.strand ?? entry.strand,
             level: content?.topic.level ?? entry.level,
-            content: content, lessons: lessons, oakYear: entry.oakYear
+            content: content, lessons: lessons, oakYear: entry.oakYear, topicID: entry.topicId ?? content?.id
         )
     }
 
