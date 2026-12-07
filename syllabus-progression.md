@@ -7,8 +7,10 @@
 > **16/11/2026:** Explorer thêm chủ đề mới *Những nơi sống trên Trái Đất* ở #4 (8 bài; Duy chốt, SK-048), chấm theo rubric mục 3: 11 điểm (2-3-2-2-2), Mức 3, mạch Sinh vật & môi trường. Sửa mục 4 (bảng mạch) và ghi chú ở mục 5.1. Số đếm hiện hành ở [syllabus.md](syllabus.md): 46 chủ đề, 394 bài; Explorer 13 chủ đề, 83 bài. Các con số 38 chủ đề, 56 bài… trong file này là của bản phân tích 22/10–26/10, giữ nguyên làm hồ sơ.
 >
 > **17/11/2026:** Explorer gộp hai chủ đề mùa (Oak Y1 *Seasonal changes*, #5, #8 cũ) thành chủ đề mới *Thời tiết và các mùa* ở #5 (6 bài; Duy yêu cầu và chốt, SK-050), chấm theo rubric mục 3: 9 điểm (2-1-2-2-2), Mức 2, mạch Trái Đất & bầu trời. Sửa mục 4 (bảng mạch), ghi chú ở mục 5.1 và mục 11 dòng "Mùa". Số đếm hiện hành ở [syllabus.md](syllabus.md): 45 chủ đề, 390 bài (35 unit Oak, 10 chủ đề mới); Explorer 12 chủ đề, 79 bài.
+>
+> **07/12/2026 (SK-125/SK-127):** Duy gật giọng viết "giải thích như cho học sinh lớp 5" ("Đúng, sửa hàng loạt"); rubric K1–K16 ở [docs/learning-philosophy.md](docs/learning-philosophy.md) mục 6. Sửa mục 7 "Trong phần Học" (K3, K4) và mục 8 bảng (thêm dòng trần thuật ngữ mới K14; số từ mỗi câu Scientist "soạn ≤ 12, trần 15"; từ mới mỗi bài Discoverer 2–4, Scientist 3–5, team quyết theo khuyến nghị, Duy đổi được).
 > Liên quan: [prd.md](prd.md) · [syllabus.md](syllabus.md) · Nguồn research ở [cuối file](#nguồn-tham-khảo)
-> Cập nhật: 22/10/2026
+> Cập nhật: 22/10/2026 · 07/12/2026 (mục 7, 8 theo SK-127)
 
 ## Tóm tắt
 
@@ -261,6 +263,7 @@ Dòng ghi *(1/11)* do Duy chốt ngày 1/11/2026 ở SK-026. Dòng ghi *(đề x
 **Trong phần Học:**
 - 3 ý chính xếp từ cụ thể → trừu tượng.
 - Explorer có ví dụ mẫu đầy đủ; lên Scientist thì giảm dần gợi ý (faded worked examples).
+- Ý trước, tên sau: thuật ngữ mới chỉ xuất hiện sau khi ý đã được tả bằng lời thường (K3). Mỗi ý trừu tượng (rất nhỏ, rất lớn, rất xa, rất lâu, ở bên trong, lực, năng lượng) có một so sánh đời thường đúng khoa học (K4); không có so sánh an toàn thì tả bằng kết quả bé hình dung được. Đủ bộ tiêu chí K1–K16 ở [docs/learning-philosophy.md](docs/learning-philosophy.md) mục 6 (07/12/2026, SK-125).
 
 **Phần Khởi động (2–3 câu) dùng giãn cách:**
 - 1 câu từ bài trước (khoảng 1 ngày);
@@ -280,11 +283,14 @@ Như vậy trẻ trong nhóm pilot (7–9 tuổi) phần lớn mới ở mức *
 | | Explorer 5–7 | Discoverer 7–9 | Scientist 9–11 |
 | --- | --- | --- | --- |
 | Mốc tham chiếu (Cambridge YLE) | Pre A1 Starters, đang làm quen | Starters → Movers (Pre A1–A1) | Movers → một phần Flyers (A1–A2) |
-| Số từ mỗi câu | ≤ 6–8 | ≤ 8–10 | ≤ 12–15 |
+| Số từ mỗi câu | ≤ 6–8 | ≤ 8–10 | soạn ≤ 12, trần 15 (câu 13–15 từ ghi lý do; 07/12/2026) |
 | Số từ EN trên một màn hình | ≤ 15 | ≤ 25–30 | ≤ 40–50 |
-| Từ mới mỗi bài | **2–3** | **3–4** | **4–5** |
+| Từ mới mỗi bài | **2–3** | **2–4** (trước 3–4; 07/12/2026) | **3–5** (trước 4–5; 07/12/2026) |
+| Thuật ngữ mới mỗi bài, tối đa (K14) *(07/12/2026)* | **2** | **3** | **4** |
 | Số lần gặp lại mỗi từ | ≥ 8–10 (trong bài và các lần ôn) | ≥ 10 | ≥ 10 |
 | Hỗ trợ tiếng Việt | Audio EN và VI đọc toàn bộ (bé chưa đọc được chữ) | Phụ đề VI bật mặc định | Phụ đề VI có thể ẩn, chạm để xem |
+
+"Từ mới mỗi bài" là từ core có thẻ từ. "Thuật ngữ mới" (K14) đếm mọi tên khái niệm khoa học bé gặp trong bài, kể cả từ không in đậm và lựa chọn sai, trừ từ đã học ở bài trước trong cùng nhóm tuổi và từ thường không phải tên khái niệm; luật đếm ở [docs/learning-philosophy.md](docs/learning-philosophy.md) mục 6, máy hỗ trợ bằng `content-cli terms` (SK-128). Vì K14 tính rộng hơn, mức dưới của từ core hạ xuống để không phải thêm từ cho đủ số (07/12/2026).
 
 Nguyên tắc chung:
 - **Ngoài từ mới của bài, mọi từ trên màn hình phải là từ trẻ đã biết** (trong danh sách Starters/Movers hoặc đã học trong app). Nghiên cứu cho thấy cần biết khoảng 95–98% số từ thì mới đọc hiểu được.
