@@ -1,6 +1,6 @@
 # Brainstorm · Triết lý học của Science Kids và lộ trình ba lứa tuổi
 
-Trạng thái: nháp để brainstorm · Ngày: 2026-11-28 · Người viết: phiên chính · **Duy đã chốt 28/11:** ba câu triết lý từng lứa (mục 2, nằm trong hướng A); Scientist nối mạch bằng cách ghi "mạch nối" theo chủ đề; **K: chốt cách 1, "app khoa học có tiếng Anh", phần kể với phụ huynh để sau.** Còn mở: câu một dòng (1.2), bảy câu ở mục 5, trong đó nguyên tắc 2 và 5 (mục 1.3) là hai nguyên tắc mới cần Duy gật rõ (SK-084 và quyết định 8–11 đã đi theo nguyên tắc 2).
+Trạng thái: nháp để brainstorm · Ngày: 2026-11-28 · Sửa: 2026-12-07 · Người viết: phiên chính, pm · **Duy 07/12 (SK-125):** "phải đặt vô ngữ cảnh là cho trẻ em… giải thích những thứ phức tạp cho học sinh lớp 5" → thêm nguyên tắc 8 (mục 1.3), sửa "Bé là ai" của Discoverer và Scientist (3.2, 3.3), thêm nguyên tắc 8 vào thứ tự ưu tiên (mục 4), thêm bộ tiêu chí rà bài K1–K16 (mục 6). Nguyên tắc 8 là lời Duy; cách áp (mục 6) là đề xuất pm + content-editor, Duy gật cùng bản mẫu `docs/audit/sk-125-mau-truoc-sau.md` trước khi sửa hàng loạt. **Duy đã chốt 28/11:** ba câu triết lý từng lứa (mục 2, nằm trong hướng A); Scientist nối mạch bằng cách ghi "mạch nối" theo chủ đề; **K: chốt cách 1, "app khoa học có tiếng Anh", phần kể với phụ huynh để sau.** Còn mở: câu một dòng (1.2), bảy câu ở mục 5, trong đó nguyên tắc 2 và 5 (mục 1.3) là hai nguyên tắc mới cần Duy gật rõ (SK-084 và quyết định 8–11 đã đi theo nguyên tắc 2).
 Nguồn: Duy 28/11 ("2 điểm quan trọng cần brainstorm trước là philosophy của toàn bộ app, lộ trình thống nhất cho cả 3 lứa tuổi; rồi tới lộ trình, philosophy cho từng lứa tuổi; rồi engine sẽ dựa theo 2 cái philosophy đó thiết kế cho từng topic"); [prd.md](../prd.md) mục 1, 3, 4, 5; [syllabus-progression.md](../syllabus-progression.md) mục 2, 4, 6–10; [quiz-thinking-tools-proposal.md](quiz-thinking-tools-proposal.md) (đã chốt 28/11); [quiz-engine-proposal.md](quiz-engine-proposal.md).
 
 **Cái đã có và cái còn thiếu.** PRD và syllabus-progression đã chốt phần *cơ chế*: 6 mạch kiến thức xoắn ốc, độ khó 4 tầng, `dok_mix` theo lứa, tiến trình tiếng Anh và kỹ năng khoa học, ngưỡng thành thạo 5/6, không khoá bài, Explorer không điểm số. Chưa có là một câu trả lời ngắn cho hai câu hỏi: **bé học khoa học ở đây là làm gì**, và **xong một lứa thì bé trở thành người thế nào**. Không có hai câu đó thì engine chỉ ghép luật, không biết luật nào quan trọng hơn khi chúng va nhau. Bản này đề xuất, mỗi chỗ cần chọn ghi **[Duy chọn]**.
@@ -49,7 +49,7 @@ Cần một câu để soi mọi quyết định: màn hình, câu quiz, luật 
 
 Khuyến nghị câu 1, vì nó cho luôn tên ba nấc của lộ trình và kiểm được: một màn hình không giúp bé nhìn kỹ hơn, hỏi, hay giải thích thì màn đó thừa.
 
-### 1.3 Bảy nguyên tắc (suy từ A, phần lớn đã chốt rải rác)
+### 1.3 Tám nguyên tắc (suy từ A, phần lớn đã chốt rải rác; nguyên tắc 8 Duy 07/12)
 
 | # | Nguyên tắc | Nghĩa là | Không làm | Đã chốt ở |
 | --- | --- | --- | --- | --- |
@@ -60,8 +60,9 @@ Khuyến nghị câu 1, vì nó cho luôn tên ba nấc của lộ trình và ki
 | 5 | **Chơi là cách học, không phải phần thưởng cho học** | Màn Chơi là bước có kiến thức (xếp giỏ, ráp vòng); thưởng là sao và thẻ, không loot box, không xếp hạng | Không mini-game vô nghĩa; không khoá nội dung sau trả phí trong bản test | PRD mục 5; SK-071 |
 | 6 | **Hai ngôn ngữ, một ý** | EN là cửa vào, VI bảo đảm bé hiểu ý khoa học; ngôn ngữ không được chặn khoa học | Không để câu khoa học khó hơn vì tiếng Anh; không quá 95% từ lạ | PRD mục 1, 4; progression mục 8 |
 | 7 | **Thành thạo hơn hoàn thành** | Đạt = 5/6; thành thạo = đạt lại cách ít nhất 1 ngày; Khởi động giãn cách | Không khoá bài; không ép đi tuần tự | progression mục 10; PRD "không khoá bài" |
+| 8 | **Giải thích điều phức tạp như cho một học sinh lớp 5** (Duy 07/12) | Mọi ý, kể cả ý khó nhất của Scientist, được nói sao cho một học sinh lớp 5 tự đọc là hiểu. Đi từ thứ bé đã thấy. Mỗi đoạn một ý. Ý trước, tên sau. Mỗi ý trừu tượng có một so sánh đời thường đúng khoa học. Có câu hỏi dẫn hoặc mạch kể. Câu ngắn. Lớp 5 là **trần** của cả app: Discoverer và Explorer viết thấp hơn theo lứa. Cái khó nằm ở việc nghĩ (DOK), không nằm ở chữ | Không viết kiểu bách khoa (câu nào cũng là một sự kiện nối nhau); không dồn thuật ngữ; không giải thích bằng định nghĩa; quiz không bẫy chữ; lời giải thích không nhắc lại định nghĩa; không so sánh gây quan niệm sai | Duy 07/12 (SK-125). Rà bằng K1–K16 ở mục 6. Mở rộng nguyên tắc 1 từ hình sang lời |
 
-Hai nguyên tắc **mới** cần Duy gật: 2 (đã áp cho Explorer, giờ nâng thành nguyên tắc chung với mức khác nhau theo lứa) và 5 (đã làm, chưa viết thành câu).
+Hai nguyên tắc **mới** cần Duy gật: 2 (đã áp cho Explorer, giờ nâng thành nguyên tắc chung với mức khác nhau theo lứa) và 5 (đã làm, chưa viết thành câu). Nguyên tắc 8 là lời Duy 07/12, không cần gật lại; cách áp (mục 6) Duy gật 07/12 cùng bản mẫu SK-125 ("Đúng, sửa hàng loạt").
 
 ## 2. Lộ trình thống nhất ba lứa
 
@@ -95,7 +96,7 @@ Năm trục tăng dần, mỗi trục một nấc mỗi lứa (gom từ progress
 | **Kỹ năng khoa học** (mục 9) | Quan sát, gọi tên, xếp nhóm theo một tiêu chí, xếp 3 bước | So sánh, đo, thí nghiệm công bằng, đọc biểu đồ cột, khoá phân loại | Kiểm soát biến, đo lặp, đồ thị đường, bằng chứng ủng hộ / bác bỏ, giải thích bằng mô hình |
 | **Việc với hình tư duy** (quiz-thinking-tools) | Nhận ra và ráp lại, có ô mốc, từng ô một | Tự dựng và gọi tên bộ phận, mũi tên; ráp rồi chấm | Ráp rồi trả lời câu hỏi trên hình; thẻ nhiễu; cân bằng chứng |
 | **Nhận thức** (`dok_mix`) | 3 · 3 · 0 | 2 · 3 · 1 | 1 · 3 · 2 |
-| **Ngôn ngữ** (mục 8) | Nghe là chính, EN và VI đọc hết, ≤ 8 từ/câu | Đọc EN có phụ đề VI, ≤ 10 từ/câu | Đọc EN, VI chạm để xem, ≤ 15 từ/câu |
+| **Ngôn ngữ** (mục 8) | Nghe là chính, EN và VI đọc hết, ≤ 8 từ/câu; ≤ 2 thuật ngữ mới mỗi bài (K14, đ 07/12) | Đọc EN có phụ đề VI, ≤ 10 từ/câu; ≤ 3 thuật ngữ mới mỗi bài (K14) | Đọc EN, VI chạm để xem, soạn ≤ 12 từ/câu (trần 15, TEMPLATE); ≤ 4 thuật ngữ mới mỗi bài (K14) |
 | **Tự lập** (mới, đ) | App dẫn từng bước: ô nào sáng bé làm ô đó | Bé tự nhìn cả bảng rồi ráp; gợi ý mở được | Bé tự lập kế hoạch thí nghiệm ảo, tự chọn bằng chứng; không gợi ý tự động |
 
 **Giữ nguyên qua ba lứa** (để bé lên lứa không phải học lại cách dùng app): nhịp bài Khởi động → Học → Chơi → Quiz → Tổng kết; khung 6 vai; linh vật hỏi "Em nghĩ sao?" ở bài 1 và hỏi lại ở bài cuối; sao và thẻ; 6 mạch và huy hiệu theo mạch.
@@ -115,7 +116,7 @@ Năm trục tăng dần, mỗi trục một nấc mỗi lứa (gom từ progress
 
 ### 3.2 Discoverer 7–9 · "Hệ thống hoá và khám phá quy luật" (Duy 28/11; nhóm pilot)
 
-- **Bé là ai:** đọc được, thích thi đua và sưu tầm, bắt đầu hỏi "vì sao" và chịu được câu trả lời có hai bước.
+- **Bé là ai** (sửa 07/12, SK-125; bản cũ: "đọc được, thích thi đua và sưu tầm, bắt đầu hỏi vì sao và chịu được câu trả lời có hai bước"): lớp 2–4. Đọc được câu ngắn; tiếng Anh mới ở Starters, nên hiểu ý chủ yếu nhờ phụ đề và giọng VI. Nghĩ bằng cái thấy, cầm, làm được. Bắt đầu hỏi "vì sao" và theo được câu trả lời hai bước, khi mỗi bước có một hình và một ví dụ quen. Thứ không thấy (rất nhỏ, rất xa, rất lâu, ở bên trong) chỉ bám được khi được so với một thứ bé biết. Thích thi đua, sưu tầm, thích được đố.
 - **Học là gì:** *hệ thống hoá*: tự dựng lại một quá trình (vòng nước, đường đi của không khí, tầng đất) và gọi tên từng phần; *tìm quy luật*: từ 3–4 ví dụ rút ra cái chung, dự đoán ca tiếp theo, kiểm bằng so sánh và thí nghiệm công bằng.
 - **Luật riêng:** ráp rồi chấm, 2 lần thử, thẻ đúng khoá; gợi ý mở được trước khi trả lời mà vẫn được điểm; câu 6 luân phiên Đúng/Sai và `claim_check`; mỗi bài nhiều nhất một câu Khó; không "chọn nhiều rồi Xong" ở bài mới (quyết định 13).
 - **Lộ trình trong lứa (14 chủ đề):** từ quá trình *thấy được* (cây làm gì, nước đổi dạng, sông hồ) → *đo và so sánh* (thời tiết và thiên tai, đá và đất) → *ẩn và rất lớn* (bên trong Trái Đất, đại dương sâu, hệ Mặt Trời, khủng long). Cuối chủ đề luôn là "ráp hình lớn".
@@ -124,8 +125,8 @@ Năm trục tăng dần, mỗi trục một nấc mỗi lứa (gom từ progress
 
 ### 3.3 Scientist 9–11 · "Liên kết các lĩnh vực, hỏi vì sao" (Duy 28/11)
 
-- **Bé là ai:** đọc EN khá, tư duy trừu tượng bắt đầu, thích thử thách và lý lẽ.
-- **Học là gì:** trả lời câu *vì sao* bằng *mô hình* (lưới, chuỗi nhân quả, sơ đồ tia sáng, mạch điện, cân bằng chứng), trong đó câu vì sao của mỗi chủ đề **nối ít nhất hai mạch**; tự *lập kế hoạch* thí nghiệm ảo.
+- **Bé là ai** (sửa 07/12, SK-125; bản cũ: "đọc EN khá, tư duy trừu tượng bắt đầu, thích thử thách và lý lẽ", giả định bé chịu được trừu tượng nhiều): lớp 4–5. Đọc EN ở mức Movers, một phần Flyers; nhiều bé vẫn cần VI để chắc ý. Tư duy phần lớn vẫn cụ thể (giai đoạn thao tác cụ thể kéo tới khoảng 11 tuổi): bé suy luận tốt về thứ đã thấy hoặc hình dung được. Ý trừu tượng (lực, năng lượng, hạt rất nhỏ, thời gian rất dài) chỉ bám khi được neo vào một vật hay một cảnh quen. Thích lý lẽ, thử thách và chuyện "không ngờ". Thử thách nằm ở việc nghĩ (nối hai ý, chọn bằng chứng), không nằm ở chữ khó hay nhiều thuật ngữ. **Chuẩn soạn:** một học sinh lớp 5 tự đọc là hiểu; một bé lớp 4 hiểu khi có người lớn đọc cùng (nguyên tắc 8).
+- **Học là gì:** trả lời câu *vì sao* bằng *mô hình* (lưới, chuỗi nhân quả, sơ đồ tia sáng, mạch điện, cân bằng chứng), trong đó câu vì sao của mỗi chủ đề **nối ít nhất hai mạch**; tự *lập kế hoạch* thí nghiệm ảo. Mỗi mô hình neo vào một so sánh đời thường (K4, 07/12).
 - **Luật riêng:** ráp rồi trả lời câu hỏi trên hình (`follow_up` DOK 3); thẻ nhiễu; không gợi ý tự động; chữ EN, VI chạm để xem; dự đoán trước thí nghiệm không chấm, so lại sau bài.
 - **Lộ trình trong lứa (16 chủ đề, chưa soạn; lộ trình mới chờ Duy chốt theo bản rà 18/11):** từ *mô hình thấy được* (ánh sáng truyền, lực và máy) → *hệ thống* (tuần hoàn, sinh sản, phân loại) → *thang rất lớn và tranh luận* (Trái Đất–Mặt Trời–Mặt Trăng, tiến hoá, biến đổi khí hậu).
 - **Cuối lứa bé làm được (đ):** chọn biến cần giữ nguyên; đọc đồ thị đường; xếp bằng chứng ủng hộ / bác bỏ một câu nói; giải thích một hiện tượng bằng sơ đồ; 300+ từ EN khoa học.
@@ -141,7 +142,7 @@ Engine ([quiz-engine-proposal.md](quiz-engine-proposal.md)) đọc hai lớp tha
 | **Từng lứa** | Mục 2, 3 | *Cách bé tương tác* (khái niệm: một việc một lúc / ráp rồi chấm / ráp rồi suy luận), cài bằng các khoá có sẵn trong ticket: `play_mode: one_group_at_a_time` (SK-071), `arrange_mode: one_slot_at_a_time` (SK-080); *phản hồi*: ngay / khi chấm / khi chấm không gợi ý (SK-084 thang gợi ý); `dok_mix`; `formats`, `play_types`, `arrange_layouts`; `max_words_en`; bậc 1–4 nghĩa là gì (bảng 11.2 của quiz-thinking-tools); danh sách công cụ **không dùng**; **động từ của câu 5 theo lứa** (đ): Explorer `name / sort`, Discoverer `find_rule / predict_next`, Scientist `explain_why / link_strands`; Scientist thêm `capstone_strands_min: 2` và Khởi động rút từ mạch khác | `rules.json › <nhóm>.authoring` (đã có một phần) |
 | **Từng chủ đề** | Spec trong `_topic.md` | LP với `dok_target`, `thinking_tool`; từ vựng; lộ trình bài · Chơi · câu 5 · bậc; vị trí bài theo progression mục 6 (mở màn → so sánh → giải thích → vận dụng → tổng kết) quyết định *động từ* của LP được hỏi ở bài đó | `_topic.md`, `quiz-plan.md` |
 
-Khi hai luật va nhau, thứ tự ưu tiên (đ): nguyên tắc 2 (bé quyết định được, phản hồi ngay) > nguyên tắc 6 (ngôn ngữ không chặn) > độ khó tăng dần (R1) > đổi dạng (R2, R3). Nghĩa là engine thà lặp một dạng còn hơn đẩy Explorer sang dạng bé không tự làm được.
+Khi hai luật va nhau, thứ tự ưu tiên (đ): nguyên tắc 2 (bé quyết định được, phản hồi ngay) > nguyên tắc 8 (bé hiểu được lời giải thích; thêm 07/12, đ) > nguyên tắc 6 (ngôn ngữ không chặn) > độ khó tăng dần (R1) > đổi dạng (R2, R3). Nghĩa là engine thà lặp một dạng còn hơn đẩy Explorer sang dạng bé không tự làm được. Với chữ trong bài (07/12): thà bỏ một sự kiện hay một thuật ngữ còn hơn giữ mà bé không hiểu; thà thêm một câu so sánh còn hơn thêm một sự kiện.
 
 ## 5. Câu hỏi để brainstorm với Duy
 
@@ -152,5 +153,80 @@ Khi hai luật va nhau, thứ tự ưu tiên (đ): nguyên tắc 2 (bé quyết 
 5. **Exit profile** mỗi lứa (mục 3, "cuối lứa bé làm được"): giữ để làm thước đo nội dung, hay chỉ nội bộ?
 6. **Thứ tự ưu tiên khi luật va nhau** (mục 4): đồng ý?
 7. Có cho phụ huynh thấy triết lý này (một màn trong Góc phụ huynh) không? Hay chỉ là tài liệu nội bộ?
+8. ~~(07/12, SK-125) Bộ tiêu chí K1–K16 ở mục 6, nhất là ngưỡng thuật ngữ K14 (2 · 3 · 4) và luật phân loại bốn bậc (giữ / sửa tại chỗ / viết lại chữ / dựng lại): Duy gật cùng bản mẫu trước/sau, hay sửa ngưỡng nào?~~ **Đã trả lời 07/12:** Duy "Đúng, sửa hàng loạt" (gật giọng viết của bản mẫu). Ngưỡng K14 và luật phân loại không được hỏi riêng: team áp như mục 6, Duy đổi được (`cho-duy.md` mục 13).
 
 Chốt xong, PM chuyển mục 1.3, 2, 3 vào `prd.md` (mục mới "Triết lý học") và `syllabus-progression.md` (mục 2 thêm trục tự lập), và SK-083 đọc mục 4 làm tham số.
+
+## 6. Bộ tiêu chí rà bài K1–K16 (nguyên tắc 8, Duy 07/12, SK-125)
+
+Trạng thái: **bản 1.1, đang áp (Duy gật giọng viết 07/12, "Đúng, sửa hàng loạt"; SK-125 giai đoạn 2, lô 1 SK-130, SK-131).** Soạn bởi pm + content-editor 07/12 (bản 1.0 rà thử trên 12 bài + 2 bài mẫu; pm nhận phần lớn góp ý của content-editor ở [docs/audit/sk-125-ra-mau-discoverer.md](audit/sk-125-ra-mau-discoverer.md), [docs/audit/sk-125-ra-mau-scientist.md](audit/sk-125-ra-mau-scientist.md): phân loại theo tiêu chí nặng/nhẹ, luật đếm K14, lối thoát K4, K5 có dòng đánh dấu, K8 kiểm bằng đếm, K11–K13 nới cho đúng khuôn câu hỏi, K16 tính cả số đo có đơn vị; chi tiết ở `docs/backlog/SK-125-kid-friendly-explanations-rubric.md` mục Quyết định đã ghi). Duy đã đọc bản mẫu [docs/audit/sk-125-mau-truoc-sau.md](audit/sk-125-mau-truoc-sau.md) và gật 07/12 trước khi sửa hàng loạt (SK-125 giai đoạn 2). Áp cho Discoverer và Scientist; Explorer soi ở cuối giai đoạn 2 với ngưỡng riêng (ghi ở K14, các ngưỡng khác chỉnh khi tới lượt). Luật cũ giữ nguyên, rubric không thay: G1–G5, thứ tự Oak, đúng khoa học, song ngữ cùng ý, giới hạn chữ của `content/TEMPLATE.md`, luật hình, SK-044 (phản hồi), SK-047 (gợi ý không lộ đáp án), `_topic.md` từng chủ đề (ví dụ không dùng "fire", "lửa" cho sao).
+
+**Từ dùng trong mục này.**
+- *Đoạn*: một `#### paragraph` ở `## Đọc` (Scientist); một `#### group` (nhãn, câu chính, ví dụ) ở `## Học` (Discoverer).
+- *Thuật ngữ mới*: từ hay cụm gọi tên một vật, quá trình, hiện tượng khoa học mà bé chưa học trong app và không có trong Starters/Movers; tính ở mọi chữ bé đọc hay nghe trong bài (đoạn, ví dụ, Chơi, Khởi động, Quiz, nhãn thẻ, kể cả lựa chọn sai, Câu hỏi mở), in đậm hay không. Luật đếm (1.1): từ cùng gốc tính một (supernova, supernovas); từ thường không phải tên khái niệm (fuel, squeeze, swell) không tính dù in đậm hay ở tier extra; từ đã học ở bài trước không tính; tên riêng (Betelgeuse, Pangaea) chỉ tính khi Quiz hỏi tới. "Đã học" tra bằng báo cáo từ theo thứ tự học của `content-cli` (giai đoạn 2 bước 0); chưa có báo cáo thì ghi "chưa chắc".
+- *Câu đỡ*: câu không đưa sự kiện mới mà giúp bé hiểu: so sánh, câu hỏi dẫn, nối về điều đã nói, ví dụ quen, câu đặt tên cho ý vừa tả ("We call it a red giant.").
+- *Câu hỏi trục*: một dòng `> Câu hỏi trục: <EN> · <VI>` ngay dưới `## Đọc` / `## Học` (1.1; dòng `>` khác của mục là ghi chú soạn, không tính).
+
+**Cách chấm.** Mỗi tiêu chí chấm Đạt hoặc Trượt; chỗ trượt ghi `file:dòng` và trích nguyên câu. Tiêu chí **nặng**: K1, K3, K4, K5, K8, K10, K14 (làm bé không hiểu hoặc hỏi điều chưa dạy). Tiêu chí **nhẹ**: các mã còn lại (sửa được từng câu).
+
+**Phân loại khi sửa hàng loạt (1.1, thay luật "từ ba tiêu chí là viết lại" của 1.0: bản rà mẫu cho thấy luật đó đẩy 14/14 bài vào "viết lại", không phân biệt bài gần đạt):**
+- **Giữ**: không trượt tiêu chí nặng, trượt nhẹ tối đa hai.
+- **Sửa tại chỗ**: không trượt tiêu chí nặng. Sửa từng câu, phần lớn là gợi ý, giải thích, ví dụ thừa; ý chính, đoạn, ảnh, Chơi giữ.
+- **Viết lại chữ**: trượt một đến bốn tiêu chí nặng. Viết lại lời đọc, ý chính, chữ Quiz; giữ thứ tự ý, ảnh đoạn, Chơi.
+- **Dựng lại**: trượt từ năm tiêu chí nặng, hoặc K14 vượt trần từ một thuật ngữ trở lên mà phải bỏ thuật ngữ đang có ở Chơi hay Quiz, hoặc người rà ghi rõ phải bỏ hay đổi thứ tự đoạn mới đạt K2, K5. Được đổi thứ tự đoạn, bỏ ô, đổi lựa chọn Quiz (kéo theo ảnh, Chơi, từ vựng).
+- Áp thử trên 14 bài của đợt rà mẫu (pm 07/12): Discoverer 2 dựng lại (*Mùa mưa bão*, bài trăng), 5 viết lại chữ; Scientist 4 dựng lại (bài sao, chu trình đá, dòng hải lưu, thích nghi), 3 viết lại chữ; khớp nhận định của hai content-editor trừ Discoverer *Lá làm thức ăn* (content-editor xếp sửa tại chỗ; luật xếp viết lại chữ vì thiếu so sánh K4).
+
+Ví dụ trượt lấy từ `content/scientist/cac-vi-sao-va-vu-tru/01-sao-sinh-ra-va-chet-di.md` (bài sao) trừ khi ghi khác. "Hướng sửa" chỉ minh hoạ hướng, chưa phải chữ chốt; câu so sánh mới nào cũng cần dòng `> [CẦN KIỂM]`.
+
+### 6.1 Lời đọc
+
+Áp cho `## Đọc` (Scientist) và `## Học` (Discoverer). K6, K7 áp thêm cho lời nhắn Chơi, giải thích Thí nghiệm, câu mẫu Câu hỏi mở.
+
+| Mã | Tiêu chí | Đạt khi (cách kiểm) | Discoverer | Scientist | Ví dụ trượt → hướng sửa |
+| --- | --- | --- | --- | --- | --- |
+| K1 | **Quen trước, mới sau** | Đoạn đầu mở bằng thứ bé đã thấy, đã làm hoặc đã học. Mỗi đoạn sau mở bằng điều bé đã biết (đời sống, đoạn trước) rồi mới tới điều mới. Kiểm: đọc riêng câu đầu mỗi đoạn; câu đó không chứa thuật ngữ mới và không phải định nghĩa | Ô đầu nhắc lại; câu chính các ô sau không mở bằng từ mới | Mọi đoạn | Đoạn ba mở bằng "A star shines by **fusion**." → mở bằng điều bé biết: dung nham sáng vì rất nóng; vậy sao sáng nhờ đâu? |
+| K2 | **Mỗi đoạn một ý** | Viết được đúng một câu hỏi mà đoạn trả lời; cần hai câu hỏi trở lên là trượt | Câu chính một ý; ví dụ minh hoạ đúng ý đó, không mở ý mới | Như Discoverer, cho cả đoạn | Đoạn năm trả lời ba câu: vì sao sao lớn tàn sớm, siêu tân tinh là gì, chất trong người em từ đâu ra |
+| K3 | **Ý trước, tên sau** | Thuật ngữ mới chỉ xuất hiện sau khi ý đã được tả bằng lời thường: ở câu trước, hoặc vế trước trong cùng câu ("…; we call this X"). Kiểm: câu chứa từ in đậm không đứng trước câu tả ý | Nhãn ô được là thuật ngữ khi câu chính tả ý bằng lời thường | Mọi từ in đậm | "Stars form inside a **nebula**, a giant cloud of gas and dust." → "Space has giant clouds of gas and dust. Each one is called a nebula." |
+| K4 | **Mỗi ý trừu tượng có một so sánh đời thường, đúng khoa học** | Liệt kê các ý bé không thấy, không chạm được (rất nhỏ, rất lớn, rất xa, rất lâu, ở bên trong, lực, năng lượng). Mỗi ý có ít nhất một so sánh với vật hay cảnh quen ("like…", "giống như…"), đúng ở điểm được so. Chỗ so sánh khác thật thì câu sau nói rõ, hoặc dòng `>` ghi lý do giữ. Kiểm thêm: hỏi "bé suy từ so sánh này ra điều sai nào không?"; có là trượt. Lối thoát (1.1): ý không có so sánh an toàn (ví dụ hạt nhân ghép lại) thì tả bằng kết quả bé hình dung được, không đòi bé hiểu cơ chế, và ghi dòng `>` "không có so sánh an toàn" | ≥ 1 so sánh mỗi ý trừu tượng | Như Discoverer | "Each clump shrinks and heats up." và "tiny bits of hydrogen gas crash and join together": hai ý ẩn, không so sánh nào. Hướng: bơm xe đạp nóng lên khi nén khí. Không: "sao cháy như lửa" (sai, và `_topic.md` cấm) |
+| K5 | **Có câu hỏi dẫn hoặc mạch kể** | Bài có dòng `> Câu hỏi trục:` (định nghĩa đầu mục) và đoạn cuối trả lời câu đó. Trong bài có câu hỏi bé tự hỏi được, đặt trước câu trả lời, **hoặc** một mạch kể (theo một vật qua thời gian, mỗi đoạn một chặng). Các đoạn nối nhau bằng lý do hoặc thời gian (So, But, Then, First · Vì thế, Nhưng, Rồi, Trước hết), không chỉ xếp cạnh | Câu hỏi trục; ≥ 1 câu hỏi dẫn ở câu chính hoặc ví dụ, hoặc mạch kể; bản VI cũng là câu hỏi | Câu hỏi trục; ≥ 1 câu hỏi dẫn trong đoạn đọc (không tính Dừng lại nghĩ) hoặc mạch kể; ≥ 2 chỗ nối đoạn có từ nối | Năm đoạn toàn câu kể; câu hỏi duy nhất là Dừng lại nghĩ |
+| K6 | **Câu ngắn, một ý, động từ thường** | Mỗi câu một mệnh đề chính (hai mệnh đề nối bằng "and", "but" là hai câu). Không danh từ hoá ("this joining gives out…"). Tối đa một đồng vị ngữ ("X, a Y of Z,") mỗi đoạn | Câu chính và ví dụ ≤ 10 từ (máy kiểm), ví dụ nên ≤ 8 | Soạn ≤ 12 từ; câu 13–15 từ ghi lý do ở dòng `>` | "This joining gives out huge energy as light and heat." → "When they join, they give out light and heat." |
+| K7 | **Tiếng Việt là lời kể cho bé** | Đọc to bản VI một lần, người nghe hiểu ngay. Không dịch sát cấu trúc câu Anh. Thuật ngữ Hán Việt dài (từ bốn âm tiết) chỉ xuất hiện sau khi ý đã nói bằng lời thường | Như Scientist | Mọi đoạn, mọi câu Quiz | "Ngôi sao toả sáng nhờ phản ứng tổng hợp hạt nhân" (bảy âm tiết Hán Việt trước mọi giải thích); "Việc ghép này toả ra năng lượng rất lớn" (dịch sát "This joining") |
+
+### 6.2 Ý chính (3 câu, bé nghe ở Tổng kết)
+
+| Mã | Tiêu chí | Đạt khi (cách kiểm) | Discoverer | Scientist | Ví dụ trượt → hướng sửa |
+| --- | --- | --- | --- | --- | --- |
+| K8 | **Ý chính nói ý, không nói tên** | Kiểm bằng đếm (1.1): mỗi ý tối đa một thuật ngữ mới; thuật ngữ đứng sau phần tả; ý không có dạng "X là / nhờ / gọi là <thuật ngữ>" làm phần chính. Phép thử phụ: che thuật ngữ đi, câu vẫn còn một điều bé hiểu | Như Scientist | Như Discoverer | Ý hai "A star shines by fusion, joining tiny bits of gas in its core." (che "fusion" thì "shines by" hết nghĩa) → "Deep inside a star, tiny bits of gas squeeze together and give out light." |
+| K9 | **Bé nói lại được** | Đọc ý một lần, che đi, một người lớn không học khoa học nói lại được bằng lời của mình. Mỗi ý một điều: cái gì xảy ra, hoặc vì sao. Ý có trong lời đọc trước Quiz, và vẫn ghép được ảnh Tổng kết (`validate --key-points` không báo `key_point_picture`) | ≤ 2 câu, mỗi câu ≤ 10 từ | 1 câu, soạn ≤ 12 từ (trần 15 như TEMPLATE) | Ý ba "Much bigger stars explode as supernovas, and their gas makes new stars." gộp hai điều (nổ; khí thành sao mới) với một thuật ngữ số nhiều |
+
+Luật ghép đi kèm K1, K5 và K9: Tổng kết Scientist ghép ý chính với **câu đầu** mỗi đoạn (`leadSentence`, `tools/content-cli/src/validate/age-rules.ts`), Discoverer với nhãn và câu chính của ô. Câu đầu đoạn được là thứ quen hay câu hỏi dẫn, nhưng phải chứa ít nhất hai từ nội dung của ý chính ghép với đoạn đó. Cách làm đã thử ở bản mẫu (1.1): mở đoạn bằng một câu khẳng định quen có đủ hai từ của ý chính ("A car stops when its fuel runs low." ghép với "When its fuel runs low, a star changes and ends."); câu hỏi dẫn đặt ở đoạn một, ở câu thứ hai, hoặc ở Dừng lại nghĩ; soạn ý chính **sau** câu đầu đoạn. Đây không phải nói kết luận trước: câu đầu là cảnh quen, ý chính là điều bé rút ra.
+
+### 6.3 Quiz (Khởi động và Quiz: câu hỏi, lựa chọn, gợi ý, giải thích)
+
+| Mã | Tiêu chí | Đạt khi (cách kiểm) | Ví dụ trượt → hướng sửa |
+| --- | --- | --- | --- |
+| K10 | **Hỏi điều vừa giải thích** | Mỗi câu có dòng `>` "dựa trên đoạn n" hoặc "ô <nhãn>" (Khởi động: bài được trỏ). Điều câu cần, kể cả chữ trong lựa chọn đúng, đã được giải thích ở đó bằng lời bé đọc. Chi tiết chỉ nhắc qua (số liệu, tên riêng, ca ngoại lệ) không làm đáp án | q4 xếp đời sao rất lớn "blue star → red supergiant → supernova": đoạn đọc không nói sao xanh lam, không nói siêu sao khổng lồ đỏ |
+| K11 | **Không bẫy chữ** | Áp cho câu hỏi và lựa chọn (không áp cho `explanation_*`). Câu hỏi không phủ định ("NOT", "không phải"). Không thắng thua vì một chữ ("million / billion", đổi lén một từ). Hai lựa chọn không khác nhau đúng một chữ. Mỗi lựa chọn sai là một ý sai bé có thể nghĩ thật, hoặc một ý của bài đặt sai chỗ; không vô lý. Lời Na được nói tuyệt đối ("always", "only") khi chính cái tuyệt đối là quan niệm sai, nhưng trong một chủ đề không để chữ tuyệt đối luôn báo trước "Na chưa đúng". Tối đa hai câu "định nghĩa → tên" mỗi lượt (Khởi động + Quiz); ở Quiz chỉ câu Từ mới | q3 lựa chọn "Earth's spin" kéo khí trong tinh vân: không bé nào nghĩ vậy, chỉ là lựa chọn lấp chỗ |
+| K12 | **Gợi ý mở một lối nghĩ quen** | Từ DOK 2: gợi ý trỏ tới một cảnh đời thường, một so sánh của bài, hoặc một bước suy luận; không dùng định nghĩa hay thuật ngữ vừa dạy làm lời dẫn. DOK 1 được trỏ tới ô Học hay hình như TEMPLATE, nhưng không chép câu chính. Luật SK-047 vẫn áp ở mọi câu (không trỏ đáp án, không hỏi câu có / không quyết định đáp án) | q2 "Think about what happens deep inside a star's core." (trỏ vào chỗ bé chưa hình dung được) → trỏ tới thứ quen tự phát sáng vì nóng (dung nham) |
+| K13 | **Giải thích nói vì sao bằng lời trẻ con** | Kiểm bằng dấu hiệu (1.1): `explanation_correct`, `explanation_wrong`, `feedback` có một lý do (because / so · vì / nên) hoặc dùng lại một so sánh của bài; không chép nguyên câu hỏi hay một câu của đoạn đọc hoặc câu chính của ô. Đọc riêng vẫn hiểu (thẻ ôn "Ý sai → Ý đúng") | q2 `explanation_correct` "Stars make their own light by fusion in their hot cores." (nhắc lại định nghĩa đoạn ba) → nói vì sao: sao rất nóng ở bên trong nên tự sáng, giống dung nham, chỉ nóng hơn rất nhiều |
+
+### 6.4 Lượng nội dung
+
+| Mã | Tiêu chí | Đạt khi (cách kiểm) | Ngưỡng | Ví dụ trượt |
+| --- | --- | --- | --- | --- |
+| K14 | **Trần thuật ngữ mới** | Đếm thuật ngữ mới cả bài theo định nghĩa ở đầu mục | Explorer ≤ 2 · Discoverer ≤ 3 · Scientist ≤ 4 | Bài sao: nebula, fusion, hydrogen, core, red giant, white dwarf, supernova, supergiant = 8 |
+| K15 | **Mật độ sự kiện** | Đếm câu mang sự kiện mới trong mỗi đoạn; phần còn lại là câu đỡ (câu đặt tên tính là câu đỡ) | Discoverer: câu chính một sự kiện; ví dụ không thêm thuật ngữ hay sự kiện phải giải thích riêng (một ví dụ Việt Nam đứng cạnh ví dụ nơi khác theo G5 không tính là sự kiện mới); nên ≤ 3 ví dụ mỗi ô. Scientist: mỗi đoạn ≤ 3 câu sự kiện mới và ≥ 1 câu đỡ | Đoạn năm: năm câu, năm sự kiện mới, không câu đỡ nào |
+| K16 | **Số có mốc** | Mỗi đoạn tối đa một con số. Số đo có đơn vị bé khó hình dung (km mỗi giây, độ âm, tấn, triệu, tỉ năm) hoặc số từ nghìn trở lên đi kèm một mốc bé hình dung được, hoặc bỏ. Không hai số lớn ở hai đoạn liền nhau. Con số gây "không ngờ" thì đưa vào `fact` kèm mốc | Mọi lứa | "about four and a half billion years" (đoạn ba) rồi "about ten billion years" (đoạn bốn), không mốc nào |
+
+### 6.5 Chỗ phải sửa ở tài liệu khác (bước 0 giai đoạn 2; Duy gật 07/12; ticket SK-126 TEMPLATE, SK-127 progression, SK-128 `content-cli`, SK-129 trần ký tự)
+
+- **`content/TEMPLATE.md`** (vùng content-editor, SK-126):
+  - mục A "Chữ cho trẻ": thêm dòng trỏ K1–K16 và trần thuật ngữ K14. Hạ mức dưới từ core (Discoverer 3–4 → 2–4, Scientist 4–5 → 3–5) để không phải thêm từ cho đủ số, vì K14 tính cả từ không in đậm (team quyết theo khuyến nghị 07/12, `cho-duy.md` 13e, Duy đổi được).
+  - mục A "Phản hồi sau mỗi lần chọn": `explanation_correct` "một ý giải thích vì sao đúng **hoặc** một điều bé chưa biết" đổi thành "nói vì sao (K13); điều bé chưa biết chỉ thêm khi lý do đã rõ". Bảng theo nhóm tuổi, ô Scientist `feedback` "Được dùng thuật ngữ đã học" đổi thành "lời thường trước, thuật ngữ đã học sau".
+  - mục A "Bài Scientist › Đọc": thêm câu hỏi trục (K5), so sánh (K4), mật độ (K15) và luật ghép câu đầu đoạn (cuối 6.2).
+  - mục A "Kiểm trước khi giao": thêm "tự chấm K1–K16, ghi một dòng `>` dưới `## Ý chính`".
+- **`syllabus-progression.md`** (pm, SK-127):
+  - mục 7 "Trong phần Học": thêm "mỗi ý trừu tượng có một so sánh đời thường đúng khoa học (K4); ý trước, tên sau (K3)".
+  - mục 8 bảng: thêm dòng "Thuật ngữ mới mỗi bài, tối đa" 2 · 3 · 4. Dòng "Số từ mỗi câu" ô Scientist "≤ 12–15" đổi thành "soạn ≤ 12, trần 15". Dòng "Từ mới mỗi bài" theo quyết định hạ mức dưới.
+- **`content/rules.json`**: không đổi (không khoá nào đếm từ core; `max_words_en` Scientist giữ 15 làm trần máy).
+- **Còn mở, quyết ở bước 0 giai đoạn 2** (1.1): (a) K15 thêm câu đỡ làm đoạn dài ra; bản mẫu bài sao vừa trần (VI đoạn dài nhất ~264/270 ký tự). Nếu nhiều bài tràn: designer đo lại mức VI ~280 (SK-129), hoặc dev cho Scientist 6 đoạn (đổi luật `read_paragraph_count` và kiểm app). (b) K14 cần báo cáo "thuật ngữ chưa xuất hiện ở bài trước theo thứ tự học" của `content-cli` (dev, SK-128; "đã học" tính trong cùng nhóm tuổi, pm 07/12).

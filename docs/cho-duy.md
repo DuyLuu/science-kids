@@ -1,6 +1,6 @@
 # Cho Duy · việc cần Duy quyết hoặc tự làm
 
-Cập nhật: 06/12/2026 (lượt 13: mục 1c đã chốt R2, có việc Duy làm) · PM · Hàng đợi team: [autopilot.md](autopilot.md)
+Cập nhật: 07/12/2026 lượt 2 (Duy trả lời mục 13 "Đúng, sửa hàng loạt": 13a gật, 13b–13e team quyết theo khuyến nghị; mục 13 chuyển xuống "Xác nhận không chặn"; SK-125 giai đoạn 2 bắt đầu) · 07/12/2026 (thêm mục 13: SK-125 chờ Duy gật giọng viết; chặn sửa hàng loạt bài) · 06/12/2026 (lượt 13: mục 1c đã chốt R2, có việc Duy làm) · PM · Hàng đợi team: [autopilot.md](autopilot.md)
 
 Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, Apple, production) và việc chỉ người làm được (nghe clip, thử máy thật, chuyên môn). Team không đứng chờ các mục này. Trả lời bằng số mục là đủ, ví dụ "1a, 2 theo khuyến nghị".
 
@@ -115,6 +115,18 @@ Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, App
 - ~~**Cần Duy trả lời:** chủ đề #8 *Đa dạng sự sống* bỏ hai lesson Oak bắt buộc về vi sinh vật? (a) bỏ; (b) giữ một bài; (c) giữ cả hai, #8 thành 8 bài.~~ **Đã trả lời 02/12: Duy "Giữ cả 2" → (c).** #8 thành 8 bài, Scientist 67 bài, cả app 228. Hai bài vi sinh vật viết theo G1–G5 (kiến thức tự nhiên, không bài an toàn/vệ sinh). #8 soạn theo thứ tự bình thường. Ghi ở SK-100.
 - **Xác nhận không chặn:** 16 tên bài đổi theo G1–G5 (bỏ địa danh, tên người, bài dụng cụ/an toàn/lối sống). Bị thay có hai bài Duy từng nhắc ở bản rà 18/11 mục 3.3: "Kính thiên văn" và "Con người bay vào vũ trụ: Phạm Tuân, trạm vũ trụ". Muốn giữ thì nói. Danh sách đủ ở SK-100 mục "Kết quả content-editor".
 - **Xác nhận không chặn:** thứ tự học Scientist đổi thành 1, 2, 3, 4, 7, 8, 5, 6, 9 (Mức đi đều, sinh sản trước phân loại và tiến hoá như Oak).
+
+### 13. SK-125 · Giọng viết cho trẻ, sửa hàng loạt · **ĐÃ TRẢ LỜI 07/12**
+- Câu hỏi (07/12): giọng viết mới ở [docs/audit/sk-125-mau-truoc-sau.md](audit/sk-125-mau-truoc-sau.md) đã đúng ý Duy chưa, trước khi sửa hàng loạt 164 bài Discoverer + Scientist (Explorer soi sau).
+- **Duy trả lời 07/12, nguyên văn: "Đúng, sửa hàng loạt".**
+- **(a) Giọng viết: Duy gật.** Rubric K1–K16 bản 1.1 (`docs/learning-philosophy.md` mục 6) áp cho giai đoạn 2.
+- (b)–(e) Duy không nói riêng từng câu. **Team quyết theo khuyến nghị, Duy đổi được:**
+  - **(b)** Bỏ "phản ứng tổng hợp hạt nhân", "sao lùn trắng" ở bài sao (tả bằng lời thường); bỏ ô "Đá Mặt Trăng" ở bài trăng, bài 7 *Hệ Mặt Trời* tự dạy "hố va chạm". Lý do: giữ thì vượt trần thuật ngữ K14.
+  - **(c)** Giữ so sánh bằng đồ vật (bơm xe đạp, xe hết xăng, đèn pin) trong bài tự nhiên; mỗi so sánh có dòng `[CẦN KIỂM]` cho người chuyên môn (mục 9). Riêng "xe hết xăng" cho sao: Duy thấy không ổn thì team đổi.
+  - **(d)** Thứ tự: Discoverer pilot #1–#6 song song Scientist (bắt đầu từ #2 *Các vì sao*), rồi Discoverer #7–#14, cuối cùng soi Explorer.
+  - **(e)** Hạ mức dưới từ mới (core) mỗi bài: Discoverer 3–4 → **2–4**, Scientist 4–5 → **3–5** (sửa ở `content/TEMPLATE.md` SK-126, `syllabus-progression.md` mục 8 SK-127).
+- Chi phí giai đoạn 2 (ước lượng ở ticket SK-125): khoảng 23 lô, 12 lượt; TTS khoảng 11.500 clip mỗi thứ tiếng (VI khoảng 22 giờ máy); khoảng 1.400 clip VI mới cần người nghe (mục 8); 80–150 hình mới; danh sách `[CẦN KIỂM]` (mục 9) dài thêm. Không tốn tiền ngoài, không đụng production.
+- Đang làm: lượt 07/12 bước 0 (SK-126–SK-129) + lô 1 Scientist #2 *Các vì sao và vũ trụ* (SK-130) + lô 1 Discoverer #1 *Bề mặt Trái Đất* (SK-131). Ticket gốc: [SK-125](backlog/SK-125-kid-friendly-explanations-rubric.md).
 
 ### SK-118: lượt simulator hỏng do thiếu RAM (tester 06/12)
 - Swap dùng ~12-13 GB / 13-14 GB, free 0,8-1,0 GB; CoreSimulator chết giữa lượt test (Mach error -308). Đề nghị Duy khởi động lại máy (hoặc đóng app nặng) rồi tester chạy lại lượt iPhone 16 cho SK-118. Không chặn việc khác.

@@ -1,0 +1,208 @@
+# SK-125 · Giải thích cho trẻ: nguyên tắc "học sinh lớp 5", rubric K1–K16, rà mẫu, bài mẫu trước/sau
+
+Trạng thái: **giai đoạn 1 done 07/12** (Duy "Đúng, sửa hàng loạt"; commit SK-125 GĐ 1, hash ở `docs/autopilot.md`) · **giai đoạn 2 in_progress** (bước 0 SK-126–SK-129, lô 1 SK-130 Scientist #2, SK-131 Discoverer #1) · Ngày: 2026-12-07 · Phụ trách: pm (triết lý, rubric, điều phối), content-editor (rà mẫu, bài mẫu) · Tester: pm nghiệm thu giai đoạn 1 (chỉ tài liệu, không có gì để chạy); tester từ giai đoạn 2
+Nguồn: Duy 07/12 (nguyên văn dưới); [docs/learning-philosophy.md](../learning-philosophy.md) mục 1.3, 3.2, 3.3, 4, 6; `content/TEMPLATE.md` mục A; `syllabus-progression.md` mục 7, 8; bài `content/scientist/cac-vi-sao-va-vu-tru/01-sao-sinh-ra-va-chet-di.md`.
+
+> Duy 07/12, sau khi đọc bài trên máy thật: "cần review lại tất những bài học, đặc biệt là bên discover vs scientist. t thấy những giải thích, cách dẫn dắt đang khó hiểu? phải đặt vô ngữ cảnh là cho trẻ em, phải update vô philosophy là ngữ cảnh là có giải thích những thứ phức tạp cho học sinh lớp 5. cách dẫn truyện, xây dựng quiz, nội dung được đưa ra phải phù hợp."
+
+## Mục tiêu
+Bé Discoverer và Scientist tự đọc là hiểu lời giải thích trong bài. Để vậy, team cần một nguyên tắc và một bộ tiêu chí kiểm được, Duy xem và gật giọng viết mới trên hai bài mẫu, rồi team mới sửa hàng loạt 164 bài (Explorer soi sau).
+
+## Chẩn đoán ban đầu (phiên chính 07/12, bài sao Scientist #2 bài 1)
+Bài đúng khoa học nhưng viết kiểu bách khoa:
+- câu nào cũng là một sự kiện nối nhau;
+- một bài dồn 5–6 thuật ngữ;
+- ý chính nêu tên thay vì nêu ý ("Ngôi sao toả sáng nhờ phản ứng tổng hợp hạt nhân…");
+- gần như không so sánh với thứ trẻ biết, không câu hỏi dẫn hay mạch kể;
+- lời giải thích quiz nhắc lại định nghĩa.
+
+## Phạm vi giai đoạn 1 (ticket này)
+- **pm**: thêm nguyên tắc 8 vào `docs/learning-philosophy.md` mục 1.3; sửa "Bé là ai" 3.2, 3.3; đưa nguyên tắc 8 vào thứ tự ưu tiên mục 4; viết rubric K1–K16 (mục 6), sửa thành bản 1.1 theo kết quả rà; ghi chỗ cần sửa ở `content/TEMPLATE.md`, `syllabus-progression.md` (mục 6.5); `prd.md` mục 3, 4 thêm một dòng; ước lượng giai đoạn 2; `autopilot.md`, `cho-duy.md`.
+- **content-editor (a)**: rà mẫu 6 bài Discoverer + 6 bài Scientist theo rubric, trải nhiều chủ đề, ưu tiên bài trừu tượng; kết quả thành bảng ở `docs/audit/`.
+- **content-editor (b)**: viết lại 2 bài mẫu (Scientist bài sao, Discoverer bài trăng) dạng trước/sau ở `docs/audit/sk-125-mau-truoc-sau.md`: lời đọc EN + VI, ý chính, 2–3 câu quiz kèm gợi ý và giải thích.
+
+## Ngoài phạm vi giai đoạn 1
+- Sửa bất kỳ file nào trong `content/` (kể cả `TEMPLATE.md`, `_topic.md`) và `syllabus-progression.md`: làm ở bước 0 giai đoạn 2, sau khi Duy gật.
+- `content-cli build`, `tts`, ảnh mới, `apps/`.
+- Explorer (soi ở cuối giai đoạn 2).
+- Mở ticket giai đoạn 2 (mở sau khi Duy gật; dùng mã kế tiếp, đề xuất SK-126 bước 0, rồi một ticket mỗi lô).
+
+## Tiêu chí nghiệm thu giai đoạn 1
+- [x] `docs/learning-philosophy.md` mục 1.3 có nguyên tắc 8 ghi "Duy 07/12"; 3.2, 3.3 "Bé là ai" sửa, có ghi bản cũ; mục 4 có nguyên tắc 8 trong thứ tự ưu tiên; mục 6 có K1–K16, mỗi tiêu chí có cách kiểm, ngưỡng theo lứa và ví dụ trượt trích từ bài thật. Kiểm: mở file, tìm "K16", "Duy 07/12".
+- [x] Rubric có luật phân loại (giữ / sửa tại chỗ / viết lại chữ / dựng lại) và chỗ cần sửa ở `TEMPLATE.md`, `syllabus-progression.md` (mục 6.5). Kiểm: mục 6, 6.5.
+- [x] `docs/audit/sk-125-ra-mau-discoverer.md`, `docs/audit/sk-125-ra-mau-scientist.md` mỗi file 6 bài, ≥ 4 chủ đề khác nhau; mỗi dòng trượt có mã K, trích nguyên văn, `file:dòng`; có bảng tổng theo tiêu chí. Kiểm: Discoverer 6 bài / 6 chủ đề, Scientist 6 bài / 6 chủ đề; bảng tổng ở cả hai file.
+- [x] `docs/audit/sk-125-mau-truoc-sau.md` có 2 bài, mỗi bài: chấm K trước và sau, lời đọc trước | sau EN + VI, ý chính trước | sau, 2–3 câu quiz trước | sau (câu hỏi, lựa chọn, gợi ý, `feedback`, giải thích), số liệu trước → sau, bảng ghép ý chính, việc kéo theo, `[CẦN KIỂM]`. Kiểm: mở file; bài sao 3 câu quiz (q2, q4, q6), bài trăng có mục tương ứng.
+- [x] Bản mẫu sau giữ luật: không "fire", "lửa", "cháy", "burn" cho sao (pm grep file mẫu: chỉ còn một chỗ ở dòng `[CẦN KIỂM]` số 5, giải thích vì sao tránh); đoạn đọc Scientist 5 đoạn, 236 từ EN, đoạn dài nhất 266 ký tự EN / 264 VI (trần 290 / 270; số đếm tay của content-editor, máy chưa đếm); K14 bài sao 3, bài trăng 2.
+- [x] Không file nào trong `content/` bị sửa trong lượt này. Ba content-editor báo không sửa; `git status` đầu phiên 07/12 lượt 2 không có dòng nào dưới `content/`; tester kiểm lại `git status --porcelain content/` ngay trước commit GĐ 1 (kết quả ở Thảo luận).
+- [x] `cho-duy.md` có mục chờ Duy gật giọng viết (mục 13), `autopilot.md` có dòng SK-125.
+- [x] Ticket có ước lượng giai đoạn 2: chia lô, phần kéo theo TTS và ảnh, phần ảnh hưởng `validate --key-points` và test app.
+- [x] Duy trả lời `cho-duy.md` mục 13 (gật giọng viết, hoặc chỉ chỗ sửa). Khi gật: pm đánh dấu done giai đoạn 1, mở ticket giai đoạn 2. **Duy 07/12, nguyên văn: "Đúng, sửa hàng loạt".** 13a gật; 13b–13e team quyết theo khuyến nghị, Duy đổi được (`cho-duy.md` mục 13, nay ở "Xác nhận không chặn"). Ticket giai đoạn 2 đã mở: SK-126–SK-131.
+
+## Kết quả giai đoạn 1 (07/12)
+
+### Rà mẫu theo rubric 1.0 (12 bài)
+Chi tiết: [docs/audit/sk-125-ra-mau-discoverer.md](../audit/sk-125-ra-mau-discoverer.md), [docs/audit/sk-125-ra-mau-scientist.md](../audit/sk-125-ra-mau-scientist.md).
+
+| | Discoverer (6 bài, 3 pilot) | Scientist (6 bài) |
+| --- | --- | --- |
+| Bài | *Đá và đất* 14 (lõi Trái Đất), *Não bộ* 02 (dây thần kinh), *Thời tiết* 03 (mùa mưa bão), *Cây sống thế nào?* 03 (lá làm thức ăn), *Nước đổi dạng* 05 (bay hơi), *Âm thanh* 05 (âm cao, thấp) | #1 03 (trọng lực giữ hành tinh), #3 07 (chu trình đá), #4 06 (dòng hải lưu), #8 05 (vi sinh vật), #6 06 (thích nghi), #9 02 (khí nhà kính) |
+| Lượt trượt | 51 / 96, trung bình 8,5 tiêu chí mỗi bài (6–12) | 72 / 96, trung bình 12 (10–14) |
+| Trượt cả 6 bài | K12 gợi ý, K13 giải thích, K15 mật độ | K2 một ý, K3 tên trước ý, K6 câu, K11 bẫy, K12, K13, K15 (17/30 đoạn) |
+| Trượt 4–5 bài | K4 so sánh 5, K11 5, K2 4, K5 câu hỏi dẫn 4, K10 hỏi điều chưa dạy 4 | K4 5, K16 số 5, K1 mở bằng định nghĩa 4, K5 4, K9 4 |
+| Thuật ngữ mới (K14) | trung bình 3,0; vượt trần 1 bài (*Mùa mưa bão*: 6) | trung bình 3,2 chắc (4,8 kể cả chưa chắc); vượt trần 1 bài chắc (*Thích nghi*: 5), 4 bài chưa chấm được vì chưa tra được "đã học" |
+| So sánh đời thường | thiếu ở 5/6 bài | 0–2 mỗi bài; *Chu trình đá* không có chữ "like" nào |
+
+Phát hiện chính:
+1. **Cả hai nhóm cùng bệnh, Scientist nặng hơn.** Bệnh chung không nằm ở số thuật ngữ (trừ bài sao 8, *Mùa mưa bão* 6, *Thích nghi* 5) mà ở **mật độ** (đoạn nào cũng 4–5 sự kiện, không câu đỡ: K15 12/12 bài), **tên trước ý** (Scientist K3 6/6, ví dụ `khi-hau-tren-trai-dat/06:130` "**Cold currents** flow from the poles towards the equator."), **thiếu so sánh** (K4 10/12) và **thiếu câu hỏi dẫn** (K5 8/12).
+2. **Quiz yếu đồng loạt ở cả 12 bài** (K12, K13 trượt 12/12): gợi ý chép câu chính hoặc lộ đáp án (`trai-dat-chuyen-dong/07:604` "Think about igneous rock that melts again, or gets worn away."; `am-thanh-quanh-ta/05:548` "Is high the same as loud?" là câu có/không quyết định đáp án); giải thích chép lại câu chính (`nuoc-doi-dang/05:384` "The water turns into water vapour in the air."); lời Na dùng "always" báo trước đáp án (`trai-dat-dang-nong-len/02:556`). K10 trượt 7/12: quiz hỏi điều Học chưa nói (*Mùa mưa bão* q3 đáp án "big waves").
+3. **Có chỗ tốt để giữ:** "tấm chăn" (`trai-dat-dang-nong-len/02:145`), câu hỏi dẫn "So why does it not fly away into space?" (`he-mat-troi-va-trong-luc/03:105`), "but where did the water go?" (`nuoc-doi-dang/05:146`), "high or low is called pitch" (đặt tên sau ý, `am-thanh-quanh-ta/05:141`), gợi ý "Think of the egg white in the egg model." (`da-va-dat/14:58`).
+4. **Phân loại** theo luật 1.1 (pm áp lại 07/12): Discoverer 1 dựng lại (*Mùa mưa bão*), 5 viết lại chữ; Scientist 3 dựng lại (*Chu trình đá*, *Dòng hải lưu*, *Thích nghi*), 3 viết lại chữ. Không bài nào "giữ" hay chỉ "sửa tại chỗ" (content-editor xếp *Lá làm thức ăn* là sửa tại chỗ).
+
+### Bài mẫu trước/sau
+[docs/audit/sk-125-mau-truoc-sau.md](../audit/sk-125-mau-truoc-sau.md) (nháp AI, content-editor 07/12; số đếm tay, chưa `validate`).
+
+| | Bài sao (Scientist #2 bài 1) | Bài trăng (Discoverer #7 bài 4) |
+| --- | --- | --- |
+| K trượt trước → sau | 16 → 0 (K4, K15 đạt có điều kiện) | 11 → 0 (K10 đạt khi sửa thêm q2, q4) |
+| Thuật ngữ mới | 8 → 3 (nebula, red giant, supernova) | 4 → 2 (new Moon, phase) |
+| So sánh đời thường | 0 → 4 (bơm xe đạp, dung nham, xe hết xăng, xe tải) + 1 ở q6 (cây) | 1 → 3 (đèn pin và quả bóng, người chạy quanh sân, đi vòng quanh quả bóng dưới đèn) |
+| Câu hỏi trục / câu hỏi dẫn | không → "Do stars last forever? · Sao có sống mãi không?" + 1 câu hỏi dẫn | 1 → "Vì sao trăng đổi hình?" + bản VI cũng là câu hỏi |
+| Đoạn | 211 → 236 từ EN; đoạn dài nhất EN 262 → 266, VI 245 → 264 ký tự | ô Học ~189 → ~150 từ; bỏ ô "Đá Mặt Trăng" |
+| Con số "tỉ năm" | 3 → 0 | không có |
+| Ảnh | giữ 5 ảnh đoạn + 3 hình Dừng lại nghĩ; cần 3 hình giấy cắt mới (q3 ×2, q4 ×1) | không cần ảnh mới |
+
+Cái giá (ghi ở đầu file mẫu cho Duy): bỏ "phản ứng tổng hợp hạt nhân", "sao lùn trắng", ô "Đá Mặt Trăng" và các con số "tỉ năm"; chữ đoạn đọc tăng nhẹ, ký tự VI sát trần.
+
+## Giai đoạn 2 (mở 07/12 sau khi Duy gật; ước lượng gốc giữ dưới đây)
+
+Ticket đã mở (07/12):
+| Ticket | Việc | Agent |
+| --- | --- | --- |
+| [SK-126](SK-126-template-kid-friendly-rubric.md) | Bước 0: `content/TEMPLATE.md` theo 6.5 + hạ mức dưới core (13e) | content-editor |
+| [SK-127](SK-127-progression-rubric-language.md) | Bước 0: `syllabus-progression.md` mục 7, 8 (K3, K4, K14, K6, 13e) | pm |
+| [SK-128](SK-128-content-cli-terms-report-rubric-warnings.md) | Bước 0: báo cáo thuật ngữ theo thứ tự học (K14) + cảnh báo `validate` (câu dài, trần thuật ngữ, câu đầu đoạn, câu hỏi trục) | dev |
+| [SK-129](SK-129-scientist-read-vi-char-ceiling.md) | Bước 0: đo lại trần ký tự VI đoạn đọc Scientist (~280) | designer |
+| [SK-130](SK-130-rewrite-scientist-2-stars.md) | Lô 1 Scientist: #2 *Các vì sao và vũ trụ*, 8 bài, bắt đầu từ bài sao theo bản mẫu | content-editor, designer, dev, ios-dev, tester |
+| [SK-131](SK-131-rewrite-discoverer-1-earth-surface.md) | Lô 1 Discoverer: #1 *Bề mặt Trái Đất*, 5 bài | content-editor, designer, dev, ios-dev, tester |
+| [SK-132](SK-132-red-tests-after-sk124.md) | Nợ: 3 test đỏ nghi từ SK-124 (`PlayPackTests` 2, `WordFitLayoutTests` 1) + `LessonCoversTests` từ SK-120 | tester xác nhận → ios-dev |
+
+Lô Discoverer chia lại (pm 07/12): lô đầu của bảng dưới (#1 + #2 + #3) tách thành lô D1 = #1 (SK-131), lô D2 = #2 + #3. Lý do: lượt đầu kiểm cả quy trình (bước 0, pipeline, test) nên giữ lô nhỏ; chủ đề #1 nằm trong bundle đóng sẵn (SK-123) nên sửa sớm.
+
+### Bước 0 (một lượt, trước mọi lô)
+- content-editor: sửa `content/TEMPLATE.md` theo `learning-philosophy.md` mục 6.5.
+- pm: sửa `syllabus-progression.md` mục 7, 8 theo 6.5; chốt hai việc còn mở của 6.5.
+- dev: thêm báo cáo `content-cli` liệt kê, theo thứ tự học, các từ EN ngoài Starters/Movers chưa xuất hiện ở bài trước. K14 cần báo cáo này; thiếu nó, đợt rà mẫu phải ghi "chưa chắc" ở 4/6 bài Scientist. Tuỳ chọn: cảnh báo khi thiếu dòng `> Câu hỏi trục:`.
+- designer: đo lại mức ký tự VI ~280 cho đoạn đọc Scientist (K15 thêm câu đỡ làm đoạn dài ra).
+
+### Chia lô
+| Thứ tự | Lô | Bài | Lý do |
+| --- | --- | --- | --- |
+| 1 | Discoverer pilot #1–#6, 3 lô: (#1 + #2 + #3), (#4 + #5), (#6 *Đá và đất*, 14 bài) | 37 | Mốc nội dung pilot 16/1/2027; pilot là thứ phát trước |
+| 1 song song | Scientist #2 *Các vì sao* (có bài mẫu), rồi theo thứ tự học 1, 3, 4, 7, 8, 5, 6, 9; một chủ đề mỗi lô | 67 (9 lô) | Duy nêu Scientist nặng nhất; bài mẫu ở #2 nên lô đầu kiểm luôn giọng viết |
+| 2 | Discoverer #7–#14, một chủ đề mỗi lô, #7 trước (có bài mẫu trăng) | 60 (8 lô) | |
+| 3 | Explorer: soi theo rubric với ngưỡng Explorer, 2–3 lô, phần lớn sửa tại chỗ (gợi ý, giải thích) | 64 | Duy chưa nêu Explorer; luật Explorer đã chặt hơn (≤ 8 từ, nghe và nhìn) |
+
+Khoảng 23 lô. Chạy một lô Discoverer song song một lô Scientist mỗi lượt thì khoảng 12 lượt. Nút thắt là TTS VI (dưới đây) và luật "không chạy `tts`/`build` khi ios-dev đang build".
+
+Khối lượng theo đợt rà (12 bài trừu tượng + 2 mẫu, nên số dưới đây là **trần trên**; chủ đề cụ thể như con vật, khủng long có thể nhẹ hơn):
+- Scientist: khoảng 55% dựng lại, 45% viết lại chữ.
+- Discoverer: khoảng 30% dựng lại, 70% viết lại chữ.
+- Bài nào cũng phải viết lại gợi ý và giải thích Quiz (K12, K13 trượt 14/14).
+
+Nhịp một lô:
+1. content-editor tự chấm K1–K16 từng bài, ghi dòng `>` dưới `## Ý chính`.
+2. pm chạy `validate` và `validate --key-points` (0 lỗi, 0 `key_point_picture`), cộng báo cáo thuật ngữ.
+3. designer làm ảnh mới, nếu lô cần.
+4. dev chạy `ids`, `tts` EN + VI, `build`, `check-pack`.
+5. ios-dev sửa bảng test ghép ý chính.
+6. tester chấm lại 2 bài mỗi lô theo rubric, rồi chơi trọn 1 bài trên iPhone 16 (tắt tiếng SK-113).
+7. Đạt thì commit một lần.
+
+### TTS (kéo theo ở mọi lô)
+- Gói hiện có khoảng 103 clip mỗi bài mỗi thứ tiếng (gói `7880853e65ce`: VI 23.871, EN 23.459 cho 231 bài).
+- Phần phải sinh lại (chuỗi không đổi được cache dùng lại):
+  - dựng lại: khoảng 75% số clip;
+  - viết lại chữ: khoảng 60%;
+  - sửa tại chỗ: khoảng 35% (chỉ gợi ý, giải thích).
+- Ước tính số clip mỗi thứ tiếng: Scientist khoảng 4.600, Discoverer khoảng 5.300, Explorer khoảng 1.600. Tổng khoảng **11.500 clip EN + 11.500 clip VI**.
+- Thời gian theo đo SK-028 (VI khoảng 7 giây mỗi clip kể cả tự kiểm ASR; EN khoảng 0,7 giây):
+  - **VI khoảng 22 giờ máy**, EN khoảng 2–3 giờ;
+  - mỗi lô Scientist khoảng 1–1,5 giờ VI.
+- Cờ ASR khoảng 12% clip VI (SK-110: 113 / 896), tức khoảng **1.400 clip VI mới cần người nghe**, cộng vào `cho-duy.md` mục 8.
+- Opus + cắt lặng (SK-119) chạy kèm, không tốn thêm đáng kể.
+
+### Ảnh (kéo theo ở một phần lô)
+- Luật đề xuất: **chữ đổi, ảnh giữ.** So sánh nói bằng lời; ảnh đoạn và ô vẫn là hiện tượng thật. Bài trăng không cần ảnh mới nào.
+- Cần ảnh mới khi:
+  - lựa chọn Quiz bị thay vì K10, K11 (bài sao: 3 hình giấy cắt);
+  - bỏ hoặc thêm thẻ `order_sequence`;
+  - một ô hay đoạn đổi hẳn chủ thể.
+- Ảnh và thẻ từ của thuật ngữ bị bỏ thì gỡ khỏi bài (`fusion`, `white_dwarf`, `crater`…).
+- Ước tính: Scientist 1–2 hình mỗi bài dựng lại (phần lớn giấy cắt, designer), Discoverer khoảng 0,5. Tổng khoảng **80–150 hình mới**.
+- Luật "một ảnh hiện một lần trong lượt" phải kiểm lại khi đổi lựa chọn.
+- `alt` phần lớn giữ.
+
+### `validate --key-points`, test app, chỗ khác bị ảnh hưởng
+- **Ghép ý chính** (cảnh báo `key_point_picture`):
+  - Scientist ghép ý chính với **câu đầu mỗi đoạn** (`leadSentence`, `tools/content-cli/src/validate/age-rules.ts:1318`);
+  - Discoverer ghép với nhãn + câu chính của ô.
+  - Mọi lô đổi ý chính và câu mở đoạn, nên phải chạy lại, rồi dán bảng ghép mới vào `_topic.md` và dòng `>` mỗi bài.
+  - K1, K5 (mở đoạn bằng thứ quen hay câu hỏi) va với luật ghép. Cách xử đã thử ở bản mẫu: câu đầu đoạn là câu khẳng định quen chứa ≥ 2 từ của ý chính; ý chính soạn sau. Đã ghi vào rubric cuối 6.2.
+  - Phương án khác (ghép cả đoạn thay câu đầu) phải sửa `LessonRecap.swift`, `key-points.ts`, vector chung và bảng test của 231 bài. Không đề xuất.
+- **Test iOS**:
+  - `apps/ios/Packages/SKKit/Tests/LessonPlayerTests/QuizWaveOneTests.swift › KeyPointPicturesTests` giữ bảng ghép ý chính theo bài, đọc từ gói. Mỗi lô ios-dev cập nhật các dòng của bài đổi.
+  - Cùng file có test kiểm từ cụ thể ở `ho-hap/01`, `ho-hap/03` và vài bài Explorer: lô #3 *Hô hấp* phải sửa.
+  - Tester grep chuỗi nội dung trong UI test trước mỗi lô.
+- **`_topic.md`**: `correction` của misconception đổi theo (bản mẫu: `stars_never_change`, `moon_phases_earth_shadow`); bảng Lộ trình nếu đổi Chơi hay câu 5.
+- **Bài sau trong chủ đề**: bỏ thuật ngữ ở bài trước thì bài sau phải tự dạy. Ví dụ: bỏ ô "Đá Mặt Trăng" thì bài 7 *Hệ Mặt Trời* phải dạy `crater`. Khởi động trỏ `recall_from` tới ý đã bỏ thì phải đổi (bản mẫu: w2 bài trăng).
+- **`[CẦN KIỂM]`**: mỗi so sánh mới thêm một dòng; danh sách chuyên môn ở `cho-duy.md` mục 9 sẽ dài thêm (bản mẫu: 10 + 7 dòng).
+- **Gói tải theo chủ đề** (SK-123/124): mỗi chủ đề đổi thì ra `version` mới. Chưa phát hành R2, nên chưa ảnh hưởng người dùng.
+
+### Tiêu chí nghiệm thu dự kiến mỗi lô (chép vào ticket lô)
+- Mọi bài của lô có dòng `>` tự chấm K1–K16 và dòng `> Câu hỏi trục:`; tester chấm lại 2 bài, không trượt tiêu chí nặng.
+- K14 theo báo cáo thuật ngữ của `content-cli`: không bài nào vượt trần.
+- `validate` 0 lỗi; `validate --key-points` 0 `key_point_picture`; không chữ "fire", "lửa", "cháy" cho sao (chủ đề vũ trụ).
+- `tts` EN + VI, `build`, `check-pack` exit 0; clip VI có cờ ASR ghi vào `cho-duy.md` mục 8.
+- `KeyPointPicturesTests` và bộ UI liên quan xanh; iPhone 16 chơi trọn 1 bài của lô.
+
+## Phụ thuộc
+- ~~Giai đoạn 2 chờ Duy gật (`cho-duy.md` mục 13).~~ Duy gật 07/12.
+- Bước 0 trước pipeline của mọi lô: báo cáo thuật ngữ của dev (SK-128) để kiểm K14; `TEMPLATE.md` sửa (SK-126). Lô 1 (SK-130, SK-131) được soạn song song bước 0 vì content-editor soạn theo rubric mục 6 trực tiếp; K14 của lô 1 kiểm lại bằng báo cáo SK-128 trước khi build.
+- Không chặn và không bị chặn bởi SK-121 (R2) hay SK-088 (Premium).
+
+## Quyết định đã ghi
+- (pm 07/12) **Nguyên tắc 8 viết thành "lớp 5 là trần của cả app"**: Scientist viết cho lớp 5 tự đọc hiểu, Discoverer và Explorer thấp hơn. Lý do: Duy nói "giải thích những thứ phức tạp cho học sinh lớp 5"; Discoverer (lớp 2–4) không thể cao hơn mức đó.
+- (pm 07/12) **"Bé là ai" Scientist bỏ "tư duy trừu tượng bắt đầu"**, thay bằng "tư duy phần lớn vẫn cụ thể (thao tác cụ thể tới khoảng 11 tuổi), ý trừu tượng phải neo vào thứ quen". Lý do: đây đúng là giả định làm bài viết kiểu bách khoa. `prd.md` mục 3 sửa theo.
+- (pm 07/12) **Nguyên tắc 8 đứng thứ hai trong thứ tự ưu tiên**, sau nguyên tắc 2, trên nguyên tắc 6. Đánh dấu (đ), Duy xem cùng mục 4.
+- (pm 07/12) **Rubric bản 1.1**, nhận góp ý của hai content-editor rà mẫu và content-editor viết mẫu:
+  - phân loại bốn bậc theo tiêu chí nặng (K1, K3, K4, K5, K8, K10, K14) thay luật "từ ba tiêu chí là viết lại". Bản 1.0 đẩy 14/14 bài vào "viết lại", không dùng được để chia việc;
+  - luật đếm K14: cùng gốc tính một; từ thường như fuel, squeeze không tính; lựa chọn sai vẫn tính; tên riêng chỉ tính khi bị hỏi;
+  - K4 có lối thoát khi không có so sánh an toàn (hạt nhân ghép lại): tả kết quả, ghi `>`;
+  - K5 có dòng đánh dấu `> Câu hỏi trục:` và chấp nhận mạch kể ở cả hai lứa;
+  - K8 kiểm bằng đếm (≤ 1 thuật ngữ mỗi ý, đứng sau phần tả), phép "che thuật ngữ" thành phép thử phụ;
+  - K9 Scientist "soạn ≤ 12, trần 15" cho khớp TEMPLATE;
+  - K11 chỉ áp câu hỏi và lựa chọn; lời Na được tuyệt đối khi đó là quan niệm sai, nhưng không để chữ tuyệt đối luôn báo trước đáp án; tối đa hai câu "định nghĩa → tên" mỗi lượt (câu Từ mới DOK 1 có ở mọi bài);
+  - K12 từ DOK 2; DOK 1 được trỏ ô Học;
+  - K13 kiểm bằng dấu hiệu (có vì/nên hoặc so sánh, không chép nguyên câu);
+  - K15 tính câu đặt tên là câu đỡ, Discoverer nên ≤ 3 ví dụ mỗi ô; ví dụ Việt Nam đứng cạnh theo G5 không tính sự kiện mới;
+  - K16 tính cả số đo có đơn vị khó hình dung (km mỗi giây, độ âm), số "không ngờ" đưa vào `fact` kèm mốc.
+- (pm 07/12) **Không nhận** đề xuất gộp K2 vào K15 ở Discoverer. Lý do: K2 đo "một ý", K15 đo "bao nhiêu sự kiện"; một ô có thể một ý mà vẫn dồn bốn ví dụ. Đã nới bằng dòng "ví dụ Việt Nam theo G5 không tính".
+- (pm 07/12) **Không nhận** "K12 chỉ áp từ DOK 2" trọn vẹn: DOK 1 được trỏ ô Học (như TEMPLATE) nhưng vẫn không chép câu chính.
+- (pm 07/12) **Ô "Cùng người lớn" ở *Mùa mưa bão* không trái G3.** content-editor rà Discoverer nêu ô này trái G3. TEMPLATE G3 cho phép câu an toàn nằm trong một ô "Cùng người lớn" của bài tự nhiên. Không sửa vì lý do G3; rubric vẫn soi chữ trong ô.
+- (pm 07/12) **Dùng đồ vật làm so sánh trong bài tự nhiên được phép** (xe đạp, đèn pin, xe tải). Lý do: G2, G3 nói về tên bài, Mục tiêu, ý chính và bài về dụng cụ; so sánh trong đoạn không làm bài thành bài về đồ vật. Riêng so sánh "nhiên liệu xe" với sao còn `[CẦN KIỂM]` (rủi ro bé suy ra "sao cháy như xăng"); nêu với Duy ở mục 13.
+- (pm 07/12) **Bài mẫu Discoverer là bài trăng** (`he-mat-troi/04`), không phải bài pilot. Lý do: trăng tròn, trăng khuyết là ý trừu tượng kinh điển, cùng mảng vũ trụ với bài sao nên Duy thấy khác biệt hai lứa trên một mảng. Ba bài pilot nằm trong đợt rà.
+- (content-editor 07/12, bài mẫu) Bài sao: bỏ `fusion`, `white_dwarf` khỏi từ vựng, thêm `fuel` (tier extra, từ thường); q3 bỏ lựa chọn `q3_fusion`, `q3_spin`, đề xuất gió và nam châm; q4 xếp "đám mây, sao lớn, vụ nổ, sao mới". Bài trăng: bỏ ô `explore_moon_rock`, core `new_moon`, `phase`. pm nhận làm hướng mẫu; áp vào file thật ở lô tương ứng.
+- (Duy 07/12) **"Đúng, sửa hàng loạt"** trả lời `cho-duy.md` mục 13. Cách ghi (phiên chính 07/12): 13a Duy gật giọng viết; 13b–13e Duy không nói riêng, **team quyết theo khuyến nghị, Duy đổi được** (bỏ "phản ứng tổng hợp hạt nhân", "sao lùn trắng", ô "Đá Mặt Trăng"; giữ so sánh đồ vật có `[CẦN KIỂM]`; thứ tự pilot Discoverer song song Scientist; hạ mức dưới core Discoverer 2–4, Scientist 3–5). Giai đoạn 1 done.
+- (pm 07/12) **Quy ước `version` khi sửa hàng loạt** (theo SK-047): giữ mọi `id:` của bài, khối, câu, lựa chọn còn dùng. Câu Khởi động/Quiz đổi đáp án, đổi lựa chọn hay hỏi điều khác thì tăng `version` câu đó (1 → 2…). Chỉ đổi chữ cùng nghĩa (diễn đạt câu hỏi, gợi ý, giải thích, `feedback`) thì giữ `version`. Khối mới (lựa chọn, thẻ, ô) để `id:` trống cho `content-cli ids` điền. `version` chủ đề trong gói do `build` tính từ hash, không sửa tay.
+- (pm 07/12) **"Đã học" của K14 tính trong cùng nhóm tuổi theo thứ tự học** (Scientist 1, 2, 3, 4, 7, 8, 5, 6, 9; Discoverer và Explorer theo `order` chủ đề, rồi thứ tự bài), không tính bài của nhóm dưới. Lý do: bé có thể vào thẳng Scientist không qua Discoverer; danh sách Starters/Movers đã phủ từ thường. Dev có thể thêm cờ tính cả nhóm dưới để tham khảo (SK-128).
+
+## Câu hỏi còn mở
+- ~~(→ Duy, `cho-duy.md` mục 13) Gật giọng viết của bản mẫu? Thứ tự lô? Hạ mức dưới từ core? Bỏ "sao lùn trắng", "phản ứng tổng hợp hạt nhân", ô "Đá Mặt Trăng"?~~ **Đã trả lời 07/12:** Duy "Đúng, sửa hàng loạt". 13a gật; 13b–13e team quyết theo khuyến nghị, Duy đổi được.
+- (→ designer, SK-129) Mức ký tự VI 280 cho đoạn đọc Scientist có tràn trên iPhone 16 bật VI không? Bản mẫu bài sao VI đoạn 3, 5 khoảng 264/270.
+- (→ dev, SK-128) Báo cáo thuật ngữ theo thứ tự học: dựa trên danh sách từ Starters/Movers sẵn có của `age_words_*` hay cần danh sách mới?
+- (→ content-editor, lô *Âm thanh*) "cao độ" hay "độ cao của âm" cho `pitch` `[CẦN KIỂM]`.
+- (pm, sau bản mẫu) Nếu Duy vẫn thấy Scientist khó sau giọng viết mới, xem lại mặc định "VI chạm để xem" của Scientist (progression mục 8). Đây là quyết định thiết kế, chưa đề xuất đổi.
+
+## Thảo luận
+- (pm 07/12) Góp ý rubric của ba content-editor: xem mục 6 file rà Discoverer, mục 5 file rà Scientist, mục "Góp ý rubric → pm" của file mẫu. pm đã trả lời bằng bản 1.1 (Quyết định đã ghi). Còn mở: K15 và trần ký tự (designer), báo cáo K14 (dev).
+- (tester 07/12) git status --porcelain content/ trước commit GĐ 1: rỗng.
