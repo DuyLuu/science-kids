@@ -64,10 +64,18 @@ Cách áp khi soạn (rút từ SK-063 và SK-075):
 - Số từ mỗi câu EN: Explorer ≤ 6–8, Discoverer ≤ 10, Scientist ≤ 12–15. Tính cả gợi ý, giải thích, lời nhắn.
 - Số từ EN trên một màn: Explorer ≤ 15, Discoverer ≤ 30, Scientist ≤ 40–50.
 - Mỗi câu một ý. Ngoài từ mới của bài, chỉ dùng từ trong danh sách Cambridge Starters/Movers hoặc từ đã học.
-- Từ mới (`tier: core`) mỗi bài: Explorer 2–3, Discoverer 3–4, Scientist 4–5. Từ đọc thêm để `tier: extra`. Tổng 4–8 từ.
+- Từ mới (`tier: core`) mỗi bài: Explorer 2–3, Discoverer 2–4, Scientist 3–5. Từ đọc thêm để `tier: extra`. Tổng 4–8 từ. Mức dưới của Discoverer và Scientist hạ để không phải thêm từ cho đủ số, vì K14 tính cả từ không in đậm (SK-125/SK-126, 07/12; trước đây 3–4 và 4–5).
+- **Rubric K1–K16 (SK-125/SK-126, 07/12).** Mọi chữ bé đọc hay nghe viết "cho học sinh lớp 5": quen trước, mới sau; ý trước, tên sau; mỗi ý trừu tượng có một so sánh đời thường. Bộ tiêu chí đầy đủ, cách chấm, ví dụ trượt: `docs/learning-philosophy.md` mục 6 (K1–K16). Trần thuật ngữ mới cả bài (K14; luật đếm ở "Từ dùng trong mục này", mục 6, gồm từ không in đậm, chữ Chơi, Khởi động, Quiz, lựa chọn sai): **Explorer ≤ 2 · Discoverer ≤ 3 · Scientist ≤ 4**. Rubric áp cho Discoverer và Scientist; Explorer soi sau, ngưỡng riêng. Luật cũ (G1–G5, luật hình, SK-044, SK-047, `_topic.md`) giữ nguyên, rubric không thay.
 - Tiếng Việt là phụ đề và cũng được máy đọc thành tiếng: xưng "em", câu ngắn, số viết bằng chữ, không viết tắt, không ký hiệu (&, /, %, ·). Dấu "—" hạn chế; nếu giữ thì thêm dòng `>` nhắc nghe thử.
 - Ví dụ ưu tiên ví dụ chung của thế giới (G5, đoạn ngay trên): con vật, cây, cảnh có ở nhiều nơi. Ví dụ quen với trẻ Việt Nam (rau muống, ếch đồng, mùa mưa) được dùng bên trong ô Học và quiz để bé thấy gần, nhưng đứng cạnh ví dụ ở nơi khác, không là ví dụ duy nhất của một ý, và không lên tên bài, Mục tiêu, ý chính.
 - Không chép câu chữ, hình hay ví dụ của Oak; không nhắc tên Oak trong chữ cho trẻ (`oak_unit_ref` là trường nội bộ).
+
+**Lời đọc ở `## Học` (Discoverer) và `## Đọc` (Scientist) theo rubric K1–K16** *(SK-125/SK-126, 07/12; chi tiết `docs/learning-philosophy.md` mục 6)*
+- **Câu hỏi trục (K5).** Dòng `> Câu hỏi trục: <EN> · <VI>` ngay dưới `## Học` / `## Đọc`; bài trả lời câu đó ở ô hay đoạn cuối. Ví dụ: `> Câu hỏi trục: Why do stars shine? · Vì sao các ngôi sao toả sáng?` (dòng `>` khác của mục là ghi chú soạn, không tính). Trong bài có thêm câu hỏi bé tự hỏi được đặt trước câu trả lời, hoặc một mạch kể; Scientist nối đoạn bằng từ nối (So, But, Then, First · Vì thế, Nhưng, Rồi, Trước hết), ít nhất hai chỗ.
+- **Quen trước, mới sau (K1); ý trước, tên sau (K3).** Câu đầu mỗi đoạn (Scientist) hay câu chính các ô sau ô đầu (Discoverer) mở bằng điều bé đã thấy, đã làm hay đã học, không chứa thuật ngữ mới, không là định nghĩa. Thuật ngữ in đậm chỉ đứng sau câu tả ý bằng lời thường.
+- **So sánh đời thường (K4).** Mỗi ý bé không thấy, không chạm được (rất nhỏ, rất lớn, rất xa, rất lâu, ở bên trong, lực, năng lượng) có ít nhất một so sánh với vật hay cảnh quen ("like…" · "giống như…"), đúng ở điểm được so. Mỗi so sánh một dòng `>` `[CẦN KIỂM]` ngay dưới đoạn hay ô chứa nó, kèm nguồn. Ý không có so sánh an toàn thì tả bằng kết quả bé hình dung được và ghi dòng `>` "không có so sánh an toàn".
+- **Mật độ (K15).** Discoverer: câu chính một sự kiện, nên không quá ba ví dụ mỗi ô, ví dụ không mở thuật ngữ hay sự kiện mới. Scientist: mỗi đoạn tối đa ba câu sự kiện mới và ít nhất một câu đỡ (so sánh, câu hỏi dẫn, nối về điều đã nói, ví dụ quen, câu đặt tên cho ý vừa tả). Số có mốc (K16): mỗi đoạn tối đa một con số, số khó hình dung đi kèm mốc quen.
+- **Ghép câu đầu đoạn với ý chính.** Tổng kết ghép ý chính với **câu đầu** mỗi đoạn (Scientist) hay nhãn và câu chính của ô (Discoverer). Câu đầu đoạn được là điều quen hay câu hỏi dẫn, nhưng phải chứa ít nhất **hai từ nội dung** của ý chính ghép với đoạn đó. Soạn ý chính **sau** câu đầu đoạn; câu hỏi dẫn đặt ở đoạn một, ở câu thứ hai, hoặc ở Dừng lại nghĩ. Câu đầu là cảnh quen, ý chính là điều bé rút ra, không phải nói kết luận trước.
 
 **Hình (SK-033)** *(nháp AI)*
 
@@ -166,14 +174,14 @@ Bốn trường:
   - Nói về **lựa chọn bé vừa chọn**, không nói đáp án đúng là gì, không gọi tên đáp án, không tả dấu hiệu chỉ đáp án mới có theo cách thay cho việc nghĩ.
   - Không chê, không nói "sai", "không đúng", "nhầm rồi"; không "Oops". Mở đầu bằng chính vật đó: "A bat has fur, not feathers." · "Con dơi có lông, không có lông vũ."
 - **`hint`**: cách nghĩ để chọn lại (nhìn vào đâu, nhớ ô Học nào, so cái gì). Không nói đáp án, không đọc lại các lựa chọn. Vì app đọc `hint` ngay sau `feedback`, hai câu không lặp ý.
-- **`explanation_correct`**: không chỉ "Yes!" · "Đúng rồi!"; luôn thêm **một ý** giải thích vì sao đúng hoặc một điều bé chưa biết. Câu `true_false` đáp án Sai: không mở đầu bằng "Yes!".
+- **`explanation_correct`**: không chỉ "Yes!" · "Đúng rồi!"; luôn nói **vì sao** đúng (K13: có một lý do "because / so · vì / nên", hoặc dùng lại một so sánh của bài; không chép nguyên câu hỏi hay câu của đoạn đọc); điều bé chưa biết chỉ thêm khi lý do đã rõ (SK-125/SK-126, 07/12). Câu `true_false` đáp án Sai: không mở đầu bằng "Yes!".
 - **`explanation_wrong`**: nói tên đáp án và một lý do ngắn ("The answer is the hen. It has feathers.").
 
 Theo nhóm tuổi:
 
 | | Explorer 5–7 | Discoverer 7–9 | Scientist 9–11 |
 | --- | --- | --- | --- |
-| `feedback` | Một câu, tối đa 8 từ EN. Nói điều **nhìn thấy được** trong hình hoặc điều bé đã học bằng hình ("A crab has a hard shell." · "Con cua có vỏ cứng."). Giọng ấm. | Một đến hai câu, mỗi câu tối đa 10 từ. Nêu lý do. Không lộ đáp án. | Một đến hai câu, mỗi câu tối đa 15 từ (soạn nhắm 12). Được dùng thuật ngữ đã học. |
+| `feedback` | Một câu, tối đa 8 từ EN. Nói điều **nhìn thấy được** trong hình hoặc điều bé đã học bằng hình ("A crab has a hard shell." · "Con cua có vỏ cứng."). Giọng ấm. | Một đến hai câu, mỗi câu tối đa 10 từ. Nêu lý do. Không lộ đáp án. | Một đến hai câu, mỗi câu tối đa 15 từ (soạn nhắm 12). Lời thường trước, thuật ngữ đã học sau (K3; SK-125/SK-126, 07/12). |
 | `hint` | Một câu, tối đa 8 từ; chỉ vào điều nhìn thấy, hoặc nhắc tên ô Học khi điều cần biết không nhìn thấy được (main session chốt 12/11). | Một câu, tối đa 10 từ; chỉ chỗ cần nhớ hoặc cách nghĩ. | Một câu; có thể hỏi ngược để bé tự suy. |
 | `explanation_correct` | "Yes!" cộng một câu ý thêm, mỗi câu tối đa 8 từ. | Một đến hai câu, tối đa 10 từ mỗi câu. | Một đến hai câu. |
 | `explanation_wrong` | "The answer is …" cộng một câu lý do, mỗi câu tối đa 8 từ. | Như Explorer, tối đa 10 từ mỗi câu. | Như Discoverer, tối đa 15 từ. |
@@ -338,7 +346,7 @@ Bé 9–11 học một bài 10–12 phút: đọc một đoạn EN dài, làm m�
 | --- | --- | --- |
 | Mỗi câu EN ở mọi chỗ (câu hỏi, gợi ý, giải thích, `feedback`, đoạn đọc, bước) | 15 từ, soạn nhắm 12 | cảnh báo `age_words_en` |
 | Đoạn đọc | 3–5 đoạn, tổng 150–250 từ; mỗi đoạn ≤ 55 từ (gần 250 thì phải năm đoạn) | lỗi |
-| Ký tự mỗi đoạn đọc (bỏ `**`, `{key}`) | EN ≈ ≤ 290 ký tự, VI ≈ ≤ 270 ký tự (designer đo trên iPhone bật VI, SK-101 lượt 3) | người duyệt (dev có thể thêm cảnh báo `read_paragraph_chars`) |
+| Ký tự mỗi đoạn đọc (bỏ `**`, `{key}`) | EN ≈ ≤ 260, VI ≈ ≤ 260 ký tự (SK-129: chiều cao chữ EN + VI ≤ 363 pt; EN ≤ 9 dòng và VI ≤ 6 dòng ở iPhone 16; chắc chắn khi EN ≤ 241 hoặc VI ≤ 254; SK-125/SK-126, 07/12) | cảnh báo `read_paragraph_chars` của máy ở en 270 / vi 265 (dev, SK-128); soạn nhắm 260 |
 | `image.alt.en` mọi hình | ≤ 10 từ | cảnh báo `alt_words_en` |
 | Câu Dừng lại nghĩ · lựa chọn | ≤ 15 từ · ≤ 6 từ, 2–3 lựa chọn | cảnh báo |
 | `fact` trong đoạn đọc | tối đa một đoạn mỗi bài | cảnh báo |
@@ -346,12 +354,12 @@ Bé 9–11 học một bài 10–12 phút: đọc một đoạn EN dài, làm m�
 | Đồ dùng | 1–6 món, nên ≤ 4 | cảnh báo khi > 4 |
 | Câu hỏi mở · câu trả lời mẫu | ≤ 15 · ≤ 40 từ | lỗi |
 | Ý chấm của câu mở | 2–3 ý, mỗi ý ≤ 6 từ | cảnh báo |
-| Từ mới `tier: core` | 4–5 mỗi bài, tổng từ vựng 4–8 | |
+| Từ mới `tier: core` | 3–5 mỗi bài, tổng từ vựng 4–8 (SK-125/SK-126, 07/12; trần thuật ngữ mới K14 ≤ 4 tính riêng) | |
 | Số từ EN trên một màn Quiz | ≤ 40–50 | người duyệt |
 
 Ghi số từ đếm tay vào dòng `>` của mỗi block (máy đếm lại). Dynamic Type lớn thì thẻ cuộn, không cắt chữ, nên không rút chữ chỉ vì cỡ chữ lớn.
 
-**Số ký tự mỗi đoạn đọc** (designer đo 02/12 trên artboard iPhone 390 × 844, bật phụ đề VI, chữ Be Vietnam Pro): giới hạn 55 từ chưa đủ, đoạn tràn khung là do **số ký tự**. Giữ mỗi đoạn **EN khoảng ≤ 290 ký tự**, **VI khoảng ≤ 270 ký tự** (đếm cả dấu cách, bỏ dấu `**` và `{key}`). Đoạn có `fact` vẫn theo mức này (iPhone mở `fact` bằng mẩu giấy riêng). Vượt mức thì app co ảnh đoạn (150 xuống tối thiểu 104), quá nữa là tràn: rút một mệnh đề phụ thay vì chia câu. Ghi số ký tự đoạn dài nhất vào dòng `>` dưới `## Đọc`. Bài mẫu: đoạn năm của `scientist/he-mat-troi-va-trong-luc/04-vi-sao-co-mua.md` rút từ 296 xuống khoảng 283 ký tự EN.
+**Số ký tự mỗi đoạn đọc** (designer đo 02/12 trên artboard iPhone 390 × 844, bật phụ đề VI, chữ Be Vietnam Pro): giới hạn 55 từ chưa đủ, đoạn tràn khung là do **số ký tự**. Giữ mỗi đoạn **EN khoảng ≤ 260 ký tự**, **VI khoảng ≤ 260 ký tự** (đếm cả dấu cách, bỏ dấu `**` và `{key}`). Mức này do SK-129 đo lại 07/12 (chiều cao chữ EN + VI ≤ 363 pt; EN ≤ 9 dòng và VI ≤ 6 dòng ở iPhone 16; chắc chắn khi EN ≤ 241 hoặc VI ≤ 254); thay mức 290 / 270 cũ (SK-125/SK-126, 07/12). Đoạn có `fact` vẫn theo mức này (iPhone mở `fact` bằng mẩu giấy riêng). Vượt mức thì app co ảnh đoạn (150 xuống tối thiểu 104), quá nữa thì thân thẻ cuộn: rút một mệnh đề phụ thay vì chia câu. Ghi số ký tự đoạn dài nhất vào dòng `>` dưới `## Đọc`. Bài mẫu: đoạn năm của `scientist/he-mat-troi-va-trong-luc/04-vi-sao-co-mua.md` rút từ 296 xuống khoảng 283 ký tự EN.
 
 *Đọc (`read_passage`).*
 - Mỗi đoạn một ý chính, đi từ cụ thể tới trừu tượng; đoạn đầu nhắc ngắn điều bé đã biết (bé có thể chưa học Discoverer, G5), các đoạn sau đào sâu "vì sao, như thế nào". Ý chính của bài phải nằm trong đoạn đọc (bé nghe ý chính ở Tổng kết, sau Quiz).
@@ -359,7 +367,9 @@ Ghi số từ đếm tay vào dòng `>` của mỗi block (máy đếm lại). D
 - **Từ in đậm** chỉ ở `text.en`: `**axis**` trỏ tới từ ở `## Từ vựng` có `term.en` trùng (nhận đuôi -s, -es, -ed, -ing); dạng khác hẳn thì ghi key ngay sau: `**tilted**{tilt}`. In đậm mỗi từ một lần, ở lần gặp đầu. Không in đậm trong `text.vi`. Mọi từ core phải được in đậm ở phần Đọc; từ `extra` in đậm khi có trong đoạn.
 - **Dừng lại nghĩ** (0–1 mỗi bài, khuyến khích có): `stop.after` là số đoạn đứng trước (1 tới số đoạn trừ một), `stop.question.*`, 2–3 `#### think` có hình. Không `correct`, không `feedback`, không chấm (D6). Hỏi một dự đoán mà đoạn ngay sau trả lời ("Mặt Trời thấp thì đất ấm nhanh hay chậm?"), không hỏi lại điều vừa đọc. Hình lựa chọn tả kết quả, không vẽ sẵn gợi ý.
 - **`fact`** ("Did you know?", tối đa một đoạn): luật như `fact` Explorer (mục A đoạn `fact`: gây tò mò, đúng khoa học, một dòng `> [CẦN KIỂM]` có nguồn, không trùng `fact` thẻ thưởng), nhưng câu theo giới hạn Scientist (mỗi câu ≤ 15 từ, tối đa hai câu).
-- Dòng `>` dưới đoạn: `[CẦN KIỂM]` cho mọi số liệu, khẳng định khoa học chưa có nguồn đã mở.
+- Dòng `>` dưới đoạn: `[CẦN KIỂM]` cho mọi số liệu, khẳng định khoa học chưa có nguồn đã mở; mỗi so sánh đời thường (K4) một dòng `> [CẦN KIỂM]` riêng.
+- **Rubric K1–K16 ở Đọc** (SK-125/SK-126, 07/12; luật đầy đủ ở đoạn "Lời đọc theo rubric K1–K16" của mục A, trên): dòng `> Câu hỏi trục: <EN> · <VI>` ngay dưới `## Đọc` (K5); mỗi ý trừu tượng một so sánh (K4); mỗi đoạn ≤ 3 câu sự kiện mới và ≥ 1 câu đỡ (K15); câu đầu đoạn chứa ≥ 2 từ nội dung của ý chính ghép với đoạn.
+- **Câu 13–15 từ ghi lý do (K6).** Soạn câu EN ≤ 12 từ; câu 13–15 từ chỉ giữ khi tách ra làm mất ý, và phải có dòng `>` **nằm trong khối `#### paragraph` đó** (ngay sau các dòng của đoạn) mà `content-cli` (SK-128) đọc được: trích **ít nhất ba từ liền nhau** của câu, hoặc ghi **số từ** (13, 14 hay 15), rồi lý do. Ví dụ kiểu trích: `> "squeeze together and give out light" giữ liền: tách ra thì bé quên vế đầu.` Ví dụ kiểu số từ: `> 14 từ: một chuỗi động tác, tách ra thì mất ý "vì sao sáng".` (số phải đúng với số từ thật của câu.) Câu 16 từ trở lên là lỗi, không ghi lý do để giữ.
 
 *Thí nghiệm (`home_experiment`).*
 - **Cả chủ đề:** ít nhất một bài, nhiều nhất một nửa số bài có thí nghiệm (cảnh báo `experiment_topic_count`). Biên tập ghi kế hoạch thí nghiệm của chủ đề ở `_topic.md`.
@@ -393,7 +403,7 @@ Ghi số từ đếm tay vào dòng `>` của mỗi block (máy đếm lại). D
 
 *G1–G5 ở Scientist:* tên bài, Mục tiêu, ý chính, tên thí nghiệm không xoay quanh một người, một nước, một dụng cụ. Thí nghiệm là cách nhìn hiện tượng tự nhiên (đèn pin là mô hình Mặt Trời), không phải bài về cách dùng dụng cụ (G3). Ví dụ Việt Nam trong đoạn đọc, Quiz luôn đứng cạnh ví dụ ở nơi khác.
 
-*Kiểm trước khi giao (biên tập tự rà):* tổng từ và từ mỗi đoạn; mọi từ in đậm có ở `## Từ vựng`; `stop.after` nhỏ hơn số đoạn; đồ dùng không có chữ cấm, có `adult.*` ở bước người lớn làm; câu mẫu và ý chấm khớp nhau; mỗi `[CẦN KIỂM]` có nguồn; bảng "số chỗ dùng mỗi ảnh" ở Ghi chú cho hoạ sĩ.
+*Kiểm trước khi giao (biên tập tự rà):* **tự chấm K1–K16** (`docs/learning-philosophy.md` mục 6) và ghi một dòng `>` ngay dưới `## Ý chính`, ví dụ `> K1–K16 (SK-125, 07/12): trượt 0/16; K14 = 3 (nebula, red giant, supernova); K4 lối thoát ở đoạn 3` (SK-125/SK-126, 07/12); tổng từ và từ mỗi đoạn; mọi từ in đậm có ở `## Từ vựng`; `stop.after` nhỏ hơn số đoạn; đồ dùng không có chữ cấm, có `adult.*` ở bước người lớn làm; câu mẫu và ý chấm khớp nhau; mỗi `[CẦN KIỂM]` có nguồn; bảng "số chỗ dùng mỗi ảnh" ở Ghi chú cho hoạ sĩ.
 
 ## B. Khung bài
 
@@ -453,6 +463,7 @@ explanation_wrong.en: …
 explanation_wrong.vi: …
 
 ## Học
+> Câu hỏi trục: <EN> · <VI>        (Discoverer, K5; SK-125/SK-126, 07/12)
 
 ### explore
 id:
@@ -874,6 +885,7 @@ feedback.vi: …
 
 ````markdown
 ## Đọc
+> Câu hỏi trục: Why does Earth have seasons? · Vì sao Trái Đất có các mùa?   (K5; SK-125/SK-126, 07/12)
 
 ### read
 id:
@@ -883,12 +895,14 @@ stop.after: 3                    (tuỳ chọn; 0–1 câu Dừng lại nghĩ m�
 stop.question.en: In winter, the Sun stays low. Will the ground warm faster or slower?   (≤ 15 từ)
 stop.question.vi: Mùa đông, Mặt Trời ở thấp. Mặt đất sẽ ấm nhanh hơn hay chậm hơn?
 
-#### paragraph read_p1            (3–5 đoạn theo thứ tự đọc; mỗi đoạn ≤ 55 từ EN, EN ≈ ≤ 290 ký tự, VI ≈ ≤ 270 ký tự; cả bài 150–250 từ)
+#### paragraph read_p1            (3–5 đoạn theo thứ tự đọc; mỗi đoạn ≤ 55 từ EN, EN ≈ ≤ 260 ký tự, VI ≈ ≤ 260 ký tự (SK-129); cả bài 150–250 từ)
 text.en: Earth spins around an imaginary line called its **axis**. The axis is **tilted**{tilt}, and it always leans the same way.   (in đậm từ ở ## Từ vựng; dạng khác thì {key})
 text.vi: Trái Đất tự quay quanh một đường tưởng tượng gọi là trục. Trục này nghiêng, và luôn nghiêng về cùng một phía.   (không in đậm)
 image.brief: [hình vẽ] Giấy cắt style E (SK-101), … Không mũi tên, không chữ, không số.
 image.alt.en: …
 image.alt.vi: …
+> [CẦN KIỂM] So sánh (K4): trục nghiêng giống con quay đang nghiêng. Nguồn: …          (mỗi so sánh một dòng; SK-125/SK-126, 07/12)
+> "always leans the same way" giữ liền: tách ra thì mất ý "luôn nghiêng về một phía".   (lý do câu 13–15 từ, kiểu trích ≥ 3 từ liền; dòng `>` nằm trong khối #### paragraph, SK-128)
 fact.en: Earth is closest to the Sun in early January. That is winter in the north!   (tuỳ chọn, "Did you know?"; tối đa một đoạn mỗi bài)
 fact.vi: Trái Đất ở gần Mặt Trời nhất vào đầu tháng Một. Lúc đó nửa phía bắc đang là mùa đông!
 > [CẦN KIỂM] … Nguồn: <tổ chức>, "<tên trang>", <link> (đã mở <ngày> hoặc chưa mở)
