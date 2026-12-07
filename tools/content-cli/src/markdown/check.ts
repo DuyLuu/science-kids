@@ -9,9 +9,11 @@
 import { realpathSync } from "node:fs";
 import path from "node:path";
 import { validateDocuments } from "@science-kids/content-schema/validate";
-import { loadRules, type Rules } from "../build/rules.ts";
+import { authoringOf, loadRules, type Rules } from "../build/rules.ts";
 import { displayPointer, parsePointer } from "../json-pointer.ts";
 import { checkAgeRules, reuseLookupOf, reusableRefs, type AgeDoc, type ReuseLookup } from "../validate/age-rules.ts";
+import { checkRubric } from "../validate/rubric.ts";
+import { TermsContext } from "../terms/context.ts";
 import { checkTopicRoute, realFormat, realPlayForm, TOPIC_CODES, type RouteLesson, type TopicRules, type TopicSummary } from "../validate/topic-route.ts";
 import { convertLesson, convertTopic, type Converted } from "./convert.ts";
 import { contentRootFor, discover, isArchived, lessonFilesOf, readParsed, scanRoot, type IdOccurrence, type RootIndex } from "./files.ts";
@@ -96,6 +98,8 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
   const rulesDisplay = options.display(path.resolve(options.rulesFile));
   const topics: TopicResult[] = [];
   const topicSummaries: TopicSummary[] = [];
+  /** SK-128: K14 needs the lessons before this one in the group, from the content root. */
+  const termsContext = new TermsContext(root, options.display, found.topics.map((topic) => topic.dir));
   /** _topic.md of topics whose topic-level rules did not run because the call had only some lessons. */
   const topicSkipped: string[] = [];
   for (const { entry, topic, lessons } of converted) {
@@ -127,6 +131,14 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
     for (const issue of checkAgeRules(ageDocs, rules, { minAppVersion: options.minAppVersion, mode: "validate", rulesDisplay, reuseLookup })) {
       const conv = docs.find((doc) => doc.doc.display === issue.file)!;
       issues.push({ file: issue.file, line: conv.loc.line(issue.pointer), pointer: issue.pointer, code: issue.code, severity: issue.severity, message: mdWords(issue.message) });
+    }
+    // SK-128: rubric warnings (K1, K5, K6, K14, K16) of the lessons that are not archived.
+    if (!isArchived(topic.doc) && authoringOf(rules, String(topic.data.age_group))?.rubric_warnings !== false) {
+      const group = String(topic.data.age_group);
+      for (const conv of lessons) {
+        if (isArchived(conv.doc)) continue;
+        for (const issue of checkRubric({ doc: conv.doc, group, terms: termsContext.forLesson(group, conv.doc) })) issues.push(issue);
+      }
     }
     // Topic-level rules need every lesson of the topic: a call on single lesson files skips them.
     if (options.topicRules !== false) {

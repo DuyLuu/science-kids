@@ -164,7 +164,7 @@ describe("luật rules.json › scientist (mỗi mã bật bằng một chỗ s�
   test("rules.json: scientist có read_passage, home_experiment, open_response theo D3 (pm chốt 02/12), xp_open_response 10; nhóm khác không có", () => {
     const real = loadRules(path.join(REPO, "content", "rules.json")).rules!;
     const authoring = real.scientist!.authoring as Record<string, any>;
-    assert.deepEqual(authoring.read_passage, { paragraph_count: [3, 5], words_total: [150, 250], paragraph_max_words: 55, stop_question_max_words: 15, stop_option_max_words: 6, max_facts: 1, paragraph_max_chars: { en: 300, vi: 280 } });
+    assert.deepEqual(authoring.read_passage, { paragraph_count: [3, 5], words_total: [150, 250], paragraph_max_words: 55, stop_question_max_words: 15, stop_option_max_words: 6, max_facts: 1, paragraph_max_chars: { en: 270, vi: 265 } });
     assert.deepEqual(authoring.open_response, { prompt_max_words: 15, sample_max_words: 40, point_max_words: 6 });
     const experiment = authoring.home_experiment;
     assert.deepEqual([experiment.goal_max_words, experiment.step_max_words, experiment.explanation_max_words, experiment.material_count_ok, experiment.per_topic_min, experiment.per_topic_max_share], [12, 22, 45, 4, 1, 0.5]);
@@ -213,17 +213,17 @@ describe("luật rules.json › scientist (mỗi mã bật bằng một chỗ s�
     ["hai read_passage", (l) => l.learn.push({ ...structuredClone(l.learn[0]), id: "5c1e0101-0000-4000-8000-000000000099", key: "read_two" }), ["read_passage_count error /learn"]],
     ["2 đoạn (từ 3–5) và tổng 95 từ (từ 150–250)", (l) => l.learn[0].paragraphs.splice(2, 2), ["read_paragraph_count error /learn/0/paragraphs", "read_words_total error /learn/0/paragraphs"]],
     ["tổng 264 từ", (l) => (l.learn[0].paragraphs[3].text.en += ` ${words(79 - 45 - 0)}. ${words(45)}.`), ["read_paragraph_words error /learn/0/paragraphs/3/text/en", "read_paragraph_chars warning /learn/0/paragraphs/3/text/en", "read_words_total error /learn/0/paragraphs"]],
-    ["đoạn 56 từ", (l) => (l.learn[0].paragraphs[0].text.en += ` ${words(8)}.`), ["read_paragraph_words error /learn/0/paragraphs/0/text/en"]],
-    // Designer lượt 3 (02/12): ≤ 300 EN / 280 VI characters (words stay ≤ 55: long words, not many).
-    ["đoạn 301 ký tự EN, 281 ký tự VI (dưới 55 từ)", (l) => {
+    ["đoạn 56 từ (chữ ngắn, dưới trần ký tự)", (l) => (l.learn[0].paragraphs[0].text.en = `${words(56, "a")}.`), ["read_paragraph_words error /learn/0/paragraphs/0/text/en"]],
+    // Designer lượt 3 (02/12): ≤ 270 EN / 265 VI characters (SK-129 đo lại: trước 300/280) (words stay ≤ 55: long words, not many).
+    ["đoạn 271 ký tự EN, 266 ký tự VI (dưới 55 từ)", (l) => {
       const p = l.learn[0].paragraphs[1].text;
-      p.en = `${p.en} ${words(1, "x".repeat(299 - p.en.length))}.`;
-      p.vi = `${p.vi} ${"ă".repeat(279 - [...p.vi].length)}.`;
+      p.en = `${p.en} ${words(1, "x".repeat(269 - p.en.length))}.`;
+      p.vi = `${p.vi} ${"ă".repeat(264 - [...p.vi].length)}.`;
     }, ["read_paragraph_chars warning /learn/0/paragraphs/1/text/en", "read_paragraph_chars warning /learn/0/paragraphs/1/text/vi"]],
-    ["đúng 300 / 280 ký tự (dấu ** và {key} không đếm): sạch", (l) => {
+    ["đúng 270 / 265 ký tự (dấu ** và {key} không đếm): sạch", (l) => {
       const p = l.learn[0].paragraphs[1].text;
-      p.en = `${p.en} **${"x".repeat(298 - p.en.length)}**{energy}.`;
-      p.vi = `${p.vi} ${"ă".repeat(278 - [...p.vi].length)}.`;
+      p.en = `${p.en} **${"x".repeat(268 - p.en.length)}**{energy}.`;
+      p.vi = `${p.vi} ${"ă".repeat(263 - [...p.vi].length)}.`;
     }, []],
     ["câu Dừng lại nghĩ 16 từ, lựa chọn 7 từ", (l) => {
       l.learn[0].stop_and_think.question.en = `${words(15)} why?`;

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // content-cli: Science Kids content pipeline (MVP). Commands: validate, import, ids (markdown),
-// tts, build, images (search, fetch: SK-033), ui-voice build (SK-059), quiz audit (SK-082), fetch-model. Exit 0 = ok, 1 = content or runtime error, 2 = wrong usage.
+// tts, build, images (search, fetch: SK-033), ui-voice build (SK-059), quiz audit (SK-082), terms (SK-128), fetch-model. Exit 0 = ok, 1 = content or runtime error, 2 = wrong usage.
 // validate, import and ids never load a module of src/tts (no model, no Python, no network).
 
 // .ts runs through Node's type stripping (no build step): needs ^22.18 or >= 23.6.
@@ -38,6 +38,9 @@ validate: đọc bài markdown (thư mục: mọi thư mục chủ đề có _to
      Thư mục có syllabus.json ngay bên trong (content/) thì kiểm luôn danh mục đó (SK-030), id đối chiếu với
      markdown trong thư mục ấy; dòng: <syllabus.json> <JSON pointer> [<mã>] <thông báo>.
      Không ghi gì. Không trộn .md với .json trong một lần gọi (exit 2); file .json thì kiểm như cũ.
+     Cảnh báo rubric K1–K16 (SK-128, chỉ markdown, mọi mã chỉ là cảnh báo): rubric_sentence_length (Scientist, câu 13–15 từ không có dòng > lý do),
+     rubric_term_ceiling (K14 máy vượt trần 2 · 3 · 4, theo thứ tự học; xem lệnh terms), rubric_lead_sentence (câu đầu đoạn có từ in đậm,
+     thuật ngữ mới, dạng định nghĩa), rubric_axis_question (thiếu "> Câu hỏi trục:"), rubric_number_density (hơn một con số mỗi đoạn).
 import: như validate; không có lỗi thì ghi JSON schema v1 vào --out (mặc định content/.build/json),
      <age_group>/<topic_slug>/topic.json và <nn>-<slug>.json; thư mục của mỗi chủ đề bị thay cả. Có lỗi thì không ghi gì.
   --key-points          (SK-069) in thêm bảng ghép ý chính → ô Học của mỗi bài, như app ghép ảnh thẻ Tổng kết
@@ -47,6 +50,25 @@ import: như validate; không có lỗi thì ghi JSON schema v1 vào --out (mặ
 ids: điền UUID vào các dòng "id:" còn trống (frontmatter và ngay dưới ###); không đụng id đã có.
   --content-root <dir>  gốc nội dung để kiểm id trùng và tìm prerequisites, recall_from.lesson; mặc định content/
                         (bản chép ngoài content/: thư mục trên <age_group>/ của chủ đề)`;
+
+const TERMS_USAGE = `Cách dùng (báo cáo thuật ngữ K14, SK-128):
+  node src/cli.ts terms [<thư mục chủ đề, thư mục nhóm hoặc file bài .md>...] [--group explorer|discoverer|scientist]
+                        [--below] [--json] [--unknown-limit <n>] [--out <file>] [--content-root <thư mục>]
+  Từ gốc repo: npm --prefix tools/content-cli run terms -- content/scientist/cac-vi-sao-va-vu-tru
+
+terms: với mỗi bài (không có đối số: cả kho), theo THỨ TỰ HỌC trong cùng nhóm tuổi (Scientist: chủ đề 1, 2, 3, 4, 7, 8, 5, 6, 9;
+     Explorer, Discoverer: theo order; trong chủ đề theo số bài; bài và chủ đề lưu kho bỏ qua), in:
+       - thuật ngữ mới (K14 máy): từ in đậm, từ ở ## Từ vựng (core, extra), nhãn thẻ Chơi và nhãn ô Học, chưa có ở bài trước
+         trong nhóm, cùng gốc tính một (supernova, supernovas), không tính cụm chỉ gồm từ thường (data/common-words-en.txt,
+         data/non-concept-words-en.txt); mỗi từ kèm file:dòng lần đầu trong bài và nguồn (bold, vocab, label);
+       - từ lạ khác: từ EN ở mọi chữ bé đọc hay nghe, không thường, không phải tên riêng, chưa gặp ở bài trước.
+     Luôn đọc cả nhóm để biết "đã học", chỉ in các bài được hỏi. Bảng markdown ở cuối; không ghi gì trừ khi có --out.
+  --group <nhóm>       chỉ nhóm này (không có đối số: thư mục nhóm đó)
+  --below              tính cả bài của nhóm nhỏ hơn là đã học (tham khảo; mặc định chỉ tính trong nhóm)
+  --json               in JSON thay cho text
+  --unknown-limit <n>  số từ lạ khác in ở mỗi bài (mặc định 40)
+  --out <file>         ghi thêm ra file (vd content/.build/terms.md; content/.build không commit)
+  --content-root <dir> gốc nội dung, mặc định content/`;
 
 const IMAGES_USAGE = `Cách dùng (ảnh, SK-033):
   node src/cli.ts images search <file bài .md hoặc thư mục chủ đề>... [--key <khoá hình>]... [--per-image <n>] [--refresh]
@@ -132,6 +154,7 @@ function usage(defaults: { DEFAULT_DTYPE: string; DEFAULT_VOICE: string; DEFAULT
   node src/cli.ts images search|fetch …                             (ảnh, xem dưới)
   node src/cli.ts ui-voice build [tuỳ chọn]                        (chữ giao diện có giọng, xem dưới)
   node src/cli.ts quiz audit <thư mục chủ đề>... | --all           (rà quiz, xem dưới)
+  node src/cli.ts terms [<thư mục hoặc file .md>...] [--group <nhóm>]    (thuật ngữ K14 theo thứ tự học, SK-128, xem dưới)
   node src/cli.ts fetch-model [--dtype fp32|fp16|q8]
 
 ${MD_USAGE}
@@ -141,6 +164,8 @@ ${IMAGES_USAGE}
 ${UI_VOICE_USAGE}
 
 ${QUIZ_USAGE}
+
+${TERMS_USAGE}
 
 tts: sinh clip cho mọi chuỗi Spoken (en hoặc vi) của các file topic/lesson, ghi bản sao có
      audio.<lang> (sha256 của file m4a) vào --out. Bài lẻ thì đưa kèm topic.json của chủ đề.
@@ -791,6 +816,53 @@ async function main(): Promise<number> {
       force: values.force,
       display: shown,
       command: ["quiz audit", ...(values.all ? ["--all"] : positionals), ...(values.force ? ["--force"] : [])].join(" "),
+    });
+  }
+  if (command === "terms") {
+    let parsed;
+    try {
+      parsed = parseArgs({
+        args: rest,
+        allowPositionals: true,
+        options: {
+          group: { type: "string" },
+          below: { type: "boolean", default: false },
+          json: { type: "boolean", default: false },
+          "unknown-limit": { type: "string", default: "40" },
+          out: { type: "string" },
+          "content-root": { type: "string" },
+          help: { type: "boolean", short: "h", default: false },
+        },
+      });
+    } catch (error) {
+      console.error(`${(error as Error).message}\n\n${TERMS_USAGE}`);
+      return 2;
+    }
+    const { values, positionals } = parsed;
+    if (values.help) {
+      console.log(TERMS_USAGE);
+      return 0;
+    }
+    const limit = Number(values["unknown-limit"]);
+    if (!Number.isInteger(limit) || limit < 0) {
+      console.error(`--unknown-limit ${values["unknown-limit"]} không hợp lệ (số nguyên từ 0).`);
+      return 2;
+    }
+    const other = positionals.filter((target) => /\.[A-Za-z0-9]+$/.test(path.basename(target)) && !target.toLowerCase().endsWith(".md"));
+    if (other.length > 0) {
+      console.error(`terms chỉ đọc file .md hoặc thư mục: ${other.join(", ")}`);
+      return 2;
+    }
+    const { runTerms } = await import("./terms/command.ts");
+    return runTerms({
+      inputs: positionals.map(fromUser),
+      contentRoot: values["content-root"] ? fromUser(values["content-root"]) : undefined,
+      group: values.group,
+      below: values.below,
+      json: values.json,
+      out: values.out ? fromUser(values.out) : undefined,
+      unknownLimit: limit,
+      display: shown,
     });
   }
   if (command === "fetch-model") {

@@ -128,7 +128,7 @@
       "play_message_max_chars": { "en": 78, "vi": 100 },
       "multi_choice_correct_spread": 0.5,
       "vocab_item_uses_lesson_word": true,
-      "read_passage": { "paragraph_count": [3, 5], "words_total": [150, 250], "paragraph_max_words": 55, "stop_question_max_words": 15, "stop_option_max_words": 6, "max_facts": 1, "paragraph_max_chars": { "en": 300, "vi": 280 } },
+      "read_passage": { "paragraph_count": [3, 5], "words_total": [150, 250], "paragraph_max_words": 55, "stop_question_max_words": 15, "stop_option_max_words": 6, "max_facts": 1, "paragraph_max_chars": { "en": 270, "vi": 265 } },
       "home_experiment": {
         "goal_max_words": 12,
         "step_max_words": 22,

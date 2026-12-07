@@ -112,7 +112,18 @@ export class SchemaWalker {
     }
   }
 
+  private readonly resolved = new Map<string, Schema>();
+
+  /** Memoised: the same $ref is looked up for every instance node (SK-128: was the top cost of `validate content`). */
   private resolve(uri: string): Schema {
+    const hit = this.resolved.get(uri);
+    if (hit !== undefined) return hit;
+    const schema = this.resolveUncached(uri);
+    this.resolved.set(uri, schema);
+    return schema;
+  }
+
+  private resolveUncached(uri: string): Schema {
     const [base, fragment = ""] = uri.split("#");
     const document = this.documents.get(base!);
     if (document === undefined) throw new Error(`schema-walk: không có schema ${base}`);

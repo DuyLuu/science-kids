@@ -1,0 +1,159 @@
+// SK-128: the K14 analysis of one lesson against what the group has shown before it (pure).
+//   term candidates ("K14 máy"): bold words, Từ vựng terms, card / group labels, not yet seen in an
+//     earlier lesson of the group, and not made only of common or non-concept words.
+//   other strange words: EN words of any child-facing text that are not common, not candidates,
+//     not proper names, and not seen before.
+// "Seen" = the word (same stem) appeared anywhere in the EN text of an earlier lesson, not only as a term.
+import type { ParsedMd } from "../markdown/syntax.ts";
+import { termMentions, textItems, type TermMention, type TermSource, type TextItem } from "./collect.ts";
+import { isProperName, midSentence, phraseKeys, stemOf, tokenize, type WordLists } from "./words.ts";
+
+/** Text of everything the group has shown so far, as stem keys: " star | form gas | ". Phrase test = substring. */
+export class SeenText {
+  private text = " ";
+  /** Stem keys alone: a one-word question (most of them) and the quick "no" for a phrase need no scan of `text`. */
+  private readonly words = new Set<string>();
+
+  /** Adds the EN text of one lesson (items are separated so a phrase never spans two fields). */
+  add(items: readonly TextItem[]): void {
+    for (const item of items) {
+      const keys = phraseKeys(item.text);
+      for (const key of keys) this.words.add(key);
+      this.text += `${keys.join(" ")} | `;
+    }
+  }
+
+  /** Every word of the phrase, in that order, written before. */
+  has(keys: readonly string[]): boolean {
+    if (keys.length === 0 || !keys.every((key) => this.words.has(key))) return false;
+    return keys.length === 1 || this.text.includes(` ${keys.join(" ")} `);
+  }
+}
+
+export type Candidate = {
+  /** Phrase as the lesson writes it first ("red giant"). */
+  term: string;
+  keys: string[];
+  /** First line of the lesson where the term appears in any child text. */
+  line: number;
+  sources: TermSource[];
+};
+export type StrangeWord = { word: string; line: number };
+
+export type LessonTerms = {
+  /** Names of people, places, stars: written with a capital in the middle of a sentence and never without one. Not counted ("tên riêng chỉ tính khi Quiz hỏi tới"). */
+  proper: string[];
+  /** Candidates not seen in an earlier lesson: their number is "K14 máy". */
+  candidates: Candidate[];
+  /** Candidates that were seen before (listed for the reader, not counted). */
+  alreadySeen: Candidate[];
+  /** Words dropped from the count because every word is common or non-concept. */
+  ignored: string[];
+  strange: StrangeWord[];
+  items: TextItem[];
+};
+
+const allIn = (keys: readonly string[], ...sets: ReadonlySet<string>[]) => keys.every((key) => sets.some((set) => set.has(key)));
+
+/** First line (file order) of the items that contain the phrase; falls back to the mention line. */
+function firstLine(keys: readonly string[], itemKeys: { line: number; padded: string }[], fallback: number): number {
+  const needle = ` ${keys.join(" ")} `;
+  return itemKeys.find((item) => item.padded.includes(needle))?.line ?? fallback;
+}
+
+/** Leading and trailing plain words dropped: "more continents" -> "continents"; all plain -> []. */
+function trimCommon(phrase: string, lists: WordLists): { keys: string[]; text: string } {
+  const plain = (key: string) => lists.common.has(key) || lists.nonConcept.has(key);
+  const tokens = tokenize(phrase);
+  const keys = tokens.map((token) => stemOf(token.word));
+  let from = 0;
+  let to = keys.length;
+  while (from < to && plain(keys[from]!)) from++;
+  while (to > from && plain(keys[to - 1]!)) to--;
+  return { keys: keys.slice(from, to), text: from < to ? phrase.slice(tokens[from]!.index, tokens[to - 1]!.end) : "" };
+}
+
+/**
+ * True when the phrase is written with a capital on every word, in the middle of a sentence, at least once
+ * and never in lower case there: "Asia", "Pacific Ocean". A phrase seen only at the start of a text
+ * ("Crust" as a label) is undecided and counts as a term.
+ */
+export function isProperPhrase(keys: readonly string[], items: readonly TextItem[]): boolean {
+  let capital = 0;
+  let lower = 0;
+  for (const item of items) {
+    const tokens = tokenize(item.text);
+    for (let at = 0; at + keys.length <= tokens.length; at++) {
+      if (!keys.every((key, k) => stemOf(tokens[at + k]!.word) === key)) continue;
+      const first = tokens[at]!;
+      if (!midSentence(item.text, first)) continue;
+      if (keys.every((_, k) => /^\p{Lu}/u.test(tokens[at + k]!.word))) capital++;
+      else lower++;
+    }
+  }
+  return capital > 0 && lower === 0;
+}
+
+export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): LessonTerms {
+  const items = textItems(doc);
+  const itemKeys = items.map((item) => ({ line: item.line, padded: ` ${phraseKeys(item.text).join(" ")} ` }));
+  const merged = new Map<string, { mention: TermMention; sources: Set<TermSource> }>();
+  const ignored: string[] = [];
+  for (const mention of termMentions(doc)) {
+    // A label ("More continents", "Old volcanoes") is title case and often carries plain words around the term.
+    const trimmed = mention.source === "label" ? trimCommon(mention.phrase, lists) : undefined;
+    const keys = trimmed ? trimmed.keys : phraseKeys(mention.phrase);
+    if (keys.length === 0) {
+      ignored.push(mention.phrase);
+      continue;
+    }
+    if (trimmed) mention.phrase = trimmed.text;
+    const id = keys.join(" ");
+    const known = merged.get(id);
+    if (known) known.sources.add(mention.source);
+    else merged.set(id, { mention, sources: new Set([mention.source]) });
+  }
+
+  // "clusters" next to "galaxy cluster", "dwarf" next to "white dwarf": one concept, the longer phrase keeps it.
+  for (const [id, entry] of [...merged]) {
+    const head = id.split(" ");
+    if (head.length !== 1) continue;
+    const longer = [...merged].find(([other]) => other !== id && other.split(" ").length > 1 && other.split(" ").at(-1) === id);
+    if (!longer) continue;
+    for (const source of entry.sources) longer[1].sources.add(source);
+    merged.delete(id);
+  }
+
+  const candidates: Candidate[] = [];
+  const alreadySeen: Candidate[] = [];
+  const proper: string[] = [];
+  for (const [id, { mention, sources }] of merged) {
+    const keys = id.split(" ");
+    if (allIn(keys, lists.common, lists.nonConcept)) {
+      ignored.push(mention.phrase);
+      continue;
+    }
+    if (isProperPhrase(keys, items)) {
+      proper.push(mention.phrase);
+      continue;
+    }
+    const candidate: Candidate = { term: mention.phrase.toLowerCase(), keys, line: firstLine(keys, itemKeys, mention.line), sources: [...sources] };
+    (seen.has(keys) ? alreadySeen : candidates).push(candidate);
+  }
+  const byLine = (a: { line: number }, b: { line: number }) => a.line - b.line;
+  candidates.sort(byLine);
+  alreadySeen.sort(byLine);
+
+  // Words that belong to a candidate phrase are not "other strange words".
+  const termWords = new Set([...candidates, ...alreadySeen].flatMap((candidate) => candidate.keys));
+  const strangeByKey = new Map<string, StrangeWord>();
+  for (const item of items) {
+    for (const token of tokenize(item.text)) {
+      const key = stemOf(token.word);
+      if (key.length < 3 || lists.common.has(key) || termWords.has(key) || strangeByKey.has(key)) continue;
+      if (isProperName(item.text, token) || seen.has([key])) continue;
+      strangeByKey.set(key, { word: token.word.toLowerCase(), line: item.line });
+    }
+  }
+  return { proper, candidates, alreadySeen, ignored, strange: [...strangeByKey.values()].sort(byLine), items };
+}

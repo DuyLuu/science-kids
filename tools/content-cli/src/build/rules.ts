@@ -61,6 +61,8 @@ export type Authoring = {
   hint_warnings?: boolean;
   /** SK-069: false turns key_point_picture off; absent = on. */
   key_point_picture?: boolean;
+  /** SK-128: false turns the five rubric_* warnings (K1, K5, K6, K14, K16) off; absent = on. */
+  rubric_warnings?: boolean;
   /** SK-101: Scientist Đọc (read_passage); present = every lesson has exactly one. */
   read_passage?: ReadPassageRules;
   /** SK-101: Thí nghiệm tại nhà; present = the group may have one per lesson. */

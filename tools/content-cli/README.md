@@ -633,7 +633,7 @@ Luật ở `rules.json › scientist.authoring.read_passage / home_experiment / 
 | `read_paragraph_count` | lỗi | số đoạn ngoài `paragraph_count` (3–5) |
 | `read_words_total` | lỗi | tổng từ EN các đoạn ngoài `words_total` (150–250) |
 | `read_paragraph_words` | lỗi | một đoạn quá `paragraph_max_words` (55) |
-| `read_paragraph_chars` | cảnh báo | một đoạn quá `paragraph_max_chars` (EN 300, VI 280 ký tự; đếm ký tự Unicode sau NFC kể cả dấu cách, bỏ `**` và `{key}`). Designer lượt 3 (02/12): chữ dài theo ký tự, không phải số từ, làm thẻ đoạn tràn iPhone khi bật VI; TEMPLATE ghi mức soạn 290 / 270 để còn dư. Thiếu khoá thì không kiểm |
+| `read_paragraph_chars` | cảnh báo | một đoạn quá `paragraph_max_chars` (EN 270, VI 265 ký tự, SK-129; đếm ký tự Unicode sau NFC kể cả dấu cách, bỏ `**` và `{key}`). Designer lượt 3 (02/12): chữ dài theo ký tự, không phải số từ, làm thẻ đoạn tràn iPhone khi bật VI; TEMPLATE ghi mức soạn 290 / 270 để còn dư. Thiếu khoá thì không kiểm |
 | `read_stop_words` | cảnh báo | câu Dừng lại nghĩ quá 15 từ, lựa chọn quá 6 từ |
 | `read_fact_count` | cảnh báo | hơn `max_facts` (1) đoạn có `fact` |
 | `experiment_words` | cảnh báo | mục tiêu > 12, bước (cả `adult`) > 22, giải thích > 45 từ |
@@ -940,6 +940,44 @@ npm --prefix tools/content-cli run quiz -- audit --all          # mọi thư m�
 
 Test: `test/quiz-audit.test.ts` với fixture `test/fixtures/quiz-audit/explorer/audit-mau` (3 bài, cố ý đúng sáu điều: một ý không câu nào hỏi, một ý chỉ DOK 1, một từ core không được kiểm, một từ core không được ôn, hai bài liền nhau cùng dãy format, hai bài liền nhau cùng dạng Chơi; không ô `[?]`), luật `[?]` (điểm cộng bài, dẫn 2 điểm, Khởi động không so ý bài mình, bỏ prompt khuôn mẫu), cột "[?] có thể" gồm ứng viên thứ hai, không ghi đè, CLI.
 
+## terms và cảnh báo rubric K1–K16 (SK-128)
+
+Hai thứ cùng một cỗ máy đếm thuật ngữ (`src/terms/`), đọc markdown (không đọc JSON), không build, không tts, không ghi gì trừ `--out`. Luật gốc: `docs/learning-philosophy.md` mục 6 (định nghĩa "thuật ngữ mới", luật đếm 1.1, K1, K3, K5, K6, K14, K16).
+
+### `terms`: báo cáo thuật ngữ theo thứ tự học
+
+```sh
+npm run terms -- ../../content/scientist/cac-vi-sao-va-vu-tru            # một chủ đề
+npm run terms -- ../../content/scientist/cac-vi-sao-va-vu-tru/01-sao-sinh-ra-va-chet-di.md   # một bài
+npm run terms -- --group discoverer --json                               # cả nhóm, JSON
+npm run terms                                                            # cả kho
+npm run terms -- --below --out ../../content/.build/terms.md             # tính cả nhóm nhỏ hơn là đã học, ghi thêm ra file
+```
+
+Luôn đọc cả nhóm tuổi theo **thứ tự học** để biết "đã học", chỉ in các bài được hỏi. Thứ tự: Explorer và Discoverer theo `order` của chủ đề rồi số bài; Scientist theo chủ đề 1, 2, 3, 4, 7, 8, 5, 6, 9 (hằng `LEARNING_ORDER` ở `src/terms/group.ts`: `order` trong `_topic.md` là số trong `syllabus.json`, không chỗ nào ghi thứ tự học); bài và chủ đề `archived` bỏ qua. "Đã học" = chữ đó (cùng gốc) đã xuất hiện ở bất kỳ chữ EN nào của bài trước **trong cùng nhóm** (đoạn, ô, Quiz kể cả lựa chọn sai…), không chỉ khi nó là từ in đậm; `--below` tính thêm bài của nhóm nhỏ hơn (tham khảo).
+
+Mỗi bài in:
+- **K14 máy** = số *thuật ngữ mới*: từ in đậm `**…**`, từ `term.en` ở `## Từ vựng` (core và extra), nhãn thẻ Chơi và nhãn ô Học dài tối đa hai từ (thẻ dài hơn là thẻ câu, tính như chữ thường), chưa có ở bài trước. Gộp cùng gốc (supernova, supernovas; "clusters" cạnh "galaxy cluster" là một; bỏ -s, -es, -ies, -ed, -ing, e cuối). Nhãn bỏ từ thường ở hai đầu ("More continents" → continents). Không tính: cụm chỉ gồm từ thường (`data/common-words-en.txt`) hay từ không phải tên khái niệm (`data/non-concept-words-en.txt`: fuel, squeeze, swell…), và **tên riêng** (viết hoa giữa câu, không bao giờ viết thường: Asia, Milky Way, Big Bang) in riêng một dòng. Mỗi từ kèm `<file>:<dòng>` lần đầu trong bài và nguồn (`bold`, `vocab`, `label`).
+- **đã gặp ở bài trước** và **bỏ qua (từ thường)**: để người rà soi, không tính.
+- **từ lạ khác**: chữ EN ở mọi chữ bé đọc hay nghe không thường, không phải thuật ngữ ứng viên, không phải tên riêng, chưa gặp ở bài trước (hydrogen, core, supergiant ở bài sao). `--unknown-limit <n>` (mặc định 40).
+Cuối cùng là bảng markdown (nhóm, chủ đề, bài, K14 máy, trần, các từ) và số bài vượt trần (Explorer 2 · Discoverer 3 · Scientist 4). `--json`: cùng dữ liệu cho máy đọc.
+
+Hai danh sách từ do dev tự soạn (A1–A2 chung chung), **không** chép từ danh sách Cambridge YLE hay nguồn nào khác; nguồn và giấy phép ghi ở đầu file. Quy tắc khi sửa: thiếu một từ thường chỉ làm nó hiện thành ứng viên (người rà thấy và thêm); thừa một từ khoa học làm nó biến mất khỏi số đếm, nên nghi ngờ thì **đừng** thêm. Tên khái niệm không bao giờ vào hai file này.
+
+### Cảnh báo rubric trong `validate` (và `import`)
+
+Mọi mã **warning**, không làm `validate` đỏ (exit 0); pm đổi sang error sau các lô SK-125. Chỉ chạy trên markdown, cho bài không lưu kho đã qua ba bước của `validate`. Tắt được bằng `authoring.rubric_warnings: false` của nhóm trong `content/rules.json` (thiếu khoá = bật; `content/rules.json` hiện không đặt khoá này; test cũ đếm cảnh báo dùng bản rules đã tắt, `test/helpers.ts`). K14 đọc cả nhóm từ gốc nội dung nên `validate` một bài lẻ vẫn tính đúng "đã học".
+
+| Mã | Luật | Báo khi |
+| --- | --- | --- |
+| `rubric_sentence_length` | K6 | Scientist: câu EN 13–15 từ ở `## Đọc` không có dòng `>` dưới đoạn (trong khối `#### paragraph`) trích ≥ 3 từ liền của câu đó hoặc ghi số 13, 14, 15. Trần 15 vẫn là `age_words_en` |
+| `rubric_term_ceiling` | K14 | K14 máy vượt trần nhóm (Explorer 2 · Discoverer 3 · Scientist 4); liệt kê từ và dòng |
+| `rubric_lead_sentence` | K1, K3 | Scientist: câu đầu (`leadSentence`) mỗi đoạn; Discoverer: `sentence.en` của ô đầu tiên ở `explore_groups` đầu tiên. Có từ in đậm, có thuật ngữ mới của bài, hoặc dạng định nghĩa ("X is a/an …", "is/are called", "we call", "is known as"; VI "gọi là") |
+| `rubric_axis_question` | K5 | Discoverer, Scientist: không có dòng `> Câu hỏi trục: …` giữa `## Học` / `## Đọc` và `###` đầu tiên |
+| `rubric_number_density` | K16 | Hơn một con số trong một đoạn (Scientist) hay một ô (câu chính + ví dụ, Discoverer). Chỉ tính số viết bằng chữ số hoặc từ 10 trở lên (two, three bình thường không tính), cùng một số hai lần là một |
+
+Test: `test/terms.test.ts` (từ, gộp gốc, thứ tự học, hai bài giả, nhóm khác, CLI), `test/rubric.test.ts` (mỗi mã một ca trượt một ca đạt, validate trên bản chép chủ đề: 0 lỗi mới, exit 0).
+
 ## Kiểm thử
 
 ```sh
@@ -1037,7 +1075,7 @@ Chữ hiển thị không đổi; chỉ chữ đưa vào engine được chuẩn
 ## Thư mục
 
 ```
-src/cli.ts                 điểm vào, đọc cờ (validate, import, ids, tts, build, images, fetch-model)
+src/cli.ts                 điểm vào, đọc cờ (validate, import, ids, terms, tts, build, images, fetch-model)
 src/tts/command.ts         lệnh tts
 src/tts/kokoro-en.ts       Kokoro qua kokoro-js; kokoro-model.ts: ghim commit, sha256, tải model
 src/tts/vieneu-vi.ts       VieNeu qua tts-vi/vieneu_vi.py serve (JSON-lines, seed theo chữ)
@@ -1050,6 +1088,9 @@ src/validate/command.ts    lệnh validate (JSON); age-rules.ts: luật theo nh�
 src/markdown/              validate, import, ids trên markdown (SK-027): syntax.ts đọc dòng, convert.ts ra JSON + số dòng,
                            check.ts ba bước, files.ts tìm file và gốc nội dung, ids.ts, command.ts,
                            syllabus.ts kiểm <thư mục>/syllabus.json khi validate thư mục (SK-030)
+src/terms/                 SK-128: words.ts từ và gốc, collect.ts chữ bé đọc, analyze.ts K14 một bài, group.ts thứ tự học,
+                           report.ts + command.ts lệnh terms, context.ts dùng trong validate; validate/rubric.ts cảnh báo rubric
+data/                      common-words-en.txt, non-concept-words-en.txt (SK-128, tự soạn, ghi nguồn ở đầu file)
 src/validate/format-renderers.ts  bảng format → bản app đầu tiên hiện được (format_not_rendered)
 src/images/                ảnh (SK-033): slots.ts khoá hình, từ khoá, brief dùng lại; license.ts quy tắc giấy phép;
                            selection.ts file chọn ảnh + same_as; sources.ts Commons/Openverse; net.ts HTTP, throttle, hạn mức;

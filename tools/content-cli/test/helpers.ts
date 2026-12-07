@@ -17,6 +17,8 @@ export const LESSON_FILE = path.join(FIXTURE_DIR, "01-thuc-an-cho-ta-nhung-gi.js
  *   passes it since 15/11 (q2 asks "nutrients", a core word). The SK-047 tests in
  *   test/age-rules.test.ts use the real file.
  * multi_choice_correct_spread stays: lesson 1 has one multi_choice, so it never fires on it.
+ * - SK-128 rubric_warnings: five more warnings of the markdown path, on unless rules.json turns them off;
+ *   test/rubric.test.ts and test/terms.test.ts use the real file.
  * - SK-081 `topic` (topic-level rules): the one-lesson fixture topic has no ## Lộ trình, so every
  *   run would add topic_route_missing; test/topic-route.test.ts uses the real file.
  */
@@ -29,7 +31,8 @@ export function withoutLaterWarnings<T extends Record<string, any>>(rules: T): T
     delete group?.authoring?.vocab_item_uses_lesson_word;
     // SK-069 warnings that are on unless rules.json turns them off.
     // SK-084 hint warnings, on unless rules.json turns them off (lesson 1 q5 names its answers in the hint).
-    if (group?.authoring) Object.assign(group.authoring, { key_point_picture: false, alt_max_words_en: 1000, hint_warnings: false });
+    // SK-128: the rubric_* warnings (markdown only) are on by default too.
+    if (group?.authoring) Object.assign(group.authoring, { key_point_picture: false, alt_max_words_en: 1000, hint_warnings: false, rubric_warnings: false });
   }
   return copy;
 }

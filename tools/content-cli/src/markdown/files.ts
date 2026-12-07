@@ -27,7 +27,7 @@ export type Discovery =
 
 const isTopicDir = (dir: string) => existsSync(path.join(dir, TOPIC_FILE));
 
-function topicDirsUnder(dir: string): string[] {
+export function topicDirsUnder(dir: string): string[] {
   const out: string[] = [];
   const visit = (current: string) => {
     if (isTopicDir(current)) out.push(current);

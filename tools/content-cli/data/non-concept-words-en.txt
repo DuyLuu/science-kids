@@ -1,0 +1,55 @@
+# non-concept-words-en.txt (SK-128): ordinary English words that are above A2 but name NO science
+# concept (docs/learning-philosophy.md section 6, "Luật đếm 1.1": fuel, squeeze, swell). The terms
+# report never counts them as "thuật ngữ ứng viên" (even when bold or in the vocabulary list), but
+# still shows them under "từ lạ khác" so a reviewer can judge whether a child knows them.
+# One word per line, base form (stemmed like common-words-en.txt). Add a line when a lesson shows
+# a plain word the report wrongly counts as a term; never add a concept name (nebula, fusion...).
+#
+# Source and licence: written from scratch for this repo by the dev agent (07/12/2026); no
+# third-party list. Seeded from the plain words the content-editor listed as "may be outside
+# Starters/Movers/Flyers" in the Scientist #2 lesson notes (fuel, squeeze, swell, clump, shrink...).
+fuel
+squeeze
+swell
+shrink
+clump
+puff
+crash
+glow
+huge
+enormous
+gigantic
+tiny
+explode
+explosion
+scatter
+spread
+burst
+drift
+pile
+bunch
+bundle
+tight
+loose
+gentle
+steady
+slowly
+suddenly
+gradually
+enough
+huge
+rare
+common
+simple
+mostly
+nearly
+almost
+roughly
+about
+exactly
+perhaps
+maybe
+likely
+unlikely
+eggshell
+yolk

@@ -218,6 +218,10 @@
           "description": "SK-069 mục 7: false tắt cảnh báo key_point_picture (ghép ảnh ý chính ở màn Tổng kết như app). Thiếu khoá = true (bật)",
           "type": "boolean"
         },
+        "rubric_warnings": {
+          "description": "SK-128: false tắt năm cảnh báo rubric_sentence_length, rubric_term_ceiling, rubric_lead_sentence, rubric_axis_question, rubric_number_density (K1, K5, K6, K14, K16 của learning-philosophy mục 6; chỉ markdown). Thiếu khoá = true (bật)",
+          "type": "boolean"
+        },
         "image_max_per_run": {
           "description": "SK-069 mục 9 (TEMPLATE luật 11): số lần tối đa một ảnh hiện trong một lượt Khởi động + Quiz (hình câu app ẩn không tính); vượt thì cảnh báo image_reused lý do twice_in_run. Thiếu khoá = mặc định của content-cli (IMAGE_MAX_PER_RUN_BY_AGE: Explorer 2, Discoverer và Scientist 1). Ảnh vừa là lựa chọn vừa là thẻ của câu khác (option_and_card) báo ở mọi ngưỡng",
           "type": "integer",

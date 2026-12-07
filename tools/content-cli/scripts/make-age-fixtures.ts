@@ -144,7 +144,7 @@ const scientistLesson = lesson(210, scientistTopic.id, "fixture-scientist-lesson
 
 // SK-101: a Scientist lesson reads (read_passage first in learn: 3 paragraphs of 50 EN words, 150 in
 // all, the lower bound), has a home experiment (the topic needs at least one) and one open question.
-const sentence = "Green leaves catch light and help the plant make food.";
+const sentence = "Green leaves catch light and help a plant make food.";
 const paragraph = (key: string) => ({ key, text: sp(Array.from({ length: 5 }, () => sentence).join(" "), "Lá xanh hứng ánh sáng giúp cây làm ra thức ăn."), image: img("A green leaf", "Chiếc lá xanh") });
 const pick = (key: string, en: string, vi: string) => ({ key, label: sp(en, vi), image: img(en, vi) });
 scientistLesson.learn.unshift({ id: uuid(240), key: "read", type: "read_passage", version: 1, paragraphs: [paragraph("read_p1"), paragraph("read_p2"), paragraph("read_p3")] });
