@@ -20,13 +20,15 @@ en: I can find land and water on Earth.
 vi: Em chỉ ra được phần đất và phần nước trên Trái Đất.
 
 ## Ý chính
-1.en: Earth's surface has land and water.
-1.vi: Bề mặt Trái Đất có phần đất và phần nước.
-2.en: A globe is a small model of Earth.
-2.vi: Quả địa cầu là mô hình thu nhỏ của Trái Đất.
-3.en: Water covers most of Earth's surface.
-3.vi: Nước phủ phần lớn bề mặt Trái Đất.
+1.en: We live on land, the dry part of Earth.
+1.vi: Mình sống trên đất, phần khô ráo của Trái Đất.
+2.en: A small copy of Earth shows land and water.
+2.vi: Bản sao thu nhỏ của Trái Đất cho thấy đất và nước.
+3.en: Water covers most of Earth's outside.
+3.vi: Nước phủ phần lớn phần ngoài cùng của Trái Đất.
 > "Land" dịch là "đất", "phần đất" trong cả bài, không dịch là "đất liền" (xem ghi chú ở Tiêu đề).
+> K1–K16 (SK-131, 07/12): bậc dựng lại theo luật 6 (trượt 5 tiêu chí nặng: K1, K3, K5, K8, K10); làm ở mức viết lại chữ Học, ý chính, Quiz, Thưởng và đổi một lựa chọn (q2: "cloud" thành "ball"), giữ Chơi, ảnh, thứ tự ô; trước trượt 10/16 (K1, K3, K5, K8, K10, K11, K12, K13, K15, K16) → sau 0/16; K14 = 3 (surface, globe, model); `land`, `sea`, `island`, `lake` là từ quen (danh sách từ thường), không đếm. Ý chính cũ nêu tên ("A globe is a small model of Earth": che hai tên thì mất nghĩa; "Earth's surface" làm mất nghĩa khi che) → nay không có thuật ngữ nào, mỗi ý một điều bé nói lại được; tên `surface`, `globe`, `model` đứng sau phần tả ở câu chính của ô (K3). K11: câu "định nghĩa → tên" chỉ có q2 (Từ mới); w1, w2 không phải định nghĩa.
+> Ghép ý chính (đếm tay, nhãn + câu chính của ô; `validate --key-points` sẽ xác nhận): ý 1 ↔ ô Land (năm từ chung: live, land, dry, part, earth); ý 2 ↔ ô Globe (ba: small, copy, earth; hai ô kia chỉ hai) — chênh một, nhờ dev chạy máy xác nhận; ý 3 ↔ ô Water (năm: water, cover, most, earth, outside).
 
 ## Khởi động
 
@@ -115,7 +117,8 @@ feedback_true.vi: Trong nước biển có rất nhiều muối.
 
 ## Học
 
-> Ba ô ứng với ba ý chính, từ cụ thể tới trừu tượng: ô Phần đất và ô Phần nước dạy ý một; câu của ô Phần nước dạy ý ba; ô Quả địa cầu dạy ý hai.
+> Câu hỏi trục: Where do we find land and water on Earth? · Em tìm đất và nước ở đâu trên Trái Đất?
+> SK-131 (07/12): ba ô ứng với ba ý chính: ô Land (ý một), ô Globe (ý hai), ô Water (ý ba); thứ tự ba ô giữ (Land, Water, Globe). Ô Land đặt câu hỏi ("today: where are land and water?"), ô Water dẫn sang ô Globe ("next: how can we see it all?"), ô Globe trả lời ("so we can find both on it"). Câu chính mỗi ô tả bằng lời thường trước, tên (`surface`, `globe`, `model`) đứng sau (K3).
 > Không dùng `sentence_card`: app 0.1.0 chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên ở màn Học (như bài hai của *Ăn uống lành mạnh*). Ý ba được nhắc lại ở lời nhắn mở đầu của phần Chơi, rồi kiểm ở câu q5 và q6.
 
 ### explore
@@ -130,51 +133,54 @@ complete_when: all_seen
 label.en: Land
 label.vi: Phần đất
 color: nau_dat
-sentence.en: Land is the dry part of Earth's surface.
-sentence.vi: Đất là phần khô ráo trên bề mặt Trái Đất.
+sentence.en: We live on land, the dry part of Earth.
+sentence.vi: Mình sống trên đất, phần khô ráo của Trái Đất.
 image.brief: [ảnh] Phong cảnh trung du hoặc miền núi Việt Nam chụp từ xa: đồi chè hoặc ruộng, núi ở phía xa, vài mái nhà của làng; không thấy sông, hồ, ao hay biển; người (nếu có) ở xa, không nhận ra mặt; không có chữ. Từ khoá tìm ảnh (EN): hills tea plantation Vietnam village
 image.alt.en: Hills, mountains and a village
 image.alt.vi: Đồi, núi và làng quê
-examples.1.en: mountain
-examples.1.vi: núi
-examples.2.en: field
-examples.2.vi: cánh đồng
-examples.3.en: forest
-examples.3.vi: rừng
-examples.4.en: island
-examples.4.vi: đảo
-> "Đảo" để ở nhóm đất có chủ ý: câu q3 kiểm lại ý này (SK-079: phần Chơi thôi có món bẫy hòn đảo; thẻ vịnh Hạ Long ở giỏ Biển cho thấy nước quanh đảo là biển).
+examples.1.en: mountains and fields
+examples.1.vi: núi và cánh đồng
+examples.2.en: even an island is land
+examples.2.vi: hòn đảo cũng là đất
+examples.3.en: today: where are land and water?
+examples.3.vi: hôm nay: đất và nước nằm ở đâu?
+> "Đảo" để ở ô đất có chủ ý: câu q3 kiểm lại ý này (SK-079: phần Chơi thôi có món bẫy hòn đảo; thẻ vịnh Hạ Long ở giỏ Biển cho thấy nước quanh đảo là biển). SK-131 (07/12): ba ví dụ (trước bốn: mountain, field, forest, island); "forest" bỏ (không câu nào dùng), "mountains and fields" gộp một; ví dụ cuối là câu hỏi dẫn (K5).
 
 #### group explore_water
 label.en: Water
 label.vi: Phần nước
 color: cham
-sentence.en: Water covers most of Earth's surface.
-sentence.vi: Nước phủ phần lớn bề mặt Trái Đất.
+sentence.en: Water covers most of Earth's outside, its surface.
+sentence.vi: Nước phủ phần lớn phần ngoài cùng của Trái Đất, gọi là bề mặt.
 image.brief: [ảnh] Chụp từ máy bay hoặc flycam: một dòng sông uốn qua cánh đồng rồi đổ ra biển rộng; nước chiếm phần lớn khung hình; ưu tiên cửa sông ở Việt Nam; có thêm hồ hay đầm thì tốt; không dùng ảnh vệ tinh; không có chữ. Từ khoá tìm ảnh (EN): river mouth sea aerial
 image.alt.en: A river flowing into the sea
 image.alt.vi: Dòng sông chảy ra biển
 > SK-033 (9/11): alt cũ "A river, a lake and the sea" đổi theo ảnh thật, vì ảnh chụp có cả sông, hồ và biển trong một khung rất hiếm. Ba món ví dụ của ô vẫn là biển, sông, hồ.
-examples.1.en: sea
-examples.1.vi: biển
-examples.2.en: river
-examples.2.vi: sông
-examples.3.en: lake
-examples.3.vi: hồ
+examples.1.en: the sea is the biggest water
+examples.1.vi: biển là nơi nước rộng nhất
+examples.2.en: rivers and lakes, too
+examples.2.vi: còn có sông và hồ
+examples.3.en: next: how can we see it all?
+examples.3.vi: tiếp theo: làm sao em nhìn thấy tất cả?
+> SK-131 (07/12): ví dụ "the sea is the biggest water" cho câu q4 (K10: biển là nơi chứa nhiều nước nhất); sông và hồ gộp một ví dụ; ví dụ cuối là câu hỏi dẫn sang ô Globe (K5). Câu chính nay nói "outside, its surface": `surface` đứng sau phần tả (K3). Bài ba (câu w2 và từ `surface`) dựa vào chữ này.
 
 #### group explore_globe
 label.en: Globe
 label.vi: Quả địa cầu
 color: do_son
-sentence.en: A globe is a small model of Earth.
-sentence.vi: Quả địa cầu là mô hình thu nhỏ của Trái Đất.
+sentence.en: A small copy of Earth is a globe, a model.
+sentence.vi: Bản sao thu nhỏ của Trái Đất là quả địa cầu, một mô hình.
 image.brief: [ảnh] Một quả địa cầu kiểu tự nhiên (biển xanh dương chiếm phần lớn, đất xanh lá và nâu) trên giá, đặt trên bàn học, chụp ngang; quay về phía Đại Tây Dương (thấy châu Phi hoặc châu Mỹ), không thấy vùng Đông Nam Á kể cả ở mép; chữ in trên quả địa cầu nhỏ, không đọc được khi thu nhỏ thì được; không có logo hãng, không có người. Từ khoá tìm ảnh (EN): globe desk stand physical
 image.alt.en: A globe on a stand
 image.alt.vi: Quả địa cầu trên giá
-examples.1.en: blue for water
-examples.1.vi: màu xanh dương là nước
-examples.2.en: green and brown for land
-examples.2.vi: màu xanh lá và màu nâu là đất
+examples.1.en: like a toy plane, but of Earth
+examples.1.vi: như máy bay đồ chơi, nhưng là của Trái Đất
+examples.2.en: blue for water, green and brown for land
+examples.2.vi: màu xanh dương là nước, màu xanh lá và màu nâu là đất
+examples.3.en: so we can find both on it
+examples.3.vi: vậy em tìm được cả hai trên đó
+> SK-131 (07/12): ví dụ so sánh lên đầu (máy bay đồ chơi, K4; cùng ví dụ của từ `model` và gợi ý q2); hai ví dụ màu gộp một (trước hai ví dụ riêng); ví dụ cuối trả lời câu hỏi trục (K5).
+> [CẦN KIỂM] So sánh quả địa cầu với máy bay đồ chơi: cả hai là bản nhỏ giống vật thật. Đúng ở điểm "nhỏ hơn, giống thật"; khác ở chỗ máy bay đồ chơi thường chỉ giống hình dáng ngoài, còn quả địa cầu vẽ cả biển và đất. Bé không suy ra "quả địa cầu bay được": không có ý đó trong câu.
 > Màu theo quả địa cầu tự nhiên (loại vẽ núi, đồng bằng). Quả địa cầu hành chính tô mỗi quốc gia một màu, nhưng biển vẫn màu xanh dương.
 
 ### new_words
@@ -285,16 +291,17 @@ id: 512b4dbe-0da7-4a9b-ada8-54d130e0d6b5
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which one is land, not water?
-prompt.vi: Nơi nào là đất, không phải nước?
+prompt.en: Which one is land?
+prompt.vi: Nơi nào là đất?
 image.brief: Dùng lại hình `explore_water`. Từ khoá tìm ảnh (EN): river mouth sea aerial
 image.alt.en: A river flowing into the sea
 image.alt.vi: Dòng sông chảy ra biển
 > Hình câu hỏi là cảnh có cả đất (cánh đồng) và nước (sông, biển), không giống hình lựa chọn nào.
-hint.en: Land is dry. Where can you walk?
-hint.vi: Đất thì khô ráo. Em đi bộ được ở đâu?
-explanation_correct.en: Mountains, hills and fields are all dry land.
-explanation_correct.vi: Núi, đồi và cánh đồng đều là phần đất khô.
+> SK-131 (07/12): dựa trên ô Land ("mountains and fields", "we live on land"). Câu hỏi bỏ "không phải nước" (K11: không phủ định; hai lựa chọn kia vẫn là nước nên đáp án không đổi, `version` giữ). Gợi ý cũ "Land is dry" chép câu chính cũ; mới trỏ việc đi bộ không cần thuyền (K12). Giải thích đúng cũ chỉ liệt kê; mới nói vì sao (K13).
+hint.en: Where can you walk, without a boat?
+hint.vi: Em đi bộ được ở đâu, mà không cần thuyền?
+explanation_correct.en: Mountains are dry, so we can walk on them.
+explanation_correct.vi: Núi khô ráo, nên mình đi bộ trên núi được.
 explanation_wrong.en: You can walk up a mountain, because it is land.
 explanation_wrong.vi: Em đi bộ lên núi được, vì núi là đất.
 
@@ -329,7 +336,7 @@ image.alt.vi: Ngọn núi xanh
 ### q2
 id: 0738653a-09ce-47e3-ad9e-a6b21390eee2
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -341,11 +348,12 @@ sentence.vi: Quả địa cầu là {1} thu nhỏ của Trái Đất.
 answers: q2_model
 hint.en: A toy plane is like a real one, but small.
 hint.vi: Máy bay đồ chơi giống máy bay thật, nhưng nhỏ hơn.
-explanation_correct.en: A model looks like the real thing, only smaller.
-explanation_correct.vi: Mô hình giống vật thật, chỉ nhỏ hơn.
+explanation_correct.en: A toy plane is a model, too. It looks real, but small.
+explanation_correct.vi: Máy bay đồ chơi cũng là mô hình. Nó trông như thật, nhưng nhỏ.
 explanation_wrong.en: A globe shows Earth's shape, only much smaller.
 explanation_wrong.vi: Quả địa cầu có hình Trái Đất, chỉ nhỏ hơn nhiều.
 > Gợi ý nối với câu ví dụ của từ `model` (máy bay đồ chơi), không nói thẳng đáp án.
+> SK-131 (07/12): dựa trên ô Globe ("like a toy plane, but of Earth"). Giải thích đúng cũ chép định nghĩa; mới dùng lại máy bay đồ chơi (K13). Lựa chọn sai "cloud" (lấp chỗ, K11) đổi thành "ball" (bé có thể nghĩ quả địa cầu là quả bóng nhỏ); `version` 2.
 
 #### bank q2_piece
 label.en: piece
@@ -363,14 +371,15 @@ image.brief: Dùng lại hình `model`. Từ khoá tìm ảnh (EN): model airpla
 image.alt.en: A small model plane in a hand
 image.alt.vi: Mô hình máy bay nhỏ trong tay
 
-#### bank q2_cloud
-label.en: cloud
-label.vi: đám mây
-feedback.en: A cloud floats in the sky above Earth.
-feedback.vi: Mây bay lơ lửng trên bầu trời.
-image.brief: [ảnh] Một đám mây trắng lớn trên nền trời xanh, chụp ngửa lên; không thấy đất, cây hay nhà; không có chữ. Từ khoá tìm ảnh (EN): cloud white blue sky
-image.alt.en: A white cloud in the sky
-image.alt.vi: Đám mây trắng trên trời
+#### bank q2_ball
+label.en: ball
+label.vi: quả bóng
+feedback.en: A ball is round, but it is not a copy of Earth.
+feedback.vi: Quả bóng tròn, nhưng không phải bản sao của Trái Đất.
+image.brief: Dùng lại hình `q2_sphere` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem` (quả bóng cao su đen trên cỏ, Commons, CC0). Từ khoá tìm ảnh (EN): black rubber ball grass plain
+image.alt.en: A round black rubber ball
+image.alt.vi: Quả bóng cao su đen tròn
+> SK-131 (07/12): thay thẻ `q2_cloud` (đám mây, không bé nào nghĩ vậy). Hình cũ của `q2_cloud` (mây trắng trên trời xanh) thôi dùng ở câu này; các bài khác còn "Dùng lại hình `q2_cloud`" ở bài này thì giữ mục chọn ảnh cũ (designer kiểm).
 > Hình thẻ từ tả nghĩa của từ, không phải hình của câu. Thẻ `q2_model` dùng lại hình của từ vựng `model`, khớp với gợi ý "máy bay đồ chơi".
 
 ### q3
@@ -385,9 +394,9 @@ image.alt.en: Earth seen from space
 image.alt.vi: Trái Đất nhìn từ vũ trụ
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-hint.en: Land is dry. Where can you walk?
-hint.vi: Đất thì khô ráo. Em đi bộ được ở đâu?
-> Rà chữ 9/11: gợi ý cũ "Em có thể dựng nhà ở đâu?" dẫn sang nhà nổi trên sông, bè trên hồ; nay dùng lại gợi ý của câu q1.
+hint.en: Think of a place for walking, not swimming.
+hint.vi: Em nghĩ tới nơi để đi bộ, không phải để bơi nhé.
+> Rà chữ 9/11: gợi ý cũ "Em có thể dựng nhà ở đâu?" dẫn sang nhà nổi trên sông, bè trên hồ. SK-131 (07/12): gợi ý "Land is dry…" (dùng lại của q1) chép câu chính cũ; mới trỏ cảnh đi bộ, không bơi (K12). Dựa trên ô Land ("even an island is land").
 explanation_correct.en: People build houses and grow food on islands.
 explanation_correct.vi: Trên đảo, người ta xây nhà và trồng trọt.
 explanation_wrong.en: An island has water around it, but it is land.
@@ -448,9 +457,9 @@ image.alt.vi: Cốc đầy nước
 > Hình câu hỏi gợi ý "chứa nước" mà không nghiêng về nơi nào. Không dùng ảnh Trái Đất hay quả địa cầu ở câu này, vì ảnh đó cho thấy ngay biển rộng nhất.
 hint.en: Think about size. Which one is the biggest?
 hint.vi: Em nghĩ về độ rộng nhé. Nơi nào rộng nhất?
-explanation_correct.en: Most of Earth's water is in the sea.
-explanation_correct.vi: Phần lớn nước trên Trái Đất nằm ở biển.
-> [CẦN KIỂM] "Phần lớn nước trên Trái Đất nằm ở biển": biên tập nhớ khoảng chín mươi bảy phần trăm nước trên Trái Đất nằm ở đại dương. Bài một gọi chung biển và đại dương là "biển"; bài hai mới tách đại dương.
+explanation_correct.en: The sea goes on and on. It holds the most water.
+explanation_correct.vi: Biển trải dài mãi. Biển chứa nhiều nước nhất.
+> SK-131 (07/12): dựa trên ô Water ("the sea is the biggest water"). Giải thích đúng cũ nói "phần lớn nước trên Trái Đất nằm ở biển" (số liệu chưa dạy ở ô nào, K10; ghi chú [CẦN KIỂM] chín mươi bảy phần trăm bỏ theo); mới dùng độ rộng của biển (K13).
 explanation_wrong.en: The sea is much bigger than a lake.
 explanation_wrong.vi: Biển rộng hơn hồ rất nhiều.
 
@@ -495,10 +504,11 @@ prompt.vi: Ngón tay Mai chạm vào gì nhiều hơn?
 image.brief: [ảnh] Chụp cận bàn tay cầm một quả địa cầu nhỏ, thấy châu Mỹ hoặc châu Phi, không thấy vùng Đông Nam Á, không thấy mặt người. Từ khoá tìm ảnh (EN): hand holding globe
 image.alt.en: A hand holds a small globe
 image.alt.vi: Bàn tay cầm quả địa cầu nhỏ
-hint.en: Remember: what covers most of Earth's surface?
-hint.vi: Nhớ lại nhé: thứ gì phủ phần lớn bề mặt Trái Đất?
-explanation_correct.en: Blue water covers most of the globe and of Earth.
-explanation_correct.vi: Nước xanh dương phủ phần lớn quả địa cầu và Trái Đất.
+hint.en: Think of the globe in the picture, turning slowly.
+hint.vi: Em nghĩ tới quả địa cầu trong hình, đang quay chậm nhé.
+explanation_correct.en: Blue is water, and a globe is mostly blue.
+explanation_correct.vi: Màu xanh dương là nước, mà quả địa cầu phần lớn là màu xanh dương.
+> SK-131 (07/12): dựa trên ô Globe ("blue for water") và ô Water. Gợi ý cũ là câu hỏi mà câu trả lời chính là đáp án ("what covers most of Earth's surface?"; trái SK-047); mới chỉ trỏ cảnh quả địa cầu quay (K12). Giải thích đúng cũ chép ý chính ba; mới dùng màu trên quả địa cầu (K13).
 explanation_wrong.en: Water covers most of Earth, and most of a globe.
 explanation_wrong.vi: Nước phủ phần lớn Trái Đất, và cả quả địa cầu.
 > Câu vận dụng ý ba vào một trò chơi quen ở lớp học. "More often" ngầm hiểu Mai chơi nhiều lần. Nếu tester thấy chưa rõ thì thêm câu "She plays many times.", rồi rút chữ ở chỗ khác để màn vẫn trong ba mươi từ.
@@ -560,12 +570,13 @@ answer: false
 hint.en: Think of a globe turning on its stand.
 hint.vi: Em nghĩ tới quả địa cầu xoay trên giá nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ hỏi "màu nào nhiều nhất", câu trả lời (xanh dương, tức nước) là lời bác bỏ. Gợi ý mới chỉ chỗ có bằng chứng (quả địa cầu, câu q5), bé tự nhìn và so.
-explanation_correct.en: We live on land, but water covers most of Earth.
-explanation_correct.vi: Mình sống trên đất, nhưng nước phủ phần lớn Trái Đất.
+explanation_correct.en: Na lives on land. But a globe is mostly blue water.
+explanation_correct.vi: Na sống trên đất. Nhưng quả địa cầu phần lớn là nước xanh dương.
 explanation_wrong.en: A globe shows more blue water than land.
 explanation_wrong.vi: Quả địa cầu có phần nước nhiều hơn phần đất.
 feedback_true.en: Where we live is only one small part of Earth.
 feedback_true.vi: Nơi mình sống chỉ là phần nhỏ của Trái Đất.
+> SK-131 (07/12): dựa trên ô Water và ô Globe. Giải thích đúng cũ chép lại lời Na và ý chính ba; mới chỉ vào quả địa cầu (K13). Hint, `feedback_true`, giải thích sai giữ (K12, K13 đạt).
 > DOK 3: bắt lỗi một lập luận (nơi mình sống là đất, nên nghĩ cả Trái Đất phần lớn là đất). Gợi ý chỉ vào bằng chứng (quả địa cầu), không nói thẳng đáp án.
 
 ## Từ vựng
@@ -658,8 +669,9 @@ name.en: Ha Long Bay
 name.vi: Vịnh Hạ Long
 tag.en: Land and water
 tag.vi: Đất và nước
-fact.en: Ha Long Bay has more than a thousand islands. Each one has sea all around it. Greece and Norway have thousands of islands, too.
-fact.vi: Vịnh Hạ Long có hơn một nghìn hòn đảo. Hòn đảo nào cũng có biển bao quanh. Hy Lạp và Na Uy cũng có hàng nghìn hòn đảo.
+fact.en: Ha Long Bay has too many islands to count easily. Each one has sea all around it. Greece and Norway have lots of islands, too.
+fact.vi: Vịnh Hạ Long có nhiều hòn đảo đến mức khó đếm. Hòn đảo nào cũng có biển bao quanh. Hy Lạp và Na Uy cũng có rất nhiều hòn đảo.
+> SK-131 (07/12): K16. Bản cũ có hai số lớn ("hơn một nghìn", "hàng nghìn") không mốc bé hình dung; bỏ số, giữ ý "nhiều đến mức khó đếm". Cần chạy lại `tts` EN và VI của thẻ. Ghi chú [CẦN KIỂM] dưới về số đảo vẫn giữ để người duyệt biết cơ sở của "khó đếm".
 > [CẦN KIỂM] Số đảo ở vịnh Hạ Long: biên tập nhớ tài liệu UNESCO ghi khoảng một nghìn sáu trăm đảo lớn nhỏ, có nguồn ghi gần hai nghìn khi tính cả vùng rộng hơn. Viết "hơn một nghìn" để đúng với cả hai cách đếm.
 > SK-063 (22/11, tester lượt 1, bảng G5 dòng 5): thêm câu ba, để Hạ Long không là ví dụ duy nhất của ý "đảo là phần đất có biển bao quanh". Thẻ, tên, hình giữ. **Chạy lại `tts`** cho `fact` (EN và VI). [CẦN KIỂM] Hy Lạp có khoảng sáu nghìn đảo lớn nhỏ, Na Uy có rất nhiều đảo ven bờ (biên tập nhớ, con số tuỳ cách đếm); câu chỉ nói "hàng nghìn". Nghe thử giọng EN đọc "Norway", giọng VI đọc "Na Uy".
 > Nghe thử giọng EN đọc "Ha Long Bay".
@@ -669,6 +681,7 @@ image.alt.vi: Các hòn đảo ở vịnh Hạ Long
 
 ## Ghi chú cho hoạ sĩ
 
+> SK-131 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt. Ảnh giữ, không ảnh mới. **Đổi một chỗ ảnh:** thẻ `q2_ball` (câu q2) dùng lại hình `q2_sphere` của *Hệ Mặt Trời* bài 1 (vòng 2: không dùng `w1_ball`, hình ghép 5:2 trùng lựa chọn w1); hình `q2_cloud` (mây trắng) không còn ở câu q2 nhưng **giữ mục chọn ảnh** vì `am-thanh-quanh-ta/02`, `anh-sang-bong-va-cau-vong/08` còn "Dùng lại hình `q2_cloud`". Thứ tự ô Học giữ; chữ ba ô và ví dụ đổi, `alt` giữ đúng ảnh.
 > SK-033 (9/11): hình của bài là ảnh chụp thật (hoặc hình vẽ gần thực tế) từ nguồn miễn phí cho phép dùng thương mại; không lấy hình AI từ nguồn ngoài, không dùng hình hoạt hình, giấy cắt. Duy chốt 10/11: đồ vật không có ảnh miễn phí hợp lệ thì designer vẽ minh hoạ gần thực tế (brief `[hình vẽ]`), cảnh khó thì ghép từ ảnh có sẵn (`[sơ đồ ghép ảnh]`); hình không có chữ. Bài này chưa có hình tự vẽ hay hình ghép. Mục này nay dành cho người chọn ảnh và designer (designer làm khung đặt ảnh trên mảnh giấy, style E). Bài này là bài thử của đường ảnh. Luật chung: TEMPLATE mục A, đoạn **Hình**.
 
 - **Bản đồ và quả địa cầu** (Duy chốt 9/11, SK-031): ảnh có bản đồ hoặc quả địa cầu thấy vùng Đông Nam Á chỉ dùng bản đồ chính thức của Việt Nam (nguồn nhà nước), đủ quần đảo Hoàng Sa, Trường Sa, và qua duyệt pháp lý. Bài này không có ảnh như vậy:
@@ -706,7 +719,7 @@ image.alt.vi: Các hòn đảo ở vịnh Hạ Long
 - **Dùng lại trong bài** (bốn mươi sáu chỗ có hình, hai mươi hai ảnh):
   - ảnh `surface`: câu hỏi w1, q3;
   - ảnh `explore_land`: câu hỏi q6, lựa chọn q5 "đất", từ `land`;
-  - ảnh `explore_water`: câu hỏi q1;
+  - ảnh `explore_water`: câu hỏi q1; thẻ `q2_water` của *Núi lửa* (bài 4, SK-131 vòng 2);
   - ảnh `explore_globe`: câu hỏi q2, từ `globe`;
   - ảnh `tray_sea`: câu hỏi w2, lựa chọn q1, q4, q5 "nước", từ `sea`;
   - các ảnh kệ Chơi khác: lựa chọn q1, q3, q4, từ `island`, `lake`;

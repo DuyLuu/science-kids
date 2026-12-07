@@ -278,16 +278,6 @@
     "vocab.core": {
       "same_as": "learn.explore.explore_core"
     },
-    "vocab.layer": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Kue_lapis_-_driekleur_en_rozen.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Kue_lapis_-_driekleur_en_rozen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Kue lapis - driekleur en rozen",
-      "author": "Pudding4brains",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Kue_lapis_-_driekleur_en_rozen.jpg",
-      "note": "Khác ý brief. Alt đề xuất: EN «Layered cakes on a plate» · VI «Bánh nhiều lớp trên đĩa». Câu ví dụ đang gọi là bánh da lợn: đề xuất VI «Chiếc bánh này có nhiều lớp.» và EN tương ứng (content-editor quyết)."
-    },
     "vocab.rock": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Van_Long_Nature_Reserve_Lowland_Wetland_Halong_Bay_Ninh_Binh_Limestone_Karst_Red_River_Delta_(36883).jpg",
@@ -299,15 +289,6 @@
     },
     "vocab.centre": {
       "same_as": "q5.q5_middle"
-    },
-    "vocab.melt": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Candles_001_rebalanced.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Candles_001_rebalanced.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Candles 001 rebalanced",
-      "author": "user:95jb14",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Candles_001_rebalanced.jpg"
     },
     "w2": {
       "source": "Wikimedia Commons",

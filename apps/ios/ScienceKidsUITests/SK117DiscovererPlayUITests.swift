@@ -40,6 +40,15 @@ import XCTest
 /// - `testEveryBatch4LessonOpensItsPlay` (6 lessons), `testEveryBatch5LessonOpensItsPlay` (7):
 ///   each opened right at Chơi shows its baskets or its board.
 ///
+/// SK-131 (pack `2e2a56aee253`, 07/12): *Earth's surface* (`new-earth-surface`, bundled) rewritten
+/// to the K1–K16 rubric (SK-125 lô 1; words, hints, one card of q2 in lessons 1 and 4, two
+/// lesson 3 and four lesson 4 words left).
+///
+/// - `testEarthLesson3StackToReward`: lesson 3 *Inside the Earth* (`stack` of 3 tiers on a
+///   background picture) from Khởi động to Thưởng.
+/// - `testEarthLesson4BasketsToReward`: lesson 4 *Volcanoes* (two baskets; q2 bank with the new
+///   card, q4 `multi_choice` with a renamed choice) to Thưởng.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -163,6 +172,33 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         check.tap()
         A2Lesson.tap(app, "lesson.play.done", timeout: 10)
         quizToReward(lesson, in: app, shotPrefix: "sk117-r14")
+    }
+
+    // MARK: SK-131
+
+    func testEarthLesson3StackToReward() throws {
+        let lesson = try lesson("new-earth-surface", 3)
+        XCTAssertEqual(lesson.playLayout, "stack", "be-mat-trai-dat lesson 3 plays a stack board")
+        playToReward(lesson, shotPrefix: "sk131-e3")
+    }
+
+    func testEarthLesson4BasketsToReward() throws {
+        let lesson = try lesson("new-earth-surface", 4)
+        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "be-mat-trai-dat lesson 4 plays baskets")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "multi_choice" }, "be-mat-trai-dat lesson 4 has a multi_choice question")
+        let groups = Set(lesson.sortCards.map(\.group))
+        XCTAssertFalse(groups.isEmpty, "be-mat-trai-dat lesson 4: cards in baskets")
+        let app = PackPlay.launch(openLesson: lesson.id)
+        PackPlay.warmup(lesson, in: app)
+        A2Lesson.learn(app)
+        for group in groups.sorted() {
+            XCTAssertTrue(app.buttons["lesson.sort.basket.\(group)"].waitForExistence(timeout: 10),
+                          "basket \(group); \(A2Lesson.screenNow(app))")
+        }
+        usleep(PlayDrag.settle)
+        PackPlay.shot(self, "sk131-e4-00-baskets")
+        PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug)
+        quizToReward(lesson, in: app, shotPrefix: "sk131-e4")
     }
 
     func testEveryBatch4LessonOpensItsPlay() throws {

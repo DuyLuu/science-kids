@@ -28,11 +28,12 @@ vi: Em kể được vì sao có động đất và sóng thần.
 1.en: Earth's crust is broken into giant pieces called plates.
 1.vi: Vỏ Trái Đất bị chia thành những mảng rất lớn.
 > [CẦN KIỂM] Câu "vỏ Trái Đất chia thành mảng" là cách giản lược. Theo hiểu biết của biên tập, mảng gồm vỏ Trái Đất và phần trên cùng của lớp manti (thạch quyển). Chuyên môn xác nhận cách nói này dùng được cho trẻ bảy đến chín tuổi. Cùng ý ở nhóm `explore_plates`, câu q2, câu q5 và từ `plate`.
-2.en: When plates slip suddenly, the ground shakes.
-2.vi: Khi các mảng trượt đột ngột, mặt đất rung lắc.
+2.en: When plates slip suddenly, the ground shakes. This is an earthquake.
+2.vi: Khi các mảng trượt đột ngột, mặt đất rung lắc. Đó là động đất.
 > [CẦN KIỂM] Cũng là cách giản lược. Động đất xảy ra khi đá hai bên một vết đứt gãy trượt đột ngột, phần lớn ở chỗ các mảng tiếp giáp nhau. Cũng có trận ở giữa một mảng, hoặc do núi lửa gây ra. Vì vậy bài chỉ nói "khi các mảng trượt", không nói "chỉ khi".
-3.en: An earthquake under the sea can make a tsunami.
-3.vi: Động đất dưới đáy biển có thể gây ra sóng thần.
+3.en: Under the sea, an earthquake can make giant waves. They are called a tsunami.
+3.vi: Dưới đáy biển, động đất có thể gây ra sóng rất lớn. Những con sóng ấy gọi là sóng thần.
+> K1–K16 (SK-131, 07/12): bậc viết lại chữ (nặng trượt K1, K4, K5, K8; ghi chú: K3 đạt vì ý chính một đã "mô tả trước, tên sau"); trước trượt 7/16 (K1, K4, K5, K8, K12 nhẹ, K13 nhẹ, K15 nhẹ) → sau 0/16; K14 = 3 (earthquake, tsunami, plate; `crust`, `mantle` đã học ở bài 3 nên không mới; shake, wave, sea floor là từ đời thường, không in đậm). Ý chính hai có thêm câu "Đó là động đất" để mỗi ý chỉ một thuật ngữ mới (K8); ý ba nói sóng trước, tên sau. Ghép ý chính: ý hai khớp ô Động đất, ý ba khớp ô Sóng thần (nhãn và câu ô đã đổi theo ý ba). Ô "Cùng người lớn" (G3) nằm ngoài chuỗi trả lời câu hỏi trục; ô Sóng thần là ô cuối của chuỗi khoa học.
 > Núi lửa phun hay đất đá sạt lở dưới biển cũng có thể gây ra sóng thần. Vì vậy bài nói "có thể", và không câu nào lấy núi lửa làm lựa chọn sai khi hỏi cái gì gây ra sóng thần (câu q3 có tàu lớn, mưa to làm lựa chọn sai).
 
 ## Khởi động
@@ -174,6 +175,8 @@ feedback_true.vi: Việt Nam và Nhật Bản đều ở châu Á.
 
 ## Học
 
+> Câu hỏi trục: What makes the ground and the sea move? · Cái gì làm mặt đất và biển chuyển động?
+> SK-131 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt. Chữ ô Học, ý chính, giải thích quiz đổi; ảnh giữ, không ảnh mới; không bỏ `id`. Cần chạy lại `tts`.
 > SK-063: bốn ô. Ba ô đầu ứng với ba ý chính, theo thứ tự của bảng kế hoạch: Các mảng (ý một), Động đất (ý hai), Sóng thần (ý ba). Ô thứ tư là **ô "Cùng người lớn"** (`explore_safe`, giữ key và hình cũ): nơi duy nhất của bài có câu an toàn (G3, bản rà 20/11 mục 1; như câu an toàn ở ô Học của Explorer *Núi, sông và biển* bài bốn tới sáu). Ô này không thành câu Khởi động, Quiz, không thành phần Chơi.
 > Đổi chữ (cần chạy lại `tts`): ví dụ của ô Các mảng (thêm ví dụ bốn), ô Động đất (ba ví dụ), ô Sóng thần (bốn ví dụ; "chạy lên chỗ cao" chuyển sang ô Cùng người lớn), cả ô Cùng người lớn (nhãn, câu, ví dụ). Khối `explore` lên `version` 2.
 > Sửa `tsunami_from_wind` (key mới của q6) ở ô Sóng thần (ví dụ hai và bốn), món bẫy "Sóng do gió thổi" ở phần Chơi.
@@ -200,12 +203,11 @@ image.alt.vi: Quả trứng luộc nứt vỏ
 > SK-033 (10/11): hình tự vẽ chỉ có quả trứng, nên brief đổi từ `[sơ đồ ghép ảnh]` sang `[hình vẽ]`, alt đổi theo (trước: "A cracked egg next to Earth" · "Quả trứng nứt vỏ cạnh Trái Đất"). Câu của ô vẫn nói vỏ Trái Đất; món ví dụ "like a cracked eggshell · giống vỏ trứng bị nứt" nói rõ quả trứng chỉ là vật để so.
 examples.1.en: like a cracked eggshell
 examples.1.vi: giống vỏ trứng bị nứt
-examples.2.en: under land and sea
-examples.2.vi: nằm dưới cả đất và biển
-examples.3.en: move very slowly
-examples.3.vi: chuyển động rất chậm
-examples.4.en: sometimes they slip suddenly
-examples.4.vi: có lúc trượt đột ngột
+examples.2.en: they move very slowly
+examples.2.vi: chúng chuyển động rất chậm
+examples.3.en: so, what happens when they slip?
+examples.3.vi: vậy, chuyện gì xảy ra khi chúng trượt?
+> SK-131 (07/12): còn ba ví dụ (K15). Bỏ "under land and sea" (ý "dưới đáy biển" nay nằm ở ô Sóng thần); ví dụ ba là câu hỏi dẫn sang ô Động đất (K5).
 > Ví dụ quả trứng chưa giống thật ở một chỗ: mảnh vỏ trứng nằm yên, còn các mảng của vỏ Trái Đất chuyển động rất chậm. Ví dụ ba nói rõ điều này. Ví dụ bốn (SK-063) nối sang ô Động đất: chuyển động chậm, rồi có lúc trượt đột ngột, đó là "vì sao có động đất" của Mục tiêu mới.
 > [CẦN KIỂM] "Chuyển động rất chậm": biên tập nhớ khoảng vài xăng-ti-mét mỗi năm, cỡ tốc độ móng tay mọc. Bài không đưa con số cho trẻ.
 > [CẦN KIỂM] Đường nứt trên hình Trái Đất phải vẽ theo ranh giới mảng thật, có người chuyên môn duyệt. Chưa có người duyệt thì chỉ vẽ quả trứng.
@@ -220,12 +222,14 @@ image.brief: [sơ đồ] Sơ đồ khối mặt cắt vỏ Trái Đất có mộ
 image.alt.en: Two plates slip and the ground shakes
 image.alt.vi: Hai mảng trượt làm mặt đất rung
 > SK-033 (9/11): ảnh thật không chụp được hai mảng trượt dưới đất, nên ô này dùng sơ đồ. Sơ đồ khối thường không có ngôi nhà như bản vẽ cũ, nên alt đổi "a house" thành "the ground" ("ngôi nhà" thành "mặt đất"). Câu của ô không đổi.
-examples.1.en: many are too small to feel
-examples.1.vi: nhiều trận nhỏ tới mức mình không cảm thấy
+examples.1.en: like a stuck drawer that suddenly slides
+examples.1.vi: giống ngăn kéo bị kẹt bỗng trượt ra
 examples.2.en: big ones make lamps swing
 examples.2.vi: trận lớn làm đèn treo đung đưa
 examples.3.en: most happen where plates meet
 examples.3.vi: phần lớn xảy ra ở chỗ các mảng gặp nhau
+> SK-131 (07/12): ví dụ một mới là so sánh đời thường cho "mảng bị kẹt rồi trượt đột ngột" (K4); ý "nhiều trận nhỏ không cảm thấy" gỡ khỏi ô (vẫn đúng, không còn dùng).
+> [CẦN KIỂM] So sánh ngăn kéo bị kẹt rồi bật trượt: cách nói quen thuộc cho "mảng bị kẹt, tích lực, rồi trượt". Chuyên môn xác nhận dùng được cho trẻ bảy đến chín tuổi.
 > SK-063: ba ví dụ nói về động đất trong tự nhiên. Bỏ hai ví dụ cũ "most are very small" (trùng ý ví dụ một) và "big ones make things fall" (ví dụ của misconception an toàn `quake_just_shaking`, nay không còn câu nào gắn). Ví dụ hai mở đường cho món "Đèn treo đung đưa" ở phần Chơi; ví dụ ba nối sang câu q1 (ảnh vết đứt gãy nơi hai mảng gặp nhau).
 > [CẦN KIỂM] "Nhiều trận nhỏ tới mức không cảm thấy": biên tập nhớ mỗi năm có rất nhiều trận động đất, phần lớn nhỏ tới mức chỉ máy đo mới ghi được. "Phần lớn động đất xảy ra ở chỗ các mảng gặp nhau": biên tập nhớ đúng, kể cả vành đai quanh Thái Bình Dương.
 > Rà chữ 9/11 (tester N4): không đặt ví dụ "có trận nhỏ ở Tây Nguyên" ngay dưới câu "Khi các mảng trượt đột ngột, mặt đất rung lắc" (Tây Nguyên nằm giữa một mảng, có ý kiến cho là các trận ở đó liên quan tới hồ thuỷ điện). Giữ cho chuyên gia: các trận động đất nhỏ ở vùng Kon Plông; nếu đưa lại thì chữ cho trẻ chỉ nói "Tây Nguyên", không nêu năm, độ lớn hay tên tỉnh [CẦN KIỂM].
@@ -234,19 +238,19 @@ examples.3.vi: phần lớn xảy ra ở chỗ các mảng gặp nhau
 label.en: Tsunami
 label.vi: Sóng thần
 color: cham
-sentence.en: An earthquake under the sea can make a tsunami.
-sentence.vi: Động đất dưới đáy biển có thể gây ra sóng thần.
+sentence.en: Under the sea, an earthquake can make giant waves.
+sentence.vi: Dưới đáy biển, động đất có thể gây ra sóng rất lớn.
 image.brief: [hình vẽ] Sơ đồ mặt cắt biển designer tự vẽ theo ý một sơ đồ public domain của USGS (bản trên Commons quá nhỏ cho đường ảnh, Duy 10/11 cho vẽ): dưới đáy biển mảng đại dương trượt xuống dưới mảng lục địa, chỗ vỡ sáng lên, mũi tên cho thấy nước phía trên bị đẩy dâng lên, trên mặt biển con sóng lan ra hai phía về bờ. Không có người, nhà hay thuyền, không có chữ. Không dùng ảnh chụp sóng thần thật: đó là cảnh thảm hoạ có người gặp nạn. Thẻ q4_tsunami, món tray_tsunami và từ vựng tsunami dùng lại hình này. Từ khoá tìm ảnh (EN): tsunami diagram generation NOAA
 image.alt.en: A big wave starts from the sea floor
 image.alt.vi: Con sóng lớn sinh ra từ đáy biển
 examples.1.en: the sea floor moves suddenly
 examples.1.vi: đáy biển chuyển động đột ngột
-examples.2.en: all the water above is pushed up
-examples.2.vi: cả khối nước phía trên bị đẩy lên
-examples.3.en: the sea may pull far back first
-examples.3.vi: biển có thể rút ra rất xa trước
-examples.4.en: not made by the wind
-examples.4.vi: không phải do gió thổi
+examples.2.en: like a hand pushing bath water
+examples.2.vi: giống bàn tay đẩy nước trong bồn tắm
+examples.3.en: not made by the wind
+examples.3.vi: không phải do gió thổi
+> SK-131 (07/12): còn ba ví dụ (K15). Ví dụ hai là so sánh đời thường cho "cả khối nước bị đẩy" (K4); bỏ "pull far back" (chi tiết thêm, không ô Chơi hay câu nào dùng; ý "nước rút" đã không còn ở phần nào khác ngoài ghi chú này). Ý "cả khối nước phía trên bị đẩy lên" vẫn ở giải thích q3.
+> [CẦN KIỂM] So sánh bàn tay đẩy nước trong bồn tắm: đáy biển trượt đẩy cả khối nước, khác sóng gió chỉ làm động lớp mặt. Chuyên môn xác nhận.
 > SK-063: bốn ví dụ nói sóng thần sinh ra thế nào (tự nhiên). Ví dụ "go up to high ground" · "chạy lên chỗ cao" chuyển sang ô Cùng người lớn; ví dụ "strong shaking near the sea" (dấu hiệu để chạy) bỏ. Ví dụ ba giữ ý "nước rút xa" như một hiện tượng của sóng thần, không kèm lời khuyên. Ví dụ hai và bốn sửa `tsunami_from_wind`.
 > [CẦN KIỂM] Sóng thần làm chuyển động cả khối nước từ đáy lên mặt; sóng do gió chỉ làm động lớp nước gần mặt biển. Nước biển không phải lúc nào cũng rút trước khi sóng tới, nên ví dụ ba nói "có thể".
 
@@ -396,8 +400,8 @@ hint.en: Plates slip under our feet. What do we feel?
 hint.vi: Các mảng trượt ngay dưới chân mình. Mình cảm thấy gì?
 explanation_correct.en: Plates slip, and the shaking spreads through the ground.
 explanation_correct.vi: Các mảng trượt, rung lắc lan khắp mặt đất.
-explanation_wrong.en: When plates slip, the ground shakes.
-explanation_wrong.vi: Khi các mảng trượt, mặt đất rung lắc.
+explanation_wrong.en: Plates slip suddenly, like a stuck drawer. The ground shakes.
+explanation_wrong.vi: Các mảng trượt đột ngột, như ngăn kéo bị kẹt. Mặt đất rung lắc.
 > Lựa chọn dung nham ôn bài bốn và tách động đất khỏi núi lửa. Hai hiện tượng hay xảy ra ở cùng vùng, nên trẻ dễ lẫn.
 
 #### option q1_rain
@@ -450,8 +454,8 @@ hint.vi: Em nhớ lại vì sao mặt đất rung khi có động đất nhé.
 > SK-047 (15/11, nháp AI): gợi ý trước hỏi "thứ gì trượt dưới chân", câu trả lời chính là đáp án; nút gợi ý mở được trước khi trả lời. Gợi ý mới trỏ ý chính một, bé tự nhớ tên.
 explanation_correct.en: We live on these plates, and they move slowly.
 explanation_correct.vi: Mình sống trên các mảng ấy, chúng dịch chuyển rất chậm.
-explanation_wrong.en: The crust is cut into giant pieces called plates.
-explanation_wrong.vi: Vỏ Trái Đất chia thành những phần lớn gọi là mảng.
+explanation_wrong.en: Think of the cracked eggshell. Its pieces are plates.
+explanation_wrong.vi: Em nghĩ tới vỏ trứng nứt. Các mảnh của nó là các mảng.
 > SK-047 (15/11, nháp AI): câu Từ mới phải điền một từ core của bài (earthquake, tsunami, plate, shake). Câu gần câu ví dụ của từ `plate`, nhớ lại ý chính một. Ba thẻ cùng số nhiều; hai thẻ sai (sóng, núi lửa) là hai thứ bé đã gặp trong chủ đề. Hình câu hỏi ẩn ở A2 vì mọi thẻ từ có hình; giữ để dùng khi không ẩn.
 > [CẦN KIỂM] (tester, lỗi nhỏ 10, vẫn áp) Thật ra mảng gồm vỏ Trái Đất và phần trên cùng của lớp manti. Câu "Earth's crust is broken into giant plates" là cùng cách giản lược của ý chính một, từ `plate` và ô `explore_plates`. Nếu chuyên môn muốn nói "lớp ngoài cùng cứng" thay cho "vỏ Trái Đất", sửa cả bốn chỗ cùng lúc.
 > SK-033 (9/11), chỗ chưa chắc: ảnh ruộng khô nứt nẻ là cách so sánh như quả trứng nứt vỏ. Bé có thể nghĩ mảng là những vết nứt nhỏ trên mặt đất, hoặc ruộng nứt vì động đất. Nhờ tester xem; nếu thấy hiểu nhầm thì đổi sang ảnh Trái Đất từ vũ trụ của từ surface ở bài một.
@@ -500,8 +504,8 @@ hint.vi: Em nhớ lại các bước em vừa xếp nhé.
 > SK-117 lô 4 (06/12): gợi ý cũ nói "ba bước vừa chơi" (khay cũ ba nhóm); Chơi mới có sáu ô, nên đổi chữ. Chữ Spoken đổi, **cần clip lại** EN và VI. Không đổi đáp án, DOK, lựa chọn.
 explanation_correct.en: Slipping plates push up all the water above them.
 explanation_correct.vi: Mảng trượt đẩy cả khối nước phía trên lên.
-explanation_wrong.en: The sea floor slipping can start a tsunami.
-explanation_wrong.vi: Đáy biển trượt có thể gây ra sóng thần.
+explanation_wrong.en: Slipping plates push up the water. Rain and ships do not.
+explanation_wrong.vi: Mảng trượt đẩy nước lên. Mưa và tàu thì không.
 > SK-063: câu mới thay câu an toàn cũ ("When the classroom shakes, what is safe?"); giữ `id`, `version` 3. DOK 2: phân loại ba thứ làm biển dậy sóng, chỉ một thứ gây ra sóng thần (ý chính ba, ô Sóng thần, nhóm Mảng trượt của phần Chơi).
 > Một đáp án đúng, có chủ ý: luật phân bố MC của chủ đề (năm câu MC: bài một một đúng, bài hai ba đúng, bài ba hai đúng, bài bốn hai đúng; câu này một đúng), không số nào quá một nửa. `instruction` vẫn "Pick all the right answers." (SK-047).
 > Không có núi lửa trong lựa chọn (núi lửa dưới biển cũng có thể gây sóng thần, ghi chú ở ý chính ba). Không có "gió mạnh": để dành câu q6.
@@ -603,8 +607,9 @@ hint.en: Remember the egg and avocado game in lesson three.
 hint.vi: Em nhớ lại trò quả trứng, quả bơ ở bài ba nhé.
 explanation_correct.en: The thin skin is like the crust, cut into plates.
 explanation_correct.vi: Vỏ bơ mỏng giống vỏ Trái Đất, bị chia thành các mảng.
-explanation_wrong.en: Plates are in the outside layer, like the avocado skin.
-explanation_wrong.vi: Các mảng nằm ở lớp ngoài cùng, như vỏ quả bơ.
+explanation_wrong.en: Plates are in Earth's outside, like the avocado skin.
+explanation_wrong.vi: Các mảng nằm ở phần ngoài của Trái Đất, như vỏ quả bơ.
+> SK-131 (07/12): bỏ chữ "layer" (từ đã gỡ ở bài 3). Giải thích q1, q2, q3 sai viết lại để không chép câu chính (K13); q2 trỏ vỏ trứng nứt, q1 trỏ ngăn kéo kẹt, q3 giữ lý do "đẩy nước lên".
 > SK-063: câu mới thay câu an toàn cũ ("What should Lan do if the sea suddenly pulls back?"); giữ `id`, `version` 2. DOK 2: bé ghép hai điều đã học, mô hình quả bơ của bài ba (vỏ bơ là vỏ Trái Đất) và ý chính một của bài này (vỏ Trái Đất chia thành mảng), rồi áp vào một mô hình. Không dùng quả trứng: ô `explore_plates` đã nói "giống vỏ trứng bị nứt", nên hỏi quả trứng thì chỉ là nhớ lại.
 > Ba lựa chọn là ba bản của cùng một ảnh nửa quả bơ (món kệ Chơi bài ba), mỗi bản làm rõ một phần; cùng khung, cùng kiểu ảnh. Hình câu hỏi là sơ đồ đứt gãy (ô Động đất), không có quả bơ.
 > Gợi ý trỏ trò chơi ở bài ba (bằng chứng: phần nào của quả bơ là lớp nào), không nói thẳng phần nào là mảng.

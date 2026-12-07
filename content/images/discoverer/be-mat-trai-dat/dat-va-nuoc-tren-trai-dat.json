@@ -209,6 +209,22 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
+    "q2.q2_ball": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Slam_ball_with_black_rubber_exterior.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Slam_ball_with_black_rubber_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A black rubber ball on grass",
+      "author": "JaredMcKenzie",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.12,
+        "top": 0.0,
+        "width": 0.76,
+        "height": 1.0
+      },
+      "note": "SK-131 (designer 07/12): thay `same_as w1.w1_ball`: w1_ball là hình ghép 5:2 (1024×410), đặt vào thẻ từ 1:1 thì lệch ×2,5 (mất ~60% ảnh) và cùng ảnh với lựa chọn w1_ball (luật 7, option_and_card). Chép nguyên ảnh q2_sphere của Discoverer he-mat-troi/trai-dat-tu-quay-ngay-va-dem (quả bóng cao su đen trên cỏ, CC0, giữ crop và credit; không chữ, không logo)."
+    },
     "q3": {
       "same_as": "vocab.surface"
     },

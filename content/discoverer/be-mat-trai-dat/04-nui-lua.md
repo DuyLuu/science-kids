@@ -19,13 +19,13 @@ en: I can say how a volcano erupts.
 vi: Em kể được núi lửa phun trào ra sao.
 
 ## Ý chính
-1.en: Hot melted rock comes out of a volcano.
-1.vi: Đá nóng chảy trào ra từ núi lửa.
-2.en: It is magma underground and lava outside.
-2.vi: Dưới lòng đất gọi là mác-ma, trào ra ngoài gọi là dung nham.
-3.en: Lava cools into new rock and new land.
-3.vi: Dung nham nguội đi thành đá mới, đất mới.
-> Ba ý chính giữ nguyên như bảng kế hoạch ở `_topic.md`. Ở ô Học, câu của ý hai viết lại cho đủ chủ ngữ ("Melted rock is…"), vì ô hiện riêng, không có câu trước để hiểu "It".
+1.en: Hot melted rock, lava, flows out of a volcano.
+1.vi: Đá nóng chảy trào ra từ núi lửa, gọi là dung nham.
+2.en: Deep under the ground, hot melted rock waits. We call it magma.
+2.vi: Sâu dưới đất, đá nóng chảy chờ trào ra. Ta gọi nó là mác-ma.
+3.en: When lava cools, it makes new rock and land.
+3.vi: Dung nham nguội đi thì tạo ra đá mới và đất mới.
+> K1–K16 (SK-131, 07/12): bậc dựng lại (5 nặng trượt: K1, K4, K5, K8, K14), làm ở mức viết lại chữ cộng bỏ bốn từ vựng; trước trượt 8/16 (K1, K4, K5, K8, K12, K13, K14, K15) → sau 0/16; K14 = 3 (volcano, magma, lava; "volcano" là từ của tên bài; erupt chỉ còn là động từ thường, không in đậm, không ở từ vựng, không là nhãn; crater, ash, extinct bỏ khỏi từ vựng và nhãn, chữ "crater" trong nhãn kệ Chơi, gợi ý q6, thẻ thưởng đổi thành "round hollow"). Ý chính một có "lava" (mô tả trước, tên sau), ý hai có "magma" (vòng 3, 07/12: câu một tả "hot melted rock waits", câu hai "We call it magma"; che "magma" vẫn còn ý bé hiểu, K8 đạt), ý ba không thuật ngữ mới (K8). Mỗi ý chính trùng đúng câu chính của một ô (Volcano, Magma, New rock) nên ghép ý chính không hoà. Thứ tự ý đổi: dung nham (thứ bé thấy trên ti vi) trước, mác-ma (phần ẩn) sau; ý hai nay "cùng loại đá" nối ý một. Ý chính cũ "It is magma underground and lava outside" có hai thuật ngữ trong một ý nên bỏ.
 
 ## Khởi động
 
@@ -132,6 +132,8 @@ feedback_false.vi: Trên đảo có cây mọc, vì đảo là đất.
 
 ## Học
 
+> Câu hỏi trục: How does a volcano make new land? · Núi lửa tạo ra đất mới như thế nào?
+> SK-131 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt. Chữ nhãn, câu chính, ví dụ của bốn ô đổi; ảnh giữ, không ảnh mới; bỏ bốn mục từ vựng (xem Từ vựng). Ô cuối "Núi lửa đã tắt" trả lời câu hỏi trục bằng đảo Lý Sơn (đảo do núi lửa tạo ra). Cần chạy lại `tts`.
 > Bốn ô. Ba ô đầu ứng với ba ý chính, từ cụ thể tới trừu tượng: ô Phun trào (ý một, thấy được trên ti vi), ô Mác-ma và dung nham (ý hai, phần ẩn dưới đất), ô Đá mới (ý ba, quá trình kéo dài). Ô thứ tư "Núi lửa đã tắt" (trước SK-063 tên "Ở Việt Nam") đem ba ý về gần trẻ: Việt Nam có núi lửa đã tắt, như nhiều nơi khác (ví dụ Pháp). Đây là chỗ sửa `volcanoes_far_away` trước khi kiểm ở phần Chơi và câu q6.
 > Món ví dụ ở ô Mác-ma và dung nham kể quá trình phun trào theo thứ tự (mác-ma ở sâu, đẩy lên, dung nham chảy ra), vì mục tiêu bài là "kể được núi lửa phun trào ra sao". Món đầu nói "ở một số nơi", nối với `inside_is_lava` của bài ba.
 > Không dùng `sentence_card`: app 0.1.0 chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên ở màn Học (như bài một).
@@ -145,54 +147,59 @@ prompt.vi: Chạm từng hình
 complete_when: all_seen
 
 #### group explore_erupt
-label.en: Erupt
-label.vi: Phun trào
+label.en: Volcano
+label.vi: Núi lửa
 color: do_son
-sentence.en: Hot melted rock comes out of a volcano.
-sentence.vi: Đá nóng chảy trào ra từ núi lửa.
+sentence.en: Hot melted rock, lava, flows out of a volcano.
+sentence.vi: Đá nóng chảy trào ra từ núi lửa, gọi là dung nham.
 image.brief: [ảnh] Một núi lửa hình nón đang phun, chụp từ rất xa lúc chạng vạng: dòng dung nham đỏ cam chảy xuống sườn, mây bao quanh; không có cột tro; không có người, nhà, xe, rừng cháy hay cảnh tàn phá; cảnh hùng vĩ chứ không đáng sợ; không có chữ, không kèm logo. Ảnh phải không có chữ, vì câu q6, các từ vựng và bài năm (lựa chọn q1_lava, thẻ q4_erupts) dùng lại. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
 image.alt.en: A volcano erupting
 image.alt.vi: Núi lửa đang phun trào
 > SK-033 (Duy duyệt ảnh 10/11): khác brief cũ một phần: ảnh núi lửa Arenal không có cột tro xám. Alt vẫn đúng, giữ nguyên. Món ví dụ "ash · tro núi lửa" giữ, vì món kể thứ núi lửa phun ra, không tả ảnh; ảnh cột tro có ở lựa chọn `q4_ash` và từ `ash`.
-examples.1.en: crater
-examples.1.vi: miệng núi lửa
-examples.2.en: hot melted rock
-examples.2.vi: đá nóng chảy
-examples.3.en: ash
-examples.3.vi: tro núi lửa
+examples.1.en: like hot candle wax, only much hotter
+examples.1.vi: giống sáp nến nóng chảy, nhưng nóng hơn nhiều
+examples.2.en: so, where does it come from?
+examples.2.vi: vậy, nó từ đâu ra?
+> SK-131 (07/12): bỏ ví dụ "crater" và "ash" (hai thuật ngữ gỡ khỏi bài, K14); thêm so sánh sáp nến cho "đá nóng chảy" (K4) và một câu hỏi dẫn sang ô Mác-ma (K5). Ảnh ô không đổi (núi lửa phun, ảnh đã duyệt).
+> SK-131 vòng 2, `rubric_lead_sentence` ô đầu: giữ câu "Hot melted rock, lava, flows out of a volcano." Câu mở bằng điều bé quen ("Hot melted rock", "volcano", đã gặp qua tranh ảnh và ví dụ sáp nến ở dưới), tên mới "lava" đứng sau phần tả (K1, K3). Câu này cũng là ý chính một, nên không đổi để giữ ghép ý chính.
+> [CẦN KIỂM] So sánh sáp nến nóng chảy với đá nóng chảy: cùng ý "chất rắn nóng chảy thành lỏng, nguội lại thành rắn"; đá chảy ở nhiệt độ cao hơn nhiều. Chuyên môn xác nhận cách nói cho trẻ bảy đến chín tuổi.
 
 #### group explore_magma
-label.en: Magma and lava
-label.vi: Mác-ma và dung nham
+label.en: Magma
+label.vi: Mác-ma
 color: vang_hoe
-sentence.en: Melted rock is magma underground and lava outside.
-sentence.vi: Đá nóng chảy dưới đất là mác-ma, ra ngoài là dung nham.
+sentence.en: Deep under the ground, hot melted rock waits. We call it magma.
+sentence.vi: Sâu dưới đất, đá nóng chảy chờ trào ra. Ta gọi nó là mác-ma.
+> SK-131 vòng 3 (07/12, tester K8): câu cũ "…the same rock is called magma." làm cái tên thành phần chính. Mới: câu một tả điều bé hiểu (đá nóng chảy chờ dưới đất), câu hai mới đặt tên; một thuật ngữ. Trùng ý chính hai để giữ ghép. **Chạy lại `tts`** cho câu EN, VI của ý chính hai và của ô.
 > SK-044 (14/11, A2): câu VI cũ mười bốn tiếng; bỏ "lòng", "trào" còn mười hai (đếm "mác-ma" là một chữ như cách đếm theo dấu cách của A2; đếm theo tiếng là mười ba).
 > [CẦN KIỂM] Cách viết "mác-ma" theo sách giáo khoa hiện hành (có sách viết "macma"). Cả chủ đề viết "mác-ma" (bảng Tên gọi ở `_topic.md`). Nghe thử giọng VI đọc "mác-ma" và "dung nham".
 image.brief: [hình vẽ] Sơ đồ gốc của bài, designer tự vẽ (không có sơ đồ public domain hợp đường ảnh, Duy 10/11): mặt cắt dọc một núi lửa, sâu dưới lòng đất, giữa lớp đá rắn, có một túi mác-ma màu cam (buồng mác-ma); một ống hẹp đi từ túi đó lên miệng núi lửa; ngoài miệng, dòng dung nham chảy xuống sườn; một mũi tên cong chỉ lên. Túi mác-ma phải là một túi riêng, không lan thành biển dung nham dưới cả mặt đất (misconception inside_is_lava của bài ba). Không có chữ (Duy 10/11: hình không có nhãn chữ); tên "magma · mác-ma", "lava · dung nham" có ở câu của ô và ở ô Từ mới. Câu q2 dùng bản không mũi tên của sơ đồ này. Từ khoá tìm ảnh (EN): volcano cross section magma chamber
 image.alt.en: Magma under a volcano and lava outside
 image.alt.vi: Mác-ma dưới núi lửa và dung nham bên ngoài
-examples.1.en: magma deep down in some places
-examples.1.vi: mác-ma ở sâu dưới đất, tại một số nơi
-examples.2.en: magma pushes up
-examples.2.vi: mác-ma đẩy lên
-examples.3.en: lava flows out
-examples.3.vi: dung nham chảy ra ngoài
+examples.1.en: deep down, in some places
+examples.1.vi: ở sâu dưới đất, tại một số nơi
+examples.2.en: it pushes up, like toothpaste in a tube
+examples.2.vi: nó đẩy lên, như kem đánh răng trong tuýp
+examples.3.en: so, what happens outside?
+examples.3.vi: vậy, ra ngoài thì sao?
+> SK-131 (07/12): ví dụ hai là so sánh đời thường cho "mác-ma đẩy lên" (K4); ví dụ ba là câu hỏi dẫn sang ô Đá mới (K5). Câu chính ô không còn hai thuật ngữ trong một câu (K8); tên "dung nham" nay ở ô Núi lửa.
+> [CẦN KIỂM] So sánh kem đánh răng bị bóp trong tuýp cho mác-ma bị đẩy lên theo ống hẹp: đúng ý "bị ép nên đi ra chỗ hẹp", nhưng mác-ma còn dâng lên vì nhẹ hơn đá quanh nó. Chuyên môn xác nhận dùng được cho trẻ bảy đến chín tuổi.
 > [CẦN KIỂM] Hai cách nói giản lược cho trẻ bảy đến chín tuổi: đá chỉ nóng chảy thành mác-ma "ở một số nơi" sâu dưới đất (biên tập nhớ: chủ yếu ở phần trên của lớp manti và trong vỏ Trái Đất); mác-ma "đẩy lên" (thật ra mác-ma nhẹ hơn đá rắn xung quanh nên dâng lên, và khí trong mác-ma tạo sức ép).
 
 #### group explore_new_rock
 label.en: New rock
 label.vi: Đá mới
 color: nau_dat
-sentence.en: Lava cools into new rock and new land.
-sentence.vi: Dung nham nguội đi thành đá mới, đất mới.
+sentence.en: When lava cools, it makes new rock and land.
+sentence.vi: Dung nham nguội đi thì tạo ra đá mới và đất mới.
 image.brief: [ảnh] Bãi đá dung nham đã nguội chạy ra tới biển, thành một mũi đất mới: đá đen xám gồ ghề, vài khóm cỏ, dương xỉ hay cây nhỏ mọc trên đá, sóng trắng vỗ quanh; xa xa có núi lửa yên lặng thì tốt; không có dung nham đỏ, không khói; không có người, không có chữ. Ưu tiên ảnh public domain của USGS (Hawaii). Câu q5 dùng lại ảnh này. Từ khoá tìm ảnh (EN): lava field cooled coast ferns
 image.alt.en: Cooled lava made new land by the sea
 image.alt.vi: Dung nham nguội thành đất mới bên bờ biển
-examples.1.en: dark rock
-examples.1.vi: đá sẫm màu
-examples.2.en: new island
-examples.2.vi: hòn đảo mới
+examples.1.en: like hot candle wax going hard
+examples.1.vi: giống sáp nến nóng nguội đi và cứng lại
+examples.2.en: dark rock, new land by the sea
+examples.2.vi: đá sẫm màu, đất mới bên biển
+> SK-131 (07/12): ví dụ một là so sánh đời thường cho "nguội thì cứng lại" (K4, nối sáp nến ở ô Núi lửa); ví dụ hai gộp "dark rock" và "new island" để còn hai ví dụ, hợp ảnh ô (đất mới bên bờ biển).
 > Chữ "đá ba-dan" và "đá mác-ma" (tên loại đá) để dành cho chủ đề *Đá và đất* (`_topic.md`, mục "Khi soạn bài 2 đến 5"); bài này chỉ nói "đá mới", "đá sẫm màu". "Đất đỏ ba-dan" ở ô "Núi lửa đã tắt" là tên quen của đất Tây Nguyên nên giữ.
 
 #### group explore_vietnam
@@ -210,8 +217,8 @@ image.alt.vi: Đồi núi lửa đã tắt trên đảo Lý Sơn
 > SK-033 (10/11): alt đổi theo ảnh (trước: "An old volcano hill and red soil" · "Đồi núi lửa đã tắt và đất đỏ"); ảnh không thấy đất đỏ. Câu của ô và ba món ví dụ không đổi: câu nói chung về Việt Nam, món "Ly Son Island · đảo Lý Sơn" khớp ảnh, món "Central Highlands · Tây Nguyên" và "đất đỏ ba-dan" vẫn đúng, đất đỏ có ảnh riêng ở món `tray_red_soil`.
 examples.1.en: Central Highlands
 examples.1.vi: Tây Nguyên
-examples.2.en: Ly Son Island
-examples.2.vi: đảo Lý Sơn
+examples.2.en: a round hollow on Ly Son Island
+examples.2.vi: một hố tròn lõm trên đảo Lý Sơn
 examples.3.en: red soil from lava rock
 examples.3.vi: đất đỏ ba-dan từ đá dung nham
 examples.4.en: old volcanoes in France too
@@ -226,7 +233,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ mới
-term_keys: volcano, magma, lava, erupt
+term_keys: volcano, magma, lava, cool, island
 
 ## Chơi
 
@@ -290,9 +297,10 @@ image.alt.en: A seashell on the sand
 image.alt.vi: Vỏ ốc biển trên cát
 
 #### item tray_island_crater
-label.en: Island crater
-label.vi: Miệng núi lửa trên đảo
+label.en: Round hollow on an island
+label.vi: Hố tròn lõm trên đảo
 group: tray_volcano
+> SK-131 (07/12): nhãn đổi vì bỏ thuật ngữ "crater" (K14); nhãn VI mới không còn chữ "núi lửa" (ngoại lệ cũ của SK-079 hết cần). Ảnh, nhóm, `id` giữ. Ngoài `feedback` của thẻ.
 feedback.en: Why is there a round hollow on this island?
 feedback.vi: Vì sao trên đảo có một hố tròn lõm xuống?
 image.brief: [ảnh] Một miệng núi lửa cũ trên đảo Lý Sơn chụp từ trên cao (flycam): miệng tròn, lõm, phủ cây xanh, thấy biển ở mép ảnh; chỉ thấy đảo và biển, không thấy đất liền, không phải bản đồ; người (nếu có) rất nhỏ, không có chữ. Ảnh thẻ ly_son thấy rõ miệng núi lửa thì dùng chung. Không có ảnh từ trên cao thì lấy ảnh miệng núi lửa Thới Lới chụp từ trên vành miệng; từ khoá thay thế: Thoi Loi crater Ly Son. Từ khoá tìm ảnh (EN): Ly Son Island crater aerial
@@ -361,8 +369,8 @@ hint.en: Think of the volcano picture. What was red and hot?
 hint.vi: Em nhớ lại hình núi lửa. Thứ gì đỏ rực và nóng?
 explanation_correct.en: Melted rock is so hot that it glows red.
 explanation_correct.vi: Đá nóng chảy nóng tới mức đỏ rực lên.
-explanation_wrong.en: A volcano pours out red-hot melted rock.
-explanation_wrong.vi: Núi lửa phun ra đá nóng chảy đỏ rực.
+explanation_wrong.en: Ice and rain are cold. Melted rock is very hot.
+explanation_wrong.vi: Nước đá và nước mưa thì lạnh. Đá nóng chảy thì rất nóng.
 
 #### option q1_ice
 correct: false
@@ -396,7 +404,7 @@ image.alt.vi: Mưa to đang rơi
 ### q2
 id: 569cbc6f-b783-4f24-b522-1376ec9272ff
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing words
 prompt.vi: Chọn từ còn thiếu
@@ -411,8 +419,8 @@ hint.en: Remember the volcano picture, cut in half.
 hint.vi: Em nhớ lại hình núi lửa bổ đôi ở phần Học nhé.
 explanation_correct.en: Magma rises up and flows out as lava.
 explanation_correct.vi: Mác-ma dâng lên, trào ra ngoài thành dung nham.
-explanation_wrong.en: It is magma underground, then lava when it comes out.
-explanation_wrong.vi: Ở dưới đất là mác-ma, trào ra thì là dung nham.
+explanation_wrong.en: In the cut volcano, magma is deep. Lava is outside.
+explanation_wrong.vi: Trong núi lửa bổ đôi, mác-ma ở sâu. Dung nham ở ngoài.
 > Hai ô trống, cùng thứ tự ở câu EN và câu VI. Gợi ý chỉ vào hình ô explore_magma và câu của ô đó, không nói thẳng đáp án. Hình ô explore_magma không có nhãn chữ (Duy 10/11).
 > SK-033 (9/11): thẻ có hình làm câu dễ hơn, vì bé ghép được theo hình (túi đá dưới đất là mác-ma, dòng chảy bên ngoài là dung nham). Vẫn đúng ý bài; ảnh câu hỏi là sơ đồ không nhãn nên không gọi tên. Ba hình thẻ dùng lại ba lựa chọn của câu q4, để bé gặp lại đúng hình đó ở câu sau.
 
@@ -423,14 +431,16 @@ image.brief: Dùng lại hình `q4_slope`. Từ khoá tìm ảnh (EN): lava flow
 image.alt.en: Red-hot lava on a volcano
 image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
 
-#### bank q2_ash
-label.en: ash
-label.vi: tro núi lửa
-feedback.en: Ash is grey dust that flies into the sky.
-feedback.vi: Tro là bụi xám bay lên trời.
-image.brief: Dùng lại hình `q4_ash`. Từ khoá tìm ảnh (EN): ash plume volcano distant
-image.alt.en: Grey ash rising into the sky
-image.alt.vi: Tro xám bay lên trời
+#### bank q2_water
+label.en: water
+label.vi: nước
+feedback.en: Rock is not water, even when melted.
+feedback.vi: Đá nóng chảy vẫn không phải là nước.
+image.brief: Dùng lại hình `explore_water` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river mouth sea aerial
+image.alt.en: A river flowing into the sea
+image.alt.vi: Dòng sông chảy ra biển
+> SK-131 vòng 2 (07/12): bỏ `q5_water` vì trùng ảnh với lựa chọn `q5_water` của chính bài này (luật 7 của luật hình, một lượt mỗi ảnh hiện một lần); chuyển sang `explore_water` bài 1 (sông đổ ra biển nhìn từ trên cao), không xuất hiện ở bài 4, khác `q5_water` (mặt biển có sóng). `alt` đổi theo ảnh mới.
+> SK-131 (07/12): thẻ sai `q2_ash` ("tro núi lửa") đổi thành `q2_water` vì bỏ thuật ngữ "ash" (K14). `version` 2 vì lựa chọn đổi. Bé còn hai thẻ đúng (mác-ma, dung nham) và một thẻ sai quen thuộc. `id` khối giữ; thẻ `q2_ash` bỏ; ảnh `q4_ash` vẫn dùng ở q4_ash.
 
 #### bank q2_magma
 label.en: magma
@@ -453,8 +463,8 @@ hint.en: Think about what is deep under the volcano.
 hint.vi: Em nghĩ xem sâu dưới núi lửa có gì nhé.
 explanation_correct.en: Magma rises up a narrow pipe, then flows out.
 explanation_correct.vi: Mác-ma dâng lên theo một ống hẹp rồi trào ra.
-explanation_wrong.en: Hot magma deep below pushes up and out.
-explanation_wrong.vi: Mác-ma nóng ở sâu bên dưới đẩy lên, trào ra.
+explanation_wrong.en: Magma pushes up, like toothpaste in a tube.
+explanation_wrong.vi: Mác-ma đẩy lên, như kem đánh răng trong tuýp.
 > Rà chữ 9/11 (tester, lỗi nhỏ 8): giải thích sai cũ chỉ nói "đó là đá nóng chảy, không phải lửa", không khớp khi bé chọn Mặt Trời. Câu mới nói tới cả hai lựa chọn sai.
 > SK-044 (14/11, A2): giải thích sai còn một câu nói lý do; vì sao lửa và Mặt Trời chưa đúng nay nằm ở `feedback` của từng lựa chọn. Ý "mác-ma là đá nóng chảy" đã có ở câu q1 và câu q2 ngay trước. Ba lựa chọn bỏ dấu chấm cuối câu cho giống các bài khác.
 > DOK 2: chọn cách giải thích đúng cho một quá trình. Hai lựa chọn sai là hai cách nghĩ ngây thơ: bên trong núi có lửa cháy (tên tiếng Việt "núi lửa" dễ gợi ý này) và Mặt Trời làm núi nóng. Câu không gắn `misconception` vì Discoverer chỉ có đúng một câu như vậy. Ý "núi lửa có lửa cháy" đã được ghi thành key `volcano_is_fire` trong `_topic.md` (rà chéo 9/11), chỉ để ghi nhận, không gắn ở câu này.
@@ -493,7 +503,7 @@ image.alt.vi: Dung nham trào lên từ lòng đất
 ### q4
 id: 1edf91ae-8f34-4065-a8a6-ba08e08f01af
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which pictures show lava?
 prompt.vi: Hình nào có dung nham?
@@ -512,13 +522,13 @@ explanation_wrong.vi: Ra ngoài là dung nham, kể cả khi chảy xuống bi�
 
 #### option q4_ash
 correct: false
-feedback.en: Ash is grey dust, not melted rock.
-feedback.vi: Tro là bụi xám, không phải đá nóng chảy.
-label.en: ash in the sky
-label.vi: tro bay trên trời
-image.brief: [ảnh] Cột tro núi lửa màu xám bay cao lên trời từ đỉnh một núi lửa ở rất xa; không thấy dung nham đỏ; không có người, nhà, không có chữ; ưu tiên ảnh public domain của USGS, không kèm logo. Câu q2 (thẻ q2_ash) và từ vựng ash dùng lại ảnh này. Từ khoá tìm ảnh (EN): ash plume volcano distant
-image.alt.en: Grey ash rising into the sky
-image.alt.vi: Tro xám bay lên trời
+feedback.en: Lava flows on the ground, not in the sky.
+feedback.vi: Dung nham chảy trên mặt đất, không bay trên trời.
+label.en: a grey cloud in the sky
+label.vi: đám mây xám trên trời
+image.brief: [ảnh] Cột tro núi lửa màu xám bay cao lên trời từ đỉnh một núi lửa ở rất xa; không thấy dung nham đỏ; không có người, nhà, không có chữ; ưu tiên ảnh public domain của USGS, không kèm logo. Từ SK-131 ảnh chỉ còn ở lựa chọn này. Từ khoá tìm ảnh (EN): ash plume volcano distant
+image.alt.en: A grey cloud above a volcano
+image.alt.vi: Đám mây xám trên đỉnh núi lửa
 
 #### option q4_slope
 correct: true
@@ -617,8 +627,9 @@ labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
-hint.en: Think of the crater and red soil you found.
-hint.vi: Em nghĩ tới miệng núi lửa và đất đỏ em vừa tìm thấy nhé.
+hint.en: Think of the round hollow and red soil you found.
+hint.vi: Em nghĩ tới hố tròn lõm và đất đỏ em vừa tìm thấy nhé.
+> SK-131 (07/12): q2 và q4 lên `version` 2 (lựa chọn đổi: bỏ thuật ngữ "ash", K14). Mọi thuật ngữ gỡ khỏi bài không còn ở câu nào; giải thích q1, q2, q3 sai viết lại không chép câu chính (K13); q3 giải thích dùng lại so sánh kem đánh răng của ô Mác-ma.
 > SK-033 (10/11): "craters" đổi thành "crater", vì kệ Chơi nay chỉ còn một miệng núi lửa. Câu VI không đổi. Cần sinh lại giọng EN của gợi ý này.
 explanation_correct.en: Vietnam has old volcanoes, like on Ly Son Island.
 explanation_correct.vi: Việt Nam có núi lửa đã tắt, ví dụ trên đảo Lý Sơn.
@@ -664,52 +675,31 @@ image.brief: Dùng lại hình `q4_slope`. Từ khoá tìm ảnh (EN): lava flow
 image.alt.en: Red-hot lava on a volcano
 image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
 
-### erupt
-id: bb73d7a1-10c4-48f5-ab1c-2ec6b5ee5619
-tier: core
-term.en: erupt
-term.vi: phun trào
-example.en: When a volcano erupts, lava comes out.
-example.vi: Khi núi lửa phun trào, dung nham trào ra.
-image.brief: Dùng lại hình `explore_erupt`. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
-image.alt.en: A volcano erupting
-image.alt.vi: Núi lửa đang phun trào
-
-### crater
-id: e2655023-570c-4d26-88c9-c6c8317f8c4d
+### cool
+id: 835c9062-3e57-418d-bb3d-552c4f929de4
 tier: extra
-term.en: crater
-term.vi: miệng núi lửa
-example.en: The crater is at the top of the volcano.
-example.vi: Miệng núi lửa nằm ở trên đỉnh núi lửa.
+term.en: cool
+term.vi: nguội đi
+example.en: Hot soup cools down in the bowl.
+example.vi: Bát canh nóng nguội dần trong bát.
+image.brief: Dùng lại hình `explore_new_rock`. Từ khoá tìm ảnh (EN): lava field cooled coast ferns
+image.alt.en: Cooled lava made new land by the sea
+image.alt.vi: Dung nham nguội thành đất mới bên bờ biển
+> SK-131 (07/12): từ mới thay các từ gỡ; là động từ đời thường cho ý ba, không phải thuật ngữ. Ảnh dùng lại, không ảnh mới.
+
+### island
+id: 46b0e39a-586a-4c5c-8634-262b39619c54
+tier: extra
+term.en: island
+term.vi: hòn đảo
+example.en: Ly Son is an island with old volcanoes.
+example.vi: Lý Sơn là một hòn đảo có núi lửa đã tắt.
 image.brief: Dùng lại hình `tray_island_crater`. Từ khoá tìm ảnh (EN): Ly Son Island crater aerial
 image.alt.en: An old crater on an island
 image.alt.vi: Miệng núi lửa cũ trên đảo
-> SK-033 (10/11): trước dùng lại hình món `tray_hill_crater` (đã bỏ khỏi kệ Chơi). Từ `extinct` cũng dùng lại hình này; câu ví dụ hai từ khác nhau nên hai thẻ vẫn khác nhau.
+> SK-131 (07/12): từ đời thường, ôn từ bài một (island), nối ô "Núi lửa đã tắt" và câu q5. Ảnh dùng lại.
 
-### ash
-id: d6c349e7-4eca-4e43-8680-36c726f00431
-tier: extra
-term.en: ash
-term.vi: tro núi lửa
-example.en: Ash from a volcano is tiny bits of rock.
-example.vi: Tro núi lửa là những mảnh đá rất nhỏ.
-image.brief: Dùng lại hình `q4_ash`. Từ khoá tìm ảnh (EN): ash plume volcano distant
-image.alt.en: Grey ash rising into the sky
-image.alt.vi: Tro xám bay lên trời
-> [CẦN KIỂM] Tro núi lửa là những mảnh đá và thuỷ tinh núi lửa rất nhỏ, không phải tro do cháy như tro bếp. Câu ví dụ nói vậy để tránh ý "núi lửa có lửa cháy" (xem câu q3).
-
-### extinct
-id: c0bb6ee1-eb92-4fbc-8182-022879027b09
-tier: extra
-term.en: extinct
-term.vi: đã tắt
-example.en: An extinct volcano stopped erupting long ago.
-example.vi: Núi lửa đã tắt ngừng phun trào từ rất lâu rồi.
-image.brief: Dùng lại hình `tray_island_crater`. Từ khoá tìm ảnh (EN): Ly Son Island crater aerial
-image.alt.en: An old crater on an island
-image.alt.vi: Miệng núi lửa cũ trên đảo
-> [CẦN KIỂM] Nghĩa "extinct volcano" cho trẻ: núi lửa đã ngừng phun từ rất lâu và người ta cho là sẽ không phun nữa (khác "dormant", núi lửa đang nghỉ). Tiếng Việt dịch "đã tắt" hay "đã ngừng hoạt động"; khớp với câu hỏi ở `volcanoes_far_away` trong `_topic.md`.
+> SK-131 (07/12): bỏ bốn mục từ vựng để K14 từ bảy xuống ba (core còn volcano, magma, lava; hai extra đời thường là cool, island). Id đã bỏ: `erupt` (`bb73d7a1-10c4-48f5-ab1c-2ec6b5ee5619`; "phun trào" chỉ còn là động từ trong chữ, không in đậm); `crater` (`e2655023-570c-4d26-88c9-c6c8317f8c4d`; "miệng núi lửa" thành "hố tròn lõm"); `ash` (`d6c349e7-4eca-4e43-8680-36c726f00431`); `extinct` (`c0bb6ee1-eb92-4fbc-8182-022879027b09`; ô vẫn nói "núi lửa đã ngừng phun từ rất lâu"). Ảnh `explore_erupt`, `q4_ash`, `tray_island_crater` còn dùng ở ô Học, q4, kệ Chơi, q6; không ảnh nào bị gỡ hẳn.
 
 ## Thưởng
 
@@ -721,8 +711,8 @@ name.en: Ly Son Island
 name.vi: Đảo Lý Sơn
 tag.en: Old volcanoes
 tag.vi: Núi lửa đã tắt
-fact.en: Ly Son Island was made by volcanoes long ago. You can still see old craters there.
-fact.vi: Đảo Lý Sơn do núi lửa tạo ra từ rất lâu rồi. Ngày nay trên đảo vẫn còn những miệng núi lửa cũ.
+fact.en: Ly Son Island was made by volcanoes long ago. You can still see round hollows there.
+fact.vi: Đảo Lý Sơn do núi lửa tạo ra từ rất lâu rồi. Ngày nay trên đảo vẫn còn những hố tròn lõm.
 > [CẦN KIỂM] Đảo Lý Sơn hình thành từ hoạt động của núi lửa, và trên đảo còn thấy các miệng núi lửa cũ (biên tập nhớ tên núi Thới Lới, Giếng Tiền). Không đưa số miệng núi lửa hay số năm. Nghe thử giọng EN đọc "Ly Son Island".
 image.brief: [ảnh] Từ đỉnh núi Thới Lới nhìn xuống bờ đảo Lý Sơn: ruộng tỏi chia ô nhỏ, bãi cát, vách đá, biển xanh; chỉ thấy đảo và biển, không thấy đất liền, không phải bản đồ; một người rất nhỏ ở mép ảnh; không có biển chữ. Ảnh không thấy rõ miệng núi lửa (miệng núi lửa có ở ảnh món `tray_island_crater`). Từ khoá tìm ảnh (EN): Ly Son Island garlic fields coast
 image.alt.en: Ly Son Island by the sea
@@ -730,6 +720,8 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
 > SK-033 (Duy duyệt ảnh 10/11): khác brief cũ, ảnh không thấy rõ miệng núi lửa; alt đổi theo. Chữ của thẻ ("You can still see old craters there") nói về đảo, không nói ảnh có miệng núi lửa, nên giữ.
 
 ## Ghi chú cho hoạ sĩ
+
+> SK-131 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt. Không ảnh mới. Alt của lựa chọn `q4_ash` đổi thành "A grey cloud above a volcano" (hình cột tro giữ). Thẻ `q2_ash` bỏ, thêm thẻ `q2_water` dùng lại ảnh `q5_water`. Ảnh `q4_ash` chỉ còn một chỗ dùng. Ảnh `explore_erupt` còn ở ô Học và q6. Từ vựng `cool` dùng lại `explore_new_rock`, `island` dùng lại `tray_island_crater`. Bảng "Số chỗ dùng mỗi ảnh" bên dưới là bản cũ: `explore_erupt` còn 2 chỗ, `tray_island_crater` còn 2 chỗ (thẻ, từ island), `explore_new_rock` thêm 1 (từ cool).
 
 - **SK-033 (9/11): hình là ảnh chụp thật hoặc sơ đồ khoa học**, không còn vẽ giấy cắt; không lấy hình AI từ nguồn ngoài, không dùng tranh hoạt hình.
   - **Duy chốt 10/11:** đồ vật không có ảnh miễn phí hợp lệ thì designer vẽ minh hoạ gần thực tế (hình tự vẽ, credit "Science Kids"); cảnh khó thì ghép từ ảnh có sẵn; hình không có chữ, kể cả nhãn chữ song ngữ. Ở bài này: ba bản sơ đồ mặt cắt núi lửa (`explore_magma`, câu q2, `q4_underground`) là hình tự vẽ.

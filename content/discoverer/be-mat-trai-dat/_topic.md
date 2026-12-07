@@ -141,6 +141,7 @@ capstone: true
 
 ## Ghi chú
 
+> SK-131 (07/12, nháp AI, chưa người duyệt): năm bài viết lại theo K1–K16 (câu hỏi trục, ý chính ghép đúng ô Học, một so sánh đời thường cho mỗi ý ẩn, K14 ≤ 3). Bài 3 bỏ từ vựng `layer`, `melt`; bài 4 bỏ `erupt`, `crater`, `ash`, `extinct` (thêm `cool`, `island`). Bài 4 đổi thứ tự ý chính: dung nham trước, mác-ma sau. Thứ tự Học bài 1 (Land, Water, Globe), Chơi, đường bậc, thứ tự bài không đổi. Misconception `correction` không đổi: chữ "layer" nằm trong `inside_is_lava`? Nếu `correction` còn dùng "layer" như từ đời thường thì giữ; chữ "crater" trong `volcano_is_fire` và `volcanoes_far_away` nếu có thì giữ ở file này (chỉ là ghi chú cho người soạn, không bé đọc).
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-031, ngày 9/11/2026.
 > **SK-063 (22/11/2026, nháp AI): sửa theo tiêu chí "generic về tự nhiên"** (bản rà `docs/discoverer-review-2026-11-20.md` mục 1, G1 tới G5; mục 3, #1). Hai bài sửa, giữ `id`, `slug`, tên bài:
 > - **Bài hai:** ý chính ba cũ "Việt Nam ở châu Á, bên bờ Biển Đông" (ý về một quốc gia, G2) đổi thành "Trái Đất có bảy châu lục và năm đại dương" · "Earth has seven continents and five oceans". Ô bản đồ Việt Nam (`explore_vietnam`) giữ làm ví dụ, đứng cạnh ví dụ châu lục, đại dương khắp thế giới (G5). Quiz, Chơi không đổi chữ.
@@ -167,14 +168,13 @@ capstone: true
 | năm đại dương | Pacific Ocean · Atlantic Ocean · Indian Ocean · Arctic Ocean · Southern Ocean | Thái Bình Dương · Đại Tây Dương · Ấn Độ Dương · Bắc Băng Dương · Nam Đại Dương | Dùng "Nam Đại Dương", không "Nam Băng Dương" [CẦN KIỂM]. Nghe thử giọng VI phân biệt "Nam Đại Dương" với "châu Đại Dương". |
 | vùng biển của Việt Nam | the East Sea (nhãn ngắn: East Sea) | Biển Đông | Không dùng tên gọi nào khác ở cả hai thứ tiếng. |
 | ba lớp | crust · mantle · core | vỏ Trái Đất · lớp manti · nhân Trái Đất | Nhãn, chip, ngân hàng từ, lựa chọn, từ vựng và câu "Đáp án là…" dùng tên đầy đủ. Trong câu đã rõ là Trái Đất thì được nói gọn "lớp vỏ", "nhân". Không dùng "lõi", "lớp trung gian". [CẦN KIỂM] "manti" hay "man-ti", "nhân" hay "lõi" theo sách giáo khoa hiện hành. |
-| lớp | layer | lớp | |
+| lớp | layer | lớp | SK-131: không còn là từ vựng của bài ba; chỉ là từ đời thường ("outside layer" bỏ khỏi chữ bài ba và bài bốn, bài năm). |
 | đá nóng chảy | melted rock | đá nóng chảy | Bài ba dùng trước khi có từ "lava". |
 | mác-ma | magma | mác-ma | Không viết "macma", "magma" trong chữ tiếng Việt [CẦN KIỂM]. |
 | dung nham | lava | dung nham | |
-| phun trào | erupt | phun trào | |
-| miệng núi lửa | crater | miệng núi lửa | |
-| tro núi lửa | ash | tro núi lửa | Mảnh đá rất nhỏ, không phải tro do cháy. |
-| núi lửa đã tắt | old volcano (từ vựng: extinct) | núi lửa đã tắt; giải nghĩa là "đã ngừng phun từ rất lâu" | [CẦN KIỂM] "đã tắt" hay "đã ngừng hoạt động". |
+| phun trào | erupt | phun trào | SK-131: chỉ còn là động từ thường (không in đậm, không từ vựng). |
+| hố tròn lõm (trên đảo) | round hollow | hố tròn lõm | SK-131: thay "miệng núi lửa" (crater) trong nhãn kệ Chơi bài bốn, gợi ý q6, thẻ Lý Sơn. |
+| núi lửa đã tắt | old volcano | núi lửa đã tắt; giải nghĩa là "đã ngừng phun từ rất lâu" | SK-131: từ vựng `extinct`, `crater`, `ash` bỏ. [CẦN KIỂM] "đã tắt" hay "đã ngừng hoạt động". |
 | ba-dan | (chưa dạy) | ba-dan | Chỉ có trong "đất đỏ ba-dan" (bài bốn). "Đá ba-dan" để dành *Đá và đất*. syllabus.md viết "bazan" [CẦN KIỂM cách viết của sách giáo khoa; chọn chung cho cả hai chủ đề]. |
 | vùng, đảo ở Việt Nam | Central Highlands · Ly Son Island | Tây Nguyên · đảo Lý Sơn | Dùng tên vùng, tên đảo, không dùng tên tỉnh (tỉnh vừa sáp nhập). |
 | mảng | plate | mảng | Chỉ ở bài năm. Bài một không dùng từ "plate" (đã đổi lựa chọn w1). |

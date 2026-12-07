@@ -21,12 +21,14 @@ vi: Em kể tên được một số châu lục và đại dương.
 > SK-063 (22/11, nháp AI; bản rà 20/11 mục 3, G2): ý chính ba cũ "Vietnam is in Asia, next to the East Sea." · "Việt Nam ở châu Á, bên bờ Biển Đông." là ý về một quốc gia, đổi thành ý chung về cả Trái Đất. Ô Học `explore_vietnam` (bản đồ Việt Nam) giữ làm ví dụ gần nhà, đứng cạnh các ví dụ châu lục, đại dương khắp thế giới (G5). Câu q2, q4, q5 và lời nhắn khi đạt ở phần Chơi giữ nguyên: ví dụ Việt Nam được dùng trong Chơi, Quiz (G2). `id`, `slug` không đổi; tên bài, Mục tiêu không đổi.
 
 ## Ý chính
-1.en: Continents are very big areas of land.
-1.vi: Châu lục là những vùng đất rất rộng lớn.
-2.en: Oceans are very big areas of salty water.
-2.vi: Đại dương là những vùng nước mặn rất rộng lớn.
+1.en: Earth has very big areas of land, called continents.
+1.vi: Trái Đất có những vùng đất rất rộng lớn, gọi là châu lục.
+2.en: Earth has very big areas of salty water, called oceans.
+2.vi: Trái Đất có những vùng nước mặn rất rộng lớn, gọi là đại dương.
 3.en: Earth has seven continents and five oceans.
 3.vi: Trái Đất có bảy châu lục và năm đại dương.
+> K1–K16 (SK-131, 07/12): bậc dựng lại theo luật 6 (trượt 5 tiêu chí nặng: K1, K3, K4, K5, K8); làm ở mức viết lại chữ Học, ý chính, Quiz (q1, q2, q3, q5, hint w2); giữ Chơi, mọi lựa chọn Quiz, thứ tự và số ô; trước trượt 7/16 (K1, K3, K4, K5, K8, K12, K13) → sau 0/16; K14 = 3 đếm tay (continents, oceans, Antarctica; `content-cli terms` báo 2, nhờ dev đối chiếu); Asia, Pacific Ocean, East Sea là tên riêng, `country`, `salty` là từ thường. Ý chính 1, 2 bỏ dạng "X là Y" và nêu tên đứng sau phần tả (K3, K8); ý 3 nhắc lại hai tên đã nói ở ý 1 và 2, không thêm tên mới. K11: câu "định nghĩa → tên" chỉ có q1 (Từ mới). Vòng 3 (07/12): K13 q1, q3 `explanation_correct` thêm lý do (nên/so); số trượt vẫn 0/16. K4: "rất rộng lớn" có hai mốc (châu lục chứa nhiều quốc gia; tàu đi nhiều ngày mới qua một đại dương).
+> Ghép ý chính (đếm tay, nhãn + câu chính của ô; `validate --key-points` sẽ xác nhận): ý 1 ↔ ô Continents (sáu từ chung: very, big, area, land, call, continent), ý 2 ↔ ô Oceans (bảy từ chung), ý 3 ↔ ô More continents hoặc More oceans (hai từ chung mỗi ô; hai ô hoà nhau như trước SK-131, ô Continents và Oceans chỉ một từ). Nếu máy báo `key_point_picture` ở ý 3, đề xuất dev cho ý 3 ghép với ô More oceans.
 > SK-063: ý chính ba mới, theo ví dụ của SK-063 bảng B. Hai con số theo cách chia của sách tiếng Anh (Duy chốt 9/11); câu nhẹ nhàng "sách ở trường em có thể chia khác" vẫn ở ô `explore_more_oceans`. Ý này ứng với hai ô `explore_more_continents`, `explore_more_oceans`. Quiz vẫn không hỏi con số.
 > [CẦN KIỂM] Như hai ô đó: sách giáo khoa Việt Nam hiện hành dạy mấy châu lục, mấy đại dương (biên tập nhớ sáu châu lục, bốn đại dương), để ý chính này và câu "sách ở trường có thể chia khác" không làm bé thấy hai nguồn "cãi nhau".
 > Ba ý vẫn đi từ cụ thể tới trừu tượng: một vùng đất rộng, một vùng nước rộng, rồi cả Trái Đất được chia thành bảy vùng đất và năm vùng nước.
@@ -99,9 +101,9 @@ image.brief: Dùng lại hình `q3_island` ở bài `be-mat-trai-dat/dat-va-nuoc
 image.alt.en: A small island in the sea
 image.alt.vi: Hòn đảo nhỏ giữa biển
 answer: true
-hint.en: Remember the island in the last lesson's game.
-hint.vi: Em nhớ lại hòn đảo trong trò chơi bài trước nhé.
-> SK-047 (15/11, nháp AI): gợi ý cũ là câu hỏi có/không mà câu trả lời quyết định luôn đáp án. Gợi ý mới trỏ món đảo ở kệ Chơi bài một (món bẫy "không phải nước"), bé tự nhớ đảo thuộc nhóm nào.
+hint.en: Think of people who live on an island.
+hint.vi: Em nghĩ tới những người sống trên một hòn đảo nhé.
+> SK-047 (15/11, nháp AI): gợi ý cũ là câu hỏi có/không mà câu trả lời quyết định luôn đáp án. SK-131 (07/12): gợi ý SK-047 trỏ món đảo ở kệ Chơi bài một, nhưng món bẫy đảo đã bỏ từ SK-079 (trỏ vào chỗ không còn); gợi ý mới trỏ cảnh người sống trên đảo, đúng ý ô Land của bài một (K12).
 explanation_correct.en: An island is land with water all around it.
 explanation_correct.vi: Đảo là đất, có nước bao quanh.
 explanation_wrong.en: An island is dry land, even in the sea.
@@ -111,6 +113,8 @@ feedback_false.vi: Người ta xây nhà, trồng cây trên đảo.
 
 ## Học
 
+> Câu hỏi trục: Where is our home among the continents and oceans? · Nhà mình nằm ở đâu giữa các châu lục và đại dương?
+> SK-131 (07/12): mạch kể từ lớn tới gần: châu lục, đại dương, rồi nhà mình. Ô More oceans hỏi dẫn ("so, where is our home?"), ô Vietnam là ô cuối trả lời. Câu chính hai ô đầu tả ý bằng lời thường trước, tên đứng sau (K3); nhãn ô giữ.
 > Năm ô ứng với ba ý chính, từ cụ thể tới trừu tượng: ô Châu lục dạy ý một, ô Đại dương dạy ý hai, hai ô "Các châu lục khác", "Các đại dương khác" đủ bảy và năm (ý ba, SK-063). Ô Việt Nam là ví dụ gần nhà cho cả ba ý (một quốc gia ở trên một châu lục, bên một vùng biển), không còn là ý chính (SK-063, G2, G5).
 > Vì sao năm ô: Duy chốt 9/11 dạy đủ bảy châu lục và năm đại dương theo sách tiếng Anh, mà mỗi ô chỉ có tối đa bốn món ví dụ. Bảy châu lục chia bốn cộng ba, năm đại dương chia ba cộng hai. Lưới hai cột trên iPhone: hàng một là hai ô châu lục (cùng màu nâu đất), hàng hai là hai ô đại dương (cùng màu chàm), hàng ba là ô Việt Nam.
 > Câu nói sách ở trường có thể chia khác: đúng một câu, ở ô `explore_more_oceans`, sau khi bé đã nghe cả hai con số (Duy chốt 9/11).
@@ -128,20 +132,20 @@ complete_when: all_seen
 label.en: Continents
 label.vi: Châu lục
 color: nau_dat
-sentence.en: Continents are very big areas of land.
-sentence.vi: Châu lục là những vùng đất rất rộng lớn.
+sentence.en: Very big areas of land are called continents.
+sentence.vi: Những vùng đất rất rộng lớn gọi là châu lục.
 image.brief: [ảnh] Trái Đất chụp từ vũ trụ, ảnh của NASA (ví dụ ảnh "Blue Marble" hoặc ảnh vệ tinh DSCOVR), quay về phía châu Phi và châu Âu: những vùng đất rộng lớn màu nâu và xanh lá nổi rõ giữa biển xanh dương; thấy trọn quả cầu trên nền đen; không thấy vùng Đông Nam Á kể cả ở mép phải; không có chữ, đường biên giới, logo của cơ quan. Phương án thay: ảnh quả địa cầu kiểu tự nhiên quay cùng phía. Từ khoá tìm ảnh (EN): Earth from space Africa Europe
 image.alt.en: Big areas of land on Earth
 image.alt.vi: Những vùng đất rộng lớn trên Trái Đất
 > SK-033 (9/11): đổi quả địa cầu sang ảnh Trái Đất thật (ảnh NASA thuộc phạm vi công cộng, không có chữ, không có biên giới). Alt cũ "A globe with big areas of land" đổi thành câu đúng cho cả hai phương án.
-examples.1.en: Asia
-examples.1.vi: châu Á
-examples.2.en: Africa
-examples.2.vi: châu Phi
-examples.3.en: Europe
-examples.3.vi: châu Âu
-examples.4.en: Oceania
-examples.4.vi: châu Đại Dương
+> SK-131 vòng 2, `rubric_lead_sentence` ô đầu: giữ câu "Very big areas of land are called continents." (tám từ). Câu mở bằng "Very big areas of land", điều bé quen từ bài 1 (đất, "land"); tên mới "continents" đứng cuối sau phần tả (K1, K3). Đổi sang "Earth has very big areas of land." sẽ mất tên mới trong câu và làm yếu ghép ý chính một (sáu từ chung), nên không đổi.
+examples.1.en: Asia and Africa
+examples.1.vi: châu Á và châu Phi
+examples.2.en: Europe and Oceania
+examples.2.vi: châu Âu và châu Đại Dương
+examples.3.en: each holds many countries
+examples.3.vi: mỗi châu lục có nhiều quốc gia
+> SK-131 (07/12): bốn tên gộp hai cặp, thêm ví dụ so sánh "mỗi châu lục có nhiều quốc gia" (K4: "rất rộng lớn" so với quốc gia; cũng là chỗ bé học ý cho q4, q6, K10). Bốn châu lục này đều có nhiều quốc gia (châu Nam Cực không, nên không đứng trong "each"). [CẦN KIỂM] "Mỗi châu lục (Á, Phi, Âu, Đại Dương) có nhiều quốc gia" đúng; riêng châu Đại Dương gồm Úc, Niu Di-lân và nhiều quốc đảo Thái Bình Dương (biên tập nhớ).
 > "Châu Đại Dương" có chữ "Đại Dương" nhưng là một châu lục. Đặt ở ô Châu lục để bé nghe đúng ngay từ đầu; không đưa vào phần Chơi và Quiz, để không thành bẫy chữ.
 > [CẦN KIỂM] Tên tiếng Anh: dùng "Oceania" cho khớp "châu Đại Dương". Nhiều sách tiếng Anh cho trẻ gọi châu lục này là "Australia"; bài tránh tên đó vì Australia cũng là tên một quốc gia, dễ củng cố misconception `continent_is_country`.
 
@@ -169,18 +173,19 @@ examples.3.vi: châu Nam Cực
 label.en: Oceans
 label.vi: Đại dương
 color: cham
-sentence.en: Oceans are very big areas of salty water.
-sentence.vi: Đại dương là những vùng nước mặn rất rộng lớn.
+sentence.en: Very big areas of salty water are called oceans.
+sentence.vi: Những vùng nước mặn rất rộng lớn gọi là đại dương.
 image.brief: Dùng lại hình `tray_sea` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`: biển khơi xanh tới chân trời, không thấy đất. Từ khoá tìm ảnh (EN): sea horizon fishing boat
 image.alt.en: A huge blue ocean
 image.alt.vi: Đại dương xanh mênh mông
 > SK-033 (Duy duyệt ảnh 10/11): khác brief cũ ("[ảnh] Chụp từ trên cao: một con thuyền buồm nhỏ xíu giữa đại dương xanh thẫm…", từ khoá "ocean sailboat aerial vast"). Không có ảnh hợp giấy phép (ảnh hải quân có cảnh cứu nạn, ảnh thuyền buồm thấy bờ), nên tạm dùng lại ảnh biển khơi của bài một; alt đổi theo, ở cả câu hỏi q3 và hai lựa chọn đại dương của bài ba. Câu, nhãn, món ví dụ của ô không đổi.
 examples.1.en: Pacific Ocean
 examples.1.vi: Thái Bình Dương
-examples.2.en: Atlantic Ocean
-examples.2.vi: Đại Tây Dương
-examples.3.en: Indian Ocean
-examples.3.vi: Ấn Độ Dương
+examples.2.en: Atlantic Ocean and Indian Ocean
+examples.2.vi: Đại Tây Dương và Ấn Độ Dương
+examples.3.en: a ship needs days to cross one
+examples.3.vi: tàu đi nhiều ngày mới băng qua một đại dương
+> SK-131 (07/12): ba tên gộp thành hai ví dụ, thêm mốc "tàu đi nhiều ngày mới băng qua một đại dương" (K4: "rất rộng lớn" so với chuyến đi quen). [CẦN KIỂM] Một chuyến tàu hàng qua Thái Bình Dương hay Đại Tây Dương mất nhiều ngày (biên tập nhớ khoảng hai tuần, tuỳ tuyến); chữ cho bé chỉ nói "nhiều ngày", không nêu số.
 
 #### group explore_more_oceans
 label.en: More oceans
@@ -199,6 +204,9 @@ examples.1.en: Arctic Ocean
 examples.1.vi: Bắc Băng Dương
 examples.2.en: Southern Ocean
 examples.2.vi: Nam Đại Dương
+examples.3.en: so, where is our home?
+examples.3.vi: vậy nhà mình nằm ở đâu?
+> SK-131 (07/12): ví dụ ba là câu hỏi dẫn sang ô Vietnam (K5), ô cuối của bài.
 > [CẦN KIỂM] Tên tiếng Việt "Nam Đại Dương" (có tài liệu gọi "Nam Băng Dương").
 
 #### group explore_vietnam
@@ -390,10 +398,11 @@ answers: q1_oceans
 hint.en: Think of the blue parts on a globe.
 hint.vi: Em nghĩ tới những phần màu xanh dương trên quả địa cầu nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ loại thẳng thẻ châu lục rồi hỏi "vùng nước gọi là gì", gần như nói đáp án; nút gợi ý nay mở được trước khi trả lời. Gợi ý mới trỏ bằng chứng bé đã thấy (quả địa cầu, bài một).
-explanation_correct.en: The Pacific is the biggest ocean on Earth.
-explanation_correct.vi: Thái Bình Dương là đại dương lớn nhất Trái Đất.
+explanation_correct.en: Oceans are salty water, so whales can swim in them.
+explanation_correct.vi: Đại dương là nước mặn, nên cá voi bơi được trong đó.
 explanation_wrong.en: Oceans are water; continents and islands are land.
 explanation_wrong.vi: Đại dương là nước, còn châu lục và đảo là đất.
+> SK-131 (07/12): dựa trên ô Oceans. Giải thích đúng cũ nêu "biggest ocean" (chưa dạy ở ô nào, chỉ ở thẻ thưởng, K10) và không có lý do; mới dùng ý của ô và hình cá voi (K13).
 > SK-047 (15/11, nháp AI): câu Từ mới phải điền một từ core của bài (continent, ocean, Asia, Pacific Ocean); câu cũ điền "land", từ của bài một. Câu mới nhớ lại ý chính hai (đại dương là vùng nước mặn rộng lớn). Ba thẻ cùng số nhiều, cùng loại tên vùng trên Trái Đất; hai thẻ sai là đất (châu lục, hòn đảo). `version` 2; ba thẻ cũ (nước, bầu trời, đất) bỏ. `alt` hình câu hỏi đổi để không nói "đất"; hình câu hỏi ẩn ở A2 vì mọi thẻ từ có hình.
 
 #### bank q1_oceans
@@ -436,8 +445,9 @@ hint.en: Remember the Vietnam picture in the lesson.
 hint.vi: Em nhớ lại hình Việt Nam ở phần Học nhé.
 explanation_correct.en: Asia is the biggest continent, and Vietnam is in it.
 explanation_correct.vi: Châu Á là châu lục lớn nhất, có cả Việt Nam.
-explanation_wrong.en: Vietnam is in Asia, next to the East Sea.
-explanation_wrong.vi: Việt Nam ở châu Á, bên bờ Biển Đông.
+explanation_wrong.en: A country sits inside a continent. Vietnam is inside Asia.
+explanation_wrong.vi: Một quốc gia nằm trong một châu lục. Việt Nam nằm trong châu Á.
+> SK-131 (07/12): dựa trên ô Vietnam. Giải thích sai cũ chép câu chính của ô Vietnam; mới nói vì sao (quốc gia nằm trong châu lục, K13).
 
 #### option q2_asia
 correct: true
@@ -482,10 +492,12 @@ image.alt.vi: Đại dương xanh mênh mông
 > SK-033 (Duy duyệt ảnh 10/11): ô `explore_oceans` nay dùng lại ảnh biển khơi của bài một, nên brief trỏ thẳng tới ảnh gốc ở bài một (file chọn ảnh không cho dùng lại nối hai bước); alt đổi theo ô đó.
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-hint.en: Oceans are water. Continents are land.
-hint.vi: Đại dương là nước. Châu lục là đất.
-explanation_correct.en: The Arctic Ocean is water with floating ice.
-explanation_correct.vi: Bắc Băng Dương là nước, có băng trôi bên trên.
+hint.en: Look at what each animal stands on or swims in.
+hint.vi: Em nhìn xem mỗi con vật đứng trên gì hoặc bơi trong gì nhé.
+> SK-131 (07/12): dựa trên ô Oceans và ô More oceans (Arctic Ocean, Southern Ocean) và ô More continents (Antarctica). Gợi ý cũ nhắc lại hai định nghĩa và gần nói đáp án (K12); mới trỏ ba hình động vật (cá voi, gấu trắng, chim cánh cụt).
+explanation_correct.en: All three are big, salty water, so they are oceans.
+explanation_correct.vi: Cả ba đều là nước mặn rộng lớn, nên đều là đại dương.
+> SK-131 vòng 3 (07/12, tester góp ý K13): q1 và q3 `explanation_correct` thêm lý do "vì/nên"; q3 nói cả ba đáp án đúng, không chỉ Bắc Băng Dương.
 explanation_wrong.en: Antarctica is land, but the Arctic Ocean is water.
 explanation_wrong.vi: Châu Nam Cực là đất, Bắc Băng Dương là nước.
 > Câu phân loại có một chỗ khó có chủ ý: châu Nam Cực và Bắc Băng Dương đều lạnh, đều có băng, tên tiếng Anh lại gần giống nhau (Antarctica, Arctic). Hình giúp bé phân biệt: chim cánh cụt đứng trên đất phủ băng, gấu trắng đứng trên băng trôi giữa nước.
@@ -590,10 +602,11 @@ image.alt.en: Mai swims near the beach
 image.alt.vi: Mai bơi gần bờ biển
 hint.en: Da Nang is in Vietnam. What is next to Vietnam?
 hint.vi: Đà Nẵng ở Việt Nam. Bên bờ Việt Nam là gì?
-explanation_correct.en: The East Sea is part of the Pacific Ocean.
-explanation_correct.vi: Biển Đông là một phần của Thái Bình Dương.
+explanation_correct.en: Vietnam is next to the East Sea. Mai swims there.
+explanation_correct.vi: Việt Nam nằm bên bờ Biển Đông. Mai bơi ở đó.
 explanation_wrong.en: Da Nang is right next to the East Sea.
 explanation_wrong.vi: Đà Nẵng nằm ngay bên bờ Biển Đông.
+> SK-131 (07/12): dựa trên ô Vietnam ("next to the East Sea"). Giải thích đúng cũ nêu "Biển Đông là một phần của Thái Bình Dương": ý đó chỉ ở thẻ từ `pacific_ocean`, không ở ô Học (K10), nên không làm đáp án và bỏ khỏi giải thích; mới nói chỗ Việt Nam nằm.
 > Câu vận dụng ví dụ ở ô Việt Nam vào một chuyến đi biển quen thuộc (trước SK-063 là ý chính ba). Câu hỏi nói "Where", không nói "Which sea", để chữ "Sea" trong câu không lộ đáp án.
 > [CẦN KIỂM] Tên "Đà Nẵng" vẫn dùng sau khi sáp nhập tỉnh từ ngày một tháng bảy năm hai nghìn không trăm hai mươi lăm (biên tập nhớ Quảng Nam nhập vào thành phố Đà Nẵng). Hình có cảnh trẻ bơi: có người lớn đi cùng, bơi chỗ nông.
 
@@ -779,6 +792,7 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
 
 ## Ghi chú cho hoạ sĩ
 
+> SK-131 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt. Ảnh giữ, không ảnh mới, không gỡ ảnh; `alt` ô Học giữ đúng ảnh. Chữ ô Continents, Oceans đổi; không có hình mới cho ví dụ "ship" hay "each holds many countries" (so sánh nói bằng lời).
 > SK-033 (9/11): hình của bài là ảnh chụp thật (hoặc hình vẽ gần thực tế) từ nguồn miễn phí cho phép dùng thương mại; không lấy hình AI từ nguồn ngoài, không dùng hình hoạt hình, giấy cắt. Duy chốt 10/11: đồ vật không có ảnh miễn phí hợp lệ thì designer vẽ minh hoạ gần thực tế (brief `[hình vẽ]`), cảnh khó thì ghép từ ảnh có sẵn (`[sơ đồ ghép ảnh]`); hình không có chữ. Bài này chưa có hình tự vẽ hay hình ghép. Mục này nay dành cho người chọn ảnh và designer (khung ảnh trên mảnh giấy, style E). Luật chung: TEMPLATE mục A, đoạn **Hình**.
 
 - Bối cảnh Việt Nam ở ô Việt Nam, câu q5 (bãi biển Đà Nẵng), ảnh châu Á (ruộng bậc thang), đảo Cát Bà (q4), Biển Đông (q5), cánh đồng muối (từ `salty`).

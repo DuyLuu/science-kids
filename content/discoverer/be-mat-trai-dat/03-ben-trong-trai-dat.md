@@ -19,12 +19,14 @@ en: I can name the three layers inside Earth.
 vi: Em kể tên được ba lớp bên trong Trái Đất.
 
 ## Ý chính
-1.en: We live on the crust, Earth's outside layer.
-1.vi: Mình sống trên vỏ Trái Đất, lớp ngoài cùng.
-2.en: Under the crust is the mantle, very hot rock.
-2.vi: Dưới lớp vỏ là lớp manti, gồm đá rất nóng.
-3.en: The core is in the middle and is the hottest.
-3.vi: Nhân Trái Đất nằm ở giữa và nóng nhất.
+1.en: We live on Earth's outside layer, the crust.
+1.vi: Mình sống trên lớp ngoài cùng của Trái Đất, gọi là vỏ Trái Đất.
+2.en: Under the crust is hot rock, the mantle.
+2.vi: Dưới vỏ Trái Đất là lớp đá nóng, gọi là lớp manti.
+3.en: In the middle is the hottest part, the core.
+3.vi: Ở chính giữa là phần nóng nhất, gọi là nhân Trái Đất.
+> K1–K16 (SK-131, 07/12): bậc dựng lại theo luật 6 (trượt 5 tiêu chí nặng: K1, K3, K5, K8, K14); làm ở mức viết lại chữ Học, ý chính, Quiz và bỏ hai từ vựng (layer, melt), giữ Chơi và mọi lựa chọn Quiz; trước trượt 11/16 (K1, K3, K5, K6, K8, K11, K12, K13, K14, K15, K16) → sau 0/16; K14 = 3 (crust, mantle, core); `content-cli terms` còn 5 vì hai nhãn thẻ Chơi "Eggshell", "Egg yolk" là từ so sánh đời thường (quả trứng là mô hình của bài, không in đậm, không ở từ vựng), không phải thuật ngữ khoa học (pm 07/12 nhận, luật đếm 1.1: không tính K14); `layer` (lớp, như lớp bánh) và `melt` là từ thường, đã gỡ khỏi từ vựng để không đếm. Ý chính: mỗi ý một thuật ngữ, đứng sau phần tả (che tên vẫn còn nghĩa); K11 "định nghĩa → tên" chỉ w1 và q2 (w2, q1 hỏi nơi ở, không phải định nghĩa); ví dụ dài nhất 8 từ, câu chính dài nhất 9 từ.
+> Ghép ý chính (đếm tay, nhãn + câu chính của ô, `validate --key-points` sẽ xác nhận): ý 1 ↔ ô Crust, ý 2 ↔ ô Mantle, ý 3 ↔ ô Core; ba câu chính của ô chép đúng ba ý chính, nên mỗi ý trùng nhiều nhất với ô của mình.
 > [CẦN KIỂM] Tên ba lớp bằng tiếng Việt theo sách giáo khoa hiện hành (Lịch sử và Địa lí lớp sáu, CT GDPT 2018): "lớp manti" hay "lớp man-ti" ("lớp trung gian" là cách gọi của sách cũ); "nhân" hay "lõi" Trái Đất. Cả chủ đề đã thống nhất "vỏ Trái Đất", "lớp manti", "nhân Trái Đất" (bảng Tên gọi ở `_topic.md`, rà chéo 9/11). Nhãn, ngân hàng từ, lựa chọn và câu "Đáp án là…" dùng tên đầy đủ; trong câu đã rõ là Trái Đất thì nói gọn "lớp vỏ", "nhân". Đổi tên thì đổi đồng bộ cả năm bài và `_topic.md`. Nghe thử giọng VI đọc "manti".
 > [CẦN KIỂM] "Nhân nóng nhất": nhiệt độ tăng dần khi vào sâu, nên tâm Trái Đất nóng nhất. Bài không đưa con số. Biên tập nhớ nhân khoảng năm nghìn đến sáu nghìn độ C, gần bằng bề mặt Mặt Trời; chỉ đưa vào khi chuyên môn xác nhận.
 > Ví dụ đời thường xuyên suốt bài là quả trứng luộc bổ đôi: vỏ trứng là vỏ Trái Đất, lòng trắng là lớp manti, lòng đỏ là nhân. Phần Chơi thêm quả bơ, câu q4 thêm quả đào, để bé dùng mô hình với vật mới.
@@ -50,10 +52,10 @@ image.alt.vi: Muối đổ vào cốc nước
 > SK-033 (10/11 tối): hình tự vẽ, vì Commons và Openverse không có ảnh muối đổ vào cốc nước hợp giấy phép (designer đã thử năm cụm từ khoá). Ba lựa chọn vẫn là ảnh chụp; luật "cùng kiểu hình" chỉ áp cho các lựa chọn với nhau, nên hình câu hỏi là hình vẽ không lộ đáp án. Alt giữ.
 hint.en: Think of the big blue parts of a globe.
 hint.vi: Em nghĩ tới những vùng xanh dương rộng lớn trên quả địa cầu nhé.
-explanation_correct.en: Oceans cover most of Earth's surface.
-explanation_correct.vi: Đại dương phủ phần lớn bề mặt Trái Đất.
-explanation_wrong.en: An ocean is far bigger than a lake or river.
-explanation_wrong.vi: Đại dương rộng hơn hồ và sông rất nhiều.
+explanation_correct.en: An ocean is huge and salty, much bigger than any lake.
+explanation_correct.vi: Đại dương rộng lớn và mặn, lớn hơn mọi cái hồ rất nhiều.
+explanation_wrong.en: Most lakes and rivers are fresh. Oceans are huge and salty.
+explanation_wrong.vi: Phần lớn hồ và sông là nước ngọt. Đại dương rộng lớn và mặn.
 
 #### option w1_lake
 correct: false
@@ -103,8 +105,8 @@ hint.en: It is the outside part of Earth.
 hint.vi: Đó là phần bên ngoài cùng của Trái Đất.
 explanation_correct.en: The surface is the outside, where we build homes.
 explanation_correct.vi: Bề mặt là phần bên ngoài, nơi mình xây nhà.
-explanation_wrong.en: We live on Earth's surface, its outside part.
-explanation_wrong.vi: Mình sống trên bề mặt, phần ngoài cùng của Trái Đất.
+explanation_wrong.en: Our homes are on the outside of Earth. That is the surface.
+explanation_wrong.vi: Nhà của mình ở bên ngoài Trái Đất. Phần đó là bề mặt.
 > Câu khớp câu ví dụ của từ `surface` ở bài một. Hai từ gây nhiễu lấy từ bài một ("model", "shape" ở câu w1). Không dùng "globe" (tiếng Anh nói "the globe" để chỉ cả thế giới), "sea" hay "island" (có người sống trên biển, trên đảo).
 
 #### bank w2_model
@@ -136,8 +138,9 @@ image.alt.vi: Khối gỗ nhiều hình dạng
 
 ## Học
 
-> Ba ô ứng với ba ý chính, đi từ ngoài vào trong: vỏ (nơi mình sống, cụ thể nhất), lớp manti, rồi nhân (sâu nhất, xa trải nghiệm nhất).
-> Mỗi ô có hình ghép mặt cắt Trái Đất với nửa quả trứng luộc, cùng tô đậm một lớp. Món ví dụ cuối của mỗi ô nói phần tương ứng của quả trứng, để phần Chơi và câu q2, q3 dùng được mô hình.
+> Câu hỏi trục: What is inside Earth? · Bên trong Trái Đất có gì?
+> Ba ô ứng với ba ý chính, đi từ ngoài vào trong: vỏ (nơi mình sống, cụ thể nhất), lớp manti, rồi nhân (sâu nhất, xa trải nghiệm nhất). Ô vỏ đặt câu hỏi ("today: what is inside Earth?"), ô manti dẫn sang ô nhân ("next: what is in the middle?"), ô nhân trả lời ("so Earth has three layers inside").
+> Mỗi ô có hình ghép mặt cắt Trái Đất với nửa quả trứng luộc, cùng tô đậm một lớp. Mỗi ô nói một ví dụ về phần tương ứng của quả trứng (so sánh K4), để phần Chơi và câu q2, q3 dùng được mô hình. Câu chính mỗi ô tả ý bằng lời thường trước, tên lớp đứng sau (K3).
 > Không dùng `sentence_card`: app 0.1.0 chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên ở màn Học (như bài một).
 > Chỗ quả trứng chưa giống Trái Đất thật (cho người duyệt; bé gặp một chỗ ở câu q5): lòng đỏ không nóng như nhân; lòng trắng đứng yên, còn lớp manti chuyển động rất chậm; nhân thật có phần ngoài là kim loại lỏng, còn lòng đỏ luộc thì rắn; trứng hình bầu dục, Trái Đất gần tròn. [CẦN KIỂM] So theo tỉ lệ, vỏ Trái Đất còn mỏng hơn vỏ trứng (biên tập ước: vỏ trứng dày khoảng một phần sáu mươi bán kính quả trứng, vỏ lục địa dày khoảng một phần hai trăm bán kính Trái Đất).
 
@@ -153,53 +156,55 @@ complete_when: all_seen
 label.en: Crust
 label.vi: Vỏ Trái Đất
 color: nau_dat
-sentence.en: We live on the crust, Earth's outside layer.
-sentence.vi: Mình sống trên vỏ Trái Đất, lớp ngoài cùng.
+sentence.en: We live on Earth's outside layer, the crust.
+sentence.vi: Mình sống trên lớp ngoài cùng của Trái Đất, gọi là vỏ Trái Đất.
 image.brief: [sơ đồ ghép ảnh] Bên trái là sơ đồ gốc của bài: sơ đồ khoa học mặt cắt Trái Đất bị cắt bỏ một góc, thấy ba lớp vỏ, manti, nhân; lấy sơ đồ CC0 hoặc public domain, không lấy sơ đồ CC BY-SA; lớp manti màu đá nóng (đỏ, cam sẫm), không vẽ như chất lỏng sủi bọt hay dòng dung nham, nhân không có ngọn lửa; mặt ngoài (nếu thấy) quay về phía Đại Tây Dương, không thấy vùng Đông Nam Á, không có biên giới. Designer dựng lại sơ đồ, bỏ hết nhãn chữ và số gốc; sơ đồ tách nhân trong và nhân ngoài thì tô chung một màu. Bên phải là hình vẽ nửa quả trứng luộc còn vỏ của món `tray_eggshell`. Ba ô Học dùng cùng sơ đồ và cùng hình vẽ quả trứng; ô này designer giữ rõ lớp vỏ Trái Đất và vỏ trứng, làm nhạt các phần còn lại. Không có chữ. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth's crust next to an eggshell
 image.alt.vi: Vỏ Trái Đất bên cạnh vỏ trứng
-examples.1.en: rock
-examples.1.vi: đá
-examples.2.en: mountains
-examples.2.vi: núi
-examples.3.en: ocean floor
-examples.3.vi: đáy đại dương
-examples.4.en: like an eggshell
-examples.4.vi: giống vỏ trứng
-> "Đáy đại dương" có chủ ý: vỏ Trái Đất nằm cả dưới biển, không chỉ dưới phần đất. Câu q3 dựa vào ý này (đại dương nằm trên vỏ Trái Đất).
+examples.1.en: mountains and oceans sit on it
+examples.1.vi: núi và đại dương nằm trên đó
+examples.2.en: like the shell of an egg
+examples.2.vi: giống vỏ của quả trứng
+examples.3.en: today: what is inside Earth?
+examples.3.vi: hôm nay: bên trong Trái Đất có gì?
+> SK-131 (07/12): ba ví dụ (trước bốn: rock, mountains, ocean floor, like an eggshell). "Núi và đại dương nằm trên vỏ" giữ ý của "ocean floor" cho câu q3 (núi, đại dương nằm trên vỏ Trái Đất); ví dụ cuối là câu hỏi dẫn (K5).
+> [CẦN KIỂM] "Giống vỏ của quả trứng": vỏ Trái Đất là lớp ngoài cùng, mỏng so với cả Trái Đất, như vỏ trứng bọc quả trứng. Đúng ở điểm "lớp ngoài, bọc quanh"; khác ở chỗ vỏ Trái Đất là đá, dày dưới núi và mỏng dưới đáy biển. Bé không suy ra "vỏ Trái Đất dễ vỡ như vỏ trứng": câu không nói vỡ.
+> SK-131 vòng 2, `rubric_lead_sentence` ô đầu: giữ câu "We live on Earth's outside layer, the crust." Câu mở bằng điều bé quen ("We live on Earth"), tên mới "crust" đứng cuối sau phần tả (K1, K3). Câu này cũng là ý chính một, nên không đổi để giữ ghép ý chính.
 
 #### group explore_mantle
 label.en: Mantle
 label.vi: Lớp manti
 color: do_son
-sentence.en: Under the crust is the mantle, very hot rock.
-sentence.vi: Dưới lớp vỏ là lớp manti, gồm đá rất nóng.
+sentence.en: Under the crust is hot rock, the mantle.
+sentence.vi: Dưới vỏ Trái Đất là lớp đá nóng, gọi là lớp manti.
 image.brief: [sơ đồ ghép ảnh] Cùng sơ đồ gốc như ô explore_crust, ghép với hình vẽ nửa quả trứng luộc của món `tray_egg_white`; ô này designer giữ rõ lớp manti và lòng trắng, làm nhạt các phần còn lại. Lớp manti trông như đá nóng, không sủi bọt, không chảy như dung nham. Không có chữ. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth's mantle next to an egg white
 image.alt.vi: Lớp manti bên cạnh lòng trắng trứng
-examples.1.en: very hot rock
-examples.1.vi: đá rất nóng
-examples.2.en: mostly solid
-examples.2.vi: phần lớn vẫn rắn
-> [CẦN KIỂM] "Mostly solid · phần lớn vẫn rắn": cách nói lớp manti cho trẻ bảy đến chín tuổi, như `_topic.md`, misconception `inside_is_lava`. Món này sửa trực tiếp ý "dưới đất là biển dung nham". Bài không nói "lớp manti chuyển động rất chậm", để dành cho bài năm (các mảng của vỏ Trái Đất).
-examples.3.en: like the egg white
-examples.3.vi: giống lòng trắng trứng
+examples.1.en: like the egg white under the shell
+examples.1.vi: giống lòng trắng nằm dưới vỏ trứng
+examples.2.en: hot, but mostly solid
+examples.2.vi: nóng, nhưng phần lớn vẫn rắn
+> [CẦN KIỂM] "Hot, but mostly solid · nóng, nhưng phần lớn vẫn rắn": cách nói lớp manti cho trẻ bảy đến chín tuổi, như `_topic.md`, misconception `inside_is_lava`. Món này sửa trực tiếp ý "dưới đất là biển dung nham". Bài không nói "lớp manti chuyển động rất chậm", để dành cho bài năm (các mảng của vỏ Trái Đất).
+examples.3.en: next: what is in the middle?
+examples.3.vi: tiếp theo: ở chính giữa có gì?
+> SK-131 (07/12): ví dụ "like the egg white" lên đầu (so sánh trước, K4), thêm câu hỏi dẫn sang ô Nhân (K5). "Very hot rock" bỏ khỏi ví dụ vì câu chính đã nói "hot rock".
 
 #### group explore_core
 label.en: Core
 label.vi: Nhân Trái Đất
 color: vang_hoe
-sentence.en: The core is in the middle and is the hottest.
-sentence.vi: Nhân Trái Đất nằm ở giữa và nóng nhất.
+sentence.en: In the middle is the hottest part, the core.
+sentence.vi: Ở chính giữa là phần nóng nhất, gọi là nhân Trái Đất.
 image.brief: [sơ đồ ghép ảnh] Cùng sơ đồ gốc như ô explore_crust, ghép với hình vẽ nửa quả trứng luộc của món `tray_egg_yolk`; ô này designer giữ rõ nhân và lòng đỏ, làm nhạt các phần còn lại. Nhân không có ngọn lửa. Không có chữ. Câu q5 dùng lại hình này. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth's core next to an egg yolk
 image.alt.vi: Nhân Trái Đất bên cạnh lòng đỏ trứng
-examples.1.en: in the middle
-examples.1.vi: ở giữa
-examples.2.en: the hottest
-examples.2.vi: nóng nhất
-examples.3.en: like the egg yolk
-examples.3.vi: giống lòng đỏ trứng
+examples.1.en: like the yolk of an egg
+examples.1.vi: giống lòng đỏ của quả trứng
+examples.2.en: hotter than the mantle
+examples.2.vi: nóng hơn lớp manti
+examples.3.en: so Earth has three layers inside
+examples.3.vi: vậy bên trong Trái Đất có ba lớp
+> SK-131 (07/12): ví dụ cuối trả lời câu hỏi trục (K5). "In the middle" và "the hottest" đã nằm trong câu chính nên bỏ khỏi ví dụ (K15).
 > Bài không tách nhân trong và nhân ngoài. Không có câu nào nói nhân rắn hay lỏng (nhân ngoài là kim loại lỏng, nhân trong rắn); để dành cho nhóm Scientist.
 
 ### new_words
@@ -208,7 +213,8 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ mới
-term_keys: crust, mantle, core, layer
+term_keys: crust, mantle, core
+> SK-131 (07/12): bỏ `layer` khỏi từ mới (từ thường, như lớp bánh; bé học "layer" qua câu chính và quả trứng; K14 chỉ còn crust, mantle, core). Từ core còn ba (đúng 2 đến 4).
 
 ## Chơi
 
@@ -284,12 +290,13 @@ prompt.vi: Mình sống trên lớp nào?
 image.brief: Dùng lại hình `w2`. Ảnh làng quê cho thấy nơi mình sống mà không chỉ lớp nào, để không lộ đáp án. Từ khoá tìm ảnh (EN): village Vietnam aerial rice fields
 image.alt.en: A village seen from above
 image.alt.vi: Làng quê nhìn từ trên cao
-hint.en: It is the outside layer, like an eggshell.
-hint.vi: Đó là lớp ngoài cùng, giống vỏ trứng.
+hint.en: Think of the eggshell in the egg model.
+hint.vi: Em nghĩ tới vỏ trứng trong mô hình quả trứng nhé.
 explanation_correct.en: The crust is thin, like an eggshell.
 explanation_correct.vi: Vỏ Trái Đất mỏng, giống vỏ trứng.
-explanation_wrong.en: The crust is Earth's outside layer, under our feet.
-explanation_wrong.vi: Vỏ Trái Đất là lớp ngoài cùng, dưới chân mình.
+explanation_wrong.en: We stand on the outside. That is the crust, like an eggshell.
+explanation_wrong.vi: Mình đứng ở ngoài cùng. Đó là vỏ Trái Đất, giống vỏ trứng.
+> SK-131 (07/12): dựa trên ô Crust. Gợi ý cũ chép câu chính ("the outside layer") và gần như nói đáp án; gợi ý mới trỏ mô hình quả trứng (K12). Giải thích sai cũ chép câu chính; mới nói vì sao bằng chỗ đứng và vỏ trứng (K13).
 
 #### option q1_crust
 correct: true
@@ -301,8 +308,8 @@ image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp vỏ
 
 #### option q1_core
 correct: false
-feedback.en: The core is deep in the middle, very hot.
-feedback.vi: Nhân nằm sâu tận giữa, rất nóng.
+feedback.en: We cannot stand in the middle. It is deep inside.
+feedback.vi: Mình không đứng ở chính giữa được. Nó nằm sâu bên trong.
 label.en: core
 label.vi: nhân Trái Đất
 image.brief: [sơ đồ ghép ảnh] Cùng sơ đồ gốc như ô explore_crust, không có quả trứng; bản này designer giữ rõ nhân ở giữa, làm nhạt lớp vỏ và lớp manti; nhân không có ngọn lửa; không có chữ. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
@@ -311,8 +318,8 @@ image.alt.vi: Mặt cắt Trái Đất, tô rõ nhân
 
 #### option q1_mantle
 correct: false
-feedback.en: The mantle is very hot rock, deep below.
-feedback.vi: Lớp manti là đá rất nóng, nằm sâu bên dưới.
+feedback.en: We stand on the crust, above the mantle.
+feedback.vi: Mình đứng trên vỏ, ở phía trên lớp manti.
 label.en: mantle
 label.vi: lớp manti
 image.brief: [sơ đồ ghép ảnh] Cùng sơ đồ gốc như ô explore_crust, không có quả trứng; bản này designer giữ rõ lớp manti, làm nhạt lớp vỏ và nhân; lớp manti trông như đá nóng, không chảy như dung nham; không có chữ. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
@@ -334,17 +341,17 @@ sentence.vi: Ở chính giữa Trái Đất là {1}.
 answers: q2_core
 hint.en: Think of an egg. What is in its middle?
 hint.vi: Em nghĩ tới quả trứng. Ở giữa quả trứng là gì?
-explanation_correct.en: The core is the hottest part of Earth.
-explanation_correct.vi: Nhân là phần nóng nhất của Trái Đất.
-explanation_wrong.en: The core sits in the middle, like a yolk.
-explanation_wrong.vi: Nhân nằm ở giữa, giống lòng đỏ trứng.
-> Gợi ý dùng mô hình quả trứng (lòng đỏ ở giữa), không nói thẳng đáp án.
+explanation_correct.en: The core is in the middle, like a yolk.
+explanation_correct.vi: Nhân ở chính giữa, giống lòng đỏ trứng.
+explanation_wrong.en: The middle of an egg is the yolk. The middle of Earth is the core.
+explanation_wrong.vi: Chính giữa quả trứng là lòng đỏ. Chính giữa Trái Đất là nhân.
+> Gợi ý dùng mô hình quả trứng (lòng đỏ ở giữa), không nói thẳng đáp án. SK-131 (07/12): dựa trên ô Core. Giải thích đúng cũ chép ý "nóng nhất" của câu chính; mới dùng lại quả trứng (K13). Câu Từ mới (một trong hai câu "định nghĩa → tên" của lượt, cùng w1).
 
 #### bank q2_crust
 label.en: crust
 label.vi: vỏ Trái Đất
-feedback.en: The crust is the outside layer we live on.
-feedback.vi: Vỏ là lớp ngoài cùng, nơi mình sống.
+feedback.en: The crust is outside, like a shell.
+feedback.vi: Vỏ Trái Đất ở ngoài cùng, như vỏ trứng.
 image.brief: Dùng lại hình `q1_crust`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open, the crust shown
 image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp vỏ
@@ -359,8 +366,8 @@ image.alt.vi: Mặt cắt Trái Đất, tô rõ nhân
 #### bank q2_mantle
 label.en: mantle
 label.vi: lớp manti
-feedback.en: The mantle is the layer just under the crust.
-feedback.vi: Lớp manti nằm ngay dưới vỏ Trái Đất.
+feedback.en: The mantle wraps the middle, like an egg white.
+feedback.vi: Lớp manti bọc quanh chính giữa, như lòng trắng trứng.
 image.brief: Dùng lại hình `q1_mantle`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open, the mantle shown
 image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp manti
@@ -379,10 +386,11 @@ instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
 hint.en: Think of an egg. What is under the shell?
 hint.vi: Em nghĩ tới quả trứng. Dưới lớp vỏ trứng có gì?
-explanation_correct.en: The mantle comes next, and the core is deepest.
-explanation_correct.vi: Dưới vỏ là lớp manti, sâu nhất là nhân.
-explanation_wrong.en: Mountains and oceans are on the crust, not under it.
-explanation_wrong.vi: Núi và đại dương nằm trên vỏ, không ở dưới.
+explanation_correct.en: Under an eggshell are the white and the yolk. Under the crust are the mantle and the core.
+explanation_correct.vi: Dưới vỏ trứng là lòng trắng và lòng đỏ. Dưới vỏ Trái Đất là lớp manti và nhân.
+explanation_wrong.en: Mountains and oceans are outside. They sit on the crust.
+explanation_wrong.vi: Núi và đại dương ở bên ngoài. Chúng nằm trên vỏ Trái Đất.
+> SK-131 (07/12): dựa trên ô Crust ("mountains and oceans sit on it"), ô Mantle và ô Core (dưới vỏ là hai lớp). Giải thích đúng cũ chỉ liệt kê; mới dùng lại quả trứng (K13). Lựa chọn giữ, `version` giữ.
 > Câu phân loại "ở dưới" và "ở trên" vỏ Trái Đất. Hai lựa chọn sai là thứ bé thấy trên bề mặt: núi (bé dễ nghĩ núi to là một lớp) và đại dương (bé dễ nghĩ biển sâu nằm dưới đất). Nối với món "đáy đại dương" ở ô vỏ Trái Đất.
 > SK-033 (9/11): bốn lựa chọn có hình (trước đây chỉ có chữ). Lớp manti và nhân chỉ vẽ được bằng sơ đồ, còn núi và đại dương là ảnh chụp, nên bé có thể đoán theo kiểu hình ("sơ đồ là ở bên trong"). Nhờ tester xem trên máy; nếu thấy bé chọn theo kiểu hình thì đổi ảnh núi và đại dương sang sơ đồ khối mặt cắt vùng ven biển (USGS), làm nổi núi hoặc biển nằm trên lớp vỏ.
 
@@ -396,8 +404,8 @@ image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp manti
 
 #### option q3_mountains
 correct: false
-feedback.en: Mountains sit on top of the crust.
-feedback.vi: Núi nằm trên vỏ Trái Đất.
+feedback.en: We climb up mountains. They sit on the crust.
+feedback.vi: Mình leo lên núi. Núi nằm trên vỏ Trái Đất.
 label.en: mountains
 label.vi: núi
 image.brief: Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
@@ -406,8 +414,8 @@ image.alt.vi: Ngọn núi xanh
 
 #### option q3_ocean
 correct: false
-feedback.en: Oceans lie on top of the crust.
-feedback.vi: Đại dương nằm trên vỏ Trái Đất.
+feedback.en: Boats float on the ocean. It sits on the crust.
+feedback.vi: Thuyền nổi trên đại dương. Đại dương nằm trên vỏ Trái Đất.
 label.en: ocean
 label.vi: đại dương
 image.brief: Dùng lại hình `tray_sea` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`, cùng ảnh với ô explore_oceans của bài hai và lựa chọn w1_ocean. Từ khoá tìm ảnh (EN): sea horizon fishing boat
@@ -439,6 +447,7 @@ explanation_correct.en: Skin, flesh, seed: three layers, just like Earth.
 explanation_correct.vi: Vỏ, thịt, hạt: quả đào có ba lớp như Trái Đất.
 explanation_wrong.en: The seed sits in the middle, like the core.
 explanation_wrong.vi: Hạt đào nằm ở giữa, giống nhân Trái Đất.
+> SK-131 (07/12): dựa trên ô Core và ô Mantle (cách đọc mô hình: lớp ngoài, lớp bọc, phần giữa); câu, lựa chọn, giải thích giữ (đã có lý do và so sánh, K13 đạt).
 > Dùng mô hình với một vật mới, chưa gặp ở Học và Chơi (DOK 2). SK-033 (9/11): ba lựa chọn nay có hình, là ba bản của chính ảnh quả đào ở câu hỏi, mỗi bản giữ rõ một phần, như các món trứng và bơ ở phần Chơi.
 > Rà chữ 9/11 (tester, lỗi nhỏ 7): đổi "the stone" thành "the seed". Bé học tiếng Anh như ngoại ngữ dễ đọc "stone" thành hòn đá, mà bài này đang nói về đá; "seed" là từ quen và khớp "Avocado seed" ở phần Chơi. Key `q4_stone` giữ nguyên. Về thực vật, phần cứng ở giữa quả đào ("stone", "pit") là vỏ cứng bọc lấy hạt; tiếng Việt cũng gọi chung là "hạt đào". Gọi "seed" là cách nói giản lược cho trẻ.
 > SK-044 (14/11, A2): giải thích sai nay là một câu có "like the core" (màn đã chỉ đáp án, không cần "The answer is"); giải thích đúng thêm ý quả đào có ba lớp như Trái Đất.
@@ -487,6 +496,7 @@ explanation_correct.en: The core is much hotter than any egg.
 explanation_correct.vi: Nhân Trái Đất nóng hơn mọi quả trứng rất nhiều.
 explanation_wrong.en: Both are in the middle, but the core is hotter.
 explanation_wrong.vi: Cả hai đều ở giữa, nhưng nhân nóng hơn nhiều.
+> SK-131 (07/12): dựa trên ô Core (quả trứng so với nhân: "hotter than the mantle"); giữ nguyên, K12, K13 đạt (hint trỏ bước loại hai điểm giống, giải thích dùng quả trứng).
 > So sánh mô hình với vật thật: mô hình giống ở vài điểm, khác ở vài điểm (kỹ năng đọc mô hình, mục E của rubric). Hai lựa chọn sai đều là điểm giống nhau (ở giữa; nằm dưới các lớp khác), nên bé phải tìm điểm khác.
 > Giải thích nói "much hotter than any egg", không nói "a yolk is not hot", vì trứng vừa luộc xong vẫn nóng.
 > Rà chữ 9/11 (tester N5): lựa chọn đúng đổi từ "very hot · rất nóng" thành "much hotter · nóng hơn nhiều". Lòng đỏ vừa luộc cũng rất nóng, nên "very hot" chưa phải điểm khác; "much hotter" nói rõ là so sánh. Gợi ý cũ "lớp nào nóng nhất?" lộ đáp án; gợi ý mới chỉ cách làm (loại hai điểm giống nhau), không nói tới độ nóng.
@@ -549,10 +559,12 @@ answer: true
 hint.en: Think of people digging a deep well.
 hint.vi: Em nghĩ tới lúc người ta đào một cái giếng sâu nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ là câu hỏi có/không mà câu trả lời quyết định đáp án. Gợi ý mới chỉ vào bằng chứng đời thường (đào giếng chỉ gặp đất, đá, nước), bé tự xét vế "vỏ thì rắn chắc".
-explanation_correct.en: Even the mantle below the crust is mostly solid.
-explanation_correct.vi: Ngay cả lớp manti bên dưới cũng phần lớn vẫn rắn.
-explanation_wrong.en: Melted rock is deep down, not just under our feet.
-explanation_wrong.vi: Đá nóng chảy ở rất sâu, không ở ngay dưới chân.
+explanation_correct.en: The mantle is like a boiled egg white. It is hot but mostly solid.
+explanation_correct.vi: Lớp manti giống lòng trắng trứng luộc. Nó nóng nhưng phần lớn vẫn rắn.
+explanation_wrong.en: Na is right. We dig in solid ground, so the crust is solid.
+explanation_wrong.vi: Na nói đúng. Mình đào giếng trong đất rắn, nên vỏ Trái Đất là rắn.
+> SK-131 (07/12): dựa trên ô Crust và ô Mantle ("hot, but mostly solid"). Giải thích cũ chỉ nhắc lại ý; mới nói vì sao (K13). So sánh lớp manti với lòng trắng trứng luộc: xem [CẦN KIỂM] dưới.
+> [CẦN KIỂM] Lớp manti giống lòng trắng trứng luộc ở điểm "nóng nhưng vẫn rắn" (lòng trắng luộc đã đông cứng). Khác ở chỗ lớp manti rắn vì sức ép rất lớn ở sâu, không vì đã được luộc, và đá manti chuyển động rất chậm. Chữ cho bé chỉ so điểm "nóng mà vẫn rắn"; bé không suy ra "manti là thứ nấu chín" vì câu không nói luộc xong. Người duyệt xét.
 feedback_false.en: We walk, build and dig on solid ground.
 feedback_false.vi: Mình đi lại, xây nhà, đào giếng trên đất rắn.
 > Rà chữ 9/11 (tester N1): câu này đổi sang đáp án "Na đúng", vẫn gắn `inside_is_lava`. Bản cũ: Na nói "Bên trong Trái Đất rất nóng. Vậy ngay dưới chân mình là đá nóng chảy." (đáp án Sai). Năm câu sáu cũ đều có đáp án "Na chưa đúng", bé sẽ học bấm "No" theo thói quen.
@@ -596,18 +608,7 @@ image.brief: Dùng lại hình `explore_core`. Từ khoá tìm ảnh (EN): Earth
 image.alt.en: Earth's core next to an egg yolk
 image.alt.vi: Nhân Trái Đất bên cạnh lòng đỏ trứng
 
-### layer
-id: 86cd7d09-c741-48cd-afae-f3c273ef0802
-tier: core
-term.en: layer
-term.vi: lớp
-example.en: This cake has many layers.
-example.vi: Chiếc bánh này có nhiều lớp.
-image.brief: [ảnh] Bánh lớp hấp kiểu Đông Nam Á (kue lapis), cùng kiểu với bánh da lợn: một chiếc bánh tròn nhiều lớp xanh, trắng, hồng và một miếng bánh lớp màu hồng, đặt trên đĩa trắng; thấy rõ các lớp xen nhau; không có bao bì, nhãn hiệu, không có chữ; không phải bánh kem nhiều tầng. Từ khoá tìm ảnh (EN): kue lapis layered steamed cake
-image.alt.en: Layered cakes on a plate
-image.alt.vi: Bánh nhiều lớp trên đĩa
-> Rà chữ 9/11 (tester, lỗi nhỏ 5): alt EN cũ "A piece of layer cake" gợi bánh kem nhiều tầng.
-> SK-033 (Duy duyệt ảnh 10/11): không có ảnh bánh da lợn dùng được (ảnh duy nhất trên Commons là hộp bánh có nhãn hiệu), nên chọn kue lapis. Câu ví dụ tiếng Việt bỏ chữ "da lợn" cho khớp ảnh (trước: "Chiếc bánh da lợn này có nhiều lớp."); câu tiếng Anh vốn đã là "This cake", không đổi. Alt đổi theo ảnh.
+> SK-131 (07/12): đã bỏ từ `layer` (id `86cd7d09-c741-48cd-afae-f3c273ef0802` thôi dùng; ảnh bánh lớp kue lapis và thẻ từ gỡ). Lý do: K14 (từ thường, không phải thuật ngữ; bé học "layer" qua câu chính và quả trứng).
 
 ### rock
 id: 31435d38-d68b-4a01-8c62-fa2dc31806f9
@@ -631,17 +632,7 @@ image.brief: Dùng lại hình `tray_egg_yolk`. Từ khoá tìm ảnh (EN): boil
 image.alt.en: Half a boiled egg, the yolk
 image.alt.vi: Nửa quả trứng luộc, phần lòng đỏ
 
-### melt
-id: 2da0d230-c040-4333-a838-561bf4c886cc
-tier: extra
-term.en: melt
-term.vi: nóng chảy
-example.en: Candle wax melts when it gets hot.
-example.vi: Sáp nến nóng chảy khi bị nóng.
-image.brief: [ảnh] Một cây nến trắng đang cháy trên đĩa sứ, sáp nóng chảy chảy thành giọt xuống thân nến, chụp gần trên nền tối trơn; không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): candle melting wax drips
-image.alt.en: A candle with melting wax
-image.alt.vi: Cây nến có sáp đang nóng chảy
-> Không lấy ví dụ đá lạnh tan (tiếng Việt "đá" vừa là đá lạnh vừa là đá, dễ lẫn với từ `rock`) hay bơ chảy ("bơ" trùng với quả bơ ở phần Chơi).
+> SK-131 (07/12): đã bỏ từ `melt` (id `2da0d230-c040-4333-a838-561bf4c886cc` thôi dùng; ảnh nến chảy sáp và thẻ từ gỡ). Lý do: K14 (động từ thường). Chữ "melted rock" vẫn dùng trong câu q6 và bài bốn như lời thường.
 
 ## Thưởng
 
@@ -653,8 +644,9 @@ name.en: The deepest hole
 name.vi: Hố khoan sâu nhất
 tag.en: Crust
 tag.vi: Vỏ Trái Đất
-fact.en: People drilled a hole about twelve kilometres deep. It still did not go through the crust.
-fact.vi: Người ta đã khoan một cái hố sâu khoảng mười hai ki-lô-mét. Hố sâu như vậy mà vẫn chưa xuyên qua hết vỏ Trái Đất.
+fact.en: People drilled a hole deeper than any mountain is tall. It still did not go through the crust.
+fact.vi: Người ta đã khoan một cái hố sâu hơn chiều cao của mọi ngọn núi. Hố sâu như vậy mà vẫn chưa xuyên qua hết vỏ Trái Đất.
+> SK-131 (07/12): K16. Con số "khoảng mười hai ki-lô-mét" (không mốc bé hình dung) đổi thành mốc "sâu hơn mọi ngọn núi cao". Đúng theo trí nhớ biên tập: hố sâu khoảng mười hai nghìn hai trăm sáu mươi hai mét, Everest cao khoảng tám nghìn tám trăm năm mươi mét, đáy tới đỉnh núi cao nhất (Mauna Kea, khoảng mười nghìn mét) vẫn thấp hơn. Cần đổi `fact` trong gói thì chạy lại `tts` EN và VI của thẻ.
 > [CẦN KIỂM] Theo trí nhớ của biên tập: hố khoan siêu sâu Kola ở Nga, sâu khoảng mười hai nghìn hai trăm sáu mươi hai mét, khoan xong năm một nghìn chín trăm tám mươi chín; vỏ Trái Đất ở đó dày khoảng ba mươi lăm đến bốn mươi lăm ki-lô-mét. Một số giếng dầu khoan xiên dài hơn, nhưng Kola vẫn sâu nhất tính theo chiều thẳng đứng. Chuyên môn xác nhận cách nói "sâu nhất" và "chưa xuyên qua hết vỏ Trái Đất".
 > Thẻ không nêu tên hố khoan và tên quốc gia, để giọng EN và VI dễ đọc. Nếu muốn so sánh thay con số: mười hai ki-lô-mét gần bằng bốn lần chiều cao đỉnh Fansipan [CẦN KIỂM chiều cao Fansipan, biên tập nhớ khoảng ba nghìn một trăm bốn mươi ba mét].
 > Thẻ không nói vỏ Trái Đất "dày" hay "mỏng" (ghi chú bài ba ở `_topic.md`): chỉ nói hố sâu như vậy mà chưa qua hết.
@@ -666,6 +658,7 @@ image.alt.vi: Tháp khoan và một hố khoan rất sâu
 ## Ghi chú cho hoạ sĩ
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-031, ngày 9/11/2026.
+> SK-131 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt. Ảnh giữ; không ảnh mới. **Gỡ ảnh:** thẻ từ `layer` (bánh lớp kue lapis) và thẻ từ `melt` (nến chảy sáp), vì hai từ đã bỏ khỏi từ vựng (K14). Danh sách "Số hình" và "Hình tự vẽ/ảnh" bên dưới còn ghi hai ảnh đó: coi như đã bỏ, designer cập nhật bảng đếm chỗ dùng. Ba bản ô Học (`explore_crust`, `explore_mantle`, `explore_core`) giữ; chữ ô đổi nhưng `alt` giữ đúng.
 
 - **SK-033 (9/11): hình là ảnh chụp thật hoặc sơ đồ khoa học**, không còn vẽ giấy cắt; không lấy hình AI từ nguồn ngoài, không dùng tranh hoạt hình.
   - **Duy chốt 10/11:** đồ vật không có ảnh miễn phí hợp lệ thì designer vẽ minh hoạ gần thực tế (hình tự vẽ, credit "Science Kids"); cảnh khó thì ghép từ ảnh có sẵn; hình không có chữ. Ở bài này:

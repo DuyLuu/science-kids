@@ -137,8 +137,9 @@
     "q2.q2_lava": {
       "same_as": "q4.q4_slope"
     },
-    "q2.q2_ash": {
-      "same_as": "q4.q4_ash"
+    "q2.q2_water": {
+      "same_as": "learn.explore.explore_water",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q3": {
       "same_as": "q1"
@@ -237,15 +238,6 @@
     "vocab.lava": {
       "same_as": "q4.q4_slope"
     },
-    "vocab.erupt": {
-      "same_as": "learn.explore.explore_erupt"
-    },
-    "vocab.ash": {
-      "same_as": "q4.q4_ash"
-    },
-    "vocab.extinct": {
-      "same_as": "tray.tray_island_crater"
-    },
     "reward.ly_son": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Ly_Son_Island_13_-_panoramio.jpg",
@@ -302,6 +294,12 @@
       },
       "note": "Ảnh NPS (public domain, khung video): vách đá dung nham đã nguội ở bờ biển Hōlei (Hawaii), sóng trắng, cỏ và bụi cây mọc trên đá ở góc dưới. Không có dung nham đỏ, không khói, không người, không chữ, không logo. Cắt bỏ phần biển trống bên trái."
     },
+    "vocab.cool": {
+      "same_as": "learn.explore.explore_new_rock"
+    },
+    "vocab.island": {
+      "same_as": "tray.tray_island_crater"
+    },
     "q5.q5_land": {
       "same_as": "learn.explore.explore_new_rock"
     },
@@ -343,10 +341,6 @@
         "height": 0.27
       },
       "note": "Designer (agent) 10/11 chiều: ruộng đất đỏ ba-dan (terra roxa) vừa cày ở bang São Paulo, Brasil; cùng loại đất đỏ ba-dan như Tây Nguyên. Cắt sát mặt ruộng, bỏ trời, hàng rào, cột điện; còn vài chồi cỏ nhỏ; ảnh hơi nhoè vì chụp từ xe chạy. Ảnh thay thế đã xem: đất đỏ Oklahoma (PD, rõ hơn nhưng không phải đất núi lửa). Alt «Red soil in a field» · «Đất đỏ trên ruộng» đúng."
-    },
-    "vocab.crater": {
-      "same_as": "tray.tray_island_crater",
-      "note": "Theo brief mới (content-editor 10/11): dùng lại ảnh miệng núi lửa Thới Lới; bỏ tray_hill_crater."
     },
     "tray.tray_volcano": {
       "same_as": "learn.explore.explore_magma"
