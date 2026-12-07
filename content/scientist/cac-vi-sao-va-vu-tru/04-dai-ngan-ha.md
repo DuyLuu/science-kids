@@ -16,6 +16,7 @@ en: The Milky Way
 vi: Dải Ngân Hà
 > Khớp từng chữ bảng "Danh sách bài" của `_topic.md` và `syllabus.json`.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-103, ngày 03/12/2026. Mọi dòng `id:` để trống; dev chạy `ids`.
+> SK-130 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt.
 
 ## Mục tiêu
 en: I can describe the shape of the Milky Way and our place in it.
@@ -31,7 +32,8 @@ vi: Em mô tả được hình dạng dải Ngân Hà và chỗ của chúng ta 
 3.en: We live inside the disc, so we see it from inside as a band.
 3.vi: Ta sống bên trong cái đĩa, nên từ bên trong ta thấy nó thành một dải sáng.
 > Từ cụ thể tới trừu tượng: dải sáng thấy được → hình dạng không thấy được → vì sao hình dạng ấy cho ta một dải. Câu EN mười hai, mười một, mười bốn từ.
-> Ghép ý chính với đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một (milky, way, misty, band, faint, star; đoạn một là ô thứ nhất); ý hai ↔ đoạn ba (galaxy, flat, spinning, disc, spiral, arm; với đoạn hai chỉ galaxy, star); ý ba ↔ đoạn bốn (live, inside, disc, see, band; với đoạn ba chỉ disc). Đoạn hai (mọi sao ta thấy thuộc Ngân Hà) và năm (vệt bụi tối) không ghép ý chính.
+> Ghép ý chính với đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một (câu đầu: misty, band; đoạn một là ô thứ nhất); ý hai ↔ đoạn ba (câu đầu: galaxy, flat, spinning; với đoạn hai chỉ galaxy, star); ý ba ↔ đoạn bốn (câu đầu: live, inside, disc; với đoạn ba chỉ disc). Đoạn hai (mọi sao ta thấy thuộc Ngân Hà) và năm (vệt bụi tối) không ghép ý chính.
+> K1–K16 (SK-130, 07/12): bậc viết lại chữ (đoạn hai tới năm viết lại; Khởi động, Chơi, Thí nghiệm, Quiz, ảnh giữ); trước trượt 5/16 (K3 K4 K9 K12 K15) → sau 0/16; vòng 2: câu đầu đoạn một rút 14 → 12 từ (bỏ "of light", ghép ý chính một vẫn misty + band); K14 = 3 (disc, bulge, spiral arm; Milky Way đã dạy ở Scientist #1 bài 3; máy trước lô: 2); thêm bốn so sánh mới (đĩa ăn cơm, hạt thóc trên cánh đồng, cái rừng, tấm rèm dày), mỗi so sánh một dòng `[CẦN KIỂM]` ở đoạn của nó.
 
 ## Khởi động
 
@@ -120,8 +122,9 @@ feedback_true.vi: Chúng chỉ trông như cách đều. Có sao ở xa hơn nhi
 
 ## Đọc
 
-> Năm đoạn, hai trăm lẻ bảy từ EN (đếm tay 03/12: bốn mươi hai, bốn mươi mốt, bốn mươi mốt, bốn mươi bảy, ba mươi sáu), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 245 · 225 · 230 · 255 · 205, dài nhất đoạn bốn khoảng hai trăm năm mươi lăm. VI khoảng 220 · 215 · 230 · 250 · 215, dài nhất đoạn bốn khoảng hai trăm năm mươi. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: dải sáng mờ trên trời đêm, nhìn kỹ là vô số sao → Ngân Hà là thiên hà của ta, mọi sao ta thấy đều thuộc về nó → hình dạng: đĩa dẹt đang quay, khối phồng ở giữa, các nhánh xoắn; mọi hình cả thiên hà là hình vẽ → ta ở trong đĩa nên thấy một dải → vệt bụi tối che tâm thiên hà.
+> Câu hỏi trục: Why does our galaxy look like a band in the night sky? · Vì sao thiên hà của ta trông như một dải trên bầu trời đêm?
+> SK-130 (07/12): đọc lại theo K1–K16. Năm đoạn, khoảng 208 từ EN (đếm tay: 42 · 42 · 43 · 46 · 35). Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 236 · 200 · 224 · 227 · 192, dài nhất đoạn một. VI khoảng 215 · 200 · 240 · 248 · 175, dài nhất đoạn bốn. Máy đếm lại.
+> Mạch: dải sáng mờ trên trời đêm, nhìn kỹ là vô số sao → mọi sao ta thấy thuộc thiên hà của ta, Mặt Trời chỉ là một hạt trong cánh đồng sao → hình dạng: cái đĩa dẹt đang quay, khối phồng ở giữa, các nhánh xoắn; mọi hình cả thiên hà là hình vẽ → ta ở trong đĩa, như đứng trong rừng, nên thấy sao chen thành một dải → mảng tối là bụi chắn sao; đoạn cuối trả lời câu hỏi trục ("the band is our galaxy, seen from inside").
 > Dừng lại nghĩ sau đoạn ba: sống trong một cái đĩa sao dẹt thì bầu trời trông thế nào; đoạn bốn và thí nghiệm "Thiên hà bằng gạo" trả lời. Không chấm (D6).
 > Từ in đậm: Milky Way (đoạn một), disc, bulge, spiral arm (đoạn ba).
 > Hình: ba ảnh thật (dải Ngân Hà vắt ngang trời, trường sao dày đặc, vệt bụi tối) và hai sơ đồ giấy cắt (thiên hà nhìn từ trên, nhìn từ cạnh).
@@ -135,7 +138,7 @@ stop.question.en: You live inside a flat disc of stars. What will your night sky
 stop.question.vi: Em sống bên trong một cái đĩa sao dẹt. Bầu trời đêm của em sẽ trông thế nào?
 
 #### paragraph read_p1
-text.en: Far from city lights, a misty band of light stretches across the night sky. Some people called it a river of milk. Others called it a silver river. It is the **Milky Way**{milky_way}. Through binoculars, the mist breaks up into countless faint stars.
+text.en: Far from city lights, a misty band stretches across the night sky. Some people called it a river of milk. Others called it a silver river. It is the **Milky Way**{milky_way}. Through binoculars, the mist breaks up into countless faint stars.
 text.vi: Ở nơi xa đèn thành phố, một dải sáng mờ vắt ngang bầu trời đêm. Có người gọi nó là dòng sông sữa. Có người gọi là dòng sông bạc. Đó là dải Ngân Hà. Nhìn qua ống nhòm, màn sáng mờ tách ra thành vô số ngôi sao mờ.
 image.brief: [ảnh] Dải Ngân Hà vắt thành vòng cung trên rừng thông tối ở Vườn quốc gia Rocky Mountain (NPS/Jeremy M. White, phạm vi công cộng), cắt bỏ hai mép; **khác** ảnh vùng lõi Ngân Hà của Scientist #1 bài 3. Không người, không đèn, không chữ, không nhãn. Từ khoá tìm ảnh (EN): Milky Way arch Rocky Mountain National Park
 image.alt.en: A misty band of stars arching across the night sky
@@ -143,19 +146,24 @@ image.alt.vi: Dải sao mờ vắt thành vòng cung ngang trời đêm
 > [CẦN KIỂM] (1) Tên "Milky Way" từ tiếng Hy Lạp, Latinh ("đường sữa"); tên Hán Việt "Ngân Hà" nghĩa là "sông bạc". (2) Nhìn qua ống nhòm, dải sáng tách thành nhiều sao (Ga-li-lê thấy bằng kính thiên văn năm một nghìn sáu trăm mười). Nguồn (chưa mở): NASA Science, "Milky Way Galaxy"; NASA Space Place, "What Is a Galaxy?". Đoạn một không nói tên người (G2). Từ `milky_way` là từ thêm ở Scientist #1 bài 3, ở đây là từ core (bài dạy chính vật này ở mức sâu hơn).
 
 #### paragraph read_p2
-text.en: The Milky Way is our galaxy, a huge group of stars held together by gravity. It has hundreds of billions of stars. The Sun is just one of them. Every star you can see on a dark night belongs to it.
-text.vi: Dải Ngân Hà là thiên hà của chúng ta, một nhóm sao khổng lồ được trọng lực giữ lại với nhau. Nó có hàng trăm tỉ ngôi sao. Mặt Trời chỉ là một trong số đó. Mọi ngôi sao em thấy trong đêm tối đều thuộc về nó.
+text.en: Every star you can see at night belongs to our galaxy. The Milky Way is a huge group of stars held by gravity. It has hundreds of billions of stars. The Sun is one, like a grain of rice in a field.
+text.vi: Mọi ngôi sao em thấy trong đêm tối đều thuộc về thiên hà của ta. Dải Ngân Hà là một nhóm sao khổng lồ, được trọng lực giữ lại. Nó có hàng trăm tỉ ngôi sao. Mặt Trời chỉ là một, như một hạt thóc trên cả cánh đồng.
 image.brief: [ảnh] Trường sao dày ở vùng phình Ngân Hà hướng Nhân Mã, ảnh Hubble SWEEPS (NASA, ESA, K. Sahu; Commons ghi phạm vi công cộng): sao nhiều màu chen kín khung, không thấy rìa; không chữ. **Khác** ảnh cụm sao `read_p3` của bài 2. Từ khoá tìm ảnh (EN): Sagittarius star field Hubble SWEEPS
 image.alt.en: A crowded field of countless stars
 image.alt.vi: Một vùng trời chen kín vô số ngôi sao
-> [CẦN KIỂM] (1) Dải Ngân Hà có khoảng một trăm tới bốn trăm tỉ ngôi sao. (2) Mọi ngôi sao riêng lẻ thấy bằng mắt thường đều thuộc dải Ngân Hà. Nguồn (chưa mở): NASA Science, "Milky Way Galaxy". Câu bốn bác ý sai `milky_way_only_band`. "galaxy" không in đậm (từ core của Scientist #1 bài 3).
+> [CẦN KIỂM] (1) Dải Ngân Hà có khoảng một trăm tới bốn trăm tỉ ngôi sao. (2) Mọi ngôi sao riêng lẻ thấy bằng mắt thường đều thuộc dải Ngân Hà. Nguồn (chưa mở): NASA Science, "Milky Way Galaxy". "galaxy" không in đậm (từ core của Scientist #1 bài 3).
+> SK-130 vòng 2, `rubric_number_density`: đoạn hai có một con số thật là "hundreds of billions"; "one" chỉ là đại từ ("The Sun is one"), không phải số liệu. Mốc hạt thóc đi kèm làm con số dễ hình dung (K16), nên giữ.
+> SK-130: câu đầu đoạn đặt ý "mọi sao em thấy đều thuộc Ngân Hà" lên trước để bác ý sai `milky_way_only_band` ngay trong bài (q6 hỏi đúng điều này); thêm một so sánh mới (K4).
+> [CẦN KIỂM] So sánh mới "Mặt Trời như một hạt thóc trên cả cánh đồng": chỉ để bé thấy mình bé tới đâu giữa hàng trăm tỉ sao, không phải tỉ lệ đúng (một cánh đồng nhỏ có chừng hàng chục triệu hạt thóc, ít hơn số sao). Người duyệt chuyên môn xem có cần đổi sang hình ảnh lớn hơn. Hạt thóc cũng khớp thí nghiệm gạo.
 
 #### paragraph read_p3
-text.en: From far away, our galaxy would look like a flat, spinning **disc**. It has a bright **bulge** in the middle and curving **spiral arms**{spiral_arm}. No spacecraft has ever left the Milky Way. So every picture of our whole galaxy is a drawing.
-text.vi: Nhìn từ thật xa, thiên hà của ta sẽ giống một cái đĩa dẹt đang quay. Ở giữa có một khối phồng sáng, quanh đó là các nhánh xoắn cong. Chưa tàu vũ trụ nào bay ra khỏi dải Ngân Hà. Vì vậy mọi hình cả thiên hà của ta đều là hình vẽ.
+text.en: Far away, our galaxy would look like a flat, spinning plate. We call this shape a **disc**. It has a bright **bulge** in the middle and curving **spiral arms**{spiral_arm}. No spacecraft has left the Milky Way. So every picture of it is a drawing.
+text.vi: Từ thật xa, thiên hà của ta giống một cái đĩa ăn cơm đang quay. Ta gọi hình dạng ấy là đĩa. Ở giữa có khối phồng sáng, quanh đó là các nhánh xoắn cong. Chưa tàu vũ trụ nào bay ra khỏi dải Ngân Hà. Vì vậy mọi hình cả thiên hà đều là hình vẽ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), thiên hà xoắn ốc nhìn thẳng từ trên xuống, **khung ngang 3:2** (khung đọc trong `image-slots.json` là 3:2; ảnh dọc sẽ bị báo lệch khung), nền vũ trụ chàm sẫm: khối phồng tròn vàng nhạt sáng ở giữa có thanh ngắn, bốn nhánh xoắn bằng nhiều lớp giấy kem, xanh lam nhạt, tím nhạt cuộn ra ngoài, lấm tấm chấm sao; vài dải bụi nâu mảnh dọc theo các nhánh. Không đánh dấu Mặt Trời, không mũi tên, không chữ, không số. **Khác** `q1_galaxy` và thẻ thưởng của Scientist #1 bài 3 (bố cục, số nhánh, có dải bụi). Từ khoá tìm ảnh (EN): barred spiral galaxy face-on illustration
 image.alt.en: Our galaxy from above: a bright middle, spiral arms
 image.alt.vi: Thiên hà của ta vẽ từ trên xuống: lõi sáng và các nhánh xoắn
+> SK-130: ý trước tên sau (cái đĩa ăn cơm đang quay, rồi mới "disc"); đoạn còn ba câu sự kiện (hình đĩa, khối phồng và nhánh, chưa tàu nào ra) và hai câu đỡ (đặt tên, hệ quả). Câu hai "We call this shape a disc" tách ra để câu một ngắn (mười một từ).
+> [CẦN KIỂM] So sánh mới "thiên hà như một cái đĩa ăn cơm đang quay" (đĩa tròn dẹt, nhìn từ trên là tròn): chỉ so hình dạng, không so kích cỡ. Khớp thí nghiệm đĩa gạo.
 > [CẦN KIỂM] (1) Dải Ngân Hà là thiên hà xoắn ốc có thanh chắn, đĩa dẹt, có khối phồng ở giữa; đĩa quay quanh tâm. (2) Chưa tàu vũ trụ nào ra khỏi Ngân Hà; mọi hình cả Ngân Hà là hình vẽ dựa trên đo đạc. Nguồn (chưa mở): NASA Science, "Milky Way Galaxy"; NASA/JPL-Caltech, "Milky Way Galaxy artist's concept" (ghi rõ là hình vẽ). Chữ cho trẻ không nói "thanh chắn".
 
 #### think read_think_band
@@ -181,21 +189,27 @@ image.alt.vi: Một khối sao tròn giữa bầu trời trống
 > Ba hình là kết quả, không chấm; đoạn bốn trả lời. Câu hỏi hai câu, tám và bảy từ; lựa chọn dài nhất năm từ.
 
 #### paragraph read_p4
-text.en: We live inside the disc, in a small arm far from the centre. Look along the disc, and you see stars crowded together in a misty band. Look out of the disc, and you see far fewer stars. That is why our galaxy looks like a band from inside.
-text.vi: Chúng ta sống bên trong cái đĩa, ở một nhánh nhỏ cách xa phần giữa. Nhìn dọc theo đĩa, em thấy các ngôi sao chen chúc thành một dải sáng mờ. Nhìn ra ngoài đĩa, em thấy ít sao hơn nhiều. Vì vậy từ bên trong, thiên hà của ta trông như một dải.
+text.en: We live inside the disc, in a small arm far from the centre. In a forest, trees crowd your view sideways but not upwards. Our galaxy is the same. Along the disc, stars crowd into a band. Out of the disc, you see far fewer stars.
+> SK-130 vòng 2, `rubric_lead_sentence`: câu đầu có "disc" nhưng thuật ngữ đã được tả và in đậm ở đoạn ba ("a flat, spinning plate ... We call this shape a disc"); đoạn bốn dùng lại từ đã học (K1 đạt). Câu đầu giữ nguyên để ghép ý chính ba.
+> 13 từ: "in a small arm far from the centre" (câu một; nói chỗ ở trong một nhánh nhỏ, xa phần giữa, hai ý dính nhau, tách ra thì Chơi và q4 mất nền).
+text.vi: Ta sống bên trong cái đĩa, ở một nhánh nhỏ xa phần giữa. Trong rừng, nhìn ngang thấy cây chen kín, nhìn lên thấy thưa hơn. Thiên hà của ta cũng vậy. Nhìn dọc theo đĩa, em thấy sao chen chúc thành một dải. Nhìn ra ngoài đĩa, em thấy ít sao hơn nhiều.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), thiên hà nhìn ngang từ cạnh, khung ngang nền chàm sẫm: đĩa sao rất mỏng và dài nằm ngang giữa khung, khối phồng vàng nhạt tròn dẹt ở chính giữa; trong đĩa, cách khối phồng khoảng một nửa đường tới mép, một chấm vàng hoè nhỏ có quầng (Mặt Trời). Không mũi tên, không đường nhìn, không chữ, không số. Từ khoá tìm ảnh (EN): Milky Way edge-on Sun position diagram
 image.alt.en: Our galaxy side-on: a thin disc, the Sun inside
 image.alt.vi: Thiên hà của ta nhìn ngang: đĩa mỏng, Mặt Trời ở trong
+> SK-130: đoạn một ý (vì sao ta thấy một dải); thêm so sánh cái rừng (K4); câu cũ "That is why ... from inside" dời xuống câu cuối đoạn năm để đoạn cuối trả lời câu hỏi trục. Câu đầu giữ nguyên chữ để ghép ý chính ba (live, inside, disc).
+> [CẦN KIỂM] So sánh mới "trong rừng, nhìn ngang thấy cây chen kín, nhìn lên thấy thưa hơn": ví cái nhìn dọc đĩa với nhìn ngang trong rừng. Người duyệt xem có hợp (rừng thưa thì không đúng).
 > [CẦN KIỂM] (1) Mặt Trời ở trong đĩa, trên một nhánh nhỏ (nhánh Lạp Hộ), cách tâm khoảng hai mươi sáu nghìn năm ánh sáng, khoảng một nửa bán kính đĩa. pm chốt 03/12 vẽ ở khoảng một nửa bán kính; designer đã vẽ lại thẻ thưởng Scientist #1 bài 3 cho khớp (cùng mẫu `galaxyTop`). (2) Dải sáng là đĩa nhìn từ bên trong. Nguồn (chưa mở): NASA Science, "Milky Way Galaxy"; NASA Space Place, "What Is a Galaxy?". Chữ cho trẻ nói "far from the centre", không nói số.
 
 #### paragraph read_p5
-text.en: Dark patches split the band in places. They are huge clouds of dust that block starlight. The dust hides the centre of our galaxy from our eyes. Scientists study the centre with telescopes that can see through dust.
-text.vi: Có những mảng tối chia cắt dải sáng. Đó là những đám mây bụi khổng lồ chắn ánh sáng của sao. Bụi che khuất phần giữa thiên hà của ta khỏi mắt mình. Các nhà khoa học nghiên cứu phần giữa bằng kính thiên văn nhìn xuyên được qua bụi.
+text.en: Dark patches split the band in places. Huge clouds of dust block starlight, like a thick curtain. The dust hides our galaxy's centre from our eyes. So the band is our galaxy, seen from inside.
+text.vi: Có những mảng tối chia cắt dải sáng. Những đám mây bụi khổng lồ chắn ánh sáng của sao, như một tấm rèm dày. Bụi che phần giữa thiên hà khỏi mắt ta. Vậy dải sáng chính là thiên hà của ta, nhìn từ bên trong.
 image.brief: [ảnh] "Dark Rift 2012" (NASA, phạm vi công cộng): một đoạn dải Ngân Hà có vệt bụi tối lớn chạy dọc giữa dải sáng, nền sao dày; không người, không chữ, không nhãn. **Khác** ảnh `read_p1` (cận hơn, vệt bụi là chủ thể). Từ khoá tìm ảnh (EN): Milky Way Dark Rift 2012 NASA
 image.alt.en: Dark lanes of dust inside a bright band of stars
 image.alt.vi: Những vệt bụi tối giữa dải sao sáng
 fact.en: From the southern half of Earth, you can see two small galaxies beside ours!
 fact.vi: Từ nửa phía nam Trái Đất, em có thể thấy hai thiên hà nhỏ ở cạnh thiên hà của ta!
+> SK-130: bỏ câu kính thiên văn nhìn xuyên bụi (không câu hỏi nào dùng; đoạn gọn); thêm câu cuối trả lời câu hỏi trục; so sánh tấm rèm dày (K4).
+> [CẦN KIỂM] So sánh mới "mây bụi như một tấm rèm dày chắn sao": rèm chắn ánh sáng, bụi vũ trụ chắn phần lớn ánh sáng nhìn thấy. Người duyệt xem.
 > [CẦN KIỂM] (1) Vệt tối trong dải Ngân Hà là mây bụi giữa các sao. (2) Tâm Ngân Hà bị bụi che với ánh sáng thường; quan sát được bằng hồng ngoại, tia X, sóng vô tuyến. (3) Đám Mây Ma-gien-lăng Lớn và Nhỏ là hai thiên hà vệ tinh, thấy bằng mắt thường từ nửa phía nam. Nguồn (chưa mở): NASA Science, "Milky Way Galaxy"; NASA, "Large Magellanic Cloud". `fact` không trùng `fact` thẻ thưởng; nối bài 5 (thiên hà khác).
 
 ### new_words
@@ -810,7 +824,8 @@ image.alt.vi: Đám sao và khí sáng rực, sáng nhất ở giữa
 
 - **Block và format:** Khởi động `single_choice` (w1, ôn `he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh`), `true_false` (w2, ôn `cac-vi-sao-va-vu-tru/chom-sao`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn năm, bốn từ in đậm, trong đó `**Milky Way**{milky_way}`, `**spiral arms**{spiral_arm}`), `word_list` (bốn từ core). Chơi: `arrange_board` `stack` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, `background_image`). Thí nghiệm: `home_experiment` (hai đồ dùng `plate`, `rice`; ba Dự đoán; bốn bước, không `adult.*`; ba Quan sát). Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `single_choice` ×2, `multi_choice` (một đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `galactic_centre` (`common`, bộ `universe`).
 - **Tham chiếu:** `misconception: milky_way_only_band` (q6) → `_topic.md`. Ảnh mượn Scientist #1 bài 2, 3; bài 1, 3 chủ đề này; Discoverer *Hệ Mặt Trời* bài 5.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 42 · 41 · 41 · 47 · 36 = 207; câu Dừng lại nghĩ mười lăm (hai câu, tám và bảy); mục tiêu thí nghiệm 11; bước dài nhất 15 (bước một, bước ba); giải thích 37; câu hỏi mở 12; câu mẫu 25; ý dài nhất 5. Câu EN dài nhất mười lăm từ (đoạn hai câu một; `done` Chơi; `explanation_correct` q6).
+- > SK-130 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt. Chỉ đổi chữ đoạn đọc (đoạn hai tới năm); không `id` nào bị bỏ; không câu nào đổi đáp án hay lựa chọn nên giữ `version`; không ảnh mới (đoạn hai, ba, bốn, năm vẫn đúng ảnh cũ). Quiz, Chơi, Thí nghiệm, Từ vựng, Thưởng giữ nguyên.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 42 · 42 · 43 · 46 · 35 = 208; ký tự EN 236 · 200 · 224 · 227 · 192, VI 215 · 200 · 240 · 248 · 175; câu Dừng lại nghĩ mười lăm (hai câu, tám và bảy); mục tiêu thí nghiệm 11; bước dài nhất 15 (bước một, bước ba); giải thích 37; câu hỏi mở 12; câu mẫu 25; ý dài nhất 5. Câu EN đoạn đọc dài nhất mười ba từ (đoạn bốn câu một, có dòng lý do); `done` Chơi và `explanation_correct` q6 mười lăm từ (giữ).
 - **An toàn (tự rà):** đồ dùng không có chữ cấm, đĩa nhựa (không thuỷ tinh); gạo sống, không nếm, không ăn, câu `safety` nói không đưa lên miệng, mũi; không chụp, quay, gửi. Không bước nào người lớn làm thay.
 - **Giọng đọc:** VI không chữ số; nghe thử "Ngân Hà", "hàng trăm tỉ", "bốn triệu lần", "khối phồng", "nhánh xoắn". EN nghe thử "Milky Way", "binoculars", "bulge", "spiral arms".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** galaxy, disc, bulge, spiral, binoculars, misty, countless, faint, crowded, spacecraft, telescope, sprinkle, crouch, sphere, nebula, black hole.

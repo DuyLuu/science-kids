@@ -16,22 +16,24 @@ en: Constellations and the turning night sky
 vi: Chòm sao và bầu trời đêm đổi theo mùa
 > Khớp từng chữ bảng "Danh sách bài" của `_topic.md` và `syllabus.json`.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-103, ngày 03/12/2026. Mọi dòng `id:` để trống; dev chạy `ids`.
+> SK-130 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt.
 
 ## Mục tiêu
 en: I can explain what constellations are and why the night sky changes.
 vi: Em giải thích được chòm sao là gì và vì sao bầu trời đêm thay đổi.
-> G1–G5: bài nói về bầu trời đêm ở mọi nơi. Ví dụ chính là chòm Lạp Hộ (thấy được từ gần như mọi nơi trên Trái Đất) và bảy sao Bắc Đẩu (nửa phía bắc); câu "nhìn từ nửa phía bắc" đứng cạnh để bé ở nửa phía nam không thấy sai. Tìm hướng bằng sao Bắc Cực chỉ là một mệnh đề ở đoạn hai (G3, đổi tên bài ở SK-100).
+> G1–G5: bài nói về bầu trời đêm ở mọi nơi. Ví dụ chính là chòm Lạp Hộ (thấy được từ gần như mọi nơi trên Trái Đất) và bảy sao Bắc Đẩu (nửa phía bắc); câu "nhìn từ nửa phía bắc" đứng cạnh để bé ở nửa phía nam không thấy sai. Tìm hướng bằng sao Bắc Cực (G3, đổi tên bài ở SK-100): SK-130 bỏ mệnh đề "travellers used it to find north" khỏi đoạn hai để đoạn chỉ còn một ý; đoạn hai vẫn nói "from the north" cho nửa phía bắc, bé ở nửa phía nam không thấy sai vì câu chỉ nói về nửa bắc.
 > Không dạy: thần thoại về chòm sao (G5, không một nền văn hoá duy nhất), hoàng đạo, chiêm tinh, năm ánh sáng (bài 6), tuế sai (chỉ ở `fact`).
 
 ## Ý chính
-1.en: A constellation is a pattern of stars that people see in the sky.
-1.vi: Chòm sao là một hình mà con người nhìn ra từ các ngôi sao trên bầu trời.
-2.en: Stars in a constellation only look close; they are at very different distances.
-2.vi: Các ngôi sao trong một chòm sao chỉ trông gần nhau; chúng ở những khoảng cách rất khác nhau.
-3.en: As Earth circles the Sun, our night side faces different constellations each season.
-3.vi: Khi Trái Đất đi quanh Mặt Trời, phía ban đêm của ta hướng về những chòm sao khác nhau theo mùa.
-> Từ cụ thể tới trừu tượng: hình sao thấy được → hình đó chỉ là góc nhìn từ Trái Đất → vì sao bầu trời đổi theo năm. Câu EN mười ba, mười ba, mười ba từ.
-> Ghép ý chính với đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một (constellation, pattern, star, people, sky; đoạn một là ô thứ nhất); ý hai ↔ đoạn ba (star, constellation, only, look, close, different; với đoạn hai chỉ star); ý ba ↔ đoạn bốn (earth, sun, night, side, face, different?, constellation, season; với đoạn ba chỉ earth, constellation). Đoạn hai (bầu trời quay trong đêm) và năm (chòm Lạp Hộ qua một năm) không ghép ý chính.
+1.en: People join stars into pictures, like a dot-to-dot game.
+1.vi: Người ta nối các sao thành hình, như trò nối các chấm.
+2.en: Stars that look close together can be very far apart.
+2.vi: Những ngôi sao trông gần nhau có thể ở cách nhau rất xa.
+3.en: Earth moves around the Sun, so each season shows different stars.
+3.vi: Trái Đất đi quanh Mặt Trời, nên mỗi mùa ta thấy những ngôi sao khác nhau.
+> Từ cụ thể tới trừu tượng: hình sao người ta nối → hình đó chỉ là góc nhìn từ Trái Đất → vì sao bầu trời đổi theo mùa. Câu EN mười · mười · mười một từ; không thuật ngữ mới trong cả ba ý (bản cũ: 13 · 13 · 13 từ, ý một dạng "X là Y" với "constellation").
+> K1–K16 (SK-130, 07/12): bậc viết lại chữ (trượt bốn tiêu chí nặng K3, K4, K5, K8); trước trượt 11/16 (K2 K3 K4 K5 K6 K8 K9 K12 K13 K15 K16) → sau 0/16; K14 = 3 (constellation, North Star, glare; máy trước lô: 3); `pattern` khôi phục làm từ thường `tier: extra` (không tính K14).
+> Ghép ý chính với câu đầu đoạn (đếm tay theo luật 6.2, máy kiểm bằng `validate --key-points`): ý một ↔ đoạn một "Have you ever joined dots to make a picture?" (join, picture, dot: 3; đoạn khác chỉ chung star: 1); ý hai ↔ đoạn ba "Street lamps in a row look close together from far away." (look, close, together, far: 4); ý ba ↔ đoạn bốn "Why do we see different stars in different seasons?" (star, season, different: 3; câu đầu đoạn năm chỉ chung earth: 1). Đoạn hai (bầu trời quay trong đêm) và năm (chòm Lạp Hộ qua một năm) không ghép ý chính. Ý chính soạn sau câu đầu đoạn.
 
 ## Khởi động
 
@@ -74,8 +76,8 @@ image.alt.en: Crowded stars of many colours: red, yellow, white and blue
 image.alt.vi: Rất nhiều ngôi sao nhiều màu: đỏ, vàng, trắng và xanh lam
 hint.en: Think of lava, then imagine something even hotter.
 hint.vi: Em nghĩ tới dung nham, rồi tưởng tượng một thứ còn nóng hơn nữa.
-explanation_correct.en: Yes. Blue stars are the hottest, over ten thousand degrees.
-explanation_correct.vi: Đúng rồi. Sao xanh lam nóng nhất, trên mười nghìn độ.
+explanation_correct.en: Yes. Blue is the hottest glow, hotter than white, yellow and red.
+explanation_correct.vi: Đúng rồi. Màu xanh lam là ánh sáng nóng nhất, nóng hơn trắng, vàng và đỏ.
 explanation_wrong.en: The answer is blue. Red stars are the coolest, blue the hottest.
 explanation_wrong.vi: Đáp án là xanh lam. Sao đỏ nguội nhất, sao xanh lam nóng nhất.
 > Bốn lựa chọn mượn bốn lựa chọn câu q3 bài 2 (cùng khung tròn có đồi, khác bài nên không trùng lượt). Hình câu hỏi app ẩn.
@@ -120,10 +122,13 @@ image.alt.vi: Một sao cam trên ngọn đồi tối
 
 ## Đọc
 
-> Năm đoạn, hai trăm hai mươi ba từ EN (đếm tay 03/12: bốn mươi bảy, bốn mươi bảy, bốn mươi bốn, bốn mươi ba, bốn mươi hai), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 265 · 255 · 255 · 235 · 230, dài nhất đoạn một khoảng hai trăm sáu mươi lăm. VI khoảng 250 · 240 · 245 · 240 · 235, dài nhất đoạn một khoảng hai trăm năm mươi. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: chòm sao là hình người ta nhìn ra → bầu trời quay trong đêm vì Trái Đất tự quay, sao Bắc Cực gần như đứng yên → sao trong chòm ở xa gần khác nhau, chỉ xếp hàng khi nhìn từ Trái Đất → Trái Đất đi quanh Mặt Trời nên phía đêm hướng về sao khác theo mùa → chòm Lạp Hộ qua một năm.
+> Câu hỏi trục: Why does the night sky look different through the year? · Vì sao bầu trời đêm trông khác nhau qua các mùa?
+> Năm đoạn, hai trăm ba mươi từ EN (đếm tay 07/12: bốn mươi bốn, năm mươi mốt, bốn mươi lăm, bốn mươi bốn, bốn mươi sáu), mỗi câu tối đa mười hai từ (không câu nào 13–15 từ). Ký tự EN (bỏ `**`, `{key}`, đếm tay, ±3): khoảng 241 · 249 · 245 · 233 · 248, dài nhất đoạn hai khoảng hai trăm bốn mươi chín. VI khoảng 239 · 245 · 252 · 253 · 255, dài nhất đoạn năm khoảng hai trăm năm mươi lăm. Dưới trần mới (EN ≈ ≤ 260, VI ≈ ≤ 260, SK-129); cần `SK102 fit` đoạn ba, bốn, năm bật VI. Máy đếm lại.
+> Mạch kể: bé từng nối chấm thành hình; người ta nối sao thành chòm sao (một) → trời đêm như quay vì Trái Đất tự quay, sao Bắc Cực gần như đứng yên (hai) → sao trong chòm trông gần nhưng ở xa gần khác nhau, như hàng đèn đường (ba) → vì sao mỗi mùa thấy sao khác: đi vòng quanh cây đèn, Trái Đất đi quanh Mặt Trời (bốn) → chòm Lạp Hộ qua một năm; bầu trời buổi tối đổi cả năm (năm, trả lời câu hỏi trục).
+> Từ nối giữa các đoạn: "Why" (bốn), "Let us follow" (năm), "So" (đầu câu cuối đoạn năm); trong đoạn: "like" (một, hai, ba), "so" (hai), "As" (bốn). Câu hỏi dẫn: đoạn một "Have you ever joined dots to make a picture?" và đoạn bốn "Why do we see different stars in different seasons?".
 > Dừng lại nghĩ sau đoạn bốn: mỗi đêm một ngôi sao mọc sớm hơn một chút thì qua nhiều tháng sẽ ra sao; đoạn năm trả lời. Không chấm (D6).
-> Từ in đậm: pattern, constellation (đoạn một), North Star (đoạn hai), glare (đoạn năm).
+> Từ in đậm: constellation (đoạn một), North Star (đoạn hai), glare (đoạn năm, sau lời tả "the Sun's bright light hides it"). Bỏ in đậm: pattern.
+> SK-130: bỏ "eighty-eight constellations" và "travellers used it to find north" (đoạn một, hai mỗi đoạn một ý và một số); bỏ "From another star, Orion would look completely different" (không phục vụ câu hỏi nào); đoạn ba mở bằng hàng đèn đường (so sánh K4, nối bài 2); đoạn bốn dùng cây đèn (so sánh K4).
 > Hình: ba ảnh thật (bảy sao Bắc Đẩu, vệt sao mọc, chòm Lạp Hộ lúc chạng vạng) và hai sơ đồ giấy cắt (sao ở xa gần khác nhau; Trái Đất trên quỹ đạo).
 
 ### read
@@ -135,39 +140,47 @@ stop.question.en: A star rises a little earlier each night. What happens over ma
 stop.question.vi: Mỗi đêm một ngôi sao mọc sớm hơn một chút. Qua nhiều tháng thì sao?
 
 #### paragraph read_p1
-text.en: Long ago, people joined bright stars into pictures. These star **patterns** are **constellations**{constellation}. Different peoples saw different pictures. The same seven stars look like a ladle to some people. Others see a plough or a bear's tail. Today, scientists use eighty-eight constellations to map the whole sky.
-text.vi: Từ xa xưa, người ta nối các sao sáng thành hình. Những hình sao ấy là các chòm sao. Mỗi nơi thấy một hình khác. Cùng bảy ngôi sao, có người thấy cái gáo, người khác thấy cái cày hay đuôi con gấu. Nay các nhà khoa học dùng tám mươi tám chòm sao để chia cả bầu trời.
+text.en: Have you ever joined dots to make a picture? Long ago, people did this with bright stars. A star picture is called a **constellation**{constellation}. Different peoples saw different pictures. The same seven stars look like a ladle to some people. Others see a plough.
+text.vi: Em đã bao giờ nối các chấm để thành một bức hình chưa? Từ xa xưa, người ta cũng làm vậy với các sao sáng. Một hình sao như thế gọi là chòm sao. Mỗi nơi thấy một hình khác. Cùng bảy ngôi sao, có người thấy cái gáo. Người khác thấy cái cày.
 image.brief: [ảnh] Bảy sao Bắc Đẩu (Big Dipper) trên cồn cát và núi tối (Vườn quốc gia Great Sand Dunes, NPS, phạm vi công cộng), thấy rõ hình cái gáo; không người, không nhà, không đèn, không chữ, **không nét nối sao vẽ thêm**, không nhãn tên sao. Từ khoá tìm ảnh (EN): Big Dipper Great Sand Dunes night sky
 image.alt.en: Seven bright stars shaped like a ladle over dunes
 image.alt.vi: Bảy ngôi sao sáng xếp thành hình cái gáo trên đồi cát
-> [CẦN KIỂM] (1) Hiệp hội Thiên văn Quốc tế chia bầu trời thành tám mươi tám chòm sao. (2) Bảy sao Bắc Đẩu được nhiều dân tộc thấy thành cái gáo, cái cày (Anh), đuôi con gấu (chòm Đại Hùng). Nguồn (chưa mở): IAU, "The Constellations", https://www.iau.org/public/themes/constellations/ ; NASA Space Place, "What Are Constellations?". Tiếng Việt gọi là "Bắc Đẩu" (đẩu là cái gáo); chữ cho trẻ không nói để giữ hai bản cùng nội dung.
+> [CẦN KIỂM] Bảy sao Bắc Đẩu được nhiều dân tộc thấy thành cái gáo, cái cày (Anh), đuôi con gấu (chòm Đại Hùng; SK-130 bỏ câu "đuôi con gấu" cho đoạn ngắn lại). Nguồn (chưa mở): IAU, "The Constellations", https://www.iau.org/public/themes/constellations/ ; NASA Space Place, "What Are Constellations?". Tiếng Việt gọi là "Bắc Đẩu" (đẩu là cái gáo); chữ cho trẻ không nói để giữ hai bản cùng nội dung.
+> [CẦN KIỂM] So sánh mới: nối các chấm thành hình (trò nối chấm) giống người xưa nối sao thành chòm sao. Đúng ở điểm "ta tự nối, hình không có sẵn"; khác ở chỗ ta không vẽ nét lên trời. Nguồn: NASA Space Place, "What Are Constellations?" (chưa mở).
+> Câu đầu đoạn là câu hỏi quen (K1, K5), có sẵn "join, picture, dot" của ý chính một. Tên "constellation" đứng sau lời tả "joined dots to make a picture … with bright stars" (K3). Một ý: chòm sao là hình ta nối từ sao. Câu sự kiện mới / câu đỡ: 3 / 3. Một con số ("seven"); bỏ "eighty-eight" (K16).
 
 #### paragraph read_p2
-text.en: The sky seems to turn through the night. Stars rise in the east and set in the west, because Earth spins. Seen from the northern half of Earth, the sky turns around Polaris, the **North Star**{north_star}. It hardly moves, so travellers used it to find north.
-text.vi: Bầu trời như quay suốt đêm. Các ngôi sao mọc ở phía đông và lặn ở phía tây, vì Trái Đất tự quay. Nhìn từ nửa phía bắc Trái Đất, bầu trời quay quanh sao Bắc Cực. Sao này gần như đứng yên, nên người đi đường xưa dùng nó để tìm hướng bắc.
+text.en: Stars seem to move across the sky in one night. They rise in the east and set in the west. Earth spins like a roundabout, so the sky seems to turn. Seen from the north, the whole sky turns around one star. It hardly moves. We call it the **North Star**{north_star}.
+text.vi: Các ngôi sao như di chuyển ngang trời trong một đêm. Chúng mọc ở phía đông và lặn ở phía tây. Trái Đất tự quay như đu quay, nên trời như quay theo. Nhìn từ nửa phía bắc, cả bầu trời quay quanh một ngôi sao. Sao ấy gần như đứng yên. Ta gọi nó là sao Bắc Cực.
 image.brief: [ảnh] Ảnh phơi sáng lâu "Star stack" (Commons, Youniverse Multiverse, CC0): vệt sao đồng tâm quanh một điểm gần như đứng yên trong khung (sao Bắc Cực), ngọn cây tối ở đáy; **khác** ảnh vệt sao `read_p1` của Scientist #1 bài 7. Không người, không chữ. Từ khoá tìm ảnh (EN): circumpolar star trails Polaris
 image.alt.en: Star trails circling one still star above treetops
 image.alt.vi: Vệt sao xoay vòng quanh một ngôi sao đứng yên trên ngọn cây
-fact.en: Polaris will not always be the North Star. In about twelve thousand years, Vega will be!
-fact.vi: Sao Bắc Cực sẽ không mãi là sao chỉ hướng bắc. Khoảng mười hai nghìn năm nữa, sao Chức Nữ sẽ thế chỗ!
+fact.en: The North Star will change one day. In about twelve thousand years, Vega will take its place!
+fact.vi: Sao Bắc Cực rồi sẽ đổi. Khoảng mười hai nghìn năm nữa, sao Chức Nữ sẽ thế chỗ!
 > [CẦN KIỂM] (1) Polaris nằm gần cực bắc của bầu trời (cách khoảng dưới một độ), nên gần như đứng yên khi nhìn từ nửa phía bắc. (2) Do trục Trái Đất lắc chậm (tuế sai), khoảng năm mười bốn nghìn sau Công nguyên sao Vega (Chức Nữ) sẽ gần cực bắc bầu trời. Nguồn (chưa mở): NASA Space Place, "What Is the North Star?" ; NASA Science, "Polaris". Câu "sao mọc ở đông, lặn ở tây vì Trái Đất tự quay" nhắc Scientist #1 bài 7 (không dạy lại). Nửa phía nam: bầu trời quay quanh một vùng tối không có sao sáng; chữ cho trẻ không nói để giữ đoạn ngắn.
 > Giọng đọc: nghe thử "Chức Nữ" (tên Việt của Vega, giữ cho bản VI dễ đọc; bản EN là "Vega").
+> [CẦN KIỂM] So sánh mới: Trái Đất tự quay như cái đu quay (vòng quay trong công viên), nên bầu trời như quay theo (người ngồi trên đu quay thấy cảnh xung quanh quay quanh mình). Đúng ở điểm "ta quay nên cảnh như quay ngược lại"; khác ở chỗ Trái Đất quay một vòng mất một ngày. Nguồn: NASA Space Place, "Why Do Stars Move?" (chưa mở).
+> Đoạn hai bỏ "Polaris" ở câu (tên riêng chỉ còn ở lời đọc thẻ nếu cần) và "travellers used it to find north"; `fact` đổi theo (bỏ "Polaris"). Câu đầu là điều bé tự thấy (K1, nhắc Scientist #1 bài 7). Một ý: bầu trời như quay trong một đêm. Câu sự kiện mới / câu đỡ: 3 / 3. Đoạn không ghép ý chính.
 
 #### paragraph read_p3
-text.en: The stars in a constellation look close together, but they are not. Some are far behind others. In Orion, Rigel is much farther from us than Betelgeuse. They only line up when seen from Earth. From another star, Orion would look completely different.
-text.vi: Các sao trong một chòm sao trông như gần nhau, nhưng thật ra không phải. Có sao ở xa phía sau sao khác. Trong chòm Lạp Hộ, sao Ri-gen ở xa ta hơn sao Bê-tên-giơ nhiều. Chúng chỉ xếp hàng khi nhìn từ Trái Đất. Từ một ngôi sao khác, chòm Lạp Hộ trông khác hẳn.
+text.en: Street lamps in a row look close together from far away. In fact, some are much farther behind than others. The stars of a constellation are the same. In Orion, Rigel is much farther from us than Betelgeuse. They only line up when seen from Earth.
+text.vi: Những cột đèn đường xếp thành hàng trông gần nhau khi nhìn từ xa. Thật ra, có cột ở xa phía sau cột khác nhiều. Các sao trong chòm sao cũng vậy. Trong chòm Lạp Hộ, sao Ri-gen ở xa ta hơn sao Bê-tên-giơ nhiều. Chúng chỉ xếp hàng khi nhìn từ Trái Đất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang hai phần, nền vũ trụ chàm. Phần trái (nhìn từ Trái Đất): bảy chấm sao giấy (một đỏ cam ở trên trái, một trắng xanh ở dưới phải, ba chấm thẳng hàng ở giữa, hai chấm khác) nối nhau bằng dải giấy kem mảnh rất nhạt thành hình đồng hồ cát. Phần phải (nhìn ngang): cùng bảy chấm sao nằm rải ở những khoảng cách rất khác nhau, gần xa không đều, Trái Đất nhỏ (bộ mảnh chung của Discoverer #7) ở mép trái; không dải nối. Không mũi tên, không chữ, không số, không hình người, không hình thợ săn. Từ khoá tìm ảnh (EN): constellation stars different distances diagram
 image.alt.en: Orion's stars from Earth, and the same stars side-on
 image.alt.vi: Các sao Lạp Hộ nhìn từ Trái Đất, và nhìn ngang
 > [CẦN KIỂM] Betelgeuse cách khoảng năm trăm năm mươi năm ánh sáng, Rigel khoảng tám trăm sáu mươi năm ánh sáng; ba sao thắt lưng từ khoảng một nghìn hai trăm tới hai nghìn năm ánh sáng. Nguồn (chưa mở): NASA Science, "Orion"; ESA Hipparcos. Chữ cho trẻ không nói số. Đoạn ba bác ý sai `constellation_stars_close`; thí nghiệm "Chòm sao bằng cốc" cho bé thấy tận mắt.
+> [CẦN KIỂM] So sánh mới: hàng đèn đường trông gần nhau khi nhìn từ xa, nhưng thật ra có cột ở xa hơn cột khác (cùng một cách nhìn "dồn" nhiều khoảng cách vào một hình). Đúng ở điểm "trông gần, thật xa"; khác ở chỗ các cột đèn nằm trên một đường thẳng còn các sao rải khắp không gian. Nguồn: NASA Space Place, "What Are Constellations?" (chưa mở).
+> Câu đầu là cảnh quen có sẵn "look, close, together, far" của ý chính hai (K1). Tên "constellation" đã học ở đoạn một. Một ý: sao trong chòm trông gần nhưng ở xa gần khác nhau. Câu sự kiện mới / câu đỡ: 3 / 2. Bỏ "From another star, Orion would look completely different" (ý thứ hai).
 
 #### paragraph read_p4
-text.en: The night sky also changes with the seasons. Earth travels around the Sun once a year. At night, we face away from the Sun, out into space. As Earth moves, our night side faces new stars. So each season has its own constellations.
-text.vi: Bầu trời đêm còn đổi theo mùa. Trái Đất đi quanh Mặt Trời mỗi năm một vòng. Ban đêm, ta quay lưng lại Mặt Trời, nhìn ra vũ trụ. Khi Trái Đất đi tiếp, phía đang là đêm hướng về những ngôi sao mới. Vì vậy mỗi mùa có những chòm sao riêng.
+text.en: Why do we see different stars in different seasons? Imagine walking around a lamp, always facing away from it. Earth goes around the Sun once a year. At night, we face away from the Sun. As Earth moves, we face new stars each season.
+text.vi: Vì sao mỗi mùa ta thấy những ngôi sao khác nhau? Hãy tưởng tượng em đi quanh một cây đèn, luôn quay lưng lại nó. Trái Đất đi quanh Mặt Trời mỗi năm một vòng. Ban đêm, ta quay lưng lại Mặt Trời. Khi Trái Đất đi tiếp, mỗi mùa ta hướng về những ngôi sao mới.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), nhìn từ trên xuống, khung ngang nền chàm sẫm: Mặt Trời vàng hoè ở giữa, một dải quỹ đạo kem mảnh khép kín quanh nó; Trái Đất (bộ mảnh chung) ở hai chỗ đối diện trên dải, mỗi Trái Đất có nửa xa Mặt Trời tô tối hơn (phía đêm). Ở mép trái và mép phải khung, mỗi bên một nhóm sao giấy nhỏ có hình khác nhau, nhóm nào cũng ở phía mà nửa tối của một Trái Đất hướng tới. Không mũi tên, không chữ, không số, không dải nối sao. Từ khoá tìm ảnh (EN): Earth orbit night side seasonal constellations diagram
 image.alt.en: Earth at two places around the Sun, facing different stars
 image.alt.vi: Trái Đất ở hai chỗ quanh Mặt Trời, hướng về những nhóm sao khác nhau
 > [CẦN KIỂM] Ban đêm ta nhìn theo hướng ngược Mặt Trời; Trái Đất đi quanh Mặt Trời nên hướng này đổi dần qua năm, nhóm sao thấy được vào buổi tối đổi theo mùa. Nguồn (chưa mở): NASA Space Place, "Why Do We See Different Stars in Different Seasons?"; NASA Science, "What's Up" (hằng tháng). "season" dùng chung cho nơi bốn mùa và nơi mùa mưa, mùa khô (G5): chữ chỉ nói "mỗi mùa".
+> [CẦN KIỂM] So sánh mới: đi vòng quanh một cây đèn, luôn quay lưng lại nó, thì ở mỗi bước ta nhìn thấy cảnh khác phía sau (Trái Đất đi quanh Mặt Trời, ban đêm quay lưng lại Mặt Trời). Đúng ở điểm "hướng nhìn ra ngoài đổi theo vị trí trên vòng"; khác ở chỗ Trái Đất cũng tự quay nên ngày và đêm đổi trong một ngày (đã nói ở đoạn hai). Nguồn: NASA Space Place, "Why Do We See Different Stars in Different Seasons?" (chưa mở). Cần người duyệt xem bé có suy ra "Trái Đất không tự quay" không.
+> Câu đầu là câu hỏi dẫn có sẵn "star, season, different" của ý chính ba (K1, K5). Một ý: vì sao mỗi mùa thấy sao khác. Câu sự kiện mới / câu đỡ: 3 / 2. Bỏ câu "So each season has its own constellations" (lặp ý, gộp vào câu cuối "each season").
 
 #### think read_think_west
 label.en: It slides west, then hides
@@ -192,12 +205,13 @@ image.alt.vi: Một ngôi sao to và sáng dần lên
 > Ba hình là kết quả, không chấm; đoạn năm trả lời. Câu hỏi mười ba từ (hai câu), lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p5
-text.en: Orion can be seen from almost everywhere on Earth. In January, it shines high in the evening sky. Each night it rises a little earlier, so it slides west. By June, it sits in our daytime sky, hidden by the Sun's **glare**.
-text.vi: Gần như mọi nơi trên Trái Đất đều thấy chòm Lạp Hộ. Tháng Một, nó sáng cao trên trời buổi tối. Mỗi đêm nó mọc sớm hơn một chút, nên trượt dần về phía tây. Tới tháng Sáu, nó nằm trên bầu trời ban ngày, bị ánh chói của Mặt Trời che mất.
+text.en: Let us follow Orion, seen almost everywhere on Earth. In January, it shines high in the evening sky. Each night it rises earlier, so it slides west. By June, the Sun's bright light hides it. We call this **glare**. So the evening sky changes all year.
+text.vi: Ta theo dõi chòm Lạp Hộ, gần như nơi nào cũng thấy. Tháng Một, nó sáng cao trên trời buổi tối. Mỗi đêm nó mọc sớm hơn, nên trượt dần về phía tây. Tới tháng Sáu, ánh sáng chói của Mặt Trời che mất nó. Ta gọi đó là ánh chói. Vậy bầu trời buổi tối đổi theo cả năm.
 image.brief: [ảnh] "Sirius, Orion and Venus" (Commons, Uroš Novina, CC BY 2.0): trời chạng vạng còn ráng hồng, chòm Lạp Hộ nhỏ trong khung trên rặng cây; Sao Kim và sao Thiên Lang cũng sáng trong khung; một mái nhà nhỏ tối ở góc dưới, không là chủ thể. **Khác** ảnh cận chòm Lạp Hộ `read_p1` của bài 2. Không người, không chữ, không nét nối sao, không nhãn. Chữ đoạn năm nói Lạp Hộ "cao" vào tháng Một; ảnh chỉ minh hoạ Lạp Hộ trên trời buổi tối, không phải cảnh tháng Một. Từ khoá tìm ảnh (EN): Sirius Orion and Venus twilight
 image.alt.en: Orion above trees in a pink evening sky
 image.alt.vi: Chòm Lạp Hộ trên rặng cây, trời chiều ửng hồng
 > [CẦN KIỂM] (1) Lạp Hộ nằm trên xích đạo trời, thấy được từ gần như mọi nơi trừ vùng gần hai cực. (2) Tháng Một, Lạp Hộ ở cao trên trời lúc chín, mười giờ tối ở cả hai nửa Trái Đất. (3) Mỗi đêm sao mọc sớm hơn khoảng bốn phút. (4) Khoảng tháng Sáu, Mặt Trời ở gần hướng Lạp Hộ, nên không thấy chòm này; khoảng tháng Tám nó mọc ở phía đông trước bình minh. Nguồn (chưa mở): NASA Science, "Orion"; NASA Jet Propulsion Laboratory, "What's Up" (Orion, các tháng); EarthSky, "Orion the Hunter" (đối chiếu). Người duyệt chuyên môn xem câu "it slides west" (chòm sao ở cùng một giờ mỗi tối lệch dần về tây).
+> Câu đầu "Let us follow Orion" nối đoạn bốn sang một ví dụ (K1, K5); "seen almost everywhere on Earth" giữ cho G5 (cả hai nửa Trái Đất thấy Lạp Hộ). Tên "glare" đứng sau lời tả "the Sun's bright light hides it" (K3, trước đây "hidden by the Sun's glare" đặt tên trước). Câu cuối trả lời câu hỏi trục. Câu sự kiện mới / câu đỡ: 3 / 3. Bỏ "a little" ("rises earlier": cùng nghĩa, ngắn hơn) và "daytime sky".
 
 ### new_words
 id: 9f88aac9-9afb-4121-8675-9afa02549146
@@ -205,7 +219,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: pattern, constellation, north_star, glare
+term_keys: constellation, north_star, glare
 
 ## Chơi
 
@@ -438,8 +452,8 @@ sentence.vi: Một nhóm sao mà người ta nối thành hình là một {1}.
 answers: q1_constellation
 hint.en: Think of the seven stars shaped like a ladle.
 hint.vi: Em nghĩ tới bảy ngôi sao có hình cái gáo.
-explanation_correct.en: Yes. There are eighty-eight constellations covering the whole sky.
-explanation_correct.vi: Đúng rồi. Có tám mươi tám chòm sao phủ kín cả bầu trời.
+explanation_correct.en: Yes. People join the stars like dots. Each star picture is a constellation.
+explanation_correct.vi: Đúng rồi. Người ta nối các sao như nối chấm. Mỗi hình sao là một chòm sao.
 explanation_wrong.en: The word is constellation. It is a star picture people see in the sky.
 explanation_wrong.vi: Từ cần điền là chòm sao. Đó là hình sao người ta nhìn thấy trên trời.
 > Câu Từ mới (SK-047): ô trống là từ core `constellation`; câu không chứa gốc từ (không chứa `pattern` để khỏi trùng từ core khác). Bốn thẻ danh từ số ít, cùng là ảnh chụp thật trời đêm hay vũ trụ. Hình câu hỏi app ẩn.
@@ -492,8 +506,8 @@ image.alt.en: Earth with a thin rod through its poles, among stars
 image.alt.vi: Trái Đất có que mảnh xuyên qua hai cực, giữa các vì sao
 hint.en: Spinning takes one day. Which of these happen within one night?
 hint.vi: Một vòng tự quay mất một ngày. Điều nào xảy ra ngay trong một đêm?
-explanation_correct.en: Yes. Earth's spin makes stars rise, set and circle the North Star.
-explanation_correct.vi: Đúng rồi. Trái Đất tự quay làm sao mọc, lặn và xoay quanh sao Bắc Cực.
+explanation_correct.en: Yes. Earth spins like a roundabout, so the sky seems to turn.
+explanation_correct.vi: Đúng rồi. Trái Đất tự quay như đu quay, nên trời như quay theo.
 explanation_wrong.en: Rising, setting and circling come from Earth's spin. New seasonal stars come from Earth's orbit.
 explanation_wrong.vi: Sao mọc, lặn và xoay vòng là do Trái Đất tự quay. Chòm sao mới theo mùa là do Trái Đất đi quanh Mặt Trời.
 > DOK 2: phân biệt hai chuyển động (tự quay trong một ngày, đi quanh Mặt Trời trong một năm), đoạn hai và đoạn bốn. Ba đáp án đúng (`_topic.md`: bài 2 hai, bài 3 ba, bài 4 một). Bốn lựa chọn giấy cắt cùng khung tròn dãy đồi đêm. Ba đáp án đúng khác bố cục rõ (luật khung 7). Hình câu hỏi app ẩn.
@@ -542,8 +556,8 @@ prompt.vi: Tháng Một, chòm Lạp Hộ ở cao trên trời buổi tối. Khi
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: Orion above trees in a pink evening sky
 image.alt.vi: Chòm Lạp Hộ trên rặng cây, trời chiều ửng hồng
-hint.en: Think about how long Earth takes to go once around the Sun.
-hint.vi: Em nghĩ xem Trái Đất mất bao lâu để đi quanh Mặt Trời một vòng.
+hint.en: Think of walking around the lamp. When do you face the same view again?
+hint.vi: Em nghĩ tới việc đi quanh cây đèn. Khi nào em lại hướng về cảnh cũ?
 explanation_correct.en: Yes. After one full orbit, our night side faces Orion again.
 explanation_correct.vi: Đúng rồi. Sau đúng một vòng quanh Mặt Trời, phía ban đêm của ta lại hướng về Lạp Hộ.
 explanation_wrong.en: The answer is next January. Earth must go all the way around the Sun.
@@ -602,8 +616,8 @@ image.alt.vi: Bảy ngôi sao hình cái gáo trên dãy đồi
 answer: false
 hint.en: Think about what moves: each star, or the whole sky?
 hint.vi: Em nghĩ xem cái gì di chuyển: từng ngôi sao, hay cả bầu trời?
-explanation_correct.en: A constellation keeps its shape for a lifetime. The whole pattern moves across the sky.
-explanation_correct.vi: Chòm sao giữ nguyên hình suốt một đời người. Cả hình sao cùng di chuyển ngang bầu trời.
+explanation_correct.en: The stars rise and set together. So the picture keeps its shape.
+explanation_correct.vi: Các ngôi sao cùng mọc và cùng lặn. Nên hình sao giữ nguyên hình dạng.
 explanation_wrong.en: It is false. The pattern rises and sets as a whole, keeping its shape.
 explanation_wrong.vi: Câu này sai. Cả hình sao cùng mọc, cùng lặn, giữ nguyên hình.
 feedback_true.en: The pattern moves across the sky, but its shape stays the same.
@@ -690,8 +704,8 @@ image.alt.en: Orion high in a dark night sky
 image.alt.vi: Chòm Lạp Hộ ở cao trên trời đêm
 hint.en: Think about the cups that lined up from just one spot.
 hint.vi: Em nghĩ tới những chiếc cốc chỉ xếp hàng khi nhìn từ một chỗ.
-explanation_correct.en: Orion's stars only line up from Earth. Some are much farther away than others.
-explanation_correct.vi: Các sao của Lạp Hộ chỉ xếp hàng khi nhìn từ Trái Đất. Có sao ở xa hơn sao khác rất nhiều.
+explanation_correct.en: Like street lamps in a row, Orion's stars only look close.
+explanation_correct.vi: Giống hàng đèn đường, các sao của Lạp Hộ chỉ trông gần nhau.
 explanation_wrong.en: They only look close. Rigel, for example, is much farther away than Betelgeuse.
 explanation_wrong.vi: Chúng chỉ trông gần nhau. Ví dụ, sao Ri-gen ở xa hơn sao Bê-tên-giơ rất nhiều.
 feedback_true.en: Looking close is not being close. Some of Orion's stars are far behind others.
@@ -734,18 +748,7 @@ text.vi: Sao mới hiện ra
 
 ## Từ vựng
 
-> Bốn từ core (pattern, constellation, North Star, glare; Scientist bốn tới năm). Cả bốn in đậm một lần ở phần Đọc; `constellation`, `North Star` in đậm dạng `**constellations**{constellation}`, `**North Star**{north_star}`.
-
-### pattern
-id: 465464b2-d7db-4f5c-870a-f150302086e1
-tier: core
-term.en: pattern
-term.vi: hình mẫu
-example.en: The bright stars make a pattern like a ladle.
-example.vi: Những ngôi sao sáng xếp thành một hình như cái gáo.
-image.brief: Dùng lại hình `read_p1`.
-image.alt.en: Seven bright stars shaped like a ladle over dunes
-image.alt.vi: Bảy ngôi sao sáng xếp thành hình cái gáo trên đồi cát
+> SK-130: ba từ core + một từ extra (constellation, North Star, glare; Scientist ba tới năm, TEMPLATE mới). Cả ba in đậm một lần ở phần Đọc; `constellation`, `North Star` in đậm dạng `**constellation**{constellation}`, `**North Star**{north_star}`. Từ `pattern` (id `465464b2-d7db-4f5c-870a-f150302086e1`) **khôi phục làm `tier: extra`** (vòng 2, schema đòi tổng ≥ 4 từ): từ thường, không in đậm, không tính K14; dùng lại ảnh `read_p1`.
 
 ### constellation
 id: b144ace1-2cf9-4aa2-8ed0-8744fc497349
@@ -779,6 +782,17 @@ example.vi: Ánh chói của Mặt Trời che các ngôi sao vào ban ngày.
 image.brief: Dùng lại hình `arrange_hidden`.
 image.alt.en: A bright daytime sky with no stars
 image.alt.vi: Trời ban ngày sáng rực, không thấy sao
+
+### pattern
+id: 465464b2-d7db-4f5c-870a-f150302086e1
+tier: extra
+term.en: pattern
+term.vi: hình mẫu
+example.en: The seven bright stars make a pattern like a ladle.
+example.vi: Bảy ngôi sao sáng tạo thành một hình mẫu giống cái muôi.
+image.brief: Dùng lại hình `read_p1`. Từ thường, tier extra, không in đậm trong bài đọc, không tính K14 (khôi phục theo `id` cũ, SK-130 vòng 2).
+image.alt.en: Seven bright stars shaped like a ladle over dunes
+image.alt.vi: Bảy ngôi sao sáng xếp hình cái muôi trên cồn cát
 
 ## Thưởng
 
@@ -826,9 +840,10 @@ image.alt.vi: Đám mây khí sáng hồng và xanh lam đầy sao
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` (w1, ôn `he-mat-troi-va-trong-luc/mat-troi-o-giua`), `single_choice` (w2, ôn `cac-vi-sao-va-vu-tru/sao-co-nhieu-mau`). Đọc: `read_passage` (năm đoạn, `stop.after: 4`, ba `think`, một `fact` ở đoạn hai, bốn từ in đậm, trong đó `**constellations**{constellation}`, `**North Star**{north_star}`), `word_list` (bốn từ core). Chơi: `arrange_board` `cycle` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, `background_image`). Thí nghiệm: `home_experiment` (bốn đồ dùng `cup`, `paper`, `crayons`, `sticky_tape`; ba Dự đoán; năm bước, `adult.*` ở bước bốn; ba Quan sát). Quiz: `fill_blank_bank`, `multi_choice` (ba đúng), `single_choice` ×2, `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `orion` (`common`, bộ `universe`).
+- > SK-130 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt. Từ `pattern` (id `465464b2-d7db-4f5c-870a-f150302086e1`) khôi phục `tier: extra`; `term_keys` (từ in đậm) vẫn `constellation, north_star, glare`. `version` các câu không đổi (đổi chữ cùng nghĩa), trừ nếu `validate` báo khác.
+- **Block và format:** Khởi động `true_false` (w1, ôn `he-mat-troi-va-trong-luc/mat-troi-o-giua`), `single_choice` (w2, ôn `cac-vi-sao-va-vu-tru/sao-co-nhieu-mau`). Đọc: `read_passage` (năm đoạn, `stop.after: 4`, ba `think`, một `fact` ở đoạn hai, ba từ in đậm, trong đó `**constellations**{constellation}`, `**North Star**{north_star}`), `word_list` (ba từ core). Chơi: `arrange_board` `cycle` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, `background_image`). Thí nghiệm: `home_experiment` (bốn đồ dùng `cup`, `paper`, `crayons`, `sticky_tape`; ba Dự đoán; năm bước, `adult.*` ở bước bốn; ba Quan sát). Quiz: `fill_blank_bank`, `multi_choice` (ba đúng), `single_choice` ×2, `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `orion` (`common`, bộ `universe`).
 - **Tham chiếu:** `misconception: constellation_stars_close` (q6) → `_topic.md`. Ảnh mượn Scientist #1 bài 7, bài 1 và 2 chủ đề này, Discoverer *Hệ Mặt Trời* bài 7.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 47 · 47 · 44 · 43 · 42 = 223; câu Dừng lại nghĩ 13; mục tiêu thí nghiệm 10; bước dài nhất 21 (bước bốn, gồm `adult`); giải thích 34; câu hỏi mở 12; câu mẫu 25; ý dài nhất 5. Câu EN dài nhất mười lăm từ (đoạn hai câu ba; `prompt` q5 hai câu mười và chín).
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn ≈ 230 từ (EN dài nhất ≈ 249 ký tự, VI dài nhất ≈ 258 ký tự; đoạn hai EN 249 và đoạn năm VI 255 sát trần, dev kiểm `SK102 fit` gap ≥ 0); câu Dừng lại nghĩ 13; mục tiêu thí nghiệm 10; bước dài nhất 21 (bước bốn, gồm `adult`); giải thích 34; câu hỏi mở 12; câu mẫu 25; ý dài nhất 5. Câu EN dài nhất mười lăm từ (đoạn hai câu ba; `prompt` q5 hai câu mười và chín).
 - **An toàn (tự rà):** đồ dùng không có chữ cấm; không kéo (xé tay), không nếm, ngửi, ăn; không chụp, quay, gửi; câu `safety` nói chỗ đặt cốc. `adult.*` ở bước bốn (người lớn xếp cốc).
 - **Giọng đọc:** VI không chữ số; nghe thử "Lạp Hộ", "Bắc Đẩu" (chỉ ở ghi chú), "Chức Nữ", "Ri-gen", "Bê-tên-giơ", "tám mươi tám", "mười hai nghìn năm", "chữ W" (giọng VI đọc "W" thế nào; nếu lạ, đổi thành "hình chữ W" vẫn đọc chữ cái: báo để biên tập đổi sang "hình như con dơi dang cánh" hay "hình răng cưa"). EN nghe thử "Polaris", "Orion", "Vega", "eighty-eight", "constellations".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** constellation, pattern, ladle, plough, Polaris, glare, travellers, crouch, sideways, viewpoint, orbit, seasonal.
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** constellation, ladle, plough, Polaris, glare, travellers, crouch, sideways, viewpoint, orbit, seasonal.

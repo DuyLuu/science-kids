@@ -15,6 +15,7 @@ thinking_tool: causal_chain
 en: Light-years: looking back in time
 vi: Năm ánh sáng: nhìn sao là nhìn quá khứ
 > Khớp từng chữ bảng "Danh sách bài" của `_topic.md` và `syllabus.json` (bài 6). "Light-years" có gạch nối: máy có thể đếm thành hai từ.
+> SK-130 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-103, ngày 03/12/2026 (người soạn bài 5–8). Mọi dòng `id:` để trống; dev chạy `ids`.
 
 ## Mục tiêu
@@ -24,14 +25,15 @@ vi: Em giải thích được năm ánh sáng là gì và vì sao ta thấy các
 > Ranh giới: Discoverer #12 *Ánh sáng, bóng và cầu vồng* bài 3 có `fact` "không gì đi nhanh hơn ánh sáng"; bài này không lặp câu đó, chỉ dạy "ánh sáng cần thời gian" và đơn vị năm ánh sáng. Scientist #1 bài 6 dạy khoảng cách Trái Đất, Mặt Trăng, Mặt Trời bằng ki-lô-mét và mô hình tỉ lệ; bài này đổi sang thời gian ánh sáng đi. "Năm ánh sáng" là từ của bài này (`_topic.md` Ranh giới); bài 1–5 không dùng.
 
 ## Ý chính
-1.en: Light takes time to travel, even though it is incredibly fast.
-1.vi: Ánh sáng cần thời gian để đi, dù nó nhanh đến khó tin.
-2.en: A light-year is the distance light travels in one year.
-2.vi: Một năm ánh sáng là quãng đường ánh sáng đi được trong một năm.
-3.en: Looking at distant stars means looking back in time.
+1.en: Light is very fast, but it still needs time to travel.
+1.vi: Ánh sáng rất nhanh, nhưng vẫn cần thời gian để đi.
+2.en: In a whole year, light goes very far.
+2.vi: Trong cả một năm, ánh sáng đi được rất xa.
+3.en: Looking at faraway stars means looking back in time.
 3.vi: Nhìn những ngôi sao ở xa là nhìn ngược về quá khứ.
-> Từ cụ thể tới trừu tượng: ánh sáng cần thời gian (đèn pin, Mặt Trăng, Mặt Trời) → đơn vị đo bằng ánh sáng → nhìn xa là nhìn quá khứ. Câu EN mười hai, mười (hay mười một nếu "light-year" tính hai), chín từ.
-> Ghép ý chính với câu đầu đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một ("Light takes time to travel, though it seems instant.": light, takes, time, travel, though); ý hai ↔ đoạn ba (câu đầu gần trùng: light-year, distance, light, travels, one, year); ý ba ↔ đoạn bốn ("So looking at stars means looking back in time.": looking, stars, means, back, time). Đoạn hai (Mặt Trăng, Mặt Trời) và năm (Tiên Nữ, vũ trụ xưa) không ghép ý chính.
+> K1–K16 (SK-130, 07/12): bậc dựng lại theo luật (năm tiêu chí nặng trượt: K1, K3, K4, K5, K8), làm ở mức viết lại chữ vì giữ nguyên khung ảnh; trước trượt 13/16 → sau 1/16 (K11: thẻ `years` ở q2 vẫn là bẫy cùng gốc với đáp án); K14 = 3 (light-year, instant, Betelgeuse); đoạn đọc ngắn lại (không còn "chín nghìn năm trăm tỉ", "hai triệu rưỡi", "hàng tỉ năm"), mỗi đoạn không quá một con số.
+> Từ cụ thể tới trừu tượng: ánh sáng cần thời gian (đèn pin, Mặt Trăng, Mặt Trời) → một năm ánh sáng đi rất xa → nhìn xa là nhìn quá khứ. Câu EN mười một, tám, chín từ.
+> Ghép ý chính với câu đầu đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một ("Light travels so fast that a torch lights a room at once.": light, travel, fast); ý hai ↔ đoạn ba ("How far does light go in a whole year?": light, go, far, whole, year); ý ba ↔ đoạn bốn ("So when you look at a star, what do you see?": look, star). Đoạn hai và năm không ghép ý chính.
 
 ## Khởi động
 
@@ -53,8 +55,8 @@ hint.en: Think about why it looks soft and fuzzy, not sharp.
 hint.vi: Em nghĩ xem vì sao nó trông mờ nhoè, không sắc nét.
 explanation_correct.en: Yes. Andromeda is a whole galaxy, far beyond the Milky Way.
 explanation_correct.vi: Đúng rồi. Tiên Nữ là cả một thiên hà, ở rất xa bên ngoài dải Ngân Hà.
-explanation_wrong.en: The answer is a galaxy. Its billions of stars blend into one glow.
-explanation_wrong.vi: Đáp án là một thiên hà. Hàng tỉ ngôi sao của nó hoà thành một vệt sáng.
+explanation_wrong.en: The answer is a galaxy. Its countless stars blend into one glow.
+explanation_wrong.vi: Đáp án là một thiên hà. Vô số ngôi sao của nó hoà thành một vệt sáng.
 > Bốn lựa chọn là ảnh chụp thật mượn bài 1 và Discoverer *Hệ Mặt Trời* bài 7. Hình câu hỏi app ẩn.
 
 #### option w1_galaxy
@@ -120,8 +122,9 @@ feedback_false.vi: Khoảng cách có ảnh hưởng. Thiên Lang trông rất s
 
 ## Đọc
 
-> Năm đoạn, hai trăm lẻ năm từ EN (đếm tay 03/12: ba mươi tám, bốn mươi hai, ba mươi chín, ba mươi chín, bốn mươi bảy; "light-years" tính một từ, máy đếm hai thì thêm khoảng năm), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 205 · 225 · 230 · 200 · 255, dài nhất đoạn năm khoảng hai trăm năm mươi lăm. VI khoảng 205 · 220 · 260 · 225 · 255, dài nhất đoạn ba khoảng hai trăm sáu mươi. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: ánh sáng nhanh nhưng cần thời gian → Mặt Trăng một giây, Mặt Trời tám phút → năm ánh sáng là quãng đường, sao gần nhất cách khoảng bốn năm ánh sáng → nhìn sao là nhìn quá khứ (Bê-tên-giơ) → Tiên Nữ và những thiên hà rất xa cho thấy vũ trụ thuở xưa.
+> Câu hỏi trục: Why is looking at stars like looking back in time? · Vì sao nhìn các ngôi sao giống như nhìn về quá khứ?
+> SK-130: năm đoạn, một trăm tám mươi chín từ EN (đếm tay: ba mươi lăm, ba mươi sáu, bốn mươi lăm, ba mươi sáu, ba mươi bảy; "light-year" tính một từ), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 195 · 195 · 220 · 190 · 205, dài nhất đoạn ba khoảng hai trăm hai mươi. VI khoảng 200 · 215 · 238 · 200 · 215, dài nhất đoạn ba khoảng hai trăm ba mươi tám. Đều dưới mức chắc chắn 241 / 254. Máy đếm lại.
+> Mạch: ánh sáng nhanh nhưng cần thời gian (đèn pin, vòng quanh Trái Đất) → Mặt Trăng gần hơn Mặt Trời, Mặt Trời tám phút → một năm ánh sáng đi rất xa, ta gọi là năm ánh sáng → nhìn sao là nhìn ánh sáng cũ (Bê-tên-giơ) → thiên hà xa cho ánh sáng còn cũ hơn; nhìn càng xa càng về quá khứ (đoạn năm trả lời câu hỏi trục). Nối đoạn: "Next", "So", "Then"; câu hỏi dẫn ở đoạn ba và đoạn bốn.
 > Dừng lại nghĩ sau đoạn ba: ánh sáng đi một trăm năm mới tới mắt em thì em đang thấy gì; đoạn bốn trả lời. Không chấm (D6).
 > Từ in đậm: instant, speed (đoạn một), light-year (đoạn ba), past (đoạn bốn).
 > Hình: một ảnh thật (trường siêu sâu Hubble, đoạn năm) và bốn sơ đồ giấy cắt (ánh sáng quấn quanh Trái Đất; Mặt Trăng, Mặt Trời và hai dải sáng dài ngắn; dải sáng từ ngôi sao gần nhất; dải sáng từ Bê-tên-giơ). Thời gian ánh sáng đi không chụp được nên phần lớn là sơ đồ.
@@ -135,30 +138,32 @@ stop.question.en: Light from a star took one hundred years to reach you. What ar
 stop.question.vi: Ánh sáng từ một ngôi sao đi mất một trăm năm mới tới mắt em. Em đang thấy gì?
 
 #### paragraph read_p1
-text.en: Light takes time to travel, though it seems **instant**. Switch on a torch, and the room lights up at once. That is because light's **speed** is incredible. In one second, light could travel around Earth about seven times.
-text.vi: Ánh sáng cần thời gian để đi, dù nó có vẻ tới tức thì. Bật đèn pin lên, căn phòng sáng ngay lập tức. Đó là vì tốc độ của ánh sáng nhanh đến khó tin. Trong một giây, ánh sáng có thể đi vòng quanh Trái Đất khoảng bảy lần.
+text.en: Light travels so fast that a torch lights a room at once. Its **speed** is amazing. Every second, light could circle Earth seven times. But light is not **instant**. It still needs time to travel.
+text.vi: Ánh sáng đi nhanh đến mức đèn pin chiếu sáng cả căn phòng ngay lập tức. Tốc độ của nó thật đáng kinh ngạc. Mỗi giây, ánh sáng có thể đi vòng quanh Trái Đất bảy lần. Nhưng ánh sáng không tức thì. Nó vẫn cần thời gian để đi.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền vũ trụ chàm sẫm: Trái Đất ở giữa (bộ mảnh chung của Discoverer #7, không châu lục thật), quanh nó một dải giấy vàng nhạt rất mảnh quấn nhiều vòng sát nhau như cuộn chỉ, vòng ngoài mờ dần. Không mũi tên, không chữ, không số, không đồng hồ. Từ khoá tìm ảnh (EN): light circling Earth seven times illustration
 image.alt.en: A thin ribbon of light looping around Earth
 image.alt.vi: Một dải ánh sáng mảnh quấn nhiều vòng quanh Trái Đất
 > [CẦN KIỂM] Tốc độ ánh sáng trong chân không khoảng ba trăm nghìn ki-lô-mét mỗi giây; chu vi Trái Đất khoảng bốn mươi nghìn ki-lô-mét, nên khoảng bảy lần rưỡi mỗi giây. Nguồn (chưa mở): NASA Science, "What is a light-year?", https://science.nasa.gov/learn/basics-of-space-flight/ hoặc NASA Space Place, "What is a light-year?", https://spaceplace.nasa.gov/light-year/ . Không viết lại câu "nothing travels faster than light" (đã là `fact` Discoverer #12 bài 3).
 
 #### paragraph read_p2
-text.en: Light from the Moon takes just over one second to reach us. Sunlight takes about eight minutes. The sunlight warming your skin right now left the Sun eight minutes ago. So we always see the Sun as it was a little while ago.
-text.vi: Ánh sáng từ Mặt Trăng mất hơn một giây một chút để tới chỗ ta. Ánh nắng mất khoảng tám phút. Ánh nắng đang sưởi ấm da em lúc này đã rời Mặt Trời từ tám phút trước. Vì vậy ta luôn thấy Mặt Trời như nó của một lúc trước.
+text.en: Next, think of sunlight warming your skin. But it left the Sun about eight minutes ago. Moonlight reaches us sooner, because the Moon is much closer. The farther away something is, the longer its light travels.
+text.vi: Tiếp theo, em nghĩ tới ánh nắng đang sưởi ấm da em. Nhưng nó đã rời Mặt Trời từ khoảng tám phút trước. Ánh trăng tới ta nhanh hơn, vì Mặt Trăng ở gần hơn nhiều. Vật càng ở xa, ánh sáng của nó càng đi lâu.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), sơ đồ không đúng tỉ lệ, khung ngang nền chàm sẫm: góc đĩa Mặt Trời vàng hoè ở mép trái, Trái Đất (bộ mảnh chung) ở mép phải, Mặt Trăng xám nhỏ ngay cạnh Trái Đất. Một dải giấy kem dài nối Mặt Trời tới Trái Đất; một dải kem rất ngắn nối Mặt Trăng tới Trái Đất. Không mũi tên, không chữ, không số, không đồng hồ. Từ khoá tìm ảnh (EN): light travel time Sun Moon Earth diagram
 image.alt.en: The Sun's light strip is long, the Moon's is short
 image.alt.vi: Dải sáng dài từ Mặt Trời, dải sáng ngắn từ Mặt Trăng
 > [CẦN KIỂM] Ánh sáng từ Mặt Trăng tới Trái Đất mất khoảng một phẩy ba giây; từ Mặt Trời mất khoảng tám phút hai mươi giây. Nguồn (chưa mở): NASA Space Place, "How long does it take sunlight to reach Earth?"; NASA, "Moon Fact Sheet". Đoạn này không bảo bé nhìn Mặt Trời (`_topic.md` An toàn). Câu q1 dùng lại hình này.
+> [CẦN KIỂM] (SK-130) Ánh sáng đi vòng quanh Trái Đất khoảng bảy lần rưỡi mỗi giây, chữ cho trẻ nói "bảy lần" (làm tròn xuống); đoạn hai bỏ "hơn một giây một chút" của Mặt Trăng, chỉ nói "tới nhanh hơn vì ở gần hơn".
 
 #### paragraph read_p3
-text.en: A **light-year**{light_year} is the distance light travels in one year. That is about nine and a half trillion kilometres! Scientists use light-years for the huge distances to stars. The nearest star beyond the Sun is about four light-years away.
-text.vi: Một năm ánh sáng là quãng đường ánh sáng đi được trong một năm. Quãng đường đó dài khoảng chín nghìn năm trăm tỉ ki-lô-mét! Các nhà khoa học dùng năm ánh sáng để đo khoảng cách khổng lồ tới các ngôi sao. Ngôi sao gần nhất ngoài Mặt Trời cách ta khoảng bốn năm ánh sáng.
+text.en: How far does light go in a whole year? Far more than you could walk or drive. We call that distance a **light-year**{light_year}. Stars are so far away that we measure them in light-years. Even the nearest star is a long, long way off.
+text.vi: Ánh sáng đi được bao xa trong cả một năm? Xa hơn nhiều so với em đi bộ hay đi xe. Ta gọi quãng đường ấy là một năm ánh sáng. Các ngôi sao ở xa đến mức ta đo bằng năm ánh sáng. Ngay cả ngôi sao gần nhất cũng ở rất rất xa.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền chàm sẫm lấm tấm sao: ở mép trái một ngôi sao đỏ nhỏ có quầng, ở mép phải Trái Đất nhỏ (bộ mảnh chung); giữa hai vật là một dải giấy kem rất dài, mảnh, chia thành bốn đoạn bằng nhau bởi ba khấc nhỏ (bốn năm đường đi, không ghi số). Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): light from nearest star to Earth diagram
 image.alt.en: A long light strip from a small star to Earth
 image.alt.vi: Một dải sáng rất dài từ một ngôi sao nhỏ tới Trái Đất
 fact.en: Today's spacecraft would need thousands of years to get there!
 fact.vi: Tàu vũ trụ ngày nay sẽ cần hàng nghìn năm mới tới được đó!
-> [CẦN KIỂM] (1) Một năm ánh sáng khoảng chín phẩy bốn sáu nghìn tỉ ki-lô-mét. (2) Sao gần nhất ngoài Mặt Trời là Cận Tinh (Proxima Centauri), cách khoảng bốn phẩy hai năm ánh sáng. (3) Tàu Voyager 1 cần khoảng bảy mươi nghìn năm; tàu nhanh nhất từng bay (Parker, gần Mặt Trời) vẫn cần vài nghìn năm. Nguồn (chưa mở): NASA Space Place, "What is a light-year?"; NASA Science, "Proxima Centauri"; NASA JPL, "Voyager". "Năm ánh sáng là quãng đường, không phải thời gian" là ý sai hay gặp: câu q2 (thẻ `years`), q3 bắt ý này. Giọng đọc: nghe thử "chín nghìn năm trăm tỉ".
+> [CẦN KIỂM] (1) Một năm ánh sáng khoảng chín phẩy bốn sáu nghìn tỉ ki-lô-mét. (2) Sao gần nhất ngoài Mặt Trời là Cận Tinh (Proxima Centauri), cách khoảng bốn phẩy hai năm ánh sáng. (3) Tàu Voyager 1 cần khoảng bảy mươi nghìn năm; tàu nhanh nhất từng bay (Parker, gần Mặt Trời) vẫn cần vài nghìn năm. Nguồn (chưa mở): NASA Space Place, "What is a light-year?"; NASA Science, "Proxima Centauri"; NASA JPL, "Voyager". "Năm ánh sáng là quãng đường, không phải thời gian" là ý sai hay gặp: câu q2 (thẻ `years`), q3 bắt ý này. Giọng đọc: nghe thử "chín nghìn năm trăm tỉ" (SK-130: con số này không còn trong đoạn, chỉ còn trong ghi chú nguồn).
+> [CẦN KIỂM] (SK-130, so sánh mới) "Xa hơn nhiều so với em đi bộ hay đi xe": một năm ánh sáng khoảng chín phẩy bốn sáu nghìn tỉ ki-lô-mét, hơn mọi quãng đi bộ hay đi xe; chữ cho trẻ không nói số. "Ngay cả ngôi sao gần nhất cũng ở rất rất xa" thay câu "bốn năm ánh sáng" cũ (K16, không số lớn).
 
 #### think read_think_then
 label.en: The star as it was
@@ -183,20 +188,21 @@ image.alt.vi: Chính ngôi sao ấy nổ tung thành một chớp sáng
 > Ba hình là kết quả, không chấm; đoạn bốn trả lời. Câu hỏi hai câu, mười một và bốn từ; lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p4
-text.en: So looking at stars means looking back in time. Light from Betelgeuse left it hundreds of years ago. We see it as it was in the **past**, not tonight. If it exploded today, we would not know for centuries.
-text.vi: Vậy nhìn các ngôi sao là nhìn ngược về quá khứ. Ánh sáng từ sao Bê-tên-giơ đã rời nó từ hàng trăm năm trước. Ta thấy nó như nó đã từng là trong quá khứ, không phải đêm nay. Nếu hôm nay nó nổ tung, phải hàng trăm năm sau ta mới biết.
+text.en: So when you look at a star, what do you see? Old light! It left Betelgeuse long before your great-grandparents were born. Like an old photo, it shows the **past**. It could even have exploded since then.
+text.vi: Vậy khi em nhìn một ngôi sao, em thấy gì? Ánh sáng cũ! Nó rời sao Bê-tên-giơ từ rất lâu, trước cả khi các cụ của em ra đời. Giống một tấm ảnh cũ, nó cho thấy quá khứ. Có thể sao đó đã nổ tung từ lúc ấy.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền chàm sẫm: ở mép trái một ngôi sao đỏ cam rất to (Bê-tên-giơ, dùng màu sao đỏ cam của bảng màu chung), ở mép phải Trái Đất nhỏ (bộ mảnh chung); giữa là một dải giấy kem dài, trên dải gần Trái Đất có một đốm sáng nhỏ đỏ cam đang đi tới (ánh sáng cũ). Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): Betelgeuse light travelling to Earth diagram
 image.alt.en: Old light from a red star nearing Earth
 image.alt.vi: Ánh sáng cũ từ một ngôi sao đỏ đang tới gần Trái Đất
-> [CẦN KIỂM] Bê-tên-giơ cách ta khoảng năm trăm năm mươi tới bảy trăm năm ánh sáng (các ước tính khác nhau; bài 3 ghi khoảng năm trăm năm mươi); là siêu sao khổng lồ đỏ, sẽ nổ thành siêu tân tinh trong vòng khoảng một trăm nghìn năm tới. Nguồn (chưa mở): NASA Science, "Betelgeuse"; ESO, "Betelgeuse Great Dimming" (2020). Chữ cho trẻ nói "hundreds of years", không nói số. Nối bài 1 (siêu tân tinh) và bài 2 (Bê-tên-giơ).
+> [CẦN KIỂM] Bê-tên-giơ cách ta khoảng năm trăm năm mươi tới bảy trăm năm ánh sáng (các ước tính khác nhau; bài 3 ghi khoảng năm trăm năm mươi); là siêu sao khổng lồ đỏ, sẽ nổ thành siêu tân tinh trong vòng khoảng một trăm nghìn năm tới. Nguồn (chưa mở): NASA Science, "Betelgeuse"; ESO, "Betelgeuse Great Dimming" (2020). Nối bài 1 (siêu tân tinh) và bài 2 (Bê-tên-giơ).
+> [CẦN KIỂM] (SK-130, so sánh và mốc mới) (1) "Giống một tấm ảnh cũ": ánh sáng sao như ảnh chụp quá khứ, so sánh quen dùng trong sách thiên văn thiếu nhi. (2) "Trước cả khi các cụ của em ra đời": ánh sáng rời Bê-tên-giơ cách đây hàng trăm năm (ít nhất khoảng năm trăm năm), dài hơn đời cụ (khoảng một trăm năm); chữ không nói số. (3) "Có thể sao đó đã nổ tung từ lúc ấy": chưa có bằng chứng sao đã nổ; câu chỉ nói "có thể".
 
 #### paragraph read_p5
-text.en: The Andromeda Galaxy is about two and a half million light-years away. The glow you see tonight left it two and a half million years ago. Big telescopes catch light from galaxies much farther away. That light shows the universe as it was billions of years ago.
-text.vi: Thiên hà Tiên Nữ cách ta khoảng hai triệu rưỡi năm ánh sáng. Ánh sáng em thấy đêm nay đã rời nó từ hai triệu rưỡi năm trước. Kính thiên văn lớn bắt được ánh sáng từ những thiên hà còn xa hơn nhiều. Ánh sáng ấy cho thấy vũ trụ như nó từng là từ hàng tỉ năm trước.
+text.en: Then there are faraway galaxies. Their light is even older. Andromeda's glow left long before modern people existed. Telescopes catch light from even farther galaxies. So the farther we look, the further back in time we see.
+text.vi: Rồi còn có những thiên hà rất xa. Ánh sáng của chúng còn cũ hơn nữa. Ánh sáng của Tiên Nữ đã rời đi từ rất lâu, trước cả khi loài người hiện đại xuất hiện. Kính thiên văn bắt được ánh sáng từ những thiên hà còn xa hơn. Vậy ta nhìn càng xa thì càng thấy về quá khứ.
 image.brief: [ảnh] Trường siêu sâu Hubble (NASA, ESA; phạm vi công cộng): nền đen kín các thiên hà nhỏ đủ màu, nhiều chấm đỏ rất xa; bản không chữ, cắt 1,3:1 (đoạn đọc 3:2, hình câu w2 bài 8 4:3). **Khác** ảnh trường sâu Webb ở bài 5. Từ khoá tìm ảnh (EN): Hubble Ultra Deep Field
 image.alt.en: Countless faraway galaxies, some just tiny red dots
 image.alt.vi: Vô số thiên hà rất xa, có cái chỉ là chấm đỏ nhỏ xíu
-> [CẦN KIỂM] (1) Tiên Nữ cách khoảng hai phẩy năm triệu năm ánh sáng. (2) Kính Webb đã thấy thiên hà có ánh sáng rời đi hơn mười ba tỉ năm trước. Nguồn (chưa mở): NASA Science, "Andromeda Galaxy (M31)"; NASA, "Webb Breaks New Ground with Most Distant Galaxy" (2024). Bài 8 dùng ý này làm bằng chứng.
+> [CẦN KIỂM] (1) Tiên Nữ cách khoảng hai phẩy năm triệu năm ánh sáng. (2) Kính Webb đã thấy thiên hà có ánh sáng rời đi hơn mười ba tỉ năm trước. Nguồn (chưa mở): NASA Science, "Andromeda Galaxy (M31)"; NASA, "Webb Breaks New Ground with Most Distant Galaxy" (2024). Bài 8 dùng ý này làm bằng chứng. SK-130: đoạn năm không còn "hai triệu rưỡi" và "hàng tỉ năm"; chỉ còn mốc "trước cả khi loài người hiện đại xuất hiện" [CẦN KIỂM]: người hiện đại xuất hiện khoảng ba trăm nghìn năm trước, Tiên Nữ cách khoảng hai triệu rưỡi năm ánh sáng, nên mốc đúng. Nguồn (chưa mở): Smithsonian, "Homo sapiens".
 
 ### new_words
 id: 79b0d3bb-e1f2-4844-b8b0-1ce54c85ec0c
@@ -434,12 +440,12 @@ image.brief: Dùng lại hình `read_p1`.
 image.alt.en: A thin ribbon of light looping around Earth
 image.alt.vi: Một dải ánh sáng mảnh quấn nhiều vòng quanh Trái Đất
 answer: q4_moon, q4_sun, q4_nearest, q4_andromeda
-hint.en: The farther away something is, the longer its light travels.
-hint.vi: Vật càng ở xa, ánh sáng của nó càng phải đi lâu.
-explanation_correct.en: Yes. A second, minutes, years, then millions of years: near to far.
-explanation_correct.vi: Đúng rồi. Một giây, vài phút, vài năm, rồi hàng triệu năm: từ gần tới xa.
-explanation_wrong.en: The order is Moon, Sun, nearest stars, then Andromeda: near to far.
-explanation_wrong.vi: Thứ tự là Mặt Trăng, Mặt Trời, những ngôi sao gần nhất, rồi Tiên Nữ: từ gần tới xa.
+hint.en: Think: which one is closest to us, and which is farthest?
+hint.vi: Em nghĩ xem vật nào ở gần ta nhất, vật nào ở xa nhất.
+explanation_correct.en: Yes. The farther away it is, the longer its light travels.
+explanation_correct.vi: Đúng rồi. Vật càng ở xa, ánh sáng của nó càng đi lâu.
+explanation_wrong.en: The order is Moon, Sun, nearest stars, then Andromeda. Farther things need longer.
+explanation_wrong.vi: Thứ tự là Mặt Trăng, Mặt Trời, những ngôi sao gần nhất, rồi Tiên Nữ. Càng xa càng đi lâu.
 > DOK 2: áp đoạn hai, ba, năm vào một thứ tự mới (thời gian ánh sáng đi tăng theo khoảng cách). Bốn thẻ là ảnh chụp thật, thẻ vuông; hình câu hỏi giấy cắt (một kiểu riêng, không phải thẻ). Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo.
 > [CẦN KIỂM] Ánh sáng đi: từ Mặt Trăng khoảng một phẩy ba giây; Mặt Trời khoảng tám phút; cặp sao Alpha Centauri khoảng bốn phẩy bốn năm; Tiên Nữ khoảng hai phẩy năm triệu năm. Nguồn như đoạn hai, ba, năm.
 
@@ -483,10 +489,10 @@ image.alt.en: A clear, bright star in tonight's sky
 image.alt.vi: Ngôi sao sáng rõ trên trời đêm nay
 hint.en: Think about when the light you see left Betelgeuse.
 hint.vi: Em nghĩ xem ánh sáng em thấy đã rời Bê-tên-giơ từ khi nào.
-explanation_correct.en: Yes. Tonight's light only shows how Betelgeuse looked hundreds of years ago.
-explanation_correct.vi: Đúng rồi. Ánh sáng đêm nay chỉ cho thấy Bê-tên-giơ trông thế nào từ hàng trăm năm trước.
-explanation_wrong.en: We can only be sure of its past. Its light left it centuries ago.
-explanation_wrong.vi: Ta chỉ chắc được quá khứ của nó. Ánh sáng đã rời nó từ hàng trăm năm trước.
+explanation_correct.en: Yes. Its light left long ago, so we only see how Betelgeuse looked back then.
+explanation_correct.vi: Đúng rồi. Ánh sáng của nó rời đi từ rất lâu, nên ta chỉ thấy Bê-tên-giơ như lúc đó.
+explanation_wrong.en: We can only be sure of its past. Its light left it long ago.
+explanation_wrong.vi: Ta chỉ chắc được quá khứ của nó. Ánh sáng đã rời nó từ rất lâu.
 > DOK 3 "điều gì phải đúng / chắc chắn được": nối đoạn bốn (ánh sáng cũ) với bài 1 (sao lớn có thể nổ). Lựa chọn "chưa nổ" là cách nghĩ tự nhiên nhưng không chắc được. Bốn lựa chọn giấy cắt khung tròn có đồi; ngôi sao dùng màu đỏ cam của Bê-tên-giơ. Hình câu hỏi app ẩn.
 
 #### option q5_past
@@ -499,8 +505,8 @@ image.alt.vi: Ngôi sao nằm trong một khung ảnh cũ ngả màu
 
 #### option q5_not_exploded
 correct: false
-feedback.en: We cannot be sure. Its light is hundreds of years old.
-feedback.vi: Ta không chắc được. Ánh sáng của nó đã cũ hàng trăm năm.
+feedback.en: We cannot be sure. Its light is very old.
+feedback.vi: Ta không chắc được. Ánh sáng của nó đã rất cũ.
 label.en: It has not exploded yet
 label.vi: Nó vẫn chưa nổ
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung tròn, dãy đồi tối ở đáy (cùng khung Dừng lại nghĩ): ngôi sao đỏ cam nguyên vẹn, quầng đều, không khung ảnh. Không mũi tên, không chữ. Ba lựa chọn mới cùng khung, cùng đồi. Từ khoá tìm ảnh (EN): red-orange star above hills
@@ -509,8 +515,8 @@ image.alt.vi: Ngôi sao đỏ cam nguyên vẹn trên dãy đồi
 
 #### option q5_tonight
 correct: false
-feedback.en: Its light set off hundreds of years ago, not tonight.
-feedback.vi: Ánh sáng của nó lên đường từ hàng trăm năm trước, không phải đêm nay.
+feedback.en: Its light set off long ago, not tonight.
+feedback.vi: Ánh sáng của nó lên đường từ rất lâu, không phải đêm nay.
 label.en: Its light left it tonight
 label.vi: Ánh sáng vừa rời nó đêm nay
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung tròn, cùng đồi: ngôi sao đỏ cam với một dải sáng kem rất ngắn vừa rời khỏi nó, cạnh đó vầng trăng khuyết mảnh của đêm nay. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): star light beam crescent Moon
@@ -519,8 +525,8 @@ image.alt.vi: Ngôi sao có một dải sáng ngắn mới rời đi, cạnh tr�
 
 #### option q5_close
 correct: false
-feedback.en: Betelgeuse is hundreds of light-years away, far beyond the Sun.
-feedback.vi: Bê-tên-giơ cách ta hàng trăm năm ánh sáng, xa hơn Mặt Trời rất nhiều.
+feedback.en: Betelgeuse is a long way off, far beyond the Sun.
+feedback.vi: Bê-tên-giơ ở rất xa ta, xa hơn Mặt Trời rất nhiều.
 label.en: It is very close to Earth
 label.vi: Nó ở rất gần Trái Đất
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung tròn: ngôi sao đỏ cam rất to, sà sát ngay trên đỉnh đồi như sắp chạm. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): huge red star near horizon
@@ -574,10 +580,10 @@ image.alt.en: A faint beam from a star reaching the hills
 image.alt.vi: Một vệt sáng mờ từ ngôi sao xuống dãy đồi
 hints.1.en: Think about the sunlight that left the Sun eight minutes ago.
 hints.1.vi: Em nghĩ tới ánh nắng đã rời Mặt Trời từ tám phút trước.
-hints.2.en: Think about how far away the stars are.
-hints.2.vi: Em nghĩ xem các ngôi sao ở xa cỡ nào.
-sample.en: Light takes time to travel. Starlight crosses space for many years before it reaches us. So we see each star as it was when its light left.
-sample.vi: Ánh sáng cần thời gian để đi. Ánh sáng sao băng qua vũ trụ nhiều năm rồi mới tới ta. Vì vậy ta thấy mỗi ngôi sao như nó lúc ánh sáng rời đi.
+hints.2.en: Think about an old photo.
+hints.2.vi: Em nghĩ tới một tấm ảnh cũ.
+sample.en: Light takes time to travel. Starlight crosses space for a very long time before it reaches us. So we see each star as it was when its light left.
+sample.vi: Ánh sáng cần thời gian để đi. Ánh sáng sao băng qua vũ trụ rất lâu rồi mới tới ta. Vì vậy ta thấy mỗi ngôi sao như nó lúc ánh sáng rời đi.
 > Câu hỏi mười ba từ; câu mẫu ba mươi hai từ (giới hạn bốn mươi).
 
 #### point open_not_instant
@@ -683,6 +689,7 @@ image.alt.vi: Một ngôi sao đỏ cam sáng có những tia nhọn
 
 - **Block và format:** Khởi động `single_choice` (w1, ôn `cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru`), `true_false` (w2, ôn `cac-vi-sao-va-vu-tru/sao-co-nhieu-mau`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn ba, bốn từ in đậm, trong đó `**light-year**{light_year}`), `word_list` (bốn từ core). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt). Không thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `single_choice` ×2, `order_sequence` (bốn thẻ ảnh thật). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `proxima_centauri` (`common`, bộ `universe`).
 - **Tham chiếu:** `misconception: light_arrives_instantly` (q6) → `_topic.md` (thêm 03/12, `id` trống). `recall_from.lesson`: `cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru` (bài 5 soạn cùng lượt), `cac-vi-sao-va-vu-tru/sao-co-nhieu-mau`. Ảnh mượn trỏ bài 1, 2, 5 chủ đề này, Scientist #1 bài 2, Discoverer *Hệ Mặt Trời* bài 7.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 38 · 42 · 39 · 39 · 47 = 205 ("light-years" một từ); câu Dừng lại nghĩ mười lăm (hai câu); câu hỏi mở 13; câu mẫu 32; ý dài nhất năm. Câu EN dài nhất mười bốn từ.
+- **SK-130 (07/12):** không thêm ảnh, không gỡ ảnh, không `id` bị bỏ, không `version` tăng (q1–q6 giữ đáp án và lựa chọn; chỉ đổi gợi ý q4, giải thích q4 và q5, `feedback` ba lựa chọn q5, gợi ý và câu mẫu câu hỏi mở). Đoạn một đến năm viết lại; ảnh đoạn khớp chủ thể mới.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 35 · 36 · 45 · 36 · 37 = 189 ("light-year" một từ); câu Dừng lại nghĩ mười lăm (hai câu); câu hỏi mở 13; câu mẫu 32; ý dài nhất năm. Câu EN dài nhất mười bốn từ.
 - **Giọng đọc:** VI không chữ số; nghe thử "năm ánh sáng", "chín nghìn năm trăm tỉ ki-lô-mét", "hai triệu rưỡi", "Bê-tên-giơ", "Cận Tinh", "Ri-gen". EN nghe thử "light-year", "Betelgeuse", "Proxima Centauri", "Andromeda".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** instant, incredible, light-year, trillion, kilometres, Betelgeuse, centuries, telescope, Andromeda, spacecraft, hourglass, thermometer, Proxima Centauri.

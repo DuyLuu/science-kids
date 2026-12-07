@@ -2,7 +2,7 @@
 // (content/scientist/cac-vi-sao-va-vu-tru/01-sao-sinh-ra-va-chet-di.md, brief "[hình vẽ]").
 // Chạy từ gốc repo: node design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs [--repo] [lọc]
 import {
-  R32, R52, SQ, P45, Q43, V72, K, PAL, T, C, SC, SP, doc, gD, pD, cD, rect, ell, P, r2, rng, at, poly, mix, blob,
+  docLight, R32, R52, SQ, P45, Q43, V72, K, PAL, T, C, SC, SP, doc, gD, pD, cD, rect, ell, P, r2, rng, at, poly, mix, blob,
   earth, tornBand, apple, ghost, fades, starDisc, starDot, skyDots, roundWin, gasCloud, gasShell, run,
 } from "./kit14.mjs";
 
@@ -18,6 +18,19 @@ function think(kind) {
     if (kind === "swell") s += starDisc(cx, cy, r * 0.8, "red", { halo: 1.18, wobble: 0.05, seed: 11 });
     else if (kind === "out") s += gD(cD(cx, cy, 104, "#111827")) + gD(cD(cx - 3, cy - 4, 92, "#141D30"), "paperFlat");
     else s += starDisc(cx, cy, 104, "yellow", { halo: 1.7 });
+    return s;
+  });
+}
+
+
+// SK-130: bản 4:5 của hai hình Dừng lại nghĩ ("out", "same") cho lựa chọn w2 của bài 2 (cắt riêng bản cho khung lựa chọn:
+// hình 3:2 cắt xuống 4:5 sẽ xén hai bên cửa sổ tròn). Cùng cảnh, cùng khung tròn của q3, sao và vòng tối to thêm 1,2 lần.
+function thinkChoice(kind) {
+  const { W, H } = P45;
+  return roundWin(W, H, (cx, cy, r) => {
+    let s = skyDots(W, H, { n: 14, seed: 4, big: 2, avoid: [[cx, cy, r * 0.62]], margin: cx - r });
+    if (kind === "out") s += gD(cD(cx, cy, 125, "#111827")) + gD(cD(cx - 3, cy - 4, 110, "#141D30"), "paperFlat");
+    else s += starDisc(cx, cy, 125, "yellow", { halo: 1.7 });
     return s;
   });
 }
@@ -79,6 +92,16 @@ function q3(kind) {
       s += gD(cD(cx, cy, 230, SC.orange.halo, ' opacity="0.35"'), "paperCut") + gD(cD(cx, cy, 175, SC.orange.face, ' opacity="0.55"'), "paperFlat");
       s += gD(cD(cx, cy, 128, SC.yellow.face), "paperFlat") + gD(cD(cx, cy, 86, "#FBEFC4"), "paperFlat") + gD(cD(cx, cy, 48, "#FFFDF4"), "paperCut");
       s += gD(cD(cx - 21, cy, 23, T.vang_hoe)) + gD(cD(cx + 21, cy, 23, T.vang_hoe)) + gD(cD(cx - 27, cy - 6, 8, "#FBEFC4") + cD(cx + 15, cy - 6, 8, "#FBEFC4"), "paperCut");
+    } else if (kind === "wind") {
+      // SK-130: lá giấy xanh bị gió thổi nghiêng bay lên, vài dải giấy xanh nhạt cong lượn quanh lá.
+      s += skyDots(W, H, { n: 10, seed: 41, big: 2, avoid: [[cx, cy, 190]] });
+      s += wisp(cx - 330, cy + 150, cx - 40, cy + 20, 70, 26, "#BFD6E2", 0.85) + wisp(cx - 300, cy - 70, cx - 10, cy - 150, -60, 22, "#DCEBF8", 0.8);
+      s += wisp(cx + 20, cy + 250, cx + 320, cy + 130, 80, 24, "#DCEBF8", 0.8) + wisp(cx + 60, cy - 260, cx + 330, cy - 180, -50, 20, "#BFD6E2", 0.8);
+      s += leafPaper(cx + 20, cy - 20, 330, -34);
+    } else if (kind === "magnet") {
+      // SK-130: nam châm móng ngựa đỏ, hai đầu bạc, hút ba chiếc đinh.
+      s += skyDots(W, H, { n: 10, seed: 42, big: 2, avoid: [[cx, cy, 200]] });
+      s += horseshoe(cx, cy - 120) + nail(cx - 148, cy + 78, 3, 1) + nail(cx + 148, cy + 92, -4, 0.96) + nail(cx - 6, cy + 150, 12, 0.92);
     } else if (kind === "sunlight") {
       s = rect(cx - r, cy - r, 2 * r, 2 * r, "#9DC3D6") + grass(cy + r * 0.38);
       let beams = "";
@@ -102,6 +125,99 @@ function q3(kind) {
   }, { r: 360 });
 }
 
+
+// ---------------------------------------------------------------------------
+// SK-130: bộ mảnh cho hình mới.
+const bez = (p0, p1, p2, p3, n = 24) => Array.from({ length: n + 1 }, (_, i) => {
+  const t = i / n, u = 1 - t;
+  return [0, 1].map((k) => u * u * u * p0[k] + 3 * u * u * t * p1[k] + 3 * u * t * t * p2[k] + t * t * t * p3[k]);
+});
+/** Dải giấy cong thon hai đầu (gió): đi từ (x0,y0) tới (x1,y1), phình ngang bend. */
+function wisp(x0, y0, x1, y1, bend, w, col, op = 1) {
+  const mx = (x0 + x1) / 2, my = (y0 + y1) / 2, dx = x1 - x0, dy = y1 - y0, L = Math.hypot(dx, dy);
+  const nx = -dy / L, ny = dx / L;
+  const c = [mx + nx * bend, my + ny * bend];
+  const pts = Array.from({ length: 21 }, (_, i) => { const t = i / 20, u = 1 - t; return [u * u * x0 + 2 * u * t * c[0] + t * t * x1, u * u * y0 + 2 * u * t * c[1] + t * t * y1, t]; });
+  const side = (sg) => pts.map(([x, y, t]) => {
+    const tx = 2 * (1 - t) * (c[0] - x0) + 2 * t * (x1 - c[0]), ty = 2 * (1 - t) * (c[1] - y0) + 2 * t * (y1 - c[1]);
+    const tl = Math.hypot(tx, ty), hw = (w / 2) * Math.sin(Math.PI * t) ** 0.8;
+    return [x - (ty / tl) * hw * sg, y + (tx / tl) * hw * sg];
+  });
+  const a = side(1), b = side(-1).reverse();
+  return gD(pD(poly([...a, ...b]), col, ` opacity="${op}"`), "paperCut");
+}
+/** Lá giấy xanh (dài L, quay rot độ quanh tâm): hai nửa khác sắc, gân sáng, cuống ngắn. */
+function leafPaper(cx, cy, L, rot) {
+  const w = L * 0.42, tf = ` transform="translate(${r2(cx)} ${r2(cy)}) rotate(${rot})"`;
+  const shape = (k) => `M${-L / 2} 0 C${-L / 4} ${-w * k} ${L / 4} ${-w * 0.95 * k} ${L / 2} 0 C${L / 4} ${w * 0.95 * k} ${-L / 4} ${w * k} ${-L / 2} 0 Z`;
+  const lower = `M${-L / 2} 0 L${L / 2} 0 C${L / 4} ${w * 0.95} ${-L / 4} ${w} ${-L / 2} 0 Z`;
+  const rib = `M${-L * 0.46} -4 Q0 -14 ${L * 0.44} -2 L${L * 0.44} 4 Q0 -6 ${-L * 0.46} 5 Z`;
+  const stem = poly([[-L / 2 - 46, 10], [-L / 2 + 6, -5], [-L / 2 + 6, 7], [-L / 2 - 46, 18]]);
+  return gD(`<g${tf}>${pD(stem, K.leafDeep)}</g>`, "paperFlat") + gD(`<g${tf}>${pD(shape(1), K.leaf)}</g>`) +
+    gD(`<g${tf}>${pD(lower, K.leafDeep, ' opacity="0.55"')}</g>`, "paperCut") + gD(`<g${tf}>${pD(rib, "#C9DDA0", ' opacity="0.9"')}</g>`, "paperCut");
+}
+/** Nam châm móng ngựa mở xuống: thân đỏ son, lớp dưới đỏ sẫm, hai đầu bạc. (cx, cy) = tâm cung. */
+function horseshoe(cx, cy) {
+  const Ro = 190, Ri = 100, leg = 170, tip = 62;
+  const arc = (r, a0, a1) => Array.from({ length: 29 }, (_, i) => at(cx, cy, r, a0 + ((a1 - a0) * i) / 28));
+  const body = (dx, dy, ro = Ro, ri = Ri, lg = leg) => poly([[cx - ro + dx, cy + lg + dy], ...arc(ro, 180, 360).map(([x, y]) => [x + dx, y + dy]), [cx + ro + dx, cy + lg + dy], [cx + ri + dx, cy + lg + dy], ...arc(ri, 360, 180).map(([x, y]) => [x + dx, y + dy]), [cx - ri + dx, cy + lg + dy]]);
+  let s = gD(pD(body(7, 9), K.redDeep));
+  s += gD(pD(body(0, 0), K.red), "paperFlat");
+  const mid = (Ro + Ri) / 2, hl = poly([...arc(Ro - 18, 200, 330), ...arc(Ro - 34, 330, 200)]);
+  s += gD(pD(hl, "#C8644D", ' opacity="0.8"'), "paperCut");
+  for (const sg of [-1, 1]) {
+    const x0 = cx + sg * Ri - (sg > 0 ? 0 : 0), x1 = cx + sg * Ro;
+    s += gD(rect(Math.min(x0, x1) + 3, cy + leg - tip + 9, Ro - Ri - 3, tip, "#8E9D9B"), "paperFlat");
+    s += gD(rect(Math.min(x0, x1), cy + leg - tip, Ro - Ri, tip, "#C4CECC"), "paperCut");
+    s += gD(rect(Math.min(x0, x1) + 12, cy + leg - tip + 6, 14, tip - 14, "#E6ECEA", ' opacity="0.85"'), "paperCut");
+  }
+  return s;
+}
+/** Đinh thép, đầu nhọn hướng lên (về phía nam châm), nghiêng rot độ. (x, y) = mũi đinh. */
+function nail(x, y, rot, sc = 1) {
+  const L = 150 * sc, w = 15 * sc, tf = ` transform="translate(${r2(x)} ${r2(y)}) rotate(${rot})"`;
+  const shaft = poly([[0, 0], [w / 2, w * 1.6], [w / 2, L], [-w / 2, L], [-w / 2, w * 1.6]]);
+  const head = `<ellipse cx="0" cy="${r2(L + 3)}" rx="${r2(w * 1.3)}" ry="${r2(w * 0.55)}" fill="#6F7F7D"/>`;
+  return gD(`<g${tf}>${pD(shaft, "#8E9D9B")}${head}</g>`) + gD(`<g${tf}>${rect(-w * 0.22, w * 2, w * 0.32, L - w * 2.4, "#C9D3D1", ' opacity="0.9"')}</g>`, "paperCut");
+}
+
+// Thẻ từ `fuel` (SK-130): xe máy đang đổ xăng ở cột bơm, nền kem, vuông. Không logo, không chữ, không số, không người.
+function fuelCard() {
+  const { W, H } = SQ;
+  let s = gD(P(tornBand(-10, W + 10, 772, H + 10, 6, 51, 80), "#D9CBAA"), "paperFlat") + gD(P(tornBand(-10, W + 10, 836, H + 10, 6, 52, 90), "#C9B993"), "paperFlat");
+  // xe máy: bánh, thân chàm, bình xăng vàng hoè
+  const wheel = (x, y) => gD(cD(x, y, 104, "#2A2622")) + gD(cD(x, y, 62, "#B8C4C2"), "paperFlat") + gD(cD(x, y, 22, "#2A2622"), "paperCut");
+  s += wheel(205, 668) + wheel(500, 668);
+  const ring = (x, y, r0, r1, a0, a1) => poly([...Array.from({ length: 17 }, (_, i) => at(x, y, r1, a0 + ((a1 - a0) * i) / 16)), ...Array.from({ length: 17 }, (_, i) => at(x, y, r0, a1 - ((a1 - a0) * i) / 16))]);
+  s += gD(pD(ring(205, 668, 116, 134, 200, 330), T.cham_deep), "paperFlat") + gD(pD(ring(500, 668, 116, 134, 200, 340), T.cham_deep), "paperFlat");
+  s += gD(pD(poly([[196, 676], [212, 676], [268, 452], [250, 446]]), "#8E9D9B"), "paperFlat");
+  s += gD(pD(blob([[262, 540], [330, 510], [470, 525], [575, 565], [572, 628], [470, 650], [335, 648], [272, 612]]), T.cham_deep));
+  s += gD(pD(blob([[262, 536], [330, 504], [470, 518], [570, 556], [566, 618], [470, 640], [335, 640], [270, 606]]), T.cham), "paperFlat");
+  s += gD(pD(blob([[420, 500], [525, 466], [610, 488], [598, 566], [505, 576], [430, 562]]), T.cham), "paperFlat");
+  s += gD(pD(blob([[385, 474], [470, 456], [595, 468], [590, 497], [470, 497], [390, 497]]), "#2A2622"), "paperCut");
+  s += gD(pD(blob([[282, 446], [352, 424], [412, 440], [424, 494], [345, 504], [288, 490]]), T.vang_hoe), "paperFlat");
+  s += gD(ell(318, 458, 20, 12, T.vang_hoe_light, ' opacity="0.9" transform="rotate(-18 318 458)"'), "paperCut");
+  s += gD(pD(poly([[236, 440], [300, 424], [304, 440], [240, 456]]), "#2A2622"), "paperFlat");
+  s += gD(cD(214, 470, 30, T.giay), "paperFlat") + gD(cD(210, 466, 18, T.vang_hoe_light), "paperCut");
+  s += gD(cD(352, 428, 15, T.giay), "paperCut");
+  s += gD(pD(poly([[430, 628], [610, 640], [606, 662], [428, 650]]), "#8E9D9B"), "paperCut");
+  // cột bơm xăng
+  s += gD(rect(600, 738, 290, 44, "#C9B993", ' rx="12"'), "paperFlat");
+  s += gD(rect(645, 258, 200, 490, K.redDeep, ' rx="26"')) + gD(rect(641, 250, 200, 486, T.do_son, ' rx="26"'), "paperFlat");
+  s += gD(rect(622, 224, 238, 54, K.redDeep, ' rx="18"'), "paperFlat");
+  s += gD(rect(672, 306, 140, 112, T.than_tre, ' rx="12"'), "paperFlat") + gD(rect(684, 318, 116, 88, T.gi_dong, ' rx="8"'), "paperCut");
+  s += gD(pD(`M742 336 C752 360 766 372 766 386 C766 400 756 392 742 392 C728 392 718 400 718 386 C718 372 732 360 742 336 Z`, T.giay), "paperCut");
+  s += gD(rect(672, 462, 140, 210, "#8C2E20", ' rx="14"'), "paperCut");
+  s += gD(rect(840, 470, 38, 22, "#6E2216", ' rx="6"'), "paperFlat");
+  // vòi bơm: ống đen cong từ cột tới nắp bình xăng, đầu vòi bạc cắm vào bình
+  const c = bez([644, 346], [560, 290], [500, 290], [420, 388], 28);
+  const hw = 10, side = (sg) => c.map(([x, y], i) => { const [x2, y2] = c[Math.min(i + 1, c.length - 1)], [x1, y1] = c[Math.max(i - 1, 0)]; const tl = Math.hypot(x2 - x1, y2 - y1); return [x - ((y2 - y1) / tl) * hw * sg, y + ((x2 - x1) / tl) * hw * sg]; });
+  s += gD(pD(poly([...side(1), ...side(-1).reverse()]), "#2A2622"), "paperFlat");
+  s += gD(pD(poly([[408, 384], [426, 392], [374, 438], [354, 424]]), "#8E9D9B"), "paperFlat");
+  s += gD(pD(poly([[372, 440], [352, 424], [348, 432], [364, 446]]), "#6F7F7D"), "paperCut");
+  return docLight(W, H, s, { bg: K.bgCream });
+}
+
 // ---------------------------------------------------------------------------
 // q4 thẻ xếp (dọc 0,72; nội dung trong hình vuông giữa vì thẻ xếp cắt 1:1): cột mây, sao xanh, siêu khổng lồ đỏ, nổ.
 function q4(kind) {
@@ -123,6 +239,12 @@ function q4(kind) {
       if (i > 12) tip += cD(x + (rand() - 0.5) * 50, y - 20, w * 0.7, SP.gasPink);
     }
     s += gD(back, "paperE") + gD(mid, "paperFlat") + gD(core, "paperFlat", ' opacity="0.92"') + gD(tip, "paperCut", ' opacity="0.8"');
+  } else if (kind === "new") {
+    // SK-130: đám khí sáng loang, ba bốn ngôi sao nhỏ mới sáng bên trong (khác q4_cloud: cột mây tối chưa có sao).
+    s += skyDots(W, H, { n: 22, seed: 43, big: 3, avoid: [[cx, cy, 300]] });
+    s += gasCloud(cx, cy, 660, 560, { seed: 44, cols: [[SP.gasLilacDeep, 0.5], [SP.gasLilac, 0.55], [SP.gasPink, 0.42]] });
+    s += starDisc(cx - 110, cy - 70, 30, "yellow", { halo: 2.1 }) + starDisc(cx + 90, cy - 120, 22, "white", { halo: 2.3 });
+    s += starDisc(cx + 120, cy + 70, 34, "yellow", { halo: 2.0 }) + starDisc(cx - 60, cy + 120, 20, "white", { halo: 2.4 });
   } else if (kind === "blue") {
     s += skyDots(W, H, { n: 22, seed: 14, big: 3, avoid: [[cx, cy, 340]] }) + starDisc(cx, cy, 190, "blue", { halo: 1.75 });
   } else if (kind === "supergiant") {
@@ -183,12 +305,12 @@ await run([
   [`${L}.arrange.arrange_giant`, () => card("giant")],
   [`${L}.arrange.arrange_dwarf`, () => card("dwarf")],
   [`${L}.q3.q3_gravity`, () => q3("gravity")],
-  [`${L}.q3.q3_fusion`, () => q3("fusion")],
   [`${L}.q3.q3_sunlight`, () => q3("sunlight")],
-  [`${L}.q3.q3_spin`, () => q3("spin")],
+  [`${L}.q3.q3_wind`, () => q3("wind")],
+  [`${L}.q3.q3_magnet`, () => q3("magnet")],
   [`${L}.q4.q4_cloud`, () => q4("cloud")],
   [`${L}.q4.q4_blue`, () => q4("blue")],
-  [`${L}.q4.q4_supergiant`, () => q4("supergiant")],
+  [`${L}.q4.q4_new`, () => q4("new")],
   [`${L}.q4.q4_supernova`, () => q4("supernova")],
   [`${L}.q5`, () => q5Scene(Q43.W, Q43.H, "question")],
   [`${L}.q5.q5_big`, () => q5Scene(P45.W, P45.H, "big")],
@@ -196,4 +318,7 @@ await run([
   [`${L}.q5.q5_together`, () => q5Scene(P45.W, P45.H, "together")],
   [`${L}.q5.q5_never`, () => q5Scene(P45.W, P45.H, "never")],
   [`${L}.open_response.open`, openQ],
+  [`${L}.vocab.fuel`, fuelCard],
+  ["sao-co-nhieu-mau.w2.w2_dark", () => thinkChoice("out")],
+  ["sao-co-nhieu-mau.w2.w2_same", () => thinkChoice("same")],
 ], "sk103-1");

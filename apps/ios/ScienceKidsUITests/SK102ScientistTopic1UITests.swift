@@ -360,6 +360,80 @@ enum PackPlay {
         app.terminate()
     }
 
+    /// One paragraph of Đọc measured with the VI subtitle on (`readFit`).
+    struct ReadFit {
+        let paragraph: Int
+        /// Bottom row top − VI subtitle bottom (pt); ≥ 0: the subtitle ends above the bottom row.
+        let gap: CGFloat
+        /// No scroll: the card starts on screen, the subtitle and the card end above the bottom row.
+        let fits: Bool
+        /// The `SK102 fit` line (also printed and attached).
+        let line: String
+    }
+
+    /// SK-130 (SK-129 ceiling, EN + VI ≤ 363 pt of text on iPhone 16): Đọc of `lesson` with the
+    /// VI subtitle on, each paragraph of `paragraphs` (every one when nil) measured once the
+    /// picture has refitted, as `SK102ScientistTopic1UITests.testLesson4Paragraph5WithVIFits`
+    /// does for one paragraph. Prints and attaches one `SK102 fit` line per paragraph (with its
+    /// EN and VI character counts); a screenshot only when the gap is under 12 pt. Records no
+    /// failure for a paragraph that does not fit: the caller asserts on `fits`.
+    static func readFit(_ lesson: Pack.Lesson, name: String, paragraphs wanted: Set<Int>? = nil, test: XCTestCase,
+                        shotPrefix: String, file: StaticString = #filePath, line: UInt = #line) -> [ReadFit] {
+        func element(_ app: XCUIApplication, _ identifier: String) -> XCUIElement { A2Lesson.element(app, identifier) }
+        let app = launch(openLesson: lesson.id)
+        defer { app.terminate() }
+        warmup(lesson, in: app, file: file, line: line)
+        guard element(app, "lesson.read.paragraph.1").waitForExistence(timeout: 10) else {
+            XCTFail("\(name): Đọc did not open; \(A2Lesson.screenNow(app))", file: file, line: line)
+            return []
+        }
+        A2Lesson.toggle(app, "lesson.scientist.vi", file: file, line: line)
+        guard element(app, "lesson.read.vi").waitForExistence(timeout: 3) else {
+            XCTFail("\(name): VI subtitle not on", file: file, line: line)
+            return []
+        }
+        let texts = lesson.paragraphTexts
+        var fits: [ReadFit] = []
+        let last = min(wanted?.max() ?? lesson.paragraphCount, lesson.paragraphCount)
+        for number in 1...max(last, 1) {
+            // The arrow turns the page; a Dừng lại nghĩ page between two paragraphs is passed.
+            let card = element(app, "lesson.read.paragraph.\(number)")
+            var turns = 0
+            while !card.exists, turns < 3 {
+                A2Lesson.tap(app, "lesson.read.next", file: file, line: line)
+                turns += 1
+                _ = card.waitForExistence(timeout: 2)
+            }
+            guard card.exists else {
+                XCTFail("\(name): paragraph \(number) did not open; \(A2Lesson.screenNow(app))", file: file, line: line)
+                break
+            }
+            if let wanted, !wanted.contains(number) { continue }
+            usleep(800_000) // the picture refits (150 → 104) once the page is measured
+            let vi = element(app, "lesson.read.vi")
+            let next = app.buttons["lesson.read.next"].firstMatch
+            guard vi.exists, next.exists else {
+                XCTFail("\(name): paragraph \(number) has no VI subtitle or arrow", file: file, line: line)
+                continue
+            }
+            let window = app.windows.firstMatch.frame
+            let gap = next.frame.minY - vi.frame.maxY
+            let fit = card.frame.minY >= window.minY && gap >= 0 && card.frame.maxY <= next.frame.minY + 0.5
+            let chars = texts.indices.contains(number - 1) ? "EN \(texts[number - 1].en.count) / VI \(texts[number - 1].vi.count) chars" : "no text"
+            let text = "SK102 fit (window \(Int(window.width))×\(Int(window.height)) pt) \(name) paragraph \(number) (\(chars)) + VI: "
+                + "card \(Int(card.frame.minY))–\(Int(card.frame.maxY)), subtitle bottom \(Int(vi.frame.maxY)), "
+                + "bottom row top \(Int(next.frame.minY)), gap \(String(format: "%.1f", gap)) pt\(fit ? "" : ", DOES NOT FIT")"
+            print(text)
+            let attachment = XCTAttachment(string: text)
+            attachment.name = "\(shotPrefix)-p\(number)-fit"
+            attachment.lifetime = .keepAlways
+            test.add(attachment)
+            if gap < 12 || !fit { shot(test, "\(shotPrefix)-p\(number)-vi") }
+            fits.append(ReadFit(paragraph: number, gap: gap, fits: fit, line: text))
+        }
+        return fits
+    }
+
     static func shot(_ test: XCTestCase, _ name: String) {
         let image = XCUIScreen.main.screenshot()
         let attachment = XCTAttachment(screenshot: image)
@@ -420,6 +494,13 @@ extension Pack.Lesson {
         learn.first { $0["type"] as? String == "read_passage" } ?? [:]
     }
     var paragraphCount: Int { (readBlock["paragraphs"] as? [Any])?.count ?? 0 }
+    /// SK-130: the EN and VI text of each paragraph of Đọc, in order.
+    var paragraphTexts: [(en: String, vi: String)] {
+        (readBlock["paragraphs"] as? [[String: Any]] ?? []).map { paragraph in
+            let text = paragraph["text"] as? [String: Any]
+            return (text?["en"] as? String ?? "", text?["vi"] as? String ?? "")
+        }
+    }
     var thinkKeys: [String] {
         ((readBlock["stop_and_think"] as? [String: Any])?["options"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
     }

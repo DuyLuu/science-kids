@@ -15,6 +15,7 @@ thinking_tool: causal_chain
 en: How did the universe begin?
 vi: Vũ trụ bắt đầu thế nào?
 > Khớp từng chữ bảng "Danh sách bài" của `_topic.md` và `syllabus.json` (bài 8).
+> SK-130 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-103, ngày 03/12/2026 (người soạn bài 5–8). Mọi dòng `id:` để trống; dev chạy `ids`.
 
 ## Mục tiêu
@@ -25,14 +26,15 @@ vi: Em giải thích được vũ trụ bắt đầu và lớn lên thế nào, 
 > G1–G5: tên bài nói về vũ trụ, không người (không nhắc tên nhà khoa học tìm ra định luật Hubble, G2), không nước. Câu trả lời của bài là mô hình khoa học dựa trên bằng chứng; câu q5 hỏi cách ta biết.
 
 ## Ý chính
-1.en: Almost all galaxies are moving away, so the universe is expanding.
-1.vi: Gần như mọi thiên hà đều đang rời xa ta, nên vũ trụ đang nở ra.
-2.en: Long ago, everything in the universe was packed close together, very hot.
-2.vi: Từ rất lâu, mọi thứ trong vũ trụ ở sát gần nhau và rất nóng.
-3.en: As the universe expanded and cooled, gravity built stars and galaxies.
-3.vi: Khi vũ trụ nở ra và nguội đi, trọng lực tạo nên các ngôi sao và thiên hà.
-> Từ cụ thể tới trừu tượng: điều đo được hôm nay (thiên hà rời xa) → suy ngược về quá khứ (mọi thứ sát nhau, nóng) → từ đó tới sao, thiên hà, hành tinh. Câu EN mười một, mười hai, mười một từ.
-> Ghép ý chính với câu đầu đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một ("Almost all galaxies are moving away from us.": almost, all, galaxies, moving, away); ý hai ↔ đoạn ba ("Long ago, everything in the universe was packed close together.": long, ago, everything, universe, packed, close, together); ý ba ↔ đoạn bốn ("As the universe expanded, it cooled.": universe, expanded, cooled). Đoạn hai (quả bóng bay) và năm (Mặt Trời, Trái Đất) không ghép ý chính.
+1.en: Galaxies are moving apart, so the universe is expanding.
+1.vi: Các thiên hà đang rời xa nhau, nên vũ trụ đang nở ra.
+2.en: Long ago, everything was packed close together and very hot.
+2.vi: Từ rất lâu, mọi thứ ở sát gần nhau và rất nóng.
+3.en: As the universe cooled, gravity built stars and galaxies.
+3.vi: Khi vũ trụ nguội đi, trọng lực tạo nên các ngôi sao và thiên hà.
+> K1–K16 (SK-130, 07/12): bậc dựng lại (năm tiêu chí nặng trượt: K1, K3, K4, K5, K14); trước trượt 10/16 → sau 0/16; K14 = 3 (expand, dense, Big Bang; "evidence" là từ cách làm khoa học đã gặp ở các bài trước, không tính); bỏ "hiđrô", "hê-li", mọi mốc "tỉ năm", "hàng trăm triệu năm" (K16) và câu mẫu "fusion" (bài 1 đã bỏ "fusion"); thêm so sánh xe buýt đông, bát canh nóng.
+> Từ cụ thể tới trừu tượng: điều đo được hôm nay (thiên hà rời xa) → suy ngược về quá khứ (mọi thứ sát nhau, nóng) → từ đó tới sao, thiên hà, hành tinh. Câu EN chín, mười, chín từ.
+> Ghép ý chính với câu đầu đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một ("Are galaxies standing still, or moving?": galaxies, moving); ý hai ↔ đoạn ba ("So rewind time: everything packs closer together.": everything, pack, together); ý ba ↔ đoạn bốn ("Like hot soup, the young universe cooled as it grew.": universe, cooled). Đoạn hai (quả bóng bay) và năm (sao già nổ, hành tinh mới) không ghép ý chính. [Chỗ hẹp: ý ba chỉ chung đúng hai từ với câu đầu đoạn bốn; nếu `validate --key-points` báo thiếu thì thêm "stars" hoặc "gravity" vào câu đầu đoạn bốn.]
 
 ## Khởi động
 
@@ -115,8 +117,8 @@ explanation_correct.en: Faraway galaxies look as they were when their light left
 explanation_correct.vi: Những thiên hà rất xa trông như lúc ánh sáng rời chúng, từ rất lâu.
 explanation_wrong.en: It is false. Their light is very old, so we see their past.
 explanation_wrong.vi: Câu này sai. Ánh sáng của chúng rất cũ, nên ta thấy quá khứ của chúng.
-feedback_true.en: Their light took millions of years to arrive. We see their past.
-feedback_true.vi: Ánh sáng của chúng đi hàng triệu năm mới tới. Ta thấy quá khứ của chúng.
+feedback_true.en: Their light took a very long time to arrive. We see their past.
+feedback_true.vi: Ánh sáng của chúng đi rất lâu mới tới. Ta thấy quá khứ của chúng.
 > Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn).
 
 ### w3
@@ -143,8 +145,10 @@ feedback_false.vi: Trọng lực kéo mọi vật có khối lượng, kể cả
 
 ## Đọc
 
-> Năm đoạn, một trăm chín mươi bảy từ EN (đếm tay 03/12: ba mươi bảy, ba mươi chín, bốn mươi bốn, ba mươi bảy, bốn mươi), mỗi câu tối đa mười ba từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 215 · 205 · 270 · 210 · 225, dài nhất đoạn ba khoảng hai trăm bảy mươi. VI khoảng 205 · 220 · 245 · 225 · 215, dài nhất đoạn ba khoảng hai trăm bốn mươi lăm. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: hôm nay gần như mọi thiên hà rời xa ta, ánh sáng của chúng là bằng chứng → quả bóng bay: không gian giãn ra khắp nơi, không có tâm → tua ngược: xưa kia mọi thứ sát nhau, rất nóng, rất đặc; Vụ Nổ Lớn không phải vụ nổ trong khoảng trống → nguội đi, khí hiđrô, hê-li, trọng lực tạo sao và thiên hà đầu tiên → sao già nổ, tạo sao, hành tinh mới, Mặt Trời, Trái Đất; vũ trụ vẫn đang nở ra.
+> Câu hỏi trục: How did the universe become so big? · Vũ trụ đã lớn lên như thế nào?
+> SK-130: năm đoạn, một trăm bảy mươi bảy từ EN (đếm tay: ba mươi tám, ba mươi bảy, bốn mươi hai, ba mươi ba, hai mươi bảy), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 207 · 205 · 227 · 185 · 165, dài nhất đoạn ba khoảng hai trăm hai mươi bảy. VI khoảng 205 · 215 · 217 · 195 · 175, dài nhất đoạn ba khoảng hai trăm mười bảy. Đều dưới mức chắc chắn 241 (EN) hoặc 254 (VI). Máy đếm lại.
+> Mạch: hôm nay gần như mọi thiên hà rời xa ta, ánh sáng đỏ hơn là bằng chứng → quả bóng bay: không gian giãn ra khắp nơi, không có tâm → tua ngược: mọi thứ sát nhau, đặc, rất nóng (xe buýt đông); Vụ Nổ Lớn không phải vụ nổ trong khoảng trống → nguội đi (bát canh nóng), trọng lực tạo sao và thiên hà đầu tiên → sao già nổ, rải khí, sao và hành tinh mới; vũ trụ vẫn đang nở ra (đoạn một và năm trả lời câu hỏi trục). Nối đoạn: "So", "Like…", "Then". Câu hỏi dẫn ở đoạn một.
+> K15 đoạn ba: câu một ("rewind") là bước suy ngược, tính là câu đỡ; câu hai (đặc, xe buýt) là câu đỡ định nghĩa; ba câu sự kiện mới: vũ trụ non trẻ đặc và nóng, tên Vụ Nổ Lớn, không phải vụ nổ. [Chỗ hơi chủ quan: người duyệt xem có tính câu một là sự kiện thứ tư không.]
 > Dừng lại nghĩ sau đoạn ba: vũ trụ sơ khai rất nóng, khi nở ra thì sao; đoạn bốn trả lời. Không chấm (D6).
 > Từ in đậm: evidence, expanding (đoạn một), dense, Big Bang (đoạn ba).
 > Hình: hai ảnh thật (thiên hà rất trẻ của Webb; đĩa bụi tạo hành tinh quanh sao trẻ) và ba sơ đồ giấy cắt (thiên hà rời xa nhau; quả bóng bay; vũ trụ sơ khai nóng sáng khắp nơi, không có tâm).
@@ -158,15 +162,16 @@ stop.question.en: The early universe was extremely hot. What happened as it expa
 stop.question.vi: Vũ trụ thuở sơ khai cực kỳ nóng. Khi nở ra, nó đã thế nào?
 
 #### paragraph read_p1
-text.en: Almost all galaxies are moving away from us. The **evidence** is in their light, which arrives stretched and redder. The farther away a galaxy is, the faster it moves away. So the whole universe must be **expanding**{expand}.
-text.vi: Gần như mọi thiên hà đều đang rời xa ta. Bằng chứng nằm trong ánh sáng của chúng: ánh sáng tới nơi bị kéo giãn và đỏ hơn. Thiên hà càng ở xa thì rời đi càng nhanh. Vậy cả vũ trụ hẳn đang nở ra.
+text.en: Are galaxies standing still, or moving? Almost all are moving away from us. The farther away a galaxy is, the faster it goes. Their light is the **evidence**: it looks redder. So the whole universe is **expanding**{expand}.
+text.vi: Các thiên hà đứng yên hay đang chuyển động? Gần như tất cả đều đang rời xa ta. Thiên hà càng ở xa thì đi càng nhanh. Ánh sáng của chúng là bằng chứng: nó trông đỏ hơn. Vậy cả vũ trụ đang nở ra.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền vũ trụ chàm sẫm: một thiên hà xoắn ốc nhỏ ở giữa khung; quanh nó sáu thiên hà nhỏ (xoắn ốc, bầu dục) rải ra các phía, mỗi thiên hà có hai bản mờ hơn nằm phía gần giữa (chuyển động ra ngoài vẽ bằng bản trước mờ hơn); thiên hà càng xa giữa thì các bản cách nhau càng rộng. Thiên hà ở xa nhất ánh màu đỏ cam hơn. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): expanding universe galaxies moving apart illustration
 image.alt.en: Galaxies drifting outward, the farthest moving fastest
 image.alt.vi: Các thiên hà trôi ra xa, thiên hà xa nhất đi nhanh nhất
 > [CẦN KIỂM] (1) Ánh sáng từ thiên hà xa bị dịch về phía đỏ; thiên hà càng xa rời đi càng nhanh (định luật Hubble–Lemaître). (2) Vài thiên hà rất gần, như Tiên Nữ, đang tiến về phía ta (bài 5), nên chữ nói "almost all". (3) "Stretched and redder" là cách nói cho trẻ về dịch chuyển đỏ do vũ trụ giãn nở. Nguồn (chưa mở): NASA Science, "What is the Big Bang?", https://spaceplace.nasa.gov/big-bang/ ; NASA, "Hubble's Law" (Imagine the Universe). Màu đỏ ở đây là ánh sáng bị kéo giãn, khác ý "sao đỏ nguội hơn" của bài 2: chữ không nối hai ý này; người duyệt xem có cần một câu phân biệt.
+> [CẦN KIỂM] (SK-130) Đoạn một bỏ "stretched" và "faster it moves away", chỉ còn "it looks redder" (ánh sáng thiên hà xa dịch về phía đỏ); "Are galaxies standing still, or moving?" là câu hỏi mở đoạn, không thêm sự kiện. Bỏ chữ "must" ("hẳn") để câu kết gọn.
 
 #### paragraph read_p2
-text.en: Think of dots drawn on a balloon. Blow it up, and every dot moves away from every other dot. No dot is the centre. Space stretches in the same way, everywhere at once. The galaxies are like the dots.
+text.en: Think of dots drawn on a balloon. Blow it up. Every dot moves away from every other dot. No dot is the centre. Space stretches the same way, everywhere at once. The galaxies are like the dots.
 text.vi: Em hãy nghĩ tới những chấm vẽ trên một quả bóng bay. Thổi bóng to lên, chấm nào cũng rời xa mọi chấm khác. Không chấm nào là chính giữa. Không gian cũng giãn ra như vậy, ở mọi nơi cùng một lúc. Các thiên hà giống như những chấm ấy.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền kem nhạt: hai quả bóng bay xanh lam cạnh nhau, cùng sáu chấm vàng ở cùng chỗ trên mặt bóng; quả trái nhỏ và mờ hơn (lúc trước), quả phải to hơn, các chấm cách nhau xa hơn. Không dây buộc rủ dài, không người, không tay, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): balloon expanding universe dots
 image.alt.en: A small balloon and a bigger one, dots spread apart
@@ -174,12 +179,13 @@ image.alt.vi: Quả bóng nhỏ và quả bóng to hơn, các chấm xa nhau hơ
 > Giới hạn của mô hình (người duyệt xem): thiên hà không phình to như chấm vẽ; mặt bóng là hai chiều. Chữ chỉ dùng ý "mọi chấm rời xa nhau, không chấm nào là tâm". Không có thí nghiệm bóng bay (chủ đề đã có ba thí nghiệm; bóng bay nổ có thể làm trẻ giật mình): bé chỉ nghĩ qua hình.
 
 #### paragraph read_p3
-text.en: Long ago, everything in the universe was packed close together. Rewind time, and everything squeezes closer. The young universe was extremely hot and **dense**. Its beginning, almost fourteen billion years ago, is called the **Big Bang**{big_bang}. It was not a bang in empty space.
-text.vi: Từ rất lâu, mọi thứ trong vũ trụ ở sát gần nhau. Tua ngược thời gian, mọi thứ ép lại gần nhau hơn. Vũ trụ thuở sơ khai cực kỳ nóng và đặc. Khởi đầu ấy, cách nay gần mười bốn tỉ năm, gọi là Vụ Nổ Lớn. Đó không phải một vụ nổ giữa khoảng không trống rỗng.
+text.en: So rewind time: everything packs closer together. Lots of stuff in little room is **dense**, like a crowded bus. The young universe was dense and extremely hot. We call that beginning the **Big Bang**{big_bang}. It was not a bang in empty space.
+text.vi: Vậy tua ngược thời gian: mọi thứ ép lại gần nhau. Nhiều thứ trong chỗ nhỏ là đặc, như xe buýt đông nghẹt. Vũ trụ non trẻ đặc và cực kỳ nóng. Ta gọi khởi đầu ấy là Vụ Nổ Lớn. Đó không phải vụ nổ giữa khoảng không trống.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), mẫu `glowField` (dùng chung cho `arrange_hot` và ba `think`): kín cả khung là một lớp sáng trắng vàng đều khắp, dày đặc hạt li ti, không có tâm, không có tia toả ra từ một điểm, không viền. Không mũi tên, không chữ, không số. **Không** vẽ hình vụ nổ; hình nổ chỉ có ở `arrange_explode` (siêu tân tinh: lõi chói, tia, vỏ khí) và `q2_exploding` (mảnh bóng bay văng ra), hai kiểu khác hẳn nhau và khác lớp sáng này. Từ khoá tìm ảnh (EN): hot early universe glow
 image.alt.en: A hot, bright glow filling everywhere, with no centre
 image.alt.vi: Một vùng sáng nóng phủ khắp nơi, không có tâm
-> [CẦN KIỂM] (1) Vũ trụ khoảng mười ba phẩy tám tỉ năm tuổi. (2) Vụ Nổ Lớn là sự giãn nở của chính không gian, xảy ra ở mọi nơi, không phải vụ nổ ở một điểm trong khoảng trống có sẵn. (3) "Packed close together" nói về vũ trụ nhìn thấy được; chữ cho trẻ không nói "một điểm nhỏ". Nguồn (chưa mở): NASA Space Place, "What is the Big Bang?"; NASA Science, "Universe: Overview", https://science.nasa.gov/universe/overview/ . Câu cuối đoạn là nơi bác ý sai `big_bang_explosion` (câu q6). Giọng đọc: nghe thử "Vụ Nổ Lớn", "gần mười bốn tỉ năm".
+> [CẦN KIỂM] (1) Vũ trụ khoảng mười ba phẩy tám tỉ năm tuổi. (2) Vụ Nổ Lớn là sự giãn nở của chính không gian, xảy ra ở mọi nơi, không phải vụ nổ ở một điểm trong khoảng trống có sẵn. (3) "Packed close together" nói về vũ trụ nhìn thấy được; chữ cho trẻ không nói "một điểm nhỏ". Nguồn (chưa mở): NASA Space Place, "What is the Big Bang?"; NASA Science, "Universe: Overview", https://science.nasa.gov/universe/overview/ . Câu cuối đoạn là nơi bác ý sai `big_bang_explosion` (câu q6). Giọng đọc: nghe thử "Vụ Nổ Lớn". SK-130: đoạn ba không còn "gần mười bốn tỉ năm" (K16; ý (1) chỉ còn ở ghi chú nguồn).
+> [CẦN KIỂM] (SK-130, so sánh mới) (1) "Nhiều thứ trong chỗ nhỏ là đặc, như xe buýt đông nghẹt": định nghĩa "đặc" bằng mật độ, quen thuộc với trẻ; (2) câu "everything packs closer together" nói về vũ trụ quan sát được (khớp ý (3) bên trên), chữ không nói "một điểm".
 
 #### think read_think_cooled
 label.en: It cooled down
@@ -204,22 +210,24 @@ image.alt.vi: Vùng sáng nóng y như trước
 > Ba hình là kết quả, không chấm; đoạn bốn trả lời. Câu hỏi hai câu, sáu và năm từ; lựa chọn dài nhất năm từ.
 
 #### paragraph read_p4
-text.en: As the universe expanded, it cooled. The simplest gases, hydrogen and helium, formed. Gravity pulled the gas into huge clumps. The first stars lit up, and the first galaxies grew. This took hundreds of millions of years.
-text.vi: Khi vũ trụ nở ra, nó nguội dần. Các chất khí đơn giản nhất, hiđrô và hê-li, hình thành. Trọng lực kéo khí lại thành những cục khổng lồ. Những ngôi sao đầu tiên sáng lên, và những thiên hà đầu tiên lớn dần. Việc này mất hàng trăm triệu năm.
+text.en: Like hot soup, the young universe cooled as it grew. Then gravity pulled gas into huge clumps. The first stars lit up, and the first galaxies grew. This took a very long time.
+text.vi: Như bát canh nóng, vũ trụ non trẻ nguội dần khi lớn lên. Rồi trọng lực kéo khí thành những cục khổng lồ. Những ngôi sao đầu tiên sáng lên, rồi những thiên hà đầu tiên lớn dần. Việc này mất rất lâu.
 image.brief: [ảnh] Một vùng trường sâu JADES của kính Webb, bản "clean" không chữ, không vòng đánh dấu (ESA/Webb weic2317c, CC BY 4.0; trang gốc và Commons đều ghi CC BY 4.0): nền đen lấm tấm những thiên hà nhỏ xíu, nhiều chấm đỏ cam rất mờ. **Khác** trường sâu đầu tiên của Webb (bài 5) và trường siêu sâu Hubble (bài 6). Từ khoá tìm ảnh (EN): JADES Webb deep field clean
 image.alt.en: Faint, young galaxies from the early universe
 image.alt.vi: Những thiên hà trẻ, mờ từ vũ trụ thuở sơ khai
-fact.en: The hydrogen in the water you drink was made soon after the Big Bang!
-fact.vi: Khí hiđrô trong nước em uống đã sinh ra ngay sau Vụ Nổ Lớn!
+fact.en: Part of the water you drink is as old as the universe!
+fact.vi: Một phần nước em uống già bằng cả vũ trụ!
 > [CẦN KIỂM] (1) Hạt nhân hiđrô, hê-li hình thành trong vài phút đầu; nguyên tử trung hoà khoảng ba trăm tám mươi nghìn năm sau. (2) Những ngôi sao đầu tiên sáng lên khoảng một trăm tới hai trăm triệu năm sau Vụ Nổ Lớn. (3) Hầu hết hiđrô trong vũ trụ (cả trong nước) có từ thời đó. Nguồn (chưa mở): NASA Science, "Universe: Overview"; NASA, "Webb: Early Universe", https://science.nasa.gov/mission/webb/early-universe/ . "Formed" gộp hai mốc (1) cho trẻ. `fact` không trùng `fact` thẻ thưởng.
+> [CẦN KIỂM] (SK-130, thay đổi) (1) Đoạn bốn không còn "hydrogen and helium" và "hundreds of millions of years" (K14, K16): chỉ còn "This took a very long time". (2) So sánh mới "Like hot soup, the young universe cooled as it grew": canh nóng nguội dần khi để lâu; so sánh chỉ nói "nguội đi dần". (3) `fact` đổi thành "Part of the water you drink is as old as the universe!": phần hiđrô trong phân tử nước có từ ngay sau Vụ Nổ Lớn, phần ôxi thì do sao tạo ra; câu "một phần nước" nói đúng phần hiđrô, người duyệt xem có chấp nhận cách nói đơn giản hoá này không (nếu không, dùng phương án "The hydrogen in water is as old as the universe!" nhưng cần thêm từ "hydrogen", sẽ tăng K14).
 
 #### paragraph read_p5
-text.en: Later, old stars exploded and spread new materials through space. From them came new stars, planets and, one day, living things. Our Sun and Earth formed about four and a half billion years ago. The universe is still expanding today.
-text.vi: Về sau, những ngôi sao già nổ tung và rải chất mới khắp vũ trụ. Từ đó có những ngôi sao, hành tinh mới, và rồi có cả sinh vật. Mặt Trời và Trái Đất hình thành cách nay khoảng bốn tỉ rưỡi năm. Ngày nay vũ trụ vẫn đang nở ra.
+text.en: Then those first stars grew old and exploded. Their gas spread out. From it came new stars, and planets like Earth. The universe is still expanding today.
+text.vi: Rồi những ngôi sao đầu tiên ấy già đi và nổ tung. Khí của chúng toả ra khắp nơi. Từ đó có những ngôi sao mới, và hành tinh như Trái Đất. Ngày nay vũ trụ vẫn đang nở ra.
 image.brief: [ảnh] Đĩa bụi tạo hành tinh quanh ngôi sao trẻ HL Tauri chụp bằng ALMA (ALMA (ESO/NAOJ/NRAO), CC BY 4.0; eso1436a): những vòng sáng cam đồng tâm xen các khe tối trên nền đen; bản không chữ, cắt 1,2:1. Từ khoá tìm ảnh (EN): HL Tauri ALMA protoplanetary disc
 image.alt.en: Rings of dust around a young star, making planets
 image.alt.vi: Những vòng bụi quanh một ngôi sao trẻ, nơi hành tinh đang hình thành
 > [CẦN KIỂM] (1) Nguyên tố nặng hơn hê-li được tạo trong sao và vụ nổ siêu tân tinh, rồi góp vào thế hệ sao, hành tinh sau (bài 1 đoạn năm). (2) Hệ Mặt Trời hình thành khoảng bốn phẩy sáu tỉ năm trước. (3) Các khe trong đĩa HL Tauri có thể do hành tinh đang hình thành. Nguồn (chưa mở): NASA Science, "Solar System: Overview"; ESO, "ALMA image of HL Tauri" (eso1436). Nối bài 1, bài 7 và Scientist #1.
+> [CẦN KIỂM] (SK-130) Đoạn năm bỏ "Our Sun and Earth formed about four and a half billion years ago" và "living things" (K16, K15); câu "Their gas spread out. From it came new stars, and planets like Earth" giữ ý nguyên tố từ sao già góp vào thế hệ sao và hành tinh sau (ý (1)).
 
 ### new_words
 id: f669d8f8-9673-49cb-9f4c-1360092f5861
@@ -339,14 +347,14 @@ image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Galaxies drifting outward, the farthest moving fastest
 image.alt.vi: Các thiên hà trôi ra xa, thiên hà xa nhất đi nhanh nhất
 answer: true
-hint.en: Think about the stretched, redder light from faraway galaxies.
-hint.vi: Em nghĩ tới ánh sáng bị kéo giãn, đỏ hơn từ những thiên hà xa.
+hint.en: Think about what the redder light from faraway galaxies shows.
+hint.vi: Em nghĩ xem ánh sáng đỏ hơn từ những thiên hà xa cho ta biết điều gì.
 explanation_correct.en: Yes. Almost every galaxy is moving away, because the universe is expanding.
 explanation_correct.vi: Đúng rồi. Gần như mọi thiên hà đều đang rời xa, vì vũ trụ đang nở ra.
-explanation_wrong.en: It is true. Their stretched, redder light shows they are moving away.
-explanation_wrong.vi: Câu này đúng. Ánh sáng bị kéo giãn, đỏ hơn cho thấy chúng đang rời xa.
-feedback_false.en: Their light is stretched and redder. That shows they are moving away.
-feedback_false.vi: Ánh sáng của chúng bị kéo giãn và đỏ hơn. Điều đó cho thấy chúng đang rời xa.
+explanation_wrong.en: It is true. Their redder light shows they are moving away.
+explanation_wrong.vi: Câu này đúng. Ánh sáng đỏ hơn của chúng cho thấy chúng đang rời xa.
+feedback_false.en: Their light looks redder. That shows they are moving away.
+feedback_false.vi: Ánh sáng của chúng trông đỏ hơn. Điều đó cho thấy chúng đang rời xa.
 
 ### q2
 id: 9c67184c-f791-49be-bdb8-623e42180f73
@@ -417,10 +425,10 @@ image.alt.en: An even brighter, whiter glow
 image.alt.vi: Vùng sáng còn trắng và chói hơn
 hint.en: Rewind time. What happens as everything squeezes closer?
 hint.vi: Em tua ngược thời gian. Khi mọi thứ ép lại gần nhau thì thế nào?
-explanation_correct.en: Yes. The young universe was extremely hot and dense.
-explanation_correct.vi: Đúng rồi. Vũ trụ thuở sơ khai cực kỳ nóng và đặc.
-explanation_wrong.en: Only one is right: the young universe was extremely hot and dense.
-explanation_wrong.vi: Chỉ một điều đúng: vũ trụ thuở sơ khai cực kỳ nóng và đặc.
+explanation_correct.en: Yes. Everything was packed close together, so the young universe was hot and dense.
+explanation_correct.vi: Đúng rồi. Mọi thứ ở sát nhau, nên vũ trụ non trẻ nóng và đặc.
+explanation_wrong.en: Only one is right. Everything was packed together, so it was hot and dense.
+explanation_wrong.vi: Chỉ một điều đúng. Mọi thứ ở sát nhau, nên vũ trụ nóng và đặc.
 > DOK 2: xếp lại thứ tự thời gian của cả chủ đề (thiên hà, hành tinh có sau). `multi_choice` bốn lựa chọn, **một** đáp án đúng (`_topic.md`; như bài 4). Bốn lựa chọn giấy cắt (`q3_planets` là bản 4:5 vẽ riêng theo sơ đồ bài 7). Hình câu hỏi app ẩn.
 
 #### option q3_hot
@@ -545,8 +553,8 @@ image.alt.vi: Dải sáng rất dài từ một thiên hà xa tới Trái Đất
 
 #### option q5_watched
 correct: false
-feedback.en: No one was there. Earth formed billions of years later.
-feedback.vi: Không ai có mặt lúc đó. Trái Đất hình thành hàng tỉ năm sau.
+feedback.en: No one was there. Earth formed much later.
+feedback.vi: Không ai có mặt lúc đó. Trái Đất hình thành muộn hơn nhiều.
 label.en: Someone watched it happen
 label.vi: Có người đã chứng kiến
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), cùng khung tròn: một dãy đồi trống dưới trời đêm chàm, trên đỉnh đồi một chiếc ghế gấp bỏ không. Không người, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): empty folding chair on hill at night
@@ -623,21 +631,21 @@ hints.1.en: Think about what makes a star shine.
 hints.1.vi: Em nghĩ xem điều gì làm ngôi sao toả sáng.
 hints.2.en: Think about what galaxies have been doing since the Big Bang.
 hints.2.vi: Em nghĩ xem các thiên hà đã làm gì từ Vụ Nổ Lớn tới nay.
-sample.en: Stars are huge balls of hot gas that shine by fusion, like the Sun. The universe is so big because it has expanded for almost fourteen billion years.
-sample.vi: Các ngôi sao là những quả cầu khí nóng khổng lồ, toả sáng nhờ phản ứng tổng hợp hạt nhân, như Mặt Trời. Vũ trụ rộng lớn như vậy vì nó đã nở ra gần mười bốn tỉ năm.
-> Câu hỏi mười một từ; câu mẫu hai mươi tám từ (giới hạn bốn mươi). "Fusion" là từ core bài 1 (ôn từ cũ). Câu mẫu là đơn giản hoá: vũ trụ nhìn thấy được rộng hơn mười bốn tỉ năm ánh sáng vì không gian giãn ra trong lúc ánh sáng đi; chữ cho trẻ không nói số đo này. [CẦN KIỂM] người duyệt xem câu "so big because it has expanded".
+sample.en: Stars are huge balls of hot gas. They shine because they are very hot inside. The universe is so big because it has been stretching for a very long time.
+sample.vi: Các ngôi sao là những quả cầu khí nóng khổng lồ. Chúng toả sáng vì bên trong rất nóng. Vũ trụ rộng lớn như vậy vì nó đã giãn ra rất lâu rồi.
+> SK-130: câu hỏi mười một từ; câu mẫu ba mươi từ (giới hạn bốn mươi). Câu mẫu không còn "fusion" (bài 1 đã bỏ thuật ngữ này) và không còn "mười bốn tỉ năm" (K16); ba ý chấm cũng đổi cho khớp (không còn "hàng tỉ"). Câu mẫu là đơn giản hoá: vũ trụ nhìn thấy được rộng hơn mười bốn tỉ năm ánh sáng vì không gian giãn ra trong lúc ánh sáng đi; chữ cho trẻ không nói số đo này. [CẦN KIỂM] người duyệt xem câu "so big because it has been stretching for a very long time" và câu "They shine because they are very hot inside" (đơn giản hoá: sao sáng vì phản ứng ở lõi làm sao rất nóng).
 
 #### point open_stars
-text.en: Stars: hot gas, shining by fusion
-text.vi: Sao: khí nóng, sáng nhờ tổng hợp hạt nhân
+text.en: Stars: hot balls of gas
+text.vi: Sao: quả cầu khí nóng
 
 #### point open_galaxies
-text.en: Billions of galaxies
-text.vi: Hàng tỉ thiên hà
+text.en: Countless galaxies
+text.vi: Vô số thiên hà
 
 #### point open_expanding
-text.en: Expanding for billions of years
-text.vi: Nở ra suốt hàng tỉ năm
+text.en: Stretching for a very long time
+text.vi: Giãn ra rất lâu rồi
 
 ## Từ vựng
 
@@ -648,8 +656,8 @@ id: 71da8890-7b9e-4d17-bf3b-d1caed9efc68
 tier: core
 term.en: evidence
 term.vi: bằng chứng
-example.en: Stretched light is evidence that galaxies are moving away.
-example.vi: Ánh sáng bị kéo giãn là bằng chứng cho thấy các thiên hà đang rời xa.
+example.en: Redder light is evidence that galaxies are moving away.
+example.vi: Ánh sáng đỏ hơn là bằng chứng cho thấy các thiên hà đang rời xa.
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Galaxies drifting outward, the farthest moving fastest
 image.alt.vi: Các thiên hà trôi ra xa, thiên hà xa nhất đi nhanh nhất
@@ -735,6 +743,7 @@ image.alt.vi: Một bản đồ bầu dục lốm đốm xanh lam, xanh lá và 
 - **Block và format:** Khởi động `single_choice` (w1, ôn `cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di`), `true_false` ×2 (w2 ôn `cac-vi-sao-va-vu-tru/nam-anh-sang`, w3 ôn `cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn bốn, bốn từ in đậm có key: `**evidence**`, `**expanding**{expand}`, `**dense**`, `**Big Bang**{big_bang}`), `word_list` (bốn từ core). Chơi: `arrange_board` `row` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt). Không thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, một đúng), `single_choice` ×2. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý), trả lời lại Câu hỏi lớn. Thưởng: `oldest_light` (`rare`, bộ `universe`).
 - **Capstone:** `_topic.md` khối `### 08-vu-tru-bat-dau-the-nao` có `tier: 4`, `capstone: true`; các mạch nối ghi ở Mục tiêu.
 - **Tham chiếu:** `misconception: big_bang_explosion` (q6) → `_topic.md` (thêm 03/12, `id` trống). Ảnh mượn trỏ bài 1, 5, 6, 7 chủ đề này, Scientist #1 bài 2, Discoverer *Hệ Mặt Trời* bài 5, 7.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 37 · 39 · 44 · 37 · 40 = 197; câu Dừng lại nghĩ mười một (hai câu); câu hỏi mở 11; câu mẫu 28; ý dài nhất sáu. Câu EN dài nhất mười bốn từ.
-- **Giọng đọc:** VI không chữ số; nghe thử "Vụ Nổ Lớn", "gần mười bốn tỉ năm", "hiđrô", "hê-li", "bốn tỉ rưỡi năm", "hàng trăm triệu năm". EN nghe thử "Big Bang", "evidence", "dense", "helium", "hydrogen".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** galaxy, evidence, stretched, expanding, balloon, universe, dense, rewind, squeeze, hydrogen, helium, clumps, materials, fusion, constellation.
+- **SK-130 (07/12):** không thêm ảnh, không gỡ ảnh, không `id` bị bỏ, không `version` tăng (đáp án và lựa chọn mọi câu giữ nguyên; đổi gợi ý, giải thích, `feedback` w2, q1, q3, q5, đổi câu mẫu và ba ý chấm của câu hỏi mở, ví dụ từ `evidence`, `fact` đoạn bốn). Chơi và Thưởng không đổi.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 38 · 37 · 42 · 33 · 27 = 177; câu Dừng lại nghĩ mười một (hai câu); câu hỏi mở 11; câu mẫu 30; ý dài nhất mười. Câu EN dài nhất mười hai từ.
+- **Giọng đọc:** VI không chữ số; nghe thử "Vụ Nổ Lớn", "xe buýt đông nghẹt", "bát canh nóng". EN nghe thử "Big Bang", "evidence", "dense", "rewind".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** galaxy, evidence, expanding, balloon, universe, dense, rewind, clumps, constellation, stretching.

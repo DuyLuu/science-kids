@@ -766,14 +766,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "bao-ve-thien-nhien/khi-mot-loai-bien-mat": [1, 3, 4],
         "bao-ve-thien-nhien/loai-dang-gap-nguy-hiem": [1, 2, 4],
         "bao-ve-thien-nhien/luoi-thuc-an": [2, 3, 4],
-        "cac-vi-sao-va-vu-tru/chom-sao": [1, 3, 4],
-        "cac-vi-sao-va-vu-tru/dai-ngan-ha": [2, 3, 4],
-        "cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac": [1, 3, 5],
-        "cac-vi-sao-va-vu-tru/nam-anh-sang": [1, 3, 4],
-        "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau": [1, 3, 5],
-        "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di": [2, 3, 5],
-        "cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru": [2, 3, 5],
-        "cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao": [1, 3, 4],
+        // Scientist #2 `cac-vi-sao-va-vu-tru`: moved to the SK-130 block below (rewritten 07/12).
         "cay-song-the-nao/cay-moi-tu-canh-tu-cu": [2, 3, 4],
         "cay-song-the-nao/cay-thich-nghi-voi-noi-kho": [2, 3, 4],
         "cay-song-the-nao/hat-di-xa": [1, 2, 4],
@@ -849,6 +842,31 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "trai-dat-dang-nong-len/nang-luong-tu-gio": [1, 3, 5],
         "trai-dat-dang-nong-len/nang-luong-tu-dong-nuoc": [1, 2, 5],
         "trai-dat-dang-nong-len/rung-va-bien-giu-carbon": [1, 2, 4],
+        // SK-130 / SK-131 (ios-dev 07/12, pack `2e2a56aee253`): Scientist #2 and Discoverer #1
+        // rewritten to the K1–K16 rubric (SK-125 lô 1). `keyPointPictures` of reference-engine.mjs
+        // on every lesson of the pack gives 175 rows, all but the two below as before, and
+        // agrees with dev's table of `validate --key-points` (SK-130/SK-131 "dev pha B"). Each
+        // Scientist row read against the lead sentence of the paragraph it takes. Two rows move:
+        // `sao-sinh-ra-va-chet-di` [2, 3, 5] → [2, 3, 4] (key point 3 "fuel runs low" now takes
+        // paragraph 4, "A car stops when its fuel runs low"; the supernova paragraph is 5) and
+        // `dai-ngan-ha` [2, 3, 4] → [1, 3, 4] (key point 1 "misty band" takes paragraph 1).
+        // Weak but not wrong, two shared words (one word less and the key point falls back on its
+        // place): `sao-co-nhieu-mau` 1 {star, white}; `dai-ngan-ha` 1 {misty, band};
+        // `thien-ha-va-vu-tru` 1 {galaxy, shape}, 2 {gravity, pull}, 3 {countless, galaxy};
+        // `nam-anh-sang` 3 {look, star}; `hanh-tinh-quanh-sao-khac` 1 {planet, sun}, 2 {cross,
+        // front}, 3 {exoplanet, earth}; `vu-tru-bat-dau-the-nao` 1 {galaxy, moving}, 3 {universe,
+        // cooled}. Discoverer #1: `dat-va-nuoc-tren-trai-dat` and `cac-chau-luc-va-dai-duong` keep
+        // [1, 3, 2] (top of the table; key point 2 of the first takes Globe with 3 words, Land and
+        // Water 2; key point 3 of the second takes More continents with 2); lessons 3, 4, 5 keep
+        // 1, 2, 3 (each key point is its group's sentence, 4 to 7 words).
+        "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di": [2, 3, 4],
+        "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau": [1, 3, 5],
+        "cac-vi-sao-va-vu-tru/chom-sao": [1, 3, 4],
+        "cac-vi-sao-va-vu-tru/dai-ngan-ha": [1, 3, 4],
+        "cac-vi-sao-va-vu-tru/thien-ha-va-vu-tru": [2, 3, 5],
+        "cac-vi-sao-va-vu-tru/nam-anh-sang": [1, 3, 4],
+        "cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac": [1, 3, 5],
+        "cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao": [1, 3, 4],
     ]
 
     @Test func wordsAndStems() {

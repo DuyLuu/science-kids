@@ -15,6 +15,7 @@ thinking_tool: feedback_loop
 en: Planets around other stars
 vi: Hành tinh quanh những ngôi sao khác
 > Khớp từng chữ bảng "Danh sách bài" của `_topic.md` và `syllabus.json` (bài 7).
+> SK-130 (07/12): viết lại theo K1–K16, nháp AI, chưa người duyệt.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-103, ngày 03/12/2026 (người soạn bài 5–8). Mọi dòng `id:` để trống; dev chạy `ids`.
 
 ## Mục tiêu
@@ -25,14 +26,15 @@ vi: Em giải thích được các nhà khoa học tìm hành tinh quanh những
 > Không dạy: các cách tìm khác (ngôi sao lắc lư, chụp trực tiếp), vùng ở được như một thuật ngữ (chỉ nói "the right distance for liquid water"), người ngoài hành tinh.
 
 ## Ý chính
-1.en: Many other stars have planets too, called exoplanets.
-1.vi: Nhiều ngôi sao khác cũng có hành tinh, gọi là ngoại hành tinh.
-2.en: A planet passing in front of its star makes the star dim slightly.
-2.vi: Hành tinh đi qua phía trước ngôi sao làm ngôi sao mờ đi một chút.
-3.en: Most exoplanets are very unlike Earth, but a few might suit life.
-3.vi: Phần lớn ngoại hành tinh rất khác Trái Đất, nhưng vài hành tinh có thể hợp cho sự sống.
-> Từ cụ thể tới trừu tượng: có hành tinh quanh sao khác → cách thấy chúng (sao mờ đi) → các hành tinh ấy ra sao, có nơi nào hợp cho sự sống. Câu EN chín, mười ba, mười hai từ.
-> Ghép ý chính với câu đầu đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một ("Many other stars have planets too.": many, other, stars, have, planets, too); ý hai ↔ đoạn ba ("A planet passing in front of its star blocks a little light.": planet, passing, front, star); ý ba ↔ đoạn năm ("Most exoplanets are very unlike Earth.": most, exoplanets, very, unlike, earth). Đoạn hai (vì sao khó thấy) và bốn (lần mờ cho biết gì) không ghép ý chính.
+1.en: Many other stars have planets too, just like our Sun.
+1.vi: Nhiều ngôi sao khác cũng có hành tinh, giống như Mặt Trời của ta.
+2.en: A planet crossing in front of its star makes it dimmer.
+2.vi: Hành tinh đi ngang phía trước ngôi sao làm ngôi sao mờ đi.
+3.en: Many exoplanets are unlike Earth, but a few might suit life.
+3.vi: Nhiều ngoại hành tinh khác Trái Đất, nhưng vài hành tinh có thể hợp cho sự sống.
+> K1–K16 (SK-130, 07/12): bậc viết lại chữ (hai tiêu chí nặng trượt: K3, K5); trước trượt 8/16 → sau 1/16 (K11: lựa chọn `q4_daytime` ở q4 vẫn là bẫy tên-giống-đáp-án nhẹ); K14 = 3 (exoplanet, transit, gas giant; "dim" là từ thường); đoạn một và năm mở bằng câu hỏi, đoạn ba mở bằng cảnh quen (con bọ trước ngọn đèn); không còn "hàng nghìn" ở đoạn một; bỏ ý "nhiều hành tinh cùng một sao" và "nóng bỏng" khỏi đoạn đọc (K15).
+> Từ cụ thể tới trừu tượng: có hành tinh quanh sao khác → cách thấy chúng (sao mờ đi) → các hành tinh ấy ra sao, có nơi nào hợp cho sự sống. Câu EN mười, mười một, mười một từ.
+> Ghép ý chính với câu đầu đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một ("Our Sun has planets going round it.": sun, planet); ý hai ↔ đoạn ba ("Think of a bug crossing in front of a lamp.": crossing, front); ý ba ↔ đoạn năm ("Are all exoplanets like Earth?": exoplanets, earth). Đoạn hai (vì sao khó thấy) và bốn (lần mờ cho biết gì) không ghép ý chính. [Chỗ hẹp: mỗi ý chỉ chung đúng hai từ nội dung với câu đầu đoạn của nó; nếu `validate --key-points` báo thiếu, thêm một từ vào câu đầu đoạn, đừng đổi ý chính.]
 
 ## Khởi động
 
@@ -120,8 +122,9 @@ image.alt.vi: Một ngôi sao sáng và một ngôi sao mờ
 
 ## Đọc
 
-> Năm đoạn, một trăm tám mươi bảy từ EN (đếm tay 03/12: ba mươi tư, ba mươi bảy, ba mươi lăm, ba mươi lăm, bốn mươi sáu), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 195 · 200 · 195 · 205 · 258, dài nhất đoạn năm khoảng hai trăm năm mươi tám. VI khoảng 260 · 215 · 215 · 235 · 240, dài nhất đoạn một khoảng hai trăm sáu mươi. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: nhiều sao có hành tinh → vì sao khó thấy (đom đóm cạnh đèn hải đăng) → hành tinh đi qua trước sao làm sao mờ đi, lặp lại mỗi vòng → lần mờ cho biết quỹ đạo, cỡ hành tinh, số hành tinh → phần lớn rất khác Trái Đất, vài hành tinh ở khoảng cách hợp cho nước lỏng (nối Scientist #1 bài 8).
+> Câu hỏi trục: How can we find planets we cannot see? · Làm sao tìm được những hành tinh ta không nhìn thấy?
+> SK-130: năm đoạn, một trăm chín mươi bốn từ EN (đếm tay: ba mươi tư, bốn mươi, bốn mươi bốn, bốn mươi, ba mươi sáu), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 190 · 195 · 220 · 216 · 205, dài nhất đoạn ba khoảng hai trăm hai mươi. VI khoảng 239 · 216 · 237 · 247 · 244, dài nhất đoạn bốn khoảng hai trăm bốn mươi bảy. Đều dưới mức chắc chắn 241 (EN) hoặc 254 (VI). Máy đếm lại.
+> Mạch: nhiều sao có hành tinh → vì sao khó thấy (đom đóm cạnh đèn hải đăng) → hành tinh đi ngang trước sao làm sao mờ đi (con bọ trước ngọn đèn) → lần mờ lặp lại cho biết quỹ đạo và cỡ hành tinh (đoạn bốn trả lời câu hỏi trục) → nhiều hành tinh khác Trái Đất, vài hành tinh hợp cho nước lỏng (nối Scientist #1 bài 8). Nối đoạn: "But", "So", "Are all…". Câu hỏi dẫn ở đoạn một, bốn và năm.
 > Dừng lại nghĩ sau đoạn ba: một ngôi sao cứ mười ngày lại mờ đi một chút thì điều đó nói gì; đoạn bốn trả lời. Không chấm (D6).
 > Từ in đậm: exoplanets (đoạn một), dims, transit (đoạn ba), gas giants (đoạn năm).
 > Hình: năm sơ đồ giấy cắt (không có ảnh chụp ngoại hành tinh đủ rõ cho trẻ; hình NASA về ngoại hành tinh phần lớn là tranh minh hoạ, không dùng để khỏi lẫn với ảnh thật).
@@ -135,28 +138,32 @@ stop.question.en: A star dims a little every ten days. What does this tell you?
 stop.question.vi: Một ngôi sao cứ mười ngày lại mờ đi một chút. Điều đó cho em biết gì?
 
 #### paragraph read_p1
-text.en: Many other stars have planets too. Scientists have found thousands of them. Planets around other stars are called **exoplanets**{exoplanet}. Most stars probably have at least one. So our galaxy may hold more planets than stars!
-text.vi: Nhiều ngôi sao khác cũng có hành tinh. Các nhà khoa học đã tìm thấy hàng nghìn hành tinh như thế. Hành tinh quay quanh những ngôi sao khác gọi là ngoại hành tinh. Có lẽ phần lớn ngôi sao có ít nhất một hành tinh. Vậy thiên hà của ta có thể có nhiều hành tinh hơn cả số sao!
+text.en: Our Sun has planets going round it. Do other stars have planets too? Yes! Scientists have found them around many stars. We call these planets **exoplanets**{exoplanet}. Our galaxy may hold more planets than stars!
+text.vi: Mặt Trời của ta có các hành tinh quay quanh. Các ngôi sao khác có hành tinh không? Có! Các nhà khoa học đã tìm thấy chúng quanh nhiều ngôi sao. Ta gọi những hành tinh này là ngoại hành tinh. Thiên hà của ta có thể có nhiều hành tinh hơn cả số sao!
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền vũ trụ chàm sẫm: bốn ngôi sao khác màu (đỏ cam, vàng, trắng, xanh lam nhạt; bảng màu sao chung) rải trong khung, quanh mỗi sao một hai dải quỹ đạo kem rất mảnh, trên mỗi dải một hành tinh nhỏ (xám, xanh, nâu cam). Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): stars with orbiting planets diagram
 image.alt.en: Several stars, each with tiny planets circling it
 image.alt.vi: Vài ngôi sao, mỗi sao có những hành tinh nhỏ quay quanh
-> [CẦN KIỂM] (1) Số ngoại hành tinh đã xác nhận vượt sáu nghìn (NASA Exoplanet Archive, tháng Chín năm hai nghìn không trăm hai mươi lăm). (2) Trung bình mỗi ngôi sao trong Ngân Hà có ít nhất một hành tinh. Nguồn (chưa mở): NASA Science, "Exoplanets", https://science.nasa.gov/exoplanets/ ; NASA, "How many exoplanets are there?". Chữ cho trẻ nói "thousands", không nói số.
+> [CẦN KIỂM] (1) Số ngoại hành tinh đã xác nhận vượt sáu nghìn (NASA Exoplanet Archive, tháng Chín năm hai nghìn không trăm hai mươi lăm). (2) Trung bình mỗi ngôi sao trong Ngân Hà có ít nhất một hành tinh. Nguồn (chưa mở): NASA Science, "Exoplanets", https://science.nasa.gov/exoplanets/ ; NASA, "How many exoplanets are there?". SK-130: đoạn một không còn "thousands" và "Most stars probably have at least one"; còn "Our galaxy may hold more planets than stars" (từ ý (2): trung bình mỗi sao có ít nhất một hành tinh, nên số hành tinh có thể vượt số sao).
+> [CẦN KIỂM] (SK-130, câu mở mới) "Mặt Trời của ta có các hành tinh quay quanh" là sự thật; câu hỏi "Các ngôi sao khác có hành tinh không? Có!" đúng.
 
 #### paragraph read_p2
-text.en: Exoplanets are very hard to see. They are tiny and faint next to their bright stars. It is like spotting a firefly beside a lighthouse lamp, from very far away. So scientists usually look for clues instead.
-text.vi: Ngoại hành tinh rất khó nhìn thấy. Chúng nhỏ xíu và mờ bên cạnh ngôi sao sáng chói của mình. Giống như tìm một con đom đóm bên cạnh ngọn đèn hải đăng, nhìn từ thật xa. Vì vậy các nhà khoa học thường đi tìm manh mối.
+text.en: But exoplanets are hard to see. Imagine a firefly beside a bright lighthouse lamp. From far away, you could not spot it. A planet is that faint firefly, and its star is the lamp. So scientists look for clues instead.
+text.vi: Nhưng ngoại hành tinh rất khó thấy. Hãy tưởng tượng con đom đóm bên ngọn đèn hải đăng sáng chói. Từ thật xa, em sẽ không thấy nó. Hành tinh như con đom đóm mờ, ngôi sao như ngọn đèn. Nên các nhà khoa học đi tìm manh mối.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang cảnh đêm: một ngọn hải đăng trắng đỏ trên mỏm đá tối, đèn trên đỉnh toả quầng vàng chói rất lớn; ngay sát quầng sáng là một chấm vàng xanh nhỏ xíu (con đom đóm), gần như lẫn mất. Biển chàm phẳng ở đáy. Không người, không thuyền, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): lighthouse at night firefly
 image.alt.en: A bright lighthouse lamp and a tiny firefly
 image.alt.vi: Ngọn đèn hải đăng sáng chói và một con đom đóm nhỏ xíu
 > [CẦN KIỂM] Một ngôi sao như Mặt Trời sáng hơn hành tinh cỡ Trái Đất của nó khoảng mười tỉ lần (ánh sáng thấy được). Nguồn (chưa mở): NASA Science, "Exoplanets: Methods of Detection". So sánh đom đóm và đèn hải đăng là cách nói phổ biến (NASA dùng), chữ không nói con số.
+> SK-130 vòng 2, `rubric_lead_sentence`: đoạn hai mở bằng "exoplanets" nhưng thuật ngữ đã được tả và đặt tên ở đoạn một ("planets around other stars ... We call these planets exoplanets"); đoạn hai dùng lại từ vừa học, không phải từ mới (K1 đạt). "exoplanets" không in đậm ở đoạn hai.
+> [CẦN KIỂM] (SK-130) Câu "Từ thật xa, em sẽ không thấy nó": đúng với ánh sáng đèn hải đăng chói; hành tinh ở đây "mờ" vì phản chiếu ít ánh sáng so với sao (khớp q4 `q4_own_light`).
 
 #### paragraph read_p3
-text.en: A planet passing in front of its star blocks a little light. The star **dims**{dim} slightly, then brightens again. This crossing is called a **transit**. It repeats every time the planet goes round its star.
-text.vi: Hành tinh đi qua phía trước ngôi sao sẽ chắn bớt một chút ánh sáng. Ngôi sao mờ đi một chút, rồi sáng lại. Lần đi ngang này gọi là sự đi qua. Nó lặp lại mỗi lần hành tinh đi hết một vòng quanh ngôi sao.
+text.en: Think of a bug crossing in front of a lamp. It blocks a little light, so the lamp looks darker. A planet does this too, in front of its star. The star **dims**{dim} a little, then brightens again. We call this crossing a **transit**.
+text.vi: Hãy nghĩ tới con bọ bay ngang trước ngọn đèn. Nó chắn bớt ánh sáng, nên ngọn đèn trông tối hơn. Hành tinh cũng làm vậy trước ngôi sao của nó. Ngôi sao mờ đi một chút, rồi sáng lại. Ta gọi lần đi ngang này là sự đi qua.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền chàm sẫm, nhìn ngang mặt quỹ đạo: một đĩa sao vàng lớn ở giữa có quầng, một dải quỹ đạo kem dẹt như hình bầu dục nằm ngang quanh sao; trên phần dải phía trước có một chấm hành tinh tối nhỏ đang nằm trước mặt đĩa sao (bóng đen nhỏ trên đĩa vàng); quầng sao nhỏ hơn bình thường một chút. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): planet transit in front of star diagram
 image.alt.en: A tiny dark planet crossing in front of a star
 image.alt.vi: Một hành tinh tối nhỏ đi ngang trước một ngôi sao
 > [CẦN KIỂM] (1) Phương pháp đi qua (transit): hành tinh đi qua trước sao làm độ sáng sao giảm rất ít (hành tinh cỡ Trái Đất trước sao cỡ Mặt Trời: khoảng một phần mười nghìn) và lặp lại mỗi chu kỳ quỹ đạo. (2) Phần lớn ngoại hành tinh đã biết được tìm bằng cách này. Nguồn (chưa mở): NASA Science, "Exoplanets: Methods of Detection", https://science.nasa.gov/exoplanets/ ; NASA Space Place, "How do we find planets around other stars?". Thuật ngữ VI "sự đi qua" (như "Sao Kim đi qua Mặt Trời"); người duyệt chốt.
+> [CẦN KIỂM] (SK-130, so sánh mới) "Con bọ bay ngang trước ngọn đèn chắn bớt ánh sáng": mô hình đúng về nguyên lý (vật nhỏ chắn một phần nguồn sáng làm nguồn tối đi). SK-130 bỏ câu "lặp lại mỗi lần hành tinh đi hết một vòng" khỏi đoạn ba, chuyển xuống đoạn bốn ("A planet circles its star again and again. So the dips repeat.").
 
 #### think read_think_orbit
 label.en: A planet orbits every ten days
@@ -181,22 +188,24 @@ image.alt.vi: Một đám mây xám trôi ngang che ngôi sao
 > Ba hình là kết quả, không chấm; đoạn bốn trả lời. Câu hỏi hai câu, tám và năm từ; lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p4
-text.en: Each dip tells us something. The time between dips shows how long the planet takes to orbit. A bigger dip means a bigger planet. Some stars dim in several patterns, because several planets circle them.
-text.vi: Mỗi lần mờ cho ta biết một điều. Khoảng thời gian giữa hai lần mờ cho biết hành tinh đi hết một vòng mất bao lâu. Mờ nhiều hơn nghĩa là hành tinh to hơn. Có ngôi sao mờ theo nhiều nhịp khác nhau, vì có nhiều hành tinh quay quanh nó.
+text.en: So what can that small dip in light tell us? A planet circles its star again and again. So the dips repeat. The gap between dips shows the length of one orbit. A bigger planet blocks more light, so its dip is deeper.
+text.vi: Vậy một lần mờ nhỏ ấy cho ta biết gì? Hành tinh cứ quay quanh sao hết vòng này tới vòng khác. Nên các lần mờ lặp lại. Khoảng cách giữa hai lần mờ cho biết một vòng quay dài bao lâu. Hành tinh to chắn nhiều ánh sáng hơn, nên lần mờ sâu hơn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền chàm sẫm: một dải giấy vàng nhạt nằm ngang qua khung (độ sáng của sao theo thời gian), có ba chỗ trũng xuống bằng nhau, cách đều nhau, đáy trũng nông. Không trục, không vạch số, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): transit light curve repeating dips
 image.alt.en: A strip of light dipping three times, evenly spaced
 image.alt.vi: Một dải sáng trũng xuống ba lần, cách đều nhau
 fact.en: Some exoplanets race round their star in less than one day!
 fact.vi: Có những ngoại hành tinh chạy hết một vòng quanh ngôi sao chưa tới một ngày!
-> [CẦN KIỂM] (1) Chu kỳ giữa các lần đi qua bằng chu kỳ quỹ đạo; độ sâu lần mờ cho biết cỡ hành tinh so với sao. (2) Có hệ sao nhiều hành tinh tìm bằng cách này (ví dụ TRAPPIST-1 có bảy hành tinh). (3) Có ngoại hành tinh quỹ đạo dưới một ngày (ví dụ K2-137 b, khoảng bốn tiếng). Nguồn (chưa mở): NASA Science, "TRAPPIST-1"; NASA Exoplanet Archive. `fact` không trùng `fact` thẻ thưởng. Hình đoạn này là một "đồ thị" không trục, không số (bậc 2, không số đo).
+> [CẦN KIỂM] (1) Chu kỳ giữa các lần đi qua bằng chu kỳ quỹ đạo; độ sâu lần mờ cho biết cỡ hành tinh so với sao. (2) Có hệ sao nhiều hành tinh tìm bằng cách này (ví dụ TRAPPIST-1 có bảy hành tinh). (3) Có ngoại hành tinh quỹ đạo dưới một ngày (ví dụ K2-137 b, khoảng bốn tiếng). Nguồn (chưa mở): NASA Science, "TRAPPIST-1"; NASA Exoplanet Archive. `fact` không trùng `fact` thẻ thưởng. SK-130: đoạn bốn không còn nói "nhiều hành tinh, nhiều nhịp" (ý (2) giờ chỉ còn ở ghi chú nguồn). Hình đoạn này là một "đồ thị" không trục, không số (bậc 2, không số đo).
 
 #### paragraph read_p5
-text.en: Most exoplanets are very unlike Earth. Some are **gas giants**{gas_giant}, huge balls of gas like Jupiter. Others orbit so close to their star that they are scorching hot. A few are rocky, at the right distance for liquid water. Scientists check these for signs of life.
-text.vi: Phần lớn ngoại hành tinh rất khác Trái Đất. Có hành tinh là hành tinh khí khổng lồ, quả cầu khí to như Sao Mộc. Có hành tinh quay sát ngôi sao nên nóng bỏng. Vài hành tinh bằng đá, ở khoảng cách vừa đủ để có nước lỏng. Các nhà khoa học tìm dấu hiệu sự sống ở những nơi đó.
+text.en: Are all exoplanets like Earth? No! Many are huge balls of gas, like Jupiter. We call them **gas giants**{gas_giant}. A few are rocky, not too hot or cold for liquid water. Those few might suit life.
+text.vi: Mọi ngoại hành tinh có giống Trái Đất không? Không! Nhiều hành tinh là quả cầu khí khổng lồ, như Sao Mộc. Ta gọi chúng là hành tinh khí khổng lồ. Vài hành tinh bằng đá, không quá nóng hay quá lạnh để có nước lỏng. Vài hành tinh ấy có thể hợp cho sự sống.
 image.brief: [hình vẽ] Giấy cắt style E (SK-103), khung ngang nền chàm sẫm, ba hành tinh cùng cỡ xếp một hàng: trái là hành tinh khí có sọc kem và nâu cam (như Sao Mộc); giữa là hành tinh đá đỏ rực phát sáng như than hồng; phải là hành tinh đá xanh lam, xanh lá có vệt mây trắng (không châu lục thật, không giống bộ mảnh Trái Đất). Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): exoplanet types gas giant lava world ocean planet
 image.alt.en: Striped gas giant, red-hot planet and blue planet
 image.alt.vi: Hành tinh khí có sọc, hành tinh đỏ rực và một hành tinh xanh
 > [CẦN KIỂM] (1) Nhiều ngoại hành tinh đã biết là hành tinh khí khổng lồ, có "Sao Mộc nóng" quay rất sát sao; vài hành tinh đá nằm ở vùng có thể có nước lỏng. (2) Tới nay chưa tìm thấy sự sống ngoài Trái Đất. Nguồn (chưa mở): NASA Science, "Exoplanets: Planet Types", https://science.nasa.gov/exoplanets/planet-types/ ; NASA, "The Habitable Zone". Nối Scientist #1 bài 8 (nước lỏng, khoảng cách vừa phải). Hành tinh xanh vẽ khác Trái Đất để không thành "một Trái Đất thứ hai" (ý sai `exoplanets_like_earth`).
+> SK-130 vòng 2, `rubric_lead_sentence`: đoạn năm mở bằng câu hỏi chứa "exoplanets", từ đã tả ở đoạn một và dùng lại ở đoạn hai (không còn mới); câu hỏi dẫn gợi ý "có giống Trái Đất không", điều trẻ đã tự nghĩ (K1 đạt). Từ mới in đậm của đoạn là "gas giants", đứng sau lời tả "huge balls of gas".
+> [CẦN KIỂM] (SK-130) "Nhiều ngoại hành tinh là hành tinh khí khổng lồ" thay "Phần lớn ngoại hành tinh rất khác Trái Đất" (tránh "most" khi chưa chắc tỉ lệ); đoạn năm không còn câu "nóng bỏng" và "Scientists check these for signs of life", thay bằng "Those few might suit life". Hình đoạn năm vẫn vẽ hành tinh đỏ rực ở giữa: không còn câu chữ trỏ tới, nhưng bé có thể hiểu là "quá nóng" ở câu "not too hot or cold"; giữ ảnh.
 
 ### new_words
 id: 0038d00d-a070-4338-95d4-09762ff4da88
@@ -421,12 +430,12 @@ image.alt.vi: Một hành tinh tối nhỏ đi ngang trước một ngôi sao
 sentence.en: Planets that circle stars other than the Sun are called {1}.
 sentence.vi: Những hành tinh quay quanh các ngôi sao khác ngoài Mặt Trời được gọi là {1}.
 answers: q1_exoplanets
-hint.en: Think about the new word for planets around faraway stars.
-hint.vi: Em nghĩ tới từ mới chỉ hành tinh quanh những ngôi sao xa.
-explanation_correct.en: Yes. Exoplanets are planets that circle other stars.
-explanation_correct.vi: Đúng rồi. Ngoại hành tinh là hành tinh quay quanh những ngôi sao khác.
-explanation_wrong.en: The word is exoplanets. They circle stars far beyond the Sun.
-explanation_wrong.vi: Từ cần điền là ngoại hành tinh. Chúng quay quanh những ngôi sao ở rất xa ngoài Mặt Trời.
+hint.en: The reading gave a name to planets around other stars.
+hint.vi: Bài đọc có đặt tên cho những hành tinh quanh các ngôi sao khác.
+explanation_correct.en: Yes. These planets circle other stars, not our Sun, so they are exoplanets.
+explanation_correct.vi: Đúng rồi. Những hành tinh này quay quanh sao khác, không phải Mặt Trời của ta, nên gọi là ngoại hành tinh.
+explanation_wrong.en: The word is exoplanets. They circle other stars, not our Sun.
+explanation_wrong.vi: Từ cần điền là ngoại hành tinh. Chúng quay quanh những ngôi sao khác, không phải Mặt Trời của ta.
 > Câu Từ mới (SK-047): ô trống là từ core `exoplanet`; câu không chứa gốc từ. Bốn thẻ danh từ số nhiều (không lộ đáp án bằng mạo từ), cùng là giấy cắt. Hình câu hỏi app ẩn.
 
 #### bank q1_exoplanets
@@ -475,12 +484,12 @@ instruction.vi: Chọn tất cả đáp án đúng.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A strip of light dipping three times, evenly spaced
 image.alt.vi: Một dải sáng trũng xuống ba lần, cách đều nhau
-hint.en: Think about what each dip told us in the reading.
-hint.vi: Em nghĩ xem mỗi lần mờ cho ta biết gì trong bài đọc.
-explanation_correct.en: Yes. Dips show a planet is there, its size and its orbit time.
-explanation_correct.vi: Đúng rồi. Lần mờ cho biết có hành tinh, cỡ của nó và thời gian một vòng.
-explanation_wrong.en: Dips show three things: a planet, its size and how long it takes to orbit.
-explanation_wrong.vi: Lần mờ cho biết ba điều: có hành tinh, nó to cỡ nào và một vòng mất bao lâu.
+hint.en: Think about how deep each dip is, and the gap between dips.
+hint.vi: Em nghĩ xem mỗi lần mờ sâu cỡ nào, và khoảng cách giữa các lần mờ.
+explanation_correct.en: Yes. A dip means a planet blocked light. Its depth shows size, the gap shows orbit time.
+explanation_correct.vi: Đúng rồi. Lần mờ nghĩa là hành tinh đã chắn ánh sáng. Độ sâu cho biết cỡ, khoảng cách cho biết thời gian một vòng.
+explanation_wrong.en: A dip means a planet blocked light. Its depth shows size, and the gap shows orbit time.
+explanation_wrong.vi: Lần mờ nghĩa là hành tinh đã chắn ánh sáng. Độ sâu cho biết cỡ, khoảng cách cho biết một vòng mất bao lâu.
 > DOK 2: gom ý đoạn ba, bốn và thí nghiệm. `multi_choice` năm lựa chọn, **ba** đáp án đúng (`_topic.md`). Hai lựa chọn sai là điều bé hay mong (có sự sống không, màu gì) mà lần mờ không nói được. Năm lựa chọn giấy cắt khung tròn nền chàm. Hình câu hỏi app ẩn.
 
 #### option q2_there
@@ -683,15 +692,15 @@ answer: false
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Several stars, each with tiny planets circling it
 image.alt.vi: Vài ngôi sao, mỗi sao có những hành tinh nhỏ quay quanh
-hint.en: Think about the gas giants and the scorching hot planets.
-hint.vi: Em nghĩ tới những hành tinh khí khổng lồ và những hành tinh nóng bỏng.
-explanation_correct.en: Most exoplanets are very unlike Earth, such as gas giants and scorching worlds.
-explanation_correct.vi: Phần lớn ngoại hành tinh rất khác Trái Đất, như hành tinh khí khổng lồ hay hành tinh nóng bỏng.
-explanation_wrong.en: Most are very different from Earth. Only a few are rocky and mild.
-explanation_wrong.vi: Phần lớn rất khác Trái Đất. Chỉ vài hành tinh bằng đá và ấm vừa phải.
-feedback_true.en: Many are gas giants or scorching hot. Only a few are like Earth.
-feedback_true.vi: Nhiều hành tinh là khối khí khổng lồ hay nóng bỏng. Chỉ vài hành tinh giống Trái Đất.
-> DOK 3: bắt lỗi lời Na (ý sai `exoplanets_like_earth`). Gợi ý trỏ hai ví dụ phản bác, không trỏ câu đầu đoạn năm. `explanation_correct` đứng một mình (thẻ ôn), mười ba từ. Hình câu hỏi là các hành tinh quanh sao khác (không lộ loại nào); thẻ `q1_exoplanets` dùng hình khác (`read_think_orbit`) để ảnh này hiện một lần trong lượt.
+hint.en: Think about Jupiter. Is it much like Earth?
+hint.vi: Em nghĩ tới Sao Mộc. Nó có giống Trái Đất nhiều không?
+explanation_correct.en: Many exoplanets are huge balls of gas, like Jupiter, so they are unlike Earth.
+explanation_correct.vi: Nhiều ngoại hành tinh là quả cầu khí khổng lồ như Sao Mộc, nên khác Trái Đất.
+explanation_wrong.en: Many are gas giants, so they are unlike Earth. Only a few are rocky and mild.
+explanation_wrong.vi: Nhiều hành tinh là hành tinh khí khổng lồ, nên khác Trái Đất. Chỉ vài hành tinh bằng đá và ấm vừa phải.
+feedback_true.en: Many are gas giants, not like Earth. Only a few are rocky and mild.
+feedback_true.vi: Nhiều hành tinh là hành tinh khí khổng lồ, không giống Trái Đất. Chỉ vài hành tinh bằng đá và ấm vừa phải.
+> DOK 3: bắt lỗi lời Na (ý sai `exoplanets_like_earth`). SK-130: gợi ý trỏ một ví dụ phản bác quen (Sao Mộc), không trỏ câu đầu đoạn năm; mọi chữ "most/scorching" đổi sang "many/gas giants" cho khớp đoạn năm mới. `explanation_correct` đứng một mình (thẻ ôn), mười ba từ. Hình câu hỏi là các hành tinh quanh sao khác (không lộ loại nào); thẻ `q1_exoplanets` dùng hình khác (`read_think_orbit`) để ảnh này hiện một lần trong lượt.
 
 ## Câu hỏi mở
 
@@ -826,7 +835,8 @@ image.alt.vi: Hành tinh khổng lồ phát sáng nằm sát ngôi sao
 - **Block và format:** Khởi động `true_false` (w1, ôn `he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong`), `single_choice` (w2, ôn `cac-vi-sao-va-vu-tru/nam-anh-sang`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn bốn, bốn từ in đậm có key: `**exoplanets**{exoplanet}`, `**dims**{dim}`, `**transit**`, `**gas giants**{gas_giant}`), `word_list` (bốn từ core). Chơi: `arrange_board` `cycle` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt; thẻ `arrange_edge` và ô `arrange_s5` thêm 03/12). Thí nghiệm: `home_experiment` (ba đồ dùng `torch`, `marble`, `ball`; ba Dự đoán; bốn bước, `adult.*` ở bước một; ba Quan sát). Quiz: `fill_blank_bank` (bốn thẻ), `multi_choice` (năm lựa chọn, ba đúng), `true_false` ×2 (q6 lời Na), `single_choice` ×2. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `hot_jupiter` (`common`, bộ `universe`).
 - **Tham chiếu:** `misconception: exoplanets_like_earth` (q6) → `_topic.md` (thêm 03/12, `id` trống). Ảnh mượn trỏ Scientist #1 bài 8, bài 3 và bài 6 chủ đề này.
 - **Thí nghiệm của chủ đề:** bài 3, 4, 7 (ba trên tám, trong khoảng một tới bốn).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 34 · 37 · 35 · 35 · 46 = 187; câu Dừng lại nghĩ mười ba (hai câu); mục tiêu thí nghiệm 8; bước dài nhất 22 (bước một, cộng `adult`); giải thích 38; câu hỏi mở 12; câu mẫu 28; ý dài nhất năm. Câu EN dài nhất mười bốn từ.
+- **SK-130 (07/12):** không thêm ảnh, không gỡ ảnh, không `id` bị bỏ, không `version` tăng (đáp án và lựa chọn mọi câu giữ nguyên; đổi gợi ý, giải thích, `feedback` q1, q2, q6). Thí nghiệm, Chơi, Thưởng không đổi. Đoạn một đến năm viết lại.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 34 · 40 · 44 · 40 · 36 = 194; câu Dừng lại nghĩ mười ba (hai câu); mục tiêu thí nghiệm 8; bước dài nhất 22 (bước một, cộng `adult`); giải thích 38; câu hỏi mở 12; câu mẫu 28; ý dài nhất năm. Câu EN dài nhất mười bốn từ.
 - **An toàn (tự rà):** đồ dùng không có chữ cấm; đèn pin chạy pin, người lớn cầm; câu `safety` nói không chiếu vào mắt ai, kể cả mắt mình; "Make the room dim" là kéo rèm, tắt bớt đèn bằng công tắc; không nếm, ngửi, không chụp, quay, gửi.
 - **Giọng đọc:** VI không chữ số; nghe thử "ngoại hành tinh", "sự đi qua", "Sao Mộc nóng", "hành tinh khí khổng lồ", "đom đóm", "hải đăng". EN nghe thử "exoplanets", "transit", "firefly", "lighthouse", "scorching".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** exoplanet, galaxy, faint, firefly, lighthouse, transit, dim, orbit, pattern, gas giant, scorching, rocky, glare, marble, torch.

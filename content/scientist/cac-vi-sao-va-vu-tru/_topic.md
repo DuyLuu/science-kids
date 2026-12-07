@@ -36,10 +36,10 @@ vi: Các vì sao là gì, và vũ trụ rộng lớn cỡ nào?
 id: efe01e48-423e-45cd-9829-944ab60ce861
 statement.en: Stars stay the same forever. They never change.
 statement.vi: Các ngôi sao cứ mãi như vậy. Chúng không bao giờ thay đổi.
-correction.en: Stars form in clouds of gas, shine for millions or billions of years, then change and die. Their gas makes new stars.
-correction.vi: Các ngôi sao hình thành trong những đám mây khí, sáng hàng triệu hay hàng tỉ năm, rồi thay đổi và tàn đi. Khí của chúng tạo nên những ngôi sao mới.
+correction.en: Stars form in clouds of gas. They shine for a very long time, then change and end. Their gas can make new stars.
+correction.vi: Các ngôi sao hình thành trong những đám mây khí. Chúng sáng rất lâu, rồi thay đổi và kết thúc. Khí của chúng có thể tạo nên những ngôi sao mới.
 > [CẦN KIỂM] Sao cỡ Mặt Trời sống khoảng mười tỉ năm; sao rất nặng chỉ vài triệu năm. Nguồn (chưa mở): NASA Science, "Stars" (Universe), https://science.nasa.gov/universe/stars/ ; NASA Space Place, "What Is a Supernova?".
-note: Bài 1 (đoạn một nêu, đoạn bốn, năm bác; câu q6 lời Na). Ý sai sinh ra vì một đời người, trời sao trông y như cũ. Thêm 03/12 cho SK-103, nháp AI.
+note: Bài 1 (đoạn một nêu, đoạn bốn, năm bác; câu q6 lời Na). Ý sai sinh ra vì một đời người, trời sao trông y như cũ. Thêm 03/12 cho SK-103, nháp AI. SK-130 (07/12): bỏ "millions or billions of years" khỏi `correction` (K16, bài đọc không còn con số năm); dòng nguồn kiểm ngay trên giữ nguyên.
 
 ### red_star_hottest
 id: 0f29bf8c-5576-4e28-b269-4e0d181b430f
@@ -72,9 +72,9 @@ note: Bài 4 (đoạn ba, bốn bác; thí nghiệm "Đĩa gạo"; câu q6 lời
 id: 3a9204a3-045a-43b0-ba7c-d8e7b1d7e6d5
 statement.en: The Milky Way is the whole universe. Nothing is out beyond it.
 statement.vi: Dải Ngân Hà là toàn bộ vũ trụ. Bên ngoài nó chẳng có gì cả.
-correction.en: The Milky Way is just one galaxy. The universe holds billions of galaxies.
-correction.vi: Dải Ngân Hà chỉ là một thiên hà. Vũ trụ có hàng tỉ thiên hà.
-> [CẦN KIỂM] Vũ trụ nhìn thấy được có khoảng hai trăm tỉ tới hai nghìn tỉ thiên hà (ước tính khác nhau); chữ cho trẻ nói "billions". Nguồn (chưa mở): NASA Science, "Galaxies"; NASA Hubble, "Hubble Deep Fields".
+correction.en: The Milky Way is just one galaxy. The universe holds countless galaxies.
+correction.vi: Dải Ngân Hà chỉ là một thiên hà. Vũ trụ có vô số thiên hà.
+> [CẦN KIỂM] Vũ trụ nhìn thấy được có khoảng hai trăm tỉ tới hai nghìn tỉ thiên hà (ước tính khác nhau); chữ cho trẻ nói "countless" (SK-130, 07/12: bỏ "billions" cho khớp bài 5 viết lại, K16). Nguồn (chưa mở): NASA Science, "Galaxies"; NASA Hubble, "Hubble Deep Fields".
 note: Bài 5 (phần Đọc bác; câu q6 lời Na). Thêm 03/12 cho SK-103 (người soạn bài 5–8), nháp AI.
 
 ### light_arrives_instantly
@@ -90,8 +90,8 @@ note: Bài 6 (phần Đọc bác; câu q6 lời Na). Thêm 03/12 cho SK-103 (ng�
 id: 3f3ec092-7ae8-43db-9922-d8bd6958bde4
 statement.en: Planets around other stars are all just like Earth.
 statement.vi: Hành tinh quanh những ngôi sao khác đều giống hệt Trái Đất.
-correction.en: Most planets found so far are very different, like hot gas giants. Few are like Earth.
-correction.vi: Phần lớn hành tinh tìm thấy tới nay rất khác, như những hành tinh khí khổng lồ nóng. Rất ít hành tinh giống Trái Đất.
+correction.en: Many planets found so far are very different, like huge gas giants. Only a few are like Earth.
+correction.vi: Nhiều hành tinh tìm thấy tới nay rất khác, như những hành tinh khí khổng lồ. Chỉ vài hành tinh giống Trái Đất.
 > [CẦN KIỂM] Đã xác nhận hơn sáu nghìn hành tinh ngoài Hệ Mặt Trời (NASA Exoplanet Archive, cuối năm 2025); chưa tìm thấy sự sống ở đâu ngoài Trái Đất. Nguồn (chưa mở): NASA Science, "Exoplanets: Overview".
 note: Bài 7 (phần Đọc bác; câu q6 lời Na). Nối Scientist #1 bài 8 (điều kiện cho sự sống). Thêm 03/12 cho SK-103 (người soạn bài 5–8), nháp AI.
 
@@ -107,7 +107,7 @@ note: Bài 8 (đoạn hai, ba bác; mô hình quả bóng bay; câu q6 lời Na)
 ## Lộ trình
 
 > Nháp content-editor 03/12 (SK-103). Khối bài 1–4 khớp bài thật (người soạn bài 1–4). Khối bài 5–8 đã khớp bài thật (người soạn bài 5–8, 03/12; giữ đúng khung dự kiến, bài 7 `cycle` năm ô, thí nghiệm bài 7 thêm, tổng ba bài có thí nghiệm).
-> Mạch ý: sao sinh ra, sáng và tàn đi (bài 1) → màu sao cho biết sao nóng hay nguội (bài 2) → chòm sao là hình ta vẽ; bầu trời đêm quay theo đêm và theo năm (bài 3) → dải Ngân Hà là cái đĩa sao ta đang ở trong (bài 4) → ngoài Ngân Hà còn hàng tỉ thiên hà (bài 5) → ánh sáng đi mất thời gian, nhìn xa là nhìn quá khứ (bài 6) → nhiều ngôi sao có hành tinh riêng (bài 7) → vũ trụ đang nở ra, xưa kia mọi thứ ở gần nhau (bài 8, capstone).
+> Mạch ý: sao sinh ra, sáng và tàn đi (bài 1) → màu sao cho biết sao nóng hay nguội (bài 2) → chòm sao là hình ta vẽ; bầu trời đêm quay theo đêm và theo năm (bài 3) → dải Ngân Hà là cái đĩa sao ta đang ở trong (bài 4) → ngoài Ngân Hà còn vô số thiên hà (bài 5) → ánh sáng đi mất thời gian, nhìn xa là nhìn quá khứ (bài 6) → nhiều ngôi sao có hành tinh riêng (bài 7) → vũ trụ đang nở ra, xưa kia mọi thứ ở gần nhau (bài 8, capstone).
 > Thứ tự giữ đúng `syllabus.md` và `syllabus.json` (đề xuất đổi thứ tự của SK-100 chưa được pm áp; không đổi ở đây). Bài 1 là bài trừu tượng nhất để mở màn, nên đoạn một bài 1 đi từ điều bé đã biết (Mặt Trời là một ngôi sao, Discoverer *Hệ Mặt Trời* bài 3) và từ trọng lực (Scientist #1 bài 2).
 > Stage: bài 1 opener; bài 2 tới 6 core; bài 7 apply; bài 8 review, capstone.
 > **Dạng Chơi** (R2, hai bài liền nhau không trùng; cả chủ đề bốn dạng): row · axis · cycle · stack · axis · row · cycle · row.
@@ -123,7 +123,7 @@ play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 1
-> Bậc 1 (soạn 03/12): Chơi `row` năm ô đời một ngôi sao cỡ Mặt Trời (tinh vân làm ô mốc → cục khí co lại → sao sáng → sao khổng lồ đỏ → sao lùn trắng giữa đám khí sáng), không nhãn mũi tên, năm khung giấy cắt cùng nền. Câu q4 `order_sequence` xếp đời **sao rất nặng** (tinh vân → sao xanh khổng lồ → siêu sao đỏ → siêu tân tinh), khác chuỗi của Chơi. Không thí nghiệm. Khớp bài thật.
+> Bậc 1 (soạn 03/12): Chơi `row` năm ô đời một ngôi sao cỡ Mặt Trời (tinh vân làm ô mốc → cục khí co lại → sao sáng → sao khổng lồ đỏ → lõi nhỏ và nóng giữa đám khí sáng), không nhãn mũi tên, năm khung giấy cắt cùng nền. Câu q4 `order_sequence` xếp đời **sao rất nặng** (đám mây khí và bụi → sao lớn dùng nhiên liệu nhanh → siêu tân tinh → sao mới hình thành từ khí), khác chuỗi của Chơi. Không thí nghiệm. Khớp bài thật. SK-130 (07/12): bỏ từ `fusion`, `white_dwarf` (K14 bài 1 còn nebula, red giant, supernova; `fuel` là từ thường thêm).
 
 ### 02-sao-co-nhieu-mau
 thinking_tool: spectrum
@@ -229,6 +229,13 @@ capstone: true
 
 - Bộ thẻ mới `universe` ("The universe" · "Vũ trụ"); app chưa có tên bộ thì hiện tên chung (`collectible.set_generic`) → ios-dev thêm khoá `collectible.set.universe` (đề xuất ở SK-103 Thảo luận). Tám thẻ, mỗi bài một thẻ; `rare` tối đa hai (bài 1 siêu tân tinh 1054 là `rare`; người soạn bài 5–8 chọn tối đa một thẻ `rare` nữa).
 - Bài 1 `crab_nebula` (rare), bài 2 `betelgeuse`, bài 3 `orion`, bài 4 `galactic_centre`. `fact` thẻ không trùng `fact` đoạn đọc.
+- SK-130 (07/12, content-editor A, nháp AI): thẻ `betelgeuse` đổi `tag` thành "A giant red star in Orion" (bỏ "supergiant", K14 bài 2).
+
+### Từ đã bỏ ở lô SK-130 (bài 1–4)
+
+- Bài 1: `fusion`, `white_dwarf` (cũng bỏ hydrogen, core, supergiant khỏi chữ cho trẻ); thêm từ thường `fuel`. Bài 3: `pattern`. Bài 2 và 4 không bỏ từ nào.
+- Nơi khác còn dùng: không còn. Bài 8 đã bỏ "fusion" khỏi chữ cho trẻ (kiểm 07/12, vòng 2); chỉ còn trong ghi chú biên tập. Bài 3 giữ `pattern` làm từ thường `tier: extra` (khôi phục, không tính K14).
+- Chữ "thiên hà", "chòm sao" giữ nguyên làm từ core ở bài 4 và 3.
 
 ### Lệch Oak
 

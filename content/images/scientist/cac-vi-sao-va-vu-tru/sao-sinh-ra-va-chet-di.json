@@ -250,14 +250,6 @@
       "title": "An apple falling towards the grass",
       "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
     },
-    "q3.q3_fusion": {
-      "own": {
-        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di.q3.q3_fusion.jpg",
-        "method": "drawn"
-      },
-      "title": "Two tiny dots joining in a bright glow",
-      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
-    },
     "q3.q3_sunlight": {
       "own": {
         "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di.q3.q3_sunlight.jpg",
@@ -266,13 +258,21 @@
       "title": "Beams of sunlight shining onto grass",
       "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
     },
-    "q3.q3_spin": {
+    "q3.q3_wind": {
       "own": {
-        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di.q3.q3_spin.jpg",
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di.q3.q3_wind.jpg",
         "method": "drawn"
       },
-      "title": "Earth turning on its axis",
-      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
+      "title": "A leaf blown sideways by the wind",
+      "note": "designer vẽ 07/12 (SK-130), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
+    },
+    "q3.q3_magnet": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di.q3.q3_magnet.jpg",
+        "method": "drawn"
+      },
+      "title": "A horseshoe magnet pulling in three nails",
+      "note": "designer vẽ 07/12 (SK-130), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
     },
     "q4": {
       "same_as": "learn.read.read_p5"
@@ -293,13 +293,13 @@
       "title": "A big, bright blue-white star",
       "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
     },
-    "q4.q4_supergiant": {
+    "q4.q4_new": {
       "own": {
-        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di.q4.q4_supergiant.jpg",
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di.q4.q4_new.jpg",
         "method": "drawn"
       },
-      "title": "A gigantic red star almost filling the card",
-      "note": "designer vẽ 03/12 (SK-103 lượt 6), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
+      "title": "Small new stars shining inside a glowing gas cloud",
+      "note": "designer vẽ 07/12 (SK-130), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
     },
     "q4.q4_supernova": {
       "own": {
@@ -363,17 +363,19 @@
     "vocab.nebula": {
       "same_as": "learn.read.read_p2"
     },
-    "vocab.fusion": {
-      "same_as": "learn.read.read_p3"
-    },
     "vocab.red_giant": {
       "same_as": "arrange.arrange_giant"
     },
     "vocab.supernova": {
       "same_as": "learn.read.read_p5"
     },
-    "vocab.white_dwarf": {
-      "same_as": "learn.read.read_p4"
+    "vocab.fuel": {
+      "own": {
+        "file": "content/images/own/cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di.vocab.fuel.jpg",
+        "method": "drawn"
+      },
+      "title": "A motorbike filling up at a petrol pump",
+      "note": "designer vẽ 07/12 (SK-130), giấy cắt style E, design/illustrations/cac-vi-sao-va-vu-tru/bai1.mjs"
     },
     "reward.crab_nebula": {
       "source": "Wikimedia Commons",

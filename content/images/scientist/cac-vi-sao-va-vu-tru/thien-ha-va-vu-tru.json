@@ -204,38 +204,20 @@
       "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
     },
     "q3": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q3.q3_group": {
       "same_as": "arrange.arrange_group"
     },
-    "q3.q3_andromeda": {
-      "same_as": "learn.read.read_p1"
+    "q3.q3_universe": {
+      "same_as": "arrange.arrange_universe"
     },
-    "q3.q3_lmc": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Magellanic_Cloud_over_Paranal_(2016-04-04-paranal-magellan-cc).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Magellanic_Cloud_over_Paranal_%282016-04-04-paranal-magellan-cc%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Magellanic Cloud over Paranal (2016-04-04-paranal-magellan-cc)",
-      "author": "ESO/P. Horálek",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.12,
-        "top": 0,
-        "width": 0.44,
-        "height": 0.78
-      },
-      "note": "Mây Ma-gien-lăng Lớn trên trời đêm Paranal (ESO/P. Horálek, CC BY 4.0, trang gốc Commons ghi rõ): đám sao mờ có điểm hồng, sườn đồi tối ở đáy. Cắt 4:5 bỏ mái vòm đài thiên văn bên phải và hàng đèn đường dưới chân đồi; không người, không chữ."
+    "q3.q3_milky": {
+      "same_as": "arrange_galaxy",
+      "lesson": "cac-vi-sao-va-vu-tru/dai-ngan-ha"
     },
-    "q3.q3_orion": {
-      "same_as": "read_p1",
-      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
-    },
-    "q3.q3_ring": {
-      "same_as": "read_p4",
-      "lesson": "cac-vi-sao-va-vu-tru/sao-sinh-ra-va-chet-di"
-    },
-    "q3.q3_sirius": {
-      "same_as": "read_p5",
-      "lesson": "cac-vi-sao-va-vu-tru/sao-co-nhieu-mau"
+    "q3.q3_small": {
+      "same_as": "arrange.arrange_small"
     },
     "q4": {
       "same_as": "learn.read.read_p4"
