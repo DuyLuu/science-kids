@@ -95,6 +95,12 @@ function printReport(command: string, report: Extract<MdReport, { ok: true }>, o
       syllabi.map(syllabusSummary).join(""),
   );
   for (const note of notes) console.log(note);
+  // SK-135: places a `>` line exempted from a rubric warning are not printed as warnings; count them so a reviewer still sees them.
+  if (report.rubricExempt.length > 0) {
+    const byCode = new Map<string, number>();
+    for (const entry of report.rubricExempt) byCode.set(entry.code, (byCode.get(entry.code) ?? 0) + 1);
+    console.log(`rubric: miễn ${report.rubricExempt.length} chỗ bằng dòng ">" (${[...byCode].sort().map(([code, n]) => `${code} ${n}`).join(", ")})`);
+  }
   return errors;
 }
 

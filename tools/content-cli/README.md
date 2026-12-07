@@ -975,8 +975,19 @@ Mọi mã **warning**, không làm `validate` đỏ (exit 0); pm đổi sang err
 | `rubric_lead_sentence` | K1, K3 | Scientist: câu đầu (`leadSentence`) mỗi đoạn; Discoverer: `sentence.en` của ô đầu tiên ở `explore_groups` đầu tiên. Có từ in đậm, có thuật ngữ mới của bài, hoặc dạng định nghĩa ("X is a/an …", "is/are called", "we call", "is known as"; VI "gọi là") |
 | `rubric_axis_question` | K5 | Discoverer, Scientist: không có dòng `> Câu hỏi trục: …` giữa `## Học` / `## Đọc` và `###` đầu tiên |
 | `rubric_number_density` | K16 | Hơn một con số trong một đoạn (Scientist) hay một ô (câu chính + ví dụ, Discoverer). Chỉ tính số viết bằng chữ số hoặc từ 10 trở lên (two, three bình thường không tính), cùng một số hai lần là một |
+| `rubric_key_point_name` | K8 | Discoverer, Scientist (không Explorer): ý chính ở `## Ý chính` mà phần chính là đặt tên. Có dạng đặt tên ("is/are called", "we call it", "is/are known as", "is/are a/an"; chỉ đọc câu EN) và khi che cụm đặt tên cùng thuật ngữ còn **ít hơn 3 từ nội dung** trong cả ý (bỏ từ chức năng: the, of, under, same, very…). "Under the ground, the same rock is called magma." bị bắt (còn ground, rock); "Deep under the ground, hot melted rock waits. We call it magma." không (tả trước, tên sau). Với "X is a/an Y" cả X và Y đều tính là mô tả, chỉ động từ bị che |
 
-Test: `test/terms.test.ts` (từ, gộp gốc, thứ tự học, hai bài giả, nhóm khác, CLI), `test/rubric.test.ts` (mỗi mã một ca trượt một ca đạt, validate trên bản chép chủ đề: 0 lỗi mới, exit 0).
+**Miễn từng chỗ bằng dòng `>` (SK-135).** Một dòng `>` trong **cùng khối** với chỗ bị báo ghi lý do một lần thì máy thôi báo chỗ đó. Dòng miễn bắt đầu bằng mã K rồi dấu hai chấm, hoặc nhắc tên mã:
+
+| Mã | Dòng miễn | Khối |
+| --- | --- | --- |
+| `rubric_lead_sentence` | `> K1: …`, `> K3: …`, `> K1, K3: …`, hoặc dòng `>` có chữ `rubric_lead_sentence` | Scientist: từ `#### paragraph` tới tiêu đề kế; Discoverer: khối của ô đầu (`#### group` đầu tiên) |
+| `rubric_number_density` | `> K16: …` hoặc dòng có chữ `rubric_number_density` | đoạn (Scientist) hoặc ô (Discoverer) |
+| `rubric_key_point_name` | `> K8: …` hoặc dòng có chữ `rubric_key_point_name` | dưới `## Ý chính` (miễn cả mục) |
+
+Dòng tự chấm `> K1–K16 (…)` **không** là miễn (không có dấu hai chấm ngay sau mã). Dòng đặt ở khối khác (ví dụ dưới đoạn kế) không miễn đoạn này. Chỗ được miễn không in như cảnh báo; `validate` in thêm một dòng cuối `rubric: miễn n chỗ bằng dòng ">" (mã n, …)` để người rà vẫn thấy. `rubric_sentence_length` (K6) có cách miễn riêng ở bảng trên.
+
+Test: `test/terms.test.ts` (từ, gộp gốc, thứ tự học, hai bài giả, nhóm khác, CLI), `test/rubric.test.ts` (mỗi mã một ca trượt một ca đạt, ca miễn và không miễn, K8 hai ca bắt buộc, validate trên bản chép chủ đề: 0 lỗi mới, exit 0).
 
 ## Kiểm thử
 

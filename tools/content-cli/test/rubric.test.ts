@@ -8,7 +8,7 @@ import { describe, test } from "node:test";
 import { parseMarkdown } from "../src/markdown/syntax.ts";
 import { analyzeLesson, SeenText } from "../src/terms/analyze.ts";
 import { loadWordLists } from "../src/terms/words.ts";
-import { checkRubric, countedNumbers, definitionShape, givesLengthReason, RUBRIC_CODES } from "../src/validate/rubric.ts";
+import { checkRubric, countedNumbers, definitionShape, exemptedBy, givesLengthReason, keyPointNamesOnly, RUBRIC_CODES } from "../src/validate/rubric.ts";
 import { CLI_ROOT } from "./helpers.ts";
 
 const lists = loadWordLists();
@@ -25,23 +25,30 @@ function scientist(paras: Para[], opts: { axis?: boolean; vocab?: string[] } = {
   for (const term of opts.vocab ?? []) lines.push("", `### ${term.replace(/\s+/g, "_")}`, "tier: core", `term.en: ${term}`, "term.vi: từ");
   return `${lines.join("\n")}\n`;
 }
-function discoverer(first: string, opts: { axis?: boolean; second?: string; vocab?: string[] } = {}): string {
+function discoverer(first: string, opts: { axis?: boolean; second?: string; vocab?: string[]; firstNote?: string; secondNote?: string } = {}): string {
   const lines = [...base, "## Học", ...(opts.axis === false ? [] : ["> Câu hỏi trục: What is inside? · Bên trong có gì?"]), "", "### explore", "type: explore_groups", "", "#### group g1", "label.en: Crust", "label.vi: Vỏ", `sentence.en: ${first}`, "sentence.vi: Câu", "examples.1.en: rock", "examples.1.vi: đá"];
+  if (opts.firstNote) lines.push(`> ${opts.firstNote}`);
   if (opts.second) lines.push("", "#### group g2", "label.en: Core", "label.vi: Nhân", `sentence.en: ${opts.second}`, "sentence.vi: Câu");
+  if (opts.secondNote) lines.push(`> ${opts.secondNote}`);
   lines.push("", "## Từ vựng");
   for (const term of opts.vocab ?? []) lines.push("", `### ${term}`, "tier: core", `term.en: ${term}`, "term.vi: từ");
   return `${lines.join("\n")}\n`;
 }
-function run(text: string, group: "scientist" | "discoverer" | "explorer", seen = new SeenText()) {
+function run(text: string, group: "scientist" | "discoverer" | "explorer", seen = new SeenText(), exempt?: (code: string, line: number) => void) {
   const doc = parseMarkdown("lesson", "/x/01-a.md", "content/x/01-a.md", text);
-  return checkRubric({ doc, group, terms: analyzeLesson(doc, seen, lists) });
+  return checkRubric({ doc, group, terms: analyzeLesson(doc, seen, lists), ...(exempt ? { exempt } : {}) });
+}
+/** A lesson text with a `## Ý chính` section (points as [en, vi]) and optional `>` lines under it, before ## Đọc / ## Học. */
+function withPoints(text: string, points: [string, string][], notes: string[] = []): string {
+  const section = ["## Ý chính", ...points.flatMap(([en, vi], i) => [`${i + 1}.en: ${en}`, `${i + 1}.vi: ${vi}`]), ...notes.map((note) => `> ${note}`), ""];
+  return text.replace(/^## (Đọc|Học)$/m, `${section.join("\n")}\n## $1`);
 }
 const codes = (issues: { code: string }[]) => issues.map((issue) => issue.code);
 
 describe("mã rubric: mọi mã là warning", () => {
   test("RUBRIC_CODES chỉ có warning", () => {
     assert.ok(Object.values(RUBRIC_CODES).every((level) => level === "warning"));
-    assert.deepEqual(Object.keys(RUBRIC_CODES).sort(), ["rubric_axis_question", "rubric_lead_sentence", "rubric_number_density", "rubric_sentence_length", "rubric_term_ceiling"]);
+    assert.deepEqual(Object.keys(RUBRIC_CODES).sort(), ["rubric_axis_question", "rubric_key_point_name", "rubric_lead_sentence", "rubric_number_density", "rubric_sentence_length", "rubric_term_ceiling"]);
   });
 });
 
@@ -157,6 +164,100 @@ describe("rubric_number_density (K16)", () => {
     const issues = run(discoverer("A year has 365 days.", { second: "A week has 7 days, a decade 10 years and a century 100 years." }), "discoverer").filter((i) => i.code === "rubric_number_density");
     assert.equal(issues.length, 1);
     assert.match(issues[0]!.message, /g2/);
+  });
+});
+
+describe("SK-135 miễn bằng dòng > (K1, K3, K16)", () => {
+  const boldLead = "A star shines by **fusion**. It is hot.";
+  const lead = (text: string, group: "scientist" | "discoverer" = "scientist") => {
+    const exempted: string[] = [];
+    const issues = run(text, group, new SeenText(), (code) => exempted.push(code)).filter((i) => i.code === "rubric_lead_sentence");
+    return { issues, exempted };
+  };
+  test("Scientist, lead: dòng '> K1:' hoặc '> K3:' hoặc tên mã trong khối đoạn thì miễn, không in, có đếm", () => {
+    for (const note of ["K1: câu đầu là cảnh quen, fusion đã có ở ý chính.", "K3: tên đứng sau lời tả.", "K1, K3: cả hai.", "SK-130 vòng 2, `rubric_lead_sentence`: giữ vì quen."]) {
+      const { issues, exempted } = lead(scientist([{ en: boldLead, note }], { vocab: ["fusion"] }));
+      assert.equal(issues.length, 0, note);
+      assert.deepEqual(exempted, ["rubric_lead_sentence"], note);
+    }
+  });
+  test("Scientist, lead: không miễn khi dòng > ở khối đoạn khác, là dòng tự chấm K1–K16, hoặc là K16/K8", () => {
+    const other = lead(scientist([{ en: boldLead }, { en: "Stars are far.", note: "K1: chỉ cho đoạn hai." }], { vocab: ["fusion"] }));
+    assert.equal(other.issues.length, 1, "dòng ở đoạn p2 không miễn đoạn p1");
+    assert.equal(other.exempted.length, 0);
+    for (const note of ["K1–K16 (SK-130): trượt 0/16, K1 và K3 đạt.", "K16: chỉ một con số.", "K8: tên sau.", "Câu đầu là cảnh quen (K1)."]) {
+      assert.equal(lead(scientist([{ en: boldLead, note }], { vocab: ["fusion"] })).issues.length, 1, note);
+    }
+  });
+  test("Discoverer, lead: dòng > trong khối ô đầu miễn; ở khối ô sau thì không", () => {
+    const inFirst = lead(discoverer("We live on the crust, Earth's outside layer.", { vocab: ["crust"], second: "Under it is the mantle.", firstNote: "K3: giữ câu, tên crust đứng cuối." }), "discoverer");
+    assert.equal(inFirst.issues.length, 0);
+    assert.deepEqual(inFirst.exempted, ["rubric_lead_sentence"]);
+    const inSecond = lead(discoverer("We live on the crust, Earth's outside layer.", { vocab: ["crust"], second: "Under it is the mantle.", secondNote: "K3: giữ câu." }), "discoverer");
+    assert.equal(inSecond.issues.length, 1);
+  });
+  test("K16: '> K16:' hoặc tên mã miễn (Scientist theo đoạn, Discoverer theo ô); tự chấm K1–K16 không miễn", () => {
+    const two = "Stars live for about 10 billion years. Some live only 3 million years.";
+    const count = (text: string, group: "scientist" | "discoverer") => {
+      const exempted: string[] = [];
+      const issues = run(text, group, new SeenText(), (code) => exempted.push(code)).filter((i) => i.code === "rubric_number_density");
+      return { issues: issues.length, exempted: exempted.filter((code) => code === "rubric_number_density").length };
+    };
+    assert.deepEqual(count(scientist([{ en: two, note: "K16: hai số, cả hai đều có mốc." }]), "scientist"), { issues: 0, exempted: 1 });
+    assert.deepEqual(count(scientist([{ en: two, note: "rubric_number_density: một số thật." }]), "scientist"), { issues: 0, exempted: 1 });
+    assert.deepEqual(count(scientist([{ en: two, note: "K1–K16 (SK-130): K16 đạt." }]), "scientist"), { issues: 1, exempted: 0 });
+    assert.deepEqual(count(scientist([{ en: two }, { en: "Stars glow.", note: "K16: ở đoạn khác." }]), "scientist"), { issues: 1, exempted: 0 });
+    const days = "A week has 7 days, a decade 10 years and a century 100 years.";
+    assert.deepEqual(count(discoverer("A year has 365 days.", { second: days, secondNote: "K16: ba mốc thời gian quen." }), "discoverer"), { issues: 0, exempted: 1 });
+    assert.deepEqual(count(discoverer("A year has 365 days.", { second: days, firstNote: "K16: ở ô khác." }), "discoverer"), { issues: 1, exempted: 0 });
+  });
+  test("exemptedBy: cú pháp", () => {
+    assert.equal(exemptedBy(["K1: x"], ["K1", "K3"], "rubric_lead_sentence"), true);
+    assert.equal(exemptedBy(["k3: x"], ["K1", "K3"], "rubric_lead_sentence"), true);
+    assert.equal(exemptedBy(["K13: x"], ["K1", "K3"], "rubric_lead_sentence"), false, "K13 không phải K1");
+    assert.equal(exemptedBy(["K1–K16 (x): y"], ["K1", "K16"], "rubric_number_density"), false);
+    assert.equal(exemptedBy(["K1 là cảnh quen"], ["K1"], "rubric_lead_sentence"), false, "không có dấu hai chấm");
+  });
+});
+
+describe("rubric_key_point_name (K8)", () => {
+  const oldEn = "Under the ground, the same rock is called magma.";
+  const oldVi = "Dưới lòng đất, loại đá ấy gọi là mác-ma.";
+  const newEn = "Deep under the ground, hot melted rock waits. We call it magma.";
+  const newVi = "Sâu dưới đất, đá nóng chảy chờ trào ra. Ta gọi nó là mác-ma.";
+  test("keyPointNamesOnly: bản cũ (be-mat-trai-dat/04 ý 2) bị bắt, bản mới không", () => {
+    assert.match(keyPointNamesOnly(oldEn) ?? "", /đặt tên.*chỉ còn 2 từ mô tả/);
+    assert.equal(keyPointNamesOnly(newEn), undefined);
+  });
+  test("keyPointNamesOnly: câu tả đủ rồi mới đặt tên, hay không có dạng đặt tên: không bắt; 'X is a Y' quá ngắn thì bắt", () => {
+    assert.equal(keyPointNamesOnly("Very big areas of land are called continents."), undefined);
+    assert.equal(keyPointNamesOnly("Hot melted rock, lava, flows out of a volcano."), undefined);
+    assert.equal(keyPointNamesOnly("A drought is a long time with too little rain."), undefined);
+    assert.equal(keyPointNamesOnly("Every sound starts with something shaking. We call it vibration."), undefined);
+    assert.ok(keyPointNamesOnly("A volcano is a mountain."));
+    assert.ok(keyPointNamesOnly("This is called reflection."));
+    assert.ok(keyPointNamesOnly("Rocks are known as **minerals**."));
+  });
+  const doc = (en: string, vi: string, notes: string[] = []) => withPoints(discoverer("A crust is a layer.", { axis: true }), [[en, vi], ["Plates move slowly under us.", "Các mảng chuyển động chậm."]], notes);
+  test("validate Discoverer/Scientist: bản cũ có cảnh báo kèm số ý và dòng, bản mới không", () => {
+    for (const group of ["discoverer", "scientist"] as const) {
+      const text = group === "discoverer" ? doc(oldEn, oldVi) : withPoints(scientist([{ en: "Stars shine." }]), [[oldEn, oldVi]]);
+      const bad = run(text, group).filter((i) => i.code === "rubric_key_point_name");
+      assert.equal(bad.length, 1, group);
+      assert.equal(bad[0]!.severity, "warning");
+      assert.match(bad[0]!.message, /^ý 1:/);
+      assert.equal(bad[0]!.line, text.split("\n").findIndex((line) => line.startsWith("1.en:")) + 1);
+      const good = group === "discoverer" ? doc(newEn, newVi) : withPoints(scientist([{ en: "Stars shine." }]), [[newEn, newVi]]);
+      assert.equal(run(good, group).filter((i) => i.code === "rubric_key_point_name").length, 0, group);
+    }
+  });
+  test("miễn bằng '> K8:' hoặc tên mã dưới ## Ý chính, có đếm; dòng tự chấm K1–K16 không miễn; Explorer không áp", () => {
+    const exempted: string[] = [];
+    assert.equal(run(doc(oldEn, oldVi, ["K8: tên là chính ý này, bé cần nghe tên."]), "discoverer", new SeenText(), (code) => exempted.push(code)).filter((i) => i.code === "rubric_key_point_name").length, 0);
+    assert.deepEqual(exempted, ["rubric_key_point_name"]);
+    assert.equal(run(doc(oldEn, oldVi, ["rubric_key_point_name: giữ."]), "discoverer").filter((i) => i.code === "rubric_key_point_name").length, 0);
+    assert.equal(run(doc(oldEn, oldVi, ["K1–K16 (SK-131): K8 đạt."]), "discoverer").filter((i) => i.code === "rubric_key_point_name").length, 1);
+    assert.equal(run(doc(oldEn, oldVi), "explorer").filter((i) => i.code === "rubric_key_point_name").length, 0);
   });
 });
 

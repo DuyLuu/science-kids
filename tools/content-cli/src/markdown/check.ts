@@ -39,7 +39,7 @@ export type TopicResult = { dir: string; topic: Converted; lessons: Converted[];
 
 export type MdReport =
   | { ok: false; exit: 1 | 2; messages: string[] }
-  | { ok: true; root: string; topics: TopicResult[]; issues: MdIssue[]; files: number; rulesDisplay: string; topicSummaries: TopicSummary[]; topicSkipped: string[] };
+  | { ok: true; root: string; topics: TopicResult[]; issues: MdIssue[]; files: number; rulesDisplay: string; topicSummaries: TopicSummary[]; topicSkipped: string[]; rubricExempt: { file: string; line: number; code: string }[] };
 
 const isError = (issue: MdIssue) => issue.severity === "error";
 
@@ -102,6 +102,7 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
   const termsContext = new TermsContext(root, options.display, found.topics.map((topic) => topic.dir));
   /** _topic.md of topics whose topic-level rules did not run because the call had only some lessons. */
   const topicSkipped: string[] = [];
+  const rubricExempt: { file: string; line: number; code: string }[] = [];
   for (const { entry, topic, lessons } of converted) {
     const docs = [topic, ...lessons];
     const files = new Set([...docs.map((conv) => conv.doc.display), ...entry.input.misnamed.map(options.display)]);
@@ -137,7 +138,7 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
       const group = String(topic.data.age_group);
       for (const conv of lessons) {
         if (isArchived(conv.doc)) continue;
-        for (const issue of checkRubric({ doc: conv.doc, group, terms: termsContext.forLesson(group, conv.doc) })) issues.push(issue);
+        for (const issue of checkRubric({ doc: conv.doc, group, terms: termsContext.forLesson(group, conv.doc), exempt: (code, line) => rubricExempt.push({ file: conv.doc.display, line, code }) })) issues.push(issue);
       }
     }
     // Topic-level rules need every lesson of the topic: a call on single lesson files skips them.
@@ -159,7 +160,7 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
     }
   }
   issues.sort((a, b) => Number(isError(b)) - Number(isError(a)) || (order.get(a.file) ?? 0) - (order.get(b.file) ?? 0) || a.line - b.line);
-  return { ok: true, root, topics, issues, files: callFiles.length + parsed.reduce((n, entry) => n + entry.input.misnamed.length, 0), rulesDisplay, topicSummaries, topicSkipped };
+  return { ok: true, root, topics, issues, files: callFiles.length + parsed.reduce((n, entry) => n + entry.input.misnamed.length, 0), rulesDisplay, topicSummaries, topicSkipped, rubricExempt };
 }
 
 /** rules.<group>.topic (SK-081), undefined when the group has none. */

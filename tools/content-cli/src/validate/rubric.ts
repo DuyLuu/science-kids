@@ -23,6 +23,7 @@ export const RUBRIC_CODES = {
   rubric_lead_sentence: "warning",
   rubric_axis_question: "warning",
   rubric_number_density: "warning",
+  rubric_key_point_name: "warning",
 } as const satisfies Record<string, "warning">;
 export type RubricCode = keyof typeof RUBRIC_CODES;
 
@@ -104,13 +105,78 @@ export function givesLengthReason(notes: readonly string[], sentence: string): b
   return notes.some((note) => quotes(note, sentence) || NAMED_LENGTH.test(note));
 }
 
+/**
+ * SK-135 K8: a key point whose main part is naming. A point has "naming shape" when one sentence
+ * says "is/are called X", "we call it X", "is known as X" or "is a/an X" (VI "gọi là", "được gọi là"
+ * are read with their EN twin, see below). It is flagged when, with the naming phrase and the
+ * term masked, fewer than KEY_POINT_MIN_CONTENT content words are left in the WHOLE point:
+ *   "Under the ground, the same rock is called magma."  -> ground, rock = 2  -> flagged
+ *   "Deep under the ground, hot melted rock waits. We call it magma." -> deep, ground, hot, melted, rock, waits = 6 -> ok
+ *   "Very big areas of land are called continents." -> big, areas, land = 3 -> ok
+ * Why this and not "one sentence with a definition shape": a point of two sentences whose first
+ * one describes is what K8 asks for (describe first, name second), and a long single sentence
+ * that names at the end ("Hot melted rock, lava, flows out ...") still tells the child a thing.
+ * What is left to say is the measure; 3 content words is the least that is still a picture
+ * ("big areas of land"). The VI twin is not scored on its own: it translates the same idea, and
+ * Vietnamese content words cannot be told apart without a word list.
+ */
+export const KEY_POINT_MIN_CONTENT = 3;
+const FUNCTION_WORDS = new Set(
+  ("a an the of in on at to from by with and or but it its this that these those same is are was were be been am do does did has have had we you he she they them us our your their i me my not no very so as for " +
+    "under over up down out into onto about around also too just can will would may might could should one ones thing things there here when what which who how why if then than each every all some any more most other another such like " +
+    "called call known name named")
+    .split(" "),
+);
+const NAMING = /\b(?<call>(?:is|are|was|were)\s+called|we\s+call(?:\s+(?:it|them|this|these|that|those))?|(?:is|are)\s+known\s+as)\b[^.!?]*|\b(?<isa>(?:is|are)\s+(?:a|an))\b/i;
+
+/** The reason a key point is mostly a name, or undefined. */
+export function keyPointNamesOnly(en: string): string | undefined {
+  const text = plainText(en);
+  const bold = boldPhrases(en);
+  let content = 0;
+  let naming: string | undefined;
+  for (const sentence of sentencesOf(text)) {
+    const match = NAMING.exec(sentence);
+    let rest = sentence;
+    if (match) {
+      naming ??= match[0].trim();
+      // "is called magma", "we call it magma", "is known as ...": mask the phrase and the term it brings.
+      // "X is a/an Y" describes with its predicate, so only the verb is masked (X and Y both count).
+      rest = match.groups?.isa ? sentence.replace(match[0], " ") : sentence.slice(0, match.index);
+    }
+    for (const phrase of bold) rest = rest.split(phrase).join(" ");
+    content += (rest.toLowerCase().match(/[\p{L}][\p{L}'-]*/gu) ?? []).filter((word) => !FUNCTION_WORDS.has(word)).length;
+  }
+  if (naming === undefined || content >= KEY_POINT_MIN_CONTENT) return undefined;
+  return `ý chính chủ yếu là đặt tên ("${naming.slice(0, 40)}"), chỉ còn ${content} từ mô tả khi che thuật ngữ`;
+}
+
+/**
+ * SK-135: a place is exempt when a `>` line of the same block starts with the K code and a colon
+ * ("> K1: …", "> K3: …", "> K16: …", "> K8: …"; "> K1, K3: …" too) or names the code ("rubric_lead_sentence").
+ * The self-grade line "> K1–K16 (…)" is neither: no colon after the code.
+ */
+export function exemptedBy(notes: readonly string[], marks: readonly string[], codeName: string): boolean {
+  return notes.some((note) => {
+    if (note.includes(codeName)) return true;
+    const head = /^\s*((?:K\d+\s*(?:,|\/|và|and)\s*)*K\d+)\s*:/i.exec(note);
+    return head ? marks.some((mark) => new RegExp(`\\b${mark}\\b`, "i").test(head[1]!)) : false;
+  });
+}
+
 type Push = (line: number, code: RubricCode, message: string) => void;
 
-export type RubricOptions = { doc: ParsedMd; group: string; terms: LessonTerms };
+/** `exempt`: called for each place a `>` line silenced (SK-135), so the report can count them. */
+export type RubricOptions = { doc: ParsedMd; group: string; terms: LessonTerms; exempt?: (code: RubricCode, line: number) => void };
 
-export function checkRubric({ doc, group, terms }: RubricOptions): MdIssue[] {
+export function checkRubric({ doc, group, terms, exempt }: RubricOptions): MdIssue[] {
   const issues: MdIssue[] = [];
   const push: Push = (line, code, message) => issues.push({ file: doc.display, line, pointer: "", code, severity: RUBRIC_CODES[code], message });
+  /** push unless a `>` line of the block that starts below `blockFrom` exempts it. */
+  const pushUnlessExempt = (blockFrom: number, marks: readonly string[], line: number, code: RubricCode, message: string) => {
+    if (exemptedBy(noteTexts(doc, blockFrom), marks, code)) exempt?.(code, line);
+    else push(line, code, message);
+  };
   const ceiling = K14_CEILING[group];
 
   // K14: the new terms of the lesson (any group with a ceiling).
@@ -121,6 +187,15 @@ export function checkRubric({ doc, group, terms }: RubricOptions): MdIssue[] {
 
   const learn = doc.sections.find((section) => section.spec.kind === "learn");
   if (!learn || (group !== "scientist" && group !== "discoverer")) return issues;
+
+  // K8: the key points (## Ý chính); `> K8:` under the heading exempts the section.
+  const points = doc.sections.find((section) => section.spec.kind === "numbered" && section.spec.json === "key_points");
+  if (points) {
+    for (const entry of points.fields.filter((item) => /^\d+\.en$/.test(item.name))) {
+      const reason = keyPointNamesOnly(entry.value);
+      if (reason) pushUnlessExempt(points.line, ["K8"], entry.line, "rubric_key_point_name", `ý ${entry.name.split(".")[0]}: ${reason}: "${plainText(entry.value)}" (K8: mô tả trước, tên sau; che thuật ngữ thì ý vẫn phải còn nghĩa)`);
+    }
+  }
 
   // K5: the axis question line under ## Học / ## Đọc.
   const axis = blockLines(doc, learn.line).some((entry) => /^\s*>/.test(entry.text) && foldName(entry.text.replace(/^\s*>\s?/, "")).startsWith("cau hoi truc"));
@@ -153,10 +228,10 @@ export function checkRubric({ doc, group, terms }: RubricOptions): MdIssue[] {
       // K1, K3: the first sentence of the paragraph.
       const lead = leadSentence(en.value);
       const reasons = leadProblems(lead, vi ? leadSentence(vi.value) : "");
-      if (reasons.length > 0) push(en.line, "rubric_lead_sentence", `câu đầu đoạn ${child.key} ${reasons.join("; ")}: "${plainText(lead)}" (K1, K3: đoạn mở bằng điều bé đã biết, ý trước tên sau)`);
+      if (reasons.length > 0) pushUnlessExempt(child.line, ["K1", "K3"], en.line, "rubric_lead_sentence", `câu đầu đoạn ${child.key} ${reasons.join("; ")}: "${plainText(lead)}" (K1, K3: đoạn mở bằng điều bé đã biết, ý trước tên sau)`);
       // K16: one number per paragraph.
       const numbers = countedNumbers(text);
-      if (numbers.length > 1) push(en.line, "rubric_number_density", `đoạn ${child.key} có ${numbers.length} con số (${numbers.map((number) => number.text).join(", ")}); mỗi đoạn tối đa một, kèm mốc bé hình dung được (K16)`);
+      if (numbers.length > 1) pushUnlessExempt(child.line, ["K16"], en.line, "rubric_number_density", `đoạn ${child.key} có ${numbers.length} con số (${numbers.map((number) => number.text).join(", ")}); mỗi đoạn tối đa một, kèm mốc bé hình dung được (K16)`);
     }
   } else {
     const group1 = firstGroup(learn);
@@ -164,7 +239,7 @@ export function checkRubric({ doc, group, terms }: RubricOptions): MdIssue[] {
     if (group1 && sentence) {
       const sentenceVi = field(group1.fields, "sentence.vi");
       const reasons = leadProblems(sentence.value, sentenceVi?.value ?? "");
-      if (reasons.length > 0) push(sentence.line, "rubric_lead_sentence", `câu chính của ô đầu (${group1.key}) ${reasons.join("; ")}: "${plainText(sentence.value)}" (K1, K3: ô đầu nhắc lại điều bé đã biết)`);
+      if (reasons.length > 0) pushUnlessExempt(group1.line, ["K1", "K3"], sentence.line, "rubric_lead_sentence", `câu chính của ô đầu (${group1.key}) ${reasons.join("; ")}: "${plainText(sentence.value)}" (K1, K3: ô đầu nhắc lại điều bé đã biết)`);
     }
     for (const block of learn.blocks.filter((entry) => isType(entry, "explore_groups"))) {
       for (const child of block.children.filter((entry) => entry.type === "group")) {
@@ -172,7 +247,7 @@ export function checkRubric({ doc, group, terms }: RubricOptions): MdIssue[] {
         if (!main) continue;
         const examples = child.fields.filter((entry) => /^examples\.\d+\.en$/.test(entry.name)).map((entry) => entry.value);
         const numbers = countedNumbers([main.value, ...examples].map(plainText).join(" . "));
-        if (numbers.length > 1) push(main.line, "rubric_number_density", `ô ${child.key} có ${numbers.length} con số (${numbers.map((number) => number.text).join(", ")}); mỗi ô tối đa một, kèm mốc bé hình dung được (K16)`);
+        if (numbers.length > 1) pushUnlessExempt(child.line, ["K16"], main.line, "rubric_number_density", `ô ${child.key} có ${numbers.length} con số (${numbers.map((number) => number.text).join(", ")}); mỗi ô tối đa một, kèm mốc bé hình dung được (K16)`);
       }
     }
   }
