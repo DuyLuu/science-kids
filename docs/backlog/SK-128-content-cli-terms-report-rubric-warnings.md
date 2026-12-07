@@ -1,6 +1,6 @@
 # SK-128 · `content-cli`: báo cáo thuật ngữ theo thứ tự học (K14) + cảnh báo rubric trong `validate` (SK-125 bước 0)
 
-Trạng thái: done (tester 07/12) · Ngày: 2026-12-07 · Phụ trách: dev · Tester: tester
+Trạng thái: done `7dd9a71` (tester 07/12, vòng 2: vòng 1 đỏ 2 test — fixture 274 ký tự, D5 5,8 s; dev sửa, cache `SchemaWalker.resolve`, D5 4,3 s chạy chung) · Ngày: 2026-12-07 · Phụ trách: dev · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (K1, K5, K6, K14, K16; định nghĩa "thuật ngữ mới", luật đếm 1.1) và 6.5 (b); ticket gốc SK-125 (ước lượng giai đoạn 2, "Bước 0").
 
 ## Mục tiêu
@@ -64,6 +64,7 @@ Mọi mã mới là **warning** cho tới khi các lô SK-125 sửa xong (pm đ�
 ## Nợ (ticket sau, trước khi chuyển `rubric_*` sang error)
 - Cho phép miễn từng chỗ bằng dòng `>` (ví dụ `> K1: …`, `> K16: …`) cho `rubric_lead_sentence`, `rubric_number_density`, như K6 đã làm. Lô 1 còn 5 + 3 cảnh báo `rubric_lead_sentence` và 1 `rubric_number_density` đã có lý do `>` (pm miễn ở SK-130, SK-131).
 - Thứ tự học Scientist thành một trường dữ liệu (`syllabus.json`) thay hằng `LEARNING_ORDER`.
+- (pm 07/12, sau tester SK-131) Thêm cảnh báo K8 cho ý chính: ý có dạng định nghĩa ("is called", "we call", "gọi là") làm vế chính mà không có vế tả đứng trước (tester bắt `be-mat-trai-dat/04` ý 2 dù content-editor tự chấm 0/16; máy bắt được thì đỡ một vòng).
 - `npm test` toàn bộ chưa chạy một lần liền mạch (swap); tester chạy khi commit.
 
 ## Câu hỏi còn mở

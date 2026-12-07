@@ -1,6 +1,6 @@
 # SK-130 · Lô 1 Scientist: viết lại #2 *Các vì sao và vũ trụ* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: done (tester 07/12) · Ngày: 2026-12-07 · Phụ trách: content-editor (A: bài 1–4 + `_topic.md`; B: bài 5–8) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done `87c40a0` (tester 07/12, vòng 1) · Ngày: 2026-12-07 · Phụ trách: content-editor (A: bài 1–4 + `_topic.md`; B: bài 5–8) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, luật phân loại 4 bậc, luật ghép câu đầu đoạn cuối 6.2); `docs/audit/sk-125-mau-truoc-sau.md` bài 1 (bản mẫu bài sao, Duy gật 07/12); `docs/audit/sk-125-ra-mau-scientist.md`; `content/scientist/cac-vi-sao-va-vu-tru/_topic.md` (luật chủ đề: không "fire", "lửa", "cháy", "burn" cho sao; "năm ánh sáng" chỉ ở bài 6; không nhìn Mặt Trời; thí nghiệm không lửa/nến); SK-128 (báo cáo `content-cli terms`); SK-129 (trần ký tự đoạn đọc); ticket gốc SK-125 (ước lượng, nhịp lô).
 
 ## Mục tiêu

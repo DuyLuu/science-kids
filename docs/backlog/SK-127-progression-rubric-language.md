@@ -1,6 +1,6 @@
 # SK-127 · `syllabus-progression.md` mục 7, 8 theo rubric K1–K16 (SK-125 bước 0)
 
-Trạng thái: done (tester 07/12) · Ngày: 2026-12-07 · Phụ trách: pm · Tester: tester (review diff, commit)
+Trạng thái: done `fcefa58` (tester 07/12) · Ngày: 2026-12-07 · Phụ trách: pm · Tester: tester (review diff, commit)
 Nguồn: `docs/learning-philosophy.md` mục 6.5; `docs/cho-duy.md` mục 13 (13e); ticket gốc SK-125.
 
 ## Mục tiêu

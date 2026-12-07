@@ -1,6 +1,6 @@
 # SK-126 · `content/TEMPLATE.md` theo rubric K1–K16 (SK-125 bước 0)
 
-Trạng thái: done (tester 07/12) · Ngày: 2026-12-07 · Phụ trách: content-editor · Tester: tester (review diff, commit)
+Trạng thái: done `5320488` (tester 07/12) · Ngày: 2026-12-07 · Phụ trách: content-editor · Tester: tester (review diff, commit)
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1) và 6.5; `docs/cho-duy.md` mục 13 (Duy 07/12 "Đúng, sửa hàng loạt"; 13e team quyết theo khuyến nghị); ticket gốc SK-125.
 
 ## Mục tiêu

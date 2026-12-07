@@ -983,6 +983,25 @@
           ],
           "chosen_at": "2026-12-04T06:18:38.552Z"
         },
+        "Biển trải dài mãi. Biển chứa nhiều nước nhất.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "biển trải dài mãi biển chứa nhiều nước nhất",
+            "biển trải dài mãi biển chứa nhiều nước nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.739Z"
+        },
         "Biển tô xanh dương, nên quả địa cầu xanh nhiều nhất.": {
           "variant": 2,
           "flags_before": [
@@ -1522,6 +1541,25 @@
             4
           ],
           "chosen_at": "2026-12-03T02:16:25.481Z"
+        },
+        "Bê-tên-giơ ở rất xa ta, xa hơn Mặt Trời rất nhiều.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bê tên dơ ở rất xa ta xa hơn mặt trời rất nhiều",
+            "bê tên dơ ở rất xa ta xa hơn mặt trời rất nhiều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.043Z"
         },
         "Bên bờ ao, ếch giữ được làn da luôn ẩm.": {
           "variant": 1,
@@ -3177,6 +3215,27 @@
             4
           ],
           "chosen_at": "2026-11-19T23:12:23.947Z"
+        },
+        "Bảy ngôi sao sáng tạo thành một hình mẫu giống cái muôi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "bảy ngôi sao sáng tạo thành một hình mẫu giống cái môi",
+            "bảy ngôi sao sáng tạo thành một hình mẫu giống cái mui"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.028Z"
         },
         "Bầu trời này ửng cam và đỏ.": {
           "variant": 4,
@@ -13064,6 +13123,44 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.481Z"
         },
+        "Các ngôi sao có đổi khác, nhưng rất chậm. Em cũng không thấy cây lớn lên trong một đêm.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các ngôi sao có đổi khác nhưng rất chậm em cũng không thấy cây lớn lên trong một đêm",
+            "các ngôi sao có đổi khác nhưng rất chậm em cũng không thấy cây lớn lên trong một đêm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:04.992Z"
+        },
+        "Các ngôi sao cùng mọc và cùng lặn. Nên hình sao giữ nguyên hình dạng.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các ngôi sao cùng mọc và cùng lặn nên hình sao giữ nguyên hình dạng",
+            "các ngôi sao cùng mọc và cùng lặng nên hình sao giữ nguyên hình dạng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.028Z"
+        },
         "Các ngôi sao hình thành, phình to và tàn đi. Chỉ là mất hàng triệu, hàng tỉ năm.": {
           "variant": 1,
           "flags_before": [
@@ -13105,6 +13202,25 @@
             4
           ],
           "chosen_at": "2026-12-03T03:08:02.091Z"
+        },
+        "Các ngôi sao đêm nào trông cũng giống nhau. Vậy chúng có mãi mãi giữ nguyên như vậy không? Không đâu! Mỗi ngôi sao có một câu chuyện cuộc đời. Nó ra đời. Nó sáng rất lâu. Rồi nó đổi khác.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các ngôi sao đêm nào trông cũng giống nhau vậy chúng có mãi mãi giữ nguyên như vậy không không đâu mỗi ngôi sao có một câu chuyện cuộc đời nó ra đời nó sáng rất lâu rồi nó đổi khác",
+            "các ngôi sao đêm nào trông cũng giống nhau vậy chúng có mãi mãi giữ nguyên như vậy không không đâu mỗi ngôi sao có một câu chuyện cuộc đời nó ra đời nó sáng rất lâu rồi nó đổi khác"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:04.982Z"
         },
         "Các nhà khoa học biết hàng nghìn loại khoáng vật. Thạch anh là một trong những loại phổ biến nhất. Ngày nào em cũng dùng vài loại khoáng vật. Muối ăn là khoáng vật ha-lít. Ruột bút chì phần lớn là khoáng vật than chì, chẳng có chút chì nào.": {
           "variant": 0,
@@ -13308,6 +13424,25 @@
             4
           ],
           "chosen_at": "2026-12-03T01:01:14.645Z"
+        },
+        "Các thiên hà đứng yên hay đang chuyển động? Gần như tất cả đều đang rời xa ta. Thiên hà càng ở xa thì đi càng nhanh. Ánh sáng của chúng là bằng chứng: nó trông đỏ hơn. Vậy cả vũ trụ đang nở ra.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các thiên hà đứng yên hay đang chuyển động gần như tất cả đều đang rời xa ta thiên hà càng ở xa thì đi càng nhanh ánh sáng của chúng là bằng chứng nó trông đỏ hơn vậy cả vũ trụ đang nở ra",
+            "các thiên hà đứng yên hay đang chuyển động gần như tất cả đều đang rời xa ta thiên hà càng ở xa thì đi càng nhanh ánh sáng của chúng là bằng chứng nó trông đỏ hơn vậy cả vũ trụ đang nở ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.060Z"
         },
         "Các tia nắng này cong hay thẳng?": {
           "variant": 2,
@@ -16349,6 +16484,25 @@
           ],
           "chosen_at": "2026-12-05T15:05:34.775Z"
         },
+        "Câu này đúng. Ta sống bên trong thiên hà của mình, nên các ngôi sao của nó ở khắp quanh ta.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "câu này đúng ta sống bên trong thiên hà của mình nên các ngôi sao của nó ở khắp quanh ta",
+            "câu này đúng ta sống bên trong thiên hà của mình nên các ngôi sao của nó ở khắp quanh ta"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.032Z"
+        },
         "Câu này đúng. Thiên Lang trông sáng hơn Ri-gen vì nó ở gần hơn nhiều.": {
           "variant": 4,
           "flags_before": [
@@ -18631,6 +18785,27 @@
           ],
           "chosen_at": "2026-11-14T22:28:07.901Z"
         },
+        "Có nhánh cong, như chong chóng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "có nhánh cong như trông trống",
+            "có nhánh công như trông trống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.040Z"
+        },
         "Có những con vật trong suốt, như con sứa này.": {
           "variant": 0,
           "flags_before": [
@@ -18729,6 +18904,27 @@
             4
           ],
           "chosen_at": "2026-12-05T05:37:50.488Z"
+        },
+        "Có những mảng tối chia cắt dải sáng. Những đám mây bụi khổng lồ chắn ánh sáng của sao, như một tấm rèm dày. Bụi che phần giữa thiên hà khỏi mắt ta. Vậy dải sáng chính là thiên hà của ta, nhìn từ bên trong.": {
+          "variant": 0,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [
+            "long_pause"
+          ],
+          "heard": [
+            "có những mảng tối chia cắt giải sáng những đám mây bụi khổng lồ trắng ánh sáng của sao như một tấm rèm dày bụi che phần giữa thiên hà khỏi mắt ta vậy giải sáng chính là thiên hà của ta nhìn từ bên trong",
+            "có những mảng tối chia cắt giải sáng những đám mây bụi khổng lồ trắng ánh sáng của sao như một tấm rèm dày bụi che phần giữa thiên hà khỏi mắt ta vậy giải sáng chính là thiên hà của ta nhìn từ bên trong"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.030Z"
         },
         "Có những tin trên dây thần kinh đi nhanh hơn cả ô tô đang chạy rất nhanh.": {
           "variant": 1,
@@ -21506,6 +21702,27 @@
           ],
           "chosen_at": "2026-11-14T22:28:07.871Z"
         },
+        "Dung nham nguội đi thì tạo ra đá mới và đất mới.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dung nham ngủi đi thì tạo ra đá mới và đất mới",
+            "dương nham ngụy đi thì tạo ra đá mới và đất mới"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.747Z"
+        },
         "Dung nham nguội đi và cứng lại. Một chất lỏng đã thành vật rắn.": {
           "variant": 1,
           "flags_before": [
@@ -21589,6 +21806,27 @@
             4
           ],
           "chosen_at": "2026-12-03T12:03:51.961Z"
+        },
+        "Dung nham sáng vì rất nóng. Sao cũng sáng vì lý do đó. Nhưng dung nham nguội rất nhanh. Sao thì không. Sâu trong ngôi sao, những hạt khí nhỏ xíu ghép vào nhau. Khi ghép lại, chúng toả ra nhiệt và ánh sáng. Khí ấy là nhiên liệu của sao, nên nó hao dần.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "long_pause"
+          ],
+          "heard": [
+            "dung nham sáng vì rất nóng sao cũng sáng vì lý do đó nhưng dung nham nguội rất nhanh sao thì không sâu trong ngôi sao những hạt khí nhỏ xíu ghép vào nhau khi ghép lại chúng tỏa ra nhiệt và ánh sáng khí ấy là nhiên liệu của sao nên nó hao dần",
+            "dung nham sáng vì rất nóng sao cũng sáng vì lý do đó nhưng dung nham nguội rất nhanh sao thì không sâu trong ngôi sao những hạt khí nhỏ xíu ghép vào nhau khi ghép lại chúng tỏa ra nhiệt và ánh sáng khí ấy là nhiên liệu của sao nên nó hao dần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:04.986Z"
         },
         "Dung nham trào ra từ núi lửa, không do bão.": {
           "variant": 2,
@@ -23129,6 +23367,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.934Z"
+        },
+        "Dưới lòng đất, loại đá ấy gọi là mác-ma.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dưới lòng đất loại đá ấy gọi là magma",
+            "dưới lòng đất loại đá ấy gọi là magma"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.746Z"
         },
         "Dưới lớp đất mặt là lớp đất nhạt màu hơn, ít mùn hơn.": {
           "variant": 2,
@@ -25200,6 +25459,25 @@
           ],
           "chosen_at": "2026-11-12T06:30:07.116Z"
         },
+        "Em nghĩ tới Sao Mộc. Nó có giống Trái Đất nhiều không?": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ tới sao mộc nó có giống trái đất nhiều không",
+            "em nghĩ tới sao mộc nó có giống trái đất nhiều không"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.053Z"
+        },
         "Em nghĩ tới Xa-ha-ra. Ở đó có nóng không? Có nhiều sinh vật không?": {
           "variant": 0,
           "flags_before": [
@@ -25684,6 +25962,27 @@
             4
           ],
           "chosen_at": "2026-12-03T08:03:08.468Z"
+        },
+        "Em nghĩ tới dãy các ngôi sao từ nguội tới nóng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "em nghĩ tới dãy các ngôi sao từ ngủi tới nóng",
+            "em nghĩ tới dãy các ngôi sao từ nguội tới nóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.013Z"
         },
         "Em nghĩ tới dòng nước chảy rất xa nhé.": {
           "variant": 2,
@@ -26822,6 +27121,25 @@
             4
           ],
           "chosen_at": "2026-12-02T13:51:25.478Z"
+        },
+        "Em nghĩ tới vỏ trứng nứt. Các mảnh của nó là các mảng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ tới vỏ chứng nứt các mảnh của nó là các mảng",
+            "em nghĩ tới vỏ trứng nứt các mảnh của nó là các mãn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.755Z"
         },
         "Em nghĩ tới vỏ ốc bị nước phủ lên nhé.": {
           "variant": 0,
@@ -30477,6 +30795,25 @@
           ],
           "chosen_at": "2026-11-10T02:15:02.132Z"
         },
+        "Em nhớ lại vì sao dung nham sáng trong bóng tối.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nhớ lại vì sao dung nham sáng trong bóng tối",
+            "em nhớ lại vì sao dung nham sáng trong bóng tối"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.002Z"
+        },
         "Em nhớ lại xem: thứ gì đã khoét nên Ngũ Đại Hồ từ rất lâu?": {
           "variant": 1,
           "flags_before": [
@@ -32317,6 +32654,25 @@
           ],
           "chosen_at": "2026-11-28T20:44:45.182Z"
         },
+        "Em xếp câu chuyện của một ngôi sao rất lớn theo thứ tự.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em xếp câu chuyện của một ngôi sao rất lớn theo thứ tự",
+            "em xếp câu chuyện của một ngôi sao rất lớn theo thứ tự"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:04.990Z"
+        },
         "Em xếp manh mối: khủng long ăn thực vật hay ăn thịt?": {
           "variant": 1,
           "flags_before": [
@@ -32584,6 +32940,25 @@
             4
           ],
           "chosen_at": "2026-12-04T05:57:33.668Z"
+        },
+        "Em đã bao giờ nối các chấm để thành một bức hình chưa? Từ xa xưa, người ta cũng làm vậy với các sao sáng. Một hình sao như thế gọi là chòm sao. Mỗi nơi thấy một hình khác. Cùng bảy ngôi sao, có người thấy cái gáo. Người khác thấy cái cày.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em đã bao giờ nối các chấm để thành một bức hình chưa từ xa xưa người ta cũng làm vậy với các sao sáng một hình sao như thế gọi là tròm sao mỗi nơi thấy một hình khác cùng bảy ngôi sao có người thấy cái gáo người khác thấy cái cày",
+            "em đã bao giờ nối các chấm để thành một bức hình chưa từ xa xưa người ta cũng làm vậy với các sao sáng một hình sao như thế gọi là tròm sao mỗi nơi thấy một hình khác cùng bảy ngôi sao có người thấy cái gáo người khác thấy cái cày"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.026Z"
         },
         "Em đã biết Mặt Trời to hơn Trái Đất rất nhiều. Nhưng to hơn bao nhiêu? Mặt Trời và Mặt Trăng ở xa tới đâu? Để tìm hiểu, ta có thể làm một mô hình tỉ lệ. Trong mô hình tỉ lệ, mọi thứ được thu nhỏ đi cùng một mức.": {
           "variant": 1,
@@ -36006,6 +36381,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.980Z"
         },
+        "Hãy nghĩ tới con bọ bay ngang trước ngọn đèn. Nó chắn bớt ánh sáng, nên ngọn đèn trông tối hơn. Hành tinh cũng làm vậy trước ngôi sao của nó. Ngôi sao mờ đi một chút, rồi sáng lại. Ta gọi lần đi ngang này là sự đi qua.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hãy nghĩ tới con bọ bay ngang trước ngọn đèn nó trắng bớt ánh sáng nên ngọn đèn trông tối hơn hành tinh cũng làm vậy trước ngôi sao của nó ngôi sao mờ đi một chút rồi sáng lại ta gọi lần đi ngang này là sự đi qua",
+            "hãy nghĩ tới con bọ bay ngang trước ngọn đèn nó trắng bớt ánh sáng nên ngọn đèn trông tối hơn hành tinh cũng làm vậy trước ngôi sao của nó ngôi sao mờ đi một chút rồi sáng lại ta gọi lần đi ngang này là sự đi qua"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.048Z"
+        },
         "Hãy tưởng tượng bên trong Trái Đất nguội hẳn. Các mảng sẽ ra sao?": {
           "variant": 1,
           "flags_before": [
@@ -39388,6 +39782,27 @@
             4
           ],
           "chosen_at": "2026-12-05T05:57:23.420Z"
+        },
+        "Khi vũ trụ nguội đi, trọng lực tạo nên các ngôi sao và thiên hà.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "khi vũ trụ ngụy đi trọng lực tạo nên các ngôi sao và thiên hà",
+            "khi vũ trụ nguội đi trọng lực tạo nên các ngôi sao và thiên hà"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.057Z"
         },
         "Khi vũ trụ nở ra và nguội đi, trọng lực tạo nên các ngôi sao và thiên hà.": {
           "variant": 0,
@@ -43955,6 +44370,25 @@
           ],
           "chosen_at": "2026-12-05T23:52:48.951Z"
         },
+        "Lần mờ nghĩa là hành tinh đã chắn ánh sáng. Độ sâu cho biết cỡ, khoảng cách cho biết một vòng mất bao lâu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lần mờ nghĩa là hành tinh đã trắng ánh sáng độ sâu cho biết cỡ khoảng cách cho biết một vòng mất bao lâu",
+            "lần mờ nghĩa là hành tinh đã trắng ánh sáng độ sâu cho biết cỡ khoảng cách cho biết một vòng mất bao lâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.051Z"
+        },
         "Lần nguyệt thực nào bóng Trái Đất cũng cong": {
           "variant": 2,
           "flags_before": [
@@ -44127,6 +44561,25 @@
             4
           ],
           "chosen_at": "2026-11-09T09:10:02.282Z"
+        },
+        "Lớp manti giống lòng trắng trứng luộc. Nó nóng nhưng phần lớn vẫn rắn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lớp manti giống lòng trắng chứng luộc nó nóng nhưng phần lớn vẫn rắn",
+            "lớp manti giống lòng trắng trứng luộc nó nóng nhưng phần lớn vẫn rắn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.744Z"
         },
         "Lớp manti gần như toàn là đá rắn, nhưng nó chảy rất chậm.": {
           "variant": 0,
@@ -45740,6 +46193,28 @@
           ],
           "chosen_at": "2026-12-05T12:29:07.987Z"
         },
+        "Mác-ma": {
+          "variant": 1,
+          "flags_before": [
+            "asr",
+            "engine_retry"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "magma",
+            "tuyếp magma"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.749Z"
+        },
         "Mác-ma có trước. Khi mác-ma nguội đi, đá mác-ma hình thành.": {
           "variant": 1,
           "flags_before": [
@@ -46046,6 +46521,27 @@
             4
           ],
           "chosen_at": "2026-11-09T09:10:02.299Z"
+        },
+        "Mác-ma đẩy lên, như kem đánh răng trong tuýp.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mát mà đẩy lên như kem đánh răng trong tuyết",
+            "mát mà đẩy lên như kem đánh răng trong tuyếp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.754Z"
         },
         "Mái nhà cần đá không thấm nước, như đá phiến.": {
           "variant": 0,
@@ -49430,6 +49926,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.455Z"
         },
+        "Mọi ngoại hành tinh có giống Trái Đất không? Không! Nhiều hành tinh là quả cầu khí khổng lồ, như Sao Mộc. Ta gọi chúng là hành tinh khí khổng lồ. Vài hành tinh bằng đá, không quá nóng hay quá lạnh để có nước lỏng. Vài hành tinh ấy có thể hợp cho sự sống.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mọi ngoại hành tinh có giống trái đất không không nhiều hành tinh là quả cầu khí khổng lồ như sao mộc ta gọi chúng là hành tinh khí khổng lồ vài hành tinh bằng đá không quá nóng hay quá lạnh để có nước lỏng vài hành tinh ấy có thể hợp cho sự sống",
+            "mọi ngoại hành tinh có giống trái đất không không nhiều hành tinh là quả cầu khí khổng lồ như sao mộc ta gọi chúng là hành tinh khí khổng lồ vài hành tinh bằng đá không quá nóng hay quá lạnh để có nước lỏng vài hành tinh ấy có thể hợp cho sự sống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.050Z"
+        },
         "Mọi ngôi sao cùng màu": {
           "variant": 0,
           "flags_before": [
@@ -49448,6 +49963,27 @@
             4
           ],
           "chosen_at": "2026-12-03T01:01:14.660Z"
+        },
+        "Mọi ngôi sao em thấy trong đêm tối đều thuộc về thiên hà của ta. Dải Ngân Hà là một nhóm sao khổng lồ, được trọng lực giữ lại. Nó có hàng trăm tỉ ngôi sao. Mặt Trời chỉ là một, như một hạt thóc trên cả cánh đồng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mọi ngôi sao em thấy trong đêm tối đều thuộc về thiên hà của ta giải ngân hà là một nhóm sao khổng lồ được trọng lực giữ lại nó có hàng trăm tỷ ngôi sao mặt trời chỉ là một như một hạt thóc trên cả cánh đồng",
+            "mọi ngôi sao em thấy trong đêm tối đều thuộc về thiên hà của ta giải ngân hà là một nhóm sao khổng lồ được trọng lực giữ lại nó có hàng trăm tỷ ngôi sao mặt trời chỉ là một như một hạt thóc trên cả cánh đồng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.028Z"
         },
         "Mọi sinh vật ngày nay đều có tổ tiên từ rất lâu về trước. Ngựa ngày nay là hậu duệ của tổ tiên nhỏ bé bốn ngón ấy. Mèo nhà cũng là hậu duệ của mèo hoang. Nhưng vì sao mỗi con non lại hơi khác bố mẹ nó? Đó là câu hỏi tiếp theo để em khám phá.": {
           "variant": 0,
@@ -49469,6 +50005,28 @@
             4
           ],
           "chosen_at": "2026-12-05T07:14:34.510Z"
+        },
+        "Mọi thiên hà có cùng một hình không? Không! Có thiên hà, như của ta, có nhánh cong như chong chóng. Có thiên hà là khối bầu dục trơn như quả trứng. Ta gọi đó là thiên hà elip. Có thiên hà lộn xộn, không có hình rõ. Ta gọi đó là thiên hà không đều.": {
+          "variant": 1,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mọi thiên hà có cùng một hình không không có thiên hà như của ta có nhánh cong như trông trống có thiên hà là khối bầu dục trơn như quả trứng ta gọi đó là thiên hà ellipse có thiên hà lộn sộn không có hình rõ ta gọi đó là thiên hà không đều",
+            "mọi thiên hà có cùng một hình không không có thiên hà như của ta có nhánh cong như trông trống có thiên hà là khối bầu dục trơn như quả trứng ta gọi đó là thiên hà ellipse có thiên hà lộn sộn không có hình rõ ta gọi đó là thiên hà không đều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.035Z"
         },
         "Mỏ quặp là mỏ của loài chim săn những con vật lớn hơn.": {
           "variant": 0,
@@ -52306,6 +52864,27 @@
           ],
           "chosen_at": "2026-12-04T07:50:44.973Z"
         },
+        "Na nói đúng. Mình đào giếng trong đất rắn, nên vỏ Trái Đất là rắn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "na nói đúng mình đào diến trong đất rắn nên vỏ trái đất là rắn",
+            "na nói đúng mình đào diến trong đất rắn nên vỏ trái đất là rắn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.746Z"
+        },
         "Na nói đúng. Mưa ở nơi xa có thể làm sông này dâng lũ.": {
           "variant": 2,
           "flags_before": [
@@ -53654,6 +54233,48 @@
             4
           ],
           "chosen_at": "2026-12-02T23:59:57.343Z"
+        },
+        "Ngôi sao trông sáng cỡ nào phụ thuộc vào ánh sáng nó toả ra và khoảng cách.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ngôi sao trong sáng cỡ nào phụ thuộc vào ánh sáng nó tỏa ra và khoảng cách",
+            "ngôi sao trong sáng cỡ nào phụ thuộc vào ánh sáng nó tỏa ra và khoảng cách"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:04.997Z"
+        },
+        "Ngôi sao trông sáng cỡ nào phụ thuộc vào ánh sáng nó toả ra và khoảng cách. Sao đỏ có thể ở gần hơn nhiều. Hoặc nó là một sao khổng lồ toả ra rất nhiều ánh sáng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ngôi sao trong sáng cỡ nào phụ thuộc vào ánh sáng nó tỏa ra và khoảng cách sao đỏ có thể ở gần hơn nhiều hoặc nó là một sao khổng lồ tỏa ra rất nhiều ánh sáng",
+            "ngôi sao trong sáng cỡ nào phụ thuộc vào ánh sáng nó tỏa ra và khoảng cách sao đỏ có thể ở gần hơn nhiều hoặc nó là một sao khổng lồ tỏa ra rất nhiều ánh sáng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.019Z"
         },
         "Ngưng tụ": {
           "variant": 1,
@@ -55105,6 +55726,27 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.835Z"
         },
+        "Như bát canh nóng, vũ trụ non trẻ nguội dần khi lớn lên. Rồi trọng lực kéo khí thành những cục khổng lồ. Những ngôi sao đầu tiên sáng lên, rồi những thiên hà đầu tiên lớn dần. Việc này mất rất lâu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "như bát canh nóng vũ trụ non trẻ ngủi dần khi lớn lên rồi trọng lực kéo khí thành những cục khổng lồ những ngôi sao đầu tiên sáng lên rồi những thiên hà đầu tiên lớn dần việc này mất rất lâu",
+            "như bát canh nóng vũ trụ non trẻ ngủi dần khi lớn lên rồi trọng lực kéo khí thành những cục khổng lồ những ngôi sao đầu tiên sáng lên rồi những thiên hà đầu tiên lớn dần việc này mất rất lâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.060Z"
+        },
         "Như miếng bọt biển, … giữ lấy nước mưa.": {
           "variant": 2,
           "flags_before": [
@@ -55161,6 +55803,25 @@
             4
           ],
           "chosen_at": "2026-12-02T13:51:25.464Z"
+        },
+        "Nhưng ngoại hành tinh rất khó thấy. Hãy tưởng tượng con đom đóm bên ngọn đèn hải đăng sáng chói. Từ thật xa, em sẽ không thấy nó. Hành tinh như con đom đóm mờ, ngôi sao như ngọn đèn. Nên các nhà khoa học đi tìm manh mối.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nhưng ngoại hành tinh rất khó thấy hãy tưởng tượng con đom đóm bên ngọn đèn hải đăng sáng chói từ thật xa em sẽ không thấy nó hành tinh như con đom đóm mờ ngôi sao như ngọn đèn nên các nhà khoa học đi tìm manh mối",
+            "nhưng ngoại hành tinh rất khó thấy hãy tưởng tượng con đom đóm bên ngọn đèn hải đăng sáng chói từ thật xa em sẽ không thấy nó hành tinh như con đom đóm mờ ngôi sao như ngọn đèn nên các nhà khoa học đi tìm manh mối"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.046Z"
         },
         "Nhảy lò cò": {
           "variant": 2,
@@ -55533,6 +56194,27 @@
           ],
           "chosen_at": "2026-11-22T13:31:27.163Z"
         },
+        "Những cột đèn đường xếp thành hàng trông gần nhau khi nhìn từ xa. Thật ra, có cột ở xa phía sau cột khác nhiều. Các sao trong chòm sao cũng vậy. Trong chòm Lạp Hộ, sao Ri-gen ở xa ta hơn sao Bê-tên-giơ nhiều. Chúng chỉ xếp hàng khi nhìn từ Trái Đất.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "những cột đèn đường xếp thành hàng trông gần nhau khi nhìn từ xa thật ra có cột ở xa phía sau cột khác nhiều các sao trong tròm sao cũng vậy trong tròm lạp hộ sao ri chen ở xa ta hơn sao bê tên dơ nhiều chúng chỉ xếp hàng khi nhìn từ trái đất",
+            "những cột đèn đường xếp thành hàng trông gần nhau khi nhìn từ xa thật ra có cột ở xa phía sau cột khác nhiều các sao trong tròm sao cũng vậy trong tròm lạp hộ sao ri chen ở xa ta hơn sao bê tên dơ nhiều chúng chỉ xếp hàng khi nhìn từ trái đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.026Z"
+        },
         "Những hòn đá nào có lỗ nhỏ li ti?": {
           "variant": 0,
           "flags_before": [
@@ -55694,6 +56376,25 @@
             4
           ],
           "chosen_at": "2026-11-12T06:30:07.209Z"
+        },
+        "Những ngôi sao mới hình thành từ khí đó": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "những ngôi sao mới hình thành từ khí đó",
+            "những ngôi sao mới hình thành từ khí đó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:04.990Z"
         },
         "Những ngôi sao như Mặt Trời sáng khoảng mười tỉ năm. Khi khí hiđrô trong lõi sắp hết, ngôi sao phình to thành sao khổng lồ đỏ. Sau đó, nó thổi lớp khí bên ngoài ra vũ trụ. Chỉ còn lại một lõi nhỏ và nóng, gọi là sao lùn trắng.": {
           "variant": 1,
@@ -63873,6 +64574,25 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.466Z"
         },
+        "Rồi những ngôi sao đầu tiên ấy già đi và nổ tung. Khí của chúng toả ra khắp nơi. Từ đó có những ngôi sao mới, và hành tinh như Trái Đất. Ngày nay vũ trụ vẫn đang nở ra.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "rồi những ngôi sao đầu tiên ấy già đi và nổ tung khí của chúng tỏa ra khắp nơi từ đó có những ngôi sao mới và hành tinh như trái đất ngày nay vũ trụ vẫn đang nở ra",
+            "rồi những ngôi sao đầu tiên ấy già đi và nổ tung khí của chúng tỏa ra khắp nơi từ đó có những ngôi sao mới và hành tinh như trái đất ngày nay vũ trụ vẫn đang nở ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.062Z"
+        },
         "Rồi từ hạt phấn mọc ra một ống nhỏ đi xuống bầu nhuỵ. Trong bầu nhuỵ, mỗi noãn nhỏ nằm chờ. Khi phấn kết hợp với noãn, đó là sự thụ tinh. Mỗi noãn đã thụ tinh thành một hạt, còn bầu nhuỵ phình to thành quả. Khi hạt phát tán, vòng đời lại bắt đầu.": {
           "variant": 1,
           "flags_before": [
@@ -65029,6 +65749,25 @@
           ],
           "chosen_at": "2026-11-23T04:58:17.957Z"
         },
+        "Sao khổng lồ đỏ trong chòm Lạp Hộ": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sao khổng lồ đỏ trong tròm lạp hộ",
+            "sao khổng lồ đỏ trong tròm lạp hộ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.019Z"
+        },
         "Sao khổng lồ đỏ đến trước chặng cuối. Nó còn lớp khí để thổi đi.": {
           "variant": 0,
           "flags_before": [
@@ -65614,6 +66353,25 @@
           ],
           "chosen_at": "2026-12-05T05:03:32.807Z"
         },
+        "Siêu tân tinh tung khí ra vũ trụ. Trọng lực từ từ kéo khí ấy lại thành từng cục. Những cục đó có thể thành sao mới.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "siêu tân tinh tung khí ra vũ trụ trọng lực từ từ kéo khí ấy lại thành từng cục những cục đó có thể thành sao mới",
+            "siêu tân tinh tung khí ra vũ trụ trọng lực từ từ kéo khí ấy lại thành từng cục những cục đó có thể thành sao mới"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:04.995Z"
+        },
         "Siêu tân tinh tung khí và bụi khắp vũ trụ. Trọng lực từ từ kéo chúng lại thành từng cục. Những cục đó có thể thành sao và hành tinh mới.": {
           "variant": 1,
           "flags_before": [
@@ -66061,6 +66819,27 @@
             4
           ],
           "chosen_at": "2026-12-03T10:47:14.366Z"
+        },
+        "Sâu dưới đất, đá nóng chảy chờ trào ra. Ta gọi nó là mác-ma.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "sâu dưới đất đá nóng chảy trời chào ra ta gọi nó là mát ma",
+            "sầu dưới đất đá nóng chảy chờ chào ra ta gọi nó là mát ma"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T15:24:55.436Z"
         },
         "Sâu non của nó trông y hệt một cành cây nhỏ, nên chim bay ngang qua mà không thấy!": {
           "variant": 0,
@@ -68110,6 +68889,27 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.877Z"
+        },
+        "Ta theo dõi chòm Lạp Hộ, gần như nơi nào cũng thấy. Tháng Một, nó sáng cao trên trời buổi tối. Mỗi đêm nó mọc sớm hơn, nên trượt dần về phía tây. Tới tháng Sáu, ánh sáng chói của Mặt Trời che mất nó. Ta gọi đó là ánh chói. Vậy bầu trời buổi tối đổi theo cả năm.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "",
+            ""
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.026Z"
         },
         "Ta thấy một dải sao vì ta sống bên trong cái … dẹt của thiên hà.": {
           "variant": 1,
@@ -72572,6 +73372,27 @@
           ],
           "chosen_at": "2026-12-03T11:28:26.791Z"
         },
+        "Tiếp theo, em nghĩ tới ánh nắng đang sưởi ấm da em. Nhưng nó đã rời Mặt Trời từ khoảng tám phút trước. Ánh trăng tới ta nhanh hơn, vì Mặt Trăng ở gần hơn nhiều. Vật càng ở xa, ánh sáng của nó càng đi lâu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "tiếp theo em nghĩ tới ánh nắng đang sửa ấm da em nhưng nó đã rời mặt trời từ khoảng tám phút trước ánh trăng tới ta nhanh hơn vì mặt trăng ở gần hơn nhiều vật càng ở xa ánh sáng của nó càng đi lâu",
+            "tiếp theo em nghĩ tới ánh nắng đang sửa ấm da em nhưng nó đã rời mặt trời từ khoảng tám phút trước ánh trăng tới ta nhanh hơn vì mặt trăng ở gần hơn nhiều vật càng ở xa ánh sáng của nó càng đi lâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.040Z"
+        },
         "To xác không có nghĩa là ăn mồi to. Tôm tí hon rất nhỏ.": {
           "variant": 0,
           "flags_before": [
@@ -73041,6 +73862,27 @@
             4
           ],
           "chosen_at": "2026-12-02T22:31:11.701Z"
+        },
+        "Trong núi lửa bổ đôi, mác-ma ở sâu. Dung nham ở ngoài.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "trong núi lửa bổ đôi mát mà ở sâu dung nham ở ngoài",
+            "trong núi lửa bổ đôi mát mà ở sâu dung nham ở ngoài"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.752Z"
         },
         "Trong nước ao": {
           "variant": 1,
@@ -77478,6 +78320,27 @@
           ],
           "chosen_at": "2026-12-04T03:46:17.358Z"
         },
+        "Từ cần điền là ngoại hành tinh. Chúng quay quanh những ngôi sao khác, không phải Mặt Trời của ta.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "từ cơn điền là ngoại hành tinh chúng quay quanh những ngôi sao khác không phải mặt trời của ta",
+            "từ cơn điền là ngoại hành tinh chúng quay quanh những ngôi sao khác không phải mặt trời của ta"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.050Z"
+        },
         "Từ cần điền là ngoại hành tinh. Chúng quay quanh những ngôi sao ở rất xa ngoài Mặt Trời.": {
           "variant": 1,
           "flags_before": [
@@ -77517,6 +78380,25 @@
             4
           ],
           "chosen_at": "2026-12-05T15:05:34.719Z"
+        },
+        "Từ cần điền là nhiệt độ. Màu xanh lam là ánh sáng nóng nhất, nên sao xanh lam nóng nhất.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "từ cần điền là nhiệt độ màu xanh lam là ánh sáng nóng nhất nên sao xanh lam nóng nhất",
+            "từ cần điền là nhiệt độ màu xanh lam là ánh sáng nóng nhất nên sao xanh lam nóng nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.016Z"
         },
         "Từ cần điền là nhiệt độ. Màu xanh lam nghĩa là bề mặt nóng nhất.": {
           "variant": 4,
@@ -78150,6 +79032,25 @@
             4
           ],
           "chosen_at": "2026-12-03T03:08:02.079Z"
+        },
+        "Từ thật xa, thiên hà của ta giống một cái đĩa ăn cơm đang quay. Ta gọi hình dạng ấy là đĩa. Ở giữa có khối phồng sáng, quanh đó là các nhánh xoắn cong. Chưa tàu vũ trụ nào bay ra khỏi dải Ngân Hà. Vì vậy mọi hình cả thiên hà đều là hình vẽ.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "từ thật xa thiên hà của ta giống một cái đĩa ăn cơm đang quay ta gọi hình dạng ấy là đĩa ở giữa có khối phồng sáng quanh đó là các nhánh xoắn cong chưa tàu vũ trụ nào bay ra khỏi giải ngân hà vì vậy mọi hình cả thiên hà đều là hình vẽ",
+            "từ thật xa thiên hà của ta giống một cái đĩa ăn cơm đang quay ta gọi hình dạng ấy là đĩa ở giữa có khối phồng sáng quanh đó là các nhánh xoắn cong chưa tàu vũ trụ nào bay ra khỏi giải ngân hà vì vậy mọi hình cả thiên hà đều là hình vẽ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.030Z"
         },
         "Từ trước tới nay chỉ từng có một loại người: loài người chúng ta.": {
           "variant": 2,
@@ -80578,6 +81479,25 @@
           ],
           "chosen_at": "2026-11-10T16:09:30.429Z"
         },
+        "Vô số thiên hà": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vô số thiên hà",
+            "vô số thiên hà"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.063Z"
+        },
         "Vùi sâu, đá biến đổi": {
           "variant": 0,
           "flags_before": [
@@ -81294,6 +82214,46 @@
             4
           ],
           "chosen_at": "2026-12-04T11:45:54.449Z"
+        },
+        "Vậy khi em nhìn một ngôi sao, em thấy gì? Ánh sáng cũ! Nó rời sao Bê-tên-giơ từ rất lâu, trước cả khi các cụ của em ra đời. Giống một tấm ảnh cũ, nó cho thấy quá khứ. Có thể sao đó đã nổ tung từ lúc ấy.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vậy khi em nhìn một ngôi sao em thấy gì ánh sáng cũ nó rời sau bê tên dơ từ rất lâu trước cả khi các cụ của em ra đời giống một tấm ảnh cũ nó cho thấy quá khứ có thể sau đó đã nổ tung từ lúc ấy",
+            "vậy khi em nhìn một ngôi sao em thấy gì ánh sáng cũ nó rời sau bê tên dơ từ rất lâu trước cả khi các cụ của em ra đời giống một tấm ảnh cũ nó cho thấy quá khứ có thể sau đó đã nổ tung từ lúc ấy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.042Z"
+        },
+        "Vậy màu của một ngôi sao cho ta biết điều gì? Sao đỏ nguội nhất. Dù vậy, chúng vẫn nóng hơn dung nham nhiều. Sao trắng vàng như Mặt Trời nóng hơn. Sao xanh lam nóng nhất. Màu cho biết bề mặt ngôi sao nóng cỡ nào. Ta gọi độ nóng ấy là nhiệt độ.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vậy màu của một ngôi sao cho ta biết điều gì sao đỏ nguội nhất dù vậy chúng vẫn nóng hơn dung nham nhiều sao trắng vàng như mặt trời nóng hơn sao xanh lam nóng nhất màu cho biết bề mặt ngôi sao nóng cỡ nào ta gọi độ nóng ấy là nhiệt độ",
+            "vậy màu của một ngôi sao cho ta biết điều gì sao đỏ nguội nhất dù vậy chúng vẫn nóng hơn dung nham nhiều sao trắng vàng như mặt trời nóng hơn sao xanh lam nóng nhất màu cho biết bề mặt ngôi sao nóng cỡ nào ta gọi độ nóng ấy là nhiệt độ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.006Z"
         },
         "Vậy nhìn các ngôi sao là nhìn ngược về quá khứ. Ánh sáng từ sao Bê-tên-giơ đã rời nó từ hàng trăm năm trước. Ta thấy nó như nó đã từng là trong quá khứ, không phải đêm nay. Nếu hôm nay nó nổ tung, phải hàng trăm năm sau ta mới biết.": {
           "variant": 0,
@@ -88325,6 +89285,25 @@
           ],
           "chosen_at": "2026-11-12T06:30:07.140Z"
         },
+        "giống lòng trắng nằm dưới vỏ trứng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "giống lòng trắng nằm dưới vỏ trứng",
+            "giống lòng trắng nằm dưới vỏ trứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.739Z"
+        },
         "giống lòng trắng trứng": {
           "variant": 1,
           "flags_before": [
@@ -88344,6 +89323,44 @@
           ],
           "chosen_at": "2026-11-09T09:10:02.283Z"
         },
+        "giống lòng đỏ của quả trứng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "giống lòng đỏ của quả trứng",
+            "giống lòng đỏ của quả trứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.744Z"
+        },
+        "giống ngăn kéo bị kẹt bỗng trượt ra": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "giống ngăn kéo bị kẹt bỗng trượt ra",
+            "giống ngăn kéo bị kẹt bỗng trượt ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.755Z"
+        },
         "giống nhau: lúa và con chuột": {
           "variant": 1,
           "flags_before": [
@@ -88362,6 +89379,44 @@
             4
           ],
           "chosen_at": "2026-11-14T06:36:14.637Z"
+        },
+        "giống sáp nến nóng nguội đi và cứng lại": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "giống sáp nến nóng nguội đi và cứng lại",
+            "giống sáp nến nóng nguội đi và cứng lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.751Z"
+        },
+        "giống vỏ của quả trứng": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "giống vỏ của quả trứng",
+            "giống vỏ của quả trứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.739Z"
         },
         "giữ cỏ phủ mặt đất": {
           "variant": 2,
@@ -93012,6 +94067,27 @@
           ],
           "chosen_at": "2026-11-12T09:13:38.817Z"
         },
+        "nó đẩy lên, như kem đánh răng trong tuýp": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nó đẩy lên như kem đánh răng trong tuyết",
+            "nó đẩy lên như kem đánh răng trong"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.751Z"
+        },
         "nón cho ngày nắng": {
           "variant": 1,
           "flags_before": [
@@ -93069,6 +94145,25 @@
           ],
           "chosen_at": "2026-11-16T11:17:45.044Z"
         },
+        "nóng hơn lớp manti": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nóng hơn lớp manti",
+            "nóng hơn lớp manti"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.744Z"
+        },
         "nóng, mưa nhiều và xanh um": {
           "variant": 2,
           "flags_before": [
@@ -93087,6 +94182,25 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:44.959Z"
+        },
+        "nóng, nhưng phần lớn vẫn rắn": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nóng nhưng phần lớn vẫn rắn",
+            "nóng nhưng phần lớn vẫn rắn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.741Z"
         },
         "núi cao phủ tuyết": {
           "variant": 1,
@@ -93165,6 +94279,25 @@
             4
           ],
           "chosen_at": "2026-11-19T03:35:52.028Z"
+        },
+        "núi và cánh đồng": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "núi và cánh đồng",
+            "núi và cánh đồng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.734Z"
         },
         "núi đá vôi": {
           "variant": 1,
@@ -97042,6 +98175,25 @@
           ],
           "chosen_at": "2026-12-03T11:28:26.802Z"
         },
+        "tiếp theo: ở chính giữa có gì?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tiếp theo ở chính giữa có gì",
+            "tiếp theo ở chính giữa có gì"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.744Z"
+        },
         "to": {
           "variant": 0,
           "flags_before": [
@@ -99171,6 +100323,25 @@
           ],
           "chosen_at": "2026-11-29T19:29:50.373Z"
         },
+        "Ánh sáng của chúng đi rất lâu mới tới. Ta thấy quá khứ của chúng.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ánh sáng của chúng đi rất lâu mới tới ta thấy quá khứ của chúng",
+            "ánh sáng của chúng đi rất lâu mới tới ta thấy quá khứ của chúng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.059Z"
+        },
         "Ánh sáng giúp ta nhìn thấy, tạo ra bóng và cầu vồng thế nào?": {
           "variant": 2,
           "flags_before": [
@@ -99337,6 +100508,27 @@
             4
           ],
           "chosen_at": "2026-12-03T03:23:48.954Z"
+        },
+        "Ánh sáng đèn đường trông mờ hơn khi nhìn từ xa. Ngôi sao trông sáng cỡ nào, ta gọi đó là độ sáng. Sao Ri-gen toả ra nhiều ánh sáng hơn hẳn sao Thiên Lang. Nhưng sao Thiên Lang ở gần hơn, nên trông sáng hơn. Vậy màu chỉ cho biết độ nóng.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ánh sáng đèn đường trông mờ hơn khi nhìn từ xa ngôi sao trông sáng cỡ nào ta gọi đó là độ sáng sao ri chen tỏa ra nhiều ánh sáng hơn hẳn sao thiên lan nhưng sao thiên lan ở gần hơn nên trông sáng hơn vậy màu chỉ cho biết độ nóng",
+            "ánh sáng đèn đường trông mờ hơn khi nhìn từ xa ngôi sao trông sáng cỡ nào ta gọi đó là độ sáng sao ri chen tỏa ra nhiều ánh sáng hơn hẳn sao thiên lan nhưng sao thiên lan ở gần hơn nên trông sáng hơn vậy màu chỉ cho biết độ nóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.009Z"
         },
         "Ánh sáng, bóng và cầu vồng": {
           "variant": 9,
@@ -103618,6 +104810,25 @@
           ],
           "chosen_at": "2026-11-10T16:09:30.457Z"
         },
+        "Đáp án là khối bầu dục trơn. Thiên hà elip trông như một quả trứng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đáp án là khối bầu dục trơn thiên hà elip trông như một quả trứng",
+            "đáp án là khối bầu dục trơn thiên hà elip trông như một quả trứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.040Z"
+        },
         "Đáp án là kim cương. Kim cương ở bậc cao nhất của thang Mohs.": {
           "variant": 0,
           "flags_before": [
@@ -104179,6 +105390,25 @@
             4
           ],
           "chosen_at": "2026-11-12T09:13:38.821Z"
+        },
+        "Đáp án là nó nóng cỡ nào. Dung nham đổi màu khi nóng lên. Ngôi sao cũng vậy.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đáp án là nó nóng cỡ nào dung nham đổi màu khi nóng lên ngôi sao cũng vậy",
+            "đáp án là nó nóng cỡ nào dung nham đổi màu khi nóng lên ngôi sao cũng vậy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.011Z"
         },
         "Đáp án là nước. Mây là những giọt nước li ti.": {
           "variant": 0,
@@ -105478,6 +106708,27 @@
           ],
           "chosen_at": "2026-12-05T04:23:24.653Z"
         },
+        "Đâu là một thiên hà elip?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đâu là một thiên hà ellipse",
+            "đâu là một thiên hà elip"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.036Z"
+        },
         "Đâu là những ví dụ về chọn lọc tự nhiên?": {
           "variant": 1,
           "flags_before": [
@@ -105790,6 +107041,27 @@
             4
           ],
           "chosen_at": "2026-12-02T13:51:25.396Z"
+        },
+        "Đêm trời quang, phần lớn các ngôi sao trông màu trắng. Nhìn kỹ nhé. Có sao hiện màu. Sao Bê-tên-giơ sáng màu đỏ cam. Sao Ri-gen sáng màu trắng xanh. Vậy các ngôi sao sáng nhiều màu.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đêm trời quang phần lớn các ngôi sao trong màu trắng nhìn kỹ nhé có sao hiện màu sao bê tên dơ sáng màu đỏ cam sao ri trên sáng màu trắng xanh vậy các ngôi sao sáng nhiều màu",
+            "đêm trời quang phần lớn các ngôi sao trong màu trắng nhìn kỹ nhé có sao hiện màu sao bê tên dơ sáng màu đỏ cam sao ri trên sáng màu trắng xanh vậy các ngôi sao sáng nhiều màu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.004Z"
         },
         "Đó là manh mối của khủng long ăn thịt. Em chạm vào để bỏ ra nhé.": {
           "variant": 1,
@@ -110402,6 +111674,25 @@
           ],
           "chosen_at": "2026-11-11T09:52:29.424Z"
         },
+        "Đúng rồi! Đám mây, cục khí, ngôi sao sáng, sao khổng lồ đỏ, rồi lõi nhỏ và nóng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi đám mây cục khí ngôi sao sáng sao khổng lồ đỏ rồi lõi nhỏ và nóng",
+            "đúng rồi đám mây cục khí ngôi sao sáng sao khổng lồ đỏ rồi lõi nhỏ và nóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:04.990Z"
+        },
         "Đúng rồi! Đôi tai nhỏ giúp cáo giữ ấm.": {
           "variant": 0,
           "flags_before": [
@@ -111305,6 +112596,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.839Z"
         },
+        "Đúng rồi. Lần mờ nghĩa là hành tinh đã chắn ánh sáng. Độ sâu cho biết cỡ, khoảng cách cho biết thời gian một vòng.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi lần mờ nghĩa là hành tinh đã chắn ánh sáng độ sâu cho biết cỡ khoảng cách cho biết thời gian một vòng",
+            "đúng rồi lần mờ nghĩa là hành tinh đã chắn ánh sáng độ sâu cho biết cỡ khoảng cách cho biết thời gian một vòng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.051Z"
+        },
         "Đúng rồi. Ma sát giữ đứt gãy, nên đá cong lại và tích năng lượng.": {
           "variant": 2,
           "flags_before": [
@@ -111999,6 +113309,25 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.298Z"
+        },
+        "Đúng rồi. Thiên hà elip là khối bầu dục trơn, như quả trứng, không có nhánh nào.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi thiên hà elip là khối bầu dục trơn như quả trứng không có nhánh nào",
+            "đúng rồi thiên hà elip là khối bầu dục trơn như quả trứng không có nhánh nào"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:03:05.039Z"
         },
         "Đúng rồi. Thiên hà elip là những khối bầu dục trơn gồm sao già.": {
           "variant": 1,
@@ -112947,6 +114276,25 @@
             4
           ],
           "chosen_at": "2026-11-09T09:10:02.310Z"
+        },
+        "Đảo Lý Sơn do núi lửa tạo ra từ rất lâu rồi. Ngày nay trên đảo vẫn còn những hố tròn lõm.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đảo lý sơn do núi lửa tạo ra từ rất lâu rồi ngày nay trên đảo vẫn còn những hố tròn lõm",
+            "đảo lý sơn do núi lửa tạo ra từ rất lâu rồi ngày nay trên đảo vẫn còn những hố tròn lõm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-07T13:21:39.755Z"
         },
         "Đảo có nước bao quanh, nhưng đảo vẫn là đất.": {
           "variant": 1,

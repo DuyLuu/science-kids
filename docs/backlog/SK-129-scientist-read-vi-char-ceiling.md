@@ -1,6 +1,6 @@
 # SK-129 · Đo lại trần ký tự VI đoạn đọc Scientist (~280) (SK-125 bước 0)
 
-Trạng thái: done (pm nghiệm thu 07/12; số đo kiểm lại bằng log `SK102 fit` ở lượt simulator SK-130) · Ngày: 2026-12-07 · Phụ trách: designer · Tester: pm nghiệm thu (số đo), tester xem lại ở lượt simulator của lô 1
+Trạng thái: done `7dd9a71` (pm nghiệm thu 07/12; tester đo trên iPhone 16 ở lượt SK-130: 40/40 đoạn Scientist #2 vừa, gap nhỏ nhất 30,3 pt, máy thật dư hơn mô hình ~4 pt) · Ngày: 2026-12-07 · Phụ trách: designer · Tester: pm nghiệm thu (số đo), tester xem lại ở lượt simulator của lô 1
 Nguồn: `docs/learning-philosophy.md` 6.5 (a); `content/TEMPLATE.md` dòng 341, 886 (EN ≈ ≤ 290, VI ≈ ≤ 270, "designer đo trên iPhone bật VI, SK-101 lượt 3"); `content/rules.json` `scientist.read_passage.paragraph_max_chars` `{en: 300, vi: 280}` (warning `read_paragraph_chars`).
 
 ## Mục tiêu

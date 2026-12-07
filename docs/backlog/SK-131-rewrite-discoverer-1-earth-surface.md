@@ -1,6 +1,6 @@
 # SK-131 · Lô 1 Discoverer: viết lại #1 *Bề mặt Trái Đất* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: done (tester 07/12) · Ngày: 2026-12-07 · Phụ trách: content-editor → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done `100c039` (tester 07/12, vòng 2: vòng 1 chặn K8 ý chính 2 bài 04) · Ngày: 2026-12-07 · Phụ trách: content-editor → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, phân loại 4 bậc, luật ghép cuối 6.2); `docs/audit/sk-125-mau-truoc-sau.md` bài 2 (bản mẫu bài trăng Discoverer, Duy gật 07/12); `docs/audit/sk-125-ra-mau-discoverer.md`; `content/discoverer/be-mat-trai-dat/_topic.md`; SK-128 (`content-cli terms`); ticket gốc SK-125.
 
 ## Mục tiêu
