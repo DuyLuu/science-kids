@@ -1,6 +1,6 @@
 # SK-125 · Giải thích cho trẻ: nguyên tắc "học sinh lớp 5", rubric K1–K16, rà mẫu, bài mẫu trước/sau
 
-Trạng thái: **giai đoạn 1 done `4806a59`** (07/12, Duy "Đúng, sửa hàng loạt") · **giai đoạn 2 in_progress**: bước 0 xong (SK-126 `5320488`, SK-127 `fcefa58`, SK-128 + SK-129 `7dd9a71`), lô 1 xong (SK-130 `87c40a0`, SK-131 `100c039`); lô 2 xong 08/12 (SK-133 `e390a26`, SK-134 `29cedbd`; kèm SK-132 `e91cb76`, SK-135 `503c519`); lô 3 xong 08/12 (SK-136 `703ba65`, SK-137 `802f204`); **46/164 bài**; kế: lô 4 Scientist #4 *Khí hậu trên Trái Đất*, lô D4 Discoverer #6 *Đá và đất* · Ngày: 2026-12-07 · Sửa: 2026-12-08 · Phụ trách: pm (triết lý, rubric, điều phối), content-editor (rà mẫu, bài mẫu) · Tester: pm nghiệm thu giai đoạn 1 (chỉ tài liệu, không có gì để chạy); tester từ giai đoạn 2
+Trạng thái: **giai đoạn 1 done `4806a59`** (07/12, Duy "Đúng, sửa hàng loạt") · **giai đoạn 2 in_progress**: bước 0 xong (SK-126 `5320488`, SK-127 `fcefa58`, SK-128 + SK-129 `7dd9a71`), lô 1 xong (SK-130 `87c40a0`, SK-131 `100c039`); lô 2 xong 08/12 (SK-133 `e390a26`, SK-134 `29cedbd`; kèm SK-132 `e91cb76`, SK-135 `503c519`); lô 3 xong 08/12 (SK-136 `703ba65`, SK-137 `802f204`); lô 4 xong 08/12 (SK-138 `8c4d063`, SK-139 `dee6e31`, SK-140 `0fe51ca`; kèm SK-141 `097c02c`, SK-142 `5fe9210`); **67/164 bài**, Discoverer pilot #1–#6 đã viết lại hết; kế: lô 5 Scientist #7 *Vòng đời và sinh sản*, lô D5 Discoverer #7 *Hệ Mặt Trời* · Ngày: 2026-12-07 · Sửa: 2026-12-08 · Phụ trách: pm (triết lý, rubric, điều phối), content-editor (rà mẫu, bài mẫu) · Tester: pm nghiệm thu giai đoạn 1 (chỉ tài liệu, không có gì để chạy); tester từ giai đoạn 2
 Nguồn: Duy 07/12 (nguyên văn dưới); [docs/learning-philosophy.md](../learning-philosophy.md) mục 1.3, 3.2, 3.3, 4, 6; `content/TEMPLATE.md` mục A; `syllabus-progression.md` mục 7, 8; bài `content/scientist/cac-vi-sao-va-vu-tru/01-sao-sinh-ra-va-chet-di.md`.
 
 > Duy 07/12, sau khi đọc bài trên máy thật: "cần review lại tất những bài học, đặc biệt là bên discover vs scientist. t thấy những giải thích, cách dẫn dắt đang khó hiểu? phải đặt vô ngữ cảnh là cho trẻ em, phải update vô philosophy là ngữ cảnh là có giải thích những thứ phức tạp cho học sinh lớp 5. cách dẫn truyện, xây dựng quiz, nội dung được đưa ra phải phù hợp."
@@ -152,6 +152,30 @@ Ticket đã mở (07/12):
   - chữ VI ASR nghe sai ở mọi seed ("trườn" → "trường") thì đổi từ đồng nghĩa sớm, đừng để người nghe tay;
   - build gói xong swap còn khoảng 0,3 GB: chờ hoặc đóng app khác trước khi ios-dev biên dịch.
 - **Nợ mới:** K11 nhẹ Sci 07 q5, thoi 03 q3, thoi 05 q3; `alt_words_en` 4 chỗ *Não bộ*; thoi 01 ý chính 1 hai câu (K9 nhẹ); *Thời tiết* 05 bỏ ví dụ nối *Đá và đất* bài 6 (nối lại ở lô D4); `plate` có trong `common-words-en.txt` nên máy không đếm (dev xem lại); `image_small` 6, `image_reused` 22 (*Não bộ* 16); `OnboardingUITests.testEveryGroupAndAnUnwrittenTopic` nghi đỏ từ trước vì cả 33 chủ đề đã soạn (cần ticket riêng).
+
+### Kết quả lượt 08/12 (lô 4)
+| Ticket | Commit | Ghi chú |
+| --- | --- | --- |
+| [SK-141](SK-141-content-cli-plate-k8-no-article.md) content-cli bỏ `plate` khỏi từ thường; K8 bắt "X is/are <thuật ngữ>" không mạo từ | `097c02c` | nợ đếm lô 3; chạy trước lô để số "trước" đúng |
+| [SK-138](SK-138-rewrite-scientist-4-climates.md) Scientist #4 *Khí hậu trên Trái Đất* (7 bài) | `8c4d063` | rubric 2 vòng, chữ 5 vòng (vòng 4, 5 chỉ rút ký tự và câu); nghiệm thu vòng 1 |
+| [SK-139](SK-139-rewrite-discoverer-6a-rocks-fossils.md) Discoverer #6a *Đá và đất* bài 01–07 | `dee6e31` | nối lại *Thời tiết* 05 ở bài 06; `palaeontologist` về bài lưu kho; nghiệm thu vòng 1 |
+| [SK-140](SK-140-rewrite-discoverer-6b-soils-inside-earth.md) Discoverer #6b *Đá và đất* bài 08–14 | `0fe51ca` | G4 với *Bề mặt Trái Đất* 03 ở bài 13, 14; nghiệm thu vòng 1 |
+| [SK-142](SK-142-onboarding-unwritten-topic-test.md) `OnboardingUITests` "Sắp có" đỏ từ 03/12 | `5fe9210` | đỏ từ `6d72a21` (SK-103); sửa bằng cờ DEBUG `-SKUnwrittenTopics` + unit test `Journey` |
+
+- **Bài đã sửa: 67 / 164** (Scientist 30/67, Discoverer 37/97). **Discoverer pilot #1–#6 (37 bài) đã viết lại hết**, kịp mốc nội dung 16/1/2027. Explorer chưa soi.
+- **Rubric trước → sau** (tự chấm; tester chấm lại 2 bài mỗi ticket trước TTS, soát K5, K8, K10, K13 mọi bài): Scientist #4 58/112 → 4/112 (nhẹ, K11 cần ảnh mới); *Đá và đất* 01–07 51/112 → 0/112; 08–14 khoảng 38/112 → khoảng 3/112 (nhẹ). Lỗi nặng tester bắt trước TTS (K4, K10, K8, K1/K3, K5, gợi ý lộ đáp án) đều sửa ở vòng 3.
+- **K14 máy:** Scientist #4 4·3·5·4·3·4·3 → 3·2·5·4·3·4·3 (bài 03 máy 5 / thật 4 do nhãn "Temperate: mild", nhận); *Đá và đất* 4·3·3·4·2·3·6·4·4·3·3·3·1·4 → 3·3·2·1·2·3·3·3·2·2·3·3·1·4 (bài 14 máy 4 / thật 3 do `earthquake waves`, nhận). Ngoài lô: Scientist không đổi; Discoverer 4 bài đổi trong trần (nhận). Bài vượt trần cả nhóm (máy): Scientist 15 → 15, Discoverer 25 → 20.
+- **Cảnh báo máy:** `rubric_*` Scientist #4 39 → 1, *Đá và đất* 26 → 1; `rubric_axis_question`, `age_words_en`, `hint_too_long`, `hint_names_position` của lô = 0 trước TTS. Toàn kho 959 → 884, 0 lỗi, miễn giữ 14.
+- **TTS:** EN 692, VI 669 clip mới (Scientist #4 249 / 247, *Đá và đất* 443 / 422); clip VI mới còn cờ 60 (Scientist 30 `asr` + 1 `long_pause`; *Đá và đất* 29 `asr`), `cho-duy.md` mục 8. VI Scientist 101 phút, VI *Đá và đất* 80 phút.
+- **Ảnh:** 2 ảnh Commons mới, Public domain (USDAgov nhựa cây cho `tray_amber_group`, BLMUtah cho `vocab.palaeontologist`); 6 hình giấy cắt mới + `q3_dry_river` vẽ lại (Scientist #4); `q3_biome` đổi khoá; `resin` thôi là khối từ vựng. Lệch khung 0, `same_as` chết 0.
+- **Gói:** phẳng `f4a748d74ea9` → `09a78b6c9f47`, tách `a3ae0e1fc31b` → `951240b8d1cd`; `khi-hau-tren-trai-dat` → `909a2fddab95`, `da-va-dat` → `0db442ffbe82`; bốn chủ đề đóng sẵn không đổi `version`, bundle 0 byte đổi ngoài manifest. Build, dry-run, check-pack (phẳng, remote), check-bundle exit 0. iPhone 16 (swap trống 1,38 GB trước boot): 17 UI test + 13 suite pass, fit Scientist #4 35/35 đoạn (gap nhỏ nhất 30,3 pt), SK116 0 lỗi; **không nợ simulator**.
+- **Bài học cho lô sau:**
+  - vòng sửa nhỏ (câu, nhãn) có thể đẩy đoạn qua 250 ký tự: đếm lại ký tự sau **mọi** vòng chữ, trước khi dev chạy TTS (lô này B1 dừng một lần vì 01:190 VI 255, 02:156 EN 251);
+  - chạy content-editor vòng 2 (lỗi máy) song song tester chấm rubric đỡ một vòng;
+  - `**` trong `text.vi:` là lỗi `md_bad_value`: content-editor soát trước khi giao;
+  - cùng một ảnh Commons phải cùng một `title` ở mọi file chọn ảnh (build lỗi một lần vì Torrey Pines hai tên);
+  - TTS VI Scientist ~100 phút mỗi chủ đề 7 bài: xếp TTS chạy nền sớm, test iOS chuẩn bị song song.
+- **Nợ mới:** K11 cần ảnh mới `khi-hau` 02:454, 04:611, 04:620, 05:450, 06:432 và `da-va-dat/14` q5; `da-va-dat/08:159` K4 (`explore_rock_bits`), `13:433` K9/K13; `image_small` 8, `image_reused` 14 ở *Đá và đất*; dev: cụm nhiều từ mà mọi từ đã gặp thì không tính K14; `trai-dat-chuyen-dong/01` máy 3 / thật 4 (`plates` đã gặp nghĩa "cái đĩa" ở Scientist #1); `discoverer/he-mat-troi/05:28` K8 ("The four nearest the Sun are rocky planets.") làm ở lô D5; phiên chạy test không có tool bấm VOLUME_DOWN (chỉ tắt tiếng bằng cờ SK-113).
 
 Lô Discoverer chia lại (pm 07/12): lô đầu của bảng dưới (#1 + #2 + #3) tách thành lô D1 = #1 (SK-131), lô D2 = #2 + #3. Lý do: lượt đầu kiểm cả quy trình (bước 0, pipeline, test) nên giữ lô nhỏ; chủ đề #1 nằm trong bundle đóng sẵn (SK-123) nên sửa sớm.
 

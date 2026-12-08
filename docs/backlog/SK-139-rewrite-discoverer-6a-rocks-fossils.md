@@ -1,6 +1,6 @@
 # SK-139 · Lô D4a Discoverer: viết lại #6 *Đá và đất* bài 01–07 (đá, hoá thạch) theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: in_progress · Ngày: 2026-12-08 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–07) → designer (ảnh mới nếu cần; `vocab.palaeontologist`) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: **done `dee6e31`** (08/12, pm nghiệm thu cuối file) · Ngày: 2026-12-08 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–07) → designer (ảnh mới nếu cần; `vocab.palaeontologist`) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8; `docs/audit/sk-125-mau-truoc-sau.md` bài 2 (giọng mẫu Discoverer, bài trăng, Duy gật 07/12); SK-131, SK-134, SK-137 (lô D1–D3: luật soạn đầy đủ, bài học); `content/discoverer/da-va-dat/_topic.md`; SK-128, SK-135, SK-141. Nợ chuyển từ SK-137: *Thời tiết* 05 bỏ ví dụ nối bài 06; nợ SK-134: `vocab.palaeontologist`.
 
 ## Mục tiêu
@@ -39,9 +39,9 @@ Bé Discoverer (lớp 2–4) đọc 7 bài đầu *Đá và đất* là hiểu: 
 - [x] Bài 06 có chỗ nối *Thời tiết* 05 đúng Quyết định đã ghi; câu Khởi động trỏ `recall_from` `thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet` chỉ hỏi điều bài đó còn dạy sau SK-137.
 - [x] `vocab.palaeontologist`: xử đúng Quyết định đã ghi; `khung-long/03` không còn khoá ảnh mồ côi; bài lưu kho không có `image_reuse_target_missing` mới; `validate` 0 lỗi.
 - [x] Ảnh mới (nếu có) đúng giấy phép, credit, không AI; không khoá mồ côi, không con trỏ chết (grep `same_as` chéo chủ đề trước khi gỡ).
-- [ ] `tts` EN + VI (VI trên đầu ra EN), `build` (phẳng + `--split`), `check-pack`, `check-bundle` exit 0; số clip mới ở Thảo luận; cờ ASR VI vào `docs/cho-duy.md` mục 8.
+- [x] `tts` EN + VI (VI trên đầu ra EN), `build` (phẳng + `--split`), `check-pack`, `check-bundle` exit 0; số clip mới ở Thảo luận; cờ ASR VI vào `docs/cho-duy.md` mục 8. (pm 08/12: theo log dev B1 lần 2 ở SK-140 và B2 ở SK-138.)
 - [x] Test iOS xanh: `KeyPointPicturesTests` (dòng `da-va-dat/lam-quen-voi-da`, `da-nao-cung-hon`, `da-nao-tham-nuoc`, `hoa-thach-hinh-thanh-the-nao`, và bài 02, 04, 06 nếu đổi ô ghép), `QuizWaveOneTests` (`hoa-thach-hinh-thanh-the-nao` q4 `order_sequence`), `SK047FlowUITests` (q4 bài 07), `SK047ShotsUITests` (`da-nao-cung-hon` nếu chạy), `SK116` quét bảng Discoverer của chủ đề; iPhone 16 (tắt tiếng) chơi trọn **một bài** của lô. Swap < 0,5 GB thì ghi nợ "chưa chạy simulator".
-- [ ] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9.
+- [x] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9.
 
 ## Phụ thuộc
 - SK-138, SK-140 song song; một lần build, một lượt simulator chung. SK-141 (máy đếm) trước pha A.
@@ -185,3 +185,8 @@ Chung SK-138 và SK-140: xem `dev pha B2` ở `SK-138` (số chung, `content_ver
 **B (một lượt, chung SK-138/139/140/142).** Swap trước boot: free 1 378,94 M (used 12 957 M, ≥ 0,5 GB); sau lượt free 915 M. Chỉ iPhone 16 `3E0435D8-…`, một lượt, tắt tiếng bằng `TEST_RUNNER_SK_MUTE_AUDIO=1` (không có tool điều khiển simulator nên không bấm VOLUME_DOWN), không build lại (không file nào của gói hay `apps/ios` mới hơn `.xctestrun` 20:32), đã `simctl shutdown` đúng máy này. Lệnh nguyên văn mục "ios-dev chuẩn bị" SK-138 (log `apps/ios/build/sk138-140.log`). Kết quả: `** TEST EXECUTE SUCCEEDED **`; 17 test XCTest (UI) pass, 0 fail; Swift Testing 13 suite ✔, 0 ✘ (LaunchOptions, BundledContent, ContentPack, Journey, LessonCovers, ArrangeFit, ArrangePack, PackVoice, PlayPack, OrderLock, Recap, KeyPointPictures, WordFitLayout) và `✔ Test unwrittenTopicsLayNothingWritten()` (cú pháp `()` chạy được). `DOES NOT FIT`: 0. `SK102 fit summary, 35 paragraphs`: mọi gap ≥ 30,3 pt; 5 đoạn chặt nhất (gap 30,3 pt, đều cùng thẻ 174–732): bài 1 đoạn 5 (EN 240 / VI 237), bài 2 đoạn 2 (238 / 240), bài 7 đoạn 1 (240 / 235), bài 7 đoạn 4 (234 / 224), bài 7 đoạn 5 (238 / 239); (các đoạn khác gap 40,7 pt, như bài 3 đoạn 5 243 / 236). `SK116 sweep scientist: 7 boards, 65 names, 0 problems`; `discoverer: 4 boards, 30 names, 0 problems` (env tới runner). Test chơi trọn đều pass: SK105 (bài 4, 6, 7, bản đồ, fit 35 đoạn), SK117 bài 7 giỏ và bài 14 `stack`, SK047Flow order và chart, Onboarding 2 test, golden path. Test đường bay giỏ (4 file chờ Duy) không đỏ: `testRocksLesson7BasketsToReward` pass 106 s.
 
 **Kết luận: ĐẠT** phần nội dung và test. `tts`/`build`/`check-pack`: theo log dev pha B2, tester không chạy lại.
+
+### pm nghiệm thu (08/12)
+- 10/10 tiêu chí đạt. Commit `dee6e31` (tester; gồm ghi chú `thoi-tiet-va-thien-tai/05`, file chọn ảnh `khung-long`, `mary-anning`, sửa `title` `nha-dia-chat-lam-gi.json`). `[CẦN KIỂM]` mới (H 3 mục, G 1 mục) đã vào `docs/cho-duy.md` mục 9; cờ ASR VI tính chung *Đá và đất* (29 clip mới còn cờ) đã vào mục 8.
+- Rubric: trượt 51/112 → 0/112. K14 máy 4·3·3·4·2·3·6 → 3·3·2·1·2·3·3 (không bài vượt trần 3). Ngoài lô 4 bài Discoverer đổi K14 trong trần, đã nhận (SK-140 Quyết định đã ghi). Chỗ nối *Thời tiết* 05 ở bài 06: đã nối lại (nợ lô 3 đóng). `vocab.palaeontologist`: không dạy ở bài đang hiện, ảnh dời về bài lưu kho `mary-anning`. Simulator: đã chạy, không nợ.
+- Nợ chuyển SK-125 lô 4: `image_small`/`image_reused` của chủ đề (tính chung với SK-140).

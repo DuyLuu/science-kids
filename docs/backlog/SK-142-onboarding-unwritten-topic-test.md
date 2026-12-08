@@ -1,6 +1,6 @@
 # SK-142 · `OnboardingUITests.testEveryGroupAndAnUnwrittenTopic` đỏ vì không còn chủ đề chưa soạn
 
-Trạng thái: in_progress · Ngày: 2026-12-08 · Phụ trách: tester (xác nhận) → ios-dev (sửa) · Tester: tester
+Trạng thái: **done `5fe9210`** (08/12) · Ngày: 2026-12-08 · Phụ trách: tester (xác nhận) → ios-dev (sửa) · Tester: tester
 Nguồn: SK-136 Thảo luận "ios-dev chuẩn bị" (`OnboardingUITests.swift:264`, `:276` đòi một chủ đề Discoverer chưa soạn và `new-moving-earth` chưa soạn; nay cả 33 chủ đề syllabus đều có `lesson_id`); SK-062 mục 7, SK-101 mục 7, SK-030 (lịch sử test); `docs/progress-2026-12-08.md` "Nợ mới".
 
 ## Mục tiêu
@@ -19,7 +19,7 @@ Bộ UI test Onboarding xanh trở lại mà vẫn kiểm được nhánh "Sắp
 - [x] `OnboardingUITests.testEveryGroupAndAnUnwrittenTopic` (hoặc test thay thế đặt tên rõ) pass trên iPhone 16 (tắt tiếng SK-113) trong lượt chung; nhánh "Sắp có" vẫn được kiểm (UI hoặc unit), ghi rõ ở đâu.
 - [x] Cờ DEBUG mới (nếu có) không lọt Release (`InfoPlistTests` hoặc kiểm tương đương), không đổi hành vi app thật.
 - [x] Không đụng 4 file đường bay thẻ chờ Duy (`PlayDragParts.swift`, `OneBasketSortStep.swift`, `SortStep.swift`, `BasketFlightTests.swift`).
-- [ ] Commit riêng một lần (mã SK-142). Swap < 0,5 GB lúc tới lượt thì không chạy simulator, giữ ticket `review` và ghi nợ.
+- [x] Commit riêng một lần (mã SK-142): `5fe9210`. Swap < 0,5 GB lúc tới lượt thì không chạy simulator, giữ ticket `review` và ghi nợ.
 
 ## Phụ thuộc
 - Lượt simulator chung với SK-138–SK-140. ios-dev sửa trước lượt build chung.

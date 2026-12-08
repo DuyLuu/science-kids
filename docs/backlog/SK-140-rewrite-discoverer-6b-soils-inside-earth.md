@@ -1,6 +1,6 @@
 # SK-140 · Lô D4b Discoverer: viết lại #6 *Đá và đất* bài 08–14 (đất, bên dưới lớp đất) theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: in_progress · Ngày: 2026-12-08 · Phụ trách: content-editor (I: bài 08–11; J: bài 12–14) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: **done `0fe51ca`** (08/12, pm nghiệm thu cuối file) · Ngày: 2026-12-08 · Phụ trách: content-editor (I: bài 08–11; J: bài 12–14) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: như SK-139; thêm `docs/audit/sk-125-ra-mau-discoverer.md` (bài 14 *Xuống tới lõi Trái Đất* là bài rà mẫu, gợi ý tốt "Think of the egg white in the egg model." `da-va-dat/14:58` nên giữ); `content/discoverer/be-mat-trai-dat/03` (SK-131 đã dạy vỏ, manti, nhân bằng mô hình quả trứng).
 
 ## Mục tiêu
@@ -28,9 +28,9 @@ Như SK-139 mục "Luật soạn" (trần Discoverer K14 ≤ 3, core 2–4, câu
 - [x] Không `id:` cũ bị đổi/xoá ngoài khối bỏ có lý do; `version` đúng quy ước.
 - [x] Bài 13, 14 có dòng tự chấm ghi cách xử G4 với *Bề mặt Trái Đất* 03 (nhắc lại ngắn, đào sâu gì).
 - [x] Ảnh mới (nếu có) đúng giấy phép, credit, không AI; không khoá mồ côi, không con trỏ chết.
-- [ ] `tts` EN + VI (VI trên đầu ra EN), `build`, `check-pack`, `check-bundle` exit 0 (chung SK-138, SK-139); số clip mới ở Thảo luận; cờ ASR VI vào `cho-duy.md` mục 8.
+- [x] `tts` EN + VI (VI trên đầu ra EN), `build`, `check-pack`, `check-bundle` exit 0 (chung SK-138, SK-139); số clip mới ở Thảo luận; cờ ASR VI vào `cho-duy.md` mục 8. (pm 08/12: theo log dev B1 lần 2 và B2.)
 - [x] Test iOS xanh: `KeyPointPicturesTests` (dòng `da-va-dat/dat-gom-nhung-gi`, `the-nao-la-dat-tot`, `duoi-lop-dat-la-gi`, `vo-trai-dat`, `xuong-toi-loi-trai-dat`, và bài 09, 11 nếu đổi ô ghép), `SK047FlowUITests` (`nuoc-tham-qua-dat-nao-nhanh-hon` q4 biểu đồ cột; `xuong-toi-loi-trai-dat` ~486), `SK117DiscovererPlayUITests.testRocksLesson14StackFiveToReward` (bài 14 `stack` 5 tầng, có ảnh nền), `SK047ShotsUITests` (bài 11 q4 nếu chạy), `SK089DeviceGapsUITests` nếu chạm; iPhone 16 (tắt tiếng) chơi trọn **một bài** của lô (đề xuất bài 14). Swap < 0,5 GB thì ghi nợ "chưa chạy simulator".
-- [ ] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9.
+- [x] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9.
 
 ## Phụ thuộc
 - SK-139 (bài 06 → bài 08; từ đã học bài 01–07), SK-138 song song; một lần build, một lượt simulator chung. SK-141 trước pha A.
@@ -465,3 +465,8 @@ Số chung, `content_version`, `version` 4 chủ đề đóng sẵn, bundle (0 b
 **B (một lượt, chung SK-138/139/140/142).** Swap trước boot: free 1 378,94 M (used 12 957 M, ≥ 0,5 GB); sau lượt free 915 M. Chỉ iPhone 16 `3E0435D8-…`, một lượt, tắt tiếng bằng `TEST_RUNNER_SK_MUTE_AUDIO=1` (không có tool điều khiển simulator nên không bấm VOLUME_DOWN), không build lại (không file nào của gói hay `apps/ios` mới hơn `.xctestrun` 20:32), đã `simctl shutdown` đúng máy này. Lệnh nguyên văn mục "ios-dev chuẩn bị" SK-138 (log `apps/ios/build/sk138-140.log`). Kết quả: `** TEST EXECUTE SUCCEEDED **`; 17 test XCTest (UI) pass, 0 fail; Swift Testing 13 suite ✔, 0 ✘ (LaunchOptions, BundledContent, ContentPack, Journey, LessonCovers, ArrangeFit, ArrangePack, PackVoice, PlayPack, OrderLock, Recap, KeyPointPictures, WordFitLayout) và `✔ Test unwrittenTopicsLayNothingWritten()` (cú pháp `()` chạy được). `DOES NOT FIT`: 0. `SK102 fit summary, 35 paragraphs`: mọi gap ≥ 30,3 pt; 5 đoạn chặt nhất (gap 30,3 pt, đều cùng thẻ 174–732): bài 1 đoạn 5 (EN 240 / VI 237), bài 2 đoạn 2 (238 / 240), bài 7 đoạn 1 (240 / 235), bài 7 đoạn 4 (234 / 224), bài 7 đoạn 5 (238 / 239); (các đoạn khác gap 40,7 pt, như bài 3 đoạn 5 243 / 236). `SK116 sweep scientist: 7 boards, 65 names, 0 problems`; `discoverer: 4 boards, 30 names, 0 problems` (env tới runner). Test chơi trọn đều pass: SK105 (bài 4, 6, 7, bản đồ, fit 35 đoạn), SK117 bài 7 giỏ và bài 14 `stack`, SK047Flow order và chart, Onboarding 2 test, golden path. Test đường bay giỏ (4 file chờ Duy) không đỏ: `testRocksLesson7BasketsToReward` pass 106 s.
 
 **Kết luận: ĐẠT** phần nội dung và test. `tts`/`build`/`check-pack`: theo log dev pha B2. Nợ K11 cần ảnh mới (pm đã ghi).
+
+### pm nghiệm thu (08/12)
+- 9/9 tiêu chí đạt. Commit `0fe51ca` (tester; gồm `QuizWaveOneTests.swift`, `SK117DiscovererPlayUITests.swift`). `[CẦN KIỂM]` mới (I, J, vòng 3 vỏ cam) đã vào `docs/cho-duy.md` mục 9; TTS *Đá và đất* cả chủ đề EN 443 / VI 422 clip mới, 29 clip VI mới còn cờ `asr` đã vào mục 8.
+- Rubric: trượt khoảng 38/112 → khoảng 3/112 (nhẹ). K14 máy 4·4·3·3·3·1·4 → 3·2·2·3·3·1·4 (bài 14 máy 4 / thật 3, đã nhận). Nhóm Discoverer vượt trần (máy) 25 → 20. Simulator: đã chạy, không nợ.
+- Nợ chuyển SK-125 lô 4: `08:159` K4 (`explore_rock_bits`), `13:433` K9/K13, `14` q5 K11 (cần ảnh mới); `image_small` 8, `image_reused` 14 (đất đỏ, mùn, bài 12, 14); dev: cụm nhiều từ mà mọi từ đã gặp thì không đếm K14 (`earthquake waves`).
