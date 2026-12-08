@@ -23,6 +23,11 @@ export class SeenText {
     }
   }
 
+  /** One word (stem key) written before, anywhere. */
+  hasWord(key: string): boolean {
+    return this.words.has(key);
+  }
+
   /** Every word of the phrase, in that order, written before. */
   has(keys: readonly string[]): boolean {
     if (keys.length === 0 || !keys.every((key) => this.words.has(key))) return false;
@@ -47,6 +52,11 @@ export type LessonTerms = {
   candidates: Candidate[];
   /** Candidates that were seen before (listed for the reader, not counted). */
   alreadySeen: Candidate[];
+  /**
+   * SK-145: multi-word candidates not counted because every word is plain (common / non-concept) or seen in an
+   * earlier lesson, and the lesson neither lists the phrase under Từ vựng nor writes it in bold.
+   */
+  compoundSeen: Candidate[];
   /** Words dropped from the count because every word is common or non-concept. */
   ignored: string[];
   strange: StrangeWord[];
@@ -94,6 +104,16 @@ export function isProperPhrase(keys: readonly string[], items: readonly TextItem
   return capital > 0 && lower === 0;
 }
 
+/**
+ * SK-145: a phrase of 2+ words whose every word is plain or already seen is not a new term, unless the lesson
+ * teaches it (Từ vựng) or marks it in bold ("rain shadow", "climate zone" stay counted; "earthquake waves" in
+ * running text does not).
+ */
+export function isSeenCompound(keys: readonly string[], sources: ReadonlySet<TermSource>, seen: SeenText, lists: WordLists): boolean {
+  if (keys.length < 2 || sources.has("bold") || sources.has("vocab")) return false;
+  return keys.every((key) => lists.common.has(key) || lists.nonConcept.has(key) || seen.hasWord(key));
+}
+
 export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): LessonTerms {
   const items = textItems(doc);
   const itemKeys = items.map((item) => ({ line: item.line, padded: ` ${phraseKeys(item.text).join(" ")} ` }));
@@ -126,6 +146,7 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
 
   const candidates: Candidate[] = [];
   const alreadySeen: Candidate[] = [];
+  const compoundSeen: Candidate[] = [];
   const proper: string[] = [];
   for (const [id, { mention, sources }] of merged) {
     const keys = id.split(" ");
@@ -138,14 +159,17 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
       continue;
     }
     const candidate: Candidate = { term: mention.phrase.toLowerCase(), keys, line: firstLine(keys, itemKeys, mention.line), sources: [...sources] };
-    (seen.has(keys) ? alreadySeen : candidates).push(candidate);
+    if (seen.has(keys)) alreadySeen.push(candidate);
+    else if (isSeenCompound(keys, sources, seen, lists)) compoundSeen.push(candidate);
+    else candidates.push(candidate);
   }
   const byLine = (a: { line: number }, b: { line: number }) => a.line - b.line;
   candidates.sort(byLine);
   alreadySeen.sort(byLine);
+  compoundSeen.sort(byLine);
 
   // Words that belong to a candidate phrase are not "other strange words".
-  const termWords = new Set([...candidates, ...alreadySeen].flatMap((candidate) => candidate.keys));
+  const termWords = new Set([...candidates, ...alreadySeen, ...compoundSeen].flatMap((candidate) => candidate.keys));
   const strangeByKey = new Map<string, StrangeWord>();
   for (const item of items) {
     for (const token of tokenize(item.text)) {
@@ -155,5 +179,5 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
       strangeByKey.set(key, { word: token.word.toLowerCase(), line: item.line });
     }
   }
-  return { proper, candidates, alreadySeen, ignored, strange: [...strangeByKey.values()].sort(byLine), items };
+  return { proper, candidates, alreadySeen, compoundSeen, ignored, strange: [...strangeByKey.values()].sort(byLine), items };
 }

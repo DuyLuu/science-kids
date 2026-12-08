@@ -59,6 +59,7 @@ export function renderTerms(view: TermsView): string {
     out.push("", `${file} · K14 máy ${count} (trần ${ceiling})${flag}`);
     out.push(`  thuật ngữ mới: ${count === 0 ? "(không)" : terms.candidates.map((candidate) => candidateLine(candidate, file)).join(", ")}`);
     if (terms.alreadySeen.length > 0) out.push(`  đã gặp ở bài trước (không tính): ${terms.alreadySeen.map((candidate) => candidate.term).join(", ")}`);
+    if (terms.compoundSeen.length > 0) out.push(`  cụm từ đã gặp, không tính: ${terms.compoundSeen.map((candidate) => candidate.term).join(", ")}`);
     if (terms.proper.length > 0) out.push(`  tên riêng (không tính; chỉ tính nếu Quiz hỏi tới): ${terms.proper.join(", ")}`);
     if (terms.ignored.length > 0) out.push(`  bỏ qua (từ thường): ${terms.ignored.join(", ")}`);
     const shown = terms.strange.slice(0, view.unknownLimit);
@@ -84,6 +85,7 @@ export function termsJson(view: TermsView): unknown {
     k14: terms.candidates.length,
     terms: terms.candidates.map((candidate) => ({ term: candidate.term, line: candidate.line, sources: candidate.sources })),
     already_seen: terms.alreadySeen.map((candidate) => candidate.term),
+    compound_seen: terms.compoundSeen.map((candidate) => candidate.term),
     proper_names: terms.proper,
     ignored: terms.ignored,
     strange: terms.strange.map((word) => ({ word: word.word, line: word.line })),

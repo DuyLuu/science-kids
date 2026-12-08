@@ -112,6 +112,35 @@ describe("analyze: thuật ngữ ứng viên", () => {
   });
 });
 
+describe("analyze: cụm nhiều từ mà từ nào cũng đã gặp (SK-145)", () => {
+  const group = (second: Parameters<typeof lessonMd>[0]) => {
+    const one = { group: "discoverer", topicSlug: "t", topicOrder: 1, topicRank: 1, lessonOrder: 1, file: "/x/01-a.md", doc: parse(lessonMd({ read: ["An **earthquake** shakes the ground. Rock moves in a **fault**. Waves of shaking spread."], vocab: ["earthquake", "fault"] }), "01-a.md") };
+    const two = { group: "discoverer", topicSlug: "t", topicOrder: 1, topicRank: 1, lessonOrder: 2, file: "/x/02-b.md", doc: parse(lessonMd(second), "02-b.md") };
+    return analyzeGroup([one, two], lists)[1]!.terms;
+  };
+  test("bỏ qua 'earthquake waves' (earthquake đã gặp, waves là từ thường), liệt kê ở compoundSeen", () => {
+    const terms = group({ read: ["Earthquake waves travel far."], cards: ["Earthquake waves"] });
+    assert.deepEqual(terms.candidates.map((c) => c.term), []);
+    assert.deepEqual(terms.compoundSeen.map((c) => c.term), ["earthquake waves"]);
+  });
+  test("vẫn tính cụm là khối từ vựng hoặc in đậm dù từng từ quen", () => {
+    const vocab = group({ read: ["Earthquake waves travel far."], vocab: ["earthquake waves"] });
+    assert.deepEqual(vocab.candidates.map((c) => c.term), ["earthquake waves"]);
+    assert.deepEqual(vocab.compoundSeen, []);
+    const bold = group({ read: ["**Earthquake waves** travel far."] });
+    assert.deepEqual(bold.candidates.map((c) => c.term), ["earthquake waves"]);
+  });
+  test("vẫn tính cụm có một từ chưa gặp", () => {
+    const terms = group({ read: ["Seismic waves travel far."], cards: ["Seismic waves"] });
+    assert.deepEqual(terms.candidates.map((c) => c.term), ["seismic waves"]);
+    assert.deepEqual(terms.compoundSeen, []);
+  });
+  test("từ lẻ không bị ảnh hưởng: một từ chưa gặp vẫn tính", () => {
+    const terms = group({ read: ["A **tsunami** is a big wave."] });
+    assert.deepEqual(terms.candidates.map((c) => c.term), ["tsunami"]);
+  });
+});
+
 describe("thứ tự học: bài sau không tính lại từ ở bài trước", () => {
   const lesson1 = (name: string) => ({ group: "scientist", topicSlug: "t", topicOrder: 1, topicRank: 1, lessonOrder: 1, file: `/x/${name}`, doc: parse(lessonMd({ read: ["A **nebula** is a cloud. A **comet** has a tail."], vocab: ["nebula", "comet"] }), name) });
   const lesson2 = { group: "scientist", topicSlug: "t", topicOrder: 1, topicRank: 1, lessonOrder: 2, file: "/x/02-b.md", doc: parse(lessonMd({ read: ["A **nebula** makes stars. A **quasar** is far."], vocab: ["nebula", "quasar"] }), "02-b.md") };
