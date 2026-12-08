@@ -226,6 +226,27 @@
           ],
           "chosen_at": "2026-12-03T12:48:26.168Z"
         },
+        "Ba con đúng: ong, muỗi và bướm đêm, vì chúng có bốn chặng với một chặng nhộng.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ba con đúng ong mũi và bướm đêm vì chúng có bốn chặn với một chặn nhộn",
+            "ba con đúng ong mũi và bướm đêm vì chúng có bốn chặn với một chặn nhộn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.481Z"
+        },
         "Ba con đúng: ong, muỗi và bướm đêm. Ấu trùng của chúng khác hẳn con lớn.": {
           "variant": 1,
           "flags_before": [
@@ -3984,6 +4005,25 @@
           ],
           "chosen_at": "2026-12-04T07:11:07.881Z"
         },
+        "Bọ rùa có bốn chặng như con bướm, nên nhộng đứng trước con trưởng thành.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bọ rùa có bốn chặn như con bướm nên nhộn đứng trước con trưởng thành",
+            "bọ rùa có bốn chặn như con bướm nên nhộn đứng trước con trưởng thành"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.474Z"
+        },
         "Bọ rùa dễ nhìn thấy, nhưng nhỏ hơn giun đất.": {
           "variant": 1,
           "flags_before": [
@@ -4108,6 +4148,27 @@
           ],
           "chosen_at": "2026-12-04T14:32:04.094Z"
         },
+        "Bọ xít bỏ qua chặng nhộng, nên nó không phải côn trùng có bốn chặng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "bọ xích bỏ qua chặn nhộn nên nó không phải côn trùng có bốn chặn",
+            "bỏ xích bỏ qua chặn nhộn nên nó không phải côn trùng có bốn chặn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.481Z"
+        },
         "Bọ xít non trông như bọ xít lớn thu nhỏ. Chúng lột xác, không có nhộng.": {
           "variant": 2,
           "flags_before": [
@@ -4166,6 +4227,25 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.612Z"
+        },
+        "Bố mẹ mang mồi về, vì nó chưa tự kiếm ăn được.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bố mẹ mang mồi về vì nó chưa tự kiếm ăn được",
+            "bố mẹ mang mồi về vì nó chưa tự kiếm ăn được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.488Z"
         },
         "Bỗng sợi dây đứt. Quả bóng sẽ bay theo hướng nào?": {
           "variant": 1,
@@ -4887,6 +4967,25 @@
           ],
           "chosen_at": "2026-11-27T08:17:41.213Z"
         },
+        "Chim bố mẹ giữ ấm cho trứng tới khi chim non nở. Cơ thể ấm của bố mẹ giống như tấm chăn phủ lên trứng. Việc này gọi là ấp trứng. Bên trong, chim non ăn noãn hoàng, kho thức ăn có sẵn. Thiếu hơi ấm, nó không lớn được.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim bố mẹ giữ ấm cho trứng tới khi chim non nở cơ thể ấm của bố mẹ giống như tấm chăn phủ lên trứng việc này gọi là ấp trứng bên trong chim non ăn noãn hoàng kho thức ăn có sẵn thiếu hơi ấm nó không lớn được",
+            "chim bố mẹ giữ ấm cho trứng tới khi chim non nở cơ thể ấm của bố mẹ giống như tấm chăn phủ lên trứng việc này gọi là ấp trứng bên trong chim non ăn noãn hoàng kho thức ăn có sẵn thiếu hơi ấm nó không lớn được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.435Z"
+        },
         "Chim bố mẹ giữ ấm cho trứng tới khi chim non nở. Việc này gọi là ấp trứng. Thiếu hơi ấm, chim non bên trong không lớn được. Chim non ăn noãn hoàng, kho thức ăn có sẵn trong trứng. Gà con nở sau khoảng ba tuần.": {
           "variant": 1,
           "flags_before": [
@@ -5237,6 +5336,25 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.962Z"
         },
+        "Chim không có sữa, nên chim non ăn noãn hoàng của mình.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim không có sữa nên chim non ăn noãn hoàng của mình",
+            "chim không có sữa nên chim non ăn noãn hoàng của mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.444Z"
+        },
         "Chim không có sữa. Chỉ loài thú mới có sữa.": {
           "variant": 0,
           "flags_before": [
@@ -5358,6 +5476,25 @@
             4
           ],
           "chosen_at": "2026-12-04T12:13:57.318Z"
+        },
+        "Chim non nào cũng nở ra giống nhau sao? Không. Chim sẻ non nở ra trụi lông, nhắm mắt. Bố mẹ mang mồi cho nó nhiều tuần. Rồi nó rời tổ, vẫn đang tập bay. Ta gọi nó là chim mới tập bay. Nhưng vịt con nở ra đã có lông tơ và đi được sau vài giờ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chim non nào cũng nở ra giống nhau sao không chim sẽ non nở ra trụi lông nhắm mắt bố mẹ mang mồi cho nó nhiều tuần rồi nó rời tổ vẫn đang tập bay ta gọi nó là chim mới tập bay nhưng vịt con nở ra đã có lông tơ và đi được sau vài giờ",
+            "chim non nào cũng nở ra giống nhau sao không chim sẽ non nở ra trụi lông nhắm mắt bố mẹ mang mồi cho nó nhiều tuần rồi nó rời tổ vẫn đang tập bay ta gọi nó là chim mới tập bay nhưng vịt con nở ra đã có lông tơ và đi được sau vài giờ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.438Z"
         },
         "Chim non xám nở ra": {
           "variant": 0,
@@ -6002,6 +6139,25 @@
           ],
           "chosen_at": "2026-12-08T11:00:27.914Z"
         },
+        "Chuồn chuồn bỏ qua chặng nhộng, nên chúng không để lại vỏ nhộng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chuồng chuồng bỏ qua chặn nhộn nên chúng không để lại vỏ nhộn",
+            "chuồng chuồng bỏ qua chặn nhộn nên chúng không để lại vỏ nhộn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.482Z"
+        },
         "Chuồn chuồn không có nhộng": {
           "variant": 1,
           "flags_before": [
@@ -6079,6 +6235,25 @@
             4
           ],
           "chosen_at": "2026-11-24T18:06:46.583Z"
+        },
+        "Chuồn chuồn non sống dưới nước và lớn lên. Ta gọi nó là thiếu trùng. Nó hoàn toàn không có chặng nhộng. Nó lột xác khi lớn, như khi ta lớn quá không mặc vừa áo cũ. Một ngày, nó bò lên thân cây, và chuồn chuồn trưởng thành chui ra.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chuồng chuồng non sống dưới nước và lớn lên ta gọi nó là thiếu trùng nó hoàn toàn không có chặn nhộng nó lột xác khi lớn như khi ta lớn quá không mặc vừa áo cũ một ngày nó bò lên thân cây và chuồng chuồng trưởng thành chui ra",
+            "chuồng chuồng non sống dưới nước và lớn lên ta gọi nó là thiếu trùng nó hoàn toàn không có chặn nhộng nó lột xác khi lớn như khi ta lớn quá không mặc vừa áo cũ một ngày nó bò lên thân cây và chuồng chuồng trưởng thành chui ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.468Z"
         },
         "Chuột chũi sống dưới đất, nên nó cũng đào đường hầm.": {
           "variant": 0,
@@ -6165,6 +6340,44 @@
             4
           ],
           "chosen_at": "2026-12-03T12:29:07.239Z"
+        },
+        "Chuột túi con sinh ra chỉ bé bằng hạt lạc. Tiếp theo, nó lớn lên ở đâu?": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chuột túi con sinh ra chỉ bé bằng hạt lạc tiếp theo nó lớn lên ở đâu",
+            "chuột túi con sinh ra chỉ bé bằng hạt lạc tiếp theo nó lớn lên ở đâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.425Z"
+        },
+        "Chuột, mèo và voi đều bắt đầu cuộc đời trong bụng mẹ. Nhưng chúng ở trong đó bao lâu? Chuột con ra đời sau khoảng ba tuần. Voi con phải chờ lâu hơn nhiều!": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chuột mèo và voi đều bắt đầu cuộc đời trong bụng mẹ nhưng chúng ở trong đó bao lâu chuột con ra đời sau khoảng ba tuần voi con phải chờ lâu hơn nhiều",
+            "chuột mèo và voi đều bắt đầu cuộc đời trong bụng mẹ nhưng chúng ở trong đó bao lâu chuột con ra đời sau khoảng ba tuần voi con phải chờ lâu hơn nhiều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.490Z"
         },
         "Chân": {
           "variant": 2,
@@ -7281,6 +7494,27 @@
           ],
           "chosen_at": "2026-12-04T06:18:38.549Z"
         },
+        "Chỉ con mẹ mới mang thai, nên hươu con thì không.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "chỉ con mẹ mới mang thai nên hưu con thì không",
+            "chỉ con mẹ mới mang thai nên hưu con thì không"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.493Z"
+        },
         "Chỉ còn cánh buồm trên cùng": {
           "variant": 0,
           "flags_before": [
@@ -8263,6 +8497,63 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.858Z"
+        },
+        "Con bò to hơn con mèo, nên bò mang thai lâu hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con bò to hơn con mèo nên bò mang thai lâu hơn",
+            "con bò to hơn con mèo nên bò mang thai lâu hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.492Z"
+        },
+        "Con bướm biến đổi qua bốn chặng, có chặng nhộng ở giữa.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con bướm biến đổi qua bốn chặn có chặn nhộn ở giữa",
+            "con bướm biến đổi qua bốn chặng có chặng nhộng ở giữa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.439Z"
+        },
+        "Con bướm có bốn chặng, trong đó có nhộng. Chuồn chuồn bỏ qua chặng nhộng. Thiếu trùng của nó sống dưới nước và lột xác để lớn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con bướm có bốn chặn trong đó có nhộn chuồng chuồng bỏ qua chặn nhộn thiếu trùng của nó sống dưới nước và lột xác để lớn",
+            "con bướm có bốn chặn trong đó có nhộn chuồng chuồng bỏ qua chặn nhộn thiếu trùng của nó sống dưới nước và lột xác để lớn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.483Z"
         },
         "Con bướm có bốn chặng: trứng, ấu trùng, nhộng và con trưởng thành. Chuồn chuồn chỉ có ba chặng, không có nhộng. Thiếu trùng của nó sống dưới nước và lớn lên bằng cách lột xác.": {
           "variant": 1,
@@ -9408,6 +9699,25 @@
           ],
           "chosen_at": "2026-11-24T18:06:46.583Z"
         },
+        "Con non lớn trong bụng mẹ nhiều tuần hay nhiều tháng trước khi ra đời.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con non lớn trong bụng mẹ nhiều tuần hay nhiều tháng trước khi ra đời",
+            "con non lớn trong bụng mẹ nhiều tuần hay nhiều tháng trước khi ra đời"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.486Z"
+        },
         "Con non thừa hưởng đặc điểm từ bố mẹ, nhưng mỗi con hơi khác. Những con thích nghi tốt nhất sống sót và sinh con. Qua rất nhiều thế hệ, chọn lọc tự nhiên làm cả nhóm hợp với nơi sống.": {
           "variant": 0,
           "flags_before": [
@@ -10132,6 +10442,25 @@
             4
           ],
           "chosen_at": "2026-11-12T09:13:38.844Z"
+        },
+        "Con sâu biến thành con bướm qua bốn chặng. Trứng nở ra con sâu háu ăn. Chặng này gọi là ấu trùng. Rồi nó treo mình bất động, và cơ thể được làm lại như nhào lại đất sét. Chặng này gọi là nhộng. Con bướm trưởng thành chui ra.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con sâu biến thành con bướm qua bốn chặng chứng nở ra con sâu háu ăn chặng này gọi là ấu trùng rồi nó treo mình bất động và cơ thể được làm lại như nhào lại đất xét chặng này gọi là nhộng con bướm trưởng thành chui ra",
+            "con sâu biến thành con bướm qua bốn chặng chứng nở ra con sâu háu ăn chặng này gọi là ấu trùng rồi nó treo mình bất động và cơ thể được làm lại như nhào lại đất xét chặng này gọi là nhộng con bướm trưởng thành chui ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.462Z"
         },
         "Con sâu chưa có cánh.": {
           "variant": 1,
@@ -10958,6 +11287,27 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.382Z"
+        },
+        "Con vật khác đi theo cách khác. Cá chình lớn ở sông, rồi đẻ trứng ngoài biển xa. Nhạn biển bay từ phương nam lên phương bắc để sinh sản. Vậy vì sao chúng đều đi xa? Nơi tốt cho trứng chưa chắc là nơi con vật kiếm ăn.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "con vật khác đi theo cách khác cá trình lớn ở sông rồi đẻ trứng ngoài biển xa nhạn biển bay từ phương nam lên phương bắc để sinh sản vậy vì sao chúng đều đi xa nơi tốt cho trứng chưa chắc là nơi con vật kiếm ăn",
+            "con vật khác đi theo cách khác cá trình lớn ở sông rồi đẻ trứng ngoài biển xa nhạc biển bay từ phương nam lên phương bắc để sinh sản vậy vì sao chúng đều đi xa nơi tốt cho trứng chưa chắc là nơi con vật kiếm ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.531Z"
         },
         "Con vật làm rung cánh hay cổ họng để tạo ra âm thanh.": {
           "variant": 0,
@@ -11984,6 +12334,25 @@
           ],
           "chosen_at": "2026-12-04T13:47:25.247Z"
         },
+        "Cá hồi nở trong một con suối, từ quả trứng giấu trong sỏi. Cá con bơi xuôi ra biển, nơi có nhiều thức ăn. Nhiều năm sau, cá lớn bơi về nhà và đẻ trứng. Ta nói chúng đẻ trứng dưới nước.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cá hồi nở trong một con suối từ quả trứng dấu trong sỏi cá con bơi xuôi ra biển nơi có nhiều thức ăn nhiều năm sau cá lớn bơi về nhà và đẻ trứng ta nói chúng đẻ trứng dưới nước",
+            "cá hồi nở trong một con suối từ quả trứng dấu trong sỏi cá con bơi xuôi ra biển nơi có nhiều thức ăn nhiều năm sau cá lớn bơi về nhà và đẻ trứng ta nói chúng đẻ trứng dưới nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.527Z"
+        },
         "Cá hồi trưởng thành đang ở ngoài biển xa. Làm sao chúng tìm được con sông quê nhà?": {
           "variant": 1,
           "flags_before": [
@@ -12196,6 +12565,27 @@
             4
           ],
           "chosen_at": "2026-12-03T12:29:07.235Z"
+        },
+        "Cá sấu có vảy chứ không có lông, nên nó không phải con vật có vú.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cá sấu có vẫy chứ không có lông nên nó không phải con vật có vú",
+            "cá sấu có vẫy chứ không có lông nên nó không phải con vật có vú"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.403Z"
         },
         "Cá sấu có vảy và đẻ trứng. Nó là bò sát.": {
           "variant": 0,
@@ -13122,6 +13512,25 @@
           ],
           "chosen_at": "2026-11-11T09:52:29.452Z"
         },
+        "Các hành tinh đi vòng quanh Mặt Trời, nên Mặt Trời ở chính giữa.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các hành tinh đi vòng quanh mặt trời nên mặt trời ở chính giữa",
+            "các hành tinh đi vòng quanh mặt trời nên mặt trời ở chính giữa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.127Z"
+        },
         "Các lớp cát và bùn có thể bị ép thành đá.": {
           "variant": 2,
           "flags_before": [
@@ -13995,6 +14404,44 @@
             4
           ],
           "chosen_at": "2026-12-02T22:31:11.694Z"
+        },
+        "Các voi con lớn lên, rất chậm": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các voi con lớn lên rất chậm",
+            "các voi con lớn lên rất chậm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.543Z"
+        },
+        "Các voi con đã lớn có con của riêng mình": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các voi con đã lớn có con của riêng mình",
+            "các voi con đã lớn có con của riêng mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.543Z"
         },
         "Các vì sao": {
           "variant": 0,
@@ -15905,6 +16352,44 @@
             4
           ],
           "chosen_at": "2026-12-05T15:05:34.697Z"
+        },
+        "Câu này sai. Hạt nhẹ, như hạt bồ công anh, bay thật xa theo gió.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "câu này sai hạt nhẹ như hạt bồ công anh bay thật xa theo gió",
+            "câu này sai hạt nhẹ như hạt bồ công anh bay thật xa theo gió"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.514Z"
+        },
+        "Câu này sai. Linh dương đầu bò con chạy được ngay sau khi sinh, nên không phải con non nào cũng yếu ớt.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "câu này sai linh dương đầu bò con chạy được ngay sau khi sinh nên không phải con non nào cũng yếu ớt",
+            "câu này sai linh dương đầu bò con chạy được ngay sau khi sinh nên không phải con non nào cũng yếu ớt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.501Z"
         },
         "Câu này sai. Lá cây che bớt nước mưa rơi vào ống.": {
           "variant": 1,
@@ -19697,6 +20182,27 @@
           ],
           "chosen_at": "2026-12-02T16:25:12.616Z"
         },
+        "Có thú con đã đứng được trong vòng một giờ. Hươu cao cổ con cũng vậy. Linh dương đầu bò con sớm chạy theo nhóm của mình, gọi là đàn. Con non mới được vài giờ tuổi gọi là con mới sinh. Mang thai lâu giúp con non lớn khoẻ trước khi ra đời.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "có thú con đã đứng được trong vòng một giờ hư cao cổ con cũng vậy linh dương đầu bò con sớm chạy theo nhóm của mình gọi là đàn con non mới được vài giờ tuổi gọi là con mới sinh mang thai lâu giúp con non lớn khỏe trước khi ra đời",
+            "có thú con đã đứng được trong vòng một giờ hư cao cổ con cũng vậy linh dương đầu bò con sớm chạy theo nhóm của mình gọi là đàn con non mới được vài giờ tuổi gọi là con mới sinh mang thai lâu giúp con non lớn khỏe trước khi ra đời"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.491Z"
+        },
         "Có thẻ đúng cho cả hai. Em nghĩ kỹ từng thẻ nhé.": {
           "variant": 0,
           "flags_before": [
@@ -20495,6 +21001,25 @@
           ],
           "chosen_at": "2026-11-10T16:09:30.458Z"
         },
+        "Cơ thể nòng nọc thay đổi rất nhiều khi lớn lên. Nó bơi bằng đuôi và chưa có chân. Dần dần nó mọc bốn chân, và đuôi ngắn lại. Sự thay đổi lớn này gọi là biến thái.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cơ thể nòng nọc thay đổi rất nhiều khi lớn lên nó bơi bằng đuôi và chưa có chân dần dần nó mọc bốn chân và đuôi ngắn lại sự thay đổi lớn này gọi là biến thái",
+            "cơ thể nòng nọc thay đổi rất nhiều khi lớn lên nó bơi bằng đuôi và chưa có chân dần dần nó mọc bốn chân và đuôi ngắn lại sự thay đổi lớn này gọi là biến thái"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.447Z"
+        },
         "Cơ thể đang lớn bên trong một lớp vỏ không giãn được.": {
           "variant": 1,
           "flags_before": [
@@ -20669,6 +21194,25 @@
             4
           ],
           "chosen_at": "2026-11-25T02:25:45.253Z"
+        },
+        "Cả nhà có thể đi xa để gặp nhau ở một nơi đặc biệt. Có con vật cũng vậy, để sinh sản. Sinh sản là có con non. Chúng kiếm ăn ở một nơi nhưng sinh con ở nơi khác. Vì vậy chuyến đi dài là đáng giá.": {
+          "variant": 2,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cả nhà có thể đi xa để gặp nhau ở một nơi đặc biệt có con vật cũng vậy để sinh sản sinh sản là có con non chúng kiếm ăn ở một nơi nhưng sinh con ở nơi khác vì vậy chuyến đi dài là đáng giá",
+            "cả nhà có thể đi xa để gặp nhau ở một nơi đặc biệt có con vật cũng vậy để sinh sản sinh sản là có con non chúng kiếm ăn ở một nơi nhưng sinh con ở nơi khác vì vậy chuyến đi dài là đáng giá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.525Z"
         },
         "Cả nòng nọc cũng thở bằng mang, trước khi có phổi.": {
           "variant": 0,
@@ -21500,6 +22044,25 @@
             4
           ],
           "chosen_at": "2026-12-04T03:46:17.367Z"
+        },
+        "Cột của cừu thấp hơn cột của ngựa. Nên cừu mang thai ít thời gian hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cột của cừu thấp hơn cột của ngựa nên cừu mang thai ít thời gian hơn",
+            "cột của cừu thấp hơn cột của ngựa nên cừu mang thai ít thời gian hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.495Z"
         },
         "Cột nào là số lần thở sau khi nhảy dây?": {
           "variant": 1,
@@ -26710,6 +27273,25 @@
           ],
           "chosen_at": "2026-12-04T06:43:28.287Z"
         },
+        "Em nghĩ tới bàn tay che ngọn đèn nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ tới bàn tay che ngọn đèn nhé",
+            "em nghĩ tới bàn tay che ngọn đèn nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.153Z"
+        },
         "Em nghĩ tới bầu trời lúc em thức dậy nhé.": {
           "variant": 0,
           "flags_before": [
@@ -28948,6 +29530,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.987Z"
         },
+        "Em nghĩ xem con ong thả phấn hoa ở đâu.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem con ong thả phấn hoa ở đâu",
+            "em nghĩ xem con ong thả phấn hoa ở đâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.507Z"
+        },
         "Em nghĩ xem con ong để phấn hoa lại ở đâu.": {
           "variant": 0,
           "flags_before": [
@@ -29091,6 +29692,25 @@
           ],
           "chosen_at": "2026-12-02T16:25:12.660Z"
         },
+        "Em nghĩ xem cơ thể nòng nọc đổi thành cơ thể ếch như thế nào.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem cơ thể nòng nọc đổi thành cơ thể ếch như thế nào",
+            "em nghĩ xem cơ thể nòng nọc đổi thành cơ thể ếch như thế nào"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.474Z"
+        },
         "Em nghĩ xem cỏ mọc dày năm này qua năm khác ở đâu nhé.": {
           "variant": 1,
           "flags_before": [
@@ -29128,6 +29748,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.871Z"
+        },
+        "Em nghĩ xem dâu tây và khoai tây làm ra cây mới thế nào.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem dâu tây và khoai tây làm ra cây mới thế nào",
+            "em nghĩ xem dâu tây và khoai tây làm ra cây mới thế nào"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.511Z"
         },
         "Em nghĩ xem dấu hiệu nào so những con ngựa ở các thời rất khác nhau.": {
           "variant": 0,
@@ -29206,6 +29845,27 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.676Z"
+        },
+        "Em nghĩ xem hươu con này ra đời cách đây bao lâu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "em nghĩ xem hưu con này ra đời cách đây bao lâu",
+            "em nghĩ xem hưu con này ra đời cách đây bao lâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.492Z"
         },
         "Em nghĩ xem khi nhìn những thiên hà rất xa, em thấy điều gì.": {
           "variant": 1,
@@ -34486,6 +35146,27 @@
           ],
           "chosen_at": "2026-12-04T11:08:11.851Z"
         },
+        "Em đã thấy gà con nở ra từ trứng. Loài chim nào cũng đẻ trứng, từ chim ruồi bé xíu tới đà điểu. Cuộc đời chim bắt đầu khác cuộc đời thú ở điểm nào?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "em đã thấy gà con nở ra từ trứng loài chim nào cũng đẻ trứng từ chim rùi bé xíu tới đà điểu cuộc đời chim bắt đầu khác cuộc đời thú ở điểm nào",
+            "em đã thấy gà con nở ra từ trứng loài chim nào cũng đẻ trứng từ chim rùi bé xíu tới đà điểu cuộc đời chim bắt đầu khác cuộc đời thú ở điểm nào"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.431Z"
+        },
         "Em đã thấy nòng nọc lớn lên thành ếch. Sâu cũng lớn lên thành bướm. Con non của chúng trông chẳng giống bố mẹ chút nào. Ếch và côn trùng đẻ trứng, nhưng phần lớn không ấp. Vì sao những con vật này thay đổi nhiều đến thế?": {
           "variant": 1,
           "flags_before": [
@@ -39145,6 +39826,27 @@
           ],
           "chosen_at": "2026-12-04T12:13:57.327Z"
         },
+        "Hươu cao cổ con và linh dương đầu bò con đứng được ngay sau khi sinh, nên không phải con non nào cũng yếu ớt.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "hư cao cổ con và linh dương đầu bò con đứng được ngay sau khi sinh nên không phải con non nào cũng yếu ớt",
+            "hư cao cổ con và linh dương đầu bò con đứng được ngay sau khi sinh nên không phải con non nào cũng yếu ớt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.499Z"
+        },
         "Hươu cao cổ còn cao hơn cả con voi.": {
           "variant": 1,
           "flags_before": [
@@ -39271,6 +39973,27 @@
           ],
           "chosen_at": "2026-12-04T12:13:57.329Z"
         },
+        "Hươu cao cổ trưởng thành đã nhiều tuổi, nên nó không phải một giờ tuổi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "hưu cao cổ trưởng thành đã nhiều tuổi nên nó không phải một giờ tuổi",
+            "hưu cao cổ trưởng thành đã nhiều tuổi nên nó không phải một giờ tuổi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.493Z"
+        },
         "Hươu cao cổ ăn lá trên những cây cao.": {
           "variant": 0,
           "flags_before": [
@@ -39354,6 +40077,27 @@
             4
           ],
           "chosen_at": "2026-12-04T12:13:57.329Z"
+        },
+        "Hươu con một giờ tuổi là nhỏ tuổi nhất. Nên nó không già.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "hưu con một giờ tuổi là nhỏ tuổi nhất nên nó không già",
+            "hưu con một giờ tuổi là nhỏ tuổi nhất nên nó không già"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.493Z"
         },
         "Hươu sát chân thác": {
           "variant": 0,
@@ -39618,6 +40362,25 @@
           ],
           "chosen_at": "2026-12-04T14:18:57.977Z"
         },
+        "Hạn hán, rồi còn một đàn nhỏ, rồi voi con lớn lên và có con, rồi đàn đông hơn.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hạng háng rồi còn một đàn nhỏ rồi voi con lớn lên và có con rồi đàn đông hơn",
+            "hạng hán rồi còn một đàn nhỏ rồi voi con lớn lên và có con rồi đàn đông hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.542Z"
+        },
         "Hạt bồ công anh bay theo gió, không nhờ con vật.": {
           "variant": 0,
           "flags_before": [
@@ -39714,6 +40477,25 @@
             4
           ],
           "chosen_at": "2026-12-04T13:15:10.125Z"
+        },
+        "Hạt khô trong túi trông không còn sống. Nhưng nó vẫn sống, như đứa trẻ đang ngủ say. Hạt chứa rất ít nước, nên sự sống gần như dừng lại. Hạt dùng ít thức ăn đến mức chờ được nhiều năm. Ta nói hạt đang ngủ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hạt khô trong túi trông không còn sống nhưng nó vẫn sống như đứa trẻ đang ngủ say hạt chứa rất ít nước nên sự sống gần như dừng lại hạt dùng ít thức ăn đến mức chờ được nhiều năm ta nói hạt đang ngủ",
+            "hạt khô trong túi trông không còn sống nhưng nó vẫn sống như đứa trẻ đang ngủ say hạt chứa rất ít nước nên sự sống gần như dừng lại hạt dùng ít thức ăn đến mức chờ được nhiều năm ta nói hạt đang ngủ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.517Z"
         },
         "Hạt mưa đá": {
           "variant": 1,
@@ -39847,6 +40629,25 @@
             4
           ],
           "chosen_at": "2026-12-04T13:15:10.111Z"
+        },
+        "Hạt đang ngủ chờ điều gì? Mỗi loại hạt chờ một tín hiệu riêng. Ở sa mạc, hạt nằm trong cát tới khi có mưa lớn. Rồi chỉ vài tuần sau, hoa phủ kín mặt đất. Hạt của vài loài cây còn phải qua một mùa đông dài lạnh giá.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hạt đang ngủ chờ điều gì mỗi loại hạt chờ một tín hiệu riêng ở sa mạc hạt nằm trong cát tới khi có mưa lớn rồi chỉ vài tuần sau hoa phủ kính mặt đất hạt của vài loài cây còn phải qua một mùa đông dài lạnh giá",
+            "hạt đang ngủ chờ điều gì mỗi loại hạt chờ một tín hiệu riêng ở sa mạc hạt nằm trong các tới khi có mưa lớn rồi chỉ vài tuần sau hoa phủ kính mặt đất hạt của vài loài cây còn phải qua một mùa đông dài lạnh giá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.519Z"
         },
         "Hạt đá hoa cương nhìn được cả bằng mắt thường.": {
           "variant": 1,
@@ -40976,6 +41777,25 @@
             4
           ],
           "chosen_at": "2026-12-02T03:55:32.392Z"
+        },
+        "Khi bóng Trái Đất phủ lên Mặt Trăng, đó là nguyệt thực.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "khi bóng trái đất phủ lên mặt trăng đó là nguyệt thực",
+            "khi bóng trái đất phủ lên mặt trăng đó là nguyệt thực"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.152Z"
         },
         "Khi bị nghẹt mũi, đồ ăn kém ngon hơn.": {
           "variant": 1,
@@ -43167,6 +43987,25 @@
           ],
           "chosen_at": "2026-12-04T05:31:50.024Z"
         },
+        "Không luống nào: dâu tây không bao giờ bị bệnh": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "không luống nào dâu tây không bao giờ bị bệnh",
+            "không luống nào dâu tây không bao giờ bị bệnh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.510Z"
+        },
         "Không phải con vật có vú nào cũng bắt đầu cuộc đời giống nhau. Thú có túi, như chuột túi, sinh ra rất nhỏ rồi bò vào túi của mẹ. Chúng bú sữa trong túi suốt nhiều tháng. Thú mỏ vịt và thú lông nhím còn đẻ trứng! Con non nở ra, rồi cũng bú sữa.": {
           "variant": 0,
           "flags_before": [
@@ -45030,6 +45869,25 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.961Z"
         },
+        "Linh dương đầu bò con làm được gì ngay sau khi ra đời?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "linh dương đầu bò con làm được gì ngay sau khi ra đời",
+            "linh dương đầu bò con làm được gì ngay sau khi ra đời"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.501Z"
+        },
         "Linh dương đầu bò đi rất xa thành đàn lớn.": {
           "variant": 0,
           "flags_before": [
@@ -45345,6 +46203,25 @@
             4
           ],
           "chosen_at": "2026-12-03T03:08:02.089Z"
+        },
+        "Làm sao một con cá tìm được đúng một con sông giữa cả biển? Không ai dạy cá hồi đường về nhà. Ta gọi đó là bản năng. Gần bờ biển, chúng lần theo mùi. Mỗi con sông có mùi riêng, như nhà em. Rồi chúng bơi chống dòng nước, tức là ngược dòng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "làm sao một con cá tìm được đúng một con sông giữa cả biển không ai dạy cá hồi đường về nhà ta gọi đó là bản năng gần bờ biển chúng lần theo mùi mỗi con sông có mùi riêng như nhà em rồi chúng bơi trống dòng nước tức là ngược dòng",
+            "làm sao một con cá tìm được đúng một con sông giữa cả biển không ai dạy cá hồi đường về nhà ta gọi đó là bản năng gần bờ biển chúng lần theo mùi mỗi con sông có mùi riêng như nhà em rồi chúng bơi trống dòng nước tức là ngược dòng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.529Z"
         },
         "Lá bay tứ tung": {
           "variant": 3,
@@ -46476,6 +47353,25 @@
             4
           ],
           "chosen_at": "2026-11-14T13:24:05.931Z"
+        },
+        "Lưỡi liềm, bán nguyệt, rồi tròn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lưỡi liềm bán nguyệt rồi tròn",
+            "lưỡi liềm bán nguyệt rồi tròn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.141Z"
         },
         "Lượng đất và lượng nước đổ vào phải giữ nguyên.": {
           "variant": 0,
@@ -49189,6 +50085,25 @@
           ],
           "chosen_at": "2026-12-08T05:35:20.022Z"
         },
+        "Mây có thể che trăng. Mây không phải hình dạng của trăng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mây có thể che chăng mây không phải hình dạng của chăng",
+            "mây có thể che chăng mây không phải hình dạng của chăng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.134Z"
+        },
         "Mây dày che nước Úc suốt tháng Bảy": {
           "variant": 0,
           "flags_before": [
@@ -49901,6 +50816,25 @@
           ],
           "chosen_at": "2026-12-05T15:05:34.628Z"
         },
+        "Mèo con ra đời, rồi lớn lên. Sau này, nó có mèo con của riêng mình. Đường đi ấy gọi là vòng đời. Những mèo con ấy là đời con của nó. Con vật có lông và nuôi con bằng sữa là con vật có vú. Cuộc đời của một con vật có vú bắt đầu thế nào?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo con ra đời rồi lớn lên sau này nó có mèo con của riêng mình đường đi ấy gọi là vòng đời những mèo con ấy là đời con của nó con vật có lông và nuôi con bằng sữa là con vật có vú cuộc đời của một con vật có vú bắt đầu thế nào",
+            "mèo con ra đời rồi lớn lên sau này nó có mèo con của riêng mình đường đi ấy gọi là vòng đời những mèo con ấy là đời con của nó con vật có lông và nuôi con bằng sữa là con vật có vú cuộc đời của một con vật có vú bắt đầu thế nào"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.422Z"
+        },
         "Mèo con đi tất trắng": {
           "variant": 0,
           "flags_before": [
@@ -49957,6 +50891,25 @@
             4
           ],
           "chosen_at": "2026-12-05T15:05:34.637Z"
+        },
+        "Mèo con, bê con và cả thú mỏ vịt con đều bú sữa, vì mẹ chúng có sữa.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo con bê con và cả thú mỏ vịt con đều bú sữa vì mẹ chúng có sữa",
+            "mèo con bê con và cả thú mỏ vịt con đều bú sữa vì mẹ chúng có sữa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.430Z"
         },
         "Mèo có bốn chân.": {
           "variant": 2,
@@ -50589,6 +51542,25 @@
             4
           ],
           "chosen_at": "2026-11-17T18:08:12.564Z"
+        },
+        "Mùa xuân đến mỗi năm một lần, nên cây anh đào nở hoa một lần.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mùa xuân đến mỗi năm một lần nên cây anh đào nở hoa một lần",
+            "mùa xuân đến mỗi năm một lần nên cây anh đào nở hoa một lần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.129Z"
         },
         "Mùa xuân ấm lên sớm hơn trước. Hoa có thể sẽ thế nào?": {
           "variant": 0,
@@ -51850,6 +52822,25 @@
             4
           ],
           "chosen_at": "2026-11-23T04:58:17.966Z"
+        },
+        "Mặt Trăng có thể che Mặt Trời. Ban ngày tối lại.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mặt trăng có thể che mặt trời ban ngày tối lại",
+            "mặt trăng có thể che mặt trời ban ngày tối lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.150Z"
         },
         "Mặt Trăng cũng đi dần trên quỹ đạo của nó. Nên mỗi ngày, Trái Đất phải quay thêm một chút mới hướng về Mặt Trăng lần nữa. Vì thế mỗi ngày triều lên đến muộn hơn chừng năm mươi phút. Trong một tháng, triều cường đến hai lần: lúc trăng non và lúc trăng tròn.": {
           "variant": 2,
@@ -53798,6 +54789,27 @@
           ],
           "chosen_at": "2026-12-04T07:11:07.862Z"
         },
+        "Một con ong mang phấn hoa tới chính giữa bông hoa. Phấn hoa mọc trên những cọng mảnh quanh đó. Ta gọi chúng là nhị hoa. Con ong thả phấn lên chóp dính ở giữa. Chóp ấy là đầu nhuỵ. Giờ hoa có thể tạo ra hạt.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "một con ong mang phấn hoa tới chính giữa bông hoa phấn hoa mọc trên những cọng mảnh quanh đó ta gọi chúng là nhị hoa con ong thả phấn lên chóp dính ở giữa chóp ấy là đầu nhụy giờ hoa có thể tạo ra hạt",
+            "một con ông mang phấn hoa tới chính giữa bông hoa phấn hoa mọc trên những cọng mảnh quanh đó ta gọi chúng là nhị hoa con ông thả phấn lên chóp dính ở giữa chóp ấy là đầu nhụy giờ hoa có thể tạo ra hạt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.504Z"
+        },
         "Một con thằn lằn sa mạc lần lượt nhấc chân lên cho mát trên cát nóng. Đây là gì?": {
           "variant": 0,
           "flags_before": [
@@ -54752,6 +55764,25 @@
             4
           ],
           "chosen_at": "2026-12-08T12:28:45.364Z"
+        },
+        "Một vòng quanh Mặt Trời mất trọn một năm.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một vòng quanh mặt trời mất trọn một năm",
+            "một vòng quanh mặt trời mất trọn một năm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.132Z"
         },
         "Một đàn linh dương đầu bò đi rất xa.": {
           "variant": 1,
@@ -57219,6 +58250,44 @@
           ],
           "chosen_at": "2026-12-02T23:59:57.347Z"
         },
+        "Ngôi sao cũng giống cái đèn pin. Nó tự tạo ra ánh sáng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngôi sao cũng giống cái đèn pin nó tự tạo ra ánh sáng",
+            "ngôi sao cũng giống cái đèn pin nó tự tạo ra ánh sáng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.139Z"
+        },
+        "Ngôi sao là một mặt trời ở xa, không phải hình dạng của trăng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngôi sao là một mặt trời ở xa không phải hình dạng của chăng",
+            "ngôi sao là một mặt trời ở xa không phải hình dạng của chăng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.134Z"
+        },
         "Ngôi sao lùn đỏ nhỏ này quá mờ, không có kính thiên văn thì không thấy được!": {
           "variant": 0,
           "flags_before": [
@@ -57971,6 +59040,25 @@
           ],
           "chosen_at": "2026-11-14T22:28:07.921Z"
         },
+        "Nhiều khối đá chung đường với nó, nên nó là hành tinh lùn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nhiều khối đá trung đường với nó nên nó là hành tinh lùng",
+            "nhiều khối đá trung đường với nó nên nó là hành tinh lùng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.146Z"
+        },
         "Nhiều loài khủng long ăn thực vật, một số loài ăn thịt.": {
           "variant": 1,
           "flags_before": [
@@ -58048,6 +59136,25 @@
             4
           ],
           "chosen_at": "2026-12-02T16:25:12.616Z"
+        },
+        "Nhiều loài sếu mỗi năm bay đi thật xa, rồi quay trở lại.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nhiều loài xếu mỗi năm bay đi thật xa rồi quay trở lại",
+            "nhiều loài xếu mỗi năm bay đi thật xa rồi quay trở lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.520Z"
         },
         "Nhiều loài thú không có mai mà vẫn sống tốt. Điều cần thật sự là thức ăn.": {
           "variant": 0,
@@ -60303,6 +61410,27 @@
           ],
           "chosen_at": "2026-12-03T10:06:33.919Z"
         },
+        "Noãn hoàng nuôi chim non lúc còn trong trứng, nên nở rồi nó cần thêm thức ăn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "noãn hoàng nuôi chim non lúc còn trong chứng nên nở rồi nó cần thêm thức ăn",
+            "ngoãn hoàng nuôi chim non lúc còn trong chứng nên nở rồi nó cần thêm thức ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.488Z"
+        },
         "Noãn thành hạt": {
           "variant": 0,
           "flags_before": [
@@ -60340,6 +61468,25 @@
             4
           ],
           "chosen_at": "2026-11-18T20:03:42.054Z"
+        },
+        "Nòng nọc có đuôi dài và chưa có chân, nên nó trông không giống ếch.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nòng nọc có đuôi dài và chưa có chân nên nó trông không giống ếch",
+            "nòng nọc có đuôi dài và chưa có chân nên nó trông không giống ếch"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.441Z"
         },
         "Nòng nọc có đuôi dài và không có chân. Con ếch có bốn chân.": {
           "variant": 1,
@@ -62540,6 +63687,25 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.593Z"
+        },
+        "Nước làm hạt trương lên, không làm hạt co lại.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nước làm hạt chương lên không làm hạt co lại",
+            "nước làm hạt chương lên không làm hạt co lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.520Z"
         },
         "Nước làm đá vôi mòn dần, tạo nên hang động.": {
           "variant": 1,
@@ -65517,6 +66683,25 @@
             4
           ],
           "chosen_at": "2026-12-04T12:43:10.059Z"
+        },
+        "Phấn kết hợp với một noãn, và noãn đó thành hạt.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "phấn kết hợp với một noãn và noãn đó thành hạt",
+            "phấn kết hợp với một noãn và noãn đó thành hạt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.514Z"
         },
         "Phấn ngô bay theo gió, không nhờ con vật.": {
           "variant": 0,
@@ -69201,6 +70386,25 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.477Z"
         },
+        "Sao Hoả đỏ như chiếc đinh cũ bị gỉ sắt.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sao hỏa đỏ như chiếc đinh cũ bị dĩ sắc",
+            "sao hỏa đỏ như chiếc đinh cũ bị dĩ sắc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.142Z"
+        },
         "Sao Hoả, Sao Mộc, Sao Thổ, rồi Sao Hải Vương. Càng xa càng lạnh.": {
           "variant": 1,
           "flags_before": [
@@ -69276,6 +70480,25 @@
             4
           ],
           "chosen_at": "2026-11-23T04:58:17.935Z"
+        },
+        "Sao Mộc to đến mức mười một Trái Đất xếp hàng mới bằng bề ngang.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sao mộc to đến mức mười một trái đất xếp hàng mới bằng bề ngang",
+            "sao mộc to đến mức mười một trái đất xếp hàng mới bằng bề ngang"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.144Z"
         },
         "Sao Mộc ở giữa": {
           "variant": 1,
@@ -72465,6 +73688,25 @@
           ],
           "chosen_at": "2026-12-04T12:13:57.333Z"
         },
+        "Sọc vằn lớn lên cùng ngựa con, nên sọc không làm thời gian chờ lâu hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sọc vằn lớn lên cùng ngựa con nên sọc không làm thời gian chờ lâu hơn",
+            "sọc vằn lớn lên cùng ngựa con nên sọc không làm thời gian chờ lâu hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.499Z"
+        },
         "Sọc vằn lớn lên cùng ngựa con. Sọc không làm thời gian chờ lâu hơn.": {
           "variant": 0,
           "flags_before": [
@@ -73953,6 +75195,25 @@
           ],
           "chosen_at": "2026-12-02T16:25:12.590Z"
         },
+        "Thiếu trùng chuồn chuồn thành con trưởng thành ngay trên thân cây, nên nó không cần nhộng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "thiếu trùng chuồng chuồng thành con trưởng thành ngay trên thân cây nên nó không cần nhộn",
+            "thiếu trùng chuồng chuồng thành con trưởng thành ngay trên thân cây nên nó không cần nhộn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.483Z"
+        },
         "Thiếu trùng săn mồi": {
           "variant": 1,
           "flags_before": [
@@ -74358,6 +75619,25 @@
           ],
           "chosen_at": "2026-11-26T07:53:07.063Z"
         },
+        "Thân dâu tây hay mắt khoai tây cũng mọc ra cây mới được.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "thân dâu tây hay mắc khoai tây cũng mọc ra cây mới được",
+            "thân dâu tây hay mắt khoai tây cũng mọc ra cây mới được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.513Z"
+        },
         "Thân dế ngồi yên, nhưng cái gì cọ vào nhau?": {
           "variant": 0,
           "flags_before": [
@@ -74662,6 +75942,27 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.917Z"
         },
+        "Thú càng to thường mang con trong bụng càng lâu. Cơ thể to cần nhiều thời gian để lớn, như ngôi nhà to cần nhiều thời gian để xây. Hươu cao cổ mang thai lâu hơn bò. Voi mang thai khoảng hai mươi hai tháng, lâu nhất trong các loài thú.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thú càng to thường mang con trong bụng càng lâu cơ thể to cần nhiều thời gian để lớn như ngôi nhà to cần nhiều thời gian để xây hư cao cổ mang thai lâu hơn bò vòi mang thai khoảng hai mươi hai tháng lâu nhất trong các loài thú",
+            "thú càng to thường mang con trong bụng càng lâu cơ thể to cần nhiều thời gian để lớn như ngôi nhà to cần nhiều thời gian để xây hư cao cổ mang thai lâu hơn bò vòi mang thai khoảng hai mươi hai tháng lâu nhất trong các loài thú"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.490Z"
+        },
         "Thú càng to thường mang thai càng lâu. Một cơ thể to cần nhiều thời gian hơn để lớn. Hươu cao cổ mang thai khoảng mười lăm tháng. Voi châu Phi mang thai khoảng hai mươi hai tháng. Đó là lâu nhất trong các loài thú.": {
           "variant": 1,
           "flags_before": [
@@ -74722,6 +76023,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.947Z"
+        },
+        "Thú mỏ vịt con bú sữa mẹ, nên chúng thuộc nhóm thú.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "thú mỏ vịt con bú sữa mẹ nên chúng thuộc nhóm thú",
+            "thú mỏ vịt con bú sữa mẹ nên chúng thuộc nhóm thú"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.431Z"
         },
         "Thú mỏ vịt có lông mao và có sữa, vậy mà vẫn đẻ trứng.": {
           "variant": 1,
@@ -75661,6 +76981,25 @@
             10
           ],
           "chosen_at": "2026-12-03T13:16:19.976Z"
+        },
+        "Thỏ sống trong hang là thật, nhưng đây không phải lý do. Cỡ cơ thể mới quyết định thời gian.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "thỏ sống trong hang là thật nhưng đây không phải lý do cỡ cơ thể mới quyết định thời gian",
+            "thỏ sống trong hang là thật nhưng đây không phải lý do cỡ cơ thể mới quyết định thời gian"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.497Z"
         },
         "Thỏ thấy cầu vồng": {
           "variant": 3,
@@ -77774,6 +79113,25 @@
           ],
           "chosen_at": "2026-12-03T10:47:14.382Z"
         },
+        "Trong cái túi trên bụng mẹ": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trong cái túi trên bụng mẹ",
+            "trong cái túi trên bụng mẹ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.426Z"
+        },
         "Trong cơn giông, … là tia lửa điện khổng lồ.": {
           "variant": 1,
           "flags_before": [
@@ -78519,6 +79877,46 @@
             4
           ],
           "chosen_at": "2026-12-05T04:23:24.653Z"
+        },
+        "Trái Đất là một quả bóng khổng lồ trong vũ trụ, gọi là quả cầu.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trái đất là một quả bóng khổng lồ trong vũ trụ gọi là quả cầu",
+            "trái đất là một quả bóng khổng lồ trong vũ trụ gọi là quả cầu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.124Z"
+        },
+        "Trái Đất là một quả bóng khổng lồ trong vũ trụ. Nó to tới mức mặt đất trông phẳng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "trái đất là một quả bóng khổng lồ trong vũ trụ nó to tới mức mặt đất trong phẳng",
+            "trái đất là một quả bóng khổng lồ trong vũ trụ nó to tới mức mặt đất trong phẳng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.115Z"
         },
         "Trái Đất là một quả cầu khổng lồ trong vũ trụ. Nó to tới mức mặt đất trông phẳng.": {
           "variant": 0,
@@ -79419,6 +80817,25 @@
           ],
           "chosen_at": "2026-11-19T23:12:23.975Z"
         },
+        "Trăng mảnh vẫn được chiếu sáng một nửa. Ta chỉ thấy một phần nhỏ của nửa đó.": {
+          "variant": 2,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trăng mảnh vẫn được chiếu sáng một nửa ta chỉ thấy một phần nhỏ của nửa đó",
+            "trăng mảnh vẫn được chiếu sáng một nửa ta chỉ thấy một phần nhỏ của nửa đó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.142Z"
+        },
         "Trăng nửa vầng": {
           "variant": 0,
           "flags_before": [
@@ -80199,6 +81616,26 @@
             4
           ],
           "chosen_at": "2026-12-04T13:47:25.273Z"
+        },
+        "Trứng của chúng cần nước suối mát, sạch. Biển quá mặn và có nhiều loài ăn trứng. Con suối quê nhà đã nuôi chúng lớn, nên đó là nơi an toàn cho trứng.": {
+          "variant": 2,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trứng của chúng cần nước suối mát sạch biển quá mặn và có nhiều loài ăn trứng con suối quê nhà đã nuôi chúng lớn nên đó là nơi an toàn cho trứng",
+            "trứng của chúng cần nước suối mát sạch biển quá mặn và có nhiều loài ăn trứng con suối quê nhà đã nuôi chúng lớn nên đó là nơi an toàn cho trứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.535Z"
         },
         "Trứng khủng long": {
           "variant": 2,
@@ -82449,6 +83886,25 @@
           ],
           "chosen_at": "2026-12-05T23:52:48.936Z"
         },
+        "Tất cả hải âu trên một hòn đảo, gộp lại, là một quần thể.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tất cả hải âu trên một hòn đảo gộp lại là một quần thể",
+            "tất cả hải âu trên một hòn đảo gộp lại là một quần thể"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.540Z"
+        },
         "Tất cả những con này nuôi con bằng sữa. Chúng có đều sống ở biển không?": {
           "variant": 1,
           "flags_before": [
@@ -82583,6 +84039,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:49.042Z"
+        },
+        "Từ cần điền là biến thái, vì cơ thể con bọ đổi hình dạng rất nhiều.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "từ cần điền là biến thái vì cơ thể con bọ đổi hình dạng rất nhiều",
+            "từ cần điền là biến thái vì cơ thể con bọ đổi hình dạng rất nhiều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.474Z"
         },
         "Từ cần điền là biến thái: sự thay đổi lớn về hình dạng khi lớn lên.": {
           "variant": 1,
@@ -82918,6 +84393,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.999Z"
+        },
+        "Từ cần điền là mới sinh, vì hươu con vừa ra đời cách đây một giờ.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "từ cần điền là mới sinh vì hưu con vừa ra đời cách đây một giờ",
+            "từ cần điền là mới sinh vì hưu con vừa ra đời cách đây một giờ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.493Z"
         },
         "Từ cần điền là mới sinh. Hươu con mới được một giờ tuổi.": {
           "variant": 1,
@@ -83667,6 +85163,25 @@
             4
           ],
           "chosen_at": "2026-12-04T05:31:50.034Z"
+        },
+        "Từ cần điền là đời con, vì đây là con non của loài thú.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "từ cần điền là đời con vì đây là con non của loài thú",
+            "từ cần điền là đời con vì đây là con non của loài thú"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.430Z"
         },
         "Từ cần điền là đứt gãy. Đá ở hai bên dịch chuyển dọc theo nhau.": {
           "variant": 2,
@@ -84588,6 +86103,25 @@
           ],
           "chosen_at": "2026-11-18T20:03:42.096Z"
         },
+        "Voi con bé xíu chưa tự tìm được thức ăn. Voi mẹ cho nó gì?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "voi con bé xíu chưa tự tìm được thức ăn voi mẹ cho nó gì",
+            "voi con bé xíu chưa tự tìm được thức ăn voi mẹ cho nó gì"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.428Z"
+        },
         "Voi con cần hơn mười năm mới có con. Số voi đông lại rất chậm.": {
           "variant": 1,
           "flags_before": [
@@ -85195,6 +86729,25 @@
           ],
           "chosen_at": "2026-11-14T12:41:07.796Z"
         },
+        "Voi sinh sản chậm, nên số voi cần nhiều năm mới đông lại.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "voi sinh sản chậm nên số voi cần nhiều năm mới đông lại",
+            "voi sinh sản chậm nên số voi cần nhiều năm mới đông lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.546Z"
+        },
         "Voi sinh đôi rất hiếm. Gần như luôn chỉ có một voi con.": {
           "variant": 1,
           "flags_before": [
@@ -85760,6 +87313,25 @@
             4
           ],
           "chosen_at": "2026-11-23T04:58:17.953Z"
+        },
+        "Vành đai làm Sao Thổ trông to, nhưng Sao Mộc to hơn.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vành đai làm sao thổ trông to nhưng sao mộc to hơn",
+            "vành đai làm sao thổ trông to nhưng sao mộc to hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.144Z"
         },
         "Vành đai lửa dài khoảng bốn mươi nghìn ki-lô-mét. Dài cỡ một vòng quanh Trái Đất!": {
           "variant": 0,
@@ -86377,6 +87949,25 @@
             4
           ],
           "chosen_at": "2026-12-04T14:18:57.980Z"
+        },
+        "Vì sao ếch đẻ nhiều trứng đến vậy?": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vì sao ếch đẻ nhiều chứng đến vậy",
+            "vì sao ếch đẻ nhiều chứng đến vậy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.544Z"
         },
         "Vì vậy các nhà khoa học dần dần đổi ý. Các mặt trăng ấy và Sao Kim là bằng chứng mới vững chắc. Sau đó, người ta thấy trọng lực giữ các hành tinh trên quỹ đạo. Nhiều sự thật nay ủng hộ thuyết Mặt Trời ở giữa. Bằng chứng vững chắc có thể đổi bất kỳ ý tưởng nào.": {
           "variant": 0,
@@ -87259,6 +88850,27 @@
           ],
           "chosen_at": "2026-12-04T11:45:54.449Z"
         },
+        "Vậy côn trùng non thay đổi theo những cách khác nhau. Bướm đêm, ong, muỗi và bọ cánh cứng có bốn chặng, giống con bướm. Chuồn chuồn, châu chấu và bọ xít bỏ qua chặng nhộng. Châu chấu non trông như châu chấu lớn thu nhỏ, chưa có cánh.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vậy côn trùng non thay đổi theo những cách khác nhau bướm đêm ong mũi và bọ cánh cứng có bốn chặn giống con bướm truồng truồng trâu chấu và bọ xích bỏ qua chặn nhộn trâu chấu non trông như trâu chấu lớn thu nhỏ chưa có cánh",
+            "vậy côn trùng non thay đổi theo những cách khác nhau bướm đêm ong mũi và bọ cánh cứng có bốn chặn giống con bướm truồng truồng trâu chấu và bọ xích bỏ qua chặn nhộn trâu chấu non trông như trâu chấu lớn thu nhỏ chưa có cánh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.472Z"
+        },
         "Vậy khi em nhìn một ngôi sao, em thấy gì? Ánh sáng cũ! Nó rời sao Bê-tên-giơ từ rất lâu, trước cả khi các cụ của em ra đời. Giống một tấm ảnh cũ, nó cho thấy quá khứ. Có thể sao đó đã nổ tung từ lúc ấy.": {
           "variant": 3,
           "flags_before": [
@@ -87299,6 +88911,25 @@
           ],
           "chosen_at": "2026-12-07T13:03:05.006Z"
         },
+        "Vậy một cây làm ra cây mới bằng cách nào? Cây bản sao lớn nhanh, ngay cạnh cây mẹ khoẻ. Hạt cần lâu hơn, nhưng đi được xa và chờ được. Cây con từ hạt khác nhau, nên một bệnh mới có thể tha cho vài cây. Trong lớp, đâu phải bạn nào cũng bị cảm.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vậy một cây làm ra cây mới bằng cách nào cây bảng sao lớn nhanh ngay cạnh cây mẹ khỏe hạt cần lâu hơn nhưng đi được xa và chờ được cây con từ hạt khác nhau nên một bệnh mới có thể tha cho vài cây trong lớp đâu phải bạn nào cũng bị cảm",
+            "vậy một cây làm ra cây mới bằng cách nào cây bảng sao lớn nhanh ngay cạnh cây mẹ khỏe hạt cần lâu hơn nhưng đi được xa và chờ được cây con từ hạt khác nhau nên một bệnh mới có thể tha cho vài cây trong lớp đâu phải bạn nào cũng bị cảm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.506Z"
+        },
         "Vậy nhìn các ngôi sao là nhìn ngược về quá khứ. Ánh sáng từ sao Bê-tên-giơ đã rời nó từ hàng trăm năm trước. Ta thấy nó như nó đã từng là trong quá khứ, không phải đêm nay. Nếu hôm nay nó nổ tung, phải hàng trăm năm sau ta mới biết.": {
           "variant": 0,
           "flags_before": [
@@ -87338,6 +88969,26 @@
             4
           ],
           "chosen_at": "2026-12-08T11:00:27.849Z"
+        },
+        "Vậy vì sao vòng đời chậm lại nguy hiểm? Ít con và bắt đầu muộn thì số mất được bù lại rất chậm. Cây sồi cũng vậy: phải hàng chục năm mới ra hạt. Loài sinh sản chậm không bù nhanh được, nên mỗi lần mất mát nặng hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vậy vì sao vòng đời chậm lại nguy hiểm ít con và bắt đầu muộn thì số mất được bù lại rất chậm cây sồi cũng vậy phải hàng chục năm mới ra hạt loài sinh sản chậm không bù nhanh được nên mỗi lần mất mát nặng hơn",
+            "vậy vì sao vòng đời chậm lại nguy hiểm ít con và bắt đầu muộn thì số mất được bù lại rất chậm cây sồi cũng vậy phải hàng chục năm mới ra hạt loài sinh sản chậm không bù nhanh được nên mỗi lần mất mát nặng hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.538Z"
         },
         "Vậy vũ trụ phần lớn là khoảng trống. Các hành tinh cũng ở rất xa nhau. Sao Mộc cách Mặt Trời xa gấp chừng năm lần Trái Đất. Các ngôi sao khác còn xa hơn nhiều. Phần lớn hình vẽ ép mọi thứ lại gần nhau cho vừa trang giấy. Những hình đó không vẽ đúng tỉ lệ.": {
           "variant": 0,
@@ -87659,6 +89310,27 @@
           ],
           "chosen_at": "2026-11-27T08:17:41.213Z"
         },
+        "Vịt mẹ vẫn dẫn và trông chúng, nên bố mẹ không thôi chăm con.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vịt mẹ vẫn giỡn và trông chúng nên bố mẹ không thôi chăm con",
+            "vịt mẹ vẫn giỡn và trông chúng nên bố mẹ không thôi chăm con"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.438Z"
+        },
         "Vịt mẹ vẫn trông vịt con nhiều tuần sau khi nở.": {
           "variant": 0,
           "flags_before": [
@@ -87755,6 +89427,25 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.286Z"
+        },
+        "Vỏ Trái Đất là đá rắn, nên Trái Đất có mặt đất cứng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vỏ trái đất là đá rắn nên trái đất có mặt đất cứng",
+            "vỏ trái đất là đá rắn nên trái đất có mặt đất cứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.142Z"
         },
         "Vỏ Trái Đất và phần trên cứng của lớp manti nằm trên lớp đá đang chuyển động này. Chúng vỡ thành những mảnh khổng lồ gọi là mảng. Khi lớp manti chảy chậm, các mảng cũng chuyển động theo. Vậy là mặt đất dưới chân em đang chuyển động ngay lúc này.": {
           "variant": 1,
@@ -90020,6 +91711,25 @@
           ],
           "chosen_at": "2026-11-18T09:41:13.521Z"
         },
+        "bụi và đất đá ở đó có gỉ sắt": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bụi và đất đá ở đó có dĩ sắc",
+            "bụi và đất đá ở đó có dĩ sắc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.142Z"
+        },
         "ca đong và đồng hồ": {
           "variant": 0,
           "flags_before": [
@@ -92122,6 +93832,25 @@
             4
           ],
           "chosen_at": "2026-11-12T06:30:07.306Z"
+        },
+        "cái gì đi một vòng quanh Mặt Trời trong một năm?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cái gì đi một vòng quanh mặt trời trong một năm",
+            "cái gì đi một vòng quanh mặt trời trong một năm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.124Z"
         },
         "cái lưỡi": {
           "variant": 0,
@@ -96655,6 +98384,25 @@
           ],
           "chosen_at": "2026-11-12T06:30:07.138Z"
         },
+        "kiếm ăn": {
+          "variant": 1,
+          "flags_before": [
+            "cut_end"
+          ],
+          "flags_after": [],
+          "heard": [
+            "kiếm ăn",
+            "kiếm ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.533Z"
+        },
         "kiến không có phổi, chỉ có lỗ thở": {
           "variant": 1,
           "flags_before": [
@@ -96772,6 +98520,25 @@
             4
           ],
           "chosen_at": "2026-12-04T08:02:46.718Z"
+        },
+        "lao qua không khí làm nó nóng lên, như xoa hai bàn tay": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lao qua không khí làm nó nóng lên như xoa hai bàn tay",
+            "lao qua không khí làm nó nóng lên như xoa hai bàn tay"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.149Z"
         },
         "linh miêu săn thỏ tuyết": {
           "variant": 1,
@@ -100920,6 +102687,25 @@
             4
           ],
           "chosen_at": "2026-12-02T16:25:12.593Z"
+        },
+        "pha": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "pha",
+            "pha"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.135Z"
         },
         "phong hoá": {
           "variant": 2,
@@ -109867,6 +111653,25 @@
           ],
           "chosen_at": "2026-12-03T01:50:37.951Z"
         },
+        "Đám mây cho bóng râm, không cho hơi ấm.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đám mây cho bóng râm không cho hơi ấm",
+            "đám mây cho bóng râm không cho hơi ấm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.132Z"
+        },
         "Đám mây giông cao vút": {
           "variant": 1,
           "flags_before": [
@@ -113922,6 +115727,27 @@
             4
           ],
           "chosen_at": "2026-12-07T13:03:05.004Z"
+        },
+        "Đó là côn trùng có bốn chặng, vì chỉ những con ấy mới làm nhộng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đó là côn trùng có bốn chặn vì chỉ những con ấy mới làm nhộn",
+            "đó là cung trùng có bốn chặn vì chỉ những con ấy mới làm nhộn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.482Z"
         },
         "Đó là manh mối của khủng long ăn thịt. Em chạm vào để bỏ ra nhé.": {
           "variant": 1,
@@ -118654,6 +120480,27 @@
           ],
           "chosen_at": "2026-12-05T15:05:34.718Z"
         },
+        "Đúng rồi. Bướm đêm, ong và muỗi có bốn chặng, nên chúng có nhộng.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi bướm đêm ong và mũi có bốn chặn nên chúng có nhộn",
+            "đúng rồi bướm đêm ong và mũi có bốn chặn nên chúng có nhọng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.479Z"
+        },
         "Đúng rồi. Bọ ba thuỳ sống suốt hàng trăm triệu năm, rồi tuyệt chủng.": {
           "variant": 0,
           "flags_before": [
@@ -118693,6 +120540,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.888Z"
+        },
+        "Đúng rồi. Chim bố mẹ mang mồi về, vì nó còn quá yếu để tự kiếm ăn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi chim bố mẹ mang mồi về vì nó còn quá yếu để tự kiếm ăn",
+            "đúng rồi chim bố mẹ mang mồi về vì nó còn quá yếu để tự kiếm ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.486Z"
         },
         "Đúng rồi. Chim nào cũng có lông vũ, bò sát nào cũng có vảy khô.": {
           "variant": 0,
@@ -118811,6 +120677,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:48.946Z"
+        },
+        "Đúng rồi. Chỉ côn trùng có bốn chặng mới làm nhộng, nên một con đã lớn lên ở đây.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi chỉ côn trùng có bốn chặn mới làm nhộn nên một con đã lớn lên ở đây",
+            "đúng rồi chỉ côn trùng có bốn chặn mới làm nhộn nên một con đã lớn lên ở đây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.482Z"
         },
         "Đúng rồi. Chỉ hạt bồ công anh cưỡi trên không khí chuyển động.": {
           "variant": 2,
@@ -119430,6 +121315,48 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.931Z"
+        },
+        "Đúng rồi. Hươu con mới được một giờ tuổi, nên nó còn mới sinh.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi hưu con mới được một giờ tuổi nên nó còn mới sinh",
+            "đúng rồi hưu con mới được một giờ tuổi nên nó còn mới sinh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.493Z"
+        },
+        "Đúng rồi. Hạt bắt đầu khi phấn tới giữa hoa, nên ong mang phấn tới đó.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi hạt bắt đầu khi phấn tới giữa hoa nên ông mang phấn tới đó",
+            "đúng rồi hạt bắt đầu khi phấn tới giữa hoa nên ông mang phấn tới đó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.501Z"
         },
         "Đúng rồi. Hạt có thể mọc cao, nhưng đất khô và râm đã kìm cây lại.": {
           "variant": 0,
@@ -126209,6 +128136,25 @@
           ],
           "chosen_at": "2026-12-04T14:32:04.100Z"
         },
+        "Ếch đổi hình dưới nước chứ không trong nhộng, nên đây không phải đáp án.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ếch đổi hình dưới nước chứ không trong nhộn nên đây không phải đáp án",
+            "ếch đổi hình dưới nước chứ không trong nhộn nên đây không phải đáp án"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T17:48:46.483Z"
+        },
         "ếch cũng có thể đứng cuối chuỗi": {
           "variant": 1,
           "flags_before": [
@@ -126808,6 +128754,25 @@
             4
           ],
           "chosen_at": "2026-11-23T05:02:28.602Z"
+        },
+        "Ở giữa, Mặt Trăng che mất ánh sáng của Mặt Trời.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ở giữa mặt trăng che mất ánh sáng của mặt trời",
+            "ở giữa mặt trăng che mất ánh sáng của mặt trời"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T15:46:32.152Z"
         },
         "Ở miền bắc Ca-na-đa, trời quá lạnh cho cây gỗ. Ở đó chỉ có rêu và bụi thấp mọc được. Vùng đất này là một …": {
           "variant": 0,

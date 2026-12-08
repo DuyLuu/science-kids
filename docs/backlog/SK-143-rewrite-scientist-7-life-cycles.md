@@ -1,6 +1,6 @@
 # SK-143 · Lô 5 Scientist: viết lại #7 *Vòng đời và sinh sản* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: todo · Ngày: 2026-12-08 · Phụ trách: content-editor (E: bài 01–04 + phần chung `_topic.md`; F: bài 05–08) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: **done `623ab12`** (09/12, tester nghiệm thu vòng 1; pm nghiệm thu: rubric tự chấm 64/128 → 0 nặng, nợ nhẹ K11 cần ảnh 6 bài + K15 bài 02, 03; K14 máy 4·5·2·3·4·4·3·3 → 2·4·2·4·4·4·3·3; `rubric_*` 44 → 0; EN 298 / VI 295 clip, 21 cờ ASR mới; iPhone 16 UI 12/12, fit 40/40 đoạn, gap nhỏ nhất 30,3 pt) · Ngày: 2026-12-08 · Phụ trách: content-editor (E: bài 01–04 + phần chung `_topic.md`; F: bài 05–08) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, phân loại 4 bậc, luật ghép câu đầu đoạn cuối 6.2); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8 (SK-127); `docs/audit/sk-125-mau-truoc-sau.md` bài 1 (giọng mẫu Scientist, Duy gật 07/12); SK-138 (lô 4 Scientist: luật soạn, bài học, quyết định K14); SK-136 mục "Luật soạn"; `content/scientist/vong-doi-va-sinh-san/_topic.md` (mục An toàn, Ranh giới, Lệch Oak); SK-106 (soạn gốc chủ đề, luật phù hợp tuổi); SK-145 (máy đếm cụm từ đã gặp).
 
 ## Mục tiêu

@@ -1,6 +1,6 @@
 # SK-144 · Lô D5 Discoverer: viết lại #7 *Hệ Mặt Trời* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: todo · Ngày: 2026-12-08 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–08) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: **done `8c0fe35`** (09/12, tester nghiệm thu vòng 1; pm nghiệm thu: rubric tự chấm 57/128 → 0 nặng, nợ nhẹ K13 Từ mới bài 04, K16 thẻ thưởng 07, K9 biên bài 02; bài trăng theo bản mẫu, bỏ ô "Đá Mặt Trăng", `crater` dạy ở bài 07; K8 `05:28` sửa; K14 máy 5·1·1·4·0·1·5·2 → 5·1·1·2·0·1·4·2 (01, 07 pm nhận ở mức bài); EN 142 / VI 141 clip, 1 cờ ASR mới; iPhone 16 bài 04 chơi tới Thưởng) · Ngày: 2026-12-08 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–08) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8; **`docs/audit/sk-125-mau-truoc-sau.md` bài 2 (mục 2.1–2.9: bài trăng `he-mat-troi/04`, bản mẫu Duy gật 07/12)**; `cho-duy.md` mục 13b (bỏ ô "Đá Mặt Trăng", bài 07 tự dạy "hố va chạm"); SK-131, SK-134, SK-137, SK-139, SK-140 (lô D1–D4: luật soạn, bài học); SK-141 Quyết định đã ghi (K8 `he-mat-troi/05:28`); `content/discoverer/he-mat-troi/_topic.md`; SK-065 (soạn gốc), SK-117 lô 3 (Chơi mới của chủ đề); SK-145 (máy đếm).
 
 ## Mục tiêu

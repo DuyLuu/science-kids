@@ -1,6 +1,6 @@
 # SK-145 · Máy đếm K14: cụm nhiều từ mà từ nào cũng đã gặp thì không tính thuật ngữ mới
 
-Trạng thái: done · Ngày: 2026-12-08 · Phụ trách: dev · Tester: tester
+Trạng thái: **done `7e917fc`** (08/12, tester đạt; npm test 735 → 739; 12 bài đổi K14, 14 cụm pm nhận; nợ: nhãn có dấu phẩy, `shooting` cạnh `shooting star`) · Ngày: 2026-12-08 · Phụ trách: dev · Tester: tester
 Nguồn: SK-140 Quyết định đã ghi (`da-va-dat/14` `earthquake waves`, máy 4 / thật 3, pm nhận ở mức bài, ghi nợ dev); SK-125 mục "Nợ mới" lô 4; `docs/progress-2026-12-08.md` lô 4 "Nợ mới"; SK-128 (`content-cli terms`), SK-141 (bản máy đếm hiện hành).
 
 ## Mục tiêu
