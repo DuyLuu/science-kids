@@ -266,9 +266,12 @@ enum PackLabels {
     @Test(.enabled(if: EmbeddedPack.isBuilt && BundledFonts.registered))
     func bankColumnsKeepEveryWordWhole() async throws {
         let library = try await EmbeddedPack.library()
+        let written = try Self.writtenBanks(in: try #require(PackVoiceTests.builtPack))
         var banks: [(site: String, words: [String])] = []
+        var expected = 0
         for topic in library.topics where topic.topic.ageGroup.rawValue == "discoverer" {
             for lesson in topic.lessons {
+                expected += try #require(written[lesson.id.uuidString.lowercased()], "\(topic.topic.slug)/\(lesson.slug) in the topic files")
                 for item in lesson.warmup + lesson.quiz {
                     guard case .fillBlankBank(let fill) = item.answer else { continue }
                     for language in [ContentLanguage.en, .vi] {
@@ -277,12 +280,14 @@ enum PackLabels {
                 }
             }
         }
-        // Pack of 05/12 (SK-116 vòng 2, checked on content/.build/pack: Discoverer #12–#14 added,
-        // 99 fill_blank_bank, the archived lessons left out); was 136 on the pack of 25/11.
-        // Pack of 25/11 (SK-068: 67 Discoverer lessons, the archived ones left out; #10 adds 7 banks,
-        // one a lesson); was 122 on the SK-067 pack (#9 added 8), 106 on the SK-066 pack (#8 added 9),
-        // 88 on the SK-065 pack (#7 added 9), 70 on the pack of 22/11 (SK-062, SK-063), 80 before.
-        #expect(banks.count == 198, "99 fill_blank_bank × EN, VI")
+        // SK-132: no count pinned to one pack (it was 198 on the pack of 05/12, 200 on the pack of
+        // 07/12, and lot SK-125 rewrites topics one by one). Every `fill_blank_bank` the topic files
+        // hold for the Discoverer lessons the app shows, counted on the JSON and not through the
+        // decoder, must be checked here in EN and VI: a bank the app drops or this loop misses
+        // fails; a pack with more or fewer banks does not.
+        #expect(expected > 0, "the pack has Discoverer fill_blank_bank")
+        #expect(banks.count == 2 * expected, "\(expected) fill_blank_bank × EN, VI")
+        print("WordFitLayoutTests: \(expected) Discoverer fill_blank_bank, \(banks.count) banks")
         for machine in Machine.brief + [Machine.slideOver] {
             for bank in banks {
                 let fits: (CGFloat) -> Bool = { width in
@@ -295,5 +300,26 @@ enum PackLabels {
                 #expect(fits(LabelWidths.bankText(columns: columns, metrics: machine.metrics)), "\(machine) \(bank.site)")
             }
         }
+    }
+
+    /// SK-132: the `fill_blank_bank` questions (warmup and quiz) of each lesson of the built pack,
+    /// by lesson id (lowercased), read from the manifest's topic files as plain JSON, so the count
+    /// does not go through `ContentDecoder`.
+    static func writtenBanks(in root: URL) throws -> [String: Int] {
+        func object(_ url: URL) throws -> [String: Any] {
+            try #require(try JSONSerialization.jsonObject(with: Data(contentsOf: url)) as? [String: Any], "\(url.path)")
+        }
+        let manifest = try object(root.appendingPathComponent("catalog/v1/manifest.json"))
+        let topics = try #require(manifest["topics"] as? [[String: Any]], "manifest topics")
+        var counts: [String: Int] = [:]
+        for entry in topics {
+            let file = try object(root.appendingPathComponent(try #require(entry["path"] as? String, "topic path")))
+            for lesson in file["lessons"] as? [[String: Any]] ?? [] {
+                let id = try #require(lesson["id"] as? String, "lesson id").lowercased()
+                let items = (lesson["warmup"] as? [[String: Any]] ?? []) + (lesson["quiz"] as? [[String: Any]] ?? [])
+                counts[id] = items.filter { ($0["format"] as? String) == "fill_blank_bank" }.count
+            }
+        }
+        return counts
     }
 }
