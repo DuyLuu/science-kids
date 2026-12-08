@@ -1217,6 +1217,27 @@
           ],
           "chosen_at": "2026-12-03T10:06:33.921Z"
         },
+        "Bong bóng là không khí bọc trong một lớp chất lỏng mỏng. Nó không phải tinh thể.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "bông bóng là không khí bọc trong một lớp chất lỏng mỏng nó không phải tinh thể",
+            "bông bóng là không khí bọc trong một lớp chất lỏng mỏng nó không phải tinh thể"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.367Z"
+        },
         "Bong bóng xà phòng": {
           "variant": 0,
           "flags_before": [
@@ -1679,6 +1700,25 @@
           ],
           "chosen_at": "2026-12-03T10:06:33.921Z"
         },
+        "Bên trong một …, những mẩu rất nhỏ xếp hàng theo một khuôn lặp lại.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bên trong một những mẫu rất nhỏ xếp hàng theo một khuôn lặp lại",
+            "bên trong một những mẫu rất nhỏ xếp hàng theo một khuôn lặp lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.367Z"
+        },
         "Bên trong thân có những ống nhỏ li ti dẫn nước.": {
           "variant": 0,
           "flags_before": [
@@ -1836,6 +1876,44 @@
             4
           ],
           "chosen_at": "2026-11-12T09:13:38.789Z"
+        },
+        "Bó lớn chạy dọc giữa lưng em.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bó lớn chạy dọc giữa lưng em",
+            "bó lớn chạy dọc giữa lưng em"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.274Z"
+        },
+        "Bó lớn ở lưng em là tuỷ sống.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bó lớn ở lưng em là tủy sống",
+            "bó lớn ở lưng em là tủy sống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.273Z"
         },
         "Bóng bay chứa đầy hơi. Nhưng nó có phải vật sống?": {
           "variant": 1,
@@ -6144,6 +6222,25 @@
           ],
           "chosen_at": "2026-11-09T09:10:02.279Z"
         },
+        "Châu Phi là một châu lục.": {
+          "variant": 1,
+          "flags_before": [
+            "cut_end"
+          ],
+          "flags_after": [],
+          "heard": [
+            "châu phi là một châu lục",
+            "châu phi là một châu lục"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.305Z"
+        },
         "Châu Phi là đất, nơi hươu cao cổ đi lại.": {
           "variant": 0,
           "flags_before": [
@@ -6414,6 +6511,27 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.837Z"
         },
+        "Chó, gấu và kiến ngửi bằng mũi thính hay bằng râu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "chó gấu và kiến ngưỡi bằng mũi thính hay bằng râu",
+            "chó gấu và kiến ngưỡi bằng mũi thính hay bằng râu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.285Z"
+        },
         "Chôn trứng trong đất lạnh": {
           "variant": 1,
           "flags_before": [
@@ -6659,6 +6777,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.920Z"
+        },
+        "Chúng tan thành đá lỏng nóng": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chúng tan thành đá lỏng nóng",
+            "chúng tan thành đá lỏng nóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.307Z"
         },
         "Chăn bông dày giữ ấm cho em ban đêm.": {
           "variant": 2,
@@ -12927,6 +13064,25 @@
           ],
           "chosen_at": "2026-12-03T10:47:14.346Z"
         },
+        "Các lớp đá ở hẻm núi Grand Canyon đều cổ hơn cả khủng long!": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các lớp đá ở hẻm núi grand canyon đều cổ hơn cả khủng long",
+            "các lớp đá ở hẻm núi grand canyon đều cổ hơn cả khủng long"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.372Z"
+        },
         "Các lục địa chỉ trôi vài xăng-ti-mét mỗi năm. Như vậy quá chậm.": {
           "variant": 0,
           "flags_before": [
@@ -13007,6 +13163,27 @@
           ],
           "chosen_at": "2026-12-06T00:04:32.370Z"
         },
+        "Các mảng chìm bao quanh Thái Bình Dương, nên núi lửa cũng bao quanh nó. Động đất cũng làm rung Vành đai lửa, khi các mảng cọ vào nhau. Phần lớn các trận động đất trên thế giới xảy ra ở đó. Một vài núi lửa, như ở Ha-oai, nằm xa vành đai.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "các mãng chìm bao quanh thái bình dương nên núi lửa cũng bao quanh nó động đất cũng làm rung vành đai lửa khi các mãng cọ vào nhau phần lớn các trận động đất trên thế giới xảy ra ở đó một vài núi lửa như ở hawaii nằm xa vành đai",
+            "các mãng chìm bao quanh thái bình dương nên núi lửa cũng bao quanh nó động đất cũng làm rung vành đai lửa khi các mãng cọ vào nhau phần lớn các trận động đất trên thế giới xảy ra ở đó một vài núi lửa như ở hawaii nằm xa vành đai"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.326Z"
+        },
         "Các mảng cứ đẩy suốt hàng triệu năm. Các nếp uốn sẽ ra sao?": {
           "variant": 2,
           "flags_before": [
@@ -13025,6 +13202,26 @@
             4
           ],
           "chosen_at": "2026-12-03T08:03:08.447Z"
+        },
+        "Các mảng gặp nhau ở nhiều nơi trên thế giới. Ở đó mọc lên những chuỗi núi dài, gọi là dãy núi. Dãy An-pơ nhô lên nơi mảng châu Phi đẩy vào châu Âu. Dãy An-đét nhô lên nơi một mảng đại dương trượt xuống dưới Nam Mỹ.": {
+          "variant": 2,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các mãng gặp nhau ở nhiều nơi trên thế giới ở đó mọc lên những chuỗi núi dài gọi là dãy núi dãy an pơ nhô lên nơi mãng châu phi đẩy vào châu âu dãy an đét nhô lên nơi một mãng đại dương trượt xuống dưới nam mỹ",
+            "các mãng gặp nhau ở nhiều nơi trên thế giới ở đó mọc lên những chuỗi núi dài gọi là dãy núi dãy an pơ nhô lên nơi mãng châu phi đẩy vào châu âu dãy an đét nhô lên nơi một mãng đại dương trượt xuống dưới nam mỹ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.313Z"
         },
         "Các mảng không ngừng đẩy. Đá đang kẹt buộc phải cong đi.": {
           "variant": 4,
@@ -15554,6 +15751,27 @@
           ],
           "chosen_at": "2026-11-19T23:12:24.010Z"
         },
+        "Câu này sai. Nguội nhanh không cho thời gian, nên tinh thể nhỏ xíu, như trong đá ba-dan.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "câu này sai ngủ nhanh không cho thời gian nên tinh thể nhỏ xíu như trong đá ba giang",
+            "câu này sai nguội nhanh không cho thời gian nên tinh thể nhỏ xíu như trong đá ba giang"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.367Z"
+        },
         "Câu này sai. Nguội nhanh tạo tinh thể nhỏ xíu, như trong đá ba-dan.": {
           "variant": 2,
           "flags_before": [
@@ -16067,6 +16285,27 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:44.958Z"
+        },
+        "Câu này đúng. Các mảng trôi vài xăng-ti-mét mỗi năm, nên chúng chưa dừng lại.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "câu này đúng các mảng trôi vài cm mỗi năm nên chúng chưa dừng lại",
+            "câu này đúng các mảng trôi vài cm mỗi năm nên chúng chưa dừng lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.296Z"
         },
         "Câu này đúng. Các ngôi sao, như Mặt Trời, hình thành trong những đám mây lớn gọi là tinh vân.": {
           "variant": 1,
@@ -18401,6 +18640,25 @@
           ],
           "chosen_at": "2026-11-14T12:41:07.842Z"
         },
+        "Có hai câu đúng: sóng lan ra mọi phía, và sóng yếu dần như gợn sóng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có hai câu đúng sóng lan ra mọi phía và sóng yếu dần như gợn sóng",
+            "có hai câu đúng sóng lan ra mọi phía và sóng yếu dần như gợn sóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.347Z"
+        },
         "Có hai câu đúng: sóng lan ra mọi phía, và sóng yếu dần.": {
           "variant": 2,
           "flags_before": [
@@ -19517,6 +19775,25 @@
           ],
           "chosen_at": "2026-11-22T10:40:36.331Z"
         },
+        "Cú nhìn rõ cả khi trời gần tối.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cú nhìn rõ cả khi trời gần tối",
+            "cú nhìn rõ cả khi trời gần tối"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.282Z"
+        },
         "Cú săn chuột ngoài cánh đồng.": {
           "variant": 1,
           "flags_before": [
@@ -19593,6 +19870,27 @@
           ],
           "chosen_at": "2026-11-29T19:29:50.380Z"
         },
+        "Cú trượt bắt đầu ở sâu dưới lòng đất. Điểm trên mặt đất nằm ngay phía trên chỗ đó là tâm chấn. Sóng lan ra từ chỗ trượt, về mọi phía. Giống như gợn sóng trên mặt ao. Ta gọi chúng là sóng địa chấn.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cú trượt bắt đầu ở sâu dưới lòng đất điểm trên mặt đất nằm ngay phía trên chỗ đó là tâm chấn sóng lan ra từ chỗ trượt về mọi phía giống như gận sóng trên mặt ao ta gọi chúng là sóng địa trấn",
+            "cú trượt bắt đầu ở sâu dưới lòng đất điểm trên mặt đất nằm ngay phía trên chỗ đó là tâm chấn sóng lan ra từ chỗ trượt về mọi phía giống như gận sóng trên mặt ao ta gọi chúng là sóng địa trấn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.338Z"
+        },
         "Cú trượt bắt đầu ở sâu dưới lòng đất. Điểm trên mặt đất nằm ngay phía trên chỗ đó là tâm chấn. Từ chỗ trượt, sóng địa chấn lan ra mọi phía, như những gợn sóng trên mặt ao. Sóng đi tới đâu, mặt đất rung tới đó.": {
           "variant": 1,
           "flags_before": [
@@ -19611,6 +19909,25 @@
             4
           ],
           "chosen_at": "2026-12-03T09:30:14.126Z"
+        },
+        "Cú trượt thì đột ngột, nhưng trước đó nhiều năm, đá đã cong dần như cây thước.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cú trượt thì đột ngột nhưng trước đó nhiều năm đá đã cong dần như cây thước",
+            "cú trượt thì đột ngột nhưng trước đó nhiều năm đá đã cong dần như cây thước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.352Z"
         },
         "Cú trượt thì đột ngột, nhưng trước đó năng lượng đã tích trong đá đang cong suốt nhiều năm.": {
           "variant": 0,
@@ -20986,6 +21303,46 @@
           ],
           "chosen_at": "2026-11-16T11:17:45.017Z"
         },
+        "Da cảm thấy muỗi và mưa, nên tin đi lên não.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "gia cảm thấy mũi và mưa nên tình đi lên não",
+            "gia cảm thấy mũi và mưa nên tin đi lên não"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.277Z"
+        },
+        "Da cảm thấy trước, nên tin đi về não.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gia cảm thấy trước nên tinh đi về não",
+            "gia cảm thấy trước nên tin đi về não"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.277Z"
+        },
         "Da em cảm nhận làn gió nhẹ.": {
           "variant": 3,
           "flags_before": [
@@ -21678,6 +22035,27 @@
             4
           ],
           "chosen_at": "2026-12-03T10:06:33.915Z"
+        },
+        "Dung nham nguội chỉ trong vài giây tạo thành thuỷ tinh đen bóng, không có tinh thể nào!": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dung nham ngụy chỉ trong vài giây tạo thành thủy tinh đen bóng không có tinh thể nào",
+            "dung nham ngụ chỉ trong vài giây tạo thành thủy tinh đen bóng không có tinh thể nào"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.365Z"
         },
         "Dung nham nguội nhanh trên mặt đất tạo ra tinh thể lớn.": {
           "variant": 2,
@@ -23607,6 +23985,27 @@
             4
           ],
           "chosen_at": "2026-11-14T12:05:54.008Z"
+        },
+        "Dưới Đại Tây Dương, một dãy núi dài chạy dọc đáy biển. Ta gọi nó là sống núi giữa đại dương. Ở đây hai mảng tách nhau, đá nóng dâng lên. Nó nguội thành đáy biển mới, là đá trẻ nhất. Manh mối trên đất liền và dưới biển đều cho thấy châu lục di chuyển.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dưới đại tây dương một dãy núi dài chạy dọc đáy biển ta gọi nó là sống núi giữa đại dương ở đây hai mảng tách nhau đá nóng dân lên nó nguội thành đáy biển mới là đá trẻ nhất mành mối trên đất liền và dưới biển đều cho thấy châu lục di chuyển",
+            "dưới đại tây dương một dãy núi dài chạy dọc đáy biển ta gọi nó là sống núi giữa đại dương ở đây hai mảng tách nhau đá nóng dân lên nó nguội thành đáy biển mới là đá trẻ nhất mành mối trên đất liền và dưới biển đều cho thấy châu lục di chuyển"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.296Z"
         },
         "Dạ dày chứa thức ăn em ăn.": {
           "variant": 1,
@@ -25871,6 +26270,27 @@
             4
           ],
           "chosen_at": "2026-12-07T22:45:37.174Z"
+        },
+        "Em nghĩ tới con muỗi. Tin của nó bắt đầu từ đâu nhỉ?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "em nghĩ tới con mũi tin của nó bắt đầu từ đâu nhỉ",
+            "em nghĩ tới con mũi tin của nó bắt đầu từ đâu nhỉ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.274Z"
         },
         "Em nghĩ tới con non có lông vũ nhé.": {
           "variant": 1,
@@ -28216,6 +28636,25 @@
             4
           ],
           "chosen_at": "2026-12-03T01:25:16.851Z"
+        },
+        "Em nghĩ xem mình quyết định đá bóng thế nào nhé.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem mình quyết định đá bóng thế nào nhé",
+            "em nghĩ xem mình quyết định đá bóng thế nào nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.272Z"
         },
         "Em nghĩ xem mảnh vụn đã tới thế nào, đợt này rồi đợt khác.": {
           "variant": 0,
@@ -31773,6 +32212,25 @@
           ],
           "chosen_at": "2026-11-28T22:06:47.749Z"
         },
+        "Em sờ vào đầu mình. Bên trong có gì nhỉ?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em sờ vào đầu mình bên trong có gì nhỉ",
+            "em sờ vào đầu mình bên trong có gì nhỉ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.265Z"
+        },
         "Em theo chân cá voi lưng gù suốt một năm nhé.": {
           "variant": 5,
           "flags_before": [
@@ -34250,6 +34708,25 @@
           ],
           "chosen_at": "2026-11-22T11:44:53.408Z"
         },
+        "Gió mạnh đẩy nước biển, nên sóng lớn nổi lên.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gió mạnh đẩy nước biển nên sóng lớn nổi lên",
+            "gió mạnh đẩy nước biển nên sóng lớn nổi lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.019Z"
+        },
         "Gió ngày âm u thường được sưởi ở nơi rất xa. Đó là bằng chứng yếu.": {
           "variant": 4,
           "flags_before": [
@@ -34409,6 +34886,27 @@
             4
           ],
           "chosen_at": "2026-11-14T13:55:59.683Z"
+        },
+        "Gió đẩy cả cánh diều và đám mây, xa mọi cái cây.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "gió đẩy cả cánh dìu và đám mây xa mọi cái cây",
+            "gió đẩy cả cánh diều và đám mây xa mọi cái cây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.013Z"
         },
         "Giếng làng": {
           "variant": 0,
@@ -35849,6 +36347,26 @@
             4
           ],
           "chosen_at": "2026-12-05T06:40:33.131Z"
+        },
+        "Hai mảng có thể đẩy vào nhau với sức rất lớn. Ta nói chúng va vào nhau. Lớp đá ở giữa không còn chỗ nào để đi. Những lớp đá phẳng uốn thành các làn sóng gọi là nếp uốn. Mặt đất nhăn lại và nhô lên, như tấm thảm bị đẩy vào tường.": {
+          "variant": 1,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hai mảng có thể đẩy vào nhau với sức rất lớn ta nói chúng va vào nhau lớp đá ở giữa không còn chỗ nào để đi những lớp đá phẳng uống thành các làn sóng gọi là nếp uống mặt đất nhăn lại và nhô lên như tấm thảm bị đẩy vào tường",
+            "hai mảng có thể đẩy vào nhau với sức rất lớn ta nói chúng va vào nhau lớp đá ở giữa không còn chỗ nào để đi những lớp đá phẳng uống thành các làn sóng gọi là nếp uống mặt đất nhăn lại và nhô lên như tấm thảm bị đẩy vào tường"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.310Z"
         },
         "Hai mảng tách nhau tạo ra sống núi, không phải rãnh sâu cạnh núi lửa.": {
           "variant": 3,
@@ -37327,6 +37845,27 @@
             4
           ],
           "chosen_at": "2026-11-22T13:31:27.196Z"
+        },
+        "Hòn đá nào cũng đi quanh chu trình theo đúng một thứ tự.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "hòn đá nào cũng đi quanh chu trình theo đúng một thứ tự",
+            "hòn đá nào cũng đi quanh chua trình theo đúng một thứ tự"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.376Z"
         },
         "Hòn đá nào cũng đi quanh chu trình theo đúng một thứ tự. Nó không thể bỏ qua bước nào.": {
           "variant": 0,
@@ -39846,6 +40385,27 @@
           ],
           "chosen_at": "2026-11-19T23:12:23.952Z"
         },
+        "Khi mảng chìm xuống, nó mang theo nước biển xuống cùng. Ở dưới sâu, nước làm đá manti nóng chảy ra. Đá nóng chảy ấy gọi là mác-ma. Mác-ma nhẹ hơn đá xung quanh, nên nó dâng lên. Ở chỗ nó trồi lên, một hàng núi lửa mọc lên.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "khi mãn chìm xuống nó mang theo nước biển xuống cùng ở dưới sâu nước làm đá manti nóng chảy ra đá nóng chảy ấy gọi là magma magma nhẹ hơn đá xung quanh nên nó dâng lên ở chỗ nó trồi lên một hàng núi lửa mọc lên",
+            "khi mãn chìm xuống nó mang theo nước biển xuống cùng ở dưới sâu nước làm đá manti nóng chảy ra đá nóng chảy ấy gọi là magma magma nhẹ hơn đá xung quanh nên nó dâng lên ở chỗ nó trồi lên một hàng núi lửa mọc lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.326Z"
+        },
         "Khi mảng chìm xuống, nó mang theo nước biển xuống cùng. Ở sâu bên dưới, nước giúp đá manti nóng phía trên nóng chảy. Mác-ma này nhẹ hơn đá xung quanh, nên nó dâng lên. Ở chỗ nó trồi lên được, một hàng núi lửa mọc lên.": {
           "variant": 3,
           "flags_before": [
@@ -41082,6 +41642,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:49.022Z"
+        },
+        "Không cây thì không rễ, nên đất dễ trượt hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "không cây thì không rễ nên đất dễ trượt hơn",
+            "không cây thì không rễ nên đất dễ trượt hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.027Z"
         },
         "Không có gió, chẳng có gì đẩy diều lên.": {
           "variant": 0,
@@ -45124,6 +45703,27 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.486Z"
         },
+        "Lớp cứng ngoài cùng của Trái Đất nằm trên lớp đá đang chuyển động này. Nó vỡ thành những mảnh khổng lồ, gọi là mảng. Khi lớp manti trườn đi, các mảng cũng chuyển động. Vậy sức nóng sâu bên trong Trái Đất làm mặt đất dưới chân em từ từ chuyển động.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "lớp cứng ngoài cùng của trái đất nằm trên lớp đá đang chuyển động này nó vỡ thành những mảnh khổng lồ gọi là mảng khi lớp manti trường đi các mảng cũng chuyển động vậy sức nóng sâu bên trong trái đất là mặt đất dưới chân em từ từ chuyển động",
+            "lớp cứng ngoài cùng của trái đất nằm trên lớp đá đang chuyển động này nó vỡ thành những mảnh khổng lồ gọi là mãng khi lớp manti trường đi các mãng cũng chuyển động vậy sức nóng sâu bên trong trái đất là mặt đất dưới chân em từ từ chuyển động"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.270Z"
+        },
         "Lớp manti": {
           "variant": 1,
           "flags_before": [
@@ -45161,6 +45761,44 @@
             4
           ],
           "chosen_at": "2026-12-07T13:21:39.744Z"
+        },
+        "Lớp manti gần như toàn là rắn, nên nó chỉ bò đi, như một dòng sông băng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lớp manti gần như toàn là rắn nên nó chỉ bò đi như một dòng sông băng",
+            "lớp manti gần như toàn là rắn nên nó chỉ bò đi như một dòng sông băng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T06:03:32.800Z"
+        },
+        "Lớp manti gần như toàn là rắn, nên nó không phải một biển. Nó chỉ bò đi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lớp manti gần như toàn là rắn nên nó không phải một biển nó chỉ bò đi",
+            "lớp manti gần như toàn là rắn nên nó không phải một biển nó chỉ bò đi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T06:03:32.802Z"
         },
         "Lớp manti gần như toàn là đá rắn, nhưng nó chảy rất chậm.": {
           "variant": 0,
@@ -46916,6 +47554,48 @@
           ],
           "chosen_at": "2026-11-14T12:05:54.020Z"
         },
+        "Mác-ma là đá nóng chảy ở dưới lòng đất.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "magma là đá nóng chảy ở dưới lòng đất",
+            "magma là đá nóng chảy ở dưới lòng đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.328Z"
+        },
+        "Mác-ma là đá nóng chảy, không phải một loại đá.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mát ma là đá nóng chảy không phải một loại đá",
+            "magma là đá nóng chảy không phải một loại đá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.374Z"
+        },
         "Mác-ma nguội rất chậm ở sâu dưới lòng đất. Tinh thể của nó sẽ thế nào?": {
           "variant": 0,
           "flags_before": [
@@ -47284,6 +47964,46 @@
           ],
           "chosen_at": "2026-11-22T11:44:53.403Z"
         },
+        "Mây chứa giọt nước li ti, nên mây đen mang mưa tới.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mây chứa giọt nước ly ti nên mây đen mang mưa tới",
+            "mây chứa giọt nước ly ti nên mây đen mang mưa tới"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.011Z"
+        },
+        "Mây chứa giọt nước nhỏ, và chúng rơi xuống thành mưa.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mây chứa giọt nước nhỏ và chúng rơi xuống thành mưa",
+            "mây chứa giọt nước nhỏ và chúng rơi xuống thành mưa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.022Z"
+        },
         "Mây dày che nước Úc suốt tháng Bảy": {
           "variant": 0,
           "flags_before": [
@@ -47405,6 +48125,27 @@
             4
           ],
           "chosen_at": "2026-11-15T15:33:22.643Z"
+        },
+        "Mây là giọt nước li ti, giống lớp mờ trên mặt kính.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mây là giọt nước ly ti giống lớp mờ trên mặt kính",
+            "mây là giọt nước ly ti giống lớp mờ trên mặt kính"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.015Z"
         },
         "Mây là giọt nước li ti, không phải khói hay bông.": {
           "variant": 0,
@@ -47622,6 +48363,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:49.040Z"
+        },
+        "Mây trút nước xuống, nên mưa nhiều thì sông đầy nước.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mây chút nước xuống nên mưa nhiều thì sông đầy nước",
+            "mây chút nước xuống nên mưa nhiều thì sông đầy nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.021Z"
         },
         "Mây trắng": {
           "variant": 0,
@@ -48938,6 +49698,25 @@
           ],
           "chosen_at": "2026-11-10T17:03:49.022Z"
         },
+        "Mũi nghẹt không ngửi được mùi, nên phở kém ngon hơn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mũi nghẹt không ngửi được mùi nên phở kém ngon hơn",
+            "mũi nghẹt không ngửi được mùi nên phở kém ngon hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.281Z"
+        },
         "Mũi để ngửi mùi, không nghe tiếng lộp độp.": {
           "variant": 4,
           "flags_before": [
@@ -49133,6 +49912,25 @@
             4
           ],
           "chosen_at": "2026-11-28T21:36:44.572Z"
+        },
+        "Mưa ngấm vào đất, nên đất nặng lên và trượt xuống.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mưa ngấm vào đất nên đất nặng lên và trượt xuống",
+            "mưa ngấm vào đất nên đất nặng lên và trượt xuống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.025Z"
         },
         "Mưa rơi thành giọt. Ánh sáng thành một tia dài.": {
           "variant": 1,
@@ -49400,6 +50198,27 @@
           ],
           "chosen_at": "2026-11-22T11:44:53.416Z"
         },
+        "Mưa, băng và gió từ từ bào mòn núi. Núi trẻ như dãy Hi-ma-lay-a thì cao, đỉnh nhọn. Núi già như dãy Áp-pa-lát ở Bắc Mỹ đã mòn thấp và tròn. Vì vậy núi già thấp hơn núi trẻ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mưa băng và gió từ từ bào mòn núi núi trẻ như dãy himalaya thì cao đỉnh nhọn núi già như dãy appalach ở bắc mỹ đã mòn thấp và tròn vì vậy núi già thấp hơn núi trẻ",
+            "mưa băng và gió từ từ bào mòn núi núi trẻ như dãy himalaya thì cao đỉnh nhọn núi già như dãy appalach ở bắc mỹ đã mòn thấp và tròn vì vậy núi già thấp hơn núi trẻ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.317Z"
+        },
         "Mưa, rồi nước trong đất, rồi lông hút, rồi vào rễ.": {
           "variant": 0,
           "flags_before": [
@@ -49437,6 +50256,25 @@
             4
           ],
           "chosen_at": "2026-11-24T18:06:46.559Z"
+        },
+        "Mảng là một mảnh của lớp cứng ngoài cùng, không phải một lớp.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mảng là một mảnh của lớp cứng ngoài cùng không phải một lớp",
+            "mảng là một mảnh của lớp cứng ngoài cùng không phải một lớp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.277Z"
         },
         "Mảng đang chìm mang nước xuống sâu, làm đá nóng chảy, và mác-ma dâng lên.": {
           "variant": 2,
@@ -49500,6 +50338,25 @@
             4
           ],
           "chosen_at": "2026-12-03T08:42:52.931Z"
+        },
+        "Mảng đại dương làm bằng đá nặng. Một mảng đại dương có thể gặp một mảng nhẹ hơn. Khi đó nó uốn cong và trượt xuống bên dưới. Sự chìm xuống này gọi là sự hút chìm. Ở chỗ mảng lao xuống, đáy biển tạo thành một rãnh sâu.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mảng đại dương làm bằng đá nặng một mảng đại dương có thể gặp một mảng nhẹ hơn khi đó nó uống cong và trượt xuống bên dưới sự chìm xuống này gọi là sự hút chìm ở chỗ mảng lao xuống đáy biển tạo thành một rảnh sâu",
+            "mảng đại dương làm bằng đá nặng một mảng đại dương có thể gặp một mảng nhẹ hơn khi đó nó uống cong và trượt xuống bên dưới sự chìm xuống này gọi là sự hút chìm ở chỗ mảng lao xuống đáy biển tạo thành một rảnh sâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.323Z"
         },
         "Mấy chú chim non rất nhỏ. Em nghĩ tới tiếng chiêm chiếp.": {
           "variant": 1,
@@ -51910,6 +52767,48 @@
           ],
           "chosen_at": "2026-12-03T07:30:41.417Z"
         },
+        "Một dòng sông băng trên núi là chất rắn. Vậy mà nó vẫn bò chậm xuống dốc. Đá manti cũng gần như rắn hết, và cũng bò chậm như vậy. Nó chậm như móng tay em mọc dài.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "một dòng sông băng trên núi là chất rắn vậy mà nó vẫn bò chậm xuống dốc đá malti cũng gần như rắn hết và cũng bò chậm như vậy nó chậm như móng tay em mọc dài",
+            "một dòng sông băng trên núi là chất rắn vậy mà nó vẫn bò chậm xuống dốc đá man ti cũng gần như rắn hết và cũng bò chậm như vậy nó chậm như móng tay em mọc dài"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T06:03:32.796Z"
+        },
+        "Một dòng sông băng trên núi là chất rắn. Vậy mà nó vẫn trườn chậm xuống dốc. Đá manti cũng gần như rắn hết, và cũng trườn như vậy. Nó chậm như móng tay em mọc dài.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "một dòng sông băng trên núi là chất rắn vậy mà nó vẫn trường chậm xuống dốc đá manti cũng gần như rắn hết và cũng trường như vậy nó chậm như móng tay em mọc dài",
+            "một dòng sông băng trên núi là chất rắn vậy mà nó vẫn trường chậm xuống dốc đá malti cũng gần như rắn hết và cũng trường như vậy nó chậm như móng tay em mọc dài"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.262Z"
+        },
         "Một dòng sông có thể khoét nên hẻm núi sâu chỉ trong một năm.": {
           "variant": 0,
           "flags_before": [
@@ -51971,6 +52870,27 @@
             4
           ],
           "chosen_at": "2026-12-03T10:06:33.927Z"
+        },
+        "Một hạt lớn lên khi thêm mẩu nhỏ gắn vào, như thêm gạch vào tường. Mác-ma nguội chậm ở sâu dưới lòng đất. Tinh thể kịp lớn, như trong đá hoa cương. Dung nham nguội nhanh trên mặt đất. Tinh thể vẫn nhỏ xíu, như trong đá ba-dan.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "một hạt lớn lên khi thêm mẫu nhỏ gắn vào như thêm gạch vào tường mát ma ngụy chậm ở sâu dưới lòng đất tinh thể kịp lớn như trong đá hoa cương dung nham ngụy nhanh trên mặt đất tinh thể vẫn nhỏ xíu như trong đá ba giang",
+            "một hạt lớn lên khi thêm mẫu nhỏ gắn vào như thêm gạch vào tường mát ma ngụy chậm ở sâu dưới lòng đất tinh thể kịp lớn như trong đá hoa cương dung nham ngụy nhanh trên mặt đất tinh thể vẫn nhỏ xíu như trong đá ba giang"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.363Z"
         },
         "Một hạt nằm trong đất. Điều gì xảy ra với nó trước tiên?": {
           "variant": 1,
@@ -52365,6 +53285,25 @@
           ],
           "chosen_at": "2026-12-05T23:52:49.014Z"
         },
+        "Một số hạt này có ở khắp quanh em. Muối ăn là một khoáng vật. Hòn đá trong suốt, đầu nhọn trong ảnh này cũng vậy. Nó tên là thạch anh. Ngay cả ruột bút chì phần lớn cũng là khoáng vật, chứ không phải chì thật.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một số hạt này có ở khắp quanh em muối ăn là một khoáng vật hòn đá trong suốt đầu nhọn trong ảnh này cũng vậy nó tên là thạch anh ngay cả ruột bút trì phần lớn cũng là khoáng vật chứ không phải trì thật",
+            "một số hạt này có ở khắp quanh em muối ăn là một khoáng vật hòn đá trong suốt đầu nhọn trong ảnh này cũng vậy nó tên là thạch anh ngay cả ruột bút trì phần lớn cũng là khoáng vật chứ không phải trì thật"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.360Z"
+        },
         "Một số loài khủng long ăn thịt, có răng nhọn và cong.": {
           "variant": 0,
           "flags_before": [
@@ -52469,6 +53408,25 @@
             10
           ],
           "chosen_at": "2026-12-04T23:06:32.082Z"
+        },
+        "Một tia lửa điện khổng lồ loé lên trên trời. Ta gọi đó là sét.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một tia lửa điện khổng lồ lóe lên trên trời ta gọi đó là xét",
+            "một tia lửa điện khổng lồ lóe lên trên trời ta gọi đó là xét"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.015Z"
         },
         "Một tia nắng rọi xuống hang tối.": {
           "variant": 0,
@@ -53963,6 +54921,25 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.955Z"
         },
+        "Nam Mỹ và châu Phi có bờ biển với hình dạng khớp nhau. Em đẩy chúng lại gần nhau trên quả địa cầu. Chúng vừa khít như hai mảnh ghép hình. Các lớp đá của chúng cũng khớp nhau. Liệu xưa kia chúng từng nối liền?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nam mỹ và châu phi có bờ biển với hình dạng khớp nhau em đẩy chúng lại gần nhau trên quả địa cầu chúng vừa khích như hai mảnh ghép hình các lớp đá của chúng cũng khớp nhau liệu xưa kia chúng từng nối liền",
+            "nam mỹ và châu phi có bờ biển với hình dạng khớp nhau em đẩy chúng lại gần nhau trên quả địa cầu chúng vừa khích như hai mảnh ghép hình các lớp đá của chúng cũng khớp nhau liệu xưa kia chúng từng nối liền"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.285Z"
+        },
         "Nam bị trầy đầu gối. Chất nào giúp cơ thể Nam tự phục hồi?": {
           "variant": 0,
           "flags_before": [
@@ -54552,6 +55529,26 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.368Z"
+        },
+        "Ngày nay các mảng vẫn trôi chậm, nhanh cỡ móng tay em mọc dài. Vì vậy Đại Tây Dương mỗi năm rộng thêm một chút. Qua hàng triệu năm, những bước nhỏ ấy cộng lại thành một đại dương rộng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngày nay các mãn vẫn trôi chậm nhanh cỡ móng tay em mọc dài vì vậy đại tây dương mỗi năm rộng thêm một chút qua hàng triệu năm những bước nhỏ ấy cộng lại thành một đại dương rộng",
+            "ngày nay các mãn vẫn trôi chậm nhanh cỡ móng tay em mọc dài vì vậy đại tây dương mỗi năm rộng thêm một chút qua hàng triệu năm những bước nhỏ ấy cộng lại thành một đại dương rộng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.296Z"
         },
         "Ngày nay các mảng vẫn đang trôi, nhanh cỡ móng tay em mọc dài ra. Vệ tinh đo điều này mỗi năm. Vì vậy Đại Tây Dương mỗi năm rộng thêm một chút. Qua hàng triệu năm, những bước nhỏ ấy cộng lại thành hàng nghìn ki-lô-mét.": {
           "variant": 2,
@@ -56530,6 +57527,46 @@
           ],
           "chosen_at": "2026-12-07T13:03:05.060Z"
         },
+        "Như các mảnh ghép, ba tin khớp với quả dâu tây.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "như các mảnh ghép bà tinh khớp với quả dâu tay",
+            "như các mảnh ghép ba tinh khớp với quả dâu tay"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.281Z"
+        },
+        "Như gợn sóng trên mặt ao, sóng đi ra mọi phía, không phải một phía.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "như gợn sóng trên mặt ao sóng đi ra mọi phía không phải một phía",
+            "như gợn sóng trên mặt ao sóng đi ra mọi phía không phải một phía"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.349Z"
+        },
         "Như miếng bọt biển, … giữ lấy nước mưa.": {
           "variant": 2,
           "flags_before": [
@@ -56605,6 +57642,27 @@
             4
           ],
           "chosen_at": "2026-12-07T22:45:37.215Z"
+        },
+        "Nhưng một phần đá bị vùi xuống sâu khi các mảng chuyển động. Ở đó, sức nóng và sức ép biến đổi đá, nhưng đá không chảy. Giống như em ấn đất sét ấm trong tay. Ta gọi đó là đá biến chất. Xuống sâu hơn nữa, đá có thể lại chảy thành mác-ma.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nhưng một phần đá bị vùi xuống sâu khi các mảng chuyển động ở đó sức nóng và sức ép biến đổi đá nhưng đá không chảy giống như em ấn đất xét ấm trong tay ta gọi đó là đá biến chất xuống sâu hơn nữa đá có thể lại chảy thành mát ma",
+            "nhưng một phần đá bị vùi xuống sâu khi các mảng chuyển động ở đó sức nóng và sức ép biến đổi đá nhưng đá không chảy giống như em ấn đất xét ấm trong tay ta gọi đó là đá biến chất xuống sâu hơn nữa đá có thể lại chảy thành magma"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.372Z"
         },
         "Nhưng ngoại hành tinh rất khó thấy. Hãy tưởng tượng con đom đóm bên ngọn đèn hải đăng sáng chói. Từ thật xa, em sẽ không thấy nó. Hành tinh như con đom đóm mờ, ngôi sao như ngọn đèn. Nên các nhà khoa học đi tìm manh mối.": {
           "variant": 3,
@@ -57057,6 +58115,28 @@
           ],
           "chosen_at": "2026-12-03T10:06:33.923Z"
         },
+        "Những khối đá sần sùi hai bên bám chặt nhau. Sự bám chặt ấy là lực ma sát. Các mảng cứ đẩy, nên đá bị kẹt từ từ cong đi. Năm này qua năm khác, đá tích thêm năng lượng, như một cây thước bị uốn cong.": {
+          "variant": 2,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "những khối đá sần sùi hai bên bám chặt nhau sự bám chặt ấy là lực ma sát các mảng cứ đẩy nên đá bị kẹt từ từ công đi năm này qua năm khác đá tích thêm năng lượng như một cây thước bị uống công",
+            "những khối đá sần sùi hai bên bám chặt nhau sự bám chặt ấy là lực ma sát các mảng cứ đẩy nên đá bị kẹt từ từ công đi năm này qua năm khác đá tích thêm năng lượng như một cây thước bị uống công"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.332Z"
+        },
         "Những loài bò sát biển Me ri tìm thấy đã tuyệt chủng từ lâu. Ngày nay ta xem chúng ở đâu?": {
           "variant": 0,
           "flags_before": [
@@ -57385,6 +58465,25 @@
           ],
           "chosen_at": "2026-12-05T05:03:32.801Z"
         },
+        "Những sóng này bắt đầu từ một cú trượt sâu trong đá, không phải từ gió.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "những sóng này bắt đầu từ một cú trượt sâu trong đá không phải từ gió",
+            "những sóng này bắt đầu từ một cú trượt sâu trong đá không phải từ gió"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.347Z"
+        },
         "Những sợi xơ trong cọng cần tây chứa từng bó ống nhỏ như vậy.": {
           "variant": 3,
           "flags_before": [
@@ -57582,6 +58681,25 @@
             4
           ],
           "chosen_at": "2026-12-03T00:25:52.948Z"
+        },
+        "Những vết nứt chạy qua mặt đất. Vì sao mặt đất rung? Dọc theo vài vết nứt, đá hai bên trượt qua nhau. Vết nứt như thế gọi là đứt gãy. Có đứt gãy rất nhỏ. Có đứt gãy dài như cả một dãy núi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "những vết nứt chạy qua mặt đất vì sao mặt đất rung dọc theo vài vết nứt đá hai bên trượt qua nhau vết nứt như thế gọi là đứt gãy có đứt gãy rất nhỏ có đứt gãy dài như cả một dãy núi",
+            "những vết nứt chạy qua mặt đất vì sao mặt đất rung dọc theo vài vết nứt đá hai bên trượt qua nhau vết nứt như thế gọi là đứt gãy có đứt gãy rất nhỏ có đứt gãy dài như cả một dãy núi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.329Z"
         },
         "Những điều nào đúng về sóng địa chấn?": {
           "variant": 0,
@@ -59547,6 +60665,25 @@
           ],
           "chosen_at": "2026-11-09T09:10:02.315Z"
         },
+        "Nước biển ấm nuôi bão, nên bão lớn mạnh dần.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nước biển ấm nuôi bão nên bão lớn mạnh dần",
+            "nước biển ấm nuôi bão nên bão lớn mạnh dần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.017Z"
+        },
         "Nước bào mòn đá mềm nhanh hơn đá cứng.": {
           "variant": 1,
           "flags_before": [
@@ -59704,6 +60841,25 @@
             4
           ],
           "chosen_at": "2026-11-14T13:55:59.704Z"
+        },
+        "Nước chảy xuống thấp, nên chỗ trũng ngập trước.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nước chảy xuống thấp nên chỗ trũng ngập trước",
+            "nước chảy xuống thấp nên chỗ trũng ngập trước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.025Z"
         },
         "Nước chảy xuống và làm ngập chỗ trũng trước.": {
           "variant": 3,
@@ -61078,6 +62234,27 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:49.036Z"
+        },
+        "Nắng sưởi ấm mặt đất ẩm cả ngày, nên mây dựng cao.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nắng sụi ấm mặt đất ẩm cả ngày nên mây dựng cao",
+            "nắng sợi ấm mặt đất ẩm cả ngày nên mây dựng cao"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.017Z"
         },
         "Nắng sưởi ấm mặt đất, mặt đất làm không khí ấm lên.": {
           "variant": 0,
@@ -62775,6 +63952,25 @@
           ],
           "chosen_at": "2026-12-02T16:25:12.624Z"
         },
+        "Phần giữa của nhân và gần hết lớp manti ở thể rắn. Hai thứ còn lại ở thể lỏng.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "phần giữa của nhân và gần hết lớp manti ở thể rắn hai thứ còn lại ở thể lỏng",
+            "phần giữa của nhân và gần hết lớp manti ở thể rắn hai thứ còn lại ở thể lỏng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.279Z"
+        },
         "Phần lớn bông tuyết có sáu nhánh hoặc sáu cạnh.": {
           "variant": 1,
           "flags_before": [
@@ -63656,6 +64852,27 @@
             4
           ],
           "chosen_at": "2026-11-12T06:30:07.213Z"
+        },
+        "Ria cảm nhận làn gió, như lông trên tay mình.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "rìa cảm nhận làng gió như lông trên tay mình",
+            "ria cảm nhận làng gió như lông trên tay mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.285Z"
         },
         "Ria cảm nhận được làn gió rất nhẹ.": {
           "variant": 2,
@@ -68394,6 +69611,27 @@
           ],
           "chosen_at": "2026-11-19T03:35:52.093Z"
         },
+        "Sóng yếu dần như gợn sóng, nên rung mạnh nhất ở tâm chấn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "sống yếu dần như gợn sóng nên rung mạnh nhất ở tâm chấn",
+            "sóng yếu dần như gợn sóng nên rung mạnh nhất ở tâm chấn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.347Z"
+        },
         "Sóng đang vỡ": {
           "variant": 2,
           "flags_before": [
@@ -68414,6 +69652,27 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.362Z"
+        },
+        "Sóng đi qua đâu, mặt đất rung tới đó. Như gợn sóng, rung lắc yếu dần khi ra xa tâm chấn. Rồi đứt gãy lại bị kẹt. Các mảng vẫn cứ đẩy. Vì thế đá kẹt cong lại, trượt đi và làm mặt đất rung, hết lần này tới lần khác.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "sóng đi qua đâu mặt đất rung tới đó như gợn sóng rung lắc yếu dần khi ra xa tâm chấn rồi đứt gãy lại bị kẹt các mãn vẫn cứ đẩy vì thế đá kẹt công lại trượt đi và làm mặt đất rung hết lần này tới lần khác",
+            "sóng đi qua đâu mặt đất rung tới đó như gợn sóng rung lắc yếu dần khi ra xa tâm chấn rồi đứt gãy lại bị kẹt các mãn vẫn cứ đẩy vì thế đá kẹt công lại trượt đi và làm mặt đất rung hết lần này tới lần khác"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.340Z"
         },
         "Sóng đánh làm vỏ trôi đi, có khi vỡ.": {
           "variant": 1,
@@ -69195,6 +70454,25 @@
           ],
           "chosen_at": "2026-11-24T09:21:38.678Z"
         },
+        "Sườn núi dốc, nên mưa có thể làm đất sạt xuống.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sườn núi dốc nên mưa có thể làm đất sạc xuống",
+            "sườn núi dốc nên mưa có thể làm đất sạc xuống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.025Z"
+        },
         "Sưởi ấm": {
           "variant": 4,
           "flags_before": [
@@ -69599,6 +70877,25 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.945Z"
+        },
+        "Sức nóng dưới lòng đất làm đá chảy, nên đá trào ra.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sức nóng dưới lòng đất làm đá chảy nên đá chào ra",
+            "sức nóng dưới lòng đất làm đá chảy nên đá chào ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.016Z"
         },
         "Sức nóng từ nhân làm ấm phần đáy lớp manti. Đá ấm kém đặc hơn, tức là nhẹ hơn so với cỡ của nó, nên từ từ dâng lên. Gần phía trên, đá nguội đi, nặng hơn và lại chìm xuống. Vòng chuyển động chậm này gọi là đối lưu.": {
           "variant": 3,
@@ -70352,6 +71649,25 @@
             4
           ],
           "chosen_at": "2026-11-14T13:24:05.926Z"
+        },
+        "Tai ở gần não, còn bàn tay ở khoảng giữa.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tai ở gần não còn bàn tay ở khoảng giữa",
+            "tai ở gần não còn bàn tay ở khoảng giữa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.278Z"
         },
         "Tan là băng thành nước. Ở đây đã là nước rồi.": {
           "variant": 2,
@@ -73676,6 +74992,25 @@
           ],
           "chosen_at": "2026-12-02T22:10:02.076Z"
         },
+        "Tim Mai đập suốt đêm, nên bộ não vẫn làm việc.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tim mai đập suốt đêm nên bộ não vẫn làm việc",
+            "tim mai đập suốt đêm nên bộ não vẫn làm việc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.270Z"
+        },
         "Tim nằm bên trong cơ thể em.": {
           "variant": 0,
           "flags_before": [
@@ -73715,6 +75050,25 @@
             4
           ],
           "chosen_at": "2026-12-05T08:35:22.861Z"
+        },
+        "Tim nằm trong ngực, xa hộp sọ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tim nằm trong ngực xa hộp sọ",
+            "tim nằm trong ngực xa hộp sọ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.270Z"
         },
         "Tim, phổi, dạ dày và bộ não nằm bên trong.": {
           "variant": 1,
@@ -74929,6 +76283,27 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:49.063Z"
+        },
+        "Trong nồi đang đun, nước canh nóng nổi lên. Nước canh nguội chìm xuống. Sức nóng từ nhân cũng làm vậy với lớp manti. Đá ấm nhẹ đi và dâng lên. Đá nguội nặng lên và chìm xuống.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "trong nồi đang đun nước canh nóng nổi lên nước canh nguội chìm xuống sức nóng tự nhân cũng làm vậy với lớp manti đá ấm nhẹ đi và dân lên đá nguội nặng lên và chìm xuống",
+            "trong nồi đang đun nước canh nóng nổi lên nước canh nguội chìm xuống sức nóng tự nhân cũng làm vậy với lớp manti đá ấm nhẹ đi và dân lên đá nguội nặng lên và chìm xuống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.265Z"
         },
         "Trong phim hoạt hình, người cưỡi khủng long. Vậy người và khủng long từng sống cùng nhau.": {
           "variant": 0,
@@ -76304,6 +77679,27 @@
           ],
           "chosen_at": "2026-12-07T22:45:37.118Z"
         },
+        "Trước hết, sâu trong lòng Trái Đất, đá nóng có thể chảy thành mác-ma. Khi mác-ma nguội đi, nó thành đá mới. Ta gọi đó là đá mác-ma, như đá hoa cương. Các mảng chuyển động có thể đẩy đá ấy lên thành núi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "trước hết sâu trong lòng trái đất đá nóng có thể chảy thành magma khi magma ngụy đi nó thành đá mới ta gọi đó là đá magma như đá hoa cương các mảng chuyển động có thể đẩy đá ấy lên thành núi",
+            "trước hết sâu trong lòng trái đất đá nóng có thể chảy thành mát ma khi mát ma ngụy đi nó thành đá mới ta gọi đó là đá mát ma như đá hoa cương các mảng chuyển động có thể đẩy đá ấy lên thành núi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.370Z"
+        },
         "Trước khi lan xa, không khí sát bên phải rung đã.": {
           "variant": 1,
           "flags_before": [
@@ -76400,6 +77796,25 @@
             4
           ],
           "chosen_at": "2026-12-03T09:30:14.176Z"
+        },
+        "Trước một trận động đất, đá cong như cây thước và tích năng lượng suốt nhiều năm.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trước một trận động đất đá cong như cây thước và tích năng lượng suốt nhiều năm",
+            "trước một trận động đất đá cong như cây thước và tích năng lượng suốt nhiều năm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.354Z"
         },
         "Trượt dần về tây, rồi khuất": {
           "variant": 0,
@@ -79546,6 +80961,25 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.416Z"
         },
+        "Từ cần điền là manti. Nó lấp đầy khoảng giữa vỏ Trái Đất và nhân.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "từ cần điền là manti nó lấp đầy khoảng giữa vỏ trái đất và nhân",
+            "từ cần điền là manti nó lấp đầy khoảng giữa vỏ trái đất và nhân"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.277Z"
+        },
         "Từ cần điền là mẫu vật: một cá thể thật được giữ cẩn thận để nghiên cứu.": {
           "variant": 2,
           "flags_before": [
@@ -79862,6 +81296,25 @@
           ],
           "chosen_at": "2026-12-03T08:42:52.944Z"
         },
+        "Từ cần điền là siêu lục địa. Nó nghĩa là mọi vùng đất nối liền thành một mảnh khổng lồ.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "từ cần điền là siêu lục địa nó nghĩa là mọi vùng đất nối liền thành một mảnh khổng lồ",
+            "từ cần điền là siêu lục địa nó nghĩa là mọi vùng đất nối liền thành một mảnh khổng lồ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.299Z"
+        },
         "Từ cần điền là sự lắng đọng. Xói mòn mang mảnh vụn đi; lắng đọng thả chúng xuống.": {
           "variant": 3,
           "flags_before": [
@@ -79920,6 +81373,27 @@
             4
           ],
           "chosen_at": "2026-12-03T10:06:33.920Z"
+        },
+        "Từ cần điền là tinh thể. Các mẩu nhỏ bên trong nó lặp lại theo một khuôn gọn gàng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "từ cần biền là tinh thể các mẫu nhỏ bên trong nó lặp lại theo một khuôn gọn gàng",
+            "từ cần điền là tinh thể các mẫu nhỏ bên trong nó lặp lại theo một khuôn gọn gàng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.365Z"
         },
         "Từ cần điền là tinh vân. Sao mới hình thành trong những đám mây này.": {
           "variant": 1,
@@ -80232,6 +81706,25 @@
             4
           ],
           "chosen_at": "2026-12-03T09:30:14.155Z"
+        },
+        "Từ cần điền là đứt gãy. Đá ở hai bên nó trượt qua nhau.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "từ cần điền là đứt gãy đá ở hai bên nó trượt qua nhau",
+            "từ cần điền là đứt gãy đá ở hai bên nó trượt qua nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.345Z"
         },
         "Từ cần điền là ẩm. Da ếch phải luôn hơi ướt.": {
           "variant": 0,
@@ -83346,6 +84839,27 @@
           ],
           "chosen_at": "2026-11-14T13:04:33.596Z"
         },
+        "Vấp ngón chân là đau ngay, nên tin đi rất nhanh.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vấp ngón chân là đau ngay nên tinh đi rất nhanh",
+            "vấp ngón chân là đau ngay nên tình đi rất nhanh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.279Z"
+        },
         "Vầng trăng nhạt": {
           "variant": 2,
           "flags_before": [
@@ -83846,6 +85360,25 @@
             4
           ],
           "chosen_at": "2026-12-03T10:47:14.340Z"
+        },
+        "Vết nứt trên mặt đất, nơi đá hai bên trượt qua nhau, là một …": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vết nứt trên mặt đất nơi đá hai bên trượt qua nhau là một",
+            "vết nứt trên mặt đất nơi đá hai bên trượt qua nhau là một"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.346Z"
         },
         "Vết nứt trên vỏ Trái Đất, nơi hai khối đá dịch chuyển dọc theo nhau, là một …": {
           "variant": 4,
@@ -84945,6 +86478,44 @@
           ],
           "chosen_at": "2026-12-07T22:45:37.232Z"
         },
+        "Xưa kia, gần như mọi vùng đất nối liền thành một mảnh khổng lồ. Ta gọi nó là siêu lục địa. Nó tách ra vì lớp vỏ Trái Đất nứt thành những mảng khổng lồ. Các mảng nằm trên lớp manti và mang các châu lục đi cùng.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "xưa kia gần như mọi vùng đất nối liền thành một mảnh khổng lồ ta gọi nó là siêu lục địa nó tách ra vì lớp vỏ trái đất nứt thành những mảng khổng lồ các mảng nằm trên lớp manti và mang các châu lục đi cùng",
+            "xưa kia gần như mọi vùng đất nối liền thành một mảnh khổng lồ ta gọi nó là siêu lục địa nó tách ra vì lớp vỏ trái đất nứt thành những mảng khổng lồ các mảng nằm trên lớp manti và mang các châu lục đi cùng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.290Z"
+        },
+        "Xưa kia, mọi vùng đất nối liền thành một … khổng lồ.": {
+          "variant": 1,
+          "flags_before": [
+            "cut_end"
+          ],
+          "flags_after": [],
+          "heard": [
+            "xưa kia mọi vùng đất nối liền thành một khổng lồ",
+            "xưa kia mọi vùng đất nối liền thành một khổng lồ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.302Z"
+        },
         "Xương rồng không ra hoa mọi lúc, nhưng nó có ra hoa.": {
           "variant": 1,
           "flags_before": [
@@ -85157,6 +86728,27 @@
             4
           ],
           "chosen_at": "2026-11-11T09:52:29.467Z"
+        },
+        "ao, sông và giếng cạn nước": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ao sông và diến cản nước",
+            "ao sông và giếng cạn nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.022Z"
         },
         "ban ngày rất nóng, ban đêm lạnh buốt": {
           "variant": 1,
@@ -90426,6 +92018,25 @@
           ],
           "chosen_at": "2026-11-24T18:06:46.533Z"
         },
+        "em thổi vào tay, đó là một cơn gió nhỏ": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em thổi vào tay đó là một cơn gió nhỏ",
+            "em thổi vào tay đó là một cơn gió nhỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.009Z"
+        },
         "em thử tìm lớp vỏ chuồn chuồn rỗng trên cọng sậy": {
           "variant": 1,
           "flags_before": [
@@ -90725,6 +92336,27 @@
             4
           ],
           "chosen_at": "2026-11-11T09:52:29.422Z"
+        },
+        "gió đẩy lá cây, cánh diều và cả hàng cây": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "gió đẩy lá cây cánh dìu và cả hàng cây",
+            "gió đẩy lá cây cánh dìu và cả hàng cây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.009Z"
         },
         "giông": {
           "variant": 2,
@@ -92331,6 +93963,25 @@
           ],
           "chosen_at": "2026-12-04T07:50:44.965Z"
         },
+        "hộp sọ cứng che chở cho nó": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hộp sọ cứng che chở cho nó",
+            "hộp sọ cứng che chở cho nó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.267Z"
+        },
         "hộp sọ là xương cứng": {
           "variant": 0,
           "flags_before": [
@@ -93509,6 +95160,27 @@
           ],
           "chosen_at": "2026-11-22T10:40:36.322Z"
         },
+        "muỗi tìm tới làn da ấm bằng râu": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mũi tìm tới làng da ấm bằng râu",
+            "mũi tìm tới làn da ấm bằng râu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.283Z"
+        },
         "màu đỏ, tơi xốp": {
           "variant": 0,
           "flags_before": [
@@ -93835,6 +95507,25 @@
           ],
           "chosen_at": "2026-11-11T09:52:29.428Z"
         },
+        "mèo nhìn rõ lúc chiều muộn": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mèo nhìn rõ lúc chiều muộn",
+            "mèo nhìn rõ lúc chiều muộn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.283Z"
+        },
         "mèo nằm sưởi nắng": {
           "variant": 0,
           "flags_before": [
@@ -94153,6 +95844,25 @@
           ],
           "chosen_at": "2026-12-03T11:10:16.105Z"
         },
+        "mưa trên núi chảy xuống suối, rồi ra sông": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mưa trên núi chảy xuống suối rồi ra sông",
+            "mưa trên núi chảy xuống suối rồi ra sông"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.024Z"
+        },
         "mất dần, nhạt dần": {
           "variant": 1,
           "flags_before": [
@@ -94384,6 +96094,25 @@
             4
           ],
           "chosen_at": "2026-12-03T03:23:48.944Z"
+        },
+        "một bó lớn chạy dọc lưng em": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một bó lớn chạy dọc lưng em",
+            "một bó lớn chạy dọc lưng em"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.272Z"
         },
         "một chiếc càng rất to": {
           "variant": 0,
@@ -95468,6 +97197,25 @@
             4
           ],
           "chosen_at": "2026-11-22T11:44:53.385Z"
+        },
+        "như tâm đứng yên của một bánh xe đang quay": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "như tâm đứng yên của một bánh xe đang quay",
+            "như tâm đứng yên của một bánh xe đang quay"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.017Z"
         },
         "như ống hút gấp khúc, ống này có những vòng": {
           "variant": 1,
@@ -97426,6 +99174,27 @@
           ],
           "chosen_at": "2026-11-22T10:40:36.330Z"
         },
+        "ria mèo cảm nhận làn gió, như lông trên tay mình": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "rìa mèo cảm nhận làn gió như lông trên tay mình",
+            "rìa mèo cảm nhận làng gió như lông trên tay mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.284Z"
+        },
         "rong biển": {
           "variant": 0,
           "flags_before": [
@@ -99050,6 +100819,27 @@
             4
           ],
           "chosen_at": "2026-12-02T22:31:11.698Z"
+        },
+        "tai em gửi tin đi theo dây thần kinh": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "tai em gửi tình đi theo dây thần kinh",
+            "tai em gửi tin đi theo dây thần kinh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.280Z"
         },
         "tai em nghe thấy": {
           "variant": 1,
@@ -101837,6 +103627,27 @@
           ],
           "chosen_at": "2026-11-14T05:58:41.986Z"
         },
+        "vậy ai báo cho não biết về con muỗi?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vậy ai báo cho não biết về con mũi",
+            "vậy ai báo cho não biết về con mũi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.272Z"
+        },
         "vậy bao nhiêu bùn ấy đi đâu?": {
           "variant": 2,
           "flags_before": [
@@ -101856,6 +103667,25 @@
           ],
           "chosen_at": "2026-11-24T18:06:46.495Z"
         },
+        "vậy bão sinh ra ở đâu?": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vậy bão sinh ra ở đâu",
+            "vậy bão sinh ra ở đâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.017Z"
+        },
         "vậy là trong nước biển có muối giấu kín": {
           "variant": 1,
           "flags_before": [
@@ -101874,6 +103704,25 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.339Z"
+        },
+        "vậy tia lửa ấy sẽ đi tới đâu?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "vậy tia lửa ấy sẽ đi tới đâu",
+            "vậy tia lửa ấy sẽ đi tới đâu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.017Z"
         },
         "vịnh": {
           "variant": 1,
@@ -103864,6 +105713,25 @@
           ],
           "chosen_at": "2026-11-14T22:28:07.897Z"
         },
+        "Đá bị kẹt không thể cong mãi. Cuối cùng, ma sát không giữ nổi nữa. Đá trượt đi và bật lại chỉ trong vài giây. Như thả tay khỏi cây thước đang bị uốn. Cú trượt đột ngột này là một trận động đất. Hàng rào chạy ngang đứt gãy có thể bị tách đôi.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá bị kẹt không thể cong mãi cuối cùng ma sát không giữ nổi nữa đá trượt đi và bật lại chỉ trong vài giây như thả tay khỏi cây thước đang bị uống cú trượt đột ngột này là một trận động đất hàng rào chạy ngang đứt gãy có thể bị tách đôi",
+            "đá bị kẹt không thể cong mãi cuối cùng ma sát không giữ nổi nữa đá trượt đi và bật lại chỉ trong vài giây như thả tay khỏi cây thước đang bị uống cú trượt đột ngột này là một trận động đất hàng rào chạy ngang đứt gãy có thể bị tách đôi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.334Z"
+        },
         "Đá bọt có lỗ nhỏ li ti, từng là dung nham nóng.": {
           "variant": 0,
           "flags_before": [
@@ -104054,6 +105922,25 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.627Z"
+        },
+        "Đá có nhiều loại khác nhau. Có loại lốm đốm, có loại có sọc, có loại gợn sóng. Loại này có thể thành loại khác không? Có, nhưng phải qua hàng triệu năm, chậm tới mức không ai nhìn thấy. Hành trình chậm ấy là chu trình đá.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá có nhiều loại khác nhau có loại lốm đốm có loại có sọc có loại gợn sóng loại này có thể thành loại khác không có nhưng phải qua hàng triệu năm chậm tới mức không ai nhìn thấy hành trình chậm ấy là chu trình đá",
+            "đá có nhiều loại khác nhau có loại lốm đốm có loại có sọc có loại gợn sóng loại này có thể thành loại khác không có nhưng phải qua hàng triệu năm chậm tới mức không ai nhìn thấy hành trình chậm ấy là chu trình đá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.370Z"
         },
         "Đá có tuổi khác nhau cho thấy đáy biển vẫn luôn thay đổi.": {
           "variant": 0,
@@ -104478,6 +106365,27 @@
           ],
           "chosen_at": "2026-12-03T06:57:27.290Z"
         },
+        "Đá manti nóng tới mức có thể bò chậm, như một dòng sông băng. Sức nóng từ nhân làm ấm đá ở dưới đáy. Đá ấm dâng lên, nguội đi rồi lại chìm xuống.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đá manti nóng tới mức có thể bò chậm như một dòng sông băng sức nóng tự nhân làm ấm đá ở dưới đáy đá ấm dân lên ngụy đi rồi lại chìm xuống",
+            "đá manti nóng tới mức có thể bò chậm như một dòng sông băng sức nóng từ nhân làm ấm đá ở dưới đáy đá ấm dâng lên ngụy đi rồi lại chìm xuống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T06:03:32.804Z"
+        },
         "Đá manti nóng tới mức có thể chảy chậm, như băng của sông băng. Sức nóng từ nhân làm ấm đá ở dưới đáy. Đá ấm dâng lên, nguội đi rồi lại chìm xuống.": {
           "variant": 4,
           "flags_before": [
@@ -104498,6 +106406,46 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.303Z"
+        },
+        "Đá manti nóng tới mức có thể trườn chậm, như một dòng sông băng. Sức nóng từ nhân làm ấm đá ở dưới đáy. Đá ấm dâng lên, nguội đi rồi lại chìm xuống.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đá manti nóng tới mức có thể trường chậm như một dòng sông băng sức nóng từ nhân làm ấm đá ở dưới đáy đá ấm dâng lên ngùi đi rồi lại chìm xuống",
+            "đá manti nóng tới mức có thể trường chậm như một dòng sông băng sức nóng từ nhân làm ấm đá ở dưới đáy đá ấm dâng lên ngùi đi rồi lại chìm xuống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.280Z"
+        },
+        "Đá manti trườn chậm": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá manti trường chậm",
+            "đá manti trường chậm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.282Z"
         },
         "Đá manti ở thể rắn, nhưng nó có thể từ từ …, giống băng của sông băng.": {
           "variant": 3,
@@ -104538,6 +106486,27 @@
             4
           ],
           "chosen_at": "2026-12-05T05:37:50.475Z"
+        },
+        "Đá mác-ma hình thành khi mác-ma nguội, không phải khi mảnh vụn lắng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đá mát ma hình thành khi mát ma nguội không phải khi mảnh vụn lắng",
+            "đá magma hình thành khi magma nguội không phải khi mảnh vụn lắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.374Z"
         },
         "Đá mác-ma hình thành khi đá nóng chảy nguội đi, không phải từ các lớp.": {
           "variant": 1,
@@ -104674,6 +106643,25 @@
           ],
           "chosen_at": "2026-11-14T22:28:07.923Z"
         },
+        "Đá này nóng tới mức nó bò chầm chậm.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá này nóng tới mức nó bò trầm chậm",
+            "đá này nóng tới mức nó bò trầm chậm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T06:03:32.798Z"
+        },
         "Đá này nóng tới mức nó chảy chầm chậm.": {
           "variant": 2,
           "flags_before": [
@@ -104692,6 +106680,25 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.281Z"
+        },
+        "Đá này nóng tới mức nó trườn chầm chậm.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá này nóng tới mức nó trường trầm chậm",
+            "đá này nóng tới mức nó trường trầm chậm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.272Z"
         },
         "Đá này từng là dung nham. Bọt khí đã để lại gì?": {
           "variant": 1,
@@ -105077,6 +107084,25 @@
           ],
           "chosen_at": "2026-12-05T05:37:50.472Z"
         },
+        "Đá trầm tích được làm từ các mảnh vụn bị ép thành lớp.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá trầm tích được làm từ các mảnh vụn bị ép thành lớp",
+            "đá trầm tích được làm từ các mảnh vụn bị ép thành lớp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.377Z"
+        },
         "Đá vôi được nghiền, nung nóng để làm xi măng.": {
           "variant": 0,
           "flags_before": [
@@ -105171,6 +107197,25 @@
             4
           ],
           "chosen_at": "2026-11-12T06:30:07.127Z"
+        },
+        "Đá đầy những hạt lốm đốm. Đá hoa cương có hạt hồng, trắng, xám và đen. Phần lớn các loại đá là hỗn hợp của nhiều loại hạt khác nhau. Mỗi loại hạt là một chất rắn tự nhiên, chưa từng là vật sống. Ta gọi nó là khoáng vật.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đá đầy những hạt lốm đốm đá hoa cương có hạt hồng trắng sám và đen phần lớn các loại đá là hỗn hợp của nhiều loại hạt khác nhau mỗi loại hạt là một chất rắn tự nhiên chưa từng là vật sống ta gọi nó là khoáng vật",
+            "đá đầy những hạt lốm đốm đá hoa cương có hạt hồng trắng sám và đen phần lớn các loại đá là hỗn hợp của nhiều loại hạt khác nhau mỗi loại hạt là một chất rắn tự nhiên chưa từng là vật sống ta gọi nó là khoáng vật"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.358Z"
         },
         "Đá ấm trong lớp manti dâng lên vì nó kém đặc hơn.": {
           "variant": 3,
@@ -105308,6 +107353,29 @@
             4
           ],
           "chosen_at": "2026-12-03T08:42:52.929Z"
+        },
+        "Đánh dấu mọi núi lửa đang hoạt động lên quả địa cầu, em thấy một hình mẫu. Nhiều núi lửa xếp thành hình móng ngựa quanh Thái Bình Dương. Nó chạy từ Niu Di-lân tới A-lát-xca, rồi xuống tới Chi-lê. Đó là Vành đai lửa. Vì sao chúng xếp hàng thế?": {
+          "variant": 0,
+          "flags_before": [
+            "asr",
+            "long_pause"
+          ],
+          "flags_after": [
+            "asr",
+            "long_pause"
+          ],
+          "heard": [
+            "đánh dấu mọi núi lửa đang hoạt động lên quả địa cầu em thấy một hình mẫu nhiều núi lửa xếp thành hình móng ngựa quanh thái bình dương nó chạy từ new zealand tới alac este rồi xuống tới chi lê đó là vành đai lửa vì sao chúng xếp hàng thế",
+            "đánh dấu mọi núi lửa đang hoạt động lên quả địa cầu em thấy một hình mẫu nhiều núi lửa xếp thành hình móng ngựa quanh thái bình dương nó chạy từ new zealand tới alac este rồi xuống tới chi lê đó là vành đai lửa vì sao chúng xếp hàng thế"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.321Z"
         },
         "Đáp án là Mum-bai. Mưa ở đó dồn vào một mùa mưa.": {
           "variant": 0,
@@ -108353,6 +110421,25 @@
           ],
           "chosen_at": "2026-12-03T07:30:41.403Z"
         },
+        "Đáp án là đá manti. Các mảng nằm trên nó khi nó trườn đi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đáp án là đá manti các mảng nằm trên nó khi nó trường đi",
+            "đáp án là đá manti các mảng nằm trên nó khi nó trường đi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.280Z"
+        },
         "Đáp án là đá nóng chảy. Đá ấy đỏ rực và rất nóng.": {
           "variant": 0,
           "flags_before": [
@@ -109200,6 +111287,27 @@
             4
           ],
           "chosen_at": "2026-12-03T08:42:52.944Z"
+        },
+        "Đó là đá trầm tích, vì mảnh vụn lắng thành lớp. Đá mác-ma thì nguội từ mác-ma.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đó là đá trầm tích vì mảnh vụn lắng thành lớp đá mát ma thì nguội từ mát ma",
+            "đó là đá trầm tích vì mảnh vụn lắng thành lớp đá magma thì nguội từ magma"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.373Z"
         },
         "Đóng băng cần trời lạnh. Nước chậm không làm bùn đóng băng.": {
           "variant": 1,
@@ -114149,6 +116257,25 @@
           ],
           "chosen_at": "2026-12-03T07:30:41.401Z"
         },
+        "Đúng rồi. Các mảng nằm trên đá manti, nên chúng chuyển động khi nó trườn đi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi các mảng nằm trên đá manti nên chúng chuyển động khi nó trường đi",
+            "đúng rồi các mảng nằm trên đá manti nên chúng chuyển động khi nó trường đi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.280Z"
+        },
         "Đúng rồi. Các mảng trôi vài xăng-ti-mét mỗi năm.": {
           "variant": 0,
           "flags_before": [
@@ -114774,6 +116901,25 @@
           ],
           "chosen_at": "2026-12-07T13:03:05.051Z"
         },
+        "Đúng rồi. Lớp manti lấp đầy khoảng giữa vỏ và nhân, nên nó dày.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi lớp manti lấp đầy khoảng giữa vỏ và nhân nên nó dày",
+            "đúng rồi lớp manti lấp đầy khoảng giữa vỏ và nhân nên nó dày"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.274Z"
+        },
         "Đúng rồi. Lực kéo làm nước biển dãn ra, nên nước dâng thành một khối phồng ở mỗi phía.": {
           "variant": 1,
           "flags_before": [
@@ -115153,6 +117299,44 @@
           ],
           "chosen_at": "2026-12-05T07:14:34.498Z"
         },
+        "Đúng rồi. Như gợn sóng trên ao, sóng lan ra mọi phía và yếu dần.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi như gợn sóng trên ao sóng lan ra mọi phía và yếu dần",
+            "đúng rồi như gợn sóng trên ao sóng lan ra mọi phía và yếu dần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.347Z"
+        },
+        "Đúng rồi. Như gợn sóng, sóng yếu đi khi đi xa tâm chấn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi như gợn sóng sóng yếu đi khi đi xa tâm chấn",
+            "đúng rồi như gợn sóng sóng yếu đi khi đi xa tâm chấn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.347Z"
+        },
         "Đúng rồi. Nhấc chân là việc thằn lằn làm, nên đó là một tập tính.": {
           "variant": 2,
           "flags_before": [
@@ -115194,6 +117378,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.837Z"
+        },
+        "Đúng rồi. Núi B già hơn, nên mưa, băng và gió đã bào mòn nó lâu hơn.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi núi b già hơn nên mưa băng và gió đã bào mòn nó lâu hơn",
+            "đúng rồi núi bê già hơn nên mưa băng và gió đã bào mòn nó lâu hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.321Z"
         },
         "Đúng rồi. Núi B già hơn. Mưa, băng và gió đã bào mòn nó lâu hơn.": {
           "variant": 1,
@@ -115510,6 +117715,25 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.265Z"
+        },
+        "Đúng rồi. Sức nóng giữ cho lớp manti chuyển động, nên không còn nóng thì các mảng cũng dừng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi sức nóng giữ cho lớp manti chuyển động nên không còn nóng thì các mảng cũng dừng",
+            "đúng rồi sức nóng giữ cho lớp manti chuyển động nên không còn nóng thì các mảng cũng dừng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.280Z"
         },
         "Đúng rồi. Sức nóng làm nên đối lưu. Không còn nóng, lớp manti sẽ ngừng chảy.": {
           "variant": 1,
@@ -116018,6 +118242,44 @@
           ],
           "chosen_at": "2026-12-03T09:30:14.175Z"
         },
+        "Đúng rồi. Đá hình thành dưới biển, nên các mảng va nhau hẳn đã đẩy nó lên cao.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi đá hình thành dưới biển nên các mãn va nhau hẳn đã đẩy nó lên cao",
+            "đúng rồi đá hình thành dưới biển nên các mãn va nhau hẳn đã đẩy nó lên cao"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.319Z"
+        },
+        "Đúng rồi. Đá mới sinh ra ở sống núi và dịch ra xa, nên đại dương rộng thêm.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi đá mới sinh ra ở sống núi và dịch ra xa nên đại dương rộng thêm",
+            "đúng rồi đá mới sinh ra ở sống núi và dịch ra xa nên đại dương rộng thêm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.303Z"
+        },
         "Đúng rồi. Đá nóng dâng lên ở sống núi và nguội thành đáy biển mới.": {
           "variant": 0,
           "flags_before": [
@@ -116095,6 +118357,25 @@
             4
           ],
           "chosen_at": "2026-12-03T06:57:27.292Z"
+        },
+        "Đúng rồi. Đá ở hai bên đứt gãy trượt qua nhau.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi đá ở hai bên đứt gãy trượt qua nhau",
+            "đúng rồi đá ở hai bên đứt gãy trượt qua nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.342Z"
         },
         "Đúng rồi. Đáy biển mới sinh ra ở sống núi, rồi dịch ra xa khi đại dương rộng thêm.": {
           "variant": 1,
@@ -117081,6 +119362,25 @@
           ],
           "chosen_at": "2026-12-05T23:52:48.909Z"
         },
+        "Đất sũng nước nặng và trơn trên sườn dốc.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đất sủng nước nặng và chơn trên sườn dốc",
+            "đất sủng nước nặng và chơn trên sườn dốc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:35:20.026Z"
+        },
         "Đất sẫm màu, tơi xốp có chỗ cho không khí và nước.": {
           "variant": 2,
           "flags_before": [
@@ -117274,6 +119574,25 @@
             4
           ],
           "chosen_at": "2026-12-05T23:52:49.112Z"
+        },
+        "Đầu em chứa bộ não, được hộp sọ che chở.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đầu em chứa bộ não được hộp sọ che chở",
+            "đầu em chứa bộ não được hộp sọ che chở"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:14:43.268Z"
         },
         "Đầu gối chỉ gập được một chiều.": {
           "variant": 0,
@@ -118552,6 +120871,25 @@
             4
           ],
           "chosen_at": "2026-12-03T09:30:14.185Z"
+        },
+        "Đứt gãy đã dừng hẳn, không dịch chuyển nữa": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đức gãy đã dừng hẳn không dịch chuyển nữa",
+            "đức gãy đã dừng hẳn không dịch chuyển nữa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T05:02:37.350Z"
         },
         "đang bò trên lá": {
           "variant": 2,

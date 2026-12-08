@@ -1,6 +1,6 @@
 # SK-125 · Giải thích cho trẻ: nguyên tắc "học sinh lớp 5", rubric K1–K16, rà mẫu, bài mẫu trước/sau
 
-Trạng thái: **giai đoạn 1 done `4806a59`** (07/12, Duy "Đúng, sửa hàng loạt") · **giai đoạn 2 in_progress**: bước 0 xong (SK-126 `5320488`, SK-127 `fcefa58`, SK-128 + SK-129 `7dd9a71`), lô 1 xong (SK-130 `87c40a0`, SK-131 `100c039`); lô 2 xong 08/12 (SK-133 `e390a26`, SK-134 `29cedbd`; kèm SK-132 `e91cb76`, SK-135 `503c519`); **30/164 bài**; kế: lô 3 Scientist #3, lô D3 Discoverer #4 + #5 · Ngày: 2026-12-07 · Sửa: 2026-12-08 · Phụ trách: pm (triết lý, rubric, điều phối), content-editor (rà mẫu, bài mẫu) · Tester: pm nghiệm thu giai đoạn 1 (chỉ tài liệu, không có gì để chạy); tester từ giai đoạn 2
+Trạng thái: **giai đoạn 1 done `4806a59`** (07/12, Duy "Đúng, sửa hàng loạt") · **giai đoạn 2 in_progress**: bước 0 xong (SK-126 `5320488`, SK-127 `fcefa58`, SK-128 + SK-129 `7dd9a71`), lô 1 xong (SK-130 `87c40a0`, SK-131 `100c039`); lô 2 xong 08/12 (SK-133 `e390a26`, SK-134 `29cedbd`; kèm SK-132 `e91cb76`, SK-135 `503c519`); lô 3 xong 08/12 (SK-136 `703ba65`, SK-137 `802f204`); **46/164 bài**; kế: lô 4 Scientist #4 *Khí hậu trên Trái Đất*, lô D4 Discoverer #6 *Đá và đất* · Ngày: 2026-12-07 · Sửa: 2026-12-08 · Phụ trách: pm (triết lý, rubric, điều phối), content-editor (rà mẫu, bài mẫu) · Tester: pm nghiệm thu giai đoạn 1 (chỉ tài liệu, không có gì để chạy); tester từ giai đoạn 2
 Nguồn: Duy 07/12 (nguyên văn dưới); [docs/learning-philosophy.md](../learning-philosophy.md) mục 1.3, 3.2, 3.3, 4, 6; `content/TEMPLATE.md` mục A; `syllabus-progression.md` mục 7, 8; bài `content/scientist/cac-vi-sao-va-vu-tru/01-sao-sinh-ra-va-chet-di.md`.
 
 > Duy 07/12, sau khi đọc bài trên máy thật: "cần review lại tất những bài học, đặc biệt là bên discover vs scientist. t thấy những giải thích, cách dẫn dắt đang khó hiểu? phải đặt vô ngữ cảnh là cho trẻ em, phải update vô philosophy là ngữ cảnh là có giải thích những thứ phức tạp cho học sinh lớp 5. cách dẫn truyện, xây dựng quiz, nội dung được đưa ra phải phù hợp."
@@ -130,6 +130,28 @@ Ticket đã mở (07/12):
   - dòng `>` mở bằng `K<số>:` là lệnh miễn máy; ghi chú viết `> Soát K…`;
   - fit: đoạn EN 247 / VI 256 vẫn có thể tràn tuỳ chỗ xuống dòng; đoạn sát 250 nên đo trước;
   - bỏ từ vựng ở chủ đề trước thì kiểm `same_as` của chủ đề sau (`palaeontologist` ở *Đá và đất* còn trỏ ảnh *Khủng long*).
+
+### Kết quả lượt 08/12 (lô 3)
+| Ticket | Commit | Ghi chú |
+| --- | --- | --- |
+| [SK-136](SK-136-rewrite-scientist-3-moving-earth.md) Scientist #3 *Trái Đất chuyển động* (7 bài) | `703ba65` | rubric 2 vòng, chữ 3 vòng; nghiệm thu vòng 1; fit 35 đoạn |
+| [SK-137](SK-137-rewrite-discoverer-4-5-brain-weather.md) Discoverer #4 *Não bộ* (4 bài) + #5 *Thời tiết* (5 bài) | `802f204` | rubric 2 vòng; nghiệm thu vòng 1 |
+
+- **Bài đã sửa: 46 / 164** (Scientist 23/67, Discoverer 23/97). Explorer chưa soi.
+- **Rubric trước → sau** (tự chấm; tester chấm lại 2 bài Scientist, 4 bài Discoverer trước TTS, soát K5, K8, K10 mọi bài): Scientist #3 45/112 → 1/112 (K11 nhẹ 07 q5); *Não bộ* 28/64 → 0/64; *Thời tiết* 31/80 → 2/80 (K11 nhẹ q3 bài 03, 05; cần ảnh mới, nợ).
+- **K14 máy:** Scientist #3 5·2·4·4·5·5·5 → 3·4·4·4·4·4·4 (vượt trần 4 → 0); *Não bộ* 2·5·1·5 → 2·5·1·4 (thật 2·3·1·3 sau khi pm nhận `mosquito`, `scratches`, `owl`); *Thời tiết* 3·3·2·4·5 → 3·3·2·4·4 (thật 3·3·2·2·3 sau khi nhận `crop`, `store`, `steep`). Ngoài lô chỉ `lich-su-trai-dat-va-su-song/04` 3 → 4 (do `plate` giờ dạy ở Scientist #3 bài 1; nhận). Bài vượt trần cả nhóm (máy): Scientist 19 → 15, Discoverer 25 → 25.
+- **Cảnh báo máy (HEAD → sau):** Scientist #3 `rubric_*` 48 → 0, `read_paragraph_chars` 3 → 0, tổng 73 → 24; *Não bộ* `rubric_*` 7 → 2 (`term_ceiling`, đã nhận), `key_point_picture` 2 → 0, tổng 24 → 16; *Thời tiết* `rubric_*` 11 → 2 (đã nhận), `rubric_lead_sentence` 4 → 0 (3 chỗ miễn `> K1:`), tổng 28 → 17. Toàn kho 1305 → 1237, miễn 11 → 14. `age_words_en` lên 3, `hint_names_position` lên 2 ở bản nháp, về 0 trước TTS.
+- **TTS:** EN 354, VI 360 clip mới (Scientist #3 181 / 194, *Não bộ* 81 / 76, *Thời tiết* 92 / 90); cờ ASR trong clip mới khoảng 45 (≤ 29 / 10 / 6), `cho-duy.md` mục 8. VI Scientist 86 phút + 8 phút bù.
+- **Ảnh:** 1 ảnh thật mới (`q2_metamorphic`, gneiss, Commons, CC BY 2.0), 5 hình giấy cắt mới (`q3_hill`, `vocab.magma`, `vocab.core`, `vocab.fossil`, `vocab.plate`); *Não bộ* `q2_veins` chuyển chỗ; gỡ khoá mồ côi Scientist 25 + `q2_erosion`, Discoverer 4; `reward.big_cloud` tách mục riêng. Lệch khung 0.
+- **Gói:** phẳng `38b2872f7752` → `f4a748d74ea9`, tách `005edad8ddf5` → `a3ae0e1fc31b`; bốn chủ đề đóng sẵn không đổi `version`. check-pack (phẳng, remote), check-bundle, dry-run exit 0. iPhone 16: 15 UI test + 10 suite pass, fit Scientist #3 35/35 đoạn (gap nhỏ nhất 30,3 pt).
+- **Bài học cho lô sau:**
+  - `tts` VI phải chạy trên **đầu ra của `tts` EN**, không chạy từ JSON `import` (lô này mất `audio.en` ở hai chủ đề Discoverer, build báo 1542 lỗi, chạy lại mới qua);
+  - content-editor đếm từ trước khi giao đã có tác dụng: `age_words_en` bản nháp 44 (lô 2) → 3 (lô 3);
+  - K14 máy đếm cả tên sinh vật và từ đời thường; pm quyết từng từ (nhận ở mức bài hay thêm vào `non-concept-words-en.txt`) trước khi content-editor sửa, đỡ một vòng;
+  - thuật ngữ dùng ở nhiều bài (`plate`) thì dạy ở bài đầu tiên dùng nó, đừng để bài sau in đậm khi chưa có vocab (`md_ref_unknown`);
+  - chữ VI ASR nghe sai ở mọi seed ("trườn" → "trường") thì đổi từ đồng nghĩa sớm, đừng để người nghe tay;
+  - build gói xong swap còn khoảng 0,3 GB: chờ hoặc đóng app khác trước khi ios-dev biên dịch.
+- **Nợ mới:** K11 nhẹ Sci 07 q5, thoi 03 q3, thoi 05 q3; `alt_words_en` 4 chỗ *Não bộ*; thoi 01 ý chính 1 hai câu (K9 nhẹ); *Thời tiết* 05 bỏ ví dụ nối *Đá và đất* bài 6 (nối lại ở lô D4); `plate` có trong `common-words-en.txt` nên máy không đếm (dev xem lại); `image_small` 6, `image_reused` 22 (*Não bộ* 16); `OnboardingUITests.testEveryGroupAndAnUnwrittenTopic` nghi đỏ từ trước vì cả 33 chủ đề đã soạn (cần ticket riêng).
 
 Lô Discoverer chia lại (pm 07/12): lô đầu của bảng dưới (#1 + #2 + #3) tách thành lô D1 = #1 (SK-131), lô D2 = #2 + #3. Lý do: lượt đầu kiểm cả quy trình (bước 0, pipeline, test) nên giữ lô nhỏ; chủ đề #1 nằm trong bundle đóng sẵn (SK-123) nên sửa sớm.
 

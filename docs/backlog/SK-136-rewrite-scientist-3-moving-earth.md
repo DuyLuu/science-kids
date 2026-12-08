@@ -1,6 +1,6 @@
 # SK-136 · Lô 3 Scientist: viết lại #3 *Trái Đất chuyển động* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: in_progress · Ngày: 2026-12-08 · Phụ trách: content-editor (E: bài 1–4 + `_topic.md`; F: bài 5–7) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done `703ba65` (tester 08/12, nghiệm thu vòng 1; rubric 2 vòng, chữ 3 vòng) · Ngày: 2026-12-08 · Phụ trách: content-editor (E: bài 1–4 + `_topic.md`; F: bài 5–7) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, phân loại 4 bậc, luật ghép câu đầu đoạn cuối 6.2); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8 (SK-127); `docs/audit/sk-125-ra-mau-scientist.md` (bài 07 *Chu trình đá* là B2 của đợt rà mẫu, xếp "dựng lại"); `docs/audit/sk-125-mau-truoc-sau.md` bài 1 (giọng mẫu Scientist, Duy gật 07/12); SK-130, SK-133 (lô 1, 2 Scientist: cách làm, bài học); `content/scientist/trai-dat-chuyen-dong/_topic.md`; SK-128 (`content-cli terms`, cảnh báo `rubric_*`), SK-129 (trần ký tự), SK-135 (miễn bằng dòng `>`, cảnh báo K8).
 
 ## Mục tiêu
@@ -39,14 +39,14 @@ Bé Scientist (lớp 4–5) tự đọc 7 bài *Trái Đất chuyển động* l
 - Giữ G1–G5 (bài tự nhiên, không bài an toàn: động đất, núi lửa nói như hiện tượng, không hướng dẫn trú ẩn; ví dụ chung thế giới, Việt Nam chỉ đứng cạnh theo G5), thứ tự Oak, luật `_topic.md`, song ngữ cùng ý, luật hình, SK-044, SK-047 (gợi ý không lộ đáp án).
 
 ## Tiêu chí nghiệm thu
-- [ ] 7/7 bài có dòng tự chấm K1–K16 dưới `## Ý chính` và dòng `> Câu hỏi trục:`; **tester chấm lại 2 bài trước TTS** (một bài của E, một bài của F; gồm bài 07) đủ K1–K16 và soát K5, K8, K10 mọi bài; không trượt tiêu chí nặng (K1, K3, K4, K5, K8, K10, K14).
-- [ ] `content-cli terms content/scientist/trai-dat-chuyen-dong`: không bài nào K14 máy > 4 (bài 01 kiểm riêng: crust, mantle, core, layer); bảng trước (HEAD) → sau ở Thảo luận. `terms` cả nhóm Scientist: không bài ngoài lô tăng K14.
-- [ ] `validate` toàn kho 0 lỗi; `validate --key-points` 0 `key_point_picture` ở chủ đề; cảnh báo `rubric_*` (gồm mã K8 `rubric_key_point_name`) trước → sau ở Thảo luận; `rubric_axis_question` = 0; `age_words_en`, `hint_too_long` mới = 0 **trước TTS**; mọi lệnh miễn `> K<số>:` có lý do, pm nhận.
-- [ ] Không `id:` cũ bị đổi/xoá ngoài khối bỏ có lý do (tester `git diff -U0 | grep '^[-+]id:'`); câu đổi đáp án/lựa chọn tăng `version`, câu chỉ đổi chữ giữ `version`.
-- [ ] Ảnh mới (nếu có) đúng giấy phép, có credit, không AI; `images check` không lệch khung mới; mỗi ảnh hiện một lần trong lượt; không khoá mồ côi, không con trỏ chết.
-- [ ] `tts` EN + VI, `build` (phẳng + `--split`), `publish --dry-run`, `check-pack` (phẳng + remote), **`check-bundle` exit 0**; số clip mới EN/VI ở Thảo luận; clip VI mới có cờ ASR vào `docs/cho-duy.md` mục 8.
-- [ ] Test iOS phụ thuộc chữ bài xanh: `KeyPointPicturesTests` (dòng `trai-dat-chuyen-dong/*` trong `QuizWaveOneTests.swift`, ~789–795), `SK104ScientistTopic3UITests`, `ContentPackTests` (~109), `BundledContentTests`, test khác grep được (theo slug và khoá chủ đề `new-moving-earth`); iPhone 16 (tắt tiếng SK-113) chơi trọn **một bài** của lô; **đo fit mọi đoạn bật VI** của 7 bài (`gap` ≥ 0, không đoạn nào phải cuộn).
-- [ ] `[CẦN KIỂM]` mới liệt kê ở Thảo luận, pm cộng vào `docs/cho-duy.md` mục 9.
+- [x] 7/7 bài có dòng tự chấm K1–K16 dưới `## Ý chính` và dòng `> Câu hỏi trục:`; **tester chấm lại 2 bài trước TTS** (một bài của E, một bài của F; gồm bài 07) đủ K1–K16 và soát K5, K8, K10 mọi bài; không trượt tiêu chí nặng (K1, K3, K4, K5, K8, K10, K14).
+- [x] `content-cli terms content/scientist/trai-dat-chuyen-dong`: không bài nào K14 máy > 4 (bài 01 kiểm riêng: crust, mantle, core, layer); bảng trước (HEAD) → sau ở Thảo luận. `terms` cả nhóm Scientist: không bài ngoài lô tăng K14.
+- [x] `validate` toàn kho 0 lỗi; `validate --key-points` 0 `key_point_picture` ở chủ đề; cảnh báo `rubric_*` (gồm mã K8 `rubric_key_point_name`) trước → sau ở Thảo luận; `rubric_axis_question` = 0; `age_words_en`, `hint_too_long` mới = 0 **trước TTS**; mọi lệnh miễn `> K<số>:` có lý do, pm nhận.
+- [x] Không `id:` cũ bị đổi/xoá ngoài khối bỏ có lý do (tester `git diff -U0 | grep '^[-+]id:'`); câu đổi đáp án/lựa chọn tăng `version`, câu chỉ đổi chữ giữ `version`.
+- [x] Ảnh mới (nếu có) đúng giấy phép, có credit, không AI; `images check` không lệch khung mới; mỗi ảnh hiện một lần trong lượt; không khoá mồ côi, không con trỏ chết.
+- [x] `tts` EN + VI, `build` (phẳng + `--split`), `publish --dry-run`, `check-pack` (phẳng + remote), **`check-bundle` exit 0**; số clip mới EN/VI ở Thảo luận; clip VI mới có cờ ASR vào `docs/cho-duy.md` mục 8.
+- [x] Test iOS phụ thuộc chữ bài xanh: `KeyPointPicturesTests` (dòng `trai-dat-chuyen-dong/*` trong `QuizWaveOneTests.swift`, ~789–795), `SK104ScientistTopic3UITests`, `ContentPackTests` (~109), `BundledContentTests`, test khác grep được (theo slug và khoá chủ đề `new-moving-earth`); iPhone 16 (tắt tiếng SK-113) chơi trọn **một bài** của lô; **đo fit mọi đoạn bật VI** của 7 bài (`gap` ≥ 0, không đoạn nào phải cuộn).
+- [x] `[CẦN KIỂM]` mới liệt kê ở Thảo luận, pm cộng vào `docs/cho-duy.md` mục 9.
 
 ## Phụ thuộc
 - SK-137 (lô D3) chạy song song; TTS tuần tự (không chạy hai `tts` cùng lúc); **một** lần `build --split` + `check-pack` + `check-bundle` chung.
@@ -584,3 +584,6 @@ xcodebuild test-without-building -project ScienceKids.xcodeproj -scheme ScienceK
 **B (một lượt).** `** TEST EXECUTE SUCCEEDED **`: 15 test XCTest (UI) pass, 0 fail, 1 728 s; Swift Testing 10 suite pass (ContentPackTests, LessonCoversTests, ArrangeFitTests, ArrangePackTests, PackVoiceTests, PlayPackTests, RecapTests, KeyPointPicturesTests, WordFitLayoutTests, BundledContentTests), 0 `✘`. SK104 cả 5 test pass (bản đồ, bài 1, 5, 7, fit 35 đoạn); SK116 sweep scientist 7 bảng 67 tên 0 vấn đề, discoverer 2 bảng 15 tên 0 vấn đề (env tới runner). Fit: 35 đoạn, **0 "DOES NOT FIT"**. Năm đoạn chặt nhất (gap pt): bài 4 đoạn 2 30,3 · bài 2 đoạn 2 40,7 · bài 2 đoạn 5 40,7 · bài 3 đoạn 3 40,7 · bài 7 đoạn 4 40,7. Log: `apps/ios/build/sk136-137-run.log`, `apps/ios/build/sk136-137.xcresult`.
 
 **Kết luận: ĐẠT.** Ghi nhận: K11 nhẹ bài 07 q5 là nợ cho lượt soi lại (pm đã ghi).
+
+### pm nghiệm thu (08/12)
+Đối chiếu 8 tiêu chí với các mục trên: đủ, tick hết. Done `703ba65`. Số liệu chốt: trượt K tự chấm 45/112 → 1/112 (K11 nhẹ 07 q5); K14 máy 5·2·4·4·5·5·5 → 3·4·4·4·4·4·4; `rubric_*` 48 → 0; clip mới EN 181 / VI 194, cờ ASR trong clip mới ≤ 29 (→ `cho-duy.md` mục 8); `[CẦN KIỂM]` → mục 9. Nợ chuyển SK-125: K11 07 q5; `lich-su-trai-dat-va-su-song/04` K14 3 → 4 (do `plate` dạy ở bài này, nhận); `plate` nằm trong `common-words-en.txt` nên máy không đếm (dev xem lại danh sách ở lượt sau).

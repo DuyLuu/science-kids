@@ -1,6 +1,6 @@
 # SK-137 · Lô D3 Discoverer: viết lại #4 *Não bộ và giác quan* và #5 *Thời tiết và thiên tai* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: in_progress · Ngày: 2026-12-08 · Phụ trách: content-editor (G: *Não bộ* 4 bài + `_topic.md`; H: *Thời tiết* 5 bài + `_topic.md`) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done `802f204` (tester 08/12, nghiệm thu vòng 1; rubric 2 vòng) · Ngày: 2026-12-08 · Phụ trách: content-editor (G: *Não bộ* 4 bài + `_topic.md`; H: *Thời tiết* 5 bài + `_topic.md`) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, phân loại 4 bậc); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8; `docs/audit/sk-125-ra-mau-discoverer.md` (B2 *Dây thần kinh truyền tin* = *Não bộ* 02; B3 *Mùa mưa bão* = *Thời tiết* 03, xếp "dựng lại"); `docs/audit/sk-125-mau-truoc-sau.md` bài 2 (bản mẫu bài trăng Discoverer, Duy gật 07/12); SK-131, SK-134 (lô D1, D2: cách làm và bài học); `content/discoverer/nao-bo-va-giac-quan/_topic.md`, `content/discoverer/thoi-tiet-va-thien-tai/_topic.md`; SK-128, SK-135.
 
 ## Mục tiêu
@@ -36,14 +36,14 @@ Bé Discoverer (lớp 2–4) đọc 9 bài hai chủ đề pilot #4, #5 là hi�
 - Giữ G1–G5 (*Não bộ*: bài tự nhiên về cơ thể, không bài sức khoẻ/an toàn: bài 04 cũ mũ bảo hiểm đã lưu kho; *Thời tiết*: thiên tai nói như hiện tượng tự nhiên, nhẹ nhàng, câu an toàn chỉ ở ô "Cùng người lớn"), thứ tự Oak, luật `_topic.md`, song ngữ, luật hình, SK-044, SK-047.
 
 ## Tiêu chí nghiệm thu
-- [ ] 9/9 bài có dòng tự chấm và `> Câu hỏi trục:`; **tester chấm lại 2 bài mỗi chủ đề trước TTS** (4 bài, gồm *Não bộ* 02 và *Thời tiết* 03) đủ K1–K16 và soát K5, K8, K10 mọi bài; không trượt tiêu chí nặng.
-- [ ] `content-cli terms` hai chủ đề: không bài nào K14 máy > 3, hoặc phần vượt chỉ là từ đời thường / tên sinh vật có lý do ở dòng tự chấm (pm nhận, tester xác nhận); bảng trước → sau ở Thảo luận; `terms` cả nhóm Discoverer: không bài ngoài lô tăng K14.
-- [ ] `validate` toàn kho 0 lỗi; `validate --key-points` 0 `key_point_picture` ở hai chủ đề; cảnh báo `rubric_*` (gồm mã K8) trước → sau ở Thảo luận; `rubric_axis_question` = 0; `age_words_en`, `hint_too_long` mới = 0 **trước TTS**.
-- [ ] Không `id:` cũ bị đổi/xoá ngoài khối bỏ có lý do; `version` đúng quy ước.
-- [ ] Ảnh mới (nếu có) đúng giấy phép, credit, không AI; không khoá mồ côi, không con trỏ chết (grep `same_as` chéo chủ đề trước khi gỡ).
-- [ ] `tts` EN + VI, `build` (phẳng + `--split`), `check-pack`, **`check-bundle` exit 0**; số clip mới ở Thảo luận; cờ ASR VI vào `docs/cho-duy.md` mục 8.
-- [ ] Test iOS xanh: `QuizWaveOneTests` (`KeyPointPicturesTests` dòng hai chủ đề), `SK047FlowUITests` (phần hai chủ đề), `SK071PackPlayThroughUITests` (`nao-bo-va-giac-quan/01`), `SK079DiscovererSortUITests`/`DiscovererSortTests` nếu đọc gói, `SK117DiscovererPlayUITests` (phần hai chủ đề nếu có), `BundledContentTests`; iPhone 16 (tắt tiếng) chơi trọn **một bài mỗi chủ đề**.
-- [ ] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9.
+- [x] 9/9 bài có dòng tự chấm và `> Câu hỏi trục:`; **tester chấm lại 2 bài mỗi chủ đề trước TTS** (4 bài, gồm *Não bộ* 02 và *Thời tiết* 03) đủ K1–K16 và soát K5, K8, K10 mọi bài; không trượt tiêu chí nặng.
+- [x] `content-cli terms` hai chủ đề: không bài nào K14 máy > 3, hoặc phần vượt chỉ là từ đời thường / tên sinh vật có lý do ở dòng tự chấm (pm nhận, tester xác nhận); bảng trước → sau ở Thảo luận; `terms` cả nhóm Discoverer: không bài ngoài lô tăng K14.
+- [x] `validate` toàn kho 0 lỗi; `validate --key-points` 0 `key_point_picture` ở hai chủ đề; cảnh báo `rubric_*` (gồm mã K8) trước → sau ở Thảo luận; `rubric_axis_question` = 0; `age_words_en`, `hint_too_long` mới = 0 **trước TTS**.
+- [x] Không `id:` cũ bị đổi/xoá ngoài khối bỏ có lý do; `version` đúng quy ước.
+- [x] Ảnh mới (nếu có) đúng giấy phép, credit, không AI; không khoá mồ côi, không con trỏ chết (grep `same_as` chéo chủ đề trước khi gỡ).
+- [x] `tts` EN + VI, `build` (phẳng + `--split`), `check-pack`, **`check-bundle` exit 0**; số clip mới ở Thảo luận; cờ ASR VI vào `docs/cho-duy.md` mục 8.
+- [x] Test iOS xanh: `QuizWaveOneTests` (`KeyPointPicturesTests` dòng hai chủ đề), `SK047FlowUITests` (phần hai chủ đề), `SK071PackPlayThroughUITests` (`nao-bo-va-giac-quan/01`), `SK079DiscovererSortUITests`/`DiscovererSortTests` nếu đọc gói, `SK117DiscovererPlayUITests` (phần hai chủ đề nếu có), `BundledContentTests`; iPhone 16 (tắt tiếng) chơi trọn **một bài mỗi chủ đề**.
+- [x] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9.
 
 ## Phụ thuộc
 - SK-136 song song. Không chạy `build`/`tts` cùng lúc với lúc ios-dev build/test; TTS tuần tự, một lần build chung.
@@ -496,3 +496,6 @@ Swap đầu lượt free 330 M (< 0,5 GB): không biên dịch, không simulator
 **B.** `SK117` ba test pass (`testBrainLesson2RowToReward` 78 s, `testWeatherLesson3BasketsToReward` 119 s, `testEveryBatch5LessonOpensItsPlay` 38 s); `SK047Flow.testOneLessonOfEveryOtherDiscovererTopic` pass; `SK071PackPlayThrough` 3 test Discoverer pass; `SK116 testEveryDiscovererBoard` pass (2 bảng, 0 vấn đề); Swift Testing 10 suite pass; tổng 15 XCTest pass, 0 fail.
 
 **Kết luận: ĐẠT.** Nợ không chặn: `alt_words_en` 4 chỗ (nợ HEAD).
+
+### pm nghiệm thu (08/12)
+Đối chiếu 8 tiêu chí với các mục trên: đủ, tick hết. Done `802f204`. Số liệu chốt: trượt K tự chấm *Não bộ* 28/64 → 0/64, *Thời tiết* 31/80 → 2/80 (K11 nhẹ q3 bài 03, 05); K14 máy *Não bộ* 2·5·1·5 → 2·5·1·4 (thật 2·3·1·3), *Thời tiết* 3·3·2·4·5 → 3·3·2·4·4 (thật 3·3·2·2·3); clip mới EN 81 + 92 / VI 76 + 90, cờ ASR 10 + 6 (→ `cho-duy.md` mục 8); `[CẦN KIỂM]` → mục 9. Nợ chuyển SK-125: K11 nhẹ thoi 03 q3, 05 q3 (cần ảnh mới); `alt_words_en` 4 chỗ *Não bộ*; thoi 01 ý chính 1 hai câu (K9 nhẹ); *Đá và đất* bài 6 mất ví dụ nối "mưa bào mòn đất" (nối lại ở lô D4); `image_small` 6 / `image_reused` 16 ở *Não bộ* (designer dọn khi rảnh).
