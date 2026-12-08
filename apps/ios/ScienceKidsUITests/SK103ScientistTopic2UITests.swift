@@ -78,27 +78,9 @@ final class SK103ScientistTopic2UITests: XCTestCase {
     }
 
     func testEveryParagraphWithVIFits() throws {
-        continueAfterFailure = true
-        let environment = ProcessInfo.processInfo.environment
-        let topic = environment["SK_FIT_TOPIC"].flatMap { $0.isEmpty ? nil : $0 } ?? Self.topicKey
-        let only = Set((environment["SK_FIT_LESSONS"] ?? "").split(separator: ",").compactMap { Int($0.trimmingCharacters(in: .whitespaces)) })
-        let lessons = pack.lessons(ofTopic: topic).filter { only.isEmpty || only.contains($0.number) }
-        XCTAssertFalse(lessons.isEmpty, "no lesson of \(topic) \(only.sorted()) in content/.build/pack")
-        var measured: [PackPlay.ReadFit] = []
-        for (number, lesson) in lessons where lesson.paragraphCount > 0 {
-            measured += PackPlay.readFit(lesson, name: "\(topic) lesson \(number)", test: self, shotPrefix: "sk130-fit-l\(number)")
-        }
-        XCTAssertFalse(measured.isEmpty, "no paragraph measured")
-        let summary = "SK102 fit summary, \(measured.count) paragraphs, tightest first:\n"
-            + measured.sorted { $0.gap < $1.gap }.map(\.line).joined(separator: "\n")
-        print(summary)
-        let attachment = XCTAttachment(string: summary)
-        attachment.name = "sk130-fit-summary"
-        attachment.lifetime = .keepAlways
-        add(attachment)
-        for fit in measured where !fit.fits {
-            XCTFail("needs a scroll at the default text size: \(fit.line)")
-        }
+        // SK-133: the body moved to `PackPlay.expectEveryParagraphFits` (same lines, same
+        // attachments `sk130-fit-l<n>-p<p>-fit` and `sk130-fit-summary`), shared with SK-102.
+        PackPlay.expectEveryParagraphFits(pack, defaultTopic: Self.topicKey, test: self, shotPrefix: "sk130-fit")
     }
 
     private func lesson(_ number: Int) throws -> Pack.Lesson {

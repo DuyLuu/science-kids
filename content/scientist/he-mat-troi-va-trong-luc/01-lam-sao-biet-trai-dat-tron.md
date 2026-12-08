@@ -16,6 +16,7 @@ en: How did people know Earth is round?
 vi: Làm sao người xưa biết Trái Đất tròn?
 > Khớp từng chữ bảng "Danh sách bài" của `_topic.md` và `syllabus.json`.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-102, ngày 02/12/2026. Mọi dòng `id:` để trống; dev chạy `ids`.
+> SK-133 (08/12): viết lại theo K1–K16, nháp AI, chưa người duyệt.
 
 ## Mục tiêu
 en: I can explain three pieces of evidence that Earth is round.
@@ -27,12 +28,15 @@ vi: Em giải thích được ba bằng chứng cho thấy Trái Đất tròn.
 ## Ý chính
 1.en: A ship sailing away disappears bottom first, behind the curve of Earth.
 1.vi: Con tàu đi xa khuất phần dưới trước, sau mặt cong của Trái Đất.
-2.en: In a lunar eclipse, Earth's shadow on the Moon always has a curved edge.
-2.vi: Khi nguyệt thực, bóng Trái Đất trên Mặt Trăng luôn có mép cong.
-3.en: Today, many clues agree, and the evidence shows Earth is a sphere.
-3.vi: Ngày nay, nhiều dấu hiệu cùng khớp nhau, và bằng chứng cho thấy Trái Đất là quả cầu.
-> Từ cụ thể tới trừu tượng: một cảnh nhìn được (con tàu) → một cái bóng (nguyệt thực) → kết luận chung (nhiều bằng chứng cùng khớp). Mỗi câu EN tối đa mười bốn từ.
-> Ghép ý chính với đoạn đọc (tính tay, chờ `validate --key-points`): ý một ↔ đoạn hai (ship, sail, curve, earth, bottom); ý hai ↔ đoạn ba (lunar, eclipse, shadow, moon, always, curved, edge); ý ba ↔ đoạn năm (câu đầu "Today, the evidence is even stronger.": today, evidence). Ý ba thêm "Today" 02/12 lượt 6 (cảnh báo `key_point_picture`: Tổng kết ghép theo câu đầu mỗi đoạn, câu cũ chỉ chung một từ).
+2.en: Earth's shadow on the Moon always has a curved edge.
+2.vi: Bóng của Trái Đất trên Mặt Trăng luôn có mép cong.
+3.en: All the clues agree that Earth is a big ball.
+3.vi: Mọi dấu hiệu đều cùng chỉ ra Trái Đất là một quả bóng lớn.
+> Từ cụ thể tới trừu tượng: một cảnh nhìn được (con tàu) → một cái bóng (nguyệt thực) → kết luận chung (nhiều dấu hiệu cùng khớp). Câu EN mười hai · mười · mười từ (K9 ≤ 12).
+> K1–K16 (SK-133, 08/12): bậc viết lại chữ (trước trượt K1 K3 K4 K5 K6 K8 K9 K10 K12 K13 K14 K15 K16, nặng: K1 K3 K4 K5 K8 K10 K14); trước trượt 14/16 → sau 1/16 (K11 nhẹ: `q4_none` "No stars at all" là lựa chọn hơi lấp chỗ, giữ vì thay phải vẽ hình mới, xem Thảo luận); K14 = 4 (evidence, curve, horizon, lunar eclipse; `horizon` là từ thêm, gặp ở `fact` đoạn hai và lựa chọn q1). Bỏ khỏi bài: `sphere` (thay bằng "ball", "quả bóng"). Đếm tay theo luật 1.1; `shadow`, `torch`, `mast`, `coin` là từ thường, không tính. Ba tiêu chí tester soi kỹ: K8 (ý chính không thuật ngữ trừ "curve" đứng sau phần tả; che "curve" còn nghĩa), K10 (mỗi câu có dòng `> K10: dựa trên đoạn n`), K13 (mọi `explanation_*` và `feedback` có "so"/"because" hoặc so sánh của bài, không chép câu đoạn đọc).
+> Soát K4: ba ý trừu tượng đều có so sánh: mặt biển cong ↔ người bạn đi qua đỉnh đồi tròn (đoạn hai); bóng cong ↔ đồng xu dẹt xoay cạnh dưới đèn pin (đoạn ba); "Trái Đất rất lớn nên chỗ nào cũng trông phẳng" ↔ con kiến trên quả bóng lớn (đoạn năm). K8: ý một có "curve" đứng sau phần tả; ý hai, ba không thuật ngữ; che "curve" thì ý một vẫn còn nghĩa.
+> Vòng 2 (08/12): soát K5 (đoạn một "So how do we know Earth is round?", đoạn năm "Then why does the ground look flat?", đoạn cuối trả lời câu hỏi trục) và K10 (Khởi động, Quiz): đạt, không đổi chữ trẻ đọc; chỉ rút câu EN > 15 từ ở `feedback` (w2, q3, q4, q5) và đổi dòng ghi chú đầu bằng "K4:" thành "Soát K4:". Tự chấm giữ 1/16.
+> Ghép ý chính với câu đầu đoạn (đếm tay theo luật 6.2, máy kiểm bằng `validate --key-points`): ý một ↔ đoạn hai "First, watch a big ship sail far away across a calm sea." (ship, sail, away, first); ý hai ↔ đoạn ba "Sometimes Earth's shadow falls on the Moon." (earth, shadow, moon); ý ba ↔ đoạn năm "So today, all the clues agree." (all, clues, agree). Đoạn một (mở bài) và đoạn bốn (các vì sao) không ghép ý chính. Ý chính soạn sau câu đầu đoạn.
 
 ## Khởi động
 
@@ -55,11 +59,12 @@ image.alt.en: A full Moon in a dark sky
 image.alt.vi: Trăng tròn trên bầu trời tối
 hint.en: Where must the Moon be to sit inside a big shadow?
 hint.vi: Mặt Trăng phải ở đâu thì mới nằm trong một cái bóng lớn?
-explanation_correct.en: Yes. Earth blocks the sunlight, and its shadow falls on the Moon.
-explanation_correct.vi: Đúng rồi. Trái Đất chắn ánh nắng, và bóng của nó đổ lên Mặt Trăng.
-explanation_wrong.en: The answer is Earth between the Sun and the Moon. Earth's shadow covers the Moon.
-explanation_wrong.vi: Đáp án là Trái Đất ở giữa Mặt Trời và Mặt Trăng. Bóng Trái Đất phủ lên Mặt Trăng.
+explanation_correct.en: Yes. Earth blocks the sunlight, so its shadow falls on the Moon.
+explanation_correct.vi: Đúng rồi. Trái Đất chắn ánh nắng, nên bóng của nó đổ lên Mặt Trăng.
+explanation_wrong.en: The answer is Earth between the Sun and the Moon. Earth blocks the light, so its shadow covers the Moon.
+explanation_wrong.vi: Đáp án là Trái Đất ở giữa Mặt Trời và Mặt Trăng. Trái Đất chắn ánh sáng, nên bóng của nó phủ lên Mặt Trăng.
 > Bốn lựa chọn cùng là sơ đồ giấy cắt (một kiểu hình); hình câu hỏi là ảnh, app ẩn vì mọi lựa chọn có hình. `alt` câu hỏi không gọi tên đáp án.
+> K10: ôn kiến thức nền Discoverer *Hệ Mặt Trời* bài 8; đoạn ba nhắc lại ý này (bóng Trái Đất đổ lên Mặt Trăng). K13: lý do "chắn ánh sáng nên có bóng". Chữ cùng nghĩa, `version` giữ.
 
 #### option w1_earth_middle
 correct: true
@@ -71,8 +76,8 @@ image.alt.vi: Mặt Trời, Trái Đất, Mặt Trăng thẳng hàng, Trái Đ�
 
 #### option w1_moon_middle
 correct: false
-feedback.en: That line-up makes a solar eclipse. The Moon blocks the Sun.
-feedback.vi: Thẳng hàng như vậy là nhật thực. Mặt Trăng che Mặt Trời.
+feedback.en: Here the Moon blocks the Sun, so Earth's shadow cannot fall on the Moon.
+feedback.vi: Ở đây Mặt Trăng chắn Mặt Trời, nên bóng Trái Đất không đổ lên Mặt Trăng được.
 label.en: The Moon between the Sun and Earth
 label.vi: Mặt Trăng ở giữa Mặt Trời và Trái Đất
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung với `w1_earth_middle`: Mặt Trời bên trái, Mặt Trăng xám nhỏ ở giữa, Trái Đất bên phải, thẳng hàng. Không mũi tên, không chữ, không số.
@@ -81,8 +86,8 @@ image.alt.vi: Mặt Trời, Mặt Trăng, Trái Đất thẳng hàng, Mặt Tră
 
 #### option w1_cloud
 correct: false
-feedback.en: A cloud hides the Moon from one place only. It is not a shadow.
-feedback.vi: Mây chỉ che Mặt Trăng ở một nơi. Mây không phải là bóng.
+feedback.en: A cloud hides the Moon from one place only, so it is not Earth's shadow.
+feedback.vi: Mây chỉ che Mặt Trăng ở một nơi, nên đó không phải bóng của Trái Đất.
 label.en: A cloud in front of the Moon
 label.vi: Đám mây che trước Mặt Trăng
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), bầu trời đêm chàm sẫm, trăng tròn trắng bị một đám mây giấy xám che nửa dưới. Không mũi tên, không chữ.
@@ -91,8 +96,8 @@ image.alt.vi: Đám mây che nửa trăng tròn
 
 #### option w1_half
 correct: false
-feedback.en: A half Moon comes every month. We see only part of its lit side.
-feedback.vi: Trăng nửa vầng tháng nào cũng có. Ta chỉ thấy một phần mặt được chiếu sáng.
+feedback.en: A half Moon comes every month, because we see only part of its lit side.
+feedback.vi: Trăng nửa vầng tháng nào cũng có, vì ta chỉ thấy một phần mặt được chiếu sáng.
 label.en: A half Moon
 label.vi: Trăng nửa vầng
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), bầu trời đêm chàm sẫm, Mặt Trăng nửa vầng: nửa phải trắng, nửa trái chàm, ranh giới **thẳng** (để khác mép cong của bóng Trái Đất). Không mũi tên, không chữ.
@@ -115,21 +120,24 @@ image.alt.vi: Đồng cỏ phẳng trải ra rất xa
 answer: false
 hint.en: Think about what astronauts see when they look back at Earth.
 hint.vi: Em nghĩ xem phi hành gia thấy gì khi nhìn lại Trái Đất.
-explanation_correct.en: Earth is a sphere, round on every side like a ball.
-explanation_correct.vi: Trái Đất là quả cầu, tròn về mọi phía như quả bóng.
-explanation_wrong.en: Earth is not flat. It is a sphere, like a giant ball.
-explanation_wrong.vi: Trái Đất không dẹt. Trái Đất là quả cầu, như một quả bóng khổng lồ.
-feedback_true.en: A plate is flat and thin. Earth is round on every side.
-feedback_true.vi: Cái đĩa thì dẹt và mỏng. Trái Đất tròn về mọi phía.
+explanation_correct.en: Earth is a big ball, so it is round on every side.
+explanation_correct.vi: Trái Đất là một quả bóng lớn, nên nó tròn về mọi phía.
+explanation_wrong.en: Earth is not flat. It is a giant ball, so it is round on every side.
+explanation_wrong.vi: Trái Đất không dẹt. Nó là một quả bóng khổng lồ, nên tròn về mọi phía.
+feedback_true.en: A plate is flat, but Earth is round on every side, like a ball.
+feedback_true.vi: Cái đĩa thì dẹt, còn Trái Đất tròn về mọi phía, như quả bóng.
 > Hình câu hỏi là cảnh mặt đất trông phẳng (tình huống dễ làm bé tin "phẳng"), không phải ảnh Trái Đất từ vũ trụ (ảnh đó là đáp án). `explanation_correct` đứng một mình được (thẻ ôn "Ý sai → Ý đúng").
+> K10: ôn kiến thức nền Discoverer *Hệ Mặt Trời* bài 1 (Trái Đất tròn như quả bóng); đoạn năm nhắc lại ("a big ball"). "sphere" bỏ khỏi bài (K14), chữ nói "ball" cùng nghĩa, `version` giữ.
 
 ## Đọc
 
-> Năm đoạn, hai trăm hai mươi tư từ EN (đếm tay 02/12: bốn mươi tư, bốn mươi lăm, bốn mươi sáu, bốn mươi sáu, bốn mươi ba), mỗi câu tối đa mười lăm từ (câu dài nhất: câu Nam Thập Tự ở đoạn bốn, mười lăm từ). Số ký tự mỗi đoạn (bỏ dấu in đậm và `{key}`, đếm tay): EN khoảng 241 · 215 · 239 · 254 · 221, dài nhất đoạn bốn khoảng hai trăm năm mươi tư; VI khoảng 241 · 237 · 219 · 259 · 231, dài nhất đoạn bốn khoảng hai trăm năm mươi chín. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: mặt đất trông phẳng, người xưa dùng bằng chứng → con tàu khuất sau chân trời → bóng Trái Đất khi nguyệt thực (so với đồng xu dẹt) → các vì sao đổi khi đi bắc nam → ngày nay thêm bằng chứng, mọi dấu hiệu khớp nhau.
+> Câu hỏi trục: How can we tell that Earth is round? · Làm sao ta biết Trái Đất tròn?
+> Năm đoạn, hai trăm mười sáu từ EN (đếm tay 08/12: ba mươi lăm, năm mươi, bốn mươi lăm, bốn mươi hai, bốn mươi bốn), mỗi câu tối đa mười hai từ (không câu nào 13–15 từ). Số ký tự mỗi đoạn (bỏ dấu in đậm và `{key}`, đếm tay, ±3): EN khoảng 183 · 248 · 235 · 231 · 204, dài nhất đoạn hai khoảng hai trăm bốn mươi tám; VI khoảng 206 · 252 · 234 · 254 · 241, dài nhất đoạn bốn khoảng hai trăm năm mươi bốn. Dưới trần 260 / 260 (SK-129). Máy đếm lại.
+> Mạch kể: mặt đất trông phẳng, vậy làm sao biết tròn; người xưa dùng dấu hiệu nhìn thấy (một) → First: con tàu khuất dần (hai) → Then: bóng Trái Đất khi nguyệt thực, so với đồng xu dẹt (ba) → Then: các vì sao đổi khi đi bắc nam (bốn) → So: mọi dấu hiệu khớp nhau, Trái Đất là quả bóng lớn, nên mặt đất gần ta trông phẳng (năm, trả lời câu hỏi trục).
+> Từ nối giữa các đoạn: "First" (hai), "Then" (bốn); "So" (một, năm). Câu hỏi dẫn: "So how do we know Earth is round?" (một), "Then why does the ground look flat?" (năm).
 > Dừng lại nghĩ sau đoạn hai: bé đoán bóng của một Trái Đất dẹt như đồng xu có luôn tròn không; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: evidence (đoạn một), curve, horizon (đoạn hai), lunar eclipse (đoạn ba), sphere (đoạn năm, từ thêm). Mỗi từ một lần, ở lần gặp đầu.
-> Hình: bốn ảnh thật (đoạn một, ba, bốn, năm) và một sơ đồ giấy cắt (đoạn hai: mặt biển cong phóng đại không chụp được). Hai lựa chọn Dừng lại nghĩ là giấy cắt.
+> Từ in đậm: evidence (đoạn một), curve (đoạn hai), lunar eclipse (đoạn ba). Mỗi từ một lần, ở lần gặp đầu. `horizon` (từ thêm, không in đậm) gặp ở `fact` đoạn hai, sau câu tả ("the line where sea meets sky"). Bỏ `sphere` (K14): chữ nói "ball".
+> Hình: bốn ảnh thật (đoạn một, ba, bốn, năm) và một sơ đồ giấy cắt (đoạn hai: mặt biển cong phóng đại không chụp được). Hai lựa chọn Dừng lại nghĩ là giấy cắt. SK-133: chữ đổi, ảnh giữ.
 
 ### read
 id: c7efd6f0-0665-4262-910a-6abd8375096f
@@ -140,22 +148,25 @@ stop.question.en: Imagine Earth were a flat coin. Would its shadow always look r
 stop.question.vi: Giả sử Trái Đất là một đồng xu dẹt. Bóng của nó có luôn tròn không?
 
 #### paragraph read_p1
-text.en: Where you stand, the ground looks flat. Yet more than two thousand years ago, people worked out that Earth is round. They had no rockets and no photos. They used clues they could see with their own eyes. Clues like these are called **evidence**.
-text.vi: Chỗ em đứng, mặt đất trông phẳng. Vậy mà từ hơn hai nghìn năm trước, người ta đã tìm ra Trái Đất tròn. Hồi đó chưa có tên lửa, cũng chưa có ảnh chụp. Người ta dùng những dấu hiệu nhìn thấy bằng mắt. Những dấu hiệu như vậy gọi là bằng chứng.
+text.en: Where you stand, the ground looks flat. So how do we know Earth is round? People knew long ago, with no rockets or photos. They used clues they could see. We call such clues **evidence**.
+text.vi: Chỗ em đứng, mặt đất trông phẳng. Vậy làm sao ta biết Trái Đất tròn? Người xưa đã biết, dù chưa có tên lửa hay ảnh chụp. Họ dùng những dấu hiệu nhìn thấy được. Ta gọi những dấu hiệu như vậy là bằng chứng.
 image.brief: [ảnh] Đồng cỏ hay thảo nguyên rất phẳng trải tới tận chân trời, trời xanh có ít mây, đường chân trời thẳng, chụp ngang tầm mắt; không người, không nhà, không cột điện, không đường, không chữ. Không cần là Việt Nam (ý chung, G5). Từ khoá tìm ảnh (EN): flat grassland horizon wide
 image.alt.en: Flat grassland stretching far away
 image.alt.vi: Đồng cỏ phẳng trải ra rất xa
-> [CẦN KIỂM] Khoảng năm ba trăm năm mươi trước Công nguyên, người Hy Lạp cổ đã lập luận Trái Đất là quả cầu bằng ba bằng chứng: bóng tròn khi nguyệt thực, sao đổi khi đi bắc nam, (và ở các nguồn khác) tàu khuất dần ở chân trời. Nguồn (chưa mở): Aristotle, *On the Heavens* (De Caelo), quyển hai, chương mười bốn; American Physical Society, APS News, "This Month in Physics History: Eratosthenes measures the Earth", https://www.aps.org/publications/apsnews/200606/history.cfm . Chữ cho trẻ không nêu tên người (G2), chỉ nói "hơn hai nghìn năm trước".
+> [CẦN KIỂM] Khoảng năm ba trăm năm mươi trước Công nguyên, người Hy Lạp cổ đã lập luận Trái Đất là quả cầu bằng ba bằng chứng: bóng tròn khi nguyệt thực, sao đổi khi đi bắc nam, (và ở các nguồn khác) tàu khuất dần ở chân trời. Nguồn (chưa mở): Aristotle, *On the Heavens* (De Caelo), quyển hai, chương mười bốn; American Physical Society, APS News, "This Month in Physics History: Eratosthenes measures the Earth", https://www.aps.org/publications/apsnews/200606/history.cfm . Chữ cho trẻ không nêu tên người (G2), chỉ nói "long ago · người xưa"; SK-133 bỏ "hơn hai nghìn năm" (K16: số lớn không mốc).
+> Một ý: người xưa tìm ra Trái Đất tròn bằng dấu hiệu nhìn thấy. K1: câu đầu là điều bé tự thấy ("mặt đất trông phẳng"), không thuật ngữ, không dạng định nghĩa. K3: "clues they could see" đứng trước tên "evidence". Câu sự kiện mới / câu đỡ: 2 / 3.
 
 #### paragraph read_p2
-text.en: Watch a big ship sail far away across a calm sea. It does not just shrink into a dot. Its bottom slips out of sight first. The top of its mast goes last. The ship is moving over the **curve** of Earth, past the **horizon**.
-text.vi: Em hãy nhìn một con tàu lớn chạy thật xa trên mặt biển lặng. Con tàu không chỉ nhỏ dần thành một chấm. Phần thân dưới của tàu khuất trước. Đỉnh cột buồm khuất sau cùng. Con tàu đang đi qua mặt cong của Trái Đất, khuất sau đường chân trời.
+text.en: First, watch a big ship sail far away across a calm sea. Its bottom slips out of sight first. The top of the mast goes last. A friend walking over a round hill vanishes feet first. The sea bends like that hill. We call this bend the **curve** of Earth.
+text.vi: Trước hết, em nhìn con tàu lớn chạy thật xa trên biển lặng. Thân tàu khuất trước. Đỉnh cột buồm khuất sau cùng. Người bạn đi qua đỉnh đồi tròn cũng khuất chân trước, đầu sau. Mặt biển cũng cong như đồi ấy. Ta gọi chỗ cong này là mặt cong của Trái Đất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), sơ đồ nhìn ngang, không đúng tỉ lệ, khung ngang ba trên hai: mặt biển là một vòng cung xanh lớn phồng lên ở giữa khung (độ cong phóng đại). Bên trái, trên một mỏm đá thấp ở mép biển, có một chấm tròn nhỏ màu đỏ son là "chỗ em đứng". Từ chấm đó một dải giấy kem mảnh thẳng (tầm nhìn) lướt qua đỉnh vòng cung và đi tiếp sang phải. Bên phải, sau đỉnh vòng cung, một con tàu buồm: thân tàu nằm dưới dải tầm nhìn (khuất), cánh buồm và cột buồm nhô lên trên dải. Trời xanh nhạt. Không mũi tên, không chữ, không số, không người.
 image.alt.en: A curved sea hiding the bottom of a far ship
 image.alt.vi: Mặt biển cong che phần dưới của con tàu ở xa
-fact.en: From a beach, the horizon is only about five kilometres away!
-fact.vi: Đứng trên bãi biển, đường chân trời chỉ cách em khoảng năm ki-lô-mét!
-> [CẦN KIỂM] (1) Tàu đi xa khuất phần thân trước, cột buồm sau, vì mặt biển cong; cần ống nhòm khi tàu đã xa vài ki-lô-mét; khúc xạ không khí có lúc làm cảnh khác đi một chút. (2) Mắt cao khoảng một mét bảy thì đường chân trời cách khoảng bốn phẩy bảy ki-lô-mét (công thức gần đúng: ba phẩy năm bảy nhân căn bậc hai độ cao tính bằng mét). Nguồn (chưa mở): NOAA Ocean Service, "How far away is the horizon?" (hay trang tương đương của NOAA); Met Office hoặc trang giáo dục của Royal Museums Greenwich về "hull down". `fact` không trùng `fact` thẻ thưởng.
+fact.en: At the beach, the line where sea meets sky is the horizon. It is only about an hour's walk away!
+fact.vi: Ở bãi biển, đường nơi biển chạm trời gọi là đường chân trời. Nó chỉ cách em chừng một giờ đi bộ!
+> [CẦN KIỂM] (1) Tàu đi xa khuất phần thân trước, cột buồm sau, vì mặt biển cong; cần ống nhòm khi tàu đã xa vài ki-lô-mét; khúc xạ không khí có lúc làm cảnh khác đi một chút. (2) Mắt cao khoảng một mét bảy thì đường chân trời cách khoảng bốn phẩy bảy ki-lô-mét (công thức gần đúng: ba phẩy năm bảy nhân căn bậc hai độ cao tính bằng mét), đi bộ khoảng một giờ (năm ki-lô-mét mỗi giờ). SK-133: `fact` bỏ số "năm ki-lô-mét", dùng mốc "một giờ đi bộ" (K16); `horizon` nay là từ thêm, tả trước ("the line where sea meets sky") rồi mới gọi tên (K3). Nguồn (chưa mở): NOAA Ocean Service, "How far away is the horizon?" (hay trang tương đương của NOAA); Met Office hoặc trang giáo dục của Royal Museums Greenwich về "hull down". `fact` không trùng `fact` thẻ thưởng.
+> [CẦN KIỂM] So sánh mới: người bạn đi qua đỉnh một ngọn đồi tròn thì khuất chân trước, đầu sau, giống con tàu đi qua mặt biển cong. Đúng ở điểm "vật cao nhô lên sau cùng khi đi qua một chỗ cong"; khác ở chỗ mặt biển cong rất ít, ta cần ống nhòm khi tàu còn ở xa. Nguồn (chưa mở): trang giáo dục "hull down" (như trên).
+> Một ý: tàu khuất dần vì mặt biển cong. K1: câu đầu là cảnh bé tưởng tượng được (nhìn tàu chạy xa), không thuật ngữ; "First" nối từ đoạn một. K3: "We call this bend the curve of Earth" đứng sau câu tả ("The sea bends like that hill"). K4: người bạn qua đồi. Câu sự kiện mới / câu đỡ: 3 / 3 (cảnh mở, so sánh người bạn, câu đặt tên là câu đỡ). Câu "The sea bends…" là điều bé rút ra từ hai câu trước, cùng ý chính một.
 > Đoạn hai và Chơi cùng một ý (tàu khuất dần), nhưng hình đoạn là sơ đồ nhìn ngang (vì sao), còn thẻ Chơi là cảnh bé nhìn thấy (cái gì), nên hình đoạn không làm hộ trò chơi.
 
 #### think read_think_round
@@ -174,29 +185,34 @@ image.alt.vi: Cái bóng chỉ là một vạch mảnh trên tường
 > Hai hình là kết quả (cái bóng), không vẽ đồng xu và đèn để hình không làm hộ việc nghĩ. Không chấm; đoạn ba cho câu trả lời.
 
 #### paragraph read_p3
-text.en: In a **lunar eclipse**{lunar_eclipse}, Earth's shadow falls on the Moon. Its edge is always curved, in every eclipse. A flat coin is different. Turn it edge-on to a torch, and its shadow becomes a thin line. Only a ball makes a round shadow from every side.
-text.vi: Khi nguyệt thực, bóng Trái Đất đổ lên Mặt Trăng. Lần nào cũng vậy, mép bóng luôn cong. Đồng xu dẹt thì khác. Xoay cạnh đồng xu về phía đèn pin, bóng của nó thành một vạch mảnh. Chỉ quả cầu mới cho bóng tròn từ mọi phía.
+text.en: Sometimes Earth's shadow falls on the Moon. We call this a **lunar eclipse**{lunar_eclipse}. In every eclipse, the shadow's edge is curved. Turn a flat coin sideways to a torch. Its shadow is a thin line. Only a ball makes a round shadow from every side.
+text.vi: Có lúc bóng của Trái Đất đổ lên Mặt Trăng. Ta gọi đó là nguyệt thực. Lần nguyệt thực nào, mép của bóng cũng cong. Em xoay cạnh đồng xu dẹt về phía đèn pin. Bóng của nó là một vạch mảnh. Chỉ quả bóng mới cho cái bóng tròn từ mọi phía.
 image.brief: [ảnh] Nguyệt thực một phần, chụp qua kính thiên văn: Mặt Trăng tròn, một phần còn trắng sáng, phần kia tối hay đỏ sẫm, ranh giới giữa hai phần là một đường **cong tròn** rõ (mép bóng Trái Đất); nền trời đen; không cây, không người, không chữ, không khung ngày giờ. Ảnh NASA (phạm vi công cộng) hay Commons CC BY; **khác ảnh** `q3_lunar` (khoá cũ `tray_lunar_partial`) của Discoverer *Hệ Mặt Trời* bài 8 (luật hai ô Học của hai bài không chung ảnh). Từ khoá tìm ảnh (EN): partial lunar eclipse curved shadow edge
 image.alt.en: The Moon partly covered by a curved shadow
 image.alt.vi: Mặt Trăng bị một cái bóng có mép cong che một phần
-> [CẦN KIỂM] (1) Ở mọi lần nguyệt thực, mép bóng Trái Đất trên Mặt Trăng là một cung tròn. (2) Trong các vật lồi, chỉ hình cầu cho bóng tròn từ mọi hướng chiếu. Nguồn (chưa mở): NASA Space Place, "What Is a Lunar Eclipse?", https://spaceplace.nasa.gov/eclipses/en/ ; Aristotle, *On the Heavens* quyển hai chương mười bốn (như trên). "Turn it edge-on to a torch" là thí nghiệm nghĩ trong đầu, không phải bước thí nghiệm (bài này không có thí nghiệm).
+> [CẦN KIỂM] (1) Ở mọi lần nguyệt thực, mép bóng Trái Đất trên Mặt Trăng là một cung tròn. (2) Trong các vật lồi, chỉ hình cầu cho bóng tròn từ mọi hướng chiếu. Nguồn (chưa mở): NASA Space Place, "What Is a Lunar Eclipse?", https://spaceplace.nasa.gov/eclipses/en/ ; Aristotle, *On the Heavens* quyển hai chương mười bốn (như trên). "Turn a flat coin sideways to a torch" là thí nghiệm nghĩ trong đầu, không phải bước thí nghiệm (bài này không có thí nghiệm).
+> [CẦN KIỂM] So sánh mới: đồng xu dẹt xoay cạnh dưới đèn pin cho bóng là một vạch mảnh, còn quả bóng cho bóng tròn từ mọi phía. Đúng ở điểm "vật dẹt cho bóng đổi hình theo hướng, vật cầu thì không". Chữ cho trẻ không nói "đồng xu hướng mặt về đèn thì bóng tròn" (Dừng lại nghĩ và q5 dựa vào việc bé tự suy ra).
+> Một ý: bóng Trái Đất khi nguyệt thực luôn cong, nên Trái Đất là vật tròn. K1: câu đầu nhắc điều bé đã học (Khởi động w1: bóng Trái Đất đổ lên Mặt Trăng), không thuật ngữ, không dạng định nghĩa. K3: "We call this a lunar eclipse" sau câu tả. K4: đồng xu dẹt. Câu sự kiện mới / câu đỡ: 3 / 3 (câu đầu, câu đặt tên, câu "Turn a flat coin sideways to a torch" là câu đỡ).
 
 #### paragraph read_p4
-text.en: The night sky gives another clue. Travel north or south, and the stars change. Some sink away, and new ones rise. The Southern Cross can be seen from Australia and southern Vietnam, but not from Canada. On a flat Earth, everyone would see the same stars.
-text.vi: Trời đêm cho thêm một dấu hiệu. Đi về phía bắc hay phía nam, các vì sao đổi khác. Có sao khuất dần, có sao mới mọc lên. Từ nước Úc và miền Nam Việt Nam, ta thấy được chòm Nam Thập Tự, còn từ Ca-na-đa thì không. Nếu Trái Đất phẳng, ai cũng thấy cùng những vì sao.
+text.en: Then the night sky gives another clue. When you travel north or south, you see new stars. People in Australia and southern Vietnam see the Southern Cross. People in Canada do not. On a flat Earth, everyone would see the same stars.
+text.vi: Rồi bầu trời đêm cho ta thêm một dấu hiệu nữa. Đi về phía bắc hay phía nam, em thấy những vì sao mới. Người ở nước Úc và miền Nam Việt Nam thấy chòm Nam Thập Tự. Người ở Ca-na-đa thì không. Nếu Trái Đất phẳng, ai cũng thấy cùng những vì sao.
 image.brief: [ảnh] Chòm Nam Thập Tự trên bầu trời đêm: thấy rõ bốn sao sáng xếp hình chữ thập, có thể thấy dải Ngân Hà mờ và "Túi Than" tối bên cạnh; chân trời tối hay không có; không người, không cây làm chủ thể, không chữ, không đường kẻ nối các sao, không nhãn tên sao. Ảnh ESO (CC BY 4.0) hay Commons CC BY, PD. Từ khoá tìm ảnh (EN): Southern Cross constellation night sky
 image.alt.en: The Southern Cross shining in the night sky
 image.alt.vi: Chòm Nam Thập Tự sáng trên bầu trời đêm
 > [CẦN KIỂM] Chòm Nam Thập Tự (Crux) có xích vĩ khoảng âm năm mươi bảy tới âm sáu mươi ba độ: nhìn thấy được trọn chòm từ nơi có vĩ độ dưới khoảng hai mươi lăm độ bắc; miền Nam Việt Nam (khoảng mười độ bắc) thấy thấp ở phía nam (rõ nhất các tối mùa xuân); Ca-na-đa (từ khoảng bốn mươi hai độ bắc trở lên) không thấy. Nguồn (chưa mở): Commons/IAU, "Crux (constellation)" ; ESO, "The Southern Cross", https://www.eso.org/public/images/ ; trang Hội Thiên văn học hay Đài thiên văn Việt Nam cho cách quan sát ở Nam Bộ. Câu "On a flat Earth, everyone would see the same stars" là mô hình đơn giản (sao rất xa, mặt phẳng); người duyệt chuyên môn xem.
 > G5: miền Nam Việt Nam đứng cạnh nước Úc và Ca-na-đa; ý của đoạn là chung (đi bắc nam thì sao đổi).
+> Một ý: đi bắc nam thì thấy sao khác. K1: "Then … another clue" nối về các dấu hiệu đã đọc, không thuật ngữ mới. K4: ý "mỗi nơi nhìn ra một phần trời khác" không có so sánh an toàn, đoạn tả bằng kết quả bé hình dung được (người ở nước Úc thấy chòm Nam Thập Tự, người ở Ca-na-đa thì không); không đòi bé hiểu cơ chế (dòng `>` lối thoát 1.1). Câu sự kiện mới / câu đỡ: 3 / 2 (câu đầu nối, câu "People in Canada do not" là một nửa của cặp so sánh). Đoạn bốn không ghép ý chính (câu hỏi q3, q4 dựa vào đoạn này).
 
 #### paragraph read_p5
-text.en: Today, the evidence is even stronger. People have sailed and flown all the way around Earth. Photos from space show a round planet. All the clues agree. Earth is a huge **sphere**, so big that the ground near you looks flat.
-text.vi: Ngày nay, bằng chứng còn rõ hơn nữa. Con người đã đi tàu và bay vòng quanh Trái Đất. Ảnh chụp từ vũ trụ cho thấy một hành tinh tròn. Mọi dấu hiệu đều khớp nhau. Trái Đất là một quả cầu khổng lồ, to tới mức mặt đất gần em trông phẳng.
+text.en: So today, all the clues agree. Photos from space show Earth as a big ball. Then why does the ground look flat? Earth is huge, so you see only a tiny part. An ant on a big ball would think it is flat too.
+text.vi: Vì vậy, ngày nay mọi dấu hiệu đều khớp nhau. Ảnh chụp từ vũ trụ cho thấy Trái Đất là một quả bóng lớn. Vậy sao mặt đất lại trông phẳng? Trái Đất rất lớn, nên em chỉ thấy một phần nhỏ xíu. Con kiến trên quả bóng lớn cũng tưởng nó phẳng.
 image.brief: [ảnh] Ảnh chụp thật cả quả Trái Đất từ vũ trụ (NASA, phạm vi công cộng; ví dụ ảnh của vệ tinh DSCOVR EPIC thấy châu Mỹ hay châu Phi), tròn trọn trong khung, nền đen. **Không thấy vùng Đông Nam Á, kể cả ở mép** (luật bản đồ, quả địa cầu). **Khác ảnh** `surface` (đã là ô Học của Discoverer *Hệ Mặt Trời* bài 1). Không chữ, không khung ngày giờ. Từ khoá tìm ảnh (EN): whole Earth from space DSCOVR Americas
 image.alt.en: The whole round Earth seen from space
 image.alt.vi: Cả quả Trái Đất tròn nhìn từ vũ trụ
-> [CẦN KIỂM] Người đi tàu vòng quanh Trái Đất lần đầu (đoàn Magellan, Elcano, năm một nghìn năm trăm mười chín tới một nghìn năm trăm hai mươi hai) và ảnh từ vũ trụ là bằng chứng hiện đại. Chữ cho trẻ không nêu tên, năm. Nguồn (chưa mở): NASA Earth Observatory, "EPIC View of Earth", https://epic.gsfc.nasa.gov/ .
+> [CẦN KIỂM] Ảnh chụp từ vũ trụ là bằng chứng hiện đại cho hình dạng Trái Đất (người đi tàu vòng quanh Trái Đất, đoàn Magellan và Elcano năm một nghìn năm trăm mười chín tới một nghìn năm trăm hai mươi hai, cũng là bằng chứng; SK-133 bỏ câu này khỏi đoạn để đoạn ngắn và không số lớn). Chữ cho trẻ không nêu tên, năm. Nguồn (chưa mở): NASA Earth Observatory, "EPIC View of Earth", https://epic.gsfc.nasa.gov/ .
+> [CẦN KIỂM] So sánh mới: con kiến trên quả bóng lớn cũng tưởng mặt bóng phẳng (một phần nhỏ của vật cong lớn trông phẳng). Đúng ở điểm "ta chỉ thấy một phần rất nhỏ nên nó trông phẳng"; khác ở chỗ Trái Đất lớn hơn rất nhiều so với người so với kiến-bóng. Câu "Earth is huge, so you see only a tiny part" đứng trước so sánh.
+> Một ý: mọi dấu hiệu khớp nhau, Trái Đất là quả bóng lớn, và vì lớn nên mặt đất gần ta trông phẳng (đoạn trả lời câu hỏi trục). K1: "So today, all the clues agree" nối về các đoạn trước (tàu, bóng, sao), không thuật ngữ mới. K4: con kiến trên quả bóng. K16: không số. Câu sự kiện mới / câu đỡ: 2 / 3 (câu hỏi dẫn, câu đầu nối, ví dụ con kiến).
 
 ### new_words
 id: 262d0806-af19-46e0-b6db-5b4c81d59275
@@ -204,7 +220,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: evidence, curve, horizon, lunar_eclipse
+term_keys: evidence, curve, lunar_eclipse
 
 ## Chơi
 
@@ -248,13 +264,14 @@ image.alt.en: A whole sailing ship on the horizon
 image.alt.vi: Cả con tàu buồm trên đường chân trời
 
 #### card arrange_low
-label.en: Bottom hidden
-label.vi: Khuất phần dưới
+label.en: Bottom out of sight
+label.vi: Phần dưới khuất đi
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung với `arrange_whole`: thân tàu đã khuất dưới đường chân trời, chỉ còn ba cánh buồm và cột buồm nhô lên. Không chữ, không mũi tên.
-image.alt.en: A ship with its hull hidden below the horizon
+image.alt.en: A ship with its bottom hidden below the sea line
 image.alt.vi: Con tàu đã khuất phần thân dưới đường chân trời
 feedback.en: What does the curve of the sea hide first?
 feedback.vi: Mặt biển cong che phần nào trước?
+> SK-133 (08/12): nhãn thẻ đổi từ "Bottom hidden" (hai từ, máy `terms` đếm "hidden" là từ khoá mới) sang "Bottom out of sight" (bốn từ, máy không đếm). Cùng nghĩa, giữ `version`.
 
 #### card arrange_sails
 label.en: Only the top sails
@@ -304,11 +321,12 @@ sentence.vi: Những dấu hiệu giúp ta tìm ra điều gì là thật đư�
 answers: q1_evidence
 hint.en: Think back to the first paragraph you read.
 hint.vi: Em nhớ lại đoạn đọc đầu tiên nhé.
-explanation_correct.en: Yes. Scientists use evidence to check whether an idea is true.
-explanation_correct.vi: Đúng rồi. Nhà khoa học dùng bằng chứng để kiểm tra một ý có đúng không.
-explanation_wrong.en: The word is evidence. Evidence helps us know what is true.
-explanation_wrong.vi: Từ cần điền là bằng chứng. Bằng chứng giúp ta biết điều gì là thật.
+explanation_correct.en: Yes. Clues we can see help us check an idea, so they are evidence.
+explanation_correct.vi: Đúng rồi. Dấu hiệu nhìn thấy giúp ta kiểm tra một ý, nên chúng là bằng chứng.
+explanation_wrong.en: The word is evidence. Clues help us know what is true, because we can check them.
+explanation_wrong.vi: Từ cần điền là bằng chứng. Dấu hiệu giúp ta biết điều gì là thật, vì ta kiểm tra được chúng.
 > Câu Từ mới (SK-047): ô trống là từ core `evidence`; câu không chứa gốc từ. Bốn thẻ là danh từ, cùng là ảnh chụp ngoài trời. Hình câu hỏi app ẩn (mọi thẻ có hình).
+> K10: dựa trên đoạn 1 ("clues they could see" → evidence). K11: câu định nghĩa → tên thứ nhất của lượt (Khởi động w1, w2 không phải định nghĩa → tên). K13: có "so". Chữ cùng nghĩa, `version` giữ.
 
 #### bank q1_evidence
 label.en: evidence
@@ -320,8 +338,8 @@ image.alt.vi: Một hàng dấu chân trên cát ướt
 #### bank q1_horizon
 label.en: horizon
 label.vi: đường chân trời
-feedback.en: The horizon is where the sky seems to meet the land or sea.
-feedback.vi: Đường chân trời là chỗ bầu trời như chạm vào đất hay biển.
+feedback.en: The horizon is a place where sea meets sky, so it is not a clue.
+feedback.vi: Đường chân trời là chỗ biển chạm trời, nên nó không phải một dấu hiệu.
 image.brief: [ảnh] Biển lặng mênh mông, đường chân trời thẳng ngang giữa ảnh, trời xanh nhạt; không tàu, không người, không chữ; chấp nhận một đảo đá rất nhỏ ở chân trời. Từ `horizon` dùng lại. Từ khoá tìm ảnh (EN): calm sea horizon line
 image.alt.en: A calm sea meeting the sky
 image.alt.vi: Biển lặng giao với bầu trời
@@ -329,8 +347,8 @@ image.alt.vi: Biển lặng giao với bầu trời
 #### bank q1_curve
 label.en: curve
 label.vi: đường cong
-feedback.en: A curve is a bend, like the edge of a ball.
-feedback.vi: Đường cong là một chỗ uốn, như mép một quả bóng.
+feedback.en: A curve is a bend, so it is a shape, not a clue.
+feedback.vi: Đường cong là một chỗ uốn, nên nó là một hình dạng, không phải dấu hiệu.
 image.brief: [ảnh] Một con đường nhỏ uốn cong mềm qua cánh đồng xanh, phía xa có rừng và trời mây, chụp ngang tầm mắt; không xe, không người, không biển báo, không chữ. Cắt vuông (dùng cả ô lựa chọn và thẻ từ vựng). Từ `curve` dùng lại. Từ khoá tìm ảnh (EN): road curving through green field
 image.alt.en: A road curving through a green field
 image.alt.vi: Con đường uốn cong qua cánh đồng xanh
@@ -338,8 +356,8 @@ image.alt.vi: Con đường uốn cong qua cánh đồng xanh
 #### bank q1_shadow
 label.en: shadow
 label.vi: cái bóng
-feedback.en: A shadow is a dark shape where light is blocked.
-feedback.vi: Cái bóng là một hình tối ở chỗ ánh sáng bị chắn.
+feedback.en: A shadow is dark where light is blocked, so it is not a clue.
+feedback.vi: Cái bóng tối ở chỗ ánh sáng bị chắn, nên nó không phải dấu hiệu.
 image.brief: [ảnh] Bóng một cây lớn đổ dài trên bãi cỏ dưới nắng chiều, thấy cả gốc cây; không người, không chữ. Từ khoá tìm ảnh (EN): tree shadow on grass sunny
 image.alt.en: A tree's long shadow on the grass
 image.alt.vi: Bóng cây đổ dài trên bãi cỏ
@@ -354,26 +372,27 @@ prompt.vi: Chỉ còn thấy đỉnh của một con tàu ở xa. Phần còn l�
 image.brief: Dùng lại hình `arrange_mast`.
 image.alt.en: Only a flag on the mast tip above the horizon
 image.alt.vi: Chỉ còn lá cờ trên đỉnh cột buồm nhô lên
-hint.en: Think about what lies between you and the ship.
-hint.vi: Em nghĩ xem giữa em và con tàu có gì.
-explanation_correct.en: The sea curves away from you, so the bottom of the ship drops from view.
+hint.en: Think of a friend walking over a round hill.
+hint.vi: Em nghĩ tới một người bạn đi qua đỉnh đồi tròn.
+explanation_correct.en: The sea bends away from you, so the bottom of the ship drops from view.
 explanation_correct.vi: Mặt biển cong dần ra xa, nên phần dưới con tàu khuất khỏi tầm mắt.
-explanation_wrong.en: The answer is behind the curve of Earth. The sea curves away from you.
-explanation_wrong.vi: Đáp án là sau mặt cong của Trái Đất. Mặt biển cong dần ra xa em.
+explanation_wrong.en: The answer is behind the curve of Earth. The sea bends away, so it hides the bottom first.
+explanation_wrong.vi: Đáp án là sau mặt cong của Trái Đất. Mặt biển cong dần ra xa, nên nó che phần dưới trước.
 > DOK 2: áp đoạn hai vào một lời giải thích (không chỉ nhắc lại thứ tự). Bốn lựa chọn là bốn sơ đồ nhìn ngang cùng khung giấy cắt; `q2_tiny` là ý hay gặp "tàu khuất vì nhỏ quá". Hình câu hỏi app ẩn.
+> K10: dựa trên đoạn 2 (tàu khuất phần dưới trước; mặt biển cong; "the curve of Earth"). K12: gợi ý trỏ so sánh của bài (người bạn qua đồi), không trỏ đáp án, không có/không. K13: có "so". Chữ cùng nghĩa, `version` giữ.
 
 #### option q2_curve
 correct: true
 label.en: Behind the curve of Earth
 label.vi: Sau mặt cong của Trái Đất
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), sơ đồ nhìn ngang, vòng cung biển xanh phồng ở giữa khung; bên phải, sau đỉnh vòng cung, con tàu buồm có thân khuất sau vòng cung, cột buồm nhô lên. Không chấm "chỗ em đứng", không dải tầm nhìn (khác `read_p2`). Không mũi tên, không chữ. Bốn lựa chọn q2 cùng khung, cùng cỡ tàu.
-image.alt.en: A ship's hull hidden behind a bulging sea
+image.alt.en: A ship's bottom hidden behind a bulging sea
 image.alt.vi: Thân tàu khuất sau mặt biển phồng cong
 
 #### option q2_sunk
 correct: false
-feedback.en: The ship is still floating. It comes back into view as it sails closer.
-feedback.vi: Con tàu vẫn đang nổi. Khi chạy lại gần, nó hiện ra trở lại.
+feedback.en: The ship is still floating, because it comes back into view when it sails closer.
+feedback.vi: Con tàu vẫn đang nổi, vì khi chạy lại gần, nó hiện ra trở lại.
 label.en: Sunk under the water
 label.vi: Chìm dưới nước
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung nhưng mặt biển phẳng: con tàu buồm chìm nghiêng, nửa thân dưới mặt nước. Không mũi tên, không chữ, không người.
@@ -382,8 +401,8 @@ image.alt.vi: Con tàu nghiêng và chìm xuống mặt biển phẳng
 
 #### option q2_waves
 correct: false
-feedback.en: The sea is calm. Small waves cannot hide a whole ship's hull.
-feedback.vi: Biển đang lặng. Sóng nhỏ không che nổi cả thân tàu.
+feedback.en: The sea is calm, so small waves cannot hide the bottom of a big ship.
+feedback.vi: Biển đang lặng, nên sóng nhỏ không che nổi phần dưới của một con tàu lớn.
 label.en: Hidden behind big waves
 label.vi: Khuất sau những con sóng lớn
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung, mặt biển phẳng nhưng có một con sóng giấy cao dựng lên che thân tàu. Không mũi tên, không chữ, không người.
@@ -392,8 +411,8 @@ image.alt.vi: Một con sóng cao trước con tàu
 
 #### option q2_tiny
 correct: false
-feedback.en: A ship too far to see would shrink evenly. It would not lose its bottom first.
-feedback.vi: Tàu ở quá xa thì nhỏ đều cả con. Nó không mất phần dưới trước.
+feedback.en: A far ship would shrink all over, so it would not lose its bottom first.
+feedback.vi: Tàu ở xa thì nhỏ đều cả con, nên nó không mất phần dưới trước.
 label.en: Too small to see
 label.vi: Nhỏ quá nên không thấy
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung, mặt biển phẳng: con tàu buồm thấy trọn nhưng rất nhỏ, chỉ như một chấm ở xa. Không mũi tên, không chữ.
@@ -412,20 +431,21 @@ instruction.vi: Chọn tất cả đáp án đúng.
 image.brief: Dùng lại hình `read_p5`. Từ khoá tìm ảnh (EN): whole Earth from space DSCOVR Americas
 image.alt.en: The whole round Earth seen from space
 image.alt.vi: Cả quả Trái Đất tròn nhìn từ vũ trụ
-hint.en: Look for clues that could only happen on a curved Earth.
-hint.vi: Em tìm những dấu hiệu chỉ xảy ra được khi Trái Đất cong.
-explanation_correct.en: Ships, eclipse shadows and new stars all need a curved Earth.
-explanation_correct.vi: Con tàu, bóng khi nguyệt thực và các vì sao mới đều cần Trái Đất cong.
-explanation_wrong.en: The right answers: the hidden ship, the curved shadow and the new stars.
-explanation_wrong.vi: Đáp án đúng là: con tàu khuất dần, cái bóng có mép cong, và những vì sao mới.
+hint.en: Imagine Earth were flat. Which of these would look different?
+hint.vi: Em tưởng tượng Trái Đất dẹt. Điều nào trong số này sẽ trông khác đi?
+explanation_correct.en: Yes. Each one happens because Earth is round: the ship, the shadow and the stars.
+explanation_correct.vi: Đúng rồi. Mỗi điều xảy ra vì Trái Đất tròn: con tàu, cái bóng và các vì sao.
+explanation_wrong.en: The right answers: the ship, the curved shadow and the new stars. A round Earth makes all three, so they are clues.
+explanation_wrong.vi: Đáp án đúng là con tàu, cái bóng có mép cong và những vì sao mới. Trái Đất tròn gây ra cả ba, nên chúng là dấu hiệu.
 > DOK 2: phân loại năm điều thành "bằng chứng" hay "không phải bằng chứng". **Ba đáp án đúng** trong năm (chủ đề: bài 4 hai đúng, bài 3 một đúng). Năm hình cùng giấy cắt; hai đáp án đúng không trông giống nhau (tàu trên biển ban ngày, Mặt Trăng ban đêm, chòm sao ban đêm khác bố cục). Hình câu hỏi app ẩn; `alt` câu hỏi là Trái Đất tròn (bằng chứng chung), không gọi tên lựa chọn.
+> K10: dựa trên đoạn 2 (tàu), đoạn 3 (bóng cong), đoạn 4 (sao mới); lựa chọn sai: đoạn 5 (mặt đất gần ta trông phẳng vì Trái Đất rất lớn). K12: gợi ý là một bước suy luận ("nếu Trái Đất dẹt"), không trỏ đáp án, không có/không. K13: giải thích đúng và sai đều nêu đủ ba đáp án đúng và lý do ("because", "so"). Chữ cùng nghĩa, `version` giữ.
 
 #### option q3_ship
 correct: true
 label.en: A far ship hides its bottom first
 label.vi: Tàu ở xa khuất phần dưới trước
 image.brief: Dùng lại hình `arrange_low`.
-image.alt.en: A ship with its hull hidden below the horizon
+image.alt.en: A ship with its bottom hidden below the sea line
 image.alt.vi: Con tàu đã khuất phần thân dưới đường chân trời
 
 #### option q3_shadow
@@ -446,8 +466,8 @@ image.alt.vi: Bốn ngôi sao hình chữ thập nhô lên trên đồi
 
 #### option q3_flat
 correct: false
-feedback.en: The ground looks flat because Earth is huge. That tells us nothing about its shape.
-feedback.vi: Mặt đất trông phẳng vì Trái Đất rất lớn. Điều đó chưa nói gì về hình dạng của nó.
+feedback.en: The ground looks flat because Earth is huge, so it says nothing about shape.
+feedback.vi: Mặt đất trông phẳng vì Trái Đất rất lớn, nên điều đó chưa nói gì về hình dạng của nó.
 label.en: The ground near you looks flat
 label.vi: Mặt đất gần em trông phẳng
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), một cánh đồng cỏ phẳng tới chân trời dưới trời xanh, đường chân trời thẳng. Không người, không chữ, không mũi tên.
@@ -456,8 +476,8 @@ image.alt.vi: Cánh đồng xanh phẳng dưới trời xanh
 
 #### option q3_sunrise
 correct: false
-feedback.en: Sunrise shows that Earth spins. It does not show Earth's shape.
-feedback.vi: Mặt Trời mọc cho thấy Trái Đất tự quay. Nó không cho thấy hình dạng Trái Đất.
+feedback.en: The Sun rises everywhere, so it says nothing about Earth's shape.
+feedback.vi: Ở đâu Mặt Trời cũng mọc mỗi sáng, nên điều đó chưa nói gì về hình dạng Trái Đất.
 label.en: The Sun rises every morning
 label.vi: Sáng nào Mặt Trời cũng mọc
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nửa đĩa Mặt Trời vàng hoè nhô lên trên một dải đồi thấp, trời vàng cam nhạt. Không người, không chữ, không mũi tên.
@@ -475,13 +495,14 @@ prompt.vi: Một gia đình bay từ Ca-na-đa sang nước Úc. Ban đêm họ 
 image.brief: [ảnh] Bầu trời đêm đầy sao trên một cánh đồng tối, chụp phơi sáng dài nhưng sao vẫn là chấm (không vệt sao quay; chấp nhận một vệt sao băng mảnh); không người, không đèn, không chữ, không ảnh chòm Nam Thập Tự. Từ khoá tìm ảnh (EN): starry night sky over field
 image.alt.en: A starry sky over a dark field
 image.alt.vi: Bầu trời đầy sao trên cánh đồng tối
-hint.en: Think about the paragraph on travellers and the night sky.
-hint.vi: Em nhớ lại đoạn đọc về người đi xa và bầu trời đêm nhé.
+hint.en: Think about who can see the Southern Cross, and who cannot.
+hint.vi: Em nghĩ xem ai thấy được chòm Nam Thập Tự, và ai thì không.
 explanation_correct.en: Australia faces a different part of the sky, so new stars appear.
 explanation_correct.vi: Nước Úc nhìn ra một phần khác của bầu trời, nên có những vì sao mới.
-explanation_wrong.en: The answer is new stars. On a curved Earth, each place sees different stars.
-explanation_wrong.vi: Đáp án là những vì sao mới. Trên Trái Đất cong, mỗi nơi thấy những vì sao khác nhau.
+explanation_wrong.en: The answer is new stars. Earth is curved, so each place faces a different part of the sky.
+explanation_wrong.vi: Đáp án là những vì sao mới. Trái Đất cong, nên mỗi nơi nhìn ra một phần khác của bầu trời.
 > DOK 2: áp đoạn bốn vào một chuyến đi cụ thể. Bốn lựa chọn cùng khung giấy cắt "bầu trời đêm trên dải đồi". Hình câu hỏi là ảnh (app ẩn).
+> K10: dựa trên đoạn 4 ("When you travel north or south, you see new stars"; Úc, Ca-na-đa). K11: `q4_none` ("No stars at all") giữ nguyên, vì thay phải vẽ hình mới; người duyệt cân nhắc (xem Thảo luận). K12: gợi ý trỏ bằng chứng của bài (chòm Nam Thập Tự), không nói đáp án. K13: có "so". Chữ cùng nghĩa, `version` giữ.
 
 #### option q4_new
 correct: true
@@ -493,8 +514,8 @@ image.alt.vi: Một nhóm sao lạ ở thấp trên dãy đồi
 
 #### option q4_same
 correct: false
-feedback.en: Moving around Earth's curve, they look out at a new part of the sky.
-feedback.vi: Khi đi vòng qua mặt cong Trái Đất, họ nhìn ra một phần khác của bầu trời.
+feedback.en: Earth is curved, so the trip turns them to a new part of the sky.
+feedback.vi: Trái Đất cong, nên chuyến đi đưa họ nhìn ra một phần khác của bầu trời.
 label.en: Exactly the same stars
 label.vi: Đúng những vì sao như ở nhà
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung: bảy ngôi sao giấy xếp hình cái gáo (giống chòm Bắc Đẩu) ở cao giữa trời. Không đường nối sao, không chữ.
@@ -503,8 +524,8 @@ image.alt.vi: Bảy ngôi sao xếp hình cái gáo
 
 #### option q4_none
 correct: false
-feedback.en: Clear nights in Australia are full of stars, just like in Canada.
-feedback.vi: Đêm trời quang ở nước Úc cũng đầy sao, như ở Ca-na-đa.
+feedback.en: Clear nights have stars everywhere, so the trip does not take them away.
+feedback.vi: Đêm trời quang ở đâu cũng đầy sao, nên chuyến đi không làm sao biến mất.
 label.en: No stars at all
 label.vi: Không có ngôi sao nào
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung: bầu trời đêm chàm sẫm trống, không có sao, không mây. Không chữ.
@@ -513,7 +534,7 @@ image.alt.vi: Bầu trời tối trống trên dãy đồi
 
 #### option q4_bigger
 correct: false
-feedback.en: Stars are so far away that a trip on Earth cannot make them look bigger.
+feedback.en: Stars are so far away that a trip cannot make them look bigger.
 feedback.vi: Các vì sao ở rất xa, nên đi trên Trái Đất không làm chúng trông to hơn.
 label.en: Much bigger stars
 label.vi: Những vì sao to hơn nhiều
@@ -531,13 +552,14 @@ prompt.vi: Một cái đĩa dẹt cũng có thể có bóng tròn. Vậy vì sao
 image.brief: Dùng lại hình `read_think_round`.
 image.alt.en: A round dark shadow on a wall
 image.alt.vi: Cái bóng tròn sẫm màu trên tường
-hint.en: A plate makes a round shadow only from some sides. What about Earth?
-hint.vi: Cái đĩa chỉ cho bóng tròn từ vài phía. Còn Trái Đất thì sao?
-explanation_correct.en: Eclipses happen with Earth turned every way. Its shadow is always round, so Earth is a ball.
-explanation_correct.vi: Nguyệt thực xảy ra khi Trái Đất xoay đủ mọi hướng. Lần nào bóng cũng tròn, nên Trái Đất là quả cầu.
-explanation_wrong.en: The answer is the shadow is curved in every eclipse. Only a ball does that.
-explanation_wrong.vi: Đáp án là lần nguyệt thực nào bóng cũng cong. Chỉ quả cầu mới như vậy.
+hint.en: Think about the coin in torchlight. What happens when you turn it?
+hint.vi: Em nghĩ tới đồng xu dưới đèn pin. Khi xoay nó thì sao?
+explanation_correct.en: In every eclipse the shadow is round. A flat plate would sometimes make a thin line, so Earth is a ball.
+explanation_correct.vi: Nguyệt thực nào bóng cũng tròn. Cái đĩa dẹt có lúc cho một vạch mảnh, nên Trái Đất là quả bóng.
+explanation_wrong.en: The answer is that the shadow is curved in every eclipse. A flat plate would sometimes make a thin line.
+explanation_wrong.vi: Đáp án là nguyệt thực nào bóng cũng cong. Cái đĩa dẹt có lúc cho một vạch mảnh.
 > DOK 3: "bằng chứng nào mạnh" (chọn lý do đúng nhất, syllabus-progression mục 7). Câu hỏi nêu phản biện thật (đĩa dẹt cũng cho bóng tròn khi đặt đúng hướng), bé phải nối đoạn ba (đồng xu xoay cạnh thành vạch) với "mọi lần nguyệt thực". Hai câu trong `prompt`: chín và bảy từ. Hình câu hỏi app ẩn.
+> K10: dựa trên đoạn 3 ("In every eclipse, the shadow's edge is curved"; đồng xu xoay cạnh cho một vạch mảnh, "Only a ball makes a round shadow from every side"). K12: gợi ý trỏ so sánh của bài (đồng xu dưới đèn pin), không có/không. K13: giải thích đúng và sai đều dùng so sánh đồng xu/đĩa dẹt; lựa chọn sai có "so"/"but … so". Chữ cùng nghĩa, `version` giữ.
 
 #### option q5_every
 correct: true
@@ -549,8 +571,8 @@ image.alt.vi: Ba Mặt Trăng, mỗi cái có bóng mép cong ở một phía kh
 
 #### option q5_moon_round
 correct: false
-feedback.en: A straight shadow on a round Moon would still show a straight edge.
-feedback.vi: Một cái bóng mép thẳng đổ lên Mặt Trăng tròn vẫn sẽ có mép thẳng.
+feedback.en: The Moon is round, but the shadow's edge shows Earth's shape.
+feedback.vi: Mặt Trăng tròn, nhưng mép bóng mới cho thấy hình Trái Đất.
 label.en: The Moon itself is round
 label.vi: Bản thân Mặt Trăng tròn
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng nền đêm: một trăng tròn trắng sáng trọn vẹn, không bóng. Không chữ, không mũi tên.
@@ -559,8 +581,8 @@ image.alt.vi: Trăng tròn sáng, không có bóng
 
 #### option q5_dark
 correct: false
-feedback.en: How dark a shadow is says nothing about its shape.
-feedback.vi: Bóng tối hay nhạt không cho biết gì về hình dạng của nó.
+feedback.en: A dark shadow can have any shape, so how dark it is proves nothing.
+feedback.vi: Bóng tối có thể có hình nào cũng được, nên độ tối không chứng minh gì.
 label.en: The shadow is very dark
 label.vi: Cái bóng rất tối
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng nền đêm: một Mặt Trăng gần như phủ kín bóng đỏ nâu rất sẫm, chỉ còn viền mờ. Không chữ, không mũi tên.
@@ -569,8 +591,8 @@ image.alt.vi: Mặt Trăng gần như chìm trong bóng rất tối
 
 #### option q5_night
 correct: false
-feedback.en: Night is simply when we can see the Moon. It tells us nothing about shape.
-feedback.vi: Ban đêm chỉ là lúc ta thấy được Mặt Trăng. Điều đó không nói gì về hình dạng.
+feedback.en: We see the Moon at night, so night tells us nothing about Earth's shape.
+feedback.vi: Ta thấy Mặt Trăng vào ban đêm, nên ban đêm chưa nói gì về hình dạng Trái Đất.
 label.en: Eclipses happen at night
 label.vi: Nguyệt thực xảy ra vào ban đêm
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng nền đêm, phía dưới có dải đồi tối và vài ngôi sao: một trăng tròn nhỏ treo cao. Không chữ, không mũi tên.
@@ -600,13 +622,14 @@ image.alt.en: A straight road across flat land
 image.alt.vi: Con đường thẳng băng qua vùng đất phẳng
 hint.en: Think about how much of Earth you can see at once.
 hint.vi: Em nghĩ xem mỗi lần em nhìn được bao nhiêu phần Trái Đất.
-explanation_correct.en: Earth is so huge that the small part near you looks flat.
-explanation_correct.vi: Trái Đất rất lớn, nên phần nhỏ gần em trông phẳng.
-explanation_wrong.en: Each place you see is a tiny part of a giant ball. Tiny parts look flat.
-explanation_wrong.vi: Mỗi nơi em nhìn thấy chỉ là một phần nhỏ xíu của quả cầu khổng lồ. Phần nhỏ thì trông phẳng.
-feedback_true.en: An ant on a big ball would also think the ball is flat.
-feedback_true.vi: Một con kiến trên quả bóng lớn cũng sẽ tưởng quả bóng phẳng.
-> DOK 3: bắt lỗi lời Na (ý sai `looks_flat_is_flat`). Gợi ý chỉ cách nghĩ (mình thấy được bao nhiêu), không nói đáp án. `explanation_correct` mười hai từ, đứng một mình được (thẻ ôn).
+explanation_correct.en: You see only a small patch at a time. So even a ball looks flat up close.
+explanation_correct.vi: Mỗi lần em chỉ thấy một mảng nhỏ. Vì vậy quả bóng cũng trông phẳng khi nhìn gần.
+explanation_wrong.en: You see a tiny part of a giant ball, so it looks flat.
+explanation_wrong.vi: Em chỉ thấy một phần nhỏ xíu của quả bóng khổng lồ, nên trông phẳng.
+feedback_true.en: A flat Earth could not hide a ship's bottom, so flat-looking ground proves nothing.
+feedback_true.vi: Trái Đất dẹt thì không che được phần dưới con tàu, nên mặt đất trông phẳng chưa chứng minh gì.
+> DOK 3: bắt lỗi lời Na (ý sai `looks_flat_is_flat`). Gợi ý chỉ cách nghĩ (mình thấy được bao nhiêu), không nói đáp án. `explanation_correct` hai câu, đứng một mình được (thẻ ôn).
+> K10: dựa trên đoạn 5 ("Earth is huge, so you see only a tiny part"; con kiến) và đoạn 2 (tàu khuất dần, cho `feedback_true`). K13: giải thích không chép câu đoạn năm (đổi sang "một mảng nhỏ", "nhìn gần"); `feedback_true` dùng bằng chứng con tàu. Chữ cùng nghĩa, `version` giữ.
 
 ## Câu hỏi mở
 
@@ -644,7 +667,7 @@ text.vi: Mỗi nơi thấy sao khác nhau
 
 ## Từ vựng
 
-> Bốn từ core (evidence, curve, horizon, lunar eclipse; Scientist bốn tới năm), một từ thêm (sphere, đã là từ core Discoverer *Hệ Mặt Trời* bài 1, ở đây nhắc lại). Năm từ, trong khoảng bốn tới tám. Cả năm in đậm một lần ở phần Đọc.
+> Ba từ core (evidence, curve, lunar eclipse; Scientist ba tới năm), một từ thêm (horizon, gặp ở `fact` đoạn hai sau câu tả và ở lựa chọn q1, không in đậm). Bốn từ, trong khoảng bốn tới tám. SK-133 (K14 = 4): bỏ `sphere` (từ thêm cũ; chữ nay nói "ball"); `horizon` từ core thành từ thêm, không in đậm ở đoạn hai nữa. Ba từ core in đậm một lần ở phần Đọc.
 
 ### evidence
 id: afb22999-fa57-478a-b93c-ebc8d9c994f7
@@ -670,7 +693,7 @@ image.alt.vi: Con đường uốn cong qua cánh đồng xanh
 
 ### horizon
 id: 0d0a2061-9623-4262-91a5-7182f51008ba
-tier: core
+tier: extra
 term.en: horizon
 term.vi: đường chân trời
 example.en: The Sun sinks below the horizon in the evening.
@@ -690,17 +713,7 @@ image.brief: Dùng lại hình `read_p3`.
 image.alt.en: The Moon partly covered by a curved shadow
 image.alt.vi: Mặt Trăng bị một cái bóng có mép cong che một phần
 > Dạng in đậm ở đoạn ba là `**lunar eclipse**{lunar_eclipse}`. Discoverer *Hệ Mặt Trời* bài 8 cũng có từ này (key cùng tên, khác bài).
-
-### sphere
-id: b1617910-31bc-416f-9d58-505b2da8c833
-tier: extra
-term.en: sphere
-term.vi: hình cầu
-example.en: A ball and Earth are both spheres.
-example.vi: Quả bóng và Trái Đất đều là hình cầu.
-image.brief: Dùng lại hình `read_p5`.
-image.alt.en: The whole round Earth seen from space
-image.alt.vi: Cả quả Trái Đất tròn nhìn từ vũ trụ
+> SK-133: bỏ từ `sphere` (id `b1617910-31bc-416f-9d58-505b2da8c833`, K14).
 
 ## Thưởng
 
@@ -732,7 +745,7 @@ image.alt.vi: Dải xanh sẫm dưới bầu trời hồng lúc chập tối
 | --- | --- | --- |
 | `read_p1` | đoạn một, hình câu w2 (hiện) | 2 |
 | `read_p3` | đoạn ba, hình câu q1 (ẩn), từ `lunar_eclipse` | 3 |
-| `read_p5` | đoạn năm, hình câu q3 (ẩn), từ `sphere` | 3 |
+| `read_p5` | đoạn năm, hình câu q3 (ẩn) | 2 |
 | `read_think_round` | Dừng lại nghĩ, hình câu q5 (ẩn) | 2 |
 | `arrange_low` | thẻ Chơi, lựa chọn `q3_ship` | 2 |
 | `arrange_mast` | thẻ Chơi, hình câu q2 (ẩn) | 2 |
@@ -743,8 +756,8 @@ image.alt.vi: Dải xanh sẫm dưới bầu trời hồng lúc chập tối
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `single_choice` (bốn lựa chọn) và `true_false`, cả hai `prior_knowledge`. Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 2`, hai `think`, một `fact` ở đoạn hai, năm từ in đậm, trong đó `**lunar eclipse**{lunar_eclipse}`), `word_list` (`new_words`, bốn từ core). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt). Không có `## Thí nghiệm`. Quiz: `fill_blank_bank`, `single_choice` ×3, `multi_choice` (năm lựa chọn, ba đúng), `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `earths_shadow`.
+- **Block và format:** Khởi động `single_choice` (bốn lựa chọn) và `true_false`, cả hai `prior_knowledge`. Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 2`, hai `think`, một `fact` ở đoạn hai, ba từ in đậm: evidence, curve, `**lunar eclipse**{lunar_eclipse}`), `word_list` (`new_words`, ba từ core; `horizon` là từ thêm, không in đậm). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt). Không có `## Thí nghiệm`. Quiz: `fill_blank_bank`, `single_choice` ×3, `multi_choice` (năm lựa chọn, ba đúng), `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `earths_shadow`.
 - **Tham chiếu:** `misconception: looks_flat_is_flat` (q6) → `_topic.md` (thêm 02/12, `id` trống; chạy `ids` cho `_topic.md` trước bài). Bài 2 trỏ bài này ở câu w1, w2 (`recall_from.lesson`), nên chạy `ids` cho bài này trước bài 2 (hoặc chạy `ids` hai lượt).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 44 · 45 · 46 · 46 · 43 = 224; ký tự EN dài nhất khoảng 254 (đoạn bốn), VI dài nhất khoảng 259 (đoạn bốn); câu Dừng lại nghĩ 12; câu hỏi mở 13; câu mẫu 23; ý dài nhất 5; `alt.en` dài nhất 10 (`q5_every`, `w1_earth_middle`). Câu EN dài nhất 15 từ (đoạn bốn, câu Nam Thập Tự; `prompt` q5 hai câu chín và bảy).
+- **Số từ (đếm tay 08/12, máy đếm lại):** năm đoạn 35 · 50 · 45 · 42 · 44 = 216; ký tự EN dài nhất khoảng 248 (đoạn hai), VI dài nhất khoảng 254 (đoạn bốn); câu Dừng lại nghĩ 12; câu hỏi mở 13; câu mẫu 23; ý dài nhất 12; `alt.en` dài nhất 10 (`q5_every`, `w1_earth_middle`, hai chỗ "bottom hidden below the sea line"). Câu EN dài nhất 12 từ trong đoạn đọc (câu đầu đoạn hai); `prompt` q5 hai câu chín và bảy.
 - **Giọng đọc:** VI không chữ số, không ký hiệu; nghe thử "Ca-na-đa", "Nam Thập Tự", "nguyệt thực", "năm ki-lô-mét". EN nghe thử "Southern Cross", "edge-on", "evidence", "lunar eclipse".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** evidence, curve, horizon, lunar eclipse, sphere, mast, edge-on, torch, Southern Cross, travellers, Canada, Australia, Vietnam, ladle, unfamiliar, hull, eclipse, astronauts.
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** evidence, curve, horizon, lunar eclipse, mast, edge-on, torch, Southern Cross, travellers, Canada, Australia, Vietnam, ladle, unfamiliar, hull, eclipse, astronauts.

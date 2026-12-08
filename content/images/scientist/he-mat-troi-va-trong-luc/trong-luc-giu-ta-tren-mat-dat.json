@@ -82,15 +82,21 @@
       "title": "Light ball landed, heavy ball still falling",
       "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai2.mjs"
     },
-    "arrange.arrange_pebble": {
+    "arrange.arrange_apple": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A pebble on the sand",
-      "author": "Foncea ( talk )",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-102 (designer 02/12): cùng ảnh Discoverer ho-hap w1_stone (CC0). Khác brief: hòn sỏi vàng nhạt, không xám; không cắt (ảnh 640 px)."
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apple_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Apple_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A single red apple",
+      "author": "Renee Comet (Photographer)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Apple_(1).jpg",
+      "crop": {
+        "left": 0.19,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-133 (designer 08/12): thay hòn sỏi. Ảnh NCI (Viện Ung thư Quốc gia Mỹ, nhà nhiếp ảnh Renee Comet, PD): một quả táo đỏ nguyên quả, cuống còn, nền trắng trơn; không tay, không nhãn dán, không chữ. Cắt vuông 1:1 giữ trọn quả (gốc 2700×1800)."
     },
     "arrange.arrange_elephant": {
       "source": "Openverse/Flickr",
@@ -413,9 +419,6 @@
     },
     "vocab.weight": {
       "same_as": "learn.read.read_p3"
-    },
-    "vocab.astronaut": {
-      "same_as": "learn.read.read_p5"
     },
     "reward.hammer_feather": {
       "own": {

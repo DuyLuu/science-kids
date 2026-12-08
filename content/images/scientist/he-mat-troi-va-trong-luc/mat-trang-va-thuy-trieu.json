@@ -263,8 +263,8 @@
         "file": "content/images/own/he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu.q5.q5_only_moon.jpg",
         "method": "drawn"
       },
-      "title": "The Moon very close to Earth",
-      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
+      "title": "Earth and the Moon alone in space",
+      "note": "designer vẽ lại 08/12 (SK-133 vòng 2, q5 version 2 'Only the Moon makes tides'): Trái Đất và Mặt Trăng ở hai bên khung, cách vừa phải, không Mặt Trời; giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai5.mjs"
     },
     "q5.q5_bright": {
       "own": {
@@ -306,9 +306,6 @@
     },
     "vocab.spring_tide": {
       "same_as": "learn.read.read_think_bigger"
-    },
-    "vocab.neap_tide": {
-      "same_as": "learn.read.read_think_smaller"
     },
     "vocab.gravity": {
       "same_as": "q6"

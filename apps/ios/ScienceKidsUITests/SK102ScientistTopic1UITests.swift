@@ -16,6 +16,17 @@ import XCTest
 /// - `testLesson4Paragraph5WithVIFits`: lesson 4 paragraph 5 with VI on fits above the bottom row
 ///   with no scroll (the VI subtitle's last line and the card end above the arrow row).
 ///
+/// SK-133 (pack `090476bfe185`, 08/12): the topic rewritten to the K1–K16 rubric (SK-125 lô 2).
+/// `testLesson2WithExperimentToReward` above plays the rewritten lesson 2 (Chơi card `arrange_apple`
+/// in place of the pebble, Đọc reworded); lesson 4 is played to Thưởng by `SK101ScientistUITests`.
+///
+/// - `testLesson5ToReward`: lesson 5 *The Moon and the tides* (q3, q4, q5 with new choices,
+///   `version` 2; q5's "Only the Moon makes tides" picture redrawn) to Thưởng.
+/// - `testEveryParagraphWithVIFits`: SK-129 on the device for this topic: every paragraph of the
+///   8 lessons with the VI subtitle on, one `SK102 fit` line each, then a summary tightest first
+///   (`sk133-fit-summary`); fails for a paragraph that needs a scroll at the default text size.
+///   `TEST_RUNNER_SK_FIT_TOPIC` / `TEST_RUNNER_SK_FIT_LESSONS` narrow it as for SK-103.
+///
 /// Lessons, answers and keys are read from the pack (`Pack`), never written here. Muted
 /// (`SKApp.make()`, SK-113), English interface, Song ngữ test profile, Reduce Motion. Shots go to
 /// the attachments and, when `SK_SHOT_DIR` is set, to that folder. Run once on iPhone 16.
@@ -97,6 +108,20 @@ final class SK102ScientistTopic1UITests: XCTestCase {
         XCTAssertGreaterThanOrEqual(gap, 0, "the VI subtitle ends above the bottom row: \(line)")
         XCTAssertLessThanOrEqual(card.frame.maxY, next.frame.minY + 0.5, "the card ends above the bottom row: \(line)")
         XCTAssertTrue(vi.isHittable, "the subtitle is on screen")
+    }
+
+    // MARK: - SK-133
+
+    func testLesson5ToReward() throws {
+        let lesson = try lesson(5)
+        XCTAssertFalse(lesson.hasExperiment)
+        XCTAssertEqual(lesson.playLayout, "stack", "lesson 5 plays a stack board")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "multi_choice" }, "lesson 5 has a multi_choice question")
+        play(lesson, shotPrefix: "sk133-l5")
+    }
+
+    func testEveryParagraphWithVIFits() throws {
+        PackPlay.expectEveryParagraphFits(pack, defaultTopic: Self.topicKey, test: self, shotPrefix: "sk133-fit")
     }
 
     // MARK: - One lesson, Khởi động to Thưởng
@@ -432,6 +457,37 @@ enum PackPlay {
             fits.append(ReadFit(paragraph: number, gap: gap, fits: fit, line: text))
         }
         return fits
+    }
+
+    /// SK-130, SK-133: `readFit` on every paragraph of every lesson of a Scientist topic, then a
+    /// summary tightest first (attached as `<shotPrefix>-summary`); one failure per paragraph that
+    /// needs a scroll at the default text size. The runner's environment may narrow it
+    /// (`TEST_RUNNER_` prefix on xcodebuild's command line): `SK_FIT_TOPIC=<syllabus key>` (default
+    /// `defaultTopic`), `SK_FIT_LESSONS=1,3` (default every lesson).
+    static func expectEveryParagraphFits(_ pack: Pack, defaultTopic: String, test: XCTestCase, shotPrefix: String,
+                                         file: StaticString = #filePath, line: UInt = #line) {
+        test.continueAfterFailure = true
+        let environment = ProcessInfo.processInfo.environment
+        let topic = environment["SK_FIT_TOPIC"].flatMap { $0.isEmpty ? nil : $0 } ?? defaultTopic
+        let only = Set((environment["SK_FIT_LESSONS"] ?? "").split(separator: ",").compactMap { Int($0.trimmingCharacters(in: .whitespaces)) })
+        let lessons = pack.lessons(ofTopic: topic).filter { only.isEmpty || only.contains($0.number) }
+        XCTAssertFalse(lessons.isEmpty, "no lesson of \(topic) \(only.sorted()) in content/.build/pack", file: file, line: line)
+        var measured: [ReadFit] = []
+        for (number, lesson) in lessons where lesson.paragraphCount > 0 {
+            measured += readFit(lesson, name: "\(topic) lesson \(number)", test: test, shotPrefix: "\(shotPrefix)-l\(number)",
+                                file: file, line: line)
+        }
+        XCTAssertFalse(measured.isEmpty, "no paragraph measured", file: file, line: line)
+        let summary = "SK102 fit summary, \(measured.count) paragraphs, tightest first:\n"
+            + measured.sorted { $0.gap < $1.gap }.map(\.line).joined(separator: "\n")
+        print(summary)
+        let attachment = XCTAttachment(string: summary)
+        attachment.name = "\(shotPrefix)-summary"
+        attachment.lifetime = .keepAlways
+        test.add(attachment)
+        for fit in measured where !fit.fits {
+            XCTFail("needs a scroll at the default text size: \(fit.line)", file: file, line: line)
+        }
     }
 
     static func shot(_ test: XCTestCase, _ name: String) {

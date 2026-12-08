@@ -20,19 +20,20 @@ vi: Từ "Trái Đất ở giữa" tới "Mặt Trời ở giữa"
 ## Mục tiêu
 en: I can explain how new evidence changed our model of the Solar System.
 vi: Em giải thích được bằng chứng mới đã đổi mô hình Hệ Mặt Trời của con người thế nào.
-> G2: bài xoay quanh **ý và bằng chứng**, không xoay quanh một nhà khoa học. Tên người (Tô-lê-mê, Cô-péc-ních, Ga-li-lê, Niu-tơn, A-rít-tác) **chỉ ở phần Đọc**; Khởi động, Chơi, Quiz, câu hỏi mở, Từ vựng, Thưởng không có tên người.
+> G2: bài xoay quanh **ý và bằng chứng**, không xoay quanh một nhà khoa học. Tên người **chỉ ở `fact` đoạn ba** (A-rít-tác; SK-133 bỏ Tô-lê-mê, Cô-péc-ních, Ga-li-lê, Niu-tơn khỏi lời đọc); Khởi động, Chơi, Quiz, câu hỏi mở, Từ vựng, Thưởng không có tên người.
 > Stage `apply`: bé dùng điều đã học (Trái Đất tự quay ở bài 4, trọng lực ở bài 2 và 3) để đánh giá bằng chứng. Kỹ năng Scientist mục 9: bằng chứng ủng hộ hay bác bỏ, dùng mô hình để giải thích.
 > Không dạy: ngoại luân (epicycle), mô hình Tycho Brahe, quỹ đạo elip của Kepler, thị sai sao. Tránh kể chuyện xử án, tôn giáo (chủ đề nhạy cảm).
 
 ## Ý chính
-1.en: Long ago, most people thought the Sun and planets circled a still Earth.
-1.vi: Ngày xưa, phần lớn mọi người nghĩ Mặt Trời và các hành tinh quay quanh một Trái Đất đứng yên.
-2.en: Telescopes found evidence that not everything circles Earth.
-2.vi: Kính thiên văn tìm ra bằng chứng rằng không phải mọi thứ đều quay quanh Trái Đất.
+1.en: Long ago, people thought everything circled a still Earth.
+1.vi: Ngày xưa, người ta nghĩ mọi thứ quay quanh một Trái Đất đứng yên.
+2.en: Looking with a new tool, people found moons circling Jupiter, not Earth.
+2.vi: Nhìn bằng dụng cụ mới, người ta thấy các mặt trăng quay quanh Sao Mộc, chứ không quanh Trái Đất.
 3.en: Scientists change their ideas when strong new evidence appears.
 3.vi: Nhà khoa học đổi ý khi có bằng chứng mới vững chắc.
-> Từ cụ thể tới trừu tượng: một mô hình cụ thể ngày xưa → bằng chứng cụ thể (mặt trăng của Sao Mộc) → luật chung của khoa học. Câu EN dài nhất mười ba từ.
-> Ghép với câu đầu mỗi đoạn đọc (đếm tay): ý một ↔ đoạn hai ("Long ago, many people built a model with Earth still in the middle.": long, ago, people, earth, still); ý hai ↔ đoạn bốn ("Then the telescope brought new evidence.": telescope, evidence); ý ba ↔ đoạn năm ("So scientists slowly changed their ideas.": scientist, change, idea). Máy đếm lại.
+> K1–K16 (SK-133, 08/12, vòng 2, nháp AI): bậc viết lại chữ (trượt 4 tiêu chí nặng: K1, K3, K4, K5); trước trượt 8/16 (K1 K3 K4 K5 K6 K13 K15 K16) → sau 0/16; K14 = 2 (telescope, theory; `evidence` đã học ở bài 1, `model` ở bài 6 "scale model"; tên người chỉ còn ở `fact`); K8: ba ý EN 9 · 12 · 9 từ, không thuật ngữ mới; K10: mọi câu trỏ đoạn đọc (q3 bỏ số "bốn trăm năm"); K13: giải thích có "so/vì" hoặc so sánh (xe vượt xe, cây nhìn từ ô tô, Mặt Trăng); K16: đoạn đọc không còn con số nào (số năm bỏ; số lớn chỉ còn trong `fact`, có mốc "hơn hai nghìn năm").
+> Từ cụ thể tới trừu tượng: một mô hình cụ thể ngày xưa → bằng chứng cụ thể (mặt trăng của Sao Mộc) → luật chung của khoa học. G2: đoạn đọc bỏ tên người (chỉ nói "ai đó", "người ta") để bài xoay quanh ý và bằng chứng; tên A-rít-tác ở lại `fact`.
+> Ghép với câu đầu mỗi đoạn đọc (đếm tay): ý một ↔ đoạn hai ("Long ago, people built a picture with Earth still in the middle.": long, ago, people, earth, still); ý hai ↔ đoạn bốn ("Then people looked at the sky with a new tool.": look, people, new, tool); ý ba ↔ đoạn năm ("So scientists slowly changed their ideas.": scientist, change, idea). Đoạn một, ba không ghép ý chính. Máy đếm lại (`validate --key-points`).
 
 ## Khởi động
 
@@ -75,8 +76,8 @@ image.alt.vi: Hành tinh rất lớn có sọc và một vết đỏ
 answer: false
 hint.en: Think about the giant planets past Mars.
 hint.vi: Em nghĩ tới các hành tinh khổng lồ ở xa hơn Sao Hoả.
-explanation_correct.en: Jupiter is the biggest planet, made mostly of gas and liquid.
-explanation_correct.vi: Sao Mộc là hành tinh lớn nhất, phần lớn là khí và chất lỏng.
+explanation_correct.en: Jupiter is the biggest planet, mostly gas. So it is not small or rocky.
+explanation_correct.vi: Sao Mộc là hành tinh lớn nhất và phần lớn là khí, nên nó không nhỏ và không phải đá.
 explanation_wrong.en: Jupiter is a giant planet, much bigger than Earth, with no solid ground.
 explanation_wrong.vi: Sao Mộc là hành tinh khổng lồ, to hơn Trái Đất rất nhiều, không có mặt đất rắn.
 feedback_true.en: Jupiter is a giant. It is much bigger than Earth and has no rocky ground.
@@ -96,10 +97,10 @@ image.alt.en: Dark space with a few stars
 image.alt.vi: Vũ trụ tối có vài ngôi sao
 hint.en: Remember the model you made in the last lesson.
 hint.vi: Em nhớ lại mô hình em làm ở bài trước nhé.
-explanation_correct.en: Yes. The Sun is about one hundred and nine times wider than Earth.
-explanation_correct.vi: Đúng rồi. Mặt Trời rộng gấp chừng một trăm lẻ chín lần Trái Đất.
-explanation_wrong.en: The answer is a football. If Earth is a seed, the Sun is a football.
-explanation_wrong.vi: Đáp án là quả bóng đá. Nếu Trái Đất là một hạt nhỏ thì Mặt Trời là quả bóng đá.
+explanation_correct.en: Yes. A row of Earths spans the Sun. So next to a seed Earth, the Sun is a football.
+explanation_correct.vi: Đúng rồi. Cả một hàng Trái Đất xếp vừa Mặt Trời, nên bên cạnh Trái Đất bằng hạt nhỏ, Mặt Trời là quả bóng đá.
+explanation_wrong.en: The Sun is about one hundred and nine seeds wide. So it is as big as a football.
+explanation_wrong.vi: Mặt Trời rộng chừng một trăm lẻ chín hạt, nên to cỡ một quả bóng đá.
 > Thêm 02/12 (SK-102, pm chốt lượt 6): ôn bài 6 (mô hình tỉ lệ: Trái Đất hạt nhỏ khoảng hai mi-li-mét, Mặt Trời quả bóng đá), khoảng một ngày sau. Khác câu q2 bài 6 (ở đó Trái Đất là quả bóng, hỏi cỡ Mặt Trăng). Bốn hình mượn câu q2 bài 6 (hình câu hỏi quả bóng đá và ba lựa chọn), đều là ảnh chụp; hình câu hỏi trung tính, app ẩn.
 > [CẦN KIỂM] Như bài 6: Trái Đất hai mi-li-mét thì Mặt Trời khoảng hai mươi hai xăng-ti-mét, cỡ bóng đá số năm; quả chanh khoảng sáu xăng-ti-mét, quả nho khoảng hai xăng-ti-mét, hạt gạo khoảng sáu mi-li-mét.
 
@@ -143,45 +144,46 @@ image.alt.vi: Hạt gạo trắng chụp cận
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười lăm từ EN (đếm tay: ba mươi bảy, bốn mươi tám, bốn mươi tám, bốn mươi ba, ba mươi chín), mỗi câu tối đa mười bốn từ. Ký tự (bỏ `**`, đếm tay): EN dài nhất khoảng hai trăm sáu mươi chín (đoạn hai), VI dài nhất khoảng hai trăm sáu mươi sáu (đoạn năm); trong mức.
-> Mạch: điều mắt thấy (mọi thứ như quay quanh ta) → mô hình Trái Đất ở giữa → điều lạ (Sao Hoả đi lùi) và ý mới Mặt Trời ở giữa → bằng chứng từ kính thiên văn → ý mới thắng dần; khoa học đổi ý theo bằng chứng.
-> Dừng lại nghĩ sau đoạn ba: bé đoán kính thiên văn có thể thấy gì nếu không phải mọi thứ quay quanh Trái Đất; đoạn bốn trả lời. Không chấm.
-> Từ in đậm: model (đoạn hai), telescope, evidence (đoạn bốn), theory (đoạn năm). Mỗi từ một lần.
-> Tên người chỉ ở đây (G2, ghi chú ở `_topic.md`). Đọc tên bằng giọng VI: Tô-lê-mê, Cô-péc-ních, Ga-li-lê, Niu-tơn, A-rít-tác (cần nghe thử).
+> Câu hỏi trục: Why did people stop thinking that everything circles Earth? · Vì sao người ta thôi nghĩ rằng mọi thứ quay quanh Trái Đất?
+> SK-133 (08/12): viết lại chữ năm đoạn theo K1–K16; ảnh, Dừng lại nghĩ, Chơi giữ. Năm đoạn, hai trăm mười ba từ EN (đếm tay: bốn mươi mốt, bốn mươi, bốn mươi bảy, bốn mươi sáu, ba mươi chín), câu dài nhất mười hai từ. Ký tự (bỏ `**`, đếm tay, máy đếm lại): EN dài nhất khoảng hai trăm năm mươi lăm (đoạn bốn), VI dài nhất khoảng hai trăm năm mươi ba (đoạn bốn).
+> Mạch: điều mắt thấy, và câu hỏi "có đúng vậy không?" (một) → mô hình Trái Đất ở giữa (hai) → điều lạ (Sao Hoả đi lùi) và ý mới Mặt Trời ở giữa, so với xe vượt xe (ba) → dụng cụ mới cho bằng chứng (bốn) → ý mới thắng dần, trả lời câu hỏi trục: bằng chứng mới vững chắc làm khoa học đổi ý (năm).
+> Dừng lại nghĩ sau đoạn ba: bé đoán dụng cụ mới có thể cho thấy gì nếu không phải mọi thứ quay quanh Trái Đất; đoạn bốn trả lời. Không chấm.
+> Từ in đậm: model (đoạn hai), telescope (đoạn bốn), evidence, theory (đoạn năm). Mỗi từ một lần.
+> G2 (SK-133): đoạn đọc không còn tên người nào (Tô-lê-mê, Cô-péc-ních, Ga-li-lê, Niu-tơn bỏ; chỉ nói "ai đó", "người ta"); tên A-rít-tác ở lại `fact` đoạn ba (đọc tên bằng giọng VI, cần nghe thử). Số năm bỏ khỏi lời đọc (K16).
 
 ### read
 id: 583d2c6e-088b-4f4e-bf7d-b93e78934258
 type: read_passage
 version: 1
 stop.after: 3
-stop.question.en: If not everything circles Earth, what could a telescope find?
-stop.question.vi: Nếu không phải mọi thứ đều quay quanh Trái Đất, kính thiên văn có thể thấy gì?
+stop.question.en: If not everything circles Earth, what could a new tool show?
+stop.question.vi: Nếu không phải mọi thứ đều quay quanh Trái Đất, một dụng cụ mới có thể cho thấy gì?
 
 #### paragraph read_p1
-text.en: Watch the sky for a day. The Sun rises, crosses the sky and sets. At night, the stars move too. Earth feels still under your feet. So it is easy to think that everything moves around us.
-text.vi: Em hãy để ý bầu trời suốt một ngày. Mặt Trời mọc, đi ngang bầu trời rồi lặn. Ban đêm, các vì sao cũng di chuyển. Dưới chân em, Trái Đất có vẻ đứng yên. Vì vậy rất dễ nghĩ rằng mọi thứ đều quay quanh ta.
+text.en: Watch the sky for a day. The Sun rises, crosses the sky and sets. At night, the stars move too. Earth feels still under your feet. So it is easy to think that everything moves around us. But is that true?
+text.vi: Em hãy để ý bầu trời suốt một ngày. Mặt Trời mọc, đi ngang bầu trời rồi lặn. Ban đêm, các vì sao cũng di chuyển. Dưới chân em, Trái Đất có vẻ đứng yên. Vì vậy rất dễ nghĩ rằng mọi thứ đều quay quanh ta. Nhưng có đúng vậy không?
 image.brief: [ảnh] Ảnh phơi sáng lâu vệt sao (star trails): các vệt sáng cong đồng tâm quanh một điểm trên trời đêm, phía dưới là dãy đồi hay cây tối; không người, không lều, không đèn xe, không nhà làm chủ thể, không chữ, không khung ngày giờ. Ảnh Commons CC0 hoặc CC BY, hay ảnh cơ quan nhà nước Mỹ (NPS) phạm vi công cộng. Từ khoá tìm ảnh (EN): star trails long exposure night sky
 image.alt.en: Stars drawing curved trails across the night sky
 image.alt.vi: Các vì sao vẽ thành những vệt cong trên trời đêm
 > "Watch the sky" không bảo nhìn Mặt Trời; câu tả Mặt Trời mọc, lặn là điều bé đã thấy.
 
 #### paragraph read_p2
-text.en: Long ago, many people built a **model** with Earth still in the middle. The Sun, Moon, planets and stars all circled it. Almost two thousand years ago, Ptolemy wrote it down in great detail. For over a thousand years, people used it to predict where planets would appear.
-text.vi: Từ xa xưa, nhiều người dựng một mô hình có Trái Đất đứng yên ở giữa. Mặt Trời, Mặt Trăng, hành tinh và sao đều quay quanh nó. Gần hai nghìn năm trước, Tô-lê-mê ghi lại mô hình này rất tỉ mỉ. Hơn một nghìn năm, người ta dùng nó để đoán vị trí các hành tinh.
+text.en: Long ago, people built a picture with Earth still in the middle. The Sun, Moon, planets and stars all circled it. A picture that explains the sky is a **model**. People used this model to predict where planets would appear.
+text.vi: Ngày xưa, người ta dựng một bức tranh về bầu trời, có Trái Đất đứng yên ở giữa. Mặt Trời, Mặt Trăng, hành tinh và sao đều quay quanh nó. Bức tranh giải thích bầu trời như vậy là một mô hình. Người ta dùng mô hình này để đoán vị trí các hành tinh.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), sơ đồ mô hình Trái Đất ở giữa, khung ba trên hai nằm ngang, nền chàm sẫm: Trái Đất (bộ mảnh chung của Discoverer #7, không châu lục thật) ở chính giữa; quanh đó các dải quỹ đạo kem mảnh đồng tâm, trên đó lần lượt Mặt Trăng xám, vài hành tinh nhỏ nhiều màu, đĩa Mặt Trời vàng hoè; vòng ngoài cùng lấm tấm chấm sao. Không mũi tên, không chữ, không số, không người. Thẻ Chơi `arrange_model` dùng lại (cắt riêng bản vuông).
 image.alt.en: A model with Earth in the middle of everything
 image.alt.vi: Mô hình có Trái Đất ở giữa mọi thứ
-> [CẦN KIỂM] Tô-lê-mê (Claudius Ptolemy) viết bộ *Almagest* khoảng năm một trăm năm mươi sau Công nguyên; mô hình Trái Đất ở giữa được dùng ở châu Âu và Trung Đông tới khoảng thế kỷ mười bảy. Ý Trái Đất ở giữa có ở nhiều nền văn hoá khác. Nguồn (chưa mở): NASA, "Ptolemy" hoặc Library of Congress, "Finding Our Place in the Cosmos: From Galileo to Sagan and Beyond", https://www.loc.gov/collections/finding-our-place-in-the-cosmos-with-carl-sagan/articles-and-essays/modeling-the-cosmos/ .
+> [CẦN KIỂM] Mô hình Trái Đất ở giữa (Tô-lê-mê viết thành bộ *Almagest* khoảng năm một trăm năm mươi sau Công nguyên) được dùng ở châu Âu và Trung Đông tới khoảng thế kỷ mười bảy để đoán vị trí hành tinh. Ý Trái Đất ở giữa có ở nhiều nền văn hoá khác. SK-133: tên người và số năm bỏ khỏi lời đọc (G2, K16); đoạn mở bằng "a picture" rồi mới tới "model" (K1, K3). Nguồn (chưa mở): NASA, "Ptolemy" hoặc Library of Congress, "Finding Our Place in the Cosmos: From Galileo to Sagan and Beyond", https://www.loc.gov/collections/finding-our-place-in-the-cosmos-with-carl-sagan/articles-and-essays/modeling-the-cosmos/ .
 
 #### paragraph read_p3
-text.en: But the planets did odd things. Mars sometimes seemed to loop backwards for weeks. About five hundred years ago, Copernicus tried a bold new idea. Put the Sun in the middle, and let Earth move around it. Then the loops are easy to explain: Earth is passing Mars.
-text.vi: Nhưng các hành tinh có chuyển động lạ. Có lúc Sao Hoả như đi lùi suốt mấy tuần. Khoảng năm trăm năm trước, Cô-péc-ních thử một ý mới táo bạo. Đặt Mặt Trời ở giữa, cho Trái Đất đi quanh nó. Khi đó dễ hiểu vì sao Sao Hoả đi lùi: Trái Đất đang vượt qua nó.
+text.en: But the planets did odd things. Mars sometimes seemed to loop backwards. Then someone tried a bold idea: put the Sun in the middle. Earth moves too, like a fast car passing a slow one. The slow car seems to slide back. So Mars seems to loop.
+text.vi: Nhưng các hành tinh có chuyển động lạ. Có lúc Sao Hoả như đi lùi. Rồi có người thử một ý táo bạo: đặt Mặt Trời ở giữa. Trái Đất cũng chuyển động, như chiếc xe nhanh vượt chiếc xe chậm. Chiếc xe chậm trông như trôi lùi lại. Nên Sao Hoả trông như đi vòng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), bầu trời đêm chàm sẫm trên dải đồi tối: một chuỗi khoảng mười hai chấm đỏ cam (Sao Hoả ở nhiều đêm) đi ngang trời, giữa chuỗi vòng lại thành một nút thắt hình chữ Z hay vòng nhỏ; chấm đầu chuỗi mờ, chấm cuối đậm. Vài chấm sao trắng cố định phía sau. Không mũi tên, không chữ, không số, không người.
 image.alt.en: Mars making a loop across the night sky
 image.alt.vi: Sao Hoả vẽ một vòng lùi trên trời đêm
 fact.en: Over two thousand years ago, Aristarchus already said the Sun was in the middle. Few people believed him.
 fact.vi: Hơn hai nghìn năm trước, A-rít-tác đã nói Mặt Trời ở giữa. Nhưng ít ai tin ông.
-> [CẦN KIỂM] (1) Sao Hoả đi lùi (chuyển động nghịch hành) khoảng hai tháng, mỗi khoảng hai năm hai tháng, khi Trái Đất vượt Sao Hoả. (2) Cô-péc-ních (Nicolaus Copernicus) xuất bản thuyết Mặt Trời ở giữa năm một nghìn năm trăm bốn mươi ba. (3) A-rít-tác (Aristarchus xứ Samos) nêu ý Mặt Trời ở giữa khoảng năm hai trăm bảy mươi trước Công nguyên. Nguồn (chưa mở): NASA Science, "What is retrograde motion?" hoặc NASA Space Place, "Mars in retrograde", https://spaceplace.nasa.gov/ ; NASA, "Nicolaus Copernicus" (trang lịch sử); người duyệt chọn trang. `fact` cho thấy ý đúng mà thiếu bằng chứng thì chưa ai tin: dẫn vào đoạn bốn. Không trùng `fact` thẻ thưởng.
+> [CẦN KIỂM] (1) Sao Hoả đi lùi (chuyển động nghịch hành) khoảng hai tháng, mỗi khoảng hai năm hai tháng, khi Trái Đất vượt Sao Hoả. (2) Cô-péc-ních (Nicolaus Copernicus) xuất bản thuyết Mặt Trời ở giữa năm một nghìn năm trăm bốn mươi ba (SK-133: tên và số năm không còn trong lời đọc, chỉ nói "có người"). So sánh mới: xe nhanh vượt xe chậm thì xe chậm trông như trôi lùi (cách giải thích chuyển động nghịch hành; chỗ giống: cả hai là chuyển động tương đối khi một vật đuổi kịp vật kia). (3) A-rít-tác (Aristarchus xứ Samos) nêu ý Mặt Trời ở giữa khoảng năm hai trăm bảy mươi trước Công nguyên. Nguồn (chưa mở): NASA Science, "What is retrograde motion?" hoặc NASA Space Place, "Mars in retrograde", https://spaceplace.nasa.gov/ ; NASA, "Nicolaus Copernicus" (trang lịch sử); người duyệt chọn trang. `fact` cho thấy ý đúng mà thiếu bằng chứng thì chưa ai tin: dẫn vào đoạn bốn. Không trùng `fact` thẻ thưởng.
 
 #### think read_think_moons
 label.en: Moons circling another planet
@@ -206,16 +208,16 @@ image.alt.vi: Một khoảng trời tối trống trơn
 > Ba lựa chọn tả điều có thể thấy qua kính, không chấm; đoạn bốn trả lời.
 
 #### paragraph read_p4
-text.en: Then the **telescope** brought new **evidence**. About four hundred years ago, Galileo pointed one at Jupiter. He saw four small moons circling Jupiter, not Earth. He also saw Venus change shape like our Moon. That only works if Venus goes around the Sun.
-text.vi: Rồi kính thiên văn mang tới bằng chứng mới. Khoảng bốn trăm năm trước, Ga-li-lê hướng kính về Sao Mộc. Ông thấy bốn mặt trăng nhỏ quay quanh Sao Mộc, chứ không quanh Trái Đất. Ông còn thấy Sao Kim đổi hình như Mặt Trăng. Điều đó chỉ có thể khi Sao Kim đi quanh Mặt Trời.
+text.en: Then people looked at the sky with a new tool. This tool makes far things look near: the **telescope**. It showed four small moons circling Jupiter, not Earth. It also showed Venus changing shape like our Moon. That only works if Venus goes around the Sun.
+text.vi: Rồi người ta nhìn trời bằng một dụng cụ mới. Dụng cụ này làm vật xa trông gần: kính thiên văn. Nó thấy bốn mặt trăng nhỏ quay quanh Sao Mộc, không quanh Trái Đất. Nó còn thấy Sao Kim đổi hình như Mặt Trăng. Điều đó chỉ đúng khi Sao Kim đi quanh Mặt Trời.
 image.brief: [ảnh] Sao Mộc và bốn mặt trăng lớn (Io, Europa, Ganymede, Callisto) chụp qua kính thiên văn nhỏ: Sao Mộc là đĩa sáng có thể thấy vài sọc mờ, bốn chấm sáng nhỏ gần một hàng ngang hai bên, nền đen. Ảnh Commons CC0 hoặc CC BY (ảnh nghiệp dư), hay ảnh NASA phạm vi công cộng. Không chữ, không nhãn tên, không khung ngày giờ (cắt bỏ nếu có). Ảnh designer chọn (02/12 lượt 6, ảnh nghiệp dư phạm vi công cộng) thấy ba mặt trăng (mặt trăng thứ tư khuất hay ở sát Sao Mộc là chuyện thường); cắt khoảng 1,8 trên 1, dùng chung cho câu hỏi mở. Từ khoá tìm ảnh (EN): Jupiter Galilean moons through telescope
 image.alt.en: Jupiter and three tiny moons seen through a telescope
 image.alt.vi: Sao Mộc và ba mặt trăng nhỏ nhìn qua kính thiên văn
 > [CẦN KIỂM] Ga-li-lê (Galileo Galilei) thấy bốn mặt trăng của Sao Mộc tháng Một năm một nghìn sáu trăm mười, và thấy Sao Kim có đủ các pha (kể cả gần tròn) cuối năm đó; đủ pha nghĩa là Sao Kim đi quanh Mặt Trời. Nguồn (chưa mở): NASA Science, "Jupiter Moons", https://science.nasa.gov/jupiter/jupiter-moons/ ; NASA, "Galileo's observations of Venus" (người duyệt chọn trang). Câu hỏi mở dùng lại ảnh này.
 
 #### paragraph read_p5
-text.en: So scientists slowly changed their ideas. Most came to accept the Sun-centred **theory**. Later, Newton showed that gravity holds the planets on their paths. Today, spacecraft check this again and again. Strong new evidence can change any idea in science.
-text.vi: Vì vậy các nhà khoa học dần dần đổi ý. Phần lớn đã chấp nhận thuyết Mặt Trời ở giữa. Sau đó, Niu-tơn chỉ ra trọng lực giữ các hành tinh trên quỹ đạo. Ngày nay, tàu vũ trụ kiểm chứng điều này nhiều lần. Bằng chứng mới vững chắc có thể đổi bất kỳ ý tưởng nào trong khoa học.
+text.en: So scientists slowly changed their ideas. These moons and Venus were strong new **evidence**. Later, people saw that gravity holds the planets on their paths. Many facts now back the Sun-centred **theory**. Strong evidence can change any idea.
+text.vi: Vì vậy các nhà khoa học dần dần đổi ý. Các mặt trăng ấy và Sao Kim là bằng chứng mới vững chắc. Sau đó, người ta thấy trọng lực giữ các hành tinh trên quỹ đạo. Nhiều sự thật nay ủng hộ thuyết Mặt Trời ở giữa. Bằng chứng vững chắc có thể đổi bất kỳ ý tưởng nào.
 image.brief: [ảnh] Trái Đất và Mặt Trăng cùng trong một khung, chụp từ một tàu vũ trụ ở rất xa (ảnh NASA phạm vi công cộng, ví dụ ảnh của tàu Galileo năm một nghìn chín trăm chín mươi hai, tàu OSIRIS-REx hay Juno): hai quả cầu nhỏ trên nền đen. Phóng to kiểm **không thấy vùng Đông Nam Á** (luật quả địa cầu); thấy thì chọn ảnh khác. Không chữ, không logo, không khung số liệu. Từ khoá tìm ảnh (EN): Earth and Moon from spacecraft NASA
 image.alt.en: Earth and the Moon seen from a far spacecraft
 image.alt.vi: Trái Đất và Mặt Trăng chụp từ một tàu vũ trụ ở xa
@@ -331,10 +333,10 @@ sentence.vi: Những điều ta quan sát được, cho biết một ý tưởng
 answers: q1_evidence
 hint.en: Think of what a detective collects to show what really happened.
 hint.vi: Em nghĩ tới thứ thám tử thu thập để chứng tỏ chuyện gì đã xảy ra.
-explanation_correct.en: Yes. Moons circling Jupiter were evidence against the old model.
-explanation_correct.vi: Đúng rồi. Các mặt trăng quay quanh Sao Mộc là bằng chứng chống lại mô hình cũ.
-explanation_wrong.en: The word is evidence. It is what we observe to test an idea.
-explanation_wrong.vi: Từ cần điền là bằng chứng. Đó là điều ta quan sát để kiểm một ý tưởng.
+explanation_correct.en: Yes. Moons seen circling Jupiter were evidence, because they showed that not everything circles Earth.
+explanation_correct.vi: Đúng rồi. Các mặt trăng quay quanh Sao Mộc là bằng chứng, vì chúng cho thấy không phải mọi thứ quay quanh Trái Đất.
+explanation_wrong.en: The word is evidence. We observe it to test an idea, like the moons seen around Jupiter.
+explanation_wrong.vi: Từ cần điền là bằng chứng. Ta quan sát nó để kiểm một ý tưởng, như các mặt trăng thấy quanh Sao Mộc.
 > Câu Từ mới (SK-047): ô trống là từ core `evidence`; câu không chứa gốc từ. Bốn thẻ là bốn từ core của bài, danh từ. `evidence` không đếm được, ba từ kia số ít: cùng là danh từ chỉ khái niệm, chấp nhận (ghi cho người duyệt).
 
 #### bank q1_evidence
@@ -384,10 +386,10 @@ image.alt.vi: Sao Hoả vẽ một vòng lùi trên trời đêm
 answer: q2_earth_middle, q2_sun_middle, q2_jupiter_moons, q2_gravity
 hint.en: Think about what needed a telescope, and what came before telescopes.
 hint.vi: Em nghĩ xem điều nào cần kính thiên văn, điều nào có từ trước khi có kính.
-explanation_correct.en: Yes. Each step built on the one before it.
-explanation_correct.vi: Đúng rồi. Mỗi bước dựa trên bước trước nó.
-explanation_wrong.en: Earth in the middle, then the Sun, then Jupiter's moons, then gravity.
-explanation_wrong.vi: Trái Đất ở giữa, rồi Mặt Trời ở giữa, rồi mặt trăng Sao Mộc, rồi trọng lực.
+explanation_correct.en: Yes. Seeing the moons needed a telescope, so it came after the Sun idea. Gravity came last.
+explanation_correct.vi: Đúng rồi. Thấy các mặt trăng cần kính thiên văn, nên nó đến sau ý Mặt Trời ở giữa. Trọng lực đến cuối cùng.
+explanation_wrong.en: Earth in the middle, then the Sun, then Jupiter's moons, then gravity. Moons needed a telescope, so they came later.
+explanation_wrong.vi: Trái Đất ở giữa, rồi Mặt Trời ở giữa, rồi mặt trăng Sao Mộc, rồi trọng lực. Mặt trăng cần kính thiên văn, nên đến sau.
 > DOK 2: xếp ý và phát hiện theo thời gian bằng lập luận (mặt trăng Sao Mộc cần kính thiên văn; trọng lực giải thích vì sao các hành tinh đi quanh Mặt Trời, nên đến sau ý Mặt Trời ở giữa). Nhãn không có tên người (G2). Thẻ dọc khoảng 0,72 trên 1, vẽ riêng (không trỏ `same_as` tới hình ngang của phần Đọc, luật khung 2). `order_sequence` không có `feedback`; app đọc `hint`.
 > [CẦN KIỂM] Mốc: Tô-lê-mê khoảng năm một trăm năm mươi; Cô-péc-ních năm một nghìn năm trăm bốn mươi ba; Ga-li-lê năm một nghìn sáu trăm mười; Niu-tơn năm một nghìn sáu trăm tám mươi bảy. Nguồn như đoạn hai tới năm.
 
@@ -432,10 +434,10 @@ image.alt.en: Bright planets in the night sky over hills
 image.alt.vi: Các hành tinh sáng trên trời đêm, trên dãy đồi
 hint.en: Think about what you can see with no tools at all.
 hint.vi: Em nghĩ xem không cần dụng cụ gì thì mắt thấy được gì.
-explanation_correct.en: Yes. Everything seems to circle us, and Earth feels still.
-explanation_correct.vi: Đúng rồi. Mọi thứ như quay quanh ta, còn Trái Đất có vẻ đứng yên.
-explanation_wrong.en: The answer is the Sun's daily path. It looks like the Sun moves.
-explanation_wrong.vi: Đáp án là đường đi hằng ngày của Mặt Trời. Trông như Mặt Trời di chuyển.
+explanation_correct.en: Yes. The Sun and stars seem to circle us, and Earth feels still. So the idea seemed right.
+explanation_correct.vi: Đúng rồi. Mặt Trời và sao như quay quanh ta, còn Trái Đất có vẻ đứng yên, nên ý đó có vẻ đúng.
+explanation_wrong.en: The Sun seems to cross the sky each day, so people thought it circled Earth.
+explanation_wrong.vi: Mặt Trời như đi ngang bầu trời mỗi ngày, nên người xưa nghĩ nó quay quanh Trái Đất.
 > DOK 2: giải thích vì sao một mô hình sai vẫn có vẻ hợp lý (đoạn một). Hình câu hỏi ẩn (mọi lựa chọn có hình), không hiện hai lần trong lượt dù q1 cũng dùng.
 
 #### option q3_sun_moves
@@ -448,8 +450,8 @@ image.alt.vi: Mặt Trời ở năm chỗ dọc một cung trên trời
 
 #### option q3_telescope
 correct: false
-feedback.en: There were no telescopes then. They came about four hundred years ago.
-feedback.vi: Hồi đó chưa có kính thiên văn. Kính ra đời chừng bốn trăm năm trước.
+feedback.en: Telescopes came later. At first, people used only their eyes.
+feedback.vi: Kính thiên văn ra đời sau đó. Lúc đầu, người ta chỉ dùng mắt.
 label.en: Telescopes showed it
 label.vi: Kính thiên văn cho thấy như vậy
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), một kính thiên văn nhỏ đặt trên bàn gỗ cạnh cửa sổ, ngoài cửa sổ là trời đêm. Khác hình `arrange_test` (ngoài trời, chân đỡ cao). Không người, không tay, không chữ, không mũi tên.
@@ -488,10 +490,10 @@ image.alt.en: Venus as a crescent, a half and nearly round
 image.alt.vi: Sao Kim lúc lưỡi liềm, bán nguyệt và gần tròn
 hint.en: Think about what makes our Moon change shape.
 hint.vi: Em nghĩ xem điều gì làm Mặt Trăng đổi hình.
-explanation_correct.en: Yes. As Venus circles the Sun, we see different parts of its lit side.
-explanation_correct.vi: Đúng rồi. Khi Sao Kim đi quanh Mặt Trời, ta thấy những phần khác nhau của nửa được chiếu sáng.
-explanation_wrong.en: The answer is that Venus goes around the Sun.
-explanation_wrong.vi: Đáp án là Sao Kim đi quanh Mặt Trời.
+explanation_correct.en: Yes. Like the Moon, Venus shows different parts of its lit side. That happens as it circles the Sun.
+explanation_correct.vi: Đúng rồi. Như Mặt Trăng, Sao Kim cho ta thấy những phần khác nhau của nửa sáng khi nó đi quanh Mặt Trời.
+explanation_wrong.en: Venus changes shape like the Moon, because it goes around the Sun.
+explanation_wrong.vi: Sao Kim đổi hình như Mặt Trăng, vì nó đi quanh Mặt Trời.
 > DOK 2: áp cách giải thích tuần trăng (Discoverer *Hệ Mặt Trời* bài 4) vào Sao Kim. Hình câu hỏi ẩn; `alt` tả hình dạng, không tả lý do.
 
 #### option q4_around_sun
@@ -546,8 +548,8 @@ hint.en: Look for something the old model says should never happen.
 hint.vi: Em tìm điều mà mô hình cũ nói là không bao giờ xảy ra.
 explanation_correct.en: Yes. Jupiter's moons circle Jupiter, so not everything circles Earth.
 explanation_correct.vi: Đúng rồi. Các mặt trăng của Sao Mộc quay quanh Sao Mộc, nên không phải mọi thứ đều quay quanh Trái Đất.
-explanation_wrong.en: The answer is moons circling Jupiter. The old model could not explain them.
-explanation_wrong.vi: Đáp án là các mặt trăng quay quanh Sao Mộc. Mô hình cũ không giải thích được điều đó.
+explanation_wrong.en: The answer is moons circling Jupiter. They circle Jupiter, not Earth, so the old model could not explain them.
+explanation_wrong.vi: Đáp án là các mặt trăng quay quanh Sao Mộc. Chúng quay quanh Sao Mộc chứ không quanh Trái Đất, nên mô hình cũ không giải thích được.
 > DOK 3: "bằng chứng nào bác ý này" (syllabus-progression mục 7). Ba lựa chọn sai đều là điều có thật, nhưng hợp với cả hai mô hình, nên không phân định được; mỗi `feedback` nói đúng điều này. Hình câu hỏi ẩn; `alt` không gọi tên đáp án.
 
 #### option q5_jupiter
@@ -609,15 +611,15 @@ answer: false
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), buổi chiều: đĩa Mặt Trời vàng cam ở thấp, sát đỉnh dải đồi bên phải, trời cam hồng. Khác `q5_sunrise` (bên trái, trời cam nhạt, nửa đĩa). Không người, không chữ, không mũi tên.
 image.alt.en: The Sun low over the hills in the evening
 image.alt.vi: Mặt Trời ở thấp trên dãy đồi lúc chiều
-hint.en: Think about how trees seem to move past when you ride in a car.
-hint.vi: Em nghĩ xem khi ngồi trên ô tô, hàng cây bên đường như đang chạy lùi thế nào.
-explanation_correct.en: The Sun only seems to move. Earth spins, and Earth goes around the Sun.
-explanation_correct.vi: Mặt Trời chỉ trông như di chuyển. Trái Đất tự quay, và Trái Đất đi quanh Mặt Trời.
-explanation_wrong.en: Earth's spin makes the Sun seem to move. Earth goes around the Sun.
-explanation_wrong.vi: Trái Đất tự quay làm Mặt Trời trông như di chuyển. Trái Đất đi quanh Mặt Trời.
+hint.en: Think of a fast car passing a slow car. How does the slow car look?
+hint.vi: Em nghĩ tới chiếc xe nhanh vượt chiếc xe chậm. Chiếc xe chậm trông thế nào?
+explanation_correct.en: Earth spins, so the Sun seems to move, like a car you pass.
+explanation_correct.vi: Trái Đất tự quay, nên Mặt Trời chỉ trông như di chuyển, như chiếc xe em vừa vượt qua.
+explanation_wrong.en: Earth's spin makes the Sun seem to move, like a slow car you pass.
+explanation_wrong.vi: Trái Đất tự quay làm Mặt Trời trông như di chuyển, như chiếc xe chậm em vừa vượt qua.
 feedback_true.en: A spinning Earth would make the Sun seem to move in the same way.
 feedback_true.vi: Trái Đất tự quay cũng làm Mặt Trời trông như di chuyển y như vậy.
-> DOK 3: bắt lỗi suy luận "thấy chuyển động nên vật đó chuyển động" (ý sai `sun_circles_earth`, chính ý của người xưa ở đoạn một). Gợi ý trỏ một cảnh quen (ngồi xe thấy cây chạy lùi), không nói đáp án. `explanation_correct` đứng một mình được.
+> DOK 3: bắt lỗi suy luận "thấy chuyển động nên vật đó chuyển động" (ý sai `sun_circles_earth`, chính ý của người xưa ở đoạn một). Gợi ý trỏ hình ảnh xe nhanh vượt xe chậm của đoạn ba, không nói đáp án. `explanation_correct` đứng một mình được.
 
 ## Câu hỏi mở
 
@@ -750,6 +752,6 @@ image.alt.vi: Một mặt trăng xám nâu có những mảng sáng
 - **`order_sequence` của chủ đề:** câu q2 (pm chốt đặt ở bài 7); bài 3 câu q4 cũng là `order_sequence`, nên `topic.required_formats` đủ kể cả khi một trong hai bài đổi.
 - **Tham chiếu:** `misconception: sun_circles_earth` (q6) → `_topic.md`. `recall_from.lesson`: `he-mat-troi-va-trong-luc/vi-sao-co-mua`, `he-mat-troi/cac-hanh-tinh-khong-lo`. Ảnh mượn: bài 4 (`q1_axis`), `he-mat-troi/cac-hanh-tinh-da` (`tray_jupiter`).
 - **Màn Chơi, ví dụ để kiểm:** ô một có sẵn "Watch the planets move". Bản đặt sai cho lần kiểm tra một: đổi chỗ `arrange_test` và `arrange_evidence` → hai thẻ đó về kho, ô hai, năm khoá; bé bấm loa ở `arrange_evidence` nghe "Looking with a new tool can turn up something unexpected." Lần hai đặt đúng → `messages.done`.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 37 · 48 · 48 · 43 · 39 = 215; câu Dừng lại nghĩ 10; lựa chọn tối đa 4 từ; `fact` hai câu, mười bốn và bốn từ; câu hỏi mở 11; câu mẫu 24; ý dài nhất 5. Câu EN dài nhất 14 từ.
-- **Giọng đọc:** VI không chữ số. Tên người viết phiên âm cho giọng VI (Tô-lê-mê, Cô-péc-ních, Ga-li-lê, Niu-tơn, A-rít-tác) và tên mặt trăng Ga-ni-mét: nghe thử từng tên; nếu giọng đọc lạ thì biên tập đổi cách viết. EN nghe thử "Ptolemy", "Copernicus", "Galileo", "Aristarchus", "Ganymede", "Sun-centred".
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 41 · 40 · 47 · 46 · 39 = 213 (SK-133); câu Dừng lại nghĩ 11; lựa chọn tối đa 4 từ; `fact` hai câu, mười bốn và bốn từ; câu hỏi mở 11; câu mẫu 24; ý dài nhất 5. Câu trong đoạn đọc dài nhất 12 từ.
+- **Giọng đọc:** VI không chữ số. Tên A-rít-tác (`fact`) và tên mặt trăng Ga-ni-mét (Thưởng): nghe thử; nếu giọng đọc lạ thì biên tập đổi cách viết. EN nghe thử "Aristarchus", "Ganymede", "Sun-centred".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** model, predict, appear, odd, loop, backwards, bold, telescope, evidence, phases, theory, accept, spacecraft, Sun-centred, Earth-centred, unexpected, detective, observe.

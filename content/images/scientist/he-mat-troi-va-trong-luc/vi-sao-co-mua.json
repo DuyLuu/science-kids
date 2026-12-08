@@ -450,12 +450,6 @@
     "vocab.equator": {
       "same_as": "q1.q1_equator"
     },
-    "vocab.season": {
-      "same_as": "learn.read.read_p1"
-    },
-    "vocab.slant": {
-      "same_as": "q3.q3_slant"
-    },
     "reward.midnight_sun": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Midnight_sun_and_sea_ice_(51356505657).jpg",

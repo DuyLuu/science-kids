@@ -99,32 +99,13 @@ function stackBg() {
 }
 
 // ---------------------------------------------------------------------------
-// q1 (4:3, nội dung trong hình vuông giữa vì thẻ từ cắt 1:1): quỹ đạo hành tinh xanh, thiên hà, biển–trời, cây và bóng.
+// q1 (4:3, nội dung trong hình vuông giữa vì thẻ từ cắt 1:1): quỹ đạo hành tinh xanh, thiên hà. SK-133 (08/12): bỏ hai thẻ nhiễu biển–trời, cây và bóng; q1_force, q1_mass dùng lại ảnh thật của bài 2.
 function q1Orbit() {
   const { W, H } = Q43;
   const cx = 512, cy = 384, r = 230;
   return doc(W, H, starField({ W, H, stars: [[180, 110, 12, "star"], [850, 640, 13, "star"], [860, 120, 4, "dot"], [170, 650, 4, "dot"], [512, 60, 4, "dot"]] }) + orbitBand({ cx, cy, r, w: 10, opacity: 0.55 }) + sunDisc({ cx, cy, r: 58, rays: 12 }) + greenPlanet(...at(cx, cy, r, 32), 30), { seed: 5 });
 }
 const q1Galaxy = () => doc(Q43.W, Q43.H, starField({ W: Q43.W, H: Q43.H, stars: [[150, 110, 11, "star"], [880, 650, 12, "star"], [880, 120, 4, "dot"], [140, 660, 4, "dot"]] }) + galaxy(512, 384, 330), { seed: 5 });
-function q1Horizon() {
-  const { W, H } = Q43;
-  return docLight(W, H, rect(0, 0, W, H, K.sky) + gD(rect(-10, 260, W + 20, 140, K.skyPale), "paperCut") + dayCloud(360, 150, 230, 3) + flatSea(W, H, 400, 3));
-}
-function q1Shadow() {
-  const { W, H } = Q43;
-  const gy = 470;
-  let s = rect(0, 0, W, H, "#C9D9DE") + gD(rect(-10, 300, W + 20, 180, "#E5D7B4"), "paperCut");
-  s += sunSky(190, 330, 46, { rays: 10, rayLen: 0.35 });
-  s += gD(P(tornBand(-10, W + 10, gy, H + 10, 4, 61, 80), K.grassTop), "paperFlat");
-  s += gD(P(tornBand(-10, W + 10, gy + 60, H + 10, 5, 62, 90), K.grass), "paperFlat");
-  const tx = 420, ty = gy + 150;
-  // bóng cây: thân bóng dài và tán bóng tròn méo, đổ sang phải, xanh sẫm trong mờ (nằm trên cỏ)
-  const sh = `M${tx - 14} ${ty} L${tx + 330} ${ty - 22} Q${tx + 470} ${ty - 70} ${tx + 560} ${ty - 30} Q${tx + 600} ${ty + 30} ${tx + 470} ${ty + 34} Q${tx + 400} ${ty + 30} ${tx + 330} ${ty + 4} L${tx + 14} ${ty + 12} Z`;
-  s += gD(pD(sh, K.grassDeep, ' opacity="0.8"'), "paperCut");
-  s += leafyTree(tx, ty + 6, 330, 8);
-  return docLight(W, H, s);
-}
-
 // ---------------------------------------------------------------------------
 // q2 (4:5): Mặt Trời giữa, dải quỹ đạo; hành tinh xanh lá với bốn bản mờ.
 const Q2 = { cx: 410, cy: 512, r: 270 };
@@ -224,8 +205,6 @@ await run([
   [`${L}.arrange.background_image`, stackBg],
   [`${L}.q1.q1_orbit`, q1Orbit],
   [`${L}.q1.q1_galaxy`, q1Galaxy],
-  [`${L}.q1.q1_horizon`, q1Horizon],
-  [`${L}.q1.q1_shadow`, q1Shadow],
   [`${L}.q2.q2_both`, () => q2("both")],
   [`${L}.q2.q2_pull_only`, () => q2("pull")],
   [`${L}.q2.q2_speed_only`, () => q2("speed")],

@@ -369,9 +369,6 @@
     "vocab.atmosphere": {
       "same_as": "q1.q1_atmosphere"
     },
-    "vocab.frozen": {
-      "same_as": "learn.read.read_think_ice"
-    },
     "vocab.rover": {
       "own": {
         "file": "content/images/own/he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong.vocab.rover.jpg",

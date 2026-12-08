@@ -25,14 +25,16 @@ vi: Em giải thích được trọng lực giữ các hành tinh đi quanh Mặ
 > Không dạy: quỹ đạo hình elip, định luật Kepler, công thức, vận tốc vũ trụ, thuỷ triều (bài 5), kích thước và khoảng cách thật (bài 6). Không có thí nghiệm (quả bóng buộc dây ở đoạn hai là thí nghiệm nghĩ trong đầu: quay bóng buộc dây trong nhà dễ va người, đồ vật).
 
 ## Ý chính
-1.en: A moving planet would fly off in a straight line if nothing pulled it.
-1.vi: Nếu không có gì kéo, một hành tinh đang chuyển động sẽ bay thẳng đi.
-2.en: The Sun's gravity pulls each planet inwards, bending its path into an orbit.
-2.vi: Trọng lực của Mặt Trời kéo mỗi hành tinh vào trong, uốn đường đi thành quỹ đạo.
-3.en: Gravity shapes paths all through space, for moons, planets and stars.
-3.vi: Trọng lực uốn đường đi của mặt trăng, hành tinh và cả các ngôi sao khắp vũ trụ.
-> Từ cụ thể tới trừu tượng: điều xảy ra khi không có lực kéo → lực kéo cộng tốc độ thành quỹ đạo → một quy luật cho mọi tầng của vũ trụ. Mỗi câu EN tối đa mười bốn từ.
-> Ghép ý chính với đoạn đọc (tính tay, chờ `validate --key-points`): ý một ↔ đoạn ba (fly, straight, line, pull, planet); ý hai ↔ đoạn bốn (sun, gravity, pull, inward, bend, path, orbit); ý ba ↔ đoạn năm (câu đầu "Gravity shapes paths all through space.": gravity, shape, path, through, space). Ý ba sửa 02/12 lượt 6 (cảnh báo `key_point_picture`: câu cũ chỉ chung "sun", "gravity" với câu đầu đoạn bốn, trùng đích với ý hai); Tổng kết ghép theo câu đầu mỗi đoạn. Đoạn hai (quả bóng buộc dây) chung "path", "pull", "bend" với ý hai, nhưng đoạn bốn chung nhiều từ hơn.
+1.en: Without a pull, a planet would fly off in a straight line.
+1.vi: Nếu không có lực kéo, hành tinh sẽ bay thẳng đi.
+2.en: The Sun's gravity pulls each planet, bending its path into an orbit.
+2.vi: Trọng lực Mặt Trời kéo mỗi hành tinh, uốn đường đi của nó thành quỹ đạo.
+3.en: Gravity shapes the paths of moons, planets and even the Sun.
+3.vi: Trọng lực uốn đường đi của mặt trăng, hành tinh và cả Mặt Trời.
+> Từ cụ thể tới trừu tượng: điều xảy ra khi không có lực kéo → lực kéo cộng tốc độ thành quỹ đạo → một quy luật cho mọi tầng của vũ trụ. Câu EN mười hai · mười hai · mười một từ (K9 ≤ 12).
+> K1–K16 (SK-133, 08/12): bậc viết lại chữ; trước trượt: K1 (câu đầu đoạn năm có từ mới), K2 và K15 (đoạn bốn, năm dồn ý, không câu bổ trợ), K3 (galaxy chỉ có ở cuối bài), K4 ("keeps missing" thiếu hình ảnh), K9 (ý dài), K10 (q4), K12 (gợi ý q6), K13 (q1, q3, w2), K16 (số ở đoạn ba không có mốc) theo bản rà mẫu B1 (`docs/audit/sk-125-ra-mau-scientist.md`) → sau 0/16 (tự chấm, chờ tester); K14 = 3 theo máy ước tính từ số HEAD của dev (HEAD: orbit, path, galaxy, spacecraft; nay orbit, galaxy, "spacecraft" ở nhãn thẻ Chơi; `Milky Way` HEAD không được đếm, `straight` là từ thường); đếm tay 4 nếu tính Milky Way. Bỏ khỏi bài: từ `path` (id `a85f89ce-a462-4757-b425-9b6a5e09ad9e`, hết in đậm; "path" vẫn dùng như từ thường). Thay q1 `horizon`, `shadow` (lạc đề, K11) bằng `force`, `mass` (từ bài 2).
+> Vòng 2 (08/12): soát K5 (đoạn một có câu hỏi dẫn "So why does it not fly away into space?", đoạn cuối trả lời câu hỏi trục) và K10 (mọi câu Khởi động, Quiz hỏi điều đoạn đọc đã nói): đạt, không đổi chữ trẻ đọc; chỉ rút câu EN > 15 từ ở `feedback`/`explanation` (q1, w2, q6). Tự chấm giữ 0/16.
+> Ghép ý chính với câu đầu đoạn (đếm tay theo luật 6.2, máy kiểm bằng `validate --key-points`): ý một ↔ đoạn ba "If the string snaps, the ball will fly off in a line." (fly, line); ý hai ↔ đoạn bốn "The Sun's gravity pulls on Earth, just like the string did." (sun, gravity, pull); ý ba ↔ đoạn năm "Gravity shapes paths all through space." (gravity, shape, path). Ý hai với câu đầu đoạn năm chỉ chung "gravity", "path" (hai), thấp hơn đoạn bốn (ba). Đoạn một, hai không ghép ý chính. K8: ý hai và ba mô tả trước, "orbit" đứng cuối; "straight" là từ thường.
 
 ## Khởi động
 
@@ -45,21 +47,21 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat
-prompt.en: Everything with mass pulls on everything else.
-prompt.vi: Mọi vật có khối lượng đều kéo các vật khác.
+prompt.en: Everything pulls on everything else.
+prompt.vi: Mọi vật đều kéo mọi vật khác.
 image.brief: Dùng lại hình `read_p2` ở bài `he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat`.
 image.alt.en: A big Earth next to a much smaller Moon
 image.alt.vi: Trái Đất to bên cạnh Mặt Trăng nhỏ hơn nhiều
 answer: true
 hint.en: Think about why the Moon pulls more weakly than Earth.
 hint.vi: Em nghĩ xem vì sao Mặt Trăng kéo yếu hơn Trái Đất.
-explanation_correct.en: Yes. More mass means a stronger pull.
-explanation_correct.vi: Đúng rồi. Khối lượng càng lớn thì lực kéo càng mạnh.
-explanation_wrong.en: It is true. Everything with mass pulls, even you.
-explanation_wrong.vi: Câu này đúng. Mọi vật có khối lượng đều kéo, kể cả em.
-feedback_false.en: Even you pull on Earth a tiny bit, because you have mass.
-feedback_false.vi: Ngay cả em cũng kéo Trái Đất một chút xíu, vì em có khối lượng.
-> Câu này chuẩn bị câu q6 (Trái Đất cũng kéo Mặt Trời).
+explanation_correct.en: Yes. The Moon pulls too, but more weakly than Earth, because it has less mass.
+explanation_correct.vi: Đúng rồi. Mặt Trăng cũng kéo, nhưng yếu hơn Trái Đất, vì nó có ít khối lượng hơn.
+explanation_wrong.en: It is true. Everything pulls, and a big thing pulls harder than a small one.
+explanation_wrong.vi: Câu này đúng. Mọi vật đều kéo, và vật lớn kéo mạnh hơn vật nhỏ.
+feedback_false.en: Earth is not the only one that pulls. The Moon pulls too, only more weakly.
+feedback_false.vi: Không chỉ Trái Đất kéo. Mặt Trăng cũng kéo, chỉ là yếu hơn.
+> K10: dựa trên bài 2, đoạn hai (mọi vật kéo mọi vật khác; nhiều chất thì kéo mạnh hơn). Câu này chuẩn bị câu q6 (Trái Đất cũng kéo Mặt Trời). Chữ đổi theo bài 2 mới (SK-133); đáp án và ý không đổi.
 
 ### w2
 id: a04232eb-1403-4472-b90c-8fd43c14f21a
@@ -77,20 +79,23 @@ image.alt.vi: Trái Đất trên đường đi quanh Mặt Trời
 answer: false
 hint.en: Think about how often your birthday comes round.
 hint.vi: Em nghĩ xem bao lâu thì sinh nhật em lại tới.
-explanation_correct.en: Earth takes one year to go around the Sun once.
-explanation_correct.vi: Trái Đất đi quanh Mặt Trời một vòng mất một năm.
-explanation_wrong.en: It is false. One trip around the Sun takes one year.
-explanation_wrong.vi: Câu này sai. Một vòng quanh Mặt Trời mất một năm.
+explanation_correct.en: Earth takes one year to circle the Sun, so one day is too short.
+explanation_correct.vi: Trái Đất đi quanh Mặt Trời mất một năm, nên một ngày là quá ngắn.
+explanation_wrong.en: It is false. The trip around the Sun takes a year, not a day.
+explanation_wrong.vi: Câu này sai. Một vòng quanh Mặt Trời mất một năm, không phải một ngày.
 feedback_true.en: One day is one spin of Earth. The trip around the Sun is much longer.
 feedback_true.vi: Một ngày là một lần Trái Đất tự quay. Một vòng quanh Mặt Trời lâu hơn nhiều.
-> `explanation_correct` đứng một mình được (thẻ ôn).
+> K10: kiến thức nền, và đoạn một nhắc lại ngay ("Earth travels around the Sun once a year"). `explanation_correct` đứng một mình được (thẻ ôn).
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười bảy từ EN (đếm tay 02/12: bốn mươi tư, bốn mươi mốt, bốn mươi mốt, bốn mươi tám, bốn mươi ba), mỗi câu tối đa mười ba từ. Số ký tự mỗi đoạn (bỏ dấu in đậm và `{key}`, đếm tay): EN khoảng 219 · 216 · 234 · 248 · 246, dài nhất đoạn bốn khoảng hai trăm bốn mươi tám; VI khoảng 235 · 222 · 220 · 254 · 257, dài nhất đoạn năm khoảng hai trăm năm mươi bảy. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: Trái Đất đi quanh Mặt Trời mà không có dây giữ → quả bóng buộc dây (lực kéo vào trong uốn đường đi) → dây đứt thì bay thẳng; hành tinh cũng chạy rất nhanh → trọng lực Mặt Trời là "sợi dây", Trái Đất cứ rơi mà cứ trượt qua → cùng quy luật cho Mặt Trăng, tàu vũ trụ, hành tinh gần xa, cả Mặt Trời quanh thiên hà.
+> Câu hỏi trục: Why do planets keep going around the Sun? · Vì sao các hành tinh cứ đi quanh Mặt Trời?
+> Năm đoạn, khoảng hai trăm linh bảy từ EN (đếm tay 08/12: bốn mươi, ba mươi sáu, bốn mươi hai, bốn mươi ba, bốn mươi sáu), mỗi câu tối đa mười hai từ. Số ký tự mỗi đoạn (bỏ dấu in đậm và `{key}`, đếm tay, làm tròn): EN khoảng 195 · 195 · 220 · 217 · 245, dài nhất đoạn năm khoảng hai trăm bốn mươi lăm; VI khoảng 205 · 200 · 225 · 245 · 250, dài nhất đoạn năm khoảng hai trăm năm mươi. Dưới mức 260; máy đếm lại.
+> Mạch (K15: mỗi đoạn tối đa ba câu ý mới, có câu bổ trợ): Trái Đất đi quanh Mặt Trời mà không có dây giữ → quả bóng buộc dây (lực kéo vào trong uốn đường đi) → dây đứt thì bay đi theo đường thẳng; hành tinh cũng chạy rất nhanh → trọng lực Mặt Trời là "sợi dây", Trái Đất cứ rơi mà cứ trượt qua → cùng quy luật cho Mặt Trăng, hành tinh gần xa, cả Mặt Trời quanh thiên hà; câu cuối trả lời câu hỏi trục.
 > Dừng lại nghĩ sau đoạn hai: dây đứt thì quả bóng bay hướng nào; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: path, orbit (đoạn một), straight (đoạn ba), galaxy, Milky Way (đoạn năm; Milky Way là từ thêm).
+> Từ in đậm: orbit (đoạn một), straight (đoạn ba), galaxy, Milky Way (đoạn năm; Milky Way là từ thêm). "Path" không còn in đậm (SK-133).
+> Soát K16: đoạn ba có một số ("ba mươi ki-lô-mét mỗi giây") kèm mốc "nhanh hơn máy bay phản lực"; các đoạn khác không có số. [CẦN KIỂM] so sánh mới: Trái Đất đi nhanh hơn máy bay phản lực nhiều lần (ba mươi ki-lô-mét mỗi giây so với khoảng một phần tư ki-lô-mét mỗi giây của máy bay phản lực chở khách, nguồn chưa mở). Ví dụ mới khác: dây đứt thì bóng bay thẳng (đã có từ bản cũ).
+> Câu đầu mỗi đoạn không có in đậm, không có từ mới, không có dạng định nghĩa.
 > Hình: bốn sơ đồ giấy cắt (đoạn một tới bốn: vị trí và đường đi không chụp được) và một ảnh thật (đoạn năm, dải Ngân Hà).
 
 ### read
@@ -102,16 +107,16 @@ stop.question.en: Suddenly, the string snaps. Which way will the ball go?
 stop.question.vi: Bỗng sợi dây đứt. Quả bóng sẽ bay theo hướng nào?
 
 #### paragraph read_p1
-text.en: Earth travels around the Sun once a year. Its **path** is called an **orbit**. Yet no rope or rail holds Earth in place. So why does it not fly away into space? The answer is gravity, the same pull that keeps you on the ground.
-text.vi: Mỗi năm Trái Đất đi quanh Mặt Trời một vòng. Đường đi ấy gọi là quỹ đạo. Thế nhưng chẳng có sợi dây hay đường ray nào giữ Trái Đất. Vậy sao Trái Đất không bay vụt vào vũ trụ? Câu trả lời là trọng lực, chính lực kéo giữ em trên mặt đất.
+text.en: Earth travels around the Sun once a year. Its path is an **orbit**. No rope or rail holds Earth in place. So why does it not fly away into space? The answer is gravity, the pull that holds you down.
+text.vi: Mỗi năm Trái Đất đi quanh Mặt Trời một vòng. Đường đi ấy là quỹ đạo. Chẳng có sợi dây hay đường ray nào giữ Trái Đất. Vậy sao Trái Đất không bay vụt vào vũ trụ? Câu trả lời là trọng lực, lực kéo giữ em xuống đất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), sơ đồ nhìn từ trên xuống, không đúng tỉ lệ, nền vũ trụ chàm sẫm có vài chấm sao: đĩa Mặt Trời vàng hoè ở giữa, một dải quỹ đạo kem mảnh gần tròn quanh Mặt Trời, một Trái Đất nhỏ (bộ mảnh chung của Discoverer #7) nằm trên dải. Không que trục, không mũi tên, không chữ, không số. Khác hình `q1_orbit` của bài 4 (vẽ mới, góc nhìn từ trên xuống, Trái Đất ở vị trí khác).
 image.alt.en: Earth on its path around the Sun
 image.alt.vi: Trái Đất trên đường đi quanh Mặt Trời
-> "path" và "orbit" in đậm ở đây (lần gặp đầu); đoạn hai dùng lại "path" không in đậm.
+> Chỉ "orbit" in đậm ở đây (lần gặp đầu); "path" là từ thường từ SK-133. Câu hỏi "So why does it not fly away into space?" giữ từ bản cũ (câu dẫn tốt).
 
 #### paragraph read_p2
-text.en: Imagine swinging a ball on a string. The string keeps pulling the ball inwards, towards your hand. That steady pull bends the ball's path into a circle. The ball never gets closer to your hand. It just keeps turning.
-text.vi: Em hình dung đang quay tròn một quả bóng buộc dây. Sợi dây luôn kéo quả bóng vào trong, về phía tay em. Lực kéo đều đặn ấy uốn đường đi của quả bóng thành vòng tròn. Quả bóng không hề lại gần tay em hơn. Nó cứ quay vòng mãi.
+text.en: Imagine swinging a ball on a string. The string keeps pulling the ball inwards, towards your hand. That steady pull bends the ball's path into a circle. So the ball keeps turning and never gets closer.
+text.vi: Em hình dung đang quay một quả bóng buộc dây. Sợi dây luôn kéo quả bóng vào trong, về phía tay em. Lực kéo đều ấy uốn đường đi của quả bóng thành vòng tròn. Nên bóng cứ quay vòng mà không lại gần tay em.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nhìn từ trên xuống, nền kem trơn: ở giữa là một nút gỗ tròn nhỏ (chỗ giữ dây, không vẽ tay), một sợi dây mảnh màu mực nối từ nút ra một quả bóng đỏ son; quanh nút là sáu bản mờ của quả bóng xếp thành vòng tròn (bản trước mờ hơn) để thấy bóng đang quay. Không mũi tên, không tay, không người, không chữ.
 image.alt.en: A ball on a string, swinging in a circle
 image.alt.vi: Quả bóng buộc dây đang quay vòng tròn
@@ -140,24 +145,24 @@ image.alt.vi: Quả bóng đi vào phía giữa
 > Ba hình là kết quả, không chấm; đoạn ba cho câu trả lời. Câu q5 không hỏi lại tình huống này (q5 hỏi Sao Thuỷ).
 
 #### paragraph read_p3
-text.en: If the string snaps, the ball flies off in a **straight** line. Planets are the same. They race along very fast. Earth covers about thirty kilometres every second! Without a pull, Earth would shoot away in a straight line, out into space.
-text.vi: Nếu sợi dây đứt, quả bóng bay vụt đi theo đường thẳng. Các hành tinh cũng vậy. Chúng lao đi rất nhanh. Mỗi giây, Trái Đất đi được khoảng ba mươi ki-lô-mét! Nếu không có lực kéo, Trái Đất sẽ lao thẳng đi, ra ngoài vũ trụ.
+text.en: If the string snaps, the ball will fly off in a line. Planets are the same: they race along. Earth moves about thirty kilometres every second, far faster than a jet. Without a pull, Earth would fly off in a **straight** line.
+text.vi: Nếu sợi dây đứt, quả bóng bay vụt đi theo một đường. Các hành tinh cũng lao đi rất nhanh. Mỗi giây Trái Đất đi khoảng ba mươi ki-lô-mét, nhanh hơn máy bay phản lực nhiều lần. Không có lực kéo, Trái Đất sẽ bay thẳng ra vũ trụ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nhìn từ trên xuống, nền vũ trụ chàm sẫm: Mặt Trời vàng hoè bên trái, dải quỹ đạo kem rất nhạt quanh Mặt Trời; Trái Đất nhỏ (bộ mảnh chung) với bốn bản mờ rời khỏi dải quỹ đạo theo một đường thẳng tiếp tuyến, đi ra mép phải khung. Không mũi tên, không chữ, không số.
 image.alt.en: Earth leaving its orbit in a straight line
 image.alt.vi: Trái Đất rời quỹ đạo theo đường thẳng
-> [CẦN KIỂM] Tốc độ trung bình của Trái Đất trên quỹ đạo khoảng hai mươi chín phẩy tám ki-lô-mét mỗi giây. Nguồn (chưa mở): NASA, "Earth Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html (mean orbital velocity). Câu "Without a pull, Earth would shoot away in a straight line" là định luật quán tính, chữ cho trẻ không nêu tên định luật.
+> [CẦN KIỂM] Tốc độ trung bình của Trái Đất trên quỹ đạo khoảng hai mươi chín phẩy tám ki-lô-mét mỗi giây. Nguồn (chưa mở): NASA, "Earth Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html (mean orbital velocity). So sánh "far faster than a jet" (SK-133): máy bay phản lực chở khách bay khoảng chín trăm ki-lô-mét mỗi giờ, tức khoảng một phần tư ki-lô-mét mỗi giây; nguồn chưa mở, người duyệt xem. Câu "Without a pull, Earth would fly off in a straight line" là định luật quán tính, chữ cho trẻ không nêu tên định luật.
 
 #### paragraph read_p4
-text.en: But the Sun's gravity pulls Earth inwards, like the string. Earth falls towards the Sun all the time. It moves sideways so fast that it keeps missing. The pull bends its path into an orbit. Earth pulls on the Sun too, but the Sun has far more mass.
-text.vi: Trọng lực của Mặt Trời kéo Trái Đất vào trong, như sợi dây. Trái Đất luôn rơi về phía Mặt Trời. Nhưng nó lao ngang nhanh tới mức cứ trượt qua. Lực kéo uốn đường đi của nó thành quỹ đạo. Trái Đất cũng kéo Mặt Trời, nhưng Mặt Trời có khối lượng lớn hơn nhiều.
+text.en: The Sun's gravity pulls on Earth, just like the string did. Earth falls towards the Sun but races sideways, so it keeps missing. That pull bends its path into an orbit. Earth pulls the Sun too, but the Sun has far more mass.
+text.vi: Trọng lực Mặt Trời kéo Trái Đất, như sợi dây vừa rồi. Trái Đất rơi về phía Mặt Trời nhưng lao ngang rất nhanh, nên cứ trượt qua. Lực kéo ấy uốn đường đi của nó thành quỹ đạo. Trái Đất cũng kéo Mặt Trời, nhưng Mặt Trời có khối lượng lớn hơn nhiều.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nhìn từ trên xuống, cùng khung và cùng cỡ vật với `read_p3`: Mặt Trời bên trái, Trái Đất với bốn bản mờ đi **theo** dải quỹ đạo kem cong quanh Mặt Trời; từ bản Trái Đất đầu tiên có một vệt thẳng rất mờ đi tiếp theo đường tiếp tuyến (đường Trái Đất sẽ đi nếu không có lực kéo), để thấy đường thật bị uốn vào trong. Không mũi tên, không chữ, không số. Cặp so sánh với `read_p3` (luật khung 8).
 image.alt.en: Earth's path bending around the Sun
 image.alt.vi: Đường đi của Trái Đất uốn cong quanh Mặt Trời
 > [CẦN KIỂM] (1) Hành tinh trên quỹ đạo luôn "rơi" về phía Mặt Trời nhưng nhờ tốc độ ngang nên không rơi vào. (2) Trái Đất và Mặt Trời hút nhau với lực bằng nhau; Mặt Trời nặng gấp khoảng ba trăm ba mươi ba nghìn lần Trái Đất nên gần như không dời chỗ. Nguồn (chưa mở): NASA Science, "Orbits and Kepler's Laws", https://science.nasa.gov/solar-system/orbits-and-keplers-laws/ ; NASA Space Place, "What Is an Orbit?", https://spaceplace.nasa.gov/orbits/en/ . "keeps missing" là cách nói phổ biến trong sách phổ thông; người duyệt xem có hợp bé chín tuổi không. VI dùng "cứ trượt qua", không dịch sát.
 
 #### paragraph read_p5
-text.en: Gravity shapes paths all through space. Earth's gravity keeps the Moon in orbit around us. Spacecraft can orbit the Moon. Planets nearer the Sun feel a stronger pull and move faster. The Sun itself circles the centre of our **galaxy**, the **Milky Way**{milky_way}.
-text.vi: Trọng lực uốn đường đi khắp vũ trụ. Trọng lực Trái Đất giữ Mặt Trăng trên quỹ đạo quanh ta. Tàu vũ trụ có thể bay quanh Mặt Trăng. Hành tinh càng gần Mặt Trời càng bị kéo mạnh và đi càng nhanh. Chính Mặt Trời cũng đi quanh tâm thiên hà của ta, dải Ngân Hà.
+text.en: Gravity shapes paths all through space. It holds the Moon and spacecraft in orbit. Planets nearer the Sun feel a stronger pull and move faster. The Sun circles the centre of our **galaxy**, the **Milky Way**{milky_way}. So gravity is why planets keep circling the Sun.
+text.vi: Trọng lực uốn đường đi khắp vũ trụ. Nó giữ Mặt Trăng và tàu vũ trụ trên quỹ đạo. Hành tinh càng gần Mặt Trời càng bị kéo mạnh và đi càng nhanh. Mặt Trời đi quanh tâm thiên hà của ta, dải Ngân Hà. Vậy trọng lực khiến các hành tinh cứ đi quanh Mặt Trời.
 image.brief: [ảnh] Vùng lõi sáng của dải Ngân Hà trên bầu trời đêm rất tối, thấy rõ dải sao dày và các vệt bụi tối; có thể có đường chân trời đen ở đáy; không người, không đèn, không lều, không chữ, không vệt sao băng lớn, không nhãn. Ảnh ESO (CC BY 4.0), NPS hay Commons CC BY, PD. Từ khoá tìm ảnh (EN): Milky Way galactic centre night sky
 image.alt.en: The bright middle of the Milky Way at night
 image.alt.vi: Vùng giữa sáng rực của dải Ngân Hà ban đêm
@@ -169,7 +174,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: orbit, path, straight, galaxy
+term_keys: orbit, straight, galaxy
 
 ## Chơi
 
@@ -261,7 +266,7 @@ feedback.vi: Đây là vật nhỏ nhất. Nó có thể bay quanh thế giới 
 ### q1
 id: ddb4eedb-875d-40dd-a473-5ee17569a022
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -273,11 +278,12 @@ sentence.vi: Đường cong mà một hành tinh đi quanh Mặt Trời được
 answers: q1_orbit
 hint.en: Think back to the first paragraph about Earth's yearly trip.
 hint.vi: Em nhớ lại đoạn đọc đầu tiên về chuyến đi một năm của Trái Đất nhé.
-explanation_correct.en: Yes. Earth takes one year to go once around its orbit.
-explanation_correct.vi: Đúng rồi. Trái Đất mất một năm để đi hết một vòng quỹ đạo.
-explanation_wrong.en: The word is orbit. An orbit is a path around something in space.
-explanation_wrong.vi: Từ cần điền là quỹ đạo. Quỹ đạo là đường đi quanh một vật trong vũ trụ.
-> Câu Từ mới (SK-047): ô trống là từ core `orbit`; câu không chứa gốc từ (có "path", là từ core khác, không phải gốc của đáp án). Bốn thẻ là danh từ số ít, cùng là giấy cắt (không có ảnh thật của "quỹ đạo"). Hình câu hỏi app ẩn.
+explanation_correct.en: Yes. Earth's yearly trip follows a curved path, so it is an orbit.
+explanation_correct.vi: Đúng rồi. Chuyến đi một năm của Trái Đất theo một đường cong, nên đó là quỹ đạo.
+explanation_wrong.en: The word is orbit, because it is the curved path of a planet.
+explanation_wrong.vi: Từ cần điền là quỹ đạo, vì đó là đường cong một hành tinh đi quanh Mặt Trời.
+> K10: dựa trên đoạn một ("Its path is an orbit"). Đây là câu "định nghĩa → tên" duy nhất của bài (tối đa hai, K11).
+> Câu Từ mới (SK-047): ô trống là từ core `orbit`; câu không chứa gốc từ. SK-133: hai thẻ nhiễu `horizon`, `shadow` (từ bài 1, lạc đề, K11) đổi thành `force`, `mass` (từ bài 2, cùng chủ đề lực), nên `version` 1 → 2. Bốn thẻ là danh từ số ít; `orbit`, `galaxy` giấy cắt, `force`, `mass` mượn ảnh bài 2 (khác kiểu hình, designer xem). Hình câu hỏi app ẩn.
 
 #### bank q1_orbit
 label.en: orbit
@@ -289,29 +295,29 @@ image.alt.vi: Một hành tinh nhỏ trên vòng quanh Mặt Trời
 #### bank q1_galaxy
 label.en: galaxy
 label.vi: thiên hà
-feedback.en: A galaxy is a huge group of stars, like the Milky Way.
-feedback.vi: Thiên hà là một đám rất nhiều sao, như dải Ngân Hà.
+feedback.en: A galaxy is a group of stars, so it is not one planet's path.
+feedback.vi: Thiên hà là một đám rất nhiều sao, nên nó không phải đường đi của một hành tinh.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng nền chàm: một thiên hà xoắn ốc bằng nhiều lớp giấy kem và tím nhạt, lõi vàng nhạt, các cánh xoắn lấm tấm chấm sao. Không mũi tên, không chữ. Từ `galaxy` dùng lại.
 image.alt.en: A spiral of stars with a bright middle
 image.alt.vi: Một vòng xoắn đầy sao có lõi sáng
 
-#### bank q1_horizon
-label.en: horizon
-label.vi: đường chân trời
-feedback.en: The horizon is where the sky seems to meet the land or sea.
-feedback.vi: Đường chân trời là chỗ bầu trời như chạm vào đất hay biển.
-image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung thẻ: biển xanh lặng ở nửa dưới, trời xanh nhạt ở nửa trên, đường chân trời thẳng ngang qua giữa. Không tàu, không mũi tên, không chữ.
-image.alt.en: A calm sea meeting the sky
-image.alt.vi: Biển lặng giao với bầu trời
+#### bank q1_force
+label.en: force
+label.vi: lực
+feedback.en: A force is a push or a pull, so it is not the path itself.
+feedback.vi: Lực là một cái đẩy hay cái kéo, nên nó không phải là đường đi.
+image.brief: Dùng lại hình `q1_force` ở bài `he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat` (chuỗi diều kéo căng dây; ảnh thật). Khác kiểu giấy cắt của hai thẻ kia: designer 08/12 chốt giữ ảnh thật dùng lại (không vẽ giấy cắt; hai thẻ ảnh thật cùng là thẻ nhiễu nên không lộ đáp án). Từ khoá tìm ảnh (EN): kite flying string taut blue sky
+image.alt.en: A line of kites pulling hard on a string
+image.alt.vi: Chuỗi diều kéo căng sợi dây
 
-#### bank q1_shadow
-label.en: shadow
-label.vi: cái bóng
-feedback.en: A shadow is a dark shape where light is blocked.
-feedback.vi: Cái bóng là một hình tối ở chỗ ánh sáng bị chắn.
-image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng khung thẻ: một cái cây trên bãi cỏ, bóng cây màu xanh sẫm đổ dài sang phải, Mặt Trời thấp góc trái. Không mũi tên, không chữ.
-image.alt.en: A tree with a long shadow on the grass
-image.alt.vi: Cái cây có bóng đổ dài trên bãi cỏ
+#### bank q1_mass
+label.en: mass
+label.vi: khối lượng
+feedback.en: Mass is how much stuff something has, so it is not a path.
+feedback.vi: Khối lượng là một vật có nhiều hay ít chất, nên nó không phải đường đi.
+image.brief: Dùng lại hình `q1_mass` ở bài `he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat` (tảng đá lớn nằm trên đồng cỏ; ảnh thật). Từ khoá tìm ảnh (EN): huge boulder alone in meadow
+image.alt.en: A huge boulder sitting in a meadow
+image.alt.vi: Tảng đá khổng lồ nằm giữa đồng cỏ
 
 ### q2
 id: c9f8d4cc-5fda-4ca9-a650-9c482a34029a
@@ -325,11 +331,11 @@ image.alt.en: A ball on a string, swinging in a circle
 image.alt.vi: Quả bóng buộc dây đang quay vòng tròn
 hint.en: Remember the ball on the string. What made it go around?
 hint.vi: Em nhớ lại quả bóng buộc dây. Điều gì làm nó quay vòng?
-explanation_correct.en: Yes. Speed carries it forward while the pull bends its path.
-explanation_correct.vi: Đúng rồi. Tốc độ đưa nó đi tới, còn lực kéo uốn cong đường đi.
-explanation_wrong.en: The answer is its speed and the Sun's pull. Together they make an orbit.
-explanation_wrong.vi: Đáp án là tốc độ của nó và lực kéo của Mặt Trời. Hai điều đó cùng tạo nên quỹ đạo.
-> DOK 2: ghép hai ý của đoạn ba (tốc độ) và đoạn bốn (lực kéo). Bốn lựa chọn cùng sơ đồ giấy cắt nhìn từ trên xuống, cùng Mặt Trời, cùng hành tinh, chỉ khác đường đi; mỗi hình là hệ quả của lựa chọn, không phải chữ. Hình câu hỏi app ẩn.
+explanation_correct.en: Yes. Its speed carries it forward and the pull bends its path, so it circles.
+explanation_correct.vi: Đúng rồi. Tốc độ đưa nó đi tới và lực kéo uốn đường đi, nên nó đi vòng quanh.
+explanation_wrong.en: The answer is its speed and the Sun's pull. Without the pull it flies off; without speed it falls in.
+explanation_wrong.vi: Đáp án là tốc độ của nó và lực kéo của Mặt Trời. Thiếu lực kéo thì nó bay đi; thiếu tốc độ thì nó rơi vào.
+> K10: dựa trên đoạn ba (tốc độ, không có lực kéo thì bay đi) và đoạn bốn (lực kéo uốn đường đi). DOK 2: ghép hai ý của đoạn ba (tốc độ) và đoạn bốn (lực kéo). Bốn lựa chọn cùng sơ đồ giấy cắt nhìn từ trên xuống, cùng Mặt Trời, cùng hành tinh, chỉ khác đường đi; mỗi hình là hệ quả của lựa chọn, không phải chữ. Hình câu hỏi app ẩn.
 
 #### option q2_both
 correct: true
@@ -383,11 +389,11 @@ image.alt.en: Earth on its path around the Sun
 image.alt.vi: Trái Đất trên đường đi quanh Mặt Trời
 hint.en: Ask of each one: what does it go around?
 hint.vi: Với mỗi vật, em hỏi: nó đi quanh cái gì?
-explanation_correct.en: Yes. Of these, only the Moon goes around Earth.
-explanation_correct.vi: Đúng rồi. Trong các vật này, chỉ Mặt Trăng đi quanh Trái Đất.
-explanation_wrong.en: The answer is only the Moon. Jupiter and Saturn circle the Sun.
-explanation_wrong.vi: Đáp án chỉ có Mặt Trăng. Sao Mộc và Sao Thổ đi quanh Mặt Trời.
-> DOK 2: phân loại theo "đi quanh cái gì" (đoạn năm, Chơi). **Một đáp án đúng** trong bốn (giữ `instruction` "Pick all…" như luật SK-047; chủ đề có câu ba đúng ở bài 1, hai đúng ở bài 4). Bốn ảnh NASA cùng kiểu: vật thấy trọn trên nền đen. Hình câu hỏi app ẩn; `alt` không gọi tên đáp án.
+explanation_correct.en: Yes. Only the Moon circles Earth, so only it is held by Earth's gravity.
+explanation_correct.vi: Đúng rồi. Chỉ Mặt Trăng đi quanh Trái Đất, nên chỉ Mặt Trăng bị trọng lực Trái Đất giữ.
+explanation_wrong.en: The answer is only the Moon, because the other three do not circle Earth.
+explanation_wrong.vi: Đáp án chỉ có Mặt Trăng, vì ba vật còn lại không đi quanh Trái Đất.
+> K10: dựa trên đoạn năm ("It holds the Moon and spacecraft in orbit"; Mặt Trời đi quanh tâm thiên hà) và đoạn bốn (hành tinh đi quanh Mặt Trời). Một đáp án đúng, được gọi tên: Mặt Trăng. DOK 2: phân loại theo "đi quanh cái gì" (đoạn năm, Chơi). **Một đáp án đúng** trong bốn (giữ `instruction` "Pick all…" như luật SK-047; chủ đề có câu ba đúng ở bài 1, hai đúng ở bài 4). Bốn ảnh NASA cùng kiểu: vật thấy trọn trên nền đen. Hình câu hỏi app ẩn; `alt` không gọi tên đáp án.
 
 #### option q3_moon
 correct: true
@@ -444,7 +450,7 @@ explanation_correct.en: Yes. Closer planets have shorter paths and move faster, 
 explanation_correct.vi: Đúng rồi. Hành tinh càng gần thì đường đi càng ngắn và đi càng nhanh, nên một năm càng ngắn.
 explanation_wrong.en: Mercury, Venus, Earth, then Mars. The closer to the Sun, the shorter the year.
 explanation_wrong.vi: Sao Thuỷ, Sao Kim, Trái Đất, rồi Sao Hoả. Càng gần Mặt Trời, một năm càng ngắn.
-> DOK 2: áp đoạn năm ("gần hơn, nhanh hơn") vào thứ tự các hành tinh đá bé đã học ở Discoverer *Hệ Mặt Trời* bài 5 (G5: bé chưa học thì gợi ý trỏ "gần Mặt Trời"). Bốn thẻ là ảnh NASA cùng kiểu (hành tinh thấy trọn trên nền đen); ba ảnh chép từ Discoverer *Hệ Mặt Trời* bài 5, designer cắt lại khoảng 1,19 trên 1 cho khung Scientist. Không có câu nào khác trong lượt dùng bốn ảnh này.
+> K10: dựa trên đoạn năm ("gần Mặt Trời hơn thì kéo mạnh hơn, đi nhanh hơn") và đoạn một (một năm là một vòng quanh Mặt Trời). DOK 2: áp đoạn năm ("gần hơn, nhanh hơn") vào thứ tự các hành tinh đá bé đã học ở Discoverer *Hệ Mặt Trời* bài 5 (G5: bé chưa học thì gợi ý trỏ "gần Mặt Trời"). Bốn thẻ là ảnh NASA cùng kiểu (hành tinh thấy trọn trên nền đen); ba ảnh chép từ Discoverer *Hệ Mặt Trời* bài 5, designer cắt lại khoảng 1,19 trên 1 cho khung Scientist. Không có câu nào khác trong lượt dùng bốn ảnh này.
 > [CẦN KIỂM] Chu kỳ quỹ đạo: Sao Thuỷ khoảng tám mươi tám ngày, Sao Kim khoảng hai trăm hai mươi lăm ngày, Trái Đất khoảng ba trăm sáu mươi lăm ngày, Sao Hoả khoảng sáu trăm tám mươi bảy ngày. Nguồn (chưa mở): NASA, "Planetary Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/ (orbital period).
 
 #### item q4_mercury
@@ -489,11 +495,11 @@ image.alt.en: The Sun with two empty orbit paths
 image.alt.vi: Mặt Trời với hai đường quỹ đạo trống
 hint.en: Compare where Mercury and Earth are.
 hint.vi: Em so xem Sao Thuỷ và Trái Đất ở đâu.
-explanation_correct.en: Closer in, the Sun pulls harder. Mercury must race to stay in orbit.
-explanation_correct.vi: Ở gần, Mặt Trời kéo mạnh hơn. Sao Thuỷ phải lao thật nhanh mới giữ được quỹ đạo.
-explanation_wrong.en: The answer is that it is closer. The Sun's pull is stronger there.
-explanation_wrong.vi: Đáp án là nó ở gần hơn. Ở đó lực kéo của Mặt Trời mạnh hơn.
-> DOK 3: chọn lý do đúng nhất, nối đoạn năm (gần thì kéo mạnh, đi nhanh) với bài 2 (trọng lực làm vật nặng nhẹ chuyển động như nhau). Lựa chọn `q5_lighter` là ý sai `heavy_falls_faster` ở dạng mới: "vật nhẹ thì bị kéo đi nhanh hơn". Bốn lựa chọn cùng khung giấy cắt; hình câu hỏi app ẩn.
+explanation_correct.en: Closer in, the Sun pulls harder, so Mercury must race to stay in orbit.
+explanation_correct.vi: Ở gần, Mặt Trời kéo mạnh hơn, nên Sao Thuỷ phải lao thật nhanh mới giữ được quỹ đạo.
+explanation_wrong.en: The answer is that it is closer, so the Sun's pull on it is stronger.
+explanation_wrong.vi: Đáp án là nó ở gần hơn, nên lực kéo của Mặt Trời lên nó mạnh hơn.
+> K10: dựa trên đoạn năm (hành tinh gần Mặt Trời hơn thì bị kéo mạnh hơn, đi nhanh hơn) và bài 2, đoạn bốn (vật nặng nhẹ rơi như nhau, bác lựa chọn `q5_lighter`). DOK 3: chọn lý do đúng nhất, nối đoạn năm (gần thì kéo mạnh, đi nhanh) với bài 2 (trọng lực làm vật nặng nhẹ chuyển động như nhau). Lựa chọn `q5_lighter` là ý sai `heavy_falls_faster` ở dạng mới: "vật nhẹ thì bị kéo đi nhanh hơn". Bốn lựa chọn cùng khung giấy cắt; hình câu hỏi app ẩn.
 > [CẦN KIỂM] (1) Tốc độ trên quỹ đạo gần tròn chỉ phụ thuộc khối lượng Mặt Trời và khoảng cách, không phụ thuộc khối lượng hành tinh (khi hành tinh nhỏ hơn Mặt Trời rất nhiều). (2) Sao Thuỷ đi khoảng bốn mươi bảy ki-lô-mét mỗi giây, Trái Đất khoảng ba mươi. (3) Sao Thuỷ không có mặt trăng. Nguồn (chưa mở): NASA, "Mercury Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html ; NASA Science, "Orbits and Kepler's Laws".
 
 #### option q5_closer
@@ -555,15 +561,15 @@ answer: false
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Earth's path bending around the Sun
 image.alt.vi: Đường đi của Trái Đất uốn cong quanh Mặt Trời
-hint.en: Does Earth have mass? Think about what mass does.
-hint.vi: Trái Đất có khối lượng không? Em nghĩ xem khối lượng gây ra điều gì.
-explanation_correct.en: Earth pulls on the Sun too. The Sun barely moves because its mass is huge.
-explanation_correct.vi: Trái Đất cũng kéo Mặt Trời. Mặt Trời gần như không nhúc nhích vì khối lượng của nó rất lớn.
-explanation_wrong.en: They pull on each other. The Sun's huge mass means it hardly moves.
-explanation_wrong.vi: Hai bên kéo lẫn nhau. Mặt Trời có khối lượng rất lớn nên gần như không dời chỗ.
+hint.en: Think of a tug-of-war rope. Does it pull one way only?
+hint.vi: Em nghĩ tới sợi dây kéo co. Nó chỉ kéo về một phía thôi sao?
+explanation_correct.en: Both pull. The Sun hardly moves because it has far more mass than Earth.
+explanation_correct.vi: Cả hai đều kéo. Mặt Trời gần như không nhúc nhích vì nó có khối lượng lớn hơn Trái Đất rất nhiều.
+explanation_wrong.en: They pull each other, but the Sun has more mass, so it hardly moves.
+explanation_wrong.vi: Hai bên kéo lẫn nhau, nhưng Mặt Trời có khối lượng lớn hơn nhiều, nên gần như không dời chỗ.
 feedback_true.en: Earth has mass, and everything with mass pulls on other things.
 feedback_true.vi: Trái Đất có khối lượng, mà mọi vật có khối lượng đều kéo vật khác.
-> DOK 3: bắt lỗi lời Na (ý sai `gravity_one_way`), nối bài 2 (mọi vật có khối lượng đều kéo, câu w1) với đoạn bốn. Gợi ý hỏi ngược để bé tự suy. `explanation_correct` hai câu, sáu và chín từ, đứng một mình được (thẻ ôn). Hình câu hỏi hiện (câu `true_false`), lần duy nhất trong lượt.
+> K10: dựa trên đoạn bốn ("Earth pulls the Sun too, but the Sun has far more mass") và w1 (mọi vật đều kéo mọi vật khác). DOK 3: bắt lỗi lời Na (ý sai `gravity_one_way`), nối bài 2 (mọi vật có khối lượng đều kéo, câu w1) với đoạn bốn. Gợi ý hỏi ngược để bé tự suy. `explanation_correct` hai câu, sáu và chín từ, đứng một mình được (thẻ ôn). Hình câu hỏi hiện (câu `true_false`), lần duy nhất trong lượt.
 > [CẦN KIỂM] Lực hút giữa Trái Đất và Mặt Trời bằng nhau về độ lớn (định luật ba Niu-tơn); Mặt Trời chỉ lắc rất nhẹ quanh khối tâm chung. Nguồn (chưa mở): NASA Space Place, "What Is Gravity?"; NASA Science, "Orbits and Kepler's Laws".
 
 ## Câu hỏi mở
@@ -586,7 +592,7 @@ hints.2.en: Think about how the Moon is moving all the time.
 hints.2.vi: Em nghĩ xem Mặt Trăng lúc nào cũng chuyển động thế nào.
 sample.en: Earth's gravity does pull the Moon. But the Moon moves sideways very fast. So it keeps falling around Earth, not onto it.
 sample.vi: Trọng lực Trái Đất có kéo Mặt Trăng. Nhưng Mặt Trăng lao ngang rất nhanh. Vì vậy nó cứ rơi vòng quanh Trái Đất, chứ không rơi xuống.
-> Câu hỏi mười bốn từ (hai câu: sáu và tám); câu mẫu hai mươi hai từ (giới hạn bốn mươi). [CẦN KIỂM] Mặt Trăng đi trên quỹ đạo khoảng một ki-lô-mét mỗi giây. Nguồn (chưa mở): NASA, "Moon Fact Sheet" (mean orbital velocity). Chữ cho trẻ không nói số.
+> K10: dựa trên đoạn bốn (rơi về Mặt Trời nhưng lao ngang nên cứ trượt qua) và đoạn năm (trọng lực giữ Mặt Trăng trên quỹ đạo). Câu hỏi mười bốn từ (hai câu: sáu và tám); câu mẫu hai mươi hai từ (giới hạn bốn mươi). [CẦN KIỂM] Mặt Trăng đi trên quỹ đạo khoảng một ki-lô-mét mỗi giây. Nguồn (chưa mở): NASA, "Moon Fact Sheet" (mean orbital velocity). Chữ cho trẻ không nói số.
 
 #### point open_pull
 text.en: Earth's gravity pulls the Moon
@@ -602,7 +608,7 @@ text.vi: Nó rơi vòng quanh, không rơi xuống
 
 ## Từ vựng
 
-> Bốn từ core (orbit, path, straight, galaxy; Scientist bốn tới năm), một từ thêm (Milky Way). Năm từ, trong khoảng bốn tới tám. Cả năm in đậm một lần ở phần Đọc. `orbit` đã là từ core Discoverer *Hệ Mặt Trời* bài 2; ở đây là từ core lần nữa vì bài dạy **vì sao** có quỹ đạo (Scientist được nhắc lại từ cũ ở mức sâu hơn).
+> Ba từ core (orbit, straight, galaxy; Scientist ba tới năm), một từ thêm (Milky Way). Bốn từ, trong khoảng bốn tới tám. Cả bốn in đậm một lần ở phần Đọc. Bỏ `path` (SK-133, id `a85f89ce-a462-4757-b425-9b6a5e09ad9e`) để K14 còn bốn theo máy. `orbit` đã là từ core Discoverer *Hệ Mặt Trời* bài 2; ở đây là từ core lần nữa vì bài dạy **vì sao** có quỹ đạo (Scientist được nhắc lại từ cũ ở mức sâu hơn).
 
 ### orbit
 id: abd96ec1-a388-41c6-90c4-95f02628c1a1
@@ -614,17 +620,6 @@ example.vi: Mặt Trăng mất khoảng một tháng để đi hết một vòng
 image.brief: Dùng lại hình `q1_orbit`.
 image.alt.en: A small planet on a loop around the Sun
 image.alt.vi: Một hành tinh nhỏ trên vòng quanh Mặt Trời
-
-### path
-id: a85f89ce-a462-4757-b425-9b6a5e09ad9e
-tier: core
-term.en: path
-term.vi: đường đi
-example.en: The ball's path bends into a circle.
-example.vi: Đường đi của quả bóng uốn thành một vòng tròn.
-image.brief: Dùng lại hình `read_p2`.
-image.alt.en: A ball on a string, swinging in a circle
-image.alt.vi: Quả bóng buộc dây đang quay vòng tròn
 
 ### straight
 id: d72c932b-30ad-4a7e-8516-52aa02236e24
@@ -684,14 +679,14 @@ image.alt.vi: Thiên hà xoắn ốc, Mặt Trời ở xa tâm
 - **Giấy cắt style E, không mũi tên, không chữ, không số.** Chuyển động vẽ bằng nhiều bản nối nhau (bản trước mờ hơn); đường "sẽ đi nếu không có lực kéo" ở `read_p4` là một vệt thẳng rất mờ, không phải mũi tên.
 - **Chuỗi, cặp cùng cảnh (luật khung 8):** `read_p3` và `read_p4` cùng khung, cùng cỡ vật (cặp "không kéo" và "có kéo"); ba lựa chọn Dừng lại nghĩ cùng khung với `read_p2`; bốn lựa chọn q2 cùng khung; bốn thẻ q1 cùng nền; bốn lựa chọn q5 cùng nền với hình câu hỏi q5.
 - **Ảnh thật cần tìm mới: hai** (`read_p5` lõi Ngân Hà, cắt thêm bản vuông cho thẻ Chơi `arrange_centre`; `arrange_craft` tàu vũ trụ quanh Mặt Trăng). Năm ảnh hành tinh (`q3_jupiter`, `q3_saturn`, `q4_mercury`, `q4_venus`, `q4_mars`) dùng lại ảnh Discoverer *Hệ Mặt Trời* bài 5, 6 (designer 02/12 lượt 6 chép mục vào file chọn ảnh, cắt lại cho khung Scientist).
-- **Ảnh mượn từ bài 1, 2 (không tìm mới):** `arrange_sun`, `arrange_moon` (bài 2), `read_p5` Trái Đất (bài 1), `read_p2` (bài 2, câu w1).
+- **Ảnh mượn từ bài 1, 2 (không tìm mới):** `arrange_sun`, `arrange_moon` (bài 2), `read_p5` Trái Đất (bài 1), `read_p2` (bài 2, câu w1), `q1_force`, `q1_mass` (bài 2, thẻ q1 mới thay `q1_horizon`, `q1_shadow`; hai hình giấy cắt cũ của hai thẻ đó bỏ). Hình vẽ mới giảm hai (từ hai mươi lăm xuống hai mươi ba).
 - **Hình vẽ mới (giấy cắt): hai mươi lăm** (`read_p1` tới `read_p4`; ba `think`; nền `background_image` Chơi; bốn thẻ q1; bốn lựa chọn q2; hình câu q5 và bốn lựa chọn q5; hình câu hỏi mở; thẻ thưởng).
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
 | `read_p1` | đoạn một, hình câu w2 (hiện), hình câu q3 (ẩn) | 3 |
-| `read_p2` | đoạn hai, hình câu q2 (ẩn), từ `path` | 3 |
+| `read_p2` | đoạn hai, hình câu q2 (ẩn) | 2 |
 | `read_p3` | đoạn ba, hình câu q4 (ẩn nếu app ẩn hình câu `order_sequence`; nếu hiện thì vẫn một lần trong lượt) | 2 |
 | `read_p4` | đoạn bốn, hình câu q1 (ẩn), hình câu q6 (hiện) | 3 |
 | `read_p5` | đoạn năm, thẻ Chơi `arrange_centre`, từ `milky_way` | 3 |
@@ -705,8 +700,9 @@ image.alt.vi: Thiên hà xoắn ốc, Mặt Trời ở xa tâm
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` ×2 (w1 `recall_from.lesson` bài 2: chạy `ids` cho bài 2 trước; w2 `prior_knowledge`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 2`, ba `think`, không `fact`, năm từ in đậm, trong đó `**Milky Way**{milky_way}`), `word_list` (`new_words`, bốn từ core). Chơi: `arrange_board` `stack` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, có `background_image`, không nhãn tầng). Không có `## Thí nghiệm`. Quiz: `fill_blank_bank`, `single_choice` ×2, `multi_choice` (bốn lựa chọn, một đúng), `order_sequence` (bốn thẻ), `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `galactic_year`.
+- **Block và format:** Khởi động `true_false` ×2 (w1 `recall_from.lesson` bài 2: chạy `ids` cho bài 2 trước; w2 `prior_knowledge`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm: orbit, straight, galaxy, `**Milky Way**{milky_way}`), `word_list` (`new_words`, ba từ core; không còn khối từ `path`). Chơi: `arrange_board` `stack` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, có `background_image`, không nhãn tầng). Không có `## Thí nghiệm`. Quiz: `fill_blank_bank`, `single_choice` ×2, `multi_choice` (bốn lựa chọn, một đúng), `order_sequence` (bốn thẻ), `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `galactic_year`.
 - **Tham chiếu:** `misconception: heavy_falls_faster` (q5, key của bài 2), `gravity_one_way` (q6) → `_topic.md` (thêm 02/12, `id` trống). Ảnh mượn: bài 1 `read_p5`; bài 2 `read_p2`, `arrange_sun`, `arrange_moon`.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 44 · 41 · 41 · 48 · 43 = 217; ký tự EN dài nhất khoảng 248 (đoạn bốn), VI dài nhất khoảng 257 (đoạn năm); câu Dừng lại nghĩ 10; câu hỏi mở 14; câu mẫu 22; ý dài nhất 5. Câu EN dài nhất mười ba từ (câu thứ hai `explanation_correct` q4; câu `feedback` của `q2_pull_only`).
+- **SK-133 (08/12):** `q1` `version` 1 → 2 (hai thẻ nhiễu `horizon`, `shadow` thành `force`, `mass`, mượn ảnh bài 2). `path` bỏ khỏi từ vựng. Chữ `w1` đổi theo bài 2 mới (ý, đáp án giữ). Ảnh thẻ `q1_force`, `q1_mass` ở đây dùng lại ảnh bài 2 nên bộ thẻ q1 gồm hai ảnh giấy cắt và hai ảnh thật.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 40 · 36 · 42 · 43 · 46 = 207; ký tự EN dài nhất khoảng 245 (đoạn năm), VI dài nhất khoảng 250 (đoạn năm); câu Dừng lại nghĩ 10; câu hỏi mở 14; câu mẫu 22; ý dài nhất 5. Câu EN dài nhất trong Đọc mười hai từ; ngoài Đọc có câu mười ba từ (câu thứ hai `explanation_correct` q4; câu `feedback` của `q2_pull_only`).
 - **Giọng đọc:** VI không chữ số; nghe thử "ba mươi ki-lô-mét", "hai trăm ba mươi triệu năm", "dải Ngân Hà", "Sao Thuỷ". EN nghe thử "230 million", "Milky Way", "spacecraft", "galaxy".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** orbit, path, straight (đã có ở Flyers), galaxy, Milky Way, inwards, sideways, spacecraft, snaps, Mercury, Venus, Jupiter, Saturn, Mars, kilometres, steady.

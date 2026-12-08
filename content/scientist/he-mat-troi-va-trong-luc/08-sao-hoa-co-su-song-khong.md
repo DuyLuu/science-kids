@@ -26,14 +26,15 @@ vi: Em giải thích được một hành tinh cần gì để có sự sống, 
 > Câu trả lời của bài là "chưa tìm thấy", không phải "không có": khoa học còn đang tìm.
 
 ## Ý chính
-1.en: Life as we know it needs liquid water, energy and the right temperature.
-1.vi: Sự sống mà ta biết cần nước lỏng, năng lượng và nhiệt độ vừa phải.
-2.en: Earth's distance from the Sun and its thick atmosphere keep its water liquid.
-2.vi: Khoảng cách từ Trái Đất tới Mặt Trời và lớp khí quyển dày giữ cho nước ở thể lỏng.
-3.en: Mars is cold with thin air, and no life has been found there.
-3.vi: Sao Hoả lạnh, không khí loãng, và chưa ai tìm thấy sự sống ở đó.
-> Từ cụ thể tới trừu tượng: điều sự sống cần (nước, nắng, ấm) → vì sao Trái Đất có đủ → áp vào một hành tinh khác và nói rõ điều đã biết, chưa biết. Câu EN dài nhất mười ba từ.
-> Ghép với câu đầu mỗi đoạn đọc (đếm tay): ý một ↔ đoạn một ("Every living thing we know needs liquid water.": know, need, liquid, water); ý hai ↔ đoạn hai ("Earth sits at a good distance from the Sun.": earth, distance, sun); ý ba ↔ đoạn bốn ("Today, Mars is a cold desert.": mars, cold). Máy đếm lại.
+1.en: Living things need flowing water and the right warmth.
+1.vi: Sinh vật cần nước chảy được và độ ấm vừa phải.
+2.en: Earth's distance from the Sun and thick air keep water liquid.
+2.vi: Khoảng cách tới Mặt Trời và lớp không khí dày giữ cho nước trên Trái Đất ở thể lỏng.
+3.en: Mars is cold with thin air, and no life has been found.
+3.vi: Sao Hoả lạnh, không khí loãng, và chưa ai tìm thấy sự sống.
+> K1–K16 (SK-133, 08/12, vòng 2, nháp AI): bậc viết lại chữ (trượt 4 tiêu chí nặng: K1, K3, K4, K5); trước trượt 8/16 (K1 K3 K4 K5 K10 K13 K15 K16) → sau 0/16; K14 = 4 (liquid, temperature, atmosphere, rover; `frozen` là từ thường, tier extra; đã học ở các bài trước: gravity, orbit, evidence, axis); K8: ba ý EN 9 · 10 · 12 từ, không thuật ngữ; K10: q5_spin bỏ số "ngày Sao Hoả", q1 q3 q6 giải thích không còn chép câu đoạn đọc; K13: giải thích có "so/vì" hoặc so sánh (tấm chăn, đèn); K16: đoạn đọc không còn con số nào (bỏ "hơn một trăm lần").
+> Từ cụ thể tới trừu tượng: điều sự sống cần (nước, ấm) → vì sao Trái Đất có đủ (khoảng cách, không khí) → áp vào một hành tinh khác và nói rõ điều đã biết, chưa biết. Capstone: Chơi giữ (năm thẻ nối các bài trước: trọng lực giữ quỹ đạo → khoảng cách → không quá nóng/lạnh → nước lỏng → sinh vật); năng lượng bỏ khỏi ý chính một (K15), thẻ Chơi không nhắc năng lượng nên Chơi vẫn khớp.
+> Ghép với câu đầu mỗi đoạn đọc (đếm tay): ý một ↔ đoạn một ("Every living thing we know needs water.": living, thing, need, water); ý hai (vòng 2: "Earth's distance from the Sun and thick air keep water liquid.") ↔ đoạn hai ("Earth sits at a good distance from the Sun.": earth, distance, sun); ý ba ↔ đoạn bốn ("Today, Mars looks like a cold desert.": mars, cold). Đoạn ba, năm không ghép ý chính. Máy đếm lại (`validate --key-points`).
 
 ## Khởi động
 
@@ -54,12 +55,12 @@ image.alt.vi: Hành tinh màu đỏ cam
 answer: true
 hint.en: Think about what happens to old iron left out in the rain.
 hint.vi: Em nghĩ xem đồ sắt cũ để ngoài mưa lâu ngày thì thế nào.
-explanation_correct.en: Yes. Rusty dust and rocks give Mars its red colour.
-explanation_correct.vi: Đúng rồi. Bụi và đá bị gỉ làm Sao Hoả có màu đỏ.
-explanation_wrong.en: Mars is red because of rust in its rocks and dust.
-explanation_wrong.vi: Sao Hoả đỏ vì đá và bụi ở đó bị gỉ.
-feedback_false.en: Mars gets its red colour from rust in its rocks and dust.
-feedback_false.vi: Màu đỏ của Sao Hoả là do gỉ trong đá và bụi.
+explanation_correct.en: Yes. Rust is red-brown, so rusty rocks and dust make Mars look red.
+explanation_correct.vi: Đúng rồi. Gỉ có màu đỏ nâu, nên đá và bụi bị gỉ làm Sao Hoả trông đỏ.
+explanation_wrong.en: Rust is red-brown. Mars has rusty rocks and dust, so it looks red.
+explanation_wrong.vi: Gỉ có màu đỏ nâu, và Sao Hoả có đá, bụi bị gỉ, nên trông đỏ.
+feedback_false.en: Rusty rocks and dust are red-brown, so Mars looks red.
+feedback_false.vi: Đá và bụi bị gỉ có màu đỏ nâu, nên Sao Hoả trông đỏ.
 
 ### w2
 id: b389608b-77ab-4240-815b-504b586ebe22
@@ -98,10 +99,10 @@ image.alt.en: A telescope on a stand under the stars
 image.alt.vi: Kính thiên văn trên chân đỡ dưới bầu trời sao
 hint.en: Think about what the telescope showed about Venus and Jupiter.
 hint.vi: Em nghĩ tới điều kính thiên văn cho thấy về Sao Kim và Sao Mộc nhé.
-explanation_correct.en: Yes. Earth and the other planets go around the Sun.
-explanation_correct.vi: Đúng rồi. Trái Đất và các hành tinh khác đi quanh Mặt Trời.
-explanation_wrong.en: The answer is the Sun in the middle. The planets go around it.
-explanation_wrong.vi: Đáp án là Mặt Trời ở giữa. Các hành tinh đi quanh Mặt Trời.
+explanation_correct.en: Yes. The telescope showed that Venus circles the Sun. So the planets circle it.
+explanation_correct.vi: Đúng rồi. Kính thiên văn cho thấy Sao Kim đi quanh Mặt Trời, nên các hành tinh quay quanh nó.
+explanation_wrong.en: The answer is the Sun in the middle, because the planets go around it.
+explanation_wrong.vi: Đáp án là Mặt Trời ở giữa, vì các hành tinh đi quanh Mặt Trời.
 > Thêm 02/12 (SK-102, pm chốt lượt 6): ôn bài 7, khoảng một ngày sau; nền cho đoạn hai bài này (Trái Đất, Sao Kim, Sao Hoả cùng đi quanh Mặt Trời). Không tên người (như bài 7). Bốn hình mượn bài 7 (hai thẻ Chơi `arrange_change`, `arrange_model` và hai hình Dừng lại nghĩ), cùng là giấy cắt; hình câu hỏi (kính thiên văn) trung tính, app ẩn. Designer xem lại crop khung lựa chọn (hình gốc là thẻ vuông và khung tròn).
 
 #### option w3_sun_middle
@@ -144,10 +145,11 @@ image.alt.vi: Các ngôi sao xếp vòng quanh Trái Đất
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười một từ EN (đếm tay: bốn mươi bảy, bốn mươi ba, ba mươi bảy, bốn mươi sáu, ba mươi tám), mỗi câu tối đa mười hai từ. Ký tự (bỏ `**`, `{key}`, đếm tay): EN dài nhất khoảng hai trăm bốn mươi hai (đoạn bốn), VI dài nhất khoảng hai trăm năm mươi lăm (đoạn hai); trong mức.
-> Mạch: sự sống cần gì → khoảng cách và quỹ đạo của Trái Đất (bài 3, 4, 6) → khí quyển và trọng lực (bài 2) → Sao Hoả hôm nay → bằng chứng Sao Hoả xưa ẩm hơn, và điều khoa học chưa biết (bài 7: bằng chứng).
+> Câu hỏi trục: What does a planet need to have life? · Một hành tinh cần gì để có sự sống?
+> SK-133 (08/12, nháp AI): năm đoạn, hai trăm từ EN (đếm tay: bốn mươi bảy, ba mươi bảy, ba mươi ba, ba mươi chín, bốn mươi bốn), mỗi câu tối đa mười hai từ. Ký tự (bỏ `**`, `{key}`, đếm tay): EN dài nhất khoảng hai trăm bốn mươi hai (đoạn năm), VI dài nhất khoảng hai trăm năm mươi (đoạn năm); trong mức. Đoạn cuối trả lời câu trục.
+> Mạch: sự sống cần gì (nước chảy, ấm) → khoảng cách tới Mặt Trời (bài 4, 6) → không khí và trọng lực (bài 2) → Sao Hoả hôm nay → bằng chứng Sao Hoả xưa ẩm hơn, điều chưa biết (bài 7: bằng chứng), rồi trả lời câu trục.
 > Dừng lại nghĩ sau đoạn ba: bé ghép "ở xa Mặt Trời" với "không khí loãng" để đoán nước trên Sao Hoả ra sao; đoạn bốn trả lời. Không chấm.
-> Từ in đậm: liquid, temperature (đoạn một), atmosphere (đoạn ba), frozen (đoạn bốn), rovers (đoạn năm, từ thêm). Mỗi từ một lần.
+> Từ in đậm: liquid, temperature (đoạn một), atmosphere (đoạn ba), rovers (đoạn năm, từ thêm). Mỗi từ một lần, sau khi ý đã nói bằng chữ thường (K3). `frozen` giờ là chữ thường, bỏ khỏi `term_keys`; số "hơn một trăm lần loãng hơn" bỏ khỏi chữ (K16), vẫn đúng trong ghi chú [CẦN KIỂM].
 
 ### read
 id: f82bace7-05f3-4b5f-b857-65d2eeb55c78
@@ -158,28 +160,30 @@ stop.question.en: Mars has thin air and is far from the Sun. What happens to its
 stop.question.vi: Sao Hoả có không khí loãng và ở xa Mặt Trời. Nước ở đó sẽ ra sao?
 
 #### paragraph read_p1
-text.en: Every living thing we know needs **liquid** water. It also needs energy, like sunlight or food. Its home must be the right **temperature**, not too hot or cold. Earth has all of this. Is any other planet like Earth? Mars is a good place to look.
-text.vi: Mọi sinh vật ta biết đều cần nước ở thể lỏng. Chúng còn cần năng lượng, như ánh nắng hay thức ăn. Nơi chúng sống phải có nhiệt độ vừa phải, không quá nóng hay quá lạnh. Trái Đất có đủ những điều này. Có hành tinh nào khác giống Trái Đất không? Sao Hoả là nơi đáng tìm hiểu.
+text.en: Every living thing we know needs water. A pond or a stream gives fish and frogs a home. The water must be **liquid**, so it can flow. The home must be the right **temperature**, not too hot or cold. Earth has both. Is any other planet like Earth?
+text.vi: Mọi sinh vật ta biết đều cần nước. Ao hay suối là nhà của cá và ếch. Nước phải ở thể lỏng, để còn chảy được. Nơi ở phải có nhiệt độ vừa phải, không quá nóng hay quá lạnh. Trái Đất có cả hai. Có hành tinh nào khác giống Trái Đất không?
 image.brief: [ảnh] Một con suối nhỏ chảy giữa rừng xanh, nắng xuyên qua tán lá chiếu xuống mặt nước và rêu xanh trên đá; chụp vừa, ngang tầm mắt. Không người, không cầu, không biển báo, không chữ. Cảnh chung, không cần là Việt Nam (G5). Ảnh Commons CC0 hoặc CC BY. Từ khoá tìm ảnh (EN): forest stream green moss sunlight
 image.alt.en: A stream flowing through a sunny green forest
 image.alt.vi: Con suối chảy qua khu rừng xanh đầy nắng
 > [CẦN KIỂM] Mọi sự sống ta biết cần nước lỏng, một nguồn năng lượng (ánh sáng hay chất hoá học) và chất dinh dưỡng; nhiệt độ phải để nước ở thể lỏng. Nguồn (chưa mở): NASA Astrobiology, "About Life Detection" hoặc NASA Science, "What is Astrobiology?", https://science.nasa.gov/astrobiology/ . Chữ cho trẻ không nói "chất dinh dưỡng" (gộp vào "food").
 
 #### paragraph read_p2
-text.en: Earth sits at a good distance from the Sun. Venus, closer in, is far too hot for liquid water. Mars, farther out, is much colder. Earth's orbit is almost a circle, so our distance hardly changes. Gravity keeps us on that steady path.
-text.vi: Trái Đất ở cách Mặt Trời một khoảng vừa phải. Sao Kim ở gần hơn, quá nóng nên không giữ được nước lỏng. Sao Hoả ở xa hơn, lạnh hơn nhiều. Quỹ đạo Trái Đất gần như tròn, nên khoảng cách ấy gần như không đổi. Trọng lực giữ ta trên đường đi đều đặn đó.
+text.en: Earth sits at a good distance from the Sun. Think of a campfire: close burns, far feels cold. Venus is closer to the Sun and far too hot. Mars is farther from the Sun and much colder.
+text.vi: Trái Đất ở cách Mặt Trời một khoảng vừa phải. Hãy nghĩ tới đống lửa trại: đứng gần thì bỏng, đứng xa thì lạnh. Sao Kim gần Mặt Trời hơn và quá nóng. Sao Hoả xa Mặt Trời hơn và lạnh hơn nhiều.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), sơ đồ không đúng tỉ lệ, nhìn từ trên cao, nền chàm sẫm: góc đĩa Mặt Trời vàng hoè ở mép trái; ba cung quỹ đạo kem mảnh đồng tâm ở ba khoảng cách tăng dần; trên cung gần nhất là Sao Kim màu kem nhạt phủ mây, trên cung giữa là Trái Đất (bộ mảnh chung của Discoverer #7), trên cung xa nhất là Sao Hoả đỏ cam có một chấm trắng ở cực. Không mũi tên, không chữ, không số, không vùng tô màu.
 image.alt.en: The Sun with Venus, Earth and Mars on their paths
 image.alt.vi: Mặt Trời với Sao Kim, Trái Đất và Sao Hoả trên đường đi của chúng
-> Đoạn này nối bài 3 (trọng lực giữ quỹ đạo), bài 4 (quỹ đạo gần tròn, câu w1 bài 4), bài 6 (khoảng cách). Sao Kim nóng phần lớn vì khí quyển dày giữ nhiệt; chữ cho trẻ chỉ nói "closer in, far too hot", đúng mà không đủ: đoạn ba nói thêm vai trò của khí quyển.
+> Đoạn này nối bài 4 (nắng, quỹ đạo gần tròn) và bài 6 (khoảng cách). SK-133: bỏ câu quỹ đạo và trọng lực (K15, ba câu thông tin); ý đó nằm ở thẻ Chơi `arrange_orbit`, `arrange_distance`. Sao Kim nóng phần lớn vì khí quyển dày giữ nhiệt; chữ cho trẻ chỉ nói "closer to the Sun and far too hot", đúng mà không đủ.
+> [CẦN KIỂM] So sánh mới (SK-133): đống lửa trại, đứng gần thì bỏng, đứng xa thì lạnh, để chỉ khoảng cách quyết định độ ấm. Hợp lẽ thường; người duyệt xem có làm trẻ nghĩ Mặt Trời cũng "toả nhiệt qua không khí" hay không.
 > [CẦN KIỂM] Nhiệt độ bề mặt Sao Kim khoảng bốn trăm sáu mươi tư độ C; nhiệt độ trung bình Sao Hoả khoảng âm sáu mươi lăm độ C. Nguồn (chưa mở): NASA, "Venus Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html ; "Mars Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html . Hình câu q1 và hình câu q5 (ẩn) dùng lại ảnh này.
 
 #### paragraph read_p3
-text.en: Air matters too. Earth's thick **atmosphere** keeps in warmth, like a blanket. It also blocks harmful rays from the Sun. Earth's gravity is strong enough to hold this air. Mars is smaller, and its gravity is weaker.
-text.vi: Không khí cũng quan trọng. Lớp khí quyển dày của Trái Đất giữ hơi ấm lại, như một tấm chăn. Nó còn chặn bớt những tia có hại từ Mặt Trời. Trọng lực Trái Đất đủ mạnh để giữ lớp không khí này. Sao Hoả nhỏ hơn, và trọng lực của nó yếu hơn.
+text.en: Air matters too. Earth is wrapped in a thick blanket of air. This **atmosphere** keeps in warmth. Earth's gravity is strong enough to hold it. Mars is smaller, so its gravity is weaker.
+text.vi: Không khí cũng quan trọng. Trái Đất được bọc trong một tấm chăn không khí dày. Lớp khí quyển này giữ hơi ấm lại. Trọng lực Trái Đất đủ mạnh để giữ nó. Sao Hoả nhỏ hơn, nên trọng lực yếu hơn.
 image.brief: [ảnh] Mép Trái Đất chụp từ Trạm Vũ trụ Quốc tế (ảnh NASA, phạm vi công cộng): đường cong chân trời, phía trên là một lớp khí mỏng màu xanh lam phát sáng, trên nữa là vũ trụ đen. Phóng to kiểm **không thấy vùng Đông Nam Á** (luật quả địa cầu); ảnh chỉ thấy mây và biển ở mép là tốt nhất. Không thấy thân trạm, không chữ, không khung ngày giờ. Từ khoá tìm ảnh (EN): Earth atmosphere limb ISS NASA
 image.alt.en: A thin blue layer of air at Earth's edge
 image.alt.vi: Lớp không khí mỏng màu xanh ở mép Trái Đất
+> SK-133: bỏ câu "chặn tia có hại" (K15); so sánh "tấm chăn" giữ lại.
 > [CẦN KIỂM] (1) Khí quyển giữ nhiệt (hiệu ứng nhà kính tự nhiên), tầng ô-dôn chặn bớt tia cực tím. (2) Trọng lực bề mặt Sao Hoả khoảng ba mươi tám phần trăm Trái Đất. (3) Sao Hoả mất phần lớn khí quyển chủ yếu do gió Mặt Trời thổi bay sau khi từ trường của nó yếu đi; trọng lực yếu góp phần. Chữ cho trẻ chỉ nêu "nhỏ hơn, trọng lực yếu hơn" và không nói đó là lý do duy nhất. Nguồn (chưa mở): NASA, "MAVEN: How Mars lost its atmosphere", https://science.nasa.gov/mission/maven/ ; NASA, "Mars Fact Sheet" (như trên). Đoạn này nối bài 2 (trọng lực).
 
 #### think read_think_ice
@@ -205,19 +209,20 @@ image.alt.vi: Vũng nước bốc hơi trên mặt đất đá đỏ
 > Ba lựa chọn tả kết quả, không chấm; đoạn bốn trả lời.
 
 #### paragraph read_p4
-text.en: Today, Mars is a cold desert. Its air is more than a hundred times thinner than ours. Most of its water is **frozen**, in ice caps and under the ground. Liquid water cannot last long on the surface. It would quickly freeze or turn into gas.
-text.vi: Ngày nay, Sao Hoả là một sa mạc lạnh. Không khí ở đó loãng hơn của ta hơn một trăm lần. Phần lớn nước trên Sao Hoả đã đóng băng, ở các chỏm băng và dưới lòng đất. Nước lỏng không tồn tại lâu trên bề mặt. Nó sẽ nhanh chóng đóng băng hoặc bay hơi.
+text.en: Today, Mars looks like a cold desert with very thin air. Thin air holds little heat. Most of its water is frozen, in ice caps and underground. Liquid water on the surface would quickly freeze or turn into gas.
+text.vi: Ngày nay, Sao Hoả trông như một sa mạc lạnh với không khí rất loãng. Không khí loãng giữ được ít nhiệt. Phần lớn nước ở đó đã đóng băng, ở các chỏm băng và dưới lòng đất. Nước lỏng trên bề mặt sẽ nhanh chóng đóng băng hoặc bay hơi.
 image.brief: [ảnh] Bề mặt Sao Hoả chụp từ xe tự hành (NASA, ví dụ Curiosity hay Perseverance): đồng bằng đá đỏ nâu, đồi xa, trời màu bơ nhạt; không thấy bánh xe, cần máy hay bóng của xe, không chữ, không khung số liệu, không thước màu. Đọc dòng credit ở trang gốc (thường "NASA/JPL-Caltech"). Từ khoá tìm ảnh (EN): Mars surface panorama rocks NASA rover
 > Giấy phép ảnh: designer đã kiểm trang gốc (02/12 lượt 6): PIA16453 Rocknest, xe Curiosity, NASA/JPL-Caltech/MSSS, Commons ghi phạm vi công cộng theo chính sách ảnh JPL.
 image.alt.en: A cold, rocky red desert on Mars
 image.alt.vi: Sa mạc đá đỏ lạnh lẽo trên Sao Hoả
 fact.en: Mars has seasons too, because its axis is tilted, like Earth's!
 fact.vi: Sao Hoả cũng có các mùa, vì trục của nó cũng nghiêng, giống Trái Đất!
+> SK-133: câu "không khí loãng hơn hơn một trăm lần" đã bỏ khỏi chữ (K16); chữ chỉ nói "rất loãng". Thêm câu "Thin air holds little heat." (khí quyển loãng giữ ít nhiệt, nối với ý tấm chăn ở đoạn ba).
 > [CẦN KIỂM] (1) Áp suất khí quyển bề mặt Sao Hoả khoảng không phẩy sáu phần trăm Trái Đất (loãng hơn khoảng một trăm sáu mươi lần). (2) Nước trên Sao Hoả phần lớn là băng ở hai chỏm cực và dưới mặt đất; nước lỏng không bền trên bề mặt vì áp suất thấp và lạnh. (3) Trục Sao Hoả nghiêng khoảng hai mươi lăm độ, nên có mùa. Nguồn (chưa mở): NASA, "Mars Fact Sheet" (như trên); NASA Science, "Mars Facts", https://science.nasa.gov/mars/facts/ . `fact` nối bài 4 (trục nghiêng); không trùng `fact` thẻ thưởng. Câu q6 dùng lại ảnh này.
 
 #### paragraph read_p5
-text.en: Long ago, Mars was wetter. Spacecraft have seen dry riverbeds. **Rovers**{rover} have found rocks that formed in water. So scientists keep searching for signs of tiny life, past or present. So far, no one has found life on Mars.
-text.vi: Từ rất lâu trước đây, Sao Hoả ẩm ướt hơn. Tàu vũ trụ đã thấy những lòng sông khô. Xe tự hành đã tìm thấy đá hình thành trong nước. Vì vậy các nhà khoa học vẫn tìm dấu vết của sự sống nhỏ bé, xưa hay nay. Đến nay, chưa ai tìm thấy sự sống trên Sao Hoả.
+text.en: Long ago, Mars was wetter. Spacecraft saw dry riverbeds, and **rovers**{rover} found rocks that formed in water. So scientists keep looking for tiny life. So far, no one has found life on Mars. A planet needs liquid water and gentle warmth to have life.
+text.vi: Xưa kia, Sao Hoả ẩm ướt hơn. Tàu vũ trụ thấy lòng sông khô, và xe tự hành tìm thấy đá hình thành trong nước. Nên các nhà khoa học vẫn tìm sự sống nhỏ bé. Đến nay, chưa ai tìm thấy sự sống trên Sao Hoả. Một hành tinh cần nước lỏng và hơi ấm vừa phải.
 image.brief: [ảnh] Ảnh chụp từ quỹ đạo (NASA) một vùng trên Sao Hoả có các lòng sông khô phân nhánh hay một châu thổ cổ (designer chọn châu thổ Eberswalde, ảnh MOC của NASA/JPL/Malin Space Science Systems, đã cắt bỏ thước tỉ lệ): các rãnh khô phân nhánh, uốn lượn. Ảnh NASA phạm vi công cộng; ảnh của ESA (CC BY-SA IGO) không dùng. Không chữ, không thước tỉ lệ, không mũi tên, không khung chú thích. Từ khoá tìm ảnh (EN): Mars dry river channels orbit NASA
 image.alt.en: Dry, branching river channels on Mars, seen from above
 image.alt.vi: Những lòng sông khô phân nhánh trên Sao Hoả, nhìn từ trên cao
@@ -229,7 +234,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: liquid, temperature, atmosphere, frozen
+term_keys: liquid, temperature, atmosphere
 
 ## Chơi
 
@@ -462,10 +467,10 @@ image.alt.en: White ice on red rocky ground
 image.alt.vi: Băng trắng trên mặt đất đá đỏ
 hint.en: Think about what water leaves behind, even after it is gone.
 hint.vi: Em nghĩ xem nước để lại dấu vết gì, kể cả khi nước đã hết.
-explanation_correct.en: Yes. Long ago, Mars was wetter than it is today.
-explanation_correct.vi: Đúng rồi. Từ rất lâu trước đây, Sao Hoả ẩm ướt hơn bây giờ.
-explanation_wrong.en: The answer is that Mars once had liquid water.
-explanation_wrong.vi: Đáp án là Sao Hoả từng có nước lỏng.
+explanation_correct.en: Yes. Rocks that formed in water show water was there. So Mars was wetter long ago.
+explanation_correct.vi: Đúng rồi. Đá hình thành trong nước cho thấy từng có nước ở đó, nên xưa kia Sao Hoả ẩm ướt hơn.
+explanation_wrong.en: Rocks that formed in water show that Mars once had liquid water.
+explanation_wrong.vi: Đá hình thành trong nước cho thấy Sao Hoả từng có nước lỏng.
 > DOK 2: rút kết luận đúng mức từ một bằng chứng (đá thành trong nước cho biết nước **đã từng** có, không cho biết nay có nước, cũng không chứng tỏ có sự sống). Bốn hình cùng một cảnh đất đỏ, cùng bố cục, chỉ khác một chi tiết (luật khung 8).
 
 #### option q3_once_water
@@ -518,10 +523,10 @@ image.alt.en: A small planet very close to a big star
 image.alt.vi: Một hành tinh nhỏ ở rất gần một ngôi sao lớn
 hint.en: Remember which planet is closer to the Sun than Earth.
 hint.vi: Em nhớ lại hành tinh nào ở gần Mặt Trời hơn Trái Đất.
-explanation_correct.en: Yes. Close to its star, a planet gets too hot, like Venus.
-explanation_correct.vi: Đúng rồi. Ở gần ngôi sao, hành tinh sẽ quá nóng, như Sao Kim.
-explanation_wrong.en: The answer is too hot. Venus, closer to the Sun, is far too hot.
-explanation_wrong.vi: Đáp án là quá nóng. Sao Kim ở gần Mặt Trời hơn, nên nóng quá mức.
+explanation_correct.en: Yes. Close to its star, a planet gets too much heat, like Venus.
+explanation_correct.vi: Đúng rồi. Ở gần ngôi sao, hành tinh nhận quá nhiều nhiệt, như Sao Kim.
+explanation_wrong.en: The answer is too hot, because Venus is closer to the Sun.
+explanation_wrong.vi: Đáp án là quá nóng, vì Sao Kim ở gần Mặt Trời hơn và nóng quá mức.
 > DOK 2: áp đoạn hai vào một hành tinh mới, quanh một ngôi sao khác (các ngôi sao khác cũng là mặt trời, Discoverer *Hệ Mặt Trời* bài 3). Hình câu hỏi ẩn; `alt` tả tình huống, không tả đáp án.
 
 #### option q4_too_hot
@@ -574,10 +579,10 @@ image.alt.en: The Sun with Venus, Earth and Mars on their paths
 image.alt.vi: Mặt Trời với Sao Kim, Trái Đất và Sao Hoả trên đường đi của chúng
 hint.en: Put together what you know about distance and air.
 hint.vi: Em ghép điều đã biết về khoảng cách và về không khí.
-explanation_correct.en: Yes. Less sunlight and thin air leave Mars far too cold for liquid water.
-explanation_correct.vi: Đúng rồi. Ít nắng và không khí loãng làm Sao Hoả quá lạnh, nước không giữ được thể lỏng.
-explanation_wrong.en: The answer is distance and thin air. Together they make Mars very cold.
-explanation_wrong.vi: Đáp án là khoảng cách và không khí loãng. Hai điều đó làm Sao Hoả rất lạnh.
+explanation_correct.en: Yes. Mars is far from the Sun and has thin air. So it is cold and its water freezes.
+explanation_correct.vi: Đúng rồi. Sao Hoả ở xa Mặt Trời và có không khí loãng. Nên nơi đó lạnh và nước đóng băng.
+explanation_wrong.en: The answer is distance and thin air. Together they make Mars very cold, so its water freezes.
+explanation_wrong.vi: Đáp án là khoảng cách và không khí loãng. Hai điều đó làm Sao Hoả rất lạnh, nên nước đóng băng.
 > DOK 3 (capstone): "chọn lý do đúng nhất", ghép hai mạch của chủ đề (khoảng cách tới Mặt Trời ở bài 3, 6; khí quyển và trọng lực ở bài 2) thành một lý do. Ba lý do sai đều chạm một điều có thật (màu đỏ, trọng lực, ngày Sao Hoả); `feedback` sửa điều đó, không nói đáp án. Hình câu hỏi ẩn.
 > Lựa chọn `q5_no_gravity` gần ý sai `no_gravity_in_space` của bài 2 nhưng khác câu (nói về một hành tinh, không về phi hành gia trong trạm), nên không gắn key; pm muốn gắn thì thêm `misconception: no_gravity_in_space` (Scientist cho tới hai câu).
 
@@ -611,14 +616,14 @@ image.alt.vi: Sao Hoả có đá và băng trôi ra xa
 
 #### option q5_spin
 correct: false
-feedback.en: A day on Mars is about as long as a day on Earth.
-feedback.vi: Một ngày trên Sao Hoả dài gần bằng một ngày trên Trái Đất.
+feedback.en: Spinning does not make a planet cold. Distance and thin air do.
+feedback.vi: Tự quay không làm hành tinh lạnh đi. Khoảng cách và không khí loãng mới làm vậy.
 label.en: It spins too fast
 label.vi: Nó tự quay quá nhanh
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: Sao Hoả đỏ cam với vài dải giấy mờ cong quanh xích đạo gợi quay rất nhanh. Không chữ, không mũi tên.
 image.alt.en: Mars with blurred bands as if spinning fast
 image.alt.vi: Sao Hoả có các dải mờ như đang quay nhanh
-> [CẦN KIỂM] Một ngày trên Sao Hoả khoảng hai mươi bốn giờ ba mươi bảy phút. Nguồn: NASA, "Mars Fact Sheet" (như trên).
+> SK-133: feedback không còn nêu độ dài ngày Sao Hoả (đoạn đọc không nói); chữ cũ có số liệu đã bỏ nên bỏ [CẦN KIỂM] về ngày Sao Hoả.
 
 ### q6
 id: fd406c9e-74c5-4279-82ca-1e98c167f127
@@ -643,10 +648,10 @@ image.alt.en: A cold, rocky red desert on Mars
 image.alt.vi: Sa mạc đá đỏ lạnh lẽo trên Sao Hoả
 hint.en: Think about what a very cold place does to water.
 hint.vi: Em nghĩ xem nơi rất lạnh làm nước thành gì.
-explanation_correct.en: Mars has lots of frozen water, in ice caps and under the ground.
-explanation_correct.vi: Sao Hoả có nhiều nước đóng băng, ở các chỏm băng và dưới lòng đất.
-explanation_wrong.en: Mars has water, but it is mostly frozen. It is a cold desert.
-explanation_wrong.vi: Sao Hoả có nước, nhưng phần lớn đã đóng băng. Đó là một sa mạc lạnh.
+explanation_correct.en: Most of Mars's water is frozen, in ice caps and underground. So the desert still has water.
+explanation_correct.vi: Phần lớn nước trên Sao Hoả đã đóng băng, ở các chỏm băng và dưới lòng đất. Nên sa mạc ấy vẫn có nước.
+explanation_wrong.en: Mars has water, but it is mostly frozen, because it is a cold desert.
+explanation_wrong.vi: Sao Hoả có nước, nhưng phần lớn đã đóng băng, vì đó là một sa mạc lạnh.
 feedback_true.en: A desert can still hide ice. Mars has ice caps at its poles.
 feedback_true.vi: Sa mạc vẫn có thể giấu băng. Sao Hoả có chỏm băng ở hai cực.
 > DOK 3: bắt lỗi suy luận "sa mạc nên không có nước" (sa mạc là nơi rất ít mưa, không phải nơi không có nước). Hình câu là chính cảnh sa mạc Na nói tới, không thấy băng, để hình không trả lời thay. `explanation_correct` đứng một mình được.
@@ -687,7 +692,7 @@ text.vi: Không khí quyển, không nước lỏng
 
 ## Từ vựng
 
-> Bốn từ core (liquid, temperature, atmosphere, frozen; Scientist bốn tới năm), một từ thêm (rover). Năm từ. Cả năm in đậm một lần ở phần Đọc (`**Rovers**{rover}`).
+> SK-133: ba từ core (liquid, temperature, atmosphere; core 3–5), một từ thêm (rover). K14 = 4 từ mới. Cả bốn in đậm một lần ở phần Đọc (`**rovers**{rover}`). Từ `frozen` (id `4ea8ebab-d6d5-4fea-aba4-82979b14f800`) bỏ khỏi từ vựng: thành chữ thường trong bài; Quiz vẫn dùng "frozen" như từ thông thường.
 
 ### liquid
 id: 5941e2a7-8b2c-41b9-81cc-5a621f3d49b3
@@ -722,17 +727,6 @@ image.brief: Dùng lại hình `q1_atmosphere`.
 image.alt.en: Earth wrapped in a soft blue layer
 image.alt.vi: Trái Đất được bọc một lớp xanh nhạt
 
-### frozen
-id: 4ea8ebab-d6d5-4fea-aba4-82979b14f800
-tier: core
-term.en: frozen
-term.vi: đóng băng
-example.en: Most water on Mars is frozen.
-example.vi: Phần lớn nước trên Sao Hoả đã đóng băng.
-image.brief: Dùng lại hình `read_think_ice`.
-image.alt.en: White ice on red rocky ground
-image.alt.vi: Băng trắng trên mặt đất đá đỏ
-
 ### rover
 id: a6973f39-6a9a-4976-891f-339e9a615171
 tier: extra
@@ -743,7 +737,7 @@ example.vi: Xe tự hành chạy trên Sao Hoả và nghiên cứu đá.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), một xe tự hành sáu bánh có cột camera cao, đứng trên mặt đất đá đỏ cam dưới trời hồng nhạt; không cờ, không chữ, không logo, không người, không mũi tên.
 image.alt.en: A six-wheeled rover on red rocky ground
 image.alt.vi: Xe tự hành sáu bánh trên mặt đất đá đỏ
-> Dạng in đậm ở đoạn năm là "Rovers" (`**Rovers**{rover}`). Hình vẽ thay ảnh thật để tránh logo, cờ trên xe.
+> Dạng in đậm ở đoạn năm là "rovers" (`**rovers**{rover}`, chữ thường vì không đứng đầu câu). Hình vẽ thay ảnh thật để tránh logo, cờ trên xe.
 
 ## Thưởng
 
@@ -775,7 +769,7 @@ image.alt.vi: Chỏm băng trắng trên đỉnh Sao Hoả đỏ
 | --- | --- | --- |
 | `read_p2` | đoạn hai, hình câu q1, hình câu q5 (ẩn) | 3 |
 | `read_p4` | đoạn bốn, hình câu q6 | 2 |
-| `read_think_ice` | Dừng lại nghĩ, hình câu q3 (ẩn), từ `frozen` | 3 |
+| `read_think_ice` | Dừng lại nghĩ, hình câu q3 (ẩn) | 2 |
 | `arrange_liquid` | thẻ Chơi, hình câu q2 (ẩn), từ `liquid` | 3 |
 | `q1_atmosphere` | thẻ từ q1, từ `atmosphere` | 2 |
 | `q1_temperature` | thẻ từ q1, từ `temperature` | 2 |
@@ -786,10 +780,10 @@ image.alt.vi: Chỏm băng trắng trên đỉnh Sao Hoả đỏ
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` ×2 + `single_choice` w3 (cả ba `recall_from.kind: lesson`; w3 thêm 02/12, `id` trống, chạy `ids`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn bốn, năm từ in đậm, trong đó `**Rovers**{rover}`), `word_list` (bốn từ core). Chơi: `arrange_board` `row` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt). Không thí nghiệm. Quiz: `fill_blank_bank`, `multi_choice` (năm lựa chọn, hai đúng), `single_choice` ×3, `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `mars_ice_cap` (`rarity: rare`).
+- **Block và format:** Khởi động `true_false` ×2 + `single_choice` w3 (cả ba `recall_from.kind: lesson`; w3 thêm 02/12, `id` trống, chạy `ids`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn bốn, bốn từ in đậm, trong đó `**rovers**{rover}`), `word_list` (ba từ core; `frozen` đã bỏ, SK-133). Chơi: `arrange_board` `row` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt). Không thí nghiệm. Quiz: `fill_blank_bank`, `multi_choice` (năm lựa chọn, hai đúng), `single_choice` ×3, `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `mars_ice_cap` (`rarity: rare`).
 - **Capstone:** `_topic.md` khối `### 08-sao-hoa-co-su-song-khong` có `tier: 4`, `capstone: true`. `rules.json › scientist.topic.capstone_strands_min` chưa có (SK-081 ghi để sau); các mạch bài này nối ghi ở Mục tiêu.
 - **Tham chiếu:** `misconception: mars_no_water` (q6) → `_topic.md`. `recall_from.lesson`: `he-mat-troi/cac-hanh-tinh-da`, `he-mat-troi-va-trong-luc/vi-sao-co-mua`. Ảnh mượn trỏ sang bài 5 (`q1_orbit`, `q2_wind` ở `he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu`) và bài 4.
 - **Màn Chơi, ví dụ để kiểm:** ô một có sẵn "The Sun". Bản đặt sai cho lần kiểm tra một: đổi chỗ `arrange_warm` và `arrange_liquid` → hai thẻ đó về kho, các ô khác khoá; bé bấm loa ở `arrange_liquid` nghe "In gentle warmth, water does not freeze or boil away." Lần hai đặt đúng → `messages.done`.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 47 · 43 · 37 · 46 · 38 = 211; câu Dừng lại nghĩ 15; lựa chọn tối đa 4 từ; `fact` 11; câu hỏi mở 15; câu mẫu 26; ý dài nhất 6. Câu EN dài nhất 15 từ (câu hỏi mở, `stop.question` hai câu mười và năm).
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 47 · 37 · 33 · 39 · 44 = 200 (SK-133); câu Dừng lại nghĩ 15; lựa chọn tối đa 4 từ; `fact` 11; câu hỏi mở 15; câu mẫu 26; ý dài nhất 6. Câu EN dài nhất 15 từ (câu hỏi mở, `stop.question` hai câu mười và năm).
 - **Giọng đọc:** VI không chữ số, không ký hiệu. Nghe thử VI "khí quyển", "thể lỏng", "xe tự hành", "chỏm băng". EN nghe thử "atmosphere", "temperature", "riverbeds", "rovers".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** liquid, energy, temperature, distance, orbit, atmosphere, blanket, harmful, rays, gravity, desert, thinner, frozen, ice caps, surface, riverbeds, rovers, spacecraft, signs, thermometer, unexpected.

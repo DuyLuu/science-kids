@@ -447,8 +447,8 @@
     "vocab.distance": {
       "same_as": "q1.q1_distance"
     },
-    "vocab.kilometre": {
-      "same_as": "learn.read.read_p4"
+    "vocab.squeeze": {
+      "same_as": "learn.read.read_p5"
     },
     "reward.earthrise": {
       "source": "Wikimedia Commons",

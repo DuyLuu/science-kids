@@ -419,9 +419,6 @@
     "vocab.lunar_eclipse": {
       "same_as": "learn.read.read_p3"
     },
-    "vocab.sphere": {
-      "same_as": "learn.read.read_p5"
-    },
     "reward.earths_shadow": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Paranal_and_the_Shadow_of_the_Earth.jpg",

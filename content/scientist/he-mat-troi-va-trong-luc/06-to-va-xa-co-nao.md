@@ -25,14 +25,15 @@ vi: Em so sánh được độ lớn và khoảng cách của Trái Đất, Mặ
 > G2, G3: thí nghiệm là mô hình hiện tượng (vật thật trong nhà làm Mặt Trời, Trái Đất, Mặt Trăng), không phải bài về dụng cụ.
 
 ## Ý chính
-1.en: The Sun's diameter is about one hundred and nine times Earth's diameter.
-1.vi: Đường kính Mặt Trời gấp chừng một trăm lẻ chín lần đường kính Trái Đất.
-2.en: The Sun is about four hundred times farther from us than the Moon.
+1.en: A row of about one hundred and nine Earths spans the Sun.
+1.vi: Một hàng chừng một trăm lẻ chín Trái Đất trải ngang qua Mặt Trời.
+2.en: The Sun is about four hundred times farther away than the Moon.
 2.vi: Mặt Trời ở xa ta gấp chừng bốn trăm lần Mặt Trăng.
-3.en: Space is mostly empty, so most pictures are not drawn to scale.
-3.vi: Vũ trụ phần lớn là khoảng trống, nên phần lớn hình vẽ không đúng tỉ lệ.
-> Từ cụ thể tới trừu tượng: cỡ (so được bằng mô hình) → khoảng cách (khó hình dung hơn) → kết luận chung về vũ trụ và về hình vẽ. Câu EN dài nhất mười hai từ.
-> Ghép với câu đầu mỗi đoạn đọc (đếm tay): ý một ↔ đoạn hai (sun, diameter, hundred, nine, time, earth); ý hai ↔ đoạn bốn (sun, four, hundred, time, farther, moon); ý ba ↔ đoạn năm (space, mostly, empty). Máy đếm lại.
+3.en: Space is mostly empty, so pictures squeeze everything close.
+3.vi: Vũ trụ phần lớn là khoảng trống, nên hình vẽ ép mọi thứ lại gần nhau.
+> K1–K16 (SK-133, 08/12, vòng 2, nháp AI): bậc viết lại chữ (trượt 3 tiêu chí nặng: K1, K3, K5); trước trượt 7/16 (K1 K3 K5 K6 K13 K15 K16) → sau 0/16; K14 = 3 (scale model, diameter, distance; `kilometre` bỏ; `squeeze` là từ thường, tier extra); K8: ba ý EN 12 · 12 · 9 từ, không thuật ngữ (đường kính thành "bề rộng một hàng Trái Đất"); K10: mọi câu trỏ đoạn đọc, bỏ chi tiết "hai mi-li-mét" khỏi lời đọc; K13: giải thích có "so/vì" hoặc so sánh (hàng Trái Đất, hạt và quả bóng, đồng xu); K16: mỗi đoạn một số (đoạn hai 109, đoạn ba 30, đoạn bốn 400), mốc là hàng Trái Đất, ba ngày bay của nhà du hành, bể bơi.
+> Từ cụ thể tới trừu tượng: cỡ (so được bằng hàng Trái Đất và mô hình) → khoảng cách (khó hình dung hơn, có mốc bể bơi) → kết luận chung về vũ trụ và về hình vẽ.
+> Ghép với câu đầu mỗi đoạn đọc (đếm tay): ý một ↔ đoạn hai ("Imagine a row of Earths reaching across the Sun.": row, earth, sun); ý hai ↔ đoạn bốn ("Is the Sun farther away than the Moon?": sun, farther, away, moon); ý ba ↔ đoạn năm ("So space is mostly empty.": space, mostly, empty). Đoạn một, ba không ghép ý chính. Máy đếm lại (`validate --key-points`).
 
 ## Khởi động
 
@@ -53,12 +54,12 @@ image.alt.vi: Mặt Trời khổng lồ ở mép hình, Trái Đất bé xíu
 answer: true
 hint.en: Remember how huge the Sun is next to Earth.
 hint.vi: Em nhớ lại Mặt Trời to thế nào so với Trái Đất nhé.
-explanation_correct.en: Yes. The Sun is far wider than Earth. Today you find out how much.
-explanation_correct.vi: Đúng rồi. Mặt Trời rộng hơn Trái Đất rất nhiều. Hôm nay em sẽ biết rộng hơn bao nhiêu.
-explanation_wrong.en: The Sun is huge. About a hundred Earths fit in a row across it.
-explanation_wrong.vi: Mặt Trời rất lớn. Chừng một trăm Trái Đất xếp vừa một hàng ngang qua nó.
-feedback_false.en: The Sun is huge. Many Earths could sit side by side across it.
-feedback_false.vi: Mặt Trời rất lớn. Rất nhiều Trái Đất có thể nằm cạnh nhau ngang qua nó.
+explanation_correct.en: Yes. The Sun is far wider, so a long row of Earths fits across it.
+explanation_correct.vi: Đúng rồi. Mặt Trời rộng hơn Trái Đất rất nhiều, nên một hàng dài Trái Đất xếp vừa ngang qua nó.
+explanation_wrong.en: The Sun is far wider, so about a hundred Earths fit across it.
+explanation_wrong.vi: Mặt Trời rộng hơn Trái Đất rất nhiều, nên chừng một trăm Trái Đất xếp vừa một hàng ngang qua nó.
+feedback_false.en: The Sun is so wide that many Earths fit side by side.
+feedback_false.vi: Mặt Trời rộng đến mức rất nhiều Trái Đất có thể nằm cạnh nhau ngang qua nó.
 
 ### w2
 id: 7be0b7c0-69cd-4f38-8653-48582da24086
@@ -75,10 +76,10 @@ image.alt.vi: Cùng một cái cây trên đồi vào mùa hè và mùa đông
 answer: false
 hint.en: Think about the shape of Earth's path around the Sun.
 hint.vi: Em nghĩ tới hình dạng đường Trái Đất đi quanh Mặt Trời.
-explanation_correct.en: Earth's distance from the Sun hardly changes. Seasons come from the tilt.
-explanation_correct.vi: Khoảng cách từ Trái Đất tới Mặt Trời gần như không đổi. Các mùa do trục nghiêng.
-explanation_wrong.en: Earth's orbit is almost a circle. Seasons come from the tilt, not distance.
-explanation_wrong.vi: Quỹ đạo Trái Đất gần như tròn. Các mùa do trục nghiêng, không do khoảng cách.
+explanation_correct.en: Earth's distance from the Sun hardly changes, so the tilt must cause the seasons.
+explanation_correct.vi: Khoảng cách từ Trái Đất tới Mặt Trời gần như không đổi, nên trục nghiêng mới làm nên các mùa.
+explanation_wrong.en: Earth's orbit is almost a circle, so its distance hardly changes. Seasons come from the tilt.
+explanation_wrong.vi: Quỹ đạo Trái Đất gần như tròn, nên khoảng cách gần như không đổi. Các mùa do trục nghiêng.
 feedback_true.en: Earth's orbit is almost a circle, so its distance hardly changes.
 feedback_true.vi: Quỹ đạo Trái Đất gần như tròn, nên khoảng cách gần như không đổi.
 > Ôn lại ý sai `seasons_from_distance` (bài 4) ở dạng câu nhớ, không gắn `misconception` (chỉ tính câu Quiz). Câu này dẫn vào chủ đề khoảng cách của bài.
@@ -97,10 +98,10 @@ image.alt.en: Wide wet sand with the sea far away
 image.alt.vi: Bãi cát ướt rộng, biển ở xa
 hint.en: Remember why tides still come on calm days.
 hint.vi: Em nhớ lại vì sao ngày lặng gió vẫn có thuỷ triều.
-explanation_correct.en: Yes. The Moon's gravity makes one bulge on each side of Earth.
-explanation_correct.vi: Đúng rồi. Trọng lực của Mặt Trăng làm nước phồng lên ở mỗi phía Trái Đất.
-explanation_wrong.en: The answer is the Moon's gravity. It pulls the ocean into two bulges.
-explanation_wrong.vi: Đáp án là trọng lực của Mặt Trăng. Nó kéo nước biển phồng lên thành hai khối.
+explanation_correct.en: Yes. The Moon's gravity stretches the ocean, so it bulges on each side of Earth.
+explanation_correct.vi: Đúng rồi. Trọng lực của Mặt Trăng kéo dãn nước biển, nên nước phồng lên ở mỗi phía Trái Đất.
+explanation_wrong.en: The Moon's gravity pulls on the ocean, so the water stretches into two bulges.
+explanation_wrong.vi: Trọng lực của Mặt Trăng kéo nước biển, nên nước dãn ra thành hai khối phồng.
 > Thêm 02/12 (SK-102, pm chốt lượt 6): ôn bài 5, khoảng một ngày sau. Khác câu q1, q2 bài 5 (điền từ "bulge", chọn các lý do có hai lần triều): ở đây hỏi lực nào gây ra. Bốn hình mượn lựa chọn q2, q5 bài 5 (cùng khung lựa chọn); hình câu hỏi trung tính (bãi triều), app ẩn. Lựa chọn "ánh trăng" để bé phân biệt ánh sáng và trọng lực của cùng Mặt Trăng.
 
 #### option w3_moon_gravity
@@ -143,10 +144,11 @@ image.alt.vi: Mưa to rơi xuống biển
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười hai từ EN (đếm tay: bốn mươi ba, bốn mươi mốt, bốn mươi mốt, bốn mươi ba, bốn mươi bốn), mỗi câu tối đa mười lăm từ. Ký tự (bỏ `**`, `{key}`, đếm tay): EN dài nhất khoảng hai trăm ba mươi hai (đoạn bốn), VI dài nhất khoảng hai trăm năm mươi (đoạn ba); trong mức.
-> Mạch: câu hỏi (to bao nhiêu, xa bao nhiêu) và mô hình tỉ lệ → cỡ trong mô hình → khoảng cách Mặt Trăng → khoảng cách Mặt Trời → vũ trụ trống, hình không đúng tỉ lệ.
+> Câu hỏi trục: Why can't one picture show how big and how far the Sun is? · Vì sao một hình vẽ không cho thấy hết Mặt Trời to và xa cỡ nào?
+> SK-133 (08/12): viết lại chữ năm đoạn theo K1–K16 (bài số liệu: mỗi đoạn một số, số có mốc quen); ảnh, Dừng lại nghĩ, Chơi, Thí nghiệm giữ. Năm đoạn, một trăm chín mươi chín từ EN (đếm tay: ba mươi chín, bốn mươi lăm, bốn mươi hai, ba mươi bốn, ba mươi chín), câu dài nhất mười hai từ. Ký tự (bỏ `**`, `{key}`, đếm tay, máy đếm lại): EN dài nhất khoảng hai trăm ba mươi bốn (đoạn hai), VI dài nhất khoảng hai trăm năm mươi bốn (đoạn hai).
+> Mạch: câu hỏi to bao nhiêu, xa bao nhiêu, và mô hình tỉ lệ (một) → một hàng Trái Đất ngang qua Mặt Trời, rồi hạt và quả bóng (hai) → Mặt Trăng cách xa bao nhiêu (ba) → Mặt Trời xa hơn Mặt Trăng bao nhiêu: bể bơi (bốn) → vũ trụ trống nên hình vẽ phải ép lại, trả lời câu hỏi trục (năm). Nối đoạn bằng câu hỏi và "So".
 > Dừng lại nghĩ sau đoạn ba: bé vừa đặt Mặt Trăng cách sáu xăng-ti-mét, đoán quả bóng Mặt Trời phải đặt xa bao nhiêu; đoạn bốn trả lời. Không chấm.
-> Từ in đậm: scale model (đoạn một), diameter (đoạn hai), distances (đoạn ba), kilometres (đoạn bốn). Mỗi từ một lần, ở lần gặp đầu.
+> Từ in đậm: scale model (đoạn một), diameter (đoạn hai), distance (đoạn ba), squeeze (đoạn năm, từ thêm). Mỗi từ một lần, ở lần gặp đầu. `kilometre` bỏ (K14, K16: số "một trăm năm mươi triệu ki-lô-mét" không còn trong lời đọc; ở lại làm `fact` nhờ mốc ô tô).
 > Hình: đoạn một là ảnh chụp; đoạn hai tới năm là hình vẽ giấy cắt style E (mô hình và sơ đồ tỉ lệ, ảnh không chụp được).
 
 ### read
@@ -158,25 +160,26 @@ stop.question.en: The Sun is a football. How far from the seed should it go?
 stop.question.vi: Mặt Trời là một quả bóng đá. Phải đặt nó cách hạt nhỏ bao xa?
 
 #### paragraph read_p1
-text.en: You already know the Sun is much bigger than Earth. But how much bigger? And how far away are the Sun and the Moon? To find out, we can build a **scale model**{scale_model}. In a scale model, everything shrinks by the same amount.
-text.vi: Em đã biết Mặt Trời to hơn Trái Đất rất nhiều. Nhưng to hơn bao nhiêu? Mặt Trời và Mặt Trăng ở xa tới đâu? Để tìm hiểu, ta có thể làm một mô hình tỉ lệ. Trong mô hình tỉ lệ, mọi thứ được thu nhỏ đi cùng một mức.
+text.en: You already know the Sun is much bigger than Earth. But how much bigger? And how far away are the Sun and the Moon? To find out, we shrink everything by the same amount. That makes a **scale model**{scale_model}.
+text.vi: Em đã biết Mặt Trời to hơn Trái Đất rất nhiều. Nhưng to hơn bao nhiêu? Mặt Trời và Mặt Trăng ở xa tới đâu? Để tìm hiểu, ta thu nhỏ mọi thứ đi cùng một mức. Làm vậy là ta có một mô hình tỉ lệ.
 image.brief: [ảnh] Trăng tròn vừa mọc trên đường chân trời lúc chạng vạng, sau một dãy đồi hay một cánh đồng tối, trời xanh tím; Mặt Trăng chiếm một phần nhỏ khung. Không người, không nhà làm chủ thể, không cột điện, không chữ. Ảnh Commons CC0 hoặc CC BY. Từ khoá tìm ảnh (EN): full moon rising dusk hills
 image.alt.en: A full Moon rising over the hills at dusk
 image.alt.vi: Trăng tròn mọc trên dãy đồi lúc chạng vạng
 > Đoạn một nhắc Discoverer *Hệ Mặt Trời* bài 3 (Mặt Trời to hơn Trái Đất) mà không giả định bé đã học (G5). Ảnh Mặt Trăng trên trời gợi câu hỏi "xa tới đâu", không trả lời.
 
 #### paragraph read_p2
-text.en: The Sun's **diameter** is about one hundred and nine times Earth's. Shrink Earth to a tiny seed, about two millimetres across. Then the Sun is a football! The Moon is just a grain of salt, about a quarter of Earth's diameter.
-text.vi: Đường kính Mặt Trời gấp chừng một trăm lẻ chín lần Trái Đất. Thu nhỏ Trái Đất thành một hạt nhỏ xíu, rộng chừng hai mi-li-mét. Khi đó Mặt Trời là một quả bóng đá! Mặt Trăng chỉ là một hạt muối, đường kính cỡ một phần tư Trái Đất.
+text.en: Imagine a row of Earths reaching across the Sun. About one hundred and nine would fit. That width is the Sun's **diameter**. Shrink Earth to a tiny seed: the Sun is a football! The Moon is a grain of salt, a quarter of Earth's width.
+text.vi: Hãy tưởng tượng một hàng Trái Đất xếp ngang qua Mặt Trời. Xếp vừa chừng một trăm lẻ chín Trái Đất. Bề rộng đó là đường kính của Mặt Trời. Thu nhỏ Trái Đất bằng hạt nhỏ xíu: Mặt Trời là quả bóng đá! Mặt Trăng chỉ là hạt muối, rộng cỡ một phần tư Trái Đất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cận cảnh trên mặt bàn gỗ, nhìn ngang: một quả bóng giấy vàng hoè tròn trơn (không đường may, không chữ, không logo) chiếm gần hết chiều cao khung ở bên trái; bên phải, sát mép bàn, một chấm tròn xanh biển rất nhỏ (hạt, là Trái Đất) và cạnh nó một chấm trắng còn nhỏ hơn (hạt muối, là Mặt Trăng). Tỉ lệ gần đúng: quả bóng rộng gấp khoảng một trăm lần chấm xanh. Không tay, không chữ, không số, không mũi tên, không thước.
 image.alt.en: A ball, a tiny seed and a grain of salt
 image.alt.vi: Một quả bóng, một hạt nhỏ xíu và một hạt muối
 > [CẦN KIỂM] Đường kính Mặt Trời khoảng một triệu ba trăm chín mươi mốt nghìn ki-lô-mét, Trái Đất khoảng mười hai nghìn bảy trăm năm mươi sáu ki-lô-mét (gấp khoảng một trăm lẻ chín lần); Mặt Trăng khoảng ba nghìn bốn trăm bảy mươi lăm ki-lô-mét (khoảng hai mươi bảy phần trăm Trái Đất). Với Trái Đất hai mi-li-mét: Mặt Trời khoảng hai mươi hai xăng-ti-mét (cỡ bóng đá số năm), Mặt Trăng khoảng không phẩy năm lăm mi-li-mét (cỡ hạt muối to). Nguồn (chưa mở): NASA, "Sun Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html ; "Earth Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html ; "Moon Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html .
 > Hình câu q5 (ẩn) và từ `scale_model` dùng lại ảnh này.
+> SK-133: ảnh giữ (quả bóng, hạt, hạt muối); chữ không còn "hai mi-li-mét" (K10, K16). So sánh mới "một hàng Trái Đất xếp ngang qua Mặt Trời" (bề rộng = đường kính), đúng ở điểm đếm được số Trái Đất xếp vừa (xấp xỉ, bỏ qua Trái Đất tròn). K16: một số trong đoạn (109), mốc là hàng Trái Đất và quả bóng đá. K15: ba câu sự kiện (109 Trái Đất ngang Mặt Trời; thu nhỏ: hạt và quả bóng; Mặt Trăng là hạt muối), câu đỡ là "Imagine a row…" và "That width is…" (câu đặt tên).
 
 #### paragraph read_p3
-text.en: Now the **distances**. In our model, the Moon sits about six centimetres from the seed. That gap could hold about thirty Earths in a row. Astronauts took about three days to fly there. The Moon is our nearest neighbour in space.
-text.vi: Giờ tới khoảng cách. Trong mô hình, Mặt Trăng nằm cách hạt nhỏ chừng sáu xăng-ti-mét. Khoảng trống đó xếp vừa chừng ba mươi Trái Đất thành hàng. Các nhà du hành vũ trụ mất chừng ba ngày để bay tới đó. Mặt Trăng là hàng xóm gần ta nhất trong vũ trụ.
+text.en: How far is the Moon from our seed? In the model, it sits about six centimetres away. That **distance** holds about thirty Earths in a row. Astronauts took about three days to fly there. The Moon is our nearest neighbour in space.
+text.vi: Mặt Trăng cách hạt nhỏ của ta bao xa? Trong mô hình, nó nằm cách chừng sáu xăng-ti-mét. Khoảng cách đó xếp vừa chừng ba mươi Trái Đất thành hàng. Các nhà du hành vũ trụ mất chừng ba ngày để bay tới đó. Mặt Trăng là hàng xóm gần ta nhất trong vũ trụ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), sơ đồ đúng tỉ lệ, khung ba trên hai nằm ngang, nền chàm sẫm: Trái Đất (bộ mảnh chung của Discoverer #7, không châu lục thật) nhỏ ở mép trái, Mặt Trăng xám bạc rộng khoảng một phần tư Trái Đất ở mép phải; giữa hai vật là một hàng ba mươi vòng tròn viền giấy kem rất mờ, cỡ bằng Trái Đất, nằm sát nhau. Mọi vật trong vùng an toàn giữa khung. Không mũi tên, không chữ, không số.
 image.alt.en: Earth and the Moon, thirty faint Earths apart
 image.alt.vi: Trái Đất và Mặt Trăng, cách nhau ba mươi Trái Đất mờ
@@ -206,17 +209,18 @@ image.alt.vi: Quả bóng và chấm nhỏ ở hai đầu bể bơi
 > Ba lựa chọn tả kết quả (vị trí), không chấm; đoạn bốn trả lời.
 
 #### paragraph read_p4
-text.en: The real Sun is about four hundred times farther from us than the Moon. That is about one hundred and fifty million **kilometres**. So in our model, the football must sit about twenty-four metres away. That is as long as a swimming pool!
-text.vi: Mặt Trời thật ở xa ta gấp chừng bốn trăm lần Mặt Trăng. Tức là chừng một trăm năm mươi triệu ki-lô-mét. Vậy trong mô hình, quả bóng phải đặt xa chừng hai mươi tư mét. Dài bằng một bể bơi!
+text.en: Is the Sun farther away than the Moon? Yes, about four hundred times farther. So in our model, the football stands a swimming pool away. Between them is a long stretch of empty space.
+text.vi: Mặt Trời có ở xa hơn Mặt Trăng không? Có, xa gấp chừng bốn trăm lần. Vậy trong mô hình, quả bóng đá nằm cách cả một bể bơi. Giữa chúng là một quãng dài toàn khoảng trống.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), khung ba trên hai nằm ngang, cùng bể bơi với `read_think_pool` nhưng nhìn dọc chiều dài từ trên cao chéo xuống, để thấy trọn bể dài: quả bóng vàng ở thành bể đầu xa, chấm xanh nhỏ ở thành bể đầu gần, khoảng nước dài trống giữa hai vật. Không người, không chữ, không số làn, không mũi tên.
 image.alt.en: Ball and dot at opposite ends of a long pool
 image.alt.vi: Quả bóng và chấm nhỏ ở hai đầu một bể bơi dài
 > [CẦN KIỂM] Khoảng cách trung bình Trái Đất tới Mặt Trời khoảng một trăm bốn mươi chín phẩy sáu triệu ki-lô-mét, gấp khoảng ba trăm tám mươi chín lần khoảng cách tới Mặt Trăng (chữ cho trẻ: "about four hundred"). Với Trái Đất hai mi-li-mét, Mặt Trời cách khoảng hai mươi ba phẩy năm mét; bể bơi phổ biến dài hai mươi lăm mét. Nguồn (chưa mở): NASA, "Earth Fact Sheet" (semimajor axis), như trên.
-> Hình câu q1 và từ `kilometre` dùng lại ảnh này.
+> Hình câu q1 dùng lại ảnh này (thẻ từ `kilometre` đã gỡ, SK-133).
+> SK-133: một số trong đoạn (400), mốc là bể bơi trong mô hình; "một trăm năm mươi triệu ki-lô-mét" bỏ khỏi lời đọc (K16, hai số lớn liền nhau). Hình `read_p4` (bể bơi, quả bóng và hạt ở hai đầu) khớp chữ mới.
 
 #### paragraph read_p5
-text.en: So space is mostly empty. The planets are far apart too. Jupiter is about five times farther from the Sun than Earth. Other stars are much farther still. Most pictures squeeze everything close together to fit a page. They are not drawn to scale.
-text.vi: Vậy vũ trụ phần lớn là khoảng trống. Các hành tinh cũng ở rất xa nhau. Sao Mộc cách Mặt Trời xa gấp chừng năm lần Trái Đất. Các ngôi sao khác còn xa hơn nhiều. Phần lớn hình vẽ ép mọi thứ lại gần nhau cho vừa trang giấy. Những hình đó không vẽ đúng tỉ lệ.
+text.en: So space is mostly empty. Jupiter is about five times farther from the Sun than Earth is. Other stars are much farther still. Most pictures **squeeze** everything together to fit a page. So they are not drawn to scale.
+text.vi: Vậy vũ trụ phần lớn là khoảng trống. Sao Mộc cách Mặt Trời xa gấp chừng năm lần Trái Đất. Các ngôi sao khác còn xa hơn nhiều. Phần lớn hình vẽ ép mọi thứ lại gần nhau cho vừa trang giấy. Nên chúng không vẽ đúng tỉ lệ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), hai khung cạnh nhau, cùng nền chàm. Khung trái (kiểu hình trong sách): Mặt Trời vàng hoè to ở mép trái, tám hành tinh tròn to, đủ màu, xếp sát nhau thành một hàng. Khung phải (đúng tỉ lệ hơn): gần như trống, một chấm vàng nhỏ ở mép trái, một chấm xanh li ti ở xa bên phải, vài chấm sao rất mờ. Không chữ, không số, không mũi tên, không vòng quỹ đạo.
 image.alt.en: A crowded picture of planets, and a nearly empty one
 image.alt.vi: Một hình các hành tinh chen chúc, và một hình gần như trống
@@ -231,7 +235,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: scale_model, diameter, distance, kilometre
+term_keys: scale_model, diameter, distance, squeeze
 
 ## Chơi
 
@@ -462,10 +466,10 @@ sentence.vi: Bề rộng của quả bóng, đo thẳng qua chính giữa, là {
 answers: q1_diameter
 hint.en: Picture a straight line cutting a ball exactly in half.
 hint.vi: Em hình dung một đường thẳng cắt quả bóng làm hai nửa bằng nhau.
-explanation_correct.en: Yes. The Sun's diameter is about one hundred and nine times Earth's.
-explanation_correct.vi: Đúng rồi. Đường kính Mặt Trời gấp chừng một trăm lẻ chín lần Trái Đất.
-explanation_wrong.en: The word is diameter. It is the width straight through the middle.
-explanation_wrong.vi: Từ cần điền là đường kính. Đó là bề rộng đo thẳng qua chính giữa.
+explanation_correct.en: Yes. Diameter is the width across the middle, like a row of Earths across the Sun.
+explanation_correct.vi: Đúng rồi. Đường kính là bề rộng đo qua chính giữa, như hàng Trái Đất xếp ngang qua Mặt Trời.
+explanation_wrong.en: The word is diameter. It is the width across the middle, like the row of Earths.
+explanation_wrong.vi: Từ cần điền là đường kính. Đó là bề rộng đo qua chính giữa, như hàng Trái Đất.
 > Câu Từ mới (SK-047): ô trống là từ core `diameter`; câu không chứa gốc từ. Bốn thẻ danh từ số ít: `diameter`, `distance` (core bài này), `orbit`, `axis`. Mọi thẻ giấy cắt, cùng kiểu với hình câu hỏi.
 
 #### bank q1_diameter
@@ -514,10 +518,10 @@ image.alt.en: A football on the grass
 image.alt.vi: Quả bóng đá trên sân cỏ
 hint.en: Think how many Moons would fit across Earth.
 hint.vi: Em nghĩ xem xếp ngang qua Trái Đất được mấy Mặt Trăng.
-explanation_correct.en: Yes. About four limes in a row are as wide as the football.
-explanation_correct.vi: Đúng rồi. Chừng bốn quả chanh xếp hàng thì rộng bằng quả bóng.
-explanation_wrong.en: The answer is the lime. The Moon is about a quarter of Earth's width.
-explanation_wrong.vi: Đáp án là quả chanh. Mặt Trăng rộng chừng một phần tư Trái Đất.
+explanation_correct.en: Yes. The Moon is a quarter of Earth's width. So four limes in a row match the football.
+explanation_correct.vi: Đúng rồi. Mặt Trăng rộng một phần tư Trái Đất, nên bốn quả chanh xếp hàng rộng bằng quả bóng.
+explanation_wrong.en: The Moon is a quarter of Earth's width, so the answer is the lime. Four limes in a row match the football.
+explanation_wrong.vi: Mặt Trăng rộng một phần tư Trái Đất, nên đáp án là quả chanh. Bốn quả chanh xếp hàng bằng quả bóng.
 > DOK 2: áp tỉ lệ "một phần tư" của đoạn hai vào một mô hình mới (Trái Đất là quả bóng, không phải hạt). Bốn lựa chọn là hình vẽ giấy cắt cùng kiểu, mỗi hình một vật trên cùng nền trơn (designer 02/12 lượt 6: không có bộ bốn ảnh hợp giấy phép cùng nền; bộ lệch kiểu thì trẻ đoán theo kiểu ảnh). Hình câu hỏi vẫn là ảnh chụp quả bóng đá.
 > [CẦN KIỂM] Bóng đá số năm đường kính khoảng hai mươi hai xăng-ti-mét; một phần tư là khoảng sáu xăng-ti-mét, cỡ quả chanh ta (chanh vỏ xanh); dưa hấu nhỏ cỡ hai mươi tới hai mươi lăm xăng-ti-mét; quả nho khoảng hai xăng-ti-mét.
 
@@ -571,10 +575,10 @@ image.alt.en: Dark space with a few stars
 image.alt.vi: Vũ trụ tối có vài ngôi sao
 hint.en: Check two things: the Moon's size, and the gap.
 hint.vi: Em kiểm hai điều: cỡ Mặt Trăng, và khoảng cách.
-explanation_correct.en: Yes. A small Moon, about thirty Earths away, is the true picture.
-explanation_correct.vi: Đúng rồi. Mặt Trăng nhỏ, cách chừng ba mươi Trái Đất, mới là hình đúng.
-explanation_wrong.en: The answer shows a small Moon, about thirty Earths away.
-explanation_wrong.vi: Đáp án là hình Mặt Trăng nhỏ, cách chừng ba mươi Trái Đất.
+explanation_correct.en: Yes. The Moon is a quarter of Earth's width. Thirty Earths fit in the gap, so it is far away.
+explanation_correct.vi: Đúng rồi. Mặt Trăng rộng một phần tư Trái Đất. Khoảng cách xếp vừa ba mươi Trái Đất, nên nó ở xa.
+explanation_wrong.en: The Moon is a quarter of Earth's width. Thirty Earths fit in the gap. So the answer is a small Moon, far away.
+explanation_wrong.vi: Mặt Trăng rộng một phần tư Trái Đất, và khoảng cách xếp vừa ba mươi Trái Đất. Nên đáp án là Mặt Trăng nhỏ, ở xa.
 > DOK 2: ghép hai số của đoạn hai và ba (một phần tư, ba mươi Trái Đất) để đánh giá hình. Bốn lựa chọn cùng nền câu hỏi, cùng cỡ Trái Đất, khung năm trên hai nằm ngang; chỉ khác cỡ Mặt Trăng và khoảng cách (luật khung 8).
 
 #### option q3_true
@@ -627,10 +631,10 @@ image.alt.en: A coin on a sheet of paper
 image.alt.vi: Một đồng xu trên tờ giấy
 hint.en: Imagine one hundred and nine coins in a row.
 hint.vi: Em tưởng tượng một trăm lẻ chín đồng xu xếp thành hàng.
-explanation_correct.en: Yes. One hundred and nine coins in a row reach about two metres.
-explanation_correct.vi: Đúng rồi. Một trăm lẻ chín đồng xu xếp hàng dài chừng hai mét.
-explanation_wrong.en: The answer is taller than a door. That is about two metres.
-explanation_wrong.vi: Đáp án là cao hơn cả cánh cửa, tức chừng hai mét.
+explanation_correct.en: Yes. A row of one hundred and nine coins is about two metres long. So her Sun is taller than a door.
+explanation_correct.vi: Đúng rồi. Một hàng một trăm lẻ chín đồng xu dài chừng hai mét, nên Mặt Trời của bạn ấy cao hơn cánh cửa.
+explanation_wrong.en: The Sun is as wide as a row of Earths. With coins, that row is about two metres, taller than a door.
+explanation_wrong.vi: Mặt Trời rộng bằng một hàng Trái Đất. Với đồng xu, hàng đó dài chừng hai mét, cao hơn cánh cửa.
 > DOK 2: áp "một trăm lẻ chín lần" vào một cỡ mới và ước lượng bằng vật quen. [CẦN KIỂM] Hai xăng-ti-mét nhân một trăm lẻ chín là khoảng hai phẩy mười tám mét; cửa ra vào thường cao khoảng hai mét.
 > Bốn hình cùng một vòng tròn giấy vàng hoè làm "Mặt Trời", đặt cạnh một vật quen để so cỡ.
 
@@ -684,10 +688,10 @@ image.alt.en: A ball, a tiny seed and a grain of salt
 image.alt.vi: Một quả bóng, một hạt nhỏ xíu và một hạt muối
 hint.en: Think about what made the seed, the salt and the football a fair model.
 hint.vi: Em nghĩ xem điều gì làm hạt nhỏ, hạt muối và quả bóng thành một mô hình đúng.
-explanation_correct.en: Yes. When everything shrinks by the same amount, sizes and gaps stay true.
-explanation_correct.vi: Đúng rồi. Khi mọi thứ thu nhỏ cùng một mức, cỡ và khoảng cách vẫn đúng.
-explanation_wrong.en: The answer is to shrink everything by the same amount.
-explanation_wrong.vi: Đáp án là thu nhỏ mọi thứ đi cùng một mức.
+explanation_correct.en: Yes. The seed, the salt and the football all shrank by the same amount. So sizes and gaps stay true.
+explanation_correct.vi: Đúng rồi. Hạt nhỏ, hạt muối và quả bóng đều thu nhỏ cùng một mức, nên cỡ và khoảng cách vẫn đúng.
+explanation_wrong.en: Shrink everything by the same amount. So each thing stays the right size next to the others.
+explanation_wrong.vi: Hãy thu nhỏ mọi thứ cùng một mức, để mỗi vật vẫn đúng cỡ khi đặt cạnh các vật khác.
 > DOK 3: "điều gì phải giữ nguyên" (syllabus-progression mục 7) ở kỹ năng dùng mô hình (mục 9, Scientist). Mỗi `feedback` nói hệ quả của cách làm sai, không nói đáp án. Hình câu hỏi ẩn; `alt` tả vật, không tả cách làm.
 
 #### option q5_same_amount
@@ -751,12 +755,12 @@ image.alt.en: A picture with the Sun and planets close together
 image.alt.vi: Hình Mặt Trời và các hành tinh nằm sát nhau
 hint.en: Think about how far away the football had to go.
 hint.vi: Em nghĩ xem quả bóng đá đã phải đặt xa tới đâu.
-explanation_correct.en: The planets are very far apart. Books squeeze them together to fit the page.
-explanation_correct.vi: Các hành tinh ở rất xa nhau. Sách ép chúng lại gần cho vừa trang giấy.
-explanation_wrong.en: Books are not drawn to scale. The planets are very far apart.
-explanation_wrong.vi: Hình trong sách không đúng tỉ lệ. Các hành tinh ở rất xa nhau.
-feedback_true.en: In a true model, the Sun sits a whole swimming pool away from Earth.
-feedback_true.vi: Trong mô hình đúng, Mặt Trời cách Trái Đất cả một bể bơi.
+explanation_correct.en: The planets are very far apart. A book squeezes them together so they fit on one page.
+explanation_correct.vi: Các hành tinh ở rất xa nhau. Sách ép chúng lại gần để vừa một trang giấy.
+explanation_wrong.en: A page is small, so books squeeze the planets together. Really, they are very far apart.
+explanation_wrong.vi: Trang giấy nhỏ, nên sách ép các hành tinh lại gần. Thật ra chúng ở rất xa nhau.
+feedback_true.en: In a true model, the Sun sits a whole pool away. So there is lots of empty space.
+feedback_true.vi: Trong mô hình đúng, Mặt Trời cách cả một bể bơi, nên có rất nhiều khoảng trống.
 > DOK 3: bắt lỗi một lời nói dựa trên bằng chứng sai (hình trong sách). `explanation_correct` đứng một mình được (thẻ ôn).
 
 ## Câu hỏi mở
@@ -795,7 +799,7 @@ text.vi: Trang giấy dài nhiều mét
 
 ## Từ vựng
 
-> Bốn từ core (scale model, diameter, distance, kilometre; Scientist bốn tới năm), không từ thêm. Cả bốn in đậm một lần ở phần Đọc. Không đưa "astronaut" vào Từ vựng vì ảnh nhà du hành là người làm chủ thể (luật khung 9).
+> Ba từ core (scale model, diameter, distance; Scientist ba tới năm) và một từ thêm (squeeze, SK-133). Cả bốn in đậm một lần ở phần Đọc. Không đưa "astronaut" vào Từ vựng vì ảnh nhà du hành là người làm chủ thể (luật khung 9).
 
 ### scale_model
 id: 86ddb864-8854-4ee2-9cd3-b2fb744d4b6d
@@ -829,19 +833,19 @@ example.vi: Khoảng cách tới Mặt Trăng bằng chừng ba mươi Trái Đ�
 image.brief: Dùng lại hình `q1_distance`.
 image.alt.en: Two balls far apart on a long floor
 image.alt.vi: Hai quả bóng cách xa nhau trên sàn dài
-> Dạng in đậm ở đoạn ba là "distances" (đuôi -s, máy nhận).
+> Dạng in đậm ở đoạn ba là "distance" (số ít, như từ vựng).
 
-### kilometre
-id: af5f9337-edf6-46b6-9a6d-aa9c60c446ba
-tier: core
-term.en: kilometre
-term.vi: ki-lô-mét
-example.en: The Sun is about one hundred and fifty million kilometres away.
-example.vi: Mặt Trời cách ta chừng một trăm năm mươi triệu ki-lô-mét.
-image.brief: Dùng lại hình `read_p4`.
-image.alt.en: Ball and dot at opposite ends of a long pool
-image.alt.vi: Quả bóng và chấm nhỏ ở hai đầu một bể bơi dài
-> Dạng in đậm ở đoạn bốn là "kilometres" (đuôi -s). Chính tả Anh (kilometre, centimetre) như bài 4.
+### squeeze
+id: bd938b91-eff2-4011-9708-a9662d03fbde
+tier: extra
+term.en: squeeze
+term.vi: ép lại
+example.en: Pictures squeeze the planets close together.
+example.vi: Hình vẽ ép các hành tinh lại gần nhau.
+image.brief: Dùng lại hình `read_p5`.
+image.alt.en: A crowded picture of planets, and a nearly empty one
+image.alt.vi: Một hình các hành tinh chen chúc, và một hình gần như trống
+> SK-133: từ thường (không tính K14), tier extra, thay `kilometre` (id `af5f9337-edf6-46b6-9a6d-aa9c60c446ba`, bỏ vì không còn trong lời đọc). `read_p5` hai chỗ (đoạn năm, thẻ từ).
 
 ## Thưởng
 
@@ -873,7 +877,8 @@ image.alt.vi: Trái Đất nhô lên trên mép xám của Mặt Trăng
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
 | `read_p2` | đoạn hai, hình câu q5 (ẩn), từ `scale_model` | 3 |
-| `read_p4` | đoạn bốn, hình câu q1, từ `kilometre` | 3 |
+| `read_p4` | đoạn bốn, hình câu q1 (SK-133: thẻ từ `kilometre` đã gỡ) | 2 |
+| `read_p5` | đoạn năm, thẻ từ `squeeze` (SK-133) | 2 |
 | `q1_diameter` | thẻ từ q1, từ `diameter` | 2 |
 | `q1_distance` | thẻ từ q1, từ `distance` | 2 |
 | `exp_pred_*` | Dự đoán, Quan sát (cùng key đuôi) | 2 mỗi ảnh |
@@ -884,10 +889,10 @@ image.alt.vi: Trái Đất nhô lên trên mép xám của Mặt Trăng
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` ×2 + `single_choice` w3 (cả ba `recall_from.kind: lesson`; w3 thêm 02/12, `id` trống, chạy `ids`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn năm, bốn từ in đậm, trong đó `**scale model**{scale_model}`), `word_list` (bốn từ core). Chơi: `arrange_board` `axis` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, có `axis.low`, `axis.high`). Thí nghiệm: `home_experiment` (bốn đồ dùng trong thư viện, ba Dự đoán, năm bước, `adult.*` ở bước ba, ba Quan sát). Quiz: `fill_blank_bank`, `single_choice` ×4, `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `earthrise`.
+- **Block và format:** Khởi động `true_false` ×2 + `single_choice` w3 (cả ba `recall_from.kind: lesson`; w3 thêm 02/12, `id` trống, chạy `ids`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn năm, bốn từ in đậm, trong đó `**scale model**{scale_model}`), `word_list` (ba từ core + `squeeze` extra; SK-133 bỏ `kilometre`, thêm `squeeze` với `id:` trống). Chơi: `arrange_board` `axis` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, có `axis.low`, `axis.high`). Thí nghiệm: `home_experiment` (bốn đồ dùng trong thư viện, ba Dự đoán, năm bước, `adult.*` ở bước ba, ba Quan sát). Quiz: `fill_blank_bank`, `single_choice` ×4, `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `earthrise`.
 - **Tham chiếu:** `misconception: planets_close_together` (q6) → `_topic.md`. `recall_from.lesson`: `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`, `he-mat-troi-va-trong-luc/vi-sao-co-mua`. Ảnh mượn trỏ sang bài 5 (`q1_orbit` ở `he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu`): bài 5 soạn cùng lượt; nếu `images` cần bài gốc có `id` trước thì chạy `ids` bài 5 trước bài 6.
 - **Luật an toàn:** nhãn đồ dùng và chữ bước không có chữ trong danh sách cấm (`banned`) của `rules.json`; "salt", "seeds" là đồ bếp. Không có `scissors`.
 - **Màn Chơi, ví dụ để kiểm:** ô một có sẵn "Clouds". Bản đặt sai cho lần kiểm tra một: đổi chỗ `arrange_sun` và `arrange_jupiter` → hai thẻ đó về kho, ô hai, năm khoá; bé bấm loa ở `arrange_jupiter` nghe "Jupiter is about five times farther from the Sun than Earth." Lần hai đặt đúng → `messages.done`.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 43 · 41 · 41 · 43 · 44 = 212; câu Dừng lại nghĩ 13; lựa chọn tối đa 6 từ; `fact` hai câu, chín và chín từ; mục tiêu thí nghiệm 11; bước dài nhất 19 (gồm `adult`); giải thích 35; câu hỏi mở 14; câu mẫu 29; ý dài nhất 6. Câu EN dài nhất 15 từ (lời Na không tính; `feedback` của `q2_watermelon` hai câu, mười và bảy từ).
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 39 · 45 · 42 · 34 · 39 = 199 (SK-133); câu Dừng lại nghĩ 13; lựa chọn tối đa 6 từ; `fact` hai câu, chín và chín từ; mục tiêu thí nghiệm 11; bước dài nhất 19 (gồm `adult`); giải thích 35; câu hỏi mở 14; câu mẫu 29; ý dài nhất 6. Câu EN dài nhất 15 từ (lời Na không tính; `feedback` của `q2_watermelon` hai câu, mười và bảy từ).
 - **Giọng đọc:** VI không chữ số, không ký hiệu. Nghe thử VI "một trăm lẻ chín", "mi-li-mét", "xăng-ti-mét", "ki-lô-mét", "hai mươi tư mét", "một trăm năm mươi triệu". EN nghe thử "diameter", "millimetres", "kilometres", "twenty-four", "Earthrise".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** scale model, shrink, diameter, millimetres, centimetres, kilometres, distance, astronauts, neighbour, quarter, million, squeeze, nonstop, motorway, mustard seed, lime, grape, watermelon, Earthrise.

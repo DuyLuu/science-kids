@@ -150,21 +150,15 @@
       "title": "A spiral of stars with a bright middle",
       "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
     },
-    "q1.q1_horizon": {
-      "own": {
-        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q1.q1_horizon.jpg",
-        "method": "drawn"
-      },
-      "title": "A calm sea meeting the sky",
-      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    "q1.q1_force": {
+      "same_as": "q1_force",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat",
+      "note": "SK-133 (designer 08/12): dùng lại ảnh thật chuỗi diều của bài 2 (CC0), không vẽ lại."
     },
-    "q1.q1_shadow": {
-      "own": {
-        "file": "content/images/own/he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh.q1.q1_shadow.jpg",
-        "method": "drawn"
-      },
-      "title": "A tree with a long shadow on the grass",
-      "note": "designer vẽ 02/12 (SK-102 lượt 6), giấy cắt style E, design/illustrations/he-mat-troi-va-trong-luc/bai3.mjs"
+    "q1.q1_mass": {
+      "same_as": "q1_mass",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat",
+      "note": "SK-133 (designer 08/12): dùng lại ảnh thật tảng đá của bài 2 (CC BY 2.0), không vẽ lại."
     },
     "q2": {
       "same_as": "learn.read.read_p2"
@@ -334,9 +328,6 @@
     },
     "vocab.orbit": {
       "same_as": "q1.q1_orbit"
-    },
-    "vocab.path": {
-      "same_as": "learn.read.read_p2"
     },
     "vocab.straight": {
       "same_as": "learn.read.read_think_straight"

@@ -25,14 +25,15 @@ vi: Em giải thích được vì sao mỗi ngày phần lớn bờ biển có h
 > Không dạy: lực thuỷ triều bằng công thức, triều lệch pha do lục địa, điểm cận địa của Mặt Trăng, tên gọi nhật triều, bán nhật triều.
 
 ## Ý chính
-1.en: The Moon's gravity pulls ocean water into two bulges, on opposite sides.
-1.vi: Trọng lực của Mặt Trăng kéo nước biển phồng lên thành hai khối, ở hai phía đối nhau.
-2.en: As Earth spins through both bulges, most beaches get two high tides a day.
-2.vi: Trái Đất tự quay qua cả hai khối nước phồng, nên phần lớn bờ biển có hai lần triều lên mỗi ngày.
-3.en: When the Sun and Moon line up, their pulls add up to bigger tides.
-3.vi: Khi Mặt Trời và Mặt Trăng thẳng hàng, lực kéo cộng lại thành triều lớn hơn.
-> Từ cụ thể tới trừu tượng: hai khối nước (một hình nhìn được) → vì sao hai lần triều mỗi ngày → luật chung khi hai lực cộng lại. Câu EN dài nhất mười bốn từ.
-> Ghép với câu đầu mỗi đoạn đọc (đề xuất SK-101 lượt 2 mục f, đếm tay): ý một ↔ đoạn hai ("The Moon's gravity pulls on all of Earth.": moon, gravity, pull); ý hai ↔ đoạn ba ("Earth spins once a day, but the bulges stay lined up with the Moon.": earth, spin, day, bulge); ý ba ↔ đoạn bốn ("The Sun makes tides too…": sun, tide, moon). Máy đếm lại khi có luật ghép cho `read_passage`.
+1.en: The Moon's pull stretches the ocean on two sides of Earth.
+1.vi: Lực kéo của Mặt Trăng làm nước biển dãn ra ở hai phía của Trái Đất.
+2.en: As Earth spins, most beaches get two high tides a day.
+2.vi: Trái Đất quay, nên phần lớn bờ biển mỗi ngày có hai lần triều lên.
+3.en: When the Sun and Moon pull together, tides are big.
+3.vi: Khi Mặt Trời và Mặt Trăng cùng kéo, thuỷ triều lớn hơn.
+> K1–K16 (SK-133, 08/12, vòng 2, nháp AI): bậc dựng lại theo luật (trượt 5 tiêu chí nặng: K1, K3, K4, K5, K10), làm ở mức viết lại chữ vì giữ khung ảnh và Chơi; trước trượt 8/16 (K1 K2 K3 K4 K5 K10 K13 K15) → sau 0/16; K14 = 3 (tide, bulge, spring tide; gravity đã học ở bài 2; `neap tide` bỏ khỏi bài); K8: ba ý EN 10 · 11 · 10 từ, không thuật ngữ; K10: q3 bỏ số "mười hai tiếng rưỡi", q4 đổi câu hỏi theo đoạn bốn; K13: mọi giải thích có "so/vì" hoặc so sánh (quả bóng nước, hai bạn kéo xe, hai ngọn đèn); K16: một số mỗi đoạn (đoạn năm "fifty minutes", mốc: cỡ một tiết học).
+> Từ cụ thể tới trừu tượng: nước phồng ở hai phía (một hình nhìn được) → vì sao hai lần triều mỗi ngày → luật chung khi hai lực cộng lại. Mỗi ý chính một điều, không thuật ngữ.
+> Ghép với câu đầu mỗi đoạn đọc (đếm tay): ý một ↔ đoạn hai ("The Moon pulls on all of Earth.": moon, pull, earth); ý hai ↔ đoạn ba ("Earth spins once a day.": earth, spin, day); ý ba ↔ đoạn bốn ("The Sun makes tides too, about half as big as the Moon's.": sun, tide, big, moon). Đoạn một, năm không ghép ý chính. Máy đếm lại (`validate --key-points`).
 
 ## Khởi động
 
@@ -53,12 +54,12 @@ image.alt.vi: Trái Đất ở hai chỗ trên quỹ đạo, trục nghiêng v�
 answer: true
 hint.en: Think about what changes how directly sunlight hits the ground.
 hint.vi: Em nghĩ xem điều gì làm nắng chiếu xuống mặt đất thẳng hay xiên.
-explanation_correct.en: Yes. The tilt changes how directly sunlight hits, and how long days are.
-explanation_correct.vi: Đúng rồi. Trục nghiêng đổi góc nắng chiếu xuống và độ dài của ngày.
-explanation_wrong.en: The tilt causes the seasons. Earth's distance from the Sun hardly changes.
-explanation_wrong.vi: Trục nghiêng làm nên các mùa. Khoảng cách từ Trái Đất tới Mặt Trời gần như không đổi.
-feedback_false.en: Seasons do not come from distance. They come from the tilt.
-feedback_false.vi: Các mùa không do khoảng cách. Các mùa do trục nghiêng.
+explanation_correct.en: Yes. The tilt changes how directly sunlight hits, so the seasons change.
+explanation_correct.vi: Đúng rồi. Trục nghiêng đổi góc nắng chiếu xuống, nên các mùa thay đổi.
+explanation_wrong.en: Earth's distance from the Sun hardly changes, so the tilt must cause the seasons.
+explanation_wrong.vi: Khoảng cách từ Trái Đất tới Mặt Trời gần như không đổi, nên trục nghiêng mới làm nên các mùa.
+feedback_false.en: The distance hardly changes, so seasons come from the tilt.
+feedback_false.vi: Khoảng cách gần như không đổi, nên các mùa do trục nghiêng.
 
 ### w2
 id: 478263d5-5d46-436a-9ca9-d003990acf32
@@ -77,18 +78,19 @@ hint.en: Think about a calm day at the beach, with no wind at all.
 hint.vi: Em nghĩ tới một ngày lặng gió ở bãi biển nhé.
 explanation_correct.en: Tides come from the Moon's pull, so they come even on calm days.
 explanation_correct.vi: Thuỷ triều do Mặt Trăng kéo, nên ngày lặng gió vẫn có thuỷ triều.
-explanation_wrong.en: Wind makes waves, but the Moon's pull makes the tides.
-explanation_wrong.vi: Gió làm ra sóng, còn lực kéo của Mặt Trăng làm ra thuỷ triều.
+explanation_wrong.en: Tides come on calm days too, so the Moon's pull must make them.
+explanation_wrong.vi: Ngày lặng gió vẫn có thuỷ triều, nên lực kéo của Mặt Trăng mới làm ra chúng.
 feedback_true.en: Tides come even on calm days, so wind cannot be the cause.
 feedback_true.vi: Ngày lặng gió vẫn có thuỷ triều, nên gió không phải nguyên nhân.
 > `explanation_correct` đứng một mình được (thẻ ôn "Ý sai → Ý đúng"). Ảnh mượn xét lại như ảnh mới (luật khung 11).
 
 ## Đọc
 
-> Năm đoạn, hai trăm hai mươi bảy từ EN (đếm tay: bốn mươi ba, bốn mươi bảy, bốn mươi bốn, bốn mươi bảy, bốn mươi sáu), mỗi đoạn tối đa bốn mươi bảy từ, mỗi câu tối đa mười lăm từ. Ký tự (bỏ `**`, `{key}`, đếm tay, máy đếm lại): EN dài nhất khoảng hai trăm ba mươi sáu (đoạn hai), VI dài nhất khoảng hai trăm sáu mươi sáu (đoạn bốn); trong mức hai trăm chín mươi và hai trăm bảy mươi.
-> Mạch: nhắc lại (Mặt Trăng kéo nước) → vì sao có hai khối nước phồng → Trái Đất quay qua hai khối, nên hai lần triều → Mặt Trời cùng kéo: triều cường, triều kém → triều đến muộn hơn mỗi ngày, triều cường hai lần mỗi tháng.
-> Dừng lại nghĩ sau đoạn ba: bé vừa biết Mặt Trăng kéo; đoán điều xảy ra khi Mặt Trời kéo cùng hàng, đoạn bốn trả lời. Không chấm (D6).
-> Từ in đậm: tides (đoạn một), gravity (đoạn hai, từ thêm), bulge (đoạn hai), spring tides, neap tides (đoạn bốn). Mỗi từ một lần, ở lần gặp đầu.
+> Câu hỏi trục: What makes the sea rise and fall again and again? · Điều gì làm nước biển lên xuống hết lần này tới lần khác?
+> SK-133 (08/12): viết lại chữ năm đoạn theo K1–K16; ảnh, Dừng lại nghĩ, Chơi giữ. Năm đoạn, hai trăm hai mươi sáu từ EN (đếm tay: bốn mươi mốt, ba mươi tám, bốn mươi tám, bốn mươi chín, năm mươi), câu dài nhất mười hai từ. Ký tự (bỏ `**`, `{key}`, đếm tay, máy đếm lại): EN dài nhất khoảng hai trăm năm mươi (đoạn bốn), VI dài nhất khoảng hai trăm năm mươi bốn (đoạn năm).
+> Mạch: nước lên xuống mà sao hai lần (đoạn một, câu hỏi dẫn "Why two?") → Mặt Trăng kéo dãn nước thành hai chỗ phồng (hai) → Trái Đất quay qua hai chỗ, nên hai lần triều (ba, trả lời "Why two?") → Mặt Trời cùng kéo: triều cường, triều nhỏ (bốn) → triều muộn hơn mỗi ngày, trả lời câu hỏi trục (năm). Nối đoạn bằng "So", "Then" và câu hỏi.
+> Dừng lại nghĩ sau đoạn ba: bé vừa biết Mặt Trăng kéo; đoán điều xảy ra khi Mặt Trời và Mặt Trăng thẳng hàng, đoạn bốn trả lời. Không chấm (D6).
+> Từ in đậm: tides (đoạn một), gravity (đoạn hai, từ thêm, đã học bài 2), bulges (đoạn hai), spring tides (đoạn bốn). Mỗi từ một lần, ở lần gặp đầu. `neap tide` bỏ (K14, đoạn bốn quá dày): đoạn bốn nói "small tides".
 > Hình: đoạn một là ảnh chụp; đoạn hai tới năm là sơ đồ giấy cắt style E (ảnh không chụp được). Sơ đồ Trái Đất nhìn từ vũ trụ theo ngoại lệ Discoverer #7 (SK-065 Quyết định 3), pm đã nới sang Scientist mạch Trái Đất và bầu trời (SK-101 lượt 2 mục d).
 
 ### read
@@ -100,7 +102,7 @@ stop.question.en: The Sun pulls on the sea too. What if the Sun and Moon line up
 stop.question.vi: Mặt Trời cũng kéo nước biển. Nếu Mặt Trời và Mặt Trăng thẳng hàng thì sao?
 
 #### paragraph read_p1
-text.en: At the beach, the sea moves up the sand, then goes back down. These changes are the **tides**. You may already know that the Moon pulls on the sea. But most beaches get two high tides every day, not just one. Why two?
+text.en: At the beach, the sea moves up the sand, then back down. These changes are the **tides**. You may already know that the Moon pulls on the sea. But most beaches get two high tides every day, not just one. Why two?
 text.vi: Ở bãi biển, nước dâng lên bãi cát rồi rút xuống. Những lần lên xuống ấy là thuỷ triều. Có thể em đã biết Mặt Trăng kéo nước biển. Nhưng phần lớn bờ biển có hai lần triều lên mỗi ngày, chứ không chỉ một. Vì sao lại là hai?
 image.brief: [ảnh] Bãi triều rộng lúc nước ròng: bãi cát ướt phẳng trải dài, vài vũng nước nhỏ phản chiếu trời, mép nước ở rất xa; trời sáng; chụp từ xa, ngang tầm mắt. Không người, không thuyền làm chủ thể, không biển báo, không nhà làm chủ thể, không chữ. Không cần là Việt Nam (ô nói ý chung, G5). Ưu tiên ảnh Commons CC0 hoặc CC BY. Từ khoá tìm ảnh (EN): low tide wide wet sand beach
 image.alt.en: Wide wet sand with the sea far away
@@ -108,17 +110,18 @@ image.alt.vi: Bãi cát ướt rộng, biển ở xa
 > Câu "You may already know…" nhắc Discoverer *Đại dương* bài 3 mà không giả định bé đã học (G5). Từ vựng `tide` dùng lại ảnh này.
 
 #### paragraph read_p2
-text.en: The Moon's **gravity** pulls on all of Earth. It pulls hardest on the side nearest the Moon. There, the ocean is pulled into a **bulge** of water. On the far side, the pull is weakest. The water there is left behind, so it makes a second bulge.
-text.vi: Trọng lực của Mặt Trăng kéo cả Trái Đất. Nó kéo mạnh nhất ở phía gần Mặt Trăng nhất. Ở đó, nước biển bị kéo phồng lên thành một khối. Ở phía xa nhất, lực kéo yếu nhất. Nước ở đó bị bỏ lại phía sau, nên tạo thành khối nước phồng thứ hai.
+text.en: The Moon pulls on all of Earth. Its **gravity** pulls hardest on the near side. It pulls least on the far side. Pull a water balloon: it stretches long. The ocean stretches too, into two heaps called **bulges**.
+text.vi: Mặt Trăng kéo cả Trái Đất. Trọng lực của nó kéo mạnh nhất ở phía gần. Ở phía xa, lực kéo yếu nhất. Kéo một quả bóng nước, nó dãn dài ra. Nước biển cũng dãn ra, thành hai chỗ nước dâng cao, gọi là khối nước phồng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), sơ đồ không đúng tỉ lệ, nhìn từ trên cao xuống cực Bắc. Nền vũ trụ chàm sẫm, vài chấm sao. Trái Đất (bộ mảnh chung của Discoverer #7: biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng) ở giữa hơi lệch trái, bọc quanh bởi một lớp giấy xanh biển trong mờ hình bầu dục, phồng ra hai phía: một phía hướng về Mặt Trăng, một phía đối diện, hai chỗ phồng bằng nhau và vẽ phóng đại cho dễ thấy. Mặt Trăng nhỏ màu xám bạc ở mép phải, cùng hàng với hai chỗ phồng. Không mũi tên, không chữ, không số, không đường lực.
 image.alt.en: Earth's ocean bulging on two sides, with the Moon
 image.alt.vi: Nước biển quanh Trái Đất phồng ra hai phía, cạnh Mặt Trăng
-> [CẦN KIỂM] Cách giải thích cho trẻ: lực hấp dẫn của Mặt Trăng giảm theo khoảng cách; phía gần bị kéo mạnh hơn tâm Trái Đất, phía xa bị kéo yếu hơn tâm, nên nước "bị bỏ lại", sinh hai chỗ phồng đối nhau (mô hình thuỷ triều cân bằng). Nguồn (chưa mở): NOAA Ocean Service, "Tides and Water Levels: What Causes Tides?", https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html ; NASA Science, "Tides", https://science.nasa.gov/moon/tides/ . Người duyệt chuyên môn xem câu "The water there is left behind" có chấp nhận được ở mức tiểu học không.
+> [CẦN KIỂM] Cách giải thích cho trẻ: lực hấp dẫn của Mặt Trăng giảm theo khoảng cách; phía gần bị kéo mạnh hơn tâm Trái Đất, phía xa bị kéo yếu hơn tâm, nên nước dãn ra thành hai chỗ phồng đối nhau (mô hình thuỷ triều cân bằng). Nguồn (chưa mở): NOAA Ocean Service, "Tides and Water Levels: What Causes Tides?", https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html ; NASA Science, "Tides", https://science.nasa.gov/moon/tides/ . So sánh mới (SK-133): quả bóng nước bị kéo thì dãn dài; người duyệt xem so sánh này có chấp nhận được không (bóng nước bị kéo ở một đầu, còn nước biển bị kéo vì lực giảm theo khoảng cách; chỗ giống: bị dãn ra hai đầu). Câu cũ "bị bỏ lại" đã bỏ.
+> Soát K1 (SK-133): đoạn hai mở bằng "The Moon pulls on all of Earth." (điều bé đã biết từ đoạn một); `gravity` đứng ở câu hai, không ở câu đầu.
 > Từ `bulge` và thẻ `q1_bulge` dùng lại ảnh này (ba chỗ).
 
 #### paragraph read_p3
-text.en: Earth spins once a day, but the bulges stay lined up with the Moon. So your beach turns into one bulge, then out of it, then into the other. That is why most beaches get two high tides and two low tides a day.
-text.vi: Trái Đất tự quay mỗi ngày một vòng, nhưng hai khối nước phồng vẫn nằm thẳng hàng với Mặt Trăng. Bờ biển của em quay vào một khối, rồi ra khỏi nó, rồi vào khối kia. Vì thế phần lớn bờ biển có hai lần triều lên và hai lần triều xuống mỗi ngày.
+text.en: Earth spins once a day. The two bulges stay lined up with the Moon. A beach spins into one bulge, out, then into the other. So it gets two high and two low tides a day. It is like spinning between two lamps: you face a lamp twice.
+text.vi: Trái Đất tự quay mỗi ngày một vòng. Hai khối nước phồng vẫn thẳng hàng với Mặt Trăng. Bờ biển quay vào một khối, ra khỏi nó, rồi vào khối kia. Vì thế mỗi ngày có hai triều lên, hai triều xuống. Như em quay giữa hai ngọn đèn: một vòng, thấy đèn hai lần.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng góc nhìn, cùng Trái Đất, cùng lớp nước bầu dục và Mặt Trăng như `read_p2` (cặp sơ đồ, luật khung 8). Thêm dấu "chỗ em đứng" (một mẩu giấy đỏ son nhỏ hình lá cờ cắm ở mép Trái Đất) ở bốn chỗ quanh mép: một dấu đậm ở chỗ phồng gần Mặt Trăng, ba dấu mờ dần ở chỗ giữa hai khối, chỗ phồng phía xa, và chỗ giữa còn lại. Không mũi tên, không chữ, không số, không đồng hồ.
 image.alt.en: One beach marked at four places as Earth spins
 image.alt.vi: Một bờ biển được đánh dấu ở bốn chỗ khi Trái Đất quay
@@ -126,6 +129,7 @@ fact.en: A few coasts get just one high tide a day. Northern Vietnam and parts o
 fact.vi: Có vài vùng bờ biển mỗi ngày chỉ có một lần triều lên. Miền bắc Việt Nam và một phần vịnh Mê-hi-cô là như vậy.
 > "Most beaches" vì có nơi chỉ một lần triều lên (do hình dạng biển và đáy biển); `fact` nói điều này để bé không hiểu "mọi nơi đều hai lần". Ví dụ Việt Nam đứng cạnh vịnh Mê-hi-cô (G5).
 > [CẦN KIỂM] (1) Phần lớn bờ biển có bán nhật triều (hai lần lên, hai lần xuống trong khoảng hai mươi bốn giờ năm mươi phút). (2) Hòn Dấu, Hải Phòng có chế độ nhật triều đều (một lần lên, một lần xuống mỗi ngày). (3) Một phần bờ vịnh Mê-hi-cô (ví dụ Pensacola, Florida) có nhật triều. Nguồn (chưa mở): NOAA Ocean Service, "Tides and Water Levels: Types and Causes of Tidal Cycles", https://oceanservice.noaa.gov/education/tutorial_tides/tides07_cycles.html ; nguồn Việt Nam cho Hòn Dấu: Tổng cục Khí tượng Thuỷ văn, bảng thuỷ triều (người duyệt chọn trang). `fact` không trùng `fact` thẻ thưởng.
+> [CẦN KIỂM] So sánh mới (SK-133): quay giữa hai ngọn đèn đặt đối nhau, một vòng thì nhìn thấy đèn hai lần (mô tả bờ biển quay qua hai chỗ nước phồng). Chỗ khác thật: bờ biển không "nhìn" đèn mà nằm trong chỗ phồng; bé không suy ra điều sai.
 
 #### think read_think_bigger
 label.en: Bigger tides
@@ -150,17 +154,19 @@ image.alt.vi: Bãi biển nước đứng yên ở một mức
 > Ba hình tả kết quả, không vẽ Mặt Trời hay Mặt Trăng để hình không gợi ý. Không chấm; đoạn bốn trả lời.
 
 #### paragraph read_p4
-text.en: The Sun makes tides too, about half as big as the Moon's. At new Moon and full Moon, the Sun, Moon and Earth line up. Their pulls add up to big **spring tides**{spring_tide}. At half Moon, they pull in different directions. Then we get small **neap tides**{neap_tide}.
-text.vi: Mặt Trời cũng tạo ra thuỷ triều, chỉ cỡ một nửa của Mặt Trăng. Lúc trăng non và trăng tròn, Mặt Trời, Mặt Trăng và Trái Đất thẳng hàng. Lực kéo cộng lại thành triều cường lớn. Lúc trăng bán nguyệt, chúng kéo theo hai hướng khác nhau. Khi đó có triều kém, nước lên xuống ít.
+text.en: The Sun makes tides too, about half as big as the Moon's. At new Moon and full Moon, the Sun and Moon line up. Their pulls add up, like two friends pulling a cart. Then we get big **spring tides**{spring_tide}. At half Moon, they pull different ways: small tides.
+text.vi: Mặt Trời cũng tạo ra thuỷ triều, cỡ một nửa của Mặt Trăng. Lúc trăng non và trăng tròn, Mặt Trời và Mặt Trăng thẳng hàng. Lực kéo cộng lại, như hai bạn cùng kéo một xe. Ta có triều cường lớn. Lúc trăng bán nguyệt, chúng kéo mỗi bên một hướng: triều nhỏ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), hai khung cạnh nhau (khung đoạn đọc ba trên hai, nằm ngang), cùng nền chàm, cùng cỡ vật. Khung trái: góc đĩa Mặt Trời vàng hoè ở mép trái, Trái Đất (bộ mảnh chung) ở giữa với lớp nước trong mờ bầu dục kéo dài rõ, Mặt Trăng tròn sáng ở bên phải, ba vật trên một đường thẳng. Khung phải: cùng Mặt Trời ở mép trái, cùng Trái Đất ở giữa với lớp nước bầu dục ngắn hơn hẳn, gần tròn, Mặt Trăng ở phía trên Trái Đất (góc vuông với hướng Mặt Trời), nửa sáng quay về Mặt Trời. Không mũi tên, không chữ, không số, không đường nối.
 image.alt.en: Sun, Earth and Moon lined up, then at right angles
 image.alt.vi: Mặt Trời, Trái Đất, Mặt Trăng thẳng hàng, rồi vuông góc
 > "Sun makes tides about half as big as the Moon's": không viết "the Sun pulls less than the Moon" (sai: lực hút của Mặt Trời lên Trái Đất lớn hơn nhiều; chỉ phần chênh lệch lực giữa hai phía Trái Đất, tức lực thuỷ triều, là nhỏ hơn).
 > [CẦN KIỂM] Lực thuỷ triều của Mặt Trời bằng khoảng bốn mươi sáu phần trăm của Mặt Trăng; triều cường quanh ngày trăng non và trăng tròn, triều kém quanh trăng bán nguyệt (thượng huyền, hạ huyền). Nguồn (chưa mở): NOAA Ocean Service, "Tides and Water Levels: Changing Angles and Tides" và "Spring and Neap Tides", https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html ; NOAA, "What is a spring tide?", https://oceanservice.noaa.gov/facts/springtide.html .
+> [CẦN KIỂM] So sánh mới (SK-133): hai bạn cùng kéo một chiếc xe thì kéo mạnh hơn một bạn (hai lực cùng hướng cộng lại). Chỗ khác thật: lực của Mặt Trời và Mặt Trăng là lực thuỷ triều, không phải lực kéo xe; bé không suy ra điều sai ở điểm "cộng lại". "Small tides" ở đây là triều kém (neap), không dạy tên; "chúng kéo mỗi bên một hướng" là cách nói đơn giản của lực lệch hướng (mô hình trăng bán nguyệt, vuông góc).
+> Soát K15 (đếm tay): ba câu sự kiện (Mặt Trời cũng tạo triều; thẳng hàng thì lực cộng lại thành triều cường, đếm hai câu liền là một sự kiện; trăng bán nguyệt thì triều nhỏ) và hai câu đỡ (hai bạn kéo xe; "Then we get big spring tides" là câu đặt tên). K1: câu đầu nối về câu hỏi Dừng lại nghĩ ("The Sun pulls on the sea too").
 
 #### paragraph read_p5
-text.en: The Moon also moves along its orbit. So each day, Earth must turn a little more to face it again. That is why high tide comes about fifty minutes later each day. Over a month, spring tides come twice: at new Moon and at full Moon.
-text.vi: Mặt Trăng cũng đi dần trên quỹ đạo của nó. Nên mỗi ngày, Trái Đất phải quay thêm một chút mới hướng về Mặt Trăng lần nữa. Vì thế mỗi ngày triều lên đến muộn hơn chừng năm mươi phút. Trong một tháng, triều cường đến hai lần: lúc trăng non và lúc trăng tròn.
+text.en: Does the sea rise at the same time each day? No, high tide comes about fifty minutes later. The Moon moves along its path, so Earth must turn more. Two bulges and a spinning Earth keep the sea moving.
+text.vi: Biển có dâng cùng giờ mỗi ngày không? Không, triều lên muộn hơn chừng năm mươi phút. Mặt Trăng đi dần trên đường của nó, nên Trái Đất phải quay thêm. Hai khối nước phồng và Trái Đất quay giữ biển lên xuống.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nhìn từ trên cao xuống cực Bắc, nền chàm sẫm: Trái Đất (bộ mảnh chung) ở giữa, không vẽ lớp nước phồng; một dải quỹ đạo kem mảnh quanh Trái Đất; Mặt Trăng ở hai chỗ gần nhau trên dải (chỗ trước mờ, chỗ sau đậm, lệch nhau khoảng một phần mười hai vòng); dấu "chỗ em đứng" đỏ son ở hai chỗ trên mép Trái Đất (chỗ trước mờ, chỗ sau đậm), mỗi dấu hướng về một vị trí Mặt Trăng. Không mũi tên, không chữ, không số, không đồng hồ.
 image.alt.en: The Moon moves a little along its path each day
 image.alt.vi: Mỗi ngày, Mặt Trăng đi thêm một đoạn trên đường của nó
@@ -172,7 +178,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: tide, bulge, spring_tide, neap_tide
+term_keys: tide, bulge, spring_tide
 
 ## Chơi
 
@@ -193,8 +199,8 @@ background_image.alt.en: A tall wooden post standing in the sea
 background_image.alt.vi: Cột gỗ cao đứng giữa biển
 messages.start.en: Full Moon or half Moon: which one brings bigger tides?
 messages.start.vi: Trăng tròn hay trăng bán nguyệt: lúc nào triều lớn hơn?
-messages.done.en: Yes! Spring tides go higher and lower than neap tides.
-messages.done.vi: Đúng rồi! Triều cường lên cao hơn và rút thấp hơn triều kém.
+messages.done.en: Yes! Big tides go higher and lower than small tides.
+messages.done.vi: Đúng rồi! Triều lớn lên cao hơn và rút thấp hơn triều nhỏ.
 
 #### slot arrange_s1
 answer: arrange_high_full
@@ -265,12 +271,12 @@ image.alt.vi: Nước biển dâng cao quanh bờ đá
 sentence.en: The Moon pulls ocean water into a {1} on each side of Earth.
 sentence.vi: Mặt Trăng kéo nước biển thành một {1} ở mỗi phía Trái Đất.
 answers: q1_bulge
-hint.en: Picture the shape the ocean takes when the Moon pulls on it.
-hint.vi: Em hình dung nước biển có hình gì khi Mặt Trăng kéo nó.
-explanation_correct.en: Yes. One bulge faces the Moon, and one is on the far side.
-explanation_correct.vi: Đúng rồi. Một khối nước phồng hướng về Mặt Trăng, một khối ở phía xa.
-explanation_wrong.en: The word is bulge. The Moon pulls the ocean into two bulges.
-explanation_wrong.vi: Từ cần điền là khối nước phồng. Mặt Trăng kéo nước biển phồng lên thành hai khối.
+hint.en: Think of a water balloon pulled long. What shape does it take?
+hint.vi: Em nghĩ tới quả bóng nước bị kéo dài. Nó có hình gì nhỉ?
+explanation_correct.en: Yes. The pull stretches the ocean, so it heaps up as a bulge on each side.
+explanation_correct.vi: Đúng rồi. Lực kéo làm nước biển dãn ra, nên nước dâng thành một khối phồng ở mỗi phía.
+explanation_wrong.en: The word is bulge, a heap of water. The pull stretches the ocean, so it heaps up on two sides.
+explanation_wrong.vi: Từ cần điền là khối nước phồng, một đống nước dâng cao. Lực kéo làm nước biển dãn ra, nên nước dâng lên ở hai phía.
 > Câu Từ mới (SK-047): ô trống là từ core `bulge`; câu không chứa gốc từ. Bốn thẻ là danh từ số ít: `bulge`, `wave`, `orbit` (từ của bài 3, bài 5 đoạn năm), `axis` (bài 4). Mọi thẻ giấy cắt, cùng kiểu với hình câu hỏi.
 
 #### bank q1_bulge
@@ -319,12 +325,12 @@ instruction.vi: Chọn tất cả đáp án đúng.
 image.brief: Dùng lại hình `q6`.
 image.alt.en: Earth and the Moon seen from above
 image.alt.vi: Trái Đất và Mặt Trăng nhìn từ trên cao
-hint.en: Think about the bulges, and what Earth does each day.
-hint.vi: Em nghĩ tới các khối nước phồng, và việc Trái Đất làm mỗi ngày.
-explanation_correct.en: Two bulges, plus one spin a day, give two high tides.
-explanation_correct.vi: Hai khối nước phồng, cộng mỗi ngày Trái Đất quay một vòng, cho ta hai lần triều lên.
-explanation_wrong.en: The right answers: the near pull, the two bulges, and Earth's spin.
-explanation_wrong.vi: Đáp án đúng là: Mặt Trăng kéo phía gần mạnh nhất, hai khối nước phồng, và Trái Đất tự quay.
+hint.en: Think of spinning between two lamps. How often do you face a lamp?
+hint.vi: Em nghĩ tới việc quay giữa hai ngọn đèn. Em thấy đèn mấy lần trong một vòng?
+explanation_correct.en: Earth spins past two bulges each day, so a beach gets two high tides.
+explanation_correct.vi: Mỗi ngày Trái Đất quay qua hai khối nước phồng, nên bờ biển có hai lần triều lên.
+explanation_wrong.en: The Moon's pull makes two bulges, and Earth spins past both. So there are two high tides.
+explanation_wrong.vi: Lực kéo của Mặt Trăng tạo hai khối nước phồng, và Trái Đất quay qua cả hai. Vì thế có hai lần triều lên.
 > DOK 2: chọn những ý nối thành lời giải thích, loại hai ý nghe hợp lý. **Ba đáp án đúng** trong năm (bài 4 câu q3 hai đáp án đúng; chủ đề cần trải số đáp án đúng, `multi_choice_correct_spread`). Hình câu hỏi ẩn khi mọi lựa chọn có hình; `alt` không gọi tên đáp án.
 > Ba đáp án đúng có bố cục khác hẳn nhau (luật khung 7): `q2_near_pull` là cảnh mặt biển nhìn ngang, `q2_two_bulges` là Trái Đất to chiếm gần hết khung trên nền xanh biển nhạt, `q2_spin` là Trái Đất nhỏ trên nền chàm với dấu "chỗ em đứng".
 
@@ -364,8 +370,8 @@ image.alt.vi: Hàng dừa nghiêng ngả trong gió bên bờ biển
 
 #### option q2_moon_twice
 correct: false
-feedback.en: The Moon takes about a month to circle Earth once.
-feedback.vi: Mặt Trăng mất chừng một tháng mới đi quanh Trái Đất một vòng.
+feedback.en: The Moon moves only a little along its path each day.
+feedback.vi: Mỗi ngày Mặt Trăng chỉ đi thêm một chút trên đường của nó.
 label.en: The Moon circles Earth twice a day
 label.vi: Mỗi ngày Mặt Trăng đi quanh Trái Đất hai vòng
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm, Trái Đất (bộ mảnh chung) ở giữa, dải quỹ đạo kem mảnh quanh đó, hai Mặt Trăng trên dải ở hai phía đối nhau (một mờ, một đậm); không lớp nước phồng, không chữ, không mũi tên. Khác hình `q1_orbit` (hình đó một Mặt Trăng).
@@ -376,26 +382,26 @@ image.alt.vi: Mặt Trăng ở hai chỗ trên đường đi của nó
 ### q3
 id: daf28ed5-e94c-48ae-b747-21f7aaf1a796
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: It is high tide at a beach now. About when is the next high tide?
 prompt.vi: Bờ biển đang triều lên. Khoảng bao lâu nữa thì triều lên lần sau?
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: The Moon moves a little along its path each day
 image.alt.vi: Mỗi ngày, Mặt Trăng đi thêm một đoạn trên đường của nó
-hint.en: Think about where the other bulge is, and how long Earth takes to spin.
-hint.vi: Em nghĩ xem khối nước phồng kia ở đâu, và Trái Đất quay một vòng mất bao lâu.
-explanation_correct.en: Yes. The far bulge reaches the beach about half a day later.
-explanation_correct.vi: Đúng rồi. Khoảng nửa ngày sau, bờ biển quay tới khối nước phồng phía xa.
-explanation_wrong.en: The answer is about twelve and a half hours, half a turn of Earth.
-explanation_wrong.vi: Đáp án là chừng mười hai tiếng rưỡi, tức Trái Đất quay được nửa vòng.
-> DOK 2: áp đoạn ba vào câu hỏi thời gian (bài không nói thẳng "mười hai tiếng rưỡi"; bé suy từ "hai lần mỗi ngày" và "muộn năm mươi phút"). Bốn hình cùng sơ đồ nhìn từ trên cao: Trái Đất, lớp nước bầu dục, Mặt Trăng ở mép phải; chỉ khác chỗ dấu "chỗ em đứng" (luật khung 8). Hình là vị trí, nhãn là thời gian: bé phải nối hai thứ.
-> [CẦN KIỂM] Hai lần triều lên cách nhau khoảng mười hai giờ hai mươi lăm phút. Nguồn như đoạn năm.
+hint.en: Think of two lamps. How far do you turn to see the next?
+hint.vi: Em nghĩ tới hai ngọn đèn. Em phải quay bao xa để thấy đèn kia?
+explanation_correct.en: Yes. A beach meets one bulge, then the other, in one spin. So the next high tide is about half a day later.
+explanation_correct.vi: Đúng rồi. Trong một vòng quay, bờ biển gặp khối nước này rồi khối kia. Nên triều lên lần sau cách chừng nửa ngày.
+explanation_wrong.en: A beach gets two high tides a day, one at each bulge. So the next one is about half a day later.
+explanation_wrong.vi: Mỗi ngày bờ biển có hai lần triều lên, mỗi khối nước một lần. Nên lần sau cách chừng nửa ngày.
+> DOK 2: áp đoạn ba vào câu hỏi thời gian (SK-133, K10: bỏ số "mười hai tiếng rưỡi", đoạn đọc không nói số đó; bé suy từ "hai lần mỗi ngày" ra "nửa ngày"). Lựa chọn đúng đổi nhãn nên tăng `version` 1 → 2. Bốn hình cùng sơ đồ nhìn từ trên cao: Trái Đất, lớp nước bầu dục, Mặt Trăng ở mép phải; chỉ khác chỗ dấu "chỗ em đứng" (luật khung 8). Hình là vị trí, nhãn là thời gian: bé phải nối hai thứ.
+> [CẦN KIỂM] Hai lần triều lên cách nhau khoảng mười hai giờ hai mươi lăm phút, "nửa ngày" là làm tròn. Nguồn như đoạn năm.
 
 #### option q3_half_day
 correct: true
-label.en: In about twelve and a half hours
-label.vi: Chừng mười hai tiếng rưỡi nữa
+label.en: In about half a day
+label.vi: Chừng nửa ngày nữa
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm, nhìn từ trên cao: Trái Đất (bộ mảnh chung) với lớp nước bầu dục, Mặt Trăng nhỏ ở mép phải; dấu "chỗ em đứng" đỏ son ở chỗ phồng phía xa Mặt Trăng (bên trái Trái Đất). Không chữ, không số, không mũi tên, không đồng hồ.
 image.alt.en: A beach in the bulge away from the Moon
 image.alt.vi: Bờ biển ở khối nước phồng phía xa Mặt Trăng
@@ -422,8 +428,8 @@ image.alt.vi: Bờ biển quay lại khối nước phồng hướng về Mặt 
 
 #### option q3_one_month
 correct: false
-feedback.en: A month is how long the Moon takes to circle Earth.
-feedback.vi: Một tháng là thời gian Mặt Trăng đi quanh Trái Đất một vòng.
+feedback.en: A month is far too long. High tides come twice every day.
+feedback.vi: Một tháng lâu quá. Mỗi ngày triều lên hai lần cơ mà.
 label.en: In about one month
 label.vi: Chừng một tháng nữa
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cùng sơ đồ nhưng Mặt Trăng hiện ở tám chỗ mờ dần quanh dải quỹ đạo kem; dấu "chỗ em đứng" ở chỗ phồng gần Mặt Trăng đậm nhất. Không chữ, không số, không mũi tên, không đồng hồ.
@@ -433,28 +439,28 @@ image.alt.vi: Mặt Trăng ở nhiều chỗ quanh Trái Đất
 ### q4
 id: 53f503a2-9fe1-4f87-aa43-b706a1b54c77
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: Big spring tides come only once a month.
-prompt.vi: Mỗi tháng chỉ có một lần triều cường.
+prompt.en: Big spring tides come at full Moon, but not at new Moon.
+prompt.vi: Triều cường lớn đến lúc trăng tròn, nhưng không đến lúc trăng non.
 image.brief: Dùng lại hình `tray_full_sea` ở bài `he-mat-troi/mat-trang-trang-tron-trang-khuyet`. Từ khoá tìm ảnh (EN): full moon over sea night
 image.alt.en: A full Moon above the night sea
 image.alt.vi: Trăng tròn trên mặt biển đêm
 answer: false
-hint.en: Think about every time the Sun, Moon and Earth line up.
-hint.vi: Em nghĩ tới mọi lần Mặt Trời, Mặt Trăng và Trái Đất thẳng hàng.
-explanation_correct.en: Spring tides come twice a month, at new Moon and full Moon.
-explanation_correct.vi: Mỗi tháng có hai lần triều cường, lúc trăng non và lúc trăng tròn.
-explanation_wrong.en: Spring tides come twice a month: at new Moon and at full Moon.
-explanation_wrong.vi: Mỗi tháng có hai lần triều cường: lúc trăng non và lúc trăng tròn.
-feedback_true.en: The Sun, Moon and Earth line up twice a month, not once.
-feedback_true.vi: Mỗi tháng, Mặt Trời, Mặt Trăng và Trái Đất thẳng hàng hai lần, không phải một.
-> DOK 2: ghép hai ý của đoạn bốn (thẳng hàng lúc trăng non và lúc trăng tròn) với một tháng. Hình câu là ảnh chụp trăng tròn (vật được nói tới), không là sơ đồ trả lời thay. `explanation_correct` đứng một mình được. Ảnh mượn xét lại như ảnh mới.
+hint.en: Think of two friends pulling one cart together.
+hint.vi: Em nghĩ tới hai bạn cùng kéo một xe.
+explanation_correct.en: The Sun and Moon line up at new Moon too, so tides are big.
+explanation_correct.vi: Lúc trăng non, Mặt Trời và Mặt Trăng cũng thẳng hàng, nên triều lớn.
+explanation_wrong.en: This is false. The Sun and Moon line up at new Moon too, so tides add up.
+explanation_wrong.vi: Câu này sai. Lúc trăng non, Mặt Trời và Mặt Trăng cũng thẳng hàng, nên triều cộng lại.
+feedback_true.en: New Moon also lines up the Sun and Moon, so tides are big.
+feedback_true.vi: Trăng non cũng làm Mặt Trời và Mặt Trăng thẳng hàng, nên triều lớn.
+> DOK 2 (SK-133, K10): đoạn bốn nói "At new Moon and full Moon … line up … big spring tides" nhưng không nói "hai lần mỗi tháng", nên câu cũ "chỉ một lần mỗi tháng" bỏ; câu mới hỏi điều đoạn bốn đã nói (cả trăng non lẫn trăng tròn). Đáp án giữ là Sai nhưng câu hỏi khác, tăng `version` 1 → 2. Hình câu là ảnh chụp trăng tròn (vật được nói tới), không là sơ đồ trả lời thay. `explanation_correct` đứng một mình được. Ảnh mượn xét lại như ảnh mới.
 
 ### q5
 id: 3bc448f5-852b-4cea-803b-3615cf746e88
 format: single_choice
-version: 1
+version: 2
 dok: 3
 misconception: sun_no_tides
 prompt.en: Tides are biggest near new Moon and full Moon. What is the best reason?
@@ -464,10 +470,10 @@ image.alt.en: A beach with very high and very low water
 image.alt.vi: Bãi biển lúc nước lên rất cao và rút rất xa
 hint.en: Look for a reason that works at new Moon as well as full Moon.
 hint.vi: Em tìm lý do đúng cả lúc trăng non lẫn lúc trăng tròn.
-explanation_correct.en: Yes. At new and full Moon, the Sun's tides add to the Moon's tides.
-explanation_correct.vi: Đúng rồi. Lúc trăng non và trăng tròn, triều do Mặt Trời cộng thêm vào triều do Mặt Trăng.
-explanation_wrong.en: The answer is the line-up. Then the Sun and Moon pull together.
-explanation_wrong.vi: Đáp án là ba vật thẳng hàng. Khi đó Mặt Trời và Mặt Trăng cùng kéo.
+explanation_correct.en: Yes. The Sun and Moon pull together then, like two friends with a cart. So their tides add up.
+explanation_correct.vi: Đúng rồi. Lúc trăng non và trăng tròn, Mặt Trời và Mặt Trăng cùng kéo, như hai bạn kéo một xe. Nên triều của chúng cộng lại.
+explanation_wrong.en: The answer is the line-up. The Sun and Moon pull together then, so their tides add up.
+explanation_wrong.vi: Đáp án là thẳng hàng. Khi đó Mặt Trời và Mặt Trăng cùng kéo, nên triều của chúng cộng lại.
 > DOK 3: "chọn lý do đúng nhất"; bé phải kiểm từng lý do với cả hai lúc (trăng non thì không sáng, nên lý do "trăng sáng" hỏng). Lựa chọn `q5_only_moon` là ý sai `sun_no_tides` (chỉ Mặt Trăng làm ra thuỷ triều). Mỗi `feedback` bác bằng một bằng chứng, không nói đáp án.
 > Hình câu hỏi ẩn; `alt` tả kết quả (triều lớn), không tả lý do.
 
@@ -481,19 +487,19 @@ image.alt.vi: Mặt Trời, Trái Đất và Mặt Trăng trên một đường 
 
 #### option q5_only_moon
 correct: false
-feedback.en: The Sun makes tides too. And the Moon is not always closest at full Moon.
-feedback.vi: Mặt Trời cũng tạo ra thuỷ triều. Và lúc trăng tròn, Mặt Trăng không phải lúc nào cũng gần nhất.
-label.en: Only the Moon matters, and it is closest then
-label.vi: Chỉ Mặt Trăng quan trọng, và lúc đó nó ở gần nhất
-image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: Trái Đất (bộ mảnh chung) và Mặt Trăng nằm rất sát nhau ở giữa khung; không Mặt Trời, không chữ, không mũi tên.
-image.alt.en: The Moon very close to Earth
-image.alt.vi: Mặt Trăng ở rất sát Trái Đất
-> [CẦN KIỂM] Điểm cận địa của Mặt Trăng không gắn với tuần trăng: trăng tròn có thể ở gần hay xa; khi trăng tròn hay trăng non trùng cận địa thì triều cường lớn hơn nữa (chữ cho trẻ không nói). Nguồn (chưa mở): NOAA, "What is a perigean spring tide?", https://oceanservice.noaa.gov/facts/perigean-spring-tide.html .
+feedback.en: The Sun makes tides too. Big tides come when the Sun and Moon pull together.
+feedback.vi: Mặt Trời cũng tạo ra thuỷ triều. Triều lớn đến khi Mặt Trời và Mặt Trăng cùng kéo.
+label.en: Only the Moon makes tides
+label.vi: Chỉ Mặt Trăng làm ra thuỷ triều
+image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: Trái Đất (bộ mảnh chung) và một Mặt Trăng nhỏ ở hai bên khung, cách nhau vừa phải; không Mặt Trời, không lớp nước phồng, không chữ, không mũi tên. (Vòng 2, 08/12: đổi ý lựa chọn từ "ở gần nhất" sang "chỉ Mặt Trăng" nên hình cũ "Mặt Trăng rất sát Trái Đất" không còn khớp; → designer vẽ lại.)
+image.alt.en: Earth and the Moon alone in space
+image.alt.vi: Trái Đất và Mặt Trăng đứng riêng trong vũ trụ
+> Vòng 2 (08/12): bỏ vế "nó ở gần nhất" (gộp hai ý, K11). Lựa chọn nay là ý sai `sun_no_tides` thẳng, không còn dính điểm cận địa nên bỏ dòng [CẦN KIỂM] cận địa.
 
 #### option q5_bright
 correct: false
-feedback.en: At new Moon the Moon looks dark, yet tides are big then too.
-feedback.vi: Lúc trăng non, Mặt Trăng tối, vậy mà lúc đó triều cũng lớn.
+feedback.en: Big tides come from the line-up, not from a bright Moon.
+feedback.vi: Triều lớn do thẳng hàng, không do Mặt Trăng sáng.
 label.en: A bright full Moon pulls harder
 label.vi: Trăng tròn sáng nên kéo mạnh hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền chàm sẫm: một đĩa trăng tròn rất sáng, có quầng sáng giấy kem nhạt quanh viền; không Trái Đất, không chữ, không mũi tên.
@@ -502,8 +508,8 @@ image.alt.vi: Trăng tròn to và rất sáng
 
 #### option q5_more_water
 correct: false
-feedback.en: The sea has the same water all month. The water just piles up more.
-feedback.vi: Cả tháng biển vẫn có chừng ấy nước. Nước chỉ dồn lên nhiều hơn thôi.
+feedback.en: The sea does not get extra water. The same water is pulled up higher.
+feedback.vi: Biển không có thêm nước. Cùng chừng ấy nước chỉ bị kéo lên cao hơn.
 label.en: The sea gets extra water then
 label.vi: Lúc đó biển có thêm nước
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), cảnh nhìn ngang: mây mưa xám dày trên biển, màn mưa là các dải giấy xám mảnh rủ xuống mặt biển; không bờ, không người, không chữ, không mũi tên.
@@ -533,12 +539,12 @@ image.alt.en: Earth and the Moon seen from above
 image.alt.vi: Trái Đất và Mặt Trăng nhìn từ trên cao
 hint.en: Compare the Moon's pull on the near side and the far side.
 hint.vi: Em so lực kéo của Mặt Trăng ở phía gần và phía xa.
-explanation_correct.en: Water on the far side makes a second bulge. So most beaches get two high tides.
-explanation_correct.vi: Nước ở phía xa tạo thành khối nước phồng thứ hai. Vì vậy phần lớn bờ biển có hai lần triều lên.
-explanation_wrong.en: There are two bulges, so most beaches get two high tides a day.
-explanation_wrong.vi: Có hai khối nước phồng, nên phần lớn bờ biển có hai lần triều lên mỗi ngày.
-feedback_true.en: The pull is weakest on the far side, so that water is left behind.
-feedback_true.vi: Ở phía xa, lực kéo yếu nhất, nên nước ở đó bị bỏ lại phía sau.
+explanation_correct.en: The pull stretches the ocean on both sides, like a pulled water balloon. So there are two bulges.
+explanation_correct.vi: Lực kéo làm nước biển dãn ra ở cả hai phía, như quả bóng nước bị kéo. Nên có hai khối nước phồng.
+explanation_wrong.en: The Moon pulls the far side least, so the ocean bulges there too. That gives most beaches two high tides.
+explanation_wrong.vi: Mặt Trăng kéo phía xa yếu nhất, nên nước biển cũng phồng ở đó. Vì thế phần lớn bờ biển có hai lần triều lên.
+feedback_true.en: The far side is pulled least, so the water stretches there too.
+feedback_true.vi: Phía xa bị kéo yếu nhất, nên nước ở đó cũng dãn ra.
 > DOK 3: bắt lỗi một lời giải thích nửa đúng (Mặt Trăng kéo thật, nhưng thiếu khối phía xa). `explanation_correct` hai câu, tám và bảy từ, đứng một mình được (thẻ ôn).
 
 ## Câu hỏi mở
@@ -559,8 +565,8 @@ hints.1.en: Think about what else in space makes tides.
 hints.1.vi: Em nghĩ xem trong vũ trụ còn vật nào tạo ra thuỷ triều.
 hints.2.en: Think about how big the Sun's tides are.
 hints.2.vi: Em nghĩ xem triều do Mặt Trời lớn cỡ nào.
-sample.en: There would still be tides, made by the Sun. But they would be much smaller. There would be no spring tides or neap tides.
-sample.vi: Vẫn có thuỷ triều, do Mặt Trời tạo ra. Nhưng triều sẽ nhỏ hơn nhiều. Sẽ không còn triều cường hay triều kém.
+sample.en: There would still be tides, made by the Sun. But they would be much smaller. There would be no big spring tides.
+sample.vi: Vẫn có thuỷ triều, do Mặt Trời tạo ra. Nhưng triều sẽ nhỏ hơn nhiều. Sẽ không còn triều cường lớn.
 > Câu hỏi mười một từ; câu mẫu hai mươi bốn từ (giới hạn bốn mươi). [CẦN KIỂM] Không có Mặt Trăng, chỉ còn triều do Mặt Trời, khoảng bốn mươi sáu phần trăm triều do Mặt Trăng, tức chừng một phần ba biên độ trung bình hiện nay; không còn chu kỳ triều cường, triều kém theo tuần trăng. Nguồn như đoạn bốn.
 
 #### point open_sun_tides
@@ -572,12 +578,12 @@ text.en: Much smaller tides
 text.vi: Triều nhỏ hơn nhiều
 
 #### point open_no_spring
-text.en: No spring or neap tides
-text.vi: Không còn triều cường, triều kém
+text.en: No big spring tides
+text.vi: Không còn triều cường lớn
 
 ## Từ vựng
 
-> Bốn từ core (tide, bulge, spring tide, neap tide; Scientist bốn tới năm), một từ thêm (gravity, từ core của bài 2). Năm từ, trong khoảng bốn tới tám. Cả năm đều in đậm một lần ở phần Đọc. `spring tide`, `neap tide` là cụm hai từ; ở đoạn bốn viết `**spring tides**{spring_tide}`, `**neap tides**{neap_tide}`.
+> Ba từ core (tide, bulge, spring tide; Scientist ba tới năm), một từ thêm (gravity, từ core của bài 2). Bốn từ, trong khoảng bốn tới tám. Cả bốn đều in đậm một lần ở phần Đọc. `spring tide` là cụm hai từ; ở đoạn bốn viết `**spring tides**{spring_tide}`. SK-133: bỏ `neap tide` (id `cfa7ba5c-318c-450e-8ce8-732ee40a860d`) vì K14 sát trần và đoạn bốn quá dày; thẻ từ gỡ, hình `read_think_smaller` còn ở Dừng lại nghĩ.
 
 ### tide
 id: 31ee5e49-ea64-456a-b58c-c4c774a8c14f
@@ -612,17 +618,6 @@ example.vi: Triều cường đến vào quanh ngày trăng tròn.
 image.brief: Dùng lại hình `read_think_bigger`.
 image.alt.en: A beach with very high and very low water
 image.alt.vi: Bãi biển lúc nước lên rất cao và rút rất xa
-
-### neap_tide
-id: cfa7ba5c-318c-450e-8ce8-732ee40a860d
-tier: core
-term.en: neap tide
-term.vi: triều kém
-example.en: A neap tide comes near half Moon.
-example.vi: Triều kém đến vào quanh ngày trăng bán nguyệt.
-image.brief: Dùng lại hình `read_think_smaller`.
-image.alt.en: A beach where the water rises and falls a little
-image.alt.vi: Bãi biển nước chỉ lên xuống một chút
 
 ### gravity
 id: 4f57209e-ab66-415d-a7af-b3e50145b8bc
@@ -668,7 +663,7 @@ image.alt.vi: Một con sóng dài cuộn ngược lên sông
 | `read_p2` | đoạn hai, thẻ `q1_bulge`, từ `bulge` | 3 |
 | `read_p5` | đoạn năm, hình câu q3 (ẩn) | 2 |
 | `read_think_bigger` | Dừng lại nghĩ, hình câu q5 (ẩn), từ `spring_tide` | 3 |
-| `read_think_smaller` | Dừng lại nghĩ, từ `neap_tide` | 2 |
+| `read_think_smaller` | Dừng lại nghĩ (SK-133: thẻ từ `neap_tide` đã gỡ) | 1 |
 | `q6` | hình câu q6 (hiện), hình câu q2 (ẩn), từ `gravity` | 3 |
 | còn lại | một chỗ | 1 |
 
@@ -677,10 +672,10 @@ image.alt.vi: Một con sóng dài cuộn ngược lên sông
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` ×2 (`recall_from.kind: lesson`, bài 4 và `dai-duong/song-va-thuy-trieu`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn ba, năm từ in đậm, trong đó `**spring tides**{spring_tide}`, `**neap tides**{neap_tide}`), `word_list` (`new_words`, bốn từ core). Chơi: `arrange_board` `stack` (bốn ô, không ô mốc, có `background_image`). Không thí nghiệm. Quiz: `fill_blank_bank`, `multi_choice` (năm lựa chọn, ba đúng), `single_choice` ×2, `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `tidal_bore`.
+- **Block và format:** Khởi động `true_false` ×2 (`recall_from.kind: lesson`, bài 4 và `dai-duong/song-va-thuy-trieu`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn ba, năm từ in đậm, trong đó `**spring tides**{spring_tide}`, `**neap tides**{neap_tide}`), `word_list` (`new_words`, ba từ core + `gravity` extra; SK-133 bỏ `neap_tide`). Chơi: `arrange_board` `stack` (bốn ô, không ô mốc, có `background_image`). Không thí nghiệm. Quiz: `fill_blank_bank`, `multi_choice` (năm lựa chọn, ba đúng), `single_choice` ×2, `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `tidal_bore`.
 - **Tham chiếu:** `misconception: sun_no_tides` (q5), `one_high_tide_a_day` (q6) → `_topic.md` (thêm 02/12, `id` trống; chạy `ids` cho `_topic.md` trước bài). `recall_from.lesson`: `he-mat-troi-va-trong-luc/vi-sao-co-mua`, `dai-duong/song-va-thuy-trieu` (cả hai đã có `id`). Ảnh mượn: bài 4 (`read_p2`, `q1_axis`), `dai-duong/song-va-thuy-trieu` (`q5_high`), `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (`tray_full_sea`).
-- **Từ vựng cụm hai từ:** key `spring_tide`, `neap_tide`, `term.en` có dấu cách. Nếu máy không nhận `{spring_tide}` cho cụm "spring tides" thì báo biên tập.
+- **Từ vựng cụm hai từ:** key `spring_tide`, `term.en` có dấu cách. Nếu máy không nhận `{spring_tide}` cho cụm "spring tides" thì báo biên tập.
 - **Màn Chơi, ví dụ để kiểm:** bản đặt sai cho lần kiểm tra một: đổi chỗ `arrange_high_full` và `arrange_high_half` (hai ô trên) → hai thẻ đó về kho, ô ba, bốn khoá; bé bấm loa ở `arrange_high_half` nghe "At half Moon, the pulls work in different directions." Lần hai đặt đúng → `messages.done`.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 43 · 47 · 44 · 47 · 46 = 227; câu Dừng lại nghĩ 15; lựa chọn tối đa 4 từ; `fact` hai câu, 10 và 12 từ; câu hỏi mở 11; câu mẫu 24; ý dài nhất 6. Câu EN dài nhất 15 từ (đoạn ba câu hai, `stop.question`). `alt.en` tối đa 10 từ.
-- **Giọng đọc:** VI không chữ số, không ký hiệu. Nghe thử VI "triều cường", "triều kém", "trăng bán nguyệt", "vịnh Mê-hi-cô", "mười hai tiếng rưỡi". EN nghe thử "neap", "bulge", "Gulf of Mexico".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** tide, bulge, gravity, spring tide, neap tide, ocean, orbit, axis, lined up, directions, heaped, upstream, tidal bore, Gulf of Mexico.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 41 · 38 · 48 · 49 · 50 = 226 (SK-133); câu Dừng lại nghĩ 15; lựa chọn tối đa 4 từ; `fact` hai câu, 10 và 12 từ; câu hỏi mở 11; câu mẫu 24; ý dài nhất 6. Câu trong đoạn đọc dài nhất 12 từ. `alt.en` tối đa 10 từ.
+- **Giọng đọc:** VI không chữ số, không ký hiệu. Nghe thử VI "triều cường", "trăng bán nguyệt", "vịnh Mê-hi-cô", "quả bóng nước". EN nghe thử "bulge", "Gulf of Mexico".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** tide, bulge, gravity, spring tide, ocean, orbit, axis, lined up, directions, heaped, upstream, tidal bore, Gulf of Mexico.

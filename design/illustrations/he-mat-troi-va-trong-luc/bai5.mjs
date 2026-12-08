@@ -271,7 +271,8 @@ function q5LineUp() {
   const { W, H } = P45;
   return doc(W, H, starField({ W, H, stars: ST45 }) + sunArc({ cx: -330, cy: 512, r: 430, fromDeg: -42, toDeg: 42, rays: 8 }) + earth({ cx: 440, cy: 512, R: 105, sunDeg: 180 }) + moon({ cx: 710, cy: 512, r: 32, sunDeg: 180 }), { seed: 4 });
 }
-const q5OnlyMoon = () => doc(P45.W, P45.H, starField({ W: P45.W, H: P45.H, stars: ST45 }) + earth({ cx: 360, cy: 512, R: 135, night: false }) + fullMoon(545, 512, 40), { seed: 4 });
+// Vòng 2 (08/12): Trái Đất và Mặt Trăng ở hai bên khung, cách nhau vừa phải, không Mặt Trời.
+const q5OnlyMoon = () => doc(P45.W, P45.H, starField({ W: P45.W, H: P45.H, stars: ST45 }) + earth({ cx: 235, cy: 512, R: 135, night: false }) + fullMoon(655, 512, 38), { seed: 4 });
 const q5Bright = () => doc(P45.W, P45.H, starField({ W: P45.W, H: P45.H, stars: ST45 }) + fullMoon(410, 512, 220, { halo: true, haloOpacity: 0.32 }), { seed: 4 });
 function q5MoreWater() {
   const { W, H } = P45;

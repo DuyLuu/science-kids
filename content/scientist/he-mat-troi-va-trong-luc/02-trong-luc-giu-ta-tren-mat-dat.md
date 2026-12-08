@@ -24,14 +24,17 @@ vi: Em giải thích được trọng lực kéo các vật thế nào.
 > Ý giữ lại từ chủ đề lực đã bỏ (bản rà 18/11 mục 3.1). Không dạy: công thức, đơn vị Niu-tơn, ma sát, gia tốc bằng số, quỹ đạo (bài 3), thuỷ triều (bài 5).
 
 ## Ý chính
-1.en: Gravity is a force that pulls things towards the centre of Earth.
-1.vi: Trọng lực là một lực kéo mọi vật về phía tâm Trái Đất.
-2.en: Things with more mass pull harder, so Earth pulls harder than the Moon.
-2.vi: Vật càng nhiều khối lượng thì kéo càng mạnh, nên Trái Đất kéo mạnh hơn Mặt Trăng.
-3.en: Without air in the way, heavy and light things fall at the same speed.
-3.vi: Khi không có không khí cản, vật nặng và vật nhẹ rơi nhanh như nhau.
-> Từ cụ thể tới trừu tượng: hướng rơi (nhìn được) → vì sao lực mạnh yếu (khối lượng) → luật chung khi rơi (nặng nhẹ như nhau). Mỗi câu EN tối đa mười bốn từ.
-> Ghép ý chính với đoạn đọc (tính tay, chờ `validate --key-points`): ý một ↔ đoạn một (gravity, force, pull, centre, earth, thing); ý hai ↔ đoạn hai (mass, pull, harder/stronger, earth, moon); ý ba ↔ đoạn bốn (heavy, light, fall, thing, air, same). Đoạn ba (trọng lượng) và năm (trong vũ trụ) không ghép ý chính; đoạn năm là chỗ bác ý sai `no_gravity_in_space` (câu q6).
+1.en: Everything falls towards the centre of Earth, pulled by gravity.
+1.vi: Mọi vật rơi về phía tâm Trái Đất, do trọng lực kéo.
+2.en: More stuff means more pull, so Earth pulls harder than the Moon.
+2.vi: Càng nhiều chất thì càng kéo mạnh, nên Trái Đất kéo mạnh hơn Mặt Trăng.
+3.en: Without air, heavy and light things fall at the same speed.
+3.vi: Khi không có không khí, vật nặng và vật nhẹ rơi nhanh như nhau.
+> Từ cụ thể tới trừu tượng: hướng rơi (nhìn được) → vì sao lực mạnh yếu (nhiều chất thì kéo mạnh) → luật chung khi rơi (nặng nhẹ như nhau). Câu EN mười · mười hai · mười một từ (K9 ≤ 12).
+> K1–K16 (SK-133, 08/12): bậc viết lại chữ; trước trượt khoảng 6/16 (K1 câu đầu đoạn có in đậm, K8 ý một dạng "X là Y", K9, K14, thiếu câu hỏi trục, thiếu dòng K10; tự chấm, chưa có bản rà riêng) → sau 0/16 (tự chấm, chờ tester); K14 = 4 (gravity, force, mass, weight). Bỏ khỏi bài: `astronaut` (không in đậm, không thẻ từ) và thẻ Chơi "Pebble" (đổi thành "Apple": máy đếm nhãn thẻ ≤ 2 từ không có trong danh sách từ thường). Đếm tay: `air`, `feather`, `hammer`, `tug-of-war`, `space station`, `pebble` (chỉ còn là lựa chọn nhiễu ở q4) là từ thường, không tính. Trước sửa: máy HEAD 5 (gravity, force, mass, weight, pebble); đếm tay 6 nếu tính `astronaut`.
+> Soát K8: ý một có "gravity" đứng sau phần tả ("pulled by"); ý hai và ba không có thuật ngữ ("stuff" thay "mass": che "mass" thì ý vẫn nguyên); không ý nào dạng "X is a Y". Soát K4: so sánh mới ở đoạn hai (đội kéo co đông người kéo mạnh hơn đội ít người) và đoạn ba (cặp sách đầy nặng tay hơn cặp rỗng); ý "mọi vật rơi về tâm Trái Đất" tả bằng quả bóng thả tay.
+> Ghép ý chính với câu đầu đoạn (đếm tay theo luật 6.2, máy kiểm bằng `validate --key-points`): ý một ↔ đoạn một "Let go of a ball, and it falls to Earth's centre." (fall, centre, earth); ý hai ↔ đoạn hai "A big tug-of-war team pulls harder than a small one." (pull, harder; vòng 2 đổi từ câu "Everything pulls on everything else…" sang ví dụ kéo co quen thuộc, K1); ý ba ↔ đoạn bốn "Do heavy things fall faster?" (heavy, thing, fall; vòng 2 đổi thành câu hỏi dẫn, K5).
+> Vòng 2 (08/12, theo tester chấm lại): K5 thêm câu hỏi dẫn ở đoạn bốn; K4 đoạn năm thêm so sánh quả bóng ném thật nhanh; K1 đoạn hai mở bằng ví dụ kéo co; K12 hint q2, K13 giải thích q6 viết lại; `age_words_en` rút câu EN > 15 từ; dòng ghi chú K8, K16 đổi chữ để không thành lệnh miễn. Tự chấm sau vòng 2: 0/16 (chờ tester). Đoạn ba (trọng lượng) và năm (trong vũ trụ) không ghép ý chính; đoạn năm là chỗ bác ý sai `no_gravity_in_space` (câu q6).
 
 ## Khởi động
 
@@ -47,17 +50,18 @@ recall_from.lesson: he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron
 prompt.en: A ship sailing far away disappears from the bottom up.
 prompt.vi: Con tàu chạy thật xa khuất dần từ dưới lên.
 image.brief: Dùng lại hình `arrange_low` ở bài `he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron`.
-image.alt.en: A ship with its hull hidden below the horizon
-image.alt.vi: Con tàu đã khuất phần thân dưới đường chân trời
+image.alt.en: A ship with its bottom hidden behind the sea line
+image.alt.vi: Con tàu đã khuất phần dưới sau đường biển
 answer: true
-hint.en: Remember the ship sailing past the horizon.
-hint.vi: Em nhớ lại con tàu khuất sau đường chân trời nhé.
-explanation_correct.en: Yes. The curve of Earth hides the bottom of the ship first.
-explanation_correct.vi: Đúng rồi. Mặt cong của Trái Đất che phần dưới con tàu trước.
-explanation_wrong.en: It is true. The ship's bottom goes behind the curve first.
-explanation_wrong.vi: Câu này đúng. Phần dưới con tàu khuất sau mặt cong trước.
-feedback_false.en: A far ship does not just shrink. Its bottom hides first.
-feedback_false.vi: Tàu ở xa không chỉ nhỏ đi. Phần dưới của nó khuất trước.
+hint.en: Picture a friend walking over a round hill.
+hint.vi: Em hình dung một bạn đang đi qua ngọn đồi tròn.
+explanation_correct.en: Yes. The sea curves like a hill, so the bottom of the ship hides first.
+explanation_correct.vi: Đúng rồi. Mặt biển cong như ngọn đồi, nên phần dưới con tàu khuất trước.
+explanation_wrong.en: It is true. The sea curves, so a far ship's bottom goes out of sight first.
+explanation_wrong.vi: Câu này đúng. Mặt biển cong, nên phần dưới con tàu ở xa khuất trước.
+feedback_false.en: A far ship does not just shrink. The curved sea hides its bottom first.
+feedback_false.vi: Tàu ở xa không chỉ nhỏ đi. Mặt biển cong che phần dưới của nó trước.
+> K10: dựa trên bài 1, đoạn hai (tàu khuất từ dưới lên, ví dụ ngọn đồi). Gợi ý nhắc ví dụ ngọn đồi, không nói đáp án.
 
 ### w2
 id: 3a856e53-6345-4755-a474-7b885d8d4582
@@ -74,20 +78,25 @@ image.alt.vi: Trăng tròn trên bầu trời tối
 answer: false
 hint.en: Think about the shape of the thing that makes the shadow.
 hint.vi: Em nghĩ xem vật tạo ra cái bóng có hình gì.
-explanation_correct.en: Earth's shadow on the Moon always has a curved edge.
-explanation_correct.vi: Bóng Trái Đất trên Mặt Trăng luôn có mép cong.
+explanation_correct.en: Earth is round, so its shadow on the Moon always has a curved edge.
+explanation_correct.vi: Trái Đất tròn, nên bóng của nó trên Mặt Trăng luôn có mép cong.
 explanation_wrong.en: It is false. The edge is always curved, because Earth is round.
 explanation_wrong.vi: Câu này sai. Mép bóng luôn cong, vì Trái Đất tròn.
 feedback_true.en: A straight edge would mean a flat Earth. The edge is always curved.
 feedback_true.vi: Mép thẳng thì Trái Đất phải dẹt. Mép bóng luôn cong.
-> Hình câu hỏi là trăng tròn (vật được hỏi), không phải ảnh nguyệt thực (ảnh đó là đáp án). `explanation_correct` đứng một mình được.
+> K10: dựa trên bài 1, đoạn ba (bóng Trái Đất trên Mặt Trăng có mép cong). Hình câu hỏi là trăng tròn (vật được hỏi), không phải ảnh nguyệt thực (ảnh đó là đáp án). `explanation_correct` đứng một mình được.
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười bảy từ EN (đếm tay 02/12: bốn mươi tư, bốn mươi mốt, bốn mươi, năm mươi, bốn mươi hai), mỗi câu tối đa mười lăm từ. Số ký tự mỗi đoạn (bỏ dấu in đậm và `{key}`, đếm tay): EN khoảng 232 · 219 · 213 · 256 · 244, dài nhất đoạn bốn khoảng hai trăm năm mươi sáu; VI khoảng 248 · 249 · 242 · 254 · 232, dài nhất đoạn bốn khoảng hai trăm năm mươi tư. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: "xuống" là về tâm Trái Đất → mọi vật có khối lượng đều kéo, nhiều khối lượng kéo mạnh → trọng lượng đổi, khối lượng không đổi (Mặt Trăng) → nặng nhẹ rơi như nhau, không khí làm khác → trọng lực vẫn có trong vũ trụ.
+> Câu hỏi trục: Why does everything fall down? · Vì sao mọi vật đều rơi xuống?
+
+> Năm đoạn, khoảng hai trăm linh hai từ EN (đếm tay 08/12: ba mươi chín, bốn mươi mốt, bốn mươi mốt, bốn mươi ba, ba mươi tám), mỗi câu tối đa mười hai từ. Số ký tự mỗi đoạn (bỏ dấu in đậm và `{key}`, đếm tay, làm tròn): EN khoảng 200 · 230 · 210 · 220 · 190, dài nhất khoảng 230 (đoạn hai); VI khoảng 215 · 235 · 205 · 225 · 215, dài nhất khoảng 235. Dưới mức 260; máy đếm lại.
+> Mạch (K15: mỗi đoạn tối đa ba câu ý mới, có câu bổ trợ): thả bóng rơi về tâm Trái Đất → nhiều chất thì kéo mạnh (đội kéo co) → trọng lượng (cặp sách), Mặt Trăng kéo yếu → nặng nhẹ rơi như nhau, không khí làm khác → trọng lực còn ở xa trong vũ trụ, là lý do mọi vật rơi (trả lời câu hỏi trục).
 > Dừng lại nghĩ sau đoạn ba: bé đoán bóng nặng hay bóng nhẹ chạm đất trước; đoạn bốn trả lời. Không chấm (D6). Thí nghiệm đi tiếp ý này với tờ giấy (vì sao có vật rơi chậm).
-> Từ in đậm: gravity, force (đoạn một), mass (đoạn hai), weight (đoạn ba), astronaut (đoạn năm, từ thêm).
+> Từ in đậm: force, gravity (đoạn một), mass (đoạn hai), weight (đoạn ba). Từ `astronaut` không còn in đậm (SK-133).
+> Soát K16: đoạn ba có một số ("một phần sáu") kèm mốc "so với Trái Đất"; các đoạn khác không có số.
+> [CẦN KIỂM] hai so sánh mới: đội kéo co đông người kéo mạnh hơn đội ít người (đoạn hai); cặp sách đầy nặng tay hơn cặp sách rỗng (đoạn ba). Cả hai chỉ là ví dụ gần đúng, chưa nói lực kéo giữa hai vật.
+> Câu đầu mỗi đoạn không có in đậm, không có dạng định nghĩa; chỉ câu đầu đoạn năm có "gravity" (đã học ở đoạn một, có dòng miễn `> K1:` trong khối đoạn năm).
 > Hình: ba sơ đồ giấy cắt (đoạn một, hai, bốn) và hai ảnh thật NASA (đoạn ba: vết giày trên Mặt Trăng; đoạn năm: trạm vũ trụ).
 
 ### read
@@ -99,8 +108,8 @@ stop.question.en: A heavy ball and a light ball drop together. Which lands first
 stop.question.vi: Một quả bóng nặng và một quả bóng nhẹ cùng rơi. Quả nào chạm đất trước?
 
 #### paragraph read_p1
-text.en: Let go of a ball, and it falls. But which way is down? In Canada, Vietnam and Australia, down always points to the centre of Earth. A pull called **gravity** drags everything that way. Any push or pull is a **force**, so gravity is a force.
-text.vi: Thả tay ra, quả bóng rơi xuống. Nhưng phía dưới là hướng nào? Ở Ca-na-đa, Việt Nam hay nước Úc, hướng xuống luôn chỉ về tâm Trái Đất. Một lực kéo gọi là trọng lực kéo mọi vật về hướng đó. Mỗi cái đẩy hay cái kéo là một lực, nên trọng lực là một lực.
+text.en: Let go of a ball, and it falls to Earth's centre. In Canada, Vietnam and Australia, down always means that way. A pull called **gravity** does this. Any push or pull is a **force**, so gravity is a force.
+text.vi: Thả tay ra, quả bóng rơi về tâm Trái Đất. Ở Ca-na-đa, Việt Nam hay nước Úc, hướng xuống cũng luôn là hướng ấy. Một lực kéo gọi là trọng lực làm điều này. Mỗi cái đẩy hay cái kéo là một lực, nên trọng lực là một lực.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), sơ đồ không đúng tỉ lệ trên nền vũ trụ chàm sẫm: Trái Đất (bộ mảnh chung của Discoverer #7) ở giữa khung. Ở bốn phía (trên, dưới, trái, phải) Trái Đất, mỗi phía có một quả bóng nhỏ màu đỏ son đang rơi về phía mặt đất, thể hiện bằng ba bản bóng nối nhau, bản xa Trái Đất mờ nhất, bản gần đậm nhất. Không mũi tên, không người, không chữ, không số, không bản đồ.
 image.alt.en: Balls falling towards Earth from four sides
 image.alt.vi: Những quả bóng rơi về phía Trái Đất từ bốn phía
@@ -108,16 +117,16 @@ image.alt.vi: Những quả bóng rơi về phía Trái Đất từ bốn phía
 > G5: ba nơi ở ba châu lục, Việt Nam đứng giữa.
 
 #### paragraph read_p2
-text.en: Everything with **mass** pulls on everything else. Mass is the amount of stuff in an object. More mass means a stronger pull. Earth's mass is huge, so its pull holds us down. The Moon has less mass, so it pulls more weakly.
-text.vi: Mọi vật có khối lượng đều kéo các vật khác. Khối lượng là lượng chất tạo nên một vật. Khối lượng càng lớn thì lực kéo càng mạnh. Trái Đất có khối lượng rất lớn, nên lực kéo của nó giữ ta trên mặt đất. Mặt Trăng có khối lượng nhỏ hơn, nên kéo yếu hơn.
+text.en: A big tug-of-war team pulls harder than a small one. Everything pulls on everything else, and more stuff pulls harder. The amount of stuff in an object is its **mass**. Earth has more mass than the Moon, so it pulls harder.
+text.vi: Một đội kéo co đông người kéo mạnh hơn một đội ít người. Mọi vật đều kéo mọi vật khác, và càng nhiều chất thì kéo càng mạnh. Lượng chất trong một vật là khối lượng của nó. Trái Đất có khối lượng lớn hơn Mặt Trăng, nên kéo mạnh hơn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nền vũ trụ chàm sẫm, không đúng tỉ lệ khoảng cách: Trái Đất (bộ mảnh chung) to bên trái, Mặt Trăng xám nhỏ bên phải, cỡ Mặt Trăng khoảng một phần tư bề ngang Trái Đất (gần đúng tỉ lệ cỡ). Không mũi tên, không chữ, không số, không dải quỹ đạo.
 image.alt.en: A big Earth next to a much smaller Moon
 image.alt.vi: Trái Đất to bên cạnh Mặt Trăng nhỏ hơn nhiều
 > [CẦN KIỂM] (1) Mọi vật có khối lượng hút nhau; lực lớn hơn khi khối lượng lớn hơn (ở cùng khoảng cách). (2) Đường kính Mặt Trăng khoảng hai mươi bảy phần trăm đường kính Trái Đất; khối lượng khoảng một phần tám mươi mốt. Nguồn (chưa mở): NASA Space Place, như trên; NASA, "Moon Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html . Chữ cho trẻ không nói số. "More mass means a stronger pull" là ở cùng khoảng cách; Chơi so các vật theo cùng cách hiểu này (xem Chơi).
 
 #### paragraph read_p3
-text.en: Your **weight** is how hard gravity pulls you down. On the Moon, your weight would be only about one sixth. You could jump about six times higher! Your mass would not change. You would still be made of the same stuff.
-text.vi: Trọng lượng của em cho biết trọng lực kéo em xuống mạnh cỡ nào. Trên Mặt Trăng, trọng lượng của em chỉ còn khoảng một phần sáu. Em có thể nhảy cao gấp khoảng sáu lần! Khối lượng của em thì không đổi. Em vẫn được tạo nên từ đúng chừng ấy chất.
+text.en: A full school bag feels heavier than an empty one. Its **weight** is how hard gravity pulls it down. The Moon pulls about one sixth as hard as Earth. So on the Moon, you weigh less, and a jump goes higher.
+text.vi: Cặp sách đầy thì nặng tay hơn cặp sách rỗng. Trọng lượng của nó cho biết trọng lực kéo nó xuống mạnh cỡ nào. Mặt Trăng kéo chỉ bằng khoảng một phần sáu Trái Đất. Vì vậy trên Mặt Trăng, em nhẹ hơn và nhảy cao hơn.
 image.brief: [ảnh] Vết giày phi hành gia in rõ trên lớp bụi xám mịn của Mặt Trăng, chụp cận từ trên xuống chéo (ảnh Apollo của NASA, phạm vi công cộng); không người, không chân, không thiết bị, không chữ. Từ khoá tìm ảnh (EN): Apollo bootprint lunar soil
 image.alt.en: A boot print in grey Moon dust
 image.alt.vi: Vết giày in trên lớp bụi xám của Mặt Trăng
@@ -146,22 +155,24 @@ image.alt.vi: Bóng nhẹ đã chạm sàn, bóng nặng còn đang rơi
 > Ba hình là kết quả, không chấm; đoạn bốn cho câu trả lời.
 
 #### paragraph read_p4
-text.en: Many people think heavy things fall faster. Try dropping a heavy ball and a light ball together. They land at almost the same time! Gravity speeds up all falling things in the same way. Air slows light, flat things most, like a feather or a sheet of paper.
-text.vi: Nhiều người nghĩ vật nặng rơi nhanh hơn. Em thử thả cùng lúc một bóng nặng và một bóng nhẹ. Hai quả chạm đất gần như cùng lúc! Trọng lực làm mọi vật rơi nhanh dần lên theo cùng một cách. Không khí cản vật nhẹ và dẹt nhiều nhất, như lông chim hay tờ giấy.
+text.en: Do heavy things fall faster? Many people think so. Drop a heavy ball and a light ball together. They land at almost the same time! Air slows flat things like paper or a feather. With no air, all things fall at the same speed.
+text.vi: Vật nặng có rơi nhanh hơn không? Nhiều người nghĩ vậy. Em thả cùng lúc một bóng nặng và một bóng nhẹ. Hai quả chạm đất gần như cùng lúc! Không khí cản những vật dẹt, như tờ giấy hay lông chim. Khi không có không khí, mọi vật rơi nhanh như nhau.
 image.brief: [hình vẽ] Giấy cắt style E (SK-102), nhìn ngang trên nền tường kem: bên trái một quả bóng to chàm sẫm và một quả bóng nhỏ vàng nhạt rơi song song, mỗi quả có bốn bản nối nhau từ trên xuống (bản trên mờ nhất), các bản cách đều như nhau giữa hai quả (cùng tốc độ); bên phải một chiếc lông chim trắng có bốn bản nối nhau sát nhau hơn, lượn nhẹ (rơi chậm). Không mũi tên, không tay, không chữ, không số.
 image.alt.en: Two balls falling side by side, a feather drifting slowly
 image.alt.vi: Hai quả bóng rơi song song, chiếc lông chim lượn chậm
 > [CẦN KIỂM] Bỏ qua sức cản không khí, mọi vật gần mặt đất rơi với cùng gia tốc (khoảng chín phẩy tám mét trên giây bình phương); hai quả bóng đặc cỡ vừa thả từ tầm cao một người chạm đất gần như cùng lúc. Nguồn (chưa mở): NASA Glenn Research Center, "Free Falling Object", https://www.grc.nasa.gov/www/k-12/airplane/ffall.html ; NASA Space Place, như trên. Ý sai `heavy_falls_faster` được nêu ở câu một và bác ở câu hai tới bốn; câu q5 bác lại trong tình huống mới.
 
 #### paragraph read_p5
-text.en: Gravity does not stop where the sky ends. It reaches far into space. It holds the Moon near Earth. **Astronauts**{astronaut} in a space station float, but gravity still pulls them. They float because they are falling around Earth, together with their station.
-text.vi: Trọng lực không dừng lại ở nơi bầu trời kết thúc. Nó vươn rất xa vào vũ trụ. Nó giữ Mặt Trăng ở gần Trái Đất. Phi hành gia trên trạm vũ trụ lơ lửng, nhưng trọng lực vẫn kéo họ. Họ lơ lửng vì họ cùng trạm đang rơi vòng quanh Trái Đất.
+text.en: Gravity does not stop where the sky ends. It holds the Moon near Earth. Astronauts float because they fall around Earth with their station. Like a ball thrown very fast, the station keeps missing the ground. So gravity is why everything falls, near or far.
+text.vi: Trọng lực không dừng lại ở nơi bầu trời kết thúc. Nó giữ Mặt Trăng ở gần Trái Đất. Phi hành gia lơ lửng vì họ cùng trạm rơi vòng quanh Trái Đất. Như quả bóng ném thật nhanh, trạm cứ rơi hụt mặt đất. Vì vậy trọng lực là lý do mọi vật rơi, dù gần hay xa.
 image.brief: [ảnh] Trạm vũ trụ quốc tế chụp từ một tàu vũ trụ đang rời đi (NASA, phạm vi công cộng): trạm thấy trọn với các tấm pin mặt trời, phía dưới là mây và biển của Trái Đất. **Không thấy vùng Đông Nam Á, không thấy bờ biển có thể nhận ra**; không phi hành gia, không chữ đọc được (cờ, chữ trên thân trạm nhỏ đến mức không đọc được, hay chọn ảnh không thấy). Từ khoá tìm ảnh (EN): International Space Station above Earth NASA
 image.alt.en: A space station high above Earth's clouds
 image.alt.vi: Trạm vũ trụ bay cao trên mây của Trái Đất
 fact.en: The space station falls all the way around Earth in about ninety minutes!
 fact.vi: Trạm vũ trụ rơi vòng quanh hết Trái Đất trong khoảng chín mươi phút!
 > [CẦN KIỂM] (1) Trạm vũ trụ quốc tế bay ở độ cao khoảng bốn trăm ki-lô-mét; trọng lực ở đó khoảng chín mươi phần trăm trên mặt đất. (2) Phi hành gia "không trọng lượng" vì cùng trạm rơi tự do quanh Trái Đất. (3) Một vòng quanh Trái Đất mất khoảng chín mươi hai phút. Nguồn (chưa mở): NASA, "What Is Microgravity?" (NASA Knows!), https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/ ; NASA, "International Space Station Facts and Figures". `fact` không trùng `fact` thẻ thưởng.
+> K1: "gravity" ở câu đầu đã học ở đoạn một; câu đầu là điều bé đã biết (trọng lực ở xa bầu trời), không phải định nghĩa.
+> [CẦN KIỂM] So sánh mới (vòng 2, K4): trạm vũ trụ như quả bóng ném ngang thật nhanh, cứ rơi hụt mặt đất vì Trái Đất cong (đại bác của Niu-tơn). Chữ cho trẻ chỉ nói "rơi hụt", chưa nói quỹ đạo; bài 3 giải.
 > "It holds the Moon near Earth" chỉ nhắc ngắn; bài 3 dạy vì sao (quỹ đạo).
 
 ### new_words
@@ -174,15 +185,16 @@ term_keys: gravity, force, mass, weight
 
 ## Chơi
 
-> Xếp trên trục `arrange_board` / `axis` (khớp `thinking_tool: spectrum`): sáu vật từ ít tới nhiều khối lượng, tức từ lực kéo yếu tới mạnh (ý chính hai). Ô một đặt sẵn (hòn sỏi), bé đặt năm thẻ (trong bốn tới sáu). Chế độ `check_all`.
-> Sáu thẻ là ảnh chụp thật (một kiểu hình, crop vuông một trên một): hòn sỏi, con voi, ngọn núi, Mặt Trăng, Trái Đất, Mặt Trời. Thứ tự đúng theo khối lượng: sỏi < voi < núi < Mặt Trăng < Trái Đất < Mặt Trời.
+> Xếp trên trục `arrange_board` / `axis` (khớp `thinking_tool: spectrum`): sáu vật từ ít tới nhiều khối lượng, tức từ lực kéo yếu tới mạnh (ý chính hai). Ô một đặt sẵn (quả táo), bé đặt năm thẻ (trong bốn tới sáu). Chế độ `check_all`.
+> Sáu thẻ là ảnh chụp thật (một kiểu hình, crop vuông một trên một): quả táo, con voi, ngọn núi, Mặt Trăng, Trái Đất, Mặt Trời. Thứ tự đúng theo khối lượng: táo < voi < núi < Mặt Trăng < Trái Đất < Mặt Trời.
+> SK-133 (08/12): thẻ "hòn sỏi" đổi thành "quả táo" (key `arrange_pebble` → `arrange_apple`, slot `arrange_s1`), nên `version` 1 → 2. Lý do: nhãn "Pebble" bị máy đếm là từ khoá mới thứ năm (K14). Ảnh táo mới → designer.
 > Trục so "lực kéo của chính vật đó" ở cùng một khoảng cách (cách hiểu của đoạn hai); không so lực bé cảm thấy (bé cảm thấy Trái Đất kéo mạnh nhất vì ở gần). `messages.start` và `feedback` nói "mass" để bé so bằng khối lượng.
 > Bậc 1 theo lộ trình: một trục có hai nhãn đầu, có ô mốc, không số đo, sáu vật khác nhau rõ.
 
 ### arrange
 id: 2216f912-383d-4f56-94d0-035220a7f5ce
 type: arrange_board
-version: 1
+version: 2
 layout: axis
 prompt.en: Which pulls harder? Order them from weakest to strongest pull.
 prompt.vi: Vật nào kéo mạnh hơn? Em xếp từ lực kéo yếu nhất tới mạnh nhất nhé.
@@ -191,13 +203,13 @@ axis.low.en: Weaker pull
 axis.low.vi: Kéo yếu hơn
 axis.high.en: Stronger pull
 axis.high.vi: Kéo mạnh hơn
-messages.start.en: The pebble has the least mass. What comes next?
-messages.start.vi: Hòn sỏi có ít khối lượng nhất. Tiếp theo là gì?
+messages.start.en: The apple has the least mass. What comes next?
+messages.start.vi: Quả táo có ít khối lượng nhất. Tiếp theo là gì?
 messages.done.en: Yes! More mass means a stronger pull of gravity.
 messages.done.vi: Đúng rồi! Khối lượng càng lớn, lực hút càng mạnh.
 
 #### slot arrange_s1
-answer: arrange_pebble
+answer: arrange_apple
 
 #### slot arrange_s2
 answer: arrange_elephant
@@ -214,12 +226,12 @@ answer: arrange_earth
 #### slot arrange_s6
 answer: arrange_sun
 
-#### card arrange_pebble
-label.en: Pebble
-label.vi: Hòn sỏi
-image.brief: [ảnh] Một hòn sỏi tròn nhẵn màu vàng nhạt nằm trên nền cát hay sỏi nhỏ, chụp cận; không tay, không chữ. Thẻ vuông. Từ khoá tìm ảnh (EN): smooth pebble close up
-image.alt.en: A smooth pale yellow pebble
-image.alt.vi: Một hòn sỏi vàng nhạt nhẵn
+#### card arrange_apple
+label.en: Apple
+label.vi: Quả táo
+image.brief: [ảnh] Một quả táo đỏ nguyên quả, còn cuống, đặt trên nền trắng trơn, chụp cận, không nhãn dán; không tay, không chữ. Thẻ vuông. Từ khoá tìm ảnh (EN): red apple white background. Ảnh đã chọn: Wikimedia Commons "Apple (1).jpg", Renee Comet (Viện Ung thư Quốc gia Mỹ), phạm vi công cộng. Thay ảnh hòn sỏi cũ (SK-133, để bỏ từ `pebble` khỏi nhãn thẻ).
+image.alt.en: A single red apple
+image.alt.vi: Một quả táo đỏ nguyên quả
 
 #### card arrange_elephant
 label.en: Elephant
@@ -227,8 +239,8 @@ label.vi: Con voi
 image.brief: [ảnh] Một con voi trưởng thành đứng trên đồng cỏ khô, thấy trọn thân, chụp ngang; không người, không xe, không xích, không chữ. Thẻ vuông. Từ khoá tìm ảnh (EN): adult elephant standing savanna
 image.alt.en: An elephant standing on dry grass
 image.alt.vi: Con voi đứng trên đồng cỏ khô
-feedback.en: An elephant has more mass than a pebble, but far less than a mountain.
-feedback.vi: Con voi có khối lượng lớn hơn hòn sỏi, nhưng nhỏ hơn rất nhiều so với ngọn núi.
+feedback.en: An elephant has more mass than an apple, but far less than a mountain.
+feedback.vi: Con voi có khối lượng lớn hơn quả táo, nhưng nhỏ hơn rất nhiều so với ngọn núi.
 
 #### card arrange_mountain
 label.en: Mountain
@@ -399,12 +411,13 @@ image.alt.vi: Những quả bóng rơi về phía Trái Đất từ bốn phía
 sentence.en: Any push or any pull is called a {1}.
 sentence.vi: Mỗi cái đẩy hay cái kéo được gọi là một {1}.
 answers: q1_force
-hint.en: Think back to the last sentence of the first paragraph.
-hint.vi: Em nhớ lại câu cuối của đoạn đọc đầu tiên nhé.
-explanation_correct.en: Yes. Gravity is a force, because it pulls.
-explanation_correct.vi: Đúng rồi. Trọng lực là một lực, vì nó kéo.
-explanation_wrong.en: The word is force. Every push and every pull is a force.
-explanation_wrong.vi: Từ cần điền là lực. Mọi cái đẩy và cái kéo đều là lực.
+hint.en: Think of a kite pulling on its string.
+hint.vi: Em nghĩ tới con diều đang kéo sợi dây.
+explanation_correct.en: Yes. Gravity pulls things down, so gravity is a force.
+explanation_correct.vi: Đúng rồi. Trọng lực kéo mọi vật xuống, nên trọng lực là một lực.
+explanation_wrong.en: The word is force. A kite pulls its string, and any pull is a force.
+explanation_wrong.vi: Từ cần điền là lực. Con diều kéo dây, và mọi cái kéo đều là lực.
+> K10: dựa trên đoạn một (cái đẩy hay cái kéo là một lực). Đây là câu "định nghĩa → tên" thứ nhất (tối đa hai, K11); q2 tới q6 không có câu nào cùng dạng.
 > Câu Từ mới (SK-047): ô trống là từ core `force`; câu không chứa gốc từ. Bốn thẻ là danh từ, cùng là ảnh ngoài trời; `q1_horizon`, `q1_shadow` mượn ảnh bài 1 (khác bài, khác lượt). Hình câu hỏi app ẩn.
 
 #### bank q1_force
@@ -417,8 +430,8 @@ image.alt.vi: Chuỗi diều kéo căng sợi dây
 #### bank q1_mass
 label.en: mass
 label.vi: khối lượng
-feedback.en: Mass is the amount of stuff in an object, not a push or pull.
-feedback.vi: Khối lượng là lượng chất trong một vật, không phải cái đẩy hay cái kéo.
+feedback.en: Mass is the amount of stuff, so it is not a push or pull.
+feedback.vi: Khối lượng là một vật có nhiều hay ít chất, nên nó không phải cái đẩy hay cái kéo.
 image.brief: [ảnh] Một tảng đá rất lớn nằm riêng trên đồng cỏ, thấy trọn; không người, không chữ, không vật nhân tạo. Từ `mass` dùng lại. Từ khoá tìm ảnh (EN): huge boulder alone in meadow
 image.alt.en: A huge boulder sitting in a meadow
 image.alt.vi: Tảng đá khổng lồ nằm giữa đồng cỏ
@@ -426,8 +439,8 @@ image.alt.vi: Tảng đá khổng lồ nằm giữa đồng cỏ
 #### bank q1_horizon
 label.en: horizon
 label.vi: đường chân trời
-feedback.en: The horizon is where the sky seems to meet the land or sea.
-feedback.vi: Đường chân trời là chỗ bầu trời như chạm vào đất hay biển.
+feedback.en: The horizon is where sea and sky seem to meet. It is not a pull.
+feedback.vi: Đường chân trời là nơi trời và biển như chạm nhau, nên nó không phải cái kéo.
 image.brief: Dùng lại hình `q1_horizon` ở bài `he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron`. Từ khoá tìm ảnh (EN): calm sea horizon line
 image.alt.en: A calm sea meeting the sky
 image.alt.vi: Biển lặng giao với bầu trời
@@ -435,8 +448,8 @@ image.alt.vi: Biển lặng giao với bầu trời
 #### bank q1_shadow
 label.en: shadow
 label.vi: cái bóng
-feedback.en: A shadow is a dark shape where light is blocked.
-feedback.vi: Cái bóng là một hình tối ở chỗ ánh sáng bị chắn.
+feedback.en: A shadow is dark where light is blocked, so it does not push or pull.
+feedback.vi: Cái bóng tối ở chỗ ánh sáng bị chắn, nên nó không đẩy hay kéo.
 image.brief: Dùng lại hình `q1_shadow` ở bài `he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron`. Từ khoá tìm ảnh (EN): tree shadow on grass sunny
 image.alt.en: A tree's long shadow on the grass
 image.alt.vi: Bóng cây đổ dài trên bãi cỏ
@@ -452,15 +465,15 @@ image.brief: Dùng lại hình `read_p3`. Từ khoá tìm ảnh (EN): Apollo boo
 image.alt.en: A boot print in grey Moon dust
 image.alt.vi: Vết giày in trên lớp bụi xám của Mặt Trăng
 answer: true
-hint.en: Compare how much mass the Moon and Earth have.
-hint.vi: Em so xem Mặt Trăng và Trái Đất, bên nào có nhiều khối lượng hơn.
-explanation_correct.en: Yes. The Moon pulls about one sixth as hard, so you weigh less.
-explanation_correct.vi: Đúng rồi. Mặt Trăng kéo chỉ khoảng một phần sáu, nên em nhẹ hơn.
-explanation_wrong.en: It is true. The Moon's weaker pull would make your weight smaller.
-explanation_wrong.vi: Câu này đúng. Lực kéo yếu hơn của Mặt Trăng làm trọng lượng của em nhỏ đi.
+hint.en: Which has more stuff in it, Earth or the Moon?
+hint.vi: Em nghĩ xem Trái Đất hay Mặt Trăng có nhiều chất hơn.
+explanation_correct.en: Yes. The Moon has less mass, so it pulls less and you weigh less.
+explanation_correct.vi: Đúng rồi. Mặt Trăng có ít khối lượng hơn Trái Đất, nên kéo em yếu hơn và em nhẹ hơn.
+explanation_wrong.en: It is true. The Moon pulls you less than Earth does, so your weight is smaller.
+explanation_wrong.vi: Câu này đúng. Mặt Trăng kéo em yếu hơn Trái Đất, nên ở đó trọng lượng của em nhỏ hơn.
 feedback_false.en: The Moon has less mass, so it pulls on you more weakly.
 feedback_false.vi: Mặt Trăng có khối lượng nhỏ hơn, nên kéo em yếu hơn.
-> DOK 2: nối đoạn hai (khối lượng nhỏ, kéo yếu) với đoạn ba (trọng lượng). Bé đọc đoạn ba có nói "one sixth"; câu hỏi dùng chữ "weigh" (động từ), bé phải hiểu weigh là trọng lượng.
+> K10: dựa trên đoạn hai (Trái Đất nhiều khối lượng hơn Mặt Trăng, kéo mạnh hơn) và đoạn ba (trọng lượng, Mặt Trăng kéo yếu hơn). DOK 2: nối đoạn hai (khối lượng nhỏ, kéo yếu) với đoạn ba (trọng lượng). Bé đọc đoạn ba có nói "one sixth"; câu hỏi dùng chữ "weigh" (động từ), bé phải hiểu weigh là trọng lượng.
 
 ### q3
 id: c4ea3672-51aa-4f8f-acb8-d94d960a1683
@@ -474,11 +487,11 @@ image.alt.en: Earth with a red dot on its lower side
 image.alt.vi: Trái Đất có một chấm đỏ ở phía dưới
 hint.en: Think about why people in Australia do not fall off Earth.
 hint.vi: Em nghĩ xem vì sao người ở nước Úc không rơi khỏi Trái Đất.
-explanation_correct.en: Yes. Down always means towards Earth's centre, in every country.
-explanation_correct.vi: Đúng rồi. Ở nước nào, phía dưới cũng là hướng về tâm Trái Đất.
-explanation_wrong.en: The answer is towards the centre of Earth. Gravity pulls that way everywhere.
-explanation_wrong.vi: Đáp án là về phía tâm Trái Đất. Ở đâu trọng lực cũng kéo về hướng đó.
-> DOK 2: áp đoạn một vào một chỗ ở "phía dưới" quả cầu (bé hay nghĩ "xuống" là xuống dưới trang giấy). Bốn lựa chọn cùng sơ đồ Trái Đất với chấm đỏ, chỉ khác đường đi của quả bóng (ba bản nối nhau, bản đầu mờ nhất). Hình câu hỏi app ẩn; `alt` không nói hướng rơi.
+explanation_correct.en: Yes. Gravity pulls towards Earth's centre in every country, so down is the same everywhere.
+explanation_correct.vi: Đúng rồi. Ở nước nào trọng lực cũng kéo về tâm Trái Đất, nên phía dưới đâu cũng giống nhau.
+explanation_wrong.en: The ball falls to Earth's centre, because down means that way everywhere.
+explanation_wrong.vi: Quả bóng rơi về phía tâm Trái Đất, vì ở nước nào phía dưới cũng là hướng ấy.
+> K10: dựa trên đoạn một (Ca-na-đa, Việt Nam, nước Úc: hướng xuống luôn về tâm Trái Đất). DOK 2: áp đoạn một vào một chỗ ở "phía dưới" quả cầu (bé hay nghĩ "xuống" là xuống dưới trang giấy). Bốn lựa chọn cùng sơ đồ Trái Đất với chấm đỏ, chỉ khác đường đi của quả bóng (ba bản nối nhau, bản đầu mờ nhất). Hình câu hỏi app ẩn; `alt` không nói hướng rơi.
 
 #### option q3_centre
 correct: true
@@ -530,11 +543,11 @@ image.alt.en: A book and a sheet of paper side by side
 image.alt.vi: Quyển sách và tờ giấy phẳng ở cạnh nhau
 hint.en: Which one has the most flat surface for the air to push on?
 hint.vi: Vật nào có mặt phẳng rộng nhất để không khí đẩy vào?
-explanation_correct.en: Yes. Its wide, flat shape catches lots of air, which slows it.
-explanation_correct.vi: Đúng rồi. Hình rộng và phẳng của nó hứng nhiều không khí, nên rơi chậm.
-explanation_wrong.en: The answer is the flat sheet. Air pushes up on its wide, flat shape.
-explanation_wrong.vi: Đáp án là tờ giấy phẳng. Không khí đẩy ngược lên mặt rộng và phẳng của nó.
-> DOK 2: áp đoạn bốn và thí nghiệm vào bốn vật mới. Bốn lựa chọn là hình vẽ giấy cắt cùng kiểu, cùng nền trơn (designer 02/12 lượt 6: không tìm được bốn ảnh cùng nền, cùng ánh sáng, luật khung 8). Hình câu hỏi app ẩn.
+explanation_correct.en: Yes. A wide, flat sheet catches more air than a ball, so it falls slowest.
+explanation_correct.vi: Đúng rồi. Tờ giấy rộng và phẳng hứng nhiều không khí hơn quả bóng, nên rơi chậm nhất.
+explanation_wrong.en: The answer is the flat sheet. Its wide shape catches more air, so air slows it most.
+explanation_wrong.vi: Đáp án là tờ giấy phẳng. Hình rộng của nó hứng nhiều không khí, nên không khí cản nó nhiều nhất.
+> K10: dựa trên đoạn bốn (không khí cản vật dẹt như tờ giấy; không có không khí thì mọi vật rơi như nhau) và thí nghiệm (giấy vo tròn rơi kịp sách). DOK 2: áp đoạn bốn và thí nghiệm vào bốn vật mới. Bốn lựa chọn là hình vẽ giấy cắt cùng kiểu, cùng nền trơn (designer 02/12 lượt 6: không tìm được bốn ảnh cùng nền, cùng ánh sáng, luật khung 8). Hình câu hỏi app ẩn.
 
 #### option q4_sheet
 correct: true
@@ -560,7 +573,7 @@ feedback.en: A small, heavy pebble pushes through the air easily.
 feedback.vi: Hòn sỏi nhỏ mà nặng xuyên qua không khí dễ dàng.
 label.en: A pebble
 label.vi: Hòn sỏi
-image.brief: [hình vẽ] Giấy cắt style E (SK-102), một hòn sỏi nhẵn trên nền trơn như `q4_sheet`, khác ảnh `arrange_pebble`; không chữ, không tay.
+image.brief: [hình vẽ] Giấy cắt style E (SK-102), một hòn sỏi nhẵn trên nền trơn như `q4_sheet`; không chữ, không tay.
 image.alt.en: A small smooth stone
 image.alt.vi: Một viên đá nhỏ nhẵn
 
@@ -587,11 +600,11 @@ image.alt.en: Two balls falling side by side, a feather drifting slowly
 image.alt.vi: Hai quả bóng rơi song song, chiếc lông chim lượn chậm
 hint.en: What slows a feather on Earth? Is it there on the Moon?
 hint.vi: Trên Trái Đất, điều gì làm lông chim rơi chậm? Trên Mặt Trăng có điều đó không?
-explanation_correct.en: Yes. With no air to slow the feather, both fall at the same speed.
-explanation_correct.vi: Đúng rồi. Không có không khí cản lông chim, nên cả hai rơi nhanh như nhau.
-explanation_wrong.en: They land together. Without air, gravity speeds up heavy and light things equally.
-explanation_wrong.vi: Cả hai chạm đất cùng lúc. Không có không khí, trọng lực làm vật nặng và vật nhẹ rơi như nhau.
-> DOK 3: tình huống mới (Mặt Trăng, không khí), bé phải ghép đoạn bốn (không khí làm khác) với đoạn hai, ba (Mặt Trăng vẫn có trọng lực). Lựa chọn `q5_hammer` là ý sai `heavy_falls_faster`; `q5_floats` chạm ý sai "Mặt Trăng không có trọng lực". Hình câu hỏi app ẩn; `alt` không nói đáp án. Thẻ thưởng kể chuyện thật này sau Quiz.
+explanation_correct.en: Yes. Nothing slows the feather on the Moon, so both fall at the same speed.
+explanation_correct.vi: Đúng rồi. Trên Mặt Trăng không gì cản lông chim, nên cả hai rơi nhanh như nhau.
+explanation_wrong.en: They land together, because the Moon has no air to slow the feather.
+explanation_wrong.vi: Hai vật chạm đất cùng lúc, vì trên Mặt Trăng không có không khí giữ lông chim lại.
+> K10: dựa trên đoạn bốn (không có không khí thì mọi vật rơi như nhau) và đoạn ba, năm (Mặt Trăng kéo vật xuống). DOK 3: tình huống mới (Mặt Trăng, không khí), bé phải ghép đoạn bốn (không khí làm khác) với đoạn hai, ba (Mặt Trăng vẫn có trọng lực). Lựa chọn `q5_hammer` là ý sai `heavy_falls_faster`; `q5_floats` chạm ý sai "Mặt Trăng không có trọng lực". Hình câu hỏi app ẩn; `alt` không nói đáp án. Thẻ thưởng kể chuyện thật này sau Quiz.
 
 #### option q5_together
 correct: true
@@ -655,13 +668,13 @@ image.alt.en: A space station high above Earth's clouds
 image.alt.vi: Trạm vũ trụ bay cao trên mây của Trái Đất
 hint.en: Think about what keeps the Moon near Earth.
 hint.vi: Em nghĩ xem điều gì giữ Mặt Trăng ở gần Trái Đất.
-explanation_correct.en: Gravity reaches far into space. Astronauts float because they are falling around Earth.
-explanation_correct.vi: Trọng lực vươn rất xa vào vũ trụ. Phi hành gia lơ lửng vì họ đang rơi vòng quanh Trái Đất.
-explanation_wrong.en: Gravity is strong up there. The astronauts and their station fall around Earth together.
-explanation_wrong.vi: Trên đó trọng lực vẫn mạnh. Phi hành gia và trạm cùng rơi vòng quanh Trái Đất.
+explanation_correct.en: Gravity still pulls the astronauts. They and the station keep falling, so they float.
+explanation_correct.vi: Trọng lực vẫn kéo phi hành gia. Họ và trạm cứ rơi mãi, nên họ lơ lửng.
+explanation_wrong.en: Gravity still holds the Moon near Earth, so it pulls the astronauts too.
+explanation_wrong.vi: Trọng lực vẫn giữ Mặt Trăng ở gần Trái Đất, nên nó cũng kéo phi hành gia.
 feedback_true.en: If space had no gravity, the Moon would drift away from Earth.
 feedback_true.vi: Nếu vũ trụ không có trọng lực, Mặt Trăng đã trôi xa khỏi Trái Đất.
-> DOK 3: bắt lỗi lời Na (ý sai `no_gravity_in_space`). Gợi ý trỏ một bằng chứng (Mặt Trăng ở gần), không trỏ câu phán quyết của đoạn năm. `explanation_correct` hai câu, sáu và chín từ, đứng một mình được (thẻ ôn).
+> K10: dựa trên đoạn năm (trọng lực vươn xa vào vũ trụ, giữ Mặt Trăng; phi hành gia lơ lửng vì rơi quanh Trái Đất). DOK 3: bắt lỗi lời Na (ý sai `no_gravity_in_space`). Gợi ý trỏ một bằng chứng (Mặt Trăng ở gần), không trỏ câu phán quyết của đoạn năm. `explanation_correct` hai câu, sáu và chín từ, đứng một mình được (thẻ ôn).
 
 ## Câu hỏi mở
 
@@ -683,7 +696,7 @@ hints.2.en: Think about how hard each world pulls you down.
 hints.2.vi: Em nghĩ xem mỗi nơi kéo em xuống mạnh cỡ nào.
 sample.en: The Moon has much less mass than Earth, so its pull is weaker. You weigh less there. The same jump carries you much higher.
 sample.vi: Mặt Trăng có khối lượng nhỏ hơn Trái Đất nhiều, nên lực kéo yếu hơn. Ở đó em nhẹ hơn. Cùng một cú nhảy đưa em lên cao hơn nhiều.
-> Câu hỏi mười hai từ; câu mẫu hai mươi bốn từ (giới hạn bốn mươi). Hình là quả bóng (không vẽ người), hai vòng cung là điều bé thấy, không phải lý do.
+> K10: dựa trên đoạn hai (Mặt Trăng ít khối lượng, kéo yếu hơn) và đoạn ba (trên Mặt Trăng em nhẹ hơn, cú nhảy cao hơn). Câu hỏi mười hai từ; câu mẫu hai mươi bốn từ (giới hạn bốn mươi). Hình là quả bóng (không vẽ người), hai vòng cung là điều bé thấy, không phải lý do.
 
 #### point open_less_mass
 text.en: The Moon has less mass
@@ -699,7 +712,7 @@ text.vi: Cùng cú nhảy, lên cao hơn
 
 ## Từ vựng
 
-> Bốn từ core (gravity, force, mass, weight; Scientist bốn tới năm), một từ thêm (astronaut). Năm từ, trong khoảng bốn tới tám. Cả năm in đậm một lần ở phần Đọc. `mass` và `weight` đi cặp: VI giữ "khối lượng" và "trọng lượng" để bé không lẫn.
+> Bốn từ core (gravity, force, mass, weight; Scientist ba tới năm), không từ thêm. Bốn từ, trong khoảng bốn tới tám. Cả bốn in đậm một lần ở phần Đọc. `mass` và `weight` đi cặp: VI giữ "khối lượng" và "trọng lượng" để bé không lẫn.
 
 ### gravity
 id: 7d964fde-1144-4f23-8ab2-b6c792a741a8
@@ -745,17 +758,7 @@ image.brief: Dùng lại hình `read_p3`.
 image.alt.en: A boot print in grey Moon dust
 image.alt.vi: Vết giày in trên lớp bụi xám của Mặt Trăng
 
-### astronaut
-id: 2b7c6984-c2f8-4583-8e72-e1d2558b87f6
-tier: extra
-term.en: astronaut
-term.vi: phi hành gia
-example.en: An astronaut floats inside the space station.
-example.vi: Phi hành gia lơ lửng trong trạm vũ trụ.
-image.brief: Dùng lại hình `read_p5`.
-image.alt.en: A space station high above Earth's clouds
-image.alt.vi: Trạm vũ trụ bay cao trên mây của Trái Đất
-> Dạng in đậm ở đoạn năm là `**Astronauts**{astronaut}`. Ảnh là trạm (nơi phi hành gia sống), không có người (luật ảnh 9).
+> SK-133 (08/12): bỏ khối từ `astronaut` (id `2b7c6984-c2f8-4583-8e72-e1d2558b87f6`, tier extra) để K14 còn bốn; "astronaut" vẫn xuất hiện ở đoạn năm, q6, thẻ thưởng như từ thường, không in đậm. Nếu bài khác tham chiếu `astronaut` thì dev báo.
 
 ## Thưởng
 
@@ -780,7 +783,7 @@ image.alt.vi: Cái búa và lông chim rơi song song trên Mặt Trăng
 - **Giấy cắt style E, không mũi tên, không chữ, không số.** Chuyển động vẽ bằng nhiều bản nối nhau, bản trước mờ hơn (q3, `read_p1`, `read_p4`, câu hỏi mở).
 - **Chuỗi, cặp cùng cảnh (luật khung 8):** ba lựa chọn Dừng lại nghĩ cùng khung, cùng hai quả bóng; ba hình Dự đoán cùng khung, cùng quyển sách ở cùng độ cao; bước một tới ba cùng khung; bốn lựa chọn q3 cùng sơ đồ; bốn lựa chọn q5 cùng khung Mặt Trăng; bốn hình vẽ q4 cùng nền trơn, cùng cỡ vật.
 - **Thí nghiệm:** không vẽ tay; sách và giấy "treo" như vừa được thả. Bìa sách đỏ son trơn, không chữ. Icon đồ dùng `book`, `paper` lấy từ thư viện chung.
-- **Ảnh thật cần tìm: chín** (đoạn ba vết giày, đoạn năm trạm vũ trụ; năm thẻ Chơi: sỏi, voi, núi, Mặt Trăng, Mặt Trời; hai thẻ từ q1: diều, tảng đá). Bốn lựa chọn q4 đã chuyển sang hình vẽ (designer 02/12 lượt 6). Mượn từ bài 1, không tìm mới: `arrange_earth` (`read_p5`), `q1_horizon`, `q1_shadow`, `w1` (câu w2).
+- **Ảnh thật cần tìm: chín** (đoạn ba vết giày, đoạn năm trạm vũ trụ; năm thẻ Chơi: táo (mới, thay sỏi), voi, núi, Mặt Trăng, Mặt Trời; hai thẻ từ q1: diều, tảng đá). Bốn lựa chọn q4 đã chuyển sang hình vẽ (designer 02/12 lượt 6). Mượn từ bài 1, không tìm mới: `arrange_earth` (`read_p5`), `q1_horizon`, `q1_shadow`, `w1` (câu w2).
 - **Hình vẽ mới (giấy cắt): hai mươi tám** (`read_p1`, `read_p2`, `read_p4`; ba `think`; ba Dự đoán; bốn bước; hình câu q3 và bốn lựa chọn q3; bốn lựa chọn q4; bốn lựa chọn q5; hình câu hỏi mở; thẻ thưởng). Mượn từ bài 1: `arrange_low` (w1).
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 
@@ -789,7 +792,7 @@ image.alt.vi: Cái búa và lông chim rơi song song trên Mặt Trăng
 | `read_p1` | đoạn một, hình câu q1 (ẩn), từ `gravity` | 3 |
 | `read_p3` | đoạn ba, hình câu q2 (hiện), từ `weight` | 3 |
 | `read_p4` | đoạn bốn, hình câu q5 (ẩn) | 2 |
-| `read_p5` | đoạn năm, hình câu q6 (hiện), từ `astronaut` | 3 |
+| `read_p5` | đoạn năm, hình câu q6 (hiện) | 2 |
 | `exp_s1` | bước một, hình câu q4 (ẩn) | 2 |
 | `exp_pred_*` | Dự đoán, Quan sát (cùng key đuôi) | 2 mỗi ảnh |
 | `q1_force`, `q1_mass` | thẻ từ q1, từ vựng cùng tên | 2 mỗi ảnh |
@@ -799,9 +802,9 @@ image.alt.vi: Cái búa và lông chim rơi song song trên Mặt Trăng
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` ×2 (`recall_from.lesson` bài 1: chạy `ids` cho bài 1 trước). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn năm, năm từ in đậm, trong đó `**Astronauts**{astronaut}`), `word_list` (`new_words`, bốn từ core). Chơi: `arrange_board` `axis` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt, `axis.low/high`). Thí nghiệm: `home_experiment` (hai đồ dùng `book`, `paper`; ba Dự đoán; bốn bước, `adult.*` ở bước một, hai; ba Quan sát). Quiz: `fill_blank_bank`, `true_false` ×2 (q6 lời Na), `single_choice` ×3. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `hammer_feather` (`rare`).
+- **Block và format:** Khởi động `true_false` ×2 (`recall_from.lesson` bài 1: chạy `ids` cho bài 1 trước). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn năm, bốn từ in đậm: force, gravity, mass, weight), `word_list` (`new_words`, bốn từ core; không còn khối từ `astronaut`). Chơi: `arrange_board` `axis` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt, `axis.low/high`). Thí nghiệm: `home_experiment` (hai đồ dùng `book`, `paper`; ba Dự đoán; bốn bước, `adult.*` ở bước một, hai; ba Quan sát). Quiz: `fill_blank_bank`, `true_false` ×2 (q6 lời Na), `single_choice` ×3. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `hammer_feather` (`rare`).
 - **Tham chiếu:** `misconception: heavy_falls_faster` (q5), `no_gravity_in_space` (q6) → `_topic.md` (thêm 02/12, `id` trống). Ảnh mượn từ bài 1: `arrange_low`, `w1`, `read_p5`, `q1_horizon`, `q1_shadow`.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 44 · 41 · 40 · 50 · 42 = 217; ký tự EN dài nhất khoảng 256 (đoạn bốn), VI dài nhất khoảng 254 (đoạn bốn); câu Dừng lại nghĩ 11; mục tiêu thí nghiệm 7; bước dài nhất 21 (bước một, gồm `adult`); giải thích 41; câu hỏi mở 12; câu mẫu 24; ý dài nhất 5. Câu EN dài nhất 15 từ (`safety`).
+- **Số từ (đếm tay 08/12, máy đếm lại):** năm đoạn 39 · 41 · 41 · 43 · 38 = 202; ký tự EN dài nhất khoảng 230 (đoạn hai), VI dài nhất khoảng 235 (đoạn hai); câu EN dài nhất trong Đọc 12 từ (đoạn một, `So gravity is a force` câu cuối); câu Dừng lại nghĩ 11; mục tiêu thí nghiệm 7; bước dài nhất 21 (bước một, gồm `adult`); giải thích 41; câu hỏi mở 12; câu mẫu 24; ý dài nhất 5. Câu EN dài nhất 15 từ (`safety`).
 - **An toàn (tự rà):** đồ dùng không có chữ cấm; không nếm, ngửi, ăn; không chụp, quay, gửi; không đứng lên ghế (câu `safety`). Không có kéo nên không cần `adult` riêng cho kéo.
 - **Giọng đọc:** VI không chữ số; nghe thử "một phần sáu", "chín mươi phút", "Ca-na-đa", "năm một nghìn chín trăm bảy mươi mốt" (thẻ thưởng). EN nghe thử "1971", "astronauts", "one sixth", "scrunched".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** gravity, force, mass, weight, astronaut, space station, centre, pebble, scrunch, hardback, feather, hammer, boulder, meadow, kite, sideways, drift.
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** gravity, force, mass, weight, astronaut, space station, centre, tug-of-war, pebble, scrunch, hardback, feather, hammer, boulder, meadow, kite, sideways, drift.

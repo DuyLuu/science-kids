@@ -156,6 +156,7 @@ image.alt.en: Lava glowing yellow-orange inside, dark red at edges
 image.alt.vi: Dòng dung nham vàng cam ở giữa, đỏ sẫm ở mép
 > [CẦN KIỂM] Vật nóng phát sáng đổi màu theo nhiệt độ: đỏ sẫm, cam, vàng, trắng, rồi trắng xanh khi rất nóng. Dung nham đỏ sẫm khoảng sáu trăm tới tám trăm độ C, vàng cam khoảng một nghìn một trăm độ C. Nguồn (chưa mở): USGS Volcano Hazards Program, "Lava" (Hawaiian Volcano Observatory); NASA Space Place, "Why Do Stars Have Different Colors?". Đây là nơi nêu nền cho ý sai `red_star_hottest` (đỏ là phần nguội hơn).
 > Dùng dung nham thay kim loại nung hay bếp (G3, `_topic.md` mục An toàn). Alt chín từ (mười nếu máy tách "yellow-orange").
+> K1: SK-130 vòng 2, cảnh báo `rubric_lead_sentence` (đoạn hai mở bằng từ in đậm): "lava" là vật trẻ đã gặp ở bài 1 và qua ảnh núi lửa, chỉ là từ thường `tier: extra`, không tính K14; câu đầu nói điều trẻ đã biết ("vật nóng thì sáng"), giữ. (SK-133 08/12: dời từ khối `read_p3` về đúng khối `read_p2` để máy nhận.)
 
 #### paragraph read_p3
 text.en: So what can a star's colour show? Red stars are the coolest. They are still much hotter than lava. Yellow-white stars like the Sun are hotter. Blue stars are the hottest of all. The colour shows how hot a star's **surface** is. We call this its **temperature**.
@@ -166,7 +167,6 @@ image.alt.vi: Rất nhiều ngôi sao nhiều màu: đỏ, vàng, trắng và xa
 > [CẦN KIỂM] (1) Nhiệt độ bề mặt: sao đỏ khoảng hai nghìn năm trăm tới ba nghìn năm trăm độ C; Mặt Trời khoảng năm nghìn năm trăm độ C; sao xanh lam trên mười nghìn độ C. (2) Ánh sáng Mặt Trời gần như trắng; nhìn qua không khí, Mặt Trời trông vàng hơn. Nguồn (chưa mở): NASA Imagine the Universe, "Stars", https://imagine.gsfc.nasa.gov/science/objects/stars1.html ; NASA Science, "Sun: Facts"; NASA Space Place, "Why Do Stars Have Different Colors?". VI bỏ chữ "C" (độ C) để giọng đọc không đọc chữ cái; nghe thử "ba nghìn độ".
 > Đoạn ba bác ý sai `red_star_hottest` bằng câu "Red stars are the coolest" (K4: "vẫn nóng hơn dung nham nhiều" nói rõ sao đỏ nguội nhất không có nghĩa là lạnh). Câu đầu là câu hỏi dẫn có sẵn "star, colour, show" của ý chính hai (K1, K5). "surface" và "temperature" đứng sau lời tả "how hot" (K3). Câu sự kiện mới / câu đỡ: 3 / 4. Một ý: màu cho biết độ nóng. SK-130: bỏ hai con số (K16), mỗi đoạn tối đa một số.
 > Đoạn hai (dung nham): câu đầu "Very hot things glow, like lava." nhắc lại bài 1 (dung nham sáng vì nóng); câu sự kiện mới / câu đỡ: 3 / 2. Một ý: màu của vật nóng đổi theo độ nóng.
-> SK-130 vòng 2, cảnh báo `rubric_lead_sentence` (đoạn hai mở bằng từ in đậm): "lava" là vật trẻ đã gặp ở bài 1 và qua ảnh núi lửa, chỉ là từ thường `tier: extra`, không tính K14; câu đầu nói điều trẻ đã biết ("vật nóng thì sáng"), giữ.
 
 #### paragraph read_p4
 text.en: Stars come in many sizes too. Some red stars are small and cool. We call them **red dwarfs**{red_dwarf}. Betelgeuse is red too. But it is a giant. If it took the Sun's place, it would reach past Mars!

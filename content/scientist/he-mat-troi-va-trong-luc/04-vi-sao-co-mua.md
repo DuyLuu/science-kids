@@ -25,14 +25,15 @@ vi: Em giải thích được trục Trái Đất nghiêng làm nên các mùa t
 > Không dạy: số độ nghiêng (chỉ ở dòng cần kiểm), điểm chí, điểm phân, vòng cực, chí tuyến, vành đai mưa nhiệt đới; trọng lực (bài 2, 3).
 
 ## Ý chính
-1.en: Earth's axis is tilted, and it always leans the same way.
-1.vi: Trục Trái Đất nghiêng, và luôn nghiêng về cùng một phía.
-2.en: The hemisphere leaning towards the Sun gets more direct sunlight and longer days.
-2.vi: Bán cầu ngả về phía Mặt Trời được nắng chiếu thẳng hơn và có ngày dài hơn.
-3.en: Seasons come from this tilt, not from Earth's distance to the Sun.
-3.vi: Các mùa sinh ra từ trục nghiêng này, không phải do Trái Đất ở gần hay xa Mặt Trời.
-> Từ cụ thể tới trừu tượng: một vật (trục nghiêng) → điều nó gây ra (nắng thẳng, ngày dài) → kết luận chung (mùa do trục nghiêng, không do khoảng cách). Mỗi câu EN tối đa mười bốn từ.
-> Ghép ý chính với đoạn đọc (luật khung 4): ý một ứng đoạn hai (axis, tilt, lean, same, way), ý hai ứng đoạn ba (hemisphere, lean, towards, sun, direct, day, long), ý ba ứng đoạn một và bốn. Màn Tổng kết hiện chưa có luật ghép cho `read_passage` (`KeyPointPictures.match` chỉ đọc `explore_groups`): xem Ghi chú cho dev.
+1.en: Earth spins on a line that always leans the same way.
+1.vi: Trái Đất quay quanh một đường luôn nghiêng về cùng một phía.
+2.en: The half leaning towards the Sun gets direct light and long days.
+2.vi: Nửa ngả về phía Mặt Trời được nắng chiếu thẳng và có ngày dài.
+3.en: Seasons come from the tilt, not from distance.
+3.vi: Các mùa đến từ trục nghiêng, không phải từ khoảng cách.
+> Từ cụ thể tới trừu tượng: một vật (con quay, đường nghiêng) → điều nó gây ra (nắng thẳng, ngày dài) → kết luận chung (mùa do trục nghiêng, không do khoảng cách). Câu EN mười một · mười hai · tám từ (K9 ≤ 12).
+> K1–K16 (SK-133, 08/12): bậc viết lại chữ (bài mẫu SK-101, giữ khung: năm đoạn, một Dừng lại nghĩ sau đoạn ba, một thí nghiệm, một câu hỏi mở, các định dạng câu Quiz); trước trượt (tự chấm, chưa có bản rà riêng): K1 (câu đầu đoạn một có in đậm, đoạn hai có dạng định nghĩa), K8 (ý một và hai gọi tên thuật ngữ), K9 (ý dài), K14 (sáu từ in đậm), K15 (đoạn hai, bốn dồn ý), thiếu câu hỏi trục, thiếu dòng K10, độ dài đoạn (EN 281, VI 270 ký tự, quá trần 260) → sau 0/16 (tự chấm, chờ tester); K14 = 4 (axis, tilt, hemisphere, equator). Bỏ khỏi từ vựng: `season` (id `6f26ac1b-50e5-4768-ac5b-21564f55d364`, đã là từ core của Discoverer *Hệ Mặt Trời* bài 2) và `slant` (id `a9f03420-6bc3-45d0-a686-69812d4e731f`, từ này vẫn còn như từ thường trong đoạn bốn và lựa chọn `q3_slant`, nên đếm tay có thể tính thành năm; xem Thảo luận).
+> Ghép ý chính với câu đầu đoạn (đếm tay theo luật 6.2, máy kiểm bằng `validate --key-points`): ý một ↔ đoạn hai "Earth spins like a top that leans to one side." (earth, spin, lean); ý hai ↔ đoạn ba "When your half leans towards the Sun, the Sun climbs high." (half, lean, toward, sun); ý ba ↔ đoạn một "Every year, the seasons come back." (season, come). Ý một với câu đầu đoạn ba chỉ chung "leans" (một), thấp hơn đoạn hai (ba). K8: ý một và hai không có thuật ngữ; ý ba có "tilt" (một thuật ngữ). Màn Tổng kết hiện chưa có luật ghép cho `read_passage` (`KeyPointPictures.match` chỉ đọc `explore_groups`): xem Ghi chú cho dev.
 
 ## Khởi động
 
@@ -56,13 +57,13 @@ image.alt.vi: Trái Đất nhìn từ vũ trụ
 answer: true
 hint.en: Picture Earth's yearly trip, seen from high above the Sun.
 hint.vi: Em hình dung chuyến đi một năm của Trái Đất, nhìn từ trên cao xuống Mặt Trời nhé.
-explanation_correct.en: Yes. So Earth's distance from the Sun changes only a little.
-explanation_correct.vi: Đúng rồi. Vì vậy khoảng cách từ Trái Đất tới Mặt Trời chỉ đổi một chút.
-explanation_wrong.en: Earth's orbit is almost a circle, so its distance hardly changes.
-explanation_wrong.vi: Quỹ đạo Trái Đất gần như tròn, nên khoảng cách tới Mặt Trời gần như không đổi.
+explanation_correct.en: Yes. The orbit is almost round, so Earth's distance changes only a little.
+explanation_correct.vi: Đúng rồi. Quỹ đạo gần như tròn, nên khoảng cách của Trái Đất chỉ đổi một chút.
+explanation_wrong.en: It is true. The orbit is nearly round, not a long oval, so the distance hardly changes.
+explanation_wrong.vi: Câu này đúng. Quỹ đạo gần tròn, không phải bầu dục dài, nên khoảng cách gần như không đổi.
 feedback_false.en: Earth's path is not a long, thin oval. It is nearly round.
 feedback_false.vi: Đường đi của Trái Đất không phải hình bầu dục dài. Nó gần như tròn.
-> Hình câu hỏi là Trái Đất (vật được nói tới), không phải sơ đồ quỹ đạo, để hình không trả lời thay bé. Ảnh `surface` không thấy vùng Đông Nam Á (đã kiểm ở bài gốc).
+> K10: kiến thức nền, và đoạn một nhắc ý "mùa không do khoảng cách". Hình câu hỏi là Trái Đất (vật được nói tới), không phải sơ đồ quỹ đạo, để hình không trả lời thay bé. Ảnh `surface` không thấy vùng Đông Nam Á (đã kiểm ở bài gốc).
 > [CẦN KIỂM] Quỹ đạo Trái Đất có độ lệch tâm khoảng không phẩy không mười bảy; khoảng cách tới Mặt Trời đổi khoảng ba phần trăm trong năm (gần nhất khoảng một trăm bốn mươi bảy triệu ki-lô-mét, xa nhất khoảng một trăm năm mươi hai triệu ki-lô-mét). Nguồn (chưa mở): NASA, "Earth Fact Sheet", https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html (trang ghi perihelion, aphelion, eccentricity).
 
 ### w2
@@ -81,13 +82,13 @@ image.alt.vi: Bãi biển mùa hè đầy nắng
 answer: false
 hint.en: Think about July in Japan and in Australia.
 hint.vi: Em nghĩ tới tháng Bảy ở Nhật Bản và ở nước Úc nhé.
-explanation_correct.en: When the north has summer, the south has winter.
-explanation_correct.vi: Khi nửa phía bắc là mùa hè thì nửa phía nam là mùa đông.
-explanation_wrong.en: In July, Japan has summer while Australia has winter.
-explanation_wrong.vi: Tháng Bảy, Nhật Bản đang mùa hè còn nước Úc đang mùa đông.
+explanation_correct.en: When the north has summer, the south has winter, so no season is everywhere.
+explanation_correct.vi: Khi nửa phía bắc là mùa hè thì nửa phía nam là mùa đông, nên không mùa nào có khắp nơi cùng lúc.
+explanation_wrong.en: In July, Japan has summer while Australia has winter, so the seasons are opposite.
+explanation_wrong.vi: Tháng Bảy, Nhật Bản đang mùa hè còn nước Úc đang mùa đông, nên hai nơi trái mùa nhau.
 feedback_true.en: If so, Australia and Japan would both be hot in July.
 feedback_true.vi: Nếu vậy thì tháng Bảy cả nước Úc và Nhật Bản đều nóng.
-> `explanation_correct` đứng một mình được (thẻ ôn "Ý sai → Ý đúng"). Gợi ý khác gợi ý câu q6 của bài Discoverer (bài đó dùng châu Âu).
+> K10: kiến thức nền, và đoạn bốn nhắc "nửa bên kia đang mùa hè". `explanation_correct` đứng một mình được (thẻ ôn "Ý sai → Ý đúng"). Gợi ý khác gợi ý câu q6 của bài Discoverer (bài đó dùng châu Âu).
 > [CẦN KIỂM] Tháng Bảy: Nhật Bản mùa hè, nước Úc mùa đông (tháng Sáu tới tháng Tám).
 
 ### w3
@@ -104,11 +105,11 @@ image.alt.en: The glowing Sun against a black sky
 image.alt.vi: Mặt Trời rực sáng trên nền trời đen
 hint.en: Remember the ball swinging on a string.
 hint.vi: Em nhớ lại quả bóng buộc dây đang quay vòng nhé.
-explanation_correct.en: Yes. Speed and the Sun's pull together bend Earth's path into an orbit.
-explanation_correct.vi: Đúng rồi. Tốc độ và lực kéo của Mặt Trời cùng uốn đường đi của Trái Đất thành quỹ đạo.
-explanation_wrong.en: The answer is a loop around the Sun. That loop is Earth's orbit.
-explanation_wrong.vi: Đáp án là một vòng quanh Mặt Trời. Vòng ấy là quỹ đạo của Trái Đất.
-> Thêm 02/12 (SK-102, pm chốt lượt 6): ôn bài 3 (tốc độ cộng lực kéo thành quỹ đạo), khoảng một ngày sau. Khác câu q2 bài 3 (hỏi "hai điều gì giữ hành tinh", ở đây hỏi "đường đi ra sao"); bốn hình mượn bốn lựa chọn q2 bài 3, cùng khung lựa chọn. Hình câu hỏi trung tính (Mặt Trời), app ẩn vì mọi lựa chọn có hình.
+explanation_correct.en: Yes. Speed and the Sun's pull bend Earth's path, so it circles in an orbit.
+explanation_correct.vi: Đúng rồi. Tốc độ và lực kéo của Mặt Trời uốn đường đi của Trái Đất, nên nó đi vòng thành quỹ đạo.
+explanation_wrong.en: The answer is a loop, because speed and pull together make an orbit.
+explanation_wrong.vi: Đáp án là một vòng quanh Mặt Trời, vì tốc độ và lực kéo cùng tạo nên quỹ đạo.
+> K10: dựa trên bài 3, đoạn ba và bốn (tốc độ, lực kéo uốn đường đi thành quỹ đạo). Thêm 02/12 (SK-102, pm chốt lượt 6): ôn bài 3 (tốc độ cộng lực kéo thành quỹ đạo), khoảng một ngày sau. Khác câu q2 bài 3 (hỏi "hai điều gì giữ hành tinh", ở đây hỏi "đường đi ra sao"); bốn hình mượn bốn lựa chọn q2 bài 3, cùng khung lựa chọn. Hình câu hỏi trung tính (Mặt Trời), app ẩn vì mọi lựa chọn có hình.
 
 #### option w3_loop
 correct: true
@@ -150,9 +151,13 @@ image.alt.vi: Hành tinh giữa những vòng gió và tia nắng
 
 ## Đọc
 
-> Năm đoạn, hai trăm ba mươi tám từ EN (đếm tay lại 02/12 sau khi rút đoạn năm, SK-102: bốn mươi hai, năm mươi, bốn mươi chín, năm mươi tư, bốn mươi ba), mỗi đoạn tối đa năm mươi lăm từ, mỗi câu tối đa mười lăm từ. Số ký tự mỗi đoạn (bỏ dấu in đậm): EN tối đa khoảng hai trăm tám mươi mốt (đoạn bốn; đoạn năm nay khoảng hai trăm bốn mươi sáu), VI tối đa khoảng hai trăm bảy mươi (đoạn hai; đoạn năm nay khoảng hai trăm mười hai); trong mức designer đo (EN khoảng hai trăm chín mươi, VI khoảng hai trăm bảy mươi). Mỗi đoạn một ý: câu hỏi mở đầu → trục nghiêng → bán cầu ngả về Mặt Trời (mùa hè) → bán cầu ngả ra xa (mùa đông) → gần xích đạo.
+> Câu hỏi trục: What makes the seasons? · Điều gì làm nên các mùa?
+> SK-133 (08/12): viết lại chữ năm đoạn, giữ năm đoạn, một Dừng lại nghĩ sau đoạn ba, một `fact`, hình đoạn, hai lựa chọn Dừng lại nghĩ. Hai trăm mười bảy từ EN (đếm tay: ba mươi chín, bốn mươi hai, bốn mươi bảy, bốn mươi bốn, bốn mươi lăm), mỗi câu tối đa mười hai từ (không câu nào 13–15 từ). Số ký tự mỗi đoạn (bỏ dấu in đậm và `{key}`, đếm tay, làm tròn): EN khoảng 205 · 225 · 250 · 225 · 240, dài nhất đoạn ba khoảng hai trăm năm mươi; VI khoảng 210 · 240 · 230 · 205 · 240, dài nhất khoảng hai trăm bốn mươi. Dưới trần 260 (trước: EN 281, VI 270); máy đếm lại, ios-dev đo lại trên iPhone 16 bật VI.
+> Mạch (K15: mỗi đoạn tối đa ba câu ý mới, có câu bổ trợ): hai tin đồn về mùa và một cú "không phải khoảng cách" → con quay nghiêng, trục nghiêng, bán cầu → ngả về Mặt Trời (nắng thẳng, đèn pin, ngày dài) = mùa hè → ngả ra xa (nắng xiên, ngày ngắn) = mùa đông → gần xích đạo ấm quanh năm, xa xích đạo bốn mùa; câu cuối trả lời câu hỏi trục: trục nghiêng, không phải khoảng cách, làm nên các mùa.
 > Dừng lại nghĩ sau đoạn ba: bé vừa đọc "Mặt Trời cao thì đất ấm nhanh", đoán điều ngược lại trước khi đọc đoạn bốn. Không chấm (D6).
-> Từ in đậm: season (đoạn một, từ thêm), axis, tilt, hemisphere (đoạn hai), slant (đoạn bốn, từ thêm), equator (đoạn năm). Mỗi từ in đậm một lần, ở lần gặp đầu.
+> Từ in đậm: axis, tilt (dạng `tilted`), hemisphere (đoạn hai), equator (đoạn năm). `season` và `slant` không còn in đậm (SK-133). Đoạn một không còn từ in đậm: thẻ từ đầu tiên của bài nay ở đoạn hai (ios-dev xem test chạm từ in đậm ở đoạn một nếu có).
+> Soát K4 và K5 (vòng 2, 08/12): K5 đoạn một thêm câu hỏi dẫn "Is Earth closer to the Sun in summer?" (câu đầu đoạn vẫn "Every year, the seasons come back."; ghép ý ba giữ). Hình ảnh mới: con quay nghiêng (đoạn hai), đèn pin rọi thẳng xuống thành vệt nhỏ sáng (đoạn ba, nối thí nghiệm). K16: đoạn nào cũng không có số. Câu đầu mỗi đoạn không có in đậm, không từ mới, không dạng định nghĩa. Câu "Earth spins like a top" là so sánh mới. Dòng [CẦN KIỂM] bên dưới.
+> [CẦN KIỂM] So sánh mới: Trái Đất quay như con quay đang nghiêng (chỉ để hình dung trục nghiêng, không nói Trái Đất lắc như con quay); đèn pin rọi thẳng xuống cho vệt nhỏ sáng (đúng với đèn chiếu vuông góc).
 > Hình: bốn hình giấy cắt style E (đoạn một tới bốn là sơ đồ, ảnh không chụp được) và một ảnh chụp (đoạn năm). Đoạn hai có Trái Đất nhìn từ vũ trụ: theo ngoại lệ sơ đồ của Discoverer #7 (SK-065 Quyết định 3), pm đã nới sang mọi chủ đề Scientist mạch Trái Đất và bầu trời (SK-101 lượt 2 mục d).
 
 ### read
@@ -164,16 +169,16 @@ stop.question.en: In winter, the Sun stays low. Will the ground warm faster or s
 stop.question.vi: Mùa đông, Mặt Trời ở thấp. Mặt đất sẽ ấm nhanh hơn hay chậm hơn?
 
 #### paragraph read_p1
-text.en: Every year, the **seasons** come back. In many places, summer is hot and winter is cold. But what makes the seasons? Many people guess that Earth moves closer to the Sun in summer. The real reason starts with the way Earth spins.
-text.vi: Năm nào các mùa cũng trở lại. Ở nhiều nơi, mùa hè nóng còn mùa đông lạnh. Nhưng điều gì làm nên các mùa? Nhiều người đoán rằng mùa hè Trái Đất đi lại gần Mặt Trời hơn. Lý do thật bắt đầu từ cách Trái Đất tự quay.
+text.en: Every year, the seasons come back. Summer is hot and winter is cold. Is Earth closer to the Sun in summer? Many people guess so. But that is not the reason. The real reason starts with how Earth leans.
+text.vi: Năm nào các mùa cũng trở lại. Mùa hè nóng còn mùa đông lạnh. Mùa hè, Trái Đất có gần Mặt Trời hơn không? Nhiều người đoán là có. Nhưng đó không phải lý do. Lý do thật bắt đầu từ cách Trái Đất ngả sang một bên.
 image.brief: [hình vẽ] Giấy cắt style E (SK-101), hai khung cùng một cảnh đặt cạnh nhau (trái hè, phải đông; khung đoạn đọc là ba trên hai, nằm ngang): một cây lớn trên ngọn đồi thấp. Khung trái mùa hè: cây đầy lá xanh, cỏ xanh, Mặt Trời vàng hoè ở cao gần đỉnh khung. Khung phải mùa đông: cùng cây trụi lá, đồi phủ tuyết trắng, Mặt Trời nhỏ ở thấp sát chân trời. Hai khung cùng góc nhìn, cùng vị trí cây, chỉ khác mùa và độ cao Mặt Trời. Không người, không con vật, không mũi tên, không chữ, không số.
 image.alt.en: The same tree and hill in summer and in winter
 image.alt.vi: Cùng một cái cây trên đồi vào mùa hè và mùa đông
 > Ý "nhiều người đoán Trái Đất lại gần Mặt Trời" là ý sai `seasons_from_distance`; đoạn này chỉ nêu, đoạn bốn (fact) và câu q5 bác.
 
 #### paragraph read_p2
-text.en: Earth spins around an imaginary line called its **axis**. It goes through the North and South Poles. The axis is **tilted**{tilt}, and it always leans the same way in space. As Earth moves around the Sun, each half takes a turn leaning towards it. Each half is called a **hemisphere**.
-text.vi: Trái Đất tự quay quanh một đường tưởng tượng gọi là trục. Trục đi qua cực Bắc và cực Nam. Trục này nghiêng, và luôn nghiêng về cùng một phía trong không gian. Khi Trái Đất đi quanh Mặt Trời, mỗi nửa Trái Đất lần lượt ngả về phía Mặt Trời. Mỗi nửa ấy gọi là một bán cầu.
+text.en: Earth spins like a top that leans to one side. It spins around an imaginary line, the **axis**, through the Poles. The axis is **tilted**{tilt}, and it always leans the same way. Each half, a **hemisphere**, takes turns leaning towards the Sun.
+text.vi: Trái Đất quay như một con quay đang nghiêng về một bên. Nó quay quanh một đường tưởng tượng xuyên qua hai cực, gọi là trục. Trục này nghiêng, và luôn nghiêng về cùng một phía. Mỗi nửa Trái Đất, gọi là bán cầu, lần lượt ngả về phía Mặt Trời.
 image.brief: [hình vẽ] Giấy cắt style E (SK-101), sơ đồ không đúng tỉ lệ, nhìn ngang mặt phẳng quỹ đạo. Nền vũ trụ chàm sẫm, vài chấm sao. Giữa khung là đĩa Mặt Trời vàng hoè, không vẽ mặt. Hai bên Mặt Trời là hai bản Trái Đất (bộ mảnh chung của Discoverer #7: biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng), mỗi bản có một que trục mảnh màu mực xuyên qua hai cực. Hai que trục **nghiêng cùng một góc, cùng một phía** (nghiêng sang phải khoảng một phần tư góc vuông), để thấy trục luôn chỉ một hướng: bản bên trái có nửa trên ngả về Mặt Trời, bản bên phải có nửa dưới ngả về Mặt Trời. Một dải quỹ đạo kem nhạt mảnh nối hai bản (gần tròn, nhìn nghiêng nên dẹt). Nửa Trái Đất quay về Mặt Trời tô giấy sáng, nửa kia chàm sẫm. Không mũi tên, không chữ, không số, không đường xích đạo, không bản đồ.
 image.alt.en: Earth at two points of its orbit, tilted one way
 image.alt.vi: Trái Đất ở hai chỗ trên quỹ đạo, trục nghiêng về cùng một phía
@@ -181,8 +186,8 @@ image.alt.vi: Trái Đất ở hai chỗ trên quỹ đạo, trục nghiêng v�
 > Hình không có đường xích đạo để không lộ thẻ `q1_equator`.
 
 #### paragraph read_p3
-text.en: When your hemisphere leans towards the Sun, the Sun climbs high in the sky. Its light hits the ground directly. The light is packed into a small patch, so the ground warms up quickly. Days are long and nights are short, so the warming lasts longer. That is summer.
-text.vi: Khi bán cầu của em ngả về phía Mặt Trời, Mặt Trời lên cao trên bầu trời. Nắng chiếu thẳng xuống mặt đất. Ánh nắng dồn vào một vệt nhỏ, nên mặt đất ấm lên nhanh. Ngày dài, đêm ngắn, nên đất được sưởi lâu hơn. Đó là mùa hè.
+text.en: When your half leans towards the Sun, the Sun climbs high. Its light hits the ground directly, in a small patch. A torch pointed straight down also makes a small, bright patch. So the ground warms up fast, and long days keep it warming. That is summer.
+text.vi: Khi nửa của em ngả về phía Mặt Trời, Mặt Trời lên cao. Nắng chiếu thẳng xuống đất, dồn vào một vệt nhỏ. Đèn pin rọi thẳng xuống cũng cho một vệt nhỏ, sáng. Nên đất ấm lên nhanh, và ngày dài giữ cho đất ấm mãi. Đó là mùa hè.
 image.brief: [hình vẽ] Giấy cắt style E (SK-101), cảnh nhìn ngang: một cánh đồng phẳng màu cỏ, trên cao gần đỉnh khung là đĩa Mặt Trời vàng hoè. Một chùm nắng là dải giấy vàng nhạt trong mờ, thẳng đứng, hẹp, đổ từ Mặt Trời xuống, chạm đất thành một vệt sáng nhỏ, đậm màu. Bầu trời xanh sáng. Không mũi tên, không chữ, không số, không người. Cùng bố cục, cùng cánh đồng với hình đoạn bốn (cặp so sánh, luật khung 8).
 image.alt.en: A high Sun shining straight down on a small patch
 image.alt.vi: Mặt Trời trên cao chiếu thẳng xuống một vệt nhỏ trên cánh đồng
@@ -204,23 +209,23 @@ image.alt.vi: Cánh đồng phủ một lớp sương giá mỏng
 > Hai lựa chọn không vẽ Mặt Trời để hình là kết quả, không là gợi ý. Không chấm; đoạn bốn cho câu trả lời.
 
 #### paragraph read_p4
-text.en: Six months later, your hemisphere leans away from the Sun. The Sun stays low in the sky, so its light comes in at a **slant**. The same light spreads over a bigger patch, so the ground warms slowly. Days are short too. That is winter. At the same time, the other hemisphere has summer.
-text.vi: Sáu tháng sau, bán cầu của em ngả ra xa Mặt Trời. Mặt Trời ở thấp trên bầu trời, nên nắng chiếu xiên. Cùng lượng nắng ấy trải ra một vệt rộng hơn, nên mặt đất ấm lên chậm. Ngày cũng ngắn hơn. Đó là mùa đông. Cùng lúc đó, bán cầu bên kia đang mùa hè.
+text.en: Six months later, your half leans away, and days are short. The Sun stays low, so its light comes in at a slant. The same light spreads over a bigger patch, so it warms slowly. That is winter, while the other half has summer.
+text.vi: Sáu tháng sau, nửa của em ngả ra xa, và ngày ngắn đi. Mặt Trời ở thấp, nên nắng chiếu xiên. Cùng lượng nắng ấy trải ra một vệt rộng hơn, nên đất ấm chậm. Đó là mùa đông, còn nửa bên kia đang mùa hè.
 image.brief: [hình vẽ] Giấy cắt style E (SK-101), cùng cánh đồng, cùng khung, cùng góc nhìn với hình đoạn ba; chỉ khác: đĩa Mặt Trời nhỏ ở thấp gần chân trời bên trái, chùm nắng là dải giấy vàng nhạt trong mờ **xiên**, cùng bề rộng chùm như đoạn ba, chạm đất thành một vệt sáng dài, rộng gấp mấy lần và nhạt màu hơn. Bầu trời xanh nhạt hơi xám. Không mũi tên, không chữ, không số, không người, không tuyết (để không lẫn với lựa chọn Dừng lại nghĩ).
 image.alt.en: A low Sun slanting its light over a wide patch
 image.alt.vi: Mặt Trời thấp chiếu xiên xuống một vệt rộng trên cánh đồng
 fact.en: Earth is closest to the Sun in early January. That is winter in the north!
 fact.vi: Trái Đất ở gần Mặt Trời nhất vào đầu tháng Một. Lúc đó nửa phía bắc đang là mùa đông!
 > [CẦN KIỂM] Trái Đất qua điểm cận nhật khoảng ngày hai tới ngày năm tháng Một mỗi năm, khi bán cầu bắc đang mùa đông. Nguồn (chưa mở): NASA Space Place, "What Causes the Seasons?", https://spaceplace.nasa.gov/seasons/en/ ; NASA, "Earth Fact Sheet" (perihelion). Câu này là bằng chứng cho ý chính ba và câu q5; không trùng `fact` thẻ thưởng.
-> Câu "Days are short too." đứng riêng để không nói "ngày ngắn nên là mùa đông" (ngày ngắn chỉ là một phần lý do).
+> SK-133: "days are short" nằm cùng câu đầu với "leans away", không đứng riêng và không nói "ngày ngắn nên là mùa đông" (ngày ngắn chỉ là một phần lý do; lý do chính là nắng xiên trải rộng).
 
 #### paragraph read_p5
-text.en: Near the **equator**, the Sun stays high, so it is warm all year. Many places there have a rainy season and a dry season instead. Southern Vietnam and northern Australia are like this. Far from the equator, places like Canada have four clear seasons.
-text.vi: Gần xích đạo, Mặt Trời luôn lên cao, nên trời ấm quanh năm. Nhiều nơi ở vùng này lại có mùa mưa và mùa khô. Miền Nam Việt Nam và miền bắc nước Úc là như vậy. Xa xích đạo, những nơi như Ca-na-đa có bốn mùa rõ rệt.
+text.en: Near the middle line of Earth, the Sun stays high all year. That line is the **equator**. So places like southern Vietnam stay warm, with rainy and dry seasons. Far from it, Canada has four clear seasons. So the tilt, not distance, makes the seasons.
+text.vi: Gần đường chạy quanh giữa Trái Đất, Mặt Trời luôn lên cao. Đường ấy là xích đạo. Nên những nơi như miền Nam Việt Nam ấm quanh năm, có mùa mưa và mùa khô. Xa xích đạo, Ca-na-đa có bốn mùa rõ rệt. Vậy trục nghiêng, không phải khoảng cách, làm nên các mùa.
 image.brief: [ảnh] Ruộng lúa vùng nhiệt đới ngập nước giữa mùa mưa, mây mưa xám thấp phủ trời, màn mưa ở xa; chụp từ xa; không người làm chủ thể, không nhà làm chủ thể, không biển báo, không chữ. Không cần là Việt Nam (ô nói ý chung, G5). Câu q4 dùng lại cho lựa chọn đúng. Designer đã chọn ảnh 02/12 (ruộng lúa ngập ở Chiang Rai, CC0). Từ khoá tìm ảnh (EN): monsoon rain rice field tropical
 image.alt.en: Rain clouds over flooded rice fields
 image.alt.vi: Mây mưa trên ruộng lúa ngập nước
-> Đoạn năm sửa 02/12 (SK-101 lượt 3): bỏ mệnh đề "so it stays warm, with no cold winter" thành "so there is no cold winter" để đoạn còn khoảng hai trăm tám mươi ba ký tự EN (trước hai trăm chín mươi sáu, tràn khung iPhone khi bật VI). Chữ đoạn chỉ nói "mùa mưa", không nói "mưa rào lớn", nên khớp ảnh ruộng ngập dưới mây mưa.
+> SK-133 (08/12): đoạn năm viết lại (khoảng 244 ký tự EN, 245 VI; trước 246 và 212 sau hai lần rút để vừa iPhone, ios-dev đo lại). Nhắc "miền bắc nước Úc" đã bỏ (đoạn còn miền Nam Việt Nam và Ca-na-đa, vẫn G5); `q4` vẫn khớp (hint "how high the Sun gets", "stays warm"). Chữ đoạn chỉ nói "mùa mưa", không nói "mưa rào lớn", nên khớp ảnh ruộng ngập dưới mây mưa. Câu cuối là câu trả lời câu hỏi trục.
 > Đoạn năm sửa lần hai 02/12 (SK-102, nợ SK-101: bật VI trên iPhone 16 vẫn thiếu khoảng hai mươi mốt điểm): gộp câu một và hai ("Sun stays high, so it is warm all year"), bỏ câu "The light hits directly" (đoạn ba đã nói nắng thẳng), dời "instead" về cuối câu, rút câu Ca-na-đa. Còn bốn mươi ba từ; khoảng hai trăm bốn mươi sáu ký tự EN và hai trăm mười hai ký tự VI (đếm tay, trước khoảng 283 và 266), dưới đích 250 / 240. Giữ đủ ý: gần xích đạo nắng cao, ấm quanh năm; nhiều nơi có mùa mưa, mùa khô (miền Nam Việt Nam, miền bắc nước Úc); xa xích đạo bốn mùa (Ca-na-đa). Câu q4 (`hint` "how high the Sun gets", `explanation` "stays warm") vẫn khớp. VI "lại có" mang nghĩa "instead".
 > [CẦN KIỂM] (1) Gần xích đạo, Mặt Trời buổi trưa lên cao quanh năm, nhiệt độ ít đổi theo mùa. (2) Nhiều nơi nhiệt đới có mùa mưa và mùa khô (do vành đai mưa dịch theo Mặt Trời; chữ cho trẻ không nói lý do này). (3) Miền Nam Việt Nam: mùa mưa khoảng tháng Năm tới tháng Mười Một, mùa khô khoảng tháng Mười Hai tới tháng Tư. (4) Miền bắc nước Úc (vùng Darwin): mùa mưa khoảng tháng Mười Một tới tháng Tư, mùa khô khoảng tháng Năm tới tháng Mười. (5) Ca-na-đa có bốn mùa rõ. Nguồn (chưa mở): Bureau of Meteorology (Úc), "Climate of Darwin" hoặc trang mùa của người bản địa Top End, http://www.bom.gov.au/climate/ ; Met Office, "What are the tropics?"; nguồn Việt Nam cho mùa mưa Nam Bộ (Trung tâm Dự báo khí tượng thuỷ văn quốc gia). Người duyệt chuyên môn xem có cần nói "gần xích đạo" thay cho "vùng nhiệt đới" không (Darwin ở khoảng mười hai độ nam).
 > Miền Bắc Việt Nam (có mùa đông lạnh) không nhắc, để đoạn không rối; G5 giữ vì miền Nam Việt Nam đứng cạnh nước Úc và Ca-na-đa.
@@ -270,8 +275,8 @@ answer: arrange_warm
 answer: arrange_summer
 
 #### card arrange_tilt
-label.en: Tilted axis
-label.vi: Trục nghiêng
+label.en: The axis is tilted
+label.vi: Trục đang nghiêng
 image.brief: [hình vẽ] Giấy cắt style E (SK-101), thẻ vuông: một Trái Đất (bộ mảnh chung) với que trục mực nghiêng sang phải, nền chàm sẫm; không Mặt Trời, không chữ, không mũi tên.
 image.alt.en: Earth with a tilted axis
 image.alt.vi: Trái Đất có trục nghiêng
@@ -313,13 +318,14 @@ feedback.en: Light packed into a small patch heats that patch fast.
 feedback.vi: Nắng dồn vào một vệt nhỏ thì vệt đó nóng lên nhanh.
 
 #### card arrange_summer
-label.en: Summer
-label.vi: Mùa hè
+label.en: It is summer
+label.vi: Đang là mùa hè
 image.brief: [hình vẽ] Giấy cắt style E (SK-101), thẻ vuông: một hàng cây đầy lá xanh bên bờ cỏ xanh, vài bông hoa dại, trời xanh sáng không mây; khác cây, khác đồi với `read_p1` (ảnh đó đã đủ ba chỗ). Không người, không chữ, không mũi tên, không Mặt Trời.
 image.alt.en: Green trees and flowers on a sunny summer day
 image.alt.vi: Hàng cây xanh và hoa trong một ngày hè nắng
 feedback.en: Warm ground and long days bring which season?
 feedback.vi: Đất ấm và ngày dài mang tới mùa nào?
+> SK-133 (08/12): nhãn thẻ "Tilted axis" và "Summer" (hai từ và một từ; máy `terms` đếm "tilted axis" và "summer" như từ khoá, HEAD K14 = 7) đổi thành "The axis is tilted" và "It is summer" (bốn và ba từ, máy không đếm). Cùng nghĩa, giữ `version`. Dev kiểm lại ví dụ màn Chơi ở Ghi chú cho dev ("Tilted axis" → "The axis is tilted").
 > `feedback` nói nguyên nhân hay hệ quả của chính thẻ, không nói ô số mấy. Scientist in câu này, bé bấm loa mới nghe.
 
 ## Thí nghiệm
@@ -462,10 +468,11 @@ sentence.vi: Trái Đất tự quay quanh một đường tưởng tượng gọ
 answers: q1_axis
 hint.en: Think of a spinning top. What does it turn around?
 hint.vi: Em nghĩ tới con quay. Nó quay quanh cái gì?
-explanation_correct.en: Yes. Earth's axis goes through the North and South Poles.
-explanation_correct.vi: Đúng rồi. Trục Trái Đất đi qua cực Bắc và cực Nam.
-explanation_wrong.en: The word is axis. Earth spins around its axis.
-explanation_wrong.vi: Từ cần điền là trục. Trái Đất tự quay quanh trục của nó.
+explanation_correct.en: Yes. Like a top, Earth spins around a line through its Poles, the axis.
+explanation_correct.vi: Đúng rồi. Như con quay, Trái Đất quay quanh một đường xuyên qua hai cực, là trục.
+explanation_wrong.en: The word is axis, because a top spins around its axis and so does Earth.
+explanation_wrong.vi: Từ cần điền là trục, vì con quay quay quanh trục của nó và Trái Đất cũng vậy.
+> K10: dựa trên đoạn hai (con quay nghiêng; đường tưởng tượng xuyên qua hai cực là trục). Đây là câu "định nghĩa → tên" duy nhất của bài (tối đa hai, K11).
 > Câu Từ mới (SK-047): ô trống là từ core `axis`; câu không chứa gốc từ. Bốn thẻ là bốn từ core của bài trừ `tilt` (tính từ, khác loại), cùng là danh từ số ít. Mỗi thẻ một sơ đồ Trái Đất giấy cắt cùng cỡ, mỗi sơ đồ làm nổi một thứ khác nhau.
 
 #### bank q1_axis
@@ -516,9 +523,9 @@ hint.en: Think about which light gets packed into the smallest patch.
 hint.vi: Em nghĩ xem nắng nào dồn vào vệt nhỏ nhất nhé.
 explanation_correct.en: Light from high overhead hits directly, so its heat is packed tightly.
 explanation_correct.vi: Nắng từ trên đỉnh đầu chiếu thẳng, nên hơi ấm dồn lại một chỗ.
-explanation_wrong.en: The answer is the Sun high overhead. Its light hits directly.
-explanation_wrong.vi: Đáp án là Mặt Trời trên đỉnh đầu. Nắng khi đó chiếu thẳng.
-> DOK 2: áp đoạn ba, bốn vào bốn độ cao Mặt Trời mới (không chỉ hai cảnh của bài). Bốn hình cùng cánh đồng, cùng khung (luật khung 8), chỉ khác độ cao Mặt Trời và chùm nắng; khác bố cục hình đoạn ba, bốn (vẽ mới, Mặt Trời to hơn, chùm nắng không vẽ vệt trên đất) để không trùng ảnh.
+explanation_wrong.en: The answer is the Sun high overhead, so its light hits directly and warms most.
+explanation_wrong.vi: Đáp án là Mặt Trời trên đỉnh đầu, nên nắng chiếu thẳng và làm ấm nhiều nhất.
+> K10: dựa trên đoạn ba (Mặt Trời cao, nắng thẳng, vệt nhỏ, ấm nhanh) và đoạn bốn (Mặt Trời thấp, nắng xiên, vệt rộng, ấm chậm). DOK 2: áp đoạn ba, bốn vào bốn độ cao Mặt Trời mới (không chỉ hai cảnh của bài). Bốn hình cùng cánh đồng, cùng khung (luật khung 8), chỉ khác độ cao Mặt Trời và chùm nắng; khác bố cục hình đoạn ba, bốn (vẽ mới, Mặt Trời to hơn, chùm nắng không vẽ vệt trên đất) để không trùng ảnh.
 
 #### option q2_overhead
 correct: true
@@ -572,11 +579,11 @@ image.alt.en: Earth at two points of its orbit, tilted one way
 image.alt.vi: Trái Đất ở hai chỗ trên quỹ đạo, trục nghiêng về cùng một phía
 hint.en: Think about a summer day where you live.
 hint.vi: Em nghĩ tới một ngày hè ở nơi em sống nhé.
-explanation_correct.en: Leaning towards the Sun brings a high Sun and long days.
-explanation_correct.vi: Ngả về phía Mặt Trời thì Mặt Trời lên cao và ngày dài.
-explanation_wrong.en: The right answers: the Sun climbs high, and days are long.
-explanation_wrong.vi: Đáp án đúng là: Mặt Trời lên cao, và ngày dài.
-> DOK 2: phân loại năm điều theo mùa hè hay mùa đông, cộng một ý sai về khoảng cách. **Hai đáp án đúng** trong năm (bảng `multi_choice` của chủ đề ghi khi có thêm câu). Hình câu hỏi ẩn khi mọi lựa chọn có hình; `alt` không gọi tên đáp án.
+explanation_correct.en: Your half leans towards the Sun, so the Sun is high. That also makes days long.
+explanation_correct.vi: Nửa của em ngả về phía Mặt Trời, nên Mặt Trời lên cao. Điều đó cũng làm ngày dài.
+explanation_wrong.en: The right answers are the high Sun and long days. The half leans towards the Sun, so it gets both.
+explanation_wrong.vi: Đáp án đúng là Mặt Trời lên cao và ngày dài. Nửa ấy ngả về phía Mặt Trời, nên có cả hai.
+> K10: dựa trên đoạn ba (Mặt Trời lên cao, ngày dài) và đoạn bốn (nắng xiên, ngày ngắn của nửa ngả ra xa; ý sai "lại gần Mặt Trời" từ đoạn một). Hai đáp án đúng, được gọi tên trong `explanation_wrong`. DOK 2: phân loại năm điều theo mùa hè hay mùa đông, cộng một ý sai về khoảng cách. **Hai đáp án đúng** trong năm (bảng `multi_choice` của chủ đề ghi khi có thêm câu). Hình câu hỏi ẩn khi mọi lựa chọn có hình; `alt` không gọi tên đáp án.
 
 #### option q3_high
 correct: true
@@ -636,11 +643,11 @@ image.alt.en: Rooftops of a small town
 image.alt.vi: Mái nhà của một thị trấn nhỏ
 hint.en: Think about how high the Sun gets there, all year long.
 hint.vi: Em nghĩ xem ở đó Mặt Trời lên cao tới đâu, suốt cả năm.
-explanation_correct.en: It stays warm near the equator, so many places have rainy and dry seasons.
-explanation_correct.vi: Gần xích đạo trời luôn ấm, nên nhiều nơi có mùa mưa và mùa khô.
-explanation_wrong.en: The answer is a rainy season and a dry season. It stays warm all year.
-explanation_wrong.vi: Đáp án là mùa mưa và mùa khô. Ở đó trời ấm quanh năm.
-> DOK 2: áp đoạn năm vào một nơi bé chưa gặp (không nói tên nơi). Bốn ảnh chụp ngoài trời, cùng kiểu ảnh màu. Đáp án đúng là ảnh của đoạn năm (bé đã thấy ở phần Đọc); ba ảnh sai là ảnh mới, trừ `q4_autumn` mượn từ Discoverer: người duyệt xem đáp án có nổi lên vì "quen" không, nếu có thì đổi `q4_wet_dry` sang ảnh mưa nhiệt đới mới.
+explanation_correct.en: The Sun stays high near the equator, so it is warm. Many places there have rainy and dry seasons.
+explanation_correct.vi: Gần xích đạo Mặt Trời luôn cao, nên trời ấm. Nhiều nơi ở đó có mùa mưa và mùa khô.
+explanation_wrong.en: The answer is a rainy and a dry season. The Sun stays high there, so it is warm all year.
+explanation_wrong.vi: Đáp án là mùa mưa và mùa khô. Ở đó Mặt Trời luôn cao, nên ấm quanh năm.
+> K10: dựa trên đoạn năm (gần xích đạo Mặt Trời cao quanh năm, có mùa mưa và mùa khô; xa xích đạo như Ca-na-đa có bốn mùa rõ). Lựa chọn "tháng đêm đông tối mịt" là nhiễu, không nằm trong đoạn đọc nhưng không phải điều đoạn đọc nói về gần xích đạo. DOK 2: áp đoạn năm vào một nơi bé chưa gặp (không nói tên nơi). Bốn ảnh chụp ngoài trời, cùng kiểu ảnh màu. Đáp án đúng là ảnh của đoạn năm (bé đã thấy ở phần Đọc); ba ảnh sai là ảnh mới, trừ `q4_autumn` mượn từ Discoverer: người duyệt xem đáp án có nổi lên vì "quen" không, nếu có thì đổi `q4_wet_dry` sang ảnh mưa nhiệt đới mới.
 
 #### option q4_wet_dry
 correct: true
@@ -694,11 +701,11 @@ image.alt.en: The same tree and hill in summer and in winter
 image.alt.vi: Cùng một cái cây trên đồi vào mùa hè và mùa đông
 hint.en: Look for a reason that works for one half of Earth but not the other.
 hint.vi: Em tìm lý do đúng với một nửa Trái Đất mà không đúng với nửa kia.
-explanation_correct.en: In July, the southern half leans away, so its sunlight comes in slanted.
+explanation_correct.en: In July, the southern half leans away, so it gets slanted sunlight.
 explanation_correct.vi: Tháng Bảy, nửa phía nam ngả ra xa Mặt Trời, nên nắng ở đó chiếu xiên.
-explanation_wrong.en: The answer is the lean. In July, the southern half leans away from the Sun.
-explanation_wrong.vi: Đáp án là độ ngả. Tháng Bảy, nửa phía nam ngả ra xa Mặt Trời.
-> DOK 3: "chọn lý do đúng nhất" (syllabus-progression mục 7), cần ghép bằng chứng (hai nước cùng một Trái Đất, cùng khoảng cách) với cơ chế. Ba lý do sai đều nghe hợp lý; mỗi `feedback` bác bằng một bằng chứng, không nói đáp án. Lựa chọn `q5_farther` là ý sai `seasons_from_distance`.
+explanation_wrong.en: The lean is the reason, because the southern half leans away in July.
+explanation_wrong.vi: Độ ngả là lý do, vì tháng Bảy nửa phía nam ngả ra xa.
+> K10: dựa trên đoạn một (ý đoán "lại gần Mặt Trời"), đoạn bốn (ngả ra xa thì mùa đông, nửa bên kia mùa hè) và `fact` (gần Mặt Trời nhất vào tháng Một, lúc đó là mùa đông ở nửa bắc). DOK 3: "chọn lý do đúng nhất" (syllabus-progression mục 7), cần ghép bằng chứng (hai nước cùng một Trái Đất, cùng khoảng cách) với cơ chế. Ba lý do sai đều nghe hợp lý; mỗi `feedback` bác bằng một bằng chứng, không nói đáp án. Lựa chọn `q5_farther` là ý sai `seasons_from_distance`.
 > Bốn hình cùng kiểu sơ đồ giấy cắt Trái Đất và Mặt Trời, cùng cỡ.
 
 #### option q5_lean
@@ -711,7 +718,7 @@ image.alt.vi: Trái Đất có nửa dưới ngả ra xa Mặt Trời
 
 #### option q5_farther
 correct: false
-feedback.en: Australia and Japan are on the same Earth, about the same distance from the Sun.
+feedback.en: Australia and Japan are about the same distance from the Sun.
 feedback.vi: Nước Úc và Nhật Bản cùng trên một Trái Đất, cách Mặt Trời gần như bằng nhau.
 label.en: Australia is farther from the Sun
 label.vi: Nước Úc ở xa Mặt Trời hơn
@@ -764,13 +771,13 @@ image.alt.en: Earth at two points of its orbit, tilted one way
 image.alt.vi: Trái Đất ở hai chỗ trên quỹ đạo, trục nghiêng về cùng một phía
 hint.en: Compare how far away the Sun is with the size of Earth.
 hint.vi: Em so xem Mặt Trời ở xa tới đâu, với Trái Đất to cỡ nào.
-explanation_correct.en: The tilt barely changes our distance from the Sun. It changes how directly sunlight hits.
-explanation_correct.vi: Trục nghiêng gần như không đổi khoảng cách tới Mặt Trời. Nó đổi góc nắng chiếu xuống.
+explanation_correct.en: The tilt barely changes our distance, so it cannot make summer hot. It changes how directly sunlight hits.
+explanation_correct.vi: Trục nghiêng gần như không đổi khoảng cách, nên nó không làm mùa hè nóng. Nó đổi góc nắng chiếu xuống.
 explanation_wrong.en: The Sun is very far away. A small tilt cannot bring us much closer.
 explanation_wrong.vi: Mặt Trời ở rất xa. Trục nghiêng một chút không đưa ta lại gần hơn bao nhiêu.
 feedback_true.en: Earth is tiny next to its distance from the Sun. Tilting moves us very little.
 feedback_true.vi: Trái Đất rất nhỏ so với khoảng cách tới Mặt Trời. Nghiêng đi chỉ dời ta một chút xíu.
-> DOK 3: bắt lỗi một lời giải thích "nghe có lý" (ý sai `tilt_brings_closer`, mức Scientist, khác ý sai của câu q6 Discoverer). Gợi ý chỉ cách nghĩ (so hai cỡ), không nói đáp án. `explanation_correct` hai câu, chín và sáu từ, đứng một mình được (thẻ ôn).
+> K10: dựa trên đoạn một (ý "lại gần Mặt Trời" không phải lý do), đoạn ba (mùa hè do nắng thẳng, ngày dài) và `fact` (gần Mặt Trời nhất lúc mùa đông ở nửa bắc). DOK 3: bắt lỗi một lời giải thích "nghe có lý" (ý sai `tilt_brings_closer`, mức Scientist, khác ý sai của câu q6 Discoverer). Gợi ý chỉ cách nghĩ (so hai cỡ), không nói đáp án. `explanation_correct` hai câu, chín và sáu từ, đứng một mình được (thẻ ôn).
 > [CẦN KIỂM] Khi nghiêng, một nửa Trái Đất lại gần Mặt Trời thêm nhiều nhất vài nghìn ki-lô-mét (bán kính Trái Đất khoảng sáu nghìn ba trăm bảy mươi ki-lô-mét), quá nhỏ so với khoảng một trăm năm mươi triệu ki-lô-mét tới Mặt Trời. Nguồn (chưa mở): NASA, "Earth Fact Sheet"; bài phân tích ý sai này: Philips, W. C. (1991), "Earth Science Misconceptions", The Science Teacher (nguồn đỡ một phần, cần chuyên môn xem).
 
 ## Câu hỏi mở
@@ -793,7 +800,7 @@ hints.2.en: Think about how long the days would be.
 hints.2.vi: Em nghĩ xem ngày sẽ dài hay ngắn.
 sample.en: Sunlight would hit each place the same way all year. Days would stay the same length. So summer and winter would almost disappear.
 sample.vi: Nắng sẽ chiếu xuống mỗi nơi như nhau suốt cả năm. Ngày sẽ dài như nhau. Vì vậy mùa hè và mùa đông gần như biến mất.
-> Câu hỏi mười hai từ; câu mẫu hai mươi ba từ (giới hạn bốn mươi). "almost" vì quỹ đạo không tròn hẳn. [CẦN KIỂM] Nếu trục không nghiêng, khác biệt theo mùa chỉ còn do khoảng cách đổi chút ít trong năm (nhỏ). Nguồn (chưa mở): NASA Space Place, như trên.
+> K10: dựa trên đoạn hai (trục nghiêng) và đoạn ba, bốn (nắng thẳng và ngày dài, nắng xiên và ngày ngắn). Câu hỏi mười hai từ; câu mẫu hai mươi ba từ (giới hạn bốn mươi). "almost" vì quỹ đạo không tròn hẳn. [CẦN KIỂM] Nếu trục không nghiêng, khác biệt theo mùa chỉ còn do khoảng cách đổi chút ít trong năm (nhỏ). Nguồn (chưa mở): NASA Space Place, như trên.
 
 #### point open_same_light
 text.en: Same sunlight all year
@@ -809,7 +816,7 @@ text.vi: Gần như không có hè, đông
 
 ## Từ vựng
 
-> Bốn từ core (axis, tilt, hemisphere, equator; Scientist bốn tới năm), hai từ thêm (season, slant). Sáu từ, trong khoảng bốn tới tám. Cả sáu đều in đậm một lần ở phần Đọc. Trang Từ vựng cuối phần Đọc chỉ liệt kê từ core.
+> Bốn từ core (axis, tilt, hemisphere, equator; Scientist ba tới năm), không từ thêm. Bốn từ, trong khoảng bốn tới tám. Cả bốn in đậm một lần ở phần Đọc. Trang Từ vựng cuối phần Đọc chỉ liệt kê từ core.
 
 ### axis
 id: d9746253-5bbf-4093-af31-4dc78a2bd7a4
@@ -856,28 +863,7 @@ image.brief: Dùng lại hình `q1_equator`.
 image.alt.en: Earth with a band around its middle
 image.alt.vi: Trái Đất có một dải chạy quanh chính giữa
 
-### season
-id: 6f26ac1b-50e5-4768-ac5b-21564f55d364
-tier: extra
-term.en: season
-term.vi: mùa
-example.en: Each season brings different weather.
-example.vi: Mỗi mùa mang tới một kiểu thời tiết khác.
-image.brief: Dùng lại hình `read_p1`.
-image.alt.en: The same tree and hill in summer and in winter
-image.alt.vi: Cùng một cái cây trên đồi vào mùa hè và mùa đông
-
-### slant
-id: a9f03420-6bc3-45d0-a686-69812d4e731f
-tier: extra
-term.en: slant
-term.vi: chiều xiên
-example.en: Winter sunlight comes in at a slant.
-example.vi: Nắng mùa đông chiếu xiên.
-image.brief: Dùng lại hình `q3_slant`.
-image.alt.en: Sunlight coming in low and slanted
-image.alt.vi: Nắng chiếu thấp và xiên
-> "tilt" và "slant" đều dịch là nghiêng; VI giữ "nghiêng" cho trục và "xiên" cho nắng để bé không lẫn.
+> SK-133 (08/12): bỏ hai khối từ thêm `season` (id `6f26ac1b-50e5-4768-ac5b-21564f55d364`) và `slant` (id `a9f03420-6bc3-45d0-a686-69812d4e731f`) để K14 còn bốn. "season" đã là từ của Discoverer *Hệ Mặt Trời* bài 2; "slant" còn dùng như từ thường ở đoạn bốn và lựa chọn `q3_slant`. VI giữ "nghiêng" cho trục và "xiên" cho nắng để bé không lẫn.
 
 ## Thưởng
 
@@ -907,13 +893,13 @@ image.alt.vi: Mặt Trời trên biển và băng lúc nửa đêm
 
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
-| `read_p1` | đoạn một, hình câu q5 (ẩn), từ `season` | 3 |
+| `read_p1` | đoạn một, hình câu q5 (ẩn) | 2 |
 | `read_p2` | đoạn hai, hình câu q3 (ẩn), hình câu q6 (hiện) | 3 |
 | `read_p5` | đoạn năm, lựa chọn `q4_wet_dry` | 2 |
 | `read_think_faster` | Dừng lại nghĩ, thẻ `arrange_warm` (bản vuông) | 2 |
 | `q1` (con quay) | hình câu q1 (ẩn), từ `tilt` | 2 |
 | `q1_axis`, `q1_equator`, `q1_hemisphere` | thẻ từ q1, từ vựng cùng tên | 2 mỗi ảnh |
-| `q3_slant` | lựa chọn q3, từ `slant` | 2 |
+| `q3_slant` | lựa chọn q3 | 1 |
 | `exp_pred_*` | Dự đoán, Quan sát (cùng key đuôi) | 2 mỗi ảnh |
 | còn lại | một chỗ | 1 |
 
@@ -921,12 +907,12 @@ image.alt.vi: Mặt Trời trên biển và băng lúc nửa đêm
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` ×2 (`prior_knowledge`) + `single_choice` w3 (`recall_from.kind: lesson`, bài 3; thêm 02/12, `id` trống, chạy `ids`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, hai `think`, một `fact` ở đoạn bốn, sáu từ in đậm, trong đó `**tilted**{tilt}`), `word_list` (`new_words`, bốn từ core). Chơi: `arrange_board` `row` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt). Thí nghiệm: `home_experiment` (bốn đồ dùng trong thư viện, ba Dự đoán, bốn bước, `adult.*` ở bước hai, ba, ba Quan sát). Quiz: `fill_blank_bank`, `single_choice` ×3 (bốn lựa chọn), `multi_choice` (năm lựa chọn, hai đúng), `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `midnight_sun`.
+- **Block và format:** Khởi động `true_false` ×2 (`prior_knowledge`) + `single_choice` w3 (`recall_from.kind: lesson`, bài 3; thêm 02/12, `id` trống, chạy `ids`). Đọc: `read_passage` (`read`, năm đoạn, `stop.after: 3`, hai `think`, một `fact` ở đoạn bốn, bốn từ in đậm: axis, `**tilted**{tilt}`, hemisphere, equator; không còn từ in đậm ở đoạn một), `word_list` (`new_words`, bốn từ core; không còn khối từ `season`, `slant`). Chơi: `arrange_board` `row` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt). Thí nghiệm: `home_experiment` (bốn đồ dùng trong thư viện, ba Dự đoán, bốn bước, `adult.*` ở bước hai, ba, ba Quan sát). Quiz: `fill_blank_bank`, `single_choice` ×3 (bốn lựa chọn), `multi_choice` (năm lựa chọn, hai đúng), `true_false` lời Na. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `midnight_sun`.
 - **Fixture toàn đường:** bài này dùng được làm fixture SK-101 (đủ ba block, có Dừng lại nghĩ, có `fact`, có `{key}`). Build cần `--min-app-version 0.4.0`.
 - **Tham chiếu:** `misconception: seasons_from_distance` (q5), `tilt_brings_closer` (q6) → `_topic.md` (thêm 02/12, `id` trống, chạy `ids` cho `_topic.md` trước bài). Không có `recall_from.lesson`. Ảnh mượn: `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (`surface`), `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam` (`q4_summer`), `he-mat-troi/trai-dat-tu-quay-ngay-va-dem` (`q3_autumn`).
 - **Dùng lại hình của phần tử con mới:** brief "Dùng lại hình `read_p1`", `read_p2`, `read_p5`, `read_think_faster`, `q1`, `exp_pred_*` trỏ tới key của `#### paragraph`, `#### think`, `#### predict` và câu q1. Cần `images search` hiểu các key này (khoá ảnh đầy đủ có thể là `learn.read.read_p1`, `experiment.exp_pred_bigger`…); nếu chưa, dev báo để biên tập đổi cách viết.
-- **Màn Chơi, ví dụ để kiểm:** ô một có sẵn "Tilted axis". Bản đặt sai cho lần kiểm tra một: đổi chỗ `arrange_high` và `arrange_packed` → hai ô đó trả thẻ về kho, ô hai, năm, sáu khoá; bé bấm loa ở `arrange_packed` nghe "Light from high up hits directly. What does that do to its patch?". Lần hai đặt đúng → `messages.done`.
-- **Số từ (đếm tay lại 02/12, máy đếm lại):** năm đoạn 42 · 50 · 49 · 54 · 43 = 238 (150–250); ký tự mỗi đoạn EN tối đa khoảng 281 (đoạn bốn), VI tối đa khoảng 270 (đoạn hai); đoạn năm khoảng 246 EN, 212 VI sau khi rút (SK-102), ios-dev đo lại trên iPhone 16 bật VI (bỏ `**`, `{key}`); `alt.en` mọi hình ≤ 10 từ (sửa bảy chỗ `alt_words_en` 02/12); câu Dừng lại nghĩ 13; lựa chọn tối đa 4; mục tiêu thí nghiệm 6; bước dài nhất 21 (gồm `adult`); giải thích 34; câu hỏi mở 12; câu mẫu 23; ý dài nhất 5. Câu EN dài nhất 15 từ (`feedback` của `q5_farther`).
-- **Ghép ý chính ở Tổng kết:** `KeyPointPictures.match` chưa đọc `read_passage`. Đề xuất: lấy câu đầu mỗi đoạn làm "nhãn cộng câu chính" để ghép; khi đó ý một ↔ đoạn hai, ý hai ↔ đoạn ba, ý ba ↔ đoạn một (cùng "closer", "sun", "earth"). Cần dev hoặc ios-dev chốt.
+- **Màn Chơi, ví dụ để kiểm:** ô một có sẵn "The axis is tilted" (SK-133, trước là "Tilted axis"). Bản đặt sai cho lần kiểm tra một: đổi chỗ `arrange_high` và `arrange_packed` → hai ô đó trả thẻ về kho, ô hai, năm, sáu khoá; bé bấm loa ở `arrange_packed` nghe "Light from high up hits directly. What does that do to its patch?". Lần hai đặt đúng → `messages.done`.
+- **Số từ (đếm tay 08/12, máy đếm lại):** năm đoạn 39 · 42 · 47 · 44 · 45 = 217 (150–250); ký tự mỗi đoạn EN tối đa khoảng 250 (đoạn ba), VI tối đa khoảng 245 (đoạn năm); trước SK-133 là 281 và 270; ios-dev đo lại trên iPhone 16 bật VI (bỏ `**`, `{key}`); `alt.en` mọi hình ≤ 10 từ (sửa bảy chỗ `alt_words_en` 02/12); câu Dừng lại nghĩ 13; lựa chọn tối đa 4; mục tiêu thí nghiệm 6; bước dài nhất 21 (gồm `adult`); giải thích 34; câu hỏi mở 12; câu mẫu 23; ý dài nhất 5. Câu EN dài nhất 15 từ (`feedback` của `q5_farther`).
+- **Ghép ý chính ở Tổng kết:** `KeyPointPictures.match` chưa đọc `read_passage`. Đề xuất: lấy câu đầu mỗi đoạn làm "nhãn cộng câu chính" để ghép; khi đó ý một ↔ đoạn hai, ý hai ↔ đoạn ba, ý ba ↔ đoạn một (cùng "closer", "sun", "earth"). Cần dev hoặc ios-dev chốt. SK-133: ý một vẫn ↔ đoạn hai, ý hai ↔ đoạn ba, ý ba ↔ đoạn một (nay ghép theo "season", "come" ở câu đầu đoạn một, không còn theo "closer", "sun", "earth").
 - **Giọng đọc:** VI không chữ số, không ký hiệu; nghe thử "ba mươi xăng-ti-mét", "Ca-na-đa", "bán cầu", "xích đạo". EN nghe thử "hemisphere", "equator", "thirty centimetres". Dấu chấm than ở `fact` đoạn bốn và thẻ thưởng.
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** imaginary, axis, tilted, hemisphere, equator, slant, packed, patch, overhead, Australia, Japan, Canada, Vietnam, torch, centimetres, squared paper, midnight, Pole.
