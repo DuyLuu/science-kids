@@ -1,6 +1,6 @@
 # SK-134 · Lô D2 Discoverer: viết lại #2 *Khủng long* và #3 *Hô hấp* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: done (tester 08/12, vòng 2) · Ngày: 2026-12-08 · Phụ trách: content-editor (C: *Khủng long* 5 bài + `_topic.md`; D: *Hô hấp* 4 bài + `_topic.md`) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test, gồm test chữ `ho-hap/01`, `03`) · Tester: tester
+Trạng thái: done `29cedbd` (tester 08/12, vòng 2) · Ngày: 2026-12-08 · Phụ trách: content-editor (C: *Khủng long* 5 bài + `_topic.md`; D: *Hô hấp* 4 bài + `_topic.md`) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test, gồm test chữ `ho-hap/01`, `03`) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, phân loại 4 bậc); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8; `docs/audit/sk-125-mau-truoc-sau.md` bài 2 (bản mẫu bài trăng Discoverer, Duy gật 07/12); `docs/audit/sk-125-ra-mau-discoverer.md`; SK-131 (lô D1, cách làm và bài học); `content/discoverer/khung-long/_topic.md`, `content/discoverer/ho-hap/_topic.md`; SK-128, SK-135 (miễn bằng `>`, cảnh báo K8).
 
 ## Mục tiêu

@@ -1,6 +1,6 @@
 # SK-133 · Lô 2 Scientist: viết lại #1 *Hệ Mặt Trời và trọng lực* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: done (tester 08/12, vòng 2) · Ngày: 2026-12-08 · Phụ trách: content-editor (A: bài 1–4 + `_topic.md`; B: bài 5–8) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done `e390a26` (tester 08/12, vòng 2) · Ngày: 2026-12-08 · Phụ trách: content-editor (A: bài 1–4 + `_topic.md`; B: bài 5–8) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, phân loại 4 bậc, luật ghép câu đầu đoạn cuối 6.2); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8 (SK-127); `docs/audit/sk-125-ra-mau-scientist.md` (bài 03 nằm trong đợt rà mẫu); `docs/audit/sk-125-mau-truoc-sau.md` bài 1 (giọng mẫu Scientist, Duy gật 07/12); SK-130 (lô 1 Scientist, cách làm và bài học); `content/scientist/he-mat-troi-va-trong-luc/_topic.md`; SK-128 (`content-cli terms`, cảnh báo `rubric_*`), SK-129 (trần ký tự), SK-135 (miễn bằng dòng `>`, cảnh báo K8).
 
 ## Mục tiêu

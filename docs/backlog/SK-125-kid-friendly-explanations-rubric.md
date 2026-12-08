@@ -1,6 +1,6 @@
 # SK-125 · Giải thích cho trẻ: nguyên tắc "học sinh lớp 5", rubric K1–K16, rà mẫu, bài mẫu trước/sau
 
-Trạng thái: **giai đoạn 1 done `4806a59`** (07/12, Duy "Đúng, sửa hàng loạt") · **giai đoạn 2 in_progress**: bước 0 xong (SK-126 `5320488`, SK-127 `fcefa58`, SK-128 + SK-129 `7dd9a71`), lô 1 xong (SK-130 `87c40a0`, SK-131 `100c039`); 13/164 bài; kế: lô Scientist #1, lô D2 Discoverer #2 + #3 · Ngày: 2026-12-07 · Phụ trách: pm (triết lý, rubric, điều phối), content-editor (rà mẫu, bài mẫu) · Tester: pm nghiệm thu giai đoạn 1 (chỉ tài liệu, không có gì để chạy); tester từ giai đoạn 2
+Trạng thái: **giai đoạn 1 done `4806a59`** (07/12, Duy "Đúng, sửa hàng loạt") · **giai đoạn 2 in_progress**: bước 0 xong (SK-126 `5320488`, SK-127 `fcefa58`, SK-128 + SK-129 `7dd9a71`), lô 1 xong (SK-130 `87c40a0`, SK-131 `100c039`); lô 2 xong 08/12 (SK-133 `e390a26`, SK-134 `29cedbd`; kèm SK-132 `e91cb76`, SK-135 `503c519`); **30/164 bài**; kế: lô 3 Scientist #3, lô D3 Discoverer #4 + #5 · Ngày: 2026-12-07 · Sửa: 2026-12-08 · Phụ trách: pm (triết lý, rubric, điều phối), content-editor (rà mẫu, bài mẫu) · Tester: pm nghiệm thu giai đoạn 1 (chỉ tài liệu, không có gì để chạy); tester từ giai đoạn 2
 Nguồn: Duy 07/12 (nguyên văn dưới); [docs/learning-philosophy.md](../learning-philosophy.md) mục 1.3, 3.2, 3.3, 4, 6; `content/TEMPLATE.md` mục A; `syllabus-progression.md` mục 7, 8; bài `content/scientist/cac-vi-sao-va-vu-tru/01-sao-sinh-ra-va-chet-di.md`.
 
 > Duy 07/12, sau khi đọc bài trên máy thật: "cần review lại tất những bài học, đặc biệt là bên discover vs scientist. t thấy những giải thích, cách dẫn dắt đang khó hiểu? phải đặt vô ngữ cảnh là cho trẻ em, phải update vô philosophy là ngữ cảnh là có giải thích những thứ phức tạp cho học sinh lớp 5. cách dẫn truyện, xây dựng quiz, nội dung được đưa ra phải phù hợp."
@@ -108,6 +108,28 @@ Ticket đã mở (07/12):
   - tự chấm của content-editor lạc quan (bài 04 tự chấm 0/16 vẫn trượt K8) → giữ tester chấm lại 2 bài mỗi lô; thêm cảnh báo máy K8 (nợ SK-128);
   - một lô Scientist 8 bài: TTS VI ~1,5 giờ, check-pack + check-bundle ~55 phút khi máy thiếu swap; mỗi lượt nên gom các lô vào **một** lần build;
   - trần ký tự 260/260 dư thật ~30 pt trên iPhone 16, có thể nới nhẹ sau nếu cần (chưa đổi).
+
+### Kết quả lượt 08/12 (lô 2)
+| Ticket | Commit | Ghi chú |
+| --- | --- | --- |
+| [SK-135](SK-135-content-cli-rubric-exemptions-k8.md) nợ SK-128 | `503c519` | miễn bằng `> K1:`/`> K3:`/`> K16:`/`> K8:` hoặc dòng `>` nhắc tên mã; mã K8 `rubric_key_point_name` (warning); npm test 722 → 731 |
+| [SK-132](SK-132-red-tests-after-sk124.md) test đỏ | `e91cb76` | PlayPack, WordFitLayout, LessonCovers không còn ghim số/sha theo gói |
+| [SK-133](SK-133-rewrite-scientist-1-solar-system-gravity.md) Scientist #1 (8 bài) | `e390a26` | tester 2 vòng (fit bài 05 đoạn 5) |
+| [SK-134](SK-134-rewrite-discoverer-2-3-dinosaurs-breathing.md) Discoverer #2 + #3 (9 bài) | `29cedbd` | tester 2 vòng (4 UI test cũ chưa theo bảng kéo SK-117); `non-concept-words-en.txt` nhận nhãn nhiều từ |
+
+- **Bài đã sửa: 30 / 164** (Scientist 16/67, Discoverer 14/97). Explorer chưa soi.
+- **Rubric trước → sau** (tự chấm; tester chấm đủ 6 bài, soát K8 11 bài, K5 17/17, K10 nhanh 10 bài): Scientist #1 68/128 → 1/128 (K11 nhẹ bài 01 `q4_none`); *Khủng long* 40/80 → 0/80; *Hô hấp* 30/64 → 0/64.
+- **K14 máy:** Scientist #1 6·5·4·7·3·2·2·4 → 4·4·3·4·2·2·2·4 (vượt trần 3 → 0); *Khủng long* 4·3·4·5·6 → 4·3·3·3·3 (bài 01 còn 4 vì `fern`, `mammoth`, pm nhận); *Hô hấp* 1·4·7·2 → 1·3·3·2.
+- **Cảnh báo máy ba chủ đề (HEAD → sau):** `rubric_axis_question` 17 → 0, `rubric_lead_sentence` 23 → 0 (3 chỗ miễn có lý do), `rubric_sentence_length` 23 → 0, `rubric_term_ceiling` 9 → 1 (đã nhận), `rubric_number_density` 2 → 0, `read_paragraph_chars` 6 → 0, `hint_too_long` 3 → 0, `rubric_key_point_name` 0 → 0. `age_words_en` lên 44 ở bản nháp đầu (giải thích, gợi ý quá dài) rồi về 0 trước TTS.
+- **TTS:** EN 485, VI 480 clip mới (Scientist #1 256 / 250, *Khủng long* 137 / 136, *Hô hấp* 92 / 94); VI Scientist chạy 203 phút vì máy đầy swap. Khoảng 60 clip VI mới còn cờ (`cho-duy.md` mục 8).
+- **Ảnh:** 1 ảnh thật mới (táo, Commons, public domain), 1 ảnh CC0 chép từ mục có sẵn (`q2_sky`, hết nợ `image_reuse_target_missing`), 1 hình giấy cắt mới (`q5_only_moon`); gỡ 2 hình giấy cắt, 1 ảnh own (`ribs`), 13 khoá ảnh mồ côi. Lệch khung 0.
+- **Gói:** phẳng `38b2872f7752`, tách `005edad8ddf5`; check-pack (phẳng, remote), check-bundle, dry-run exit 0. iPhone 16: fit Scientist #1 40/40 đoạn (gap nhỏ nhất 30,3 pt).
+- **Bài học cho lô sau:**
+  - tester chấm lại **trước TTS** bắt được lỗi nặng ở 4/6 bài (K5 nhiều nhất: thiếu câu hỏi dẫn, ô/đoạn cuối không trả lời câu hỏi trục). Giữ nhịp này; content-editor tự soát K5 từng bài;
+  - bản nháp đầu hay viết giải thích quá 15 từ (Scientist) hay 10 từ (Discoverer): content-editor đếm từ `explanation_*`, `hint`, `feedback` trước khi giao;
+  - dòng `>` mở bằng `K<số>:` là lệnh miễn máy; ghi chú viết `> Soát K…`;
+  - fit: đoạn EN 247 / VI 256 vẫn có thể tràn tuỳ chỗ xuống dòng; đoạn sát 250 nên đo trước;
+  - bỏ từ vựng ở chủ đề trước thì kiểm `same_as` của chủ đề sau (`palaeontologist` ở *Đá và đất* còn trỏ ảnh *Khủng long*).
 
 Lô Discoverer chia lại (pm 07/12): lô đầu của bảng dưới (#1 + #2 + #3) tách thành lô D1 = #1 (SK-131), lô D2 = #2 + #3. Lý do: lượt đầu kiểm cả quy trình (bước 0, pipeline, test) nên giữ lô nhỏ; chủ đề #1 nằm trong bundle đóng sẵn (SK-123) nên sửa sớm.
 

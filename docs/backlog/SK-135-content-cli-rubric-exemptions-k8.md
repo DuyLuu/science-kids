@@ -1,6 +1,6 @@
 # SK-135 · `content-cli validate`: miễn `rubric_lead_sentence`/`rubric_number_density` bằng dòng `>` + cảnh báo K8 cho ý chính (nợ SK-128)
 
-Trạng thái: done (tester 08/12) · Ngày: 2026-12-08 · Phụ trách: dev · Tester: tester
+Trạng thái: done `503c519` (tester 08/12) · Ngày: 2026-12-08 · Phụ trách: dev · Tester: tester
 Nguồn: SK-128 mục "Nợ"; SK-130, SK-131 "Quyết định đã ghi" (9 chỗ pm miễn bằng dòng `>`); tester SK-131 (K8 `be-mat-trai-dat/04` ý 2); `docs/learning-philosophy.md` mục 6.2 (K8).
 
 ## Mục tiêu

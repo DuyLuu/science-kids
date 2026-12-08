@@ -1,6 +1,6 @@
 # SK-132 · Nợ test đỏ: `PlayPackTests` (2), `WordFitLayoutTests` (1) nghi từ SK-124; `LessonCoversTests` từ SK-120
 
-Trạng thái: done (tester 08/12) · Ngày: 2026-12-07 · Phụ trách: tester (xác nhận nguyên nhân) → ios-dev (sửa test) · Tester: tester
+Trạng thái: done `e91cb76` (tester 08/12) · Ngày: 2026-12-07 · Phụ trách: tester (xác nhận nguyên nhân) → ios-dev (sửa test) · Tester: tester
 
 > pm 07/12: tên ticket giữ "nghi từ SK-124" để tra cứu, nhưng nguyên nhân thật không phải SK-124: `PlayPackTests` đỏ từ SK-117 (mọi bài có Chơi), `WordFitLayoutTests` ghim số câu `fill_blank_bank` theo gói cũ, `LessonCoversTests` ghim sha ảnh bìa trước SK-120.
 Nguồn: SK-124 (bundle còn 4 chủ đề đóng sẵn: Explorer #1, Discoverer #1, #2, Scientist #1; phần còn lại ở `content/.build/pack-split/remote`); SK-120 (ảnh sang WebP, đổi hash ảnh bìa); phiên chính 07/12.
