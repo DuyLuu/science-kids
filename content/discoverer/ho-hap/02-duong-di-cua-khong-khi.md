@@ -25,12 +25,14 @@ vi: Em kể được không khí đi tới phổi như thế nào.
 ## Ý chính
 1.en: Air goes in through your nose or mouth.
 1.vi: Không khí đi vào qua mũi hoặc miệng.
-2.en: Then it goes down a tube called the windpipe.
-2.vi: Rồi không khí đi xuống một cái ống gọi là khí quản.
-3.en: The windpipe takes air to your lungs, in your chest.
-3.vi: Khí quản đưa không khí vào hai lá phổi trong lồng ngực.
+2.en: Then air goes down a tube in your neck. We call it the windpipe.
+2.vi: Rồi không khí đi xuống một cái ống ở cổ. Mình gọi nó là khí quản.
+3.en: Air goes down into your chest. It fills your two lungs.
+3.vi: Không khí đi xuống lồng ngực. Nó làm đầy hai lá phổi.
 > [CẦN KIỂM] Sách Tự nhiên và Xã hội lớp hai (biên tập nhớ) kể thêm "phế quản" giữa khí quản và phổi. Bài nói "hai ống nhỏ hơn" ở ô Khí quản, chưa dùng tên "phế quản" (bảng Tên gọi ở `_topic.md`). Chuyên môn quyết có thêm tên này vào chữ VI không.
-> Ba ý đi theo đường của không khí, từ chỗ nhìn thấy được (mũi, miệng), tới chỗ sờ được (khí quản ở cổ), tới chỗ ẩn bên trong (phổi sau xương sườn).
+> Ba ý đi theo đường của không khí, từ chỗ nhìn thấy được (mũi, miệng), tới chỗ sờ được (khí quản ở cổ), tới chỗ ẩn bên trong (phổi trong lồng ngực).
+> SK-134 (08/12, nháp AI): ý hai đổi theo K8 (trước: "Then it goes down a tube called the windpipe." với "called" làm phần chính): câu đầu tả ý ("một cái ống ở cổ"), tên đứng sau ("We call it the windpipe."), như bản đạt của *Bề mặt Trái Đất* bài 4. Ý ba đổi theo K8 (trước hai thuật ngữ trong một câu: windpipe, lungs): mỗi ý một thuật ngữ mới; che "lungs" vẫn còn "không khí đi xuống lồng ngực, làm đầy hai ... ". Ý một giữ.
+> K1–K16 (SK-134, 08/12): bài 02 tự chấm 0/16 sau sửa (trước: 8/16 trượt, 6 nặng: K1, K3, K5, K8, K10, K14; xếp "dựng lại" theo số nặng, làm ở mức viết lại chữ, bỏ 2 từ vựng, thêm 1; giữ thứ tự ô, ảnh, Chơi, đáp án và lựa chọn quiz). K14 tay = 3 (windpipe, lungs, food pipe; mũi, miệng, cổ, ngực, bụng, dạ dày là từ thường; "ribs", "nostril", "muscle" bỏ khỏi chữ bài này, xem Từ vựng). K4: ống hút gấp khúc (khí quản), miếng bọt biển đầy rồi nhỏ lại (phổi), cái lồng (xương quanh ngực). K10: q1 (phổi trong lồng ngực: ô Lungs), q2 (mũi, khí quản, thực quản: ô 1, 2, 4), q3 (thở bằng miệng bỏ qua mũi: ô Nose), q4, q5 (phổi đầy rồi nhỏ lại, ngực to ra: ô Lungs ví dụ một, hai), q6 (bụng phình, không khí vào phổi: ô Food and air). K13: có lý do ("nên", "vì") hay so sánh của bài. K15: ≤ 3 ví dụ mỗi ô. K16: không số.
 
 ## Khởi động
 
@@ -53,10 +55,10 @@ image.alt.vi: Cái ao có lá to
 > Theo hình designer chọn (SK-036, designer 10/11): dùng lại ảnh cái ao của bài một chủ đề *Bề mặt Trái Đất*, không tìm ảnh mới. `alt` tả đúng ảnh đó (lá to trên mặt ao), không thấy con vật nào, nên không lộ đáp án.
 hint.en: Remember the Animals card in the last lesson.
 hint.vi: Em nhớ lại ô Con vật ở bài trước nhé.
-explanation_correct.en: A carp's gills are just behind its head.
-explanation_correct.vi: Mang cá chép nằm ngay sau phần đầu.
-explanation_wrong.en: A carp lives in water and breathes with gills.
-explanation_wrong.vi: Cá chép sống dưới nước, thở bằng mang.
+explanation_correct.en: A carp lives in water, so it breathes with gills.
+explanation_correct.vi: Cá chép sống dưới nước, nên thở bằng mang.
+explanation_wrong.en: Cats and sparrows live on land. They have no gills.
+explanation_wrong.vi: Mèo và chim sẻ sống trên cạn. Chúng không có mang.
 > Ba con vật quen, ba nơi sống (trên cạn, trên trời, dưới nước), ba ảnh đã có từ bài một.
 #### option w1_cat
 correct: false
@@ -111,11 +113,16 @@ feedback_false.vi: Trong người, không khí được làm ấm lên.
 
 ## Học
 
+> Câu hỏi trục: Where does the air go when we breathe in? · Không khí mình hít vào đi đâu?
+> SK-134 (08/12, nháp AI): câu chính bốn ô viết lại (K1, K3: không thuật ngữ mới trong câu chính; "windpipe", "food pipe" đứng sau lời tả), ≤ 3 ví dụ mỗi ô (K15), thứ tự ô giữ. Ô 1 đặt câu hỏi dẫn ("where does the air go next?"), ô 4 trả lời ("không khí đi vào phổi, thức ăn xuống dạ dày").
+> Ghép ý chính (đếm tay, `validate --key-points` xác nhận): ý 1 ↔ ô 1 (5 từ: air, goe, through, nose, mouth), ý 2 ↔ ô 2 (6: air, goe, down, tube, neck, windpipe), ý 3 ↔ ô 3 (4: lung, air, fill, chest). Ô 4 chung với ý 3 ba từ (air, goe, lung), thấp hơn ô 3; ô 4 không ghép ý nào.
+> Không dùng "muscle", "ribs", "nostril" ở bài này (K14): "một bộ phận dưới phổi kéo xuống" (thay "một cơ"), "xương quanh ngực" (thay "xương sườn"), bỏ ví dụ "hai lỗ mũi" (thay `nostril`).
+>
 > Bốn ô, theo đường đi của không khí, rồi tới ô sửa misconception chính:
-> - Mũi (ý chính một): lối vào, làm ấm, làm sạch;
-> - Khí quản (ý chính hai): ống ở cổ, thức ăn đi ống khác;
-> - Phổi (ý chính ba): trong lồng ngực, căng lên khi hít vào;
-> - Thức ăn và không khí: thức ăn xuống dạ dày, không khí vào phổi; bụng nhấp nhô vì một cơ dưới phổi (`air_goes_to_belly`).
+> - Mũi (ý chính một): lối vào; mũi làm ấm, giữ bụi; miệng cũng đưa khí vào;
+> - Khí quản (ý chính hai): ống ở cổ, giống ống hút gấp khúc, chia hai ống nhỏ;
+> - Phổi (ý chính ba): trong lồng ngực, như bọt biển đầy rồi nhỏ lại;
+> - Thức ăn và không khí: thức ăn xuống dạ dày bằng thực quản, không khí vào phổi; bụng nhấp nhô vì một bộ phận dưới phổi kéo xuống (`air_goes_to_belly`).
 >
 > Bốn hình là bốn bản tô màu của cùng một sơ đồ đường thở tự vẽ (Quy ước hình ở `_topic.md`, mục hai), không có chữ. Tên gọi nằm ở nhãn ô và câu.
 
@@ -131,78 +138,74 @@ complete_when: all_seen
 label.en: Nose
 label.vi: Mũi
 color: cham
-sentence.en: Your nose warms the air and cleans it.
-sentence.vi: Mũi làm ấm không khí và làm sạch không khí.
+sentence.en: Air goes in through your nose or mouth.
+sentence.vi: Không khí đi vào qua mũi hoặc miệng.
 image.brief: [hình vẽ] Sơ đồ đường thở gốc của bài (thân trên một bạn nhỏ nhìn thẳng; xem Ghi chú cho hoạ sĩ), bản tô màu mũi: lỗ mũi và khoang mũi tô xanh chàm đậm, mọi phần khác nhạt; không có chữ, không có mũi tên.
 image.alt.en: A body drawing with the nose coloured
 image.alt.vi: Hình vẽ cơ thể, tô màu phần mũi
-examples.1.en: air goes in through two nostrils
-examples.1.vi: không khí đi vào qua hai lỗ mũi
-examples.2.en: tiny hairs catch dust
-examples.2.vi: lông mũi giữ bụi lại
-examples.3.en: it is wet inside, so dirt sticks
-examples.3.vi: bên trong mũi ẩm, nên bụi bẩn dính lại
-examples.4.en: your mouth can help, too
-examples.4.vi: miệng cũng giúp em thở được
+examples.1.en: tiny hairs in your nose catch dust
+examples.1.vi: lông mũi nhỏ li ti giữ bụi lại
+examples.2.en: your nose warms the air, too
+examples.2.vi: mũi còn làm ấm không khí
+examples.3.en: so, where does the air go next?
+examples.3.vi: vậy không khí đi tiếp đâu?
 > [CẦN KIỂM] Lông mũi và lớp nhầy ẩm trong mũi giữ lại bụi; mũi làm ấm và làm ẩm không khí. Sách lớp hai có câu "vì sao nên thở bằng mũi" (biên tập nhớ). Bài không khuyên "không được thở bằng miệng".
+> SK-134: câu chính mở bằng điều bé tự thấy (không khí vào qua mũi hoặc miệng, cũng là ý chính một); bỏ "two nostrils" (từ `nostril`, K14), "it is wet inside, so dirt sticks" (trùng ví dụ một) và "your mouth can help" (nay nằm trong câu chính; câu q3 thở bằng miệng dựa vào đây và ví dụ một, hai). Ví dụ ba là câu hỏi dẫn (K5) nối sang ô Khí quản.
 
 #### group explore_windpipe
 label.en: Windpipe
 label.vi: Khí quản
 color: vang_hoe
-sentence.en: The windpipe is a tube in your neck.
-sentence.vi: Khí quản là một cái ống ở cổ em.
+sentence.en: Next, air goes down a tube in your neck.
+sentence.vi: Tiếp theo, không khí đi xuống một cái ống ở cổ em.
 image.brief: [hình vẽ] Cùng sơ đồ đường thở gốc, bản tô màu khí quản: ống khí quản ở cổ và hai ống nhỏ ở cuối tô vàng hoe đậm, mọi phần khác nhạt; không có chữ, không có mũi tên.
 image.alt.en: A body drawing with the windpipe coloured
 image.alt.vi: Hình vẽ cơ thể, tô màu khí quản
 examples.1.en: touch the front of your neck
 examples.1.vi: em sờ nhẹ phía trước cổ
-examples.2.en: it has hard rings
-examples.2.vi: ống có những vòng cứng
+examples.2.en: like a bendy straw, it has rings
+examples.2.vi: như ống hút gấp khúc, ống này có những vòng
 examples.3.en: it splits into two smaller tubes
 examples.3.vi: cuối ống chia thành hai ống nhỏ hơn
-examples.4.en: food goes down another tube
-examples.4.vi: thức ăn đi xuống một ống khác
 > [CẦN KIỂM] Khí quản có những vòng sụn hình chữ C; sờ nhẹ phía trước cổ thấy được (biên tập nhớ). Hai ống nhỏ là phế quản (ý chính hai).
-> Ví dụ bốn chuẩn bị ô Thức ăn và không khí và các lựa chọn thực quản, dạ dày ở Quiz.
+> [CẦN KIỂM] So sánh mới (K4, ý "ống thở nằm bên trong"): ống hút gấp khúc có các nếp giữ cho ống không bị bẹp, khí quản có vòng sụn giữ cho ống luôn mở. Chỗ khác thật: vòng sụn cứng hơn nếp nhựa, và khí quản không gấp được; chữ cho trẻ chỉ so "có vòng", không nói công dụng của vòng.
+> SK-134: câu chính tả ý bằng lời thường, tên "windpipe" nằm ở nhãn và ý chính hai (K3); bỏ "it has hard rings" (gộp vào ví dụ hai, thêm so sánh) và "food goes down another tube" (chuyển sang ô Thức ăn và không khí, nơi có tên "food pipe"); còn 3 ví dụ.
 
 #### group explore_lungs
 label.en: Lungs
 label.vi: Phổi
 color: do_son
-sentence.en: Your two lungs are in your chest.
-sentence.vi: Hai lá phổi nằm trong lồng ngực em.
+sentence.en: Air fills two soft parts inside your chest.
+sentence.vi: Không khí làm đầy hai túi mềm trong lồng ngực em.
 image.brief: [hình vẽ] Cùng sơ đồ đường thở gốc, bản tô màu phổi: hai lá phổi tô đỏ son dịu (không đỏ như máu), xương sườn vẽ mờ phía trước, mọi phần khác nhạt; không có chữ, không có mũi tên.
 image.alt.en: A body drawing with the lungs coloured
 image.alt.vi: Hình vẽ cơ thể, tô màu hai lá phổi
-examples.1.en: soft, like a sponge
-examples.1.vi: mềm và xốp như miếng bọt biển
-examples.2.en: your ribs keep them safe
-examples.2.vi: xương sườn che chở cho phổi
-examples.3.en: they fill up when you breathe in
-examples.3.vi: phổi căng lên khi em hít vào
-examples.4.en: they get smaller when you breathe out
-examples.4.vi: phổi nhỏ lại khi em thở ra
-> [CẦN KIỂM] So sánh phổi với miếng bọt biển (mềm, xốp, có rất nhiều chỗ chứa khí).
+examples.1.en: they fill like a sponge, then get smaller
+examples.1.vi: phổi đầy lên như bọt biển, rồi nhỏ lại
+examples.2.en: your chest gets bigger as they fill
+examples.2.vi: lồng ngực to ra khi phổi đầy lên
+examples.3.en: bones round your chest keep them safe
+examples.3.vi: những xương quanh ngực che chở cho phổi
+> [CẦN KIỂM] So sánh phổi với miếng bọt biển (mềm, xốp, có rất nhiều chỗ chứa khí): đầy lên khi hít vào, nhỏ lại khi thở ra. Chỗ khác thật: bọt biển hút nước thụ động, phổi nở ra nhờ lồng ngực rộng ra; chữ cho trẻ chỉ so "đầy lên rồi nhỏ lại", không nói cách phổi nở. "Xương quanh ngực" là các xương sườn (chữ "ribs" bỏ khỏi bài, K14); so sánh "cái lồng" ở lời giải thích q1.
+> SK-134: câu chính tả ý ("không khí làm đầy hai phần mềm trong lồng ngực"), tên "lungs" ở nhãn (K1, K3); ví dụ một gộp "mềm như bọt biển", "phổi căng lên khi hít vào", "nhỏ lại khi thở ra" (K15, K4); ví dụ hai nói lồng ngực to ra (câu q4); ví dụ ba còn xương che chở (câu q1).
 
 #### group explore_food_air
 label.en: Food and air
 label.vi: Thức ăn và không khí
 color: nau_dat
-sentence.en: Food goes to your stomach, and air to your lungs.
-sentence.vi: Thức ăn xuống dạ dày, còn không khí vào phổi.
+sentence.en: Air goes to your lungs, food goes to your stomach.
+sentence.vi: Không khí vào phổi, còn thức ăn xuống dạ dày.
 image.brief: [hình vẽ] Cùng sơ đồ đường thở gốc, bản tô hai đường: thực quản và dạ dày tô nâu đất, khí quản và hai lá phổi tô đỏ son dịu; hai đường tách nhau rõ ở dưới họng; không có chữ, không có mũi tên.
 image.alt.en: A body drawing with two paths coloured, one to the stomach and one to the lungs
 image.alt.vi: Hình vẽ cơ thể, tô hai đường, một đường xuống dạ dày, một đường vào phổi
-examples.1.en: your belly moves when you breathe
-examples.1.vi: bụng em cũng nhấp nhô khi em thở
-examples.2.en: a muscle under your lungs pulls down
-examples.2.vi: một cơ nằm dưới phổi kéo xuống
-examples.3.en: it pushes your belly out a little
-examples.3.vi: cơ đó đẩy bụng em phình ra một chút
-examples.4.en: but the air is in your lungs
-examples.4.vi: nhưng không khí thì ở trong phổi
-> Ô sửa `air_goes_to_belly`. [CẦN KIỂM] như correction ở `_topic.md` (cơ hoành, không dùng tên này với trẻ). Thức ăn và không khí cùng đi qua họng rồi mới tách hai đường; câu không nói "hai ống từ miệng", để vẫn đúng.
+examples.1.en: food has its own tube, the food pipe
+examples.1.vi: thức ăn có ống riêng, gọi là thực quản
+examples.2.en: a part under your lungs pulls down
+examples.2.vi: một bộ phận nằm dưới phổi kéo xuống
+examples.3.en: so your belly moves out a little
+examples.3.vi: nên bụng em phình ra một chút
+> Ô sửa `air_goes_to_belly`. [CẦN KIỂM] như correction ở `_topic.md` (cơ hoành, không dùng tên này với trẻ; SK-134: chữ cho trẻ nói "một bộ phận dưới phổi", không nói "một cơ", để "muscle" là từ mới của bài ba). Thức ăn và không khí cùng đi qua họng rồi mới tách hai đường; câu không nói "hai ống từ miệng", để vẫn đúng.
+> SK-134: ô cuối, trả lời câu hỏi trục: không khí đi vào phổi, không vào bụng. Câu chính đã nói đủ hai đường (phổi, dạ dày; K1: không thuật ngữ mới, "lungs" đã học ở ô ba); ví dụ một đặt tên "food pipe" sau lời tả (K3, từ mới thứ ba của bài); ví dụ hai, ba giải thích vì sao bụng phình (K10 câu q6, "so" nối nguyên nhân). Bỏ "your belly moves when you breathe" (nay là kết quả ở ví dụ ba) và "but the air is in your lungs" (nay là câu chính).
 > Màu `nau_dat` cho ô này để khác màu ô Phổi.
 
 ### new_words
@@ -211,7 +214,8 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ mới
-term_keys: nostril, windpipe, lungs
+term_keys: windpipe, lungs, food_pipe
+> SK-134 (08/12): `nostril` (core) và `ribs` (extra) bỏ khỏi từ vựng (K14: windpipe, lungs, food pipe = 3 thuật ngữ mới của bài); thêm `food_pipe` (core; đã có thẻ câu q2 `q2_food_pipe`, nay là từ bé được học ở ô Thức ăn và không khí).
 
 ## Chơi
 
@@ -286,14 +290,14 @@ prompt.vi: Phổi của em nằm ở đâu?
 image.brief: [ảnh] Một cái ống nghe của bác sĩ đặt trên mặt bàn gỗ, cuộn gọn, chụp từ trên xuống; không có người, không có chữ, không có nhãn hiệu. Ảnh gợi "nghe phổi" mà không cho thấy chỗ nào trên cơ thể. Từ khoá tìm ảnh (EN): stethoscope on wooden table
 image.alt.en: A stethoscope on a table
 image.alt.vi: Cái ống nghe trên bàn
-hint.en: Remember the Lungs card, and the bones that guard them.
-hint.vi: Em nhớ lại ô Phổi, và xương che chở cho phổi nhé.
-explanation_correct.en: Your ribs make a cage that keeps your lungs safe.
-explanation_correct.vi: Xương sườn như cái lồng che chở cho phổi.
-explanation_wrong.en: Your lungs sit in your chest, behind your ribs.
-explanation_wrong.vi: Phổi nằm trong lồng ngực, sau các xương sườn.
+hint.en: Remember the Lungs card, and the bones round them.
+hint.vi: Em nhớ lại ô Phổi, và những xương quanh phổi nhé.
+explanation_correct.en: Bones round your chest make a cage for your lungs.
+explanation_correct.vi: Những xương quanh ngực như cái lồng che chở cho phổi.
+explanation_wrong.en: Lungs sit in your chest, inside a cage of bones.
+explanation_wrong.vi: Phổi nằm trong lồng ngực, trong cái lồng xương.
 > Câu nhớ lại ý chính ba. "In your belly" là lựa chọn sai có sức hút (`air_goes_to_belly`, không gắn key).
-> Nhãn nói chỗ (cổ, ngực, bụng), không nói tên bộ phận; `alt` tả đồng đều "tô màu phần …". Câu thứ hai của gợi ý hỏi về xương sườn, câu trả lời (xương sườn) không phải nhãn đáp án.
+> Nhãn nói chỗ (cổ, ngực, bụng), không nói tên bộ phận; `alt` tả đồng đều "tô màu phần …". SK-134: gợi ý nhắc "những xương quanh phổi" (thay "xương sườn", bỏ từ `ribs` khỏi bài); K10: câu hỏi dựa vào ô Phổi (câu chính "bên trong lồng ngực", ví dụ ba "xương quanh ngực"); K13: lời giải thích dùng so sánh "cái lồng".
 
 > Rà chữ tester 10/11 (N1): ba lựa chọn trước đây là bản tô cơ quan (khí quản, phổi, dạ dày), nên bé chỉ cần nhận ra "hình có hai lá phổi" vừa chạm ở ô Phổi. Nay là ba bản tô **vùng cơ thể** (cổ, ngực, bụng) cùng một màu phủ trong suốt; mọi cơ quan bên trong giữ màu nhạt như bản gốc, không cơ quan nào được tô riêng. `alt` giữ nguyên (đã tả vùng, không gọi tên bộ phận).
 
@@ -340,10 +344,10 @@ sentence.vi: Không khí đi vào qua {1}, rồi xuống {2}.
 answers: q2_nose, q2_windpipe
 hint.en: Remember the journey you built in the game.
 hint.vi: Em nhớ lại đường đi em vừa dựng ở phần Chơi nhé.
-explanation_correct.en: From the windpipe, the air goes on into your lungs.
-explanation_correct.vi: Từ khí quản, không khí đi tiếp vào phổi.
-explanation_wrong.en: Air goes in your nose, then down your windpipe.
-explanation_wrong.vi: Không khí vào mũi, rồi đi xuống khí quản.
+explanation_correct.en: Air has its own tube, so it reaches your lungs.
+explanation_correct.vi: Không khí có ống riêng, nên tới được phổi.
+explanation_wrong.en: Air goes in your nose, then down the neck tube.
+explanation_wrong.vi: Không khí vào mũi, rồi xuống cái ống ở cổ.
 > Câu nhớ lại ý chính một và hai, theo đúng thứ tự trên đường đi. Hai ô trống, cùng thứ tự ở câu EN và câu VI. Thực quản và dạ dày là hai thẻ sai (bẫy của misconception).
 > Rà chữ tester 10/11 (N7): câu cũ "Air goes from your {1}, down your {2}, to your lungs." mười một từ, quá luật mười từ. Câu mới mười từ, theo đề xuất của tester; ý "tới phổi" nằm ở giải thích khi đúng.
 > Hình câu hỏi là hơi thở của con vật (bài một): gợi "không khí" mà không cho thấy bộ phận nào.
@@ -443,8 +447,8 @@ image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
 hint.en: Remember the Lungs card and the Food and air card.
 hint.vi: Em nhớ lại ô Phổi và ô Thức ăn và không khí nhé.
-explanation_correct.en: Your ribs move out to make room for full lungs.
-explanation_correct.vi: Xương sườn nở ra, nhường chỗ cho phổi đầy khí.
+explanation_correct.en: Your lungs fill up, so your chest gets bigger.
+explanation_correct.vi: Phổi đầy lên, nên lồng ngực to ra.
 explanation_wrong.en: Your lungs fill with air, and your chest gets bigger.
 explanation_wrong.vi: Phổi đầy không khí, và lồng ngực to ra.
 > DOK 2: phân loại điều xảy ra khi hít vào, có hai bẫy: dạ dày đầy không khí (`air_goes_to_belly`) và phổi nhỏ lại (lẫn với thở ra).
@@ -533,29 +537,19 @@ image.alt.vi: Bạn nhỏ nằm ngửa, gấu bông trên bụng
 hint.en: Where does your windpipe take the air?
 hint.vi: Khí quản đưa không khí đi đâu?
 > SK-047 (15/11, nháp AI): gợi ý cũ trỏ ô Thức ăn và không khí, mà câu của ô ("air to your lungs") chính là vế hai của Na. Gợi ý mới hỏi một bước trên đường đi của không khí; bé còn phải tự nối với vế "bụng phình ra".
-explanation_correct.en: A muscle under your lungs pushes your belly out.
-explanation_correct.vi: Một cơ dưới phổi đẩy bụng em phình ra.
-explanation_wrong.en: Air goes down the windpipe to the lungs.
-explanation_wrong.vi: Không khí đi xuống khí quản, vào phổi.
+explanation_correct.en: A part below your lungs pulls down. So your belly moves out.
+explanation_correct.vi: Một bộ phận dưới phổi kéo xuống. Nên bụng em phình ra.
+explanation_wrong.en: The windpipe leads to your lungs, not your belly.
+explanation_wrong.vi: Khí quản dẫn tới phổi, không dẫn tới bụng.
 feedback_false.en: Both things Na says happen when you breathe in.
 feedback_false.vi: Hai điều Na nói đều đúng khi em hít vào.
 > Lời Na, hình và đáp án Đúng đúng như `_topic.md` (mục "Câu sáu, lời Na" và bảng Đáp án Đúng/Sai).
 > DOK 3: Na nói hai ý, một điều quan sát được (bụng phình ra) và một kết luận ngược với điều bé dễ suy ra (không khí vào phổi, không vào bụng). Bé có misconception sẽ thấy câu thứ hai "lạ" và chọn "Na chưa đúng". Bé phải dùng ô Thức ăn và không khí để thấy hai ý không mâu thuẫn.
 > Hình là hoạt động bé làm thử được ở nhà (gấu bông nhấp nhô trên bụng): cho thấy bụng nhấp nhô, đúng vế một của Na, không cho thấy không khí đi đâu.
 > Rà chữ tester 10/11 (n3): lời Na cũ hai câu, mười lăm từ, là màn q6 nhiều chữ nhất. Câu tester đề xuất ("My belly moves out, but the air goes to my lungs.") mười một từ, quá luật mười từ, nên biên tập rút còn chín từ; cả màn còn mười sáu từ (câu hỏi 3, hướng dẫn 4, lời Na 9). Bỏ vế "khi mình hít vào": hình gấu bông nhấp nhô và vế "air fills my lungs" đã cho bối cảnh đang thở. VI theo đề xuất của tester.
+> SK-134 (08/12, nháp AI): K10, K13 cho q6: ô Thức ăn và không khí nay nói đủ ba điều (không khí vào phổi, một bộ phận dưới phổi kéo xuống, bụng phình ra). `explanation_correct` = "A part below your lungs pulls down. So your belly moves out." (trước: "A muscle under your lungs pushes your belly out.", bỏ "muscle" cho K14); `explanation_wrong` = "The windpipe leads to your lungs, not your belly." (có lý do). Lời Na, hình, đáp án (Đúng), gợi ý giữ.
 
 ## Từ vựng
-
-### nostril
-id: 974a995c-4601-42d2-9064-ff5cf6e7f3bd
-tier: core
-term.en: nostril
-term.vi: lỗ mũi
-example.en: Air goes in through your two nostrils.
-example.vi: Không khí đi vào qua hai lỗ mũi.
-image.brief: Dùng lại hình `explore_nose`.
-image.alt.en: A body drawing with the nose coloured
-image.alt.vi: Hình vẽ cơ thể, tô màu phần mũi
 
 ### windpipe
 id: 85f30b11-c69f-4a8a-8a04-2ca6741e01ec
@@ -579,25 +573,25 @@ image.brief: Dùng lại hình `explore_lungs`.
 image.alt.en: A body drawing with the lungs coloured
 image.alt.vi: Hình vẽ cơ thể, tô màu hai lá phổi
 
-### ribs
-id: 7d5302f8-c49a-4f98-8c36-a9c63a9a721f
-tier: extra
-term.en: ribs
-term.vi: xương sườn
-example.en: Your ribs keep your lungs safe.
-example.vi: Xương sườn che chở cho phổi.
-image.brief: [hình vẽ] Lồng xương sườn vẽ riêng, nhìn thẳng, các xương sườn cong đều màu trắng ngà; không có phổi bên trong, không có chữ; nền kem trơn.
-image.alt.en: A set of ribs
-image.alt.vi: Lồng xương sườn
-> Ảnh gốc chuyển chỗ (SK-117 lô 4): trước là món `tray_ribs` của khay cũ.
+### food_pipe
+id: a1e58b1d-d29f-49cd-8396-ea4a7ae33b9d
+tier: core
+term.en: food pipe
+term.vi: thực quản
+example.en: Food goes down the food pipe to your stomach.
+example.vi: Thức ăn đi xuống dạ dày qua thực quản.
+image.brief: Dùng lại hình `q2_food_pipe`. Từ khoá tìm ảnh (EN): food pipe drawing
+image.alt.en: A food pipe
+image.alt.vi: Thực quản
+> SK-134 (08/12): từ mới. [CẦN KIỂM] tên "thực quản" ở sách lớp ba (như `_topic.md` bảng Tên gọi). Đặt tên "food pipe" ở ví dụ một của ô Thức ăn và không khí sau lời tả "thức ăn có ống riêng".
 
 ### stomach
 id: 5c737032-503f-4df8-b69a-cf317aead6dc
 tier: extra
 term.en: stomach
 term.vi: dạ dày
-example.en: Food goes down to your stomach.
-example.vi: Thức ăn đi xuống dạ dày.
+example.en: Your stomach holds the food you eat.
+example.vi: Dạ dày chứa thức ăn em ăn.
 image.brief: [hình vẽ] Dạ dày vẽ riêng, hình túi cong, màu hồng nâu dịu, có đoạn ống ngắn ở trên; kiểu tranh giải phẫu cho trẻ, không có máu, không có chữ; nền kem trơn. Câu q2 bài này và câu q5 bài bốn dùng lại hình này; *Não bộ và giác quan* cũng dùng chung.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
@@ -643,11 +637,12 @@ image.alt.vi: Con voi với chiếc vòi dài
 - **Các lựa chọn trong một câu cùng kiểu:** mọi lựa chọn và thẻ từ của bài là hình tự vẽ (câu w1 là ba ảnh dùng lại). Câu q2: thẻ khí quản và thẻ thực quản phải khác rõ bằng mắt (vòng sụn).
 - **An toàn:** không có máu, không phổi bệnh, không bệnh viện. Ống nghe chỉ là đồ vật trên bàn.
 - **Màu:** Học: mũi `cham`, khí quản `vang_hoe`, phổi `do_son`, thức ăn và không khí `nau_dat`. Chơi: ba thẻ trên hàng, không có màu nhóm.
+- **SK-134 (08/12): chữ đổi, ảnh giữ; không ảnh mới.** Bốn ô Học giữ ảnh và khoá. Việc cho designer: (1) từ `nostril` và `ribs` bỏ → gỡ mục `vocab.nostril` (đang `same_as` `explore_nose`) và `vocab.ribs` (ảnh hình vẽ lồng xương sườn riêng, chỉ bài này dùng: không còn chỗ dùng, hình giữ lại hay bỏ tuỳ designer); (2) từ `food_pipe` mới → thêm `vocab.food_pipe` (`same_as` `q2.q2_food_pipe`, cùng một hình thực quản, hai chỗ dùng: lựa chọn q2 và từ vựng). Ô Khí quản: ví dụ hai nói "như ống hút gấp khúc, có những vòng", hình khí quản có vòng đã khớp.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: nostril, windpipe, lungs).
+  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: windpipe, lungs, food_pipe; SK-134 bỏ `nostril`, `ribs`, thêm `food_pipe`).
   - Chơi (SK-117 lô 4): `arrange_board` (`id:` rỗng), `layout: row`, ba ô, ba thẻ, không `fixed`, không nhãn mũi tên, `check_all`. Không còn nhóm, `limit`, `missing.*`. Cần clip EN và VI cho `prompt`, `start`, `done`, ba nhãn, ba `feedback`.
   - Khởi động: `single_choice` (w1), `true_false` (w2, Đúng). Cả hai `recall_from.lesson: ho-hap/vi-sao-ta-phai-tho`, DOK một.
   - Quiz: `single_choice` (q1, q3), `fill_blank_bank` (q2, hai ô trống, bốn thẻ có hình), `multi_choice` (q4, bốn lựa chọn, hai đúng), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).

@@ -536,11 +536,14 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         let breathe = try packSession(EmbeddedPack.lesson("ho-hap", "vi-sao-ta-phai-tho", in: library), presentation: .discoverer, directory: directory)
         let wrong = try #require(breathe.recap.myth)
         #expect(wrong.claim.en == "I breathe out the same air I breathe in.")
-        #expect(wrong.truth.en == "Your breath out is warmer, wetter and has less oxygen.")
+        // SK-134 (pack 090476bfe185, 08/12): q6's explanation and the objective were reworded to
+        // the K1–K16 rubric (axis question "What does each breath do for your body?"); the claim,
+        // Na wrong and the four words are unchanged.
+        #expect(wrong.truth.en == "You keep some oxygen, so the air out has less.")
         #expect(!wrong.claimIsTrue && wrong.speaker == "na")
         // Pack ceeb1eb6912a (content-editor 15/11): `gills` joined the new words.
         #expect(breathe.recap.words.map(\.key) == ["breathe", "oxygen", "chest", "gills"])
-        #expect(breathe.recap.objective.en == "I can say why my body needs air.")
+        #expect(breathe.recap.objective.en == "I can say what each breath does for me.")
 
         let running = try packSession(EmbeddedPack.lesson("ho-hap", "tho-khi-chay-nhay", in: library), presentation: .discoverer, directory: directory)
         #expect(running.recap.myth?.claimIsTrue == true)
@@ -617,7 +620,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "da-va-dat/hoa-thach-hinh-thanh-the-nao": [2, 3, 4],
         "da-va-dat/dat-gom-nhung-gi": [1, 4, 3],
         "da-va-dat/the-nao-la-dat-tot": [1, 2, 4],
-        "khung-long/hoa-thach-ke-chuyen-khung-long": [1, 3, 4],
+        // `khung-long/hoa-thach-ke-chuyen-khung-long`: moved to the SK-133 / SK-134 block below.
         "nao-bo-va-giac-quan/nao-dieu-khien-co-the": [1, 2, 4],
         "nao-bo-va-giac-quan/day-than-kinh-truyen-tin": [1, 2, 4],
         "thoi-tiet-va-thien-tai/nang-mua-gio-may": [1, 3, 4],
@@ -743,7 +746,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // `explore_groups`; its groups are the five paragraphs of `read_passage` (label "", the
         // lead sentence; pm (f)), as `LessonSession.recapGroups` reads them. Same result as
         // `keyPointPictures` of `reference-engine.mjs` on the pack of 02/12 (0-based [1, 2, 0]).
-        "he-mat-troi-va-trong-luc/vi-sao-co-mua": [2, 3, 1],
+        // `he-mat-troi-va-trong-luc/vi-sao-co-mua` [2, 3, 1]: moved to the SK-133 block below.
         // SK-116 vòng 2 (ios-dev 05/12): the rows the content tickets SK-097…SK-106 did not add
         // (Discoverer #12–#14, Scientist #2–#7), pinned from the pack of 05/12. Each row is what
         // the app's matcher gives: the 60 values of the failing run of 05/12 (tester, xcresult
@@ -775,13 +778,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "cay-song-the-nao/ong-buom-giup-hoa": [2, 3, 4],
         "cay-song-the-nao/re-hut-nuoc": [2, 3, 5],
         "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao": [1, 3, 4],
-        "he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron": [2, 3, 5],
-        "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu": [2, 3, 4],
-        "he-mat-troi-va-trong-luc/mat-troi-o-giua": [2, 4, 5],
-        "he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong": [1, 2, 4],
-        "he-mat-troi-va-trong-luc/to-va-xa-co-nao": [2, 4, 5],
-        "he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh": [3, 4, 5],
-        "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat": [3, 2, 4],
+        // Scientist #1 `he-mat-troi-va-trong-luc`: moved to the SK-133 block below (rewritten 08/12).
         "khi-hau-tren-trai-dat/cac-doi-khi-hau": [1, 3, 5],
         "khi-hau-tren-trai-dat/dong-hai-luu": [1, 3, 5],
         "khi-hau-tren-trai-dat/gio-mua": [2, 3, 5],
@@ -867,6 +864,37 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "cac-vi-sao-va-vu-tru/nam-anh-sang": [1, 3, 4],
         "cac-vi-sao-va-vu-tru/hanh-tinh-quanh-sao-khac": [1, 3, 5],
         "cac-vi-sao-va-vu-tru/vu-tru-bat-dau-the-nao": [1, 3, 4],
+        // SK-133 / SK-134 (ios-dev 08/12, pack `090476bfe185`): Scientist #1, Discoverer #2 and #3
+        // rewritten to the K1–K16 rubric (SK-125 lô 2). `keyPointPictures` of reference-engine.mjs
+        // on every lesson of the pack gives 177 rows, all as before but three, and agrees with
+        // dev's tables of `validate --key-points` (SK-133 / SK-134 "dev pha B1", unchanged in B2).
+        // Each row read against the lead sentence or the Học group it takes. Three rows change:
+        // `trong-luc-giu-ta-tren-mat-dat` [3, 2, 4] → [1, 2, 4] (key point 1 "Everything falls
+        // towards the centre of Earth" takes paragraph 1, "Let go of a ball, and it falls to
+        // Earth's centre", {fall, centre, earth}); `khung-long-an-gi-song-ra-sao` joins with
+        // [1, 2, 4] (key point 3 "Teeth show what they ate. Footprints show they walked in herds."
+        // takes "Staying safe", {show, footprint, walk, herd}); `tho-khi-chay-nhay` joins with
+        // [1, 2, 4] (Học reordered Faster, Rest, Count, Muscles: key point 3 "Working legs need
+        // more oxygen" takes Muscles, {work, leg, need, oxygen}). The other six Scientist #1 rows
+        // keep their numbers; Discoverer `trai-dat-rat-lau-ve-truoc`, `khung-long-la-gi`,
+        // `vi-sao-khung-long-bien-mat`, `vi-sao-ta-phai-tho`, `duong-di-cua-khong-khi` and
+        // `moi-loai-tho-mot-kieu` keep 1, 2, 3 (not in the table).
+        // Weak but not wrong (two shared words, or a tie broken by place; one word less and the key
+        // point falls back on its place): `lam-sao-biet-trai-dat-tron` 3 {clue, agree};
+        // `trong-luc-giu-ta-tren-mat-dat` 2 {pull, harder}; `vi-sao-co-mua` 3 {season, come};
+        // `khung-long-an-gi-song-ra-sao` 2 {dinosaur, ate, plant} ties Meat-eaters {dinosaur, ate,
+        // meat} and takes Plant-eaters, the first ("Many dinosaurs ate plants, and some ate meat.").
+        "he-mat-troi-va-trong-luc/lam-sao-biet-trai-dat-tron": [2, 3, 5],
+        "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat": [1, 2, 4],
+        "he-mat-troi-va-trong-luc/trong-luc-giu-cac-hanh-tinh": [3, 4, 5],
+        "he-mat-troi-va-trong-luc/vi-sao-co-mua": [2, 3, 1],
+        "he-mat-troi-va-trong-luc/mat-trang-va-thuy-trieu": [2, 3, 4],
+        "he-mat-troi-va-trong-luc/to-va-xa-co-nao": [2, 4, 5],
+        "he-mat-troi-va-trong-luc/mat-troi-o-giua": [2, 4, 5],
+        "he-mat-troi-va-trong-luc/sao-hoa-co-su-song-khong": [1, 2, 4],
+        "khung-long/hoa-thach-ke-chuyen-khung-long": [1, 3, 4],
+        "khung-long/khung-long-an-gi-song-ra-sao": [1, 2, 4],
+        "ho-hap/tho-khi-chay-nhay": [1, 2, 4],
     ]
 
     @Test func wordsAndStems() {

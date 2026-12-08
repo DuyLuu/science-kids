@@ -29,10 +29,13 @@ vi: Em kể được các con vật khác nhau thở bằng cách nào.
 2.en: Frogs breathe with lungs and through their wet skin.
 2.vi: Ếch thở bằng phổi, và thở cả qua làn da ẩm.
 > [CẦN KIỂM] Ếch trưởng thành thở bằng phổi và trao đổi khí qua da (và niêm mạc miệng); da phải ẩm thì khí mới đi qua được. Nòng nọc thở bằng mang. Giun đất thở qua da ẩm. Chữ cho trẻ không nói "trao đổi khí".
-3.en: Insects breathe through tiny holes along their body.
-3.vi: Côn trùng thở qua những lỗ rất nhỏ dọc thân.
+3.en: Ants and other insects breathe through tiny holes.
+3.vi: Kiến và các côn trùng khác thở qua những lỗ rất nhỏ.
 > [CẦN KIỂM] Côn trùng không có phổi: không khí vào qua các lỗ thở dọc hai bên thân, rồi theo hệ ống khí đi khắp cơ thể. Tên "lỗ thở" theo sách Sinh học; chữ cho trẻ không dùng "ống khí", "khí quản côn trùng".
 > Ba ý đi từ cụ thể tới trừu tượng: mang cá bé thấy được (nắp mang phập phồng), da ếch bé thấy ướt nhưng không thấy khí đi qua, lỗ thở của côn trùng rất nhỏ và ống khí bên trong không nhìn thấy.
+> SK-134 (08/12, nháp AI): ý ba đổi theo K1, K3: trước "Insects breathe through tiny holes along their body." (tên `insect` đứng đầu câu, chưa tả); nay "Ants and other insects…" (con kiến bé thấy được đứng trước, "côn trùng" là nhóm gọi chung đứng sau), bỏ "along their body" (chi tiết, đã nằm ở câu chính ô Lỗ thở nhỏ). Ý một, hai giữ nguyên.
+> Tự chấm vòng 2 (08/12): K13 q4 giải thích đúng nay nối "thở qua da ẩm" với "ở gần nước" (nên); `hint_too_long` q3 rút còn 8 từ EN. Chữ đổi cùng nghĩa, không tăng `version`.
+> K1–K16 (SK-134, 08/12): bài 04 tự chấm 0/16 sau sửa (trước: 7/16 trượt, 4 nặng: K1, K4, K5, K10 (rùa biển dùng phổi chưa có trong ô Học); xếp "viết lại chữ"; giữ thứ tự ô, ảnh, Chơi, đáp án, lựa chọn, lời Na). K14 tay = 3 (insect, breathing holes, earthworm; "gills" đã học ở bài 1; shark, shrimp, tadpole, caterpillar, grasshopper, crab, sea turtle, goldfish là tên con vật quen từ Explorer, ví dụ minh hoạ ở Chơi và lựa chọn Quiz, không tính (pm nhận nếu tester đồng ý)). K4: nước hoà khí như đường trong trà (nhắc bài 1), ống hút (ống nhỏ trong thân côn trùng); da ếch: không có so sánh an toàn, tả bằng kết quả (da phải ẩm nên ếch ở gần nước). K5: câu hỏi trục, một câu hỏi dẫn ("so, how does an ant breathe?" ở ô 2), ô cuối trả lời. K10: q3 rùa biển thở bằng phổi nay có ở ô cuối (ví dụ một); nòng nọc, tôm, cua có mang ở ô Gills (ví dụ ba). K12: hint q3 đổi (trước dùng "gills", "lungs" làm lời dẫn). K13: giải thích q1, q3, q5, q6 nay có lý do hay so sánh. K15: ≤ 3 ví dụ mỗi ô. K16: không số lớn.
 > Kế thừa Explorer (bản rà 20/11 mục 8.1, 8.3): Explorer #1 bài 4 và bài một chủ đề này đã dạy "cá thở bằng mang" ở mức thấy. Bài này coi đó là ý ôn (ô đầu nhắc lại một câu), rồi đào sâu: nước đi đường nào qua mang, ếch thở qua da, côn trùng có lỗ thở. Bé chưa học Explorer vẫn theo được, vì ô đầu nói lại ý nền.
 
 ## Khởi động
@@ -167,6 +170,10 @@ image.alt.vi: Nửa là đất, nửa là biển
 
 ## Học
 
+> Câu hỏi trục: How do different animals get oxygen? · Mỗi con vật lấy khí ô-xi bằng cách nào?
+> SK-134 (08/12, nháp AI): chữ bốn ô viết lại (K1: ô đầu nhắc lại bài 1; câu chính ô Lỗ thở nhỏ nói "kiến", tên `insect` ở ví dụ sau lời tả; K3: "breathing holes", "insects" đặt tên sau lời tả; K4: nhắc so sánh "đường trong trà" của bài 1, ống hút cho ống nhỏ trong thân côn trùng; K15: ≤ 3 ví dụ mỗi ô). Ô 2 có câu hỏi dẫn ("so, how does an ant breathe?"), ô 4 trả lời câu hỏi trục. Thứ tự ô giữ.
+> Ghép ý chính (đếm tay, `validate --key-points` xác nhận): ý 1 ↔ ô 1 (6 từ: gill, fish, take, oxygen, water, use), ý 2 ↔ ô 2 (6: frog, breath, lung, through, wet, skin), ý 3 ↔ ô 3 (5: ant, breath, through, tiny, hole). Ô 4 chung với ý 1 hai từ (oxygen, take), thấp hơn ô 1; ô 4 không ghép ý nào. Bảng ghép [1, 2, 3] như cũ.
+>
 > Bốn ô, từ cụ thể tới trừu tượng:
 > - Mang (ý chính một): **ô đầu nhắc lại ý nền** "cá thở bằng mang" (Explorer #1 bài 4, bài một chủ đề này) bằng một câu, rồi đào sâu bằng ví dụ: nước đi từ miệng, qua mang, ra hai bên đầu; cá mập và cua cũng có mang;
 > - Da ẩm (ý chính hai): ếch thở bằng phổi và qua da; da phải ẩm; giun đất cũng thở qua da; nòng nọc lúc đầu thở bằng mang;
@@ -187,21 +194,20 @@ complete_when: all_seen
 label.en: Gills
 label.vi: Mang
 color: cham
-sentence.en: Fish breathe with gills that take oxygen from water.
-sentence.vi: Cá thở bằng mang, mang lấy khí ô-xi trong nước.
+sentence.en: Fish use gills to take oxygen from water.
+sentence.vi: Cá dùng mang để lấy khí ô-xi trong nước.
 image.brief: Dùng lại hình `q2_gills` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): fish gill cover close up
 image.alt.en: A close-up of fish gills
 image.alt.vi: Cận cảnh mang cá
-examples.1.en: water goes in at the mouth
-examples.1.vi: nước vào qua miệng cá
-examples.2.en: it flows over the gills
-examples.2.vi: nước chảy qua mang
-examples.3.en: then out at the sides
-examples.3.vi: rồi ra ở hai bên đầu
-examples.4.en: sharks and crabs have gills too
-examples.4.vi: cá mập và cua cũng có mang
-> Câu của ô nhắc lại ý nền (một câu), bốn ví dụ là phần đào sâu: đường đi của nước (ví dụ một tới ba, chuẩn bị câu q5), mang không chỉ có ở cá (ví dụ bốn, chuẩn bị câu q3).
-> [CẦN KIỂM] Cua, tôm thở bằng mang (cua đồng giữ nước trong khoang mang để thở được trên cạn một lúc). Cá mập có năm tới bảy khe mang mỗi bên.
+examples.1.en: oxygen mixes in water, like sugar in tea
+examples.1.vi: ô-xi hoà trong nước, như đường trong cốc trà
+examples.2.en: in at the mouth, out over the gills
+examples.2.vi: nước vào miệng, chảy qua mang rồi ra ngoài
+examples.3.en: sharks, crabs, shrimps and tadpoles have gills
+examples.3.vi: cá mập, cua, tôm và nòng nọc đều có mang
+> Câu của ô nhắc lại ý nền (một câu: K1, ô đầu nhắc lại bài 1), ba ví dụ là phần đào sâu: so sánh "đường trong trà" nhắc lại ô Con vật bài 1 (K4: ô-xi ở trong nước nhưng mắt không thấy), đường đi của nước (chuẩn bị câu q5), mang không chỉ có ở cá (chuẩn bị câu q3, K10: cá mập, tôm, nòng nọc).
+> [CẦN KIỂM] Cua, tôm thở bằng mang (cua đồng giữ nước trong khoang mang để thở được trên cạn một lúc). Cá mập có năm tới bảy khe mang mỗi bên. Ví dụ một: so sánh như `vi-sao-ta-phai-tho` ô Con vật (chữ cho trẻ nói "ô-xi hoà trong nước", không nói hoà tan hay lượng).
+> SK-134: ví dụ một thay "water goes in at the mouth" (gộp với "then out at the sides" thành ví dụ hai); bỏ "it flows over the gills" (gộp); ví dụ ba gộp "sharks and crabs have gills too" và thêm tôm, nòng nọc (trước ở lời giải thích q3, chưa có trong ô Học); 3 ví dụ.
 
 #### group explore_skin
 label.en: Wet skin
@@ -213,34 +219,34 @@ image.brief: [ảnh] Cận cảnh một con ếch ngồi trên hòn đá ẩm ho
 image.alt.en: A frog with shiny wet skin
 image.alt.vi: Con ếch da bóng ướt
 > Theo hình designer chọn (ghi chú designer 22/11, mục 4): ếch trên phiến đá lát cạnh luống cây, không phải đá ven suối; da bóng ướt, không thấy ao. `alt` vẫn đúng, không đổi.
-examples.1.en: frogs stay near water
-examples.1.vi: ếch hay ở gần nước
-examples.2.en: their skin must stay wet
-examples.2.vi: da ếch phải luôn ẩm
-examples.3.en: earthworms breathe through skin too
-examples.3.vi: giun đất cũng thở qua da
-examples.4.en: tadpoles first breathe with gills
-examples.4.vi: nòng nọc lúc đầu thở bằng mang
-> [CẦN KIỂM] như ý chính hai. Ví dụ bốn: nòng nọc thở bằng mang, lớn lên mới có phổi (biên tập nhớ; có loài nòng nọc có cả phổi từ sớm). Câu q3 có lựa chọn nòng nọc.
+examples.1.en: its skin must stay wet
+examples.1.vi: da ếch phải luôn ẩm
+examples.2.en: so frogs stay near water
+examples.2.vi: nên ếch hay ở gần nước
+examples.3.en: so, how does an ant breathe?
+examples.3.vi: vậy con kiến thở bằng cách nào?
+> [CẦN KIỂM] như ý chính hai. Nòng nọc thở bằng mang, lớn lên mới có phổi (biên tập nhớ; có loài nòng nọc có cả phổi từ sớm); nay chỉ nói ở ô Mang (ví dụ ba), không nói lớn lên có phổi.
+> [CẦN KIỂM] Giun đất thở qua da ẩm (biên tập nhớ). Ý "thở qua da" không có so sánh an toàn (K4): tả bằng kết quả bé hình dung được (da phải ẩm, nên ếch ở gần nước, câu q4); ô cuối (ví dụ hai) nhắc giun đất cùng thở qua da.
+> SK-134: ví dụ một, hai đảo thứ tự thành nguyên nhân rồi kết quả ("da phải ẩm", "nên ở gần nước"); bỏ "earthworms breathe through skin too" (chuyển sang ô cuối) và "tadpoles first breathe with gills" (chuyển sang ô Mang); ví dụ ba là câu hỏi dẫn (K5) nối sang ô Lỗ thở nhỏ.
 
 #### group explore_holes
 label.en: Tiny holes
 label.vi: Lỗ thở nhỏ
 color: vang_hoe
-sentence.en: Insects breathe through tiny holes along their body.
-sentence.vi: Côn trùng thở qua những lỗ rất nhỏ dọc thân.
+sentence.en: Ants breathe through tiny holes along their body.
+sentence.vi: Kiến thở qua những lỗ rất nhỏ dọc thân.
 image.brief: [ảnh] Cận cảnh thân một con sâu bướm to (sâu của bướm đêm hay bướm phượng), nhìn nghiêng, thấy rõ một hàng chấm tròn nhỏ dọc hai bên thân (lỗ thở); nền lá xanh; không có tay người, không có chữ, không có mũi tên hay vòng khoanh. Từ khoá tìm ảnh (EN): caterpillar spiracles side close up
 image.alt.en: A caterpillar with a row of tiny dots on its side
 image.alt.vi: Sâu bướm có một hàng chấm nhỏ dọc thân
-examples.1.en: no nose and no lungs
-examples.1.vi: không có mũi, không có phổi
-examples.2.en: thin tubes take air inside
-examples.2.vi: những ống nhỏ đưa khí vào trong
-examples.3.en: ants, bees and grasshoppers
-examples.3.vi: kiến, ong và châu chấu
-examples.4.en: caterpillars too
-examples.4.vi: cả sâu bướm
+examples.1.en: an ant has no lungs, just breathing holes
+examples.1.vi: kiến không có phổi, chỉ có lỗ thở
+examples.2.en: tiny tubes inside, like straws, carry the air
+examples.2.vi: những ống nhỏ trong thân, như ống hút, đưa khí đi
+examples.3.en: ants, grasshoppers and caterpillars are insects
+examples.3.vi: kiến, châu chấu và sâu bướm là côn trùng
 > [CẦN KIỂM] như ý chính ba. Sâu bướm là ấu trùng của bướm, thuộc côn trùng; lỗ thở của sâu bướm to thấy được bằng mắt thường. Ảnh chọn con sâu không có lông độc, không phải loài gây ngứa.
+> [CẦN KIỂM] So sánh mới (K4, ý "ống nhỏ trong thân côn trùng"): ống hút, ống rỗng dẫn không khí; trong thân côn trùng, các ống khí chia nhánh tới khắp cơ thể. Chỗ khác thật: ống hút một ống thẳng, còn ống khí côn trùng chia nhánh nhỏ dần; chữ cho trẻ chỉ so "ống nhỏ đưa khí đi", không nói chia nhánh.
+> SK-134: câu chính nói "kiến" (K1: bé thấy được; tên `insect` đứng sau, ở ví dụ ba, K3); ví dụ một nói "kiến không có phổi, chỉ có lỗ thở" và đặt tên "breathing holes" sau lời tả (câu q2 hỏi chữ này, câu q6 hỏi kiến có phổi không, K10); bỏ "no nose and no lungs" (gộp vào ví dụ một) và "caterpillars too" (gộp vào ví dụ ba, hình ô là sâu bướm); 3 ví dụ.
 
 #### group explore_all
 label.en: Oxygen for all
@@ -251,15 +257,14 @@ sentence.vi: Con vật nào cũng lấy khí ô-xi, mỗi loài một cách.
 image.brief: Dùng lại hình `whale` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): whale blow spout surface NOAA
 image.alt.en: A whale breathing out at the top of the sea
 image.alt.vi: Cá voi thở ra trên mặt biển
-examples.1.en: people, birds and whales use lungs
-examples.1.vi: người, chim và cá voi thở bằng phổi
-examples.2.en: fish, crabs and shrimps use gills
-examples.2.vi: cá, cua và tôm thở bằng mang
-examples.3.en: frogs and earthworms use skin too
-examples.3.vi: ếch và giun đất thở cả qua da
-examples.4.en: insects use tiny holes
-examples.4.vi: côn trùng thở qua lỗ thở nhỏ
+examples.1.en: people, whales and sea turtles use lungs
+examples.1.vi: người, cá voi và rùa biển thở bằng phổi
+examples.2.en: frogs and earthworms use skin, too
+examples.2.vi: ếch và giun đất thở cả qua da
+examples.3.en: fish use gills, insects use tiny holes
+examples.3.vi: cá thở bằng mang, côn trùng thở qua lỗ nhỏ
 > Ô tổng kết của cả chủ đề: phổi (bài một, hai, ba) đứng cạnh ba cách mới. Sửa `all_animals_have_lungs` trước câu q6. Ảnh cá voi thở trên mặt biển (thẻ thưởng bài một) cho thấy một con vật sống dưới nước mà vẫn thở bằng phổi, đúng ý "mỗi loài một cách".
+> SK-134: ô cuối, trả lời câu hỏi trục (mỗi loài một cách lấy ô-xi); câu chính giữ. Ví dụ một đổi "birds" thành "sea turtles" (K10: câu q3 có rùa biển là lựa chọn sai vì rùa biển thở bằng phổi; trước chưa ô nào nói; hình cá voi vẫn khớp); gộp "fish, crabs and shrimps use gills" và "insects use tiny holes" thành ví dụ ba (3 ví dụ, K15). [CẦN KIỂM] rùa biển thở bằng phổi, ngoi lên mặt nước để thở (biên tập nhớ, như `feedback` của q3_turtle).
 
 ### new_words
 id: bbb38128-ddbc-445a-b5b5-3ffdc8db5c86
@@ -392,8 +397,8 @@ hint.en: Think about why frogs stay near water.
 hint.vi: Em nghĩ xem vì sao ếch hay ở gần nước nhé.
 explanation_correct.en: A frog's wet skin lets oxygen pass into its body.
 explanation_correct.vi: Da ếch ẩm cho khí ô-xi đi qua, vào trong cơ thể.
-explanation_wrong.en: Frogs breathe with lungs and through their wet skin.
-explanation_wrong.vi: Ếch thở bằng phổi, và thở cả qua làn da ẩm.
+explanation_wrong.en: Frogs breathe through wet skin, so they stay near water.
+explanation_wrong.vi: Ếch thở qua da ẩm, nên ếch hay ở gần nước.
 feedback_false.en: A frog's skin must stay wet so it can breathe.
 feedback_false.vi: Da ếch phải luôn ẩm để ếch thở được.
 > Câu nhớ lại ý chính hai. Câu khẳng định, đáp án Đúng (bảng Đáp án Đúng/Sai ở `_topic.md`). Gợi ý chỉ tới một điều bé thấy (ếch hay ở gần nước), không trỏ ô Học có câu phán quyết.
@@ -413,8 +418,8 @@ sentence.vi: Côn trùng lấy không khí qua những {1} rất nhỏ.
 answers: q2_holes
 hint.en: Insects have no nose and no lungs.
 hint.vi: Côn trùng không có mũi, cũng không có phổi.
-explanation_correct.en: Thin tubes then carry the air all through the insect.
-explanation_correct.vi: Rồi những ống nhỏ đưa không khí đi khắp thân côn trùng.
+explanation_correct.en: Tubes like straws carry the air all through its body.
+explanation_correct.vi: Những ống như ống hút đưa không khí đi khắp thân.
 explanation_wrong.en: Insects have no lungs. Air goes in through breathing holes.
 explanation_wrong.vi: Côn trùng không có phổi. Không khí vào qua lỗ thở.
 > Câu Từ mới (SK-047): ô trống là từ `core` `breathing_holes` của bài. Câu không chứa gốc từ của đáp án ("breathe", "hole" không có trong câu EN; "thở", "lỗ" không có trong câu VI). Ô trống ở cùng chỗ trong câu EN và câu VI.
@@ -458,10 +463,10 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
 image.alt.en: A coral reef under the sea
 image.alt.vi: Rạn san hô dưới biển
-hint.en: Lungs need air, but gills work under water.
-hint.vi: Phổi cần không khí, còn mang làm việc dưới nước.
-explanation_correct.en: Even a tadpole uses gills before it grows lungs.
-explanation_correct.vi: Cả nòng nọc cũng thở bằng mang, trước khi có phổi.
+hint.en: Think of a fish. How does it breathe?
+hint.vi: Em nghĩ tới con cá. Cá thở bằng gì?
+explanation_correct.en: Like fish, they take oxygen from water with gills.
+explanation_correct.vi: Giống cá, chúng lấy ô-xi trong nước bằng mang.
 explanation_wrong.en: Sharks, shrimps and tadpoles have gills. Sea turtles have lungs.
 explanation_wrong.vi: Cá mập, tôm và nòng nọc có mang. Rùa biển thở bằng phổi.
 > DOK 2: phân loại con vật theo cách thở, đưa "mang" ra khỏi khuôn "chỉ có cá" (tôm, nòng nọc). Ba đáp án đúng (luật phân bố MC của chủ đề, mục "Câu `multi_choice`" ở `_topic.md`). Bẫy rùa biển: sống dưới nước, nhưng thở bằng phổi, cùng vai sai như món bẫy ở kệ Chơi.
@@ -516,8 +521,8 @@ image.alt.en: A frog with shiny wet skin
 image.alt.vi: Con ếch da bóng ướt
 hint.en: Think about what a frog's skin needs.
 hint.vi: Em nghĩ xem da ếch cần gì nhé.
-explanation_correct.en: By a pond, a frog keeps its skin wet.
-explanation_correct.vi: Bên bờ ao, ếch giữ được làn da luôn ẩm.
+explanation_correct.en: Frogs breathe through wet skin, so they stay near water.
+explanation_correct.vi: Ếch thở qua da ẩm, nên ếch ở gần nước.
 explanation_wrong.en: A frog needs damp places, so its skin stays wet.
 explanation_wrong.vi: Ếch cần nơi ẩm ướt, để da luôn ẩm.
 > DOK 2: áp ý "da ếch phải ẩm để thở" vào việc chọn nơi sống. Ba nơi cùng là ảnh phong cảnh, không có con ếch nào trong ảnh (ảnh cái ao chọn bản không có ếch). Hình câu hỏi là con ếch (vật được hỏi), nền không thấy ao.
@@ -564,8 +569,8 @@ image.alt.en: A goldfish in a tank
 image.alt.vi: Cá vàng trong bể
 hint.en: Remember where the water goes after the mouth.
 hint.vi: Em nhớ lại nước đi đâu sau khi vào miệng cá nhé.
-explanation_correct.en: Water goes in the mouth and out over the gills.
-explanation_correct.vi: Nước vào qua miệng cá, rồi chảy qua mang ra ngoài.
+explanation_correct.en: Each mouthful of water gives its gills new oxygen.
+explanation_correct.vi: Mỗi ngụm nước đưa thêm ô-xi cho mang của cá.
 explanation_wrong.en: The fish is breathing as water flows over its gills.
 explanation_wrong.vi: Cá đang thở, nước chảy qua mang của cá.
 > DOK 2: giải thích một điều bé đã thấy ở bể cá (cá há miệng liên tục) bằng đường đi của nước ở ô Mang (ví dụ một tới ba). Bẫy "thổi bong bóng": bé hay thấy bọt khí trong bể cá và nghĩ cá thổi ra.
@@ -625,8 +630,8 @@ image.alt.en: An ant on a leaf
 image.alt.vi: Con kiến trên lá
 hint.en: Think about which group an ant belongs to.
 hint.vi: Em nghĩ xem con kiến thuộc nhóm con vật nào nhé.
-explanation_correct.en: Ants have no lungs. Air goes in through tiny holes.
-explanation_correct.vi: Kiến không có phổi. Không khí vào qua những lỗ rất nhỏ.
+explanation_correct.en: An ant has no lungs, so air uses tiny holes.
+explanation_correct.vi: Kiến không có phổi, nên không khí đi qua những lỗ nhỏ.
 explanation_wrong.en: An ant is an insect, so it uses breathing holes.
 explanation_wrong.vi: Kiến là côn trùng, nên kiến thở qua lỗ thở.
 feedback_true.en: Insects like ants have no lungs at all.
@@ -747,6 +752,7 @@ image.alt.vi: Cá thòi lòi trên bãi bùn ướt
 
 - **Màu:** Học: Mang `cham`, Da ẩm `gi_dong`, Lỗ thở nhỏ `vang_hoe`, Con nào cũng cần ô-xi `do_son`. Giỏ: Mang `cham`, Da ẩm `gi_dong`, Lỗ thở nhỏ `vang_hoe`.
 - Ý chính chưa có trường hình. Gợi ý nếu sau này có màn tóm tắt: mang cá; ếch da ướt; sâu bướm có lỗ thở.
+- **SK-134 (08/12): chữ đổi, ảnh giữ; không ảnh mới, không ảnh gỡ.** Bốn ô Học, giỏ, thẻ, lựa chọn giữ ảnh và khoá. Ví dụ đã đổi nhưng vẫn khớp hình: ô Lỗ thở nhỏ (hình sâu bướm: ví dụ ba nhắc sâu bướm là côn trùng), ô Con nào cũng cần ô-xi (hình cá voi: ví dụ một nhắc cá voi thở bằng phổi).
 
 ## Ghi chú cho dev
 

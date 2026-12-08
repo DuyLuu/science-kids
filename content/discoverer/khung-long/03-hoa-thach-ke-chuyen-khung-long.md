@@ -20,16 +20,19 @@ en: I can say how a fossil forms.
 vi: Em kể được hoá thạch hình thành ra sao.
 
 ## Ý chính
-1.en: Fossils are bones, teeth, eggs and footprints from long ago.
-1.vi: Hoá thạch là xương, răng, trứng và dấu chân từ thời xa xưa.
+1.en: Very old bones and teeth are found in rock. We call them fossils.
+1.vi: Xương và răng rất xưa được tìm thấy trong đá. Ta gọi chúng là hoá thạch.
 2.en: Over millions of years, buried bones slowly turn to rock.
 2.vi: Qua hàng triệu năm, xương bị vùi trong bùn cát dần hoá thành đá.
 3.en: Scientists study fossils to learn about dinosaurs.
 3.vi: Các nhà khoa học nghiên cứu hoá thạch để tìm hiểu về khủng long.
-> Ý một thêm "eggs · trứng" so với bảng kế hoạch ở `_topic.md` ("bones, teeth and footprints"), để khớp ô Học thứ hai và ba nhóm bắt buộc ở phần Chơi; câu vẫn mười từ. Ý hai, ý ba giữ nguyên. Bảng kế hoạch ở `_topic.md` đã sửa theo (rà chéo 9/11).
+> SK-134 (08/12): ý một viết lại (trước: "Fossils are bones, teeth, eggs and footprints from long ago."): tả trước ("very old bones and teeth are found in rock"), tên sau ("We call them fossils", K3, K8; che "fossils" thì vẫn còn một điều bé hiểu). Trứng và dấu chân chuyển sang ô Dấu chân và trứng (ý một ghép ô Xương và răng, như `KeyPointPicturesTests` [1, 3, 4]). Ý hai, ý ba giữ nguyên.
 > Ý một nói "từ thời xa xưa", ý hai nói "hoá thành đá". Bé cần cả hai điều kiện: một khúc xương chỉ cũ thôi thì chưa phải hoá thạch (`fossil_is_old_bone`, câu q6).
 > Chủ đề này đứng trước *Đá và đất*, nên bài tự giới thiệu ý nền về đá: bùn cát phủ lên xương, rồi cả xương lẫn bùn dần hoá thành đá (ô Học thứ ba). Không dùng tên "đá trầm tích", không nói khuôn, bản đúc, chất khoáng (để dành *Đá và đất*, mục "Để dành cho chủ đề khác" ở `_topic.md`). Không dạy tiến hoá.
 > Chữ "hoá thạch" là từ Hán Việt, nghĩa đen là "hoá thành đá". Phụ đề tiếng Việt nhắc "hoá thành đá" ở ý hai, phần Chơi, câu q1 và câu q6 để bé nghe ra nghĩa của chính tên gọi.
+> K1–K16 (SK-134, 08/12): bậc dựng lại theo luật 6 (tự chấm trước: trượt 7 tiêu chí nặng K1, K3, K4, K5, K8, K10, K14); làm ở mức viết lại chữ Học, ý chính một, giải thích và gợi ý Quiz, bỏ một từ vựng (`palaeontologist`); giữ Chơi, ảnh, đáp án, lựa chọn, thứ tự ô; trước trượt 12/16 (K1, K2, K3, K4, K5, K8, K10, K12, K13, K14, K15, K16; chưa có số máy) → sau 0/16. K14 tay = 3 (fossil, skeleton, footprint); `museum` là từ quen, tên khủng long có hình (T. rex, Triceratops) là tên riêng. K4: ô Hình thành không có so sánh an toàn (có dòng `>` ghi lý do), "cứng và nặng như hòn đá" (ô Xương và răng) và mốc "nhiều ngày hơn em đếm được" thay cho số. K8: ý một tả trước, "We call them fossils" sau (kiểu bản đạt của lô D1); ý hai, ba không thuật ngữ mới. K10: q1 ← ô Hình thành; q2 ← ô cuối ví dụ hai (bảo tàng); q3 ← ô Hình thành ví dụ một; q4 ← ô Xương và răng, ô Dấu chân và trứng; q5 ← ô Hình thành ví dụ một ("giữ cho xương an toàn"); q6 ← ô Hình thành. K13: mọi giải thích có "vì/nên", cũ-mới hoặc so sánh, không chép câu chính. K16: "millions of years" duy nhất một lần ở ô Hình thành, có mốc "nhiều ngày hơn em có thể đếm" nối với bài một; các ô khác không có số.
+> Tự chấm vòng 2 (08/12): K13 q2 ("Museums keep fossils safe, so everyone can see them.") và q5 ("Mud soon covers it, so it may turn to rock.") nay có "so" nối lý do, không chép ví dụ ô nữa. Không đổi đáp án, lựa chọn; `version` giữ.
+> Ghép ý chính (đếm tay, nhãn + câu chính của ô; Test `KeyPointPicturesTests` [1, 3, 4]): ý 1 ↔ ô Bones and teeth (năm từ chung: old, bone, tooth, find, rock); ô Footprints and eggs chỉ một (fossil); ý 2 ↔ ô How fossils form (câu giống hệt, bảy từ); ý 3 ↔ ô Where pictures come from (năm: scientist, study, fossil, learn, dinosaur).
 
 ## Khởi động
 
@@ -51,10 +54,10 @@ image.alt.en: Land, sea and sky
 image.alt.vi: Đất liền, biển và bầu trời
 hint.en: Look at each one. How did it move around?
 hint.vi: Em nhìn từng con nhé. Con đó di chuyển bằng cách nào?
-explanation_correct.en: Triceratops walked on strong legs straight under its body.
-explanation_correct.vi: Khủng long ba sừng đi bằng chân thẳng dưới thân.
-explanation_wrong.en: Flying and sea reptiles were not dinosaurs.
-explanation_wrong.vi: Thằn lằn bay và bò sát biển không phải khủng long.
+explanation_correct.en: Its legs stood under it, so it walked on land.
+explanation_correct.vi: Chân nó thẳng dưới thân, nên nó đi trên cạn.
+explanation_wrong.en: One flew and one swam. Dinosaurs walked on land.
+explanation_wrong.vi: Một con bay, một con bơi. Khủng long đi trên cạn.
 > Câu phân loại (luật rà chéo 9/11, `_topic.md` mục "Khi soạn năm bài"): nhãn và `alt` của ba lựa chọn tả cách di chuyển, không ghi tên. Bản trước để nhãn "khủng long ba sừng", nên phụ đề tiếng Việt tự nói đáp án. Nhãn "walked on strong legs" lấy từ giải thích của câu q2 bài hai ("Dinosaurs walked on strong legs."). Giải thích sau khi bé chọn vẫn gọi tên ba con vật.
 > Rà chữ tester 9/11 (N2): gợi ý cũ "Khủng long là bò sát sống trên cạn. Em nhìn chân của từng con nhé." nhắc đúng tiêu chí của nhãn đáp án ("đi bằng những đôi chân khoẻ"). Gợi ý mới chỉ cách nghĩ: nhìn từng con, tự hỏi con đó di chuyển ra sao; bé phải tự nhớ khủng long sống ở đâu (bài hai). Giải thích không nói "thằn lằn bay không đi trên mặt đất", vì thằn lằn bay cũng đi được trên mặt đất; nhãn "flew with big wings" chỉ nói cách nó di chuyển chủ yếu.
 > Ba hình dùng lại ba tranh nền kem ở kệ Chơi bài hai: cùng kiểu, cùng cỡ, bé nhận ra ba con vật đã gặp.
@@ -101,10 +104,10 @@ image.alt.vi: Con gà mái
 answer: true
 hint.en: Remember the three dinosaurs you found last lesson.
 hint.vi: Em nhớ lại ba con khủng long em đã tìm ở bài trước nhé.
-explanation_correct.en: Some small dinosaurs even had feathers.
-explanation_correct.vi: Có loài khủng long nhỏ còn có lông vũ.
-explanation_wrong.en: Some dinosaurs were small, like a chicken.
-explanation_wrong.vi: Có loài khủng long chỉ nhỏ cỡ con gà.
+explanation_correct.en: A chicken is small, and so were some dinosaurs.
+explanation_correct.vi: Con gà nhỏ, và có loài khủng long cũng nhỏ như vậy.
+explanation_wrong.en: Dinosaurs came in many sizes, from bus to chicken.
+explanation_wrong.vi: Khủng long có đủ cỡ, từ to cỡ xe buýt tới nhỏ cỡ con gà.
 feedback_false.en: Dinosaurs came in many sizes, big and small.
 feedback_false.vi: Khủng long có đủ cỡ, to có, nhỏ có.
 > [CẦN KIỂM] Như `dinosaurs_all_alike` ở `_topic.md`: một số loài khủng long ăn thịt nhỏ dài khoảng một mét tính cả đuôi, nặng vài ki-lô-gam, cỡ con gà (biên tập nhớ ví dụ Compsognathus).
@@ -124,8 +127,8 @@ image.alt.en: A cycad tree
 image.alt.vi: Cây vạn tuế
 hint.en: Think of the timeline. Which animals came much later?
 hint.vi: Em nhớ lại trục thời gian. Con nào có muộn hơn nhiều?
-explanation_correct.en: Frogs lived then, and frogs still live today.
-explanation_correct.vi: Ếch có từ thời đó, ngày nay vẫn còn.
+explanation_correct.en: Frogs are on the timeline with dinosaurs. Mammoths come later.
+explanation_correct.vi: Ếch có mặt cùng thời khủng long. Voi ma mút đến sau.
 explanation_wrong.en: Frogs were there long before mammoths and buffaloes.
 explanation_wrong.vi: Ếch có từ lâu, trước voi ma mút và trâu.
 > [CẦN KIỂM] Như bảng Tên gọi ở `_topic.md`: ếch đã có từ thời khủng long; họ hàng của cây vạn tuế đã có từ thời khủng long. Voi ma mút và trâu có muộn hơn rất nhiều.
@@ -160,6 +163,8 @@ image.alt.vi: Con trâu
 
 ## Học
 
+> Câu hỏi trục: How do we know about dinosaurs? · Làm sao mình biết về khủng long?
+> SK-134 (08/12): bốn ô, thứ tự giữ (test `KeyPointPicturesTests` [1, 3, 4] và `SK047ShotsUITests`). Ô Dấu chân và trứng đặt câu hỏi dẫn ("nhưng làm sao chúng vào trong đá?"), ô Hình thành trả lời bằng ba bước (bùn cát phủ kín, giữ an toàn, dần hoá đá), ô cuối trả lời câu hỏi trục (nhà khoa học đào, nghiên cứu hoá thạch). Bỏ từ `palaeontologist` (K14: fossil, skeleton, footprint = 3).
 > Bốn ô, từ cụ thể tới trừu tượng: ô Xương và răng, ô Dấu chân và trứng (ý một, vật nhìn thấy được), ô Hoá thạch hình thành ra sao (ý hai, quá trình hàng triệu năm), ô Hình khủng long từ đâu mà có (ý ba, cách các nhà khoa học dùng hoá thạch).
 > Ô thứ ba là chỗ sửa `fossil_is_old_bone` lần đầu: món ví dụ kể quá trình theo thứ tự, và nói cả xương lẫn bùn dần hoá thành đá. Ô thứ tư sửa `dinosaur_pictures_are_photos`, không gắn key ở câu nào (theo `_topic.md`).
 > Không dùng `sentence_card`: app 0.1.0 chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên ở màn Học.
@@ -176,20 +181,19 @@ complete_when: all_seen
 label.en: Bones and teeth
 label.vi: Xương và răng
 color: nau_dat
-sentence.en: Fossils can be bones and teeth from long ago.
-sentence.vi: Hoá thạch có thể là xương và răng từ thời xa xưa.
+sentence.en: Very old bones and teeth are found in rock.
+sentence.vi: Xương và răng rất xưa được tìm thấy trong đá.
+> SK-134 (08/12): câu chính nay là câu đầu của ý chính một; tên "fossils" đứng sau, ở ví dụ một (K1, K3).
 image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/t_rex`, không thêm nhãn chữ (Duy 10/11: hình không có chữ)
 image.alt.en: A T. rex skeleton in a museum
 image.alt.vi: Bộ xương khủng long bạo chúa trong bảo tàng
-examples.1.en: skeleton
-examples.1.vi: bộ xương
-examples.2.en: leg bone
-examples.2.vi: xương chân
-examples.3.en: a T. rex tooth as long as a banana
-examples.3.vi: răng khủng long bạo chúa dài cỡ quả chuối
-examples.4.en: hard and heavy like rock
-examples.4.vi: cứng và nặng như đá
-> [CẦN KIỂM] Răng khủng long bạo chúa dài cỡ quả chuối: biên tập nhớ chiếc răng lớn nhất tính cả chân răng dài khoảng ba mươi xăng-ti-mét, phần lộ khỏi lợi khoảng mười lăm xăng-ti-mét; quả chuối khoảng mười lăm đến hai mươi xăng-ti-mét. Cách so "cỡ quả chuối" hay gặp trong sách thiếu nhi, chưa tra nguồn.
+examples.1.en: we call them fossils
+examples.1.vi: ta gọi chúng là hoá thạch
+examples.2.en: all the bones together: a skeleton
+examples.2.vi: tất cả xương ghép lại: một bộ xương
+examples.3.en: hard and heavy, like a stone
+examples.3.vi: cứng và nặng, như hòn đá
+> SK-134 (08/12): ba ví dụ (trước bốn, K15). Bỏ "leg bone" (thừa) và "răng cỡ quả chuối" (thêm một sự kiện và một phép so kích thước không phục vụ ý; [CẦN KIỂM] cũ về chiếc răng bỏ theo, hình bộ xương vẫn thấy răng). Ví dụ hai tả trước (xương ghép lại) rồi mới đặt tên "skeleton" (K3).
 > [CẦN KIỂM] "Cứng và nặng như đá": theo ghi chú của `fossil_is_old_bone` ở `_topic.md`. Món này là chỗ để gợi ý câu q1 trỏ về.
 > Hình là ảnh bộ xương khủng long bạo chúa của thẻ thưởng bài một (dựng kiểu mới, thấy rõ hàng răng). Từ `skeleton` dùng lại cùng ảnh này. Từ 10/11 tối câu q2 (ảnh hộp sọ riêng) và lựa chọn q3_museum (hình tự vẽ) không dùng ảnh này nữa. Từ 10/11 hình không có nhãn chữ "skeleton", "tooth"; hai tên này có ở món ví dụ của ô.
 
@@ -202,12 +206,13 @@ sentence.vi: Dấu chân và trứng cũng có thể thành hoá thạch.
 image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/tray_rock_trackway`, không thêm nhãn chữ (Duy 10/11: hình không có chữ)
 image.alt.en: A line of fossil footprints in rock
 image.alt.vi: Đường dấu chân hoá thạch trên đá
-examples.1.en: footprints in rock
-examples.1.vi: dấu chân in trên đá
-examples.2.en: a line of footprints
-examples.2.vi: đường dấu chân nối nhau
-examples.3.en: eggs in a nest
-examples.3.vi: trứng trong tổ
+examples.1.en: a line of footprints in rock
+examples.1.vi: một đường dấu chân in trên đá
+examples.2.en: eggs in a nest, turned to rock
+examples.2.vi: trứng trong tổ đã hoá thành đá
+examples.3.en: but how did they get into rock?
+examples.3.vi: nhưng làm sao chúng vào trong đá?
+> SK-134 (08/12): ví dụ ba là câu hỏi dẫn sang ô Hình thành (K5). Ví dụ một, hai nói rõ "trong đá", "hoá thành đá" để câu q4 (trứng trong đá) dựa vào ô này (K10).
 > [CẦN KIỂM] Cách nói giản lược: con vật giẫm lên bùn mềm, dấu chân được phủ kín rồi dần hoá thành đá; trứng cũng có thể hoá thạch. Bài bốn dùng tiếp "trứng trong tổ" (ý một bài bốn), nên ở đây chỉ nói trứng là một loại hoá thạch, chưa nói khủng long con nở ra.
 > Rà chữ 9/11 (tester n11, SK-033): bản trước ghép hai hình dùng lại (đường dấu chân và ổ trứng) vào một `image`, mà một `image` chỉ có một ảnh. Biên tập chọn một ảnh, đường dấu chân `tray_rock_trackway`, vì:
 > - dấu chân là loại hoá thạch khó tin nhất với trẻ (không phải một phần thân con vật), và được hỏi lại ở bài bốn (w2) và bài năm (w3);
@@ -224,14 +229,13 @@ sentence.vi: Qua hàng triệu năm, xương bị vùi dần hoá thành đá.
 image.brief: [hình vẽ] Hình vuông designer tự vẽ gần thực tế (Duy 10/11), ba khung nối bằng mũi tên đơn giản trên nền trơn. Khung một: vài khúc xương lớn nằm nửa chìm trong bùn nâu ven một con sông thời xa xưa, bờ có dương xỉ; chỉ có xương sạch, không có thịt, không có xác con vật. Khung hai: cùng chỗ đó nhìn cắt ngang lòng đất, nhiều lớp bùn và cát màu khác nhau phủ dày lên trên xương. Khung ba: rất lâu sau, vách đá nhiều lớp, bàn tay nhà cổ sinh vật học (chỉ thấy tay) cầm chổi nhỏ chải lộ ra khúc xương nâu sẫm trong đá. Không có chữ, không ghi nhãn dưới khung. Khung một và khung hai có file vẽ riêng cho câu q3 và câu q1. Từ khoá tìm ảnh (EN): fossil formation stages illustration, bones buried sediment layers cross section, palaeontologist brushing fossil bone in rock
 image.alt.en: How a bone becomes a fossil, in three steps
 image.alt.vi: Ba bước một khúc xương thành hoá thạch
-examples.1.en: bones in mud by a river
-examples.1.vi: xương nằm trong bùn ven sông
-examples.2.en: mud and sand cover the bones
-examples.2.vi: bùn và cát phủ kín xương
+examples.1.en: mud and sand cover bones, keeping them safe
+examples.1.vi: bùn và cát phủ kín xương, giữ cho xương an toàn
+examples.2.en: more days than you could ever count
+examples.2.vi: nhiều ngày hơn em có thể đếm
 examples.3.en: bones and mud slowly turn to rock
 examples.3.vi: xương và bùn dần hoá thành đá
-examples.4.en: a palaeontologist digs them up
-examples.4.vi: nhà cổ sinh vật học đào xương lên
+> Không có so sánh an toàn (K4) cho việc xương hoá thành đá (nước và chất khoáng thấm vào xương; bùn khô cứng không giống vậy), nên ô tả bằng kết quả bé hình dung được: ba khung hình xương nằm trong bùn, bùn cát phủ kín, rất lâu sau xương nằm trong đá. Mốc cho "hàng triệu năm" (K16): ví dụ hai, "nhiều ngày hơn em có thể đếm", nối với phép đếm ở bài một. SK-134 (08/12): ba ví dụ (trước bốn, K15); bỏ "nhà cổ sinh vật học đào xương lên" (từ `palaeontologist` bỏ ở K14; ý "đào lên" chuyển xuống ô cuối).
 > [CẦN KIỂM] "Xương hoá thành đá" là cách nói giản lược đã ghi ở `fossil_is_old_bone` (nước ngấm vào, chất khoáng lấp đầy hoặc thay dần phần xương). Món ba thêm "bùn cũng dần hoá thành đá" để bé hiểu vì sao về sau người ta đào thấy xương trong đá; đây là ý nền duy nhất về đá của bài, không đặt tên loại đá. Chuyên môn xác nhận cách nói này dùng được cho trẻ bảy đến chín tuổi.
 > Khung một chỉ vẽ xương, không vẽ con vật vừa chết, theo mục An toàn của `_topic.md`.
 
@@ -245,14 +249,13 @@ sentence.vi: Nhờ hoá thạch, nhà khoa học biết khủng long trông ra s
 image.brief: [ảnh] Một ảnh trong bảo tàng ở London: bộ xương khủng long ba sừng trên nền trắng và một mô hình nhỏ khủng long ba sừng đứng cạnh, cùng hướng nhìn ngang; không có người; tấm biển nhỏ cạnh đế mô hình có chữ, không đọc được ở cỡ ô; không thêm nhãn chữ (Duy 10/11: hình không có chữ; "model", "skeleton" có ở món ví dụ và `alt`). Một ảnh có đủ ý của ô, không ghép hai ảnh như brief đầu, không dùng lại mô hình ở công viên của bài một. Từ khoá tìm ảnh (EN): Triceratops skeleton and model museum
 image.alt.en: A Triceratops skeleton next to a model
 image.alt.vi: Bộ xương khủng long ba sừng bên cạnh mô hình
-examples.1.en: a model made from fossils
-examples.1.vi: mô hình làm theo hoá thạch
-examples.2.en: a painting made from fossils
-examples.2.vi: tranh vẽ theo hoá thạch
-examples.3.en: no photos of living dinosaurs
-examples.3.vi: không có ảnh chụp khủng long còn sống
-examples.4.en: most colours are a guess
-examples.4.vi: màu của hầu hết khủng long là đoán
+examples.1.en: scientists dig fossils out of rock
+examples.1.vi: nhà khoa học đào hoá thạch ra khỏi đá
+examples.2.en: museums show fossils and models
+examples.2.vi: bảo tàng trưng bày hoá thạch và mô hình
+examples.3.en: no one took photos of living dinosaurs
+examples.3.vi: chưa ai chụp ảnh khủng long còn sống
+> SK-134 (08/12): ba ví dụ (trước bốn, K15). Ví dụ một, hai là chỗ dựa của q2 (bảo tàng) và q3 (đào lên từ đá), trước đây hai câu này hỏi điều Học chưa nói (K10). Bỏ "tranh vẽ theo hoá thạch" (ý nằm trong câu chính) và "màu là đoán" (thêm một sự kiện, K15; [CẦN KIỂM] về màu bên dưới giữ làm ghi chú, không còn trong chữ cho trẻ).
 > [CẦN KIỂM] Theo `dinosaur_pictures_are_photos` ở `_topic.md`: màu da, màu lông của hầu hết khủng long là phỏng đoán; với vài loài có lông vũ, các nhà khoa học tìm ra màu nhờ dấu vết rất nhỏ trong hoá thạch. Chữ cho trẻ nói "hầu hết", không nói "tất cả".
 > Hình ô này là bộ xương đặt cạnh mô hình của chính loài đó, để bé thấy mô hình được làm theo bộ xương. `alt` nói rõ "model", "skeleton" theo Quy ước hình mục năm.
 
@@ -402,12 +405,12 @@ prompt.vi: Xương bị vùi kín sẽ dần hoá thành gì?
 image.brief: [hình vẽ] Khung hai của hình vẽ `explore_forms`, designer vẽ thành file riêng (10/11): mặt cắt lòng đất, nhiều lớp bùn và cát phủ dày trên mấy khúc xương; xương vẫn màu trắng ngà, chưa vẽ thành đá, để không lộ đáp án; không có chữ
 image.alt.en: Bones buried under mud and sand
 image.alt.vi: Xương bị vùi dưới bùn và cát
-hint.en: Fossil bones feel hard and heavy. What else feels like that?
-hint.vi: Xương hoá thạch sờ vào thấy cứng và nặng. Còn thứ gì cũng như vậy?
-explanation_correct.en: That is why fossil bones feel hard and heavy.
-explanation_correct.vi: Vì vậy xương hoá thạch cứng và nặng.
-explanation_wrong.en: Over millions of years, buried bones slowly turn to rock.
-explanation_wrong.vi: Qua hàng triệu năm, xương bị vùi dần hoá thành đá.
+hint.en: What else is hard and heavy like fossil bones?
+hint.vi: Còn thứ gì cứng và nặng như xương hoá thạch?
+explanation_correct.en: Bones turned to rock, so they feel hard and heavy.
+explanation_correct.vi: Xương đã hoá thành đá, nên sờ vào cứng và nặng.
+explanation_wrong.en: Mud and sand cover bones. The bones then turn to rock.
+explanation_wrong.vi: Bùn và cát phủ lên xương. Rồi xương hoá thành đá.
 > DOK 1: nhớ lại ý hai. Hai lựa chọn sai là bùn và cát, chính là hai thứ phủ lên xương ở ô Học thứ ba; bé nhớ nhầm bước thì chọn hai thứ này. Gợi ý trỏ về món "hard and heavy like rock" ở ô Xương và răng, không nói thẳng đáp án.
 #### option q1_rock
 correct: true
@@ -452,10 +455,10 @@ image.alt.vi: Hộp sọ khủng long bạo chúa
 > Câu hỏi "Where can you see a dinosaur skeleton today?" vẫn hợp: hộp sọ là một phần của bộ xương, hình cho thấy vật được hỏi mà không cho thấy nơi trưng bày, nên không lộ đáp án; giải thích nói "skeletons and fossils". Nếu PM muốn hình khớp từng chữ với câu hỏi (từ `skeleton` dạy "tất cả các khúc xương"), đổi câu hỏi thành "Where can you see dinosaur fossils today?" · "Ngày nay, em có thể xem hoá thạch khủng long ở đâu?" (cần sinh lại hai clip); biên tập đề xuất giữ.
 hint.en: Where do people keep very old things to show?
 hint.vi: Người ta giữ và trưng bày những đồ vật rất xưa ở đâu?
-explanation_correct.en: Museums keep fossils safe and show them to everyone.
-explanation_correct.vi: Bảo tàng giữ gìn hoá thạch và trưng bày cho mọi người.
-explanation_wrong.en: Fossils and skeletons are kept in museums.
-explanation_wrong.vi: Hoá thạch và bộ xương được giữ ở bảo tàng.
+explanation_correct.en: Museums keep fossils safe, so everyone can see them.
+explanation_correct.vi: Bảo tàng giữ hoá thạch an toàn, nên ai cũng xem được.
+explanation_wrong.en: Zoos and fields are for living things. Museums keep old fossils.
+explanation_wrong.vi: Sở thú và ruộng là nơi của vật còn sống. Bảo tàng giữ hoá thạch xưa.
 > DOK 1: nhớ lại ô Xương và răng và từ `museum`. Câu hỏi nói "skeleton" nhưng không lựa chọn nào có chữ "skeleton" hay "bộ xương", để bé không đọc nhãn mà đoán. Hình câu hỏi là vật được hỏi (hộp sọ của một bộ xương), không thấy phòng trưng bày để không lộ đáp án; hình lựa chọn bảo tàng không có bộ xương khủng long.
 > Lựa chọn sở thú bắt ý ngây thơ "khủng long còn sống ở đâu đó". Câu này cũng nối mục An toàn ở `_topic.md`: khuyến khích bé xem hoá thạch ở bảo tàng cùng gia đình.
 #### option q2_zoo
@@ -500,8 +503,8 @@ image.alt.en: Bones in mud by a river
 image.alt.vi: Xương nằm trong bùn ven sông
 hint.en: What must happen before bones can turn to rock?
 hint.vi: Muốn hoá thành đá, trước hết xương phải ra sao?
-explanation_correct.en: Mud and sand covered the bones and kept them safe.
-explanation_correct.vi: Bùn cát phủ kín xương và giữ cho xương an toàn.
+explanation_correct.en: Covered bones stay safe, so they can turn to rock.
+explanation_correct.vi: Xương được phủ kín thì giữ nguyên, nên mới có thể hoá đá.
 explanation_wrong.en: Bones must be covered before they can turn to rock.
 explanation_wrong.vi: Xương phải được phủ kín trước rồi mới hoá đá.
 > DOK 2: xếp thứ tự các bước, thay cho câu `order_sequence` mà app 0.1.0 chưa hiện được. Ba lựa chọn đều là bước thật của câu chuyện hoá thạch; bé phải chọn bước ngay sau, không chọn bước muộn hơn.
@@ -550,12 +553,12 @@ image.brief: [ảnh] Bộ dụng cụ của nhà cổ sinh vật học bày trê
 image.alt.en: Tools for finding fossils
 image.alt.vi: Dụng cụ tìm hoá thạch
 > Hình gốc, dùng lại ở bài bốn (hình câu w1 và q2: dụng cụ tìm hoá thạch, không có hoá thạch).
-hint.en: Which ones came from long ago and turned to rock?
-hint.vi: Thứ nào có từ thời xa xưa và đã hoá thành đá?
-explanation_correct.en: Fossils are very old things that turned to rock.
-explanation_correct.vi: Hoá thạch là thứ rất xưa đã hoá thành đá.
-explanation_wrong.en: Only the skull and eggs in rock are very old.
-explanation_wrong.vi: Chỉ hộp sọ và trứng trong đá là rất xưa.
+hint.en: Which ones feel hard and heavy, like a stone?
+hint.vi: Thứ nào sờ vào cứng và nặng như hòn đá?
+explanation_correct.en: Both are in rock, so they are fossils.
+explanation_correct.vi: Cả hai nằm trong đá, nên là hoá thạch.
+explanation_wrong.en: A model and hen's eggs are new, not fossils.
+explanation_wrong.vi: Mô hình và trứng gà là đồ mới, không phải hoá thạch.
 > DOK 2: phân loại bốn vật mới, không trùng hình phần Chơi. Mỗi món sai giống một món đúng: trứng gà giống trứng trong đá; mô hình khủng long trông giống khủng long hơn cả hộp sọ. Món mô hình là lựa chọn sai nối với `dinosaur_pictures_are_photos` (mô hình do người làm, không phải hoá thạch); không gắn key, vì Discoverer chỉ có một câu gắn misconception.
 > Hình câu hỏi là bộ dụng cụ tìm hoá thạch, không có hoá thạch, theo Quy ước hình mục bốn.
 > Câu phân loại (luật rà chéo 9/11): nhãn và `alt` của bốn lựa chọn tả đặc điểm, không có chữ "fossil" · "hoá thạch" hay "dinosaur" · "khủng long", vì câu hỏi chính là "những thứ nào là hoá thạch khủng long". Nhãn tả đặc điểm ("in rock", "in a park").
@@ -610,8 +613,8 @@ image.alt.en: A big bone
 image.alt.vi: Một khúc xương to
 hint.en: Think of the first steps of how a fossil forms.
 hint.vi: Em nhớ lại những bước đầu tiên khi hoá thạch hình thành nhé.
-explanation_correct.en: Mud covers this bone quickly and keeps it safe.
-explanation_correct.vi: Bùn sớm phủ kín khúc xương này, che chở cho nó.
+explanation_correct.en: Mud soon covers it, so it may turn to rock.
+explanation_correct.vi: Bùn sớm phủ kín nó, nên nó có thể hoá thành đá.
 explanation_wrong.en: Only the bone in river mud gets covered quickly.
 explanation_wrong.vi: Chỉ khúc xương trong bùn sông được phủ kín sớm.
 > DOK 2: áp dụng ý hai vào tình huống mới, ở thời nay. Ba lựa chọn là cùng một khúc xương ở ba chỗ; chỉ một chỗ có bùn phủ lên. Câu này cũng cho bé thấy chuyện hoá thạch không chỉ xảy ra thời khủng long, mà không nói tới tiến hoá hay loài nào khác.
@@ -672,10 +675,10 @@ answer: false
 hint.en: Remember the steps of how a fossil forms.
 hint.vi: Em nhớ lại các bước hoá thạch hình thành nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ hỏi "khúc xương đã thay đổi ra sao", câu trả lời ("hoá thành đá") chính là lời bác bỏ. Gợi ý mới trỏ cả quá trình (ô Hoá thạch hình thành ra sao, câu q3), bé tự tìm bước quyết định.
-explanation_correct.en: Over millions of years, the bone slowly turned to rock.
-explanation_correct.vi: Qua hàng triệu năm, khúc xương đã dần hoá thành đá.
-explanation_wrong.en: This bone was buried and slowly turned to rock.
-explanation_wrong.vi: Khúc xương bị vùi kín rồi dần hoá thành đá.
+explanation_correct.en: The bone was buried, so it slowly turned to rock.
+explanation_correct.vi: Khúc xương bị vùi kín, nên dần hoá thành đá.
+explanation_wrong.en: Over a long time, buried bones turn into hard rock.
+explanation_wrong.vi: Qua thời gian rất dài, xương bị vùi dần hoá thành đá cứng.
 feedback_true.en: A fossil bone feels hard and heavy, like rock.
 feedback_true.vi: Xương hoá thạch sờ thấy cứng và nặng như đá.
 > DOK 3: bắt lỗi một lời nói bằng bằng chứng trong bài (ô Hoá thạch hình thành ra sao, phần Chơi). Lời Na đúng theo `_topic.md` mục "Câu sáu, lời Na". Đáp án Sai theo bảng Đáp án Đúng/Sai.
@@ -718,18 +721,7 @@ image.alt.en: A dinosaur footprint in rock
 image.alt.vi: Dấu chân khủng long in trên đá
 > [CẦN KIỂM] Giản lược như ô Dấu chân và trứng: dấu chân in trên bùn mềm, được phủ kín, rồi dần hoá thành đá.
 
-### palaeontologist
-id: 9f0a1bc2-ff14-41e3-bb6c-52e2827c36e1
-tier: extra
-term.en: palaeontologist
-term.vi: nhà cổ sinh vật học
-example.en: A palaeontologist digs fossils out of rock.
-example.vi: Nhà cổ sinh vật học đào hoá thạch ra khỏi đá.
-image.brief: [ảnh] Đôi bàn tay nhà cổ sinh vật học dùng dụng cụ nhỏ làm lộ hoá thạch trong đá ở một mỏ hoá thạch khủng long (Utah, Mỹ); đã cắt bỏ phần người phía trên, chỉ còn hai bàn tay, dụng cụ và đá, không thấy đầu, mặt; không có chữ. Từ khoá tìm ảnh (EN): palaeontologist hands tool fossil rock quarry
-image.alt.en: A palaeontologist digging out a fossil
-image.alt.vi: Nhà cổ sinh vật học đào hoá thạch
-> SK-033 (10/11 tối): ảnh chụp riêng của từ này (trước đây là ảnh của lựa chọn q3_dig; q3_dig nay là hình vẽ khung ba của `explore_forms`). Alt giữ.
-> Chính tả Anh "palaeontologist" theo bảng Tên gọi. [Nghe thử] giọng EN.
+> SK-134 (08/12): bỏ từ vựng `palaeontologist` (id `9f0a1bc2-ff14-41e3-bb6c-52e2827c36e1`, extra; ảnh bàn tay nhà cổ sinh vật học ở mục chọn ảnh `vocab.palaeontologist` thành mồ côi, designer gỡ). Lý do K14: từ không còn ở Học (ô Hình thành bỏ ví dụ "a palaeontologist digs them up") và là thuật ngữ thứ tư của bài. *Đá và đất* tự dạy từ này ở bài của nó.
 
 ### museum
 id: 730bc015-7d13-48c9-86fd-b353b8c25862

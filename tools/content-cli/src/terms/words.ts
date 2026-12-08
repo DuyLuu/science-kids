@@ -58,14 +58,18 @@ export type WordLists = {
   common: ReadonlySet<string>;
   /** Stem keys of non-concept-words-en.txt (above A2, but no concept). */
   nonConcept: ReadonlySet<string>;
+  /** Whole-label exemptions: lines of non-concept-words-en.txt with a space, as stem keys joined by " ". */
+  nonConceptPhrases?: ReadonlySet<string>;
 };
 
-function readList(file: string): Set<string> {
+function readList(file: string, phrases?: Set<string>): Set<string> {
   const keys = new Set<string>();
   for (const raw of readFileSync(file, "utf8").split(/\r?\n/)) {
     const line = raw.trim();
     if (line === "" || line.startsWith("#")) continue;
-    for (const key of phraseKeys(line)) keys.add(key);
+    const parts = phraseKeys(line);
+    if (phrases && parts.length > 1) phrases.add(parts.join(" "));
+    else for (const key of parts) keys.add(key);
   }
   return keys;
 }
@@ -73,6 +77,9 @@ function readList(file: string): Set<string> {
 let cached: WordLists | undefined;
 /** The two word lists, read once per process. */
 export function loadWordLists(): WordLists {
-  cached ??= { common: readList(COMMON_WORDS_FILE), nonConcept: readList(NON_CONCEPT_WORDS_FILE) };
+  if (!cached) {
+    const nonConceptPhrases = new Set<string>();
+    cached = { common: readList(COMMON_WORDS_FILE), nonConcept: readList(NON_CONCEPT_WORDS_FILE, nonConceptPhrases), nonConceptPhrases };
+  }
   return cached;
 }

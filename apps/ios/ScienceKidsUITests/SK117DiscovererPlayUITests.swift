@@ -49,6 +49,18 @@ import XCTest
 /// - `testEarthLesson4BasketsToReward`: lesson 4 *Volcanoes* (two baskets; q2 bank with the new
 ///   card, q4 `multi_choice` with a renamed choice) to Thưởng.
 ///
+/// SK-134 (pack `090476bfe185`, 08/12): *Dinosaurs* (`new-dinosaurs`, bundled) and *Breathing*
+/// (`new-breathing`) rewritten to the K1–K16 rubric (SK-125 lô 2). Already played to Thưởng on
+/// the new words: *khung-long* lesson 5 (`testDinosaursLesson5AxisSixToReward`, Chơi untouched)
+/// and *ho-hap* lesson 1 (`SK047FlowUITests.testDiscovererGoldenFlowWithHintAndRecap`, Tổng kết
+/// checked against the pack). Two more lessons, each to Thưởng with Tổng kết checked against the
+/// pack (every key point card's words, every new word on page 2, the objective):
+///
+/// - `testDinosaursLesson2BasketsToReward`: *khung-long* lesson 2 *What were dinosaurs?* (three
+///   baskets; q5 with a renamed right choice, `version` 2; q2 with its own sky picture).
+/// - `testBreathingLesson2RowToReward`: *ho-hap* lesson 2 *The journey of air* (`row` board of 3;
+///   new word `food_pipe`, two words left).
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -201,6 +213,22 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         quizToReward(lesson, in: app, shotPrefix: "sk131-e4")
     }
 
+    // MARK: SK-134
+
+    func testDinosaursLesson2BasketsToReward() throws {
+        let lesson = try lesson("new-dinosaurs", 2)
+        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "khung-long lesson 2 plays baskets")
+        XCTAssertEqual(Set(lesson.sortCards.map(\.group)).count, 3, "khung-long lesson 2: three baskets")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk134-d2")
+    }
+
+    func testBreathingLesson2RowToReward() throws {
+        let lesson = try lesson("new-breathing", 2)
+        XCTAssertEqual(lesson.playLayout, "row", "ho-hap lesson 2 plays a row board")
+        XCTAssertFalse(lesson.words.isEmpty, "ho-hap lesson 2 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk134-b2")
+    }
+
     func testEveryBatch4LessonOpensItsPlay() throws {
         XCTAssertEqual(openEveryPlay(lessonsOf: Self.batch4), 6, "6 lessons of lô 4 opened")
     }
@@ -300,6 +328,60 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         PackPlay.shot(self, "\(shotPrefix)-00-board")
         PackPlay.arrangeBoard(lesson, in: app, test: self, shot: "\(shotPrefix)-01-board-filled")
         quizToReward(lesson, in: app, shotPrefix: shotPrefix)
+    }
+
+    /// SK-134: Khởi động, Học, Chơi (baskets, or a board right at the first check), the quiz all
+    /// right, then Tổng kết read against the pack: page 1 one card per key point with its words,
+    /// page 2 every new word of `word_list` and the objective; then Thưởng.
+    private func playToRewardCheckingRecap(_ lesson: Pack.Lesson, shotPrefix: String) {
+        let app = PackPlay.launch(openLesson: lesson.id)
+        PackPlay.warmup(lesson, in: app)
+        A2Lesson.learn(app)
+        if lesson.sortCards.isEmpty {
+            XCTAssertTrue(A2Lesson.element(app, "lesson.arrange.board").waitForExistence(timeout: 10), "the board; \(A2Lesson.screenNow(app))")
+            usleep(PlayDrag.settle)
+            PackPlay.shot(self, "\(shotPrefix)-00-board")
+            PackPlay.arrangeBoard(lesson, in: app, test: self, shot: "\(shotPrefix)-01-board-filled")
+        } else {
+            for group in Set(lesson.sortCards.map(\.group)).sorted() {
+                XCTAssertTrue(app.buttons["lesson.sort.basket.\(group)"].waitForExistence(timeout: 10),
+                              "basket \(group); \(A2Lesson.screenNow(app))")
+            }
+            usleep(PlayDrag.settle)
+            PackPlay.shot(self, "\(shotPrefix)-00-baskets")
+            PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug)
+        }
+        A2Lesson.waitQuiz(app)
+        for item in lesson.quiz {
+            PackPlay.answerRight(item, in: app)
+            A2Lesson.next(app)
+        }
+
+        // Tổng kết page 1: one card per key point, its words those of the pack.
+        XCTAssertTrue(A2Lesson.element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết; \(A2Lesson.screenNow(app))")
+        for (index, keyPoint) in lesson.keyPoints.enumerated() {
+            let card = A2Lesson.element(app, "lesson.recap.key_point.\(index + 1)")
+            XCTAssertTrue(card.exists, "\(lesson.slug): no key point card \(index + 1)")
+            XCTAssertEqual(card.label, keyPoint, "\(lesson.slug): key point \(index + 1)")
+        }
+        XCTAssertFalse(A2Lesson.element(app, "lesson.recap.key_point.\(lesson.keyPoints.count + 1)").exists, "one card too many")
+        PackPlay.shot(self, "\(shotPrefix)-02-recap1")
+
+        // Page 2: the new words of the pack (no word left by the rewrite), the objective.
+        A2Lesson.tap(app, "lesson.recap.next")
+        XCTAssertTrue(A2Lesson.element(app, "lesson.recap.objective").waitForExistence(timeout: 5), "Tổng kết page 2; \(A2Lesson.screenNow(app))")
+        for word in lesson.words {
+            XCTAssertTrue(A2Lesson.element(app, "lesson.recap.word.\(word)").exists, "\(lesson.slug): no word \(word) on Tổng kết")
+        }
+        let shown = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.recap.word.'"))
+            .allElementsBoundByIndex.map(\.identifier)
+        XCTAssertEqual(Set(shown), Set(lesson.words.map { "lesson.recap.word.\($0)" }), "\(lesson.slug): the words on Tổng kết")
+        XCTAssertEqual(A2Lesson.element(app, "lesson.recap.objective").label, lesson.objective, "\(lesson.slug): objective")
+        PackPlay.shot(self, "\(shotPrefix)-03-recap2")
+        A2Lesson.tap(app, "lesson.recap.to_reward")
+        XCTAssertTrue(A2Lesson.element(app, "lesson.reward.title").waitForExistence(timeout: 10), "Thưởng did not open; \(A2Lesson.screenNow(app))")
+        PackPlay.shot(self, "\(shotPrefix)-04-reward")
+        app.terminate()
     }
 
     /// The quiz all right, Tổng kết, Thưởng.

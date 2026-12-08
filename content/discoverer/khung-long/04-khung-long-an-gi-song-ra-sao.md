@@ -27,8 +27,12 @@ vi: Em dựa vào manh mối từ hoá thạch để kể khủng long sống ra
 2.en: Many dinosaurs ate plants, and some ate meat.
 2.vi: Nhiều loài khủng long ăn thực vật, một số loài ăn thịt.
 > [CẦN KIỂM] Số loài ăn thực vật nhiều hơn số loài ăn thịt (`all_dinosaurs_ate_meat` ở `_topic.md`). Chữ cho trẻ chỉ nói "nhiều loài", "một số loài".
-3.en: Teeth and footprints are clues to how they lived.
-3.vi: Răng và dấu chân là manh mối cho biết chúng sống ra sao.
+3.en: Teeth show what they ate. Footprints show they walked in herds.
+3.vi: Răng cho biết chúng ăn gì. Dấu chân cho biết chúng đi thành đàn.
+> Vòng 2 (08/12): sửa `key_point_picture`. Trước: "Teeth and footprints are clues to how they lived." · "Răng và dấu chân là manh mối cho biết chúng sống ra sao." (chung đúng một từ "teeth" với ô). Nay câu hai ("Footprints show they walked in herds.") chung footprints, show, walked, herds với câu chính ô Cách tự vệ ("Footprints show some plant-eaters walked together in herds.") nên ghép ô 4; câu một giữ phần răng (ô 2, 3). Ý chính còn hai câu, mỗi câu ≤ 10 từ, không "X is called Y". Cần dev chạy lại `validate --key-points` và ios-dev đổi dòng kỳ vọng ý 3 của bài này sang ô 4 (trước ô 3).
+> K1–K16 (SK-134, 08/12): bậc viết lại chữ theo luật 6 (tự chấm trước: trượt 2 tiêu chí nặng K5, K10); làm ở mức viết lại ví dụ Học, giải thích và gợi ý Quiz; giữ ý chính, nhãn và câu chính các ô (để ghép ý chính không đổi), Chơi, ảnh, đáp án, lựa chọn, từ vựng; trước trượt 6/16 (K2, K5, K10, K12, K13, K15) → sau 0/16. K14 tay = 2 (herbivore, carnivore); `nest`, `hatch`, `herd`, `clue` là từ thường (như `fuel`, `squeeze` ở luật đếm), `armour`, `tail club` là tên bộ phận có hình ở ví dụ và Chơi; nếu `terms` đếm hết thì phần vượt là từ thường có hình. K10: q1 ← ô Trứng và tổ; q2 ← ô Ăn thịt (răng nhọn, như con dao); q3 ← ô Ăn thực vật (răng dẹt, như con trâu); q4 ← ô Cách tự vệ ví dụ một (nhiều dấu chân cùng hướng là đàn); q5 ← ô Ăn thực vật ví dụ ba (cổ dài với tới lá) và ô Cách tự vệ ví dụ ba (sừng, giáp); q6 ← ô Ăn thịt ví dụ một và ô Ăn thực vật. K13: mọi giải thích có "vì/nên", so sánh hoặc đối chiếu hai điều. K12: q3 gợi ý răng con trâu, q4 hỏi đếm đường dấu chân (không có/không).
+> Tự chấm vòng 2 (08/12): K14 tay = 3: herbivore, carnivore, herd (thẻ từ vựng và ô Cách tự vệ); `clue`, `plant-eater(s)` không tính (từ thường và nhãn ô, pm 08/12; `plant-eaters` là cách nói quen của bài, không phải từ thứ tư). K13 q5, q6 nay có "so" nối lý do. Gợi ý và giải thích EN rút về ≤ 10 từ. Ý chính 3 sửa (xem trên); các phần khác giữ.
+> Ghép ý chính (trước vòng 2): giữ nguyên nhãn, câu chính và ý chính nên không đổi so với trước khi viết lại (bản trước 0 `key_point_picture`; mặc định 1, 2, 3 như `KeyPointPicturesTests`). Ý 2 ghép ô Plant-eaters hay Meat-eaters hoà gần nhau (cùng số từ chung) từ trước, nhờ dev xác nhận bằng `validate --key-points`.
 
 ## Khởi động
 
@@ -50,12 +54,12 @@ prompt.vi: Cái nào là hoá thạch?
 image.brief: Dùng lại hình `hoa-thach-ke-chuyen-khung-long/q4`
 image.alt.en: Tools for finding fossils
 image.alt.vi: Dụng cụ tìm hoá thạch
-hint.en: Fossils are from long, long ago. Which one is that old?
-hint.vi: Hoá thạch có từ rất lâu về trước. Cái nào cũ như vậy?
-explanation_correct.en: This footprint is millions of years old.
-explanation_correct.vi: Dấu chân này có từ hàng triệu năm trước.
-explanation_wrong.en: Only the footprint in rock is millions of years old.
-explanation_wrong.vi: Chỉ dấu chân in trên đá có từ hàng triệu năm trước.
+hint.en: Fossils are very old. Which one is that old?
+hint.vi: Hoá thạch rất cũ. Cái nào cũ như vậy?
+explanation_correct.en: It turned to rock, so it is a fossil.
+explanation_correct.vi: Nó đã hoá thành đá, nên là hoá thạch.
+explanation_wrong.en: The toy and wet sand are new, not rock.
+explanation_wrong.vi: Đồ chơi và cát ướt là đồ mới, không phải đá.
 > Hình câu hỏi là cảnh chung, không có hoá thạch, để không lộ đáp án (Quy ước hình, mục bốn): dùng lại ảnh dụng cụ tìm hoá thạch của câu q4 bài ba (rà chéo 9/11, thay cho ảnh bàn làm việc riêng; ảnh Duy duyệt ở SK-033 là bộ dụng cụ trên nền trắng, không có vách đá bãi đào). Câu q2 cũng dùng hình này.
 > Câu phân loại (luật rà chéo 9/11): nhãn và `alt` của ba lựa chọn không có chữ "fossil" · "hoá thạch".
 
@@ -104,8 +108,8 @@ image.alt.vi: Khúc xương hoá thạch trong bảo tàng
 answer: false
 hint.en: Remember the fossil game in the last lesson.
 hint.vi: Em nhớ lại trò tìm hoá thạch ở bài trước nhé.
-explanation_correct.en: Teeth, footprints and eggs can be fossils, too.
-explanation_correct.vi: Răng, dấu chân và trứng cũng có thể thành hoá thạch.
+explanation_correct.en: Footprints and eggs turn to rock, so they are fossils.
+explanation_correct.vi: Dấu chân và trứng cũng hoá thành đá, nên cũng là hoá thạch.
 explanation_wrong.en: Footprints and eggs can turn to rock, too.
 explanation_wrong.vi: Dấu chân và trứng cũng có thể hoá đá.
 feedback_true.en: In the fossil game, you found eggs in rock.
@@ -131,8 +135,8 @@ hint.vi: Em nhớ lại những con vật không phải khủng long nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ hỏi "nó sống vào thời nào", câu trả lời chính là câu khẳng định. Gợi ý mới chỉ trỏ chỗ cần nhớ (ô Không phải khủng long, bài hai).
 explanation_correct.en: They lived then, but they were not dinosaurs.
 explanation_correct.vi: Chúng sống cùng thời, nhưng không phải khủng long.
-explanation_wrong.en: Flying reptiles and dinosaurs lived at the same time.
-explanation_wrong.vi: Thằn lằn bay và khủng long sống cùng thời.
+explanation_wrong.en: Both lived in dinosaur times. One flew, one walked.
+explanation_wrong.vi: Cả hai sống thời khủng long. Một con bay, một con đi bộ.
 feedback_false.en: Flying reptiles soared above dinosaurs long ago.
 feedback_false.vi: Thằn lằn bay từng bay trên đầu khủng long.
 > Câu trong bảng Khởi động ở `_topic.md`, đáp án Đúng. Giải thích khi đúng nhắc lại cả ý sửa `big_old_animal_is_dinosaur` của bài hai (sống cùng thời nhưng không phải khủng long), không gắn key.
@@ -141,6 +145,8 @@ feedback_false.vi: Thằn lằn bay từng bay trên đầu khủng long.
 
 ## Học
 
+> Câu hỏi trục: How do we know how dinosaurs lived? · Làm sao mình biết khủng long đã sống ra sao?
+> SK-134 (08/12): nhãn, câu chính và ý chính giữ nguyên (ghép ý chính mặc định 1, 2, 3 như `KeyPointPicturesTests`, không có dòng riêng cho bài này). Chỉ đổi ví dụ: ô Trứng và tổ đặt câu hỏi dẫn ("vậy làm sao biết chúng ăn gì?"); ô Ăn thực vật, ô Ăn thịt có so sánh đời thường (răng con trâu, con dao); ô Cách tự vệ trả lời bằng dấu chân và cho bé thấy manh mối (K4, K5).
 > Bốn ô theo bảng kế hoạch, xếp từ thấy được tới suy ra:
 > - ô Trứng và tổ (ý một): tổ trứng hoá thạch, nhìn là thấy;
 > - ô Khủng long ăn thực vật và ô Khủng long ăn thịt (ý hai): đặt hai loại răng cạnh nhau để bé so;
@@ -170,10 +176,10 @@ examples.1.en: many eggs in one nest
 examples.1.vi: nhiều quả trứng trong một tổ
 examples.2.en: tiny bones inside an egg
 examples.2.vi: xương khủng long con nằm trong trứng
-examples.3.en: some parents cared for babies
-examples.3.vi: một số loài chăm sóc con
+examples.3.en: so how do we know what they ate?
+examples.3.vi: vậy làm sao biết chúng ăn gì?
+> SK-134 (08/12): ví dụ ba thay "some parents cared for babies" (một sự kiện không phục vụ ý chính, và là [CẦN KIỂM] về loài chăm con; bỏ cả chữ lẫn [CẦN KIỂM]) bằng câu hỏi dẫn sang ô Ăn thực vật (K5, K15).
 > [CẦN KIỂM] Các nhà khoa học đã tìm thấy trứng hoá thạch còn xương khủng long con bên trong, nhờ vậy biết trứng của loài nào (biên tập nhớ, chưa tra nguồn).
-> [CẦN KIỂM] Tổ có nhiều trứng, vỏ trứng vỡ và khủng long con ở gần tổ cho thấy một số loài chăm sóc con (biên tập nhớ ví dụ Maiasaura). Chữ nói "một số loài", không nói "mọi loài" (`_topic.md`, Ghi chú "Bài bốn, ô Sống theo đàn").
 > Hình là ổ trứng hoá thạch trong đá của phần Chơi bài ba (rà chéo 9/11, cùng nội dung nên không tìm ảnh riêng). Lựa chọn q1_nest và từ `nest` dùng lại cùng ảnh này (hình không có nhãn chữ, Duy 10/11).
 
 #### group explore_plants
@@ -186,12 +192,13 @@ sentence.vi: Nhiều khủng long ăn thực vật, như dương xỉ, vạn tu�
 image.brief: [ảnh] Hộp sọ khủng long cổ dài (Diplodocus, bảo tàng Field ở Chicago) nhìn ngang, thấy rõ hàng răng mảnh, thẳng như bút chì ở đầu mõm; hộp sọ là bản đúc có phần trám màu xám; không có người, không thấy biển tên, không thêm nhãn chữ (Duy 10/11). Chỉ một ảnh, không ghép thêm dương xỉ và vạn tuế như brief đầu (một hình chỉ nhận một ảnh). Từ khoá tìm ảnh (EN): Diplodocus skull teeth museum
 image.alt.en: A long-necked dinosaur skull with pencil-like teeth
 image.alt.vi: Hộp sọ khủng long cổ dài có răng như bút chì
-examples.1.en: flat teeth to grind leaves
-examples.1.vi: răng dẹt để nghiền lá
-examples.2.en: pencil-like teeth to strip leaves
-examples.2.vi: răng như bút chì để tuốt lá
-examples.3.en: pine needles
-examples.3.vi: lá thông
+examples.1.en: flat teeth grind leaves, like a buffalo's
+examples.1.vi: răng dẹt nghiền lá, như răng con trâu
+examples.2.en: pencil-like teeth strip leaves
+examples.2.vi: răng như bút chì tuốt lá
+examples.3.en: long necks reached leaves up high
+examples.3.vi: cổ dài với tới lá trên cao
+> SK-134 (08/12): ví dụ ba thay "pine needles" (một món ăn thêm, không câu nào hỏi) bằng "cổ dài với tới lá trên cao" (câu q5 và câu w1 bài năm dựa vào ý này, K10). Ví dụ một thêm so sánh răng con trâu (K4; q3 dùng lại). [CẦN KIỂM] khủng long cổ dài ăn lá trên cao (đúng, nói theo nhóm).
 > Ô này là chỗ sửa chính của `all_dinosaurs_ate_meat` (câu sửa ở `_topic.md`: "Many dinosaurs ate plants, like ferns and cycads. Their teeth show what they ate."). Hai món ví dụ đầu là hai loại răng bé sẽ gặp lại ở phần Chơi.
 > Lệch bảng kế hoạch: "răng như chiếc chốt" đổi thành "răng như bút chì" (pencil-like teeth). Bút chì là vật bé cầm hằng ngày; biên tập nhớ các nhà khoa học cũng tả răng khủng long cổ dài Diplodocus là "pencil-like". Đã thêm vào bảng Tên gọi (rà chéo 9/11).
 > [CẦN KIỂM] Răng dẹt xếp sát nhau để nghiền lá (khủng long mỏ vịt), răng như bút chì để tuốt lá khỏi cành (khủng long cổ dài Diplodocus). Khủng long ăn thực vật ăn dương xỉ, cây vạn tuế, cây lá kim như thông và bách tán; họ hàng của thông đã có từ thời khủng long (bảng Tên gọi, dòng "cây thời khủng long"). Không dùng "ăn cỏ".
@@ -205,14 +212,15 @@ sentence.vi: Một số loài khủng long ăn thịt, có răng nhọn và cong
 image.brief: [ảnh] Hộp sọ hoá thạch khủng long bạo chúa trong bảo tàng, chụp ngang, miệng khép hờ, thấy rõ hàng răng to, nhọn và cong; không chụp thẳng vào miệng há, không có người, cắt biển tên, không thêm nhãn chữ (Duy 10/11). Từ khoá tìm ảnh (EN): Tyrannosaurus rex skull side view museum teeth
 image.alt.en: A T. rex skull in a museum
 image.alt.vi: Hộp sọ khủng long bạo chúa trong bảo tàng
-examples.1.en: T. rex
-examples.1.vi: khủng long bạo chúa
-examples.2.en: tiny saw edges on teeth
-examples.2.vi: mép răng có răng cưa nhỏ
+examples.1.en: T. rex was a meat-eater
+examples.1.vi: khủng long bạo chúa ăn thịt
+examples.2.en: teeth like a knife, with saw edges
+examples.2.vi: răng như con dao, mép có răng cưa
 examples.3.en: ate fish and other animals
 examples.3.vi: ăn cá và những con vật khác
 > Món ví dụ ba dạy trước rằng cá và con vật khác là thức ăn của khủng long ăn thịt, để phần Chơi bé tự xếp con cá, con thằn lằn nhỏ vào đúng chỗ.
 > [CẦN KIỂM] Răng khủng long ăn thịt nhọn, cong vào trong, mép có răng cưa nhỏ. Một số loài ăn cá (biên tập nhớ ví dụ Baryonyx, Spinosaurus). Không nói khủng long bạo chúa ăn cá.
+> SK-134 (08/12): ví dụ một nói thẳng "khủng long bạo chúa ăn thịt" (trước chỉ là tên; câu q5, q6 dựa vào ý này, K10); ví dụ hai thêm so sánh con dao (K4), tả "răng cưa" bằng một vật bé thấy trong mâm cơm. [CẦN KIỂM] răng khủng long ăn thịt nhọn, cong, mép có răng cưa nhỏ, cắt thịt giống lưỡi dao (so sánh giản lược; răng khủng long không phải lưỡi dao thật).
 > Câu q6 và từ `carnivore` dùng lại hình này (không có nhãn chữ, Duy 10/11).
 
 #### group explore_safe
@@ -225,12 +233,13 @@ sentence.vi: Dấu chân cho thấy vài loài ăn thực vật đi theo đàn.
 image.brief: [ảnh] Mặt đá phẳng rộng có nhiều đường dấu chân khủng long tròn, to, chạy song song cùng một hướng (ít nhất bốn đường), chụp từ trên cao hoặc chụp chéo từ mặt đất, nắng xiên để vết lõm rõ; không có người, cắt biển tên; không có chữ, không thêm nhãn chữ (Duy 10/11). Mũi tên chỉ hướng đi chỉ thêm được nếu designer làm ô này thành hình ghép; ảnh đang chọn để nguyên, chưa có mũi tên. Từ khoá tìm ảnh (EN): parallel sauropod trackways dinosaur footprints aerial view
 image.alt.en: Many dinosaur footprints going one way
 image.alt.vi: Nhiều dấu chân khủng long đi cùng một hướng
-examples.1.en: safer together in a herd
-examples.1.vi: đi theo đàn thì an toàn hơn
-examples.2.en: three horns
-examples.2.vi: ba chiếc sừng
-examples.3.en: armour and a tail club
-examples.3.vi: giáp và đuôi chuỳ
+examples.1.en: many footprints going one way: a herd
+examples.1.vi: nhiều dấu chân đi cùng một hướng: một đàn
+examples.2.en: like buffaloes walking home together
+examples.2.vi: như đàn trâu cùng đi về nhà
+examples.3.en: horns, armour and tail clubs kept plant-eaters safe
+examples.3.vi: sừng, giáp, đuôi chuỳ giúp khủng long ăn thực vật tự vệ
+> SK-134 (08/12): ví dụ một cho bé cách đọc dấu chân (q4: nhiều đường cùng hướng là một đàn), ví dụ hai là so sánh đàn trâu (K4), ví dụ ba gộp sừng, giáp, đuôi chuỳ (q5). Bỏ "an toàn hơn khi đi theo đàn" làm ví dụ riêng: đó là điều các nhà khoa học suy ra, không phải điều dấu chân cho thấy (ghi chú dưới).
 > [CẦN KIỂM] Nhiều đường dấu chân song song, cùng hướng cho thấy một số loài khủng long ăn thực vật đi theo đàn (`_topic.md`, Ghi chú "Bài bốn, ô Sống theo đàn"); đi theo đàn giúp chúng an toàn hơn. Sừng của khủng long ba sừng, giáp và đuôi chuỳ của khủng long bọc giáp dùng để tự vệ (sừng có thể còn dùng để khoe, để nhận ra nhau).
 > Câu nói "một số loài", không nói "mọi loài". Ý "an toàn hơn" ở món ví dụ, không ở câu chính, vì dấu chân chỉ cho thấy đi theo đàn; "an toàn hơn" là điều các nhà khoa học suy ra.
 
@@ -387,8 +396,8 @@ hint.en: Remember the fossil eggs. Where were they lying?
 hint.vi: Em nhớ lại những quả trứng hoá thạch. Chúng nằm ở đâu?
 explanation_correct.en: Fossil nests show dinosaurs laid eggs on land.
 explanation_correct.vi: Tổ hoá thạch cho thấy khủng long đẻ trứng trên cạn.
-explanation_wrong.en: Dinosaurs laid eggs in nests, on land.
-explanation_wrong.vi: Khủng long đẻ trứng trong tổ, trên mặt đất.
+explanation_wrong.en: Frogs use water and butterflies use leaves. Dinosaurs used nests.
+explanation_wrong.vi: Ếch dùng nước, bướm dùng lá. Khủng long dùng tổ.
 > Hình câu hỏi là khủng long con đang nở (vật được hỏi là trứng của khủng long), cắt không thấy tổ, để không lộ đáp án. Hai lựa chọn sai là chỗ đẻ trứng của hai con vật quen: ếch đồng đẻ trứng dưới nước, bướm đẻ trứng trên lá.
 > Rà chữ tester 9/11 (n10): bản trước dùng ảnh quả trứng hoá thạch (`tray_rock_egg` bài ba) cho hình câu hỏi, mà lựa chọn đúng cũng là ảnh hoá thạch trong đá, còn hai lựa chọn sai là ảnh trứng ếch, trứng bướm ngày nay; bé chọn hình "giống hình trên" mà không cần nhớ. Hình mới là mô hình trong tủ kính, không phải đá, nên không giống riêng lựa chọn nào. Dùng lại hình từ vựng `hatch` của bài này, không phải tìm ảnh mới.
 > [CẦN KIỂM] Xem ghi chú ở ý chính một: tổ khủng long ở trên mặt đất.
@@ -432,10 +441,10 @@ image.alt.en: Tools for finding fossils
 image.alt.vi: Dụng cụ tìm hoá thạch
 hint.en: Remember the T. rex skull. What were its teeth like?
 hint.vi: Em nhớ lại hộp sọ khủng long bạo chúa. Răng của nó trông thế nào?
-explanation_correct.en: Sharp, curved teeth helped meat-eaters grip and tear.
-explanation_correct.vi: Răng nhọn và cong giúp giữ chặt và xé thịt.
-explanation_wrong.en: Sharp, curved teeth are meat-eater teeth.
-explanation_wrong.vi: Răng nhọn và cong là răng của loài ăn thịt.
+explanation_correct.en: Sharp, curved teeth cut meat, like a knife.
+explanation_correct.vi: Răng nhọn và cong cắt được thịt, như con dao.
+explanation_wrong.en: Flat teeth grind leaves, and pencil-like teeth strip them.
+explanation_wrong.vi: Răng dẹt nghiền lá, răng như bút chì tuốt lá.
 > DOK 1: nhớ lại ô Khủng long ăn thịt. Gợi ý chỉ vào hình ô Học, không nói thẳng đáp án.
 > Rà chữ tester 9/11 (N3): bản trước lựa chọn đúng là một chiếc răng rời, nhãn số ít ("sharp, curved tooth"), còn hai lựa chọn sai là hàm nhiều răng, nhãn số nhiều; bé chọn "cái khác hẳn" mà không cần nhìn răng. Nay ba lựa chọn cùng một kiểu: ảnh hoá thạch cắt cận một đoạn hàm có nhiều răng, khung vuông, không nhãn chữ; ba nhãn EN cùng số nhiều ("teeth"). Món Chơi `tray_sharp_tooth` (một chiếc răng) giữ nguyên, vì ở kệ Chơi nó là món bẫy, không phải một trong ba đáp án, và từ `clue` dùng ảnh đó.
 #### option q2_sharp
@@ -478,12 +487,12 @@ prompt.vi: Nhìn răng, con khủng long này ăn gì?
 image.brief: [ảnh] Hộp sọ hoá thạch khủng long mỏ vịt (Edmontosaurus) trong bảo tàng, chụp ngang: phía trước là mỏ dẹt không có răng, phía sau là hàm dài; hàng răng dẹt nằm phía trong hàm, ở cỡ ô khó thấy rõ; không có chiếc răng nhọn nào; đã cắt bỏ góc có hình nhỏ và nhãn; không có người, không có chữ. Từ khoá tìm ảnh (EN): Edmontosaurus skull side view museum
 image.alt.en: A dinosaur skull with flat teeth
 image.alt.vi: Hộp sọ khủng long có răng dẹt
-hint.en: Are the teeth sharp, or flat?
-hint.vi: Răng của nó nhọn hay dẹt?
+hint.en: Think of a buffalo's teeth. What does it eat?
+hint.vi: Em nghĩ tới răng con trâu. Con trâu ăn gì?
 explanation_correct.en: Flat teeth grind plants, like a buffalo's teeth do.
 explanation_correct.vi: Răng dẹt nghiền lá cây, như răng con trâu.
-explanation_wrong.en: Flat teeth are for eating plants like ferns.
-explanation_wrong.vi: Răng dẹt là răng ăn thực vật, như dương xỉ.
+explanation_wrong.en: Flat teeth grind leaves, so it ate ferns, not fish.
+explanation_wrong.vi: Răng dẹt nghiền lá, nên nó ăn dương xỉ, không ăn cá.
 > DOK 2: đọc manh mối (răng) trên hộp sọ một loài bé chưa gặp, rồi suy ra thức ăn. Đây đúng là việc của mục tiêu bài. Câu không gọi tên loài: "khủng long mỏ vịt" chỉ có trong gợi ý hình.
 > Ba lựa chọn dùng lại ba hình ở kệ Chơi, cũng là bộ lựa chọn của câu w1 bài năm (khủng long cổ dài ăn gì). Bài năm dùng lại được ba hình này.
 > [CẦN KIỂM] Khủng long mỏ vịt (ví dụ Edmontosaurus) có răng dẹt xếp sát nhau để nghiền thực vật, và dương xỉ là một trong những thứ chúng ăn được. Chọn ảnh hộp sọ thấy rõ hàng răng; nếu ảnh không thấy răng thì đổi sang ảnh hàm dưới.
@@ -527,12 +536,12 @@ prompt.vi: Những dấu chân này cho biết điều gì?
 image.brief: [ảnh] Một bãi dấu chân khủng long khác với hình explore_safe: mặt đá rộng có năm sáu đường dấu chân tròn, to, chạy song song cùng một hướng, chụp từ trên cao; không có người, không có thước, không có mũi tên, không có chữ. Nếu không tìm được ảnh thứ hai đủ rõ thì dùng lại hình `khung-long-an-gi-song-ra-sao/explore_safe`, không có mũi tên, không có chữ. Từ khoá tìm ảnh (EN): dinosaur trackway site parallel tracks sauropod herd
 image.alt.en: Many footprints going one way
 image.alt.vi: Nhiều đường dấu chân đi cùng một hướng
-hint.en: Count the lines of footprints. Do they go the same way?
-hint.vi: Em đếm xem có mấy đường dấu chân. Chúng có đi cùng một hướng không?
-explanation_correct.en: Walking in a herd helped keep them safe.
-explanation_correct.vi: Đi theo đàn giúp chúng an toàn hơn.
-explanation_wrong.en: Many lines going one way show a herd.
-explanation_wrong.vi: Nhiều đường dấu chân cùng hướng là dấu hiệu của đàn.
+hint.en: Look at the picture. How many lines of footprints?
+hint.vi: Em nhìn hình. Có mấy đường dấu chân?
+explanation_correct.en: Many footprints going one way mean a herd walked together.
+explanation_correct.vi: Nhiều dấu chân đi cùng một hướng nghĩa là cả đàn đã đi cùng nhau.
+explanation_wrong.en: One dinosaur leaves one line. Many lines mean many dinosaurs.
+explanation_wrong.vi: Một con để lại một đường dấu chân. Nhiều đường là nhiều con.
 > DOK 2: từ một bằng chứng (nhiều đường dấu chân song song) chọn cảnh đúng. Ba lựa chọn là ba tranh cùng một loài, cùng bối cảnh, cùng góc nhìn; chỉ khác số con và việc chúng làm. Một con đi một mình chỉ để lại một đường dấu chân; con đứng bên tổ không để lại đường dấu chân dài.
 > [CẦN KIỂM] Cách suy "nhiều đường dấu chân song song, cùng hướng là một đàn" (xem ô explore_safe). Tranh khủng long cổ dài bên tổ trứng: biên tập nhớ có bãi làm tổ của khủng long cổ dài (titanosaur) ở Nam Mỹ.
 > Rà chữ tester 9/11 (n9): bản trước nói chắc "show a herd" · "cho thấy cả một đàn" và "Nhiều con khủng long đã đi cùng một lúc", chắc hơn ghi chú `[CẦN KIỂM]`. Câu mới dùng chữ "clues" · "manh mối" (từ vựng của bài, ý chính ba): dấu chân là manh mối, các nhà khoa học suy ra có một đàn. Giải thích khi sai chỉ nêu đáp án.
@@ -578,10 +587,10 @@ image.alt.en: Green ferns
 image.alt.vi: Những bụi dương xỉ xanh
 hint.en: Look for clues: teeth, horns and armour.
 hint.vi: Em tìm manh mối: răng, sừng và giáp.
-explanation_correct.en: Horns and armour helped plant-eaters stay safe.
-explanation_correct.vi: Sừng và giáp giúp loài ăn thực vật tự vệ.
-explanation_wrong.en: Only T. rex here was a meat-eater.
-explanation_wrong.vi: Ở đây chỉ khủng long bạo chúa ăn thịt.
+explanation_correct.en: Horns and armour tell us who ate plants.
+explanation_correct.vi: Sừng và giáp cho em biết con nào ăn thực vật.
+explanation_wrong.en: T. rex had sharp, curved teeth, so it ate meat.
+explanation_wrong.vi: Khủng long bạo chúa có răng nhọn và cong, nên ăn thịt.
 > DOK 2: phân loại bốn loài bằng manh mối nhìn thấy trên mô hình (răng nhọn; sừng; giáp và đuôi chuỳ; cổ dài như ô Học). Ba trên bốn loài ăn thực vật: câu này chuẩn bị bằng chứng cho câu q6 ngay sau.
 > Hình câu hỏi là thức ăn (dương xỉ; SK-033 bỏ vạn tuế vì ô explore_plants chỉ còn ảnh hộp sọ), không có con khủng long nào, để không lộ đáp án.
 > Bốn lựa chọn đều là ảnh mô hình, cùng kiểu chụp ngang cả con, để khác nhau rõ bằng mắt mà vẫn công bằng. Bốn thẻ riêng nên không vướng luật "một cảnh chỉ có loài cùng thời".
@@ -645,8 +654,8 @@ answer: false
 hint.en: Remember the clues on the dinosaur models.
 hint.vi: Em nhớ lại manh mối trên các mô hình khủng long nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ gọi tên phản ví dụ và hỏi "nó ăn gì", câu trả lời là lời bác bỏ. Gợi ý mới trỏ bằng chứng của câu q5 (răng, sừng, giáp), bé tự tìm loài ăn thực vật.
-explanation_correct.en: T. rex ate meat, but many dinosaurs ate plants.
-explanation_correct.vi: Khủng long bạo chúa ăn thịt, nhưng nhiều loài ăn thực vật.
+explanation_correct.en: Many dinosaurs ate plants, so not all ate meat.
+explanation_correct.vi: Nhiều loài khủng long ăn thực vật, nên không phải loài nào cũng ăn thịt.
 > SK-047 (15/11, nháp AI): câu cũ "T. rex is only one kind out of many." chỉ nói chỗ sai của lập luận; trên thẻ "Ý sai → Ý đúng" của màn Tổng kết, câu đúng cần tự nói ý đúng.
 explanation_wrong.en: The long-necked dinosaur and Triceratops ate plants.
 explanation_wrong.vi: Khủng long cổ dài và ba sừng đều ăn thực vật.

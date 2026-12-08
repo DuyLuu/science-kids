@@ -241,24 +241,6 @@
       "title": "A painting of a small animal with feathers",
       "note": "A2 14/11 (designer, SK-043): hình ghép một phần (đệm khung, không cắt vật chính). Tranh trên nền trắng đặt giữa khung 4:5; con vật nằm trong ô vuông giữa nên kệ Chơi 1:1 cũng thấy trọn."
     },
-    "tray.tray_armoured": {
-      "composed": {
-        "file": "content/images/composed/khung-long/khung-long-la-gi.tray.tray_armoured.jpg",
-        "parts": [
-          {
-            "source": "Wikimedia Commons",
-            "source_url": "https://commons.wikimedia.org/wiki/File:Ankylosaurus_2026.jpg",
-            "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Ankylosaurus_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-            "title": "Ankylosaurus 2026",
-            "author": "Plegadis",
-            "license": "CC0 1.0",
-            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
-          }
-        ]
-      },
-      "title": "A painting of an armoured dinosaur",
-      "note": "A2 14/11 (designer, SK-043): hình ghép một phần (đệm khung, không cắt vật chính). Tranh trên nền trắng đặt giữa ô vuông; xoá dấu ký hiệu tác giả ở góc (ảnh CC0)."
-    },
     "q1": {
       "same_as": "reward.t_rex",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
@@ -309,8 +291,20 @@
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
     "q2.q2_sky": {
-      "same_as": "q2.q2_cloud",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus congestus clouds (27075262952)",
+      "author": "HO JJ from Taipei, Taiwan",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-134 vòng 2 (designer 08/12): mục riêng thay same_as sang be-mat-trai-dat/dat-va-nuoc-tren-trai-dat q2.q2_cloud (bài đó thôi dùng ảnh ở câu q2, không còn đích để trỏ); chép nguyên credit, crop 5:2 ngang (toàn bề ngang, 60% chiều cao từ trên, giữ đỉnh tháp mây) vì thẻ lựa chọn 3 ô là khung 5:2; đám mây trắng trời xanh chụp ngửa, không chim, không máy bay, không chữ."
     },
     "q3": {
       "same_as": "q5",

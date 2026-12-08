@@ -607,11 +607,12 @@ final class SK047FlowUITests: XCTestCase {
             PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug)
             return
         }
-        // SK-080: Explorer thinking picture, one place at a time.
+        // SK-080: Explorer thinking picture, one place at a time. SK-117 (SK-134 vòng 2): a
+        // Discoverer board is card → place, one check (`ho-hap/03` axis, `khung-long/01` row).
         if !lesson.arrangeCards.isEmpty {
             XCTAssertTrue(element(app, playAnchor).waitForExistence(timeout: 10), "Chơi did not open (\(lesson.slug)); \(screenNow(app))")
             if stopAtPlay { return }
-            PlayDrag.arrangeAll(app, lesson.arrangeCards, slug: lesson.slug)
+            PackPlay.playBoard(lesson, of: pack, in: app, test: self)
             return
         }
         XCTAssertFalse(lesson.hasPlay, "\(lesson.slug): a play this test cannot run")
@@ -837,6 +838,13 @@ struct Pack {
         return found
     }
 
+    /// SK-134: the age group (`explorer`, `discoverer`, `scientist`) of the lesson's syllabus
+    /// topic, nil when the lesson is in no topic.
+    func ageGroup(of lesson: Lesson) -> String? {
+        guard let topic = places[lesson.id]?.topic else { return nil }
+        return groups.first { $0.value.contains { $0.key == topic } }?.key
+    }
+
     func topicKey(of lesson: Lesson) throws -> String {
         guard let place = places[lesson.id] else {
             throw NSError(domain: "Pack", code: 3, userInfo: [NSLocalizedDescriptionKey: "lesson \(lesson.slug) is in no topic of syllabus.json"])
@@ -858,5 +866,24 @@ struct Pack {
             dir.deleteLastPathComponent()
         }
         throw NSError(domain: "Pack", code: 4, userInfo: [NSLocalizedDescriptionKey: "no repo root above \(file)"])
+    }
+}
+
+extension PackPlay {
+    /// SK-134 vòng 2 (ios-dev 08/12): Chơi `arrange_board` (already open) the way the lesson's age
+    /// group plays it, then the arrow. Explorer: one place at a time, a tap on a card answers the
+    /// lit place (`PlayDrag.arrangeAll`, SK-080). Discoverer (SK-117) and Scientist: a card, then
+    /// its place, every free place, one check (`arrangeBoard`); `PlayDrag.arrangeAll` never fills
+    /// such a board, so `lesson.play.done` never comes. A lesson in no syllabus topic: the screen
+    /// decides (only the card → place board has `lesson.arrange.check`).
+    static func playBoard(_ lesson: Pack.Lesson, of pack: Pack, in app: XCUIApplication, test: XCTestCase,
+                          file: StaticString = #filePath, line: UInt = #line) {
+        let explorer = pack.ageGroup(of: lesson).map { $0 == "explorer" }
+            ?? !app.buttons["lesson.arrange.check"].firstMatch.waitForExistence(timeout: 3)
+        if explorer {
+            PlayDrag.arrangeAll(app, lesson.arrangeCards, slug: lesson.slug, file: file, line: line)
+        } else {
+            arrangeBoard(lesson, in: app, test: test, shot: "board-filled-\(lesson.slug)", file: file, line: line)
+        }
     }
 }

@@ -28,10 +28,13 @@ vi: Em giải thích được vì sao khi chạy nhảy, em thở nhanh hơn.
 1.vi: Khi em chạy nhảy, em thở nhanh hơn.
 2.en: When you rest, your breathing slows down again.
 2.vi: Khi em nghỉ, hơi thở chậm lại như cũ.
-3.en: Working muscles need more oxygen, so you breathe faster.
-3.vi: Cơ bắp khi vận động cần nhiều ô-xi hơn, nên em thở nhanh hơn.
+3.en: Working legs need more oxygen, so you breathe faster. Blood brings it.
+3.vi: Chân đang làm việc nhiều cần thêm ô-xi, nên em thở nhanh hơn. Máu mang ô-xi tới.
 > [CẦN KIỂM] Cách giản lược ở `only_lungs_need_oxygen` (`_topic.md`): phổi lấy ô-xi, tim bơm máu, máu mang ô-xi tới cơ bắp.
 > Ba ý đi từ điều bé tự thấy (thở nhanh khi chạy, chậm lại khi nghỉ) tới lý do không nhìn thấy (cơ bắp cần thêm ô-xi).
+> SK-134 (08/12, nháp AI): ý ba đổi theo K8, K14: trước "Working muscles need more oxygen, so you breathe faster." (tên "muscles" đứng đầu câu, chưa tả); nay nói "chân" (bé thấy được), tên `muscle` nằm ở nhãn ô Cơ bắp và từ vựng, thêm câu "Blood brings it." (`only_lungs_need_oxygen`: ô-xi đi tới chân, không dừng ở phổi). Một thuật ngữ mới mỗi ý (blood). Che "blood" thì còn "Working legs need more oxygen, so you breathe faster."
+> Tự chấm vòng 2 (08/12): K14 máy đếm 7 (faster, rest, blood, skipping, muscles, heart, running race); pm nhận `faster`, `rest`, `skipping`, `running race` là từ thường và nhãn ô, không tính (dev thêm vào danh sách từ thường), nên còn 3: muscles, heart, blood. Cảnh báo `rubric_lead_sentence` ở ô Faster: thêm dòng `> K1:` (báo giả). K5: tester xác nhận đạt, không đổi. Age words EN: giải thích sai q1 rút còn 10 từ. Vẫn 0/16 theo tay.
+> K1–K16 (SK-134, 08/12): bài 03 tự chấm 0/16 sau sửa (trước: 7/16 trượt, 5 nặng: K1, K3, K4, K5, K14; xếp "dựng lại" theo số nặng, làm ở mức viết lại chữ + **đổi thứ tự hai ô Học** (Thử đếm lên trước Cơ bắp, để ô cuối trả lời "vì sao"; ý chính 3 nay ghép ô thứ 4, bảng ghép của app thành [1, 2, 4]), bỏ 1 từ vựng (`exercise`), bỏ ví dụ khuyên báo người lớn; giữ ảnh, Chơi, đáp án, khoá lựa chọn, lời Na). K14 tay = 3 (muscle, blood, heart; "breath" đã học ở bài 1 qua "breathe"; "exercise", "skipping", "shuttlecock" là từ thường, tên trò chơi quen, pm nhận như "eggshell", "yolk" ở SK-131). K4: xe máy chạy nhanh tốn nhiều xăng (cơ bắp cần thêm ô-xi), xe chở hàng (máu mang ô-xi). K10: q4 (cột nhảy dây cao nhất: ô Thử đếm ví dụ ba), q5 (nghỉ vài phút thì chậm lại: ô Nghỉ ngơi), q6 (chân cần thêm ô-xi, máu mang: ô Cơ bắp). K13: mọi lời giải thích có "nên", "vì" hay so sánh. K15: ≤ 3 ví dụ mỗi ô. K16: chỉ "one minute" ở ô Thử đếm.
 
 ## Khởi động
 
@@ -113,13 +116,18 @@ feedback_true.vi: Con vật dưới nước, trên trời cũng thở.
 
 ## Học
 
-> Bốn ô, từ cụ thể tới trừu tượng, rồi tới ô kỹ năng:
-> - Nhanh hơn (ý chính một): chạy nhảy thì thở nhanh hơn, sâu hơn; tim cũng đập nhanh hơn;
-> - Nghỉ ngơi (ý chính hai): vài phút sau hơi thở chậm lại; khó thở thì báo người lớn;
-> - Cơ bắp (ý chính ba): máu mang ô-xi tới cơ bắp (`only_lungs_need_oxygen`);
-> - Thử đếm: đếm số lần thở trong một phút, trước và sau khi nhảy dây, đếm lại theo đúng cách cũ (thí nghiệm so sánh công bằng ở mức đơn giản).
+> Câu hỏi trục: Why do we breathe faster when we run? · Vì sao khi chạy nhảy, mình thở nhanh hơn?
+> SK-134 (08/12, nháp AI): câu chính bốn ô viết lại (K1, K3: không thuật ngữ mới trong câu chính; "muscle", "blood", "heart" nằm ở nhãn và ví dụ sau lời tả), ≤ 3 ví dụ mỗi ô (K15). Ô 1 đặt câu hỏi dẫn ("so, why do you breathe faster?"), ô 4 trả lời ("chân làm việc nhiều nên cần thêm ô-xi"; ý chính ba).
+> **Đổi thứ tự hai ô**: Thử đếm (ô 3) đứng trước Cơ bắp (ô 4). Lý do: bé thấy rồi đo (nhanh hơn, chậm lại, đếm) trước, rồi mới nghe vì sao; ô cuối trả lời câu hỏi trục (K5). Hệ quả: ý chính 3 ghép ô thứ 4 (đếm tay: ý 3 ↔ ô 4 Muscles 4 từ: leg, work, need, oxygen; ý 1 ↔ ô 1 4 từ: run, jump, breath, faster; ý 2 ↔ ô 2 4 từ: rest, breath, slow, down); bảng ghép của app thành [1, 2, 4] (trước [1, 2, 3]). → ios-dev `KeyPointPicturesTests` thêm dòng `ho-hap/tho-khi-chay-nhay` [1, 2, 4] nếu bảng thống kê mọi bài. Ô 3 (Thử đếm) không ghép ý nào.
+> Bỏ ví dụ "if it is hard to breathe, tell a grown-up" ở ô Nghỉ ngơi: lời khuyên an toàn, không hợp luật chủ đề tự nhiên (G3), và K15 (4 ví dụ). Dòng `[CẦN KIỂM, chuyên môn y khoa]` tương ứng không còn đối tượng (→ pm gạch ở `_topic.md` mục An toàn, "Còn mở" 2).
 >
-> Nhãn ô thứ tư là "Thử đếm", không phải "Đếm hơi thở": câu q2 có thẻ từ "lần thở", gợi ý của q2 không được nhắc chữ đó.
+> Bốn ô, từ cụ thể tới trừu tượng, rồi tới ô giải thích:
+> - Nhanh hơn (ý chính một): chạy nhảy thì thở nhanh hơn; câu hỏi dẫn;
+> - Nghỉ ngơi (ý chính hai): vài phút sau hơi thở chậm lại;
+> - Thử đếm: đếm số lần thở trong một phút, trước và sau khi nhảy dây, đếm lại theo đúng cách cũ (thí nghiệm so sánh công bằng ở mức đơn giản); sau khi nhảy đếm được nhiều lần thở hơn;
+> - Cơ bắp (ý chính ba): chân làm việc nhiều thì cần thêm ô-xi; máu như xe chở hàng mang ô-xi tới chân; tim bơm máu (`only_lungs_need_oxygen`).
+>
+> Nhãn ô "Thử đếm", không phải "Đếm hơi thở": câu q2 có thẻ từ "lần thở", gợi ý của q2 không được nhắc chữ đó.
 
 ### explore
 id: 6c8bd40c-e508-40ec-8f0a-d3d1a79ef719
@@ -133,60 +141,36 @@ complete_when: all_seen
 label.en: Faster
 label.vi: Nhanh hơn
 color: do_son
-sentence.en: Run and jump, and you breathe faster and deeper.
-sentence.vi: Khi chạy nhảy, em thở nhanh hơn và sâu hơn.
+sentence.en: You breathe faster when you run and jump.
+sentence.vi: Khi chạy nhảy, em thở nhanh hơn.
 image.brief: [ảnh] Bóng mấy bạn nhỏ đang chạy chơi ngoài trời lúc hoàng hôn, chụp ngược sáng từ xa nên chỉ thấy dáng đen; không nhận ra mặt ai, không có chữ, không có logo. Câu q6 và từ exercise dùng lại ảnh này. Từ khoá tìm ảnh (EN): children silhouettes playing sunset
 image.alt.en: Children playing at sunset
 image.alt.vi: Các bạn nhỏ chơi đùa lúc hoàng hôn
 > Theo hình designer chọn (SK-036, designer 10/11): ảnh public domain của Cục Lưu trữ Quốc gia Mỹ (bộ ảnh EPA Documerica), trẻ chơi đùa lúc hoàng hôn, không phải cảnh đá bóng; brief và `alt` sửa theo, ở cả câu q6 và từ `exercise`.
-examples.1.en: skipping
-examples.1.vi: nhảy dây
-examples.2.en: kicking a shuttlecock
-examples.2.vi: đá cầu
-examples.3.en: running a race
-examples.3.vi: chạy thi
-examples.4.en: your heart beats faster, too
-examples.4.vi: tim em cũng đập nhanh hơn
-> Ba trò chơi quen ở sân trường Việt Nam. Ví dụ bốn chỉ nói tim đập nhanh hơn, không giải thích (để dành *Hệ tuần hoàn*).
+examples.1.en: skipping or kicking a shuttlecock
+examples.1.vi: nhảy dây hay đá cầu
+examples.2.en: running a race
+examples.2.vi: chạy thi
+examples.3.en: so, why do you breathe faster?
+examples.3.vi: vậy vì sao em thở nhanh hơn?
+> K1: câu chính mở bằng việc bé tự làm và tự thấy (chạy nhảy thì thở nhanh hơn); "faster" là từ thường, không phải thuật ngữ mới (pm 08/12: không tính vào K14).
+> Các trò chơi quen ở sân trường Việt Nam. SK-134: câu chính mở bằng điều bé tự thấy khi chạy nhảy (K1), khớp ý chính một; bỏ "deeper"/"sâu hơn" (một ý mỗi ô) và "your heart beats faster, too" (tim nay xuất hiện ở ô Cơ bắp, không mở ý mới ở ô một); gộp nhảy dây với đá cầu; ví dụ ba là câu hỏi dẫn (K5), cũng là câu hỏi trục.
 
 #### group explore_rest
 label.en: Rest
 label.vi: Nghỉ ngơi
 color: cham
-sentence.en: When you sit and rest, your breathing slows down.
-sentence.vi: Ngồi nghỉ một lúc, hơi thở em chậm lại như cũ.
+sentence.en: Your breathing slows down when you rest.
+sentence.vi: Khi em nghỉ ngơi, hơi thở chậm lại như cũ.
 image.brief: [hình vẽ] Một chiếc ghế đá hoặc ghế gỗ dưới bóng cây lớn trong sân trường hay công viên, trên ghế có một chai nước không nhãn; không có người, không có chữ. Từ khoá tìm ảnh (EN): bench under shade tree park
 image.alt.en: A bench in the shade of a tree
 image.alt.vi: Chiếc ghế dưới bóng cây
 examples.1.en: sit in the shade
 examples.1.vi: ngồi trong bóng mát
-examples.2.en: drink some water
-examples.2.vi: uống một chút nước
-examples.3.en: breathing slows in a few minutes
-examples.3.vi: vài phút sau, hơi thở chậm lại
-examples.4.en: if it is hard to breathe, tell a grown-up
-examples.4.vi: thấy khó thở thì báo ngay cho người lớn
-> [CẦN KIỂM, chuyên môn y khoa] Ví dụ bốn là lời khuyên an toàn chung, không thay lời bác sĩ (mục An toàn ở `_topic.md`). Bé bị hen suyễn có thể khó thở khi chạy; câu không nói "thở nhanh là bình thường" cho mọi trường hợp. Ví dụ ba [CẦN KIỂM]: sau vận động vừa, nhịp thở về gần như lúc nghỉ trong vài phút (biên tập nhớ).
-
-#### group explore_muscles
-label.en: Muscles
-label.vi: Cơ bắp
-color: vang_hoe
-sentence.en: Working muscles need more oxygen, and blood brings it.
-sentence.vi: Cơ bắp vận động cần thêm ô-xi, máu mang ô-xi tới.
-image.brief: [hình vẽ] Đôi chân một người đang chạy trên đường chạy, vẽ cận từ đầu gối xuống, thấy rõ bắp chân; không thấy mặt, giày không có logo, không có chữ, không có số trên đường chạy. Từ khoá tìm ảnh (EN): runner legs running track close up
-image.alt.en: Legs running on a track
-image.alt.vi: Đôi chân đang chạy trên đường chạy
-examples.1.en: your lungs take in oxygen
-examples.1.vi: phổi lấy ô-xi vào
-examples.2.en: your heart pumps blood
-examples.2.vi: tim bơm máu đi khắp cơ thể
-examples.3.en: blood takes oxygen to your legs
-examples.3.vi: máu mang ô-xi tới chân em
-examples.4.en: your muscles use it to keep going
-examples.4.vi: cơ bắp dùng ô-xi để hoạt động tiếp
-> Bốn ví dụ đọc liền thành chuỗi: phổi lấy ô-xi, tim bơm máu, máu mang ô-xi tới chân, cơ bắp dùng ô-xi. [CẦN KIỂM] như ý chính ba. Ví dụ hai VI thêm "đi khắp cơ thể" cho câu tiếng Việt tròn ý; EN giữ ngắn.
-> Rà chữ tester 10/11 (N2, main session chọn phương án A): ví dụ bốn cũ "so you breathe faster" · "nên em thở nhanh hơn" là đúng vế kết luận của lời Na ở câu q6, nên câu q6 chỉ còn là nhận ra câu đã nghe. Ô vẫn dạy đủ (cơ bắp cần thêm ô-xi, máu mang ô-xi tới chân); bước "vì vậy thở nhanh hơn" để bé tự ghép ở câu q6. Ý chính ba giữ nguyên (ý chính chưa hiện cho bé).
+examples.2.en: a few minutes later, it is slow again
+examples.2.vi: vài phút sau, hơi thở lại chậm
+> [CẦN KIỂM] Sau vận động vừa, nhịp thở về gần như lúc nghỉ trong vài phút (biên tập nhớ).
+> SK-134: câu chính mở bằng điều bé tự thấy, khớp ý chính hai; còn 2 ví dụ (K15). Bỏ "drink some water" (lời khuyên, không phải ý của ô) và "if it is hard to breathe, tell a grown-up" (lời khuyên an toàn, G3; dòng `[CẦN KIỂM, chuyên môn y khoa]` cũ bỏ theo). Câu q5 (thở nhanh suốt cả ngày) dựa vào ví dụ hai.
 
 #### group explore_count
 label.en: Count
@@ -197,16 +181,34 @@ sentence.vi: Em đếm số lần thở trước và sau khi nhảy.
 image.brief: Dùng lại hình `q1` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): hourglass sand timer wooden table
 image.alt.en: An hourglass
 image.alt.vi: Chiếc đồng hồ cát
-examples.1.en: count breaths for one minute
-examples.1.vi: đếm số lần thở trong một phút
-examples.2.en: skip for one minute
-examples.2.vi: nhảy dây một phút
-examples.3.en: count again, the same way
-examples.3.vi: đếm lại, theo đúng cách cũ
-examples.4.en: compare the two numbers
-examples.4.vi: so sánh hai con số
-> Kỹ năng "so sánh công bằng" ở mức đơn giản: ví dụ ba ("đúng cách cũ": cùng một phút, cùng đếm lần hít vào). Bé có thể làm thử ở nhà cùng bố mẹ. Không đưa con số "bình thường" vào chữ cho trẻ.
+examples.1.en: count for one minute
+examples.1.vi: đếm trong một phút
+examples.2.en: skip, then count again the same way
+examples.2.vi: nhảy dây, rồi đếm lại theo đúng cách cũ
+examples.3.en: you count more breaths after jumping
+examples.3.vi: sau khi nhảy, em đếm được nhiều lần thở hơn
+> Kỹ năng "so sánh công bằng" ở mức đơn giản: ví dụ hai ("đúng cách cũ": cùng một phút, cùng đếm lần hít vào). Bé có thể làm thử ở nhà cùng bố mẹ. Không đưa con số "bình thường" vào chữ cho trẻ.
 > Ảnh đồng hồ cát không có chữ số (khác đồng hồ treo tường).
+> SK-134 (đổi vị trí lên ô 3, 08/12): câu chính giữ; còn 3 ví dụ (K15), bỏ "compare the two numbers" (trùng ví dụ ba); ví dụ ba nói kết quả (nhiều lần thở hơn) để câu q4 (cột nào là sau khi nhảy dây) dựa được vào ô (K10). K16: chỉ một số ("one minute").
+
+#### group explore_muscles
+label.en: Muscles
+label.vi: Cơ bắp
+color: vang_hoe
+sentence.en: Your legs work hard, so they need more oxygen.
+sentence.vi: Chân em làm việc nhiều, nên cần thêm ô-xi.
+image.brief: [hình vẽ] Đôi chân một người đang chạy trên đường chạy, vẽ cận từ đầu gối xuống, thấy rõ bắp chân; không thấy mặt, giày không có logo, không có chữ, không có số trên đường chạy. Từ khoá tìm ảnh (EN): runner legs running track close up
+image.alt.en: Legs running on a track
+image.alt.vi: Đôi chân đang chạy trên đường chạy
+examples.1.en: a fast motorbike uses more petrol
+examples.1.vi: xe máy chạy nhanh tốn nhiều xăng hơn
+examples.2.en: blood carries oxygen, like a delivery truck
+examples.2.vi: máu chở ô-xi đi, như xe chở hàng
+examples.3.en: your heart pumps the blood to your legs
+examples.3.vi: tim bơm máu tới đôi chân em
+> [CẦN KIỂM] như ý chính ba: phổi lấy ô-xi vào máu, tim bơm máu, máu mang ô-xi tới cơ bắp, cơ bắp dùng ô-xi (cùng chất từ thức ăn) để có năng lượng.
+> [CẦN KIỂM] So sánh mới (K4, hai ý trừu tượng): (a) cơ bắp làm việc nhiều thì dùng nhiều ô-xi hơn, như xe máy chạy nhanh tốn nhiều xăng hơn. Chỗ khác thật: ô-xi không phải nhiên liệu mà cùng thức ăn tạo năng lượng; chữ cho trẻ chỉ so "chạy nhanh thì tốn nhiều hơn", không nói ô-xi là xăng của cơ thể. (b) máu chở ô-xi đi khắp cơ thể, như xe chở hàng đi giao hàng. Chỗ khác thật: xe chở hàng chỉ đi một chiều rồi quay về trống, máu đi vòng tròn; chữ cho trẻ không nói đường đi của máu.
+> SK-134: câu chính tả ý bằng lời thường ("chân làm việc nhiều thì cần thêm ô-xi"; `oxygen` đã học ở bài 1), tên `muscle` ở nhãn ô (K1, K3), ô cuối trả lời câu hỏi trục. Từ mới `blood`, `heart` đứng ở ví dụ sau lời tả. Bỏ "your lungs take in oxygen" (đã nói ở bài 1, 2) và "your muscles use it to keep going" (trùng câu chính). Cố ý không nói "nên em thở nhanh hơn" ở đây: bé tự nối ở câu q6 (rà chữ tester 10/11 N2, phương án A, giữ).
 
 ### new_words
 id: 74e8308f-a727-43d8-8739-dfb7e81956e6
@@ -214,8 +216,9 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ mới
-term_keys: exercise, muscle, blood, breath
+term_keys: muscle, blood, breath
 > SK-047 (15/11): thêm `breath` (câu Từ mới q2).
+> SK-134 (08/12): bỏ `exercise` (core) khỏi từ vựng, K14: muscle, blood, heart = 3 thuật ngữ mới của bài; "exercise" còn ở tên bài, là từ thường (tập thể dục). Còn 3 từ core (muscle, blood, breath) và 1 extra (heart), đủ 2–4.
 
 ## Chơi
 
@@ -313,8 +316,8 @@ hint.en: Remember the Faster card.
 hint.vi: Em nhớ lại ô Nhanh hơn nhé.
 explanation_correct.en: Skipping works your legs hard, so they need more oxygen.
 explanation_correct.vi: Nhảy dây làm chân vận động mạnh, cần thêm ô-xi.
-explanation_wrong.en: You move a lot when you skip.
-explanation_wrong.vi: Lúc nhảy dây, em vận động rất nhiều.
+explanation_wrong.en: You move most when you skip, so you breathe fastest.
+explanation_wrong.vi: Lúc nhảy dây em vận động nhiều nhất, nên thở nhanh nhất.
 > Câu nhớ lại ý chính một. Ba lựa chọn là ba ảnh đồ vật (dây nhảy, gối chăn, quyển truyện), cùng kiểu với kệ Chơi.
 #### option q1_skipping
 correct: true
@@ -359,8 +362,8 @@ sentence.vi: Trước khi nhảy, em đếm số {1} trong một phút.
 answers: q2_breaths
 hint.en: Remember the hourglass in the lesson.
 hint.vi: Em nhớ lại chiếc đồng hồ cát ở phần Học nhé.
-explanation_correct.en: Then skip and count again to compare.
-explanation_correct.vi: Rồi em nhảy dây và đếm lại để so sánh.
+explanation_correct.en: Count first, then again after skipping, so you can compare.
+explanation_correct.vi: Em đếm trước, rồi đếm lại sau khi nhảy dây, để so sánh.
 explanation_wrong.en: Count each breath in for one minute.
 explanation_wrong.vi: Em đếm mỗi lần hít vào, trong một phút.
 > Câu nhớ lại ô Thử đếm. Hai thẻ sai cũng là thứ đếm được khi chạy nhảy (bước chân, lần nhảy), nên có sức hút. Gợi ý chỉ hình của ô (đồng hồ cát), không nhắc chữ "lần thở".
@@ -408,8 +411,8 @@ image.alt.en: An empty schoolyard
 image.alt.vi: Sân trường vắng
 hint.en: Which ones make your leg muscles work hard?
 hint.vi: Việc nào làm cơ bắp ở chân em hoạt động mạnh?
-explanation_correct.en: Climbing stairs makes your leg muscles work hard.
-explanation_correct.vi: Leo cầu thang làm cơ bắp ở chân hoạt động mạnh.
+explanation_correct.en: Stairs make your legs work hard, so you breathe faster.
+explanation_correct.vi: Leo cầu thang làm chân làm việc nhiều, nên em thở nhanh hơn.
 explanation_wrong.en: Climbing stairs works your legs; the others are resting.
 explanation_wrong.vi: Leo cầu thang làm chân vận động, mấy việc kia là nghỉ.
 > SK-047 (15/11, nháp AI): câu còn một đáp án đúng (luật phân bố MC của chủ đề). Lựa chọn đúng `q3_bike` thay bằng `q3_crayons` (tô màu, sai), dùng lại hình kệ Chơi; `version` 2. Hai lời giải thích sửa theo.
@@ -467,8 +470,8 @@ image.alt.en: A bar chart with three bars
 image.alt.vi: Biểu đồ có ba cột
 hint.en: Does skipping make you breathe a little or a lot?
 hint.vi: Nhảy dây làm em thở ít hay thở nhiều?
-explanation_correct.en: The other bars were for reading and walking.
-explanation_correct.vi: Hai cột kia là lúc đọc truyện và đi bộ.
+explanation_correct.en: Skipping makes legs work hard, so this bar is tallest.
+explanation_correct.vi: Nhảy dây làm chân làm việc nhiều, nên cột này cao nhất.
 explanation_wrong.en: Skipping gives the most breaths, so its bar is tallest.
 explanation_wrong.vi: Nhảy dây thở nhiều nhất, nên cột cao nhất.
 > 14/11 (ngân sách A2): câu hỏi cũ hai câu, mười ba từ EN, mười bảy chữ VI; nay một câu bảy từ EN, mười chữ VI. Ý "Mai đếm sau ba việc khác nhau" chỉ còn ở lời giải thích khi đúng (hai cột kia là đọc truyện, đi bộ).
@@ -522,8 +525,8 @@ answer: false
 hint.en: Think how you breathe a few minutes after a race.
 hint.vi: Em nhớ lại chạy xong vài phút, em thở thế nào.
 > SK-047 (15/11, nháp AI): gợi ý cũ trỏ ô Nghỉ ngơi, mà câu của ô ("your breathing slows down") là lời bác bỏ. Gợi ý mới chỉ vào trải nghiệm của bé.
-explanation_correct.en: Rest for a few minutes, and breathing slows down.
-explanation_correct.vi: Em nghỉ vài phút, hơi thở sẽ chậm lại.
+explanation_correct.en: Resting legs need less oxygen, so your breathing slows.
+explanation_correct.vi: Chân nghỉ thì cần ít ô-xi hơn, nên hơi thở chậm lại.
 explanation_wrong.en: Breathing slows down when you rest.
 explanation_wrong.vi: Khi em nghỉ, hơi thở chậm lại.
 feedback_true.en: Once you stop running, your legs need less oxygen.
@@ -554,8 +557,8 @@ image.alt.vi: Các bạn nhỏ chơi đùa lúc hoàng hôn
 hint.en: Where does the oxygen for your legs come from?
 hint.vi: Ô-xi cho đôi chân lấy từ đâu ra?
 > SK-047 (15/11, nháp AI): gợi ý cũ trỏ ô Cơ bắp, câu của ô là vế một của Na. Gợi ý mới hỏi một mắt xích (ô-xi vào qua phổi), bé còn phải tự nối tới "thở nhanh hơn".
-explanation_correct.en: Blood takes more oxygen to your working legs.
-explanation_correct.vi: Máu mang thêm ô-xi tới đôi chân đang chạy.
+explanation_correct.en: Blood, like a truck, takes oxygen to busy legs.
+explanation_correct.vi: Máu như chiếc xe chở ô-xi tới đôi chân đang chạy.
 explanation_wrong.en: Your lungs take in oxygen for your muscles.
 explanation_wrong.vi: Phổi lấy ô-xi vào cho cơ bắp dùng.
 feedback_false.en: Oxygen goes from your lungs to your legs.
@@ -567,17 +570,6 @@ feedback_false.vi: Ô-xi đi từ phổi tới tận đôi chân.
 > Gợi ý chỉ chỗ cần nhớ, không nói Na đúng hay sai. Hình là cảnh chạy nhảy chung, không cho thấy máu hay ô-xi.
 
 ## Từ vựng
-
-### exercise
-id: 8e81f91a-bb93-4a76-8bc3-ffba526d353a
-tier: core
-term.en: exercise
-term.vi: vận động
-example.en: Exercise makes you breathe faster.
-example.vi: Vận động làm em thở nhanh hơn.
-image.brief: Dùng lại hình `explore_faster`. Từ khoá tìm ảnh (EN): children silhouettes playing sunset
-image.alt.en: Children playing at sunset
-image.alt.vi: Các bạn nhỏ chơi đùa lúc hoàng hôn
 
 ### muscle
 id: eff31f93-5ab0-4316-8171-ebd3f08576c3
@@ -663,12 +655,13 @@ image.alt.vi: Hai lá phổi
   - q4: ba bản của cùng một biểu đồ, chỉ khác cột được đánh dấu.
 - **Không có chữ, không có số:** số làn trên đường chạy, số trong ô lò cò, chữ trên quyển truyện, logo trên bóng, giày, xe đạp, bút sáp: cắt bỏ, xoá, hoặc chọn ảnh khác.
 - **Chơi (lô 4):** bốn thẻ hình vẽ đồ vật (một hình mới `arrange_walk`), cùng nét, để kiểu hình không báo đúng sai.
+- **SK-134 (08/12): chữ đổi, ảnh giữ; không ảnh mới.** Bốn ô Học giữ ảnh và khoá; hai ô Thử đếm, Cơ bắp đổi chỗ (khoá, ảnh không đổi). Việc cho designer: từ `exercise` bỏ → gỡ mục `vocab.exercise` trong file chọn ảnh (đang `same_as` `explore_faster`; ảnh `explore_faster` còn dùng ở ô Học và câu q6). Hình tim `vocab.heart` giữ (chủ đề *Não bộ và giác quan* còn dùng).
 - **Màu:** Học: nhanh hơn `do_son`, nghỉ ngơi `cham`, cơ bắp `vang_hoe`, thử đếm `gi_dong`. Chơi: bốn thẻ trên trục, không có màu nhóm. Biểu đồ q4 dùng một màu `cham`; nhãn lựa chọn theo vị trí cột (trái, giữa, phải), không theo màu.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core: exercise, muscle, blood, breath; `breath` thêm 15/11, SK-047).
+  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: muscle, blood, breath; `breath` thêm 15/11, SK-047; SK-134 (08/12) bỏ `exercise`). **SK-134: thứ tự nhóm Học đổi** (`explore_faster`, `explore_rest`, `explore_count`, `explore_muscles`), ý chính 3 ghép nhóm thứ 4: bảng ghép của app [1, 2, 4].
   - Chơi (SK-117 lô 4): `arrange_board` (`id:` rỗng), `layout: axis`, bốn ô, `fixed: arrange_s1`, `axis.low` "Slow breathing", `axis.high` "Fast breathing", ba thẻ bé đặt, không `tick`, không số đo, `check_all`, bậc 2. Không còn nhóm, `limit`, `missing.*`. Cần clip EN và VI.
   - Khởi động: `single_choice` (w1, `recall_from.lesson: ho-hap/duong-di-cua-khong-khi`), `true_false` (w2, `recall_from.lesson: ho-hap/vi-sao-ta-phai-tho`, đáp án Sai). DOK một.
   - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, một đúng từ 15/11), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).

@@ -81,6 +81,17 @@ describe("analyze: thuật ngữ ứng viên", () => {
     assert.ok(!result.strange.some((w) => w.word === "betelgeuse"), "tên riêng giữa câu không phải từ lạ");
     assert.ok(result.strange.some((w) => w.word === "swells"));
   });
+  test("dòng nhiều từ ở non-concept-words-en.txt miễn đúng nhãn đó; từ lẻ trong dòng vẫn tính khi đứng riêng (SK-134)", () => {
+    assert.ok(lists.nonConceptPhrases?.has(phraseKeys("space rock").join(" ")), "dòng 'space rock' thành mục cụm");
+    assert.ok(!lists.nonConcept.has(stem("space")) && !lists.nonConcept.has(stem("rock")), "space và rock không vào danh sách từ lẻ");
+    const phraseOnly = analyzeLesson(parse(lessonMd({ read: ["A **space rock** hit Earth."], vocab: ["space rock"] })), new SeenText(), lists);
+    assert.deepEqual(phraseOnly.candidates.map((c) => c.term), [], "đúng nhãn 'space rock' được miễn");
+    assert.ok(phraseOnly.ignored.includes("space rock"));
+    const alone = analyzeLesson(parse(lessonMd({ read: ["The **space** is big. A **rock** is hard."], vocab: ["space", "rock"] })), new SeenText(), lists);
+    assert.deepEqual(alone.candidates.map((c) => c.term).sort(), ["rock", "space"], "'space' và 'rock' đứng riêng vẫn là thuật ngữ");
+    const longer = analyzeLesson(parse(lessonMd({ read: ["A **giant space rock** hit Earth."], vocab: ["giant space rock"] })), new SeenText(), lists);
+    assert.deepEqual(longer.candidates.map((c) => c.term), ["giant space rock"], "nhãn dài hơn không khớp đúng dòng thì không được miễn");
+  });
   test("số nhiều và từ cùng gốc tính một; 'clusters' cạnh 'galaxy cluster' tính một", () => {
     const doc = parse(lessonMd({ read: ["Many **supernovas** exist. One **supernova** is bright. A **galaxy cluster** holds many galaxies. Each of the **clusters** is huge."], vocab: ["supernova", "galaxy cluster"] }));
     const result = analyzeLesson(doc, new SeenText(), lists);

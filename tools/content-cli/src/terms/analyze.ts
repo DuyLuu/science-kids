@@ -129,7 +129,7 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
   const proper: string[] = [];
   for (const [id, { mention, sources }] of merged) {
     const keys = id.split(" ");
-    if (allIn(keys, lists.common, lists.nonConcept)) {
+    if (allIn(keys, lists.common, lists.nonConcept) || lists.nonConceptPhrases?.has(id)) {
       ignored.push(mention.phrase);
       continue;
     }

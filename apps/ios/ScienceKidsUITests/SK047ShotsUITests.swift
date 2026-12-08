@@ -47,8 +47,9 @@ final class SK047ShotsUITests: XCTestCase {
 
     // MARK: - Hình dựng lại 16/11
 
-    /// `khung-long/01`: every Học page (the two rebuilt group pictures and the New words page with
-    /// `million`), q4 with its three options, and Tổng kết page 1 (cards 2 and 3).
+    /// `khung-long/01`: every Học page (the group pictures and the New words page), Chơi (a `row`
+    /// board since SK-117 lô 4), q4 with its three options, and Tổng kết page 1. SK-134 rewrote
+    /// the words; keys, answers and the board are those of HEAD.
     func testDinosaurs01() throws {
         let lesson = try pack.lesson("trai-dat-rat-lau-ve-truoc")
         let app = launch(openLesson: lesson.id)
@@ -176,12 +177,16 @@ final class SK047ShotsUITests: XCTestCase {
 
     // MARK: - Helpers (same as SK047FlowUITests)
 
-    /// `profile`: giá trị của `-SKTestProfile` (`YES` là Song ngữ). Khác `YES` thì thêm
-    /// `-SKResetProfile YES` để hồ sơ cũ không thắng.
+    /// `profile`: the value of `-SKTestProfile` (`YES` is Song ngữ). Always `-SKResetProfile YES`
+    /// (SK-134 vòng 2): without it an attempt an earlier test left in the middle (B7.6) reopens
+    /// where it stopped. Tester 08/12: `testDinosaurs01` opened `khung-long/01` right on Chơi (the
+    /// attempt `SK047FlowUITests.testOneLessonOfEveryOtherDiscovererTopic` left there), so no
+    /// Khởi động question `w1_triceratops`, no Học page. Reset saves the test profile again, as
+    /// after a fresh install.
     private func launch(openLesson: String? = nil, profile: String = "YES") -> XCUIApplication {
         let app = SKApp.make()
-        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES", "-SKReduceMotion", "YES", "-SKTestProfile", profile] + PlayDrag.noHint + LearnGate.off
-        if profile != "YES" { app.launchArguments += ["-SKResetProfile", "YES"] }
+        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES", "-SKReduceMotion", "YES",
+                               "-SKTestProfile", profile, "-SKResetProfile", "YES"] + PlayDrag.noHint + LearnGate.off
         if let openLesson { app.launchArguments += ["-SKOpenLesson", openLesson] }
         app.launch()
         return app
@@ -213,13 +218,15 @@ final class SK047ShotsUITests: XCTestCase {
     /// Chơi: the baskets when the lesson has them (SK-071); SK-078: no tray any more, a lesson
     /// without `play` goes from Học straight to the quiz.
     private func playTray(_ lesson: Pack.Lesson, in app: XCUIApplication) {
-        // SK-080 (E4 30/11): `ca-va-luong-cu` now plays an `arrange_board` cycle.
+        // SK-080 (E4 30/11): `ca-va-luong-cu` now plays an `arrange_board` cycle (Explorer, one
+        // place at a time). SK-117 lô 4 (SK-134 vòng 2): `ho-hap/03` (axis) and `khung-long/01`
+        // (row) are Discoverer boards, card → place and one check (`PackPlay.playBoard`).
         if !lesson.arrangeCards.isEmpty {
             guard element(app, "lesson.play.message").waitForExistence(timeout: 15) else {
                 XCTFail("Chơi không mở (\(lesson.slug))")
                 return
             }
-            PlayDrag.arrangeAll(app, lesson.arrangeCards, slug: lesson.slug)
+            PackPlay.playBoard(lesson, of: pack, in: app, test: self)
             return
         }
         guard !lesson.sortCards.isEmpty else {

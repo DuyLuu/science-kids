@@ -53,3 +53,18 @@ likely
 unlikely
 eggshell
 yolk
+# SK-133/SK-134 (08/12/2026, pm decision): plain words from the Scientist #1 / Discoverer dinosaurs
+# and breathing rewrites. A line with a space is a PHRASE entry: only that exact label is exempt,
+# its words stay countable elsewhere (plant, rock, space, race, running are concept-bearing words
+# in other topics, so they are NOT listed alone).
+dust
+sunlight
+clue
+fast
+faster
+rest
+skip
+skipping
+plant eater
+space rock
+running race

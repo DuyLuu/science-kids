@@ -16,8 +16,8 @@ vi: Vì sao khủng long biến mất?
 > Giữ đúng tên ở bảng kế hoạch của `_topic.md`. Tiêu đề giữ chữ "biến mất" theo danh mục; trong bài dùng "tuyệt chủng" (bảng Tên gọi).
 
 ## Mục tiêu
-en: I can say why the dinosaurs died out.
-vi: Em kể được vì sao khủng long tuyệt chủng.
+en: I can tell why dinosaurs died out and others lived.
+vi: Em kể được vì sao khủng long tuyệt chủng, còn vài loài vẫn sống.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-032, ngày 9/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids`. Đã sửa theo rà chữ tester 9/11 (ticket SK-032, mục "Sửa theo rà chữ").
 > Bài cuối của chủ đề (`review`). Mục tiêu, ba ý chính và từ vựng giữ đúng bảng kế hoạch ở `_topic.md`.
 > Phần ôn trộn, nối lại cả bốn bài trước:
@@ -39,7 +39,10 @@ vi: Em kể được vì sao khủng long tuyệt chủng.
 3.vi: Thiếu thức ăn, khủng long dần tuyệt chủng.
 > [CẦN KIỂM] Chuỗi "cây chết, khủng long ăn thực vật thiếu thức ăn, khủng long ăn thịt thiếu mồi" là cách giản lược; lạnh và các thay đổi khác cũng góp phần. Không dùng chữ "chuỗi thức ăn" (để dành Explorer số mười, Discoverer số mười bảy).
 > [CẦN KIỂM] Núi lửa phun rất mạnh ở vùng nay là Ấn Độ có thể cũng góp phần. Bài không nhắc, theo `_topic.md`: chỉ đưa vào khi chuyên gia đồng ý, và không đặt ngang hàng với tiểu hành tinh. Vì vậy không câu nào lấy núi lửa làm lựa chọn sai.
-> Duy 9/11 (SK-032): không nhắc "chim là một nhóm khủng long". "Khủng long tuyệt chủng" là cách nói giản lược. Chim chỉ xuất hiện như một sự thật trong ô "Sống sót", không nói chim là khủng long.
+> Duy 9/11 (SK-032): không nhắc "chim là một nhóm khủng long". "Khủng long tuyệt chủng" là cách nói giản lược. SK-134 (08/12): "birds" bỏ khỏi ô Sống sót, nên chim không còn xuất hiện trong chữ của bài.
+> K1–K16 (SK-134, 08/12): bậc viết lại chữ theo luật 6 (tự chấm trước: trượt 3 tiêu chí nặng K4, K5, K10); làm ở mức viết lại ví dụ Học, giải thích và gợi ý Quiz; giữ ý chính, nhãn và câu chính các ô (ghép ý chính không đổi), Chơi `axis` sáu ô, ảnh, đáp án, lựa chọn, từ vựng; trước trượt 6/16 (K2, K4, K5, K10, K13, K15) → sau 0/16. K14 tay = 3 (extinct, asteroid, dust); `sunlight`, `survive` là từ thường (extra); tên bộ phận, con vật có hình không có định nghĩa mới. K4: bụi che nắng như mây dày che Mặt Trời (ô Bụi), cây trong hộp tối vàng úa (ô Thiếu thức ăn, q4 dựa vào đó), khối đá to hơn ngọn núi cao nhất (ô Khối đá). K8: ba ý chính không "X is called Y", không thuật ngữ mới trong ý một, hai; ý ba có "died out" (không thuật ngữ). K10: q1 ← ô Khối đá; q2 ← ô Bụi, Thiếu thức ăn; q3 ← ô Sống sót ví dụ một (rùa là bò sát có vảy: ôn bài hai); q4 ← ô Thiếu thức ăn ví dụ một; q5 ← ô Bụi ví dụ ba; q6 ← ô Khối đá ví dụ một, ba và ô Bụi. K13: mọi giải thích có "vì/nên", so sánh hoặc đối chiếu hai điều, không chép câu chính. K16: không số trong Học và Quiz (số "sáu mươi sáu triệu" chỉ ở bài một).
+> Tự chấm vòng 2 (08/12): K5 viết lại câu hỏi trục để ô cuối "Sống sót" hoàn tất câu trả lời (không đổi thứ tự ô). K10 ô Sống sót nay nói bò sát có vảy, ếch không có vảy, nên q3 dựa vào ô (q3 ← ô Sống sót ví dụ một, hai). K13 q1 và q5 có "so/nên" nối lý do. K14 tay = 3: extinct, asteroid, survive (từ vựng thẻ); `dust` (nhãn ô, từ đời thường), `sunlight`, `space rock` (nhãn ô, tên khác của khối đá) không tính, đã vào danh sách từ thường của dev (pm 08/12). Câu EN ≤ 10 từ đã đếm tay lại (q1, q2 giải thích, q6).
+> Ghép ý chính: giữ nguyên nhãn, câu chính và ý chính nên không đổi so với trước khi viết lại (bản trước 0 `key_point_picture`; mặc định 1, 2, 3 như `KeyPointPicturesTests`). Ý 2 ghép ô Dust và ô Little food hoà gần nhau (cùng số từ chung) từ trước, nhờ dev xác nhận bằng `validate --key-points`.
 
 ## Khởi động
 
@@ -115,10 +118,10 @@ image.alt.vi: Bộ xương khủng long bạo chúa trong bảo tàng
 hint.en: Remember the timeline in the first lesson.
 hint.vi: Em nhớ lại trục thời gian ở bài đầu tiên nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ hỏi "ai có trước", câu trả lời là lời bác bỏ. Gợi ý mới chỉ trỏ chỗ cần nhớ.
-explanation_correct.en: Dinosaurs died out millions of years before people came.
-explanation_correct.vi: Khủng long tuyệt chủng hàng triệu năm trước khi có người.
-explanation_wrong.en: People came long after the dinosaurs.
-explanation_wrong.vi: Con người có rất lâu sau khủng long.
+explanation_correct.en: People came much later, so they never saw living dinosaurs.
+explanation_correct.vi: Con người đến rất muộn, nên chưa ai thấy khủng long sống.
+explanation_wrong.en: On the timeline, dinosaurs are first and people are last.
+explanation_wrong.vi: Trên trục thời gian, khủng long ở đầu, con người ở cuối.
 feedback_true.en: No person ever saw a living dinosaur.
 feedback_true.vi: Chưa người nào thấy khủng long còn sống.
 > Giải thích khi đúng không mở đầu bằng "Yes!", vì bé vừa chọn Sai (rút kinh nghiệm SK-031). Câu này gần đúng câu sửa của `people_with_dinosaurs`.
@@ -141,8 +144,8 @@ image.alt.vi: Dấu chân chim trên bùn
 hint.en: Remember the fossil game in lesson three.
 hint.vi: Em nhớ lại trò tìm hoá thạch ở bài ba nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ hỏi "em đã tìm những loại nào", câu trả lời (có dấu chân) là câu khẳng định. Gợi ý mới chỉ trỏ chỗ cần nhớ.
-explanation_correct.en: Some fossil footprints show herds walking together.
-explanation_correct.vi: Có dấu chân hoá thạch cho thấy cả đàn đi cùng nhau.
+explanation_correct.en: Footprints in mud turn to rock, so they become fossils.
+explanation_correct.vi: Dấu chân trong bùn hoá thành đá, nên thành hoá thạch.
 explanation_wrong.en: Mud with footprints can slowly turn to rock.
 explanation_wrong.vi: Bùn có dấu chân có thể dần hoá thành đá.
 feedback_false.en: Some rocks still show dinosaur footprints today.
@@ -152,6 +155,8 @@ feedback_false.vi: Có tảng đá vẫn còn dấu chân khủng long.
 
 ## Học
 
+> Câu hỏi trục: Why did dinosaurs die out, but some animals lived on? · Vì sao khủng long tuyệt chủng, mà vài loài vật vẫn sống?
+> SK-134 (08/12, vòng 2): chọn cách (a) của pm cho K5: viết lại câu hỏi trục (trước: "Why did the dinosaurs die out?") để ô cuối "Sống sót" hoàn tất câu trả lời. Không đổi thứ tự ô, không đổi Chơi. Nhãn, câu chính và ý chính giữ nguyên (ghép ý chính mặc định 1, 2, 3 như `KeyPointPicturesTests`). Ba ô đầu trả lời "vì sao khủng long tuyệt chủng" (khối đá, bụi, thiếu thức ăn); ô cuối trả lời nửa sau "mà vài loài vật vẫn sống" và chốt: khủng long không sống sót, ta gọi là tuyệt chủng.
 > Phần Học có bốn ô, đúng bảng kế hoạch:
 > - ba ô đầu đi theo chuỗi nguyên nhân của ba ý chính: khối đá (ý một), bụi che nắng (nửa đầu ý hai), cây chết và thiếu thức ăn (nửa sau ý hai và ý ba);
 > - ô thứ tư "Sống sót" kết bài bằng ý tích cực: một số con vật vẫn sống tới ngày nay.
@@ -180,17 +185,15 @@ image.alt.en: A painting of a giant space rock
 image.alt.vi: Tranh vẽ khối đá khổng lồ trong vũ trụ
 > SK-033: ảnh Duy duyệt chỉ có khối đá, không có Trái Đất, nên không còn chuyện vị trí lục địa hay vùng Đông Nam Á (Quy ước hình, mục bảy). [CẦN KIỂM] Chuyên môn xác nhận dùng tranh một tiểu hành tinh khác (Psyche) để minh hoạ là được. Chữ của ô giữ nguyên.
 > Hình yên tĩnh: không có Trái Đất, không có va chạm, không gây sợ. Hình này dùng lại ở lựa chọn q1_rock, câu q6 và từ `asteroid`.
-examples.1.en: long, long ago
-examples.1.vi: chuyện xảy ra từ rất lâu về trước
+examples.1.en: long, long ago, it hit one place
+examples.1.vi: từ rất lâu về trước, nó chỉ đâm vào một nơi
 examples.2.en: bigger than the tallest mountain
 examples.2.vi: to hơn cả ngọn núi cao nhất
-examples.3.en: it hit just one place
-examples.3.vi: chỉ đâm vào một nơi
-examples.4.en: scientists found the giant hole
-examples.4.vi: các nhà khoa học đã tìm thấy cái hố rất lớn
-> Ví dụ một nhắc bé đây là chuyện của rất lâu về trước, để bé không lo chuyện ngày nay.
+examples.3.en: so why did all of Earth change?
+examples.3.vi: vậy sao cả Trái Đất đổi thay?
+> SK-134 (08/12): ba ví dụ (trước bốn, K15). Ví dụ một gộp "rất lâu về trước" (để bé không lo chuyện ngày nay, giữ) với "chỉ đâm vào một nơi" (sửa `space_rock_hit_every_dinosaur`); ví dụ ba là câu hỏi dẫn sang ô Bụi (K5). Bỏ "scientists found the giant hole": bài không còn hỏi cái hố (q5 dựa vào lớp bụi trong đá, ô Bụi ví dụ ba), bớt một sự kiện (K15). Tên "asteroid · tiểu hành tinh" chỉ có ở từ vựng, sau phần tả "khối đá khổng lồ từ vũ trụ" (K3), như `pterosaur` ở bài hai.
 > [CẦN KIỂM] Ví dụ hai: khối đá rộng khoảng mười ki-lô-mét, núi cao nhất (Everest) cao khoảng tám ki-lô-mét tám (`_topic.md`, mục "Bài năm"). Nếu chuyên môn thấy so "to hơn" chưa chuẩn thì đổi thành "wider than the tallest mountain is tall" hoặc bỏ ví dụ này.
-> [CẦN KIỂM] Ví dụ bốn: biên tập nhớ cái hố nay bị vùi dưới đất đá và đáy biển, các nhà khoa học tìm ra nhờ khoan và đo đạc, không nhìn thấy bằng mắt. Chữ "giant hole" · "cái hố rất lớn" theo `_topic.md` (không dùng `crater`).
+> Ghi chú cũ về "giant hole" (không dùng `crater`, theo `_topic.md`): chữ "giant hole" không còn ở bài này; luật cấm `crater` vẫn giữ.
 
 #### group explore_dust
 label.en: Dust
@@ -202,12 +205,13 @@ image.brief: [ảnh] Nhìn ngước lên bầu trời đầy bụi màu vàng x�
 image.alt.en: A dusty sky hides the Sun
 image.alt.vi: Bầu trời đầy bụi che Mặt Trời
 > SK-033 (10/11): ảnh chụp thật thay tranh phục dựng; alt đổi theo (trước: "A painting of a dusty sky over a forest" · "Tranh vẽ bầu trời đầy bụi trên khu rừng"). Câu của ô nói bụi thời khủng long; ảnh chỉ để bé thấy bụi dày che Mặt Trời trông ra sao. Thẻ `arrange_dust` dùng lại ảnh này.
-examples.1.en: dust flew high into the sky
-examples.1.vi: bụi bay lên rất cao
+examples.1.en: like thick clouds hiding the Sun
+examples.1.vi: như mây dày che mất Mặt Trời
 examples.2.en: dark, cold days
 examples.2.vi: ngày tối và lạnh
 examples.3.en: the dust is still in rocks
 examples.3.vi: lớp bụi ấy nay vẫn còn trong đá
+> SK-134 (08/12): ví dụ một thay "dust flew high into the sky" bằng so sánh mây dày ngày mưa (K4: bụi che nắng giống mây dày che Mặt Trời, bé thấy mỗi mùa mưa); [CẦN KIỂM] so sánh giản lược, bụi thời đó che nắng nhiều tháng tới vài năm, mây thường chỉ che vài ngày; câu không nói "như đám mây" mà "như mây dày che mất Mặt Trời", chỉ so chuyện che nắng. Ví dụ ba ("lớp bụi nay còn trong đá") là chỗ dựa của câu q5 (K10).
 > [CẦN KIỂM] Ví dụ hai: Trái Đất tối và lạnh đi trong nhiều tháng tới vài năm (biên tập nhớ, chưa tra nguồn); chữ cho trẻ không nói bao lâu.
 > [CẦN KIỂM] Ví dụ ba: biên tập nhớ bụi và mảnh vụn rơi xuống khắp Trái Đất, nay là một lớp đất sét mỏng nằm giữa các lớp đá, tìm thấy ở nhiều nơi trên thế giới, có nhiều chất i-ri-đi hiếm thấy trên Trái Đất. Chữ cho trẻ chỉ nói "lớp bụi ấy nay vẫn còn trong đá".
 > Không vẽ cháy rừng, dù biên tập nhớ có giả thuyết về cháy rừng sau va chạm (mục An toàn: không lửa).
@@ -221,15 +225,13 @@ sentence.vi: Nhiều cây cối chết, nên khủng long thiếu thức ăn.
 image.brief: [sơ đồ ghép ảnh] Tranh khủng long ba sừng của món `khung-long-la-gi/tray_triceratops` tách khỏi nền, đặt trước ảnh rừng dương xỉ `trai-dat-rat-lau-ve-truoc/q2_ferns`; designer đổi màu dương xỉ sang nâu khô héo và phủ một lớp xám mờ như trời bụi; con vật đứng vững, thân không gầy trơ xương; không có con vật nằm hay chết, không có chữ. Cùng con khủng long ba sừng, cùng chỗ với hình câu q1, để hai hình thành cặp trước và sau (designer ghép 10/11).
 image.alt.en: A painting of a Triceratops among dry ferns
 image.alt.vi: Tranh vẽ khủng long ba sừng giữa đám dương xỉ khô
-examples.1.en: ferns dried up
-examples.1.vi: dương xỉ khô héo
+examples.1.en: plants in the dark turn yellow and weak
+examples.1.vi: cây trong tối vàng úa và yếu dần
 examples.2.en: plant-eaters went hungry
 examples.2.vi: khủng long ăn thực vật bị đói
-examples.3.en: meat-eaters had little to eat
-examples.3.vi: khủng long ăn thịt thiếu mồi
-examples.4.en: the dinosaurs died out
-examples.4.vi: khủng long dần tuyệt chủng
-> Bốn ví dụ đọc liền thành chuỗi: cây khô, khủng long ăn thực vật đói, khủng long ăn thịt thiếu mồi, khủng long tuyệt chủng. "Plant-eater", "meat-eater" lấy từ bài bốn (bảng Tên gọi).
+examples.3.en: then meat-eaters had little to eat
+examples.3.vi: rồi khủng long ăn thịt thiếu mồi
+> SK-134 (08/12): ba ví dụ (trước bốn, K15), đọc liền thành chuỗi: cây vàng úa, khủng long ăn thực vật đói, khủng long ăn thịt thiếu mồi; "the dinosaurs died out" chuyển xuống ô cuối cùng với tên "extinct". Ví dụ một là điều bé tự thấy khi để cây trong hộp tối (K4) và là chỗ dựa của q4 (K10; trước đây q4 hỏi điều ô Học chưa nói, "yellow and weak"). Câu "ferns dried up" chuyển về thẻ Chơi ("Ferns dry up"). "Plant-eater", "meat-eater" lấy từ bài bốn (bảng Tên gọi).
 > Khủng long ba sừng sống ở cuối thời khủng long, đúng thời khối đá đâm vào Trái Đất [CẦN KIỂM].
 
 #### group explore_survivors
@@ -242,15 +244,15 @@ sentence.vi: Một số loài vật đã sống sót, và ngày nay vẫn còn.
 image.brief: [ảnh] Cá sấu Xiêm nằm nghỉ trên bờ cạnh mặt nước, chụp ngang thấy cả con, miệng ngậm, trời sáng (vườn thú ở Thái Lan); không có con cò như brief đầu; không có người, không có chữ. Từ khoá tìm ảnh (EN): Siamese crocodile resting by water
 image.alt.en: A crocodile resting by the water
 image.alt.vi: Cá sấu nằm nghỉ bên bờ nước
-examples.1.en: crocodiles
-examples.1.vi: cá sấu
-examples.2.en: turtles
-examples.2.vi: rùa
-examples.3.en: frogs
-examples.3.vi: ếch
-examples.4.en: birds
-examples.4.vi: chim
-> [CẦN KIỂM] Nhóm cá sấu, rùa, ếch, chim sống sót qua lần tuyệt chủng này (biên tập nhớ, nói theo nhóm, không phải đúng loài ngày nay). Ếch nối với bài một (ếch đã có từ thời khủng long).
+examples.1.en: crocodiles and turtles are reptiles with scales
+examples.1.vi: cá sấu và rùa là bò sát có vảy
+examples.2.en: frogs lived on too, but they have no scales
+examples.2.vi: ếch cũng sống sót, nhưng ếch không có vảy
+examples.3.en: the dinosaurs did not live on, so they are extinct
+examples.3.vi: khủng long không sống sót, nên ta nói chúng đã tuyệt chủng
+> SK-134 (08/12): ba ví dụ (trước bốn: crocodiles, turtles, frogs, birds, K15); bỏ "birds" (theo Duy 9/11 không nói chim là khủng long; bỏ khỏi chữ cho trẻ cho khỏi dẫn tới câu hỏi).
+> Vòng 2 (K10): ví dụ một và hai nay nói rõ bò sát và vảy (ôn bài hai), nên câu q3 ("Which reptiles still live today?"; rùa đúng, ếch không có vảy) dựa hẳn vào ô. Trước: "crocodiles, turtles and frogs" · "but the dinosaurs did not live on" · "we say the dinosaurs are extinct". Ví dụ ba gộp hai ví dụ cũ chốt câu hỏi trục: khủng long không sống sót, nên tuyệt chủng (tên `extinct` đứng sau phần tả "died out", K3). Cá sấu, rùa vẫn có ở ô (câu w2 của `ho-hap/01-vi-sao-ta-phai-tho` dựa vào ô này, giữ ý đó).
+> [CẦN KIỂM] Nhóm cá sấu, rùa, ếch sống sót qua lần tuyệt chủng này (biên tập nhớ, nói theo nhóm, không phải đúng loài ngày nay). Ếch nối với bài một (ếch đã có từ thời khủng long).
 > Bảng kế hoạch kể năm nhóm (thêm thú nhỏ), nhưng schema chỉ cho tối đa bốn ví dụ. Biên tập bỏ "thú nhỏ", vì chủ đề chưa dạy "thú" và ý thú nhỏ sống sót dễ dẫn sang chuyện tiến hoá.
 > Chim chỉ có ở đây, như một sự thật, theo quyết định Duy 9/11: không nói chim là khủng long.
 > [CẦN KIỂM] Cá sấu Xiêm có ở Bàu Sấu, Vườn quốc gia Cát Tiên (biên tập nhớ có dự án thả lại, chưa kiểm). Không tìm được ảnh giấy phép mở thì dùng ảnh cá sấu nước ngọt bất kỳ.
@@ -385,10 +387,10 @@ image.alt.vi: Tranh vẽ khủng long ba sừng giữa dương xỉ xanh
 > Hình câu hỏi là bối cảnh trước khi khối đá tới, không phải hình của đáp án. Hình gốc; thẻ `arrange_alive` ở phần Chơi dùng lại.
 hint.en: It flew a long way before it hit Earth.
 hint.vi: Nó đã bay một quãng rất xa rồi mới đâm vào Trái Đất.
-explanation_correct.en: The rock was bigger than the tallest mountain.
-explanation_correct.vi: Khối đá còn to hơn ngọn núi cao nhất.
-explanation_wrong.en: A giant rock flew in from space and hit Earth.
-explanation_wrong.vi: Một khối đá khổng lồ từ vũ trụ đâm vào Trái Đất.
+explanation_correct.en: It was so big that it changed all of Earth.
+explanation_correct.vi: Nó to đến mức làm cả Trái Đất đổi thay.
+explanation_wrong.en: Storms and hail come from clouds, not from space.
+explanation_wrong.vi: Bão và mưa đá đến từ mây, không đến từ vũ trụ.
 > SK-044 (14/11, A2): giải thích khi đúng dùng ví dụ hai của ô Khối đá; [CẦN KIỂM] "to hơn ngọn núi cao nhất" như ghi chú ở ô đó.
 > Hai lựa chọn sai đều là thứ "từ trên trời xuống" mà trẻ quen: bão, mưa đá. Không dùng núi lửa (xem ghi chú ý chính ba), sóng thần hay động đất (khối đá cũng gây ra những thứ đó) làm lựa chọn sai.
 #### option q1_rock
@@ -484,10 +486,10 @@ image.alt.vi: Nhìn gần lớp da có vảy của mô hình khủng long
 > Chỗ chưa chắc: hình câu hỏi và lựa chọn sai `q3_trike` cùng là mô hình khủng long ba sừng (khác công viên, khác góc). Hình câu hỏi không lộ đáp án đúng, nhưng có thể kéo bé chọn `q3_trike` vì giống hình. Đây là bẫy hợp ý câu hỏi (khủng long là bò sát nhưng đã tuyệt chủng); nhờ tester xem bé có chọn theo hình không.
 hint.en: Each one needs scales and must still live today.
 hint.vi: Mỗi con phải có vảy, và ngày nay vẫn còn sống.
-explanation_correct.en: Turtles lived on after the dinosaurs died out.
-explanation_correct.vi: Rùa vẫn sống sót sau khi khủng long tuyệt chủng.
-explanation_wrong.en: Turtles have scales and still live today.
-explanation_wrong.vi: Rùa có vảy, ngày nay vẫn còn.
+explanation_correct.en: Turtles are reptiles with scales, and they lived on.
+explanation_correct.vi: Rùa là bò sát có vảy, và chúng đã sống sót.
+explanation_wrong.en: Frogs have no scales. Some kinds did not live on.
+explanation_wrong.vi: Ếch không có vảy. Có những loài đã không sống sót.
 > SK-047 (15/11, nháp AI): câu còn một đáp án đúng (luật phân bố MC của chủ đề). Lựa chọn đúng `q3_croc` thay bằng `q3_pterosaur` (thằn lằn bay, sai: là bò sát nhưng đã tuyệt chủng), dùng lại tranh kệ Chơi bài hai; `version` 2. Hai bẫy "bò sát đã tuyệt chủng" (khủng long ba sừng, thằn lằn bay) và một bẫy "còn sống nhưng không phải bò sát" (ếch). Hai lời giải thích sửa theo.
 > Câu ôn bài hai (khủng long là bò sát, có vảy) theo bảng kế hoạch, ghép với ô "Sống sót" của bài này. DOK 2: bé phân loại theo hai điều kiện cùng lúc. Khủng long ba sừng là bò sát nhưng đã tuyệt chủng; ếch vẫn còn nhưng không phải bò sát.
 > [CẦN KIỂM] Rùa có vảy ở chân, đầu và đẻ trứng trên cạn; ếch không có vảy. Rà chéo 9/11 đã đối chiếu bài hai: bài hai dạy "vảy" là đặc điểm của bò sát (từ core `scales`, ô "Bò sát trên cạn", câu w3 "Con nào là bò sát?" với gợi ý "vảy phủ khắp mình", câu q1 "khủng long là bò sát, cùng nhóm với thằn lằn và cá sấu").
@@ -590,10 +592,10 @@ image.alt.en: A starry night sky
 image.alt.vi: Bầu trời đêm đầy sao
 hint.en: What do scientists dig up and study?
 hint.vi: Các nhà khoa học đào lên và nghiên cứu cái gì?
-explanation_correct.en: They found the dust layer and the giant hole.
-explanation_correct.vi: Họ tìm thấy lớp bụi trong đá và cái hố rất lớn.
-explanation_wrong.en: Scientists study clues hidden in rocks.
-explanation_wrong.vi: Nhà khoa học tìm manh mối nằm trong đá.
+explanation_correct.en: The dust is still in rocks, so scientists know.
+explanation_correct.vi: Lớp bụi ấy vẫn còn trong đá, nên nhà khoa học biết.
+explanation_wrong.en: Nobody was there to write, so rocks keep the clues.
+explanation_wrong.vi: Hồi ấy chưa ai viết sách, nên đá giữ lại manh mối.
 > Câu nối câu hỏi lớn "How do we know?" của chủ đề. Hai lựa chọn sai là hai thứ con người ghi lại, nên đều sai vì thời đó chưa có con người: ảnh chụp ngày xưa (bài ba, `dinosaur_pictures_are_photos`: không ai chụp được ảnh khủng long) và sách cổ (bài một: con người có rất lâu sau khủng long, nên không ai viết lại được). Giải thích khi sai nhắc lại `people_with_dinosaurs`. Không gắn key, vì luật chỉ cho một câu misconception (q6).
 > Rà chữ tester 9/11 (N6): lựa chọn sai cũ "dinosaur toys" · "khủng long đồ chơi" quá yếu, không bé nào nghĩ nhà khoa học biết nhờ đồ chơi, nên câu chỉ còn hai lựa chọn thật. "Old books" · "sách cổ" có sức hút hơn: trẻ quen ý "sách xưa ghi lại chuyện ngày xưa". Không chọn "someone told us" · "có người kể lại", vì khó chụp thành một hình không có mặt người (Quy ước hình mục bốn và sáu). Key cũ `q5_toys` bỏ.
 > "Clue" · "manh mối" là từ của bài bốn (bảng Tên gọi). Hai bằng chứng trong giải thích khi đúng đã dạy ở ô `explore_rock` (ví dụ bốn) và ô `explore_dust` (ví dụ ba).
@@ -652,10 +654,10 @@ answer: true
 hint.en: Remember what happened after the dust went up.
 hint.vi: Em nhớ lại chuyện gì xảy ra sau khi bụi bay lên nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ hỏi "bụi bay đi những đâu", câu trả lời ("khắp Trái Đất") gần như là vế hai của Na. Gợi ý mới trỏ cả chuỗi (bụi, thiếu nắng, cây chết), bé tự nối.
-explanation_correct.en: Dust spread around Earth and blocked the sunlight.
-explanation_correct.vi: Bụi lan khắp Trái Đất và che ánh nắng Mặt Trời.
-explanation_wrong.en: Dust from that one place spread all around Earth.
-explanation_wrong.vi: Bụi từ nơi ấy đã lan ra khắp Trái Đất.
+explanation_correct.en: Dust travelled around Earth, so the whole Earth got dark.
+explanation_correct.vi: Bụi bay khắp Trái Đất, nên cả Trái Đất tối đi.
+explanation_wrong.en: One hit made dust that hid the Sun everywhere.
+explanation_wrong.vi: Một cú đâm làm bụi bay lên che Mặt Trời khắp nơi.
 feedback_false.en: Dust from one place can travel very far.
 feedback_false.vi: Bụi từ một nơi có thể bay rất xa.
 > Lời Na giữ đúng chữ ở `_topic.md` (mục "Câu sáu, lời Na"); đáp án "Na đúng" theo bảng Đúng/Sai.

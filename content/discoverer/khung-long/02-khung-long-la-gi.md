@@ -23,13 +23,17 @@ vi: Em phân biệt được khủng long với những con vật khác thời x
 ## Ý chính
 1.en: There were many kinds of dinosaurs, big and small.
 1.vi: Có rất nhiều loài khủng long, loài to, loài nhỏ.
-2.en: Dinosaurs were land reptiles with legs straight under their body.
-2.vi: Khủng long là bò sát sống trên cạn, chân thẳng ngay dưới thân.
+2.en: Dinosaurs walked on land, with legs straight under their body.
+2.vi: Khủng long đi trên cạn, chân thẳng ngay dưới thân.
 3.en: Flying reptiles and sea reptiles were not dinosaurs.
 3.vi: Thằn lằn bay và bò sát biển không phải là khủng long.
 > Bản VI của ý ba khác bảng kế hoạch ("Bò sát biết bay và bò sát dưới biển…") để đúng bảng Tên gọi: "flying reptile" là "thằn lằn bay", "sea reptile" là "bò sát biển". Câu sửa của misconception `big_old_animal_is_dinosaur` cũng viết như vậy.
 > [CẦN KIỂM] Ý hai là cách giản lược cho trẻ bảy đến chín tuổi (mục Ghi chú của `_topic.md`, "Bài hai, ý chân thẳng dưới thân"). Biên tập hiểu: các nhà khoa học nhận ra khủng long chủ yếu nhờ khớp hông và chân dựng thẳng dưới thân; thằn lằn có chân choãi sang hai bên. "Sống trên cạn": có loài có thể kiếm ăn nhiều dưới nước (biên tập nhớ ví dụ Spinosaurus), nhưng không loài khủng long nào sống ngoài biển khơi. Chưa tra nguồn.
 > Ý ba không nhắc chim (Duy 9/11: không nói "chim là một nhóm khủng long").
+> SK-134 (08/12): ý hai bỏ "reptiles" (trước: "Dinosaurs were land reptiles with…"): tên `reptile` đứng sau phần tả ở ví dụ một của ô Trên cạn (K3, K8); ý ba vẫn nói "reptiles" vì bé đã gặp từ ở w3 và ô Trên cạn. Bảng kế hoạch ở `_topic.md` sửa theo. Câu mới không nói "chỉ bò sát trên cạn mới là khủng long" (cá sấu cũng là bò sát trên cạn mà không phải khủng long): "bò sát, trên cạn, chân dưới thân" là điều kiện cần, không phải đủ.
+> K1–K16 (SK-134, 08/12): bậc dựng lại theo luật 6 (tự chấm trước: trượt 5 tiêu chí nặng K1, K3, K4, K5, K10); làm ở mức viết lại chữ Học, ý chính hai, giải thích và gợi ý Quiz, đổi một lựa chọn (q5: nhãn đáp án đúng); giữ Chơi, ảnh, đáp án các câu khác; trước trượt 8/16 (K1, K2, K3, K4, K5, K10, K13, K15; chưa có số máy) → sau 0/16. K14 tay = 3 (reptile, scales, pterosaur); `sea reptile` ghép từ từ quen, `mammoth` đã học ở bài một; tên con vật có hình và bộ phận (Triceratops, T. rex, flippers, tusks, feathers, plates) là tên riêng hoặc nhãn lựa chọn sai, nếu `terms` đếm thì phần vượt chỉ là tên có hình. K8: ý một và hai không thuật ngữ; ý ba có một từ (`reptile`), đã tả ở ô Trên cạn, che đi thì "Flying … and sea … were not dinosaurs" vẫn là một điều bé hiểu (con bay, con bơi). K10: mọi đáp án đúng đã có ở Học (q3: lông vũ ở ví dụ hai ô Trên cạn, phiến ở ví dụ hai ô Nhiều loài; q4: chân dưới thân, ô Trên cạn; q5 đáp án đúng nay là "đi trên cạn, chân dưới thân", nhãn "mào dài" bỏ vì chưa ô nào dạy). K13: mọi giải thích có "vì/nên", so sánh (thằn lằn, cá heo) hoặc đối chiếu hai điều.
+> Tự chấm vòng 2 (08/12): K13 q6 ("Dinosaurs lived on land, so flying reptiles were not dinosaurs.") nay có "so", trước chỉ đối chiếu. Hai lời giải thích sai q5 (lông) rút còn 10 từ: "Hair is not scales" · "Fur is not scales" (cùng nghĩa, `version` giữ). Brief `q2_sky` không còn "dùng lại" hình của bài khác (xem ở lựa chọn).
+> Ghép ý chính (đếm tay): ý 1 ↔ ô Many kinds (sáu từ chung: many, kind, dinosaur, big, small; nhãn "Many kinds" thêm hai); ý 2 ↔ ô On land (sáu: dinosaur, walk, land, leg, straight, body); ý 3 ↔ ô Not dinosaurs (bảy: flying, reptile, sea, dinosaur, not; nhãn thêm hai).
 
 ## Khởi động
 
@@ -53,10 +57,10 @@ image.alt.en: A forest of tall ferns
 image.alt.vi: Khu rừng dương xỉ cao
 hint.en: Think of the timeline from the last lesson.
 hint.vi: Em nhớ lại trục thời gian ở bài trước nhé.
-explanation_correct.en: Dinosaurs came first, long before mammoths and people.
-explanation_correct.vi: Khủng long có trước voi ma mút và con người rất lâu.
-explanation_wrong.en: Mammoths and people came much later than dinosaurs.
-explanation_wrong.vi: Voi ma mút và con người có muộn hơn khủng long nhiều.
+explanation_correct.en: Dinosaurs start the timeline, so they came first.
+explanation_correct.vi: Khủng long ở đầu trục thời gian, nên có trước.
+explanation_wrong.en: Mammoths and people are later on the timeline.
+explanation_wrong.vi: Voi ma mút và con người ở sau trên trục thời gian.
 > Hình câu hỏi là cảnh chung, không phải hình đáp án (Quy ước hình, mục bốn). Ảnh rừng dương xỉ là hình của lựa chọn q2_ferns bài một (rừng ẩm, nhiều dương xỉ thân gỗ cao), dùng lại cả ở lựa chọn q2_land.
 > Câu hỏi nói "Loài nào", vì cả ba lựa chọn đều là một loài hay một nhóm con vật, kể cả con người.
 > [CẦN KIỂM] Thứ tự xuất hiện: khủng long (khoảng hai trăm ba mươi triệu năm trước), voi ma mút (khoảng năm triệu năm trước), con người (khoảng ba trăm nghìn năm trước). Voi ma mút và con người từng sống cùng thời; câu chỉ hỏi loài nào có trước. Biên tập nhớ, chưa tra nguồn; chữ cho trẻ không có số.
@@ -104,10 +108,10 @@ image.alt.vi: Cánh đồng lúa và con trâu ngày nay
 answer: false
 hint.en: Remember the plants and animals of dinosaur times.
 hint.vi: Em nhớ lại cây cối và con vật của thời khủng long nhé.
-explanation_correct.en: Earth looked very different, with big fern forests.
-explanation_correct.vi: Khi ấy Trái Đất rất khác, có rừng dương xỉ lớn.
-explanation_wrong.en: Most land was joined, and there were no people.
-explanation_wrong.vi: Đất còn nối thành khối, và chưa có con người.
+explanation_correct.en: Earth was different, because people and rice fields came later.
+explanation_correct.vi: Khi ấy Trái Đất khác, vì con người và ruộng lúa đến sau.
+explanation_wrong.en: Most land was joined, so it looked different.
+explanation_wrong.vi: Phần lớn đất còn nối liền, nên trông rất khác.
 feedback_true.en: There were no rice fields or towns back then.
 feedback_true.vi: Hồi đó chưa có ruộng lúa hay làng xóm.
 > Đáp án Sai, đúng bảng "Đáp án Đúng/Sai dự kiến". Giải thích khi đúng không mở đầu bằng "Yes!" hay "Đúng rồi!", vì bé vừa chọn Sai.
@@ -131,10 +135,10 @@ image.alt.en: A corner of a garden
 image.alt.vi: Một góc vườn
 hint.en: Look for an animal covered in scales.
 hint.vi: Em tìm con vật có vảy phủ khắp mình nhé.
-explanation_correct.en: Lizards, snakes and crocodiles are all reptiles.
-explanation_correct.vi: Thằn lằn, rắn và cá sấu đều là bò sát.
-explanation_wrong.en: A lizard has dry, scaly skin, like other reptiles.
-explanation_wrong.vi: Thằn lằn có da khô phủ vảy, như các loài bò sát khác.
+explanation_correct.en: A lizard has dry scales, like a snake.
+explanation_correct.vi: Thằn lằn có vảy khô, giống con rắn.
+explanation_wrong.en: Hens have feathers and cats have fur. A lizard has scales.
+explanation_wrong.vi: Gà mái có lông vũ, mèo có lông mềm. Thằn lằn có vảy.
 > [CẦN KIỂM] Trẻ Việt Nam học từ "bò sát" ở lớp mấy (biên tập nghĩ là môn Khoa học lớp bốn, chưa đối chiếu). Gợi ý chỉ vào vảy, để bé chưa biết từ này vẫn làm được.
 > Theo cách phân loại mới, chim cũng thuộc nhóm bò sát; sách ở trường xếp chim thành một nhóm riêng. Câu này theo sách ở trường và không nhắc chim với khủng long (Duy 9/11). Chân gà có vảy, nhưng mình gà phủ lông vũ, nên gợi ý nói "vảy phủ khắp mình".
 
@@ -150,8 +154,8 @@ image.alt.vi: Con gà mái trong sân
 
 #### option w3_cat
 correct: false
-feedback.en: A cat has soft fur, so it is a mammal.
-feedback.vi: Mèo có lông mềm, nên là động vật có vú.
+feedback.en: A cat has soft fur, not scales.
+feedback.vi: Mèo có lông mềm, không có vảy.
 label.en: cat
 label.vi: con mèo
 image.brief: [ảnh] Một con mèo mướp xám nằm khom trên bậc gạch, nhìn ngang, thấy toàn thân, cỏ phía sau; không có người, không có chữ. Từ khoá tìm ảnh (EN): tabby cat on step side view
@@ -167,9 +171,11 @@ image.alt.en: A lizard on a rock
 image.alt.vi: Con thằn lằn trên hòn đá
 ## Học
 
+> Câu hỏi trục: Which animals were dinosaurs? · Con vật nào là khủng long?
+> SK-134 (08/12): ba ô ứng với ba ý chính, thứ tự giữ; ô Nhiều loài đặt câu hỏi dẫn ("vậy điều gì làm nên một khủng long?"), ô Trên cạn trả lời bằng chân và nơi sống, ô Không phải khủng long chốt lại ("hãy nhìn chân và nơi nó sống"). So sánh đời thường: xe buýt và con gà (kích thước), thằn lằn (vảy, chân choãi), voi ma mút có lông.
 > Ba ô ứng với ba ý chính, đúng thứ tự của bảng kế hoạch, từ cụ thể tới trừu tượng:
 > - ô "Nhiều loài" (ý một): so kích thước, nhìn là thấy;
-> - ô "Bò sát trên cạn" (ý hai): so hai hình, thấy chỗ khác nhau ở dáng chân;
+> - ô "Trên cạn" (ý hai; trước là "Bò sát trên cạn"): so hai hình, thấy chỗ khác nhau ở dáng chân; tên `reptile` đứng sau phần tả;
 > - ô "Không phải khủng long" (ý ba): ranh giới của khái niệm.
 > Ô "Nhiều loài" sửa `dinosaurs_all_alike` (không gắn key). Ô "Không phải khủng long" dạy trước cho `big_old_animal_is_dinosaur`, rồi phần Chơi và câu q6 kiểm lại.
 > Duy chốt 10/11: hình không có chữ, kể cả ba hình ô Học (trước đây là chỗ duy nhất của bài có nhãn chữ song ngữ, Quy ước hình mục bốn). Tên gọi nằm ở câu và món ví dụ của ô.
@@ -194,37 +200,35 @@ image.alt.en: Dinosaur paintings next to a bus and a chicken
 image.alt.vi: Tranh khủng long đặt cạnh xe buýt và con gà
 > SK-033 (10/11 tối): designer ghép xong. Xe buýt là hình tự vẽ (một phần của hình ghép), vì không có ảnh xe buýt chụp ngang hợp giấy phép mà không có logo, số tuyến, biển số hay quảng cáo; nên brief bỏ dòng từ khoá tìm ảnh xe buýt. Hai hàng để các hình không quá nhỏ. Alt vẫn đúng, giữ.
 > Chỗ chưa chắc: đúng tỉ lệ thì khủng long nhỏ và con gà chỉ là chấm nhỏ ở cỡ ô Học trên iPhone, trong khi món ví dụ ba nói "small ones, as small as a chicken". Nhờ tester xem bé còn nhận ra hai con này không; nếu không, đề xuất designer thêm một vòng phóng to bằng giấy cạnh hai con (giữ đúng tỉ lệ giữa khủng long nhỏ và con gà), không phóng to riêng một con.
-examples.1.en: giant long-necked dinosaurs
-examples.1.vi: khủng long cổ dài khổng lồ
-examples.2.en: T. rex, as long as a bus
-examples.2.vi: khủng long bạo chúa, dài cỡ chiếc xe buýt
-examples.3.en: small ones, as small as a chicken
-examples.3.vi: loài nhỏ, chỉ cỡ con gà
-examples.4.en: some with horns, plates or armour
-examples.4.vi: loài có sừng, có phiến hay có giáp
+examples.1.en: from bus-sized to chicken-sized
+examples.1.vi: từ to cỡ chiếc xe buýt tới nhỏ cỡ con gà
+examples.2.en: some had horns or plates
+examples.2.vi: có loài có sừng, có loài có phiến
+examples.3.en: so what makes a dinosaur?
+examples.3.vi: vậy điều gì làm nên một khủng long?
+> SK-134 (08/12): ba ví dụ (trước bốn, K15). Ví dụ một gộp xe buýt và con gà thành một so sánh (K4; hình có đúng hai thứ này); bỏ "giant long-necked", "armour" (không câu nào hỏi, bớt từ mới); ví dụ hai giữ "plates" vì đáp án đúng của câu q3; ví dụ ba là câu hỏi dẫn (K5).
 > [CẦN KIỂM] Kích thước, biên tập nhớ, chưa tra nguồn: khủng long bạo chúa dài khoảng mười hai mét; xe buýt thành phố dài khoảng mười tới mười hai mét; khủng long cổ dài (ví dụ Brachiosaurus) dài hơn hai mươi mét; khủng long nhỏ cỡ con gà (ví dụ Compsognathus) dài khoảng một mét tính cả đuôi, nặng vài ki-lô-gam. Tên loài chỉ ở gợi ý hình.
 > Bảng so kích thước đặt khủng long cổ dài (kỷ Jura) cạnh khủng long bạo chúa (cuối kỷ Phấn Trắng). Đây là bảng có vạch chia trên nền trơn, không phải cảnh sống chung, nên không trái luật `all_dinosaurs_same_time`. Muốn chặt hơn thì chọn loài cổ dài sống cùng thời khủng long bạo chúa (biên tập nhớ ví dụ Alamosaurus) [CẦN KIỂM].
 > Món bốn trước chuẩn bị cho nhóm "Có sừng hoặc giáp" của khay cũ (SK-079 bỏ nhóm này; món ví dụ giữ, ô Học không đổi). Nghe thử giọng EN đọc "T. rex" liền một hơi.
 
 #### group explore_reptiles
-label.en: Land reptiles
-label.vi: Bò sát trên cạn
+label.en: On land
+label.vi: Trên cạn
 color: gi_dong
-sentence.en: Dinosaurs were land reptiles with legs straight under their body.
-sentence.vi: Khủng long là bò sát trên cạn, chân thẳng dưới thân.
-> SK-044 (14/11, A2): câu VI cũ mười bốn tiếng, nay mười hai; câu EN giữ nguyên.
+sentence.en: Dinosaurs walked on land, with legs straight under their body.
+sentence.vi: Khủng long đi trên cạn, chân thẳng ngay dưới thân.
+> SK-134 (08/12): nhãn và câu chính nay tả bằng lời thường (đi trên cạn, chân dưới thân); tên "reptile · bò sát" đứng sau ở ví dụ một (K3). Khoá nhóm `explore_reptiles` giữ để khỏi đổi file chọn ảnh. Trước (SK-044): nhãn "Land reptiles" · "Bò sát trên cạn", câu "Dinosaurs were land reptiles with legs straight under their body."
 image.brief: [sơ đồ ghép ảnh] Hai ảnh thật đặt cạnh nhau trên nền trơn: bên trái là con kỳ đà nhìn từ phía trước của lựa chọn `khung-long-la-gi/q4_lizard`, hai chân trước choãi sang hai bên, bụng sát đất; bên phải là bộ xương khủng long cổ dài (Giraffatitan) trong bảo tàng nhìn chéo phía trước, cùng ảnh gốc với câu q4 nhưng cắt khung khác (thân và hai chân trước), chân thẳng như cột ngay dưới thân; cắt bỏ biển tên, không có người; designer thêm mũi tên theo hướng chân (bên kỳ đà chỉ sang hai bên, bên bộ xương chỉ thẳng xuống); không có chữ, không ghi nhãn (Duy 10/11). Từ khoá tìm ảnh (EN): Giraffatitan skeleton museum front view
 image.alt.en: A lizard next to a dinosaur skeleton
 image.alt.vi: Con thằn lằn bên cạnh bộ xương khủng long
-examples.1.en: scaly skin, some with feathers
-examples.1.vi: da có vảy, có loài có lông vũ
-examples.2.en: laid eggs
-examples.2.vi: đẻ trứng
-examples.3.en: lived on land
-examples.3.vi: sống trên cạn
-examples.4.en: legs straight under the body
-examples.4.vi: chân thẳng ngay dưới thân
-> [CẦN KIỂM] Ba điều, biên tập nhớ, chưa tra nguồn: nhiều loài khủng long có da vảy (dấu da hoá thạch), một số loài nhỏ có lông vũ; mọi loài khủng long đều đẻ trứng; chân dựng thẳng dưới thân là cách giản lược (xem ghi chú ở Ý chính). Không dùng bộ xương khủng long ba sừng cho hình này: tư thế chân trước của loài đó còn bàn cãi.
+examples.1.en: scales, like a lizard: that is a reptile
+examples.1.vi: có vảy như thằn lằn: đó là bò sát
+examples.2.en: some small ones had feathers, too
+examples.2.vi: có loài nhỏ còn có lông vũ
+examples.3.en: a lizard's legs stick out sideways
+examples.3.vi: chân thằn lằn choãi sang hai bên
+> SK-134 (08/12): ba ví dụ (trước bốn, K15); bỏ "laid eggs" (bài bốn dạy trứng và tổ) và "lived on land" (đã có ở câu chính). Ví dụ một tả trước (vảy, như thằn lằn), tên "bò sát" sau (K3, K4). Ví dụ ba là so sánh chân thằn lằn với chân khủng long (hình có đúng hai thứ này); câu q4 hỏi lại.
+> [CẦN KIỂM] Hai điều, biên tập nhớ, chưa tra nguồn: nhiều loài khủng long có da vảy (dấu da hoá thạch), một số loài nhỏ có lông vũ; chân dựng thẳng dưới thân là cách giản lược (xem ghi chú ở Ý chính). Nói "có vảy như thằn lằn" cho cả nhóm là giản lược: bé chỉ cần biết da khủng long có vảy chứ không trơn như da ếch. Không dùng bộ xương khủng long ba sừng cho hình này: tư thế chân trước của loài đó còn bàn cãi.
 > Món một có "lông vũ" để khớp món "Khủng long nhỏ có lông vũ" ở phần Chơi và lựa chọn q3_feathered: bé không nghĩ "có lông vũ thì không phải khủng long".
 > Ảnh kỳ đà gọi là "thằn lằn" (kỳ đà là một loài thằn lằn lớn). Tên "thằn lằn bay" ở ô sau có chữ "thằn lằn" nhưng thằn lằn bay không phải thằn lằn; bài không nói ý này với trẻ.
 
@@ -237,15 +241,13 @@ sentence.vi: Thằn lằn bay và bò sát biển không phải là khủng long
 image.brief: [sơ đồ ghép ảnh] Cảnh biển thời khủng long ghép từ hai tranh của kệ Chơi (`khung-long-la-gi/tray_pterosaur`, `khung-long-la-gi/tray_sea_reptile`), tách khỏi nền trắng, đặt lên cảnh biển nền trơn, nhìn ngang mặt nước, nửa trên là trời, nửa dưới là nước: thằn lằn bay (Pteranodon) sải cánh lượn trên mặt biển; dưới mặt nước, bò sát biển cổ dài có bốn chân chèo (Elasmosaurus) đang bơi, cổ duỗi về phía trước dưới nước, không ngóc cao khỏi mặt nước kiểu thiên nga; hai loài sống cùng thời, cùng vùng biển; không có khủng long, không có người, không thấy đất liền; không có chữ, không ghi nhãn (Duy 10/11). Hai phần đều là hình dùng lại, nền biển designer tự làm, không cần tìm ảnh mới.
 image.alt.en: A painting of a flying reptile and a sea reptile
 image.alt.vi: Tranh vẽ thằn lằn bay và bò sát biển
-examples.1.en: flying reptiles
-examples.1.vi: thằn lằn bay
-examples.2.en: sea reptiles
-examples.2.vi: bò sát biển
-examples.3.en: both lived in dinosaur times
-examples.3.vi: cả hai sống cùng thời khủng long
-examples.4.en: mammoths, which came much later
-examples.4.vi: voi ma mút, có muộn hơn rất nhiều
-> Rà chữ tester 9/11 (n12): thêm ví dụ ba "cả hai sống cùng thời khủng long", để câu w3 bài bốn ("Flying reptiles lived at the same time as dinosaurs.") ôn đúng một ý đã có ở phần Học, không chỉ ở câu q6 và thẻ thưởng. Ví dụ ba và ví dụ bốn đặt cạnh nhau cho bé thấy hai kiểu "không phải khủng long": sống cùng thời mà khác nhóm, và có muộn hơn nhiều.
+examples.1.en: both lived in dinosaur times
+examples.1.vi: cả hai sống cùng thời khủng long
+examples.2.en: mammoths had fur, not scales
+examples.2.vi: voi ma mút có lông, không có vảy
+examples.3.en: so look at legs and where it lived
+examples.3.vi: vậy hãy nhìn chân và nơi nó sống
+> SK-134 (08/12): ba ví dụ (trước bốn, K15); bỏ hai ví dụ chỉ nhắc lại tên ("flying reptiles", "sea reptiles", đã nằm ở câu chính). Giữ ví dụ "cả hai sống cùng thời khủng long" (rà chữ tester 9/11 n12: câu w3 bài bốn ôn đúng ý này). Ví dụ hai thay "mammoths came much later" (đã ở bài một): voi ma mút có lông, không có vảy, nên không phải bò sát, là điều cần cho q3 và q5 (K10); [CẦN KIỂM] voi ma mút là thú có lông dày (đúng), bé chỉ cần nhớ "có lông, không phải vảy". Ví dụ ba chốt câu hỏi trục: dựa vào chân và nơi sống (q2, q4, q5).
 > [CẦN KIỂM] Thằn lằn bay và bò sát biển sống cùng thời khủng long nhưng không thuộc nhóm khủng long. Biên tập nhớ Pteranodon và Styxosaurus cùng sống ở vùng biển nội địa Bắc Mỹ, khoảng tám mươi lăm triệu năm trước; chuyên môn chọn hai loài đúng cùng thời, cùng nơi. Cổ dài của bò sát biển kiểu này không ngóc cao được như cổ thiên nga (cách vẽ cũ).
 > Voi ma mút chỉ là món ví dụ, không có trong hình: đặt voi ma mút vào cảnh biển thời khủng long là sai thời. Phần Chơi có hình voi ma mút riêng.
 > [CẦN KIỂM] Hình ghép 10/11 dùng tranh Elasmosaurus của món `tray_sea_reptile`, không phải Styxosaurus như brief cũ. Chuyên môn xác nhận Elasmosaurus và Pteranodon sống cùng thời, cùng vùng biển (designer ghi: biển nội địa Bắc Mỹ, cuối kỷ Phấn Trắng).
@@ -419,10 +421,10 @@ image.alt.en: A T. rex skeleton in a museum
 image.alt.vi: Bộ xương khủng long bạo chúa trong bảo tàng
 hint.en: Remember the lizard picture in the lesson.
 hint.vi: Em nhớ lại hình con thằn lằn ở phần Học nhé.
-explanation_correct.en: Dinosaurs were reptiles that walked on land.
-explanation_correct.vi: Khủng long là bò sát đi lại trên cạn.
-explanation_wrong.en: Dinosaurs belong with lizards and crocodiles.
-explanation_wrong.vi: Khủng long cùng nhóm với thằn lằn và cá sấu.
+explanation_correct.en: Dinosaurs had scales like lizards, so they were reptiles.
+explanation_correct.vi: Khủng long có vảy như thằn lằn, nên là bò sát.
+explanation_wrong.en: Lizards and crocodiles are reptiles, and dinosaurs were, too.
+explanation_wrong.vi: Thằn lằn và cá sấu là bò sát, khủng long cũng vậy.
 > DOK 1: nhớ lại ý chính hai. Bộ xương không cho thấy da, nên hình câu hỏi không lộ đáp án.
 
 #### option q1_fish
@@ -466,10 +468,10 @@ image.alt.en: A painting of a Triceratops
 image.alt.vi: Tranh vẽ khủng long ba sừng
 hint.en: Think of the animals that were not dinosaurs.
 hint.vi: Em nhớ lại những con vật không phải khủng long nhé.
-explanation_correct.en: Dinosaurs walked on land with strong legs.
-explanation_correct.vi: Khủng long đi trên cạn bằng đôi chân khoẻ.
-explanation_wrong.en: Dinosaurs were land reptiles, not sea or sky ones.
-explanation_wrong.vi: Khủng long là bò sát trên cạn, không ở biển hay trời.
+explanation_correct.en: Their legs stood under them, so they walked on land.
+explanation_correct.vi: Chân chúng thẳng dưới thân, nên chúng đi trên cạn.
+explanation_wrong.en: Sea reptiles swam. Flying reptiles flew. Dinosaurs walked.
+explanation_wrong.vi: Bò sát biển thì bơi. Thằn lằn bay thì bay. Khủng long đi trên cạn.
 > DOK 1: nhớ lại ý chính hai. Hai lựa chọn sai ứng với hai nhóm không phải khủng long ở ý ba (bò sát biển, thằn lằn bay), chuẩn bị cho q6.
 > Rà chéo 9/11: hình câu hỏi đổi từ ảnh mô hình trên tường trơn sang tranh tray_triceratops của kệ Chơi (nền kem, thấy rõ bốn chân). Hai hình cùng ý "không có cảnh nền cây cỏ hay nước", đỡ tìm một ảnh.
 > [CẦN KIỂM] "Trên trời" là sai khi không tính chim (Duy 9/11). Biên tập nhớ có loài khủng long nhỏ lượn được giữa các cây (ví dụ Microraptor), nhưng không sống trên trời; bài không nhắc loài này.
@@ -498,7 +500,7 @@ feedback.en: Flying reptiles were up there, not dinosaurs.
 feedback.vi: Trên trời là thằn lằn bay, không phải khủng long.
 label.en: in the sky
 label.vi: trên trời
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (đám mây trắng lớn trên trời xanh, chụp ngửa lên; không có chim, không có máy bay, không có chữ)
+image.brief: [ảnh] Đám mây trắng lớn trên trời xanh, chụp ngửa lên; không có chim, không có máy bay, không có chữ. Từ khoá tìm ảnh (EN): cumulus clouds blue sky. (Vòng 2, 08/12: bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` đã thôi dùng hình `q2_cloud` nên brief không còn "dùng lại" được; → designer: mục `q2.q2_sky` của bài này giữ ảnh đám mây cũ như một mục riêng, ghi nguồn Commons "Cumulus congestus clouds (27075262952)" đã có ở file chọn ảnh của bài kia, thay vì `same_as` sang bài đó. Hình và chữ không đổi.)
 image.alt.en: A blue sky with clouds
 image.alt.vi: Bầu trời xanh có mây
 
@@ -516,10 +518,10 @@ image.alt.en: A museum hall with animals from long ago
 image.alt.vi: Sảnh bảo tàng trưng bày con vật thời xa xưa
 hint.en: Which ones were reptiles that lived on land?
 hint.vi: Con nào là bò sát sống trên cạn?
-explanation_correct.en: Some dinosaurs had feathers, and some had plates.
-explanation_correct.vi: Có khủng long có lông vũ, có con có phiến trên lưng.
-explanation_wrong.en: The feathered one and the plated one were land reptiles.
-explanation_wrong.vi: Con có lông vũ và con có phiến là bò sát trên cạn.
+explanation_correct.en: Both walked on land, with legs under their body.
+explanation_correct.vi: Cả hai đi trên cạn, chân thẳng dưới thân.
+explanation_wrong.en: One swam in the sea. One had fur, not scales.
+explanation_wrong.vi: Một con bơi dưới biển. Một con có lông, không có vảy.
 > DOK 2: phân loại bốn con vật bé đã gặp ở phần Chơi (áp dụng vào tình huống quen). Hai chỗ khó có chủ ý: con khủng long nhỏ có lông vũ (bé nghĩ khủng long phải to, hoặc có lông vũ thì không phải khủng long; nối `dinosaurs_all_alike`) và voi ma mút (to, cổ xưa; nối `big_old_animal_is_dinosaur`).
 > Gợi ý không nói "chân thẳng dưới thân", vì voi ma mút cũng có chân thẳng dưới thân; gợi ý dùng hai điều tách được cả hai món bẫy: bò sát, và sống trên cạn.
 
@@ -552,8 +554,8 @@ image.alt.vi: Tranh vẽ một con vật có phiến trên lưng
 
 #### option q3_mammoth
 correct: false
-feedback.en: Long hair means a mammal, not a reptile.
-feedback.vi: Con có lông dài là động vật có vú.
+feedback.en: Hair is not scales, so it is not a reptile.
+feedback.vi: Lông không phải vảy, nên con này không phải bò sát.
 label.en: long hair and tusks
 label.vi: lông dài, có ngà
 image.brief: Dùng lại hình `khung-long-la-gi/tray_mammoth`
@@ -572,10 +574,10 @@ image.alt.en: A dinosaur skeleton seen from the front
 image.alt.vi: Bộ xương khủng long nhìn từ phía trước
 hint.en: Look at the skeleton. Where are its legs?
 hint.vi: Em nhìn bộ xương. Chân nằm ở đâu so với thân?
-explanation_correct.en: Legs straight underneath hold up a heavy body.
-explanation_correct.vi: Chân thẳng dưới thân đỡ được thân nặng.
-explanation_wrong.en: A buffalo's legs stand straight under its body.
-explanation_wrong.vi: Chân trâu thẳng ngay dưới thân, giống khủng long.
+explanation_correct.en: Straight legs hold up a heavy body, like pillars.
+explanation_correct.vi: Chân thẳng đỡ được thân nặng, như những cái cột.
+explanation_wrong.en: A buffalo has straight legs, like a dinosaur's.
+explanation_wrong.vi: Chân trâu thẳng ngay dưới thân, giống chân khủng long.
 > DOK 2: so sánh dáng chân của bộ xương trong hình với ba con vật quen. Bẫy có chủ ý: khủng long là bò sát nên bé dễ chọn thằn lằn; ý chính hai và ô "Bò sát trên cạn" đã chỉ ra chân khủng long khác chân thằn lằn. Đây cũng là một chỗ của câu hỏi lớn "How do we know?": nhìn xương là biết con vật đứng ra sao.
 > Hình câu hỏi là vật được hỏi (bộ xương), không phải hình đáp án (con trâu). Ba lựa chọn là ảnh thật, cùng chụp thẳng từ phía trước, máy ảnh đặt thấp.
 > [CẦN KIỂM] Khủng long và thú lớn như con trâu đều có chân dựng thẳng dưới thân: giống nhau về dáng đứng, không phải họ hàng. Câu không nói hai loài là họ hàng.
@@ -611,20 +613,21 @@ image.alt.vi: Con ếch nhìn từ phía trước
 ### q5
 id: 6366d896-a10e-41f1-845c-569a3c97c00c
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which one was a dinosaur?
 prompt.vi: Con nào là khủng long?
 image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/w1`
 image.alt.en: A scientist digging for fossils
 image.alt.vi: Nhà khoa học đang đào tìm hoá thạch
-hint.en: Was it a reptile? Did it live on land?
-hint.vi: Con đó có phải bò sát không? Có sống trên cạn không?
-explanation_correct.en: The crested one was a reptile that lived on land.
-explanation_correct.vi: Con có mào là bò sát sống trên cạn.
-explanation_wrong.en: One swam in the sea, and one had thick fur.
-explanation_wrong.vi: Một con bơi dưới biển, một con có lông dày.
-> DOK 2: áp dụng ý hai và ý ba vào ba con vật bé chưa gặp trong bài, nên khó hơn q3. Bé không cần biết tên con nào; chỉ cần xét hai điều: có phải bò sát không, có sống trên cạn không.
+hint.en: Think of the sea reptile and the mammoth.
+hint.vi: Em nghĩ tới bò sát biển và voi ma mút ở phần Học nhé.
+explanation_correct.en: Its legs stood under its body, like a dinosaur's.
+explanation_correct.vi: Chân nó thẳng dưới thân, giống chân khủng long.
+explanation_wrong.en: One swam in the sea. One had fur, no scales.
+explanation_wrong.vi: Một con bơi dưới biển. Một con có lông, không có vảy.
+> SK-134 (08/12, K10, K12, K13, version 2): lựa chọn đúng cũ "a long crest on its head" · "có mào dài trên đầu" bỏ, vì chữ "mào" chưa ô Học nào dạy (đáp án đúng phải dựa vào điều đã học, K10). Nhãn mới "walked on land, legs under its body" lấy đúng ô Trên cạn. Hai lựa chọn sai giữ: bò sát biển (ô Không phải khủng long, ví dụ một) và con có lông dày (ví dụ hai, voi ma mút có lông, không có vảy). Gợi ý trỏ hai ví dụ của bài, không gọi tên đáp án; giải thích nói vì sao (chân dưới thân, so với chân khủng long).
+> DOK 2: áp dụng ý hai và ý ba vào ba con vật bé chưa gặp trong bài, nên khó hơn q3. Bé xét: sống ở đâu (trên cạn hay biển) và da (vảy hay lông). Điều kiện cần, không phải đủ: bài không nói mọi bò sát trên cạn đều là khủng long.
 > Bẫy có chủ ý: con tê giác lông dày có sừng như khủng long ba sừng, to và cổ xưa (nối `big_old_animal_is_dinosaur`, không gắn key). Con bò sát biển dáng như cá heo là bò sát, sống cùng thời khủng long, nhưng ở dưới biển.
 > [CẦN KIỂM] Biên tập nhớ, chưa tra nguồn: Parasaurolophus là khủng long sống trên cạn, da có vảy (dấu da hoá thạch của nhóm khủng long mỏ vịt); thằn lằn cá (Ichthyosaurus) là bò sát biển, sống cùng thời khủng long, không phải khủng long; tê giác lông dày sống từ vài trăm nghìn năm trước tới khoảng mười bốn nghìn năm trước, cùng thời con người. Tên loài chỉ ở gợi ý hình.
 > Rà chữ tester 9/11 (n5): đặc điểm "mào dài trên đầu" chưa có ở phần Học là có chủ ý. Câu hỏi ba con vật bé chưa gặp; nếu phần Học đã kể "mào", bé chọn theo trí nhớ mà không cần xét "bò sát, sống trên cạn". Không thêm vào ví dụ ô "Nhiều loài". [CẦN KIỂM] cách gọi "mào" cho phần xương dài cong ra sau đầu của Parasaurolophus.
@@ -641,16 +644,16 @@ image.alt.vi: Tranh vẽ một con vật giống cá heo
 
 #### option q5_crested
 correct: true
-label.en: a long crest on its head
-label.vi: có mào dài trên đầu
+label.en: walked on land, legs under its body
+label.vi: đi trên cạn, chân thẳng dưới thân
 image.brief: [tranh phục dựng] Một con khủng long có mào dài cong ra sau đầu (Parasaurolophus), đứng toàn thân trên hai chân, nhìn ngang; nền trắng trơn như các hình ở kệ Chơi; chỉ một con vật, không có chữ. Từ khoá tìm ảnh (EN): Parasaurolophus life restoration painting side view
-image.alt.en: A painting of an animal with a long crest
-image.alt.vi: Tranh vẽ một con vật có mào dài
+image.alt.en: A painting of an animal walking on land
+image.alt.vi: Tranh vẽ một con vật đi trên cạn
 
 #### option q5_rhino
 correct: false
-feedback.en: Thick fur means a mammal, not a reptile.
-feedback.vi: Con có lông dày là động vật có vú.
+feedback.en: Fur is not scales, so it is not a reptile.
+feedback.vi: Lông không phải vảy, nên con này không phải bò sát.
 label.en: thick fur and a big horn
 label.vi: lông dày và sừng to
 image.brief: [tranh phục dựng] Một con tê giác lông dày thời xa xưa (Coelodonta, tranh của hoạ sĩ Mauricio Antón), lông nâu dày, sừng to và dài trên mũi, đi bốn chân, toàn thân nhìn ngang; nền đồng tuyết, không phải nền trơn như hai lựa chọn kia; đã cắt bỏ chân voi ma mút ở mép trái; không có người, không có chữ. Từ khoá tìm ảnh (EN): woolly rhinoceros life restoration painting
@@ -681,11 +684,11 @@ image.alt.vi: Tranh vẽ thằn lằn bay
 answer: true
 hint.en: Where did dinosaurs live? Where is this one?
 hint.vi: Khủng long sống ở đâu? Còn con này đang ở đâu?
-explanation_correct.en: Flying reptiles flew, but dinosaurs lived on land.
-explanation_correct.vi: Thằn lằn bay bay lượn, còn khủng long sống trên cạn.
+explanation_correct.en: Dinosaurs lived on land, so flying reptiles were not dinosaurs.
+explanation_correct.vi: Khủng long sống trên cạn, nên thằn lằn bay không phải khủng long.
 > SK-047 (15/11, nháp AI): câu này đứng riêng trên thẻ "Ý sai → Ý đúng" của màn Tổng kết, không có hình bên cạnh, nên "It" · "Nó" đổi thành tên con vật.
-explanation_wrong.en: Not every animal from long ago was a dinosaur.
-explanation_wrong.vi: Không phải con vật nào thời xa xưa cũng là khủng long.
+explanation_wrong.en: It lived then, but it flew. Dinosaurs walked on land.
+explanation_wrong.vi: Nó sống cùng thời, nhưng nó bay. Khủng long đi trên cạn.
 feedback_false.en: Living with dinosaurs does not make it a dinosaur.
 feedback_false.vi: Sống cùng thời chưa chắc đã là khủng long.
 > Lời Na, hình và đáp án Đúng theo `_topic.md` (mục "Câu sáu, lời Na" và bảng "Đáp án Đúng/Sai dự kiến"). Nhãn câu sáu, nhãn hai nút và `speaker: na` như mọi câu sáu của chủ đề.

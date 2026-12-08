@@ -16,11 +16,11 @@ vi: Vì sao ta phải thở?
 > Giữ đúng tên ở `syllabus-lessons.md` và `content/syllabus.json` (`new-breathing`, bài số một).
 
 ## Mục tiêu
-en: I can say why my body needs air.
-vi: Em nói được vì sao cơ thể em cần không khí.
+en: I can say what each breath does for me.
+vi: Em nói được mỗi hơi thở làm gì cho cơ thể em.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-036, ngày 10/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids`. Bài này chạy `ids` trước ba bài kia, vì bài hai, ba có câu Khởi động trỏ về bài này.
 > Bài mở màn (`opener`). Mục tiêu, ý chính, từ vựng, bốn ô Học và phần Chơi theo hàng bài một trong bảng kế hoạch ở `_topic.md`.
-> Bài sửa `breathe_out_same_air` ở ý chính ba, ô Hơi thở ra, câu q5 và câu q6 (gắn key). `fish_do_not_breathe` sửa ở ý chính hai, ô Con vật, nhóm Sống dưới nước ở phần Chơi và câu q2, không gắn key.
+> Bài sửa `breathe_out_same_air` ở ô Hơi thở ra, câu q5 và câu q6 (gắn key); SK-134: không còn ở ý chính ba. `fish_do_not_breathe` sửa ở ý chính hai, ô Con vật, giỏ Biết thở ở phần Chơi và câu q2, không gắn key.
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, câu ô Học một câu tối đa mười hai chữ. Nháp AI.
 
 ## Ý chính
@@ -29,10 +29,13 @@ vi: Em nói được vì sao cơ thể em cần không khí.
 2.en: People and animals breathe, even fish in water.
 2.vi: Người và con vật đều thở, cả cá sống dưới nước.
 > [CẦN KIỂM] "Cá thở dưới nước": cá lấy ô-xi hoà tan trong nước qua mang (correction của `fish_do_not_breathe`).
-3.en: Our body takes oxygen from the air we breathe.
-3.vi: Cơ thể mình lấy khí ô-xi từ không khí mình hít vào.
+3.en: Air has a part your body needs. We call it oxygen.
+3.vi: Không khí có một phần cơ thể mình cần. Mình gọi phần đó là khí ô-xi.
 > [CẦN KIỂM] Tên "khí ô-xi" theo sách (mục Nguồn của `_topic.md`).
 > Ba ý đi từ cụ thể tới trừu tượng: điều bé tự cảm thấy (ngực phồng xẹp), điều bé thấy ở con vật quanh mình, rồi điều không nhìn thấy (ô-xi).
+> SK-134 (08/12, nháp AI): ý ba đổi theo K8: câu đầu tả ý ("một phần không khí mà cơ thể cần"), tên "oxygen" đứng sau ("We call it oxygen."); trước là "Our body takes oxygen from the air we breathe." (tên đứng giữa câu, không tả trước). Che "oxygen" thì còn "Air has a part your body needs". Ý hai (câu "gills" ở ô Học) không đổi. Ý "hơi thở ra ấm, ẩm, mất bớt ô-xi" (`breathe_out_same_air`) nay nằm ở ô Học cuối, không còn trong ý chính ba; Tổng kết vẫn dùng câu q6 để nhắc.
+> Tự chấm vòng 2 (08/12): K5 sửa bằng trục mới (ô cuối trả lời); K2, K4 ô Breathing out sửa ở ví dụ một; K13 q2 giải thích đúng có "nên", giải thích sai khớp ô "behind their eyes". Vẫn 0/16 theo tay.
+> K1–K16 (SK-134, 08/12): bài 01 tự chấm 0/16 sau sửa (trước: 8/16 trượt, 5 nặng: K1, K3, K4, K5, K10; xếp "dựng lại" theo số nặng, làm ở mức viết lại chữ, giữ thứ tự ô, ảnh, Chơi, đáp án quiz). K14 tay = 3 (breathe, oxygen, gills; chest, mouth, skin là từ thường trong danh sách chung; fins, scales ở lựa chọn sai là tên bộ phận cá quen, không tính, nếu tester đếm thì thay bằng "tail", "eyes"). K4: nến tắt khi không có không khí (ô-xi), không khí hoà trong nước như đường trong trà (cá). K8: ý ba che "oxygen" vẫn còn ý. K10: q4 (thợ lặn mang bình khí để thở: ô Oxygen), q5 (hà hơi vào kính lạnh: ô Breathing out), q6 (ấm, ẩm, ít ô-xi hơn: ô Breathing out). K13: lời giải thích q1, q2, q3, q4, q6 nay có lý do ("vì", "nên") hay dùng lại so sánh của bài. K15: ≤ 3 ví dụ mỗi ô. K16: không số.
 
 ## Khởi động
 
@@ -55,8 +58,8 @@ image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
 hint.en: Think of a birthday party.
 hint.vi: Em nhớ lại một bữa tiệc sinh nhật nhé.
-explanation_correct.en: You blow your breath into a balloon to fill it.
-explanation_correct.vi: Em thổi hơi thở vào để bóng căng lên.
+explanation_correct.en: A balloon is full because you blow air into it.
+explanation_correct.vi: Bóng bay căng vì em thổi không khí vào.
 explanation_wrong.en: Balloons hold air, even though you cannot see it.
 explanation_wrong.vi: Bóng bay chứa không khí, dù mắt em không thấy.
 > Gợi ý chỉ tới một bối cảnh quen (tiệc sinh nhật), không nói tên vật. Vị trí đáp án đúng: hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
@@ -109,8 +112,8 @@ hint.vi: Em nghĩ tới những loài bò sát ngày nay vẫn còn nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ trỏ ô "Lived on" · "Sống sót", tên ô gần như là câu khẳng định; nay bé mở được gợi ý trước khi trả lời, nên gợi ý chỉ tới bằng chứng (cá sấu, rùa), bé tự nối với thời khủng long.
 explanation_correct.en: Crocodiles still live today, and they breathe air like you.
 explanation_correct.vi: Cá sấu vẫn sống tới nay, và thở không khí như em.
-explanation_wrong.en: Some animals lived on, like crocodiles and turtles.
-explanation_wrong.vi: Có loài đã sống sót, như cá sấu và rùa.
+explanation_wrong.en: Crocodiles and turtles lived then, so some animals lived on.
+explanation_wrong.vi: Cá sấu và rùa sống từ hồi đó, nên có loài đã sống sót.
 feedback_false.en: Turtles lived with dinosaurs, and turtles still swim today.
 feedback_false.vi: Rùa sống từ thời khủng long, nay vẫn còn.
 > Câu EN giữ đúng chữ câu của ô `explore_survivors` bài năm *Khủng long* ("Some kinds of animals lived on and still live today."). Câu VI rút từ mười hai còn chín chữ cho ngân sách A2 (14/11), cùng ý với câu của ô đó ("Một số loài vật đã sống sót, và ngày nay vẫn còn."). [CẦN KIỂM] của ô đó áp luôn ở đây.
@@ -119,11 +122,16 @@ feedback_false.vi: Rùa sống từ thời khủng long, nay vẫn còn.
 
 ## Học
 
+> Câu hỏi trục: What does each breath do for your body? · Mỗi hơi thở làm gì cho cơ thể em?
+> SK-134 (08/12, nháp AI): câu chính bốn ô viết lại theo K1, K3 (câu chính không có thuật ngữ mới, tên "gills", "oxygen" đứng ở ví dụ sau lời tả; nhãn ô được là thuật ngữ), ≤ 3 ví dụ mỗi ô (K15), thứ tự ô giữ. Ô 1 đặt câu hỏi ("what does each breath do?"), ô 4 trả lời ("cơ thể giữ lại một ít ô-xi từ mỗi hơi thở").
+> Vòng 2 (08/12): K5 chọn cách (a). Trục cũ "Why do we need to breathe?" được trả lời ở ô Oxygen (ô 3), ô cuối Breathing out không trả lời; trục mới "What does each breath do for your body?" thì ô cuối trả lời đúng ("giữ lại một ít ô-xi"). Thứ tự ô không đổi, Chơi không đổi. Ví dụ ba ô 1 đổi theo trục.
+> Ghép ý chính (đếm tay, `validate --key-points` xác nhận): ý 1 ↔ ô 1 (3 từ: breath, even, sleep), ý 2 ↔ ô 2 (5: animal, breath, even, fish, water), ý 3 ↔ ô 3 (5: oxygen, body, need, part, air). Ô 4 không ghép ý nào; ý 3 với ô 4 chung 2 (body, oxygen).
+>
 > Bốn ô, từ cụ thể tới trừu tượng:
-> - Hít vào và thở ra (ý chính một): ngực phồng xẹp, thở cả lúc ngủ;
-> - Con vật (ý chính hai): con vật nào cũng thở, cá thở bằng mang (`fish_do_not_breathe`, không gắn key);
-> - Khí ô-xi (ý chính ba): không khí có ô-xi, cả cơ thể cần ô-xi;
-> - Hơi thở ra: ấm, ẩm, cơ thể đã giữ lại một ít ô-xi (`breathe_out_same_air`, chuẩn bị câu q5 và q6).
+> - Hít vào và thở ra (ý chính một): thở cả lúc ngủ; ví dụ có câu hỏi dẫn;
+> - Con vật (ý chính hai): con vật nào cũng thở; cá thở bằng mang (`fish_do_not_breathe`, không gắn key);
+> - Khí ô-xi (ý chính ba): một phần của không khí mà cơ thể cần; so sánh ngọn nến;
+> - Hơi thở ra: cơ thể giữ lại một ít ô-xi, nên hơi thở ra ấm, ẩm và ít ô-xi hơn (`breathe_out_same_air`, chuẩn bị câu q5 và q6).
 >
 > Không dùng `sentence_card`: app 0.1.0 chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên ở màn Học. Hình ô Học không có chữ, kể cả nhãn chữ song ngữ (Duy chốt 10/11).
 
@@ -139,80 +147,77 @@ complete_when: all_seen
 label.en: In and out
 label.vi: Hít vào và thở ra
 color: cham
-sentence.en: Your chest goes up and down when you breathe.
-sentence.vi: Ngực em phồng lên, xẹp xuống khi em thở.
+sentence.en: You breathe in and out, even when you sleep.
+sentence.vi: Em hít vào, thở ra, cả khi đang ngủ.
 image.brief: [hình vẽ] Bàn tay một người đặt nhẹ lên ngực áo phông trơn, vẽ cận từ cằm xuống tới bụng, không thấy mặt; áo không có chữ, không có hình in, không có nhãn hiệu; nền trơn. Từ khoá tìm ảnh (EN): hand on chest t-shirt close up
 image.alt.en: A hand resting on a chest
 image.alt.vi: Bàn tay đặt lên ngực
-examples.1.en: air goes in when you breathe in
-examples.1.vi: hít vào thì không khí đi vào
-examples.2.en: air comes out when you breathe out
-examples.2.vi: thở ra thì không khí đi ra
-examples.3.en: through your nose or mouth
-examples.3.vi: qua mũi hoặc miệng
-examples.4.en: awake or asleep
-examples.4.vi: lúc thức và cả lúc ngủ
-> Bé làm theo được ngay: đặt tay lên ngực và thở. Ví dụ ba chuẩn bị bài hai (mũi hoặc miệng).
-> Hình gốc, dùng lại ở từ `chest`, câu w2 bài hai, thẻ q2_breaths bài ba.
+examples.1.en: put a hand on your chest
+examples.1.vi: em đặt tay lên ngực
+examples.2.en: it goes up, then down
+examples.2.vi: ngực phồng lên, rồi xẹp xuống
+examples.3.en: so, what does each breath do?
+examples.3.vi: vậy mỗi hơi thở làm gì cho cơ thể?
+> Bé làm theo được ngay: đặt tay lên ngực và thở (K1: mở bằng việc bé tự làm). Ví dụ ba là câu hỏi dẫn (K5), cũng là câu hỏi trục. SK-134: bỏ ví dụ "air goes in/out" và "through your nose or mouth" (ý của bài hai) để còn 3 ví dụ (K15); ví dụ "awake or asleep" đã nằm trong câu chính.
+> Hình gốc, dùng lại ở từ `chest`, câu w2 bài hai, thẻ q2_breaths bài ba. Hình bàn tay trên ngực khớp ví dụ một, hai.
 
 #### group explore_animals
 label.en: Animals
 label.vi: Con vật
 color: gi_dong
-sentence.en: Animals breathe too, and fish breathe in water with gills.
-sentence.vi: Con vật cũng thở, cá thở dưới nước bằng mang.
+sentence.en: Animals breathe, too, even fish in water.
+sentence.vi: Con vật cũng thở, cả cá sống dưới nước.
 image.brief: Dùng lại hình `q1_fish` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common carp side view
 image.alt.en: A carp
 image.alt.vi: Con cá chép
-examples.1.en: cats and dogs
-examples.1.vi: chó và mèo
-examples.2.en: birds in the sky
-examples.2.vi: chim trên trời
-examples.3.en: frogs by the pond
-examples.3.vi: ếch bên bờ ao
-examples.4.en: fish use gills
-examples.4.vi: cá thở bằng mang
+examples.1.en: cats, birds and frogs, too
+examples.1.vi: chó mèo, chim và ếch cũng thở
+examples.2.en: fish use gills, behind their eyes
+examples.2.vi: cá thở bằng mang, ở sau mắt
+examples.3.en: air mixes in water, like sugar in tea
+examples.3.vi: không khí hoà trong nước, như đường trong cốc trà
 > Ảnh cá chép nhìn ngang thấy rõ nắp mang sau đầu. [CẦN KIỂM] như ý chính hai. Ếch thở bằng phổi và qua da (biên tập nhớ); bài không nói cách ếch thở.
+> [CẦN KIỂM] So sánh mới (K4, ý "cá thở dưới nước"): một ít không khí hoà trong nước, như đường tan trong trà; cá lấy ô-xi hoà trong nước qua mang. Chỗ khác thật: đường tan hẳn thành vị ngọt, còn ô-xi chỉ hoà một lượng nhỏ và cá phải lọc ra bằng mang; chữ cho trẻ nói "không khí hoà trong nước", không nói ô-xi hoà tan, và không nói nước có nhiều khí như không khí. "Mang ở sau mắt": nắp mang nằm sau mắt cá (biên tập nhớ).
+> SK-134: câu chính không còn "gills" (K1, K3), tên "gills" đứng ở ví dụ hai sau lời tả; bỏ ví dụ thứ tư (cá thở bằng mang, trùng ví dụ hai); 3 ví dụ.
 
 #### group explore_oxygen
 label.en: Oxygen
 label.vi: Khí ô-xi
 color: vang_hoe
-sentence.en: Your whole body needs the oxygen in the air.
-sentence.vi: Cả cơ thể em cần khí ô-xi trong không khí.
+sentence.en: Your whole body needs a part of the air.
+sentence.vi: Cả cơ thể em cần một phần của không khí.
 image.brief: [ảnh] Một thợ lặn bơi dưới biển xanh, chụp từ phía sau hơi chếch, thấy rõ bình khí trên lưng và bọt khí nổi lên; mặt nạ lặn che mặt, không nhận ra mặt; không có chữ, không có logo trên bình (cắt hoặc chọn ảnh khác). Ưu tiên ảnh NOAA trên Commons (public domain), không kèm logo cơ quan. Từ khoá tìm ảnh (EN): scuba diver from behind air tank bubbles NOAA
 image.alt.en: A diver under the sea with an air tank
 image.alt.vi: Thợ lặn dưới biển mang bình khí
-examples.1.en: you cannot see it
-examples.1.vi: mắt em không nhìn thấy ô-xi
-examples.2.en: it is in the air all around you
-examples.2.vi: ô-xi có trong không khí quanh em
-examples.3.en: with food, it gives you energy
-examples.3.vi: cùng với thức ăn, ô-xi giúp em có năng lượng
-examples.4.en: divers take air under the sea
-examples.4.vi: thợ lặn mang bình khí xuống biển
-> [CẦN KIỂM] Ví dụ ba là cách giản lược: tế bào dùng ô-xi và chất lấy từ thức ăn để tạo năng lượng. Nối với ý "năng lượng" của *Ăn uống lành mạnh* bài một (nếu bé đã học). Ví dụ bốn nói "air", không nói "oxygen": bình của thợ lặn chứa không khí nén (bảng Tên gọi).
-> Câu "Your whole body needs it" đặt nền cho bài ba (`only_lungs_need_oxygen`): ô-xi không dừng ở phổi.
+examples.1.en: we call that part oxygen
+examples.1.vi: ta gọi phần đó là khí ô-xi
+examples.2.en: a candle goes out without air
+examples.2.vi: ngọn nến tắt khi không có không khí
+examples.3.en: a diver carries air to breathe
+examples.3.vi: thợ lặn mang bình khí để thở
+> [CẦN KIỂM] So sánh mới (K4, ý "ô-xi không nhìn thấy mà cơ thể cần"): ngọn nến cần không khí (ô-xi) để cháy, úp cốc kín thì nến tắt; cơ thể em cũng cần ô-xi. Chỗ khác thật: nến cháy thành lửa, cơ thể không cháy mà dùng ô-xi cùng thức ăn để có năng lượng. Chữ cho trẻ chỉ nói "nến tắt khi không có không khí", không nói cơ thể "cháy", không rủ bé thử đốt nến. Bình của thợ lặn chứa không khí nén: ví dụ ba nói "air", không nói "oxygen" (bảng Tên gọi).
+> SK-134: câu chính không còn "oxygen" (K1); ví dụ một đặt tên sau lời tả (K3); bỏ "you cannot see it", "it is in the air all around you" (trùng ý, K15) và "with food, it gives you energy" (ý của *Ăn uống lành mạnh*, mở ý mới); còn 3 ví dụ. Ví dụ ba đứng với hình thợ lặn của ô và đủ cho câu q4 (thợ lặn mang bình khí để thở).
+> Câu chính "Your whole body needs a part of the air" đặt nền cho bài ba (`only_lungs_need_oxygen`): ô-xi không dừng ở phổi.
 
 #### group explore_breath_out
 label.en: Breathing out
 label.vi: Hơi thở ra
 color: do_son
-sentence.en: The air you breathe out is warm and wet.
-sentence.vi: Không khí em thở ra thì ấm và ẩm.
+sentence.en: Your body keeps some oxygen from each breath.
+sentence.vi: Cơ thể em giữ lại một ít khí ô-xi từ mỗi hơi thở.
 image.brief: [hình vẽ] Một con trâu đứng ngoài đồng vào buổi sáng mùa đông, thở ra làn hơi trắng từ mũi, vẽ nghiêng, nền sương sớm; không có người, không có chữ. Từ khoá tìm ảnh (EN): cow breath steam cold morning
 image.alt.en: An animal breathing out white mist on a cold morning
 image.alt.vi: Con vật thở ra làn hơi trắng vào buổi sáng lạnh
-examples.1.en: breathe on your hand, it feels warm
-examples.1.vi: hà hơi vào tay, em thấy ấm
-examples.2.en: on cold mornings, you can see it
-examples.2.vi: sáng trời lạnh, em thấy hơi thở như làn sương trắng
-examples.3.en: it carries water from your body
-examples.3.vi: hơi thở mang theo hơi nước từ cơ thể
-examples.4.en: your body kept some oxygen
-examples.4.vi: cơ thể đã giữ lại một ít ô-xi
-> [CẦN KIỂM] như `breathe_out_same_air` ở `_topic.md` (thở ra ấm hơn, ẩm hơn, ít ô-xi hơn). Làn hơi trắng là hơi nước trong hơi thở gặp lạnh. Chữ VI dùng "làn sương trắng", không dùng "làn khói", vì bài bốn dạy khói có hại.
-> Ô này không dùng ảnh cửa kính mờ: câu q5 hỏi bé dự đoán kính lạnh sẽ ra sao, nên ảnh kính mờ ở đây sẽ biến câu q5 thành câu ghép hình.
+examples.1.en: your breath out is warm, wet and has less oxygen
+examples.1.vi: hơi thở ra ấm, ẩm và có ít ô-xi hơn
+examples.2.en: wet breath makes drops on cold things
+examples.2.vi: hơi thở ẩm đọng thành giọt trên vật lạnh
+examples.3.en: on cold mornings, you see white mist
+examples.3.vi: sáng trời lạnh, em thấy làn sương trắng
+> [CẦN KIỂM] như `breathe_out_same_air` ở `_topic.md` (thở ra ấm hơn, ẩm hơn, ít ô-xi hơn). Làn hơi trắng là hơi nước trong hơi thở gặp lạnh. Chữ VI dùng "làn sương trắng", không dùng "làn khói", vì chủ đề không nói khói.
+> SK-134: ô này là ô cuối, trả lời câu hỏi trục (mỗi hơi thở đưa cho cơ thể một ít ô-xi). Câu chính nói ô-xi (đã đặt tên ở ô ba, nên K1 đạt); ba ví dụ là bằng chứng bé tự thấy: hơi thở ấm, ẩm (câu q6); hơi thở ẩm đọng thành giọt trên vật lạnh (câu q5, K10: bé tự áp vào cửa kính lạnh, nên q5 vẫn là DOK 2); sương sớm (hình trâu thở ra hơi trắng). Bỏ "it carries water from your body" (trùng ví dụ hai) và "your body kept some oxygen" (nay là câu chính).
+> Vòng 2 (08/12): ví dụ một nay gộp "ấm, ẩm và có ít ô-xi hơn" (K2: ví dụ nâng đỡ câu chính "giữ lại một ít ô-xi"; K4: so sánh hơi thở vào với hơi thở ra, không khí ra có ít ô-xi hơn không khí vào). Ví dụ hai, ba giữ (q5, hình trâu).
+> Ô này không dùng ảnh cửa kính mờ: câu q5 hỏi bé dự đoán kính lạnh sẽ ra sao, nên ảnh kính mờ ở đây sẽ biến câu q5 thành câu ghép hình. Ví dụ hai chỉ nói "vật lạnh", không nói "kính".
 
 ### new_words
 id: 2e06fee0-732e-427f-8a20-0d14ec0f7ee0
@@ -365,12 +370,12 @@ image.alt.vi: Bạn nhỏ ngủ trong màn
 answer: true
 hint.en: Remember the In and out card.
 hint.vi: Em nhớ lại ô Hít vào và thở ra nhé.
-explanation_correct.en: Your body breathes by itself, even while you dream.
-explanation_correct.vi: Cơ thể em tự thở, cả khi em đang mơ.
+explanation_correct.en: Your body needs air all night, so it keeps breathing.
+explanation_correct.vi: Cả đêm cơ thể em cần không khí, nên vẫn thở.
 explanation_wrong.en: A sleeping person's chest still goes up and down.
 explanation_wrong.vi: Người đang ngủ, ngực vẫn phồng lên xẹp xuống.
-feedback_false.en: Your body needs air all night, too.
-feedback_false.vi: Cả đêm cơ thể em vẫn cần không khí.
+feedback_false.en: Look at a sleeping cat. Its tummy goes up and down.
+feedback_false.vi: Em nhìn con mèo đang ngủ. Bụng mèo phồng lên, xẹp xuống.
 > Câu nhớ lại ý chính một. Câu khẳng định, không phủ định. Hình câu hỏi là hình vẽ; câu `true_false` không có lựa chọn bằng hình nên không vướng luật "cùng kiểu hình".
 
 ### q2
@@ -389,10 +394,10 @@ sentence.vi: Cá thở dưới nước bằng {1}.
 answers: q2_gills
 hint.en: Remember the Animals card in the lesson.
 hint.vi: Em nhớ lại ô Con vật ở phần Học nhé.
-explanation_correct.en: Gills take oxygen from the water for the fish.
-explanation_correct.vi: Mang giúp cá lấy ô-xi từ trong nước.
-explanation_wrong.en: Fish breathe through gills on the sides of their head.
-explanation_wrong.vi: Cá thở bằng mang ở hai bên đầu.
+explanation_correct.en: Water holds a little air, so gills can take it.
+explanation_correct.vi: Nước có chút không khí hoà vào, nên mang lấy được.
+explanation_wrong.en: Fish breathe through gills behind their eyes.
+explanation_wrong.vi: Cá thở bằng mang, ở sau mắt.
 > Câu nhớ lại ý chính hai và ô Con vật. Ba thẻ là ba bộ phận của cá, cùng số nhiều (fins, gills, scales), cùng kiểu ảnh cận. Vây hấp dẫn vì cá dùng vây để bơi.
 > Ô trống ở cùng chỗ trong câu EN và câu VI.
 > Rà chữ tester 10/11 (n1): đổi chỗ thẻ đúng để cân vị trí đáp án; hết hiệu lực từ 15/11 (SK-047, app xáo kho thẻ). Chỉ đổi thứ tự khối, không đổi chữ hay hình.
@@ -437,8 +442,8 @@ image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê
 hint.en: Think about which ones are alive.
 hint.vi: Em nghĩ xem thứ nào là vật sống nhé.
-explanation_correct.en: Every living animal breathes, from frogs to hens.
-explanation_correct.vi: Con vật sống nào cũng thở, từ con ếch tới con gà.
+explanation_correct.en: Frogs and hens are animals, and animals need air.
+explanation_correct.vi: Ếch và gà là con vật, mà con vật nào cũng cần không khí.
 explanation_wrong.en: Frogs and hens are alive, so they need to breathe.
 explanation_wrong.vi: Ếch và gà là vật sống, nên chúng cần thở.
 > DOK 2: phân loại vật sống với vật không sống theo ý "con vật nào cũng thở". Khác phần Chơi: con vật mới (ếch, gà), và hai món sai đều "làm việc với không khí" (quạt thổi gió, chong chóng quay trong gió), nên có sức hút.
@@ -492,8 +497,8 @@ image.alt.en: A coral reef under the sea
 image.alt.vi: Rạn san hô dưới biển
 hint.en: Remember the diver on the Oxygen card.
 hint.vi: Em nhớ lại thợ lặn ở ô Khí ô-xi nhé.
-explanation_correct.en: Divers carry air on their backs to breathe underwater.
-explanation_correct.vi: Thợ lặn mang không khí trên lưng để thở dưới nước.
+explanation_correct.en: Divers cannot stop breathing, so they carry air.
+explanation_correct.vi: Thợ lặn không thể ngừng thở, nên mang theo không khí.
 explanation_wrong.en: Divers need air every minute, so they carry tanks.
 explanation_wrong.vi: Thợ lặn lúc nào cũng cần không khí, nên mang bình.
 > DOK 2: áp dụng "người cần không khí mọi lúc" vào tình huống mới. Ba thứ người cần (nước, thức ăn, không khí) đều hấp dẫn; chỉ không khí là cần "trong từng phút", nên chỉ một đáp án.
@@ -602,16 +607,17 @@ image.alt.en: A pinwheel
 image.alt.vi: Chiếc chong chóng
 hint.en: Think of the cold window, and of oxygen.
 hint.vi: Em nhớ lại cửa kính lạnh, và nghĩ về khí ô-xi nhé.
-explanation_correct.en: Your breath out is warmer, wetter and has less oxygen.
-explanation_correct.vi: Hơi thở ra ấm hơn, ẩm hơn và ít ô-xi hơn.
-explanation_wrong.en: Your body keeps some oxygen from each breath.
-explanation_wrong.vi: Cơ thể em giữ lại một ít ô-xi mỗi lần thở.
+explanation_correct.en: You keep some oxygen, so the air out has less.
+explanation_correct.vi: Cơ thể em giữ lại một ít ô-xi, nên không khí thở ra có ít ô-xi hơn.
+explanation_wrong.en: Breath out is warm and wet, so it has changed.
+explanation_wrong.vi: Hơi thở ra ấm và ẩm, nên nó đã khác lúc hít vào.
 feedback_true.en: Breath fogs cold glass because it carries water.
 feedback_true.vi: Hơi thở làm mờ kính lạnh, vì có hơi nước.
 > Lời Na, hình và đáp án Sai đúng như `_topic.md` (mục "Câu sáu, lời Na" và bảng Đáp án Đúng/Sai).
 > DOK 3: bé đánh giá một lời nói bằng hai bằng chứng của bài: hơi thở làm mờ kính lạnh (câu q5, ô Hơi thở ra) và cơ thể giữ lại ô-xi (ô Khí ô-xi, ý chính ba). Gợi ý chỉ hai chỗ cần nhớ, không nói Na đúng hay sai.
 > Giải thích khi đúng không mở đầu bằng "Yes!", vì bé vừa chọn "Na chưa đúng". Câu thứ nhất EN tám từ, câu thứ hai năm từ.
 > Hình chong chóng là một vật bé thổi hơi vào, không cho thấy hơi thở ẩm hay ấm (khác ảnh ô Hơi thở ra), nên không đưa sẵn bằng chứng.
+> SK-134 (08/12, nháp AI): `explanation_correct` và `explanation_wrong` đổi theo K13 (trước: "Your breath out is warmer, wetter and has less oxygen." không có lý do; "Your body keeps some oxygen from each breath." chép câu chính ô cuối). Nay: đúng = "You keep some oxygen, so the air out has less." (lý do nằm ở ô cuối, K10); sai = "Breath out is warm and wet, so it has changed." Lời Na, hình, đáp án (Sai), `hint` giữ. **Test app ghi cứng câu cũ** (`QuizWaveOneTests` dòng ~539, `wrong.truth.en`): → ios-dev sửa thành chữ mới.
 
 ## Từ vựng
 
@@ -718,6 +724,7 @@ image.alt.vi: Cá voi thở ra trên mặt biển
   | `khung-long-la-gi/w3_cat`, `tray_sparrow`, `tray_shrimp`, `tray_egret`, `tray_kite`, `nui-lua/tray_shell` | thẻ | 1 mỗi ảnh |
 - **Màu:** Học: hít vào và thở ra `cham`, con vật `gi_dong`, khí ô-xi `vang_hoe`, hơi thở ra `do_son`. Chơi (giỏ, SK-079): Biết thở `gi_dong`, Không biết thở `do_son`.
 - Ý chính chưa có trường hình. Gợi ý nếu sau này có màn tóm tắt: bàn tay trên ngực; cá chép; thợ lặn.
+- **SK-134 (08/12): chữ đổi, ảnh giữ; không ảnh mới.** Bốn ô Học giữ ảnh và khoá (`explore_in_out`, `explore_animals`, `explore_oxygen`, `explore_breath_out`). Ví dụ đã đổi nhưng vẫn khớp hình: ô Hít vào và thở ra (bàn tay trên ngực), ô Khí ô-xi (thợ lặn mang bình khí), ô Hơi thở ra (trâu thở ra hơi trắng).
 
 ## Ghi chú cho dev
 

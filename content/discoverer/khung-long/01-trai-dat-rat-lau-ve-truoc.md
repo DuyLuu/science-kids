@@ -23,15 +23,18 @@ vi: Em biết khủng long sống từ rất lâu, trước khi có con người
 > Bài sửa misconception chính của chủ đề, `people_with_dinosaurs`, ở bốn chỗ: ý chính ba, ô Con người, món bẫy bạn nhỏ thả diều ở phần Chơi, và câu q6 (gắn key). Câu q1, q4, q5 củng cố thêm, không gắn key.
 
 ## Ý chính
-1.en: Long ago, Earth looked very different.
-1.vi: Rất lâu về trước, Trái Đất trông rất khác bây giờ.
-2.en: Dinosaurs lived on Earth for millions of years.
-2.vi: Khủng long sống trên Trái Đất suốt hàng triệu năm.
-> [CẦN KIỂM] Biên tập nhớ khủng long xuất hiện khoảng hai trăm ba mươi triệu năm trước và tuyệt chủng khoảng sáu mươi sáu triệu năm trước, tức sống khoảng một trăm sáu mươi lăm triệu năm. Chữ cho trẻ chỉ nói "hàng triệu năm".
+1.en: In dinosaur times, Earth looked very different.
+1.vi: Thời khủng long, Trái Đất trông rất khác bây giờ.
+2.en: Dinosaurs lived on Earth for a very long time.
+2.vi: Khủng long sống trên Trái Đất rất, rất lâu.
+> [CẦN KIỂM] Biên tập nhớ khủng long xuất hiện khoảng hai trăm ba mươi triệu năm trước và tuyệt chủng khoảng sáu mươi sáu triệu năm trước, tức sống khoảng một trăm sáu mươi lăm triệu năm. SK-134 (08/12): ý chính nay nói "rất, rất lâu" (che "hàng triệu năm" thì ý cũ mất nghĩa, K8); "hàng triệu năm" chuyển xuống ví dụ ô Khủng long, sau phần tả (K3).
 3.en: People came much later, long after the dinosaurs.
-3.vi: Con người xuất hiện muộn hơn rất nhiều, rất lâu sau khủng long.
+3.vi: Con người đến muộn hơn rất nhiều, sau khủng long rất lâu.
 > [CẦN KIỂM] Loài người ngày nay có khoảng ba trăm nghìn năm (biên tập nhớ, như ghi chú ở `people_with_dinosaurs`). Ý chính giữ đúng chữ của bảng kế hoạch. Ô Con người ở phần Học nói ý này theo kiểu "Các nhà khoa học tìm ra…" (mục An toàn và nhạy cảm của `_topic.md`).
 > Ba ý đi từ cụ thể tới trừu tượng: cảnh vật nhìn thấy được (cây, con vật, đất liền một khối), rồi khoảng thời gian rất dài, rồi thứ tự trước sau trên trục thời gian.
+> K1–K16 (SK-134, 08/12): bậc viết lại chữ theo luật 6 (tự chấm trước: trượt 3 tiêu chí nặng K3, K5, K8); làm ở mức viết lại chữ Học, ý chính hai, ba, giải thích và gợi ý Quiz; giữ Chơi, ảnh, đáp án, lựa chọn; trước trượt 8/16 (K2, K3, K5, K8, K12, K13, K15, K16; số máy chưa có) → sau 0/16. K14 tay = 3 (dinosaur, million, timeline); tên con vật và cây có hình (mammoth, cycad, dragonfly, Triceratops, fern) tôi xếp là tên riêng hoặc từ quen, nếu `terms` đếm thì phần vượt chỉ là tên có hình, không có định nghĩa mới. K8: ba ý chính không có "X is called Y"; che "hàng triệu năm" khỏi ý hai thì không còn, vì ý hai nay là "rất, rất lâu" (không thuật ngữ). K10: q1–q6 chỉ hỏi điều ô Học đã nói (q2: ví dụ ô một "dương xỉ" + ô ba "chưa có người"; q3: ví dụ hai ô một; q4: ví dụ một ô ba; q5: ví dụ hai ô ba; q6: ô ba). K13: mọi giải thích có "vì/nên" hoặc dùng trục thời gian, không chép câu chính. K16: ô Khủng long chỉ "hàng triệu năm" (không số cụ thể); ô Lâu cỡ nào một số lớn kèm mốc đếm, có dòng `> Soát K16:` (ghi chú thường, không tắt kiểm K16); hai ô không liền nhau.
+> Tự chấm vòng 2 (08/12): K14 tay = 2 (dinosaur, timeline; `million` là số đếm, thẻ từ). `fern` và `mammoth` không tính (pm nhận 08/12): là tên sinh vật có ảnh, chỉ làm ví dụ ở ô Thời xa xưa, ô Con người và thẻ Chơi; không phải từ core, Quiz chỉ dùng chúng làm lựa chọn phân loại "trước hay sau", không hỏi như khái niệm; `fern` đã là từ vựng `extra`, `mammoth` không có thẻ từ. K1 ô Long ago có dòng `> K1:` (lý do ở ô). K13 q3 nay có "nên". Câu EN giải thích của câu ôn w1 (mảng) rút còn 10 từ.
+> Ghép ý chính (đếm tay, nhãn + câu chính của ô; `validate --key-points` sẽ xác nhận): ý 1 ↔ ô Long ago (năm từ chung: dinosaur, time, earth, look, different; ô Dinosaurs ba); ý 2 ↔ ô Dinosaurs (năm: dinosaur, live, earth, long, time); ý 3 ↔ ô People (bảy: people, come, much, late, long, after, dinosaur). Ô How long? không ghép.
 
 ## Khởi động
 
@@ -55,11 +58,11 @@ image.alt.en: Hands brushing rock at a fossil dig
 image.alt.vi: Đôi tay chải đất đá ở bãi đào hoá thạch
 hint.en: Which one can no one see alive today?
 hint.vi: Con nào ngày nay không ai còn thấy sống nữa?
-explanation_correct.en: Triceratops walked on four legs and ate plants.
-explanation_correct.vi: Khủng long ba sừng đi bốn chân và ăn thực vật.
-explanation_wrong.en: No one sees a living Triceratops today.
-explanation_wrong.vi: Ngày nay không ai thấy khủng long ba sừng còn sống.
-> SK-044 (14/11, A2): giải thích một câu, bỏ "Yes!"/"Đáp án là…". Lý do voi và trâu chưa đúng nay nằm ở `feedback` của hai lựa chọn đó. Ý "ăn thực vật" nói trước bài bốn.
+explanation_correct.en: Triceratops lived long ago. Elephants and buffaloes live today.
+explanation_correct.vi: Khủng long ba sừng sống từ rất lâu. Voi và trâu thì còn sống ngày nay.
+explanation_wrong.en: Triceratops died out long ago, so we only see models.
+explanation_wrong.vi: Khủng long ba sừng đã tuyệt chủng từ lâu, nên ta chỉ thấy mô hình.
+> SK-044 (14/11, A2): giải thích một câu, bỏ "Yes!"/"Đáp án là…". Lý do voi và trâu chưa đúng nay nằm ở `feedback` của hai lựa chọn đó. SK-134 (08/12, K13): giải thích nói vì sao (sống từ rất lâu, nên chỉ thấy mô hình), không chép ý "bốn chân, ăn thực vật" nữa (đó là ý của bài bốn).
 > Hình câu hỏi là cảnh chung (Quy ước hình, mục bốn): bãi đào chưa thấy rõ xương con gì, nên không lộ đáp án. Hình này mở sợi chỉ "Làm sao mình biết được?" của Câu hỏi lớn; câu q3 và câu q5 bài hai dùng lại.
 > Sửa theo rà chữ tester 9/11 (n6): câu cũ "là một loài khủng long có ba cái sừng" lặp lại chính tên gọi tiếng Việt, nghe như định nghĩa vòng. Câu mới tách hai ý; ý thứ hai ("đi bằng bốn chân") cho bé thêm một điều mới và chuẩn bị ý "chân" của bài hai.
 > Mô hình khủng long ba sừng đứng cạnh ảnh voi và trâu còn sống, nên chữ "mô hình" đã gợi ý phần nào. Không tránh được, vì khủng long chỉ có ảnh mô hình, ảnh bộ xương hoặc tranh. Câu ôn kiến thức nền, DOK một, nên chấp nhận. Tester 9/11 (n2) đề xuất đổi voi và trâu sang tranh nền kem; biên tập giữ ảnh thật, vì Quy ước hình mục hai yêu cầu con vật ngày nay là ảnh chụp thật, và `alt` của mô hình phải nói "model" (mục năm).
@@ -113,8 +116,8 @@ answer: true
 hint.en: Remember the egg in the Earth lessons.
 hint.vi: Em nhớ lại quả trứng ở các bài về Trái Đất nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ nói thẳng "vỏ Trái Đất giống vỏ trứng bị nứt", tức là câu khẳng định. Gợi ý mới chỉ trỏ chỗ cần nhớ (ô Các mảng, bài *Động đất và sóng thần*).
-explanation_correct.en: Plates move very slowly, and the land moves with them.
-explanation_correct.vi: Các mảng dịch chuyển rất chậm, đất cũng dịch theo.
+explanation_correct.en: Plates move slowly, so the land on them moves, too.
+explanation_correct.vi: Các mảng dịch chuyển rất chậm, nên đất trên đó cũng dịch theo.
 explanation_wrong.en: The crust is in giant pieces, like a cracked eggshell.
 explanation_wrong.vi: Vỏ Trái Đất chia thành mảng, như vỏ trứng nứt.
 feedback_false.en: Earthquakes happen where giant plates slip.
@@ -126,9 +129,11 @@ feedback_false.vi: Động đất xảy ra khi các mảng lớn trượt.
 
 ## Học
 
+> Câu hỏi trục: How long ago did dinosaurs live? · Khủng long sống cách đây bao lâu?
+> SK-134 (08/12): bốn ô, ô cuối trả lời câu hỏi trục. Ô Thời xa xưa đặt câu hỏi ("khi ấy đã có con người chưa?"), ô Con người trả lời và dẫn sang ô cuối ("vậy chuyện ấy cách đây bao lâu?"), ô Lâu cỡ nào trả lời bằng mốc đếm số (K4, K5).
 > Bốn ô, theo bảng kế hoạch, từ cụ thể tới trừu tượng:
 > - Thời xa xưa (ý chính một): Trái Đất trông khác, cây và con vật thời đó;
-> - Khủng long (ý chính hai): hàng triệu năm, ba kỷ là món ví dụ, mỗi thời một kiểu khủng long (`all_dinosaurs_same_time`, không gắn key);
+> - Khủng long (ý chính hai): sống rất, rất lâu; "hàng triệu năm" đứng sau phần tả; mỗi thời một kiểu khủng long (`all_dinosaurs_same_time`, không gắn key);
 > - Con người (ý chính ba): trục thời gian, voi ma mút cũng có muộn hơn nhiều;
 > - Lâu cỡ nào: con số sáu mươi sáu triệu và phép đếm mỗi giây một số.
 >
@@ -147,9 +152,10 @@ complete_when: all_seen
 label.en: Long ago
 label.vi: Thời xa xưa
 color: gi_dong
-sentence.en: When the first dinosaurs lived, most land was joined together.
-sentence.vi: Thời khủng long đầu tiên, phần lớn đất nối thành một khối.
-> SK-044 (14/11, A2): câu VI cũ mười chín tiếng, nay mười hai. Không viết "đất liền" (dễ hiểu là đất liền đối với đảo); câu EN giữ nguyên.
+sentence.en: In dinosaur times, Earth looked very different.
+sentence.vi: Thời khủng long, Trái Đất trông rất khác bây giờ.
+> K1: bài mở bằng "dinosaurs" (bé đã biết tên này từ sách và phim, như ô Con người dùng "khủng long" ngay), không phải thuật ngữ mới cần dạy trước câu; `dinosaur` là từ vựng chính của bài, định nghĩa ở ô Khủng long và thẻ từ (vòng 2, 08/12, pm đồng ý theo SK-135).
+> SK-134 (08/12): câu chính nay là ý chính một (K9, K1: mở bằng "thời khủng long", thứ bé đã thấy ở sách và phim). Chi tiết "đất nối thành một khối" xuống ví dụ một (K2: một ý, ví dụ minh hoạ). Không viết "đất liền" (dễ hiểu là đất liền đối với đảo).
 > Lệch kế hoạch: `_topic.md` ghi "all land was joined together". Biên tập đổi "all" thành "most" ("tất cả" thành "phần lớn"). `_topic.md` đã sửa theo (rà chéo 9/11).
 > [CẦN KIỂM] Lý do đổi, theo trí nhớ của biên tập, chưa tra nguồn: lúc khủng long mới xuất hiện vẫn có vài mảnh đất chưa ghép hẳn vào khối lớn, có thể gồm cả vùng nay là Đông Nam Á. Nếu chuyên gia nói "tất cả" vẫn đúng ở mức trẻ bảy đến chín tuổi thì đổi lại "all", "tất cả".
 > [CẦN KIỂM] Khối đất liền lớn (Pangaea) đã có trước khi khủng long xuất hiện, và bắt đầu tách ra vào kỷ Jura. Cách nói "phần lớn các vùng đất nối liền thành một khối" dùng được cho trẻ bảy đến chín tuổi. Không dùng tên "Pangaea" trong chữ cho trẻ.
@@ -158,34 +164,29 @@ image.alt.en: A painting of Earth long ago, with the land joined
 image.alt.vi: Tranh vẽ Trái Đất thời xa xưa, các vùng đất nối liền
 > SK-033 (10/11 tối): không có tranh cổ địa lý hợp giấy phép (bản đồ Blakey, Scotese không dùng được), nên designer tự vẽ theo khuôn USGS. Đây là quả cầu, không phải con khủng long, nên không vướng luật "tự vẽ khủng long thì hỏi PM" ở `_topic.md`. Alt giữ "A painting of": hình là tranh vẽ, không phải ảnh chụp, đúng Quy ước hình mục năm.
 > [CẦN KIỂM] Khuôn USGS ghi ô đầu là "kỷ Permi, khoảng hai trăm hai mươi lăm triệu năm trước" (mốc theo sách cũ). Câu của ô nói lúc những con khủng long đầu tiên sống (biên tập nhớ khoảng hai trăm ba mươi triệu năm trước, kỷ Tam Điệp). Biên tập nhớ khối đất liền lớn lúc đó vẫn gần như cùng hình dạng, nên khuôn dùng được; chuyên môn xác nhận hình hợp với câu "phần lớn các vùng đất nối liền thành một khối".
-examples.1.en: lots of ferns
-examples.1.vi: rất nhiều dương xỉ
-examples.2.en: cycads
-examples.2.vi: cây vạn tuế
-examples.3.en: frogs and dragonflies
-examples.3.vi: ếch và chuồn chuồn
-examples.4.en: no people yet
-examples.4.vi: chưa có con người
+examples.1.en: most land joined in one piece
+examples.1.vi: phần lớn đất nối thành một khối
+examples.2.en: ferns, cycads, frogs, dragonflies
+examples.2.vi: dương xỉ, vạn tuế, ếch, chuồn chuồn
+examples.3.en: were there people yet?
+examples.3.vi: khi ấy đã có con người chưa?
 > [CẦN KIỂM] Dương xỉ, cây vạn tuế (họ tuế), ếch và chuồn chuồn đã có từ thời khủng long, nói theo nhóm (loài ngày nay thì chưa có). Như bảng Tên gọi ở `_topic.md`.
-> Ví dụ bốn nói trước ý chính ba bằng ba chữ, để bé gặp ý "chưa có con người" ngay ở ô đầu tiên.
+> SK-134 (08/12): ba ví dụ (trước bốn). Ví dụ hai gộp bốn tên quen vào một dòng (đó là các thứ có hình ở Quiz q2, q3). Ví dụ ba là câu hỏi dẫn (K5): ô Con người trả lời.
 
 #### group explore_dinosaurs
 label.en: Dinosaurs
 label.vi: Khủng long
 color: nau_dat
-sentence.en: Dinosaurs lived on Earth for millions of years.
-sentence.vi: Khủng long sống trên Trái Đất suốt hàng triệu năm.
+sentence.en: Dinosaurs lived on Earth for a very long time.
+sentence.vi: Khủng long sống trên Trái Đất rất, rất lâu.
 image.brief: [sơ đồ ghép ảnh] Ba tranh phục dựng khoa học xếp thành một cột dọc trên nền giấy trơn, con cũ nhất ở trên cùng; mỗi tranh một khung giấy riêng, ba khung cùng bề rộng, cắt sát con vật, cách nhau rõ; một mũi tên màu đỏ son chạy dọc bên trái, từ trên xuống. Khung một, trên cùng (tìm mới): khủng long Plateosaurus đi bằng hai chân, toàn thân nhìn ngang, tách khỏi cảnh nền, đặt trên nền kem nhạt cùng kiểu kệ Chơi bài hai. Khung hai, ở giữa, dùng lại hình `khung-long/khung-long-la-gi/q3_stegosaurus`. Khung ba, dưới cùng, dùng lại hình `khung-long-la-gi/tray_t_rex`. Không loài nào đứng chung một khung, không có người, không có chữ; tên ba kỷ chỉ có ở món ví dụ, không ghi nhãn trong hình (Duy 10/11). Từ khoá tìm ảnh (EN): Plateosaurus life restoration painting side view
 image.alt.en: Paintings of dinosaurs from three different times
 image.alt.vi: Tranh vẽ khủng long của ba thời khác nhau
-examples.1.en: Triassic
-examples.1.vi: kỷ Tam Điệp
-examples.2.en: Jurassic
-examples.2.vi: kỷ Jura
-examples.3.en: Cretaceous
-examples.3.vi: kỷ Phấn Trắng
-examples.4.en: different dinosaurs at different times
-examples.4.vi: mỗi thời có những loài khủng long khác nhau
+examples.1.en: that is millions of years
+examples.1.vi: đó là hàng triệu năm
+examples.2.en: three times, three kinds of dinosaurs
+examples.2.vi: ba thời, ba loại khủng long khác nhau
+> SK-134 (08/12): bỏ ba tên kỷ (Triassic, Jurassic, Cretaceous) khỏi chữ cho trẻ: bốn ví dụ → hai (K15), và ba tên khó đọc không câu nào hỏi (K14). Ví dụ một đặt tên "hàng triệu năm" sau phần tả "rất, rất lâu" (K3, K8). Ví dụ hai nói đúng ba khung tranh (ba thời, ba loài), vẫn dạy `all_dinosaurs_same_time`. Tên ba kỷ còn ở `brief` và ghi chú; không còn "Nghe thử" Triassic, Jurassic, Cretaceous ở chữ cho trẻ (READINGS "jura" của dev vẫn còn, vô hại).
 > 16/11 (sửa chữ brief theo hình designer dựng lại, ticket SK-047 mục "designer 16/11"): brief cũ ghi ba khung "xếp thành hàng ngang… mũi tên chạy từ trái sang phải". Hình nay xếp cột dọc, mũi tên đỏ son từ trên xuống, vì hàng ngang trong khung vuông làm mỗi con vật chỉ rộng chừng 37 pt ở thẻ ý chính. Chỉ đổi ghi chú cho hoạ sĩ, không đổi chữ bé đọc hay nghe. Từ `million` có hình ghép 4:3 riêng (`vocab.million`, cùng ba ảnh nguồn) trong file chọn ảnh; brief của từ vẫn trỏ hình này.
 > Ba kỷ chỉ là món ví dụ: không thành từ vựng, quiz không hỏi (bảng Tên gọi). [CẦN KIỂM] tên tiếng Việt ba kỷ theo sách; Plateosaurus thuộc kỷ Tam Điệp, khủng long phiến sừng thuộc kỷ Jura, khủng long bạo chúa thuộc cuối kỷ Phấn Trắng.
 > Ví dụ bốn và ba khung tách rời nhau dạy `all_dinosaurs_same_time` (không gắn key), và chuẩn bị cho thẻ thưởng khủng long bạo chúa.
@@ -196,21 +197,20 @@ examples.4.vi: mỗi thời có những loài khủng long khác nhau
 label.en: People
 label.vi: Con người
 color: do_son
-sentence.en: Scientists found that people came long after dinosaurs.
-sentence.vi: Nhà khoa học tìm ra người đến rất lâu sau khủng long.
-> SK-044 (14/11, A2): câu VI cũ mười lăm tiếng, nay mười hai; giữ "nhà khoa học tìm ra" (sợi chỉ "Làm sao mình biết được?").
+sentence.en: People came much later, long after the dinosaurs.
+sentence.vi: Con người đến muộn hơn rất nhiều, sau khủng long rất lâu.
+> SK-134 (08/12): câu chính nay là ý chính ba (K9; ghép ý chính). Mở câu "Scientists found that…" bỏ (câu chính một sự kiện, K15); sợi chỉ "Làm sao mình biết được?" bắt đầu ở bài ba.
 image.brief: [sơ đồ ghép ảnh] Trục thời gian là một dải giấy dày nằm ngang, chạy hết bề ngang hình, trên nền trơn, đi từ trái sang phải: mẩu xám ngắn bên trái có dấu ngắt hai vạch chéo; tiếp theo là dải màu nâu đất dài, là thời khủng long, có ảnh khủng long cổ dài cỡ to đứng trên dải (dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_longneck`); rồi một đoạn trống màu nhạt (dải nâu chừng bảy phần mười trục, đoạn nhạt chừng ba phần mười); ở cuối trục, bên phải, là một cột hai ảnh xếp sát nhau: cánh diều thoi nhiều màu có đuôi ruy băng bay trên trời mây ở trên (ảnh CC0 tìm riêng, không cắt từ ảnh bạn nhỏ thả diều của kệ Chơi), voi ma mút ở dưới (dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_mammoth`); mọi ảnh chạm trục, không mảnh nào lơ lửng; không có người, không có chữ, không ghi nhãn trong hình (Duy 10/11). Từ khoá cho cánh diều: rainbow kite cloudy sky.
 > 16/11 (sửa chữ brief theo hình designer dựng lại, ticket SK-047 mục "designer 16/11"): brief cũ ghi trục là "dải giấy dài", ảnh khủng long cổ dài "nhỏ", voi ma mút "sát mép phải" và cánh diều "ở tận cùng". Hình nay là trục dày chạy hết bề ngang, ảnh khủng long to đứng trên dải nâu, diều và voi ma mút xếp một cột ở cuối trục, để đọc được ở cỡ thẻ ý chính. Chỉ đổi ghi chú cho hoạ sĩ, không đổi chữ bé đọc hay nghe.
 image.alt.en: A timeline from dinosaur times to today
 image.alt.vi: Trục thời gian từ thời khủng long tới ngày nay
-examples.1.en: first, the dinosaurs
-examples.1.vi: trước tiên là khủng long
-examples.2.en: the dinosaurs die out
-examples.2.vi: khủng long tuyệt chủng
-examples.3.en: millions of years later, mammoths
-examples.3.vi: hàng triệu năm sau mới có voi ma mút
-examples.4.en: then people
-examples.4.vi: rồi mới tới con người
+examples.1.en: old first, new last: a timeline
+examples.1.vi: cái xưa trước, cái mới sau: trục thời gian
+examples.2.en: mammoths came after dinosaurs, too
+examples.2.vi: voi ma mút cũng có sau khủng long
+examples.3.en: so how long ago was it?
+examples.3.vi: vậy chuyện ấy cách đây bao lâu?
+> SK-134 (08/12): ba ví dụ (trước bốn, K15). Ví dụ một tả trục thời gian bằng lời thường rồi mới đặt tên (K3, K4); ví dụ ba là câu hỏi dẫn sang ô Lâu cỡ nào (K5). [CẦN KIỂM] như ghi chú voi ma mút ở dưới.
 > Con người trên trục thời gian là cánh diều bay cao, không có người trong hình: luật cả chủ đề không để người và khủng long còn sống trong cùng một hình (Quy ước hình, mục sáu).
 > SK-033 (10/11 tối): cánh diều nay là ảnh diều thoi riêng (CC0). Bản cắt từ ảnh món kệ Chơi trước đây là diều hình chim có cánh nhọn, ở cỡ ô Học trông như thằn lằn bay (designer 10/11). Alt giữ.
 > [CẦN KIỂM] Tỉ lệ trục: tính từ lúc khủng long xuất hiện tới nay, dải nâu (thời khủng long) dài khoảng bảy phần mười, đoạn trống khoảng ba phần mười (biên tập tự tính từ các mốc ở ý chính hai). Voi ma mút (khoảng vài triệu năm trước) và con người (khoảng ba trăm nghìn năm trước) đều nằm rất sát mép phải; hình đặt hai thứ cạnh nhau ở mép phải, không đúng tỉ lệ ở đoạn này. Mẩu xám bên trái chỉ tượng trưng cho thời trước khủng long, không theo tỉ lệ (vì vậy có dấu ngắt).
@@ -228,14 +228,13 @@ sentence.vi: Khủng long tuyệt chủng khoảng sáu mươi sáu triệu năm
 image.brief: Dùng lại hình `w1_clock` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (chiếc đồng hồ treo tường tròn; thay hai cuốn lịch xé của brief đầu, vì ảnh lịch xé có giấy phép đều đọc được chữ số)
 image.alt.en: A wall clock
 image.alt.vi: Chiếc đồng hồ treo tường
-examples.1.en: one number for each year
-examples.1.vi: mỗi năm là một số
-examples.2.en: count one number each second
-examples.2.vi: mỗi giây em đếm một số
-examples.3.en: no sleeping, no stopping
-examples.3.vi: không ngủ, không nghỉ
-examples.4.en: over two years to reach 66 million
-examples.4.vi: hơn hai năm mới đếm tới sáu mươi sáu triệu
+examples.1.en: count one number each second
+examples.1.vi: mỗi giây em đếm một số
+examples.2.en: no sleeping, no stopping
+examples.2.vi: không ngủ, không nghỉ
+examples.3.en: over two years to reach it
+examples.3.vi: hơn hai năm mới đếm tới đó
+> Soát K16: một số lớn (66 triệu) đi cùng đúng mốc của nó (đếm mỗi giây một số, hơn hai năm); "hai năm" là phần mốc để bé hình dung, không phải số thứ hai. SK-134 (08/12): ba ví dụ (trước bốn, K15); bỏ "mỗi năm là một số" (ví dụ mơ hồ, tính ra là một cách đếm khác); câu EN "over two years to reach it" ≤ 8 từ.
 > [CẦN KIỂM] Sáu mươi sáu triệu giây là khoảng bảy trăm sáu mươi tư ngày, tức hơn hai năm một chút (biên tập tự tính). Phép đếm là giả định: đọc to một số lớn mất hơn một giây, nên ví dụ hai nói "mỗi giây đếm một số" như một trò chơi tưởng tượng.
 > Hình là chiếc đồng hồ treo tường (Duy duyệt, SK-033 10/11), gợi ví dụ hai "mỗi giây em đếm một số". Brief đầu là hai cuốn lịch xé (hai năm đếm liền), nhưng ảnh lịch xé có giấy phép đều đọc được chữ số. Chữ của ô giữ nguyên.
 
@@ -326,10 +325,10 @@ image.alt.en: An hourglass
 image.alt.vi: Chiếc đồng hồ cát
 hint.en: Which one lived long, long ago?
 hint.vi: Loài nào sống từ rất, rất lâu về trước?
-explanation_correct.en: Dinosaurs lived millions of years before people.
-explanation_correct.vi: Khủng long sống trước con người hàng triệu năm.
-explanation_wrong.en: Dinosaurs came first, and people much later.
-explanation_wrong.vi: Khủng long có trước, con người có sau rất lâu.
+explanation_correct.en: Dinosaurs start the timeline, so they came first.
+explanation_correct.vi: Khủng long ở đầu trục thời gian, nên có trước.
+explanation_wrong.en: Dinosaurs are first on the timeline. The others came much later.
+explanation_wrong.vi: Khủng long đứng đầu trục thời gian. Các loài kia có rất muộn.
 > Câu nhớ lại mục tiêu của bài. Hình câu hỏi là đồng hồ cát, gợi ý về thời gian, không lộ đáp án.
 > Câu w1 của bài hai (theo `_topic.md`) cũng hỏi "cái nào có trước", với voi ma mút thay cho con trâu. Hai câu gần giống nhau là có chủ ý: bài sau ôn lại bài trước.
 > Ba lựa chọn là ba hình riêng; không hình nào có người và khủng long cùng lúc (Quy ước hình, mục sáu).
@@ -372,12 +371,12 @@ prompt.vi: Cảnh nào đã có vào thời khủng long?
 image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/explore_long_ago`
 image.alt.en: A painting of Earth long ago, with the land joined
 image.alt.vi: Tranh vẽ Trái Đất thời xa xưa, các vùng đất nối liền
-hint.en: Think of the plants in the old painting.
-hint.vi: Em nhớ lại những cây trong cảnh thời khủng long em vừa dựng.
-explanation_correct.en: Ferns are very old plants, and they still grow today.
-explanation_correct.vi: Dương xỉ là cây rất cổ, ngày nay vẫn còn mọc.
-explanation_wrong.en: Ferns grew in dinosaur times, long before people.
-explanation_wrong.vi: Dương xỉ đã mọc từ thời khủng long, trước con người.
+hint.en: Think of the plants in the old Earth picture.
+hint.vi: Em nhớ lại những cây trong tranh Trái Đất thời xa xưa nhé.
+explanation_correct.en: Ferns were here before people, so dinosaurs lived among them.
+explanation_correct.vi: Dương xỉ có trước con người, nên khủng long sống giữa những bụi dương xỉ.
+explanation_wrong.en: Rice fields need people, and people came much later.
+explanation_wrong.vi: Ruộng lúa cần có con người, mà con người đến rất muộn.
 > Câu nhớ lại ý chính một (cây thời đó) và nối với ý chính ba: ruộng lúa, sân chơi do con người làm ra, nên chưa thể có vào thời khủng long. Hai lựa chọn sai là nơi do con người làm, không phải loài cây, để tránh hỏi loài cây nào có từ bao giờ (chỗ chưa chắc về khoa học).
 > [CẦN KIỂM] Rừng nhiều dương xỉ, có cả dương xỉ thân gỗ, đã có từ thời khủng long (nói theo nhóm cây).
 > Gợi ý trỏ về phần Chơi, không gọi tên đáp án.
@@ -425,10 +424,10 @@ image.alt.en: Hands brushing rock at a fossil dig
 image.alt.vi: Đôi tay chải đất đá ở bãi đào hoá thạch
 hint.en: Remember the plants and small animals of that time.
 hint.vi: Em nhớ lại những cây và con vật nhỏ thời đó nhé.
-explanation_correct.en: Dragonflies, frogs and cycads still live today, too.
-explanation_correct.vi: Chuồn chuồn, ếch và cây vạn tuế ngày nay vẫn còn.
-explanation_wrong.en: Only the mammoth came later, after the dinosaurs.
-explanation_wrong.vi: Chỉ voi ma mút là có sau thời khủng long.
+explanation_correct.en: These lived with dinosaurs, so they came before mammoths.
+explanation_correct.vi: Những thứ này sống cùng khủng long, nên có trước voi ma mút.
+explanation_wrong.en: Mammoths are at the end of the timeline, after dinosaurs.
+explanation_wrong.vi: Voi ma mút ở cuối trục thời gian, sau khủng long.
 > SK-047 (15/11, nháp AI): câu có ba đáp án đúng (luật phân bố MC của chủ đề). Lựa chọn sai `q3_buffalo` thay bằng `q3_frog` (con ếch, đúng; món nhóm con vật nhỏ ở kệ Chơi), dùng lại hình kệ; `version` 2. Bẫy voi ma mút giữ. Không dùng dương xỉ, vì câu q2 đã hỏi rừng dương xỉ. [CẦN KIỂM] Ếch đã có từ thời khủng long, nói theo nhóm (như món `tray_frog` của kệ Chơi).
 > DOK 2: phân loại trước và sau, có bẫy voi ma mút (to, cổ xưa). Khác phần Chơi ở chỗ bé phải chọn cả cây lẫn con vật trong một lần, và mỗi nhóm chỉ có một món đúng.
 > [CẦN KIỂM] Chuồn chuồn và cây vạn tuế đã có từ thời khủng long, nói theo nhóm; trâu và voi ma mút xuất hiện sau khi khủng long tuyệt chủng.
@@ -481,12 +480,12 @@ image.brief: [sơ đồ ghép ảnh] Cùng trục thời gian giấy dày chạy
 > 16/11 (sửa chữ brief theo hình designer dựng lại, mục "designer 16/11"): ô explore_people nay có trục dày và ảnh khủng long to, nên hình câu q4 và ba lựa chọn dựng lại cùng trục, cùng cách cắt; dấu ngắt dời sang phần phải mẩu xám để chấm đỏ của lựa chọn "trước khủng long" không che nó. Brief cũ ghi "ảnh nhỏ khủng long cổ dài". Chỉ đổi ghi chú, không đổi chữ bé đọc hay nghe.
 image.alt.en: A timeline with dinosaur times on it
 image.alt.vi: Trục thời gian có thời khủng long
-hint.en: Find dinosaur times first. Were there people then?
-hint.vi: Em tìm thời khủng long trước. Lúc đó đã có con người chưa?
-explanation_correct.en: People are at the far end, near today.
-explanation_correct.vi: Con người ở tận cuối trục, gần ngày nay.
-explanation_wrong.en: People came long after the dinosaurs died out.
-explanation_wrong.vi: Con người có rất lâu sau khi khủng long tuyệt chủng.
+hint.en: Think of a line: old things first, new things last.
+hint.vi: Em nghĩ tới một hàng: cái xưa đứng trước, cái mới đứng sau.
+explanation_correct.en: People came last, so they are at the far end.
+explanation_correct.vi: Con người đến sau cùng, nên ở tận cuối trục.
+explanation_wrong.en: People came long after dinosaurs, not before or with them.
+explanation_wrong.vi: Con người đến rất lâu sau khủng long, không phải trước hay cùng thời.
 > DOK 2: đọc một trục thời gian đơn giản và dùng từ mới `timeline`. Không dùng `order_sequence` (sắp thứ tự) dù hợp ý, vì app 0.1.0 chưa hiện format này (`format_not_rendered`).
 > Lựa chọn là ba sơ đồ khác nhau rõ ở vị trí chấm đỏ: trên mẩu xám, giữa dải nâu, tận cùng mép phải. Hình câu hỏi không có chấm và không có người, nên không lộ đáp án.
 > Rà chữ tester 9/11 (n3): ba lựa chọn trỏ thẳng về hình gốc, không trỏ qua hình câu q4 (cũng là hình dùng lại), đúng Quy ước hình mục ba.
@@ -533,10 +532,10 @@ image.alt.en: A big hall in a museum
 image.alt.vi: Sảnh lớn trong bảo tàng
 hint.en: Think of the timeline. Which one is closest to people?
 hint.vi: Em nghĩ tới trục thời gian. Con nào nằm gần con người nhất?
-explanation_correct.en: Mammoths had thick fur and lived after dinosaurs.
-explanation_correct.vi: Voi ma mút có lông dày, sống sau thời khủng long.
-explanation_wrong.en: Mammoths came long after the dinosaurs.
-explanation_wrong.vi: Voi ma mút có muộn hơn khủng long rất nhiều.
+explanation_correct.en: Mammoths came after dinosaurs, so they are nearer to us.
+explanation_correct.vi: Voi ma mút đến sau khủng long, nên gần thời của mình hơn.
+explanation_wrong.en: Both dinosaurs died out before the mammoths came.
+explanation_wrong.vi: Cả hai loài khủng long đã tuyệt chủng trước khi có voi ma mút.
 > DOK 2: so sánh thời gian của ba con vật to lớn, cổ xưa. Bé phải nhớ voi ma mút có muộn hơn khủng long, nên gần thời mình hơn. Câu chuẩn bị cho chữ "closer to our time" ở thẻ thưởng.
 > Đáp án duy nhất: khủng long cổ dài và khủng long ba sừng đều sống trước khi khủng long tuyệt chủng, voi ma mút xuất hiện hàng triệu năm sau đó. [CẦN KIỂM] như ô Con người.
 > Ba lựa chọn cùng là ảnh mô hình, chụp ngang cả con (Quy ước hình, mục bốn). [CẦN KIỂM] Nếu có ảnh sảnh Bảo tàng Thiên nhiên Việt Nam dùng được thì ưu tiên ảnh đó (Quy ước hình, mục tám).
@@ -593,10 +592,10 @@ image.alt.en: A toy dinosaur on a table
 image.alt.vi: Khủng long đồ chơi trên bàn
 hint.en: Look at the timeline. Where are dinosaurs and people?
 hint.vi: Em nhìn lại trục thời gian. Khủng long và con người nằm ở đâu?
-explanation_correct.en: Dinosaurs died out millions of years before people came.
-explanation_correct.vi: Khủng long tuyệt chủng hàng triệu năm trước khi có người.
-explanation_wrong.en: On the timeline, people come long after dinosaurs.
-explanation_wrong.vi: Trên trục thời gian, con người ở rất xa sau khủng long.
+explanation_correct.en: Dinosaurs died out long before people, so they never met.
+explanation_correct.vi: Khủng long tuyệt chủng rất lâu trước con người, nên họ chưa từng gặp nhau.
+explanation_wrong.en: The timeline shows the real order: dinosaurs first, people last.
+explanation_wrong.vi: Trục thời gian cho thấy thứ tự thật: khủng long trước, con người sau cùng.
 feedback_true.en: Cartoons are made up, not real history.
 feedback_true.vi: Phim hoạt hình là chuyện tưởng tượng.
 > Lời Na, nhãn, hình câu hỏi và đáp án Sai đúng như `_topic.md` (mục "Câu sáu, lời Na" và bảng Đáp án Đúng/Sai dự kiến).
@@ -617,7 +616,7 @@ example.vi: Khủng long ba sừng là một loài khủng long. Nó đi bằng 
 image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/w1_triceratops`
 image.alt.en: A model of a Triceratops
 image.alt.vi: Mô hình khủng long ba sừng
-> Câu ví dụ trùng giải thích khi đúng của câu w1, để bé gặp lại đúng câu đó. Đổi cùng câu w1 theo rà chữ tester 9/11 (n6).
+> SK-134 (08/12): giải thích khi đúng của w1 đổi (K13), nên câu ví dụ không còn trùng câu đó; ví dụ giữ ("It walked on four legs" là ý riêng của từ, không phải ý của ô Học).
 
 ### million
 id: 491422a6-718b-4cec-a6b0-9b25b2f55a05

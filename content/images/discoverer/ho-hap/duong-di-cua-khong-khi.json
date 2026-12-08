@@ -182,22 +182,14 @@
       "title": "A child lying down with a teddy on the belly",
       "note": "designer vẽ 10/11 (SVG, SK-036)"
     },
-    "vocab.nostril": {
-      "same_as": "learn.explore.explore_nose"
-    },
     "vocab.windpipe": {
       "same_as": "q2.q2_windpipe"
     },
+    "vocab.food_pipe": {
+      "same_as": "q2.q2_food_pipe"
+    },
     "vocab.lungs": {
       "same_as": "learn.explore.explore_lungs"
-    },
-    "vocab.ribs": {
-      "own": {
-        "file": "content/images/own/ho-hap/ribs.jpg",
-        "method": "drawn"
-      },
-      "title": "A set of ribs",
-      "note": "designer vẽ 10/11 (SVG, SK-036)"
     },
     "vocab.stomach": {
       "own": {
