@@ -25,19 +25,20 @@ vi: Em giải thích được đá cong lại, bị kẹt rồi trượt đi ở
 > Không dạy: các kiểu đứt gãy (thuận, nghịch, trượt bằng), chấn tiêu như một thuật ngữ, độ lớn, sóng P và S.
 
 ## Ý chính
-1.en: A fault is a crack in the crust where rocks move past each other.
-1.vi: Đứt gãy là vết nứt trên vỏ Trái Đất, nơi hai khối đá dịch chuyển dọc theo nhau.
-2.en: Friction keeps a fault stuck, so the rocks bend and store energy.
-2.vi: Ma sát giữ đứt gãy kẹt lại, nên đá cong đi và tích năng lượng.
-3.en: A sudden slip starts deep underground, and seismic waves shake the ground.
-3.vi: Cú trượt đột ngột bắt đầu ở sâu dưới lòng đất, và sóng địa chấn làm mặt đất rung.
-> Từ cụ thể tới trừu tượng: vết nứt thấy được → vì sao kẹt rồi cong → cú trượt, sóng lan ra. Câu EN mười ba, mười hai, mười hai từ.
-> Lượt 7: máy chỉ so ý chính với **câu đầu** mỗi đoạn; ý ba viết lại để chung "slip, starts, deep, underground" với câu đầu đoạn bốn (`key_point_picture` no_shared_words).
-> Ghép ý chính với câu đầu đoạn đọc (đếm tay lượt 7, máy kiểm lại): ý một ↔ đoạn một ("Earth's crust is cracked into plates…": crust, crack); ý hai ↔ đoạn hai ("The plates keep pushing, but the rocks along a fault are rough.": keep, fault, rocks); ý ba ↔ đoạn bốn ("The slip starts deep underground.": slip, starts, deep, underground). Đoạn ba (cú trượt) nối ý hai sang ý ba; đoạn năm (yếu dần, dư chấn, kẹt lại) không ghép ý chính.
+1.en: Along a crack in the ground, rocks can slide past one another.
+1.vi: Dọc một vết nứt trên mặt đất, đá có thể trượt qua nhau.
+2.en: Rough rocks grip each other, so they bend and store energy.
+2.vi: Đá sần sùi bám chặt nhau, nên chúng cong đi và tích năng lượng.
+3.en: A slip deep underground sends out waves, and the ground shakes.
+3.vi: Một cú trượt sâu dưới lòng đất phát sóng ra, và mặt đất rung lên.
+> K1–K16 (SK-136, 08/12): bậc viết lại chữ; trước trượt ≈ 6/16 (K1, K5, K8, K14, K15, K16: đoạn đọc không có câu hỏi dẫn, thiếu dòng trục, ý một dạng "A fault is …", năm từ in đậm, đoạn ba bốn sự kiện và hai số) → sau 0/16; K14 = 4 (fault, friction, epicentre, seismic wave; `aftershock` bỏ khỏi bài, tên đá và hang, hố, thung lũng ở q1 chỉ là lựa chọn ảnh quen, không phải thẻ từ); K8: ba ý EN 12 · 11 · 11 từ, không thuật ngữ; K10: mọi câu dựa trên đoạn đọc hoặc `recall_from`; K13: mọi giải thích có "so/because" hoặc so sánh (cây thước, gợn sóng); K16: một số mỗi đoạn hoặc không số (đoạn một "mountain range" làm mốc độ dài).
+> Từ cụ thể tới trừu tượng: vết nứt thấy được → vì sao đá kẹt rồi cong → cú trượt, sóng lan ra. Ý chính không có thuật ngữ; tên đứt gãy, ma sát, sóng địa chấn đứng sau lời tả ở đoạn đọc.
+> Ghép với **câu đầu** mỗi đoạn (đếm tay, máy kiểm lại bằng `validate --key-points`): ý một ↔ đoạn một ("Cracks run through the ground.": crack, ground); ý hai ↔ đoạn hai ("Rough rocks on both sides grip each other.": rough, rock, grip, each, other); ý ba ↔ đoạn bốn ("The slip starts deep underground.": slip, deep, underground; đoạn năm "As they pass, the ground shakes." chỉ chung ground, shake, nên đoạn bốn hơn một từ, sát ngưỡng). Đoạn ba, năm không ghép ý chính.
 
 ## Khởi động
 
 > Hai câu `true_false`, một Đúng một Sai, DOK một. w1 ôn bài 4 (động đất phần lớn xảy ra nơi các mảng gặp nhau), w2 ôn bài 2 (các mảng luôn chuyển động chậm; nền cho đoạn hai "the plates keep pushing"). Giãn cách: bài 4 khoảng một ngày, bài 2 khoảng ba ngày.
+> Soát K10 (SK-136): w1 ôn bài 4, w2 ôn bài 2 (`recall_from`); hai câu DOK một, không câu "định nghĩa → tên".
 > Hình hai câu là brief mới; khi người soạn bài 2, 4 đã có hình hợp (sơ đồ mảng gặp nhau, mảng trôi), designer đổi sang "Dùng lại hình …" của bài đó và ghi vào bảng số chỗ dùng.
 
 ### w1
@@ -55,10 +56,10 @@ image.alt.vi: Hai mảng gặp nhau, có đốm sáng ở chỗ tiếp giáp
 answer: true
 hint.en: Think about where the Ring of Fire is.
 hint.vi: Em nghĩ xem Vành đai lửa nằm ở đâu.
-explanation_correct.en: Yes. Most earthquakes happen along the edges where plates meet.
-explanation_correct.vi: Đúng rồi. Phần lớn động đất xảy ra dọc theo rìa, nơi các mảng gặp nhau.
-explanation_wrong.en: It is true. Plate edges are where most earthquakes happen.
-explanation_wrong.vi: Câu này đúng. Rìa các mảng là nơi xảy ra phần lớn động đất.
+explanation_correct.en: Yes. Plates rub and push at their edges, so most earthquakes happen there.
+explanation_correct.vi: Đúng rồi. Các mảng cọ và đẩy nhau ở rìa, nên phần lớn động đất xảy ra ở đó.
+explanation_wrong.en: It is true. Plates grind at their edges, so most earthquakes start there.
+explanation_wrong.vi: Câu này đúng. Các mảng nghiến vào nhau ở rìa, nên phần lớn động đất bắt đầu ở đó.
 feedback_false.en: Plates rub and push at their edges. That is where most quakes happen.
 feedback_false.vi: Các mảng cọ và đẩy nhau ở rìa. Đó là nơi xảy ra phần lớn động đất.
 > [CẦN KIỂM] Phần lớn động đất (khoảng chín phần mười theo cách nói phổ biến của USGS) xảy ra ở ranh giới mảng; Vành đai lửa chiếm phần lớn. Nguồn (chưa mở): USGS, "Earthquake Hazards: Where do earthquakes occur?".
@@ -88,10 +89,11 @@ feedback_true.vi: Mình không cảm thấy, nhưng các mảng vẫn chuyển �
 
 ## Đọc
 
-> Năm đoạn, hai trăm từ EN (đếm tay 03/12, sửa lượt 7: bốn mươi mốt, bốn mươi, bốn mươi bảy, ba mươi bảy, ba mươi lăm), mỗi câu tối đa mười lăm từ (lượt 7 tách câu thước ở đoạn ba theo `age_words_en`; câu VI giữ nguyên để đoạn ba VI không vượt hai trăm bảy mươi ký tự). Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 240 · 226 · 255 · 210 · 205, dài nhất đoạn ba khoảng hai trăm năm mươi lăm. VI khoảng 230 · 240 · 262 · 215 · 205, dài nhất đoạn ba khoảng hai trăm sáu mươi hai. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: vỏ nứt thành mảng, trong mảng cũng có vết nứt; đứt gãy là gì → ma sát giữ, đá cong như cây thước, tích năng lượng → ma sát hết giữ nổi, đá trượt và bật lại trong vài giây: động đất; hàng rào bị tách đôi → cú trượt bắt đầu dưới sâu, tâm chấn, sóng địa chấn lan ra như gợn nước → rung mạnh gần tâm chấn, yếu dần; dư chấn; đứt gãy kẹt lại, vòng lại bắt đầu.
+> Câu hỏi trục: What makes the ground shake again and again? · Điều gì làm mặt đất rung hết lần này tới lần khác?
+> SK-136 (08/12): viết lại chữ năm đoạn theo K1–K16; ảnh, Dừng lại nghĩ, Chơi, thí nghiệm giữ. Năm đoạn, một trăm tám mươi hai từ EN (đếm tay: ba mươi sáu, ba mươi ba, bốn mươi ba, ba mươi bốn, ba mươi sáu), câu dài nhất mười hai từ. Ký tự (bỏ `**`, `{key}`, đếm tay, máy đếm lại): EN khoảng 192 · 178 · 225 · 184 · 211; VI khoảng 190 · 205 · 233 · 201 · 214, đoạn ba dài nhất (EN 225, VI 233, dưới mức soạn 245).
+> Mạch: vết nứt trong đất, vì sao đất rung (câu hỏi dẫn ở đoạn một) → đá sần sùi bám nhau, ma sát giữ, đá cong như cây thước, tích năng lượng → ma sát hết giữ nổi, đá trượt và bật lại: động đất; hàng rào bị tách → cú trượt bắt đầu sâu, tâm chấn, sóng lan ra như gợn ao → mặt đất rung, yếu dần khi ra xa, đứt gãy kẹt lại, vòng lại bắt đầu (đoạn năm trả lời câu hỏi trục, "again and again"). Nối đoạn bằng "So", "Then", "As they pass" và câu hỏi.
 > Dừng lại nghĩ sau đoạn hai: đá cứ cong mãi, khi ma sát không giữ nổi thì sao; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: fault (đoạn một), friction (đoạn hai), epicentre, seismic waves (đoạn bốn), aftershocks (đoạn năm, `extra`). "Earthquake" là từ đã biết (core Discoverer *Bề mặt Trái Đất* bài 5), không in đậm.
+> Từ in đậm: fault (đoạn một), friction (đoạn hai), epicentre, seismic waves (đoạn bốn). Mỗi từ một lần, sau lời tả. `aftershock` bỏ (K14: đoạn năm nói "the shaking fades", không dạy tên dư chấn). "Earthquake" không in đậm (từ bé đã gặp ở bài 4 và Discoverer).
 > Hình: hai ảnh thật (lớp đá lệch nhau qua một đứt gãy nhỏ; hàng rào bị đứt gãy tách đôi) và ba sơ đồ giấy cắt (hàng cây cong qua đứt gãy; mặt cắt sóng lan ra; vòng sóng yếu dần).
 
 ### read
@@ -103,20 +105,22 @@ stop.question.en: The rocks keep bending. What happens when friction can no long
 stop.question.vi: Đá cứ cong mãi. Khi ma sát không còn giữ nổi, chuyện gì sẽ xảy ra?
 
 #### paragraph read_p1
-text.en: Earth's crust is cracked into plates, and the plates have cracks too. A crack where rocks move past each other is called a **fault**. Some faults are tiny. Others run for hundreds of kilometres, in places like California and New Zealand.
-text.vi: Vỏ Trái Đất bị nứt thành các mảng, và trong các mảng cũng có vết nứt. Vết nứt nơi hai khối đá dịch chuyển dọc theo nhau gọi là đứt gãy. Có đứt gãy rất nhỏ. Có đứt gãy dài hàng trăm ki-lô-mét, như ở Ca-li-phoóc-ni-a và Niu Di-lân.
+text.en: Cracks run through the ground. Why does the ground shake? Along some cracks, rocks slide past each other. Such a crack is a **fault**. Some faults are tiny. Others are as long as a mountain range.
+text.vi: Những vết nứt chạy qua mặt đất. Vì sao mặt đất rung? Dọc theo vài vết nứt, đá hai bên trượt qua nhau. Vết nứt như thế gọi là đứt gãy. Có đứt gãy rất nhỏ. Có đứt gãy dài như cả một dãy núi.
 image.brief: [ảnh] Mặt một mẫu đá phiến bùn có các lớp mỏng xếp chồng, bị một đứt gãy nhỏ nghiêng cắt qua: các lớp bên này lệch hẳn so với lớp bên kia (thấy rõ lớp nào nối với lớp nào). Ảnh James St. John, CC BY 2.0 (ảnh USGS vách đá lệch không có bản Commons hợp lệ). Không người, không thước, không búa địa chất, không xe, không chữ (cắt bỏ nếu có). Không dùng ảnh khe nứt Thingvellir (bài 2 có thẻ `iceland_rift`). Từ khoá tìm ảnh (EN): small fault offset rock layers outcrop USGS
 image.alt.en: Rock layers broken and shifted along a crack
 image.alt.vi: Các lớp đá bị đứt và lệch nhau dọc một vết nứt
-> [CẦN KIỂM] (1) Đứt gãy là vết nứt trong đá mà hai bên đã dịch chuyển; có ở ranh giới mảng và cả bên trong mảng, từ vài xăng-ti-mét tới hàng trăm ki-lô-mét. (2) Đứt gãy San Andreas (Ca-li-phoóc-ni-a) dài khoảng một nghìn hai trăm ki-lô-mét; đứt gãy Alpine (Niu Di-lân) dài khoảng sáu trăm ki-lô-mét. Nguồn (chưa mở): USGS, "What is a fault and what are the different types?"; USGS, "San Andreas Fault"; GNS Science, "Alpine Fault". Chữ cho trẻ nói "hundreds of kilometres", không nói số. Ví dụ khắp thế giới (G5); không nêu Ai-xơ-len để khỏi trùng bài 2, bài 4.
+> [CẦN KIỂM] (1) Đứt gãy là vết nứt trong đá mà hai bên đã dịch chuyển; có ở ranh giới mảng và cả bên trong mảng, từ vài xăng-ti-mét tới hàng trăm ki-lô-mét. (2) So sánh mới (SK-136): "dài như cả một dãy núi" (đứt gãy San Andreas ở Ca-li-phoóc-ni-a dài khoảng một nghìn hai trăm ki-lô-mét, cỡ dãy An-pơ; đứt gãy Alpine ở Niu Di-lân khoảng sáu trăm ki-lô-mét); chữ không nói số, không nêu địa danh (G5, thẻ thưởng đã có San Andreas). Nguồn (chưa mở): USGS, "What is a fault and what are the different types?"; USGS, "San Andreas Fault"; GNS Science, "Alpine Fault".
+> Soát K1: câu đầu "Cracks run through the ground." là cảnh bé đã thấy (vết nứt đất), không có từ mới. K5: câu hỏi dẫn "Why does the ground shake?" ở câu hai, đoạn năm trả lời.
 
 #### paragraph read_p2
-text.en: The plates keep pushing, but the rocks along a fault are rough. **Friction** grips them, so the fault stays stuck. Instead of sliding, the rocks slowly bend. Year after year, they store more and more energy, like a bending ruler.
-text.vi: Các mảng vẫn đẩy mãi, nhưng đá dọc theo đứt gãy thì sần sùi. Lực ma sát giữ chặt chúng, nên đứt gãy bị kẹt lại. Thay vì trượt đi, đá từ từ cong lại. Năm này qua năm khác, đá tích thêm mãi năng lượng, như một cây thước đang bị uốn cong.
+text.en: Rough rocks on both sides grip each other. This grip is **friction**. The plates keep pushing, so the stuck rocks slowly bend. Year after year, they store more energy, like a bent ruler.
+text.vi: Những khối đá sần sùi hai bên bám chặt nhau. Sự bám chặt ấy là lực ma sát. Các mảng cứ đẩy, nên đá bị kẹt từ từ cong đi. Năm này qua năm khác, đá tích thêm năng lượng, như một cây thước bị uốn cong.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), mẫu `faultBlock` (khối vỏ Trái Đất nhìn chéo từ trên, cắt thành hai nửa nâu đất bởi một đường đứt gãy chạy dọc giữa khung; mặt trên phủ cỏ xanh nhạt): một hàng cây nhỏ đều nhau chạy ngang qua đứt gãy, nhưng hàng cây **cong thành hình chữ S mềm** quanh đường đứt gãy (đá đang cong, chưa trượt). Không mũi tên, không chữ, không số, không nhà, không người. Từ khoá tìm ảnh (EN): elastic rebound fault bending diagram
 image.alt.en: A row of trees bending where it crosses a fault
 image.alt.vi: Hàng cây cong đi ở chỗ chạy ngang đứt gãy
 > [CẦN KIỂM] Thuyết bật đàn hồi (elastic rebound): đá hai bên đứt gãy bị kẹt vì ma sát, biến dạng đàn hồi và tích năng lượng nhiều năm, rồi trượt đột ngột. Nguồn (chưa mở): USGS, "Earthquake Glossary: elastic rebound"; IRIS, "Elastic Rebound" (animation). So sánh cây thước nhựa uốn cong là cách dạy phổ biến; người duyệt xem.
+> Soát K1 (vòng 2, 08/12): câu đầu "Rough rocks on both sides grip each other." (bỏ `fault`, từ mới, khỏi câu đầu; vẫn nối từ đoạn một, hai bên vết nứt; ghép ý hai giữ rough, rock, grip, each, other), `friction` đứng ở câu hai sau lời tả "grip". K4: ma sát giữ, đá cong, tích năng lượng đều có cây thước. K15: ba sự kiện (bám, cong, tích năng lượng) và một câu đặt tên.
 
 #### think read_think_slip
 label.en: They suddenly slip
@@ -142,30 +146,32 @@ image.alt.vi: Dung nham phát sáng lấp đầy vết nứt
 > Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, bốn và mười từ; lựa chọn dài nhất bốn từ.
 
 #### paragraph read_p3
-text.en: At last, friction cannot hold them any longer. In a few seconds, the rocks slip and spring back. It is like letting go of a bent ruler. This sudden slip causes an earthquake. Afterwards, a fence across the fault may be split, its two halves metres apart.
-text.vi: Cuối cùng, lực ma sát không giữ nổi nữa. Chỉ trong vài giây, đá trượt đi và bật lại, như cây thước bị uốn rồi thả tay. Cú trượt đột ngột này gây ra động đất. Sau đó, hàng rào chạy ngang đứt gãy có thể bị tách đôi, hai nửa lệch nhau vài mét.
+text.en: Stuck rocks cannot bend forever. At last, friction lets go. The rocks slip and spring back in seconds. It is like letting go of a bent ruler. This sudden slip is an earthquake. A fence across the fault may end up split apart.
+text.vi: Đá bị kẹt không thể cong mãi. Cuối cùng, ma sát không giữ nổi nữa. Đá trượt đi và bật lại chỉ trong vài giây. Như thả tay khỏi cây thước đang bị uốn. Cú trượt đột ngột này là một trận động đất. Hàng rào chạy ngang đứt gãy có thể bị tách đôi.
 image.brief: [ảnh] Ảnh đen trắng năm một nghìn chín trăm linh sáu in trong tạp chí *Popular Science Monthly* tập sáu mươi chín (phạm vi công cộng): một hàng rào gỗ ở hạt Marin (Ca-li-phoóc-ni-a) bị đứt gãy cắt ngang, hai đoạn lệch nhau vài mét. Chỉ lấy nửa dưới, bỏ chú thích; xa xa còn mép vài ngôi nhà nguyên vẹn. Không người, không nhà đổ, không chữ. Cảnh tự nhiên sau động đất, không phải ảnh thảm hoạ. (Ảnh của G. K. Gilbert, USGS không có trên Commons.) Từ khoá tìm ảnh (EN): 1906 fence offset Marin Popular Science Monthly
 image.alt.en: A wooden fence split and shifted across a field
 image.alt.vi: Hàng rào gỗ bị tách đôi, lệch nhau trên đồng cỏ
-> [CẦN KIỂM] (1) Cú trượt của một trận động đất lớn thường kéo dài vài giây tới khoảng một phút; chữ nói "a few seconds" cho trường hợp phổ biến. (2) Ảnh năm một nghìn chín trăm linh sáu: hàng rào ở hạt Marin (gần Olema) lệch vài mét (con số đúng của hàng rào trong ảnh xem chú thích gốc) sau trận động đất năm một nghìn chín trăm linh sáu. Nguồn (chưa mở): *Popular Science Monthly* tập sáu mươi chín (chú thích ảnh); USGS Photographic Library, "Fence offset … 1906"; USGS, "The Great 1906 San Francisco Earthquake". Chữ cho trẻ không nêu tên trận, năm, thiệt hại (G3, không thành bài thảm hoạ).
+> [CẦN KIỂM] (1) Cú trượt của một trận động đất lớn thường kéo dài vài giây tới khoảng một phút; chữ nói "in seconds" (vài giây) cho trường hợp phổ biến. Soát K1: câu đầu "Stuck rocks cannot bend forever." trả lời Dừng lại nghĩ bằng điều bé vừa đọc. K15: ba sự kiện (ma sát buông, đá trượt và bật lại là một cú; đó là động đất; hàng rào tách) và hai câu đỡ (cây thước, câu đầu). (2) Ảnh năm một nghìn chín trăm linh sáu: hàng rào ở hạt Marin (gần Olema) lệch vài mét (con số đúng của hàng rào trong ảnh xem chú thích gốc) sau trận động đất năm một nghìn chín trăm linh sáu. Nguồn (chưa mở): *Popular Science Monthly* tập sáu mươi chín (chú thích ảnh); USGS Photographic Library, "Fence offset … 1906"; USGS, "The Great 1906 San Francisco Earthquake". Chữ cho trẻ không nêu tên trận, năm, thiệt hại (G3, không thành bài thảm hoạ).
 
 #### paragraph read_p4
-text.en: The slip starts deep underground. The point on the surface right above it is the **epicentre**. From the slip, **seismic waves**{seismic_wave} spread out in every direction, like ripples on a pond. As they pass, the ground shakes.
-text.vi: Cú trượt bắt đầu ở sâu dưới lòng đất. Điểm trên mặt đất nằm ngay phía trên chỗ đó là tâm chấn. Từ chỗ trượt, sóng địa chấn lan ra mọi phía, như những gợn sóng trên mặt ao. Sóng đi tới đâu, mặt đất rung tới đó.
+text.en: The slip starts deep underground. The spot right above it is the **epicentre**. Waves spread out from the slip in every direction. It is like ripples on a pond. We call them **seismic waves**{seismic_wave}.
+text.vi: Cú trượt bắt đầu ở sâu dưới lòng đất. Điểm trên mặt đất nằm ngay phía trên chỗ đó là tâm chấn. Sóng lan ra từ chỗ trượt, về mọi phía. Giống như gợn sóng trên mặt ao. Ta gọi chúng là sóng địa chấn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang mặt cắt khối vỏ Trái Đất (mẫu `faultBlock` nhìn ngang, các lớp đá nâu đậm dần xuống dưới): sâu ở giữa có một đốm vàng cam sáng (chỗ trượt); quanh đốm là năm sáu vòng giấy kem đồng tâm mảnh, nhạt dần ra ngoài; trên mặt đất ngay phía trên đốm có một chấm đỏ nhỏ (tâm chấn); mặt đất có đồi, cây thưa. Không mũi tên, không chữ, không số, không nhà, không người. Từ khoá tìm ảnh (EN): earthquake focus epicentre seismic waves diagram
 image.alt.en: Rings spreading from a bright spot deep underground
 image.alt.vi: Những vòng sóng lan ra từ một đốm sáng sâu dưới đất
 fact.en: The Moon has quakes too. Scientists call them moonquakes!
 fact.vi: Mặt Trăng cũng có động đất. Các nhà khoa học gọi chúng là động đất Mặt Trăng!
 > [CẦN KIỂM] (1) Tâm chấn (epicentre) là điểm trên mặt đất nằm thẳng trên chấn tiêu (hypocentre), nơi cú trượt bắt đầu. (2) Sóng địa chấn lan ra mọi phía từ chỗ trượt. (3) Máy đo của các chuyến Apollo ghi được động đất trên Mặt Trăng. Nguồn (chưa mở): USGS, "Earthquake Glossary: epicenter, seismic waves"; NASA Science, "Moonquakes". Thuật ngữ VI "tâm chấn" (epicentre), "sóng địa chấn" (seismic wave); không dạy "chấn tiêu". `fact` không trùng `fact` thẻ thưởng.
+> Soát K3: `epicentre` đứng sau lời tả "the spot right above it"; `seismic waves` đứng sau "waves spread out … like ripples on a pond". K4: gợn sóng trên ao. K15: ba sự kiện (trượt sâu, tâm chấn, sóng lan) và hai câu đỡ (gợn ao, câu đặt tên).
 
 #### paragraph read_p5
-text.en: Shaking is strongest near the epicentre and weaker farther away. Smaller **aftershocks** may follow as the rocks settle. Then the fault locks again. The plates keep pushing, and slowly, the bending starts all over again.
-text.vi: Mặt đất rung mạnh nhất gần tâm chấn và yếu dần khi ra xa. Sau đó có thể có những dư chấn nhỏ hơn, khi đá ổn định lại. Rồi đứt gãy lại bị kẹt. Các mảng vẫn tiếp tục đẩy, và đá lại từ từ cong đi, từ đầu.
+text.en: As they pass, the ground shakes. Like ripples, the shaking fades farther from the epicentre. Then the fault sticks again. The plates keep pushing. So stuck rocks bend, slip and shake the ground, again and again.
+text.vi: Sóng đi qua đâu, mặt đất rung tới đó. Như gợn sóng, rung lắc yếu dần khi ra xa tâm chấn. Rồi đứt gãy lại bị kẹt. Các mảng vẫn cứ đẩy. Vì thế đá kẹt cong lại, trượt đi và làm mặt đất rung, hết lần này tới lần khác.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), mẫu `quakeRings` (khung ngang nhìn từ trên xuống một vùng đồi cỏ xanh và rừng thưa, không nhà, không đường): chấm đỏ tâm chấn ở bên trái khung; các vòng giấy kem đồng tâm toả ra, vòng gần dày và rõ, vòng xa mảnh và mờ dần tới gần như biến mất ở mép phải. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): earthquake shaking weaker with distance rings map
 image.alt.en: Rings fading as they spread from the epicentre
 image.alt.vi: Các vòng sóng mờ dần khi lan ra từ tâm chấn
-> [CẦN KIỂM] (1) Rung lắc thường mạnh nhất gần tâm chấn và yếu dần theo khoảng cách (có ngoại lệ do loại đất). (2) Dư chấn là những trận nhỏ hơn sau trận chính, khi đá quanh đứt gãy điều chỉnh. Nguồn (chưa mở): USGS, "Aftershocks"; USGS, "Why do earthquakes cause shaking?". Đoạn này nối sang vòng "kẹt → cong → trượt" của câu hỏi mở.
+> [CẦN KIỂM] Rung lắc thường mạnh nhất gần tâm chấn và yếu dần theo khoảng cách (có ngoại lệ do loại đất). Nguồn (chưa mở): USGS, "Why do earthquakes cause shaking?". Đoạn này nối sang vòng "kẹt → cong → trượt" của câu hỏi mở. Đã bỏ ý dư chấn (SK-136, K14, K15): không in đậm `aftershock`, không câu nói trận nhỏ đến sau.
+> Soát K5: đoạn cuối trả lời câu hỏi trục ("again and again"). Soát K1: câu đầu "As they pass, the ground shakes." nối từ đoạn bốn (sóng). K15: hai sự kiện (rung yếu dần; kẹt lại, mảng vẫn đẩy) và câu đỡ (gợn sóng, câu kết).
 
 ### new_words
 id: fb05cc82-7a4a-47d8-873f-65a102c75ed3
@@ -173,7 +179,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: fault, friction, epicentre, seismic_wave, aftershock
+term_keys: fault, friction, epicentre, seismic_wave
 
 ## Chơi
 
@@ -387,16 +393,16 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Rings spreading from a bright spot deep underground
 image.alt.vi: Những vòng sóng lan ra từ một đốm sáng sâu dưới đất
-sentence.en: A crack in the crust where rocks move past each other is a {1}.
-sentence.vi: Vết nứt trên vỏ Trái Đất, nơi hai khối đá dịch chuyển dọc theo nhau, là một {1}.
+sentence.en: A crack in the ground where rocks slide past each other is a {1}.
+sentence.vi: Vết nứt trên mặt đất, nơi đá hai bên trượt qua nhau, là một {1}.
 answers: q1_fault
-hint.en: Think about the new word for a crack where rocks move.
-hint.vi: Em nghĩ tới từ mới chỉ vết nứt nơi đá dịch chuyển.
-explanation_correct.en: Yes. A fault is a crack where rocks move past each other.
-explanation_correct.vi: Đúng rồi. Đứt gãy là vết nứt nơi hai khối đá dịch chuyển dọc theo nhau.
-explanation_wrong.en: The word is fault. Rocks on each side move past each other.
-explanation_wrong.vi: Từ cần điền là đứt gãy. Đá ở hai bên dịch chuyển dọc theo nhau.
-> Câu Từ mới (SK-047): ô trống là từ core `fault`; câu không chứa gốc từ. Bốn thẻ danh từ số ít bắt đầu bằng phụ âm (mạo từ "a" không lộ đáp án), cùng là ảnh chụp. Câu mười bốn từ. Hình câu hỏi app ẩn.
+hint.en: Think about the crack that opened the first paragraph.
+hint.vi: Em nghĩ tới vết nứt ở đoạn mở đầu nhé.
+explanation_correct.en: Yes. Rocks on each side of a fault slide past each other.
+explanation_correct.vi: Đúng rồi. Đá ở hai bên đứt gãy trượt qua nhau.
+explanation_wrong.en: The word is fault. Rocks on each side of it slide past each other.
+explanation_wrong.vi: Từ cần điền là đứt gãy. Đá ở hai bên nó trượt qua nhau.
+> Soát K10: dựa trên đoạn một. Câu Từ mới (SK-047): ô trống là từ core `fault`; câu không chứa gốc từ. Bốn thẻ danh từ số ít bắt đầu bằng phụ âm (mạo từ "a" không lộ đáp án), cùng là ảnh chụp. Câu mười bốn từ. Hình câu hỏi app ẩn. Đây là câu "định nghĩa → tên" duy nhất của bài (K11).
 
 #### bank q1_fault
 label.en: fault
@@ -451,7 +457,7 @@ explanation_wrong.en: It is true. Stuck rocks cannot slide, so they bend instead
 explanation_wrong.vi: Câu này đúng. Đá đang kẹt không trượt được, nên nó cong đi.
 feedback_false.en: The plates never stop pushing. Stuck rocks have to bend.
 feedback_false.vi: Các mảng không ngừng đẩy. Đá đang kẹt buộc phải cong đi.
-> DOK 2: áp đoạn hai (và thí nghiệm, nếu bé đã làm) vào câu khẳng định mới. Câu mười một từ.
+> Soát K10: dựa trên đoạn hai. DOK 2: áp đoạn hai (và thí nghiệm, nếu bé đã làm) vào câu khẳng định mới. Câu mười một từ.
 
 ### q3
 id: 533079c4-1675-4b78-9700-21f5ce1eb881
@@ -466,11 +472,11 @@ image.alt.vi: Các vòng sóng mờ dần khi lan ra từ tâm chấn
 answer: q3_epicentre, q3_near, q3_far, q3_very_far
 hint.en: Think about the ripples on a pond as they spread.
 hint.vi: Em nghĩ tới gợn sóng trên mặt ao khi lan ra.
-explanation_correct.en: Yes. The waves grow weaker the farther they travel from the epicentre.
-explanation_correct.vi: Đúng rồi. Sóng càng đi xa tâm chấn càng yếu.
-explanation_wrong.en: Shaking is strongest at the epicentre, then weaker and weaker farther away.
-explanation_wrong.vi: Rung mạnh nhất ở tâm chấn, rồi yếu dần, yếu dần khi ra xa.
-> DOK 2: áp đoạn năm vào một thứ tự mới. Bốn thẻ giấy cắt cùng mẫu `quakeRings` (vùng đồi nhìn từ trên, chấm đỏ tâm chấn ở mép trái), mỗi thẻ đặt **một ngôi sao vàng nhỏ** ở một khoảng cách: trên chấm đỏ, gần, xa, rất xa (mép phải). Vòng sóng quanh ngôi sao không vẽ khác nhau, để bé tự suy từ khoảng cách. Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo. Hình câu hỏi app ẩn.
+explanation_correct.en: Yes. Like ripples, the waves weaken as they travel from the epicentre.
+explanation_correct.vi: Đúng rồi. Như gợn sóng, sóng yếu đi khi đi xa tâm chấn.
+explanation_wrong.en: The waves fade like ripples, so shaking is strongest at the epicentre.
+explanation_wrong.vi: Sóng yếu dần như gợn sóng, nên rung mạnh nhất ở tâm chấn.
+> Soát K10: dựa trên đoạn năm. DOK 2: áp đoạn năm vào một thứ tự mới. Bốn thẻ giấy cắt cùng mẫu `quakeRings` (vùng đồi nhìn từ trên, chấm đỏ tâm chấn ở mép trái), mỗi thẻ đặt **một ngôi sao vàng nhỏ** ở một khoảng cách: trên chấm đỏ, gần, xa, rất xa (mép phải). Vòng sóng quanh ngôi sao không vẽ khác nhau, để bé tự suy từ khoảng cách. Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo. Hình câu hỏi app ẩn.
 
 #### item q3_epicentre
 label.en: At the epicentre
@@ -503,7 +509,7 @@ image.alt.vi: Ngôi sao vàng ở tận mép, vòng sóng gần như biến mấ
 ### q4
 id: 8100b350-11f4-4bf3-9961-5ac1caafc193
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these are true about seismic waves?
 prompt.vi: Những điều nào đúng về sóng địa chấn?
@@ -514,11 +520,11 @@ image.alt.en: Rings spreading out from a spot deep in the rock
 image.alt.vi: Vòng sóng lan ra từ một điểm sâu trong đá
 hint.en: Think about the ripples on a pond.
 hint.vi: Em nghĩ tới những gợn sóng trên mặt ao.
-explanation_correct.en: Yes. Seismic waves spread out every way and grow weaker as they go.
-explanation_correct.vi: Đúng rồi. Sóng địa chấn lan ra mọi phía và yếu dần khi đi xa.
-explanation_wrong.en: Two are true: they spread out every way, and they grow weaker.
-explanation_wrong.vi: Có hai câu đúng: sóng lan ra mọi phía, và sóng yếu dần.
-> DOK 2: gom ý đoạn bốn, năm. `multi_choice` năm lựa chọn, **hai** đáp án đúng (`_topic.md`). Ba lựa chọn sai: gió (nhầm với sóng biển), một hướng, chỉ đi trong nước (nhầm với sóng thần). Năm lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
+explanation_correct.en: Yes. Like ripples on a pond, they spread every way and fade.
+explanation_correct.vi: Đúng rồi. Như gợn sóng trên ao, sóng lan ra mọi phía và yếu dần.
+explanation_wrong.en: Two are true: they spread out every way, and they fade like ripples.
+explanation_wrong.vi: Có hai câu đúng: sóng lan ra mọi phía, và sóng yếu dần như gợn sóng.
+> Soát K10: dựa trên đoạn bốn, năm. K11 (SK-136): hai lựa chọn sai bỏ chữ "only" (trước đây cả hai đều có "only" nên lộ là sai); `version` 1 → 2 vì nhãn `q4_one_way`, `q4_water` đổi nghĩa. DOK 2: gom ý đoạn bốn, năm. `multi_choice` năm lựa chọn, **hai** đáp án đúng (`_topic.md`). Ba lựa chọn sai: gió (nhầm với sóng biển), một hướng, chỉ đi trong nước (nhầm với sóng thần). Năm lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
 
 #### option q4_spread
 correct: true
@@ -538,8 +544,8 @@ image.alt.vi: Các vòng mảnh và mờ dần khi lan ra
 
 #### option q4_wind
 correct: false
-feedback.en: Wind makes waves on water. Seismic waves start with slipping rock.
-feedback.vi: Gió tạo sóng trên mặt nước. Sóng địa chấn bắt đầu từ đá trượt.
+feedback.en: These waves start with a slip deep in the rock, not with wind.
+feedback.vi: Những sóng này bắt đầu từ một cú trượt sâu trong đá, không phải từ gió.
 label.en: The wind makes them
 label.vi: Gió tạo ra chúng
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng khung tròn nhưng nền trời xanh nhạt: vài dải giấy trắng uốn lượn (gió) thổi qua một hàng cỏ nghiêng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): wind blowing grass illustration
@@ -548,20 +554,20 @@ image.alt.vi: Gió thổi qua đám cỏ đang nghiêng
 
 #### option q4_one_way
 correct: false
-feedback.en: Like ripples on a pond, they go out every way, not just one.
-feedback.vi: Như gợn sóng trên mặt ao, sóng đi ra mọi phía, không chỉ một phía.
-label.en: They travel in only one direction
-label.vi: Chúng chỉ đi về một hướng
+feedback.en: Like ripples on a pond, they go out every way, not one way.
+feedback.vi: Như gợn sóng trên mặt ao, sóng đi ra mọi phía, không phải một phía.
+label.en: They travel in one direction
+label.vi: Chúng đi về một hướng
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng khung tròn nền nâu đất: đốm vàng cam ở mép trái, chỉ có vài nửa vòng hẹp toả về một phía bên phải như chùm sáng đèn pin. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): waves going one direction beam
 image.alt.en: Narrow ripples heading off one way only
 image.alt.vi: Những gợn hẹp chỉ toả về một phía
 
 #### option q4_water
 correct: false
-feedback.en: Seismic waves travel through solid rock, under land and sea.
-feedback.vi: Sóng địa chấn đi qua đá rắn, dưới cả đất liền và biển.
-label.en: They only travel through water
-label.vi: Chúng chỉ đi trong nước
+feedback.en: A slip in the rock starts them, so they do not need water.
+feedback.vi: Một cú trượt trong đá làm ra chúng, nên chúng không cần có nước.
+label.en: They need water to travel
+label.vi: Chúng cần có nước mới đi được
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng khung tròn nền xanh biển: vài gợn sóng trên mặt nước, không có đá. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): ripples on water surface illustration
 image.alt.en: Ripples on blue water, with no rock
 image.alt.vi: Gợn sóng trên mặt nước xanh, không có đá
@@ -582,7 +588,7 @@ explanation_correct.en: Yes. The rocks keep bending, so more and more energy is 
 explanation_correct.vi: Đúng rồi. Đá cứ cong thêm, nên năng lượng tích lại ngày càng nhiều.
 explanation_wrong.en: Pushing never stops, so the stuck rocks keep storing more energy.
 explanation_wrong.vi: Lực đẩy không bao giờ dừng, nên đá đang kẹt cứ tích thêm năng lượng.
-> DOK 3 "chọn lý do đúng nhất": suy từ đoạn hai, năm (đẩy không dừng, kẹt thì cong) sang một tình huống mới. Ba câu, chín, bốn, bốn từ. Ba lựa chọn sai mỗi cái là một ý sai hay gặp: kẹt lâu là "đã chết", đá chảy ra, đá hết cong. Bốn lựa chọn giấy cắt khung dọc 4:5 cùng mẫu `faultBlock`. Không nói "sắp có động đất lớn" (không gây sợ; chỉ nói năng lượng đang tích). Hình câu hỏi app ẩn.
+> Soát K10: dựa trên đoạn hai, năm. K11 (SK-136): nhãn `q5_dead` bỏ chữ "never" (cùng nghĩa, giữ `version`). DOK 3 "chọn lý do đúng nhất": suy từ đoạn hai, năm (đẩy không dừng, kẹt thì cong) sang một tình huống mới. Ba câu, chín, bốn, bốn từ. Ba lựa chọn sai mỗi cái là một ý sai hay gặp: kẹt lâu là "đã chết", đá chảy ra, đá hết cong. Bốn lựa chọn giấy cắt khung dọc 4:5 cùng mẫu `faultBlock`. Không nói "sắp có động đất lớn" (không gây sợ; chỉ nói năng lượng đang tích). Hình câu hỏi app ẩn.
 
 #### option q5_building
 correct: true
@@ -596,8 +602,8 @@ image.alt.vi: Hàng cây cong rất sâu qua đứt gãy đang kẹt
 correct: false
 feedback.en: A stuck fault is not finished. It is storing energy while the plates push.
 feedback.vi: Đứt gãy đang kẹt chưa "xong" đâu. Nó đang tích năng lượng trong lúc mảng đẩy.
-label.en: The fault will never move again
-label.vi: Đứt gãy sẽ không bao giờ dịch chuyển nữa
+label.en: The fault has stopped for good
+label.vi: Đứt gãy đã dừng hẳn, không dịch chuyển nữa
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng khung: hàng cây thẳng tắp, không cong, đường đứt gãy mờ gần như biến mất dưới cỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): straight tree row over faded fault line
 image.alt.en: A straight row of trees, the fault almost hidden
 image.alt.vi: Hàng cây thẳng tắp, đứt gãy gần như bị che khuất
@@ -645,17 +651,17 @@ image.alt.en: A wooden fence split and shifted across a field
 image.alt.vi: Hàng rào gỗ bị tách đôi, lệch nhau trên đồng cỏ
 hint.en: Think about what the rocks were doing for years before the slip.
 hint.vi: Em nghĩ xem nhiều năm trước cú trượt, đá đã làm gì.
-explanation_correct.en: The slip is sudden, but energy builds up in bending rocks for years first.
-explanation_correct.vi: Cú trượt thì đột ngột, nhưng trước đó năng lượng đã tích trong đá đang cong suốt nhiều năm.
-explanation_wrong.en: Before a quake, rocks bend and store energy for many years.
-explanation_wrong.vi: Trước một trận động đất, đá cong lại và tích năng lượng suốt nhiều năm.
+explanation_correct.en: The slip is sudden, but rocks bend like a ruler for years first.
+explanation_correct.vi: Cú trượt thì đột ngột, nhưng trước đó nhiều năm, đá đã cong dần như cây thước.
+explanation_wrong.en: Before a quake, rocks bend like a ruler and store energy for years.
+explanation_wrong.vi: Trước một trận động đất, đá cong như cây thước và tích năng lượng suốt nhiều năm.
 feedback_true.en: The shaking is sudden. The build-up before it is very slow.
 feedback_true.vi: Rung lắc thì đột ngột. Còn sự tích năng lượng trước đó thì rất chậm.
-> DOK 3: bắt lỗi lời Na (ý sai `quake_without_buildup`: thấy động đất bất ngờ nên nghĩ không có gì gây ra). Gợi ý trỏ thời gian trước cú trượt, không trỏ câu đầu đoạn hai. `explanation_correct` đứng một mình (thẻ ôn), mười bốn từ. Hình câu hỏi là kết quả cú trượt (không lộ đáp án).
+> Soát K10: dựa trên đoạn hai, ba. DOK 3: bắt lỗi lời Na (ý sai `quake_without_buildup`: thấy động đất bất ngờ nên nghĩ không có gì gây ra). Gợi ý trỏ thời gian trước cú trượt, không trỏ câu đầu đoạn hai. `explanation_correct` đứng một mình (thẻ ôn), mười một từ. Hình câu hỏi là kết quả cú trượt (không lộ đáp án).
 
 ## Câu hỏi mở
 
-> Câu "Vì sao…" (DOK 3): nối đoạn hai (ma sát giữ, đá cong, tích năng lượng) với đoạn ba (trượt đột ngột). Bé nói to với người lớn; không chấm, không nhập chữ (D6).
+> Soát K10: dựa trên đoạn hai, ba. Câu "Vì sao…" (DOK 3): nối đoạn hai (ma sát giữ, đá cong, tích năng lượng) với đoạn ba (trượt đột ngột). Bé nói to với người lớn; không chấm, không nhập chữ (D6).
 
 ### open
 id: 8a131b93-881c-4152-994f-5f1a5c2a2d41
@@ -690,7 +696,7 @@ text.vi: Bung ra một lần
 
 ## Từ vựng
 
-> Bốn từ core (fault, friction, epicentre, seismic wave; Scientist bốn tới năm) và một từ `extra` (aftershock). Cả năm in đậm một lần ở phần Đọc: `**fault**` (đoạn một), `**Friction**` (đoạn hai), `**epicentre**`, `**seismic waves**{seismic_wave}` (đoạn bốn), `**aftershocks**` (đoạn năm). `friction` có thể đã gặp ở chủ đề lực (Discoverer *Lực và nam châm*, nếu có); ở đây dùng cho đá, giữ core.
+> Bốn từ core (fault, friction, epicentre, seismic wave; Scientist ba tới năm). SK-136: bỏ `aftershock` (K14 sát trần bốn). Cả bốn in đậm một lần ở phần Đọc: `**fault**` (đoạn một), `**friction**` (đoạn hai), `**epicentre**`, `**seismic waves**{seismic_wave}` (đoạn bốn). `friction` có thể đã gặp ở chủ đề lực (Discoverer *Lực và nam châm*, nếu có); ở đây dùng cho đá, giữ core.
 > Từ "earthquake" là core của Discoverer *Bề mặt Trái Đất* bài 5, không lặp ở đây.
 
 ### fault
@@ -739,17 +745,6 @@ image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Rings spreading from a bright spot deep underground
 image.alt.vi: Những vòng sóng lan ra từ một đốm sáng sâu dưới đất
 
-### aftershock
-id: 395b1118-1348-4dc9-b227-332f461959fa
-tier: extra
-term.en: aftershock
-term.vi: dư chấn
-example.en: An aftershock is a smaller quake after a big one.
-example.vi: Dư chấn là trận động đất nhỏ hơn đến sau một trận lớn.
-image.brief: Dùng lại hình `read_p5`.
-image.alt.en: Rings fading as they spread from the epicentre
-image.alt.vi: Các vòng sóng mờ dần khi lan ra từ tâm chấn
-
 ## Thưởng
 
 ### san_andreas
@@ -788,7 +783,7 @@ image.alt.vi: Một rãnh dài, thẳng chạy qua đồi khô vàng
 | `read_p2` | đoạn hai, hình câu q2 (hiện) | 2 |
 | `read_p3` | đoạn ba, hình câu q6 (hiện) | 2 |
 | `read_p4` | đoạn bốn, hình câu q1 (ẩn), từ `seismic_wave` | 3 |
-| `read_p5` | đoạn năm, hình câu q3 (ẩn), từ `aftershock` | 3 |
+| `read_p5` | đoạn năm, hình câu q3 (ẩn) | 2 (SK-136: bỏ từ `aftershock`) |
 | `arrange_push` | thẻ Chơi, hình câu q5 (ẩn) | 2 |
 | `arrange_waves` | thẻ Chơi, hình câu q4 (ẩn) | 2 |
 | `q3_epicentre` | thẻ q3, từ `epicentre` | 2 |
@@ -801,12 +796,12 @@ image.alt.vi: Một rãnh dài, thẳng chạy qua đồi khô vàng
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` ×2 (w1 ôn `trai-dat-chuyen-dong/vanh-dai-lua`, w2 ôn `trai-dat-chuyen-dong/cac-mang-troi-cham`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, một `fact` ở đoạn bốn, năm từ in đậm: `**fault**`, `**Friction**`, `**epicentre**`, `**seismic waves**{seismic_wave}`, `**aftershocks**`), `word_list` (bốn core, một extra). Chơi: `arrange_board` `row` (năm ô, không ô mốc, năm thẻ bé đặt). Thí nghiệm: `home_experiment` (ba đồ dùng `book`, `string`, `rubber_band`; ba Dự đoán; bốn bước, `adult.*` ở bước một; ba Quan sát). Quiz: `fill_blank_bank` (bốn thẻ), `true_false` ×2 (q6 lời Na), `order_sequence` (bốn thẻ), `multi_choice` (năm lựa chọn, hai đúng), `single_choice` (bốn lựa chọn). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `san_andreas` (`common`, bộ `moving_earth` đề xuất).
+- **Block và format:** Khởi động `true_false` ×2 (w1 ôn `trai-dat-chuyen-dong/vanh-dai-lua`, w2 ôn `trai-dat-chuyen-dong/cac-mang-troi-cham`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, một `fact` ở đoạn bốn, bốn từ in đậm: `**fault**`, `**friction**`, `**epicentre**`, `**seismic waves**{seismic_wave}`), `word_list` (bốn core; SK-136 bỏ `aftershock`). Chơi: `arrange_board` `row` (năm ô, không ô mốc, năm thẻ bé đặt). Thí nghiệm: `home_experiment` (ba đồ dùng `book`, `string`, `rubber_band`; ba Dự đoán; bốn bước, `adult.*` ở bước một; ba Quan sát). Quiz: `fill_blank_bank` (bốn thẻ), `true_false` ×2 (q6 lời Na), `order_sequence` (bốn thẻ), `multi_choice` (năm lựa chọn, hai đúng), `single_choice` (bốn lựa chọn). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `san_andreas` (`common`, bộ `moving_earth` đề xuất).
 - **`material_id` mới `rubber_band`:** đề xuất thêm vào `rules.json › scientist.authoring.home_experiment.material_ids` (dây chun là đồ học tập phổ biến, an toàn khi không bắn vào mặt). Chưa thêm thì validate chỉ cảnh báo id lạ. Từ "rubber band" và "dây chun" không chạm danh sách cấm.
 - **Từ `friction`** có hình riêng `vocab.friction` khung 4:3 (designer 03/12), không trỏ `open` nữa.
 - **Recall:** w1, w2 trỏ slug bài 4, bài 2 theo bảng Danh sách bài (`vanh-dai-lua`, `cac-mang-troi-cham`); người soạn bài 1–4 đổi slug thì sửa ở đây.
 - **Tham chiếu:** `misconception: quake_without_buildup` (q6) → `_topic.md` (thêm 03/12, `id` trống).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 41 · 40 · 43 · 37 · 35 = 196; câu Dừng lại nghĩ mười bốn (hai câu); mục tiêu thí nghiệm 9; bước dài nhất 22 (bước một, cộng `adult`); giải thích 32; câu hỏi mở 12; câu mẫu 29; ý dài nhất bốn. Câu EN dài nhất mười lăm từ (đoạn ba câu cuối, q1 câu điền mười bốn).
+- **Số từ (đếm tay, máy đếm lại; SK-136):** năm đoạn 36 · 33 · 43 · 34 · 36 = 182; câu Dừng lại nghĩ mười bốn (hai câu); mục tiêu thí nghiệm 9; bước dài nhất 22 (bước một, cộng `adult`); giải thích 32; câu hỏi mở 13; câu mẫu 29. Câu EN đoạn đọc dài nhất mười hai từ; `explanation`, `hint`, `feedback` mỗi câu ≤ mười ba từ (q1 câu điền mười bốn).
 - **An toàn (tự rà):** đồ dùng không có chữ cấm; không kéo, không dao; người lớn kiểm nút buộc; câu `safety` nói không kéo chun về phía mặt ai; không nếm, ngửi, không chụp, quay, gửi. Không có câu "em làm gì khi động đất" (Discoverer đã dạy; G3).
-- **Giọng đọc:** VI không chữ số; nghe thử "đứt gãy", "tâm chấn", "sóng địa chấn", "dư chấn", "Ca-li-phoóc-ni-a", "Niu Di-lân", "San An-đrê-át". EN nghe thử "epicentre", "seismic", "aftershocks", "moonquakes", "New Zealand".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** crust, fault, friction, grips, epicentre, seismic, ripples, aftershocks, settle, locks, moonquakes, energy, crater, valley, rubber band, hardback.
+- **Giọng đọc:** VI không chữ số; nghe thử "đứt gãy", "tâm chấn", "sóng địa chấn", "Ca-li-phoóc-ni-a", "San An-đrê-át". EN nghe thử "epicentre", "seismic", "moonquakes".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** crust, fault, friction, grips, epicentre, seismic, ripples, locks, moonquakes, energy, crater, valley, rubber band, hardback.

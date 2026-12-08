@@ -25,18 +25,20 @@ vi: Em giải thích được khoáng vật và tinh thể là gì, và vì sao 
 > Ranh giới: Discoverer *Đá và đất* bài 2 (đá hoa cương có hạt nhìn thấy được) và bài 4 (đá sinh ra từ đá nóng chảy nguội đi) — bài này nhắc một câu rồi đào sâu (hạt là khoáng vật, khuôn bên trong, cỡ tinh thể theo tốc độ nguội). Không dạy: nguyên tử, liên kết, công thức hoá học, độ cứng.
 
 ## Ý chính
-1.en: Rocks are made of minerals, like the speckled grains in granite.
-1.vi: Đá được tạo nên từ khoáng vật, như những hạt lốm đốm trong đá hoa cương.
-2.en: Inside a crystal, tiny particles line up in a repeating pattern.
-2.vi: Bên trong tinh thể, những hạt rất nhỏ xếp hàng theo một khuôn lặp đi lặp lại.
-3.en: Crystals grow bigger, layer by layer, when they form slowly.
-3.vi: Tinh thể lớn dần từng lớp một, và càng lớn khi hình thành chậm.
-> Từ cụ thể tới trừu tượng: hạt nhìn thấy trong đá → khuôn bên trong không thấy được → vì sao tinh thể to hay nhỏ. Câu EN mười một, mười một, mười từ.
-> Ghép ý chính với **câu đầu** mỗi đoạn (máy chỉ so câu đầu; đếm tay lượt 7, máy kiểm lại): ý một ↔ đoạn một (granite, speckled/speckles); ý hai ↔ đoạn ba ("Inside crystals, tiny particles line up in a pattern.": inside, crystal, tiny, particles, line, pattern); ý ba ↔ đoạn bốn ("Crystals grow as more particles join on, layer by layer.": crystals, grow, layer). Lượt 7: gộp hai câu đầu đoạn một, đưa câu "Inside crystals…" lên đầu đoạn ba, thêm "layer by layer" vào ý ba (`key_point_picture`; trước đó máy ghép ý hai vào đoạn bốn, ý ba vào đoạn ba). Đoạn hai (khoáng vật quanh em) và năm (tinh thể lớn từ nước) không ghép ý chính.
+1.en: Most rocks are mixes of different grains.
+1.vi: Phần lớn các loại đá là hỗn hợp của nhiều loại hạt khác nhau.
+2.en: Inside a salt grain, tiny bits line up in a pattern.
+2.vi: Bên trong một hạt muối, những mẩu nhỏ xíu xếp hàng theo một khuôn.
+3.en: Crystals grow big when they have lots of time.
+3.vi: Tinh thể to lên khi có thật nhiều thời gian.
+> K1–K16 (SK-136, 08/12): bậc viết lại chữ; trước trượt ≈ 6/16 (K1, K3, K5, K8, K14, K16: đoạn một mở bằng "Look closely at granite", không câu hỏi dẫn và không dòng trục, ý một "Rocks are made of minerals", năm thuật ngữ in đậm cộng particle, hai số "thousands"/"hundreds") → sau 0/16; K14 = 3 (mineral, crystal, geode; `particle` thành "tiny bits" chữ thường, `quartz` bỏ khỏi từ vựng; tên đá và khoáng quen có ảnh granite, basalt, quartz không in đậm, không là thẻ từ, nhận ở mức bài); K8: ba ý EN 7 · 10 · 9 từ, không thuật ngữ; K10: mọi câu dựa trên đoạn đọc hoặc `recall_from`; K13: mọi giải thích có "so/because" hoặc so sánh (gạch xếp tường); K16: bài không còn số.
+> Từ cụ thể tới trừu tượng: hạt nhìn thấy trong đá → khuôn bên trong không thấy được → vì sao tinh thể to hay nhỏ.
+> Ghép với **câu đầu** mỗi đoạn (đếm tay, máy kiểm lại bằng `validate --key-points`): ý một ↔ đoạn một ("Rocks are full of speckled grains.": rock, grain); ý hai ↔ đoạn ba ("Why is a grain of salt a tiny cube?": salt, grain, tiny); ý ba ↔ đoạn năm (vòng 2: "Big grains need lots of time to grow.": big, lot, time, grow; đoạn bốn "A grain grows…" chỉ chung grow; dev đo lại). Đoạn hai (khoáng vật quanh em) và đoạn bốn (nguội nhanh, nguội chậm) không ghép ý chính.
 
 ## Khởi động
 
 > Hai câu, khác dạng, DOK một: w1 `true_false` ôn bài 5 (đá ở đứt gãy cong và tích năng lượng; giữ mạch chủ đề), w2 `single_choice` ôn Discoverer *Đá và đất* bài 4 (dung nham nguội thành đá ba-dan; nền cho đoạn bốn và câu q4, q5). Giãn cách: bài 5 khoảng một ngày; Discoverer rất xa (bé có thể chưa học, G5: gợi ý nói đủ ý).
+> Soát K10 (SK-136): w1 ôn bài 5 (`recall_from`), w2 ôn Discoverer *Đá và đất* bài 4 (`recall_from`, giữ nguyên; bốn tên đá là lựa chọn ảnh chụp, không phải thẻ từ nên máy không đếm). Hai câu DOK một, không câu "định nghĩa → tên".
 
 ### w1
 id: 5b84d8fc-3c0d-47c1-b282-fd0a9c14ca4e
@@ -120,10 +122,11 @@ image.alt.vi: Hòn đá màu trắng
 
 ## Đọc
 
-> Năm đoạn, một trăm tám mươi sáu từ EN (đếm tay 03/12, sửa lượt 7: ba mươi chín, ba mươi lăm, ba mươi tám, ba mươi tám, ba mươi sáu), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 215 · 200 · 225 · 230 · 215, dài nhất đoạn bốn khoảng hai trăm ba mươi. VI khoảng 235 · 230 · 220 · 245 · 225, dài nhất đoạn bốn khoảng hai trăm bốn mươi lăm. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: nhìn kỹ đá hoa cương thấy hạt; hạt là khoáng vật → khoáng vật quanh em (muối, ruột bút chì) → khuôn bên trong tinh thể, vì sao có mặt phẳng, cạnh thẳng → nguội chậm tinh thể lớn, nguội nhanh tinh thể nhỏ (nối bài 4, bài 7) → tinh thể cũng lớn từ nước: hốc tinh thể.
+> Câu hỏi trục: Why are some crystals big and others tiny? · Vì sao có tinh thể to, có tinh thể nhỏ xíu?
+> SK-136 (08/12): viết lại chữ năm đoạn theo K1–K16; ảnh, Dừng lại nghĩ, Chơi giữ. Năm đoạn, một trăm tám mươi bảy từ EN (đếm tay: ba mươi sáu, hai mươi tám, bốn mươi sáu, ba mươi chín, ba mươi tám), câu dài nhất mười hai từ. Ký tự (bỏ `**`, `{key}`, đếm tay, máy đếm lại): EN khoảng 199 · 144 · 224 · 217 · 214; VI khoảng 219 · 185 · 232 · 225 · 242, đoạn năm VI dài nhất (dưới mức soạn 245).
+> Mạch: đá đầy hạt lốm đốm, mỗi loại hạt là một khoáng vật → khoáng vật quanh em (muối, thạch anh, ruột bút chì) → vì sao hạt muối là khối vuông (câu hỏi dẫn): các mẩu nhỏ xếp theo khuôn như gạch xếp tường, đó là tinh thể → tinh thể lớn dần như thêm gạch; nguội chậm dưới sâu thì lớn, nguội nhanh thì nhỏ (nối bài 4, bài 7) → tinh thể to cần nhiều thời gian, nước thấm cũng làm tinh thể lớn chậm; tinh thể nhỏ có ít thời gian (đoạn năm trả lời câu hỏi trục).
 > Dừng lại nghĩ sau đoạn ba: mác-ma nguội rất chậm dưới sâu thì tinh thể thế nào; đoạn bốn trả lời. Không chấm (D6).
-> Từ in đậm: minerals (đoạn một), Quartz (đoạn hai, `extra`), crystals, particles (đoạn ba), geode (đoạn năm).
+> Từ in đậm: minerals (đoạn một), quartz (đoạn hai, vòng 2 08/12, sau lời tả "clear, pointed stone"), crystals (đoạn ba), geode (đoạn năm). Mỗi từ một lần, sau lời tả. `particle` thành "tiny bits" chữ thường (K14). K14 tay = 4 (mineral, crystal, geode, quartz). Vòng 2 sửa `rubric_lead_sentence`: đoạn hai "Some of these grains are all around you." (bỏ `minerals` khỏi câu đầu), đoạn ba "Why does a grain of salt look like a tiny cube?" (hết dạng "is a"), đoạn bốn "A grain grows as bits join on, like new bricks in a wall." (bỏ `crystals`), đoạn năm "Big grains need lots of time to grow." (bỏ `crystals`); đoạn năm đưa "Tiny ones had very little time." lên câu hai, geode đứng cuối (hết "So" nối nhầm, tester). Đoạn năm VI khoảng 234 ký tự, hết sát 242.
 > Hình: ba ảnh thật (đá hoa cương chụp gần; cụm tinh thể thạch anh; hốc tinh thể tím bổ đôi) và hai sơ đồ giấy cắt (khuôn hạt trong hạt muối; mặt cắt núi lửa với hai ô phóng to).
 
 ### read
@@ -135,28 +138,32 @@ stop.question.en: Magma cools very slowly, deep underground. What will its cryst
 stop.question.vi: Mác-ma nguội rất chậm ở sâu dưới lòng đất. Tinh thể của nó sẽ thế nào?
 
 #### paragraph read_p1
-text.en: Look closely at granite, and you will see speckles of pink, white, grey and black. They are grains of different **minerals**. A mineral is a natural solid, the same all the way through. Most rocks are mixes of minerals.
-text.vi: Nhìn kỹ một hòn đá hoa cương, em sẽ thấy những đốm hồng, trắng, xám và đen. Đó là hạt của những khoáng vật khác nhau. Khoáng vật là chất rắn tự nhiên, bên trong chỗ nào cũng giống nhau. Phần lớn các loại đá là hỗn hợp nhiều khoáng vật.
+text.en: Rocks are full of speckled grains. Granite has pink, white, grey and black ones. Most rocks are mixes of different grains. Each kind is a natural solid that was never alive. We call it a **mineral**.
+text.vi: Đá đầy những hạt lốm đốm. Đá hoa cương có hạt hồng, trắng, xám và đen. Phần lớn các loại đá là hỗn hợp của nhiều loại hạt khác nhau. Mỗi loại hạt là một chất rắn tự nhiên, chưa từng là vật sống. Ta gọi nó là khoáng vật.
 image.brief: [ảnh] Mặt đá hoa cương chụp rất gần (mặt cắt hay mặt mài), thấy rõ hạt hồng (fen-spát), trắng, xám trong (thạch anh) và đen (mi-ca, hoóc-blen), kín khung; không thước, không đồng xu, không chữ. Ảnh USGS (phạm vi công cộng) hay CC0. Từ khoá tìm ảnh (EN): granite close-up pink feldspar quartz biotite
 image.alt.en: Close-up of granite with pink, white and black grains
 image.alt.vi: Đá hoa cương chụp gần, có hạt hồng, trắng và đen
-> [CẦN KIỂM] (1) Khoáng vật: chất rắn tự nhiên, vô cơ, có thành phần hoá học xác định và cấu trúc tinh thể; chữ cho trẻ đơn giản hoá thành "a natural solid, the same all the way through". (2) Đá hoa cương chủ yếu gồm thạch anh, fen-spát, mi-ca. Nguồn (chưa mở): USGS, "What is the difference between a rock and a mineral?"; Mineralogical Society of America, "What is a mineral?". Nhắc Discoverer *Đá và đất* bài 2 (đá hoa cương có hạt) một câu, rồi đào sâu.
+> [CẦN KIỂM] (1) Khoáng vật: chất rắn tự nhiên, vô cơ, có thành phần hoá học xác định và cấu trúc tinh thể; chữ cho trẻ đơn giản hoá thành "a natural solid that was never alive" (bỏ ý "thành phần hoá học xác định"; "never alive" để q3 loại được gỗ). (2) Đá hoa cương chủ yếu gồm thạch anh, fen-spát, mi-ca. Nguồn (chưa mở): USGS, "What is the difference between a rock and a mineral?"; Mineralogical Society of America, "What is a mineral?". Nhắc Discoverer *Đá và đất* bài 2 (đá hoa cương có hạt) một câu, rồi đào sâu.
+> Soát K1: câu đầu "Rocks are full of speckled grains." là thứ bé đã thấy, không có từ mới; `granite` đứng ở câu hai (tên đá quen có ảnh, không in đậm). K3: `mineral` đứng sau lời tả "natural solid". K15: ba sự kiện (hạt hồng trắng xám đen; đá là hỗn hợp; chất rắn tự nhiên) và hai câu đỡ (câu đầu, câu đặt tên).
 
 #### paragraph read_p2
-text.en: Scientists know thousands of minerals. **Quartz** is one of the most common. You use some minerals every day. Table salt is the mineral halite. Pencil lead is mostly the mineral graphite, not lead at all.
-text.vi: Các nhà khoa học biết hàng nghìn loại khoáng vật. Thạch anh là một trong những loại phổ biến nhất. Ngày nào em cũng dùng vài loại khoáng vật. Muối ăn là khoáng vật ha-lít. Ruột bút chì phần lớn là khoáng vật than chì, chẳng có chút chì nào.
+text.en: Some of these grains are all around you. Table salt is a mineral. So is the clear, pointed stone in this photo. It is called **quartz**. Even pencil lead is mostly a mineral, not real lead.
+text.vi: Một số hạt này có ở khắp quanh em. Muối ăn là một khoáng vật. Hòn đá trong suốt, đầu nhọn trong ảnh này cũng vậy. Nó tên là thạch anh. Ngay cả ruột bút chì phần lớn cũng là khoáng vật, chứ không phải chì thật.
 image.brief: [ảnh] Một cụm tinh thể thạch anh trong suốt, nhiều đỉnh nhọn sáu mặt chĩa lên, trên nền xám nhạt; không chữ, không thước, không tay. Ảnh cụm thạch anh Ellenville, CC BY 2.0 (designer đã mở trang gốc). Từ khoá tìm ảnh (EN): clear quartz crystal cluster specimen
 image.alt.en: A cluster of clear, pointed quartz crystals
 image.alt.vi: Một cụm tinh thể thạch anh trong suốt, đầu nhọn
-> [CẦN KIỂM] (1) Hiệp hội Khoáng vật học Quốc tế công nhận hơn sáu nghìn loại khoáng vật. (2) Thạch anh là một trong những khoáng vật phổ biến nhất ở vỏ Trái Đất. (3) Muối ăn là ha-lít (natri clorua); ruột bút chì là than chì trộn đất sét, không có kim loại chì. Nguồn (chưa mở): IMA List of Minerals; USGS, "Quartz"; Mindat, "Halite", "Graphite". Chữ cho trẻ nói "thousands", không nói số. Câu "not lead at all" chơi chữ được cả hai thứ tiếng ("bút chì… chẳng có chút chì nào").
+> [CẦN KIỂM] (1) Thạch anh là một khoáng vật (phổ biến ở vỏ Trái Đất). (2) Muối ăn là ha-lít (natri clorua); ruột bút chì là than chì trộn đất sét, không có kim loại chì ("mostly a mineral" vì có trộn đất sét). Nguồn (chưa mở): USGS, "Quartz"; Mindat, "Halite", "Graphite". SK-136: bỏ tên ha-lít, than chì và ý "hàng nghìn loại" (K14, K16); chữ nói "salt", "pencil lead" bằng lời thường.
+> Soát K1: câu đầu "You meet minerals every day." dùng từ đã học ở đoạn một. K15: ba ví dụ (muối, thạch anh, ruột bút chì) và một câu đỡ (câu đầu).
 
 #### paragraph read_p3
-text.en: Inside **crystals**, tiny **particles** line up in a pattern. The same pattern repeats again and again. Most minerals form crystals like this. That is why crystals have flat faces and sharp, straight edges. Salt grains are tiny cubes.
-text.vi: Bên trong tinh thể, những hạt rất nhỏ xếp hàng theo một khuôn. Khuôn ấy lặp đi lặp lại mãi. Phần lớn khoáng vật tạo thành tinh thể như thế. Vì vậy tinh thể có mặt phẳng và cạnh thẳng, sắc. Hạt muối là những khối lập phương nhỏ xíu.
+text.en: Why does a grain of salt look like a tiny cube? Inside it, tiny bits line up in a pattern. It is like bricks stacked in a wall. Most mineral grains are built this way. We call them **crystals**. So they have flat faces and straight edges.
+text.vi: Vì sao một hạt muối trông như khối vuông nhỏ xíu? Bên trong, những mẩu nhỏ xíu xếp hàng theo một khuôn. Như những viên gạch xếp thành tường. Phần lớn hạt khoáng vật đều như thế. Ta gọi chúng là tinh thể. Nên chúng có mặt phẳng và cạnh thẳng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), mẫu `crystalZoom`, khung ngang nền kem: bên trái một hạt muối hình khối lập phương trắng trong, mặt phẳng, cạnh thẳng; một ô tròn phóng to (viền là mép giấy dày hơn, không nét viền) nối với góc hạt muối bằng một dải giấy kem mờ hình nêm; trong ô tròn là lưới hạt tròn xếp thẳng hàng, xen kẽ hai màu (hạt to xanh rêu nhạt, hạt nhỏ tím nhạt), hàng nào cũng giống hàng nào. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): salt crystal cube particle pattern diagram
 image.alt.en: A salt cube, zoomed in to particles in neat rows
 image.alt.vi: Hạt muối khối vuông, phóng to thấy các hạt nhỏ xếp hàng
 > [CẦN KIỂM] (1) Tinh thể: các nguyên tử (hay ion) xếp theo một khuôn lặp lại trong không gian ba chiều; khuôn quyết định hình dạng mặt, cạnh. (2) Ha-lít có khuôn lập phương nên hạt muối thường là khối lập phương. Nguồn (chưa mở): Mindat, "Crystal"; Smithsonian, "Mineral Sciences: crystals". Chữ cho trẻ nói "tiny particles", không nói "atoms" (Scientist chưa học nguyên tử). Hai màu hạt là natri và clo, chữ không gọi tên.
+> [CẦN KIỂM] So sánh mới (SK-136): các mẩu nhỏ xếp theo khuôn lặp lại giống những viên gạch xếp thành tường (khuôn lặp, nhưng gạch là vật lớn nhìn thấy được, còn các hạt trong tinh thể là rất nhỏ; bé không suy ra điều sai ở chỗ "xếp lặp lại").
+> Soát K1: câu đầu là câu hỏi dẫn về hạt muối, vật bé đã thấy. K3: `crystals` đứng sau lời tả "tiny bits line up in a pattern". K5: câu hỏi dẫn ở câu một. K15: ba sự kiện (mẩu nhỏ xếp theo khuôn; hạt khoáng vật đều như thế; mặt phẳng, cạnh thẳng) và ba câu đỡ (câu hỏi, gạch xếp tường, câu đặt tên).
 
 #### think read_think_big
 label.en: Big crystals
@@ -181,22 +188,25 @@ image.alt.vi: Thuỷ tinh đen bóng, không có tinh thể
 > Ba hình là kết quả, không chấm; đoạn bốn trả lời (và câu `fact` nói thuỷ tinh núi lửa). Câu hỏi hai câu, bảy và bảy từ; lựa chọn dài nhất bốn từ.
 
 #### paragraph read_p4
-text.en: Crystals grow as more particles join on, layer by layer. Magma that cools slowly, deep underground, has time to grow big crystals, like in granite. Lava that cools fast at the surface makes tiny crystals, like in basalt.
-text.vi: Tinh thể lớn dần khi thêm nhiều hạt nhỏ gắn vào, từng lớp một. Mác-ma nguội chậm ở sâu dưới lòng đất có đủ thời gian để tạo tinh thể lớn, như trong đá hoa cương. Dung nham nguội nhanh trên mặt đất tạo tinh thể nhỏ xíu, như trong đá ba-dan.
+text.en: A grain grows as bits join on, like bricks in a wall. Deep underground, magma cools slowly. Its crystals have time to grow big, as in granite. Lava cools fast on the surface. Its crystals stay tiny, as in basalt.
+text.vi: Một hạt lớn lên khi thêm mẩu nhỏ gắn vào, như thêm gạch vào tường. Mác-ma nguội chậm ở sâu dưới lòng đất. Tinh thể kịp lớn, như trong đá hoa cương. Dung nham nguội nhanh trên mặt đất. Tinh thể vẫn nhỏ xíu, như trong đá ba-dan.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang mặt cắt một ngọn núi lửa: sâu dưới đáy khung là bể mác-ma cam đỏ; một dòng dung nham chảy xuống sườn núi. Hai ô tròn phóng to (mẫu `crystalZoom`): ô cạnh bể mác-ma chứa vài tinh thể lớn góc cạnh (như `read_think_big`), ô cạnh dòng dung nham chứa đá sẫm lấm tấm hạt rất nhỏ (như `read_think_tiny`). Không mũi tên, không chữ, không số, không người. Từ khoá tìm ảnh (EN): magma chamber slow cooling big crystals lava fast cooling diagram
 image.alt.en: A volcano: big crystals deep down, tiny ones on top
 image.alt.vi: Núi lửa: tinh thể lớn ở dưới sâu, tinh thể nhỏ ở trên
-fact.en: Lava that cools in seconds becomes shiny black glass, called obsidian!
-fact.vi: Dung nham nguội chỉ trong vài giây thành thuỷ tinh đen bóng, gọi là đá vỏ chai!
-> [CẦN KIỂM] (1) Cỡ tinh thể của đá mác-ma phụ thuộc chủ yếu vào tốc độ nguội: nguội chậm dưới sâu thì hạt thô (đá hoa cương), nguội nhanh trên mặt thì hạt mịn (ba-dan). (2) Nguội cực nhanh thì thành thuỷ tinh núi lửa (obsidian, "đá vỏ chai"), gần như không có tinh thể. Nguồn (chưa mở): USGS, "Igneous rocks"; Geological Society (London), "Igneous rocks: crystal size". Đơn giản hoá: thành phần mác-ma cũng khác nhau (đá hoa cương và ba-dan khác thành phần); chữ cho trẻ chỉ nói tốc độ nguội. Người duyệt xem câu q5 và câu hỏi mở cùng đơn giản hoá này. `fact` không trùng `fact` thẻ thưởng.
+fact.en: Lava that cools in seconds makes shiny black glass, with no crystals at all!
+fact.vi: Dung nham nguội chỉ trong vài giây tạo thành thuỷ tinh đen bóng, không có tinh thể nào!
+> [CẦN KIỂM] (1) Cỡ tinh thể của đá mác-ma phụ thuộc chủ yếu vào tốc độ nguội: nguội chậm dưới sâu thì hạt thô (đá hoa cương), nguội nhanh trên mặt thì hạt mịn (ba-dan). (2) Nguội cực nhanh thì thành thuỷ tinh núi lửa (obsidian, "đá vỏ chai"), gần như không có tinh thể; SK-136: chữ `fact` không nêu tên obsidian (K14). Nguồn (chưa mở): USGS, "Igneous rocks"; Geological Society (London), "Igneous rocks: crystal size". Đơn giản hoá: thành phần mác-ma cũng khác nhau (đá hoa cương và ba-dan khác thành phần); chữ cho trẻ chỉ nói tốc độ nguội. Người duyệt xem câu q5 và câu hỏi mở cùng đơn giản hoá này. `fact` không trùng `fact` thẻ thưởng.
+> [CẦN KIỂM] So sánh mới (SK-136): tinh thể lớn lên khi thêm mẩu nhỏ gắn vào giống thêm gạch vào bức tường (nối so sánh gạch xếp tường ở đoạn ba; chỗ khác thật: tinh thể mọc từ chất lỏng hay dung dịch, không có "thợ" xếp).
+> Soát K1: câu đầu nối lại so sánh gạch ở đoạn ba. K4: "time to grow" là ý trừu tượng; kết quả bé hình dung được (đá hoa cương hạt lớn thấy rõ, đá ba-dan hạt nhỏ xíu) và đoạn năm lặp "lots of time". K15: ba sự kiện (tinh thể lớn thêm mẩu; nguội chậm thì lớn; nguội nhanh thì nhỏ) và hai câu đỡ (hai ví dụ granite, basalt). Câu EN dài nhất mười một từ.
 
 #### paragraph read_p5
-text.en: Crystals can also grow from water. Water seeping through rock carries minerals dissolved in it. In hollow spaces, the minerals slowly build crystals on the walls. A hollow rock lined with crystals is called a **geode**.
-text.vi: Tinh thể cũng có thể lớn lên từ nước. Nước thấm qua đá mang theo khoáng vật hoà tan. Trong những hốc rỗng, khoáng vật từ từ kết thành tinh thể trên vách. Hòn đá rỗng ruột có tinh thể lót bên trong gọi là hốc tinh thể.
+text.en: Big grains need lots of time to grow. Tiny ones had very little time. Water seeping through rock can grow big ones slowly. It carries minerals into hollow spaces. A hollow rock lined with crystals is a **geode**.
+text.vi: Những hạt to cần nhiều thời gian để lớn lên. Hạt nhỏ xíu chỉ có rất ít thời gian. Nước thấm qua đá cũng làm hạt to lớn lên, rất chậm. Nước mang khoáng vật vào những hốc rỗng. Hòn đá rỗng ruột có tinh thể lót bên trong là hốc tinh thể.
 image.brief: [ảnh] Một hốc tinh thể thạch anh tím bổ đôi: vỏ đá xám nâu bên ngoài, lòng rỗng lót kín tinh thể tím nhọn; nền trơn; không chữ, không tay, không bảng giá. Ảnh CC0, PD hay CC BY (Commons, bảo tàng), designer mở trang gốc. Từ khoá tìm ảnh (EN): amethyst geode cut open specimen
 image.alt.en: A rock split open, lined with purple crystals
 image.alt.vi: Hòn đá bổ đôi, lót đầy tinh thể tím
 > [CẦN KIỂM] Hốc tinh thể (geode) hình thành khi nước mang khoáng vật hoà tan thấm vào hốc rỗng trong đá (thường là bọt khí trong đá núi lửa hay hốc trong đá vôi) và kết tinh dần trên vách. Nguồn (chưa mở): USGS, "Geodes"; Smithsonian, "Geodes". Thuật ngữ VI "hốc tinh thể"; người duyệt chốt (có nơi gọi "gê-ốt").
+> Soát K5: đoạn cuối trả lời câu hỏi trục (tinh thể to cần nhiều thời gian, tinh thể nhỏ có rất ít). K3: `geode` đứng sau lời tả "hollow rock lined with crystals". K1: câu đầu nối lại kết luận đoạn bốn. K15: hai sự kiện (nước thấm làm tinh thể lớn chậm; nước mang khoáng vật vào hốc) và ba câu đỡ (câu đầu, câu đặt tên, câu kết). Đoạn bỏ cụm "dissolved" (từ lạ) và "walls".
 
 ### new_words
 id: eee91ffa-ed22-444e-a16b-ffe8a21624c9
@@ -204,7 +214,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: mineral, crystal, particle, geode, quartz
+term_keys: mineral, crystal, geode, quartz
 
 ## Chơi
 
@@ -225,8 +235,8 @@ background_image.alt.en: Five layers, each with a faint lens circle
 background_image.alt.vi: Năm tầng, tầng nào cũng có một vòng kính mờ
 messages.start.en: The granite mountain is at the top. What do you see closer up?
 messages.start.vi: Ngọn núi đá hoa cương ở trên cùng. Nhìn gần hơn, em thấy gì?
-messages.done.en: Yes! Mountain, rock, minerals, a crystal, then particles in a pattern.
-messages.done.vi: Đúng rồi! Núi, đá, khoáng vật, một tinh thể, rồi các hạt xếp theo khuôn.
+messages.done.en: Yes! Mountain, rock, minerals, a crystal, then bits in a pattern.
+messages.done.vi: Đúng rồi! Núi, đá, khoáng vật, một tinh thể, rồi các mẩu nhỏ xếp theo khuôn.
 
 #### slot arrange_s1
 answer: arrange_mountain
@@ -251,13 +261,13 @@ image.alt.en: A rounded grey granite mountain above pine trees
 image.alt.vi: Ngọn núi đá hoa cương xám tròn trên rừng thông
 
 #### card arrange_pattern
-label.en: Particles in a repeating pattern
-label.vi: Những hạt nhỏ xếp theo khuôn lặp lại
+label.en: Tiny bits in a repeating pattern
+label.vi: Những mẩu nhỏ xíu xếp theo khuôn lặp lại
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng khung vuông, nền kem: lưới hạt tròn hai màu xếp thẳng hàng (mẫu `crystalZoom`, như ô tròn `read_p3`, vẽ lại cho thẻ vuông, đổi màu hạt sang hai tông xám ngọc và kem cho thạch anh); mảnh kính lúp tròn mờ ở góc. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): crystal lattice particles pattern
 image.alt.en: Tiny round particles in neat, repeating rows
 image.alt.vi: Những hạt tròn nhỏ xếp thành hàng đều đặn
-feedback.en: Particles are the tiniest part. They sit inside a crystal.
-feedback.vi: Các hạt nhỏ là phần nhỏ nhất. Chúng nằm bên trong một tinh thể.
+feedback.en: The bits are the tiniest part. They sit inside a crystal.
+feedback.vi: Các mẩu nhỏ là phần nhỏ nhất. Chúng nằm bên trong một tinh thể.
 
 #### card arrange_grains
 label.en: Grains of different minerals
@@ -278,8 +288,8 @@ feedback.en: A mountain is built of rock. A piece of it comes next.
 feedback.vi: Ngọn núi được làm bằng đá. Một mẩu đá của nó ở ngay tầng dưới.
 
 #### card arrange_crystal
-label.en: One quartz grain: a crystal
-label.vi: Một hạt thạch anh: một tinh thể
+label.en: One mineral grain: a crystal
+label.vi: Một hạt khoáng vật: một tinh thể
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng khung vuông: một tinh thể thạch anh xám trong, sáu mặt, đầu nhọn, mặt phẳng, cạnh thẳng; mảnh kính lúp tròn mờ ở góc. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): single quartz crystal illustration
 image.alt.en: One clear, pointed crystal with flat faces
 image.alt.vi: Một tinh thể trong, đầu nhọn, có mặt phẳng
@@ -307,11 +317,11 @@ image.alt.en: A speckled lump of granite
 image.alt.vi: Một hòn đá hoa cương lốm đốm
 hint.en: Think about the speckled grains you see in granite.
 hint.vi: Em nghĩ tới những hạt lốm đốm em thấy trong đá hoa cương.
-explanation_correct.en: Yes. Most rocks are mixes of minerals.
-explanation_correct.vi: Đúng rồi. Phần lớn các loại đá là hỗn hợp khoáng vật.
+explanation_correct.en: Yes. Each grain in a rock is a mineral, so rocks are mixes of minerals.
+explanation_correct.vi: Đúng rồi. Mỗi hạt trong đá là một khoáng vật, nên đá là hỗn hợp khoáng vật.
 explanation_wrong.en: Rocks are made of minerals, like the grains in granite.
 explanation_wrong.vi: Đá được tạo nên từ khoáng vật, như những hạt trong đá hoa cương.
-> Bốn lựa chọn ảnh chụp (nền gần trơn; ảnh đất nằm trên cỏ). Hình câu hỏi app ẩn.
+> Soát K10: dựa trên đoạn một. Bốn lựa chọn ảnh chụp (nền gần trơn; ảnh đất nằm trên cỏ). Hình câu hỏi app ẩn.
 
 #### option q1_minerals
 correct: true
@@ -362,16 +372,16 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: A salt cube, zoomed in to particles in neat rows
 image.alt.vi: Hạt muối khối vuông, phóng to thấy các hạt nhỏ xếp hàng
-sentence.en: Inside a {1}, tiny particles line up in a pattern that repeats.
-sentence.vi: Bên trong một {1}, những hạt rất nhỏ xếp hàng theo một khuôn lặp lại.
+sentence.en: Inside a {1}, tiny bits line up in a pattern that repeats.
+sentence.vi: Bên trong một {1}, những mẩu rất nhỏ xếp hàng theo một khuôn lặp lại.
 answers: q2_crystal
 hint.en: Think about what gives salt grains their cube shape.
 hint.vi: Em nghĩ xem điều gì làm hạt muối có hình khối vuông.
-explanation_correct.en: Yes. A crystal's particles repeat in a pattern, giving flat faces.
-explanation_correct.vi: Đúng rồi. Các hạt trong tinh thể lặp lại theo khuôn, tạo nên những mặt phẳng.
-explanation_wrong.en: The word is crystal. Its particles repeat in a neat pattern.
-explanation_wrong.vi: Từ cần điền là tinh thể. Các hạt bên trong nó lặp lại theo một khuôn gọn gàng.
-> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `crystal`; bé chọn từ hợp với khuôn bên trong, không chỉ nhận mặt chữ. Câu không chứa gốc từ. Bốn thẻ danh từ số ít bắt đầu bằng phụ âm, cùng là ảnh chụp trên nền trơn. Hình câu hỏi app ẩn.
+explanation_correct.en: Yes. A crystal's tiny bits repeat in a pattern, so it has flat faces.
+explanation_correct.vi: Đúng rồi. Các mẩu nhỏ trong tinh thể lặp lại theo khuôn, nên nó có mặt phẳng.
+explanation_wrong.en: The word is crystal. Its tiny bits repeat in a neat pattern.
+explanation_wrong.vi: Từ cần điền là tinh thể. Các mẩu nhỏ bên trong nó lặp lại theo một khuôn gọn gàng.
+> Soát K10: dựa trên đoạn ba. Đây là câu "định nghĩa → tên" duy nhất của Quiz (K11). Câu Từ mới (SK-047), DOK 2: ô trống là từ core `crystal`; bé chọn từ hợp với khuôn bên trong, không chỉ nhận mặt chữ. Câu không chứa gốc từ. Bốn thẻ danh từ số ít bắt đầu bằng phụ âm, cùng là ảnh chụp trên nền trơn. Hình câu hỏi app ẩn.
 
 #### bank q2_crystal
 label.en: crystal
@@ -401,8 +411,8 @@ image.alt.vi: Một hòn cuội xám tròn nhẵn
 #### bank q2_bubble
 label.en: bubble
 label.vi: bong bóng
-feedback.en: A bubble is air inside a thin skin of liquid. It has no particle pattern.
-feedback.vi: Bong bóng là không khí bọc trong một lớp chất lỏng mỏng. Nó không có khuôn hạt.
+feedback.en: A bubble is air inside a thin skin of liquid. It is not a crystal.
+feedback.vi: Bong bóng là không khí bọc trong một lớp chất lỏng mỏng. Nó không phải tinh thể.
 image.brief: [ảnh] Một bong bóng xà phòng óng ánh trên nền tối trơn; không tay, không người, không chữ. Ảnh CC0. Từ khoá tìm ảnh (EN): single soap bubble dark background
 image.alt.en: A shiny soap bubble
 image.alt.vi: Một bong bóng xà phòng óng ánh
@@ -419,13 +429,13 @@ instruction.vi: Chọn tất cả đáp án đúng.
 image.brief: Dùng lại hình `arrange_grains`.
 image.alt.en: Pink, white, grey and black grains fitted together
 image.alt.vi: Hạt hồng, trắng, xám và đen ghép khít nhau
-hint.en: A mineral is natural and solid, with a crystal pattern inside.
-hint.vi: Khoáng vật là chất rắn tự nhiên, bên trong có khuôn tinh thể.
-explanation_correct.en: Yes. Salt is the mineral halite. The others are made by people.
-explanation_correct.vi: Đúng rồi. Muối là khoáng vật ha-lít. Mấy thứ kia do con người làm ra.
-explanation_wrong.en: Only the salt is a mineral. Glass, plastic and wood are not.
-explanation_wrong.vi: Chỉ có muối là khoáng vật. Thuỷ tinh, nhựa và gỗ thì không.
-> DOK 2: áp định nghĩa ở đoạn một, hai, ba vào đồ quen. `multi_choice` bốn lựa chọn, **một** đáp án đúng (`_topic.md`): bé phải xét từng lựa chọn, không biết trước số đúng. Bốn lựa chọn ảnh chụp trên nền trơn sáng. Hình câu hỏi app ẩn.
+hint.en: Think about which of these is found in nature, not made in a factory.
+hint.vi: Em nghĩ xem thứ nào có sẵn trong tự nhiên, không phải do nhà máy làm ra.
+explanation_correct.en: Yes. Table salt is a mineral. The others were made by people or trees.
+explanation_correct.vi: Đúng rồi. Muối ăn là khoáng vật. Mấy thứ kia do con người hay cây làm ra.
+explanation_wrong.en: Only salt is a mineral. People make glass and plastic, and trees grow wood.
+explanation_wrong.vi: Chỉ có muối là khoáng vật. Con người làm ra thuỷ tinh và nhựa, còn gỗ do cây mọc ra.
+> Soát K10: dựa trên đoạn hai (muối ăn là khoáng vật) và đoạn một (chất rắn tự nhiên). SK-136: bỏ tên ha-lít (K14), gợi ý đổi từ định nghĩa sang cảnh quen (K12). DOK 2: áp định nghĩa ở đoạn một, hai, ba vào đồ quen. `multi_choice` bốn lựa chọn, **một** đáp án đúng (`_topic.md`): bé phải xét từng lựa chọn, không biết trước số đúng. Bốn lựa chọn ảnh chụp trên nền trơn sáng. Hình câu hỏi app ẩn.
 
 #### option q3_salt
 correct: true
@@ -437,8 +447,8 @@ image.alt.vi: Những tinh thể muối nhỏ hình khối vuông
 
 #### option q3_glass
 correct: false
-feedback.en: Glass is made by people, and its particles have no neat pattern.
-feedback.vi: Thuỷ tinh do con người làm ra, và các hạt của nó không xếp theo khuôn.
+feedback.en: Glass is made by people. It is not found in nature.
+feedback.vi: Thuỷ tinh do con người làm ra. Nó không có sẵn trong tự nhiên.
 label.en: A glass marble
 label.vi: Một viên bi thuỷ tinh
 image.brief: [ảnh] Một viên bi thuỷ tinh trong có vân màu, trên nền trơn sáng; không chữ. Ảnh CC0. Từ khoá tìm ảnh (EN): glass marble white background
@@ -477,15 +487,15 @@ image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A volcano: big crystals deep down, tiny ones on top
 image.alt.vi: Núi lửa: tinh thể lớn ở dưới sâu, tinh thể nhỏ ở trên
 answer: false
-hint.en: Think about how much time the particles have to join on.
-hint.vi: Em nghĩ xem các hạt nhỏ có bao nhiêu thời gian để gắn vào.
+hint.en: Think about how much time the bits have to join on.
+hint.vi: Em nghĩ xem các mẩu nhỏ có bao nhiêu thời gian để gắn vào.
 explanation_correct.en: Right. Fast cooling leaves no time to grow, so the crystals stay tiny.
 explanation_correct.vi: Đúng vậy. Nguội nhanh thì không có thời gian lớn lên, nên tinh thể vẫn nhỏ xíu.
-explanation_wrong.en: It is false. Fast cooling makes tiny crystals, like in basalt.
-explanation_wrong.vi: Câu này sai. Nguội nhanh tạo tinh thể nhỏ xíu, như trong đá ba-dan.
+explanation_wrong.en: It is false. Fast cooling gives no time, so crystals stay tiny, as in basalt.
+explanation_wrong.vi: Câu này sai. Nguội nhanh không cho thời gian, nên tinh thể nhỏ xíu, như trong đá ba-dan.
 feedback_true.en: Big crystals need time. Fast-cooling lava gives them very little.
 feedback_true.vi: Tinh thể lớn cần thời gian. Dung nham nguội nhanh cho chúng rất ít thời gian.
-> DOK 2: áp đoạn bốn. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn), mười hai từ. Hình câu hỏi hiện (dạng `true_false`), là sơ đồ cả hai nơi nguội, không chỉ trỏ đáp án.
+> Soát K10: dựa trên đoạn bốn (và đoạn năm "lots of time"). DOK 2: áp đoạn bốn. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn), mười hai từ. Hình câu hỏi hiện (dạng `true_false`), là sơ đồ cả hai nơi nguội, không chỉ trỏ đáp án.
 
 ### q5
 id: 62110e55-a532-4622-a781-e52607839cfd
@@ -497,13 +507,13 @@ prompt.vi: Một hòn đá có tinh thể to bằng móng tay cái. Nhiều kh�
 image.brief: Dùng lại hình `read_think_big`.
 image.alt.en: Rock made of a few big crystals
 image.alt.vi: Đá gồm vài tinh thể lớn
-hint.en: Big crystals need lots of time. Where does melted rock cool slowest?
-hint.vi: Tinh thể lớn cần nhiều thời gian. Đá nóng chảy nguội chậm nhất ở đâu?
+hint.en: Think about how much time big crystals need to grow.
+hint.vi: Em nghĩ xem tinh thể lớn cần bao nhiêu thời gian để lớn lên.
 explanation_correct.en: Yes. Deep underground, magma cools slowly, so crystals have time to grow.
 explanation_correct.vi: Đúng rồi. Sâu dưới lòng đất, mác-ma nguội chậm, nên tinh thể có thời gian lớn lên.
-explanation_wrong.en: Big crystals mean slow cooling, and that happens deep underground.
-explanation_wrong.vi: Tinh thể lớn nghĩa là nguội chậm, và điều đó xảy ra ở sâu dưới lòng đất.
-> DOK 3 "chọn lý do đúng nhất": suy ngược từ cỡ tinh thể ra nơi hình thành (đoạn bốn). Lựa chọn sai: hai nơi nguội nhanh (sườn núi lửa, dung nham chảy xuống biển) và một nơi không có đá nóng chảy (lớp bùn: đá trầm tích, nối bài 7). Bốn lựa chọn giấy cắt khung dọc 4:5 cùng mặt cắt núi lửa và hồ, một ngôi sao vàng nhỏ đánh dấu nơi. Hình câu hỏi app ẩn.
+explanation_wrong.en: Big crystals need lots of time, so the rock cooled slowly, deep down.
+explanation_wrong.vi: Tinh thể lớn cần nhiều thời gian, nên đá nguội chậm, ở sâu dưới đất.
+> Soát K10: dựa trên đoạn bốn, năm. DOK 3 "chọn lý do đúng nhất": suy ngược từ cỡ tinh thể ra nơi hình thành (đoạn bốn). Lựa chọn sai: hai nơi nguội nhanh (sườn núi lửa, dung nham chảy xuống biển) và một nơi không có đá nóng chảy (lớp bùn: đá trầm tích, nối bài 7). Bốn lựa chọn giấy cắt khung dọc 4:5 cùng mặt cắt núi lửa và hồ, một ngôi sao vàng nhỏ đánh dấu nơi. Hình câu hỏi app ẩn.
 
 #### option q5_deep
 correct: true
@@ -573,11 +583,11 @@ explanation_wrong.en: Ordinary rocks like granite are made of crystals, and so i
 explanation_wrong.vi: Đá bình thường như đá hoa cương được tạo nên từ tinh thể, muối cũng vậy.
 feedback_true.en: Look at granite's grains: each one is a crystal. Salt grains are crystals too.
 feedback_true.vi: Nhìn những hạt trong đá hoa cương: mỗi hạt là một tinh thể. Hạt muối cũng là tinh thể.
-> DOK 3: bắt lỗi lời Na (ý sai `crystals_only_gems`: tinh thể chỉ là đá quý lấp lánh trong cửa hàng). Gợi ý trỏ hai ví dụ phản bác. `explanation_correct` đứng một mình (thẻ ôn), mười bốn từ. Hình câu hỏi là đá hoa cương bình thường (điều Na chưa đúng), không phải hốc tinh thể lấp lánh.
+> Soát K10: dựa trên đoạn một, ba. DOK 3: bắt lỗi lời Na (ý sai `crystals_only_gems`: tinh thể chỉ là đá quý lấp lánh trong cửa hàng). Gợi ý trỏ hai ví dụ phản bác. `explanation_correct` đứng một mình (thẻ ôn), mười bốn từ. Hình câu hỏi là đá hoa cương bình thường (điều Na chưa đúng), không phải hốc tinh thể lấp lánh.
 
 ## Câu hỏi mở
 
-> Câu "Vì sao…" (DOK 3): nối đoạn bốn (tốc độ nguội) với đoạn ba, bốn (tinh thể lớn dần khi hạt gắn vào). Bé nói to với người lớn; không chấm, không nhập chữ (D6).
+> Soát K10: dựa trên đoạn bốn, năm. Câu "Vì sao…" (DOK 3): nối đoạn bốn (tốc độ nguội) với đoạn bốn, năm (tinh thể lớn dần khi mẩu nhỏ gắn vào, cần nhiều thời gian). Bé nói to với người lớn; không chấm, không nhập chữ (D6).
 
 ### open
 id: a3f829ed-9aae-4c65-80a6-0bb930a73a80
@@ -611,7 +621,7 @@ text.vi: Có thời gian, tinh thể lớn lên
 
 ## Từ vựng
 
-> Bốn từ core (mineral, crystal, particle, geode; Scientist bốn tới năm) và một từ `extra` (quartz). Cả năm in đậm một lần ở phần Đọc: `**minerals**` (đoạn một), `**Quartz**` (đoạn hai), `**crystals**`, `**particles**` (đoạn ba), `**geode**` (đoạn năm). `mineral` là core ở bài Mohs của Discoverer (đã lưu kho) và `extra` ở Discoverer *Đá và đất* bài 7 ("chất khoáng"); ở đây nâng core có chủ ý với nghĩa địa chất "khoáng vật".
+> Bốn từ core (mineral, crystal, geode, quartz; vòng 2 08/12 khôi phục `quartz`). SK-136: bỏ `particle` (thành "tiny bits" chữ thường). Cả ba in đậm một lần ở phần Đọc: `**minerals**` (đoạn một), `**crystals**` (đoạn ba), `**geode**` (đoạn năm). `mineral` là core ở bài Mohs của Discoverer (đã lưu kho) và `extra` ở Discoverer *Đá và đất* bài 7 ("chất khoáng"); ở đây nâng core có chủ ý với nghĩa địa chất "khoáng vật".
 
 ### mineral
 id: 5a72cc7f-faf1-4142-8c41-59a5748119b7
@@ -635,17 +645,6 @@ image.brief: Dùng lại hình `arrange_crystal`.
 image.alt.en: One clear, pointed crystal with flat faces
 image.alt.vi: Một tinh thể trong, đầu nhọn, có mặt phẳng
 
-### particle
-id: b8481743-79e4-468a-8fc9-62e0dd200b08
-tier: core
-term.en: particle
-term.vi: hạt (rất nhỏ)
-example.en: The particles in a crystal line up in a pattern.
-example.vi: Các hạt rất nhỏ trong tinh thể xếp hàng theo một khuôn.
-image.brief: Dùng lại hình `arrange_pattern`.
-image.alt.en: Tiny round particles in neat, repeating rows
-image.alt.vi: Những hạt tròn nhỏ xếp thành hàng đều đặn
-
 ### geode
 id: bf188d62-9cb7-4b79-8eaf-814c00364505
 tier: core
@@ -660,14 +659,15 @@ image.alt.vi: Hòn đá bổ đôi, lót đầy tinh thể tím
 
 ### quartz
 id: 56731be6-4eb8-42a1-9a5e-0a284351914b
-tier: extra
+tier: core
 term.en: quartz
 term.vi: thạch anh
-example.en: Quartz crystals can be clear, white, pink or purple.
-example.vi: Tinh thể thạch anh có thể trong suốt, trắng, hồng hay tím.
-image.brief: Dùng lại hình `read_p2`.
+example.en: Quartz is clear, with flat faces and a pointed top.
+example.vi: Thạch anh trong suốt, có mặt phẳng và đầu nhọn.
+image.brief: Dùng lại hình `read_p2` (cụm thạch anh trong suốt; khung 4:3, designer gắn lại khoá `vocab.quartz`).
 image.alt.en: A cluster of clear, pointed quartz crystals
 image.alt.vi: Một cụm tinh thể thạch anh trong suốt, đầu nhọn
+> SK-136 vòng 2 (08/12, pm): khôi phục `quartz` làm từ thứ tư (schema đòi ≥ 4), giữ `id` cũ lấy từ ticket (dev pha A/content-editor F vòng 1). In đậm một lần ở đoạn hai, sau lời tả "clear, pointed stone".
 
 ## Thưởng
 
@@ -703,7 +703,7 @@ image.alt.vi: Những tinh thể trắng sữa khổng lồ bắc chéo trong ha
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
 | `read_p1` | đoạn một, hình câu q6 (hiện) | 2 |
-| `read_p2` | đoạn hai, thẻ `q2_crystal` (hiện), từ `quartz` | 3 |
+| `read_p2` | đoạn hai, thẻ `q2_crystal` (hiện) | 2 (SK-136: bỏ từ `quartz`) |
 | `read_p3` | đoạn ba, hình câu q2 (ẩn) | 2 |
 | `read_p4` | đoạn bốn, hình câu w2 (ẩn), hình câu q4 (hiện) | 3 |
 | `read_p5` | đoạn năm, từ `geode` | 2 |
@@ -711,7 +711,7 @@ image.alt.vi: Những tinh thể trắng sữa khổng lồ bắc chéo trong ha
 | `arrange_rock` | thẻ Chơi, hình câu q1 (ẩn) | 2 |
 | `arrange_grains` | thẻ Chơi, hình câu q3 (ẩn) | 2 |
 | `arrange_crystal` | thẻ Chơi, từ `crystal` | 2 |
-| `arrange_pattern` | thẻ Chơi, từ `particle` | 2 |
+| `arrange_pattern` | thẻ Chơi | 1 (SK-136: bỏ từ `particle`) |
 | `q1_minerals` | lựa chọn q1 (từ `mineral` là hình ghép riêng 4:3, cùng ba ảnh) | 1 |
 | còn lại | một chỗ | 1 |
 
@@ -719,10 +719,10 @@ image.alt.vi: Những tinh thể trắng sữa khổng lồ bắc chéo trong ha
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` (w1, ôn `trai-dat-chuyen-dong/dut-gay-va-dong-dat`), `single_choice` (w2, ôn `da-va-dat/da-sinh-ra-the-nao`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn bốn, năm từ in đậm: `**minerals**`, `**Quartz**`, `**crystals**`, `**particles**`, `**geode**`), `word_list` (bốn core, một extra). Chơi: `arrange_board` `stack` (năm tầng, `fixed: arrange_s1`, bốn thẻ bé đặt, có `background_image`). Không thí nghiệm. Quiz: `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, một đúng), `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `naica_crystals` (`common`, bộ `moving_earth` đề xuất).
+- **Block và format:** Khởi động `true_false` (w1, ôn `trai-dat-chuyen-dong/dut-gay-va-dong-dat`), `single_choice` (w2, ôn `da-va-dat/da-sinh-ra-the-nao`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn bốn, ba từ in đậm: `**minerals**`, `**crystals**`, `**geode**`), `word_list` (ba core; SK-136 bỏ `particle`, `quartz`). Chơi: `arrange_board` `stack` (năm tầng, `fixed: arrange_s1`, bốn thẻ bé đặt, có `background_image`). Không thí nghiệm. Quiz: `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, một đúng), `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `naica_crystals` (`common`, bộ `moving_earth` đề xuất).
 - **Thứ tự bài:** `order: 6` theo quyết định pm 03/12 (đổi chỗ với *Chu trình đá*); dev đổi `syllabus.json` (bài 6 *Minerals and crystals*, bài 7 *The rock cycle*).
 - **Tham chiếu:** `misconception: crystals_only_gems` (q6) → `_topic.md` (thêm 03/12, `id` trống). Ảnh mượn trỏ bài 5 chủ đề này; chép nguyên từ Discoverer *Núi lửa*, *Nhìn kỹ các loại đá*, *Đá nào cứng hơn*, *Vì sao nước biển mặn*.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 38 · 35 · 38 · 38 · 36 = 185; câu Dừng lại nghĩ mười bốn (hai câu); câu hỏi mở 14; câu mẫu 25; ý dài nhất năm. Câu EN dài nhất mười lăm từ (đoạn bốn câu hai).
+- **Số từ (đếm tay, máy đếm lại; SK-136):** năm đoạn 36 · 28 · 46 · 39 · 38 = 187; câu Dừng lại nghĩ mười bốn (hai câu); câu hỏi mở 14; câu mẫu 25; ý dài nhất mười. Câu EN đoạn đọc dài nhất mười hai từ; `explanation`, `hint`, `feedback` mỗi câu ≤ mười ba từ.
 - **An toàn (tự rà):** không thí nghiệm (không nuôi tinh thể vì cần nước nóng; không đập hốc tinh thể). Không câu nào bảo bé bổ, đập đá hay nếm muối.
-- **Giọng đọc:** VI không chữ số; nghe thử "khoáng vật", "tinh thể", "thạch anh", "ha-lít", "than chì", "mác-ma", "ba-dan", "đá vỏ chai", "hốc tinh thể", "fen-spát" (chỉ ở ghi chú). EN nghe thử "quartz", "halite", "graphite", "obsidian", "geode", "basalt", "granite".
+- **Giọng đọc:** VI không chữ số; nghe thử "khoáng vật", "tinh thể", "thạch anh", "ha-lít", "than chì", "mác-ma", "ba-dan", "đá vỏ chai", "hốc tinh thể", "fen-spát" (chỉ ở ghi chú). EN nghe thử "quartz", "geode", "basalt", "granite".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** granite, speckles, grains, mineral, natural, solid, quartz, halite, graphite, crystal, particle, pattern, cubes, magma, lava, basalt, obsidian, seeping, dissolved, hollow, geode, thumbnail.

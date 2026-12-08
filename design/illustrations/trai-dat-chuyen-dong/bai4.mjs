@@ -3,7 +3,7 @@
 // Luật: sơ đồ tượng trưng, không bờ biển thật, không châu Á/Đông Nam Á, không ngọn lửa, không chữ, không mũi tên.
 // Chạy từ gốc repo: node design/illustrations/trai-dat-chuyen-dong/bai4.mjs [--repo] [lọc]
 import {
-  R32, R52, SQ, P45, B56, T, K, LY, SC, docLight, gD, pD, cD, rect, ell, r2, rng, at, poly, mix, blob, uid,
+  Q43, R32, R52, SQ, P45, B56, T, K, LY, SC, docLight, gD, pD, cD, rect, ell, r2, rng, at, poly, mix, blob, uid,
   bandBetween, wobble, seaBand, skyBand, volcano, cone, volcanoSection, subduction, globePlates, dot, quakeRing,
   roundWin, card, rockChunk, ribbon, plate, mantleBand, leafyTree, dayCloud, dim, run,
 } from "./kit14.mjs";
@@ -15,6 +15,13 @@ const L = "vanh-dai-lua";
 function w1(hi) {
   const { W, H } = P45;
   return docLight(W, H, volcanoSection(W, H, { groundY: H * 0.5, h: H * 0.25, w: W * 0.78, hi, seed: 4 }), { seed: 3 });
+}
+
+// SK-136 (designer 08/12): từ vựng magma (khung 4:3): cùng mặt cắt núi lửa có túi đá nóng chảy của w1_magma, vẽ lại ngang
+// vì w1_magma khung 4:5 lệch khung thẻ từ vựng (×1,67).
+function magmaVocab() {
+  const { W, H } = Q43;
+  return docLight(W, H, volcanoSection(W, H, { groundY: H * 0.46, h: H * 0.3, w: W * 0.7, hi: "chamber", seed: 4 }), { seed: 3 });
 }
 
 // ---------------------------------------------------------------------------
@@ -274,17 +281,17 @@ function blockScene(kind) {
 
 // ---------------------------------------------------------------------------
 // q3: thẻ từ vuông (cùng kiểu thẻ q2_ridge bài 2: tràn khung).
-function craterCard() {
+// SK-136 (designer 08/12): thẻ q3_hill, đồi tròn phủ cỏ, một cây nhỏ trên đỉnh; cùng bầu trời và đồi xa với valleyCard.
+function hillCard() {
   const { W, H } = SQ;
-  const cx = W / 2, cy = H / 2 + 10;
-  let s = rect(-5, -5, W + 10, H + 10, "#8E8A62") + gD(rect(-5, -5, W + 10, H * 0.35, "#9E9A70", ' opacity="0.6"'), "paperCut");
-  const rand = rng(7);
-  const ring = (R, j) => Array.from({ length: 16 }, (_, i) => at(cx, cy, R * (1 - j + rand() * j * 2), i * 22.5));
-  s += gD(pD(blob(ring(400, 0.05)), "#6D655D"), "paperE") + gD(pD(blob(ring(388, 0.04)), "#8A8178"), "paperFlat");
-  s += gD(pD(blob(ring(330, 0.04)), "#A59C92", ' opacity="0.6"'), "paperCut");
-  s += gD(pD(blob(ring(250, 0.05)), "#4A3F38"), "paperFlat") + gD(pD(blob(ring(210, 0.05)), "#2E2724"), "paperCut");
-  s += gD(ell(cx + 20, cy + 30, 120, 70, "#3B322D", ' opacity="0.8"'), "paperCut");
-  return docLight(W, H, s, { seed: 4 });
+  let s = skyBand(W, H * 0.6, SC.sky) + dayCloud(W * 0.72, 150, 150, 4);
+  s += gD(pD(`M-10 ${H * 0.58} Q${W * 0.25} ${H * 0.46} ${W * 0.5} ${H * 0.56} Q${W * 0.78} ${H * 0.48} ${W + 10} ${H * 0.57} L${W + 10} ${H} L-10 ${H} Z`, "#8FAE6A"), "paperFlat");
+  const hill = `M-10 ${H * 0.9} C${W * 0.06} ${H * 0.88} ${W * 0.1} ${H * 0.4} ${W * 0.5} ${H * 0.36} C${W * 0.9} ${H * 0.4} ${W * 0.94} ${H * 0.88} ${W + 10} ${H * 0.9} L${W + 10} ${H + 10} L-10 ${H + 10} Z`;
+  s += gD(pD(hill, SC.grassDeep), "paperE") + gD(`<g transform="translate(-4 10)">${pD(hill, SC.grass)}</g>`, "paperCut");
+  const front = `M-10 ${H * 0.93} Q${W * 0.3} ${H * 0.82} ${W * 0.6} ${H * 0.9} Q${W * 0.85} ${H * 0.95} ${W + 10} ${H * 0.88} L${W + 10} ${H + 10} L-10 ${H + 10} Z`;
+  s += gD(pD(front, "#4E7A35"), "paperE") + gD(`<g transform="translate(0 8)">${pD(front, "#6F9A45")}</g>`, "paperCut");
+  s += leafyTree(W * 0.5, H * 0.4, 120, 5);
+  return docLight(W, H, s, { seed: 6 });
 }
 function valleyCard() {
   const { W, H } = SQ;
@@ -392,6 +399,7 @@ await run([
   [`${L}.w1.w1_lava`, () => w1("lava")],
   [`${L}.w1.w1_ash`, () => w1("ash")],
   [`${L}.w1.w1_sand`, () => w1("sand")],
+  [`${L}.vocab.magma`, magmaVocab],
   [`${L}.learn.read.read_p1`, readP1],
   [`${L}.learn.read.read_p2`, readP2],
   [`${L}.learn.read.read_think_ocean`, () => think("ocean")],
@@ -402,7 +410,7 @@ await run([
   ...["volcano", "chamber", "melting", "slab", "deep"].map((k) => [`${L}.arrange.arrange_${k}`, () => arrangeCard(k)]),
   ...["boundaries", "middle", "poles", "everywhere"].map((k) => [`${L}.q1.q1_${k}`, () => q1(k)]),
   ...["under", "apart", "past", "still"].map((k) => [`${L}.q2.q2_${k}`, () => blockScene(k)]),
-  [`${L}.q3.q3_crater`, craterCard],
+  [`${L}.q3.q3_hill`, hillCard],
   [`${L}.q3.q3_valley`, valleyCard],
   ...["sinking", "seawater", "apart", "dug"].map((k) => [`${L}.q5.q5_${k}`, () => q5(k)]),
   [`${L}.open_response.open`, openQ],

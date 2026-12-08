@@ -25,17 +25,20 @@ vi: Em giải thích được đá đổi từ loại này sang loại khác tro
 > G1–G5: tên bài là một quá trình tự nhiên, không người, không nước. Ví dụ khắp thế giới: núi đá hoa cương (Yosemite), Grand Canyon, đá sóng ở Arizona (thẻ thưởng). Không thí nghiệm (mô hình chu trình đá phổ biến dùng bút sáp nung chảy hay kẹo: đều cấm; chủ đề đã đủ ba thí nghiệm).
 
 ## Ý chính
-1.en: Over millions of years, rocks change from one kind into another.
-1.vi: Qua hàng triệu năm, đá đổi từ loại này sang loại khác.
-2.en: Melting, wearing away, settling in layers and squeezing keep rocks changing.
-2.vi: Nóng chảy, bị bào mòn, lắng thành lớp và bị ép làm đá cứ đổi thay.
-3.en: Heat inside Earth and moving plates keep the rock cycle going.
-3.vi: Sức nóng trong lòng Trái Đất và các mảng chuyển động giữ cho chu trình đá không dừng.
-> Từ cụ thể tới trừu tượng: ba loại đá đổi được cho nhau → các quá trình làm đá đổi → vì sao vòng không bao giờ dừng. Câu EN mười một, mười một, mười một từ.
-> Ghép ý chính với câu đầu đoạn đọc (đếm tay, máy kiểm lại): ý một ↔ đoạn một ("Over millions of years, each kind can become another."); ý hai ↔ đoạn hai, ba, bốn (melt, cools; crack, drop, settles, presses; heat and squeezing); ý ba ↔ đoạn năm ("Heat inside Earth moves the plates…").
+1.en: Over millions of years, one kind of rock can become another.
+1.vi: Qua hàng triệu năm, loại đá này có thể thành loại đá khác.
+2.en: Bits of rock settle in layers and press into new rock.
+2.vi: Mảnh đá vụn lắng thành lớp rồi bị ép thành đá mới.
+3.en: Heat inside Earth and the Sun keep the rock cycle going.
+3.vi: Sức nóng trong lòng Trái Đất và Mặt Trời giữ cho chu trình đá không dừng.
+> K1–K16 (SK-136, 08/12): bậc dựng lại (rà mẫu B2: 12/16; thêm K14 chưa chấm được; làm lại thứ tự đoạn, bỏ từ `deposition`, đổi câu q2); trước trượt 12/16 (K2 K3 K4 K5 K6 K7 K9 K11 K12 K13 K15 K16) → sau 0/16; K14 = 4 (rock cycle, igneous rock, sedimentary rock, metamorphic rock; `deposition` thành "settle", `quartzite`, `sandstone` bỏ; q2 đổi sang `sedimentary rock`; magma, lava, granite, basalt, mineral, crystal đã gặp ở bài 4, 5, 6); K8: ba ý EN 11 · 9 · 11 từ, không "X is called Y" (ý ba có `rock cycle` làm vế sau, không phải phần chính); K10: mọi câu dựa trên đoạn đọc hoặc `recall_from`; K13: mọi giải thích có "so/because" hoặc so sánh; K16: đoạn một "millions of years" kèm "too slow to watch" (mốc), các đoạn khác không số, `fact` Grand Canyon bỏ số tỉ.
+> Từ cụ thể tới trừu tượng: ba loại đá trông khác nhau, một loại thành loại khác → các quá trình làm đá đổi → vì sao vòng không bao giờ dừng, mà đá không đi một đường.
+> Vòng 2 (08/12): ý hai tách thành MỘT quá trình (K7/K9; trước là ba quá trình trong một ý): mảnh vụn lắng thành lớp rồi ép thành đá, đúng điều đoạn ba kể; "bào mòn" nằm ở câu đầu đoạn ba, "ép dưới sâu" ở đoạn bốn.
+> Ghép với câu đầu đoạn đọc (đếm tay, máy kiểm lại bằng `validate --key-points`; vòng 2 đổi câu đầu đoạn ba, năm): ý một ↔ đoạn một ("Rocks come in different kinds.": rock, kind); ý hai ↔ đoạn ba ("Then rain and ice wear rocks away into bits.": rock, bit; đoạn hai, bốn chỉ chung rock, nên ý hai SÁT ngưỡng, dev đo lại); ý ba ↔ đoạn năm ("So what keeps rocks going round the cycle?": keep, rock, cycle, go; đoạn hai "First, deep inside Earth, hot rock…" chung inside, Earth, rock = 3 nên kém một). Đoạn hai (đá nóng chảy, nguội, đá mác-ma) và đoạn bốn (đá bị vùi) không ghép ý chính.
 
 ## Khởi động
 
+> Soát K10 (SK-136): w1 ôn bài 6, w2 ôn bài 3, w3 ôn bài 5 (cả ba `recall_from`); chỉ w3 là câu "tên → định nghĩa"; cùng q2 (câu Từ mới) là hai câu "định nghĩa → tên" của cả lượt (K11 tối đa hai).
 > Ba câu, hai dạng (bài capstone ôn rộng như Scientist #1 bài 8, Scientist #2 bài 8): w1 `true_false` ôn bài 6 (tinh thể to vì nguội chậm dưới sâu; nền cho câu q5), w2 `true_false` ôn bài 3 (núi không đứng yên mãi; nền cho đoạn hai, ba), w3 `single_choice` ôn bài 5 (đứt gãy; nền cho câu hỏi mở). DOK một. w1 Đúng, w2 Sai. Giãn cách: bài 6 khoảng một ngày, bài 5 khoảng hai ngày, bài 3 khoảng bốn ngày.
 
 ### w1
@@ -143,10 +146,11 @@ image.alt.vi: Thung lũng giữa núi có con suối uốn lượn dưới đáy
 
 ## Đọc
 
-> Năm đoạn, một trăm chín mươi chín từ EN (đếm tay 03/12: bốn mươi, bốn mươi, ba mươi chín, ba mươi bảy, bốn mươi ba), mỗi câu đoạn đọc tối đa mười ba từ (câu `fact` mười lăm). Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 245 · 225 · 225 · 215 · 245, dài nhất đoạn một và năm khoảng hai trăm bốn mươi lăm. VI khoảng 220 · 220 · 205 · 250 · 240, dài nhất đoạn bốn khoảng hai trăm năm mươi. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: ba loại đá đổi được cho nhau (nhắc Discoverer) → đá nóng chảy, nguội thành đá mác-ma; mảng nâng đá lên thành núi (bài 1, 3, 4, 6) → băng, mưa làm đá vỡ, sông chở đi, lắng đọng thành lớp, ép thành đá trầm tích → bị vùi sâu, nóng và ép thành đá biến chất mà không nóng chảy; sâu hơn thì nóng chảy lại → đá đi đường tắt; sức nóng bên trong và nắng Mặt Trời giữ vòng quay.
+> Câu hỏi trục: What keeps rocks changing from one kind to another? · Điều gì giữ cho đá cứ đổi từ loại này sang loại khác?
+> SK-136 (08/12): dựng lại năm đoạn theo K1–K16 (đổi thứ tự thuật ngữ: mỗi đoạn một tên); ảnh, Dừng lại nghĩ, Chơi giữ. Năm đoạn, một trăm tám mươi chín từ EN (đếm tay: ba mươi lăm, ba mươi mốt, ba mươi chín, bốn mươi mốt, bốn mươi ba), câu dài nhất mười ba từ. Ký tự (bỏ `**`, `{key}`, đếm tay, máy đếm lại): EN khoảng 195 · 171 · 213 · 223 · 230; VI khoảng 190 · 175 · 225 · 225 · 232, đoạn năm VI dài nhất (dưới mức soạn 245).
+> Mạch: ba loại đá trông khác nhau, loại này có thể thành loại khác qua hàng triệu năm (câu hỏi dẫn ở đoạn một) → đá nóng chảy thành mác-ma, nguội thành đá mác-ma, được mảng nâng lên thành núi → mưa và băng làm đá vỡ vụn, sông chở mảnh vụn xuống hồ và biển, mảnh vụn lắng thành lớp, sức nặng ép thành đá trầm tích → bị vùi sâu, sức nóng và sức ép biến đổi đá mà không làm nó chảy; sâu hơn thì chảy lại → câu hỏi "Điều gì giữ vòng quay?" ở đầu đoạn năm: sức nóng bên trong và nắng Mặt Trời; đá không đi một đường cố định (đoạn năm trả lời câu hỏi trục). Nối đoạn bằng "First", "Then", "But", "So" (vòng 2) và câu hỏi.
 > Dừng lại nghĩ sau đoạn ba: đá trầm tích bị vùi sâu, nóng và bị ép thì sao; đoạn bốn trả lời. Không chấm (D6).
-> Từ in đậm: igneous rock, sedimentary rock, metamorphic rock, rock cycle (đoạn một), deposition (đoạn ba).
+> Từ in đậm: rock cycle (đoạn một), igneous rock (đoạn hai), sedimentary rock (đoạn ba), metamorphic rock (đoạn bốn); mỗi từ một lần, sau lời tả. `deposition` bỏ (K14): đoạn ba nói "the bits settle in layers". `quartzite`, `sandstone` bỏ.
 > Hình: hai ảnh thật (núi đá hoa cương; vách nhiều lớp của Grand Canyon) và ba sơ đồ giấy cắt (ba hòn đá ba loại; đá bị vùi dưới núi uốn thành dải; cả vòng trong một mặt cắt cảnh quan).
 
 ### read
@@ -158,30 +162,34 @@ stop.question.en: Sedimentary rock gets buried deep, where it is hot and squeeze
 stop.question.vi: Đá trầm tích bị vùi xuống sâu, nơi nóng và bị ép. Chuyện gì xảy ra?
 
 #### paragraph read_p1
-text.en: There are three kinds of rock. **Igneous rock**{igneous_rock} forms when melted rock cools. **Sedimentary rock**{sedimentary_rock} forms from layers. **Metamorphic rock**{metamorphic_rock} is changed by heat and squeezing. Over millions of years, each kind can become another. This is the **rock cycle**{rock_cycle}.
-text.vi: Có ba loại đá. Đá mác-ma hình thành khi đá nóng chảy nguội đi. Đá trầm tích hình thành từ các lớp. Đá biến chất bị sức nóng và sức ép biến đổi. Qua hàng triệu năm, loại đá nào cũng có thể thành loại khác. Đó là chu trình đá.
+text.en: Rocks come in different kinds. Some are speckled, some striped, some wavy. Can one kind turn into another? Yes, but over millions of years, too slow to watch. This slow journey is the **rock cycle**{rock_cycle}.
+text.vi: Đá có nhiều loại khác nhau. Có loại lốm đốm, có loại có sọc, có loại gợn sóng. Loại này có thể thành loại khác không? Có, nhưng phải qua hàng triệu năm, chậm tới mức không ai nhìn thấy. Hành trình chậm ấy là chu trình đá.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang nền kem: ba hòn đá cỡ bằng nhau xếp thành một vòng tròn rộng (không đường nối, không mũi tên): hòn lốm đốm hồng, trắng, đen (đá mác-ma, như hoa cương); hòn có sọc ngang theo bộ màu lớp trầm tích chung (kem, nâu nhạt, gạch); hòn có dải uốn lượn xám và trắng (đá biến chất). Không chữ, không số. Từ khoá tìm ảnh (EN): igneous sedimentary metamorphic rock samples illustration
 image.alt.en: Three rocks: speckled, striped and wavy-banded
 image.alt.vi: Ba hòn đá: lốm đốm, có sọc và có dải uốn lượn
-> [CẦN KIỂM] Ba nhóm đá và chu trình đá theo cách dạy phổ biến. Nguồn (chưa mở): USGS, "The rock cycle" (Teacher's guide); National Geographic Education, "Rock Cycle" (chỉ đọc đối chiếu); British Geological Survey, "The rock cycle". Đoạn nhắc Discoverer *Đá và đất* bài 4 (G5: bé chưa học vẫn hiểu nhờ ba câu định nghĩa ngắn).
+> [CẦN KIỂM] Ba nhóm đá và chu trình đá theo cách dạy phổ biến. Nguồn (chưa mở): USGS, "The rock cycle" (Teacher's guide); British Geological Survey, "The rock cycle". SK-136: đoạn một không còn nêu ba tên nhóm đá (mỗi tên dời về đoạn hai, ba, bốn, sau lời tả); bé chưa học Discoverer vẫn hiểu vì ba hòn đá trong ảnh và ba đoạn sau.
+> Soát K1: câu đầu "Rocks come in different kinds." là điều bé đã thấy. K3: `rock cycle` đứng sau lời tả "This slow journey". K5: câu hỏi dẫn "Can one kind turn into another?" (đoạn năm trả lời câu hỏi trục). K16: "millions of years" kèm mốc "too slow to watch" (không ai nhìn thấy). K15: hai sự kiện (loại này thành loại khác; mất hàng triệu năm) và ba câu đỡ.
 
 #### paragraph read_p2
-text.en: Deep inside Earth, rock can melt into magma. When magma cools, underground or at a volcano, it becomes igneous rock. Where plates push together, rock is lifted up into mountains. Up there, rain, ice and wind can reach it.
-text.vi: Sâu trong lòng Trái Đất, đá có thể nóng chảy thành mác-ma. Khi mác-ma nguội đi, dưới lòng đất hay ở núi lửa, nó thành đá mác-ma. Ở nơi các mảng xô vào nhau, đá bị nâng lên thành núi. Trên cao, mưa, băng và gió chạm được tới đá.
+text.en: First, deep inside Earth, hot rock can melt into magma. When magma cools, it becomes new rock. We call it **igneous rock**{igneous_rock}, like granite. Moving plates can push it up into mountains.
+text.vi: Trước hết, sâu trong lòng Trái Đất, đá nóng có thể chảy thành mác-ma. Khi mác-ma nguội đi, nó thành đá mới. Ta gọi đó là đá mác-ma, như đá hoa cương. Các mảng chuyển động có thể đẩy đá ấy lên thành núi.
 image.brief: [ảnh] Dãy Great Western Divide (Sierra Nevada) nhìn từ Moro Rock, vườn quốc gia Sequoia: những đỉnh núi đá hoa cương xám trắng lởm chởm, có tuyết, nhô trên rừng thông. Ảnh carlfbagge, Flickr CC BY 2.0; không người, không đường, không chữ. **Khác** dáng Half Dome giấy cắt của bài 6 (đây là ảnh thật). Từ khoá tìm ảnh (EN): granite peaks Sierra Nevada NPS
 image.alt.en: Grey granite peaks rising above pine forest
 image.alt.vi: Những đỉnh núi đá hoa cương xám nhô trên rừng thông
 > [CẦN KIỂM] (1) Đá hoa cương của Sierra Nevada hình thành từ mác-ma nguội sâu dưới đất, rồi bị nâng lên và lộ ra khi lớp đá phía trên bị bào mòn. (2) Đá ở manti và vỏ dưới chỉ nóng chảy ở một số nơi (bài 1: manti gần như rắn), nên chữ nói "can melt". Nguồn (chưa mở): NPS, "Yosemite: Geology"; USGS, "Geology of the Sierra Nevada". Nối bài 1 (sức nóng), bài 3 (núi nâng lên), bài 4 (núi lửa), bài 6 (đá hoa cương).
+> Soát K1: câu đầu nhắc lại mác-ma (bài 1, 4), không có từ mới. K3: `igneous rock` đứng sau lời tả "melt into magma, then cools". K15: ba sự kiện (đá nóng chảy; mác-ma nguội thành đá mới; mảng đẩy lên thành núi) và một câu đỡ (câu đặt tên kèm ví dụ hoa cương). SK-136: bỏ ý "dưới lòng đất hay ở núi lửa" và "mưa, băng, gió chạm tới đá" (dời sang câu đầu đoạn ba).
 
 #### paragraph read_p3
-text.en: Ice and rain crack the rock into bits. Rivers carry the bits away and drop them in lakes and seas. This dropping is called **deposition**. Layer settles on layer. The weight presses the bottom layers into sedimentary rock.
-text.vi: Băng và mưa làm đá nứt vỡ thành mảnh vụn. Sông mang mảnh vụn đi xa rồi thả xuống hồ và biển. Việc thả xuống ấy gọi là sự lắng đọng. Lớp này lắng lên lớp kia. Sức nặng ép các lớp dưới cùng thành đá trầm tích.
+text.en: Then rain and ice wear rocks away into bits. Rivers carry the bits to lakes and seas. There, the bits settle in layers. Like stacked books, the top layers press the bottom ones into rock. We call this **sedimentary rock**{sedimentary_rock}.
+text.vi: Rồi mưa và băng bào mòn đá thành những mảnh vụn. Sông mang mảnh vụn tới hồ và biển. Ở đó, mảnh vụn lắng thành lớp. Như chồng sách xếp cao, các lớp trên ép các lớp dưới thành đá. Ta gọi đó là đá trầm tích.
 image.brief: [ảnh] Vách hẻm núi Grand Canyon nhìn từ vành, thấy rõ nhiều lớp đá nằm ngang màu đỏ, cam, kem, xám chồng lên nhau, dòng sông nhỏ xa dưới đáy. Ảnh Flickr của NPS Grand Canyon (CC BY 2.0, không phải phạm vi công cộng; ghi credit); không người, không lan can, không chữ. Từ khoá tìm ảnh (EN): Grand Canyon rock layers NPS
 image.alt.en: Canyon walls made of many coloured rock layers
 image.alt.vi: Vách hẻm núi gồm nhiều lớp đá nhiều màu
-fact.en: The rock layers of the Grand Canyon hold nearly two billion years of Earth's story!
-fact.vi: Các lớp đá ở hẻm núi Grand Canyon giữ câu chuyện gần hai tỉ năm của Trái Đất!
-> [CẦN KIỂM] (1) Lắng đọng: vụn đá do nước, gió, băng mang đi được thả lại khi dòng chảy yếu đi; các lớp bị nén và gắn kết thành đá trầm tích. (2) Đá ở Grand Canyon có tuổi từ khoảng hai trăm bảy mươi triệu năm (trên cùng) tới khoảng một phẩy tám tỉ năm (đá biến chất ở đáy); NPS nói "nearly two billion years of geologic history". Nguồn (chưa mở): NPS, "Grand Canyon: Geology", https://www.nps.gov/grca/learn/nature/grca-geology.htm ; USGS, "Sedimentary rocks". `fact` không trùng `fact` thẻ thưởng; một câu mười lăm từ (đúng trần).
+fact.en: The rock layers of the Grand Canyon are all older than the dinosaurs!
+fact.vi: Các lớp đá ở hẻm núi Grand Canyon đều cổ hơn cả khủng long!
+> [CẦN KIỂM] (1) Lắng đọng: vụn đá do nước, gió, băng mang đi được thả lại khi dòng chảy yếu đi; các lớp bị nén và gắn kết thành đá trầm tích. (2) Đá ở Grand Canyon có tuổi từ khoảng hai trăm bảy mươi triệu năm (trên cùng) tới khoảng một phẩy tám tỉ năm (đá biến chất ở đáy); NPS nói "nearly two billion years of geologic history". SK-136: `fact` đổi sang so với khủng long (K16, bỏ số tỉ); lớp trên cùng (đá vôi Kaibab) khoảng hai trăm bảy mươi triệu năm, cổ hơn khủng long đầu tiên (khoảng hai trăm ba mươi triệu năm trước), nên "all older than the dinosaurs" đúng với mọi lớp lộ ra. Nguồn (chưa mở): NPS, "Grand Canyon: Geology", https://www.nps.gov/grca/learn/nature/grca-geology.htm ; USGS, "Sedimentary rocks". `fact` không trùng `fact` thẻ thưởng.
+> [CẦN KIỂM] So sánh mới (SK-136): lớp trên ép lớp dưới giống chồng sách xếp cao đè lên cuốn dưới cùng (chỗ giống: sức nặng chồng lên; chỗ khác thật: sách không hoá thành đá, đá trầm tích còn cần hàng triệu năm và khoáng vật gắn kết; bé không suy ra điều sai ở chỗ "sức nặng ép lớp dưới").
+> Soát K1: câu đầu "Rain and ice wear rocks away into bits." nối từ bài 3 (mưa, băng bào mòn núi), không từ mới. K3: `sedimentary rock` đứng sau lời tả. K15: ba sự kiện (sông mang mảnh vụn; mảnh vụn lắng thành lớp; lớp trên ép lớp dưới thành đá) và hai câu đỡ (câu đầu nhắc bài 3, câu đặt tên). SK-136: `deposition` thành "the bits settle in layers" (K14).
 
 #### think read_think_changes
 label.en: It changes into new rock
@@ -207,20 +215,22 @@ image.alt.vi: Các sọc phẳng, thẳng, y như trước
 > Ba hình là kết quả, không chấm; đoạn bốn trả lời. Câu hỏi hai câu, mười và hai từ; lựa chọn dài nhất năm từ.
 
 #### paragraph read_p4
-text.en: As plates move, some rock gets buried deep. There, heat and squeezing change it without melting it. It becomes metamorphic rock. Sandstone can turn into hard quartzite this way. Deeper still, rock may melt into magma again.
-text.vi: Khi các mảng chuyển động, một phần đá bị vùi xuống sâu. Ở đó, sức nóng và sức ép biến đổi đá mà không làm nó nóng chảy. Đá thành đá biến chất. Sa thạch có thể thành đá quắc-dít rất cứng theo cách này. Xuống sâu hơn nữa, đá có thể lại nóng chảy thành mác-ma.
+text.en: But some rock gets buried deep as plates move. There, heat and squeezing change it, but it does not melt. It is like pressing warm clay in your hands. We call this **metamorphic rock**{metamorphic_rock}. Deeper still, rock may melt into magma again.
+text.vi: Nhưng một phần đá bị vùi xuống sâu khi các mảng chuyển động. Ở đó, sức nóng và sức ép biến đổi đá, nhưng đá không chảy. Giống như em ấn đất sét ấm trong tay. Ta gọi đó là đá biến chất. Xuống sâu hơn nữa, đá có thể lại chảy thành mác-ma.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang mặt cắt dưới một dãy núi: trên cùng là núi; bên dưới các lớp trầm tích (bộ màu chung) bị ép xuống sâu, càng xuống càng uốn lượn thành dải xám trắng; đáy khung ánh đỏ cam (nóng), góc dưới cùng có một túi mác-ma cam đỏ nhỏ. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): metamorphism under mountain cross section diagram
 image.alt.en: Rock layers squeezed into wavy bands deep under a mountain
 image.alt.vi: Lớp đá bị ép thành dải uốn lượn sâu dưới núi
-> [CẦN KIỂM] (1) Biến chất: đá đổi khoáng vật, cấu trúc dưới nhiệt độ và áp suất cao mà vẫn ở thể rắn. (2) Sa thạch thạch anh biến chất thành quắc-dít (quartzite). Nguồn (chưa mở): British Geological Survey, "Metamorphic rocks"; USGS, "Metamorphic rocks". Ví dụ khác Discoverer (đá vôi thành đá cẩm thạch, đá bùn thành đá phiến đã dạy ở Discoverer *Đá và đất* bài 4). Thuật ngữ VI "quắc-dít" (có sách viết "quaczit"); nghe thử TTS; người duyệt chốt.
+> [CẦN KIỂM] (1) Biến chất: đá đổi khoáng vật, cấu trúc dưới nhiệt độ và áp suất cao mà vẫn ở thể rắn. (2) So sánh mới (SK-136): ấn đất sét ấm trong tay làm đất sét đổi dạng mà không chảy (chỗ giống: nóng và ép làm vật rắn đổi dạng; chỗ khác thật: đá biến chất đổi cả khoáng vật bên trong, ở nhiệt độ và áp suất rất cao). Nguồn (chưa mở): British Geological Survey, "Metamorphic rocks"; USGS, "Metamorphic rocks". SK-136: bỏ ví dụ sa thạch thành quắc-dít (tên mới, K14).
+> Soát K1: câu đầu nối từ bài 4 (mảng chuyển động, chìm xuống). K3: `metamorphic rock` đứng sau lời tả "heat and squeezing change it, but it does not melt". K4: sức nóng và sức ép bên trong có so sánh đất sét ấm. K15: ba sự kiện (bị vùi; nóng và ép làm đổi mà không chảy; sâu hơn thì chảy lại) và hai câu đỡ (đất sét, câu đặt tên). Dừng lại nghĩ sau đoạn ba: đoạn bốn trả lời.
 
 #### paragraph read_p5
-text.en: Rocks do not follow one fixed path. Igneous rock may be worn away, or melt again. Metamorphic rock may be lifted and worn into bits. What keeps it all going? Heat inside Earth moves the plates, and sunshine drives the rain and wind.
-text.vi: Đá không đi theo một đường cố định. Đá mác-ma có thể bị bào mòn, hay nóng chảy lại. Đá biến chất có thể bị nâng lên rồi vỡ vụn. Điều gì giữ cho vòng cứ quay? Sức nóng trong lòng Trái Đất làm các mảng chuyển động, còn nắng Mặt Trời tạo ra mưa và gió.
+text.en: So what keeps rocks going round the cycle? Heat inside Earth moves the plates. Sunshine drives the rain and wind. Rocks do not follow one fixed path. Igneous rock may be worn away, or melt again. Metamorphic rock may be worn into bits.
+text.vi: Vậy điều gì giữ cho đá cứ quay vòng? Sức nóng trong lòng Trái Đất làm các mảng chuyển động. Nắng Mặt Trời tạo ra mưa và gió. Đá không đi theo một đường cố định. Đá mác-ma có thể bị bào mòn, hay nóng chảy lại. Đá biến chất có thể vỡ vụn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), mẫu `rockCycleScene` khung ngang, một mặt cắt cảnh quan đủ các chặng: bên trái một núi lửa nhỏ có dòng dung nham, giữa là dãy núi xám, một con sông chảy từ núi ra biển ở bên phải; dưới đáy biển các lớp trầm tích (bộ màu chung); dưới núi các lớp uốn lượn; đáy khung ánh đỏ cam với túi mác-ma. Mặt Trời vàng ở góc trên, một đám mây xám có mưa trên núi. Không mũi tên, không đường nối, không chữ, không số. Từ khoá tìm ảnh (EN): rock cycle landscape cross section illustration
 image.alt.en: A volcano, mountains, river and sea, with layers below
 image.alt.vi: Núi lửa, dãy núi, sông và biển, bên dưới là các lớp đá
 > [CẦN KIỂM] (1) Chu trình đá không có thứ tự cố định: đá loại nào cũng có thể bị bào mòn, biến chất hay nóng chảy. (2) Hai nguồn năng lượng: nhiệt bên trong Trái Đất (đẩy mảng, nung chảy đá) và năng lượng Mặt Trời (vòng tuần hoàn nước, gió, phong hoá). Nguồn (chưa mở): USGS, "The rock cycle"; Geological Society (London), "The rock cycle". Câu "sunshine drives the rain and wind" nối Discoverer *Sông hồ và vòng tuần hoàn nước*. Đoạn năm bác ý sai `rock_cycle_one_path` (câu q6).
+> Soát vòng 2 (08/12): K5 từ nối đầu đoạn: đoạn hai "First,", đoạn ba "Then", đoạn bốn "But", đoạn năm "So what…?" (cộng câu hỏi dẫn đoạn một). Câu đầu đoạn năm đổi thành "So what keeps rocks going round the cycle?" (bỏ `rock cycle` khỏi câu đầu, hết `rubric_lead_sentence`; vẫn chung keep, rock, cycle, go với ý ba). Trục đổi thành "What keeps rocks changing from one kind to another?" để đoạn năm trả lời trực tiếp. K6: tách "Heat inside Earth moves the plates." và "Sunshine drives the rain and wind." (mỗi câu sáu từ). Dòng cũ: câu đầu là câu hỏi trục "What keeps the rock cycle going?", đi ngay sau bốn đoạn về các chặng; trả lời ở câu hai. K5: đoạn cuối trả lời câu hỏi trục (sức nóng bên trong và nắng Mặt Trời giữ vòng quay; đá không đi một đường). K15: ba sự kiện (hai nguồn năng lượng; đá không đi một đường; hai ví dụ đường rẽ) và hai câu đỡ. SK-136: đưa câu hỏi lên đầu đoạn để khớp ý chính ba (`validate --key-points`); đoạn bốn đã nói đá biến chất có thể vỡ vụn nên bỏ "nâng lên" cho vừa khung. Không số, không từ mới.
 
 ### new_words
 id: 90a8b4dd-1939-4484-a983-d3d35b0c1c9e
@@ -228,13 +238,13 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: rock_cycle, igneous_rock, sedimentary_rock, metamorphic_rock, deposition
+term_keys: rock_cycle, igneous_rock, sedimentary_rock, metamorphic_rock
 
 ## Chơi
 
 > **Ráp hình lớn của chủ đề** `arrange_board` / `cycle` (khớp `thinking_tool: feedback_loop`): theo một hòn đá đi trọn chu trình. Sáu ô, ô một đặt sẵn (đá sâu dưới đất nóng chảy thành mác-ma; `cycle` bắt buộc ô mốc), bé đặt năm thẻ: mác-ma nguội thành đá mác-ma (bài 4, 6) → bị đẩy lên cao, đá bị bào mòn thành mảnh vụn (bài 3) → sông thả mảnh vụn thành lớp (bài này) → các lớp bị ép thành đá trầm tích (bài này) → bị vùi sâu, đá đổi thành đá biến chất (bài 1, 3) → về ô đầu (nóng chảy lại). Chế độ `check_all`.
 > Bậc 4 (`_topic.md` Lộ trình, capstone; bảng SK-081 Scientist bậc 4 "ráp hình lớn"): năm thẻ bé đặt (`arrange_card_count` bốn tới sáu), thẻ lấy ý của bài 1, 3, 4, 6 và bài này. Chỉ một thứ tự đúng: mỗi nhãn nói rõ "đầu vào" của chặng (mác-ma, đá ở trên cao, mảnh vụn, các lớp, đá bị vùi), nên chặng nào cũng chỉ nối được với chặng trước nó. Gộp "nâng lên" và "bào mòn" vào một thẻ vì đá trầm tích, đá biến chất cũng bị nâng lên (đoạn năm): thẻ "nâng lên" riêng sẽ đặt được ở hai chỗ.
-> Sáu thẻ vuông giấy cắt cùng mẫu `rockCycleScene` thu nhỏ (một kiểu hình), mỗi thẻ phóng một góc cảnh. Không trùng câu Quiz: q2 hỏi tên "lắng đọng", q4 vì sao có sọc, q5 đá hoa cương trên đỉnh núi, q6 đường tắt (đối lập có chủ ý với vòng một chiều của Chơi), không hỏi lại thứ tự vòng.
+> Sáu thẻ vuông giấy cắt cùng mẫu `rockCycleScene` thu nhỏ (một kiểu hình), mỗi thẻ phóng một góc cảnh. Không trùng câu Quiz: q2 hỏi tên đá trầm tích (từ mô tả quá trình), q4 vì sao có sọc, q5 đá hoa cương trên đỉnh núi, q6 đường tắt (đối lập có chủ ý với vòng một chiều của Chơi), không hỏi lại thứ tự vòng.
 
 ### arrange
 id: 6ee40477-7909-42f4-84f2-0f3669dbaa64
@@ -339,69 +349,69 @@ image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Three rocks: speckled, striped and wavy-banded
 image.alt.vi: Ba hòn đá: lốm đốm, có sọc và có dải uốn lượn
 answer: true
-hint.en: Think about the word "cycle".
-hint.vi: Em nghĩ tới chữ "chu trình".
-explanation_correct.en: Yes. Over millions of years, each kind of rock can become another.
-explanation_correct.vi: Đúng rồi. Qua hàng triệu năm, loại đá nào cũng có thể thành loại khác.
-explanation_wrong.en: It is true. Rocks keep changing kind in the rock cycle.
-explanation_wrong.vi: Câu này đúng. Đá cứ đổi loại trong chu trình đá.
+hint.en: Think about how long rain, heat and squeezing have to work.
+hint.vi: Em nghĩ xem mưa, sức nóng và sức ép có bao lâu để tác động.
+explanation_correct.en: Yes. Tiny changes add up, so over millions of years one kind becomes another.
+explanation_correct.vi: Đúng rồi. Những thay đổi nhỏ cộng dồn lại, nên qua hàng triệu năm loại đá này thành loại khác.
+explanation_wrong.en: It is true. Rock changes little by little, so it can become a new kind.
+explanation_wrong.vi: Câu này đúng. Đá đổi từng chút một, nên nó có thể thành loại đá mới.
 feedback_false.en: Rocks melt, wear away and get squeezed, so they keep changing.
 feedback_false.vi: Đá nóng chảy, bị bào mòn và bị ép, nên đá cứ đổi thay.
 
 ### q2
 id: b986f387-ad07-4d3f-b9fe-246b95dd0c9f
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
-prompt.en: Pick the missing word
+prompt.en: Pick the missing words
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `arrange_deposit`.
 image.alt.en: A river dropping sand in thin layers at sea
 image.alt.vi: Dòng sông thả cát thành những lớp mỏng ra biển
-sentence.en: A river slows down and drops its sand on the sea floor. This is {1}.
-sentence.vi: Một dòng sông chảy chậm lại và thả cát xuống đáy biển. Đó là {1}.
-answers: q2_deposition
-hint.en: Think about the new word for dropping bits in layers.
-hint.vi: Em nghĩ tới từ mới chỉ việc thả mảnh vụn thành từng lớp.
-explanation_correct.en: Yes. Dropping carried bits in layers is deposition.
-explanation_correct.vi: Đúng rồi. Thả mảnh vụn được mang tới thành từng lớp là sự lắng đọng.
-explanation_wrong.en: The word is deposition. Erosion carries bits away; deposition drops them.
-explanation_wrong.vi: Từ cần điền là sự lắng đọng. Xói mòn mang mảnh vụn đi; lắng đọng thả chúng xuống.
-> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `deposition`, đặt vào một tình huống mới (sông chậm lại); thẻ `erosion` là bẫy (từ Discoverer: mang đi, không thả xuống). Câu không chứa gốc từ. Bốn thẻ danh từ không đếm được, không mạo từ. Bốn thẻ ảnh chụp. Hình câu hỏi app ẩn.
+sentence.en: Settled bits get pressed into rock by the layers above. This is {1}.
+sentence.vi: Mảnh vụn đã lắng bị các lớp phía trên ép thành đá. Đó là {1}.
+answers: q2_sedimentary
+hint.en: Think about the three kinds of rock. Which one is made from bits?
+hint.vi: Em nghĩ tới ba loại đá. Loại nào được làm từ các mảnh vụn?
+explanation_correct.en: Yes. The bits came from other rock, so this is sedimentary, not igneous.
+explanation_correct.vi: Đúng rồi. Mảnh vụn đến từ đá khác, nên đây là đá trầm tích chứ không phải đá mác-ma.
+explanation_wrong.en: It is sedimentary rock, because the bits settled in layers. Igneous rock cools from magma.
+explanation_wrong.vi: Đó là đá trầm tích, vì mảnh vụn lắng thành lớp. Đá mác-ma thì nguội từ mác-ma.
+> Câu Từ mới (SK-047), DOK 2, version 2 (SK-136; đáp án đổi từ `deposition` sang `sedimentary rock`, vì `deposition` bỏ khỏi từ của bài, K14): ô trống là từ core `sedimentary rock`, đặt vào mô tả quá trình (không nhắc tên). Ba thẻ khác: hai tên nhóm đá khác (đoạn hai, bốn) và `magma` (vòng 2 08/12: thay thẻ `erosion`, K14; `magma` đã học ở bài 4, là đá nóng chảy chứ không phải một loại đá). Gợi ý vòng 2 hỏi ba loại đá, không nhắc lại vế đề; giải thích có "so/because". Câu không chứa gốc từ. Soát K10: câu dựa đoạn ba ("the bits settle in layers", "press ... into rock"). Một trong hai câu "định nghĩa → tên" của lượt (cùng w3). Hình câu hỏi app ẩn.
 
-#### bank q2_deposition
-label.en: deposition
-label.vi: sự lắng đọng
-image.brief: [ảnh] Một bãi cát, sỏi mới bồi ở chỗ dòng sông đổ ra hồ hay biển, nước nông màu nâu nhạt, thấy rõ cát lắng thành dải; chụp từ trên cao hay từ bờ; không người, không nhà, không thuyền, không chữ. Ảnh USGS, NPS hay CC0; không ảnh vệ tinh có đường bờ biển châu Á. Từ khoá tìm ảnh (EN): river mouth sandbar sediment deposit USGS
-image.alt.en: Sand piling up where a river meets the water
-image.alt.vi: Cát bồi lại ở chỗ sông đổ ra
+#### bank q2_sedimentary
+label.en: sedimentary rock
+label.vi: đá trầm tích
+image.brief: Dùng lại hình `read_p3` (vách Grand Canyon nhiều lớp).
+image.alt.en: Canyon walls made of many coloured rock layers
+image.alt.vi: Vách hẻm núi gồm nhiều lớp đá nhiều màu
 
-#### bank q2_erosion
-label.en: erosion
-label.vi: sự xói mòn
-feedback.en: Erosion carries bits away. Dropping them is a different word.
-feedback.vi: Xói mòn là mang mảnh vụn đi. Thả chúng xuống là một từ khác.
-image.brief: [ảnh] Một bờ sông đất bị nước khoét lở, vách đất trơ rễ cây; không người, không nhà, không chữ. Ảnh USGS, NRCS hay CC0. Từ khoá tìm ảnh (EN): eroding riverbank exposed roots
-image.alt.en: A riverbank worn away by water
-image.alt.vi: Bờ sông bị nước khoét lở
+#### bank q2_igneous
+label.en: igneous rock
+label.vi: đá mác-ma
+feedback.en: Igneous rock forms when magma cools, not when bits settle.
+feedback.vi: Đá mác-ma hình thành khi mác-ma nguội, không phải khi mảnh vụn lắng.
+image.brief: Dùng lại hình `read_p2` (đỉnh núi đá hoa cương).
+image.alt.en: Grey granite peaks rising above pine forest
+image.alt.vi: Những đỉnh núi đá hoa cương xám nhô trên rừng thông
 
-#### bank q2_eruption
-label.en: eruption
-label.vi: sự phun trào
-feedback.en: An eruption is a volcano sending out lava, not a river dropping sand.
-feedback.vi: Phun trào là núi lửa phun dung nham ra, không phải sông thả cát.
-image.brief: [ảnh] Một núi lửa phun dung nham và khói ở xa, cảnh tự nhiên (USGS, phạm vi công cộng, ví dụ Kilauea); không người, không nhà, không chữ. Khác ảnh núi lửa bài 4. Từ khoá tìm ảnh (EN): Kilauea eruption lava fountain USGS
-image.alt.en: A volcano sending up glowing lava
-image.alt.vi: Núi lửa phun dung nham phát sáng
+#### bank q2_metamorphic
+label.en: metamorphic rock
+label.vi: đá biến chất
+feedback.en: Metamorphic rock is old rock changed by heat and squeezing deep down.
+feedback.vi: Đá biến chất là đá cũ bị sức nóng và sức ép dưới sâu biến đổi.
+image.brief: [ảnh] Một mẫu đá biến chất có dải xám, trắng uốn lượn (đá gneiss hay đá phiến), chụp cận cảnh trên nền trơn hoặc lộ thiên; không người, không tay, không chữ. Ảnh USGS, NPS hay CC0. Từ khoá tìm ảnh (EN): banded gneiss metamorphic rock USGS
+image.alt.en: A grey and white rock with wavy bands
+image.alt.vi: Hòn đá xám trắng có dải uốn lượn
 
-#### bank q2_melting
-label.en: melting
-label.vi: sự nóng chảy
-feedback.en: Melting needs great heat deep underground. A river does not melt sand.
-feedback.vi: Nóng chảy cần sức nóng rất lớn dưới sâu. Dòng sông không làm cát nóng chảy.
-image.brief: [ảnh] Dòng dung nham bề mặt dạng dây thừng (pahoehoe) đang chảy, cận cảnh, đỏ cam rực trên đá đen (USGS, phạm vi công cộng); không người, không chữ. Từ khoá tìm ảnh (EN): pahoehoe lava flow close-up USGS
-image.alt.en: Red-hot melted rock flowing over dark rock
-image.alt.vi: Đá nóng chảy đỏ rực chảy trên đá sẫm
+#### bank q2_magma
+label.en: magma
+label.vi: mác-ma
+feedback.en: Magma is melted rock, not a kind of rock.
+feedback.vi: Mác-ma là đá nóng chảy, không phải một loại đá.
+image.brief: Dùng lại hình mác-ma đã có của chủ đề (designer chọn khoá: `vocab.magma` bài 4 hoặc `arrange_magma` của bài này; tránh `arrange_magma` nếu thẻ Chơi hiện cùng lượt). Túi hoặc dòng mác-ma cam đỏ phát sáng giữa đá sẫm; không chữ.
+image.alt.en: Glowing magma in dark rock
+image.alt.vi: Mác-ma phát sáng trong đá sẫm
 
 ### q3
 id: 5ad7e149-2211-448f-8759-bfa07fdd69f4
@@ -417,10 +427,10 @@ image.alt.en: A volcano, mountains, river and sea, with layers below
 image.alt.vi: Núi lửa, dãy núi, sông và biển, bên dưới là các lớp đá
 hint.en: Think about the paths in the rock cycle, and how long they take.
 hint.vi: Em nghĩ tới các con đường trong chu trình đá, và chúng mất bao lâu.
-explanation_correct.en: Yes. Melting, squeezing and settling in layers all make new rock.
-explanation_correct.vi: Đúng rồi. Nóng chảy, bị ép và lắng thành lớp đều tạo ra đá mới.
-explanation_wrong.en: Three are right: melting, heat and squeezing, and settling in layers.
-explanation_wrong.vi: Ba điều đúng: nóng chảy, sức nóng cùng sức ép, và lắng thành lớp.
+explanation_correct.en: Yes. Melting, squeezing and settling all change old rock, so they make new kinds.
+explanation_correct.vi: Đúng rồi. Nóng chảy, bị ép và lắng thành lớp đều làm đá cũ đổi thay, nên tạo ra loại đá mới.
+explanation_wrong.en: Melting, squeezing and settling make new kinds. Polishing only shines rock, so nothing new.
+explanation_wrong.vi: Nóng chảy, bị ép và lắng thành lớp tạo ra loại đá mới. Đánh bóng chỉ làm đá sáng lên, nên không có gì mới.
 > DOK 2: gom ý đoạn hai, ba, bốn. `multi_choice` năm lựa chọn, **ba** đáp án đúng (`_topic.md`). Hai lựa chọn sai là điều làm đá đổi bề ngoài mà không đổi loại (đánh bóng) hay quá ngắn (một buổi mưa). Năm lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
 
 #### option q3_melt
@@ -479,10 +489,10 @@ image.alt.en: Canyon walls made of many coloured rock layers
 image.alt.vi: Vách hẻm núi gồm nhiều lớp đá nhiều màu
 hint.en: Think about how the bits arrived, one load after another.
 hint.vi: Em nghĩ xem mảnh vụn đã tới thế nào, đợt này rồi đợt khác.
-explanation_correct.en: Yes. Each stripe is a layer that settled on top of the one before.
-explanation_correct.vi: Đúng rồi. Mỗi sọc là một lớp đã lắng lên trên lớp trước nó.
-explanation_wrong.en: The stripes are layers that settled one on top of another.
-explanation_wrong.vi: Các sọc là những lớp đã lắng chồng lên nhau.
+explanation_correct.en: Yes. Bits settled in layers, so each stripe is one layer.
+explanation_correct.vi: Đúng rồi. Mảnh vụn lắng thành lớp, nên mỗi sọc là một lớp.
+explanation_wrong.en: Stripes show layers, because bits settled one load after another.
+explanation_wrong.vi: Sọc là các lớp, vì mảnh vụn lắng từng đợt một.
 > DOK 2: giải thích một điều nhìn thấy bằng đoạn ba. Ba lựa chọn sai: nhầm với dung nham (đá mác-ma), tinh thể (bài 6), sọc do người vẽ. Bốn lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
 
 #### option q4_layers
@@ -535,8 +545,8 @@ image.alt.en: Grey granite peaks rising above pine forest
 image.alt.vi: Những đỉnh núi đá hoa cương xám nhô trên rừng thông
 hint.en: Think about big crystals, rising mountains and weather, together.
 hint.vi: Em nghĩ cùng lúc tới tinh thể to, núi được nâng lên và thời tiết.
-explanation_correct.en: Yes. Plates lifted the granite, and weather wore away the rock above it.
-explanation_correct.vi: Đúng rồi. Các mảng nâng đá hoa cương lên, và thời tiết bào mòn lớp đá phía trên nó.
+explanation_correct.en: Yes. Plates lifted the granite, so weather could wear away the rock above it.
+explanation_correct.vi: Đúng rồi. Các mảng nâng đá hoa cương lên, nên thời tiết mới bào mòn được lớp đá phía trên nó.
 explanation_wrong.en: Plates lifted it up. Then weather wore away the rock that covered it.
 explanation_wrong.vi: Các mảng nâng nó lên. Rồi thời tiết bào mòn lớp đá từng phủ lên nó.
 > DOK 3, câu capstone "chọn lý do đúng nhất": ghép bài 6 (tinh thể to là nguội chậm dưới sâu, nên `q5_lava` sai), bài 3 (núi được nâng lên) và bài này (bào mòn, đoạn ba) để giải thích ảnh thật ở đoạn hai. Bốn lựa chọn giấy cắt khung dọc 4:5 cùng mặt cắt một ngọn núi có khối hoa cương lốm đốm. Hình câu hỏi app ẩn.
@@ -590,8 +600,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Every rock goes round the cycle in the same order. It can't skip a step.
-statement.vi: Hòn đá nào cũng đi quanh chu trình theo đúng một thứ tự. Nó không thể bỏ qua bước nào.
+statement.en: Every rock goes round the cycle in the same order.
+statement.vi: Hòn đá nào cũng đi quanh chu trình theo đúng một thứ tự.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -601,15 +611,15 @@ answer: false
 image.brief: Dùng lại hình `arrange_worn`.
 image.alt.en: Rain and ice breaking a mountain top into bits
 image.alt.vi: Mưa và băng làm đỉnh núi vỡ thành mảnh vụn
-hint.en: Think about igneous rock that melts again, or gets worn away.
-hint.vi: Em nghĩ tới đá mác-ma lại nóng chảy, hay bị bào mòn.
-explanation_correct.en: Rocks take shortcuts. Any kind can be worn away, squeezed or melted.
-explanation_correct.vi: Đá có thể đi đường tắt. Loại đá nào cũng có thể bị bào mòn, bị ép hay nóng chảy.
-explanation_wrong.en: Rocks do not follow one fixed path. They can skip steps.
-explanation_wrong.vi: Đá không đi theo một đường cố định. Đá có thể bỏ qua các bước.
+hint.en: Think about what rain does to a mountain, and what heat does deep down.
+hint.vi: Em nghĩ xem mưa làm gì với một ngọn núi, và sức nóng làm gì ở sâu dưới đất.
+explanation_correct.en: Right. Any rock can be worn away, squeezed or melted, so rocks can skip steps.
+explanation_correct.vi: Đúng vậy. Đá nào cũng có thể bị bào mòn, bị ép hay nóng chảy, nên đá có thể bỏ qua bước.
+explanation_wrong.en: Not always. Heat and rain can change any rock, so it can skip steps.
+explanation_wrong.vi: Không phải lúc nào cũng vậy. Sức nóng và mưa có thể làm đổi bất kỳ loại đá nào, nên nó có thể bỏ qua bước.
 feedback_true.en: The game showed one path. Real rocks can take many different paths.
 feedback_true.vi: Trò chơi chỉ cho thấy một con đường. Đá thật có thể đi nhiều đường khác nhau.
-> DOK 3: bắt lỗi lời Na (ý sai `rock_cycle_one_path`; Chơi vừa ráp một vòng một chiều nên ý này dễ sinh ra ngay trong bài). Gợi ý trỏ một ví dụ đường tắt, không trỏ câu đầu đoạn năm. `explanation_correct` đứng một mình (thẻ ôn), mười một từ. Hình câu hỏi là cảnh đá bị bào mòn ở đỉnh núi (không lộ đáp án).
+> DOK 3: bắt lỗi lời Na (ý sai `rock_cycle_one_path`; Chơi vừa ráp một vòng một chiều nên ý này dễ sinh ra ngay trong bài). Vòng 2 (08/12): gợi ý trỏ cảnh quen (mưa với núi, sức nóng dưới sâu), không nêu loại đá hay hai đường tắt (SK-047); lời Na bỏ câu "It can't skip a step" (chữ tuyệt đối báo trước đáp án, K11); giải thích có "so". `explanation_correct` đứng một mình (thẻ ôn), mười một từ. Hình câu hỏi là cảnh đá bị bào mòn ở đỉnh núi (không lộ đáp án).
 
 ## Câu hỏi mở
 
@@ -647,7 +657,7 @@ text.vi: Đứt gãy kẹt rồi trượt: động đất
 
 ## Từ vựng
 
-> Năm từ core (rock cycle, igneous rock, sedimentary rock, metamorphic rock, deposition; Scientist bốn tới năm). Cả năm in đậm một lần ở phần Đọc: `**Igneous rock**{igneous_rock}`, `**Sedimentary rock**{sedimentary_rock}`, `**Metamorphic rock**{metamorphic_rock}`, `**rock cycle**{rock_cycle}` (đoạn một), `**deposition**` (đoạn ba). Ba tên nhóm đá là từ đọc thêm (`extra`) ở Discoverer *Đá và đất* bài 4; ở đây nâng core có chủ ý (`_topic.md` Ranh giới: tên ba nhóm đá là của bài 7). `erosion`, `weathering` là core Discoverer, không lặp.
+> Bốn từ core (rock cycle, igneous rock, sedimentary rock, metamorphic rock; Scientist ≤ 4, K14). SK-136: bỏ `deposition` (đoạn ba nói "the bits settle in layers"). Cả bốn in đậm một lần ở phần Đọc: `**rock cycle**{rock_cycle}` (đoạn một), `**igneous rock**{igneous_rock}` (đoạn hai), `**sedimentary rock**{sedimentary_rock}` (đoạn ba), `**metamorphic rock**{metamorphic_rock}` (đoạn bốn). Ba tên nhóm đá là từ đọc thêm (`extra`) ở Discoverer *Đá và đất* bài 4; ở đây nâng core có chủ ý (`_topic.md` Ranh giới: tên ba nhóm đá là của bài 7). `erosion`, `weathering` là core Discoverer, không lặp.
 
 ### rock_cycle
 id: f675b5d4-2dce-44ef-a82d-4e30f31dc55f
@@ -676,8 +686,8 @@ id: 4b255ecd-ca2c-44e3-80f1-97c0a01cb6f7
 tier: core
 term.en: sedimentary rock
 term.vi: đá trầm tích
-example.en: Sandstone is a sedimentary rock made of pressed sand.
-example.vi: Sa thạch là đá trầm tích làm từ cát bị nén lại.
+example.en: Sedimentary rock is made of bits pressed into layers.
+example.vi: Đá trầm tích được làm từ các mảnh vụn bị ép thành lớp.
 image.brief: Dùng lại hình `arrange_sedimentary`.
 image.alt.en: Thick, flat rock layers under the sea
 image.alt.vi: Những lớp đá phẳng, dày dưới đáy biển
@@ -687,22 +697,11 @@ id: 479b25a8-f3f6-4b6b-8e59-dc0ff43252ad
 tier: core
 term.en: metamorphic rock
 term.vi: đá biến chất
-example.en: Heat and squeezing turn sandstone into metamorphic rock.
-example.vi: Sức nóng và sức ép biến sa thạch thành đá biến chất.
+example.en: Heat and squeezing deep down make metamorphic rock.
+example.vi: Sức nóng và sức ép dưới sâu tạo ra đá biến chất.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Rock layers squeezed into wavy bands deep under a mountain
 image.alt.vi: Lớp đá bị ép thành dải uốn lượn sâu dưới núi
-
-### deposition
-id: a32a0fca-ec18-4d41-9431-312826447abb
-tier: core
-term.en: deposition
-term.vi: sự lắng đọng
-example.en: Deposition builds new layers on lake and sea floors.
-example.vi: Sự lắng đọng tạo nên những lớp mới dưới đáy hồ và biển.
-image.brief: Dùng lại hình `q2_deposition`.
-image.alt.en: Sand piling up where a river meets the water
-image.alt.vi: Cát bồi lại ở chỗ sông đổ ra
 
 ## Thưởng
 
@@ -724,36 +723,36 @@ image.alt.vi: Sọc sa thạch cam và kem uốn lượn như sóng
 ## Ghi chú cho hoạ sĩ
 
 - **Không ảnh thảm hoạ:** ảnh núi lửa ở q2 là cảnh phun ở xa, không người, không nhà. Không bản đồ.
-- **Ảnh thật mới (đã chọn 03/12):** `read_p2` (Great Western Divide, Sierra Nevada, CC BY 2.0), `read_p3` (vách Grand Canyon, Flickr NPS, CC BY 2.0), bốn thẻ q2 (`q2_deposition` Elwha, `q2_erosion` bờ sông Nisqually, `q2_eruption` Kilauea chép từ Discoverer; dung nham pahoehoe USGS HVO), thẻ thưởng (The Wave, BLM). Ảnh mượn bài 5 (`q1_cave`, `q1_crater`, `q1_valley`, `read_p2`); `w3_fault` là mục ảnh riêng cắt dọc 4:5 từ `read_p1` bài 5; bài 6 (`arrange_rock`).
+- **Ảnh thật mới (đã chọn 03/12):** `read_p2` (Great Western Divide, Sierra Nevada, CC BY 2.0), `read_p3` (vách Grand Canyon, Flickr NPS, CC BY 2.0), bốn thẻ q2 (vòng 2 08/12: `q2_erosion` bỏ, thay bằng `q2_magma` dùng lại hình mác-ma có sẵn, không ảnh mới; SK-136: `q2_deposition`, `q2_eruption`, `q2_melting` bỏ (thừa, designer cất), `q2_sedimentary` dùng lại `read_p3`, `q2_igneous` dùng lại `read_p2`, `q2_metamorphic` là ảnh mới: mẫu đá có dải uốn lượn, USGS/CC0), thẻ thưởng (The Wave, BLM). Ảnh mượn bài 5 (`q1_cave`, `q1_crater`, `q1_valley`, `read_p2`); `w3_fault` là mục ảnh riêng cắt dọc 4:5 từ `read_p1` bài 5; bài 6 (`arrange_rock`).
 - **Bộ màu chung của chủ đề** (`_topic.md` Quy ước hình): lớp trầm tích kem, nâu nhạt, gạch, xám đá ở mọi chỗ vẽ lớp (đoạn một, bốn, năm; thẻ Chơi; q3, q4; câu hỏi mở); mác-ma cam đỏ; đá hoa cương lốm đốm hồng, trắng, đen như bài 6.
 - **Mẫu `rockCycleScene`:** một mặt cắt cảnh quan đủ chặng (núi lửa, dãy núi, mưa và băng, sông ra biển, lớp đáy biển, lớp uốn lượn dưới núi, túi mác-ma). Dùng cho `read_p5`; sáu thẻ Chơi là sáu góc phóng to của cùng cảnh (thẻ vuông, cùng bộ màu), không thẻ nào có mũi tên (app vẽ vòng giữa các ô).
 - **Mẫu `graniteMountain`:** mặt cắt một ngọn núi có khối hoa cương lốm đốm; bốn lựa chọn q5 (khung dọc 4:5) chỉ khác điều xảy ra ở đỉnh. Lớp phủ đã mất ở `q5_lifted` vẽ bằng bản mờ như bóng, không nét viền.
 - **Chuỗi cùng cảnh (luật khung 8):** ba `think` cùng khung tròn; sáu thẻ Chơi cùng cảnh; bốn thẻ q2 cùng là ảnh chụp cảnh tự nhiên; năm lựa chọn q3 cùng khung tròn nền kem; bốn lựa chọn q4 cùng khung tròn; bốn lựa chọn q5 cùng ngọn núi.
-- **Số hình cần làm:** ảnh thật mới bảy (`read_p2`, `read_p3`, bốn thẻ q2, thẻ thưởng); hình vẽ giấy cắt mới hai mươi chín (w2, `read_p1`, `read_p4`, `read_p5`, ba `think`, sáu thẻ Chơi, năm lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, hình câu hỏi mở).
+- **Số hình cần làm:** ảnh thật mới bốn (`read_p2`, `read_p3`, `q2_metamorphic`, thẻ thưởng; `q2_erosion` bỏ, cất ảnh bờ sông); hình vẽ giấy cắt mới hai mươi chín (w2, `read_p1`, `read_p4`, `read_p5`, ba `think`, sáu thẻ Chơi, năm lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, hình câu hỏi mở).
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
 | `read_p1` | đoạn một, hình câu q1 (hiện) | 2 |
-| `read_p2` | đoạn hai, hình câu q5 (ẩn) | 2 |
-| `read_p3` | đoạn ba, hình câu q4 (ẩn) | 2 |
+| `read_p2` | đoạn hai, hình câu q5 (ẩn), thẻ q2 `q2_igneous` | 3 |
+| `read_p3` | đoạn ba, hình câu q4 (ẩn), thẻ q2 `q2_sedimentary` | 3 |
 | `read_p4` | đoạn bốn, từ `metamorphic_rock` | 2 |
 | `read_p5` | đoạn năm, hình câu q3 (ẩn), từ `rock_cycle` | 3 |
 | `arrange_deposit` | thẻ Chơi, hình câu q2 (ẩn) | 2 |
 | `arrange_worn` | thẻ Chơi, hình câu q6 (hiện) | 2 |
 | `arrange_igneous` | thẻ Chơi, từ `igneous_rock` | 2 |
 | `arrange_sedimentary` | thẻ Chơi, từ `sedimentary_rock` | 2 |
-| `q2_deposition` | thẻ q2, từ `deposition` | 2 |
 | còn lại | một chỗ | 1 |
 
-- Trong lượt, ảnh hiện: `arrange_rock` bài 6 (w1), w2, bốn lựa chọn w3 (ảnh bài 5), `read_p1` (q1), bốn thẻ q2, năm lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, `arrange_worn` (q6). Không ảnh nào hiện hai lần.
+- Trong lượt, ảnh hiện: `arrange_rock` bài 6 (w1), w2, bốn lựa chọn w3 (ảnh bài 5), `read_p1` (q1), bốn thẻ q2 (`read_p3`, `read_p2` hiện ở đây; hình câu q4, q5 là ẩn nên không trùng), năm lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, `arrange_worn` (q6). Không ảnh nào hiện hai lần.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` ×2 (w1 ôn `trai-dat-chuyen-dong/khoang-vat-va-tinh-the`, w2 ôn `trai-dat-chuyen-dong/nui-moc-len-the-nao`), `single_choice` (w3 ôn `trai-dat-chuyen-dong/dut-gay-va-dong-dat`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn ba, năm từ in đậm có key: `**Igneous rock**{igneous_rock}`, `**Sedimentary rock**{sedimentary_rock}`, `**Metamorphic rock**{metamorphic_rock}`, `**rock cycle**{rock_cycle}`, `**deposition**`), `word_list` (năm từ core). Chơi: `arrange_board` `cycle` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt). Không thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `multi_choice` (năm lựa chọn, ba đúng), `single_choice` ×2. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý), trả lời lại Câu hỏi lớn. Thưởng: `the_wave` (`rare`, bộ `moving_earth`).
+- **Block và format:** Khởi động `true_false` ×2 (w1 ôn `trai-dat-chuyen-dong/khoang-vat-va-tinh-the`, w2 ôn `trai-dat-chuyen-dong/nui-moc-len-the-nao`), `single_choice` (w3 ôn `trai-dat-chuyen-dong/dut-gay-va-dong-dat`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn ba, bốn từ in đậm có key: `**rock cycle**{rock_cycle}`, `**igneous rock**{igneous_rock}`, `**sedimentary rock**{sedimentary_rock}`, `**metamorphic rock**{metamorphic_rock}`), `word_list` (bốn từ core). Chơi: `arrange_board` `cycle` (sáu ô, `fixed: arrange_s1`, năm thẻ bé đặt). Không thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ; q2 version 2, đáp án `q2_sedimentary`), `multi_choice` (năm lựa chọn, ba đúng), `single_choice` ×2. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý), trả lời lại Câu hỏi lớn. Thưởng: `the_wave` (`rare`, bộ `moving_earth`).
 - **Capstone:** `_topic.md` khối `### 07-chu-trinh-da` có `tier: 4`, `capstone: true`; các mạch nối ghi ở Mục tiêu.
 - **Thứ tự bài:** `order: 7` theo quyết định pm 03/12; dev đổi `syllabus.json`.
 - **Tham chiếu:** `misconception: rock_cycle_one_path` (q6) → `_topic.md` (thêm 03/12, `id` trống). Ảnh mượn trỏ bài 5, 6 chủ đề này.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 40 · 40 · 39 · 37 · 43 = 199; câu Dừng lại nghĩ mười hai (hai câu); câu hỏi mở 12; câu mẫu 31; ý dài nhất năm. Câu EN dài nhất mười lăm từ (`fact` đoạn ba; câu q2 mười một).
-- **Giọng đọc:** VI không chữ số; nghe thử "đá mác-ma", "đá trầm tích", "đá biến chất", "sự lắng đọng", "quắc-dít", "Grand Canyon" (đọc theo tiếng Anh trong câu VI), "Sóng đá", "gần hai tỉ năm". EN nghe thử "igneous", "sedimentary", "metamorphic", "deposition", "quartzite".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** igneous, sedimentary, metamorphic, cycle, squeezing, magma, volcano, plates, deposition, settles, weight, buried, quartzite, sandstone, sunshine, canyon, dunes, granite.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 35 · 31 · 39 · 41 · 43 = 189 (SK-136); câu Dừng lại nghĩ mười hai (hai câu); câu hỏi mở 12; câu mẫu 31; ý dài nhất năm. Câu EN dài nhất mười lăm từ (`fact` đoạn ba; câu q2 mười một).
+- **Giọng đọc:** VI không chữ số; nghe thử "đá mác-ma", "đá trầm tích", "đá biến chất", "Grand Canyon" (đọc theo tiếng Anh trong câu VI), "Sóng đá", "gần hai tỉ năm". EN nghe thử "igneous", "sedimentary", "metamorphic", "Grand Canyon".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** igneous, sedimentary, metamorphic, cycle, squeezing, magma, volcano, plates, settle, buried, sunshine, canyon, dunes, granite.
+- **Cho dev (SK-136):** `deposition` bỏ khỏi bài; kiểm các bài Scientist khác có dùng `sedimentary_rock`/`deposition` đã gặp ở bài này không (K14 của chúng). Test UI trỏ q2 (`q2_deposition`, `q2_eruption`, `q2_melting`) cần cập nhật; đáp án mới `q2_sedimentary`; vòng 2: bank q2 còn `q2_sedimentary`, `q2_igneous`, `q2_metamorphic`, `q2_magma` (thay `q2_erosion`), `version` q2 giữ 2.

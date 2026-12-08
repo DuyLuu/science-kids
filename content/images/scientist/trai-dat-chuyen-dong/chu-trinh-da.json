@@ -172,51 +172,8 @@
     "q2": {
       "same_as": "arrange.arrange_deposit"
     },
-    "q2.q2_deposition": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_(17325108891).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_%2817325108891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A river flowing into the sea",
-      "author": "Olympic National Park",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_(17325108891).jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.2,
-        "width": 0.72,
-        "height": 0.8
-      },
-      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer da-va-dat/da-bi-bao-mon-theo-thoi-gian q4 (NPS, public domain)."
-    },
-    "q2.q2_erosion": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Riverbank_Erosion_along_Nisqually_Road_(c937a3fa-155d-4519-3ebf-7b9d64979b93).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Riverbank_Erosion_along_Nisqually_Road_%28c937a3fa-155d-4519-3ebf-7b9d64979b93%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A riverbank falling in",
-      "author": "NPS Photo",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Riverbank_Erosion_along_Nisqually_Road_(c937a3fa-155d-4519-3ebf-7b9d64979b93).jpg",
-      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer da-va-dat/da-bi-bao-mon-theo-thoi-gian q5 (NPS, public domain)."
-    },
-    "q2.q2_eruption": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lava_fountaining_(11_September_2023)_(summit_of_Kilauea_Volcano,_Hawaii)_1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Lava_fountaining_%2811_September_2023%29_%28summit_of_Kilauea_Volcano%2C_Hawaii%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lava fountaining (11 September 2023) (summit of Kilauea Volcano, Hawaii) 1",
-      "author": "James St. John",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Lava_fountaining_(11_September_2023)_(summit_of_Kilauea_Volcano,_Hawaii)_1.jpg",
-      "note": "SK-104 (designer 2, 03/12 lượt 7): chép nguyên mục Discoverer be-mat-trai-dat/nui-lua q3.q3_magma (James St. John, public domain)."
-    },
-    "q2.q2_melting": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Pahoehoe_toe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Pahoehoe toe",
-      "author": "Hawaii Volcano Observatory (DAS)",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg",
-      "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, Public domain (USGS Hawaiian Volcano Observatory): mép dung nham pahoehoe đỏ rực chảy trên đá dung nham nguội sẫm; không người, không chữ."
+    "q2.q2_magma": {
+      "same_as": "arrange.arrange_magma"
     },
     "q3": {
       "same_as": "learn.read.read_p5"
@@ -354,9 +311,6 @@
     "vocab.metamorphic_rock": {
       "same_as": "learn.read.read_p4"
     },
-    "vocab.deposition": {
-      "same_as": "q2.q2_deposition"
-    },
     "reward.the_wave": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:The_Wave_-_Coyote_Buttes_North_(49996171457).jpg",
@@ -372,6 +326,28 @@
         "height": 1
       },
       "note": "SK-104 (designer 2, 03/12 lượt 7): đã mở trang gốc, Public domain (BLM Utah): The Wave, Coyote Buttes North (A-ri-dô-na), sọc sa thạch cam, kem uốn như sóng; cắt vuông giữa, không người."
+    },
+    "q2.q2_sedimentary": {
+      "same_as": "learn.read.read_p3"
+    },
+    "q2.q2_igneous": {
+      "same_as": "learn.read.read_p2"
+    },
+    "q2.q2_metamorphic": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gneiss_2_(33239757534).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Gneiss_2_%2833239757534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gneiss 2 (33239757534)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.695,
+        "height": 0.93
+      },
+      "note": "SK-136 (designer 08/12): mẫu gneiss (đá biến chất) xám trắng có dải uốn lượn trên nền đen, không người, không tay, không chữ; cắt vuông 1:1 (2651×1980 gốc → 1842×1842), bỏ mảnh nhãn trắng ở mép dưới. Cùng ảnh gốc với một mục Discoverer (crop khác)."
     }
   }
 }

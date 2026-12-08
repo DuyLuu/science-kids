@@ -247,14 +247,6 @@
       "same_as": "q2_ridge",
       "lesson": "trai-dat-chuyen-dong/cac-mang-troi-cham"
     },
-    "q3.q3_crater": {
-      "own": {
-        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q3.q3_crater.jpg",
-        "method": "drawn"
-      },
-      "title": "The round bowl at the top of a volcano",
-      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
-    },
     "q3.q3_valley": {
       "own": {
         "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q3.q3_valley.jpg",
@@ -312,9 +304,6 @@
       "title": "A ring of volcanoes and a plate sinking below",
       "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs"
     },
-    "vocab.boundary": {
-      "same_as": "learn.read.read_p2"
-    },
     "vocab.ring_of_fire": {
       "same_as": "learn.read.read_p1"
     },
@@ -339,6 +328,22 @@
         "height": 1
       },
       "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. NOAA Ocean Exploration (chuyến Deepwater Exploration of the Marianas 2016, ROV của tàu Okeanos Explorer): một con hải quỳ khổng lồ Relicanthus trên nền đá đáy biển sâu vùng Ma-ri-a-na; không chữ. Khác brief: đây là phương án dự phòng của brief (ảnh đáy biển sâu Okeanos); không có ảnh nổi địa hình rãnh Ma-ri-a-na nào không chữ, không nhãn với giấy phép hợp lệ. Cắt vuông."
+    },
+    "q3.q3_hill": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.q3.q3_hill.jpg",
+        "method": "drawn"
+      },
+      "title": "A round green hill with one small tree",
+      "note": "SK-136 (designer 08/12): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs hillCard(); thay thẻ q3_crater, cùng kiểu thẻ q3_valley"
+    },
+    "vocab.magma": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/vanh-dai-lua.vocab.magma.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing pocket of melted rock under a volcano",
+      "note": "SK-136 (designer 08/12): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai4.mjs magmaVocab(); khung 4:3, vẽ lại mặt cắt w1_magma ngang vì w1_magma 4:5 lệch khung thẻ từ vựng"
     }
   }
 }

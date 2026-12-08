@@ -2,7 +2,7 @@
 // (content/scientist/trai-dat-chuyen-dong/02-cac-mang-troi-cham.md, brief "[hình vẽ]").
 // Chạy từ gốc repo: node design/illustrations/trai-dat-chuyen-dong/bai2.mjs [--repo] [lọc]
 import {
-  R32, R85, R52, SQ, P45, T, C, K, LY, SC, SED, docLight, gD, pD, cD, rect, ell, r2, rng, at, poly, mix, blob,
+  Q43, R32, R85, R52, SQ, P45, T, C, K, LY, SC, SED, docLight, gD, pD, cD, rect, ell, r2, rng, at, poly, mix, blob,
   mantleBand, plate, rockChunk, roundWin, card, ghost, leafyTree, dayCloud, bandBetween, wobble, seaBand, skyBand, dim,
   run,
 } from "./kit14.mjs";
@@ -326,13 +326,13 @@ function ridgeCard() {
 
 // ---------------------------------------------------------------------------
 // q3: bốn lựa chọn dọc, cùng nền: hai bờ đất ở hai mép, biển giữa.
-function q3(kind) {
-  const { W, H } = P45;
+function q3(kind, dims = P45) {
+  const { W, H } = dims;
   let s = seaBand(-10, W + 10, -10, H + 10, { seed: 12, waves: 10 });
   // bờ trái lồi đúng chỗ bờ phải lõm
-  const edge = (y) => 290 + 70 * Math.sin((y / H) * Math.PI * 1.6);
+  const edge = (y) => (W * 290) / 820 + 70 * Math.sin((y / H) * Math.PI * 1.6);
   const leftPts = [[-10, -10], ...Array.from({ length: 30 }, (_, i) => { const y = (i / 29) * (H + 20) - 10; return [edge(y), y]; }), [-10, H + 10]];
-  const rightPts = [[W + 10, -10], ...Array.from({ length: 30 }, (_, i) => { const y = (i / 29) * (H + 20) - 10; return [edge(y) + 220, y]; }), [W + 10, H + 10]];
+  const rightPts = [[W + 10, -10], ...Array.from({ length: 30 }, (_, i) => { const y = (i / 29) * (H + 20) - 10; return [edge(y) + (W * 220) / 820, y]; }), [W + 10, H + 10]];
   const land = (pts, col) => gD(pD(poly(pts), col[1])) + gD(`<g transform="translate(-3 -4)">${pD(poly(pts), col[0])}</g>`, "paperFlat");
   s += land(leftPts, LAND[0]) + land(rightPts, LAND[1]);
   if (kind === "fossils") {
@@ -483,6 +483,7 @@ await run([
   [`${L}.q2.q2_ridge`, ridgeCard],
   [`${L}.q3.q3_coasts`, () => q3("coasts")],
   [`${L}.q3.q3_fossils`, () => q3("fossils")],
+  [`${L}.vocab.fossil`, () => q3("fossils", Q43)],
   [`${L}.q3.q3_rocks`, () => q3("rocks")],
   [`${L}.q3.q3_rain`, () => q3("rain")],
   [`${L}.q5.q5_spread`, () => q5("spread")],

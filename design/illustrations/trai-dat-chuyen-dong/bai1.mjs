@@ -11,65 +11,7 @@ import { starField } from "../he-mat-troi/kit.mjs";
 
 const L = "cac-lop-cua-trai-dat";
 
-// ---------------------------------------------------------------------------
-// w2: bốn lựa chọn 4:5, cùng nửa Trái Đất bổ đôi trên nền vũ trụ chàm.
-function w2(kind) {
-  const { W, H } = P45;
-  const cx = W / 2 - 10, cy = 600, R = 330;
-  let s = starField ? starField({ W, H, n: 40, seed: 4 }) : "";
-  s += earthHalf(cx, cy, R, { spin: 40 });
-  const topY = cy - R;
-  if (kind === "waves") {
-    // dải giấy kem mảnh cong từ một điểm trên vỏ đi xuyên các lớp
-    const sx = cx - 40, sy = topY + 6;
-    let d = "";
-    for (const [ex, ey, bend] of [[-0.95, 0.25, -60], [-0.62, 0.8, -40], [-0.1, 1.0, 0], [0.45, 0.88, 40], [0.88, 0.42, 60]]) {
-      const tx = cx + ex * R * 0.96, ty = cy + ey * R * 0.96;
-      const mx = (sx + tx) / 2 + bend, my = (sy + ty) / 2 + Math.abs(bend) * 0.3;
-      const pts = [], back = [];
-      for (let i = 0; i <= 20; i++) {
-        const t = i / 20, u = 1 - t;
-        const x = u * u * sx + 2 * u * t * mx + t * t * tx, y = u * u * sy + 2 * u * t * my + t * t * ty;
-        const w = 2 + 4 * Math.sin(Math.PI * t);
-        pts.push([x - w, y]);
-        back.unshift([x + w, y]);
-      }
-      d += pD(poly([...pts, ...back]), "#FBF3DC", ' opacity="0.9"');
-    }
-    s += gD(d, "paperCut") + gD(cD(sx, sy, 12, T.vang_hoe), "paperFlat");
-  } else if (kind === "dig") {
-    // lỗ rất nông trên vỏ + xẻng nhỏ xám cắm bên cạnh
-    const hx = cx - 20;
-    s += gD(pD(`M${hx - 30} ${topY + 1} Q${hx} ${topY + 16} ${hx + 30} ${topY + 1} Z`, "#3A2A1E"), "paperCut");
-    s += gD(pD(`M${hx - 34} ${topY + 2} Q${hx - 46} ${topY - 10} ${hx - 60} ${topY + 2} Z`, LY.crust.deep), "paperFlat");
-    const x0 = hx + 70, y0 = topY - 4;
-    s += gD(`<g transform="rotate(14 ${x0} ${y0})">${rect(x0 - 5, y0 - 170, 10, 140, "#9C6C42", ' rx="4"')}${rect(x0 - 22, y0 - 182, 44, 14, "#9C6C42", ' rx="7"')}${pD(`M${x0 - 28} ${y0 - 34} L${x0 + 28} ${y0 - 34} L${x0 + 24} ${y0 + 10} Q${x0} ${y0 + 34} ${x0 - 24} ${y0 + 10} Z`, SC.metal)}${pD(`M${x0 + 2} ${y0 - 34} L${x0 + 28} ${y0 - 34} L${x0 + 24} ${y0 + 10} Q${x0 + 12} ${y0 + 24} ${x0 + 2} ${y0 + 28} Z`, SC.metalDeep, ' opacity="0.6"')}</g>`);
-  } else if (kind === "drill") {
-    const x0 = cx + 30;
-    // lỗ khoan mảnh dừng giữa lớp vỏ (vỏ rất mỏng: chỉ vài px), nên phóng to một chút ở chỗ khoan
-    s += gD(rect(x0 - 2, topY, 4, 8, "#2A2018"), "paperCut");
-    // tháp khoan xám: khung hình thang bằng dải đặc
-    const bw = 70, h = 190, by = topY - 2;
-    let tw = "";
-    const bar = (xa, ya, xb, yb, w) => { const a = Math.atan2(yb - ya, xb - xa), nx = -Math.sin(a) * w / 2, ny = Math.cos(a) * w / 2; return poly([[xa + nx, ya + ny], [xb + nx, yb + ny], [xb - nx, yb - ny], [xa - nx, ya - ny]]); };
-    tw += bar(x0 - bw / 2, by, x0 - 8, by - h, 9) + bar(x0 + bw / 2, by, x0 + 8, by - h, 9);
-    for (let i = 1; i <= 4; i++) {
-      const t = i / 5, y = by - h * t, half = bw / 2 - (bw / 2 - 8) * t;
-      tw += bar(x0 - half, y, x0 + half, y, 6);
-      const t2 = (i - 1) / 5, y2 = by - h * t2, half2 = bw / 2 - (bw / 2 - 8) * t2;
-      tw += bar(x0 - half2, y2, x0 + half, y, 4);
-    }
-    s += gD(pD(tw, SC.metal)) + gD(rect(x0 - 16, by - h - 14, 32, 16, SC.metalDeep, ' rx="3"'), "paperFlat");
-    s += gD(rect(x0 - 50, by - 16, 100, 16, SC.metalDeep, ' rx="3"'), "paperFlat");
-  } else if (kind === "space") {
-    // vệ tinh nhỏ màu kem ở góc trên
-    const x = 170, y = 150;
-    s += gD(`<g transform="rotate(-18 ${x} ${y})">${rect(x - 120, y - 22, 78, 44, "#E9DFC6", ' rx="4"')}${rect(x + 42, y - 22, 78, 44, "#E9DFC6", ' rx="4"')}${rect(x - 42, y - 4, 84, 8, "#C9B993")}${rect(x - 30, y - 30, 60, 60, "#F6EED8", ' rx="8"')}${cD(x, y, 13, "#C9B993")}</g>`);
-    s += gD(`<g transform="rotate(-18 ${x} ${y})">${rect(x - 112, y - 15, 62, 30, "#B5A98E", ' opacity="0.55"')}${rect(x + 50, y - 15, 62, 30, "#B5A98E", ' opacity="0.55"')}</g>`, "paperCut");
-  }
-  return doc(W, H, s, { seed: 5 });
-}
-
+// SK-136 (designer 08/12): bốn lựa chọn w2 và hình từ molten đã gỡ (w2 nay là true_false mượn hình bài trọng lực).
 // ---------------------------------------------------------------------------
 // Đoạn 1 (giấy cắt, không có ảnh mỏ sâu hợp lệ): giếng mỏ thẳng đứng xuyên các lớp đá, đá ấm dần xuống đáy.
 function readP1() {
@@ -252,6 +194,20 @@ function arrange(kind) {
   return card(W, H, s);
 }
 
+// SK-136 (designer 08/12): từ vựng core (khung 4:3): cùng quả cầu kim loại sáng của arrange_inner, vẽ lại ngang
+// vì arrange_inner đã ở bốn chỗ (Chơi, q2_core, hình câu q4) nên không dùng lại được nữa.
+function coreVocab() {
+  const { W, H } = Q43;
+  const cx = W / 2, cy = H / 2;
+  let s = gD(cD(cx, cy, 300, LY.inner.light, ' opacity="0.35"'), "paperCut") + gD(cD(cx, cy, 250, LY.inner.light, ' opacity="0.45"'), "paperCut");
+  s += gD(cD(cx, cy, 200, LY.inner.deep)) + gD(cD(cx - 8, cy - 10, 180, LY.inner.face), "paperFlat") + gD(cD(cx - 70, cy - 74, 54, "#FFFFFF", ' opacity="0.85"'), "paperCut");
+  return card(W, H, s);
+}
+
+// SK-136 (designer 08/12 vòng 2): từ vựng plate (khung 4:3): hai tấm mảng trên manti, cùng bộ màu read_p5,
+// vẽ riêng cho 4:3 vì read_p5 đã ba chỗ (đoạn năm, q2_plate, hình câu q5).
+const plateVocab = () => docLight(Q43.W, Q43.H, platesScene(Q43.W, Q43.H, "now"), { seed: 9 });
+
 // ---------------------------------------------------------------------------
 // q4: bốn lựa chọn 4:5 nền kem, cận cảnh vật liệu (khác q1).
 function q4(kind) {
@@ -293,14 +249,6 @@ function q4(kind) {
   return card(W, H, s);
 }
 
-// Từ vựng molten (khung 4:3): cùng dòng dung nham của q4_lava, vẽ lại ngang để không lệch khung thẻ từ.
-function molten() {
-  const { W, H } = Q43;
-  let s = gD(rect(-10, -10, W + 20, H + 20, "#4A3E36"), "paperFlat");
-  s += lavaStream(W * 0.2, -20, W * 0.62, H + 20, 110, 5);
-  return card(W, H, s);
-}
-
 // ---------------------------------------------------------------------------
 // Câu hỏi mở (5:2): hai khung cạnh nhau: sông băng trong thung lũng · lát cắt manti có vòng.
 function openQ() {
@@ -325,10 +273,8 @@ function openQ() {
 
 // ---------------------------------------------------------------------------
 await run([
-  [`${L}.w2.w2_waves`, () => w2("waves")],
-  [`${L}.w2.w2_dig`, () => w2("dig")],
-  [`${L}.w2.w2_drill`, () => w2("drill")],
-  [`${L}.w2.w2_space`, () => w2("space")],
+  [`${L}.vocab.core`, coreVocab],
+  [`${L}.vocab.plate`, plateVocab],
   [`${L}.learn.read.read_p1`, readP1],
   [`${L}.learn.read.read_p2`, readP2],
   [`${L}.learn.read.read_think_still`, () => think("still")],
@@ -349,7 +295,6 @@ await run([
   [`${L}.q4.q4_mantle`, () => q4("mantle")],
   [`${L}.q4.q4_outer`, () => q4("outer")],
   [`${L}.q4.q4_lava`, () => q4("lava")],
-  [`${L}.vocab.molten`, molten],
   [`${L}.q5.q5_stop`, () => q5("stop")],
   [`${L}.q5.q5_faster`, () => q5("faster")],
   [`${L}.q5.q5_melt`, () => q5("melt")],

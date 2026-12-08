@@ -215,14 +215,8 @@
     "q2": {
       "same_as": "experiment.exp.exp_s2"
     },
-    "q2.q2_evidence": {
-      "same_as": "experiment.exp.exp_pred_match"
-    },
     "q2.q2_supercontinent": {
       "same_as": "learn.read.read_p3"
-    },
-    "q2.q2_drift": {
-      "same_as": "learn.read.read_think_slow"
     },
     "q2.q2_ridge": {
       "own": {
@@ -348,12 +342,6 @@
       "title": "An ocean with a ridge, between two coasts",
       "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs"
     },
-    "vocab.evidence": {
-      "same_as": "learn.read.read_p2"
-    },
-    "vocab.drift": {
-      "same_as": "learn.read.read_think_slow"
-    },
     "vocab.supercontinent": {
       "same_as": "learn.read.read_p3"
     },
@@ -375,6 +363,23 @@
         "height": 1
       },
       "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. Khe nứt Þingvellir (Ai-xơ-len) mùa đông: vách đá ba-dan đen hai bên khe, tuyết, núi xa; không người, không lối đi, không biển báo. Khác brief: không phải góc chụp dọc lòng khe Almannagjá (các ảnh đó đều CC BY-SA hoặc có khách đi bộ). Cắt vuông."
+    },
+    "q2.q2_continent": {
+      "same_as": "arrange.arrange_joined"
+    },
+    "q2.q2_fossil": {
+      "same_as": "learn.read.read_p2"
+    },
+    "vocab.continent": {
+      "same_as": "learn.read.read_p1"
+    },
+    "vocab.fossil": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-mang-troi-cham.vocab.fossil.jpg",
+        "method": "drawn"
+      },
+      "title": "The same small fossil on each coast",
+      "note": "SK-136 (designer 08/12): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai2.mjs q3(\"fossils\", Q43); khung 4:3, vẽ lại q3_fossils ngang vì q3_fossils 4:5 lệch khung thẻ từ vựng (×1,67) và read_p2 đã ở 3 chỗ"
     }
   }
 }

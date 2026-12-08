@@ -621,18 +621,12 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "da-va-dat/dat-gom-nhung-gi": [1, 4, 3],
         "da-va-dat/the-nao-la-dat-tot": [1, 2, 4],
         // `khung-long/hoa-thach-ke-chuyen-khung-long`: moved to the SK-133 / SK-134 block below.
-        "nao-bo-va-giac-quan/nao-dieu-khien-co-the": [1, 2, 4],
-        "nao-bo-va-giac-quan/day-than-kinh-truyen-tin": [1, 2, 4],
-        "thoi-tiet-va-thien-tai/nang-mua-gio-may": [1, 3, 4],
-        "thoi-tiet-va-thien-tai/mua-mua-bao": [2, 3, 4],
-        // SK-063 new lessons (ios-dev 22/11). Weak but not wrong: in `giac-quan-cua-con-vat` key
-        // point 3 ("their senses help them find food and stay safe") shares no two words with a
-        // group and takes the one left, "Night eyes".
+        // `nao-bo-va-giac-quan/*`, `thoi-tiet-va-thien-tai/*`: moved to the SK-136 / SK-137 block
+        // below (rewritten 08/12).
+        // SK-063 new lessons (ios-dev 22/11).
         "da-va-dat/duoi-lop-dat-la-gi": [1, 2, 4],
         "da-va-dat/vo-trai-dat": [2, 3, 4],
         "da-va-dat/xuong-toi-loi-trai-dat": [2, 3, 4],
-        "nao-bo-va-giac-quan/giac-quan-cua-con-vat": [1, 4, 3],
-        "thoi-tiet-va-thien-tai/giong-sam-va-set": [1, 3, 4],
         "chuoi-thuc-an/con-vat-kiem-an-the-nao": [1, 2, 4],
         "chuoi-thuc-an/chuoi-thuc-an-la-gi": [1, 4, 3],
         "chuoi-thuc-an/moi-loai-mot-vai": [1, 2, 4],
@@ -786,13 +780,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "khi-hau-tren-trai-dat/sa-mac-hinh-thanh": [1, 2, 4],
         "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau": [1, 2, 4],
         "khi-hau-tren-trai-dat/vi-sao-xich-dao-nong": [2, 3, 4],
-        "trai-dat-chuyen-dong/cac-lop-cua-trai-dat": [1, 3, 4],
-        "trai-dat-chuyen-dong/cac-mang-troi-cham": [1, 2, 4],
-        "trai-dat-chuyen-dong/chu-trinh-da": [1, 2, 4],
-        "trai-dat-chuyen-dong/dut-gay-va-dong-dat": [1, 2, 4],
-        "trai-dat-chuyen-dong/khoang-vat-va-tinh-the": [1, 3, 4],
-        "trai-dat-chuyen-dong/nui-moc-len-the-nao": [2, 3, 5],
-        "trai-dat-chuyen-dong/vanh-dai-lua": [2, 3, 4],
+        // Scientist #3 `trai-dat-chuyen-dong`: moved to the SK-136 / SK-137 block below (rewritten 08/12).
         "vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau": [2, 3, 4],
         "vong-doi-va-sinh-san/di-xa-de-sinh-san": [1, 2, 4],
         "vong-doi-va-sinh-san/hat-hay-canh": [1, 3, 4],
@@ -895,6 +883,41 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "khung-long/hoa-thach-ke-chuyen-khung-long": [1, 3, 4],
         "khung-long/khung-long-an-gi-song-ra-sao": [1, 2, 4],
         "ho-hap/tho-khi-chay-nhay": [1, 2, 4],
+        // SK-136 / SK-137 (ios-dev 08/12, pack `f4a748d74ea9`): Scientist #3, Discoverer #4 and
+        // #5 rewritten to the K1–K16 rubric (SK-125 lô 3). Rows from dev's tables of `validate
+        // --key-points` ("dev đo lại sau vòng 2" of both tickets), each score and shared word read
+        // again with a port of `KeyPointPictures.match` on the md (`trai-dat-chuyen-dong` lead
+        // sentences; Học groups); then `keyPointPictures` of reference-engine.mjs on every lesson
+        // of the built pack gives the same 177 rows, none different. Three rows change:
+        // `khoang-vat-va-tinh-the` [1, 3, 4] → [1, 3, 5] (key point 3 "Crystals grow big when
+        // they have lots of time" takes paragraph 5, "Big grains need lots of time to grow",
+        // {big, grow, lot, time}); `chu-trinh-da` [1, 2, 4] → [1, 3, 5] (key point 2 "Bits of
+        // rock settle in layers…" takes paragraph 3, "Then rain and ice wear rocks away into
+        // bits", {bit, rock}; key point 3 takes paragraph 5, "So what keeps rocks going round the
+        // cycle?", {keep, rock, cycle, going}); `giac-quan-cua-con-vat` [1, 4, 3] → [2, 3, 4]
+        // (three key points rewritten: Strong noses {better, far, smell}, Night eyes {dark,
+        // nearly, see, well}, Special senses {feel, warmth}). The other ten rows keep their
+        // numbers; `giac-quan-gui-tin-ve-nao`, `lu-lut-va-han-han` and `sat-lo-dat-va-lu-quet`
+        // keep 1, 2, 3 (not in the table).
+        // Weak but not wrong (two shared words, or a tie broken by place; one word less and the key
+        // point falls back on its place): `vanh-dai-lua` 1 {meet, plate} ties paragraph 5 and
+        // takes paragraph 2, 2 {heavy, ocean, plate} ties paragraph 5 and takes paragraph 3;
+        // `dut-gay-va-dong-dat` 1 {crack, ground}; `khoang-vat-va-tinh-the` 1 {grain, rock};
+        // `chu-trinh-da` 1 {kind, rock}, 2 {bit, rock}; `nao-dieu-khien-co-the` 1 {head, inside},
+        // 3 {brain, time}; `giac-quan-cua-con-vat` 3 {feel, warmth}.
+        "trai-dat-chuyen-dong/cac-lop-cua-trai-dat": [1, 3, 4],
+        "trai-dat-chuyen-dong/cac-mang-troi-cham": [1, 2, 4],
+        "trai-dat-chuyen-dong/nui-moc-len-the-nao": [2, 3, 5],
+        "trai-dat-chuyen-dong/vanh-dai-lua": [2, 3, 4],
+        "trai-dat-chuyen-dong/dut-gay-va-dong-dat": [1, 2, 4],
+        "trai-dat-chuyen-dong/khoang-vat-va-tinh-the": [1, 3, 5],
+        "trai-dat-chuyen-dong/chu-trinh-da": [1, 3, 5],
+        "nao-bo-va-giac-quan/nao-dieu-khien-co-the": [1, 2, 4],
+        "nao-bo-va-giac-quan/day-than-kinh-truyen-tin": [1, 2, 4],
+        "nao-bo-va-giac-quan/giac-quan-cua-con-vat": [2, 3, 4],
+        "thoi-tiet-va-thien-tai/nang-mua-gio-may": [1, 3, 4],
+        "thoi-tiet-va-thien-tai/giong-sam-va-set": [1, 3, 4],
+        "thoi-tiet-va-thien-tai/mua-mua-bao": [2, 3, 4],
     ]
 
     @Test func wordsAndStems() {

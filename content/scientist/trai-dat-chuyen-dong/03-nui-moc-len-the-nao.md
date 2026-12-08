@@ -31,7 +31,8 @@ vi: Em giải thích được các mảng va vào nhau dựng nên núi thế n�
 3.en: Rain, ice and wind wear mountains down, so old mountains are lower.
 3.vi: Mưa, băng và gió bào mòn núi, nên núi già thì thấp hơn.
 > Từ cụ thể tới trừu tượng: lớp đá uốn thấy được ở vách núi → núi cao lên qua hàng triệu năm → hai quá trình (nâng lên, bào mòn) cùng làm nên hình núi. Câu EN mười, mười hai, mười hai từ.
-> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay lượt 7, máy kiểm lại): ý một ↔ đoạn hai (plates, rock); ý hai ↔ đoạn ba (millions, years, pushed); ý ba ↔ đoạn năm (rain, ice, wind, wear, mountains, down). Lượt 7: viết lại ý hai và câu đầu đoạn năm theo `key_point_picture`. Đoạn một (hoá thạch trên núi) và bốn (các dãy núi khắp thế giới) không ghép ý chính.
+> K1–K16 (SK-136, 08/12): bậc viết lại chữ (trước trượt khoảng 4/16: K1 K5 K10 K14; nặng K1 K5 K14) → sau 0/16 (nháp AI, tự chấm; tester chấm lại). K14 = 4 (collide, fold, uplift, mountain range; đếm tay, dev chạy `terms`); từ học ở bài 1, 2 dùng tự do: crust, mantle, core, layer, continent, fossil, mid-ocean ridge, supercontinent; từ thường: plate, drift, climber, sea floor. Bỏ `erosion` (Discoverer *Đá và đất* bài 6, bài này chỉ nói "wear down"). Đổi lựa chọn w2 "volcano" thành "hot liquid rock" để `volcano` (từ của Scientist #2) không lọt vào bài này. K8: ý EN 10 · 11 · 12 từ; ý hai, ba không thuật ngữ; ý một chỉ có `fold` (đã giải thích ở đoạn hai ngay sau "bend into waves"). K5: câu hỏi trục + câu hỏi dẫn "So how did rock from the sea floor end up so high?" (đoạn một); từ nối So (đoạn một, năm), when (đoạn ba), so (đoạn bốn); đoạn năm trả lời trục. K16: đoạn một, hai, bốn, năm không số; đoạn ba một mốc "millions of years" (cũng là ý hai). K15: đoạn hai bốn câu sự kiện (hai mảng đẩy nhau; đá không còn chỗ đi; lớp phẳng uốn; đất nhăn nhô lên) và một câu đỡ ("We say they collide").
+> Ghép ý chính với câu đầu đoạn (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn hai ("Two plates can push together with huge force.": plates, push, together); ý hai ↔ đoạn ba ("The pushing goes on for millions of years.": millions, years); ý ba ↔ đoạn năm ("Rain, ice and wind slowly wear mountains down.": rain, ice, wind, wear, mountains, down). Đoạn một (hoá thạch trên núi) và bốn (các dãy núi khắp thế giới) không ghép ý chính.
 
 ## Khởi động
 
@@ -62,7 +63,7 @@ feedback_false.vi: Sống núi đúng là tạo ra đáy biển mới, khi các 
 ### w2
 id: fb98b6b7-aa76-48df-a181-86e682f9910e
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: da-va-dat/da-sinh-ra-the-nao
@@ -77,7 +78,7 @@ explanation_correct.en: Yes. Layers pile up and press together into rock over a 
 explanation_correct.vi: Đúng rồi. Các lớp chồng lên nhau và bị ép thành đá trong thời gian dài.
 explanation_wrong.en: The answer is pressing. Layers pile up and squeeze into rock.
 explanation_wrong.vi: Đáp án là bị ép. Các lớp chồng lên và bị nén thành đá.
-> Bốn lựa chọn ảnh thật cùng khung dọc 4:5. Hình câu hỏi app ẩn.
+> Bốn lựa chọn ảnh thật cùng khung dọc 4:5. Hình câu hỏi app ẩn. SK-136: đổi nhãn lựa chọn "melt inside a volcano" thành "melt into hot liquid rock" (K14, tránh từ `volcano`), nên `version` 2; hình dung nham giữ nguyên. Đếm từ EN: hint 9; đúng 1 · 11; sai 5 · 8.
 
 #### option w2_pressed
 correct: true
@@ -91,8 +92,8 @@ image.alt.vi: Vách đá gồm nhiều lớp đá phẳng
 correct: false
 feedback.en: Melting and cooling makes a different kind of rock, not layers.
 feedback.vi: Nóng chảy rồi nguội đi làm ra một loại đá khác, không thành từng lớp.
-label.en: They melt inside a volcano
-label.vi: Chúng tan chảy trong núi lửa
+label.en: They melt into hot liquid rock
+label.vi: Chúng tan thành đá lỏng nóng
 image.brief: [ảnh] Dòng dung nham đỏ cam chảy trên đá đen, chụp gần (USGS, phạm vi công cộng). Không người, không chữ. **Khác** ảnh `lava` của Scientist #2 bài 2. Từ khoá tìm ảnh (EN): lava flow USGS close-up
 image.alt.en: Red-orange lava flowing over black rock
 image.alt.vi: Dung nham đỏ cam chảy trên đá đen
@@ -119,8 +120,9 @@ image.alt.vi: Cát ướt có vân gợn do nước triều để lại
 
 ## Đọc
 
-> Năm đoạn, hai trăm lẻ một từ EN (đếm tay 03/12, sửa lượt 7: ba mươi bảy, bốn mươi, bốn mươi bốn, bốn mươi lăm, ba mươi lăm), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 200 · 225 · 245 · 255 · 230, dài nhất đoạn bốn khoảng hai trăm năm mươi lăm. VI khoảng 210 · 235 · 225 · 255 · 180, dài nhất đoạn bốn khoảng hai trăm năm mươi lăm. Dưới mức 290 / 270. Máy đếm lại.
-> Mạch: hoá thạch biển trên đỉnh núi cao (câu hỏi) → hai mảng va nhau, lớp đá uốn nếp → đá bị nâng lên thành núi, Hi-ma-lay-a vẫn đang cao → các dãy núi ở nhiều nơi đánh dấu chỗ mảng gặp nhau → núi không cao mãi: núi trẻ nhọn, núi già tròn thấp.
+> Câu hỏi trục: Why are some mountains tall and others low? · Vì sao có núi cao, có núi thấp?
+> SK-136 (08/12): viết lại chữ đoạn hai, bốn, năm theo K1–K16 (đoạn hai và bốn: câu đầu không còn thuật ngữ, thuật ngữ đứng sau lời tả; đoạn năm: câu đầu nói bào mòn, khớp ý ba, câu cuối trả lời câu hỏi trục); đoạn một và ba giữ. Năm đoạn, một trăm tám mươi chín từ EN (đếm tay: ba mươi sáu, ba mươi chín, bốn mươi mốt, ba mươi bảy, ba mươi sáu), câu dài nhất mười hai từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 200 · 212 · 241 · 224 · 215, dài nhất đoạn ba khoảng 241. VI (đếm tay, ước): khoảng 210 · 225 · 235 · 215 · 175, dài nhất đoạn ba khoảng 235 (dưới mức nhắm 245). Máy đếm lại.
+> Mạch: hoá thạch biển trên đỉnh núi cao (câu hỏi dẫn) → hai mảng đẩy nhau, lớp đá uốn nếp → đá bị nâng lên thành núi, Hi-ma-lay-a vẫn đang cao → các dãy núi ở nhiều nơi đánh dấu chỗ mảng gặp nhau → núi không cao mãi: núi trẻ nhọn, núi già tròn thấp (trả lời câu hỏi trục). Đoạn năm bỏ "in North America" để mỗi câu dưới mười hai từ; dãy Áp-pa-lát vẫn là núi già nói tới, địa danh ở `alt` và `[CẦN KIỂM]`.
 > Dừng lại nghĩ sau đoạn hai: mảng cứ đẩy hàng triệu năm thì nếp uốn ra sao; đoạn ba trả lời. Không chấm (D6).
 > Từ in đậm: collide, folds (đoạn hai), uplift (đoạn ba), mountain ranges (đoạn bốn).
 > Hình: bốn ảnh thật (dãy Hi-ma-lay-a, lớp đá uốn nếp, dãy An-đét, núi Áp-pa-lát tròn thấp) và một sơ đồ giấy cắt (hai mảng va nhau, đá nhô thành núi).
@@ -142,12 +144,13 @@ image.alt.vi: Những đỉnh núi cao, nhọn, phủ tuyết của dãy Hi-ma-l
 > [CẦN KIỂM] Đá vôi gần đỉnh Everest hình thành dưới đáy biển cổ, chứa hoá thạch sinh vật biển (bọ ba thuỳ, huệ biển, vỏ sinh vật nhỏ). "Sea shells" là cách nói gọn cho trẻ. Nguồn (chưa mở): USGS, "The Himalayas: Two continents collide", https://pubs.usgs.gov/gip/dynamic/himalaya.html ; Smithsonian hay NPS, "Fossils on Mount Everest" (đọc đối chiếu).
 
 #### paragraph read_p2
-text.en: When two plates **collide**, the rock between them has nowhere to go. Flat layers of rock bend into waves called **folds**. Some layers crack and slide over each other. The land crumples and rises, like a rug pushed against a wall.
-text.vi: Khi hai mảng va vào nhau, lớp đá ở giữa không còn chỗ nào để đi. Những lớp đá phẳng uốn thành các làn sóng gọi là nếp uốn. Có lớp nứt ra và trượt chồng lên nhau. Mặt đất nhăn lại và nhô lên, như tấm thảm bị đẩy vào tường.
+text.en: Two plates can push together with huge force. We say they **collide**. The rock between them has nowhere to go. Flat layers bend into waves called **folds**. The land crumples and rises, like a rug pushed against a wall.
+text.vi: Hai mảng có thể đẩy vào nhau với sức rất lớn. Ta nói chúng va vào nhau. Lớp đá ở giữa không còn chỗ nào để đi. Những lớp đá phẳng uốn thành các làn sóng gọi là nếp uốn. Mặt đất nhăn lại và nhô lên, như tấm thảm bị đẩy vào tường.
 image.brief: [ảnh] Vách đá lộ các lớp đá bị uốn cong thành nếp hình sóng rõ rệt (ảnh USGS phạm vi công cộng, hoặc Commons CC0, CC BY), chụp thẳng vào vách; không người, không búa địa chất, không thước, không chữ. Từ khoá tìm ảnh (EN): folded rock layers outcrop USGS
 image.alt.en: Rock layers bent into waves in a cliff
 image.alt.vi: Các lớp đá uốn thành làn sóng trên vách núi
-> [CẦN KIỂM] Ở nơi hai mảng lục địa va nhau, lớp đá bị uốn nếp (folding) và bị đứt, trượt chồng (thrust faulting). Nguồn (chưa mở): USGS, "This Dynamic Earth: Understanding plate motions" (Convergent boundaries). Chữ cho trẻ không dùng từ `fault` (từ của bài 5): "crack and slide over each other".
+> [CẦN KIỂM] Ở nơi hai mảng lục địa va nhau, lớp đá bị uốn nếp (folding) và bị đứt, trượt chồng (thrust faulting). Nguồn (chưa mở): USGS, "This Dynamic Earth: Understanding plate motions" (Convergent boundaries). Chữ cho trẻ không dùng từ `fault` (từ của bài 5); SK-136 bỏ luôn câu "crack and slide" (đoạn ngắn lại, K15), chỉ còn uốn nếp.
+> Soát K1: câu đầu đoạn hai là "Two plates can push together with huge force", không thuật ngữ; `collide` đứng ở câu hai sau lời tả, `folds` ở câu bốn sau "bend into waves" (K3). Soát K4: "rug pushed against a wall" là so sánh giữ nguyên; không thêm so sánh mới. Soát K13: "has nowhere to go" là cụm khẳng định, không phủ định kép.
 
 #### think read_think_peaks
 label.en: They grow into high mountains
@@ -180,16 +183,17 @@ image.alt.vi: Hai mảng xô vào nhau, uốn đá thành đỉnh núi
 > [CẦN KIỂM] Mảng Ấn Độ va vào mảng Á-Âu từ khoảng năm mươi triệu năm trước; Hi-ma-lay-a vẫn đang nâng lên. Nguồn (chưa mở): USGS, "The Himalayas: Two continents collide". "the plate carrying India" là cách nói gọn của "mảng Ấn Độ".
 
 #### paragraph read_p4
-text.en: Plates meet in many places, so **mountain ranges**{mountain_range} rise all over the world. The Alps rose where Africa's plate pushes north into Europe. The Andes rose where an ocean plate slides under South America. Each long mountain range marks a place where plates meet.
-text.vi: Các mảng gặp nhau ở nhiều nơi, nên các dãy núi mọc lên khắp thế giới. Dãy An-pơ nhô lên nơi mảng châu Phi đẩy lên phía bắc vào châu Âu. Dãy An-đét nhô lên nơi một mảng đại dương trượt xuống dưới Nam Mỹ. Mỗi dãy núi dài đánh dấu một nơi các mảng gặp nhau.
+text.en: Plates meet in many places around the world. Long chains of mountains rise there, called **mountain ranges**{mountain_range}. The Alps rose where Africa's plate pushes into Europe. The Andes rose where an ocean plate slides under South America.
+text.vi: Các mảng gặp nhau ở nhiều nơi trên thế giới. Ở đó mọc lên những chuỗi núi dài, gọi là dãy núi. Dãy An-pơ nhô lên nơi mảng châu Phi đẩy vào châu Âu. Dãy An-đét nhô lên nơi một mảng đại dương trượt xuống dưới Nam Mỹ.
 image.brief: [ảnh] Dãy An-đét: dãy Cordillera Blanca (Pê-ru) nhìn từ máy bay, nhiều đỉnh núi tuyết nối nhau thành dãy dài, mây phía trên (Commons, phạm vi công cộng). Không người, không nhà, không đường, không chữ. Từ khoá tìm ảnh (EN): Cordillera Blanca Huascaran aerial
 image.alt.en: A long chain of snowy peaks in the Andes
 image.alt.vi: Một dãy dài đỉnh núi tuyết của dãy An-đét
 > [CẦN KIỂM] (1) Dãy An-pơ hình thành khi mảng châu Phi (và mảng nhỏ A-đri-a-tích) đẩy vào mảng Á-Âu. (2) Dãy An-đét hình thành nơi mảng Nazca chìm xuống dưới mảng Nam Mỹ (bài 4 giải thích "mảng chìm"). Nguồn (chưa mở): USGS, "This Dynamic Earth: Understanding plate motions". Bài 4 câu w2 dùng lại ảnh này.
+> Soát K1: câu đầu đoạn bốn là "Plates meet in many places around the world", thuật ngữ `mountain ranges` đứng ở câu hai sau lời tả "long chains of mountains" (K3). Câu cũ "Each long mountain range marks a place where plates meet" bỏ vì câu đầu đã nói mảng gặp nhau ở nhiều nơi; "north" bỏ cho câu ngắn. Câu hỏi mở cuối bài vẫn dùng ý "dãy núi nằm gần rìa mảng".
 
 #### paragraph read_p5
-text.en: Mountains do not grow forever, because rain, ice and wind wear them down. Young mountains, like the Himalayas, are tall with sharp peaks. Very old mountains, like the Appalachians in North America, are worn into low, rounded hills.
-text.vi: Núi không cao mãi, vì mưa, băng và gió bào mòn núi. Núi trẻ như dãy Hi-ma-lay-a thì cao, đỉnh nhọn. Núi rất già như dãy Áp-pa-lát ở Bắc Mỹ đã mòn thành những ngọn đồi thấp, tròn.
+text.en: Rain, ice and wind slowly wear mountains down. Young mountains, like the Himalayas, are tall with sharp peaks. Old mountains, like the Appalachians, are worn low and round. So old mountains are lower than young ones.
+text.vi: Mưa, băng và gió từ từ bào mòn núi. Núi trẻ như dãy Hi-ma-lay-a thì cao, đỉnh nhọn. Núi già như dãy Áp-pa-lát ở Bắc Mỹ đã mòn thấp và tròn. Vì vậy núi già thấp hơn núi trẻ.
 image.brief: [ảnh] Dãy núi Great Smoky (một phần dãy Áp-pa-lát), nhìn từ Newfound Gap: rừng mùa thu vàng cam ở gần, nhiều lớp sống núi tròn thấp phủ rừng mờ dần xanh lam về phía xa (Commons CC BY 4.0). Không người, không đường, không chữ. Từ khoá tìm ảnh (EN): Great Smoky Mountains Newfound Gap autumn
 image.alt.en: Low, rounded, forest-covered hills fading into blue haze
 image.alt.vi: Những ngọn đồi thấp, tròn, phủ rừng, mờ dần trong sương xanh
@@ -469,8 +473,8 @@ image.alt.en: Tall, sharp, snowy peaks of the Himalayas
 image.alt.vi: Những đỉnh núi cao, nhọn, phủ tuyết của dãy Hi-ma-lay-a
 hint.en: Think about where that rock first formed, and what happened next.
 hint.vi: Em nghĩ xem lớp đá ấy hình thành ở đâu trước, rồi sau đó ra sao.
-explanation_correct.en: Yes. The rock formed on the sea floor, then colliding plates pushed it up.
-explanation_correct.vi: Đúng rồi. Đá hình thành dưới đáy biển, rồi các mảng va nhau đẩy nó lên cao.
+explanation_correct.en: Yes. The rock formed under the sea, so colliding plates must have pushed it up.
+explanation_correct.vi: Đúng rồi. Đá hình thành dưới biển, nên các mảng va nhau hẳn đã đẩy nó lên cao.
 explanation_wrong.en: The rock formed under the sea. Then plates pushed it up into mountains.
 explanation_wrong.vi: Đá hình thành dưới biển. Rồi các mảng đẩy nó lên thành núi.
 > DOK 2: trả lời câu hỏi mở màn của đoạn một bằng đoạn ba (nâng lên). Bốn lựa chọn giấy cắt khung dọc 4:5, cùng một sườn núi tuyết, chỉ khác chuyện xảy ra. Hình câu hỏi app ẩn.
@@ -547,10 +551,11 @@ image.alt.vi: Các lớp đá uốn thành làn sóng trên vách núi
 answer: q4_sea, q4_buried, q4_pushed, q4_uncovered
 hint.en: Start where the animal lived. End where a climber could find it.
 hint.vi: Em bắt đầu từ nơi con vật sống. Kết thúc ở nơi người leo núi có thể tìm thấy.
-explanation_correct.en: Yes. The shell was buried in rock, lifted by plates, then uncovered by weather.
-explanation_correct.vi: Đúng rồi. Vỏ sò bị vùi trong đá, được các mảng nâng lên, rồi mưa gió làm lộ ra.
+explanation_correct.en: Yes. Plates lifted the buried shell up high, so weather could then uncover it.
+explanation_correct.vi: Đúng rồi. Các mảng nâng vỏ sò đang bị vùi lên cao, nên sau đó mưa gió mới làm lộ nó ra.
 explanation_wrong.en: The order is sea floor, buried in rock, pushed up, then uncovered.
 explanation_wrong.vi: Thứ tự là đáy biển, bị vùi trong đá, bị đẩy lên, rồi lộ ra.
+> Soát K10: bước "uncovered" dựa trên đoạn một (người leo núi tìm thấy vỏ sò) và đoạn năm (mưa, băng, gió bào mòn núi). Đếm từ EN: hint 12; đúng 13; sai 12.
 > DOK 2: ráp đoạn một, ba, năm thành một chuỗi mới (format bắt buộc của chủ đề). Khác chuỗi Chơi (mức ép). Bốn thẻ giấy cắt khung vuông 1:1 (khung `order_item`), cùng nền, cùng chiếc vỏ sò kem. Hình câu hỏi là ảnh thật (một kiểu riêng, không phải lựa chọn); app ẩn.
 
 #### item q4_sea
@@ -593,10 +598,11 @@ image.alt.en: Low, rounded, forest-covered hills fading into blue haze
 image.alt.vi: Những ngọn đồi thấp, tròn, phủ rừng, mờ dần trong sương xanh
 hint.en: Think about what happens to mountains over a very long time.
 hint.vi: Em nghĩ xem núi thay đổi thế nào qua một thời gian rất dài.
-explanation_correct.en: Yes. Mountain B is older. Rain, ice and wind have worn it down longer.
-explanation_correct.vi: Đúng rồi. Núi B già hơn. Mưa, băng và gió đã bào mòn nó lâu hơn.
+explanation_correct.en: Yes. Mountain B is older, so rain, ice and wind have worn it down longer.
+explanation_correct.vi: Đúng rồi. Núi B già hơn, nên mưa, băng và gió đã bào mòn nó lâu hơn.
 explanation_wrong.en: Mountain B is older. It has been worn down for much longer.
 explanation_wrong.vi: Núi B già hơn. Nó đã bị bào mòn lâu hơn rất nhiều.
+> Soát K10: dựa trên đoạn năm (núi trẻ cao nhọn, núi già thấp tròn vì bị bào mòn). Đếm từ EN: câu hỏi 8 · 6 · 5; hint 11; đúng 14; sai 12; feedback dài nhất 11.
 > DOK 3 "chọn lý do đúng nhất": bé nối đoạn ba (núi trẻ vẫn đang cao) với đoạn năm (núi già bị mòn). Bốn lựa chọn giấy cắt khung dọc 4:5, cùng hai ngọn núi A (trái, nhọn) và B (phải, tròn thấp), chỉ khác vật thêm vào để minh hoạ lý do. Hình câu hỏi app ẩn. Câu hỏi ba câu, tám, sáu, năm từ.
 
 #### option q5_older
@@ -666,6 +672,7 @@ explanation_wrong.en: It is false. Mountains grow as plates push and shrink as w
 explanation_wrong.vi: Câu này sai. Núi cao lên khi các mảng đẩy và thấp đi khi bị mưa gió bào mòn.
 feedback_true.en: They only seem the same, because the changes take millions of years.
 feedback_true.vi: Núi chỉ có vẻ như không đổi, vì thay đổi mất hàng triệu năm.
+> Soát K10: dựa trên đoạn ba (Hi-ma-lay-a vẫn đang cao) và đoạn năm (núi già mòn thấp). Đếm từ EN: lời Na 11; hint 10; đúng 12; sai 14; feedback 11.
 > DOK 3: bắt lỗi lời Na (ý sai `mountains_never_change`), dùng hai ví dụ trái chiều (núi đang cao lên, núi đã mòn). `explanation_correct` đứng một mình (thẻ ôn), mười hai từ. Hình câu hỏi là ảnh An-đét (khác ảnh câu q3, q5).
 
 ## Câu hỏi mở
@@ -799,7 +806,8 @@ image.alt.vi: Một đỉnh núi tuyết nhọn dưới bầu trời hồng
 
 - **Block và format:** Khởi động `true_false` (w1, ôn `trai-dat-chuyen-dong/cac-mang-troi-cham`), `single_choice` (w2, ôn `da-va-dat/da-sinh-ra-the-nao`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, một `fact` ở đoạn năm, bốn từ in đậm, `**mountain ranges**{mountain_range}`), `word_list` (bốn từ core). Chơi: `arrange_board` `axis` (năm ô, **không** `fixed`, năm thẻ bé đặt, `axis.low`/`axis.high`). Thí nghiệm: `home_experiment` (hai đồ dùng `paper_towel`, `book`; ba Dự đoán; bốn bước, không `adult.*`; ba Quan sát). Quiz: `fill_blank_bank` (bốn thẻ), `single_choice` ×2, `true_false` ×2 (q6 lời Na), `order_sequence` (bốn thẻ). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `matterhorn` (`common`, bộ `moving_earth`).
 - **Tham chiếu:** `misconception: mountains_never_change` (q6) → `_topic.md`. `recall_from.lesson`: bài 2 cùng chủ đề (soạn cùng lượt), Discoverer `da-va-dat/da-sinh-ra-the-nao`. Ảnh mượn bài 2 (`read_p5` ở w1, `read_think_slow` ở q1): chạy `ids` bài 2 trước bài 3.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 37 · 40 · 44 · 45 · 40 = 206; câu Dừng lại nghĩ mười ba (hai câu); mục tiêu thí nghiệm 9; bước dài nhất 13; giải thích 34; câu hỏi mở 12; câu mẫu 30; ý dài nhất 5. Câu EN dài nhất mười lăm từ (đoạn năm câu bốn).
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 36 · 39 · 41 · 37 · 36 = 189; câu Dừng lại nghĩ mười ba (hai câu); mục tiêu thí nghiệm 9; bước dài nhất 13; giải thích 34; câu hỏi mở 12; câu mẫu 30; ý chính 10 · 11 · 12. Câu EN dài nhất trong đoạn đọc mười hai từ. Giải thích, gợi ý, phản hồi Quiz đều dưới mười lăm từ (dài nhất: q2 đúng 14, q4 đúng 13, q6 sai 14).
+- **SK-136 (08/12):** đoạn hai, bốn, năm viết lại chữ (câu đầu không thuật ngữ); `w2` đổi nhãn lựa chọn nên `version` 2; thêm `> Câu hỏi trục`; K14 = 4 (collide, fold, uplift, mountain range). Ảnh không đổi; không ảnh mới, không ảnh thừa.
 - **An toàn (tự rà):** đồ dùng không có chữ cấm; không đồ ăn; đẩy sách chậm trên mặt bàn (`safety`); không chụp, quay, gửi. Không bước nào người lớn làm thay.
 - **Giọng đọc:** VI không chữ số; nghe thử "Hi-ma-lay-a", "An-pơ", "An-đét", "Áp-pa-lát", "Ê-vơ-rét", "Mát-tơ-hon", "mi-li-mét", "nếp uốn". EN nghe thử "Himalayas", "Appalachians", "Matterhorn", "uplift".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** fossil, creatures, collide, crumple, folds, uplift, range, Himalayas, Alps, Andes, Appalachians, rounded, millimetres.

@@ -36,8 +36,9 @@ vi: Mặt đất có vẻ đứng yên, vậy vì sao núi mọc lên và có đ
 id: 1685a4a7-5912-479f-a417-5669eab823f5
 statement.en: Under the crust there is a huge sea of liquid lava.
 statement.vi: Bên dưới vỏ Trái Đất là một biển dung nham lỏng khổng lồ.
-correction.en: The mantle is almost all solid rock. It is so hot that it flows very slowly, like glacier ice.
-correction.vi: Lớp manti gần như toàn là đá rắn. Đá ở đó nóng tới mức nó chảy rất chậm, như băng của sông băng.
+correction.en: The mantle is almost all solid rock. It is so hot that it creeps very slowly, like a river of ice.
+correction.vi: Lớp manti gần như toàn là đá rắn. Đá ở đó nóng tới mức nó bò rất chậm, như một dòng sông băng.
+> SK-136 (08/12, content-editor E): đổi "flows ... glacier ice" thành "creeps ... a river of ice" cho khớp chữ bài 1 (đoạn ba dùng "river of ice", "creeps"); `glacier` không còn trong bài (K14). Cùng ý nên giữ nguyên key.
 > [CẦN KIỂM] Lớp manti gần như hoàn toàn ở thể rắn; chỉ một phần rất nhỏ nóng chảy ở vài nơi (dưới núi lửa, sống núi giữa đại dương). Đá manti biến dạng dẻo, chảy vài xăng-ti-mét mỗi năm. Nguồn (chưa mở): USGS, "Inside the Earth" (This Dynamic Earth), https://pubs.usgs.gov/gip/dynamic/inside.html ; British Geological Survey, "The structure of the Earth".
 note: Bài 1 (đoạn hai nêu "gần như toàn là rắn", đoạn ba bác bằng ví dụ sông băng; Dừng lại nghĩ sau đoạn hai; câu q6 lời Na). Discoverer *Bề mặt Trái Đất* bài 3 đã có thẻ "Sea of melted rock" ở giỏ "Not a layer of Earth"; bài này đào sâu vì sao (đá rắn vẫn chảy). Thêm 03/12 cho SK-104, nháp AI.
 
@@ -114,6 +115,7 @@ q5: single_choice
 q6: true_false
 tier: 1
 > Bậc 1 (soạn 03/12): Chơi `axis` năm ô "nguội hơn → nóng hơn" (vỏ Trái Đất làm ô mốc → phần trên cứng của lớp manti → lớp manti chảy chậm → nhân ngoài → nhân trong), hai nhãn đầu trục, không số đo. Không dạy lại tên lớp (Discoverer); thẻ gọi lớp kèm tính chất. Misconception `mantle_is_lava_sea`; `multi_choice` hai đáp án đúng. Không thí nghiệm (không có mô hình lớp an toàn mà không dùng đồ ăn). Khớp bài thật.
+> SK-136 (08/12, content-editor E): bài 1 dựng lại chữ; từ core đổi thành `crust`, `mantle`, `core`, `plate` (K14 = 4; bỏ `molten`, `flow`, `dense`, `convection`; `layer` đã gặp ở Scientist #1, còn khối từ vựng nhưng không tính; vòng 2, pm 08/12: `plate` dạy ở bài 1, đoạn năm, in đậm, có khối từ vựng); Chơi `axis` và `multi_choice` hai đáp án đúng giữ; Khởi động w2 đổi (`true_false`, version 2); q2 version 2 (câu Từ mới). Dãy format không đổi (sc·fbb·tf·mc·sc·tf). Ý "đá nóng nhẹ, dâng lên; đá nguội nặng, chìm" vẫn dạy, bằng nồi canh, không gọi `convection`.
 
 ### 02-cac-mang-troi-cham
 thinking_tool: sequence
@@ -122,6 +124,7 @@ q5: single_choice
 q6: true_false
 tier: 1
 > Bậc 1 (soạn 03/12): Chơi `row` năm ô "một đại dương mở ra thế nào", nhìn mặt cắt (một khối đất liền làm ô mốc → đất phồng lên và nứt → một thung lũng dài sụt xuống → nước biển tràn vào thành biển hẹp → đại dương rộng có sống núi ở giữa), không nhãn mũi tên. Có thí nghiệm "Ghép lại trang giấy". Misconception `continents_never_move`; `multi_choice` ba đáp án đúng. Khớp bài thật.
+> SK-136 (08/12, content-editor E): bài 2 dựng lại chữ; bốn từ core đổi thành `continent`, `fossil`, `supercontinent`, `mid-ocean ridge` (bỏ `evidence`, `drift`, ghi chú `Pangaea` chỉ còn ở ghi chú; `drift` là từ thường); q2 version 2 (câu Từ mới hỏi `supercontinent`); Chơi `row`, thí nghiệm, dãy format giữ.
 
 ### 03-nui-moc-len-the-nao
 thinking_tool: spectrum
@@ -130,6 +133,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Bậc 2 (soạn 03/12): Chơi `axis` năm ô **không ô mốc** "ép ít → ép nhiều" (lớp đá phẳng → gợn sóng nhẹ → nếp uốn chặt → nếp uốn nhô thành đồi → đỉnh núi cao nhọn), hai nhãn đầu trục. Nối thẳng thí nghiệm "Núi bằng khăn giấy". Câu q4 `order_sequence` xếp hành trình của một vỏ sò từ đáy biển lên đỉnh núi, khác chuỗi Chơi. Ví dụ Hi-ma-lay-a, An-đét, An-pơ, Áp-pa-lát (G5), tên bài không có địa danh. Misconception `mountains_never_change`. Khớp bài thật.
+> SK-136 (08/12, content-editor E): bài 3 viết lại đoạn hai, bốn, năm (câu đầu không thuật ngữ; đoạn năm trả lời "vì sao núi cao, núi thấp"); bốn từ core giữ (collide, fold, uplift, mountain range); Khởi động w2 đổi nhãn một lựa chọn nên version 2; thí nghiệm, Chơi `axis`, dãy format giữ.
 
 ### 04-vanh-dai-lua
 thinking_tool: layer
@@ -138,6 +142,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Bậc 2 (soạn 03/12): Chơi `stack` năm tầng "bên dưới một ngọn núi lửa ở Vành đai lửa", từ trên xuống (núi lửa làm ô mốc → túi mác-ma → đá manti đang nóng chảy → mảng đại dương đang chìm → lớp manti sâu), không nhãn tầng, có hình nền. Không dạy cơ chế "kẹt rồi bật" của đứt gãy (để bài 5). Misconception `volcanoes_anywhere`; `multi_choice` một đáp án đúng. Không thí nghiệm. Thẻ thưởng `mariana_trench` (`rare`). Khớp bài thật.
+> SK-136 (08/12, content-editor E): bài 4 viết lại cả năm đoạn; bốn từ core đổi thành `Ring of Fire`, `subduction`, `trench`, `magma` (bỏ `boundary`, thay bằng "edges"; `dense` thành "heavy"); q3 version 2 (thẻ `crater` thành `hill`); Chơi `stack`, dãy format, `multi_choice` một đáp án đúng giữ. Bài 7 (người F): bài 4 chỉ định nghĩa `magma` (vocab); `lava`, `volcano`, `earthquake` bé gặp trong chữ nhưng không là từ của bài 4.
 
 ### 05-dut-gay-va-dong-dat
 thinking_tool: causal_chain
@@ -146,6 +151,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Bậc 2 (soạn 03/12, người B): Chơi `row` năm ô **không ô mốc**, bé đặt cả năm thẻ (các mảng đẩy từ từ → bị ma sát giữ, đá cong lại → đá đột ngột trượt và bật lại → sóng địa chấn lan ra → mặt đất rung, mạnh nhất gần tâm chấn); gộp "kẹt" và "cong" vào một thẻ để chỉ một thứ tự đúng. Câu q3 `order_sequence` xếp nơi rung mạnh tới yếu theo khoảng cách tới tâm chấn, khác chuỗi Chơi. Dãy format fbb·tf·os·mc·sc·tf (khác bài 4). Có thí nghiệm "Kẹt rồi trượt" (sách nặng, dây, dây chun; `rubber_band` là `material_id` mới, xem ticket). Misconception `quake_without_buildup`; `multi_choice` hai đáp án đúng. **Không có câu an toàn khi động đất**: `read_passage` Scientist không có ô "Cùng người lớn", và Discoverer *Bề mặt Trái Đất* bài 5 đã có ô đó (G3, G4) (pm chốt 03/12, lượt 7). Thẻ thưởng `san_andreas`. Khớp bài thật.
+> SK-136 (08/12, content-editor F): bài 5 giữ thí nghiệm, Chơi `row`, dãy format; từ core còn bốn (fault, friction, epicentre, seismic wave), bỏ `aftershock`; q4 version 2.
 
 ### 06-khoang-vat-va-tinh-the
 thinking_tool: layer
@@ -154,6 +160,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Bậc 2 (soạn 03/12, người B): **đổi khung** `axis` → `stack` năm tầng "phóng to dần" (núi đá hoa cương làm ô mốc ở trên → một mẩu đá hoa cương → hạt các khoáng vật → một hạt thạch anh là một tinh thể → các hạt nhỏ xếp theo khuôn), không nhãn tầng, có hình nền. Lý do: trục cỡ tinh thể chỉ có ba bậc sạch (đá vỏ chai, ba-dan, hoa cương); "tinh thể rất to" (pegmatit) to chủ yếu vì mác-ma nhiều nước, không chỉ vì nguội chậm, nên không đặt cuối trục được; ba thẻ không đủ bốn thẻ bé đặt. Ý "nguội chậm thì tinh thể to" ở Dừng lại nghĩ, q4, q5 và câu hỏi mở. Kề nhau: bài 5 `row`, bài 7 `cycle` (bài 4 cũng `stack` nhưng không liền kề). Dãy format sc·fbb·mc·tf·sc·tf. Misconception `crystals_only_gems`; `multi_choice` một đáp án đúng. Không thí nghiệm. Thẻ thưởng `naica_crystals`. Khớp bài thật.
+> SK-136 (08/12, content-editor F, vòng 2): bài 6 có bốn từ core (mineral, crystal, geode, quartz; khôi phục `quartz` với `id` cũ), bỏ `particle` (tả bằng "tiny bits"); Chơi `stack` giữ.
 
 ### 07-chu-trinh-da
 thinking_tool: feedback_loop
@@ -163,6 +170,7 @@ q6: true_false
 tier: 4
 capstone: true
 > Bậc 4, capstone (soạn 03/12, người B): ráp hình lớn `cycle` **sáu ô**, ô một đặt sẵn (dưới sâu, đá nóng chảy thành mác-ma), bé đặt năm thẻ: mác-ma nguội thành đá mác-ma (bài 4, 6) → bị nâng lên cao, đá bị bào mòn thành mảnh vụn (bài 3) → sông thả mảnh vụn thành lớp → các lớp bị nén thành đá trầm tích → bị vùi sâu, đá đổi thành đá biến chất (bài 1, 3) → về ô đầu. Gộp "nâng lên" với "bào mòn" vì đá loại nào cũng bị nâng được (thẻ riêng sẽ đặt được hai chỗ). Nối mạch chuyển động mảng và mạch đá; câu q5 DOK 3 "vì sao thấy đá hoa cương trên đỉnh núi" ghép bài 3, 6, 7 (không dùng ý vỏ sò trên đỉnh núi vì bài 3 câu q4 đã có); câu hỏi mở trả lời lại Câu hỏi lớn (bài 1, 2, 3, 5). Dãy format tf·fbb·mc·sc·sc·tf (khác bài 6). Misconception `rock_cycle_one_path` (q6 ngay sau vòng một chiều của Chơi); `multi_choice` ba đáp án đúng. Không thí nghiệm (mô hình chu trình đá phổ biến dùng bút sáp nung chảy hay kẹo: đều cấm). Thẻ thưởng `the_wave` (`rare`). Khớp bài thật.
+> SK-136 (08/12, content-editor F): bài 7 dựng lại chữ (capstone, Chơi `cycle`, câu hỏi mở giữ); còn bốn từ core (rock cycle, igneous rock, sedimentary rock, metamorphic rock), bỏ `deposition` (nên Ranh giới "lắng đọng" chỉ còn là ý, không là từ); q2 version 2, câu Từ mới hỏi `sedimentary rock` (vòng 2: thẻ nhiễu `erosion` đổi thành `magma`). Dãy format không đổi (tf·fbb·mc·sc·sc·tf). Bài 7 dựa vào `magma`, `lava`, `earthquake`, `volcano` của bài 4 và `mineral`, `crystal` của bài 6.
 > Tự kiểm cả chủ đề (người B, 03/12): Chơi axis · row · axis · stack · row · stack · cycle, không hai bài liền nhau trùng, bốn dạng; bậc 1 · 1 · 2 · 2 · 2 · 2 · 4, không giảm; thí nghiệm bài 2, 3, 5 (ba trên bảy); `multi_choice` số đúng: một ở bài 4, 6; hai ở bài 1, 5; ba ở bài 2, 7 (mỗi số hai trên sáu, không số nào quá một nửa); dãy format bài 4→5, 5→6, 6→7 khác nhau.
 
 ## Ghi chú
@@ -185,13 +193,13 @@ capstone: true
 
 ### Ranh giới (G4: mỗi ý dạy một lần)
 
-- **Discoverer *Bề mặt Trái Đất* bài 3** (*Bên trong Trái Đất*): tên ba lớp vỏ, lớp manti, nhân; "biển đá nóng chảy" không phải một lớp. Bài 1 không dạy lại tên lớp, không in đậm `crust`, `mantle`, `core`; đoạn một nhắc một câu "Em đã biết…" rồi đào sâu (nhiệt độ theo độ sâu, rắn và lỏng, chảy chậm, đối lưu).
+- **Discoverer *Bề mặt Trái Đất* bài 3** (*Bên trong Trái Đất*): tên ba lớp vỏ, lớp manti, nhân; "biển đá nóng chảy" không phải một lớp. SK-136 (08/12): rubric K14 coi từ Discoverer là chưa học ở Scientist, nên bài 1 in đậm và dạy lại `crust`, `mantle`, `core` (đoạn hai) và dạy `plate` (đoạn năm; `layer` đã gặp ở Scientist #1); phần đào sâu: nhiệt độ theo độ sâu, rắn và lỏng, chảy chậm như sông băng, nóng thì dâng, nguội thì chìm (không gọi tên `convection`).
 - **Discoverer *Đá và đất* bài 13, 14:** vỏ dưới đất liền dày hơn dưới biển, lỗ khoan sâu nhất; nhân ngoài lỏng, nhân trong rắn, sóng động đất cho ta biết. Bài 1 dùng ý "nhân ngoài lỏng, nhân trong rắn" ở một câu, không in đậm `outer core`, `inner core`, `solid`, `liquid`; không nói lại lỗ khoan.
-- **Discoverer *Bề mặt Trái Đất* bài 4, 5:** núi lửa phun, mác-ma và dung nham, miệng núi lửa; vỏ vỡ thành mảng, mảng trượt thì đất rung, sóng thần. Bài 4 không dạy lại núi lửa phun ra sao (`magma`, `lava`, `volcano` không in đậm); dạy vì sao núi lửa xếp thành vành đai (mảng chìm xuống, nước giúp đá nóng chảy). Cơ chế "kẹt rồi bật" ở đứt gãy để bài 5.
+- **Discoverer *Bề mặt Trái Đất* bài 4, 5:** núi lửa phun, mác-ma và dung nham, miệng núi lửa; vỏ vỡ thành mảng, mảng trượt thì đất rung, sóng thần. Bài 4 không dạy lại núi lửa phun ra sao (`lava`, `volcano` không in đậm; SK-136: `magma` in đậm một lần ở đoạn bốn vì K14); dạy vì sao núi lửa xếp thành vành đai (mảng chìm xuống, nước giúp đá nóng chảy). Cơ chế "kẹt rồi bật" ở đứt gãy để bài 5.
 - **Discoverer *Đá và đất* bài 4, 6, 7:** ba loại đá sinh ra thế nào; phong hoá, xói mòn (`erosion` là từ core ở đó); hoá thạch hình thành. Bài 3 nói "xói mòn" một câu, không in đậm; bài 2 dùng hoá thạch làm bằng chứng, không dạy lại cách hoá thạch hình thành. Ba loại đá và chu trình là của bài 7.
 - **Discoverer *Bề mặt Trái Đất* bài 2:** tên bảy châu lục, năm đại dương. Chủ đề này gọi tên châu lục, đại dương như điều bé đã biết.
 - **Scientist #1, #2:** trọng lực kéo về tâm (Scientist #1 bài 2) chỉ nhắc nếu cần, không dạy lại.
-- **Trong chủ đề:** `dense` là từ core bài 1, bài 4 dùng lại không in đậm. `mid-ocean ridge` là từ core bài 2; bài 4 nhắc "sống núi giữa đại dương" một câu (Iceland). `fault`, `stress`, sóng địa chấn là của bài 5; `mineral`, `crystal` của bài 6; `igneous`, `sedimentary`, `metamorphic` và vòng đá của bài 7.
+- **Trong chủ đề (SK-136, 08/12):** từ core theo bài: bài 1 `crust`, `mantle`, `core`, `plate` (`plate` in đậm ở đoạn năm bài 1; bài 2 không in đậm lại; `layer` đã gặp ở Scientist #1); bài 2 `continent`, `fossil`, `supercontinent`, `mid-ocean ridge`; bài 3 `collide`, `fold`, `uplift`, `mountain range`; bài 4 `Ring of Fire`, `subduction`, `trench`, `magma`. `dense`, `convection`, `boundary`, `evidence` không còn là từ core (bài 1 dùng "heavy", bài 4 "edges"). Bài 4 không nhắc sống núi giữa đại dương ngoài đoạn Quiz (không còn câu Iceland). `fault`, `stress`, sóng địa chấn là của bài 5; `mineral`, `crystal` của bài 6; `igneous`, `sedimentary`, `metamorphic` và vòng đá của bài 7.
 
 ### An toàn
 
@@ -220,4 +228,4 @@ capstone: true
 
 ### Chấm Mức (tạm)
 
-A3 · B3 · C2 · D3 · E2 = mười ba điểm, Mức 4. B3: cần *Bề mặt Trái Đất* và *Đá và đất*. D3: convection, dense, supercontinent, mid-ocean ridge, subduction, trench, fault, mineral, crystal.
+A3 · B3 · C2 · D3 · E2 = mười ba điểm, Mức 4. B3: cần *Bề mặt Trái Đất* và *Đá và đất*. D3 (giữ mức, danh sách từ cập nhật SK-136 vòng 2, 08/12): layer, crust, mantle, plate, supercontinent, mid-ocean ridge, subduction, trench, fault, mineral, crystal, igneous, sedimentary, metamorphic.

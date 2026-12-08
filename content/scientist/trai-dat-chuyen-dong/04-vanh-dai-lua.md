@@ -21,7 +21,7 @@ vi: Vành đai lửa: nơi các mảng gặp nhau
 en: I can explain why so many volcanoes and earthquakes form where plates meet.
 vi: Em giải thích được vì sao rất nhiều núi lửa và động đất hình thành ở nơi các mảng gặp nhau.
 > G1–G5 (pm 03/12): Vành đai lửa là dải tự nhiên qua nhiều châu lục, không coi là địa danh. Ví dụ trải khắp vành đai (Niu Di-lân, Nhật Bản, A-lát-xca, Chi-lê, An-đét) và ngoài vành đai (Ai-xơ-len, Ha-oai); không xoay quanh một nước. Không ví dụ Việt Nam (Việt Nam không nằm trên vành đai; không cần nhắc).
-> Ranh giới (`_topic.md`): Discoverer *Bề mặt Trái Đất* bài 4 dạy núi lửa phun ra sao (mác-ma, dung nham, miệng núi lửa), bài 5 dạy "mảng trượt thì đất rung". Bài này không in đậm `volcano`, `magma`, `lava`, `earthquake`; dạy vì sao núi lửa xếp thành vành đai (mảng đại dương chìm, nước giúp đá nóng chảy). Cơ chế "kẹt rồi bật" ở đứt gãy để bài 5: đoạn năm chỉ nói "the plates grind past each other".
+> Ranh giới (`_topic.md`): Discoverer *Bề mặt Trái Đất* bài 4 dạy núi lửa phun ra sao (mác-ma, dung nham, miệng núi lửa), bài 5 dạy "mảng trượt thì đất rung". SK-136: bài này không in đậm `volcano`, `lava`, `earthquake`; `magma` in đậm một lần ở đoạn bốn vì K14 coi từ Discoverer là chưa học ở Scientist; dạy vì sao núi lửa xếp thành vành đai (mảng đại dương chìm, nước giúp đá nóng chảy). Cơ chế "kẹt rồi bật" ở đứt gãy để bài 5: đoạn năm chỉ nói "the plates grind past each other".
 > An toàn (`_topic.md`): mọi ảnh núi lửa là cảnh tự nhiên, không người, không nhà; chữ không kể thảm hoạ.
 
 ## Ý chính
@@ -32,7 +32,8 @@ vi: Em giải thích được vì sao rất nhiều núi lửa và động đấ
 3.en: A sinking plate carries water down, so rock melts and magma rises.
 3.vi: Mảng đang chìm mang nước xuống sâu, làm đá nóng chảy, và mác-ma dâng lên.
 > Từ cụ thể tới trừu tượng: hình mẫu thấy trên quả địa cầu → điều xảy ra ở mép mảng (không thấy được) → vì sao đá nóng chảy ở đó. Câu EN tám, mười, mười hai từ.
-> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay lượt 7, máy kiểm lại): ý một ↔ đoạn hai (plates, meet); ý hai ↔ đoạn ba (ocean, plates, heavy); ý ba ↔ đoạn bốn (plate, sinks, carries, water, down). Lượt 7: ý hai thêm "heavy", ý ba viết lại theo câu đầu đoạn bốn, để hai ý không cùng nhắm đoạn ba (`same_best_group`). Đoạn một (hình móng ngựa) và năm (động đất, ngoại lệ) không ghép ý chính.
+> K1–K16 (SK-136, 08/12): bậc viết lại chữ (trước trượt khoảng 5/16: K1 K5 K8 K14 K16; nặng K1 K5 K14) → sau 0/16 (nháp AI, tự chấm; tester chấm lại). K14 = 4 (subduction, trench, magma, earthquake; đếm tay, dev chạy `terms`); từ học ở bài 1 tới 3 dùng tự do: crust, mantle, plate, layer, fossil, mid-ocean ridge, fold, collide, mountain range; từ thường: plate, volcano (Scientist #2). Tên riêng: Ring of Fire, Pacific, New Zealand, Alaska, Chile, Hawaii. Bỏ `boundary` (đổi thành "edges"), `dense` (đổi thành "heavy"), `convection`, `Iceland`, `mid-ocean ridge` khỏi đoạn năm. K8: ý EN 8 · 10 · 12 từ; ý một không thuật ngữ; ý hai chỉ "ocean plates" (từ thường); ý ba có `magma` (đã định nghĩa ở đoạn bốn trước khi bé gặp lại). K5: câu hỏi trục + câu hỏi dẫn "Why do they line up?" (đoạn một); từ nối So (đoạn hai, năm), when/then (đoạn ba), as (đoạn bốn); đoạn năm trả lời trục. K16: đoạn một, hai, ba, bốn không số; đoạn năm một số ("nine in every ten") và `fact` đoạn một một số (bốn mươi nghìn ki-lô-mét). K15: đoạn bốn bốn câu sự kiện và một câu đỡ ("The melted rock is called magma").
+> Ghép ý chính với câu đầu đoạn (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn hai ("Earth's plates meet along their edges.": plates, meet); ý hai ↔ đoạn ba ("Ocean plates are made of heavy rock.": ocean, plates, heavy); ý ba ↔ đoạn bốn ("As the plate sinks, it carries sea water down with it.": plate, carries, water, down). Đoạn một (hình móng ngựa) và năm (trả lời trục) không ghép ý chính.
 
 ## Khởi động
 
@@ -120,10 +121,11 @@ feedback_false.vi: Dãy An-đét đúng là nằm ở nơi mảng đại dương
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười ba từ EN (đếm tay 03/12: bốn mươi mốt, bốn mươi ba, ba mươi tám, bốn mươi bốn, bốn mươi bảy), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 230 · 250 · 220 · 235 · 265, dài nhất đoạn năm khoảng hai trăm sáu mươi lăm. VI khoảng 245 · 260 · 210 · 215 · 265, dài nhất đoạn năm khoảng hai trăm sáu mươi lăm (sát mức 270: máy đếm lại, quá thì rút câu Ha-oai). Dưới mức 290 / 270.
-> Mạch: núi lửa xếp thành hình móng ngựa quanh Thái Bình Dương → núi lửa, động đất ở ranh giới mảng → mảng đại dương đặc chìm xuống, tạo rãnh → nước mang xuống giúp đá nóng chảy, mác-ma dâng lên thành hàng núi lửa → động đất cũng ở vành đai; ngoại lệ Ai-xơ-len, Ha-oai.
+> Câu hỏi trục: Why do volcanoes form a ring around the Pacific? · Vì sao núi lửa xếp thành vòng quanh Thái Bình Dương?
+> SK-136 (08/12): viết lại chữ cả năm đoạn theo K1–K16 (câu đầu không thuật ngữ; câu dài nhất mười hai từ; đoạn năm thành đoạn kết trả lời câu hỏi trục). Năm đoạn, hai trăm lẻ năm từ EN (đếm tay: bốn mươi mốt, bốn mươi, ba mươi tám, bốn mươi sáu, bốn mươi). Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 228 · 239 · 212 · 244 · 233, dài nhất đoạn bốn 244. VI (đếm tay, ước): khoảng 241 · 237 · 223 · 230 · 236, dài nhất đoạn một khoảng 241. Máy đếm lại.
+> Mạch: núi lửa xếp thành hình móng ngựa quanh Thái Bình Dương, vì sao thẳng hàng (câu hỏi dẫn) → núi lửa, động đất ở mép mảng → mảng đại dương nặng chìm xuống, tạo rãnh → nước mang xuống làm đá nóng chảy, mác-ma dâng lên thành hàng núi lửa → mảng chìm bao quanh Thái Bình Dương nên núi lửa cũng bao quanh; động đất cũng ở vành đai; một vài núi lửa nằm xa vành đai (Ha-oai) (trả lời câu hỏi trục). Bỏ Ai-xơ-len và "đá nóng dâng từ sâu" để mỗi câu dưới mười hai từ; chữ Ha-oai chỉ còn một câu, ảnh `read_p5` vẫn khớp.
 > Dừng lại nghĩ sau đoạn hai: mảng đại dương gặp lục địa thì mảng nào chìm; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: Ring of Fire (đoạn một), boundaries (đoạn hai, `{boundary}`), subduction, trench (đoạn ba). `dense` (bài 1), `mid-ocean ridge` (bài 2) không in đậm lại.
+> Từ in đậm: Ring of Fire (đoạn một), subduction, trench (đoạn ba), magma (đoạn bốn). `mid-ocean ridge` (bài 2) không in đậm lại; `boundary` và `dense` bỏ.
 > Hình: hai ảnh thật (núi lửa hình nón phủ tuyết ở A-lát-xca, dung nham phun ở Ha-oai) và ba sơ đồ giấy cắt (vành đai móng ngựa không bản đồ thật, quả cầu chia mảng, mặt cắt mảng chìm).
 
 ### read
@@ -135,8 +137,8 @@ stop.question.en: An ocean plate meets a continent. Which one goes down, do you 
 stop.question.vi: Một mảng đại dương gặp một lục địa. Em nghĩ mảng nào sẽ đi xuống?
 
 #### paragraph read_p1
-text.en: Mark every active volcano on a globe, and a pattern appears. Many form a giant horseshoe around the Pacific Ocean. It runs from New Zealand up past Japan, across to Alaska, then down to Chile. This is the **Ring of Fire**.
-text.vi: Đánh dấu mọi núi lửa đang hoạt động lên quả địa cầu, em sẽ thấy một hình mẫu. Nhiều núi lửa xếp thành một hình móng ngựa khổng lồ quanh Thái Bình Dương. Nó chạy từ Niu Di-lân lên qua Nhật Bản, sang A-lát-xca, rồi xuống tới Chi-lê. Đó là Vành đai lửa.
+text.en: Mark every active volcano on a globe, and a pattern appears. Many form a giant horseshoe around the Pacific Ocean. It runs from New Zealand to Alaska, then down to Chile. This is the **Ring of Fire**. Why do they line up?
+text.vi: Đánh dấu mọi núi lửa đang hoạt động lên quả địa cầu, em thấy một hình mẫu. Nhiều núi lửa xếp thành hình móng ngựa quanh Thái Bình Dương. Nó chạy từ Niu Di-lân tới A-lát-xca, rồi xuống tới Chi-lê. Đó là Vành đai lửa. Vì sao chúng xếp hàng thế?
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang 3:2: một vùng biển xanh lam lớn hình tròn ở giữa khung; quanh mép là các mảnh đất giấy bo tròn tượng trưng màu đất (**không** vẽ đường bờ biển thật, không có châu Á, Đông Nam Á, không bản đồ thật); dọc theo mép đất sát biển, một chuỗi núi lửa giấy nhỏ hình nón chóp đỏ cam xếp thành hình móng ngựa hở ở phía dưới. Không biên giới, không chữ, không mũi tên, không ngọn lửa. Từ khoá tìm ảnh (EN): Ring of Fire horseshoe volcanoes schematic
 image.alt.en: A horseshoe of small volcanoes around a big ocean
 image.alt.vi: Một hình móng ngựa gồm nhiều núi lửa nhỏ quanh một đại dương lớn
@@ -145,12 +147,13 @@ fact.vi: Vành đai lửa dài khoảng bốn mươi nghìn ki-lô-mét. Dài c�
 > [CẦN KIỂM] (1) Vành đai lửa dài khoảng bốn mươi nghìn ki-lô-mét, có khoảng bốn trăm năm mươi núi lửa, hơn ba phần tư số núi lửa đang hoạt động và đã ngủ của Trái Đất. (2) Chu vi Trái Đất ở xích đạo khoảng bốn mươi nghìn ki-lô-mét. Nguồn (chưa mở): USGS, "Ring of Fire" (Volcano Hazards Program), https://www.usgs.gov/programs/VHP ; NOAA Ocean Exploration, "What is the Ring of Fire?", https://oceanexplorer.noaa.gov/facts/rof.html . `fact` không trùng `fact` thẻ thưởng. Hình là sơ đồ giấy cắt, không phải bản đồ (luật bản đồ Việt Nam, `_topic.md`).
 
 #### paragraph read_p2
-text.en: Earth's plates meet along their edges, called **boundaries**{boundary}. Most volcanoes and earthquakes happen at these boundaries, not in the middle of plates. Around the Pacific, plates meet on almost every side. So the ocean is ringed with volcanoes, and the ground shakes often.
-text.vi: Các mảng của Trái Đất gặp nhau dọc theo mép của chúng, gọi là ranh giới mảng. Phần lớn núi lửa và động đất xảy ra ở các ranh giới này, không ở giữa mảng. Quanh Thái Bình Dương, các mảng gặp nhau ở gần như mọi phía. Vì vậy đại dương này có núi lửa bao quanh, và mặt đất hay rung.
+text.en: Earth's plates meet along their edges. Most volcanoes and earthquakes happen at these edges. Few happen in the middle of plates. Around the Pacific, plates meet on almost every side. So volcanoes ring the ocean, and the ground shakes often.
+text.vi: Các mảng Trái Đất gặp nhau dọc theo mép. Phần lớn núi lửa và động đất xảy ra ở các mép này. Rất ít xảy ra ở giữa mảng. Quanh Thái Bình Dương, các mảng gặp nhau ở gần như mọi phía. Vì vậy núi lửa bao quanh đại dương, và mặt đất hay rung.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang 3:2: Trái Đất theo bộ mảnh chung của Discoverer #7 (không châu lục thật), mặt quả cầu chia thành bảy, tám tấm mảng giấy màu đất khác nhau, mép mảng rõ; dọc theo các mép mảng có những núi lửa nhỏ hình nón chóp đỏ cam và vài vòng gợn sóng kem nhỏ (động đất); giữa các tấm mảng trơn, không có gì. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): globe tectonic plates volcanoes at edges illustration
 image.alt.en: A globe split into plates, volcanoes along the edges
 image.alt.vi: Quả cầu chia thành nhiều mảng, núi lửa dọc theo mép mảng
 > [CẦN KIỂM] Phần lớn núi lửa và động đất ở ranh giới mảng; một số ở giữa mảng (điểm nóng). Nguồn (chưa mở): USGS, "This Dynamic Earth: Plate tectonics and people"; USGS Earthquake Hazards Program. `volcanoes`, `earthquakes` không in đậm (từ core Discoverer).
+> Soát K1: câu đầu đoạn hai "Earth's plates meet along their edges", không thuật ngữ (SK-136 bỏ `boundary`, thay bằng "edges", lớp từ bé đã biết). Câu "Few happen in the middle of plates" thay vế "not in the middle" để tránh phủ định; vẫn đúng với [CẦN KIỂM] điểm nóng.
 
 #### think read_think_ocean
 label.en: The ocean plate sinks under
@@ -172,31 +175,33 @@ label.vi: Không mảng nào, cả hai dừng lại
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng khung: hai mảng chạm mép nhau, cả hai nằm phẳng, không mảng nào đi xuống. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two plates touching flat illustration
 image.alt.en: Two plates touching edge to edge, both flat
 image.alt.vi: Hai mảng chạm mép nhau, cả hai nằm phẳng
-> Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, sáu và bảy từ; lựa chọn dài nhất năm từ. Bé dùng lại ý `dense` của bài 1 để đoán.
+> Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, sáu và bảy từ; lựa chọn dài nhất năm từ. Bé dùng lại ý "đá nặng chìm" (bài 1 đoạn bốn: đá nguội nặng hơn, chìm) để đoán.
 
 #### paragraph read_p3
-text.en: Ocean plates are made of heavy, dense rock. When an ocean plate meets a lighter plate, it bends and slides underneath. This sinking is called **subduction**. Where the plate dives down, the sea floor forms a deep **trench**.
-text.vi: Mảng đại dương làm bằng đá nặng và đặc. Khi một mảng đại dương gặp một mảng nhẹ hơn, nó uốn cong và trượt xuống bên dưới. Sự chìm xuống này gọi là sự hút chìm. Ở chỗ mảng lao xuống, đáy biển tạo thành một rãnh sâu.
+text.en: Ocean plates are made of heavy rock. An ocean plate can meet a lighter plate. Then it bends and slides underneath. This sinking is called **subduction**. Where the plate dives down, the sea floor forms a deep **trench**.
+text.vi: Mảng đại dương làm bằng đá nặng. Một mảng đại dương có thể gặp một mảng nhẹ hơn. Khi đó nó uốn cong và trượt xuống bên dưới. Sự chìm xuống này gọi là sự hút chìm. Ở chỗ mảng lao xuống, đáy biển tạo thành một rãnh sâu.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang 3:2, mặt cắt (cùng bộ màu lớp chủ đề): bên trái là biển xanh lam trên mảng đại dương xám xanh sẫm; mảng này uốn cong và chúi xuống dưới mảng lục địa nâu đất bên phải; ngay chỗ gặp nhau, đáy biển khoét thành một rãnh hẹp, sâu, tối; bên dưới là lớp manti đỏ cam đất. Mảng đang chìm có hai bản mờ phía sau để gợi hướng. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): subduction zone trench cross-section diagram
 image.alt.en: An ocean plate sliding under land, making a trench
 image.alt.vi: Mảng đại dương trượt xuống dưới đất liền, tạo rãnh sâu
 > [CẦN KIỂM] Thạch quyển đại dương đặc hơn thạch quyển lục địa nên chìm xuống ở đới hút chìm; rãnh đại dương hình thành ở chỗ mảng bắt đầu chìm. Nguồn (chưa mở): USGS, "This Dynamic Earth: Understanding plate motions" (Oceanic-continental convergence); NOAA Ocean Exploration, "What is an ocean trench?". Thuật ngữ VI "sự hút chìm" (cần người duyệt chuyên môn xác nhận cách gọi cho trẻ).
 
 #### paragraph read_p4
-text.en: As the plate sinks, it carries sea water down with it. Deep below, the water helps hot mantle rock above it melt. This magma is lighter than the rock around it, so it rises. Where it breaks through, a line of volcanoes grows.
-text.vi: Khi mảng chìm xuống, nó mang theo nước biển xuống cùng. Ở sâu bên dưới, nước giúp đá manti nóng phía trên nóng chảy. Mác-ma này nhẹ hơn đá xung quanh, nên nó dâng lên. Ở chỗ nó trồi lên được, một hàng núi lửa mọc lên.
+text.en: As the plate sinks, it carries sea water down with it. Deep below, the water helps hot mantle rock melt. The melted rock is called **magma**. Magma is lighter than the rock around it, so it rises. Where it breaks through, a line of volcanoes grows.
+text.vi: Khi mảng chìm xuống, nó mang theo nước biển xuống cùng. Ở dưới sâu, nước làm đá manti nóng chảy ra. Đá nóng chảy ấy gọi là mác-ma. Mác-ma nhẹ hơn đá xung quanh, nên nó dâng lên. Ở chỗ nó trồi lên, một hàng núi lửa mọc lên.
 image.brief: [ảnh] Một núi lửa hình nón cân đối phủ tuyết ở chuỗi đảo A-lê-út, A-lát-xca (ví dụ núi Shishaldin hay Pavlof), có thể có làn hơi trắng mỏng trên đỉnh, biển hay đồng cỏ phía trước (USGS, Đài quan sát núi lửa A-lát-xca, phạm vi công cộng). Không người, không nhà, không chữ, không logo. Từ khoá tìm ảnh (EN): Shishaldin volcano snow cone USGS AVO
 image.alt.en: A snowy, cone-shaped volcano with a thin plume
 image.alt.vi: Một núi lửa hình nón phủ tuyết, có làn hơi mỏng
-> [CẦN KIỂM] Mảng chìm mang nước xuống; ở độ sâu khoảng một trăm ki-lô-mét nước thoát ra, làm hạ nhiệt độ nóng chảy của đá manti phía trên (nóng chảy nhờ thêm nước); mác-ma nhẹ hơn nên dâng lên, tạo cung núi lửa song song với rãnh. Nguồn (chưa mở): USGS, "How Volcanoes Work" / "This Dynamic Earth"; NOAA Ocean Exploration, "Ring of Fire". `magma`, `volcanoes` không in đậm (từ core Discoverer).
+> [CẦN KIỂM] Mảng chìm mang nước xuống; ở độ sâu khoảng một trăm ki-lô-mét nước thoát ra, làm hạ nhiệt độ nóng chảy của đá manti phía trên (nóng chảy nhờ thêm nước); mác-ma nhẹ hơn nên dâng lên, tạo cung núi lửa song song với rãnh. Nguồn (chưa mở): USGS, "How Volcanoes Work" / "This Dynamic Earth"; NOAA Ocean Exploration, "Ring of Fire". `volcanoes` không in đậm (từ core Discoverer); SK-136: `magma` in đậm một lần ở câu ba, sau lời tả "melted rock".
+> Soát K1: câu đầu đoạn bốn "As the plate sinks, it carries sea water down with it" không thuật ngữ; `magma` đứng sau "The melted rock". K15: bốn câu sự kiện (mảng mang nước xuống; nước làm đá chảy; mác-ma nhẹ nên dâng; hàng núi lửa mọc) và một câu đỡ. [CẦN KIỂM] "Water helps hot mantle rock melt": nước hạ nhiệt độ nóng chảy của đá, cách nói gọn cho trẻ.
 
 #### paragraph read_p5
-text.en: Earthquakes shake the Ring of Fire too, as the plates grind past each other. About nine in every ten earthquakes happen there. Not every volcano is on the ring. Iceland's volcanoes sit on a mid-ocean ridge. Hawaii's sit above hot rock rising from deep below.
-text.vi: Động đất cũng làm rung Vành đai lửa, khi các mảng cọ vào nhau. Khoảng chín phần mười số trận động đất xảy ra ở đó. Nhưng không phải núi lửa nào cũng ở trên vành đai. Núi lửa Ai-xơ-len ở trên sống núi giữa đại dương. Núi lửa Ha-oai ở trên đá nóng dâng lên từ rất sâu.
+text.en: Sinking plates ring the Pacific, so volcanoes ring it too. Earthquakes shake the ring too, as the plates grind past each other. Most of the world's earthquakes happen there. A few volcanoes, like Hawaii's, sit far from the ring.
+text.vi: Các mảng chìm bao quanh Thái Bình Dương, nên núi lửa cũng bao quanh nó. Động đất cũng làm rung Vành đai lửa, khi các mảng cọ vào nhau. Phần lớn các trận động đất trên thế giới xảy ra ở đó. Một vài núi lửa, như ở Ha-oai, nằm xa vành đai.
 image.brief: [ảnh] Dung nham phun thành vòi sáng từ khe nứt trên sườn một núi lửa thoải ở Ha-oai (khe nứt 3 trong đợt phun Mauna Loa năm hai nghìn không trăm hai mươi hai), chụp từ xa, ban ngày (USGS, Đài quan sát núi lửa Ha-oai, phạm vi công cộng). Không người, không nhà, không đường, không chữ. **Khác** ảnh `lava`, Kīlauea khe nứt 8 của Scientist #2 bài 2. Từ khoá tìm ảnh (EN): Mauna Loa 2022 fissure eruption USGS
 image.alt.en: Bright lava fountains on a wide, gentle volcano
 image.alt.vi: Vòi dung nham sáng rực trên một núi lửa thoải và rộng
-> [CẦN KIỂM] (1) Khoảng chín mươi phần trăm số trận động đất xảy ra dọc Vành đai lửa (USGS). (2) Ai-xơ-len nằm trên sống núi giữa Đại Tây Dương (bài 2); Ha-oai nằm trên điểm nóng (chùm manti), giữa mảng Thái Bình Dương. Nguồn (chưa mở): USGS, "Ring of Fire"; USGS HVO, "Hawaiian hotspot". "Grind past each other" là cách nói gọn, không dạy cơ chế đứt gãy (bài 5). Đoạn năm sát mức 270 ký tự VI.
+> [CẦN KIỂM] (1) Khoảng chín mươi phần trăm số trận động đất xảy ra dọc Vành đai lửa (USGS). (2) Ha-oai nằm trên điểm nóng (chùm manti), giữa mảng Thái Bình Dương, xa vành đai; chữ cho trẻ chỉ nói "far from the ring", không giải thích điểm nóng. Nguồn (chưa mở): USGS, "Ring of Fire"; USGS HVO, "Hawaiian hotspot". "Grind past each other" là cách nói gọn, không dạy cơ chế đứt gãy (bài 5). SK-136 bỏ câu Ai-xơ-len và câu "hot rock rising from deep below" (K8, mười hai từ mỗi câu).
+> Soát K5: câu đầu đoạn năm trả lời trục "Why do volcanoes form a ring around the Pacific?" (mảng chìm bao quanh, nên núi lửa bao quanh). Soát K16 (vòng 2, 08/12): bỏ số "nine in every ten" khỏi đoạn năm (số không mốc); chữ thành "Most of the world's earthquakes happen there", số chín mươi phần trăm còn ở [CẦN KIỂM] trên.
 
 ### new_words
 id: 4b154259-4080-43c2-a31f-fb24e7e12ca2
@@ -204,7 +209,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: boundary, ring_of_fire, subduction, trench
+term_keys: ring_of_fire, subduction, trench, magma
 
 ## Chơi
 
@@ -308,8 +313,9 @@ hint.en: Think about the edges of the plates.
 hint.vi: Em nghĩ tới mép của các mảng.
 explanation_correct.en: Yes. Most volcanoes and earthquakes happen where plates meet.
 explanation_correct.vi: Đúng rồi. Phần lớn núi lửa và động đất xảy ra ở nơi các mảng gặp nhau.
-explanation_wrong.en: The answer is where plates meet, at their boundaries.
-explanation_wrong.vi: Đáp án là nơi các mảng gặp nhau, ở ranh giới mảng.
+explanation_wrong.en: The answer is where plates meet, at their edges.
+explanation_wrong.vi: Đáp án là nơi các mảng gặp nhau, ở mép các mảng.
+> Soát K10: dựa trên đoạn hai. Đếm từ EN: hint 7; đúng 1 · 9; sai 9.
 > Bốn lựa chọn giấy cắt **mới**, khung dọc 4:5, cùng một quả cầu chia mảng (bộ mảnh Discoverer #7, không châu lục thật), chỉ khác chỗ đặt các chấm núi lửa. Hình câu hỏi app ẩn.
 
 #### option q1_boundaries
@@ -364,8 +370,9 @@ image.alt.en: The dark ocean plate bending down under the land
 image.alt.vi: Mảng đại dương sẫm màu uốn xuống dưới đất liền
 hint.en: Look for a plate that sinks beneath another plate.
 hint.vi: Em tìm mảng chìm xuống dưới một mảng khác.
-explanation_correct.en: Yes. In subduction, a dense ocean plate sinks beneath another plate.
-explanation_correct.vi: Đúng rồi. Trong sự hút chìm, một mảng đại dương đặc chìm xuống dưới một mảng khác.
+explanation_correct.en: Yes. A heavy ocean plate sinks beneath another plate, so this is subduction.
+explanation_correct.vi: Đúng rồi. Một mảng đại dương nặng chìm xuống dưới một mảng khác, nên đây là sự hút chìm.
+> Soát K10: dựa trên đoạn ba. Đếm từ EN: hint 9; đúng 1 · 10; sai 11; feedback dài nhất 12. `dense` bỏ, đổi sang "heavy" như đoạn ba.
 explanation_wrong.en: Only one picture shows a plate sinking under another plate.
 explanation_wrong.vi: Chỉ một hình cho thấy một mảng chìm xuống dưới mảng khác.
 > DOK 2: áp từ `subduction` vào bốn kiểu mảng gặp nhau (đoạn ba; bài 2 sống núi). `multi_choice` một đáp án đúng (`_topic.md`: bài 1 hai, bài 2 ba, bài 4 một; SK-047 giữ `instruction` chung). Bốn lựa chọn giấy cắt khung dọc 4:5, cùng khối mặt cắt hai mảng, chỉ khác cách hai mảng gặp nhau. Hình câu hỏi là lựa chọn Dừng lại nghĩ (không là lựa chọn câu này); app ẩn.
@@ -411,7 +418,7 @@ image.alt.vi: Một mảng phẳng có đồi thấp, không có mép gặp
 ### q3
 id: b05666b8-9683-450e-b39e-8d3a4be01052
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -423,11 +430,12 @@ sentence.vi: Một {1} dài và sâu dưới đáy biển cho thấy nơi một 
 answers: q3_trench
 hint.en: Think about the shape of the sea floor where a plate dives down.
 hint.vi: Em nghĩ tới hình dạng đáy biển ở chỗ một mảng lao xuống.
-explanation_correct.en: Yes. A trench forms where an ocean plate bends and sinks.
-explanation_correct.vi: Đúng rồi. Rãnh đại dương hình thành ở chỗ mảng đại dương uốn cong và chìm xuống.
+explanation_correct.en: Yes. The plate bends as it sinks, so the sea floor dips into a trench.
+explanation_correct.vi: Đúng rồi. Mảng uốn cong khi chìm, nên đáy biển lõm xuống thành rãnh.
 explanation_wrong.en: The word is trench. It is a deep dip where a plate sinks.
 explanation_wrong.vi: Từ cần điền là rãnh đại dương. Đó là chỗ trũng sâu nơi một mảng chìm.
-> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `trench`; bé phân biệt rãnh với sống núi (bài 2) và miệng núi lửa (Discoverer). Câu không chứa gốc từ. Bốn thẻ là danh từ chỉ địa hình, cùng là giấy cắt. Hình câu hỏi là thẻ Chơi ô mốc; app ẩn.
+> Soát K10: dựa trên đoạn ba. SK-136: đổi thẻ `crater` (từ Discoverer, K14 coi là từ mới) thành `hill` (từ thường) nên `version` 2; hình thẻ `q3_crater` bỏ, thẻ `q3_hill` vẽ mới. Đếm từ EN: câu 14; hint 11; đúng 1 · 9; sai 11; feedback dài nhất 9.
+> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `trench`; bé phân biệt rãnh với sống núi (bài 2) và đồi (nhô lên, không trũng). Câu không chứa gốc từ. Bốn thẻ là danh từ chỉ địa hình, cùng là giấy cắt. Hình câu hỏi là thẻ Chơi ô mốc; app ẩn.
 
 #### bank q3_trench
 label.en: trench
@@ -445,14 +453,14 @@ image.brief: Dùng lại hình `q2_ridge` ở bài `trai-dat-chuyen-dong/cac-man
 image.alt.en: A low chain of mountains under the sea
 image.alt.vi: Một dãy núi thấp dưới đáy biển
 
-#### bank q3_crater
-label.en: crater
-label.vi: miệng núi lửa
-feedback.en: A crater is the bowl at the top of a volcano.
-feedback.vi: Miệng núi lửa là chỗ lõm hình bát trên đỉnh núi lửa.
-image.brief: [hình vẽ] Giấy cắt style E (SK-104), thẻ từ: miệng núi lửa nhìn từ trên xuống, một vòng đá nâu xám bao quanh lòng chảo tối. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): volcano crater from above illustration
-image.alt.en: The round bowl at the top of a volcano
-image.alt.vi: Lòng chảo tròn trên đỉnh núi lửa
+#### bank q3_hill
+label.en: hill
+label.vi: đồi
+feedback.en: A hill rises up from the land. It is not a dip.
+feedback.vi: Đồi nhô lên từ mặt đất. Nó không phải chỗ trũng.
+image.brief: [hình vẽ] Giấy cắt style E (SK-104), thẻ từ: một quả đồi tròn phủ cỏ xanh dưới trời xanh nhạt, có một cây nhỏ trên đỉnh. Cùng kiểu thẻ từ với `q3_valley`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): green grassy hill illustration
+image.alt.en: A round green hill with one small tree
+image.alt.vi: Một quả đồi tròn xanh cỏ có một cây nhỏ
 
 #### bank q3_valley
 label.en: valley
@@ -476,8 +484,8 @@ image.alt.vi: Một núi lửa hình nón phủ tuyết, có làn hơi mỏng
 answer: true
 hint.en: Think about where the water from the sinking plate goes.
 hint.vi: Em nghĩ xem nước từ mảng đang chìm đi đâu.
-explanation_correct.en: Yes. Water from the sinking plate helps the rock above it melt.
-explanation_correct.vi: Đúng rồi. Nước từ mảng đang chìm giúp đá phía trên nóng chảy.
+explanation_correct.en: Yes. The sinking plate carries water down, so the rock above it melts more easily.
+explanation_correct.vi: Đúng rồi. Mảng đang chìm mang nước xuống, nên đá phía trên dễ nóng chảy hơn.
 explanation_wrong.en: It is true. Rock above the sinking plate melts, and the magma rises.
 explanation_wrong.vi: Câu này đúng. Đá phía trên mảng đang chìm nóng chảy, và mác-ma dâng lên.
 feedback_false.en: The magma really does come from rock above the sinking plate.
@@ -563,10 +571,11 @@ image.alt.en: A horseshoe of small volcanoes around a big ocean
 image.alt.vi: Một hình móng ngựa gồm nhiều núi lửa nhỏ quanh một đại dương lớn
 hint.en: Think about the pattern of volcanoes around the Pacific.
 hint.vi: Em nghĩ tới hình mẫu núi lửa quanh Thái Bình Dương.
-explanation_correct.en: Most volcanoes and earthquakes form where plates meet. They follow a pattern.
-explanation_correct.vi: Phần lớn núi lửa và động đất hình thành ở nơi các mảng gặp nhau. Chúng theo một hình mẫu.
-explanation_wrong.en: It is false. Volcanoes and earthquakes gather along plate boundaries, like the Ring of Fire.
-explanation_wrong.vi: Câu này sai. Núi lửa và động đất tụ lại dọc ranh giới mảng, như Vành đai lửa.
+explanation_correct.en: Most volcanoes and earthquakes form where plates meet, so they follow a pattern.
+explanation_correct.vi: Phần lớn núi lửa và động đất hình thành ở nơi các mảng gặp nhau, nên chúng theo một hình mẫu.
+explanation_wrong.en: It is false. Volcanoes and earthquakes gather along plate edges, like the Ring of Fire.
+explanation_wrong.vi: Câu này sai. Núi lửa và động đất tụ lại dọc mép các mảng, như Vành đai lửa.
+> Soát K10: dựa trên đoạn một, hai (hình móng ngựa, núi lửa ở mép mảng). Đếm từ EN: lời Na 12; hint 9; đúng 8 · 4; sai 3 · 12; feedback 3 · 10. Ngoại lệ Ha-oai (đoạn năm) không làm Na đúng: một câu nói núi lửa ấy "far from the ring", không nói "ngẫu nhiên".
 feedback_true.en: Look at the horseshoe. Volcanoes gather where plates meet, not by chance.
 feedback_true.vi: Em nhìn hình móng ngựa. Núi lửa tụ ở nơi các mảng gặp nhau, không phải ngẫu nhiên.
 > DOK 3: bắt lỗi lời Na (ý sai `volcanoes_anywhere`), dùng hình mẫu đoạn một và quy luật đoạn hai. Ngoại lệ Ha-oai (đoạn năm) không làm Na đúng: vẫn có lý do (đá nóng dâng lên), không ngẫu nhiên. `explanation_correct` đứng một mình (thẻ ôn), mười một từ.
@@ -607,18 +616,7 @@ text.vi: Mác-ma dâng lên thành núi lửa
 
 ## Từ vựng
 
-> Bốn từ core (boundary, Ring of Fire, subduction, trench), cả bốn in đậm một lần ở phần Đọc (`**boundaries**{boundary}`: đuôi -ies không nằm trong -s, -es, nên ghi key). `volcano`, `magma`, `lava`, `earthquake`, `crater` không lặp (từ core Discoverer); `dense` (bài 1), `mid-ocean ridge` (bài 2) không lặp.
-
-### boundary
-id: 75956788-b880-42a1-b1e1-057cb02f3040
-tier: core
-term.en: boundary
-term.vi: ranh giới mảng
-example.en: Iceland sits on a boundary where two plates pull apart.
-example.vi: Ai-xơ-len nằm trên một ranh giới mảng, nơi hai mảng tách nhau.
-image.brief: Dùng lại hình `read_p2`.
-image.alt.en: A globe split into plates, volcanoes along the edges
-image.alt.vi: Quả cầu chia thành nhiều mảng, núi lửa dọc theo mép mảng
+> Bốn từ core (Ring of Fire, subduction, trench, magma), cả bốn in đậm một lần ở phần Đọc. SK-136: bỏ `boundary` (vocab id 75956788 bỏ; chữ "edges"); thêm `magma` (id để trống) vì K14 coi từ Discoverer là chưa học ở Scientist. `volcano`, `lava`, `earthquake` không lặp; `mid-ocean ridge` (bài 2) không lặp.
 
 ### ring_of_fire
 id: aa80f8e4-ba85-442a-81d5-5eb7a21d72e0
@@ -653,6 +651,17 @@ image.brief: Dùng lại hình `read_p3`.
 image.alt.en: An ocean plate sliding under land, making a trench
 image.alt.vi: Mảng đại dương trượt xuống dưới đất liền, tạo rãnh sâu
 
+### magma
+id: 66bc2d7f-16df-49b2-88c9-8050c027532b
+tier: core
+term.en: magma
+term.vi: mác-ma
+example.en: Magma is hot melted rock under the ground.
+example.vi: Mác-ma là đá nóng chảy ở dưới lòng đất.
+image.brief: Dùng lại hình `w1_magma`.
+image.alt.en: A glowing pocket of melted rock under a volcano
+image.alt.vi: Một túi đá nóng chảy sáng rực dưới núi lửa
+
 ## Thưởng
 
 ### mariana_trench
@@ -683,22 +692,23 @@ image.alt.vi: Một con vật biển màu nhạt bám trên đá dưới biển 
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
 | `read_p1` | đoạn một, hình câu q6 (hiện), từ `ring_of_fire` | 3 |
-| `read_p2` | đoạn hai, hình câu q1 (ẩn), từ `boundary` | 3 |
+| `read_p2` | đoạn hai, hình câu q1 (ẩn) | 2 |
 | `read_p3` | đoạn ba, thẻ từ `q3_trench`, từ `trench` | 3 |
 | `read_p4` | đoạn bốn, hình câu q4 (hiện) | 2 |
 | `read_think_ocean` | Dừng lại nghĩ, hình câu q2 (ẩn) | 2 |
 | `arrange_volcano` | thẻ Chơi (ô mốc), hình câu q3 (ẩn) | 2 |
 | `arrange_slab` | thẻ Chơi, hình câu q5 (ẩn), từ `subduction` | 3 |
-| `w1_magma` | lựa chọn w1, hình câu w1 (ẩn) | 2 |
+| `w1_magma` | lựa chọn w1, hình câu w1 (ẩn), từ `magma` | 3 |
 | còn lại | một chỗ | 1 |
 
 - Trong lượt, ảnh hiện: bốn lựa chọn w1, `read_p4` bài 3 (w2), bốn lựa chọn q1, bốn lựa chọn q2, bốn thẻ q3 (một mượn bài 2), `read_p4` (q4), bốn lựa chọn q5, `read_p1` (q6). Không ảnh nào hiện hai lần (w2 là `read_p4` của **bài 3**, khác `read_p4` bài này).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `single_choice` (w1, ôn `be-mat-trai-dat/nui-lua`), `true_false` (w2, ôn `trai-dat-chuyen-dong/nui-moc-len-the-nao`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, một `fact` ở đoạn một, bốn từ in đậm, `**boundaries**{boundary}`), `word_list` (bốn từ core, khoá `ring_of_fire`). Chơi: `arrange_board` `stack` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, `background_image`). Không thí nghiệm. Quiz: `single_choice` ×2, `multi_choice` (một đúng), `fill_blank_bank` (bốn thẻ, một mượn bài 2), `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `mariana_trench` (`rare`, bộ `moving_earth`).
+- **Block và format:** Khởi động `single_choice` (w1, ôn `be-mat-trai-dat/nui-lua`), `true_false` (w2, ôn `trai-dat-chuyen-dong/nui-moc-len-the-nao`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, một `fact` ở đoạn một, bốn từ in đậm, `**boundaries**{boundary}`), `word_list` (bốn từ core: `ring_of_fire`, `subduction`, `trench`, `magma`). Chơi: `arrange_board` `stack` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, `background_image`). Không thí nghiệm. Quiz: `single_choice` ×2, `multi_choice` (một đúng), `fill_blank_bank` (bốn thẻ, một mượn bài 2), `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `mariana_trench` (`rare`, bộ `moving_earth`).
 - **Tham chiếu:** `misconception: volcanoes_anywhere` (q6) → `_topic.md`. `recall_from.lesson`: Discoverer `be-mat-trai-dat/nui-lua`, bài 3 cùng chủ đề (chạy `ids` bài 3 trước). Ảnh mượn bài 3 (`read_p4`, w2) và bài 2 (`q2_ridge`, q3).
 - **Chữ cấm:** bài không có thí nghiệm, nên "Ring of Fire" · "Vành đai lửa" không chạm luật `experiment_material_banned`. Nếu sau này thêm thí nghiệm, bước thí nghiệm không được chứa hai cụm này.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 41 · 43 · 38 · 44 · 47 = 213; câu Dừng lại nghĩ mười ba (hai câu); câu hỏi mở 13; câu mẫu 27; ý dài nhất 4. Câu EN dài nhất mười lăm từ (đoạn một câu ba; câu q4 mười lăm).
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 41 · 40 · 38 · 46 · 40 = 205; câu Dừng lại nghĩ mười ba (hai câu); câu hỏi mở 13; câu mẫu 27; ý chính 8 · 10 · 12. Câu EN dài nhất trong đoạn đọc mười hai từ. Giải thích, gợi ý, phản hồi Quiz đều dưới mười lăm từ (dài nhất: q6 sai 12 · q5 đúng 14).
+- **SK-136 (08/12):** viết lại cả năm đoạn; bỏ `boundary` (vocab), thêm `magma` (vocab, id trống); `q3` đổi thẻ `crater` thành `hill` nên `version` 2; `dense` đổi thành `heavy`; thêm `> Câu hỏi trục`; `term_keys: ring_of_fire, subduction, trench, magma`; chữ `**boundaries**{boundary}` bỏ; thêm `**magma**` đoạn bốn. K14 = 4 (subduction, trench, magma, earthquake). Không ảnh mới thừa; ảnh `q3_crater` bỏ, `q3_hill` mới.
 - **Giọng đọc:** VI không chữ số; nghe thử "Vành đai lửa", "Niu Di-lân", "A-lát-xca", "Chi-lê", "Ai-xơ-len", "Ha-oai", "Ma-ri-a-na", "Ê-vơ-rét", "mác-ma", "sự hút chìm", "chín phần mười", "bốn mươi nghìn ki-lô-mét". EN nghe thử "subduction", "trench", "Ring of Fire", "Mariana".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** active, horseshoe, boundary, subduction, trench, dense, magma, grind, Iceland, Hawaii.
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** active, horseshoe, subduction, trench, magma, grind, Hawaii.

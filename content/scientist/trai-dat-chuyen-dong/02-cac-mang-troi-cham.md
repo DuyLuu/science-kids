@@ -24,14 +24,15 @@ vi: Em dùng được bằng chứng để giải thích rằng các châu lục
 > Ranh giới (`_topic.md`): Discoverer *Bề mặt Trái Đất* bài 2 dạy tên châu lục, bài 5 dạy "vỏ vỡ thành mảng"; *Đá và đất* bài 7 dạy hoá thạch hình thành. Bài này dùng hoá thạch làm bằng chứng, không dạy lại cách hình thành.
 
 ## Ý chính
-1.en: The coasts of Africa and South America fit together like puzzle pieces.
-1.vi: Bờ biển châu Phi và Nam Mỹ khớp với nhau như hai mảnh ghép hình.
-2.en: The same fossils are found on continents far apart.
-2.vi: Cùng một loại hoá thạch có ở những châu lục cách xa nhau.
+1.en: The coasts of South America and Africa fit like puzzle pieces.
+1.vi: Bờ biển Nam Mỹ và châu Phi khớp nhau như hai mảnh ghép hình.
+2.en: Bones of the same small animal lie in lands far apart.
+2.vi: Xương của cùng một loài vật nhỏ nằm ở những vùng đất cách xa nhau.
 3.en: Plates drift a few centimetres a year, so oceans slowly open.
 3.vi: Các mảng trôi vài xăng-ti-mét mỗi năm, nên đại dương từ từ mở rộng.
-> Từ cụ thể tới trừu tượng: hình dạng thấy trên quả địa cầu → hoá thạch phải suy luận → chuyển động quá chậm để thấy. Câu EN mười hai, chín, mười một từ.
-> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay lượt 7, máy kiểm lại): ý một ↔ đoạn một (coast, Africa, South, America); ý hai ↔ đoạn hai (fossils, continents); ý ba ↔ đoạn bốn (plates, drift, year, ocean). Đoạn ba (siêu lục địa) và năm (sống núi) không ghép ý chính.
+> Từ cụ thể tới trừu tượng: hình dạng thấy trên quả địa cầu → xương con vật phải suy luận → chuyển động quá chậm để thấy. Câu EN mười một, mười một, mười một từ.
+> K1–K16 (SK-136, 08/12): bậc viết lại chữ (trước trượt 5/16: K1 K3 K10 K13 K14; nặng K1 K3 K10 K14) → sau 0/16 (nháp AI, tự chấm; tester chấm lại); K14 = 4 (continent, fossil, supercontinent, mid-ocean ridge); từ học ở bài 1 dùng tự do: crust, mantle, core, layer, plate (pm 08/12: dạy ở bài 1, bài này không in đậm lại, K14 vẫn 4); từ thường: drift (trong `non-concept-words-en.txt`), coast, globe, clue (clue trong danh sách), ocean, sea floor (ocean đã gặp ở Scientist #1 bài 5, dev đối chiếu); tên riêng: Atlantic (chỉ ở đoạn, câu hỏi mở không tính Quiz), South America, Africa. Bỏ `evidence` (đổi sang "clues"), `drift` khỏi từ vựng, `reptile` (thành "small animal"), `satellite` (thành "Scientists"), `Pangaea` (không dạy tên). K8: ý EN 11 · 11 · 11 từ, ý một và hai không thuật ngữ, ý ba chỉ "plates" (từ thường); che "plates" vẫn còn "drift a few centimetres a year, so oceans slowly open". K5: câu hỏi trục + câu hỏi dẫn "Could they once have been joined?" (đoạn một); từ nối So (đoạn hai, bốn), because (đoạn ba); đoạn cuối trả lời trục. K10: xem dòng `> Soát K10` từng câu; câu q2 đổi sang `supercontinent` (đoạn ba). K16: đoạn một, hai, ba, năm không số; đoạn bốn một mốc "millions of years" kèm "móng tay mọc" ở câu đầu. K15: đoạn hai ba câu sự kiện + hai câu đỡ (bé gặp tên "fossils" sau lời tả).
+> Ghép ý chính với câu đầu đoạn (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("South America and Africa have coasts with matching shapes.": south, america, africa, coast); ý hai ↔ đoạn hai ("The same small animal once lived in South America and Africa.": same, small, animal); ý ba ↔ đoạn bốn ("Plates still drift slowly today, about as fast as fingernails grow.": plate, drift, slowly). Đoạn ba (siêu lục địa) và năm (sống núi) không ghép ý chính. Ý hai: ý chính một và hai cùng chứa "South America, Africa"? Không: ý hai không chứa tên hai châu lục; ý một vs đoạn hai chung "south, america, africa" (3) nhưng ý một vs đoạn một chung 4 từ nên không đồng hạng.
 
 ## Khởi động
 
@@ -49,18 +50,18 @@ prompt.vi: Các mảng của Trái Đất nằm trên cái gì?
 image.brief: Dùng lại hình `w1_mantle`.
 image.alt.en: Plates resting on red-orange flowing rock
 image.alt.vi: Các mảng nằm trên lớp đá đỏ cam đang chảy
-hint.en: Think about the layer that flows like glacier ice.
-hint.vi: Em nghĩ tới lớp chảy chậm như băng của sông băng.
-explanation_correct.en: Yes. The plates ride on mantle rock that flows very slowly.
-explanation_correct.vi: Đúng rồi. Các mảng nằm trên đá manti đang chảy rất chậm.
-explanation_wrong.en: The answer is slowly flowing mantle rock.
-explanation_wrong.vi: Đáp án là đá manti chảy chậm.
-> Bốn lựa chọn giấy cắt **mới**, khung dọc 4:5, cùng một mặt cắt: hai tấm mảng nâu đất trên cùng, chỉ khác lớp bên dưới. Bộ màu lớp chung của chủ đề. Hình câu hỏi app ẩn.
+hint.en: Think about the layer that creeps like a river of ice.
+hint.vi: Em nghĩ tới lớp bò chậm như một dòng sông băng.
+explanation_correct.en: Yes. The plates ride on mantle rock, so they move as it creeps.
+explanation_correct.vi: Đúng rồi. Các mảng nằm trên đá manti, nên chúng chuyển động khi nó bò đi.
+explanation_wrong.en: The answer is mantle rock. The plates ride on it as it creeps.
+explanation_wrong.vi: Đáp án là đá manti. Các mảng nằm trên nó khi nó bò đi.
+> Soát K10: w1 ôn bài 1 (đoạn ba, năm). Đếm từ EN: hint 10; đúng 1 · 11; sai 5 · 9. Chữ cùng nghĩa nên giữ `version`. Bốn lựa chọn giấy cắt **mới**, khung dọc 4:5, cùng một mặt cắt: hai tấm mảng nâu đất trên cùng, chỉ khác lớp bên dưới. Bộ màu lớp chung của chủ đề. Hình câu hỏi app ẩn.
 
 #### option w1_mantle
 correct: true
-label.en: Slowly flowing mantle rock
-label.vi: Đá manti chảy chậm
+label.en: Mantle rock that creeps slowly
+label.vi: Đá manti bò chậm
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung dọc 4:5: hai tấm mảng (vỏ nâu đất trên lớp xanh rêu xám) nằm trên lớp đá đỏ cam đất có dải vòng mờ. Bốn lựa chọn cùng khung, cùng hai tấm mảng, chỉ khác lớp dưới. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): tectonic plates on mantle diagram
 image.alt.en: Plates resting on red-orange flowing rock
 image.alt.vi: Các mảng nằm trên lớp đá đỏ cam đang chảy
@@ -89,8 +90,8 @@ image.alt.vi: Các mảng lơ lửng trên một khoảng trống đầy không 
 correct: false
 feedback.en: The core is far down, at the centre. The mantle lies in between.
 feedback.vi: Nhân ở rất sâu, tại chính giữa. Lớp manti nằm ở giữa hai thứ đó.
-label.en: The inner core
-label.vi: Nhân trong
+label.en: The middle of the core
+label.vi: Phần giữa của nhân
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), cùng hai tấm mảng nằm thẳng trên một khối kim loại vàng trắng sáng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): plates on metal core illustration
 image.alt.en: Plates sitting right on a glowing metal core
 image.alt.vi: Các mảng nằm ngay trên nhân kim loại sáng rực
@@ -110,8 +111,9 @@ image.alt.vi: Trái Đất tròn nhìn từ vũ trụ, thấy châu Phi
 answer: true
 hint.en: A continent is a very big area of land.
 hint.vi: Châu lục là một vùng đất liền rất rộng.
-explanation_correct.en: Yes. Africa and South America are two of the seven continents.
-explanation_correct.vi: Đúng rồi. Châu Phi và Nam Mỹ là hai trong bảy châu lục.
+explanation_correct.en: Yes. Both are huge areas of land, so both are continents.
+explanation_correct.vi: Đúng rồi. Cả hai đều là vùng đất liền rất rộng, nên đều là châu lục.
+> Soát K10: w2 ôn Discoverer *Bề mặt Trái Đất* bài 2; `continent` là từ mới của bài (dạy ở đoạn ba), K14 đếm một lần. Soát K13: "so"; đếm từ EN: 1 · 10.
 explanation_wrong.en: It is true. Both are huge areas of land, so both are continents.
 explanation_wrong.vi: Câu này đúng. Cả hai đều là vùng đất liền rất rộng, nên đều là châu lục.
 feedback_false.en: Both are continents. They lie on either side of the Atlantic Ocean.
@@ -119,11 +121,13 @@ feedback_false.vi: Cả hai đều là châu lục. Chúng nằm ở hai bên Đ
 
 ## Đọc
 
-> Năm đoạn, một trăm chín mươi tám từ EN (đếm tay 03/12, sửa lượt 7: ba mươi, bốn mươi lăm, ba mươi tư, bốn mươi mốt, bốn mươi tám; câu đầu đoạn một, hai viết lại theo `key_point_picture`, vì máy so ý chính với câu đầu mỗi đoạn), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 200 · 230 · 205 · 225 · 265, dài nhất đoạn năm khoảng hai trăm sáu mươi lăm. VI khoảng 200 · 240 · 210 · 220 · 250, dài nhất đoạn năm khoảng hai trăm năm mươi. Dưới mức 290 / 270. Máy đếm lại.
-> Mạch: bờ biển khớp nhau (câu hỏi) → hoá thạch là bằng chứng → siêu lục địa tách ra → ngày nay mảng vẫn trôi, chậm như móng tay mọc → ở sống núi, đáy biển mới sinh ra; đá trẻ nhất ở sống núi là bằng chứng thứ ba.
+> Câu hỏi trục: How do we know that the continents move? · Làm sao ta biết các châu lục di chuyển?
+> SK-136 (08/12): viết lại chữ năm đoạn theo K1–K16; ảnh, Dừng lại nghĩ giữ. Năm đoạn, một trăm chín mươi bốn từ EN (đếm tay: hai mươi tám, bốn mươi bốn, bốn mươi, ba mươi tám, bốn mươi bốn), câu dài nhất mười hai từ. Ký tự EN (bỏ `**`, đếm tay): 157 · 231 · 222 · 215 · 240, dài nhất đoạn năm 240. VI (đếm tay, ước): khoảng 184 · 233 · 214 · 226 · 242, dài nhất đoạn năm khoảng 242 (dưới mức nhắm 245). Máy đếm lại.
+> Mạch: bờ biển khớp nhau, liệu từng nối liền (đoạn một, câu hỏi dẫn) → cùng một con vật, xương thành hoá thạch ở cả hai bên → ngày xưa một mảnh đất khổng lồ, tách ra vì vỏ vỡ thành mảng nằm trên manti (ba) → ngày nay mảng vẫn trôi, đo được (bốn) → sống núi: đá trẻ nhất ở giữa đại dương, manh mối trên đất liền và dưới biển đều cho thấy châu lục di chuyển (năm, trả lời câu hỏi trục).
 > Dừng lại nghĩ sau đoạn ba: các châu lục ngày nay còn chuyển động không; đoạn bốn trả lời. Không chấm (D6).
-> Từ in đậm: evidence (đoạn hai), supercontinent, drifted (đoạn ba, `drift` nhận đuôi -ed), mid-ocean ridge (đoạn năm).
-> Hình: năm hình giấy cắt: hoá thạch bò sát nhỏ và đầu ngón tay (vẽ vì không có ảnh hợp lệ), ba sơ đồ (hai châu lục khớp nhau, siêu lục địa, sống núi). Chỉ vẽ hình dạng thật của Nam Mỹ và châu Phi (`_topic.md` Quy ước hình).
+> Từ in đậm: fossils (đoạn hai), supercontinent, continents (đoạn ba), mid-ocean ridge (đoạn năm). `plate` đã dạy và in đậm ở bài 1 (pm 08/12), nên đoạn ba không in đậm lại.
+> Vòng 2 (08/12, K10 q3): đoạn một thêm câu "Their rock layers match, too." (VI "Các lớp đá của chúng cũng khớp nhau.") để lựa chọn đúng `q3_rocks` có căn cứ trong đoạn đọc; đoạn một nay khoảng 186 ký tự EN, 201 VI, vẫn dưới 245. Soát K15 đoạn một: ba câu sự kiện (hình khớp, ghép như mảnh, lớp đá khớp), một câu hỏi dẫn.
+> Hình: năm hình giấy cắt: hoá thạch bò sát nhỏ và đầu ngón tay (vẽ vì không có ảnh hợp lệ), ba sơ đồ (hai châu lục khớp nhau, siêu lục địa, sống núi). Chỉ vẽ hình dạng thật của Nam Mỹ và châu Phi (`_topic.md` Quy ước hình). Không hình mới.
 
 ### read
 id: b6018355-d4e6-4934-98c4-1d1bfe3ce8d2
@@ -134,28 +138,30 @@ stop.question.en: Do the continents still move today, or did they stop long ago?
 stop.question.vi: Ngày nay các châu lục còn di chuyển không, hay đã dừng từ lâu rồi?
 
 #### paragraph read_p1
-text.en: On a globe, South America's east coast and Africa's west coast have matching shapes. Slide them together, and they fit like two puzzle pieces. Could they once have been joined?
-text.vi: Trên quả địa cầu, bờ phía đông Nam Mỹ và bờ phía tây châu Phi có hình dạng khớp nhau. Đẩy chúng lại gần, chúng vừa khít như hai mảnh ghép hình. Liệu xưa kia chúng từng nối liền?
+text.en: South America and Africa have coasts with matching shapes. Slide them together on a globe. They fit like two puzzle pieces. Their rock layers match, too. Could they once have been joined?
+text.vi: Nam Mỹ và châu Phi có bờ biển với hình dạng khớp nhau. Em đẩy chúng lại gần nhau trên quả địa cầu. Chúng vừa khít như hai mảnh ghép hình. Các lớp đá của chúng cũng khớp nhau. Liệu xưa kia chúng từng nối liền?
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang 3:2, nền biển giấy xanh lam: **chỉ hai châu lục** Nam Mỹ (trái) và châu Phi (phải), giấy nâu đất nhạt và vàng đất, hình dạng thật đơn giản hoá, đặt gần nhau để thấy bờ đông Nam Mỹ và bờ tây châu Phi khớp nhau, giữa còn một khe biển hẹp. Không châu lục khác, không biên giới, không lưới kinh vĩ, không chữ, không mũi tên. Từ khoá tìm ảnh (EN): South America Africa coastline fit diagram
 image.alt.en: South America and Africa with matching coastlines
 image.alt.vi: Nam Mỹ và châu Phi có bờ biển khớp nhau
 > [CẦN KIỂM] Hai bờ khớp nhất khi ghép theo mép thềm lục địa (dưới mặt biển), không phải đúng đường bờ hôm nay. Nguồn (chưa mở): USGS, "This Dynamic Earth: Historical perspective", https://pubs.usgs.gov/gip/dynamic/historical.html . Chữ cho trẻ nói "matching shapes", không nói "khớp hoàn toàn".
 
 #### paragraph read_p2
-text.en: Fossils give more **evidence** that the continents moved. A small reptile once swam in shallow water. Its fossils lie in South America and in Africa, but nowhere in between. It could not have swum across a wide, deep ocean. So the two lands were once joined.
-text.vi: Hoá thạch cho thêm bằng chứng rằng các châu lục đã di chuyển. Xưa kia có một loài bò sát nhỏ bơi ở vùng nước nông. Hoá thạch của nó nằm ở Nam Mỹ và ở châu Phi, nhưng không có ở khoảng giữa. Nó không thể bơi qua cả một đại dương rộng và sâu. Vậy hai vùng đất ấy từng nối liền.
+text.en: The same small animal once lived in South America and Africa. Its bones turned to stone. We call them **fossils**. They lie in both places, not in between. It could not swim across a wide, deep ocean. So the two lands were once joined.
+text.vi: Xưa kia, cùng một loài vật nhỏ sống ở Nam Mỹ và châu Phi. Xương của nó hoá thành đá. Ta gọi chúng là hoá thạch. Chúng có ở cả hai nơi, không có ở giữa. Nó không thể bơi qua đại dương rộng và sâu. Vậy hai vùng đất ấy từng nối liền.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang 3:2: bộ xương bò sát nhỏ màu kem (mõm dài nhọn, sống lưng hạt tròn, đuôi dài) in trên một phiến đá xám, nền tối. Không thước, không nhãn, không chữ. (Đổi từ ảnh sang hình vẽ 03/12: ảnh Mesosaurus CC0 duy nhất là bản đúc dọc có thẻ chữ, các ảnh khác CC BY-SA.) Từ khoá tìm ảnh (EN): Mesosaurus fossil skeleton
 image.alt.en: The fossil skeleton of a small reptile in stone
 image.alt.vi: Hoá thạch bộ xương một loài bò sát nhỏ trong đá
 > [CẦN KIỂM] Mesosaurus sống khoảng hai trăm chín mươi tới hai trăm bảy mươi triệu năm trước, ở vùng nước nông trong lục địa (nước ngọt hay nước lợ, các nghiên cứu khác nhau); hoá thạch có ở miền nam châu Phi và Nam Mỹ (Bra-xin, U-ru-goay). Không bơi được qua đại dương mở. Nguồn (chưa mở): USGS, "This Dynamic Earth: Historical perspective" (hình Mesosaurus, Glossopteris); Discoverer *Đá và đất* bài 7 dùng `fossil`. Chữ cho trẻ không nói tên loài (khó đọc); tên chỉ ở ghi chú và brief.
+> Soát K1: câu đầu đoạn hai nối về điều bé đã thấy (hai bờ khớp), không thuật ngữ; "fossils" đứng ở câu ba sau lời tả "bones turned to stone" (K3). Soát K4: "bones turned to stone" là kết quả bé hình dung được; hoá thạch hình thành không dạy lại (Discoverer). K15: ba câu sự kiện (cùng một con vật; có ở hai nơi, không ở giữa; không bơi qua biển) và câu đỡ ("We call them fossils").
 
 #### paragraph read_p3
-text.en: About three hundred million years ago, almost all land was joined in one giant **supercontinent**. Scientists call it Pangaea. Slowly it broke apart. The pieces **drifted** apart and became the continents we see today.
-text.vi: Khoảng ba trăm triệu năm trước, gần như mọi vùng đất nối liền thành một siêu lục địa khổng lồ. Các nhà khoa học gọi nó là Pan-gê-a. Rồi nó từ từ tách ra. Các mảnh trôi xa nhau và thành các châu lục ngày nay.
+text.en: Long ago, almost all the land was joined in one giant piece. We call it a **supercontinent**. It broke apart because Earth's crust is cracked into giant plates. The plates ride on the mantle and carry the **continents** with them.
+text.vi: Xưa kia, gần như mọi vùng đất nối liền thành một mảnh khổng lồ. Ta gọi nó là siêu lục địa. Nó tách ra vì lớp vỏ Trái Đất nứt thành những mảng khổng lồ. Các mảng nằm trên lớp manti và mang các châu lục đi cùng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang 3:2, nền biển giấy xanh lam: một khối đất liền rất lớn ghép từ bảy mảnh giấy nhiều màu đất (nâu, vàng đất, xanh rêu, gạch nhạt) khít vào nhau như bộ ghép hình, mép ghép thấy rõ. **Không** vẽ hình dạng châu lục thật (không có châu Á, không bản đồ thật). Không biên giới, không chữ, không mũi tên. Từ khoá tìm ảnh (EN): supercontinent puzzle pieces illustration
 image.alt.en: One giant landmass made of many fitted pieces
 image.alt.vi: Một khối đất liền khổng lồ ghép từ nhiều mảnh
-> [CẦN KIỂM] Pangaea hình thành khoảng ba trăm ba mươi lăm triệu năm trước, bắt đầu tách khoảng hai trăm triệu năm trước. Nguồn (chưa mở): USGS, "This Dynamic Earth: Historical perspective"; NASA Earth Observatory hay National Geographic Education, "Pangaea" (đọc đối chiếu). Hình không vẽ Pangaea theo bản đồ thật vì luật bản đồ Việt Nam (`_topic.md`).
+> [CẦN KIỂM] Pangaea hình thành khoảng ba trăm ba mươi lăm triệu năm trước, bắt đầu tách khoảng hai trăm triệu năm trước (chữ cho trẻ bỏ số và bỏ tên Pan-gê-a, K14, K16: chỉ còn "Long ago"). Nguồn (chưa mở): USGS, "This Dynamic Earth: Historical perspective"; NASA Earth Observatory hay National Geographic Education, "Pangaea" (đọc đối chiếu). Hình không vẽ Pangaea theo bản đồ thật vì luật bản đồ Việt Nam (`_topic.md`).
+> Soát K1: câu đầu đoạn ba là "Long ago", không thuật ngữ. Soát K3: "supercontinent" sau lời tả "one giant piece"; "plates" sau "crust is cracked into giant". K15: ba câu sự kiện (một mảnh khổng lồ; tách ra vì vỏ nứt thành mảng; mảng nằm trên manti chở châu lục) và một câu đỡ ("We call it a supercontinent"). K4: "land joined in one giant piece" đã có so sánh mảnh ghép ở đoạn một. "Because Earth's crust is cracked into giant plates" (`plate` đã học ở bài 1, không in đậm): [CẦN KIỂM] cách nói đơn giản cho trẻ (siêu lục địa tách do nhiều lực, gồm đối lưu manti, bài 1).
 
 #### think read_think_still
 label.en: They stopped long ago
@@ -180,16 +186,16 @@ image.alt.vi: Hai mảnh đất để lại vệt sóng dài
 > Ba hình là kết quả, không chấm; đoạn bốn trả lời. Câu hỏi mười hai từ; lựa chọn dài nhất năm từ. Lựa chọn một là ý sai `continents_never_move`.
 
 #### paragraph read_p4
-text.en: The plates still drift today, about as fast as your fingernails grow. Satellites measure this every year. So the Atlantic Ocean grows a little wider each year. Over millions of years, those tiny steps add up to thousands of kilometres.
-text.vi: Ngày nay các mảng vẫn đang trôi, nhanh cỡ móng tay em mọc dài ra. Vệ tinh đo điều này mỗi năm. Vì vậy Đại Tây Dương mỗi năm rộng thêm một chút. Qua hàng triệu năm, những bước nhỏ ấy cộng lại thành hàng nghìn ki-lô-mét.
+text.en: Plates still drift slowly today, about as fast as fingernails grow. So the Atlantic Ocean gets a little wider each year. Over millions of years, tiny steps add up to a wide ocean.
+text.vi: Ngày nay các mảng vẫn trôi chậm, nhanh cỡ móng tay em mọc dài. Vì vậy Đại Tây Dương mỗi năm rộng thêm một chút. Qua hàng triệu năm, những bước nhỏ ấy cộng lại thành một đại dương rộng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang 3:2: bốn đầu ngón tay giơ lên trên nền kem, móng tay sạch, mép móng trắng. Không nhẫn, không sơn móng, không chữ. (Đổi từ ảnh sang hình vẽ 03/12: không có ảnh móng tay hợp lệ.) Từ khoá tìm ảnh (EN): fingertips fingernails illustration
 image.alt.en: Close-up of four fingertips with clean nails
 image.alt.vi: Cận cảnh bốn đầu ngón tay có móng sạch
 > [CẦN KIỂM] (1) Mảng trôi khoảng hai tới mười xăng-ti-mét mỗi năm; móng tay mọc khoảng ba tới bốn xăng-ti-mét mỗi năm (so sánh phổ biến của USGS, NASA). (2) Đại Tây Dương rộng thêm khoảng hai phẩy năm xăng-ti-mét mỗi năm. (3) Đo bằng GPS và vệ tinh. Nguồn (chưa mở): USGS, "This Dynamic Earth: Understanding plate motions"; NASA Space Place, "What Is Plate Tectonics?". `drift` đã in đậm ở đoạn ba (in đậm một lần).
 
 #### paragraph read_p5
-text.en: A long chain of underwater mountains runs along the middle of the ocean. It is called the **mid-ocean ridge**. Here, two plates pull apart. Hot rock rises from the mantle and cools into new sea floor. So the rock is youngest near the ridge and older farther away.
-text.vi: Một dãy núi dài dưới nước chạy dọc giữa đại dương. Nó được gọi là sống núi giữa đại dương. Ở đây, hai mảng tách xa nhau. Đá nóng từ lớp manti dâng lên rồi nguội thành đáy biển mới. Vì vậy đá trẻ nhất ở gần sống núi, càng ra xa càng già.
+text.en: Under the Atlantic, a long mountain chain runs down the middle. We call it the **mid-ocean ridge**. Two plates pull apart here, and hot rock rises. It cools into new sea floor, the youngest rock. Clues on land and at sea agree: continents move.
+text.vi: Dưới Đại Tây Dương, một dãy núi dài chạy dọc đáy biển. Ta gọi nó là sống núi giữa đại dương. Ở đây hai mảng tách nhau, đá nóng dâng lên. Nó nguội thành đáy biển mới, là đá trẻ nhất. Manh mối trên đất liền và dưới biển đều cho thấy châu lục di chuyển.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), khung ngang 3:2, mặt cắt đáy đại dương: nước xanh lam ở trên, ở giữa khung một dãy núi ngầm thấp có khe ở đỉnh; đáy biển hai bên chia thành các dải đối xứng, dải sát sống núi màu sáng nhất, ra xa sẫm dần; bên dưới là lớp manti đỏ cam đất, một dải giấy cam thuôn dâng lên ngay dưới khe. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): mid-ocean ridge seafloor spreading diagram
 image.alt.en: Underwater mountains where new sea floor forms
 image.alt.vi: Dãy núi ngầm nơi đáy biển mới sinh ra
@@ -203,7 +209,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: evidence, drift, supercontinent, mid_ocean_ridge
+term_keys: continent, fossil, supercontinent, mid_ocean_ridge
 
 ## Chơi
 
@@ -413,64 +419,65 @@ image.alt.vi: Đại dương rộng có dãy núi ngầm ở giữa
 answer: true
 hint.en: Think about how fast your fingernails grow.
 hint.vi: Em nghĩ xem móng tay em mọc dài nhanh cỡ nào.
-explanation_correct.en: Yes. The plates drift a few centimetres every year.
-explanation_correct.vi: Đúng rồi. Các mảng trôi vài xăng-ti-mét mỗi năm.
-explanation_wrong.en: It is true. The plates are drifting right now, very slowly.
-explanation_wrong.vi: Câu này đúng. Các mảng đang trôi ngay lúc này, rất chậm.
+explanation_correct.en: Yes. The plates drift a little every year, so the ocean grows wider.
+explanation_correct.vi: Đúng rồi. Mỗi năm các mảng trôi một chút, nên đại dương rộng thêm.
+explanation_wrong.en: It is true. The plates drift a few centimetres a year, so they have not stopped.
+explanation_wrong.vi: Câu này đúng. Các mảng trôi vài xăng-ti-mét mỗi năm, nên chúng chưa dừng lại.
+> Soát K10: dựa trên đoạn bốn. Soát K13: "so". Đếm từ EN: đúng 1 · 12; sai 3 · 13. Cùng ý nên giữ `version`.
 feedback_false.en: They have not stopped. They drift a little every year.
 feedback_false.vi: Chúng chưa dừng lại. Mỗi năm chúng trôi đi một chút.
 
 ### q2
 id: 62818416-444d-42f6-9919-cd99219b52ab
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `exp_s2`.
 image.alt.en: The sheet torn in two along a wavy edge
 image.alt.vi: Tờ giấy xé làm đôi theo đường lượn sóng
-sentence.en: Matching coasts and fossils are {1} that the continents were once joined.
-sentence.vi: Bờ biển khớp nhau và hoá thạch giống nhau là {1} cho thấy các châu lục từng nối liền.
-answers: q2_evidence
-hint.en: Think about clues that help prove an idea is true.
-hint.vi: Em nghĩ tới những manh mối giúp chứng minh một ý là đúng.
-explanation_correct.en: Yes. Clues that support an idea are called evidence.
-explanation_correct.vi: Đúng rồi. Những manh mối ủng hộ một ý gọi là bằng chứng.
-explanation_wrong.en: The word is evidence. Coasts and fossils are clues that prove it.
-explanation_wrong.vi: Từ cần điền là bằng chứng. Bờ biển và hoá thạch là manh mối chứng minh điều đó.
-> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `evidence`; bé nối hai manh mối (đoạn một, hai) với ý "chứng minh". Câu không chứa gốc từ. Bốn thẻ là danh từ, cùng là giấy cắt. Hình câu hỏi là bước thí nghiệm (không là lựa chọn câu nào); app ẩn.
-
-#### bank q2_evidence
-label.en: evidence
-label.vi: bằng chứng
-image.brief: Dùng lại hình `exp_pred_match`.
-image.alt.en: Two torn pieces fitted, with lines joining up
-image.alt.vi: Hai mảnh giấy ghép khít, các vạch nối liền
+sentence.en: Long ago, all the land was joined in one giant {1}.
+sentence.vi: Xưa kia, mọi vùng đất nối liền thành một {1} khổng lồ.
+answers: q2_supercontinent
+hint.en: Think of puzzle pieces all fitted into one.
+hint.vi: Em nghĩ tới các mảnh ghép hình xếp khít thành một.
+explanation_correct.en: Yes. Almost all land was joined in one piece, so it was a supercontinent.
+explanation_correct.vi: Đúng rồi. Gần như mọi vùng đất nối liền thành một mảnh, nên đó là siêu lục địa.
+explanation_wrong.en: The word is supercontinent. It means all the land joined in one giant piece.
+explanation_wrong.vi: Từ cần điền là siêu lục địa. Nó nghĩa là mọi vùng đất nối liền thành một mảnh khổng lồ.
+> Câu Từ mới (SK-047), DOK 2 (SK-136: đổi ô trống từ `evidence` sang `supercontinent`, vì `evidence` bỏ khỏi bài (K14); hỏi điều khác nên `version` 1 → 2). Soát K10: dựa trên đoạn ba ("Long ago, almost all the land was joined in one giant piece. We call it a supercontinent."). Một câu "định nghĩa → tên" của lượt (K11; w1, w2 không phải). Câu không chứa gốc từ. Bốn thẻ là danh từ: hai từ mới của bài (`fossil`, `continent`), từ chính và `ridge`; lựa chọn sai là ý bé có thể nghĩ thật. Hình câu hỏi là bước thí nghiệm (không là lựa chọn câu nào); app ẩn. Đếm từ EN: câu 11; hint 8; đúng 1 · 13; sai 4 · 13.
 
 #### bank q2_supercontinent
 label.en: supercontinent
 label.vi: siêu lục địa
-feedback.en: A supercontinent is one giant joined land, not a clue.
-feedback.vi: Siêu lục địa là một vùng đất khổng lồ nối liền, không phải manh mối.
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: One giant landmass made of many fitted pieces
 image.alt.vi: Một khối đất liền khổng lồ ghép từ nhiều mảnh
 
-#### bank q2_drift
-label.en: drift
-label.vi: trôi dạt
-feedback.en: Drift is how plates move. The sentence needs a word for clues.
-feedback.vi: Trôi dạt là cách các mảng di chuyển. Câu này cần từ chỉ manh mối.
-image.brief: Dùng lại hình `read_think_slow`.
-image.alt.en: Two pieces of land, each just a tiny bit moved
-image.alt.vi: Hai mảnh đất, mỗi mảnh vừa nhích đi một chút
+#### bank q2_continent
+label.en: continent
+label.vi: châu lục
+feedback.en: A continent is one big area of land, but this was bigger still.
+feedback.vi: Châu lục là một vùng đất rộng, nhưng khối đất này còn lớn hơn nhiều.
+image.brief: Dùng lại hình `arrange_joined`.
+image.alt.en: A solid stretch of land with hills and trees
+image.alt.vi: Một dải đất liền có đồi và cây
+
+#### bank q2_fossil
+label.en: fossil
+label.vi: hoá thạch
+feedback.en: A fossil is the stony bones of an animal, not a piece of land.
+feedback.vi: Hoá thạch là xương đã hoá đá của một con vật, không phải một vùng đất.
+image.brief: Dùng lại hình `read_p2`.
+image.alt.en: The fossil skeleton of a small reptile in stone
+image.alt.vi: Hoá thạch bộ xương một loài bò sát nhỏ trong đá
 
 #### bank q2_ridge
 label.en: ridge
 label.vi: sống núi
-feedback.en: A ridge is a chain of mountains, not a clue.
-feedback.vi: Sống núi là một dãy núi, không phải manh mối.
+feedback.en: A ridge is a chain of mountains, not a piece of land.
+feedback.vi: Sống núi là một dãy núi, không phải một khối đất liền.
 image.brief: [hình vẽ] Giấy cắt style E (SK-104), thẻ từ: cận cảnh một dãy núi ngầm thấp dưới nước xanh lam, đỉnh có khe nứt, vài sợi rong mảnh. Không mũi tên, không chữ. Khác `read_p5` (cận cảnh, không có lớp manti). Từ khoá tìm ảnh (EN): underwater mountain ridge illustration
 image.alt.en: A low chain of mountains under the sea
 image.alt.vi: Một dãy núi thấp dưới đáy biển
@@ -599,8 +606,9 @@ image.alt.en: Underwater mountains where new sea floor forms
 image.alt.vi: Dãy núi ngầm nơi đáy biển mới sinh ra
 hint.en: Think about where new rock is made, and what happens next.
 hint.vi: Em nghĩ xem đá mới được tạo ra ở đâu, và sau đó nó ra sao.
-explanation_correct.en: Yes. New sea floor forms at the ridge, then moves away as the ocean widens.
-explanation_correct.vi: Đúng rồi. Đáy biển mới sinh ra ở sống núi, rồi dịch ra xa khi đại dương rộng thêm.
+explanation_correct.en: Yes. New rock forms at the ridge and moves outwards, so the ocean widens.
+explanation_correct.vi: Đúng rồi. Đá mới sinh ra ở sống núi và dịch ra xa, nên đại dương rộng thêm.
+> Soát K10: dựa trên đoạn năm ("Two plates pull apart here, and hot rock rises. It cools into new sea floor, the youngest rock.") và đoạn bốn (đại dương rộng thêm). Câu hỏi nói "oldest near the coasts": suy từ "youngest at the ridge". Đếm từ EN: câu hỏi 12 · 4; hint 11; đúng 1 · 12; sai 9 · 7.
 explanation_wrong.en: New sea floor forms at the ridge and spreads out. So the ocean is widening.
 explanation_wrong.vi: Đáy biển mới sinh ra ở sống núi rồi trải rộng ra. Vậy đại dương đang rộng thêm.
 > DOK 3 "bằng chứng nào cho thấy": bé đọc một quy luật (tuổi đá) và chọn kết luận nó chứng minh, nối đoạn năm với đoạn bốn. Bốn lựa chọn giấy cắt khung dọc 4:5, cùng mặt cắt đại dương, chỉ khác điều xảy ra. Hình câu hỏi app ẩn. Câu hỏi hai câu, mười ba và bốn từ.
@@ -666,8 +674,9 @@ image.alt.en: South America and Africa with matching coastlines
 image.alt.vi: Nam Mỹ và châu Phi có bờ biển khớp nhau
 hint.en: Think about the coasts that fit and the fossils on both sides.
 hint.vi: Em nghĩ tới hai bờ biển khớp nhau và hoá thạch ở cả hai bên.
-explanation_correct.en: The continents drift on plates. Long ago, most land was joined together.
-explanation_correct.vi: Các châu lục trôi trên các mảng. Rất lâu trước đây, gần hết đất liền nối liền với nhau.
+explanation_correct.en: The continents ride on drifting plates, so they move. Long ago, most land was joined.
+explanation_correct.vi: Các châu lục nằm trên những mảng đang trôi, nên chúng di chuyển. Rất lâu trước đây, gần hết đất liền nối liền.
+> Soát K10: dựa trên đoạn một tới ba ("carry the continents with them"). Soát K13: "so". Đếm từ EN: đúng 9 · 6; sai 3 · 9; feedback 9; hint 12.
 explanation_wrong.en: It is false. Coasts, fossils and rocks show the continents have moved.
 explanation_wrong.vi: Câu này sai. Bờ biển, hoá thạch và đá cho thấy các châu lục đã di chuyển.
 feedback_true.en: They only seem still because they move so slowly.
@@ -710,29 +719,29 @@ text.vi: Bước nhỏ cộng dồn lại
 
 ## Từ vựng
 
-> Bốn từ core (evidence, drift, supercontinent, mid-ocean ridge), cả bốn in đậm một lần ở phần Đọc (`drift` ở dạng `**drifted**`). `evidence` là từ core của Discoverer *Đá và đất* bài 10, nhưng bài đó đã lưu kho (`archived: true`), nên được dạy ở đây. `fossil`, `continent`, `plate` không lặp (từ core Discoverer).
+> Bốn từ core (continent, fossil, supercontinent, mid-ocean ridge), cả bốn in đậm một lần ở phần Đọc. SK-136 (08/12): thay `evidence` và `drift` (id bỏ: 379c8760, 64244d15) vì K14 Scientist không tính Discoverer là "đã học": `evidence` thành "clues" (từ thường); `drift` là từ thường trong `non-concept-words-en.txt` nên không cần ô từ vựng; `continent`, `fossil` nay là từ mới của bài. `plate` không vào danh sách (từ thường). Khối mới `id:` trống, dev chạy `ids`; ảnh dùng lại, không ảnh mới.
 
-### evidence
-id: 379c8760-1034-4e90-add0-693b9288f841
+### continent
+id: 1463d95a-3851-46cf-8960-63e6882005e6
 tier: core
-term.en: evidence
-term.vi: bằng chứng
-example.en: Fossils are evidence of animals that lived long ago.
-example.vi: Hoá thạch là bằng chứng về những con vật sống từ rất lâu.
-image.brief: Dùng lại hình `read_p2`.
-image.alt.en: The fossil skeleton of a small reptile in stone
-image.alt.vi: Hoá thạch bộ xương một loài bò sát nhỏ trong đá
+term.en: continent
+term.vi: châu lục
+example.en: Africa is a continent.
+example.vi: Châu Phi là một châu lục.
+image.brief: Dùng lại hình `read_p1`.
+image.alt.en: South America and Africa with matching coastlines
+image.alt.vi: Nam Mỹ và châu Phi có bờ biển khớp nhau
 
-### drift
-id: 64244d15-2d6c-4988-9ecc-75b66f5a55d9
+### fossil
+id: 89151fb9-300b-490b-85bc-53288c134be7
 tier: core
-term.en: drift
-term.vi: trôi dạt
-example.en: The continents drift a tiny bit every year.
-example.vi: Các châu lục trôi dạt một chút xíu mỗi năm.
-image.brief: Dùng lại hình `read_think_slow`.
-image.alt.en: Two pieces of land, each just a tiny bit moved
-image.alt.vi: Hai mảnh đất, mỗi mảnh vừa nhích đi một chút
+term.en: fossil
+term.vi: hoá thạch
+example.en: A fossil is the bones of an animal turned to stone.
+example.vi: Hoá thạch là xương của một con vật đã hoá thành đá.
+image.brief: Dùng lại hình `q3_fossils`.
+image.alt.en: The same small fossil on each coast
+image.alt.vi: Cùng một hoá thạch nhỏ ở mỗi bờ
 
 ### supercontinent
 id: 5b3b8d16-b912-4293-ae3b-c9a8eba84a8f
@@ -785,15 +794,17 @@ image.alt.vi: Một khe nứt giữa hai vách đá sẫm, có tuyết mùa đô
 
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
-| `read_p1` | đoạn một, hình câu q6 (hiện) | 2 |
-| `read_p2` | đoạn hai, hình câu q3 (ẩn), từ `evidence` | 3 |
+| `read_p1` | đoạn một, hình câu q6 (hiện), từ `continent` | 3 |
+| `read_p2` | đoạn hai, thẻ từ `q2_fossil`, hình câu q3 (ẩn) | 3 |
 | `read_p3` | đoạn ba, thẻ từ `q2_supercontinent`, từ `supercontinent` | 3 |
 | `read_p4` | đoạn bốn, hình câu q4 (ẩn); `q4_nails` là bản vẽ riêng khung dọc | 2 |
 | `read_p5` | đoạn năm, hình câu q5 (ẩn), từ `mid_ocean_ridge` | 3 |
-| `read_think_slow` | Dừng lại nghĩ, thẻ từ `q2_drift`, từ `drift` | 3 |
+| `read_think_slow` | Dừng lại nghĩ (SK-136: không còn thẻ `q2_drift`, từ `drift`; bài 3 `q1_drift` mượn) | 1 (+1 bài 3) |
 | `arrange_ocean` | thẻ Chơi, hình câu q1 (hiện) | 2 |
+| `arrange_joined` | thẻ Chơi, thẻ từ `q2_continent` | 2 |
+| `q3_fossils` | lựa chọn q3, từ `fossil` | 2 |
 | `w1_mantle` | lựa chọn w1, hình câu w1 (ẩn) | 2 |
-| `exp_pred_match` | Dự đoán, Quan sát, thẻ từ `q2_evidence` | 3 |
+| `exp_pred_match` | Dự đoán, Quan sát | 2 |
 | `exp_pred_never` | Dự đoán, bước ba, Quan sát | 3 |
 | `exp_pred_rough` | Dự đoán, Quan sát | 2 |
 | `exp_s2` | bước hai, hình câu q2 (ẩn) | 2 |
@@ -803,9 +814,10 @@ image.alt.vi: Một khe nứt giữa hai vách đá sẫm, có tuyết mùa đô
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `single_choice` (w1, ôn `trai-dat-chuyen-dong/cac-lop-cua-trai-dat`, soạn cùng lượt), `true_false` (w2, ôn `be-mat-trai-dat/cac-chau-luc-va-dai-duong`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn năm, bốn từ in đậm, `**drifted**` nhận đuôi -ed của `drift`), `word_list` (bốn từ core, khoá `mid_ocean_ridge`). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt). Thí nghiệm: `home_experiment` (hai đồ dùng `paper`, `crayons`; ba Dự đoán; bốn bước, bước ba có `adult.*`; ba Quan sát). Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `multi_choice` (ba đúng), `single_choice` ×2. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `iceland_rift` (`common`, bộ `moving_earth`).
+- **Block và format:** Khởi động `single_choice` (w1, ôn `trai-dat-chuyen-dong/cac-lop-cua-trai-dat`, soạn cùng lượt), `true_false` (w2, ôn `be-mat-trai-dat/cac-chau-luc-va-dai-duong`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, một `fact` ở đoạn năm, bốn từ in đậm, bốn từ in đậm: `fossils`, `supercontinent`, `continents`, `mid-ocean ridge`), `word_list` (bốn từ core: `continent`, `fossil`, `supercontinent`, `mid_ocean_ridge`). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt). Thí nghiệm: `home_experiment` (hai đồ dùng `paper`, `crayons`; ba Dự đoán; bốn bước, bước ba có `adult.*`; ba Quan sát). Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `multi_choice` (ba đúng), `single_choice` ×2. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `iceland_rift` (`common`, bộ `moving_earth`).
 - **Tham chiếu:** `misconception: continents_never_move` (q6) → `_topic.md`. `recall_from.lesson`: bài 1 cùng chủ đề (chạy `ids` bài 1 trước, hoặc hai lượt) và Discoverer `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Ảnh w2 có thể chép nguyên mục Discoverer.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 35 · 42 · 34 · 41 · 48 = 200; câu Dừng lại nghĩ mười hai; mục tiêu thí nghiệm 10; bước dài nhất 14 (cộng `adult` 19); giải thích 31; câu hỏi mở 13; câu mẫu 29; ý dài nhất 5. Câu EN dài nhất mười lăm từ (đoạn ba câu một).
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 28 · 44 · 40 · 38 · 44 = 194; câu Dừng lại nghĩ mười hai; mục tiêu thí nghiệm 10; bước dài nhất 14 (cộng `adult` 19); giải thích 31; câu hỏi mở 13; câu mẫu 29; ý chính 11 · 11 · 11. Câu EN dài nhất trong đoạn đọc mười hai từ.
+- **SK-136 (08/12):** viết lại năm đoạn; `term_keys: continent, fossil, supercontinent, mid_ocean_ridge` (bỏ `evidence`, `drift`); hai vocab mới `continent`, `fossil` (id trống); `q2` đổi thành Từ mới `supercontinent` nên `version` 2 (bank `q2_supercontinent`, `q2_continent`, `q2_fossil`, `q2_ridge`); thêm `> Câu hỏi trục`. K14 = 4 (continent, fossil, supercontinent, mid-ocean ridge). Không ảnh mới thừa; ảnh `q2_evidence`, `q2_drift` bỏ.
 - **An toàn (tự rà):** đồ dùng không có chữ cấm; xé bằng tay, không kéo; bút sáp không đưa lên miệng (`safety`); không chụp, quay, gửi.
 - **Giọng đọc:** VI không chữ số; nghe thử "Pan-gê-a", "siêu lục địa", "sống núi giữa đại dương", "Ai-xơ-len", "xăng-ti-mét", "hàng nghìn ki-lô-mét". EN nghe thử "Pangaea", "supercontinent", "mid-ocean ridge", "Iceland".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** coast, puzzle, fossil, reptile, evidence, supercontinent, drift, satellite, ridge, fingernails, rift.
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** coast, puzzle, fossil, supercontinent, drift, ridge, fingernails, rift.

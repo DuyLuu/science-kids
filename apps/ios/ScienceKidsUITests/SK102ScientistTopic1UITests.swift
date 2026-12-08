@@ -307,8 +307,9 @@ enum PackPlay {
 
     /// A Scientist lesson from Khởi động to Thưởng (SK-102, SK-103): Đọc with the VI subtitle,
     /// Chơi `arrange_board`, the whole experiment when there is one, the quiz right, Câu hỏi mở,
-    /// Tổng kết.
-    static func scientistToReward(_ lesson: Pack.Lesson, test: XCTestCase, shotPrefix: String) {
+    /// Tổng kết. SK-136: `checkRecap` reads Tổng kết against the pack on the way
+    /// (`recapToRewardCheckingPack`).
+    static func scientistToReward(_ lesson: Pack.Lesson, test: XCTestCase, shotPrefix: String, checkRecap: Bool = false) {
         func element(_ app: XCUIApplication, _ identifier: String) -> XCUIElement { A2Lesson.element(app, identifier) }
         let app = launch(openLesson: lesson.id)
         warmup(lesson, in: app)
@@ -376,6 +377,12 @@ enum PackPlay {
         A2Lesson.tap(app, "lesson.open.next")
 
         // Tổng kết, Thưởng.
+        if checkRecap {
+            recapToRewardCheckingPack(lesson, in: app, test: test,
+                                      shots: ("\(shotPrefix)-06-recap1", "\(shotPrefix)-07-recap2", "\(shotPrefix)-08-reward"))
+            app.terminate()
+            return
+        }
         XCTAssertTrue(element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết; \(A2Lesson.screenNow(app))")
         let recapNext = app.buttons["lesson.recap.next"].firstMatch
         if recapNext.waitForExistence(timeout: 2) { recapNext.tap() }
@@ -383,6 +390,40 @@ enum PackPlay {
         XCTAssertTrue(element(app, "lesson.reward.title").waitForExistence(timeout: 10), "Thưởng did not open; \(A2Lesson.screenNow(app))")
         shot(test, "\(shotPrefix)-06-reward")
         app.terminate()
+    }
+
+    /// SK-134 (`SK117DiscovererPlayUITests`), shared since SK-136 with Scientist: Tổng kết (open
+    /// on page 1) read against the pack, then Thưởng. Page 1: one card per key point, its words
+    /// the key point's English (the test profile is Song ngữ), no card more. Page 2: every new
+    /// word of `word_list` and no other (a word the rewrite left must not show), the objective.
+    static func recapToRewardCheckingPack(_ lesson: Pack.Lesson, in app: XCUIApplication, test: XCTestCase,
+                                          shots: (page1: String, page2: String, reward: String),
+                                          file: StaticString = #filePath, line: UInt = #line) {
+        func element(_ identifier: String) -> XCUIElement { A2Lesson.element(app, identifier) }
+        // Page 1: one card per key point, its words those of the pack.
+        XCTAssertTrue(element("lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết; \(A2Lesson.screenNow(app))", file: file, line: line)
+        for (index, keyPoint) in lesson.keyPoints.enumerated() {
+            let card = element("lesson.recap.key_point.\(index + 1)")
+            XCTAssertTrue(card.exists, "\(lesson.slug): no key point card \(index + 1)", file: file, line: line)
+            XCTAssertEqual(card.label, keyPoint, "\(lesson.slug): key point \(index + 1)", file: file, line: line)
+        }
+        XCTAssertFalse(element("lesson.recap.key_point.\(lesson.keyPoints.count + 1)").exists, "one card too many", file: file, line: line)
+        shot(test, shots.page1)
+
+        // Page 2: the new words of the pack (no word left by the rewrite), the objective.
+        A2Lesson.tap(app, "lesson.recap.next", file: file, line: line)
+        XCTAssertTrue(element("lesson.recap.objective").waitForExistence(timeout: 5), "Tổng kết page 2; \(A2Lesson.screenNow(app))", file: file, line: line)
+        for word in lesson.words {
+            XCTAssertTrue(element("lesson.recap.word.\(word)").exists, "\(lesson.slug): no word \(word) on Tổng kết", file: file, line: line)
+        }
+        let shown = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.recap.word.'"))
+            .allElementsBoundByIndex.map(\.identifier)
+        XCTAssertEqual(Set(shown), Set(lesson.words.map { "lesson.recap.word.\($0)" }), "\(lesson.slug): the words on Tổng kết", file: file, line: line)
+        XCTAssertEqual(element("lesson.recap.objective").label, lesson.objective, "\(lesson.slug): objective", file: file, line: line)
+        shot(test, shots.page2)
+        A2Lesson.tap(app, "lesson.recap.to_reward", file: file, line: line)
+        XCTAssertTrue(element("lesson.reward.title").waitForExistence(timeout: 10), "Thưởng did not open; \(A2Lesson.screenNow(app))", file: file, line: line)
+        shot(test, shots.reward)
     }
 
     /// One paragraph of Đọc measured with the VI subtitle on (`readFit`).

@@ -24,6 +24,10 @@ import XCTest
 ///   `testSK106Lesson6RowStrip`, `testSK106Lesson8AxisStaggered`, `testSK105Lesson7StackLandscape`,
 ///   `testSK098Lesson6ShortNamesWhole` (names already ≤ 18: whole), `testExplorerBubble`.
 ///
+/// SK-136 / SK-137: `SK116_TOPICS=<syllabus key>,<key>` (`TEST_RUNNER_SK116_TOPICS` on
+/// xcodebuild's command line) narrows a sweep to the boards of those topics, so a content batch
+/// re-measures only the boards it reworded (the whole Scientist sweep runs ~34 min).
+///
 /// Muted (`SKApp.make()`), Reduce Motion. Run once on iPhone 16.
 @MainActor
 final class SK116ArrangeLabelsUITests: XCTestCase {
@@ -41,8 +45,10 @@ final class SK116ArrangeLabelsUITests: XCTestCase {
     func testEveryScientistBoard() throws { try sweep("scientist") }
 
     private func sweep(_ group: String) throws {
-        let boards = pack.arrangeLessons().filter { $0.group == group }
-        XCTAssertFalse(boards.isEmpty, "no \(group) arrange_board in the pack")
+        let only = Set((ProcessInfo.processInfo.environment["SK116_TOPICS"] ?? "").split(separator: ",")
+            .map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty })
+        let boards = pack.arrangeLessons().filter { $0.group == group && (only.isEmpty || only.contains($0.topic)) }
+        XCTAssertFalse(boards.isEmpty, "no \(group) arrange_board in the pack\(only.isEmpty ? "" : " for \(only.sorted())")")
         var problems: [String] = []
         var names = 0
         var cuts: [String] = []

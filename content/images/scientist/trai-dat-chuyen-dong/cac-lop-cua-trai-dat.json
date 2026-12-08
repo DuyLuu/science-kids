@@ -17,39 +17,8 @@
       "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Vách Grand Canyon nhiều lớp đá đỏ, nâu, kem, trời xanh; không người, không lan can. Cắt 4:3 bỏ bụi cây mép phải."
     },
     "w2": {
-      "same_as": "w2.w2_waves"
-    },
-    "w2.w2_waves": {
-      "own": {
-        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.w2.w2_waves.jpg",
-        "method": "drawn"
-      },
-      "title": "Curved waves passing through a cut-open Earth",
-      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
-    },
-    "w2.w2_dig": {
-      "own": {
-        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.w2.w2_dig.jpg",
-        "method": "drawn"
-      },
-      "title": "A tiny shovel and a shallow hole in the crust",
-      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
-    },
-    "w2.w2_drill": {
-      "own": {
-        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.w2.w2_drill.jpg",
-        "method": "drawn"
-      },
-      "title": "A drill tower with a thin hole in the crust",
-      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
-    },
-    "w2.w2_space": {
-      "own": {
-        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.w2.w2_space.jpg",
-        "method": "drawn"
-      },
-      "title": "A small satellite floating above Earth",
-      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
+      "same_as": "learn.read.read_p1",
+      "lesson": "he-mat-troi-va-trong-luc/trong-luc-giu-ta-tren-mat-dat"
     },
     "learn.read.read_p1": {
       "own": {
@@ -199,53 +168,7 @@
       "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
     },
     "q2": {
-      "same_as": "arrange.arrange_flowing"
-    },
-    "q2.q2_flow": {
       "same_as": "learn.read.read_p3"
-    },
-    "q2.q2_melt": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Melt_-_Flickr_-_ksjantz.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Melt_-_Flickr_-_ksjantz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Melt - Flickr - ksjantz",
-      "author": "Kathy Jantz",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.05,
-        "top": 0,
-        "width": 0.667,
-        "height": 1
-      },
-      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 4.0. Viên đá lạnh đang tan trên mặt bàn gỗ, vũng nước quanh chân; không tay, không chữ. Khác brief: mặt bàn nâu ấm, không phải bàn sáng. Cắt vuông."
-    },
-    "q2.q2_sink": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "a46c33b6-9738-497f-a8f4-bab3c72f2e58",
-      "source_url": "https://www.flickr.com/photos/99624358@N00/4745760245",
-      "file_url": "https://live.staticflickr.com/4115/4745760245_e15f9cab62_b.jpg",
-      "title": "Under the Stream 4",
-      "author": "Heath Alseike (halseike)",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "crop": {
-        "left": 0.125,
-        "top": 0,
-        "width": 0.75,
-        "height": 1
-      },
-      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang Flickr, ghi CC BY 2.0. Chụp ngang mặt nước suối trong: sỏi nằm dưới đáy, mặt nước phía trên. Khác brief: không có viên sỏi đang rơi và bọt khí (Commons không có ảnh CC0/CC BY nào như brief); ảnh vẫn cho thấy sỏi chìm xuống đáy nước. Cắt vuông."
-    },
-    "q2.q2_crack": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cracked_dry_mud_(24663229471).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cracked_dry_mud_%2824663229471%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cracked dry mud (24663229471)",
-      "author": "USDAgov",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Cracked_dry_mud_(24663229471).jpg",
-      "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, Public domain. USDA: mặt bùn khô nứt thành ô, chụp chéo từ trên, có cỏ khô ở góc trái; không người, không chữ."
     },
     "q3": {
       "same_as": "learn.read.read_p4"
@@ -331,23 +254,6 @@
       "title": "A glacier, and hot rock moving in slow loops",
       "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs"
     },
-    "vocab.molten": {
-      "own": {
-        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.vocab.molten.jpg",
-        "method": "drawn"
-      },
-      "title": "A stream of red-orange lava flowing",
-      "note": "SK-104 (designer 1, 03/12 lượt 7): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs molten(). Cùng dòng dung nham của q4_lava nhưng vẽ ngang 4:3: dùng lại q4_lava (dọc 4:5) ở thẻ từ 4:3 lệch x1,67, quá ngưỡng 1,6."
-    },
-    "vocab.flow": {
-      "same_as": "learn.read.read_p3"
-    },
-    "vocab.dense": {
-      "same_as": "q2.q2_sink"
-    },
-    "vocab.convection": {
-      "same_as": "learn.read.read_p4"
-    },
     "reward.peridot": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Peridot_crystal_(51742300233).jpg",
@@ -363,6 +269,43 @@
         "height": 0.8245
       },
       "note": "SK-104 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Steve Jurvetson (Flickr): tinh thể pê-ri-đô xanh lục trong, nền trơn mờ; không chữ, không tay, không thước. Cắt vuông."
+    },
+    "q2.q2_mantle": {
+      "same_as": "arrange.arrange_flowing"
+    },
+    "q2.q2_crust": {
+      "same_as": "arrange.arrange_crust"
+    },
+    "q2.q2_core": {
+      "same_as": "arrange.arrange_inner"
+    },
+    "q2.q2_plate": {
+      "same_as": "learn.read.read_p5"
+    },
+    "vocab.crust": {
+      "same_as": "arrange.arrange_crust"
+    },
+    "vocab.mantle": {
+      "same_as": "arrange.arrange_flowing"
+    },
+    "vocab.core": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.vocab.core.jpg",
+        "method": "drawn"
+      },
+      "title": "A glowing ball of solid metal",
+      "note": "SK-136 (designer 08/12): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs coreVocab(); khung 4:3, vẽ lại quả cầu của arrange_inner vì arrange_inner đã ở 4 chỗ"
+    },
+    "vocab.plate": {
+      "own": {
+        "file": "content/images/own/trai-dat-chuyen-dong/cac-lop-cua-trai-dat.vocab.plate.jpg",
+        "method": "drawn"
+      },
+      "title": "Two stiff plates resting side by side on hot rock",
+      "note": "SK-136 (designer 08/12 vòng 2): giấy cắt style E, design/illustrations/trai-dat-chuyen-dong/bai1.mjs plateVocab(); khung 4:3, cùng bộ màu read_p5, vẽ riêng vì read_p5 đã ba chỗ"
+    },
+    "vocab.layer": {
+      "same_as": "learn.read.read_p1"
     }
   }
 }
