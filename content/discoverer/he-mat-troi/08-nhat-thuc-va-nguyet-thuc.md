@@ -24,13 +24,16 @@ vi: Em mô tả được nhật thực và nguyệt thực.
 > An toàn chỉ ở ô "Cùng người lớn" (nhóm cuối của khối `explore`); không câu Khởi động, Quiz nào hỏi về an toàn (SK-065 mục D, Quyết định 9).
 
 ## Ý chính
-1.en: In a solar eclipse, the Moon blocks the Sun.
-1.vi: Khi có nhật thực, Mặt Trăng che khuất Mặt Trời.
-2.en: In a lunar eclipse, Earth's shadow covers the Moon.
-2.vi: Khi có nguyệt thực, bóng Trái Đất phủ lên Mặt Trăng.
+1.en: The Moon can cover the Sun. Day turns dark.
+1.vi: Mặt Trăng có thể che Mặt Trời. Ban ngày tối lại.
+2.en: At full Moon, Earth's shadow can cover the Moon.
+2.vi: Lúc trăng tròn, bóng Trái Đất có thể phủ lên Mặt Trăng.
 3.en: The small, near Moon can hide the huge, far Sun.
 3.vi: Mặt Trăng nhỏ mà ở gần nên che được Mặt Trời to mà ở xa.
-> Ý một: "Mặt Trăng đi vào giữa" và "ban ngày trời tối đi một lúc" nằm ở ví dụ một, hai ô Nhật thực. Ý hai: "trăng có khi đỏ sẫm", "chỉ vào đêm trăng tròn" nằm ở ví dụ ô Nguyệt thực. Mỗi ý một câu chín, mười từ EN.
+> K1–K16 (SK-144, 08/12): trước (đếm tay) trượt 7/16: K3 (câu chính ô Nhật thực, Nguyệt thực mở bằng "In a solar eclipse", "In a lunar eclipse" rồi mới tả), K5 (chưa có câu hỏi trục), K8 (ý một, hai mở bằng tên "In a solar eclipse", "In a lunar eclipse", ý một có thuật ngữ `block`), K10 (q3 hỏi nhật thực, nguyệt thực một phần: ô Học không nói; q2 gợi ý "xảy ra vào ban đêm" chưa dạy), K13 (giải thích q1, q2, q4, q5 chép câu ô hoặc không nói vì sao), K15 (bốn ô có bốn ví dụ), K16 (ô Gần và xa nói "hundreds" hai lần). Sau: 0/16. Bậc: viết lại chữ (trượt nặng K3, K5, K8, K10).
+> Ý chính (K8): cả ba tả trước, tên "nhật thực", "nguyệt thực" đến ở câu chính ô (cuối câu) và ở Từ mới. Ý một và ý hai chia hai câu cho K6, K9 (≤ 2 câu, mỗi câu ≤ 10 từ). Ghép ý chính dự kiến [2,3,4]: ý một ↔ ô Nhật thực (chung "Moon", "Sun", "day", "dark"); ý hai ↔ ô Nguyệt thực (chung "Earth's", "shadow", "Moon", "full"); ý ba ↔ ô Gần và xa (câu chữ không đổi). Bảng test [2,3,4] giữ. Chạy `validate --key-points`.
+> Soát K5, K8, K10, K13: K5 ô cuối (Gần và xa, không tính ô Cùng người lớn) trả lời câu hỏi trục; câu hỏi dẫn "Why?" ở ví dụ một ô đó. K8 ý một, hai tả trước, ý ba giữ. K10 q3 nay hỏi đúng hai điều ô nói (ví dụ ba hai ô: "hides only a bite", "hides only part"); q2 gợi ý trỏ cái bóng. K13 giải thích có "so" hay nói cơ chế (Trái Đất ở giữa, chặn ánh sáng).
+> Ý một: "Mặt Trăng đi vào giữa" và "ban ngày trời tối đi một lúc" nằm ở ví dụ một, hai ô Nhật thực. Ý hai: "chỉ vào đêm trăng tròn" nằm ở ví dụ hai ô Nguyệt thực (chữ "lúc trăng tròn" cũng ngay trong ý, để ý "bóng Trái Đất" không bị hiểu là pha trăng hằng tháng, đối với `moon_phases_earth_shadow`). "Trăng có khi đỏ sẫm" không còn ở chữ trẻ đọc (xem Thảo luận).
 > [CẦN KIỂM] Mặt Trời rộng hơn Mặt Trăng khoảng bốn trăm lần và ở xa hơn khoảng bốn trăm lần, nên nhìn từ Trái Đất hai vật trông gần bằng nhau. Có lần Mặt Trăng ở xa hơn một chút, không che kín, còn một vòng sáng (nhật thực hình khuyên); chữ cho trẻ không nói tới.
 
 ## Khởi động
@@ -163,6 +166,7 @@ image.alt.vi: Trăng tròn sáng trên nền trời đen
 
 ## Học
 
+> Câu hỏi trục: Why can the small Moon cover the huge Sun? · Vì sao Mặt Trăng nhỏ lại che được Mặt Trời to?
 > Năm ô: nhắc lại bài 3, 4 (Mặt Trăng đi quanh Trái Đất, sáng nhờ Mặt Trời, Mặt Trời to hơn rất nhiều), nhật thực (ý một), nguyệt thực (ý hai), gần và xa (ý ba), "Cùng người lớn" (an toàn, nhóm cuối).
 > Bốn ô đầu là sơ đồ giấy cắt style E (SK-065 mục E): ảnh thật không chụp được ba vật thẳng hàng nhìn từ ngoài. Ảnh nhật thực, nguyệt thực thật ở giỏ Chơi, ô Từ mới (`solar_eclipse`, `lunar_eclipse`) và Quiz. Ô năm cũng là giấy cắt.
 > Ví dụ hai, ba ô một là câu "không đúng tỉ lệ" bắt buộc ở bài 8 (SK-065 mục B luật 3).
@@ -171,7 +175,7 @@ image.alt.vi: Trăng tròn sáng trên nền trời đen
 ### explore
 id: 0c8e97ed-764d-482f-a3db-b171d407d590
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -187,21 +191,19 @@ image.alt.en: The Moon at eight places around Earth
 image.alt.vi: Mặt Trăng ở tám chỗ quanh Trái Đất
 examples.1.en: the Sun is far bigger than both
 examples.1.vi: Mặt Trời to hơn cả hai rất nhiều
-examples.2.en: this picture is only a model
-examples.2.vi: hình này chỉ là mô hình
-examples.3.en: really, they are much bigger and farther apart
-examples.3.vi: thật ra, chúng to hơn và xa nhau hơn rất nhiều
-examples.4.en: sometimes, but not every month, all three line up
-examples.4.vi: thỉnh thoảng, không phải tháng nào, cả ba mới thẳng hàng
-> Câu của ô nhắc lại bài 4 (ý một, hai); ví dụ một nhắc lại bài 3. Ví dụ hai, ba: luật 3 "không đúng tỉ lệ". Ví dụ bốn: "hiếm, không tháng nào cũng có" (SK-065 mục B bài 8), không giải thích vì sao.
+examples.2.en: really, they are much bigger and farther apart
+examples.2.vi: thật ra, chúng to hơn và xa nhau hơn rất nhiều
+examples.3.en: not every month do all three line up
+examples.3.vi: không phải tháng nào cả ba cũng thẳng hàng
+> Câu của ô nhắc lại bài 4 (ý một, hai); ví dụ một nhắc lại bài 3. SK-144 (08/12): còn ba ví dụ (K15); gộp "this picture is only a model" vào ví dụ hai (luật 3 "không đúng tỉ lệ" đủ một câu). Ví dụ ba: "hiếm, không tháng nào cũng có" (SK-065 mục B bài 8), không giải thích vì sao; là nền cho thẻ Chơi "Not every month" (K10).
 > `alt` chép tạm theo nội dung hình ở bảng giấy cắt `_topic.md`; phiên chính chép đúng `alt` của bài 4 khi có.
 
 #### group explore_solar
 label.en: Solar eclipse
 label.vi: Nhật thực
 color: vang_hoe
-sentence.en: In a solar eclipse, the Moon blocks the Sun.
-sentence.vi: Khi có nhật thực, Mặt Trăng che khuất Mặt Trời.
+sentence.en: The Moon covers the Sun in a solar eclipse.
+sentence.vi: Khi Mặt Trăng che Mặt Trời, đó là nhật thực.
 image.brief: [hình vẽ] Giấy cắt style E (SK-065), nhìn từ trên xuống, nền vũ trụ chàm sẫm có vài chấm sao: cung Mặt Trời vàng hoè rất lớn ở mép trái khung; ở giữa là Mặt Trăng (đĩa giấy xám nhỏ, nửa trái quay về Mặt Trời tô giấy sáng, nửa phải chàm sẫm); bên phải là Trái Đất to hơn Mặt Trăng (quả cầu biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng; nửa trái sáng, nửa phải chàm sẫm); ba vật nằm trên một đường ngang; từ Mặt Trăng, một dải giấy chàm sẫm hẹp thuôn dần (bóng Mặt Trăng) chạm vào nửa sáng của Trái Đất thành một đốm tối nhỏ; một mái nhà nhỏ vàng hoè (dấu chỗ em đứng) nằm trong đốm tối; không mũi tên, không chữ, không số, không nhãn, không mặt người trên Mặt Trời, Mặt Trăng. Khung ngang. Từ `line_up` dùng lại hình này.
 image.alt.en: The Moon between the Sun and Earth
 image.alt.vi: Mặt Trăng nằm giữa Mặt Trời và Trái Đất
@@ -209,19 +211,17 @@ examples.1.en: the Moon is in the middle
 examples.1.vi: Mặt Trăng ở giữa
 examples.2.en: the day sky goes dark for a few minutes
 examples.2.vi: trời ban ngày tối sầm trong vài phút
-examples.3.en: it happens only at new Moon
-examples.3.vi: chỉ xảy ra vào lúc trăng non
-examples.4.en: only some places on Earth see it
-examples.4.vi: chỉ một số nơi trên Trái Đất thấy được
-> Ví dụ ba nối từ `new_moon` của bài 4 (trăng non: Mặt Trăng ở giữa Trái Đất và Mặt Trời). Ví dụ bốn: đốm tối trong hình nhỏ, chỉ phủ một phần Trái Đất.
+examples.3.en: sometimes it hides only a bite of the Sun
+examples.3.vi: có khi nó chỉ che khuất một miếng của Mặt Trời
+> SK-144 (08/12): còn ba ví dụ (K15). Ví dụ ba mới nói nhật thực một phần, là điều câu q3 (ảnh "Sun with a round bite missing") hỏi (K10). Bỏ "it happens only at new Moon" (không câu nào hỏi; trăng non chỉ còn ở bài 04) và "only some places on Earth see it" (đốm tối nhỏ trong hình đã gợi; không câu nào hỏi). [CẦN KIỂM] nhật thực một phần: Mặt Trăng che một phần đĩa Mặt Trời, trông như Mặt Trời bị cắn một miếng.
 > [CẦN KIỂM] Nhật thực toàn phần ở một nơi thường kéo dài vài phút (dài nhất khoảng bảy phút rưỡi); chỉ xảy ra vào lúc trăng non; chỉ dải hẹp trên Trái Đất thấy nhật thực toàn phần, vùng rộng hơn thấy nhật thực một phần.
 
 #### group explore_lunar
 label.en: Lunar eclipse
 label.vi: Nguyệt thực
 color: do_son
-sentence.en: In a lunar eclipse, Earth's shadow covers the Moon.
-sentence.vi: Khi có nguyệt thực, bóng Trái Đất phủ lên Mặt Trăng.
+sentence.en: Earth's shadow covers the Moon in a lunar eclipse.
+sentence.vi: Khi bóng Trái Đất phủ lên Mặt Trăng, đó là nguyệt thực.
 image.brief: [hình vẽ] Giấy cắt style E (SK-065), cùng nền, cùng cỡ vật, cùng bộ mảnh với `explore_solar`, nhìn từ trên xuống: cung Mặt Trời vàng hoè rất lớn ở mép trái khung; ở giữa là Trái Đất (nửa trái sáng, nửa phải chàm sẫm; một mái nhà nhỏ vàng hoè ở nửa tối, tức chỗ đang là ban đêm); từ nửa tối của Trái Đất, một dải giấy chàm sẫm thuôn dần kéo sang phải (bóng Trái Đất); bên phải, Mặt Trăng nằm trọn trong dải bóng, tô giấy đỏ nâu sẫm; ba vật nằm trên một đường ngang; không mũi tên, không chữ, không số, không nhãn, không mặt người. Khung ngang.
 image.alt.en: Earth between the Sun and a dark red Moon
 image.alt.vi: Trái Đất nằm giữa Mặt Trời và Mặt Trăng đỏ sẫm
@@ -229,11 +229,9 @@ examples.1.en: Earth is in the middle
 examples.1.vi: Trái Đất ở giữa
 examples.2.en: it happens only at full Moon
 examples.2.vi: chỉ xảy ra vào đêm trăng tròn
-examples.3.en: the Moon can turn dark red
-examples.3.vi: Mặt Trăng có thể đỏ sẫm lại
-examples.4.en: the whole night side of Earth can see it
-examples.4.vi: cả nửa Trái Đất đang là ban đêm đều thấy được
-> Ví dụ hai nối bài 4 (trăng tròn: Mặt Trăng ở phía bên kia Trái Đất) và sửa lại `moon_phases_earth_shadow`: bóng Trái Đất chỉ phủ trăng khi nguyệt thực, không phải mỗi tháng. Ví dụ bốn: nguyệt thực nhìn thấy được ở nhiều nước cùng lúc (ví dụ chung của thế giới, G5).
+examples.3.en: sometimes the shadow hides only part of it
+examples.3.vi: có khi bóng chỉ che một phần của Mặt Trăng
+> Ví dụ hai nối bài 4 (trăng tròn: Mặt Trăng ở phía bên kia Trái Đất) và sửa lại `moon_phases_earth_shadow`: bóng Trái Đất chỉ phủ trăng khi nguyệt thực, không phải mỗi tháng. SK-144 (08/12): còn ba ví dụ (K15). Ví dụ ba mới nói nguyệt thực một phần, là điều câu q3 (ảnh "Moon with a curved dark edge") hỏi (K10). Bỏ "can turn dark red" (không câu nào hỏi; ảnh nguyệt thực toàn phần vẫn đỏ ở hình câu q5, thẻ q2, giỏ Chơi) và "the whole night side of Earth can see it" (G5 vẫn còn ở ô Nhật thực qua hình, ô Cùng người lớn). Ví dụ "trăng đỏ sẫm" của từ `lunar_eclipse` (khối từ vựng) giữ, ghi ở Thảo luận để pm xét K10.
 > [CẦN KIỂM] Nguyệt thực chỉ xảy ra vào đêm trăng tròn; khi nguyệt thực toàn phần, trăng đỏ sẫm vì ánh Mặt Trời đi qua lớp không khí của Trái Đất bị bẻ cong, chỉ còn ánh đỏ chiếu tới trăng; mọi nơi trên nửa Trái Đất đang là đêm (trời quang) đều thấy được.
 
 #### group explore_near_far
@@ -245,15 +243,13 @@ sentence.vi: Mặt Trăng nhỏ mà ở gần nên che được Mặt Trời to 
 image.brief: [hình vẽ] Giấy cắt style E (SK-065), lúc chiều tối, nhìn qua vai một bạn nhỏ (vẽ từ phía sau, chỉ thấy tóc, vai và cánh tay, không nét mặt): bạn giơ ngón tay cái gần mắt; xa tít cuối một con đường làng hay bãi cỏ là một cột đèn nhỏ đang sáng; trong hình, ngón cái che khuất ngọn đèn, chỉ hé ánh sáng quanh mép ngón tay; trời chàm, không có Mặt Trời trong khung; không mũi tên, không chữ, không số. Khung ngang. Từ `block` dùng lại hình này.
 image.alt.en: A thumb close up hides a faraway lamp
 image.alt.vi: Ngón tay cái giơ gần che khuất ngọn đèn ở xa
-examples.1.en: like a thumb hiding a faraway lamp
-examples.1.vi: như ngón tay cái che ngọn đèn ở xa
-examples.2.en: the Sun is hundreds of times wider
-examples.2.vi: Mặt Trời rộng hơn Mặt Trăng hàng trăm lần
-examples.3.en: and hundreds of times farther away
-examples.3.vi: và cũng ở xa hơn hàng trăm lần
-examples.4.en: so in our sky, both look the same size
-examples.4.vi: nên trên bầu trời, hai vật trông to bằng nhau
-> Bằng chứng quen của ý ba (SK-065 mục B bài 8: ngón tay giơ gần mắt che được cả ngọn đèn xa). Ví dụ hai, ba so sánh không có số chính xác ("hàng trăm lần", ticket gợi ý bốn trăm). Hình chỉ có ngọn đèn, không có Mặt Trời: không hình nào trong bài gợi ý giơ tay che Mặt Trời để nhìn.
+examples.1.en: why? Like a thumb blocking a faraway lamp
+examples.1.vi: vì sao? Như ngón tay cái che ngọn đèn ở xa
+examples.2.en: the Sun is huge, and much farther away
+examples.2.vi: Mặt Trời rất to, và ở xa hơn nhiều
+examples.3.en: so in our sky, both look the same size
+examples.3.vi: nên trên bầu trời, hai vật trông to bằng nhau
+> Bằng chứng quen của ý ba (SK-065 mục B bài 8: ngón tay giơ gần mắt che được cả ngọn đèn xa). SK-144 (08/12): **ô cuối trả lời câu hỏi trục** (K5): ví dụ một là câu hỏi dẫn kèm so sánh ngón tay (K4), ví dụ hai nói to hơn và xa hơn, ví dụ ba kết luận "trông to bằng nhau". Gộp hai ví dụ "hàng trăm lần" làm một (K16 ≤ 1 số mỗi ô; K15 ≤ 3). Từ `block` nay nằm trong ví dụ một ("blocking"). Số không chính xác ("hàng trăm lần", ticket gợi ý bốn trăm). Hình chỉ có ngọn đèn, không có Mặt Trời: không hình nào trong bài gợi ý giơ tay che Mặt Trời để nhìn.
 > [CẦN KIỂM] như dòng `>` dưới Ý chính (khoảng bốn trăm lần cả hai).
 
 #### group explore_safe
@@ -269,10 +265,9 @@ examples.1.en: sunglasses are not enough
 examples.1.vi: kính râm không đủ để bảo vệ mắt
 examples.2.en: or watch it on paper through a pinhole box
 examples.2.vi: hoặc xem hình hiện trên tờ giấy qua hộp có lỗ kim
-examples.3.en: a lunar eclipse is safe to watch
-examples.3.vi: nguyệt thực thì xem bằng mắt thường được
-examples.4.en: it is at night, so go with grown-ups
-examples.4.vi: nguyệt thực vào ban đêm, nên em đi cùng người lớn
+examples.3.en: a lunar eclipse is safe, with grown-ups
+examples.3.vi: nguyệt thực thì xem được, nhưng đi cùng người lớn
+> SK-144 (08/12): gộp ví dụ ba, bốn thành một (K15 ≤ 3), giữ đủ hai ý an toàn: nguyệt thực xem bằng mắt thường được, ban đêm đi cùng người lớn (G3). Hai ví dụ cũ (sáu và tám từ) thành một (bảy từ).
 > Ô an toàn duy nhất của bài (SK-065 mục D, G3), nhóm cuối của khối `explore`, nhãn theo `_topic.md` ("With grown-ups" · "Cùng người lớn"). Không câu Khởi động, Quiz nào hỏi lại ô này; kệ Chơi không có món về an toàn.
 > [CẦN KIỂM] Kính xem nhật thực phải đạt chuẩn ISO 12312-2 (chữ cho trẻ nói "kính chuyên dụng"); kính râm thường không đủ; hộp lỗ kim chiếu ảnh Mặt Trời lên giấy là cách xem gián tiếp an toàn; nguyệt thực xem bằng mắt thường được.
 
@@ -416,8 +411,8 @@ image.alt.en: A black disc with a white glow around it
 image.alt.vi: Đĩa đen tròn có quầng sáng trắng bao quanh
 hint.en: Remember which one moves into the middle.
 hint.vi: Em nhớ lại vật nào đi vào giữa nhé.
-explanation_correct.en: The Moon passes right in front of the Sun.
-explanation_correct.vi: Mặt Trăng đi ngang ngay phía trước Mặt Trời.
+explanation_correct.en: In the middle, the Moon blocks the Sun's light.
+explanation_correct.vi: Ở giữa, Mặt Trăng che mất ánh sáng của Mặt Trời.
 explanation_wrong.en: The Moon moves between the Sun and Earth.
 explanation_wrong.vi: Mặt Trăng đi vào giữa Mặt Trời và Trái Đất.
 > DOK 1: nhớ lại ý một. Hình câu hỏi là nhật thực thật (điều câu hỏi nói tới); đĩa đen trong ảnh không có nét gì cho biết đó là Mặt Trăng. Hai lựa chọn sai có sức hút: mây (cũng che được Mặt Trời), Trái Đất (che Mặt Trời khi nguyệt thực, nhìn từ trăng).
@@ -463,12 +458,12 @@ image.alt.vi: Vô số ngôi sao trên dãy đồi tối
 sentence.en: When Earth's shadow covers the Moon, it is a {1}.
 sentence.vi: Khi bóng Trái Đất phủ lên Mặt Trăng, đó là {1}.
 answers: q2_lunar
-hint.en: Remember which one happens at night.
-hint.vi: Em nhớ lại hiện tượng nào xảy ra vào ban đêm nhé.
-explanation_correct.en: A lunar eclipse can turn the Moon dark red.
-explanation_correct.vi: Nguyệt thực có thể làm Mặt Trăng đỏ sẫm lại.
-explanation_wrong.en: Earth's shadow on the Moon makes a lunar eclipse.
-explanation_wrong.vi: Bóng Trái Đất phủ lên Mặt Trăng tạo ra nguyệt thực.
+hint.en: Think of the shadow falling on the Moon.
+hint.vi: Em nghĩ tới cái bóng rơi lên Mặt Trăng nhé.
+explanation_correct.en: Earth in the middle puts its shadow on the Moon.
+explanation_correct.vi: Trái Đất ở giữa nên bóng của nó rơi lên Mặt Trăng.
+explanation_wrong.en: A solar eclipse hides the Sun, not the Moon.
+explanation_wrong.vi: Nhật thực che Mặt Trời, không phải Mặt Trăng.
 > Câu Từ mới: ô trống là từ core `lunar_eclipse`; câu không có chữ "lunar", "eclipse". Ba thẻ là danh từ chỉ cảnh trên trời, cùng là ảnh chụp. Hình câu hỏi là trời đêm đầy sao (không có trăng), không lộ đáp án.
 
 #### bank q2_solar
@@ -508,12 +503,12 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
-hint.en: An eclipse needs Sun, Moon and Earth in a line.
-hint.vi: Có nhật thực, nguyệt thực khi Mặt Trời, Mặt Trăng, Trái Đất thẳng hàng.
+hint.en: Think of a hand blocking a lamp.
+hint.vi: Em nghĩ tới bàn tay che ngọn đèn nhé.
 explanation_correct.en: In both, the Sun, Moon and Earth line up.
 explanation_correct.vi: Ở cả hai hình, Mặt Trời, Mặt Trăng và Trái Đất thẳng hàng.
-explanation_wrong.en: The bitten Sun and the shadowed Moon are eclipses.
-explanation_wrong.vi: Mặt Trời bị khuyết và Mặt Trăng bị bóng phủ là nhật thực, nguyệt thực.
+explanation_wrong.en: Something blocks the light: a bitten Sun, a shadowed Moon.
+explanation_wrong.vi: Có vật che ánh sáng: Mặt Trời bị khuyết, Mặt Trăng bị bóng phủ.
 > DOK 2: phân loại bốn ảnh (hai ảnh nhật thực, nguyệt thực một phần khác ảnh câu q1, q2, và hai bẫy; SK-117 lô 3: kệ Chơi không còn ảnh chụp, nên bốn ảnh này mới với bé ở Quiz). **Hai** đáp án đúng. Bẫy trăng lưỡi liềm ôn lại `moon_phases_earth_shadow` của bài 4 (không gắn key: câu q6 gắn key của bài này). Hình câu hỏi là Mặt Trời chụp từ mặt đất (ảnh của *Núi lửa*, `_topic.md` Hình dùng chung), không phải lựa chọn nào.
 > `alt` của `q3_sun` chép theo bảng Hình dùng chung của `_topic.md` (chữ "sun" viết thường như ảnh gốc).
 
@@ -566,8 +561,8 @@ image.alt.en: The Moon at eight places around Earth
 image.alt.vi: Mặt Trăng ở tám chỗ quanh Trái Đất
 hint.en: Follow the sunlight from the Sun across each drawing.
 hint.vi: Em lần theo ánh Mặt Trời đi qua từng hình nhé.
-explanation_correct.en: Earth is in the middle. Its shadow covers the Moon.
-explanation_correct.vi: Trái Đất ở giữa. Bóng của nó phủ lên Mặt Trăng.
+explanation_correct.en: Earth blocks sunlight, so its shadow falls on the Moon.
+explanation_correct.vi: Trái Đất chặn ánh nắng nên bóng của nó rơi lên Mặt Trăng.
 explanation_wrong.en: In a lunar eclipse, Earth sits between Sun and Moon.
 explanation_wrong.vi: Khi có nguyệt thực, Trái Đất nằm giữa Mặt Trời và Mặt Trăng.
 > DOK 2: đọc mô hình. Ba lựa chọn là ba hình giấy cắt **mới**, cùng khung, cùng bộ mảnh, chỉ khác vị trí Mặt Trăng; không hình nào trùng hình ô Học (đáp án không là hình duy nhất bé đã thấy). Hình câu hỏi cũng là giấy cắt (một câu, một kiểu hình). Nhãn tả vị trí, không nói hình nào là nguyệt thực.
@@ -612,8 +607,8 @@ image.alt.en: A round Moon glowing dark red
 image.alt.vi: Mặt Trăng tròn màu đỏ sẫm
 hint.en: Picture Earth's shadow pointing away from the Sun.
 hint.vi: Em hình dung bóng Trái Đất kéo dài về phía xa Mặt Trời nhé.
-explanation_correct.en: At full Moon, the Moon is on Earth's far side.
-explanation_correct.vi: Lúc trăng tròn, Mặt Trăng ở phía bên kia Trái Đất, xa Mặt Trời.
+explanation_correct.en: Earth is in the middle only at full Moon.
+explanation_correct.vi: Trái Đất chỉ ở giữa Mặt Trời và Mặt Trăng lúc trăng tròn.
 explanation_wrong.en: Only a full Moon can pass through Earth's shadow.
 explanation_wrong.vi: Chỉ khi trăng tròn, Mặt Trăng mới đi qua được bóng Trái Đất.
 > DOK 2: áp ý hai vào vị trí Mặt Trăng của bài 4 (câu q5 bài 4: trăng tròn thì trăng ở phía bên kia Trái Đất). Ba ảnh trăng thật của bài 2, 4. Hình câu hỏi là trăng đỏ khi nguyệt thực (trăng tròn nhưng đỏ, không phải ảnh trăng tròn ở lựa chọn). Gợi ý trỏ cách nghĩ (bóng ở phía xa Mặt Trời), không nói tên hình trăng.
@@ -713,6 +708,7 @@ example.vi: Bàn tay em có thể che khuất ánh sáng của ngọn đèn.
 image.brief: Dùng lại hình `explore_near_far`.
 image.alt.en: A thumb close up hides a faraway lamp
 image.alt.vi: Ngón tay cái giơ gần che khuất ngọn đèn ở xa
+> SK-144 (08/12): K14 tay = 3 (solar eclipse, lunar eclipse, block). `shadow`, `line up` là từ đời thường (`extra`); half Moon, crescent (lựa chọn sai q3, q5) theo bản mẫu bài 04 là từ `extra` của bài 04 (đã học trong chủ đề; G xác nhận khi viết xong bài 04, nếu G bỏ `crescent` khỏi bài 04 thì K14 bài này thêm 1); "corona" không có ở chữ trẻ đọc.
 > Ba từ core, trong giới hạn Discoverer. Không làm từ core riêng cho "eclipse": tiếng Việt không có một từ chung cho cả nhật thực và nguyệt thực (`_topic.md` Kế hoạch tám bài gợi ý bốn từ core; biên tập bỏ "eclipse", ghi ở ticket).
 
 ### shadow

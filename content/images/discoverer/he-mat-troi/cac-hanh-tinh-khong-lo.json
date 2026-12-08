@@ -175,9 +175,9 @@
     "q2": {
       "same_as": "arrange.tray_neptune"
     },
-    "q2.q2_craters": {
-      "same_as": "explore_moon_rock",
-      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    "q2.q2_mountains": {
+      "same_as": "explore_land",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q2.q2_rings": {
       "source": "Wikimedia Commons",

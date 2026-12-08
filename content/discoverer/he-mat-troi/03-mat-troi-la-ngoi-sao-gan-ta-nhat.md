@@ -26,14 +26,17 @@ vi: Em giải thích được vì sao Mặt Trời là một ngôi sao.
 > Ảnh Mặt Trời chụp từ vũ trụ (NASA SDO) được dùng ở bài này (Quyết định 7): ví dụ ba ô `explore_star` và `alt` nói đây là ảnh chụp từ vũ trụ bằng máy đặc biệt.
 
 ## Ý chính
-1.en: The Sun is a star. It is a glowing ball of hot gas.
-1.vi: Mặt Trời là một ngôi sao. Đó là một quả cầu khí rất nóng, tự phát sáng.
-2.en: Other stars are suns, too. They look tiny because they are so far.
-2.vi: Các ngôi sao khác cũng là mặt trời. Chúng ở xa hơn rất nhiều nên trông nhỏ và mờ.
-3.en: The Sun is much bigger than Earth. About a hundred Earths fit across it.
-3.vi: Mặt Trời to hơn Trái Đất rất nhiều. Khoảng một trăm Trái Đất xếp thành hàng mới bằng bề ngang Mặt Trời.
-> Ba ý của SK-065 bài 3, sửa chữ, không đổi ý. Mỗi câu EN tối đa tám từ. Đi từ vật bé thấy hằng ngày (Mặt Trời), tới vật ở rất xa (các vì sao), tới so sánh cỡ (một trăm Trái Đất).
+1.en: The Sun is a glowing ball of hot gas. It is a star.
+1.vi: Mặt Trời là một quả cầu khí rất nóng, tự phát sáng. Đó là một ngôi sao.
+2.en: The Sun is much bigger than Earth. About a hundred Earths fit across it.
+2.vi: Mặt Trời to hơn Trái Đất rất nhiều. Khoảng một trăm Trái Đất xếp thành hàng mới bằng bề ngang Mặt Trời.
+3.en: Other stars are suns, too. They look tiny because they are so far.
+3.vi: Các ngôi sao khác cũng là mặt trời. Chúng ở xa hơn rất nhiều nên trông nhỏ và mờ.
+> Ba ý của SK-065 bài 3, sửa chữ và đổi thứ tự ý 2, 3 (SK-144; ý không đổi). Mỗi câu EN tối đa tám từ. Đi từ vật bé thấy hằng ngày (Mặt Trời, tả trước, tên "star" sau), tới so sánh cỡ (một trăm Trái Đất), tới các sao khác ở xa, để ý cuối trả lời câu hỏi trục "Mặt Trời giống các vì sao ban đêm ở điểm nào?".
 > [CẦN KIỂM] Mặt Trời là khối khí rất nóng (người ta gọi là plasma), không có mặt đất rắn. Bề ngang Mặt Trời khoảng một trăm lẻ chín lần bề ngang Trái Đất; chữ cho trẻ nói "khoảng một trăm". Nhiều ngôi sao to hơn Mặt Trời.
+> K1–K16 (SK-144, 08/12): trượt trước 5 (K3 ô Một ngôi sao nói "star" trước lời tả, K5 ô cuối là Khổng lồ không trả lời câu hỏi nào, K8 ý 1 "The Sun is a star" tên trước tả sau, K13 giải thích q1, q3 lặp lại câu chính, K15 ba ô bốn ví dụ) → sau 0, đếm tay. Bậc: viết lại chữ, đổi thứ tự ô Khổng lồ và Mặt trời ở xa (ý chính 2, 3 đổi theo). K14 tay 2 (gas, huge; star là từ Starters; glow extra là từ thường). K16 đạt (ô Khổng lồ một số "a hundred").
+> Soát K5, K8, K10, K13: K5 trục "How is the Sun like the stars at night?", ô cuối (trước ô Cùng người lớn) Mặt trời ở xa trả lời ("Other stars are suns, too" và ví dụ ba "the Sun is the nearest star to us"), ví dụ ba ô đầu cũng là câu hỏi; K8 ý 1 tả "glowing ball of hot gas" trước, "star" sau, che "star" còn 5 từ tả, ý 2, 3 không "is/are <thuật ngữ>"; K10 q1 ↔ ô Một ngôi sao, q2 ↔ ô Một ngôi sao (ảnh SDO, khí), q3 ↔ ô Một ngôi sao và Mặt trời ở xa, q4, q5 ↔ ô Khổng lồ, q6 ↔ ô Mặt trời ở xa ví dụ hai; K13 q1, q3 đổi thành có "like", "so".
+> Ghép ý chính (tay, chưa chạy máy): ý 1 ↔ ô Một ngôi sao (sun, ball, hot, gas, star), ý 2 ↔ ô Khổng lồ (sun, much, bigger, earth), ý 3 ↔ ô Mặt trời ở xa (other, star, sun, far); ô nay đứng thứ 2, 3, 4 nên bảng vẫn [2,3,4]; ô Ánh nắng, Cùng người lớn không ghép.
 
 ## Khởi động
 
@@ -67,26 +70,51 @@ feedback_true.vi: Mỗi ngày Trái Đất tự quay một vòng, mỗi năm đi
 
 ### w2
 id: 6d1b2c23-f9bf-4910-aae9-13062e572030
-format: true_false
-version: 1
+format: single_choice
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may
-prompt.en: Sunshine warms the ground and the air.
-prompt.vi: Nắng làm mặt đất và không khí ấm lên.
-image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
-image.alt.en: The bright sun in the sky
-image.alt.vi: Mặt Trời chói sáng trên trời
-answer: true
+prompt.en: What warms the ground on a sunny day?
+prompt.vi: Vào ngày nắng, cái gì làm mặt đất ấm lên?
+image.brief: Dùng lại hình `explore_light` của bài này (ô Ánh nắng). Từ khoá tìm ảnh (EN): sunbeams forest morning light
+image.alt.en: Sunbeams shining down through a forest
+image.alt.vi: Tia nắng chiếu xuyên qua tán rừng
 hint.en: Think of a yard on a sunny afternoon.
 hint.vi: Em nghĩ tới cái sân vào buổi chiều nắng nhé.
 explanation_correct.en: All that warmth comes from a star, our Sun.
 explanation_correct.vi: Hơi ấm ấy đến từ một ngôi sao, đó là Mặt Trời.
 explanation_wrong.en: On sunny days, the Sun warms the ground and air.
 explanation_wrong.vi: Ngày nắng, Mặt Trời làm mặt đất và không khí ấm lên.
-feedback_false.en: Sunny ground feels hot under your feet.
-feedback_false.vi: Mặt sân nắng nóng rát dưới chân em.
-> Câu gần đúng chữ ô `explore_sunny` của *Nắng, mưa, gió, mây* ("On sunny days, the sun warms the ground and air."). Hình dùng lại ảnh gốc của ô đó (`q3_sun` ở *Núi lửa*). Mốc rất xa: bài thứ mười chín, cách hai mươi mốt bài.
+> SK-144 vòng 2 (08/12): đổi `true_false` sang `single_choice` để ba câu Khởi động không cùng dạng (`warmup_same_format`); `version` 1 → 2 (đổi format). Cùng ý ôn (nắng làm đất ấm), gần đúng chữ ô `explore_sunny` của *Nắng, mưa, gió, mây*. Hình câu hỏi đổi từ `q3_sun` sang `explore_light` (ảnh của ô Ánh nắng bài này) để không trùng ảnh đáp án đúng. Ba lựa chọn dùng lại ảnh có sẵn, không ảnh mới. Mốc rất xa: bài thứ mười chín, cách hai mươi mốt bài.
+
+#### option w2_sun
+correct: true
+label.en: the Sun
+label.vi: Mặt Trời
+image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời chói sáng trên trời
+
+#### option w2_moon
+correct: false
+feedback.en: The Moon only shines with sunlight.
+feedback.vi: Mặt Trăng chỉ sáng nhờ ánh Mặt Trời.
+label.en: the Moon
+label.vi: Mặt Trăng
+image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
+image.alt.en: A bright full Moon in a black sky
+image.alt.vi: Trăng tròn sáng trên nền trời đen
+
+#### option w2_cloud
+correct: false
+feedback.en: A cloud gives shade, not warmth.
+feedback.vi: Đám mây cho bóng râm, không cho hơi ấm.
+label.en: the clouds
+label.vi: những đám mây
+image.brief: Dùng lại hình `q1_white` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): fair weather cumulus clouds
+image.alt.en: Small white clouds in a blue sky
+image.alt.vi: Mấy đám mây trắng nhỏ trên trời xanh
 
 ### w3
 id: 93e0539e-b98a-4b15-9fe9-cab8a1276fe9
@@ -114,6 +142,9 @@ feedback_true.vi: Vật ở xa trông nhỏ hơn thật rất nhiều.
 
 ## Học
 
+> Câu hỏi trục: How is the Sun like the stars at night? · Mặt Trời giống các vì sao ban đêm ở điểm nào?
+> SK-144 (08/12): trục mới; ví dụ ba ô Ánh nắng là câu hỏi dẫn. **Đổi thứ tự ô:** Khổng lồ lên trước Mặt trời ở xa (ô: Ánh nắng, Một ngôi sao, Khổng lồ, Mặt trời ở xa, Cùng người lớn), để ô cuối trước "Cùng người lớn" trả lời trục. Các ghi chú về thứ tự ô bên dưới là bản cũ, đọc theo dòng này.
+
 > Năm ô: ô đầu nhắc lại Explorer, ba ô ứng với ba ý chính, ô cuối "Cùng người lớn".
 > - Ánh nắng: nhắc lại Explorer #10 bài 1, 5, một câu; ví dụ ba là câu hỏi dẫn vào bài.
 > - Một ngôi sao (ý chính một): ảnh Mặt Trời chụp từ vũ trụ (NASA SDO) là bằng chứng cho "quả cầu khí rất nóng"; ví dụ ba nói rõ ảnh chụp bằng máy đặc biệt (Quyết định 7).
@@ -125,7 +156,7 @@ feedback_true.vi: Vật ở xa trông nhỏ hơn thật rất nhiều.
 ### explore
 id: 9ffe91a6-4715-4a96-ae28-da07cef54e42
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -151,8 +182,8 @@ examples.3.vi: Mặt Trời và các vì sao giống nhau ở điểm nào?
 label.en: A star
 label.vi: Một ngôi sao
 color: do_son
-sentence.en: The Sun is a star, a ball of hot gas.
-sentence.vi: Mặt Trời là một ngôi sao, một quả cầu khí rất nóng.
+sentence.en: The Sun is a ball of hot gas, a star.
+sentence.vi: Mặt Trời là một quả cầu khí rất nóng, một ngôi sao.
 image.brief: [ảnh] Mặt Trời chụp từ vũ trụ bằng máy ảnh đặc biệt (NASA SDO, phạm vi công cộng; đọc credit trang gốc): quả cầu vàng cam trọn vẹn trên nền đen, thấy bề mặt lấm tấm và vài vùng sáng ở mép; không có chữ, logo, khung ngày giờ, thông số (cắt bỏ nếu có). Lựa chọn `q3_sun_space`, thẻ `q5_sun`, hình câu q2, từ `glow` dùng lại; bài tám có thể dùng lại (Quyết định 7 chỉ cho bài 3, 8). Từ khoá tìm ảnh (EN): Sun SDO full disk NASA
 image.alt.en: The Sun, photographed from space
 image.alt.vi: Mặt Trời chụp từ vũ trụ
@@ -162,28 +193,9 @@ examples.2.en: no solid ground, only glowing gas
 examples.2.vi: không có mặt đất, chỉ có khí sáng rực
 examples.3.en: photo taken from space by a special camera
 examples.3.vi: ảnh chụp từ vũ trụ bằng máy ảnh đặc biệt
+> SK-144: câu chính tả "ball of hot gas" trước, "star" sau (K3). Ví dụ giữ nguyên chữ (đã ≤ 3, ≤ 8 từ).
 > Quyết định 7: ảnh SDO là bằng chứng cho "quả cầu khí rất nóng"; ví dụ ba và `alt` nói đây là ảnh chụp từ vũ trụ, để bé không nghĩ nhìn bằng mắt thường thấy được như vậy. Không nói Mặt Trời "cháy" (SK-065: không dạy Mặt Trời cháy thế nào).
 > [CẦN KIỂM] Ảnh SDO chụp qua kính lọc ở một bước sóng; màu trong ảnh không phải màu mắt thấy.
-
-#### group explore_far_suns
-label.en: Far-away suns
-label.vi: Mặt trời ở xa
-color: cham
-sentence.en: Other stars are suns, too, but much farther away.
-sentence.vi: Các ngôi sao khác cũng là mặt trời, nhưng ở xa hơn rất nhiều.
-image.brief: [ảnh] Bầu trời đêm đầy sao trên một dãy đồi hoặc núi tối, trời quang; không thấy dải Ngân Hà rõ nét, không có Mặt Trăng, đèn thành phố, người, lều, chữ, không có nét nối chòm sao. Câu w3, q6 (hình câu hỏi), lựa chọn `q1_star`, từ `star` dùng lại; bài một dùng lại (thẻ Chơi `arrange_night`), bài bốn dùng lại (lựa chọn `w1_night_star`, `q1_stars`, `q3_stars`). Từ khoá tìm ảnh (EN): starry night sky hills
-image.alt.en: Countless stars above dark hills
-image.alt.vi: Vô số ngôi sao trên dãy đồi tối
-examples.1.en: far away, they look small and dim
-examples.1.vi: ở xa nên trông nhỏ và mờ
-examples.2.en: some are much bigger than our Sun
-examples.2.vi: có ngôi sao còn to hơn Mặt Trời rất nhiều
-examples.3.en: a far-off street lamp looks like a dot
-examples.3.vi: đèn đường ở thật xa trông như một chấm sáng
-examples.4.en: the Sun is the nearest star to us
-examples.4.vi: Mặt Trời là ngôi sao gần ta nhất
-> Ví dụ ba là cách so sánh gần gũi (bằng chứng cho câu q6, gợi ý câu q6 trỏ vào đây). Không nói số sao, không nói chòm sao, Ngân Hà.
-> [CẦN KIỂM] Ngôi sao gần nhất sau Mặt Trời ở xa hơn Mặt Trời khoảng hai trăm bảy mươi nghìn lần; chữ cho trẻ nói "xa hơn rất nhiều".
 
 #### group explore_size
 label.en: Huge
@@ -199,12 +211,28 @@ examples.1.en: about a hundred Earths fit across it
 examples.1.vi: khoảng một trăm Trái Đất xếp hàng mới bằng bề ngang Mặt Trời
 examples.2.en: the Moon is smaller than Earth
 examples.2.vi: Mặt Trăng nhỏ hơn Trái Đất
-examples.3.en: it looks small because it is so far
-examples.3.vi: Mặt Trời trông nhỏ vì ở rất xa
-examples.4.en: really, it is much farther than pictures show
-examples.4.vi: thật ra, Mặt Trời còn ở xa hơn hình vẽ rất nhiều
-> Ví dụ bốn là câu "không đúng tỉ lệ" của bài (SK-065 luật chung ba): ví dụ một nói to hơn, ví dụ bốn nói xa hơn. Ví dụ hai chuẩn bị câu q5 (xếp cỡ).
+examples.3.en: really, it is much farther than pictures show
+examples.3.vi: thật ra, Mặt Trời còn ở xa hơn hình vẽ rất nhiều
+> Ví dụ ba là câu "không đúng tỉ lệ" của bài (SK-065 luật chung ba): ví dụ một nói to hơn, ví dụ ba nói xa hơn. Ví dụ hai chuẩn bị câu q5 (xếp cỡ). SK-144: bỏ "it looks small because it is so far" (ý đó ở ô Mặt trời ở xa; K15 ≤ 3). Ô này nay đứng thứ ba (trước Mặt trời ở xa), ghép ý chính 2.
 > [CẦN KIỂM] Bề ngang Mặt Trời khoảng một trăm lẻ chín lần Trái Đất; bề ngang Mặt Trăng khoảng một phần tư Trái Đất.
+
+#### group explore_far_suns
+label.en: Far-away suns
+label.vi: Mặt trời ở xa
+color: cham
+sentence.en: Other stars are suns, too, but much farther away.
+sentence.vi: Các ngôi sao khác cũng là mặt trời, nhưng ở xa hơn rất nhiều.
+image.brief: [ảnh] Bầu trời đêm đầy sao trên một dãy đồi hoặc núi tối, trời quang; không thấy dải Ngân Hà rõ nét, không có Mặt Trăng, đèn thành phố, người, lều, chữ, không có nét nối chòm sao. Câu w3, q6 (hình câu hỏi), lựa chọn `q1_star`, từ `star` dùng lại; bài một dùng lại (thẻ Chơi `arrange_night`), bài bốn dùng lại (lựa chọn `w1_night_star`, `q1_stars`). Từ khoá tìm ảnh (EN): starry night sky hills
+image.alt.en: Countless stars above dark hills
+image.alt.vi: Vô số ngôi sao trên dãy đồi tối
+examples.1.en: far away, they look small and dim
+examples.1.vi: ở xa nên trông nhỏ và mờ
+examples.2.en: a far-off street lamp looks like a dot
+examples.2.vi: đèn đường ở thật xa trông như một chấm sáng
+examples.3.en: the Sun is the nearest star to us
+examples.3.vi: Mặt Trời là ngôi sao gần ta nhất
+> Ô cuối (trước "Cùng người lớn"), trả lời trục: các sao khác cũng là mặt trời, ở xa; Mặt Trời là sao gần nhất. Ví dụ hai là cách so sánh gần gũi (bằng chứng cho câu q6, gợi ý câu q6 trỏ vào đây). SK-144: bỏ "some are much bigger than our Sun" (không câu nào hỏi, K15 ≤ 3). Không nói số sao, không nói chòm sao, Ngân Hà.
+> [CẦN KIỂM] Ngôi sao gần nhất sau Mặt Trời ở xa hơn Mặt Trời khoảng hai trăm bảy mươi nghìn lần; chữ cho trẻ nói "xa hơn rất nhiều".
 
 #### group explore_grown_up
 label.en: With grown-ups
@@ -315,8 +343,8 @@ image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 hint.en: Think about what the Sun is made of.
 hint.vi: Em nghĩ xem Mặt Trời gồm những gì nhé.
-explanation_correct.en: The Sun is the star nearest to us.
-explanation_correct.vi: Mặt Trời là ngôi sao gần ta nhất.
+explanation_correct.en: The Sun glows by itself, like the night stars.
+explanation_correct.vi: Mặt Trời tự phát sáng, giống các ngôi sao ban đêm.
 explanation_wrong.en: The Sun is a star, a glowing ball of gas.
 explanation_wrong.vi: Mặt Trời là một ngôi sao, một quả cầu khí sáng rực.
 > DOK 1: nhớ lại ý chính một. Lựa chọn là ảnh của ba loại vật (trời sao, Trái Đất, trăng), không phải ảnh Mặt Trời, nên bé phải biết Mặt Trời thuộc loại nào. Ba ảnh chụp, đều đã gặp.
@@ -394,7 +422,7 @@ label.vi: khí
 image.brief: [ảnh] Cận cảnh mép Mặt Trời chụp từ vũ trụ (NASA SDO, phạm vi công cộng): một vòng khí sáng rực vươn ra khỏi bề mặt, nền đen; không có chữ, logo, khung ngày giờ. Từ `gas` dùng lại. Từ khoá tìm ảnh (EN): solar prominence SDO close up
 image.alt.en: A loop of glowing gas on the Sun
 image.alt.vi: Một vòng khí sáng rực trên Mặt Trời
-> [CẦN KIỂM] Vòng khí sáng (tai lửa Mặt Trời) là khí rất nóng bị đẩy ra khỏi bề mặt, to hơn Trái Đất nhiều lần.
+> [CẦN KIỂM] Vòng khí sáng trên mép Mặt Trời là khí rất nóng bị đẩy ra khỏi bề mặt, to hơn Trái Đất nhiều lần (SK-144: bỏ chữ "tai lửa" khỏi ghi chú, luật không "lửa" cho Mặt Trời).
 
 ### q3
 id: 098d6582-17ef-4149-bd1b-a42b6b164e44
@@ -408,10 +436,10 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `q3_night` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): night falls hills first stars dusk
 image.alt.en: Hills under a dark blue sky
 image.alt.vi: Đồi dưới bầu trời xanh thẫm
-hint.en: Look for giant balls of glowing gas.
-hint.vi: Em tìm những quả cầu khí sáng rực khổng lồ nhé.
-explanation_correct.en: Our Sun and the far-off stars are all stars.
-explanation_correct.vi: Mặt Trời và các ngôi sao ở xa đều là sao.
+hint.en: Ask: does it make its own light?
+hint.vi: Em hỏi: nó có tự tạo ra ánh sáng không?
+explanation_correct.en: They all make their own light, so they are stars.
+explanation_correct.vi: Tất cả đều tự tạo ra ánh sáng, nên đều là sao.
 explanation_wrong.en: The Sun and the night stars are all stars.
 explanation_wrong.vi: Mặt Trời và các ngôi sao ban đêm đều là sao.
 > DOK 2: phân loại năm ảnh theo ý chính một, hai (Mặt Trời và các vì sao cùng là sao). **Ba đáp án đúng** (bảng `multi_choice` ở `_topic.md`): Mặt Trời chụp từ vũ trụ, Mặt Trời lúc lặn (ảnh mới với câu này), trời sao trên sa mạc. Hai bẫy: trăng tròn, đèn đường. Năm ảnh chụp.
@@ -647,7 +675,7 @@ tag.en: Seen from space
 tag.vi: Nhìn từ vũ trụ
 fact.en: Sunlight takes about eight minutes to reach Earth.
 fact.vi: Ánh sáng Mặt Trời đi khoảng tám phút mới tới Trái Đất.
-image.brief: [ảnh] Mặt Trời chụp từ vũ trụ bằng máy ảnh đặc biệt (NASA SDO, phạm vi công cộng), trọn đĩa, có một tai lửa lớn vươn ra ở mép, nền đen; khác ảnh `explore_star` (khác ngày chụp hoặc khác màu lọc); không có chữ, logo, khung ngày giờ. Từ khoá tìm ảnh (EN): Sun SDO prominence full disk
+image.brief: [ảnh] Mặt Trời chụp từ vũ trụ bằng máy ảnh đặc biệt (NASA SDO, phạm vi công cộng), trọn đĩa, có một vòng khí sáng lớn vươn ra ở mép, nền đen; khác ảnh `explore_star` (khác ngày chụp hoặc khác màu lọc); không có chữ, logo, khung ngày giờ. Từ khoá tìm ảnh (EN): Sun SDO prominence full disk
 image.alt.en: The Sun from space, with a loop of gas
 image.alt.vi: Mặt Trời chụp từ vũ trụ, có một vòng khí sáng
 > [CẦN KIỂM] Ánh sáng Mặt Trời tới Trái Đất mất khoảng tám phút hai mươi giây (SK-065 bài 3 cho phép dùng). Key `our_star_card` (Explorer đã có `sun_card`).
@@ -661,7 +689,7 @@ image.alt.vi: Mặt Trời chụp từ vũ trụ, có một vòng khí sáng
 - **Trời sao:** không thấy dải Ngân Hà rõ nét, không nét nối chòm sao, không chữ (SK-065 mục E).
 - **Dùng lại từ bài khác:** bài một `q6`, `q3_night`; bài hai `explore_orbit`, `q1_moon`; *Bề mặt Trái Đất* bài 1 `surface`, `tray_mountain`, `q4`; *Núi lửa* `q3_sun` (hình câu q1, thẻ Chơi `arrange_sun`); *Giông, sấm và sét* `q1_white` (thẻ Chơi `arrange_clouds`); *Đá và đất* bài 2 `granite`.
 - **Dùng lại trong bài:** `explore_star` (hình câu q2, lựa chọn `q3_sun_space`, thẻ `q5_sun`, từ `glow`), `explore_far_suns` (câu w3, q6, lựa chọn `q1_star`, từ `star`), `q2_gas` (từ `gas`), `explore_size` (từ `huge`).
-- **Bài khác dùng lại:** bài một `explore_far_suns` (thẻ Chơi); bài bốn `explore_far_suns`; bài tám `explore_star`, `explore_far_suns`.
+- **Bài khác dùng lại:** bài một `explore_far_suns` (thẻ Chơi); bài bốn `explore_far_suns`, `arrange_far_stars` (SK-144 vòng 2); bài tám `explore_star`, `explore_far_suns`.
 - **Màu:** Học: Ánh nắng `vang_hoe`, Một ngôi sao `do_son`, Mặt trời ở xa `cham`, Khổng lồ `gi_dong`, Cùng người lớn `nau_dat`. Chơi: bảng `axis` không có màu nhóm.
 
 ## Ghi chú cho dev

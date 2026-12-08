@@ -296,17 +296,14 @@
     "vocab.comet": {
       "same_as": "learn.explore.explore_comet"
     },
-    "vocab.shooting_star": {
-      "same_as": "learn.explore.explore_shooting_star"
-    },
     "vocab.meteorite": {
       "same_as": "q2.q2_meteorite"
     },
     "vocab.tail": {
       "same_as": "q5.q5_comet"
     },
-    "vocab.meteor_shower": {
-      "same_as": "q5.q5_fireball"
+    "vocab.crater": {
+      "same_as": "learn.explore.explore_crater"
     },
     "reward.comet_card": {
       "source": "Wikimedia Commons",

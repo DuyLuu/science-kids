@@ -22,13 +22,16 @@ vi: Em mô tả được bốn hành tinh khổng lồ.
 > Không dạy: mặt trăng của từng hành tinh (chỉ một câu "Sao Mộc có rất nhiều mặt trăng"), trọng lực, tàu thăm dò, số đo trong chữ bé nghe (SK-065 mục B bài 6). Một ngoại lệ có chủ ý: biểu đồ câu q5 có giá trị cột (số Trái Đất xếp hàng), vì đọc biểu đồ cột là kỹ năng của bài; ô Học chỉ nói "khoảng mười một Trái Đất" (so sánh như bài 3 nói về Mặt Trời).
 
 ## Ý chính
-1.en: Past Mars are four giants, much bigger than Earth.
-1.vi: Xa hơn Sao Hoả là bốn hành tinh khổng lồ, to hơn Trái Đất rất nhiều.
+1.en: Far past Mars, four planets are much bigger than Earth.
+1.vi: Xa hơn Sao Hoả, có bốn hành tinh to hơn Trái Đất rất nhiều.
 2.en: They are mostly gas and liquid, with no ground.
 2.vi: Chúng chủ yếu là khí và chất lỏng, không có mặt đất.
 3.en: Jupiter is biggest. Saturn has rings of ice and rock.
 3.vi: Sao Mộc to nhất. Sao Thổ có vành đai bằng băng và đá.
-> Tên bốn hành tinh nằm ở ô Học (ví dụ hai ô một) và kệ Chơi, không chen vào ý một cho ngắn (chín từ EN).
+> K1–K16 (SK-144, 08/12): trước (đếm tay) trượt 7/16: K3 (ý một nói "giants" rồi mới tả), K4 (ý "không có mặt đất" chưa có so sánh), K5 (chưa có câu hỏi trục; ô cuối chưa trả lời), K10 (q2 có thẻ "craters" lấy ảnh bài 04, từ chưa dạy ở bài này; q3 dựa vào bài 04 cho Mặt Trăng), K13 (giải thích q1, q2, q3 chép câu chính ô hoặc không nói vì sao), K15 (năm ô, bốn ô có bốn ví dụ), K16 (ô Sao Mộc nói "eleven" không có câu hỏi dẫn quanh số; biểu đồ q5 thêm 9, 4). Sau: 0/16. Bậc: viết lại chữ (trượt nặng K3, K5, K10).
+> Ý một (K8): tả trước ("four planets much bigger than Earth"), tên "hành tinh khổng lồ" đến ở câu chính ô một. Ý hai, ba giữ. Ghép dự kiến: ý một ↔ ô một (chung "past", "Mars", "four", "much", "bigger", "Earth"); ý hai ↔ ô Không có mặt đất (chung "gas", "liquid", "ground", "mostly"); ý ba ↔ ô Sao Thổ hoặc Sao Mộc (chung "Jupiter", "Saturn", "rings"). Bảng test cũ [1,4,3] giữ đúng ô; chạy `validate --key-points` xác nhận.
+> Soát K5, K8, K10, K13: K5 ô cuối (Diêm Vương) trả lời vế "thế giới nào không phải hành tinh khổng lồ"; câu hỏi dẫn "how big?" ở ví dụ một ô Sao Mộc (kèm mốc "mười một Trái Đất xếp hàng", K16). K8 ba ý tả trước. K10 q5 (biểu đồ) đọc số từ chính biểu đồ; chỉ q1 cần "mười một Trái Đất" (ô Sao Mộc). K13 giải thích q1, q2, q3 có lý do ("so", "so that") hay so sánh.
+> Tên bốn hành tinh nằm ở ô Học (ví dụ một ô một) và kệ Chơi, không chen vào ý một cho ngắn (chín từ EN).
 > Ý ba là hai câu ngắn (ba và bảy từ). Cơn bão của Sao Mộc nằm ở ô Sao Mộc.
 > [CẦN KIỂM] Bốn hành tinh khổng lồ chủ yếu là khí hy-đrô, hê-li (Sao Mộc, Sao Thổ) và các chất như nước, a-mô-ni-ắc, mê-tan ở dạng lỏng đặc (Sao Thiên Vương, Sao Hải Vương); có thể có lõi đá rất sâu bên trong nhưng không có bề mặt rắn để đứng. Chữ cho trẻ nói "chủ yếu là khí và chất lỏng".
 
@@ -162,13 +165,14 @@ image.alt.vi: Mưa rơi từ đám mây trên biển
 
 ## Học
 
+> Câu hỏi trục: Which far worlds are giant planets, and which one is not? · Thế giới xa nào là hành tinh khổng lồ, và thế giới nào không phải?
 > Năm ô: bốn hành tinh khổng lồ (nhắc lại bài 5, ý một), Sao Mộc và Sao Thổ (ý ba), không có mặt đất (ý hai, kèm Sao Thiên Vương, Sao Hải Vương), hành tinh lùn Diêm Vương (misconception câu q6).
 > Ô một dùng lại hình giấy cắt mô hình hệ Mặt Trời của bài 2 (`explore_system`, bài 5 cũng dùng); ví dụ bốn nhắc "thật ra chúng ở xa nhau hơn rất nhiều" (luật 3 không bắt buộc ở bài 6, nhưng hình vẫn là mô hình). Bốn ô sau là ảnh chụp thật (một ô ghép hai ảnh).
 
 ### explore
 id: 806cae8e-ece9-4de1-83c8-5a881a9cf9dc
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -182,15 +186,13 @@ sentence.vi: Xa hơn Sao Hoả là bốn hành tinh khổng lồ, to hơn Trái 
 image.brief: Dùng lại hình `explore_system` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`.
 image.alt.en: The Sun with planets on paths around it
 image.alt.vi: Mặt Trời và các hành tinh trên đường đi quanh nó
-examples.1.en: after the four rocky planets
-examples.1.vi: ở sau bốn hành tinh đá
-examples.2.en: Jupiter, Saturn, Uranus, then Neptune
-examples.2.vi: Sao Mộc, Sao Thổ, Sao Thiên Vương, rồi Sao Hải Vương
-examples.3.en: the farther from the Sun, the colder
-examples.3.vi: càng xa Mặt Trời càng lạnh
-examples.4.en: really, they are much farther apart
-examples.4.vi: thật ra, chúng ở xa nhau hơn rất nhiều
-> Câu của ô nhắc lại bài 5 (Sao Hoả là hành tinh đá cuối cùng) và nói ý một. Ví dụ hai là thứ tự từ gần tới xa Mặt Trời (câu q4 dựa vào), ví dụ ba là luật cho câu q4.
+examples.1.en: Jupiter, Saturn, Uranus, then Neptune
+examples.1.vi: Sao Mộc, Sao Thổ, Sao Thiên Vương, rồi Sao Hải Vương
+examples.2.en: the farther from the Sun, the colder
+examples.2.vi: càng xa Mặt Trời càng lạnh
+examples.3.en: really, they are much farther apart
+examples.3.vi: thật ra, chúng ở xa nhau hơn rất nhiều
+> SK-144 (08/12): còn ba ví dụ (K15); bỏ "after the four rocky planets" (đã có trong câu chính "Past Mars"). Câu của ô nhắc lại bài 5 (Sao Hoả là hành tinh đá cuối cùng) và nói ý một. Ví dụ một là thứ tự từ gần tới xa Mặt Trời (câu q4, bảng Chơi dựa vào), ví dụ hai là luật cho câu q4.
 > [CẦN KIỂM] Càng xa Mặt Trời, hành tinh càng lạnh (đúng với bốn hành tinh khổng lồ khi so nhiệt độ trung bình ở đỉnh mây; Sao Thiên Vương có lúc ghi nhận lạnh hơn Sao Hải Vương, nên câu q4 không đưa Sao Thiên Vương).
 
 #### group explore_jupiter
@@ -202,15 +204,13 @@ sentence.vi: Sao Mộc là hành tinh to nhất.
 image.brief: Dùng lại hình `tray_jupiter` ở bài `he-mat-troi/cac-hanh-tinh-da`. Từ khoá tìm ảnh (EN): Jupiter Great Red Spot Cassini
 image.alt.en: A huge striped planet with a red spot
 image.alt.vi: Hành tinh rất lớn có sọc và một vết đỏ
-examples.1.en: about eleven Earths in a row fit across it
-examples.1.vi: khoảng mười một Trái Đất xếp hàng mới bằng bề ngang
+examples.1.en: how big? About eleven Earths in a row
+examples.1.vi: to cỡ nào? Khoảng mười một Trái Đất xếp hàng mới bằng bề ngang
 examples.2.en: its red spot is a storm bigger than Earth
 examples.2.vi: vết đỏ là một cơn bão to hơn cả Trái Đất
 examples.3.en: stripes of clouds go around it
 examples.3.vi: những dải mây chạy vòng quanh
-examples.4.en: it has very many moons
-examples.4.vi: có rất nhiều mặt trăng
-> Ví dụ một là so sánh như bài 3 nói về Mặt Trời ("khoảng một trăm Trái Đất xếp hàng"), không phải số đo. Ví dụ bốn là câu duy nhất về mặt trăng của hành tinh khổng lồ (SK-065 mục B bài 6).
+> SK-144 (08/12): ví dụ một thành câu hỏi dẫn (K5) và là **số duy nhất của ô** (K16), kèm mốc "Trái Đất xếp hàng" như bài 3. Bỏ "very many moons" (K15 ≤ 3; không câu nào hỏi; SK-065 chỉ cho phép, không bắt phải có).
 > [CẦN KIỂM] Đường kính Sao Mộc khoảng mười một lần Trái Đất (một trăm bốn mươi nghìn so với mười hai nghìn bảy trăm ki-lô-mét); Vết Đỏ Lớn là một cơn bão xoáy, hiện rộng hơn Trái Đất một chút và đang nhỏ dần; Sao Mộc có gần một trăm mặt trăng đã biết (con số tăng theo năm).
 
 #### group explore_saturn
@@ -224,13 +224,12 @@ image.alt.en: A pale yellow planet with wide rings
 image.alt.vi: Hành tinh vàng nhạt có vành đai rộng
 examples.1.en: the rings are many, many pieces
 examples.1.vi: vành đai gồm vô số mảnh
-examples.2.en: from tiny grains to big chunks
-examples.2.vi: từ hạt nhỏ li ti tới tảng lớn
-examples.3.en: all four giants have rings
-examples.3.vi: cả bốn hành tinh khổng lồ đều có vành đai
-examples.4.en: Saturn's are the widest and brightest
-examples.4.vi: vành đai Sao Thổ rộng và sáng nhất
-> Ví dụ ba là ý gợi ý ở ticket (`[CẦN KIỂM]` dưới), nền của câu q2.
+examples.2.en: all four giants have rings
+examples.2.vi: cả bốn hành tinh khổng lồ đều có vành đai
+examples.3.en: Saturn's are the widest and brightest
+examples.3.vi: vành đai Sao Thổ rộng và sáng nhất
+> SK-144 (08/12): bỏ "from tiny grains to big chunks" (K15 ≤ 3; không câu nào dùng). Từ "ring" nằm trong câu chính; vật quen "vành" đã được tả bằng "many pieces of ice and rock" cùng câu (K3).
+> Ví dụ hai là ý gợi ý ở ticket (`[CẦN KIỂM]` dưới), nền của câu q2.
 > [CẦN KIỂM] Vành đai Sao Thổ chủ yếu là băng nước, có lẫn bụi đá; mảnh nhỏ từ cỡ hạt bụi tới cỡ một ngôi nhà; cả bốn hành tinh khổng lồ đều có vành đai (của Sao Mộc, Sao Thiên Vương, Sao Hải Vương mỏng, tối, khó thấy).
 
 #### group explore_no_ground
@@ -242,14 +241,13 @@ sentence.vi: Hành tinh khổng lồ chủ yếu là khí và chất lỏng, kh�
 image.brief: [sơ đồ ghép ảnh] Hai ảnh chụp đặt cạnh nhau, cùng cỡ, trên nền đen: bên trái Sao Thiên Vương `tray_uranus`, bên phải Sao Hải Vương `tray_neptune`; không có chữ, không có nhãn tên, không có mũi tên.
 image.alt.en: Two blue planets side by side
 image.alt.vi: Hai hành tinh màu xanh đặt cạnh nhau
-examples.1.en: thick clouds all over the outside
-examples.1.vi: bên ngoài phủ kín mây dày
-examples.2.en: nowhere to land or stand
-examples.2.vi: không có chỗ nào để đáp xuống hay đứng
-examples.3.en: Uranus and Neptune are icy blue
-examples.3.vi: Sao Thiên Vương và Sao Hải Vương xanh màu băng giá
-examples.4.en: Neptune is the farthest planet
-examples.4.vi: Sao Hải Vương là hành tinh xa nhất
+examples.1.en: like trying to stand on a cloud
+examples.1.vi: như thử đứng lên một đám mây
+examples.2.en: Uranus and Neptune are icy blue
+examples.2.vi: Sao Thiên Vương và Sao Hải Vương xanh màu băng giá
+examples.3.en: Neptune is the farthest planet
+examples.3.vi: Sao Hải Vương là hành tinh xa nhất
+> SK-144 (08/12): ví dụ một mới là so sánh đời thường cho ý "không có mặt đất" (K4; thay "nowhere to land or stand"); bỏ "thick clouds all over the outside" (K15 ≤ 3). [CẦN KIỂM] so sánh "đứng lên đám mây": đúng ở điểm "không có gì rắn để đứng"; khác ở chỗ hành tinh khổng lồ nặng và rất dày, không phải làn hơi nhẹ.
 > Ô này giới thiệu Sao Thiên Vương, Sao Hải Vương bằng hình (kệ Chơi, câu q4 cần bé đã thấy hai hành tinh này).
 > [CẦN KIỂM] Màu xanh của Sao Thiên Vương, Sao Hải Vương do khí mê-tan; Sao Hải Vương là hành tinh xa Mặt Trời nhất.
 
@@ -266,11 +264,10 @@ examples.1.en: it goes around the Sun, far past Neptune
 examples.1.vi: nó đi quanh Mặt Trời, xa hơn cả Sao Hải Vương
 examples.2.en: once called the ninth planet
 examples.2.vi: từng được gọi là hành tinh thứ chín
-examples.3.en: now one of many dwarf planets
-examples.3.vi: nay là một trong nhiều hành tinh lùn
-examples.4.en: many icy rocks share its path
-examples.4.vi: nhiều khối đá băng đi chung đường với nó
-> Ví dụ bốn (tester lượt 1 mục 3) thay "cold, icy and rocky": là bằng chứng cho câu q6, ở mức biết. [CẦN KIỂM] như dòng `>` ở câu q6.
+examples.3.en: many icy rocks share its path
+examples.3.vi: nhiều khối đá băng đi chung đường với nó
+> SK-144 (08/12): **ô cuối trả lời câu hỏi trục** (K5): trong các thế giới xa, Diêm Vương không phải hành tinh khổng lồ, mà là hành tinh lùn (nhỏ hơn Mặt Trăng). Bỏ "now one of many dwarf planets" (K15 ≤ 3; câu chính đã nói "dwarf planet"). Giữ ví dụ "icy rocks share its path" làm bằng chứng cho câu q6.
+> Ví dụ ba (tester lượt 1 mục 3) thay "cold, icy and rocky": là bằng chứng cho câu q6, ở mức biết. [CẦN KIỂM] như dòng `>` ở câu q6.
 > Tên tiếng Việt theo SK-065 mục B luật 10: "Diêm Vương". [Nghe thử] giọng VI đọc "Diêm Vương" (SK-065 Câu hỏi còn mở 3).
 > [CẦN KIỂM] Diêm Vương được xếp lại thành hành tinh lùn năm 2006 (chữ cho trẻ không có năm); đường kính khoảng hai nghìn ba trăm tám mươi ki-lô-mét, nhỏ hơn Mặt Trăng (khoảng ba nghìn bốn trăm bảy mươi ki-lô-mét); quỹ đạo phần lớn nằm ngoài quỹ đạo Sao Hải Vương (có đoạn vào trong); có nhiều hành tinh lùn khác (Ê-rít, Xê-rét…).
 
@@ -374,10 +371,10 @@ image.alt.en: Countless stars above dark hills
 image.alt.vi: Vô số ngôi sao trên dãy đồi tối
 hint.en: Remember the storm that is bigger than Earth.
 hint.vi: Em nhớ lại cơn bão to hơn cả Trái Đất nhé.
-explanation_correct.en: About eleven Earths in a row fit across Jupiter.
-explanation_correct.vi: Khoảng mười một Trái Đất xếp hàng mới bằng bề ngang Sao Mộc.
-explanation_wrong.en: Jupiter is the biggest planet in the Solar System.
-explanation_wrong.vi: Sao Mộc là hành tinh to nhất hệ Mặt Trời.
+explanation_correct.en: Jupiter is so big that eleven Earths fit across it.
+explanation_correct.vi: Sao Mộc to đến mức mười một Trái Đất xếp hàng mới bằng bề ngang.
+explanation_wrong.en: Rings make Saturn look big, but Jupiter is bigger.
+explanation_wrong.vi: Vành đai làm Sao Thổ trông to, nhưng Sao Mộc to hơn.
 > DOK 1: nhớ lại câu ô Sao Mộc. Ba ảnh cùng cỡ trong thẻ, nên bé không nhìn cỡ mà phải nhớ. Sao Thổ là bẫy mạnh (vành đai làm trông to). Gợi ý trỏ bằng chứng (một cơn bão to hơn cả Trái Đất thì hành tinh đó phải rất to), không trỏ câu ô.
 > Tester lượt 2: hình câu hỏi nay là trời sao trên đồi tối (`explore_far_suns` bài 3, khớp ảnh đã chọn `same_as`), không còn ảnh Trái Đất trùng lựa chọn `q1_earth`; `alt` không gọi tên lựa chọn nào.
 
@@ -413,7 +410,7 @@ image.alt.vi: Trái Đất nhìn từ vũ trụ
 ### q2
 id: 979584af-b7ee-484c-ade0-f65aff627548
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -425,22 +422,22 @@ sentence.vi: Cả bốn hành tinh khổng lồ đều có {1} bao quanh.
 answers: q2_rings
 hint.en: Look for something that could go around a planet.
 hint.vi: Em tìm thứ có thể bao quanh một hành tinh nhé.
-explanation_correct.en: Saturn's rings are easy to see. The others are faint.
-explanation_correct.vi: Vành đai Sao Thổ dễ thấy. Vành đai các hành tinh kia mờ hơn.
-explanation_wrong.en: All four giant planets have rings around them.
-explanation_wrong.vi: Cả bốn hành tinh khổng lồ đều có vành đai bao quanh.
+explanation_correct.en: Saturn's rings are the brightest, but all four have them.
+explanation_correct.vi: Vành đai Sao Thổ sáng nhất, nhưng cả bốn hành tinh đều có.
+explanation_wrong.en: Rings circle all four giants, not only Saturn.
+explanation_wrong.vi: Cả bốn hành tinh khổng lồ đều có vành đai, không riêng Sao Thổ.
 > Câu Từ mới: ô trống là từ core `ring` (dạng số nhiều "rings"); câu không có gốc từ "ring". Hình câu hỏi là Sao Hải Vương (vành đai rất mờ, không thấy trong ảnh), không phải Sao Thổ (lộ đáp án). Ba thẻ là danh từ số nhiều, cùng là ảnh chụp.
 > [CẦN KIỂM] Cả bốn hành tinh khổng lồ đều có vành đai (ghi ở ô Sao Thổ).
 
-#### bank q2_craters
-label.en: craters
-label.vi: hố
-feedback.en: Craters are holes in ground. Giants have no ground.
-feedback.vi: Hố nằm trên mặt đất. Hành tinh khổng lồ không có mặt đất.
-image.brief: Dùng lại hình `explore_moon_rock` ở bài `he-mat-troi/mat-trang-trang-tron-trang-khuyet`. Từ khoá tìm ảnh (EN): lunar craters mare close up NASA
-image.alt.en: Close-up of the Moon's ground
-image.alt.vi: Cận cảnh mặt đất Mặt Trăng
-> Ảnh chụp gần mặt Mặt Trăng có hố của bài 4 (bảng Hình dùng chung ở `_topic.md`; `alt` chép theo bảng đó, phiên chính chép đúng `alt` của bài 4 nếu khác). Nếu bài 4 đặt ảnh gốc của từ `crater` ở key khác thì sửa brief theo.
+#### bank q2_mountains
+label.en: mountains
+label.vi: núi
+feedback.en: Giant planets have no ground, so no mountains.
+feedback.vi: Hành tinh khổng lồ không có mặt đất nên không có núi.
+image.brief: Dùng lại hình `explore_land` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): hills tea plantation Vietnam village
+image.alt.en: Hills, mountains and a village
+image.alt.vi: Đồi, núi và làng quê
+> SK-144 (08/12): thẻ "craters" (ảnh `explore_moon_rock` của bài 04, ô G bỏ) đổi thành "mountains": `crater` không còn dạy ở bài 04, bài 06 chưa dạy (K14, K10), và dạy ở bài 07. Thẻ sai mới là ý bé có thể nghĩ thật (hành tinh có núi), bác bằng ý hai ("không có mặt đất"). **Lựa chọn đổi nên `version` 1 → 2.** Ảnh đã có (`explore_land`, cũng là hình câu q3): không ảnh mới; hai chỗ trong bài (hình câu q3, thẻ q2).
 
 #### bank q2_rings
 label.en: rings
@@ -472,11 +469,11 @@ image.alt.en: Hills, mountains and a village
 image.alt.vi: Đồi, núi và làng quê
 hint.en: Think which ones are rocky, like Earth.
 hint.vi: Em nghĩ xem nơi nào bằng đá, giống Trái Đất nhé.
-explanation_correct.en: Mars and the Moon are rock. Giants have no ground.
-explanation_correct.vi: Sao Hoả và Mặt Trăng bằng đá. Hành tinh khổng lồ không có mặt đất.
-explanation_wrong.en: Rocky Mars and the Moon have ground. Giants do not.
-explanation_wrong.vi: Sao Hoả và Mặt Trăng bằng đá nên có mặt đất. Hành tinh khổng lồ thì không.
-> DOK 2: phân loại năm nơi theo ý hai (có hay không có mặt đất), ghép với bài 4 (Mặt Trăng là quả cầu đá) và bài 5 (Sao Hoả là hành tinh đá). **Hai** đáp án đúng.
+explanation_correct.en: Mars and the Moon are rock, so they have ground.
+explanation_correct.vi: Sao Hoả và Mặt Trăng bằng đá, nên có mặt đất.
+explanation_wrong.en: Giants are gas and liquid, so they have no ground.
+explanation_wrong.vi: Hành tinh khổng lồ là khí và chất lỏng, nên không có mặt đất.
+> DOK 2: phân loại năm nơi theo ý hai (có hay không có mặt đất), ghép với bài 5 (Sao Hoả có mặt đất cứng; ô Sao Thuỷ nói "grey rock ... like the Moon", Chơi nói Mặt Trăng bằng đá). **Hai** đáp án đúng. SK-144 (08/12): bỏ nói "bài 4 dạy Mặt Trăng là quả cầu đá" (G bỏ ô đó); Mặt Trăng bằng đá do bài 5 nói.
 > Hình câu hỏi là đồi núi, làng quê trên Trái Đất (`explore_land` của *Đất và nước trên Trái Đất*) để gợi "mặt đất rắn" là gì; Trái Đất không có trong năm lựa chọn. Tester lượt 1 (mục 1): hình cũ là mặt đất Sao Hoả (`rocky` bài 5), `alt` "Red, rocky ground on Mars" lộ đáp án qua VoiceOver, nên đã đổi.
 
 #### option q3_jupiter
@@ -588,8 +585,8 @@ chart.unit.en: Earths in a row across the planet
 chart.unit.vi: số Trái Đất xếp hàng ngang qua hành tinh
 hint.en: Find the shortest bar among the giants.
 hint.vi: Em tìm cột thấp nhất trong các hành tinh khổng lồ nhé.
-explanation_correct.en: Neptune is about four Earths across, the smallest giant.
-explanation_correct.vi: Sao Hải Vương rộng khoảng bốn Trái Đất, nhỏ nhất trong các hành tinh khổng lồ.
+explanation_correct.en: The shorter the bar, the smaller the planet.
+explanation_correct.vi: Cột càng thấp thì hành tinh càng nhỏ.
 explanation_wrong.en: Of the giants here, Neptune has the shortest bar.
 explanation_wrong.vi: Trong các hành tinh khổng lồ ở đây, cột Sao Hải Vương thấp nhất.
 > DOK 2: đọc biểu đồ và loại một cột không thuộc nhóm được hỏi. Cột Trái Đất thấp nhất cả biểu đồ là bẫy có chủ ý: bé phải nhớ Trái Đất là hành tinh đá (ý một). Hình câu hỏi là Trái Đất, đơn vị đo của biểu đồ.
@@ -667,8 +664,8 @@ image.alt.en: A pale, icy world with a heart shape
 image.alt.vi: Một thế giới băng giá có vùng hình trái tim
 hint.en: Think what else travels along Pluto's path.
 hint.vi: Em nghĩ xem còn những gì đi chung đường với Diêm Vương nhé.
-explanation_correct.en: Pluto circles the Sun, but it is a dwarf planet.
-explanation_correct.vi: Diêm Vương đi quanh Mặt Trời, nhưng nó chỉ là hành tinh lùn.
+explanation_correct.en: Rocks share its path, so it is a dwarf planet.
+explanation_correct.vi: Nhiều khối đá chung đường với nó, nên nó là hành tinh lùn.
 explanation_wrong.en: Pluto shares its path with many icy rocks.
 explanation_wrong.vi: Diêm Vương đi chung đường với rất nhiều khối đá băng khác.
 feedback_true.en: Many icy rocks travel along with Pluto.
@@ -783,7 +780,7 @@ image.alt.vi: Sao Thổ và vành đai nhìn từ trên cao
 - **Hình ghép (một):** `explore_no_ground` = `tray_uranus` cạnh `tray_neptune`, cùng cỡ, nền đen.
 - **Sao Thiên Vương và Sao Hải Vương** phải khác nhau rõ khi che nhãn (xanh lơ nhạt mặt nhẵn, xanh thẫm có vết tối và mây trắng). Xem `[CẦN KIỂM]` ở `tray_neptune` về màu ảnh Voyager 2.
 - **Ảnh hành tinh cùng kiểu** với bài 5: quả cầu trọn vẹn trên nền đen, cỡ gần bằng nhau trong khung.
-- **Dùng lại:** bài 2 `explore_system`, `q1_moon`; bài 4 `explore_moon_rock`; bài 5 `tray_jupiter`, `explore_mars`, `explore_venus`; *Đất và nước trên Trái Đất* `surface`, `tray_sea`, `explore_land`; *Xuống tới lõi Trái Đất* `tray_iron_ball`, `tray_molten_iron`; *Nhìn kỹ các loại đá* `granite`; *Bão sinh ra thế nào?* `tray_cloud_tower`, `tray_rain_clouds`, `tray_ice`; *Vì sao khủng long biến mất?* `q1_storm`.
+- **Dùng lại:** bài 2 `explore_system`, `q1_moon`; bài 5 `tray_jupiter`, `explore_mars`, `explore_venus`; *Đất và nước trên Trái Đất* `surface`, `tray_sea`, `explore_land`; *Xuống tới lõi Trái Đất* `tray_iron_ball`, `tray_molten_iron`; *Nhìn kỹ các loại đá* `granite`; *Bão sinh ra thế nào?* `tray_cloud_tower`, `tray_rain_clouds`, `tray_ice`; *Vì sao khủng long biến mất?* `q1_storm`.
 - **Không dùng:** ảnh tàu thăm dò, ảnh có mặt trăng che hành tinh, ảnh hồng ngoại màu giả, tranh xếp hành tinh sát nhau.
 - **Chơi (SK-117 lô 3):** bảng `axis` bốn thẻ ảnh hành tinh có sẵn (`tray_jupiter` bài 5, `explore_saturn`, `tray_uranus`, `tray_neptune`), cắt vuông 1:1, quả cầu trọn vẹn giữa khung, cỡ gần bằng nhau (thẻ không cho thấy cỡ thật). Không ảnh mới. Sao Thiên Vương và Sao Hải Vương đứng cạnh nhau trên bảng, nên càng phải khác màu rõ.
 - **Một câu, một bảng, một kiểu hình:** mọi câu và cả bảng Chơi là ảnh chụp; ô `explore_giants` là giấy cắt (ô Học được khác kiểu).

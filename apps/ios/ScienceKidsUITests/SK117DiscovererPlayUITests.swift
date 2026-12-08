@@ -89,6 +89,20 @@ import XCTest
 ///   against the pack (key points 1, 2 reworded; words outer core, inner core, liquid, solid;
 ///   q5 asks the outer core, `version` 4).
 ///
+/// SK-144 (08/12): Discoverer #7 *The Solar System* (`new-solar-system`, not bundled) rewritten to
+/// the K1–K16 rubric (SK-125 lô 5). Lesson 4 follows the sample review
+/// (`docs/audit/sk-125-mau-truoc-sau.md` mục 2): Học four groups (the Moon rock group left), w2
+/// new, q2 the new word `phase` (bank `q2_star`, `q2_cloud`, `q2_phase`), q4 three cards (the
+/// nearly full Moon left), words `new_moon`, `phase` (`crater`, `moon_rock` left). Lesson 6 q2
+/// `q2_mountains` for `q2_craters`; lesson 7 words `comet`, `meteorite`, `crater`
+/// (`shooting_star`, `meteor_shower` left). `testEverySolarLessonOpensItsPlay` and
+/// `testSolarLesson8ThreeBasketsToReward` (above) read the pack and need no change.
+///
+/// - `testSolarLesson4CycleToReward` (above) now plays through `playToRewardCheckingRecap`:
+///   four Học pages, the `cycle` board, the quiz all right, Tổng kết read against the pack (one
+///   card per key point with its words, `word_list` only, the objective), Thưởng. Shots
+///   `sk144-s4-*`.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -131,7 +145,11 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         let lesson = try lesson(Self.solarKey, 4)
         XCTAssertEqual(lesson.playLayout, "cycle", "he-mat-troi lesson 4 plays a cycle board")
         XCTAssertFalse(lesson.arrangePlaces.isEmpty, "free places on the board")
-        playToReward(lesson, shotPrefix: "sk117-s4")
+        // SK-144: Học lost its fifth group (`explore_moon_rock`); four pages, then Chơi.
+        XCTAssertEqual(lesson.exploreGroupKeys.count, 4, "he-mat-troi lesson 4: four Học groups, got \(lesson.exploreGroupKeys)")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "order_sequence" }, "he-mat-troi lesson 4 has an order_sequence question")
+        XCTAssertFalse(lesson.words.isEmpty, "he-mat-troi lesson 4 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk144-s4")
     }
 
     func testSolarLesson8ThreeBasketsToReward() throws {

@@ -677,16 +677,20 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // SK-065 (ios-dev 23/11): *Hệ Mặt Trời*, each key point read against its Học groups on the
         // pack of 23/11. Every lesson opens on a recall group (Explorer #10 or the lesson before),
         // so all eight move.
+        // SK-144 (ios-dev 08/12, after content-editor vòng 3): the eight lessons rewritten to the
+        // K1–K16 rubric keep their rows (`validate --key-points` on the md, 0 `key_point_picture`).
+        // Lesson 3 swapped Học groups 3 and 4 with key points 2 and 3, so [2, 3, 4] still holds;
+        // lesson 4 lost Học group 5 (Moon rock), which no key point took.
         "he-mat-troi/trai-dat-tu-quay-ngay-va-dem": [2, 3, 4],
         "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam": [2, 3, 5],
         "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat": [2, 3, 4],
         "he-mat-troi/mat-trang-trang-tron-trang-khuyet": [2, 3, 4],
-        // Weak but not wrong: key point 2 ("the four nearest the Sun are rocky planets") takes
-        // "Mercury" ("the nearest planet to the Sun"), a rocky planet.
+        // Weak but not wrong: key point 2 ("the four planets nearest the Sun have hard ground")
+        // takes "Mercury" (3 shared words against 2 for "Eight planets").
         "he-mat-troi/cac-hanh-tinh-da": [1, 2, 4],
         "he-mat-troi/cac-hanh-tinh-khong-lo": [1, 4, 3],
-        // SK-065: key point 1 was reworded to "A comet of ice and dust grows a long tail" so it
-        // shares "comet", "ice", "dust" with the "Comet" group and no longer takes "Night sky".
+        // SK-144: key point 1 "A ball of ice and dust grows a glowing tail" shares "ball", "ice",
+        // "dust" with the "Comet" group and does not take "Night sky".
         "he-mat-troi/sao-choi-thien-thach-va-sao-bang": [2, 3, 4],
         "he-mat-troi/nhat-thuc-va-nguyet-thuc": [2, 3, 4],
         // SK-066 (ios-dev 23/11): *Đại dương*, each key point read against its Học groups on the
@@ -769,10 +773,14 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // Scientist #4 `khi-hau-tren-trai-dat`: moved to the SK-138 / SK-139 / SK-140 block below
         // (rewritten 08/12).
         // Scientist #3 `trai-dat-chuyen-dong`: moved to the SK-136 / SK-137 block below (rewritten 08/12).
+        // SK-143 (ios-dev 08/12, after content-editor vòng 3): Scientist #7 rewritten to the K1–K16
+        // rubric; the eight rows hold (`validate --key-points` on the md, 0 `key_point_picture`).
         "vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau": [2, 3, 4],
         "vong-doi-va-sinh-san/di-xa-de-sinh-san": [1, 2, 4],
         "vong-doi-va-sinh-san/hat-hay-canh": [1, 3, 4],
         "vong-doi-va-sinh-san/hat-ngu-cho-nay-mam": [1, 2, 4],
+        // Weak but not wrong (SK-143): key point 1 ("Mice have many young each year, but elephants
+        // have few") shares 2 words with paragraphs 1, 2 and 4 alike; the tie goes to the first.
         "vong-doi-va-sinh-san/loai-de-it": [1, 3, 4],
         "vong-doi-va-sinh-san/vong-doi-cua-chim": [2, 3, 5],
         "vong-doi-va-sinh-san/vong-doi-dong-vat-co-vu": [2, 3, 5],

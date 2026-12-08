@@ -55,14 +55,15 @@ statement.vi: Mặt Trời không phải là ngôi sao. Sao thì bé tí.
 correction.en: The Sun is a star. Other stars only look tiny from far away.
 correction.vi: Mặt Trời là một ngôi sao. Các sao khác chỉ trông nhỏ vì ở rất xa.
 > [CẦN KIỂM] Mặt Trời là một ngôi sao cỡ trung bình; nhiều ngôi sao to hơn Mặt Trời rất nhiều. Quan niệm "Mặt Trời không phải sao" có trong danh sách quan niệm sai về thiên văn của trẻ (biên tập nhớ, chưa tra nguồn cụ thể).
-note: Bài ba (*Mặt Trời là ngôi sao gần ta nhất*): ý chính một, hai; ô `explore_star`, `explore_far_suns`; kệ Chơi (ngôi sao của ta, các ngôi sao ở xa); câu q1, q3; câu q6 gắn key (Na chưa đúng: "Stars are tiny dots. The Sun is too big to be one."). Explorer #10 có key `stars_are_tiny` (mức thấy: sao to nhưng ở xa); bài này đi tiếp: các ngôi sao là những mặt trời ở xa. Nháp AI 23/11/2026.
+note: Bài ba (*Mặt Trời là ngôi sao gần ta nhất*): ý chính một, ba (SK-144 đổi thứ tự ý chính 2, 3); ô `explore_star`, `explore_far_suns`; kệ Chơi (ngôi sao của ta, các ngôi sao ở xa); câu q1, q3; câu q6 gắn key (Na chưa đúng: "Stars are tiny dots. The Sun is too big to be one."). Explorer #10 có key `stars_are_tiny` (mức thấy: sao to nhưng ở xa); bài này đi tiếp: các ngôi sao là những mặt trời ở xa. Nháp AI 23/11/2026.
 
 ### moon_phases_earth_shadow
 id: 9018defe-757c-49d1-b98f-d80799187d0f
 statement.en: The Moon looks thin because Earth's shadow covers it.
 statement.vi: Trăng trông mảnh vì bóng Trái Đất che mất.
-correction.en: A thin Moon shows little of its lit half.
-correction.vi: Trăng mảnh vì ta chỉ thấy một chút nửa được chiếu sáng của trăng.
+correction.en: A thin Moon is still half lit. We see only a small part of it.
+correction.vi: Trăng mảnh vẫn được chiếu sáng một nửa. Ta chỉ thấy một phần nhỏ của nửa đó.
+> SK-144 (content-editor G, 08/12): `correction` đổi theo bản mẫu 2.8 (bản cũ trùng chữ `explanation_correct` q6 và không có lý do, K13); hai câu, bảy và tám từ; q6 bài 04 `explanation_correct` đúng chữ này.
 > [CẦN KIỂM] "Pha trăng do bóng Trái Đất" là quan niệm sai về pha trăng hay gặp nhất ở trẻ và cả người lớn (nhiều nghiên cứu giáo dục thiên văn, biên tập nhớ, chưa tra nguồn cụ thể).
 note: Bài bốn (*Mặt Trăng: trăng tròn, trăng khuyết*): ý chính một, ba; ô `explore_sunlit`, `explore_moon_orbit` (sơ đồ tám vị trí), `explore_phases` (ba ảnh trăng thật); kệ Chơi; câu q5 (trăng tròn thì trăng ở đâu); câu q6 gắn key (Na chưa đúng). "Bóng" là từ đời thường (SK-065 luật chung bốn), không dạy bóng hình thành thế nào. Bài tám nối lại: nguyệt thực mới là bóng Trái Đất phủ lên trăng, và hiếm. Nháp AI 23/11/2026.
 
@@ -74,7 +75,7 @@ correction.en: The Morning Star is Venus, a planet lit by sunlight.
 correction.vi: Sao Mai là Sao Kim, một hành tinh sáng nhờ Mặt Trời.
 > [CẦN KIỂM] Sao Kim là vật sáng nhất trên trời đêm sau Mặt Trăng; thấy được lúc gần sáng (Sao Mai) hoặc lúc chập tối (Sao Hôm), không bao giờ thấy lúc nửa đêm.
 > `correction.en` sửa 23/11 theo góp ý của biên tập viên bài 5–8 (bản cũ mười một từ); nay mười từ, đúng chữ `explanation_correct` câu q6 bài năm.
-note: Bài năm (*Các hành tinh đá*): ô Học có Sao Mai, Sao Hôm (ví dụ Việt Nam) đứng cạnh "morning star", "evening star" của tiếng Anh (G5); câu q6 gắn key, lời Na là tình huống "That bright light at dawn must be a star." (Sai), `explanation_correct` theo `correction`. Nháp AI 23/11/2026.
+note: Bài năm (*Các hành tinh đá*): ô Học có Sao Mai (ví dụ Việt Nam) đứng cạnh "Morning Star" của tiếng Anh (G5; SK-144 bỏ ví dụ Sao Hôm, K15); câu q6 gắn key, lời Na là tình huống "That bright light at dawn must be a star." (Sai), `explanation_correct` theo `correction`. Nháp AI 23/11/2026.
 
 ### pluto_is_a_planet
 id: 87e754eb-f320-4ada-a06c-c77fd19473bd
@@ -83,15 +84,16 @@ statement.vi: Có chín hành tinh. Diêm Vương là hành tinh thứ chín.
 correction.en: There are eight planets. Pluto is a dwarf planet.
 correction.vi: Có tám hành tinh. Diêm Vương là một hành tinh lùn.
 > [CẦN KIỂM] Diêm Vương được xếp lại thành hành tinh lùn năm hai nghìn không trăm linh sáu; Diêm Vương nhỏ hơn Mặt Trăng; Diêm Vương không phải hành tinh vì chưa "dọn sạch" vùng quỹ đạo (đi chung vùng với nhiều thiên thể băng đá của vành đai Kui-pơ), không phải chỉ vì nhỏ. Chữ cho trẻ không cần năm, không dạy định nghĩa hành tinh.
-note: Bài sáu (*Các hành tinh khổng lồ*): ô Học "Diêm Vương nay là hành tinh lùn, nhỏ hơn cả Mặt Trăng"; câu q6 gắn key, lời Na là lập luận "Pluto circles the Sun, so it is a planet." (Sai); bằng chứng ở mức biết: nhiều khối đá băng đi chung đường với Diêm Vương (ví dụ bốn ô Hành tinh lùn; tester lượt 1 mục 3 bỏ tiêu chí "cỡ"). Không dạy chữ "dọn sạch quỹ đạo". Sách, đồ chơi cũ còn ghi chín hành tinh nên trẻ dễ gặp ý này. Nháp AI 23/11/2026.
+note: Bài sáu (*Các hành tinh khổng lồ*): ô Học "Diêm Vương nay là hành tinh lùn, nhỏ hơn cả Mặt Trăng"; câu q6 gắn key, lời Na là lập luận "Pluto circles the Sun, so it is a planet." (Sai); bằng chứng ở mức biết: nhiều khối đá băng đi chung đường với Diêm Vương (ví dụ ba ô Hành tinh lùn sau SK-144; tester lượt 1 mục 3 bỏ tiêu chí "cỡ"). Không dạy chữ "dọn sạch quỹ đạo". Sách, đồ chơi cũ còn ghi chín hành tinh nên trẻ dễ gặp ý này. Nháp AI 23/11/2026.
 
 ### shooting_star_is_a_star
 id: b81cd974-e885-4e33-a20f-9f635984ab81
 statement.en: A shooting star is a star falling down.
 statement.vi: Sao băng là một ngôi sao rơi xuống.
-correction.en: A shooting star is a small space rock burning up.
-correction.vi: Sao băng là một hòn đá nhỏ từ vũ trụ cháy sáng trong không khí.
-> [CẦN KIỂM] Phần lớn sao băng là hạt bụi, sỏi nhỏ, nóng lên và cháy sáng khi lao vào lớp không khí ở trên rất cao.
+correction.en: A shooting star is a tiny rock glowing hot.
+correction.vi: Sao băng là một hòn đá nhỏ từ vũ trụ, nóng sáng trong không khí.
+> SK-144 (H, 08/12): `correction` bỏ "burning up" · "cháy sáng" (luật chủ đề: không "burn", "cháy" cho sao; sao băng "nóng sáng", ưu tiên "glow"); EN chín từ. Câu q6 bài bảy không còn lặp đúng chữ `correction` (đổi sang đối chiếu "tiny rock glows" với "real stars are huge").
+> [CẦN KIỂM] Phần lớn sao băng là hạt bụi, sỏi nhỏ, nóng lên và sáng rực khi lao vào lớp không khí ở trên rất cao.
 note: Bài bảy (*Sao chổi, thiên thạch và sao băng*): ý chính hai; câu q6 gắn key, **Na nói đúng** ("Shooting stars cannot be stars. Real stars are huge suns.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng", nên câu vẫn bắt quan niệm này (như #6 bài 13 q6). Không nói chuyện ước khi thấy sao băng (luật chung năm). Nháp AI 23/11/2026.
 
 ### moon_too_small_to_block_sun
@@ -117,6 +119,7 @@ q5: true_false
 q6: true_false
 tier: 1
 > SK-117: `row` bốn ô, ô mốc "Sunrise", ba thẻ bé đặt: giữa trưa chói nắng → Mặt Trời lặn → đêm tối (bậc 1). Lệch Bảng rà: bốn ảnh bầu trời thật thay bốn thẻ "nhà em quay về phía Mặt Trời…" (trùng sơ đồ câu q4), nên chuỗi theo thời gian và `thinking_tool` là `sequence` thay `causal_chain` (lý do đủ ở bài 1).
+> SK-144 (G, 08/12): chữ bài viết lại theo K1–K16; `play`, `thinking_tool`, `q5`, `q6`, `tier` giữ. Chơi không đổi chữ.
 
 ### 02-trai-dat-quay-quanh-mat-troi-mot-nam
 thinking_tool: cluster
@@ -125,6 +128,7 @@ q5: true_false
 q6: true_false
 tier: 1
 > SK-117: hai giỏ cùng lúc Once a year · Once a day, sáu thẻ (bậc 1). Như Bảng rà.
+> SK-144 (G, 08/12): chữ bài viết lại theo K1–K16; `play`, `thinking_tool`, `q5`, `q6`, `tier` giữ. Chơi không đổi chữ.
 
 ### 03-mat-troi-la-ngoi-sao-gan-ta-nhat
 thinking_tool: spectrum
@@ -133,6 +137,7 @@ q5: order_sequence
 q6: true_false
 tier: 2
 > SK-117: `axis` Near us → Very far, không mốc số đo, ba thẻ: mây → Mặt Trời → sao ban đêm (bậc 2). Lệch Bảng rà: mây thay Mặt Trăng (lý do ở bài 3). Câu q5 (OS) cũng xếp theo khoảng cách nhưng khác trục (ghi ở ticket).
+> SK-144 (G, 08/12): chữ bài viết lại theo K1–K16; ô Học Khổng lồ lên trước Mặt trời ở xa, ý chính 2, 3 đổi chỗ theo (ghép [2,3,4] giữ). `play`, `thinking_tool`, `q5`, `q6`, `tier` giữ; Chơi không đổi chữ.
 
 ### 04-mat-trang-trang-tron-trang-khuyet
 thinking_tool: feedback_loop
@@ -141,6 +146,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > SK-117: `cycle` bốn ô, ô mốc "Full Moon", ba thẻ: trăng đang khuyết → trăng lưỡi liềm → trăng đang tròn dần (bậc 2). Lệch Bảng rà: ô mốc là trăng tròn thay trăng non (trăng non không chụp được); nhãn hai thẻ bán nguyệt ghi "đang khuyết", "đang tròn dần" để chỉ một thứ tự đúng.
+> SK-144 (G, 08/12): bài dựng lại theo bản mẫu `docs/audit/sk-125-mau-truoc-sau.md` mục 2 (bỏ ô Học "Đá Mặt Trăng", bỏ `crater`, `moon_rock`, thẻ `q4_gibbous`; w2 mới ôn bài hai; q2 là câu Từ mới `phase`). `play` (cycle), `thinking_tool`, `q5`, `q6`, `tier` giữ; Chơi không đổi chữ.
 
 ### 05-cac-hanh-tinh-da
 thinking_tool: cluster
@@ -149,6 +155,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > SK-117: hai giỏ cùng lúc Rocky planet · Not a rocky planet, bảy thẻ, ba thẻ sát ranh giới (Mặt Trăng, Sao Mộc, các vì sao) (bậc 2). Như Bảng rà.
+> SK-144 (H, 08/12): bài viết lại chữ (K3, K5, K8, K10); `play`, `thinking_tool`, `q5`, `q6`, `tier` giữ. Chơi chỉ đổi chữ một `feedback` ("craters" → "holes"); w2 giữ (kiểm với *Đá và đất* bài 13).
 
 ### 06-cac-hanh-tinh-khong-lo
 thinking_tool: spectrum
@@ -157,6 +164,7 @@ q5: picture_bar_chart
 q6: true_false
 tier: 2
 > SK-117: `axis` Near the Sun → Far from the Sun, không mốc số đo, bốn thẻ: Sao Mộc → Sao Thổ → Sao Thiên Vương → Sao Hải Vương (bậc 2). Như Bảng rà (chỉ bốn hành tinh khổng lồ của bài).
+> SK-144 (H, 08/12): bài viết lại chữ (K3, K5, K10); `play`, `thinking_tool`, `q5`, `q6`, `tier` giữ, Chơi không đổi chữ. Q2 đổi lựa chọn "craters" → "mountains" (`version` 2).
 
 ### 07-sao-choi-thien-thach-va-sao-bang
 thinking_tool: causal_chain
@@ -164,7 +172,8 @@ play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 2
-> SK-117: `row` năm ô, ô mốc đầu "Rock in space" và ô mốc cuối "Big ones make craters", ba thẻ: lao vào không khí → cháy sáng → rơi xuống đất (bậc 2). Gần như Bảng rà (đã kiểm ý chính hai, ba là một chuỗi); ô mốc cuối là hố thiên thạch (ô Học thứ năm) thay "thiên thạch trên mặt đất", vì thẻ "Rơi tới mặt đất" đã mang ảnh thiên thạch.
+> SK-117: `row` năm ô, ô mốc đầu "Rock in space" và ô mốc cuối "Big ones make craters", ba thẻ: lao vào không khí → nóng sáng → rơi xuống đất (bậc 2). Gần như Bảng rà (đã kiểm ý chính hai, ba là một chuỗi); ô mốc cuối là hố thiên thạch (ô Học thứ năm) thay "thiên thạch trên mặt đất", vì thẻ "Rơi tới mặt đất" đã mang ảnh thiên thạch.
+> SK-144 (H, 08/12): bài dựng lại theo luật (5 tiêu chí nặng) ở mức viết lại chữ; `play` (row), `thinking_tool`, `q5`, `q6`, `tier` giữ. Nhãn thẻ Chơi "Burns bright" · "Cháy sáng rực" → "Glows bright" · "Nóng sáng rực" (luật chủ đề: không "burn", "cháy" cho sao). Bài 07 **dạy `crater` · "hố va chạm"**; bỏ khối từ `shooting_star`, `meteor_shower`.
 
 ### 08-nhat-thuc-va-nguyet-thuc
 thinking_tool: comparison
@@ -174,6 +183,7 @@ q6: true_false
 tier: 4
 capstone: true
 > SK-117: ráp hình lớn bằng giỏ, ba giỏ cùng lúc Solar eclipse · Lunar eclipse · Both, sáu thẻ giấy cắt lấy ý bài 1, 3, 4 (bậc 4). Như Bảng rà, trừ thẻ "ba vật thẳng hàng" đổi thành "Not every month" (ý thẳng hàng chuyển vào lời `done`).
+> SK-144 (H, 08/12): bài viết lại chữ (K3, K5, K8, K10); `play`, `thinking_tool`, `q5`, `q6`, `tier`, `capstone` giữ; Chơi không đổi chữ (sáu thẻ, ba giỏ).
 
 ## Ghi chú
 
@@ -212,12 +222,12 @@ Tên EN · VI khớp từng chữ danh mục (bài 7 theo tên EN mới, SK-065 
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 · `01-trai-dat-tu-quay-ngay-va-dem.md` | Earth spins: day and night · Trái Đất tự quay: ngày và đêm | `opener` | Quả cầu khổng lồ trong vũ trụ, to tới mức mặt đất trông phẳng · luôn tự quay, mỗi vòng một ngày một đêm · nửa quay về Mặt Trời là ngày, nửa kia là đêm | `sun_moves_around_earth` · chưa đúng | sphere, space, spin · east, west | `earth_from_space_card` |
 | 2 · `02-trai-dat-quay-quanh-mat-troi-mot-nam.md` | Earth orbits the Sun: a year · Trái Đất quay quanh Mặt Trời: một năm | `core` | Đường đi quanh Mặt Trời là quỹ đạo · một vòng là một năm, khoảng ba trăm sáu mươi lăm ngày · Trái Đất và các hành tinh khác đi quanh Mặt Trời, cùng Mặt Trời tạo thành hệ Mặt Trời | `seasons_from_distance` · chưa đúng | orbit, year, Solar System · season | `earth_and_moon_card` |
-| 3 · `03-mat-troi-la-ngoi-sao-gan-ta-nhat.md` | The Sun is our nearest star · Mặt Trời là ngôi sao gần ta nhất | `core` | Mặt Trời là một ngôi sao, quả cầu khí rất nóng tự phát sáng · các sao khác cũng là mặt trời, ở xa hơn rất nhiều nên trông nhỏ · khoảng một trăm Trái Đất xếp hàng mới bằng bề ngang Mặt Trời | `sun_not_a_star` · chưa đúng | star, gas, huge · glow | `our_star_card` |
-| 4 · `04-mat-trang-trang-tron-trang-khuyet.md` | The Moon: full and crescent · Mặt Trăng: trăng tròn, trăng khuyết | `core` | Trăng không tự phát sáng, sáng nhờ Mặt Trời · đi một vòng quanh Trái Đất khoảng một tháng · luôn có một nửa được chiếu sáng, ta thấy phần đó lúc nhiều lúc ít | `moon_phases_earth_shadow` · chưa đúng | new Moon, half Moon, crater · phase, Moon rock | `full_moon_card` |
-| 5 · `05-cac-hanh-tinh-da.md` | The rocky planets · Các hành tinh đá | `core` | Tám hành tinh, hành tinh không tự phát sáng · bốn hành tinh gần Mặt Trời nhất là hành tinh đá · chỉ Trái Đất có nước lỏng trên mặt và sự sống ta biết | `venus_is_a_star` · chưa đúng | planet, rocky, rust · Mercury, Venus, Mars | `mars_card` |
-| 6 · `06-cac-hanh-tinh-khong-lo.md` | The giant planets · Các hành tinh khổng lồ | `core` | Bốn hành tinh xa, to hơn Trái Đất rất nhiều · chủ yếu là khí và chất lỏng, không có mặt đất · Sao Mộc to nhất, có cơn bão to hơn Trái Đất; Sao Thổ có vành đai băng và đá | `pluto_is_a_planet` · chưa đúng | giant, ring, dwarf planet · Jupiter, Saturn, Uranus, Neptune | `saturn_card` |
-| 7 · `07-sao-choi-thien-thach-va-sao-bang.md` | Comets, meteorites and shooting stars · Sao chổi, thiên thạch và sao băng | `core` | Sao chổi là khối băng lẫn bụi đá, gần Mặt Trời thì có đuôi sáng · sao băng là đá nhỏ cháy sáng trong không khí · đá không cháy hết rơi xuống là thiên thạch, có thể tạo hố | `shooting_star_is_a_star` · **đúng** | comet, shooting star, meteorite · tail, meteor shower | `comet_card` |
-| 8 · `08-nhat-thuc-va-nguyet-thuc.md` | Solar and lunar eclipses · Nhật thực và nguyệt thực | `review` | Nhật thực: trăng ở giữa, che Mặt Trời · nguyệt thực: Trái Đất ở giữa, bóng Trái Đất phủ trăng, chỉ vào đêm trăng tròn · trăng nhỏ hơn nhiều nhưng ở gần hơn nhiều nên che vừa Mặt Trời | `moon_too_small_to_block_sun` · chưa đúng | solar eclipse, lunar eclipse, block · shadow, line up | `total_eclipse_card` |
+| 3 · `03-mat-troi-la-ngoi-sao-gan-ta-nhat.md` | The Sun is our nearest star · Mặt Trời là ngôi sao gần ta nhất | `core` | Mặt Trời là quả cầu khí rất nóng tự phát sáng, một ngôi sao · khoảng một trăm Trái Đất xếp hàng mới bằng bề ngang Mặt Trời · các sao khác cũng là mặt trời, ở xa hơn rất nhiều nên trông nhỏ (SK-144 đổi thứ tự ý 2, 3) | `sun_not_a_star` · chưa đúng | star, gas, huge · glow | `our_star_card` |
+| 4 · `04-mat-trang-trang-tron-trang-khuyet.md` | The Moon: full and crescent · Mặt Trăng: trăng tròn, trăng khuyết | `core` | Trăng không tự phát sáng, sáng nhờ Mặt Trời · đi một vòng quanh Trái Đất khoảng một tháng · luôn có một nửa được chiếu sáng, ta thấy phần đó lúc nhiều lúc ít | `moon_phases_earth_shadow` · chưa đúng | new Moon, phase · half Moon, crescent (SK-144: `crater`, `Moon rock` bỏ) | `full_moon_card` |
+| 5 · `05-cac-hanh-tinh-da.md` | The rocky planets · Các hành tinh đá | `core` | Tám hành tinh, hành tinh không tự phát sáng · bốn hành tinh gần Mặt Trời có mặt đất cứng, giống Trái Đất (tên "hành tinh đá" đến ở ô Học, SK-144) · chỉ Trái Đất có nước lỏng trên mặt và sự sống ta biết | `venus_is_a_star` · chưa đúng | planet, rocky, rust · Mercury, Venus, Mars | `mars_card` |
+| 6 · `06-cac-hanh-tinh-khong-lo.md` | The giant planets · Các hành tinh khổng lồ | `core` | Xa hơn Sao Hoả có bốn hành tinh to hơn Trái Đất rất nhiều (tên "khổng lồ" ở ô Học) · chủ yếu là khí và chất lỏng, không có mặt đất · Sao Mộc to nhất, có cơn bão to hơn Trái Đất; Sao Thổ có vành đai băng và đá | `pluto_is_a_planet` · chưa đúng | giant, ring, dwarf planet · Jupiter, Saturn, Uranus, Neptune | `saturn_card` |
+| 7 · `07-sao-choi-thien-thach-va-sao-bang.md` | Comets, meteorites and shooting stars · Sao chổi, thiên thạch và sao băng | `core` | Khối băng và bụi mọc đuôi sáng (sao chổi) · hòn đá nhỏ nóng sáng khi lao qua không khí (sao băng) · có hòn đá rơi tới mặt đất (thiên thạch), hòn lớn tạo hố va chạm | `shooting_star_is_a_star` · **đúng** | comet, meteorite, crater (SK-144: `crater` dạy ở bài này; `shooting star` là tên đời thường, không khối từ vựng; bỏ `meteor shower`) · tail | `comet_card` |
+| 8 · `08-nhat-thuc-va-nguyet-thuc.md` | Solar and lunar eclipses · Nhật thực và nguyệt thực | `review` | Mặt Trăng che Mặt Trời, ngày tối lại (nhật thực) · lúc trăng tròn bóng Trái Đất phủ Mặt Trăng (nguyệt thực) · trăng nhỏ hơn nhiều nhưng ở gần hơn nhiều nên che vừa Mặt Trời | `moon_too_small_to_block_sun` · chưa đúng | solar eclipse, lunar eclipse, block · shadow, line up | `total_eclipse_card` |
 
 - Dòng bài 5 tới 8 đã theo bản thực (từ `core` bài 5 có `rust`, bài 8 bỏ `eclipse`; câu q6 bài 7 Na nói đúng; bốn thẻ `mars_card`, `saturn_card`, `comet_card`, `total_eclipse_card`), gom từ mục "Ghi chú content-editor (bài 5–8)" của SK-065, cùng các bảng Khởi động, Đúng/Sai, `multi_choice`, Thẻ thưởng, Danh sách hình giấy cắt.
 - Slug giữ đúng phần sau `nn-` của tên file ở bảng (không rút slug nào).
@@ -244,8 +254,8 @@ Tên EN · VI khớp từng chữ danh mục (bài 7 theo tên EN mới, SK-065 
 | Mặt Trăng · trăng | the Moon | Mặt Trăng; trăng | Viết hoa "Moon" mọi chỗ, kể cả "new Moon", "half Moon", "full Moon" (như Explorer #10) |
 | trăng non | new Moon | trăng non | Từ `core` bài 4 |
 | trăng lưỡi liềm | crescent; thin crescent | trăng lưỡi liềm | Explorer đã dạy; bài 4 dùng lại, không làm từ vựng |
-| trăng bán nguyệt | half Moon | trăng bán nguyệt | Từ `core` bài 4 (Explorer dùng "nửa vầng trăng"; chủ đề này dùng tên SK-065 cho phép) |
-| trăng gần tròn | nearly full Moon | trăng gần tròn | Chỉ ở thẻ câu q4 bài 4; không dạy tên pha khác (SK-065) |
+| trăng bán nguyệt | half Moon | trăng bán nguyệt | Từ `extra` bài 4 từ SK-144, ôn từ Explorer (Explorer dùng "nửa vầng trăng"; chủ đề này dùng tên SK-065 cho phép) |
+| trăng gần tròn | nearly full Moon | trăng gần tròn | SK-144: không còn dùng (thẻ `q4_gibbous` bỏ); không dạy tên pha khác (SK-065) |
 | trăng tròn | full Moon | trăng tròn | Không "trăng rằm" trong chữ bé nghe (không lịch âm) |
 | vũ trụ | space | vũ trụ | Từ `core` bài 1 |
 | tự quay | spin | tự quay; quay | Từ `core` bài 1. Không "rotate", không "trục" |
@@ -253,7 +263,7 @@ Tên EN · VI khớp từng chữ danh mục (bài 7 theo tên EN mới, SK-065 
 | hệ Mặt Trời | the Solar System | hệ Mặt Trời | Viết hoa EN như tên danh mục |
 | ngôi sao | star | ngôi sao; các vì sao | "vì sao" chỉ trong "các vì sao", "những vì sao" |
 | hành tinh | planet | hành tinh | Bài 2 nhắc chữ này một lần ở ý chính ba; bài 5 dạy |
-| hố | crater | hố | Từ `core` bài 4 (Mặt Trăng); *Núi lửa* đã có từ `extra` "crater" nghĩa miệng núi lửa. Bài 7 được gọi "hố thiên thạch" |
+| hố va chạm · hố | crater | hố va chạm; hố | SK-144 (H, 08/12): `crater` **dạy ở bài 7** (Từ `core`, "hố va chạm"); bài 4 bỏ `crater` (bản mẫu 13b), bài 5 nói "holes" · "hố" bằng lời thường, không in đậm; bài 6 không dùng. *Núi lửa* không còn từ này (SK-131) |
 | khí | gas | khí; chất khí | Từ `core` bài 3 |
 | bóng | shadow | bóng | Từ đời thường ở bài 4, 8; không làm từ `core` |
 | người lớn | a grown-up | người lớn | Ô "Cùng người lớn" bài 3, 8: nhãn "With grown-ups" · "Cùng người lớn" như #5 |
@@ -268,7 +278,7 @@ Tên EN · VI khớp từng chữ danh mục (bài 7 theo tên EN mới, SK-065 
 | sao chổi · đuôi | comet · tail | sao chổi · đuôi | Bài 7 |
 | sao băng · mưa sao băng | shooting star · meteor shower | sao băng · mưa sao băng | Không dùng "meteor" đứng một mình |
 | thiên thạch | meteorite | thiên thạch | Chỉ đá đã rơi tới mặt đất; đá còn bay ngoài vũ trụ gọi "hòn đá từ vũ trụ", "đá vũ trụ". `[CẦN KIỂM]` cách dùng phổ thông rộng hơn |
-| hố thiên thạch | crater (bài 7) | hố thiên thạch | "crater" · "hố" là từ `core` bài 4 |
+| hố va chạm (thay "hố thiên thạch") | crater (bài 7) | hố va chạm | SK-144: một tên VI cho cả bài 7 ("hố va chạm"); "hố thiên thạch" bỏ khỏi chữ trẻ đọc |
 | nhật thực · nguyệt thực | solar eclipse · lunar eclipse | nhật thực · nguyệt thực | Không có từ VI chung cho "eclipse"; câu VI nói "nhật thực hay nguyệt thực" |
 | che khuất | block | che khuất; che | Từ `core` bài 8 |
 | thẳng hàng | line up | thẳng hàng | Từ `extra` bài 8 |
@@ -370,11 +380,11 @@ Hai mươi ba hình giấy cắt ở bài 1 tới 4 (`explore_spin` và bốn th
 | `explore_far_suns` · bài 3 | Trời đầy sao trên đồi | Countless stars above dark hills · Vô số ngôi sao trên dãy đồi tối |
 | `explore_shapes` · bài 4 | Trăng lưỡi liềm lúc chạng vạng | A thin curve of Moon at dusk · Vầng trăng mảnh lúc chạng vạng |
 | `explore_sunlit` · bài 4 | Trăng bán nguyệt, nửa phải sáng | Half of the Moon, bright on one side · Nửa vầng trăng sáng một bên |
-| `explore_moon_rock` · bài 4 | Cận cảnh mặt trăng: hố và vùng tối | Close-up of the Moon's ground · Cận cảnh mặt đất Mặt Trăng |
+| `explore_moon_rock` · bài 4 | Cận cảnh mặt trăng: hố và vùng tối | Close-up of the Moon's ground · Cận cảnh mặt đất Mặt Trăng (SK-144: ô bài 4 bỏ; bài 05–07 nào còn dùng thì H báo designer chuyển chủ ảnh) |
 | `explore_moon_orbit` · bài 4 | Giấy cắt, Mặt Trăng tám chỗ quanh Trái Đất | The Moon at eight places around Earth · Mặt Trăng ở tám chỗ quanh Trái Đất (đổi 23/11 từ bản bốn chỗ) |
 | `explore_phases` · bài 4 | Hình ghép ba ảnh trăng thật: lưỡi liềm, bán nguyệt, tròn | Thin, half and full Moons side by side · Trăng mảnh, trăng bán nguyệt, trăng tròn đặt cạnh nhau |
 | `q5` · bài 1 | Cánh đồng lúa Việt Nam giữa trưa | Green rice fields on a sunny day · Cánh đồng lúa xanh ngày nắng |
-| `explore_mercury` · bài 5 | Sao Thuỷ (MESSENGER) | A small grey planet covered in craters · Hành tinh nhỏ màu xám, đầy hố |
+| `explore_mercury` · bài 5 | Sao Thuỷ (MESSENGER) | A small grey planet covered in round holes · Hành tinh nhỏ màu xám, đầy hố |
 | `explore_venus` · bài 5 | Sao Kim phủ mây | A planet wrapped in thick, pale clouds · Hành tinh phủ kín mây dày, màu nhạt |
 | `explore_mars` · bài 5 | Sao Hoả (Viking) | A red-orange planet · Hành tinh màu đỏ cam |
 | `tray_jupiter` · bài 5 | Sao Mộc có Vết Đỏ Lớn | A huge striped planet with a red spot · Hành tinh rất lớn có sọc và một vết đỏ |
@@ -394,7 +404,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 1 | `da-va-dat/xuong-toi-loi-trai-dat` (hôm trước), TF "The inner core is at the very centre of Earth." · Đúng | `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (ba mươi bảy bài, rất xa), SC "Which one is a small model of Earth?" · quả địa cầu ✓; mô hình máy bay; cái hộp | `prior_knowledge` (Explorer #10 bài 3), TF "The Sun sets in the morning." · Sai |
 | 2 | bài 1 (hôm trước), TF "One spin of Earth takes a whole year." · Sai | `prior_knowledge` (Explorer #5 bài 5), TF "Each year, the same seasons come back." · Đúng | không có |
 | 3 | bài 2 (hôm trước), TF "Earth goes around the Sun once a day." · Sai | `thoi-tiet-va-thien-tai/nang-mua-gio-may` (hai mươi mốt bài, rất xa), TF "Sunshine warms the ground and the air." · Đúng | `prior_knowledge` (Explorer #10 bài 5), TF "Stars look tiny because they are very small." · Sai |
-| 4 | bài 3 (hôm trước), SC "Which star is nearest to Earth?" · Mặt Trời ✓; Mặt Trăng; ngôi sao ban đêm | `da-va-dat/vo-trai-dat` (năm bài, khoảng một tuần), TF "Crust under the deep ocean is dark lava rock." · Đúng | `prior_knowledge` (Explorer #10 bài 4), TF "Some nights the Moon looks round, some nights thin." · Đúng |
+| 4 | bài 3 (hôm trước), SC "Which star is nearest to Earth?" · Mặt Trời ✓; Mặt Trăng; ngôi sao ban đêm | bài 2 (hai bài trước; SK-144 thay câu *Vỏ Trái Đất*), TF "One trip around the Sun takes Earth a whole year." · Đúng | `prior_knowledge` (Explorer #10 bài 4), TF "Some nights the Moon looks round, some nights thin." · Đúng |
 | 5 | bài 4 (hôm trước), TF "The Moon shines by light from the Sun." · Đúng | `da-va-dat/vo-trai-dat` (sáu bài, khoảng một tuần), SC "Under soil and sea, what is Earth's crust?" · đá ✓; băng; nước | `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (bốn mươi mốt bài, rất xa), TF "Land covers most of Earth's surface." · Sai |
 | 6 | bài 5 (hôm trước), TF "Venus is the hottest planet." · Đúng | `da-va-dat/xuong-toi-loi-trai-dat` (sáu bài, khoảng một tuần), SC "What is Earth's outer core most like?" · sắt nóng chảy đang rót ✓; quả cầu sắt đặc; đá hoa cương | `thoi-tiet-va-thien-tai/mua-mua-bao` (hai mươi hai bài, rất xa), SC "Which one has winds spinning around a calm eye?" · cơn bão nhìn từ vũ trụ ✓; mây vươn cao trên biển; đám mây mưa |
 | 7 | bài 6 (hôm trước), SC "Which planet has the widest rings?" · Sao Thổ ✓; Sao Mộc; Sao Hoả | bài 2 (năm bài, khoảng một tuần), FBB "Earth's path around the Sun is its {1}." · orbit ✓; spin; Solar System | `khung-long/vi-sao-khung-long-bien-mat` (ba mươi tư bài, rất xa), TF "Long ago, a giant rock from space hit Earth." · Đúng |
@@ -421,7 +431,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 3 | w2 "Sunshine warms the ground and the air." | Đúng |
 | 3 | w3 "Stars look tiny because they are very small." | Sai |
 | 3 | q6 `sun_not_a_star` "Stars are tiny dots. The Sun is too big to be one." | Sai |
-| 4 | w2 "Crust under the deep ocean is dark lava rock." | Đúng |
+| 4 | w2 "One trip around the Sun takes Earth a whole year." | Đúng |
 | 4 | w3 "Some nights the Moon looks round, some nights thin." | Đúng |
 | 4 | q6 `moon_phases_earth_shadow` "The Moon looks thin because Earth's shadow covers it." | Sai |
 | 5 | w1 "The Moon shines by light from the Sun." | Đúng |

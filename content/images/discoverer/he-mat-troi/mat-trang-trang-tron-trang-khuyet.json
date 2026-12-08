@@ -18,11 +18,12 @@
       "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "w2": {
-      "same_as": "tray_deep_ocean",
-      "lesson": "da-va-dat/vo-trai-dat"
+      "same_as": "explore_orbit",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam",
+      "note": "SK-144 (designer 08/12): hình câu w2 mới (Trái Đất đi một vòng quanh Mặt Trời), dùng lại sơ đồ giấy cắt bài hai."
     },
     "w3": {
-      "same_as": "learn.explore.explore_shapes"
+      "same_as": "q4.q4_full"
     },
     "learn.explore.explore_shapes": {
       "source": "Openverse/Flickr",
@@ -90,16 +91,6 @@
       },
       "title": "Thin, half and full Moons side by side",
       "note": "SK-065 (designer 23/11): hình ghép ba ảnh trăng thật thành một hàng trên nền chàm sẫm, cùng cỡ đĩa trăng (compose.mjs): lưỡi liềm, bán nguyệt (explore_sunlit), tròn (q1_moon của bài 2); phần sáng cả ba ở bên phải. Khác brief: ô lưỡi liềm dùng ảnh trăng lưỡi liềm 20% trên nền đen (CC0, cùng tác giả với hai ảnh kia) thay cho explore_shapes, vì trăng trong explore_shapes chỉ rộng vài chục điểm ảnh, phóng to ra ô vuông thì nhoè."
-    },
-    "learn.explore.explore_moon_rock": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Mare_Marginis_AS16-P-5676.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Mare_Marginis_AS16-P-5676.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Dark lava plains next to cratered ground on the Moon",
-      "author": "NASA",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Mare_Marginis_AS16-P-5676.jpg",
-      "note": "SK-065 (designer 23/11): ảnh NASA chụp mặt Trăng từ trên cao (Apollo 16, vùng Mare Marginis): các vùng tối phẳng nằm cạnh vùng sáng đầy hố tròn; cắt bỏ viền phim."
     },
     "arrange.tray_full_sea": {
       "source": "Openverse/Flickr",
@@ -181,16 +172,16 @@
       "same_as": "q1_moon",
       "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
     },
-    "q2.q2_lakes": {
-      "same_as": "tray_lake",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
-    },
-    "q2.q2_clouds": {
+    "q2.q2_cloud": {
       "same_as": "q1.q1_white",
       "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
-    "q2.q2_craters": {
-      "same_as": "learn.explore.explore_moon_rock"
+    "q2.q2_phase": {
+      "same_as": "learn.explore.explore_phases"
+    },
+    "q2.q2_star": {
+      "same_as": "arrange.arrange_far_stars",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "q3": {
       "same_as": "q3_night",
@@ -205,7 +196,7 @@
       "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
     },
     "q3.q3_stars": {
-      "same_as": "explore_far_suns",
+      "same_as": "arrange.arrange_far_stars",
       "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
     },
     "q3.q3_earth": {
@@ -231,17 +222,6 @@
         "height": 0.86
       },
       "note": "SK-065 sau chạy thử iPhone 16 (designer 23/11): cùng ảnh trăng tròn CC0 (Stephen Rahn) của gốc q1_moon bài 2, mục cắt dọc ~0,72:1 riêng quanh đĩa trăng, nền đen, để lấp kín thẻ xếp dọc của câu order_sequence (hình ghép q1_moon 1,6:1 hiện thành dải nhỏ). Bài 3 q5_moon dùng lại."
-    },
-    "q4.q4_gibbous": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "09d9401e-bfb1-40a2-9de2-98c526441ebc",
-      "source_url": "https://www.flickr.com/photos/97839409@N00/51596798817",
-      "file_url": "https://live.staticflickr.com/65535/51596798817_054dd8035e_b.jpg",
-      "title": "A Moon that is almost full",
-      "author": "StephenGA",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-065 (designer 23/11): trăng gần tròn đầu tháng (sáng phía phải, khuyết một chút ở mép trái) trên nền đen, cùng tác giả và cùng cỡ trăng với q1_moon; cắt bỏ dòng tên tác giả ở góc."
     },
     "q4.q4_crescent": {
       "same_as": "learn.explore.explore_shapes"
@@ -282,21 +262,7 @@
       "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
     },
     "q6": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "d19125ac-1045-4f47-af6d-f1c54a3b67f9",
-      "source_url": "https://www.flickr.com/photos/48380660@N04/51409933787",
-      "file_url": "https://live.staticflickr.com/65535/51409933787_7845af46ab_b.jpg",
-      "title": "crescent moon sunset",
-      "author": "bob_jenkins",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "crop": {
-        "left": 0.4,
-        "top": 0.0,
-        "width": 0.6,
-        "height": 0.45
-      },
-      "note": "SK-065 sau chạy thử iPhone 16 (designer 23/11): cùng ảnh explore_shapes (trăng lưỡi liềm lúc chạng vạng), mục cắt ngang riêng ~1,78:1 cho hình câu hỏi, để khung câu hỏi không cắt mất đầu trên của trăng; mục gốc explore_shapes giữ nguyên."
+      "same_as": "learn.explore.explore_moon_orbit"
     },
     "vocab.new_moon": {
       "own": {
@@ -309,15 +275,11 @@
     "vocab.half_moon": {
       "same_as": "learn.explore.explore_sunlit"
     },
-    "vocab.crater": {
-      "same_as": "learn.explore.explore_moon_rock"
+    "vocab.crescent": {
+      "same_as": "arrange.tray_crescent_dawn"
     },
     "vocab.phase": {
       "same_as": "learn.explore.explore_phases"
-    },
-    "vocab.moon_rock": {
-      "same_as": "tray.tray_moon_rock",
-      "lesson": "da-va-dat/nha-dia-chat-lam-gi"
     },
     "reward.full_moon_card": {
       "source": "Openverse/StockSnap",

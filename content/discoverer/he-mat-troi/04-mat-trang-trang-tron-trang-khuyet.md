@@ -21,24 +21,27 @@ vi: Em giải thích được vì sao trăng lúc tròn, lúc khuyết.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-065, ngày 23/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` sau bài ba (câu w1 trỏ bài ba).
 > G1–G5: tên bài, Mục tiêu, ý chính chỉ nói về Mặt Trăng. Ví dụ Trung thu ở Việt Nam đứng cạnh ví dụ ngắm trăng tròn mùa thu ở Hàn Quốc, Nhật Bản; không dùng chữ "rằm", không lịch âm (G2).
 > Kế thừa: ô Học đầu nhắc lại Explorer #10 bài 4 (trăng có hôm tròn, có hôm khuyết, có hôm thấy ban ngày), một câu, rồi đào sâu.
-> Không dạy: lịch âm, ngày rằm; tên đủ tám pha (chỉ trăng non, trăng lưỡi liềm, trăng bán nguyệt, trăng tròn; "trăng gần tròn" chỉ là nhãn thẻ câu q4); thuỷ triều; trọng lực; "phản chiếu" như một khái niệm (bài này nói "ánh Mặt Trời chiếu vào"); vì sao ta luôn thấy một mặt của trăng; tên người, tên chương trình bay.
+> Không dạy: lịch âm, ngày rằm; tên đủ tám pha (chỉ trăng non, trăng lưỡi liềm, trăng bán nguyệt, trăng tròn; SK-144: không còn thẻ "trăng gần tròn" ở câu q4); hố trên trăng, đá Mặt Trăng (SK-144: bỏ ô "Đá Mặt Trăng", "hố va chạm" do bài 07 dạy, `cho-duy.md` 13b); thuỷ triều; trọng lực; "phản chiếu" như một khái niệm (bài này nói "ánh Mặt Trời chiếu vào"); vì sao ta luôn thấy một mặt của trăng; tên người, tên chương trình bay.
 > "Bóng" chỉ là từ đời thường, ở câu q6 (SK-065 luật chung bốn, Quyết định 8); không dạy bóng hình thành thế nào, không làm từ vựng.
 
 ## Ý chính
-1.en: The Moon makes no light. It shines with sunlight.
-1.vi: Mặt Trăng không tự phát sáng. Trăng sáng nhờ ánh Mặt Trời chiếu vào.
+1.en: The Moon is not a lamp. Sunlight makes it shine.
+1.vi: Mặt Trăng không phải cái đèn. Ánh Mặt Trời làm trăng sáng lên.
 2.en: The Moon goes around Earth in about a month.
 2.vi: Mặt Trăng đi một vòng quanh Trái Đất mất khoảng một tháng.
 3.en: Half of the Moon is always lit. We see more or less of that half.
-3.vi: Lúc nào Mặt Trăng cũng có một nửa được chiếu sáng. Trăng đi quanh Trái Đất nên ta thấy phần sáng đó lúc nhiều, lúc ít.
-> Ba ý của SK-065 bài 4, sửa chữ, không đổi ý. Mỗi câu EN tối đa chín từ. Đi từ điều thấy được (trăng sáng nhờ Mặt Trời), tới chuyển động (đi quanh Trái Đất), tới cách giải thích bằng mô hình (thấy nhiều hay ít phần sáng). Câu "nên trăng khuyết dần rồi lại tròn" ở các ví dụ của ô Phần sáng ta thấy.
+3.vi: Lúc nào Mặt Trăng cũng có một nửa được chiếu sáng. Ta thấy nửa sáng đó lúc nhiều, lúc ít.
+> Ba ý của SK-065 bài 4, sửa chữ theo bản mẫu `docs/audit/sk-125-mau-truoc-sau.md` mục 2.3 (ý 1 bỏ "makes no light", ý 3 VI bỏ vế "Trăng đi quanh Trái Đất nên" vì EN không có). Mỗi câu EN tối đa chín từ. Đi từ điều thấy được (trăng sáng nhờ Mặt Trời), tới chuyển động (đi quanh Trái Đất), tới cách giải thích bằng mô hình (thấy nhiều hay ít phần sáng). Câu "nên trăng khuyết dần rồi lại tròn" ở các ví dụ của ô Phần sáng ta thấy.
 > [CẦN KIỂM] Từ trăng tròn tới trăng tròn sau khoảng hai mươi chín ngày rưỡi (một vòng quanh Trái Đất tính theo các vì sao khoảng hai mươi bảy ngày rưỡi); chữ cho trẻ nói "khoảng một tháng".
+> K1–K16 (SK-144, 08/12): trượt trước 11 (K2, K3, K4, K5, K6, K9, K10, K11, K13, K14, K15; bản mẫu mục 2.1) → sau 0, đếm tay trên file thật. K8 đạt (ba ý không thuật ngữ). K9: ý 3 hai câu 7 và 8 từ, VI = EN. K14 tay 2 (new Moon, phase); máy có thể đếm thêm crescent, half Moon, full Moon (Explorer đã dạy, không tính "đã học" theo brief) → pm xét ở mức bài. K16 đạt (chỉ "about a month").
+> Soát K5, K8, K10, K13: K5 trục "Why does the Moon change shape?", ô 1 hỏi (ví dụ ba "today: why does it change?" EN và VI), ô cuối Phần sáng ta thấy trả lời; K8 đạt; K10 q1 ↔ ô Nhờ ánh Mặt Trời, q2 ↔ ô Hình dạng (từ "phase"), q3 ↔ ô Nhờ ánh Mặt Trời, q4 ↔ ô Hình dạng + ô Phần sáng (ba ảnh), q5 ↔ ô Quanh Trái Đất + ô Phần sáng, q6 ↔ ô Nhờ ánh Mặt Trời + ô Phần sáng; K13 explanation_correct q1–q6 có "like", "so" hoặc "because"-ý, đứng một mình được.
+> Ghép ý chính (tay, bảng 2.7 của bản mẫu; chưa chạy máy): ý 1 ↔ ô Nhờ ánh Mặt Trời (moon, lamp, sunlight, make, shine), ý 2 ↔ ô Quanh Trái Đất, ý 3 ↔ ô Phần sáng ta thấy; ô nay bốn ô, ý chính ghép ô 2, 3, 4 → vẫn [2,3,4].
 
 ## Khởi động
 
 > Ba câu, DOK một, có hình ở câu hỏi và mọi lựa chọn:
 > - w1 ôn bài ba (hôm trước): ngôi sao gần Trái Đất nhất là Mặt Trời. Giải thích khi đúng bắc cầu sang ý chính một (Mặt Trời làm trăng sáng).
-> - w2 ôn *Đá và đất* bài 13 (năm bài trước, khoảng một tuần): vỏ dưới đại dương là đá dung nham sẫm màu. Giải thích khi đúng bắc cầu sang ô Đá Mặt Trăng (vùng tối trên trăng cũng là đá dung nham).
+> - w2 ôn bài hai (hai bài trước): Trái Đất đi trọn một vòng quanh Mặt Trời mất một năm. Giải thích khi đúng bắc cầu sang ô Quanh Trái Đất (Mặt Trăng cũng đi một vòng, quanh Trái Đất). SK-144: thay câu cũ ôn *Đá và đất* bài 13 vì ô Đá Mặt Trăng (chỗ bắc cầu) đã bỏ (bản mẫu 2.8).
 > - w3 ôn ý Explorer #10 bài 4 bằng `prior_knowledge`: trăng có đêm tròn, có đêm mảnh.
 
 ### w1
@@ -92,26 +95,25 @@ image.alt.vi: Vô số ngôi sao trên dãy đồi tối
 ### w2
 id: 2e1c6641-4cb7-4f93-a88f-94ceeaa81d48
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
-recall_from.lesson: da-va-dat/vo-trai-dat
-prompt.en: Crust under the deep ocean is dark lava rock.
-prompt.vi: Vỏ Trái Đất dưới đại dương sâu là đá dung nham sẫm màu.
-image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
-image.alt.en: Deep blue ocean with no land
-image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
+recall_from.lesson: he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam
+prompt.en: One trip around the Sun takes Earth a whole year.
+prompt.vi: Trái Đất đi trọn một vòng quanh Mặt Trời mất cả một năm.
+image.brief: Dùng lại hình `explore_orbit` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`.
+image.alt.en: Earth at four places on a path around the Sun
+image.alt.vi: Trái Đất ở bốn chỗ trên đường đi quanh Mặt Trời
 answer: true
-hint.en: Remember the thick and thin crust.
-hint.vi: Em nhớ lại chỗ vỏ dày, chỗ vỏ mỏng nhé.
-explanation_correct.en: The Moon's dark patches are old lava rock, too.
-explanation_correct.vi: Những vùng tối trên Mặt Trăng cũng là đá dung nham từ rất lâu.
-explanation_wrong.en: Ocean crust is thin, dark lava rock.
-explanation_wrong.vi: Vỏ dưới đại dương là lớp đá dung nham sẫm màu, mỏng.
-feedback_false.en: Lava cooled long ago to make the ocean floor.
-feedback_false.vi: Dung nham nguội từ rất lâu tạo nên đáy đại dương.
-> Câu khẳng định khớp ví dụ ba ô `explore_thick_thin` của *Vỏ Trái Đất* ("ocean crust is dark lava rock"). Gợi ý trỏ tên ô đó (chỗ dày, chỗ mỏng), câu chính của ô nói độ dày, không phải phán quyết. Mốc khoảng một tuần: bài thứ ba mươi sáu, cách năm bài.
-> [CẦN KIỂM] Vỏ đại dương chủ yếu là đá ba-dan (như *Vỏ Trái Đất* đã ghi); các vùng tối trên Mặt Trăng cũng là đá ba-dan.
+hint.en: Think of how often your birthday comes.
+hint.vi: Em nghĩ xem bao lâu thì tới sinh nhật em nhé.
+explanation_correct.en: A trip all the way round takes Earth a year. The Moon goes round Earth, too.
+explanation_correct.vi: Đi trọn một vòng quanh Mặt Trời, Trái Đất mất một năm. Mặt Trăng cũng đi một vòng quanh Trái Đất.
+explanation_wrong.en: One trip round the Sun takes a whole year.
+explanation_wrong.vi: Một vòng quanh Mặt Trời mất trọn một năm.
+feedback_false.en: That trip is long: a whole year.
+feedback_false.vi: Chuyến đi ấy rất dài: trọn một năm.
+> SK-144 (bản mẫu 2.8): câu mới ôn bài hai (ý chính hai bài đó: một vòng quanh Mặt Trời là một năm), thay câu ôn *Đá và đất* bài 13. Câu khẳng định, đáp án Đúng (như câu cũ; w3 cũng Đúng; bảng Đúng/Sai ở `_topic.md` sửa theo). `explanation_correct` bắc cầu sang ô Quanh Trái Đất: Mặt Trăng cũng đi một vòng, quanh Trái Đất. Hình là sơ đồ quỹ đạo của bài hai (vật được nói tới), không cho biết mất bao lâu. Mốc giãn cách: hai bài trước (không còn "khoảng một tuần").
 
 ### w3
 id: db624fe5-1d92-4891-83bf-10484bf7dff5
@@ -123,9 +125,9 @@ recall_from.note.en: Prior knowledge. The Moon looks round some nights and thin 
 recall_from.note.vi: Kiến thức nền. Trăng có đêm tròn, có đêm mảnh.
 prompt.en: Some nights the Moon looks round, some nights thin.
 prompt.vi: Có đêm trăng tròn, có đêm trăng mảnh.
-image.brief: Dùng lại hình `explore_shapes`. Từ khoá tìm ảnh (EN): crescent moon dusk evening sky
-image.alt.en: A thin curve of Moon at dusk
-image.alt.vi: Vầng trăng mảnh lúc chạng vạng
+image.brief: Dùng lại hình `q4_full` của bài này (trăng tròn nền đen). Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
+image.alt.en: A bright full Moon in a black sky
+image.alt.vi: Trăng tròn sáng trên nền trời đen
 answer: true
 hint.en: Think of the Moon on different nights.
 hint.vi: Em nghĩ tới trăng vào những đêm khác nhau nhé.
@@ -139,7 +141,10 @@ feedback_false.vi: Em nhìn trăng vào nhiều đêm khác nhau, hình trăng t
 
 ## Học
 
-> Năm ô: ô đầu nhắc lại Explorer, ba ô ứng với ba ý chính, ô cuối là ô thêm "Đá Mặt Trăng" (SK-065 bài 4, Quyết định 11).
+> Câu hỏi trục: Why does the Moon change shape? · Vì sao trăng đổi hình?
+> SK-144 (08/12): trục mới theo bản mẫu 2.2. Ô 1 đặt câu hỏi (ví dụ ba, EN và VI đều là câu hỏi), ô 4 (ô cuối) trả lời: đi vòng quanh quả bóng được đèn chiếu, ta thấy nửa sáng lúc nhiều, lúc ít. Mỗi ô ≤ 3 ví dụ (ví dụ Việt Nam ở ô 1 không tính), ví dụ ≤ 8 từ.
+
+> Bốn ô (SK-144 bỏ ô thứ năm "Đá Mặt Trăng", `cho-duy.md` 13b): ô đầu nhắc lại Explorer, ba ô ứng với ba ý chính. Ghi chú bên dưới về ô Đá Mặt Trăng là bản cũ, bỏ.
 > - Hình dạng: nhắc lại Explorer #10 bài 4, mức thấy. Ví dụ Trung thu (Việt Nam) đứng cạnh ví dụ Hàn Quốc, Nhật Bản (G5).
 > - Nhờ ánh Mặt Trời (ý chính một): ảnh trăng bán nguyệt là bằng chứng (một bên sáng, một bên tối).
 > - Quanh Trái Đất (ý chính hai và vế đầu ý chính ba): **sơ đồ mẫu trăng đổi hình** bản tám vị trí, phiên chính đã duyệt 23/11 cho ô Học (ticket mục "Phiên chính xem mẫu"): Mặt Trăng tám chỗ mờ dần, nửa sáng luôn quay về Mặt Trời. Sơ đồ nhìn từ trên đọc được hai ý "đi một vòng quanh Trái Đất" và "lúc nào cũng sáng một nửa"; không vẽ hình pha trăng ở vòng ngoài (designer: dễ làm bé nghĩ Mặt Trăng ngoài vũ trụ có hình khuyết).
@@ -150,7 +155,7 @@ feedback_false.vi: Em nhìn trăng vào nhiều đêm khác nhau, hình trăng t
 ### explore
 id: 954c2a67-4421-44f1-8caa-f5a43f850dc9
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -164,33 +169,33 @@ sentence.vi: Trăng có hôm mảnh, có hôm nửa vầng, có hôm tròn.
 image.brief: [ảnh] Trăng lưỡi liềm mảnh lúc chạng vạng, thấp trên đường chân trời (đồi, hàng cây hay mặt biển in bóng tối), phần sáng ở phía dưới bên phải (trăng đầu tháng nhìn từ nửa phía bắc Trái Đất), trời xanh thẫm chuyển cam ở chân trời; không có người, nhà gần, chữ. Câu w3, q6 (hình câu hỏi), thẻ `q4_crescent` dùng lại. Từ khoá tìm ảnh (EN): crescent moon dusk evening sky
 image.alt.en: A thin curve of Moon at dusk
 image.alt.vi: Vầng trăng mảnh lúc chạng vạng
-examples.1.en: sometimes we see it by day, too
-examples.1.vi: có hôm ban ngày cũng thấy trăng
+examples.1.en: each shape of the Moon is a phase
+examples.1.vi: mỗi hình dạng của trăng là một pha
 examples.2.en: a round Moon at Mid-Autumn in Vietnam
 examples.2.vi: trăng tròn đêm Trung thu ở Việt Nam
-examples.3.en: Korea and Japan watch the autumn full Moon, too
-examples.3.vi: ở Hàn Quốc, Nhật Bản, người ta cũng ngắm trăng tròn mùa thu
+examples.3.en: Korea and Japan watch the full Moon, too
+examples.3.vi: ở Hàn Quốc, Nhật Bản, người ta cũng ngắm trăng tròn
 examples.4.en: today: why does it change?
-examples.4.vi: hôm nay, mình tìm hiểu vì sao trăng đổi hình
-> Câu chính và ví dụ một nhắc lại Explorer #10 bài 4, mức thấy. Ví dụ hai, ba theo SK-065 bài 4 (Trung thu chỉ là ví dụ trong ô Học, đứng cạnh ví dụ nơi khác). Không dùng chữ "rằm", không nói ngày, tháng âm lịch.
+examples.4.vi: hôm nay, vì sao trăng đổi hình?
+> Câu chính nhắc lại Explorer #10 bài 4, mức thấy. Ví dụ hai, ba theo SK-065 bài 4 (Trung thu chỉ là ví dụ trong ô Học, đứng cạnh ví dụ nơi khác). Không dùng chữ "rằm", không nói ngày, tháng âm lịch. SK-144 (bản mẫu 2.2, **lệch có lý do**): ví dụ "sometimes we see it by day, too" thay bằng "each shape of the Moon is a phase": bản mẫu đặt "phase" ở ô 4 làm ô đó có bốn ví dụ; đặt ở ô 1 (sau lời tả "thin, half or round", K3 đạt) thì mỗi ô còn ≤ 3 ví dụ (không tính ví dụ Việt Nam). Ví dụ ba bỏ "autumn" (bản mẫu); ví dụ bốn VI thành câu hỏi.
 > [CẦN KIỂM] Hàn Quốc có dịp Chuseok, Nhật Bản có dịp Tsukimi ngắm trăng tròn mùa thu (biên tập nhớ). Chữ cho trẻ không nêu tên hai dịp này.
 
 #### group explore_sunlit
 label.en: Sunlight
 label.vi: Nhờ ánh Mặt Trời
 color: vang_hoe
-sentence.en: The Moon makes no light; sunlight makes it shine.
-sentence.vi: Mặt Trăng không tự phát sáng, trăng sáng nhờ ánh Mặt Trời.
+sentence.en: The Moon is not a lamp; sunlight makes it shine.
+sentence.vi: Mặt Trăng không phải cái đèn; ánh Mặt Trời làm trăng sáng lên.
 image.brief: [ảnh] Trăng bán nguyệt đầu tháng (nửa bên phải sáng, đúng nửa hình tròn) chụp rõ nét trên nền trời đen, thấy những hố nổi rõ dọc đường ranh sáng tối, nửa còn lại chìm hẳn vào nền đen; ưu tiên ảnh public domain của NASA; không có chữ, logo. Thẻ `q4_half`, từ `half_moon` dùng lại. Từ khoá tìm ảnh (EN): first quarter moon half lit
 image.alt.en: Half of the Moon, bright on one side
 image.alt.vi: Nửa vầng trăng sáng một bên
-examples.1.en: the Moon is grey rock
-examples.1.vi: Mặt Trăng là đá màu xám
-examples.2.en: like a ball lit by a torch
-examples.2.vi: như quả bóng được đèn pin chiếu vào
-examples.3.en: the side away from the Sun is dark
-examples.3.vi: phía quay lưng với Mặt Trời thì tối
-> Không dùng chữ "reflect" · "phản chiếu" (Discoverer #12 bài 7); nói "ánh Mặt Trời chiếu vào". Ví dụ hai là mô hình quả bóng và đèn pin (cảnh quen), không cần hình riêng.
+examples.1.en: like a ball lit by a torch
+examples.1.vi: như quả bóng được đèn pin chiếu vào
+examples.2.en: one half is always bright, the other dark
+examples.2.vi: một nửa luôn sáng, nửa kia tối
+examples.3.en: Earth is lit by the Sun, too
+examples.3.vi: Trái Đất cũng được Mặt Trời chiếu sáng
+> SK-144 (bản mẫu 2.2): bỏ "the Moon is grey rock"; thêm so sánh quả bóng đứng đầu (K4) và "Earth is lit by the Sun, too" (chỗ dựa của câu q3). **Lệch bản mẫu:** bản mẫu có bốn ví dụ ("the side facing the Sun is bright", "the side away from the Sun is dark" hai dòng); gộp hai dòng thành "one side is bright, the other dark" để còn ≤ 3. Không dùng chữ "reflect" · "phản chiếu" (Discoverer #12 bài 7); nói "ánh Mặt Trời chiếu vào". Ví dụ hai là mô hình quả bóng và đèn pin (cảnh quen), không cần hình riêng.
 > [CẦN KIỂM] Mặt Trăng chỉ hắt lại một phần nhỏ ánh sáng chiếu vào (đất đá trên trăng khá tối, gần màu than đá); trăng trông trắng sáng vì nổi trên nền trời đen.
 
 #### group explore_moon_orbit
@@ -202,15 +207,14 @@ sentence.vi: Mặt Trăng đi một vòng quanh Trái Đất mất khoảng mộ
 image.brief: [hình vẽ] Giấy cắt style E (SK-065), **sơ đồ mẫu trăng đổi hình, bản tám vị trí** (designer dựng 23/11, phiên chính đã duyệt cho ô Học; ticket mục "Ghi chú designer" và "Phiên chính xem mẫu"). Nhìn từ trên xuống, không đúng tỉ lệ, dựng từ bộ mảnh chung: nền vũ trụ chàm sẫm có vài chấm sao; cung Mặt Trời lớn vàng hoè ở mép trái, không vẽ mặt; giữa khung là Trái Đất (biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng), nửa trái sáng, nửa phải chàm sẫm; quanh Trái Đất là dải quỹ đạo mảnh màu kem nhạt, khép kín, gần tròn. Mặt Trăng (quả cầu nhỏ màu xám bạc, cỡ khoảng một phần tư Trái Đất) ở tám chỗ dọc dải; mỗi bản có nửa quay về Mặt Trời tô giấy sáng, nửa kia chàm sẫm. Các bản đi trước mờ dần (giấy trong mờ, mục E cách hai), theo chiều đi thật (ngược chiều kim đồng hồ khi nhìn từ trên cực Bắc); bản cuối, rõ nhất, là trăng tròn ở phía bên kia Trái Đất so với Mặt Trời. Không vẽ hình pha trăng ở vòng ngoài. Không mũi tên, không chữ, không số, không mặt người. Hình câu hỏi `q5` dùng cùng bố cục (bỏ hết trăng).
 image.alt.en: The Moon at eight places around Earth
 image.alt.vi: Mặt Trăng ở tám chỗ quanh Trái Đất
-examples.1.en: from one full Moon to the next: about a month
-examples.1.vi: từ trăng tròn này tới trăng tròn sau, khoảng một tháng
-examples.2.en: the half facing the Sun is always lit
-examples.2.vi: nửa quay về Mặt Trời lúc nào cũng sáng
-examples.3.en: it travels around the Sun with Earth
-examples.3.vi: trăng cùng Trái Đất đi quanh Mặt Trời
-examples.4.en: the real Moon is much farther away
-examples.4.vi: Mặt Trăng thật ở xa hơn hình vẽ rất nhiều
-> Ví dụ hai là vế đầu ý chính ba ("lúc nào cũng có một nửa được chiếu sáng"), đọc được ngay trên sơ đồ. Ví dụ ba nối bài hai (thẻ `earth_and_moon_card`). Ví dụ bốn: hình không đúng tỉ lệ (sơ đồ đặt trăng rất gần Trái Đất).
+examples.1.en: like a runner going round a field
+examples.1.vi: như người chạy vòng quanh một sân
+examples.2.en: the same trip, again and again
+examples.2.vi: cứ đi mãi một vòng như vậy
+examples.3.en: the real Moon is much farther away
+examples.3.vi: Mặt Trăng thật ở xa hơn hình vẽ rất nhiều
+> SK-144 (bản mẫu 2.2): ví dụ một là so sánh người chạy quanh sân (K4); bỏ "from one full Moon to the next: about a month", "the half facing the Sun is always lit" (đã chuyển sang ô Nhờ ánh Mặt Trời) và "it travels around the Sun with Earth" (K2, mở ý thứ hai; chỗ nối bài hai nay ở câu w2). Ví dụ ba: hình không đúng tỉ lệ (sơ đồ đặt trăng rất gần Trái Đất). Nửa quay về Mặt Trời luôn sáng vẫn đọc được trên sơ đồ.
+> [CẦN KIỂM] So sánh người chạy quanh sân: chỉ so việc đi vòng và quay lại chỗ cũ; trăng không tự chạy mà bị trọng lực giữ (chữ cho trẻ không nói). Người duyệt xét ý sai.
 > `alt` đổi 23/11 (bản bốn vị trí thành bản tám vị trí, theo phiên chính): bài tám dùng lại hình này ở hai chỗ, cần chép `alt` mới (Ghi chú content-editor bài 1–4 ở ticket).
 > [CẦN KIỂM] Khoảng cách Trái Đất tới Mặt Trăng khoảng ba mươi lần bề ngang Trái Đất.
 
@@ -219,57 +223,37 @@ label.en: Lit half
 label.vi: Phần sáng ta thấy
 color: gi_dong
 sentence.en: We see more or less of the Moon's lit half.
-sentence.vi: Trăng đi quanh Trái Đất nên ta thấy nửa sáng của trăng lúc nhiều, lúc ít.
+sentence.vi: Ta thấy nửa sáng của trăng lúc nhiều, lúc ít.
 image.brief: [sơ đồ ghép ảnh] Ba ảnh trăng thật đặt thành một hàng ngang trên nền chàm sẫm trơn, cùng cỡ trăng, cách nhau đều: `explore_shapes` (cắt khung vuông, chỉ lấy vầng trăng lưỡi liềm trên nền trời thẫm), `explore_sunlit` (trăng bán nguyệt), `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam` (trăng tròn); thứ tự từ trái sang phải: lưỡi liềm, bán nguyệt, tròn; phần sáng của cả ba ở bên phải (nhìn từ nửa phía bắc). Không chữ, không số, không mũi tên, không đường nối. Từ `phase` dùng lại.
 image.alt.en: Thin, half and full Moons side by side
 image.alt.vi: Trăng mảnh, trăng bán nguyệt, trăng tròn đặt cạnh nhau
-examples.1.en: new Moon: its lit half faces away
-examples.1.vi: trăng non, nửa sáng quay đi, ta không thấy
-examples.2.en: crescent: we see a little of it
-examples.2.vi: trăng lưỡi liềm, ta thấy một chút nửa sáng
-examples.3.en: half Moon: we see half of it
-examples.3.vi: trăng bán nguyệt, ta thấy một nửa phần sáng
-examples.4.en: full Moon: we see all of it
-examples.4.vi: trăng tròn, ta thấy trọn nửa sáng
+examples.1.en: walk around a ball lit by a lamp
+examples.1.vi: như đi vòng quanh quả bóng được đèn chiếu sáng
+examples.2.en: we see none of it: new Moon
+examples.2.vi: ta không thấy chút nào, đó là trăng non
+examples.3.en: we see all of it: full Moon
+examples.3.vi: ta thấy trọn nửa sáng, đó là trăng tròn
+> SK-144 (bản mẫu 2.2): ô cuối, trả lời trục. Ví dụ một là so sánh đi vòng quanh quả bóng dưới đèn (K4; hint q5, q6 dùng lại); "new Moon" đứng sau lời tả "we see none of it" (K3). **Lệch bản mẫu:** bản mẫu có thêm ví dụ "each shape we see is a phase" (bốn ví dụ); chuyển sang ô 1 (xem ô đó). Bỏ hai dòng trăng lưỡi liềm, bán nguyệt (đã có ở ảnh ghép ba trăng và ô 1 "thin, half or round").
 > Vế sau của ý chính ba, theo cách phiên chính chốt 23/11: ảnh trăng thật nhiều hình dạng đặt ngay sau sơ đồ `explore_moon_orbit`, không vẽ hình pha trên sơ đồ nhìn từ trên. Bốn ví dụ đi theo thứ tự trăng lớn dần (không, ít, một nửa, trọn), tức câu "trăng khuyết dần rồi lại tròn" của SK-065 bài 4. Chữ VI dùng dấu phẩy thay dấu hai chấm cho dễ nghe.
-> Hình ghép chỉ có ba ảnh (không có trăng gần tròn), để câu q4 có một thẻ mới bé phải tự xếp chỗ (DOK 2).
-> Câu chính VI dài hơn EN để đủ nghĩa "vì trăng đi quanh Trái Đất" của ý chính ba; câu EN mười từ.
+> Hình ghép có ba ảnh; câu q4 (SK-144) nay cũng đúng ba thẻ lưỡi liềm, bán nguyệt, tròn, nên bé sắp lại đúng ba ảnh đã thấy ở đây (DOK 2 nhờ xếp thứ tự, không nhờ thẻ lạ).
+> SK-144: câu chính VI bỏ vế "Trăng đi quanh Trái Đất nên" (EN không có; K9). Câu EN mười từ.
 > [CẦN KIỂM] Ở vị trí trăng tròn, trăng thường đi hơi cao hoặc hơi thấp hơn bóng Trái Đất (quỹ đạo trăng lệch một chút), nên không tháng nào cũng có nguyệt thực; bài tám nói "hiếm". Chữ cho trẻ không nói "nghiêng".
 
-#### group explore_moon_rock
-label.en: Moon rock
-label.vi: Đá Mặt Trăng
-color: nau_dat
-sentence.en: The Moon is a ball of rock with many craters.
-sentence.vi: Mặt Trăng là một quả cầu đá, có rất nhiều hố.
-image.brief: [ảnh] Cận cảnh mặt Mặt Trăng chụp từ trên cao: một vùng tối phẳng (biển dung nham) nằm cạnh vùng sáng đầy hố tròn to nhỏ; ưu tiên ảnh NASA LRO hoặc ảnh chụp trăng phạm vi công cộng; không có chữ, thước, số, logo, khung. Thẻ `q2_craters`, từ `crater` dùng lại. Từ khoá tìm ảnh (EN): lunar craters mare close up NASA
-image.alt.en: Close-up of the Moon's ground
-image.alt.vi: Cận cảnh mặt đất Mặt Trăng
-examples.1.en: no air and no rain
-examples.1.vi: không có không khí, không có mưa
-examples.2.en: space rocks hit it and made craters
-examples.2.vi: đá từ vũ trụ đâm vào, tạo thành hố
-examples.3.en: people brought Moon rock back to Earth
-examples.3.vi: người ta đã mang đá Mặt Trăng về Trái Đất
-examples.4.en: scientists found the dark patches are old lava
-examples.4.vi: nhà khoa học thấy vùng tối là dung nham nguội từ rất lâu
-> Ô thêm của SK-065 bài 4 (bản rà 20/11 mục 4; ý nhận từ *Nhà địa chất làm gì?* đã lưu kho; Quyết định 11). Ví dụ ba, bốn nối *Đá và đất* bài 4 (dung nham nguội thành đá) và câu w2. Không tên người, không tên chương trình bay, không phi hành gia (G2, mục C). Ví dụ một không nói "không có nước" (trên trăng có băng ở đáy một số hố).
-> Ví dụ hai báo trước bài bảy (đá từ vũ trụ); bài bảy dạy kỹ.
-> [CẦN KIỂM] Mặt Trăng gần như không có không khí; phần lớn hố trên trăng do đá từ vũ trụ va vào; vùng tối (biển Mặt Trăng) là đá ba-dan từ dung nham nguội từ hàng tỉ năm trước; người ta đã mang về Trái Đất hàng trăm ki-lô-gam đá Mặt Trăng.
+> SK-144: bỏ ô thứ năm `explore_moon_rock` "Đá Mặt Trăng" (bản mẫu 2.2, Duy gật 07/12, `cho-duy.md` 13b). Lý do: ô mở bốn ý rời nhau không trả lời câu hỏi trục (K2, K5, K15) và kéo hai thuật ngữ (crater, Moon rock; K14). Ý "đá từ vũ trụ tạo hố" do bài 07 dạy. Ảnh `explore_moon_rock` bỏ (→ designer).
 
 ### new_words
 id: aef75fce-5387-4d31-a649-775986d338e3
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ mới
-term_keys: new_moon, half_moon, crater
+term_keys: new_moon, phase
 
 ## Chơi
 
 > SK-117 lô 3 (content-editor 05/12, nháp AI): khay cũ `build_tray` (id cũ `09fc7184-…` thôi dùng) đổi sang ráp vòng `arrange_board` `cycle` "Trăng trong một tháng", **bậc 2**: bốn ô, ô mốc "Full Moon" · "Trăng tròn", ba thẻ bé đặt, **không nhãn mũi tên**, không hình nền. Theo chiều mũi tên: Trăng tròn → Trăng đang khuyết → Trăng lưỡi liềm → Trăng đang tròn dần → quay về Trăng tròn. Trò chơi dùng ngay ý chính ba (ta thấy nửa sáng lúc nhiều, lúc ít) và ô Phần sáng ta thấy; vòng khép lại đúng câu "trăng khuyết dần rồi lại tròn".
 > **Lệch Bảng rà** (ô mốc trăng non): trăng non không chụp được (bé không thấy trăng), nên ô mốc là trăng tròn; hình giấy cắt trăng non `q5_between` là lựa chọn câu q5, không làm thẻ. Hai thẻ bán nguyệt, gần tròn nếu chỉ ghi "Half Moon" thì xếp được theo hai chiều (trăng bán nguyệt có cả lúc đang khuyết và lúc đang tròn dần), nên nhãn thẻ nói **đang khuyết** và **đang tròn dần**: bé phải nhớ sau trăng tròn là khuyết, rồi mới tròn lại. Không dùng chữ "waxing", "waning" (ngoài từ vựng Discoverer).
-> Kiểm trùng Quiz: câu q4 (`order_sequence`) xếp bốn ảnh trăng **lớn dần** (lưỡi liềm → bán nguyệt → gần tròn → tròn), là một nửa của vòng này. Chơi đi trọn một vòng, có nửa khuyết dần, và không thẻ nào trùng ảnh câu q4. Ghi cho pm (đề xuất ở ticket). Câu q6 (trăng mảnh không do bóng Trái Đất) không trùng.
+> Kiểm trùng Quiz: câu q4 (`order_sequence`) xếp ba ảnh trăng **lớn dần** (lưỡi liềm → bán nguyệt → tròn; SK-144 bỏ thẻ gần tròn), là một nửa của vòng này. Chơi đi trọn một vòng, có nửa khuyết dần, và không thẻ nào trùng ảnh câu q4. Ghi cho pm (đề xuất ở ticket). Câu q6 (trăng mảnh không do bóng Trái Đất) không trùng.
 > Bỏ khay cũ: đèn lồng giấy, đèn hình cầu (nhóm `limit` "Tự phát sáng"; ý trăng không tự phát sáng còn ở câu q1, q3), trăng tròn ban đêm, trăng mảnh lúc chạng vạng, trăng bán nguyệt ban đêm. Ảnh `tray_garden_lamp` thôi dùng; `tray_lantern`, `tray_full_dark`, `tray_crescent_dusk`, `tray_half_dark` là "Dùng lại hình", bỏ không ảnh hưởng gốc. Không dùng `explore_shapes` (đã ở bốn chỗ), `explore_sunlit` (ba chỗ), `q1_moon` (lựa chọn câu q3) làm thẻ.
 > Bốn thẻ ảnh trăng thật, cắt vuông 1:1: ba thẻ giữ khoá ảnh của khay cũ (`tray_full_sea`, `tray_crescent_dawn`, `tray_half_day`), **một ảnh mới** (`arrange_shrinking`).
 
@@ -322,7 +306,7 @@ label.en: Shrinking Moon
 label.vi: Trăng đang khuyết
 feedback.en: Right after full, do we see more or less?
 feedback.vi: Ngay sau trăng tròn, ta thấy phần sáng nhiều hơn hay ít hơn?
-image.brief: [ảnh] Trăng hạ huyền cuối tháng, đúng nửa hình tròn (half Moon, lit on the left), **nửa sáng ở bên trái** (nhìn từ nửa phía bắc), chụp rõ nét trên nền trời đen; không chữ, logo, người. Phải khác `explore_sunlit` (sáng bên phải) và `q4_gibbous` (gần tròn, sáng bên phải): ảnh này sáng bên trái. Thẻ vuông 1:1. Ảnh đã chọn: "Last Quarter 3-27-19" (StephenGA, CC0). Từ khoá tìm ảnh (EN): last quarter moon
+image.brief: [ảnh] Trăng hạ huyền cuối tháng, đúng nửa hình tròn (half Moon, lit on the left), **nửa sáng ở bên trái** (nhìn từ nửa phía bắc), chụp rõ nét trên nền trời đen; không chữ, logo, người. Phải khác `explore_sunlit` (sáng bên phải): ảnh này sáng bên trái (`q4_gibbous` đã bỏ ở SK-144). Thẻ vuông 1:1. Ảnh đã chọn: "Last Quarter 3-27-19" (StephenGA, CC0). Từ khoá tìm ảnh (EN): last quarter moon
 image.alt.en: A half Moon lit on the left
 image.alt.vi: Nửa vầng trăng sáng ở bên trái
 
@@ -354,8 +338,8 @@ image.alt.en: A bright full Moon in a black sky
 image.alt.vi: Trăng tròn sáng trên nền trời đen
 hint.en: Think of a torch lighting a ball in the dark.
 hint.vi: Em nghĩ tới đèn pin chiếu vào quả bóng trong phòng tối nhé.
-explanation_correct.en: Sunlight falls on the Moon and makes it bright.
-explanation_correct.vi: Ánh Mặt Trời chiếu vào làm trăng sáng lên.
+explanation_correct.en: Like a ball in torchlight, the Moon shines with sunlight.
+explanation_correct.vi: Như quả bóng dưới đèn pin, trăng sáng nhờ ánh Mặt Trời.
 explanation_wrong.en: The Moon shines with light from the Sun.
 explanation_wrong.vi: Trăng sáng nhờ ánh sáng của Mặt Trời.
 > DOK 1: nhớ lại ý chính một. Ba ảnh chụp đã gặp. Gợi ý trỏ cách so sánh ở ví dụ hai ô Nhờ ánh Mặt Trời (bằng chứng), không trỏ câu chính của ô.
@@ -392,74 +376,74 @@ image.alt.vi: Vô số ngôi sao trên dãy đồi tối
 ### q2
 id: b2ad29c0-88b1-4b4f-a2a8-52979c21b01b
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
 image.alt.en: A bright full Moon in a black sky
 image.alt.vi: Trăng tròn sáng trên nền trời đen
-sentence.en: Space rocks made many round {1} on the Moon.
-sentence.vi: Đá từ vũ trụ đâm vào, tạo ra rất nhiều {1} tròn trên Mặt Trăng.
-answers: q2_craters
-hint.en: Think what a falling rock leaves in sand.
-hint.vi: Em nghĩ xem hòn đá rơi xuống cát để lại gì nhé.
-explanation_correct.en: Some craters are wider than a whole city.
-explanation_correct.vi: Có những hố còn rộng hơn cả một thành phố.
-explanation_wrong.en: Space rocks made round craters on the Moon.
-explanation_wrong.vi: Đá từ vũ trụ tạo ra những hố tròn trên Mặt Trăng.
-> Câu Từ mới (SK-047): ô trống là từ core `crater` (dạng số nhiều "craters"); câu không chứa gốc từ "crater". Ba thẻ cùng là danh từ số nhiều, cùng là ảnh chụp; hồ và mây là hai thứ Mặt Trăng không có (nối ví dụ một ô Đá Mặt Trăng). Câu VI đọc xuôi với cả ba thẻ ("nhiều hố tròn", "nhiều hồ tròn", "nhiều đám mây tròn"). Gợi ý là cảnh quen (thả hòn đá xuống cát để lại vết lõm), không trỏ ô Học.
-> [CẦN KIỂM] Hố lớn nhất trên mặt trăng phía ta thấy rộng vài trăm ki-lô-mét, rộng hơn một thành phố lớn.
+sentence.en: Each shape of the Moon is a {1}.
+sentence.vi: Mỗi hình dạng của trăng là một {1}.
+answers: q2_phase
+hint.en: Look at the thin, half and round Moons.
+hint.vi: Em nhìn lại trăng mảnh, trăng nửa vầng và trăng tròn nhé.
+explanation_correct.en: The Moon looks different each night. Each look is a phase.
+explanation_correct.vi: Mỗi đêm trăng một vẻ. Mỗi vẻ đó gọi là một pha.
+explanation_wrong.en: The shapes of the Moon are called phases.
+explanation_wrong.vi: Các hình dạng của trăng gọi là các pha.
+> SK-144 (bản mẫu 2.8): câu Từ mới mới với từ core `phase` (thay câu `crater`; `version` 1 → 2 vì hỏi điều khác). Câu không chứa gốc từ "phase"; ô 1 ví dụ một dạy từ này (K10). Ba thẻ cùng là danh từ số ít, cùng là ảnh chụp hoặc ảnh có sẵn: `phase` dùng lại `explore_phases`, `star` dùng lại `explore_far_suns` (bài ba), `cloud` dùng lại `q1_white` (như thẻ `q2_clouds` cũ). Lệch bản mẫu: bản mẫu chỉ ghi "chọn thẻ khi làm file thật"; chọn như trên. Hai thẻ sai là hai ý bé có thể nghĩ thật (trăng là một ngôi sao; mây che nên trăng đổi hình). Câu VI đọc xuôi với cả ba thẻ ("một pha", "một ngôi sao", "một đám mây"). Gợi ý nhắc ba trăng ở hình ô 1, không gọi tên đáp án.
+> Bỏ thẻ `q2_lakes` (hồ, ảnh `tray_lake` dùng lại, không ảnh gốc ở bài này) và `q2_craters` (`id` thẻ không có; ảnh `explore_moon_rock` bỏ).
 
-#### bank q2_lakes
-label.en: lakes
-label.vi: hồ
-feedback.en: The Moon has no lakes of water.
-feedback.vi: Trên Mặt Trăng không có hồ nước.
-image.brief: Dùng lại hình `tray_lake` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): lake calm trees shore
-image.alt.en: A calm lake with trees
-image.alt.vi: Hồ nước có hàng cây
+#### bank q2_star
+label.en: star
+label.vi: ngôi sao
+feedback.en: A star is a far-away sun, not a Moon shape.
+feedback.vi: Ngôi sao là một mặt trời ở xa, không phải hình dạng của trăng.
+image.brief: Dùng lại hình `arrange_far_stars` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): starry sky over lake pine forest night
+image.alt.en: Stars over a dark mountain and lake
+image.alt.vi: Sao trên ngọn núi tối và mặt hồ
 
-#### bank q2_clouds
-label.en: clouds
+#### bank q2_cloud
+label.en: cloud
 label.vi: đám mây
-feedback.en: The Moon has no air, so no clouds.
-feedback.vi: Mặt Trăng không có không khí nên không có mây.
+feedback.en: A cloud can hide the Moon. It is not a shape.
+feedback.vi: Mây có thể che trăng. Mây không phải hình dạng của trăng.
 image.brief: Dùng lại hình `q1_white` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): fair weather cumulus clouds
 image.alt.en: Small white clouds in a blue sky
 image.alt.vi: Mấy đám mây trắng nhỏ trên trời xanh
 
-#### bank q2_craters
-label.en: craters
-label.vi: hố
-image.brief: Dùng lại hình `explore_moon_rock`. Từ khoá tìm ảnh (EN): lunar craters mare close up NASA
-image.alt.en: Close-up of the Moon's ground
-image.alt.vi: Cận cảnh mặt đất Mặt Trăng
+#### bank q2_phase
+label.en: phase
+label.vi: pha
+image.brief: Dùng lại hình `explore_phases`.
+image.alt.en: Thin, half and full Moons side by side
+image.alt.vi: Trăng mảnh, trăng bán nguyệt, trăng tròn đặt cạnh nhau
 
 ### q3
 id: e547357e-3c40-4c5d-85bb-4bf86b18d2d6
 format: multi_choice
 version: 1
 dok: 2
-prompt.en: Which ones are lit by the Sun, not by themselves?
-prompt.vi: Những thứ nào sáng nhờ Mặt Trời, không tự phát sáng?
+prompt.en: Which ones are bright because sunlight falls on them?
+prompt.vi: Những thứ nào sáng vì ánh Mặt Trời chiếu vào?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `q3_night` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): night falls hills first stars dusk
 image.alt.en: Hills under a dark blue sky
 image.alt.vi: Đồi dưới bầu trời xanh thẫm
-hint.en: Think which ones are rock, not hot gas.
-hint.vi: Em nghĩ xem thứ nào là đá, không phải khí nóng nhé.
-explanation_correct.en: The Moon and Earth both shine only in sunlight.
-explanation_correct.vi: Mặt Trăng và Trái Đất đều chỉ sáng khi có ánh Mặt Trời.
-explanation_wrong.en: The Moon and Earth are lit by the Sun.
-explanation_wrong.vi: Mặt Trăng và Trái Đất được Mặt Trời chiếu sáng.
-> DOK 2: áp dụng ý chính một sang một vật mới (Trái Đất cũng sáng nhờ Mặt Trời, như nửa sáng ở sơ đồ bài một), và phân biệt với bài ba (Mặt Trời, các vì sao tự phát sáng). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Bốn ảnh chụp đã gặp. Hình câu hỏi là bầu trời đêm, không phải lựa chọn nào.
+hint.en: Think of the torch and the ball in the dark.
+hint.vi: Em nghĩ tới đèn pin và quả bóng trong bóng tối nhé.
+explanation_correct.en: The Moon and Earth are like the ball. The Sun is the torch.
+explanation_correct.vi: Mặt Trăng và Trái Đất giống quả bóng. Mặt Trời là cái đèn pin.
+explanation_wrong.en: The answer is the Moon and Earth. Sunlight falls on them.
+explanation_wrong.vi: Đáp án là Mặt Trăng và Trái Đất. Ánh Mặt Trời chiếu vào chúng.
+> SK-144 (bản mẫu 2.4): câu hỏi nói thẳng, không phủ định (K11); gợi ý và giải thích dùng quả bóng và đèn pin của ô Nhờ ánh Mặt Trời (K12, K13); `version` giữ 1 (cùng câu hỏi, cùng đáp án). DOK 2: áp dụng ý chính một sang một vật mới (Trái Đất cũng sáng nhờ Mặt Trời, ví dụ ba ô đó), và phân biệt với bài ba (Mặt Trời, các vì sao tự phát sáng). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Bốn ảnh chụp đã gặp. Hình câu hỏi là bầu trời đêm, không phải lựa chọn nào.
 
 #### option q3_sun
 correct: false
-feedback.en: The Sun is a star; it makes its own light.
-feedback.vi: Mặt Trời là ngôi sao, tự phát sáng.
+feedback.en: The Sun is like the torch. It makes its own light.
+feedback.vi: Mặt Trời giống cái đèn pin. Nó tự tạo ra ánh sáng.
 label.en: the Sun
 label.vi: Mặt Trời
 image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
@@ -476,13 +460,13 @@ image.alt.vi: Trăng tròn sáng trên nền trời đen
 
 #### option q3_stars
 correct: false
-feedback.en: Stars are suns; they glow by themselves.
-feedback.vi: Các ngôi sao là mặt trời, tự phát sáng.
+feedback.en: A star is like the torch, too. It makes its own light.
+feedback.vi: Ngôi sao cũng giống cái đèn pin. Nó tự tạo ra ánh sáng.
 label.en: the stars
 label.vi: các vì sao
-image.brief: Dùng lại hình `explore_far_suns` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): starry night sky hills
-image.alt.en: Countless stars above dark hills
-image.alt.vi: Vô số ngôi sao trên dãy đồi tối
+image.brief: Dùng lại hình `arrange_far_stars` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (cắt vuông 1:1). Từ khoá tìm ảnh (EN): starry sky over lake pine forest night
+image.alt.en: Stars over a dark mountain and lake
+image.alt.vi: Sao trên ngọn núi tối và mặt hồ
 
 #### option q3_earth
 correct: true
@@ -495,22 +479,21 @@ image.alt.vi: Trái Đất nhìn từ vũ trụ
 ### q4
 id: 68ecfc4d-12f8-4154-bbe3-be4ab12d01a8
 format: order_sequence
-version: 1
+version: 2
 dok: 2
 prompt.en: Put the Moon's shapes in order as it grows.
 prompt.vi: Xếp các hình dạng của trăng theo thứ tự trăng lớn dần.
 image.brief: Dùng lại hình `q3_night` ở bài `he-mat-troi/trai-dat-tu-quay-ngay-va-dem`. Từ khoá tìm ảnh (EN): night falls hills first stars dusk
 image.alt.en: Hills under a dark blue sky
 image.alt.vi: Đồi dưới bầu trời xanh thẫm
-answer: q4_crescent, q4_half, q4_gibbous, q4_full
+answer: q4_crescent, q4_half, q4_full
 hint.en: Start with the thinnest bright curve.
 hint.vi: Em bắt đầu từ vệt sáng mảnh nhất nhé.
-explanation_correct.en: Each night, we see more of the lit half.
-explanation_correct.vi: Mỗi đêm, ta thấy thêm một chút phần được chiếu sáng.
-explanation_wrong.en: Crescent, half, nearly full, then full.
-explanation_wrong.vi: Lưỡi liềm, bán nguyệt, gần tròn, rồi tròn.
-> DOK 2: áp dụng ý chính ba (thấy phần sáng nhiều dần) vào bốn ảnh trăng thật; "trăng gần tròn" là ảnh mới, chưa có ở ô Học, nên bé phải suy ra chỗ của nó. Bốn ảnh cùng nền đen, trăng nhìn từ nửa phía bắc (phần sáng bên phải), cùng cỡ trăng trong khung (Quy ước hình mục chín ở `_topic.md`). Không hỏi chiều đi của trăng. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
-> Nhãn "nearly full Moon" · "trăng gần tròn" không phải tên pha (SK-065 chỉ cho bốn tên).
+explanation_correct.en: Like the ball, more of its lit half shows.
+explanation_correct.vi: Như quả bóng, ta thấy thêm nửa sáng của trăng.
+explanation_wrong.en: Crescent, half, then full.
+explanation_wrong.vi: Lưỡi liềm, bán nguyệt, rồi tròn.
+> DOK 2: áp dụng ý chính ba (thấy phần sáng nhiều dần) vào ba ảnh trăng thật có ở ô 1 và ảnh ghép ô 4 (bản mẫu 2.8: bỏ thẻ "nearly full Moon", ô Học không dạy; Discoverer 3–5 thẻ, còn ba). Ba ảnh cùng nền đen, trăng nhìn từ nửa phía bắc (phần sáng bên phải), cùng cỡ trăng trong khung (Quy ước hình mục chín ở `_topic.md`). Không hỏi chiều đi của trăng. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. `version` 1 → 2 (bỏ một thẻ, đổi đáp án). K13: `explanation_correct` nói vì sao (thấy thêm phần sáng); giữ.
 
 #### item q4_full
 label.en: full Moon
@@ -518,13 +501,6 @@ label.vi: trăng tròn
 image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
 image.alt.en: A bright full Moon in a black sky
 image.alt.vi: Trăng tròn sáng trên nền trời đen
-
-#### item q4_gibbous
-label.en: nearly full Moon
-label.vi: trăng gần tròn
-image.brief: [ảnh] Trăng gần tròn đầu tháng (sáng phía bên phải, còn khuyết một chút ở mép trái) chụp rõ nét trên nền trời đen, cùng cỡ trăng trong khung với `q1_moon`; ưu tiên ảnh public domain của NASA; không có chữ, logo. Từ khoá tìm ảnh (EN): waxing gibbous moon
-image.alt.en: A Moon that is almost round
-image.alt.vi: Vầng trăng gần tròn
 
 #### item q4_crescent
 label.en: thin crescent
@@ -551,19 +527,19 @@ prompt.vi: Khi ta thấy trăng tròn, Mặt Trăng đang ở đâu?
 image.brief: [hình vẽ] Giấy cắt style E (SK-065), cùng bố cục `explore_moon_orbit`: nền vũ trụ chàm sẫm có vài chấm sao, cung Mặt Trời lớn vàng hoè ở mép trái, Trái Đất ở giữa (bộ mảnh chung, nửa trái sáng, nửa phải chàm), dải quỹ đạo kem nhạt quanh Trái Đất; chưa có Mặt Trăng. Không mũi tên, không chữ, không số.
 image.alt.en: Earth with an empty path around it
 image.alt.vi: Trái Đất với đường đi trống quanh nó
-hint.en: Remember the picture with the Moon all around Earth.
-hint.vi: Em nhớ lại hình có trăng ở nhiều chỗ quanh Trái Đất nhé.
-explanation_correct.en: From Earth, we then face the Moon's whole lit half.
-explanation_correct.vi: Lúc đó, từ Trái Đất ta thấy trọn nửa sáng của trăng.
-explanation_wrong.en: At full Moon, Earth is between the Sun and Moon.
-explanation_wrong.vi: Lúc trăng tròn, Trái Đất ở giữa Mặt Trời và Mặt Trăng.
+hint.en: Think of walking around a ball lit by a lamp.
+hint.vi: Em nghĩ tới việc đi vòng quanh quả bóng được đèn chiếu sáng nhé.
+explanation_correct.en: Earth is between the Sun and the Moon. So we look straight at its lit side.
+explanation_correct.vi: Trái Đất ở giữa Mặt Trời và Mặt Trăng. Nên ta nhìn thẳng vào phía được chiếu sáng của trăng.
+explanation_wrong.en: The answer is the far side of Earth. Then the Moon's lit side faces us.
+explanation_wrong.vi: Đáp án là phía bên kia Trái Đất. Lúc đó phía sáng của trăng quay về phía ta.
 > DOK 2: đọc sơ đồ ô Quanh Trái Đất (bản cuối, rõ nhất, là trăng tròn ở phía bên kia) và ghép với ví dụ bốn ô Phần sáng ta thấy. Ba lựa chọn là ba hình giấy cắt cùng khung hình câu hỏi, mỗi hình có đúng một Mặt Trăng (nửa trái sáng), dựng từ bản bốn vị trí của designer (bản dành cho ô nhỏ, thẻ 5:2); cả ba vị trí đều có trên sơ đồ `explore_moon_orbit`, nên đáp án không là hình duy nhất bé đã thấy. Gợi ý trỏ sơ đồ (bằng chứng), không trỏ ví dụ của ô.
 > Không hỏi vì sao trăng tròn không bị bóng Trái Đất che (bài tám: nguyệt thực hiếm).
 
 #### option q5_between
 correct: false
-feedback.en: There, its lit half faces away from us.
-feedback.vi: Ở đó, nửa sáng của trăng quay đi, ta không thấy.
+feedback.en: Imagine a ball between you and the lamp. You see its dark side.
+feedback.vi: Em hình dung quả bóng nằm giữa em và ngọn đèn. Em thấy phía tối của nó.
 label.en: between Earth and the Sun
 label.vi: ở giữa Trái Đất và Mặt Trời
 image.brief: [hình vẽ] Giấy cắt style E (SK-065), cùng khung hình câu hỏi `q5`; thêm một Mặt Trăng (xám bạc, nửa trái sáng, nửa phải chàm) trên dải quỹ đạo, bên trái Trái Đất, giữa Trái Đất và Mặt Trời. Không mũi tên, không chữ, không số. Từ `new_moon` dùng lại.
@@ -606,18 +582,18 @@ labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
-image.brief: Dùng lại hình `explore_shapes`. Từ khoá tìm ảnh (EN): crescent moon dusk evening sky
-image.alt.en: A thin curve of Moon at dusk
-image.alt.vi: Vầng trăng mảnh lúc chạng vạng
+image.brief: Dùng lại hình `explore_moon_orbit` của bài này (sơ đồ giấy cắt Mặt Trăng quanh Trái Đất).
+image.alt.en: The Moon at eight places around Earth
+image.alt.vi: Mặt Trăng ở tám chỗ quanh Trái Đất
 hint.en: Think of a lamp lighting a ball from the side.
 hint.vi: Em nghĩ tới ngọn đèn chiếu vào quả bóng từ một bên nhé.
-explanation_correct.en: A thin Moon shows little of its lit half.
-explanation_correct.vi: Trăng mảnh vì ta chỉ thấy một chút nửa được chiếu sáng của trăng.
-explanation_wrong.en: We see part of the lit half, with no shadow.
-explanation_wrong.vi: Ta chỉ thấy một phần nửa sáng, không có bóng nào che cả.
-feedback_true.en: The dark part is just the Moon's unlit side.
-feedback_true.vi: Phần tối chỉ là phía không được chiếu sáng của trăng.
-> DOK 3: bắt lỗi một lời giải thích bằng mô hình (ý chính ba, ô Quanh Trái Đất và ô Phần sáng ta thấy). Gợi ý trỏ mô hình quả bóng và ngọn đèn chiếu từ một bên (bằng chứng: không cần bóng nào vẫn thấy hình lưỡi liềm), không trỏ câu chính của ô. Lời Na chín từ EN; cả màn khoảng hai mươi mốt từ.
+explanation_correct.en: A thin Moon is still half lit. We see only a small part of it.
+explanation_correct.vi: Trăng mảnh vẫn được chiếu sáng một nửa. Ta chỉ thấy một phần nhỏ của nửa đó.
+explanation_wrong.en: We see only part of the lit half. That is why it looks thin.
+explanation_wrong.vi: Ta chỉ thấy một phần của nửa sáng. Vì vậy trăng trông mảnh.
+feedback_true.en: The dark part is just the side without sunlight.
+feedback_true.vi: Phần tối chỉ là phía không có ánh Mặt Trời.
+> DOK 3: bắt lỗi một lời giải thích bằng mô hình (ý chính ba, ô Quanh Trái Đất và ô Phần sáng ta thấy). Gợi ý trỏ mô hình quả bóng và ngọn đèn chiếu từ một bên (bằng chứng: không cần bóng nào vẫn thấy hình lưỡi liềm), không trỏ câu chính của ô. Lời Na chín từ EN; cả màn khoảng hai mươi mốt từ. SK-144 (bản mẫu 2.4): `explanation_correct`, `explanation_wrong`, `feedback_true` viết lại nói vì sao (K13); `explanation_correct` đúng chữ `correction` mới của `moon_phases_earth_shadow` (hai câu, sáu và bảy từ); hint giữ. `version` giữ 1.
 > "Bóng" là từ đời thường (SK-065 luật chung bốn); câu không dạy bóng hình thành thế nào. Bài tám nối lại: khi bóng Trái Đất thật sự phủ lên trăng thì đó là nguyệt thực, và hiếm.
 > `explanation_correct` đúng chữ `correction` của `moon_phases_earth_shadow`, đứng một mình được. Hình là tình huống (trăng mảnh), không phải bằng chứng.
 
@@ -638,7 +614,7 @@ image.alt.vi: Mặt Trăng ở giữa Trái Đất và Mặt Trời
 
 ### half_moon
 id: 90cb976f-b41d-420f-9ea8-3e410e409f85
-tier: core
+tier: extra
 term.en: half Moon
 term.vi: trăng bán nguyệt
 example.en: A half Moon looks like half a circle.
@@ -648,21 +624,21 @@ image.alt.en: Half of the Moon, bright on one side
 image.alt.vi: Nửa vầng trăng sáng một bên
 > Explorer #10 gọi là "half Moon" · "nửa vầng trăng"; chủ đề này dùng "trăng bán nguyệt" theo SK-065 bài 4, ô Hình dạng vẫn nói "nửa vầng" để bé nối hai chữ.
 
-### crater
-id: 816495ca-c92b-4caf-8ec3-eb5294147bfb
-tier: core
-term.en: crater
-term.vi: hố
-example.en: The Moon has many craters, big and small.
-example.vi: Mặt Trăng có rất nhiều hố, to có, nhỏ có.
-image.brief: Dùng lại hình `explore_moon_rock`. Từ khoá tìm ảnh (EN): lunar craters mare close up NASA
-image.alt.en: Close-up of the Moon's ground
-image.alt.vi: Cận cảnh mặt đất Mặt Trăng
-> SK-065 bài 4: "crater" dạy ở đây, bài năm, bảy dùng lại (bài bảy được gọi "hố thiên thạch"). *Núi lửa* (*Bề mặt Trái Đất* bài 4) đã có từ `extra` "crater" nghĩa "miệng núi lửa"; bài này dạy nghĩa thứ hai, hố do đá từ vũ trụ va vào.
+### crescent
+id: 7233cd85-58fd-47c3-b63a-3e8af5cb6448
+tier: extra
+term.en: crescent
+term.vi: trăng lưỡi liềm
+example.en: A crescent Moon looks like a thin curve.
+example.vi: Trăng lưỡi liềm trông như một đường cong mảnh.
+image.brief: Dùng lại hình `tray_crescent_dawn` của bài này (thẻ Chơi, trăng mảnh rạng sáng). Từ khoá tìm ảnh (EN): waning crescent moon dawn
+image.alt.en: A thin Moon in the pink dawn sky
+image.alt.vi: Trăng mảnh trên trời rạng sáng hồng
+> SK-144 (bản mẫu 2.8): từ `extra` ôn (Explorer đã dạy), đệm cho đủ bốn khối từ vựng sau khi bỏ `crater`, `moon_rock`; không tính K14 theo bản mẫu, máy có thể đếm (xem Thảo luận). Khối `crater` (id `816495ca-c92b-4caf-8ec3-eb5294147bfb`) bỏ: bài 07 dạy "hố va chạm" của mình (`cho-duy.md` 13b).
 
 ### phase
 id: 3899c048-baca-4267-aa1c-7e3a0af75fd1
-tier: extra
+tier: core
 term.en: phase
 term.vi: pha của trăng
 example.en: Each shape of the Moon is called a phase.
@@ -671,17 +647,8 @@ image.brief: Dùng lại hình `explore_phases`.
 image.alt.en: Thin, half and full Moons side by side
 image.alt.vi: Trăng mảnh, trăng bán nguyệt, trăng tròn đặt cạnh nhau
 
-### moon_rock
-id: 949b1c9a-8373-4bd5-9fc7-e3ff5c983640
-tier: extra
-term.en: Moon rock
-term.vi: đá Mặt Trăng
-example.en: Moon rock helps scientists learn about the Moon.
-example.vi: Đá Mặt Trăng giúp nhà khoa học tìm hiểu về Mặt Trăng.
-image.brief: [ảnh] Một mẫu đá Mặt Trăng màu xám sẫm đặt trên nền trơn trong phòng thí nghiệm (ảnh NASA phạm vi công cộng); cắt bỏ thẻ số, thước, chữ; không có người, găng tay chiếm khung, không có cờ, huy hiệu. Từ khoá tìm ảnh (EN): lunar sample rock NASA
-image.alt.en: A dark grey rock from the Moon
-image.alt.vi: Hòn đá xám sẫm từ Mặt Trăng
-> Không nêu tên chương trình bay, phi hành gia (G2). [CẦN KIỂM] Ảnh mẫu đá Mặt Trăng của NASA thường có thẻ số mẫu và khối thước: designer cắt bỏ.
+> SK-144: bỏ khối từ vựng `moon_rock` (id `949b1c9a-8373-4bd5-9fc7-e3ff5c983640`; ô "Đá Mặt Trăng" đã bỏ). Ảnh thẻ từ → designer gỡ.
+> Từ vựng còn 4 khối: new_moon, phase (core); half_moon, crescent (extra).
 
 ## Thưởng
 
@@ -708,29 +675,29 @@ image.alt.vi: Trăng tròn vàng cam mọc lúc chạng vạng
   - Vị trí theo chiều thật (nhìn từ trên cực Bắc, Mặt Trời bên trái, trăng đi ngược chiều kim đồng hồ): trái là trăng non, dưới là trăng bán nguyệt đầu tháng, phải là trăng tròn, trên là trăng bán nguyệt cuối tháng.
   - Không mũi tên, không chữ, không số, không tên pha, không mặt người lên trăng; Trái Đất theo bộ mảnh chung (không châu lục thật).
 - **Hình ghép (một):** ô `explore_phases` ghép ba ảnh trăng thật thành một hàng (lưỡi liềm `explore_shapes` cắt vuông, bán nguyệt `explore_sunlit`, tròn `q1_moon` của bài hai), cùng cỡ trăng, nền chàm trơn, không chữ, không mũi tên. Đây là cách phiên chính chốt cho ý "ta thấy phần sáng nhiều hay ít": ảnh thật đặt ngay sau sơ đồ.
-- **Ảnh trăng thật (Quy ước hình mục chín ở `_topic.md`):** `explore_sunlit` (trăng bán nguyệt đầu tháng, sáng bên phải), `q4_gibbous` (gần tròn, sáng bên phải), `q1_moon` (bài hai, trăng tròn) cùng nền đen, cùng cỡ trăng trong khung, để bốn thẻ câu q4 đọc như một dãy. `explore_shapes` (trăng lưỡi liềm lúc chạng vạng, sáng phía dưới bên phải) có chân trời: cắt khung vuông cho thẻ câu q4 nếu cần.
+- **Ảnh trăng thật (Quy ước hình mục chín ở `_topic.md`):** `explore_sunlit` (trăng bán nguyệt đầu tháng, sáng bên phải), `q1_moon` (bài hai, trăng tròn) cùng nền đen, cùng cỡ trăng trong khung, để ba thẻ câu q4 đọc như một dãy (SK-144: bỏ `q4_gibbous`). `explore_shapes` (trăng lưỡi liềm lúc chạng vạng, sáng phía dưới bên phải) có chân trời: cắt khung vuông cho thẻ câu q4 nếu cần.
 - **Chơi (SK-117 lô 3):** bảng `cycle` bốn thẻ ảnh trăng thật cắt vuông 1:1, không hình nền. Ba ảnh có sẵn: ô mốc `tray_full_sea`, `tray_crescent_dawn` (sáng phía dưới bên trái), `tray_half_day` (**phải sáng bên phải**; ảnh đang chọn sáng bên trái thì thay ảnh cùng khoá, không lật ảnh). **Một ảnh mới** `arrange_shrinking` (trăng cuối tháng gần tròn hoặc bán nguyệt, sáng bên trái).
-- **Ảnh mới cần tìm:** ô Học `explore_shapes`, `explore_sunlit`, `explore_moon_rock`; bảng Chơi: trăng tròn trên biển, trăng bán nguyệt trên trời xanh (sáng bên phải), trăng lưỡi liềm rạng sáng, trăng đang khuyết `arrange_shrinking` (mới ở SK-117 lô 3); thẻ câu q4 `q4_gibbous`; từ `moon_rock` (mẫu đá Mặt Trăng); thẻ `full_moon_card`. Ảnh đèn hình cầu (`tray_garden_lamp`) thôi dùng từ SK-117 lô 3.
+- **Ảnh mới cần tìm:** ô Học `explore_shapes`, `explore_sunlit`; bảng Chơi: trăng tròn trên biển, trăng bán nguyệt trên trời xanh (sáng bên phải), trăng lưỡi liềm rạng sáng, trăng đang khuyết `arrange_shrinking` (mới ở SK-117 lô 3); thẻ `full_moon_card`. **SK-144: không cần ảnh mới nào.** Ảnh bỏ: `explore_moon_rock`, `q2_craters` (thẻ), `vocab.moon_rock` (thẻ từ), `q4_gibbous`; `vocab.crater` (thẻ từ, dùng lại `explore_moon_rock`). Thẻ từ mới `vocab.crescent` và thẻ `q2_star`, `q2_cloud`, `q2_phase` dùng lại ảnh có sẵn. Ảnh đèn hình cầu (`tray_garden_lamp`) thôi dùng từ SK-117 lô 3.
 - **Không dùng:** phi hành gia, cờ, dấu chân, xe trên Mặt Trăng; tên chương trình bay; ảnh Trung thu có mặt người (bài không có ảnh Trung thu, chỉ có chữ ở ví dụ).
 - **Không dùng ảnh Mặt Trời chụp từ vũ trụ** ở bài này (Quyết định 7 chỉ cho bài 3, 8): ba lựa chọn "Mặt Trời" (câu w1, q1, q3) là ảnh `q3_sun` của *Núi lửa*, chụp từ mặt đất.
-- **Dùng lại từ bài khác:** bài một `q3_night`; bài hai `q1_moon`; bài ba `explore_far_suns`; *Núi lửa* `q3_sun`; *Bề mặt Trái Đất* bài 1 `surface`, `tray_lake`; *Giông, sấm và sét* `q1_white`; *Vỏ Trái Đất* `tray_deep_ocean`.
-- **Dùng lại trong bài:** `explore_shapes` (câu w3, q6, thẻ `q4_crescent`), `explore_sunlit` (thẻ `q4_half`, từ `half_moon`), `explore_moon_rock` (thẻ `q2_craters`, từ `crater`), `explore_phases` (từ `phase`), `q5_between` (từ `new_moon`).
+- **Dùng lại từ bài khác:** bài một `q3_night`; bài hai `q1_moon`; bài ba `explore_far_suns`, `arrange_far_stars`; *Núi lửa* `q3_sun`; *Bề mặt Trái Đất* bài 1 `surface`, `tray_lake`; *Giông, sấm và sét* `q1_white`. (SK-144: `tray_lake`, `tray_deep_ocean` không còn dùng ở bài này.)
+- **Dùng lại trong bài (SK-144 vòng 2, mỗi ảnh ≤ 2 chỗ):** `explore_shapes` (thẻ `q4_crescent`), `explore_sunlit` (thẻ `q4_half`, từ `half_moon`), `explore_phases` (từ `phase`, thẻ `q2_phase`), `tray_crescent_dawn` (từ `crescent`), `q4_full` (câu w3), `explore_moon_orbit` (hình câu q6), `q5_between` (từ `new_moon`), `arrange_far_stars` của bài ba (thẻ `q2_star`, lựa chọn `q3_stars`), `q1_white` (thẻ `q2_cloud`); `explore_orbit` của bài hai (hình câu w2).
 - **Bài khác dùng lại:** `tray_full_sea` (*Đại dương* bài 3, Scientist *Mặt Trăng và thuỷ triều*); `explore_moon_orbit` (bài tám, thẻ Chơi `tray_rare` cắt vuông).
 - **Màu:** Học: Hình dạng `cham`, Nhờ ánh Mặt Trời `vang_hoe`, Quanh Trái Đất `do_son`, Phần sáng ta thấy `gi_dong`, Đá Mặt Trăng `nau_dat`. Chơi: bảng `cycle` không có màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: new_moon, half_moon, crater).
+  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, hai từ core: new_moon, phase; half_moon, crescent là extra).
   - Chơi (SK-117 lô 3): `arrange_board` (`arrange`), `layout: cycle`, bốn ô, `fixed: arrange_s1`, ba thẻ bé đặt, không nhãn mũi tên, không `background_image`. Dòng `id:` để trống (chạy `ids`); `id` khay cũ `09fc7184-d0d2-4259-9f0a-65ec0aea3495` thôi dùng.
-  - Khởi động: `single_choice` (w1, `recall_from.lesson: he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`), `true_false` (w2 Đúng, `recall_from.lesson: da-va-dat/vo-trai-dat`; w3 Đúng, `prior_knowledge`). DOK 1.
-  - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: moon_phases_earth_shadow`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+  - Khởi động: `single_choice` (w1, `recall_from.lesson: he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`), `true_false` (w2 Đúng, `recall_from.lesson: he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam` từ SK-144; w3 Đúng, `prior_knowledge`). DOK 1.
+  - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ từ SK-144), `true_false` (q6 Sai, `speaker: na`, `misconception: moon_phases_earth_shadow`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài ba (bài mới): chạy `ids` cho bài ba trước bài này. `da-va-dat/vo-trai-dat` đã có id.
 - **Màn Chơi, ví dụ để kiểm:**
   - ô một đã có "Full Moon"; đặt Shrinking Moon, Thin crescent, Growing Moon theo chiều mũi tên → `done`;
   - đặt Growing Moon vào ô hai → thẻ bật lại, hiện `feedback` của Growing Moon.
 - **Chạy thử:** SK-065 mục H7 gợi ý chơi bài này trên iPhone 16 (có cả ảnh trăng thật và sơ đồ giấy cắt).
 - **Số từ EN trên một màn:** Học khoảng ba mươi hai từ (mục tiêu tám, hướng dẫn ba, năm nhãn tám, câu dài nhất chín, ô Từ mới sáu). Quiz nhiều chữ nhất: q5 (câu hỏi mười, ba nhãn mười sáu), q3 (câu hỏi mười, hướng dẫn năm, bốn nhãn bảy), q6 (khoảng hai mươi mốt).
-- **Từ EN có thể ngoài Starters/Movers:** crescent, half Moon, new Moon, full Moon, crater, phase, Moon rock, lit, lava, patch, scientist, torch, shrinking, Mid-Autumn, Korea, Japan.
+- **Từ EN có thể ngoài Starters/Movers:** crescent, half Moon, new Moon, full Moon, phase, lit, lava, patch, scientist, torch, shrinking, Mid-Autumn, Korea, Japan.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "bán nguyệt", "lưỡi liềm", "chạng vạng", "rạng sáng". Nghe thử EN "crescent", "Mid-Autumn".
 - **Bộ thẻ:** `set: solar_system`.

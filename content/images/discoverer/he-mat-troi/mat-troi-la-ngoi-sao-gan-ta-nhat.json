@@ -6,8 +6,19 @@
       "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
     },
     "w2": {
+      "same_as": "learn.explore.explore_light"
+    },
+    "w2.w2_sun": {
       "same_as": "q3_sun",
       "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w2.w2_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w2.w2_cloud": {
+      "same_as": "q1.q1_white",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
     "w3": {
       "same_as": "learn.explore.explore_far_suns"

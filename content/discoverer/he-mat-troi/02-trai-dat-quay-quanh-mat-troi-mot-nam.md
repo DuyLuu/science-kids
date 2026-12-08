@@ -24,14 +24,18 @@ vi: Em mô tả được chuyến đi một năm của Trái Đất quanh Mặt 
 > Không dạy: vì sao có mùa, trục, nghiêng (Scientist); trọng lực giữ Trái Đất trên quỹ đạo; năm nhuận, lịch; tên từng hành tinh (bài 5, 6); chiều đi của Trái Đất.
 
 ## Ý chính
-1.en: Earth travels around the Sun. Its path is called an orbit.
-1.vi: Trái Đất đi vòng quanh Mặt Trời. Đường đi đó gọi là quỹ đạo.
+1.en: Earth goes around the Sun on a set path. We call this path an orbit.
+1.vi: Trái Đất đi vòng quanh Mặt Trời trên một đường cố định. Ta gọi đường đi đó là quỹ đạo.
 2.en: One orbit takes a year. That is about three hundred and sixty-five days.
 2.vi: Đi trọn một vòng mất một năm, khoảng ba trăm sáu mươi lăm ngày.
 3.en: Earth and other planets all go around the Sun. With the Sun, they make the Solar System.
 3.vi: Trái Đất và các hành tinh khác đều đi quanh Mặt Trời. Cùng Mặt Trời, chúng tạo thành hệ Mặt Trời.
 > Ba ý của SK-065 bài 2, sửa chữ, không đổi ý. Mỗi câu EN tối đa chín từ. Đi từ một vật (Trái Đất đi một vòng), tới thời gian (một vòng là một năm), tới cả hệ (nhiều hành tinh cùng đi quanh Mặt Trời).
 > [CẦN KIỂM] Một năm khoảng ba trăm sáu mươi lăm ngày và một phần tư; chữ cho trẻ nói "khoảng". Chữ "planet" · "hành tinh" xuất hiện lần đầu ở ý chính ba; bài năm mới dạy hành tinh là gì.
+> Vòng 3 (08/12, K8 theo Quyết định pm): ý 1 đổi câu hai sang dạng đặt tên "We call this path an orbit." (giữ `orbit`, ghép ô Quỹ đạo); câu một giờ có "set path", "goes around" (chung "path", "around" với ô).
+> K1–K16 (SK-144, 08/12): trượt trước 5 (K4 ô Quỹ đạo không có so sánh, K5 không trục, K6 ví dụ 9 từ, K13 giải thích q1–q5 không có lý do, K15 ô Quỹ đạo, Hệ Mặt Trời bốn ví dụ) → sau 0, đếm tay. Ý chính giữ nguyên chữ: K8 đạt (ý 1 tả "Earth travels around the Sun" trước, "called an orbit" sau, còn 4 từ tả khi che; ý 3 không "is/are <thuật ngữ>"). K14 tay 3 (orbit, Solar System, planet; year, season là từ Starters/Movers). K16 đạt (mỗi ô tối đa một số: ô Một năm "three hundred and sixty-five").
+> Soát K5, K8, K10, K13: K5 trục "What goes around the Sun?", ô cuối Hệ Mặt Trời trả lời ("Earth and other planets all go around the Sun"), ví dụ ba ô đầu là câu hỏi dẫn; K8 xem trên; K10 q1 ↔ ô Hệ Mặt Trời ví dụ một, q2 ↔ ô Một năm, q3 ↔ ô Các mùa và Một năm (nhịp trăng, ngày là kiến thức nền, chỉ ở lựa chọn sai), q4 ↔ ô Bắc và nam, q5 ↔ bài 1 và ví dụ một ô Một năm, q6 ↔ ô Bắc và nam; K13 explanation_correct q1–q6 đều có "so", "because"-ý hoặc so sánh sinh nhật.
+> Ghép ý chính (tay, chưa chạy máy): ý 1 ↔ ô Quỹ đạo, ý 2 ↔ ô Một năm, ý 3 ↔ ô Hệ Mặt Trời, giữ [2,3,5]; ô Các mùa, Bắc và nam không ghép (ví dụ ô đổi nhưng nhãn và câu chính giữ).
 
 ## Khởi động
 
@@ -89,6 +93,9 @@ feedback_false.vi: Mùa nóng, mùa mát năm nào cũng trở lại.
 
 ## Học
 
+> Câu hỏi trục: What goes around the Sun? · Cái gì đi quanh Mặt Trời?
+> SK-144 (08/12): trục mới. Ví dụ ba ô Các mùa hỏi "what goes round the Sun in a year?" (EN và VI đều là câu hỏi); ô cuối Hệ Mặt Trời trả lời. Mỗi ô còn ≤ 3 ví dụ (ví dụ Việt Nam ở ô Bắc và nam không tính), ví dụ ≤ 8 từ.
+
 > Năm ô: ô đầu nhắc lại Explorer, ba ô ứng với ba ý chính, một ô bằng chứng cho câu q4, q6.
 > - Các mùa: nhắc lại Explorer #5 bài 5 (mười hai tháng, các mùa lặp lại), một câu, mức thấy; ví dụ hai là mùa mưa, mùa khô (Việt Nam và nhiều nơi nhiệt đới) cạnh bốn mùa (G5).
 > - Quỹ đạo (ý chính một): sơ đồ giấy cắt, Trái Đất ở bốn chỗ mờ dần (SK-065 mục E cách một, hai). Ví dụ bốn là câu "không đúng tỉ lệ" (SK-065 luật chung ba).
@@ -100,7 +107,7 @@ feedback_false.vi: Mùa nóng, mùa mát năm nào cũng trở lại.
 ### explore
 id: 4d310ab4-a42a-4270-89aa-0d2136f83b06
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -118,9 +125,9 @@ examples.1.en: spring, summer, autumn and winter
 examples.1.vi: xuân, hạ, thu, đông
 examples.2.en: or a rainy season and a dry season
 examples.2.vi: hoặc mùa mưa và mùa khô
-examples.3.en: they come back in the same order
-examples.3.vi: các mùa trở lại theo đúng thứ tự
-> Câu chính nhắc lại Explorer #5 bài 5, bé chưa học Explorer vẫn hiểu. Không nói tên tháng của từng mùa (khác nhau theo nơi), không lịch.
+examples.3.en: what goes round the Sun in a year?
+examples.3.vi: cái gì đi một vòng quanh Mặt Trời trong một năm?
+> SK-144: ví dụ ba đổi từ "they come back in the same order" thành câu hỏi dẫn vào trục (câu w2 vẫn đúng: "the same seasons come back"). Câu chính nhắc lại Explorer #5 bài 5, bé chưa học Explorer vẫn hiểu. Không nói tên tháng của từng mùa (khác nhau theo nơi), không lịch.
 
 #### group explore_orbit
 label.en: Orbit
@@ -131,15 +138,14 @@ sentence.vi: Đường Trái Đất đi quanh Mặt Trời gọi là quỹ đạ
 image.brief: [hình vẽ] Giấy cắt style E (SK-065), sơ đồ quỹ đạo nhìn từ trên xuống, không đúng tỉ lệ. Nền vũ trụ chàm sẫm có vài chấm sao. Giữa khung là Mặt Trời: một đĩa tròn vàng hoè lớn (to hơn Trái Đất nhiều lần), không vẽ mặt người. Quanh Mặt Trời là dải quỹ đạo: một dải giấy mảnh màu kem nhạt, khép kín, **gần như hình tròn**, nhìn thẳng từ trên xuống (không dùng bản elip nhìn nghiêng của bộ mảnh, không vẽ bầu dục dẹt, để không gợi ý Trái Đất lúc gần lúc xa Mặt Trời; đây là ý sai câu q6 của bài). Trái Đất (bộ mảnh chung: biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng) vẽ ở bốn chỗ dọc dải quỹ đạo, cách nhau một phần tư vòng: ba bản đầu bằng giấy trong mờ, càng cũ càng mờ, bản cuối rõ nhất (mục E cách hai); thứ tự từ mờ tới rõ theo chiều đi thật (ngược chiều kim đồng hồ khi nhìn từ trên cực Bắc). Mỗi bản Trái Đất có nửa quay về Mặt Trời tô giấy sáng, nửa kia chàm sẫm. Không mũi tên, không chữ, không số, không tên mùa, không tháng, không bản đồ, không bờ biển. Câu q5, giỏ Chơi `tray_year_group` dùng lại; bài ba dùng lại ở câu w1.
 image.alt.en: Earth at four places on a path around the Sun
 image.alt.vi: Trái Đất ở bốn chỗ trên đường đi quanh Mặt Trời
-examples.1.en: Earth never stops moving along it
-examples.1.vi: Trái Đất đi mãi, không lúc nào dừng
-examples.2.en: the orbit is almost a circle
-examples.2.vi: quỹ đạo gần như một vòng tròn
-examples.3.en: Earth spins as it travels
-examples.3.vi: Trái Đất vừa đi vừa tự quay
-examples.4.en: the real Sun is far bigger, and farther away
-examples.4.vi: Mặt Trời thật to hơn và ở xa hơn rất nhiều
-> Ví dụ bốn là câu "hình không đúng tỉ lệ" (SK-065 luật chung ba). Ví dụ ba nối bài một.
+examples.1.en: like a runner going round a track
+examples.1.vi: như người chạy quanh một đường đua
+examples.2.en: Earth spins as it travels
+examples.2.vi: Trái Đất vừa đi vừa tự quay
+examples.3.en: really, the Sun is far bigger and farther
+examples.3.vi: Mặt Trời thật to hơn và ở xa hơn rất nhiều
+> Ví dụ ba là câu "hình không đúng tỉ lệ" (SK-065 luật chung ba). Ví dụ hai nối bài một (và là chỗ dựa của câu q5). SK-144: ví dụ một là so sánh mới (K4); bỏ "Earth never stops moving along it" và "the orbit is almost a circle" (K15 ≤ 3; ý "gần tròn" còn ở brief hình và dòng `[CẦN KIỂM]`).
+> [CẦN KIỂM] So sánh người chạy quanh đường đua: chỉ so việc đi vòng và quay lại chỗ cũ; Trái Đất không tự chạy mà bị trọng lực giữ (chữ cho trẻ không nói). Người duyệt xét bé có suy ra ý sai không.
 > [CẦN KIỂM] Quỹ đạo Trái Đất gần tròn (độ lệch tâm khoảng không phẩy không mười bảy), nên khoảng cách tới Mặt Trời đổi rất ít trong năm; chữ cho trẻ nói "gần như một vòng tròn".
 
 #### group explore_year
@@ -192,13 +198,11 @@ image.alt.en: The Sun with planets on paths around it
 image.alt.vi: Mặt Trời và các hành tinh trên đường đi quanh nó
 examples.1.en: the Sun sits in the middle
 examples.1.vi: Mặt Trời ở chính giữa
-examples.2.en: Earth is one of the planets
-examples.2.vi: Trái Đất là một trong các hành tinh
-examples.3.en: all together, they make the Solar System
-examples.3.vi: tất cả hợp lại thành hệ Mặt Trời
-examples.4.en: really, they are bigger and much farther apart
-examples.4.vi: thật ra, chúng to hơn và cách nhau xa hơn rất nhiều
-> Ví dụ bốn là câu "không đúng tỉ lệ" thứ hai của bài (sửa ý sai phụ "các hành tinh ở sát nhau", SK-065 luật chung ba). Không nói số hành tinh, không tên hành tinh (bài năm, sáu). Hình có tám chấm nhưng chữ không đếm.
+examples.2.en: all together, they make the Solar System
+examples.2.vi: tất cả hợp lại thành hệ Mặt Trời
+examples.3.en: really, they are bigger and much farther apart
+examples.3.vi: thật ra, chúng to hơn và cách nhau xa hơn rất nhiều
+> Ví dụ ba là câu "không đúng tỉ lệ" thứ hai của bài (sửa ý sai phụ "các hành tinh ở sát nhau", SK-065 luật chung ba). SK-144: bỏ "Earth is one of the planets" (câu chính đã nói "Earth and other planets"; K15 ≤ 3). Không nói số hành tinh, không tên hành tinh (bài năm, sáu). Hình có tám chấm nhưng chữ không đếm.
 > Nếu designer dùng tranh "artist's concept" của NASA (PD, không chữ) thay hình giấy cắt thì đổi nhãn brief sang `[tranh]`; ô này đã có câu "không đúng tỉ lệ" (SK-065 mục E).
 
 ### new_words
@@ -330,8 +334,8 @@ image.alt.en: Hills under a dark blue sky
 image.alt.vi: Đồi dưới bầu trời xanh thẫm
 hint.en: Remember the picture of paths around the middle.
 hint.vi: Em nhớ lại hình có những đường đi quanh chính giữa nhé.
-explanation_correct.en: The Sun sits in the middle; planets travel around it.
-explanation_correct.vi: Mặt Trời ở chính giữa, các hành tinh đi vòng quanh.
+explanation_correct.en: Planets go round the Sun, so it is the centre.
+explanation_correct.vi: Các hành tinh đi vòng quanh Mặt Trời, nên Mặt Trời ở chính giữa.
 explanation_wrong.en: The Sun is at the centre of the Solar System.
 explanation_wrong.vi: Mặt Trời ở chính giữa hệ Mặt Trời.
 > DOK 1: nhớ lại ý chính ba. Ba lựa chọn cùng là ảnh chụp; Trái Đất đã gặp ở bài một, Mặt Trời là ảnh của *Núi lửa*, Mặt Trăng là ảnh mới, nên đáp án không là ảnh duy nhất bé đã thấy. Không dùng ảnh Mặt Trời chụp từ vũ trụ ở bài này (SK-065 Quyết định 7 chỉ cho bài 3, 8). Hình câu hỏi là bầu trời đêm, không giống lựa chọn nào.
@@ -379,8 +383,8 @@ sentence.vi: Đi một vòng quanh Mặt Trời mất một {1}.
 answers: q2_year
 hint.en: Think how often your birthday comes.
 hint.vi: Em nghĩ xem bao lâu thì tới sinh nhật em nhé.
-explanation_correct.en: A year is about three hundred and sixty-five days.
-explanation_correct.vi: Một năm có khoảng ba trăm sáu mươi lăm ngày.
+explanation_correct.en: Each birthday comes after one trip around the Sun.
+explanation_correct.vi: Mỗi lần sinh nhật là một vòng Trái Đất đi quanh Mặt Trời.
 explanation_wrong.en: One trip around the Sun takes a year.
 explanation_wrong.vi: Đi một vòng quanh Mặt Trời mất một năm.
 > Câu Từ mới (SK-047): ô trống là từ core `year`; câu là ý chính hai, không chứa gốc từ "year". Ba thẻ cùng là danh từ chỉ thời gian, số ít, cùng là ảnh chụp: vòng gỗ (năm), Mặt Trời mọc (ngày, nối bài một), trăng tròn (tháng, chuẩn bị bài bốn). Gợi ý trỏ cảnh quen (sinh nhật, ví dụ hai ô Một năm), không trỏ câu chính của ô.
@@ -424,8 +428,8 @@ image.alt.en: Rings inside a cut tree trunk
 image.alt.vi: Những vòng gỗ trên mặt cắt thân cây
 hint.en: Think of something you wait a whole year for.
 hint.vi: Em nghĩ tới điều phải chờ cả năm mới có lại nhé.
-explanation_correct.en: Cherry trees bloom once each year, in spring.
-explanation_correct.vi: Mỗi năm, cây anh đào nở hoa một lần, vào mùa xuân.
+explanation_correct.en: Spring comes once a year, so cherry trees bloom once.
+explanation_correct.vi: Mùa xuân đến mỗi năm một lần, nên cây anh đào nở hoa một lần.
 explanation_wrong.en: Cherry blossoms come back once a year.
 explanation_wrong.vi: Hoa anh đào mỗi năm nở một lần.
 > DOK 2: phân loại bốn cảnh theo chu kỳ (năm, tháng, ngày). **Một đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Hoa anh đào là cảnh mới (ví dụ thế giới; kệ Chơi đã có hoa phượng của Việt Nam). Ba lựa chọn sai là ba chu kỳ ngắn hơn: Mặt Trời mọc (ngày), cú đi săn (đêm), trăng tròn (tháng). Bốn ảnh chụp.
@@ -481,8 +485,8 @@ image.alt.en: Earth seen from space
 image.alt.vi: Trái Đất nhìn từ vũ trụ
 hint.en: Think of July first, then turn it around.
 hint.vi: Em nghĩ tới tháng Bảy trước, rồi đảo ngược lại nhé.
-explanation_correct.en: In January, the south has summer, the north winter.
-explanation_correct.vi: Tháng Một, nửa phía nam đang mùa hè, nửa phía bắc đang mùa đông.
+explanation_correct.en: Seasons are opposite, so Australia has summer in January.
+explanation_correct.vi: Hai nửa Trái Đất có mùa ngược nhau, nên tháng Một nước Úc đang mùa hè.
 explanation_wrong.en: In January, Australia has summer.
 explanation_wrong.vi: Tháng Một, nước Úc đang mùa hè.
 > DOK 2: hai bước. Ô Bắc và nam nói tháng Bảy nước Úc mùa đông, và tháng Một thì ngược lại; bé phải ghép hai ví dụ. Ba lựa chọn là ba ảnh chụp đã gặp (bãi biển mùa hè, tuyết, lá mùa thu), nên đáp án không là ảnh duy nhất bé đã thấy. Hình câu hỏi là Trái Đất (không cho thấy mùa).
@@ -530,8 +534,8 @@ image.alt.vi: Trái Đất ở bốn chỗ trên đường đi quanh Mặt Trờ
 answer: true
 hint.en: Remember: each spin of Earth is one day.
 hint.vi: Em nhớ nhé: mỗi vòng tự quay của Trái Đất là một ngày.
-explanation_correct.en: Earth spins once a day, all year long.
-explanation_correct.vi: Trái Đất mỗi ngày quay một vòng, suốt cả năm.
+explanation_correct.en: Earth spins each day, so a year has many spins.
+explanation_correct.vi: Trái Đất mỗi ngày quay một vòng, nên một năm có rất nhiều vòng quay.
 explanation_wrong.en: Earth spins once a day, every day of the year.
 explanation_wrong.vi: Trái Đất quay một vòng mỗi ngày, ngày nào trong năm cũng vậy.
 feedback_false.en: A year has about three hundred and sixty-five days.

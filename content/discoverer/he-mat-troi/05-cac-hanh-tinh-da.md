@@ -25,10 +25,13 @@ vi: Em mô tả được bốn hành tinh đá.
 ## Ý chính
 1.en: Eight planets circle the Sun. None makes its own light.
 1.vi: Tám hành tinh đi quanh Mặt Trời. Không hành tinh nào tự phát sáng.
-2.en: The four nearest the Sun are rocky planets.
-2.vi: Bốn hành tinh gần Mặt Trời nhất là hành tinh đá.
+2.en: The four planets nearest the Sun have hard ground.
+2.vi: Bốn hành tinh gần Mặt Trời nhất có mặt đất cứng.
 3.en: Only Earth has seas and living things.
 3.vi: Chỉ Trái Đất có biển và có sự sống.
+> K1–K16 (SK-144, 08/12): trước (đếm tay) trượt 7/16: K3 (ô Sao Hoả mở bằng "rust", ô một nói "rocky" trước khi tả), K5 (chưa có câu hỏi trục), K8 (ý hai `05:28` "X are rocky planets"), K10 (q4 so với Mặt Trăng, bài 04 mới không còn dạy hố và không khí của Mặt Trăng; q3 Sao Mộc), K12 (gợi ý q3 nói "bốn hành tinh gần nhất"), K13 (giải thích q1, q5 chép câu chính ô), K15 (bốn ô có bốn ví dụ). Sau: 0/16. Bậc: viết lại chữ (trượt nặng K3, K5, K8, K10).
+> Ý hai (K8, SK-141 Quyết định đã ghi): tả trước (mặt đất cứng), tên "hành tinh đá" sau, ở ví dụ ba ô Sao Hoả (ví dụ hai ô một chỉ tả "hard ground"); "giống Trái Đất" ở ví dụ ba ô Sao Hoả (K4). Không "X là <thuật ngữ>"; ý chính không còn chứa "rocky". Ghép ô hai (Sao Thuỷ): chung "planet", "nearest", "Sun" = 3 (ô một chỉ 2: "planet", "Sun"; không có "Earth" trong ý để ô một không thắng); bảng cũ [1,2,4] giữ (đếm tay theo bảng `--key-points` của dev; chạy lại).
+> Soát K5, K8, K10, K13: K5 ô cuối (Sao Hoả) trả lời câu hỏi trục ("hard ground, like Earth: a rocky planet"); câu hỏi dẫn ở ví dụ một ô Sao Kim ("Why?"). K8 ba ý đều tả trước. K10 mỗi câu Quiz hỏi điều ô nói (q4 so Sao Thuỷ với Mặt Trăng: ô Sao Thuỷ tự nói "like the Moon" hai lần). K13 giải thích có "so", "like" hay lý do của ô.
 > Ý một là hai câu ngắn (năm và năm từ EN, tổng mười), đủ hai vế của ý một ở ticket: tám hành tinh đi quanh Mặt Trời; hành tinh không tự phát sáng. Vế "quả cầu lớn" nằm ở câu ví dụ của từ `planet` (bài 6 câu q6 cần vế này).
 > Ý ba: "biển" thay cho "nước lỏng trên mặt" để bé nghe là hiểu; "sự sống mà ta biết" nằm ở ví dụ ba ô Trái Đất ("chưa tìm thấy sự sống ở nơi nào khác").
 > [CẦN KIỂM] Trong tám hành tinh, chỉ Trái Đất có nước lỏng thành biển, hồ trên bề mặt (Sao Hoả có băng ở hai cực và dưới đất; Ti-tan là mặt trăng của Sao Thổ, có hồ khí mê-tan lỏng, không phải hành tinh). Chưa tìm thấy sự sống ở nơi nào khác ngoài Trái Đất.
@@ -79,11 +82,12 @@ image.alt.en: A village, a beach and the sea on the crust
 image.alt.vi: Làng, bãi cát và biển nằm trên vỏ Trái Đất
 hint.en: Think what you find when you dig very deep.
 hint.vi: Em nghĩ xem đào thật sâu sẽ gặp gì nhé.
-explanation_correct.en: Earth's crust is rock, so Earth is a rocky planet.
-explanation_correct.vi: Vỏ Trái Đất là đá, nên Trái Đất là hành tinh đá.
+explanation_correct.en: Earth's crust is solid rock, so Earth has hard ground.
+explanation_correct.vi: Vỏ Trái Đất là đá rắn, nên Trái Đất có mặt đất cứng.
 explanation_wrong.en: Under soil and sea, the crust is solid rock.
 explanation_wrong.vi: Dưới đất và biển, vỏ Trái Đất là đá rắn.
-> Hình câu hỏi là cảnh mặt đất có làng, bãi cát, biển (hình câu q1 bài 13 đã dùng), không phải mặt cắt có lớp đá (lộ đáp án). Chữ câu hỏi khác câu q1 bài 13 ("What is most of the crust made of?"). Giải thích khi đúng bắc cầu sang tên bài hôm nay.
+> Hình câu hỏi là cảnh mặt đất có làng, bãi cát, biển (hình câu q1 bài 13 đã dùng), không phải mặt cắt có lớp đá (lộ đáp án). Chữ câu hỏi khác câu q1 bài 13 ("What is most of the crust made of?").
+> SK-144 (08/12): kiểm với bài 13 *Vỏ Trái Đất* đã viết lại (SK-140): ý một của bài đó ("The crust is a thin shell of rock around Earth") vẫn là điều câu hỏi cần, nên **giữ câu hỏi, lựa chọn, đáp án, `version` 1**. Chỉ đổi `explanation_correct`: bỏ "rocky planet" (chưa dạy ở Khởi động, K3/K14), nói "mặt đất cứng", bắc cầu sang ý hai bài hôm nay.
 > [CẦN KIỂM] Phần lớn vỏ Trái Đất là đá rắn (đá hoa cương dưới lục địa, đá ba-dan dưới đại dương).
 
 #### option w2_rock
@@ -140,14 +144,15 @@ feedback_true.vi: Nhà mình ở trên đất, nhưng biển rộng hơn nhiều
 
 ## Học
 
+> Câu hỏi trục: What do the four planets nearest the Sun have in common? · Bốn hành tinh gần Mặt Trời giống nhau ở điểm nào?
 > Năm ô, đi từ cả hệ Mặt Trời (ô một, nhắc lại bài 2, ý một và ý hai) tới từng hành tinh đá, gần Mặt Trời trước: Sao Thuỷ, Sao Kim, Trái Đất (ý ba), Sao Hoả.
 > Ô một dùng lại hình giấy cắt mô hình hệ Mặt Trời của bài 2 (`explore_system`). Ví dụ bốn của ô là câu "không đúng tỉ lệ" bắt buộc ở bài 5 (SK-065 mục B luật 3): thật ra các hành tinh to hơn và xa nhau hơn rất nhiều. Bốn ô sau là ảnh chụp hành tinh thật.
-> Ô Sao Kim có ví dụ Việt Nam (Sao Mai, Sao Hôm) đứng cạnh tên tiếng Anh (Morning Star, Evening Star), theo G5 và SK-065 mục B bài 5.
+> Ô Sao Kim có ví dụ Việt Nam (Sao Mai) đứng cạnh tên tiếng Anh (Morning Star), theo G5 và SK-065 mục B bài 5.
 
 ### explore
 id: 1ea7c210-9229-431d-8f97-b0c4bbadd5e4
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -161,15 +166,13 @@ sentence.vi: Trái Đất và bảy hành tinh khác đi quanh Mặt Trời.
 image.brief: Dùng lại hình `explore_system` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`.
 image.alt.en: The Sun with planets on paths around it
 image.alt.vi: Mặt Trời và các hành tinh trên đường đi quanh nó
-examples.1.en: together, they make the Solar System
-examples.1.vi: tất cả cùng tạo thành hệ Mặt Trời
-examples.2.en: the four nearest are rocky planets
-examples.2.vi: bốn hành tinh gần nhất là hành tinh đá
-examples.3.en: planets make no light of their own
-examples.3.vi: hành tinh không tự phát sáng
-examples.4.en: really, they are far bigger and farther apart
-examples.4.vi: thật ra, chúng to hơn và xa nhau hơn rất nhiều
-> Câu của ô nhắc lại bài 2 (Trái Đất đi quanh Mặt Trời; ví dụ một: hệ Mặt Trời) và nói ý một (tám hành tinh). Ví dụ hai là ý hai, ví dụ ba là vế sau của ý một. Ví dụ bốn: luật 3 "không đúng tỉ lệ".
+examples.1.en: they only shine by sunlight
+examples.1.vi: chúng chỉ sáng nhờ ánh Mặt Trời
+examples.2.en: the four nearest have hard ground
+examples.2.vi: bốn hành tinh gần nhất có mặt đất cứng
+examples.3.en: really, they are far bigger and farther apart
+examples.3.vi: thật ra, chúng to hơn và xa nhau hơn rất nhiều
+> SK-144 (08/12): còn ba ví dụ (K15). Bỏ "together, they make the Solar System" (hệ Mặt Trời đã dạy ở bài 2, nằm ngay trong câu hỏi trục của bài 6). Ví dụ một là vế sau của ý một (không hành tinh nào tự phát sáng; nền của câu q6, K10). Ví dụ hai là ý hai, **tả trước**: mặt đất cứng; tên "hành tinh đá" đến ở ô Sao Hoả. Ví dụ ba: luật 3 "không đúng tỉ lệ". Câu của ô nhắc lại bài 2 và nói ý một (tám hành tinh).
 > Hình là mô hình giấy cắt `explore_system` của bài 2 (đĩa Mặt Trời giữa khung, tám dải quỹ đạo, bốn chấm trong nhỏ, bốn chấm ngoài to hơn, mỗi hành tinh một màu). Không vẽ hình mô hình thứ hai cho bài 5, 6. Đề xuất (ghi ở ticket): designer vẽ chấm Sao Mộc to nhất, chấm Sao Thổ thứ hai, để hình khớp câu q1, q5 bài 6; khoảng cách thu ngắn rất nhiều (ví dụ bốn nói điều này).
 > [CẦN KIỂM] Hành tinh sáng vì phản lại ánh Mặt Trời, không tự phát ra ánh sáng (chữ cho trẻ không dùng chữ "phản chiếu", để dành Discoverer #12 bài 7).
 
@@ -180,18 +183,16 @@ color: nau_dat
 sentence.en: Mercury is the nearest planet to the Sun.
 sentence.vi: Sao Thuỷ là hành tinh gần Mặt Trời nhất.
 image.brief: [ảnh] Sao Thuỷ chụp từ vũ trụ, thấy trọn quả cầu màu xám nâu đầy hố trên nền đen (ảnh ghép toàn cầu của tàu MESSENGER, NASA, phạm vi công cộng; chọn bản màu gần tự nhiên, không chọn bản màu tăng cường sặc sỡ); đọc dòng credit ở trang gốc; không có chữ, logo, huy hiệu. Món kệ `tray_mercury`, lựa chọn câu q1, q3, q4 và từ `mercury` dùng lại ảnh này. Từ khoá tìm ảnh (EN): Mercury planet MESSENGER global
-image.alt.en: A small grey planet covered in craters
+image.alt.en: A small grey planet covered in round holes
 image.alt.vi: Hành tinh nhỏ màu xám, đầy hố
-examples.1.en: the smallest planet
-examples.1.vi: hành tinh nhỏ nhất
-examples.2.en: grey and full of craters
-examples.2.vi: màu xám và đầy hố
-examples.3.en: almost no air around it
-examples.3.vi: gần như không có không khí bao quanh
-examples.4.en: very hot by day, freezing at night
-examples.4.vi: ban ngày rất nóng, ban đêm lạnh buốt
-> "Crater" · "hố" là từ core của bài 4 (SK-065 mục B bài 4); bài này dùng lại, không dạy lại.
-> [CẦN KIỂM] Sao Thuỷ là hành tinh nhỏ nhất; lớp khí bao quanh cực mỏng (gần như không có không khí); mặt ban ngày nóng khoảng bốn trăm ba mươi độ C, ban đêm lạnh khoảng âm một trăm tám mươi độ C. Chữ cho trẻ không có số.
+examples.1.en: grey rock full of holes, like the Moon
+examples.1.vi: đá xám đầy hố, giống Mặt Trăng
+examples.2.en: almost no air, like the Moon
+examples.2.vi: gần như không có không khí, giống Mặt Trăng
+examples.3.en: very hot by day, freezing at night
+examples.3.vi: ban ngày rất nóng, ban đêm lạnh buốt
+> SK-144 (08/12): quyết định `crater` (G bỏ `crater` khỏi bài 04): bài này nói bằng **lời thường "holes" · "hố", không in đậm, không `crater`** (K14 bài đã đủ ba: planet, rocky, rust). Ô tự nói "giống Mặt Trăng" hai lần, vì bài 04 mới không còn dạy hố và không khí của Mặt Trăng; câu q4 (so với Mặt Trăng) hỏi đúng hai điều này (K10). Bỏ "the smallest planet" (K15; số ví dụ ≤ 3).
+> [CẦN KIỂM] Sao Thuỷ là hành tinh nhỏ nhất (câu đã bỏ khỏi chữ trẻ đọc); lớp khí bao quanh cực mỏng (gần như không có không khí); mặt ban ngày nóng khoảng bốn trăm ba mươi độ C, ban đêm lạnh khoảng âm một trăm tám mươi độ C. Chữ cho trẻ không có số.
 
 #### group explore_venus
 label.en: Venus
@@ -202,15 +203,14 @@ sentence.vi: Mây dày phủ kín Sao Kim, hành tinh nóng nhất.
 image.brief: [ảnh] Sao Kim chụp từ vũ trụ, thấy trọn quả cầu phủ kín mây màu vàng kem nhạt, gần như không có nét gì trên mặt, nền đen (ảnh của tàu Mariner 10 hay tàu khác của NASA, phạm vi công cộng; ảnh của JAXA hay bản xử lý lại chỉ nhận khi trang gốc ghi PD hay CC BY); không chọn ảnh radar màu cam thấy núi (đó là mặt đất dưới mây, dễ làm bé hiểu sai); không có chữ, logo. Món kệ `tray_venus`, lựa chọn câu q1, q3, q4, q5 và từ `venus` dùng lại ảnh này. Từ khoá tìm ảnh (EN): Venus planet clouds Mariner 10
 image.alt.en: A planet wrapped in thick, pale clouds
 image.alt.vi: Hành tinh phủ kín mây dày, màu nhạt
-examples.1.en: hotter than Mercury, though farther away
-examples.1.vi: nóng hơn cả Sao Thuỷ, dù ở xa Mặt Trời hơn
+examples.1.en: farther than Mercury, yet hotter. Why?
+examples.1.vi: xa Mặt Trời hơn Sao Thuỷ mà nóng hơn. Vì sao?
 examples.2.en: its thick air keeps the heat in
 examples.2.vi: lớp không khí dày giữ hơi nóng lại
 examples.3.en: at dawn, people call it the Morning Star
 examples.3.vi: lúc rạng sáng, người ta gọi nó là Sao Mai
-examples.4.en: at dusk, it is the Evening Star
-examples.4.vi: lúc chập tối, người ta gọi nó là Sao Hôm
-> G5: tên Việt (Sao Mai, Sao Hôm) đứng cạnh tên Anh (Morning Star, Evening Star). Câu EN và VI mỗi bên dùng tên của tiếng mình; ý giống nhau. [Nghe thử] giọng EN đọc "Morning Star", "Evening Star".
+> G5: tên Việt (Sao Mai) đứng cạnh tên Anh (Morning Star). Câu EN và VI mỗi bên dùng tên của tiếng mình; ý giống nhau. [Nghe thử] giọng EN đọc "Morning Star".
+> SK-144 (08/12): bỏ ví dụ bốn "Evening Star · Sao Hôm" (K15 ≤ 3; câu q6 chỉ hỏi Sao Mai; từ `venus` vẫn nói "lúc rạng sáng và lúc chập tối"). Ví dụ một thành câu hỏi dẫn (K5), ví dụ hai trả lời.
 > Ví dụ hai là bằng chứng cho gợi ý câu q1 (xe đóng kín cửa ngoài nắng).
 > [CẦN KIỂM] Sao Kim là hành tinh nóng nhất (mặt đất khoảng bốn trăm sáu mươi lăm độ C) dù xa Mặt Trời hơn Sao Thuỷ, vì lớp khí rất dày, nhiều khí các-bon-níc, giữ nhiệt (hiệu ứng nhà kính). Sao Kim là vật sáng nhất trên trời đêm sau Mặt Trăng; chỉ thấy lúc gần sáng hay chập tối. Người Việt gọi Sao Kim lúc rạng sáng là Sao Mai, lúc chập tối là Sao Hôm.
 
@@ -236,20 +236,18 @@ examples.3.vi: chưa tìm thấy sự sống ở nơi nào khác
 label.en: Mars
 label.vi: Sao Hoả
 color: do_son
-sentence.en: Mars looks red because its rocks have rust.
-sentence.vi: Sao Hoả có màu đỏ vì đất đá ở đó có gỉ sắt.
+sentence.en: Mars looks red, like an old nail with rust.
+sentence.vi: Sao Hoả đỏ như chiếc đinh cũ bị gỉ sắt.
 image.brief: [ảnh] Sao Hoả chụp từ vũ trụ, thấy trọn quả cầu màu đỏ cam, có vùng sẫm, có thể thấy chỏm băng trắng ở một cực, nền đen (ảnh ghép của tàu Viking, NASA, phạm vi công cộng; hay ảnh Hubble ghi đúng CC BY 4.0 của ESA/Hubble); không có chữ, logo. Món kệ `tray_mars`, hình câu q2, lựa chọn câu q1, q3, q5, từ `mars` dùng lại ảnh này. Từ khoá tìm ảnh (EN): Mars planet globe Viking
 image.alt.en: A red-orange planet
 image.alt.vi: Hành tinh màu đỏ cam
-examples.1.en: red dust, like a rusty nail
-examples.1.vi: bụi đỏ, như chiếc đinh bị gỉ
+examples.1.en: its dust and rocks have rust
+examples.1.vi: bụi và đất đá ở đó có gỉ sắt
 examples.2.en: a cold, dry and dusty world
 examples.2.vi: một thế giới lạnh, khô và đầy bụi
-examples.3.en: ice at its top and bottom
-examples.3.vi: có băng ở hai đầu trên và dưới
-examples.4.en: old volcanoes and deep valleys
-examples.4.vi: có núi lửa đã tắt và thung lũng sâu
-> Ví dụ một nối từ `rust` với vật quen (đinh gỉ). Không ô nào nói tới tàu, xe tự hành (G2).
+examples.3.en: hard ground, like Earth: a rocky planet
+examples.3.vi: mặt đất cứng như Trái Đất: một hành tinh đá
+> SK-144 (08/12): **ô cuối trả lời câu hỏi trục** (K5): Sao Hoả cũng có mặt đất cứng, giống Trái Đất, nên là hành tinh đá; tên "hành tinh đá" đến sau ví dụ hai ô một (mặt đất cứng) và ví dụ một ô Sao Thuỷ ("grey rock", K3, K8). Câu chính đổi sang so sánh đinh gỉ (tả trước, "rust" sau, K3/K4); `rust` được nói rõ ở ví dụ một cho câu q2 (K10). Bỏ ví dụ "băng hai đầu" và "núi lửa đã tắt, thung lũng" (K15 ≤ 3; câu q5 không còn dùng "nước ở đó là băng"; thẻ `mars_card` vẫn nói núi lửa trong "Em có biết?"). Không ô nào nói tới tàu, xe tự hành (G2).
 > [CẦN KIỂM] Màu đỏ của Sao Hoả do ô-xít sắt (gỉ sắt) trong bụi và đất đá; Sao Hoả có chỏm băng ở hai cực; có núi lửa đã tắt (lớn nhất là Olympus Mons) và hẻm núi rất sâu (Valles Marineris). Chữ cho trẻ không nêu tên riêng.
 
 ### new_words
@@ -303,10 +301,10 @@ image.alt.vi: Hành tinh vàng nhạt có vành đai rộng
 label.en: Mercury
 label.vi: Sao Thuỷ
 group: tray_rocky_group
-feedback.en: Grey and full of craters. Is it solid rock?
+feedback.en: Grey and full of holes. Is it solid rock?
 feedback.vi: Màu xám, đầy hố. Nó có phải đá rắn không?
 image.brief: Dùng lại hình `explore_mercury`. Từ khoá tìm ảnh (EN): Mercury planet MESSENGER global
-image.alt.en: A small grey planet covered in craters
+image.alt.en: A small grey planet covered in round holes
 image.alt.vi: Hành tinh nhỏ màu xám, đầy hố
 
 #### item tray_moon
@@ -390,8 +388,8 @@ image.alt.en: Sand dunes in a dry desert
 image.alt.vi: Đồi cát giữa sa mạc khô
 hint.en: Think of a shut car sitting in the sun.
 hint.vi: Em nghĩ tới chiếc xe đóng kín cửa đỗ ngoài nắng nhé.
-explanation_correct.en: The thick air on Venus keeps the heat in.
-explanation_correct.vi: Lớp không khí dày trên Sao Kim giữ hơi nóng lại.
+explanation_correct.en: Like a shut car, Venus's thick air traps heat.
+explanation_correct.vi: Như chiếc xe đóng kín cửa, lớp không khí dày của Sao Kim giữ nóng.
 explanation_wrong.en: Venus is hottest. Its thick air traps the heat.
 explanation_wrong.vi: Sao Kim nóng nhất. Lớp không khí dày giữ hơi nóng lại.
 > DOK 1: nhớ lại câu ô Sao Kim. Sao Thuỷ là bẫy mạnh (gần Mặt Trời nhất). Hình câu hỏi là một nơi nóng trên Trái Đất, không phải hành tinh nào trong ba lựa chọn.
@@ -404,7 +402,7 @@ feedback.vi: Sao Thuỷ gần nhất, nhưng ban đêm hơi nóng thoát đi h�
 label.en: Mercury
 label.vi: Sao Thuỷ
 image.brief: Dùng lại hình `explore_mercury`. Từ khoá tìm ảnh (EN): Mercury planet MESSENGER global
-image.alt.en: A small grey planet covered in craters
+image.alt.en: A small grey planet covered in round holes
 image.alt.vi: Hành tinh nhỏ màu xám, đầy hố
 
 #### option q1_venus
@@ -484,12 +482,12 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
 image.alt.en: Earth seen from space
 image.alt.vi: Trái Đất nhìn từ vũ trụ
-hint.en: Think of the four planets nearest the Sun.
-hint.vi: Em nghĩ tới bốn hành tinh gần Mặt Trời nhất nhé.
-explanation_correct.en: Mercury, Venus and Mars are rocky, like Earth.
-explanation_correct.vi: Sao Thuỷ, Sao Kim và Sao Hoả bằng đá, giống Trái Đất.
-explanation_wrong.en: Mercury, Venus and Mars are rocky planets near the Sun.
-explanation_wrong.vi: Sao Thuỷ, Sao Kim, Sao Hoả là hành tinh đá gần Mặt Trời.
+hint.en: Check two things: planet, and hard ground.
+hint.vi: Em kiểm hai điều: là hành tinh, và có mặt đất cứng nhé.
+explanation_correct.en: These planets have hard ground, so they are rocky.
+explanation_correct.vi: Các hành tinh này có mặt đất cứng, nên là hành tinh đá.
+explanation_wrong.en: Mercury, Venus and Mars are planets with hard ground.
+explanation_wrong.vi: Sao Thuỷ, Sao Kim và Sao Hoả là hành tinh có mặt đất cứng.
 > DOK 2: phân loại năm vật theo hai điều cùng lúc (là hành tinh, và bằng đá). **Ba** đáp án đúng. Hai bẫy: Mặt Trăng (bằng đá, không phải hành tinh), Sao Mộc (hành tinh, không bằng đá). Hình câu hỏi là Trái Đất, một hành tinh đá không có trong các lựa chọn.
 
 #### option q3_mercury
@@ -497,13 +495,13 @@ correct: true
 label.en: Mercury
 label.vi: Sao Thuỷ
 image.brief: Dùng lại hình `explore_mercury`. Từ khoá tìm ảnh (EN): Mercury planet MESSENGER global
-image.alt.en: A small grey planet covered in craters
+image.alt.en: A small grey planet covered in round holes
 image.alt.vi: Hành tinh nhỏ màu xám, đầy hố
 
 #### option q3_jupiter
 correct: false
-feedback.en: Jupiter is a huge planet, far past Mars.
-feedback.vi: Sao Mộc là hành tinh rất lớn, ở xa hơn Sao Hoả.
+feedback.en: Jupiter is far past Mars. Only four have hard ground.
+feedback.vi: Sao Mộc ở xa hơn Sao Hoả. Chỉ bốn hành tinh gần có mặt đất cứng.
 label.en: Jupiter
 label.vi: Sao Mộc
 image.brief: Dùng lại hình `tray_jupiter`. Từ khoá tìm ảnh (EN): Jupiter Great Red Spot Cassini
@@ -546,14 +544,15 @@ prompt.vi: Hành tinh nào giống Mặt Trăng nhất?
 image.brief: Dùng lại hình `q1_moon` ở bài `he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam`. Từ khoá tìm ảnh (EN): full moon sharp black sky NASA
 image.alt.en: A bright full Moon in a black sky
 image.alt.vi: Trăng tròn sáng trên nền trời đen
-hint.en: Compare the colour, the craters and the air.
+hint.en: Compare the colour, the holes and the air.
 hint.vi: Em so màu, số hố và không khí nhé.
-explanation_correct.en: Like the Moon, Mercury has craters and almost no air.
+explanation_correct.en: Like the Moon, Mercury has holes and almost no air.
 explanation_correct.vi: Giống Mặt Trăng, Sao Thuỷ có nhiều hố và gần như không có không khí.
-explanation_wrong.en: Mercury is grey and full of craters, like the Moon.
-explanation_wrong.vi: Sao Thuỷ màu xám, đầy hố, giống Mặt Trăng.
+explanation_wrong.en: Mercury is grey rock with holes, like the Moon.
+explanation_wrong.vi: Sao Thuỷ là đá xám có nhiều hố, giống Mặt Trăng.
 > DOK 2: so sánh theo ba nét (màu, hố, không khí), nối ô Sao Thuỷ với điều bé học ở bài 4 (Mặt Trăng có nhiều hố, không có không khí). Hình câu hỏi là Mặt Trăng (vật để so). Không đưa Sao Hoả vào lựa chọn vì Sao Hoả cũng có hố.
-> [CẦN KIỂM] Mặt Trăng và Sao Thuỷ đều đầy hố, gần như không có không khí (bài 4 dạy Mặt Trăng "không có không khí").
+> SK-144 (08/12): K10, ô Sao Thuỷ ("grey rock full of holes, like the Moon", "almost no air, like the Moon") nói đủ ba nét câu hỏi cần; bài 04 mới không còn dạy hố, không khí của Mặt Trăng nên câu **không dựa vào bài 04**. Hình câu hỏi giữ (ảnh trăng tròn).
+> [CẦN KIỂM] Mặt Trăng và Sao Thuỷ đều đầy hố, gần như không có không khí.
 
 #### option q4_venus
 correct: false
@@ -570,7 +569,7 @@ correct: true
 label.en: Mercury
 label.vi: Sao Thuỷ
 image.brief: Dùng lại hình `explore_mercury`. Từ khoá tìm ảnh (EN): Mercury planet MESSENGER global
-image.alt.en: A small grey planet covered in craters
+image.alt.en: A small grey planet covered in round holes
 image.alt.vi: Hành tinh nhỏ màu xám, đầy hố
 
 #### option q4_earth
@@ -595,16 +594,16 @@ image.alt.en: A small pond with lotus leaves
 image.alt.vi: Cái ao nhỏ có lá sen
 hint.en: Pond water must not freeze or boil away.
 hint.vi: Nước ao không được đóng băng, cũng không được bốc hơi hết.
-explanation_correct.en: Only Earth has ponds, seas and living things.
-explanation_correct.vi: Chỉ Trái Đất có ao, có biển và có sự sống.
-explanation_wrong.en: Earth is the only planet with ponds and seas.
-explanation_wrong.vi: Trái Đất là hành tinh duy nhất có ao và biển.
+explanation_correct.en: Not too hot or cold, Earth has seas and ponds.
+explanation_correct.vi: Không quá nóng hay quá lạnh, Trái Đất có biển và có ao.
+explanation_wrong.en: Venus is too hot and Mars too cold for ponds.
+explanation_wrong.vi: Sao Kim quá nóng, Sao Hoả quá lạnh để có ao.
 > DOK 2: áp ý ba vào một vật quen (cái ao), không hỏi lại câu ô Trái Đất. Gợi ý là cách nghĩ (nước phải không quá lạnh, không quá nóng), nối ví dụ hai ô Trái Đất, ô Sao Kim, ô Sao Hoả; không trỏ ô Trái Đất (câu của ô đó là phán quyết).
 
 #### option q5_mars
 correct: false
-feedback.en: Mars is cold and dry. Its water is ice.
-feedback.vi: Sao Hoả lạnh và khô. Nước ở đó là băng.
+feedback.en: Mars is cold and dry, too cold for a pond.
+feedback.vi: Sao Hoả lạnh và khô, quá lạnh để có ao.
 label.en: Mars
 label.vi: Sao Hoả
 image.brief: Dùng lại hình `explore_mars`. Từ khoá tìm ảnh (EN): Mars planet globe Viking
@@ -654,8 +653,8 @@ hint.en: Remember the name for the bright light at dawn.
 hint.vi: Em nhớ lại người ta gọi chấm sáng lúc rạng sáng là gì nhé.
 explanation_correct.en: The Morning Star is Venus, a planet lit by sunlight.
 explanation_correct.vi: Sao Mai là Sao Kim, một hành tinh sáng nhờ ánh Mặt Trời.
-explanation_wrong.en: It is Venus, a planet, not a real star.
-explanation_wrong.vi: Đó là Sao Kim, một hành tinh, không phải ngôi sao thật.
+explanation_wrong.en: It is Venus. A planet shines only by sunlight.
+explanation_wrong.vi: Đó là Sao Kim. Hành tinh chỉ sáng nhờ ánh Mặt Trời.
 feedback_true.en: Some bright lights in the sky are planets.
 feedback_true.vi: Có những chấm sáng trên trời là hành tinh.
 > DOK 3: bắt lỗi một lời nói trong tình huống bé tự thấy được (trời rạng sáng). Bé phải ghép ba điều: chấm sáng lúc rạng sáng là Sao Mai (ô Sao Kim, ví dụ ba), Sao Mai là Sao Kim, mà Sao Kim là hành tinh không tự phát sáng (ô một, ví dụ ba). Tên "Sao Mai", "Morning Star" có chữ "sao", "star", chính là chỗ sinh ra ý sai; gợi ý trỏ đúng cái tên ấy, không nói đáp án.
@@ -698,6 +697,7 @@ example.vi: Đinh sắt cũ bị gỉ, có màu nâu đỏ.
 image.brief: Dùng lại hình `q2_rust`. Từ khoá tìm ảnh (EN): rusty iron nails close up
 image.alt.en: Old iron nails with red-brown rust
 image.alt.vi: Đinh sắt cũ phủ gỉ nâu đỏ
+> SK-144 (08/12): K14 tay = 3 (planet, rocky, rust). `crater` không dạy ở bài này (xem ô Sao Thuỷ); Mặt Trăng, Solar System, volcano, granite, crust là từ đã học (bài 02, 04, *Bề mặt Trái Đất*, *Đá và đất*). Tên hành tinh là từ `extra`, không hỏi đánh vần.
 > Ba từ core, trong giới hạn Discoverer (ba tới bốn). "Rust" là từ thứ ba content-editor chọn (ticket để ngỏ một hay hai từ): vật quen, có hình, giải thích được màu của Sao Hoả.
 
 ### mercury
@@ -705,10 +705,10 @@ id: 0fbc29f7-ecdb-466e-8212-e9260ac9f640
 tier: extra
 term.en: Mercury
 term.vi: Sao Thuỷ
-example.en: Mercury is the smallest planet.
-example.vi: Sao Thuỷ là hành tinh nhỏ nhất.
+example.en: Mercury is the nearest planet to the Sun.
+example.vi: Sao Thuỷ là hành tinh gần Mặt Trời nhất.
 image.brief: Dùng lại hình `explore_mercury`. Từ khoá tìm ảnh (EN): Mercury planet MESSENGER global
-image.alt.en: A small grey planet covered in craters
+image.alt.en: A small grey planet covered in round holes
 image.alt.vi: Hành tinh nhỏ màu xám, đầy hố
 > [CẦN KIỂM] Sao Thuỷ là hành tinh nhỏ nhất (từ năm 2006, khi Diêm Vương thành hành tinh lùn).
 
@@ -777,7 +777,7 @@ image.alt.vi: Ngọn núi lửa tròn khổng lồ nhìn từ trên cao
   - kéo Mercury, Venus, Earth, Mars vào Rocky planet; The Moon, Jupiter, Twinkling stars vào Not a rocky planet → `done`;
   - kéo The Moon vào Rocky planet → thẻ bật lại, hiện `feedback` "It is rock, but what does it go around?".
 - **Số từ EN trên một màn:** Học khoảng hai mươi chín từ (mục tiêu 7, hướng dẫn 3, năm nhãn 6, câu dài nhất 8, ô Từ mới 5). Quiz nhiều chữ nhất: q6 (khoảng hai mươi lăm từ cả màn), q3 (khoảng hai mươi từ).
-- **Từ EN có thể ngoài Starters/Movers:** planet, rocky, rust, Mercury, Venus, Mars, Jupiter, crater, crust, dawn, dusk, Morning Star, Evening Star, nearest, freezing, volcano, valleys, circle (động từ). Nghe thử giọng EN đọc "Morning Star", "Evening Star"; giọng VI đọc "Sao Thuỷ", "Sao Mai", "Sao Hôm".
+- **Từ EN có thể ngoài Starters/Movers:** planet, rocky, rust, Mercury, Venus, Mars, Jupiter, crust, dawn, dusk, Morning Star, Evening Star, nearest, freezing, volcano, valleys, circle (động từ). Nghe thử giọng EN đọc "Morning Star", "Evening Star"; giọng VI đọc "Sao Thuỷ", "Sao Mai", "Sao Hôm".
 - **Chính tả Anh:** "colour" (q2, q4).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—".
 - **Bộ thẻ:** `set: solar_system` (bộ mới, SK-065 Quyết định 6; ios-dev thêm khoá `collectible.set.solar_system`).
