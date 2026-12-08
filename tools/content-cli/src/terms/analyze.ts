@@ -4,8 +4,11 @@
 //   other strange words: EN words of any child-facing text that are not common, not candidates,
 //     not proper names, and not seen before.
 // "Seen" = the word (same stem) appeared anywhere in the EN text of an earlier lesson, not only as a term.
+//   Exception (SK-149, phrase rule only): a word of a multi-word phrase counts as seen only when an earlier lesson
+//   TAUGHT it (Học / Đọc text, example, fact, label; Từ vựng; bold), not when it only passed in a wrong choice,
+//   feedback, hint, explanation, title or question.
 import type { ParsedMd } from "../markdown/syntax.ts";
-import { termMentions, textItems, type TermMention, type TermSource, type TextItem } from "./collect.ts";
+import { boldPhrases, termMentions, textItems, type TermMention, type TermSource, type TextItem } from "./collect.ts";
 import { isProperName, midSentence, phraseKeys, stemOf, tokenize, type WordLists } from "./words.ts";
 
 /** Text of everything the group has shown so far, as stem keys: " star | form gas | ". Phrase test = substring. */
@@ -13,6 +16,8 @@ export class SeenText {
   private text = " ";
   /** Stem keys alone: a one-word question (most of them) and the quick "no" for a phrase need no scan of `text`. */
   private readonly words = new Set<string>();
+  /** SK-149: stem keys of what earlier lessons taught (TextItem.taught) or wrote in bold. */
+  private readonly taught = new Set<string>();
 
   /** Adds the EN text of one lesson (items are separated so a phrase never spans two fields). */
   add(items: readonly TextItem[]): void {
@@ -20,12 +25,14 @@ export class SeenText {
       const keys = phraseKeys(item.text);
       for (const key of keys) this.words.add(key);
       this.text += `${keys.join(" ")} | `;
+      if (item.taught) for (const key of keys) this.taught.add(key);
+      for (const phrase of boldPhrases(item.raw)) for (const key of phraseKeys(phrase)) this.taught.add(key);
     }
   }
 
-  /** One word (stem key) written before, anywhere. */
-  hasWord(key: string): boolean {
-    return this.words.has(key);
+  /** One word (stem key) taught or written in bold before (not merely seen in a choice, feedback, hint…). */
+  hasTaughtWord(key: string): boolean {
+    return this.taught.has(key);
   }
 
   /** Every word of the phrase, in that order, written before. */
@@ -53,8 +60,8 @@ export type LessonTerms = {
   /** Candidates that were seen before (listed for the reader, not counted). */
   alreadySeen: Candidate[];
   /**
-   * SK-145: multi-word candidates not counted because every word is plain (common / non-concept) or seen in an
-   * earlier lesson, and the lesson neither lists the phrase under Từ vựng nor writes it in bold.
+   * SK-145: multi-word candidates not counted because every word is plain (common / non-concept) or taught in an
+   * earlier lesson (SK-149: taught, not merely seen), and the lesson neither lists the phrase under Từ vựng nor writes it in bold.
    */
   compoundSeen: Candidate[];
   /** Words dropped from the count because every word is common or non-concept. */
@@ -71,8 +78,12 @@ function firstLine(keys: readonly string[], itemKeys: { line: number; padded: st
   return itemKeys.find((item) => item.padded.includes(needle))?.line ?? fallback;
 }
 
-/** Leading and trailing plain words dropped: "more continents" -> "continents"; all plain -> []. */
-function trimCommon(phrase: string, lists: WordLists): { keys: string[]; text: string } {
+/**
+ * Leading and trailing plain words dropped: "more continents" -> "continents"; all plain -> [].
+ * `whole`: set when a plain word at the end was dropped ("Shooting star" -> "Shooting"): the label read as one
+ * phrase, leading plain words dropped, trailing kept (SK-149).
+ */
+function trimCommon(phrase: string, lists: WordLists): { keys: string[]; text: string; whole?: { keys: string[]; text: string } } {
   const plain = (key: string) => lists.common.has(key) || lists.nonConcept.has(key);
   const tokens = tokenize(phrase);
   const keys = tokens.map((token) => stemOf(token.word));
@@ -80,7 +91,9 @@ function trimCommon(phrase: string, lists: WordLists): { keys: string[]; text: s
   let to = keys.length;
   while (from < to && plain(keys[from]!)) from++;
   while (to > from && plain(keys[to - 1]!)) to--;
-  return { keys: keys.slice(from, to), text: from < to ? phrase.slice(tokens[from]!.index, tokens[to - 1]!.end) : "" };
+  const text = from < to ? phrase.slice(tokens[from]!.index, tokens[to - 1]!.end) : "";
+  const whole = to < keys.length && from < to ? { keys: keys.slice(from), text: phrase.slice(tokens[from]!.index, tokens.at(-1)!.end) } : undefined;
+  return { keys: keys.slice(from, to), text, whole };
 }
 
 /**
@@ -105,19 +118,20 @@ export function isProperPhrase(keys: readonly string[], items: readonly TextItem
 }
 
 /**
- * SK-145: a phrase of 2+ words whose every word is plain or already seen is not a new term, unless the lesson
+ * SK-145: a phrase of 2+ words whose every word is plain or already taught (SK-149) is not a new term, unless the lesson
  * teaches it (Từ vựng) or marks it in bold ("rain shadow", "climate zone" stay counted; "earthquake waves" in
  * running text does not).
  */
 export function isSeenCompound(keys: readonly string[], sources: ReadonlySet<TermSource>, seen: SeenText, lists: WordLists): boolean {
   if (keys.length < 2 || sources.has("bold") || sources.has("vocab")) return false;
-  return keys.every((key) => lists.common.has(key) || lists.nonConcept.has(key) || seen.hasWord(key));
+  return keys.every((key) => lists.common.has(key) || lists.nonConcept.has(key) || seen.hasTaughtWord(key));
 }
 
 export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): LessonTerms {
   const items = textItems(doc);
   const itemKeys = items.map((item) => ({ line: item.line, padded: ` ${phraseKeys(item.text).join(" ")} ` }));
-  const merged = new Map<string, { mention: TermMention; sources: Set<TermSource> }>();
+  // `whole`: the label a fragment came from ("Shooting star") while every mention of the id is such a fragment.
+  const merged = new Map<string, { mention: TermMention; sources: Set<TermSource>; whole?: { keys: string[]; text: string } }>();
   const ignored: string[] = [];
   for (const mention of termMentions(doc)) {
     // A label ("More continents", "Old volcanoes") is title case and often carries plain words around the term.
@@ -127,11 +141,14 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
       ignored.push(mention.phrase);
       continue;
     }
+    const whole = trimmed?.whole;
     if (trimmed) mention.phrase = trimmed.text;
     const id = keys.join(" ");
     const known = merged.get(id);
-    if (known) known.sources.add(mention.source);
-    else merged.set(id, { mention, sources: new Set([mention.source]) });
+    if (known) {
+      known.sources.add(mention.source);
+      if (!whole) known.whole = undefined;
+    } else merged.set(id, { mention, sources: new Set([mention.source]), whole });
   }
 
   // "clusters" next to "galaxy cluster", "dwarf" next to "white dwarf": one concept, the longer phrase keeps it.
@@ -142,6 +159,18 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
     if (!longer) continue;
     for (const source of entry.sources) longer[1].sources.add(source);
     merged.delete(id);
+  }
+
+  // SK-149: a word left over from "Shooting star" and written nowhere else is not a term of its own: the label is,
+  // and it joins the same phrase written in bold or under Từ vựng. A word seen before stays "đã gặp" as it was.
+  for (const [id, entry] of [...merged]) {
+    const { whole } = entry;
+    if (!whole || seen.has(id.split(" "))) continue;
+    merged.delete(id);
+    const wholeId = whole.keys.join(" ");
+    const known = merged.get(wholeId);
+    if (known) for (const source of entry.sources) known.sources.add(source);
+    else merged.set(wholeId, { mention: { ...entry.mention, phrase: whole.text }, sources: entry.sources });
   }
 
   const candidates: Candidate[] = [];

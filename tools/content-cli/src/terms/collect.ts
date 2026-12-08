@@ -18,6 +18,11 @@ export type TextItem = {
   text: string;
   /** The raw value (with **bold**), for the bold scan. */
   raw: string;
+  /**
+   * SK-149: part of what the lesson teaches (a Học / Đọc text, example, fact or label; any Từ vựng text), as opposed to
+   * a Quiz choice, feedback, hint, explanation, alt or note. Bold words are taught wherever they stand (see SeenText).
+   */
+  taught: boolean;
 };
 
 /** A card or group label of at most this many words is a word card (a term source); longer ones are sentence cards. */
@@ -26,7 +31,12 @@ export const WORD_CARD_MAX_WORDS = 2;
 export type TermSource = "bold" | "vocab" | "label";
 export type TermMention = { phrase: string; line: number; source: TermSource };
 
+/** Learn fields a child is taught from; `prompt`, `title` and `stop.question` ask or head, they do not teach. */
+const TAUGHT_LEARN_FIELD = /^(text|sentence|fact|label)\.en$|^examples\.\d+\.en$/;
+
 const EN_FIELD = /(^|\.)en$/;
+/** Parts of a label that lists several words: "Sunrise, sunset", "Rain; snow", "Hot · cold". */
+const LABEL_SEPARATOR = /\s*[,;·]\s*/u;
 const NOT_CHILD_TEXT = /(^|\.)(alt|brief|image|background_image)(\.|$)/;
 const BOLD = /\*\*([^*]+)\*\*(?:\{[a-z0-9_]+\})?/g;
 
@@ -56,7 +66,8 @@ export function textItems(doc: ParsedMd): TextItem[] {
     for (const { fields } of fieldsOf(section)) {
       for (const field of fields) {
         if (!EN_FIELD.test(field.name) || NOT_CHILD_TEXT.test(field.name) || field.value === "") continue;
-        items.push({ line: field.line, section: section.heading, field: field.name, text: plainText(field.value), raw: field.value });
+        const taught = section.spec.kind === "vocab" || (section.spec.kind === "learn" && TAUGHT_LEARN_FIELD.test(field.name));
+        items.push({ line: field.line, section: section.heading, field: field.name, text: plainText(field.value), raw: field.value, taught });
       }
     }
   }
@@ -84,7 +95,10 @@ export function termMentions(doc: ParsedMd): TermMention[] {
         const label = fields.find((field) => field.name === "label.en" && field.value !== "");
         // Only a word card: a longer label is a sentence card ("In front: the star dims"), read as text, not a term.
         const phrase = label ? plainText(label.value).trim() : "";
-        if (phrase !== "" && phrase.split(/\s+/).length <= WORD_CARD_MAX_WORDS) out.push({ phrase, line: label!.line, source: "label" });
+        // SK-149: "Sunrise, sunset" is two word cards on one tile: one mention per part, never a phrase with a comma.
+        if (phrase !== "" && phrase.split(/\s+/).length <= WORD_CARD_MAX_WORDS) {
+          for (const part of phrase.split(LABEL_SEPARATOR)) if (part !== "") out.push({ phrase: part, line: label!.line, source: "label" });
+        }
       }
     }
   }

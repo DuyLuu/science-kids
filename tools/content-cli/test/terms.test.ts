@@ -16,7 +16,7 @@ import { CLI_ROOT } from "./helpers.ts";
 const lists = loadWordLists();
 
 /** A small Scientist-style lesson: bold terms in the passage, a vocabulary list, a Chơi card. */
-function lessonMd(opts: { read: string[]; vocab?: string[]; cards?: string[]; quiz?: string[]; notes?: string[] }): string {
+function lessonMd(opts: { read: string[]; vocab?: string[]; cards?: string[]; quiz?: string[]; quizFeedback?: string[]; notes?: string[] }): string {
   const lines = ["---", "id: x", "---", "", "## Tiêu đề", "en: A lesson", "vi: Bài", "", "## Đọc", ...(opts.notes ?? []).map((note) => `> ${note}`), "", "### read", "type: read_passage"];
   opts.read.forEach((text, i) => lines.push("", `#### paragraph p${i + 1}`, `text.en: ${text}`, `text.vi: Chữ ${i + 1}`));
   if (opts.cards) {
@@ -25,7 +25,10 @@ function lessonMd(opts: { read: string[]; vocab?: string[]; cards?: string[]; qu
   }
   if (opts.quiz) {
     lines.push("", "## Quiz");
-    opts.quiz.forEach((prompt, i) => lines.push("", `### q${i + 1}`, `prompt.en: ${prompt}`, `prompt.vi: Câu ${i + 1}`));
+    opts.quiz.forEach((prompt, i) => {
+      lines.push("", `### q${i + 1}`, `prompt.en: ${prompt}`, `prompt.vi: Câu ${i + 1}`);
+      if (opts.quizFeedback?.[i]) lines.push(`feedback.en: ${opts.quizFeedback[i]}`, `feedback.vi: Đúng ${i + 1}`);
+    });
   }
   lines.push("", "## Từ vựng");
   for (const term of opts.vocab ?? []) lines.push("", `### ${term.replace(/\s+/g, "_")}`, "tier: core", `term.en: ${term}`, "term.vi: từ");
@@ -138,6 +141,76 @@ describe("analyze: cụm nhiều từ mà từ nào cũng đã gặp (SK-145)", 
   test("từ lẻ không bị ảnh hưởng: một từ chưa gặp vẫn tính", () => {
     const terms = group({ read: ["A **tsunami** is a big wave."] });
     assert.deepEqual(terms.candidates.map((c) => c.term), ["tsunami"]);
+  });
+});
+
+describe("analyze: nhãn có dấu phẩy, từ lẻ cạnh cụm, 'đã gặp' của luật cụm (SK-149)", () => {
+  // Không phụ thuộc mục cụm trong data/non-concept-words-en.txt (vd 'shooting star'): dùng danh sách không có cụm nào.
+  const isolated = { ...lists, nonConceptPhrases: new Set<string>() };
+  const one = (opts: Parameters<typeof lessonMd>[0]) => analyzeLesson(parse(lessonMd(opts)), new SeenText(), isolated);
+  const second = (first: Parameters<typeof lessonMd>[0], next: Parameters<typeof lessonMd>[0]) => {
+    const row = (order: number, o: Parameters<typeof lessonMd>[0]) => ({ group: "discoverer", topicSlug: "t", topicOrder: 1, topicRank: 1, lessonOrder: order, file: `/x/0${order}-a.md`, doc: parse(lessonMd(o), `0${order}-a.md`) });
+    return analyzeGroup([row(1, first), row(2, next)], lists)[1]!.terms;
+  };
+
+  test("nhãn 'Sunrise, sunset' ra hai ứng viên, không ứng viên nào có dấu phẩy", () => {
+    const terms = one({ read: ["The day starts."], cards: ["Sunrise, sunset"] });
+    assert.deepEqual(terms.candidates.map((c) => c.term), ["sunrise", "sunset"]);
+    assert.ok(termMentions(parse(lessonMd({ read: ["x"], cards: ["Sunrise, sunset"] }))).every((m) => !m.phrase.includes(",")));
+  });
+  test("một từ không đếm hai lần: nhãn có dấu phẩy cộng khối từ vựng cùng từ", () => {
+    const terms = one({ read: ["The day starts."], cards: ["Sunrise, sunset"], vocab: ["sunrise"] });
+    assert.deepEqual(terms.candidates.map((c) => c.term).sort(), ["sunrise", "sunset"]);
+  });
+  test("nhãn dài hơn hai từ vẫn là thẻ câu, không tách", () => {
+    assert.deepEqual(termMentions(parse(lessonMd({ read: ["x"], cards: ["Sunrise, sunset, noon"] }))).filter((m) => m.source === "label"), []);
+  });
+
+  test("'Shooting star' không sinh 'shooting' riêng: đếm một lần, dưới tên cả nhãn", () => {
+    const terms = one({ read: ["Rocks glow."], cards: ["Shooting star"] });
+    assert.deepEqual(terms.candidates.map((c) => c.term), ["shooting star"]);
+  });
+  test("'shooting' in đậm hoặc là nhãn một từ ở chỗ khác vẫn đếm riêng", () => {
+    const bold = one({ read: ["A **shooting** light."], cards: ["Shooting star"] });
+    assert.deepEqual(bold.candidates.map((c) => c.term), ["shooting"]);
+    const alone = one({ read: ["Rocks glow."], cards: ["Shooting star", "Shooting"] });
+    assert.deepEqual(alone.candidates.map((c) => c.term), ["shooting"]);
+  });
+  test("nhãn cùng cụm in đậm thì gộp một ứng viên, không đếm cả 'shooting' lẫn 'shooting star'", () => {
+    const terms = one({ read: ["A **shooting star** glows."], cards: ["Shooting star"], vocab: ["shooting star"] });
+    assert.deepEqual(terms.candidates.map((c) => c.term), ["shooting star"]);
+    assert.deepEqual([...terms.candidates[0]!.sources].sort(), ["bold", "label", "vocab"]);
+  });
+  test("tên cả nhãn là khoá: ghi 'shooting star' vào non-concept-words thì bỏ qua", () => {
+    const withPhrase = { ...lists, nonConceptPhrases: new Set(["shoot star"]) };
+    const terms = analyzeLesson(parse(lessonMd({ read: ["Rocks glow."], cards: ["Shooting star"] })), new SeenText(), withPhrase);
+    assert.deepEqual(terms.candidates, []);
+    assert.deepEqual(terms.ignored, ["Shooting star"]);
+  });
+  test("nhãn 'More continents' vẫn rút gọn còn 'continents' (từ thường đứng đầu)", () => {
+    const terms = one({ read: ["Land is big."], cards: ["More continents"] });
+    assert.deepEqual(terms.candidates.map((c) => c.term), ["continents"]);
+  });
+
+  const first = { read: ["An earthquake makes a hum."], quiz: ["What shakes?"], quizFeedback: ["A seismic wave."] };
+  test("cụm có một từ chỉ gặp ở feedback bài trước vẫn tính", () => {
+    const terms = second(first, { read: ["Ground moves."], cards: ["Seismic hum"] });
+    assert.deepEqual(terms.candidates.map((c) => c.term), ["seismic hum"]);
+    assert.deepEqual(terms.compoundSeen, []);
+  });
+  test("cụm có mọi từ gặp ở phần Đọc bài trước vẫn bỏ", () => {
+    const terms = second(first, { read: ["Ground moves."], cards: ["Earthquake hum"] });
+    assert.deepEqual(terms.candidates, []);
+    assert.deepEqual(terms.compoundSeen.map((c) => c.term), ["earthquake hum"]);
+  });
+  test("từ in đậm ở bài trước (ngoài phần Đọc) cũng là đã dạy", () => {
+    const terms = second({ read: ["A hum is a sound."], quiz: ["What is a **seismic** wave?"] }, { read: ["Ground moves."], cards: ["Seismic hum"] });
+    assert.deepEqual(terms.compoundSeen.map((c) => c.term), ["seismic hum"]);
+  });
+  test("luật từ lẻ không đổi: từ chỉ gặp ở feedback vẫn là 'đã gặp'", () => {
+    const terms = second(first, { read: ["Ground moves."], cards: ["Seismic"] });
+    assert.deepEqual(terms.candidates, []);
+    assert.deepEqual(terms.alreadySeen.map((c) => c.term), ["seismic"]);
   });
 });
 
