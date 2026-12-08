@@ -26,14 +26,16 @@ vi: Em giải thích được vì sao con vật sinh sản chậm cần lâu nh�
 > G5: ví dụ khắp thế giới (chuột, ếch, chim sẻ, hươu đỏ, voi, hải âu lớn, cây sồi, cá hồi; vẹt Ka-ka-pô ở thẻ thưởng). Không thí nghiệm (chủ đề đã có bài 6).
 
 ## Ý chính
-1.en: Some animals have many young each year; others have only a few.
-1.vi: Có con vật mỗi năm sinh rất nhiều con; có con vật chỉ sinh vài con.
+1.en: Mice have many young each year, but elephants have few.
+1.vi: Chuột mỗi năm có rất nhiều con, nhưng voi chỉ có ít con.
 2.en: Animals that breed slowly take many years to replace any losses.
 2.vi: Con vật sinh sản chậm cần nhiều năm mới bù lại số con bị mất.
-3.en: So when numbers fall, slow breeders take longest to recover.
-3.vi: Vì vậy khi số lượng giảm, loài sinh sản chậm cần lâu nhất để hồi lại.
-> Từ cụ thể tới trừu tượng: so số con (chuột, ếch với voi, hải âu) → bù lại số con mất cần bao lâu (quần thể) → quy luật: sinh sản chậm thì dễ bị tổn thương. Câu EN mười hai, mười một, mười từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points`): ý một ↔ đoạn một (trùng nguyên câu); ý hai ↔ đoạn ba (trùng nguyên câu); ý ba ↔ đoạn bốn (trùng nguyên câu). Đoạn hai ("Other animals have very few young.") chung với ý một ba từ (animal, few, young), ít hơn đoạn một; đoạn năm chung với ý ba một từ (slow).
+3.en: If young grow up slowly, numbers fall and animals are easily hurt.
+3.vi: Nếu con non lớn chậm, số lượng giảm và con vật dễ bị tổn thương.
+> Từ cụ thể tới trừu tượng: so số con (chuột với voi) → bù lại số con mất cần bao lâu → vì sao con non lớn chậm thì dễ bị tổn thương. Câu EN mười, mười một (ý hai, giữ), mười hai từ; không thuật ngữ trong ý chính. SK-143 vòng 3: ý một bỏ dấu `;` và thêm "mice, elephants" (ghép ý hiệu cao hơn); ý ba không còn lặp ý hai ("grow back" nay ở ý hai: "replace losses").
+> K1–K16 (SK-143, 08/12): bậc viết lại chữ (nặng trượt K1, K3, K4, K5, K8 ở lời đọc và ý chính cũ; luật xếp dựng lại, nhưng không đổi thứ tự đoạn, Chơi, lựa chọn, ảnh); capstone giữ: câu hỏi mở trả lời lại Câu hỏi lớn, hai mạch động vật và thực vật (đoạn năm nhắc cây sồi), G3 không kể việc người làm; trước trượt 8/16 (K1, K3, K4, K5, K8, K13, K15, K16) → sau 0/16 (đếm tay); K14 tay = 4 (population, recover, generation, vulnerable: in đậm và Từ vựng). Từ nhóm dưới không in đậm, ghi để tester và pm nhìn: calf, herd, drought, albatross, oak, breeder; Discoverer: species, endangered (đã học); `generation` và `population` có thể đã gặp ở bài 01–04 của E, hỏi E trong Thảo luận.
+> Soát K5, K8, K10, K13: K5 câu hỏi trục + câu hỏi cuối ở đoạn năm, từ nối "But", "When", "So", "Suppose"; K8 ba ý không thuật ngữ; K10 mỗi câu Quiz dựa trên đoạn đọc (q3 một thẻ suy ra từ đoạn ba, bốn: ghi ở q3); K13 giải thích đều có lý do.
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("A mouse has many young each year, starting very early in life.": many, young, each, year = 4; "mice"/"mouse" có thể tính hoặc không); ý hai ↔ đoạn ba ("Slow breeders take many years to replace losses.": breed, take, many, year, replac, loss = 6); ý ba ↔ đoạn bốn (SK-143 vòng 3, câu đầu mới "A young elephant grows up slowly.": young, grow, up, slow = 3 đến 4). Đoạn năm ("So why are slow life cycles risky?") chung với ý hai, ba nhiều nhất một từ (slow). Bảng [1, 3, 4] giữ nguyên. **Sát ngưỡng (nhẹ):** ý ba với đoạn ba chung "slow(ly)" (1), nên hiệu còn 2 đến 3.
 
 ## Khởi động
 
@@ -98,8 +100,8 @@ prompt.vi: Khi nào một loài được gọi là đang gặp nguy hiểm?
 image.brief: Dùng lại hình `arrange_elephant`.
 image.alt.en: A mother elephant with one small calf
 image.alt.vi: Voi mẹ với một voi con nhỏ
-hint.en: Think about how many are left.
-hint.vi: Em nghĩ xem loài đó còn lại bao nhiêu con.
+hint.en: Think about why a species needs help.
+hint.vi: Em nghĩ xem vì sao một loài cần được giúp.
 explanation_correct.en: Yes. A species is endangered when very few are left.
 explanation_correct.vi: Đúng rồi. Một loài đang gặp nguy hiểm khi chỉ còn rất ít.
 explanation_wrong.en: A species is endangered when very few of it are left.
@@ -146,10 +148,14 @@ image.alt.vi: Con báo nằm nghỉ trên đồng cỏ
 
 ## Đọc
 
-> Năm đoạn, hai trăm ba mươi từ EN (đếm tay 04/12: bốn mươi chín, bốn mươi lăm, bốn mươi bảy, bốn mươi sáu, bốn mươi ba), mỗi câu tối đa mười ba từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 255 · 235 · 268 · 265 · 245, dài nhất đoạn ba khoảng hai trăm sáu mươi tám. VI khoảng 245 · 200 · 255 · 250 · 225, dài nhất đoạn ba khoảng hai trăm năm mươi lăm. Dưới mức soạn 290 / 270 (đoạn ba, bốn sát; máy đếm lại).
-> Mạch: con vật sinh nhiều (chuột, ếch) → con vật sinh ít, chăm kỹ (voi, hải âu lớn; số mang thai nối bài 4) → quần thể; hạn hán làm chết nửa đàn voi thì cần hơn mười năm, chuột khoảng một năm → thế hệ; mất nhanh hơn con non kịp lớn thì số lượng cứ giảm; dễ bị tổn thương → cây chậm (sồi), chuyến đi xa thêm nguy (cá hồi, bài 7); vòng đời càng chậm càng lâu hồi lại.
-> Dừng lại nghĩ sau đoạn hai: một trận dịch làm chết nhiều chuột và nhiều voi, loài nào hồi lại nhanh hơn; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: population, recover (đoạn ba), generation, vulnerable (đoạn bốn). `species`, `endangered`, `extinct` là từ đã học (Discoverer), không in đậm.
+> Câu hỏi trục: Why is a slow life cycle risky for animals? · Vì sao vòng đời chậm làm con vật dễ gặp nguy?
+> Năm đoạn, mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, đếm tay, SK-143 vòng 3 08/12): 145 · 161 · 243 · 184 · 212. VI (đếm tay): 152 · 162 · 234 · 176 · 199. Không đoạn nào quá 245. Vòng 3 đổi đoạn một (tách "but"), hai (bỏ "four"), ba (bỏ hũ, xô, thìa và "half"; bỏ dấu `;`), bốn (viết lại, mở bằng cảnh voi con lớn lên chậm), năm (chỉ câu đầu "are slow life cycles").
+> Vòng 3 (K2, K4, K6, K16): đoạn ba mở bằng "Slow breeders…" rồi "Mice refill their numbers fast. Elephants refill slowly." (không còn ẩn dụ hũ, xô, thìa); "half" bỏ, còn "over ten years" là số duy nhất của đoạn; đoạn hai bỏ "four years" nên đoạn hai không còn số. Đoạn bốn mở bằng "A young elephant grows up slowly." (không lặp câu cuối đoạn ba). `rubric_lead_sentence` đoạn năm: "is a slow life cycle" trúng mẫu định nghĩa "is a", nay "are slow life cycles" (không đổi ý).
+> Mạch (K1, K2, K5): quen thuộc trước (chuột, ếch) → ít con, chăm kỹ (voi, hải âu lớn) → so hũ nước xô với thìa, quần thể, hạn hán làm chết nửa đàn, hồi lại → thế hệ, mất nhanh hơn con non kịp lớn thì số lượng giảm, dễ bị tổn thương → trả lời câu hỏi trục: ít con, bắt đầu muộn thì bù lại chậm; cây sồi cũng vậy (mạch thực vật). Đoạn năm trả lời câu hỏi trục.
+> Dừng lại nghĩ sau đoạn hai: một trận dịch làm chết nhiều chuột và nhiều voi, loài nào đông lại nhanh hơn; đoạn ba trả lời. Không chấm (D6).
+> Từ in đậm: population, recover (đoạn ba), generation, vulnerable (đoạn bốn); mỗi từ đứng sau ý đã mô tả. `species`, `endangered` là từ đã học (Discoverer), không in đậm.
+> K15: đoạn một ba câu mới (chuột, trứng ếch, phần lớn không lớn nổi); đoạn hai ba câu; đoạn ba ba ý mới (bù lại chậm, quần thể, hồi lại) cùng hai câu giúp (chuột bù nhanh, voi bù chậm; hạn hán); đoạn bốn ba sự kiện mới (voi con lớn chậm rồi có con = thế hệ; mất nhanh hơn lớn thì số giảm; dễ bị tổn thương).
+> Đã bỏ khỏi đoạn đọc: "thousands of eggs", mang thai, tuổi chuột hai tháng, chuyến đi cá hồi, "sông bị chặn". Hình giữ nguyên.
 > Hình: ba ảnh thật (trứng ếch trong ao; voi mẹ và voi con; cây sồi già) và hai hình giấy cắt (đàn voi mờ một nửa; ba thế hệ voi).
 
 ### read
@@ -157,20 +163,20 @@ id: eef68f95-cdd3-481a-b2dc-3049bf46c983
 type: read_passage
 version: 1
 stop.after: 2
-stop.question.en: A disease kills many mice and many elephants. Which group will recover faster?
-stop.question.vi: Một trận dịch làm chết nhiều chuột và nhiều voi. Loài nào sẽ hồi lại nhanh hơn?
+stop.question.en: A disease kills many mice and many elephants. Which group will grow back faster?
+stop.question.vi: Một trận dịch làm chết nhiều chuột và nhiều voi. Loài nào sẽ đông lại nhanh hơn?
 
 #### paragraph read_p1
-text.en: Some animals have many young each year; others have only a few. A mouse can start having babies when it is two months old. It may have six babies at a time, several times a year. Frogs lay thousands of eggs. Most never grow up, but enough do.
-text.vi: Có con vật mỗi năm sinh rất nhiều con; có con vật chỉ sinh vài con. Chuột nhắt hai tháng tuổi đã bắt đầu đẻ con. Mỗi lứa có thể có sáu con, mỗi năm nhiều lứa. Ếch đẻ hàng nghìn trứng. Phần lớn không lớn nổi, nhưng vẫn đủ số con lớn lên.
+text.en: Mice have many young each year, starting very early in life. A frog lays a huge clump of eggs in a pond. Most never grow up. Still, enough do.
+text.vi: Chuột có rất nhiều con mỗi năm, và bắt đầu đẻ từ rất sớm. Ếch đẻ một đám trứng thật to trong ao. Phần lớn không lớn nổi. Nhưng vẫn đủ số con lớn lên.
 image.brief: [ảnh] Một đám trứng ếch trong suốt có chấm đen nổi ở mép ao nước trong, giữa cỏ nước. Commons CC0 hay CC BY (không CC BY-SA); không tay, không người, không chữ. Ảnh đã chọn (designer 04/12): dùng lại đúng ảnh trứng ếch Haukipudas mà Explorer và bài 3 chủ đề này đã dùng (cùng `credit.title`); alt chép đúng alt bài 3. Từ khoá tìm ảnh (EN): frogspawn clump in pond
 image.alt.en: A clump of jelly-like frog eggs in a pond
 image.alt.vi: Một đám trứng ếch như thạch trong ao
 > [CẦN KIỂM] (1) Chuột nhắt nhà trưởng thành sinh dục khoảng sáu tới tám tuần tuổi; mỗi lứa khoảng năm tới tám con; một năm có thể năm tới mười lứa. (2) Ếch đồng châu Âu (*Rana temporaria*) đẻ khoảng một nghìn tới bốn nghìn trứng một lần; chỉ một phần rất nhỏ sống tới trưởng thành. Nguồn (chưa mở): Encyclopaedia Britannica, "House mouse", "Frog"; Animal Diversity Web (University of Michigan), "Mus musculus", "Rana temporaria"; Froglife, "Common frog". Ý "most never grow up" nối bài 3 (người A).
 
 #### paragraph read_p2
-text.en: Other animals have very few young. An elephant is pregnant for nearly two years. It has one calf, then waits about four years before the next. A wandering albatross lays one egg every two years. Each young one gets lots of care.
-text.vi: Có những con vật sinh rất ít con. Voi mang thai gần hai năm. Voi đẻ một con, rồi chờ khoảng bốn năm mới có con tiếp theo. Chim hải âu lớn hai năm mới đẻ một quả trứng. Mỗi con non được chăm sóc rất kỹ.
+text.en: An elephant has one calf, then waits years for the next. The albatross, a big seabird, lays one egg at a time. Each young one gets lots of care, so most grow up.
+text.vi: Voi đẻ một con, rồi chờ nhiều năm mới có con tiếp theo. Hải âu lớn, loài chim biển to, mỗi lần chỉ đẻ một quả trứng. Mỗi con non được chăm kỹ, nên phần lớn lớn lên được.
 image.brief: [ảnh] Một voi mẹ châu Phi và một voi con nhỏ đi sát cạnh nhau trên đồng cỏ, voi con đứng dưới bụng hay cạnh chân mẹ. Ảnh USFWS (phạm vi công cộng; đọc dòng credit) hay Commons CC0, CC BY (không CC BY-SA); không người, không xe, không hàng rào, không chữ. **Khác** ảnh câu q6 (cả đàn voi). Từ khoá tìm ảnh (EN): African elephant mother and calf savanna
 image.alt.en: A mother elephant walking with her small calf
 image.alt.vi: Voi mẹ đi cùng voi con nhỏ
@@ -199,24 +205,24 @@ image.alt.vi: Một bên chuột, một bên voi
 > Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, tám và năm từ; lựa chọn dài nhất năm từ.
 
 #### paragraph read_p3
-text.en: Animals that breed slowly take many years to replace any losses. A **population** is all the animals of one kind in one place. Suppose a drought kills half the elephants in a forest. Their population may need over ten years to **recover**. Mice could recover in about a year.
-text.vi: Con vật sinh sản chậm cần nhiều năm mới bù lại số con bị mất. Quần thể là tất cả con vật cùng một loài sống ở một nơi. Giả sử hạn hán làm chết nửa đàn voi trong một khu rừng. Quần thể voi có thể cần hơn mười năm để hồi lại. Chuột chỉ cần khoảng một năm.
+text.en: Slow breeders take many years to replace losses. Mice refill their numbers fast. Elephants refill slowly. All the elephants in a forest are one **population**. A drought kills many of them. Its numbers need over ten years to grow back, or **recover**.
+text.vi: Con vật sinh sản chậm cần nhiều năm mới bù lại số con bị mất. Chuột bù lại số lượng rất nhanh. Voi bù lại rất chậm. Tất cả voi trong một khu rừng là một quần thể. Hạn hán làm chết nhiều voi ấy. Phải hơn mười năm, số voi mới hồi lại.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `halfHerd` khung ngang: một đàn mười con voi xám đứng thành hàng trên đất khô nứt nẻ; năm con bên phải chỉ là bóng giấy kem nhạt (vắng mặt), năm con bên trái rõ màu, có một voi con. Không xác voi, không xương, không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): elephant herd half faded silhouettes drought illustration
 image.alt.en: A herd of elephants, half of them pale and missing
 image.alt.vi: Đàn voi, một nửa chỉ còn bóng nhạt
-> [CẦN KIỂM] Quần thể voi châu Phi tăng tối đa khoảng năm tới bảy phần trăm mỗi năm khi điều kiện tốt, nên muốn gấp đôi (bù lại một nửa đã mất) cần khoảng mười tới mười bốn năm; quần thể chuột có thể tăng nhiều lần trong một năm. Hạn hán năm 2009 ở Am-bô-xê-li (Kê-ni-a) làm chết nhiều voi, số voi sinh ra giảm vài năm sau đó. Nguồn (chưa mở): Foley & Faust (2010), *Oryx*, "Rapid population growth in an elephant population recovering from poaching"; Amboseli Trust for Elephants, "Drought 2009"; IUCN Red List, "Loxodonta africana". Chữ cho trẻ không nêu nơi, không nói săn trộm (G3, phù hợp tuổi).
+> [CẦN KIỂM] Quần thể voi châu Phi tăng tối đa khoảng năm tới bảy phần trăm mỗi năm khi điều kiện tốt, nên muốn gấp đôi (bù lại một nửa đã mất) cần khoảng mười tới mười bốn năm; quần thể chuột có thể tăng nhiều lần trong một năm. Hạn hán năm 2009 ở Am-bô-xê-li (Kê-ni-a) làm chết nhiều voi, số voi sinh ra giảm vài năm sau đó. Nguồn (chưa mở): Foley & Faust (2010), *Oryx*, "Rapid population growth in an elephant population recovering from poaching"; Amboseli Trust for Elephants, "Drought 2009"; IUCN Red List, "Loxodonta africana". Chữ cho trẻ không nêu nơi, không nói săn trộm (G3, phù hợp tuổi). SK-143: "hơn mười năm" là số duy nhất của đoạn, thay "khoảng một năm" của chuột; vòng 3 bỏ ẩn dụ hũ, xô, thìa và "half" (nay "many of them"; hình `halfHerd` vẫn vẽ một nửa là bóng nhạt, ổn vì chỉ là hình).
 
 #### paragraph read_p4
-text.en: So when numbers fall, slow breeders take longest to recover. A **generation** is the time from birth until an animal has its own young. For elephants, that is over ten years. If animals are lost faster than young grow up, numbers keep falling. Such animals are **vulnerable**.
-text.vi: Vì vậy khi số lượng giảm, loài sinh sản chậm cần lâu nhất để hồi lại. Thế hệ là thời gian từ khi con vật ra đời tới khi nó có con. Với voi, quãng ấy hơn mười năm. Nếu con vật mất nhanh hơn con non kịp lớn, số lượng cứ giảm. Những loài ấy rất dễ bị tổn thương.
+text.en: A young elephant grows up slowly. It will have its own calf: a new **generation**. If animals are lost faster than young grow up, numbers keep falling. They are easily hurt, or **vulnerable**.
+text.vi: Một voi con lớn lên rất chậm. Sau này nó có con của nó: đó là một thế hệ mới. Nếu con vật mất nhanh hơn con non kịp lớn, số lượng cứ giảm. Những loài ấy rất dễ bị tổn thương.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `generations` khung ngang: ba con voi cái đứng thành hàng từ trái sang phải, to nhỏ dần (bà, mẹ, con), cùng đi trên một dải cỏ vàng. Không mũi tên, không chữ, không số, không vòng năm tháng. Từ khoá tìm ảnh (EN): three generations of elephants grandmother mother calf illustration
 image.alt.en: A grandmother, mother and calf elephant in a row
 image.alt.vi: Voi bà, voi mẹ và voi con đứng thành hàng
 > [CẦN KIỂM] Voi châu Phi cái thường đẻ lứa đầu khoảng mười hai tới mười bốn tuổi. Nhà sinh thái học tính "thời gian thế hệ" là tuổi trung bình của bố mẹ (ở voi khoảng hai mươi lăm năm, theo IUCN); chữ cho trẻ dùng nghĩa đơn giản "từ khi ra đời tới khi có con", nên nói "over ten years" (đúng cho cả hai cách tính). `vulnerable` ở đây là nghĩa thường ("dễ bị tổn thương"); IUCN cũng có hạng "Vulnerable" (sẽ nguy cấp), chữ cho trẻ không dạy các hạng. Nguồn (chưa mở): IUCN Red List, "Loxodonta africana: generation length"; Encyclopaedia Britannica, "Elephant: reproduction"; IUCN, "Red List categories". Đoạn này bác ý sai `quick_bounce_back` (câu q6) cùng đoạn ba.
 
 #### paragraph read_p5
-text.en: Plants can be slow too. Some trees, like oaks, take decades to make their first seeds. Long journeys add danger: a blocked river can stop salmon reaching their stream. The slower the life cycle, the longer a species needs to bounce back.
-text.vi: Cây cũng có thể chậm. Có loài cây, như cây sồi, cần hàng chục năm mới ra hạt đầu tiên. Chuyến đi xa thêm nguy hiểm: một con sông bị chặn có thể khiến cá hồi không về được suối. Vòng đời càng chậm, loài càng cần lâu mới hồi lại.
+text.en: So why are slow life cycles risky? Few young and a late start mean losses are replaced slowly. Oaks are the same: they need decades to make seeds. Slow breeders cannot refill quickly, so every loss matters more.
+text.vi: Vậy vì sao vòng đời chậm lại nguy hiểm? Ít con và bắt đầu muộn thì số mất được bù lại rất chậm. Cây sồi cũng vậy: phải hàng chục năm mới ra hạt. Loài sinh sản chậm không bù nhanh được, nên mỗi lần mất mát nặng hơn.
 image.brief: [ảnh] Một cây sồi già tán rộng đứng một mình giữa đồng cỏ xanh, trời xanh. Commons CC0 hay CC BY (không CC BY-SA); không người, không nhà, không hàng rào, không biển tên, không chữ. Khác ảnh quả sồi của bài 5 (`q3_acorn`). Từ khoá tìm ảnh (EN): old oak tree alone in meadow
 image.alt.en: A wide old oak tree standing alone in a meadow
 image.alt.vi: Cây sồi già tán rộng đứng giữa đồng cỏ
@@ -250,8 +256,8 @@ axis.high.en: Recovers slower
 axis.high.vi: Hồi lại chậm hơn
 messages.start.en: Look at the pictures. How many young does each animal have in a year?
 messages.start.vi: Em nhìn hình nhé. Mỗi năm, mỗi con vật có bao nhiêu con non?
-messages.done.en: Yes! Mouse, sparrow, deer, albatross, elephant: the slower the breeding, the slower the recovery.
-messages.done.vi: Đúng rồi! Chuột, chim sẻ, hươu, hải âu, voi: sinh sản càng chậm thì hồi lại càng chậm.
+messages.done.en: Yes! The slower the breeding, the slower the recovery.
+messages.done.vi: Đúng rồi! Sinh sản càng chậm thì hồi lại càng chậm.
 
 #### slot arrange_s1
 answer: arrange_mouse
@@ -334,13 +340,13 @@ image.alt.vi: Voi mẹ đi cùng voi con nhỏ
 answer: true
 hint.en: Think about the elephant in the reading.
 hint.vi: Em nghĩ tới con voi trong bài đọc.
-explanation_correct.en: Yes. An elephant has one calf, then waits about four years for the next.
-explanation_correct.vi: Đúng rồi. Voi đẻ một con, rồi chờ khoảng bốn năm mới có con tiếp theo.
+explanation_correct.en: Yes. One calf comes alone, and the next comes years later.
+explanation_correct.vi: Đúng rồi. Voi con ra đời một mình, và con tiếp theo đến nhiều năm sau.
 explanation_wrong.en: It is true. Elephants usually have one calf at a time.
 explanation_wrong.vi: Câu này đúng. Voi thường đẻ một con mỗi lần.
 feedback_false.en: Twin elephants are very rare. Almost always, there is one calf.
 feedback_false.vi: Voi sinh đôi rất hiếm. Gần như luôn chỉ có một voi con.
-> [CẦN KIỂM] Voi sinh đôi chỉ khoảng một phần trăm số lần sinh. Nguồn: như đoạn hai.
+> [CẦN KIỂM] Voi sinh đôi chỉ khoảng một phần trăm số lần sinh. Nguồn: như đoạn hai. SK-143 vòng 3: đoạn hai nói "chờ nhiều năm" (bỏ số bốn, K16); [CẦN KIỂM] khoảng cách lứa voi châu Phi bốn tới năm năm (không còn nằm trong chữ trẻ đọc).
 
 ### q2
 id: 3353c542-bf57-4107-94a2-a5f936cc70df
@@ -355,12 +361,12 @@ image.alt.vi: Hải âu trắng to ngồi ấp một quả trứng
 sentence.en: Four hundred albatrosses nest on one rocky island. Together, these birds make up one {1}.
 sentence.vi: Bốn trăm con hải âu lớn làm tổ trên một hòn đảo đá. Cùng nhau, những con chim này tạo thành một {1}.
 answers: q2_population
-hint.en: Think about the new word for all the animals of one kind in a place.
-hint.vi: Em nghĩ tới từ mới chỉ tất cả con vật cùng loài ở một nơi.
+hint.en: Think about all the albatrosses on that one island.
+hint.vi: Em nghĩ tới tất cả hải âu trên hòn đảo ấy.
 explanation_correct.en: Yes. All the albatrosses on the island make up one population.
 explanation_correct.vi: Đúng rồi. Tất cả hải âu trên đảo tạo thành một quần thể.
-explanation_wrong.en: The word is population: all the animals of one kind in one place.
-explanation_wrong.vi: Từ cần điền là quần thể: tất cả con vật cùng loài ở một nơi.
+explanation_wrong.en: All the albatrosses on one island, together, are a population.
+explanation_wrong.vi: Tất cả hải âu trên một hòn đảo, gộp lại, là một quần thể.
 > Câu Từ mới (SK-047), DOK 2: ô trống là từ core `population`, đặt vào nơi mới (đảo hải âu). Câu không chứa gốc "popul". Bẫy: `species` (từ Discoverer: là "loài", không phải "cả đàn ở một nơi"), `generation` (từ cùng bài), `habitat` (từ Explorer: là nơi sống). Bốn thẻ danh từ số ít sau "one", cùng giấy cắt. Hai câu, tám và tám từ. Hình câu hỏi app ẩn.
 
 #### bank q2_population
@@ -400,7 +406,7 @@ image.alt.vi: Hòn đảo đá ấy, không có con chim nào
 ### q3
 id: 1ddba179-4ea1-43b2-ade1-13e305c4611e
 format: order_sequence
-version: 1
+version: 2
 dok: 2
 prompt.en: A drought hits an elephant herd. Put what happens next in order.
 prompt.vi: Hạn hán ập tới một đàn voi. Em xếp những gì xảy ra sau đó theo thứ tự nhé.
@@ -410,12 +416,13 @@ image.alt.vi: Đàn voi, một nửa chỉ còn bóng nhạt
 answer: q3_drought, q3_few_calves, q3_grow, q3_breed, q3_back
 hint.en: Think about how long a calf takes to grow up.
 hint.vi: Em nghĩ xem voi con cần bao lâu để lớn.
-explanation_correct.en: Yes. Few calves come at first. They grow slowly, then the herd grows back.
-explanation_correct.vi: Đúng rồi. Lúc đầu ít voi con. Voi con lớn chậm, rồi đàn mới đông trở lại.
-explanation_wrong.en: First losses, then few calves, years of growing up, new mothers, then a bigger herd.
-explanation_wrong.vi: Trước là mất mát, rồi ít voi con, nhiều năm lớn lên, có voi mẹ mới, rồi đàn đông hơn.
-> DOK 2: áp đoạn ba, bốn vào một chuỗi thời gian. Năm thẻ giấy cắt vuông (khung `order_item` 1:1) cùng một đàn voi trên cùng một vùng đất, mỗi thẻ đổi một chút (đất khô nứt; đất xanh lại, ít voi con; voi con lớn dần; voi cái trẻ có voi con; đàn đông). Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo. Câu dài nhất mười lăm từ (`explanation_wrong`). Hình câu hỏi app ẩn.
-> [CẦN KIỂM] Sau hạn hán, voi cái sinh ít hơn một hai năm, rồi có đợt sinh nhiều khi mưa trở lại (Am-bô-xê-li sau năm 2009). Nguồn như đoạn ba.
+explanation_correct.en: Yes. Few elephants are left. Their calves grow slowly, then the herd grows back.
+explanation_correct.vi: Đúng rồi. Đàn chỉ còn ít voi. Voi con lớn chậm, rồi đàn đông trở lại.
+explanation_wrong.en: Drought, then a small herd, then calves grow and have calves, then a bigger herd.
+explanation_wrong.vi: Hạn hán, rồi còn một đàn nhỏ, rồi voi con lớn lên và có con, rồi đàn đông hơn.
+> DOK 2: áp đoạn ba, bốn vào một chuỗi thời gian. Năm thẻ giấy cắt vuông (khung `order_item` 1:1) cùng một đàn voi trên cùng một vùng đất, mỗi thẻ đổi một chút (đất khô nứt; đất xanh lại, đàn nhỏ; voi con lớn dần; voi cái trẻ có voi con; đàn đông). Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo. Câu dài nhất mười lăm từ (`explanation_wrong`). Hình câu hỏi app ẩn.
+> SK-143 vòng 3 (K10, `version` 2): thẻ `q3_few_calves` cũ ("vài năm liền, ít voi con ra đời") không có trong đoạn đọc. Nay năm thẻ đều theo chữ đã đọc: hạn hán làm chết nhiều voi (đoạn ba) → còn một đàn nhỏ (suy trực tiếp từ "kills many") → voi con lớn lên (đoạn bốn) → voi con lớn có con của nó, thế hệ mới (đoạn bốn) → số voi đông lại (đoạn ba "grow back"). Khoá `q3_few_calves` giữ (đổi nghĩa, không đổi id) nhưng ảnh cần vẽ lại bỏ voi con.
+> [CẦN KIỂM] Sau hạn hán, voi cái sinh ít hơn một hai năm, rồi có đợt sinh nhiều khi mưa trở lại (Am-bô-xê-li sau năm 2009). Nguồn như đoạn ba. Câu này nay không dùng ý "ít voi con".
 
 #### item q3_drought
 label.en: A long drought kills many elephants
@@ -425,29 +432,29 @@ image.alt.en: A few thin elephants on dry, cracked land
 image.alt.vi: Vài con voi gầy trên đất khô nứt
 
 #### item q3_few_calves
-label.en: For a few years, few calves are born
-label.vi: Vài năm liền, rất ít voi con ra đời
-image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: đất đã xanh lại một chút, ba con voi lớn, chỉ một voi con nhỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): three elephants one small calf green land illustration
-image.alt.en: Three adult elephants with just one calf
-image.alt.vi: Ba voi lớn chỉ có một voi con
+label.en: Only a small herd is left
+label.vi: Chỉ còn lại một đàn nhỏ
+image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: đất đã xanh lại một chút, chỉ ba con voi lớn đứng gần nhau, không có voi con. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): three adult elephants green land illustration
+image.alt.en: A small herd of three adult elephants
+image.alt.vi: Một đàn nhỏ chỉ có ba voi lớn
 
 #### item q3_grow
-label.en: The new calves take years to grow up
-label.vi: Voi con mới cần nhiều năm để lớn
+label.en: The calves grow up, slowly
+label.vi: Các voi con lớn lên, rất chậm
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: cỏ xanh, vài con voi non đã lớn gần bằng nửa voi mẹ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): young elephants half grown illustration
 image.alt.en: Young elephants now half the size of adults
 image.alt.vi: Voi non đã lớn bằng nửa voi trưởng thành
 
 #### item q3_breed
-label.en: The young females have calves of their own
-label.vi: Voi cái trẻ có voi con của riêng mình
+label.en: The grown calves have calves of their own
+label.vi: Các voi con đã lớn có con của riêng mình
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: hai con voi cái trẻ, mỗi con có một voi con nhỏ bên chân. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): young female elephants with calves illustration
 image.alt.en: Two young female elephants, each with a calf
 image.alt.vi: Hai voi cái trẻ, mỗi con có một voi con
 
 #### item q3_back
-label.en: Slowly, the population grows back
-label.vi: Dần dần, quần thể đông trở lại
+label.en: In the end, the population grows back
+label.vi: Cuối cùng, quần thể đông trở lại
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng thẻ: cỏ xanh tốt, một đàn voi đông đủ nhiều lứa tuổi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): full elephant herd on green grass illustration
 image.alt.en: A full herd of elephants on green grass
 image.alt.vi: Đàn voi đông đủ trên cỏ xanh
@@ -457,8 +464,8 @@ id: f6370dbe-771d-41c5-9080-2e20a1eb7464
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Why does a frog lay thousands of eggs?
-prompt.vi: Vì sao ếch đẻ hàng nghìn trứng?
+prompt.en: Why does a frog lay so many eggs?
+prompt.vi: Vì sao ếch đẻ nhiều trứng đến vậy?
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: A clump of jelly-like frog eggs in a pond
 image.alt.vi: Một đám trứng ếch như thạch trong ao
@@ -466,8 +473,8 @@ hint.en: Think about how many eggs and tadpoles grow up.
 hint.vi: Em nghĩ xem bao nhiêu trứng và nòng nọc lớn lên được.
 explanation_correct.en: Yes. Most eggs and tadpoles are eaten or die, so frogs lay many.
 explanation_correct.vi: Đúng rồi. Phần lớn trứng và nòng nọc bị ăn hay chết, nên ếch đẻ rất nhiều.
-explanation_wrong.en: Most eggs and tadpoles never grow up. Laying thousands means enough survive.
-explanation_wrong.vi: Phần lớn trứng và nòng nọc không lớn nổi. Đẻ hàng nghìn trứng thì vẫn đủ con sống sót.
+explanation_wrong.en: Most eggs and tadpoles never grow up. Laying many means enough survive.
+explanation_wrong.vi: Phần lớn trứng và nòng nọc không lớn nổi. Đẻ thật nhiều thì vẫn đủ con sống sót.
 > DOK 2: giải thích bằng đoạn một và bài 3 (vòng đời ếch). Ba lựa chọn sai: ếch chăm nòng nọc nhiều năm (ngược với voi), trứng nào cũng thành ếch, ếch mang thai lâu (ếch đẻ trứng, nối bài 1, 4). Bốn lựa chọn giấy cắt khung tròn, cùng một góc ao. Hình câu hỏi app ẩn.
 
 #### option q4_most_die
@@ -511,15 +518,15 @@ image.alt.vi: Ếch bụng tròn ngồi trên lá súng
 ### q5
 id: 9622d381-56f3-46a9-b725-16bf6c352316
 format: single_choice
-version: 1
+version: 2
 dok: 3
 prompt.en: Two seabirds each lose half their birds in a storm. The grey bird lays three eggs a year, from age one. The white bird lays one egg every two years, from age ten. Which is more vulnerable?
 prompt.vi: Hai loài chim biển, mỗi loài mất một nửa số chim trong một cơn bão. Chim xám mỗi năm đẻ ba trứng, từ một tuổi. Chim trắng hai năm đẻ một trứng, từ mười tuổi. Loài nào dễ bị tổn thương hơn?
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `twoSeabirds` khung ngang: hai vách đá cạnh nhau trên biển; vách trái có một đàn chim biển xám nhỏ, vách phải có một đàn chim biển trắng to; mỗi đàn một nửa chỉ là bóng giấy kem nhạt (đã mất); trời mây xám sau bão. Không trứng (không lộ đáp án), không xác chim, không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): two seabird colonies after storm half faded illustration
 image.alt.en: Grey birds and white birds, half of each faded
 image.alt.vi: Chim xám và chim trắng, mỗi đàn mờ một nửa
-hint.en: Think about which bird can replace its losses faster.
-hint.vi: Em nghĩ xem loài chim nào bù lại số chim mất nhanh hơn.
+hint.en: Think about how many young each bird has, and when it starts.
+hint.vi: Em nghĩ xem mỗi loài chim có bao nhiêu con, và bắt đầu đẻ từ lúc nào.
 explanation_correct.en: Yes. The white bird starts late and lays few eggs, so it recovers slowly.
 explanation_correct.vi: Đúng rồi. Chim trắng bắt đầu muộn và đẻ ít trứng, nên hồi lại chậm.
 explanation_wrong.en: The white bird. It breeds late and slowly, so its losses take years to replace.
@@ -536,10 +543,10 @@ image.alt.vi: Vách đá chim trắng, nhiều năm sau vẫn vắng một nửa
 
 #### option q5_grey
 correct: false
-feedback.en: Laying more eggs helps the grey bird recover fast. It is less vulnerable.
-feedback.vi: Đẻ nhiều trứng giúp chim xám hồi lại nhanh. Nó ít bị tổn thương hơn.
-label.en: The grey bird: more eggs means more losses
-label.vi: Chim xám: đẻ nhiều trứng thì mất nhiều hơn
+feedback.en: Size is not the reason. Laying more eggs helps the grey bird recover fast.
+feedback.vi: Kích thước không phải lý do. Đẻ nhiều trứng giúp chim xám hồi lại nhanh.
+label.en: The grey bird: it is smaller, so it is weaker
+label.vi: Chim xám: nó nhỏ hơn nên yếu hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng hai vách đá: vách trái (chim xám) nổi rõ, còn vắng; vách phải nhạt đi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): grey seabird colony half empty illustration
 image.alt.en: The grey birds' cliff standing out, half empty
 image.alt.vi: Vách đá chim xám nổi rõ, vắng một nửa
@@ -548,8 +555,8 @@ image.alt.vi: Vách đá chim xám nổi rõ, vắng một nửa
 correct: false
 feedback.en: Size is not the reason. How fast a bird breeds decides how fast it recovers.
 feedback.vi: Kích thước không phải lý do. Sinh sản nhanh hay chậm mới quyết định hồi lại nhanh hay chậm.
-label.en: The white bird: big birds are always weaker
-label.vi: Chim trắng: chim to lúc nào cũng yếu hơn
+label.en: The white bird: it is bigger, so it is weaker
+label.vi: Chim trắng: nó to hơn nên yếu hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng hai vách đá: một con chim trắng to phóng lớn ở giữa, cánh rủ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): big white seabird drooping wings illustration
 image.alt.en: One big white bird with drooping wings
 image.alt.vi: Một con chim trắng to rủ cánh
@@ -587,12 +594,12 @@ image.alt.en: A herd of elephants walking in a line
 image.alt.vi: Đàn voi đi thành hàng
 hint.en: Think about how often an elephant has a calf.
 hint.vi: Em nghĩ xem bao lâu voi mới có một con.
-explanation_correct.en: Elephants have one calf every four years, so recovery takes over ten years.
-explanation_correct.vi: Voi bốn năm mới có một con, nên phải hơn mười năm mới hồi lại.
+explanation_correct.en: Elephants have one calf at a time, so recovery takes over ten years.
+explanation_correct.vi: Voi mỗi lần chỉ đẻ một con, nên phải hơn mười năm mới hồi lại.
 explanation_wrong.en: One year is far too short. Elephants breed very slowly.
 explanation_wrong.vi: Một năm là quá ngắn. Voi sinh sản rất chậm.
-feedback_true.en: Calves take over ten years to have young. Numbers grow back slowly.
-feedback_true.vi: Voi con cần hơn mười năm mới có con. Số voi đông lại rất chậm.
+feedback_true.en: Elephants breed slowly, so numbers need years to grow back.
+feedback_true.vi: Voi sinh sản chậm, nên số voi cần nhiều năm mới đông lại.
 > DOK 3: bắt lỗi lời Na (ý sai `quick_bounce_back`: nghĩ rằng chỉ cần thôi gây hại là loài hồi lại ngay). Gợi ý trỏ nhịp sinh sản, không trỏ câu đầu đoạn ba, bốn. `explanation_correct` đứng một mình (thẻ ôn), mười hai từ.
 
 ## Câu hỏi mở
@@ -607,12 +614,12 @@ dok: 3
 prompt.en: How do animals and plants make new living things? Why are some slower?
 prompt.vi: Con vật và cây sinh ra thế hệ mới thế nào? Vì sao có loài chậm hơn?
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang chia bốn ô bằng nhau (hai hàng hai cột) trên nền kem, không viền: ô một một tổ chim có ba quả trứng; ô hai voi mẹ và voi con; ô ba một bông hoa có ong và một quả chín bên cạnh; ô bốn cây dâu tây có thân bò bén rễ. Không người, không mũi tên, không chữ, không dấu hỏi. Từ khoá tìm ảnh (EN): nest eggs elephant calf flower fruit strawberry runner four panels illustration
-image.alt.en: Bird eggs, an elephant calf, a flower, a runner
-image.alt.vi: Tổ trứng, voi con, bông hoa, thân bò dâu tây
+image.alt.en: Bird eggs, an elephant calf, a flower, a strawberry plant
+image.alt.vi: Tổ trứng, voi con, bông hoa, cây dâu tây
 hints.1.en: Think about eggs, and babies growing inside their mother.
 hints.1.vi: Em nghĩ tới trứng, và con non lớn trong bụng mẹ.
-hints.2.en: Think about flowers, seeds and cuttings.
-hints.2.vi: Em nghĩ tới hoa, hạt và cành giâm.
+hints.2.en: Think about flowers, seeds and new plants from stems.
+hints.2.vi: Em nghĩ tới hoa, hạt và cây mới mọc từ thân.
 hints.3.en: Think about how many young an elephant has.
 hints.3.vi: Em nghĩ xem voi có bao nhiêu con.
 sample.en: Animals have young that grow up and breed. Some hatch from eggs; some grow inside their mother. Plants make seeds in flowers, or grow copies from stems. Slow breeders replace losses slowly.
@@ -731,6 +738,7 @@ image.alt.vi: Con vẹt xanh rêu có mặt giống cú
 - **Capstone:** `_topic.md` khối `### 08-loai-de-it` có `tier: 4`, `capstone: true`; hai mạch (động vật, thực vật) ghi ở Mục tiêu.
 - **Recall và ảnh mượn:** w1 bài 4 (người A), w2 bài 7 (mượn `read_think_smell`). Chạy `ids` theo thứ tự bài 1 → 8.
 - **Tham chiếu:** `misconception: quick_bounce_back` (q6) → `_topic.md` (thêm 04/12, `id` trống).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 49 · 45 · 47 · 46 · 43 = 230; câu Dừng lại nghĩ mười ba (hai câu); câu hỏi mở 13; câu mẫu 32. Câu EN dài nhất mười bốn từ (Chơi `prompt` câu hai, `start`, `done`; câu hỏi q5 tính theo câu, mỗi câu tối đa mười một).
+- **Số từ (đếm tay 08/12 SK-143, máy đếm lại):** năm đoạn 31 · 34 · 45 · 41 · 38 = 189; câu Dừng lại nghĩ mười bốn (hai câu); câu hỏi mở 13; câu mẫu 32. Câu đọc tối đa mười hai từ; Chơi `prompt` câu hai, `start`, `done` như cũ.
+- **SK-143 (F):** không đổi id, không khối mới (viết lại chữ: đoạn đọc, `stop.question`, q1, q4 prompt, nhãn `q5_big`, alt và gợi ý câu hỏi mở). **Vòng 3 (content-editor 08/12): q3 và q5 `version` 1 → 2** (q3: ba thẻ đổi nhãn, `q3_few_calves` đổi cả ảnh/alt: bỏ voi con; q5: nhãn `q5_grey`). Ảnh mới: không; ảnh đổi: `q3_few_calves` (designer). Câu trục đặt ở đầu mục Đọc. `recover` còn trong word_list nhưng khi đọc câu đầu tiên dùng "grow back" để mô tả trước.
 - **Giọng đọc:** VI không chữ số; nghe thử "quần thể", "thế hệ", "dễ bị tổn thương", "hồi lại", "hải âu lớn", "hươu đỏ", "Ka-ka-pô", "rimu", "bốn trăm". EN nghe thử "population", "generation", "vulnerable", "albatross", "Kakapo", "rimu".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** pregnant, calf, wandering albatross, breed, replace, losses, population, drought, recover, generation, vulnerable, oaks, decades, species, bounce back, sparrow, red deer, seabirds, habitat, tadpoles, froglet, Kakapo, rimu.

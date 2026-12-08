@@ -565,7 +565,7 @@ export function fluffSeed(x, y, s = 1, rot = 0) {
  * Cá hồi nhìn ngang. (x, y) tâm thân; s = 1 ≈ dài 300. kind: "sea" (bạc, lưng xanh xám) | "red" (đỏ sinh sản, đầu xanh,
  * hàm hơi khoằm) | "fry" (cá con có vạch sẫm hai bên). dir = 1 đầu quay phải. rot độ. leap: thân cong nhẹ.
  */
-export function salmon(x, y, s = 1, { kind = "sea", dir = 1, rot = 0, col = null, eyeOn = true } = {}) {
+export function salmon(x, y, s = 1, { kind = "sea", dir = 1, rot = 0, col = null, eyeOn = true, gill = true, clean = false } = {}) {
   const c = col ?? (kind === "red" ? W8.salmonRed : kind === "fry" ? W8.salmonFry : W8.salmonSea);
   const L = mk(x, y, s, dir);
   const body = blob([L.pt(-118, 0), L.pt(-70, -36), L.pt(10, -50), L.pt(90, -34), L.pt(140, -6), L.pt(132, 14), L.pt(80, 32), L.pt(-10, 38), L.pt(-80, 26)]);
@@ -574,7 +574,9 @@ export function salmon(x, y, s = 1, { kind = "sea", dir = 1, rot = 0, col = null
   const tail = poly([L.pt(-110, 0), L.pt(-170, -44), L.pt(-156, 0), L.pt(-172, 42)]);
   const fin = poly([L.pt(-10, -46), L.pt(10, -78), L.pt(34, -46)]) + " " + poly([L.pt(-60, 24), L.pt(-48, 46), L.pt(-34, 26)]) + " " + poly([L.pt(40, 28), L.pt(56, 52), L.pt(66, 26)]);
   const tf = rot ? ` transform="rotate(${r2(rot)} ${r2(x)} ${r2(y)})"` : "";
-  let o = g(P(tail, c.fin) + P(fin, c.fin), "paperE") + g(P(body, c.face), "paperE") + g(P(back, c.back) + P(belly, c.belly, ' opacity="0.9"'), "paperFlat");
+  let o = g(P(tail, c.fin) + P(fin, c.fin), "paperE") + (clean
+    ? (() => { const id = `sk${Math.round(x)}_${Math.round(y)}`; const big = (d) => d; return g(P(body, c.back), "paperE") + `<clipPath id="${id}">${P(body, "#000")}</clipPath><g clip-path="url(#${id})">` + g(P(blob([L.pt(-130, 4), L.pt(-70, 0), L.pt(10, 4), L.pt(90, 2), L.pt(150, 4), L.pt(150, 60), L.pt(-130, 60)]), c.face), "paperFlat") + g(P(belly, c.belly, ' opacity="0.9"'), "paperFlat") + "</g>"; })()
+    : g(P(body, c.face), "paperE") + g(P(back, c.back) + P(belly, c.belly, ' opacity="0.9"'), "paperFlat"));
   if (kind === "red") o += g(P(blob([L.pt(84, -32), L.pt(138, -8), L.pt(146, 8), L.pt(124, 22), L.pt(86, 26), L.pt(76, 0)]), c.head), "paperFlat") + g(P(poly([L.pt(136, 6), L.pt(152, 14), L.pt(134, 18)]), c.head), "paperCut");
   if (kind === "fry") {
     let pm = "";
@@ -583,7 +585,7 @@ export function salmon(x, y, s = 1, { kind = "sea", dir = 1, rot = 0, col = null
   }
   if (eyeOn) o += eye(L.X(112), L.Y(-10), 6 * s, { dir });
   // nắp mang: vệt cong
-  o += g(P(taperRibbon([L.pt(92, -24), L.pt(84, 0), L.pt(92, 22)], 3 * s, 3 * s, 6), mix(c.face, "#000", 0.18)), "paperCut");
+  if (gill) o += g(P(taperRibbon([L.pt(92, -24), L.pt(84, 0), L.pt(92, 22)], 3 * s, 3 * s, 6), mix(c.face, "#000", 0.18)), "paperCut");
   return `<g${tf}>${o}</g>`;
 }
 

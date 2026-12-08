@@ -106,16 +106,16 @@ function q1(k) {
     s += g(circ(W * 0.56, H * 0.48, 130, "#F9C9A2", ' opacity="0.55"') + circ(W * 0.56, H * 0.48, 112, W8.roe.face, ' opacity="0.45"'), "paperE");
     s += salmon(W * 0.64, H * 0.4, 1.4, { kind: "fry", rot: -20 });
     s += g(ell(W * 0.58, H * 0.56, 60, 36, "#F5B57A"), "paperFlat");
-  } else if (k === "migrate") {
-    s += g(rect(-10, H * 0.5, W + 20, H, V.dry), "paperFlat") + rect(-5, -5, W + 10, H * 0.5 + 5, V.skyWarm);
-    for (let i = 0; i < 4; i++) s += wildebeest(W * (0.16 + i * 0.24), H * (0.66 + (i % 2) * 0.1), 0.62, { dir: 1, pose: "run" });
+  } else if (k === "feed") {
+    // SK-143: cá hồi bạc giữa vài cá nhỏ, một cá nhỏ chạy trước (không cắn, không máu)
+    s += seaWater(0, 0, W, H, H * 0.1, { seed: 4 }) + plankton(0, H * 0.2, W, H * 0.75, { n: 22 });
+    for (const [u, v, d] of [[0.2, 0.28, 1], [0.78, 0.26, -1], [0.18, 0.84, 1], [0.8, 0.86, -1]]) s += smallFish(W * u, H * v, 1.3, { dir: d });
+    s += smallFish(W * 0.8, H * 0.55, 1.5, { dir: 1 });
+    s += salmon(W * 0.36, H * 0.55, 1.5, { kind: "sea", gill: false, clean: true });
   } else {
-    // ngủ đông: sóc đất cuộn tròn trong hang dưới tuyết
-    s += rect(-5, -5, W + 10, H * 0.3, "#DCE4E6");
-    s += g(P(tornBand(-20, W + 20, H * 0.24, H + 20, 8, 3), W8.snow.deep) + P(tornBand(-20, W + 20, H * 0.26, H * 0.36, 6, 5), W8.snow.face), "paperFlat");
-    s += g(rect(-10, H * 0.34, W + 20, H, W8.soil.deep), "paperFlat") + g(P(tornBand(-20, W + 20, H * 0.36, H + 20, 6, 8), W8.soil.face), "paperFlat");
-    s += g(ell(W * 0.5, H * 0.68, 260, 200, W8.soil.wetDeep), "paperE") + g(ell(W * 0.5, H * 0.7, 230, 170, "#6A4E36"), "paperFlat");
-    s += g(ell(W * 0.5, H * 0.8, 200, 50, "#C9A86C"), "paperFlat") + groundSquirrel(W * 0.5, H * 0.7, 120);
+    // grow: ba cá hồi nhỏ, vừa, to xếp hàng từ trái sang phải
+    s += seaWater(0, 0, W, H, H * 0.1, { seed: 6 }) + plankton(0, H * 0.2, W, H * 0.75, { n: 18, seed: 9 });
+    s += salmon(W * 0.2, H * 0.78, 0.7, { kind: "sea", gill: false, clean: true }) + salmon(W * 0.48, H * 0.56, 1.05, { kind: "sea", gill: false, clean: true }) + salmon(W * 0.74, H * 0.3, 1.5, { kind: "sea", gill: false, clean: true });
   }
   return card(W, H, s);
 }
@@ -222,7 +222,7 @@ await run([
   ...["smell", "any", "moon"].map((k) => [`${L}.learn.read.read_think_${k}`, () => think(k)]),
   ...["eggs", "sea", "spawn", "hatch", "smell", "down"].map((k) => [`${L}.arrange.arrange_${k}`, () => arrange(k)]),
   [`${L}.arrange.background_image`, bg],
-  ...["hatch", "migrate", "hibernate"].map((k) => [`${L}.q1.q1_${k}`, () => q1(k)]),
+  ...["hatch", "feed", "grow"].map((k) => [`${L}.q1.q1_${k}`, () => q1(k)]),
   ...["river_sea", "reverse", "pond", "parents", "sea_eggs"].map((k) => [`${L}.q2.q2_${k}`, () => q2(k)]),
   ...["food", "cold", "parents", "eggs"].map((k) => [`${L}.q4.q4_${k}`, () => q4(k)]),
   [`${L}.q5`, q5],

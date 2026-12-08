@@ -12,6 +12,22 @@ import XCTest
 ///   Thưởng: Đọc, Chơi, the whole experiment, the quiz, the open question, Tổng kết.
 /// - `testLesson8CapstoneAxisToReward`: lesson 8 (capstone, `axis` board, no experiment) to Thưởng.
 ///
+/// SK-143 (08/12): the topic rewritten to the K1–K16 rubric (SK-125 lô 5). The tests read every
+/// key, answer and card from the pack, so the new keys need no change here (lesson 1 words
+/// `mammal`, `life_cycle` for `reproduce`, `pouch`, `teenager`; lesson 1 q2, lesson 3 q2, lesson 5
+/// q5 reworded, `version` 2; lesson 6 w2 and q2 bank `q2_rot`, `q2_shrink`, `q2_rest`; lesson 7 q1
+/// bank `q1_feed`, `q1_grow`, q2 one right answer; lesson 8 q3 cards reworded and q5 `q5_grey`,
+/// `version` 2). Lessons 6 and 8 above play the rewritten lessons (experiment, `row` and `axis`
+/// kept) and now also read Tổng kết against the pack (`checkRecap`: one card per key point with
+/// its words, the four new words and no word the rewrite left, the objective).
+///
+/// - `testLesson1RewrittenToReward`: lesson 1 *Mammal life cycles* (`row` board; q3
+///   `order_sequence` of five; the new words) to Thưởng, Tổng kết read against the pack.
+/// - `testEveryParagraphWithVIFits`: SK-129 on the device for this topic: every paragraph of the
+///   8 lessons with the VI subtitle on (40), one `SK102 fit` line each, then a summary tightest
+///   first (`sk143-fit-summary`); fails for a paragraph that needs a scroll at the default text
+///   size. `TEST_RUNNER_SK_FIT_LESSONS` narrows it (`PackPlay.expectEveryParagraphFits`).
+///
 /// Lessons, answers and keys are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -43,7 +59,8 @@ final class SK106ScientistTopic5UITests: XCTestCase {
         XCTAssertEqual(Set(lesson.materialIds), ["seeds", "paper_towel", "plate", "water"],
                        "lesson 6 materials: \(lesson.materialIds)")
         XCTAssertEqual(lesson.playLayout, "row", "lesson 6 plays a row board")
-        PackPlay.scientistToReward(lesson, test: self, shotPrefix: "sk106-l6")
+        XCTAssertFalse(lesson.words.isEmpty, "lesson 6 has new words")
+        PackPlay.scientistToReward(lesson, test: self, shotPrefix: "sk143-l6", checkRecap: true)
     }
 
     func testLesson8CapstoneAxisToReward() throws {
@@ -51,7 +68,25 @@ final class SK106ScientistTopic5UITests: XCTestCase {
         XCTAssertFalse(lesson.hasExperiment)
         XCTAssertEqual(lesson.playLayout, "axis", "lesson 8 plays an axis board")
         XCTAssertFalse(lesson.arrangePlaces.isEmpty, "lesson 8 has free places on the board")
-        PackPlay.scientistToReward(lesson, test: self, shotPrefix: "sk106-l8")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "order_sequence" }, "lesson 8 has an order_sequence question")
+        XCTAssertFalse(lesson.words.isEmpty, "lesson 8 has new words")
+        PackPlay.scientistToReward(lesson, test: self, shotPrefix: "sk143-l8", checkRecap: true)
+    }
+
+    // MARK: - SK-143
+
+    func testLesson1RewrittenToReward() throws {
+        let lesson = try lesson(1)
+        XCTAssertFalse(lesson.hasExperiment)
+        XCTAssertEqual(lesson.playLayout, "row", "lesson 1 plays a row board")
+        XCTAssertFalse(lesson.arrangePlaces.isEmpty, "lesson 1 has free places on the board")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "order_sequence" }, "lesson 1 has an order_sequence question")
+        XCTAssertFalse(lesson.words.isEmpty, "lesson 1 has new words")
+        PackPlay.scientistToReward(lesson, test: self, shotPrefix: "sk143-l1", checkRecap: true)
+    }
+
+    func testEveryParagraphWithVIFits() throws {
+        PackPlay.expectEveryParagraphFits(pack, defaultTopic: Self.topicKey, test: self, shotPrefix: "sk143-fit")
     }
 
     private func lesson(_ number: Int) throws -> Pack.Lesson {

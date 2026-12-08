@@ -73,36 +73,26 @@ const PY = () => exp(R32.W, R32.H, { left: { wet: true }, right: { sprout: true 
 const PB = () => exp(R32.W, R32.H, { left: { wet: true, sprout: true }, right: { sprout: true } });
 
 // Q2: ba thẻ từ (3:2, khung ngang nền kem, cùng khung với `read_p4` ở thẻ q2_germinate).
+// SK-143 (08/12): thay evaporate / pollinate / migrate bằng rot / shrink / rest (cùng ba hạt đậu, không mốc, không côn trùng).
 function q2(k) {
   const { W, H } = R32;
   let s = "";
-  if (k === "evaporate") {
-    s += g(circ(W * 0.76, H * 0.24, 80, T.vang_hoe) + circ(W * 0.76, H * 0.24, 110, "#F6D27C", ' opacity="0.4"'), "paperE");
-    s += g(P(tornBand(-20, W + 20, H * 0.72, H + 20, 6, 3), W8.soil.dry), "paperFlat");
-    s += g(ell(W * 0.42, H * 0.78, 220, 46, W8.drop.deep) + ell(W * 0.42, H * 0.775, 200, 38, W8.drop.face), "paperFlat");
-    let v = "";
-    for (const dx of [-80, 0, 80]) v += P(taperRibbon([[W * 0.42 + dx, H * 0.68], [W * 0.42 + dx + 30, H * 0.52], [W * 0.42 + dx - 20, H * 0.38], [W * 0.42 + dx + 20, H * 0.24]], 16, 4, 12), "#FBF8F0", ' opacity="0.9"');
-    s += g(v, "paperFlat");
-  } else if (k === "pollinate") {
-    s += g(P(tornBand(-20, W + 20, H * 0.86, H + 20, 6, 3), V.grassTop), "paperFlat");
-    for (const fx of [W * 0.22, W * 0.78]) {
-      s += g(P(taperRibbon([[fx, H + 10], [fx + 6, H * 0.7], [fx, H * 0.5]], 18, 12, 8), V.leafDeep), "paperFlat");
-      s += flower5(fx, H * 0.42, 140, { petal: "#EFC04E", back: "#D49D2E", center: "#C9822E" });
-    }
-    s += bee69(W * 0.5, H * 0.3, 70, -6);
-    let pd = "";
-    for (const [dx, dy] of [[-24, 58], [12, 64], [-44, 40]]) pd += circ(W * 0.5 + dx, H * 0.3 + dy, 10, W8.pollen);
-    s += g(pd, "paperE");
+  if (k === "rot") {
+    // hạt đậu nâu sẫm, hơi xẹp, nằm trong đất ẩm; không rễ, không mốc, không côn trùng
+    const gy = H * 0.34;
+    s += soilCard(0, 0, W, H, gy, { wet: true, seed: 5, grass: false });
+    s += beanShape(W * 0.5, H * 0.66, 150, { rot: -6, col: { face: "#6A5A47", deep: "#463A2C", light: "#7C6C58" }, sx: 1.08 });
+  } else if (k === "shrink") {
+    // hai hạt đậu cạnh nhau trên mặt bàn gỗ nhạt: trái căng tròn, phải nhỏ nhăn
+    s += rect(-5, -5, W + 10, H + 10, "#E9E0CB");
+    s += g(P(tornBand(-20, W + 20, H * 0.64, H + 20, 5, 3), W8.wood.light), "paperFlat") + g(P(tornBand(-20, W + 20, H * 0.7, H + 20, 5, 6), W8.wood.face), "paperFlat");
+    s += beanShape(W * 0.3, H * 0.6, 150, { rot: -4, sx: 1.05 });
+    s += beanShape(W * 0.72, H * 0.66, 78, { rot: 6, col: { face: W8.bean.dry, deep: W8.bean.dryDeep, light: "#B09270" }, wrinkle: true });
   } else {
-    // migrate: đàn chim nhỏ bay hình chữ V trên biển
-    s += g(P(tornBand(-20, W + 20, H * 0.7, H + 20, 5, 4, 60), W8.sea.light), "paperFlat") + g(P(tornBand(-20, W + 20, H * 0.82, H + 20, 5, 7, 60), W8.sea.face), "paperFlat");
-    const pts = [[0.5, 0.22], [0.42, 0.3], [0.58, 0.3], [0.34, 0.38], [0.66, 0.38], [0.26, 0.46], [0.74, 0.46]];
-    let b = "";
-    for (const [u, v] of pts) {
-      const x = W * u, y = H * v;
-      b += P(`M${x - 46} ${y + 4} Q${x - 22} ${y - 24} ${x} ${y} Q${x + 22} ${y - 24} ${x + 46} ${y + 4} Q${x + 22} ${y - 8} ${x} ${y + 10} Q${x - 22} ${y - 8} ${x - 46} ${y + 4} Z`, "#4A4844");
-    }
-    s += g(b, "paperE");
+    // rest: hạt đậu khô nằm yên trên mặt đất khô, không rễ, không chồi
+    const gy = H * 0.6;
+    s += soilCard(0, 0, W, H, gy, { dry: true, seed: 8, cracks: true, grass: false });
+    s += beanShape(W * 0.5, gy - 52, 120, { rot: -4, col: { face: W8.bean.dry, deep: W8.bean.dryDeep, light: "#B09270" } });
   }
   return card(W, H, s);
 }
@@ -179,7 +169,7 @@ await run([
   [`${L}.experiment.exp.exp_s1`, S1],
   [`${L}.experiment.exp.exp_s2`, S2],
   [`${L}.experiment.exp.exp_s3`, S3],
-  ...["evaporate", "pollinate", "migrate"].map((k) => [`${L}.q2.q2_${k}`, () => q2(k)]),
+  ...["rot", "shrink", "rest"].map((k) => [`${L}.q2.q2_${k}`, () => q2(k)]),
   ...["little_water", "soil", "rain", "coat"].map((k) => [`${L}.q3.q3_${k}`, () => q3(k)]),
   ...["water", "warmth", "air", "soil", "light"].map((k) => [`${L}.q4.q4_${k}`, () => q4(k)]),
   [`${L}.q5`, q5],

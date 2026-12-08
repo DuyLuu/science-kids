@@ -15,28 +15,30 @@ thinking_tool: sequence
 en: Mammal life cycles
 vi: Vòng đời động vật có vú
 > Khớp từng chữ bảng "Danh sách bài" của `_topic.md` và `syllabus.json` (`reproduction-and-life-cycles-animals` bài 1).
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-106, ngày 04/12/2026, người A. Mọi dòng `id:` để trống; dev chạy `ids` (sau `_topic.md`).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-106 (soạn 04/12/2026, người A); viết lại chữ theo rubric K1–K16 ở SK-143 (08/12/2026, content-editor E).
 
 ## Mục tiêu
 en: I can describe the life cycle of a mammal.
 vi: Em mô tả được vòng đời của một con vật có vú.
-> Chín từ EN. G1–G5: tên bài và mục tiêu là một nhóm sinh vật chung. Ví dụ voi (châu Phi, châu Á), mèo, chuột túi, thú mỏ vịt, gấu túi; không ví dụ nào chỉ có ở Việt Nam.
-> Phù hợp tuổi (ticket SK-106): con non "lớn trong bụng mẹ", không giải phẫu; người chỉ ở mức năm chặng vòng đời (đoạn năm, câu q3), không mang thai, không sinh nở ở người.
-> Ranh giới: Explorer *Lớn lên* bài 1 đã dạy bốn chặng của chó (`life_cycle`, `born`); Explorer *Gọi tên và nhóm động vật* bài 2 đã dạy `mammal`, `milk`, `fur`. Không in đậm lại. Phần mới: con non lớn trong bụng mẹ, ba cách bắt đầu cuộc đời (thú thường, thú có túi, thú đẻ trứng), chữ `reproduce`, `offspring`, năm chặng đời người. Số liệu thời gian mang thai để bài 4.
+> Chín từ EN. G1–G5: tên bài và mục tiêu là một nhóm sinh vật chung. Ví dụ mèo, voi, chuột túi, gấu túi, thú mỏ vịt; không ví dụ nào chỉ có ở Việt Nam.
+> Phù hợp tuổi (SK-106): con non "lớn trong bụng mẹ", không giải phẫu; người chỉ ở mức năm chặng vòng đời (đoạn năm, câu q3), không mang thai, không sinh nở ở người; so sánh đời thường không dùng chuyện người.
+> Ranh giới: Explorer *Lớn lên* bài 1 đã dạy bốn chặng của chó; Explorer *Gọi tên và nhóm động vật* bài 2 đã dạy `mammal`, `milk`, `fur`. Scientist chưa học hai bài đó (K14): `mammal` và `life cycle` tính là từ mới và được dạy ở đoạn một. Bốn từ của bài (K14 tay = 4): mammal, life cycle, offspring, marsupial. Bỏ `reproduce`, `pouch`, `teenager` so với bản 04/12 (nói bằng lời thường; xem Thảo luận SK-143 "Cho F").
 
 ## Ý chính
-1.en: A mammal baby grows inside its mother before it is born.
-1.vi: Con non của thú lớn lên trong bụng mẹ trước khi ra đời.
-2.en: After birth, a mother mammal feeds her baby with milk.
-2.vi: Sau khi ra đời, thú mẹ nuôi con non bằng sữa.
-3.en: A grown-up mammal can reproduce, and the life cycle starts again.
-3.vi: Thú trưởng thành có thể sinh sản, và vòng đời lại bắt đầu.
-> Từ cụ thể tới trừu tượng: con non trong bụng mẹ → bú sữa sau khi ra đời → cả vòng đời khép lại khi con trưởng thành sinh sản. Câu EN mười một, mười, mười một từ.
-> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay): ý một ↔ đoạn hai (trùng nguyên câu); ý hai ↔ đoạn ba (trùng nguyên câu); ý ba ↔ đoạn năm (trùng nguyên câu). Ý một chung với câu đầu đoạn ba ba từ (mammal, baby, mother), ít hơn đoạn hai. Đoạn một, bốn không ghép ý chính.
+1.en: A baby grows inside its mother until it is born.
+1.vi: Con non lớn lên trong bụng mẹ cho tới khi ra đời.
+2.en: After birth, a mammal baby drinks its mother's milk.
+2.vi: Sau khi ra đời, con non của thú bú sữa mẹ.
+3.en: A grown mammal has young of its own, so new life begins.
+3.vi: Thú trưởng thành có con non của riêng mình, nên sự sống mới bắt đầu.
+> Từ cụ thể tới trừu tượng: con non trong bụng mẹ → bú sữa sau khi ra đời → vòng đời khép lại khi con lớn có con. Câu EN mười, chín, mười hai từ. Ý hai, ba còn thuật ngữ (mammal) đứng sau phần tả.
+> Ghép với câu đầu đoạn (đếm tay): ý một ↔ đoạn hai ("Before an elephant calf is born, it grows inside its mother.": grows, inside, mother, born); ý hai ↔ đoạn ba ("After an elephant calf is born, it drinks its mother's milk.": after, drinks, mother's, milk); ý ba ↔ đoạn năm ("A grown mammal has young of its own.": grown, mammal, young, own). Đoạn một không ghép ý chính. SK-143 vòng 3 (tester: ý một hoà ô 2 và ô 4): ý một bỏ chữ "mammal" (trùng câu đầu đoạn bốn) và câu đầu đoạn bốn đổi "mammal baby" thành "young mammal" (không còn "baby"): ý một chung bốn từ với đoạn hai (grows, inside, mother, born), hai từ với đoạn bốn (inside, mother), hai từ với đoạn ba.
+> K1–K16 (SK-143, 08/12): bậc viết lại chữ (đoạn, ý chính, chữ Quiz; giữ thứ tự ý, ảnh, Chơi); trước trượt khoảng 8/16 (K1, K3, K4, K5, K10, K12, K13, K14) → sau 0/16 (đếm tay); K14 = 4 (mammal, life cycle, offspring, marsupial); câu đầu đoạn một là "A kitten is born…", không thuật ngữ; đoạn năm trả lời Câu hỏi trục. Số liệu: không con số nào trong đoạn đọc (K16).
+> Soát K5, K8, K10, K13: K5 có Câu hỏi trục, câu hỏi dẫn ở cuối đoạn một và đoạn năm là câu trả lời, nối bằng "Then" (đoạn hai), "But" (đoạn bốn), "So" (đoạn năm); K8 ba ý không có "X is called Y", mỗi ý một thuật ngữ; K10 mọi câu Quiz có dòng "dựa trên đoạn n"; K13 mọi `explanation_*` và `feedback` có "so/because" hoặc dùng lại so sánh của bài.
 
 ## Khởi động
 
-> Hai câu, khác dạng: w1 `true_false` ôn Explorer *Lớn lên* bài 2 (mèo con do mẹ đẻ ra, không nở từ trứng; nền cho đoạn hai), w2 `single_choice` ôn Explorer *Gọi tên và nhóm động vật* bài 2 (nhận ra con vật có vú). DOK một.
+> Hai câu, khác dạng: w1 `true_false` ôn Explorer *Lớn lên* bài 2 (mèo con do mẹ đẻ ra, không nở từ trứng; nền cho đoạn hai), w2 `single_choice` ôn Explorer *Gọi tên và nhóm động vật* bài 2 (nhận ra con vật có vú). DOK một. Lựa chọn sai không dùng chữ "amphibian", "reptile" (K14).
 
 ### w1
 id: f186d1b7-e7a5-4f6e-b01b-0a9453bfc864
@@ -53,13 +55,13 @@ image.alt.vi: Mấy chú mèo con lông mềm nằm cuộn ngủ bên nhau
 answer: false
 hint.en: Think about where a kitten is before it is born.
 hint.vi: Em nghĩ xem trước khi ra đời, mèo con ở đâu.
-explanation_correct.en: Kittens are born from their mother. Chicks are the ones that hatch from eggs.
-explanation_correct.vi: Mèo con do mèo mẹ đẻ ra. Gà con mới là con nở ra từ trứng.
-explanation_wrong.en: It is false. A mother cat gives birth to her kittens.
-explanation_wrong.vi: Câu này sai. Mèo mẹ đẻ ra mèo con.
-feedback_true.en: Cats are mammals. A mother cat gives birth to live kittens.
-feedback_true.vi: Mèo là con vật có vú. Mèo mẹ đẻ ra mèo con.
-> `explanation_correct` đứng một mình (thẻ ôn): hai câu bảy và tám từ. Ảnh mèo con nằm ngủ: tả vật được hỏi, không tả bằng chứng (không mèo mẹ đang cho bú, không trứng).
+explanation_correct.en: Kittens grow inside their mother, so they are born, not hatched.
+explanation_correct.vi: Mèo con lớn lên trong bụng mẹ, nên chúng được đẻ ra chứ không nở từ trứng.
+explanation_wrong.en: It is false. A kitten grows inside its mother, so it does not hatch.
+explanation_wrong.vi: Câu này sai. Mèo con lớn lên trong bụng mẹ, nên nó không nở từ trứng.
+feedback_true.en: A kitten grows inside its mother, so it is born, not hatched.
+feedback_true.vi: Mèo con lớn trong bụng mẹ, nên nó được đẻ ra chứ không nở từ trứng.
+> Đếm từ: `explanation_correct` mười từ, `explanation_wrong` mười ba, `feedback_true` mười hai. `explanation_correct` đứng một mình (thẻ ôn).
 
 ### w2
 id: 014b732f-6d5d-4d19-99ac-6a1aee350de9
@@ -73,12 +75,12 @@ prompt.vi: Con vật nào dưới đây là con vật có vú?
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: A young elephant drinking milk beside its mother
 image.alt.vi: Voi con đang bú sữa bên cạnh voi mẹ
-hint.en: Look for fur, and think about which mother makes milk.
-hint.vi: Em tìm con có lông mao, và nghĩ xem con mẹ nào có sữa.
-explanation_correct.en: Yes. A cow has hair and feeds her calf with milk.
-explanation_correct.vi: Đúng rồi. Con bò có lông và nuôi bê con bằng sữa.
-explanation_wrong.en: The answer is the cow. It has hair and makes milk for its calf.
-explanation_wrong.vi: Đáp án là con bò. Bò có lông và có sữa nuôi bê con.
+hint.en: Look for hair, and think about which mother makes milk.
+hint.vi: Em tìm con có lông, và nghĩ xem con mẹ nào có sữa.
+explanation_correct.en: Yes. A cow has hair and makes milk, so it is a mammal.
+explanation_correct.vi: Đúng rồi. Con bò có lông và có sữa, nên nó là con vật có vú.
+explanation_wrong.en: The cow is a mammal because it has hair and makes milk.
+explanation_wrong.vi: Con bò là con vật có vú vì nó có lông và có sữa.
 > Bốn lựa chọn ảnh chụp ngoài trời, cùng khung, con vật nhìn nghiêng, đứng một mình. Hình câu hỏi là ảnh đoạn ba; app ẩn.
 
 #### option w2_cow
@@ -91,8 +93,8 @@ image.alt.vi: Con bò đứng trên đồng cỏ xanh
 
 #### option w2_hen
 correct: false
-feedback.en: A hen has feathers and lays eggs. It is a bird.
-feedback.vi: Gà mái có lông vũ và đẻ trứng. Nó là chim.
+feedback.en: A hen has feathers and lays eggs, so it is a bird.
+feedback.vi: Gà mái có lông vũ và đẻ trứng, nên nó là chim.
 label.en: Hen
 label.vi: Gà mái
 image.brief: [ảnh] Một con gà mái đứng trên sân đất hay bãi cỏ, nhìn nghiêng, không có gà con, không có trứng (Commons CC0, CC BY). Không người, không chữ. Từ khoá tìm ảnh (EN): hen standing grass side view
@@ -101,8 +103,8 @@ image.alt.vi: Con gà mái nâu đứng trên cỏ
 
 #### option w2_frog
 correct: false
-feedback.en: A frog has smooth, wet skin and no fur. It is an amphibian.
-feedback.vi: Con ếch có da trơn, ướt và không có lông. Nó là lưỡng cư.
+feedback.en: A frog has smooth, wet skin and no hair, so it is not a mammal.
+feedback.vi: Con ếch có da trơn, ướt và không có lông, nên nó không phải con vật có vú.
 label.en: Frog
 label.vi: Con ếch
 image.brief: [ảnh] Một con ếch ngồi trên lá hay mép ao, nhìn nghiêng, thấy rõ da ướt (Commons CC0, CC BY); khác ảnh ếch của Explorer. Không người, không tay, không chữ. Từ khoá tìm ảnh (EN): frog sitting leaf side view
@@ -111,8 +113,8 @@ image.alt.vi: Con ếch xanh ngồi trên lá
 
 #### option w2_crocodile
 correct: false
-feedback.en: A crocodile has scales and lays eggs. It is a reptile.
-feedback.vi: Cá sấu có vảy và đẻ trứng. Nó là bò sát.
+feedback.en: A crocodile has scales, not hair, so it is not a mammal.
+feedback.vi: Cá sấu có vảy chứ không có lông, nên nó không phải con vật có vú.
 label.en: Crocodile
 label.vi: Cá sấu
 image.brief: [ảnh] Một con cá sấu nằm phơi nắng trên bờ sông, nhìn nghiêng, miệng khép (Commons CC0, CC BY, hoặc USFWS, NPS phạm vi công cộng). Không người, không con mồi, không chữ. Từ khoá tìm ảnh (EN): crocodile resting riverbank side view
@@ -121,50 +123,51 @@ image.alt.vi: Con cá sấu nằm trên bờ sông
 
 ## Đọc
 
-> Năm đoạn, một trăm chín mươi tám từ EN (đếm tay 04/12: bốn mươi ba, ba mươi tư, bốn mươi, ba mươi tám, bốn mươi ba), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 245 · 175 · 215 · 225 · 240. VI khoảng 255 · 185 · 235 · 245 · 250. Dưới mức 290 / 270. Máy đếm lại.
-> Mạch: vật sống sinh sản, đời con; em đã biết vòng đời chó → con non lớn trong bụng mẹ → bú sữa, được chăm, học theo đàn → không phải thú nào cũng bắt đầu giống nhau: thú có túi, thú đẻ trứng → con trưởng thành sinh sản, vòng đời lại bắt đầu; người cũng là thú (năm chặng); chuột đi nhanh, voi đi chậm.
+> Câu hỏi trục: How does a mammal's life cycle keep going round? · Vòng đời của một con vật có vú cứ quay vòng như thế nào?
+> Năm đoạn, 204 từ EN (đếm tay 08/12: 44, 36, 35, 45, 44), câu dài nhất mười hai từ. Ký tự (có dấu cách, bỏ `**`, đếm tay) EN: 230 · 176 · 192 · 238 · 181. VI: 236 · 175 · 155 · 210 · 180. Tất cả ≤ 245 (trần 260); đoạn dài nhất là đoạn bốn EN 238 và đoạn một VI 236. (SK-143 vòng 3, đếm tay: đoạn bốn EN 237 → 238, VI 218 → 210; đoạn năm EN 232 → 181, VI 224 → 180, bỏ câu chuột, voi vì lệch trục (K2, K6); số từ đoạn năm 44 → 35, đoạn bốn còn 44 (đếm lại); K15 đoạn bốn: câu "Its babies drink milk too" gộp vào câu thú mỏ vịt, còn ba sự kiện mới.)
+> Mạch: mèo con ra đời, lớn, có con → vòng đời, đời con, thú (đoạn một) → voi con lớn trong bụng mẹ, ra đời (đoạn hai) → bú sữa, được chăm, học theo đàn (đoạn ba) → không phải thú nào cũng ở trong bụng mẹ lâu: chuột túi, thú mỏ vịt (đoạn bốn) → con lớn có con, vòng quay khép lại; người cũng vậy; chuột nhanh, voi chậm (đoạn năm).
 > Dừng lại nghĩ sau đoạn ba: chuột túi mới sinh bé bằng hạt lạc, lớn tiếp ở đâu; đoạn bốn trả lời. Không chấm (D6).
-> Từ in đậm: reproduce, offspring (đoạn một), marsupials, pouch (đoạn bốn), teenager (đoạn năm, từ `extra`).
-> Hình: bốn ảnh thật (mèo mẹ và một mèo con mới sinh, voi con bú mẹ, chuột túi có con trong túi, đàn voi nhiều thế hệ) và một hình giấy cắt (voi mẹ với bóng con non bên trong, đoạn hai).
+> Từ in đậm: life cycle, offspring, mammals (đoạn một), marsupials (đoạn bốn).
+> Hình: bốn ảnh thật (mèo mẹ và mèo con, voi con bú mẹ, chuột túi có con, đàn voi nhiều thế hệ) và một hình giấy cắt (voi mẹ với bóng con non bên trong, đoạn hai).
 
 ### read
 id: 739d5416-6486-41e5-838e-06c2c2cd515d
 type: read_passage
 version: 1
 stop.after: 3
-stop.question.en: A newborn kangaroo is about as small as a peanut. Where does it grow next?
-stop.question.vi: Chuột túi mới sinh chỉ bé bằng hạt lạc. Tiếp theo, nó lớn lên ở đâu?
+stop.question.en: A baby kangaroo is born as tiny as a peanut. Where does it grow next?
+stop.question.vi: Chuột túi con sinh ra chỉ bé bằng hạt lạc. Tiếp theo, nó lớn lên ở đâu?
 
 #### paragraph read_p1
-text.en: Living things **reproduce**, which means they make new living things like themselves. You already know that a dog is born, grows, has puppies and grows old. Scientists call the young of any living thing its **offspring**. Let's follow the life cycle of a mammal.
-text.vi: Vật sống sinh sản, nghĩa là chúng tạo ra những vật sống mới giống mình. Em đã biết chó sinh ra, lớn lên, có chó con rồi già đi. Các nhà khoa học gọi chung con non của mọi vật sống là đời con. Mình cùng theo dõi vòng đời của một con vật có vú nhé.
+text.en: A kitten is born, then it grows up. Later, it has kittens of its own. We call this path a **life cycle**{life_cycle}. Its kittens are called its **offspring**. Animals with hair that feed their babies milk are **mammals**. How does a mammal's life begin?
+text.vi: Mèo con ra đời, rồi lớn lên. Sau này, nó có mèo con của riêng mình. Đường đi ấy gọi là vòng đời. Những mèo con ấy là đời con của nó. Con vật có lông và nuôi con bằng sữa là con vật có vú. Cuộc đời của một con vật có vú bắt đầu thế nào?
 image.brief: [ảnh] Một con mèo mẹ nằm nghỉ, sát bên là một mèo con mới sinh (Commons CC0, CC BY). Không người, không tay, không vòng cổ, không đồ có chữ. Từ khoá tìm ảnh (EN): mother cat with newborn kitten
 image.alt.en: A mother cat resting with her newborn kitten
 image.alt.vi: Mèo mẹ nằm nghỉ cùng mèo con mới sinh
-> Ảnh đã chọn (designer 04/12): mèo mẹ với **một** mèo con mới sinh (Meitei, CC0), không phải ba bốn con; alt và câu q1 nói số ít theo ảnh.
-> Câu dài nhất mười bốn từ (câu hai). "Đời con" là cách nói cho trẻ của "offspring" ([CẦN KIỂM] thuật ngữ VI, PM chốt; sách sinh học dùng "thế hệ con").
+> Ảnh đã chọn (designer 04/12): mèo mẹ với **một** mèo con mới sinh (Meitei, CC0). Câu đầu "A kitten is born, then it grows up." không thuật ngữ (K1). Ba tên (life cycle, offspring, mammals) đều đứng sau phần tả (K3) và là câu đỡ (câu đặt tên). Câu hỏi dẫn ở cuối đoạn (K5).
+> "Đời con" là cách nói cho trẻ của "offspring" ([CẦN KIỂM] thuật ngữ VI, PM chốt; sách sinh học dùng "thế hệ con"). Câu "Con vật có lông và nuôi con bằng sữa là con vật có vú" là mô tả gọn, đủ cho mức này.
 
 #### paragraph read_p2
-text.en: A mammal baby grows inside its mother before it is born. Inside, it is warm and safe. It gets food and air from its mother's body. When it is big enough, the baby is born.
-text.vi: Con non của thú lớn lên trong bụng mẹ trước khi ra đời. Ở trong đó, con non được ấm và an toàn. Nó nhận thức ăn và không khí từ cơ thể mẹ. Khi đủ lớn, con non ra đời.
+text.en: Before an elephant calf is born, it grows inside its mother. In there, it is warm and safe, like a snug sleeping bag. It gets food and air from her body. Then the calf is born.
+text.vi: Trước khi ra đời, voi con lớn lên trong bụng mẹ. Ở trong đó, nó ấm và an toàn, như nằm trong chiếc túi ngủ êm. Nó nhận thức ăn và không khí từ cơ thể mẹ. Rồi voi con ra đời.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang 3:2, nền kem: dáng một con voi mẹ nhìn nghiêng, màu xám ấm, bụng tròn; bên trong bụng là một bóng voi con cuộn tròn màu kem nhạt, mờ, không chi tiết cơ thể, không cơ quan bên trong. Cỏ thấp dưới chân. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): mother elephant with calf silhouette inside illustration
 image.alt.en: A mother elephant with a faint calf shape inside
 image.alt.vi: Voi mẹ với bóng voi con mờ bên trong
-> Ba mươi tư từ. Phù hợp tuổi: chỉ "lớn trong bụng mẹ", không tên cơ quan, không cách con non vào đó. Hình theo Quy ước hình `_topic.md` (bóng con non mờ, không vẽ cơ quan).
-> [CẦN KIỂM] Con non của thú có nhau thai nhận chất dinh dưỡng và ô-xi từ máu mẹ qua nhau thai; chữ cho trẻ nói "food and air from its mother's body". Nguồn (chưa mở): Natural History Museum (London), "What is a mammal?"; Encyclopaedia Britannica, "Placental mammal".
+> Ý "ở bên trong, không thấy được" có so sánh đời thường (K4): chiếc túi ngủ êm. Phù hợp tuổi: chỉ "lớn trong bụng mẹ", không tên cơ quan, không cách con non vào đó, không so sánh với người. Hình theo Quy ước hình `_topic.md`.
+> [CẦN KIỂM] So sánh mới: con non trong bụng mẹ "ấm và an toàn như trong chiếc túi ngủ êm" (đơn giản hoá; con non được che chở, giữ ấm, nuôi). Con non của thú có nhau thai nhận chất dinh dưỡng và ô-xi từ máu mẹ qua nhau thai; chữ cho trẻ nói "food and air from her body". Nguồn (chưa mở): Natural History Museum (London), "What is a mammal?"; Encyclopaedia Britannica, "Placental mammal".
 
 #### paragraph read_p3
-text.en: After birth, a mother mammal feeds her baby with milk. Milk is the baby's first food. Mammal parents also keep their young warm and safe. Young elephants stay with their family for years and learn where to find water.
-text.vi: Sau khi ra đời, thú mẹ nuôi con non bằng sữa. Sữa là thức ăn đầu tiên của con non. Bố mẹ thú còn giữ cho con ấm và an toàn. Voi con ở cùng gia đình nhiều năm và học cách tìm tới chỗ có nước.
+text.en: After an elephant calf is born, it drinks its mother's milk. Milk is its first food. Mammal parents also keep their young warm and safe. The calf follows its family and learns where water is.
+text.vi: Sau khi ra đời, voi con bú sữa mẹ. Sữa là thức ăn đầu tiên của nó. Bố mẹ thú còn giữ cho con non ấm và an toàn. Voi con đi theo gia đình và học nơi có nước.
 image.brief: [ảnh] Một voi con đứng dưới bụng voi mẹ, đang bú sữa, ngoài tự nhiên (xa-van hay rừng thưa), thấy rõ cả hai con (Commons CC0, CC BY, hoặc USFWS phạm vi công cộng). Không người, không xe, không hàng rào vườn thú, không chữ. Từ khoá tìm ảnh (EN): elephant calf suckling mother wild
 image.alt.en: A young elephant drinking milk beside its mother
 image.alt.vi: Voi con đang bú sữa bên cạnh voi mẹ
-> Bốn mươi từ; câu dài nhất mười bốn từ (câu bốn).
+> Câu dài nhất mười một từ. Ba sự kiện: bú sữa; bố mẹ giữ ấm; con theo gia đình. Câu "Milk is its first food" là câu đỡ.
 > [CẦN KIỂM] Voi con bú sữa tới khoảng hai tới bốn năm và ở trong đàn do voi cái già nhất dẫn; voi đầu đàn nhớ đường tới chỗ có nước trong mùa khô. Nguồn (chưa mở): San Diego Zoo Wildlife Alliance, "African elephant"; Smithsonian's National Zoo, "Asian elephant".
 
 #### think read_think_pouch
-label.en: In its mother's pouch
-label.vi: Trong túi của mẹ
+label.en: In a pocket on mother's belly
+label.vi: Trong cái túi trên bụng mẹ
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung tròn trên nền giấy điệp: chuột túi mẹ nhìn nghiêng, chiếc túi trước bụng hơi phồng. Ba lựa chọn cùng khung, cùng nền cỏ khô. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): kangaroo mother pouch illustration
 image.alt.en: A kangaroo mother with a rounded pouch
 image.alt.vi: Chuột túi mẹ với chiếc túi phồng trước bụng
@@ -182,26 +185,26 @@ label.vi: Một mình trong bãi cỏ cao
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng khung: bãi cỏ cao vàng nhạt, không có con vật nào. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): tall dry grass illustration
 image.alt.en: Tall grass with nobody in it
 image.alt.vi: Bãi cỏ cao không có ai
-> Câu hỏi mười bốn từ (hai câu); lựa chọn dài nhất năm từ. Ba hình là kết quả, không chấm; đoạn bốn trả lời.
+> Câu hỏi mười bốn từ (hai câu); lựa chọn dài nhất bảy từ. Ba hình là kết quả, không chấm; đoạn bốn trả lời. Nhãn đầu bỏ chữ "pouch" (K14), khoá `read_think_pouch` giữ.
 > [CẦN KIỂM] Chuột túi đỏ mới sinh dài khoảng hai xăng-ti-mét, nặng dưới một gam, tự bò vào túi mẹ và ở đó khoảng tám tháng. Nguồn (chưa mở): Australian Museum, "Red kangaroo"; San Diego Zoo Wildlife Alliance, "Kangaroo".
 
 #### paragraph read_p4
-text.en: Not every mammal starts life the same way. **Marsupials**, like kangaroos, are born tiny and crawl into a **pouch**. They drink milk there for months. Platypuses and echidnas even lay eggs! Their babies hatch, then drink milk too.
-text.vi: Không phải con vật có vú nào cũng bắt đầu cuộc đời giống nhau. Thú có túi, như chuột túi, sinh ra rất nhỏ rồi bò vào túi của mẹ. Chúng bú sữa trong túi suốt nhiều tháng. Thú mỏ vịt và thú lông nhím còn đẻ trứng! Con non nở ra, rồi cũng bú sữa.
+text.en: Not every young mammal stays inside its mother for long. A baby kangaroo is born as tiny as a peanut. It crawls into a pocket on its mother's belly. Kangaroos and koalas are **marsupials**. But a platypus lays eggs, yet its babies drink milk!
+text.vi: Không phải con thú nào cũng ở trong bụng mẹ lâu. Chuột túi con sinh ra chỉ bé bằng hạt lạc. Nó bò vào cái túi trên bụng mẹ. Chuột túi và gấu túi là thú có túi. Nhưng thú mỏ vịt đẻ trứng, mà con non vẫn bú sữa!
 image.brief: [ảnh] Một con chuột túi mẹ đứng trên đồng cỏ khô, đầu chuột túi con thò ra khỏi túi trước bụng mẹ, thấy rõ cả hai (Commons CC0, CC BY). Không người, không hàng rào vườn thú, không biển chữ. Từ khoá tìm ảnh (EN): kangaroo joey in pouch
 image.alt.en: A young kangaroo peeking out of its mother's pouch
 image.alt.vi: Chuột túi con thò đầu ra khỏi túi của mẹ
-> Ba mươi tám từ. Đoạn bác ý sai `all_mammals_give_birth` (thú mỏ vịt, thú lông nhím đẻ trứng mà vẫn bú sữa).
-> [CẦN KIỂM] Thú mỏ vịt, bốn loài thú lông nhím đẻ trứng vỏ mềm; con non nở ra bú sữa. Nguồn (chưa mở): Australian Museum, "Monotremes". Tên VI "thú lông nhím" (echidna) hay "thú lông nhím mỏ ngắn"; PM chốt.
+> Câu dài nhất mười một từ. Hạt lạc là so sánh cỡ (K4). Đoạn bác ý sai `all_mammals_give_birth` (thú mỏ vịt đẻ trứng mà vẫn bú sữa). Tên thú có túi đứng sau hai câu tả (K3); koala có trong đoạn để câu q2 (K10). Sinh vật cụ thể (kangaroo, koala, platypus) có ảnh, không core: nhận ở mức bài (SK-143 Quyết định đã ghi).
+> [CẦN KIỂM] Thú mỏ vịt đẻ trứng vỏ mềm; con non nở ra bú sữa. Chuột túi và gấu túi con sinh ra rất nhỏ, bò vào túi mẹ. Nguồn (chưa mở): Australian Museum, "Monotremes", "Marsupials". Đã bỏ thú lông nhím khỏi chữ.
 
 #### paragraph read_p5
-text.en: A grown-up mammal can reproduce, and the life cycle starts again. Humans are mammals, too. A baby grows into a child, then a **teenager**, then an adult. Later, adults grow older. Mice race through these stages in months, but elephants take many years.
-text.vi: Thú trưởng thành có thể sinh sản, và vòng đời lại bắt đầu. Con người cũng là thú. Em bé lớn lên thành trẻ em, rồi thiếu niên, rồi người lớn. Về sau, người lớn già đi. Chuột đi hết các chặng này trong vài tháng, còn voi cần rất nhiều năm.
+text.en: A grown mammal has young of its own. So the life cycle goes round and round, like a wheel. People are mammals too. A person goes from baby to child, teenager, adult and older adult.
+text.vi: Thú trưởng thành có con non của riêng mình. Vì vậy, vòng đời cứ quay vòng, như một bánh xe. Con người cũng là thú. Một người đi từ em bé, trẻ em, thiếu niên, người lớn tới người già.
 image.brief: [ảnh] Một đàn voi đi qua đồng cỏ hay bãi sông: vài voi trưởng thành lớn, một voi già, hai ba voi con nhỏ đi giữa đàn, thấy rõ nhiều cỡ khác nhau (Commons CC0, CC BY); khác ảnh đoạn ba. Không người, không xe, không chữ. Từ khoá tìm ảnh (EN): elephant herd adults calves walking
 image.alt.en: An elephant herd with adults and small calves
 image.alt.vi: Một đàn voi có voi lớn và voi con
-> Bốn mươi ba từ; câu dài nhất mười hai từ. Người chỉ ở mức năm chặng vòng đời (ticket SK-106); ảnh là voi, không ảnh người.
-> [CẦN KIỂM] Chuột nhắt có thể sinh sản khi khoảng sáu tới tám tuần tuổi; voi cái thường có con đầu lòng khi khoảng mười tới mười lăm tuổi. Nguồn (chưa mở): Animal Diversity Web, "Mus musculus", "Loxodonta africana".
+> Đoạn cuối trả lời Câu hỏi trục (vòng đời quay vòng: con lớn có con; "round and round, like a wheel"). Câu dài nhất mười hai từ. Người chỉ ở mức năm chặng vòng đời; ảnh là voi, không ảnh người. Hai sự kiện: thú lớn có con (vòng quay); người đi qua năm chặng. SK-143 vòng 3: bỏ câu "A mouse takes months, but an elephant takes years." (ý khác trục, hai mệnh đề); chuột nhanh, voi chậm đã có ở bài 04 và 08.
+> [CẦN KIỂM] So sánh mới: vòng đời "quay vòng như một bánh xe" (hình ảnh; mỗi thế hệ con lớn lên rồi có con, lặp lại). Chuột nhắt có thể sinh sản khi khoảng sáu tới tám tuần tuổi; voi cái thường có con đầu lòng khi khoảng mười tới mười lăm tuổi. Nguồn (chưa mở): Animal Diversity Web, "Mus musculus", "Loxodonta africana".
 
 ### new_words
 id: a0875276-00de-4f3e-8255-60e454622009
@@ -209,11 +212,11 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: reproduce, offspring, marsupial, pouch
+term_keys: mammal, life_cycle, offspring, marsupial
 
 ## Chơi
 
-> Hàng `arrange_board` / `row` (khớp `thinking_tool: sequence`): cuộc đời một con voi, ý chính một, hai, ba. Năm ô, ô một đặt sẵn (con non lớn trong bụng mẹ), bé đặt bốn thẻ: ra đời và bú sữa → học theo đàn → lớn thành voi trưởng thành → có voi con của mình. Chế độ `check_all`. Bậc 1: `row` có ô mốc, không nhãn mũi tên, không số đo.
+> Hàng `arrange_board` / `row` (khớp `thinking_tool: sequence`): cuộc đời một con voi, ý chính một, hai, ba. Năm ô, ô một đặt sẵn (con non lớn trong bụng mẹ), bé đặt bốn thẻ: ra đời và bú sữa → học theo đàn → lớn thành voi trưởng thành → có voi con của mình. Chế độ `check_all`. Bậc 1: `row` có ô mốc, không nhãn mũi tên, không số đo. Giữ nguyên (SK-143: chữ đổi, Chơi giữ).
 > Năm thẻ giấy cắt vuông một trên một, cùng một dáng voi giấy cắt (cùng màu xám ấm, cùng nền cỏ kem), chỉ khác cỡ voi và cảnh. Không nền (`row` không có `background_image`).
 > Khác Chơi bài 2 (`axis`). Câu q3 `order_sequence` xếp năm chặng đời người, không lặp chuỗi này.
 
@@ -258,8 +261,8 @@ label.vi: Ra đời và bú sữa
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền: voi con rất nhỏ đứng sát dưới bụng voi mẹ, vòi cong lên. Không mũi tên, không chữ, không chi tiết cơ thể. Từ khoá tìm ảnh (EN): baby elephant drinking milk card illustration
 image.alt.en: A tiny calf drinking milk under its mother
 image.alt.vi: Voi con nhỏ xíu bú sữa dưới bụng mẹ
-feedback.en: A newborn calf cannot find food alone yet. What does its mother give it?
-feedback.vi: Voi con mới sinh chưa tự tìm được thức ăn. Voi mẹ cho nó gì?
+feedback.en: A tiny calf cannot find food alone yet. What does its mother give it?
+feedback.vi: Voi con bé xíu chưa tự tìm được thức ăn. Voi mẹ cho nó gì?
 
 #### card arrange_learn
 label.en: Learns from its family
@@ -287,53 +290,54 @@ image.alt.en: A grown elephant beside a brand new calf
 image.alt.vi: Voi trưởng thành đứng cạnh một voi con mới sinh
 feedback.en: Here a grown elephant has a baby. Does that happen early or late in life?
 feedback.vi: Ở đây một con voi lớn đã có con. Điều đó xảy ra sớm hay muộn trong đời?
-> `feedback` hỏi về chính thẻ, không nói ô số mấy. `prompt` mười ba từ, `start` mười một từ (hai câu), `done` mười hai từ; `feedback` dài nhất mười bốn từ (hai câu).
+> `feedback` thẻ Chơi hỏi về chính thẻ, không nói ô số mấy; giữ nguyên (SK-143: Chơi giữ). Thẻ `arrange_milk` còn chữ "newborn" (từ của bài 04): ghi ở Thảo luận cho pm xét (đổi "A tiny calf" nếu pm muốn sạch K14).
 
 ## Quiz
 
 > Hình tư duy: sequence (lộ trình ở `_topic.md`; `thinking_tool` ở frontmatter).
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 2, 2, 2, 3, 3 (Scientist 1·3·2). Bốn format: `true_false` (q1; q6 lời Na), `single_choice` bốn lựa chọn (q2, q5), `order_sequence` (q3, năm thẻ), `fill_blank_bank` (q4, câu Từ mới). Một câu misconception: q6 `all_mammals_give_birth`.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 2, 2, 2, 3, 3 (Scientist 1·3·2). Bốn format: `true_false` (q1; q6 lời Na), `single_choice` bốn lựa chọn (q2, q5), `order_sequence` (q3, năm thẻ), `fill_blank_bank` (q4, câu Từ mới). Một câu misconception: q6 `all_mammals_give_birth`. Hai câu "định nghĩa → tên": w2 (nhận ra con vật có vú) và q4 (câu Từ mới); q2 áp ý vào con vật mới (SK-143 vòng 3, `version` 2: lời hỏi thành tình huống "con non sinh ra bé xíu, lớn tiếp trong túi mẹ; mẹ là con vật nào?", đáp án, ảnh không đổi, nên không còn là câu tên ↔ đặc điểm; K11).
 > Dãy format tf, sc, os, fbb, sc, tf (`_topic.md`); khác bài 2.
 > Kiểu hình: q1, q6 ảnh thật; q2, q4 ảnh thật; q3, q5 giấy cắt.
+> Dựa trên đoạn: q1 đoạn ba; q2 đoạn bốn; q3 đoạn năm; q4 đoạn một; q5 đoạn ba; q6 đoạn bốn.
 
 ### q1
 id: a492db2c-b543-4a18-afcb-8ca5453ebf7b
 format: true_false
 version: 1
 dok: 1
-prompt.en: After birth, a mother mammal feeds her baby with milk.
-prompt.vi: Sau khi ra đời, con non của thú được mẹ nuôi bằng sữa.
+prompt.en: A baby mammal drinks its mother's milk after it is born.
+prompt.vi: Sau khi ra đời, con non của thú bú sữa mẹ.
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: A mother cat resting with her newborn kitten
 image.alt.vi: Mèo mẹ nằm nghỉ cùng mèo con mới sinh
 answer: true
 hint.en: Think about the young elephant and its mother.
 hint.vi: Em nhớ lại voi con và voi mẹ.
-explanation_correct.en: Yes. Milk is a mammal baby's first food.
-explanation_correct.vi: Đúng rồi. Sữa là thức ăn đầu tiên của con non loài thú.
-explanation_wrong.en: It is true. Every mammal mother makes milk for her young.
-explanation_wrong.vi: Câu này đúng. Thú mẹ nào cũng có sữa nuôi con.
-feedback_false.en: Kittens, calves and even baby platypuses all drink their mother's milk.
-feedback_false.vi: Mèo con, bê con và cả thú mỏ vịt con đều bú sữa mẹ.
-> Ảnh đoạn một (mèo mẹ nằm nghỉ với một mèo con mới sinh): tả vật được hỏi.
+explanation_correct.en: Yes. A mammal mother makes milk, so her baby has food after birth.
+explanation_correct.vi: Đúng rồi. Thú mẹ có sữa, nên con non có thức ăn ngay sau khi ra đời.
+explanation_wrong.en: It is true. Mammal mothers make milk, so babies have food after birth.
+explanation_wrong.vi: Câu này đúng. Thú mẹ có sữa, nên con non có thức ăn sau khi ra đời.
+feedback_false.en: Kittens, calves and baby platypuses all drink milk, because their mothers make it.
+feedback_false.vi: Mèo con, bê con và cả thú mỏ vịt con đều bú sữa, vì mẹ chúng có sữa.
+> Dựa trên đoạn ba (và bốn cho thú mỏ vịt). Ảnh đoạn một (mèo mẹ nằm nghỉ với một mèo con mới sinh): tả vật được hỏi. Giải thích mười hai và mười một từ; `feedback_false` mười hai từ.
 
 ### q2
 id: d86974c8-ce66-45d7-b684-c5d722635f7e
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which of these animals is a marsupial?
-prompt.vi: Con vật nào dưới đây là thú có túi?
+prompt.en: A baby is born tiny and finishes growing in its mother's pocket. Which animal is the mother?
+prompt.vi: Một con non sinh ra bé xíu và lớn tiếp trong túi của mẹ. Mẹ của nó là con vật nào?
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A young kangaroo peeking out of its mother's pouch
 image.alt.vi: Chuột túi con thò đầu ra khỏi túi của mẹ
-hint.en: Which baby is born tiny and keeps growing outside its mother's body?
-hint.vi: Con non nào sinh ra rất nhỏ rồi lớn tiếp bên ngoài cơ thể mẹ?
-explanation_correct.en: Yes. A koala baby grows in its mother's pouch, like a kangaroo.
-explanation_correct.vi: Đúng rồi. Gấu túi con lớn lên trong túi của mẹ, giống chuột túi.
-explanation_wrong.en: The answer is the koala. Its tiny baby grows in a pouch.
-explanation_wrong.vi: Đáp án là gấu túi. Con non bé xíu của nó lớn lên trong túi.
-> DOK 2: áp ý "thú có túi" (đoạn bốn) vào một con vật mới. Gấu trúc là lựa chọn nhiễu có chủ ý (con non rất nhỏ nhưng không có túi). Bốn ảnh chụp ngoài trời, con vật trưởng thành một mình, không thấy con non, không thấy túi (để ảnh không lộ đáp án). Hình câu hỏi là ảnh đoạn bốn; app ẩn.
+hint.en: Think about the tiny kangaroo baby that crawls into a pocket.
+hint.vi: Em nghĩ tới chuột túi con bé xíu bò vào cái túi trên bụng mẹ.
+explanation_correct.en: Yes. A koala baby grows in its mother's pocket, so it is a marsupial.
+explanation_correct.vi: Đúng rồi. Gấu túi con lớn lên trong túi của mẹ, nên nó là thú có túi.
+explanation_wrong.en: The koala is a marsupial because its tiny baby grows in a pocket.
+explanation_wrong.vi: Gấu túi là thú có túi vì con non bé xíu của nó lớn lên trong cái túi.
+> Dựa trên đoạn bốn ("Kangaroos and koalas are marsupials"). DOK 2: áp ý "thú có túi" vào con vật nhìn từ ảnh. Gấu trúc là lựa chọn nhiễu có chủ ý (con non rất nhỏ nhưng không có túi). Bốn ảnh chụp ngoài trời, con vật trưởng thành một mình, không thấy con non, không thấy túi. Hình câu hỏi là ảnh đoạn bốn; app ẩn.
 > [CẦN KIỂM] Gấu túi con ở trong túi mẹ khoảng sáu tháng; gấu trúc lớn sơ sinh nặng khoảng một trăm gam nhưng là thú có nhau thai. Nguồn (chưa mở): Australian Koala Foundation, "Koala life cycle"; Smithsonian's National Zoo, "Giant panda".
 
 #### option q2_koala
@@ -346,8 +350,8 @@ image.alt.vi: Gấu túi ôm cành cây
 
 #### option q2_panda
 correct: false
-feedback.en: A panda cub is tiny at birth, but it grows inside its mother.
-feedback.vi: Gấu trúc con sinh ra rất nhỏ, nhưng nó lớn lên trong bụng mẹ.
+feedback.en: A panda cub grows inside its mother, so it has no pocket.
+feedback.vi: Gấu trúc con lớn lên trong bụng mẹ, nên nó không có túi.
 label.en: Giant panda
 label.vi: Gấu trúc
 image.brief: [ảnh] Một con gấu trúc lớn trưởng thành ngồi ăn tre trong rừng tre hay khu nuôi có cây xanh, không thấy hàng rào có chữ, không có con non (Commons CC0, CC BY). Không người, không chữ. Từ khoá tìm ảnh (EN): giant panda eating bamboo
@@ -356,8 +360,8 @@ image.alt.vi: Gấu trúc đang ăn tre
 
 #### option q2_rabbit
 correct: false
-feedback.en: Baby rabbits grow inside their mother and are born in a burrow.
-feedback.vi: Thỏ con lớn lên trong bụng mẹ và ra đời trong hang.
+feedback.en: Baby rabbits grow inside their mother, so they need no pocket.
+feedback.vi: Thỏ con lớn lên trong bụng mẹ, nên chúng không cần cái túi.
 label.en: Rabbit
 label.vi: Con thỏ
 image.brief: [ảnh] Một con thỏ hoang hay thỏ nâu ngồi trên bãi cỏ, nhìn nghiêng (Commons CC0, CC BY). Không người, không lồng, không chữ. Từ khoá tìm ảnh (EN): wild rabbit sitting grass
@@ -366,8 +370,8 @@ image.alt.vi: Con thỏ nâu ngồi trên cỏ
 
 #### option q2_monkey
 correct: false
-feedback.en: A baby monkey grows inside its mother, then clings to her fur.
-feedback.vi: Khỉ con lớn lên trong bụng mẹ, rồi bám vào lông mẹ.
+feedback.en: A baby monkey grows inside its mother, so it needs no pocket.
+feedback.vi: Khỉ con lớn lên trong bụng mẹ, nên nó không cần cái túi.
 label.en: Monkey
 label.vi: Con khỉ
 image.brief: [ảnh] Một con khỉ trưởng thành ngồi trên cành cây trong rừng, một mình, không có khỉ con (Commons CC0, CC BY). Không người, không chữ. Từ khoá tìm ảnh (EN): macaque monkey sitting branch
@@ -379,19 +383,19 @@ id: 8940e040-fb64-4792-a902-682cc3b5c00f
 format: order_sequence
 version: 1
 dok: 2
-prompt.en: Humans are mammals, too. Put the stages of a human life in order.
-prompt.vi: Con người cũng là thú. Em xếp các chặng trong đời người theo thứ tự.
+prompt.en: People are mammals too. Put the stages of a person's life in order.
+prompt.vi: Con người cũng là thú. Em xếp các chặng trong đời một người theo thứ tự.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: An elephant herd with adults and small calves
 image.alt.vi: Một đàn voi có voi lớn và voi con
 answer: q3_baby, q3_child, q3_teen, q3_adult, q3_older
 hint.en: Start with the smallest person. Who grows into whom?
 hint.vi: Em bắt đầu từ người nhỏ nhất. Ai lớn lên thành ai?
-explanation_correct.en: Yes. A baby becomes a child, a teenager, an adult, then an older adult.
-explanation_correct.vi: Đúng rồi. Em bé lớn thành trẻ em, thiếu niên, người lớn, rồi người già.
-explanation_wrong.en: The order is baby, child, teenager, adult, then older adult.
-explanation_wrong.vi: Thứ tự là em bé, trẻ em, thiếu niên, người lớn, rồi người già.
-> DOK 2: áp các chặng của thú vào đời người (đoạn năm). Chỉ mức vòng đời (ticket SK-106). Năm thẻ giấy cắt khung vuông một trên một (khung `order_item`), bộ hình người ở Quy ước hình `_topic.md`. Khác chuỗi Chơi (voi). Hình câu hỏi là ảnh đoạn năm; app ẩn.
+explanation_correct.en: Yes. People grow older step by step, so the baby comes first.
+explanation_correct.vi: Đúng rồi. Con người già đi từng bước, nên em bé đứng đầu.
+explanation_wrong.en: People grow older, so the baby comes first and the older adult last.
+explanation_wrong.vi: Con người ngày càng lớn tuổi, nên em bé đứng đầu và người già đứng cuối.
+> Dựa trên đoạn năm (câu "A person goes from baby to child, teenager, adult and older adult"). DOK 2: áp các chặng của thú vào đời người. Chỉ mức vòng đời (SK-106). Năm thẻ giấy cắt khung vuông một trên một, bộ hình người ở Quy ước hình `_topic.md`. Khác chuỗi Chơi (voi). Hình câu hỏi là ảnh đoạn năm; app ẩn. "Teenager" là nhãn thẻ, không dạy như thuật ngữ (từ thường của Movers/Flyers, [CẦN KIỂM] khi chạy `terms`).
 
 #### item q3_baby
 label.en: Baby
@@ -441,13 +445,13 @@ image.alt.vi: Voi con đang bú sữa bên cạnh voi mẹ
 sentence.en: Kittens, foals and calves are all the {1} of mammals.
 sentence.vi: Mèo con, ngựa con và bê con đều là {1} của thú.
 answers: q4_offspring
-hint.en: Which word means the young that living things make?
-hint.vi: Từ nào chỉ những con non mà vật sống sinh ra?
-explanation_correct.en: Yes. Young animals are the offspring of their parents.
-explanation_correct.vi: Đúng rồi. Con non là đời con của bố mẹ chúng.
-explanation_wrong.en: The word is offspring. It means the young of a living thing.
-explanation_wrong.vi: Từ cần điền là đời con. Đó là con non của một vật sống.
-> Câu Từ mới (SK-047), DOK 2: dùng từ core `offspring` cho ba con non mới. Câu không chứa gốc từ. Bốn thẻ là danh từ số nhiều, cùng ảnh chụp ngoài trời khung thẻ từ 4:3. Hình câu hỏi là ảnh đoạn ba; app ẩn.
+hint.en: Think about a mother horse and her foal. What is the foal to her?
+hint.vi: Em nghĩ tới ngựa mẹ và ngựa con. Ngựa con là gì của ngựa mẹ?
+explanation_correct.en: Foals, kittens and calves all came from parents, so they are their offspring.
+explanation_correct.vi: Ngựa con, mèo con và bê con đều do bố mẹ sinh ra, nên là đời con của chúng.
+explanation_wrong.en: The word is offspring, because these are the young of mammals.
+explanation_wrong.vi: Từ cần điền là đời con, vì đây là con non của loài thú.
+> Dựa trên đoạn một ("Its kittens are called its offspring"). Câu Từ mới (SK-047), DOK 2: dùng từ core `offspring` cho ba con non mới. Câu không chứa gốc từ. Bốn thẻ là danh từ số nhiều, cùng ảnh chụp ngoài trời khung thẻ từ 4:3. Hình câu hỏi là ảnh đoạn ba; app ẩn.
 
 #### bank q4_offspring
 label.en: offspring
@@ -459,8 +463,8 @@ image.alt.vi: Ngựa con đứng sát bên ngựa mẹ
 #### bank q4_parents
 label.en: parents
 label.vi: bố mẹ
-feedback.en: Parents are the grown-ups. Kittens and foals are the young ones.
-feedback.vi: Bố mẹ là con vật đã lớn. Mèo con và ngựa con là con non.
+feedback.en: Parents are the grown-ups, so kittens and foals are not parents.
+feedback.vi: Bố mẹ là con vật đã lớn, nên mèo con và ngựa con không phải bố mẹ.
 image.brief: [ảnh] Hai con ngựa trưởng thành đứng cạnh nhau trên đồng cỏ, không có ngựa con (Commons CC0, CC BY); khác ảnh `q4_offspring`. Không người, không yên cương, không chữ. Từ khoá tìm ảnh (EN): two adult horses meadow
 image.alt.en: Two grown horses standing together
 image.alt.vi: Hai con ngựa lớn đứng cạnh nhau
@@ -468,8 +472,8 @@ image.alt.vi: Hai con ngựa lớn đứng cạnh nhau
 #### bank q4_eggs
 label.en: eggs
 label.vi: trứng
-feedback.en: Kittens, foals and calves are born. They do not come from eggs.
-feedback.vi: Mèo con, ngựa con và bê con do mẹ đẻ ra. Chúng không nở từ trứng.
+feedback.en: Kittens, foals and calves grow inside their mother, so they do not come from eggs.
+feedback.vi: Mèo con, ngựa con và bê con lớn trong bụng mẹ, nên chúng không nở từ trứng.
 image.brief: [ảnh] Ba bốn quả trứng chim nguyên vỏ trong một cái tổ cỏ khô ngoài trời (Commons CC0, CC BY). Không trứng vỡ, không tay, không chữ. Từ khoá tìm ảnh (EN): bird eggs in grass nest
 image.alt.en: Whole eggs in a grass nest
 image.alt.vi: Những quả trứng nguyên vỏ trong tổ cỏ
@@ -477,8 +481,8 @@ image.alt.vi: Những quả trứng nguyên vỏ trong tổ cỏ
 #### bank q4_nests
 label.en: nests
 label.vi: tổ
-feedback.en: A nest is a home some animals build. It is not a young animal.
-feedback.vi: Tổ là nhà mà một số con vật làm. Tổ không phải là con non.
+feedback.en: A nest is a home, so it is not a young animal.
+feedback.vi: Tổ là nhà của con vật, nên tổ không phải là con non.
 image.brief: [ảnh] Một cái tổ chim trống kết bằng cành nhỏ trên chạc cây (Commons CC0, CC BY). Không trứng, không chim, không tay, không chữ. Từ khoá tìm ảnh (EN): empty bird nest twigs tree
 image.alt.en: An empty nest of twigs in a tree
 image.alt.vi: Một cái tổ cành cây trống trên cây
@@ -488,19 +492,19 @@ id: 9108dd35-df9c-4e73-b54e-8a48840be48e
 format: single_choice
 version: 1
 dok: 3
-prompt.en: Baby sea turtles live without a parent. Why does a newborn mammal need one?
-prompt.vi: Rùa biển con sống được mà không cần bố mẹ. Vì sao thú mới sinh lại cần mẹ?
+prompt.en: Baby sea turtles live without a parent. Why does a baby mammal need one?
+prompt.vi: Rùa biển con sống được mà không cần bố mẹ. Vì sao con non của thú lại cần mẹ?
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: A mother elephant with a faint calf shape inside
 image.alt.vi: Voi mẹ với bóng voi con mờ bên trong
-hint.en: What is a mammal baby's very first food, and who gives it?
-hint.vi: Thức ăn đầu tiên của thú con là gì, và ai cho nó?
-explanation_correct.en: Yes. Only its mother can give it milk, so it must stay close.
-explanation_correct.vi: Đúng rồi. Chỉ mẹ mới cho được sữa, nên thú con phải ở gần mẹ.
-explanation_wrong.en: The answer is milk. A newborn mammal needs its mother's milk to live.
-explanation_wrong.vi: Đáp án là sữa. Thú mới sinh cần sữa mẹ để sống.
-> DOK 3 "chọn lý do đúng nhất": so một con vật không được chăm (rùa biển) với thú, nối đoạn ba. Câu hỏi hai câu, sáu và bảy từ. Bốn lựa chọn giấy cắt cùng nền kem, cùng một thú con nhìn nghiêng (bê con), chỉ khác cảnh. Hình câu hỏi là hình đoạn hai; app ẩn.
-> [CẦN KIỂM] Rùa biển mẹ đẻ trứng trên bãi cát rồi bỏ đi; rùa con tự nở, tự bò ra biển. Nguồn (chưa mở): NOAA Fisheries, "Sea turtles"; Discoverer *Đại dương* bài 6 đã nói rùa biển về bãi đẻ.
+hint.en: Think about what a hungry baby needs most.
+hint.vi: Em nghĩ xem một con non đói cần nhất điều gì.
+explanation_correct.en: Yes. Only its mother makes milk, so the baby must stay close to her.
+explanation_correct.vi: Đúng rồi. Chỉ mẹ mới có sữa, nên con non phải ở gần mẹ.
+explanation_wrong.en: It needs milk. A baby mammal cannot find food alone, so it needs its mother.
+explanation_wrong.vi: Nó cần sữa. Con non của thú chưa tự tìm được thức ăn, nên cần mẹ.
+> Dựa trên đoạn ba ("Milk is its first food"). DOK 3 "chọn lý do đúng nhất": so một con vật không được chăm (rùa biển, chỉ là tình huống trong câu hỏi, không là đáp án) với thú. Câu hỏi hai câu, mười và mười hai từ. Bốn lựa chọn giấy cắt cùng nền kem, cùng một thú con nhìn nghiêng (bê con), chỉ khác cảnh. Hình câu hỏi là hình đoạn hai; app ẩn. Bỏ "newborn" khỏi câu hỏi (từ của bài 04).
+> [CẦN KIỂM] Rùa biển mẹ đẻ trứng trên bãi cát rồi bỏ đi; rùa con tự nở, tự bò ra biển. Nguồn (chưa mở): NOAA Fisheries, "Sea turtles".
 
 #### option q5_milk
 correct: true
@@ -512,8 +516,8 @@ image.alt.vi: Bê con bú sữa mẹ
 
 #### option q5_bigger
 correct: false
-feedback.en: Being bigger does not feed a baby. It still needs food from somewhere.
-feedback.vi: To hơn không làm con non no bụng. Nó vẫn cần thức ăn từ đâu đó.
+feedback.en: Being bigger does not feed a baby, so it still needs milk.
+feedback.vi: To hơn không làm con non no bụng, nên nó vẫn cần sữa.
 label.en: It is born much bigger than a turtle
 label.vi: Nó sinh ra to hơn rùa con nhiều
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền: bê con đứng cạnh một rùa biển con nhỏ xíu, thấy rõ chênh lệch cỡ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): calf beside tiny turtle hatchling illustration
@@ -522,8 +526,8 @@ image.alt.vi: Bê con đứng cạnh rùa con nhỏ xíu
 
 #### option q5_shell
 correct: false
-feedback.en: Many mammals have no shell and do well. The real need is food.
-feedback.vi: Nhiều loài thú không có mai mà vẫn sống tốt. Điều cần thật sự là thức ăn.
+feedback.en: A shell gives no food, so the real need is milk.
+feedback.vi: Cái mai không cho thức ăn, nên điều cần thật sự là sữa.
 label.en: It has no shell to protect it
 label.vi: Nó không có mai để che chở
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền: bê con đứng một mình, cạnh đó một chiếc mai rùa rỗng nhỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): calf beside empty turtle shell illustration
@@ -532,14 +536,14 @@ image.alt.vi: Bê con cạnh một chiếc mai rùa rỗng
 
 #### option q5_eyes
 correct: false
-feedback.en: Calves and foals can see at birth, yet they still need milk.
-feedback.vi: Bê con và ngựa con sinh ra đã nhìn thấy, nhưng vẫn cần bú sữa.
+feedback.en: Seeing does not make milk, so a baby still needs its mother.
+feedback.vi: Nhìn thấy không làm ra sữa, nên con non vẫn cần mẹ.
 label.en: It cannot see when it is born
 label.vi: Nó sinh ra chưa nhìn thấy gì
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền: bê con nằm cuộn trên cỏ, mắt là một vệt cong khép lại. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): calf lying eyes closed illustration
 image.alt.en: A calf lying down with its eyes shut
 image.alt.vi: Bê con nằm, mắt nhắm
-> [CẦN KIỂM] Bê con, ngựa con sinh ra đã mở mắt; mèo con, chó con mới sinh nhắm mắt khoảng một tới hai tuần. Nguồn (chưa mở): Encyclopaedia Britannica, "Calf"; ASPCA hay RSPCA, "Kitten development".
+> Feedback không còn nêu chuyện bê, ngựa con mở mắt lúc sinh (không có trong đoạn đọc; K10).
 
 ### q6
 id: d8643f01-3b46-49c9-9e0c-7fd05886360d
@@ -562,19 +566,19 @@ answer: false
 image.brief: [ảnh] Một con thú mỏ vịt bơi gần mặt nước hay nằm trên bờ suối, thấy rõ mỏ dẹt và lông nâu (Commons CC0, CC BY); khác ảnh thẻ thưởng. Không trứng, không con non, không người, không tay, không chữ. Từ khoá tìm ảnh (EN): platypus swimming stream
 image.alt.en: A platypus swimming in a stream
 image.alt.vi: Thú mỏ vịt bơi trong suối
-hint.en: Think about what a baby platypus drinks after it hatches.
-hint.vi: Em nghĩ xem thú mỏ vịt con uống gì sau khi nở.
-explanation_correct.en: Platypuses lay eggs, but they have fur and feed their babies milk. They are mammals.
-explanation_correct.vi: Thú mỏ vịt đẻ trứng, nhưng chúng có lông mao và nuôi con bằng sữa. Chúng là thú.
-explanation_wrong.en: It is false. A platypus has fur and makes milk, so it is a mammal.
-explanation_wrong.vi: Câu này sai. Thú mỏ vịt có lông mao và có sữa, nên nó là thú.
-feedback_true.en: Baby platypuses drink milk from their mother. That is what mammals do.
-feedback_true.vi: Thú mỏ vịt con bú sữa mẹ. Đó là điều loài thú làm.
-> DOK 3: bắt lỗi lời Na (ý sai `all_mammals_give_birth`). Câu `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu mười hai và ba từ. Ảnh thú mỏ vịt bơi: tả con vật được nói tới, không tả trứng.
+hint.en: Think about what makes an animal a mammal.
+hint.vi: Em nghĩ xem điều gì làm một con vật là thú.
+explanation_correct.en: A platypus has hair and feeds its babies milk, so it is a mammal.
+explanation_correct.vi: Thú mỏ vịt có lông và nuôi con bằng sữa, nên nó là thú.
+explanation_wrong.en: It is false. A platypus has hair and makes milk, so it is a mammal.
+explanation_wrong.vi: Câu này sai. Thú mỏ vịt có lông và có sữa, nên nó là thú.
+feedback_true.en: Baby platypuses drink their mother's milk, so they belong with mammals.
+feedback_true.vi: Thú mỏ vịt con bú sữa mẹ, nên chúng thuộc nhóm thú.
+> Dựa trên đoạn bốn ("But a platypus lays eggs! Its babies drink milk too") và đoạn một (thú: có lông, nuôi con bằng sữa). DOK 3: bắt lỗi lời Na (ý sai `all_mammals_give_birth`). Câu `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn): mười ba từ. Ảnh thú mỏ vịt bơi: tả con vật được nói tới, không tả trứng.
 
 ## Câu hỏi mở
 
-> Câu so sánh (DOK 3), nối ý chính một và hai với đoạn bốn. Bé nói to với người lớn; không chấm, không nhập chữ (D6).
+> Câu so sánh (DOK 3), nối ý chính một với đoạn bốn. Dựa trên đoạn hai và bốn. Bé nói to với người lớn; không chấm, không nhập chữ (D6).
 
 ### open
 id: 5e28a59c-4e5e-429b-9b30-ccf0b0f8f669
@@ -590,9 +594,9 @@ hints.1.en: Think about where each baby grows before it is born.
 hints.1.vi: Em nghĩ xem mỗi con non lớn lên ở đâu trước khi ra đời.
 hints.2.en: How big is each baby at birth, and where does it go next?
 hints.2.vi: Mỗi con non to cỡ nào khi ra đời, và sau đó nó ở đâu?
-sample.en: An elephant calf grows inside its mother for a long time and is born big. A kangaroo is born tiny. Then it grows in its mother's pouch, drinking milk.
-sample.vi: Voi con lớn lên trong bụng mẹ rất lâu và sinh ra đã to. Chuột túi sinh ra rất nhỏ. Rồi nó lớn tiếp trong túi của mẹ và bú sữa.
-> Câu hỏi mười một từ; câu mẫu ba mươi từ (giới hạn bốn mươi). Ý chấm bốn, ba, bốn từ.
+sample.en: An elephant calf grows inside its mother until it is born. A kangaroo is born tiny and crawls into a pocket on its mother's belly.
+sample.vi: Voi con lớn lên trong bụng mẹ cho tới khi ra đời. Chuột túi sinh ra rất nhỏ và bò vào cái túi trên bụng mẹ.
+> Câu hỏi mười một từ; câu mẫu hai mươi sáu từ (giới hạn bốn mươi). Ý chấm bốn, ba, năm từ.
 
 #### point open_inside
 text.en: Elephant grows inside mother
@@ -603,20 +607,31 @@ text.en: Kangaroo born tiny
 text.vi: Chuột túi sinh ra rất nhỏ
 
 #### point open_pouch
-text.en: Kangaroo grows in pouch
-text.vi: Chuột túi lớn tiếp trong túi
+text.en: Kangaroo grows in a pocket
+text.vi: Chuột túi lớn tiếp trong cái túi
 
 ## Từ vựng
 
-> Bốn từ core (reproduce, offspring, marsupial, pouch), cả bốn in đậm một lần ở phần Đọc; một từ extra (teenager, in đậm ở đoạn năm). Không lặp từ core đã học (`mammal`, `milk`, `fur`, `life_cycle`, `born`, `baby`, `adult`).
+> Bốn từ core (mammal, life cycle, offspring, marsupial), cả bốn in đậm một lần ở phần Đọc (K14 tay = 4). Bỏ `reproduce`, `pouch`, `teenager` so với 04/12. Không còn từ extra.
 
-### reproduce
-id: 326c0990-b9a0-47d9-b9c3-a6d0e89e13fb
+### mammal
+id: 112f9968-4832-48b7-83ae-3c9dc70bb4f6
 tier: core
-term.en: reproduce
-term.vi: sinh sản
-example.en: Cats reproduce by having kittens.
-example.vi: Mèo sinh sản bằng cách đẻ ra mèo con.
+term.en: mammal
+term.vi: con vật có vú
+example.en: A cat is a mammal.
+example.vi: Mèo là một con vật có vú.
+image.brief: Dùng lại hình `read_p1`.
+image.alt.en: A mother cat resting with her newborn kitten
+image.alt.vi: Mèo mẹ nằm nghỉ cùng mèo con mới sinh
+
+### life_cycle
+id: df1d31cf-1ad4-4232-b654-b4c9faf05697
+tier: core
+term.en: life cycle
+term.vi: vòng đời
+example.en: A mouse has a short life cycle.
+example.vi: Chuột có vòng đời ngắn.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: An elephant herd with adults and small calves
 image.alt.vi: Một đàn voi có voi lớn và voi con
@@ -643,28 +658,6 @@ image.brief: Dùng lại hình `q2_koala`.
 image.alt.en: A koala holding on to a tree branch
 image.alt.vi: Gấu túi ôm cành cây
 
-### pouch
-id: 0517de82-27fb-4e79-aeab-6c325efa2a2a
-tier: core
-term.en: pouch
-term.vi: cái túi (của thú có túi)
-example.en: The joey peeks out of its mother's pouch.
-example.vi: Chuột túi con thò đầu ra khỏi túi của mẹ.
-image.brief: Dùng lại hình `read_p4`.
-image.alt.en: A young kangaroo peeking out of its mother's pouch
-image.alt.vi: Chuột túi con thò đầu ra khỏi túi của mẹ
-
-### teenager
-id: 4bce62fb-27fe-4329-97de-ebead4736b4a
-tier: extra
-term.en: teenager
-term.vi: thiếu niên
-example.en: A teenager is older than a child but not yet an adult.
-example.vi: Thiếu niên lớn hơn trẻ em nhưng chưa là người lớn.
-image.brief: Dùng lại hình `q3_teen`.
-image.alt.en: A tall teenager standing
-image.alt.vi: Một bạn thiếu niên cao đứng thẳng
-
 ## Thưởng
 
 ### platypus
@@ -680,36 +673,37 @@ fact.vi: Thú mỏ vịt đẻ một tới ba quả trứng, mỗi quả nhỏ h
 image.brief: [ảnh] Thú mỏ vịt trên bờ suối hay dưới nước trong, cắt vuông, thấy rõ mỏ dẹt, chân màng (Commons CC0, CC BY, **không** CC BY-SA); khác ảnh câu q6. Không người, không tay, không chữ. Từ khoá tìm ảnh (EN): platypus close up bill
 image.alt.en: A platypus with its flat bill and webbed feet
 image.alt.vi: Thú mỏ vịt với chiếc mỏ dẹt và chân có màng
-> [CẦN KIỂM] Thú mỏ vịt cái thường đẻ hai trứng (một tới ba), trứng dài khoảng mười một tới mười bốn mi-li-mét, ấp khoảng mười ngày. Nguồn (chưa mở): Australian Museum, "Platypus"; Animal Diversity Web, "Ornithorhynchus anatinus". `fact` thẻ không trùng đoạn bốn (đoạn chỉ nói "đẻ trứng").
+> [CẦN KIỂM] Thú mỏ vịt cái thường đẻ hai trứng (một tới ba), trứng dài khoảng mười một tới mười bốn mi-li-mét, ấp khoảng mười ngày. Nguồn (chưa mở): Australian Museum, "Platypus"; Animal Diversity Web, "Ornithorhynchus anatinus". `fact` thẻ không trùng đoạn bốn (đoạn chỉ nói "đẻ trứng"). Số trong `fact` kèm mốc (quả nho).
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh thật (mười bảy):** w1 mèo con ngủ; bốn con vật w2 (bò, gà mái, ếch, cá sấu); `read_p1` mèo mẹ và một mèo con mới sinh; `read_p3` voi con bú mẹ; `read_p4` chuột túi con thò đầu khỏi túi; `read_p5` đàn voi nhiều cỡ; bốn con vật q2 (gấu túi, gấu trúc, thỏ, khỉ; không thấy con non, không thấy túi); bốn thẻ q4 (ngựa con bên mẹ, hai ngựa lớn, trứng trong tổ cỏ, tổ cành trống); q6 thú mỏ vịt bơi; thẻ thưởng thú mỏ vịt cận cảnh. Không người, không tay, không chữ, không vòng cổ, thẻ tai; không cảnh sinh nở, không giao phối, không trứng vỡ.
-- **Giấy cắt style E (SK-106):** voi mẹ có bóng con non mờ bên trong (`read_p2`, `arrange_inside`; chỉ dáng, không cơ quan); ba `think` cùng khung tròn; năm thẻ Chơi cùng dáng voi; năm hình người q3 (bộ chung của chủ đề, Quy ước hình); bốn lựa chọn q5 cùng dáng bê con; câu hỏi mở hai nửa. Không mũi tên, không chữ, không số.
+- **Ảnh thật (mười bảy), không đổi:** w1 mèo con ngủ; bốn con vật w2 (bò, gà mái, ếch, cá sấu); `read_p1` mèo mẹ và một mèo con mới sinh; `read_p3` voi con bú mẹ; `read_p4` chuột túi con thò đầu khỏi túi; `read_p5` đàn voi nhiều cỡ; bốn con vật q2 (gấu túi, gấu trúc, thỏ, khỉ; không thấy con non, không thấy túi); bốn thẻ q4 (ngựa con bên mẹ, hai ngựa lớn, trứng trong tổ cỏ, tổ cành trống); q6 thú mỏ vịt bơi; thẻ thưởng thú mỏ vịt cận cảnh. Không người, không tay, không chữ, không vòng cổ, thẻ tai; không cảnh sinh nở, không giao phối, không trứng vỡ.
+- **Giấy cắt style E (SK-106), không đổi:** voi mẹ có bóng con non mờ bên trong (`read_p2`, `arrange_inside`; chỉ dáng, không cơ quan); ba `think` cùng khung tròn (nhãn đầu đổi chữ thành "trong cái túi trên bụng mẹ", hình giữ); năm thẻ Chơi cùng dáng voi; năm hình người q3 (bộ chung của chủ đề, Quy ước hình); bốn lựa chọn q5 cùng dáng bê con; câu hỏi mở hai nửa. Không mũi tên, không chữ, không số.
 - **Chuỗi cùng cảnh (luật khung 8):** năm thẻ Chơi một dáng voi, một nền; năm hình người cùng nền, cùng hướng; bốn lựa chọn q5 cùng bê con.
-- **Ảnh thật: mười bảy. Hình vẽ (giấy cắt) mới: mười chín** (một đoạn; ba `think`; năm thẻ Chơi; năm thẻ q3; bốn lựa chọn q5; câu hỏi mở). Mượn bài khác: không.
+- **Ảnh mới cần (SK-143): không.** Hai hình từ vựng mới dùng lại `read_p1` (`mammal`) và `read_p5` (`life_cycle`). Gỡ chỗ dùng cũ: hình từ `reproduce` (`read_p5`), `pouch` (`read_p4`), `teenager` (`q3_teen`); ảnh gốc còn dùng ở chỗ khác.
+- **Ảnh thật: mười bảy. Hình vẽ (giấy cắt) mới: mười chín.** Mượn bài khác: không.
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
-| `read_p1` | đoạn một, hình câu q1 (hiện) | 2 |
+| `read_p1` | đoạn một, hình câu q1 (hiện), từ `mammal` | 3 |
 | `read_p2` | đoạn hai, hình câu q5 (ẩn) | 2 |
 | `read_p3` | đoạn ba, hình câu w2 (ẩn), hình câu q4 (ẩn) | 3 |
-| `read_p4` | đoạn bốn, hình câu q2 (ẩn), từ `pouch` | 3 |
-| `read_p5` | đoạn năm, hình câu q3 (ẩn), từ `reproduce` | 3 |
+| `read_p4` | đoạn bốn, hình câu q2 (ẩn) | 2 |
+| `read_p5` | đoạn năm, hình câu q3 (ẩn), từ `life_cycle` | 3 |
 | `q2_koala` | lựa chọn q2, từ `marsupial` | 2 |
-| `q3_teen` | thẻ q3, từ `teenager` | 2 |
 | `q4_offspring` | thẻ q4, từ `offspring` | 2 |
 | còn lại | một chỗ | 1 |
 
 - Trong lượt, ảnh hiện: w1 mèo con ngủ, bốn lựa chọn w2, `read_p1` (q1), bốn lựa chọn q2, năm thẻ q3, bốn thẻ q4, bốn lựa chọn q5, ảnh thú mỏ vịt q6. Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ.
-- **Khó tìm:** voi con bú mẹ ngoài tự nhiên CC BY (nếu chỉ có ảnh vườn thú, chọn ảnh không thấy hàng rào, biển); thú lông nhím không cần ảnh (chỉ trong chữ). Thú mỏ vịt hai ảnh khác nhau (q6 bơi, thẻ thưởng cận cảnh).
+- **Khó tìm:** voi con bú mẹ ngoài tự nhiên CC BY (nếu chỉ có ảnh vườn thú, chọn ảnh không thấy hàng rào, biển). Thú mỏ vịt hai ảnh khác nhau (q6 bơi, thẻ thưởng cận cảnh).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` (w1, ôn `lon-len/con-vat-de-con`), `single_choice` (w2, ôn `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`, cả hai đã có `id`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, không `fact`, năm từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, không nền). Không Thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `single_choice` ×2, `order_sequence` (năm thẻ), `fill_blank_bank` (bốn thẻ). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `platypus` (`rare`, bộ mới `new_life`).
-- **Tham chiếu:** `misconception: all_mammals_give_birth` (q6) → `_topic.md`. Không mượn hình bài khác. Chạy `ids` theo thứ tự `_topic.md` → bài 1 → 2 → 3 → 4 (bài 2, 3, 4 ôn và mượn hình bài trước).
-- **Bold khác dạng từ:** `**Marsupials**` (đoạn bốn, viết hoa đầu câu, đuôi -s) trỏ từ `marsupial`. `**teenager**` là từ `extra`.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 43 · 34 · 40 · 38 · 43 = 198; câu Dừng lại nghĩ mười bốn; câu hỏi mở 11; câu mẫu 30; ý dài nhất 4. Câu EN dài nhất mười bốn từ (đoạn một câu hai, đoạn ba câu bốn, `feedback` Chơi). Mục tiêu chín từ.
-- **Giọng đọc:** VI không chữ số; nghe thử "thú mỏ vịt", "thú lông nhím", "đời con", "gấu túi", "thiếu niên". EN nghe thử "marsupial", "echidnas", "platypuses", "offspring".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** reproduce, offspring, marsupial, pouch, platypus, echidna, kangaroo, koala, foal, teenager, peanut.
+- **Block và format:** Khởi động `true_false` (w1, ôn `lon-len/con-vat-de-con`), `single_choice` (w2, ôn `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`, cả hai đã có `id`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core: `mammal`, `life_cycle` mới, `id` trống; `offspring`, `marsupial` giữ `id`). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, không nền). Không Thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `single_choice` ×2, `order_sequence` (năm thẻ), `fill_blank_bank` (bốn thẻ). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `platypus` (`rare`, bộ `new_life`).
+- **Tham chiếu:** `misconception: all_mammals_give_birth` (q6) → `_topic.md`. Không mượn hình bài khác. Chạy `ids` theo thứ tự `_topic.md` → bài 1 → 2 → 3 → 4.
+- **Bold:** `**life cycle**{life_cycle}`, `**offspring**`, `**mammals**` (số nhiều → `mammal`), `**marsupials**` (số nhiều → `marsupial`).
+- **id bỏ (SK-143):** vocab `reproduce` (326c0990-b9a0-47d9-b9c3-a6d0e89e13fb), `pouch` (0517de82-27fb-4e79-aeab-6c325efa2a2a), `teenager` (4bce62fb-27fe-4329-97de-ebead4736b4a). Khối mới `id:` trống: vocab `mammal`, `life_cycle`.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 44 · 36 · 35 · 45 · 44 = 204; câu Dừng lại nghĩ mười bốn; câu hỏi mở 11; câu mẫu 26. Câu EN dài nhất mười hai từ. Mục tiêu chín từ.
+- **Giọng đọc:** VI không chữ số; nghe thử "thú mỏ vịt", "đời con", "gấu túi", "thiếu niên", "túi ngủ". EN nghe thử "marsupial", "platypuses", "offspring".
+- **Từ EN có thể ngoài Starters/Movers/Flyers (ứng viên K14 máy):** mammal, life cycle, offspring, marsupial, kangaroo, koala, platypus, peanut, calf, foal, teenager.

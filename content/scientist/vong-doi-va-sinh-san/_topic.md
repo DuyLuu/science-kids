@@ -41,7 +41,7 @@ statement.vi: Con vật có vú nào cũng đẻ con. Không có con vật có v
 correction.en: Most mammals give birth, but platypuses and echidnas lay eggs. Their babies still drink milk.
 correction.vi: Phần lớn con vật có vú đẻ con, nhưng thú mỏ vịt và thú lông nhím đẻ trứng. Con non của chúng vẫn bú sữa.
 > [CẦN KIỂM] Thú đơn huyệt (monotreme) gồm thú mỏ vịt và bốn loài thú lông nhím (echidna), chỉ sống ở Úc và New Guinea; con cái đẻ trứng vỏ mềm, con non nở ra bú sữa tiết qua da (không có núm vú). Nguồn (chưa mở): Australian Museum, "Monotremes"; Animal Diversity Web, "Ornithorhynchus anatinus". Ý sai sinh ra vì bé học "thú đẻ con, bú sữa" như một luật không ngoại lệ (Explorer *Gọi tên và nhóm động vật* bài 2).
-note: Bài 1 (đoạn bốn bác; câu q6 lời Na). Thêm 04/12 cho SK-106, nháp AI.
+note: Bài 1 (đoạn bốn bác; câu q6 lời Na). Thêm 04/12 cho SK-106, nháp AI. SK-143 (08/12): viết lại chữ bài 1; `correction` giữ nguyên, đoạn bốn và câu q6 vẫn bắt ý này.
 
 ### every_egg_hatches
 id: 96e25d4d-3ca8-41b2-8aa5-a2ff31c2e2d1
@@ -50,7 +50,7 @@ statement.vi: Quả trứng chim nào cũng nở thành chim non, chỉ cần ch
 correction.en: Only a fertilised egg that is kept warm can grow into a chick.
 correction.vi: Chỉ quả trứng đã được thụ tinh và được giữ ấm mới lớn thành chim non.
 > [CẦN KIỂM] Gà mái đẻ trứng cả khi không có gà trống; trứng không được thụ tinh không bao giờ nở. Trứng đã thụ tinh cần được ấp ấm (gà khoảng ba mươi bảy độ rưỡi) khoảng hai mươi mốt ngày. Trứng gà bán ở chợ phần lớn không được thụ tinh. Nguồn (chưa mở): University of Illinois Extension, "Incubation and embryology"; Penn State Extension, "Incubating eggs". Ý sai sinh ra vì bé thấy "gà con nở từ trứng" (Explorer *Lớn lên* bài 3) và nghĩ trứng nào cũng vậy.
-note: Bài 2 (đoạn hai, ba bác; câu q6 lời Na). Chữ cho trẻ chỉ nói "trứng được thụ tinh", không tả cách thụ tinh (ticket SK-106). Thêm 04/12 cho SK-106, nháp AI.
+note: Bài 2 (đoạn hai, ba bác; câu q6 lời Na). Chữ cho trẻ chỉ nói "trứng được thụ tinh", không tả cách thụ tinh (ticket SK-106). Thêm 04/12 cho SK-106, nháp AI. SK-143 (08/12): viết lại chữ bài 2; `correction` giữ nguyên.
 
 ### every_insect_has_pupa
 id: 7f3ff929-b5ce-423a-9433-44e271834229
@@ -59,7 +59,7 @@ statement.vi: Côn trùng nào cũng đổi hình bên trong một cái nhộng,
 correction.en: Some insects, like dragonflies and grasshoppers, have no pupa. Their young are called nymphs.
 correction.vi: Có côn trùng không có giai đoạn nhộng, như chuồn chuồn và châu chấu. Con non của chúng gọi là thiếu trùng.
 > [CẦN KIỂM] Biến thái hoàn toàn (trứng, ấu trùng, nhộng, trưởng thành): bướm, bọ cánh cứng (bọ rùa), ruồi, ong, kiến. Biến thái không hoàn toàn (trứng, thiếu trùng, trưởng thành): chuồn chuồn, châu chấu, gián, bọ xít. Tên VI của "nymph" là "thiếu trùng" (côn trùng học Việt Nam); sách phổ thông có nơi gọi chung là "ấu trùng". PM chốt thuật ngữ; nghe thử TTS. Nguồn (chưa mở): Natural History Museum (London), "What is metamorphosis?"; Amateur Entomologists' Society, "Insect life cycles". Ý sai sinh ra vì vòng đời bướm là ví dụ bé gặp nhiều nhất (Explorer *Lớn lên* bài 4).
-note: Bài 3 (đoạn bốn, năm bác; câu q4, câu q6 lời Na). Thêm 04/12 cho SK-106, nháp AI.
+note: Bài 3 (đoạn bốn, năm bác; câu q4, câu q6 lời Na). Thêm 04/12 cho SK-106, nháp AI. SK-143 (08/12): viết lại chữ bài 3; `correction` giữ nguyên; đoạn năm thêm bọ xít để câu q4 nằm trong chữ đã đọc.
 
 ### every_newborn_helpless
 id: fdce5ecd-912a-4382-a967-2f0499d3ff07
@@ -68,16 +68,16 @@ statement.vi: Con vật có vú nào mới sinh cũng yếu ớt và rất lâu 
 correction.en: Some newborn mammals stand within an hour, like giraffe and wildebeest calves.
 correction.vi: Có con vật có vú mới sinh đã đứng được trong vòng một giờ, như hươu cao cổ con và linh dương đầu bò con.
 > [CẦN KIỂM] Hươu cao cổ con đứng được trong khoảng một giờ sau khi sinh; linh dương đầu bò con đứng trong vài phút và chạy theo đàn trong khoảng một ngày; ngựa con đứng trong khoảng một tới hai giờ. Nguồn (chưa mở): Smithsonian's National Zoo, "Giraffe"; National Geographic, "Wildebeest"; San Diego Zoo Wildlife Alliance, "Giraffe". Ý sai sinh ra vì bé quen mèo con, chó con mới sinh nhắm mắt, nằm một chỗ (Explorer *Lớn lên* bài 1, 2).
-note: Bài 4 (đoạn bốn bác; câu q6 lời Na). Nối với bài 2 (chim non cũng có loài yếu ớt, có loài tự đi ngay). Thêm 04/12 cho SK-106, nháp AI.
+note: Bài 4 (đoạn bốn bác; câu q6 lời Na). Nối với bài 2 (chim non cũng có loài yếu ớt, có loài tự đi ngay). Thêm 04/12 cho SK-106, nháp AI. SK-143 (08/12): viết lại chữ bài 4; `correction` giữ nguyên.
 
 ### plants_only_from_seeds
 id: 7d222f52-9736-4bd0-93fd-fdec32c5205b
 statement.en: Every new plant has to grow from a seed. There is no other way.
 statement.vi: Cây mới nào cũng phải mọc từ hạt. Không có cách nào khác.
-correction.en: Many plants also grow from a cutting, a runner, a bulb or a tuber. These young plants are exact copies of one parent.
-correction.vi: Nhiều cây còn mọc từ cành giâm, thân bò, củ hành hay củ khoai. Những cây con này giống hệt một cây mẹ.
+correction.en: Many plants also grow from a piece of themselves, like a strawberry stem or a potato. These young plants are exact copies of one parent.
+correction.vi: Nhiều cây còn mọc từ một mẩu của chính nó, như thân dâu tây hay củ khoai tây. Những cây con này giống hệt một cây mẹ.
 > [CẦN KIỂM] Sinh sản sinh dưỡng: dâu tây (thân bò), tỏi, hành (củ, tép), khoai lang, khoai tây (củ), chuối (chồi gốc); cây con cùng bộ gen với cây mẹ. Pando (dương rung, Utah) là một quần thể nhân bản cùng bộ rễ. Nguồn (chưa mở): Royal Horticultural Society, "Propagation"; Encyclopaedia Britannica, "Vegetative reproduction". Ý sai sinh ra vì bé thấy "gieo hạt" là cách trồng cây quen nhất; Discoverer *Cây sống thế nào?* bài 8 đã cho thấy cành, củ ở mức biết.
-note: Bài 5 (đoạn bốn bác; câu q3 tép tỏi, khoai lang; câu q6 lời Na). Thêm 04/12 cho SK-106 (người B), nháp AI.
+note: Bài 5 (đoạn bốn bác; câu q3 tép tỏi, khoai lang; câu q6 lời Na). Thêm 04/12 cho SK-106 (người B), nháp AI. SK-143 (08/12, F): `correction` viết lại cho khớp đoạn bốn mới (không còn runner, bulb, tuber, cutting).
 
 ### dry_seeds_are_dead
 id: 5ac05a36-992a-4423-ab60-f1b2eb5b55ca
@@ -92,10 +92,10 @@ note: Bài 6 (đoạn hai bác; thí nghiệm "Wake up a bean" cho bé tự th�
 id: 1a88808b-a763-4bf2-a155-a32e7217d6bc
 statement.en: Salmon could lay their eggs anywhere in the sea. The long swim home is pointless.
 statement.vi: Cá hồi đẻ trứng ở đâu ngoài biển cũng được. Bơi về nhà xa xôi là vô ích.
-correction.en: Salmon eggs need cool, clean freshwater with gravel. The stream where they hatched has just that.
+correction.en: Salmon eggs need cool, clean stream water with gravel. The stream where they hatched has just that.
 correction.vi: Trứng cá hồi cần nước ngọt mát, sạch, có sỏi. Con suối nơi cá nở ra có đúng những điều ấy.
 > [CẦN KIỂM] Cá hồi Thái Bình Dương, Đại Tây Dương đẻ trứng trong tổ sỏi ở suối nước ngọt lạnh, giàu ô-xy; trứng không sống được trong nước biển; cá trưởng thành tìm về suối nơi sinh, phần lớn nhờ khứu giác. Nguồn (chưa mở): NOAA Fisheries, "Pacific salmon life cycle"; U.S. Fish and Wildlife Service, "Salmon life cycle". Ý sai sinh ra vì chuyến đi trông vất vả, bé nghĩ nơi đẻ nào cũng như nhau. Bài không nhắc chuyện cá hồi chết sau khi đẻ trứng (người B chọn bỏ hẳn, nhẹ hơn mục An toàn cho phép).
-note: Bài 7 (đoạn bốn bác; câu q6 lời Na). Thêm 04/12 cho SK-106 (người B), nháp AI.
+note: Bài 7 (đoạn bốn bác; câu q6 lời Na). Thêm 04/12 cho SK-106 (người B), nháp AI. SK-143 (08/12, F): "freshwater" thành "stream water" (không còn từ ngoài nhóm tuổi).
 
 ### quick_bounce_back
 id: 660dba13-758d-4bff-a7f1-ec9b3565aada
@@ -104,7 +104,7 @@ statement.vi: Nếu voi được yên ổn, chỉ một năm là số voi sẽ �
 correction.en: Animals with slow life cycles recover slowly. An elephant has one calf about every four years, so a herd needs many years to grow back.
 correction.vi: Loài có vòng đời chậm thì hồi lại chậm. Voi khoảng bốn năm mới có một con, nên đàn voi cần rất nhiều năm mới đông lại.
 > [CẦN KIỂM] Voi châu Phi: mang thai khoảng hai mươi hai tháng, mỗi lứa thường một con, khoảng bốn tới năm năm một lứa, voi cái sinh lứa đầu khoảng mười tới mười hai tuổi; quần thể tăng tối đa khoảng năm phần trăm mỗi năm. Nguồn (chưa mở): IUCN Red List, "Loxodonta africana"; San Diego Zoo Wildlife Alliance, "African elephant". Ý sai sinh ra vì bé nghĩ chỉ cần thôi gây hại là loài hồi lại ngay (nối Discoverer *Bảo vệ thiên nhiên* bài 5, giữ góc sinh học, G3).
-note: Bài 8 (đoạn ba, bốn bác; câu q3 xếp năm chặng voi hồi lại; câu q6 lời Na). Thêm 04/12 cho SK-106 (người B), nháp AI.
+note: Bài 8 (đoạn ba, bốn bác; câu q3 xếp năm chặng voi hồi lại; câu q6 lời Na). Thêm 04/12 cho SK-106 (người B), nháp AI. SK-143 (08/12, F): `correction` giữ nguyên.
 
 ## Lộ trình
 
@@ -126,7 +126,7 @@ q5: single_choice
 q6: true_false
 tier: 1
 > Bậc 1 (soạn 04/12): Chơi `row` năm ô "cuộc đời một con voi" (con non lớn trong bụng mẹ làm ô mốc → ra đời và bú sữa → học theo đàn → lớn thành voi trưởng thành → có con của mình), không nhãn mũi tên, không số đo; bé đặt bốn thẻ. Câu q3 `order_sequence` xếp năm chặng đời người (em bé → trẻ em → thiếu niên → người lớn → người già; hình người giấy cắt mặc quần áo, không nét mặt), khác chuỗi Chơi. Ví dụ thú có túi (chuột túi), thú đẻ trứng (thú mỏ vịt). Misconception `all_mammals_give_birth`. Không thí nghiệm. Thẻ thưởng `platypus` (`rare`). Khớp bài thật.
-
+> SK-143 (08/12, content-editor E, nháp AI): viết lại chữ cả bài, giữ Chơi `row` voi và hình. Câu hỏi trục "Vòng đời của một con vật có vú cứ quay vòng như thế nào?". Từ core còn bốn: mammal, life cycle, offspring, marsupial; bỏ reproduce, pouch, teenager khỏi từ vựng. Đoạn bốn thêm koala; câu hỏi mở so chuột túi với voi bằng câu có trong chữ.
 ### 02-vong-doi-cua-chim
 thinking_tool: spectrum
 play: arrange_board/axis
@@ -134,6 +134,7 @@ q5: single_choice
 q6: true_false
 tier: 1
 > Bậc 1 (soạn 04/12): Chơi `axis` năm ô "chim non mới nở cần bố mẹ giúp nhiều → ít" (chim sẻ non trụi lông, nhắm mắt làm ô mốc → cú non lông tơ nằm trong tổ → chim cánh cụt non đi lại nhưng vẫn được mớm → gà con tự đi, tự mổ thức ăn → gà tây bụi Úc non bay được trong khoảng một ngày, không có bố mẹ), hai nhãn đầu trục, không số đo. Khởi động w1 ôn Explorer *Lớn lên* bài 3, w2 ôn bài 1. Misconception `every_egg_hatches`; `multi_choice` hai đáp án đúng. Không thí nghiệm. Thẻ thưởng `kiwi` (common). Khớp bài thật.
+> SK-143 (08/12, content-editor E, nháp AI): viết lại chữ, giữ Chơi `axis`, hình và mọi `id`. Câu hỏi trục "Chim bắt đầu cuộc sống khác thú thế nào?". Từ core ba: fertilise, incubate, fledgling (`yolk` không tính vào K14). So sánh "ấp trứng như đắp chăn".
 
 ### 03-vong-doi-ech-va-con-trung
 thinking_tool: feedback_loop
@@ -142,6 +143,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Bậc 2 (soạn 04/12): Chơi `cycle` năm ô "vòng đời chuồn chuồn" (trứng dưới nước làm ô mốc → thiếu trùng sống dưới nước → thiếu trùng lớn dần, lột xác nhiều lần → bò lên thân cây, chuồn chuồn trưởng thành chui ra → chuồn chuồn đẻ trứng xuống nước → về ô đầu), không nhãn mũi tên, có hình nền. G4: Explorer *Lớn lên* bài 4 đã có vòng ếch và vòng bướm; bài này nhắc hai vòng đó một đoạn, đào sâu **hai kiểu biến thái**. Câu q3 `order_sequence` vòng bọ rùa (biến thái hoàn toàn), khác chuỗi Chơi. Misconception `every_insect_has_pupa`; `multi_choice` ba đáp án đúng. Không thí nghiệm, không nuôi sâu, nòng nọc. Thẻ thưởng `mayfly` (common). Khớp bài thật.
+> SK-143 (08/12, content-editor E, nháp AI): viết lại chữ, giữ Chơi `cycle`, hình và `id`. Câu hỏi trục "Côn trùng non đổi thân thế nào khi lớn?". Từ core bốn: metamorphosis, larva, pupa, nymph; bỏ `gills`, `lungs` khỏi từ mới. Câu q2 tăng `version` 1 → 2 (đổi câu hỏi và nhãn đáp án, giữ khoá).
 
 ### 04-con-vat-mang-thai-bao-lau
 thinking_tool: spectrum
@@ -150,6 +152,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Bậc 2 (soạn 04/12): Chơi `axis` năm ô **không ô mốc** "mang thai ngắn hơn → dài hơn" (chuột nhắt → mèo → bò → hươu cao cổ → voi), hai nhãn đầu trục, không số đo (số ở chữ đoạn đọc). Câu q4 `picture_bar_chart` bốn cột số tháng (chó, cừu, ngựa, tê giác), khác bộ con của Chơi. Không có cột người, không nói mang thai ở người (luật phù hợp tuổi). Misconception `every_newborn_helpless` (nối bài 2). Không thí nghiệm. Thẻ thưởng `opossum` (common). Khớp bài thật.
+> SK-143 (08/12, content-editor E, nháp AI): viết lại chữ, giữ Chơi `axis`, câu q4 `picture_bar_chart` và `id`. Câu hỏi trục "Vì sao thời gian con non lớn trong bụng mẹ lại quan trọng?". Từ core bốn: gestation, pregnant, newborn, herd. So sánh "xây nhà lâu thì nhà chắc". Câu hỏi mở dựa vào đoạn bốn.
 
 ### 05-hat-hay-canh
 thinking_tool: feedback_loop
@@ -158,6 +161,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Bậc 2 (người B soạn 04/12): Chơi `cycle` **sáu ô** vòng đời cây có hoa (hạt trong đất làm ô mốc → cây con → cây ra hoa → phấn rơi lên đầu nhuỵ → thụ tinh, quả lớn có hạt → quả chín, hạt phát tán → về ô đầu), một ô mốc, bé đặt năm thẻ, có hình nền, không nhãn mũi tên. Đào sâu Discoverer *Cây sống thế nào?* bài 5, bài 8: so hai cách, cây con từ hạt khác nhau, cây con từ cành, thân bò giống hệt cây mẹ. Từ core stamen, stigma, ovary, ovule (`fertilise` của bài 2 dùng lại không in đậm). Dãy format sc·fbb·mc·tf·sc·tf (khác bài 4); `multi_choice` hai đáp án đúng (tép tỏi, khoai lang). Misconception `plants_only_from_seeds`. Không thí nghiệm (thí nghiệm "Cành ra rễ" bỏ: cần cắt cành, bài 6 đã có thí nghiệm gieo hạt). Thẻ thưởng `pando` (common). Khớp bài thật.
+> SK-143 (08/12, content-editor F, nháp AI): viết lại chữ, giữ Chơi, thứ tự, đáp án, `id`. Câu hỏi trục "Một cây làm ra cây mới bằng cách nào?". Đoạn đọc không còn pollination, runner, tuber, cutting; bốn từ core stamen, stigma, ovary, ovule nêu sau mô tả. So sánh: chó con cùng lứa, bản sao photocopy.
 
 ### 06-hat-ngu-cho-nay-mam
 thinking_tool: causal_chain
@@ -165,7 +169,8 @@ play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người B soạn 04/12): Chơi `row` năm ô **không ô mốc** "hạt đậu thức dậy" (hạt khô nằm ngủ trong đất → mưa thấm, hạt trương lên → vỏ hạt nứt → rễ mọc xuống → chồi mọc lên), bé đặt năm thẻ, không nhãn mũi tên. Ngân hàng hạt giống chỉ là một câu trong đoạn đọc (G2, G3). Từ core embryo, seed coat, dormant, germinate. **Thí nghiệm duy nhất của chủ đề:** "Wake up a bean" · "Đánh thức hạt đậu" (`seeds`, `paper_towel`, `plate`, `water`: hạt đậu xanh trên giấy ẩm và giấy khô, quan sát vài ngày; không nếm, ăn hạt). Dãy format tf·fbb·sc·mc·sc·tf; `multi_choice` ba đáp án đúng. Misconception `dry_seeds_are_dead`. Thẻ thưởng `namaqualand_daisies` (common). Khớp bài thật.
+> Bậc 2 (người B soạn 04/12): Chơi `row` năm ô **không ô mốc** "hạt đậu thức dậy" (hạt khô nằm ngủ trong đất → mưa thấm, hạt trương lên → vỏ hạt nứt → rễ mọc xuống → chồi mọc lên), bé đặt năm thẻ, không nhãn mũi tên. (SK-143, 08/12: ngân hàng hạt giống bỏ khỏi đoạn đọc; nay chỉ còn phòng khô lạnh.) Từ core embryo, seed coat, dormant, germinate. **Thí nghiệm duy nhất của chủ đề:** "Wake up a bean" · "Đánh thức hạt đậu" (`seeds`, `paper_towel`, `plate`, `water`: hạt đậu xanh trên giấy ẩm và giấy khô, quan sát vài ngày; không nếm, ăn hạt). Dãy format tf·fbb·sc·mc·sc·tf; `multi_choice` ba đáp án đúng. Misconception `dry_seeds_are_dead`. Thẻ thưởng `namaqualand_daisies` (common). Khớp bài thật.
+> SK-143 (08/12, content-editor F, nháp AI): viết lại chữ, giữ Chơi, thí nghiệm, đáp án. Câu hỏi trục "Hạt khô làm sao chờ được nhiều năm rồi mới mọc?". Đổi: `w2` thành câu Sai về gió mang hạt (version 2); `q2` thay ba thẻ nhiễu (version 2, ba hình giấy cắt mới). So sánh: đứa trẻ ngủ say.
 
 ### 07-di-xa-de-sinh-san
 thinking_tool: feedback_loop
@@ -174,6 +179,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Bậc 2 (người B soạn 04/12): Chơi `cycle` **sáu ô** vòng đời cá hồi (trứng nằm trong sỏi ở suối mát làm ô mốc → cá con nở, lớn trong suối → bơi xuôi ra biển → kiếm ăn, lớn lên ngoài biển nhiều năm → lần theo mùi về đúng con sông → bơi ngược dòng, đẻ trứng trong sỏi → về ô đầu), một ô mốc, bé đặt năm thẻ, có hình nền, không nhãn mũi tên. G4: không dạy lại cá voi, rùa biển (Discoverer *Đại dương* bài 6); bài này hỏi **vì sao quay về nơi sinh**; ví dụ cá hồi, lươn châu Âu (ngược chiều: lớn ở sông, đẻ ở biển), nhạn biển Bắc Cực. Từ core spawn, instinct, upstream, breeding ground (`freshwater` đã là core Discoverer, không in đậm). Dãy format fbb·mc·tf·sc·sc·tf; `multi_choice` **một** đáp án đúng. Misconception `breeding_place_any`. Không gấu, không cảnh bắt cá; **không nhắc** cá hồi chết sau khi đẻ trứng. Không thí nghiệm. Thẻ thưởng `red_crab` (common). Khớp bài thật.
+> SK-143 (08/12, content-editor F, nháp AI): viết lại chữ, giữ Chơi, thứ tự, đáp án. Câu hỏi trục "Vì sao có con vật đi thật xa để sinh sản?". Đoạn đọc không còn migrate, journey, freshwater, oxygen. `q1` thay hai thẻ nhiễu (version 2, hai hình giấy cắt mới). So sánh: chuyến về nhà của một gia đình, mùi như nhà mình.
 
 ### 08-loai-de-it
 thinking_tool: spectrum
@@ -182,7 +188,8 @@ q5: single_choice
 q6: true_false
 tier: 4
 capstone: true
-> Bậc 4, capstone (người B soạn 04/12): ráp hình lớn `axis` năm ô **không ô mốc** "vòng đời nhanh → chậm" (chuột nhắt → chim sẻ → hươu đỏ → hải âu lớn → voi), bé đặt năm thẻ, hai nhãn đầu trục, không số đo; chuột nhắt nối bài 4, chim sẻ bài 2, voi bài 1. Hai mạch: vòng đời (bài 1–4) và chuyến đi xa để sinh sản (bài 7, đoạn năm) nối sang chuyện loài hồi lại nhanh hay chậm; cây cũng có thể chậm (bài 5, 6). G4: `endangered`, `rare` của Discoverer *Bảo vệ thiên nhiên* dùng không in đậm; giữ góc sinh học, không kể việc người làm (G3); nguyên nhân giả định trong bài là hạn hán. Từ core population, recover, generation, vulnerable. Dãy format tf·fbb·os·sc·sc·tf (câu q3 `order_sequence` năm chặng đàn voi hồi lại). Misconception `quick_bounce_back`. Câu hỏi mở trả lời lại Câu hỏi lớn. Không thí nghiệm. Thẻ thưởng `kakapo` (`rare`, thẻ hiếm thứ hai và cuối của chủ đề). Khớp bài thật.
+> Bậc 4, capstone (người B soạn 04/12): ráp hình lớn `axis` năm ô **không ô mốc** "vòng đời nhanh → chậm" (chuột nhắt → chim sẻ → hươu đỏ → hải âu lớn → voi), bé đặt năm thẻ, hai nhãn đầu trục, không số đo; chuột nhắt nối bài 4, chim sẻ bài 2, voi bài 1. Hai mạch: vòng đời (bài 1–4) nối sang chuyện loài hồi lại nhanh hay chậm; cây cũng có thể chậm (đoạn năm nhắc cây sồi; bài 5, 6). (SK-143, 08/12: chuyến đi xa của cá hồi bỏ khỏi đoạn đọc, chỉ còn ở Khởi động w2.) G4: `endangered`, `rare` của Discoverer *Bảo vệ thiên nhiên* dùng không in đậm; giữ góc sinh học, không kể việc người làm (G3); nguyên nhân giả định trong bài là hạn hán. Từ core population, recover, generation, vulnerable. Dãy format tf·fbb·os·sc·sc·tf (câu q3 `order_sequence` năm chặng đàn voi hồi lại). Misconception `quick_bounce_back`. Câu hỏi mở trả lời lại Câu hỏi lớn. Không thí nghiệm. Thẻ thưởng `kakapo` (`rare`, thẻ hiếm thứ hai và cuối của chủ đề). Khớp bài thật.
+> SK-143 (08/12, content-editor F, nháp AI): viết lại chữ, giữ Chơi, thứ tự, đáp án, `id`; không ảnh mới. Câu hỏi trục "Vì sao vòng đời chậm làm con vật dễ gặp nguy?". So sánh: hũ nước đổ bằng xô và bằng thìa.
 
 ## Ghi chú
 
@@ -211,7 +218,7 @@ capstone: true
 - **Discoverer *Cây sống thế nào?*:** `pollen`, `petal`, `pollination` (bài 5), `nectar`, `pollinator` (bài 6), `spread`, `hook`, `float` (bài 7, hạt phát tán), `cutting`, `tuber` (bài 8) là từ core. Bài 5 ở đây dùng các từ đó không in đậm; từ mới nghiêng về thụ tinh ở hoa, sinh sản có hoa và không có hoa. Bài 6 không dạy lại hạt phát tán.
 - **Discoverer *Bảo vệ thiên nhiên* bài 5:** `endangered`, `rare`, `wild` đã là từ core; bài 8 dùng không in đậm và không kể việc người làm để cứu loài (G3).
 - **Scientist #6 *Di truyền và thích nghi* (thứ tự học 8):** con giống bố mẹ ở điểm nào, biến dị, chọn lọc. Chủ đề này **không** dạy di truyền; bài 5 chỉ nói "cây con từ hạt khác nhau, cây con từ cành giống hệt cây mẹ" như một quan sát.
-- **Trong chủ đề:** `reproduce`, `offspring` là từ core bài 1; bài sau dùng không in đậm. `fertilise` của bài 2 (bài 5 dùng lại cho hoa, không in đậm). `metamorphosis` của bài 3. `gestation`, `pregnant`, `newborn`, `herd` của bài 4. Bài 2 chỉ nói chim non "cần giúp nhiều hay ít"; chuyện con non của thú ra đời đã đứng được và vì sao thì để bài 4.
+- **Trong chủ đề:** (SK-143, 08/12) bài 1 dạy `mammal`, `life cycle`, `offspring`, `marsupial`; `reproduce`, `pouch` không còn là từ core bài 1. `offspring` là từ core bài 1; bài sau dùng không in đậm. `fertilise` của bài 2 (bài 5 dùng lại cho hoa, không in đậm). `metamorphosis` của bài 3. `gestation`, `pregnant`, `newborn`, `herd` của bài 4. Bài 2 chỉ nói chim non "cần giúp nhiều hay ít"; chuyện con non của thú ra đời đã đứng được và vì sao thì để bài 4.
 
 ### An toàn
 
@@ -252,4 +259,4 @@ capstone: true
 
 ### Chấm Mức (tạm)
 
-A2 · B2 · C2 · D3 · E3 = mười hai điểm, Mức 4. D3: reproduce, offspring, fertilise, incubate, metamorphosis, larva, pupa, nymph, gestation, pregnant, pollination (đã học), germinate. E3: so sánh vòng đời, đọc biểu đồ cột số liệu. Thứ tự học đã đổi (pm chốt 02/12, SK-100): chủ đề này học thứ năm, ngay sau bốn chủ đề Mức 4 của mạch Trái Đất và bầu trời, trước hai chủ đề Mức 5 (mã #5, #6), nên Mức không còn giảm.
+A2 · B2 · C2 · D3 · E3 = mười hai điểm, Mức 4. D3: mammal, life cycle, offspring, marsupial (SK-143: bỏ reproduce), fertilise, incubate, metamorphosis, larva, pupa, nymph, gestation, pregnant, pollination (đã học), germinate. E3: so sánh vòng đời, đọc biểu đồ cột số liệu. Thứ tự học đã đổi (pm chốt 02/12, SK-100): chủ đề này học thứ năm, ngay sau bốn chủ đề Mức 4 của mạch Trái Đất và bầu trời, trước hai chủ đề Mức 5 (mã #5, #6), nên Mức không còn giảm.

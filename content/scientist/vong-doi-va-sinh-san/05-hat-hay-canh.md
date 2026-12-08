@@ -26,14 +26,16 @@ vi: Em giải thích được hoa tạo ra hạt thế nào, và cây mọc ra c
 > G5: ví dụ chung (dâu tây, khoai tây, khoai lang, tỏi, hướng dương, cây sồi), không xoay quanh nơi nào.
 
 ## Ý chính
-1.en: Pollen must land on a stigma, then join an ovule to make a seed.
-1.vi: Phấn hoa phải rơi lên đầu nhuỵ, rồi kết hợp với noãn, thì mới tạo ra hạt.
-2.en: Seeds come from two parents, so each young plant is a little different.
-2.vi: Hạt có hai cây bố mẹ, nên mỗi cây con hơi khác nhau.
-3.en: A cutting or a runner has one parent, so it grows into an exact copy.
-3.vi: Cành giâm hay thân bò chỉ có một cây mẹ, nên mọc thành cây giống hệt cây mẹ.
-> Từ cụ thể tới trừu tượng: bộ phận hoa và đường đi của phấn → hai cây bố mẹ nên khác nhau → một cây mẹ nên giống hệt. Câu EN mười bốn, mười ba, mười lăm từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("Pollen from a stamen must land on a stigma to make seeds.": pollen, land, stigma, make, seed); ý hai ↔ đoạn ba (trùng nguyên câu); ý ba ↔ đoạn bốn ("A cutting or a runner has just one parent, so it is an exact copy.": cutting, runner, one, parent, exact, copy). Đoạn hai chung với ý một một từ (pollen); đoạn năm chung với ý ba không từ nào.
+1.en: A flower makes seeds when pollen reaches its middle.
+1.vi: Hoa tạo ra hạt khi phấn hoa chạm tới chính giữa hoa.
+2.en: Seeds often have two parents, so each plant is a little different.
+2.vi: Hạt thường có hai cây bố mẹ, nên mỗi cây hơi khác nhau.
+3.en: A new plant from a piece of stem is an exact copy.
+3.vi: Cây mới mọc từ một đoạn thân là bản sao giống hệt cây mẹ.
+> Từ cụ thể tới trừu tượng: phấn tới giữa hoa thì có hạt → hai cây bố mẹ nên khác nhau → một cây mẹ nên giống hệt. Câu EN chín, mười hai, mười hai từ; không thuật ngữ in đậm trong ý chính (K8).
+> K1–K16 (SK-143, 08/12): bậc viết lại chữ (nặng trượt K1, K3, K4, K5, K8 ở lời đọc cũ; luật xếp dựng lại, nhưng không đổi thứ tự đoạn, Chơi, lựa chọn nên giữ ảnh); trước trượt 10/16 (K1, K2, K3, K4, K5, K6, K8, K10, K13, K15) → sau 0/16 (đếm tay); K14 = 4 (stamen, stigma, ovary, ovule; `fertilise` đã học ở bài 02; nhóm dưới dùng không in đậm: pollen, petal, seedling, cutting ở tiêu đề và Khởi động w2, ghi để tester xem).
+> Soát K5, K8, K10, K13: K5 câu hỏi trục + câu hỏi dẫn ở đoạn hai, năm, từ nối "So", "Then", "Now"; K8 ba ý không thuật ngữ; K10 mỗi câu Quiz có dòng "dựa trên đoạn n"; K13 giải thích đều có "so"/lý do.
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("A bee brings pollen to the middle of a flower.": pollen, middl, flower = 3); ý hai ↔ đoạn ba ("Puppies from one litter look a little different.": littl, different = 2); ý ba ↔ đoạn bốn ("A strawberry plant makes new plants on long stems.": new, plant, stem = 3). Đoạn năm ("So how does one plant make new plants?") chung ý ba hai từ (plant, new), thua đoạn bốn; đoạn hai chung ý một một từ (pollen). Bảng [1, 3, 4] giữ nguyên.
 
 ## Khởi động
 
@@ -54,8 +56,8 @@ image.alt.vi: Con ong dính phấn vàng đậu trên bông hoa
 answer: true
 hint.en: Think about where the bee leaves the pollen.
 hint.vi: Em nghĩ xem con ong để phấn hoa lại ở đâu.
-explanation_correct.en: Yes. Pollen has to reach the middle of a flower to make seeds.
-explanation_correct.vi: Đúng rồi. Phấn hoa phải tới chính giữa bông hoa thì mới tạo ra hạt.
+explanation_correct.en: Yes. Seeds start when pollen reaches a flower's middle, so bees carry it there.
+explanation_correct.vi: Đúng rồi. Hạt bắt đầu khi phấn tới giữa hoa, nên ong mang phấn tới đó.
 explanation_wrong.en: It is true. Without pollen in its middle, a flower makes no seeds.
 explanation_wrong.vi: Câu này đúng. Giữa hoa không có phấn thì hoa không tạo ra hạt.
 feedback_false.en: Bees and wind carry pollen to the middle of flowers. That is how seeds start.
@@ -76,20 +78,21 @@ image.alt.vi: Chậu cây bên cạnh một cành giâm đang ra rễ trong nư�
 answer: false
 hint.en: Think about how many parents a cutting has.
 hint.vi: Em nghĩ xem cành giâm có mấy cây mẹ.
-explanation_correct.en: Right. A cutting grows into a plant just like its parent.
-explanation_correct.vi: Đúng vậy. Cành giâm mọc thành cây giống hệt cây mẹ.
-explanation_wrong.en: It is false. A plant from a cutting is just like its parent.
-explanation_wrong.vi: Câu này sai. Cây mọc từ cành giâm giống hệt cây mẹ.
+explanation_correct.en: Right. A cutting is part of its parent, so the two plants match.
+explanation_correct.vi: Đúng vậy. Cành giâm là một phần của cây mẹ, nên hai cây giống nhau.
+explanation_wrong.en: It is false. A cutting is part of its parent, so they match.
+explanation_wrong.vi: Câu này sai. Cành giâm là một phần của cây mẹ, nên hai cây giống nhau.
 feedback_true.en: A cutting is a piece of the parent plant, so it grows the same.
 feedback_true.vi: Cành giâm là một phần của cây mẹ, nên mọc ra giống y như vậy.
 > Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn). Hình trầu bà chỉ là cây giấy cắt chung (lá lốm đốm để dễ thấy "giống nhau"), không gắn nơi nào.
 
 ## Đọc
 
-> Năm đoạn, hai trăm ba mươi ba từ EN (đếm tay 04/12: bốn mươi lăm, bốn mươi chín, bốn mươi tư, năm mươi ba, bốn mươi hai), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 236 · 285 · 252 · 265 · 245, dài nhất đoạn hai khoảng hai trăm tám mươi lăm. VI khoảng 205 · 238 · 205 · 218 · 250, dài nhất đoạn năm khoảng hai trăm năm mươi. Dưới mức soạn 290 / 270 (đoạn hai EN sát mức; máy đếm lại).
-> Mạch: phấn từ nhị rơi lên đầu nhuỵ (thụ phấn, ôn) → ống phấn xuống bầu nhuỵ, phấn kết hợp với noãn (thụ tinh), noãn thành hạt, bầu thành quả, hạt phát tán thì vòng đời lặp lại → hai cây bố mẹ nên mỗi cây con khác nhau → một cây mẹ (thân bò, củ, cành) nên giống hệt → vì sao cây dùng cả hai cách.
+> Câu hỏi trục: How can one plant make new plants? · Một cây làm ra cây mới bằng cách nào?
+> Viết lại 08/12 (SK-143, content-editor F, nháp AI), đếm tay: năm đoạn, 203 từ EN (42 · 37 · 40 · 41 · 43); câu EN dài nhất 12 từ (đoạn ba, câu ba); ký tự EN (bỏ `**`) 215 · 200 · 221 · 206 · 227; ký tự VI 206 · 221 · 209 · 214 · 244. **Đoạn > 230: chỉ VI đoạn năm (244), dưới mức soạn 245.** Mỗi đoạn ≤ 3 câu sự kiện mới (đoạn hai nhiều nhất, bốn: ghi ở dòng K15 dưới đoạn) và ≥ 1 câu đỡ; không con số nào (K16).
+> Mạch kể một chuyện: ong mang phấn tới giữa hoa (đoạn một) → chuyện gì xảy ra khi phấn rơi xuống, ra hạt (hai) → hạt có hai cây bố mẹ nên mỗi cây con khác, như chó con cùng lứa (ba) → cây còn mọc từ một phần của cây mẹ, giống hệt (bốn) → vậy một cây làm ra cây mới bằng cách nào: cả hai, và vì sao dùng cả hai (năm, trả lời câu hỏi trục).
 > Dừng lại nghĩ sau đoạn hai: phấn từ cây khác thì cây con có giống hệt không; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: stamen, stigma (đoạn một), ovary, ovule (đoạn hai). `pollination`, `pollen`, `seedling`, `runner`, `cutting`, `eye` là từ đã học (Discoverer, Explorer), `fertilise` là từ bài 2: không in đậm.
+> Từ in đậm: stamen, stigma (đoạn một), ovary, ovule (đoạn hai), mỗi từ đứng sau câu tả (K3). `fertilised` là từ bài 02, không in đậm. Đã bỏ khỏi chữ đoạn đọc: `pollination`, `runner`, `tuber`, `eye` thành "long stems", "potato's eyes" (lời thường); `cutting` chỉ còn ở tiêu đề, Khởi động w2, q3.
 > Hình: hai ảnh thật (hoa loa kèn vàng thấy rõ nhị và đầu nhuỵ; cây dâu tây con bén rễ) và ba hình giấy cắt (mặt cắt hoa có ống phấn, hàng cây con khác nhau, hai cách sinh sản).
 
 ### read
@@ -101,20 +104,21 @@ stop.question.en: The pollen came from another plant. Will the new seedlings be 
 stop.question.vi: Phấn hoa đến từ một cây khác. Những cây con mới có giống hệt nhau không?
 
 #### paragraph read_p1
-text.en: Pollen from a **stamen** must land on a **stigma** to make seeds. Stamens are thin stalks around the middle of a flower. The stigma is the sticky tip at its centre. Bees or the wind carry pollen across. You already know this step: pollination.
-text.vi: Phấn hoa từ nhị phải rơi lên đầu nhuỵ thì cây mới tạo được hạt. Nhị là những cọng mảnh quanh giữa bông hoa. Đầu nhuỵ là chóp dính ở chính giữa. Ong hay gió mang phấn sang. Em đã biết bước này: sự thụ phấn.
+text.en: A bee brings pollen to the middle of a flower. Pollen grows on thin stalks around it. We call them **stamens**. The bee drops pollen on the sticky tip in the middle. That tip is the **stigma**. Now the flower can make seeds.
+text.vi: Một con ong mang phấn hoa tới chính giữa bông hoa. Phấn hoa mọc trên những cọng mảnh quanh đó. Ta gọi chúng là nhị hoa. Con ong thả phấn lên chóp dính ở giữa. Chóp ấy là đầu nhuỵ. Giờ hoa có thể tạo ra hạt.
 image.brief: [ảnh] Cận cảnh một bông hoa loa kèn (lily) màu vàng nhìn chéo từ trên (ảnh đã chọn, designer 04/12): sáu nhị có bao phấn nâu phủ phấn, một vòi nhuỵ dài ở giữa với đầu nhuỵ dính bóng. Commons CC0 hay CC BY (không CC BY-SA); không tay, không người, không côn trùng, không chữ, không bình hoa. Từ khoá tìm ảnh (EN): lily flower close up stamens stigma
 image.alt.en: A lily with pollen-covered stamens around a sticky stigma
 image.alt.vi: Hoa loa kèn có nhị phủ phấn quanh đầu nhuỵ dính
 > [CẦN KIỂM] Nhị gồm chỉ nhị và bao phấn (nơi tạo phấn); nhuỵ gồm đầu nhuỵ (dính, đón phấn), vòi nhuỵ và bầu nhuỵ (chứa noãn). Thụ phấn là phấn chuyển từ bao phấn tới đầu nhuỵ. Nguồn (chưa mở): Royal Horticultural Society, "Flower structure"; Encyclopaedia Britannica, "Flower", "Pollination"; Royal Botanic Gardens Kew, "Pollination". Thuật ngữ VI "nhị", "đầu nhuỵ", "bầu nhuỵ", "noãn", "thụ tinh" theo sách Khoa học, Sinh học phổ thông; người duyệt chốt. Chữ cho trẻ gọi chung "stamens" (không tách bao phấn, chỉ nhị).
 
 #### paragraph read_p2
-text.en: Next, a tiny tube grows from the pollen down into the **ovary**. Inside the ovary, each tiny **ovule** waits. When pollen joins an ovule, that is fertilisation. Each fertilised ovule becomes a seed, and the ovary swells into a fruit. When the seeds spread, the life cycle begins again.
-text.vi: Rồi từ hạt phấn mọc ra một ống nhỏ đi xuống bầu nhuỵ. Trong bầu nhuỵ, mỗi noãn nhỏ nằm chờ. Khi phấn kết hợp với noãn, đó là sự thụ tinh. Mỗi noãn đã thụ tinh thành một hạt, còn bầu nhuỵ phình to thành quả. Khi hạt phát tán, vòng đời lại bắt đầu.
+text.en: What happens once the pollen lands? It reaches the round base of the flower, the **ovary**. Tiny bits called **ovules** wait inside. Pollen joins an ovule, and the ovule is fertilised. Then it becomes a seed.
+text.vi: Chuyện gì xảy ra khi phấn hoa đã rơi xuống? Phấn tới phần tròn ở đáy hoa, gọi là bầu nhuỵ. Bên trong có những phần nhỏ xíu, gọi là noãn, đang chờ. Phấn kết hợp với một noãn, và noãn ấy được thụ tinh. Rồi nó thành một hạt.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `flowerSection` khung ngang: mặt cắt dọc một bông hoa đơn giản (cánh hồng hai bên, nhị vàng quanh giữa, vòi nhuỵ xanh nhạt ở giữa, bầu nhuỵ tròn xanh lá ở đáy có ba noãn tròn kem bên trong); một hạt phấn vàng trên đầu nhuỵ, từ đó một ống mảnh màu vàng nhạt chạy xuống tới một noãn. Không mũi tên, không chữ, không số, không nhãn. Từ khoá tìm ảnh (EN): flower cross section pollen tube ovary ovules diagram
 image.alt.en: Inside a flower, a pollen tube reaches an ovule
 image.alt.vi: Bông hoa bổ dọc, ống phấn đi tới một noãn
-> [CẦN KIỂM] Sau thụ phấn, hạt phấn nảy ống phấn qua vòi nhuỵ xuống bầu nhuỵ, đưa tế bào sinh sản tới noãn; noãn thụ tinh phát triển thành hạt, bầu nhuỵ thành quả. "Pollen joins an ovule" là cách nói đơn giản hoá (thật ra tế bào trong ống phấn kết hợp với tế bào trong noãn). Nguồn (chưa mở): Encyclopaedia Britannica, "Fertilization (plant)", "Angiosperm: reproduction"; BBC Bitesize KS2, "Plant reproduction" (chỉ đọc đối chiếu). Từ EN "fertilisation" viết kiểu Anh như các bài khác (`colour`, `centre`).
+> [CẦN KIỂM] Sau thụ phấn, hạt phấn nảy ống phấn qua vòi nhuỵ xuống bầu nhuỵ, đưa tế bào sinh sản tới noãn; noãn thụ tinh phát triển thành hạt, bầu nhuỵ thành quả. "Pollen joins an ovule" là cách nói đơn giản hoá (thật ra tế bào trong ống phấn kết hợp với tế bào trong noãn). Nguồn (chưa mở): Encyclopaedia Britannica, "Fertilization (plant)", "Angiosperm: reproduction"; BBC Bitesize KS2, "Plant reproduction" (chỉ đọc đối chiếu). Từ EN "fertilised" viết kiểu Anh như các bài khác (`colour`, `centre`).
+> K15 đoạn hai: sự kiện mới 4 (phấn tới đáy hoa; noãn chờ trong bầu; phấn kết hợp noãn, noãn thụ tinh; thành hạt), câu đỡ 2 (câu hỏi đầu, câu đặt tên bầu nhuỵ "the **ovary**" ghép trong câu hai). Nếu tester đếm 4 là trượt K15: bỏ câu cuối "Then it becomes a seed." và nói "becomes a seed" trong câu bốn (13 từ, ghi lý do). Ống phấn bỏ khỏi chữ (ảnh `read_p2` giữ, có ống phấn, đọc như chi tiết thêm). Đoạn một: sự kiện mới 3 (phấn mọc trên nhị; ong thả phấn lên chóp dính; hoa tạo hạt), câu đỡ 3 (hai câu đặt tên, câu mở).
 
 #### think read_think_differ
 label.en: No, each is a bit different
@@ -139,30 +143,36 @@ image.alt.vi: Năm cây con giống hệt cây hoa ở phía xa
 > Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, sáu và bảy từ; lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p3
-text.en: Seeds come from two parents, so each young plant is a little different. The pollen often comes from another plant of the same kind. So every seed mixes features from both plants. One seedling may grow taller. Another may cope better with dry weather.
-text.vi: Hạt có hai cây bố mẹ, nên mỗi cây con hơi khác nhau. Phấn hoa thường đến từ một cây khác cùng loài. Vì thế mỗi hạt pha trộn đặc điểm của cả hai cây. Có cây con mọc cao hơn. Có cây con chịu khô hạn tốt hơn.
+text.en: Puppies from one litter look a little different. Seeds work the same way. Pollen often comes from another plant, so each seed has two parents. Each seed mixes features from both. So one seedling may grow taller than another.
+text.vi: Chó con cùng một lứa trông hơi khác nhau. Hạt cũng vậy. Phấn hoa thường đến từ một cây khác, nên mỗi hạt có hai cây bố mẹ. Mỗi hạt pha trộn đặc điểm của cả hai. Vì thế, một cây con có thể cao hơn cây con khác.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `seedlingRow` khung ngang: bên trái một quả đậu bổ đôi lộ năm hạt; bên phải năm cây con mọc thành hàng từ năm hạt ấy, cao thấp khác nhau, lá hơi khác hình, một cây lá hơi xanh đậm hơn. Không mũi tên, không chữ, không số. Khác `read_think_differ` (khung ngang, có quả đậu). Từ khoá tìm ảnh (EN): seedlings from one pod growing differently illustration
 image.alt.en: Five different seedlings grown from one pod's seeds
 image.alt.vi: Năm cây con khác nhau mọc từ hạt của một quả đậu
 > [CẦN KIỂM] Ở thực vật có hoa, thụ phấn chéo (phấn từ cây khác cùng loài) phổ biến; mỗi hạt nhận đặc điểm từ cả hai cây nên cây con khác nhau; có loài tự thụ phấn (đậu Hà Lan) vẫn cho cây con hơi khác nhau nhưng ít hơn, nên câu hai nói "often". Nguồn (chưa mở): Encyclopaedia Britannica, "Cross-pollination"; Royal Botanic Gardens Kew, "Why plants have sex" (chỉ đọc đối chiếu, chữ cho trẻ không dùng từ này). Di truyền không dạy (Scientist #8 thứ tự học): chỉ nói "mixes features".
+> [CẦN KIỂM] So sánh mới (K4): "chó con cùng một lứa trông hơi khác nhau" cho "hạt có hai cây bố mẹ nên cây con hơi khác nhau": cả hai đều là con của hai bố mẹ, mỗi con nhận một kiểu pha trộn khác. Chỗ khác thật: chó con là động vật, không nói cách sinh ra (không so sánh sinh sản ở người). Đoạn này bỏ "cope better with dry weather" cũ (K15).
+> K15 đoạn ba: sự kiện mới 3 (hai cây bố mẹ; pha trộn; cây con khác nhau), câu đỡ 2 (chó con, "Seeds work the same way"). K1: câu đầu là chó con, không thuật ngữ.
 
 #### paragraph read_p4
-text.en: A cutting or a runner has just one parent, so it is an exact copy. A strawberry plant sends out runners that put down roots nearby. A potato grows new plants from its eyes. A piece of stem can grow roots in water. All of them match their parent.
-text.vi: Cành giâm hay thân bò chỉ có một cây mẹ, nên giống hệt cây mẹ. Cây dâu tây bò ra những thân bò, bén rễ ngay gần đó. Củ khoai tây mọc cây mới từ các mắt. Một đoạn cành có thể ra rễ trong nước. Tất cả đều giống cây mẹ.
+text.en: A strawberry plant makes new plants on long stems. Each new plant has just one parent. So it is an exact copy, like a photocopy. A garlic clove or a sweet potato can do it too. A potato grows new plants from its eyes.
+text.vi: Cây dâu tây làm ra cây mới trên những thân bò dài. Mỗi cây mới chỉ có một cây mẹ. Nên nó là bản sao giống hệt, như bản phô-tô. Tép tỏi hay củ khoai lang cũng làm được như vậy. Củ khoai tây mọc cây mới từ các mắt của nó.
 image.brief: [ảnh] Một cây dâu tây con mọc từ thân bò đã được ghim xuống đất và bén rễ (ảnh đã chọn, designer 04/12: thân bò không lộ rõ, vì không có ảnh CC0/CC BY nào thấy rõ thân bò mà không có tay người). Commons CC0 hay CC BY (không CC BY-SA); không tay, không người, không chậu có nhãn, không chữ. Từ khoá tìm ảnh (EN): strawberry plant runner rooting plantlet
 image.alt.en: A young strawberry plant rooting in the soil
 image.alt.vi: Cây dâu tây con đang bén rễ xuống đất
 fact.en: Most bananas we eat come from plants grown from pieces, not seeds.
 fact.vi: Phần lớn chuối ta ăn đến từ cây trồng bằng một phần của cây, không phải từ hạt.
 > [CẦN KIỂM] (1) Thân bò (stolon) của dâu tây bén rễ thành cây con giống hệt cây mẹ; khoai tây mọc từ mắt củ; nhiều cây ra rễ từ đoạn cành. Cây con từ một cây mẹ có cùng bộ gen (bản sao, clone). (2) Chuối trồng phổ biến (nhóm Cavendish) gần như không hạt, nhân giống bằng chồi con, mầm, nuôi cấy mô. Nguồn (chưa mở): Encyclopaedia Britannica, "Vegetative reproduction", "Banana"; Royal Horticultural Society, "Strawberries: propagating runners"; FAO, "Banana facts". `fact` không trùng `fact` thẻ thưởng. Từ `clone` không dạy (giữ "exact copy").
+> [CẦN KIỂM] So sánh mới (K4): "bản sao giống hệt như bản phô-tô" cho cây con từ một cây mẹ: đúng ở điểm "giống y như bản gốc" (cây con từ thân bò cùng bộ gen với cây mẹ); khác ở chỗ cây vẫn lớn lên và có thể khác chút vì đất, nắng (nói "exact copy" ở mức di truyền, bài không đào sâu).
+> K15 đoạn bốn: sự kiện mới 3 (dâu tây mọc cây mới trên thân dài; một cây mẹ nên giống hệt; tép tỏi, khoai lang, khoai tây cũng vậy: một ý, ba ví dụ), câu đỡ 2 (phô-tô, ví dụ khoai tây). SK-143 vòng 3 (K10): "Pieces of other plants can do it too" thành "A garlic clove or a sweet potato can do it too", để hai đáp án đúng q3 (`q3_garlic`, `q3_sweet_potato`) có trong đoạn đọc; ký tự đoạn bốn EN 207 → 217, VI 220 (≤ 245). Đoạn bỏ "ra rễ trong nước" và tên `cutting`, `runner`, `eye` (nhóm dưới).
 
 #### paragraph read_p5
-text.en: Many plants use both ways. Copies grow fast, right beside a parent that is doing well. Seeds take longer, but they can travel far and wait for good times. Seedlings differ, so some may survive a new disease that kills the rest.
-text.vi: Nhiều loài cây dùng cả hai cách. Cây mọc từ cành lớn nhanh, ngay cạnh cây mẹ đang sống khoẻ. Hạt cần lâu hơn, nhưng đi được xa và chờ được lúc thuận lợi. Cây con mọc từ hạt khác nhau, nên có cây sống sót qua một bệnh mới làm chết những cây khác.
+text.en: So how does one plant make new plants? Copies grow fast beside a healthy parent. Seeds take longer, but they travel far and can wait. Seedlings differ, so a new disease may spare some. In a class, not every child catches a cold.
+text.vi: Vậy một cây làm ra cây mới bằng cách nào? Cây bản sao lớn nhanh, ngay cạnh cây mẹ khoẻ. Hạt cần lâu hơn, nhưng đi được xa và chờ được. Cây con từ hạt khác nhau, nên một bệnh mới có thể tha cho vài cây. Trong lớp, đâu phải bạn nào cũng bị cảm.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `twoWays` khung ngang 2:1 chia đôi mềm: bên trái một cây dâu tây mẹ và bốn cây con giống hệt nối bằng thân bò, sát nhau; bên phải một bông hoa đã thành quả, vài hạt nhỏ bay xa theo gió trên nền trời, rơi xuống ở những chỗ đất khác nhau. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): plant runners close copies versus seeds spreading far illustration
 image.alt.en: Copies close to a parent, seeds drifting far away
 image.alt.vi: Cây con sát cây mẹ, hạt bay đi thật xa
 > [CẦN KIỂM] Nhân giống sinh dưỡng nhanh, không cần thụ phấn, giữ được đặc điểm cây mẹ hợp nơi sống; sinh sản bằng hạt chậm hơn nhưng hạt phát tán xa, ngủ chờ được (bài 6) và tạo đa dạng, nên quần thể có cá thể chống chịu bệnh mới. Ví dụ thật: chuối Gros Michel đồng loạt mắc bệnh Panama vì cùng là bản sao. Nguồn (chưa mở): Encyclopaedia Britannica, "Asexual reproduction", "Panama disease"; Royal Botanic Gardens Kew, "Plant reproduction". Chữ cho trẻ không nêu tên bệnh, không dùng "asexual".
+> [CẦN KIỂM] So sánh mới (K4): "trong lớp, không phải bạn nào cũng bị cảm" cho "cây con khác nhau nên một bệnh mới có thể tha cho vài cây": đúng ở điểm "mức dễ mắc bệnh khác nhau giữa các cá thể"; khác ở chỗ cây không lây qua người, và lớp có người khác nhau vì nhiều lý do (không nói).
+> K15 đoạn năm: sự kiện mới 3 (bản sao lớn nhanh; hạt đi xa, chờ được; con khác nhau nên bệnh tha vài cây), câu đỡ 2 (câu hỏi, lớp học). Đoạn cuối trả lời câu hỏi trục: cả hai cách, mỗi cách một lợi. Câu "Many plants use both ways" cũ bỏ (câu hỏi đầu đoạn đã hỏi).
 
 ### new_words
 id: 97bcc19f-ba65-4436-864a-bf0eef217230
@@ -192,8 +202,8 @@ background_image.alt.en: A pale garden background with six blank spots
 background_image.alt.vi: Nền vườn nhạt có sáu chỗ trống
 messages.start.en: A seed lies in the soil. What happens to it first?
 messages.start.vi: Một hạt nằm trong đất. Điều gì xảy ra với nó trước tiên?
-messages.done.en: Yes! Seed, seedling, flowers, pollination, fertilisation, then seeds spread again.
-messages.done.vi: Đúng rồi! Hạt, cây con, ra hoa, thụ phấn, thụ tinh, rồi hạt lại phát tán.
+messages.done.en: Yes! Seed, seedling, flowers, pollen, new seeds, then the seeds spread again.
+messages.done.vi: Đúng rồi! Hạt, cây con, ra hoa, phấn hoa, hạt mới, rồi hạt lại phát tán.
 
 #### slot arrange_s1
 answer: arrange_seed
@@ -282,13 +292,13 @@ prompt.vi: Bộ phận nào của hoa đón lấy phấn hoa?
 image.brief: Dùng lại hình `arrange_flower`.
 image.alt.en: A tall plant with two pink flowers
 image.alt.vi: Cây cao có hai bông hoa hồng
-hint.en: Think about the sticky tip in the middle.
-hint.vi: Em nghĩ tới cái chóp dính ở chính giữa.
-explanation_correct.en: Yes. The sticky stigma catches pollen in the middle of the flower.
-explanation_correct.vi: Đúng rồi. Đầu nhuỵ dính đón phấn hoa ở chính giữa bông hoa.
-explanation_wrong.en: The stigma catches the pollen. It is the sticky tip in the middle.
-explanation_wrong.vi: Đầu nhuỵ đón phấn hoa. Đó là chóp dính ở chính giữa.
-> DOK 1: nhớ lại đoạn một. Bốn lựa chọn giấy cắt khung tròn, cùng một bông hoa mẫu `flowerSection` thu nhỏ, mỗi lựa chọn chỉ một bộ phận sáng, phần khác nhạt đi. Hình câu hỏi app ẩn.
+hint.en: Think about where the bee drops the pollen.
+hint.vi: Em nghĩ xem con ong thả phấn hoa ở đâu.
+explanation_correct.en: Yes. The stigma is sticky, so pollen stays on it.
+explanation_correct.vi: Đúng rồi. Đầu nhuỵ dính, nên phấn hoa bám lại ở đó.
+explanation_wrong.en: The stigma catches the pollen. It is sticky, so the pollen stays.
+explanation_wrong.vi: Đầu nhuỵ đón phấn hoa. Nó dính, nên phấn hoa bám lại.
+> Dựa trên đoạn một (ong thả phấn lên chóp dính). DOK 1: nhớ lại đoạn một. Bốn lựa chọn giấy cắt khung tròn, cùng một bông hoa mẫu `flowerSection` thu nhỏ, mỗi lựa chọn chỉ một bộ phận sáng, phần khác nhạt đi. Hình câu hỏi app ẩn.
 
 #### option q1_stigma
 correct: true
@@ -310,8 +320,8 @@ image.alt.vi: Bông hoa chỉ sáng các nhị vàng
 
 #### option q1_petal
 correct: false
-feedback.en: Petals attract bees with their colour. They do not catch pollen.
-feedback.vi: Cánh hoa có màu để thu hút ong. Cánh hoa không đón phấn.
+feedback.en: A petal is not in the middle. Pollen lands on the sticky tip.
+feedback.vi: Cánh hoa không ở giữa. Phấn hoa rơi lên chóp dính.
 label.en: The petals
 label.vi: Cánh hoa
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng hoa, cùng khung: chỉ các cánh hoa hồng sáng rõ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): flower petals highlighted illustration
@@ -338,11 +348,11 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `arrange_fertilise`.
 image.alt.en: A young green fruit with new seeds inside
 image.alt.vi: Quả xanh non có hạt mới bên trong
-sentence.en: A pea flower was pollinated, then fertilised. Each pea in its pod grew from one tiny {1}.
-sentence.vi: Một bông hoa đậu Hà Lan đã được thụ phấn, rồi thụ tinh. Mỗi hạt đậu trong quả lớn lên từ một {1} nhỏ xíu.
+sentence.en: A pea flower got pollen on its stigma. Each pea in its pod grew from one tiny {1}.
+sentence.vi: Một bông hoa đậu Hà Lan nhận được phấn hoa trên đầu nhuỵ. Mỗi hạt đậu trong quả lớn lên từ một {1} nhỏ xíu.
 answers: q2_ovule
-hint.en: Think about what is inside the ovary, waiting for pollen.
-hint.vi: Em nghĩ xem bên trong bầu nhuỵ có gì nằm chờ phấn hoa.
+hint.en: Think about the tiny bits that become seeds.
+hint.vi: Em nghĩ tới những phần xíu xiu sẽ thành hạt.
 explanation_correct.en: Yes. Each fertilised ovule grows into one seed, so each pea was an ovule.
 explanation_correct.vi: Đúng rồi. Mỗi noãn đã thụ tinh lớn thành một hạt, nên mỗi hạt đậu từng là một noãn.
 explanation_wrong.en: The word is ovule. Ovules wait inside the ovary, and each becomes a seed.
@@ -377,8 +387,8 @@ image.alt.vi: Một cọng nhị mảnh, đầu phủ phấn vàng
 #### bank q2_petal
 label.en: petal
 label.vi: cánh hoa
-feedback.en: Petals fall off after pollination. Seeds grow inside the ovary.
-feedback.vi: Cánh hoa rụng sau khi thụ phấn. Hạt lớn lên trong bầu nhuỵ.
+feedback.en: A petal does not hold ovules. Seeds grow inside the ovary.
+feedback.vi: Cánh hoa không chứa noãn. Hạt lớn lên trong bầu nhuỵ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng khung: một cánh hoa hồng đứng riêng, cong nhẹ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): single pink petal illustration
 image.alt.en: A single curved pink petal
 image.alt.vi: Một cánh hoa hồng cong nhẹ
@@ -399,9 +409,9 @@ hint.en: Think about which ones are a piece of a plant, not a seed.
 hint.vi: Em nghĩ xem thứ nào là một phần của cây, không phải hạt.
 explanation_correct.en: Yes. A garlic clove and a sprouting sweet potato are pieces of one parent.
 explanation_correct.vi: Đúng rồi. Tép tỏi và củ khoai lang mọc mầm là một phần của một cây mẹ.
-explanation_wrong.en: Two are right: the garlic clove and the sweet potato. Seeds have two parents.
-explanation_wrong.vi: Có hai thứ đúng: tép tỏi và củ khoai lang. Hạt có hai cây bố mẹ.
-> DOK 2: áp đoạn ba, bốn vào vật mới (tép tỏi, khoai lang không có trong bài). `multi_choice` năm lựa chọn, **hai** đáp án đúng. Ba lựa chọn sai đều là hạt (hai cây bố mẹ). Năm lựa chọn ảnh chụp cận, nền trơn hay nền đất. Hình câu hỏi app ẩn.
+explanation_wrong.en: Two are right: the garlic clove and the sweet potato. Seeds often have two parents.
+explanation_wrong.vi: Có hai thứ đúng: tép tỏi và củ khoai lang. Hạt thường có hai cây bố mẹ.
+> DOK 2: áp đoạn ba, bốn vào ví dụ đã đọc (tép tỏi, khoai lang nay nằm trong đoạn bốn, SK-143 vòng 3; K10 hết trượt; không đổi lựa chọn nên giữ `version` và ảnh). `multi_choice` năm lựa chọn, **hai** đáp án đúng. Ba lựa chọn sai đều là hạt (hai cây bố mẹ). Năm lựa chọn ảnh chụp cận, nền trơn hay nền đất. Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Tỏi trồng chủ yếu nhân giống bằng tép (bản sao cây mẹ); khoai lang nhân giống bằng dây, mầm từ củ. Nguồn (chưa mở): Encyclopaedia Britannica, "Garlic", "Sweet potato"; Royal Horticultural Society, "Garlic: growing". Hạt hướng dương, đậu, quả sồi là sản phẩm thụ phấn (thường thụ phấn chéo ở hướng dương, sồi).
 
 #### option q3_garlic
@@ -432,8 +442,8 @@ image.alt.vi: Vài hạt hướng dương màu đen
 
 #### option q3_bean
 correct: false
-feedback.en: A pea is a seed. It formed in a flower after pollination.
-feedback.vi: Hạt đậu Hà Lan là hạt. Nó hình thành trong hoa sau khi thụ phấn.
+feedback.en: A pea is a seed. It formed after pollen reached a flower.
+feedback.vi: Hạt đậu Hà Lan là hạt. Nó hình thành sau khi phấn hoa tới một bông hoa.
 label.en: A pea from a pod
 label.vi: Hạt đậu Hà Lan trong quả
 image.brief: [ảnh] Một quả đậu Hà Lan tách đôi lộ hàng hạt bên trong (ảnh đã chọn, designer 04/12). Commons CC0 hay CC BY; không tay, không chữ. Khác ảnh, khác hình quả đậu ở đoạn ba (giấy cắt). Từ khoá tìm ảnh (EN): open pea pod seeds inside
@@ -464,10 +474,10 @@ image.alt.vi: Năm cây con khác nhau mọc từ hạt của một quả đậu
 answer: true
 hint.en: Think about how many parents each seed has.
 hint.vi: Em nghĩ xem mỗi hạt có mấy cây bố mẹ.
-explanation_correct.en: Yes. Each seed mixes features from two parents, so each seedling differs.
-explanation_correct.vi: Đúng rồi. Mỗi hạt pha trộn đặc điểm của hai cây, nên mỗi cây con một khác.
-explanation_wrong.en: It is true. Each seed gets a different mix from its two parents.
-explanation_wrong.vi: Câu này đúng. Mỗi hạt nhận một kiểu pha trộn khác từ hai cây bố mẹ.
+explanation_correct.en: Yes. A seed often mixes features from two parents, so seedlings differ.
+explanation_correct.vi: Đúng rồi. Hạt thường pha trộn đặc điểm của hai cây, nên cây con khác nhau.
+explanation_wrong.en: It is true. Each seed often gets a different mix from two parents.
+explanation_wrong.vi: Câu này đúng. Mỗi hạt thường nhận một kiểu pha trộn khác từ hai cây bố mẹ.
 feedback_false.en: Even seeds from one fruit get different mixes, so their seedlings differ.
 feedback_false.vi: Ngay cả hạt trong cùng một quả cũng pha trộn khác nhau, nên cây con khác nhau.
 > DOK 2: áp đoạn ba vào trường hợp "cùng một quả" (bài nói chung "mỗi hạt"). Câu mười hai từ.
@@ -475,9 +485,9 @@ feedback_false.vi: Ngay cả hạt trong cùng một quả cũng pha trộn khá
 ### q5
 id: 2132252b-d121-4edf-a9e1-65e97bf6a5f0
 format: single_choice
-version: 1
+version: 3
 dok: 3
-prompt.en: One strawberry patch grew from runners of one plant. Another grew from seeds. A new disease arrives. Which patch will more likely have survivors?
+prompt.en: One strawberry patch grew from the long stems of one plant. Another grew from seeds. A new disease arrives. Which patch will more likely have survivors?
 prompt.vi: Một luống dâu mọc từ thân bò của một cây. Một luống khác mọc từ hạt. Một bệnh mới xuất hiện. Luống nào nhiều khả năng có cây sống sót hơn?
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `twoPatches` khung ngang: hai luống dâu cạnh nhau trên đất nâu; luống trái các cây giống hệt nhau nối bằng thân bò; luống phải các cây hơi khác nhau (cao thấp, lá đậm nhạt). Chưa có lá héo (không lộ đáp án). Không mũi tên, không chữ, không số, không người. Từ khoá tìm ảnh (EN): two strawberry patches identical versus varied plants illustration
 image.alt.en: Two strawberry patches: identical plants, and varied plants
@@ -501,9 +511,9 @@ image.alt.vi: Luống cây khác nhau, vài cây vẫn xanh
 
 #### option q5_runners
 correct: false
-feedback.en: Runner plants are identical. If one catches the disease, they all can.
+feedback.en: Plants from long stems are identical. If one catches it, they all can.
 feedback.vi: Cây từ thân bò giống hệt nhau. Một cây mắc bệnh thì tất cả đều có thể mắc.
-label.en: The patch grown from runners
+label.en: The patch grown from long stems
 label.vi: Luống mọc từ thân bò
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng hai luống: luống trái nổi rõ, các cây giống hệt vẫn xanh; luống phải nhạt đi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): identical runner plant patch illustration
 image.alt.en: A patch of identical runner plants standing out
@@ -514,17 +524,17 @@ correct: false
 feedback.en: The patches are not the same. Only the seed patch has differences.
 feedback.vi: Hai luống không như nhau. Chỉ luống mọc từ hạt có cây khác nhau.
 label.en: Both patches will suffer just the same
-label.vi: Hai luống bị như nhau
+label.vi: Hai luống đều bị bệnh như nhau
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng hai luống: cả hai luống đều héo nâu như nhau. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two wilted plant patches illustration
 image.alt.en: Both patches brown and wilted alike
 image.alt.vi: Cả hai luống héo nâu như nhau
 
 #### option q5_neither
 correct: false
-feedback.en: A new disease is a real danger. How the plants were made matters.
-feedback.vi: Bệnh mới là mối nguy thật. Cách cây được tạo ra có ảnh hưởng.
-label.en: Neither, a disease cannot harm strawberries
-label.vi: Không luống nào, bệnh không hại được dâu
+feedback.en: A new disease can harm any plant. But only copies all share one weakness.
+feedback.vi: Bệnh mới có thể hại bất kỳ cây nào. Nhưng chỉ các bản sao mới cùng chung một điểm yếu.
+label.en: Neither patch: strawberries never get sick
+label.vi: Không luống nào: dâu tây không bao giờ bị bệnh
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng hai luống: cả hai luống đều xanh tốt, có quả đỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two healthy strawberry patches illustration
 image.alt.en: Both patches green and healthy, with red berries
 image.alt.vi: Cả hai luống xanh tốt, có quả đỏ
@@ -550,12 +560,12 @@ answer: false
 image.brief: [ảnh] Một khay hay luống đất có nhiều cây con vừa nhú từ hạt, còn thấy vỏ hạt trên vài lá mầm. Commons CC0 hay CC BY (không CC BY-SA); không tay, không người, không nhãn, không chữ. Đây là cảnh làm Na nghĩ vậy, không lộ đáp án. Từ khoá tìm ảnh (EN): seedlings emerging from soil seed coats
 image.alt.en: Tiny seedlings pushing up through the soil
 image.alt.vi: Những cây con nhỏ nhú lên khỏi mặt đất
-hint.en: Think about strawberry runners and potato eyes.
-hint.vi: Em nghĩ tới thân bò của dâu tây và mắt khoai tây.
-explanation_correct.en: Many plants also grow from runners, tubers or cuttings, with just one parent.
-explanation_correct.vi: Nhiều cây còn mọc từ thân bò, củ hay cành giâm, chỉ với một cây mẹ.
-explanation_wrong.en: New plants can grow from a runner, a potato eye or a cutting too.
-explanation_wrong.vi: Cây mới còn mọc được từ thân bò, mắt khoai tây hay cành giâm.
+hint.en: Think about how strawberries and potatoes make new plants.
+hint.vi: Em nghĩ xem dâu tây và khoai tây làm ra cây mới thế nào.
+explanation_correct.en: Plants can also grow from pieces of themselves, with just one parent.
+explanation_correct.vi: Cây còn có thể mọc từ một phần của chính nó, chỉ với một cây mẹ.
+explanation_wrong.en: A strawberry stem or a potato eye can grow a new plant too.
+explanation_wrong.vi: Thân dâu tây hay mắt khoai tây cũng mọc ra cây mới được.
 feedback_true.en: Seeds are one way. A piece of a plant can grow too, as an exact copy.
 feedback_true.vi: Hạt là một cách. Một phần của cây cũng mọc được, thành cây giống hệt.
 > DOK 3: bắt lỗi lời Na (ý sai `plants_only_from_seeds`: chỉ thấy cây mọc từ hạt). Hình là cây con từ hạt (cảnh làm Na nghĩ vậy). Gợi ý trỏ ví dụ, không trỏ câu đầu đoạn bốn. `explanation_correct` đứng một mình (thẻ ôn), mười ba từ.
@@ -692,6 +702,7 @@ image.alt.vi: Rừng cây dương thân trắng, lá vàng
 
 - **Block và format:** Khởi động `true_false` ×2 (w1 ôn `cay-song-the-nao/hoa-va-su-thu-phan`, w2 ôn `cay-song-the-nao/cay-moi-tu-canh-tu-cu`, Discoverer). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, một `fact` ở đoạn bốn, bốn từ in đậm: stamen, stigma ở đoạn một, ovary, ovule ở đoạn hai; `fertilise` là core bài 2, ở đây dùng lại không in đậm), `word_list` (bốn core). Chơi: `arrange_board` `cycle` (sáu ô, ô mốc `arrange_s1`, năm thẻ bé đặt, có `background_image`). Không thí nghiệm. Quiz: `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (năm lựa chọn, hai đúng), `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (ba gợi ý, ba ý). Thưởng: `pando` (`common`, bộ `new_life`).
 - **Tham chiếu:** `misconception: plants_only_from_seeds` (q6) → `_topic.md` (thêm 04/12, `id` trống).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 45 · 49 · 44 · 53 · 42 = 233; câu Dừng lại nghĩ mười ba (hai câu); câu hỏi mở 12; câu mẫu 29. Câu EN dài nhất mười lăm từ (ý chính ba, câu đầu đoạn bốn).
+- **Số từ (đếm tay 08/12 SK-143, máy đếm lại):** năm đoạn 42 · 37 · 40 · 41 · 43 = 203; câu Dừng lại nghĩ mười ba (hai câu); câu hỏi mở 12; câu mẫu 29. Câu EN dài nhất mười hai từ (đoạn đọc, ý chính hai và ba).
+- **SK-143 (F):** `read_p4` đổi chữ (dâu tây, thân dài, khoai tây), vẫn dùng đúng ảnh dâu tây bén rễ; `read_p2` chữ không còn ống phấn (ảnh giữ). Từ `pollination`, `runner`, `tuber` không còn ở chữ đoạn đọc, ý chính, Chơi (`messages.done`), q5, q6.
 - **Giọng đọc:** VI không chữ số; nghe thử "nhị", "đầu nhuỵ", "bầu nhuỵ", "noãn", "thụ tinh", "thân bò", "Pan-đô", "cây dương". EN nghe thử "stamen", "stigma", "ovary", "ovule", "fertilisation", "Pando", "aspen".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** pollen, stamen, stigma, sticky, pollination, ovary, ovules, fertilisation, fertilised, swells, features, seedling, cope, runner, strawberry, cutting, garlic, clove, acorn, petal, aspen, trunks.

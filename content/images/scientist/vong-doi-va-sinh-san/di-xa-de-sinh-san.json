@@ -166,22 +166,6 @@
       "title": "A tiny fish wriggling out of an orange egg",
       "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
     },
-    "q1.q1_migrate": {
-      "own": {
-        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q1.q1_migrate.jpg",
-        "method": "drawn"
-      },
-      "title": "A long line of wildebeest crossing golden grass",
-      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
-    },
-    "q1.q1_hibernate": {
-      "own": {
-        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q1.q1_hibernate.jpg",
-        "method": "drawn"
-      },
-      "title": "A small animal curled up asleep under the snow",
-      "note": "SK-106 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
-    },
     "q2": {
       "same_as": "arrange.arrange_sea"
     },
@@ -349,6 +333,22 @@
         "height": 1
       },
       "note": "SK-106 (designer 2, 04/12 lượt 7): đã mở trang gốc, CC0 1.0. Cua đỏ đảo Giáng Sinh tụ dưới tảng đá (không phải cảnh di cư trên nền rừng)."
+    },
+    "q1.q1_feed": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q1.q1_feed.jpg",
+        "method": "drawn"
+      },
+      "title": "A silver salmon swimming among small fish",
+      "note": "SK-143 (designer 08/12): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
+    },
+    "q1.q1_grow": {
+      "own": {
+        "file": "content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q1.q1_grow.jpg",
+        "method": "drawn"
+      },
+      "title": "Three salmon in a row: small, middle, big",
+      "note": "SK-143 (designer 08/12): giấy cắt style E, design/illustrations/vong-doi-va-sinh-san/bai7.mjs (mẫu riêng ở kit58.mjs)."
     }
   }
 }

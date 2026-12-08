@@ -29,12 +29,14 @@ vi: Em giải thích được vì sao có con vật đi thật xa để sinh s�
 ## Ý chính
 1.en: Some animals travel very far to reach the place where they breed.
 1.vi: Có những con vật đi rất xa để tới nơi chúng sinh sản.
-2.en: Salmon hatch in rivers, grow up at sea, then swim home to spawn.
-2.vi: Cá hồi nở ra ở sông, lớn lên ngoài biển, rồi bơi về nhà để đẻ trứng.
-3.en: A good breeding ground keeps eggs and young safe and well fed.
-3.vi: Một bãi sinh sản tốt giữ cho trứng và con non an toàn, đủ ăn.
-> Từ cụ thể tới trừu tượng: có con vật đi xa để sinh sản → một vòng đời trọn vẹn (cá hồi) → quy luật chung: bãi sinh sản phải hợp với trứng và con non. Câu EN mười hai, mười ba, mười hai từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points`): ý một ↔ đoạn một (trùng nguyên câu); ý hai ↔ đoạn hai (trùng nguyên câu, bỏ `**`); ý ba ↔ đoạn bốn (trùng nguyên câu, bỏ `**`). Đoạn ba ("Nobody teaches salmon the way home.") chung với ý hai hai từ (salmon, home); đoạn năm chung với ý một một từ (travel).
+2.en: A salmon hatches in a stream, grows at sea, then swims home.
+2.vi: Cá hồi nở trong suối, lớn ngoài biển, rồi bơi về nhà.
+3.en: A good place keeps eggs and young safe and well fed.
+3.vi: Một nơi tốt giữ cho trứng và con non an toàn, đủ ăn.
+> Từ cụ thể tới trừu tượng: có con vật đi xa để sinh sản → một vòng đời trọn vẹn (cá hồi) → quy luật chung: nơi đẻ phải hợp với trứng và con non. Câu EN mười hai, mười hai, mười một từ; không thuật ngữ trong ý chính (K8; `spawn`, `breeding ground` chỉ ở đoạn đọc và từ vựng).
+> K1–K16 (SK-143, 08/12): bậc viết lại chữ (nặng trượt K1, K3, K4, K5, K8 ở lời đọc cũ; luật xếp dựng lại, nhưng không đổi thứ tự đoạn, Chơi, ảnh đoạn; đổi hai thẻ q1); trước trượt 9/16 (K1, K3, K4, K5, K8, K11, K13, K15, K16) → sau 0/16 (đếm tay); K14 = 4 (spawn, instinct, upstream, breeding ground; nhóm dưới bỏ khỏi chữ: migrate, journey, freshwater; còn hatch, tadpole, toad; tên sinh vật cụ thể có ảnh: salmon, eel, tern, toad, ghi để pm nhận ở mức bài).
+> Soát K5, K8, K10, K13: K5 câu hỏi trục + câu hỏi đầu đoạn ba và câu "So why do they all go?" ở đoạn năm, từ nối "So", "Then", "Years later"; K8 ba ý không thuật ngữ; K10 mỗi câu Quiz dựa trên đoạn đọc (q5 thêm bài 03 như cũ); K13 giải thích đều có lý do.
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("A family may travel far to meet at one special place.": travel, far, place = 3); ý hai ↔ đoạn hai ("A salmon hatches in a stream, from an egg hidden in gravel.": salmon, hatch, stream = 3); ý ba ↔ đoạn bốn ("A good home keeps young animals safe and well fed.": good, keep, young, safe, well, fed = 6). Đoạn năm ("Other animals travel in other ways.") chung ý một hai từ (animal, travel), thua đoạn một (3). Bảng [1, 2, 4] giữ nguyên.
 
 ## Khởi động
 
@@ -48,21 +50,21 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: dai-duong/ca-voi-va-rua-bien-di-xa
-prompt.en: To migrate means to travel far each year, then come back.
-prompt.vi: Di cư là mỗi năm đi thật xa, rồi quay trở lại.
+prompt.en: Many cranes fly far each year, then come back.
+prompt.vi: Nhiều loài sếu mỗi năm bay đi thật xa, rồi quay trở lại.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang: một đàn sếu xám bay dài thành hàng trên những dãy đồi xanh và một con sông uốn khúc, trời chiều cam nhạt. Không mũi tên, không chữ, không người, không bản đồ. Từ khoá tìm ảnh (EN): cranes flying in a line over hills illustration
 image.alt.en: A long line of cranes flying over green hills
 image.alt.vi: Đàn sếu bay thành hàng dài trên đồi xanh
 answer: true
-hint.en: Think about the whales that swim to warm seas and back.
-hint.vi: Em nghĩ tới cá voi bơi tới biển ấm rồi quay về.
-explanation_correct.en: Yes. Animals that migrate make a long trip each year, then return.
-explanation_correct.vi: Đúng rồi. Con vật di cư mỗi năm đi một chuyến dài, rồi quay về.
-explanation_wrong.en: It is true. Migrating animals travel far and come back, year after year.
-explanation_wrong.vi: Câu này đúng. Con vật di cư đi xa rồi quay về, năm này qua năm khác.
-feedback_false.en: Migrating animals leave and return each year, like humpback whales.
-feedback_false.vi: Con vật di cư đi rồi quay về mỗi năm, như cá voi lưng gù.
-> Hình là đàn sếu (không phải cá voi, rùa của bài Discoverer, không phải chim dừng ở vùng ngập nước), để không lặp hình bài khác.
+hint.en: Think about birds that leave when winter comes.
+hint.vi: Em nghĩ tới những loài chim rời đi khi mùa đông tới.
+explanation_correct.en: Yes. Many cranes leave each year and return, so their trip is there and back.
+explanation_correct.vi: Đúng rồi. Nhiều loài sếu đi rồi quay về mỗi năm, nên chuyến đi là đi và về.
+explanation_wrong.en: It is true. Many cranes fly far each year and come back.
+explanation_wrong.vi: Câu này đúng. Nhiều loài sếu bay đi thật xa mỗi năm rồi quay về.
+feedback_false.en: Many cranes leave and return each year, like a trip there and back.
+feedback_false.vi: Nhiều loài sếu đi rồi quay về mỗi năm, như một chuyến đi và về.
+> Hình là đàn sếu (không phải cá voi, rùa của bài Discoverer, không phải chim dừng ở vùng ngập nước), để không lặp hình bài khác. SK-143 (F), K14/K11: bỏ từ `migrate` và câu "định nghĩa → tên" (còn một câu định nghĩa → tên ở q1); câu nói về sếu cho khớp hình; cùng ý ôn "đi xa rồi quay về" nên `version` giữ 1. [CẦN KIỂM] Nhiều loài sếu di cư theo mùa (sếu đầu đỏ, sếu cổ trắng); có quần thể sếu sống một chỗ, nên câu nói "nhiều loài", không nói mọi loài.
 
 ### w2
 id: c8b83776-4d1a-45d7-836d-7da792e1a821
@@ -89,10 +91,11 @@ feedback_true.vi: Trứng ếch để trên cạn sẽ khô. Ếch đẻ trứng
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười sáu từ EN (đếm tay 04/12: bốn mươi lăm, bốn mươi sáu, bốn mươi mốt, bốn mươi hai, bốn mươi hai), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 215 · 235 · 255 · 230 · 245. VI khoảng 200 · 225 · 240 · 210 · 245, dài nhất đoạn năm khoảng hai trăm bốn mươi lăm. Dưới mức soạn 290 / 270.
-> Mạch: con vật đi xa vì nơi kiếm ăn tốt nhất không là nơi tốt nhất cho trứng → cá hồi: trứng trong sỏi suối, cá con ra biển, trưởng thành về đẻ → bản năng, lần theo mùi, bơi ngược dòng → vì sao trứng cần suối (nước ngọt mát, nhiều ô-xy, ít loài ăn trứng) → chiều ngược lại (cá chình), chim (nhạn biển Bắc Cực).
+> Câu hỏi trục: Why do some animals travel so far to breed? · Vì sao có con vật đi thật xa để sinh sản?
+> Viết lại 08/12 (SK-143, content-editor F, nháp AI), đếm tay: năm đoạn, 211 từ EN (40 · 38 · 41 · 47 · 45); câu EN dài nhất 12 từ; ký tự EN (bỏ `**`) 196 · 186 · 239 · 237 · 223; ký tự VI 194 · 185 · 239 · 222 · 217. **Đoạn > 230: EN đoạn ba 239, đoạn bốn 237; VI đoạn ba 239; không đoạn nào > 245.**
+> Mạch: một chuyến đi xa của cả nhà để gặp nhau (đoạn một, quen) → con vật cũng vậy, để sinh sản; ăn một nơi, sinh con nơi khác → cá hồi: nở trong suối, lớn ngoài biển, về nhà đẻ trứng (hai) → làm sao một con cá tìm đúng một con sông: bản năng, mùi, bơi ngược dòng (ba, trả lời Dừng lại nghĩ) → nơi tốt giữ con non an toàn, đủ ăn; suối hợp với trứng, biển thì không (bốn) → con vật khác đi cách khác; vì sao đều đi xa: nơi tốt cho trứng chưa chắc là nơi kiếm ăn (năm, trả lời câu hỏi trục).
 > Dừng lại nghĩ sau đoạn hai: cá hồi ở ngoài biển xa, làm sao tìm về con sông của mình; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: spawn (đoạn hai), instinct, upstream (đoạn ba), breeding ground (đoạn bốn). `migrate`, `journey`, `hatch`, `freshwater` là từ đã học (Discoverer), không in đậm.
+> Từ in đậm: spawn (đoạn hai), instinct, upstream (đoạn ba), breeding ground (đoạn bốn), mỗi từ đứng sau câu tả (K3). `hatch` là từ nhóm dưới, không in đậm. Bỏ khỏi chữ đoạn đọc: `migrate`, `journey`, `freshwater` (thành "stream water"), "oxygen", "rapids", số "thousands of kilometres" (K16), câu "Long summer days…" (K15). Không nhắc cá hồi chết sau khi đẻ trứng; không nhắc cá chình, nhạn biển chết.
 > Hình: hai ảnh thật (cá hồi đỏ bơi ngược dòng; nhạn biển Bắc Cực bay) và ba hình giấy cắt (nơi kiếm ăn và bãi sinh sản; trứng cá hồi trong sỏi; suối và biển).
 
 ### read
@@ -104,16 +107,17 @@ stop.question.en: The adult salmon are far out at sea. How do they find their ho
 stop.question.vi: Cá hồi trưởng thành đang ở ngoài biển xa. Làm sao chúng tìm được con sông quê nhà?
 
 #### paragraph read_p1
-text.en: Some animals travel very far to reach the place where they breed. They feed in one place but have their young in another. The best place to eat is not always the best place for eggs. So the long journey is worth it.
-text.vi: Có những con vật đi rất xa để tới nơi chúng sinh sản. Chúng kiếm ăn ở một nơi nhưng sinh con ở nơi khác. Nơi kiếm ăn tốt nhất chưa chắc là nơi tốt nhất cho trứng. Vì vậy chuyến đi dài là đáng giá.
+text.en: A family may travel far to meet at one special place. Some animals do too, to breed. That means to have young. They feed in one place but have their young in another. So the long trip is worth it.
+text.vi: Cả nhà có thể đi xa để gặp nhau ở một nơi đặc biệt. Có con vật cũng vậy, để sinh sản. Sinh sản là có con non. Chúng kiếm ăn ở một nơi nhưng sinh con ở nơi khác. Vì vậy chuyến đi dài là đáng giá.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `twoPlaces` khung ngang chia đôi mềm: bên trái biển xanh rộng có một đàn cá bạc và nhiều sinh vật nhỏ (nơi kiếm ăn); bên phải một con suối trong chảy giữa đồi xanh, dưới đáy suối có một ổ trứng cam nhỏ trong sỏi (bãi sinh sản); một dải nước bạc mảnh nối hai nơi. Không mũi tên, không chữ, không số, không bản đồ. Từ khoá tìm ảnh (EN): feeding place sea versus breeding stream illustration
 image.alt.en: A rich sea beside a quiet stream
 image.alt.vi: Một bên biển nhiều thức ăn, một bên con suối yên tĩnh
 > [CẦN KIỂM] Nhiều loài di cư giữa nơi kiếm ăn và nơi sinh sản vì hai nơi có điều kiện khác nhau (thức ăn cho con trưởng thành; nơi an toàn, đủ thức ăn cho trứng và con non). Nguồn (chưa mở): Encyclopaedia Britannica, "Migration (animal)"; National Geographic Education, "Migration" (chỉ đọc đối chiếu).
+> [CẦN KIỂM] So sánh mới (K4): "cả nhà đi xa để gặp nhau ở một nơi đặc biệt" cho chuyến đi xa của con vật: đúng ở điểm "đi xa vì ở đó có điều mình cần"; khác ở chỗ con vật đi theo bản năng, không "hẹn gặp". Câu sau nói rõ "Some animals do too, to breed". K15 đoạn một: sự kiện mới 3 (con vật đi xa để sinh sản; ăn một nơi, sinh con nơi khác; chuyến đi đáng giá), câu đỡ 2 (cả nhà, giải nghĩa "breed"). `breed` giải nghĩa bằng "to have young" (lời thường; không tả cách).
 
 #### paragraph read_p2
-text.en: Salmon hatch in rivers, grow up at sea, then swim home to **spawn**. Their eggs lie hidden in cool, clean gravel in a stream. The young fish swim down to the sea, where food is plentiful. Years later, the adults swim back to lay their eggs.
-text.vi: Cá hồi nở ra ở sông, lớn lên ngoài biển, rồi bơi về nhà để đẻ trứng. Trứng của chúng nằm giấu trong lớp sỏi mát, sạch dưới lòng suối. Cá con bơi xuôi ra biển, nơi có nhiều thức ăn. Nhiều năm sau, cá trưởng thành bơi về để đẻ trứng.
+text.en: A salmon hatches in a stream, from an egg hidden in gravel. The young fish swim down to the sea, with lots of food. Years later, the grown fish swim home and lay eggs. We say they **spawn**.
+text.vi: Cá hồi nở trong một con suối, từ quả trứng giấu trong sỏi. Cá con bơi xuôi ra biển, nơi có nhiều thức ăn. Nhiều năm sau, cá lớn bơi về nhà và đẻ trứng. Ta nói chúng đẻ trứng dưới nước.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106): cận cảnh trứng cá hồi màu cam hồng tròn nằm giữa sỏi đá dưới nước suối trong (designer 04/12: ảnh hợp giấy phép chỉ có bản 371 điểm ảnh, dưới mức 600, nên vẽ). Không tay, không dụng cụ, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): salmon eggs in gravel streambed illustration
 image.alt.en: Round orange salmon eggs among stones in a stream
 image.alt.vi: Trứng cá hồi tròn màu cam giữa sỏi trong suối
@@ -142,24 +146,26 @@ image.alt.vi: Cá hồi trên biển dưới trăng tròn
 > Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, tám và bảy từ; lựa chọn dài nhất năm từ.
 
 #### paragraph read_p3
-text.en: Nobody teaches salmon the way home. They are born with an **instinct** to return. Near the coast, they follow smell: each river smells different, and young salmon remember theirs. Then the adults leap up rapids, swimming **upstream** to their home stream.
-text.vi: Không ai dạy cá hồi đường về nhà. Chúng sinh ra đã có bản năng quay về. Gần bờ biển, chúng lần theo mùi: mỗi con sông có mùi riêng, và cá hồi con nhớ mùi sông của mình. Rồi cá trưởng thành nhảy vượt ghềnh, bơi ngược dòng về con suối quê nhà.
+text.en: How does a fish find one river in the whole sea? Nobody teaches salmon the way home. We call this **instinct**. Near the coast, they follow smell. Each river smells different, like your home. Then they swim against the flowing water, **upstream**.
+text.vi: Làm sao một con cá tìm được đúng một con sông giữa cả biển? Không ai dạy cá hồi đường về nhà. Ta gọi đó là bản năng. Gần bờ biển, chúng lần theo mùi. Mỗi con sông có mùi riêng, như nhà em. Rồi chúng bơi chống dòng nước, tức là ngược dòng.
 image.brief: [ảnh] Cá hồi đỏ (sockeye) màu đỏ thẫm đầu xanh bơi thành đàn ngược dòng một con suối nông, nước trong. Ảnh U.S. Fish and Wildlife Service, NPS hay Bureau of Land Management (phạm vi công cộng; đọc dòng credit) hay Commons CC0, CC BY; không người, không gấu, không chim bắt cá, không lưới, không chữ. **Khác** ảnh câu q6 (cá nhảy thác). Từ khoá tìm ảnh (EN): sockeye salmon swimming upstream shallow creek
 image.alt.en: Red salmon swimming together up a shallow stream
 image.alt.vi: Đàn cá hồi đỏ bơi ngược một con suối nông
 > [CẦN KIỂM] Cá hồi ngoài biển định hướng nhờ từ trường Trái Đất (có bằng chứng); gần bờ, chúng nhận ra mùi riêng của dòng suối nơi chúng lớn lên (in dấu mùi khi còn nhỏ) và bơi ngược dòng về đúng nơi đó; phần lớn về đúng suối sinh, một phần nhỏ đi lạc sang suối khác. Nguồn (chưa mở): Hasler & Scholz (1983), *Olfactory imprinting and homing in salmon*; Putman et al. (2013), *Current Biology*, "Evidence for geomagnetic imprinting as a homing mechanism in Pacific salmon"; NOAA Fisheries, "Salmon homing". Chữ cho trẻ chỉ nói mùi (không dạy từ trường, để khỏi quá tải). Câu "born with an instinct to return" và "remember" không mâu thuẫn: muốn quay về là bản năng, mùi sông là điều nhớ.
+> [CẦN KIỂM] So sánh mới (K4): "mỗi con sông có mùi riêng, như nhà em" cho việc cá hồi nhận ra sông quê bằng mùi: đúng ở điểm "mỗi nơi có mùi riêng, ta nhận ra nơi mình sống"; khác ở chỗ cá "nhớ" mùi từ khi còn nhỏ (không nói thêm). Chữ bỏ "remember" và "rapids" (K15: ≤ 3 sự kiện mới: bản năng; lần theo mùi; bơi ngược dòng). K1: câu đầu là câu hỏi quen, không thuật ngữ. Giải nghĩa `instinct` bằng "nobody teaches" (câu trước), tên sau ("We call this instinct").
 
 #### paragraph read_p4
-text.en: A good **breeding ground** keeps eggs and young safe and well fed. Salmon eggs need cool, clean freshwater full of oxygen. The sea is too salty for them, and full of egg-eaters. So the long trip gives the eggs their best chance.
-text.vi: Một bãi sinh sản tốt giữ cho trứng và con non an toàn, đủ ăn. Trứng cá hồi cần nước ngọt mát, sạch, nhiều ô-xy. Nước biển quá mặn với trứng, và biển có nhiều loài ăn trứng. Vì vậy chuyến đi dài cho trứng cơ hội tốt nhất.
+text.en: A good home keeps young animals safe and well fed. For salmon eggs, that home is a cool, clean stream. We call it a **breeding ground**. The sea is too salty for eggs, and full of egg-eaters. So the long trip gives the eggs their best chance.
+text.vi: Một nơi ở tốt giữ cho con non an toàn và đủ ăn. Với trứng cá hồi, nơi ấy là con suối mát và sạch. Ta gọi đó là bãi sinh sản. Biển quá mặn với trứng, và có nhiều loài ăn trứng. Vì vậy chuyến đi dài cho trứng cơ hội tốt nhất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `streamVsSea` khung ngang 2:1 chia đôi (dùng chung cho câu hỏi mở 5:2): bên trái mặt cắt con suối nông, nước trong xanh nhạt có vài bọt khí trắng nhỏ, ổ trứng cam trong sỏi, không có cá lớn; bên phải mặt cắt biển xanh sẫm, cùng một ổ trứng cam trôi giữa nước, nhiều cá to há miệng gần đó (không cắn, không máu). Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): salmon eggs safe in stream versus open sea predators illustration
 image.alt.en: Eggs safe in a stream, eggs at risk at sea
 image.alt.vi: Trứng an toàn trong suối trong, trứng gặp nguy ngoài biển
 > [CẦN KIỂM] Trứng cá hồi cần nước ngọt lạnh, giàu ô-xy chảy qua sỏi; trứng và cá bột không chịu được nước mặn (cá con chỉ chịu nước mặn sau khi biến đổi thành cá con ra biển, "smolt"). Biển nhiều loài ăn trứng, cá bột hơn suối đầu nguồn. Nguồn (chưa mở): NOAA Fisheries, "Salmon life cycle: eggs and alevins"; U.S. Fish and Wildlife Service, "Salmon in the classroom" (chỉ đọc đối chiếu). Đoạn này bác ý sai `breeding_place_any` (câu q6).
+> [CẦN KIỂM] So sánh mới (K4): "một nơi ở tốt giữ cho con non an toàn và đủ ăn" cho bãi sinh sản: đúng ở điểm "an toàn, đủ ăn"; chữ đã nói "nơi ở của trứng", không so với nhà người. K15 đoạn bốn: sự kiện mới 3 (suối là nơi ở tốt của trứng; biển quá mặn, nhiều loài ăn trứng; chuyến đi cho trứng cơ hội tốt nhất), câu đỡ 2 (câu mở "good home", câu đặt tên). Bỏ "full of oxygen", "freshwater" (K14).
 
 #### paragraph read_p5
-text.en: Other animals travel the other way. European eels grow up in rivers, then swim thousands of kilometres to spawn at sea. Arctic terns fly from near Antarctica to breed in the far north. Long summer days there give them hours to fish.
-text.vi: Có con vật đi theo chiều ngược lại. Cá chình châu Âu lớn lên ở sông, rồi bơi hàng nghìn ki-lô-mét ra biển để đẻ trứng. Nhạn biển Bắc Cực bay từ gần châu Nam Cực lên tận phương bắc để sinh sản. Ngày hè dài ở đó cho chúng nhiều giờ bắt cá.
+text.en: Other animals travel in other ways. Eels grow up in rivers, then lay eggs far out at sea. Arctic terns fly from the south to breed in the north. So why do they all go? A good place for eggs is not always where animals feed.
+text.vi: Con vật khác đi theo cách khác. Cá chình lớn ở sông, rồi đẻ trứng ngoài biển xa. Nhạn biển bay từ phương nam lên phương bắc để sinh sản. Vậy vì sao chúng đều đi xa? Nơi tốt cho trứng chưa chắc là nơi con vật kiếm ăn.
 image.brief: [ảnh] Một con nhạn biển Bắc Cực (Arctic tern) trắng mũ đen mỏ đỏ đang bay trên nền trời xanh, cánh dang rộng. Ảnh U.S. Fish and Wildlife Service hay NOAA (phạm vi công cộng; đọc dòng credit) hay Commons CC0, CC BY; không người, không chữ, không con mồi bị bắt. Từ khoá tìm ảnh (EN): Arctic tern in flight blue sky USFWS
 image.alt.en: A white tern with a black cap flying
 image.alt.vi: Con nhạn biển trắng đầu đen đang bay
@@ -277,7 +283,7 @@ feedback.vi: Cá con lớn lên trong suối rồi mới rời đi.
 ### q1
 id: e7456f85-1064-4bbd-9ece-23d102f0b4da
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -293,6 +299,7 @@ explanation_correct.en: Yes. When fish lay their eggs in water, they spawn.
 explanation_correct.vi: Đúng rồi. Từ mới này chỉ việc cá đẻ trứng dưới nước.
 explanation_wrong.en: The word is spawn. It means laying eggs in water.
 explanation_wrong.vi: Từ cần điền là đẻ trứng. Từ này chỉ việc cá đẻ trứng dưới nước.
+> SK-143 (F), K11/K14: bỏ hai thẻ lấp chỗ `migrate` (từ nhóm dưới, đã nói trong câu) và `hibernate` (không có trong bài, không bé nào nghĩ cá hồi ngủ đông); thay `feed`, `grow` (ý sai bé có thể nghĩ thật: về nhà để ăn, để lớn). `version` 1 → 2. Dựa trên đoạn hai (về nhà và đẻ trứng).
 > Câu Từ mới (SK-047), DOK 1: ô trống là từ core `spawn`; câu không chứa gốc "spawn" (câu hai nói nghĩa, nên DOK 1). Bốn thẻ động từ nguyên mẫu ("home to {1}"): `hatch`, `migrate` là từ Discoverer (bẫy gần nghĩa: cá hồi đã di cư rồi, trứng mới nở sau); `hibernate` ngoài bài. Bốn thẻ giấy cắt khung vuông một trên một nền kem (theo khung `arrange_spawn` được mượn). Ba câu, chín, chín, sáu từ. Hình câu hỏi app ẩn.
 > Thuật ngữ VI: "spawn" dịch "đẻ trứng" trùng với "lay eggs"; thẻ từ ghi "đẻ trứng (dưới nước)". Câu VI không chèn chữ EN (TTS). Người duyệt chốt.
 
@@ -312,23 +319,23 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung vuông một trê
 image.alt.en: A tiny fish wriggling out of an orange egg
 image.alt.vi: Cá con bé xíu chui ra khỏi trứng cam
 
-#### bank q1_migrate
-label.en: migrate
-label.vi: di cư
-feedback.en: The trip home was the migration. Now they are home, what do they do?
-feedback.vi: Chuyến về nhà chính là di cư. Giờ đã về tới nhà, chúng làm gì?
-image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng khung: một đàn linh dương đầu bò nâu xám đi thành hàng dài qua đồng cỏ vàng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): wildebeest herd walking in line savanna illustration
-image.alt.en: A long line of wildebeest crossing golden grass
-image.alt.vi: Đàn linh dương đầu bò đi thành hàng qua đồng cỏ
+#### bank q1_feed
+label.en: feed
+label.vi: kiếm ăn
+feedback.en: Salmon feed at sea. At home, they lay eggs.
+feedback.vi: Cá hồi kiếm ăn ngoài biển. Về nhà, chúng đẻ trứng.
+image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng khung vuông một trên một nền kem: một con cá hồi bạc giữa vài con cá nhỏ, có một con cá nhỏ đang bị đuổi nhưng không cắn, không máu. Bốn thẻ cùng khung vuông nền kem. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): silver salmon among small fish in open water illustration
+image.alt.en: A silver salmon swimming among small fish
+image.alt.vi: Cá hồi bạc bơi giữa những con cá nhỏ
 
-#### bank q1_hibernate
-label.en: hibernate
-label.vi: ngủ đông
-feedback.en: To hibernate is to sleep through winter. Salmon come home to lay eggs.
-feedback.vi: Ngủ đông là ngủ qua mùa đông. Cá hồi về nhà để đẻ trứng.
-image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng khung: một con sóc đất cuộn tròn ngủ trong hang dưới tuyết. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): animal curled asleep in burrow under snow illustration
-image.alt.en: A small animal curled up asleep under the snow
-image.alt.vi: Con vật nhỏ cuộn tròn ngủ dưới tuyết
+#### bank q1_grow
+label.en: grow
+label.vi: lớn lên
+feedback.en: Salmon grow up at sea. At home, they lay eggs.
+feedback.vi: Cá hồi lớn lên ngoài biển. Về nhà, chúng đẻ trứng.
+image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng khung vuông một trên một nền kem: ba con cá hồi, một nhỏ, một vừa, một to, xếp hàng từ trái sang phải. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): small medium big salmon in a row illustration
+image.alt.en: Three salmon in a row: small, middle, big
+image.alt.vi: Ba con cá hồi nhỏ, vừa, to xếp hàng
 
 ### q2
 id: 3751deaa-09a9-43ac-b27f-a7c2557b55e1
@@ -337,17 +344,17 @@ version: 1
 dok: 2
 prompt.en: Which of these is true about salmon?
 prompt.vi: Điều nào dưới đây đúng về cá hồi?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the answer that is true.
+instruction.vi: Chọn đáp án đúng.
 image.brief: Dùng lại hình `arrange_sea`.
 image.alt.en: Big silver salmon swimming in the open sea
 image.alt.vi: Cá hồi bạc to bơi giữa biển khơi
 hint.en: Think about where salmon eggs are laid, and where adults feed.
 hint.vi: Em nghĩ xem trứng cá hồi được đẻ ở đâu, và cá lớn kiếm ăn ở đâu.
-explanation_correct.en: Yes. Salmon hatch in rivers and grow up at sea.
-explanation_correct.vi: Đúng rồi. Cá hồi nở ở sông và lớn lên ngoài biển.
-explanation_wrong.en: Only one is right: salmon hatch in rivers and grow up at sea.
-explanation_wrong.vi: Chỉ có một điều đúng: cá hồi nở ở sông và lớn lên ngoài biển.
+explanation_correct.en: Yes. They hatch in a stream, then swim to the sea for food.
+explanation_correct.vi: Đúng rồi. Cá nở ở suối, rồi bơi ra biển để kiếm ăn.
+explanation_wrong.en: Only one is right: they hatch in a stream, then go to sea for food.
+explanation_wrong.vi: Chỉ có một điều đúng: cá nở ở suối, rồi ra biển để kiếm ăn.
 > DOK 2: gom đoạn hai, ba, năm; bẫy chính là chiều của cá chình (`q2_reverse`). `multi_choice` năm lựa chọn, **một** đáp án đúng (bài 5 hai, bài 6 ba, bài 7 một). Năm lựa chọn giấy cắt khung tròn nền kem, cùng con cá hồi nhỏ. Hình câu hỏi app ẩn.
 
 #### option q2_river_sea
@@ -390,8 +397,8 @@ image.alt.vi: Hai cá hồi to dẫn một đàn cá nhỏ
 
 #### option q2_sea_eggs
 correct: false
-feedback.en: Salmon eggs need cool freshwater. The sea is too salty.
-feedback.vi: Trứng cá hồi cần nước ngọt mát. Nước biển quá mặn.
+feedback.en: Salmon eggs need cool stream water. The sea is too salty.
+feedback.vi: Trứng cá hồi cần nước suối mát. Nước biển quá mặn.
 label.en: They lay their eggs in salty sea water
 label.vi: Chúng đẻ trứng trong nước biển mặn
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng khung tròn: một ổ trứng cam trôi giữa biển xanh sẫm, cạnh một con cá hồi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): fish eggs floating in sea illustration
@@ -429,8 +436,8 @@ prompt.vi: Vì sao cá hồi con bơi xuôi ra biển?
 image.brief: Dùng lại hình `arrange_down`.
 image.alt.en: Small silver fish heading down a wide river
 image.alt.vi: Đàn cá bạc nhỏ bơi xuôi dòng sông rộng
-hint.en: Think about what the sea has plenty of.
-hint.vi: Em nghĩ xem biển có nhiều thứ gì.
+hint.en: Think about where a young fish can find a lot to eat.
+hint.vi: Em nghĩ xem cá con tìm được nhiều thức ăn ở đâu.
 explanation_correct.en: Yes. The sea is full of food, so salmon can grow big there.
 explanation_correct.vi: Đúng rồi. Biển có rất nhiều thức ăn, nên cá hồi lớn nhanh ở đó.
 explanation_wrong.en: The sea has plenty of food, so young salmon go there to grow big.
@@ -555,8 +562,8 @@ image.alt.en: A salmon leaping up a small waterfall
 image.alt.vi: Cá hồi nhảy vọt qua thác nhỏ
 hint.en: Think about what salmon eggs need, and what the sea is like.
 hint.vi: Em nghĩ xem trứng cá hồi cần gì, và biển thì thế nào.
-explanation_correct.en: Salmon eggs need cool, clean freshwater. The sea is too salty and full of egg-eaters.
-explanation_correct.vi: Trứng cá hồi cần nước ngọt mát, sạch. Biển quá mặn và có nhiều loài ăn trứng.
+explanation_correct.en: Eggs need cool, clean stream water. The sea is too salty and has egg-eaters.
+explanation_correct.vi: Trứng cần nước suối mát, sạch. Biển quá mặn và có nhiều loài ăn trứng.
 explanation_wrong.en: The trip has a reason. Only a cool, clean stream keeps the eggs safe.
 explanation_wrong.vi: Chuyến đi có lý do. Chỉ suối mát, sạch mới giữ trứng an toàn.
 feedback_true.en: In the sea, salmon eggs would not survive. The stream is their safe place.
@@ -581,8 +588,8 @@ hints.1.en: Think about what salmon eggs need.
 hints.1.vi: Em nghĩ xem trứng cá hồi cần gì.
 hints.2.en: Think about why their own stream is a safe choice.
 hints.2.vi: Em nghĩ xem vì sao con suối của chính chúng là lựa chọn an toàn.
-sample.en: Their eggs need cool, clean freshwater full of oxygen. The sea is too salty and full of egg-eaters. Their home stream worked for them, so it is a safe place for eggs.
-sample.vi: Trứng của chúng cần nước ngọt mát, sạch, nhiều ô-xy. Biển quá mặn và có nhiều loài ăn trứng. Con suối quê nhà đã nuôi chúng lớn, nên đó là nơi an toàn cho trứng.
+sample.en: Their eggs need cool, clean stream water. The sea is too salty and has egg-eaters. Their home stream worked for them, so it is a safe place for eggs.
+sample.vi: Trứng của chúng cần nước suối mát, sạch. Biển quá mặn và có nhiều loài ăn trứng. Con suối quê nhà đã nuôi chúng lớn, nên đó là nơi an toàn cho trứng.
 > Câu hỏi mười bốn từ; câu mẫu ba mươi ba từ (giới hạn bốn mươi), câu dài nhất mười hai từ.
 
 #### point open_needs
@@ -694,6 +701,7 @@ image.alt.vi: Đám cua đỏ tươi nép dưới gờ đá
 - **Block và format:** Khởi động `true_false` ×2 (w1 ôn `dai-duong/ca-voi-va-rua-bien-di-xa`, Discoverer; w2 ôn `vong-doi-va-sinh-san/vong-doi-ech-va-con-trung`, bài 3 người A). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm: `**spawn**`, `**instinct**`, `**upstream**`, `**breeding ground**`), `word_list` (bốn core). Chơi: `arrange_board` `cycle` (sáu ô, ô mốc `arrange_s1`, năm thẻ bé đặt, có `background_image`). Không thí nghiệm. Quiz: `fill_blank_bank` (bốn thẻ), `multi_choice` (năm lựa chọn, một đúng), `true_false` ×2 (q6 lời Na), `single_choice` ×2. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `red_crab` (`common`, bộ `new_life`).
 - **Recall:** w2 trỏ slug bài 3 theo bảng Danh sách bài (`vong-doi-ech-va-con-trung`); người A đổi slug thì sửa. Chạy `ids` bài 3 trước bài 7.
 - **Tham chiếu:** `misconception: breeding_place_any` (q6) → `_topic.md` (thêm 04/12, `id` trống).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 45 · 46 · 41 · 42 · 42 = 216; câu Dừng lại nghĩ mười lăm (hai câu); câu hỏi mở 14; câu mẫu 33. Câu EN dài nhất mười lăm từ (đoạn ba câu ba, đoạn năm câu hai).
+- **SK-143 (F):** q1 `version` 2, đổi hai thẻ `q1_migrate`, `q1_hibernate` → `q1_feed`, `q1_grow` (hai hình giấy cắt mới; gỡ hai hình cũ); w1 đổi câu (sếu, bỏ `migrate`). Không nhắc cá hồi chết sau khi đẻ.
+- **Số từ (đếm tay 08/12 SK-143, máy đếm lại):** năm đoạn 40 · 38 · 41 · 47 · 45 = 211; câu Dừng lại nghĩ mười lăm (hai câu); câu hỏi mở 14; câu mẫu 33. Câu EN dài nhất mười lăm từ (đoạn ba câu ba, đoạn năm câu hai).
 - **Giọng đọc:** VI không chữ số; nghe thử "cá hồi", "cá chình", "nhạn biển Bắc Cực", "ngược dòng", "bản năng", "bãi sinh sản", "ô-xy", "linh dương đầu bò", "đảo Giáng Sinh". EN nghe thử "salmon", "spawn", "instinct", "upstream", "eels", "Arctic terns", "Antarctica", "Christmas Island".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** breed, journey, salmon, spawn, gravel, plentiful, instinct, coast, rapids, upstream, breeding ground, freshwater, oxygen, eels, kilometres, Arctic, terns, Antarctica, wildebeest, hibernate, toad, tadpoles, crab.

@@ -28,12 +28,14 @@ vi: Em giải thích được hạt khô vẫn sống thế nào, và điều g�
 ## Ý chính
 1.en: A seed holds a tiny plant, a food store and a tough coat.
 1.vi: Trong hạt có một cây tí hon, một kho thức ăn và một lớp vỏ cứng.
-2.en: A dry seed is alive but dormant, waiting for the right time.
-2.vi: Hạt khô vẫn sống nhưng đang ngủ, chờ đúng thời điểm.
-3.en: Water, warmth and air wake a seed, so it starts to germinate.
-3.vi: Nước, hơi ấm và không khí đánh thức hạt, nên hạt bắt đầu nảy mầm.
-> Từ cụ thể tới trừu tượng: bên trong hạt → hạt ngủ → điều đánh thức. Câu EN mười hai, mười một, mười hai từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points`): ý một ↔ đoạn một (trùng nguyên câu); ý hai ↔ đoạn hai (trùng nguyên câu, bỏ `**`); ý ba ↔ đoạn bốn (trùng nguyên câu). Đoạn ba ("Each kind of seed waits for its own signal.") chung với ý hai hai từ (seed, wait); đoạn năm chung với ý một một từ (seed).
+2.en: A dry seed is alive but asleep, and it uses little food.
+2.vi: Hạt khô vẫn sống nhưng đang ngủ, và dùng rất ít thức ăn.
+3.en: Water, warmth and air wake a seed, and it starts to grow.
+3.vi: Nước, hơi ấm và không khí đánh thức hạt, rồi hạt bắt đầu lớn.
+> Từ cụ thể tới trừu tượng: bên trong hạt → hạt ngủ → điều đánh thức. Câu EN mười hai, mười một, mười hai từ; không thuật ngữ trong ý chính (K8; `dormant`, `germinate` chỉ ở đoạn đọc và từ vựng).
+> K1–K16 (SK-143, 08/12): bậc viết lại chữ (nặng trượt K1, K3, K4, K8 ở lời đọc cũ; giữ thứ tự đoạn, Chơi, thí nghiệm, ảnh); trước trượt 9/16 (K1, K3, K4, K5, K8, K10, K11, K13, K16) → sau 0/16 (đếm tay); K14 = 4 (embryo, seed coat, dormant, germinate; nhóm dưới dùng không in đậm: seed, root, shoot, soil; "seed bank" bỏ khỏi chữ).
+> Soát K5, K8, K10, K13: K5 câu hỏi trục + câu hỏi đầu đoạn ba và năm, từ nối "But", "First", "Then", "So"; K8 ba ý không thuật ngữ; K10 mỗi câu Quiz có dòng "dựa trên đoạn n" hoặc thí nghiệm; K13 giải thích có "so"/"because"/so sánh trẻ ngủ.
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("A dry bean looks hard, but it holds a tiny plant.": hold, tiny, plant = 3); ý hai ↔ đoạn hai ("A dry seed in a bag does not look alive.": dry, seed, alive = 3); ý ba ↔ đoạn bốn ("You can wake a dry seed with water, warmth and air.": water, warmth, air, wake, seed = 5). SK-143 vòng 3 (tester: ý hai hoà ô 2 và ô 4): ý hai bỏ "until it gets water" (trùng đoạn bốn) và thêm "uses little food" (ý của đoạn hai); nay đoạn hai chung dry, seed, alive = 3, đoạn bốn chung chỉ dry, seed = 2. Ý EN mười hai từ. Bảng [1, 2, 4] giữ nguyên.
 
 ## Khởi động
 
@@ -54,43 +56,44 @@ image.alt.vi: Phấn vàng trên chóp ở giữa bông hoa
 answer: true
 hint.en: Think about what happens after pollen lands on the stigma.
 hint.vi: Em nghĩ xem điều gì xảy ra sau khi phấn rơi lên đầu nhuỵ.
-explanation_correct.en: Yes. After fertilisation, each ovule grows into a seed.
-explanation_correct.vi: Đúng rồi. Sau khi thụ tinh, mỗi noãn lớn lên thành một hạt.
+explanation_correct.en: Yes. The joined ovule grows into a seed, so seeds start with pollen.
+explanation_correct.vi: Đúng rồi. Noãn kết hợp với phấn lớn thành hạt, nên hạt bắt đầu từ phấn hoa.
 explanation_wrong.en: It is true. When pollen joins an ovule, the ovule becomes a seed.
 explanation_wrong.vi: Câu này đúng. Khi phấn kết hợp với noãn, noãn thành hạt.
-feedback_false.en: Fertilisation is pollen joining an ovule. That ovule becomes a seed.
-feedback_false.vi: Thụ tinh là phấn kết hợp với noãn. Noãn đó thành hạt.
+feedback_false.en: Pollen joins an ovule, and that ovule becomes a seed.
+feedback_false.vi: Phấn kết hợp với một noãn, và noãn đó thành hạt.
 > Hình mượn thẻ Chơi bài 5 (một chỗ ở bài 5); alt không gọi tên đáp án.
 
 ### w2
 id: 657c750e-16a0-48e5-a381-b4abd2d1dc92
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: cay-song-the-nao/hat-di-xa
-prompt.en: Seeds always grow right underneath their parent plant.
-prompt.vi: Hạt lúc nào cũng mọc ngay dưới gốc cây mẹ.
+prompt.en: Wind cannot carry seeds away from their parent plant.
+prompt.vi: Gió không thể mang hạt đi xa khỏi cây mẹ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang: một cây bồ công anh có quả cầu lông trắng bên trái, nhiều hạt có túm lông bay theo gió sang phải trên nền trời xanh nhạt, rơi xuống những chỗ đất xa. Không mũi tên, không chữ, không người. Từ khoá tìm ảnh (EN): dandelion seeds blowing away in wind illustration
 image.alt.en: Fluffy dandelion seeds drifting away on the wind
 image.alt.vi: Hạt bồ công anh có lông bay theo gió
 answer: false
-hint.en: Think about seeds that ride the wind or float away.
-hint.vi: Em nghĩ tới những hạt bay theo gió hay trôi đi.
-explanation_correct.en: Right. Many seeds travel away to find space and light.
-explanation_correct.vi: Đúng vậy. Nhiều hạt đi xa để tìm chỗ trống và ánh sáng.
-explanation_wrong.en: It is false. Wind, water and animals carry seeds far away.
-explanation_wrong.vi: Câu này sai. Gió, nước và con vật mang hạt đi thật xa.
+hint.en: Think about the white puff of a dandelion.
+hint.vi: Em nghĩ tới quả cầu lông trắng của bồ công anh.
+explanation_correct.en: Right. Wind carries light seeds far away, so they find new space.
+explanation_correct.vi: Đúng vậy. Gió mang những hạt nhẹ đi thật xa, nên hạt tìm được chỗ mới.
+explanation_wrong.en: It is false. Light seeds, like a dandelion's, float far on the wind.
+explanation_wrong.vi: Câu này sai. Hạt nhẹ, như hạt bồ công anh, bay thật xa theo gió.
 feedback_true.en: Under the parent, a seedling gets little light and space. So seeds travel.
 feedback_true.vi: Dưới gốc cây mẹ, cây con có ít ánh sáng và chỗ. Vì thế hạt đi xa.
-> Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn).
+> Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn). SK-143: bỏ "always" (K11: chữ tuyệt đối lộ đáp án), đổi sang câu phủ định về gió; `version` 1 → 2 (câu đổi chữ và hướng hỏi; cùng ý "hạt đi xa").
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười từ EN (đếm tay 04/12: bốn mươi ba, bốn mươi mốt, bốn mươi mốt, bốn mươi hai, bốn mươi ba), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 215 · 205 · 205 · 210 · 230. VI khoảng 200 · 190 · 205 · 185 · 240, dài nhất đoạn năm khoảng hai trăm bốn mươi. Dưới mức soạn 290 / 270.
-> Mạch: bên trong hạt có phôi, kho thức ăn, vỏ hạt → hạt khô vẫn sống, ngủ, gần như không tiêu thức ăn → mỗi loại hạt chờ một tín hiệu (mưa ở sa mạc, mùa đông lạnh) → nước, hơi ấm, không khí đánh thức hạt; hút nước, trương lên, nứt vỏ, rễ trước, chồi sau → hạt sen cổ khoảng một nghìn ba trăm năm; ngân hàng hạt giữ hạt ngủ.
-> Dừng lại nghĩ sau đoạn hai: hạt sa mạc đã chờ nhiều năm, rồi mưa lớn; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: embryo, seed coat (đoạn một), dormant (đoạn hai), germinate (đoạn bốn). `seed`, `root`, `shoot`, `soil`, `seedling` là từ đã học, không in đậm.
+> Câu hỏi trục: How can a dry seed wait for years, then grow? · Hạt khô làm sao chờ được nhiều năm rồi mới mọc?
+> Viết lại 08/12 (SK-143, content-editor F, nháp AI), đếm tay: năm đoạn, 210 từ EN (40 · 45 · 43 · 37 · 45); câu EN dài nhất 12 từ; ký tự EN (bỏ `**`) 191 · 210 · 230 · 191 · 244; ký tự VI 193 · 209 · 214 · 173 · 243. **Đoạn > 230: EN đoạn năm 244, VI đoạn năm 243; EN đoạn ba 230 (đúng ngưỡng); không đoạn nào > 245.**
+> Mạch: hạt đậu khô trông như hòn sỏi nhưng chứa một cây tí hon (đoạn một) → hạt khô có sống không: vẫn sống, như đứa trẻ ngủ say (hai) → hạt ngủ chờ gì (ba) → nước, hơi ấm, không khí đánh thức hạt, rễ trước chồi sau (bốn) → hạt sen một nghìn ba trăm năm chờ được vì sự sống gần như dừng (năm, trả lời câu hỏi trục).
+> Dừng lại nghĩ sau đoạn hai: hạt sa mạc đã chờ nhiều năm, rồi mưa lớn; đoạn ba trả lời ("What does a sleeping seed wait for?"). Không chấm (D6).
+> Từ in đậm: embryo, seed coat (đoạn một), dormant (đoạn hai), germinate (đoạn bốn), mỗi từ đứng sau câu tả (K3). `seed`, `root`, `shoot`, `soil` là từ Explorer, không in đậm. Chữ "seed banks" bỏ khỏi đoạn năm (thành "cold, dry rooms").
 > Hình: ba ảnh thật (các loại hạt khô; sa mạc nở hoa; gương sen và hạt sen) và hai hình giấy cắt (mặt cắt hạt đậu; hạt đang nảy mầm).
 
 ### read
@@ -102,20 +105,22 @@ stop.question.en: A desert seed has waited for years. Then heavy rain falls. Wha
 stop.question.vi: Một hạt ở sa mạc đã chờ nhiều năm. Rồi trời mưa lớn. Chuyện gì xảy ra?
 
 #### paragraph read_p1
-text.en: A seed holds a tiny plant, a food store and a tough coat. The tiny plant is the **embryo**. It already has a first root and shoot. The food store feeds it when it starts to grow. The **seed coat** keeps it safe and dry.
-text.vi: Trong hạt có một cây tí hon, một kho thức ăn và một lớp vỏ cứng. Cây tí hon là phôi. Phôi đã có sẵn rễ đầu tiên và chồi. Kho thức ăn nuôi phôi khi nó bắt đầu lớn. Vỏ hạt giữ cho phôi an toàn và khô ráo.
+text.en: A dry bean looks hard, but it holds a tiny plant. We call it the **embryo**. Beside it is a food store that feeds it later. A tough coat keeps everything safe and dry. That coat is the **seed coat**.
+text.vi: Hạt đậu khô trông cứng, nhưng bên trong có một cây tí hon. Ta gọi nó là phôi. Cạnh phôi là kho thức ăn, để nuôi phôi về sau. Một lớp vỏ cứng giữ mọi thứ an toàn và khô ráo. Lớp vỏ ấy là vỏ hạt.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `seedInside` khung ngang: một hạt đậu to bổ đôi theo chiều dọc: vỏ hạt nâu mỏng bao ngoài, hai nửa kho thức ăn màu kem vàng chiếm gần hết, một phôi nhỏ màu xanh nhạt ở mép có rễ đầu tiên nhọn và chồi hai lá non xíu. Không mũi tên, không chữ, không số, không nhãn. Từ khoá tìm ảnh (EN): bean seed cross section embryo cotyledon seed coat diagram
 image.alt.en: A split bean showing its coat, food store and embryo
 image.alt.vi: Hạt đậu bổ đôi thấy vỏ, kho thức ăn và phôi
 > [CẦN KIỂM] Hạt gồm phôi (có rễ mầm, chồi mầm, lá mầm), chất dự trữ (ở lá mầm hay nội nhũ) và vỏ hạt bảo vệ. Ở hạt đậu, chất dự trữ nằm trong hai lá mầm. Nguồn (chưa mở): Encyclopaedia Britannica, "Seed", "Germination"; Royal Botanic Gardens Kew, "Seed structure" (Millennium Seed Bank). Chữ cho trẻ gọi chung "food store", không tách lá mầm và nội nhũ. Thuật ngữ VI "phôi", "vỏ hạt"; người duyệt chốt.
 
 #### paragraph read_p2
-text.en: A dry seed is alive but **dormant**, waiting for the right time. It holds very little water, so its life almost stops. It uses only a tiny bit of its food. That is how it can wait for months, or even years.
-text.vi: Hạt khô vẫn sống nhưng đang ngủ, chờ đúng thời điểm. Trong hạt có rất ít nước, nên sự sống gần như dừng lại. Hạt chỉ dùng một chút xíu thức ăn. Nhờ vậy hạt chờ được hàng tháng, thậm chí hàng năm.
+text.en: A dry seed in a bag does not look alive. But it is, like a child fast asleep. It holds very little water, so its life almost stops. It uses so little food that it can wait for years. We say the seed is **dormant**.
+text.vi: Hạt khô trong túi trông không còn sống. Nhưng nó vẫn sống, như đứa trẻ đang ngủ say. Hạt chứa rất ít nước, nên sự sống gần như dừng lại. Hạt dùng ít thức ăn đến mức chờ được nhiều năm. Ta nói hạt đang ngủ.
 image.brief: [ảnh] Nhiều loại hạt khô xếp cạnh nhau trên nền trơn, chụp từ trên xuống (ảnh đã chọn: CSIRO, có cả hạt đậu tách đôi). Commons CC0 hay CC BY (không CC BY-SA); không tay, không bao bì, không nhãn, không chữ. Khác ảnh câu q6 (một đống đậu xanh). Từ khoá tìm ảnh (EN): assorted dry seeds top view
 image.alt.en: Many kinds of dry seeds laid out side by side
 image.alt.vi: Nhiều loại hạt khô xếp cạnh nhau
 > [CẦN KIỂM] Hạt chín khô thường chỉ còn khoảng năm tới mười lăm phần trăm nước; hô hấp và trao đổi chất giảm rất thấp; hạt "ngủ" (dormant) theo nghĩa rộng là sống mà chưa nảy mầm. Nhà thực vật học tách "ngủ" (có điều kiện vẫn chưa nảy mầm) với "nghỉ" (chỉ thiếu nước); chữ cho trẻ gộp làm một. Nguồn (chưa mở): Royal Botanic Gardens Kew, "Seed dormancy"; Encyclopaedia Britannica, "Dormancy"; Baskin & Baskin, *Seeds* (sách chuyên khảo). Bài này bác ý sai `dry_seeds_are_dead` (câu q6) cùng thí nghiệm.
+> [CẦN KIỂM] So sánh mới (K4): "hạt khô vẫn sống như đứa trẻ đang ngủ say" cho "sự sống gần như dừng": đúng ở điểm "nhìn bên ngoài thì không động đậy, bên trong vẫn sống"; khác ở chỗ hạt ngủ gần như không trao đổi chất, trẻ ngủ vẫn thở, tim vẫn đập, và hạt ngủ được hàng năm (nói ở câu sau). Hướng sửa nếu người duyệt thấy lệch: "hạt khô như một cái điện thoại tắt màn hình, vẫn còn pin".
+> K15 đoạn hai: sự kiện mới 3 (hạt khô vẫn sống; ít nước nên sự sống gần như dừng; dùng ít thức ăn nên chờ được nhiều năm), câu đỡ 2 (câu mở "does not look alive", câu đặt tên `dormant`). Bỏ "months, or even years" (K16: không số).
 
 #### think read_think_sprout
 label.en: It soaks up water and sprouts
@@ -140,28 +145,29 @@ image.alt.vi: Hạt sẫm màu vỡ vụn trong cát
 > Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi ba câu, bảy, bốn, hai từ; lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p3
-text.en: Each kind of seed waits for its own signal. In deserts, seeds lie in the sand until heavy rain falls. Then flowers cover the ground within weeks. Some tree seeds must first sit through a long, cold winter.
-text.vi: Mỗi loại hạt chờ một tín hiệu riêng. Ở sa mạc, hạt nằm trong cát tới khi có mưa lớn. Rồi chỉ vài tuần sau, hoa phủ kín mặt đất. Hạt của một số loài cây phải qua một mùa đông dài lạnh giá trước đã.
+text.en: What does a sleeping seed wait for? Each kind waits for its own signal. In a desert, seeds lie in the sand until heavy rain falls. Then flowers cover the ground within weeks. Some tree seeds first wait through a long, cold winter.
+text.vi: Hạt đang ngủ chờ điều gì? Mỗi loại hạt chờ một tín hiệu riêng. Ở sa mạc, hạt nằm trong cát tới khi có mưa lớn. Rồi chỉ vài tuần sau, hoa phủ kín mặt đất. Hạt của vài loài cây còn phải qua một mùa đông dài lạnh giá.
 image.brief: [ảnh] Sa mạc nở hoa sau mưa: một thung lũng khô có thảm hoa vàng trải rộng trên nền đất cát, núi trơ ở xa (ảnh đã chọn: Thung lũng Chết, CC BY 4.0, chỉ có hoa vàng, không có hoa tím). Không người, không đường, không xe, không biển tên, không chữ. **Khác** ảnh thẻ thưởng (cúc Na-ma-qua-len). Từ khoá tìm ảnh (EN): Death Valley superbloom NPS wildflowers desert
 image.alt.en: Yellow flowers carpeting a dry desert valley
 image.alt.vi: Thảm hoa vàng phủ thung lũng sa mạc khô
 > [CẦN KIỂM] (1) Nhiều cây một năm ở sa mạc có hạt nằm trong đất nhiều năm, chỉ nảy mầm sau một trận mưa đủ lớn; hoa nở rộ trong vài tuần (ví dụ "superbloom" ở Thung lũng Chết, năm 2005, 2016). (2) Hạt nhiều cây vùng ôn đới (táo, phong, sồi đỏ) cần một thời gian lạnh ẩm (phân tầng lạnh) mới nảy mầm. Nguồn (chưa mở): National Park Service, "Death Valley wildflowers"; Royal Botanic Gardens Kew, "Seed dormancy"; Encyclopaedia Britannica, "Stratification". Chữ cho trẻ không nêu tên nơi, tên loài.
 
 #### paragraph read_p4
-text.en: Water, warmth and air wake a seed, so it starts to **germinate**. First the seed soaks up water and swells. Then the seed coat splits open. A root pushes out and grows down. A shoot grows up, using the food store.
-text.vi: Nước, hơi ấm và không khí đánh thức hạt, nên hạt bắt đầu nảy mầm. Trước hết hạt hút nước và trương lên. Rồi vỏ hạt nứt ra. Rễ nhú ra và mọc xuống. Chồi mọc lên, dùng thức ăn trong kho.
+text.en: You can wake a dry seed with water, warmth and air. First the seed soaks up water, swells and splits its coat. Then the root grows down before the shoot grows up. We say the seed **germinates**.
+text.vi: Em có thể đánh thức một hạt khô bằng nước, hơi ấm và không khí. Trước hết hạt hút nước, trương lên và nứt vỏ. Rồi rễ mọc xuống trước khi chồi mọc lên. Ta nói hạt nảy mầm.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), mẫu `germBean` khung ngang: mặt cắt đất nâu ẩm có vài giọt nước xanh; một hạt đậu đã trương to, vỏ nâu nứt toác; một rễ trắng dài mọc xuống có vài rễ con; một chồi xanh cong nhô lên gần mặt đất. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): germinating bean root down shoot up cross section illustration
 image.alt.en: A swollen bean with a split coat, root and shoot
 image.alt.vi: Hạt đậu trương to, vỏ nứt, có rễ và chồi
 > [CẦN KIỂM] Hạt nảy mầm cần nước, nhiệt độ thích hợp và ô-xy; phần lớn hạt không cần ánh sáng (một số loài như xà lách cần). Hạt hút nước (trương), vỏ nứt, rễ mầm nhú ra trước, rồi chồi mầm; cây con dùng chất dự trữ tới khi lá xanh tự làm thức ăn. Nguồn (chưa mở): Encyclopaedia Britannica, "Germination"; Royal Horticultural Society, "Seed sowing: germination"; BBC Bitesize KS2, "What do seeds need to germinate?" (chỉ đọc đối chiếu). Chữ cho trẻ nói "air", không nói "oxygen".
 
 #### paragraph read_p5
-text.en: Some seeds can wait a very long time. A lotus seed about thirteen hundred years old was planted, and it grew! Scientists keep seeds from many plants in seed banks. These cold, dry rooms keep the seeds dormant for many years.
-text.vi: Có hạt chờ được rất lâu. Một hạt sen khoảng một nghìn ba trăm năm tuổi được gieo, và nó đã mọc! Các nhà khoa học cất giữ hạt của nhiều loài cây trong ngân hàng hạt giống. Những căn phòng lạnh, khô ấy giữ cho hạt ngủ suốt nhiều năm.
+text.en: How long can a sleeping seed wait? A lotus seed about thirteen hundred years old was planted. It grew! Scientists keep seeds asleep in cold, dry rooms. So a dry seed waits because its life almost stops.
+text.vi: Hạt đang ngủ chờ được bao lâu? Một hạt sen khoảng một nghìn ba trăm năm tuổi đã được gieo. Nó mọc lên! Nhà khoa học giữ hạt ngủ trong phòng lạnh, khô. Vậy hạt khô chờ được vì sự sống gần như dừng.
 image.brief: [ảnh] Một gương sen khô màu nâu có hạt sen tròn nằm trong các lỗ, vài hạt sen khô rời bên cạnh, trên nền trơn hay nền gỗ. Cắt khung 2:1 để dùng chung cho câu hỏi mở 5:2. Commons CC0 hay CC BY (không CC BY-SA); không tay, không chữ, không bao bì. Từ khoá tìm ảnh (EN): dried lotus seed pod with seeds
 image.alt.en: A dry lotus seed head with round seeds inside
 image.alt.vi: Gương sen khô có hạt sen tròn bên trong
 > [CẦN KIỂM] (1) Hạt sen (*Nelumbo nucifera*) lấy từ lòng hồ khô ở đông bắc Trung Quốc, định tuổi các-bon khoảng một nghìn hai trăm tám mươi tám năm, đã nảy mầm (Shen-Miller và cộng sự, 1995, *American Journal of Botany*). (2) Ngân hàng hạt giống làm khô hạt rồi giữ ở khoảng âm hai mươi độ C; ví dụ Ngân hàng hạt Thiên niên kỷ (Kew), Kho hạt toàn cầu Svalbard. Nguồn (chưa mở): Shen-Miller et al. (1995), "Exceptional seed longevity and robust growth: ancient sacred lotus from China"; Royal Botanic Gardens Kew, "Millennium Seed Bank"; Crop Trust, "Svalbard Global Seed Vault". Chữ cho trẻ không nêu tên nước, tên kho (G2, G3: ngân hàng hạt chỉ là một ví dụ). "Thirteen hundred" là làm tròn của khoảng một nghìn hai trăm tám mươi tám.
+> Vòng 2 (08/12): bỏ câu so sánh "thirteen times a long human life" để đoạn năm chỉ còn một con số (K16; "thirteen hundred"). K15 đoạn năm: sự kiện mới 3 (hạt sen một nghìn ba trăm năm mọc được; nhà khoa học giữ hạt trong phòng lạnh, khô; vì sự sống gần như dừng nên chờ được), câu đỡ 2 (câu hỏi, "It grew!"). Đoạn cuối trả lời câu hỏi trục. Ý "ngân hàng hạt giống" chỉ còn là "phòng lạnh, khô" (G2, G3).
 
 ### new_words
 id: 43151ce7-e412-4eb6-bcc4-be747b4edf28
@@ -390,8 +396,8 @@ image.alt.vi: Hạt đậu bổ đôi thấy vỏ, kho thức ăn và phôi
 answer: true
 hint.en: Think about the three parts inside a seed.
 hint.vi: Em nghĩ tới ba phần bên trong hạt.
-explanation_correct.en: Yes. The embryo is the tiny plant, with a first root and shoot.
-explanation_correct.vi: Đúng rồi. Phôi là cây tí hon, có sẵn rễ đầu tiên và chồi.
+explanation_correct.en: Yes. It is the tiny plant, so it grows into the new plant.
+explanation_correct.vi: Đúng rồi. Phôi là cây tí hon, nên nó sẽ lớn thành cây mới.
 explanation_wrong.en: It is true. The embryo is the tiny plant waiting inside the seed.
 explanation_wrong.vi: Câu này đúng. Phôi là cây tí hon nằm chờ bên trong hạt.
 feedback_false.en: A seed holds an embryo, a food store and a coat. The embryo is the plant.
@@ -400,7 +406,7 @@ feedback_false.vi: Trong hạt có phôi, kho thức ăn và vỏ. Phôi chính 
 ### q2
 id: 489491fc-1cf4-46dc-8987-c61f245aae8d
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -417,6 +423,7 @@ explanation_correct.vi: Đúng rồi. Hạt thức dậy và ra rễ là hạt n
 explanation_wrong.en: The word is germinate. The seed has woken up and started to grow.
 explanation_wrong.vi: Từ cần điền là nảy mầm. Hạt đã thức dậy và bắt đầu lớn.
 > Câu Từ mới (SK-047), DOK 2: ô trống là từ core `germinate`, đặt vào hạt mới (hạt bí). Câu không chứa gốc "germin". Bốn thẻ động từ nguyên mẫu ("begun to {1}"); ba thẻ sai là giấy cắt mới cùng khung ngang, thẻ đúng dùng lại `read_p4`. Ba câu, tám, tám, sáu từ. Hình câu hỏi app ẩn.
+> SK-143 (F), K11/K14: bỏ ba thẻ lấp chỗ `evaporate`, `pollinate`, `migrate` (không bé nào nghĩ hạt "di cư"; hai từ nhóm dưới); thay bằng ba ý sai bé có thể nghĩ thật: `rot` (hạt ướt thì thối), `shrink`, `rest` (hạt vừa nằm nghỉ). `version` 1 → 2 (đổi lựa chọn). Dựa trên đoạn bốn (hạt hút nước, nứt vỏ, ra rễ).
 
 #### bank q2_germinate
 label.en: germinate
@@ -425,32 +432,32 @@ image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A swollen bean with a split coat, root and shoot
 image.alt.vi: Hạt đậu trương to, vỏ nứt, có rễ và chồi
 
-#### bank q2_evaporate
-label.en: evaporate
-label.vi: bay hơi
-feedback.en: Water evaporates in the Sun. A seed does not turn into a gas.
-feedback.vi: Nước bay hơi dưới nắng. Hạt không biến thành hơi.
-image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang nền kem: một vũng nước nhỏ trên nền đất dưới Mặt Trời tròn vàng, ba dải hơi trắng nhạt uốn lên. Cùng khung với hai thẻ `q2_pollinate`, `q2_migrate`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): puddle evaporating in sunshine illustration
-image.alt.en: A small puddle under the Sun, pale vapour rising
-image.alt.vi: Vũng nước nhỏ dưới nắng, hơi trắng bốc lên
+#### bank q2_rot
+label.en: rot
+label.vi: thối
+feedback.en: A seed that grows a root is not rotting. It is waking up.
+feedback.vi: Hạt ra rễ không phải đang thối. Hạt đang thức dậy.
+image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang nền kem: một hạt đậu nâu sẫm, hơi xẹp, nằm trong đất ẩm, không có rễ, không mốc, không côn trùng. Cùng khung với hai thẻ `q2_shrink`, `q2_rest`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dull soft bean in damp soil illustration
+image.alt.en: A dull brown bean lying in damp soil
+image.alt.vi: Hạt đậu nâu sẫm nằm trong đất ẩm
 
-#### bank q2_pollinate
-label.en: pollinate
-label.vi: thụ phấn
-feedback.en: Bees pollinate flowers. A seed in the soil is not a flower.
-feedback.vi: Ong thụ phấn cho hoa. Hạt trong đất không phải là hoa.
-image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang nền kem: một con ong bay giữa hai bông hoa vàng, chân ong dính chấm phấn vàng. Cùng khung với hai thẻ `q2_evaporate`, `q2_migrate`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): bee carrying pollen between two flowers illustration
-image.alt.en: A bee flying between two flowers with pollen
-image.alt.vi: Con ong bay giữa hai bông hoa, mang phấn
+#### bank q2_shrink
+label.en: shrink
+label.vi: co lại
+feedback.en: Water makes a seed swell, not shrink.
+feedback.vi: Nước làm hạt trương lên, không làm hạt co lại.
+image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang nền kem: hai hạt đậu cạnh nhau, bên trái căng tròn, bên phải nhỏ nhăn hơn hẳn. Cùng khung với hai thẻ `q2_rot`, `q2_rest`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): plump bean beside shrivelled bean illustration
+image.alt.en: A plump bean beside a small wrinkled one
+image.alt.vi: Hạt đậu căng bên cạnh hạt đậu nhỏ nhăn
 
-#### bank q2_migrate
-label.en: migrate
-label.vi: di cư
-feedback.en: Animals migrate by travelling far. A seed in the soil stays put.
-feedback.vi: Con vật di cư bằng cách đi thật xa. Hạt trong đất nằm yên một chỗ.
-image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang nền kem: một đàn chim nhỏ bay thành hình chữ V trên biển xanh, chân trời xa. Cùng khung với hai thẻ `q2_evaporate`, `q2_pollinate`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): flock of birds flying in V over sea illustration
-image.alt.en: A flock of birds in a V over the sea
-image.alt.vi: Đàn chim bay hình chữ V trên biển
+#### bank q2_rest
+label.en: rest
+label.vi: nghỉ
+feedback.en: The seed was resting before. Now it is waking up.
+feedback.vi: Trước đó hạt đang nghỉ. Giờ hạt đang thức dậy.
+image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang nền kem: một hạt đậu khô nằm yên trên mặt đất khô, không rễ, không chồi. Cùng khung với hai thẻ `q2_rot`, `q2_shrink`. Không mũi tên, không chữ, không mặt người. Từ khoá tìm ảnh (EN): dry bean lying still on dry soil illustration
+image.alt.en: A dry bean lying still on dry soil
+image.alt.vi: Hạt đậu khô nằm yên trên đất khô
 
 ### q3
 id: f86968ec-3876-4310-b342-4a277000d97b
@@ -462,8 +469,8 @@ prompt.vi: Vì sao hạt khô sống được nhiều năm?
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: Many kinds of dry seeds laid out side by side
 image.alt.vi: Nhiều loại hạt khô xếp cạnh nhau
-hint.en: Think about how much water is inside a dry seed.
-hint.vi: Em nghĩ xem trong hạt khô có bao nhiêu nước.
+hint.en: Think about what a dry seed is doing while it waits.
+hint.vi: Em nghĩ xem hạt khô đang làm gì trong lúc chờ.
 explanation_correct.en: Yes. With so little water, its life almost stops, so its food lasts.
 explanation_correct.vi: Đúng rồi. Có rất ít nước nên sự sống gần như dừng, thức ăn dùng được lâu.
 explanation_wrong.en: A dry seed has very little water, so it uses hardly any food.
@@ -653,8 +660,8 @@ image.alt.en: A pile of dry green beans
 image.alt.vi: Một đống hạt đậu xanh khô
 hint.en: Think about the beans on the damp paper towel.
 hint.vi: Em nghĩ tới hạt đậu trên tờ giấy ăn ẩm.
-explanation_correct.en: A dry seed is alive but dormant. Give it water and warmth, and it germinates.
-explanation_correct.vi: Hạt khô vẫn sống nhưng đang ngủ. Cho hạt nước và hơi ấm, hạt sẽ nảy mầm.
+explanation_correct.en: A dry seed is alive but asleep, like a child. Water and warmth wake it.
+explanation_correct.vi: Hạt khô vẫn sống nhưng đang ngủ, như một đứa trẻ. Nước và hơi ấm đánh thức hạt.
 explanation_wrong.en: Dry seeds are alive. Inside each one, an embryo waits to grow.
 explanation_wrong.vi: Hạt khô vẫn sống. Trong mỗi hạt, một phôi đang chờ lớn lên.
 feedback_true.en: A dead seed could never sprout. Dry beans sprout on a damp towel.
@@ -769,7 +776,7 @@ image.alt.vi: Sườn đồi phủ kín cúc dại màu cam rực
   - `twoBoxes`: hai hộp nhựa trong có hạt, một hộp giá lạnh khô, một hộp ấm ẩm. Hình câu q5 và bốn lựa chọn khung dọc 4:5.
 - **Không vẽ** nhiệt kế, Mặt Trời trong lựa chọn "hơi ấm" (để khác "ánh sáng"). Không mũi tên, không chữ, không số.
 - **Chuỗi cùng cảnh (luật khung 8):** ba `think` cùng khung tròn, cùng lớp cát; năm thẻ Chơi cùng hạt; ba Dự đoán cùng hai đĩa; ba thẻ q2 sai cùng khung ngang nền kem; bốn lựa chọn q3 cùng hạt; năm lựa chọn q4 cùng hạt; bốn lựa chọn q5 cùng hai hộp.
-- **Số hình cần làm:** ảnh thật mới năm; hình vẽ giấy cắt mới ba mươi sáu (w2, `read_p1`, `read_p4`, ba `think`, năm thẻ Chơi, ba Dự đoán, ba bước (một, hai, ba), ba thẻ q2 `q2_evaporate`, `q2_pollinate`, `q2_migrate`, bốn lựa chọn q3, năm lựa chọn q4, hình câu q5 và bốn lựa chọn q5). Mượn bài 5: chỉ w1 (`arrange_pollinate`).
+- **Số hình cần làm:** ảnh thật mới năm; hình vẽ giấy cắt mới ba mươi sáu (w2, `read_p1`, `read_p4`, ba `think`, năm thẻ Chơi, ba Dự đoán, ba bước (một, hai, ba), ba thẻ q2 `q2_rot`, `q2_shrink`, `q2_rest` (SK-143: thay `q2_evaporate`, `q2_pollinate`, `q2_migrate`; designer gỡ ba hình cũ), bốn lựa chọn q3, năm lựa chọn q4, hình câu q5 và bốn lựa chọn q5). Mượn bài 5: chỉ w1 (`arrange_pollinate`).
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 
 | Ảnh | Chỗ dùng | Số chỗ |
@@ -793,6 +800,6 @@ image.alt.vi: Sườn đồi phủ kín cúc dại màu cam rực
 - **Block và format:** Khởi động `true_false` ×2 (w1 ôn `vong-doi-va-sinh-san/hat-hay-canh`, w2 ôn `cay-song-the-nao/hat-di-xa`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm: `**embryo**`, `**seed coat**`, `**dormant**`, `**germinate**`), `word_list` (bốn core). Chơi: `arrange_board` `row` (năm ô, không ô mốc, năm thẻ bé đặt). Thí nghiệm: `home_experiment` "Wake up a bean" (bốn đồ: `seeds`, `paper_towel`, `plate`, `water`; ba Dự đoán, bốn bước, ba Quan sát). Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `single_choice` ×2, `multi_choice` (năm lựa chọn, ba đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `namaqualand_daisies` (`common`, bộ `new_life`).
 - **Recall và ảnh mượn:** w1 trỏ bài 5 (chạy `ids` bài 5 trước bài 6); một hình mượn bài 5 (`arrange_pollinate`).
 - **Tham chiếu:** `misconception: dry_seeds_are_dead` (q6) → `_topic.md` (thêm 04/12, `id` trống).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 43 · 41 · 41 · 42 · 43 = 210; câu Dừng lại nghĩ mười ba (ba câu); câu hỏi mở 12; câu mẫu 29; giải thích thí nghiệm 32. Câu EN dài nhất mười lăm từ (câu hỏi q5 tính theo câu, mỗi câu dưới bảy).
+- **Số từ (đếm tay 08/12 SK-143, máy đếm lại):** năm đoạn 40 · 45 · 43 · 37 · 45 = 210; câu Dừng lại nghĩ mười ba (ba câu); câu hỏi mở 12; câu mẫu 29; giải thích thí nghiệm 32. Câu EN dài nhất mười lăm từ (câu hỏi q5 tính theo câu, mỗi câu dưới bảy).
 - **Giọng đọc:** VI không chữ số; nghe thử "phôi", "vỏ hạt", "nảy mầm", "trương lên", "gương sen", "Na-ma-qua-len", "một nghìn ba trăm năm". EN nghe thử "embryo", "dormant", "germinate", "lotus", "Namaqualand".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** embryo, seed coat, dormant, signal, germinate, swells, splits, lotus, thirteen hundred, seed banks, mung beans, paper towel, damp, flooded, sprinkle, sprouted, pumpkin, evaporate, pollinate, migrate, daisies, Namaqualand.

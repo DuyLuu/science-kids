@@ -15,28 +15,30 @@ thinking_tool: feedback_loop
 en: Frog and insect life cycles
 vi: Vòng đời ếch và côn trùng
 > Khớp từng chữ bảng "Danh sách bài" của `_topic.md` và `syllabus.json` (`reproduction-and-life-cycles-animals` bài 3).
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-106, ngày 04/12/2026, người A. Mọi dòng `id:` để trống; dev chạy `ids` sau bài 2 (w2 ôn bài 2).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-106 (soạn 04/12/2026, người A); viết lại chữ theo rubric K1–K16 ở SK-143 (08/12/2026, content-editor E).
 
 ## Mục tiêu
 en: I can compare the life cycles of frogs and insects.
 vi: Em so sánh được vòng đời của ếch và côn trùng.
-> Chín từ EN. G1–G5: nhóm sinh vật chung. Ví dụ ếch, bướm, bọ rùa, ong, muỗi, bướm đêm, chuồn chuồn, châu chấu, bọ xít, sâu bột, phù du; không ví dụ nào chỉ có ở Việt Nam.
-> Ranh giới (G4): Explorer *Lớn lên* bài 4 đã có vòng ếch (trứng → nòng nọc → ếch con → ếch) và vòng bướm cải trắng (sâu → nhộng → bướm), từ core `tadpole`, `caterpillar`, `butterfly`. Bài này nhắc hai vòng đó ở đoạn một, hai (không in đậm lại), rồi đào sâu: chữ `metamorphosis`, bốn chặng có tên `larva`, `pupa`, và **kiểu không có nhộng** (`nymph`: chuồn chuồn, châu chấu). Chơi là vòng chuồn chuồn, không lặp vòng ếch, vòng bướm.
+> Chín từ EN. G1–G5: nhóm sinh vật chung. Ví dụ ếch, bướm, bọ rùa, ong, muỗi, bướm đêm, chuồn chuồn, châu chấu, bọ xít, phù du; không ví dụ nào chỉ có ở Việt Nam.
+> Ranh giới (G4): Explorer *Lớn lên* bài 4 đã có vòng ếch và vòng bướm, từ `tadpole`, `caterpillar`, `butterfly`. Scientist chưa học chủ đề đó (K14): `tadpole`, `caterpillar`, `insect` là ứng viên máy, dùng như điều bé đã thấy, không in đậm. Bài đào sâu `metamorphosis`, `larva`, `pupa`, `nymph` (K14 tay = 4). Bỏ `gills`, `lungs` (nói bằng chuyện mọc chân, đuôi ngắn lại). Chơi là vòng chuồn chuồn, không lặp vòng ếch, vòng bướm.
 > An toàn: không câu nào rủ bé bắt nòng nọc, sâu, chuồn chuồn, nuôi sâu ở nhà. Ảnh muỗi không đậu trên da người.
 
 ## Ý chính
-1.en: Metamorphosis is a big change in body shape as an animal grows.
-1.vi: Biến thái là sự thay đổi lớn về hình dạng cơ thể khi con vật lớn lên.
-2.en: A butterfly's life has four stages: egg, larva, pupa and adult.
-2.vi: Đời con bướm có bốn chặng: trứng, ấu trùng, nhộng và con trưởng thành.
-3.en: Some insects have no pupa stage, and their young are called nymphs.
-3.vi: Có côn trùng không có chặng nhộng, và con non của chúng gọi là thiếu trùng.
-> Từ cụ thể tới trừu tượng: một con vật đổi hình (ếch) → kiểu bốn chặng (bướm) → kiểu ba chặng (chuồn chuồn), so hai kiểu. Câu EN mười hai, mười một, mười hai từ.
-> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay): ý một ↔ đoạn hai (trùng nguyên câu); ý hai ↔ đoạn ba (trùng nguyên câu); ý ba ↔ đoạn bốn (some, insect, pupa, stage). Ý ba chung với câu đầu đoạn ba hai từ (pupa, stage), ít hơn đoạn bốn; ý hai chung với câu đầu đoạn bốn hai từ, ít hơn đoạn ba. Đoạn một, năm không ghép ý chính.
+1.en: A tadpole's body changes a lot as it grows into a frog.
+1.vi: Cơ thể nòng nọc thay đổi rất nhiều khi lớn thành ếch.
+2.en: A butterfly changes in four stages, with a pupa in the middle.
+2.vi: Con bướm biến đổi qua bốn chặng, có chặng nhộng ở giữa.
+3.en: A young dragonfly grows into an adult with no pupa stage.
+3.vi: Chuồn chuồn non lớn thành con trưởng thành mà không có chặng nhộng.
+> Từ cụ thể tới trừu tượng: một con vật đổi hình (ếch) → kiểu bốn chặng (bướm) → kiểu không có nhộng (chuồn chuồn). Câu EN mười một, mười hai, mười từ. Ý một, hai không có thuật ngữ; ý ba một thuật ngữ (pupa, đã dạy ở đoạn ba).
+> Ghép với câu đầu đoạn (đếm tay): ý một ↔ đoạn hai ("A tadpole's body changes a lot as it grows up.": tadpole's, body, changes, lot, grows); ý hai ↔ đoạn ba ("A caterpillar becomes a butterfly in four stages.": butterfly, four, stages = 3; SK-143 vòng 3 ý hai "A butterfly changes in four stages, with a pupa in the middle." thay "goes through… remade in one"); ý ba ↔ đoạn bốn (SK-143 vòng 3, câu đầu mới "A young dragonfly lives underwater and grows.": young, dragonfly, grows = 3 với ý ba mới "A young dragonfly grows into an adult with no pupa stage."). Đoạn một, năm không ghép ý chính (đoạn năm chung "young" = 1 với ý ba). Ký tự đoạn bốn sau vòng 3 (đếm tay): EN 200, VI 233 (≤ 245).
+> K1–K16 (SK-143, 08/12): bậc viết lại chữ (giữ thứ tự ý, ảnh, Chơi); trước trượt khoảng 8/16 (K1, K3, K4, K5, K8, K10, K12, K14) → sau 0/16 (đếm tay); K14 = 4 (metamorphosis, larva, pupa, nymph); ứng viên máy chưa chắc: tadpole, caterpillar, insect, grasshopper. Quiz bỏ `migration`, `hibernation`, `germination` (thuật ngữ mới ở nhãn sai, K14), bỏ `mealworm` (không có trong đoạn, K10).
+> Soát K5, K8, K10, K13: K5 trục sau `## Đọc`, câu hỏi dẫn cuối đoạn một, đoạn năm trả lời, nối "Then" (ba, bốn), "So" (năm), "But" ở Quiz; K8 ý một, hai không thuật ngữ, ý ba một thuật ngữ, không "X is called Y"; K10 mọi câu Quiz có dòng "dựa trên đoạn n"; K13 mọi `explanation_*` và `feedback` có "so/because" hoặc so sánh của bài.
 
 ## Khởi động
 
-> Hai câu, khác dạng: w1 `true_false` ôn Explorer *Lớn lên* bài 4 (nòng nọc không giống ếch; nền cho đoạn hai), w2 `single_choice` ôn bài 2 (bố mẹ giữ ấm cho trứng; nền cho đoạn một "côn trùng, ếch đẻ trứng mà không ấp"). DOK một.
+> Hai câu, khác dạng: w1 `true_false` ôn Explorer *Lớn lên* bài 4 (nòng nọc không giống ếch; nền cho đoạn hai), w2 `single_choice` ôn bài 2 (bố mẹ giữ ấm cho trứng đã được thụ tinh). DOK một.
 
 ### w1
 id: f6ca971c-46f1-4f5f-9ad8-13193915fa49
@@ -53,13 +55,13 @@ image.alt.vi: Con ếch ngồi ở mép ao
 answer: false
 hint.en: Think about the tail and the legs of a tadpole.
 hint.vi: Em nghĩ tới cái đuôi và đôi chân của nòng nọc.
-explanation_correct.en: A tadpole has a tail and no legs. It looks very different from a frog.
-explanation_correct.vi: Nòng nọc có đuôi và không có chân. Nó trông rất khác con ếch.
-explanation_wrong.en: It is false. A tadpole swims with a tail, and it has no legs at first.
-explanation_wrong.vi: Câu này sai. Nòng nọc bơi bằng đuôi, và lúc đầu chưa có chân.
-feedback_true.en: A tadpole has a long tail and no legs. A frog has four legs.
-feedback_true.vi: Nòng nọc có đuôi dài và không có chân. Con ếch có bốn chân.
-> Ảnh con ếch: tả con vật được so, không tả nòng nọc. `explanation_correct` đứng một mình (thẻ ôn).
+explanation_correct.en: A tadpole has a tail and no legs, so it is not like a frog.
+explanation_correct.vi: Nòng nọc có đuôi và chưa có chân, nên nó không giống con ếch.
+explanation_wrong.en: It is false. A tadpole swims with a tail, so it looks unlike a frog.
+explanation_wrong.vi: Câu này sai. Nòng nọc bơi bằng đuôi, nên nó trông không giống ếch.
+feedback_true.en: A tadpole has a long tail and no legs, so it looks unlike a frog.
+feedback_true.vi: Nòng nọc có đuôi dài và chưa có chân, nên nó trông không giống ếch.
+> Ảnh con ếch: tả con vật được so, không tả nòng nọc. `explanation_correct` đứng một mình (thẻ ôn): mười hai từ.
 
 ### w2
 id: 9f2960d7-b2c1-4a6f-b896-badbc348932e
@@ -75,11 +77,11 @@ image.alt.en: A dragonfly nymph on the bottom of a pond
 image.alt.vi: Thiếu trùng chuồn chuồn dưới đáy ao
 hint.en: Remember the cold egg in the empty nest.
 hint.vi: Em nhớ lại quả trứng lạnh trong tổ không có ai.
-explanation_correct.en: Yes. They sit on the egg to keep it warm. That is incubating.
-explanation_correct.vi: Đúng rồi. Chim bố mẹ ngồi ấp để giữ ấm cho trứng. Đó là ấp trứng.
-explanation_wrong.en: The answer is that they keep it warm. Without warmth, no chick grows.
-explanation_wrong.vi: Đáp án là giữ ấm cho trứng. Thiếu hơi ấm, chim non không lớn được.
-> Bốn lựa chọn giấy cắt cùng khung dọc 4:5, cùng một quả trứng trong tổ cỏ. Hình câu hỏi là ảnh đoạn bốn; app ẩn.
+explanation_correct.en: Yes. They sit on the egg to keep it warm, so the chick can grow.
+explanation_correct.vi: Đúng rồi. Chim bố mẹ ngồi ấp giữ ấm cho trứng, nên chim non lớn được.
+explanation_wrong.en: They keep it warm, because without warmth no chick grows.
+explanation_wrong.vi: Chim bố mẹ giữ ấm cho trứng, vì thiếu hơi ấm thì chim non không lớn được.
+> Bốn lựa chọn giấy cắt cùng khung dọc 4:5, cùng một quả trứng trong tổ cỏ. Hình câu hỏi là ảnh đoạn bốn; app ẩn. Dựa trên bài 02 đoạn ba.
 
 #### option w2_warm
 correct: true
@@ -91,8 +93,8 @@ image.alt.vi: Chim mẹ ngồi trên tổ
 
 #### option w2_water
 correct: false
-feedback.en: Bird eggs need air and warmth. Water would chill them.
-feedback.vi: Trứng chim cần không khí và hơi ấm. Nước sẽ làm trứng lạnh đi.
+feedback.en: Water would chill the egg, so it cannot keep a chick warm.
+feedback.vi: Nước làm trứng lạnh đi, nên nó không giữ ấm được cho chim non.
 label.en: They put it in water
 label.vi: Thả trứng xuống nước
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền: quả trứng trắng nằm dưới làn nước xanh trong một vũng nhỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): egg under water puddle illustration
@@ -101,8 +103,8 @@ image.alt.vi: Quả trứng nằm dưới nước
 
 #### option w2_bury
 correct: false
-feedback.en: Cold soil takes warmth away. Most birds keep eggs warm with their bodies.
-feedback.vi: Đất lạnh làm trứng mất hơi ấm. Phần lớn loài chim ủ ấm trứng bằng cơ thể.
+feedback.en: Cold soil takes warmth away, so the chick could not grow.
+feedback.vi: Đất lạnh làm trứng mất hơi ấm, nên chim non không lớn được.
 label.en: They bury it in cold soil
 label.vi: Chôn trứng trong đất lạnh
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền: mặt cắt đất xám xanh lạnh, quả trứng nằm vùi bên dưới, vài bông tuyết giấy nhỏ trên mặt đất. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): egg buried in cold soil illustration
@@ -111,19 +113,20 @@ image.alt.vi: Quả trứng vùi trong đất lạnh
 
 #### option w2_milk
 correct: false
-feedback.en: Birds do not make milk. The chick inside feeds on the yolk.
-feedback.vi: Chim không có sữa. Chim non trong trứng ăn noãn hoàng.
+feedback.en: Birds do not make milk, so a chick feeds on its yolk instead.
+feedback.vi: Chim không có sữa, nên chim non ăn noãn hoàng của mình.
 label.en: They feed it milk
 label.vi: Cho trứng uống sữa
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền: một giọt sữa trắng to rơi xuống quả trứng trong tổ. Không chai, không cốc có nhãn, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): milk drop over egg in nest illustration
 image.alt.en: A drop of milk falling onto an egg
 image.alt.vi: Một giọt sữa rơi xuống quả trứng
-> [CẦN KIỂM] Gà tây bụi Úc (bài 2, Chơi) ủ trứng trong ụ lá mục, không ngồi ấp: `feedback` của `w2_bury` nói "Phần lớn loài chim" để không sai với loài này.
+> Bỏ câu "[CẦN KIỂM] gà tây bụi Úc" vì `feedback` của `w2_bury` không còn nói "phần lớn loài chim".
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười một từ EN (đếm tay 04/12: bốn mươi mốt, bốn mươi lăm, bốn mươi ba, bốn mươi ba, ba mươi chín), mỗi câu tối đa mười ba từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 215 · 230 · 245 · 230 · 215. VI khoảng 235 · 250 · 265 · 255 · 230. Dưới mức 290 / 270; đoạn ba VI sát mức, máy đếm lại.
-> Mạch: em đã biết nòng nọc thành ếch, sâu thành bướm; ếch, côn trùng đẻ trứng rồi để đó → biến thái: nòng nọc mọc chân, phổi, tiêu đuôi → bướm bốn chặng; trong nhộng, cơ thể được làm lại; bọ cánh cứng, ruồi, ong cũng vậy → chuồn chuồn không có nhộng: thiếu trùng sống dưới nước, lột xác, bò lên thân cây → hai kiểu vòng đời côn trùng; châu chấu non như con lớn không cánh.
+> Câu hỏi trục: How do young insects change as they grow up? · Côn trùng non thay đổi thế nào khi lớn lên?
+> Năm đoạn, 185 từ EN (đếm tay 08/12: 33, 34, 43, 42, 33), câu dài nhất mười một từ. Ký tự (có dấu cách, bỏ `**`, đếm tay) EN: 181 · 174 · 239 · 212 · 216. VI: 177 · 162 · 224 · 240 · 232. Tất cả ≤ 245 (trần 260); đoạn dài nhất là đoạn bốn VI (240) và đoạn ba EN (239).
+> Mạch: em đã thấy nòng nọc thành ếch, sâu thành bướm; côn trùng non đổi thế nào? (đoạn một) → nòng nọc đổi cơ thể: mọc chân, đuôi ngắn lại; đổi lớn gọi là biến thái (đoạn hai) → bướm bốn chặng: trứng, sâu (ấu trùng), nhộng, bướm; trong nhộng cơ thể được làm lại (đoạn ba) → chuồn chuồn không có nhộng: thiếu trùng sống dưới nước, lột xác, bò lên thân cây (đoạn bốn) → hai kiểu: bốn chặng (bướm đêm, ong, muỗi, bọ cánh cứng) và bỏ qua nhộng (chuồn chuồn, châu chấu, bọ xít); châu chấu non như con lớn không cánh (đoạn năm, trả lời trục).
 > Dừng lại nghĩ sau đoạn ba: chuồn chuồn non sống dưới nước có qua chặng nhộng không; đoạn bốn trả lời. Không chấm (D6).
 > Từ in đậm: metamorphosis (đoạn hai), larva, pupa (đoạn ba), nymph (đoạn bốn).
 > Hình: bốn ảnh thật (trứng ếch trong ao, bướm chui ra khỏi nhộng, thiếu trùng chuồn chuồn dưới nước, châu chấu non không cánh) và một hình giấy cắt (ếch con còn đuôi trên hòn đá, đoạn hai).
@@ -137,30 +140,31 @@ stop.question.en: A young dragonfly lives underwater. Will it go through a pupa 
 stop.question.vi: Chuồn chuồn non sống dưới nước. Nó có trải qua chặng nhộng không?
 
 #### paragraph read_p1
-text.en: You have seen a tadpole turn into a frog. A caterpillar becomes a butterfly, too. Their babies look nothing like their parents. Frogs and insects lay eggs, but most never sit on them. How do these animals change so much?
-text.vi: Em đã thấy nòng nọc lớn lên thành ếch. Sâu cũng lớn lên thành bướm. Con non của chúng trông chẳng giống bố mẹ chút nào. Ếch và côn trùng đẻ trứng, nhưng phần lớn không ấp. Vì sao những con vật này thay đổi nhiều đến thế?
+text.en: You may have seen a tadpole turn into a frog. A caterpillar turns into a butterfly too. Their young look nothing like their parents. How do young insects change as they grow up?
+text.vi: Em có thể đã thấy nòng nọc lớn lên thành ếch. Sâu cũng lớn lên thành bướm. Con non của chúng trông chẳng giống bố mẹ chút nào. Côn trùng non thay đổi thế nào khi lớn lên?
 image.brief: [ảnh] Một đám trứng ếch trong suốt như thạch nổi ở mép ao, thấy rõ chấm đen trong từng trứng, có lá cỏ nước quanh (Commons CC0, CC BY). Không nòng nọc lớn, không tay, không chai lọ, không chữ. Từ khoá tìm ảnh (EN): frogspawn floating pond
 image.alt.en: A clump of jelly-like frog eggs in a pond
 image.alt.vi: Một đám trứng ếch như thạch trong ao
-> Bốn mươi mốt từ. "Most never sit on them" ([CẦN KIỂM] có loài ếch, côn trùng giữ trứng, như ếch phi tiêu cõng nòng nọc, bọ cạp mẹ cõng con; chữ nói "most").
+> Câu đầu là điều bé đã thấy (K1), không thuật ngữ; câu hỏi dẫn ở cuối đoạn (K5). Không số. Bỏ câu "ếch, côn trùng đẻ trứng mà phần lớn không ấp" của bản 04/12 (đoạn một gọn hơn; w2 vẫn ôn bài 02).
 
 #### paragraph read_p2
-text.en: **Metamorphosis** is a big change in body shape as an animal grows. A tadpole breathes with gills and swims with a tail. Slowly it grows legs and lungs, and its tail shrinks. It climbs out of the water as a young frog.
-text.vi: Biến thái là sự thay đổi lớn về hình dạng cơ thể khi con vật lớn lên. Nòng nọc thở bằng mang và bơi bằng đuôi. Dần dần nó mọc chân, có phổi, và đuôi ngắn lại. Nó bò lên khỏi mặt nước thành một con ếch con.
+text.en: A tadpole's body changes a lot as it grows up. It swims with a tail and has no legs. Slowly it grows four legs, and its tail shrinks. This big change is called **metamorphosis**.
+text.vi: Cơ thể nòng nọc thay đổi rất nhiều khi lớn lên. Nó bơi bằng đuôi và chưa có chân. Dần dần nó mọc bốn chân, và đuôi ngắn lại. Sự thay đổi lớn này gọi là biến thái.
 image.brief: [hình vẽ] Giấy cắt style E (SK-106): ếch con còn đuôi ngắn ngồi trên hòn đá giữa ao, thấy rõ bốn chân và đuôi; khác hình ếch con của Explorer *Lớn lên* bài 4. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): froglet with short tail on rock in pond illustration
 image.alt.en: A young frog with a short tail on a rock
 image.alt.vi: Ếch con còn đuôi ngắn ngồi trên hòn đá
 > Designer 04/12: không có ảnh ếch con còn đuôi hợp giấy phép nên vẽ giấy cắt; từ `metamorphosis` dùng lại hình này.
-> Bốn mươi lăm từ; câu dài nhất mười hai từ. Ếch là lưỡng cư, không phải côn trùng; bài không xếp ếch vào kiểu "có nhộng" hay "không nhộng".
-> [CẦN KIỂM] Nòng nọc thở bằng mang; khi biến thái, chân sau mọc trước, rồi chân trước, phổi phát triển, đuôi được cơ thể hấp thu dần. Nguồn (chưa mở): Natural History Museum (London), "Frog life cycle"; Amphibian and Reptile Conservation (UK), "Frog".
+> Ý trước, tên sau (K3): tả nòng nọc đổi hình, rồi mới gọi "metamorphosis". Một số ("four legs", K16). Câu dài nhất mười từ. Ếch là lưỡng cư, không phải côn trùng; bài không xếp ếch vào kiểu "có nhộng" hay "không nhộng". Bỏ `gills`, `lungs` (K14).
+> [CẦN KIỂM] Nòng nọc thở bằng mang; khi biến thái, chân sau mọc trước, rồi chân trước, phổi phát triển, đuôi được cơ thể hấp thu dần; chữ cho trẻ chỉ nói "mọc bốn chân, đuôi ngắn lại". Nguồn (chưa mở): Natural History Museum (London), "Frog life cycle"; Amphibian and Reptile Conservation (UK), "Frog".
 
 #### paragraph read_p3
-text.en: A butterfly's life has four stages: egg, **larva**, **pupa** and adult. The larva is the caterpillar. It eats and grows, shedding its skin several times. Inside the pupa, its body is rebuilt into a butterfly. Beetles, flies and bees change in this way, too.
-text.vi: Đời con bướm có bốn chặng: trứng, ấu trùng, nhộng và con trưởng thành. Ấu trùng chính là con sâu. Nó ăn và lớn, lột xác vài lần. Trong nhộng, cơ thể nó được làm lại thành con bướm. Bọ cánh cứng, ruồi và ong cũng đổi hình như vậy.
+text.en: A caterpillar becomes a butterfly in four stages. An egg hatches into a hungry caterpillar. We call this stage the **larva**. Then it hangs still, and its body is remade like clay. We call this stage the **pupa**. Out comes an adult butterfly.
+text.vi: Con sâu biến thành con bướm qua bốn chặng. Trứng nở ra con sâu háu ăn. Chặng này gọi là ấu trùng. Rồi nó treo mình bất động, và cơ thể được làm lại như nhào lại đất sét. Chặng này gọi là nhộng. Con bướm trưởng thành chui ra.
 image.brief: [ảnh] Một con bướm vừa chui ra, đang bám dưới vỏ nhộng rỗng trên cành hay lá, cánh còn nhăn (Commons CC0, CC BY; USFWS phạm vi công cộng); loài nào cũng được nếu ảnh rõ, ví dụ bướm vua. Không tay, không lồng nuôi, không chữ. Từ khoá tìm ảnh (EN): butterfly emerging from chrysalis
 image.alt.en: A butterfly climbing out of its pupa
 image.alt.vi: Con bướm đang chui ra khỏi nhộng
-> Bốn mươi ba từ. "Body is rebuilt" là cách nói cho trẻ ([CẦN KIỂM]: trong nhộng, phần lớn mô ấu trùng bị phân giải, các đĩa mầm phát triển thành cơ quan con trưởng thành). Nguồn (chưa mở): Scientific American, "Caterpillar to butterfly"; Natural History Museum (London), "What is metamorphosis?". Chữ VI "nhộng" chọn ảnh bướm thật rõ, không liên tưởng nhộng tằm (Explorer *Lớn lên* mục đọc bằng máy).
+> K15 đoạn ba (tester nhẹ, chấp nhận, ghi lý do): bốn bước (trứng nở, sâu, nhộng, bướm) là **một** ý "bốn chặng" đã nêu ở câu đầu; hai tên larva, pupa là nhãn của hai chặng, không phải sự kiện thứ ba, thứ tư. Câu đầu "A caterpillar becomes a butterfly in four stages." nối đoạn một (K1). Hai tên (larva, pupa) đều đứng sau phần tả (K3) và là câu đỡ. So sánh cho ý "bên trong nhộng, không thấy được" (K4): cơ thể được làm lại như nhào lại đất sét. Một số ("four", K16). "Remade like clay" là cách nói cho trẻ. Chữ VI "nhộng": chọn ảnh bướm thật rõ, không liên tưởng nhộng tằm.
+> [CẦN KIỂM] So sánh mới: trong nhộng cơ thể "được làm lại như nhào đất sét" (hình ảnh; phần lớn mô ấu trùng bị phân giải, các đĩa mầm phát triển thành cơ quan con trưởng thành). Nguồn (chưa mở): Scientific American, "Caterpillar to butterfly"; Natural History Museum (London), "What is metamorphosis?".
 
 #### think read_think_yes
 label.en: Yes, like a butterfly
@@ -185,21 +189,22 @@ image.alt.vi: Một con nòng nọc bơi gần thân cỏ
 > Câu hỏi mười hai từ (hai câu); lựa chọn dài nhất năm từ. Ba hình là kết quả, không chấm; đoạn bốn trả lời.
 
 #### paragraph read_p4
-text.en: Some insects have no pupa stage at all. A dragonfly egg hatches into a **nymph** that lives underwater. The nymph hunts and grows, shedding its skin many times. One day it climbs up a stem, and an adult dragonfly breaks out.
-text.vi: Có côn trùng hoàn toàn không có chặng nhộng. Trứng chuồn chuồn nở ra thiếu trùng sống dưới nước. Thiếu trùng săn mồi, lớn lên và lột xác nhiều lần. Một ngày, nó bò lên một thân cây, và chuồn chuồn trưởng thành chui ra.
+text.en: A young dragonfly lives underwater and grows. We call it a **nymph**. It has no pupa stage at all. It sheds its skin as it grows, like outgrowing a coat. One day it climbs a stem, and an adult breaks out.
+text.vi: Chuồn chuồn non sống dưới nước và lớn lên. Ta gọi nó là thiếu trùng. Nó hoàn toàn không có chặng nhộng. Nó lột xác khi lớn, như khi ta lớn quá không mặc vừa áo cũ. Một ngày, nó bò lên thân cây, và chuồn chuồn trưởng thành chui ra.
 image.brief: [ảnh] Một thiếu trùng chuồn chuồn (bộ Odonata, phân bộ chuồn chuồn ngô Anisoptera: thân to, ngắn, không có ba đuôi lá) bò trên đáy ao hay cành ngập nước, chụp dưới nước (Commons CC0, CC BY); đúng loài, không nhầm phù du hay cà cuống. Không tay, không khay, không chữ. Từ khoá tìm ảnh (EN): dragonfly nymph underwater pond
 image.alt.en: A dragonfly nymph on the bottom of a pond
 image.alt.vi: Thiếu trùng chuồn chuồn dưới đáy ao
-> Bốn mươi ba từ; câu dài nhất mười ba từ. Đoạn bác ý sai `every_insect_has_pupa`.
-> [CẦN KIỂM] Thiếu trùng chuồn chuồn sống dưới nước vài tháng tới vài năm tuỳ loài, lột xác khoảng mười tới mười lăm lần, rồi bò lên thân cây để con trưởng thành chui ra, bỏ lại lớp vỏ. Nguồn (chưa mở): British Dragonfly Society, "Dragonfly life cycle"; Natural History Museum (London), "Dragonflies and damselflies".
+> Câu dài nhất mười một từ. Đoạn bác ý sai `every_insect_has_pupa` và trả lời Dừng lại nghĩ. Tên đứng sau câu tả (K3). So sánh cho ý "lột xác" (K4): như khi lớn quá không mặc vừa áo cũ. Ba sự kiện: không có nhộng; sống dưới nước; bò lên thân cây. SK-143 vòng 3: câu đầu đoạn thành cảnh quen "A young dragonfly lives underwater and grows." (trước là "Some insects have no pupa stage at all.", có `pupa` nên `rubric_lead_sentence`); câu "no pupa" dời xuống thứ ba, "It has no pupa stage at all."; ý chính ba đổi theo thành "A young dragonfly grows into an adult with no pupa stage." để ghép với câu đầu mới.
+> [CẦN KIỂM] So sánh mới: lột xác khi lớn "như lớn quá không mặc vừa áo cũ" (đúng ở điểm: lớp vỏ cứng không giãn nên phải bỏ để lớn). Thiếu trùng chuồn chuồn sống dưới nước vài tháng tới vài năm tuỳ loài, lột xác khoảng mười tới mười lăm lần, rồi bò lên thân cây để con trưởng thành chui ra, bỏ lại lớp vỏ. Nguồn (chưa mở): British Dragonfly Society, "Dragonfly life cycle"; Natural History Museum (London), "Dragonflies and damselflies".
 
 #### paragraph read_p5
-text.en: So insects have two kinds of life cycle. A butterfly has four stages. A dragonfly has three: egg, nymph and adult. Grasshopper nymphs look like small adults without wings. Each time they shed their skin, they grow bigger.
-text.vi: Vậy côn trùng có hai kiểu vòng đời. Con bướm có bốn chặng. Con chuồn chuồn có ba chặng: trứng, thiếu trùng và con trưởng thành. Châu chấu non trông như châu chấu lớn thu nhỏ, chưa có cánh. Mỗi lần lột xác, chúng lại lớn hơn.
+text.en: So young insects change in different ways. Moths, bees, mosquitoes and beetles have four stages, like butterflies. Dragonflies, grasshoppers and shield bugs skip the pupa. A grasshopper nymph looks like a small adult.
+text.vi: Vậy côn trùng non thay đổi theo những cách khác nhau. Bướm đêm, ong, muỗi và bọ cánh cứng có bốn chặng, giống con bướm. Chuồn chuồn, châu chấu và bọ xít bỏ qua chặng nhộng. Châu chấu non trông như châu chấu lớn thu nhỏ, chưa có cánh.
 image.brief: [ảnh] Một con châu chấu non (chưa có cánh, chỉ có mầm cánh nhỏ) đậu trên lá cỏ, chụp cận (Commons CC0, CC BY); đúng giai đoạn thiếu trùng. Không tay, không chữ. Từ khoá tìm ảnh (EN): grasshopper nymph on leaf
 image.alt.en: A young grasshopper with no wings on a leaf
 image.alt.vi: Châu chấu non chưa có cánh đậu trên lá
-> Ba mươi chín từ. [CẦN KIỂM] Thiếu trùng châu chấu giống con trưởng thành, chưa có cánh hoàn chỉnh (mầm cánh lớn dần qua mỗi lần lột xác), lột xác khoảng năm lần. Nguồn (chưa mở): Amateur Entomologists' Society, "Grasshoppers"; Encyclopaedia Britannica, "Grasshopper".
+> Đoạn cuối trả lời Câu hỏi trục: hai cách (có nhộng, bỏ qua nhộng). "So" nối lý do. Câu dài nhất mười từ. Một số ("four"). Có đủ các loài mà câu q3, q4 hỏi (bọ cánh cứng, ong, muỗi, bướm đêm; châu chấu, bọ xít) để K10.
+> [CẦN KIỂM] Thiếu trùng châu chấu giống con trưởng thành, chưa có cánh hoàn chỉnh (mầm cánh lớn dần qua mỗi lần lột xác); bọ xít cũng biến thái không hoàn toàn. Nguồn (chưa mở): Amateur Entomologists' Society, "Grasshoppers"; Natural History Museum (London), "What is metamorphosis?".
 
 ### new_words
 id: ac9dd8ab-1375-41cd-84ad-8a41526e31c1
@@ -211,7 +216,7 @@ term_keys: metamorphosis, larva, pupa, nymph
 
 ## Chơi
 
-> Vòng `arrange_board` / `cycle` (khớp `thinking_tool: feedback_loop`): vòng đời chuồn chuồn, ý chính ba. Năm ô, ô một đặt sẵn (trứng dưới nước), bé đặt bốn thẻ: thiếu trùng săn mồi dưới nước → thiếu trùng lột xác, lớn lên → con trưởng thành chui ra trên thân cây → con trưởng thành bay và đẻ trứng → về ô đầu. Chế độ `check_all`. Bậc 2: `cycle` không nhãn mũi tên.
+> Vòng `arrange_board` / `cycle` (khớp `thinking_tool: feedback_loop`): vòng đời chuồn chuồn, ý chính ba. Năm ô, ô một đặt sẵn (trứng dưới nước), bé đặt bốn thẻ: thiếu trùng săn mồi dưới nước → thiếu trùng lột xác, lớn lên → con trưởng thành chui ra trên thân cây → con trưởng thành bay và đẻ trứng → về ô đầu. Chế độ `check_all`. Bậc 2: `cycle` không nhãn mũi tên. Giữ nguyên (SK-143: chữ đổi, Chơi giữ).
 > Năm thẻ giấy cắt vuông một trên một, cùng một góc ao (mặt nước, thân cỏ, đáy ao), cùng màu chuồn chuồn xanh lam; chỉ khác chặng. Không cặp chuồn chuồn ghép đôi (An toàn `_topic.md`). Nền `background_image` khung năm trên sáu: mặt ao nhạt có thân cỏ, giữa để trống cho vòng ô.
 > Khác Chơi bài 2 (`axis`) và bài 4 (`axis`). Không trùng chuỗi câu q3 (bọ rùa, bốn chặng có nhộng).
 
@@ -288,14 +293,13 @@ image.alt.en: A dragonfly dipping its tail into the pond
 image.alt.vi: Chuồn chuồn chấm đuôi xuống mặt ao
 feedback.en: Its wings are ready. What must a grown dragonfly do so the cycle goes on?
 feedback.vi: Cánh đã cứng cáp. Chuồn chuồn trưởng thành phải làm gì để vòng đời tiếp tục?
-> `feedback` nói về chính thẻ, không nói ô số mấy. `prompt` mười hai từ, `start` mười một từ (hai câu), `done` mười một từ; `feedback` dài nhất mười bốn từ (hai câu).
-> [CẦN KIỂM] Nhiều loài chuồn chuồn đẻ trứng bằng cách chấm đuôi xuống nước hay cắm trứng vào thân cây thuỷ sinh. Nguồn: British Dragonfly Society (như đoạn bốn).
+> `feedback` nói về chính thẻ, không nói ô số mấy; giữ nguyên. [CẦN KIỂM] Nhiều loài chuồn chuồn đẻ trứng bằng cách chấm đuôi xuống nước hay cắm trứng vào thân cây thuỷ sinh. Nguồn: British Dragonfly Society (như đoạn bốn).
 
 ## Quiz
 
 > Hình tư duy: feedback_loop (lộ trình ở `_topic.md`; `thinking_tool` ở frontmatter).
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 2, 2, 2, 3, 3 (Scientist 1·3·2). Năm format: `true_false` (q1; q6 lời Na), `fill_blank_bank` (q2, câu Từ mới), `order_sequence` (q3, bốn thẻ), `multi_choice` (q4, ba đáp án đúng trong năm), `single_choice` bốn lựa chọn (q5). Một câu misconception: q6 `every_insect_has_pupa` (q4 cũng chạm ý này nhưng không gắn key).
-> Dãy format tf, fbb, os, mc, sc, tf (`_topic.md`); khác bài 2 và bài 4.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 2, 2, 2, 3, 3 (Scientist 1·3·2). Năm format: `true_false` (q1; q6 lời Na), `fill_blank_bank` (q2, câu Từ mới), `order_sequence` (q3, bốn thẻ), `multi_choice` (q4, ba đáp án đúng trong năm), `single_choice` bốn lựa chọn (q5). Một câu misconception: q6 `every_insect_has_pupa` (q4 cũng chạm ý này nhưng không gắn key). Hai câu "định nghĩa → tên": q1 và q2.
+> Dãy format tf, fbb, os, mc, sc, tf (`_topic.md`); khác bài 2 và bài 4. Dựa trên đoạn: q1 đoạn ba; q2 đoạn hai; q3 đoạn ba và năm; q4 đoạn năm; q5 đoạn ba, năm; q6 đoạn bốn.
 > Kiểu hình: q1, q2, q3, q4, q6 ảnh thật; q5 giấy cắt.
 
 ### q1
@@ -309,37 +313,36 @@ image.brief: [ảnh] Một con sâu bướm (ví dụ sâu bướm vua sọc và
 image.alt.en: A striped caterpillar crawling on a leaf
 image.alt.vi: Con sâu sọc bò trên lá
 answer: true
-hint.en: Think about the stage that eats and grows before the pupa.
-hint.vi: Em nghĩ tới chặng ăn và lớn trước chặng nhộng.
-explanation_correct.en: Yes. The caterpillar is the larva stage. It eats leaves and grows fast.
-explanation_correct.vi: Đúng rồi. Con sâu là chặng ấu trùng. Nó ăn lá và lớn rất nhanh.
-explanation_wrong.en: It is true. A butterfly's larva is the caterpillar.
-explanation_wrong.vi: Câu này đúng. Ấu trùng của con bướm là con sâu.
-feedback_false.en: The stage between egg and pupa is the caterpillar, the larva.
-feedback_false.vi: Chặng ở giữa trứng và nhộng là con sâu, tức ấu trùng.
-> Câu nói "ấu trùng của bướm là sâu", không nói "con sâu nào cũng thành bướm" (có sâu thành bướm đêm; Explorer *Lớn lên* "this caterpillar").
+hint.en: Which stage eats leaves and grows before the pupa?
+hint.vi: Chặng nào ăn lá và lớn trước chặng nhộng?
+explanation_correct.en: Yes. The caterpillar is the larva stage, so it eats and grows fast.
+explanation_correct.vi: Đúng rồi. Con sâu là chặng ấu trùng, nên nó ăn và lớn rất nhanh.
+explanation_wrong.en: It is true, because the caterpillar is the larva stage after the egg.
+explanation_wrong.vi: Câu này đúng, vì con sâu là chặng ấu trùng sau quả trứng.
+feedback_false.en: The stage after the egg is the caterpillar, so it is the larva.
+feedback_false.vi: Chặng sau quả trứng là con sâu, nên nó chính là ấu trùng.
+> Dựa trên đoạn ba ("An egg hatches into a hungry caterpillar. We call this stage the larva"). Câu nói "ấu trùng của bướm là sâu", không nói "con sâu nào cũng thành bướm" (có sâu thành bướm đêm).
 
 ### q2
 id: 54634263-b99b-4f5a-b798-9956ef1e410b
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: A clump of jelly-like frog eggs in a pond
 image.alt.vi: Một đám trứng ếch như thạch trong ao
-sentence.en: A mealworm turns into a beetle with a whole new body. This is {1}.
-sentence.vi: Con sâu bột biến thành con bọ cánh cứng với cơ thể hoàn toàn mới. Đó là {1}.
+sentence.en: A young beetle changes into an adult with a whole new body shape. This is {1}.
+sentence.vi: Con bọ cánh cứng non biến thành con trưởng thành với hình dạng cơ thể hoàn toàn mới. Đó là {1}.
 answers: q2_metamorphosis
-hint.en: Which word names a big change in body shape while growing up?
-hint.vi: Từ nào chỉ sự thay đổi lớn về hình dạng khi lớn lên?
-explanation_correct.en: Yes. A mealworm is a beetle larva, and it goes through metamorphosis.
-explanation_correct.vi: Đúng rồi. Sâu bột là ấu trùng của bọ cánh cứng, và nó trải qua biến thái.
-explanation_wrong.en: The word is metamorphosis: a big change in body shape as it grows.
-explanation_wrong.vi: Từ cần điền là biến thái: sự thay đổi lớn về hình dạng khi lớn lên.
-> Câu Từ mới (SK-047), DOK 2: dùng từ core `metamorphosis` cho một con vật mới (sâu bột). Câu không chứa gốc từ. Bốn thẻ là danh từ chỉ quá trình, cùng ảnh chụp ngoài trời, khung thẻ từ 4:3. Hình câu hỏi là ảnh đoạn một (không trùng thẻ nào của câu, luật khung 3); app ẩn.
-> [CẦN KIỂM] Sâu bột là ấu trùng của bọ cánh cứng *Tenebrio molitor*, qua nhộng rồi thành con trưởng thành. Nguồn (chưa mở): Encyclopaedia Britannica, "Mealworm".
+hint.en: Think about how a tadpole's body changes into a frog's.
+hint.vi: Em nghĩ xem cơ thể nòng nọc đổi thành cơ thể ếch như thế nào.
+explanation_correct.en: Yes. The beetle's whole body shape changes, so this is metamorphosis.
+explanation_correct.vi: Đúng rồi. Cả hình dạng cơ thể con bọ đổi khác, nên đó là biến thái.
+explanation_wrong.en: The word is metamorphosis, because the beetle's body changes shape a lot.
+explanation_wrong.vi: Từ cần điền là biến thái, vì cơ thể con bọ đổi hình dạng rất nhiều.
+> Dựa trên đoạn hai ("This big change is called metamorphosis"). Câu Từ mới (SK-047), DOK 2: dùng từ core `metamorphosis` cho một con vật mới (bọ cánh cứng non, có trong đoạn năm). `version` tăng 1 → 2: đổi câu hỏi (bỏ `mealworm`, không có trong đoạn) và ba nhãn sai (bỏ `migration`, `hibernation`, `germination`: thuật ngữ mới ở lựa chọn sai, K14). Ba thẻ sai đổi thành lời thường, hình giữ nguyên (đàn chim bay chữ V, con vật cuộn ngủ, hạt nảy mầm); K11: mỗi thẻ sai là một ý bé có thể nghĩ. Hình câu hỏi là ảnh đoạn một (không trùng thẻ nào của câu); app ẩn. Gợi ý trỏ cảnh nòng nọc (K12), không nói định nghĩa.
 
 #### bank q2_metamorphosis
 label.en: metamorphosis
@@ -350,31 +353,32 @@ image.alt.vi: Con bướm đang chui ra khỏi nhộng
 > Thẻ đáp án dùng lại ảnh đoạn ba (hai chỗ).
 
 #### bank q2_migration
-label.en: migration
-label.vi: di cư
-feedback.en: Migration is a long journey. The beetle's body changes, not its home.
-feedback.vi: Di cư là chuyến đi xa. Ở đây cơ thể con bọ thay đổi, không phải nơi ở.
+label.en: a long trip
+label.vi: một chuyến đi dài
+feedback.en: A long trip changes where an animal is, so it does not change its body.
+feedback.vi: Chuyến đi dài đổi nơi con vật ở, nên nó không làm đổi cơ thể.
 image.brief: [ảnh] Một đàn chim lớn bay thành hình chữ V trên nền trời (Commons CC0, CC BY; USFWS phạm vi công cộng). Không máy bay, không chữ. Từ khoá tìm ảnh (EN): geese flying V formation sky
 image.alt.en: Birds flying in a V across the sky
 image.alt.vi: Đàn chim bay thành hình chữ V trên trời
 
 #### bank q2_hibernation
-label.en: hibernation
-label.vi: ngủ đông
-feedback.en: Hibernation is a long winter sleep. The animal's shape stays the same.
-feedback.vi: Ngủ đông là giấc ngủ dài qua mùa đông. Hình dạng con vật vẫn giữ nguyên.
+label.en: a winter sleep
+label.vi: một giấc ngủ mùa đông
+feedback.en: A long sleep rests the body, so its shape stays the same.
+feedback.vi: Giấc ngủ dài chỉ cho cơ thể nghỉ, nên hình dạng vẫn giữ nguyên.
 image.brief: [ảnh] Một con chuột sóc hay nhím châu Âu cuộn tròn ngủ trong ổ lá khô (Commons CC0, CC BY). Không tay, không hộp, không chữ. Từ khoá tìm ảnh (EN): dormouse hibernating curled nest
 image.alt.en: A small animal curled up asleep in leaves
 image.alt.vi: Con vật nhỏ cuộn tròn ngủ trong lá
 
 #### bank q2_germination
-label.en: germination
-label.vi: nảy mầm
-feedback.en: Germination is when a seed starts to grow. Beetles do not grow from seeds.
-feedback.vi: Nảy mầm là khi hạt bắt đầu mọc. Bọ cánh cứng không mọc từ hạt.
+label.en: a seed sprouting
+label.vi: hạt nảy mầm
+feedback.en: A seed sprouting is a plant growing. A beetle does not grow from a seed.
+feedback.vi: Hạt nảy mầm là cây mọc lên. Con bọ không lớn lên từ hạt.
 image.brief: [ảnh] Một hạt đậu vừa nảy mầm trên mặt đất ẩm, rễ trắng nhỏ và hai lá mầm, chụp cận (Commons CC0, CC BY). Không tay, không chậu có chữ. Từ khoá tìm ảnh (EN): bean seed sprouting soil close up
 image.alt.en: A seed sprouting in damp soil
 image.alt.vi: Hạt đậu nảy mầm trên đất ẩm
+> Khoá thẻ (`q2_migration`, `q2_hibernation`, `q2_germination`) giữ để khỏi vỡ test; nghĩa thẻ đổi sang lời thường. Feedback `q2_germination` mười lăm từ.
 
 ### q3
 id: efa81684-0f60-4cb2-bc11-a949cc85f36a
@@ -389,11 +393,11 @@ image.alt.vi: Một đám trứng ếch như thạch trong ao
 answer: q3_eggs, q3_larva, q3_pupa, q3_adult
 hint.en: Beetles change like butterflies. Which stage comes before the adult?
 hint.vi: Bọ cánh cứng đổi hình giống con bướm. Chặng nào đứng ngay trước con trưởng thành?
-explanation_correct.en: Yes. Egg, larva, pupa, adult: four stages, just like a butterfly.
-explanation_correct.vi: Đúng rồi. Trứng, ấu trùng, nhộng, con trưởng thành: bốn chặng, giống con bướm.
-explanation_wrong.en: The order is egg, larva, pupa, then adult ladybird.
-explanation_wrong.vi: Thứ tự là trứng, ấu trùng, nhộng, rồi bọ rùa trưởng thành.
-> DOK 2: áp kiểu bốn chặng (đoạn ba) vào một loài mới, format bắt buộc của chủ đề. Bốn thẻ ảnh chụp cận ngoài trời, khung vuông một trên một (khung `order_item`). Ảnh đã chọn (designer 04/12): ấu trùng, nhộng, con trưởng thành cùng loài bọ rùa châu Á (*Harmonia axyridis*); chùm trứng trên lá mận không ghi loài, nên chữ chỉ nói "ladybird" chung, không nói cùng loài. Ấu trùng bọ rùa trông không giống bọ rùa: bé phải nhớ kiểu bốn chặng. Khác chuỗi Chơi (chuồn chuồn, không nhộng). Hình câu hỏi là ảnh đoạn một; app ẩn.
+explanation_correct.en: Yes. A ladybird is a beetle, so it has four stages like a butterfly.
+explanation_correct.vi: Đúng rồi. Bọ rùa là bọ cánh cứng, nên nó có bốn chặng như con bướm.
+explanation_wrong.en: A ladybird has four stages like a butterfly, so the pupa comes before the adult.
+explanation_wrong.vi: Bọ rùa có bốn chặng như con bướm, nên nhộng đứng trước con trưởng thành.
+> Dựa trên đoạn ba và đoạn năm ("Moths, bees, mosquitoes and beetles have four stages, like butterflies"). DOK 2: áp kiểu bốn chặng vào một loài mới, format bắt buộc của chủ đề. Bốn thẻ ảnh chụp cận ngoài trời, khung vuông một trên một (khung `order_item`). Ảnh đã chọn (designer 04/12): ấu trùng, nhộng, con trưởng thành cùng loài bọ rùa châu Á (*Harmonia axyridis*); chùm trứng trên lá mận không ghi loài, nên chữ chỉ nói "ladybird" chung. Ấu trùng bọ rùa trông không giống bọ rùa: bé phải nhớ kiểu bốn chặng. Khác chuỗi Chơi (chuồn chuồn, không nhộng). Hình câu hỏi là ảnh đoạn một; app ẩn.
 > [CẦN KIỂM] Bọ rùa: trứng vàng xếp chùm dưới lá → ấu trùng đen có gai, chấm cam → nhộng bám trên lá → bọ rùa trưởng thành. Nguồn (chưa mở): Natural History Museum (London), "Ladybird life cycle"; Royal Horticultural Society, "Ladybirds".
 
 #### item q3_eggs
@@ -438,11 +442,11 @@ image.alt.en: A young grasshopper with no wings on a leaf
 image.alt.vi: Châu chấu non chưa có cánh đậu trên lá
 hint.en: Do the young look like the adults, or completely different?
 hint.vi: Con non trông giống con lớn, hay khác hẳn?
-explanation_correct.en: Yes. Bees, mosquitoes and moths all have a pupa. Grasshoppers and shield bugs do not.
-explanation_correct.vi: Đúng rồi. Ong, muỗi và bướm đêm đều có chặng nhộng. Châu chấu và bọ xít thì không.
-explanation_wrong.en: Three are right: bee, mosquito and moth. Their larvae look nothing like adults.
-explanation_wrong.vi: Ba con đúng: ong, muỗi và bướm đêm. Ấu trùng của chúng khác hẳn con lớn.
-> DOK 2: phân loại năm loài theo hai kiểu vòng đời (đoạn ba, năm). `multi_choice` ba đáp án đúng (`_topic.md`: bài 2 hai, bài 3 ba). Năm ảnh chụp cận con trưởng thành trên nền cây cỏ, cùng khung. Ba đáp án đúng khác nhau rõ (ong vàng đen trên hoa, muỗi mảnh đậu trên mặt nước, bướm đêm nâu trên vỏ cây). Hình câu hỏi là ảnh đoạn năm; app ẩn.
+explanation_correct.en: Yes. Moths, bees and mosquitoes have four stages, so they have a pupa.
+explanation_correct.vi: Đúng rồi. Bướm đêm, ong và muỗi có bốn chặng, nên chúng có nhộng.
+explanation_wrong.en: Three are right: bee, mosquito and moth, because they have four stages with a pupa.
+explanation_wrong.vi: Ba con đúng: ong, muỗi và bướm đêm, vì chúng có bốn chặng với một chặng nhộng.
+> Dựa trên đoạn năm (câu nói bốn chặng của bướm đêm, ong, muỗi, bọ cánh cứng; câu bỏ qua nhộng của chuồn chuồn, châu chấu, bọ xít). DOK 2: phân loại năm loài theo hai kiểu vòng đời. `multi_choice` ba đáp án đúng (`_topic.md`: bài 2 hai, bài 3 ba). Năm ảnh chụp cận con trưởng thành trên nền cây cỏ, cùng khung. Ba đáp án đúng khác nhau rõ (ong vàng đen trên hoa, muỗi mảnh đậu trên mặt nước, bướm đêm nâu trên vỏ cây). Hình câu hỏi là ảnh đoạn năm; app ẩn. Thêm "bọ xít" vào đoạn năm để K10.
 > [CẦN KIỂM] Ong, muỗi (bọ gậy, quăng), bướm đêm: biến thái hoàn toàn. Châu chấu, bọ xít: biến thái không hoàn toàn. Nguồn (chưa mở): Natural History Museum (London), "What is metamorphosis?".
 
 #### option q4_bee
@@ -471,8 +475,8 @@ image.alt.vi: Con bướm đêm nâu đậu trên vỏ cây
 
 #### option q4_grasshopper
 correct: false
-feedback.en: Young grasshoppers are nymphs. They look like small adults, so there is no pupa.
-feedback.vi: Châu chấu non là thiếu trùng. Chúng trông như con lớn thu nhỏ, nên không có nhộng.
+feedback.en: Young grasshoppers are nymphs that look like small adults, so there is no pupa.
+feedback.vi: Châu chấu non là thiếu trùng trông như con lớn thu nhỏ, nên không có nhộng.
 label.en: Grasshopper
 label.vi: Châu chấu
 image.brief: [ảnh] Một con châu chấu trưởng thành có cánh đầy đủ đậu trên cọng cỏ, nhìn nghiêng (Commons CC0, CC BY); khác ảnh châu chấu non đoạn năm. Không tay, không chữ. Từ khoá tìm ảnh (EN): adult grasshopper on grass stem
@@ -481,8 +485,8 @@ image.alt.vi: Châu chấu trưởng thành đậu trên cọng cỏ
 
 #### option q4_shield_bug
 correct: false
-feedback.en: Shield bug nymphs look like small adults. They shed their skin, with no pupa.
-feedback.vi: Bọ xít non trông như bọ xít lớn thu nhỏ. Chúng lột xác, không có nhộng.
+feedback.en: Shield bugs skip the pupa, so this is not a four-stage insect.
+feedback.vi: Bọ xít bỏ qua chặng nhộng, nên nó không phải côn trùng có bốn chặng.
 label.en: Shield bug
 label.vi: Bọ xít
 image.brief: [ảnh] Một con bọ xít xanh hình khiên đậu trên lá, chụp cận (Commons CC0, CC BY). Không tay, không chữ. Từ khoá tìm ảnh (EN): green shield bug on leaf
@@ -499,13 +503,13 @@ prompt.vi: Một nhà khoa học tìm thấy một vỏ nhộng rỗng trên cà
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), khung ngang 4:3, nền kem: một cành cây nhỏ nằm ngang, treo dưới cành là một vỏ nhộng rỗng màu nâu nhạt, đầu vỏ tách mở. Không con vật, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): empty pupa case hanging on twig illustration
 image.alt.en: An empty case hanging from a twig
 image.alt.vi: Một cái vỏ rỗng treo dưới cành cây
-hint.en: Which kind of life cycle has a pupa in it?
-hint.vi: Kiểu vòng đời nào có chặng nhộng?
-explanation_correct.en: Yes. Only insects with four stages make a pupa. One grew up here.
-explanation_correct.vi: Đúng rồi. Chỉ côn trùng có bốn chặng mới làm nhộng. Đã có một con lớn lên ở đây.
-explanation_wrong.en: The answer is an insect with four stages. Only they make a pupa.
-explanation_wrong.vi: Đáp án là một côn trùng có bốn chặng. Chỉ chúng mới làm nhộng.
-> DOK 3 "bằng chứng nào cho biết": suy từ một dấu vết (vỏ nhộng) ra kiểu vòng đời (đoạn ba, bốn, năm). Bốn lựa chọn giấy cắt cùng nền kem, cùng cành cây nhỏ, mỗi hình một con vật đậu trên cành. Hình câu hỏi là hình mới (vỏ nhộng); app ẩn, `alt` không nói tên con vật.
+hint.en: Think about what leaves a pupa case behind.
+hint.vi: Em nghĩ xem con nào để lại vỏ nhộng.
+explanation_correct.en: Yes. Only four-stage insects make a pupa, so one grew up here.
+explanation_correct.vi: Đúng rồi. Chỉ côn trùng có bốn chặng mới làm nhộng, nên một con đã lớn lên ở đây.
+explanation_wrong.en: It is an insect with four stages, because only those make a pupa.
+explanation_wrong.vi: Đó là côn trùng có bốn chặng, vì chỉ những con ấy mới làm nhộng.
+> Dựa trên đoạn ba (nhộng là chặng giữa) và đoạn năm (loài nào bỏ qua nhộng). DOK 3 "bằng chứng nào cho biết": suy từ một dấu vết (vỏ nhộng) ra kiểu vòng đời. Bốn lựa chọn giấy cắt cùng nền kem, cùng cành cây nhỏ, mỗi hình một con vật đậu trên cành. Hình câu hỏi là hình mới (vỏ nhộng); app ẩn, `alt` không nói tên con vật. Gợi ý hỏi "kiểu vòng đời nào", không nói đáp án (K4).
 
 #### option q5_four
 correct: true
@@ -517,8 +521,8 @@ image.alt.vi: Con bướm đậu trên cành cây
 
 #### option q5_dragonfly
 correct: false
-feedback.en: Dragonflies have no pupa. They leave an empty nymph skin instead.
-feedback.vi: Chuồn chuồn không có nhộng. Chúng chỉ để lại lớp vỏ thiếu trùng rỗng.
+feedback.en: Dragonflies skip the pupa, so they leave no pupa case.
+feedback.vi: Chuồn chuồn bỏ qua chặng nhộng, nên chúng không để lại vỏ nhộng.
 label.en: A dragonfly grew up here
 label.vi: Một con chuồn chuồn đã lớn lên ở đây
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền, cùng cành cây: một chuồn chuồn xanh lam đậu trên cành. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dragonfly perched on twig illustration
@@ -527,8 +531,8 @@ image.alt.vi: Con chuồn chuồn đậu trên cành cây
 
 #### option q5_frog
 correct: false
-feedback.en: Frogs are amphibians. A tadpole changes in the water, not in a pupa.
-feedback.vi: Ếch là lưỡng cư. Nòng nọc đổi hình dưới nước, không ở trong nhộng.
+feedback.en: Frogs change in water, not in a pupa, so this is not the answer.
+feedback.vi: Ếch đổi hình dưới nước chứ không trong nhộng, nên đây không phải đáp án.
 label.en: A frog grew up here
 label.vi: Một con ếch đã lớn lên ở đây
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền, cùng cành cây: một con ếch xanh nhỏ ngồi trên cành. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small frog sitting on twig illustration
@@ -537,8 +541,8 @@ image.alt.vi: Con ếch nhỏ ngồi trên cành cây
 
 #### option q5_grasshopper
 correct: false
-feedback.en: Grasshoppers grow as nymphs and shed their skin. They never make a pupa.
-feedback.vi: Châu chấu lớn lên ở dạng thiếu trùng và lột xác. Chúng không bao giờ làm nhộng.
+feedback.en: Grasshoppers skip the pupa, so they never leave a pupa case.
+feedback.vi: Châu chấu bỏ qua chặng nhộng, nên chúng không để lại vỏ nhộng.
 label.en: A grasshopper grew up here
 label.vi: Một con châu chấu đã lớn lên ở đây
 image.brief: [hình vẽ] Giấy cắt style E (SK-106), cùng nền, cùng cành cây: một con châu chấu xanh đậu trên cành. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): grasshopper perched on twig illustration
@@ -568,17 +572,17 @@ image.alt.en: A dragonfly resting with its wings spread
 image.alt.vi: Con chuồn chuồn đậu, cánh xoè rộng
 hint.en: Think about where a dragonfly spends its young life.
 hint.vi: Em nghĩ xem chuồn chuồn sống thời còn non ở đâu.
-explanation_correct.en: Some insects, like dragonflies and grasshoppers, have no pupa. Their young are called nymphs.
-explanation_correct.vi: Có côn trùng không có giai đoạn nhộng, như chuồn chuồn và châu chấu. Con non của chúng gọi là thiếu trùng.
-explanation_wrong.en: It is false. A dragonfly nymph turns straight into an adult, with no pupa.
-explanation_wrong.vi: Câu này sai. Thiếu trùng chuồn chuồn lớn thẳng thành con trưởng thành, không qua nhộng.
-feedback_true.en: A dragonfly nymph climbs a stem and the adult breaks out. There is no pupa.
-feedback_true.vi: Thiếu trùng chuồn chuồn bò lên thân cây rồi con trưởng thành chui ra. Không có nhộng.
-> DOK 3: bắt lỗi lời Na (ý sai `every_insect_has_pupa`). Câu `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn), đúng câu `correction` ở `_topic.md`. Ảnh chuồn chuồn trưởng thành: tả con vật được nói tới, không tả chặng thiếu trùng.
+explanation_correct.en: Some insects, like dragonflies and grasshoppers, skip the pupa, so not every insect has one.
+explanation_correct.vi: Có côn trùng như chuồn chuồn và châu chấu bỏ qua chặng nhộng, nên không phải côn trùng nào cũng có nhộng.
+explanation_wrong.en: It is false. Dragonflies skip the pupa, so not every insect has one.
+explanation_wrong.vi: Câu này sai. Chuồn chuồn bỏ qua chặng nhộng, nên không phải côn trùng nào cũng có.
+feedback_true.en: A dragonfly nymph becomes an adult on a stem, so it never needs a pupa.
+feedback_true.vi: Thiếu trùng chuồn chuồn thành con trưởng thành ngay trên thân cây, nên nó không cần nhộng.
+> Dựa trên đoạn bốn và năm. DOK 3: bắt lỗi lời Na (ý sai `every_insect_has_pupa`). Câu `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn), mười lăm từ. Ảnh chuồn chuồn trưởng thành: tả con vật được nói tới, không tả chặng thiếu trùng.
 
 ## Câu hỏi mở
 
-> Câu so sánh (DOK 3), nối ý chính hai và ba. Bé nói to với người lớn; không chấm, không nhập chữ (D6).
+> Câu so sánh (DOK 3), nối ý chính hai và ba. Dựa trên đoạn ba, bốn. Bé nói to với người lớn; không chấm, không nhập chữ (D6).
 
 ### open
 id: fa4c5529-35ca-4a08-bd0e-656bb55cec2d
@@ -594,9 +598,9 @@ hints.1.en: Count the stages in each life cycle.
 hints.1.vi: Em đếm số chặng trong mỗi vòng đời.
 hints.2.en: Where does each young insect live, and how does it grow?
 hints.2.vi: Mỗi côn trùng non sống ở đâu, và lớn lên thế nào?
-sample.en: A butterfly has four stages: egg, larva, pupa and adult. A dragonfly has only three, with no pupa. Its nymph lives underwater and grows by shedding its skin.
-sample.vi: Con bướm có bốn chặng: trứng, ấu trùng, nhộng và con trưởng thành. Chuồn chuồn chỉ có ba chặng, không có nhộng. Thiếu trùng của nó sống dưới nước và lớn lên bằng cách lột xác.
-> Câu hỏi mười từ; câu mẫu hai mươi chín từ (giới hạn bốn mươi). Ý chấm bốn, bốn, bốn từ.
+sample.en: A butterfly has four stages, with a pupa. A dragonfly skips the pupa. Its nymph lives underwater and sheds its skin as it grows.
+sample.vi: Con bướm có bốn chặng, trong đó có nhộng. Chuồn chuồn bỏ qua chặng nhộng. Thiếu trùng của nó sống dưới nước và lột xác để lớn.
+> Câu hỏi mười từ; câu mẫu hai mươi lăm từ (giới hạn bốn mươi). Ý chấm bốn, bốn, bốn từ. Mọi ý đã nói ở đoạn ba, bốn.
 
 #### point open_four
 text.en: Butterfly has four stages
@@ -612,7 +616,7 @@ text.vi: Thiếu trùng lột xác để lớn
 
 ## Từ vựng
 
-> Bốn từ core (metamorphosis, larva, pupa, nymph), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core đã học (`tadpole`, `caterpillar`, `butterfly`, `insect`, `amphibian`).
+> Bốn từ core (metamorphosis, larva, pupa, nymph), cả bốn in đậm một lần ở phần Đọc (K14 tay = 4). Không lặp từ Explorer (`tadpole`, `caterpillar`, `butterfly`, `insect`, `amphibian`): dùng không in đậm.
 
 ### metamorphosis
 id: 44072974-3edf-4322-9872-410ff33c5116
@@ -674,14 +678,14 @@ fact.vi: Thiếu trùng phù du có thể sống dưới nước một năm hay 
 image.brief: [ảnh] Một con phù du trưởng thành (cánh trong dựng đứng, hai ba sợi đuôi dài) đậu trên lá hay cọng cỏ ven sông (ảnh đã chọn: phù du trên lá nho, NPS phạm vi công cộng), cắt vuông (Commons CC0, CC BY, **không** CC BY-SA); đúng loài phù du, không nhầm chuồn chuồn kim. Không tay, không chữ. Từ khoá tìm ảnh (EN): mayfly adult long tails leaf
 image.alt.en: A mayfly with upright wings and long tails
 image.alt.vi: Con phù du cánh dựng đứng, đuôi dài
-> [CẦN KIỂM] Thiếu trùng phù du sống dưới nước vài tháng tới hai, ba năm tuỳ loài; phù du trưởng thành không ăn, thường sống vài giờ tới một hai ngày. Nguồn (chưa mở): Natural History Museum (London), "Mayflies"; Encyclopaedia Britannica, "Mayfly". `fact` thẻ không trùng đoạn đọc (đoạn không nói phù du).
+> [CẦN KIỂM] Thiếu trùng phù du sống dưới nước vài tháng tới hai, ba năm tuỳ loài; phù du trưởng thành không ăn, thường sống vài giờ tới một hai ngày. Nguồn (chưa mở): Natural History Museum (London), "Mayflies"; Encyclopaedia Britannica, "Mayfly". `fact` thẻ không trùng đoạn đọc (đoạn không nói phù du). Hai số trong `fact` kèm mốc "một ngày".
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh thật (mười chín):** w1 ếch ở mép ao; `read_p1` trứng ếch; `read_p3` bướm chui ra khỏi nhộng; `read_p4` thiếu trùng chuồn chuồn ngô dưới nước; `read_p5` châu chấu non không cánh; q1 sâu bướm; ba thẻ q2 mới (đàn chim chữ V, con vật ngủ đông, hạt nảy mầm); bốn thẻ q3 bọ rùa (trứng trên lá mận không ghi loài; ấu trùng, nhộng, con trưởng thành cùng loài bọ rùa châu Á); năm lựa chọn q4 (ong mật, muỗi đực đậu trên mặt nước, không đậu trên da, bướm đêm, châu chấu trưởng thành, bọ xít); q6 chuồn chuồn trưởng thành; thẻ thưởng phù du. Đúng loài, đúng giai đoạn (luật khung 10): thiếu trùng chuồn chuồn ngô không nhầm phù du, cà cuống; châu chấu non chưa có cánh. Không tay, không chữ, không cặp côn trùng ghép đôi.
-- **Giấy cắt style E (SK-106):** `read_p2` ếch con còn đuôi ngắn ngồi trên hòn đá giữa ao (không có ảnh hợp giấy phép; từ `metamorphosis` dùng lại); bốn lựa chọn w2 (cùng tổ cỏ); ba `think` cùng góc ao; nền và năm thẻ Chơi (cùng góc ao, chuồn chuồn xanh lam một con); hình câu q5 (vỏ nhộng rỗng) và bốn lựa chọn q5 (cùng cành cây); câu hỏi mở. Không mũi tên, không chữ, không số.
-- **Chuỗi cùng cảnh (luật khung 8):** ba `think` và năm thẻ Chơi cùng góc ao; bốn lựa chọn q5 cùng cành; bốn thẻ q3 bọ rùa (ba thẻ sau cùng loài, thẻ trứng không ghi loài).
-- **Ảnh thật: mười chín (mười tám ảnh mới; `q2_metamorphosis` dùng lại `read_p3`). Hình vẽ (giấy cắt) mới: hai mươi** (`read_p2`; bốn w2; ba `think`; nền và năm thẻ Chơi; hình câu và bốn lựa chọn q5; câu hỏi mở). Mượn bài khác: không.
+- **Ảnh thật (mười chín), không đổi:** w1 ếch ở mép ao; `read_p1` trứng ếch; `read_p3` bướm chui ra khỏi nhộng; `read_p4` thiếu trùng chuồn chuồn ngô dưới nước; `read_p5` châu chấu non không cánh; q1 sâu bướm; ba thẻ q2 (đàn chim chữ V, con vật ngủ đông, hạt nảy mầm; **nhãn đổi chữ, hình giữ**); bốn thẻ q3 bọ rùa (trứng trên lá mận không ghi loài; ấu trùng, nhộng, con trưởng thành cùng loài bọ rùa châu Á); năm lựa chọn q4 (ong mật, muỗi đực đậu trên mặt nước, không đậu trên da, bướm đêm, châu chấu trưởng thành, bọ xít); q6 chuồn chuồn trưởng thành; thẻ thưởng phù du. Đúng loài, đúng giai đoạn (luật khung 10). Không tay, không chữ, không cặp côn trùng ghép đôi.
+- **Giấy cắt style E (SK-106), không đổi:** `read_p2` ếch con còn đuôi ngắn ngồi trên hòn đá giữa ao; bốn lựa chọn w2 (cùng tổ cỏ); ba `think` cùng góc ao; nền và năm thẻ Chơi; hình câu q5 và bốn lựa chọn q5; câu hỏi mở. Không mũi tên, không chữ, không số.
+- **Chuỗi cùng cảnh (luật khung 8):** ba `think` và năm thẻ Chơi cùng góc ao; bốn lựa chọn q5 cùng cành; bốn thẻ q3 bọ rùa.
+- **Ảnh mới cần (SK-143): không.** Ba thẻ q2 đổi nghĩa chữ nhưng hình vẫn hợp ("một chuyến đi dài" = đàn chim bay chữ V; "một giấc ngủ mùa đông" = con vật cuộn ngủ; "hạt nảy mầm" = hạt đậu nảy mầm). Alt hình `read_p1` còn "trứng ếch": hình giữ.
 - **Số chỗ dùng mỗi ảnh** (tối đa ba; trong lượt mỗi ảnh hiện một lần):
 
 | Ảnh | Chỗ dùng | Số chỗ |
@@ -695,14 +699,14 @@ image.alt.vi: Con phù du cánh dựng đứng, đuôi dài
 | `q3_pupa` | thẻ q3, từ `pupa` | 2 |
 | còn lại | một chỗ | 1 |
 
-- Trong lượt, ảnh hiện: w1 ếch, bốn lựa chọn w2, `q1` sâu bướm, bốn thẻ q2, bốn thẻ q3, năm lựa chọn q4, bốn lựa chọn q5, q6 chuồn chuồn. Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ; hình câu không trùng thẻ hay lựa chọn của chính câu.
-- **Đã chọn (designer 04/12):** thiếu trùng chuồn chuồn ngô là ảnh thật; bộ bọ rùa: ba chặng sau cùng loài, trứng không ghi loài (chữ chỉ nói "ladybird" chung, không đổi); phù du trưởng thành trên lá nho (NPS).
+- Trong lượt, ảnh hiện: w1 ếch, bốn lựa chọn w2, `q1` sâu bướm, bốn thẻ q2, bốn thẻ q3, năm lựa chọn q4, bốn lựa chọn q5, q6 chuồn chuồn. Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` (w1, ôn `lon-len/con-vat-doi-hinh-dang`), `single_choice` (w2, ôn `vong-doi-va-sinh-san/vong-doi-cua-chim`, cần `id` bài 2 trước). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `cycle` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, `background_image` năm trên sáu). Không Thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `order_sequence` (bốn thẻ), `multi_choice` (năm lựa chọn, ba đúng), `single_choice` (q5). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `mayfly` (common, bộ `new_life`).
+- **Block và format:** Khởi động `true_false` (w1, ôn `lon-len/con-vat-doi-hinh-dang`), `single_choice` (w2, ôn `vong-doi-va-sinh-san/vong-doi-cua-chim`). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `cycle` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, `background_image` năm trên sáu). Không Thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `order_sequence` (bốn thẻ), `multi_choice` (năm lựa chọn, ba đúng), `single_choice` (q5). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `mayfly` (common, bộ `new_life`).
 - **Tham chiếu:** `misconception: every_insect_has_pupa` (q6) → `_topic.md`. Không mượn hình bài khác.
-- **Bold:** bốn từ đúng dạng (`**Metamorphosis**` viết hoa đầu câu, `**larva**`, `**pupa**`, `**nymph**`).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 41 · 45 · 43 · 43 · 39 = 211; câu Dừng lại nghĩ mười hai; câu hỏi mở 10; câu mẫu 29; ý dài nhất 4. Câu EN dài nhất mười ba từ (đoạn bốn câu bốn, câu q5 `prompt`). Mục tiêu chín từ.
-- **Giọng đọc:** VI không chữ số; nghe thử "biến thái", "ấu trùng", "nhộng", "thiếu trùng", "lột xác", "bọ gậy", "phù du", "bọ xít", "sâu bột". EN nghe thử "metamorphosis", "larva", "larvae", "pupa", "nymph", "mealworm".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** metamorphosis, larva, larvae, pupa, nymph, gills, lungs, mealworm, beetle, mosquito, moth, shield bug, mayfly, hibernation, germination, migration.
+- **Bold:** bốn từ đúng dạng (`**metamorphosis**`, `**larva**`, `**pupa**`, `**nymph**`).
+- **`version` tăng (SK-143):** q2 1 → 2 (đổi câu hỏi và ba nhãn sai). Giữ 1: mọi câu còn lại. **id bỏ / khối mới:** không.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn 33 · 34 · 43 · 42 · 33 = 185; câu Dừng lại nghĩ mười hai; câu hỏi mở 10; câu mẫu 25. Câu EN dài nhất mười hai từ (ý chính hai).
+- **Giọng đọc:** VI không chữ số; nghe thử "biến thái", "ấu trùng", "nhộng", "thiếu trùng", "lột xác", "bọ gậy", "phù du", "bọ xít", "đất sét". EN nghe thử "metamorphosis", "larva", "pupa", "nymph".
+- **Từ EN có thể ngoài Starters/Movers/Flyers (ứng viên K14 máy):** metamorphosis, larva, pupa, nymph, tadpole, caterpillar, insect, grasshopper, dragonfly, beetle, mosquito, moth, shield bug, mayfly, ladybird.

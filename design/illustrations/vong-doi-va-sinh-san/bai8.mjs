@@ -145,7 +145,8 @@ function q3(k) {
   const gy = H * 0.7;
   const S = {
     drought: [[0.06, 0.62, { absent: true }], [0.3, 0.62], [0.58, 0.62], [0.84, 0.62], [0.2, 0.6, { absent: true, dy: 200 }], [0.72, 0.6, { absent: true, dy: 200 }]],
-    few_calves: [[0.2, 0.62], [0.5, 0.62], [0.8, 0.62], [0.62, 0.34, { young: true, dy: 200, dir: -1 }]],
+    // SK-143 vòng 3: chỉ ba voi lớn, không voi con
+    few_calves: [[0.2, 0.62], [0.5, 0.62], [0.8, 0.62]],
     grow: [[0.22, 0.64], [0.68, 0.62], [0.24, 0.42, { young: true, dy: 210 }], [0.58, 0.42, { young: true, dy: 220, dir: -1 }], [0.86, 0.4, { young: true, dy: 200, dir: -1 }]],
     breed: [[0.26, 0.6, { female: true }], [0.72, 0.6, { female: true, dir: -1 }], [0.3, 0.3, { young: true, dy: 210, dir: -1 }], [0.7, 0.3, { young: true, dy: 210 }]],
     back: [[0.12, 0.56], [0.38, 0.6], [0.64, 0.58], [0.9, 0.56], [0.22, 0.32, { young: true, dy: 220 }], [0.5, 0.3, { young: true, dy: 230, dir: -1 }], [0.76, 0.34, { young: true, dy: 215 }]],
