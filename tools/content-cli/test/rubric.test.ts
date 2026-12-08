@@ -7,8 +7,8 @@ import { spawnSync } from "node:child_process";
 import { describe, test } from "node:test";
 import { parseMarkdown } from "../src/markdown/syntax.ts";
 import { analyzeLesson, SeenText } from "../src/terms/analyze.ts";
-import { loadWordLists } from "../src/terms/words.ts";
-import { checkRubric, countedNumbers, definitionShape, exemptedBy, givesLengthReason, keyPointNamesOnly, RUBRIC_CODES } from "../src/validate/rubric.ts";
+import { loadWordLists, phraseKeys } from "../src/terms/words.ts";
+import { bareTermPredicate, checkRubric, countedNumbers, definitionShape, exemptedBy, givesLengthReason, keyPointNamesOnly, RUBRIC_CODES } from "../src/validate/rubric.ts";
 import { CLI_ROOT } from "./helpers.ts";
 
 const lists = loadWordLists();
@@ -288,5 +288,46 @@ describe("validate trên markdown: rubric ở mức cảnh báo, exit 0", () => 
     } finally {
       rmSync(root, { recursive: true, force: true });
     }
+  });
+});
+
+describe("rubric_key_point_name (K8, SK-141): X is/are <thuật ngữ> không mạo từ", () => {
+  const keys = (...phrases: string[]) => phrases.map((phrase) => phraseKeys(phrase));
+  const clue = keys("clue");
+  const withTerm = (en: string, vocab: string[]) => withPoints(discoverer("A crust is a layer.", { axis: true, vocab }), [[en, "Ý."], ["Plates move slowly under us.", "Các mảng."]]);
+  const hits = (text: string, group: "discoverer" | "scientist" = "discoverer") => run(text, group).filter((i) => i.code === "rubric_key_point_name");
+  test("bareTermPredicate: bắt số nhiều, số ít, cụm hai từ; không bắt mạo từ, tính từ, động từ, thuật ngữ ở cuối câu", () => {
+    assert.ok(bareTermPredicate("Teeth and footprints are clues to how they lived.", clue));
+    assert.ok(bareTermPredicate("Hot melted rock under us is magma.", keys("magma")));
+    assert.ok(bareTermPredicate("The big old stars are red giants in space.", keys("red giant")), "cụm hai từ");
+    assert.equal(bareTermPredicate("Teeth are a clue to how they lived.", clue), undefined, "có mạo từ");
+    assert.equal(bareTermPredicate("Fossils are found in rock.", keys("fossil", "rock")), undefined);
+    assert.equal(bareTermPredicate("Very old bones and teeth are found in rock. We call them fossils.", keys("fossil", "rock")), undefined);
+    assert.equal(bareTermPredicate("Rocks are hard or soft.", keys("rock")), undefined);
+    assert.equal(bareTermPredicate("Lava is hot rock.", keys("rock", "lava")), undefined, "tính từ đứng trước");
+    assert.equal(bareTermPredicate("Teeth and footprints are clues.", []), undefined, "không có thuật ngữ");
+    assert.equal(bareTermPredicate("They are producers.", keys("producer")), undefined, "chủ ngữ đại từ");
+    assert.equal(bareTermPredicate("Birds are warm-blooded: their bodies stay warm.", keys("warm-blooded")), undefined, "sau thuật ngữ là lời tả");
+    assert.equal(bareTermPredicate("Most animals have no backbone: they are invertebrates.", keys("invertebrate")), undefined, "đại từ sau dấu hai chấm");
+    assert.equal(bareTermPredicate("At the bottom is bedrock, solid rock in one piece.", keys("bedrock")), undefined, "đồng vị tả ngay sau");
+  });
+  test("validate: bắt khi clue là từ vựng hay in đậm; không bắt khi không là thuật ngữ; các ca không bắt của ticket", () => {
+    const bad = hits(withTerm("Teeth and footprints are clues to how they lived.", ["clue"]));
+    assert.equal(bad.length, 1);
+    assert.match(bad[0]!.message, /^ý 1: ý chính dạng "X is\/are <thuật ngữ>" không mạo từ/);
+    assert.equal(hits(withTerm("Teeth and footprints are clues to how they lived.", ["bone"])).length, 0, "clue không phải thuật ngữ của bài");
+    assert.equal(hits(withTerm("Teeth and footprints are **clues** to how they lived.", [])).length, 1, "in đậm cũng là thuật ngữ");
+    assert.equal(hits(withTerm("Very old bones and teeth are found in rock. We call them fossils.", ["fossil", "rock"])).length, 0);
+    assert.equal(hits(withTerm("Deep under the ground, hot melted rock waits. We call it magma.", ["magma"])).length, 0);
+    assert.equal(hits(withTerm("Air has a part your body needs. We call it oxygen.", ["oxygen", "air"])).length, 0);
+    assert.equal(hits(withTerm("Rocks are hard or soft.", ["rock"])).length, 0);
+    assert.equal(hits(withTerm("Plants make their own food. They are producers.", ["producer"])).length, 0, "tả trước, tên sau là đúng K8");
+    assert.equal(hits(withTerm("Many animals have a backbone. Most fish are vertebrates.", ["vertebrate"])).length, 0, "chỉ đọc câu đầu của ý");
+  });
+  test("Scientist áp dụng; miễn bằng '> K8:' như cũ; Explorer không áp", () => {
+    const sci = (notes: string[] = []) => withPoints(scientist([{ en: "Stars shine." }], { vocab: ["clue"] }), [["Teeth and footprints are clues to how they lived.", "Ý."]], notes);
+    assert.equal(hits(sci(), "scientist").length, 1);
+    assert.equal(hits(sci(["K8: tên là chính ý này."]), "scientist").length, 0);
+    assert.equal(run(sci(), "explorer").filter((i) => i.code === "rubric_key_point_name").length, 0);
   });
 });

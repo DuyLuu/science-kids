@@ -9,9 +9,9 @@
 //   rubric_number_density   K16  more than one number in a paragraph (Scientist) or in a group (Discoverer)
 // Pure: no I/O (the caller passes the K14 analysis).
 import type { LessonTerms } from "../terms/analyze.ts";
-import { boldPhrases, plainText } from "../terms/collect.ts";
+import { boldPhrases, plainText, termMentions } from "../terms/collect.ts";
 import { K14_CEILING } from "../terms/report.ts";
-import { phraseKeys } from "../terms/words.ts";
+import { phraseKeys, stemOf, tokenize } from "../terms/words.ts";
 import { foldName, type MdIssue } from "../markdown/source.ts";
 import type { Block, Child, Field, ParsedMd, Section } from "../markdown/syntax.ts";
 import { countWords, factNumbers, leadSentence, sentencesOf } from "./age-rules.ts";
@@ -129,9 +129,43 @@ const FUNCTION_WORDS = new Set(
 );
 const NAMING = /\b(?<call>(?:is|are|was|were)\s+called|we\s+call(?:\s+(?:it|them|this|these|that|those))?|(?:is|are)\s+known\s+as)\b[^.!?]*|\b(?<isa>(?:is|are)\s+(?:a|an))\b/i;
 
+/**
+ * SK-141 K8, second shape: "<subject> is/are <term> ..." where the predicate OPENS with a term of the
+ * lesson (a `## Từ vựng` entry or a bold word) and nothing stands before it: no a/an/the/this/some/
+ * adjective. "Teeth and footprints are clues to how they lived." (clue is a term) is the child learning
+ * a word as the answer; "Fossils are found in rock", "Rocks are hard or soft", "Lava is hot rock" are not.
+ * `terms` are phrase stem-key lists (phraseKeys of the term). Narrowed so the K8 shape "describe first,
+ * name second" is never flagged ("Plants make their own food. They are producers."):
+ *   - only the FIRST sentence of the point is read (nothing described before it);
+ *   - only the first is/are of that sentence, and its subject is a noun phrase, not a pronoun
+ *     (they, it, this, that, these, those, he, she, we, you, there, here);
+ *   - the term is not followed by ":" or "," (a description follows: "are warm-blooded: their bodies stay warm").
+ * Returns the matched snippet.
+ */
+const IS_ARE = /\b(?:is|are)\s+(?=\p{L})/iu;
+const PRONOUN_SUBJECT = /^\s*(?:they|it|this|that|these|those|he|she|we|you|there|here|which|who)\b/i;
+export function bareTermPredicate(sentence: string, terms: readonly (readonly string[])[]): string | undefined {
+  if (terms.length === 0) return undefined;
+  const match = IS_ARE.exec(sentence);
+  if (!match) return undefined;
+  // The clause the verb belongs to: after the last ":" or ";" before it ("... no backbone: they are invertebrates").
+  const clause = sentence.slice(0, match.index).split(/[:;]/).pop()!;
+  if (PRONOUN_SUBJECT.test(clause)) return undefined;
+  const rest = sentence.slice(match.index + match[0].length);
+  const tokens = tokenize(rest);
+  const padded = ` ${tokens.map((token) => stemOf(token.word)).join(" ")} `;
+  const hit = terms.find((keys) => keys.length > 0 && padded.startsWith(` ${keys.join(" ")} `));
+  if (!hit) return undefined;
+  const end = tokens[hit.length - 1]!.end;
+  if (/^[:,]/.test(rest.slice(end))) return undefined;
+  return `${match[0].trim()} ${rest.slice(0, tokens[Math.min(hit.length + 1, tokens.length - 1)]!.end)}`;
+}
+
 /** The reason a key point is mostly a name, or undefined. */
-export function keyPointNamesOnly(en: string): string | undefined {
+export function keyPointNamesOnly(en: string, terms: readonly (readonly string[])[] = []): string | undefined {
   const text = plainText(en);
+  const bare = bareTermPredicate(sentencesOf(text)[0] ?? "", terms);
+  if (bare) return `ý chính dạng "X is/are <thuật ngữ>" không mạo từ ("${bare.slice(0, 40)}"): thuật ngữ là phần chính của câu`;
   const bold = boldPhrases(en);
   let content = 0;
   let naming: string | undefined;
@@ -191,8 +225,10 @@ export function checkRubric({ doc, group, terms, exempt }: RubricOptions): MdIss
   // K8: the key points (## Ý chính); `> K8:` under the heading exempts the section.
   const points = doc.sections.find((section) => section.spec.kind === "numbered" && section.spec.json === "key_points");
   if (points) {
+    // Terms of the lesson (SK-141): Từ vựng entries and bold words, not card/group labels (those are often plain nouns).
+    const lessonTerms = termMentions(doc).filter((mention) => mention.source !== "label").map((mention) => phraseKeys(mention.phrase));
     for (const entry of points.fields.filter((item) => /^\d+\.en$/.test(item.name))) {
-      const reason = keyPointNamesOnly(entry.value);
+      const reason = keyPointNamesOnly(entry.value, lessonTerms);
       if (reason) pushUnlessExempt(points.line, ["K8"], entry.line, "rubric_key_point_name", `ý ${entry.name.split(".")[0]}: ${reason}: "${plainText(entry.value)}" (K8: mô tả trước, tên sau; che thuật ngữ thì ý vẫn phải còn nghĩa)`);
     }
   }

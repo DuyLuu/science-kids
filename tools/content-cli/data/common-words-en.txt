@@ -607,7 +607,6 @@ basket
 bottle
 cup
 glass
-plate
 bowl
 spoon
 fork
