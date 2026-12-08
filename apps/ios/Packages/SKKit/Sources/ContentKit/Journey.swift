@@ -100,13 +100,25 @@ public enum Journey {
     /// `an-uong-lanh-manh`) and has no `archived` flag, so the syllabus is the catalog of what is
     /// live. Without a syllabus (`nil`) there is nothing to check against: remote topics of the
     /// group come after the library's, by manifest `order`, with no lesson.
+    ///
+    /// SK-142: `unwritten` (debug `-SKUnwrittenTopics`, empty in the app) are syllabus keys laid as
+    /// if nothing of the topic were written yet: the syllabus entry without `topic_id` and
+    /// `lesson_id`, so no content, no lesson, no `topicID` (no download card), the syllabus's
+    /// titles; its content is not appended as unlisted either. The UI tests reach "Sắp có" with it
+    /// now that every syllabus topic has lessons. Without a syllabus it does nothing.
     public static func topics(
         for ageGroup: Topic.AgeGroup, syllabus: Syllabus?, library: ContentLibrary,
-        remote: [PackManifest.TopicEntry] = []
+        remote: [PackManifest.TopicEntry] = [], unwritten: Set<String> = []
     ) -> [JourneyTopic] {
         var journey: [JourneyTopic] = []
         var listed = Set<UUID>()
         for entry in syllabus?.topics(for: ageGroup) ?? [] {
+            if unwritten.contains(entry.key) {
+                // Its content stays off the journey: not on this stop, not appended after.
+                if let id = entry.topicId { listed.insert(id) }
+                journey.append(topic(entry.withNothingWritten, ageGroup: ageGroup, content: nil))
+                continue
+            }
             let content = entry.topicId.flatMap(library.topic(id:))
             if let id = content?.id { listed.insert(id) }
             journey.append(topic(entry, ageGroup: ageGroup, content: content))
@@ -137,11 +149,12 @@ public enum Journey {
 
     /// The journeys of every known age group.
     public static func all(
-        syllabus: Syllabus?, library: ContentLibrary, remote: [PackManifest.TopicEntry] = []
+        syllabus: Syllabus?, library: ContentLibrary, remote: [PackManifest.TopicEntry] = [],
+        unwritten: Set<String> = []
     ) -> [Topic.AgeGroup: [JourneyTopic]] {
         var journeys: [Topic.AgeGroup: [JourneyTopic]] = [:]
         for group in Topic.AgeGroup.known {
-            journeys[group] = topics(for: group, syllabus: syllabus, library: library, remote: remote)
+            journeys[group] = topics(for: group, syllabus: syllabus, library: library, remote: remote, unwritten: unwritten)
         }
         return journeys
     }
@@ -186,5 +199,18 @@ public enum Journey {
         lessons.enumerated().map { index, lesson in
             JourneyLesson(number: after + index + 1, title: Syllabus.Title(lesson.title), lesson: lesson)
         }
+    }
+}
+
+private extension Syllabus.TopicEntry {
+    /// The entry as it was before any of it was written (SK-142): no `topic_id`, no `lesson_id`.
+    var withNothingWritten: Syllabus.TopicEntry {
+        Syllabus.TopicEntry(
+            key: key, number: number, title: title, strand: strand, level: level, topicId: nil,
+            lessons: lessons.map { lesson in
+                Syllabus.LessonEntry(number: lesson.number, title: lesson.title, statutory: lesson.statutory, sensitive: lesson.sensitive)
+            },
+            oakYear: oakYear
+        )
     }
 }

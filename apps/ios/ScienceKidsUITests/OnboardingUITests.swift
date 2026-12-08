@@ -27,14 +27,24 @@ final class OnboardingUITests: XCTestCase {
 
     // MARK: - Helpers
 
-    /// Vietnamese interface by default; motion off so every frame is settled.
-    private func launch(reset: Bool, language: String = "vi", motion: Bool = false) -> XCUIApplication {
+    /// SK-142: every syllabus topic has lessons since SK-104 (03/12), so the "Sắp có" checks mark
+    /// two written topics as not written for the run (`-SKUnwrittenTopics`, debug builds only; the
+    /// journeys then lay them as the syllabus without `topic_id`/`lesson_id`): the Discoverer
+    /// topic that was the first unwritten one when these tests last passed (#11, 02/12), and
+    /// Scientist's Moving Earth (SK-101).
+    private static let unwrittenDiscoverer = "what-plants-do-and-what-they-need"
+    private static let unwrittenScientist = "new-moving-earth"
+    private static let unwrittenArguments = ["-SKUnwrittenTopics", "\(unwrittenDiscoverer),\(unwrittenScientist)"]
+
+    /// Vietnamese interface by default; motion off so every frame is settled. `extra`: more
+    /// launch arguments (SK-142: `unwrittenArguments`).
+    private func launch(reset: Bool, language: String = "vi", motion: Bool = false, extra: [String] = []) -> XCUIApplication {
         let app = SKApp.make()
         // No server in these tests (SK-022): SyncUITests covers it.
         var arguments = ["-AppleLanguages", "(\(language))", "-AppleLocale", language == "vi" ? "vi_VN" : "en_US", "-SKSyncOff", "YES"]
         if reset { arguments += ["-SKResetProfile", "YES"] }
         if !motion { arguments += ["-SKReduceMotion", "YES"] }
-        app.launchArguments = arguments + LearnGate.off
+        app.launchArguments = arguments + LearnGate.off + extra
         app.launch()
         return app
     }
@@ -77,7 +87,8 @@ final class OnboardingUITests: XCTestCase {
     }
 
     /// SK-060: the syllabus the app bundles (`content/syllabus.json`), read through `#filePath`, so
-    /// the topic counts and "a topic with no lesson written" follow the content as it is written.
+    /// the topic counts and which lessons are written follow the content as it is written. SK-142:
+    /// the unwritten topics of the "Sắp có" checks come from `-SKUnwrittenTopics`, not from here.
     private struct SyllabusGroup {
         /// `writtenNumbers`: the lessons with a `lesson_id` (SK-062).
         let topics: [(key: String, lessons: Int, written: Bool, writtenNumbers: Set<Int>)]
@@ -256,13 +267,16 @@ final class OnboardingUITests: XCTestCase {
 
     /// SK-030: Home shows the Discoverer topics of a Lớp 3 profile; the chips show Explorer and
     /// Scientist, each with its topic count. A topic with no content opens with its lessons, no big
-    /// question, no words chip. SK-060: the counts and the unwritten topic come from
-    /// `content/syllabus.json` (Explorer has lessons since SK-045, Discoverer #5 since SK-051…).
+    /// question, no words chip. SK-060: the counts come from `content/syllabus.json` (Explorer has
+    /// lessons since SK-045, Discoverer #5 since SK-051…). SK-142: every topic is written since
+    /// SK-104, so the two unwritten topics are marked for the run (`unwrittenArguments`); the
+    /// counts stay the syllabus's (nothing appended).
     func testEveryGroupAndAnUnwrittenTopic() throws {
         let syllabus = try Self.syllabus()
         let discoverer = try XCTUnwrap(syllabus["discoverer"]), explorer = try XCTUnwrap(syllabus["explorer"]), scientist = try XCTUnwrap(syllabus["scientist"])
-        let unwritten = try XCTUnwrap(discoverer.topics.first { !$0.written }, "every Discoverer topic has a lesson")
-        let app = launch(reset: true)
+        let unwritten = try XCTUnwrap(discoverer.topics.first { $0.key == Self.unwrittenDiscoverer }, "\(Self.unwrittenDiscoverer) in the syllabus")
+        let moving = try XCTUnwrap(scientist.topics.first { $0.key == Self.unwrittenScientist }, "\(Self.unwrittenScientist) in the syllabus")
+        let app = launch(reset: true, extra: Self.unwrittenArguments)
         createProfile(app, mode: "bilingual")
         XCTAssertTrue(app.buttons["home.group.discoverer"].isSelected, "the profile's group by default")
         XCTAssertTrue(app.staticTexts["\(discoverer.topics.count) chủ đề"].exists)
@@ -273,11 +287,10 @@ final class OnboardingUITests: XCTestCase {
         app.buttons["home.group.scientist"].tap()
         XCTAssertTrue(app.staticTexts["\(scientist.topics.count) chủ đề"].waitForExistence(timeout: 2))
         // SK-101 (tester SK-100): a Scientist topic not written yet opens and says "Sắp có".
-        let moving = try XCTUnwrap(scientist.topics.first { $0.key == "new-moving-earth" }, "new-moving-earth in the syllabus")
-        XCTAssertFalse(moving.written, "new-moving-earth has no lesson yet; pick another unwritten Scientist topic")
         openTopicOnMap(app, key: moving.key)
         XCTAssertEqual(element(app, "topic.progress").label, "Sắp có")
         XCTAssertTrue(app.buttons["topic.lesson.soon.1"].exists, "its lessons are listed, none open")
+        XCTAssertFalse(app.buttons["topic.lesson.1"].exists, "no written lesson row")
         app.buttons["header.back"].tap()
         XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
         app.buttons["home.group.discoverer"].tap()
@@ -352,7 +365,7 @@ final class OnboardingUITests: XCTestCase {
 
     /// Criterion 7: English device → English interface; lesson text still follows language_mode.
     func testEnglishInterface() throws {
-        let app = launch(reset: true, language: "en")
+        let app = launch(reset: true, language: "en", extra: Self.unwrittenArguments)
         XCTAssertTrue(app.buttons["welcome.next"].waitForExistence(timeout: 15))
         XCTAssertEqual(app.buttons["welcome.next"].label, "Next")
         XCTAssertTrue(app.staticTexts["Which mode will your child learn in?"].exists)
@@ -362,9 +375,9 @@ final class OnboardingUITests: XCTestCase {
         openTopic(app)
         // Song ngữ: the topic is named in Vietnamese, whatever the device language.
         XCTAssertEqual(app.staticTexts["topic.title"].label, fixture.topicTitleVI)
-        // SK-062: every lesson of the sample topic is written; "Coming soon" is read on the first
-        // unwritten Discoverer topic of the syllabus.
-        let unwritten = try XCTUnwrap(try Self.syllabus()["discoverer"]?.topics.first { !$0.written }, "every Discoverer topic has a lesson")
+        // SK-062: every lesson of the sample topic is written; "Coming soon" is read on a
+        // Discoverer topic marked unwritten for the run (SK-142, `unwrittenArguments`).
+        let unwritten = try XCTUnwrap(try Self.syllabus()["discoverer"]?.topics.first { $0.key == Self.unwrittenDiscoverer }, Self.unwrittenDiscoverer)
         app.buttons["header.back"].tap()
         XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
         openTopicOnMap(app, key: unwritten.key)

@@ -160,6 +160,39 @@ import Testing
         #expect(Journey.continueTarget(in: []) == nil)
     }
 
+    /// SK-142: `unwritten` (debug `-SKUnwrittenTopics`) lays a written syllabus topic as if
+    /// nothing of it were written: "Sắp có", every lesson "Chưa có nội dung" with the syllabus's
+    /// titles, no `topicID` (no download card), its content not appended after the syllabus
+    /// topics; the other topics are unchanged. A key the syllabus does not have changes nothing.
+    @Test func unwrittenTopicsLayNothingWritten() throws {
+        let syllabus = try Self.syllabusWithFixture()
+        let plain = Journey.topics(for: .discoverer, syllabus: syllabus, library: Self.fixtures())
+        let topics = Journey.topics(for: .discoverer, syllabus: syllabus, library: Self.fixtures(), unwritten: [Self.graftKey])
+        #expect(topics.map(\.key) == plain.map(\.key), "same stops, nothing appended")
+        #expect(topics.filter { $0.key != Self.graftKey } == plain.filter { $0.key != Self.graftKey })
+        let entry = try #require(syllabus.topics(for: .discoverer).first { $0.key == Self.graftKey })
+        let entryLessons = entry.lessons.sorted { $0.number < $1.number }
+        let topic = try #require(topics.first { $0.key == Self.graftKey })
+        #expect(plain.first { $0.key == Self.graftKey }?.content?.id == Self.topicID, "written without the switch")
+        #expect(topic.content == nil)
+        #expect(topic.topicID == nil, "no download card")
+        #expect(topic.title == entry.title, "the syllabus's title, not the content's")
+        #expect(topic.number == entry.number)
+        #expect(topic.lessons.map(\.number) == entryLessons.map(\.number))
+        #expect(topic.lessons.map(\.title) == entryLessons.map(\.title))
+        #expect(topic.lessons.allSatisfy { $0.lesson == nil })
+        #expect(topic.firstPlayable == nil)
+        #expect(topic.wordCount == 0)
+        let stop = JourneyStop(topic: topic, progress: .empty)
+        #expect(stop.state == .comingSoon)
+        #expect(stop.lessonStates.allSatisfy { $0 == .comingSoon })
+        #expect(Journey.continueTarget(in: topics) == nil, "the grafted lesson was the only written one")
+        #expect(Journey.topics(for: .discoverer, syllabus: syllabus, library: Self.fixtures(), unwritten: ["no-such-topic"]) == plain)
+        #expect(Journey.all(syllabus: syllabus, library: Self.fixtures(), unwritten: [Self.graftKey])[.discoverer] == topics)
+        #expect(Journey.topics(for: .discoverer, syllabus: nil, library: Self.fixtures(), unwritten: ["an-uong-lanh-manh"])
+            == Journey.topics(for: .discoverer, syllabus: nil, library: Self.fixtures()), "no syllabus: nothing to lay")
+    }
+
     /// Untranslated lesson titles stay `vi: nil` (the app shows `en`). Since every Discoverer
     /// topic was rated (content/syllabus.json, 12/11), each has a level 1–5 (SK-040 lượt 2: was
     /// "new topics have no level").

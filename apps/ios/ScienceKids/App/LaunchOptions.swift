@@ -72,6 +72,11 @@ struct LaunchOptions: Equatable {
     /// topic count as done (2 stars) for this run only, in memory; nothing is saved or synced.
     /// For the Topic screen's scroll to a next lesson far down the list.
     var seedProgress = 0
+    /// `-SKUnwrittenTopics <key,key…>` (SK-142): the journeys lay these syllabus topics as not
+    /// written yet ("Sắp có", every lesson "Chưa có nội dung", no download card), for this run
+    /// only. Every syllabus topic has lessons since SK-104 (03/12); the "Sắp có" UI tests
+    /// (`OnboardingUITests`) still need one. Keys are syllabus keys (`new-moving-earth`).
+    var unwrittenTopics: Set<String> = []
     /// `-SKMuteAudio YES` or environment `SK_MUTE_AUDIO=1` (SK-113): the voice player gets a
     /// `MutedClipBackend`, so nothing sounds while clips still "play" for their length and end.
     /// Every UI test sets it (`SKApp.make()`); for a debug run by hand:
@@ -117,6 +122,8 @@ struct LaunchOptions: Equatable {
         openTopic = Self.value("-SKOpenTopic", in: arguments)
         mutesAudio = AudioMute.isRequested(arguments: arguments, environment: environment)
         seedProgress = max(Self.value("-SKSeedProgress", in: arguments).flatMap(Int.init) ?? 0, 0)
+        unwrittenTopics = Set((Self.value("-SKUnwrittenTopics", in: arguments) ?? "")
+            .split(separator: ",").map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty })
         testProfile = Self.value("-SKTestProfile", in: arguments).flatMap { value in
             Self.flag("-SKTestProfile", in: arguments) ? .bilingual : LanguageMode(rawValue: value.lowercased())
         }

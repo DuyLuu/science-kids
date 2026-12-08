@@ -1,4 +1,5 @@
 import DesignSystem
+import Foundation
 import Profiles
 import Testing
 @testable import ScienceKids
@@ -92,5 +93,39 @@ import Testing
         #expect(LaunchOptions(arguments: ["app"], environment: ["SK_MUTE_AUDIO": "1"]).mutesAudio)
         #expect(!LaunchOptions(arguments: ["app"]).mutesAudio)
         #expect(!LaunchOptions(arguments: ["app", "-SKMuteAudio", "NO"], environment: ["SK_MUTE_AUDIO": "0"]).mutesAudio)
+    }
+
+    /// SK-142: `-SKUnwrittenTopics a,b` lays syllabus topics as not written yet (the "Sắp có" UI
+    /// tests); the test host, like the app, has none.
+    @Test func unwrittenTopics() {
+        #expect(LaunchOptions(arguments: ["app", "-SKUnwrittenTopics", "what-plants-do-and-what-they-need,new-moving-earth"]).unwrittenTopics
+            == ["what-plants-do-and-what-they-need", "new-moving-earth"])
+        #expect(LaunchOptions(arguments: ["app", "-SKUnwrittenTopics", " new-moving-earth , ,"]).unwrittenTopics == ["new-moving-earth"])
+        #expect(LaunchOptions(arguments: ["app", "-SKUnwrittenTopics"]).unwrittenTopics.isEmpty, "value missing")
+        #expect(LaunchOptions(arguments: ["app"]).unwrittenTopics.isEmpty)
+        #expect(LaunchOptions.current.unwrittenTopics.isEmpty)
+    }
+
+    /// SK-142: Release must ignore every switch. The Release build cannot run these tests, so the
+    /// source is checked: each line of `LaunchOptions.swift` that reads a switch (`"-SK…"`, an
+    /// environment variable, the mute check) sits inside `#if DEBUG … #endif`.
+    @Test func everySwitchIsReadInsideDebugOnly() throws {
+        let url = URL(filePath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+            .appending(path: "ScienceKids/App/LaunchOptions.swift")
+        let source = try String(contentsOf: url, encoding: .utf8)
+        var inDebug = false
+        var inside: [String] = []
+        var outside: [String] = []
+        for line in source.split(separator: "\n", omittingEmptySubsequences: false) {
+            let code = line.trimmingCharacters(in: .whitespaces)
+            if code.hasPrefix("//") { continue }
+            if code == "#if DEBUG" { inDebug = true; continue }
+            if code == "#endif" { inDebug = false; continue }
+            guard code.contains("\"-SK") || code.contains("environment[") || code.contains("isRequested(") else { continue }
+            if inDebug { inside.append(code) } else { outside.append(code) }
+        }
+        #expect(outside.isEmpty, "read outside #if DEBUG: \(outside)")
+        #expect(inside.contains { $0.contains("\"-SKUnwrittenTopics\"") })
+        #expect(inside.contains { $0.contains("\"-SKSeedProgress\"") })
     }
 }

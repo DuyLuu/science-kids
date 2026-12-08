@@ -34,26 +34,39 @@ struct AppContent: Sendable {
     /// SK-124: topics of the manifest not on the device yet, by topic id (what a card downloads).
     let remoteTopics: [UUID: PackManifest.TopicEntry]
 
+    /// Debug (`-SKUnwrittenTopics`, SK-142): syllabus keys the journeys lay as not written yet
+    /// ("Sắp có"), for the UI tests now that every topic has lessons. Always empty in Release
+    /// (`LaunchOptions` reads no switch there).
+    let unwrittenTopics: Set<String>
+
     init(
         library: ContentLibrary, source: Source, rulesData: Data?, pack: ContentPack?, syllabus: Syllabus?,
-        pictures: PictureStore? = nil
+        pictures: PictureStore? = nil, unwrittenTopics: Set<String> = LaunchOptions.current.unwrittenTopics
     ) {
         self.library = library
         self.source = source
         self.rulesData = rulesData
         self.pack = pack
         self.syllabus = syllabus
+        self.unwrittenTopics = unwrittenTopics
         let remote = pack?.notOnDevice ?? []
         self.remoteTopics = Dictionary(remote.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
-        self.journeys = Journey.all(syllabus: syllabus, library: library, remote: remote)
+        self.journeys = Journey.all(syllabus: syllabus, library: library, remote: remote, unwritten: unwrittenTopics)
         self.pictures = pictures ?? pack.map { PictureStore(loader: PackPictures(pack: $0)) }
+        if !unwrittenTopics.isEmpty {
+            let keys = Set(syllabus?.groups.flatMap { $0.topics.map(\.key) } ?? [])
+            for key in unwrittenTopics.subtracting(keys).sorted() {
+                BundledContent.log.error("-SKUnwrittenTopics \(key, privacy: .public): no such syllabus topic")
+            }
+        }
     }
 
     /// The same content with `pack` grown by a topic just downloaded (SK-124). The picture
     /// store is new (its loader holds the pack); pictures read again on demand.
     func replacingPack(_ pack: ContentPack) -> AppContent {
         AppContent(
-            library: pack.library, source: source, rulesData: rulesData, pack: pack, syllabus: syllabus
+            library: pack.library, source: source, rulesData: rulesData, pack: pack, syllabus: syllabus,
+            unwrittenTopics: unwrittenTopics
         )
     }
 
