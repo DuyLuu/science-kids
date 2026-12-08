@@ -332,22 +332,8 @@
     "vocab.latitude": {
       "same_as": "q2.q2_latitude"
     },
-    "vocab.absorb": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "d0077b92-f6e1-40b8-aedc-3ccb73da0be0",
-      "source_url": "https://www.flickr.com/photos/47445767@N05/52332711253",
-      "file_url": "https://live.staticflickr.com/65535/52332711253_9c1b162475_b.jpg",
-      "title": "Columnar-jointed trachybasalt (Postpile Flow, Upper Pleistocene, 82 ka; Devils Postpile National Monument, eastern California, USA) 22",
-      "author": "James St. John",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "crop": {
-        "left": 0.083,
-        "top": 0,
-        "width": 0.833,
-        "height": 1
-      },
-      "note": "SK-105 (designer 1, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Vách và đống đá ba-dan sẫm dưới nắng gắt, trời xanh; crop 4:3, không người."
+    "vocab.reflect": {
+      "same_as": "arrange.arrange_reflect"
     },
     "vocab.midnight_sun": {
       "source": "Wikimedia Commons",

@@ -75,7 +75,7 @@ const background = () => docLight(B65.W, B65.H, rect(0, 0, B65.W, B65.H, "#CFE0E
 // Q3 thẻ xếp (vuông): cùng vùng đất, mỗi thẻ thêm một thứ.
 function items(kind) {
   const { W, H } = SQ;
-  const o = { climate: { plants: false, grazers: 0 }, plants: { plants: true, grazers: 0, sunK: 0.8 }, grazers: { plants: true, grazers: 2, sunK: 0.8 }, hunters: { plants: true, grazers: 2, hunter: true, sunK: 0.8 } }[kind];
+  const o = { climate: { plants: false, grazers: 0 }, plants: { plants: true, grazers: 0, sunK: 0.8 }, grazers: { plants: true, grazers: 2, sunK: 0.8 }, biome: { plants: true, grazers: 2, hunter: true, sunK: 0.8 } }[kind];
   return docLight(W, H, lifeLadder(0, 0, W, H, o), { seed: 3 });
 }
 
@@ -134,7 +134,7 @@ await run([
   ...["colder", "hotter", "same"].map((k) => [`${L}.learn.read.read_think_${k}`, () => think(k)]),
   ...["cloud", "ice", "grass", "rock", "bushes"].map((k) => [`${L}.arrange.arrange_${k}`, () => arrange(k)]),
   [`${L}.arrange.background_image`, background],
-  ...["climate", "plants", "grazers", "hunters"].map((k) => [`${L}.q3.q3_${k}`, () => items(k)]),
+  ...["climate", "plants", "grazers", "biome"].map((k) => [`${L}.q3.q3_${k}`, () => items(k)]),
   ...["change", "warmer", "same", "forest_top", "top_rain"].map((k) => [`${L}.q4.q4_${k}`, () => q4(k)]),
   [`${L}.q5`, q5],
   ...["desert", "rainforest", "conifer", "tundra"].map((k) => [`${L}.q5.q5_${k}`, () => q5opt(k)]),

@@ -153,29 +153,29 @@
     "q1.q1_rain_shadow": {
       "same_as": "learn.read.read_p2"
     },
-    "q1.q1_glacier": {
+    "q1.q1_polar_desert": {
       "own": {
-        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q1.q1_glacier.jpg",
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q1.q1_polar_desert.jpg",
         "method": "drawn"
       },
-      "title": "A river of ice between grey mountains",
-      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+      "title": "A flat white ice plain under a pale sky",
+      "note": "SK-138 (designer 08/12, lô 4): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (bộ mảnh kit14/kit57). Thay thẻ sông băng. Khung ngang 3:2 như thẻ q1_rain_shadow."
     },
-    "q1.q1_valley": {
+    "q1.q1_monsoon": {
       "own": {
-        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q1.q1_valley.jpg",
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q1.q1_monsoon.jpg",
         "method": "drawn"
       },
-      "title": "A green valley with a stream between hills",
-      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+      "title": "Wind blowing in from the sea over the land",
+      "note": "SK-138 (designer 08/12, lô 4): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (bộ mảnh kit14/kit57). Thay thẻ thung lũng. Khác w1 (không mưa, đất trung tính, một dải gió dày)."
     },
-    "q1.q1_canyon": {
+    "q1.q1_climate_zone": {
       "own": {
-        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q1.q1_canyon.jpg",
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q1.q1_climate_zone.jpg",
         "method": "drawn"
       },
-      "title": "A deep, red canyon with a thin river below",
-      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+      "title": "A globe with three bands of different colours",
+      "note": "SK-138 (designer 08/12, lô 4): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (bộ mảnh kit14/kit57). Thay thẻ hẻm núi. Vòm quả cầu ba dải (ôn hoà, khô, nhiệt đới), không châu lục."
     },
     "q2": {
       "same_as": "learn.read.read_p4"
@@ -207,13 +207,13 @@
       "title": "The middle band of a globe under rain clouds",
       "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
     },
-    "q3.q3_trees": {
+    "q3.q3_climbing": {
       "own": {
-        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q3.q3_trees.jpg",
+        "file": "content/images/own/khi-hau-tren-trai-dat/sa-mac-hinh-thanh.q3.q3_climbing.jpg",
         "method": "drawn"
       },
-      "title": "A thick forest of tall green trees",
-      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (mẫu riêng ở kit57.mjs)."
+      "title": "Thick wind climbing a hill under a raining cloud",
+      "note": "SK-138 (designer 08/12, lô 4): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai5.mjs (bộ mảnh kit14/kit57). Thay lựa chọn rừng cây."
     },
     "q3.q3_sea_wind": {
       "own": {

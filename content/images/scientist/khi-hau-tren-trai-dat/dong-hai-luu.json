@@ -265,13 +265,13 @@
       "title": "A wave curling over with white foam",
       "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
     },
-    "q2.q2_tide": {
+    "q2.q2_cold_current": {
       "own": {
-        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q2.q2_tide.jpg",
+        "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q2.q2_cold_current.jpg",
         "method": "drawn"
       },
-      "title": "A beach with a high and a low water line",
-      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
+      "title": "A cold, dark band of water along the sea surface",
+      "note": "SK-138 (designer 08/12, lô 4): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (bộ mảnh kit14/kit57). Thay thẻ thuỷ triều. Khung vuông như q2_warm_current, q2_wave."
     },
     "q3": {
       "own": {
@@ -297,7 +297,7 @@
         "file": "content/images/own/khi-hau-tren-trai-dat/dong-hai-luu.q4.q4_cold.jpg",
         "method": "drawn"
       },
-      "title": "A cold band of water along a dry, sunny coast",
+      "title": "A cold, dark band of sea beside a desert shore",
       "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai6.mjs (mẫu riêng ở kit57.mjs)."
     },
     "q4.q4_seeds": {

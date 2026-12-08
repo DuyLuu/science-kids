@@ -12,16 +12,16 @@
       "same_as": "arrange_desert",
       "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
     },
-    "w2.w2_glacier": {
-      "same_as": "q1_glacier",
+    "w2.w2_polar_desert": {
+      "same_as": "q1_polar_desert",
       "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
     },
-    "w2.w2_valley": {
-      "same_as": "q1_valley",
+    "w2.w2_monsoon": {
+      "same_as": "q1_monsoon",
       "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
     },
-    "w2.w2_canyon": {
-      "same_as": "q1_canyon",
+    "w2.w2_climate_zone": {
+      "same_as": "q1_climate_zone",
       "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
     },
     "w3": {
@@ -184,37 +184,12 @@
     "q2.q2_tundra": {
       "same_as": "learn.read.read_p3"
     },
-    "q2.q2_savanna": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Serengeti_-_plains.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Serengeti_-_plains.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Serengeti - plains",
-      "author": "tommorphy",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.125,
-        "top": 0,
-        "width": 0.75,
-        "height": 1
-      },
-      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 2.0. Đồng cỏ Serengeti mùa khô, cây keo tán dẹt, trời xanh; không người, không xe, không con vật làm chủ thể. Khác ảnh Masai Mara của Explorer. Cắt vuông."
+    "q2.q2_polar_desert": {
+      "same_as": "learn.read.read_p5",
+      "lesson": "khi-hau-tren-trai-dat/sa-mac-hinh-thanh"
     },
-    "q2.q2_rainforest": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1336_Rainforest_Canopy.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/CSIRO_ScienceImage_1336_Rainforest_Canopy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "CSIRO ScienceImage 1336 Rainforest Canopy",
-      "author": "Robert Kerton, CSIRO",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.16,
-        "top": 0,
-        "width": 0.678,
-        "height": 1
-      },
-      "note": "SK-105 (designer 2, 03/12 lượt 7): đã mở trang gốc, CC BY 3.0 (CSIRO). Tán rừng mưa xanh rậm nhìn từ trên cao; khác ảnh bên trong rừng read_p2, khác ảnh rừng mưa bài 1 và thẻ amazon_rainforest. Cắt vuông."
+    "q2.q2_conifer": {
+      "same_as": "vocab.conifer"
     },
     "q2.q2_cloud_forest": {
       "source": "Wikimedia Commons",
@@ -259,13 +234,13 @@
       "title": "Two antelopes grazing on the grass",
       "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
     },
-    "q3.q3_hunters": {
+    "q3.q3_biome": {
       "own": {
-        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q3.q3_hunters.jpg",
+        "file": "content/images/own/khi-hau-tren-trai-dat/khi-hau-va-su-song.q3.q3_biome.jpg",
         "method": "drawn"
       },
-      "title": "A big cat watching the antelopes from the grass",
-      "note": "SK-105 (designer 2, 04/12 lượt 7): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (mẫu riêng ở kit57.mjs)."
+      "title": "A grassland with plants and animals living together",
+      "note": "SK-138 (designer 08/12, lô 4): giấy cắt style E, design/illustrations/khi-hau-tren-trai-dat/bai7.mjs (bộ mảnh kit14/kit57). Hình thẻ q3_hunters cũ giữ nguyên (đã có Mặt Trời, mây mưa nhỏ, báo, hai linh dương), đổi khoá và chữ."
     },
     "q4": {
       "same_as": "learn.read.read_p4"

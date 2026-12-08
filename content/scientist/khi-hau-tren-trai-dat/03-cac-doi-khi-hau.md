@@ -24,14 +24,16 @@ vi: Em mô tả được các đới khí hậu chính của Trái Đất và gi
 > Ranh giới (`_topic.md`): Explorer *Những nơi sống trên Trái Đất* đã gọi tên nơi sống; bài này xếp chúng vào đới. Vì sao sa mạc hình thành (bài 5) và dòng hải lưu (bài 6) chỉ nhắc một câu. Bài 2 đã dạy vĩ độ: dùng lại, không in đậm.
 
 ## Ý chính
-1.en: Scientists sort climates into five zones: tropical, dry, temperate, cold and polar.
-1.vi: Các nhà khoa học xếp khí hậu thành năm đới: nhiệt đới, khô, ôn hoà, lạnh và cực.
-2.en: Climate zones form rough bands from the equator to the poles.
-2.vi: Các đới khí hậu xếp thành những dải gần đều từ xích đạo tới hai cực.
-3.en: Mountains, seas and winds can change a place's climate within a zone.
-3.vi: Núi, biển và gió có thể làm khí hậu của một nơi khác đi ngay trong một đới.
-> Từ cụ thể tới trừu tượng: tên năm đới → cách các đới xếp trên quả cầu → ngoại lệ của quy luật. Câu EN mười hai, mười một, mười hai từ.
-> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay, máy kiểm lại): ý một ↔ đoạn một (scientist, sort, climate, five, zone); ý hai ↔ đoạn ba (zone, form, rough, band, equator); ý ba ↔ đoạn năm (mountain, sea, wind, change, place, climate). Ý hai chung với câu đầu đoạn một hai từ (climate, zone), ít hơn đoạn ba. Đoạn hai, bốn không ghép ý chính.
+1.en: Earth's climates sort into five zones, from hot and wet to icy.
+1.vi: Khí hậu Trái Đất xếp thành năm đới, từ nóng ẩm tới băng giá.
+2.en: Zones line up in order from the equator to the poles.
+2.vi: Các đới xếp theo thứ tự từ xích đạo tới hai cực.
+3.en: Mountains and seas can bend a zone's climate.
+3.vi: Núi và biển có thể làm khí hậu của một đới lệch đi.
+> K1–K16 (SK-138, 08/12): bậc viết lại chữ (nặng trượt: K1, K3, K5, K8, K10; không bỏ thuật ngữ đang ở Chơi, giữ thứ tự đoạn, Chơi, ảnh); trước trượt 9/16 (K1, K3, K5, K8, K10, K11, K13, K14, K15) → sau 0/16; K14 = 4 (climate zone, tropical, temperate, altitude); máy 5 / thật 4: nhãn "Temperate: mild" (thẻ `arrange_temperate`) bị máy đếm riêng, trùng gốc `temperate`; giữ nhãn vì "mild" giải nghĩa cho bé; pm nhận ở mức bài 08/12, không thêm vào danh sách chung. Nhận ở mức bài (tên nơi sống, địa danh, không core, Quiz không hỏi như khái niệm): polar (như "polar bear"), rainforest, savanna, Sahara, dry zone, cold zone. Bỏ chữ "desert" (K14: câu q4 nói "dry zone").
+> Soát K5, K8, K10, K13: K5 trục dưới `## Đọc`, câu hỏi dẫn ở đoạn ba ("So how do zones line up from equator to poles?"), đoạn năm trả lời trục (quy luật và điều làm lệch nó), từ nối So (đoạn ba, năm), Then, Next. K8 ba ý 11·10·8 từ, không thuật ngữ nào, không dạng "X is called Y". K10 q2 chỉ hỏi hè ấm, đông mát, bốn mùa (đoạn ba), q3 chỉ hỏi mùa đông dài nhiều tuyết (đoạn ba), q5 theo đoạn bốn; không còn sương giá, lá rụng, rừng thông, "không khí giá buốt giữ ít nước". K13 mọi `explanation_*` có so/because; mọi câu EN ≤ 15 từ (đếm tay).
+> Từ cụ thể tới trừu tượng: nơi nóng ẩm và nơi băng giá bé biết → năm đới theo thứ tự trên quả cầu → núi, biển làm lệch quy luật.
+> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay, máy kiểm lại): ý một ↔ đoạn một (earth, hot, wet, icy; "Earth has hot, wet places and icy places, with many in between."); ý hai ↔ đoạn ba (zone, line, equator, pole; "So how do zones line up from equator to poles?"); ý ba ↔ đoạn năm (mountain, sea, bend; "Mountains and seas can bend the pattern."). Giữ ghép [1, 3, 5] của `KeyPointPicturesTests`. Đoạn hai, bốn không ghép ý chính.
 
 ## Khởi động
 
@@ -69,12 +71,12 @@ recall_from.lesson: khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau
 prompt.en: On a climate graph, what do the blue bars show?
 prompt.vi: Trên biểu đồ khí hậu, các cột xanh lam cho biết điều gì?
 image.brief: Dùng lại hình `read_p4`.
-image.alt.en: Three climate graphs: rainforest, desert and polar
-image.alt.vi: Ba biểu đồ khí hậu: rừng mưa, sa mạc và vùng cực
+image.alt.en: Three climate graphs: tropical, dry and polar
+image.alt.vi: Ba biểu đồ khí hậu: nhiệt đới, khô và vùng cực
 hint.en: Remember the two rows of bars and what each one measures.
 hint.vi: Em nhớ lại hai hàng cột và mỗi hàng đo điều gì.
-explanation_correct.en: Yes. Tall blue bars mean wet months; short ones mean dry months.
-explanation_correct.vi: Đúng rồi. Cột xanh lam cao là tháng mưa nhiều; cột thấp là tháng khô.
+explanation_correct.en: Yes. Blue bars show rain, so tall ones mean wet months.
+explanation_correct.vi: Đúng rồi. Cột xanh lam cho biết mưa, nên cột cao là tháng mưa nhiều.
 explanation_wrong.en: The answer is how much rain falls each month. Orange bars show warmth.
 explanation_wrong.vi: Đáp án là lượng mưa mỗi tháng. Cột cam cho biết độ ấm.
 > Bốn lựa chọn giấy cắt cùng khung dọc 4:5, cùng nền kem. Hình câu hỏi là hình đoạn bốn (không phải lựa chọn); app ẩn.
@@ -119,10 +121,11 @@ image.alt.vi: Một hàng ô bầu trời nắng
 
 ## Đọc
 
-> Năm đoạn, hai trăm hai mươi mốt từ EN (đếm tay 03/12: bốn mươi lăm, bốn mươi sáu, bốn mươi lăm, bốn mươi mốt, bốn mươi bốn), mỗi câu tối đa mười ba từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 250 · 245 · 260 · 215 · 255, dài nhất đoạn ba khoảng hai trăm sáu mươi. VI khoảng 250 · 205 · 265 · 215 · 250, dài nhất đoạn ba khoảng hai trăm sáu mươi lăm. Dưới mức 290 / 270. Máy đếm lại.
-> Mạch: các nhà khoa học xếp khí hậu thành năm đới → đới nhiệt đới (rừng mưa, xa-van có mùa mưa, mùa khô) → đi xa xích đạo các đới thành dải: khô, ôn hoà, lạnh, cực → biểu đồ khí hậu của ba đới → núi, biển, gió làm lệch dải (bác ý sai).
+> Câu hỏi trục: What pattern do climates follow, and what bends it? · Khí hậu xếp theo quy luật nào, và điều gì làm lệch quy luật ấy?
+> Viết lại 08/12 (SK-138, nháp AI). Năm đoạn, một trăm chín mươi tám từ EN (đếm tay: bốn mươi hai, bốn mươi bảy, bốn mươi, bốn mươi mốt, bốn mươi tám), mỗi câu tối đa mười hai từ (đoạn ba câu "Next come four seasons..." mười hai từ). Ký tự EN (bỏ `**`, đếm tay): khoảng 233 · 236 · 243 · 205 · 248; VI khoảng 228 · 235 · 233 · 215 · 252. Đoạn năm là đoạn sát nhất; dev đo lại, nếu tràn thì bỏ câu "Seaside places…".
+> Mạch: nơi nóng ẩm và nơi băng giá, các nhà khoa học xếp thành năm đới → đới nhiệt đới (bắt đầu từ xích đạo, rừng mưa, xa-van) → các đới xếp thứ tự: khô, ôn hoà, lạnh, cực → biểu đồ khí hậu ba đới → trả lời trục: các đới là quy luật; núi, biển làm lệch quy luật.
 > Dừng lại nghĩ sau đoạn bốn: núi gần xích đạo có gì trên đỉnh; đoạn năm trả lời. Không chấm (D6).
-> Từ in đậm: climate zones (đoạn một), tropical (đoạn hai), temperate (đoạn ba), altitude (đoạn năm).
+> Từ in đậm: climate zones (đoạn một), tropical (đoạn hai), temperate (đoạn ba), altitude (đoạn năm). Không in đậm `polar`, `dry`, `cold`.
 > Hình: hai ảnh thật (xa-van, núi tuyết gần xích đạo) và ba hình giấy cắt (quả cầu năm dải, năm cảnh liền nhau, ba biểu đồ).
 
 ### read
@@ -134,16 +137,16 @@ stop.question.en: Mount Kilimanjaro is very close to the equator. What is at its
 stop.question.vi: Núi Ki-li-man-gia-rô ở rất gần xích đạo. Trên đỉnh núi có gì?
 
 #### paragraph read_p1
-text.en: Scientists sort Earth's climates into five main **climate zones**. Each zone has its own pattern of temperature and rain through the year. Places in the same zone can be far apart, yet feel alike. A rainforest in Brazil and one in the Congo share a climate.
-text.vi: Các nhà khoa học xếp khí hậu trên Trái Đất thành năm đới khí hậu chính. Mỗi đới có kiểu nhiệt độ và mưa riêng trong năm. Những nơi cùng một đới có thể ở rất xa nhau mà vẫn giống nhau. Rừng mưa ở Bra-xin và rừng mưa ở Công-gô có cùng một kiểu khí hậu.
+text.en: Earth has hot, wet places and icy places, with many in between. Scientists sort all these climates into five main **climate zones**. Each zone has its own pattern of warmth and rain. Places in the same zone can be far apart, yet feel alike.
+text.vi: Trái Đất có nơi nóng và ẩm, có nơi băng giá, và nhiều nơi ở giữa. Các nhà khoa học xếp mọi khí hậu ấy thành năm đới khí hậu chính. Mỗi đới có kiểu ấm và mưa riêng. Những nơi cùng một đới có thể ở rất xa nhau mà vẫn giống nhau.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2 (khung đọc): quả cầu giấy cắt theo bộ mảnh chung (biển xanh, mảng đất tròn méo không giống châu lục thật) ở giữa khung, năm dải đới tượng trưng vắt ngang theo bộ màu đới chung (`_topic.md`): xanh lục đậm ở giữa, vàng cát, xanh lá non, xanh rêu thẫm, trắng xanh nhạt ở hai đầu; xích đạo là dải kem mảnh. Không đường bờ biển thật, không lưới kinh vĩ, không chữ, không mũi tên. Từ khoá tìm ảnh (EN): globe climate zone bands illustration
 image.alt.en: A globe striped with five coloured climate bands
 image.alt.vi: Quả cầu có năm dải màu đới khí hậu
 > [CẦN KIỂM] Năm nhóm khí hậu chính theo cách chia Köppen: nhiệt đới, khô, ôn hoà, lục địa (lạnh), cực. Tên VI "đới lạnh" cho nhóm lục địa là cách gọi đơn giản cho trẻ; người duyệt chuyên môn xem. Nguồn (chưa mở): Met Office, "Climate zones"; NOAA, "Köppen climate classification".
 
 #### paragraph read_p2
-text.en: The **tropical** zone lies near the equator. It is hot all year, and many places get heavy rain. Rainforests grow in the wettest parts. Other tropical places have a rainy season and a dry season. The African savanna and much of India are like this.
-text.vi: Đới nhiệt đới nằm gần xích đạo. Ở đó nóng quanh năm, và nhiều nơi mưa rất nhiều. Rừng mưa mọc ở những nơi ẩm ướt nhất. Những nơi nhiệt đới khác có mùa mưa và mùa khô. Xa-van châu Phi và phần lớn Ấn Độ là như vậy.
+text.en: Start at the equator, where the Sun is high. Near it, places are hot all year, and often wet. We call this band the **tropical** zone. Rainforests grow in the wettest parts. Others have a rainy and a dry season, like the African savanna.
+text.vi: Hãy bắt đầu từ xích đạo, nơi Mặt Trời ở cao. Gần đó, các nơi nóng quanh năm và thường mưa nhiều. Ta gọi dải này là đới nhiệt đới. Rừng mưa mọc ở những nơi ẩm ướt nhất. Nơi khác có mùa mưa và mùa khô, như xa-van châu Phi.
 image.brief: [ảnh] Xa-van châu Phi: cỏ xanh, vài cây keo tán bằng (Commons CC0, CC BY; hoặc ảnh cơ quan nhà nước phạm vi công cộng); không người, không xe, không con vật làm chủ thể, không chữ. Ảnh đã chọn: xa-van Kenya, đồi xanh, không thấy mây mưa nên alt không nói mây mưa. Từ khoá tìm ảnh (EN): African savanna acacia green grass
 image.alt.en: Green savanna with flat-topped acacia trees
 image.alt.vi: Xa-van xanh có những cây keo tán bằng
@@ -152,19 +155,20 @@ fact.vi: Rừng mưa chỉ phủ một phần nhỏ đất liền. Vậy mà hơ
 > [CẦN KIỂM] Rừng mưa nhiệt đới phủ khoảng sáu phần trăm diện tích đất liền nhưng là nơi sống của hơn một nửa số loài trên cạn. Nguồn (chưa mở): NASA Earth Observatory, "Tropical Rainforest"; Smithsonian, "Tropical rainforests". `fact` không trùng `fact` thẻ thưởng.
 
 #### paragraph read_p3
-text.en: Moving away from the equator, the zones form rough bands. First come dry zones with big deserts, like the Sahara. Next are **temperate** zones, with warm summers and cool winters. Further out are cold zones with long, snowy winters. Last come the icy polar zones.
-text.vi: Đi xa dần khỏi xích đạo, các đới xếp thành những dải gần đều. Trước tiên là các đới khô có sa mạc lớn, như Xa-ha-ra. Tiếp theo là các đới ôn hoà, mùa hè ấm và mùa đông mát. Xa hơn nữa là các đới lạnh, mùa đông dài và nhiều tuyết. Cuối cùng là các đới cực băng giá.
+text.en: So how do zones line up from equator to poles? First come dry zones, like the Sahara. Next come four seasons, warm summers and cool winters: the **temperate** zones. Then come cold zones, with long, snowy winters. Last are the icy polar zones.
+text.vi: Vậy các đới xếp thế nào, từ xích đạo tới hai cực? Trước tiên là các đới khô, như Xa-ha-ra. Kế đó là bốn mùa, hè ấm và đông mát: các đới ôn hoà. Rồi tới các đới lạnh, mùa đông dài nhiều tuyết. Cuối cùng là các đới cực băng giá.
+> Câu "Next come four seasons, warm summers and cool winters: the temperate zones." mười hai từ, một đồng vị ngữ (tả ý rồi mới tên, K3).
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2: một dải cảnh liền nhau từ trái sang phải, chuyển dần không đường ranh gắt: rừng mưa xanh lục đậm → đồi cát vàng → đồng cỏ và cây lá rộng xanh lá non → rừng thông phủ tuyết xanh rêu thẫm → băng trắng xanh. Màu theo bộ màu đới chung. Chủ thể trong vùng an toàn giữa. Không mũi tên, không chữ, không bản đồ. Từ khoá tìm ảnh (EN): rainforest to polar ice landscape strip illustration
 image.alt.en: Five landscapes in a row, from rainforest to ice
 image.alt.vi: Năm cảnh nối nhau, từ rừng mưa tới băng tuyết
 > [CẦN KIỂM] Đây là cách đơn giản hoá: dải sa mạc cận nhiệt khoảng mười lăm tới ba mươi lăm độ vĩ; đới ôn hoà khoảng ba mươi lăm tới năm mươi lăm độ; đới lạnh (lục địa) chủ yếu ở bán cầu bắc, vì bán cầu nam ít đất liền ở vĩ độ đó; đới cực quanh hai cực. Nguồn (chưa mở): NOAA, "Köppen climate classification"; Met Office, "Climate zones". Vì sao sa mạc nằm ở đó là của bài 5.
 
 #### paragraph read_p4
-text.en: Climate graphs show how zones differ. A rainforest graph has tall orange bars and tall blue bars all year. A desert graph has tall orange bars but tiny blue bars. A polar graph has short orange bars all year.
-text.vi: Biểu đồ khí hậu cho thấy các đới khác nhau thế nào. Biểu đồ rừng mưa có cột cam cao và cột xanh lam cao quanh năm. Biểu đồ sa mạc có cột cam cao nhưng cột xanh lam rất thấp. Biểu đồ vùng cực có cột cam thấp quanh năm.
+text.en: Climate graphs show how zones differ. A tropical graph has tall orange bars and tall blue bars. A dry graph has tall orange bars but tiny blue bars. Little rain falls. A polar graph has short orange bars all year.
+text.vi: Biểu đồ khí hậu cho thấy các đới khác nhau thế nào. Biểu đồ nhiệt đới có cột cam cao và cột xanh lam cao. Biểu đồ đới khô có cột cam cao nhưng cột xanh lam rất thấp. Rất ít mưa rơi. Biểu đồ vùng cực có cột cam thấp quanh năm.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2: ba biểu đồ khí hậu giấy cắt nhỏ (Quy ước hình) đứng cạnh nhau, mỗi biểu đồ có một hình cảnh nhỏ phía trên (một cây rừng mưa, một đụn cát, một tảng băng). Số liệu gợi ý: Ma-nau (rừng mưa), Cai-rô (sa mạc), một trạm ven biển Nam Cực hay Bắc Cực (vùng cực). Cùng thang chiều cao, cùng vạch đáy với biểu đồ bài 1. Không chữ, không số. Từ khoá tìm ảnh (EN): three climate graphs comparison illustration
-image.alt.en: Three climate graphs: rainforest, desert and polar
-image.alt.vi: Ba biểu đồ khí hậu: rừng mưa, sa mạc và vùng cực
+image.alt.en: Three climate graphs: tropical, dry and polar
+image.alt.vi: Ba biểu đồ khí hậu: nhiệt đới, khô và vùng cực
 > [CẦN KIỂM] Ma-nau: khoảng hai mươi bảy độ C mọi tháng, mưa nhiều (mùa khô ngắn, ít mưa hơn vào khoảng tháng Tám); Cai-rô: khoảng mười bốn tới hai mươi tám độ C, mưa gần như không có; trạm vùng cực: dưới không độ phần lớn năm. Nguồn (chưa mở): WMO, "World Weather Information Service"; Met Office, "Climate tables". Chữ cho trẻ nói "tall blue bars all year" cho rừng mưa là đơn giản hoá; người duyệt xem.
 
 #### think read_think_snow
@@ -190,8 +194,8 @@ image.alt.vi: Cùng ngọn núi, trên đỉnh là cát
 > Ba hình là kết quả, không chấm; đoạn năm trả lời. Câu hỏi hai câu, tám và năm từ; lựa chọn dài nhất hai từ.
 
 #### paragraph read_p5
-text.en: Mountains, seas and winds can change a place's climate. The higher the **altitude**, the colder the air. So tall mountains near the equator can have snow. Places by the sea have milder winters than places far inland. Zones are a pattern, not a perfect rule.
-text.vi: Núi, biển và gió có thể làm khí hậu của một nơi khác đi. Càng lên cao, không khí càng lạnh. Vì vậy núi cao gần xích đạo vẫn có thể có tuyết. Nơi gần biển có mùa đông dịu hơn nơi sâu trong đất liền. Các đới là một quy luật chung, không phải luật hoàn hảo.
+text.en: Mountains and seas can bend the pattern. Higher up, the air is colder. That height is the **altitude**. So tall mountains near the equator can have snow. Seaside places have milder winters than inland ones. Zones are a pattern, not a perfect rule.
+text.vi: Núi và biển có thể làm lệch quy luật ấy. Lên cao hơn, không khí lạnh hơn. Chiều cao ấy gọi là độ cao. Vì vậy núi cao gần xích đạo vẫn có thể có tuyết. Ven biển, mùa đông dịu hơn trong đất liền. Các đới là quy luật chung, không hoàn hảo.
 image.brief: [ảnh] Một ngọn núi lửa phủ tuyết gần xích đạo (ví dụ Cô-tô-pa-xi hay Chim-bô-ra-xô ở Ê-cu-a-đo), trời xanh (Commons CC0, CC BY; **không** CC BY-SA); khác ảnh thẻ thưởng Ki-li-man-gia-rô. Ảnh đã chọn: Cô-tô-pa-xi, chân núi là đồng khô, không xanh, nên alt nói "đất khô". Không người, không nhà, không đường, không chữ. Từ khoá tìm ảnh (EN): Cotopaxi snow volcano
 image.alt.en: A snowy volcano near the equator, above dry land
 image.alt.vi: Núi lửa phủ tuyết gần xích đạo, chân núi là đất khô
@@ -273,8 +277,8 @@ label.vi: Đới khô: rất ít mưa
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: đồi cát vàng và vài bụi cỏ khô, trời xanh không mây. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sand dunes dry bushes illustration
 image.alt.en: Sand dunes with a few dry bushes
 image.alt.vi: Đồi cát với vài bụi cỏ khô
-feedback.en: Big deserts lie just outside the hot, wet lands of the equator.
-feedback.vi: Những sa mạc lớn nằm ngay bên ngoài vùng nóng ẩm quanh xích đạo.
+feedback.en: Dry zones come right after the hot, wet zone at the equator.
+feedback.vi: Các đới khô đứng ngay sau đới nóng ẩm ở xích đạo.
 
 #### card arrange_tropical
 label.en: Tropical: hot and wet
@@ -308,10 +312,11 @@ sentence.vi: Rừng mưa nóng ẩm mọc ở đới {1}, gần xích đạo.
 answers: q1_tropical
 hint.en: Think about the zone that is hot all year.
 hint.vi: Em nghĩ tới đới nóng quanh năm.
-explanation_correct.en: Yes. The tropical zone is hot all year, and its wettest parts grow rainforests.
-explanation_correct.vi: Đúng rồi. Đới nhiệt đới nóng quanh năm, và nơi ẩm nhất có rừng mưa.
-explanation_wrong.en: The word is tropical. That zone lies near the equator and is hot all year.
-explanation_wrong.vi: Từ cần điền là nhiệt đới. Đới đó nằm gần xích đạo và nóng quanh năm.
+explanation_correct.en: Yes. The tropical zone is hot and wet, so rainforests grow in its wettest parts.
+explanation_correct.vi: Đúng rồi. Đới nhiệt đới nóng và ẩm, nên rừng mưa mọc ở nơi ẩm nhất.
+explanation_wrong.en: The word is tropical. That zone is near the equator, so it is hot all year.
+explanation_wrong.vi: Từ cần điền là nhiệt đới. Đới đó nằm gần xích đạo, nên nóng quanh năm.
+> Soát K10: dựa trên đoạn 2 (tropical, rainforests grow in the wettest parts).
 > Câu Từ mới (SK-047), DOK 1 (nhớ lại đoạn hai): ô trống là từ core `tropical`. Câu không chứa gốc từ. Bốn thẻ là tính từ chỉ đới, cùng giấy cắt khung thẻ từ 4:3: cùng quả cầu giấy cắt, mỗi thẻ chỉ một dải sáng màu. Hình câu hỏi là ảnh đoạn hai; app ẩn.
 
 #### bank q1_tropical
@@ -324,8 +329,8 @@ image.alt.vi: Quả cầu có dải giữa sáng lên
 #### bank q1_temperate
 label.en: temperate
 label.vi: ôn hoà
-feedback.en: The temperate zone has cool winters. Rainforests need heat all year.
-feedback.vi: Đới ôn hoà có mùa đông mát. Rừng mưa cần nóng quanh năm.
+feedback.en: The temperate zone has cool winters, so it is not hot all year.
+feedback.vi: Đới ôn hoà có mùa đông mát, nên không nóng quanh năm.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng quả cầu: chỉ hai dải ôn hoà (một ở mỗi bán cầu) sáng màu xanh lá non. Không chữ, không số. Từ khoá tìm ảnh (EN): globe temperate bands highlighted illustration
 image.alt.en: A globe with two middle-latitude bands lit up
 image.alt.vi: Quả cầu có hai dải ở vĩ độ giữa sáng lên
@@ -333,8 +338,8 @@ image.alt.vi: Quả cầu có hai dải ở vĩ độ giữa sáng lên
 #### bank q1_polar
 label.en: polar
 label.vi: cực
-feedback.en: The polar zone is icy. No rainforest could grow there.
-feedback.vi: Đới cực băng giá. Rừng mưa không thể mọc ở đó.
+feedback.en: The polar zone is icy, so it is not hot and wet.
+feedback.vi: Đới cực băng giá, nên không nóng và ẩm.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng quả cầu: chỉ hai chỏm ở hai cực sáng màu trắng xanh. Không chữ, không số. Từ khoá tìm ảnh (EN): globe polar caps highlighted illustration
 image.alt.en: A globe with its top and bottom caps lit up
 image.alt.vi: Quả cầu có hai chỏm trên và dưới sáng lên
@@ -342,8 +347,8 @@ image.alt.vi: Quả cầu có hai chỏm trên và dưới sáng lên
 #### bank q1_dry
 label.en: dry
 label.vi: khô
-feedback.en: The dry zone gets very little rain. Rainforests need lots of rain.
-feedback.vi: Đới khô rất ít mưa. Rừng mưa cần rất nhiều mưa.
+feedback.en: The dry zone gets very little rain, so it is not wet.
+feedback.vi: Đới khô rất ít mưa, nên không ẩm ướt.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng quả cầu: chỉ hai dải khô ở hai bên dải giữa sáng màu vàng cát. Không chữ, không số. Từ khoá tìm ảnh (EN): globe dry bands highlighted illustration
 image.alt.en: A globe with two sandy bands lit up
 image.alt.vi: Quả cầu có hai dải màu cát sáng lên
@@ -351,7 +356,7 @@ image.alt.vi: Quả cầu có hai dải màu cát sáng lên
 ### q2
 id: 3d888739-882b-4584-9bd9-3074e5d96d7e
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these would you find in a temperate zone?
 prompt.vi: Em sẽ gặp những điều nào ở một đới ôn hoà?
@@ -360,13 +365,13 @@ instruction.vi: Chọn tất cả đáp án đúng.
 image.brief: Dùng lại hình `arrange_temperate`.
 image.alt.en: Green meadow with broad-leaved trees
 image.alt.vi: Đồng cỏ xanh có cây lá rộng
-hint.en: Think about a place with four clear seasons.
-hint.vi: Em nghĩ tới một nơi có bốn mùa rõ rệt.
-explanation_correct.en: Yes. Temperate zones have warm summers, frosty winters and falling autumn leaves.
-explanation_correct.vi: Đúng rồi. Đới ôn hoà có hè ấm, đông có sương giá và lá rụng mùa thu.
-explanation_wrong.en: Warm summers, frosty winters and autumn leaves all belong to temperate zones.
-explanation_wrong.vi: Hè ấm, đông có sương giá và lá rụng mùa thu đều thuộc đới ôn hoà.
-> DOK 2: phân loại năm cảnh theo đới (đoạn ba). `multi_choice` ba đáp án đúng trong năm lựa chọn (`_topic.md`: bài 2 hai, bài 3 ba, bài 4 một). Ba đáp án đúng khác hẳn nhau (đồng hoa, cỏ sương giá, thảm lá). Năm lựa chọn ảnh thật cùng khung dọc 4:5. Hình câu hỏi là thẻ Chơi (không là lựa chọn câu nào); app ẩn.
+hint.en: Think about what changes through the year in mild places.
+hint.vi: Em nghĩ xem ở nơi khí hậu dịu, điều gì đổi theo từng thời gian trong năm.
+explanation_correct.en: Yes. Temperate zones have four seasons, so summers are warm and winters cool.
+explanation_correct.vi: Đúng rồi. Đới ôn hoà có bốn mùa, nên hè ấm và đông mát.
+explanation_wrong.en: Temperate zones have four seasons, with warm summers and cool winters.
+explanation_wrong.vi: Đới ôn hoà có bốn mùa, với hè ấm và đông mát.
+> Soát K10: dựa trên đoạn 3 ("four seasons, warm summers and cool winters: the temperate zones"; đới cực băng giá; đoạn 2 nóng quanh năm). Version 2: đổi nhãn hai lựa chọn đúng (sương giá, lá rụng không có trong đoạn đọc). DOK 2: phân loại năm cảnh theo đới (đoạn ba). `multi_choice` ba đáp án đúng trong năm lựa chọn (`_topic.md`: bài 2 hai, bài 3 ba, bài 4 một). Ba đáp án đúng khác hẳn nhau (đồng hoa, cỏ sương giá, thảm lá). Năm lựa chọn ảnh thật cùng khung dọc 4:5. Hình câu hỏi là thẻ Chơi (không là lựa chọn câu nào); app ẩn.
 
 #### option q2_summer
 correct: true
@@ -378,24 +383,24 @@ image.alt.vi: Đồng cỏ hoa dại trong một ngày hè
 
 #### option q2_frost
 correct: true
-label.en: Frosty winter mornings
-label.vi: Những buổi sáng mùa đông có sương giá
+label.en: Cool winter days
+label.vi: Những ngày đông mát
 image.brief: [ảnh] Cận cảnh lá cỏ phủ sương giá trắng buổi sáng mùa đông (Commons CC0, CC BY). Không người, không chữ. Từ khoá tìm ảnh (EN): frost on grass winter morning close-up
 image.alt.en: Grass covered in white frost
 image.alt.vi: Cỏ phủ sương giá trắng
 
 #### option q2_autumn
 correct: true
-label.en: Leaves falling in autumn
-label.vi: Lá rụng vào mùa thu
+label.en: Four seasons in a year
+label.vi: Bốn mùa trong một năm
 image.brief: [ảnh] Thảm lá vàng cam rụng trên nền rừng, vài lá đang rơi (Commons CC0, CC BY). Không người, không lối đi lát, không chữ. Từ khoá tìm ảnh (EN): autumn leaves on forest floor
 image.alt.en: Orange leaves covering a forest floor
 image.alt.vi: Lá cam phủ kín nền rừng
 
 #### option q2_ice
 correct: false
-feedback.en: Ice that lasts all year belongs to the polar zone.
-feedback.vi: Băng tồn tại quanh năm thuộc về đới cực.
+feedback.en: Ice that never melts fits the polar zone, so it is not temperate.
+feedback.vi: Băng không bao giờ tan hợp với đới cực, nên không phải ôn hoà.
 label.en: Ice that never melts
 label.vi: Băng không bao giờ tan
 image.brief: [ảnh] Một tấm băng dày trắng trải tới chân trời ở Grin-len hay Nam Cực (NASA, NOAA phạm vi công cộng). Không người, không trạm, không chữ. Từ khoá tìm ảnh (EN): ice sheet Greenland NASA
@@ -404,8 +409,8 @@ image.alt.vi: Một tấm băng dày trải ra rất xa
 
 #### option q2_hot
 correct: false
-feedback.en: Hot days in every month belong to the tropical zone.
-feedback.vi: Tháng nào cũng nóng là đặc điểm của đới nhiệt đới.
+feedback.en: Hot days in every month fit the tropical zone, not the temperate zone.
+feedback.vi: Tháng nào cũng nóng hợp với đới nhiệt đới, không phải đới ôn hoà.
 label.en: Hot days in every month
 label.vi: Tháng nào cũng có ngày nóng
 image.brief: [ảnh] Hàng dừa trên bãi cát nhiệt đới dưới nắng gắt, trời xanh (Commons CC0, CC BY). Không người, không ghế, không thuyền, không chữ. Từ khoá tìm ảnh (EN): palm trees tropical beach bright sun
@@ -415,20 +420,20 @@ image.alt.vi: Hàng dừa dưới bầu trời nắng gắt
 ### q3
 id: 89645aef-05a0-47c6-a142-8805a94ebb4d
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: A place has short, cool summers, long, snowy winters and pine forests. Which zone is it?
-prompt.vi: Một nơi có mùa hè ngắn và mát, mùa đông dài nhiều tuyết, và rừng thông. Nơi đó thuộc đới nào?
+prompt.en: A place has short, cool summers and long, snowy winters. Which zone is it?
+prompt.vi: Một nơi có mùa hè ngắn và mát, và mùa đông dài nhiều tuyết. Nơi đó thuộc đới nào?
 image.brief: Dùng lại hình `arrange_cold`.
 image.alt.en: Snowy pine forest under a grey sky
 image.alt.vi: Rừng thông phủ tuyết dưới trời xám
-hint.en: Think about where pine trees can survive long, snowy winters.
-hint.vi: Em nghĩ xem cây thông sống được qua mùa đông dài nhiều tuyết ở đâu.
-explanation_correct.en: Yes. The cold zone has long, snowy winters and huge pine forests.
-explanation_correct.vi: Đúng rồi. Đới lạnh có mùa đông dài nhiều tuyết và những rừng thông rộng lớn.
-explanation_wrong.en: The answer is the cold zone. It has long winters and pine forests.
-explanation_wrong.vi: Đáp án là đới lạnh. Nơi đó có mùa đông dài và rừng thông.
-> DOK 2: phân loại một nơi theo đặc điểm (đoạn ba). Câu hỏi hai câu, mười hai và bốn từ. Bốn lựa chọn ảnh thật cùng khung dọc 4:5, khác ảnh câu q2. Hình câu hỏi là thẻ Chơi; app ẩn.
+hint.en: Think about how long winter lasts and how warm summer gets.
+hint.vi: Em nghĩ xem mùa đông kéo dài bao lâu và mùa hè ấm tới mức nào.
+explanation_correct.en: Yes. Winters this long and snowy mean a cold zone, not a mild one.
+explanation_correct.vi: Đúng rồi. Mùa đông dài và nhiều tuyết nghĩa là đới lạnh, không phải đới dịu.
+explanation_wrong.en: The answer is the cold zone, because its winters are long and snowy.
+explanation_wrong.vi: Đáp án là đới lạnh, vì mùa đông ở đó dài và nhiều tuyết.
+> Soát K10: dựa trên đoạn 3 ("Then come cold zones, with long, snowy winters"). Version 2: bỏ "pine forests" khỏi câu hỏi (không có trong đoạn đọc). DOK 2: phân loại một nơi theo đặc điểm (đoạn ba). Câu hỏi hai câu, mười hai và bốn từ. Bốn lựa chọn ảnh thật cùng khung dọc 4:5, khác ảnh câu q2. Hình câu hỏi là thẻ Chơi; app ẩn.
 > [CẦN KIỂM] Rừng lá kim phương bắc (taiga) thuộc nhóm khí hậu lục địa cận cực. Nguồn (chưa mở): NASA Earth Observatory, "Boreal forest"; Met Office, "Climate zones".
 
 #### option q3_cold
@@ -441,8 +446,8 @@ image.alt.vi: Rừng thông phủ tuyết vào mùa đông
 
 #### option q3_polar
 correct: false
-feedback.en: The polar zone is too cold for forests to grow.
-feedback.vi: Đới cực quá lạnh, rừng không mọc được.
+feedback.en: The polar zone stays icy all year, so it has no cool summers.
+feedback.vi: Đới cực băng giá quanh năm, nên không có mùa hè mát.
 label.en: The polar zone
 label.vi: Đới cực
 image.brief: [ảnh] Những tảng băng trôi trên biển vùng cực xanh thẫm (NOAA, NASA phạm vi công cộng). Không người, không tàu, không chữ. Từ khoá tìm ảnh (EN): icebergs floating polar sea NOAA
@@ -451,8 +456,8 @@ image.alt.vi: Những tảng băng trôi trên biển lạnh sẫm màu
 
 #### option q3_temperate
 correct: false
-feedback.en: Temperate summers are warm, and the winters are not so long.
-feedback.vi: Đới ôn hoà có mùa hè ấm, và mùa đông không dài như vậy.
+feedback.en: Temperate summers are warm and winters cool, so this place does not fit.
+feedback.vi: Đới ôn hoà có hè ấm và đông mát, nên nơi này không hợp.
 label.en: The temperate zone
 label.vi: Đới ôn hoà
 image.brief: [ảnh] Rừng cây lá rộng xanh mướt mùa hè, nắng xuyên tán (Commons CC0, CC BY). Không người, không lối đi, không chữ. Từ khoá tìm ảnh (EN): green broadleaf forest summer
@@ -461,8 +466,8 @@ image.alt.vi: Khu rừng lá xanh mùa hè
 
 #### option q3_tropical
 correct: false
-feedback.en: The tropical zone is hot all year, with no snowy winter.
-feedback.vi: Đới nhiệt đới nóng quanh năm, không có mùa đông nhiều tuyết.
+feedback.en: The tropical zone is hot all year, so it has no snowy winter.
+feedback.vi: Đới nhiệt đới nóng quanh năm, nên không có mùa đông nhiều tuyết.
 label.en: The tropical zone
 label.vi: Đới nhiệt đới
 image.brief: [ảnh] Một con sông nâu chảy giữa rừng nhiệt đới rậm rạp, trời nắng (Commons CC0, CC BY); khác ảnh thẻ thưởng bài 2. Không người, không thuyền, không chữ. Từ khoá tìm ảnh (EN): river through tropical forest sunny
@@ -472,23 +477,23 @@ image.alt.vi: Dòng sông ấm uốn qua rừng nhiệt đới
 ### q4
 id: 3343be3e-029e-4467-9fa7-a9a85476f773
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: This climate graph shows a desert.
-prompt.vi: Biểu đồ khí hậu này là của một sa mạc.
+prompt.en: This climate graph shows a dry zone.
+prompt.vi: Biểu đồ khí hậu này là của một đới khô.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 4:3: biểu đồ khí hậu giấy cắt theo Quy ước hình (cùng thang với biểu đồ bài 1), số liệu gợi ý Cai-rô: mười hai cột cam cao (cao nhất ở giữa năm), mười hai cột xanh lam gần như không có, chỉ vài mẩu rất thấp ở các tháng đầu năm. Không chữ, không số, không biểu tượng cảnh (khác `read_p4`). Từ khoá tìm ảnh (EN): climate graph hot dry desert illustration
 image.alt.en: A climate graph with orange and blue bars
 image.alt.vi: Một biểu đồ khí hậu có cột cam và cột xanh lam
 answer: true
 hint.en: Look at how tall the blue bars are.
 hint.vi: Em nhìn xem các cột xanh lam cao tới đâu.
-explanation_correct.en: Yes. Tall orange bars and tiny blue bars mean hot and very dry.
-explanation_correct.vi: Đúng rồi. Cột cam cao và cột xanh lam rất thấp nghĩa là nóng và rất khô.
-explanation_wrong.en: It is true. Almost no blue bars means almost no rain: a desert.
-explanation_wrong.vi: Câu này đúng. Gần như không có cột xanh lam nghĩa là gần như không mưa: một sa mạc.
-feedback_false.en: The tiny blue bars show almost no rain. That is a desert.
-feedback_false.vi: Cột xanh lam rất thấp cho thấy gần như không mưa. Đó là sa mạc.
-> DOK 2: đọc biểu đồ khí hậu (kỹ năng của chủ đề). `alt` không nói "sa mạc" hay "khô" để không lộ đáp án.
+explanation_correct.en: Yes. Tiny blue bars mean very little rain, so this is a dry zone.
+explanation_correct.vi: Đúng rồi. Cột xanh lam rất thấp nghĩa là rất ít mưa, nên đây là đới khô.
+explanation_wrong.en: It is true. Almost no blue bars means almost no rain, so it is dry.
+explanation_wrong.vi: Câu này đúng. Gần như không có cột xanh lam nghĩa là gần như không mưa, nên đó là đới khô.
+feedback_false.en: The tiny blue bars show almost no rain, so this is a dry zone.
+feedback_false.vi: Cột xanh lam rất thấp cho thấy gần như không mưa, nên đây là đới khô.
+> Soát K10: dựa trên đoạn 4 ("A dry graph has tall orange bars but tiny blue bars"). Version 2: câu nói "dry zone" thay "desert" (K14). DOK 2: đọc biểu đồ khí hậu (kỹ năng của chủ đề). `alt` không nói "khô" để không lộ đáp án.
 > [CẦN KIỂM] Cai-rô: nhiệt độ trung bình tháng khoảng mười bốn độ C (tháng Một) tới hai mươi tám độ C (tháng Bảy), tổng lượng mưa cả năm khoảng hai mươi lăm mi-li-mét. Nguồn (chưa mở): WMO, "World Weather Information Service: Cairo".
 
 ### q5
@@ -503,12 +508,13 @@ image.alt.en: A globe striped with five coloured climate bands
 image.alt.vi: Quả cầu có năm dải màu đới khí hậu
 hint.en: Which bars tell you about warmth? Use those first.
 hint.vi: Hàng cột nào cho biết độ ấm? Em dùng hàng đó trước.
-explanation_correct.en: Yes. Cold all year means polar. Freezing air holds little water, so little snow falls.
-explanation_correct.vi: Đúng rồi. Lạnh quanh năm là đới cực. Không khí giá buốt giữ được ít nước, nên tuyết rơi ít.
-explanation_wrong.en: The answer is the polar zone. Only it stays cold in every month.
-explanation_wrong.vi: Đáp án là đới cực. Chỉ đới đó lạnh ở mọi tháng.
+explanation_correct.en: Yes. Short orange bars all year mean cold all year, so it is polar.
+explanation_correct.vi: Đúng rồi. Cột cam thấp quanh năm nghĩa là lạnh quanh năm, nên đó là đới cực.
+explanation_wrong.en: The answer is the polar zone, because its orange bars are short all year.
+explanation_wrong.vi: Đáp án là đới cực, vì cột cam của nó thấp quanh năm.
+> Soát K10: dựa trên đoạn 4 ("A polar graph has short orange bars all year"); bỏ ý "không khí giá buốt giữ ít nước" (không có trong đoạn đọc).
 > DOK 3 "bằng chứng nào quyết định": cột xanh lam thấp dễ kéo bé về "đới khô"; bé phải dùng cột cam (đoạn bốn) để loại. Câu hỏi hai câu, mười hai và sáu từ. Bốn lựa chọn là bốn thẻ Chơi (giấy cắt, vuông 1:1 đặt vào khung lựa chọn 4:5); thẻ Chơi không nằm trong lượt nên mỗi hình hiện một lần. Hình câu hỏi app ẩn.
-> [CẦN KIỂM] Vùng cực rất ít mưa tuyết (nội địa Nam Cực là một sa mạc lạnh); không khí lạnh chứa ít hơi nước. Ý "sa mạc lạnh" là của bài 5; ở đây chỉ nói "little snow falls". Nguồn (chưa mở): NSIDC, "Antarctica climate"; NOAA, "Polar climate".
+> [CẦN KIỂM] Vùng cực rất ít mưa tuyết (nội địa Nam Cực là một sa mạc lạnh). Bài này không nói ý đó (bài 5 của chủ đề); câu hỏi chỉ dựa vào cột cam. Nguồn (chưa mở): NSIDC, "Antarctica climate"; NOAA, "Polar climate".
 
 #### option q5_polar
 correct: true
@@ -571,10 +577,11 @@ image.alt.en: A snowy volcano near the equator, above dry land
 image.alt.vi: Núi lửa phủ tuyết gần xích đạo, chân núi là đất khô
 hint.en: Think about a tall mountain and a seaside town.
 hint.vi: Em nghĩ tới một ngọn núi cao và một thị trấn ven biển.
-explanation_correct.en: Mountains, seas and winds change climates. Places at one latitude can be very different.
-explanation_correct.vi: Núi, biển và gió làm khí hậu khác đi. Những nơi cùng một vĩ độ có thể rất khác nhau.
-explanation_wrong.en: It is false. A snowy peak and a hot valley can share one latitude.
-explanation_wrong.vi: Câu này sai. Một đỉnh núi tuyết và một thung lũng nóng có thể cùng một vĩ độ.
+explanation_correct.en: Mountains and seas bend the pattern, so places at one latitude can differ.
+explanation_correct.vi: Núi và biển làm lệch quy luật, nên những nơi cùng một vĩ độ có thể khác nhau.
+explanation_wrong.en: It is false. A snowy peak and a warm valley can share one latitude, because height matters.
+explanation_wrong.vi: Câu này sai. Một đỉnh núi tuyết và một thung lũng ấm có thể cùng một vĩ độ, vì độ cao có ảnh hưởng.
+> Soát K10: dựa trên đoạn 5 (núi, biển, độ cao); "latitude" đã học ở bài 2.
 feedback_true.en: Height and the sea can make two places at one latitude very different.
 feedback_true.vi: Độ cao và biển có thể làm hai nơi cùng vĩ độ rất khác nhau.
 > DOK 3: bắt lỗi lời Na (ý sai `same_latitude_same_climate`). Ảnh núi tuyết gần xích đạo là bằng chứng. `explanation_correct` đứng một mình (thẻ ôn), hai câu sáu và tám từ.
@@ -588,8 +595,8 @@ id: a691fb89-9747-403d-8ba0-9003f117567e
 type: open_response
 version: 1
 dok: 3
-prompt.en: Why do climate zones form bands from the equator to the poles?
-prompt.vi: Vì sao các đới khí hậu xếp thành dải từ xích đạo tới hai cực?
+prompt.en: Why do climate zones line up from the equator to the poles?
+prompt.vi: Vì sao các đới khí hậu xếp theo thứ tự từ xích đạo tới hai cực?
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 5:2: quả cầu giấy cắt có năm dải đới theo bộ màu chung ở bên phải; từ mép trái nhiều dải nắng vàng kem song song chiếu tới. Không vẽ Mặt Trời, không mũi tên, không chữ, không dấu hỏi. Từ khoá tìm ảnh (EN): striped globe parallel sunbeams illustration
 image.alt.en: A striped globe lit by parallel sunbeams
 image.alt.vi: Quả cầu có dải màu được nắng song song chiếu tới
@@ -615,7 +622,7 @@ text.vi: Các đới theo vĩ độ
 
 ## Từ vựng
 
-> Bốn từ core (climate zone, tropical, temperate, altitude; Scientist bốn tới năm), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core bài trước (`climate`, `latitude`) hay Explorer (`desert`).
+> Bốn từ core (climate zone, tropical, temperate, altitude; Scientist ba tới năm), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core bài trước (`climate`, `latitude`). SK-138: bỏ chữ `desert` khỏi bài (K14).
 
 ### climate_zone
 id: f373726e-1715-409f-8c68-31a7b3122b16
@@ -655,8 +662,8 @@ id: e5621e8a-3020-4f7b-9b20-82a84b17035e
 tier: core
 term.en: altitude
 term.vi: độ cao
-example.en: At a high altitude, the air is thin and cold.
-example.vi: Ở độ cao lớn, không khí loãng và lạnh.
+example.en: At a high altitude, the air is cold.
+example.vi: Ở độ cao lớn, không khí lạnh.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: A snowy volcano near the equator, above dry land
 image.alt.vi: Núi lửa phủ tuyết gần xích đạo, chân núi là đất khô
@@ -671,8 +678,8 @@ name.en: Mount Kilimanjaro
 name.vi: Núi Ki-li-man-gia-rô
 tag.en: Snow close to the equator
 tag.vi: Tuyết ở gần xích đạo
-fact.en: On the way up, you pass farms, cloud forest, bushes and rocky desert, then ice!
-fact.vi: Trên đường leo lên, em đi qua ruộng vườn, rừng mây mù, bụi cây, hoang mạc đá, rồi tới băng!
+fact.en: On the way up, you pass farms, cloud forest, bushes and bare rock, then ice!
+fact.vi: Trên đường leo lên, em đi qua ruộng vườn, rừng mây mù, bụi cây, đá trơ, rồi tới băng!
 image.brief: [ảnh] Núi Ki-li-man-gia-rô với đỉnh phủ tuyết nhô trên đồng cỏ khô hay xa-van (Commons CC0, CC BY, **không** CC BY-SA; hoặc NASA phạm vi công cộng), cắt vuông; khác ảnh Cô-tô-pa-xi của đoạn năm. Không người, không con vật làm chủ thể, không xe, không chữ. Ảnh đã chọn (Amboseli) có hai con đà điểu nhỏ ở xa, không làm chủ thể; chữ thẻ không nhắc con vật. Từ khoá tìm ảnh (EN): Kilimanjaro snowy summit savanna
 image.alt.en: A wide snowy mountain above dry grassland
 image.alt.vi: Ngọn núi rộng đỉnh phủ tuyết trên đồng cỏ khô
@@ -707,6 +714,7 @@ image.alt.vi: Ngọn núi rộng đỉnh phủ tuyết trên đồng cỏ khô
 - **Block và format:** Khởi động `true_false` (w1, ôn `khi-hau-tren-trai-dat/vi-sao-xich-dao-nong`), `single_choice` (w2, ôn `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`). Đọc: `read_passage` (năm đoạn, `stop.after: 4`, ba `think`, một `fact` ở đoạn hai, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `stack` (năm tầng, `fixed: arrange_s1`, bốn thẻ bé đặt, `background_image` năm trên sáu). Không thí nghiệm. Quiz: `fill_blank_bank` (bốn thẻ), `multi_choice` (năm lựa chọn, ba đúng), `single_choice` ×2, `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `kilimanjaro` (`common`, bộ `climates`).
 - **Tham chiếu:** `misconception: same_latitude_same_climate` (q6) → `_topic.md`. `recall_from.lesson`: bài 1, bài 2 chủ đề này (chạy `ids` theo thứ tự bài 1 → 2 → 3). w1 mượn hình `read_p3` bài 2.
 - **Bold nhiều chữ:** `**climate zones**` (đoạn một) trỏ từ `climate_zone` (`term.en` "climate zone", đuôi -s).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 45 · 46 · 45 · 41 · 44 = 221; câu Dừng lại nghĩ mười ba (hai câu); câu hỏi mở 12; câu mẫu 29; ý dài nhất 5. Câu EN dài nhất mười ba từ (đoạn bốn câu hai; câu q3, q5 câu một mười hai).
+- **Số từ (đếm tay, máy đếm lại; SK-138):** năm đoạn 42 · 47 · 40 · 41 · 48 = 218; câu Dừng lại nghĩ mười ba (hai câu); câu hỏi mở 12; câu mẫu 29; ý dài nhất 11. Câu đọc dài nhất mười hai từ.
+- **SK-138:** q2 version 2 (nhãn `q2_frost` thành "Cool winter days", `q2_autumn` thành "Four seasons in a year"; ảnh sương giá và lá rụng giữ, designer có thể thay `q2_autumn` bằng cây bốn mùa như `q2_season` bài 2); q3 version 2 (bỏ rừng thông khỏi câu hỏi); q4 version 2 (câu nói "dry zone"). Từ vựng giữ bốn từ, không đổi id.
 - **Giọng đọc:** VI không chữ số; nghe thử "đới", "ôn hoà", "Ki-li-man-gia-rô", "Cô-tô-pa-xi", "Bra-xin", "Công-gô", "Xa-ha-ra", "xa-van". EN nghe thử "temperate", "tropical", "altitude", "Kilimanjaro".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** zone, tropical, temperate, polar, altitude, savanna, inland, milder, frosty, iceberg, Kilimanjaro.

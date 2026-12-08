@@ -320,8 +320,8 @@
     "vocab.average": {
       "same_as": "q2.q2_average"
     },
-    "vocab.rainfall": {
-      "same_as": "q2.q2_rainfall"
+    "vocab.weather": {
+      "same_as": "learn.read.read_think_weather"
     },
     "vocab.climate_graph": {
       "same_as": "learn.read.read_p4"

@@ -26,12 +26,14 @@ vi: Em giải thích được gió mùa mang tới mùa mưa và mùa khô thế
 ## Ý chính
 1.en: Land heats up and cools down faster than the sea.
 1.vi: Đất liền nóng lên và nguội đi nhanh hơn biển.
-2.en: In summer, moist wind blows from the sea and brings heavy rain.
-2.vi: Mùa hè, gió ẩm thổi từ biển vào và mang tới mưa lớn.
-3.en: In winter, the monsoon reverses, and dry wind blows out to sea.
-3.vi: Mùa đông, gió mùa đổi chiều, và gió khô thổi ra biển.
-> Từ cụ thể tới trừu tượng: điều em sờ thấy (cát nóng, nước mát) → gió mùa hè → cả vòng một năm. Câu EN mười, mười hai, mười hai từ.
-> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay): ý một ↔ đoạn hai (trùng gần như cả câu); ý hai ↔ đoạn ba (summer, moist, wind, blows, sea, brings, rain); ý ba ↔ đoạn năm (winter, monsoon, reverses, dry, wind, blows, out, sea). Đoạn một, bốn không ghép ý chính.
+2.en: In summer, wet wind blows in from the sea and brings rain.
+2.vi: Mùa hè, gió ẩm thổi từ biển vào và mang theo mưa.
+3.en: In winter, the wind turns around, and dry air blows out to sea.
+3.vi: Mùa đông, gió đổi chiều, và không khí khô thổi ra biển.
+> K1–K16 (SK-138, 08/12): bậc viết lại chữ (nặng trượt: K1, K5, K8, K10, K14; giữ thứ tự đoạn, Chơi, thí nghiệm, ảnh); trước trượt 9/16 (K1, K3, K5, K8, K10, K13, K14, K15, K16) → sau 0/16; K14 = 4 (monsoon, moist, downpour, reverse; `moist`, `downpour`, `reverse` là từ thường nhưng giữ làm từ vựng; bỏ `vapour`, `condense` khỏi chữ bé đọc). Nhận ở mức bài: tên riêng Mumbai, Singapore, Moscow, London (nhãn biểu đồ), Mawsynram (thẻ thưởng). Vòng 2: ý 3 thêm "around"; câu đầu đoạn 5 thêm "dry", câu ba đoạn 5 thành "Now it blows out to sea."; câu đầu đoạn 2 thành "At the beach, sand heats and cools faster than the sea." (ghép [2,3,5]). Vòng 3: q3 đổi lời hỏi số ít, lựa chọn `q3_dry_river` thành "Dry wind blows in from the land", `version` 3; nợ K11: `q4_freezes`, `q4_spins` cần chữ và ảnh mới (không bé nào nghĩ vậy).
+> Soát K5, K8, K10, K13: K5 trục dưới `## Đọc`, câu hỏi dẫn ở đoạn một ("So why does the wind turn around?"), đoạn năm trả lời trục ("That is why a monsoon brings rain in summer, not winter."), từ nối Then (đoạn bốn), So (đoạn năm). K8 ba ý 10·12·12 từ, không ý nào có thuật ngữ (dùng "wet wind", "turns"), không dạng "X is called Y". K10 w2 hỏi điều đoạn bốn nói (không khí ẩm lên cao, lạnh đi, thành mây); q3 lựa chọn thứ năm là "Dry wind blows in from the land" (đoạn năm nói gió khô thổi ra biển, mùa đông), không còn "rivers shrink". K13 mọi `explanation_*` DOK 2–3 có so/because; mọi câu EN ≤ 15 từ (đếm tay).
+> Từ cụ thể tới trừu tượng: điều em sờ thấy (cát nóng, nước mát) → gió mùa hè → cả vòng một năm.
+> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay): ý một ↔ đoạn hai (heat, cool, faster, sea = 4; "At the beach, sand heats and cools faster than the sea."; đoạn năm 3); ý hai ↔ đoạn ba (summer, wind, blow, sea; "In summer, wind blows in from the sea to the hot land."); ý ba ↔ đoạn năm (winter, wind, turn, around, dry = 5; "In winter, the land cools faster, so the dry wind turns around."; đoạn ba 3). Vòng 2 (08/12): thêm "dry" vào câu đầu đoạn năm và "around" vào ý ba để đoạn năm hơn đoạn ba hai điểm; thêm "cools" vào câu đầu đoạn hai để ý một hơn đoạn năm một điểm. Giữ ghép [2, 3, 5] như bảng `KeyPointPicturesTests`. Đoạn một, bốn không ghép ý chính.
 
 ## Khởi động
 
@@ -62,35 +64,36 @@ feedback_false.vi: Tuyết phủ trên đỉnh núi cao, kể cả ở gần xí
 ### w2
 id: 5504fb10-012e-4c14-9eb7-ccd8cd164d61
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc
-prompt.en: Water vapour rises into the cold air high up. What happens to it?
-prompt.vi: Hơi nước bay lên chỗ không khí lạnh trên cao. Hơi nước sẽ thế nào?
+prompt.en: Moist air rises high up, where it is cold. What happens to the water in it?
+prompt.vi: Không khí ẩm bay lên cao, nơi trời lạnh. Nước trong đó sẽ thế nào?
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: Dry wind blowing from cool land out to sea
 image.alt.vi: Gió khô thổi từ đất liền mát ra biển
 hint.en: Think about how clouds are made.
 hint.vi: Em nghĩ xem mây được tạo ra thế nào.
-explanation_correct.en: Yes. Cold air turns the vapour into tiny drops. Clouds form, and rain can fall.
-explanation_correct.vi: Đúng rồi. Không khí lạnh biến hơi nước thành giọt nhỏ. Mây hình thành, và mưa có thể rơi.
-explanation_wrong.en: The answer is that it condenses into cloud drops.
-explanation_wrong.vi: Đáp án là hơi nước ngưng tụ thành giọt nước trong mây.
+explanation_correct.en: Yes. High air is cold, so the water turns into tiny drops that make clouds.
+explanation_correct.vi: Đúng rồi. Không khí trên cao lạnh, nên nước biến thành giọt nhỏ tạo nên mây.
+explanation_wrong.en: The answer is cloud drops, because cold air turns the water into tiny drops.
+explanation_wrong.vi: Đáp án là giọt nước trong mây, vì không khí lạnh biến nước thành giọt nhỏ.
+> Soát K10: dựa trên đoạn 4 ("Moist air rises over the land, and it cools. The water in it turns into huge clouds."), ôn Discoverer *Vòng tuần hoàn của nước*. Version 2: câu hỏi nói "moist air", "water", nhãn đúng "It turns into cloud drops" (bỏ vapour, condense: K14).
 > Bốn lựa chọn giấy cắt cùng khung dọc 4:5, cùng nền trời xanh nhạt trên một dải đất mỏng. Hình câu hỏi là hình đoạn năm (bài chưa đọc tới, nhưng app ẩn nên không lộ gì).
 
 #### option w2_cloud
 correct: true
-label.en: It condenses into cloud drops
-label.vi: Ngưng tụ thành giọt nước trong mây
+label.en: It turns into cloud drops
+label.vi: Biến thành giọt nước trong mây
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung dọc 4:5: vài dải hơi nước kem mờ bốc lên từ dải đất và gom lại thành một đám mây trắng xám ở trên. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): water vapour rising forming cloud illustration
-image.alt.en: Faint vapour rising and gathering into a cloud
+image.alt.en: Faint mist rising and gathering into a cloud
 image.alt.vi: Hơi nước mờ bốc lên và gom thành mây
 
 #### option w2_wind
 correct: false
-feedback.en: Vapour does not turn into wind. Wind is moving air.
-feedback.vi: Hơi nước không biến thành gió. Gió là không khí chuyển động.
+feedback.en: Water in the air does not turn into wind. Wind is moving air.
+feedback.vi: Nước trong không khí không biến thành gió. Gió là không khí chuyển động.
 label.en: It turns into wind
 label.vi: Biến thành gió
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng nền: vài dải gió kem thuôn đầu lướt ngang trời, kèm bản mờ phía sau. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): wind ribbons sky illustration
@@ -99,8 +102,8 @@ image.alt.vi: Những dải gió lướt ngang bầu trời
 
 #### option w2_hotter
 correct: false
-feedback.en: Air high up is cold, so the vapour cools down.
-feedback.vi: Không khí trên cao lạnh, nên hơi nước nguội đi.
+feedback.en: Air high up is cold, so the water cools down.
+feedback.vi: Không khí trên cao lạnh, nên nước nguội đi.
 label.en: It gets hotter
 label.vi: Nóng hơn lên
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng nền: một quầng giấy cam đỏ hồng nóng ở giữa trời, vài sóng nhiệt lượn. Không Mặt Trời, không lửa, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): heat haze glow illustration
@@ -119,10 +122,11 @@ image.alt.vi: Bầu trời xanh trống trơn
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười hai từ EN (đếm tay 03/12: bốn mươi hai, bốn mươi, bốn mươi mốt, bốn mươi sáu, bốn mươi ba), mỗi câu tối đa mười ba từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 245 · 205 · 200 · 245 · 210. VI khoảng 245 · 200 · 215 · 250 · 215. Dưới mức 290 / 270. Máy đếm lại.
-> Mạch: gió mùa là gió đổi chiều theo mùa → đất nóng nhanh, nguội nhanh hơn biển (cát và nước ở bãi biển) → mùa hè gió ẩm từ biển vào → không khí bốc lên, lạnh đi, mưa lớn: mùa mưa → mùa đông gió đổi chiều, gió khô ra biển: mùa khô.
+> Câu hỏi trục: Why does a monsoon bring rain in summer but not in winter? · Vì sao gió mùa mang mưa vào mùa hè mà không mang mưa vào mùa đông?
+> Viết lại 08/12 (SK-138, nháp AI). Năm đoạn, hai trăm từ EN (đếm tay: bốn mươi hai, bốn mươi, ba mươi chín, ba mươi tám, bốn mươi mốt), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 240 · 208 · 188 · 205 · 223; VI khoảng 220 · 190 · 175 · 215 · 225. Dưới mức soạn 245. Máy đếm lại.
+> Mạch: một cơn gió đổi chiều theo mùa, hỏi vì sao (đoạn một) → bãi biển: cát nóng nhanh, nguội nhanh hơn nước (đoạn hai) → mùa hè gió từ biển vào chỗ không khí ấm bốc lên, gọi là ẩm (đoạn ba) → không khí ẩm lên cao, lạnh đi, thành mây, mưa như trút: mùa mưa (đoạn bốn) → mùa đông đất liền nguội nhanh nên gió đổi chiều, gió khô ra biển: mùa khô, trả lời trục (đoạn năm).
 > Dừng lại nghĩ sau đoạn hai: chiều hè nắng, gió thổi chiều nào; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: monsoon (đoạn một), moist (đoạn ba), downpour (đoạn bốn), reverses (đoạn năm).
+> Từ in đậm: monsoon (đoạn một), moist (đoạn ba), downpour (đoạn bốn), reverses (đoạn năm). Bỏ "water vapour" (đoạn bốn viết "the water in it"). Đoạn bốn không còn "Rivers swell and fields fill" (K15).
 > Hình: ba ảnh thật (mây mưa trên biển, bãi biển trưa nắng, mưa gió mùa trên đồi xanh) và hai sơ đồ đất–biển giấy cắt (mùa hè, mùa đông).
 
 ### read
@@ -134,18 +138,18 @@ stop.question.en: On a hot summer afternoon, which way will the wind blow?
 stop.question.vi: Vào một buổi chiều hè nóng, gió sẽ thổi theo chiều nào?
 
 #### paragraph read_p1
-text.en: Some winds change direction with the seasons. This seasonal wind is called a **monsoon**. Monsoons blow over South Asia, West Africa and northern Australia. For months they blow one way, and then they turn around. Billions of people rely on monsoon rain.
-text.vi: Có những cơn gió đổi chiều theo mùa. Gió theo mùa như vậy gọi là gió mùa. Gió mùa thổi qua Nam Á, Tây Phi và miền bắc nước Úc. Suốt nhiều tháng, gió thổi theo một chiều, rồi quay ngược lại. Hàng tỉ người sống nhờ mưa gió mùa.
+text.en: Winds can change direction with the seasons. For months a wind blows one way, then it turns around. We call such a wind a **monsoon**. Monsoons bring rain to South Asia, West Africa and northern Australia. So why does the wind turn around?
+text.vi: Gió có thể đổi chiều theo mùa. Suốt nhiều tháng gió thổi một chiều, rồi quay ngược lại. Gió như vậy gọi là gió mùa. Gió mùa mang mưa tới Nam Á, Tây Phi và miền bắc nước Úc. Vậy vì sao gió lại quay ngược?
 image.brief: [ảnh] Một dải mây mưa đen, dày kéo vào từ biển về phía bờ, mặt biển xám, màn mưa ở xa (Commons CC0, CC BY; hoặc NOAA phạm vi công cộng). Không người, không thuyền, không nhà, không chữ. Không cần là châu Á. Từ khoá tìm ảnh (EN): dark rain clouds approaching over sea coast
 image.alt.en: Dark rain clouds rolling in over the sea
 image.alt.vi: Mây mưa đen kéo tới trên mặt biển
 fact.en: The word "monsoon" comes from an old Arabic word that means "season".
 fact.vi: Từ "monsoon" trong tiếng Anh bắt nguồn từ một từ Ả Rập cổ nghĩa là "mùa".
-> [CẦN KIỂM] (1) "Monsoon" bắt nguồn từ tiếng Ả Rập "mawsim" (mùa), qua tiếng Bồ Đào Nha và tiếng Hà Lan. (2) Các vùng gió mùa lớn: Nam Á, Đông Nam Á, Đông Á, Tây Phi, miền bắc nước Úc. (3) "Billions of people rely on monsoon rain": hơn một nửa dân số thế giới sống ở vùng chịu ảnh hưởng gió mùa. Nguồn (chưa mở): Met Office, "What is a monsoon?"; NOAA National Weather Service, "Monsoon"; Oxford English Dictionary, mục "monsoon".
+> [CẦN KIỂM] (1) "Monsoon" bắt nguồn từ tiếng Ả Rập "mawsim" (mùa), qua tiếng Bồ Đào Nha và tiếng Hà Lan. (2) Các vùng gió mùa lớn: Nam Á, Đông Nam Á, Đông Á, Tây Phi, miền bắc nước Úc. Nguồn (chưa mở): Met Office, "What is a monsoon?"; NOAA National Weather Service, "Monsoon"; Oxford English Dictionary, mục "monsoon".
 
 #### paragraph read_p2
-text.en: Land heats up and cools down faster than the sea. Think of a beach on a sunny day. By noon, the sand is hot, but the water still feels cool. At night, the sand cools quickly, while the sea stays warm.
-text.vi: Đất liền nóng lên và nguội đi nhanh hơn biển. Em hãy nghĩ tới một bãi biển ngày nắng. Tới trưa, cát đã nóng, nhưng nước vẫn còn mát. Ban đêm, cát nguội rất nhanh, còn biển vẫn ấm.
+text.en: At the beach, sand heats and cools faster than the sea. By noon, the sand is hot, but the water still feels cool. At night, the sand cools quickly, while the sea stays warm. Land and sea behave the same way.
+text.vi: Ở bãi biển, cát nóng lên và nguội đi nhanh hơn biển. Tới trưa, cát đã nóng, nhưng nước vẫn còn mát. Ban đêm, cát nguội rất nhanh, còn biển vẫn ấm. Đất liền và biển cũng cư xử như vậy.
 image.brief: [ảnh] Bãi cát khô sáng màu trải tới mép nước, biển lặng xanh, nắng trưa gắt, trời xanh (Commons CC0, CC BY). Ảnh đã chọn: bãi Matala (Crete), có vách đá ở bên; alt không nhắc vách đá. Không người, không dấu chân rõ, không ô dù, không ghế, không chữ. Từ khoá tìm ảnh (EN): empty sandy beach calm sea midday sun
 image.alt.en: Sunny sand beside a calm blue sea
 image.alt.vi: Bãi cát nắng bên mặt biển xanh lặng
@@ -175,24 +179,24 @@ image.alt.vi: Đất liền và biển, không có gió
 > [CẦN KIỂM] Chiều hè, gió thường thổi từ biển vào (gió biển, cùng cơ chế với gió mùa nhưng theo ngày). Nguồn (chưa mở): NOAA National Weather Service, "Sea and land breezes".
 
 #### paragraph read_p3
-text.en: In summer, a **moist** wind blows in from the sea and brings rain. The land gets much hotter than the sea. Warm air rises over the land. Cooler, moist air from the sea flows in to take its place.
-text.vi: Mùa hè, một cơn gió ẩm thổi từ biển vào và mang theo mưa. Đất liền nóng hơn biển rất nhiều. Không khí ấm bốc lên trên đất liền. Không khí mát hơn và ẩm từ biển tràn vào thế chỗ.
+text.en: In summer, wind blows in from the sea to the hot land. Warm air rises over the land. Cooler air from the sea flows in to take its place. This air is full of water, so we call it **moist**.
+text.vi: Mùa hè, gió thổi từ biển vào đất liền nóng. Không khí ấm bốc lên trên đất liền. Không khí mát hơn từ biển tràn vào thế chỗ. Không khí ấy chứa đầy nước, nên ta gọi là ẩm.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2: sơ đồ đất–biển mùa hè (Quy ước hình): Mặt Trời vàng hoè cao, đất liền bên trái ngả màu cam ấm, vài dải không khí ấm kem cam cong lên phía trên đất liền; từ biển xanh bên phải hai dải gió kem có vài giọt nước nhỏ đi vào đất liền, bản mờ phía sau chỉ chiều. Không mũi tên, không chữ, không số, không bản đồ. Từ khoá tìm ảnh (EN): summer monsoon land sea diagram illustration
 image.alt.en: Warm air rising over land as sea wind blows in
 image.alt.vi: Không khí ấm bốc lên trên đất liền, gió biển thổi vào
 > [CẦN KIỂM] Mô hình đơn giản cho trẻ: đất liền nóng → không khí bốc lên, khí áp thấp → gió ẩm từ biển thổi vào. Thực tế gió mùa còn do dải hội tụ nhiệt đới dịch theo Mặt Trời (không nói với trẻ). Nguồn (chưa mở): Met Office, "What is a monsoon?"; NOAA National Weather Service, "What is the monsoon?".
 
 #### paragraph read_p4
-text.en: As this moist air rises over the land, it cools. Its water vapour turns into huge clouds. Then the rain falls in a **downpour**, day after day. In India, West Africa and much of Vietnam, this is the rainy season. Rivers swell and fields fill.
-text.vi: Không khí ẩm này bốc lên trên đất liền và lạnh đi. Hơi nước trong đó biến thành những đám mây khổng lồ. Rồi mưa như trút nước, ngày này qua ngày khác. Ở Ấn Độ, Tây Phi và nhiều nơi ở Việt Nam, đó là mùa mưa. Sông dâng nước và đồng ruộng đầy nước.
+text.en: Air full of water rises over the land, and it cools. The water in it turns into huge clouds. Then heavy rain pours down, day after day: a **downpour**. In India and much of Vietnam, this is the rainy season.
+text.vi: Không khí đầy nước bốc lên trên đất liền và lạnh đi. Nước trong đó biến thành những đám mây khổng lồ. Rồi mưa lớn đổ xuống, ngày này qua ngày khác: mưa như trút. Ở Ấn Độ và nhiều nơi ở Việt Nam, đó là mùa mưa.
 image.brief: [ảnh] Mưa gió mùa trên đồi xanh, mây xám thấp phủ đỉnh đồi, màn mưa (Commons CC0, CC BY); khác ảnh ruộng lúa ngập của Scientist #1 bài 4. Ảnh đã chọn: đồi Margella trong mưa mờ, không có ruộng; chữ "fields fill" ở đoạn là lời, ảnh không cần thấy ruộng. Không người làm chủ thể, không xe, không nhà làm chủ thể, không lũ, không thiệt hại, không chữ. Từ khoá tìm ảnh (EN): monsoon rain green hills low cloud
 image.alt.en: Heavy rain and low cloud over green hills
 image.alt.vi: Mưa lớn và mây thấp phủ những ngọn đồi xanh
 > [CẦN KIỂM] Mùa mưa gió mùa ở Ấn Độ khoảng tháng Sáu tới tháng Chín; Tây Phi khoảng tháng Sáu tới tháng Chín; nhiều nơi ở Việt Nam (Bắc Bộ, Tây Nguyên, Nam Bộ) mưa nhiều vào mùa hè do gió mùa tây nam. Duyên hải miền Trung mưa nhiều vào thu đông, khác kiểu này: chữ cho trẻ nói "much of Vietnam" để không sai với miền Trung. Nguồn (chưa mở): India Meteorological Department, "Southwest monsoon"; Trung tâm Dự báo khí tượng thuỷ văn quốc gia, đặc điểm khí hậu Việt Nam. Việt Nam chỉ nhắc một lần trong bài (pm 03/12).
 
 #### paragraph read_p5
-text.en: In winter, the monsoon **reverses**, and a dry wind blows out to sea. Now the land is cooler than the sea. Dry air from the land brings little rain. This is the dry season. Next summer, the wind turns around again.
-text.vi: Mùa đông, gió mùa đổi chiều, và một cơn gió khô thổi ra biển. Lúc này đất liền mát hơn biển. Không khí khô từ đất liền mang tới rất ít mưa. Đó là mùa khô. Mùa hè năm sau, gió lại quay ngược lại.
+text.en: In winter, the land cools faster, so the dry wind turns around. We say the monsoon **reverses**. Now it blows out to sea. Dry air brings little rain: the dry season. That is why a monsoon brings rain in summer, not winter.
+text.vi: Mùa đông, đất liền nguội nhanh hơn, nên gió khô quay ngược lại. Ta nói gió mùa đổi chiều. Giờ gió thổi ra biển. Không khí khô mang rất ít mưa: đó là mùa khô. Vì vậy gió mùa mang mưa vào mùa hè, không phải mùa đông.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2, cùng sơ đồ đất–biển với đoạn ba: Mặt Trời nhỏ ở thấp, đất liền bên trái ngả màu xanh lơ nhạt, đồng cỏ vàng khô; hai dải gió kem khô (không giọt nước) đi từ đất liền ra biển, bản mờ phía sau chỉ chiều; trời trong không mây. Không mũi tên, không chữ, không số, không bản đồ. Từ khoá tìm ảnh (EN): winter monsoon land sea diagram dry wind illustration
 image.alt.en: Dry wind blowing from cool land out to sea
 image.alt.vi: Gió khô thổi từ đất liền mát ra biển
@@ -308,9 +312,9 @@ predict.question.en: After fifteen minutes in the sun, which will feel warmer?
 predict.question.vi: Sau mười lăm phút ngoài nắng, cốc nào sẽ ấm hơn?
 observe.question.en: Which one felt warmer after fifteen minutes in the sun?
 observe.question.vi: Sau mười lăm phút ngoài nắng, cốc nào ấm hơn?
-explanation.en: The soil warmed up faster than the water. In the shade, it also cooled down faster. Land and sea do the same. In summer, the land gets hotter than the sea, and the monsoon wind blows in.
-explanation.vi: Đất ấm lên nhanh hơn nước. Trong bóng râm, đất cũng nguội nhanh hơn. Đất liền và biển cũng như vậy. Mùa hè, đất liền nóng hơn biển, và gió mùa thổi vào.
-> Giải thích ba mươi chín từ EN; mục tiêu chín từ.
+explanation.en: The soil warmed up faster than the water. In the shade, it also cooled down faster. Land and sea do the same. In summer, the land gets hotter than the sea, so wind blows in.
+explanation.vi: Đất ấm lên nhanh hơn nước. Trong bóng râm, đất cũng nguội nhanh hơn. Đất liền và biển cũng như vậy. Mùa hè, đất liền nóng hơn biển, nên gió thổi vào.
+> Giải thích ba mươi tám từ EN, mỗi câu ≤ 15 từ (câu dài nhất mười ba).
 
 #### material exp_cups
 material_id: cup
@@ -431,10 +435,11 @@ image.alt.vi: Bãi cát nắng bên mặt biển xanh lặng
 answer: true
 hint.en: Think about hot sand and cool water at the beach.
 hint.vi: Em nhớ lại cát nóng và nước mát ở bãi biển.
-explanation_correct.en: Yes. Land heats up and cools down faster than the sea.
-explanation_correct.vi: Đúng rồi. Đất liền nóng lên và nguội đi nhanh hơn biển.
-explanation_wrong.en: It is true. By noon the sand is hot, but the sea still feels cool.
-explanation_wrong.vi: Câu này đúng. Tới trưa cát đã nóng, nhưng nước biển vẫn còn mát.
+explanation_correct.en: Yes. Sand gets hot before the sea does, so land heats up faster.
+explanation_correct.vi: Đúng rồi. Cát nóng lên trước biển, nên đất liền nóng lên nhanh hơn.
+explanation_wrong.en: It is true. By noon the sand is hot, so land warms faster than the sea.
+explanation_wrong.vi: Câu này đúng. Tới trưa cát đã nóng, nên đất liền ấm lên nhanh hơn biển.
+> Soát K10: dựa trên đoạn 2 (bãi biển: cát nóng, nước mát).
 feedback_false.en: At the beach, the sand gets hot long before the water does.
 feedback_false.vi: Ở bãi biển, cát nóng lên sớm hơn nước rất nhiều.
 
@@ -450,10 +455,11 @@ image.alt.en: Heavy rain and low cloud over green hills
 image.alt.vi: Mưa lớn và mây thấp phủ những ngọn đồi xanh
 hint.en: Look at the blue bars. Find tall ones in some months, tiny ones in others.
 hint.vi: Em nhìn các cột xanh lam. Tìm biểu đồ có cột rất cao ở vài tháng, rất thấp ở các tháng khác.
-explanation_correct.en: Yes. Mumbai's blue bars are huge in summer and tiny in winter.
-explanation_correct.vi: Đúng rồi. Cột xanh lam của Mum-bai rất cao vào mùa hè và rất thấp vào mùa đông.
-explanation_wrong.en: The answer is Mumbai. Its rain comes in one wet season.
-explanation_wrong.vi: Đáp án là Mum-bai. Mưa ở đó dồn vào một mùa mưa.
+explanation_correct.en: Yes. Summer rain and winter dryness make Mumbai's blue bars tall, then tiny.
+explanation_correct.vi: Đúng rồi. Mưa mùa hè và khô mùa đông làm cột xanh lam của Mum-bai cao, rồi rất thấp.
+explanation_wrong.en: The answer is Mumbai, because its rain comes in one wet season.
+explanation_wrong.vi: Đáp án là Mum-bai, vì mưa ở đó dồn vào một mùa mưa.
+> Soát K10: dựa trên đoạn 4 (mùa mưa) và đoạn 5 (mùa khô), cộng kỹ năng đọc biểu đồ bài 1.
 > DOK 2: đọc biểu đồ khí hậu, nối với đoạn bốn, năm. Bốn lựa chọn là bốn biểu đồ giấy cắt cùng khung dọc 4:5 (Quy ước hình); ba hình mượn từ câu q4 bài 1 (cùng khung, cùng thang). Nhãn là tên nơi. Hình câu hỏi là ảnh đoạn bốn; app ẩn.
 > [CẦN KIỂM] Mum-bai: nhiệt độ trung bình tháng khoảng hai mươi bốn tới ba mươi độ C; mưa tháng Sáu tới tháng Chín rất lớn (tháng Bảy khoảng tám trăm mi-li-mét), tháng Mười Hai tới tháng Tư gần như không mưa. Xin-ga-po cũng chịu hai mùa gió mùa nhưng mưa nhiều quanh năm, không có mùa khô rõ: `feedback` nói "rain in every month", người duyệt xem. Nguồn (chưa mở): India Meteorological Department, "Climatological tables: Mumbai (Santacruz)"; Meteorological Service Singapore, "Climate of Singapore"; WMO, "World Weather Information Service".
 
@@ -467,8 +473,8 @@ image.alt.vi: Cột xanh lam rất cao chỉ ở các tháng giữa năm
 
 #### option q2_singapore
 correct: false
-feedback.en: Singapore gets rain in every month. It has no long dry season.
-feedback.vi: Xin-ga-po tháng nào cũng mưa. Ở đó không có mùa khô dài.
+feedback.en: Singapore gets rain in every month, so it has no long dry season.
+feedback.vi: Xin-ga-po tháng nào cũng mưa, nên ở đó không có mùa khô dài.
 label.en: Singapore
 label.vi: Xin-ga-po
 image.brief: Dùng lại hình `q4_singapore` ở bài `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`.
@@ -477,8 +483,8 @@ image.alt.vi: Các cột cam đều cao và bằng nhau
 
 #### option q2_moscow
 correct: false
-feedback.en: Moscow's blue bars are low all year. Its winters are freezing.
-feedback.vi: Cột xanh lam của Mát-xcơ-va thấp quanh năm. Mùa đông ở đó giá buốt.
+feedback.en: Moscow's blue bars are low all year, so it has no very wet season.
+feedback.vi: Cột xanh lam của Mát-xcơ-va thấp quanh năm, nên ở đó không có mùa mưa rất lớn.
 label.en: Moscow
 label.vi: Mát-xcơ-va
 image.brief: Dùng lại hình `q4_moscow` ở bài `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`.
@@ -487,8 +493,8 @@ image.alt.vi: Các cột cam rất thấp ở hai đầu
 
 #### option q2_london
 correct: false
-feedback.en: London's blue bars are low and even. Its rain is spread out.
-feedback.vi: Cột xanh lam của Luân Đôn thấp và đều. Mưa ở đó rải đều quanh năm.
+feedback.en: London's blue bars are low and even, so its rain is spread out.
+feedback.vi: Cột xanh lam của Luân Đôn thấp và đều, nên mưa ở đó rải đều quanh năm.
 label.en: London
 label.vi: Luân Đôn
 image.brief: Dùng lại hình `q4_london` ở bài `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`.
@@ -498,12 +504,12 @@ image.alt.vi: Các cột cam thấp, nhô nhẹ ở giữa
 ### q3
 id: 89f9ca84-2baa-42cd-92f6-ec5ad9056356
 format: multi_choice
-version: 1
+version: 3
 dok: 2
-prompt.en: Which of these happen during the summer monsoon?
-prompt.vi: Những điều nào xảy ra trong mùa gió mùa mùa hè?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+prompt.en: Which of these happens during the summer monsoon?
+prompt.vi: Điều nào xảy ra trong mùa gió mùa mùa hè?
+instruction.en: Pick the answer that is true.
+instruction.vi: Chọn đáp án đúng.
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: Warm air rising over land as sea wind blows in
 image.alt.vi: Không khí ấm bốc lên trên đất liền, gió biển thổi vào
@@ -513,6 +519,7 @@ explanation_correct.en: Yes. In summer, moist wind blows in from the sea. The ot
 explanation_correct.vi: Đúng rồi. Mùa hè, gió ẩm thổi từ biển vào. Các lựa chọn còn lại là của mùa đông.
 explanation_wrong.en: Only one is right: moist wind blows in from the sea. The others happen in winter.
 explanation_wrong.vi: Chỉ một điều đúng: gió ẩm thổi từ biển vào. Các điều còn lại xảy ra vào mùa đông.
+> Soát K10: dựa trên đoạn 3 (gió ẩm từ biển vào) và đoạn 5 (đất mát hơn biển, gió khô ra biển, mùa khô, gió đổi chiều). Version 2: lựa chọn "Rivers shrink and fields dry out" (không có trong đoạn đọc) thành "The monsoon wind reverses" (key `q3_dry_river` giữ để khỏi vỡ test, ảnh mới). Vòng 3 (08/12): nhãn thành "Dry wind blows in from the land" (rõ sai vì câu hỏi nói mùa hè; "reverses" xảy ra lúc chuyển mùa), câu hỏi số ít ("happens") và lời chỉ dẫn "Pick the answer that is true" cho khớp một đáp án; `version` 2 → 3. Nợ: hình `q3_dry_river` vẽ hai dải gió ngược chiều, nên đổi thành một dải gió đi từ đất liền ra (designer, nhẹ).
 > DOK 2: phân loại năm điều theo mùa (đoạn ba, năm). `multi_choice` một đáp án đúng (`_topic.md`: bài 2 hai, bài 3 ba, bài 4 một). Năm lựa chọn giấy cắt cùng sơ đồ đất–biển thu nhỏ; ba lựa chọn dùng lại thẻ Chơi (thẻ Chơi không nằm trong lượt). Hình câu hỏi là hình đoạn ba; app ẩn.
 
 #### option q3_sea_wind
@@ -555,13 +562,13 @@ image.alt.vi: Một hàng ngày nắng trên đất liền khô
 
 #### option q3_dry_river
 correct: false
-feedback.en: Rivers shrink in the dry season. In the summer monsoon, they swell.
-feedback.vi: Sông cạn đi vào mùa khô. Trong mùa gió mùa mùa hè, sông dâng nước.
-label.en: Rivers shrink and fields dry out
-label.vi: Sông cạn và đồng ruộng khô
-image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng sơ đồ đất–biển thu nhỏ, thẻ vuông: lòng sông cạn nứt nẻ nâu chạy qua đồng ruộng vàng khô, chỉ còn một vệt nước mảnh. Không người, không con vật chết, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dry riverbed cracked fields illustration
-image.alt.en: A shrunken river crossing dry fields
-image.alt.vi: Dòng sông cạn chảy qua đồng ruộng khô
+feedback.en: In summer, wind blows in from the sea, not from the land.
+feedback.vi: Mùa hè, gió thổi từ biển vào, không phải từ đất liền ra.
+label.en: Dry wind blows in from the land
+label.vi: Gió khô thổi từ đất liền tới
+image.brief: [hình vẽ] MỚI (SK-138, thay hình sông cạn): Giấy cắt style E, cùng sơ đồ đất–biển thu nhỏ, thẻ vuông: hai dải gió kem thuôn đầu nằm chồng lên nhau, một dải đi từ biển vào đất liền, một dải đi từ đất liền ra biển, mỗi dải có bản mờ phía sau chỉ chiều; trời xanh nhạt, đất và biển một màu trung tính. Không Mặt Trời, không mây, không mũi tên, không chữ. Khác thẻ từ `q4_reverses` (khung ngang, nền trời). Từ khoá tìm ảnh (EN): two opposite wind ribbons land sea diagram illustration
+image.alt.en: Two wind ribbons crossing in opposite directions
+image.alt.vi: Hai dải gió đi theo hai chiều ngược nhau
 
 ### q4
 id: bd2ef006-f65a-4d73-b415-e8244cea85be
@@ -573,15 +580,16 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: Dry wind blowing from cool land out to sea
 image.alt.vi: Gió khô thổi từ đất liền mát ra biển
-sentence.en: Twice a year, the monsoon {1} and blows the other way.
-sentence.vi: Mỗi năm hai lần, gió mùa {1} và thổi theo chiều ngược lại.
+sentence.en: In winter, the monsoon {1} and blows the other way.
+sentence.vi: Mùa đông, gió mùa {1} và thổi theo chiều ngược lại.
 answers: q4_reverses
-hint.en: Which word means "turns to go the opposite way"?
-hint.vi: Từ nào nghĩa là "quay sang đi theo chiều ngược lại"?
-explanation_correct.en: Yes. The monsoon reverses: in from the sea in summer, out to sea in winter.
-explanation_correct.vi: Đúng rồi. Gió mùa đổi chiều: mùa hè thổi từ biển vào, mùa đông thổi ra biển.
-explanation_wrong.en: The word is reverses. The wind turns and blows the opposite way.
-explanation_wrong.vi: Từ cần điền là đổi chiều. Gió quay lại và thổi theo chiều ngược lại.
+hint.en: Think about what the wind does when winter comes.
+hint.vi: Em nghĩ xem gió làm gì khi mùa đông tới.
+explanation_correct.en: Yes. The land cools in winter, so the monsoon reverses.
+explanation_correct.vi: Đúng rồi. Đất liền nguội đi vào mùa đông, nên gió mùa đổi chiều.
+explanation_wrong.en: The word is reverses, because the wind turns and blows the opposite way.
+explanation_wrong.vi: Từ cần điền là đổi chiều, vì gió quay lại và thổi theo chiều ngược lại.
+> Soát K10: dựa trên đoạn 5 ("the wind turns around. We say the monsoon reverses.").
 > Câu Từ mới (SK-047), DOK 2: dùng nghĩa của từ core `reverse` trong ngữ cảnh mới ("twice a year"). Câu không chứa gốc từ. Bốn thẻ là động từ chia ngôi thứ ba, cùng giấy cắt khung thẻ từ 4:3, cùng một dải gió kem trên nền trời xanh nhạt, chỉ khác dáng gió. Hình câu hỏi là hình đoạn năm; app ẩn.
 
 #### bank q4_reverses
@@ -632,8 +640,9 @@ hint.en: What makes the summer wind start blowing in from the sea?
 hint.vi: Điều gì làm gió mùa hè bắt đầu thổi từ biển vào?
 explanation_correct.en: Yes. The monsoon starts because land gets hotter than the sea. With no difference, it would be much weaker.
 explanation_correct.vi: Đúng rồi. Gió mùa bắt đầu vì đất liền nóng hơn biển. Không có chênh lệch đó, gió mùa sẽ yếu đi nhiều.
-explanation_wrong.en: The answer is a much weaker monsoon. The difference in heat drives the wind.
-explanation_wrong.vi: Đáp án là gió mùa yếu đi nhiều. Chính chênh lệch nóng lạnh làm gió thổi.
+explanation_wrong.en: The answer is a much weaker monsoon, because the heat difference drives the wind.
+explanation_wrong.vi: Đáp án là gió mùa yếu đi nhiều, vì chính chênh lệch nóng lạnh làm gió thổi.
+> Soát K10: dựa trên đoạn 2 (đất nóng nhanh hơn biển) và đoạn 3 (đất nóng làm không khí bốc lên, gió biển tràn vào); đáp án là suy luận một bước.
 > DOK 3 "nếu… thì…": đổi một nguyên nhân trong vòng (đoạn hai, ba; thí nghiệm). Câu hỏi hai câu, mười và tám từ. Bốn lựa chọn giấy cắt cùng sơ đồ đất–biển thu nhỏ, chỉ khác gió và mây. Hình câu hỏi là thẻ Chơi; app ẩn.
 > [CẦN KIỂM] Chênh lệch nhiệt đất–biển là động lực chính của gió mùa trong mô hình đơn giản; thực tế còn có dải hội tụ nhiệt đới, nên "much weaker" an toàn hơn "no monsoon". Nguồn (chưa mở): Met Office, "What is a monsoon?".
 
@@ -698,10 +707,11 @@ image.alt.en: Dark rain clouds rolling in over the sea
 image.alt.vi: Mây mưa đen kéo tới trên mặt biển
 hint.en: Think about how long the rainy season lasts.
 hint.vi: Em nghĩ xem mùa mưa kéo dài bao lâu.
-explanation_correct.en: A monsoon is a seasonal wind. It brings months of rain, not one storm.
-explanation_correct.vi: Gió mùa là gió thổi theo mùa. Nó mang tới mưa nhiều tháng, không phải một cơn bão.
-explanation_wrong.en: It is false. A monsoon is a wind that blows for months.
-explanation_wrong.vi: Câu này sai. Gió mùa là gió thổi suốt nhiều tháng.
+explanation_correct.en: A monsoon blows for months. So it brings months of rain, not one storm.
+explanation_correct.vi: Gió mùa thổi suốt nhiều tháng. Vì vậy nó mang tới mưa nhiều tháng, không phải một cơn bão.
+explanation_wrong.en: It is false. A monsoon wind blows for months, so it is not a one-day storm.
+explanation_wrong.vi: Câu này sai. Gió mùa thổi suốt nhiều tháng, nên nó không phải một cơn bão một ngày.
+> Soát K10: dựa trên đoạn 1 (suốt nhiều tháng gió thổi một chiều) và đoạn 4 (mưa ngày này qua ngày khác).
 feedback_true.en: Storms pass in hours or days. A monsoon blows for a whole season.
 feedback_true.vi: Bão đi qua trong vài giờ hay vài ngày. Gió mùa thổi suốt cả một mùa.
 > DOK 3: bắt lỗi lời Na (ý sai `monsoon_is_a_storm`). Câu `statement` mười hai từ. `explanation_correct` đứng một mình (thẻ ôn), hai câu sáu và mười từ. Ảnh đoạn một: w2 (hình câu, ẩn) và q6 (hiện); trong lượt hiện một lần.
@@ -834,6 +844,6 @@ image.alt.vi: Đồi xanh mờ sương có một thác nước
 - **Block và format:** Khởi động `true_false` (w1, ôn `khi-hau-tren-trai-dat/cac-doi-khi-hau`), `single_choice` (w2, ôn Discoverer `song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc`, đã có `id`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, một `fact` ở đoạn một, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `cycle` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, `background_image` năm trên sáu). Thí nghiệm: `home_experiment` (bốn đồ dùng `cup`, `soil`, `water`, `timer`; ba Dự đoán; năm bước; ba Quan sát). Quiz: `true_false` ×2 (q6 lời Na), `single_choice` ×2, `multi_choice` (năm lựa chọn, một đúng), `fill_blank_bank` (bốn thẻ). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `mawsynram` (`rare`, bộ `climates`).
 - **Tham chiếu:** `misconception: monsoon_is_a_storm` (q6) → `_topic.md`. Mượn hình bài khác: `read_p5` bài 3 (w1); `q4_singapore`, `q4_moscow`, `q4_london` bài 1 (q2). Chạy `ids` theo thứ tự `_topic.md` → bài 1 → 2 → 3 → 4.
 - **Bold khác dạng từ:** `**reverses**` (đoạn năm) trỏ từ `reverse` (đuôi -s, như `climate zones` bài 3).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 42 · 40 · 41 · 46 · 43 = 212; câu Dừng lại nghĩ mười một; câu hỏi mở 12; câu mẫu 32; ý dài nhất 6. Câu EN dài nhất mười lăm từ (câu cuối `explanation` thí nghiệm, đúng giới hạn); trong phần Đọc dài nhất mười ba từ (đoạn ba câu một, đoạn bốn câu bốn, đoạn năm câu một). Bước thí nghiệm dài nhất mười bảy từ.
+- **Số từ (đếm tay, máy đếm lại):** năm đoạn khoảng 42 · 40 · 39 · 38 · 41 = 200 (SK-138 viết lại; trong khoảng 150–250, máy đếm lại); câu Dừng lại nghĩ mười một; câu hỏi mở 12; câu mẫu 32. Câu EN dài nhất trong `explanation` và `hint` mười lăm từ trở xuống; trong phần Đọc dài nhất mười hai từ. Bước thí nghiệm dài nhất mười bảy từ.
 - **Giọng đọc:** VI không chữ số; nghe thử "gió mùa", "Mum-bai", "Mô-xin-ram", "Mát-xcơ-va", "Xin-ga-po", "mưa như trút". EN nghe thử "monsoon", "Mawsynram", "Mumbai", "downpour", "reverses".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** monsoon, moist, downpour, reverse, seasonal, swell, vapour, Mawsynram, Mumbai.
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** monsoon, moist, downpour, reverse, Mawsynram, Mumbai (đã bỏ vapour, condense, swell khỏi chữ bé đọc).

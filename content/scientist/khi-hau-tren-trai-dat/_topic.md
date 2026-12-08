@@ -54,10 +54,10 @@ note: Bài 2 (đoạn hai, ba bác; câu q6 lời Na). Scientist #1 bài 4 đã 
 id: b9c7d821-5b10-4284-8c49-47f832cadf71
 statement.en: Places at the same distance from the equator always have the same climate.
 statement.vi: Những nơi cách xích đạo bằng nhau thì luôn có khí hậu giống nhau.
-correction.en: Mountains, seas and winds change climates too. A tall mountain near the equator can have snow.
-correction.vi: Núi, biển và gió cũng làm khí hậu khác đi. Một ngọn núi cao gần xích đạo vẫn có thể có tuyết.
+correction.en: Mountains and seas change climates too. A tall mountain near the equator can have snow.
+correction.vi: Núi và biển cũng làm khí hậu khác đi. Một ngọn núi cao gần xích đạo vẫn có thể có tuyết.
 > [CẦN KIỂM] Đỉnh Ki-li-man-gia-rô (khoảng năm nghìn tám trăm chín mươi lăm mét, khoảng ba độ vĩ nam) có băng tuyết; càng lên cao, không khí càng lạnh, trung bình khoảng sáu độ rưỡi mỗi một nghìn mét; nơi gần biển có mùa đông ấm hơn nơi sâu trong lục địa cùng vĩ độ. Nguồn (chưa mở): NASA Earth Observatory, "Kilimanjaro"; Met Office, "Lapse rate"; NOAA, "Ocean and climate". Ý sai sinh ra vì các đới vẽ thành dải đều trên quả cầu.
-note: Bài 3 (đoạn năm bác; Dừng lại nghĩ sau đoạn bốn; câu q6 lời Na). Thêm 03/12 cho SK-105, nháp AI.
+note: Bài 3 (đoạn năm bác; Dừng lại nghĩ sau đoạn bốn; câu q6 lời Na). Thêm 03/12 cho SK-105, nháp AI. SK-138 (08/12, E): `correction` bỏ "và gió" cho khớp bài 3 viết lại (chỉ núi và biển; gió để bài 4).
 
 ### monsoon_is_a_storm
 id: 9cc17fc5-d4b4-4a89-8ee9-af816f0f9b50
@@ -72,10 +72,10 @@ note: Bài 4 (đoạn một định nghĩa, đoạn ba tới năm bác; câu q6 
 id: b4932f8e-0e7c-46bd-ae59-58e2a79be307
 statement.en: Deserts are always hot and sandy. A cold place cannot be a desert.
 statement.vi: Sa mạc lúc nào cũng nóng và đầy cát. Nơi lạnh không thể là sa mạc.
-correction.en: A desert is a place with very little rain. Some deserts are cold, like Antarctica and the Gobi.
-correction.vi: Sa mạc là nơi có rất ít mưa. Có sa mạc lạnh, như châu Nam Cực và sa mạc Gô-bi.
+correction.en: A desert is a place with very little rain. Some deserts are cold, like icy Antarctica.
+correction.vi: Sa mạc là nơi có rất ít mưa. Có sa mạc lạnh, như châu Nam Cực phủ băng.
 > [CẦN KIỂM] Sa mạc được định nghĩa theo lượng mưa (thường dưới khoảng hai trăm năm mươi mi-li-mét mỗi năm), không theo nhiệt độ; châu Nam Cực là sa mạc lớn nhất; Gô-bi có mùa đông rất lạnh; chỉ khoảng một phần năm diện tích sa mạc là đồi cát. Nguồn (chưa mở): USGS, "What is a desert?"; NASA Earth Observatory, "Desert" (Mission: Biomes); Encyclopaedia Britannica, "Gobi". Ý sai sinh ra vì tranh ảnh sa mạc hầu như luôn là đồi cát dưới nắng.
-note: Bài 5 (đoạn một định nghĩa, đoạn năm bác; câu q6 lời Na). Thêm 03/12 cho SK-105 (người B), nháp AI.
+note: Bài 5 (đoạn một, năm bác; câu q6 lời Na). Thêm 03/12 cho SK-105 (người B), nháp AI. SK-138 (08/12, F): bỏ "và Gô-bi" khỏi `correction` vì đoạn ba bài 5 viết lại không còn nói mùa đông Gô-bi (K10).
 
 ### sea_water_stays_put
 id: e83196d2-3d61-48f4-8d2c-45b0df73c370
@@ -114,7 +114,7 @@ play: arrange_board/axis
 q5: single_choice
 q6: true_false
 tier: 1
-> Bậc 1 (soạn 03/12): Chơi `axis` năm ô "thời gian ngắn hơn → dài hơn" (cơn mưa rào mười phút làm ô mốc → thời tiết hôm nay → thời tiết tuần này → một mùa mưa → ba mươi năm: khí hậu), hai nhãn đầu trục, không số đo. Thẻ giấy cắt là "ô bầu trời" nhiều dần (một đám mây → một ô → một hàng bảy ô → một khối ô → một lưới lớn). Câu q3 `order_sequence` xếp cách nhà khoa học tìm ra khí hậu, khác chuỗi Chơi. Misconception `weather_equals_climate`. Không thí nghiệm. Khớp bài thật.
+> Bậc 1 (soạn 03/12): Chơi `axis` năm ô "thời gian ngắn hơn → dài hơn" (cơn mưa rào mười phút làm ô mốc → thời tiết hôm nay → thời tiết tuần này → một mùa mưa → ba mươi năm: khí hậu), hai nhãn đầu trục, không số đo. Thẻ giấy cắt là "ô bầu trời" nhiều dần (một đám mây → một ô → một hàng bảy ô → một khối ô → một lưới lớn). Câu q3 `order_sequence` xếp cách nhà khoa học tìm ra khí hậu, khác chuỗi Chơi. Misconception `weather_equals_climate`. Không thí nghiệm. Khớp bài thật. SK-138 (08/12, E, dựng lại chữ): câu hỏi trục "How are weather and climate different?"; ghép [1,2,4]; K14 = 4 (weather, climate, average, climate graph; bỏ `rainfall`); q2 version 2 (nhãn "rain"); Chơi không đổi.
 
 ### 02-vi-sao-xich-dao-nong
 thinking_tool: causal_chain
@@ -122,7 +122,7 @@ play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 1
-> Bậc 1 (soạn 03/12): Chơi `row` năm ô "hành trình một tia nắng tới vùng cực" (nắng tới ở góc rất xiên làm ô mốc → đi qua nhiều không khí → trải trên một vùng rộng → băng trắng phản chiếu phần lớn → mặt đất vẫn lạnh cóng), không nhãn mũi tên. Khởi động w1 ôn Scientist #1 bài 4 *Vì sao có mùa?* (`recall_from`). Không dạy lại trục nghiêng, bán cầu (G4). Misconception `equator_closer_to_sun`; `multi_choice` hai đáp án đúng. Không thí nghiệm. Khớp bài thật.
+> Bậc 1 (soạn 03/12): Chơi `row` năm ô "hành trình một tia nắng tới vùng cực" (nắng tới ở góc rất xiên làm ô mốc → đi qua nhiều không khí → trải trên một vùng rộng → băng trắng phản chiếu phần lớn → mặt đất vẫn lạnh cóng), không nhãn mũi tên. Khởi động w1 ôn Scientist #1 bài 4 *Vì sao có mùa?* (`recall_from`). Không dạy lại trục nghiêng, bán cầu (G4). Misconception `equator_closer_to_sun`; `multi_choice` hai đáp án đúng. Không thí nghiệm. Khớp bài thật. SK-138 (08/12, E, viết lại chữ): câu hỏi trục "Why are the poles cold, even when the Sun never sets?"; ghép [2,3,4]; K14 = 4 (latitude, reflect, midnight sun, polar night; bỏ `absorb`); Chơi không đổi.
 
 ### 03-cac-doi-khi-hau
 thinking_tool: layer
@@ -130,7 +130,7 @@ play: arrange_board/stack
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (soạn 03/12): Chơi `stack` năm tầng "từ Bắc Cực xuống xích đạo" (đới cực làm ô mốc ở trên → đới lạnh → đới ôn hoà → đới khô → đới nhiệt đới), không nhãn tầng, có hình nền nửa quả cầu giấy cắt với năm dải nhạt cùng màu (không lộ thứ tự). Đới khô xếp giữa ôn hoà và nhiệt đới là cách đơn giản hoá (dải sa mạc cận nhiệt; [CẦN KIỂM] ở bài). Misconception `same_latitude_same_climate`; `multi_choice` ba đáp án đúng. Không thí nghiệm. Khớp bài thật.
+> Bậc 2 (soạn 03/12): Chơi `stack` năm tầng "từ Bắc Cực xuống xích đạo" (đới cực làm ô mốc ở trên → đới lạnh → đới ôn hoà → đới khô → đới nhiệt đới), không nhãn tầng, có hình nền nửa quả cầu giấy cắt với năm dải nhạt cùng màu (không lộ thứ tự). Đới khô xếp giữa ôn hoà và nhiệt đới là cách đơn giản hoá (dải sa mạc cận nhiệt; [CẦN KIỂM] ở bài). Misconception `same_latitude_same_climate`; `multi_choice` ba đáp án đúng. Không thí nghiệm. Khớp bài thật. SK-138 (08/12, E, viết lại chữ): câu hỏi trục "What pattern do climates follow, and what bends it?"; ghép [1,3,5]; K14 = 4 (climate zone, tropical, temperate, altitude; bỏ `desert`); q2, q3, q4 version 2; Chơi không đổi.
 
 ### 04-gio-mua
 thinking_tool: feedback_loop
@@ -138,7 +138,7 @@ play: arrange_board/cycle
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (soạn 03/12): Chơi `cycle` năm ô "một năm gió mùa" (mùa hè, đất liền nóng hơn biển làm ô mốc → gió ẩm thổi từ biển vào → mưa lớn, mùa mưa → mùa đông, đất liền lạnh hơn biển → gió khô thổi ra biển, mùa khô → về ô đầu), không nhãn mũi tên, có hình nền. Có thí nghiệm "Đất hay nước?". Ví dụ Nam Á, Tây Phi, Bắc Úc; Việt Nam một câu (pm 03/12, G5). Không bản đồ gió mùa thật; sơ đồ đất–biển tượng trưng. Misconception `monsoon_is_a_storm`; `multi_choice` một đáp án đúng. Thẻ thưởng `mawsynram` (`rare`). Khớp bài thật.
+> Bậc 2 (soạn 03/12): Chơi `cycle` năm ô "một năm gió mùa" (mùa hè, đất liền nóng hơn biển làm ô mốc → gió ẩm thổi từ biển vào → mưa lớn, mùa mưa → mùa đông, đất liền lạnh hơn biển → gió khô thổi ra biển, mùa khô → về ô đầu), không nhãn mũi tên, có hình nền. Có thí nghiệm "Đất hay nước?". Ví dụ Nam Á, Tây Phi, Bắc Úc; Việt Nam một câu (pm 03/12, G5). Không bản đồ gió mùa thật; sơ đồ đất–biển tượng trưng. Misconception `monsoon_is_a_storm`; `multi_choice` một đáp án đúng. Thẻ thưởng `mawsynram` (`rare`). Khớp bài thật. SK-138 (08/12, E, viết lại chữ): câu hỏi trục "Why does a monsoon bring rain in summer but not in winter?"; ghép [2,3,5]; K14 = 4 (monsoon, moist, downpour, reverse; bỏ vapour, condense); w2, q3 version 2; Chơi, thí nghiệm không đổi.
 
 ### 05-sa-mac-hinh-thanh
 thinking_tool: causal_chain
@@ -146,7 +146,7 @@ play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (soạn 03/12, người B): Chơi `row` năm ô **không ô mốc**, chuỗi "bóng mưa" (gió ẩm thổi vào từ biển → không khí leo lên núi và lạnh đi → mưa rơi ở sườn đón gió → không khí khô đổ xuống sườn bên kia → vùng đất phía sau rất ít mưa). Sa mạc định nghĩa theo mưa; ba nguyên nhân: dải khí chìm, vùng bóng mưa, nằm sâu trong lục địa; sa mạc vùng cực (Nam Cực) và Gô-bi cạnh Xa-ha-ra. Misconception `deserts_always_hot`; `multi_choice` hai đáp án đúng. Dãy format fbb·tf·mc·sc·sc·tf (khác bài 4). Không thí nghiệm. Thẻ thưởng `atacama` (common). Khớp bài thật.
+> Bậc 2 (soạn 03/12, người B): Chơi `row` năm ô **không ô mốc**, chuỗi "bóng mưa" (gió ẩm thổi vào từ biển → không khí leo lên núi và lạnh đi → mưa rơi ở sườn đón gió → không khí khô đổ xuống sườn bên kia → vùng đất phía sau rất ít mưa). Sa mạc định nghĩa theo mưa; ba nguyên nhân: dải khí chìm, vùng bóng mưa, nằm sâu trong lục địa; sa mạc vùng cực (Nam Cực) cạnh Xa-ha-ra, Gô-bi làm ví dụ "xa biển". Misconception `deserts_always_hot`; `multi_choice` hai đáp án đúng. Dãy format fbb·tf·mc·sc·sc·tf (khác bài 4). Không thí nghiệm. Thẻ thưởng `atacama` (common). Khớp bài thật. SK-138 (08/12, F, viết lại chữ): đoạn đọc mở bằng câu hỏi dẫn, thêm câu hỏi trục "Why do some places get almost no rain?"; ghép ý chính [1,2,4]; K14 = 4; q1 đổi ba lựa chọn sai thành từ đã học (sa mạc vùng cực, gió mùa, đới khí hậu), q3 đổi một lựa chọn; Chơi không đổi.
 
 ### 06-dong-hai-luu
 thinking_tool: feedback_loop
@@ -154,7 +154,7 @@ play: arrange_board/cycle
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (soạn 03/12, người B): Chơi `cycle` năm ô, ô mốc `arrange_s1` "nước lạnh, mặn chìm xuống gần cực" → chảy chậm dọc đáy biển → dâng lên ở nơi xa → chảy trên mặt, ấm dần ở vùng nhiệt đới → chảy về phía cực, toả hơi ấm, nguội đi → về ô đầu; có hình nền. Ví dụ Gơn-xtrim (Na Uy so với Ca-na-đa), dòng lạnh làm A-ta-ca-ma khô, vòng sâu khoảng một nghìn năm. Có thí nghiệm "Viên đá xanh" (đá lạnh, màu thực phẩm, cốc trong, nước máy nhiệt độ phòng). Không bản đồ hải lưu thật (quả cầu giấy cắt, biển tượng trưng). Misconception `sea_water_stays_put`; `multi_choice` ba đáp án đúng. Dãy format sc·fbb·tf·mc·sc·tf (khác bài 5). Thẻ thưởng `gulf_stream` (common). Khớp bài thật.
+> Bậc 2 (soạn 03/12, người B): Chơi `cycle` năm ô, ô mốc `arrange_s1` "nước lạnh, mặn chìm xuống gần cực" → chảy chậm dọc đáy biển → dâng lên ở nơi xa → chảy trên mặt, ấm dần ở vùng nhiệt đới → chảy về phía cực, toả hơi ấm, nguội đi → về ô đầu; có hình nền. Ví dụ Gơn-xtrim (Na Uy so với Ca-na-đa), dòng lạnh làm A-ta-ca-ma khô. Có thí nghiệm "Viên đá xanh" (đá lạnh, màu thực phẩm, cốc trong, nước máy nhiệt độ phòng). Không bản đồ hải lưu thật (quả cầu giấy cắt, biển tượng trưng). Misconception `sea_water_stays_put`; `multi_choice` ba đáp án đúng. Dãy format sc·fbb·tf·mc·sc·tf (khác bài 5). Thẻ thưởng `gulf_stream` (common). Khớp bài thật. SK-138 (08/12, F, dựng lại chữ): mở bằng lá trên sông (dòng hải lưu như sông trong biển), câu hỏi trục "How does the sea carry heat round the world?", ý chính không thuật ngữ, bỏ "một nghìn năm" và "nhiều nước hơn mọi sông" (K16); ghép [1,3,5]; K14 = 4; q2 đổi một lựa chọn (bỏ "tide"), q4 đổi một đáp án; Chơi, thí nghiệm không đổi.
 
 ### 07-khi-hau-va-su-song
 thinking_tool: layer
@@ -163,7 +163,7 @@ q5: single_choice
 q6: true_false
 tier: 4
 capstone: true
-> Bậc 4, capstone (soạn 03/12, người B): ráp hình lớn `stack` **năm** tầng "các tầng sự sống trên một ngọn núi cao gần xích đạo", không ô mốc, có hình nền: băng tuyết trên đỉnh → đá trơ lạnh, khô → bụi thấp và cây khổng lồ, mát, nhiều sương → rừng mây mù, mưa nhiều nhất → đồng cỏ nóng, mùa khô dài ở chân núi. Đổi so với khung: chân núi là đồng cỏ, không phải rừng mưa (theo các đai thật của Ki-li-man-gia-rô; rừng ở đai mây, nối bài 5), năm tầng cho vừa bốn tới sáu thẻ. Hai mạch: khí hậu (bài 2–6) và sự sống. Câu hỏi mở trả lời lại Câu hỏi lớn và nối sang sự sống. Misconception `heat_alone_decides`; `multi_choice` một đáp án đúng. Dãy format tf·fbb·os·mc·sc·tf (khác bài 6). Không thí nghiệm. Thẻ thưởng `fog_beetle` (`rare`). Khớp bài thật.
+> Bậc 4, capstone (soạn 03/12, người B): ráp hình lớn `stack` **năm** tầng "các tầng sự sống trên một ngọn núi cao gần xích đạo", không ô mốc, có hình nền: băng tuyết trên đỉnh → đá trơ lạnh, khô → bụi thấp và cây khổng lồ, mát, nhiều sương → rừng mây mù, mưa nhiều nhất → đồng cỏ nóng, mùa khô dài ở chân núi. Đổi so với khung: chân núi là đồng cỏ, không phải rừng mưa (theo các đai thật của Ki-li-man-gia-rô; rừng ở đai mây, nối bài 5), năm tầng cho vừa bốn tới sáu thẻ. Hai mạch: khí hậu (bài 2–6) và sự sống. Câu hỏi mở trả lời lại Câu hỏi lớn và nối sang sự sống. Misconception `heat_alone_decides`; `multi_choice` một đáp án đúng. Dãy format tf·fbb·os·mc·sc·tf (khác bài 6). Không thí nghiệm. Thẻ thưởng `fog_beetle` (`rare`). Khớp bài thật. SK-138 (08/12, F, viết lại chữ): câu hỏi trục "How does climate decide what lives where?" (đoạn cuối trả lời); ghép [1,4,5]; K14 = 4; w2, q2, q3 đổi lựa chọn (bỏ "glacier/valley/canyon", "savanna/rainforest", "hunters"); Chơi, thẻ thưởng không đổi.
 
 ## Ghi chú
 
@@ -185,11 +185,11 @@ capstone: true
 
 - **Explorer *Thời tiết và các mùa*:** thời tiết hôm nay, bốn mùa, mùa mưa và mùa khô (`rainy season`, `dry season` là từ core ở bài 4 của chủ đề đó), mười hai tháng. Chủ đề đó không dùng chữ "khí hậu". Bài 1 nhắc mùa mưa, mùa khô như điều bé đã biết, không in đậm.
 - **Discoverer *Thời tiết và thiên tai* bài 1:** các kiểu thời tiết; gió là không khí chuyển động; mây là giọt nước nhỏ (`weather`, `wind`, `cloud` là từ core). Không in đậm lại. Bài 3 của chủ đề đó dạy bão; bài 4 ở đây tách gió mùa khỏi bão, không dạy lại bão.
-- **Discoverer *Nước đổi dạng* bài 4 và Scientist #1 bài 8:** `temperature`, `atmosphere` đã là từ core; chủ đề này dùng không in đậm. Discoverer *Ánh sáng, bóng và cầu vồng* bài 7: `reflect` đã là từ core; bài 2 dùng "reflect" không in đậm, từ mới là `absorb`.
+- **Discoverer *Nước đổi dạng* bài 4 và Scientist #1 bài 8:** `temperature`, `atmosphere` đã là từ core; chủ đề này dùng không in đậm. Discoverer *Ánh sáng, bóng và cầu vồng* bài 7: `reflect` đã là từ core; bài 2 (SK-138) in đậm `reflect` như từ thường dùng nhắc lại, từ mới còn lại là `latitude`, `midnight sun`, `polar night`; không dạy `absorb`.
 - **Scientist #1 bài 4 *Vì sao có mùa?*:** trục nghiêng, bán cầu, nắng thẳng và nắng xiên, xích đạo ấm quanh năm, có nơi mùa mưa và mùa khô (`axis`, `tilt`, `hemisphere`, `equator`, `slant`, `season`). Bài 2 nhắc một đoạn "Em đã biết…", không in đậm các từ này, không lặp thí nghiệm đèn pin nghiêng; đào sâu: Trái Đất cong nên nắng xiên dần theo vĩ độ, nắng xiên đi qua nhiều không khí, băng phản chiếu, đêm địa cực và Mặt Trời nửa đêm.
 - **Explorer *Những nơi sống trên Trái Đất*:** tên các nơi sống (Bắc Cực, Nam Cực, rừng mưa, xa-van, sa mạc) và con vật ở đó. Bài 3 giải thích nơi đó thuộc đới nào và vì sao; chuyện sinh vật hợp với khí hậu để bài 7.
 - **Scientist #9 *Trái Đất đang nóng lên*:** biến đổi khí hậu, nóng lên toàn cầu, băng tan. Chủ đề này **không** dùng "climate change", "global warming", "biến đổi khí hậu", "nóng lên toàn cầu", "băng đang tan", không nói khí hậu "đang thay đổi".
-- **Trong chủ đề:** `climate`, `average`, `rainfall`, `climate graph` là từ core bài 1; các bài sau dùng lại không in đậm. `latitude` của bài 2, `altitude` của bài 3; bài 4 dùng "biển ấm, đất nóng" không dạy lại vĩ độ. Sa mạc hình thành (bài 5) không dạy ở bài 3: bài 3 chỉ nói "dải khô ngay ngoài vùng nhiệt đới". Dòng hải lưu (bài 6) không dạy ở bài 3: bài 3 chỉ nói "nơi gần biển có mùa đông dịu hơn".
+- **Trong chủ đề:** (SK-138, 08/12, E) từ core bốn từ mỗi bài: bài 1 `weather`, `climate`, `average`, `climate graph` (không còn `rainfall`); bài 2 `latitude`, `reflect`, `midnight sun`, `polar night` (không còn `absorb`); bài 3 `climate zone`, `tropical`, `temperate`, `altitude`; bài 4 `monsoon`, `moist`, `downpour`, `reverse`. Chữ bé đọc ở bài 1–4 tránh `desert`, `vapour`, `condense`, `rainfall`. Dưới đây là bản cũ, vẫn đúng ở chỗ: `climate`, `average`, `climate graph` là từ core bài 1; các bài sau dùng lại không in đậm. `latitude` của bài 2, `altitude` của bài 3; bài 4 dùng "biển ấm, đất nóng" không dạy lại vĩ độ. Sa mạc hình thành (bài 5) không dạy ở bài 3: bài 3 chỉ nói "dải khô ngay ngoài vùng nhiệt đới". Dòng hải lưu (bài 6) không dạy ở bài 3: bài 3 chỉ nói "nơi gần biển có mùa đông dịu hơn".
 
 ### An toàn
 
@@ -221,4 +221,4 @@ capstone: true
 
 ### Chấm Mức (tạm)
 
-A3 · B2 · C2 · D2 · E3 = mười hai điểm, Mức 4. A3: khí hậu là trung bình nhiều năm, thang toàn cầu. E3: đọc biểu đồ khí hậu. D2: climate, average, rainfall, latitude, absorb, climate zone, tropical, temperate, altitude, monsoon.
+A3 · B2 · C2 · D2 · E3 = mười hai điểm, Mức 4. A3: khí hậu là trung bình nhiều năm, thang toàn cầu. E3: đọc biểu đồ khí hậu. D2: weather, climate, average, climate graph, latitude, reflect, midnight sun, polar night, climate zone, tropical, temperate, altitude, monsoon, moist, downpour, reverse (bài 1–4 sau SK-138, bốn từ mỗi bài; bài 5–7 F cập nhật).

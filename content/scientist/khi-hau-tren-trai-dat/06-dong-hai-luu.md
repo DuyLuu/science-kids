@@ -26,14 +26,15 @@ vi: Em giải thích được dòng hải lưu chở hơi ấm đi khắp thế 
 > Không dạy: lực Co-ri-ô-lít, tên các vòng hoàn lưu, nước trồi như thuật ngữ, El Niño, dòng chảy chậm lại hay "ngừng" (thuộc chủ đề biến đổi khí hậu, Scientist #9).
 
 ## Ý chính
-1.en: Ocean currents are huge rivers of water that flow through the sea.
-1.vi: Dòng hải lưu là những dòng sông nước khổng lồ chảy trong biển.
-2.en: Warm currents carry heat towards the poles, and cold currents cool the coasts they pass.
-2.vi: Dòng hải lưu nóng chở hơi ấm về phía hai cực, còn dòng hải lưu lạnh làm mát những bờ biển nó chảy qua.
-3.en: Cold, salty water sinks near the poles and creeps slowly through the deep ocean.
-3.vi: Nước lạnh và mặn chìm xuống ở gần hai cực rồi bò chậm qua đáy đại dương sâu.
-> Từ cụ thể tới trừu tượng: dòng chảy nhìn thấy được trên mặt biển → dòng chở hơi ấm, làm đổi khí hậu → dòng sâu vô hình nối cả Trái Đất. Câu EN mười hai, mười lăm, mười bốn từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("Ocean currents are like huge rivers flowing through the sea.": ocean, current, huge, river, flow, sea); ý hai ↔ đoạn ba ("Warm currents carry heat from the tropics towards the poles.": warm, current, carry, heat, towards, pole); ý ba ↔ đoạn năm ("Near the poles, sea water gets very cold and salty, so it sinks.": near, pole, water, cold, salty, sink). Đoạn hai chung với ý một hai từ (current, ocean), ít hơn đoạn một; đoạn bốn chung với ý hai bốn từ (cold, current, pole, towards), ít hơn đoạn ba.
+1.en: Steady winds push sea water along, like a river in the sea.
+1.vi: Gió thổi đều đẩy nước biển đi, giống như một dòng sông trong biển.
+2.en: A current can warm or cool the coast it flows past.
+2.vi: Một dòng biển có thể làm ấm hay làm mát bờ biển mà nó chảy qua.
+3.en: Near the poles, cold water sinks and creeps along the sea floor.
+3.vi: Gần hai cực, nước lạnh chìm xuống rồi bò dọc đáy biển.
+> Từ cụ thể tới trừu tượng: dòng chảy nhìn thấy trên mặt biển (so với dòng sông) → dòng chở hơi ấm hay lạnh, đổi khí hậu bờ biển → dòng sâu vô hình. Câu EN mười hai, mười một, mười hai từ. Không ý nào chứa thuật ngữ mới; ý một có so sánh dòng sông (K4, K8).
+> K1–K16 (SK-138, 08/12): bậc dựng lại (rà mẫu: trượt K1, K3, K4, K5, K8 nặng; K6, K15, K16 nhẹ); trước trượt 8/16 → sau 0/16 (tự chấm); K14 = 4 (ocean current, warm current, cold current, deep current; "denser", "tropical" đã học ở Scientist #3 và bài 3; Gơn-xtrim, Na Uy, A-ta-ca-ma là tên riêng). Ghép dự kiến [1,3,5] (không đổi bảng `KeyPointPicturesTests`). Vòng 3 (08/12): K4 đoạn năm có so sánh mật ong (`[CẦN KIỂM]`), gợi ý q3 hỏi mật ong thả vào nước; đoạn hai VI rút còn khoảng 239 ký tự; q2 "Near a pole" (K10); q4 nhãn "Start flowing when a big storm comes" (K11). Nợ K11: q1 "Fish swimming" cần chữ và ảnh mới.
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("A leaf in a river is pushed along by the water.": push, along, water, river); ý hai ↔ đoạn ba ("What if warm water flowed past a cold coast?": warm, flow, past, coast); ý ba ↔ đoạn năm ("Near the poles, sea water gets cold and salty.": near, pole, water, cold, sea). Đoạn hai ("What happens to a seed that falls into the sea?") chung với ý một và ý ba một từ (sea); đoạn bốn ("Why is a coast beside a cold sea so dry?") chung với ý hai một từ (coast); đoạn ba chung với ý một một từ (water) và ý ba hai từ (water, cold), ít hơn đoạn năm.
 
 ## Khởi động
 
@@ -57,10 +58,10 @@ hint.en: Think about where wet wind drops its rain.
 hint.vi: Em nghĩ xem gió ẩm đổ mưa ở đâu.
 explanation_correct.en: Right. Wet wind rains on the near side, so the land behind stays dry.
 explanation_correct.vi: Đúng vậy. Gió ẩm đổ mưa ở phía trước núi, nên vùng đất phía sau vẫn khô.
-explanation_wrong.en: It is false. The land behind a mountain is often in a rain shadow.
-explanation_wrong.vi: Câu này sai. Vùng đất phía sau núi thường nằm trong vùng bóng mưa.
-feedback_true.en: The air drops its rain going up the mountain. It comes down the far side dry.
-feedback_true.vi: Không khí đổ mưa khi leo lên núi. Nó đi xuống phía bên kia thì đã khô.
+explanation_wrong.en: It is false. Rain falls first, so the land behind stays dry.
+explanation_wrong.vi: Câu này sai. Mưa rơi trước, nên vùng đất phía sau vẫn khô.
+feedback_true.en: Air drops its rain going up the mountain. So it comes down dry.
+feedback_true.vi: Không khí đổ mưa khi leo lên núi. Vì thế nó đi xuống bên kia đã khô.
 > Hình là mặt cắt hòn đảo chưa có mây mưa (hình câu q5 bài 5; trong bài 5 app ẩn hình này, nên đây là lần hiện đầu tiên). `alt` không lộ đáp án. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn).
 
 ### w2
@@ -80,16 +81,20 @@ hint.en: Think about how the sunlight hits the equator.
 hint.vi: Em nghĩ xem nắng chiếu xuống xích đạo thế nào.
 explanation_correct.en: Yes. Strong, direct sunlight keeps the tropics warm all year.
 explanation_correct.vi: Đúng rồi. Nắng chiếu thẳng và mạnh giữ cho vùng nhiệt đới ấm quanh năm.
-explanation_wrong.en: It is true. Near the equator, the Sun shines strongly all year.
-explanation_wrong.vi: Câu này đúng. Gần xích đạo, nắng chiếu mạnh suốt cả năm.
+explanation_wrong.en: It is true, because sunlight hits the equator straight on all year.
+explanation_wrong.vi: Câu này đúng, vì nắng chiếu thẳng xuống xích đạo suốt cả năm.
 feedback_false.en: Near the equator, sunlight hits straight on all year, so it stays warm.
 feedback_false.vi: Gần xích đạo, nắng chiếu thẳng xuống quanh năm, nên trời luôn ấm.
 > Chữ "tropics" · "vùng nhiệt đới" theo bài 3 (người A); người A dùng chữ khác thì sửa đoạn ba và câu này cho khớp.
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười tám từ EN (đếm tay 03/12: bốn mươi hai, ba mươi chín, bốn mươi ba, bốn mươi tư, năm mươi), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 238 · 230 · 252 · 232 · 249, dài nhất đoạn ba khoảng hai trăm năm mươi hai. VI khoảng 248 · 245 · 258 · 235 · 239, dài nhất đoạn ba khoảng hai trăm năm mươi tám. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: dòng hải lưu như sông trong biển, gió đẩy, xoay vòng → bằng chứng: hạt cây nhiệt đới trôi tới Na Uy → dòng nóng Gơn-xtrim giữ cảng Na Uy không đóng băng, Ca-na-đa gần xích đạo hơn mà biển đóng băng → dòng lạnh làm bờ tây Nam Mỹ khô (nối bài 5) → nước lạnh, mặn chìm ở gần cực, dòng sâu đi quanh Trái Đất khoảng một nghìn năm.
+> Câu hỏi trục: How does the sea carry heat round the world? · Biển chở hơi ấm đi khắp thế giới bằng cách nào?
+> Dựng lại chữ 08/12 (SK-138, nháp AI; rà mẫu `sk-125-ra-mau-scientist.md` B3). Năm đoạn, khoảng hai trăm hai mươi từ EN (đếm tay: bốn mươi ba, bốn mươi bốn, bốn mươi hai, bốn mươi sáu, bốn mươi bảy), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 219 · 239 · 235 · 243 · 240; VI soạn khoảng 215 · 235 · 245 · 240 · 235 (đoạn ba, bốn sát mức, máy đếm lại).
+> Mạch: lá trên sông → biển cũng có "sông", gió đẩy (dòng mặt) → hạt cây trôi là bằng chứng nước chảy → nước ấm chảy tới bờ lạnh (Gơn-xtrim, Na Uy so với Ca-na-đa) → dòng lạnh làm bờ A-ta-ca-ma khô (nối bài 5: không khí lạnh giữ ít hơi nước) → nước lạnh, mặn chìm ở gần cực, bò đáy, trồi lên: dòng mặt và dòng sâu cùng chở hơi ấm đi khắp thế giới (đoạn cuối trả lời trục). Câu hỏi dẫn mở đoạn hai, ba, bốn.
+> Bỏ so với bản trước: "một số dòng chở nhiều nước hơn mọi sông cộng lại", "khoảng một nghìn năm" (K16: số lớn không mốc), "dòng lạnh chảy từ hai cực về xích đạo" (K1, K3 của rà mẫu).
+> Soát K15 (câu sự kiện mới / câu đỡ): đoạn một 2/3 (lá trên sông, "sông của biển", đặt tên); đoạn hai 3/2 (câu hỏi, câu suy ra); đoạn ba 3/2 (câu hỏi, đặt tên); đoạn bốn 3/3 (câu hỏi, câu nhắc "không khí lạnh giữ ít hơi nước" của bài 5, đặt tên); đoạn năm 3/2 (đặt tên kèm so sánh sông chậm, câu tóm). K16: không đoạn nào có số.
+> [CẦN KIỂM] So sánh mới: (1) lá trên sông, "biển cũng có những dòng sông của riêng nó" (dòng hải lưu như dòng sông trong biển: nước chảy theo một hướng; khác sông ở chỗ không có bờ); (2) "dòng sâu chảy như một dòng sông rất chậm" (dòng sâu chảy rất chậm, vài xăng-ti-mét mỗi giây). Câu "ngoài khơi miền đông Ca-na-đa, băng hình thành" (biển Lap-ra-đo có băng mùa đông) thay cho "ở Ca-na-đa biển đóng băng" để khỏi nói cả nước Ca-na-đa.
 > Dừng lại nghĩ sau đoạn bốn: nước biển gần cực rất lạnh và mặn thì làm gì; đoạn năm và thí nghiệm trả lời. Không chấm (D6).
 > Từ in đậm: ocean current (đoạn một), warm current (đoạn ba), cold current (đoạn bốn), deep current (đoạn năm).
 > Hình: bốn ảnh thật (xoáy nước trên biển từ vũ trụ; hạt cây trôi dạt trên bãi; vịnh Na Uy mùa đông không đóng băng; bờ sa mạc A-ta-ca-ma bên biển lạnh) và một sơ đồ giấy cắt (mặt cắt đại dương, nước chìm ở cực, bò dọc đáy).
@@ -103,32 +108,32 @@ stop.question.en: Water near the poles gets very cold and salty. What do you thi
 stop.question.vi: Nước biển gần hai cực rất lạnh và rất mặn. Em nghĩ nước sẽ làm gì?
 
 #### paragraph read_p1
-text.en: **Ocean currents**{ocean_current} are like huge rivers flowing through the sea. Some carry more water than all the rivers on land put together. Steady winds push the surface water along, day after day. In each ocean, the currents swirl round in giant loops.
-text.vi: Dòng hải lưu giống những dòng sông khổng lồ chảy trong biển. Có dòng chở nhiều nước hơn tất cả sông trên đất liền cộng lại. Gió thổi đều đẩy lớp nước mặt đi, ngày này qua ngày khác. Trong mỗi đại dương, các dòng hải lưu xoay thành những vòng lớn.
+text.en: A leaf in a river is pushed along by the water. The sea has its own rivers. Steady winds push the surface water along, day after day. We call each stream an **ocean current**{ocean_current}. In each ocean, they swirl round in giant loops.
+text.vi: Chiếc lá trên sông bị dòng nước đẩy đi. Biển cũng có những dòng sông của riêng nó. Gió thổi đều đẩy lớp nước mặt đi, ngày này qua ngày khác. Ta gọi mỗi dòng như thế là một dòng hải lưu. Ở mỗi đại dương, chúng xoáy thành những vòng lớn.
 image.brief: [ảnh] Ảnh vệ tinh NASA (phạm vi công cộng, ví dụ NASA Earth Observatory, Landsat hay MODIS): mặt biển xanh lam có những xoáy, vệt xanh lục và ngọc (sinh vật phù du) cuộn theo dòng chảy, **không thấy đất liền** (hoặc chỉ một mép đất không phải châu Á). Vùng biển: Đại Tây Dương, Nam Đại Dương hay biển Ba-ren; **không** ảnh vùng biển châu Á, Đông Nam Á, Biển Đông. Không chữ, không thang màu, không lưới. Từ khoá tìm ảnh (EN): NASA phytoplankton swirls ocean eddies satellite
 image.alt.en: Green and blue swirls on the sea, seen from space
 image.alt.vi: Những xoáy xanh lục và xanh lam trên biển, nhìn từ vũ trụ
 > [CẦN KIỂM] (1) Dòng hải lưu mặt chủ yếu do gió thổi đều (gió mậu dịch, gió tây) đẩy; trong mỗi đại dương lớn, dòng mặt xoay thành vòng lớn (vòng hoàn lưu). (2) Dòng Gơn-xtrim chở lượng nước lớn hơn mọi con sông trên Trái Đất cộng lại (khoảng ba mươi tới một trăm năm mươi triệu mét khối mỗi giây so với khoảng một triệu mét khối mỗi giây của mọi sông). Nguồn (chưa mở): NOAA Ocean Service, "What is the Gulf Stream?", https://oceanservice.noaa.gov/facts/gulfstream.html ; NOAA Ocean Service, "Ocean currents" (Education); NASA Earth Observatory, "Ocean eddies". Chữ cho trẻ không nêu số, không dạy tên "vòng hoàn lưu".
 
 #### paragraph read_p2
-text.en: Currents can carry floating things across a whole ocean. Seeds from tropical forests can float for months. Some wash up on beaches thousands of kilometres away, as far north as Norway. Where they land shows where the water flowed.
-text.vi: Dòng hải lưu có thể chở vật nổi đi qua cả một đại dương. Hạt của cây rừng nhiệt đới có thể trôi nổi hàng tháng trời. Có hạt dạt vào bãi biển cách xa hàng nghìn ki-lô-mét, lên tận Na Uy ở phía bắc. Nơi hạt dạt vào cho biết nước đã chảy về đâu.
+text.en: What happens to a seed that falls into the sea? Currents can carry it across a whole ocean. Seeds from tropical forests can float for months. They wash up on beaches far away, even in Norway. So where seeds land shows how the water flowed.
+text.vi: Chuyện gì xảy ra với hạt cây rơi xuống biển? Dòng hải lưu có thể chở nó qua cả đại dương. Hạt cây rừng nhiệt đới có thể trôi hàng tháng. Có hạt dạt vào những bãi biển rất xa, tận Na Uy. Vì thế, nơi hạt dạt vào cho biết nước đã chảy đi đâu.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2 (khung đọc): một hạt cây to, nâu bóng, hình tim hay hình đĩa (hạt "đậu biển") nằm trên cát ướt, mép sóng trắng ở một bên, vài mảnh rong. Không tay, không người, không thước, không mũi tên, không chữ. (Đổi từ ảnh thật 04/12: không có ảnh hợp lệ hạt trôi dạt trên cát, chỉ có hạt cầm tay, bày trên bàn hay đã nảy mầm.) Từ khoá tìm ảnh (EN): sea bean seed on wet sand illustration
 image.alt.en: A big, shiny brown seed on wet sand
 image.alt.vi: Một hạt cây to, nâu bóng trên cát ướt
 > [CẦN KIỂM] Hạt "đậu biển" (sea bean, ví dụ *Entada gigas*) từ vùng Ca-ri-bê, Trung Mỹ trôi theo dòng Gơn-xtrim và dòng Bắc Đại Tây Dương, dạt vào bờ Ai-len, Anh, Na Uy; hạt trôi được hơn một năm. Nguồn (chưa mở): Natural History Museum (London), "Sea beans"; Gunn & Dennis, *World Guide to Tropical Drift Seeds and Fruits* (sách); Encyclopaedia Britannica, "Entada". Chữ cho trẻ nói "for months", không nêu tên loài.
 
 #### paragraph read_p3
-text.en: **Warm currents**{warm_current} carry heat from the tropics towards the poles. The warm Gulf Stream flows across the Atlantic towards Europe. Its warmth keeps harbours in northern Norway free of ice all winter. Yet in Canada, much closer to the equator, the sea freezes.
-text.vi: Dòng hải lưu nóng chở hơi ấm từ vùng nhiệt đới về phía hai cực. Dòng nóng Gơn-xtrim chảy qua Đại Tây Dương về phía châu Âu. Nhờ hơi ấm ấy, các cảng ở miền bắc Na Uy không đóng băng suốt mùa đông. Còn ở Ca-na-đa, dù gần xích đạo hơn nhiều, biển lại đóng băng.
+text.en: What if warm water flowed past a cold coast? The Gulf Stream does, across the Atlantic. Its heat keeps harbours in northern Norway free of ice. Yet off eastern Canada, nearer the equator, ice forms. We call such a stream a **warm current**{warm_current}.
+text.vi: Nếu nước ấm chảy qua một bờ biển lạnh thì sao? Dòng Gơn-xtrim làm vậy, qua Đại Tây Dương. Hơi ấm giữ cảng miền bắc Na Uy không đóng băng. Vậy mà ngoài khơi đông Ca-na-đa, gần xích đạo hơn, băng vẫn hình thành. Ta gọi dòng này là dòng hải lưu nóng.
 image.brief: [ảnh] Một vịnh hẹp (fi-o) ở miền bắc Na Uy mùa đông: núi phủ tuyết trắng hai bên, **mặt nước xanh sẫm không đóng băng**, trời xanh nhạt hay ánh hồng buổi trưa mùa đông. Commons CC0 hay CC BY (không CC BY-SA); không người, không thuyền có tên, không nhà làm chủ thể, không biển hiệu, không chữ. Ảnh đúng mùa đông (tuyết tới mép nước) và đúng miền bắc Na Uy (Lofoten, Tromsø, Finnmark), ghi nơi chụp ở `note`. Từ khoá tìm ảnh (EN): northern Norway fjord winter snow open water
 image.alt.en: Snowy mountains beside open, unfrozen sea water
 image.alt.vi: Núi phủ tuyết bên mặt biển không đóng băng
 > [CẦN KIỂM] (1) Dòng Gơn-xtrim nối sang dòng Bắc Đại Tây Dương và dòng Na Uy, chở nước ấm lên phía bắc; nhờ đó các cảng miền bắc Na Uy (ví dụ Hammerfest, khoảng bảy mươi độ vĩ bắc) không đóng băng mùa đông. (2) Bờ biển La-bra-đo (Ca-na-đa, khoảng năm mươi hai tới sáu mươi độ vĩ bắc) có băng biển mùa đông. (3) Mức góp phần của dòng biển và của gió tây vào mùa đông ấm của Tây Âu còn được bàn; câu chữ chỉ nói về cảng không đóng băng. Nguồn (chưa mở): NOAA Ocean Service, "What is the Gulf Stream?"; Norwegian Polar Institute / Havforskningsinstituttet, "The Norwegian Atlantic Current"; Encyclopaedia Britannica, "Labrador Current". Tên VI "Gơn-xtrim" theo sách địa lí phổ thông; người duyệt chốt.
 
 #### paragraph read_p4
-text.en: **Cold currents**{cold_current} flow from the poles towards the equator. One runs north along the west coast of South America. It chills the air above it, so few rain clouds form. This helps make the Atacama Desert one of the driest places on Earth.
-text.vi: Dòng hải lưu lạnh chảy từ hai cực về phía xích đạo. Một dòng chảy lên phía bắc dọc bờ tây Nam Mỹ. Nó làm lạnh không khí phía trên, nên ít mây mưa hình thành. Vì thế, sa mạc A-ta-ca-ma là một trong những nơi khô nhất Trái Đất.
+text.en: What if cold water flowed past a coast? A cold stream flows north along South America's west coast. It chills the air above it. Cold air holds little water, so few rain clouds form. We call it a **cold current**{cold_current}. Beside it lies the Atacama Desert.
+text.vi: Nếu nước lạnh chảy qua một bờ biển thì sao? Một dòng nước lạnh chảy lên phía bắc dọc bờ tây Nam Mỹ. Nó làm lạnh không khí phía trên. Không khí lạnh giữ ít hơi nước, nên ít mây mưa. Ta gọi nó là dòng hải lưu lạnh. Bên cạnh nó là sa mạc A-ta-ca-ma.
 image.brief: [ảnh] Bờ biển sa mạc A-ta-ca-ma (Chi-lê): vách đá, đồi cát nâu trơ trụi không cây đổ xuống sát mặt biển xám xanh lạnh, có thể có dải sương mù thấp trên biển. Commons CC0, CC BY hay ESO (chỉ khi trang ghi CC BY 4.0); không người, không đường, không nhà, không thuyền, không chữ. **Khác** ảnh thẻ thưởng `atacama` của bài 5 (đây là bờ biển, thẻ kia là thung lũng trong đất liền). Từ khoá tìm ảnh (EN): Atacama Desert coast Pacific cliffs Chile
 image.alt.en: Bare desert cliffs beside a cold, grey sea
 image.alt.vi: Vách đá sa mạc trơ trụi bên biển xám lạnh
@@ -158,8 +163,9 @@ image.alt.vi: Biển đông thành băng tới tận đáy
 > Ba hình là kết quả, không chấm; đoạn năm trả lời. Câu hỏi hai câu, mười và bảy từ; lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p5
-text.en: Near the poles, sea water gets very cold and salty, so it sinks. Cold, salty water is denser than warm water. It creeps along the ocean floor as a slow **deep current**. Far away, it rises again. One trip round the world can take about a thousand years!
-text.vi: Gần hai cực, nước biển rất lạnh và mặn, nên chìm xuống. Nước lạnh và mặn đặc hơn nước ấm. Nó bò chậm dọc đáy đại dương thành một dòng hải lưu sâu. Tới nơi rất xa, nó lại trồi lên. Một vòng quanh Trái Đất có thể mất khoảng một nghìn năm!
+text.en: Near the poles, sea water gets cold and salty. That makes it denser, like honey, so it sinks. It creeps along the floor like a slow river, a **deep current**. Far away, it rises again. So surface and deep currents carry heat round the world.
+text.vi: Gần hai cực, nước biển trở nên lạnh và mặn. Điều đó làm nước đặc hơn, như mật ong, nên nó chìm xuống. Nó bò dọc đáy biển như một dòng sông chậm, một dòng hải lưu sâu.
+> [CẦN KIỂM] So sánh mới (vòng 3): nước lạnh và mặn đặc hơn nên chìm, như mật ong hay nước muối đặc chìm xuống dưới nước thường trong ly. Đúng ở điểm được so (chất đặc hơn thì chìm dưới chất loãng hơn); khác thật: mật ong đặc nhờ đường, nước biển chỉ đặc hơn một chút (khoảng hai phần trăm), không sánh như mật. Ở nơi rất xa, nó lại trồi lên. Vậy dòng mặt và dòng sâu cùng chở hơi ấm đi khắp thế giới.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), mẫu `deepLoop` khung ngang: mặt cắt một đại dương tượng trưng (không bờ biển thật): bên trái là vùng cực có mép băng trắng nổi trên mặt nước, bên phải là biển nhiệt đới có Mặt Trời vàng phía trên; nước trên mặt xanh lam sáng, càng sâu càng sẫm; đáy biển nâu sẫm. Một dải nước xanh sẫm chìm xuống ở bên trái, chạy dọc sát đáy sang phải, rồi trồi lên ở bên phải (vẽ bằng nhiều bản nối nhau, bản trước mờ hơn); một dải xanh nhạt ánh cam trên mặt chảy ngược về bên trái. Không mũi tên, không chữ, không số, không bản đồ. Từ khoá tìm ảnh (EN): thermohaline circulation ocean cross section sinking cold water diagram
 image.alt.en: Cold water sinking near ice and creeping along the seabed
 image.alt.vi: Nước lạnh chìm cạnh băng rồi bò dọc đáy biển
@@ -379,6 +385,7 @@ image.alt.vi: Cả cốc nước xanh nhạt đều màu
 ## Quiz
 
 > Hình tư duy: feedback_loop (lộ trình ở `_topic.md`; `thinking_tool` ở frontmatter).
+> Soát K5, K8, K10, K13 (SK-138, 08/12): K5 đoạn cuối trả lời trục (dòng mặt và dòng sâu cùng chở hơi ấm), câu hỏi dẫn ở đoạn hai, ba, bốn; K8 ba ý chính không có thuật ngữ, ý một có so sánh sông; K10 mỗi câu có dòng "dựa trên đoạn n" (q4 đáp án "chở nước lạnh về xích đạo" đã đổi vì đoạn bốn không còn nói vậy; q3 gợi ý không dựa thí nghiệm); K13 mọi giải thích, feedback có vì/nên hoặc so sánh sông; mọi `explanation_*`, `hint`, `feedback` EN ≤ mười lăm từ mỗi câu (đếm tay).
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 2, 2, 2, 3, 3 (Scientist 1·3·2). Bốn format: `single_choice` bốn lựa chọn (q1, q5), `fill_blank_bank` (q2, câu Từ mới), `true_false` (q3; q6 lời Na), `multi_choice` (q4, năm lựa chọn, **ba** đáp án đúng). Một câu misconception: q6 `sea_water_stays_put` (thêm vào `_topic.md`).
 > Dãy format sc · fbb · tf · mc · sc · tf. Khác bài 5 (fbb · tf · mc · sc · sc · tf) và bài 7 (tf · fbb · os · mc · sc · tf).
 > Câu q5 (DOK 3) áp dòng nóng vào hai bờ biển cùng khoảng cách tới xích đạo. Kiểu hình: q1, q2, q4, q5 toàn giấy cắt; q3 một hình giấy cắt; q6 một ảnh chụp.
@@ -393,13 +400,13 @@ prompt.vi: Điều gì đẩy lớp nước mặt của đại dương đi?
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Green and blue swirls on the sea, seen from space
 image.alt.vi: Những xoáy xanh lục và xanh lam trên biển, nhìn từ vũ trụ
-hint.en: Think about what blows the same way, day after day.
-hint.vi: Em nghĩ xem điều gì thổi cùng một hướng, ngày này qua ngày khác.
-explanation_correct.en: Yes. Steady winds push the surface water into currents.
-explanation_correct.vi: Đúng rồi. Gió thổi đều đẩy lớp nước mặt thành dòng hải lưu.
-explanation_wrong.en: Steady winds push the surface water along, day after day.
-explanation_wrong.vi: Gió thổi đều đẩy lớp nước mặt đi, ngày này qua ngày khác.
-> DOK 1: nhớ lại đoạn một. Ba lựa chọn sai: Mặt Trăng (nhầm với thuỷ triều, Discoverer *Đại dương* bài 3), cá bơi, sông đổ ra. Bốn lựa chọn giấy cắt khung tròn nền xanh biển. Hình câu hỏi app ẩn.
+hint.en: Think about what keeps moving across the sea all day.
+hint.vi: Em nghĩ xem điều gì cứ lướt qua mặt biển suốt cả ngày.
+explanation_correct.en: Yes. Winds keep blowing one way, so the surface water moves along.
+explanation_correct.vi: Đúng rồi. Gió cứ thổi về một hướng, nên lớp nước mặt bị đẩy đi.
+explanation_wrong.en: Wind is what pushes the surface water, so winds make the currents.
+explanation_wrong.vi: Gió mới là thứ đẩy lớp nước mặt, nên gió tạo ra các dòng hải lưu.
+> Dựa trên đoạn một (K10). DOK 1: nhớ lại đoạn một. Ba lựa chọn sai: Mặt Trăng (nhầm với thuỷ triều, Discoverer *Đại dương* bài 3), cá bơi, sông đổ ra. Bốn lựa chọn giấy cắt khung tròn nền xanh biển. Hình câu hỏi app ẩn.
 
 #### option q1_wind
 correct: true
@@ -411,8 +418,8 @@ image.alt.vi: Những dải gió đều lướt trên mặt biển
 
 #### option q1_moon
 correct: false
-feedback.en: The Moon pulls the tides up and down. Winds push the currents along.
-feedback.vi: Mặt Trăng kéo thuỷ triều lên xuống. Gió mới đẩy dòng hải lưu đi.
+feedback.en: The Moon does not push the surface water. Winds do, so they make currents.
+feedback.vi: Mặt Trăng không đẩy lớp nước mặt. Gió mới đẩy, nên gió tạo ra dòng hải lưu.
 label.en: The Moon
 label.vi: Mặt Trăng
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn: Mặt Trăng tròn trắng trên trời đêm xanh sẫm phía trên mặt biển. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): full moon over sea illustration
@@ -442,23 +449,23 @@ image.alt.vi: Dòng sông nhỏ đổ ra biển
 ### q2
 id: 690a9e69-cace-4b04-ac86-a7712b47e6e1
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `arrange_floor`.
 image.alt.en: A dark band of water creeping along the seabed
 image.alt.vi: Dải nước sẫm bò dọc đáy biển
-sentence.en: Near Antarctica, icy, salty water sinks and creeps along the ocean floor. This is a {1}.
-sentence.vi: Gần châu Nam Cực, nước lạnh giá và mặn chìm xuống rồi bò dọc đáy đại dương. Đó là một {1}.
+sentence.en: Near a pole, icy, salty water sinks and creeps along the ocean floor. This is a {1}.
+sentence.vi: Gần một cực, nước lạnh giá và mặn chìm xuống rồi bò dọc đáy đại dương. Đó là một {1}.
 answers: q2_deep_current
-hint.en: Think about the new word for a slow current far below the surface.
-hint.vi: Em nghĩ tới từ mới chỉ dòng chảy chậm ở rất sâu dưới mặt biển.
-explanation_correct.en: Yes. Cold, salty water sinking and creeping along the bottom is a deep current.
-explanation_correct.vi: Đúng rồi. Nước lạnh, mặn chìm xuống và bò dọc đáy là một dòng hải lưu sâu.
-explanation_wrong.en: The answer is deep current. It flows slowly, far below the surface.
-explanation_wrong.vi: Từ cần điền là dòng hải lưu sâu. Nó chảy chậm, ở rất sâu dưới mặt biển.
-> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `deep_current`, đặt vào nơi mới (châu Nam Cực; đoạn năm chỉ nói "gần hai cực"). Câu không chứa gốc "deep", "current". Bốn thẻ danh từ số ít bắt đầu bằng phụ âm (mạo từ "a" không lộ đáp án), cùng là giấy cắt. `warm_current` là bẫy (từ cùng bài, nhưng chảy trên mặt). Câu hai câu, mười hai và bốn từ. Hình câu hỏi app ẩn.
+hint.en: Think about the very slow river on the sea floor.
+hint.vi: Em nghĩ tới dòng sông rất chậm nằm dưới đáy biển.
+explanation_correct.en: Yes. It flows far below the surface, so it is a deep current.
+explanation_correct.vi: Đúng rồi. Nó chảy ở rất sâu dưới mặt biển, nên là một dòng hải lưu sâu.
+explanation_wrong.en: It is a deep current, because it creeps along the sea floor.
+explanation_wrong.vi: Đó là dòng hải lưu sâu, vì nó bò dọc đáy biển.
+> Dựa trên đoạn năm (K10). Câu Từ mới (SK-047), DOK 2: ô trống là từ core `deep_current`, đặt vào nơi mới (châu Nam Cực; đoạn năm chỉ nói "gần hai cực"). Câu không chứa gốc "deep", "current". Bốn thẻ danh từ số ít bắt đầu bằng phụ âm (mạo từ "a" không lộ đáp án), cùng là giấy cắt. `warm_current`, `cold_current` là bẫy (từ cùng bài, nhưng chảy trên mặt); bỏ "tide" (từ chưa học ở Scientist, K14 tay). Đổi lựa chọn nên `version` 1 → 2. Hai câu, mười hai và bốn từ. Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Nước đáy châu Nam Cực hình thành quanh lục địa Nam Cực (nguồn ở đoạn năm).
 
 #### bank q2_deep_current
@@ -486,14 +493,14 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: một con 
 image.alt.en: A wave curling over with white foam
 image.alt.vi: Con sóng cuộn có ngọn bọt trắng
 
-#### bank q2_tide
-label.en: tide
-label.vi: thuỷ triều
-feedback.en: A tide is the sea rising and falling on the shore, pulled by the Moon.
-feedback.vi: Thuỷ triều là mặt biển dâng lên, rút xuống ở bờ, do Mặt Trăng kéo.
-image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: một bãi biển có hai mép nước, mép trên mờ (triều lên) và mép dưới rõ (triều xuống), Mặt Trăng nhạt trên trời. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): high and low tide beach illustration
-image.alt.en: A beach with a high and a low water line
-image.alt.vi: Bãi biển có mép nước triều lên và triều xuống
+#### bank q2_cold_current
+label.en: cold current
+label.vi: dòng hải lưu lạnh
+feedback.en: A cold current flows near the surface. This water has sunk to the floor.
+feedback.vi: Dòng hải lưu lạnh chảy gần mặt biển. Còn nước này đã chìm xuống tận đáy.
+image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: mặt biển xanh có một dải nước xanh sẫm lạnh chảy ngang sát mặt, bờ sa mạc nâu ở xa. Bốn thẻ cùng khung ngang. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cold surface current along desert coast illustration
+image.alt.en: A cold, dark band of water along the sea surface
+image.alt.vi: Dải nước lạnh sẫm màu chảy sát mặt biển
 
 ### q3
 id: fe8740ac-640d-4962-8470-f52d03e2b3fd
@@ -506,20 +513,20 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang nhìn ngang
 image.alt.en: Small pieces of ice floating on a dark polar sea
 image.alt.vi: Mảnh băng nhỏ trôi trên biển vùng cực sẫm màu
 answer: false
-hint.en: Think about the blue water from the melting ice cube.
-hint.vi: Em nghĩ tới nước xanh tan ra từ viên đá.
-explanation_correct.en: Right. Cold, salty water is denser, so it sinks below warmer water.
-explanation_correct.vi: Đúng vậy. Nước lạnh và mặn đặc hơn, nên chìm xuống dưới nước ấm hơn.
+hint.en: Think about what honey does when you drop it into water.
+hint.vi: Em nghĩ xem mật ong làm gì khi em nhỏ nó vào nước.
+explanation_correct.en: Right. It is denser than warm water, so it sinks below it.
+explanation_correct.vi: Đúng vậy. Nó đặc hơn nước ấm, nên chìm xuống dưới nước ấm.
 explanation_wrong.en: It is false. Cold, salty water is denser, so it sinks.
 explanation_wrong.vi: Câu này sai. Nước lạnh và mặn đặc hơn, nên chìm xuống.
-feedback_true.en: Ice floats, but cold, salty water sinks. That is how deep currents start.
-feedback_true.vi: Băng thì nổi, nhưng nước lạnh và mặn thì chìm. Dòng hải lưu sâu bắt đầu như thế.
-> DOK 2: áp đoạn năm (và thí nghiệm, nếu bé đã làm) vào câu khẳng định mới; bẫy "băng nổi nên nước lạnh cũng nổi". Câu mười từ. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn).
+feedback_true.en: Cold, salty water is denser, so it sinks. Deep currents start there.
+feedback_true.vi: Nước lạnh và mặn đặc hơn, nên chìm xuống. Dòng hải lưu sâu bắt đầu từ đó.
+> Dựa trên đoạn năm (K10; thí nghiệm chỉ là cách thử thêm, gợi ý không nhắc). DOK 2: áp đoạn năm vào câu khẳng định mới; bẫy "nổi lên như băng". Câu mười từ. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn).
 
 ### q4
 id: 37884ee5-3f2c-46db-ad8d-da076abd147e
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these do ocean currents do?
 prompt.vi: Dòng hải lưu làm được những điều nào?
@@ -528,13 +535,13 @@ instruction.vi: Chọn tất cả đáp án đúng.
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: A big, shiny brown seed on wet sand
 image.alt.vi: Một hạt cây to, nâu bóng trên cát ướt
-hint.en: Think about the seeds, Norway and the Atacama.
-hint.vi: Em nghĩ tới những hạt cây, Na Uy và A-ta-ca-ma.
-explanation_correct.en: Yes. Currents carry heat, cold water and floating things a very long way.
-explanation_correct.vi: Đúng rồi. Dòng hải lưu chở hơi ấm, nước lạnh và vật nổi đi rất xa.
-explanation_wrong.en: Three are right: currents carry heat, cold water and floating seeds.
-explanation_wrong.vi: Có ba điều đúng: dòng hải lưu chở hơi ấm, nước lạnh và hạt cây trôi nổi.
-> DOK 2: gom ý đoạn hai, ba, bốn. `multi_choice` năm lựa chọn, **ba** đáp án đúng. Hai lựa chọn sai: "đứng yên một chỗ" (ý sai của q6, ở đây chỉ là một lựa chọn), "chỉ chảy khi có bão". Năm lựa chọn giấy cắt khung tròn nền kem. Ba đáp án đúng vẽ khác nhau (dải ấm hướng về băng; dải lạnh dọc bờ khô; hạt cây trôi). Hình câu hỏi app ẩn.
+hint.en: Look back at what each current carried, and where it went.
+hint.vi: Em nhớ lại mỗi dòng đã chở gì, và đi tới đâu.
+explanation_correct.en: Yes. Like a river, a current takes what it carries a long way.
+explanation_correct.vi: Đúng rồi. Giống một dòng sông, dòng hải lưu chở những gì nó mang đi rất xa.
+explanation_wrong.en: Three are right. Like a river, a current carries heat, chill and seeds along.
+explanation_wrong.vi: Có ba điều đúng. Giống một dòng sông, dòng hải lưu mang hơi ấm, hơi lạnh và hạt cây đi.
+> Dựa trên đoạn hai, ba, bốn (K10). DOK 2: gom ý đoạn hai, ba, bốn. `multi_choice` năm lựa chọn, **ba** đáp án đúng; đáp án "đưa nước lạnh về phía xích đạo" (đoạn bốn bỏ chữ này) đổi thành "làm lạnh không khí phía trên một bờ biển" (đúng đoạn bốn), nên `version` 1 → 2. Hai lựa chọn sai: "đứng yên một chỗ" (ý sai của q6, ở đây chỉ là một lựa chọn), "chỉ chảy khi có bão". Năm lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
 
 #### option q4_heat
 correct: true
@@ -546,9 +553,9 @@ image.alt.vi: Dải nước ấm chảy về phía đồi tuyết
 
 #### option q4_cold
 correct: true
-label.en: Bring cold water towards the equator
-label.vi: Đưa nước lạnh về phía xích đạo
-image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn, mặt cắt nhìn ngang: một dải nước xanh sẫm lạnh nằm trên mặt biển sát một bờ cát sa mạc nâu khô dưới Mặt Trời. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cold current beside desert shore illustration
+label.en: Chill the air above a coast
+label.vi: Làm lạnh không khí phía trên một bờ biển
+image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn, mặt cắt nhìn ngang: một dải nước xanh sẫm lạnh nằm trên mặt biển sát một bờ cát sa mạc nâu khô dưới Mặt Trời. (Hình giữ; chỉ đổi chữ ở `label`, `alt`.) Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cold current beside desert shore illustration
 image.alt.en: A cold, dark band of sea beside a desert shore
 image.alt.vi: Dải nước biển lạnh sẫm màu sát bờ sa mạc đầy nắng
 
@@ -562,8 +569,8 @@ image.alt.vi: Những hạt cây nâu trôi trên biển rộng
 
 #### option q4_still
 correct: false
-feedback.en: Currents never stop. They keep moving water all year round.
-feedback.vi: Dòng hải lưu không bao giờ dừng. Chúng chở nước đi suốt quanh năm.
+feedback.en: Winds keep blowing, so currents keep moving all year.
+feedback.vi: Gió cứ thổi mãi, nên dòng hải lưu cũng chảy suốt quanh năm.
 label.en: Stay in the same place all year
 label.vi: Đứng yên một chỗ quanh năm
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn: một mặt biển phẳng lặng như tấm gương, không gợn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): flat still sea illustration
@@ -572,10 +579,10 @@ image.alt.vi: Mặt biển phẳng lặng như gương
 
 #### option q4_storms
 correct: false
-feedback.en: Storms come and go, but currents flow on calm days too.
-feedback.vi: Bão đến rồi đi, nhưng dòng hải lưu vẫn chảy cả ngày trời êm.
-label.en: Only flow during big storms
-label.vi: Chỉ chảy khi có bão lớn
+feedback.en: Steady winds push currents every day, not just in storms.
+feedback.vi: Gió thổi đều đẩy dòng hải lưu mỗi ngày, chứ không chỉ khi có bão.
+label.en: Start flowing when a big storm comes
+label.vi: Bắt đầu chảy khi có bão lớn
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn: mây đen dày, sóng cao bạc đầu. Không mũi tên, không chữ, không tàu. Từ khoá tìm ảnh (EN): stormy sea dark clouds illustration
 image.alt.en: Tall waves under dark storm clouds
 image.alt.vi: Sóng cao dưới mây bão đen
@@ -590,13 +597,13 @@ prompt.vi: Hai bờ biển cách xích đạo xa như nhau. Chỉ một bờ có
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), mẫu `twoCoasts` khung ngang: hai bờ biển mùa đông đặt cạnh nhau, giống hệt nhau (đồi phủ tuyết, biển xanh sẫm), chưa thấy băng biển hay dòng nước (không lộ đáp án); ở giữa là một dải giấy trắng mỏng ngăn hai cảnh. Không mũi tên, không chữ, không số, không nhà. Từ khoá tìm ảnh (EN): two similar winter coasts side by side illustration
 image.alt.en: Two snowy coasts that look just the same
 image.alt.vi: Hai bờ biển phủ tuyết trông y như nhau
-hint.en: Think about what a warm current carries.
-hint.vi: Em nghĩ xem dòng hải lưu nóng chở theo gì.
+hint.en: Think about Norway and eastern Canada.
+hint.vi: Em nghĩ tới Na Uy và miền đông Ca-na-đa.
 explanation_correct.en: Yes. The warm current brings heat, so that coast has milder winters.
 explanation_correct.vi: Đúng rồi. Dòng hải lưu nóng mang hơi ấm tới, nên mùa đông ở bờ đó ấm hơn.
-explanation_wrong.en: The warm current brings heat. That coast gets milder winters, like Norway.
-explanation_wrong.vi: Dòng hải lưu nóng mang hơi ấm tới. Mùa đông ở bờ đó ấm hơn, như ở Na Uy.
-> DOK 3 "điều gì có khả năng nhất": áp đoạn ba (Na Uy và Ca-na-đa) vào hai bờ biển mới. Ba câu, chín, bảy, bốn từ. Ba lựa chọn sai: ngược chiều (lạnh hơn), không khác gì, quá đà (hết mùa đông như vùng nhiệt đới). Bốn lựa chọn giấy cắt khung dọc 4:5 cùng mẫu `twoCoasts` (một bờ, cùng đồi tuyết, chỉ khác điều trên mặt biển). Hình câu hỏi app ẩn.
+explanation_wrong.en: A warm current brings heat, so that coast is milder, like Norway.
+explanation_wrong.vi: Dòng hải lưu nóng mang hơi ấm tới, nên bờ đó ấm hơn, như ở Na Uy.
+> Dựa trên đoạn ba (K10). DOK 3 "điều gì có khả năng nhất": áp đoạn ba (Na Uy và Ca-na-đa) vào hai bờ biển mới. Ba câu, chín, bảy, bốn từ. Ba lựa chọn sai: ngược chiều (lạnh hơn), không khác gì, quá đà (hết mùa đông như vùng nhiệt đới). Bốn lựa chọn giấy cắt khung dọc 4:5 cùng mẫu `twoCoasts` (một bờ, cùng đồi tuyết, chỉ khác điều trên mặt biển). Hình câu hỏi app ẩn.
 
 #### option q5_milder
 correct: true
@@ -659,13 +666,13 @@ image.alt.en: A calm blue sea stretching to the horizon
 image.alt.vi: Mặt biển xanh phẳng lặng trải tới chân trời
 hint.en: Think about the seeds that washed up in Norway.
 hint.vi: Em nghĩ tới những hạt cây dạt vào Na Uy.
-explanation_correct.en: Currents carry sea water thousands of kilometres, all around the world.
-explanation_correct.vi: Dòng hải lưu chở nước biển đi hàng nghìn ki-lô-mét, khắp thế giới.
-explanation_wrong.en: Sea water moves all the time. Currents carry it around the whole world.
-explanation_wrong.vi: Nước biển luôn chuyển động. Dòng hải lưu chở nước đi khắp thế giới.
-feedback_true.en: The sea looks still, but currents carry its water across whole oceans.
-feedback_true.vi: Biển trông có vẻ đứng yên, nhưng dòng hải lưu chở nước đi qua cả đại dương.
-> DOK 3: bắt lỗi lời Na (ý sai `sea_water_stays_put`: nhìn biển thấy chỉ có sóng nhấp nhô, nước như ở yên). Gợi ý trỏ bằng chứng (đoạn hai), không trỏ câu đầu đoạn một. `explanation_correct` đứng một mình (thẻ ôn), mười từ.
+explanation_correct.en: Na is wrong. Seeds reached Norway, so the water carrying them moved too.
+explanation_correct.vi: Na chưa đúng. Hạt cây tới được Na Uy, nên nước chở chúng cũng phải chuyển động.
+explanation_wrong.en: Seeds float across oceans, so the water carrying them must move.
+explanation_wrong.vi: Hạt cây trôi qua các đại dương, nên nước chở chúng phải chuyển động.
+feedback_true.en: A river looks calm too, yet its water moves. So does the sea.
+feedback_true.vi: Dòng sông trông cũng êm, vậy mà nước vẫn chảy. Biển cũng thế.
+> Dựa trên đoạn một, hai (K10). DOK 3: bắt lỗi lời Na (ý sai `sea_water_stays_put`: nhìn biển thấy chỉ có sóng nhấp nhô, nước như ở yên). Gợi ý trỏ bằng chứng (đoạn hai), không trỏ câu đầu đoạn một. `explanation_correct` đứng một mình (thẻ ôn), mười hai từ.
 
 ## Câu hỏi mở
 
@@ -803,6 +810,7 @@ image.alt.vi: Một dải biển ấm uốn khúc, nhìn từ vũ trụ
 - **Recall:** w1 trỏ bài 5 (`sa-mac-hinh-thanh`), w2 trỏ bài 3 (`cac-doi-khi-hau`); w1 mượn hình câu q5 bài 5 (khoá `quiz.q5` của bài đó). Chạy `ids` theo thứ tự bài 1 → 7.
 - **Tham chiếu:** `misconception: sea_water_stays_put` (q6) → `_topic.md` (thêm 03/12, `id` trống).
 - **Thí nghiệm:** chữ "room-temperature", "nhiệt độ phòng" thay cho mọi chữ "warm water", "nước ấm" ở bước và đồ dùng (luật không nước nóng). "Freeze", "tủ đá" không chạm danh sách cấm.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 42 · 39 · 43 · 44 · 50 = 218; câu Dừng lại nghĩ mười sáu (hai câu); mục tiêu thí nghiệm 10; bước dài nhất 19 (bước một, cộng `adult`); giải thích 34; câu hỏi mở 12; câu mẫu 34; ý dài nhất năm. Câu EN dài nhất mười lăm từ (ý chính hai).
+- **Số từ (đếm tay 08/12, máy đếm lại):** năm đoạn 43 · 44 · 42 · 46 · 47 = 222; câu Dừng lại nghĩ mười sáu (hai câu); mục tiêu thí nghiệm 10; bước dài nhất 19 (bước một, cộng `adult`); giải thích 34; câu hỏi mở 12; câu mẫu 34; ý dài nhất mười hai. Câu đoạn đọc dài nhất mười hai từ.
+- **Đổi SK-138 (08/12):** `version` q2, q4 tăng 1 → 2 (đổi lựa chọn). id bỏ: bank `q2_tide` (lý do: từ chưa học, thay bằng từ cùng bài). Khối mới `id:` trống: bank `q2_cold_current`. Option `q4_cold` đổi chữ ("Chill the air above a coast", hình giữ). Dòng "xoáy thành vòng", "hơn nghìn năm", "nhiều nước hơn mọi sông" bỏ khỏi đoạn đọc. **Ảnh → designer:** `read_p2` (hạt đậu biển) giữ; thêm một hình bank `q2_cold_current` (brief ở bank), gỡ hình `q2_tide`; `fact` thẻ thưởng `gulf_stream` không đổi. Ghép dự kiến [1,3,5].
 - **Giọng đọc:** VI không chữ số; nghe thử "Gơn-xtrim", "Na Uy", "Ca-na-đa", "A-ta-ca-ma", "dòng hải lưu", "đặc hơn", "phẩm màu". EN nghe thử "Gulf Stream", "Atlantic", "Norway", "Atacama", "denser", "harbours".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** ocean current, surface, swirl, loops, tropical, kilometres, Norway, tropics, Gulf Stream, Atlantic, harbours, Canada, equator, chills, Atacama, denser, creeps, food colouring, room-temperature, tide.

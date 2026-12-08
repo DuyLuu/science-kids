@@ -24,14 +24,16 @@ vi: Em giải thích được vì sao xích đạo nóng còn hai cực lạnh.
 > Ranh giới (`_topic.md`): Scientist #1 bài 4 *Vì sao có mùa?* đã dạy nắng thẳng, nắng xiên, xích đạo ấm quanh năm (`axis`, `tilt`, `hemisphere`, `equator`, `slant`). Bài này nhắc một đoạn, không in đậm các từ đó, không lặp thí nghiệm đèn pin nghiêng; đào sâu: Trái Đất cong nên nắng xiên dần theo vĩ độ, nắng xiên đi qua nhiều không khí, băng phản chiếu, Mặt Trời nửa đêm và đêm địa cực. Discoverer *Ánh sáng, bóng và cầu vồng* bài 7 đã có `reflect`: dùng không in đậm.
 
 ## Ý chính
-1.en: Near the equator, the midday Sun is high in the sky all year.
-1.vi: Gần xích đạo, Mặt Trời buổi trưa ở cao trên trời quanh năm.
-2.en: Earth is round, so sunlight reaches places near the poles at a low slant.
-2.vi: Trái Đất tròn, nên nắng tới những nơi gần hai cực ở góc rất xiên.
-3.en: At the poles, slanted light spreads out, and ice reflects much of it.
-3.vi: Ở hai cực, nắng xiên trải rộng ra, và băng phản chiếu phần lớn nắng.
-> Từ cụ thể tới trừu tượng: Mặt Trời trên trời ở xích đạo → hình dạng tròn của Trái Đất → điều xảy ra với ánh sáng ở cực. Câu EN mười ba, mười bốn, mười ba từ.
-> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay, máy kiểm lại): ý một ↔ đoạn hai (near, equator, midday, sun, high, sky, year); ý hai ↔ đoạn ba (câu đầu trùng ý chính); ý ba ↔ đoạn bốn (pole, slant, light, spread). Ý hai chung với câu đầu đoạn một hai từ (sunlight, slant) và đoạn bốn hai từ (pole, slant), ít hơn đoạn ba. Đoạn một, năm không ghép ý chính.
+1.en: Near the equator, the midday Sun is high all year.
+1.vi: Gần xích đạo, Mặt Trời buổi trưa ở cao quanh năm.
+2.en: Earth is round, so sunlight reaches the poles at a low slant.
+2.vi: Trái Đất tròn, nên nắng tới hai cực ở góc rất xiên.
+3.en: Slanted light spreads out over more ground.
+3.vi: Nắng xiên trải rộng ra trên nhiều đất hơn.
+> K1–K16 (SK-138, 08/12): bậc viết lại chữ (nặng trượt: K3, K5, K8, K10, K14; không bỏ thuật ngữ đang ở Chơi, giữ thứ tự đoạn, Chơi, ảnh); trước trượt 9/16 (K3, K5, K6, K8, K10, K13, K14, K15, K16) → sau 0/16; K14 = 4 (latitude, reflect, midnight sun, polar night; `absorb` bỏ; `slant`, `season`, `equator` đã học hay từ thường theo SK-133). Nhận ở mức bài: tên riêng Amazon, Congo, Indonesia (đoạn hai, không hỏi như khái niệm); "pole", "polar" (Bắc Cực, Nam Cực, polar bear) coi như từ quen. Vòng 3 (08/12): K4 đoạn ba có so sánh hạt đậu và cái đèn, đoạn bốn có so sánh sương mù (mỗi chỗ một `[CẦN KIỂM]`); ý chính 3 chỉ còn "slanted light spreads out over more ground" (K9); gợi ý q6 nhắc nắng thẳng (đoạn một, hai); `explanation_correct` q2 viết lại (K13); ghép [2,3,4] giữ.
+> Soát K5, K8, K10, K13: K5 trục dưới `## Đọc`, câu hỏi dẫn đoạn một ("So where on Earth does sunlight come in straight...?") và đoạn năm ("So why are the poles cold?"), đoạn cuối trả lời trục, từ nối So (đoạn một, năm), But hay Either way. K8 ý 9·12·12 từ, không thuật ngữ trong ba ý, không dạng "X is called Y". K10 mỗi câu Quiz có dòng dựa trên đoạn; q5 là suy luận từ "băng hắt phần lớn nắng" (đoạn bốn), không còn chữ absorb. K13 `explanation_*` có so/because; mọi câu EN ≤ 15 từ (đếm tay).
+> Từ cụ thể tới trừu tượng: Mặt Trời trên trời ở xích đạo (bóng người ngắn) → hình dạng tròn của Trái Đất → điều xảy ra với ánh sáng ở cực.
+> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay, máy kiểm lại): ý một ↔ đoạn hai (near, equator, midday, sun, high, year; câu đầu trùng ý chính); ý hai ↔ đoạn ba (earth, round, sunlight, pole, low, slant; câu đầu trùng); ý ba ↔ đoạn bốn (slanted, light, spread; "Slanted light spreads out, like a torch beam on a wall."). Giữ ghép [2, 3, 4] của `KeyPointPicturesTests`. Đoạn một, năm không ghép ý chính.
 
 ## Khởi động
 
@@ -73,10 +75,10 @@ image.alt.en: Sunlit rainforest treetops seen from a plane
 image.alt.vi: Ngọn cây rừng mưa đầy nắng nhìn từ máy bay
 hint.en: Think about how long scientists record the weather.
 hint.vi: Em nghĩ xem các nhà khoa học ghi thời tiết trong bao lâu.
-explanation_correct.en: Yes. Climate is the usual weather of a place over about thirty years.
-explanation_correct.vi: Đúng rồi. Khí hậu là kiểu thời tiết quen thuộc của một nơi trong khoảng ba mươi năm.
-explanation_wrong.en: The answer is the usual weather over many years. That is climate.
-explanation_wrong.vi: Đáp án là kiểu thời tiết quen thuộc qua nhiều năm. Đó là khí hậu.
+explanation_correct.en: Yes. Climate is the usual weather, so it needs many years of records.
+explanation_correct.vi: Đúng rồi. Khí hậu là kiểu thời tiết quen thuộc, nên cần ghi chép nhiều năm.
+explanation_wrong.en: The answer is the usual weather over many years, so one day is not climate.
+explanation_wrong.vi: Đáp án là kiểu thời tiết quen thuộc qua nhiều năm, nên một ngày chưa phải khí hậu.
 > Bốn lựa chọn giấy cắt "ô bầu trời" của bài 1 (ba hình dùng lại, một hình mới), khung dọc 4:5. Hình câu hỏi là ảnh đoạn hai (không phải lựa chọn); app ẩn.
 
 #### option w2_usual
@@ -119,11 +121,12 @@ image.alt.vi: Một ô bầu trời mờ nhạt, như một ngày chưa tới
 
 ## Đọc
 
-> Năm đoạn, hai trăm ba mươi mốt từ EN (đếm tay 03/12: bốn mươi lăm, bốn mươi mốt, năm mươi hai, bốn mươi sáu, bốn mươi bảy), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 245 · 215 · 275 · 235 · 225, dài nhất đoạn ba khoảng hai trăm bảy mươi lăm. VI khoảng 250 · 215 · 265 · 255 · 205, dài nhất đoạn ba khoảng hai trăm sáu mươi lăm. Dưới mức 290 / 270. Máy đếm lại.
-> Mạch: nhắc nắng thẳng, nắng xiên (Scientist #1 bài 4) → xích đạo: Mặt Trời trưa luôn cao → Trái Đất tròn nên nắng xiên dần theo vĩ độ; không phải vì xa gần Mặt Trời (bác ý sai) → ở cực: nắng trải rộng, đi qua nhiều không khí, băng phản chiếu → Mặt Trời nửa đêm, đêm địa cực.
+> Câu hỏi trục: Why are the poles cold, even when the Sun never sets? · Vì sao hai cực lạnh, dù có lúc Mặt Trời không lặn?
+> Viết lại 08/12 (SK-138, nháp AI). Năm đoạn, một trăm chín mươi sáu từ EN (đếm tay: ba mươi bảy, bốn mươi tư, ba mươi tám, ba mươi tư, ba mươi tám), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 216 · 237 · 217 · 185 · 237; VI khoảng 215 · 244 · 205 · 222 · 227. Dưới mức soạn 245. Máy đếm lại.
+> Mạch: nhắc nắng thẳng, nắng xiên (Scientist #1 bài 4), hỏi nơi nào nắng thẳng → xích đạo: Mặt Trời trưa luôn cao, bóng ngắn → Trái Đất tròn nên nắng xiên dần theo vĩ độ; không phải vì xa gần Mặt Trời (bác ý sai) → nắng xiên trải rộng như chùm đèn pin trên tường, đi qua nhiều không khí, băng hắt phần lớn nắng → trả lời trục: Mặt Trời nửa đêm, đêm địa cực vẫn thấp nên hai cực lạnh.
 > Dừng lại nghĩ sau đoạn bốn: Mặt Trời không lặn suốt mùa hè ở cực thì có nóng không; đoạn năm trả lời. Không chấm (D6).
-> Từ in đậm: latitude (đoạn ba), absorb (đoạn bốn), midnight sun, polar night (đoạn năm). Không in đậm `equator`, `slant`, `reflect`, `atmosphere` (từ core bài khác).
-> Hình: một ảnh thật (rừng mưa nhìn từ trên cao) và bốn hình giấy cắt (hai vệt nắng, quả cầu với tia nắng, nắng trên băng, hai khung mùa ở cực).
+> Từ in đậm: latitude (đoạn ba), reflect (đoạn bốn), midnight sun, polar night (đoạn năm). Không in đậm `equator`, `slant`, `atmosphere` (đã học hay từ thường). `absorb` không còn dạy (K14): đoạn bốn nói "bounce".
+> Hình: một ảnh thật (rừng mưa nhìn từ trên cao) và bốn hình giấy cắt (hai vệt nắng, quả cầu với tia nắng, nắng trên băng, hai khung mùa ở cực). Ảnh giữ.
 
 ### read
 id: 1afdf66f-dcb7-4785-a51f-11c471547750
@@ -134,31 +137,35 @@ stop.question.en: In summer, the Sun never sets at the poles. Will summer there 
 stop.question.vi: Mùa hè, Mặt Trời không lặn ở hai cực. Mùa hè ở đó có nóng không?
 
 #### paragraph read_p1
-text.en: As you learned, sunlight can hit the ground straight on, or at a slant. Straight-on light is packed into a small patch and warms it fast. Slanted light spreads over a bigger patch and warms it slowly. This idea explains Earth's hottest and coldest places.
-text.vi: Như em đã học, nắng có thể chiếu thẳng xuống mặt đất, hay chiếu xiên. Nắng chiếu thẳng dồn vào một vùng nhỏ và làm vùng đó ấm nhanh. Nắng chiếu xiên trải ra một vùng rộng hơn và làm ấm chậm. Điều này giải thích những nơi nóng nhất và lạnh nhất Trái Đất.
+text.en: Straight-on sunlight warms a small patch of ground fast. Slanted sunlight spreads over a bigger patch and warms it slowly. You learned this before. So where on Earth does sunlight come in straight, and where slanted?
+text.vi: Nắng chiếu thẳng làm một vùng đất nhỏ ấm nhanh. Nắng chiếu xiên trải ra một vùng rộng hơn và làm ấm chậm. Em đã học điều này. Vậy trên Trái Đất, nắng chiếu thẳng ở đâu, và chiếu xiên ở đâu?
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2 (khung đọc): hai khung cạnh nhau cùng một mặt đất cát nhạt nhìn nghiêng. Khung trái: một dải nắng vàng kem ngắn chiếu thẳng xuống, vệt sáng trên đất nhỏ và đậm. Khung phải: cùng bề rộng dải nắng nhưng chiếu xiên, vệt sáng dài, loe và nhạt. Theo Quy ước hình "Tia nắng" (`_topic.md`). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): direct and slanted sunlight patches illustration
 image.alt.en: Straight light makes a small bright patch; slanted light spreads
 image.alt.vi: Nắng thẳng tạo vệt nhỏ sáng; nắng xiên trải rộng ra
 
 #### paragraph read_p2
-text.en: Near the equator, the midday Sun is high in the sky all year. Its light hits the ground almost straight on. So every month is warm or hot. Rainforests in the Amazon, the Congo and Indonesia never have a cold season.
-text.vi: Gần xích đạo, Mặt Trời buổi trưa ở cao trên trời quanh năm. Nắng chiếu xuống mặt đất gần như thẳng đứng. Vì vậy tháng nào cũng ấm hay nóng. Rừng mưa ở A-ma-dôn, Công-gô và In-đô-nê-xi-a không bao giờ có mùa lạnh.
+text.en: Near the equator, the midday Sun is high all year. At noon it is almost overhead, so shadows are tiny. Light hits the ground nearly straight on. So every month there is warm or hot. The Amazon, the Congo and Indonesia have no cold season.
+text.vi: Gần xích đạo, Mặt Trời buổi trưa ở cao quanh năm. Vào trưa, Mặt Trời gần ngay trên đầu, nên bóng người rất ngắn. Nắng chiếu xuống đất gần như thẳng. Vì vậy tháng nào ở đó cũng ấm hay nóng. A-ma-dôn, Công-gô, In-đô-nê-xi-a không có mùa lạnh.
+> [CẦN KIỂM] So sánh mới: giữa trưa ở gần xích đạo Mặt Trời gần ngay trên đầu nên bóng ngắn (Mặt Trời đứng bóng hai lần mỗi năm giữa hai chí tuyến; các ngày khác lệch tối đa khoảng hai mươi ba độ rưỡi so với đỉnh đầu, bóng vẫn ngắn). Nguồn (chưa mở): NOAA, "Solar position".
 image.brief: [ảnh] Tán rừng mưa nhiệt đới xanh dày nhìn từ trên cao (từ máy bay), trời nắng (Commons CC0, CC BY; hoặc NASA, USFS phạm vi công cộng). Ảnh đã chọn: tán rừng A-ma-dôn từ máy bay, cùng ảnh `q3_tropical` bài 3. Khác ảnh mây mù trên đồi rừng của bài 1 (`read_p3`). Không người, không đường, không nhà, không sông làm chủ thể, không chữ. Từ khoá tìm ảnh (EN): Amazon rainforest canopy aerial
 image.alt.en: Sunlit rainforest treetops seen from a plane
 image.alt.vi: Ngọn cây rừng mưa đầy nắng nhìn từ máy bay
 > [CẦN KIỂM] Giữa hai chí tuyến, Mặt Trời đứng bóng hai lần mỗi năm; ở xích đạo, Mặt Trời buổi trưa không bao giờ thấp hơn khoảng sáu mươi sáu độ so với chân trời. Nguồn (chưa mở): NOAA, "Solar position"; NASA Earth Observatory, "Earth's energy budget". Rừng A-ma-dôn, lưu vực Công-gô, In-đô-nê-xi-a nằm quanh xích đạo.
 
 #### paragraph read_p3
-text.en: Earth is round, so sunlight reaches places near the poles at a low slant. A place's distance from the equator is called its **latitude**. The higher the latitude, the lower the Sun and the cooler the place. Distance from the Sun is not why. Every place is about equally far away.
-text.vi: Trái Đất tròn, nên nắng tới những nơi gần hai cực ở góc rất xiên. Khoảng cách từ một nơi tới xích đạo gọi là vĩ độ. Vĩ độ càng cao, Mặt Trời càng thấp và nơi đó càng mát. Lý do không phải là xa hay gần Mặt Trời. Mọi nơi trên Trái Đất cách Mặt Trời gần như bằng nhau.
+text.en: Earth is round, so sunlight hits the poles at a low slant. How far a place is from the equator is its **latitude**. Higher latitude means a lower Sun and cooler places. If the Sun is a lamp, Earth is a pea. It is 100 metres away. No place is nearer.
+text.vi: Trái Đất tròn, nên nắng tới hai cực ở góc rất xiên. Một nơi cách xích đạo bao xa, đó là vĩ độ. Vĩ độ càng cao, Mặt Trời càng thấp và nơi đó càng mát. Nếu Mặt Trời là cái đèn, Trái Đất là hạt đậu. Nó cách đèn một trăm mét. Không nơi nào gần hơn.
+> [CẦN KIỂM] So sánh mới (vòng 3): Mặt Trời là cái đèn, Trái Đất là hạt đậu cách một trăm mét. Tỉ lệ: đường kính Trái Đất khoảng mười hai nghìn bảy trăm ki-lô-mét, cách Mặt Trời khoảng một trăm năm mươi triệu ki-lô-mét, tức khoảng mười một nghìn bảy trăm lần đường kính; hạt đậu tám milimét thì cách khoảng chín mươi bốn mét. Cái "đèn" thật ra to hơn nhiều (đường kính Mặt Trời gấp khoảng một trăm lẻ chín lần Trái Đất); chỉ so khoảng cách.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2: quả cầu giấy cắt (bộ mảnh chung, không châu lục thật, có dải đới tượng trưng theo bộ màu đới `_topic.md`) ở bên phải; từ mép trái nhiều dải nắng vàng kem song song chiếu tới. Ở giữa quả cầu dải nắng chạm gần thẳng, vệt sáng nhỏ và đậm; gần hai cực dải nắng lướt xiên, vệt sáng dài và nhạt. Không vẽ Mặt Trời trong khung, không mũi tên, không chữ, không lưới kinh vĩ. Từ khoá tìm ảnh (EN): parallel sunbeams on round Earth latitude diagram
 image.alt.en: Parallel sunbeams hitting a round Earth, straight and slanted
 image.alt.vi: Những tia nắng song song chiếu vào Trái Đất tròn, thẳng và xiên
 > [CẦN KIỂM] (1) Vĩ độ thật ra là góc tính từ xích đạo (không độ ở xích đạo, chín mươi độ ở cực); "distance from the equator" là cách nói đơn giản cho trẻ. (2) Bán kính Trái Đất khoảng sáu nghìn bốn trăm ki-lô-mét so với khoảng cách tới Mặt Trời khoảng một trăm năm mươi triệu ki-lô-mét, nên chỗ chênh khoảng cách giữa các vùng không đáng kể. Nguồn (chưa mở): NOAA, "Latitude and longitude"; NASA Space Place, "What causes the seasons?".
 
 #### paragraph read_p4
-text.en: At the poles, slanted light spreads over a huge patch of ground. It also passes through much more air, which soaks up some of its energy. Then white snow and ice reflect most of it away. Dark land and sea **absorb** more sunlight, so they warm up faster.
-text.vi: Ở hai cực, nắng xiên trải ra trên một vùng đất rất rộng. Nắng còn phải đi qua nhiều không khí hơn, và không khí giữ lại bớt năng lượng của nó. Rồi tuyết và băng trắng phản chiếu phần lớn nắng đi. Đất và biển sẫm màu hấp thụ nhiều nắng hơn, nên ấm lên nhanh hơn.
+text.en: Slanted light spreads out, like a torch beam on a wall. It also crosses more air, which dims it like fog. White snow and ice bounce most of the rest back. We say they **reflect** it.
+text.vi: Nắng xiên trải rộng ra, giống chùm đèn pin chiếu xiên lên tường. Nắng còn đi qua nhiều không khí hơn, nên mờ đi như trong sương mù. Tuyết và băng trắng hắt phần lớn nắng còn lại trở ngược lên. Ta nói chúng phản chiếu nắng.
+> [CẦN KIỂM] So sánh mới: nắng xiên trải rộng giống chùm đèn pin chiếu xiên lên tường (vệt dài, mờ). Chỗ khác thật: Mặt Trời ở rất xa nên các tia gần song song.
+> [CẦN KIỂM] So sánh mới (vòng 3): nắng đi qua nhiều không khí thì mờ đi như đèn qua sương mù. Đúng ở điểm được so (đường đi dài hơn trong khí quyển thì ánh sáng bị hấp thụ và tán xạ nhiều hơn); khác thật: sương mù là giọt nước, không khí sạch tán xạ ít hơn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2: mặt băng trắng xanh ở vùng cực nhìn nghiêng, bầu trời xanh nhạt dày; vài dải nắng vàng kem dài, mảnh chiếu xiên từ mép trái xuống mặt băng thành vệt sáng dài nhạt; từ vệt sáng, các dải mờ hơn bật ngược lên trời (bản mờ, không mũi tên). Mép phải có một mảng biển xanh thẫm không bị phản chiếu. Không chữ. Từ khoá tìm ảnh (EN): slanted sunlight reflecting off polar ice illustration
 image.alt.en: Low sunbeams spreading over ice and bouncing off
 image.alt.vi: Những tia nắng thấp trải trên băng rồi bật ngược lên
@@ -180,8 +187,8 @@ image.alt.vi: Băng trắng, Mặt Trời sát chân trời
 > Hai hình là kết quả, không chấm; đoạn năm trả lời. Câu hỏi hai câu, chín và năm từ; lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p5
-text.en: In summer, the Sun never sets at the poles. This is the **midnight sun**. But the Sun stays low, so summer is still cool. In winter, the Sun does not rise for months. This long darkness is the **polar night**, and it is bitterly cold.
-text.vi: Mùa hè, Mặt Trời không lặn ở hai cực. Đó là Mặt Trời nửa đêm. Nhưng Mặt Trời vẫn ở thấp, nên mùa hè vẫn mát. Mùa đông, Mặt Trời không mọc suốt nhiều tháng. Bóng tối dài ấy là đêm địa cực, và trời lạnh buốt.
+text.en: So why are the poles cold? In summer the Sun never sets: this is the **midnight sun**. In winter it stays down for months: the **polar night**. Either way, the Sun stays low, so its light spreads out. Ice reflects much of it, so the poles stay cold.
+text.vi: Vậy vì sao hai cực lạnh? Mùa hè, Mặt Trời không lặn: đó là Mặt Trời nửa đêm. Mùa đông, Mặt Trời vắng suốt nhiều tháng: đó là đêm địa cực. Mùa nào Mặt Trời cũng thấp, nên nắng trải rộng. Băng phản chiếu nắng, nên hai cực lạnh.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2, chuỗi hai khung cùng cảnh băng cực (luật khung 8), đặt cạnh nhau: khung trái mùa hè, trời xanh nhạt, Mặt Trời thấp với bốn năm bản mờ đi một vòng ngang sát chân trời; khung phải mùa đông, trời chàm tối có sao, không Mặt Trời. Cùng đường băng, cùng góc nhìn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): polar summer midnight sun and polar night illustration
 image.alt.en: The same icy land in summer sun and winter dark
 image.alt.vi: Cùng một vùng băng dưới nắng mùa hè và bóng tối mùa đông
@@ -195,7 +202,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: latitude, absorb, midnight_sun, polar_night
+term_keys: latitude, reflect, midnight_sun, polar_night
 
 ## Chơi
 
@@ -294,10 +301,11 @@ image.alt.en: Frosty ice under a pale sky
 image.alt.vi: Mặt băng phủ sương giá dưới trời nhạt
 hint.en: Think about where it is warm in every month.
 hint.vi: Em nghĩ xem ở đâu tháng nào cũng ấm.
-explanation_correct.en: Yes. Near the equator, sunlight comes almost straight down all year.
-explanation_correct.vi: Đúng rồi. Gần xích đạo, nắng chiếu xuống gần như thẳng đứng quanh năm.
-explanation_wrong.en: The answer is near the equator. The midday Sun is high there all year.
-explanation_wrong.vi: Đáp án là gần xích đạo. Ở đó Mặt Trời buổi trưa ở cao quanh năm.
+explanation_correct.en: Yes. The Sun is high there all year, so sunlight comes almost straight down.
+explanation_correct.vi: Đúng rồi. Ở đó Mặt Trời cao quanh năm, nên nắng chiếu xuống gần như thẳng đứng.
+explanation_wrong.en: The answer is near the equator. The midday Sun is high there, so it is warm all year.
+explanation_wrong.vi: Đáp án là gần xích đạo. Ở đó Mặt Trời buổi trưa ở cao, nên quanh năm ấm.
+> Soát K10: dựa trên đoạn 2 (Mặt Trời trưa cao, bóng ngắn); feedback bốn lựa chọn dựa trên đoạn 2, 5.
 > Bốn lựa chọn ảnh thật cùng khung dọc 4:5, đều là cảnh tự nhiên ngoài trời có nắng. Hình câu hỏi là thẻ Chơi (không là lựa chọn câu nào); app ẩn.
 
 #### option q1_equator
@@ -353,10 +361,11 @@ sentence.vi: Những nơi xa xích đạo có {1} cao và Mặt Trời thấp.
 answers: q2_latitude
 hint.en: Think about what grows as you travel from the equator towards a pole.
 hint.vi: Em nghĩ xem điều gì tăng dần khi em đi từ xích đạo về phía một cực.
-explanation_correct.en: Yes. A high latitude means far from the equator, where the Sun stays low.
-explanation_correct.vi: Đúng rồi. Vĩ độ cao nghĩa là xa xích đạo, nơi Mặt Trời luôn thấp.
-explanation_wrong.en: The word is latitude. It tells how far a place is from the equator.
-explanation_wrong.vi: Từ cần điền là vĩ độ. Nó cho biết một nơi cách xích đạo bao xa.
+explanation_correct.en: Yes. Latitude grows as you leave the equator, so the Sun sits lower.
+explanation_correct.vi: Đúng rồi. Vĩ độ tăng khi em rời xa xích đạo, nên Mặt Trời nằm thấp hơn.
+explanation_wrong.en: The word is latitude, because it tells how far a place is from the equator.
+explanation_wrong.vi: Từ cần điền là vĩ độ, vì nó cho biết một nơi cách xích đạo bao xa.
+> Soát K10: dựa trên đoạn 3 ("Higher latitude means a lower Sun").
 > Câu Từ mới (SK-047), DOK 2: ô trống là từ core `latitude`; bé áp đoạn ba vào một câu mới. Câu không chứa gốc từ. Bốn thẻ là danh từ số ít, cùng giấy cắt khung thẻ từ 4:3. Hình câu hỏi là hình đoạn ba; app ẩn.
 
 #### bank q2_latitude
@@ -407,10 +416,11 @@ image.alt.en: Low sunbeams spreading over ice and bouncing off
 image.alt.vi: Những tia nắng thấp trải trên băng rồi bật ngược lên
 hint.en: Think about what happens to sunlight on its way to the ice.
 hint.vi: Em nghĩ xem điều gì xảy ra với nắng trên đường tới mặt băng.
-explanation_correct.en: Yes. Low, slanted light is weak, and bright snow sends much of it away.
-explanation_correct.vi: Đúng rồi. Nắng thấp và xiên thì yếu, còn tuyết sáng phản chiếu phần lớn nắng đi.
-explanation_wrong.en: A low Sun, and shiny snow and ice, keep the poles cold.
-explanation_wrong.vi: Mặt Trời thấp, cùng tuyết và băng sáng bóng, giữ cho hai cực luôn lạnh.
+explanation_correct.en: Yes. Low light is weak and snow bounces much of it, so the poles stay cold.
+explanation_correct.vi: Đúng rồi. Nắng thấp thì yếu và tuyết hắt đi phần lớn nắng, nên hai cực luôn lạnh.
+explanation_wrong.en: A low Sun and shiny ice keep the poles cold, because both leave little warmth.
+explanation_wrong.vi: Mặt Trời thấp và băng sáng giữ hai cực lạnh, vì cả hai đều để lại ít hơi ấm.
+> Soát K10: dựa trên đoạn 4 (nắng xiên trải rộng, băng hắt nắng) và đoạn 5 (hè có nắng suốt ngày đêm, nhưng thấp).
 > DOK 2: áp đoạn bốn, năm vào bốn điều; bé phải bỏ hai ý nghe hợp lý nhưng sai (cực không có nắng mùa hè; gió lạnh từ vũ trụ). `multi_choice` hai đáp án đúng (`_topic.md`: bài 2 hai, bài 3 ba, bài 4 một). Hai đáp án đúng khác hẳn bố cục: một cảnh rộng có Mặt Trời thấp, một cận cảnh mặt tuyết. Bốn lựa chọn giấy cắt khung dọc 4:5. Hình câu hỏi app ẩn.
 
 #### option q3_low
@@ -431,8 +441,8 @@ image.alt.vi: Cận cảnh tuyết trắng sáng lấp lánh
 
 #### option q3_nosun
 correct: false
-feedback.en: In summer, the poles get sunlight all day and all night.
-feedback.vi: Mùa hè, hai cực có nắng suốt ngày đêm.
+feedback.en: In summer the Sun never sets at the poles, so there is sunlight all day.
+feedback.vi: Mùa hè, Mặt Trời không lặn ở hai cực, nên có nắng suốt ngày đêm.
 label.en: There is no sunlight there in summer
 label.vi: Mùa hè ở đó không có nắng
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung dọc 4:5: vùng băng dưới trời chàm tối có sao, không Mặt Trời. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): icy land dark night sky illustration
@@ -441,8 +451,8 @@ image.alt.vi: Vùng băng dưới bầu trời đêm tối
 
 #### option q3_space
 correct: false
-feedback.en: Wind is moving air on Earth. Space has no air to blow.
-feedback.vi: Gió là không khí chuyển động trên Trái Đất. Vũ trụ không có không khí để thổi.
+feedback.en: Cold comes from weak, spread-out light, not from a wind from space.
+feedback.vi: Cái lạnh đến từ nắng yếu và trải rộng, không phải từ một cơn gió ngoài vũ trụ.
 label.en: Cold wind blows in from space
 label.vi: Gió lạnh thổi từ vũ trụ vào
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung dọc 4:5: vài dải gió trắng thuôn đi từ bầu trời sao phía trên xuống vùng băng (bản mờ, không mũi tên). Không chữ. Từ khoá tìm ảnh (EN): wind ribbons from starry sky illustration
@@ -480,13 +490,13 @@ prompt.vi: Hãy tưởng tượng toàn bộ băng ở hai cực bị phủ đ�
 image.brief: Dùng lại hình `arrange_reflect`.
 image.alt.en: Light bouncing back up off shiny white ice
 image.alt.vi: Ánh sáng bật ngược lên từ mặt băng trắng bóng
-hint.en: Think about what dark things do with sunlight.
-hint.vi: Em nghĩ xem vật sẫm màu làm gì với nắng.
-explanation_correct.en: Yes. Dark ground absorbs more sunlight. The poles would still be cold, because the light is slanted.
-explanation_correct.vi: Đúng rồi. Đất sẫm hấp thụ nhiều nắng hơn. Hai cực vẫn lạnh, vì nắng chiếu xiên.
-explanation_wrong.en: Dark soil absorbs more sunlight than ice, so the poles would warm a little.
-explanation_wrong.vi: Đất sẫm hấp thụ nhiều nắng hơn băng, nên hai cực sẽ ấm lên một chút.
-> DOK 3 "điều gì sẽ xảy ra nếu": bé nối đoạn bốn (băng phản chiếu, vật sẫm hấp thụ) với đoạn ba, năm (nắng vẫn xiên). Câu hỏi hai câu, chín và năm từ. Bốn lựa chọn giấy cắt khung dọc 4:5, cùng cảnh vùng cực, chỉ khác mặt đất và Mặt Trời. Hình câu hỏi là thẻ Chơi; app ẩn.
+hint.en: Think about how much light white ice bounces back.
+hint.vi: Em nghĩ xem băng trắng hắt ngược lại bao nhiêu nắng.
+explanation_correct.en: Yes. Dark soil bounces back less light than ice, so the poles would warm a little.
+explanation_correct.vi: Đúng rồi. Đất sẫm hắt lại ít nắng hơn băng, nên hai cực sẽ ấm lên một chút.
+explanation_wrong.en: Ice bounces most light back. Dark soil would bounce less, so the poles would warm a little.
+explanation_wrong.vi: Băng hắt lại phần lớn nắng. Đất sẫm hắt lại ít hơn, nên hai cực sẽ ấm lên một chút.
+> Soát K10: suy luận từ đoạn 4 ("White snow and ice bounce most of the rest back"); không còn chữ absorb. DOK 3 "điều gì sẽ xảy ra nếu": bé nối đoạn bốn (băng hắt nắng) với đoạn năm (Mặt Trời vẫn thấp). Câu hỏi hai câu, chín và năm từ. Bốn lựa chọn giấy cắt khung dọc 4:5, cùng cảnh vùng cực, chỉ khác mặt đất và Mặt Trời. Hình câu hỏi là thẻ Chơi; app ẩn.
 > [CẦN KIỂM] Đất trống phản chiếu khoảng mười tới hai mươi lăm phần trăm ánh nắng, tuyết mới khoảng tám mươi tới chín mươi phần trăm; mặt sẫm hơn thì hấp thụ nhiều hơn và ấm lên. Câu hỏi là tình huống tưởng tượng, không nói băng đang tan (Scientist #9). Nguồn (chưa mở): NASA Earth Observatory, "Albedo"; NSIDC, "Snow and climate".
 
 #### option q5_warmer
@@ -499,8 +509,8 @@ image.alt.vi: Đất sẫm có vài vũng nước dưới Mặt Trời thấp
 
 #### option q5_colder
 correct: false
-feedback.en: Dark ground absorbs more sunlight, so it would not get colder.
-feedback.vi: Đất sẫm hấp thụ nhiều nắng hơn, nên không thể lạnh hơn.
+feedback.en: Dark ground bounces back less light, so it would not get colder.
+feedback.vi: Đất sẫm hắt lại ít nắng hơn, nên nó không thể lạnh hơn.
 label.en: The poles would get even colder
 label.vi: Hai cực sẽ còn lạnh hơn nữa
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: băng trắng dày chất cao hơn, tuyết phủ kín, Mặt Trời thấp. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): thick piled ice illustration
@@ -509,8 +519,8 @@ image.alt.vi: Băng dày chất cao hơn nữa
 
 #### option q5_same
 correct: false
-feedback.en: Dark ground and white ice treat sunlight very differently.
-feedback.vi: Đất sẫm và băng trắng đối xử với nắng rất khác nhau.
+feedback.en: Dark ground bounces back less light than white ice, so something would change.
+feedback.vi: Đất sẫm hắt lại ít nắng hơn băng trắng, nên sẽ có điều thay đổi.
 label.en: Nothing would change
 label.vi: Không có gì thay đổi
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: mặt băng trắng như bình thường, Mặt Trời thấp. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): white polar ice low sun illustration
@@ -519,8 +529,8 @@ image.alt.vi: Băng trắng, y như bây giờ
 
 #### option q5_highsun
 correct: false
-feedback.en: The colour of the ground cannot change how high the Sun climbs.
-feedback.vi: Màu của mặt đất không làm Mặt Trời lên cao hơn được.
+feedback.en: The Sun's height does not depend on the ground, so it would stay low.
+feedback.vi: Độ cao của Mặt Trời không phụ thuộc mặt đất, nên nó vẫn ở thấp.
 label.en: The Sun would rise higher there
 label.vi: Mặt Trời sẽ lên cao hơn ở đó
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: mặt đất nâu sẫm, Mặt Trời vàng ở cao giữa trời. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dark ground sun high overhead illustration
@@ -548,8 +558,8 @@ answer: false
 image.brief: [ảnh] Trái Đất tròn chụp từ vũ trụ, nửa được chiếu sáng, thấy châu Phi hay châu Mỹ và biển (NASA, phạm vi công cộng, ví dụ ảnh "Blue Marble" phía châu Phi hay châu Mỹ); **không thấy Đông Nam Á, Biển Đông**, kể cả ở mép ảnh. Không chữ, không khung, không vệ tinh. Từ khoá tìm ảnh (EN): Earth from space NASA Africa Blue Marble
 image.alt.en: Earth seen from space, round and sunlit
 image.alt.vi: Trái Đất nhìn từ vũ trụ, tròn và được nắng chiếu
-hint.en: Think about how far away the Sun is, compared with Earth's size.
-hint.vi: Em nghĩ xem Mặt Trời xa tới đâu, so với cỡ của Trái Đất.
+hint.en: Think about where on Earth the sunlight comes in straight.
+hint.vi: Em nghĩ xem nắng chiếu thẳng xuống ở chỗ nào trên Trái Đất.
 explanation_correct.en: All of Earth is about the same distance from the Sun. The equator is hot because sunlight hits it directly.
 explanation_correct.vi: Mọi nơi trên Trái Đất cách Mặt Trời gần như bằng nhau. Xích đạo nóng vì nắng chiếu thẳng xuống đó.
 explanation_wrong.en: It is false. Straight-on sunlight, not distance, makes the equator hot.
@@ -595,7 +605,7 @@ text.vi: Băng sáng hắt nắng đi
 
 ## Từ vựng
 
-> Bốn từ core (latitude, absorb, midnight sun, polar night; Scientist bốn tới năm), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core bài khác (`equator`, `slant`, `reflect`, `atmosphere`, `temperature`).
+> Bốn từ core (latitude, reflect, midnight sun, polar night; Scientist ba tới năm), cả bốn in đậm một lần ở phần Đọc. SK-138: `absorb` bỏ (K14), `reflect` thành từ core (Discoverer không tính). Không lặp từ đã học (`equator`, `slant`, `atmosphere`, `temperature`).
 
 ### latitude
 id: b05bd9fd-7bb9-4f67-a138-2d764055af27
@@ -608,16 +618,16 @@ image.brief: Dùng lại hình `q2_latitude`.
 image.alt.en: A globe with rings running across it
 image.alt.vi: Quả cầu có những vòng chạy ngang
 
-### absorb
-id: 2b59386a-25a2-48a7-8089-d111bea15b8d
+### reflect
+id: 549c91f8-053b-49ce-b70e-b9e1764ebb0a
 tier: core
-term.en: absorb
-term.vi: hấp thụ
-example.en: Dark rocks absorb sunlight and feel warm to touch.
-example.vi: Đá sẫm màu hấp thụ nắng và sờ vào thấy ấm.
-image.brief: [ảnh] Đá đen (đá ba-dan, đá núi lửa) dưới nắng gắt, chụp gần vừa (USGS, NPS phạm vi công cộng; hoặc Commons CC0, CC BY), khung ngang 4:3; không người, không tay, không chữ. Ảnh đã chọn: vách cột đá ba-dan Devils Postpile dưới nắng (vách đá, không phải bãi đá). Từ khoá tìm ảnh (EN): basalt columns sunshine
-image.alt.en: Dark basalt columns in bright sunshine
-image.alt.vi: Những cột đá ba-dan sẫm màu dưới nắng gắt
+term.en: reflect
+term.vi: phản chiếu
+example.en: A mirror reflects light back to your eyes.
+example.vi: Cái gương phản chiếu ánh sáng trở lại mắt em.
+image.brief: Dùng lại hình `arrange_reflect`. Từ khoá tìm ảnh (EN): light bouncing off white ice illustration
+image.alt.en: Light bouncing back up off shiny white ice
+image.alt.vi: Ánh sáng bật ngược lên từ mặt băng trắng bóng
 
 ### midnight_sun
 id: 9d0c6c9d-5a7d-49a9-a5d9-5e461016a113
@@ -661,7 +671,7 @@ image.alt.vi: Một dòng sông uốn lượn giữa rừng mưa xanh dày
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh thật (chín):** `read_p2` tán rừng A-ma-dôn từ máy bay; bốn lựa chọn q1 (cây rừng mưa nhìn từ dưới lên, biển băng Bắc Cực, vách băng Nam Cực, rừng lá mùa thu); q6 Trái Đất từ vũ trụ **không thấy Đông Nam Á**; từ `absorb` (cột đá ba-dan dưới nắng); từ `midnight_sun`; thẻ thưởng sông A-ma-dôn. Không người, không chữ, không logo, không tàu.
+- **Ảnh thật (chín):** `read_p2` tán rừng A-ma-dôn từ máy bay; bốn lựa chọn q1 (cây rừng mưa nhìn từ dưới lên, biển băng Bắc Cực, vách băng Nam Cực, rừng lá mùa thu); q6 Trái Đất từ vũ trụ **không thấy Đông Nam Á**; từ `midnight_sun` (ảnh cột đá ba-dan của từ `absorb` cũ nay thừa, cất); thẻ thưởng sông A-ma-dôn. Không người, không chữ, không logo, không tàu.
 - **Giấy cắt style E (SK-105):** w1; một lựa chọn mới w2 (`w2_tomorrow`); `read_p1`, `read_p3`, `read_p4`, `read_p5`; hai `think`; năm thẻ Chơi; bốn thẻ từ q2; bốn lựa chọn q3; bốn lựa chọn q5; hình câu hỏi mở. Ba lựa chọn w2 dùng lại hình bài 1.
 - **Quả cầu giấy cắt** (`read_p3`, `q2_latitude`) theo bộ mảnh chung và bộ màu đới (`_topic.md`); không châu lục thật, không lưới kinh vĩ có số. **Tia nắng** theo Quy ước hình "Tia nắng".
 - **Chuỗi cùng cảnh (luật khung 8):** hai khung `read_p1` cùng mặt đất; hai khung `read_p5` cùng vùng băng; hai `think` cùng khung tròn; năm thẻ Chơi cùng mặt cắt vùng cực, cùng Mặt Trời; bốn thẻ q2 cùng nền 4:3; bốn lựa chọn q3 cùng vùng băng (một cảnh rộng, một cận cảnh); bốn lựa chọn q5 cùng đường chân trời.
@@ -675,7 +685,7 @@ image.alt.vi: Một dòng sông uốn lượn giữa rừng mưa xanh dày
 | `read_p4` | đoạn bốn, hình câu q3 (ẩn) | 2 |
 | `read_p5` | đoạn năm, từ `polar_night` | 2 |
 | `arrange_cold` | thẻ Chơi, hình câu q1 (ẩn) | 2 |
-| `arrange_reflect` | thẻ Chơi, hình câu q5 (ẩn) | 2 |
+| `arrange_reflect` | thẻ Chơi, hình câu q5 (ẩn), từ `reflect` | 3 |
 | `q2_latitude` | thẻ từ q2, từ `latitude` | 2 |
 | còn lại | một chỗ | 1 |
 
@@ -685,6 +695,7 @@ image.alt.vi: Một dòng sông uốn lượn giữa rừng mưa xanh dày
 
 - **Block và format:** Khởi động `true_false` (w1, ôn `he-mat-troi-va-trong-luc/vi-sao-co-mua`), `single_choice` (w2, ôn `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`). Đọc: `read_passage` (năm đoạn, `stop.after: 4`, hai `think`, một `fact` ở đoạn năm, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt). Không thí nghiệm. Quiz: `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (hai đúng), `true_false` ×2 (q6 lời Na). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `amazon_rainforest` (`common`, bộ `climates`).
 - **Tham chiếu:** `misconception: equator_closer_to_sun` (q6) → `_topic.md`. `recall_from.lesson`: Scientist #1 bài 4 (đã có `id`) và bài 1 chủ đề này (chạy `ids` bài 1 trước). Ba lựa chọn w2 mượn hình bài 1 (`arrange_climate`, `arrange_today`, `q2_storm`).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 45 · 41 · 52 · 46 · 47 = 231; câu Dừng lại nghĩ mười bốn (hai câu); câu hỏi mở 15; câu mẫu 29; ý dài nhất 5. Câu EN dài nhất mười bốn từ (đoạn một câu một, đoạn ba câu một, đoạn bốn câu hai, `fact`).
-- **Giọng đọc:** VI không chữ số; nghe thử "vĩ độ", "đêm địa cực", "Mặt Trời nửa đêm", "A-ma-dôn", "Công-gô", "In-đô-nê-xi-a", "điểm cực Nam". EN nghe thử "latitude", "absorb", "polar night".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** equator, slant, slanted, latitude, absorb, reflect, energy, polar, bitterly, midday, Amazon, Congo, Indonesia.
+- **Số từ (đếm tay, máy đếm lại; SK-138):** năm đoạn 37 · 44 · 38 · 34 · 38 = 191; câu Dừng lại nghĩ mười bốn (hai câu); câu hỏi mở 15; câu mẫu 29; ý dài nhất 12. Câu đọc dài nhất mười hai từ; câu EN dài nhất mười bốn từ (`fact`).
+- **Giọng đọc:** VI không chữ số; nghe thử "vĩ độ", "đêm địa cực", "Mặt Trời nửa đêm", "phản chiếu", "A-ma-dôn", "Công-gô", "In-đô-nê-xi-a", "điểm cực Nam". EN nghe thử "latitude", "reflect", "polar night".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** equator, slanted, latitude, reflect, polar, overhead, midday, Amazon, Congo, Indonesia.
+- **SK-138:** từ vựng đổi `absorb` → `reflect` (khối `reflect` `id:` trống; bỏ id `absorb` 2b59386a-25a2-48a7-8089-d111bea15b8d). Ý chính, đoạn đọc, chữ Quiz viết lại; q5 giữ đáp án, `version` 1.

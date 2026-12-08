@@ -24,14 +24,16 @@ vi: Em giải thích được thời tiết và khí hậu khác nhau thế nào
 > Ranh giới (`_topic.md`): Explorer *Thời tiết và các mùa* dạy thời tiết hôm nay, mùa mưa, mùa khô; Discoverer *Thời tiết và thiên tai* bài 1 dạy gió, mây (`weather`, `wind`, `cloud` không in đậm). Bài này dạy chữ "khí hậu" lần đầu trong app.
 
 ## Ý chính
-1.en: Weather is what the air is like at one place right now.
-1.vi: Thời tiết là không khí ở một nơi đang như thế nào ngay lúc này.
-2.en: Climate is the usual weather of a place over about thirty years.
-2.vi: Khí hậu là kiểu thời tiết quen thuộc của một nơi trong khoảng ba mươi năm.
-3.en: A climate graph shows the average temperature and rainfall for each month.
-3.vi: Biểu đồ khí hậu cho thấy nhiệt độ và lượng mưa trung bình của từng tháng.
-> Từ cụ thể tới trừu tượng: điều bé thấy ngoài trời → trung bình nhiều năm → biểu đồ. Câu EN mười hai, mười hai, mười hai từ.
-> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay, máy kiểm lại): ý một ↔ đoạn một (weather, air, like, right, now); ý hai ↔ đoạn hai (climate, usual, weather, place, year); ý ba ↔ đoạn bốn (climate, graph, show, average, temperature, rainfall, month). Ý một chung với câu đầu đoạn hai hai từ (weather, place), ít hơn đoạn một. Đoạn ba, năm không ghép ý chính.
+1.en: Weather can change from sunny to stormy within hours.
+1.vi: Thời tiết có thể đổi từ nắng sang giông chỉ trong vài giờ.
+2.en: Thirty years of records show what a place is usually like.
+2.vi: Ghi chép ba mươi năm cho biết một nơi thường như thế nào.
+3.en: Bars on a graph show how warm and wet each month is.
+3.vi: Các cột trên biểu đồ cho biết mỗi tháng ấm và mưa nhiều tới đâu.
+> K1–K16 (SK-138, 08/12): bậc dựng lại chữ (sáu tiêu chí nặng trượt theo tay: K1, K3, K4, K5, K8, K14; giữ thứ tự đoạn, Chơi, ảnh); trước trượt 9/16 (K1, K3, K4, K5, K6, K8, K13, K14, K15) → sau 0/16; K14 = 4 (weather, climate, average, climate graph; `rainfall` bỏ khỏi từ vựng, chỉ còn "how much rain falls"/"rain"). Ghi chú nhận ở mức bài: tên riêng Singapore, Moscow, Rome, London (nhãn biểu đồ, đáp án đọc bằng mắt từ cột cam).
+> Soát K5, K8, K10, K13: K5 trục dưới `## Đọc`, câu hỏi dẫn ở đoạn bốn ("Which month is the warmest?") và đoạn năm ("So how are weather and climate different?"), đoạn năm trả lời trục, từ nối But (đoạn hai), So (đoạn ba, năm). K8 ba ý 9·11·12 từ, ý một chỉ một thuật ngữ (weather) đứng sau phần tả, ý hai và ba không có thuật ngữ, không dạng "X is called Y". K10 từng câu có dòng dựa trên đoạn ở phần Quiz. K13 mọi `explanation_*` DOK 2–3 có so/because/so sánh; mỗi câu EN ≤ 15 từ (đếm tay).
+> Từ cụ thể tới trừu tượng: điều bé thấy ngoài trời (nắng thành giông) → nơi nào cũng có kiểu thời tiết quen thuộc qua nhiều năm → cột trên biểu đồ gom kiểu ấy theo từng tháng.
+> Ghép ý chính với đoạn đọc (máy so câu đầu mỗi đoạn; đếm tay, máy kiểm lại): ý một ↔ đoạn một (sunny, stormy; "A sunny morning can turn into a stormy afternoon."); ý hai ↔ đoạn hai (place, usually, year; "But a place is usually warm, or usually cool, year after year."); ý ba ↔ đoạn bốn (bars, show, warm, wet, month; "Scientists draw bars to show how warm and wet each month usually is."). Đoạn ba, năm không ghép ý chính. Soạn ý chính sau câu đầu đoạn; ghép giữ [1, 2, 4] như bảng `KeyPointPicturesTests` hiện tại.
 
 ## Khởi động
 
@@ -52,10 +54,10 @@ image.alt.vi: Cánh đồng xanh dưới mây mưa đen
 answer: true
 hint.en: Think about places where it is warm all year.
 hint.vi: Em nghĩ tới những nơi ấm áp quanh năm.
-explanation_correct.en: Yes. Many warm places have wet months and dry months instead.
-explanation_correct.vi: Đúng rồi. Nhiều nơi ấm áp có những tháng mưa và những tháng khô.
-explanation_wrong.en: It is true. Many warm places have a rainy season and a dry season.
-explanation_wrong.vi: Câu này đúng. Nhiều nơi ấm áp có mùa mưa và mùa khô.
+explanation_correct.en: Yes. Warm places often have no cold season, so they have wet and dry months.
+explanation_correct.vi: Đúng rồi. Nơi ấm thường không có mùa lạnh, nên có tháng mưa và tháng khô.
+explanation_wrong.en: It is true. Warm places often have no cold season, so they have rainy and dry months.
+explanation_wrong.vi: Câu này đúng. Nơi ấm thường không có mùa lạnh, nên có mùa mưa và mùa khô.
 feedback_false.en: Some places really do have just two seasons: rainy and dry.
 feedback_false.vi: Có những nơi thật sự chỉ có hai mùa: mùa mưa và mùa khô.
 
@@ -73,10 +75,10 @@ image.alt.en: Dark storm clouds rolling over a sunny field
 image.alt.vi: Mây giông đen kéo tới trên cánh đồng còn nắng
 hint.en: Think about what pushes a kite up into the sky.
 hint.vi: Em nghĩ xem cái gì đẩy con diều bay lên trời.
-explanation_correct.en: Yes. Wind is air moving from one place to another.
-explanation_correct.vi: Đúng rồi. Gió là không khí di chuyển từ nơi này sang nơi khác.
-explanation_wrong.en: The answer is moving air. Wind is air on the move.
-explanation_wrong.vi: Đáp án là không khí đang chuyển động. Gió là không khí đang di chuyển.
+explanation_correct.en: Yes. Wind can push a kite because it is air on the move.
+explanation_correct.vi: Đúng rồi. Gió đẩy được con diều vì gió là không khí đang di chuyển.
+explanation_wrong.en: The answer is moving air. That is why wind can push a kite.
+explanation_wrong.vi: Đáp án là không khí đang chuyển động. Vì thế gió đẩy được con diều.
 > Bốn lựa chọn giấy cắt cùng khung dọc 4:5, cùng một ngọn đồi cỏ có một cái cây, chỉ khác điều xảy ra trên trời. Hình câu hỏi là ảnh đoạn một (không phải lựa chọn); app ẩn.
 
 #### option w2_air
@@ -119,11 +121,12 @@ image.alt.vi: Những tia nắng chiếu xuống ngọn đồi
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười một từ EN (đếm tay 03/12: ba mươi bảy, bốn mươi hai, bốn mươi bốn, bốn mươi mốt, bốn mươi bảy), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 190 · 235 · 245 · 220 · 265, dài nhất đoạn năm khoảng hai trăm sáu mươi lăm. VI khoảng 215 · 255 · 235 · 235 · 255, dài nhất khoảng hai trăm năm mươi lăm. Dưới mức 290 / 270. Máy đếm lại.
-> Mạch: thời tiết là lúc này, đổi nhanh → khí hậu là trung bình khoảng ba mươi năm → một tuần lạnh không đổi khí hậu (bác ý sai) → đọc biểu đồ khí hậu → khí hậu khắp thế giới khác nhau (mở Câu hỏi lớn).
+> Câu hỏi trục: How are weather and climate different? · Thời tiết và khí hậu khác nhau thế nào?
+> Viết lại 08/12 (SK-138, nháp AI). Năm đoạn, một trăm chín mươi sáu từ EN (đếm tay: ba mươi sáu, bốn mươi hai, bốn mươi, ba mươi tám, bốn mươi), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 183 · 229 · 212 · 226 · 224; VI khoảng 205 · 238 · 239 · 231 · 232. Dưới mức soạn 245 / 245. Máy đếm lại.
+> Mạch: thời tiết đổi nhanh → một nơi thường ấm hay mát qua ba mươi năm, đó là khí hậu (tính mức trung bình từng tháng) → một tuần lạnh không đổi khí hậu (bác ý sai, so sánh một bài kiểm tra tệ với điểm cả năm) → cột trên biểu đồ khí hậu → trả lời trục: thời tiết là điều em gặp hôm nay, khí hậu là điều em thường chờ đợi; khí hậu khác nhau khắp thế giới (mở Câu hỏi lớn).
 > Dừng lại nghĩ sau đoạn hai: một tuần lạnh có đổi khí hậu không; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: climate, average (đoạn hai), climate graph, rainfall (đoạn bốn).
-> Hình: hai ảnh thật (mây giông, rừng mưa) và ba hình giấy cắt (lưới ô bầu trời, biểu đồ khí hậu, ba cảnh khí hậu).
+> Từ in đậm: weather (đoạn một), climate, average (đoạn hai), climate graph (đoạn bốn). `rainfall` không còn dạy (K14): đoạn bốn nói "wet months".
+> Hình: hai ảnh thật (mây giông, rừng mưa) và ba hình giấy cắt (lưới ô bầu trời, biểu đồ khí hậu, ba cảnh khí hậu). Ảnh giữ; chữ đoạn ba không còn nhắc A-ma-dôn, ảnh đồi rừng mây mù vẫn hợp "buổi sáng mưa mát".
 
 ### read
 id: ce02e473-989d-441a-a870-50a68b38e19b
@@ -134,8 +137,8 @@ stop.question.en: A hot place has one cold, rainy week. Does its climate change?
 stop.question.vi: Một nơi nóng có một tuần lạnh và mưa. Khí hậu nơi đó có đổi không?
 
 #### paragraph read_p1
-text.en: Weather is what the air is like outside right now. It can be hot or cold, wet or dry, calm or windy. Weather can change within an hour. A sunny morning can turn into a stormy afternoon.
-text.vi: Thời tiết là không khí ngoài trời đang như thế nào ngay lúc này. Trời có thể nóng hay lạnh, ướt hay khô, lặng gió hay nhiều gió. Thời tiết có thể đổi chỉ trong một giờ. Một buổi sáng nắng có thể thành một buổi chiều giông.
+text.en: A sunny morning can turn into a stormy afternoon. The air outside can be hot or cold, wet or dry. What the air is like right now is the **weather**. Weather can change within an hour.
+text.vi: Một buổi sáng nắng có thể thành một buổi chiều giông. Không khí ngoài trời có thể nóng hay lạnh, ướt hay khô. Trời đang như thế nào ngay lúc này, đó là thời tiết. Thời tiết có thể đổi chỉ trong một giờ.
 image.brief: [ảnh] Một cánh đồng cỏ còn nắng ở phía trước, phía sau là một bức mây giông xám đen đang kéo tới, chụp ngang tầm mắt (NOAA Photo Library, phạm vi công cộng; hoặc Commons CC0, CC BY); không người, không nhà, không xe, không chữ. Khác ảnh w1 (w1 là mây mưa trên đồng xanh, không có nắng). Từ khoá tìm ảnh (EN): storm clouds approaching sunny field
 image.alt.en: Dark storm clouds rolling over a sunny field
 image.alt.vi: Mây giông đen kéo tới trên cánh đồng còn nắng
@@ -144,12 +147,12 @@ fact.vi: Ở một thị trấn của Mỹ, không khí từng ấm lên hai mư
 > [CẦN KIỂM] Spearfish, South Dakota, ngày hai mươi hai tháng Một năm một nghìn chín trăm bốn mươi ba: nhiệt độ tăng từ khoảng âm hai mươi độ C lên khoảng bảy độ C trong hai phút (kỷ lục thường được dẫn). Nguồn (chưa mở): NOAA National Weather Service Rapid City, "Spearfish 1943 temperature rise"; NOAA NCEI, "Climate extremes". Chữ cho trẻ không nói tên thị trấn (G2). `fact` không trùng `fact` thẻ thưởng.
 
 #### paragraph read_p2
-text.en: **Climate** is the usual weather of a place, year after year. Scientists record the weather every day for about thirty years. Then they work out the **average** for each month. So climate tells you what to expect, not what today will bring.
-text.vi: Khí hậu là kiểu thời tiết quen thuộc của một nơi, năm này qua năm khác. Các nhà khoa học ghi thời tiết mỗi ngày, suốt khoảng ba mươi năm. Rồi họ tính mức trung bình của từng tháng. Vậy khí hậu cho biết nơi đó thường ra sao, không phải hôm nay ra sao.
+text.en: But a place is usually warm, or usually cool, year after year. Scientists record its weather every day for about thirty years. For each month, they work out a usual value, the **average**. The usual pattern of a place is its **climate**.
+text.vi: Nhưng một nơi thường ấm, hoặc thường mát, năm này qua năm khác. Các nhà khoa học ghi thời tiết mỗi ngày, suốt khoảng ba mươi năm. Mỗi tháng, họ tính ra một mức thường gặp: mức trung bình. Kiểu thời tiết quen thuộc ấy là khí hậu của nơi đó.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2 (khung đọc): bên trái một lưới lớn nhiều hàng "ô bầu trời" nhỏ (Quy ước hình `_topic.md`), phần lớn ô nắng, các ô mưa dồn thành một dải ở mấy cột giữa; bên phải một hàng mười hai ô to hơn, mỗi ô là kiểu trời thường gặp của một tháng (ô mưa ở giữa hàng). Hai phần nối nhau bằng một dải giấy kem thuôn, không mũi tên. Chủ thể trong vùng an toàn giữa. Không chữ, không số. Từ khoá tìm ảnh (EN): many days of weather averaged illustration
 image.alt.en: Many days of weather squares turned into twelve typical months
 image.alt.vi: Rất nhiều ô thời tiết gom lại thành mười hai tháng điển hình
-> [CẦN KIỂM] Tổ chức Khí tượng Thế giới tính "chuẩn khí hậu" bằng trung bình ba mươi năm (hiện là một nghìn chín trăm chín mươi mốt tới hai nghìn không trăm hai mươi). Nguồn (chưa mở): WMO, "Climate normals"; NOAA NCEI, "U.S. Climate Normals". "Work out the average" là cách nói đơn giản; khí hậu còn gồm mức cao nhất, thấp nhất, độ dao động.
+> [CẦN KIỂM] Tổ chức Khí tượng Thế giới tính "chuẩn khí hậu" bằng trung bình ba mươi năm (hiện là một nghìn chín trăm chín mươi mốt tới hai nghìn không trăm hai mươi). Nguồn (chưa mở): WMO, "Climate normals"; NOAA NCEI, "U.S. Climate Normals". "Work out a usual value, the average" là cách nói đơn giản cho trung bình cộng từng tháng; khí hậu còn gồm mức cao nhất, thấp nhất, độ dao động. "Pattern" đã học ở Scientist #2 bài 3.
 
 #### think read_think_weather
 label.en: No, that is just weather
@@ -167,24 +170,25 @@ image.alt.vi: Cùng cây cọ bị tuyết dày phủ kín
 > Hai hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, mười hai từ; lựa chọn dài nhất sáu từ. Lựa chọn "khí hậu giờ là lạnh" là ý sai `weather_equals_climate` để đoạn ba bác.
 
 #### paragraph read_p3
-text.en: One cold week does not change a place's climate. Singapore and the Amazon rainforest have hot, wet climates. Even there, a rainy morning can feel cool. That cool morning is weather. The hot, wet pattern over many years is climate.
-text.vi: Một tuần lạnh không làm khí hậu của một nơi thay đổi. Xin-ga-po và rừng mưa A-ma-dôn có khí hậu nóng và mưa nhiều. Dù vậy, ở đó một buổi sáng mưa vẫn có thể thấy mát. Buổi sáng mát ấy là thời tiết. Kiểu nóng và mưa nhiều qua nhiều năm mới là khí hậu.
+text.en: So one cold week does not change a place's usual pattern. A bad test hardly changes your mark for a whole year. Singapore has a hot, wet climate. Even there, a rainy morning can feel cool. That cool morning is weather.
+text.vi: Vì vậy một tuần lạnh không đổi được kiểu thời tiết quen thuộc của một nơi. Một bài kiểm tra tệ hầu như không đổi điểm cả năm của em. Xin-ga-po có khí hậu nóng và mưa nhiều. Ở đó, một buổi sáng mưa vẫn có thể thấy mát. Buổi sáng mát ấy là thời tiết.
+> [CẦN KIỂM] So sánh mới: một tuần lạnh với khí hậu giống một bài kiểm tra tệ với điểm trung bình cả năm (một giá trị lệch ít ảnh hưởng mức trung bình nhiều năm). Chỗ khác thật: khí hậu là trung bình tính theo tháng, không phải điểm một môn.
 image.brief: [ảnh] Mây mù trắng phủ trên những đồi rừng mưa nhiệt đới, tán cây xanh dày, chụp từ xa (Commons CC0, CC BY; hoặc ảnh cơ quan nhà nước phạm vi công cộng); không người, không nhà, không đường, không chữ. Ảnh đã chọn: rừng El Yunque, không thấy hạt mưa nên chữ không nói "mưa rơi". Từ khoá tìm ảnh (EN): tropical rainforest hills mist
 image.alt.en: Mist hanging over green rainforest hills
 image.alt.vi: Mây mù phủ trên những đồi rừng mưa xanh
 > [CẦN KIỂM] Xin-ga-po nhiệt độ trung bình tháng khoảng hai mươi sáu tới hai mươi tám độ C quanh năm, mưa nhiều mọi tháng; những buổi sáng mưa có thể xuống khoảng hai mươi hai, hai mươi ba độ C. Nguồn (chưa mở): Meteorological Service Singapore, "Climate of Singapore"; WMO, "World Weather Information Service".
 
 #### paragraph read_p4
-text.en: A **climate graph** shows the average temperature and **rainfall** for each month. It has twelve orange bars and twelve blue bars, from January to December. A tall orange bar means a warm month. A tall blue bar means a wet month.
-text.vi: Biểu đồ khí hậu cho thấy nhiệt độ và lượng mưa trung bình của từng tháng. Biểu đồ có mười hai cột cam và mười hai cột xanh lam, từ tháng Một tới tháng Mười Hai. Cột cam cao nghĩa là tháng ấm. Cột xanh lam cao nghĩa là tháng mưa nhiều.
+text.en: Scientists draw bars to show how warm and wet each month is. Tall orange bars mean warm months. Tall blue bars mean wet months. This picture is a **climate graph**. Which month is the warmest? Find the tallest orange bar.
+text.vi: Các nhà khoa học vẽ những cột để cho biết mỗi tháng ấm và mưa nhiều tới đâu. Cột cam cao nghĩa là tháng ấm. Cột xanh lam cao nghĩa là tháng mưa nhiều. Bức hình này là biểu đồ khí hậu. Tháng nào ấm nhất? Em tìm cột cam cao nhất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2: biểu đồ khí hậu giấy cắt theo Quy ước hình `_topic.md` (hàng trên mười hai cột cam, hàng dưới mười hai cột xanh lam, tháng Một ở bên trái) của một nơi có bốn mùa ở bán cầu bắc, số liệu gợi ý Pa-ri: cột cam thấp ở hai đầu, cao dần vào giữa; cột xanh lam gần đều nhau, cao vừa. Nền giấy kem, chủ thể trong vùng an toàn giữa. Không chữ, không số, không tên tháng, không vạch trục. Từ khoá tìm ảnh (EN): climate graph orange blue bars illustration
 image.alt.en: A graph with twelve orange bars and twelve blue bars
 image.alt.vi: Một biểu đồ có mười hai cột cam và mười hai cột xanh lam
 > [CẦN KIỂM] Số liệu gợi ý Pa-ri: nhiệt độ trung bình tháng Một khoảng năm độ C, tháng Bảy khoảng hai mươi độ C; mưa mỗi tháng khoảng bốn mươi tới sáu mươi mi-li-mét. Nguồn (chưa mở): Météo-France, "Normales climatiques Paris-Montsouris"; WMO. Chữ cho trẻ không nói tên nơi (biểu đồ là ví dụ cách đọc).
 
 #### paragraph read_p5
-text.en: Around the world, climates are very different. Some places are hot and wet all year. Others have long, freezing winters, or hardly any rain at all. Plants and animals live where the climate suits them. In this topic, you will find out why climates differ.
-text.vi: Trên khắp thế giới, khí hậu rất khác nhau. Có nơi nóng và mưa nhiều quanh năm. Có nơi mùa đông dài và giá buốt, hay gần như không có mưa. Cây cối và con vật sống ở nơi có khí hậu hợp với chúng. Trong chủ đề này, em sẽ tìm hiểu vì sao khí hậu khác nhau.
+text.en: So how is today's sky different from a place's usual sky? Weather is what you get today. Climate is what you expect, year after year. Icy places, dry places and rainy places each have their own climate. In this topic, you will find out why.
+text.vi: Vậy bầu trời hôm nay khác gì bầu trời thường thấy của một nơi? Thời tiết là điều em gặp hôm nay. Khí hậu là điều em thường chờ đợi, năm này qua năm khác. Nơi băng giá, nơi khô và nơi mưa nhiều đều có khí hậu riêng. Em sẽ tìm hiểu vì sao.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2: ba cảnh đứng cạnh nhau như ba ô cửa, chủ thể cả ba nằm trong vùng an toàn giữa: băng tuyết trắng xanh với một con chim cánh cụt; đồi cát vàng với một bụi cỏ khô; rừng mưa xanh lục đậm có mưa với một con ếch xanh. Màu theo bộ màu đới chung (`_topic.md`). Không mũi tên, không chữ, không bản đồ. Từ khoá tìm ảnh (EN): polar desert rainforest three scenes illustration
 image.alt.en: Ice, desert and rainforest side by side
 image.alt.vi: Băng tuyết, sa mạc và rừng mưa đứng cạnh nhau
@@ -195,7 +199,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: climate, average, rainfall, climate_graph
+term_keys: weather, climate, average, climate_graph
 
 ## Chơi
 
@@ -299,17 +303,18 @@ image.alt.vi: Mây giông đen kéo tới trên cánh đồng còn nắng
 answer: true
 hint.en: Think about how fast storm clouds can roll in.
 hint.vi: Em nghĩ xem mây giông có thể kéo tới nhanh thế nào.
-explanation_correct.en: Yes. A sunny morning can turn into a stormy afternoon.
-explanation_correct.vi: Đúng rồi. Một buổi sáng nắng có thể thành một buổi chiều giông.
-explanation_wrong.en: It is true. Weather can change quickly, sometimes within minutes.
-explanation_wrong.vi: Câu này đúng. Thời tiết có thể đổi rất nhanh, có khi chỉ vài phút.
-feedback_false.en: Weather really can change fast. Storms can arrive quickly.
-feedback_false.vi: Thời tiết thật sự có thể đổi nhanh. Giông có thể tới rất nhanh.
+explanation_correct.en: Yes. Weather changes fast, so a sunny morning can turn into a stormy afternoon.
+explanation_correct.vi: Đúng rồi. Thời tiết đổi nhanh, nên một buổi sáng nắng có thể thành một buổi chiều giông.
+explanation_wrong.en: It is true. The air outside changes fast, so weather can turn within an hour.
+explanation_wrong.vi: Câu này đúng. Không khí ngoài trời đổi nhanh, nên thời tiết có thể đổi chỉ trong một giờ.
+feedback_false.en: Weather really can change fast. Storm clouds can roll in quickly.
+feedback_false.vi: Thời tiết thật sự có thể đổi nhanh. Mây giông có thể kéo tới rất nhanh.
+> Soát K10: dựa trên đoạn 1 ("Weather can change within an hour."). Mọi câu EN của câu này ≤ 15 từ (đếm tay: dài nhất 13 từ).
 
 ### q2
 id: 643c95f7-01a3-4305-baed-cbf95d503d5e
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -319,13 +324,13 @@ image.alt.vi: Rất nhiều ô thời tiết gom lại thành mười hai tháng
 sentence.en: A place's climate is the {1} of about thirty years of weather.
 sentence.vi: Khí hậu của một nơi là {1} của khoảng ba mươi năm thời tiết.
 answers: q2_average
-hint.en: Think about how many days of weather become one typical value.
-hint.vi: Em nghĩ xem rất nhiều ngày thời tiết gom lại thành một giá trị thường gặp thế nào.
-explanation_correct.en: Yes. Climate is the average weather, worked out from about thirty years.
-explanation_correct.vi: Đúng rồi. Khí hậu là thời tiết trung bình, tính từ khoảng ba mươi năm.
-explanation_wrong.en: The word is average. Climate is the typical weather over many years.
-explanation_wrong.vi: Từ cần điền là mức trung bình. Khí hậu là thời tiết thường gặp qua nhiều năm.
-> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `average`; bé nối đoạn hai với định nghĩa khí hậu. Câu không chứa gốc từ. Bốn thẻ là danh từ số ít, cùng giấy cắt khung thẻ từ. Hình câu hỏi là hình đoạn hai; app ẩn.
+hint.en: Think about your mark for a whole school year.
+hint.vi: Em nghĩ tới điểm của em cho cả một năm học.
+explanation_correct.en: Yes. One year can be odd, so scientists use the average of about thirty years.
+explanation_correct.vi: Đúng rồi. Một năm có thể khác thường, nên các nhà khoa học dùng mức trung bình của khoảng ba mươi năm.
+explanation_wrong.en: The word is average. Climate is the usual weather over many years, like your mark for a year.
+explanation_wrong.vi: Từ cần điền là mức trung bình. Khí hậu là thời tiết thường gặp qua nhiều năm, giống điểm cả năm của em.
+> Soát K10: dựa trên đoạn 2 (thirty years, average, usual pattern) và so sánh điểm cả năm ở đoạn 2, 3. Câu Từ mới (SK-047), DOK 2: ô trống là từ core `average`. Câu không chứa gốc từ. Bốn thẻ là danh từ số ít, cùng giấy cắt khung thẻ từ. Hình câu hỏi là hình đoạn hai; app ẩn. Version 2: đổi thẻ nhiễu `rainfall` thành `rain` (K14; `rainfall` bỏ khỏi từ vựng).
 
 #### bank q2_average
 label.en: average
@@ -335,10 +340,10 @@ image.alt.en: Uneven bars with one strip across the middle
 image.alt.vi: Các cột cao thấp với một dải ngang ở mức giữa
 
 #### bank q2_rainfall
-label.en: rainfall
-label.vi: lượng mưa
-feedback.en: Rainfall is only one part of the weather, not the whole pattern.
-feedback.vi: Lượng mưa chỉ là một phần của thời tiết, không phải cả kiểu lặp lại.
+label.en: rain
+label.vi: mưa
+feedback.en: Rain is one part of the weather, so it is not the usual value.
+feedback.vi: Mưa chỉ là một phần của thời tiết, nên nó không phải mức thường gặp.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng nền: một đám mây xanh lam đổ mưa xuống một vũng nước tròn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cloud raining into puddle illustration
 image.alt.en: A cloud raining into a round puddle
 image.alt.vi: Một đám mây đổ mưa xuống vũng nước tròn
@@ -346,8 +351,8 @@ image.alt.vi: Một đám mây đổ mưa xuống vũng nước tròn
 #### bank q2_storm
 label.en: storm
 label.vi: cơn giông
-feedback.en: A storm lasts hours or days. It is just weather.
-feedback.vi: Một cơn giông kéo dài vài giờ hay vài ngày. Đó chỉ là thời tiết.
+feedback.en: A storm lasts hours or days, so it is just weather.
+feedback.vi: Một cơn giông kéo dài vài giờ hay vài ngày, nên đó chỉ là thời tiết.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng nền: một đám mây giông chàm sẫm có một tia sét vàng hoè. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): storm cloud lightning illustration
 image.alt.en: A dark storm cloud with a yellow lightning bolt
 image.alt.vi: Một đám mây giông sẫm có tia sét vàng
@@ -355,8 +360,8 @@ image.alt.vi: Một đám mây giông sẫm có tia sét vàng
 #### bank q2_sunrise
 label.en: sunrise
 label.vi: bình minh
-feedback.en: Sunrise is a time of day, not something you work out.
-feedback.vi: Bình minh là một lúc trong ngày, không phải thứ em tính ra được.
+feedback.en: Sunrise is a time of day, so you cannot work it out from weather.
+feedback.vi: Bình minh là một lúc trong ngày, nên em không tính ra nó từ thời tiết được.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng nền: Mặt Trời cam vàng nhô nửa trên đường đồi xa, trời hồng nhạt. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sunrise over hills illustration
 image.alt.en: The Sun rising over distant hills
 image.alt.vi: Mặt Trời nhô lên trên dãy đồi xa
@@ -374,10 +379,11 @@ image.alt.vi: Một biểu đồ có mười hai cột cam và mười hai cột
 answer: q3_measure, q3_years, q3_average, q3_graph
 hint.en: What must scientists collect before they can work anything out?
 hint.vi: Các nhà khoa học phải thu thập gì trước khi tính được điều gì đó?
-explanation_correct.en: Yes. Thirty years of daily records give the averages for the graph.
-explanation_correct.vi: Đúng rồi. Ba mươi năm ghi chép mỗi ngày cho ra các mức trung bình để vẽ biểu đồ.
-explanation_wrong.en: First measure every day for many years. Then work out averages and draw the graph.
-explanation_wrong.vi: Trước hết đo mỗi ngày trong nhiều năm. Rồi tính mức trung bình và vẽ biểu đồ.
+explanation_correct.en: Yes. Records come first, so the averages and the graph can follow.
+explanation_correct.vi: Đúng rồi. Ghi chép phải có trước, nên mới tính được mức trung bình và vẽ biểu đồ.
+explanation_wrong.en: Records come first. So measure every day, then work out averages and draw the graph.
+explanation_wrong.vi: Ghi chép phải có trước. Vậy hãy đo mỗi ngày, rồi tính mức trung bình và vẽ biểu đồ.
+> Soát K10: dựa trên đoạn 2 (ghi mỗi ngày, ba mươi năm, mức trung bình mỗi tháng) và đoạn 4 (vẽ cột, biểu đồ khí hậu).
 > DOK 2: ráp đoạn hai và đoạn bốn thành một chuỗi mới (format bắt buộc của chủ đề). Khác chuỗi Chơi (độ dài thời gian). Bốn thẻ giấy cắt khung vuông 1:1 (khung `order_item`), cùng nền kem, cùng bộ "ô bầu trời". Hình câu hỏi là biểu đồ đoạn bốn; app ẩn.
 
 #### item q3_measure
@@ -420,10 +426,11 @@ image.alt.en: Ice, desert and rainforest side by side
 image.alt.vi: Băng tuyết, sa mạc và rừng mưa đứng cạnh nhau
 hint.en: Remember what a tall orange bar means.
 hint.vi: Em nhớ lại cột cam cao nghĩa là gì.
-explanation_correct.en: Yes. Singapore is near the equator, so every month is hot.
-explanation_correct.vi: Đúng rồi. Xin-ga-po ở gần xích đạo, nên tháng nào cũng nóng.
-explanation_wrong.en: The answer is Singapore. Its orange bars are tall in every month.
-explanation_wrong.vi: Đáp án là Xin-ga-po. Cột cam của nó cao ở mọi tháng.
+explanation_correct.en: Yes. Singapore's orange bars are tall in every month, so it is always hot.
+explanation_correct.vi: Đúng rồi. Cột cam của Xin-ga-po cao ở mọi tháng, nên nơi đó lúc nào cũng nóng.
+explanation_wrong.en: The answer is Singapore. Tall orange bars mean warm months, and its bars are tall all year.
+explanation_wrong.vi: Đáp án là Xin-ga-po. Cột cam cao nghĩa là tháng ấm, và cột của nó cao quanh năm.
+> Soát K10: dựa trên đoạn 3 (Xin-ga-po nóng, mưa nhiều) và đoạn 4 (cột cam cao là tháng ấm); đáp án đọc bằng mắt từ biểu đồ, tên Mát-xcơ-va, Rô-ma, Luân Đôn chỉ là nhãn.
 > DOK 2: đọc biểu đồ khí hậu (kỹ năng Scientist của chủ đề). Bốn lựa chọn là bốn biểu đồ giấy cắt cùng khung dọc 4:5, theo Quy ước hình, chiều cao cột theo số liệu thật của từng nơi; nhãn là tên nơi. Không nơi nào có kiểu gió mùa (để bài 4). Hình câu hỏi là hình đoạn năm; app ẩn.
 > [CẦN KIỂM] Nhiệt độ trung bình tháng (độ C), tháng Một và tháng Bảy: Xin-ga-po khoảng hai mươi sáu và hai mươi tám; Mát-xcơ-va khoảng âm sáu và mười chín; Rô-ma khoảng tám và hai mươi lăm; Luân Đôn khoảng năm và mười chín. Nguồn (chưa mở): Met Office, "Climate tables"; WMO, "World Weather Information Service". Designer dùng cùng nguồn để dựng chiều cao cột.
 
@@ -437,8 +444,8 @@ image.alt.vi: Các cột cam đều cao và bằng nhau
 
 #### option q4_moscow
 correct: false
-feedback.en: Moscow's orange bars are very short in winter. Its winters are freezing.
-feedback.vi: Cột cam của Mát-xcơ-va rất thấp vào mùa đông. Mùa đông ở đó giá buốt.
+feedback.en: Moscow's orange bars are very short in winter, so those months are cold.
+feedback.vi: Cột cam của Mát-xcơ-va rất thấp vào mùa đông, nên những tháng đó lạnh.
 label.en: Moscow
 label.vi: Mát-xcơ-va
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: cột cam rất thấp ở các tháng đầu và cuối, cao vừa ở giữa; cột xanh lam thấp vừa, cao hơn chút vào mùa hè. Không chữ, không số. Từ khoá tìm ảnh (EN): climate graph cold winter illustration
@@ -447,8 +454,8 @@ image.alt.vi: Các cột cam rất thấp ở hai đầu
 
 #### option q4_rome
 correct: false
-feedback.en: Rome's orange bars drop in winter. Its winters are cool.
-feedback.vi: Cột cam của Rô-ma thấp xuống vào mùa đông. Mùa đông ở đó mát.
+feedback.en: Rome's orange bars drop in winter, so those months are cool.
+feedback.vi: Cột cam của Rô-ma thấp xuống vào mùa đông, nên những tháng đó mát.
 label.en: Rome
 label.vi: Rô-ma
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: cột cam thấp vừa ở hai đầu, cao ở các tháng giữa; cột xanh lam rất thấp ở các tháng giữa, cao hơn ở các tháng cuối năm. Không chữ, không số. Từ khoá tìm ảnh (EN): climate graph hot dry summer illustration
@@ -457,8 +464,8 @@ image.alt.vi: Các cột cam cao dần ở các tháng giữa
 
 #### option q4_london
 correct: false
-feedback.en: London's orange bars stay quite low. It is mild, but never very hot.
-feedback.vi: Cột cam của Luân Đôn khá thấp. Nơi đó ôn hoà, nhưng không bao giờ rất nóng.
+feedback.en: London's orange bars stay quite low, so it never gets very hot.
+feedback.vi: Cột cam của Luân Đôn khá thấp, nên nơi đó không bao giờ rất nóng.
 label.en: London
 label.vi: Luân Đôn
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: cột cam thấp, chỉ nhô lên nhẹ ở giữa; cột xanh lam thấp vừa, gần đều nhau. Không chữ, không số. Từ khoá tìm ảnh (EN): climate graph mild all year illustration
@@ -477,10 +484,11 @@ image.alt.en: A row of seven small sky squares
 image.alt.vi: Một hàng bảy ô bầu trời nhỏ
 hint.en: Think about how many years scientists use to find a climate.
 hint.vi: Em nghĩ xem các nhà khoa học dùng bao nhiêu năm để tìm ra khí hậu.
-explanation_correct.en: Yes. A week is just weather. Climate needs about thirty years of records.
-explanation_correct.vi: Đúng rồi. Một tuần chỉ là thời tiết. Khí hậu cần khoảng ba mươi năm ghi chép.
-explanation_wrong.en: One week is not enough. Climate comes from about thirty years of weather.
-explanation_wrong.vi: Một tuần là chưa đủ. Khí hậu được tính từ khoảng ba mươi năm thời tiết.
+explanation_correct.en: Yes. A week is only weather, so it cannot show the climate.
+explanation_correct.vi: Đúng rồi. Một tuần chỉ là thời tiết, nên nó không cho thấy khí hậu.
+explanation_wrong.en: One week is not enough, because climate comes from about thirty years of weather.
+explanation_wrong.vi: Một tuần là chưa đủ, vì khí hậu được tính từ khoảng ba mươi năm thời tiết.
+> Soát K10: dựa trên đoạn 2 (ba mươi năm) và đoạn 3 (một tuần lạnh không đổi khí hậu; bài kiểm tra tệ).
 > DOK 3 "kết luận nào đúng nhất": bé dùng đoạn hai (ba mươi năm) để thấy bằng chứng một tuần quá ít. Câu hỏi hai câu, chín và tám từ. Bốn lựa chọn giấy cắt khung dọc 4:5, cùng bộ "ô bầu trời", chỉ khác cách xếp ô. Hình câu hỏi là thẻ Chơi (không là lựa chọn câu nào); app ẩn.
 
 #### option q5_notenough
@@ -505,8 +513,8 @@ image.alt.vi: Một lưới lớn toàn ô mưa
 correct: false
 feedback.en: One visit shows only one year. Other years might be dry.
 feedback.vi: Một chuyến đi chỉ cho thấy một năm. Những năm khác có thể khô.
-label.en: It always rains there in that month
-label.vi: Tháng đó ở nơi ấy lúc nào cũng mưa
+label.en: That month is rainy there every year
+label.vi: Tháng đó ở nơi ấy năm nào cũng mưa
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng nền: nhiều hàng ô xếp chồng, hàng nào cũng có một cụm ô mưa ở đúng cùng một chỗ, còn lại là ô nắng. Không chữ, không số. Từ khoá tìm ảnh (EN): rows with rain in same column illustration
 image.alt.en: Many rows, each with rain in the same spot
 image.alt.vi: Nhiều hàng ô, hàng nào cũng mưa ở cùng một chỗ
@@ -544,10 +552,11 @@ image.alt.en: Snow resting on the leaves of palm trees
 image.alt.vi: Tuyết đọng trên tàu lá cây cọ
 hint.en: Think about one day compared with many years.
 hint.vi: Em nghĩ xem một ngày so với nhiều năm thì thế nào.
-explanation_correct.en: One snowy day is weather. Climate is the usual weather over many years.
-explanation_correct.vi: Một ngày có tuyết là thời tiết. Khí hậu là kiểu thời tiết quen thuộc qua nhiều năm.
-explanation_wrong.en: It is false. A single day cannot show a place's climate.
-explanation_wrong.vi: Câu này sai. Một ngày không cho thấy được khí hậu của một nơi.
+explanation_correct.en: A snowy day is only weather, so it cannot show the climate. Climate is the usual weather over many years.
+explanation_correct.vi: Một ngày có tuyết chỉ là thời tiết, nên nó không cho thấy khí hậu. Khí hậu là kiểu thời tiết quen thuộc qua nhiều năm.
+explanation_wrong.en: It is false. A single day is weather, so it cannot show a place's climate.
+explanation_wrong.vi: Câu này sai. Một ngày là thời tiết, nên nó không cho thấy khí hậu của một nơi.
+> Soát K10: dựa trên đoạn 3 và 5. Mọi câu EN ≤ 15 từ (dài nhất 14).
 feedback_true.en: Snow can fall on a rare cold day, even where winters are mild.
 feedback_true.vi: Tuyết có thể rơi vào một ngày lạnh hiếm hoi, kể cả ở nơi mùa đông ấm.
 > DOK 3: bắt lỗi lời Na (ý sai `weather_equals_climate`). Ảnh tuyết trên cây cọ là bằng chứng một ngày lạ không đổi khí hậu ấm. `explanation_correct` đứng một mình (thẻ ôn), mười hai từ (hai câu).
@@ -589,7 +598,18 @@ text.vi: Khí hậu là trung bình lâu dài
 
 ## Từ vựng
 
-> Bốn từ core (climate, average, rainfall, climate graph; Scientist bốn tới năm), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core Explorer, Discoverer (`weather`, `wind`, `cloud`, `rainy season`, `dry season`, `temperature`).
+> Bốn từ core (weather, climate, average, climate graph; Scientist ba tới năm), cả bốn in đậm một lần ở phần Đọc. SK-138: `weather` thành từ core (không tính Discoverer theo K14); `rainfall` bỏ. Không lặp `wind`, `cloud`, `rainy season`, `dry season`, `temperature` (từ thường hay đã học).
+
+### weather
+id: 610bdb1d-8063-4b9c-ad14-327c1e9d06f4
+tier: core
+term.en: weather
+term.vi: thời tiết
+example.en: The weather today is sunny and windy.
+example.vi: Hôm nay thời tiết nắng và nhiều gió.
+image.brief: Dùng lại hình `read_think_weather` (cây cọ có một đám mây mưa đi qua; designer chọn 08/12 vì `read_p1` đã đủ ba chỗ dùng). Từ khoá tìm ảnh (EN): palm tree passing rain cloud illustration
+image.alt.en: A palm tree with one small rain cloud passing
+image.alt.vi: Một cây cọ, một đám mây mưa nhỏ đang trôi qua
 
 ### climate
 id: 2348687b-e4c1-442c-acd4-1d9e3ffe5876
@@ -612,17 +632,6 @@ example.vi: Trung bình của ba, năm và bảy là năm.
 image.brief: Dùng lại hình `q2_average`.
 image.alt.en: Uneven bars with one strip across the middle
 image.alt.vi: Các cột cao thấp với một dải ngang ở mức giữa
-
-### rainfall
-id: a52a9567-6627-4557-bea9-f5d01ae679d6
-tier: core
-term.en: rainfall
-term.vi: lượng mưa
-example.en: The rainfall in a desert is very low.
-example.vi: Lượng mưa ở sa mạc rất thấp.
-image.brief: Dùng lại hình `q2_rainfall`.
-image.alt.en: A cloud raining into a round puddle
-image.alt.vi: Một đám mây đổ mưa xuống vũng nước tròn
 
 ### climate_graph
 id: 0b920a00-5e5d-4041-a51d-3e9095cae5ae
@@ -670,7 +679,7 @@ image.alt.vi: Tuyết trắng phẳng trải dài tới chân trời
 | `read_p5` | đoạn năm, hình câu q4 (ẩn) | 2 |
 | `arrange_week` | thẻ Chơi, hình câu q5 (ẩn) | 2 |
 | `q2_average` | thẻ từ q2, từ `average` | 2 |
-| `q2_rainfall` | thẻ từ q2, từ `rainfall` | 2 |
+| `q2_rainfall` | thẻ từ q2 (nhãn nay là `rain`; từ `rainfall` bỏ nên chỉ còn một chỗ) | 1 |
 | còn lại | một chỗ | 1 |
 
 - Trong lượt, ảnh hiện: w1 đồng xanh, bốn lựa chọn w2, `read_p1` (q1), bốn thẻ q2, bốn thẻ q3, bốn biểu đồ q4, bốn lựa chọn q5, ảnh tuyết trên cây cọ (q6). Không ảnh nào hiện hai lần.
@@ -679,6 +688,7 @@ image.alt.vi: Tuyết trắng phẳng trải dài tới chân trời
 
 - **Block và format:** Khởi động `true_false` (w1, ôn `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`), `single_choice` (w2, ôn `thoi-tiet-va-thien-tai/nang-mua-gio-may`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, hai `think`, một `fact` ở đoạn một, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `axis` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, `axis.low`/`axis.high`). Không thí nghiệm. Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `order_sequence` (bốn thẻ), `single_choice` ×2. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `antarctic_plateau` (`common`, bộ mới `climates`).
 - **Tham chiếu:** `misconception: weather_equals_climate` (q6) → `_topic.md` (thêm 03/12, `id` trống; chạy `ids` cho `_topic.md` trước bài). `recall_from.lesson`: hai bài Explorer, Discoverer (đã có `id`). Không ảnh mượn bài khác.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 37 · 42 · 44 · 41 · 47 = 211; câu Dừng lại nghĩ mười hai (hai câu); câu hỏi mở 11; câu mẫu 22; ý dài nhất 5. Câu EN dài nhất mười bốn từ (`fact` đoạn một).
-- **Giọng đọc:** VI không chữ số; nghe thử "Xin-ga-po", "A-ma-dôn", "Mát-xcơ-va", "Rô-ma", "Luân Đôn", "âm tám mươi chín độ", "cột xanh lam". EN nghe thử "climate", "rainfall", "Singapore", "Moscow".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** climate, average, rainfall, graph, scientists, record, typical, plateau, Celsius, visitor, conclusion.
+- **Số từ (đếm tay, máy đếm lại; SK-138):** năm đoạn 36 · 42 · 40 · 38 · 40 = 196; câu Dừng lại nghĩ mười hai (hai câu); câu hỏi mở 11; câu mẫu 22; ý dài nhất 12. Câu đọc dài nhất mười hai từ; câu EN dài nhất mười bốn từ (`fact` đoạn một).
+- **Giọng đọc:** VI không chữ số; nghe thử "Xin-ga-po", "Mát-xcơ-va", "Rô-ma", "Luân Đôn", "âm tám mươi chín độ", "cột xanh lam", "mức trung bình". EN nghe thử "climate", "average", "Singapore", "Moscow".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** weather, climate, average, graph, scientists, record, usual, plateau, Celsius, visitor.
+- **SK-138:** từ vựng đổi `rainfall` → `weather` (khối `weather` `id:` trống); q2 version 2 (thẻ `q2_rainfall` giữ khoá, nhãn `rain`). Ý chính, đoạn đọc, chữ Quiz viết lại; Chơi, ảnh, thứ tự câu giữ.

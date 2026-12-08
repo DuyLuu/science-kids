@@ -118,7 +118,7 @@ function q1(kind) {
   });
 }
 
-// Q2 thẻ từ (vuông): dòng ấm, sóng, thuỷ triều.
+// Q2 thẻ từ (vuông): dòng ấm, sóng, dòng lạnh (SK-138: dòng lạnh thay thuỷ triều).
 function bank(kind) {
   const { W, H } = SQ;
   let s = rect(0, 0, W, H, SKY.day);
@@ -128,13 +128,11 @@ function bank(kind) {
   } else if (kind === "wave") {
     s += seaBands(0, 600, W, H - 600, { cols: ["#6FA6C6", "#538CB2", "#3F7399"] }) + wave(560, 760, 380);
   } else {
-    s += moonDisc(780, 180, 70, { pale: true });
-    s += seaBands(0, 380, W, 260, { cols: ["#6FA6C6", "#538CB2"] });
-    s += gD(rect(-10, 560, W + 20, H, "#DCC59A"), "paperFlat");
-    s += gD(pD(tornBand(-10, W + 10, 560, 590, 8, 3, 80), "#8FB9CF", ' opacity="0.55"'), "paperFlat");
-    s += gD(rect(-10, 640, W + 20, H, "#E6D3AA"), "paperFlat");
-    s += gD(pD(tornBand(-10, W + 10, 760, 800, 10, 5, 90), "#7FB0CC"), "paperFlat") + gD(rect(-10, 790, W + 20, 18, "#F6F3EA", ' opacity="0.9"'), "paperCut");
-    s += gD(rect(-10, 806, W + 20, H, "#C9AE80"), "paperFlat");
+    // SK-138 (08/12): dòng lạnh = dải nước xanh sẫm chảy ngang sát mặt biển, bờ sa mạc nâu ở xa (thay thẻ thuỷ triều)
+    s += seaBands(0, 460, W, H - 460, { cols: ["#6FA6C6", "#538CB2", "#3F7399"] });
+    s += gD(pD(tornBand(-10, W + 10, 420, 470, 3, 4, 90), SAND.deep)) + gD(pD(tornBand(-10, W + 10, 426, 470, 3, 5, 90), SAND.face), "paperFlat");
+    s += gD(pD("M560 428 Q700 372 820 426 Z", SAND.light), "paperFlat");
+    for (let i = 0; i < 4; i++) s += gD(pD(taperPath([W - 40 - i * 240, 590], [W - 250 - i * 240, 590], 54, 62, 0, 10).d, COLD_CUR, ` opacity="${r2(0.5 + i * 0.17)}"`), "paperFlat");
   }
   return docLight(W, H, s, { seed: 5 });
 }
@@ -203,7 +201,7 @@ await run([
   ...["sink", "top", "mix"].map((k) => [`${L}.experiment.exp.exp_pred_${k}`, () => predict(k)]),
   ...[1, 2, 3].map((n) => [`${L}.experiment.exp.exp_s${n}`, () => step(n)]),
   ...["wind", "moon", "fish", "river"].map((k) => [`${L}.q1.q1_${k}`, () => q1(k)]),
-  ...["warm_current", "wave", "tide"].map((k) => [`${L}.q2.q2_${k}`, () => bank(k)]),
+  ...["warm_current", "wave", "cold_current"].map((k) => [`${L}.q2.q2_${k}`, () => bank(k)]),
   [`${L}.q3`, q3],
   ...["heat", "cold", "seeds", "still", "storms"].map((k) => [`${L}.q4.q4_${k}`, () => q4(k)]),
   [`${L}.q5`, q5],

@@ -67,24 +67,17 @@ const ARR = {
 };
 const arrange = (k) => mini(ARR[k]);
 
-// Q3 (thẻ vuông, cùng sơ đồ thu nhỏ): hàng ô nắng trên đất vàng khô · lòng sông cạn nứt nẻ.
+// Q3 (thẻ vuông, cùng sơ đồ thu nhỏ): hàng ô nắng trên đất vàng khô · hai dải gió ngược chiều (SK-138, thay sông cạn).
 function q3(kind) {
   if (kind === "no_rain") {
     const xs = [150, 260, 370, 480, 590, 700];
     return mini({ land: "dry", dryGrass: true }, xs.map((x) => skySquare(x + 20, 200, 92, "sun")).join(""));
   }
-  // lòng sông cạn: dải nâu nứt nẻ cắt qua đất vàng khô, một vệt nước mảnh
+  // SK-138 (08/12): hai dải gió ngược chiều (thay hình sông cạn): một dải từ biển vào đất, một dải từ đất ra biển, trời xanh nhạt, đất và biển trung tính
   const fx = 70, fy = 120, fw = SQ.W - 140, fh = SQ.H - 240;
-  const gy = fy + fh * 0.66;
-  const bed = `M${fx - 4} ${gy + 40} Q${fx + fw * 0.2} ${gy + 20} ${fx + fw * 0.42} ${gy + 30} L${fx + fw * 0.5} ${gy + 10} L${fx + fw * 0.52} ${fy + fh + 4} L${fx + fw * 0.3} ${fy + fh + 4} Q${fx + fw * 0.2} ${gy + 120} ${fx - 4} ${gy + 110} Z`;
-  let cr = "";
-  const rand = rng(5);
-  for (let i = 0; i < 9; i++) {
-    const x = fx + 10 + rand() * fw * 0.4, y = gy + 40 + rand() * 120;
-    cr += pD(taperPath([x, y], [x + 30 + rand() * 30, y + (rand() - 0.5) * 30], 3, 6, 6, 6).d, "#6E5236");
-  }
-  const extra = gD(pD(bed, "#A98A62"), "paperFlat") + gD(cr, "paperCut") + gD(pD(taperPath([fx - 4, gy + 70], [fx + fw * 0.46, gy + 60], 6, 10, 10, 14).d, "#7FA9C4"), "paperCut");
-  return mini({ land: "dry" }, extra);
+  const extra = windRibbon([fx + fw * 0.94, fy + fh * 0.3], [fx + fw * 0.2, fy + fh * 0.32], { w0: 4, w1: fh * 0.1, bend: fh * 0.03, ghosts: 2, lag: fw * 0.06 })
+    + windRibbon([fx + fw * 0.06, fy + fh * 0.5], [fx + fw * 0.8, fy + fh * 0.48], { w0: 4, w1: fh * 0.1, bend: -fh * 0.03, ghosts: 2, lag: fw * 0.06 });
+  return mini({ land: "neutral" }, extra);
 }
 
 // Q4: bốn thẻ từ 1:1, nền trời xanh nhạt, cùng dải gió.

@@ -26,14 +26,15 @@ vi: Em giải thích được vì sao có nơi ít mưa tới mức thành sa m�
 > Không dạy: lượng mưa bằng số (chỉ ghi ở `[CẦN KIỂM]`), áp cao cận nhiệt như một thuật ngữ, hiệu ứng phơn, hoang mạc hoá, biến đổi khí hậu (để Scientist #9).
 
 ## Ý chính
-1.en: A desert gets very little rain or snow, and it can be hot or cold.
-1.vi: Sa mạc có rất ít mưa hay tuyết, và có thể nóng hoặc lạnh.
-2.en: Mountains stop wet winds, so the land behind them gets little rain.
-2.vi: Núi chặn gió ẩm, nên vùng đất phía sau núi có rất ít mưa.
-3.en: Dry air sinking from high above stops clouds forming over hot deserts.
-3.vi: Không khí khô chìm xuống từ trên cao làm mây khó hình thành trên các sa mạc nóng.
-> Từ cụ thể tới trừu tượng: sa mạc là gì → núi chặn mưa → không khí chìm xuống. Câu EN mười bốn, mười hai, mười hai từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("A desert is an arid place: it gets very little rain or snow.": desert, get, little, rain, snow); ý hai ↔ đoạn hai ("Mountains can stop rain from reaching the land behind them.": mountain, stop, rain, land, behind); ý ba ↔ đoạn bốn ("Many hot deserts lie where dry air sinks from high above.": hot, desert, dry, air, sink, high, above). Đoạn ba (sâu trong đất liền) chung với ý hai hai từ (wind, land), ít hơn đoạn hai; đoạn năm (sa mạc lạnh) chung với ý một ba từ (little, cold, desert), ít hơn đoạn một.
+1.en: Deserts get very little rain, and some are cold.
+1.vi: Sa mạc có rất ít mưa, và có cả sa mạc lạnh.
+2.en: Mountains stop wet wind, so the land behind stays dry.
+2.vi: Núi chặn gió ẩm, nên vùng đất phía sau núi vẫn khô.
+3.en: Sinking air gets warm and dry, so hot deserts have few clouds.
+3.vi: Không khí chìm xuống thì ấm và khô, nên sa mạc nóng ít mây.
+> Từ cụ thể tới trừu tượng: sa mạc ít mưa (nóng hay lạnh) → núi chặn mưa → không khí chìm xuống. Câu EN chín, mười một, mười hai từ. Không ý nào chứa thuật ngữ mới (K8).
+> K1–K16 (SK-138, 08/12): bậc viết lại chữ; trước trượt 7/16 (K1, K3, K4, K5, K8 một phần, K10, K13) → sau 0/16 (tự chấm); K14 = 4 (arid, rain shadow, inland, polar desert; "monsoon", "climate zone" ở lựa chọn q1 là từ bài 3, 4 đã học). Ghép dự kiến [1,2,4] (không đổi bảng `KeyPointPicturesTests`).
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay, dev chạy `validate --key-points`): ý một ↔ đoạn một ("Why does a desert get so little rain?": desert, get, little, rain); ý hai ↔ đoạn hai ("What happens when wet wind meets a mountain?": wet, wind, mountain); ý ba ↔ đoạn bốn ("Why do hot deserts have so few clouds?": hot, desert, few, cloud). Đoạn một chung với ý ba hai từ (desert, get), ít hơn đoạn bốn (bốn từ); đoạn năm ("Is icy Antarctica really a desert?") chung với ý một một từ (desert).
 
 ## Khởi động
 
@@ -57,10 +58,10 @@ hint.en: Think about what wind picks up as it crosses a warm sea.
 hint.vi: Em nghĩ xem gió nhận thêm gì khi thổi qua biển ấm.
 explanation_correct.en: Yes. Wind from the sea carries lots of water, so it brings rain.
 explanation_correct.vi: Đúng rồi. Gió từ biển mang nhiều hơi nước, nên mang theo mưa.
-explanation_wrong.en: It is true. Wet winds from the sea bring the rainy season.
-explanation_wrong.vi: Câu này đúng. Gió ẩm từ biển mang tới mùa mưa.
-feedback_false.en: Wind over the sea picks up water. On land, that water falls as rain.
-feedback_false.vi: Gió trên biển nhận thêm hơi nước. Vào tới đất liền, hơi nước rơi xuống thành mưa.
+explanation_wrong.en: It is true. Wind picks up water over the sea, so it brings rain.
+explanation_wrong.vi: Câu này đúng. Gió nhận thêm hơi nước trên biển, nên mang theo mưa.
+feedback_false.en: Wind picks up water over the sea, so it rains when it reaches land.
+feedback_false.vi: Gió nhận thêm hơi nước trên biển, nên khi tới đất liền thì có mưa.
 
 ### w2
 id: 6ffa7a7a-6fe7-4351-9583-8b76764d475a
@@ -79,19 +80,22 @@ hint.en: Think about the angle of the sunlight at the poles.
 hint.vi: Em nghĩ tới góc chiếu của nắng ở hai cực.
 explanation_correct.en: Right. Sunlight hits the poles at a slant, so it is spread thin.
 explanation_correct.vi: Đúng vậy. Nắng chiếu xiên xuống hai cực, nên bị trải mỏng ra.
-explanation_wrong.en: It is false. Slanted sunlight, not distance, makes the poles cold.
-explanation_wrong.vi: Câu này sai. Nắng xiên, chứ không phải khoảng cách, làm hai cực lạnh.
-feedback_true.en: The poles are not really farther away. Their sunlight is slanted and weak.
-feedback_true.vi: Hai cực không thật sự ở xa hơn. Nắng ở đó chiếu xiên và yếu.
+explanation_wrong.en: It is false. Sunlight hits the poles at a slant, so it is weak.
+explanation_wrong.vi: Câu này sai. Nắng chiếu xiên xuống hai cực, nên nắng ở đó yếu.
+feedback_true.en: The poles are not farther away. Slanted sunlight spreads thin, so it is weak.
+feedback_true.vi: Hai cực không ở xa hơn. Nắng xiên trải mỏng ra, nên nắng ở đó yếu.
 > Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn). Ôn ý sai của bài 2 (người A) bằng câu khác lời Na. Chữ "slant", "slanted" theo Scientist #1 bài 4 và bài 2 chủ đề này; người A dùng chữ khác thì sửa cho khớp.
 
 ## Đọc
 
-> Năm đoạn, hai trăm hai mươi tám từ EN (đếm tay 03/12: ba mươi tư, bốn mươi bảy, năm mươi, bốn mươi bảy, năm mươi), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 180 · 239 · 258 · 263 · 253, dài nhất đoạn bốn khoảng hai trăm sáu mươi ba. VI khoảng 174 · 248 · 251 · 266 · 263, dài nhất đoạn bốn khoảng hai trăm sáu mươi sáu. Dưới mức soạn 290 / 270. Máy đếm lại.
-> Mạch: sa mạc là nơi khô hạn, nóng hay lạnh → núi chặn gió ẩm, vùng bóng mưa → gió mất nước trên đường dài, sa mạc Gô-bi sâu trong đất liền → không khí khô chìm xuống, dải sa mạc nóng → không khí lạnh giữ ít hơi nước, Nam Cực là sa mạc vùng cực.
-> Dừng lại nghĩ sau đoạn hai: gió tới vùng đất rất xa biển thì thế nào; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: arid (đoạn một), rain shadow (đoạn hai), inland (đoạn ba), polar desert (đoạn năm). "Desert" là từ đã biết (core Explorer *Những nơi sống trên Trái Đất* bài 7), không in đậm. Đoạn bốn không có từ in đậm (không dạy thuật ngữ "áp cao cận nhiệt").
-> Hình: hai ảnh thật (hình ghép sa mạc nóng và sa mạc lạnh; mặt băng Nam Cực), một cảnh giấy cắt Gô-bi có tuyết mỏng và hai sơ đồ giấy cắt (vùng bóng mưa; quả cầu có dải mưa ở giữa và hai dải khô).
+> Câu hỏi trục: Why do some places get almost no rain? · Vì sao có nơi gần như không có mưa?
+> Viết lại chữ 08/12 (SK-138, nháp AI). Năm đoạn, khoảng hai trăm sáu từ EN (đếm tay: ba mươi chín, bốn mươi bốn, bốn mươi, ba mươi tám, bốn mươi lăm), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 202 · 224 · 200 · 208 · 236; VI soạn khoảng 175 · 230 · 215 · 215 · 245 (đoạn năm sát mức, máy đếm lại).
+> Mạch (có từ nối): vì sao sa mạc ít mưa, nóng hay lạnh → vì sao núi chặn mưa → vì sao nơi xa biển ít mưa → vì sao sa mạc nóng ít mây → vì sao cả sa mạc lạnh cũng ít mưa; đoạn cuối trả lời trục "mọi sa mạc là nơi ít khi có không khí ẩm tới". Câu hỏi dẫn mở đoạn một, hai, bốn, năm.
+> Dừng lại nghĩ sau đoạn hai: gió tới vùng đất rất xa biển thì thế nào; đoạn ba trả lời (xô thủng cạn nước). Không chấm (D6).
+> Từ in đậm: arid (đoạn một), rain shadow (đoạn hai), inland (đoạn ba), polar desert (đoạn năm), mỗi từ đứng sau câu tả ý (K3). "Desert" không in đậm.
+> Soát K15 (câu sự kiện mới / câu đỡ): đoạn một 2/2 (câu hỏi, đặt tên); đoạn hai 3/3 (câu hỏi, ly nước đá, đặt tên); đoạn ba 3/2 (xô thủng, đặt tên); đoạn bốn 3/2 (câu hỏi, câu nhắc xích đạo mưa nhiều); đoạn năm 3/3. K16: không đoạn nào có số.
+> Hình giữ nguyên (chữ đổi, ảnh giữ): hình ghép sa mạc nóng và lạnh, sơ đồ vùng bóng mưa, cảnh Gô-bi giấy cắt, quả cầu hai dải khô, mặt băng Nam Cực.
+> [CẦN KIỂM] So sánh mới ở bài: (1) "xô thủng cạn nước khi đi đường dài" nói gió mất dần hơi nước (rơi thành mưa) trên đường vào sâu đất liền; (2) "ly nước đá đọng nước bên ngoài" nói không khí lạnh đi thì hơi nước ngưng lại (cùng nguyên lý với không khí leo núi lạnh đi, rơi hơi nước). Người duyệt xem hai so sánh có dễ gây hiểu sai (xô thủng không nói được "mưa rơi" ra sao).
 
 ### read
 id: db7c7cf5-25bd-43d0-9391-84be2dd4d9f5
@@ -102,8 +106,8 @@ stop.question.en: Some land is far from any sea. What are winds like when they g
 stop.question.vi: Có vùng đất nằm rất xa biển. Gió tới được đó thì sẽ thế nào?
 
 #### paragraph read_p1
-text.en: A desert is an **arid** place: it gets very little rain or snow. Many deserts are hot, like the Sahara in Africa. But some deserts are cold. Icy Antarctica is the biggest desert of all!
-text.vi: Sa mạc là nơi khô hạn: nơi đó có rất ít mưa hay tuyết. Nhiều sa mạc nóng, như sa mạc Xa-ha-ra ở châu Phi. Nhưng cũng có sa mạc lạnh. Châu Nam Cực phủ băng là sa mạc lớn nhất!
+text.en: Why does a desert get so little rain? Many deserts are hot, like the Sahara in Africa. But Antarctica, covered in ice, is the biggest desert of all! A place with very little rain or snow is called **arid**.
+text.vi: Vì sao sa mạc có rất ít mưa? Nhiều sa mạc nóng, như sa mạc Xa-ha-ra ở châu Phi. Nhưng châu Nam Cực phủ băng mới là sa mạc lớn nhất! Nơi có rất ít mưa hay tuyết được gọi là khô hạn.
 image.brief: [ảnh ghép] Hai ảnh xếp trên dưới (luật khung 1), cùng chiều ngang: trên là đồi cát vàng cam ở sa mạc Xa-ha-ra dưới trời xanh (không người, không lạc đà, không xe, không dấu chân rõ); dưới là một thung lũng khô trơ đá xám nâu ở châu Nam Cực, vài vệt tuyết, sông băng ở xa (McMurdo Dry Valleys; ảnh NASA hay USAP, phạm vi công cộng). Không người, không lều, không chữ. Ảnh Sahara: Commons CC0, CC BY hay NASA; không CC BY-SA. Từ khoá tìm ảnh (EN): Sahara sand dunes blue sky; McMurdo Dry Valleys Antarctica bare rock
 image.alt.en: Hot sand dunes above, a bare, icy valley below
 image.alt.vi: Trên là đồi cát nóng, dưới là thung lũng đá lạnh trơ trụi
@@ -112,8 +116,8 @@ fact.vi: Chỉ khoảng một phần năm diện tích sa mạc trên thế gi�
 > [CẦN KIỂM] (1) Sa mạc thường được định nghĩa là nơi có lượng mưa (cả tuyết quy ra nước) dưới khoảng hai trăm năm mươi mi-li-mét mỗi năm. (2) Châu Nam Cực (khoảng mười bốn triệu ki-lô-mét vuông) là sa mạc lớn nhất; Xa-ha-ra (khoảng chín triệu ki-lô-mét vuông) là sa mạc nóng lớn nhất. (3) Chỉ khoảng hai mươi phần trăm diện tích sa mạc thế giới là cát (đụn cát, biển cát). Nguồn (chưa mở): USGS, "Deserts: Geology and Resources" (What is a desert?), https://pubs.usgs.gov/gip/deserts/what/ ; NASA Earth Observatory, "Antarctica is a desert"; Encyclopaedia Britannica, "Desert". `fact` không trùng `fact` thẻ thưởng. Chữ cho trẻ không nêu số mi-li-mét.
 
 #### paragraph read_p2
-text.en: Mountains can stop rain from reaching the land behind them. Wet wind from the sea blows up the mountainside. As the air rises, it cools, and its water falls as rain. On the far side, the air comes down dry. That land lies in a **rain shadow**.
-text.vi: Núi có thể chặn mưa, không cho mưa tới vùng đất phía sau. Gió ẩm từ biển thổi lên sườn núi. Không khí bốc lên thì lạnh đi, và hơi nước trong đó rơi xuống thành mưa. Sang bên kia núi, không khí đi xuống đã khô. Vùng đất ấy nằm trong vùng bóng mưa.
+text.en: What happens when wet wind meets a mountain? Air pushed up the slope gets cold. Cold air drops its water as rain. A cold glass gets wet outside in the same way. Behind the mountain, the land stays dry. This is a **rain shadow**.
+text.vi: Chuyện gì xảy ra khi gió ẩm gặp một ngọn núi? Không khí bị đẩy lên sườn núi thì lạnh đi. Không khí lạnh làm hơi nước rơi xuống thành mưa. Ly nước đá cũng đọng nước bên ngoài theo cách ấy. Phía sau núi, đất vẫn khô. Đó là một vùng bóng mưa.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), mẫu `rainShadow` (mặt cắt nhìn ngang, khung ngang): biển xanh lam ở mép trái; giữa khung là một dãy núi xám nâu có đỉnh tuyết; sườn trái (phía biển) phủ rừng xanh đậm, trên đó là những đám mây xám đang mưa (vệt mưa xanh nhạt); sườn phải và vùng đất phía sau màu cát vàng nâu khô, vài bụi cây thấp, trời trong. Gió là những dải giấy trắng mờ thuôn đầu: đi từ biển lên sườn trái, qua đỉnh, xuống sườn phải (dải bên phải mảnh và nhạt hơn). Không mũi tên, không chữ, không số, không nhà, không người. Từ khoá tìm ảnh (EN): rain shadow mountain diagram wet side dry side
 image.alt.en: Rain on one side of a mountain, dry land beyond
 image.alt.vi: Mưa ở một bên núi, đất khô ở phía bên kia
@@ -142,24 +146,24 @@ image.alt.vi: Gió mang theo những hạt bụi nước biển trắng li ti
 > Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, tám và mười một từ; lựa chọn dài nhất năm từ.
 
 #### paragraph read_p3
-text.en: Winds also lose their water on a long trip over land. The Gobi in Asia lies far **inland**, a very long way from any ocean. High mountains stand to its south, too. So winds reach the Gobi with little water left. Its summers are hot, but its winters are freezing.
-text.vi: Gió cũng mất dần hơi nước trên đường dài qua đất liền. Sa mạc Gô-bi ở châu Á nằm sâu trong đất liền, rất xa đại dương. Phía nam nó còn có những dãy núi cao. Vì thế gió tới Gô-bi chỉ còn rất ít hơi nước. Mùa hè ở đó nóng, còn mùa đông thì lạnh buốt.
+text.en: A leaky bucket empties on a long walk. Wind from the sea empties the same way over land. The Gobi in Asia is very far from any ocean. We say it lies **inland**. So very little rain ever reaches it.
+text.vi: Một cái xô thủng sẽ cạn nước khi đi đường dài. Gió từ biển cũng cạn hơi nước như thế khi đi qua đất liền. Sa mạc Gô-bi ở châu Á nằm rất xa đại dương. Ta nói nó nằm sâu trong đất liền. Vì vậy rất ít mưa tới được đó.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang 3:2 (khung đọc): sa mạc Gô-bi mùa đông, đồi cát vàng nâu có một lớp tuyết mỏng loang lổ, núi thấp ở xa, trời nhạt. Không người, không lạc đà, không lều, không xe, không đường, không mũi tên, không chữ, không bản đồ. (Đổi từ ảnh thật 04/12: không có ảnh CC0, CC BY chụp Gô-bi mùa đông trên mặt đất.) Từ khoá tìm ảnh (EN): Gobi desert winter snow dunes illustration
 image.alt.en: Desert dunes with a thin layer of snow
 image.alt.vi: Đồi cát sa mạc phủ một lớp tuyết mỏng
 > [CẦN KIỂM] (1) Gô-bi khô vì nằm sâu trong lục địa châu Á và nằm trong vùng bóng mưa của cao nguyên Tây Tạng, dãy Hi-ma-lay-a ở phía nam. (2) Nhiệt độ Gô-bi khoảng âm bốn mươi độ C mùa đông tới khoảng bốn mươi lăm độ C mùa hè; có tuyết mỏng mùa đông. Nguồn (chưa mở): Encyclopaedia Britannica, "Gobi"; WWF, "Eastern Gobi desert steppe" (ecoregion); NASA Earth Observatory, "Gobi Desert". Chữ cho trẻ không nêu số độ, không nêu tên nước (G5).
 
 #### paragraph read_p4
-text.en: Many hot deserts lie where dry air sinks from high above. Near the equator, warm wet air rises and drops heavy rain. High up, this dried-out air spreads out and then sinks. Sinking air warms up, so clouds rarely form. Deserts in Africa and Australia lie under it.
-text.vi: Nhiều sa mạc nóng nằm nơi không khí khô chìm xuống từ trên cao. Gần xích đạo, không khí nóng ẩm bốc lên và đổ mưa lớn. Trên cao, khí đã khô ấy toả ra rồi chìm xuống. Khí chìm xuống thì ấm lên, nên hiếm khi thành mây. Sa mạc ở châu Phi, châu Úc nằm dưới luồng khí ấy.
+text.en: Why do hot deserts have so few clouds? Near the equator, warm wet air rises and makes heavy rain. Dry air spreads out high up, then sinks. Sinking air warms up. Warm air keeps its water, so clouds rarely form.
+text.vi: Vì sao sa mạc nóng có rất ít mây? Gần xích đạo, không khí nóng ẩm bốc lên và đổ mưa lớn. Không khí khô toả ra trên cao, rồi chìm xuống. Không khí chìm xuống thì ấm lên. Không khí ấm giữ được hơi nước, nên mây hiếm khi hình thành.
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), mẫu `airBelts`: một quả cầu Trái Đất giữa khung (bộ mảnh chung Discoverer #7, không châu lục thật, không bờ biển châu Á), có ba dải ngang: dải giữa (quanh xích đạo) xanh lá đậm với những đám mây mưa phía trên; hai dải hai bên (phía bắc và phía nam dải giữa) màu cát vàng, trời trong. Không khí vẽ bằng dải giấy trắng mờ thuôn đầu: bốc lên từ dải giữa, toả sang hai bên phía trên quả cầu, rồi hạ xuống trên hai dải cát (dải hạ xuống nhạt hơn). Không mũi tên, không chữ, không số, không lưới kinh vĩ, không bản đồ. Từ khoá tìm ảnh (EN): Hadley cell rising air equator sinking air desert belts diagram
 image.alt.en: A globe with a rainy middle and two dry belts
 image.alt.vi: Quả cầu có dải giữa mưa nhiều và hai dải khô
 > [CẦN KIỂM] Vòng hoàn lưu Hát-lây (Hadley) đơn giản hoá: không khí nóng ẩm bốc lên ở vùng xích đạo, mưa nhiều; trên cao toả về hai phía, chìm xuống ở khoảng ba mươi độ vĩ bắc và nam; khí chìm nén lại, ấm lên, độ ẩm tương đối giảm nên ít mây, tạo dải sa mạc nóng (Xa-ha-ra, A-rập, Ca-la-ha-ri, sa mạc châu Úc). Nguồn (chưa mở): NOAA National Weather Service, "Global circulations" (JetStream); Met Office, "Global circulation patterns"; NASA Earth Observatory, "Deserts". Chữ cho trẻ không nêu số độ vĩ, không dạy tên "Hadley". Người A dạy "xích đạo mưa nhiều" ở bài 2 hay 3 thì câu thứ hai là nhắc lại.
 
 #### paragraph read_p5
-text.en: Cold air holds very little water, so cold places can be deserts too. Over Antarctica, the air is so cold that very little snow falls. It is a **polar desert**. The snow that does fall hardly ever melts. Over a very long time, it has piled up into thick ice.
-text.vi: Không khí lạnh giữ được rất ít hơi nước, nên nơi lạnh cũng có thể là sa mạc. Trên châu Nam Cực, không khí lạnh tới mức rất ít tuyết rơi. Đó là một sa mạc vùng cực. Chỗ tuyết rơi xuống gần như không bao giờ tan. Qua rất nhiều năm, tuyết chồng lên thành băng dày.
+text.en: Is icy Antarctica really a desert? Yes! Cold air holds very little water, so almost no snow falls. Over ages, the little snow piles up into thick ice. We call such a place a **polar desert**. So a desert is a place with very little rain or snow.
+text.vi: Châu Nam Cực toàn băng, có thật là sa mạc không? Có! Không khí lạnh giữ rất ít hơi nước, nên gần như không có tuyết rơi. Chút tuyết chồng lên thành băng dày. Ta gọi nơi như vậy là sa mạc vùng cực. Vì thế sa mạc là nơi có rất ít mưa hay tuyết.
 image.brief: [ảnh] Cao nguyên băng ở châu Nam Cực: mặt băng tuyết trắng phẳng trải tới chân trời, trời xanh trong, có thể có vệt tuyết bị gió thổi trên mặt. Ảnh NASA, NOAA hay USAP (phạm vi công cộng; đọc dòng credit), hay Commons CC0, CC BY. Không người, không trạm, không lều, không xe, không cờ, không chữ. Khác ảnh thung lũng khô trơ đá ở đoạn một. Từ khoá tìm ảnh (EN): Antarctic plateau flat ice sheet blue sky
 image.alt.en: Flat white ice stretching far under a blue sky
 image.alt.vi: Mặt băng trắng phẳng trải dài dưới trời xanh
@@ -256,6 +260,7 @@ feedback.vi: Gió phải từ biển tới nơi rồi mới leo lên núi đư�
 ## Quiz
 
 > Hình tư duy: causal_chain (lộ trình ở `_topic.md`; `thinking_tool` ở frontmatter).
+> Soát K5, K8, K10, K13 (SK-138, 08/12): K5 đoạn cuối trả lời trục, câu hỏi dẫn ở đoạn một, hai, bốn, năm; K8 ba ý chính không có thuật ngữ mới; K10 mỗi câu có dòng "dựa trên đoạn n", chỗ lệch (Gô-bi mùa đông, cây cao) đã bỏ; K13 mọi giải thích, feedback có vì/nên hoặc so sánh; mọi `explanation_*`, `hint`, `feedback` EN ≤ mười lăm từ mỗi câu (đếm tay).
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 2, 2, 2, 3, 3 (Scientist 1·3·2). Bốn format: `fill_blank_bank` (q1, câu Từ mới), `true_false` (q2; q6 lời Na), `multi_choice` (q3, năm lựa chọn, **hai** đáp án đúng), `single_choice` bốn lựa chọn (q4, q5). Một câu misconception: q6 `deserts_always_hot` (thêm vào `_topic.md`).
 > Dãy format fbb · tf · mc · sc · sc · tf. Bài 6 sc · fbb · tf · mc · sc · tf; bài 7 tf · fbb · os · mc · sc · tf. Người A đối chiếu bài 4 để hai bài liền nhau không trùng dãy.
 > Câu q5 (DOK 3) áp vùng bóng mưa vào một hòn đảo mới. Kiểu hình: q1, q3, q4, q5 toàn giấy cắt; q2 một hình giấy cắt; q6 một ảnh chụp.
@@ -263,23 +268,23 @@ feedback.vi: Gió phải từ biển tới nơi rồi mới leo lên núi đư�
 ### q1
 id: f1150676-bc78-4408-9cc4-89aac2592f77
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `arrange_desert`.
 image.alt.en: Dry, sandy land behind the mountain
 image.alt.vi: Đất cát khô ở phía sau núi
-sentence.en: Wet wind loses its water on one side of a mountain. The dry land behind lies in a {1}.
-sentence.vi: Gió ẩm mất hơi nước ở một bên núi. Vùng đất khô phía sau nằm trong {1}.
+sentence.en: Wet wind loses its water on one side of a mountain. The dry land behind it lies in a {1}.
+sentence.vi: Gió ẩm mất hơi nước ở một bên núi. Vùng đất khô phía sau nó nằm trong {1}.
 answers: q1_rain_shadow
-hint.en: Think about the new word for the dry side of a mountain.
-hint.vi: Em nghĩ tới từ mới chỉ phía khô của ngọn núi.
-explanation_correct.en: Yes. The dry land behind a mountain lies in a rain shadow.
-explanation_correct.vi: Đúng rồi. Vùng đất khô phía sau núi nằm trong vùng bóng mưa.
-explanation_wrong.en: The words are rain shadow. The mountain keeps the rain away.
-explanation_wrong.vi: Từ cần điền là vùng bóng mưa. Ngọn núi chặn mưa lại.
-> Câu Từ mới (SK-047): ô trống là từ core `rain_shadow`; câu không chứa gốc "rain", "shadow". Bốn thẻ danh từ số ít bắt đầu bằng phụ âm (mạo từ "a" không lộ đáp án), cùng là giấy cắt. Câu hai câu, mười một và chín từ. Hình câu hỏi app ẩn.
+hint.en: Think about which side of the mountain gets the rain.
+hint.vi: Em nghĩ xem bên nào của ngọn núi được hưởng mưa.
+explanation_correct.en: Yes. Rain falls on the wind's side, so the land behind stays dry.
+explanation_correct.vi: Đúng rồi. Mưa rơi ở phía đón gió, nên vùng đất phía sau vẫn khô.
+explanation_wrong.en: The rain fell on the other side, so this land is a rain shadow.
+explanation_wrong.vi: Mưa đã rơi ở phía bên kia, nên vùng đất này là vùng bóng mưa.
+> Dựa trên đoạn hai (K10). Câu Từ mới (SK-047): ô trống là từ core `rain_shadow`; câu không chứa gốc "rain", "shadow". Bốn thẻ danh từ số ít bắt đầu bằng phụ âm (mạo từ "a" không lộ đáp án). Ba lựa chọn sai là ba từ bé đã học ở bài 3, 4 và bài này (K11, K14: không thêm từ mới; không còn "glacier", "valley", "canyon" lấp chỗ). Đổi lựa chọn nên `version` 1 → 2. Hình câu hỏi app ẩn. Hai câu, mười một và chín từ.
 
 #### bank q1_rain_shadow
 label.en: rain shadow
@@ -288,32 +293,32 @@ image.brief: Dùng lại hình `read_p2`.
 image.alt.en: Rain on one side of a mountain, dry land beyond
 image.alt.vi: Mưa ở một bên núi, đất khô ở phía bên kia
 
-#### bank q1_glacier
-label.en: glacier
-label.vi: sông băng
-feedback.en: A glacier is a slow river of ice. It is not dry land.
-feedback.vi: Sông băng là dòng băng trôi chậm. Đó không phải vùng đất khô.
-image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang: một dải băng trắng xanh nhạt chảy xuống giữa hai sườn núi xám, đầu dải băng nứt thành khe. Bốn thẻ cùng khung ngang, cùng bầu trời. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): glacier between mountains illustration
-image.alt.en: A river of ice between grey mountains
-image.alt.vi: Dòng băng giữa hai sườn núi xám
+#### bank q1_polar_desert
+label.en: polar desert
+label.vi: sa mạc vùng cực
+feedback.en: A polar desert is a cold place with almost no snow. Mountains do not make it.
+feedback.vi: Sa mạc vùng cực là nơi lạnh, gần như không có tuyết. Núi không tạo ra nó.
+image.brief: [hình vẽ] Giấy cắt style E (SK-105), khung ngang: một mặt băng trắng xanh nhạt phẳng trải tới chân trời, trời xanh nhạt, không núi, không cây. Bốn thẻ cùng khung ngang, cùng bầu trời. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): flat ice plain pale blue sky illustration
+image.alt.en: A flat white ice plain under a pale sky
+image.alt.vi: Mặt băng trắng phẳng dưới bầu trời nhạt
 
-#### bank q1_valley
-label.en: valley
-label.vi: thung lũng
-feedback.en: A valley is low land between hills. It can be wet or dry.
-feedback.vi: Thung lũng là vùng đất thấp giữa các đồi. Nó có thể ẩm hay khô.
-image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: một thung lũng cỏ xanh giữa hai dãy đồi, con suối nhỏ uốn lượn dưới đáy. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): green valley stream between hills illustration
-image.alt.en: A green valley with a stream between hills
-image.alt.vi: Thung lũng xanh có con suối giữa các đồi
+#### bank q1_monsoon
+label.en: monsoon
+label.vi: gió mùa
+feedback.en: A monsoon is a wind that changes direction with the seasons.
+feedback.vi: Gió mùa là gió đổi chiều theo mùa.
+image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: biển bên trái, đất liền bên phải, dải gió trắng thuôn đầu đi từ biển vào đất, vài đám mây xám trên đất liền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): monsoon wind from sea to land illustration
+image.alt.en: Wind blowing in from the sea over the land
+image.alt.vi: Gió thổi từ biển vào đất liền
 
-#### bank q1_canyon
-label.en: canyon
-label.vi: hẻm núi
-feedback.en: A canyon is a deep, steep gap cut by a river.
-feedback.vi: Hẻm núi là khe sâu, vách dốc do sông khoét.
-image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: một hẻm núi sâu vách đỏ cam nhiều lớp, dòng sông xanh mảnh dưới đáy. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): deep canyon river illustration
-image.alt.en: A deep, red canyon with a thin river below
-image.alt.vi: Hẻm núi sâu màu đỏ, dòng sông mảnh dưới đáy
+#### bank q1_climate_zone
+label.en: climate zone
+label.vi: đới khí hậu
+feedback.en: A climate zone is a wide band of similar climate.
+feedback.vi: Đới khí hậu là một dải rộng có khí hậu giống nhau.
+image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung: một phần quả cầu (bộ mảnh chung Discoverer #7, không châu lục thật) có ba dải ngang màu khác nhau (xanh lục đậm, vàng cát, xanh lá non). Không mũi tên, không chữ, không số, không lưới kinh vĩ. Từ khoá tìm ảnh (EN): globe with three coloured bands illustration
+image.alt.en: A globe with three bands of different colours
+image.alt.vi: Quả cầu có ba dải màu khác nhau
 
 ### q2
 id: b0d85f9b-27e4-4dfa-a24d-6a45ca93f9b6
@@ -328,18 +333,18 @@ image.alt.vi: Quả cầu có dải giữa mưa nhiều và hai dải khô
 answer: false
 hint.en: Think about what happens to air as it sinks.
 hint.vi: Em nghĩ xem không khí thế nào khi nó chìm xuống.
-explanation_correct.en: Right. Sinking air warms up, so clouds rarely form.
-explanation_correct.vi: Đúng vậy. Không khí chìm xuống thì ấm lên, nên hiếm khi thành mây.
-explanation_wrong.en: It is false. Sinking air warms up and stays dry.
-explanation_wrong.vi: Câu này sai. Không khí chìm xuống thì ấm lên và vẫn khô.
+explanation_correct.en: Right. Warm, sinking air keeps its water, so it brings few clouds.
+explanation_correct.vi: Đúng vậy. Không khí ấm đang chìm xuống giữ được hơi nước, nên ít mây.
+explanation_wrong.en: It is false. Sinking air warms up, so it keeps its water and stays dry.
+explanation_wrong.vi: Câu này sai. Không khí chìm xuống thì ấm lên, nên giữ được hơi nước và vẫn khô.
 feedback_true.en: Rising air makes rain. Sinking air is dry, so it brings little rain.
 feedback_true.vi: Không khí bốc lên mới tạo mưa. Không khí chìm xuống thì khô, nên mang rất ít mưa.
-> DOK 2: áp đoạn bốn vào câu khẳng định mới (đảo chiều). Câu chín từ. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn).
+> DOK 2: dựa trên đoạn bốn (K10), áp vào câu khẳng định mới (đảo chiều). Câu chín từ. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn); giải thích đổi lời so với câu chính đoạn bốn (K13).
 
 ### q3
 id: 34d0ebb8-6da5-4082-a214-52bcfaa47f55
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these can help make a place a desert?
 prompt.vi: Những điều nào có thể làm một nơi thành sa mạc?
@@ -350,11 +355,11 @@ image.alt.en: Thin, pale wind over dry land and a clear sky
 image.alt.vi: Gió mảnh, nhạt thổi qua đất khô dưới trời trong
 hint.en: Think about what stops wet winds from reaching a place.
 hint.vi: Em nghĩ xem điều gì ngăn gió ẩm tới một nơi.
-explanation_correct.en: Yes. Mountains and a long trip over land both keep rain away.
-explanation_correct.vi: Đúng rồi. Núi và đường dài qua đất liền đều giữ mưa ở xa.
-explanation_wrong.en: Two are right: mountains blocking wet winds, and being far inland.
-explanation_wrong.vi: Có hai điều đúng: núi chặn gió ẩm, và nằm sâu trong đất liền.
-> DOK 2: gom ý đoạn hai, ba. `multi_choice` năm lựa chọn, **hai** đáp án đúng. Ba lựa chọn sai: xích đạo (nơi mưa nhiều nhất, đoạn bốn), rừng cây cao (dấu hiệu nhiều mưa), gió biển thổi vào mỗi ngày (mang mưa, nếu không có núi chặn). Năm lựa chọn giấy cắt khung tròn nền kem. Hai đáp án đúng vẽ khác nhau (núi chặn và đường dài qua đồng bằng). Hình câu hỏi app ẩn (`read_think_dry` không hiện trong lượt).
+explanation_correct.en: Yes. Both stop wet wind from arriving, so the land stays dry.
+explanation_correct.vi: Đúng rồi. Cả hai đều ngăn gió ẩm tới nơi, nên đất vẫn khô.
+explanation_wrong.en: Two are right, because mountains and distance both keep wet wind away.
+explanation_wrong.vi: Có hai điều đúng, vì núi và đường xa đều giữ gió ẩm ở lại phía xa.
+> DOK 2: dựa trên đoạn hai, ba, bốn (K10). `multi_choice` năm lựa chọn, **hai** đáp án đúng. Ba lựa chọn sai: xích đạo (nơi mưa nhiều nhất, đoạn bốn), không khí ẩm leo lên và lạnh đi ngay trên nơi đó (làm ra mưa, đoạn hai; thay lựa chọn "cây cao mọc khắp nơi" lấp chỗ), gió biển thổi vào mỗi ngày (mang mưa, nếu không có núi chặn). Đổi lựa chọn nên `version` 1 → 2. Năm lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn (`read_think_dry` không hiện trong lượt).
 
 #### option q3_mountains
 correct: true
@@ -382,15 +387,15 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn: mộ
 image.alt.en: The middle band of a globe under rain clouds
 image.alt.vi: Dải giữa quả cầu dưới những đám mây mưa
 
-#### option q3_trees
+#### option q3_climbing
 correct: false
-feedback.en: Lots of tall trees need lots of rain. That is not a desert.
-feedback.vi: Nhiều cây cao cần nhiều mưa. Nơi đó không phải sa mạc.
-label.en: Tall trees grow all over it
-label.vi: Cây cao mọc khắp nơi
-image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn: một khu rừng cây cao xanh đậm rậm rạp. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dense tall forest illustration
-image.alt.en: A thick forest of tall green trees
-image.alt.vi: Khu rừng cây cao xanh rậm rạp
+feedback.en: Air that climbs and cools drops its rain there. That makes a wet place.
+feedback.vi: Không khí leo lên và lạnh đi thì đổ mưa ngay ở đó. Nơi ấy sẽ ẩm ướt.
+label.en: Wet air climbs and cools right above it
+label.vi: Không khí ẩm leo lên và lạnh đi ngay trên nơi đó
+image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn nền kem: dải gió trắng dày đi lên sườn một ngọn đồi, ở trên cao là đám mây xám đang mưa xuống chính ngọn đồi đó. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): wet air climbing hill rain cloud above illustration
+image.alt.en: Thick wind climbing a hill under a raining cloud
+image.alt.vi: Gió dày leo lên đồi dưới đám mây đang mưa
 
 #### option q3_sea_wind
 correct: false
@@ -412,13 +417,13 @@ prompt.vi: Vì sao sa mạc Gô-bi khô như vậy?
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: Desert dunes with a thin layer of snow
 image.alt.vi: Đồi cát sa mạc phủ một lớp tuyết mỏng
-hint.en: Think about the long trip the wind makes.
-hint.vi: Em nghĩ tới chặng đường dài của gió.
-explanation_correct.en: Yes. Winds cross so much land that little water is left.
-explanation_correct.vi: Đúng rồi. Gió đi qua quá nhiều đất liền nên chỉ còn rất ít hơi nước.
-explanation_wrong.en: By the time winds reach the Gobi, they have lost their water.
-explanation_wrong.vi: Khi gió tới được Gô-bi, gió đã mất hết hơi nước rồi.
-> DOK 2: giải thích một nơi thật bằng đoạn ba. Ba lựa chọn sai: nhầm "khô" với "gần Mặt Trời", cát "hút" mây, "lúc nào cũng nóng" (Gô-bi có mùa đông lạnh buốt). Bốn lựa chọn giấy cắt khung tròn. Hình câu hỏi app ẩn.
+hint.en: Think about a leaky bucket on a long walk.
+hint.vi: Em nghĩ tới một cái xô thủng khi đi đường dài.
+explanation_correct.en: Yes. Wind empties like a leaky bucket, so little rain arrives.
+explanation_correct.vi: Đúng rồi. Gió cạn dần như xô thủng, nên rất ít mưa tới nơi.
+explanation_wrong.en: Wind loses water on its long trip, so little rain reaches the Gobi.
+explanation_wrong.vi: Gió mất nước trên đường dài, nên rất ít mưa tới được Gô-bi.
+> DOK 2: dựa trên đoạn ba (K10), giải thích một nơi thật. Ba lựa chọn sai: nhầm "khô" với "gần Mặt Trời", cát "hút" mây, "nóng quanh năm" (đoạn một: sa mạc nóng hay lạnh, thiếu mưa mới làm nên sa mạc; đoạn ba không nói mùa đông Gô-bi nên feedback không nhắc). Bốn lựa chọn giấy cắt khung tròn. Hình câu hỏi app ẩn.
 
 #### option q4_trip
 correct: true
@@ -450,8 +455,8 @@ image.alt.vi: Đám mây như đang chìm vào đồi cát
 
 #### option q4_always_hot
 correct: false
-feedback.en: The Gobi has freezing winters. It is dry, not always hot.
-feedback.vi: Gô-bi có mùa đông lạnh buốt. Nơi đó khô, chứ không phải lúc nào cũng nóng.
+feedback.en: Hot or cold, a desert gets very little rain.
+feedback.vi: Nóng hay lạnh, sa mạc cũng chỉ có rất ít mưa.
 label.en: It is hot all year round
 label.vi: Nơi đó nóng quanh năm
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng khung tròn: đồi cát cam dưới Mặt Trời gay gắt, vài làn hơi nóng uốn lượn trên mặt cát. Không mũi tên, không chữ, không nhiệt kế. Từ khoá tìm ảnh (EN): scorching sun over sand dunes heat shimmer illustration
@@ -470,11 +475,11 @@ image.alt.en: An island with tall mountains and wind from one side
 image.alt.vi: Hòn đảo có núi cao, gió thổi vào từ một phía
 hint.en: Think about which side the wind reaches last.
 hint.vi: Em nghĩ xem gió tới phía nào sau cùng.
-explanation_correct.en: Yes. The wind drops its rain in the east. The west is in a rain shadow.
-explanation_correct.vi: Đúng rồi. Gió đổ mưa ở phía đông. Phía tây nằm trong vùng bóng mưa.
-explanation_wrong.en: The wind rains on the east side. The west side, behind the mountains, stays dry.
-explanation_wrong.vi: Gió đổ mưa ở phía đông. Phía tây, sau dãy núi, vẫn khô.
-> DOK 3 "điều gì có khả năng nhất": áp đoạn hai vào một nơi mới. Ba câu, mười, bảy, sáu từ. Bốn lựa chọn giấy cắt khung dọc 4:5 cùng hòn đảo `islandWind`, mỗi lựa chọn có một ngôi sao vàng nhỏ ở một chỗ; phía đông luôn ở bên phải hình, gió vào từ bên phải. Hình câu hỏi hiện mặt cắt chưa có ngôi sao; app ẩn khi mọi lựa chọn có hình.
+explanation_correct.en: Yes. Wind drops its rain in the east, so the west stays dry.
+explanation_correct.vi: Đúng rồi. Gió đổ mưa ở phía đông, nên phía tây vẫn khô.
+explanation_wrong.en: Wind drops its rain on the east side. So the west side stays dry.
+explanation_wrong.vi: Gió đổ mưa ở phía đông. Vì thế phía tây vẫn khô.
+> DOK 3 "điều gì có khả năng nhất": dựa trên đoạn hai (K10), áp vào một nơi mới. Ba câu, mười, bảy, sáu từ. Bốn lựa chọn giấy cắt khung dọc 4:5 cùng hòn đảo `islandWind`, mỗi lựa chọn có một ngôi sao vàng nhỏ ở một chỗ; phía đông luôn ở bên phải hình, gió vào từ bên phải. Hình câu hỏi hiện mặt cắt chưa có ngôi sao; app ẩn khi mọi lựa chọn có hình.
 > [CẦN KIỂM] Nhiều đảo có sườn đón gió mưa nhiều, sườn khuất gió khô (ví dụ đảo Ha-oai, gió mậu dịch thổi từ đông bắc). Nguồn (chưa mở): NOAA National Weather Service Honolulu, "Hawaii climate"; USGS, "Rainfall Atlas of Hawaii". Chữ cho trẻ không nêu tên đảo.
 
 #### option q5_west
@@ -507,8 +512,8 @@ image.alt.vi: Ngôi sao trên sườn núi đón gió
 
 #### option q5_same
 correct: false
-feedback.en: The mountains split the island into a wet side and a dry side.
-feedback.vi: Dãy núi chia hòn đảo thành một phía ẩm và một phía khô.
+feedback.en: Mountains make rain fall on one side, so the sides differ.
+feedback.vi: Núi làm mưa rơi ở một phía, nên hai phía khác nhau.
 label.en: It is just as wet everywhere
 label.vi: Chỗ nào cũng ẩm như nhau
 image.brief: [hình vẽ] Giấy cắt style E (SK-105), cùng hòn đảo: ba ngôi sao vàng nhỏ ở ba chỗ (bờ phải, đỉnh núi, đất bên trái). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): island three markers illustration
@@ -536,15 +541,15 @@ answer: false
 image.brief: [ảnh] Những đồi cát cam nhấp nhô dưới trời xanh không mây, chụp từ xa (ví dụ sa mạc Na-míp hay Xa-ha-ra; khác ảnh trên của đoạn một). Commons CC0, CC BY hay NASA; không người, không lạc đà, không xe, không dấu chân rõ, không chữ. Đây là cảnh làm Na nghĩ vậy, không lộ đáp án. Từ khoá tìm ảnh (EN): orange sand dunes clear sky Namib
 image.alt.en: Orange sand dunes under a clear blue sky
 image.alt.vi: Đồi cát cam dưới trời xanh trong
-hint.en: Think about what makes a place a desert: heat, or rain?
-hint.vi: Em nghĩ xem điều gì làm một nơi thành sa mạc: nóng, hay mưa?
-explanation_correct.en: A desert just needs very little rain or snow. It can be hot or icy cold.
-explanation_correct.vi: Sa mạc chỉ cần có rất ít mưa hay tuyết. Sa mạc có thể nóng, hay lạnh giá.
-explanation_wrong.en: Deserts can be cold. Icy Antarctica is the biggest desert of all.
-explanation_wrong.vi: Sa mạc có thể lạnh. Châu Nam Cực phủ băng là sa mạc lớn nhất.
-feedback_true.en: Being dry makes a desert, not being hot. Antarctica is a desert too.
-feedback_true.vi: Khô mới làm nên sa mạc, chứ không phải nóng. Châu Nam Cực cũng là sa mạc.
-> DOK 3: bắt lỗi lời Na (ý sai `deserts_always_hot`: thấy ảnh sa mạc toàn cát nóng nên nghĩ sa mạc phải nóng). Gợi ý trỏ định nghĩa, không trỏ câu đầu đoạn năm. `explanation_correct` đứng một mình (thẻ ôn), hai câu, chín và bảy từ.
+hint.en: Think about icy Antarctica and how much snow it gets.
+hint.vi: Em nghĩ tới châu Nam Cực phủ băng và lượng tuyết ở đó.
+explanation_correct.en: Na is wrong. A desert is dry, not always hot, so icy Antarctica counts.
+explanation_correct.vi: Na chưa đúng. Sa mạc là nơi khô, không phải lúc nào cũng nóng, nên châu Nam Cực cũng tính.
+explanation_wrong.en: Antarctica is icy but gets almost no snow, so it is a desert.
+explanation_wrong.vi: Châu Nam Cực phủ băng nhưng gần như không có tuyết rơi, nên nó là sa mạc.
+feedback_true.en: Very little rain makes a desert, not heat. So icy Antarctica is a desert too.
+feedback_true.vi: Rất ít mưa mới làm nên sa mạc, chứ không phải nóng. Vì thế châu Nam Cực phủ băng cũng là sa mạc.
+> DOK 3: dựa trên đoạn một, năm (K10), bắt lỗi lời Na (ý sai `deserts_always_hot`: thấy ảnh sa mạc toàn cát nóng nên nghĩ sa mạc phải nóng). Gợi ý trỏ cảnh Nam Cực, không hỏi "nóng hay mưa" (K12, SK-047). `explanation_correct` đứng một mình (thẻ ôn), một câu mười ba từ.
 
 ## Câu hỏi mở
 
@@ -671,6 +676,7 @@ image.alt.vi: Đồi đá đỏ nâu trơ trụi dưới trời xanh thẳm
 | `q6` | hình câu q6 (hiện), từ `arid` | 2 |
 | còn lại | một chỗ | 1 |
 
+- **Ảnh mới SK-138 (giấy cắt, → designer):** `q1_polar_desert`, `q1_monsoon`, `q1_climate_zone` (brief ở ba bank q1) và lựa chọn `q3_climbing` (brief ở option); gỡ ba hình `q1_glacier`, `q1_valley`, `q1_canyon` và `q3_trees` (bài 7 w2 không còn mượn chúng).
 - Trong lượt, ảnh hiện: w1, w2, bốn thẻ q1 (`read_p2` qua `q1_rain_shadow`), `read_p4` (q2), năm lựa chọn q3, bốn lựa chọn q4, bốn lựa chọn q5, `q6`, `read_p5` (câu hỏi mở). Không ảnh nào hiện hai lần.
 
 ## Ghi chú cho dev
@@ -678,6 +684,7 @@ image.alt.vi: Đồi đá đỏ nâu trơ trụi dưới trời xanh thẳm
 - **Block và format:** Khởi động `true_false` ×2 (w1 ôn `khi-hau-tren-trai-dat/gio-mua`, w2 ôn `khi-hau-tren-trai-dat/vi-sao-xich-dao-nong`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, một `fact` ở đoạn một, bốn từ in đậm: `**arid**`, `**rain shadow**`, `**inland**`, `**polar desert**`), `word_list` (bốn core). Chơi: `arrange_board` `row` (năm ô, không ô mốc, năm thẻ bé đặt). Không thí nghiệm. Quiz: `fill_blank_bank` (bốn thẻ), `true_false` ×2 (q6 lời Na), `multi_choice` (năm lựa chọn, hai đúng), `single_choice` ×2. DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `atacama` (`common`, bộ `climates` tạm).
 - **Recall:** w1, w2 trỏ slug bài 4, bài 2 theo bảng Danh sách bài (`gio-mua`, `vi-sao-xich-dao-nong`); người A đổi slug thì sửa ở đây.
 - **Tham chiếu:** `misconception: deserts_always_hot` (q6) → `_topic.md` (thêm 03/12, `id` trống).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 34 · 47 · 50 · 47 · 50 = 228; câu Dừng lại nghĩ mười chín (hai câu); câu hỏi mở 12; câu mẫu 37; ý dài nhất sáu. Câu EN dài nhất mười lăm từ (câu mẫu câu hai); đoạn đọc dài nhất mười bốn (đoạn ba câu hai).
+- **Số từ (đếm tay 08/12, máy đếm lại):** năm đoạn 39 · 44 · 40 · 38 · 45 = 206; câu Dừng lại nghĩ mười chín (hai câu); câu hỏi mở 12; câu mẫu 37; ý dài nhất mười hai. Câu đoạn đọc dài nhất mười hai từ.
+- **Đổi SK-138 (08/12):** `version` q1, q3 tăng 1 → 2 (đổi lựa chọn); id bỏ: bank `q1_glacier`, `q1_valley`, `q1_canyon`, option `q3_trees` (lý do: lựa chọn lấp chỗ, K11, K14); khối mới `id:` trống: bank `q1_polar_desert`, `q1_monsoon`, `q1_climate_zone`, option `q3_climbing`. Bài 7 mượn ba hình bank mới ở w2 (thay ba hình bank cũ).
 - **Giọng đọc:** VI không chữ số; nghe thử "Xa-ha-ra", "Gô-bi", "A-ta-ca-ma", "Chi-lê" (không có trong chữ), "vùng bóng mưa", "sa mạc vùng cực", "khô hạn", "rô-bốt sao Hoả". EN nghe thử "arid", "Gobi", "Atacama", "Antarctica", "inland".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** arid, desert, Sahara, Antarctica, rain shadow, mountainside, inland, Gobi, freezing, equator, dried-out, sinking, polar, glacier, canyon, Atacama, robots.

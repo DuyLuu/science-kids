@@ -3,7 +3,7 @@
 // Chạy từ gốc repo: node design/illustrations/khi-hau-tren-trai-dat/bai5.mjs [--repo] [lọc]
 import {
   R32, SQ, P45, Q43, T, docLight, card, roundWin, gD, pD, cD, rect, ell, r2, rng, mix, blob, tornBand, sunSky, dayCloud,
-  globeZones, windRibbon, sunBeam, dune, jungle, grassTuft, rainStreaks, landSea, leafyTree, SKY, ICE, SEA, WIND, ZONE, run,
+  globeZones, windRibbon, taperPath, uid, sunBeam, dune, jungle, grassTuft, rainStreaks, landSea, leafyTree, SKY, ICE, SEA, WIND, ZONE, run,
 } from "./kit14.mjs";
 import { rainShadow, airBelts, islandWind, clipBox, ROCK, SAND } from "./kit57.mjs";
 
@@ -82,29 +82,36 @@ function think(kind) {
 // Thẻ Chơi (vuông): cùng cảnh bóng mưa, một chặng sáng.
 const arrange = (hi) => card(SQ.W, SQ.H, gD(rect(48, 108, SQ.W - 96, SQ.H - 216, T.giay_lom, ' rx="16"'), "paperLift") + rainShadow(60, 120, SQ.W - 120, SQ.H - 240, { hi }));
 
-// Q1 thẻ từ (vuông): sông băng, thung lũng, hẻm núi; cùng bầu trời.
+// Q1 thẻ từ (SK-138, 08/12): sa mạc vùng cực, gió mùa, đới khí hậu; khung ngang 3:2 như thẻ `q1_rain_shadow` (read_p2).
+// Thay ba thẻ cũ (sông băng, thung lũng, hẻm núi).
 function bank(kind) {
-  const { W, H } = SQ;
-  let s = rect(0, 0, W, H, SKY.day);
-  if (kind === "glacier") {
-    s += gD(pD("M-10 1040 L-10 300 L180 180 L330 330 L420 260 L470 1040 Z", ROCK.face)) + gD(pD("M1034 1040 L1034 280 L860 160 L720 320 L620 270 L560 1040 Z", ROCK.deep));
-    s += gD(pD("M150 205 L180 180 L215 214 Z M840 175 L860 160 L888 182 Z", ICE.face), "paperCut");
-    s += gD(pD("M380 300 Q512 330 650 300 L760 1034 L260 1034 Z", ICE.deep)) + gD(pD("M395 310 Q512 340 640 310 L740 1034 L280 1034 Z", "#E6F0F3"), "paperFlat");
+  const { W, H } = R32;
+  let s = "";
+  if (kind === "polar_desert") {
+    // mặt băng phẳng tới chân trời: các lớp giấy trắng xanh chồng nhau, trời xanh nhạt, không núi, không cây
+    s += rect(0, 0, W, H, SKY.polar);
+    s += gD(pD(tornBand(-10, W + 10, 296, 330, 2, 4, 90), "#DCE8EC")) + gD(pD(tornBand(-10, W + 10, 304, 330, 2, 5, 90), "#EAF1F2"), "paperFlat");
+    s += gD(rect(-10, 322, W + 20, H, ICE.deep)) + gD(rect(-10, 330, W + 20, H, ICE.face), "paperFlat");
+    s += gD(rect(-10, 430, W + 20, H, "#F3F8F8"), "paperFlat") + gD(rect(-10, 560, W + 20, H, "#FAFCFC"), "paperFlat");
     let cr = "";
-    for (const [y, w] of [[700, 110], [790, 150], [880, 190], [960, 220]]) cr += pD(`M${512 - w} ${y} L${512 - w + 40} ${y - 12} L${512 - w + 70} ${y + 10} Z M${512 + w - 60} ${y + 4} L${512 + w - 20} ${y - 14} L${512 + w} ${y + 12} Z M${512 - 30} ${y + 8} L${512} ${y - 10} L${512 + 34} ${y + 6} Z`, ICE.crack);
-    s += gD(cr, "paperCut") + gD(pD("M470 330 L520 330 L560 1034 L500 1034 Z", "#FFFFFF", ' opacity="0.5"'), "paperCut");
-  } else if (kind === "valley") {
-    s += gD(pD("M-10 760 L-10 380 Q200 300 420 560 L520 760 Z", "#6E9A4C")) + gD(pD("M1034 760 L1034 360 Q820 300 600 560 L500 760 Z", "#5F8F45"));
-    s += gD(rect(-10, 640, W + 20, H, "#8FB466"), "paperFlat");
-    s += gD(pD("M480 640 Q560 720 450 800 Q330 880 520 940 Q640 980 560 1040 L660 1040 Q740 960 600 920 Q470 870 560 800 Q660 720 540 640 Z", "#6FA9C8"), "paperFlat");
-    s += leafyTree(200, 760, 200, 3) + leafyTree(840, 780, 180, 6);
+    for (const [x, y, w] of [[140, 380, 150], [610, 400, 190], [860, 470, 120], [330, 500, 210], [90, 610, 160], [700, 620, 230]]) cr += pD(taperPath([x, y], [x + w, y + 4], 2, 6, 3, 8).d, ICE.crack, ' opacity="0.7"');
+    s += gD(cr, "paperCut");
+  } else if (kind === "monsoon") {
+    // biển trái, đất liền phải; một dải gió dày từ biển vào đất, vài đám mây xám trên đất liền (không mưa, khác w1)
+    s += mirror(W, landSea(0, 0, W, H, { land: "neutral", winds: "in", windN: 1, wet: true, clouds: "mid", windW: 1.7, ghosts: 2 }));
+    s += dayCloud(W * 0.9, H * 0.3, W * 0.17, 6, { col: "#B4BEC4", shade: "#8E9AA2" });
   } else {
-    s += gD(rect(-10, 260, W + 20, H, "#B65E3A"));
-    const layers = ["#C9774A", "#B5603C", "#D58C5A", "#A9553A", "#C26E45"];
-    layers.forEach((c, i) => { s += gD(pD(`M-10 ${300 + i * 140} L400 ${310 + i * 140} L${430 + i * 16} ${440 + i * 140} L-10 ${440 + i * 140} Z`, c), "paperFlat"); s += gD(pD(`M1034 ${300 + i * 140} L620 ${310 + i * 140} L${590 - i * 16} ${440 + i * 140} L1034 ${440 + i * 140} Z`, mix(c, "#5A2E1E", 0.15)), "paperFlat"); });
-    s += gD(pD("M400 260 L620 260 L520 1040 L500 1040 Z", "#6E3A26"), "paperFlat");
-    s += gD(pD("M490 900 Q520 960 500 1040 L540 1040 Q560 960 520 900 Z", "#5F9DC2"), "paperFlat");
-    s += gD(rect(-10, 250, W + 20, 30, "#C98A5C"), "paperFlat");
+    // một phần quả cầu: vòm giấy với ba dải ngang (ôn hoà trên, khô giữa, nhiệt đới dưới), không châu lục, không lưới
+    const cx = W / 2, cy = H + 40, R = 560, id = uid("clipBand3");
+    s += rect(0, 0, W, H, SKY.cream);
+    s += gD(cD(cx + 6, cy + 8, R + 2, "#8A7556", ' opacity="0.45"'), "paperLift");
+    const band = (yTop, c, d, seed) => `${gD(pD(tornBand(cx - R - 20, cx + R + 20, yTop, cy + R, 5, seed, 70), d, ' transform="translate(0 7)"'))}${gD(pD(tornBand(cx - R - 20, cx + R + 20, yTop, cy + R, 5, seed, 70), c), "paperFlat")}`;
+    let inner = rect(0, 0, W, H + 400, ZONE.temperate.deep);
+    inner += band(cy - R, ZONE.temperate.face, ZONE.temperate.deep, 3);
+    inner += band(268, ZONE.dry.face, ZONE.dry.deep, 5);
+    inner += band(430, ZONE.tropical.face, ZONE.tropical.deep, 7);
+    inner += gD(pD(`M${r2(cx - R)} ${r2(cy)} A${R} ${R} 0 0 0 ${r2(cx + R)} ${r2(cy)} A${r2(R * 1.15)} ${R} 0 0 1 ${r2(cx - R)} ${r2(cy)} Z`, "#2A2018", ` opacity="0.09" transform="rotate(-35 ${r2(cx)} ${r2(cy)})"`), "paperCut");
+    s += `<defs><clipPath id="${id}"><circle cx="${r2(cx)}" cy="${r2(cy)}" r="${R}"/></clipPath></defs><g clip-path="url(#${id})">${inner}</g>`;
   }
   return docLight(W, H, s, { seed: 5 });
 }
@@ -116,7 +123,17 @@ function q3(kind) {
     const x = cx - r, y = cy - r, w = 2 * r, h = 2 * r;
     if (kind === "mountains") return rainShadow(x - w * 0.1, y, w * 1.25, h, { winds: false });
     if (kind === "equator") return rect(x, y, w, h, "#1F2C45") + airBelts(cx, cy + r * 0.05, r * 1.25, { loops: false });
-    if (kind === "trees") return rect(x - 4, y - 4, w + 8, h + 8, "#9DB3BC") + jungle(x - 40, x + w + 40, y + h * 0.95, h * 0.72, 5) + gD(rect(x - 4, y + h * 0.85, w + 8, h, ZONE.tropical.deep), "paperFlat");
+    if (kind === "climbing") {
+      // SK-138: gió ẩm dày leo lên sườn đồi, đám mây xám đang mưa ngay trên đỉnh đồi đó
+      let s = rect(x - 4, y - 4, w + 8, h + 8, "#B3C8D2");
+      const hd = `M${x - 20} ${y + h + 10} L${x - 20} ${y + h * 0.8} Q${x + w * 0.3} ${y + h * 0.74} ${x + w * 0.46} ${y + h * 0.56} Q${x + w * 0.62} ${y + h * 0.44} ${x + w * 0.8} ${y + h * 0.58} Q${x + w * 0.92} ${y + h * 0.7} ${x + w + 20} ${y + h * 0.82} L${x + w + 20} ${y + h + 10} Z`;
+      s += gD(pD(hd, "#5F8F45")) + gD(pD(hd, "#7FA55A", ` transform="translate(0 8)"`), "paperFlat");
+      s += gD(rect(x - 20, y + h * 0.9, w + 40, h, "#6E9A4C"), "paperFlat");
+      s += dayCloud(x + w * 0.6, y + h * 0.2, w * 0.62, 4, { col: "#9AA6AD", shade: "#77848C" });
+      s += rainStreaks(x + w * 0.4, y + h * 0.3, x + w * 0.82, y + h * 0.5, 16, { w: 5, len: 36, slant: 8 });
+      s += windRibbon([x + w * 0.02, y + h * 0.78], [x + w * 0.58, y + h * 0.43], { w0: 4, w1: h * 0.12, bend: -h * 0.05, ghosts: 1, lag: 40, color: WIND.wet, drops: 2 });
+      return s;
+    }
     if (kind === "sea_wind") return mirror(2 * cx, landSea(x, y, w, h, { land: "neutral", winds: "in", wet: true, clouds: "mid", windW: 1.4, coast: 0.62 }));
     // inland: đồng bằng nâu rất xa, biển nhỏ ở chân trời trái, gió mảnh dần
     const gy = y + h * 0.45;
@@ -167,8 +184,8 @@ await run([
   [`${L}.learn.read.read_p4`, readP4],
   ...["dry", "wet", "salty"].map((k) => [`${L}.learn.read.read_think_${k}`, () => think(k)]),
   ...["rain", "desert", "wind", "sink", "rise"].map((k) => [`${L}.arrange.arrange_${k}`, () => arrange(k)]),
-  ...["glacier", "valley", "canyon"].map((k) => [`${L}.q1.q1_${k}`, () => bank(k)]),
-  ...["mountains", "inland", "equator", "trees", "sea_wind"].map((k) => [`${L}.q3.q3_${k}`, () => q3(k)]),
+  ...["polar_desert", "monsoon", "climate_zone"].map((k) => [`${L}.q1.q1_${k}`, () => bank(k)]),
+  ...["mountains", "inland", "equator", "climbing", "sea_wind"].map((k) => [`${L}.q3.q3_${k}`, () => q3(k)]),
   ...["trip", "sun", "sand", "always_hot"].map((k) => [`${L}.q4.q4_${k}`, () => q4(k)]),
   [`${L}.q5`, q5],
   ...["west", "east", "east_slope", "same"].map((k) => [`${L}.q5.q5_${k}`, () => q5opt(k)]),
