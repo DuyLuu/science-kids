@@ -288,10 +288,6 @@
     "vocab.scratch": {
       "same_as": "learn.explore.explore_scratch"
     },
-    "vocab.property": {
-      "same_as": "q1",
-      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
-    },
     "vocab.chalk": {
       "composed": {
         "file": "content/images/composed/da-va-dat/b03-vocab.chalk.jpg",

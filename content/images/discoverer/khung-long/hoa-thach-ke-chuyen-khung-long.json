@@ -360,22 +360,6 @@
     "vocab.footprint": {
       "same_as": "tray.tray_rock_print"
     },
-    "vocab.palaeontologist": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hanksville-Burpee_Quarry_(26136937265).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hanksville-Burpee_Quarry_%2826136937265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Hanksville-Burpee Quarry (26136937265)",
-      "author": "BLMUtah",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Hanksville-Burpee_Quarry_(26136937265).jpg",
-      "crop": {
-        "left": 0.42,
-        "top": 0.5,
-        "width": 0.58,
-        "height": 0.5
-      },
-      "note": "Khác ý brief: ảnh chụp thật thay cho khung ba của tranh explore_forms (chưa có). Alt giữ được: «A palaeontologist digging out a fossil». Cắt bỏ phần người phía trên, chỉ còn tay."
-    },
     "vocab.museum": {
       "same_as": "q2.q2_museum"
     },

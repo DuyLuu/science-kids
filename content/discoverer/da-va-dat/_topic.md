@@ -38,7 +38,7 @@ statement.vi: Gạch, bê tông và nhựa đường là những loại đá.
 correction.en: Rock is natural. People make bricks, concrete and tarmac.
 correction.vi: Đá có sẵn trong tự nhiên. Gạch, bê tông và nhựa đường do con người làm ra.
 > [CẦN KIỂM] Gạch nung từ đất sét; bê tông trộn từ xi măng, cát, đá dăm và nước; nhựa đường là nhựa bi-tum trộn đá dăm (biên tập nhớ). Chữ cho trẻ nói "do con người làm ra, không phải đá tự nhiên", không nói "không có chút đá nào", vì bê tông và nhựa đường có đá dăm, còn xi măng làm từ đá vôi (bài 6).
-note: SK-063 (22/11): bài một không còn câu gắn key này (câu q6 nay gắn `neat_rocks_made_by_people`; G3, phân biệt đá với gạch còn một câu); ý này còn ở ví dụ bốn ô "From the ground" và giỏ "Made by people" của bài một (SK-079, 29/11: nhóm bẫy "Not natural rock" cũ thành giỏ thật; trò giỏ "Natural rock" · "Made by people"), ôn ở bài hai w2. Phần dưới là ghi chú 11/11. Oak lesson 1 (`introduction-to-rocks`): trẻ xếp gạch, bê tông, nhựa đường vào nhóm đá; trẻ học tiếng Anh còn hiểu "rock" là một hòn đá chứ không phải một vật liệu. Tiếng Việt "đá" vừa là vật liệu vừa là hòn đá nên vế sau nhẹ hơn; ô Học "Materials" và từ `material` lo vế này. Dạy ở bài 1: ý chính 3, ô Học "Made by people", nhóm `limit` "Not natural rock" ở phần Chơi (viên gạch, khối bê tông, mặt đường nhựa), câu q6 gắn key này (Na chưa đúng). Ôn: bài 2 w2 ("Concrete is a natural rock.", Sai), bài 6 w3, nhóm `limit` "Not soil" ở bài 12. Nháp AI 11/11/2026.
+note: SK-063 (22/11): bài một không còn câu gắn key này (câu q6 nay gắn `neat_rocks_made_by_people`; G3, phân biệt đá với gạch còn một câu); ý này còn ở ví dụ bốn ô "From the ground" và giỏ "Made by people" của bài một (SK-079, 29/11: nhóm bẫy "Not natural rock" cũ thành giỏ thật; trò giỏ "Natural rock" · "Made by people"), ôn ở bài hai w2. SK-139 (08/12): bài một viết lại chữ; ý này nay ở câu chính ô "From the ground" ("Who makes rock? Nobody, so we call it natural.") và ví dụ ba của ô ("bricks and concrete are made by people"; ví dụ bốn cũ thành ví dụ ba). Phần dưới là ghi chú 11/11. Oak lesson 1 (`introduction-to-rocks`): trẻ xếp gạch, bê tông, nhựa đường vào nhóm đá; trẻ học tiếng Anh còn hiểu "rock" là một hòn đá chứ không phải một vật liệu. Tiếng Việt "đá" vừa là vật liệu vừa là hòn đá nên vế sau nhẹ hơn; ô Học "Materials" và từ `material` lo vế này. Dạy ở bài 1: ý chính 3, ô Học "Made by people", nhóm `limit` "Not natural rock" ở phần Chơi (viên gạch, khối bê tông, mặt đường nhựa), câu q6 gắn key này (Na chưa đúng). Ôn: bài 2 w2 ("Concrete is a natural rock.", Sai), bài 6 w3, nhóm `limit` "Not soil" ở bài 12. Nháp AI 11/11/2026.
 
 ### rocks_all_look_same
 id: b9c16402-e50d-4d54-a326-d42e7cd57e19
@@ -81,7 +81,7 @@ statement.vi: Đá rắn chắc nên nước không bao giờ đi vào trong đ�
 correction.en: Some rocks are permeable. Water soaks into sandstone and chalk.
 correction.vi: Có loại đá thấm nước. Nước thấm được vào sa thạch và đá phấn.
 > [CẦN KIỂM] Sa thạch, đá phấn có rất nhiều khe rỗng nhỏ nối với nhau nên nước đi qua được; đá cẩm thạch, đá hoa cương, đá phiến gần như không thấm (biên tập nhớ). Vài bọt khí nhỏ lúc đầu khi thả đá vào nước chỉ là không khí bám ngoài mặt đá (ghi chú của Oak).
-note: Thêm cho trẻ Việt Nam. Misconception Oak lesson 5 là lỗi tiếng Anh (nhầm "permeable" với "permanent"); trẻ Việt Nam chưa biết chữ "permanent", nên cả chủ đề không dùng chữ đó ở đâu. Dạy ở bài 5: ý chính 2 và 3, phần Chơi (SK-079: hai giỏ "Thấm nước" · "Không thấm nước", bé xếp tám kết quả thử nhỏ nước và thử bọt khí), câu q6 gắn key này (Na chưa đúng). Ôn: bài 6 w1, bài 14 w2 ("Some rocks let water soak in.", Đúng). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Nháp AI 11/11/2026.
+note: Thêm cho trẻ Việt Nam. Misconception Oak lesson 5 là lỗi tiếng Anh (nhầm "permeable" với "permanent"); trẻ Việt Nam chưa biết chữ "permanent", nên cả chủ đề không dùng chữ đó ở đâu. Dạy ở bài 5: ý chính 2 và 3, phần Chơi (SK-079: hai giỏ "Thấm nước" · "Không thấm nước", bé xếp tám kết quả thử nhỏ nước và thử bọt khí), câu q6 gắn key này (Na chưa đúng). Ôn: bài 6 w1, bài 14 w2 ("Some rocks let water soak in.", Đúng). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Nháp AI 11/11/2026. SK-139 (08/12): ô cuối bài 5 mở "No! Some rocks keep water out." trả lời trục "Does water go into every rock?"; so sánh bọt biển (khe nhỏ, bọt khí) và áo mưa (nước trượt đi).
 
 ### any_rock_for_any_job
 id: 51fc7e7b-81f5-44b9-a541-b44e92656ef2
@@ -106,7 +106,7 @@ statement.vi: Phong hoá và xói mòn là một.
 correction.en: Weathering breaks rock. Erosion carries the pieces away.
 correction.vi: Phong hoá làm đá vỡ ra. Xói mòn mang những mảnh vụn đi nơi khác.
 > [CẦN KIỂM] Cách chia giản lược: phong hoá làm đá vỡ hoặc biến đổi tại chỗ; xói mòn là đất đá bị nước, gió, sóng mang đi. Tên bài 7 theo danh mục là "Đá bị bào mòn theo thời gian"; trong bài chỉ dùng hai chữ "phong hoá", "xói mòn". Đối chiếu cách gọi với sách Khoa học lớp năm (bài về đất và xói mòn đất).
-note: Oak lesson 7 (`weathering-and-erosion-of-rocks`). Dạy ở bài 7: ý chính 2 và 3, ô Học "Weathering" và "Erosion", câu q6 gắn key này (Na nói đúng: rễ cây làm nứt đá là phong hoá, chưa phải xói mòn). Ôn: bài 8 w1, bài 11 w2 ("Weathering breaks rock into small pieces.", Đúng), bài 15 w2. Nháp AI 11/11/2026.
+note: Oak lesson 7 (`weathering-and-erosion-of-rocks`). Dạy ở bài 7: ý chính 2 và 3, ô Học "Weathering" và "Erosion", câu q6 gắn key này (Na nói đúng: rễ cây làm nứt đá là phong hoá, chưa phải xói mòn). Ôn: bài 8 w1, bài 11 w2 ("Weathering breaks rock into small pieces.", Đúng), bài 15 w2. Nháp AI 11/11/2026. SK-139 (08/12): ý chính bài 6 nay "Big rocks break into small pieces. We call it weathering." và "Water and wind carry the pieces away. We call it erosion." (câu ôn của bài 11 w2 vẫn đúng nghĩa); ví dụ ba ô Xói mòn nối *Thời tiết* 05: sạt lở khi mưa lớn nhanh hơn xói mòn nhiều.
 
 ### only_dinosaurs_fossils
 id: 57c7b1f8-c73a-437d-a57d-39eefdd9fe02
@@ -114,7 +114,7 @@ statement.en: Only dinosaurs can become fossils.
 statement.vi: Chỉ khủng long mới thành hoá thạch.
 correction.en: Plants, shells, fish and insects can become fossils, too.
 correction.vi: Cây cối, vỏ sò, cá và côn trùng cũng có thể thành hoá thạch.
-note: Oak lesson 8 (`how-fossils-are-formed`). Trẻ gặp hoá thạch lần đầu qua khủng long (chủ đề *Khủng long* bài 3), nên dễ gắn hoá thạch với khủng long. Dạy ở bài 8: ý chính 1, ô Học "Not just dinosaurs", phần Chơi (hoá thạch con vật biển, cây cối, cá và côn trùng), câu q6 gắn key này (Na chưa đúng: con ốc không phải khủng long nên không thể thành hoá thạch). Ôn: bài 9 phần Chơi. Nháp AI 11/11/2026.
+note: Oak lesson 8 (`how-fossils-are-formed`). Trẻ gặp hoá thạch lần đầu qua khủng long (chủ đề *Khủng long* bài 3), nên dễ gắn hoá thạch với khủng long. Dạy ở bài 8: ý chính 1, ô Học "Not just dinosaurs", phần Chơi (hoá thạch con vật biển, cây cối, cá và côn trùng), câu q6 gắn key này (Na chưa đúng: con ốc không phải khủng long nên không thể thành hoá thạch). Ôn: bài 9 phần Chơi. Nháp AI 11/11/2026. SK-139 (08/12): ô một bài 7 nay có ví dụ "only things that were once alive" (hoá thạch phải từng sống) và "people dig fossils out of rock"; không dạy `palaeontologist`.
 
 ### old_things_are_fossils
 id: 53ac3590-57f0-47bf-9141-1b821ea93f71
@@ -147,9 +147,9 @@ note: Oak lesson 11 (`what-soils-are-made-from`). Dạy ở bài 11: ý chính 2
 id: e7d0245b-e8cb-4b35-939e-d5785e9913ad
 statement.en: All soil is the same. It is all just soil.
 statement.vi: Đất nào cũng như nhau, đều chỉ là đất thôi.
-correction.en: Soils differ in colour and grain size. Each suits different plants.
-correction.vi: Mỗi loại đất có màu và cỡ hạt khác nhau, hợp với những loại cây khác nhau.
-note: Oak lesson 12 (`different-types-of-soils-non-statutory`), bản địa hoá theo syllabus-lessons.md mục 6 (đất phù sa, đất đỏ ba-dan). Dạy ở bài 12: ý chính 1, bốn ô Học, phần Chơi (ghép đất với nơi có đất đó), câu q6 gắn key này (Na nói đúng: đất ráp, mau khô là đất cát). Ôn: bài 13 w2 ("All soils are the same.", Sai), bài 14 (nước thấm qua đất cát và đất sét khác nhau). Nháp AI 11/11/2026.
+correction.en: Soils differ in colour and grain size. Each kind has its own colour and grains.
+correction.vi: Mỗi loại đất có màu và cỡ hạt khác nhau. Mỗi loại có màu và hạt riêng.
+note: SK-140 (08/12): `correction` đổi theo ý chính 3 mới của bài chín ("Each kind of soil has its own colour and grains."); bỏ vế "hợp với những loại cây khác nhau" vì bài chín không còn dạy. Oak lesson 12 (`different-types-of-soils-non-statutory`), bản địa hoá theo syllabus-lessons.md mục 6 (đất phù sa, đất đỏ ba-dan). Dạy ở bài 12: ý chính 1, bốn ô Học, phần Chơi (ghép đất với nơi có đất đó), câu q6 gắn key này (Na nói đúng: đất ráp, mau khô là đất cát). Ôn: bài 13 w2 ("All soils are the same.", Sai), bài 14 (nước thấm qua đất cát và đất sét khác nhau). Nháp AI 11/11/2026.
 
 ### weather_is_climate
 id: 71b521d6-9d28-4eac-986f-29100956c374
@@ -167,7 +167,7 @@ statement.vi: Nước thấm qua loại đất nào cũng nhanh như nhau.
 correction.en: Water goes through sandy soil fast and clay soil slowly.
 correction.vi: Nước thấm qua đất cát nhanh, qua đất sét chậm.
 > [CẦN KIỂM] Hạt cát to, khe hở giữa các hạt lớn nên nước qua nhanh; hạt sét rất nhỏ, khe hở rất nhỏ nên nước qua chậm và đất giữ nước lâu (biên tập nhớ).
-note: Oak lesson 14 và 15 (`soil-permeability-plan-non-statutory`, `soil-permeability-do-and-review-non-statutory`); Oak còn ghi "đất ướt hay khô chỉ do mưa nhiều hay ít", chạm ở ô Học "Results" bài 14 (đất sét còn ướt lâu sau mưa). Dạy ở bài 14: ý chính 3, câu q6 gắn key này (Na chưa đúng). Ôn: bài 15 w1. Nháp AI 11/11/2026.
+note: SK-140 (08/12): chữ giữ. Bài 11 q6 nay dựa vào ví dụ ô Results "garden soil has smaller grains than sand". Oak lesson 14 và 15 (`soil-permeability-plan-non-statutory`, `soil-permeability-do-and-review-non-statutory`); Oak còn ghi "đất ướt hay khô chỉ do mưa nhiều hay ít", chạm ở ô Học "Results" bài 14 (đất sét còn ướt lâu sau mưa). Dạy ở bài 14: ý chính 3, câu q6 gắn key này (Na chưa đúng). Ôn: bài 15 w1. Nháp AI 11/11/2026.
 
 ### geologists_only_earth
 id: e4653e93-2f67-4cb0-8e6a-8085b359242a
@@ -185,7 +185,7 @@ statement.vi: Đá có hình đều đặn chắc chắn do con người làm ra
 correction.en: Nature can make neat rock shapes. Cooling lava cracks into columns.
 correction.vi: Tự nhiên cũng tạo được đá có hình đều đặn. Dung nham nguội nứt thành cột.
 > [CẦN KIỂM] Cột đá ba-dan hình thành khi lớp dung nham dày nguội chậm, co lại và nứt thành cột, phần lớn sáu cạnh (Giant's Causeway ở Bắc Ai-len, Gành Đá Đĩa ở Việt Nam); nhiều người tưởng do người xây (biên tập nhớ, có cả truyền thuyết người khổng lồ xây).
-note: SK-063 (22/11), mới. Thay `bricks_are_rocks` ở câu q6 bài một sau khi bài một đổi góc sang "đá trong tự nhiên" (G3). Dạy ở bài một: ý chính hai, ba, ô "Made slowly by nature" (dung nham nguội thành đá), câu w2 (ôn *Núi lửa*); câu q6 gắn key (Na chưa đúng: "Such neat rock columns must be made by people."), tình huống mới không có ở ô Học. Nháp AI 22/11/2026.
+note: SK-063 (22/11), mới. Thay `bricks_are_rocks` ở câu q6 bài một sau khi bài một đổi góc sang "đá trong tự nhiên" (G3). Dạy ở bài một: ý chính hai, ba, ô "Made slowly by nature" (dung nham nguội thành đá), câu w2 (ôn *Núi lửa*); câu q6 gắn key (Na chưa đúng: "Such neat rock columns must be made by people."), tình huống mới không có ở ô Học. SK-139 (08/12): lời q6 bài một không còn nhắc "cracked"; chữ sửa sai vẫn đúng. Nháp AI 22/11/2026.
 
 ### all_rocks_from_lava
 id: 1bb0ab54-2b01-4d11-b9f1-be040bae4652
@@ -193,7 +193,7 @@ statement.en: Every rock was once hot lava from a volcano.
 statement.vi: Đá nào cũng từng là dung nham nóng từ núi lửa.
 correction.en: Some rock comes from lava. Some forms from layers, or changes under heat and pressure.
 correction.vi: Có đá từ dung nham. Có đá hình thành từ các lớp, hay biến đổi vì sức nóng và sức ép.
-note: SK-063 (22/11), mới, bài bốn *Đá sinh ra thế nào?* (bài `extension`). Bé vừa nghe nhiều về dung nham (*Núi lửa*, bài một câu w2, bài bốn ô một) nên dễ khái quát quá. Dạy ở bài bốn: ý chính hai, ba, ô "From layers", "Changed rock", "Clues in rock"; câu q6 gắn key (Na nói đúng: "This rock with shells formed in layers, not from lava."); ô Học không nói vỏ sò hay đá vôi, để câu q6 là suy luận. Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Nháp AI 22/11/2026.
+note: SK-063 (22/11), mới, bài bốn *Đá sinh ra thế nào?* (bài `extension`). Bé vừa nghe nhiều về dung nham (*Núi lửa*, bài một câu w2, bài bốn ô một) nên dễ khái quát quá. Dạy ở bài bốn: ý chính hai, ba, ô "From layers", "Changed rock", "Clues in rock"; câu q6 gắn key (Na nói đúng: "This rock with shells formed in layers, not from lava."); ô Học không nói vỏ sò hay đá vôi, để câu q6 là suy luận. SK-139 (08/12): ô hai bài bốn nay có ví dụ "chalk, from tiny sea shells", nên q6 vẫn là suy luận nhưng gần ô Học hơn; đáp án và format giữ. Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Nháp AI 22/11/2026.
 
 ### dead_leaves_rot_alone
 id: 0a0b9688-2326-43c7-aab4-5fc7bc8dc7a9
@@ -202,7 +202,7 @@ statement.vi: Lá rụng tự biến thành đất, không cần gì cả.
 correction.en: Worms and tiny living things turn dead leaves into humus.
 correction.vi: Giun và những sinh vật rất nhỏ biến lá rụng thành mùn.
 > [CẦN KIỂM] Không có sinh vật phân huỷ thì lá rụng phân huỷ rất chậm, chất đống (biên tập nhớ). Chữ cho trẻ nói "những sinh vật rất nhỏ", không nói nấm, vi khuẩn (để dành *Nấm*).
-note: SK-063 (22/11), mới, thay `weather_is_climate` ở câu q6 bài mười (*Sự sống trong đất*). Dạy ở bài mười: ý chính ba, ô "Humus", giỏ Chơi "Rotting things" (SK-079, 29/11: bẫy "Never alive" đã bỏ theo luật giỏ); câu q6 gắn key (Na nói đúng: "Without soil life, dead leaves would just pile up."), suy luận ngược không có ở ô Học. Nháp AI 22/11/2026.
+note: SK-140 (08/12): chữ giữ; ô cuối bài 10 nay nói "Soil life makes dead leaves rot into dark soil", tên "humus" đứng sau lời tả "dark soil". SK-063 (22/11), mới, thay `weather_is_climate` ở câu q6 bài mười (*Sự sống trong đất*). Dạy ở bài mười: ý chính ba, ô "Humus", giỏ Chơi "Rotting things" (SK-079, 29/11: bẫy "Never alive" đã bỏ theo luật giỏ); câu q6 gắn key (Na nói đúng: "Without soil life, dead leaves would just pile up."), suy luận ngược không có ở ô Học. Nháp AI 22/11/2026.
 
 ### soil_goes_down_forever
 id: c840c6cd-e6f7-4564-8dde-7b4849136f73
@@ -210,7 +210,7 @@ statement.en: Dig down, and you will find only soil.
 statement.vi: Đào xuống bao sâu cũng chỉ gặp đất.
 correction.en: Soil is a thin layer. Below it are broken rock and then bedrock.
 correction.vi: Đất chỉ là một lớp mỏng. Bên dưới là đá vụn, rồi tới đá gốc.
-note: SK-063 (22/11), mới, bài mười hai *Dưới lớp đất là gì?* (bài `extension`). Dạy ở bài mười hai: ý chính hai, ba, bốn ô Học, kệ Chơi (nơi đất bị cắt ra đều thấy đá bên dưới); câu q6 gắn key (Na chưa đúng: "Under our garden, there is soil all the way down."). Không trùng `inside_is_lava` (*Bên trong Trái Đất*: dưới đất là biển dung nham). Kinh nghiệm phổ thông. Nháp AI 22/11/2026.
+note: SK-063 (22/11), mới, bài mười hai *Dưới lớp đất là gì?* (bài `extension`). Dạy ở bài mười hai (SK-140, 08/12): ô Đá gốc (câu chính "khối đá rắn dưới tất cả", ví dụ hai "đất mỏng như lớp kem trên bánh"), ý chính ba, Chơi `stack` (bốn tầng, đá gốc dưới cùng); câu q6 gắn key (Na chưa đúng: "Under our garden, there is soil all the way down."). Không trùng `inside_is_lava` (*Bên trong Trái Đất*: dưới đất là biển dung nham). Kinh nghiệm phổ thông. Nháp AI 22/11/2026.
 
 ### crust_same_thickness
 id: 35bc4e18-c3ca-42f6-b76b-f6e4001b4e8e
@@ -219,7 +219,7 @@ statement.vi: Vỏ Trái Đất ở đâu cũng dày như nhau.
 correction.en: Crust under land is thicker than crust under the sea.
 correction.vi: Vỏ dưới đất liền dày hơn vỏ dưới đáy biển.
 > [CẦN KIỂM] Vỏ dày khoảng năm tới mười ki-lô-mét dưới đáy biển, ba mươi tới bảy mươi ki-lô-mét dưới lục địa (SK-063 khuyến nghị 5); chữ cho trẻ không đưa số.
-note: SK-063 (22/11), mới, bài mười ba *Vỏ Trái Đất: lớp đá dưới chân em* (bài `extension`). Dạy ở bài mười ba: ý chính hai, ô "Thick and thin", kệ Chơi, câu q3, q4; câu q6 gắn key (Na nói đúng: "From a ship at sea, the mantle is closer."), tình huống mới (khoan tới lớp manti). Không dùng lại `inside_is_lava` (khuyến nghị 5). Nháp AI 22/11/2026.
+note: SK-063 (22/11), mới, bài mười ba *Vỏ Trái Đất: lớp đá dưới chân em* (bài `extension`). Dạy ở bài mười ba (SK-140, 08/12): ý chính hai, ô "Thick and thin" (ví dụ hai so sánh "rễ núi"), ô "Thin as an eggshell" (ví dụ ba "but is it thin everywhere?" là câu hỏi dẫn), Chơi `axis`, câu q3, q4; câu q6 gắn key (Na nói đúng: "From a ship at sea, the mantle is closer."), tình huống mới (khoan tới lớp manti). Không dùng lại `inside_is_lava` (khuyến nghị 5). Nháp AI 22/11/2026.
 
 ### cannot_know_core
 id: 5d7500d5-42ca-4685-88f3-0155f0524d22
@@ -228,7 +228,7 @@ statement.vi: Chưa ai xuống tới nhân Trái Đất, nên ta chẳng biết 
 correction.en: Earthquake waves travel through Earth. They tell scientists what the core is like.
 correction.vi: Sóng động đất đi xuyên qua Trái Đất, cho nhà khoa học biết nhân ra sao.
 > [CẦN KIỂM] Một loại sóng động đất (sóng ngang) không đi qua chất lỏng, nên không qua được nhân ngoài; nhờ đó nhà khoa học biết nhân ngoài lỏng (biên tập nhớ).
-note: SK-063 (22/11), mới, bài mười bốn *Xuống tới lõi Trái Đất* (bài `extension`, bài cuối chủ đề). Dạy ở bài mười bốn: ý chính ba, ô "Earthquake waves", nhóm "A clue we use" của kệ Chơi, câu q3; câu q6 gắn key (Na chưa đúng: "Nobody has visited the core, so we know nothing about it."). Ý về cách khoa học biết (bằng chứng gián tiếp). Nháp AI 22/11/2026.
+note: SK-063 (22/11), mới, bài mười bốn *Xuống tới lõi Trái Đất* (bài `extension`, bài cuối chủ đề). Dạy ở bài mười bốn (SK-140, 08/12): ý chính ba, ô "Earthquake waves" (ví dụ một so sánh "gõ quả dưa để nghe bên trong"; ô là câu trả lời cho câu hỏi trục "How do we know what is inside Earth?"), câu q3 (nhóm "manh mối" của kệ Chơi cũ đã bỏ ở SK-117); câu q6 gắn key (Na chưa đúng: "Nobody has visited the core, so we know nothing about it."). Ý về cách khoa học biết (bằng chứng gián tiếp). Nháp AI 22/11/2026.
 
 ## Lộ trình
 
@@ -274,6 +274,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Chơi: 2 giỏ Thấm nước · Không thấm nước, 8 thẻ (bậc 2).
+> SK-139 (08/12): trục "Does water go into every rock?"; ô cuối "Impermeable" trả lời; bậc, Chơi, `q5`, `q6` giữ.
 
 ### 06-da-bi-bao-mon-theo-thoi-gian
 thinking_tool: cluster
@@ -282,6 +283,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Chơi: 3 giỏ cùng lúc Nước · Gió · Cây, 6 thẻ (bậc 2). Cùng dãy Quiz với bài 5.
+> SK-139 (08/12): trục "Can we slow down soil and rock washing away?"; ô cuối "Slowing it down" trả lời; chỗ nối *Thời tiết* 05 ở ví dụ ba ô Xói mòn; bậc, Chơi, `q5`, `q6` giữ.
 
 ### 07-hoa-thach-hinh-thanh-the-nao
 thinking_tool: cluster
@@ -290,6 +292,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Chơi: 3 giỏ cùng lúc Hoá thành đá · Dấu in · Trong hổ phách, 6 thẻ (bậc 2). Câu 4 OS.
+> SK-139 (08/12): trục "In what ways can a living thing become a fossil?"; ô cuối "In amber" trả lời ("three ways"); từ vựng core còn sediment, imprint, amber (bỏ decay, minerals; vòng 2 08/12 bỏ thêm khối `resin`, chữ nói "sticky sap from a tree"); q4 `version` 3, khoá thẻ và thứ tự giữ; bậc, Chơi, `q5`, `q6` giữ.
 
 ### 08-dat-gom-nhung-gi
 thinking_tool: cluster
@@ -298,6 +301,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Chơi: 3 giỏ cùng lúc Mảnh đá · Chất hữu cơ · Nước, 6 thẻ (bậc 2).
+> SK-140 (08/12): trục "What is hiding in a handful of soil?"; ô cuối "Spaces" (khe hở giữ khí và nước) trả lời; ý chính khớp ô [2,3,4]; từ vựng bốn khối core soil, silt, organic matter, clay (bỏ `prediction`); w2 không dùng chữ "weathering"; Chơi, `q5`, `q6`, bậc giữ.
 
 ### 09-cac-loai-dat-o-viet-nam
 thinking_tool: cluster
@@ -306,6 +310,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Chơi: 3 giỏ cùng lúc Đất phù sa · Đất đỏ ba-dan · Đất cát, 6 thẻ (bậc 2). Cùng dãy Quiz với bài 8.
+> SK-140 (08/12): trục "How do soils differ from place to place?"; ô cuối "Dark soil" (nhãn đổi từ "Black soil") trả lời; ý chính khớp ô [1,2,4]; core sandy soil, alluvial soil, red soil, extra silt (bỏ `texture`, `loam`); chữ "delta" đổi "plain"; Chơi, `q5`, `q6`, bậc giữ.
 
 ### 10-the-nao-la-dat-tot
 thinking_tool: cluster
@@ -314,6 +319,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Chơi: 3 giỏ cùng lúc Con vật đào đất · Rễ cây · Thứ đang mục, 6 thẻ (bậc 2). Cùng dãy Quiz với bài 9.
+> SK-140 (08/12): trục "What lives in soil, and what does it do?"; ô cuối "Humus" trả lời; ý chính khớp ô [1,2,4]; core earthworm, tunnel, humus, extra organic matter (ôn bài 8; bỏ `nutrient`); `explore` 3, q1 3; Chơi, `q5`, `q6`, bậc giữ.
 
 ### 11-nuoc-tham-qua-dat-nao-nhanh-hon
 thinking_tool: cluster
@@ -322,6 +328,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > Chơi: 3 giỏ cùng lúc Hai bên giống nhau · Thứ được thay đổi · Thứ cần đo, 6 thẻ (bậc 2). Câu 4 biểu đồ cột.
+> SK-140 (08/12): trục "How can we be sure which soil is fastest?"; ô cuối "Do it better" trả lời; ý chính khớp ô [1,2,3]; ô Học còn 3 ví dụ (bỏ ví dụ an toàn, G3); q4 biểu đồ giữ nguyên; Chơi, `q5`, `q6`, bậc giữ.
 
 ### 12-duoi-lop-dat-la-gi
 thinking_tool: layer
@@ -330,6 +337,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > SK-117 lô 5: `stack` bốn tầng **không nhãn tầng**, có nền, bốn thẻ mang tên lớp: đất mặt → lớp đất dưới → đá vụn → đá gốc (bậc 2). Lệch Bảng rà: Bảng rà ghi "có nhãn" ở dòng đích (bậc 3) nhưng ở bảng tổng và lời giao ghi "không nhãn, bậc 2"; theo lời giao, không nhãn tầng (khỏi lộ đáp án).
+> SK-140 (08/12, content-editor J): viết lại chữ bài 12 theo K1–K16 (trục "What is under the soil, all the way down?", ô đầu mở bằng khu vườn, ví dụ ≤ 3 mỗi ô, so sánh "kem trên bánh"); `play`, `q5`, `q6`, `tier` và đường bậc giữ nguyên.
 
 ### 13-vo-trai-dat
 thinking_tool: spectrum
@@ -338,6 +346,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > SK-117 lô 5: `axis` vỏ mỏng → vỏ dày, **không số đo** (nên bậc 2), ba thẻ ảnh chụp: đại dương sâu xa bờ → đồng cỏ phẳng rộng → dãy núi cao phủ tuyết. Như Bảng rà.
+> SK-140 (08/12, content-editor J): viết lại chữ bài 13 (trục hai vế "How thick is Earth's crust, and can people get through it?"; ô đầu chỉ nhắc mô hình quả trứng, đào sâu vỏ dày mỏng và hố khoan sâu nhất, G4 với *Bề mặt Trái Đất* 03); `play`, `q5`, `q6`, `tier` giữ nguyên.
 
 ### 14-xuong-toi-loi-trai-dat
 thinking_tool: layer
@@ -347,8 +356,11 @@ q6: true_false
 tier: 4
 capstone: true
 > SK-117 lô 5: `stack` ráp hình lớn năm tầng không nhãn, có nền, từ mặt đất tới tâm (đất · vỏ · manti · nhân ngoài · nhân trong), thẻ lấy từ bài 12, 14 và *Bên trong Trái Đất* (bậc 4, bài cuối). Câu q5 trước là `order_sequence` cùng thứ tự, cùng ảnh với Chơi; đổi 06/12 (lượt 10) sang `fill_blank_bank` hỏi vật liệu lớp manti, DOK 2 giữ.
+> SK-140 (08/12, content-editor J): bài cuối giữ vai trò trả lời Câu hỏi lớn: viết lại chữ bài 14 (trục "How do we know what is inside Earth?", ô đầu chỉ nhắc mô hình quả trứng, đào sâu nhân hai phần và sóng động đất, G4 với *Bề mặt Trái Đất* 03; Chơi `stack` năm tầng, format và đáp án mọi câu Quiz giữ). Đề xuất → G (phần chung): Câu hỏi lớn của chủ đề không cần đổi chữ.
 
 ## Ghi chú
+
+> SK-139 (08/12, content-editor G, bài 01–04): viết lại chữ cả bốn bài theo K1–K16, mỗi bài một câu hỏi trục. Bỏ khỏi bài dạy: `cliff` (bài 01, chỉ còn là chữ thường), `property` (bài 03, ô bốn đổi thành "Ways to group"), igneous, sedimentary, metamorphic (bài 04; bài 07 vẫn dạy `sediment`). Thêm `magma` (bài 04). Bài 03 còn hai thẻ từ mới (hardness, scratch). Bảng "Tên gọi" và "Kế hoạch từng bài" cũ bên dưới còn nhắc các từ đã bỏ; → pm cân nhắc cập nhật. Câu mở "dưới lớp đất là gì" đã bỏ khỏi bài 01 → J (bài 12). Tên mẫu đá (granite, pumice, basalt, sandstone, slate, chalk, marble, limestone, soapstone) đề xuất pm chấp nhận như tên sinh vật có ảnh.
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-039 bước 1, ngày 11/11/2026. File này là bản kế hoạch chung cho ba người soạn song song (bài 1 đến 5, 6 đến 10, 11 đến 15). Mọi dòng `id:` để trống; phiên chính chạy `ids` cho file này trước, rồi bài 1 tới bài 15 theo thứ tự.
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (mục này máy bỏ qua, không đọc thành tiếng). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
@@ -506,16 +518,26 @@ Mười bốn câu Đúng, mười bốn câu Sai; mỗi bài đúng một câu 
 
 | Bài | Core | Extra | Ghi chú |
 | --- | --- | --- | --- |
-| 1 | rock, material, natural | quarry, cliff | bỏ `concrete` |
-| 4 | form, pressure, heat | igneous rock, sedimentary rock, metamorphic rock | tên ba nhóm đá chỉ là từ đọc thêm (khuyến nghị 4) |
-| 7 | sediment, decay, imprint, amber | fossil, pressure, resin, minerals | `amber` từ bài 9 cũ; `minerals` · "chất khoáng" |
-| 9 | alluvial soil, red soil, sandy soil | texture, loam | giữ; sửa hai câu ví dụ |
-| 10 | earthworm, tunnel, humus | nutrient | bỏ `climate`, `weather`, `compost` |
+> **Cập nhật 08/12 (SK-139, SK-140, content-editor vòng 2): bảng dưới là bộ từ vựng hiện tại của cả 14 bài, lấy từ khối `## Từ vựng` và `term_keys` từng bài.** Từ đã bỏ so với bản trước: `cliff` (bài 1), `property` (bài 3), `igneous_rock`, `sedimentary_rock`, `metamorphic_rock` (bài 4), `decay`, `minerals`, `resin` (bài 7; `resin` bỏ ở vòng 2, chữ nói "sticky sap from a tree"), `prediction` (bài 8), `texture`, `loam` (bài 9), `nutrient` (bài 10). Từ thêm: `magma` (bài 4), `silt` (bài 9), `organic_matter` (bài 10).
+
+| Bài | Core | Extra | Ghi chú |
+| --- | --- | --- | --- |
+| 1 | rock, material, natural | quarry | bỏ `concrete`, `cliff` |
+| 2 | compare, grain, magnifying glass | granite, pumice | tên mẫu đá có ảnh, pm nhận (K14) |
+| 3 | hardness, scratch | chalk, marble | bỏ `property`; hai từ core |
+| 4 | form, pressure, heat | magma | bỏ tên ba nhóm đá (igneous, sedimentary, metamorphic) |
+| 5 | permeable, impermeable, sandstone | slate, bubble | |
+| 6 | weathering, erosion, crack | cave | |
+| 7 | sediment, imprint, amber | fossil, pressure | bỏ `decay` (thành "rot"), `minerals`, `resin`; `fossil` ôn *Khủng long* 03, `pressure` ôn bài 4 |
+| 8 | soil, silt, organic matter, clay | (không) | bỏ `prediction`; `clay` ôn |
+| 9 | alluvial soil, red soil, sandy soil | silt | bỏ `texture`, `loam`; `silt` ôn bài 8 |
+| 10 | earthworm, tunnel, humus | organic matter | bỏ `nutrient`; `organic matter` ôn bài 8 |
+| 11 | fair test, measure, result | permeable, data | `permeable` ôn bài 5 |
 | 12 | topsoil, subsoil, bedrock | layer, humus | `layer` ôn *Bên trong Trái Đất*, `humus` ôn bài 10 |
 | 13 | ocean floor, thick, thin, drill | crust | `crust` ôn *Bên trong Trái Đất* |
-| 14 | outer core, inner core, liquid, solid | earthquake, metal | `earthquake` ôn *Động đất và sóng thần* |
+| 14 | outer core, inner core, liquid, solid | earthquake, metal | `earthquake` ôn *Động đất và sóng thần*; K14 máy 4 / thật 3 vì nhãn ô `earthquake waves` (pm nhận 08/12) |
 
-- Luật cũ giữ: câu EN của bài n chỉ dùng thêm từ của bài 1 tới n (ngoài Starters, Movers và chủ đề trước). SK-063: bỏ chữ "geologists" ở ví dụ bốn ô Slowing it down bài 6 (từ `geologist` thuộc bài lưu kho); bài 7 thêm từ `minerals` vì không còn bài nào dạy "mineral".
+- Luật cũ giữ: câu EN của bài n chỉ dùng thêm từ của bài 1 tới n (ngoài Starters, Movers và chủ đề trước). SK-063: bỏ chữ "geologists" ở ví dụ bốn ô Slowing it down bài 6 (từ `geologist` thuộc bài lưu kho). SK-139 (08/12): bài 7 không còn dạy `minerals`, chữ cho trẻ không nói "chất khoáng".
 
 #### Tên gọi bổ sung
 
@@ -529,8 +551,11 @@ Mười bốn câu Đúng, mười bốn câu Sai; mỗi bài đúng một câu 
 | đáy đại dương · dày · mỏng · khoan | ocean floor · thick · thin · drill | đáy đại dương · dày · mỏng · khoan | |
 | nhân ngoài · nhân trong · lõi | outer core · inner core · core | nhân ngoài · nhân trong · nhân Trái Đất (tên bài 14: "lõi Trái Đất") | Bài 14 nối "lõi, tức nhân" ở Mục tiêu và ô một; Còn mở 1 mới |
 | chất lỏng · chất rắn · kim loại | liquid · solid · metal | chất lỏng · chất rắn · kim loại | Discoverer #9 dạy thể chất kỹ hơn |
-| đất đen | black soil | đất đen | bài 9, ví dụ thế giới |
-| chất khoáng | minerals | chất khoáng | bài 7 (bảng cũ: chỉ ở bài 9 cũ) |
+| đất sẫm màu | dark soil | đất sẫm màu | bài 9, ví dụ thế giới; **đổi 08/12 (SK-140)** từ "black soil" · "đất đen"; nhãn ô, không là từ vựng |
+| nhựa cây | sap (from a tree) | nhựa cây dính | **08/12 (SK-139 vòng 2)**: bài 7 chữ nói "sticky sap from a tree", không dạy `resin`; bài 8 w1 còn nhãn "tree resin" (nhãn đáp án, không in đậm) |
+| ~~chất khoáng~~ | ~~minerals~~ | | **Bỏ khỏi bài 7 (SK-139)**; chữ cho trẻ không nói "chất khoáng" |
+| mác-ma | magma | mác-ma | bài 4 (extra), thay cho tên ba nhóm đá |
+| bùn mịn · chất hữu cơ | silt · organic matter | bùn mịn · chất hữu cơ | core bài 8; ôn ở bài 9 (extra `silt`), bài 10 (extra `organic matter`) |
 
 #### Không lặp, kế thừa (G4, khuyến nghị 9)
 
@@ -626,6 +651,8 @@ Tên bài, slug và thứ tự theo `content/syllabus.json`; không đổi. Ngư
 
 ### Kế hoạch từng bài
 
+> **Bộ từ vựng hiện tại (08/12): xem bảng "Từ vựng bài mới, bài sửa" ở mục SK-062, SK-063; các dòng "Từ vựng:" trong từng bài dưới đây còn nhắc `property`, `decay`, `minerals`, `resin`, `prediction`, `texture`, `loam`, `nutrient`, `cliff`, tên ba nhóm đá: đã bỏ, đừng soạn theo.**
+>
 > **Bản cũ 11/11, đánh số 15 bài.** Kế hoạch bài mới và bài sửa ở mục "SK-062, SK-063" phía trên; kế hoạch của bài 2, 5, 6 (bài 7 cũ), 8 (bài 11 cũ), 11 (bài 14 cũ) và năm bài lưu kho vẫn đọc ở đây.
 
 Mỗi bài theo đúng khung dưới đây: Khởi động hai tới ba câu; Học một `explore_groups` bốn ô và một `word_list`; Chơi một `build_tray` *(SK-078 bỏ khay; SK-079, 29/11: bài 1, 2, 4, 6, 7, 8, 9, 10, 11 đã đổi sang `sort_into_groups`, xem mục "Phần Chơi" dưới; các dòng "Chơi:" của từng bài dưới đây là kế hoạch khay cũ, giữ để tra)*; Quiz sáu câu theo khuôn Quiz chung dưới đây (bảng "Vị trí đáp án" cũ hết hiệu lực 15/11, SK-047); Từ vựng; Thưởng một thẻ. Câu EN trong mục này là bản đề xuất: người soạn được sửa chữ, nhưng **giữ ý**, vì bài sau ôn đúng ý này (bảng Khởi động). Ô Học là gợi ý tên và ví dụ; người soạn chốt câu và ví dụ (mỗi ô tối đa bốn ví dụ).
@@ -875,7 +902,7 @@ Mỗi bài theo đúng khung dưới đây: Khởi động hai tới ba câu; H�
 
 ### Từ vựng cả chủ đề
 
-> Bản cũ 11/11 (15 bài). Từ vựng bài mới, bài sửa: mục "SK-062, SK-063" phía trên.
+> Bản cũ 11/11 (15 bài). **Bộ từ vựng hiện tại của 14 bài: bảng "Từ vựng bài mới, bài sửa" ở mục "SK-062, SK-063" phía trên (cập nhật 08/12); bảng dưới và bảng "Tên gọi thống nhất" còn các từ đã bỏ (`property`, `decay`, `minerals`, `resin`, `prediction`, `texture`, `loam`, `nutrient`, `cliff`), chỉ để tra lịch sử.**
 
 Mỗi bài ba từ `core` (chỉ ba từ này vào `word_list`), một tới hai từ `extra`; tổng bốn tới năm từ. Key từ vựng là từ EN viết thường, dấu cách thành `_`.
 

@@ -246,17 +246,9 @@
       "same_as": "q5.q5_hot",
       "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
     },
-    "vocab.igneous_rock": {
-      "same_as": "vocab.granite",
-      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
-    },
-    "vocab.sedimentary_rock": {
-      "same_as": "tray.tray_sandstone",
-      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
-    },
-    "vocab.metamorphic_rock": {
-      "same_as": "vocab.marble",
-      "lesson": "da-va-dat/da-nao-cung-hon"
+    "vocab.magma": {
+      "same_as": "q4.q4_underground",
+      "lesson": "be-mat-trai-dat/nui-lua"
     },
     "reward.marble_card": {
       "source": "Wikimedia Commons",

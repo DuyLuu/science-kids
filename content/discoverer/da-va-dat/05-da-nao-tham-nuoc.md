@@ -25,12 +25,15 @@ vi: Em xếp được đá vào nhóm thấm nước và không thấm nước.
 ## Ý chính
 1.en: Drop water on a rock and watch closely.
 1.vi: Em nhỏ nước lên hòn đá rồi quan sát thật kỹ.
-2.en: A permeable rock lets water soak in.
-2.vi: Đá thấm nước cho nước thấm vào bên trong.
-3.en: An impermeable rock keeps water out.
-3.vi: Đá không thấm nước không cho nước đi vào.
-> Giữ nguyên chữ của `_topic.md`. Đi từ cụ thể (cách thử) tới trừu tượng (hai nhóm đá theo một tính chất).
+2.en: Some rocks let water soak in. We call them permeable.
+2.vi: Có loại đá cho nước thấm vào. Ta gọi đó là đá thấm nước.
+3.en: Some rocks keep water out. We call them impermeable.
+3.vi: Có loại đá giữ nước ở bên ngoài. Ta gọi đó là đá không thấm nước.
+> SK-139 (08/12, content-editor H): ý 2 và 3 viết lại theo khuôn "tả trước, tên sau" (K8); ý 1 giữ. Ghép ý chính vẫn [1,2,4] (ý 1 ↔ ô Thử nhỏ nước, ý 2 ↔ ô Thấm nước, ý 3 ↔ ô Không thấm nước); ô Bọt khí không ghép ý chính.
+> K1–K16 (SK-139, 08/12): bậc viết lại chữ (tự chấm trước: trượt K3, K4, K5, K8, K10 nhẹ, K12, K13 nhẹ, K14 nhẹ, K15 (bốn ví dụ mỗi ô); sau: 0/16). Giữ nhãn ô, thứ tự và khoá ô, Chơi, ảnh, đáp án, lựa chọn, từ vựng. K3/K8: ô và ý chính tả ý trước ("Some rocks let water soak in."), tên "permeable", "impermeable" đứng sau. K4: hai so sánh quen, bọt biển (ô Thấm nước, ô Bọt khí: khe nhỏ, bọt khí) và áo mưa (ô Không thấm nước). K5: trục ở dưới `## Học`, ví dụ ba ô một là câu hỏi dẫn ("does the water go in?"), ô cuối "No! Some rocks keep water out." trả lời. K10: q4 "tiny gaps" nay có ở ô Thấm nước; q3 "marble and slate" ở ô Không thấm nước. K12: gợi ý q4, q5 trỏ bọt biển thay vì gọi tên ô. K13: giải thích q3, q4, q5 có "so", "like". K14 tay = 3 (permeable, impermeable, bubble); `sandstone`, `slate`, `chalk`, `marble`, `granite` đã gặp ở bài 02, 03, 04; `dropper` là tên dụng cụ có ảnh (ví dụ ô một, đáp án q1), không in đậm, không khối từ vựng; nếu máy đếm thành 4 thì pm nhận ở mức bài. K15: ≤ 3 ví dụ mỗi ô. K16: không số.
+> Soát K5, K8, K10, K13: K5 đạt (trục, câu hỏi dẫn, ô cuối trả lời "không phải đá nào cũng thấm"); K8 đạt (che "permeable" còn "Some rocks let water soak in."; không "X is called Y"); K10 đạt (mọi chữ đáp án có ở ô Học; Khởi động trỏ bài 02, 03, 04); K13 đạt (q1–q6 có "so", "like", "but" hoặc nói đủ đáp án).
 > [CẦN KIỂM] Sa thạch, đá phấn có rất nhiều khe rỗng nhỏ nối với nhau nên nước đi vào được; đá cẩm thạch, đá phiến, đá hoa cương gần như không thấm (ghi chú `rocks_never_soak_water` ở `_topic.md`).
+> [CẦN KIỂM] So sánh mới: sa thạch có khe nhỏ như miếng bọt biển (giống ở điểm "có khe cho nước vào"; đá không mềm, không bóp được); thả bọt biển vào nước cũng nổi bọt khí; đá không thấm giữ nước ở ngoài như áo mưa (giống ở điểm "nước trượt đi, không vào").
 
 ## Khởi động
 
@@ -54,13 +57,13 @@ image.alt.en: A fingernail scratching a white rock
 image.alt.vi: Móng tay cào lên hòn đá trắng
 hint.en: Remember the Hard rocks picture in lesson three.
 hint.vi: Em nhớ lại ô Đá cứng ở bài ba nhé.
-explanation_correct.en: Diamond is so hard that it can cut glass.
-explanation_correct.vi: Kim cương cứng tới mức cắt được kính.
+explanation_correct.en: Diamond is harder than granite and soapstone.
+explanation_correct.vi: Kim cương cứng hơn cả đá hoa cương và đá xà phòng.
 explanation_wrong.en: Diamond is the hardest thing in nature.
 explanation_wrong.vi: Kim cương là thứ cứng nhất trong tự nhiên.
 > Hai lựa chọn sai là hai mẫu đá của bài ba: đá hoa cương (cứng, "cào không xước", nên có sức hút mạnh), đá xà phòng (mềm). Không dùng mẫu đá phấn, đá cẩm thạch, sa thạch, đá phiến: bốn mẫu này đã có vai ở câu q3, q6 bài này. Ba ảnh cùng nền kem; `alt` chỉ tả màu, hình dáng. Chuỗi VI không còn "Mohs".
 > Gợi ý trỏ ô Đá cứng (câu của ô nói "đá cứng không bị xước"; kim cương chỉ là một ví dụ trong bốn), như gợi ý cũ trỏ ô Thang Mohs. Nếu tester thấy gần đáp án thì đổi thành "Think of what can cut glass." · "Em nghĩ xem thứ gì cắt được kính nhé."
-> [CẦN KIỂM] Kim cương cắt được kính (biên tập nhớ).
+> SK-139 (08/12): giải thích khi đúng bỏ "cắt được kính" (bài 03 không nói; K10) và đổi thành so sánh với hai hòn đá trong câu (K13). Câu hỏi dựa ví dụ ba ô Đá cứng của bài 03 ("diamond is the hardest thing in nature") → G: giữ ví dụ đó khi sửa bài 03 (đã ghi ở Thảo luận). `version` giữ 2 (chỉ đổi chữ giải thích, cùng nghĩa).
 
 #### option w1_granite
 correct: false
@@ -165,13 +168,15 @@ image.alt.vi: Hàng cây nghiêng trong gió mạnh
 
 ## Học
 
-> Bốn ô, theo kế hoạch bài năm ở `_topic.md`: thử nhỏ nước (ý chính một), thấm nước (ý chính hai), bọt khí (ý chính hai, dấu hiệu thứ hai), không thấm nước (ý chính ba).
+> Câu hỏi trục: Does water go into every rock? · Nước có thấm vào mọi hòn đá không?
+> SK-139 (08/12): trục mới. Ô cuối "Impermeable" mở bằng "No!" và trả lời; ví dụ ba ô một ("does the water go in?") là câu hỏi dẫn.
+> Bốn ô, theo kế hoạch bài năm ở `_topic.md`: thử nhỏ nước (ý chính một), thấm nước (ý chính hai), bọt khí (dấu hiệu thứ hai của đá thấm nước), không thấm nước (ý chính ba). Ba ô đầu mở bằng cảnh bé làm được; tên "permeable", "impermeable" chỉ có ở nhãn ô và ý chính (sau lời tả).
 > Cả bốn ô là hình tự vẽ của bộ "Bàn tay thử đá" (gốc ở bài ba, `explore_scratch`): cùng nét, cùng cỡ tay, nền kem trơn, không viền đen, không vẽ nét mặt. Hòn đá trong hình vẽ theo màu của ảnh Bộ mẫu đá (sa thạch vàng nâu có vân, đá phấn trắng, đá cẩm thạch trắng vân xám, đá phiến xám sẫm, đá hoa cương xám lốm đốm), để bé nhận ra.
 
 ### explore
 id: bc8209ff-230b-43d3-87f7-7dc18cb1a567
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -187,68 +192,65 @@ image.alt.en: A dropper over a rock
 image.alt.vi: Ống nhỏ giọt phía trên hòn đá
 examples.1.en: use a dropper
 examples.1.vi: dùng ống nhỏ giọt
-examples.2.en: drop clean water on the rock
-examples.2.vi: nhỏ nước sạch lên hòn đá
-examples.3.en: wait a little while
-examples.3.vi: chờ một lúc
-examples.4.en: look closely at the drop
-examples.4.vi: nhìn thật kỹ giọt nước
+examples.2.en: wait a little while
+examples.2.vi: chờ một lúc
+examples.3.en: does the water go in?
+examples.3.vi: nước có thấm vào đá không?
+> SK-139 (08/12): ba ví dụ (trước bốn, K15); ví dụ ba là câu hỏi dẫn (K5, VI cũng là câu hỏi). Bỏ "drop clean water", "look closely" (trùng câu chính).
 
 #### group explore_permeable
 label.en: Permeable
 label.vi: Thấm nước
 color: cham
-sentence.en: A permeable rock lets water soak in.
-sentence.vi: Đá thấm nước cho nước thấm vào bên trong.
+sentence.en: Some rocks let water soak in.
+sentence.vi: Có loại đá cho nước thấm vào.
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một hòn sa thạch màu vàng nâu có vân sọc, trên mặt có một vết ướt sẫm màu loang rộng ở chỗ giọt nước vừa rơi, không còn giọt nước đọng; ống nhỏ giọt ở phía trên; nền kem trơn; không có chữ. Từ `permeable` và câu q2 (thẻ đúng) dùng lại hình này.
 image.alt.en: Water soaking into a rock
 image.alt.vi: Nước thấm vào hòn đá
-examples.1.en: sandstone
-examples.1.vi: sa thạch
-examples.2.en: chalk
-examples.2.vi: đá phấn
+examples.1.en: like a sponge, it has tiny gaps
+examples.1.vi: như miếng bọt biển, đá có những khe nhỏ
+examples.2.en: sandstone and chalk
+examples.2.vi: sa thạch và đá phấn
 examples.3.en: the drop disappears
 examples.3.vi: giọt nước biến mất
-examples.4.en: a wet patch spreads
-examples.4.vi: vết ướt loang rộng
-> Ô dạy đúng ý mà bài sáu câu w1 (đá nào cho nước thấm vào: sa thạch) và bài mười bốn câu w2 ("Some rocks let water soak in.") ôn lại.
-> [CẦN KIỂM] Vết ướt loang rộng là dấu hiệu nước thấm vào đá, khác với giọt nước đọng tròn trên đá không thấm (`_topic.md` mục Còn chưa chắc). Nếu chuyên môn không đồng ý thì ví dụ bốn và nhóm thứ ba của phần Chơi đổi sang dấu hiệu khác.
+> Ô dạy đúng ý mà bài sáu câu w1 (đá nào cho nước thấm vào: đá phấn) và bài mười bốn câu w2 ("Some rocks let water soak in.") ôn lại.
+> SK-139 (08/12): ba ví dụ (trước bốn, K15). K3: câu chính tả ý, tên ở nhãn ô và ý chính hai. K4: so sánh bọt biển (ví dụ một) nói "khe nhỏ" cho q4. Bỏ ví dụ bốn "a wet patch spreads": ảnh ô và thẻ Chơi vẫn cho thấy vết ướt loang; bé đọc kết quả từ hình (ví dụ ba "the drop disappears" là chữ của đáp án q4). Ghi → designer: ảnh ô và Chơi giữ, không đổi.
+> [CẦN KIỂM] Vết ướt loang rộng là dấu hiệu nước thấm vào đá, khác với giọt nước đọng tròn trên đá không thấm (`_topic.md` mục Còn chưa chắc). Nếu chuyên môn không đồng ý thì nhóm thứ ba của phần Chơi đổi sang dấu hiệu khác.
 
 #### group explore_bubbles
 label.en: Bubbles
 label.vi: Bọt khí
 color: vang_hoe
-sentence.en: In water, a permeable rock keeps giving off bubbles.
-sentence.vi: Đá thấm nước thả vào cốc, bọt khí cứ nổi lên mãi.
+sentence.en: Some rocks in water keep giving off bubbles.
+sentence.vi: Thả vào cốc nước, có loại đá cứ nổi bọt khí mãi.
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một cốc nhựa trong đựng nước, dưới đáy là hòn sa thạch vàng nâu, một chuỗi dài bọt khí nhỏ nổi lên từ hòn đá tới mặt nước; vẽ ngang tầm cốc; nền kem trơn; không có tay, không có chữ, không có vạch số trên cốc. Từ `bubble` dùng lại hình này.
 image.alt.en: Bubbles rising from a rock in water
 image.alt.vi: Bọt khí nổi lên từ hòn đá trong nước
-examples.1.en: bubbles rise for a long time
-examples.1.vi: bọt khí nổi lên rất lâu
-examples.2.en: water pushes the air out of the rock
-examples.2.vi: nước đẩy không khí trong đá ra ngoài
-examples.3.en: a few bubbles that stop are just outside air
-examples.3.vi: vài bọt khí rồi thôi chỉ là không khí bám ngoài mặt đá
-> Ví dụ ba theo ghi chú của Oak (vài bọt lúc đầu rồi thôi là không khí bám ngoài mặt đá); câu q5 và món bẫy `tray_granite_bubbles` dùng ý này.
-> [CẦN KIỂM] Nước thấm vào các khe rỗng của đá, đẩy không khí trong đó ra thành bọt (biên tập nhớ). An toàn: cốc nhựa, không dùng cốc thuỷ tinh.
+examples.1.en: a long line of bubbles rises
+examples.1.vi: một chuỗi bọt khí dài nổi lên
+examples.2.en: like a sponge, water pushes air out
+examples.2.vi: như bọt biển, nước đẩy khí ra
+examples.3.en: two bubbles, then none? Outside air.
+examples.3.vi: hai bọt rồi hết? Đó là khí bên ngoài.
+> SK-139 (08/12): ví dụ một và ba là chữ của đáp án q5 (chuỗi bọt dài; hai bọt rồi hết). Ví dụ hai có so sánh bọt biển (K4). Ví dụ ba theo ghi chú của Oak (vài bọt lúc đầu rồi thôi là không khí bám ngoài mặt đá); thẻ Chơi `tray_granite_bubbles` dùng ý này.
+> [CẦN KIỂM] Nước thấm vào các khe rỗng của đá, đẩy không khí trong đó ra thành bọt (biên tập nhớ); thả bọt biển vào nước cũng thấy bọt khí nổi lên. An toàn: cốc nhựa, không dùng cốc thuỷ tinh.
 
 #### group explore_impermeable
 label.en: Impermeable
 label.vi: Không thấm nước
 color: do_son
-sentence.en: An impermeable rock keeps water out.
-sentence.vi: Đá không thấm nước không cho nước đi vào.
+sentence.en: No! Some rocks keep water out.
+sentence.vi: Không! Có loại đá giữ nước ở bên ngoài.
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một hòn đá cẩm thạch trắng có vân xám, trên mặt có một giọt nước tròn căng đọng lại, mặt đá quanh giọt vẫn khô; ống nhỏ giọt ở phía trên; nền kem trơn; không có chữ. Từ `impermeable` và câu q2 (thẻ sai) dùng lại hình này.
 image.alt.en: A drop sitting on a rock
 image.alt.vi: Giọt nước đọng trên mặt đá
-examples.1.en: marble
-examples.1.vi: đá cẩm thạch
-examples.2.en: slate
-examples.2.vi: đá phiến
-examples.3.en: the drop stays round on top
-examples.3.vi: giọt nước đọng tròn trên mặt
-examples.4.en: water runs off
-examples.4.vi: nước trượt đi
+examples.1.en: marble and slate
+examples.1.vi: đá cẩm thạch và đá phiến
+examples.2.en: the drop stays round on top
+examples.2.vi: giọt nước đọng tròn trên mặt
+examples.3.en: like a raincoat, water runs off
+examples.3.vi: như áo mưa, nước trượt đi
+> SK-139 (08/12): ba ví dụ (trước bốn, K15). Ô cuối: "No!" trả lời trục (K5); ví dụ ba so sánh áo mưa (K4) và là chữ "water runs off" của đáp án q4. Chưa có ví dụ nói "không thấm hoàn toàn": ô chỉ nói đá có loại giữ nước ở ngoài.
 
 ### new_words
 id: e718d110-cd6a-45ef-b021-a712492e7cce
@@ -451,8 +453,8 @@ hint.en: Think of sandstone after the water test.
 hint.vi: Em nhớ lại sa thạch sau khi thử nhỏ nước nhé.
 explanation_correct.en: Sandstone is permeable, so water soaks into it.
 explanation_correct.vi: Sa thạch thấm nước, nên nước thấm được vào trong.
-explanation_wrong.en: A permeable rock lets water soak in.
-explanation_wrong.vi: Đá thấm nước cho nước thấm vào bên trong.
+explanation_wrong.en: Water soaks in, so the rock is permeable.
+explanation_wrong.vi: Nước thấm vào được, nên đó là đá thấm nước.
 > Câu EN không có gốc "perme-", câu VI không có chữ "thấm" (đáp án VI là "thấm nước"). Thẻ sai có sức hút: "impermeable" (chữ gần giống), "hard" (bé hay nghĩ đá cứng thì nước không vào được).
 > Ba thẻ là hình vẽ: hai hình của ô Học (thấm, không thấm; một đúng một sai, cùng là hình bé đã thấy) và hình hòn đá không vết xước của bài ba (cứng).
 #### bank q2_impermeable
@@ -494,8 +496,8 @@ image.alt.en: Many different rocks on a table
 image.alt.vi: Nhiều hòn đá khác nhau trên bàn
 hint.en: Think about the water test on each rock.
 hint.vi: Em nghĩ tới phép thử nhỏ nước trên từng hòn đá nhé.
-explanation_correct.en: Water stays on top of marble and slate.
-explanation_correct.vi: Nước đọng lại trên mặt đá cẩm thạch và đá phiến.
+explanation_correct.en: Like a raincoat, marble and slate keep water out.
+explanation_correct.vi: Đá cẩm thạch và đá phiến giữ nước ở ngoài, như áo mưa.
 explanation_wrong.en: Marble and slate are impermeable, so water stays out.
 explanation_wrong.vi: Đá cẩm thạch và đá phiến không thấm nước.
 > DOK 2: phân loại bốn mẫu đá theo tính chất thấm nước. Đá phấn là bẫy mạnh: trắng như đá cẩm thạch, và bé vừa học đá phấn mềm (bài ba) chứ chưa quen việc nó thấm nước. Hỏi nhóm "giữ nước ở ngoài" để ảnh bé đã thấy ở phần Học (sa thạch, từ `sandstone`) là lựa chọn sai, không phải đáp án.
@@ -548,10 +550,10 @@ prompt.vi: Sau khi nhỏ nước, hòn đá nào thấm nước?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": bàn tay Mai cầm ống nhỏ giọt phía trên ba hòn đá xếp hàng trên khay nhựa (một hòn trắng vân xám, một hòn vàng nâu, một tấm xám sẫm), chưa nhỏ giọt nào, các hòn đá còn khô; nền kem trơn; chỉ thấy bàn tay, không vẽ nét mặt, không có chữ.
 image.alt.en: A dropper over three dry rocks
 image.alt.vi: Ống nhỏ giọt phía trên ba hòn đá khô
-hint.en: Remember the Permeable picture.
-hint.vi: Em nhớ lại ô Thấm nước nhé.
-explanation_correct.en: The drop soaked into tiny gaps inside the rock.
-explanation_correct.vi: Giọt nước thấm vào những khe nhỏ trong hòn đá.
+hint.en: Think of a wet sponge, full of tiny gaps.
+hint.vi: Em nghĩ tới miếng bọt biển ướt, đầy khe nhỏ nhé.
+explanation_correct.en: The drop sank in through tiny gaps, like a sponge.
+explanation_correct.vi: Giọt nước chui vào những khe nhỏ, giống như bọt biển.
 explanation_wrong.en: On a permeable rock, the drop disappears.
 explanation_wrong.vi: Trên đá thấm nước, giọt nước biến mất.
 > A2 (SK-043, 14/11): câu hỏi cũ mười hai chữ (có nhân vật Mai), nay chín chữ; hình câu hỏi giữ ngữ cảnh.
@@ -596,10 +598,10 @@ prompt.vi: Thả vào cốc nước, hòn đá nào thấm nước?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": ba cốc nhựa trong đựng nước xếp hàng, bàn tay Nam đang thả một hòn đá vào cốc ở giữa, chưa có bọt khí nào; nền kem trơn; chỉ thấy bàn tay, không vẽ nét mặt, không có chữ, không có vạch số trên cốc.
 image.alt.en: A hand putting a rock into a cup of water
 image.alt.vi: Bàn tay thả hòn đá vào cốc nước
-hint.en: Remember the Bubbles picture.
-hint.vi: Em nhớ lại ô Bọt khí nhé.
-explanation_correct.en: Water going in pushes air out as bubbles.
-explanation_correct.vi: Nước đi vào đẩy không khí ra thành bọt.
+hint.en: Think of a sponge dipped in water.
+hint.vi: Em nghĩ tới miếng bọt biển nhúng vào nước nhé.
+explanation_correct.en: Water goes in, pushes air out, so bubbles rise.
+explanation_correct.vi: Nước đi vào, đẩy khí ra, nên bọt khí nổi lên.
 explanation_wrong.en: A long line of bubbles shows water soaking in.
 explanation_wrong.vi: Chuỗi bọt khí dài cho thấy nước đang thấm vào.
 > A2 (SK-043, 14/11): câu hỏi cũ mười hai chữ (có nhân vật Nam), nay chín chữ.
@@ -777,6 +779,7 @@ image.alt.vi: Nước chảy ra từ cây bơm tay của giếng khoan
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 - **Tham chiếu (SK-063):** `recall_from.lesson` trỏ `da-va-dat/da-nao-cung-hon` (w1), `da-va-dat/nhin-ky-cac-loai-da` (w2), `da-va-dat/da-sinh-ra-the-nao` (w3, bài mới: chạy `ids` cho bài bốn trước bài này, rồi `ids` bài này để điền id câu w3). Chuỗi VI không còn "Mohs".
 - **`version` (tester SK-063 N1, 22/11):** w1 lên 2 (đổi hai lựa chọn sai, gợi ý, giải thích khi sai, hình câu hỏi). w3 là câu mới, giữ 1. Câu, khối khác giữ.
+- **SK-139 (08/12, H):** `explore` 1 → 2 (câu chính ô 2, 3, 4 và ví dụ đổi nghĩa; ô 1 giữ câu chính). Quiz và Khởi động chỉ đổi chữ giải thích, gợi ý cùng nghĩa → giữ `version`. Không đổi `id:`; không khối mới. Ghép ý chính vẫn [1,2,4] (`KeyPointPicturesTests` `da-nao-tham-nuoc`, chờ ios-dev kiểm). Chạy lại `tts` cho: ý chính 2, 3; câu chính ô 2, 3, 4; ví dụ mọi ô (trừ ô 1 ví dụ một, ô 2 ví dụ hai/ba nếu clip trùng); w1 explanation_correct; q2 explanation_wrong; q3 explanation_correct; q4 hint, explanation_correct; q5 hint, explanation_correct.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Chỉ hai bọt khí từ đá hoa cương vào giỏ "Thấm nước" → thẻ trượt về kệ, hiện `feedback` "Just two bubbles, then nothing. Was that outside air?"; sai lần hai → giỏ "Không thấm nước" sáng; Vết ướt loang rộng trên sa thạch vào "Thấm nước" → thẻ vào giỏ, đọc tên giỏ; xếp hết tám thẻ → `done`, mũi tên sang Quiz. Kệ tám thẻ: ba hàng.
 - **Nhãn thẻ** (29/11 chiều viết lại, dài nhất EN "Sandstone, a bit later" bốn từ, VI "Đá hoa cương trong cốc nước" bảy tiếng): kệ ba hàng ô cao 118, nhãn tối đa hai dòng; nhờ tester xem trên iPhone 16.
 - **Số từ EN trên một màn:**

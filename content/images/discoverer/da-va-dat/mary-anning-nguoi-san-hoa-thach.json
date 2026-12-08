@@ -308,8 +308,20 @@
       "note": "A2 14/11 (designer, SK-043): trỏ sang vocab.cliff (bản cắt 4:3)."
     },
     "vocab.palaeontologist": {
-      "same_as": "palaeontologist",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hanksville-Burpee_Quarry_(26136937265).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hanksville-Burpee_Quarry_%2826136937265%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hanksville-Burpee Quarry (26136937265)",
+      "author": "BLMUtah",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Hanksville-Burpee_Quarry_(26136937265).jpg",
+      "crop": {
+        "left": 0.42,
+        "top": 0.5,
+        "width": 0.58,
+        "height": 0.5
+      },
+      "note": "Khác ý brief: ảnh chụp thật thay cho khung ba của tranh explore_forms (chưa có). Alt giữ được: «A palaeontologist digging out a fossil». Cắt bỏ phần người phía trên, chỉ còn tay. SK-139 (designer 08/12): chủ ảnh chuyển từ mục chọn ảnh Khủng long 03 sang bài lưu kho Đá và đất 10 vì Khủng long 03 đã bỏ từ (SK-134); 09, 15 (lưu kho) trỏ về đây."
     },
     "vocab.discover": {
       "same_as": "learn.explore.explore_finds"

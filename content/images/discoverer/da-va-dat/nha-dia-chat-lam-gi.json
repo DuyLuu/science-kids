@@ -80,7 +80,7 @@
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Layered_sandstone_strata_in_a_sea_cliff,_Torrey_Pines_State_Beach,_California.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Layered_sandstone_strata_in_a_sea_cliff%2C_Torrey_Pines_State_Beach%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Layered rock in a sea cliff",
+      "title": "Layered sandstone strata in a sea cliff, Torrey Pines State Beach, California",
       "author": "Z3lvs",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -182,7 +182,7 @@
     },
     "q2.q2_palaeontology": {
       "same_as": "vocab.palaeontologist",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "lesson": "da-va-dat/mary-anning-nguoi-san-hoa-thach"
     },
     "q2.q2_fieldwork": {
       "same_as": "vocab.magnifying_glass",

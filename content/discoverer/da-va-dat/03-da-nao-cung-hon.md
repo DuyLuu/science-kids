@@ -29,9 +29,12 @@ vi: Em thử được đá nào cứng, đá nào mềm.
 1.vi: Em có thể thử một hòn đá bằng cách cào lên nó.
 2.en: A soft rock scratches easily. A hard rock does not.
 2.vi: Đá mềm dễ bị cào xước. Đá cứng thì không.
-3.en: Hardness is a property we can use to group rocks.
-3.vi: Độ cứng là một tính chất giúp ta xếp nhóm các loại đá.
-> Giữ nguyên chữ của `_topic.md`. Đi từ cụ thể (cách thử) tới trừu tượng (độ cứng là một tính chất để xếp nhóm).
+3.en: We can group rocks by how hard they are. We call it hardness.
+3.vi: Ta xếp nhóm đá theo việc đá cứng tới đâu. Ta gọi mức đó là độ cứng.
+> K1–K16 (SK-139, 08/12): trước 6/16 trượt (K5, K8, K10, K13, K14, K15), bậc "viết lại chữ"; sau 0/16 (đếm tay). K1 ô một mở bằng việc bé đã làm (cào móng tay), câu chính không có thuật ngữ mới. K3, K8 ý ba tả trước ("group rocks by how hard they are"), tên "hardness" sau, che tên vẫn còn ý. K5 trục "Một vết xước giúp em xếp nhóm đá thế nào?", ô một có câu hỏi dẫn ("does it leave a scratch?"), ô cuối trả lời. K14 tay 1 (hardness); `scratch` đã gặp ở *Não bộ* 02 ("Hand scratches"); **bỏ từ vựng `property` và đổi nhãn ô Tính chất** (xem dưới); `chalk`, `marble` là tên mẫu đá có ảnh (máy tính vì là từ vựng extra và thẻ Chơi: máy dự kiến 3 gồm hardness, chalk, marble). K15 mỗi ô ≤ 3 ví dụ. K16 không số.
+> Soát K5, K8, K10, K13 (08/12): K5 đạt (ô cuối trả lời "xếp nhóm đá"); K8 đạt; K10 đạt (q1 ← ô một; q2 ← ô Đá mềm; q3 ← ô Đá cứng ví dụ ba "limestone and marble" và ô Đá mềm "chalk"; q4 ← ô Đá mềm ví dụ hai "soapstone"; q5 ← ô Đá cứng; q6 ← ô Đá mềm; w1 ← bài hai; w2 ← bài một); K13 đạt (mọi `explanation_correct` có "so"/"if"/"neither…nor"). Câu EN ≤ 10 từ đã đếm tay ở mọi `explanation_*`, `hint`, `feedback` đã đổi.
+> Ghép ý chính (đếm tay; `KeyPointPicturesTests` [1, 2, 4] giữ): ý 1 ↔ ô Thử cào (ba từ chung: scratch, test, rock); ý 2 ↔ ô Đá mềm (bốn: soft, rock, scratch, easily; ô Đá cứng ba); ý 3 ↔ ô Xếp nhóm (ba: group, rock, hard; ô Đá cứng hai).
+> Đi từ cụ thể (cách thử) tới trừu tượng (xếp nhóm đá theo độ cứng).
 > [CẦN KIỂM] Độ cứng từng loại đá so với móng tay và thìa inox (ghi chú của `all_rocks_are_hard` ở `_topic.md`): móng tay cào xước được đá phấn, đá xà phòng; thìa inox cào xước được thêm đá vôi, đá cẩm thạch; thìa không cào xước được đá hoa cương, đá ba-dan, đá phiến. Đá là hỗn hợp nên chỉ gần đúng; chữ cho trẻ không đưa số.
 
 ## Khởi động
@@ -54,8 +57,8 @@ image.alt.en: A pink rock
 image.alt.vi: Hòn đá màu hồng
 hint.en: Remember the Look closely picture in lesson two.
 hint.vi: Em nhớ lại ô Nhìn kỹ ở bài hai nhé.
-explanation_correct.en: A magnifying glass makes each grain look bigger and clearer.
-explanation_correct.vi: Kính lúp làm từng hạt trông to hơn, rõ hơn.
+explanation_correct.en: A magnifying glass makes things bigger, so grains show.
+explanation_correct.vi: Kính lúp làm vật to hơn, nên các hạt hiện rõ ra.
 explanation_wrong.en: A magnifying glass makes tiny grains look bigger.
 explanation_wrong.vi: Kính lúp làm những hạt nhỏ trông to hơn.
 > Ống nhòm (cũng làm vật trông to hơn, nhưng là vật ở xa) và kính râm (cũng là một loại kính) có sức hút. Ba ảnh cùng một dụng cụ trên nền trơn. Hình câu hỏi là đá hoa cương hồng (có hạt để soi), không có kính lúp.
@@ -103,17 +106,19 @@ image.alt.vi: Hòn đá cuội
 answer: true
 hint.en: Remember the From the ground picture in lesson one.
 hint.vi: Em nhớ lại ô Từ lòng đất ở bài một nhé.
-explanation_correct.en: Rock comes from inside Earth, and nobody makes it.
-explanation_correct.vi: Đá có từ trong lòng Trái Đất, không ai làm ra.
-explanation_wrong.en: Rock is a natural material from inside Earth.
-explanation_wrong.vi: Đá là vật liệu có sẵn trong lòng Trái Đất.
+explanation_correct.en: Nobody makes rock, so it is natural.
+explanation_correct.vi: Không ai làm ra đá, nên đá có sẵn trong tự nhiên.
+explanation_wrong.en: Rock is natural: nature made it, and people did not.
+explanation_wrong.vi: Đá có sẵn trong tự nhiên: tự nhiên làm ra đá, người thì không.
 feedback_false.en: Rock forms in nature, not in a factory.
 feedback_false.vi: Đá hình thành trong tự nhiên, không do nhà máy.
 > Chữ EN đúng bảng Khởi động và bảng Đáp án Đúng/Sai (đáp án Đúng). Ảnh dùng lại theo bảng Hình dùng chung (`w1_stone`, bài ba w2).
 
 ## Học
 
-> Bốn ô, theo kế hoạch bài ba ở `_topic.md`: thử cào (ý chính một), đá mềm và đá cứng (ý chính hai), tính chất (ý chính ba).
+> Câu hỏi trục: How can a scratch help us group rocks? · Một vết xước giúp em xếp nhóm đá thế nào?
+> SK-139 (08/12): trục mới. Ô một (Thử cào) dạy cách thử và có câu hỏi dẫn "does it leave a scratch?"; ô hai, ba cho hai kết quả (xước, không xước); ô cuối (Xếp nhóm) trả lời: xếp đá theo độ cứng. Không đổi thứ tự, khoá ô (`explore_properties` giữ khoá, đổi nhãn).
+> Bốn ô, theo kế hoạch bài ba ở `_topic.md`: thử cào (ý chính một), đá mềm và đá cứng (ý chính hai), xếp nhóm (ý chính ba).
 > Ô "Scratch test" là hình tự vẽ, gốc của bộ "Bàn tay thử đá" (Quy ước hình mục bốn). Ba ô kia là ảnh mẫu đá theo Bộ mẫu đá hay hình ghép từ các ảnh đó.
 
 ### explore
@@ -135,13 +140,12 @@ image.alt.en: A fingernail scratching a white rock
 image.alt.vi: Móng tay cào lên hòn đá trắng
 examples.1.en: first, try your fingernail
 examples.1.vi: trước hết, cào bằng móng tay
-examples.2.en: next, try the handle of a metal spoon
-examples.2.vi: sau đó, cào bằng cán thìa inox
-examples.3.en: look for a scratch
-examples.3.vi: tìm vết xước
-examples.4.en: do it with a grown-up
-examples.4.vi: làm cùng người lớn
-> An toàn (mục An toàn ở `_topic.md`): chỉ móng tay và cán thìa inox; không đinh, dao, búa; không đập đá; không cào lên kính, gương, bậc thềm hay mặt bàn trong nhà. [Nghe thử] ví dụ một, hai có dấu phẩy.
+examples.2.en: next, try a metal spoon with a grown-up
+examples.2.vi: sau đó, cào bằng thìa inox cùng người lớn
+examples.3.en: does it leave a scratch?
+examples.3.vi: đá có để lại vết xước không?
+> An toàn (mục An toàn ở `_topic.md`): chỉ móng tay và thìa inox, có người lớn ở bên; không đinh, dao, búa; không đập đá; không cào lên kính, gương, bậc thềm hay mặt bàn trong nhà. [Nghe thử] ví dụ một, hai có dấu phẩy.
+> SK-139: bốn ví dụ còn ba (K15): "do it with a grown-up" gộp vào ví dụ hai (giữ luật An toàn); "look for a scratch" thành câu hỏi dẫn (K5). "Cán thìa" thành "thìa" ở ví dụ hai; câu hỏi q1, q3 vẫn nói thìa inox.
 
 #### group explore_soft
 label.en: Soft rocks
@@ -170,48 +174,45 @@ sentence.vi: Đá cứng không bị xước, kể cả khi cào bằng cán th�
 image.brief: Dùng lại hình `granite` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): granite rock sample
 image.alt.en: A grey rock
 image.alt.vi: Hòn đá màu xám
-examples.1.en: granite
-examples.1.vi: đá hoa cương
-examples.2.en: basalt
-examples.2.vi: đá ba-dan
-examples.3.en: diamond is the hardest thing in nature
-examples.3.vi: kim cương là thứ cứng nhất trong tự nhiên
-examples.4.en: a spoon scratches marble, but not granite
-examples.4.vi: thìa cào xước được đá cẩm thạch, nhưng không xước đá hoa cương
-> Ví dụ bốn cho thấy có mức "vừa" (thìa cào được, móng tay không), để bé hiểu nhóm thứ hai của phần Chơi. [Nghe thử] ví dụ bốn dài và có dấu phẩy.
+examples.1.en: granite and basalt
+examples.1.vi: đá hoa cương và đá ba-dan
+examples.2.en: diamond is the hardest thing in nature
+examples.2.vi: kim cương là thứ cứng nhất trong tự nhiên
+examples.3.en: a spoon scratches limestone and marble, not granite
+examples.3.vi: thìa cào xước được đá vôi và đá cẩm thạch, không xước đá hoa cương
+> Ví dụ ba cho thấy có mức "vừa" (thìa cào được, móng tay không), để bé hiểu thẻ giữa của phần Chơi. [Nghe thử] ví dụ ba dài và có dấu phẩy.
+> SK-139: bốn ví dụ còn ba (K15): gộp "granite", "basalt" thành ví dụ một (q3, q5 cần cả hai); ví dụ ba thêm "limestone" để q3 (đá vôi là đáp án đúng) dựa được vào ô (K10), ghi "tên đá vôi" là chữ thường, không thuật ngữ.
 > SK-063 bảng B (22/11): ví dụ ba đổi từ "a fingernail cannot scratch granite" · "móng tay không cào xước được đá hoa cương" sang câu nhận từ bài lưu kho *Thang độ cứng Mohs*: kim cương là thứ cứng nhất trong tự nhiên. Ý "móng tay không cào xước đá hoa cương" vẫn có ở nhóm "Too hard to scratch" của kệ Chơi và ví dụ bốn. Bài năm câu w1 ôn câu mới này. Chạy lại `tts` cho hai chuỗi ví dụ ba.
 > [CẦN KIỂM] Kim cương là khoáng vật tự nhiên cứng nhất (bậc mười thang Mohs; biên tập nhớ). Chữ cho trẻ không nhắc thang Mohs.
 
 #### group explore_properties
-label.en: Properties
-label.vi: Tính chất
+label.en: Ways to group
+label.vi: Cách xếp nhóm
 color: cham
-sentence.en: Hardness is a property we can use to group rocks.
-sentence.vi: Độ cứng là tính chất giúp ta xếp nhóm các loại đá.
+sentence.en: We can group rocks by how hard they are.
+sentence.vi: Ta có thể xếp nhóm đá theo việc đá cứng tới đâu.
 image.brief: [sơ đồ ghép ảnh] Ghép ba mẫu đá thành một hàng ngang trên nền kem, cùng cỡ, từ trái sang phải: `chalk`, `marble`, `granite` ở bài `da-va-dat/nhin-ky-cac-loai-da`; không có chữ, không có số, không có mũi tên.
 image.alt.en: Three rocks in a row
 image.alt.vi: Ba hòn đá xếp thành hàng
-examples.1.en: hard or soft
-examples.1.vi: cứng hay mềm
-examples.2.en: colour
-examples.2.vi: màu sắc
-examples.3.en: heavy or light
-examples.3.vi: nặng hay nhẹ
-examples.4.en: things you can see, feel or test
-examples.4.vi: điều em nhìn, sờ hay thử được
-> Ô dạy chữ "property" (Oak: tính chất là đặc điểm nhìn, sờ hay đo được). Ví dụ ba chỉ nêu cân nặng là một tính chất khác; ý "nặng không phải là cứng" để bài bốn.
+examples.1.en: how hard it is: we call it hardness
+examples.1.vi: đá cứng tới đâu: ta gọi là độ cứng
+examples.2.en: some rocks are in between, like marble
+examples.2.vi: có loại đá ở giữa, như đá cẩm thạch
+examples.3.en: you can group by colour, too
+examples.3.vi: em cũng có thể xếp nhóm theo màu sắc
+> SK-139: đổi nhãn "Properties" · "Tính chất" thành "Ways to group" · "Cách xếp nhóm" và bỏ từ vựng `property` (K14: máy đếm nhãn ô một-hai từ và khối từ vựng; còn hardness, chalk, marble = 3). Chữ "property" còn ở tiêu đề EN (giữ theo Oak). Ví dụ một dạy "hardness" sau lời tả (K3); ví dụ hai nói có mức "ở giữa" (thẻ giữa của trò Chơi `axis`) mà không đọc sẵn thứ tự ba thẻ; ví dụ ba nêu màu là một cách xếp nhóm khác (ý "nặng không phải là cứng" để bài sau/bài lưu kho). Bỏ "heavy or light" và "things you can see, feel or test" (K15, ≤ 3 ví dụ). Nếu pm nhận `chalk`, `marble` là tên mẫu đá có ảnh thì có thể khôi phục `property` (id 7b0c792e-e46a-45a1-81d5-e7e0cca6c39e) và nhãn cũ.
 
 ### new_words
 id: 52926938-7979-471d-af79-fde0736c01a3
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ mới
-term_keys: hardness, scratch, property
+term_keys: hardness, scratch
 
 ## Chơi
 
-> SK-117 lô 5 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `cf8ab27a-…` thôi dùng) đổi sang bảng xếp `arrange_board`, `layout: axis` mềm → cứng, **không số đo**, không ô mốc (bậc 2, như Bảng rà). Ba thẻ ảnh mẫu đá: Đá phấn → Đá cẩm thạch → Đá hoa cương, đúng ba hòn ở ô Tính chất và đúng ba mức của ví dụ ô Đá mềm, Đá cứng ("thìa cào xước được đá cẩm thạch, nhưng không xước đá hoa cương"). Trò chơi dùng ngay ý chính hai (đá mềm dễ xước, đá cứng thì không) và ý chính ba (độ cứng giúp xếp nhóm đá).
+> SK-117 lô 5 (content-editor 06/12, nháp AI): khay cũ `build_tray` (id cũ `cf8ab27a-…` thôi dùng) đổi sang bảng xếp `arrange_board`, `layout: axis` mềm → cứng, **không số đo**, không ô mốc (bậc 2, như Bảng rà). Ba thẻ ảnh mẫu đá: Đá phấn → Đá cẩm thạch → Đá hoa cương, đúng ba hòn ở ô Cách xếp nhóm (trước SK-139 là ô Tính chất) và đúng ba mức của ví dụ ô Đá mềm, Đá cứng ("thìa cào xước được đá cẩm thạch, nhưng không xước đá hoa cương"). Trò chơi dùng ngay ý chính hai (đá mềm dễ xước, đá cứng thì không) và ý chính ba (độ cứng giúp xếp nhóm đá).
 > Bỏ khay cũ: ba món bẫy không phải đá (đậu phụ, cây nến, cục tẩy; bảng Discoverer không có bẫy; ý "mềm nhưng không phải đá" đã có ở lựa chọn Quiz), đá xà phòng, đá vôi, đá ba-dan (cùng mức với thẻ còn lại, thêm thẻ làm trục thành bốn hay sáu thẻ khó phân biệt thứ tự). **Ảnh gốc chuyển chỗ:** `tray_soapstone` → lựa chọn `q4_soapstone`; `tray_limestone` → lựa chọn `q3_limestone`. Ảnh thôi dùng: `tray_tofu`, `tray_eraser`, `tray_candle` (bài bốn lưu kho còn một dòng "Dùng lại hình `tray_candle`", ngoài phạm vi; ghi cho pm). Brief "Dùng lại hình" ở bài khác trỏ theo: bài 4 `da-sinh-ra-the-nao`, bài 5 `da-nao-tham-nuoc` (cả `tray_soapstone`, bài 5 cả `tray_limestone`).
 > Thẻ dùng lại ảnh có sẵn (`chalk`, `marble`, `granite`), cắt vuông 1:1, **không hình mới**. Nhãn EN dài nhất chín ký tự, VI mười hai. `feedback` dài nhất mười từ, hỏi cách nghĩ, không nói ô nào. Thẻ trong file không theo thứ tự đúng.
 > Kiểm trùng Quiz: không có câu Quiz xếp độ cứng; q3 (đá nào mềm) dùng lại cùng ảnh `chalk`, `marble`: cảnh báo `option_and_card` có từ trước (khay cũ cũng dùng ba ảnh này), không tăng.
@@ -288,8 +289,8 @@ image.alt.en: Three rocks in a row
 image.alt.vi: Ba hòn đá xếp thành hàng
 hint.en: Remember the Scratch test picture.
 hint.vi: Em nhớ lại ô Thử cào nhé.
-explanation_correct.en: Scratch with the spoon handle, then look for a mark.
-explanation_correct.vi: Em cào bằng cán thìa rồi tìm vết xước.
+explanation_correct.en: A spoon leaves a mark if the rock is soft.
+explanation_correct.vi: Thìa để lại vết nếu hòn đá mềm.
 explanation_wrong.en: You test hardness by scratching with a metal spoon.
 explanation_wrong.vi: Em thử độ cứng bằng cách cào với thìa inox.
 > Kính lúp (dụng cụ của bài hai) và cốc nước (dụng cụ của bài năm sắp học) đều là dụng cụ thử đá thật, nên có sức hút. Ba ảnh cùng một dụng cụ trên nền trơn; không ảnh nào bé đã thấy ở phần Học của bài này.
@@ -383,10 +384,10 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `q1_spoon`. Từ khoá tìm ảnh (EN): stainless steel spoon plain background
 image.alt.en: A metal spoon
 image.alt.vi: Chiếc thìa inox
-hint.en: Think: a spoon is harder than a fingernail.
-hint.vi: Em nghĩ nhé: cán thìa cứng hơn móng tay.
-explanation_correct.en: A spoon scratches soft and medium rocks, not hard ones.
-explanation_correct.vi: Thìa cào xước đá mềm và vừa, không xước đá cứng.
+hint.en: Think of the nail test first, then the spoon.
+hint.vi: Em nghĩ tới phép thử bằng móng tay trước, rồi tới thìa nhé.
+explanation_correct.en: A spoon scratches chalk, limestone and marble. Basalt is too hard.
+explanation_correct.vi: Thìa cào xước đá phấn, đá vôi và đá cẩm thạch. Đá ba-dan quá cứng.
 explanation_wrong.en: A spoon scratches limestone, chalk and marble.
 explanation_wrong.vi: Thìa cào xước được đá vôi, đá phấn và đá cẩm thạch.
 > DOK 2: suy ra từ kết quả trò chơi. Bé dễ chỉ chọn nhóm "Only a spoon scratches it" (đá vôi, đá cẩm thạch) mà quên rằng thìa cũng cào xước được đá mềm (đá phấn). Ba đáp án đúng, theo bảng vị trí (bài ba là một trong bốn câu ba đáp án). Gợi ý là cách nghĩ, không gọi tên lựa chọn.
@@ -439,10 +440,10 @@ image.alt.en: Many different rocks on a table
 image.alt.vi: Nhiều hòn đá khác nhau trên bàn
 hint.en: Think which rock scratched most easily in the game.
 hint.vi: Em nhớ lại hòn đá nào dễ xước nhất trong trò chơi nhé.
-explanation_correct.en: Soapstone is so soft it feels like soap.
-explanation_correct.vi: Đá xà phòng mềm, sờ trơn như xà phòng.
-explanation_wrong.en: Soapstone is soft, so a fingernail scratches it.
-explanation_wrong.vi: Đá xà phòng mềm, móng tay cào xước được.
+explanation_correct.en: Soapstone is a soft rock, so a fingernail marks it.
+explanation_correct.vi: Đá xà phòng là đá mềm, nên móng tay để lại vết trên nó.
+explanation_wrong.en: A fingernail scratches soft rocks like soapstone and chalk.
+explanation_wrong.vi: Móng tay cào xước được đá mềm như đá xà phòng và đá phấn.
 > A2 (SK-043, 14/11): câu hỏi cũ mười hai chữ ("Mai cào móng tay lên ba hòn đá…"), nay tám chữ, bỏ nhân vật Mai.
 > DOK 2: dự đoán kết quả thử cào. Đá xà phòng bóng như sáp, đá phiến mỏng, dẹt, trông dễ xước; bé phải nhớ kết quả trò chơi. Đá xà phòng và đá hoa cương là ảnh bé đã thấy ở phần Chơi (đá hoa cương cũng ở ô Học); đá phiến là ảnh của bài hai. Ba ảnh cùng nền kem.
 > Rà chữ tester 11/11 (N6, n2): đáp án đổi từ thạch cao sang đá xà phòng (bài ba chỉ nói về đá); gợi ý đổi từ tên ô "Đá mềm" sang cách nghĩ, theo đề xuất của tester. Tên "đá xà phòng" gợi chữ "xà phòng" (mềm), giống "đá bọt" ở bài hai: tên tiếng Việt vốn vậy, bé vẫn phải nhìn ảnh và nhớ trò chơi.
@@ -488,8 +489,8 @@ image.alt.en: A spoon and three grey rocks
 image.alt.vi: Cán thìa và ba hòn đá xám
 hint.en: Remember the Hard rocks picture.
 hint.vi: Em nhớ lại ô Đá cứng nhé.
-explanation_correct.en: It is harder than both the nail and the spoon.
-explanation_correct.vi: Hòn đá này cứng hơn cả móng tay và cán thìa.
+explanation_correct.en: Neither nail nor spoon scratched it, so it is hardest.
+explanation_correct.vi: Cả móng tay lẫn thìa đều không làm xước nó, nên nó cứng nhất.
 explanation_wrong.en: The hardest rock has no scratches at all.
 explanation_wrong.vi: Hòn đá cứng nhất không có vết xước nào.
 > A2 (SK-043, 14/11): câu hỏi cũ mười tám chữ (hai câu, có nhân vật Mai), nay chín chữ; hình câu hỏi (cán thìa và ba hòn đá) giữ ngữ cảnh.
@@ -548,10 +549,10 @@ image.alt.vi: Hòn đá màu trắng
 hint.en: Think what happens when you scratch chalk.
 hint.vi: Em nghĩ xem cào móng tay lên đá phấn thì sao nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ trỏ nhóm "Móng tay cào xước được", nơi bé vừa đặt đá phấn, nên gần như là đáp án. Gợi ý mới chỉ vào phép thử, bé tự nhớ kết quả.
-explanation_correct.en: Chalk is a rock, but soft enough to draw with.
-explanation_correct.vi: Đá phấn là đá, nhưng mềm tới mức vẽ được.
-explanation_wrong.en: Most rocks are hard, but some, like chalk, are soft.
-explanation_wrong.vi: Phần lớn đá cứng, nhưng có loại mềm như đá phấn.
+explanation_correct.en: A fingernail scratches chalk, so it is a soft rock.
+explanation_correct.vi: Móng tay cào xước được đá phấn, nên nó là đá mềm.
+explanation_wrong.en: Some rocks are soft. A fingernail scratches chalk.
+explanation_wrong.vi: Có loại đá mềm. Móng tay cào xước được đá phấn.
 feedback_true.en: A fingernail can scratch chalk easily.
 feedback_true.vi: Móng tay cào xước đá phấn rất dễ.
 > DOK 3: Na dùng một suy luận nghe có lý (đá thì cứng, đá phấn là đá, vậy đá phấn cứng); vế đầu đúng, kết luận sai. Bé phải bác bỏ một khái quát bằng một ví dụ đã thử. Lời Na đúng chữ bảng "Câu sáu, lời Na" ở `_topic.md`. Đáp án Sai; giải thích khi đúng không mở đầu bằng "Yes!".
@@ -582,17 +583,7 @@ image.alt.en: A fingernail scratching a white rock
 image.alt.vi: Móng tay cào lên hòn đá trắng
 > `term.vi` có hai nghĩa vì "scratch" vừa là danh từ vừa là động từ. [Nghe thử] `term.vi` có dấu phẩy. Câu ví dụ khác câu điền từ q2.
 
-### property
-id: 7b0c792e-e46a-45a1-81d5-e7e0cca6c39e
-tier: core
-term.en: property
-term.vi: tính chất
-example.en: Colour and hardness are properties of a rock.
-example.vi: Màu sắc và độ cứng là những tính chất của đá.
-image.brief: Dùng lại hình `q1` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): rock collection table top view
-image.alt.en: Many different rocks on a table
-image.alt.vi: Nhiều hòn đá khác nhau trên bàn
-> Không dịch "tài sản" (bảng Tên gọi).
+> SK-139 (08/12): **bỏ từ vựng `property`** (id 7b0c792e-e46a-45a1-81d5-e7e0cca6c39e, core, "tính chất"; ảnh dùng lại `q1` bài hai) vì K14: bài còn hardness, scratch, chalk, marble. Từ vựng còn bốn khối. Không dịch "property" là "tài sản" (bảng Tên gọi, nếu khôi phục).
 
 ### chalk
 id: 8fc78d29-0043-481d-85f6-dbcb05aa233e
@@ -649,7 +640,7 @@ image.alt.vi: Vách đá phấn trắng bên bờ biển
 - **Hình tự vẽ (năm):** `explore_scratch`; câu q5 (hình câu hỏi và ba hòn đá `q5_two`, `q5_one`, `q5_none`, cùng hình dáng, chỉ khác số vết xước).
 - **Hình ghép (một):** `explore_properties` (đá phấn, đá cẩm thạch, đá hoa cương thành một hàng).
 - **Dùng lại trong bài:** `q4_soapstone` (q4); `chalk` (ô `explore_soft`, hình ghép, thẻ Chơi, q3, q6); `marble` (hình ghép, thẻ Chơi, q3); `q3_limestone` (q3); `q1_spoon` (q3); `explore_properties` (q1, từ `hardness`); `explore_scratch` (từ `scratch`).
-- **Dùng lại từ bài khác:** bài hai `tray_pink_granite` (w1), `magnifying_glass` (w1), `q1_magnifier` (q1), `pumice`, `tray_sandstone` (thẻ q2), `granite` (ô `explore_hard`, hình ghép, món, q4), `tray_slate` (q4), `q1` (q4, từ `property`); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (w2); *Bề mặt Trái Đất* `nui-lua/tray_dark_rock` (món, q3).
+- **Dùng lại từ bài khác:** bài hai `tray_pink_granite` (w1), `magnifying_glass` (w1), `q1_magnifier` (q1), `pumice`, `tray_sandstone` (thẻ q2), `granite` (ô `explore_hard`, hình ghép, món, q4), `tray_slate` (q4), `q1` (q4; SK-139: từ `property` bỏ, designer gỡ mục `vocab.property`); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (w2); *Bề mặt Trái Đất* `nui-lua/tray_dark_rock` (món, q3).
 - **Gốc cho bài sau thêm:** `q1_water` (cốc nhựa đựng nước, bài năm câu q1).
 - **Khó tìm và phương án thay:**
   - Mẫu đá có vết xước (thẻ q2): ít ảnh hợp lệ; phương án thay ghi trong brief (hình ghép, thêm vết xước lên một ảnh mẫu đá vôi khác).
@@ -661,7 +652,7 @@ image.alt.vi: Vách đá phấn trắng bên bờ biển
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
+  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, hai từ core: hardness, scratch; SK-139 bỏ `property`, `version` 2). Nhóm `explore_properties` giữ khoá, nhãn "Ways to group" · "Cách xếp nhóm".
   - Chơi: `arrange_board` `axis` (`arrange`, SK-117 lô 5): ba thẻ, không ô mốc, không số đo, một cách xếp đúng. Khối `id:` để trống, chạy `ids`; `id` khay cũ `cf8ab27a-…` thôi dùng.
   - Khởi động: `single_choice` (w1, ôn bài hai), `true_false` (w2, ôn bài một, đáp án Đúng).
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3, ba đáp án đúng), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format.

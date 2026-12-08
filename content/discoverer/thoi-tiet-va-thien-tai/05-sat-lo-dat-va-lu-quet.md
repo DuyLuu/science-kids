@@ -20,7 +20,7 @@ en: I can explain why landslides and flash floods happen.
 vi: Em giải thích được vì sao có sạt lở đất và lũ quét.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-063, ngày 22/11/2026. Mọi dòng `id:` để trống. Phiên chính chạy `ids` cho bài này sau `_topic.md` (misconception mới `trees_make_hills_slide`).
 > Bài cuối chủ đề (`review`): dạy một hiện tượng mới (sạt lở, lũ quét) và ôn trộn cả chủ đề: Khởi động hỏi lại câu "Em nghĩ sao?" của bài một (w1, ôn bài bốn), ôn bài ba (w2); câu q2 có thẻ hạn hán (bài bốn), câu q4 so suối với sông (bài bốn), câu q5 đưa ý "mưa ở nơi xa" của bài bốn sang lũ quét; kệ Chơi có món "Bão đang tới" (bài ba).
-> Nối *Đá và đất* bài 6 *Đá bị bào mòn theo thời gian* (SK-063 bảng A), không dạy lại: bài này không dùng chữ "phong hoá", "xói mòn"; chỉ một ví dụ ở ô "Rễ cây" nói mưa cũng bào mòn đất từ từ, để bé thấy sạt lở là đất đá trôi đi rất nhanh, cùng lúc. *Đá và đất* đứng sau chủ đề này, nên bài này không có câu Khởi động trỏ sang đó.
+> Nối *Đá và đất* bài 6 *Đá bị bào mòn theo thời gian* (SK-063 bảng A), không dạy lại: bài này không dùng chữ "phong hoá", "xói mòn". SK-137 bỏ ví dụ nối ở ô "Rễ cây"; SK-139 (08/12, content-editor H): **chỗ nối nay ở *Đá và đất* 06**, ví dụ ba ô "Erosion" ("a landslide in heavy rain is much faster") so xói mòn từ từ với sạt lở rất nhanh, và câu Khởi động w3 của bài đó (`recall_from` bài này) hỏi rễ giữ đất. *Đá và đất* đứng sau chủ đề này, nên bài này không có câu Khởi động trỏ sang đó.
 > G3: câu an toàn của bài lưu kho (nghe lời người lớn, tránh xa nước chảy xiết) chỉ ở ô "Cùng người lớn"; không câu Khởi động, Quiz nào hỏi về an toàn. Không có người, nhà sập trong chữ hay hình.
 
 ## Ý chính
@@ -145,7 +145,7 @@ image.alt.vi: Khu rừng xanh
 > Năm ô: bốn ô tự nhiên, từ cụ thể tới trừu tượng, rồi ô "Cùng người lớn".
 > - Sạt lở đất (ý chính một). Ví dụ một nhắc lại Explorer *Núi, sông và biển* bài 2 ("Mountains are very high and steep."), một câu, mức thấy; ba ví dụ sau đào sâu ở mức biết (đất ngấm nước, nặng và trơn, trượt cùng lúc).
 > - Lũ quét (ý chính hai). Ô **không** nói "lũ quét tới cả nơi không mưa" (câu q5 để bé tự đưa ý của bài bốn sang) và không nói "suối nhỏ dâng nhanh nhất" (câu q4).
-> - Rễ cây (ý chính ba). Ô **không** nói "đồi trọc dễ sạt hơn" (câu q6). Ví dụ bốn là chỗ nối duy nhất sang *Đá và đất* bài 6.
+> - Rễ cây (ý chính ba). Ô **không** nói "đồi trọc dễ sạt hơn" (câu q6). (Ghi chú cũ nói ví dụ bốn là chỗ nối sang *Đá và đất* bài 6; SK-137 đã bỏ ví dụ đó, SK-139 08/12: chỗ nối nay nằm ở *Đá và đất* 06, không ở ô này.)
 > - Nơi đất dốc: G5, sạt lở ở vùng đất dốc khắp thế giới (dãy Hi-ma-lay-a, Nhật Bản, Pê-ru); vùng núi phía bắc nước ta đứng cạnh, không là ví dụ duy nhất. Ví dụ bốn ôn bài ba (mưa bão) và Explorer mùa mưa.
 > - Cùng người lớn: câu an toàn khi mưa lớn ở vùng đồi núi (G3).
 
@@ -209,7 +209,7 @@ examples.2.en: they grip soil and small stones
 examples.2.vi: rễ bám chặt đất và sỏi nhỏ
 examples.3.en: grass roots help hold soil, too
 examples.3.vi: rễ cỏ cũng giúp giữ đất
-> SK-137 (08/12): ba ví dụ (trước bốn, K15); bỏ ví dụ bốn "rain also wears soil away slowly" (chỗ nối *Đá và đất* bài 6, không bài nào trong chủ đề hỏi; pm xem nếu cần giữ nối). Câu q6 ("bỏ cây là bỏ rễ") dựa vào ý chính ba.
+> SK-137 (08/12): ba ví dụ (trước bốn, K15); bỏ ví dụ bốn "rain also wears soil away slowly" (chỗ nối *Đá và đất* bài 6, không bài nào trong chủ đề hỏi; pm chốt 08/12, SK-139: chỗ nối chuyển sang *Đá và đất* 06, bài này không giữ ví dụ đó). Câu q6 ("bỏ cây là bỏ rễ") dựa vào ý chính ba.
 > [CẦN KIỂM] như ghi chú ở ý chính ba.
 
 #### group explore_where

@@ -228,9 +228,6 @@
     "vocab.sediment": {
       "same_as": "q2.q2_sediment"
     },
-    "vocab.decay": {
-      "same_as": "q4.q4_decay"
-    },
     "vocab.imprint": {
       "same_as": "tray.tray_leaf_fossil"
     },
@@ -314,25 +311,6 @@
       "license_url": "https://creativecommons.org/licenses/by/3.0",
       "note": "SK-063 (designer 22/11): chép mục `vocab.amber` của bài lưu kho `nhieu-cach-tao-thanh-hoa-thach` (SK-062). "
     },
-    "vocab.resin": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cedar_Fire-California_(20160824-FS-LSC-1116).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cedar_Fire-California_%2820160824-FS-LSC-1116%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Resin on a tree trunk",
-      "author": "USDAgov",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Cedar_Fire-California_(20160824-FS-LSC-1116).jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.3,
-        "width": 1,
-        "height": 0.5
-      },
-      "note": "SK-063 (designer 22/11): chép mục `vocab.resin` của bài lưu kho `nhieu-cach-tao-thanh-hoa-thach` (SK-062).  SK-063 (designer 22/11): cắt lấy dải giữa có cục nhựa (khung gần 4:3) cho thẻ Từ mới 4:3 và lựa chọn 5:2 bài tám câu w1."
-    },
-    "vocab.minerals": {
-      "same_as": "tray.tray_stone_wood"
-    },
     "q5.q5_leaf": {
       "own": {
         "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.q5.q5_leaf.jpg",
@@ -346,7 +324,7 @@
         "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.q5.q5_resin.jpg",
         "method": "drawn"
       },
-      "title": "An ant in a drop of tree resin",
+      "title": "An ant in a drop of tree sap",
       "note": "SK-063 (designer 22/11): cùng con kiến, cùng cỡ, trong giọt nhựa vàng chảy trên vỏ cây, khung 5:2; vẽ bằng SVG, xuất JPEG (1024×768, hoặc 1024×410 cho khung 5:2), cùng nét hình tự vẽ của chủ đề: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ."
     },
     "q5.q5_honey": {
@@ -383,8 +361,20 @@
       "note": "SK-079 (content-editor 29/11 chiều): thay hình vẽ đôi tay ấn vỏ ốc (bàn tay làm chủ thể, trái luật 9)."
     },
     "tray.tray_amber_group": {
-      "same_as": "vocab.resin",
-      "note": "SK-079 (content-editor 29/11 chiều): thay mẩu hổ phách (cùng vật với thẻ côn trùng, nhện trong hổ phách). Designer xem crop vuông."
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cedar_Fire-California_(20160824-FS-LSC-1116).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cedar_Fire-California_%2820160824-FS-LSC-1116%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sap on a tree trunk",
+      "author": "USDAgov",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Cedar_Fire-California_(20160824-FS-LSC-1116).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.5
+      },
+      "note": "SK-125 (designer 08/12): chủ ảnh nhựa cây dời từ `vocab.resin` (khối từ vựng đã bỏ) sang đây; cùng ảnh, cùng crop. Bài 08 w1_resin trỏ về đây."
     }
   }
 }

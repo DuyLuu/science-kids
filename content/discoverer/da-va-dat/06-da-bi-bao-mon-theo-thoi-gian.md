@@ -25,10 +25,16 @@ vi: Em phân biệt được phong hoá với xói mòn.
 ## Ý chính
 1.en: Rain, wind, heat and plant roots change rocks slowly.
 1.vi: Mưa, gió, nắng nóng và rễ cây làm đá thay đổi rất chậm.
-2.en: Weathering breaks rock into smaller pieces.
-2.vi: Phong hoá làm đá vỡ ra thành những mảnh nhỏ hơn.
-3.en: Erosion carries the pieces away to new places.
-3.vi: Xói mòn mang những mảnh vụn đó đi tới nơi khác.
+2.en: Big rocks break into small pieces. We call it weathering.
+2.vi: Đá to vỡ thành những mảnh nhỏ. Ta gọi đó là phong hoá.
+3.en: Water and wind carry the pieces away. We call it erosion.
+3.vi: Nước và gió mang các mảnh vụn đi nơi khác. Ta gọi đó là xói mòn.
+> SK-139 (08/12, content-editor H): ý 2, 3 viết lại tả trước, tên sau (K8); ý 1 giữ. Ghép ý chính giữ mặc định [1,2,3] (ý 1 ↔ ô Lực tự nhiên, ý 2 ↔ ô Phong hoá, ý 3 ↔ ô Xói mòn); ô Làm chậm lại không ghép.
+> K1–K16 (SK-139, 08/12): bậc viết lại chữ (tự chấm trước: trượt K3, K5, K8, K10, K12, K13 nhẹ, K15 (bốn ví dụ mỗi ô); K4 nhẹ; sau: 0/16). Giữ nhãn ô, thứ tự và khoá ô, Chơi, ảnh, đáp án, lựa chọn, từ vựng, q4 (sông Nin, sông Cửu Long). K3/K8: câu chính ô Phong hoá, ô Xói mòn tả ý trước; tên đứng sau ở ý chính. K4: bậc đá cũ mòn nhẵn (ô Lực tự nhiên, "rất chậm"), rễ làm nứt vỉa hè (ô Phong hoá), rễ như tấm lưới (ô Làm chậm lại, nhắc *Thời tiết* 05). K5: trục ở dưới `## Học`; ví dụ ba ô một là câu hỏi dẫn ("does rock stay the same forever?"); ô cuối "Yes! Plants and stone banks slow erosion down." trả lời. K10: ô Xói mòn nay nói "sông mang bùn ra biển" (q4), ô Làm chậm lại nói "rễ giữ đất" (q5 feedback chặt cây). K12: gợi ý q5, q6 đổi sang cảnh quen. K13: q1, q2, q4 có "so", "but", "like". K14 tay = 3 (weathering, erosion, crack); `cave` (từ vựng extra, từ đời thường, chỉ ở thẻ Phong Nha) và tên đồ vật có ảnh `digger`, `chisel`, `dunes` không hỏi như khái niệm; nếu máy đếm vượt 3 thì pm nhận ở mức bài. `landslide`, `roots` đã học ở *Thời tiết* 05; `limestone` ở bài 03, 04. K15: ≤ 3 ví dụ mỗi ô. K16: không số.
+> Soát K5, K8, K10, K13: K5 đạt (trục, câu hỏi dẫn, ô cuối trả lời); K8 đạt (che "weathering" còn "Big rocks break into small pieces."; che "erosion" còn "Water and wind carry the pieces away."); K10 đạt (q1 ← ô 1; q2, q3, q6 ← ô 2; q4 ← ô 3; q5 ← ô 4; Khởi động trỏ bài 05, 03, *Thời tiết* 05); K13 đạt.
+> Vòng 3 (08/12, tester; nháp AI): K10 q4: ô Xói mòn ví dụ một "a river carries mud, and it builds new land" (9 từ), giải thích q4 bỏ tên sông Nin, Cửu Long ("River mud built new land, so the shore grew."; K13 có "so"); q4 hỏi/lựa chọn giữ nên `version` q4 giữ 2, `explore` 3 → 4. K12 q3 gợi ý "Think of a pavement lifted by a tree." (7); K13 q3 giải thích có "so". K11 q6 bỏ "not erosion" trong câu Na (đáp án Đúng giữ). K10 sau: q4 ← ô Xói mòn ví dụ một. Soát lại: 0/16 theo cách đếm tay.
+> Nối *Thời tiết* 05 (pm 08/12): ví dụ ba ô Xói mòn ("a landslide in heavy rain is much faster") so xói mòn chậm với sạt lở rất nhanh; câu Khởi động w3 hỏi rễ giữ đất, điều *Thời tiết* 05 còn dạy (ô "Rễ cây") nên giữ.
+> [CẦN KIỂM] So sánh mới: đá chịu mưa gió lâu năm mòn dần như bậc đá cũ (đúng ở điểm "mòn rất chậm, từng chút"); rễ cây nâng, làm nứt vỉa hè giống rễ làm nứt đá (đúng ở điểm "rễ len vào khe, đẩy vỡ"); xói mòn đa phần chậm còn sạt lở xảy ra nhanh khi mưa lớn (so sánh tốc độ, cách nói giản lược; có xói mòn nhanh sau mưa lớn, nhưng bé chưa cần biết).
 
 ## Khởi động
 
@@ -99,8 +105,8 @@ image.brief: Dùng lại hình `explore_scratch` ở bài `da-va-dat/da-nao-cung
 image.alt.en: A fingernail scratching a white rock
 image.alt.vi: Móng tay cào lên hòn đá trắng
 answer: false
-hint.en: Remember the three groups in lesson three's game.
-hint.vi: Em nhớ lại ba nhóm đá ở trò chơi bài ba nhé.
+hint.en: Think of a hard rock and a spoon.
+hint.vi: Em nghĩ tới hòn đá cứng và cái thìa nhé.
 explanation_correct.en: Some rocks, like granite, are too hard to scratch.
 explanation_correct.vi: Có loại đá quá cứng, như đá hoa cương.
 explanation_wrong.en: A fingernail can scratch only soft rocks.
@@ -162,6 +168,8 @@ image.alt.vi: Đất tơi, ướt sũng nước
 
 ## Học
 
+> Câu hỏi trục: Can we slow down soil and rock washing away? · Mình làm đất đá trôi đi chậm lại được không?
+> SK-139 (08/12): trục mới. Ô 1 đến 3 dựng câu hỏi (đá đổi, vỡ, bị mang đi); ô cuối "Slowing it down" trả lời "Yes!". Ví dụ ba ô một ("does rock stay the same forever?") là câu hỏi dẫn.
 > Bốn ô, từ cụ thể tới trừu tượng: các lực tự nhiên bé thấy hằng ngày (ý chính một), phong hoá (ý chính hai), xói mòn (ý chính ba), rồi việc con người làm để xói mòn chậm lại.
 > Ô một là chỗ trả lời câu "Em nghĩ sao?" của bài một: đá có thay đổi, chỉ là rất chậm. (Bài mười lăm cũ hỏi lại câu đó ở w3; bài đó lưu kho ở SK-062, xem `_topic.md`.)
 > Ô hai và ô ba đặt cạnh nhau, câu cùng một khuôn ("… breaks …" và "… carries … away"), để bé thấy chỗ khác nhau là "vỡ ra tại chỗ" và "bị mang đi".
@@ -169,7 +177,7 @@ image.alt.vi: Đất tơi, ướt sũng nước
 ### explore
 id: 63c0403c-3479-427b-8d4e-1316471f1b2b
 type: explore_groups
-version: 2
+version: 4
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -183,73 +191,72 @@ sentence.vi: Mưa, gió, nắng, rễ cây làm đá thay đổi rất chậm.
 image.brief: [hình vẽ] Mưa rơi trên mấy tảng đá xám ven suối, thấy rõ hạt mưa và mặt đá ướt, vẽ gần vừa; không có người, không có chữ. Câu q1 dùng lại hình này (cạnh hai hình vẽ gầu máy xúc, tay đục đá của kệ).
 image.alt.en: Rain falling on rocks
 image.alt.vi: Mưa rơi trên những tảng đá
-examples.1.en: rain
-examples.1.vi: mưa
-examples.2.en: wind
-examples.2.vi: gió
-examples.3.en: hot days, cold nights
-examples.3.vi: ngày nóng, đêm lạnh
-examples.4.en: plant roots
-examples.4.vi: rễ cây
-> [CẦN KIỂM] Nắng nóng ban ngày, đêm lạnh làm đá nở ra, co lại và nứt dần (`_topic.md` mục bài bảy).
+examples.1.en: nature does it, not people or machines
+examples.1.vi: do thiên nhiên, không phải do người hay máy
+examples.2.en: like old stone steps, worn smooth
+examples.2.vi: như bậc đá cũ, mòn nhẵn theo năm tháng
+examples.3.en: does rock stay the same forever?
+examples.3.vi: đá có giữ nguyên mãi mãi không?
+> SK-139 (08/12): ba ví dụ (trước bốn, K15). Ví dụ bốn cũ (rain, wind, hot days, roots) trùng câu chính (đã liệt kê bốn lực), bỏ. Ví dụ một nói "do thiên nhiên" cho q1 (máy xúc, cái đục là việc của người); ví dụ hai so sánh bậc đá cũ cho ý "rất chậm" (K4); ví dụ ba là câu hỏi dẫn và là câu "Em nghĩ sao?" của bài một (`rocks_never_change`, K5).
+> [CẦN KIỂM] Nắng nóng ban ngày, đêm lạnh làm đá nở ra, co lại và nứt dần (`_topic.md` mục bài bảy); câu chính ô này chỉ nhắc "heat", không còn ví dụ riêng.
 
 #### group explore_weathering
 label.en: Weathering
 label.vi: Phong hoá
 color: gi_dong
-sentence.en: Weathering breaks rock into smaller pieces, right where it is.
-sentence.vi: Phong hoá làm đá vỡ thành mảnh nhỏ, ngay tại chỗ.
+sentence.en: Rock breaks into small pieces, right where it is.
+sentence.vi: Đá vỡ thành mảnh nhỏ, ngay tại chỗ.
 image.brief: [ảnh] Rễ một cây cổ thụ trùm lên chân bức tường đá cũ, rễ len vào khe làm đá nứt, vài mảng đá bong ra, chụp gần vừa; không có người, không có tượng thờ, không có bát hương, không có chữ hay biển giới thiệu. Ảnh designer chọn 11/11 không phải cảnh Việt Nam (không có ảnh Việt Nam hợp lệ). Hình gốc của bảng Hình dùng chung; câu q4 và từ `weathering` dùng lại ảnh này (món Chơi `tray_banyan` nay là hình vẽ riêng). Từ khoá tìm ảnh (EN): banyan tree roots old stone wall
 image.alt.en: Tree roots over an old stone wall
 image.alt.vi: Rễ cây trùm lên bức tường đá cũ
-examples.1.en: roots push into cracks
-examples.1.vi: rễ cây len vào khe đá
+examples.1.en: roots push into cracks in rock
+examples.1.vi: rễ cây len vào khe nứt trong đá
 examples.2.en: rain wears limestone away
 examples.2.vi: nước mưa làm đá vôi mòn dần
-examples.3.en: heat and cold crack rock
-examples.3.vi: nóng lạnh làm đá nứt
-examples.4.en: big rocks become small bits
-examples.4.vi: đá to vỡ thành mảnh vụn
+examples.3.en: like roots lifting a pavement
+examples.3.vi: như rễ cây làm vỉa hè nứt, bung lên
 > [CẦN KIỂM] Nước mưa làm đá vôi mòn dần (`_topic.md`); chữ cho trẻ nói "mòn dần", không dùng chữ "hoà tan" (để dành *Tính chất và biến đổi vật liệu*).
-> Câu ô này là chỗ dạy "phong hoá làm đá vỡ thành mảnh nhỏ", ý được ôn ở bài mười một w2 ("Weathering breaks rock into small pieces.").
+> [CẦN KIỂM] Rễ cây to làm nứt, nâng vỉa hè giống rễ làm nứt đá (so sánh quen ở thành phố Việt Nam; đúng ở điểm "rễ len vào khe, đẩy vỡ").
+> SK-139 (08/12): ba ví dụ (trước bốn, K15). Ví dụ ba là so sánh quen (K4). Bỏ "heat and cold crack rock" (câu chính ô một đã nhắc nắng nóng; Quiz không hỏi) và "big rocks become small bits" (nay là ý chính hai). Câu chính tả ý trước, nhãn là tên (K3).
+> Câu ô này là chỗ dạy "đá vỡ thành mảnh nhỏ ngay tại chỗ", ý được ôn ở bài mười một w2 ("Weathering breaks rock into small pieces.") → I: câu đó còn đúng nghĩa với ô này.
 
 #### group explore_erosion
 label.en: Erosion
 label.vi: Xói mòn
 color: cham
-sentence.en: Erosion carries the broken bits away to new places.
-sentence.vi: Xói mòn mang những mảnh vụn đi tới nơi khác.
+sentence.en: Water or wind slowly carries broken bits away.
+sentence.vi: Nước hay gió từ từ mang những mảnh vỡ đi nơi khác.
 image.brief: [ảnh] Một khúc sông, bờ đất phía xa bị lở thành vách, chụp từ bờ bên kia (ảnh designer chọn 11/11: sông Cowpasture ở Mỹ, nước xanh đục, không phải màu nâu phù sa); không có nhà, không có người, không có thuyền chở người, không có xe, không có cảnh lũ ngập. Hình gốc của bảng Hình dùng chung (bài tám w1, bài mười hai, bài mười lăm dùng lại); câu q4 và từ `erosion` dùng lại ảnh này. Từ khoá tìm ảnh (EN): muddy river eroded riverbank
 image.alt.en: A river with a worn bank
 image.alt.vi: Dòng sông có bờ bị lở
 > `alt` bỏ chữ "đục" · "muddy" cho khớp ảnh (bảng designer 11/11). Mọi chỗ dùng lại chép `alt` mới; bài mười hai, mười lăm (người soạn C) cũng phải chép.
-examples.1.en: rivers carry sand and mud
-examples.1.vi: sông cuốn cát và bùn đi
+examples.1.en: a river carries mud, and it builds new land
+examples.1.vi: sông mang bùn đi, rồi bùn bồi thành đất mới
+> SK-140 vòng 3 (08/12): ví dụ một thêm "builds new land" cho q4 (bãi đất mới ở cửa sông, K10); vẫn 3 ví dụ, 9 từ.
 examples.2.en: wind blows sand away
 examples.2.vi: gió thổi cát bay đi
-examples.3.en: waves wash the shore
-examples.3.vi: sóng xô vào bờ
-examples.4.en: a riverbank falls in
-examples.4.vi: bờ sông bị lở
+examples.3.en: a landslide in heavy rain is much faster
+examples.3.vi: sạt lở khi mưa lớn thì nhanh hơn nhiều
 > [CẦN KIỂM] Cách chia giản lược như ghi chú của `weathering_is_erosion`: xói mòn là đất đá bị nước, gió, sóng mang đi. Bờ sông lở chỉ nói nhẹ, không nhắc lũ (để *Thời tiết*).
+> SK-139 (08/12): ba ví dụ (trước bốn, K15); bỏ "waves wash the shore" (Quiz không hỏi), "a riverbank falls in" (câu q5 tự mô tả cảnh). **Chỗ nối *Thời tiết* 05 (pm 08/12): ví dụ ba.** *Thời tiết* 05 bỏ ví dụ nối "rain also wears soil away slowly" (SK-137) nên chỗ nối ở đây: xói mòn mang đất đá đi từ từ (chữ "slowly" ở câu chính), còn sạt lở ngày mưa lớn rất nhanh (bé đã học "landslide" ở *Thời tiết* 05, ví dụ một ô Sạt lở đất, "mud and rocks slide down together"). Ví dụ một đổi "sông cuốn cát và bùn đi" thành "mang bùn ra tận biển" để q4 (bãi đất mới ở cửa sông) có chỗ dựa (K10). Câu q4 vẫn là điều xói mòn mang bùn đi nơi khác.
+> [CẦN KIỂM] Xói mòn thường chậm, từng chút; sạt lở xảy ra rất nhanh khi mưa lớn (so sánh tốc độ giản lược; sau mưa lớn nước chảy xiết cũng gây xói mòn nhanh, bé chưa cần biết).
 
 #### group explore_slow
 label.en: Slowing it down
 label.vi: Làm chậm lại
 color: do_son
-sentence.en: Plants and stone banks help slow erosion down.
-sentence.vi: Cây cỏ và kè đá giúp xói mòn chậm lại.
+sentence.en: Yes! Plants and stone banks slow erosion down.
+sentence.vi: Được! Cây cỏ và kè đá làm xói mòn chậm lại.
 image.brief: [ảnh] Một sườn đồi phủ kín cây xanh và cỏ, rễ cây giữ đất, chụp xa; không có đất trống bị lở, không có người, không có nhà, không có chữ. Từ khoá tìm ảnh (EN): trees planted on hillside green slope
 image.alt.en: Trees growing on a hillside
 image.alt.vi: Cây xanh mọc trên sườn đồi
 examples.1.en: plant trees on hills
 examples.1.vi: trồng cây trên đồi
-examples.2.en: keep grass on the ground
-examples.2.vi: giữ cỏ phủ mặt đất
-examples.3.en: build stone banks by rivers
-examples.3.vi: xây kè đá dọc bờ sông
-examples.4.en: keep trees along rivers
-examples.4.vi: giữ hàng cây dọc bờ sông
+examples.2.en: build stone banks by rivers
+examples.2.vi: xây kè đá dọc bờ sông
+examples.3.en: roots hold soil, like a net
+examples.3.vi: rễ giữ đất, như tấm lưới
+> SK-139 (08/12): ba ví dụ (trước bốn, K15); bỏ "keep grass", "keep trees along rivers" (gộp vào ví dụ một và ba). Ví dụ ba nhắc lại *Thời tiết* 05 ("roots spread like a net") và là chữ cho q5 chặt cây (K10). Câu chính mở "Yes!" trả lời trục (K5).
 > SK-063 (22/11): ví dụ bốn cũ "geologists watch the land" · "nhà địa chất theo dõi đất đá" bỏ, vì từ `geologist` thuộc bài lưu kho *Thang độ cứng Mohs* (không còn bài nào dạy từ này trước bài sáu) và ý "nghề nhà địa chất" là ý G2 vừa bỏ. Chạy lại `tts` cho hai chuỗi ví dụ bốn. [CẦN KIỂM] Cây cỏ giữ đất, kè đá che bờ sông giúp xói mòn chậm lại.
 
 ### new_words
@@ -388,8 +395,8 @@ image.alt.en: Broken rocks below a cliff
 image.alt.vi: Đá vụn dưới chân vách đá
 hint.en: Remember the Natural forces picture in the lesson.
 hint.vi: Em nhớ lại ô Lực tự nhiên trong bài học nhé.
-explanation_correct.en: Rain slowly wears rock away, year after year.
-explanation_correct.vi: Mưa bào mòn đá dần dần, năm này qua năm khác.
+explanation_correct.en: Rain needs no people, but a digger does.
+explanation_correct.vi: Mưa không cần con người, còn máy xúc thì cần.
 explanation_wrong.en: Rain is a natural force that changes rocks.
 explanation_wrong.vi: Mưa là lực tự nhiên làm đá thay đổi.
 > DOK 1: nhớ lại ô một. Hai lựa chọn sai là hai món bẫy của kệ Chơi, cũng làm đá thay đổi nhưng do con người. Ba hình đều là hình vẽ bé đã gặp hôm nay (ô Học và kệ Chơi). Gợi ý gọi tên ô "Natural forces", trùng chữ câu hỏi, không trùng chữ nhãn đáp án.
@@ -438,8 +445,8 @@ sentence.vi: Lâu dần, rễ cây làm hòn đá có một {1}.
 answers: q2_crack
 hint.en: Remember the Weathering picture in the lesson.
 hint.vi: Em nhớ lại ô Phong hoá trong bài học nhé.
-explanation_correct.en: As roots grow thicker, the crack gets wider.
-explanation_correct.vi: Rễ càng to ra, vết nứt càng rộng thêm.
+explanation_correct.en: Roots push into the rock, so it cracks.
+explanation_correct.vi: Rễ cây len vào đá, nên đá nứt ra.
 explanation_wrong.en: Roots slowly push into rock and crack it.
 explanation_wrong.vi: Rễ cây len vào đá và dần làm đá nứt.
 > DOK 1: nhớ lại ô Phong hoá và từ `crack`. Câu không có gốc từ "crack". Hai thẻ sai có sức hút: "layer" (đá có từng lớp, bài hai), "fossil" (thứ nằm trong đá, *Khủng long*). Hình câu hỏi là cây đa, không thấy rễ trên đá.
@@ -482,10 +489,10 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: [ảnh] Một tảng đá lớn nằm trơ trọi trên sườn đồi cỏ, chụp ngang; không có vết nứt rõ, không có cây mọc trên đá, không có người, không có chữ. Từ khoá tìm ảnh (EN): large boulder on grassy hillside
 image.alt.en: A big rock on a hill
 image.alt.vi: Tảng đá lớn trên sườn đồi
-hint.en: Did the rock break, or was it carried away?
-hint.vi: Đá bị vỡ ra tại chỗ, hay bị mang đi nơi khác?
-explanation_correct.en: The broken bits stay put until erosion moves them.
-explanation_correct.vi: Mảnh vỡ nằm tại chỗ, tới khi xói mòn mang đi.
+hint.en: Think of a pavement lifted by a tree.
+hint.vi: Em nghĩ tới vỉa hè bị rễ cây nâng lên nhé.
+explanation_correct.en: The broken bits stay put, so erosion has not started.
+explanation_correct.vi: Mảnh vỡ nằm tại chỗ, nên xói mòn chưa bắt đầu.
 explanation_wrong.en: Roots and rain broke the rock right where it is.
 explanation_wrong.vi: Rễ cây và mưa làm đá vỡ ngay tại chỗ.
 > SK-047 (15/11, nháp AI): câu có ba đáp án đúng (luật phân bố MC của chủ đề). Lựa chọn sai `q3_stream` thay bằng `q3_banyan` (rễ đa trùm tường đá, đúng), dùng lại hình kệ Chơi; `version` 2. Bỏ suối luôn bỏ được chỗ chưa chắc của lựa chọn đó (suối vừa mài đá vừa mang sỏi đi). Lựa chọn sai còn lại là gió thổi cát bay đi (xói mòn). Hai lời giải thích vẫn đúng, không đổi.
@@ -538,8 +545,9 @@ image.alt.en: A river flowing into the sea
 image.alt.vi: Dòng sông chảy ra biển
 hint.en: Where did the bits of rock come from?
 hint.vi: Những mảnh đá vụn đó từ đâu tới?
-explanation_correct.en: River mud built the Nile and Mekong deltas this way.
-explanation_correct.vi: Bùn sông đã bồi nên đồng bằng sông Nin, sông Cửu Long như thế.
+explanation_correct.en: River mud built new land, so the shore grew.
+explanation_correct.vi: Bùn sông bồi lên đất mới, nên bờ biển lấn ra.
+> SK-140 vòng 3 (08/12, tester K10): bỏ tên sông Nin, sông Cửu Long khỏi giải thích vì ô Xói mòn không dạy; chỗ dựa là ví dụ một ô Xói mòn "builds new land". G5 (sông Nin cạnh Cửu Long) vẫn có ở bài chín.
 > SK-063 (22/11, tester G5): trước đây chỉ có đồng bằng sông Cửu Long; nay sông Nin (ví dụ thế giới) đứng cạnh. Sông Nin gặp lại ở bài chín. Chạy lại `tts` cho hai chuỗi; câu lên `version` 2.
 > [CẦN KIỂM] Đồng bằng sông Nin và đồng bằng sông Cửu Long đều do phù sa sông bồi.
 explanation_wrong.en: The river carried mud and sand there by erosion.
@@ -588,8 +596,8 @@ prompt.vi: Bờ sông bị lở, việc nào giúp ích nhất?
 image.brief: [ảnh] Bờ sông bằng đất bị lở thành vách thấp, rễ cây nhỏ lộ ra, có tuyết phủ (ảnh designer chọn 11/11), chụp gần vừa từ dưới mép nước; không có nhà, không có người, không có chữ. Khác ảnh `explore_erosion` (ảnh đó chụp xa cả khúc sông). Từ khoá tìm ảnh (EN): eroded riverbank exposed roots close
 image.alt.en: A riverbank falling in
 image.alt.vi: Bờ sông đang bị lở
-hint.en: Remember the Slowing it down picture.
-hint.vi: Em nhớ lại ô Làm chậm lại nhé.
+hint.en: Think of something that protects the bank.
+hint.vi: Em nghĩ xem thứ gì che chắn cho bờ sông nhé.
 explanation_correct.en: A stone bank stops water washing the soil away.
 explanation_correct.vi: Kè đá ngăn nước cuốn trôi đất ở bờ sông.
 explanation_wrong.en: A stone bank slows erosion down.
@@ -617,8 +625,8 @@ image.alt.vi: Kè đá dọc bờ sông
 
 #### option q5_dig
 correct: false
-feedback.en: Taking sand from the river makes banks fall faster.
-feedback.vi: Hút cát dưới sông làm bờ lở nhanh hơn.
+feedback.en: Taking sand out does not hold the bank in place.
+feedback.vi: Lấy cát đi thì không giữ được bờ sông.
 label.en: dig sand from the river
 label.vi: hút cát dưới sông
 image.brief: [hình vẽ] Một chiếc tàu hút cát trên sông, ống hút thả xuống nước, đống cát trên tàu, vẽ từ bờ; không có người, không có tên tàu, biển số, cờ hay chữ.
@@ -635,8 +643,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Rock cracked by roots is weathering, not erosion.
-statement.vi: Đá nứt vì rễ cây là phong hoá, không phải xói mòn.
+statement.en: Rock cracked by roots is weathering.
+statement.vi: Đá nứt vì rễ cây là phong hoá.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -646,8 +654,8 @@ answer: true
 image.brief: [ảnh] Rễ một cái cây trong rừng trùm lên và len vào khe một tảng đá lớn, chụp gần vừa (ảnh designer chọn 11/11: không thấy rõ hai mảnh đá tách đôi); khác ảnh `explore_weathering` (tường đá) và hình món `tray_roots_steps` (bậc đá); không có người, không có chữ. Từ khoá tìm ảnh (EN): tree roots splitting boulder forest
 image.alt.en: Tree roots over a big rock
 image.alt.vi: Rễ cây trùm lên tảng đá lớn
-hint.en: Remember how weathering and erosion are different.
-hint.vi: Em nhớ lại phong hoá khác xói mòn ở điểm nào nhé.
+hint.en: Think of roots cracking old stone steps.
+hint.vi: Em nghĩ tới rễ cây làm nứt bậc đá cũ nhé.
 explanation_correct.en: Erosion starts only when the broken bits are carried away.
 explanation_correct.vi: Chỉ khi mảnh vỡ bị mang đi mới là xói mòn.
 > SK-047 (15/11, nháp AI): gợi ý cũ là câu hỏi có/không ("mảnh đá có bị mang đi không?") mà câu trả lời quyết định đáp án; gợi ý mới trỏ chỗ phân biệt hai từ, bé tự áp vào cảnh rễ cây. Giải thích khi đúng bỏ "It" để đứng riêng được trên thẻ "Ý sai → Ý đúng" của màn Tổng kết.
@@ -760,6 +768,7 @@ image.alt.vi: Bên trong động Phong Nha
 - **q3 (15/11, SK-047):** `multi_choice` ba đáp án đúng, `version` 2.
 - **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/da-nao-tham-nuoc` (w1, SK-063; trước là bài lưu kho `da-dung-lam-gi`), `da-va-dat/da-nao-cung-hon` (w2), `thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet` (w3, SK-063; bài này đã có id). Chạy `ids` cho bài này để điền id câu w3.
 - **`version` (tester SK-063 N1, G5, 22/11):** w1 lên 2 (đổi cả câu), `explore` lên 2 (ví dụ bốn ô Làm chậm lại), q4 lên 2 (giải thích khi đúng thêm sông Nin). w3 là câu mới, giữ 1. Thẻ `phong_nha_card` đổi `fact` (thẻ không có `version`).
+- **SK-139 (08/12, H):** `explore` 2 → 3 (câu chính ô 2, 3, 4; ví dụ đổi nghĩa; chỗ nối *Thời tiết* 05 ở ví dụ ba ô Xói mòn). Quiz và Khởi động chỉ đổi chữ giải thích, gợi ý, feedback cùng nghĩa → giữ `version`; w3 (`recall_from` `thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet`) không đổi chữ vì bài đó còn dạy rễ giữ đất. Không đổi `id:`; không khối mới. Ghép ý chính giữ [1,2,3] (bài 06 mặc định, `KeyPointPicturesTests` không có dòng riêng; ios-dev kiểm nếu muốn thêm). Chạy lại `tts`: ý chính 2, 3; câu chính ô 2, 3, 4; ví dụ ô 1, 2, 3, 4; w2 hint; q1, q2 explanation_correct; q5 hint, feedback `q5_dig`; q6 hint.
 - **Câu "Em nghĩ sao?"** của bài một (`rocks_never_change`): bài này dạy ở ô `explore_forces`. Bài mười lăm cũ (hỏi lại ở w3) đã lưu kho (SK-062).
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Tảng đá hình cây nấm vào giỏ "Nước" → thẻ trượt về kệ, hiện `feedback` "What rubbed sand on this rock for years?"; sai lần hai → giỏ "Gió" sáng; Bậc đá nứt bung vào "Cây" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
 - **Nhãn dài:** "Mushroom-shaped rock", "Banyan roots on a wall" (thẻ Chơi, SK-079). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.

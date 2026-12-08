@@ -23,13 +23,18 @@ vi: Em so sánh được các loại đá qua vẻ ngoài.
 > Lệch Oak: Oak dặn cầm đá thật, không dùng ảnh; app chỉ có ảnh, nên mọi mẫu đá theo "Bộ mẫu đá" ở `_topic.md` (thấy rõ hạt, lỗ, lớp), còn việc cầm đá thật là thí nghiệm ở nhà (Ghi chú cho dev). "Secondary sources" không thành từ vựng, chỉ là ví dụ "tra tên trong sách về đá". Thêm ý "có loại đá từng là dung nham" để nối *Núi lửa*, không dùng tên "đá mác-ma" (main session chốt 11/11). Kính hiển vi kỹ thuật số không dùng. Không hỏi cứng, mềm, thấm nước.
 
 ## Ý chính
-1.en: A magnifying glass helps you look closely at rocks.
-1.vi: Kính lúp giúp em nhìn kỹ hòn đá.
-2.en: Rocks can have grains, holes or layers.
-2.vi: Đá có thể có hạt, có lỗ hoặc có từng lớp.
-3.en: Each kind of rock has its own name.
-3.vi: Mỗi loại đá có tên riêng.
-> Giữ nguyên chữ của `_topic.md`. Đi từ cụ thể (dụng cụ nhìn kỹ) tới trừu tượng (mỗi loại đá là một loại riêng, có tên riêng).
+1.en: Look closely, and rocks look different.
+1.vi: Em nhìn thật kỹ, sẽ thấy các hòn đá khác nhau.
+2.en: Some rocks have grains you can see. Some have tiny holes.
+2.vi: Có loại đá có hạt nhìn thấy được. Có loại đá có lỗ nhỏ li ti.
+3.en: Some rocks have layers. Each kind has its own name.
+3.vi: Có loại đá có từng lớp. Mỗi loại đá có tên riêng.
+> K1–K16 (SK-139, 08/12): trước 6/16 trượt (K1, K5, K9, K10, K13, K15; K14 máy 3 đạt), bậc "viết lại chữ"; sau 0/16 (đếm tay). K1 câu chính ô một là câu hỏi quen ("Do all rocks look the same?"), không còn "magnifying glass" (thuật ngữ mới của bài) ở câu chính ô đầu. K5 trục "Làm sao em biết hai hòn đá khác loại nhau?", ô một đặt câu hỏi, ô cuối trả lời (ví dụ ba: mỗi loại có vẻ ngoài và tên riêng). K8 ba ý không có tên khoa học. K9 ý ba nay ghép được một ô (cùng "layer", "rock" với ô Lớp). K14 tay 1 khái niệm mới (magnifying glass); `compare` đã gặp ở *Hô hấp* 03 ("so you can compare") và `grain` ở *Bề mặt Trái Đất* 05 ("tiny grains") nên không tính. Máy dự kiến 3 (magnifying glass, granite, pumice: hai từ sau là từ vựng extra giữ chủ ảnh Bộ mẫu đá). `granite`, `pumice`, `basalt`, `sandstone`, `slate`, `chalk` là tên mẫu đá có ảnh, chỉ là ví dụ/thẻ Chơi/lựa chọn Quiz (→ pm nhận ở mức bài, như tên sinh vật). K15 mỗi ô ≤ 3 ví dụ. K16 không số.
+> Soát K5, K8, K10, K13 (08/12): K5 đạt; K8 đạt; K10 đạt (q1, q2 ← ô một, ô Hạt; q3 ← ô Lỗ ví dụ ba; q4 ← ô Lớp ví dụ hai "dark grey slate in thin sheets"; q5 ← ô một ví dụ ba "some things only look like rock" và bài một; q6 ← ô một ví dụ hai, ô Lỗ, ô Lớp); K13 đạt. Câu EN ≤ 10 từ đã đếm tay ở mọi `explanation_*`, `hint`, `feedback` đã đổi.
+> Ghép ý chính (đếm tay, nhãn + câu chính của ô; **đổi so với trước**: `KeyPointPicturesTests` bài này từng ghi mặc định [1, 2, 3], nay dự kiến [1, 2, 4]): ý 1 ↔ ô Nhìn kỹ (ba từ chung: look, closely, rock); ý 2 ↔ ô Hạt (hai: rock, grain; ô Lỗ cũng hai nhưng không trội hơn, ô Hạt là ô cùng số thứ tự); ý 3 ↔ ô Lớp (hai: rock, layer; các ô khác chỉ một từ "rock"). Ý 3 không có chữ "look" để khỏi hoà điểm với ô Nhìn kỹ. Máy phải xác nhận bằng `validate --key-points`.
+> SK-139 vòng 2 (08/12): ý 2 thêm "you can see" (từ chung "see" với câu chính ô Hạt) để ý 2 hết hoà 2/2 giữa ô Hạt và ô Lỗ: ô Hạt nay 3 (rock, grain, see), ô Lỗ 2 (hole, tiny); ghép [1, 2, 4] giữ. Tay đếm, chưa chạy `--key-points`; cần clip ý chính 2 mới.
+> SK-139 vòng 3 (08/12, tester): (1) K8 `02:26` ý chính 1 bỏ cụm "magnifying glass" làm chủ ngữ: "Look closely, and rocks look different." (6 từ; kính lúp vẫn ở ví dụ một ô Nhìn kỹ, sau lời tả). Ghép: ý 1 ↔ ô Nhìn kỹ (look, closely, rock = 3; ô khác ≤ 1). (2) K1/K3 `02:171` câu chính ô Lỗ tả lỗ trước, tên sau: "Many tiny holes dot pumice." (5 từ; bỏ "was once hot lava", ví dụ ba "holes left by bubbles in lava" và q3 vẫn dạy). Không dùng "Some rocks have tiny holes" vì sẽ chung `rock` với ý chính 2 và hoà 3/3 với ô Hạt: ô Lỗ giữ 2 (hole, tiny), ô Hạt 3, ghép [1, 2, 4] giữ. (3) K5 `02:199` ví dụ ba ô Lớp trả lời trục: "look for grains, holes, layers: each kind has a name" (10 từ; ý "mỗi loại có tên riêng" của ý chính 3 giữ). Tay đếm, chạy `--key-points` xác nhận (→ dev, tester). Nợ nhẹ: K9 ý 2 gộp hạt và lỗ, K13 q2 giải thích chưa có "vì/nên", `01:182`; giữ.
+> Đi từ cụ thể (dụng cụ nhìn kỹ) tới trừu tượng (mỗi loại đá là một loại riêng, có vẻ ngoài và tên riêng).
 
 ## Khởi động
 
@@ -51,8 +56,8 @@ image.alt.en: Bare, rocky mountain tops
 image.alt.vi: Những đỉnh núi đá trơ trụi
 hint.en: Remember the From the ground picture in lesson one.
 hint.vi: Em nhớ lại ô Từ lòng đất ở bài một nhé.
-explanation_correct.en: At a quarry, people cut rock from the ground.
-explanation_correct.vi: Ở mỏ đá, người ta cắt đá từ lòng đất.
+explanation_correct.en: Rock is in the ground, so people dig a quarry.
+explanation_correct.vi: Đá nằm trong lòng đất, nên người ta đào mỏ đá.
 explanation_wrong.en: People dig rock out of the ground at a quarry.
 explanation_wrong.vi: Người ta đào đá từ lòng đất lên ở mỏ đá.
 > Ruộng lúa và cái ao cũng là nơi người ta đào đất, nên có sức hút. Ba ảnh cùng là cảnh rộng, chụp ngoài trời.
@@ -112,13 +117,15 @@ feedback_true.vi: Bê tông do người trộn xi măng, cát và sỏi.
 
 ## Học
 
+> Câu hỏi trục: How can we tell one kind of rock from another? · Làm sao em biết hai hòn đá là hai loại khác nhau?
+> SK-139 (08/12): trục mới. Ô một đặt câu hỏi ("Do all rocks look the same?", câu hỏi này cũng là misconception `rocks_all_look_same`) và dạy dụng cụ nhìn kỹ; ba ô sau là ba cách nhìn (hạt, lỗ, lớp); ô cuối Lớp trả lời trục (ví dụ ba: mỗi loại đá có vẻ ngoài và tên riêng). Không đổi thứ tự, khoá ô.
 > Bốn ô, theo kế hoạch bài hai ở `_topic.md`: nhìn kỹ (ý chính một), hạt, lỗ, lớp (ý chính hai). Mỗi ô gọi tên các loại đá (ý chính ba).
 > Ảnh mẫu đá theo "Bộ mẫu đá" (Quy ước hình mục ba ở `_topic.md`): một mẫu cầm tay, nền trơn, thấy rõ hạt, lỗ hay lớp, không chữ, không thước, không tay người.
 
 ### explore
 id: cfa039dc-6d48-44e4-8ce4-0674732a26fe
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -127,20 +134,18 @@ complete_when: all_seen
 label.en: Look closely
 label.vi: Nhìn kỹ
 color: gi_dong
-sentence.en: A magnifying glass helps you look closely at rocks.
-sentence.vi: Kính lúp giúp em nhìn kỹ hòn đá.
+sentence.en: Do all rocks look the same? Look closely.
+sentence.vi: Đá nào cũng giống nhau sao? Em nhìn thật kỹ nhé.
 image.brief: [hình vẽ] Một chiếc kính lúp đặt nghiêng trên một hòn đá xám trên mặt bàn gỗ, qua mặt kính thấy bề mặt hòn đá to hơn; không có tay người, không có chữ, không có logo. Câu q3 dùng lại ảnh này (hình câu hỏi). Từ khoá tìm ảnh (EN): magnifying glass on rock
 image.alt.en: A magnifying glass on a rock
 image.alt.vi: Kính lúp đặt trên hòn đá
-examples.1.en: use a magnifying glass
-examples.1.vi: dùng kính lúp
-examples.2.en: look at the colour
-examples.2.vi: nhìn màu sắc
-examples.3.en: look for grains, holes or layers
-examples.3.vi: tìm hạt, lỗ hay lớp
-examples.4.en: find its name in a rock book
-examples.4.vi: tra tên đá trong sách về đá
-> Ví dụ bốn là "nguồn thứ cấp" của Oak, nói bằng lời thường.
+examples.1.en: tiny things look bigger: use a magnifying glass
+examples.1.vi: vật nhỏ trông to hơn: dùng kính lúp
+examples.2.en: two grey rocks can be different kinds
+examples.2.vi: hai hòn đá xám có thể là hai loại khác nhau
+examples.3.en: some things only look like rock
+examples.3.vi: có thứ chỉ trông giống đá thôi
+> SK-139: câu chính thành câu hỏi quen (K1, K5), thuật ngữ "magnifying glass" chuyển xuống ví dụ một, sau lời tả "tiny things look bigger" (K3). Ví dụ hai cho q6 (hai hòn xám khác loại; chỉ nhìn màu chưa đủ), ví dụ ba cho q5 (thứ trông giống đá, K10). Bỏ "look at the colour", "look for grains, holes or layers" (ba cách nhìn nằm ở ba ô sau) và "find its name in a rock book" (nguồn thứ cấp của Oak: không còn câu nào dựa vào; ý "tên riêng" nằm ở ô cuối). [Nghe thử] ví dụ một có dấu hai chấm.
 
 #### group explore_grains
 label.en: Grains
@@ -164,8 +169,8 @@ examples.3.vi: hạt lấp lánh nhiều màu
 label.en: Holes
 label.vi: Lỗ
 color: do_son
-sentence.en: Pumice has tiny holes and was once hot lava.
-sentence.vi: Đá bọt có lỗ nhỏ li ti, từng là dung nham nóng.
+sentence.en: Many tiny holes dot pumice.
+sentence.vi: Nhiều lỗ nhỏ li ti chi chít trên đá bọt.
 image.brief: Dùng lại hình `pumice`. Từ khoá tìm ảnh (EN): pumice rock sample
 image.alt.en: A pale grey rock
 image.alt.vi: Hòn đá màu xám nhạt
@@ -190,9 +195,11 @@ image.alt.en: A yellow-brown rock
 image.alt.vi: Hòn đá màu vàng nâu
 examples.1.en: sandstone with stripes
 examples.1.vi: sa thạch có vân sọc
-examples.2.en: dark grey slate
-examples.2.vi: đá phiến xám sẫm
-> Rà chữ tester 11/11 (n2): ví dụ hai cũ "slate that splits into thin sheets" gần trùng nguyên văn câu q4, nên q4 thành nhớ lại ô Học. Nay ví dụ chỉ gọi tên và màu; ý "tấm mỏng" bé tự nhìn ra ở mép ảnh đá phiến (q4) rồi nghe ở giải thích.
+examples.2.en: dark grey slate, in thin sheets
+examples.2.vi: đá phiến xám sẫm, gồm những tấm mỏng
+examples.3.en: look for grains, holes, layers: each kind has a name
+examples.3.vi: hãy tìm hạt, lỗ, lớp: mỗi loại đá có một tên
+> Rà chữ tester 11/11 (n2): ví dụ hai cũ "slate that splits into thin sheets" gần trùng nguyên văn câu q4. SK-139: q4 cần ô Học nói đá phiến gồm tấm mỏng (K10), nên ví dụ hai nói "in thin sheets" (không nói "splits", không chép câu hỏi q4 "made of thin, flat sheets"); bé vẫn phải nhìn mép ảnh đá phiến. Ví dụ ba là câu trả lời trục (K5): nhìn hạt, lỗ, lớp thì biết hai hòn đá là hai loại, mỗi loại có tên riêng.
 > Nối từ `layer` (chiếc bánh nhiều lớp) đã học ở *Bề mặt Trái Đất* bài ba. Chuyện cát, bùn lắng xuống thành từng lớp để bài tám.
 > [CẦN KIỂM] Vân sọc của sa thạch là các lớp cát lắng xuống; đá phiến tách được thành tấm mỏng. Không nói lớp của đá phiến do bùn lắng (`_topic.md`).
 
@@ -333,8 +340,8 @@ image.alt.en: Many different rocks on a table
 image.alt.vi: Nhiều hòn đá khác nhau trên bàn
 hint.en: Remember the Look closely picture.
 hint.vi: Em nhớ lại ô Nhìn kỹ nhé.
-explanation_correct.en: A magnifying glass helps you see tiny grains on rocks.
-explanation_correct.vi: Kính lúp giúp em thấy những hạt rất nhỏ trên đá.
+explanation_correct.en: It makes small things bigger, so you see tiny grains.
+explanation_correct.vi: Nó làm vật nhỏ to hơn, nên em thấy những hạt rất nhỏ.
 explanation_wrong.en: A magnifying glass makes small things look bigger.
 explanation_wrong.vi: Kính lúp làm vật nhỏ trông to hơn.
 > Đèn pin (cũng giúp nhìn rõ hơn) và gương (cũng để nhìn) có sức hút. Ba ảnh đều mới, cùng là một dụng cụ trên nền trơn. Ảnh kính lúp ở đây khác ảnh từ vựng `magnifying_glass` và ảnh ô `explore_look`, để đáp án không phải ảnh duy nhất bé vừa gặp ở phần Học (rút kinh nghiệm SK-037 N2).
@@ -385,8 +392,8 @@ hint.en: Think of granite under a magnifying glass.
 hint.vi: Em nhớ lại đá hoa cương khi soi kính lúp nhé.
 explanation_correct.en: Granite's shiny grains are big enough to see.
 explanation_correct.vi: Hạt lấp lánh của đá hoa cương to, nhìn thấy được.
-explanation_wrong.en: Granite is full of shiny grains you can see.
-explanation_wrong.vi: Đá hoa cương có nhiều hạt lấp lánh nhìn thấy được.
+explanation_wrong.en: Grains are the tiny bits that make up granite.
+explanation_wrong.vi: Hạt là những mẩu nhỏ tạo nên đá hoa cương.
 > A2 (SK-043, 14/11): câu điền bỏ "nhiều màu" cho ngắn (còn tám chữ có ô trống); ý "nhiều màu" còn ở ví dụ ô Hạt.
 > Gợi ý không gọi tên ô "Grains" (trùng nhãn đáp án). Hình câu hỏi là kính lúp, không phải ảnh đá hoa cương (ảnh đó cho thấy hạt).
 > Ba thẻ là ba món ăn quen ở Việt Nam minh hoạ ba từ: bánh bò nhiều lỗ, bánh lớp, hạt gạo. Cùng là hình vẽ đồ ăn (theo hình designer 11/11); không thẻ nào là hình bé vừa thấy ở phần Học.
@@ -430,8 +437,8 @@ image.alt.en: A magnifying glass on a rock
 image.alt.vi: Kính lúp đặt trên hòn đá
 hint.en: Look closely at the surface of each rock.
 hint.vi: Em nhìn thật kỹ mặt từng hòn đá nhé.
-explanation_correct.en: Gas bubbles in the lava left these tiny holes.
-explanation_correct.vi: Bọt khí trong dung nham để lại những lỗ nhỏ này.
+explanation_correct.en: Bubbles in cooling lava left holes in pumice and basalt.
+explanation_correct.vi: Bọt khí trong dung nham đang nguội để lại lỗ trong đá bọt và đá ba-dan.
 explanation_wrong.en: Pumice and basalt both have tiny holes.
 explanation_wrong.vi: Đá bọt và đá ba-dan đều có lỗ nhỏ li ti.
 > DOK 2: quan sát và phân loại bốn mẫu đá theo một đặc điểm nhìn được. Đá hoa cương (lốm đốm) và sa thạch (sần hạt cát) dễ bị nhìn nhầm là có lỗ. Bốn ảnh đều là mẫu đá bé đã gặp ở phần Học hoặc phần Chơi, cùng nền kem. `alt` chỉ tả màu.
@@ -486,8 +493,8 @@ image.alt.en: An open quarry
 image.alt.vi: Mỏ đá lộ thiên
 hint.en: Look closely at the edge of each rock.
 hint.vi: Em nhìn kỹ mép của từng hòn đá nhé.
-explanation_correct.en: Slate splits along its layers into thin, flat sheets.
-explanation_correct.vi: Đá phiến tách theo lớp thành từng tấm mỏng, phẳng.
+explanation_correct.en: Slate has thin layers, so it splits into flat sheets.
+explanation_correct.vi: Đá phiến có các lớp mỏng, nên nó tách thành từng tấm phẳng.
 explanation_wrong.en: The edge of slate shows many thin sheets.
 explanation_wrong.vi: Mép đá phiến có nhiều tấm mỏng xếp chồng.
 > A2 (SK-043, 14/11): câu hỏi cũ mười chín chữ ("Hòn đá của Nam…"), bỏ nhân vật Nam, còn chín chữ.
@@ -535,8 +542,8 @@ image.alt.en: A grey rocky mountain
 image.alt.vi: Núi đá vôi màu xám
 hint.en: Think about where each one comes from.
 hint.vi: Em nghĩ xem mỗi thứ từ đâu mà có nhé.
-explanation_correct.en: The pebble is real rock, worn smooth by water.
-explanation_correct.vi: Hòn cuội là đá thật, được nước mài nhẵn.
+explanation_correct.en: Nature made the pebble, so it is real rock.
+explanation_correct.vi: Tự nhiên làm ra hòn cuội, nên nó là đá thật.
 explanation_wrong.en: Only the pebble is real rock from nature.
 explanation_wrong.vi: Chỉ hòn cuội là đá thật có sẵn trong tự nhiên.
 > A2 (SK-043, 14/11): bỏ câu ngữ cảnh "Ba thứ này trông hơi giống đá" (câu hỏi cũ mười lăm chữ, nay năm chữ); ba ảnh tự cho thấy điều đó.
@@ -597,8 +604,8 @@ image.alt.en: Two grey rocks side by side
 image.alt.vi: Hai hòn đá xám đặt cạnh nhau
 hint.en: Think about what makes each kind of rock different.
 hint.vi: Em nghĩ xem điều gì làm các loại đá khác nhau nhé.
-explanation_correct.en: Colour is not enough; look closely at holes and grains.
-explanation_correct.vi: Nhìn màu thôi chưa đủ, em xem kỹ lỗ và hạt.
+explanation_correct.en: Colour is not enough, so look closely. One has holes, one has layers.
+explanation_correct.vi: Chỉ nhìn màu chưa đủ, nên em nhìn thật kỹ. Một hòn có lỗ, hòn kia có lớp.
 > SK-047 (15/11, nháp AI): câu cũ "Only one has holes…" cần hình hai hòn đá bên cạnh mới hiểu; trên thẻ "Ý sai → Ý đúng" của màn Tổng kết không có hình đó, nên câu mới tự đứng được.
 explanation_wrong.en: Look for grains, holes and layers, not just colour.
 explanation_wrong.vi: Em nhìn hạt, lỗ và lớp, không chỉ nhìn màu.

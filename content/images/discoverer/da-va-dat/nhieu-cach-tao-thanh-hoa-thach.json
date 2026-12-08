@@ -75,7 +75,7 @@
     },
     "learn.explore.explore_palaeo": {
       "same_as": "palaeontologist",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "lesson": "da-va-dat/mary-anning-nguoi-san-hoa-thach"
     },
     "tray.tray_amber_insect": {
       "source": "Wikimedia Commons",
@@ -185,7 +185,7 @@
     },
     "q2.q2_palaeontology": {
       "same_as": "vocab.palaeontologist",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "lesson": "da-va-dat/mary-anning-nguoi-san-hoa-thach"
     },
     "q2.q2_stars": {
       "same_as": "q5",
@@ -328,7 +328,7 @@
     },
     "vocab.palaeontology": {
       "same_as": "palaeontologist",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+      "lesson": "da-va-dat/mary-anning-nguoi-san-hoa-thach"
     },
     "vocab.soft_body": {
       "same_as": "learn.explore.explore_soft"

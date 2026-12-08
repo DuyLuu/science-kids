@@ -370,9 +370,6 @@
       },
       "note": "SK-063 (designer 22/11): vách đá cao dựng đứng bên biển ở Bempton (Anh), bọt sóng trắng ở chân vách, có chim biển nhỏ; không người, không nhà, không thuyền. Ảnh dọc, cắt còn khoảng 5:6 cho lưới bốn lựa chọn và thẻ từ cliff 4:3 (dưới ngưỡng 1,6). Ảnh vách biển Barbados ngang hơn nhưng có hai người trên đỉnh vách nên không dùng."
     },
-    "vocab.cliff": {
-      "same_as": "q3.q3_cliff"
-    },
     "tray.tray_natural_group": {
       "same_as": "learn.explore.explore_slow"
     },

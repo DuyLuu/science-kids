@@ -19,7 +19,7 @@ vi: Đá sinh ra thế nào?
 en: I can describe three ways rocks are formed.
 vi: Em kể được ba cách đá hình thành.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-063 bảng A, ngày 22/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` sau bài ba (câu w1 trỏ bài ba).
-> Ba nhóm đá nói bằng lời thường (SK-063 khuyến nghị 4, Quyết định đã ghi 3): "từ đá nóng chảy", "từ các lớp", "đá biến đổi". Ba tên khoa học (đá mác-ma, đá trầm tích, đá biến chất) chỉ là từ vựng `extra`; không câu nào hỏi tên nhóm.
+> Ba nhóm đá nói bằng lời thường (SK-063 khuyến nghị 4, Quyết định đã ghi 3): "từ đá nóng chảy", "từ các lớp", "đá biến đổi". Ba tên khoa học (đá mác-ma, đá trầm tích, đá biến chất) từng là từ vựng `extra`; SK-139 bỏ cả ba (K14); không câu nào hỏi tên nhóm.
 > Nối *Bề mặt Trái Đất* bài 4 *Núi lửa* (dung nham nguội thành đá mới) ở câu w2 và ô Từ đá nóng chảy, không dạy lại núi lửa phun ra sao. Không dạy chu trình đá (Scientist #3, mức hiểu).
 > Sửa misconception mới `all_rocks_from_lava` (`_topic.md`) ở ô Từ các lớp, ô Dấu vết trong đá và câu q6 (gắn key, Na nói đúng). Bé vừa nghe nhiều về dung nham (bài một câu w2, bài này câu w2, ô một) nên dễ nghĩ đá nào cũng từ dung nham mà ra.
 
@@ -30,6 +30,9 @@ vi: Em kể được ba cách đá hình thành.
 2.vi: Các lớp cát và bùn có thể bị ép thành đá.
 3.en: Heat and pressure can change one rock into another.
 3.vi: Sức nóng và sức ép có thể biến loại đá này thành loại đá khác.
+> K1–K16 (SK-139, 08/12): trước 6/16 trượt (K4, K5, K10, K13, K14, K15), bậc "viết lại chữ"; sau 0/16 (đếm tay). K1 ô một nhắc *Núi lửa* (dung nham, mác-ma đã học), câu chính không có thuật ngữ mới. K4 ý "sức ép" có "như đôi tay ấn bột" (ô Từ các lớp, ví dụ ba), ý "đá đổi mà không chảy" có "như đất sét nung cứng lại" (ô Đá biến đổi, ví dụ ba) [CẦN KIỂM]. K5 trục "Đá được tạo ra thế nào, và dấu vết nào cho em biết?", ô một có câu hỏi dẫn, ô cuối Dấu vết trong đá trả lời vế hai. K8 ba ý không có tên. K10 q6 nay dựa vào ô Từ các lớp ví dụ hai ("chalk, from tiny sea shells": vỏ sinh vật biển nằm trong lớp). K14 tay 1 (pressure); `form`, `heat`, `magma` đã gặp trước; **bỏ ba từ vựng extra** igneous rock, sedimentary rock, metamorphic rock (xem dưới), thêm `magma` (đã học). K15 mỗi ô ≤ 3 ví dụ. K16 không số.
+> Soát K5, K8, K10, K13 (08/12): K5 đạt; K8 đạt; K10 đạt (q1 ← ô Từ đá nóng chảy; q2 ← ô Từ các lớp ví dụ ba, ô Đá biến đổi; q3 ← ô Từ đá nóng chảy ví dụ hai, ba và ô Dấu vết ví dụ một; q4 ← ô Dấu vết ví dụ ba; q5 ← ô Từ các lớp; q6 ← ô Từ các lớp ví dụ hai; w1 ← bài ba; w2 ← *Núi lửa*); K13 đạt. Câu EN ≤ 10 từ đã đếm tay ở mọi `explanation_*`, `hint`, `feedback` đã đổi.
+> Ghép ý chính (đếm tay; `KeyPointPicturesTests` mặc định [1, 2, 3] giữ, ba ý ghép thật chứ không nhờ ô còn lại): ý 1 ↔ ô Từ đá nóng chảy (ba từ chung: melt, rock, cool); ý 2 ↔ ô Từ các lớp (năm: layer, sand, mud, press, rock); ý 3 ↔ ô Đá biến đổi (bốn: heat, pressure, change, rock).
 > Đi từ thứ bé đã thấy ở bài *Núi lửa* (dung nham nguội), tới điều xảy ra rất chậm (các lớp bị ép), tới điều xảy ra sâu, không ai thấy (đá biến đổi).
 > [CẦN KIỂM] Giản lược ba nhóm đá cho trẻ bảy đến chín tuổi: đá mác-ma hình thành khi mác-ma hay dung nham nguội và cứng lại; đá trầm tích hình thành khi cát, bùn, vỏ sinh vật lắng thành lớp rồi bị nén, gắn chặt; đá biến chất hình thành khi đá có sẵn bị sức nóng và sức ép biến đổi mà không nóng chảy.
 
@@ -55,12 +58,12 @@ image.alt.vi: Ba hòn đá xếp thành hàng
 answer: false
 hint.en: Remember the scratch test in lesson three.
 hint.vi: Em nhớ lại trò thử cào ở bài ba nhé.
-explanation_correct.en: Most rocks are hard, but chalk is soft.
-explanation_correct.vi: Phần lớn đá cứng, nhưng đá phấn thì mềm.
+explanation_correct.en: A fingernail scratches chalk, so not all rocks are hard.
+explanation_correct.vi: Móng tay cào xước được đá phấn, nên không phải đá nào cũng cứng.
 explanation_wrong.en: A fingernail can scratch soft rocks like chalk.
 explanation_wrong.vi: Móng tay cào xước được đá mềm như đá phấn.
-feedback_true.en: Chalk and soapstone are soft rocks.
-feedback_true.vi: Đá phấn và đá xà phòng là đá mềm.
+feedback_true.en: Chalk and soapstone are soft, so a nail scratches them.
+feedback_true.vi: Đá phấn và đá xà phòng mềm, nên móng tay cào xước được.
 > Câu `true_false` đáp án Sai: `explanation_correct` đứng một mình được (thẻ ôn "Ý sai → Ý đúng", SK-047). Chữ EN giống câu w2 của bài lưu kho `04-thang-do-cung-mohs.md`; bài đó không còn trong gói nên không trùng câu.
 > Hình câu hỏi là ba mẫu đá xếp hàng (đá phấn, đá cẩm thạch, đá hoa cương) không có vết xước: hình tả vật được hỏi, không là bằng chứng.
 
@@ -115,6 +118,9 @@ image.alt.vi: Tro xám bay lên từ núi lửa
 
 ## Học
 
+> Câu hỏi trục: How are rocks made, and what clues show it? · Đá được tạo ra thế nào, và dấu vết nào cho em biết?
+> SK-139 (08/12): trục mới (Mục tiêu "kể được ba cách đá hình thành"). Ô một mở bằng câu hỏi dẫn (chuyện gì xảy ra khi dung nham nguội); ba ô đầu là ba cách; ô cuối Dấu vết trong đá trả lời vế "dấu vết nào" (lỗ hay hạt to, lớp phẳng, vân uốn cong). Không đổi thứ tự, nhãn, câu chính, khoá ô; chỉ bớt ví dụ cho ≤ 3 mỗi ô (K15) và thêm hai so sánh (K4).
+> [CẦN KIỂM] So sánh mới: sức ép như đôi tay ấn bột (ô Từ các lớp); đá biến đổi mà không chảy như đất sét nung cứng lại (ô Đá biến đổi). Cả hai chỉ so ở chỗ "bị ép" và "đổi mà không chảy ra"; đá không nhào được như bột, và nung đất sét làm đất đổi chất. Người duyệt xét có gây hiểu sai không.
 > Bốn ô, từ cụ thể tới trừu tượng: ba cách đá hình thành (ý chính một, hai, ba), rồi cách đọc dấu vết trên hòn đá để đoán đá hình thành thế nào (ô bốn, là nền cho câu q3, q4, q6).
 > Mỗi ô nêu các loại đá bé đã gặp ở bài hai, ba (đá ba-dan, đá bọt, đá hoa cương, sa thạch, đá phấn, đá phiến, đá cẩm thạch, đá xà phòng), để bé xếp lại những hòn đá quen theo cách chúng hình thành.
 > Ô Từ các lớp không nói vỏ sò và không nói đá vôi: câu q6 để bé tự suy ra hòn đá đầy vỏ sò hình thành từ các lớp (rút kinh nghiệm SK-036 N2: lời Na không là một câu của ô Học).
@@ -136,10 +142,10 @@ sentence.vi: Dung nham, mác-ma nguội đi rồi cứng lại thành đá mới
 image.brief: Dùng lại hình `explore_new_rock` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava field cooled coast ferns
 image.alt.en: Cooled lava made new land by the sea
 image.alt.vi: Dung nham nguội thành đất mới bên bờ biển
-examples.1.en: basalt, from lava
-examples.1.vi: đá ba-dan, từ dung nham
-examples.2.en: pumice, full of gas holes
-examples.2.vi: đá bọt, đầy lỗ khí
+examples.1.en: what happens when lava cools?
+examples.1.vi: chuyện gì xảy ra khi dung nham nguội?
+examples.2.en: basalt and pumice, from lava
+examples.2.vi: đá ba-dan và đá bọt, từ dung nham
 examples.3.en: granite, cooled slowly deep down
 examples.3.vi: đá hoa cương, nguội chậm sâu dưới đất
 > [CẦN KIỂM] Đá ba-dan hình thành khi dung nham nguội; đá bọt hình thành khi dung nham nhiều bọt khí nguội rất nhanh; đá hoa cương hình thành khi mác-ma nguội rất chậm sâu dưới lòng đất nên hạt to. Ô nói "lava and magma" để đá hoa cương (từ mác-ma, không phải dung nham) cũng đúng.
@@ -155,12 +161,10 @@ image.alt.en: A cliff with many layers of rock
 image.alt.vi: Vách đá có nhiều lớp
 examples.1.en: sandstone, from sand
 examples.1.vi: sa thạch, từ cát
-examples.2.en: chalk, from tiny bits of sea life
-examples.2.vi: đá phấn, từ mảnh vỏ sinh vật biển tí hon
-examples.3.en: layers pile up very slowly
-examples.3.vi: các lớp chồng lên rất chậm
-examples.4.en: the weight on top presses them hard
-examples.4.vi: sức nặng bên trên ép chặt các lớp
+examples.2.en: chalk, from tiny sea shells
+examples.2.vi: đá phấn, từ những vỏ sinh vật biển tí hon
+examples.3.en: the weight on top presses, like hands on dough
+examples.3.vi: sức nặng bên trên ép xuống, như đôi tay ấn bột
 > [CẦN KIỂM] Giản lược: cát, bùn lắng thành lớp, bị các lớp bên trên đè nén và được chất khoáng gắn lại thành đá (chữ cho trẻ chỉ nói "ép"). Đá phấn từ vỏ rất nhỏ của sinh vật biển, như thẻ `chalk_card` bài ba. Bài bảy (hoá thạch) dùng lại ý "các lớp bùn cát ép thành đá" mà không dạy lại.
 
 #### group explore_changed
@@ -172,14 +176,12 @@ sentence.vi: Sâu dưới lòng đất, sức nóng và sức ép dần làm đ�
 image.brief: [ảnh] Một vách đá lộ ngoài trời có nhiều dải đá sáng, tối bị uốn cong thành sóng, như bị bóp lại, chụp gần vừa; ưu tiên ảnh USGS (phạm vi công cộng) hay CC0; không có người, không có thước, búa, không có chữ. Câu q4 (lựa chọn đúng) dùng lại ảnh này. Từ khoá tìm ảnh (EN): folded metamorphic rock layers outcrop
 image.alt.en: Rock with bent, wavy bands
 image.alt.vi: Vách đá có vân uốn lượn
-examples.1.en: limestone can become marble
-examples.1.vi: đá vôi có thể thành đá cẩm thạch
-examples.2.en: mud rock can become slate
-examples.2.vi: đá bùn có thể thành đá phiến
-examples.3.en: soapstone formed this way, too
-examples.3.vi: đá xà phòng cũng hình thành như vậy
-examples.4.en: the rock does not melt
-examples.4.vi: đá không bị nóng chảy
+examples.1.en: limestone becomes marble; mud rock becomes slate
+examples.1.vi: đá vôi thành đá cẩm thạch; đá bùn thành đá phiến
+examples.2.en: soapstone formed this way, too
+examples.2.vi: đá xà phòng cũng hình thành như vậy
+examples.3.en: it never melts, like clay baked hard
+examples.3.vi: đá không chảy ra, như đất sét nung cứng lại
 > [CẦN KIỂM] Đá vôi biến chất thành đá cẩm thạch; đá phiến sét (đá bùn) biến chất thành đá phiến; đá xà phòng là đá biến chất. Ví dụ bốn giữ ranh giới với ô một: đá biến đổi không chảy ra rồi nguội lại.
 
 #### group explore_clues
@@ -191,14 +193,12 @@ sentence.vi: Vẻ ngoài của đá cho biết đá hình thành thế nào.
 image.brief: [sơ đồ ghép ảnh] Ba mẫu đá của Bộ mẫu đá xếp một hàng ngang trên nền kem, cùng cỡ: `pumice`, `tray_sandstone`, `granite` (cả ba ở bài `da-va-dat/nhin-ky-cac-loai-da`); không có chữ, không có số, không có mũi tên. Câu q2 dùng lại hình này (hình câu hỏi).
 image.alt.en: Three different rocks in a row
 image.alt.vi: Ba hòn đá khác nhau xếp thành hàng
-examples.1.en: tiny holes: gas in cooling lava
-examples.1.vi: lỗ nhỏ: khí trong dung nham đang nguội
+examples.1.en: tiny holes or big grains: melted rock
+examples.1.vi: lỗ nhỏ hay hạt to: đá nóng chảy
 examples.2.en: flat layers: sand and mud
 examples.2.vi: lớp phẳng: cát và bùn
-examples.3.en: big shiny grains: very slow cooling
-examples.3.vi: hạt to lấp lánh: nguội rất chậm
-examples.4.en: bent bands: heat and pressure
-examples.4.vi: vân uốn cong: sức nóng và sức ép
+examples.3.en: bent bands: heat and pressure
+examples.3.vi: vân uốn cong: sức nóng và sức ép
 > Ô nối bài hai (hạt, lỗ, lớp): bài hai dạy cách nhìn, ô này cho biết vì sao đá trông như vậy. [Nghe thử] bốn ví dụ có dấu hai chấm.
 > [CẦN KIỂM] Hạt to trong đá hoa cương là do mác-ma nguội rất chậm; vân uốn cong là dấu hiệu đá bị ép (đá biến chất có dải).
 
@@ -334,8 +334,8 @@ image.alt.en: A volcano with red lava
 image.alt.vi: Núi lửa có dung nham đỏ
 hint.en: Think of new land made by a volcano.
 hint.vi: Em nghĩ tới vùng đất mới do núi lửa tạo ra nhé.
-explanation_correct.en: Basalt is dark lava rock, often with tiny holes.
-explanation_correct.vi: Đá ba-dan là đá dung nham sẫm màu, thường có lỗ nhỏ.
+explanation_correct.en: Lava cools and hardens, so it becomes basalt.
+explanation_correct.vi: Dung nham nguội và cứng lại, nên thành đá ba-dan.
 explanation_wrong.en: Cooled lava becomes dark basalt.
 explanation_wrong.vi: Dung nham nguội đi thành đá ba-dan sẫm màu.
 > DOK 1: nhớ lại ví dụ một ô Từ đá nóng chảy. `alt` câu hỏi theo bài bảy (bỏ chữ "erupting", trùng chữ của bài *Núi lửa*). Ba lựa chọn là ba mẫu đá cùng nền kem, mỗi mẫu thuộc một cách hình thành.
@@ -383,10 +383,10 @@ sentence.vi: Sức nóng và {1} có thể biến loại đá này thành loại
 answers: q2_pressure
 hint.en: Think of the heavy rock lying on top.
 hint.vi: Em nghĩ tới cả khối đá nặng đè lên trên nhé.
-explanation_correct.en: Deep rock is squeezed by all the rock above.
-explanation_correct.vi: Đá ở sâu bị cả khối đá bên trên ép chặt.
-explanation_wrong.en: Heat and pressure deep down change rock slowly.
-explanation_wrong.vi: Sức nóng và sức ép sâu dưới đất làm đá dần thay đổi.
+explanation_correct.en: Rock above presses down hard, so deep rock changes.
+explanation_correct.vi: Đá bên trên ép xuống rất mạnh, nên đá ở sâu đổi khác.
+explanation_wrong.en: Pressure is a hard squeeze, like hands on dough.
+explanation_wrong.vi: Sức ép là một lực ép mạnh, như đôi tay ấn bột.
 > Câu Từ mới: ô trống là từ core `pressure`. Câu không có gốc từ "press". Hai thẻ sai cũng làm đá thay đổi, nhưng ở trên mặt đất (bài sáu sẽ dạy), nên có sức hút. Ba thẻ cùng là ảnh chụp.
 
 #### bank q2_pressure
@@ -400,8 +400,8 @@ image.alt.vi: Đôi tay ấn mạnh khối bột mềm
 #### bank q2_rain
 label.en: rain
 label.vi: mưa
-feedback.en: Rain wears rock away on the surface.
-feedback.vi: Mưa bào mòn đá ở trên mặt đất.
+feedback.en: Rain falls on top of the ground, not deep down.
+feedback.vi: Mưa rơi trên mặt đất, không xuống sâu được.
 image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
 image.alt.en: Heavy rain falling
 image.alt.vi: Mưa to đang rơi
@@ -429,8 +429,8 @@ image.alt.en: Magma under a volcano and lava outside
 image.alt.vi: Mác-ma dưới núi lửa và dung nham bên ngoài
 hint.en: Look for tiny holes or big shiny grains.
 hint.vi: Em tìm đá có lỗ nhỏ hay hạt to lấp lánh nhé.
-explanation_correct.en: Pumice cooled fast. Granite cooled slowly, deep down.
-explanation_correct.vi: Đá bọt nguội nhanh. Đá hoa cương nguội chậm ở sâu dưới đất.
+explanation_correct.en: Pumice has tiny holes and granite has big grains. Both cooled from melted rock.
+explanation_correct.vi: Đá bọt có lỗ nhỏ, đá hoa cương có hạt to. Cả hai nguội đi từ đá nóng chảy.
 explanation_wrong.en: Pumice and granite both came from melted rock.
 explanation_wrong.vi: Đá bọt và đá hoa cương đều từ đá nóng chảy.
 > DOK 2: phân loại bốn mẫu đá theo cách hình thành, dùng dấu vết ở ô bốn (lỗ, hạt to). Đá hoa cương có sức hút ngược: bé dễ nghĩ đá từ núi lửa phải sẫm màu và có lỗ. Hai lựa chọn sai thuộc hai cách còn lại. Hai đáp án đúng.
@@ -485,10 +485,10 @@ image.alt.en: A rock with bent stripes
 image.alt.vi: Hòn đá có vân uốn cong
 hint.en: Think what could bend rock without melting it.
 hint.vi: Em nghĩ xem điều gì làm đá cong mà không chảy ra nhé.
-explanation_correct.en: Squeezed for a long time, the bands slowly bent.
-explanation_correct.vi: Bị ép rất lâu, các dải đá dần uốn cong.
-explanation_wrong.en: Heat and pressure deep down bent these bands.
-explanation_wrong.vi: Sức nóng và sức ép sâu dưới đất làm vân đá cong.
+explanation_correct.en: Heat and pressure squeeze rock, so its bands bend.
+explanation_correct.vi: Sức nóng và sức ép làm đá bị ép chặt, nên các dải đá uốn cong.
+explanation_wrong.en: Heat and pressure were strong, so the bands bent.
+explanation_wrong.vi: Sức nóng và sức ép rất mạnh, nên vân đá cong lại.
 > DOK 2: áp ví dụ bốn ô Dấu vết trong đá vào một hòn đá mới. Hai câu, mỗi câu tối đa mười từ. Ba lựa chọn là ba hình ô Học của ba cách hình thành, cùng là ảnh cảnh đá chụp ngoài trời; đáp án không là ảnh duy nhất bé đã thấy.
 > [CẦN KIỂM] Dải sáng tối uốn cong (như đá gơ-nai) là dấu hiệu đá biến chất bị ép. Lớp trầm tích cũng có thể bị uốn nếp mà chưa biến chất; ảnh câu hỏi phải là đá biến chất có dải khoáng vật, không phải lớp trầm tích uốn nếp.
 
@@ -523,7 +523,7 @@ image.alt.vi: Vách đá có vân uốn lượn
 ### q5
 id: 6cdb2247-009a-47ee-9ca9-65c20c067d3e
 format: order_sequence
-version: 2
+version: 3
 dok: 2
 prompt.en: How does sand become sandstone?
 prompt.vi: Cát thành sa thạch như thế nào?
@@ -533,8 +533,8 @@ image.alt.vi: Một đống cát nhỏ
 answer: q5_settle, q5_pile, q5_press
 hint.en: Find the first step, then the next one.
 hint.vi: Em tìm bước đầu tiên, rồi bước tiếp theo nhé.
-explanation_correct.en: This takes a very, very long time.
-explanation_correct.vi: Việc này mất một thời gian rất, rất dài.
+explanation_correct.en: Each step is slow, so it takes very long.
+explanation_correct.vi: Mỗi bước đều chậm, nên việc này mất rất lâu.
 explanation_wrong.en: Sand settles, layers pile up, then they press into rock.
 explanation_wrong.vi: Cát lắng xuống, các lớp chồng lên, rồi ép thành đá.
 > DOK 2: xếp thứ tự các bước của ý chính hai. Ba thẻ là ba khung hình vẽ cùng nét bộ "Mặt cắt lòng đất" (gốc ở bài bảy `da-va-dat/hoa-thach-hinh-thanh-the-nao`; bài này đứng trước bài bảy nên designer vẽ ba khung này cùng lúc với bộ đó). `order_sequence` không có `feedback`; app đọc `hint`. Thẻ trong file không theo thứ tự đúng.
@@ -548,8 +548,8 @@ image.alt.en: Bottom layers pressed into rock
 image.alt.vi: Lớp dưới cùng bị ép thành đá
 
 #### item q5_settle
-label.en: sand settles on the sea floor
-label.vi: cát lắng xuống đáy biển
+label.en: sand settles down
+label.vi: cát lắng xuống
 image.brief: [hình vẽ] Bộ "Mặt cắt lòng đất": cùng chỗ đáy biển, nước xanh nhạt, những hạt cát nhỏ đang chìm dần xuống, đáy chỉ có một lớp cát mỏng; không có con vật, không có mũi tên, không có chữ.
 image.alt.en: Sand sinking to the sea floor
 image.alt.vi: Cát chìm dần xuống đáy biển
@@ -584,8 +584,8 @@ image.alt.en: A rock full of shells
 image.alt.vi: Hòn đá đầy vỏ sò
 hint.en: Think about where shells usually lie.
 hint.vi: Em nghĩ xem vỏ sò thường nằm ở đâu nhé.
-explanation_correct.en: Shells lay in mud, then got pressed into rock.
-explanation_correct.vi: Vỏ sò nằm trong bùn, rồi bị ép cùng thành đá.
+explanation_correct.en: Shells lie in sand and mud. So this rock formed in layers.
+explanation_correct.vi: Vỏ sò nằm trong cát và bùn. Nên hòn đá này hình thành từ các lớp.
 explanation_wrong.en: Shells could not stay whole in hot lava.
 explanation_wrong.vi: Vỏ sò không thể còn nguyên trong dung nham nóng.
 feedback_false.en: Shells lie in mud and sand, not in hot lava.
@@ -631,41 +631,17 @@ image.alt.en: Red-hot glowing metal
 image.alt.vi: Kim loại nung đỏ rực
 > Hình gốc là hình tự vẽ thanh kim loại nung đỏ của *Bên trong Trái Đất* (gợi độ nóng rất cao, không có ngọn lửa); brief gốc có từ khoá "iron red hot glowing".
 
-### igneous_rock
-id: b5f801a9-9125-406e-95b0-202bcf52e871
+### magma
+id: 303df641-a746-49af-86e8-9bcc0fe591fa
 tier: extra
-term.en: igneous rock
-term.vi: đá mác-ma
-example.en: Basalt and granite are igneous rocks.
-example.vi: Đá ba-dan và đá hoa cương là đá mác-ma.
-image.brief: Dùng lại hình `granite` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): granite rock sample
-image.alt.en: A grey rock
-image.alt.vi: Hòn đá màu xám
-> Tên khoa học chỉ là từ đọc thêm; quiz không hỏi (khuyến nghị 4). Nghe thử EN "igneous", VI "mác-ma".
-
-### sedimentary_rock
-id: 9ce16f86-ae4e-44b6-b266-141d10fad7dd
-tier: extra
-term.en: sedimentary rock
-term.vi: đá trầm tích
-example.en: Sandstone and chalk are sedimentary rocks.
-example.vi: Sa thạch và đá phấn là đá trầm tích.
-image.brief: Dùng lại hình `tray_sandstone` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): sandstone rock sample layers
-image.alt.en: A yellow-brown rock
-image.alt.vi: Hòn đá màu vàng nâu
-> Bài bảy dạy từ `sediment` · "trầm tích" ở mức core; ở đây chỉ là tên đọc thêm. Nghe thử EN "sedimentary".
-
-### metamorphic_rock
-id: 25f13bf1-e930-4bda-b78a-54abf55343c7
-tier: extra
-term.en: metamorphic rock
-term.vi: đá biến chất
-example.en: Marble and slate are metamorphic rocks.
-example.vi: Đá cẩm thạch và đá phiến là đá biến chất.
-image.brief: Dùng lại hình `marble` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): white marble rock sample
-image.alt.en: A white sparkly rock
-image.alt.vi: Hòn đá trắng lấp lánh
-> Nghe thử EN "metamorphic".
+term.en: magma
+term.vi: mác-ma
+example.en: Magma is melted rock deep under the ground.
+example.vi: Mác-ma là đá nóng chảy sâu dưới lòng đất.
+image.brief: Dùng lại hình `q4_underground` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): magma chamber diagram underground
+image.alt.en: Melted rock deep under the ground
+image.alt.vi: Đá nóng chảy sâu dưới lòng đất
+> SK-139 (08/12): **bỏ ba từ vựng extra** `igneous_rock` (id b5f801a9-9125-406e-95b0-202bcf52e871), `sedimentary_rock` (id 9ce16f86-ae4e-44b6-b266-141d10fad7dd), `metamorphic_rock` (id 25f13bf1-e930-4bda-b78a-54abf55343c7), cả ba là tên khoa học đọc thêm (SK-063 khuyến nghị 4; Quiz không hỏi) và là thuật ngữ mà máy đếm (K14 máy 4 với `pressure`, trần 3). Ba ảnh của ba từ chỉ là hình dùng lại (`granite`, `tray_sandstone`, `marble`), không gốc ảnh nào bị mất. **Thêm `magma`** (extra, id trống) là từ đã học ở *Bề mặt Trái Đất* 04, không tính K14, để từ vựng còn bốn khối (form, pressure, heat, magma); câu w2 hỏi tên "magma" nên có chỗ ôn. Bài bảy dạy `sediment` core như đã định; tên "đá trầm tích, đá mác-ma, đá biến chất" không còn ở app (→ pm: bảng "Tên gọi" ở `_topic.md` còn ghi, không đổi).
 
 ## Thưởng
 
@@ -706,13 +682,14 @@ image.alt.vi: Đá cẩm thạch trắng có vân xám
   | `explore_clues` ba mẫu đá | ô Học, hình câu q2, từ `form` | 3 |
 - **Cùng kiểu trong một câu:** w2 ba hình vẽ cùng sơ đồ `explore_magma` của *Núi lửa* (một hình dùng lại, hai bản mới); q1, q3 mẫu đá cùng nền kem; q2 ba ảnh chụp; q4 ba ảnh cảnh đá ngoài trời; q5 ba hình vẽ cùng bộ.
 - **Không có cảnh thiên tai, không có người.** Ảnh tay ấn bột chỉ thấy tay.
+- **SK-139 (08/12):** bỏ ba từ vựng `igneous_rock`, `sedimentary_rock`, `metamorphic_rock` nên ba chỗ dùng lại (`granite`, `tray_sandstone`, `marble`) bớt một chỗ mỗi ảnh (`tray_sandstone` còn 2 chỗ; số chốt theo `images check`). Thêm từ `magma` dùng lại `be-mat-trai-dat/nui-lua/q4_underground` (một chỗ nữa với `w2_magma`); `alt` đúng như `w2_magma`. Không ảnh mới.
 - **Ảnh thật khác brief (designer 22/11):** `q2_pressure` (và từ `pressure`) là tay ấn bột nhào bánh, không phải đất nặn; giữ ảnh, `alt` đã sửa theo ảnh.
 - **Màu:** Học: Từ đá nóng chảy `do_son`, Từ các lớp `vang_hoe`, Đá biến đổi `cham`, Dấu vết trong đá `gi_dong`. Giỏ: ba giỏ cùng màu ô Học tương ứng.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: form, pressure, heat).
+  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: form, pressure, heat). Từ vựng SK-139: form, pressure, heat (core) + magma (extra, `id:` trống); bỏ ba tên đá extra.
   - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_melted_group`, `tray_layers_group`, `tray_changed_group`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `true_false` (w1, ôn bài ba, Sai), `single_choice` (w2, ôn *Núi lửa*). DOK 1.
   - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q5, `version` 2, ba thẻ), `true_false` (q6 Đúng, `speaker: na`, `misconception: all_rocks_from_lava`). Năm format. DOK 1, 1, 2, 2, 2, 3.
@@ -721,5 +698,5 @@ image.alt.vi: Đá cẩm thạch trắng có vân xám
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Đá phiến vào giỏ "Từ các lớp" → thẻ trượt về kệ, hiện `feedback` "Slate was once mud rock. What happened deep down?"; sai lần hai → giỏ "Đá biến đổi" sáng; Đá bọt vào "Từ đá nóng chảy" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
 - **Số từ EN trên một màn:** Học khoảng hai mươi chín từ (mục tiêu 8, hướng dẫn 3, bốn nhãn 9, câu dài nhất 10, ô Từ mới 3). Quiz nhiều chữ nhất: q4 (câu hỏi 11, ba nhãn 11), q5 (câu hỏi 5, ba thẻ 17), q6 (khoảng mười bảy).
 - **Từ EN có thể ngoài Starters/Movers:** form, pressure, heat, melted, magma, lava, ash, basalt, pumice, granite, sandstone, chalk, slate, marble, soapstone, limestone, layer, band, igneous, sedimentary, metamorphic, dough, concrete, brick, rock sugar.
-- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "mác-ma", "ba-dan", bốn ví dụ có dấu hai chấm ở ô Dấu vết trong đá; EN "igneous", "sedimentary", "metamorphic".
+- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "mác-ma", "ba-dan", ba ví dụ có dấu hai chấm ở ô Dấu vết trong đá, ví dụ một ô Đá biến đổi có dấu chấm phẩy; EN "pumice", "basalt".
 - **Bộ thẻ:** `set: rocks`, thẻ `marble_card` mới.
