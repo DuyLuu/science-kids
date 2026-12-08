@@ -27,12 +27,15 @@ vi: Em nói được lũ lụt và hạn hán khác nhau thế nào.
 ## Ý chính
 1.en: In a flood, water covers land that is usually dry.
 1.vi: Khi có lũ lụt, nước tràn ngập những nơi thường ngày khô ráo.
-2.en: A drought is a long time with too little rain.
-2.vi: Hạn hán là khi trời mưa quá ít trong một thời gian dài.
+2.en: Too little rain falls for a long time. We call it a drought.
+2.vi: Trời mưa quá ít trong một thời gian dài. Ta gọi đó là hạn hán.
 3.en: Rain far away can make a river flood here.
 3.vi: Mưa ở nơi xa cũng có thể làm sông ở đây dâng lũ.
 > [CẦN KIỂM] như `flood_only_where_it_rains` và `drought_is_one_hot_day` ở `_topic.md`.
 > Ba ý đi từ hai hiện tượng nhìn thấy được (nước ngập, đất khô nứt), tới điều phải lập luận (nước mưa ở nơi xa theo sông chảy về).
+> K1–K16 (SK-137, 08/12): bậc viết lại chữ (tự chấm trước: trượt 3 tiêu chí nặng K4, K5, K10); làm ở mức viết lại ví dụ Học, giải thích và gợi ý Quiz; giữ ý chính, nhãn và câu chính các ô, Chơi (`arrange_board` SK-117), ảnh, đáp án, lựa chọn, từ vựng; trước trượt 5/16 (K4, K5, K10, K13, K15) → sau 0/16. K14 tay = 2 (flood, drought; `rise` nằm trong danh sách từ quen của máy); `crop`, `store` là từ đời thường (tier extra, đề nghị dev xem). K4: nước mưa ở xa theo sông chảy về như một đường ống dài (ô Mưa ở nơi xa, mới). K5: trục ở dưới `## Học`; ví dụ một ô Mưa ở nơi xa là câu hỏi dẫn; ô Hai mùa (ô cuối) trả lời "lũ lụt và hạn hán khác nhau thế nào" (quá nhiều nước, quá ít nước). K8: ba ý chính không "X is called Y", không thuật ngữ mới ngoài flood, drought (nhãn). K10: q1 ← ô Lũ lụt; q2 ← ô Hạn hán; q3 ← ô Hạn hán ví dụ hai, ba (nay nói giếng cạn, cỏ úa: trước là điều Học không nói); q4 ← ô Mưa ở nơi xa (nước chảy xuống) và đời thường; q5 ← ô Lũ lụt; q6 ← ô Mưa ở nơi xa; Khởi động ← bài được trỏ. K13: mọi giải thích có "so", "but" hoặc so sánh, không chép câu chính. K15: ba ví dụ mỗi ô. K16: không số.
+> Vòng 2 (08/12, theo tester và pm): ý chính 2 đổi sang tả trước, tên sau ("Too little rain falls for a long time. We call it a drought."; còn chung với ô Hạn hán: too, little, rain, long, time, drought; ghép [1,2,3] giữ); câu chính ô Lũ lụt có `> K1:` (flood là hiện tượng bé đã biết); K13: q3, q4, q5 `explanation_correct` thêm "so"/"but". `version` giữ (đáp án, lựa chọn không đổi).
+> Soát K5, K8, K10, K13 (08/12): K5 đạt; K8 đạt; K10 đạt (q3, hai đáp án cũ ngoài Học đã đưa vào ô Hạn hán); K13 đạt. Câu EN ≤ 10 từ đã đếm tay ở mọi `explanation_*`, `hint`, `feedback` đã đổi.
 
 ## Khởi động
 
@@ -59,10 +62,10 @@ answers: w1_sea
 hint.en: Think of the typhoon photo taken from space.
 hint.vi: Em nghĩ tới tấm ảnh cơn bão chụp từ vũ trụ nhé.
 > SK-047 (16/11, nháp AI, quét cùng loại): gợi ý cũ "Remember the Storm season card." · "Em nhớ lại ô Mùa mưa bão nhé." trỏ ô có câu chứa sẵn đáp án. Gợi ý trỏ bằng chứng: ảnh vệ tinh cơn bão ở ô "Biển ấm" bài ba chỉ thấy mây xoáy trên biển. `version` 2.
-explanation_correct.en: Warm sea water helps a typhoon grow strong.
-explanation_correct.vi: Nước biển ấm giúp bão lớn mạnh.
-explanation_wrong.en: Typhoons form over warm seas, then move to land.
-explanation_wrong.vi: Bão sinh ra trên biển ấm, rồi đi vào đất liền.
+explanation_correct.en: Warm sea water feeds a typhoon, so it grows.
+explanation_correct.vi: Nước biển ấm nuôi bão, nên bão lớn dần.
+explanation_wrong.en: Typhoons grow over warm seas, where warm water feeds them.
+explanation_wrong.vi: Bão lớn lên trên biển ấm, nơi nước ấm nuôi bão.
 > SK-063 (22/11, nháp AI): câu đổi theo ý chính một của bài ba mới ("Typhoons start over warm seas."), `version` 3. Câu EN đọc xuôi với cả ba thẻ ("the warm sea", "the warm mountain", "the warm forest"); câu VI đặt chỗ trống trước chữ "ấm", đọc xuôi với "biển", "núi", "rừng". Hình câu hỏi đổi từ ti vi dự báo (bài ba bỏ ô "Dự báo") sang sân nhà lặng gió của câu q6 bài ba: cảnh trong cơn bão, không cho thấy biển (ảnh bão trên biển sẽ lộ đáp án).
 > Câu q1 bài ba hỏi cùng ý bằng ba ảnh này (một ngày trước): đây là câu nhớ lại có giãn cách, cố ý. Ba thẻ là ba ảnh nơi chốn của phần Chơi bài *Đất và nước trên Trái Đất*, cùng số ít, cùng ảnh chụp.> Rà chữ tester 11/11 (N8): bỏ thẻ "city" · "thành phố" (ảnh thành phố mù bụi của *Hô hấp*, `alt` "Thành phố mù bụi" đưa ý khói bụi vào bài; `_topic.md` đã hẹn không nhắc). Thẻ "mountains" đổi thành "mountain" cho cùng số ít với hai thẻ kia. Lệch đề xuất một chỗ: tester đề xuất thẻ "lake" (hồ nước); ảnh hồ đã là lựa chọn sai ở câu w2 ("Which one is a river?"), dùng thêm ở đây thành hai câu trong một bài chung một hình cùng vai (`_topic.md`, Quy ước hình mục bảy). Nên thẻ thứ ba là "forest" · "rừng" (ảnh khu rừng cùng phần Chơi đó).
 
@@ -106,8 +109,8 @@ image.alt.en: White and grey clouds over the fields
 image.alt.vi: Mây trắng và mây xám trên cánh đồng
 hint.en: Remember the Water card in the Earth lessons.
 hint.vi: Em nhớ lại ô Phần nước ở bài Đất và nước trên Trái Đất nhé.
-explanation_correct.en: A river flows a long way across the land.
-explanation_correct.vi: Dòng sông chảy dài qua đồng ruộng, làng mạc.
+explanation_correct.en: A river keeps flowing, unlike a still pond or lake.
+explanation_correct.vi: Dòng sông cứ chảy mãi, không đứng yên như ao hồ.
 explanation_wrong.en: A river's water keeps flowing along.
 explanation_wrong.vi: Nước sông chảy thành dòng không ngừng.
 > Ba ảnh là ba món của phần Chơi bài một *Bề mặt Trái Đất* (nhóm "Sông và suối", "Hồ và ao"). Hồ và ao có sức hút vì cũng là nơi có nước.
@@ -155,16 +158,18 @@ answer: true
 hint.en: Look up at the sky just before it rains.
 hint.vi: Em nhìn lên trời ngay trước khi mưa nhé.
 > SK-047 (16/11, nháp AI, quét cùng loại): gợi ý cũ "Remember the Rainy card in the first lesson." · "Em nhớ lại ô Trời mưa ở bài đầu tiên nhé." trỏ ô có câu "Rain is water that falls from clouds.", trùng từng chữ với câu khẳng định. Gợi ý mới trỏ một điều bé thấy được: trước cơn mưa trời kéo mây đen. `version` 2.
-explanation_correct.en: Lots of rain fills up the rivers.
-explanation_correct.vi: Mưa nhiều thì sông đầy nước.
-explanation_wrong.en: Rain falls from the clouds.
-explanation_wrong.vi: Mưa rơi xuống từ những đám mây.
+explanation_correct.en: Clouds drop their water, so lots of rain fills rivers.
+explanation_correct.vi: Mây trút nước xuống, nên mưa nhiều thì sông đầy nước.
+explanation_wrong.en: Clouds hold tiny drops, and they fall as rain.
+explanation_wrong.vi: Mây chứa giọt nước nhỏ, và chúng rơi xuống thành mưa.
 feedback_false.en: Clouds hold tiny drops that fall as rain.
 feedback_false.vi: Mây chứa giọt nước nhỏ, rơi xuống thành mưa.
 > Câu giữ đúng chữ câu của ô "Trời mưa" bài một. Hình câu hỏi là mưa đang rơi, không thấy mây. Giải thích khi đúng bắc cầu sang ô "Lũ lụt".
 
 ## Học
 
+> Câu hỏi trục: How are floods and droughts different? · Lũ lụt và hạn hán khác nhau thế nào?
+> SK-137 (08/12): trục mới (Mục tiêu: "nói được lũ lụt và hạn hán khác nhau thế nào"). Ô cuối "Two seasons" trả lời (lũ là quá nhiều nước, hạn là quá ít; một nơi có thể gặp cả hai). Nhãn, câu chính và ý chính giữ nguyên; thứ tự ô giữ.
 > Bốn ô:
 > - Lũ lụt (ý chính một) và Hạn hán (ý chính hai): hai ảnh thật, một cảnh quá nhiều nước, một cảnh quá ít nước;
 > - Mưa ở nơi xa (ý chính ba): mưa trên núi chảy xuống suối, ra sông, đi rất xa; ô không nói "nơi lũ về có khi trời vẫn nắng" (để câu q6 là việc vận dụng), không nói "chỗ trũng ngập trước" (để câu q4 là việc vận dụng);
@@ -187,6 +192,7 @@ label.vi: Lũ lụt
 color: cham
 sentence.en: In a flood, water covers land that is usually dry.
 sentence.vi: Lũ lụt là khi nước tràn ngập nơi thường ngày khô ráo.
+> K1: câu chính nêu "flood" · "lũ lụt" vì đây là hiện tượng bé đã nghe và thấy ở mùa mưa (Explorer *Thời tiết và các mùa* bài 4; tin mưa lũ), không phải thuật ngữ lạ; câu vẫn tả điều nhìn thấy (nước tràn nơi khô ráo), `flood` là từ vựng chính của bài (vòng 2, 08/12).
 image.brief: [hình vẽ] Một cánh đồng và con đường làng bị ngập nước đục màu nâu sau mưa lớn, nhìn từ xa; hàng cây và cọc rào đứng trong nước, mấy ngôi nhà ở xa vẫn nguyên vẹn; trời xám; không có người, không có xe bị cuốn, không có nhà đổ, không có con vật, không có chữ. Câu q1, phần trái của ô "Hai mùa" và từ flood dùng lại hình này. Từ khoá tìm ảnh (EN): flooded field road village brown water
 > Theo hình designer 11/11: không có ảnh lũ hợp lệ (ảnh lũ Việt Nam trên Commons có biển chữ, hoặc là ảnh một trận bão có người gặp nạn), nên vẽ; vì vậy cả ba lựa chọn câu q1 cũng là hình vẽ.
 image.alt.en: A field and a road under brown water
@@ -197,9 +203,7 @@ examples.2.en: a river gets too full
 examples.2.vi: sông đầy nước, tràn qua bờ
 examples.3.en: roads and fields under water
 examples.3.vi: đường sá, ruộng đồng ngập nước
-examples.4.en: the water is brown and muddy
-examples.4.vi: nước lũ đục ngầu
-> Ví dụ bốn chuẩn bị ô "Cùng người lớn" của bài này (nước lũ bẩn, che giấu hố sâu); trước SK-063 là ô "Nước lũ" của bài năm cũ, nay lưu kho.
+> SK-137 (08/12): ba ví dụ (trước bốn, K15); bỏ "the water is brown and muddy" (ý nước lũ bẩn nay chỉ ở ô "Cùng người lớn"; giải thích câu q1 không còn nói "brown").
 
 #### group explore_drought
 label.en: Drought
@@ -212,13 +216,12 @@ image.alt.en: Dry ground cracked into pieces
 image.alt.vi: Mặt đất khô nứt thành nhiều mảng
 examples.1.en: weeks or months with little rain
 examples.1.vi: nhiều tuần, nhiều tháng ít mưa
-examples.2.en: ponds and rivers get low
-examples.2.vi: ao hồ, sông suối cạn nước
-examples.3.en: the ground dries and cracks
-examples.3.vi: đất khô, nứt nẻ
-examples.4.en: plants and crops dry up
-examples.4.vi: cây trồng khô héo
+examples.2.en: ponds, rivers and wells run low
+examples.2.vi: ao, sông và giếng cạn nước
+examples.3.en: grass and crops turn brown
+examples.3.vi: cỏ và cây trồng úa vàng
 > Ví dụ một sửa `drought_is_one_hot_day` (một thời gian dài, không phải một ngày). Ảnh đất nứt nẻ là hình câu q2 của bài *Động đất và sóng thần* (ở đó dùng để gợi "vỡ thành nhiều mảng"); ở đây đúng nghĩa đất khô hạn.
+> SK-137 (08/12, K10, K15): ba ví dụ (trước bốn). Ví dụ hai, ba đổi để câu q3 (giếng cạn nước, đồng cỏ úa vàng) hỏi đúng điều ô Học đã nói; bỏ "the ground dries and cracks" (ảnh ô đã cho thấy đất nứt).
 > [CẦN KIỂM] Hạn hán làm sông, hồ cạn, cây trồng thiếu nước; ở đồng bằng sông Cửu Long mùa khô còn có nước mặn lấn vào sông (chưa đưa vào chữ cho trẻ).
 
 #### group explore_far_rain
@@ -230,14 +233,14 @@ sentence.vi: Mưa trên núi chảy theo sông về những nơi khác.
 image.brief: [hình vẽ] Tranh phong cảnh nhìn xa: bên trái là dãy núi có mây đen và mưa xám, nước từ núi chảy thành mấy dòng suối, nhập vào một con sông lớn uốn khúc chảy ra xa về phía đồng bằng ở mép phải; không phải bản đồ, không có tên nơi chốn, không có đường biên giới, không có mũi tên, không có chữ; không có người, không có nhà gần sông. Câu q4 vẽ cùng nét.
 image.alt.en: Rain on the mountains runs into a river
 image.alt.vi: Mưa trên núi chảy xuống sông
-examples.1.en: rain falls on hills and mountains
-examples.1.vi: mưa rơi trên đồi núi
-examples.2.en: water runs into streams and rivers
-examples.2.vi: nước chảy xuống suối, ra sông
-examples.3.en: the river carries it a long way
-examples.3.vi: sông mang nước đi rất xa
-examples.4.en: the river rises and spreads out
-examples.4.vi: nước sông dâng lên, tràn ra hai bên
+examples.1.en: so how does far-away rain reach us?
+examples.1.vi: vậy mưa ở nơi xa tới chỗ mình bằng cách nào?
+examples.2.en: rain on mountains runs into streams, then rivers
+examples.2.vi: mưa trên núi chảy xuống suối, rồi ra sông
+examples.3.en: the river carries it far, like a pipe
+examples.3.vi: sông mang nước đi xa, như một đường ống dài
+> SK-137 (08/12): ba ví dụ (trước bốn, K15). K5: ví dụ một là câu hỏi dẫn. K4: "nước mưa ở xa theo sông về" là điều bé không thấy; so sánh đường ống (đổ nước vào đầu này, nước ra đầu kia). Ví dụ hai gộp hai chặng đầu của chuỗi Chơi (mưa to ở nơi xa, nước chảy xuống suối); ví dụ ba là chặng "sông mang nước đi xa"; hai chặng sau (sông đầy, sông tràn bờ) bé tự nối từ ô Lũ lụt ("a river gets too full").
+> [CẦN KIỂM] So sánh mới: sông mang nước mưa từ xa về giống một đường ống dài chuyển nước (đúng ở điểm "nước vào ở đầu này, ra ở đầu kia"; sông không kín như ống và còn nhận thêm nước dọc đường).
 > [CẦN KIỂM] như `flood_only_where_it_rains` ở `_topic.md`.
 > Tranh chỉ vẽ phía núi đang mưa và dòng sông chảy đi, không vẽ làng nắng ở cuối sông: câu q6 để bé tự suy ra "ở đây trời nắng mà sông vẫn có thể dâng lũ" (rút kinh nghiệm SK-036 N2).
 
@@ -251,14 +254,12 @@ image.brief: [sơ đồ ghép ảnh] Hai nửa ghép cạnh nhau theo một đư
 > Theo hình designer 11/11: nửa phải đổi từ ảnh đất nứt của *Động đất và sóng thần* sang hình vẽ ruộng nứt nẻ của kệ Chơi, để hai nửa cùng là hình vẽ (ô Lũ lụt nay là hình vẽ). Alt giữ.
 image.alt.en: A flooded field next to a dry field
 image.alt.vi: Ruộng ngập nước bên cạnh đất khô nứt nẻ
-examples.1.en: too much water in the rainy season
-examples.1.vi: mùa mưa, có khi quá nhiều nước
-examples.2.en: too little water in the dry season
-examples.2.vi: mùa khô, có khi quá ít nước
-examples.3.en: one place can have both in a year
-examples.3.vi: một nơi có thể gặp cả hai trong một năm
-examples.4.en: families store water for dry days
-examples.4.vi: nhiều nhà trữ nước cho những ngày hạn
+examples.1.en: flood: too much water; drought: too little
+examples.1.vi: lũ lụt là quá nhiều nước; hạn hán là quá ít
+examples.2.en: one place can have both in a year
+examples.2.vi: một nơi có thể gặp cả hai trong một năm
+examples.3.en: families store water for dry days
+examples.3.vi: nhiều nhà trữ nước cho những ngày hạn
 > [CẦN KIỂM] Ví dụ ba: nhiều vùng ở Việt Nam (miền Trung, đồng bằng sông Cửu Long) có thể gặp lũ vào mùa mưa và hạn vào mùa khô.
 > Ví dụ bốn nối từ `store` (chum hứng nước mưa); phần Chơi cũ có nhóm "Trữ nước", Chơi mới (SK-117 lô 5) là chuỗi mưa → sông tràn bờ và không còn nhóm này.
 
@@ -275,10 +276,8 @@ examples.1.en: keep out of flood water, deep or shallow
 examples.1.vi: tránh xa nước lũ, dù nông hay sâu
 examples.2.en: it can hide holes and sharp things
 examples.2.vi: nước lũ có thể che giấu hố sâu, vật sắc
-examples.3.en: flood water can be dirty, with germs
-examples.3.vi: nước lũ bẩn, có thể mang mầm bệnh
-examples.4.en: keep far away from fallen power lines
-examples.4.vi: tránh thật xa dây điện bị đứt
+examples.3.en: keep far away from fallen power lines
+examples.3.vi: tránh thật xa dây điện bị đứt
 > Ô mới (SK-063): các câu an toàn của bài lưu kho `an-toan-khi-co-bao-lu` (ý chính ba, ô "Nước lũ", ô "Dây điện", misconception `shallow_floodwater_safe`). G3: không câu Khởi động, Quiz nào hỏi về an toàn. Hình dùng lại hình vẽ của bài lưu kho (bạn nhỏ nắm tay người lớn trên bậc thềm khô, nhìn ra đường ngập ở xa).
 > Câu ô dùng "dry ground" · "chỗ khô ráo", không dùng "high ground" · "chỗ cao" (bảng Tên gọi ở `_topic.md`).
 > [CẦN KIỂM] như `shallow_floodwater_safe` ở `_topic.md`; lời khuyên tránh xa dây điện đứt và vũng nước gần đó; nước lũ có thể mang mầm bệnh.
@@ -386,10 +385,10 @@ image.alt.en: A river with a small boat
 image.alt.vi: Dòng sông có con đò nhỏ
 hint.en: Look for water on land that is usually dry.
 hint.vi: Em tìm chỗ nước tràn lên nơi thường ngày khô ráo nhé.
-explanation_correct.en: Brown floodwater covers the field and even the road.
-explanation_correct.vi: Nước lũ nâu đục tràn ngập cả ruộng lẫn đường.
-explanation_wrong.en: Floodwater covers land that is usually dry.
-explanation_wrong.vi: Nước lũ tràn lên chỗ thường ngày khô ráo.
+explanation_correct.en: The field is usually dry, but water covers it now.
+explanation_correct.vi: Ruộng thường khô, nhưng bây giờ nước tràn ngập.
+explanation_wrong.en: Only the flooded field has water over dry land.
+explanation_wrong.vi: Chỉ ruộng ngập có nước tràn lên chỗ vốn khô.
 > Câu nhớ lại ý chính một. Ba hình vẽ cùng một kiểu: một cánh đồng ở ba trạng thái (ngập nước, khô nứt, lúa xanh bình thường). Hình ngập nước là hình ô Học, hình ruộng nứt là món của kệ Chơi, hình lúa xanh là hình vẽ của *Hô hấp*, nên đáp án không là hình duy nhất bé đã thấy.> Theo hình designer 11/11: ô Lũ lụt là hình vẽ, nên hai lựa chọn sai đổi sang hình vẽ cho cùng loại (trước: ảnh đất nứt của *Động đất và sóng thần*, ảnh ruộng lúa của *Khủng long*).
 > Hình câu hỏi là dòng sông lúc bình thường (vật liên quan, không phải đáp án).
 
@@ -437,10 +436,10 @@ sentence.vi: Mưa quá ít trong thời gian dài gọi là {1}.
 answers: q2_drought
 hint.en: Think of ponds and fields after many dry weeks.
 hint.vi: Em nghĩ tới ao, ruộng sau nhiều tuần không mưa nhé.
-explanation_correct.en: A drought can last for weeks or even months.
-explanation_correct.vi: Hạn hán có thể kéo dài nhiều tuần, cả nhiều tháng.
-explanation_wrong.en: Too little rain for a long time makes a drought.
-explanation_wrong.vi: Quá ít mưa trong thời gian dài thì có hạn hán.
+explanation_correct.en: Many dry weeks leave ponds and fields short of water.
+explanation_correct.vi: Nhiều tuần khô hạn làm ao và ruộng thiếu nước.
+explanation_wrong.en: Rain stays away for weeks, so the land dries out.
+explanation_wrong.vi: Mưa vắng nhiều tuần, nên đất khô cạn.
 > SK-047 (15/11, nháp AI): câu Từ mới phải điền một từ core của bài (flood, drought, rise); câu cũ điền "rain". Câu mới đảo câu của ô Hạn hán: cho nghĩa, bé chọn từ. Ba thẻ là ba thiên tai bé đã học (hạn hán, lũ lụt, bão), cùng là hình vẽ; hai thẻ sai đều là "nhiều nước", ngược với hạn hán. Hình câu hỏi đổi sang mưa to (không cho thấy hạn hán), vốn là hình câu hỏi của câu w3; ở A2 hình này ẩn vì mọi thẻ từ có hình. `version` 2; ba thẻ cũ (gió, nắng, mưa) bỏ. Gợi ý cũ trỏ ô "Drought", tên ô là đáp án.
 
 #### bank q2_drought
@@ -483,8 +482,8 @@ image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
 hint.en: Think what too little rain does.
 hint.vi: Em nghĩ xem mưa quá ít thì sẽ ra sao nhé.
-explanation_correct.en: With little rain, water in the ground runs low.
-explanation_correct.vi: Ít mưa thì nước dưới đất cũng cạn dần.
+explanation_correct.en: Little rain falls, so water in the ground runs low.
+explanation_correct.vi: Mưa ít, nên nước dưới đất cũng cạn dần.
 explanation_wrong.en: In a drought, wells run dry and fields turn brown.
 explanation_wrong.vi: Khi hạn hán, giếng cạn nước và cỏ úa vàng.
 > DOK 2: phân loại bốn cảnh mới (không có ở Học hay Chơi) thành cảnh hạn hán và cảnh lũ. Hai lựa chọn sai là cảnh quá nhiều nước, có sức hút với bé chưa tách được hai hiện tượng. Bốn nhãn cùng dạng "danh từ số nhiều + động từ".> Rà chữ tester 11/11 (n8): hai đáp án cũ "rivers get low", "crops dry up" gần như chép ví dụ ô Hạn hán, gợi ý cũ còn trỏ thẳng các ví dụ đó, nên câu chỉ là nhớ lại. Nay hai đáp án là hai cảnh hạn hán ô Học chưa nói (giếng cạn, đồng cỏ úa), gợi ý chỉ cách nghĩ; câu giữ `dok: 2` và thứ tự câu.
@@ -539,8 +538,8 @@ image.alt.en: Hills, a river, a low field and a high road
 image.alt.vi: Đồi núi, dòng sông, ruộng trũng và đường đắp cao
 hint.en: Look where the river water will go first.
 hint.vi: Em nhìn xem nước sông sẽ tràn tới đâu trước nhé.
-explanation_correct.en: Water runs down and fills low places first.
-explanation_correct.vi: Nước chảy xuống và làm ngập chỗ trũng trước.
+explanation_correct.en: Water runs downhill, so low places fill first.
+explanation_correct.vi: Nước chảy xuống thấp, nên chỗ trũng ngập trước.
 explanation_wrong.en: The low field by the river fills with water first.
 explanation_wrong.vi: Ruộng trũng ven sông bị ngập nước trước.
 > DOK 2: dự đoán từ ý chính ba (nước mưa chảy từ núi xuống theo sông) và hiểu biết đời sống (nước chảy chỗ trũng). Ô Học không nói "chỗ trũng ngập trước".
@@ -588,8 +587,8 @@ answer: false
 hint.en: Remember where a flood puts water.
 hint.vi: Em nhớ lại lũ lụt làm nước tràn lên chỗ nào nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ là câu hỏi có/không mà câu trả lời ("không khô") quyết định đáp án. Gợi ý mới trỏ định nghĩa ở ý chính một, bé tự áp vào cái hồ.
-explanation_correct.en: A flood is water where land is usually dry.
-explanation_correct.vi: Lũ lụt là nước tràn lên chỗ thường ngày khô.
+explanation_correct.en: A lake keeps its water, but a flood spills over.
+explanation_correct.vi: Hồ giữ nước ở yên trong chỗ của mình, nhưng lũ lụt thì tràn ra ngoài.
 explanation_wrong.en: A full lake is just a lake.
 explanation_wrong.vi: Hồ đầy nước vẫn chỉ là cái hồ.
 feedback_true.en: A lake holds water in its own place.
@@ -621,8 +620,8 @@ answer: true
 hint.en: Think of where this river's water comes from.
 hint.vi: Em nghĩ xem nước sông này từ đâu chảy về nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ trỏ ô "Rain far away" · "Mưa ở nơi xa", tên ô gần như là lời giải. Gợi ý mới hỏi nguồn nước của sông, bé tự nối với mưa trên núi.
-explanation_correct.en: Rain in the mountains can flow down here.
-explanation_correct.vi: Mưa trên núi có thể theo sông chảy về đây.
+explanation_correct.en: Rivers carry far-away rain here, so it can flood.
+explanation_correct.vi: Sông mang nước mưa từ xa về đây, nên sông có thể dâng lũ.
 explanation_wrong.en: This brown river may carry rain from far away.
 explanation_wrong.vi: Dòng sông nâu này có thể mang nước mưa từ xa.
 feedback_false.en: Sunshine here does not stop rain far away.

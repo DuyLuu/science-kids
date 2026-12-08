@@ -26,12 +26,15 @@ vi: Em giải thích được vì sao có sạt lở đất và lũ quét.
 ## Ý chính
 1.en: Heavy rain can make a steep hillside slide down.
 1.vi: Mưa lớn có thể làm sườn đồi dốc sạt xuống.
-2.en: A flash flood is rain water rushing down very fast.
-2.vi: Lũ quét là nước mưa đổ xuống rất nhanh, rất mạnh.
+2.en: Rain water rushes down very fast. We call it a flash flood.
+2.vi: Nước mưa đổ xuống rất nhanh, rất mạnh. Ta gọi đó là lũ quét.
 3.en: Tree roots hold the soil together.
 3.vi: Rễ cây giữ chặt đất lại với nhau.
 > Ba ý đi từ hai hiện tượng nhìn thấy được (sườn đồi sạt, nước đổ ào xuống suối), tới điều ẩn dưới đất (rễ cây giữ đất).
 > [CẦN KIỂM] Mưa lớn, kéo dài làm đất trên sườn dốc ngấm đầy nước, nặng thêm và mất độ bám, nên trượt xuống. Lũ quét là lũ lên rất nhanh, thường trong vòng vài giờ sau mưa lớn, ở vùng núi dốc, suối hẹp. Rễ cây, rễ cỏ giữ lớp đất mặt; rừng làm giảm sạt lở nông (sạt lở sâu thì rễ không giữ được). Chữ cho trẻ là cách nói giản lược.
+> K1–K16 (SK-137, 08/12): bậc viết lại chữ (tự chấm trước: trượt K4, K5, K10, K13, K15); giữ ý chính, nhãn, câu chính các ô, thứ tự và khoá ô (app test `KeyPointPicturesTests` ghép ý chính [1,2,3] và `SK047FlowUITests` mở bài này), Chơi, ảnh, đáp án, lựa chọn, từ vựng; trước trượt 5/16 → sau 0/16. K14 tay = 3 (landslide, flash flood, root; `slope`, `mud` là từ đời thường, tier extra, đề nghị dev xem). K4: đất ngấm nước nặng như miếng bọt biển ướt (ô Sạt lở đất), rễ toả như tấm lưới (ô Rễ cây, đã có). K5: trục ở dưới `## Học`; ô cuối "Steep places" trả lời; ví dụ một ô Lũ quét là câu hỏi dẫn "so what holds the soil in place?" nối sang ô Rễ cây. K10: Khởi động và Quiz hỏi điều Học nói; w2 nay nhắc bão mất nước biển ấm (bài ba). K13: mọi giải thích có "so", "but" hoặc so sánh. K15: ba ví dụ mỗi ô. K16: không số (đã bỏ chữ số nếu có).
+> Vòng 2 (08/12, theo tester và pm). K14: `steep` nhận ở mức bài theo pm (tính từ quen với bé bảy tới chín tuổi, không phải khái niệm của bài; không đưa vào danh sách chung); bỏ vocab `slope`; còn landslide, flash flood, roots = 3. K8: ý chính 2 và câu q2 đổi sang tả trước, tên sau ("Rain water rushes down very fast. We call it a flash flood."); q2 cùng nghĩa nên `version` 1 giữ. K10: ví dụ một ô Lũ quét thêm "far up the mountain" (nền cho q5), giải thích q4 nói "valleys" như ô. K13: q3, q4 `explanation_correct` có "so". K11 (nhẹ, ghi nợ theo pm): q3 giữ lựa chọn "flat rice fields", "calm lakes" vì đổi cần ảnh mới.
+> Soát K5, K8, K10, K13 (08/12): K5 đạt; K8 đạt (đã đổi khuôn ở vòng 2); K10 đạt; K13 đạt. Câu EN ≤ 10 từ đã đếm tay ở mọi câu đã đổi.
 
 ## Khởi động
 
@@ -55,10 +58,10 @@ image.alt.vi: Dòng sông nước nâu ngày nắng
 answer: false
 hint.en: Think of rain falling on faraway mountains.
 hint.vi: Em nghĩ tới mưa rơi trên núi ở rất xa nhé.
-explanation_correct.en: Rain far away can still make a river flood.
-explanation_correct.vi: Mưa ở nơi xa vẫn có thể làm sông dâng lũ.
-explanation_wrong.en: Rain in the mountains can flow down here.
-explanation_wrong.vi: Mưa trên núi có thể theo sông chảy về đây.
+explanation_correct.en: Rivers carry far-away rain, so they can flood here.
+explanation_correct.vi: Sông mang nước mưa từ xa về, nên sông có thể dâng lũ ở đây.
+explanation_wrong.en: The river carries rain from the mountains to here.
+explanation_wrong.vi: Dòng sông mang nước mưa từ núi về tới đây.
 feedback_true.en: A river brings water from places far away.
 feedback_true.vi: Sông mang nước từ những nơi rất xa về.
 > Câu giữ đúng chữ `statement` của `flood_only_where_it_rains`; câu khẳng định, không có "not", nên khi đáp án là Sai bé không phải nghĩ qua phủ định hai lần. Giải thích khi đúng đứng một mình được.
@@ -79,8 +82,8 @@ image.alt.vi: Làng ven biển trong cơn bão
 answer: true
 hint.en: Think of what a typhoon needs to grow.
 hint.vi: Em nghĩ xem bão cần gì để lớn mạnh nhé.
-explanation_correct.en: But its heavy rain can still soak the hills.
-explanation_correct.vi: Nhưng mưa to của bão vẫn làm đồi núi ngấm nước.
+explanation_correct.en: Over land it loses its warm water, so it weakens.
+explanation_correct.vi: Trên đất liền bão mất nước biển ấm, nên yếu dần.
 explanation_wrong.en: Land has no warm sea water to feed it.
 explanation_wrong.vi: Đất liền không có nước biển ấm nuôi bão.
 feedback_false.en: Mountains and dry land slow a typhoon down.
@@ -101,8 +104,8 @@ image.alt.en: Heavy rain falling
 image.alt.vi: Mưa to đang rơi
 hint.en: Look for the highest, steepest land.
 hint.vi: Em tìm vùng đất cao và dốc nhất nhé.
-explanation_correct.en: Mountains have steep sides that can slide in heavy rain.
-explanation_correct.vi: Núi có sườn dốc, mưa lớn có thể làm sạt.
+explanation_correct.en: Its sides are steep, so rain can make it slide.
+explanation_correct.vi: Sườn núi dốc, nên mưa có thể làm đất sạt xuống.
 explanation_wrong.en: A mountain is very high land with steep sides.
 explanation_wrong.vi: Núi là vùng đất rất cao, sườn dốc.
 > Ba ảnh là ba món nhóm "Không có nước" ở phần Chơi bài *Đất và nước trên Trái Đất* (cùng ảnh chụp, cùng số ít). Hình câu hỏi là mưa to (bối cảnh bài này), không cho thấy núi.
@@ -137,6 +140,8 @@ image.alt.vi: Khu rừng xanh
 
 ## Học
 
+> Câu hỏi trục: When and where does heavy rain make land slide? · Khi nào và ở đâu mưa lớn làm đất sạt xuống?
+> SK-137 (08/12): trục mới. Ô cuối "Steep places" trả lời (nơi đất dốc, sau mưa lớn hay mùa mưa dài). Nhãn, câu chính, ý chính, thứ tự và khoá ô giữ nguyên.
 > Năm ô: bốn ô tự nhiên, từ cụ thể tới trừu tượng, rồi ô "Cùng người lớn".
 > - Sạt lở đất (ý chính một). Ví dụ một nhắc lại Explorer *Núi, sông và biển* bài 2 ("Mountains are very high and steep."), một câu, mức thấy; ba ví dụ sau đào sâu ở mức biết (đất ngấm nước, nặng và trơn, trượt cùng lúc).
 > - Lũ quét (ý chính hai). Ô **không** nói "lũ quét tới cả nơi không mưa" (câu q5 để bé tự đưa ý của bài bốn sang) và không nói "suối nhỏ dâng nhanh nhất" (câu q4).
@@ -158,18 +163,18 @@ label.vi: Sạt lở đất
 color: nau_dat
 sentence.en: Heavy rain can make a steep hillside slide down.
 sentence.vi: Mưa lớn có thể làm sườn đồi dốc sạt xuống.
+> K1: "steep" · "dốc" là tính từ quen với bé bảy tới chín tuổi (pm 08/12: nhận ở mức bài, không tính K14); câu mở bằng mưa lớn và sườn đồi, thứ bé đã thấy (ví dụ một nhắc lại Explorer *Núi, sông và biển* bài 2: "Mountains are very high and steep.").
 image.brief: [ảnh] Một sườn đồi xanh có một vết sạt lở còn mới: dải đất nâu và đá trơ ra chạy từ lưng chừng đồi xuống chân đồi, hai bên vẫn là cây cỏ xanh; chụp từ rất xa; không có nhà, đường có xe, người, con vật, không có cảnh nhà cửa hư hại, không có chữ; ưu tiên ảnh public domain của USGS. Thẻ q2_landslide của câu q2 và từ landslide dùng lại ảnh này. Từ khoá tìm ảnh (EN): landslide scar green hillside
 image.alt.en: A landslide on a green hillside
 image.alt.vi: Vết sạt lở trên sườn đồi xanh
 examples.1.en: hills and mountains have steep sides
 examples.1.vi: đồi núi có sườn dốc
-examples.2.en: rain soaks deep into the soil
-examples.2.vi: nước mưa ngấm sâu vào đất
-examples.3.en: wet soil gets heavy and slippery
-examples.3.vi: đất ướt trở nên nặng và trơn
-examples.4.en: mud and rocks slide down together
-examples.4.vi: bùn, đất, đá cùng trượt xuống
-> [CẦN KIỂM] như ghi chú ở ý chính một.
+examples.2.en: like a wet sponge, soaked soil gets heavy
+examples.2.vi: như miếng bọt biển ướt, đất ngấm nước trở nên nặng
+examples.3.en: then mud and rocks slide down together
+examples.3.vi: rồi bùn, đất, đá cùng trượt xuống
+> SK-137 (08/12): ba ví dụ (trước bốn, K15); gộp "ngấm nước" và "nặng, trơn" thành so sánh bọt biển (K4), bỏ chữ "slippery".
+> [CẦN KIỂM] như ghi chú ở ý chính một. So sánh mới: đất ngấm nước nặng lên như miếng bọt biển ướt (đúng ở điểm "ngấm đầy nước thì nặng"; đất không thấm đều như bọt biển).
 
 #### group explore_flash_flood
 label.en: Flash flood
@@ -177,18 +182,17 @@ label.vi: Lũ quét
 color: cham
 sentence.en: A flash flood is rain water rushing down very fast.
 sentence.vi: Lũ quét là nước mưa đổ xuống rất nhanh, rất mạnh.
+> Vòng 2 (08/12): câu chính ô giữ dạng định nghĩa (ô Học nhắc lại điều ý chính nói; ý chính 2 đã đổi sang tả trước, tên sau, và còn chung với câu này: rain, water, down, very, fast, flash, flood).
 image.brief: [ảnh] Dòng nước nâu đục chảy xiết, sủi bọt qua một khe suối hẹp nhiều đá giữa hai vách núi, chụp từ bờ cao ở xa; không có người, nhà, xe, con vật, không có vật bị cuốn trôi ngoài cành cây, không có chữ; ưu tiên ảnh public domain (Cục Công viên Quốc gia Mỹ, USGS). Thẻ q2_flash_flood của câu q2 và từ flash flood dùng lại ảnh này. Từ khoá tìm ảnh (EN): flash flood muddy water canyon
 image.alt.en: Muddy water rushing down a stream
 image.alt.vi: Nước đục đổ ào xuống lòng suối
-examples.1.en: heavy rain falls on steep mountains
-examples.1.vi: mưa rất to trên núi dốc
-examples.2.en: water rushes into narrow valleys
-examples.2.vi: nước dồn xuống các thung lũng hẹp
-examples.3.en: the water carries mud, stones and logs
-examples.3.vi: nước cuốn theo bùn, đá và thân cây
-examples.4.en: much faster than a river flood
-examples.4.vi: nhanh hơn lũ sông rất nhiều
-> Ví dụ bốn nối bài bốn (lũ sông dâng từ từ). [CẦN KIỂM] như ghi chú ở ý chính hai.
+examples.1.en: rain far up the mountain rushes into valleys
+examples.1.vi: mưa ở tít trên núi đổ dồn xuống thung lũng
+examples.2.en: much faster than a river flood
+examples.2.vi: nhanh hơn lũ sông rất nhiều
+examples.3.en: so what holds the soil in place?
+examples.3.vi: vậy cái gì giữ đất ở yên một chỗ?
+> SK-137 (08/12): ba ví dụ (trước bốn, K15); bỏ "water carries mud, stones and logs" (thừa, ảnh đã cho thấy nước đục). Ví dụ ba là câu hỏi dẫn (K5) nối sang ô Rễ cây. Ví dụ hai vẫn nối bài bốn (lũ sông dâng từ từ). Câu q4 hỏi "suối dốc dâng nhanh" nay dựa vào ví dụ một và hai. [CẦN KIỂM] như ghi chú ở ý chính hai.
 
 #### group explore_roots
 label.en: Roots
@@ -205,9 +209,7 @@ examples.2.en: they grip soil and small stones
 examples.2.vi: rễ bám chặt đất và sỏi nhỏ
 examples.3.en: grass roots help hold soil, too
 examples.3.vi: rễ cỏ cũng giúp giữ đất
-examples.4.en: rain also wears soil away slowly
-examples.4.vi: mưa cũng bào mòn đất từ từ
-> Ví dụ bốn: chỗ nối *Đá và đất* bài 6 (đất đá bị mưa mang đi từ từ, qua nhiều năm), không dạy chữ "xói mòn".
+> SK-137 (08/12): ba ví dụ (trước bốn, K15); bỏ ví dụ bốn "rain also wears soil away slowly" (chỗ nối *Đá và đất* bài 6, không bài nào trong chủ đề hỏi; pm xem nếu cần giữ nối). Câu q6 ("bỏ cây là bỏ rễ") dựa vào ý chính ba.
 > [CẦN KIỂM] như ghi chú ở ý chính ba.
 
 #### group explore_where
@@ -219,14 +221,15 @@ sentence.vi: Sạt lở xảy ra ở vùng đất dốc khắp thế giới.
 image.brief: [ảnh] Một thung lũng núi rất dốc, hai sườn núi dựng đứng, ít cây, một dòng sông nhỏ dưới đáy, chụp từ xa; không có làng, đường, người, không có chữ; không phải ảnh một vụ sạt lở có thật có người gặp nạn. Câu q1 (hình câu hỏi) và giỏ "Làm đất dễ sạt lở" dùng lại ảnh này (món kệ `tray_valley` bỏ ở SK-079). Từ khoá tìm ảnh (EN): steep mountain valley slopes Himalaya
 image.alt.en: A steep mountain valley
 image.alt.vi: Thung lũng núi dốc đứng
-examples.1.en: high mountains, like the Himalayas
-examples.1.vi: núi cao, như dãy Hi-ma-lay-a
-examples.2.en: steep hills in Japan and Peru
-examples.2.vi: đồi dốc ở Nhật Bản và Pê-ru
-examples.3.en: mountains in northern Vietnam
-examples.3.vi: vùng núi phía bắc nước ta
-examples.4.en: after typhoon rain or long rainy seasons
-examples.4.vi: sau mưa bão hay mùa mưa kéo dài
+examples.1.en: steep hills in Japan and Peru
+examples.1.vi: đồi dốc ở Nhật Bản và Pê-ru
+examples.2.en: high mountains, like the Himalayas
+examples.2.vi: núi cao, như dãy Hi-ma-lay-a
+examples.3.en: after typhoon rain or long rainy seasons
+examples.3.vi: sau mưa bão hay mùa mưa kéo dài
+examples.4.en: mountains in northern Vietnam
+examples.4.vi: vùng núi phía bắc nước ta
+> SK-137 (08/12): ba ví dụ thế giới cộng ví dụ bốn Việt Nam (G5, không tính vào hạn ba). Ví dụ ba "khi nào" trả lời nửa đầu của trục.
 > G5 (Duy chốt 22/11): ví dụ một, hai ở nơi khác; ví dụ ba (Việt Nam) đứng cạnh. Không nêu tên tỉnh, không nêu một vụ sạt lở có thật.
 > [CẦN KIỂM] Dãy Himalaya, Nhật Bản, vùng núi Andes ở Pê-ru, vùng núi phía bắc và miền Trung Việt Nam là những nơi hay có sạt lở khi mưa lớn. Nghe thử giọng VI đọc "Hi-ma-lay-a", "Pê-ru".
 
@@ -245,8 +248,7 @@ examples.2.en: tell a grown-up about new cracks
 examples.2.vi: thấy đất nứt mới, em báo ngay người lớn
 examples.3.en: go where grown-ups say is safe
 examples.3.vi: đi tới nơi người lớn bảo là an toàn
-examples.4.en: listen for warnings with your family
-examples.4.vi: cùng cả nhà nghe tin cảnh báo
+> SK-137 (08/12): bỏ ví dụ bốn "listen for warnings with your family" (K15, ba ví dụ).
 > Ô "Cùng người lớn" (G3): câu an toàn của bài lưu kho `an-toan-khi-co-bao-lu` (ý chính một: nghe lời người lớn và nghe tin) cộng hai câu riêng cho vùng đồi núi. Câu về nước lũ, dây điện ở ô "Cùng người lớn" bài bốn; câu khi có bão ở bài ba. Không giao cho bé việc của người lớn (sơ tán, gia cố nhà).
 > [CẦN KIỂM] Lời khuyên cho trẻ ở vùng có nguy cơ sạt lở, lũ quét theo khuyến cáo hiện hành của cơ quan phòng chống thiên tai Việt Nam: không lội qua suối, tràn khi nước chảy xiết; thấy vết nứt mới trên sườn đồi, nước suối đổi màu đục thì báo người lớn; đi tới nơi an toàn theo hướng dẫn.
 
@@ -327,7 +329,7 @@ label.vi: Sườn núi dốc, nhiều đá
 group: tray_slide
 feedback.en: On a slope this steep, where do loose stones go?
 feedback.vi: Sườn dốc thế này, đá vụn sẽ đi đâu?
-image.brief: [ảnh] Một sườn núi rất dốc phủ đá vụn và sỏi, không có cây, chụp từ xa; không có người, đường, nhà, không có chữ. Lựa chọn q3_mountain của câu q3 và từ slope dùng lại ảnh này. Từ khoá tìm ảnh (EN): steep rocky mountain slope scree
+image.brief: [ảnh] Một sườn núi rất dốc phủ đá vụn và sỏi, không có cây, chụp từ xa; không có người, đường, nhà, không có chữ. Lựa chọn q3_mountain của câu q3 dùng lại ảnh này (từ slope bỏ ở vòng 2, 08/12). Từ khoá tìm ảnh (EN): steep rocky mountain slope scree
 image.alt.en: A steep, rocky mountain slope
 image.alt.vi: Sườn núi dốc, nhiều đá vụn
 
@@ -402,10 +404,10 @@ image.alt.en: A steep mountain valley
 image.alt.vi: Thung lũng núi dốc đứng
 hint.en: Think of how soil feels when it is soaked.
 hint.vi: Em nghĩ xem đất sũng nước thì thế nào nhé.
-explanation_correct.en: Soaked soil grows heavy and slips down the slope.
-explanation_correct.vi: Đất sũng nước nặng lên và trượt xuống dốc.
-explanation_wrong.en: Heavy rain soaks the soil until it slides.
-explanation_wrong.vi: Mưa lớn làm đất ngấm nước tới mức sạt xuống.
+explanation_correct.en: Rain soaks the soil, so it grows heavy and slips.
+explanation_correct.vi: Mưa ngấm vào đất, nên đất nặng lên và trượt xuống.
+explanation_wrong.en: Soaked soil is heavy and slippery on a steep slope.
+explanation_wrong.vi: Đất sũng nước nặng và trơn trên sườn dốc.
 > Câu nhớ lại ý chính một. Ba ảnh chụp thời tiết; nắng chói và gió nhẹ có sức hút vì cũng là thời tiết bé đã học ở bài một. Hình câu hỏi là thung lũng dốc (bối cảnh), không cho thấy mưa.
 
 #### option q1_rain
@@ -447,15 +449,15 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q1_storm` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): cyclone eye from space ocean
 image.alt.en: A big storm seen from space
 image.alt.vi: Cơn bão lớn nhìn từ vũ trụ
-sentence.en: A {1} is rain water rushing down very fast.
-sentence.vi: Nước mưa đổ xuống rất nhanh, rất mạnh gọi là {1}.
+sentence.en: Rain water rushes down very fast. We call it a {1}.
+sentence.vi: Nước mưa đổ xuống rất nhanh, rất mạnh. Ta gọi đó là {1}.
 answers: q2_flash_flood
 hint.en: Think of a mountain stream after a huge storm.
 hint.vi: Em nghĩ tới dòng suối trên núi sau cơn giông lớn nhé.
-explanation_correct.en: A flash flood can come a few hours after rain.
-explanation_correct.vi: Lũ quét có thể ập tới chỉ vài giờ sau mưa.
-explanation_wrong.en: Fast-rushing rain water is called a flash flood.
-explanation_wrong.vi: Nước mưa đổ xuống rất nhanh gọi là lũ quét.
+explanation_correct.en: Steep land makes rain water rush faster than a river.
+explanation_correct.vi: Đất dốc làm nước mưa đổ nhanh hơn nước sông.
+explanation_wrong.en: Water, not soil, rushes down in a flash flood.
+explanation_wrong.vi: Lũ quét là nước đổ xuống, chứ không phải đất.
 > Câu Từ mới (SK-047): ô trống là từ core `flash flood`; câu là ý chính hai, không chứa gốc từ "flash", "flood". Ba thẻ cùng danh từ đếm được số ít, đọc xuôi với "A …"; cùng là ảnh chụp. Thẻ "landslide" có sức hút (từ mới cùng bài); thẻ "drought" ôn bài bốn.
 > Hình câu hỏi là cơn bão nhìn từ vũ trụ (ở A2 hình này ẩn vì mọi thẻ từ có hình).
 > [CẦN KIỂM] như ghi chú ở ý chính hai.
@@ -500,8 +502,8 @@ image.alt.en: Dark clouds rolling in
 image.alt.vi: Mây đen ùn ùn kéo tới
 hint.en: Think of which land is tilted the most.
 hint.vi: Em nghĩ xem vùng đất nào nghiêng nhiều nhất nhé.
-explanation_correct.en: Steep land around the world can slide in heavy rain.
-explanation_correct.vi: Đất dốc khắp thế giới có thể sạt khi mưa lớn.
+explanation_correct.en: Soil slides down steep land, so flat land rarely slides.
+explanation_correct.vi: Đất trượt xuống ở nơi dốc, nên nơi bằng phẳng hiếm khi sạt.
 explanation_wrong.en: Steep mountainsides slide most; flat places rarely do.
 explanation_wrong.vi: Sườn núi dốc hay sạt nhất, nơi bằng phẳng ít khi sạt.
 > DOK 2: phân loại bốn cảnh theo độ dốc. Một đáp án đúng (luật phân bố MC của chủ đề, `_topic.md`); `instruction` vẫn là "Pick all the right answers." (SK-047). Ba lựa chọn sai là ba nơi bằng phẳng bé quen. Bốn nhãn cùng dạng cụm danh từ số nhiều.
@@ -557,10 +559,10 @@ image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
 hint.en: Think of where the rain water rushes first.
 hint.vi: Em nghĩ xem nước mưa đổ dồn về đâu trước nhé.
-explanation_correct.en: Steep streams close to the rain rise very fast.
-explanation_correct.vi: Suối dốc ở gần chỗ mưa dâng lên rất nhanh.
-explanation_wrong.en: The small mountain stream floods first and fastest.
-explanation_wrong.vi: Suối nhỏ trên núi dâng nước trước và nhanh nhất.
+explanation_correct.en: Rain rushes into valleys, so streams rise first.
+explanation_correct.vi: Mưa đổ dồn xuống thung lũng, nên suối dâng nước trước tiên.
+explanation_wrong.en: A small stream is steep and close to the rain.
+explanation_wrong.vi: Suối nhỏ thì dốc và ở gần chỗ mưa.
 > DOK 2: dự đoán từ ô "Lũ quét" (nước dồn xuống thung lũng hẹp, nhanh hơn lũ sông) và bài bốn (sông ở đồng bằng dâng từ từ). Ba ảnh nơi có nước của *Đất và nước trên Trái Đất*, cùng ảnh chụp. Câu w2 bài bốn dùng ảnh sông, ao này để hỏi "hình nào là dòng sông": ở đây khác bài, khác ý.
 > [CẦN KIỂM] Suối nhỏ ở núi dốc, gần chỗ mưa dâng nhanh nhất; sông lớn ở đồng bằng dâng chậm hơn, có khi sau nhiều giờ, nhiều ngày; ao không nối với suối núi thì không dâng nhanh như vậy (cách nói giản lược).
 
@@ -605,8 +607,8 @@ image.alt.vi: Đồi, núi và làng quê
 answer: true
 hint.en: Think of where mountain streams get their water.
 hint.vi: Em nghĩ xem suối trên núi lấy nước từ đâu nhé.
-explanation_correct.en: Rain far up the mountain can rush down here.
-explanation_correct.vi: Mưa ở tít trên núi có thể đổ ào xuống đây.
+explanation_correct.en: Rain far up the mountain rushes down the stream here.
+explanation_correct.vi: Mưa ở tít trên núi đổ ào xuống theo suối về đây.
 explanation_wrong.en: Rain far away can send a flash flood here.
 explanation_wrong.vi: Mưa ở nơi xa có thể đưa lũ quét tới đây.
 feedback_false.en: It can be sunny here and rainy up the mountain.
@@ -638,8 +640,8 @@ labels.false.vi: Na chưa đúng
 answer: false
 hint.en: Think of what lies under the trees.
 hint.vi: Em nghĩ xem dưới những hàng cây có gì nhé.
-explanation_correct.en: Tree roots hold soil, so bare hills slide more easily.
-explanation_correct.vi: Rễ cây giữ đất, nên đồi trọc dễ sạt hơn.
+explanation_correct.en: No trees means no roots, so soil slides more easily.
+explanation_correct.vi: Không cây thì không rễ, nên đất dễ trượt hơn.
 explanation_wrong.en: Without roots, the soaked soil slides more easily.
 explanation_wrong.vi: Không còn rễ giữ, đất sũng nước dễ sạt hơn.
 feedback_true.en: Trees are heavy, but their roots hold the soil.
@@ -684,16 +686,7 @@ image.alt.en: Tree roots holding soil on a bank
 image.alt.vi: Rễ cây bám giữ đất trên bờ dốc
 > *Cây sống thế nào?* (Discoverer #11 bài 1, chưa soạn) sẽ dạy rễ hút nước; bài này chỉ dạy rễ giữ đất.
 
-### slope
-id: 08f398c0-934c-4ecd-8b71-76c7ed8a09ec
-tier: extra
-term.en: slope
-term.vi: sườn dốc
-example.en: This slope is very steep.
-example.vi: Sườn đồi này rất dốc.
-image.brief: Dùng lại hình `tray_steep_rock`. Từ khoá tìm ảnh (EN): steep rocky mountain slope scree
-image.alt.en: A steep, rocky mountain slope
-image.alt.vi: Sườn núi dốc, nhiều đá vụn
+> Vòng 2 (08/12, pm): bỏ khối từ vựng `slope` (id cũ `08f398c0-934c-4ecd-8b71-76c7ed8a09ec`, `tier: extra`; từ thứ hai cho cùng ý "dốc"). Từ vựng còn bốn (landslide, flash flood, root, mud) nên đủ luật ≥ 4 mà không thêm từ mới; `mud` là từ thường, máy không đếm vào K14 (đo dev pha A: máy 5 gồm steep, slope; không có mud). Không từ mới, không ảnh mới.
 
 ### mud
 id: 14f1dca2-25bd-49b9-8d56-59586bb77d66
@@ -741,7 +734,7 @@ image.alt.vi: Khóm cỏ hương bài có bộ rễ rất dài
   | `explore_where` thung lũng dốc | ô Học, hình câu q1, giỏ | 3 |
   | `explore_landslide` vết sạt lở | ô Học, thẻ q2_landslide, từ `landslide` | 3 |
   | `explore_roots` rễ cây | ô Học, thẻ, từ `root` | 3 |
-  | `tray_steep_rock` sườn núi dốc | thẻ, q3_mountain, từ `slope` | 3 |
+  | `tray_steep_rock` sườn núi dốc | thẻ, q3_mountain (từ `slope` bỏ 08/12) | 2 |
   | `vetiver_roots` cỏ hương bài | thẻ thưởng, giỏ | 2 |
   | `tray_hill_rain`, `tray_loose_soil` | thẻ, và q1_rain, từ `mud` | 2 mỗi ảnh |
   | `vi-sao-khung-long-bien-mat/q1_storm` (thẻ bão), `lu-lut-va-han-han/w1_forest` (thẻ rừng) | thẻ, và hình câu q2, w3_forest | 2 mỗi ảnh |
@@ -760,6 +753,6 @@ image.alt.vi: Khóm cỏ hương bài có bộ rễ rất dài
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Rừng trên đồi vào giỏ "Làm đất dễ sạt lở" → thẻ trượt về kệ, hiện `feedback` "What spreads under all these trees, like a net?"; sai lần hai → giỏ "Giữ đất lại" sáng; Sườn đồi trọc vào "Làm đất dễ sạt lở" → thẻ vào giỏ, đọc tên giỏ; xếp hết tám thẻ → `done`, mũi tên sang Quiz. Kệ tám thẻ: ba hàng.
 - **Nhãn dài:** "Hills covered in thick grass", "Sườn núi dốc, nhiều đá", "Đồi phủ kín cỏ xanh dày" (thẻ Chơi), "Makes slides likely" · "Làm đất dễ sạt lở" (giỏ, mười chín và mười bảy ký tự), "a wide river on the plain" (q4). Nhãn món "Loose, wet soil" và "Sườn núi dốc, nhiều đá" có dấu phẩy (nhãn món, không phải nhãn nhóm). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm (mục tiêu 9, hướng dẫn 3, năm nhãn 9, câu dài nhất 10, ô Từ mới 4), cao hơn ngân sách vì ô thứ năm "Cùng người lớn", như bài hai, ba, bốn. Nhiều chữ nhất ở Quiz là q4 (khoảng hai mươi tư). Chơi (giỏ, SK-079) khoảng bốn mươi: tám tên thẻ 24, hai tên giỏ 6, lời dài nhất 10 (`done`), lệnh 9.
-- **Từ EN có thể ngoài Starters/Movers:** từ mới landslide, flash flood, root, slope, mud; hillside, steep, soaks, slippery, valleys, logs, grip, Himalayas, Japan, Peru, cracks, warnings, vetiver, typhoon, drought, mountainsides, plain.
+- **Từ EN có thể ngoài Starters/Movers:** từ mới landslide, flash flood, root, mud; hillside, steep, soaks, slippery, valleys, logs, grip, Himalayas, Japan, Peru, cracks, warnings, vetiver, typhoon, drought, mountainsides, plain.
 - **Giọng đọc:** EN "Himalayas", "Peru", "Vetiver"; VI "Hi-ma-lay-a", "Pê-ru". Chuỗi VI không có chữ số, ký hiệu, dấu "—".
 - **Asset:** không có audio, `asset` trong markdown.

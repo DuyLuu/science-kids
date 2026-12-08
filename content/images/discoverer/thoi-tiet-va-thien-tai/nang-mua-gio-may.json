@@ -259,8 +259,14 @@
       "same_as": "tray.tray_shadow"
     },
     "reward.big_cloud": {
-      "same_as": "q2_cloud",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus congestus clouds (27075262952)",
+      "author": "HO JJ from Taipei, Taiwan",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-137 (designer 08/12): mục riêng thay same_as sang be-mat-trai-dat/dat-va-nuoc-tren-trai-dat q2.q2_cloud (bài đó thôi dùng ảnh ở câu q2; hết nợ image_reuse_target_missing); chép nguyên credit, không crop; mây trắng trời xanh chụp ngửa, không chim, không máy bay, không chữ."
     },
     "tray.tray_sunny": {
       "same_as": "w1.w1_sky",

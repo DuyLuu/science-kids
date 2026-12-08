@@ -24,22 +24,27 @@ vi: Em kể được một số con vật cảm nhận mọi thứ quanh chúng 
 > Bài cuối chủ đề (`review`): Khởi động ôn bài ba, *Hô hấp* bài bốn và câu "Em nghĩ sao?" của bài một; ô Học đầu nhắc năm giác quan (bài ba và Explorer *Cơ thể của em* bài bốn tới sáu); câu q4 dùng lại bộ hình giác quan của bài một, bài ba.
 
 ## Ý chính
-1.en: Some animals see, smell or hear much better than us.
-1.vi: Có con vật nhìn, ngửi hay nghe giỏi hơn mình rất nhiều.
-> [CẦN KIỂM] Chó ngửi nhạy hơn người rất nhiều (biên tập nhớ con số "hàng nghìn tới hàng chục nghìn lần", chữ cho trẻ không đưa số); cú nhìn rõ khi rất ít ánh sáng nhưng không nhìn được trong bóng tối hoàn toàn; cú nghe được tiếng động rất nhỏ.
-2.en: Some animals feel warmth or air that we cannot feel.
-2.vi: Có con vật cảm nhận được hơi ấm, làn gió mà mình không cảm thấy.
+1.en: Some animals smell far better than we do.
+1.vi: Có con vật ngửi giỏi hơn mình rất nhiều.
+> [CẦN KIỂM] Chó ngửi nhạy hơn người rất nhiều (biên tập nhớ con số "hàng nghìn tới hàng chục nghìn lần", chữ cho trẻ không đưa số); gấu ngửi thấy thức ăn từ rất xa; kiến lần theo vệt mùi bằng râu.
+2.en: Some animals see well when it is nearly dark.
+2.vi: Có con vật nhìn rõ cả khi trời gần tối.
+> [CẦN KIỂM] Cú nhìn rõ khi rất ít ánh sáng nhưng không nhìn được trong bóng tối hoàn toàn; cú nghe được tiếng động rất nhỏ (ví dụ ở ô, không ở ý chính); mèo nhìn rõ hơn người lúc trời tối mờ.
+3.en: Some animals feel warmth or moving air we cannot feel.
+3.vi: Có con vật cảm nhận được hơi ấm, làn gió mà mình không cảm thấy.
 > [CẦN KIỂM] Rắn lục, trăn, rắn đuôi chuông có hố cảm nhiệt, cảm nhận hơi ấm của con mồi từ xa, cả trong bóng tối; không phải loài rắn nào cũng có, nên chữ cho trẻ nói "có loài rắn". Ria mèo cảm nhận làn gió nhẹ và vật ở gần.
-3.en: Their senses help them find food and stay safe.
-3.vi: Giác quan giúp con vật tìm thức ăn và tránh nguy hiểm.
-> Ba ý đi từ cụ thể tới trừu tượng: giác quan giống mình nhưng tinh hơn (bé thấy chó đánh hơi, cú mắt to), giác quan mình không có (hơi ấm, ria), rồi ý chung: giác quan hợp với cách sống của mỗi con vật.
+> SK-137 (08/12): ba ý chính viết lại theo ba ô 2, 3, 4 (mũi thính, mắt nhìn đêm, giác quan đặc biệt); ô 1 "Like you" là ô nhắc lại, không ghép ý (như ô 4 của *Hô hấp* 01). Ý ba cũ "Their senses help them find food and stay safe." bỏ khỏi ý chính (nó không ghép được ô nào qua `validate --key-points`, đã là chỗ báo `key_point_picture` của bài này); ý đó vẫn nằm ở lời `done` của Chơi ("Each animal has senses that fit its life.") và ở q3, q4, q5 (tìm thức ăn).
+> Ba ý đi từ cụ thể tới trừu tượng: ngửi giỏi hơn mình (bé thấy chó đánh hơi), nhìn rõ khi trời gần tối (cú mắt to), rồi cảm nhận điều mình không có (hơi ấm, làn gió).
 > Kế thừa Explorer (bản rà 20/11 mục 8.3): Explorer *Cơ thể của em* bài bốn tới sáu dạy năm giác quan của bé ở mức thấy; bài ba chủ đề này dạy giác quan gửi tin về não. Ô Học đầu nhắc lại một câu, phần còn lại đào sâu sang con vật. Bé chưa học Explorer vẫn theo được.
+> Nhận ở mức bài (pm 08/12, tester xác nhận bằng đọc): `owl` là tên con vật có ảnh (từ vựng extra, đáp án q1 "con nào nhìn rõ khi gần tối", không phải câu định nghĩa); không câu Quiz nào hỏi tên khái niệm này. K14 máy 4 chỉ vì `owl`; khái niệm dạy còn 3 (warmth, feelers, whiskers). Vòng 2: hai câu giải thích `age_words_en` rút ≤ 10 từ; ví dụ ba ô 4 thêm "cat" (trước "in the dark", ý "tối" vẫn có ở câu chính ô 4 và thẻ giỏ); trục K5 khớp chữ "things we cannot" ở ví dụ ba ô 1; q1 hint đổi sang "awake at night" (K12).
+> K1–K16 (SK-137, 08/12): bài 04 tự chấm 0/16 sau sửa (trước, đếm tay: K5 nặng, không có trục; K14 nặng: whiskers, sniff, warmth, feelers, "heat pits", "taste buds" ở thẻ thưởng, "dim", "dusk" = hơn 3; K9/ghép ý: ý ba không ghép ô nào ("no shared words"); nhẹ: K4 ô 3, 4 chưa so sánh, K13, K15 ô 2, 4 có 4 ví dụ; xếp "viết lại chữ" + gỡ 1 từ vựng, giữ ô, ảnh, Chơi, đáp án quiz). K14 tay = 3 (whiskers, feelers, warmth). Máy HEAD = 5 (warmth, feelers, sniff, owl, whiskers); dự kiến sau sửa = 4 (warmth, feelers, owl, whiskers): phần vượt chỉ là `owl` (tên con vật có ảnh, vocab extra, lựa chọn đúng q1 và ví dụ ô 3; Quiz hỏi ý "nhìn rõ khi gần tối", không hỏi tên khái niệm). Đã bỏ `sniff` (khỏi từ vựng, ví dụ, câu hỏi), "pits" → "holes", "dim light", "dusk" (chỉ còn ở `alt`/brief). `taste buds` đã học ở bài ba (thẻ thưởng cá trê dùng lại chữ). Không tính: `owl`, `bear`, `snake`, `hen`, `butterfly`, `ant`, `mosquito`, `catfish`, `dog`, `cat` là tên con vật có ảnh (ví dụ, thẻ Chơi, lựa chọn Quiz; đáp án Quiz hỏi ý chứ không hỏi tên khái niệm); `smell`, `taste`, `nose`, `snake`, `bear` thuộc `common-words-en.txt`. K4: ô 2 ví dụ "far better than ours" so với người; ô 3 so với cửa sổ rộng ("like a wide window"); ô 4: ria mèo so với lông tay ("like arm hairs"), còn ý "cảm nhận hơi ấm bằng hố nhỏ" **không có so sánh an toàn** (cơ chế khác da người), tả bằng kết quả bé hình dung được (tìm con chuột trong tối, muỗi tìm da ấm), theo lối thoát K4 bản 1.1. K5: trục ở `## Học`; ví dụ ba ô 1 là câu hỏi dẫn; ô cuối "Special senses" trả lời ("Some snakes feel a mouse's warmth", ria mèo cảm nhận làn gió). K8: ba ý không có "X is called Y", không thuật ngữ mới (ý ba có "warmth", che đi vẫn còn "feel ... moving air that we cannot feel"). K10: q1 ← ô 3; q2 ← ô 4 (ví dụ ria); q3 ← ô 2; q4 ← ô 3 (ví dụ "owls hear tiny sounds too"); q5 ← ô 4; q6 ← ô 2; Khởi động ôn bài khác. K13: giải thích q1 đến q6 có "so" hay so sánh. K15: ≤ 3 ví dụ mỗi ô. K16: không số. Đếm từ tay mọi `explanation_*`, `hint`, `feedback` đã sửa: mỗi câu EN ≤ 10 từ.
+> Ghép ý chính (đếm tay theo `key-points.ts`): ý 1 ↔ ô 2 (smell, far, better; 3 từ), ý 2 ↔ ô 3 (see, well, nearly, dark; 4), ý 3 ↔ ô 4 (feel, warmth; 2) → **[2,3,4]**, trước [1,4,3]. Không `key_point_picture`. → ios-dev: `KeyPointPicturesTests` dòng `giac-quan-cua-con-vat` đổi [1,4,3] thành [2,3,4].
 
 ## Khởi động
 
 > Ba câu, giãn cách theo syllabus-progression mục 7; DOK một; mọi câu và mọi lựa chọn có hình.
 > - w1 ôn bài ba (bài trước, khoảng một ngày): giác quan nào báo mưa trên mái nhà. Giữ đúng chữ câu w1 của bài lưu kho (id mới).
-> - w2 ôn *Hô hấp* bài bốn `ho-hap/moi-loai-tho-mot-kieu` (khoảng một tuần): côn trùng thở qua lỗ thở. Thay câu w2 cũ ôn an toàn động đất (bài `be-mat-trai-dat/dong-dat-va-song-than` nay không dạy an toàn ở Quiz, SK-063). Giải thích khi đúng mở đường cho ô Mũi thính (kiến không có mũi, kiến ngửi bằng râu).
+> - w2 ôn *Hô hấp* bài bốn `ho-hap/moi-loai-tho-mot-kieu` (khoảng một tuần): côn trùng thở qua lỗ thở. Thay câu w2 cũ ôn an toàn động đất (bài `be-mat-trai-dat/dong-dat-va-song-than` nay không dạy an toàn ở Quiz, SK-063). SK-137: giải thích khi đúng chỉ dùng điều *Hô hấp* đã dạy (xem ghi chú dưới câu).
 > - w3 hỏi lại câu "Em nghĩ sao?" của bài một (`brain_stops_when_resting`, không gắn key vì luật chỉ đếm ở Quiz), để bé tự so với lần đầu. Giữ đúng chữ câu w3 của bài lưu kho (id mới).
 
 ### w1
@@ -56,7 +61,7 @@ image.alt.en: Rain on a roof
 image.alt.vi: Mưa rơi trên mái nhà
 hint.en: Remember Mai's eyes-closed game.
 hint.vi: Em nhớ lại trò Mai nhắm mắt ở bài trước nhé.
-explanation_correct.en: Your ears hear the pitter-patter, even with eyes shut.
+explanation_correct.en: Ears hear rain, even with eyes shut.
 explanation_correct.vi: Tai nghe tiếng lộp độp, cả khi em nhắm mắt.
 explanation_wrong.en: Your ears hear the rain on the roof.
 explanation_wrong.vi: Tai em nghe thấy tiếng mưa trên mái nhà.
@@ -105,14 +110,14 @@ image.alt.vi: Con châu chấu trên lá
 answer: true
 hint.en: Think about the lesson on how animals breathe.
 hint.vi: Em nhớ lại bài các con vật thở thế nào nhé.
-explanation_correct.en: Insects have no nose, so ants even smell with feelers.
-explanation_correct.vi: Côn trùng không có mũi, nên kiến ngửi mùi bằng râu.
+explanation_correct.en: Insects have no lungs, so air goes in through holes.
+explanation_correct.vi: Côn trùng không có phổi, nên không khí vào qua những lỗ nhỏ.
 explanation_wrong.en: Insects take in air through tiny holes on their sides.
 explanation_wrong.vi: Côn trùng lấy không khí qua những lỗ nhỏ dọc hai bên thân.
 feedback_false.en: Insects have no nose and no lungs.
 feedback_false.vi: Côn trùng không có mũi, cũng không có phổi.
 > Câu giữ đúng chữ ý chính ba của bài `ho-hap/moi-loai-tho-mot-kieu`. Đáp án Đúng (bảng Đáp án Đúng/Sai ở `_topic.md`). Hình châu chấu là con vật được nói tới, không thấy lỗ thở, nên không đưa sẵn bằng chứng.
-> Giải thích khi đúng bắc cầu sang ô Mũi thính: côn trùng không có mũi, kiến ngửi bằng râu. [CẦN KIỂM] Kiến cảm nhận mùi bằng râu.
+> SK-137 (K10): giải thích khi đúng cũ "so ants even smell with feelers" mang kiến thức của bài này sang câu ôn; nay chỉ dùng điều *Hô hấp* bài bốn đã dạy (côn trùng không có phổi, thở qua lỗ). Phần "kiến ngửi bằng râu" chỉ ở ô Mũi thính. [CẦN KIỂM] Kiến cảm nhận mùi bằng râu (ô Mũi thính).
 
 ### w3
 id: f8f85207-dc61-41dc-8d10-db379a0b8ab0
@@ -139,6 +144,8 @@ feedback_true.vi: Lúc ngủ, em vẫn thở và tim vẫn đập.
 
 ## Học
 
+> Câu hỏi trục: What can animals sense that we cannot? · Con vật cảm nhận được những gì mà mình không cảm thấy?
+> SK-137 (08/12, nháp AI): ô 1 giữ vai nhắc lại (điều bé biết: con vật cũng có giác quan), ví dụ ba là câu hỏi dẫn (K5); ba ô sau mỗi ô một điều con vật hơn mình (mũi, mắt nhìn đêm, hơi ấm và làn gió), khớp ba ý chính; ≤ 3 ví dụ mỗi ô (K15); ô 4 là ô cuối, trả lời trục. Thứ tự ô, nhãn, ảnh giữ.
 > Bốn ô, từ cụ thể tới trừu tượng:
 > - Giống em (ô đầu, nhắc lại ý nền): con vật cũng nhìn, nghe, ngửi, nếm, chạm; một câu, rồi ví dụ đào sâu (cá cũng nếm, có giác quan tinh hơn mình);
 > - Mũi thính (ý chính một): chó, gấu, kiến;
@@ -167,49 +174,49 @@ image.alt.en: An eye, an ear, a nose, a tongue and a hand
 image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
 examples.1.en: dogs and cats have eyes, ears and noses
 examples.1.vi: chó, mèo cũng có mắt, tai và mũi
-examples.2.en: fish taste their food too
-examples.2.vi: cá cũng nếm thức ăn
-examples.3.en: but some senses are much sharper
-examples.3.vi: nhưng có giác quan tinh hơn mình nhiều
-> Ô đầu nhắc lại năm giác quan bằng một câu (Explorer *Cơ thể của em* bài bốn tới sáu, bài ba chủ đề này), dùng lại hình năm giác quan của bài ba. Ví dụ ba mở sang phần đào sâu, sửa `animals_sense_like_us`.
-> [CẦN KIỂM] Cá có nụ vị giác (ở miệng; cá trê có cả trên da, xem thẻ thưởng).
+examples.2.en: but some senses are much sharper
+examples.2.vi: nhưng có giác quan tinh hơn mình nhiều
+examples.3.en: so, who senses things we cannot?
+examples.3.vi: vậy con nào cảm nhận được điều mình không cảm nhận được?
+> Ô đầu nhắc lại năm giác quan bằng một câu (Explorer *Cơ thể của em* bài bốn tới sáu, bài ba chủ đề này), dùng lại hình năm giác quan của bài ba. Ví dụ hai mở sang phần đào sâu, sửa `animals_sense_like_us`.
+> SK-137: ví dụ "fish taste their food too" bỏ (không câu Quiz hay thẻ Chơi dùng; K15) và thay bằng câu hỏi dẫn (K5). Thẻ thưởng cá trê vẫn đứng được: tự nó nói "taste buds all over its skin". [CẦN KIỂM] về cá bỏ khỏi ô này; còn ở thẻ thưởng.
 
 #### group explore_nose
 label.en: Strong noses
 label.vi: Mũi thính
 color: gi_dong
-sentence.en: A dog's nose smells far more than ours.
-sentence.vi: Mũi chó ngửi được nhiều hơn mũi người rất nhiều.
+sentence.en: A dog's nose smells far better than ours.
+sentence.vi: Mũi chó ngửi giỏi hơn mũi người rất nhiều.
 image.brief: [ảnh] Cận cảnh mũi một chú chó, thấy rõ hai lỗ mũi ướt và đầu mõm, chụp nghiêng nhẹ; nền mờ; không có người, tay người, vòng cổ có chữ, không có chữ. Từ khoá tìm ảnh (EN): dog nose close up
 image.alt.en: A dog's wet nose
 image.alt.vi: Mũi ướt của chú chó
-examples.1.en: dogs sniff to find friends
-examples.1.vi: chó đánh hơi để tìm bạn
-examples.2.en: bears smell food from far away
-examples.2.vi: gấu ngửi thấy thức ăn từ rất xa
-examples.3.en: ants follow smell trails
-examples.3.vi: kiến đi theo vệt mùi
-examples.4.en: ants smell with their feelers
-examples.4.vi: kiến ngửi bằng râu
+examples.1.en: bears smell food from far away
+examples.1.vi: gấu ngửi thấy thức ăn từ rất xa
+examples.2.en: ants follow smell trails
+examples.2.vi: kiến đi theo vệt mùi
+examples.3.en: ants smell with their feelers
+examples.3.vi: kiến ngửi bằng râu
 > [CẦN KIỂM] Gấu ngửi rất thính, tìm được thức ăn từ xa. Kiến để lại vệt mùi trên đường đi và lần theo vệt đó; kiến cảm nhận mùi bằng râu. Bé thấy hàng kiến bò nối đuôi trong bếp: một bằng chứng quen.
+> SK-137: ví dụ "dogs sniff to find friends" bỏ (câu chính đã nói mũi chó; bỏ luôn từ `sniff`, K14, K15). So sánh K4 nằm ở câu chính ("far better than ours", so với mũi người). Thẻ Chơi `tray_dog_nose` giữ.
 
 #### group explore_night
 label.en: Night eyes
 label.vi: Mắt nhìn đêm
 color: cham
-sentence.en: Owls see well when there is very little light.
-sentence.vi: Cú nhìn rõ cả khi trời rất ít ánh sáng.
+sentence.en: Owls see well when it is nearly dark.
+sentence.vi: Cú nhìn rõ cả khi trời gần tối.
 image.brief: Dùng lại hình `explore_owl` ở bài `bau-troi-ngay-va-dem/ngay-va-dem`. Từ khoá tìm ảnh (EN): great horned owl perched
 image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
-examples.1.en: big eyes let in more light
-examples.1.vi: mắt to đón nhiều ánh sáng hơn
+examples.1.en: big eyes catch light, like a wide window
+examples.1.vi: mắt to đón ánh sáng, như cửa sổ rộng
 examples.2.en: owls hear tiny sounds too
 examples.2.vi: cú còn nghe được tiếng rất nhỏ
-examples.3.en: cats see well at dusk
-examples.3.vi: mèo nhìn rõ lúc chạng vạng
-> [CẦN KIỂM] như ý chính một: cú không nhìn được trong bóng tối hoàn toàn; cú lợn tìm được chuột dưới lá, dưới tuyết nhờ nghe. Mèo nhìn rõ hơn người khi trời tối mờ.
+examples.3.en: cats see well in the evening
+examples.3.vi: mèo nhìn rõ lúc chiều muộn
+> [CẦN KIỂM] như ý chính hai: cú không nhìn được trong bóng tối hoàn toàn; cú lợn tìm được chuột dưới lá, dưới tuyết nhờ nghe. Mèo nhìn rõ hơn người khi trời tối mờ.
 > Ảnh cú sừng mắt vàng to của Explorer *Bầu trời ngày và đêm* (hình gốc của cú ở đó). Explorer *Chuỗi thức ăn* bài một đã có câu "An owl hunts. It listens for mice."; ô này đào sâu: mắt to, nghe tiếng rất nhỏ.
+> SK-137: câu chính đổi "very little light" thành "nearly dark" cho khớp ý chính hai, câu q1 ("nearly dark") và ghép ý chính; "dusk" thành "in the evening" (từ thường, K14). [CẦN KIỂM] So sánh mắt to với cửa sổ rộng (K4): cửa sổ rộng đón nhiều ánh sáng hơn cửa sổ nhỏ; mắt to có đồng tử và võng mạc lớn đón nhiều ánh sáng hơn (biên tập nhớ); chữ cho trẻ chỉ nói "đón ánh sáng".
 
 #### group explore_special
 label.en: Special senses
@@ -220,15 +227,14 @@ sentence.vi: Có loài rắn cảm nhận được hơi ấm của chuột trong
 image.brief: [ảnh] Cận cảnh đầu một con rắn lục (hoặc trăn) nhìn nghiêng, thấy rõ mắt và hố nhỏ giữa mắt và lỗ mũi (hoặc hàng hố dọc môi của trăn); nền lá hoặc cành mờ; không há miệng thấy nanh, không có con mồi, không có người, tay người, không có chữ. Ưu tiên ảnh public domain hoặc CC BY ghi rõ tên loài. Từ khoá tìm ảnh (EN): pit viper head heat pit close up
 image.alt.en: A snake's head up close
 image.alt.vi: Đầu con rắn nhìn gần
-examples.1.en: tiny pits near the snake's nose
+examples.1.en: tiny holes near the snake's nose
 examples.1.vi: những hố nhỏ gần mũi rắn
-examples.2.en: mosquitoes find warm skin
-examples.2.vi: muỗi tìm tới làn da ấm
-examples.3.en: cat whiskers feel the air move
-examples.3.vi: ria mèo cảm nhận làn gió nhẹ
-examples.4.en: whiskers help cats in the dark
-examples.4.vi: ria giúp mèo dò đường trong tối
-> [CẦN KIỂM] như ý chính hai. Muỗi tìm người nhờ hơi ấm, hơi thở và mùi (biên tập nhớ muỗi cảm nhận hơi ấm bằng râu). Ria mèo giúp mèo biết vật ở gần và lọt qua khe được không.
+examples.2.en: mosquitoes find warm skin with their feelers
+examples.2.vi: muỗi tìm tới làn da ấm bằng râu
+examples.3.en: a cat's whiskers feel air move, like arm hairs
+examples.3.vi: ria mèo cảm nhận làn gió, như lông trên tay mình
+> [CẦN KIỂM] như ý chính ba. Muỗi tìm người nhờ hơi ấm, hơi thở và mùi (biên tập nhớ muỗi cảm nhận hơi ấm bằng râu). Ria mèo giúp mèo biết vật ở gần và lọt qua khe được không.
+> SK-137: hai ví dụ ria cũ ("cat whiskers feel the air move", "whiskers help cats in the dark") gộp thành ví dụ ba (K15, 9 từ), nên ria mèo vẫn gắn với "in the dark" cho thẻ Chơi `tray_cat_whiskers` (giỏ "In the dark") và q2. Ví dụ ba so ria với lông tay khi có gió (K4). [CẦN KIỂM] So sánh ria mèo với lông tay: lông tay mình cũng rung khi có gió nhẹ; khác: ria nhạy hơn nhiều, có thần kinh ở gốc; chữ cho trẻ chỉ nói "như lông trên tay". Ý "hố nhỏ cảm nhận hơi ấm" không có so sánh an toàn (hố cảm nhiệt không giống da người cảm thấy nóng), tả bằng kết quả: rắn tìm ra chuột trong tối (câu chính); muỗi tìm da ấm là cảnh quen.
 > Ảnh rắn không gây sợ: không há miệng, không nanh, không đang bắt mồi.
 > Theo hình designer chọn (SK-063, ghi chú designer 22/11, mục 3): rắn đuôi chuông lưng kim cương (*Crotalus atrox*, một loài rắn lục có hố, châu Mỹ), thấy hố cảm nhiệt giữa mắt và lỗ mũi; mắt đục vì sắp lột da. `alt` "A snake's head up close" · "Đầu con rắn nhìn gần" không tả mắt, vẫn đúng; không đổi chữ, không cần chạy lại `tts`. Nếu tester thấy mắt đục làm bé sợ hay hiểu nhầm (rắn bị mù), designer tìm ảnh rắn lục khác thấy rõ hố.
 
@@ -238,8 +244,8 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ mới
-term_keys: whiskers, sniff, warmth
-> Ba từ `core` (luật Discoverer ba tới bốn). `whiskers` là ô trống của câu q2 (câu Từ mới).
+term_keys: whiskers, warmth, feelers
+> Ba từ `core` (luật Discoverer hai tới bốn). `whiskers` là ô trống của câu q2 (câu Từ mới). SK-137: bỏ `sniff` (K14), `feelers` lên `core` (có ở ví dụ, hai thẻ Chơi).
 
 ## Chơi
 
@@ -278,7 +284,7 @@ label.en: In the dark
 label.vi: Trong bóng tối
 color: cham
 image.brief: Dùng lại hình `q1`. Từ khoá tìm ảnh (EN): forest edge dusk twilight trees
-image.alt.en: Trees at dusk
+image.alt.en: Trees in the evening
 image.alt.vi: Hàng cây lúc chạng vạng
 
 #### group tray_warmth
@@ -333,13 +339,13 @@ feedback.en: Ants follow trails. What do their feelers pick up?
 feedback.vi: Kiến đi theo vệt. Râu kiến nhận ra điều gì?
 
 #### item tray_snake_pits
-label.en: Snake's heat pits
+label.en: Snake's heat holes
 label.vi: Hố cảm nhiệt của rắn
 group: tray_warmth
 image.brief: Dùng lại hình `explore_special`. Từ khoá tìm ảnh (EN): pit viper head heat pit close up
 image.alt.en: A snake's head up close
 image.alt.vi: Đầu con rắn nhìn gần
-feedback.en: What do these tiny pits feel?
+feedback.en: What do these tiny holes feel?
 feedback.vi: Những hố nhỏ này cảm nhận được gì?
 
 #### item tray_cat_whiskers
@@ -366,14 +372,14 @@ dok: 1
 prompt.en: Which animal sees well when it is nearly dark?
 prompt.vi: Con nào nhìn rõ khi trời đã gần tối?
 image.brief: [ảnh] Hàng cây ven bìa rừng lúc chạng vạng, trời tím sẫm, thân cây sẫm màu, ánh sáng còn rất ít; không có con vật, không có người, đèn, nhà hay chữ. Từ khoá tìm ảnh (EN): forest edge dusk twilight trees
-image.alt.en: Trees at dusk
+image.alt.en: Trees in the evening
 image.alt.vi: Hàng cây lúc chạng vạng
-hint.en: Think of an animal that hunts at night.
-hint.vi: Em nghĩ tới con vật đi săn vào ban đêm nhé.
-explanation_correct.en: Big eyes help an owl see in dim light.
-explanation_correct.vi: Đôi mắt to giúp cú nhìn rõ khi trời tối mờ.
-explanation_wrong.en: Owls see well when there is very little light.
-explanation_wrong.vi: Cú nhìn rõ cả khi trời rất ít ánh sáng.
+hint.en: Think of an animal awake at night.
+hint.vi: Em nghĩ tới con vật thức vào ban đêm nhé.
+explanation_correct.en: Big eyes catch more light, so owls see well.
+explanation_correct.vi: Mắt to của cú đón nhiều ánh sáng hơn, nên cú nhìn rõ.
+explanation_wrong.en: Only the owl has big eyes that catch more light.
+explanation_wrong.vi: Chỉ cú có đôi mắt to đón được nhiều ánh sáng hơn.
 > Câu nhớ lại ô Mắt nhìn đêm. Lựa chọn đúng là ảnh cú khác ảnh ô Học (ảnh cú đậu cành của Explorer *Chuỗi thức ăn*), để đáp án không là ảnh duy nhất bé đã gặp ở phần Học; gà và bướm cũng là ảnh bé chưa gặp trong bài.
 > Gà hấp dẫn vì gà thức dậy sớm, gắn với lúc trời tối mờ buổi sáng. [CẦN KIỂM] Gà nhìn kém khi trời tối (chữ "quáng gà" của tiếng Việt).
 
@@ -422,8 +428,8 @@ sentence.vi: Mèo cảm nhận làn gió nhẹ bằng {1} của nó.
 answers: q2_whiskers
 hint.en: Remember the Special senses card in the lesson.
 hint.vi: Em nhớ lại ô Giác quan đặc biệt ở phần Học nhé.
-explanation_correct.en: Whiskers feel tiny moves in the air.
-explanation_correct.vi: Ria cảm nhận được làn gió rất nhẹ.
+explanation_correct.en: Whiskers feel the air move, like hairs on your arm.
+explanation_correct.vi: Ria cảm nhận làn gió, như lông trên tay mình.
 explanation_wrong.en: A cat's whiskers feel the air move.
 explanation_wrong.vi: Ria mèo cảm nhận được làn gió nhẹ.
 > Câu Từ mới (SK-047): ô trống là từ `core` `whiskers`. Câu không chứa gốc từ của đáp án. Ô trống ở cùng chỗ trong câu EN và câu VI.
@@ -470,8 +476,8 @@ image.alt.en: Corn grilling on charcoal
 image.alt.vi: Ngô đang nướng trên bếp than
 hint.en: Think of how each animal finds a meal.
 hint.vi: Em nghĩ xem mỗi con vật tìm bữa ăn bằng cách nào nhé.
-explanation_correct.en: Dogs, bears and ants all smell their way to food.
-explanation_correct.vi: Chó, gấu và kiến đều lần theo mùi để tìm thức ăn.
+explanation_correct.en: Dogs, bears and ants smell with strong noses or feelers.
+explanation_correct.vi: Chó, gấu và kiến ngửi bằng mũi thính hay bằng râu.
 explanation_wrong.en: Dogs, bears and ants use smell. Hens use their eyes.
 explanation_wrong.vi: Chó, gấu và kiến dùng mùi. Gà dùng mắt.
 > DOK 2: phân loại con vật theo giác quan chính khi tìm thức ăn. Ba đáp án đúng (luật phân bố MC của chủ đề, xem `_topic.md`). Gấu là ví dụ ở ô Mũi thính nhưng ảnh mới; bẫy gà: bé thấy gà mổ thóc, nghĩ gà "đánh hơi" thức ăn.
@@ -524,8 +530,8 @@ image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
 hint.en: Think about what the leaves hide.
 hint.vi: Em nghĩ xem đám lá che mất điều gì nhé.
-explanation_correct.en: Owls hear tiny sounds, even a mouse under leaves.
-explanation_correct.vi: Cú nghe được tiếng rất nhỏ, cả tiếng chuột dưới lá.
+explanation_correct.en: Owls hear tiny sounds, so they find mice under leaves.
+explanation_correct.vi: Cú nghe được tiếng rất nhỏ, nên tìm ra chuột dưới lá.
 explanation_wrong.en: Leaves hide the mouse, so the owl listens for it.
 explanation_wrong.vi: Lá che mất con chuột, nên cú lắng nghe tiếng chuột.
 > DOK 2: áp ô Mắt nhìn đêm (cú còn nghe tiếng rất nhỏ) vào một tình huống mới. Bẫy "nhìn": bé vừa học cú nhìn rõ trong tối, nhưng con chuột bị lá che. Hai câu EN bảy và ba từ.
@@ -635,8 +641,8 @@ explanation_correct.en: A dog's nose picks up smells too faint for us.
 explanation_correct.vi: Mũi chó bắt được cả những mùi quá nhẹ với mũi mình.
 explanation_wrong.en: Dogs can smell far more than people can.
 explanation_wrong.vi: Chó ngửi được nhiều mùi hơn người rất nhiều.
-feedback_false.en: Dogs find friends and food just by smell.
-feedback_false.vi: Chó tìm ra bạn và thức ăn chỉ nhờ mùi.
+feedback_false.en: Dogs find food by smell, far better than we do.
+feedback_false.vi: Chó tìm thức ăn bằng mùi, giỏi hơn mình rất nhiều.
 > Lời Na chín từ EN, mười một chữ VI. Na nói đúng (bảng Đáp án Đúng/Sai ở `_topic.md`: câu sáu bốn bài là Sai, Đúng, Sai, Đúng).
 > DOK 3: bé đánh giá một lời nói trái với điều bé tự cảm thấy (mình không ngửi thấy gì, sao chó lại ngửi thấy). Bé còn tin "con vật cảm nhận y như mình" sẽ chọn "Na chưa đúng". Gợi ý chỉ một cảnh quen làm bằng chứng, không trỏ ô Mũi thính (câu của ô đó là phán quyết).
 > Hình chú chó nằm trong nhà là con vật Na nói tới, không cho thấy chó đang đánh hơi, nên không đưa sẵn bằng chứng.
@@ -654,16 +660,7 @@ image.brief: Dùng lại hình `q2_whiskers`. Từ khoá tìm ảnh (EN): cat fa
 image.alt.en: A cat's long whiskers
 image.alt.vi: Những sợi ria dài của mèo
 
-### sniff
-id: fb92c5fa-01e6-4025-ae62-c3f2e18fbe40
-tier: core
-term.en: sniff
-term.vi: đánh hơi
-example.en: Dogs sniff the ground to find friends.
-example.vi: Chó đánh hơi mặt đất để tìm bạn.
-image.brief: Dùng lại hình `explore_nose`. Từ khoá tìm ảnh (EN): dog nose close up
-image.alt.en: A dog's wet nose
-image.alt.vi: Mũi ướt của chú chó
+> SK-137 (08/12): bỏ từ `sniff` (core, id `fb92c5fa-01e6-4025-ae62-c3f2e18fbe40`; K14). Ảnh `explore_nose` còn ở ô Học, thẻ `tray_dog_nose`, q3_dog (3 chỗ).
 
 ### warmth
 id: d9154eec-ea40-41c0-a873-6cb693157988
@@ -679,7 +676,7 @@ image.alt.vi: Đầu con rắn nhìn gần
 
 ### feelers
 id: e1d6a724-42cc-4fae-8c6a-8b64ee6cd220
-tier: extra
+tier: core
 term.en: feelers
 term.vi: râu côn trùng
 example.en: Ants smell with their feelers.
@@ -731,13 +728,13 @@ image.alt.vi: Con cá trê có râu dài
   - *Hô hấp*: `duong-di-cua-khong-khi/tray_nose`, `vi-sao-ta-phai-tho/q1`. (`tray_egret` thôi dùng từ SK-079: món bẫy cánh cò đã bỏ.)
   - *Khủng long*: `khung-long-la-gi/w3_hen`, `w3_cat`. (`vi-sao-khung-long-bien-mat/q3_turtle` thôi dùng từ SK-079: món bẫy mai rùa đã bỏ.)
   - Explorer: `bau-troi-ngay-va-dem/ngay-va-dem/explore_owl`; `chuoi-thuc-an/con-vat-kiem-an-the-nao/explore_hunt`; `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan/tray_ant`, `explore_insects`; `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/explore_pets` (chó). Lựa chọn `q5_snake` là ảnh riêng của bài (rắn lục mép trắng, designer 22/11), không còn dùng lại ảnh rắn roi của Explorer `chim-va-bo-sat/q5`.
-  - Trong bài: `explore_nose` (thẻ, q3, từ `sniff`), `explore_night` (thẻ, từ `owl`), `explore_special` (thẻ, từ `warmth`), `q2_whiskers` (thẻ, từ `whiskers`), `q3_bear` (giỏ "Smell"), hình câu q1 (giỏ "In the dark").
+  - Trong bài: `explore_nose` (thẻ, q3), `explore_night` (thẻ, từ `owl`), `explore_special` (thẻ, từ `warmth`), `q2_whiskers` (thẻ, từ `whiskers`), `q3_bear` (giỏ "Smell"), hình câu q1 (giỏ "In the dark").
 - **Màn giỏ (SK-079):** ảnh giỏ không trùng loài với thẻ nào: gấu đánh hơi (`q3_bear`), bìa rừng lúc chạng vạng (hình câu q1), và **một ảnh mới cho giỏ "Warmth"**: ảnh nhiệt của con chuột (hoặc con mèo), thân sáng vàng cam trên nền tối, không thang nhiệt, không số, không chữ (brief đủ ở giỏ `tray_warmth`; CC0, PD, CC BY; không AI). Khung giỏ gần vuông (ảnh 90 × 78): gấu thấy cả con và mõm hếch; hàng cây chạng vạng còn đủ sáng để nhận ra là cây. Nếu không có ảnh nhiệt hợp lệ, báo PM (phương án dự phòng ghi ở phần Chơi).
 - **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
 
   | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
   | --- | --- | --- |
-  | `explore_nose` mũi chó | ô Học, thẻ `tray_dog_nose`, q3_dog, từ `sniff` | 4 (quá ba từ trước SK-079, không do giỏ; chuyển SK-077) |
+  | `explore_nose` mũi chó | ô Học, thẻ `tray_dog_nose`, q3_dog | 3 (SK-137: bỏ từ `sniff` nên hết quá ba chỗ) |
   | `explore_night` cú sừng | ô Học, thẻ `tray_owl_eyes`, từ `owl` | 3 |
   | `explore_special` đầu rắn | ô Học, thẻ `tray_snake_pits`, từ `warmth` | 3 |
   | `q2_whiskers` ria mèo | thẻ từ q2, thẻ `tray_cat_whiskers`, từ `whiskers` | 3 |
@@ -756,7 +753,7 @@ image.alt.vi: Con cá trê có râu dài
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: whiskers, sniff, warmth).
+  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: whiskers, warmth, feelers).
   - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_smell`, `tray_dark`, `tray_warmth`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1), `true_false` (w2 Đúng, w3 Sai). DOK một. `recall_from.lesson`: `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`, `ho-hap/moi-loai-tho-mot-kieu` (**bài mới, cần chạy `ids` cho bài đó trước**), `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
   - Quiz: `single_choice` (q1, q4, q5; ba lựa chọn), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, ba đúng), `true_false` (q6 Đúng, `speaker: na`). Bốn format.
@@ -768,7 +765,7 @@ image.alt.vi: Con cá trê có râu dài
   - Học khoảng hai mươi tám: mục tiêu 9, hướng dẫn 3, bốn nhãn 7, câu dài nhất 9, ô Từ mới 5.
   - Quiz nhiều nhất là q5 (khoảng hai mươi lăm: câu hỏi 12, ba nhãn 3, giải thích đúng 9) và q6 (khoảng hai mươi bảy).
   - Chơi (giỏ, SK-079) khoảng ba mươi hai: sáu tên thẻ 13, ba tên giỏ 4, lời dài nhất 10, lệnh 4. Chờ PM chốt cách đếm màn Chơi.
-- **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ, cần đối chiếu): whiskers, sniff, warmth, feelers, owl, mosquito, catfish, taste buds, pits, dusk, dim, meadow (chỉ ở `alt`), egret, shell, paws, balance.
+- **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ, cần đối chiếu): whiskers, warmth, feelers, owl, mosquito, catfish, taste buds (đã học bài ba), trails, meadow (chỉ ở `alt`), paws, balance.
 - **Giọng đọc:** EN nghe thử "whiskers", "warmth", "feelers". VI "Hố cảm nhiệt của rắn" (nhãn món dài nhất, kiểm nhãn trên kệ không bị cắt). Không ký hiệu, không dấu "—" trong chuỗi VI.
 - **Bộ thẻ `set: body`:** như ba bài trước (khoá `collectible.set.body`).
 - **Asset:** không có audio, `asset` trong markdown; máy điền khi chạy `tts` và `assets`.

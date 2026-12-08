@@ -159,6 +159,8 @@ capstone: true
 
 ## Ghi chú
 
+> SK-137 (content-editor H, 08/12, nháp AI, chưa duyệt): viết lại cả năm bài theo K1–K16 (bậc: bài 1, 2, 4, 5 viết lại chữ; bài 3 dựng lại). Mỗi bài thêm trục "Câu hỏi trục" dưới `## Học`, ba ví dụ mỗi ô, giải thích Quiz và Khởi động có "so/because" hoặc so sánh. Bài 3 đổi ý chính 2 ("Strong winds spin around a calm middle. We call it the eye.") và bỏ từ vựng `spin`, `calm`, `cyclone`, `forecasters`, `satellite` khỏi chữ Học; từ core bài 3 nay là typhoon, eye, hurricane (K14 = 3). Bảng "Tên gọi" bên dưới: dòng cyclone, spin, calm, forecasters không còn dùng trong bài (giữ để người soạn sau tra). Bài 5 bỏ ví dụ nối *Đá và đất* ("rain also wears soil away slowly"); pm xem có cần nối lại ở bài 6 của #6. Thứ tự bài, khoá, Chơi, ảnh không đổi.
+
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** SK-038 soạn 11/11/2026; SK-063 sửa 22/11/2026 theo bản rà Discoverer 20/11 (`docs/discoverer-review-2026-11-20.md`, mục 1, 3, 7, 8; Duy chốt 20/11 và 22/11):
 > - tên chủ đề bỏ "ở Việt Nam";
 > - bài hai mới *Giông, sấm và sét* thay bài lưu kho *Đo thời tiết* (`do-thoi-tiet`);
@@ -195,14 +197,14 @@ capstone: true
   - bài năm, ô "Sạt lở đất", ví dụ một: E9 bài 2 ("Mountains are very high and steep.").
 - **G5, ví dụ chung của thế giới** (Duy chốt 22/11): mỗi ý có ví dụ Việt Nam thì có ví dụ nơi khác đứng cạnh:
   - bài hai: không có ví dụ Việt Nam; thẻ thưởng là hồ Maracaibo (Vê-nê-xu-ê-la);
-  - bài ba, ô "Bão": hurricane gần châu Mỹ, cyclone gần Ấn Độ và Ô-xtrây-li-a, rồi miền Trung nước ta; câu q5; thẻ thưởng "Tên của bão" (mọi cơn bão đều có tên, Việt Nam góp tên);
+  - bài ba, ô "Bão" (SK-137: chỉ còn ví dụ "near America, the same storm is a hurricane"; cyclone và miền Trung nước ta đã bỏ khỏi ô để đủ ba ví dụ; thẻ thưởng và câu q5 vẫn giữ G5): câu q5; thẻ thưởng "Tên của bão" (mọi cơn bão đều có tên, Việt Nam góp tên);
   - bài năm, ô "Nơi đất dốc": dãy Hi-ma-lay-a, Nhật Bản, Pê-ru, rồi vùng núi phía bắc nước ta;
   - bài một: tester rà lượt 1 (22/11) chấm Đạt;
   - bài bốn: bảng G5 của tester chỉ ra thẻ "Mùa nước nổi" là ví dụ Việt Nam đứng một mình; đã thêm sông Nin (Ai Cập) vào `fact`.
 - **Không lặp ý với chủ đề khác** (G4):
   - *Bề mặt Trái Đất* (động đất, sóng thần, núi lửa): không dạy lại. Bài ba w2 ôn "động đất dưới đáy biển gây sóng thần" để tách sóng thần khỏi sóng lớn do bão; bài hai w3 ôn núi lửa, bắc cầu sang sét trong mây tro núi lửa.
   - *Hô hấp*: bài một w2 ôn "hà hơi vào kính lạnh, kính bị mờ". *Não bộ và giác quan*: bài hai w2 ôn "da gửi tin về não".
-  - *Đá và đất* (Discoverer #6): bài năm nối bài 6 *Đá bị bào mòn theo thời gian* bằng một ví dụ (mưa cũng bào mòn đất từ từ), không dùng chữ "phong hoá", "xói mòn". Đề xuất cho người soạn #6 ở mục "Đề xuất" dưới đây.
+  - *Đá và đất* (Discoverer #6): bài năm nối bài 6 *Đá bị bào mòn theo thời gian* bằng một ví dụ (SK-137 08/12: ví dụ này đã bỏ; xem ghi chú đầu mục), không dùng chữ "phong hoá", "xói mòn". Đề xuất cho người soạn #6 ở mục "Đề xuất" dưới đây.
   - *Âm thanh quanh ta* (Discoverer #13) bài 4 *To và nhỏ, gần và xa: tiếng sấm*: ý "thấy chớp trước, nghe sấm sau" dạy ở đó. Bài hai chủ đề này chỉ có một câu về sấm (ô "Tia sét", ví dụ ba); không câu nào nói khoảng cách, thời gian giữa chớp và sấm (bản rà 20/11 mục 8.2 ý 2).
   - *Ánh sáng, bóng và cầu vồng* (Discoverer #12) bài 2 *Nguồn sáng trong tự nhiên*: bài hai chỉ nói sét loé ánh sáng rất chói, không dạy nguồn sáng.
   - *Nước đổi dạng* (Discoverer #9): bay hơi, ngưng tụ, mây hình thành ra sao, nhiệt kế (bài 4, nhận từ bài hai cũ). Chủ đề này không dạy.
@@ -228,10 +230,10 @@ capstone: true
 | bão | typhoon | bão | Từ core bài ba. EN bài ba dùng "typhoon"; "storm" chỉ còn trong cụm chung ("storm cloud", "spinning storm"). [CẦN KIỂM] dịch "typhoon" là "bão" hay "bão nhiệt đới". |
 | tên gọi khác của bão | hurricane · cyclone | giữ tên tiếng Anh trong chuỗi VI | G5, bài ba. Nghe thử giọng VI. |
 | mắt bão | eye | mắt bão | Từ core bài ba. |
-| xoay tròn · gió xoáy | spin · spinning wind | xoay tròn; gió xoáy | Từ core bài ba. |
-| lặng gió | calm | lặng gió; yên lặng | |
+| xoay tròn · gió xoáy | spin · spinning wind | xoay tròn; gió xoáy | SK-137: không còn là từ vựng bài ba (K14); "spin" vẫn có trong câu chính, không in đậm. |
+| lặng gió | calm | lặng gió; yên lặng | SK-137: không còn là từ vựng bài ba. |
 | biển ấm · đất liền | warm sea · land | biển ấm, vùng biển ấm · đất liền | |
-| người dự báo | forecasters | người dự báo thời tiết | Một câu ở bài ba (ô "Biển ấm"). |
+| người dự báo | forecasters | người dự báo thời tiết | SK-137: đã bỏ khỏi chữ bài ba. |
 | lũ lụt · nước lũ · dâng lũ | flood · flood water · flood (động từ) | lũ lụt · nước lũ · dâng lũ | Không dùng "ngập úng". |
 | hạn hán | drought | hạn hán | |
 | dâng lên | rise | dâng lên | |

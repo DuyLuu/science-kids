@@ -338,9 +338,6 @@
     "vocab.whiskers": {
       "same_as": "q2.q2_whiskers"
     },
-    "vocab.sniff": {
-      "same_as": "learn.explore.explore_nose"
-    },
     "vocab.warmth": {
       "same_as": "learn.explore.explore_special"
     },

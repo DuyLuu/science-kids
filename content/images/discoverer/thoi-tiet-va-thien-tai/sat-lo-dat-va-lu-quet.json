@@ -253,9 +253,6 @@
     "vocab.root": {
       "same_as": "learn.explore.explore_roots"
     },
-    "vocab.slope": {
-      "same_as": "tray.tray_steep_rock"
-    },
     "vocab.mud": {
       "same_as": "tray.tray_loose_soil"
     },

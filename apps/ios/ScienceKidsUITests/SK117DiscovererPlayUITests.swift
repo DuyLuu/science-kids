@@ -61,6 +61,20 @@ import XCTest
 /// - `testBreathingLesson2RowToReward`: *ho-hap* lesson 2 *The journey of air* (`row` board of 3;
 ///   new word `food_pipe`, two words left).
 ///
+/// SK-137 (08/12): *Brain* (`new-brain`) and *Weather* (`new-weather`) rewritten to the K1–K16
+/// rubric (SK-125 lô 3); neither is bundled. Already played to Thưởng on the new words, read from
+/// the pack: *nao-bo-va-giac-quan* lesson 1
+/// (`SK071PackPlayThroughUITests.testDiscovererRealBasketsToReward`, XP checked) and lesson 1 of
+/// both topics with the hint on q1 (`SK047FlowUITests.testOneLessonOfEveryOtherDiscovererTopic`).
+/// Two more lessons, each to Thưởng with Tổng kết checked against the pack
+/// (`PackPlay.recapToRewardCheckingPack`):
+///
+/// - `testBrainLesson2RowToReward`: *nao-bo-va-giac-quan* lesson 2 *Nerves carry messages*
+///   (`row` board; key point 1 and Học reworded, `backbone` left; `brain` a fourth vocab card
+///   but not in `word_list`, so Tổng kết shows three words: nerve, message, spinal cord).
+/// - `testWeatherLesson3BasketsToReward`: *thoi-tiet-va-thien-tai* lesson 3 (rebuilt: key point 2,
+///   every Học group, words typhoon, eye, hurricane; `spin` left; two baskets).
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -229,6 +243,23 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         playToRewardCheckingRecap(lesson, shotPrefix: "sk134-b2")
     }
 
+    // MARK: SK-137
+
+    func testBrainLesson2RowToReward() throws {
+        let lesson = try lesson("new-brain", 2)
+        XCTAssertEqual(lesson.playLayout, "row", "nao-bo-va-giac-quan lesson 2 plays a row board")
+        XCTAssertFalse(lesson.words.isEmpty, "nao-bo-va-giac-quan lesson 2 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk137-n2")
+    }
+
+    func testWeatherLesson3BasketsToReward() throws {
+        let lesson = try lesson("new-weather", 3)
+        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "thoi-tiet-va-thien-tai lesson 3 plays baskets")
+        XCTAssertFalse(lesson.sortCards.isEmpty, "thoi-tiet-va-thien-tai lesson 3: cards in baskets")
+        XCTAssertFalse(lesson.words.isEmpty, "thoi-tiet-va-thien-tai lesson 3 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk137-w3")
+    }
+
     func testEveryBatch4LessonOpensItsPlay() throws {
         XCTAssertEqual(openEveryPlay(lessonsOf: Self.batch4), 6, "6 lessons of lô 4 opened")
     }
@@ -356,31 +387,10 @@ final class SK117DiscovererPlayUITests: XCTestCase {
             PackPlay.answerRight(item, in: app)
             A2Lesson.next(app)
         }
-
-        // Tổng kết page 1: one card per key point, its words those of the pack.
-        XCTAssertTrue(A2Lesson.element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết; \(A2Lesson.screenNow(app))")
-        for (index, keyPoint) in lesson.keyPoints.enumerated() {
-            let card = A2Lesson.element(app, "lesson.recap.key_point.\(index + 1)")
-            XCTAssertTrue(card.exists, "\(lesson.slug): no key point card \(index + 1)")
-            XCTAssertEqual(card.label, keyPoint, "\(lesson.slug): key point \(index + 1)")
-        }
-        XCTAssertFalse(A2Lesson.element(app, "lesson.recap.key_point.\(lesson.keyPoints.count + 1)").exists, "one card too many")
-        PackPlay.shot(self, "\(shotPrefix)-02-recap1")
-
-        // Page 2: the new words of the pack (no word left by the rewrite), the objective.
-        A2Lesson.tap(app, "lesson.recap.next")
-        XCTAssertTrue(A2Lesson.element(app, "lesson.recap.objective").waitForExistence(timeout: 5), "Tổng kết page 2; \(A2Lesson.screenNow(app))")
-        for word in lesson.words {
-            XCTAssertTrue(A2Lesson.element(app, "lesson.recap.word.\(word)").exists, "\(lesson.slug): no word \(word) on Tổng kết")
-        }
-        let shown = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.recap.word.'"))
-            .allElementsBoundByIndex.map(\.identifier)
-        XCTAssertEqual(Set(shown), Set(lesson.words.map { "lesson.recap.word.\($0)" }), "\(lesson.slug): the words on Tổng kết")
-        XCTAssertEqual(A2Lesson.element(app, "lesson.recap.objective").label, lesson.objective, "\(lesson.slug): objective")
-        PackPlay.shot(self, "\(shotPrefix)-03-recap2")
-        A2Lesson.tap(app, "lesson.recap.to_reward")
-        XCTAssertTrue(A2Lesson.element(app, "lesson.reward.title").waitForExistence(timeout: 10), "Thưởng did not open; \(A2Lesson.screenNow(app))")
-        PackPlay.shot(self, "\(shotPrefix)-04-reward")
+        // SK-136: the Tổng kết checks moved to `PackPlay.recapToRewardCheckingPack` (shared with
+        // Scientist), same checks and shot names.
+        PackPlay.recapToRewardCheckingPack(lesson, in: app, test: self,
+                                           shots: ("\(shotPrefix)-02-recap1", "\(shotPrefix)-03-recap2", "\(shotPrefix)-04-reward"))
         app.terminate()
     }
 

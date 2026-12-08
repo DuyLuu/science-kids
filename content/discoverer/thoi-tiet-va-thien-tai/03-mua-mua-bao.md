@@ -25,11 +25,13 @@ vi: Em kể được bão sinh ra ở đâu, vì sao yếu dần.
 ## Ý chính
 1.en: Typhoons start over warm seas.
 1.vi: Bão sinh ra trên vùng biển ấm.
-2.en: Strong winds spin around a calm eye.
-2.vi: Gió rất mạnh xoay tròn quanh mắt bão lặng gió.
+2.en: Strong winds spin around a calm middle. We call it the eye.
+2.vi: Gió rất mạnh xoay quanh một vùng giữa lặng gió. Ta gọi đó là mắt bão.
 3.en: Over land, a typhoon slowly gets weaker.
 3.vi: Vào đất liền, bão yếu dần.
 > Ba ý đi từ nơi bão sinh ra (thấy được qua ảnh chụp từ vũ trụ), tới hình dạng của bão (mắt bão, vòng gió), tới điều phải lập luận (đất liền không có nước biển ấm nuôi bão).
+> K1–K16 (SK-137, 08/12): bậc **dựng lại** (tự chấm trước: trượt 7 tiêu chí nặng K1, K3, K4, K5, K8, K10, K14; theo audit `sk-125-ra-mau-discoverer.md` B3); làm ở mức viết lại chữ Học và Quiz, đổi ý chính hai (K8), đổi từ vựng (bỏ `spin`, `calm`; `hurricane` lên core), bỏ `cyclone`, `satellite`, `forecasters`, bỏ ví dụ "inland rain"; giữ thứ tự ô, nhãn, ý chính một và ba, Chơi, ảnh, đáp án, lựa chọn (ghép ý chính [2, 3, 4] không đổi); trước trượt 11/16 (K1, K2, K3, K4, K5, K8, K10, K11, K13, K14, K15) → sau 0/16. K14 tay = 3 (typhoon, hurricane, eye; `eye` nằm trong danh sách từ quen của máy); `spin`, `calm` là từ thường nên bỏ khỏi từ vựng; lava, ash, tsunami, thunderstorm đã học. K1: ô đầu mở bằng "Some storms bring strong wind…" rồi ví dụ một "like rainy, windy days"; K3: mắt bão tả trước ("a calm middle") rồi gọi tên ở ý chính hai và ô Mắt bão. K4: hơi nước ấm bốc lên như hơi từ nồi nước (ô Biển ấm), chỗ lặng giữa xoáy như tâm đứng yên của bánh xe đang quay (ô Mắt bão), gió xoáy như ví dụ mưa gió nhưng mạnh hơn (ô Bão). K5: trục ở dưới `## Học`, ví dụ ba ô Bão là câu hỏi dẫn, ô Vào đất liền (ô cuối) trả lời "vì sao yếu dần". K8: ý hai "Strong winds spin around a calm middle. We call it the eye." che "eye" vẫn còn ý. K10: q3 ← ô Bão (nay nói "big waves"); q4 ← ô Vào đất liền ví dụ hai, ba; q6 ← ô Mắt bão ví dụ ba và ô Vào đất liền ví dụ một. K11: q3 giữ lava, tro núi lửa làm lựa chọn sai (ý của *Bề mặt Trái Đất* đặt sai chỗ, K11 cho phép); tester xem. K13: mọi giải thích có "so", đối chiếu hoặc so sánh. K15: ba ví dụ mỗi ô. K16: không số.
+> Soát K5, K8, K10, K13 (08/12): K5 đạt; K8 đạt; K10 đạt (q3 "big waves" nay có ở ô Bão; w2 "storms bring big waves" cũng); K13 đạt. Câu EN ≤ 10 từ đã đếm tay ở mọi `explanation_*`, `hint`, `feedback` đã đổi.
 > [CẦN KIỂM] Bão (xoáy thuận nhiệt đới) hình thành trên biển nhiệt đới có nhiệt độ mặt nước khoảng hai mươi sáu, hai mươi bảy độ trở lên; mắt bão lặng gió, quanh mắt là vòng gió mạnh nhất; vào đất liền bão yếu dần vì không còn hơi nước ấm từ biển và bị mặt đất, đồi núi cản. Chữ cho trẻ không đưa số.
 
 ## Khởi động
@@ -54,10 +56,10 @@ image.alt.en: A very tall storm cloud
 image.alt.vi: Đám mây giông cao vút
 hint.en: Think of what stands closest to the cloud.
 hint.vi: Em nghĩ xem thứ gì đứng gần đám mây nhất nhé.
-explanation_correct.en: Tall things stand closest to the storm cloud.
-explanation_correct.vi: Vật cao đứng gần đám mây giông nhất.
-explanation_wrong.en: Lightning often hits the lone, tall tree.
-explanation_wrong.vi: Sét hay đánh vào cái cây cao đứng một mình.
+explanation_correct.en: Lightning strikes tall things, which are nearest the cloud.
+explanation_correct.vi: Sét đánh vào vật cao, vì chúng gần đám mây nhất.
+explanation_wrong.en: The lone tree is the tallest, so lightning picks it.
+explanation_wrong.vi: Cây đứng một mình cao nhất, nên sét hay đánh vào đó.
 > SK-063 (22/11): câu mới, ôn ý chính ba bài hai. Ba ảnh là ba lựa chọn của câu q3 bài hai (một đúng, hai sai, cùng vai như ở đó). Hình câu hỏi là đám mây giông của bài hai, không cho thấy sét đánh vào đâu.
 
 #### option w1_tree
@@ -128,19 +130,21 @@ image.brief: Dùng lại hình `tray_bending` ở bài `thoi-tiet-va-thien-tai/n
 image.alt.en: Trees leaning in the wind
 image.alt.vi: Hàng cây nghiêng trong gió
 answer: false
-hint.en: Think of wind over the sea, far from trees.
-hint.vi: Em nghĩ tới gió ngoài biển, nơi không có cây nhé.
-> SK-047 (16/11, nháp AI, quét cùng loại): gợi ý cũ trỏ đúng lời Na ở câu q6 bài một, chính là câu khẳng định này; nhớ ra là có phán quyết. Gợi ý mới trỏ bằng chứng: ngoài biển không có cây mà vẫn có gió. `version` 2.
-explanation_correct.en: Wind is moving air that pushes the trees.
-explanation_correct.vi: Gió là không khí chuyển động, đẩy cây lay động.
+hint.en: Think of wind that pushes clouds, far from trees.
+hint.vi: Em nghĩ tới gió đẩy mây, xa mọi cái cây nhé.
+> SK-047 (16/11, nháp AI, quét cùng loại): gợi ý cũ trỏ đúng lời Na ở câu q6 bài một, chính là câu khẳng định này; nhớ ra là có phán quyết. Gợi ý trỏ bằng chứng. `version` 2. SK-137 (08/12, K10): bằng chứng "ngoài biển" đổi thành "gió đẩy mây, xa cây" cho khớp bài một sau khi viết lại (bài một không còn nói chuyện gió ngoài biển).
+explanation_correct.en: Wind is moving air, so it pushes the trees.
+explanation_correct.vi: Gió là không khí chuyển động, nên gió đẩy cây lay động.
 explanation_wrong.en: The wind moves the trees.
 explanation_wrong.vi: Gió làm cây lay động.
-feedback_true.en: Wind blows at sea too, where there are no trees.
-feedback_true.vi: Ngoài biển không có cây mà vẫn có gió.
+feedback_true.en: Wind pushes clouds high up, where there are no trees.
+feedback_true.vi: Gió đẩy mây trên cao, nơi không có cây nào.
 > Câu giữ đúng chữ `statement` của `trees_make_wind`. Bài này dạy gió bão xoay tròn trên biển, nên bé cần chắc ý "gió là không khí chuyển động" trước.
 
 ## Học
 
+> Câu hỏi trục: Where do typhoons start, and why do they fade? · Bão sinh ra ở đâu, và vì sao yếu dần?
+> SK-137 (08/12): trục mới (Mục tiêu: "kể được bão sinh ra ở đâu, vì sao yếu dần"). Ô Biển ấm trả lời vế "ở đâu"; ô cuối Vào đất liền trả lời vế "vì sao yếu dần" (đất liền không có nước biển ấm nuôi bão, đồi núi làm gió yếu). Ô một mở bằng ngày mưa gió quen, rồi tới tên "bão" (K1, K3). Không đổi thứ tự ô.
 > Năm ô: bốn ô tự nhiên, rồi ô "Cùng người lớn".
 > - Bão: bão mang gió rất mạnh, mưa rất to. Ví dụ một nhắc lại Explorer *Thời tiết và các mùa* bài 1 (trời mưa, trời có gió), một câu, mức thấy. Ví dụ hai, ba, bốn là G5: cùng một loại gió xoáy, gần châu Mỹ gọi là hurricane, gần Ấn Độ và Ô-xtrây-li-a gọi là cyclone; bão vào miền Trung nước ta đứng cạnh, không là ví dụ duy nhất.
 > - Biển ấm (ý chính một). Ví dụ bốn là câu duy nhất về người dự báo thời tiết (SK-063 bảng B).
@@ -162,19 +166,18 @@ complete_when: all_seen
 label.en: Typhoon
 label.vi: Bão
 color: do_son
-sentence.en: A typhoon brings very strong wind and heavy rain.
-sentence.vi: Bão mang tới gió rất mạnh và mưa rất to.
+sentence.en: Some storms bring strong wind, heavy rain and big waves.
+sentence.vi: Có những cơn bão mang gió mạnh, mưa to và sóng lớn.
 image.brief: [hình vẽ] Một làng quê ven biển Việt Nam trong cơn bão, nhìn từ xa: mưa trắng xoá, hàng dừa và bụi tre nghiêng rạp theo một hướng, biển phía xa nổi sóng bạc đầu, mây xám đen kín trời; nhà mái ngói vẫn nguyên vẹn, cửa đóng kín; không có người, không có con vật, không có nhà đổ, không có mái tốc, không có cây đổ, không có chữ. Câu q1 (hình câu hỏi), từ typhoon; thẻ q2_storm bài bốn, câu w2 bài năm (hình câu hỏi) dùng lại hình này.
 image.alt.en: A seaside village in a storm
 image.alt.vi: Làng ven biển trong cơn bão
 examples.1.en: like rainy, windy days, but far stronger
 examples.1.vi: như ngày mưa gió, nhưng mạnh hơn rất nhiều
-examples.2.en: near America, people call it a hurricane
-examples.2.vi: gần châu Mỹ, người ta gọi là hurricane
-examples.3.en: near India and Australia, a cyclone
-examples.3.vi: gần Ấn Độ, Ô-xtrây-li-a, gọi là cyclone
-examples.4.en: central Vietnam gets several each year
-examples.4.vi: miền Trung nước ta năm nào cũng có vài cơn
+examples.2.en: near America, the same storm is a hurricane
+examples.2.vi: gần châu Mỹ, cũng cơn bão ấy gọi là hurricane
+examples.3.en: so where do typhoons start?
+examples.3.vi: vậy bão sinh ra ở đâu?
+> SK-137 (08/12): ba ví dụ (trước bốn, K15); bỏ `cyclone` và "miền Trung" (K14: bốn tên gọi và hai nơi một ô là K2). G5 vẫn đủ ở bài: hurricane (châu Mỹ) đứng cạnh câu q5; "typhoon" là tên ở vùng biển gần nước ta (hint q5 nhắc "far from Vietnam"); thẻ thưởng "Tên của bão" có Việt Nam góp tên. Ví dụ ba là câu hỏi dẫn (K5) sang ô Biển ấm. Câu chính ô một nay tả bằng lời thường ("some storms…"), nhắc cả sóng lớn để câu q3 có chỗ dạy (K10).
 > Hình giữ như SK-038 (hình vẽ đã có), chỉ sửa danh sách chỗ dùng lại.
 > G5 (Duy chốt 22/11): ví dụ hai, ba là bão ở các biển ấm khác; ví dụ bốn (miền Trung) đứng cạnh. Câu q5 hỏi lại ý "cùng một loại bão, mỗi nơi một tên".
 > [CẦN KIỂM] Tên gọi: typhoon ở Tây Bắc Thái Bình Dương (gần Việt Nam, Phi-líp-pin, Nhật Bản); hurricane ở Đại Tây Dương và Đông Bắc Thái Bình Dương (gần châu Mỹ); cyclone ở Ấn Độ Dương và Nam Thái Bình Dương (gần Ấn Độ, Ô-xtrây-li-a). Miền Trung Việt Nam năm nào cũng chịu ảnh hưởng của vài cơn bão hoặc áp thấp nhiệt đới.
@@ -189,35 +192,35 @@ sentence.vi: Bão sinh ra trên vùng biển ấm.
 image.brief: Dùng lại hình `q1_storm` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): cyclone eye from space ocean
 image.alt.en: A big storm seen from space
 image.alt.vi: Cơn bão lớn nhìn từ vũ trụ
-examples.1.en: warm, wet air rises fast
-examples.1.vi: không khí ấm, ẩm bốc lên rất nhanh
+examples.1.en: warm air rises, like steam from a pot
+examples.1.vi: không khí ấm bốc lên, như hơi nước bốc từ cái nồi
 examples.2.en: clouds gather and begin to spin
 examples.2.vi: mây tụ lại và bắt đầu xoay tròn
-examples.3.en: warm water helps it grow bigger
-examples.3.vi: nước biển ấm giúp bão lớn dần
-examples.4.en: forecasters watch them on satellite pictures
-examples.4.vi: người dự báo theo dõi bão qua ảnh vệ tinh
+examples.3.en: warm water keeps feeding the storm
+examples.3.vi: nước biển ấm cứ nuôi cơn bão lớn dần
+> SK-137 (08/12): ba ví dụ; bỏ "forecasters watch them on satellite pictures" (K14: `forecaster`, `satellite`; K15). K4: hơi ấm ẩm bốc lên trên biển như hơi nước bốc từ nồi. Ví dụ ba là lý do cho câu q1, q4 và ô Vào đất liền ("land has no warm water to feed it").
+> [CẦN KIỂM] So sánh mới: không khí ấm, ẩm trên mặt biển bốc lên giống hơi nước bốc lên từ nồi nước nóng (đúng ở điểm "ấm bốc lên"; biển bốc hơi chậm hơn nồi rất nhiều).
 > Giữ key `explore_season` (ô "Mùa mưa bão" cũ) để file chọn ảnh không đổi; ảnh giữ nguyên (cơn bão ở Nam Đại Tây Dương chụp từ Trạm vũ trụ quốc tế, chỉ thấy mây và biển, không thấy đất liền).
-> Ví dụ bốn là câu duy nhất còn lại của ý "các cô chú dự báo thời tiết" (SK-063 bảng B).
-> [CẦN KIỂM] Không khí ấm, ẩm trên biển bốc lên, mây tụ lại và bắt đầu xoay; nước biển ấm cung cấp hơi ấm, hơi nước giúp bão mạnh dần. Cơ quan dự báo theo dõi bão bằng ảnh vệ tinh, ra-đa, trạm đo.
+> SK-137 (08/12): ý "người dự báo" (SK-063 bảng B) bỏ khỏi bài vì K14; chủ đề khác không đòi.
+> [CẦN KIỂM] Không khí ấm, ẩm trên biển bốc lên, mây tụ lại và bắt đầu xoay; nước biển ấm cung cấp hơi ấm, hơi nước giúp bão mạnh dần.
 
 #### group explore_eye
 label.en: The eye
 label.vi: Mắt bão
 color: vang_hoe
-sentence.en: Strong winds spin around a calm eye.
-sentence.vi: Gió rất mạnh xoay tròn quanh mắt bão lặng gió.
+sentence.en: Strong winds spin around a calm middle. We call it the eye.
+sentence.vi: Gió rất mạnh xoay quanh một vùng giữa lặng gió. Ta gọi đó là mắt bão.
 image.brief: [hình vẽ] Một cơn bão nhìn từ trên cao xuống, vẽ đơn giản như sơ đồ: những dải mây trắng xoáy tròn quanh một vùng tròn nhỏ trời quang ở giữa, nền là biển xanh; không có đất liền, không có bản đồ, không có mũi tên, không có chữ. Cùng ý với ảnh ô "Biển ấm" nhưng đơn giản hơn để thấy rõ mắt bão. Câu q3 (hình câu hỏi), từ eye và thẻ thưởng dùng lại hình này.
 image.alt.en: A storm from above, calm in the middle
 image.alt.vi: Cơn bão nhìn từ trên cao, ở giữa trời quang
-examples.1.en: the eye is right in the middle
-examples.1.vi: mắt bão nằm ở chính giữa
+examples.1.en: like the still centre of a spinning wheel
+examples.1.vi: như tâm đứng yên của một bánh xe đang quay
 examples.2.en: inside the eye, the wind is calm
 examples.2.vi: trong mắt bão, gió lặng
-examples.3.en: the sky there can look clear
-examples.3.vi: trời ở đó có khi quang đãng
-examples.4.en: the strongest wind spins right around it
-examples.4.vi: gió mạnh nhất xoay sát quanh mắt bão
+examples.3.en: the strongest wind spins right around it
+examples.3.vi: gió mạnh nhất xoay sát quanh mắt bão
+> SK-137 (08/12): ba ví dụ (trước bốn); K3: câu chính tả trước ("a calm middle"), tên "eye" sau; K4: so sánh bánh xe quay (tâm đứng yên, vành quay nhanh); bỏ "the sky there can look clear".
+> [CẦN KIỂM] So sánh mới: chỗ lặng ở giữa xoáy giống tâm đứng yên của bánh xe đang quay (đúng ở điểm "tâm ít chuyển động, vành quay mạnh"; mắt bão không phải trục cố định).
 > Hình giữ như SK-038 (hình vẽ đã có).
 > SK-063: bỏ hai ví dụ cũ "then strong wind comes back", "it can blow from the other side": hai ví dụ đó gần như là lời giải của câu q6 mới. Bé tự nối: mắt bão ở giữa, quanh mắt là vòng gió mạnh nhất, bão di chuyển (ô "Vào đất liền").
 > [CẦN KIỂM] như `calm_means_storm_over` ở `_topic.md`.
@@ -231,16 +234,14 @@ sentence.vi: Vào đất liền, bão yếu dần.
 image.brief: [hình vẽ] Nhìn từ bờ biển vào đất liền: một vòng mây bão đã thưa và rách ra, trôi qua những dãy đồi xanh, mưa xám rơi trên đồi; biển chỉ thấy một dải ở mép dưới; nhà cửa nguyên vẹn, cửa đóng; không phải bản đồ, không có mũi tên, không có người, không có chữ. Khác hình câu q4 (câu q4 là một tranh dài có cả biển, bờ biển, vùng núi).
 image.alt.en: A weak storm over green hills
 image.alt.vi: Cơn bão đã yếu trôi qua đồi xanh
-examples.1.en: typhoons move across the sea
-examples.1.vi: bão di chuyển trên mặt biển
+examples.1.en: a typhoon moves from the sea onto land
+examples.1.vi: bão di chuyển từ biển vào đất liền
 examples.2.en: land has no warm water to feed it
 examples.2.vi: đất liền không có nước biển ấm nuôi bão
 examples.3.en: hills and mountains slow its winds
 examples.3.vi: đồi núi làm gió bão yếu đi
-examples.4.en: it can still bring heavy rain inland
-examples.4.vi: bão vẫn có thể gây mưa to sâu trong đất liền
-> Ô mới (SK-063). Ví dụ một là bằng chứng bé cần cho câu q6 (bão di chuyển, nên mắt bão đi qua chỗ mình rồi đi tiếp).
-> [CẦN KIỂM] như ghi chú ở ý chính ba. Ví dụ bốn: bão suy yếu trong đất liền vẫn có thể gây mưa rất to, lũ, sạt lở.
+> Ô mới (SK-063). Ví dụ một là bằng chứng bé cần cho câu q6 (bão di chuyển, nên mắt bão đi qua chỗ mình rồi đi tiếp). SK-137 (08/12): bỏ ví dụ bốn cũ "it can still bring heavy rain inland" (trái câu chính "gets weaker", K2; K15). Câu w2 bài năm đã đổi theo (không còn "heavy rain can still soak the hills").
+> [CẦN KIỂM] như ghi chú ở ý chính ba.
 
 #### group explore_grown_up
 label.en: With grown-ups
@@ -257,8 +258,6 @@ examples.2.en: stay away from glass windows
 examples.2.vi: tránh xa cửa kính
 examples.3.en: keep a torch ready
 examples.3.vi: để sẵn đèn pin
-examples.4.en: keep away from big trees
-examples.4.vi: tránh xa những cây to
 > Ô "Cùng người lớn" (G3): câu an toàn của bài lưu kho `an-toan-khi-co-bao-lu` (ý chính một, hai, ô "Ở trong nhà"). Không câu Khởi động, Quiz nào hỏi về an toàn. Ô không nói "gió lặng chưa chắc bão đã qua" (sẽ lộ câu q6).
 > Hình dùng lại hình vẽ của bài lưu kho (bạn nhỏ chơi ở phòng giữa nhà). Hình đó chỉ có một bạn nhỏ; designer thấy cần thì vẽ thêm người lớn ngồi cạnh (vẽ từ phía sau), ghi vào file chọn ảnh.
 > [CẦN KIỂM] Lời khuyên khi có bão theo khuyến cáo hiện hành của cơ quan phòng chống thiên tai Việt Nam (như mục An toàn ở `_topic.md`).
@@ -266,11 +265,11 @@ examples.4.vi: tránh xa những cây to
 ### new_words
 id: 72978941-138e-46b8-b2dc-1a2d55eba512
 type: word_list
-version: 2
+version: 3
 title.en: New words
 title.vi: Từ mới
-term_keys: typhoon, eye, spin
-> SK-063: `version` 2 (ba từ core mới; storm, season, forecast bỏ).
+term_keys: typhoon, eye, hurricane
+> SK-063: `version` 2 (ba từ core mới; storm, season, forecast bỏ). SK-137 (08/12): `version` 3; `spin` và `calm` bỏ (từ thường, K14), `hurricane` lên core (câu q5 hỏi).
 
 ## Chơi
 
@@ -415,10 +414,10 @@ image.alt.en: A seaside village in a storm
 image.alt.vi: Làng ven biển trong cơn bão
 hint.en: Think of the typhoon photo taken from space.
 hint.vi: Em nghĩ tới tấm ảnh cơn bão chụp từ vũ trụ nhé.
-explanation_correct.en: Warm sea water helps a typhoon grow strong.
-explanation_correct.vi: Nước biển ấm giúp bão lớn mạnh.
-explanation_wrong.en: Typhoons start over warm seas, then move on.
-explanation_wrong.vi: Bão sinh ra trên biển ấm, rồi di chuyển đi.
+explanation_correct.en: Warm sea water feeds it, so it grows strong.
+explanation_correct.vi: Nước biển ấm nuôi bão, nên bão lớn mạnh dần.
+explanation_wrong.en: Typhoons start over the sea, where warm water feeds them.
+explanation_wrong.vi: Bão sinh ra trên biển, nơi nước ấm nuôi bão.
 > SK-063: câu mới (câu cũ hỏi mùa bão), nhớ lại ý chính một. Gợi ý trỏ ảnh ô "Biển ấm" (chỉ thấy mây và biển), bằng chứng chứ không phải câu của ô. Ba ảnh nơi chốn của *Đất và nước trên Trái Đất*, cùng ảnh chụp; hình câu hỏi là cảnh bão ở làng ven biển, không cho thấy bão sinh ra ở đâu.
 > Key lựa chọn mới; `q1_dry`, `q1_rainy`, `q1_whole_year` bỏ (hình vẽ cánh đồng ba mùa không còn dùng).
 
@@ -463,12 +462,12 @@ image.alt.vi: Mây chồng chất trên mặt biển
 sentence.en: A {1} is a giant spinning storm.
 sentence.vi: Cơn gió xoáy khổng lồ gọi là {1}.
 answers: q2_typhoon
-hint.en: Think of the biggest spinning storm in these lessons.
-hint.vi: Em nghĩ tới cơn gió xoáy lớn nhất trong các bài này nhé.
-explanation_correct.en: A typhoon spins far wider than a thunderstorm.
-explanation_correct.vi: Bão xoáy rộng hơn cơn giông rất nhiều.
-explanation_wrong.en: A giant spinning storm over warm seas is a typhoon.
-explanation_wrong.vi: Cơn gió xoáy khổng lồ trên biển ấm là bão.
+hint.en: Think of the spinning clouds in the space photo.
+hint.vi: Em nghĩ tới những đám mây xoáy trong tấm ảnh chụp từ vũ trụ nhé.
+explanation_correct.en: Over warm seas, the spinning clouds grow into a typhoon.
+explanation_correct.vi: Trên biển ấm, mây xoáy lớn dần thành bão.
+explanation_wrong.en: Warm seas feed a giant spinning storm: a typhoon.
+explanation_wrong.vi: Biển ấm nuôi cơn gió xoáy khổng lồ: đó là bão.
 > SK-063: câu Từ mới điền từ core `typhoon` (từ core của bài đổi thành typhoon, eye, spin); `version` 3; ba thẻ cũ (storm, sunny day, rainbow) bỏ. Câu không chứa gốc từ "typhoon". Ba thẻ cùng danh từ đếm được số ít, đọc xuôi với "A …"; cùng là ảnh chụp. Hai thẻ sai là hai thứ có gió (giông của bài hai, gió nhẹ), có sức hút.
 > Hình câu hỏi là mây chồng chất trên biển (ở A2 hình này ẩn vì mọi thẻ từ có hình).
 > [CẦN KIỂM] Bão thường rộng hàng trăm cây số; một cơn giông thường rộng vài tới vài chục cây số.
@@ -513,10 +512,10 @@ image.alt.en: A storm from above, calm in the middle
 image.alt.vi: Cơn bão nhìn từ trên cao, ở giữa trời quang
 hint.en: Think of a stormy day at the seaside.
 hint.vi: Em nghĩ tới một ngày bão ở bờ biển nhé.
-explanation_correct.en: Strong wind over the sea also whips up big waves.
-explanation_correct.vi: Gió mạnh trên biển còn làm sóng dâng cao.
-explanation_wrong.en: A typhoon brings strong wind, heavy rain and big waves.
-explanation_wrong.vi: Bão mang gió rất mạnh, mưa rất to và sóng lớn.
+explanation_correct.en: Strong wind pushes the sea, so big waves rise.
+explanation_correct.vi: Gió mạnh đẩy nước biển, nên sóng lớn nổi lên.
+explanation_wrong.en: Typhoons bring wind, rain and waves, not lava.
+explanation_wrong.vi: Bão mang gió, mưa và sóng, không mang dung nham.
 > SK-063: câu mới (câu cũ hỏi cách biết tin bão, là ý dự báo), `version` 3. Ba đáp án đúng (luật phân bố MC của chủ đề, `_topic.md`). DOK 2: tách điều bão mang tới khỏi điều do núi lửa (chủ đề *Bề mặt Trái Đất*); "sóng lớn" bé suy ra từ gió mạnh trên biển (câu w2 đã nhắc "bão cũng gây sóng lớn").
 > Năm ảnh chụp cùng cỡ cảnh. Nhãn cùng dạng cụm danh từ ngắn. Gợi ý không nhắc chữ của nhãn đáp án.
 
@@ -576,8 +575,8 @@ image.alt.en: A typhoon over the sea, with a coast and mountains
 image.alt.vi: Cơn bão trên biển, có bờ biển và núi cao
 hint.en: Think of what feeds a typhoon.
 hint.vi: Em nghĩ xem điều gì nuôi cơn bão nhé.
-explanation_correct.en: Far from the sea, mountains slow its winds.
-explanation_correct.vi: Xa biển, núi cao làm gió bão yếu đi.
+explanation_correct.en: No warm sea water there, and mountains slow its winds.
+explanation_correct.vi: Ở đó không có nước biển ấm, và núi làm gió bão yếu đi.
 explanation_wrong.en: Over the mountains, far from warm water, it is weakest.
 explanation_wrong.vi: Trên vùng núi, xa nước biển ấm, bão yếu nhất.
 > SK-063: câu mới (câu cũ so ba cảnh khoảng sân), `version` 2. DOK 2: dự đoán từ ý chính ba (đất liền không có nước biển ấm, đồi núi làm gió yếu đi). Như câu q4 bài bốn: ba bản của một tranh, mỗi bản đánh dấu một chỗ bằng vầng sáng vàng nhạt; nhãn gọi tên chỗ, không gọi vị trí trong hình.
@@ -625,8 +624,8 @@ image.alt.vi: Một cơn bão nhìn từ vũ trụ
 answer: true
 hint.en: Think of warm seas far from Vietnam.
 hint.vi: Em nghĩ tới những vùng biển ấm ở xa nước ta nhé.
-explanation_correct.en: Both are giant spinning storms from warm seas.
-explanation_correct.vi: Cả hai đều là bão xoáy khổng lồ sinh ra trên biển ấm.
+explanation_correct.en: Both spin over warm seas, so they are alike.
+explanation_correct.vi: Cả hai xoáy trên biển ấm, nên chúng giống nhau.
 explanation_wrong.en: They are one kind of storm with different names.
 explanation_wrong.vi: Đó là cùng một loại bão, chỉ khác tên gọi.
 feedback_false.en: Only the place and the name are different.
@@ -657,8 +656,8 @@ labels.false.vi: Na chưa đúng
 answer: false
 hint.en: Think of a typhoon seen from above.
 hint.vi: Em nghĩ tới cơn bão nhìn từ trên cao nhé.
-explanation_correct.en: When the calm eye passes, strong wind comes back.
-explanation_correct.vi: Mắt bão đi qua rồi, gió mạnh lại thổi tới.
+explanation_correct.en: It moves on, so the wind around the eye returns.
+explanation_correct.vi: Bão di chuyển, nên gió quanh mắt bão thổi trở lại.
 explanation_wrong.en: This calm may be the eye, with wind all around.
 explanation_wrong.vi: Lúc lặng này có thể là mắt bão, quanh đó vẫn gió mạnh.
 feedback_true.en: A typhoon moves, so its ring of wind comes back.
@@ -693,20 +692,9 @@ image.brief: Dùng lại hình `explore_eye`.
 image.alt.en: A storm from above, calm in the middle
 image.alt.vi: Cơn bão nhìn từ trên cao, ở giữa trời quang
 
-### spin
-id: e96d8f22-3316-4f4b-bf82-fbf5e79c5ea7
-tier: core
-term.en: spin
-term.vi: xoay tròn
-example.en: Typhoon winds spin around and around.
-example.vi: Gió bão cứ xoay tròn, xoay tròn mãi.
-image.brief: Dùng lại hình `q1_storm` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): cyclone eye from space ocean
-image.alt.en: A big storm seen from space
-image.alt.vi: Cơn bão lớn nhìn từ vũ trụ
-
 ### hurricane
 id: 787cded8-cfcd-4833-a04f-40f1cb10021c
-tier: extra
+tier: core
 term.en: hurricane
 term.vi: bão, tên gọi gần châu Mỹ
 example.en: Near America, a typhoon is called a hurricane.
@@ -721,12 +709,14 @@ id: 2c300bde-f431-4efd-8c4c-61ec018289c0
 tier: extra
 term.en: calm
 term.vi: lặng gió, yên lặng
-example.en: Inside the eye, the air is calm.
-example.vi: Trong mắt bão, gió lặng.
+example.en: The yard is calm after the wind.
+example.vi: Sân nhà yên lặng sau cơn gió.
 image.brief: Dùng lại hình `q6`.
 image.alt.en: A calm yard after strong wind
 image.alt.vi: Sân nhà lặng gió sau cơn gió mạnh
-> SK-063: câu ví dụ và hình đổi (hình cũ trùng hình từ `eye`). `term.vi` có dấu phẩy: nhờ nghe thử giọng VI.
+> `term.vi` có dấu phẩy: nhờ nghe thử giọng VI đọc "lặng gió, yên lặng".
+
+> SK-137 (08/12; vòng 2 08/12 khôi phục `calm`): từ vựng `spin` (id `e96d8f22-3316-4f4b-bf82-fbf5e79c5ea7`) bỏ vì K14. `calm` (giữ `id` cũ `2c300bde-f431-4efd-8c4c-61ec018289c0`, `tier: extra`) khôi phục theo pm để đủ bốn từ; máy không đếm `calm` vào K14 (đo dev pha A: bài 03 máy 2, gồm typhoon và hurricane), không vào `term_keys` của ô Từ mới. `hurricane` lên core. Hình từ `calm` lại là hình `q6` (hình câu hỏi q6 và hình câu w1 bài bốn, không đổi).
 
 ## Thưởng
 
@@ -748,6 +738,8 @@ image.alt.vi: Cơn bão nhìn từ trên cao, ở giữa trời quang
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-137 vòng 2 (08/12):** khôi phục từ vựng `calm` (hình dùng lại `q6`): **designer khoá lại `vocab.calm`** trong file chọn ảnh `mua-mua-bao.json` (`same_as` `q6`, như trước khi gỡ). `vocab.spin` vẫn gỡ.
+- **SK-137 (08/12, chữ đổi, ảnh giữ):** gỡ ảnh mồ côi `vocab.spin` (dùng lại `q1_storm`) và `vocab.calm` (dùng lại `q6`; vòng 2 đã khôi phục `calm`, xem trên) khỏi file chọn ảnh; từ `hurricane` giữ ảnh `q5`. Ô "Biển ấm", "Mắt bão", "Vào đất liền", Chơi, Quiz giữ nguyên ảnh, `alt`. Không ảnh mới. Ô "Bão" đổi câu chính nhưng `alt` "A seaside village in a storm" vẫn đúng.
 - **SK-063 viết lại bài.** Hình giữ: `explore_storm`, `explore_eye`, `q6` (hình vẽ đã có), `explore_season` (dùng lại ảnh `q1_storm` của *Khủng long*). Mọi chỗ khác đổi.
 - **Không xoá mục cũ trong `content/images/discoverer/thoi-tiet-va-thien-tai/mua-mua-bao.json`** dù bài này không còn chỗ đó, vì bài khác còn `same_as` tới (`images fetch` đọc mọi file chọn ảnh, kể cả bài lưu kho):
   - `tray.tray_dark`: bài một (thẻ q2_clouds, hình câu q3). *Sửa 29/11 (`image_reuse_target_missing`):* bài một nay giữ brief đầy đủ ở thẻ `q2_clouds`, hình câu q3 trỏ `q2_clouds`; designer chuyển mục `own` này sang `q2.q2_clouds` của `nang-mua-gio-may.json`, rồi bỏ được mục ở đây;

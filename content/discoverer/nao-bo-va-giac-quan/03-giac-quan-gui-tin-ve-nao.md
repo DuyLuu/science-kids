@@ -23,18 +23,20 @@ vi: Em kể được các giác quan gửi tin về não ra sao.
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, lời Na một câu tối đa mười hai chữ. Nháp AI.
 
 ## Ý chính
-1.en: Your eyes, ears, nose, tongue and skin sense things.
-1.vi: Mắt, tai, mũi, lưỡi và da giúp em cảm nhận mọi thứ quanh mình.
+1.en: You see, hear, smell, taste and touch. We call them your five senses.
+1.vi: Em nhìn, nghe, ngửi, nếm và chạm. Mình gọi đó là năm giác quan của em.
 2.en: Each sense sends messages to your brain along nerves.
 2.vi: Mỗi giác quan gửi tin về não theo dây thần kinh.
 3.en: Your brain joins the messages and works it out.
 3.vi: Bộ não ghép các tin lại và nhận ra đó là gì.
 > Ba ý đi từ cụ thể tới trừu tượng: năm bộ phận bé chỉ được trên người, đường tin đi (đã học ở bài hai), rồi bộ não ghép nhiều tin thành một điều em biết.
 > [CẦN KIỂM] Ý chính một nói gọn "năm giác quan" là mắt, tai, mũi, lưỡi, da, như sách lớp một; xem ghi chú ở câu w2 bài một.
+> K1–K16 (SK-137, 08/12): bài 03 tự chấm 0/16 sau sửa (trước, đếm tay: K10 nặng ở w2 và q2, q3 phần "veins"; K14 nặng nếu máy đếm taste buds, veins, blocked nose cùng sense; K5 nặng, không có trục; K8 ý một "sense things" che "sense" hết ý; nhẹ: K4 ô "Put together" chưa so sánh, K13, K15 ba ô có 4 ví dụ, K16 thẻ thưởng "thousands" không mốc; xếp "viết lại chữ" + đổi 1 câu Khởi động, giữ thứ tự ô, ảnh, Chơi, đáp án quiz). K14 tay = 3 (sense, veins, taste buds). Máy HEAD = 1 (blocked nose); dự kiến không tăng vì sửa (không thêm từ lạ; `veins`, `taste buds` đã có ở HEAD). Không tính: `smell`, `taste`, `touch`, `tongue`, `stomach`, `skin` (từ chung, nằm trong `common-words-en.txt`); `blocked` (từ đời thường, đề nghị dev thêm `blocked nose` vào `non-concept-words-en.txt`); `pho`, `mango`, `strawberry`, `lime`, `corn`, `kitten`, `rooster`, `jasmine` là tên đồ ăn, cây, con vật có ảnh (ví dụ/thẻ Chơi/lựa chọn, không hỏi như khái niệm); `veins` chỉ làm lựa chọn sai q2, q3 (đáp án đúng không cần biết) và tính 1 vào K14; `nerve` đã học bài hai. K1: ô 1 "You see, hear, smell, taste and touch." là điều bé biết, tên "senses" ở nhãn và câu sau ý chính (K3). K4: ô 3 so với mảnh ghép ("like puzzle pieces", nhắc bài một); ô 2 là tiếng trống trường. K5: trục ở `## Học`; ví dụ một ô 3 là câu hỏi dẫn; ô cuối "Nose and taste" trả lời ("Your tongue and nose both send taste messages."). K8: ý một tả trước, "We call them your five senses." sau; ý hai, ba không có "X is called Y". K10: Khởi động w2 nay ôn đúng điều bài hai dạy (tốc độ tin: ô "Very fast"); trước hỏi "gân xanh" mà bài hai không còn nói (SK-117 lô 5 bỏ món bẫy). q1 ← ô 1, 4; q2 ← ô 1; q3 ← ô 2 (mắt, dây thần kinh); q4 ← ô 1, 3; q5 ← ô 3; q6 ← ô 4. K13: giải thích q1, q3, q4, q5, q6 có "so/nên" hay so sánh mảnh ghép. K15: ≤ 3 ví dụ mỗi ô; ô 4 câu chính một sự kiện. K16: bỏ "thousands" khỏi thẻ thưởng. Đếm từ tay mọi `explanation_*`, `hint`, `feedback` đã sửa: mỗi câu EN ≤ 10 từ.
+> Ghép ý chính (đếm tay theo `key-points.ts`): ý 1 ↔ ô 1 (6 từ chung), ý 2 ↔ ô 2 (6), ý 3 ↔ ô 3 (4) → [1,2,3]; không `key_point_picture`.
 
 ## Khởi động
 
-> Hai câu. w1 ôn bài một (khoảng hai ngày trước), w2 ôn bài hai (khoảng một ngày trước). w2 hỏi lại món bẫy gân xanh của phần Chơi bài hai (`veins_are_nerves`, không gắn key).
+> Hai câu. w1 ôn bài một (khoảng hai ngày trước), w2 ôn bài hai (khoảng một ngày trước). SK-137: w2 nay hỏi lại ô "Very fast" của bài hai (trước hỏi món bẫy gân xanh mà bài hai không còn dạy).
 
 ### w1
 id: 9cba3a0e-cabd-4df8-8b3e-9b85c7d1cd7d
@@ -87,29 +89,31 @@ image.alt.vi: Dạ dày
 ### w2
 id: 43ff0d3b-f0d1-4883-969a-b10c55eb75b9
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: nao-bo-va-giac-quan/day-than-kinh-truyen-tin
-prompt.en: The blue lines on your wrist are nerves.
-prompt.vi: Gân xanh ở cổ tay là dây thần kinh.
-image.brief: [hình vẽ] Mặt trong cổ tay và lòng bàn tay của một người, vẽ gần thực tế, thấy vài đường gân xanh mờ dưới da; không có vết thương, không có máu, không có kim tiêm; nền kem trơn, cùng nét với bộ giác quan; không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_veins` bài `day-than-kinh-truyen-tin` về đây (SK-117 lô 5), giữ đúng hình đã vẽ; lựa chọn `q2_veins`, `q3_veins` dùng lại hình này.
-image.alt.en: Blue lines under the skin of a wrist
-image.alt.vi: Những đường gân xanh dưới da cổ tay
+prompt.en: Nerve messages are slower than a blink.
+prompt.vi: Tin trên dây thần kinh chậm hơn một cái chớp mắt.
+image.brief: Dùng lại hình `day-than-kinh-truyen-tin/explore_nerves`
+image.alt.en: A child with nerves drawn all over the body
+image.alt.vi: Bạn nhỏ có dây thần kinh vẽ khắp cơ thể
 answer: false
-hint.en: Remember the message path game.
-hint.vi: Em nhớ lại trò dựng đường đi của tin nhé.
-explanation_correct.en: Those blue lines are veins that carry blood.
-explanation_correct.vi: Gân xanh là mạch máu, chở máu đi khắp người.
-explanation_wrong.en: Nerves are thin and hidden deep inside you.
-explanation_wrong.vi: Dây thần kinh rất mảnh, nằm khuất bên trong.
-feedback_true.en: Blood flows through those blue lines.
-feedback_true.vi: Trong những đường gân xanh ấy là máu.
-> Đáp án Sai, theo bảng Đáp án Đúng/Sai ở `_topic.md`. Giải thích khi đúng không mở đầu bằng "Yes!". [CẦN KIỂM] như ghi chú ở `veins_are_nerves`.
-> Hình câu hỏi là chính vật được hỏi (gân xanh), không cho thấy đó là mạch máu hay dây thần kinh.
+hint.en: Remember the hand catching a falling ruler.
+hint.vi: Em nhớ lại bàn tay bắt cây thước đang rơi nhé.
+explanation_correct.en: They are faster than a blink, so you catch rulers.
+explanation_correct.vi: Tin nhanh hơn chớp mắt, nên em bắt kịp cây thước rơi.
+explanation_wrong.en: A blink is slower, so you catch a falling ruler.
+explanation_wrong.vi: Chớp mắt chậm hơn, nên em bắt kịp cây thước đang rơi.
+feedback_true.en: If they were slow, you could not catch a ruler.
+feedback_true.vi: Nếu tin đi chậm, em đã không bắt kịp cây thước.
+> SK-137 (08/12, nháp AI): câu cũ "The blue lines on your wrist are nerves." (Sai) hỏi điều bài hai không còn dạy (SK-117 lô 5 bỏ món bẫy gân xanh khỏi Chơi bài hai): vi phạm K10 ở Khởi động. Câu mới ôn ô "Very fast" của bài hai, vẫn `true_false`, vẫn đáp án Sai (bảng Đáp án Đúng/Sai ở `_topic.md` không đổi). `version` 2 (hỏi điều khác). Không gắn key (`nerve_messages_slow` thuộc q6 bài hai). Hình câu hỏi là hình bạn nhỏ có dây thần kinh của bài hai (`explore_nerves`), không dùng hình bắt thước vì hình đó là bằng chứng của đáp án.
+> Ý "gân xanh không phải dây thần kinh" (`veins_are_nerves`) vẫn ở q2, q3 làm lựa chọn sai (không gắn key). Hình gân xanh gốc nay là `q2_veins` (trước là `w2`) → designer.
 
 ## Học
 
+> Câu hỏi trục: How does your brain know what you taste? · Làm sao bộ não biết em đang nếm vị gì?
+> SK-137 (08/12, nháp AI): ô 1 mở bằng điều bé biết (nhìn, nghe, ngửi, nếm, chạm), tên "senses" ở nhãn và ý chính sau lời tả (K1, K3); ≤ 3 ví dụ mỗi ô (K15); ví dụ một ô 3 là câu hỏi dẫn (K5); ô 3 có so sánh mảnh ghép (K4, nhắc bài một "ghép tranh"); ô 4 là ô cuối, trả lời trục (lưỡi và mũi cùng gửi tin về vị, bộ não ghép lại). Thứ tự ô, nhãn, ảnh giữ.
 > Bốn ô, theo bảng kế hoạch: năm giác quan (ý chính một), gửi tin về não (ý chính hai, tiếng trống trường), ghép tin lại (ý chính ba, quả xoài chín), mũi giúp nếm (vận dụng ý chính ba, bát phở lúc bị cảm).
 > Hình ô Học không có chữ. Mũi chỉ nói ở vai trò ngửi và nếm; mũi là đường thở thì để *Hô hấp*.
 
@@ -131,15 +135,14 @@ image.brief: [sơ đồ ghép ảnh] Năm hình vẽ của bộ giác quan xếp
 > Rà chữ tester 10/11 (chéo với *Hô hấp*): phần mũi trỏ thẳng về hình mũi của *Hô hấp*, vì lựa chọn `w1_nose` bài một nay dùng lại hình đó.
 image.alt.en: An eye, an ear, a nose, a tongue and a hand
 image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
-examples.1.en: eyes see
-examples.1.vi: mắt để nhìn
-examples.2.en: ears hear
-examples.2.vi: tai để nghe
-examples.3.en: nose smells, tongue tastes
-examples.3.vi: mũi để ngửi, lưỡi để nếm
-examples.4.en: skin feels
-examples.4.vi: da để cảm nhận
-> Bàn tay đứng cho làn da, vì da khó vẽ thành một vật riêng. Ví dụ bốn nói "da", để bé không nghĩ chỉ có bàn tay mới cảm nhận.
+examples.1.en: eyes see, ears hear
+examples.1.vi: mắt để nhìn, tai để nghe
+examples.2.en: nose smells, tongue tastes
+examples.2.vi: mũi để ngửi, lưỡi để nếm
+examples.3.en: skin feels
+examples.3.vi: da để cảm nhận
+> Bàn tay đứng cho làn da, vì da khó vẽ thành một vật riêng. Ví dụ ba nói "da", để bé không nghĩ chỉ có bàn tay mới cảm nhận.
+> SK-137: bốn ví dụ gộp còn ba (K15), mỗi ví dụ vẫn một việc của hai giác quan cạnh nhau.
 
 #### group explore_send
 label.en: To the brain
@@ -152,13 +155,12 @@ image.alt.en: A school drum
 image.alt.vi: Chiếc trống trường
 examples.1.en: the school drum goes boom
 examples.1.vi: tiếng trống trường vang lên
-examples.2.en: your ears pick it up
-examples.2.vi: tai em nghe thấy
-examples.3.en: nerves carry the message
-examples.3.vi: dây thần kinh mang tin đi
-examples.4.en: your brain knows: time for class!
-examples.4.vi: bộ não biết: tới giờ vào lớp rồi!
-> Bốn món ví dụ đi đúng đường của bài hai: giác quan, dây thần kinh, bộ não. Ví dụ bốn nói "bộ não biết", sửa `senses_know_alone`: tai nghe thấy tiếng, bộ não mới hiểu đó là giờ vào lớp.
+examples.2.en: your ears send a message along nerves
+examples.2.vi: tai em gửi tin đi theo dây thần kinh
+examples.3.en: your brain knows: time for class!
+examples.3.vi: bộ não biết: tới giờ vào lớp rồi!
+> Ba món ví dụ đi đúng đường của bài hai: giác quan, dây thần kinh, bộ não. Ví dụ ba nói "bộ não biết", sửa `senses_know_alone`: tai nghe thấy tiếng, bộ não mới hiểu đó là giờ vào lớp.
+> SK-137: gộp "ears pick it up" và "nerves carry the message" thành ví dụ hai (K15: ≤ 3 ví dụ).
 
 #### group explore_join
 label.en: Put together
@@ -169,32 +171,32 @@ sentence.vi: Bộ não ghép các tin lại và nhận ra đó là gì.
 image.brief: [ảnh] Một quả xoài chín vàng, nguyên quả, đặt trên nền trơn sáng, chụp chéo; vỏ vàng đều, không có tem, không có chữ. Từ khoá tìm ảnh (EN): ripe yellow mango whole plain background
 image.alt.en: A ripe yellow mango
 image.alt.vi: Quả xoài chín vàng
-examples.1.en: eyes: yellow and round
-examples.1.vi: mắt: màu vàng, tròn
-examples.2.en: nose: a sweet smell
-examples.2.vi: mũi: mùi thơm ngọt
-examples.3.en: hands: a little soft
-examples.3.vi: tay: hơi mềm
-examples.4.en: brain: a ripe mango!
-examples.4.vi: bộ não: quả xoài chín!
-> Xoài cát là quả quen ở Việt Nam. [Nghe thử] giọng EN đọc dấu hai chấm như một chỗ ngắt; giọng VI đọc "mắt, màu vàng, tròn" cho xuôi.
+examples.1.en: what is yellow, round and sweet-smelling?
+examples.1.vi: cái gì màu vàng, tròn và thơm ngọt nhỉ?
+examples.2.en: eyes, nose and hands send three messages
+examples.2.vi: mắt, mũi và tay gửi về ba tin
+examples.3.en: like puzzle pieces, they fit: a ripe mango!
+examples.3.vi: như các mảnh ghép, chúng khớp nhau: quả xoài chín!
+> Xoài cát là quả quen ở Việt Nam. [Nghe thử] giọng EN đọc dấu hai chấm như một chỗ ngắt.
+> SK-137: ví dụ một là câu hỏi dẫn (K5), ví dụ hai nêu ba tin (q5 ghép ba tin: đỏ, mềm, thơm ngọt), ví dụ ba có so sánh mảnh ghép (K4; nhắc bài một ghép tranh). [CẦN KIỂM] So sánh các tin với mảnh ghép: chỗ khác thật, bộ não ghép rất nhanh và không có "hình mẫu" trước; chữ cho trẻ chỉ nói "khớp nhau".
 
 #### group explore_taste
 label.en: Nose and taste
 label.vi: Mũi giúp nếm
 color: do_son
-sentence.en: Your nose helps you taste your food.
-sentence.vi: Mũi giúp em nếm được vị của đồ ăn.
+sentence.en: Your tongue and nose both send taste messages.
+sentence.vi: Lưỡi và mũi đều gửi tin về vị lên não.
 image.brief: [ảnh] Một bát phở bò nóng bốc khói đặt trên bàn gỗ, chụp chéo từ trên xuống, thấy bánh phở, thịt, hành lá; không có người, không có đũa, thìa có chữ, không có biển quán hay nhãn hiệu. Câu q6 và từ `taste` dùng lại ảnh này. Từ khoá tìm ảnh (EN): pho bowl steaming Vietnamese noodle soup
 image.alt.en: A hot bowl of pho
 image.alt.vi: Bát phở nóng
-examples.1.en: the smell goes up to your nose
-examples.1.vi: mùi thơm bay lên mũi
-examples.2.en: when you have a cold, your nose gets blocked
+examples.1.en: the smell of pho goes up to your nose
+examples.1.vi: mùi phở bay lên mũi
+examples.2.en: with a cold, your nose is blocked
 examples.2.vi: khi bị cảm, mũi có thể bị nghẹt
 examples.3.en: then pho tastes plain
 examples.3.vi: lúc đó phở kém ngon hơn
 > [CẦN KIỂM] như ghi chú ở `taste_only_tongue` trong `_topic.md`.
+> SK-137: câu chính đổi từ "Your nose helps you taste your food." sang "Your tongue and nose both send taste messages." để ô cuối trả lời trục (K5) và nối lại ý hai, ba (tin về não); vẫn sửa `taste_only_tongue` bằng ví dụ hai, ba. Ghép ý chính: nhãn "Nose and taste" không còn ghép ý nào, ý ba ↔ ô 3.
 > Rà chữ tester 10/11: chuỗi `.en` viết "pho" không dấu, giữ "phở" ở chuỗi `.vi` (N9, main session chốt), như tiền lệ "Ha Long Bay". Ví dụ hai đổi để "a cold" không bị hiểu là "lạnh" (n9).
 
 ### new_words
@@ -330,10 +332,10 @@ image.alt.en: A lime cut in half
 image.alt.vi: Quả chanh cắt đôi
 hint.en: Think of eating a sour lime.
 hint.vi: Em nghĩ tới lúc ăn một miếng chanh chua nhé.
-explanation_correct.en: Your tongue sends taste messages, like sour or sweet.
-explanation_correct.vi: Lưỡi gửi tin về vị, như chua hay ngọt.
-explanation_wrong.en: Your tongue tastes sour lime and sweet mango.
-explanation_wrong.vi: Lưỡi nếm vị chua của chanh, vị ngọt của xoài.
+explanation_correct.en: Your tongue tastes, so it sends the taste message.
+explanation_correct.vi: Lưỡi nếm vị, nên lưỡi gửi tin về vị lên não.
+explanation_wrong.en: A lime tastes sour, and your tongue sends that message.
+explanation_wrong.vi: Chanh có vị chua, và lưỡi gửi tin đó lên não.
 > Ba lựa chọn là bộ giác quan: tai, mắt dùng lại bài một; lưỡi là hình gốc mới, cùng nét. Không có mũi trong câu này, để câu chỉ có một đáp án (mũi cũng giúp nếm, ý của câu q6).
 
 #### option q1_tongue
@@ -390,7 +392,7 @@ label.en: veins
 label.vi: mạch máu
 feedback.en: Veins carry blood around your body.
 feedback.vi: Mạch máu chở máu đi khắp người.
-image.brief: Dùng lại hình `w2`
+image.brief: [hình vẽ] Mặt trong cổ tay và lòng bàn tay của một người, vẽ gần thực tế, thấy vài đường gân xanh mờ dưới da; không có vết thương, không có máu, không có kim tiêm; nền kem trơn, cùng nét với bộ giác quan; không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_veins` bài `day-than-kinh-truyen-tin` (SK-117 lô 5), trước đặt ở `w2`; SK-137: gốc nay là `q2_veins` (câu w2 đổi sang hình `explore_nerves` của bài hai); lựa chọn `q3_veins` dùng lại hình này. Giữ đúng hình đã vẽ.
 image.alt.en: Blue lines under the skin of a wrist
 image.alt.vi: Những đường gân xanh dưới da cổ tay
 
@@ -405,8 +407,8 @@ image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
 #### bank q2_wires
 label.en: wires
 label.vi: dây điện
-feedback.en: Wires carry electricity in a house, not a body.
-feedback.vi: Dây điện dẫn điện trong nhà, không ở trong người.
+feedback.en: Wires are in a house, not in your body.
+feedback.vi: Dây điện ở trong nhà, không ở trong người em.
 image.brief: [hình vẽ] Một đoạn dây điện bọc nhựa màu trắng cuộn nhẹ, vỏ còn nguyên, không lộ lõi đồng; một đầu là phích cắm nhựa trơn không nhãn hiệu, đầu kia khuất trong cuộn dây; vẽ gần thực tế; không có tia điện, không có ổ cắm, không có chữ; nền kem trơn, cùng nét với bộ giác quan. Ảnh gốc chuyển chỗ từ món khay cũ `tray_wire` bài `day-than-kinh-truyen-tin` về đây (SK-117 lô 5), giữ đúng hình đã vẽ.
 image.alt.en: A piece of electric wire
 image.alt.vi: Một đoạn dây điện
@@ -425,8 +427,8 @@ image.alt.en: A red traffic light
 image.alt.vi: Đèn giao thông màu đỏ
 hint.en: Where does the message start, and how does it travel?
 hint.vi: Tin bắt đầu từ đâu, và đi bằng đường nào?
-explanation_correct.en: Then her brain tells her to stop and wait.
-explanation_correct.vi: Rồi bộ não bảo Mai dừng lại chờ.
+explanation_correct.en: Eyes see it, nerves carry it, so her brain knows.
+explanation_correct.vi: Mắt thấy đèn, dây thần kinh mang tin, nên bộ não biết.
 explanation_wrong.en: Her eyes see the light, and nerves carry the message.
 explanation_wrong.vi: Mắt thấy đèn, dây thần kinh mang tin về não.
 > DOK 2: áp đường đi của tin vào tình huống mới (đèn giao thông, nối sang bài bốn). Câu sửa `senses_know_alone`, không gắn key: mắt nhìn thấy, nhưng phải có dây thần kinh mang tin thì bộ não mới biết "dừng lại". Bốn hình vẽ cùng nét: hai hình bộ giác quan (lưỡi, mắt), một dây thần kinh, gân xanh ở cổ tay.
@@ -464,7 +466,7 @@ feedback.en: Veins carry blood, not messages.
 feedback.vi: Mạch máu chở máu, không mang tin.
 label.en: veins
 label.vi: mạch máu
-image.brief: Dùng lại hình `w2`
+image.brief: Dùng lại hình `q2_veins`
 image.alt.en: Blue lines under the skin of a wrist
 image.alt.vi: Những đường gân xanh dưới da cổ tay
 
@@ -481,8 +483,8 @@ image.alt.vi: Bạn nhỏ bịt mắt, nhìn từ phía sau
 > Rà chữ tester 10/11 (n8): hình câu hỏi cũ (tay thò vào túi vải) lệch với câu "Lan nhắm mắt". Giữ câu hỏi, đổi hình sang trò bịt mắt. Không đổi câu sang trò túi như tester gợi ý, vì một chú mèo con trong túi là cảnh lạ, không nên gợi cho trẻ.
 hint.en: Think of holding each one in your hands.
 hint.vi: Em tưởng tượng cầm từng thứ trong tay nhé.
-explanation_correct.en: Her skin felt soft fur, and her brain knew it.
-explanation_correct.vi: Da Lan thấy lông mềm, và bộ não nhận ra ngay.
+explanation_correct.en: Her skin felt soft fur, so she knew: a kitten.
+explanation_correct.vi: Da Lan thấy lông mềm, nên bạn biết ngay: mèo con.
 explanation_wrong.en: Only the kitten is both soft and furry.
 explanation_wrong.vi: Chỉ mèo con vừa mềm vừa có lông.
 > 14/11 (ngân sách A2): câu hỏi cũ ba câu, mười lăm từ EN, mười tám chữ VI; nay một câu bảy từ EN, mười chữ VI. Ý "Lan nhắm mắt" nằm ở hình (Lan bịt mắt, nhìn từ phía sau).
@@ -529,8 +531,8 @@ image.alt.en: A fruit stall at a market
 image.alt.vi: Sạp hoa quả ở chợ
 hint.en: Put all three messages together.
 hint.vi: Em ghép cả ba tin lại với nhau nhé.
-explanation_correct.en: Your brain joined three messages to find the strawberry.
-explanation_correct.vi: Bộ não ghép ba tin lại để nhận ra dâu tây.
+explanation_correct.en: Like puzzle pieces, three messages fit a strawberry.
+explanation_correct.vi: Như các mảnh ghép, ba tin khớp với quả dâu tây.
 explanation_wrong.en: Only the strawberry is red, soft and sweet.
 explanation_wrong.vi: Chỉ dâu tây vừa đỏ, vừa mềm, vừa thơm ngọt.
 > DOK 2: ghép ba tin của ba giác quan (ý chính ba, ô "Put together") cho một quả chưa gặp ở phần Học. Mỗi lựa chọn sai khớp hai trong ba tin nhưng trật một tin: táo đỏ, thơm nhưng cứng; chuối chín mềm, thơm nhưng màu vàng. Ba hình vẽ mới (theo hình designer 10/11), cùng kiểu: một quả nguyên, nền trơn, vẽ chéo, cùng cỡ.
@@ -589,10 +591,10 @@ image.alt.vi: Bát phở nóng
 hint.en: Remember eating when you had a cold.
 hint.vi: Em nhớ lại những bữa ăn lúc em bị cảm nhé.
 > SK-047 (15/11, nháp AI): bản VI cũ là câu hỏi "ăn có thấy ngon không?", câu trả lời gần như là đáp án; nay VI khớp EN, chỉ gọi lại trải nghiệm.
-explanation_correct.en: Smells from food reach your nose and help you taste.
-explanation_correct.vi: Mùi đồ ăn bay lên mũi, giúp em nếm ngon hơn.
-explanation_wrong.en: Food tastes plain when your nose is blocked.
-explanation_wrong.vi: Khi mũi bị nghẹt, đồ ăn kém ngon hơn.
+explanation_correct.en: A blocked nose misses the smell, so pho tastes plain.
+explanation_correct.vi: Mũi nghẹt không ngửi được mùi, nên phở kém ngon hơn.
+explanation_wrong.en: Your nose helps your tongue taste, so pho tastes plain.
+explanation_wrong.vi: Mũi giúp lưỡi nếm, nên khi nghẹt mũi phở kém ngon hơn.
 feedback_true.en: A blocked nose cannot smell the pho well.
 feedback_true.vi: Mũi bị nghẹt thì không ngửi rõ mùi phở.
 > DOK 3: bé đánh giá lời Na bằng trải nghiệm (lúc bị cảm) và ô "Nose and taste". Đáp án Sai, theo bảng Đáp án Đúng/Sai ở `_topic.md`. Giải thích khi đúng không mở đầu bằng "Yes!".
@@ -667,9 +669,9 @@ name.en: Tongue
 name.vi: Cái lưỡi
 tag.en: Taste
 tag.vi: Nếm
-fact.en: Your tongue has thousands of tiny taste buds.
-fact.vi: Lưỡi của em có hàng nghìn nụ vị giác rất nhỏ.
-> [CẦN KIỂM] Biên tập nhớ một người có khoảng hai nghìn tới tám nghìn nụ vị giác, phần lớn trên lưỡi. Không nói "mỗi vùng lưỡi nếm một vị" (bản đồ lưỡi là sai).
+fact.en: Your tongue is covered with tiny taste buds.
+fact.vi: Lưỡi của em phủ đầy những nụ vị giác nhỏ xíu.
+> [CẦN KIỂM] Lưỡi phủ nhiều nụ vị giác nhỏ (biên tập nhớ khoảng hai nghìn tới tám nghìn ở một người, phần lớn trên lưỡi). SK-137 (K16): bỏ "thousands" khỏi chữ cho trẻ vì không có mốc hình dung được; không nói "mỗi vùng lưỡi nếm một vị" (bản đồ lưỡi là sai). Thẻ bài bốn (cá trê) dùng lại chữ "taste buds" đã học ở đây.
 image.brief: Dùng lại hình `giac-quan-gui-tin-ve-nao/q1_tongue`
 image.alt.en: A tongue
 image.alt.vi: Cái lưỡi
@@ -693,6 +695,7 @@ image.alt.vi: Cái lưỡi
   | các thẻ còn lại (gà gáy, mèo con, mưa trên mái nhà, ngô nướng, nước trên tay) | thẻ | 1 mỗi ảnh |
 
   Hình ghép `explore_five` (và thẻ từ q2_senses, từ `sense` dùng lại nó) là một file riêng, không tính vào số chỗ của tai, mũi, bàn tay.
+- **SK-137 (08/12):** câu w2 đổi chữ (ôn tốc độ tin, bài hai), hình câu hỏi nay là `day-than-kinh-truyen-tin/explore_nerves` (dùng lại, không vẽ mới); hình gân xanh `w2` đổi chỗ gốc sang `q2_veins` (giữ đúng hình, `q3_veins` dùng lại) → designer. Không ảnh mới, không ảnh gỡ.
 - **Hình vẽ gốc (chín, theo file chọn ảnh 10/11):** `q1_tongue` (bộ giác quan; lưỡi một màu, không chia vùng); trống trường (`explore_send`); bạn nhỏ bịt mắt (hình câu q4) và ba lựa chọn q4 (gối, mèo con, hòn cuội); ba quả của câu q5. Hình ghép: `explore_five` (năm hình vẽ của bộ giác quan, hai hàng trong ảnh vuông; phần mũi là `tray_nose` của *Hô hấp*).
 - **Ảnh chụp (chín trong bài từ SK-079; mười một trước đó):** xoài chín, bát phở (Học); bốn thẻ Chơi mới (mèo con, mưa trên mái nhà, ngô nướng, nước trên tay); chanh cắt đôi (q1); đèn giao thông (q3); sạp hoa quả (q5). Cầu vồng và cánh bướm không còn ở bài này, ảnh giữ cho các bài dùng lại (xem trên).
 - **Cùng kiểu trong một câu:** w1 ba hình vẽ bộ cơ quan; q1 ba hình vẽ bộ giác quan; q2 ba hình vẽ của bài hai; q3 bốn hình vẽ cùng nét (lưỡi, mắt, dây thần kinh, gân xanh); q4 ba hình vẽ riêng, một vật nguyên cái, nền trơn; q5 ba hình vẽ quả nguyên, nền trơn, cùng cỡ.

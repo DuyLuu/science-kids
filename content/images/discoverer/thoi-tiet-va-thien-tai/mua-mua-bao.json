@@ -279,10 +279,6 @@
     "vocab.eye": {
       "same_as": "learn.explore.explore_eye"
     },
-    "vocab.spin": {
-      "same_as": "q1.q1_storm",
-      "lesson": "khung-long/vi-sao-khung-long-bien-mat"
-    },
     "vocab.hurricane": {
       "same_as": "q5"
     },

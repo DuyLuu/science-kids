@@ -253,10 +253,11 @@
       },
       "title": "The spinal cord inside the backbone",
       "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_spinal` chuyển về từ `spinal_cord`."
+    },    "vocab.brain": {
+      "same_as": "q2.q2_brain",
+      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
     },
-    "vocab.backbone": {
-      "same_as": "q2.q2_back"
-    },
+
     "reward.nerves_card": {
       "same_as": "learn.explore.explore_nerves"
     }

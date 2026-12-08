@@ -31,6 +31,8 @@ vi: Em kể được bộ não làm những việc gì cho cơ thể.
 3.vi: Bộ não làm việc suốt ngày đêm, cả khi em ngủ.
 > [CẦN KIỂM] "Bộ não làm việc cả khi ngủ" là cách nói giản lược (mục Còn mở ba ở `_topic.md`).
 > Ba ý đi từ cụ thể tới trừu tượng: bộ não ở đâu (chỉ được trên cơ thể), việc bé tự làm có chủ ý (nghĩ, nhớ, cử động), rồi việc bộ não tự làm mà bé không thấy.
+> K1–K16 (SK-137, 08/12): bài 01 tự chấm 0/16 sau sửa (trước, đếm tay: 5/16 trượt, 2 nặng: K1 ô đầu "Your brain sits inside your head, under your skull." mở bằng hai thuật ngữ; K5 không có câu hỏi trục, ô cuối không trả lời; nhẹ: K4 ô cuối chưa so sánh, K13 giải thích q1, q3, q4, q6 không có lý do, K15 ô "All the time" 4 ví dụ; xếp "viết lại chữ", giữ thứ tự ô, ảnh, Chơi, đáp án quiz). K14 tay = 3 (brain, skull, heartbeat). Máy HEAD = 2 (in charge, heartbeat); sửa không thêm từ lạ. `hint_reveals_answer` HEAD ở q1 (hint.vi nói "trong đầu"): hint q1 nay "Remember the first picture in the lesson." Không tính: `senses` ở Khởi động w2 là kiến thức nền lớp một (`prior_knowledge`; nếu máy đếm thì pm nhận như từ đã học Explorer); `sweat`, `puzzle`, `pedal`, `hammock`, `pillow`, `coconut` là từ đời thường hay tên vật có ảnh, chỉ làm nhãn thẻ Chơi hay lựa chọn Quiz, không hỏi như khái niệm; `ribs` đã bỏ khỏi q2 (Hô hấp bỏ từ này). K4: ô 1 so với đậu phụ, hai nắm tay; ô 4 so với tiệm mở suốt đêm; ô 2, 3 là việc bé tự làm được, không phải ý không thấy. K5: trục ở `## Học`, ví dụ ba ô 1 là câu hỏi dẫn ("What is inside?" ở câu chính), ô cuối trả lời. K8: ý một che "skull" vẫn còn ý (não nằm trong đầu); không có ý nào dạng "X is called Y". K10: q1 ← ô 1; q2, q5 ← ô 1 (hộp sọ cứng che chở); q3, q6 ← ô 4; q4 ← ô 3 (nay giải thích không đưa chữ "message" của bài hai). K13: giải thích q1, q3, q4, q6 nay có "nên/so" hay lý do. K16: ô 1 một số ("two fists"). Đếm từ tay mọi `explanation_*`, `hint`, `feedback` đã sửa: mỗi câu EN ≤ 10 từ.
+> Ghép ý chính (đếm tay theo `key-points.ts`): ý 1 ↔ ô 1 (head, insid), ý 2 ↔ ô 2 (brain, help, think, remember), ý 3 ↔ ô 4 (brain, tim) → [1,2,4] như `KeyPointPicturesTests`.
 
 ## Khởi động
 
@@ -165,6 +167,8 @@ image.alt.vi: Chim sẻ đậu trên cành
 
 ## Học
 
+> Câu hỏi trục: What does your brain do for you, day and night? · Bộ não làm gì cho em, cả ngày lẫn đêm?
+> SK-137 (08/12, nháp AI): ô 1 mở bằng việc bé tự làm ("Touch your head. What is inside?"), tên "brain", "skull" đứng ở ví dụ sau lời tả (K1, K3); ≤ 3 ví dụ mỗi ô (K15); ô 4 là ô cuối, trả lời trục (suốt ngày đêm: giữ tim đập, chớp mắt, đổ mồ hôi, "it never stops"). Thứ tự ô, nhãn, ảnh giữ.
 > Bốn ô, theo bảng kế hoạch, từ cụ thể tới trừu tượng: bộ não ở đâu (ý chính một), nghĩ và nhớ, cử động (ý chính hai), việc bộ não tự làm suốt ngày đêm (ý chính ba).
 > Không dùng `sentence_card` (app 0.1.0 chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên). Hình ô Học không có chữ, kể cả nhãn chữ song ngữ.
 
@@ -180,18 +184,19 @@ complete_when: all_seen
 label.en: In your head
 label.vi: Trong đầu em
 color: nau_dat
-sentence.en: Your brain sits inside your head, under your skull.
-sentence.vi: Bộ não nằm trong đầu em, dưới hộp sọ.
+sentence.en: Touch your head. What is inside?
+sentence.vi: Em sờ vào đầu mình. Bên trong có gì nhỉ?
 image.brief: [hình vẽ] Khuôn đầu và vai một bạn nhỏ nhìn nghiêng, cùng nét với khuôn người của câu q1, không vẽ nét mặt; phần đầu vẽ như trong suốt để thấy hộp sọ màu trắng ngà và bộ não màu hồng xám nằm gọn bên trong; nền kem trơn; không có nhãn, không có mũi tên, không có chữ, không vẽ máu hay mạch máu.
 image.alt.en: A head with the brain inside the skull
 image.alt.vi: Đầu một bạn nhỏ, bộ não nằm trong hộp sọ
-examples.1.en: soft, like tofu
-examples.1.vi: mềm như đậu phụ
-examples.2.en: about as big as two fists
-examples.2.vi: to cỡ hai nắm tay
-examples.3.en: the skull is hard bone
-examples.3.vi: hộp sọ là xương cứng
+examples.1.en: your brain is in there, soft like tofu
+examples.1.vi: bộ não nằm trong đó, mềm như đậu phụ
+examples.2.en: a hard skull keeps it safe
+examples.2.vi: hộp sọ cứng che chở cho nó
+examples.3.en: it is about as big as two fists
+examples.3.vi: nó to cỡ hai nắm tay
 > [CẦN KIỂM] Bộ não mềm, cách so với đậu phụ hay thạch là cách nói phổ thông; bộ não người lớn to cỡ hai nắm tay đặt sát nhau (biên tập nhớ, chưa tra nguồn). Từ `in_charge` dùng lại hình này.
+> SK-137: câu chính là câu hỏi dẫn (K5) và việc bé làm được ngay (K1); lời đáp, so sánh đậu phụ, hộp sọ che chở (q1, q2, q5) ở ba ví dụ. Ghép ý chính một: label "In your head" + câu chính chung "head", "inside" với ý một (2 từ).
 
 #### group explore_think
 label.en: Think and remember
@@ -235,15 +240,14 @@ sentence.vi: Bộ não giữ cho tim em đập, cả ngày lẫn đêm.
 image.brief: Dùng lại hình `q1` ở bài `ho-hap/vi-sao-ta-phai-tho`
 image.alt.en: A child asleep under a mosquito net
 image.alt.vi: Bạn nhỏ ngủ trong màn
-examples.1.en: your heart beats
-examples.1.vi: tim em đập
-examples.2.en: you sweat when it is hot
-examples.2.vi: em đổ mồ hôi khi trời nóng
-examples.3.en: you dream at night
-examples.3.vi: em mơ khi ngủ
-examples.4.en: you blink without trying
-examples.4.vi: em chớp mắt mà không cần nghĩ
+examples.1.en: you sweat when it is hot
+examples.1.vi: em đổ mồ hôi khi trời nóng
+examples.2.en: you blink without trying
+examples.2.vi: em chớp mắt mà không cần nghĩ
+examples.3.en: it never stops, like an all-night shop
+examples.3.vi: nó không bao giờ nghỉ, như tiệm mở suốt đêm
 > Rà chữ tester 10/11 (chéo với *Hô hấp*): dùng chung hình vẽ bạn nhỏ ngủ trong màn của *Hô hấp* thay cho hình vẽ riêng; `alt` chép của hình gốc. Câu q3 bài này, câu w1 bài hai, câu w3 bài bốn (và ô `explore_dream`, từ `dream` của bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm*) trỏ thẳng về hình gốc đó.
+> SK-137: còn 3 ví dụ (K15): bỏ "your heart beats" (đã nằm trong câu chính) và "you dream at night" (không có câu Quiz hay thẻ Chơi nào dùng). Ví dụ ba là lời đáp trục ("it never stops") kèm so sánh K4. [CẦN KIỂM] So sánh bộ não với tiệm mở suốt đêm (cùng ý "không bao giờ nghỉ", khác: tiệm có người trông, bộ não tự chạy); chỉ nói "như tiệm mở suốt đêm", không nói bộ não "canh gác".
 > Rà chữ tester 10/11 (n17): ví dụ bốn cũ "no need to think about it" là lời bình; nay là một việc cơ thể làm (chớp mắt). Không lấy ví dụ dạ dày tiêu hoá thức ăn như tester gợi ý, vì ruột và dạ dày phần lớn có hệ thần kinh riêng, nói "bộ não lo" dễ sai.
 > [CẦN KIỂM] Thân não giữ nhịp tim; vùng dưới đồi điều khiển đổ mồ hôi để làm mát cơ thể; chớp mắt phần lớn tự động (biên tập nhớ). Không lấy ví dụ "thở" để khỏi lặp *Hô hấp* (`_topic.md`, mục "Không lặp với *Hô hấp*").
 
@@ -379,10 +383,10 @@ prompt.vi: Bộ não của em nằm ở đâu?
 image.brief: [hình vẽ] Gốc của bộ khuôn người nhìn nghiêng: một bạn nhỏ đứng thẳng nhìn nghiêng, vẽ thành khuôn màu nâu nhạt mềm trên nền kem trơn, thấy rõ đầu, cổ, ngực, bụng, lưng, tay chân; không vẽ nét mặt, không tóc chi tiết, không quần áo có chữ; không tô vùng nào; không có chữ. Ba lựa chọn của câu này, câu q2 bài hai và ô `explore_nerves` bài hai vẽ trên đúng khuôn này.
 image.alt.en: A child seen from the side
 image.alt.vi: Một bạn nhỏ nhìn nghiêng
-hint.en: Remember the In your head picture.
-hint.vi: Em nhớ lại ô Trong đầu em trong bài học nhé.
-explanation_correct.en: Your brain sits close to your eyes and ears.
-explanation_correct.vi: Bộ não nằm gần mắt và tai của em.
+hint.en: Remember where you touched in the lesson.
+hint.vi: Em nhớ chỗ em đã sờ trong bài học nhé.
+explanation_correct.en: Your head holds your brain, safe under your skull.
+explanation_correct.vi: Đầu em chứa bộ não, được hộp sọ che chở.
 explanation_wrong.en: Your brain is in your head, under your skull.
 explanation_wrong.vi: Bộ não nằm trong đầu em, dưới hộp sọ.
 > Ba lựa chọn là cùng một khuôn, chỉ khác vùng tô vàng, như sơ đồ trục thời gian của *Khủng long* bài một. Hình câu hỏi không tô vùng nào.
@@ -446,8 +450,8 @@ image.alt.vi: Bộ não
 #### bank q2_heart
 label.en: heart
 label.vi: trái tim
-feedback.en: Your ribs keep your heart safe, in your chest.
-feedback.vi: Tim nằm trong ngực, có xương sườn che chở.
+feedback.en: Your heart sits in your chest, far from your skull.
+feedback.vi: Tim nằm trong ngực, xa hộp sọ.
 image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`
 image.alt.en: A heart
 image.alt.vi: Trái tim
@@ -473,10 +477,10 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `q1` ở bài `ho-hap/vi-sao-ta-phai-tho`
 image.alt.en: A child asleep under a mosquito net
 image.alt.vi: Bạn nhỏ ngủ trong màn
-hint.en: Remember the Without thinking group in the game.
-hint.vi: Em nhớ lại nhóm Không cần nghĩ ở trò chơi nhé.
-explanation_correct.en: Her brain keeps her heart beating all night long.
-explanation_correct.vi: Bộ não giữ cho tim Mai đập suốt đêm.
+hint.en: What keeps going when Mai is fast asleep?
+hint.vi: Khi Mai ngủ say, điều gì vẫn tiếp tục nhỉ?
+explanation_correct.en: Her heart beats all night, so her brain keeps working.
+explanation_correct.vi: Tim Mai đập suốt đêm, nên bộ não vẫn làm việc.
 explanation_wrong.en: A heartbeat goes on without Mai thinking about it.
 explanation_wrong.vi: Tim vẫn đập mà Mai không cần nghĩ tới.
 > SK-047 (15/11, nháp AI): câu còn một đáp án đúng (luật phân bố MC của chủ đề). Lựa chọn đúng `q3_sweat` thay bằng `q3_puzzle` (ghép tranh, sai: cần thức và suy nghĩ), dùng lại hình kệ Chơi; `version` 2. Hai lời giải thích sửa theo.
@@ -531,13 +535,13 @@ prompt.vi: Cái gì bảo chân Nam đạp xe?
 image.brief: Dùng lại hình `nao-dieu-khien-co-the/tray_bike`
 image.alt.en: A child riding a bike
 image.alt.vi: Bạn nhỏ đang đạp xe
-hint.en: Remember the Move picture in the lesson.
-hint.vi: Em nhớ lại ô Cử động trong bài học nhé.
-explanation_correct.en: His brain sends a message to his legs.
-explanation_correct.vi: Bộ não gửi tin tới đôi chân của Nam.
+hint.en: Think how you decide to kick a ball.
+hint.vi: Em nghĩ xem mình quyết định đá bóng thế nào nhé.
+explanation_correct.en: Pedalling is a move, so his brain tells his legs.
+explanation_correct.vi: Đạp xe là cử động, nên bộ não bảo đôi chân của Nam.
 explanation_wrong.en: His brain is in charge of how he moves.
 explanation_wrong.vi: Bộ não chỉ huy cách Nam cử động.
-> DOK 2: áp ý chính hai vào một việc quen (đạp xe đi học). Trái tim là lựa chọn sai có sức hút: trẻ hay nói "trái tim mách bảo". Giải thích khi đúng gieo chữ "message" của bài hai.
+> DOK 2: áp ý chính hai vào một việc quen (đạp xe đi học). Trái tim là lựa chọn sai có sức hút: trẻ hay nói "trái tim mách bảo". SK-137: giải thích khi đúng không còn chữ "message" (bài hai mới dạy; K10), chỉ dùng ý ô Cử động.
 
 #### option q4_brain
 correct: true
@@ -580,8 +584,8 @@ image.alt.vi: Hộp sọ
 hint.en: Think what your skull does for your brain.
 hint.vi: Em nghĩ xem hộp sọ làm gì cho bộ não nhé.
 > Rà chữ tester 10/11 (n5): gợi ý cũ nói sẵn tiêu chí "cứng"; gợi ý mới chỉ cách nghĩ (việc hộp sọ làm).
-explanation_correct.en: A coconut's hard shell guards the soft inside.
-explanation_correct.vi: Vỏ dừa cứng che chở phần cùi mềm bên trong.
+explanation_correct.en: Hard shells guard the inside, so coconuts match skulls.
+explanation_correct.vi: Vỏ cứng che chở bên trong, nên quả dừa giống hộp sọ.
 explanation_wrong.en: A hard coconut shell guards the inside, like your skull.
 explanation_wrong.vi: Vỏ dừa cứng che chở phần bên trong, như hộp sọ.
 > DOK 2: so sánh theo đặc điểm (vỏ cứng, che chở thứ mềm bên trong). Gối là bẫy "đỡ đầu", mũ vải là bẫy "đội trên đầu".
@@ -642,15 +646,16 @@ image.alt.vi: Cái võng mắc giữa hai cây
 hint.en: Feel your wrist while you lie still.
 hint.vi: Em đặt ngón tay lên cổ tay lúc nằm yên nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ trỏ ô "All the time" · "Suốt ngày đêm": tên ô và câu của ô chính là lời bác bỏ. Gợi ý mới cho bé tự thấy bằng chứng (mạch vẫn đập khi nằm nghỉ), rồi nối với "não giữ cho tim đập".
-explanation_correct.en: Even at rest, your brain keeps your heart beating.
-explanation_correct.vi: Cả khi nghỉ, bộ não vẫn giữ cho tim đập.
+explanation_correct.en: Resting, your heart still beats, so your brain works.
+explanation_correct.vi: Khi nghỉ, tim vẫn đập, nên bộ não vẫn làm việc.
 explanation_wrong.en: Na's brain is still working while she rests.
 explanation_wrong.vi: Khi Na nghỉ, bộ não của Na vẫn làm việc.
-feedback_true.en: Her brain keeps Na breathing, even in the hammock.
-feedback_true.vi: Não vẫn giữ cho Na thở, cả khi nằm võng.
+feedback_true.en: Na's heart still beats, so her brain is working.
+feedback_true.vi: Tim Na vẫn đập, nên bộ não của Na vẫn làm việc.
 > 14/11 (ngân sách A2): lời Na cũ hai câu, mười một từ EN, mười lăm chữ VI; nay một câu chín từ EN, mười một chữ VI. Ý "trên võng" nằm ở hình (võng trống).
 > DOK 3: bé đánh giá lời Na bằng điều vừa học (ô "All the time", câu q3). Đáp án Sai, theo bảng Đáp án Đúng/Sai ở `_topic.md`. Giải thích khi đúng không mở đầu bằng "Yes!", vì bé vừa chọn "Na chưa đúng".
 > Gợi ý chỉ chỗ cần nhớ, không nói Na đúng hay sai. Hình là võng trống, không có Na, không có người.
+> Soát K10 (SK-137): `feedback_true` cũ nói "keeps Na breathing" (ý thở không có trong bài, để dành *Hô hấp*); nay nói tim đập như ô "All the time".
 
 ## Từ vựng
 

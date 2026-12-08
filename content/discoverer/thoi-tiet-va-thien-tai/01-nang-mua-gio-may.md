@@ -24,14 +24,17 @@ vi: Em nói được thời tiết hôm nay ra sao.
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, lời Na một câu tối đa mười hai chữ. Nháp AI.
 
 ## Ý chính
-1.en: Outside, the weather can be sunny, rainy, windy or cloudy.
-1.vi: Ngoài trời, thời tiết có thể nắng, mưa, có gió hoặc nhiều mây.
+1.en: Outside, the sun warms the air on sunny days. Weather can also be rainy, windy or cloudy.
+1.vi: Ngoài trời, ngày nắng, Mặt Trời làm không khí ấm lên. Thời tiết còn có thể mưa, có gió hoặc nhiều mây.
 2.en: Wind is air that is moving.
 2.vi: Gió là không khí đang chuyển động.
 3.en: Clouds are made of tiny drops of water.
 3.vi: Mây gồm rất nhiều giọt nước nhỏ li ti.
 > [CẦN KIỂM] Ý ba: mây gồm giọt nước rất nhỏ, mây ở rất cao có thể là tinh thể băng. Chữ cho trẻ chỉ nói giọt nước (`clouds_are_smoke` ở `_topic.md`).
 > Ba ý đi từ thứ nhìn thấy (nắng, mưa, gió, mây), tới thứ không nhìn thấy nhưng cảm thấy được (gió là không khí), tới thứ ẩn bên trong (mây là giọt nước).
+> K1–K16 (SK-137, 08/12): bậc viết lại chữ (tự chấm trước: trượt 3 tiêu chí nặng K4, K5, K10); làm ở mức viết lại ví dụ Học, giải thích và gợi ý Quiz; giữ ý chính, nhãn và câu chính các ô (ghép ý chính [1, 3, 4] không đổi), Chơi, ảnh, đáp án, lựa chọn, từ vựng; trước trượt 5/16 (K4, K5, K10, K13, K15) → sau 0/16. K14 tay = 1 (weather); `wind`, `cloud` nằm trong danh sách từ quen của máy; `puddle`, `shadow` là từ đời thường (thẻ Chơi, tier extra, đề nghị dev xem). K4: gió nhỏ như hơi em thổi vào tay (ô Gió), mây như lớp mờ trên kính lạnh (ô Mây, giữ). K5: trục ở dưới `## Học`; ví dụ ba ô Gió là câu hỏi dẫn sang ô Mây; ô Mây (ô cuối) trả lời (gió đẩy mây, mây đen mang mưa, nên thời tiết đổi). K8: ba ý chính không "X is called Y", không thuật ngữ mới. K10: q1 ← ô Gió ví dụ hai; q2 ← ô Mây ví dụ hai; q3 ← ô Mây ví dụ hai và phần Chơi (thóc phơi); q4 ← ô Nắng ví dụ ba; q5 ← ô Nắng ví dụ một ("look outside") và ý chính một; q6 ← ô Gió ví dụ hai, ba và ô Mây ví dụ ba. K13: q2, q5, q6 nay có "so" hoặc so sánh, không chép câu chính. K15: ba ví dụ mỗi ô (trước bốn). K16: không số trong Học và Quiz (thẻ thưởng có "100 con voi", đã có mốc).
+> Vòng 2 (08/12, theo tester): `key_point_picture`: ý chính 1 đổi để chung nhiều từ với câu chính ô Trời nắng (on, sunny, days, the, sun, warms, air), vẫn nói bốn kiểu thời tiết và "outside"; ý 2, 3 giữ, ghép [1,3,4] giữ (ý 1 vẫn ra ô 1). K5 nhẹ: trục đổi thành "How do clouds and wind change the weather?" để ô cuối "Cloudy" (ví dụ hai, ba: mây đen mang mưa, gió đẩy mây nên thời tiết đổi) trả lời được. K13: q3, q4 `explanation_correct` có "so". `version` giữ.
+> Soát K5, K8, K10, K13 (08/12): K5 đạt (trục có trong bài, ô cuối trả lời, có câu hỏi dẫn); K8 đạt; K10 đạt (hai chỗ lệch cũ: q5 "outside" và q6 "ngoài biển" đã sửa); K13 đạt. Câu EN ≤ 10 từ đã đếm tay ở mọi `explanation_*`, `hint`, `feedback` đã đổi.
 
 ## Khởi động
 
@@ -141,6 +144,8 @@ image.alt.vi: Cửa kính bị mờ
 
 ## Học
 
+> Câu hỏi trục: How do clouds and wind change the weather? · Mây và gió làm thời tiết đổi thế nào?
+> SK-137 (08/12; vòng 2 đổi chữ trục, trước: "What makes the weather change from day to day?"): ô cuối "Cloudy" trả lời (mây đen mang mưa, gió đẩy mây đi, nên thời tiết đổi). Nhãn, câu chính và ý chính giữ nguyên.
 > Bốn ô, mỗi ô một kiểu thời tiết:
 > - Trời nắng và Trời mưa (ý chính một), kèm dấu hiệu bé tự thấy được (bóng cây đậm, đồ ướt mau khô, vũng nước), chuẩn bị phần Chơi;
 > - Trời có gió (ý chính hai): gió là không khí đang chuyển động, gió đẩy lá cây và cánh diều (chiều nguyên nhân, nền cho câu q6 `trees_make_wind`);
@@ -165,14 +170,13 @@ sentence.vi: Ngày nắng, Mặt Trời làm mặt đất và không khí ấm l
 image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
-examples.1.en: a bright, clear sky
-examples.1.vi: bầu trời sáng và trong
+examples.1.en: look outside: a bright, clear sky
+examples.1.vi: nhìn ra ngoài trời: bầu trời sáng và trong
 examples.2.en: dark shadows under trees
 examples.2.vi: bóng cây in đậm trên mặt đất
 examples.3.en: wet things dry fast
 examples.3.vi: đồ ướt mau khô
-examples.4.en: the ground gets hot
-examples.4.vi: mặt sân nóng lên
+> SK-137 (08/12): ba ví dụ (trước bốn, K15); bỏ "the ground gets hot" vì câu chính đã nói Mặt Trời làm mặt đất ấm. Ví dụ một thêm "outside" để ý chính một ("Outside, the weather…") có chỗ dạy trước câu q5 (K10).
 > [CẦN KIỂM] Mặt Trời sưởi ấm mặt đất, mặt đất làm không khí ấm lên (cách nói giản lược).
 > Rà chữ tester 11/11 (n5): ví dụ bốn cũ "wear a hat outside" · "ra ngoài nhớ đội mũ" là lời khuyên, ba ví dụ kia là dấu hiệu; mũ vải lại là lựa chọn sai ở câu w1. Nay là một dấu hiệu nữa của nắng.
 > Ví dụ hai và ba là hai dấu hiệu của nắng ở phần Chơi (bóng cây, thóc phơi) và nền cho câu q4 (hôm nào phơi áo mau khô).
@@ -186,14 +190,13 @@ sentence.vi: Mưa là nước rơi xuống từ những đám mây.
 image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
 image.alt.en: Heavy rain falling
 image.alt.vi: Mưa to đang rơi
-examples.1.en: light rain or heavy rain
-examples.1.vi: mưa nhỏ hay mưa to
-examples.2.en: puddles on the ground
-examples.2.vi: vũng nước trên mặt đất
-examples.3.en: wet leaves and roofs
-examples.3.vi: lá cây, mái nhà ướt sũng
-examples.4.en: lots of rain in the rainy season
-examples.4.vi: mùa mưa thì mưa nhiều
+examples.1.en: puddles on the ground
+examples.1.vi: vũng nước trên mặt đất
+examples.2.en: wet leaves and roofs
+examples.2.vi: lá cây, mái nhà ướt sũng
+examples.3.en: lots of rain in the rainy season
+examples.3.vi: mùa mưa thì mưa nhiều
+> SK-137 (08/12): ba ví dụ (trước bốn, K15); bỏ "light rain or heavy rain". Thẻ Chơi vũng nước, lá ướt vẫn ứng với ví dụ một, hai.
 > Ví dụ hai và ba là hai dấu hiệu của mưa ở phần Chơi (vũng nước, lá ướt). Ví dụ bốn mở đường cho bài hai (mưa giông mùa mưa) và bài ba (bão).
 
 #### group explore_windy
@@ -205,14 +208,14 @@ sentence.vi: Gió là không khí đang chuyển động.
 image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
-examples.1.en: you cannot see it
-examples.1.vi: mắt em không nhìn thấy gió
-examples.2.en: you can feel it on your face
-examples.2.vi: em cảm thấy gió thổi trên mặt
-examples.3.en: it pushes leaves and kites
-examples.3.vi: gió đẩy lá cây và cánh diều
-examples.4.en: strong wind bends trees
-examples.4.vi: gió mạnh làm cây nghiêng ngả
+examples.1.en: blow on your hand, a tiny wind
+examples.1.vi: em thổi vào tay, đó là một cơn gió nhỏ
+examples.2.en: wind pushes leaves, kites and trees
+examples.2.vi: gió đẩy lá cây, cánh diều và cả hàng cây
+examples.3.en: what else does wind push up high?
+examples.3.vi: gió còn đẩy được gì ở trên cao?
+> SK-137 (08/12): ba ví dụ (trước bốn). K4: gió là không khí chuyển động, bé không thấy; so sánh hơi em thổi vào tay. K5: ví dụ ba là câu hỏi dẫn sang ô Mây (gió đẩy mây trôi ở trên cao, nơi không có cây). Ví dụ hai gộp "đẩy lá, diều" và "làm cây nghiêng" để thẻ Chơi cánh diều, hàng cây nghiêng vẫn có chỗ ở Học.
+> [CẦN KIỂM] So sánh mới: hơi thở em thổi ra là không khí đang chuyển động, một cơn gió rất nhỏ (đúng ở điểm "không khí chuyển động"; gió ngoài trời lớn hơn nhiều).
 > Ví dụ ba và bốn cho chiều nguyên nhân: gió đẩy cây, không phải cây làm ra gió (câu q6). Ví dụ bốn mở đường cho bài ba (bão).
 
 #### group explore_cloudy
@@ -224,16 +227,14 @@ sentence.vi: Mây gồm rất nhiều giọt nước nhỏ li ti.
 image.brief: [ảnh] Bầu trời nhiều mây trên cánh đồng hoặc làng quê: mây trắng xen những đám mây xám đậm, dày, chưa mưa; chụp rộng, thấy một dải đồng, hàng cây hoặc mái nhà ở mép dưới; ưu tiên cảnh Việt Nam; không có người, không có chữ. Câu q2, câu q4 (lựa chọn q4_cloudy), câu w1 bài hai, câu w2 bài bốn và từ cloud dùng lại ảnh này. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
 image.alt.en: White and grey clouds over the fields
 image.alt.vi: Mây trắng và mây xám trên cánh đồng
-examples.1.en: white and fluffy, or dark grey
-examples.1.vi: trắng bồng bềnh, hoặc xám đen
+examples.1.en: like the fog on cold glass
+examples.1.vi: giống lớp mờ trên mặt kính lạnh
 examples.2.en: dark clouds can bring rain
 examples.2.vi: mây đen có thể mang mưa tới
-examples.3.en: like the fog on cold glass
-examples.3.vi: giống lớp mờ trên mặt kính lạnh
-examples.4.en: the wind moves clouds along
-examples.4.vi: gió đẩy mây trôi đi
-> Ví dụ ba nối với câu w2 (kính lạnh bị mờ vì giọt nước li ti). [CẦN KIỂM] Mây và lớp mờ trên kính đều là những giọt nước rất nhỏ; cách so sánh này không nói mây hình thành ra sao.
-> Ví dụ bốn: gió có cả ở trên cao, nơi không có cây (bằng chứng cho câu q6, bé tự nối).
+examples.3.en: wind moves clouds, so weather changes
+examples.3.vi: gió đẩy mây đi, nên thời tiết đổi thay
+> SK-137 (08/12): ba ví dụ (trước bốn); bỏ "white and fluffy, or dark grey". Ví dụ một (giữ so sánh K4) nối với câu w2 (kính lạnh bị mờ vì giọt nước li ti). Ví dụ hai là nền câu q2, q3. Ví dụ ba trả lời trục (gió đẩy mây đi nên thời tiết đổi) và là bằng chứng cho câu q6 (gió có cả ở trên cao, nơi không có cây).
+> [CẦN KIỂM] Mây và lớp mờ trên kính đều là những giọt nước rất nhỏ; cách so sánh này không nói mây hình thành ra sao.
 
 ### new_words
 id: 0c4eacd8-29b6-401d-a265-038013bcd171
@@ -419,8 +420,8 @@ sentence.vi: Những đám {1} đen có thể mang mưa tới.
 answers: q2_clouds
 hint.en: Look up at the sky before a storm.
 hint.vi: Em nhìn lên trời lúc sắp có mưa giông nhé.
-explanation_correct.en: Clouds are tiny water drops; big drops fall as rain.
-explanation_correct.vi: Mây là giọt nước li ti, giọt to thì rơi thành mưa.
+explanation_correct.en: Clouds hold tiny drops, so dark ones bring rain.
+explanation_correct.vi: Mây chứa giọt nước li ti, nên mây đen mang mưa tới.
 explanation_wrong.en: Dark clouds are full of water, ready to rain.
 explanation_wrong.vi: Mây đen chứa nhiều nước, sắp rơi xuống thành mưa.
 > SK-063 (22/11): câu EN cũ "Dark clouds are full of water, ready to fall as rain." mười một từ (`age_words_en`); rút còn chín từ, giữ nghĩa. Câu VI giữ. Chạy lại `tts` EN cho dòng này. `version` 2 → 3 (tester rà lượt 1, N1: `p_correct` tính theo cặp `id` và `version`, `technical-plan.md:260`).
@@ -470,8 +471,8 @@ image.alt.vi: Mây đen kéo tới trên cánh đồng lúa
 hint.en: Think which things must stay dry.
 hint.vi: Em nghĩ xem thứ nào phải giữ khô nhé.
 > Rà chữ tester 11/11 (n12): vế hai cũ "What needs water?" · "Thứ gì lại cần nước?" chỉ thẳng hai lựa chọn sai. Nay chỉ dẫn cách nghĩ, không chia sẵn hai nhóm.
-explanation_correct.en: Dry rice and chillies keep well, but wet ones spoil.
-explanation_correct.vi: Thóc, ớt khô thì để lâu, bị ướt sẽ hỏng.
+explanation_correct.en: Rain wets rice and chillies, so they spoil.
+explanation_correct.vi: Mưa làm ướt thóc và ớt, nên chúng bị hỏng.
 explanation_wrong.en: Rain would wet the drying rice and chillies.
 explanation_wrong.vi: Mưa sẽ làm ướt thóc và ớt đang phơi.
 > 14/11 (ngân sách A2): câu hỏi cũ hai câu, mười hai chữ VI; nay một câu chín chữ. Ý "mây đen kéo tới" nằm ở hình (mây đen trên cánh đồng).
@@ -527,8 +528,8 @@ image.alt.en: A wet shirt on a hanger
 image.alt.vi: Chiếc áo ướt treo trên móc
 hint.en: Think of drying rice in the yard.
 hint.vi: Em nghĩ xem người ta phơi thóc vào hôm nào nhé.
-explanation_correct.en: Warm sun helps the water leave the shirt fast.
-explanation_correct.vi: Nắng ấm giúp nước trong áo bay hơi nhanh.
+explanation_correct.en: Warm sun helps water leave, so the shirt dries fast.
+explanation_correct.vi: Nắng ấm giúp nước bay đi, nên áo mau khô.
 explanation_wrong.en: The warm sun dries wet clothes fast.
 explanation_wrong.vi: Nắng ấm làm quần áo ướt mau khô.
 > DOK 2: vận dụng ô "Trời nắng" (ví dụ "đồ ướt mau khô") vào việc phơi áo. Gợi ý nối với món thóc phơi ở phần Chơi, không gọi tên lựa chọn. Ba lựa chọn là ba ảnh ô Học (cùng loại ảnh chụp; đáp án không phải ảnh duy nhất bé đã thấy).> [CẦN KIỂM] Hôm nắng có gió phơi mau khô nhất; câu chỉ so nắng, mưa, nhiều mây.
@@ -574,12 +575,12 @@ image.alt.vi: Cái quạt bàn
 answer: false
 hint.en: Where do you look to see the weather?
 hint.vi: Muốn biết thời tiết, em nhìn ở đâu?
-explanation_correct.en: Weather is outside. A fan only moves air indoors.
-explanation_correct.vi: Thời tiết ở ngoài trời. Quạt chỉ làm không khí trong nhà chuyển động.
+explanation_correct.en: Weather is outside, so a fan indoors is not weather.
+explanation_correct.vi: Thời tiết ở ngoài trời, nên quạt trong nhà không phải thời tiết.
 explanation_wrong.en: A fan moves air, but weather happens outside.
 explanation_wrong.vi: Quạt làm không khí chuyển động, nhưng thời tiết ở ngoài trời.
-feedback_true.en: The fan's breeze stays inside. Weather is outside.
-feedback_true.vi: Gió quạt chỉ ở trong nhà. Thời tiết ở ngoài trời.
+feedback_true.en: The fan's breeze stays inside, so it is not weather.
+feedback_true.vi: Gió quạt chỉ ở trong nhà, nên đó không phải thời tiết.
 > **Câu mới 29/11 chiều** (Duy 29/11 sáng: theo đề xuất PM; SK-079 "Duy 29/11 sáng" mục 5, bảng ý chính bị mất ở SK-079 mục "Lô giỏ pilot"). Ý chính một "Outside, the weather can be sunny, rainy, windy or cloudy." chỉ có ở ba món bẫy trong nhà của khay cũ (quạt bàn, vòi hoa sen, đèn bàn), mất khi đổi sang giỏ; bảng audit `docs/audit/quiz-thoi-tiet-va-thien-tai.md` ghi ý 1.1 được hỏi **0** lần. Câu này hỏi lại đúng ý đó.
 > **Câu bị thay:** q5 cũ "A kite needs wind to fly high." (`true_false`, DOK 2, Đúng; id `4d39b170-ff1d-44dc-9341-c28c8021dc49`). Lý do chọn: cùng vai (`true_false`, DOK 2, vị trí năm), và ý chính hai "Wind is air that is moving." đang được hỏi nhiều nhất bài (q1, q5, q6 theo bảng audit; ý 1.2 có bốn ô `[?]`); bỏ q5 thì ý gió vẫn còn ở q1 (DOK 1) và q6 (DOK 3, `trees_make_wind`). Khung sáu vai, `dok_mix` 2·3·1 (q1 tới q6: 1, 1, 2, 2, 2, 3) và `first_item_dok` giữ. Câu mới cần `id` mới (chạy `ids`), không dùng lại id cũ vì nội dung khác.
 > DOK 2: bé phải phân biệt không khí chuyển động (giống gió, ý chính hai) với thời tiết (ở ngoài trời, ý chính một). Quạt thổi ra gió như gió trời, nên bé còn nghĩ "có gió là thời tiết" sẽ chọn Đúng và nghe `feedback_true`. Câu khẳng định, không chữ phủ định; đáp án Sai. Hình câu hỏi là quạt bàn (vật được hỏi), hình vẽ có sẵn của bài lưu kho *Đo thời tiết* (trước là món bẫy ở kệ Chơi bài này), không nói gì về đáp án. Ảnh không lặp trong lượt.
@@ -610,8 +611,9 @@ answer: false
 hint.en: Think of a kite and clouds high in the sky.
 hint.vi: Em nghĩ tới cánh diều, đám mây trên cao nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ trỏ ô Trời có gió và hỏi "cái gì đẩy cái gì", câu trả lời ("gió đẩy cây") là lời bác bỏ. Gợi ý mới chỉ vào những thứ gió đẩy ở trên cao, xa cây cối; bé tự suy ra gió có trước, không do cây.
-explanation_correct.en: Wind blows at sea too, where there are no trees.
-explanation_correct.vi: Ngoài biển không có cây mà vẫn có gió.
+explanation_correct.en: Wind pushes kites and clouds, far from any tree.
+explanation_correct.vi: Gió đẩy cả cánh diều và đám mây, xa mọi cái cây.
+> SK-137 (08/12, K10): giải thích cũ "ngoài biển không có cây" dựa vào điều Học không nói; nay dựa ô Gió (đẩy diều) và ô Mây (đẩy mây trên cao). Cùng nghĩa với đáp án, giữ `version`.
 explanation_wrong.en: The wind moves the trees.
 explanation_wrong.vi: Gió làm cây lay động.
 feedback_true.en: The wind pushes the branches, not the other way.
@@ -694,7 +696,7 @@ fact.en: A big cloud can weigh as much as 100 elephants. Its drops are tiny and 
 fact.vi: Một đám mây lớn có thể nặng bằng một trăm con voi. Các giọt nước rất nhỏ và nằm rải rác rất xa nhau.
 > [CẦN KIỂM] Biên tập nhớ Cục Địa chất Hoa Kỳ (USGS) ước một đám mây tích cỡ một ki-lô-mét khối chứa khoảng năm trăm tấn nước, bằng khoảng một trăm con voi. Chuyên môn xác nhận con số và cách nói "giọt nước nằm rải rác rất xa nhau".
 > Nghe thử giọng EN đọc "100".
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cloud white blue sky
+image.brief: [ảnh] Một đám mây tích trắng xốp, cao và nổi rõ trên nền trời xanh, chụp từ xa; không có người, nhà, máy bay, không có chữ; ảnh CC0 (designer đã có mục riêng trong file chọn ảnh, 08/12). Từ khoá tìm ảnh (EN): cloud white blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
 
@@ -703,7 +705,7 @@ image.alt.vi: Đám mây trắng trên trời
 - **Loại hình (theo hình designer làm 11/11):** kệ Chơi chín món, các lựa chọn câu q1, q2, q3 và hình câu q4 là hình tự vẽ, vì Commons và Openverse không có ảnh hợp giấy phép, không người, không nhãn hiệu cho đèn bàn đang sáng, áo bay trên dây phơi, khói mái bếp, bông gòn, chum ngoài sân, chậu cây, áo ướt trên móc; các ảnh lẻ tìm được bị bỏ để kệ và câu cùng một loại hình. Ảnh chụp còn ở ô Học (nắng, mưa, gió của chủ đề khác; ô mây là ảnh mới), câu q4 (ba ảnh ô Học), hình câu w1, q1 và thẻ thưởng. Câu w1, w2 là hình vẽ (khăn len vẽ mới; mũ vải, áo mưa, bốn hình cửa kính của *Hô hấp*). Hình không có chữ.
 - **Ảnh nguồn mới (một):** bầu trời nhiều mây trắng và xám (`explore_cloudy`, CC BY 2.0, Flickr).
 - **Hình tự vẽ (mười bảy từ SK-079; mười chín trước đó):** khăn len (w1); vũng nước, bóng cây, cánh diều hình chim, lá đọng mưa, thóc phơi, hàng dừa nghiêng (kệ Chơi, sáu thẻ; vòi hoa sen, đèn bàn bỏ ở SK-079); áo bay trên dây phơi, đường ướt, mặt ao lặng (q1); khói mái bếp, bông gòn, giọt nước trên kính (q2); chum sành, ớt phơi, chậu cây (q3); áo ướt trên móc (hình câu q4).
-- **Dùng lại:** từ *Bề mặt Trái Đất* `nui-lua/q3_sun` (ô nắng, q4, từ `weather`), `nui-lua/q1_rain` (w1, ô mưa, q4), `cac-chau-luc-va-dai-duong/w1_sky` (q1), `dat-va-nuoc-tren-trai-dat/q2_cloud` (thẻ thưởng); từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (ô gió, từ `wind`), `q5` và ba ô kính (w2), `giu-phoi-khoe/q1_hat`, `q1_raincoat` (w1); từ bài hai `tray_fan` (kệ Chơi); hình vẽ mây đen trên cánh đồng (thẻ q2_clouds giữ brief đầy đủ từ 29/11, hình câu q3 dùng lại; trước trỏ `tray_dark` của bài ba bản cũ, designer chuyển mục `own` sang `q2.q2_clouds`). Trong bài: `explore_cloudy` (q2, q4, từ `cloud`), `tray_kite` (q5), `tray_rice` (q3), `tray_bending` (q6), `tray_puddle`, `tray_shadow` (từ vựng).
+- **Dùng lại:** từ *Bề mặt Trái Đất* `nui-lua/q3_sun` (ô nắng, q4, từ `weather`), `nui-lua/q1_rain` (w1, ô mưa, q4), `cac-chau-luc-va-dai-duong/w1_sky` (q1), từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (ô gió, từ `wind`), `q5` và ba ô kính (w2), `giu-phoi-khoe/q1_hat`, `q1_raincoat` (w1); từ bài hai `tray_fan` (kệ Chơi); hình vẽ mây đen trên cánh đồng (thẻ q2_clouds giữ brief đầy đủ từ 29/11, hình câu q3 dùng lại; trước trỏ `tray_dark` của bài ba bản cũ, designer chuyển mục `own` sang `q2.q2_clouds`). Trong bài: `explore_cloudy` (q2, q4, từ `cloud`), `tray_kite` (q5), `tray_rice` (q3), `tray_bending` (q6), `tray_puddle`, `tray_shadow` (từ vựng).
 - **Bài khác dùng lại hình của bài này:** bài hai mới câu w1 (`explore_cloudy`; SK-063), bài ba câu w3 (`tray_bending`), bài bốn câu w2 (`explore_cloudy`). Bài lưu kho `do-thoi-tiet` câu w1 dùng `explore_cloudy`, `tray_puddle`, `tray_shadow`, `tray_kite`.
 - **Các lựa chọn trong một câu cùng khung, cùng kiểu:**
   - w1: ba thứ mặc trên cùng một kiểu bàn gỗ, vẽ chéo từ trên xuống.

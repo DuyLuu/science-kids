@@ -18,12 +18,8 @@
       "lesson": "ho-hap/duong-di-cua-khong-khi"
     },
     "w2": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.w2.jpg",
-        "method": "drawn"
-      },
-      "title": "Blue lines under the skin of a wrist",
-      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_veins` (bài Dây thần kinh truyền tin) chuyển về `w2` của bài này."
+      "same_as": "learn.explore.explore_nerves",
+      "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
     },
     "learn.explore.explore_five": {
       "composed": {
@@ -194,7 +190,12 @@
       "same_as": "learn.explore.explore_send"
     },
     "q2.q2_veins": {
-      "same_as": "w2"
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.q2.q2_veins.jpg",
+        "method": "drawn"
+      },
+      "title": "Blue lines under the skin of a wrist",
+      "note": "Designer (agent) 10/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ của Bề mặt Trái Đất, Khủng long, Hô hấp: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. SK-117 lô 5 (designer 06/12): ảnh gốc của món khay cũ `tray_veins` (bài Dây thần kinh truyền tin) chuyển về `w2` của bài này. SK-137 (designer 08/12): câu w2 đổi sang hỏi tốc độ tin nên dùng lại `day-than-kinh-truyen-tin/explore_nerves`; hình gân xanh này chuyển từ `w2` sang `q2.q2_veins` (giữ đúng hình, đổi tên file; `q3.q3_veins` trỏ về đây)."
     },
     "q2.q2_senses": {
       "same_as": "learn.explore.explore_five"
@@ -229,7 +230,7 @@
       "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
     },
     "q3.q3_veins": {
-      "same_as": "w2"
+      "same_as": "q2.q2_veins"
     },
     "q4": {
       "own": {

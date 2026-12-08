@@ -26,12 +26,15 @@ vi: Em giải thích được sét là gì và sét hay đánh vào đâu.
 ## Ý chính
 1.en: Thunderstorm clouds are very tall and dark.
 1.vi: Mây giông cao vút và tối sẫm.
-2.en: Lightning is a giant spark of electricity.
-2.vi: Sét là một tia lửa điện khổng lồ.
+2.en: A giant spark of electricity flashes in the sky. We call it lightning.
+2.vi: Một tia lửa điện khổng lồ loé lên trên trời. Ta gọi đó là sét.
 3.en: Lightning often strikes the tallest thing around.
 3.vi: Sét hay đánh vào vật cao nhất ở xung quanh.
 > Ba ý đi từ thứ nhìn thấy (đám mây giông), tới thứ phải hiểu qua so sánh (sét là điện, như tia lửa lách tách ở áo len), tới một quy luật bé dùng để đoán (sét hay đánh vào vật cao nhất).
 > [CẦN KIỂM] Ý ba: sét hay đánh vào vật cao, nhọn, đứng riêng, nhưng không phải lúc nào cũng vậy; chữ cho trẻ nói "hay" · "often".
+> K1–K16 (SK-137, 08/12): bậc viết lại chữ (tự chấm trước: trượt 3 tiêu chí nặng K4, K5, K10); làm ở mức viết lại ví dụ Học, giải thích và gợi ý Quiz; giữ ý chính, nhãn và câu chính các ô (ghép ý chính [1, 3, 4] không đổi), Chơi, ảnh, đáp án, lựa chọn, từ vựng; trước trượt 5/16 (K4, K5, K10, K13, K15) → sau 0/16. K14 tay = 3 (thunderstorm, lightning, electricity); `spark` là "tia lửa", từ đời thường (đề nghị dev thêm vào danh sách từ thường, như `dust`, `clue`); `hail` đã gặp ở `khung-long/05` và vẫn được tả ý ("balls of ice"). K4: sét như tia lách tách ở áo len (ô Tia sét, giữ), hạt băng va nhau sinh điện như cọ bóng bay lên tóc (ô Băng trong mây, mới), mây giông cao hơn ngọn núi cao nhất (ô Mây giông, giữ). K5: trục ở dưới `## Học`; ví dụ một ô Vật cao là câu hỏi dẫn; ô Vật cao (ô cuối) trả lời "đánh vào đâu, vì sao". K8: ý một, ba là điều quen; ý hai "Lightning is a giant spark of electricity." che "lightning" vẫn còn ý (tia lửa điện khổng lồ), không "X is called Y". K10: q1 ← ô Mây giông và Băng trong mây; q2 ← ô Tia sét; q3 ← ô Vật cao; q4 ← ô Mây giông ví dụ hai và bài một (nắng sưởi ấm mặt đất); q5 ← ô Tia sét ví dụ một; q6 ← ô Vật cao; Khởi động ← bài được trỏ (w3 hết ý "mây tro sinh sét"). K13: mọi giải thích có "so", so sánh bài đã dạy hoặc đối chiếu hai điều, không chép câu chính. K15: ba ví dụ mỗi ô (ô Cùng người lớn cũng ba). K16: không số trong Học và Quiz.
+> Vòng 2 (08/12, theo tester và pm): ý chính 2 đổi sang tả trước, tên sau ("A giant spark of electricity flashes in the sky. We call it lightning."; chung với ô Tia sét: giant, spark, electricity, lightning; ghép [1,3,4] giữ); câu chính ô Mây giông có `> K1:`.
+> Soát K5, K8, K10, K13 (08/12): K5 đạt; K8 đạt; K10 đạt (hai chỗ cũ lệch: q4 "không khí ấm, ẩm bốc lên" và w3 "mây tro sinh sét" đã thay); K13 đạt. Câu EN ≤ 10 từ đã đếm tay ở mọi `explanation_*`, `hint`, `feedback` đã đổi.
 
 ## Khởi động
 
@@ -55,8 +58,8 @@ image.alt.vi: Mây trắng và mây xám trên cánh đồng
 answer: false
 hint.en: Think of the fog on cold glass.
 hint.vi: Em nghĩ tới lớp mờ trên mặt kính lạnh nhé.
-explanation_correct.en: Clouds are made of tiny drops of water.
-explanation_correct.vi: Mây gồm rất nhiều giọt nước nhỏ li ti.
+explanation_correct.en: Clouds are tiny water drops, like fog on glass.
+explanation_correct.vi: Mây là giọt nước li ti, giống lớp mờ trên mặt kính.
 explanation_wrong.en: Clouds are tiny water drops that can fall as rain.
 explanation_wrong.vi: Mây là những giọt nước li ti, có thể rơi thành mưa.
 feedback_true.en: Smoke comes from fires, and it brings no rain.
@@ -79,8 +82,8 @@ image.alt.vi: Giọt mưa trên cánh tay
 answer: true
 hint.en: Remember the mosquito on your arm.
 hint.vi: Em nhớ lại con muỗi đậu trên tay nhé.
-explanation_correct.en: Before a thunderstorm, your skin can feel a cool gust.
-explanation_correct.vi: Trước cơn giông, da em có thể thấy gió mát ùa tới.
+explanation_correct.en: Nerves tell your brain about the cool wind before rain.
+explanation_correct.vi: Dây thần kinh báo cho não biết về làn gió mát trước cơn mưa.
 explanation_wrong.en: Skin sends messages to your brain along nerves.
 explanation_wrong.vi: Da gửi tin về não theo dây thần kinh.
 feedback_false.en: That is how you feel a mosquito land.
@@ -102,12 +105,12 @@ image.alt.en: A quiet volcano
 image.alt.vi: Núi lửa đang yên lặng
 hint.en: Remember what flows down the side of a volcano.
 hint.vi: Em nhớ lại thứ chảy xuống sườn núi lửa nhé.
-explanation_correct.en: Ash clouds from volcanoes can even make lightning.
-explanation_correct.vi: Mây tro núi lửa còn có thể sinh ra sét.
+explanation_correct.en: Underground heat melts rock, so it pours out.
+explanation_correct.vi: Sức nóng dưới lòng đất làm đá chảy, nên đá trào ra.
 explanation_wrong.en: A volcano pours out hot melted rock called lava.
 explanation_wrong.vi: Núi lửa trào ra đá nóng chảy, gọi là dung nham.
 > Ba ảnh của *Núi lửa* (cùng là ảnh chụp). Củi đang cháy có sức hút vì `volcano_is_fire`; nước đá có sức hút vì ngược hẳn (bé chọn bừa). Hình câu hỏi là núi lửa đang yên lặng của bài đó, không cho thấy thứ gì trào ra.
-> [CẦN KIỂM] Mây tro núi lửa có thể sinh ra sét (hạt tro va vào nhau, giống hạt băng trong mây giông).
+> SK-137 (08/12, K10): giải thích khi đúng bỏ ý "mây tro núi lửa sinh ra sét" (bài trước không dạy, hợp đồng K10); nay nối về núi lửa nóng làm đá chảy (ý của *Núi lửa*, đã học). Dòng kiểm cũ về mây tro hết hiệu lực.
 
 #### option w3_rock
 correct: true
@@ -139,6 +142,8 @@ image.alt.vi: Đống lửa củi đang cháy
 
 ## Học
 
+> Câu hỏi trục: Where does lightning strike, and why? · Sét đánh vào đâu, và vì sao?
+> SK-137 (08/12): trục mới; ô cuối "Tall things" trả lời (đánh vào vật cao nhất, vì vật cao ở gần đám mây hơn). Nhãn, câu chính và ý chính giữ nguyên.
 > Năm ô: bốn ô tự nhiên, từ cụ thể tới trừu tượng, rồi ô "Cùng người lớn".
 > - Mây giông (ý chính một). Ví dụ một nhắc lại Explorer *Thời tiết và các mùa* bài 4 ("The rainy season often has afternoon rain."), một câu, mức thấy; ba ví dụ sau đào sâu ở mức biết. Bé chưa học Explorer vẫn hiểu.
 > - Băng trong mây: sét lấy điện từ đâu (hạt băng va vào nhau). Ô nói rõ là hạt băng *bên trong một đám mây*, để không nuôi ý "hai đám mây va vào nhau".
@@ -161,6 +166,7 @@ label.vi: Mây giông
 color: nau_dat
 sentence.en: Thunderstorm clouds are very tall and dark.
 sentence.vi: Mây giông cao vút và tối sẫm.
+> K1: câu chính nêu "thunderstorm" · "giông" vì bé đã thấy và nghe mưa giông buổi chiều ở mùa mưa (ví dụ một ô này nhắc Explorer *Thời tiết và các mùa* bài 4); câu tả điều nhìn thấy (cao, tối), `thunderstorm` là từ vựng chính của bài (vòng 2, 08/12).
 image.brief: [ảnh] Một đám mây giông khổng lồ (mây vũ tích) chụp từ rất xa: thân mây trắng xám vươn cao như cái tháp, đỉnh xoè phẳng như cái đe, chân mây tối sẫm, có thể thấy màn mưa xám dưới chân mây; trời xanh hai bên; mặt đất hay mặt biển chỉ là một dải mỏng ở mép dưới; không có tia sét, không có người, không có nhà gần, không có chữ; ưu tiên ảnh public domain của NOAA hoặc NASA. Món kệ `tray_tall_cloud`, câu q1 (đáp án), câu q2 (hình câu hỏi), từ thunderstorm; câu w1 và thẻ q2_thunderstorm của bài ba dùng lại ảnh này. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower
 image.alt.en: A very tall storm cloud
 image.alt.vi: Đám mây giông cao vút
@@ -170,8 +176,6 @@ examples.2.en: they grow on hot, wet days
 examples.2.vi: mây giông lớn lên vào những ngày nóng ẩm
 examples.3.en: some grow taller than the highest mountain
 examples.3.vi: có đám cao hơn cả ngọn núi cao nhất
-examples.4.en: they bring heavy rain and gusty wind
-examples.4.vi: mây giông mang mưa rất to và gió giật
 > [CẦN KIỂM] Đỉnh mây vũ tích thường cao khoảng mười tới mười lăm cây số, có khi hơn; đỉnh Everest cao khoảng tám phẩy tám cây số. Ví dụ ba nói "có đám" · "some", không nói mọi đám mây giông.
 > [CẦN KIỂM] Giông nhiệt hay hình thành vào chiều và chập tối những ngày nóng ẩm (ví dụ một, hai; câu q4).
 
@@ -184,14 +188,14 @@ sentence.vi: Hạt băng trong mây va vào nhau, tạo ra điện.
 image.brief: [ảnh] Những hạt mưa đá trắng đục to cỡ hạt đậu nằm rải trên bãi cỏ xanh ngay sau cơn giông, chụp gần; vài hạt đang tan; không có người, không có tay, không có thước đo hay đồng xu để so cỡ, không có chữ. Thẻ q2_hail của câu q2, món kệ `tray_hail` và từ hail dùng lại ảnh này. Từ khoá tìm ảnh (EN): hailstones on green grass
 image.alt.en: Hailstones on the grass
 image.alt.vi: Hạt mưa đá trên bãi cỏ
-examples.1.en: the top of the cloud is freezing cold
-examples.1.vi: đỉnh mây giông lạnh buốt
-examples.2.en: strong wind tosses ice up and down
-examples.2.vi: gió trong mây tung hạt băng lên xuống
-examples.3.en: sometimes the ice falls as hail
+examples.1.en: wind tosses the ice up and down
+examples.1.vi: gió trong mây tung hạt băng lên xuống
+examples.2.en: like rubbing a balloon on your hair
+examples.2.vi: như khi em cọ quả bóng bay lên tóc
+examples.3.en: some ice falls as hail
 examples.3.vi: có khi băng rơi xuống thành mưa đá
-examples.4.en: the cloud slowly fills with electricity
-examples.4.vi: đám mây tích dần đầy điện
+> SK-137 (08/12): ba ví dụ (trước bốn, K15); bỏ "freezing cold" và "fills with electricity" (câu chính đã nói). K4: "tạo ra điện" là ý bé không thấy; so sánh cọ bóng bay lên tóc (hai vật cọ vào nhau thì sinh điện nhỏ).
+> [CẦN KIỂM] So sánh mới: hạt băng va chạm trong mây làm các phần của mây mang điện, giống bóng bay cọ vào tóc làm tóc dựng lên; giống ở chỗ "va chạm sinh điện", khác xa về độ lớn. Chuyên môn xác nhận cách nói cho trẻ.
 > [CẦN KIỂM] Trong mây giông, hạt băng nhỏ và hạt băng xốp va vào nhau khi gió đưa lên xuống, làm các phần của đám mây mang điện khác nhau. Chữ cho trẻ nói gọn "va vào nhau, tạo ra điện". Mưa đá hình thành trong mây giông.
 > Ảnh hạt mưa đá là thứ thật, chụp được, của bên trong đám mây; không vẽ sơ đồ điện tích. Tên ô ngắn để màn Học không quá dài chữ.
 
@@ -206,12 +210,11 @@ image.alt.en: A lightning bolt in the night sky
 image.alt.vi: Tia sét trên bầu trời đêm
 examples.1.en: like a sweater's tiny crackle, but huge
 examples.1.vi: như tia lửa lách tách ở áo len, nhưng khổng lồ
-examples.2.en: it flashes with very bright light
-examples.2.vi: sét loé lên ánh sáng rất chói
-examples.3.en: thunder is the sound lightning makes
-examples.3.vi: tiếng sấm là tiếng nổ do tia sét tạo ra
-examples.4.en: most lightning stays inside the clouds
-examples.4.vi: phần lớn tia sét chỉ loé trong mây
+examples.2.en: thunder is the sound lightning makes
+examples.2.vi: tiếng sấm là tiếng nổ do tia sét tạo ra
+examples.3.en: most lightning stays inside the clouds
+examples.3.vi: phần lớn tia sét chỉ loé trong mây
+> SK-137 (08/12): ba ví dụ (trước bốn); bỏ "it flashes with very bright light" (nối #12, thêm một sự kiện). Câu về sấm vẫn là một câu duy nhất của bài (ví dụ hai).
 > Ví dụ ba là **câu duy nhất của bài nói về sấm** (SK-063 bảng A). Không thêm câu nào về khoảng cách, thời gian giữa chớp và sấm.
 > Ví dụ hai nối #12 bài 2 *Nguồn sáng trong tự nhiên: Mặt Trời, tia sét, đom đóm* (sét là một nguồn sáng). Bài này không dạy nguồn sáng; món bẫy đom đóm ở kệ Chơi là "không có trong cơn giông", không phải "không phát sáng".
 > [CẦN KIỂM] Tia lửa lách tách khi cởi áo len trong phòng tối và tia sét cùng là điện phóng qua không khí, khác nhau rất xa về độ lớn. Phần lớn tia sét loé trong mây hoặc giữa các đám mây; ít hơn mới đánh xuống đất. Tiếng sấm do tia sét làm không khí nóng lên và nở ra rất nhanh.
@@ -225,14 +228,13 @@ sentence.vi: Sét hay đánh vào vật cao nhất ở xung quanh.
 image.brief: [ảnh] Tia sét đánh trúng đỉnh một ngọn tháp ăng-ten cao đứng giữa vùng đất thấp, chụp từ rất xa lúc trời tối; thấy rõ tia sét chạm vào đỉnh tháp; không có chữ, logo, người; không thấy cháy nổ; tháp không phải công trình nổi tiếng có tên (để ảnh không thành ảnh về một địa danh). Từ khoá tìm ảnh (EN): lightning strike tower top night
 image.alt.en: Lightning hitting the top of a tall tower
 image.alt.vi: Tia sét đánh vào đỉnh một ngọn tháp cao
-examples.1.en: a tall pole in an open field
-examples.1.vi: cây cột cao giữa bãi đất trống
-examples.2.en: the roof of a tall building
-examples.2.vi: nóc một toà nhà cao tầng
+examples.1.en: so where does the spark go?
+examples.1.vi: vậy tia lửa ấy sẽ đi tới đâu?
+examples.2.en: a tall pole in an open field
+examples.2.vi: cây cột cao giữa bãi đất trống
 examples.3.en: tall things are closer to the cloud
 examples.3.vi: vật cao ở gần đám mây hơn
-examples.4.en: it can split a tree trunk
-examples.4.vi: sét có thể làm toác thân cây
+> SK-137 (08/12): ba ví dụ (trước bốn, K15). Ví dụ một là câu hỏi dẫn (K5) nối ô Tia sét sang ô này; bỏ "the roof of a tall building" và "split a tree trunk" (thêm sự kiện, cảnh sét làm hỏng cây). Ví dụ ba là lý do cho câu q3, q6 và câu w1 bài ba.
 > Ví dụ một, hai cố ý khác các lựa chọn của câu q3 (cây đứng một mình, tháp trên đồi, đỉnh núi): câu q3 là áp dụng quy luật, không phải nhớ lại danh sách. Ô không nói "sét đánh nhiều lần vào cùng một chỗ" (câu q6).
 > Designer 22/11 (SK-063, lệch brief 1): ảnh là cột thép thu sét cao ở vùng đất trũng ven biển, trời giông xám chưa tối hẳn (không có ảnh hợp lệ tháp không tên lúc trời tối). Biên tập kiểm 22/11: `alt` "Lightning hitting the top of a tall tower" · "Tia sét đánh vào đỉnh một ngọn tháp cao" vẫn đúng với ảnh, giữ; ảnh còn khớp ví dụ một ("a tall pole"). Không đổi chữ bé nghe.
 > [CẦN KIỂM] "Vật cao gần mây hơn nên sét hay đánh vào" là cách nói giản lược. Sét làm toác, sém thân cây là có thật; ví dụ bốn không nói cháy.
@@ -253,8 +255,6 @@ examples.2.en: get out of pools, lakes and the sea
 examples.2.vi: đang tắm ao, hồ, biển thì lên bờ
 examples.3.en: stay inside until the storm has passed
 examples.3.vi: ở trong nhà tới khi cơn giông qua hẳn
-examples.4.en: do what grown-ups say
-examples.4.vi: làm theo lời người lớn dặn
 > Ô "Cùng người lớn" (G3; SK-063 Quyết định 4 cho bài này một ô như vậy). Câu an toàn chỉ ở đây; không câu Khởi động, Quiz nào hỏi về an toàn. Ô không nhắc sấm (sấm chỉ một câu ở ô "Tia sét").
 > [CẦN KIỂM] Lời khuyên khi có giông sét cho trẻ theo khuyến cáo hiện hành của cơ quan phòng chống thiên tai Việt Nam: vào nhà kiên cố, không trú dưới cây cao đứng một mình, lên khỏi mặt nước, chờ giông tan hẳn mới ra ngoài. Biên tập nhớ cơ quan khí tượng Mỹ khuyên chờ ba mươi phút sau tiếng sấm cuối; chữ cho trẻ không đưa số.
 
@@ -398,10 +398,10 @@ image.alt.en: A blue sky
 image.alt.vi: Bầu trời xanh
 hint.en: Think of the clouds on hot, wet afternoons.
 hint.vi: Em nghĩ tới những đám mây chiều nóng ẩm nhé.
-explanation_correct.en: Tall storm clouds hold lots of water and ice.
-explanation_correct.vi: Mây giông cao vút chứa rất nhiều nước và băng.
-explanation_wrong.en: A very tall, dark cloud can bring a thunderstorm.
-explanation_wrong.vi: Đám mây rất cao, tối sẫm có thể mang giông tới.
+explanation_correct.en: Tall clouds have much water and ice, so storms form.
+explanation_correct.vi: Mây cao có nhiều nước và băng, nên giông hình thành.
+explanation_wrong.en: A tall, dark cloud holds the water and ice.
+explanation_wrong.vi: Đám mây cao, tối sẫm chứa nhiều nước và băng.
 > Câu nhớ lại ý chính một. Ba ảnh mây cùng chụp trên nền trời: đáp án và đám mây trắng nhỏ đã gặp ở kệ Chơi, mây mỏng trên cao là ảnh mới (lựa chọn sai), nên đáp án không là ảnh duy nhất bé đã thấy. Ba nhãn cùng số ít.
 
 #### option q1_tall
@@ -450,8 +450,8 @@ sentence.vi: Trong cơn giông, {1} là tia lửa điện khổng lồ.
 answers: q2_lightning
 hint.en: Think of the bright flash in a storm.
 hint.vi: Em nghĩ tới vệt sáng chói trong cơn giông nhé.
-explanation_correct.en: Lightning lights up the whole sky for a moment.
-explanation_correct.vi: Tia sét làm sáng rực cả bầu trời trong chốc lát.
+explanation_correct.en: Like a sweater's crackle, but huge, it lights the sky.
+explanation_correct.vi: Giống tiếng lách tách của áo len, nhưng khổng lồ, nó làm sáng cả bầu trời.
 explanation_wrong.en: Lightning is the spark, while hail and rain fall.
 explanation_wrong.vi: Sét là tia lửa điện, còn mưa đá và mưa thì rơi xuống.
 > Câu Từ mới (SK-047): ô trống là từ core `lightning`; câu là ý chính hai, không chứa gốc từ "lightning". Ba thẻ cùng là danh từ không đếm được, cùng là ảnh chụp; hai thẻ sai là hai thứ cũng rơi từ mây giông (có sức hút). Câu VI đặt chỗ trống giữa câu, đọc xuôi với cả ba thẻ.
@@ -496,8 +496,8 @@ image.alt.en: Dark clouds rolling in
 image.alt.vi: Mây đen ùn ùn kéo tới
 hint.en: Think of what stands closest to the cloud.
 hint.vi: Em nghĩ xem thứ gì đứng gần đám mây nhất nhé.
-explanation_correct.en: Each one is the tallest thing in its place.
-explanation_correct.vi: Mỗi thứ là vật cao nhất ở chỗ của nó.
+explanation_correct.en: Each stands tallest, so it is closest to the cloud.
+explanation_correct.vi: Mỗi thứ đứng cao nhất, nên gần đám mây nhất.
 explanation_wrong.en: The lone tree, tower and peak stand tallest.
 explanation_wrong.vi: Cây đứng một mình, ngọn tháp và đỉnh núi cao nhất.
 > DOK 2: áp dụng ý chính ba vào năm cảnh mới (ô Học dùng ví dụ khác: cột cao, nóc nhà cao). Ba đáp án đúng (luật phân bố MC của chủ đề, `_topic.md`). Hai lựa chọn sai là hai thứ thấp đứng cạnh thứ cao hơn: bé phải nhìn cả cảnh, không chỉ nhìn vật.
@@ -561,8 +561,10 @@ image.alt.en: A village by the fields
 image.alt.vi: Làng quê bên cánh đồng
 hint.en: Think of when the sun has warmed the ground longest.
 hint.vi: Em nghĩ xem lúc nào mặt đất được nắng sưởi lâu nhất nhé.
-explanation_correct.en: Warm, wet air rises fast and builds tall clouds.
-explanation_correct.vi: Không khí ấm, ẩm bốc lên nhanh, dựng thành mây cao.
+explanation_correct.en: Sun warms wet ground all day, so clouds grow tall.
+explanation_correct.vi: Nắng sưởi ấm mặt đất ẩm cả ngày, nên mây dựng cao.
+> SK-137 (08/12, K10): giải thích cũ "không khí ấm, ẩm bốc lên" là điều bài không dạy; nay dùng ý bài một (nắng làm mặt đất ấm) và ô Mây giông ví dụ hai (ngày nóng ẩm).
+> [CẦN KIỂM] Cách nói giản lược: nắng sưởi ấm mặt đất ẩm làm hơi nước ấm bốc lên và dựng mây giông cao; chuyên môn xác nhận.
 explanation_wrong.en: Thunderstorms often grow on hot, wet afternoons.
 explanation_wrong.vi: Giông hay hình thành vào những buổi chiều nóng ẩm.
 > DOK 2: chọn cảnh hợp với điều kiện ở ô "Mây giông" (ngày nóng ẩm, mùa mưa hay có giông buổi chiều). Ba bản cùng một cảnh, chỉ khác giờ và thời tiết, như câu q4 bài bốn. Gợi ý không nói chữ "nóng", "chiều" của nhãn đáp án.
@@ -610,10 +612,10 @@ image.alt.vi: Đám mây sáng rực vì sét
 answer: false
 hint.en: Think of the tiny crackle of a wool sweater.
 hint.vi: Em nghĩ tới tiếng lách tách của áo len nhé.
-explanation_correct.en: Lightning is a giant spark of electricity, not fire.
-explanation_correct.vi: Sét là tia lửa điện khổng lồ, không phải lửa.
-explanation_wrong.en: Lightning is electricity, though it can start a fire.
-explanation_wrong.vi: Sét là điện, dù sét có thể gây cháy.
+explanation_correct.en: It is a spark like the sweater's crackle, not fire.
+explanation_correct.vi: Sét là tia lửa như tiếng lách tách ở áo len, không phải lửa.
+explanation_wrong.en: Lightning is a giant spark, not burning fire.
+explanation_wrong.vi: Sét là tia lửa khổng lồ, không phải lửa đang cháy.
 feedback_true.en: Lightning glows like fire, but it is electricity.
 feedback_true.vi: Sét sáng như lửa, nhưng sét là điện.
 > DOK 2: áp dụng ý chính hai để bác một cách hiểu quen (có nơi gọi sét là "lửa trời"). Câu khẳng định, đáp án Sai; giải thích khi đúng đứng một mình được. Gợi ý trỏ so sánh áo len ở ô "Tia sét" (bằng chứng), không trỏ câu của ô. Không gắn key misconception (bài chỉ một câu misconception, ở q6).
@@ -643,10 +645,10 @@ labels.false.vi: Na chưa đúng
 answer: true
 hint.en: Look at how tall the tree is in the field.
 hint.vi: Em nhìn xem cây này cao thế nào giữa cánh đồng nhé.
-explanation_correct.en: Lightning can strike the same tall tree many times.
-explanation_correct.vi: Sét có thể đánh nhiều lần vào cùng một cây cao.
-explanation_wrong.en: The tree is still the tallest, so lightning may return.
-explanation_wrong.vi: Cây vẫn cao nhất, nên sét có thể đánh lại.
+explanation_correct.en: This tree is still tall, so lightning can return.
+explanation_correct.vi: Cây này vẫn còn cao, nên sét có thể đánh lại.
+explanation_wrong.en: It was hit once, but it is still the tallest.
+explanation_wrong.vi: Cây từng bị đánh một lần, nhưng vẫn là cây cao nhất.
 feedback_false.en: A tall tree stays tall after lightning hits it.
 feedback_false.vi: Bị sét đánh xong, cây vẫn cao như cũ.
 > DOK 3: bé đánh giá một dự đoán. Bé còn tin "sét không bao giờ đánh hai lần vào một chỗ" sẽ chọn "Na chưa đúng". Ô "Vật cao" chỉ nói sét hay đánh vào vật cao nhất; bé phải tự nối: cây bị đánh rồi vẫn là vật cao nhất, nên sét vẫn có thể đánh lại. Ô Học không có câu "đánh nhiều lần".

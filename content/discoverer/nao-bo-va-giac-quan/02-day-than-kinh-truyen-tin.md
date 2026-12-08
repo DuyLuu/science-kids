@@ -23,14 +23,17 @@ vi: Em kể được dây thần kinh truyền tin đi khắp cơ thể ra sao.
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, lời Na và câu ô Học một câu tối đa mười hai chữ. Nháp AI.
 
 ## Ý chính
-1.en: Nerves are thin threads that go all over your body.
-1.vi: Dây thần kinh là những sợi rất mảnh, chạy khắp cơ thể em.
+1.en: Thin threads run all over your body. We call them nerves.
+1.vi: Những sợi rất mảnh chạy khắp cơ thể em. Mình gọi chúng là dây thần kinh.
 2.en: Nerves carry messages to and from your brain.
 2.vi: Dây thần kinh mang tin về não, và mang tin từ não đi ra.
 3.en: Nerve messages are very fast, faster than a blink.
 3.vi: Tin đi trên dây thần kinh rất nhanh, nhanh hơn một cái chớp mắt.
 > [CẦN KIỂM] Tốc độ và so sánh với cái chớp mắt: xem ghi chú ở `nerve_messages_slow` trong `_topic.md`.
 > Ba ý đi từ cụ thể tới trừu tượng: dây thần kinh là một vật (vẽ được), tin đi hai chiều (một quá trình), tốc độ (một so sánh).
+> Nhận ở mức bài (pm 08/12, tester xác nhận bằng đọc): `mosquito` là tên con vật có ảnh (ví dụ ô 2, thẻ Chơi, lựa chọn q3) và `scratches` là động từ đời thường (nhãn thẻ Chơi, lựa chọn q3); không câu Quiz nào hỏi hai chữ này như khái niệm. K14 máy 5 chỉ vì hai chữ này; khái niệm dạy còn 3 (nerve, message, spinal cord). Vòng 2: thêm từ vựng `brain` (đã học bài một) cho đủ 4 thẻ; q4 hint, q6 giải thích đổi chữ (K12, K13).
+> K1–K16 (SK-137, 08/12): bài 02 tự chấm 0/16 sau sửa (trước theo bản rà mẫu B2 `docs/audit/sk-125-ra-mau-discoverer.md`: K1, K5, K13 nặng; K2, K10, K11, K12, K15 nhẹ; xếp "viết lại chữ", làm ở mức viết lại chữ, bỏ 1 từ vựng, giữ thứ tự ô, ảnh, Chơi, đáp án quiz). K14 tay = 3 (nerve, message, spinal cord). Máy HEAD = 5 (nerves, backbone, spinal cord, mosquito, scratches); dự kiến sau sửa = 4 (nerves, spinal cord, mosquito, scratch): phần vượt chỉ là `mosquito` (tên sinh vật có ảnh, ví dụ ô 2, thẻ Chơi, lựa chọn q3; Quiz không hỏi như khái niệm) và `scratch` (động từ đời thường, nhãn thẻ Chơi "Hand scratches", lựa chọn q3 "your hand scratches"; đề nghị dev thêm `scratch` vào `non-concept-words-en.txt`). Đã bỏ `backbone` (từ thứ tư; ví dụ "backbone" ở ô 1, q2 đổi thành "your back"). Không tính: `bundle` (đã trong danh sách từ thường), `mosquito` (tên sinh vật có ảnh, ví dụ/thẻ Chơi), `blink`, `ruler`, `shuttlecock`, `scratch`, `itch`, `shoo` là từ đời thường chỉ làm ví dụ hay hình. K1: ý một và ô 1 mở bằng lời tả ("Thin threads run all over your body."), tên "nerves" đứng sau (K3); ô 2 là cảnh con muỗi. K2: ví dụ tuỷ sống "that bundle is the spinal cord" bỏ khỏi ô 1; ô 1 còn "a thick bundle runs down your back", tên "spinal cord" chỉ ở Từ mới và giải thích q2. K4: ý một so với sợi chỉ; ý ba "faster than a blink"; ý hai là quá trình tả bằng cảnh muỗi (không so sánh "đường xe" vì làm bé nghĩ tin đi chậm, trái q6). K5: trục ở `## Học`; ví dụ ba ô 1 là câu hỏi dẫn; ô cuối "Very fast" trả lời trục. K8: ý một "Thin threads run all over your body. We call them nerves." che "nerves" còn ý; ý hai, ba không dạng "X is called Y". K10: q1 ← ô 2; q2 ← ô 1 (bundle in your back, tên ở Từ mới); q3 ← ô 2, 3; q4 ← ô 1, 3; q5 ← ô 1 ("all the way to your toes") và ô 4; q6 ← ô 4. K11 (nhẹ, giữ): q4 "What carries Nam's brain message to his foot?" là câu "cái gì mang tin" (định nghĩa → tên) vì bài chỉ có một vật mang tin; tester xét. K12: gợi ý q3, q4 nay trỏ cảnh con muỗi và sợi mảnh. K13: giải thích q1, q3, q4, q5, q6 có "so/nên" hay dùng lại so sánh "faster than a blink". K15: ≤ 3 ví dụ mỗi ô, ô 3 một sự kiện ("sends a message back"). K16: không số. Đếm từ tay mọi `explanation_*`, `hint`, `feedback` đã sửa: mỗi câu EN ≤ 10 từ.
+> Ghép ý chính (đếm tay theo `key-points.ts`): ý 1 ↔ ô 1 (5 từ), ý 2 ↔ ô 2 (4 từ), ý 3 ↔ ô 4 (5 từ) → [1,2,4] như `KeyPointPicturesTests`; không `key_point_picture`.
 
 ## Khởi động
 
@@ -135,6 +138,8 @@ image.alt.vi: Chiếc gối và chiếc chăn
 
 ## Học
 
+> Câu hỏi trục: How does your brain know so fast what you feel? · Làm sao bộ não biết ngay em đang cảm thấy gì?
+> SK-137 (08/12, nháp AI): ô 1 mở bằng lời tả thường ("Thin threads run all over your body."), tên "nerves" ở nhãn và ý chính sau lời tả (K1, K3); ví dụ ba ô 1 là câu hỏi dẫn (K5) nối sang ô 2; ô 3 một sự kiện (K15); ô 4 là ô cuối, trả lời trục ("rất nhanh"). Thứ tự ô, nhãn, ảnh giữ.
 > Bốn ô, theo bảng kế hoạch: dây thần kinh và tuỷ sống (ý chính một), tin về não, tin từ não (ý chính hai, cùng một con muỗi), rất nhanh (ý chính ba).
 > Hình ô Học không có chữ, kể cả nhãn chữ song ngữ. Tên "tuỷ sống" nằm ở món ví dụ và từ vựng.
 
@@ -150,20 +155,19 @@ complete_when: all_seen
 label.en: Nerves
 label.vi: Dây thần kinh
 color: cham
-sentence.en: Nerves are thin threads that go all over your body.
-sentence.vi: Dây thần kinh là sợi rất mảnh, chạy khắp người em.
+sentence.en: Thin threads run all over your body.
+sentence.vi: Những sợi rất mảnh chạy khắp người em.
 image.brief: [hình vẽ] Đúng khuôn người nhìn nghiêng của câu q1 bài `nao-dieu-khien-co-the`, vẽ thêm bộ não nhỏ màu hồng xám trong đầu, một dải vàng nghệ đậm chạy từ não dọc theo lưng (tuỷ sống), rồi nhiều sợi vàng mảnh rẽ nhánh ra hai tay, hai chân, tới tận đầu ngón tay, ngón chân; không vẽ nét mặt, không có nhãn, không có mũi tên, không có chữ.
 image.alt.en: A child with nerves drawn all over the body
 image.alt.vi: Bạn nhỏ có dây thần kinh vẽ khắp cơ thể
-examples.1.en: in your fingers and toes
-examples.1.vi: ở ngón tay, ngón chân
-examples.2.en: under your skin
-examples.2.vi: ở dưới da
-examples.3.en: a thick bundle in your backbone
-examples.3.vi: một bó lớn trong xương sống
-examples.4.en: that bundle is the spinal cord
-examples.4.vi: bó lớn đó là tuỷ sống
+examples.1.en: they reach all the way to your toes
+examples.1.vi: chúng chạy tới tận ngón chân
+examples.2.en: a thick bundle runs down your back
+examples.2.vi: một bó lớn chạy dọc lưng em
+examples.3.en: so, who tells your brain about a mosquito?
+examples.3.vi: vậy ai báo cho não biết về con muỗi?
 > [CẦN KIỂM] Tuỷ sống là một bó lớn mô thần kinh nằm trong ống xương sống, nối não với dây thần kinh khắp cơ thể; "bó dây thần kinh" là cách nói giản lược cho trẻ. Thẻ thưởng dùng lại hình này.
+> SK-137: ví dụ cũ "under your skin" bỏ (ô 2 đã nói "from your skin"); ví dụ "backbone", "that bundle is the spinal cord" bỏ (K2, K14: `backbone`, `spinal cord` là hai thuật ngữ nằm trong ví dụ). Tên "spinal cord" chỉ ở Từ mới và giải thích q2. Ví dụ một "all the way to your toes" cũng là chỗ dựa cho q5 (đường xa nhất). Ví dụ ba là câu hỏi dẫn K5, trả lời ở ô 2.
 
 #### group explore_to_brain
 label.en: To the brain
@@ -186,8 +190,8 @@ examples.3.vi: tin chạy lên não
 label.en: From the brain
 label.vi: Tin từ não
 color: do_son
-sentence.en: Your brain sends a message back, and your hand moves.
-sentence.vi: Bộ não gửi tin ngược lại, và tay em cử động.
+sentence.en: Your brain sends a message back.
+sentence.vi: Bộ não gửi tin ngược trở lại.
 image.brief: [hình vẽ] Một bàn tay đang gãi nhẹ lên cánh tay bên kia, vẽ cận, chỉ thấy hai cánh tay; không có vết đỏ, không có vết thương, không vẽ nét mặt, không có chữ. Câu q3 dùng lại hình này. Từ khoá tìm ảnh (EN): hand scratching arm close up
 image.alt.en: A hand scratching an arm
 image.alt.vi: Bàn tay đang gãi cánh tay
@@ -198,6 +202,7 @@ examples.2.vi: em gãi chỗ ngứa
 examples.3.en: or you shoo the mosquito away
 examples.3.vi: hoặc em xua con muỗi đi
 > "Xua con muỗi đi" thay cho "đập muỗi", cho nhẹ nhàng.
+> SK-137: câu chính còn một sự kiện (K15; "and your hand moves" đã nằm ở ví dụ một, hai).
 
 #### group explore_fast
 label.en: Very fast
@@ -312,8 +317,8 @@ hint.en: Remember the mosquito on your arm.
 hint.vi: Em nhớ lại con muỗi đậu trên tay nhé.
 explanation_correct.en: These messages tell your brain what your body feels.
 explanation_correct.vi: Tin báo cho não biết cơ thể đang cảm thấy gì.
-explanation_wrong.en: Nerves carry messages, not food or water.
-explanation_wrong.vi: Dây thần kinh mang tin, không mang thức ăn hay nước.
+explanation_wrong.en: Food and water go to your stomach, not along nerves.
+explanation_wrong.vi: Thức ăn và nước đi xuống dạ dày, không đi theo dây thần kinh.
 > Hình câu hỏi là dây thần kinh (chủ ngữ của câu), không phải tin (đáp án). Ba thẻ từ là ảnh chụp cùng kiểu: một vật trên nền trơn. "Tin" là một ý; hình là lá thư trong phong bì, vật quen gắn với "gửi tin".
 > Gợi ý không nhắc tên bài (tên bài có chữ "messages").
 > Rà chữ tester 10/11: câu tiếng Việt rút gọn cho khớp câu tiếng Anh (n3). Giữ chữ "tin" (tester đồng ý, n3).
@@ -355,10 +360,10 @@ image.alt.en: A child seen from the side
 image.alt.vi: Một bạn nhỏ nhìn nghiêng
 hint.en: Remember the thick bundle in the Nerves picture.
 hint.vi: Em nhớ lại bó dây to trong ô Dây thần kinh nhé.
-explanation_correct.en: The spinal cord runs down your back, inside your backbone.
-explanation_correct.vi: Tuỷ sống chạy dọc lưng, bên trong xương sống.
-explanation_wrong.en: Your spinal cord runs down the middle of your back.
-explanation_wrong.vi: Tuỷ sống chạy dọc giữa lưng em.
+explanation_correct.en: The bundle in your back is the spinal cord.
+explanation_correct.vi: Bó lớn ở lưng em là tuỷ sống.
+explanation_wrong.en: The big bundle runs down the middle of your back.
+explanation_wrong.vi: Bó lớn chạy dọc giữa lưng em.
 > Ba lựa chọn là cùng khuôn người của bài một, chỉ khác vùng tô vàng. Hình câu hỏi không tô vùng nào.
 > Rà chữ tester 10/11 (N6): ba nhãn cùng một dạng "in the …" · "ở …"; trước đây nhãn đáp án là nhãn duy nhất có "along" · "dọc theo". Nhãn tiếng Việt cả ba dùng "ở" ("ở lưng" xuôi hơn "trong lưng"); khác nhãn "trong ngực", "trong bụng" của câu q1 bài một, vì đó là nhãn riêng của câu đó.
 
@@ -366,7 +371,7 @@ explanation_wrong.vi: Tuỷ sống chạy dọc giữa lưng em.
 correct: true
 label.en: in the back
 label.vi: ở lưng
-image.brief: [hình vẽ] Đúng khuôn người nhìn nghiêng của câu q1 bài `nao-dieu-khien-co-the`, tô một dải màu vàng nghệ chạy dọc lưng từ gáy xuống hông; không tô chỗ khác, không vẽ xương hay dây thần kinh, không có chữ. Từ `backbone` dùng lại hình này.
+image.brief: [hình vẽ] Đúng khuôn người nhìn nghiêng của câu q1 bài `nao-dieu-khien-co-the`, tô một dải màu vàng nghệ chạy dọc lưng từ gáy xuống hông; không tô chỗ khác, không vẽ xương hay dây thần kinh, không có chữ. (SK-137: từ `backbone` đã bỏ, hình chỉ còn ở q2.)
 image.alt.en: A child, the back shaded yellow
 image.alt.vi: Bạn nhỏ, phần lưng tô màu vàng
 
@@ -402,12 +407,12 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `day-than-kinh-truyen-tin/explore_nerves`
 image.alt.en: A child with nerves drawn all over the body
 image.alt.vi: Bạn nhỏ có dây thần kinh vẽ khắp cơ thể
-hint.en: Does it start in your skin, or your brain?
-hint.vi: Tin bắt đầu từ da em, hay từ bộ não?
-explanation_correct.en: Your skin feels them first, then tells your brain.
-explanation_correct.vi: Da cảm thấy trước, rồi báo tin về não.
-explanation_wrong.en: Your skin feels the mosquito and the cold rain.
-explanation_wrong.vi: Da em cảm thấy con muỗi và mưa lạnh.
+hint.en: Think of the mosquito. Where does its message start?
+hint.vi: Em nghĩ tới con muỗi. Tin của nó bắt đầu từ đâu nhỉ?
+explanation_correct.en: Skin feels them first, so messages go to your brain.
+explanation_correct.vi: Da cảm thấy trước, nên tin đi về não.
+explanation_wrong.en: Skin feels the mosquito and rain, so they go up.
+explanation_wrong.vi: Da cảm thấy muỗi và mưa, nên tin đi lên não.
 > DOK 2: phân loại tin theo chiều đi (về não hay từ não ra), có hai tình huống mới (mưa lạnh, chạy). Bốn hình vẽ cùng kiểu (theo hình designer 10/11): cận cảnh da, tay hoặc chân, không vẽ nét mặt. Lựa chọn `q3_bite` dùng lại hình vẽ con muỗi `tray_arm` của kệ Chơi thay cho ảnh ô `explore_to_brain`, để cả bốn cùng là hình vẽ.
 > Rà chữ tester 10/11 (N5): bốn nhãn cùng dạng câu có chủ ngữ và động từ; trước đây hai nhãn đúng là cụm danh từ, hai nhãn sai là câu, nên phân loại được chỉ bằng dạng câu. Giải thích vẫn khớp.
 
@@ -457,12 +462,12 @@ prompt.vi: Cái gì mang tin từ não xuống chân Nam?
 image.brief: [hình vẽ] Đôi chân một bạn nhỏ đang tâng quả cầu lông gà lên cao trên sân gạch, vẽ thấp, chỉ thấy chân và quả cầu; không vẽ nét mặt, không có logo, không có chữ. Đá cầu là trò quen của trẻ Việt Nam. Từ khoá tìm ảnh (EN): kicking shuttlecock foot jianzi
 image.alt.en: A foot kicking a shuttlecock
 image.alt.vi: Bàn chân đang đá quả cầu
-hint.en: Remember the message path game.
-hint.vi: Em nhớ lại trò dựng đường đi của tin nhé.
-explanation_correct.en: The message races down nerves in his back and leg.
-explanation_correct.vi: Tin chạy theo dây thần kinh ở lưng và chân.
-explanation_wrong.en: Nerves carry messages from the brain to the body.
-explanation_wrong.vi: Dây thần kinh mang tin từ não tới cơ thể.
+hint.en: Think how a message from your brain reaches your toes.
+hint.vi: Em nghĩ xem tin từ não đi tới ngón chân bằng cách nào nhé.
+explanation_correct.en: Nerves carry messages, so his brain's message reaches his foot.
+explanation_correct.vi: Dây thần kinh mang tin, nên tin của não tới được bàn chân Nam.
+explanation_wrong.en: Only nerves carry messages from the brain to the body.
+explanation_wrong.vi: Chỉ dây thần kinh mới mang tin từ não tới cơ thể.
 > 14/11 (ngân sách A2): câu hỏi cũ hai câu, mười hai từ EN, mười lăm chữ VI; nay một câu tám từ EN, chín chữ VI. Ý "đá quả cầu" nằm ở hình (bàn chân đá quả cầu).
 > DOK 2: áp đường đi của tin theo chiều ngược với phần Chơi (từ não ra chân). Trái tim và dạ dày dùng lại hình vẽ của *Hô hấp* (rà chữ tester 10/11); dây thần kinh là hình gốc mới, cùng nét. Ba nhãn cùng số ít.
 
@@ -506,10 +511,10 @@ image.alt.en: A child seen from the side
 image.alt.vi: Một bạn nhỏ nhìn nghiêng
 hint.en: Find your brain, then the part farthest from it.
 hint.vi: Em tìm chỗ bộ não, rồi tìm phần ở xa não nhất nhé.
-explanation_correct.en: From your toes, a message travels all the way up.
-explanation_correct.vi: Tin từ ngón chân phải đi suốt chiều dài cơ thể.
-explanation_wrong.en: Your toes are the farthest part from your brain.
-explanation_wrong.vi: Ngón chân là phần ở xa não nhất.
+explanation_correct.en: Toes are farthest away, so their way is the longest.
+explanation_correct.vi: Ngón chân xa nhất, nên đường tin đi dài nhất.
+explanation_wrong.en: Your ear is close, and your hand is halfway down.
+explanation_wrong.vi: Tai ở gần não, còn bàn tay ở khoảng giữa.
 > DOK 2: so sánh khoảng cách trên cơ thể. Câu dẫn vào câu q6: đường xa nhất mà tin vẫn tới rất nhanh.
 > Ba lựa chọn là bộ giác quan (tai dùng lại bài một; bàn tay, bàn chân là hình gốc mới, cùng nét).
 
@@ -565,12 +570,12 @@ image.alt.vi: Các bạn nhỏ đi chân trần
 hint.en: Think of stubbing your toe on a step.
 hint.vi: Em nhớ lại lúc vấp ngón chân vào bậc thềm nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ là câu hỏi mà câu trả lời ("ngay lập tức") trùng vế hai của Na. Gợi ý mới chỉ gọi lại trải nghiệm, bé tự xét nhanh hay chậm.
-explanation_correct.en: Nerve messages are very fast, even from your toes.
-explanation_correct.vi: Tin trên dây thần kinh rất nhanh, kể cả từ ngón chân.
-explanation_wrong.en: You feel a stubbed toe almost right away.
-explanation_wrong.vi: Vấp ngón chân, em thấy đau gần như ngay lập tức.
-feedback_false.en: Far away does not mean slow for nerve messages.
-feedback_false.vi: Tin đi xa trên dây thần kinh vẫn rất nhanh.
+explanation_correct.en: Nerve messages beat a blink, so even toes feel fast.
+explanation_correct.vi: Tin trên dây thần kinh nhanh hơn chớp mắt, nên ngón chân cũng thấy ngay.
+explanation_wrong.en: A stubbed toe hurts at once, so messages are fast.
+explanation_wrong.vi: Vấp ngón chân là đau ngay, nên tin đi rất nhanh.
+feedback_false.en: Nerve messages are faster than a blink, far or near.
+feedback_false.vi: Tin trên dây thần kinh nhanh hơn chớp mắt, dù xa hay gần.
 > DOK 3: bé đánh giá lời Na bằng bằng chứng đời thường (vấp chân thấy đau ngay) và điều vừa học (ô "Very fast"). Bé còn tin "xa thì chậm" sẽ thấy vế một đúng nên nghĩ vế hai sai. Đáp án Đúng, theo bảng Đáp án Đúng/Sai ở `_topic.md` (câu sáu cả chủ đề: Sai, Đúng, Sai, Đúng).
 > Gợi ý chỉ vào trải nghiệm, không nói Na đúng hay sai.
 
@@ -603,23 +608,26 @@ id: 7ddd0827-e097-4a47-a95e-b4edfb9c9bda
 tier: core
 term.en: spinal cord
 term.vi: tuỷ sống
-example.en: Your spinal cord is inside your backbone.
-example.vi: Tuỷ sống nằm bên trong xương sống.
+example.en: Your spinal cord is the big bundle in your back.
+example.vi: Tuỷ sống là bó lớn nằm ở lưng em.
 image.brief: [hình vẽ] Một đoạn xương sống gồm năm sáu đốt xương màu trắng ngà xếp chồng, vẽ như cắt dọc một nửa để thấy tuỷ sống màu vàng nghệ chạy bên trong, vài nhánh dây thần kinh vàng mảnh đi ra hai bên; kiểu tranh minh hoạ y học cho trẻ, cùng nét bộ cơ quan; không có máu, không có nhãn, không có chữ; nền kem trơn. Ảnh gốc chuyển chỗ từ món khay cũ `tray_spinal` về đây (SK-117 lô 5), giữ đúng hình đã vẽ.
-image.alt.en: The spinal cord inside the backbone
-image.alt.vi: Tuỷ sống nằm trong xương sống
+image.alt.en: The spinal cord inside the back
+image.alt.vi: Tuỷ sống nằm trong lưng
 > [Nghe thử] giọng EN đọc "spinal cord".
 
-### backbone
-id: ce01c036-dfa3-42e0-9ee9-d3e5b676a2f2
+### brain
+id: 8a80e8b1-1bb5-4289-aa3b-225c5664932b
 tier: extra
-term.en: backbone
-term.vi: xương sống
-example.en: Your backbone keeps your spinal cord safe.
-example.vi: Xương sống che chở cho tuỷ sống.
-image.brief: Dùng lại hình `day-than-kinh-truyen-tin/q2_back`
-image.alt.en: A child, the back shaded yellow
-image.alt.vi: Bạn nhỏ, phần lưng tô màu vàng
+term.en: brain
+term.vi: bộ não
+example.en: Your brain reads every message from your body.
+example.vi: Bộ não đọc mọi tin từ cơ thể em.
+image.brief: Dùng lại hình `nao-dieu-khien-co-the/q2_brain`
+image.alt.en: A brain
+image.alt.vi: Một bộ não
+
+> SK-137 (08/12): bỏ từ `backbone` (extra, id `ce01c036-dfa3-42e0-9ee9-d3e5b676a2f2`; K14: từ thứ tư). Ảnh `q2_back` vẫn là lựa chọn đúng của q2, bỏ chỗ dùng ở từ vựng.
+> SK-137 (08/12, vòng 2): thêm `brain` làm từ thứ tư cho đủ 4 (schema). Từ thêm, đã học ở bài một (`nao-dieu-khien-co-the`), máy K14 coi là "đã gặp" nên không tăng; không khôi phục `backbone`.
 
 ## Thưởng
 
@@ -646,7 +654,7 @@ image.alt.vi: Bạn nhỏ có dây thần kinh vẽ khắp cơ thể
 - **Ảnh chụp (năm):** con muỗi trên tay (`explore_to_brain`); bát cơm, cốc nước, lá thư (câu q1); các bạn nhỏ đi chân trần nhìn từ sau (câu q6).
 - **An toàn:** không máu, không vết đỏ do muỗi, không vết thương; không kim tiêm ở hình gân xanh; dây điện không hở lõi. Không thấy mặt người. Ảnh chân đá cầu, chân chạy không thấy logo giày.
 - **Các lựa chọn trong một câu cùng kiểu:** w1 ba hình vẽ kệ Chơi bài một; w2 ba hình vẽ đồ vật của *Hô hấp* (quyển truyện, dây nhảy, gối và chăn); q1 ba ảnh đồ vật trên nền trơn; q2 ba bản tô của cùng khuôn người; q3 bốn hình vẽ cận da, tay, chân; q4 ba hình vẽ bộ cơ quan; q5 ba hình vẽ bộ giác quan.
-- **Dùng lại trong bài:** `explore_nerves` (câu q1, q3, thẻ thưởng); `tray_arm` (thẻ Chơi, lựa chọn `q3_bite`), `explore_from_brain` (câu q3, thẻ `arrange_scratch`); `q4_nerve` (thẻ `tray_nerves`, từ `nerve`); `q1_messages` (từ `message`); `q2_back` (từ `backbone`).
+- **Dùng lại trong bài:** `explore_nerves` (câu q1, q3, thẻ thưởng); `tray_arm` (thẻ Chơi, lựa chọn `q3_bite`), `explore_from_brain` (câu q3, thẻ `arrange_scratch`); `q4_nerve` (thẻ `tray_nerves`, từ `nerve`); `q1_messages` (từ `message`). SK-137: bỏ từ `backbone` nên `q2_back` không còn dùng ở từ vựng (→ designer gỡ `vocab.backbone`).
 - **Dùng lại từ bài khác:** bài một `tray_pulse`, `tray_bike`, `tray_book` (w1), `q1`, `q1_chest`, `q1_tummy` (q2, q5), `q2_brain` (món `tray_brain`), `w1_ear` (q5). *Hô hấp*: `vi-sao-ta-phai-tho/q1` (câu w1), `tho-khi-chay-nhay/q1`, `tray_book`, `tray_rope`, `q1_sleeping` (câu w2), `tho-khi-chay-nhay/heart`, `duong-di-cua-khong-khi/stomach` (q4). Không còn dùng hình *Khủng long* (w2 cũ đã thay).
 - **Màu:** Học: dây thần kinh `cham`, tin về não `vang_hoe`, tin từ não `do_son`, rất nhanh `gi_dong`. Chơi `row` không dùng màu giỏ.
 
@@ -666,5 +674,5 @@ image.alt.vi: Bạn nhỏ có dây thần kinh vẽ khắp cơ thể
 - **Số từ EN trên một màn:**
   - Học khoảng ba mươi hai từ: mục tiêu 10, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10, ô Từ mới 5.
   - Nhiều nhất ở Quiz là q3 (khoảng hai mươi chín: câu hỏi 6, hướng dẫn 5, bốn nhãn 18 sau rà chữ N5). Giải thích sai đã rút còn "The answers are the mosquito and the cold rain." (chín từ) để màn không dài thêm.
-- **Từ EN có thể ngoài Starters/Movers:** nerve, message, spinal cord, backbone, bundle, mosquito, scratch, itch, shoo, blink, ruler, shuttlecock, tin-can, wire, wrist, carry, path.
+- **Từ EN có thể ngoài Starters/Movers:** nerve, message, spinal cord, bundle, mosquito, scratch, itch, shoo, blink, ruler, shuttlecock, carry, thread.
 - **Giọng đọc:** EN nghe thử "spinal cord", "shuttlecock", "tin-can phone". VI không có từ mượn.
