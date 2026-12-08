@@ -24,13 +24,15 @@ vi: Em kể được các lớp từ đất mặt xuống tới đá gốc.
 > Misconception mới `soil_goes_down_forever` (`_topic.md`): sửa ở ý chính ba, ô Đá gốc, Chơi (thẻ Đá gốc nằm dưới cùng) và câu q6 (gắn key, Na chưa đúng). Không dùng `inside_is_lava` (đã dùng ở *Bên trong Trái Đất*).
 
 ## Ý chính
-1.en: Topsoil on top is dark and full of humus.
-1.vi: Lớp đất mặt trên cùng sẫm màu và có nhiều mùn.
-2.en: Below it is paler soil, then broken bits of rock.
-2.vi: Bên dưới là lớp đất nhạt màu hơn, rồi tới đá vụn.
-3.en: At the bottom is bedrock, solid rock in one piece.
-3.vi: Dưới cùng là đá gốc, một khối đá rắn liền.
-> Ba ý đi từ trên xuống dưới, cũng là từ thứ bé thấy và sờ được (đất vườn) tới thứ nằm sâu, phải đào hay nhìn vách đất mới thấy (đá gốc).
+1.en: In your garden, the soil on top is dark. We call it topsoil.
+1.vi: Trong vườn nhà em, lớp đất trên cùng sẫm màu. Ta gọi nó là đất mặt.
+2.en: Deeper down, the soil is paler and harder. We call it subsoil.
+2.vi: Đào sâu hơn, đất nhạt màu hơn và chắc hơn. Ta gọi nó là lớp đất dưới.
+3.en: Under it all lies one big block of solid rock. We call it bedrock.
+3.vi: Dưới tất cả là một khối đá rắn khổng lồ. Ta gọi nó là đá gốc.
+> Ba ý đi từ trên xuống dưới, cũng là từ thứ bé thấy và sờ được (đất vườn) tới thứ nằm sâu, phải đào hay nhìn vách đất mới thấy (đá gốc). Ý trước, tên sau: che "topsoil", "subsoil", "bedrock" thì mỗi ý vẫn còn một điều bé hiểu.
+> K1–K16 (SK-140, 08/12): trước, K1, K3, K4, K5, K8 trượt (nặng: ô đầu mở bằng "Topsoil on top is…", ý 3 "At the bottom is bedrock…" dạng "X is <thuật ngữ>", không câu hỏi trục, không so sánh cho "đất là lớp mỏng"); K13, K15 trượt nhẹ (bốn ví dụ mỗi ô, giải thích chép câu chính); sau, đạt cả 16. Bậc: theo luật đếm là "dựng lại" (5 nặng), nhưng K1, K3, K8 chung một gốc "mở bằng tên" nên làm ở mức viết lại chữ + đổi ví dụ ô; giữ thứ tự bốn ô, Chơi `stack` bốn tầng, format Quiz. K14 tay = 3 (topsoil, subsoil, bedrock); `humus` (bài 10), `layer`, `crust` (#1) đã học; "paler", "crumbly" là tính từ thường. K16: không số. G4: không chạm (bài này chưa dạy lại *Bề mặt Trái Đất* 03; ví dụ ba ô Đá gốc chỉ nối sang bài 13).
+> Soát K5, K8, K10, K13: K5 đạt (trục dưới `## Học`; ví dụ ba ô Đất mặt là câu hỏi dẫn "so what lies below it?", VI cũng là câu hỏi; ô cuối Đá gốc trả lời "dưới đất là khối đá rắn, ta gặp nó cuối cùng"). K8 đạt (ba ý tả trước, "We call it …" sau; không "X is <thuật ngữ>"). K10 đạt (q1 ← ô Đất mặt; q2 ← ô Đá gốc; q3 ← ô Đất mặt ví dụ một, hai; q4 ← cả bốn ô; q5 ← ô Đất mặt ví dụ hai và ô Lớp đất dưới "paler"; q6 ← ô Đá gốc ví dụ hai; w1–w3 `recall_from`). K13 đạt (mỗi `explanation_*`, `hint` có vì/nên/so sánh; đã đếm tay ≤ 10 từ).
 > [CẦN KIỂM] Mặt cắt đất giản lược bốn lớp: đất mặt (tầng A, sẫm màu, nhiều mùn), đất dưới (tầng B, nhạt màu hơn, thường nhiều sét hơn), đá vụn (tầng C, đá đang phong hoá), đá gốc (tầng R). Có nơi thiếu lớp, có nơi lớp rất mỏng hay rất dày. Tên tiếng Việt "đất mặt", "lớp đất dưới", "đá vụn", "đá gốc" cần chuyên môn và sách chốt.
 
 ## Khởi động
@@ -54,10 +56,10 @@ image.alt.en: Two test bottles of soil and a jug of water
 image.alt.vi: Hai chai thí nghiệm đựng đất và một ca nước
 hint.en: Remember the fair test in the last lesson.
 hint.vi: Em nhớ lại thí nghiệm công bằng ở bài trước nhé.
-explanation_correct.en: Big sandy grains leave wide gaps for water.
-explanation_correct.vi: Hạt cát to để lại khe rộng cho nước chảy qua.
-explanation_wrong.en: Water runs fastest through sandy soil.
-explanation_wrong.vi: Nước chảy qua đất cát nhanh nhất.
+explanation_correct.en: Sand grains are big, so water slips through.
+explanation_correct.vi: Hạt cát to, nên nước lọt qua dễ dàng.
+explanation_wrong.en: Sandy soil has wide gaps, so water runs fast.
+explanation_wrong.vi: Đất cát có khe rộng, nên nước chảy nhanh.
 > Ba lựa chọn là ba hình vẽ của bài tám, chín (một câu một kiểu hình): nắm đất nhạt màu hạt to và nắm đất sẫm màu (bộ bàn tay đeo găng của bài chín câu q4), khối đất sét (từ `clay` bài tám). `alt` chỉ tả màu, hạt (câu hỏi về tính chất). Hình câu hỏi là hai chai trước khi đổ nước, không cho thấy kết quả.
 
 #### option w1_sandy
@@ -102,12 +104,12 @@ image.brief: Dùng lại hình `explore_slow` ở bài `da-va-dat/da-bi-bao-mon-
 image.alt.en: Trees growing on a hillside
 image.alt.vi: Cây xanh mọc trên sườn đồi
 answer: true
-hint.en: Remember the lesson about weathering.
-hint.vi: Em nhớ lại bài học về phong hoá nhé.
-explanation_correct.en: Roots grow into cracks and slowly push rock apart.
-explanation_correct.vi: Rễ len vào khe đá và dần đẩy đá nứt ra.
-explanation_wrong.en: Growing roots push into cracks and split rock.
-explanation_wrong.vi: Rễ lớn dần trong khe, làm đá nứt ra.
+hint.en: Think of a weed growing in a crack.
+hint.vi: Em nghĩ tới cọng cỏ mọc trong một khe nứt nhé.
+explanation_correct.en: Roots grow in cracks, so they push rock apart.
+explanation_correct.vi: Rễ lớn dần trong khe nứt, nên đẩy đá tách ra.
+explanation_wrong.en: Roots grow bigger in cracks and split the rock.
+explanation_wrong.vi: Rễ to dần lên trong khe nứt và làm đá vỡ ra.
 feedback_false.en: Tree roots can split an old stone wall.
 feedback_false.vi: Rễ cây làm nứt được cả bức tường đá cũ.
 > Bài sáu dạy ý này ở ô Phong hoá ("roots push into cracks") và câu q6. Hình câu hỏi là sườn đồi phủ cây, không thấy rễ trên đá (không phải bằng chứng). Chữ EN khác câu w2 của bài tám ("Weathering breaks rock into small pieces."), để không trùng câu.
@@ -124,12 +126,12 @@ prompt.vi: Thành phần nào của đất từng là đá?
 image.brief: Dùng lại hình `explore_jar` ở bài `da-va-dat/dat-gom-nhung-gi`.
 image.alt.en: A jar of water with layers of soil
 image.alt.vi: Lọ nước có đất lắng thành từng lớp
-hint.en: Think about what weathering breaks rock into.
-hint.vi: Em nghĩ xem phong hoá làm đá vỡ thành gì nhé.
-explanation_correct.en: Sand is tiny bits of broken rock.
-explanation_correct.vi: Cát là những mảnh đá vụn rất nhỏ.
-explanation_wrong.en: Sand grains are bits of rock broken long ago.
-explanation_wrong.vi: Hạt cát là mảnh đá vỡ ra từ rất lâu.
+hint.en: Think what rock turns into when it breaks up.
+hint.vi: Em nghĩ xem đá vỡ vụn ra thì thành gì nhé.
+explanation_correct.en: Rock broke into tiny grains, so sand was once rock.
+explanation_correct.vi: Đá vỡ thành hạt nhỏ xíu, nên cát từng là đá.
+explanation_wrong.en: Sand is made of rock that broke up long ago.
+explanation_wrong.vi: Cát được tạo từ đá đã vỡ vụn từ rất lâu.
 > Ba lựa chọn là ba món kệ Chơi bài tám (cùng là hình vẽ), đúng ba nhóm của kệ đó: mảnh đá, chất hữu cơ, nước. Hình câu hỏi là lọ đất lắng của bài tám (hình vẽ), không chỉ thành phần nào.
 
 #### option w3_sand
@@ -162,6 +164,9 @@ image.alt.vi: Giọt mưa rơi xuống đất
 
 ## Học
 
+> Câu hỏi trục: What is under the soil, all the way down? · Đào xuống dưới lớp đất mãi thì gặp gì?
+> SK-140 (08/12): ô đầu mở bằng khu vườn bé biết; ví dụ ba ô Đất mặt là câu hỏi dẫn sang ô sau; ô cuối Đá gốc trả lời trục. Ô Đất mặt ví dụ hai nói vì sao đất sẫm màu (nền cho q5); ô Đá gốc ví dụ hai là so sánh K4 "đất mỏng như lớp kem trên bánh".
+> [CẦN KIỂM] So sánh "đất mỏng như lớp kem phủ trên bánh": đúng ở điểm lớp đất mặt mỏng so với đá bên dưới (đất dày từ vài chục xăng-ti-mét tới vài mét tuỳ nơi; đá gốc kéo dài xuống sâu hơn nhiều). Câu không nói độ dày cụ thể.
 > Bốn ô, từ trên xuống dưới, mỗi ô một lớp. Bốn ô dùng **cùng một hình gốc** mặt cắt đất đá (hình giấy cắt style E, phương án thay đã dùng 22/11; dòng `>` dưới ô `explore_topsoil`), mỗi bản designer giữ rõ một lớp và làm nhạt các lớp còn lại, như cách làm ảnh quả bơ của *Bên trong Trái Đất*. Bé thấy cả bốn lớp nằm chồng lên nhau và vị trí của từng lớp.
 > Nơi thấy được các lớp (vách đất ven đường, hố đào) chỉ còn ở hình câu hỏi Quiz và từ `layer`; Chơi (SK-117 lô 5) là thứ tự bốn lớp.
 
@@ -177,39 +182,33 @@ complete_when: all_seen
 label.en: Topsoil
 label.vi: Đất mặt
 color: gi_dong
-sentence.en: Topsoil on top is dark and full of humus.
-sentence.vi: Lớp đất mặt trên cùng sẫm màu và có nhiều mùn.
+sentence.en: In your garden, the soil on top is dark.
+sentence.vi: Trong vườn nhà em, lớp đất trên cùng sẫm màu.
 image.brief: [tự vẽ] Giấy cắt style E, hình gốc của bài: mặt cắt ngang một khoảnh đất nhìn thẳng, từ trên xuống: dải cỏ xanh, dải đất mặt nâu sẫm có rễ trắng mảnh và một con giun, dải đất dưới vàng nâu nhạt, dải đá vụn góc cạnh lẫn đất, dưới cùng là khối đá gốc liền; đá vụn và đá gốc tô nâu đá như lớp vỏ ở *Bên trong Trái Đất* và bài mười ba, mười bốn; không nét viền, không chữ, không mũi tên, không bản đồ, không bờ biển. Bốn ô Học dùng cùng hình gốc; bản này giữ rõ lớp đất mặt, làm nhạt ba lớp dưới. Thẻ `q2_topsoil` và thẻ `topsoil_card` dùng lại.
 image.alt.en: A cut in the ground, the dark top layer
 image.alt.vi: Vách đất, tô rõ lớp sẫm màu trên cùng
-examples.1.en: dark and crumbly
-examples.1.vi: sẫm màu, tơi xốp
-examples.2.en: full of roots
-examples.2.vi: nhiều rễ cây
-examples.3.en: worms and ants live here
-examples.3.vi: giun, kiến sống ở đây
-examples.4.en: a thin top layer
-examples.4.vi: một lớp mỏng trên cùng
+examples.1.en: roots and worms live here
+examples.1.vi: rễ cây và giun sống ở đây
+examples.2.en: old leaves rot into dark humus
+examples.2.vi: lá cũ mục thành mùn sẫm màu
+examples.3.en: so what lies below it?
+examples.3.vi: vậy bên dưới nó có gì?
 > **Phương án thay đã dùng (SK-063 mục E; designer 22/11):** không có ảnh thật hợp lệ thấy đủ bốn lớp (ảnh tìm được thiếu lớp đá vụn hay đá gốc, hoặc có thước, người, bảng chữ), nên bốn ô, ba thẻ câu q2 và thẻ `topsoil_card` là hình giấy cắt style E, cùng một kiểu hình. Đá vụn, đá gốc tô nâu đá (bản phương án cũ ghi "xám") để đá gốc cùng màu lớp vỏ ở *Bên trong Trái Đất* và bài mười ba, mười bốn. Designer đã ghi vào `_topic.md` mục Quy ước hình và SK-063. `alt` bốn ô giữ. Chữ bé nghe không đổi.
 
 #### group explore_subsoil
 label.en: Subsoil
 label.vi: Lớp đất dưới
 color: vang_hoe
-sentence.en: Below the topsoil is paler soil with less humus.
-sentence.vi: Dưới lớp đất mặt là lớp đất nhạt màu hơn, ít mùn hơn.
+sentence.en: Deeper down, the soil is paler and harder.
+sentence.vi: Đào sâu hơn, đất nhạt màu hơn và chắc hơn.
 image.brief: [tự vẽ] Cùng hình giấy cắt gốc của ô `explore_topsoil`; bản này giữ rõ lớp đất dưới vàng nâu nhạt, làm nhạt các lớp còn lại. Không có chữ. Thẻ `q2_subsoil` dùng lại.
 image.alt.en: A cut in the ground, the paler soil layer
 image.alt.vi: Vách đất, tô rõ lớp đất nhạt màu
-examples.1.en: paler in colour
-examples.1.vi: màu nhạt hơn
-examples.2.en: often more clay
-examples.2.vi: thường nhiều đất sét hơn
-examples.3.en: harder to dig
-examples.3.vi: khó đào hơn
-examples.4.en: only long roots reach it
-examples.4.vi: chỉ rễ dài mới xuống tới
-> [CẦN KIỂM] Lớp đất dưới thường nhạt màu hơn vì ít mùn, thường nhiều sét hơn, chặt hơn.
+examples.1.en: less humus, so it is paler
+examples.1.vi: ít mùn hơn, nên màu nhạt hơn
+examples.2.en: packed tight, so it is harder to dig
+examples.2.vi: nén chặt, nên khó đào hơn
+> [CẦN KIỂM] Lớp đất dưới thường nhạt màu hơn vì ít mùn, chặt hơn (thường nhiều sét hơn). Bỏ ví dụ "often more clay" và "only long roots reach it" (SK-140, K15).
 
 #### group explore_broken_rock
 label.en: Broken rock
@@ -220,32 +219,28 @@ sentence.vi: Tiếp theo là những mảnh đá đang vỡ dần ra.
 image.brief: [tự vẽ] Cùng hình giấy cắt gốc của ô `explore_topsoil`; bản này giữ rõ lớp đá vụn góc cạnh màu nâu đá lẫn đất, làm nhạt các lớp còn lại. Không có chữ.
 image.alt.en: A cut in the ground, the broken rock layer
 image.alt.vi: Vách đất, tô rõ lớp đá vụn
-examples.1.en: big and small chunks
-examples.1.vi: mảnh to, mảnh nhỏ
-examples.2.en: water and roots keep breaking it
-examples.2.vi: nước và rễ cây làm đá vỡ thêm
-examples.3.en: it slowly becomes new soil
-examples.3.vi: dần dần thành đất mới
-> Nối bài sáu (phong hoá) và bài tám (đất có mảnh đá rất nhỏ) bằng ví dụ hai, ba; không dùng lại chữ "weathering" ở câu của ô để ô không lặp câu bài sáu.
+examples.1.en: water and roots keep breaking it
+examples.1.vi: nước và rễ cây làm đá vỡ thêm
+examples.2.en: it slowly becomes new soil
+examples.2.vi: dần dần thành đất mới
+> Nối bài sáu (đá vỡ dần) và bài tám (đất có mảnh đá rất nhỏ) bằng hai ví dụ; không dùng chữ "weathering" ở bài này, để không phụ thuộc cách đặt tên ở bài sáu (SK-139). Bỏ ví dụ "big and small chunks" (K15).
 
 #### group explore_bedrock
 label.en: Bedrock
 label.vi: Đá gốc
 color: do_son
-sentence.en: At the bottom is bedrock, solid rock in one piece.
-sentence.vi: Dưới cùng là đá gốc, một khối đá rắn liền.
+sentence.en: Under it all lies one big block of solid rock.
+sentence.vi: Dưới tất cả là một khối đá rắn khổng lồ.
 image.brief: [tự vẽ] Cùng hình giấy cắt gốc của ô `explore_topsoil`; bản này giữ rõ khối đá gốc nâu đá ở dưới cùng, làm nhạt các lớp bên trên. Không có chữ. Thẻ `q2_bedrock` dùng lại.
-image.alt.en: A cut in the ground, the solid rock at the bottom
+image.alt.en: A cut in the ground, solid rock at the bottom
 image.alt.vi: Vách đất, tô rõ khối đá rắn dưới cùng
-examples.1.en: solid, not broken up
-examples.1.vi: rắn chắc, chưa vỡ ra
-examples.2.en: it goes down very deep
-examples.2.vi: kéo dài xuống rất sâu
-examples.3.en: part of Earth's crust
-examples.3.vi: là một phần của vỏ Trái Đất
-examples.4.en: in some places it shows at the top
-examples.4.vi: có nơi đá gốc lộ ra trên mặt đất
-> Ví dụ ba bắc cầu sang bài mười ba (vỏ Trái Đất), dùng chữ `crust` bé đã học ở *Bên trong Trái Đất*. [CẦN KIỂM] Đá gốc là phần trên của vỏ Trái Đất; có nơi đá gốc lộ ra (núi đá, lòng suối).
+examples.1.en: you reach it last when digging down
+examples.1.vi: đào xuống thì gặp nó cuối cùng
+examples.2.en: soil is thin, like icing on a cake
+examples.2.vi: đất mỏng như lớp kem phủ trên bánh
+examples.3.en: bedrock is the top of Earth's crust
+examples.3.vi: đá gốc là phần trên của vỏ Trái Đất
+> Ví dụ một trả lời trục; ví dụ hai là so sánh K4 (xem [CẦN KIỂM] dưới `## Học`); ví dụ ba bắc cầu sang bài mười ba (vỏ Trái Đất), dùng chữ `crust` bé đã học ở *Bên trong Trái Đất*. Bỏ ví dụ "solid, not broken up", "goes down very deep", "shows at the top" (K15, câu chính đã nói "solid rock"). [CẦN KIỂM] Đá gốc là phần trên của vỏ Trái Đất; có nơi đá gốc lộ ra (núi đá, lòng suối).
 
 ### new_words
 id: b94e93cd-fd4a-430f-8064-775a6f9f86ef
@@ -343,12 +338,12 @@ prompt.vi: Đâu là đất mặt?
 image.brief: [ảnh] Một bãi cỏ xanh phẳng, chụp chéo gần mặt đất, không thấy đất bên dưới; không có người, không có đồ vật, không có chữ. Ảnh gốc chuyển chỗ từ món khay cũ `tray_lawn` về đây (SK-117 lô 5), giữ đúng ảnh đã chọn. Từ khoá tìm ảnh (EN): flat green grass lawn
 image.alt.en: A flat green lawn
 image.alt.vi: Bãi cỏ xanh phẳng
-hint.en: Think where roots and worms live.
-hint.vi: Em nghĩ xem rễ cây và giun sống ở đâu nhé.
-explanation_correct.en: Falling leaves keep feeding this dark top layer.
-explanation_correct.vi: Lá rụng xuống luôn nuôi lớp đất sẫm màu trên cùng này.
-explanation_wrong.en: Topsoil is dark and crumbly, with roots in it.
-explanation_wrong.vi: Đất mặt sẫm màu, tơi xốp, có rễ cây.
+hint.en: Think of the soil you plant seeds in.
+hint.vi: Em nghĩ tới lớp đất mình gieo hạt vào nhé.
+explanation_correct.en: Old leaves rot into humus, so it is dark.
+explanation_correct.vi: Lá cũ mục thành mùn, nên lớp đất này sẫm màu.
+explanation_wrong.en: Topsoil is dark, and it sits on top like icing.
+explanation_wrong.vi: Đất mặt sẫm màu, và nằm trên cùng như lớp kem phủ bánh.
 > DOK 1: nhận ra lớp đất mặt qua vẻ ngoài (ô Đất mặt). Ba ảnh chụp gần, cùng khung vuông, cùng cỡ; nhãn gọi tên lớp, `alt` chỉ tả vẻ ngoài.
 
 #### option q1_topsoil
@@ -361,8 +356,8 @@ image.alt.vi: Đất sẫm màu tơi xốp, có rễ nhỏ
 
 #### option q1_bedrock
 correct: false
-feedback.en: That is solid rock, at the very bottom.
-feedback.vi: Đó là khối đá rắn, nằm dưới cùng.
+feedback.en: That solid rock lies far below the soil.
+feedback.vi: Khối đá rắn đó nằm rất sâu dưới lớp đất.
 label.en: bedrock
 label.vi: đá gốc
 image.brief: [ảnh] Chụp gần một mặt đá gốc xám liền khối, có vài khe nứt thẳng, không có đất phủ (như đá gốc lộ ở chân vách đất hay lòng suối cạn), cùng khung với hai ảnh kia; không có người, không có búa, không có chữ. Câu q4 và từ `bedrock` dùng lại ảnh này. Từ khoá tìm ảnh (EN): bedrock surface close up solid rock
@@ -372,8 +367,8 @@ image.alt.vi: Mặt đá xám sẫm liền khối
 
 #### option q1_broken
 correct: false
-feedback.en: Those are chunks of rock, under the soil.
-feedback.vi: Đó là những mảnh đá, nằm dưới lớp đất.
+feedback.en: Rock chunks lie below the soil, not on top.
+feedback.vi: Mảnh đá nằm bên dưới lớp đất, không nằm trên cùng.
 label.en: broken rock
 label.vi: đá vụn
 image.brief: [ảnh] Chụp gần một mảng đá vụn góc cạnh to nhỏ lẫn ít đất nâu nhạt (đá đang phong hoá), cùng khung với hai ảnh kia; không có cỏ, không có tay, không có chữ. Câu q4 dùng lại ảnh này. Từ khoá tìm ảnh (EN): weathered rock fragments soil close up
@@ -393,19 +388,19 @@ image.alt.vi: Hố đào sâu giữa đồng
 sentence.en: The solid layer at the very bottom is {1}.
 sentence.vi: Lớp rắn chắc nằm dưới cùng là {1}.
 answers: q2_bedrock
-hint.en: Think of rock that has not broken up yet.
-hint.vi: Em nghĩ tới khối đá chưa bị vỡ ra nhé.
-explanation_correct.en: Bedrock goes down deep and is part of the crust.
-explanation_correct.vi: Đá gốc kéo dài xuống sâu, là một phần của vỏ Trái Đất.
-explanation_wrong.en: Bedrock is the solid rock under all the layers.
-explanation_wrong.vi: Đá gốc là khối đá rắn dưới tất cả các lớp.
+hint.en: Think of the last layer you reach when digging.
+hint.vi: Em nghĩ tới lớp cuối cùng mình gặp khi đào nhé.
+explanation_correct.en: Bedrock lies below all layers, so you reach it last.
+explanation_correct.vi: Đá gốc nằm dưới mọi lớp, nên đào tới cuối mới gặp.
+explanation_wrong.en: Soil is soft and loose. Bedrock is whole, hard rock.
+explanation_wrong.vi: Đất mềm và tơi. Đá gốc là khối đá cứng, liền.
 > Câu Từ mới: ô trống là từ core `bedrock`; hai thẻ sai cũng là từ core của bài (cùng loại từ). Câu không có chữ "rock", gốc của "bedrock". Ba thẻ là ba bản làm nổi của hình giấy cắt ô Học (cùng kiểu hình).
 
 #### bank q2_topsoil
 label.en: topsoil
 label.vi: đất mặt
-feedback.en: Topsoil is the dark layer right at the top.
-feedback.vi: Đất mặt là lớp sẫm màu nằm trên cùng.
+feedback.en: Topsoil is dark and on top, not at the bottom.
+feedback.vi: Đất mặt sẫm màu và nằm trên cùng, không ở dưới đáy.
 image.brief: Dùng lại hình `explore_topsoil`.
 image.alt.en: A cut in the ground, the dark top layer
 image.alt.vi: Vách đất, tô rõ lớp sẫm màu trên cùng
@@ -414,14 +409,14 @@ image.alt.vi: Vách đất, tô rõ lớp sẫm màu trên cùng
 label.en: bedrock
 label.vi: đá gốc
 image.brief: Dùng lại hình `explore_bedrock`.
-image.alt.en: A cut in the ground, the solid rock at the bottom
+image.alt.en: A cut in the ground, solid rock at the bottom
 image.alt.vi: Vách đất, tô rõ khối đá rắn dưới cùng
 
 #### bank q2_subsoil
 label.en: subsoil
 label.vi: lớp đất dưới
-feedback.en: Subsoil is soft soil, above the rock.
-feedback.vi: Lớp đất dưới vẫn là đất, nằm trên đá.
+feedback.en: Subsoil is soil, not rock, and lies higher up.
+feedback.vi: Lớp đất dưới vẫn là đất, không phải đá, và nằm cao hơn.
 image.brief: Dùng lại hình `explore_subsoil`.
 image.alt.en: A cut in the ground, the paler soil layer
 image.alt.vi: Vách đất, tô rõ lớp đất nhạt màu
@@ -440,8 +435,8 @@ image.alt.en: A hill cut open beside a road
 image.alt.vi: Quả đồi bị xẻ bên đường
 hint.en: Think where living things can dig and grow.
 hint.vi: Em nghĩ xem sinh vật đào hang, mọc rễ ở đâu nhé.
-explanation_correct.en: Topsoil is full of life, roots and humus.
-explanation_correct.vi: Lớp đất mặt đầy sự sống, rễ cây và mùn.
+explanation_correct.en: Topsoil has humus, so roots and worms live there.
+explanation_correct.vi: Đất mặt có mùn, nên rễ cây và giun sống ở đó.
 explanation_wrong.en: Worms and roots live in the topsoil, not in rock.
 explanation_wrong.vi: Giun và rễ cây sống trong đất mặt, không ở trong đá.
 > DOK 2: ghép bài mười (sự sống trong đất) với ô Đất mặt. Mỏ đá có sức hút vì cũng là nơi đào sâu xuống đất, nhưng ở đó là đá rắn. Ba ảnh chụp; hai đáp án đúng.
@@ -464,8 +459,8 @@ image.alt.vi: Rễ cây len trong đất
 
 #### option q3_solid_rock
 correct: false
-feedback.en: Solid rock lies far below, under the soil.
-feedback.vi: Đá rắn liền nằm sâu bên dưới lớp đất.
+feedback.en: Solid rock is hard, so roots cannot grow in it.
+feedback.vi: Đá rắn liền rất cứng, nên rễ cây không mọc được trong đó.
 label.en: solid rock
 label.vi: đá rắn liền
 image.brief: Dùng lại hình `quarry` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): open pit stone quarry terraces
@@ -483,10 +478,10 @@ image.brief: [ảnh] Nhìn từ miệng xuống một hố đào tròn sâu (h�
 image.alt.en: Looking down into a deep, round dug hole
 image.alt.vi: Nhìn xuống một hố đào tròn, sâu
 answer: q4_topsoil, q4_subsoil, q4_broken, q4_bedrock
-hint.en: Start with the layer where roots grow.
-hint.vi: Em bắt đầu từ lớp có rễ cây mọc nhé.
-explanation_correct.en: Dig a deep hole, and you pass all four.
-explanation_correct.vi: Đào một hố thật sâu là đi qua cả bốn lớp.
+hint.en: Picture digging a hole in your garden.
+hint.vi: Em hình dung mình đào một cái hố trong vườn nhé.
+explanation_correct.en: You dig down, so you meet the top layer first.
+explanation_correct.vi: Em đào xuống, nên gặp lớp trên cùng trước tiên.
 > 22/11: `explanation_correct` đổi "well" · "giếng" thành "hole" · "hố" cho khớp hình câu hỏi `q4` là hố đào tròn (ảnh gốc từ món khay cũ `tray_well`). Chạy lại `tts` cho hai chuỗi.
 explanation_wrong.en: Topsoil, subsoil, broken rock, then bedrock at the bottom.
 explanation_wrong.vi: Đất mặt, lớp đất dưới, đá vụn, rồi đá gốc dưới cùng.
@@ -588,14 +583,14 @@ answer: false
 image.brief: Dùng lại hình `q6` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): vegetable garden beds village Vietnam
 image.alt.en: A vegetable garden
 image.alt.vi: Góc vườn rau
-hint.en: Think of a road cut or a worn riverbank.
-hint.vi: Em nghĩ tới vách đất ven đường hay bờ sông lở nhé.
-explanation_correct.en: Dig deep enough, and you reach broken rock, then bedrock.
-explanation_correct.vi: Đào đủ sâu, em sẽ gặp đá vụn, rồi tới đá gốc.
-explanation_wrong.en: Soil is only a thin layer on top of rock.
-explanation_wrong.vi: Đất chỉ là một lớp mỏng phủ trên đá.
-feedback_true.en: Deep down, the soil ends and rock begins.
-feedback_true.vi: Xuống đủ sâu, hết đất là tới đá.
+hint.en: Think of icing on a cake.
+hint.vi: Em nghĩ tới lớp kem phủ trên bánh nhé.
+explanation_correct.en: Soil is thin, so deeper down you reach rock.
+explanation_correct.vi: Đất chỉ là lớp mỏng, nên đào sâu hơn em sẽ gặp đá.
+explanation_wrong.en: Soil is a thin top layer. Rock lies below it.
+explanation_wrong.vi: Đất là lớp mỏng trên cùng. Đá nằm bên dưới nó.
+feedback_true.en: Soil is thin, so deep down rock begins.
+feedback_true.vi: Đất chỉ là lớp mỏng, nên xuống sâu là tới đá.
 > DOK 3: bé áp ý chính ba vào một nơi mới (vườn nhà mình, chỉ thấy mặt đất) bằng bằng chứng đã thấy ở kệ Chơi (nơi đất bị cắt ra đều có đá ở dưới). Lời Na mười từ; cả màn khoảng mười bảy từ EN. Đáp án Sai; `explanation_correct` đứng một mình được.
 > Hình là tình huống (vườn rau, chỉ thấy mặt đất), không phải bằng chứng.
 
@@ -640,8 +635,8 @@ id: 029bb8f1-d3ca-4f34-996d-e26239e19cb4
 tier: extra
 term.en: layer
 term.vi: lớp
-example.en: A road cut shows many layers.
-example.vi: Vách đất ven đường cho thấy nhiều lớp.
+example.en: A cut hillside shows many layers.
+example.vi: Một vách đồi bị xẻ cho thấy nhiều lớp.
 image.brief: Dùng lại hình `q3`. Từ khoá tìm ảnh (EN): road cut rock layers hillside
 image.alt.en: A hill cut open beside a road
 image.alt.vi: Quả đồi bị xẻ bên đường

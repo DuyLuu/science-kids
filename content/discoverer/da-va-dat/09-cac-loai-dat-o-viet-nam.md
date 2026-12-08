@@ -22,13 +22,16 @@ vi: Em so sánh được các loại đất khác nhau.
 > Oak lesson 12 (`different-types-of-soils-non-statutory`). Bốn loại đất của Oak (đất cát, đất bùn, đất sét, đất thịt): đất cát, đất sét ở ô một (ý chính một); phù sa (gần với đất bùn của Oak) ở ô hai; đất thịt là từ đọc thêm. Bài sửa `all_soil_is_same` ở ý chính ba, bốn ô Học, kệ Chơi và câu q6 (gắn key, Na nói đúng). Nối *Bề mặt Trái Đất* bài 4 (đất đỏ từ đá núi lửa) ở câu w3 và ô Đất đỏ, không dạy lại núi lửa.
 
 ## Ý chính
-1.en: Sandy soil has big grains. Clay soil has tiny grains.
-1.vi: Đất cát có hạt to. Đất sét có hạt rất nhỏ.
-2.en: Rivers make alluvial soil. Old lava rock makes red soil.
-2.vi: Sông bồi nên đất phù sa. Đá dung nham xưa tạo nên đất đỏ.
+1.en: Sand has big grains. Clay has tiny grains.
+1.vi: Cát có hạt to. Đất sét có hạt rất nhỏ.
+2.en: Silt from rivers and crumbled lava both make soil.
+2.vi: Bùn mịn do sông bồi và đá dung nham vỡ vụn đều tạo nên đất.
 3.en: Each kind of soil has its own colour and grains.
 3.vi: Mỗi loại đất có màu và cỡ hạt riêng.
 > SK-063: ý một, hai viết lại (bỏ "để trồng lúa", "hợp để trồng cà phê"); ý ba là ý một cũ, viết thành câu khái quát. Ba ý đi từ điều sờ được (hạt to, hạt nhỏ), tới hai loại đất có nguồn gốc rõ (sông bồi, đá núi lửa), tới điều rút ra (đất nào cũng có màu, cỡ hạt riêng).
+> SK-140 (08/12): ý một, hai viết lại để không chứa thuật ngữ làm phần chính (K8: bản cũ "Rivers make alluvial soil. Old lava rock makes red soil." có hai thuật ngữ trong một ý, tên đứng cùng lúc với lời tả). Ghép ý chính (đếm tay, nhãn + câu chính của ô): ý một ↔ ô một (sand, clay, big, tiny, grains); ý hai ↔ ô hai (silt, rivers, soil, make; ô ba chung crumbled, lava, soil, ít hơn một từ); ý ba ↔ ô bốn (each, kind, soil, own, colour, grains). Dự kiến `KeyPointPicturesTests` `cac-loai-dat-o-viet-nam` [1, 2, 4] (hiện giữ [1, 2, 3]; ô ba không ghép).
+> K1–K16 (SK-140, 08/12): K1 ô một mở bằng cát, đất sét đã quen (bài tám); ô hai mở bằng "Silt" (từ bài tám), ô ba bằng "Old lava rock" (bài *Núi lửa*), ô bốn bằng "Each kind of soil". K2 mỗi ô một ý. K3 ba tên (sandy soil, alluvial soil, red soil) đứng sau lời tả hay nhãn ô có câu chính tả bằng lời thường. K4 cát như hạt đường, đất sét như bột mì; phù sa như bùn còn lại sau lũ; màu đỏ như gỉ trên cây đinh cũ; rễ cỏ mục như lá mục bài tám. K5 trục có; ô hai có "What do floods leave on fields?" (EN, VI); ô cuối "each kind of soil has its own colour and grains" trả lời. K6 câu chính ≤ 10 từ, ví dụ ≤ 8. K8 ba ý không thuật ngữ. K9 ý ≤ 2 câu, mỗi câu ≤ 10 từ. K14 tay = 3 (sandy soil, alluvial soil, red soil); bỏ `loam`, `texture` (từ vựng đọc thêm), "delta" đổi thành "plain" ở chữ EN, "black soil" đổi thành "dark soil" (tên màu, không là thuật ngữ). K15 ≤ 3 ví dụ mỗi ô (ví dụ Việt Nam không tính, G5). K16 không số.
+> Soát K5, K8, K10, K13: K5 đạt. K8 đạt (ý hai che "silt", "lava" vẫn còn: thứ sông để lại và đá vỡ cùng tạo đất). K10 đạt: w1 ← bài tám; q1 ← ô bốn ví dụ một, ba; q2 ← ô hai ví dụ một, hai; q3 ← ô hai ví dụ ba, bốn ("plains"); q4 ← ô bốn ví dụ một, hai; q5 ← ô một ví dụ một + ô ba ví dụ bốn ("fine grains"); q6 ← ô một ví dụ hai ("rough, wide gaps, water drains fast"; vòng 3 08/12 thêm "water drains fast", trước đó ô không nói nước thoát) + bài tám ô Khe hở. Nợ nhẹ: ý chính 2 gộp hai nguồn (K9), giữ vì ghép [1,2,4]. K13 đạt: giải thích có "so" hay so sánh.
 > [CẦN KIỂM] Đất phù sa ở các đồng bằng sông lớn (sông Nin, sông Mê Kông, sông Hồng); đất đỏ ba-dan hình thành từ đá ba-dan phong hoá (Tây Nguyên; một số vùng ở Bra-xin, Ấn Độ); đất cát ở sa mạc và ven biển; đất đen ở các đồng cỏ lớn. "Ba-dan" hay "bazan" (bảng Tên gọi).
 
 ## Khởi động
@@ -47,21 +50,21 @@ recall_from.kind: lesson
 recall_from.lesson: da-va-dat/dat-gom-nhung-gi
 prompt.en: In a jar of water, what sinks to the bottom?
 prompt.vi: Trong lọ nước, thứ gì chìm xuống đáy?
-image.brief: Dùng lại hình `prediction` ở bài `da-va-dat/dat-gom-nhung-gi`.
+image.brief: Dùng lại hình `q1` ở bài `da-va-dat/dat-gom-nhung-gi` (lọ vừa lắc; SK-140: trước là `prediction`, hình đã chuyển chủ sang `q1` của bài tám).
 image.alt.en: A jar of muddy water, just shaken
 image.alt.vi: Lọ nước đục vừa lắc xong
 hint.en: Remember the Jar test picture in the last lesson.
 hint.vi: Em nhớ lại ô Lọ đất lắng ở bài trước nhé.
-explanation_correct.en: The heaviest bits always settle at the bottom first.
-explanation_correct.vi: Hạt nặng luôn lắng xuống đáy trước tiên.
+explanation_correct.en: Stones are big and heavy, so they sink first.
+explanation_correct.vi: Sỏi to và nặng, nên chìm xuống trước.
 explanation_wrong.en: Small stones are heavy, so they sink first.
 explanation_wrong.vi: Sỏi nhỏ nặng nên chìm xuống trước.
-> Bài tám dạy ý này ở ô Lọ đất lắng và câu q4. Hình câu hỏi là lọ vừa lắc, chưa thấy lớp (hình `explore_jar` vẽ sỏi dưới đáy, tức là cho thấy đáp án).
+> Bài tám dạy ý này ở ô Lọ đất lắng (ví dụ ba "big, heavy bits sink") và câu q4. Hình câu hỏi là lọ vừa lắc, chưa thấy lớp (hình `explore_jar` vẽ sỏi dưới đáy, tức là cho thấy đáp án). Đếm từ EN: hint 9, correct 8, wrong 8.
 
 #### option w1_clay
 correct: false
-feedback.en: Clay bits are tiny, so they settle slowly.
-feedback.vi: Hạt sét rất nhỏ nên lắng rất chậm.
+feedback.en: Clay bits are tiny, so they settle last.
+feedback.vi: Hạt sét rất nhỏ nên lắng sau cùng.
 label.en: clay
 label.vi: đất sét
 image.brief: Dùng lại hình `clay` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): lump of wet clay soil
@@ -78,8 +81,8 @@ image.alt.vi: Một đống sỏi nhỏ
 
 #### option w1_leaves
 correct: false
-feedback.en: Rotting leaves are light and float on top.
-feedback.vi: Lá mục nhẹ, nổi lên trên mặt nước.
+feedback.en: Leaves are light, so they float on top.
+feedback.vi: Lá nhẹ, nên nổi lên trên mặt nước.
 label.en: rotting leaves
 label.vi: lá mục
 image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
@@ -101,12 +104,12 @@ image.alt.vi: Nắm đất vườn trong lòng bàn tay
 answer: false
 hint.en: Remember everything that was in the jar.
 hint.vi: Em nhớ lại mọi thứ có trong lọ đất lắng nhé.
-explanation_correct.en: Soil also has organic matter, air and water.
-explanation_correct.vi: Đất còn có chất hữu cơ, không khí và nước.
-explanation_wrong.en: Soil has rock bits, organic matter, air and water.
-explanation_wrong.vi: Đất có mảnh đá, chất hữu cơ, không khí và nước.
-feedback_true.en: In the jar, bits of leaf floated on top.
-feedback_true.vi: Trong lọ, vụn lá còn nổi lên trên.
+explanation_correct.en: Leaf bits float, so soil is not all rock.
+explanation_correct.vi: Vụn lá nổi lên, nên đất không chỉ có đá.
+explanation_wrong.en: Soil is more than rock: it holds rotted plants, too.
+explanation_wrong.vi: Đất không chỉ có đá, mà còn có cả cây cối đã mục.
+feedback_true.en: In the jar, leaf bits floated on top.
+feedback_true.vi: Trong lọ, vụn lá nổi lên trên.
 > Câu `true_false` dùng đúng chữ EN ở bảng Khởi động và bảng Đúng/Sai (Sai). Gợi ý không gọi tên ô Chất hữu cơ (đó là phản ví dụ).
 
 ### w3
@@ -116,24 +119,24 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: be-mat-trai-dat/nui-lua
-prompt.en: Which soil comes from old volcano rock?
+prompt.en: Which soil comes from old lava rock?
 prompt.vi: Loại đất nào có từ đá núi lửa xưa?
 image.brief: Dùng lại hình `q1` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano cone quiet landscape
 image.alt.en: A quiet volcano
 image.alt.vi: Núi lửa đang yên lặng
 hint.en: Remember the volcano lesson about Earth.
 hint.vi: Em nhớ lại bài Núi lửa nhé.
-explanation_correct.en: Old lava rock slowly crumbled into this red soil.
-explanation_correct.vi: Đá dung nham xưa vỡ vụn dần thành đất đỏ.
-explanation_wrong.en: Red soil formed from old volcano rock.
-explanation_wrong.vi: Đất đỏ có từ đá núi lửa xưa.
+explanation_correct.en: Old lava rock crumbled, so we get red soil.
+explanation_correct.vi: Đá dung nham xưa vỡ vụn, nên có đất đỏ.
+explanation_wrong.en: Lava rock crumbled over time, so red soil formed.
+explanation_wrong.vi: Đá dung nham vỡ vụn qua thời gian, nên có đất đỏ.
 > Ôn món ví dụ "red soil from lava rock" · "đất đỏ ba-dan từ đá dung nham" của ô "Núi lửa đã tắt" (trước 22/11 là "Ở Việt Nam") bài *Núi lửa*. Hình câu hỏi là núi lửa đang yên lặng, không thấy đất đỏ. Ba lựa chọn là ba ảnh mặt đất chụp gần; nhãn "rice field soil" · "đất ruộng lúa" giữ như bảng Khởi động.
 > [CẦN KIỂM] Đất đỏ ba-dan do đá dung nham núi lửa thời xưa nguội lại rồi phong hoá mà thành.
 
 #### option w3_sandy
 correct: false
-feedback.en: Sandy soil forms from sand by the sea.
-feedback.vi: Đất cát có từ cát ven biển.
+feedback.en: Sandy soil has big grains, not crumbled lava.
+feedback.vi: Đất cát có hạt to, không phải dung nham vỡ vụn.
 label.en: sandy soil
 label.vi: đất cát
 image.brief: Dùng lại hình `sandy_soil`. Từ khoá tìm ảnh (EN): sandy soil close up coast grains
@@ -143,8 +146,8 @@ image.alt.vi: Đất nhạt màu, hạt to
 
 #### option w3_rice
 correct: false
-feedback.en: Rice field soil is silt left by rivers.
-feedback.vi: Đất ruộng lúa là bùn mịn do sông bồi.
+feedback.en: Rivers left silt here, not lava.
+feedback.vi: Ở đây sông bồi bùn mịn, không phải dung nham.
 label.en: rice field soil
 label.vi: đất ruộng lúa
 image.brief: Dùng lại hình `alluvial_soil`. Từ khoá tìm ảnh (EN): alluvial soil field close up Mekong Delta
@@ -162,15 +165,18 @@ image.alt.vi: Mặt ruộng màu đỏ sẫm
 
 ## Học
 
-> Bốn ô (SK-063): đất cát và đất sét (ý chính một); đất phù sa; đất đỏ (ý chính hai); đất đen ở đồng cỏ (ví dụ thế giới, G5; cùng ý chính ba). Mỗi ô có ví dụ ở nhiều nơi trên thế giới; ví dụ Việt Nam đứng cạnh, không đứng một mình.
-> Ô Đất cát và đất sét không nói "mau khô", "nước chảy qua nhanh": câu q6 để bé tự suy ra từ "khe hở rộng" (bài tám: nước đi vào khe hở), bài mười một tự tìm ra tốc độ nước thấm.
+> Câu hỏi trục: How do soils differ from place to place? · Đất ở mỗi nơi khác nhau thế nào?
+
+> Bốn ô (SK-063; SK-140 viết lại chữ, thứ tự ô, khoá, ảnh giữ): cát và đất sét (ý chính một); đất phù sa (ý chính hai); đất đỏ (cùng ý chính hai: ô ba không có ý ghép riêng); đất sẫm màu ở đồng cỏ (ví dụ thế giới, G5; ý chính ba, ô cuối trả lời câu hỏi trục). Mỗi ô có ví dụ ở nhiều nơi trên thế giới; ví dụ Việt Nam đứng cạnh, không đứng một mình.
+> Ô Cát và sét nói "khe hở rộng, nước thoát nhanh" (vòng 3, 08/12); "mau khô" ở q6 bé suy một bước từ "nước thoát nhanh"; bài mười một tự tìm ra tốc độ nước thấm.
+> SK-140: ô cuối đổi tên EN từ "Black soil" thành "Dark soil" (VI "Đất đen" thành "Đất sẫm màu"; tên màu, không là loại đất gọi tên, K14); mọi chữ EN "black soil" trong bài đổi theo. Khoá `explore_black` giữ.
 > SK-063: bỏ ô "Feel and look" · "Sờ và nhìn" (ý "đất cát sờ thấy ráp" chuyển vào ô một). Câu an toàn "đeo găng tay, rửa tay" bỏ khỏi ô Học (G3; mục An toàn ở `_topic.md` vẫn giữ cho bố mẹ, bài tám, mười một đã có).
 > Không dùng bản đồ đất (`_topic.md`, Quy ước hình mục bảy): vùng đất nói bằng ảnh cảnh và tên vùng.
 
 ### explore
 id: 16f70e62-dc55-46a7-94c3-b6032533a2bc
 type: explore_groups
-version: 2
+version: 4
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -179,21 +185,20 @@ complete_when: all_seen
 label.en: Sand and clay
 label.vi: Cát và sét
 color: vang_hoe
-sentence.en: Sandy soil has big grains. Clay soil has tiny grains.
-sentence.vi: Đất cát có hạt to. Đất sét có hạt rất nhỏ.
+sentence.en: Sand has big grains. Clay has tiny grains.
+sentence.vi: Cát có hạt to. Đất sét có hạt rất nhỏ.
 image.brief: [sơ đồ ghép ảnh] Hai hình vẽ đặt cạnh nhau trên nền kem, cùng cỡ: bên trái là nắm đất vàng nhạt hạt to `q4_pale`, bên phải là khối đất sét dẻo `clay` ở bài `da-va-dat/dat-gom-nhung-gi`; không có chữ, không có mũi tên.
 image.alt.en: Pale sandy soil next to a lump of clay
 image.alt.vi: Đất cát nhạt màu bên cạnh khối đất sét
-examples.1.en: sand: big grains, wide gaps
-examples.1.vi: đất cát: hạt to, khe hở rộng
-examples.2.en: sand feels rough
-examples.2.vi: đất cát sờ thấy ráp
-examples.3.en: wet clay feels smooth and sticky
-examples.3.vi: đất sét ướt sờ thấy mịn và dính
-examples.4.en: sandy soil in deserts and on coasts
-examples.4.vi: đất cát ở sa mạc và ven biển
-> SK-063: ô đổi từ "Sandy soil" · "Đất cát" (ảnh `sandy_soil`) sang "Sand and clay" · "Cát và sét" (tên bài có "sét"); giữ key. Ảnh `sandy_soil` vẫn là hình gốc của từ `sandy_soil` và lựa chọn câu w3. Ví dụ bốn thay ví dụ "ven biển miền Trung" (G5); rừng phi lao ven biển Việt Nam còn ở kệ Chơi. [Nghe thử] ví dụ một, ba có dấu hai chấm, dấu phẩy.
-> [CẦN KIỂM] Hạt cát to, khe hở lớn; hạt sét rất nhỏ, ướt thì dính; đất cát ở sa mạc và ven biển.
+examples.1.en: sand is like sugar; clay is like flour
+examples.1.vi: cát giống hạt đường; đất sét giống bột mì
+examples.2.en: lots of sand: rough, wide gaps, water drains fast
+examples.2.vi: nhiều cát thì sờ ráp, khe hở rộng, nước thoát nhanh
+examples.3.en: this is sandy soil, in deserts and on coasts
+examples.3.vi: đó là đất cát, gặp ở sa mạc và ven biển
+> SK-140 vòng 3 (08/12, tester K10): ví dụ hai thêm "water drains fast" (9 từ) để q6 ("dries fast", "drain") có chỗ dựa trong ô; ô vẫn 3 ví dụ; `version` explore 3 → 4. Câu K3 ở ví dụ ba giữ (tả "rough, wide gaps" trước, tên sau).
+> SK-063: ô đổi từ "Sandy soil" · "Đất cát" (ảnh `sandy_soil`) sang "Sand and clay" · "Cát và sét" (tên bài có "sét"); giữ key. Ảnh `sandy_soil` vẫn là hình gốc của từ `sandy_soil` và lựa chọn câu w3. Ví dụ bốn thay ví dụ "ven biển miền Trung" (G5); rừng phi lao ven biển Việt Nam còn ở kệ Chơi.
+> SK-140: câu chính chỉ nói cát, đất sét (đã quen, K1); tên "sandy soil" đứng sau lời tả ở ví dụ ba (K3: "lots of sand: rough, with wide gaps", rồi "this is sandy soil"). Ví dụ một là so sánh K4 (cát như đường, sét như bột mì: đúng ở điểm to nhỏ; hạt sét còn nhỏ hơn hạt bột mì nhiều). Ví dụ hai gom "ráp" và "khe hở rộng" (bài tám: nước đi vào khe hở) cho câu q6; ví dụ ba thêm nơi trên thế giới (sa mạc, ven biển; câu q1). Ô có ba ví dụ. Bỏ "wet clay feels smooth and sticky" (không câu Quiz nào hỏi). [CẦN KIỂM] Hạt cát to, khe hở lớn; hạt sét rất nhỏ (nhỏ hơn bột mì); cát giống đường, sét giống bột mì (so sánh cỡ hạt); đất cát ở sa mạc và ven biển.
 
 #### group explore_alluvial
 label.en: Alluvial soil
@@ -204,23 +209,24 @@ sentence.vi: Bùn mịn do sông bồi lại tạo nên đất phù sa mềm.
 image.brief: Dùng lại hình `explore_erosion` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Từ khoá tìm ảnh (EN): muddy river eroded riverbank
 image.alt.en: A river with a worn bank
 image.alt.vi: Dòng sông có bờ bị lở
-examples.1.en: along the Nile in Egypt
-examples.1.vi: dọc sông Nin ở Ai Cập
-examples.2.en: in the Mekong and Red River deltas
-examples.2.vi: ở đồng bằng sông Cửu Long, sông Hồng
-examples.3.en: grey-brown, with fine grains
-examples.3.vi: màu nâu xám, hạt mịn
-examples.4.en: a new layer after each flood
-examples.4.vi: mỗi mùa lũ thêm một lớp mới
-> SK-063 (G5): ví dụ một là ví dụ thế giới; hai đồng bằng Việt Nam gộp vào ví dụ hai; ví dụ "lúa và cây ăn trái" bỏ (công dụng). Hình giữ (dòng sông có bờ lở của bài sáu). Discoverer #10 bài 3 (*Sông bồi đất*) sẽ dạy châu thổ hình thành ra sao; ô này chỉ gọi tên loại đất.
-> [CẦN KIỂM] Màu đất phù sa (nâu xám); sông Nin bồi phù sa mỗi mùa lũ (trước khi có đập lớn); "mỗi mùa lũ thêm một lớp mới" là giản lược.
+examples.1.en: What do floods leave on fields?
+examples.1.vi: Lũ để lại gì trên đồng ruộng?
+examples.2.en: fine grey-brown silt, like mud after a flood
+examples.2.vi: bùn mịn màu nâu xám, như bùn còn lại sau lũ
+examples.3.en: along the Nile in Egypt
+examples.3.vi: dọc sông Nin ở Ai Cập
+examples.4.en: on the Mekong and Red River plains
+examples.4.vi: ở đồng bằng sông Cửu Long, sông Hồng
+> SK-063 (G5): ví dụ ba là ví dụ thế giới; hai đồng bằng Việt Nam ở ví dụ bốn (G5, không tính vào ba ví dụ); ví dụ "lúa và cây ăn trái" bỏ (công dụng). Hình giữ (dòng sông có bờ lở của bài sáu). Discoverer #10 bài 3 (*Sông bồi đất*) sẽ dạy châu thổ hình thành ra sao; ô này chỉ gọi tên loại đất.
+> SK-140: ví dụ một là câu hỏi dẫn (K5, EN và VI); ví dụ hai là so sánh K4 (bùn sau lũ, nơi bé từng thấy); chữ EN "deltas" đổi thành "plains" (K14: "delta" là thuật ngữ bài *Sông bồi đất* mới dạy, VI "đồng bằng" giữ). Bỏ "a new layer after each flood" (thêm sự kiện, K15).
+> [CẦN KIỂM] Màu đất phù sa (nâu xám); lũ để lại bùn mịn trên đồng ruộng; sông Nin bồi phù sa mỗi mùa lũ (trước khi có đập lớn).
 
 #### group explore_red
 label.en: Red soil
 label.vi: Đất đỏ ba-dan
 color: do_son
-sentence.en: Old volcano rock slowly broke down into red soil.
-sentence.vi: Đá núi lửa xưa vỡ vụn dần thành đất đỏ ba-dan.
+sentence.en: Old lava rock slowly crumbled into red soil.
+sentence.vi: Đá dung nham xưa vỡ vụn dần thành đất đỏ ba-dan.
 image.brief: Dùng lại hình `tray_red_soil` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
 image.alt.en: Red soil in a field
 image.alt.vi: Đất đỏ trên ruộng
@@ -228,27 +234,31 @@ examples.1.en: the Central Highlands of Vietnam
 examples.1.vi: Tây Nguyên ở Việt Nam
 examples.2.en: parts of Brazil and India
 examples.2.vi: một số vùng ở Bra-xin và Ấn Độ
-examples.3.en: red and crumbly
-examples.3.vi: màu đỏ, tơi xốp
+examples.3.en: red like rust on an old nail
+examples.3.vi: đỏ như gỉ trên chiếc đinh cũ
+examples.4.en: small, fine grains that crumble
+examples.4.vi: hạt nhỏ mịn, dễ vỡ tơi
 > SK-063 (G5): thêm ví dụ hai; bỏ ví dụ "cà phê, hồ tiêu và cao su" (công dụng). Ảnh gốc chụp ở Bra-xin (ghi chú SK-033 ở *Núi lửa*), nay khớp ví dụ hai.
+> SK-140: câu chính đổi "volcano rock … broke down" thành "lava rock … crumbled" (chữ bài *Núi lửa* và các câu Quiz). Ví dụ ba là so sánh K4 (màu đỏ do sắt gỉ, khớp thẻ thưởng); ví dụ bốn nói hạt nhỏ (câu q5 so cỡ hạt đất cát với đất đỏ, K10). Ô có ba ví dụ thế giới và Việt Nam, Việt Nam đứng cạnh (G5): ví dụ một không tính, ba ví dụ còn lại tính.
 > [CẦN KIỂM] Đất đỏ từ đá ba-dan có ở Tây Nguyên, ở vùng nam Bra-xin và cao nguyên Đê-can (Ấn Độ); đất đỏ ba-dan tơi xốp.
 
 #### group explore_black
-label.en: Black soil
-label.vi: Đất đen
+label.en: Dark soil
+label.vi: Đất sẫm màu
 color: gi_dong
-sentence.en: Big grasslands often have dark soil, full of rotted roots.
-sentence.vi: Những đồng cỏ lớn thường có đất sẫm màu, nhiều rễ cỏ mục.
+sentence.en: Each kind of soil has its own colour and grains.
+sentence.vi: Mỗi loại đất có màu và cỡ hạt riêng.
 image.brief: [ảnh] Một cánh đồng cỏ rộng tới chân trời, phía trước là một dải đất vừa cày lật lên màu đen sẫm, tơi; ưu tiên ảnh USDA NRCS hay Commons CC0 (đồng cỏ Bắc Mỹ hay Trung Á); không có người, máy cày có chữ, nhà, không có chữ. Từ khoá tìm ảnh (EN): black soil ploughed field grassland chernozem
 image.alt.en: A field of dark, ploughed soil
-image.alt.vi: Cánh đồng đất đen vừa cày
-examples.1.en: wide grasslands in America and Asia
-examples.1.vi: những đồng cỏ rộng ở châu Mỹ, châu Á
-examples.2.en: dark, almost black
-examples.2.vi: sẫm màu, gần như đen
-examples.3.en: soft and crumbly
-examples.3.vi: mềm và tơi xốp
+image.alt.vi: Cánh đồng đất sẫm màu vừa cày
+examples.1.en: grassland soil is dark and crumbly
+examples.1.vi: đất đồng cỏ sẫm màu và tơi xốp
+examples.2.en: grass roots rot into organic matter
+examples.2.vi: rễ cỏ mục thành chất hữu cơ
+examples.3.en: wide grasslands in America and Asia
+examples.3.vi: những đồng cỏ rộng ở châu Mỹ, châu Á
 > SK-063 (G5, bản rà 20/11 mục 8.4): ví dụ thế giới mới "đất đen đồng cỏ". Câu nói "rễ cỏ mục", chưa dùng chữ "mùn" (từ của bài mười). Không nêu tên nước (tránh nơi đang có xung đột); chỉ nói châu lục.
+> SK-140: ô cuối trả lời câu hỏi trục "how do soils differ?": câu chính nay là điều rút ra (mỗi loại đất có màu và cỡ hạt riêng), ba ví dụ nói đất đồng cỏ (sẫm màu, nguồn gốc từ rễ cỏ mục nối với chất hữu cơ bài tám, nơi có đất ấy). Tên ô, VI "Đất đen" đổi thành "Đất sẫm màu" (K14). Câu chính cũ "Big grasslands often have dark soil, full of rotted roots." chuyển vào ví dụ một, hai.
 > [CẦN KIỂM] Đất đen (đất đồng cỏ, như đất chéc-nô-dôm) có lớp trên dày, sẫm màu vì nhiều rễ cỏ mục thành chất hữu cơ; có nhiều ở đồng cỏ Bắc Mỹ, Trung Á, Đông Âu.
 > Ảnh thật (designer 22/11, SK-063): cánh đồng đất đen vừa cày tới chân trời, giữa có một dải cỏ (chụp ở Đức, màn hình không ghi nơi); không phải đồng cỏ có dải đất cày. Giữ ảnh cho ô (ô nói về màu đất), `alt` sửa theo ảnh; brief chỉ bỏ câu "câu q1 dùng lại". Câu ô và ví dụ không đổi.
 
@@ -307,7 +317,7 @@ image.alt.vi: Đất cát hạt to
 > `alt` hai giỏ chép đúng gốc `q4_red`, `sandy_soil`. Ba tên giỏ giữ như ô Học và nhóm khay cũ.
 
 #### item tray_rice
-label.en: Delta rice fields
+label.en: Rice fields on a plain
 label.vi: Ruộng lúa đồng bằng
 group: tray_alluvial_group
 image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
@@ -370,6 +380,7 @@ feedback.en: Are the grains here big or tiny?
 feedback.vi: Hạt đất ở đây to hay rất nhỏ?
 > SK-063 (G5): món mới thay ruộng dưa hấu (đất cát sa mạc, bản rà 20/11 mục 8.4).
 > `feedback` sáu thẻ bảy tới mười từ EN, hỏi điều thấy được ở nơi đó (sông bồi, màu đất, cỡ hạt), không gọi tên giỏ.
+> SK-140: nhãn EN thẻ "Delta rice fields" đổi thành "Rice fields on a plain" (K14: "delta"; VI "đồng bằng" giữ). **Chạy lại `tts` EN** cho nhãn này. Chữ Chơi còn lại giữ.
 
 ## Quiz
 
@@ -382,24 +393,24 @@ id: 28dc2391-1210-4b13-a5bd-02376035d331
 format: single_choice
 version: 2
 dok: 1
-prompt.en: Where do you often find black soil?
-prompt.vi: Em thường gặp đất đen ở đâu?
-image.brief: Dùng lại hình `texture`.
+prompt.en: Where do you often find dark soil?
+prompt.vi: Em thường gặp đất sẫm màu ở đâu?
+image.brief: [hình vẽ] Bàn tay đeo găng làm vườn xoa một nhúm đất giữa ngón cái và ngón trỏ, vài hạt đất rơi xuống, vẽ gần; nền kem trơn; không thấy mặt, không có chữ. SK-140: hình gốc chuyển từ khối từ vựng `texture` (bỏ khỏi bài, K14) xuống đây. Designer chuyển mục chọn ảnh `texture` sang `q1`.
 image.alt.en: Gloved fingers rubbing a pinch of soil
 image.alt.vi: Ngón tay đeo găng xoa một nhúm đất
-hint.en: Think where grass grows thick year after year.
-hint.vi: Em nghĩ xem cỏ mọc dày năm này qua năm khác ở đâu nhé.
-explanation_correct.en: Grass roots rot and make grassland soil dark.
-explanation_correct.vi: Rễ cỏ mục đi làm đất đồng cỏ sẫm màu.
-explanation_wrong.en: Wide grasslands often have dark, black soil.
-explanation_wrong.vi: Những đồng cỏ rộng thường có đất đen sẫm màu.
-> DOK 1: nhớ lại ô Đất đen ("Big grasslands often have dark soil"). Hình câu hỏi là ngón tay xoa đất (hình vẽ của từ `texture`), không cho thấy nơi nào. Lựa chọn đúng là ảnh đồng cỏ của câu q4 (thấy cỏ, không thấy đất); hai lựa chọn sai là hai món kệ Chơi nhóm đất cát. Ba ảnh cùng là ảnh cảnh chụp rộng. Gợi ý không gọi tên ô "Black soil" (tên ô trùng chữ của câu hỏi).
+hint.en: Think where lots of roots rot, year after year.
+hint.vi: Em nghĩ xem ở đâu có nhiều rễ cây mục đi, năm này qua năm khác nhé.
+explanation_correct.en: Grass roots rot, so grassland soil turns dark.
+explanation_correct.vi: Rễ cỏ mục đi, nên đất đồng cỏ sẫm màu.
+explanation_wrong.en: Grass roots rot there, so the soil is dark.
+explanation_wrong.vi: Ở đó rễ cỏ mục đi, nên đất sẫm màu.
+> DOK 1: nhớ lại ô Đất sẫm màu (ví dụ một, ba: "grassland soil is dark and crumbly", "wide grasslands in America and Asia"; ví dụ ba ô Cát và sét: đất cát ở sa mạc, ven biển). Hình câu hỏi là ngón tay xoa đất (hình vẽ gốc, trước là của từ `texture`), không cho thấy nơi nào. SK-140: gợi ý nay hỏi "nhiều rễ mục ở đâu" (trước nói "cỏ mọc dày", gần như gọi tên đáp án "đồng cỏ"); đếm từ EN: hint 9, correct 8, wrong 9. Lựa chọn đúng là ảnh đồng cỏ của câu q4 (thấy cỏ, không thấy đất); hai lựa chọn sai là hai món kệ Chơi nhóm đất cát. Ba ảnh cùng là ảnh cảnh chụp rộng. Gợi ý không gọi tên ô "Dark soil" (tên ô trùng chữ của câu hỏi).
 > SK-063 (22/11, sau ảnh thật của designer): `q1_grassland` thôi dùng lại ảnh `explore_black`, vì ảnh thật là cánh đồng đất đen vừa cày: không khớp nhãn "a wide grassland", lại cho thấy sẵn đất đen (lộ đáp án). Nay dùng lại ảnh đồng cỏ không thấy đất của câu q4 (cùng một nơi thì một ảnh). Hai vai không trái nhau: đáp án ở q1, hình câu hỏi ở q4. Chữ bé nghe không đổi.
 
 #### option q1_desert
 correct: false
-feedback.en: Deserts have pale, sandy soil.
-feedback.vi: Sa mạc có đất cát nhạt màu.
+feedback.en: Desert soil is sandy, not dark.
+feedback.vi: Đất sa mạc là đất cát, không sẫm màu.
 label.en: a dry desert
 label.vi: sa mạc khô
 image.brief: Dùng lại hình `tray_desert`. Từ khoá tìm ảnh (EN): desert sand dunes sparse shrubs
@@ -417,8 +428,8 @@ image.alt.vi: Đồng cỏ rộng
 
 #### option q1_casuarina
 correct: false
-feedback.en: Sandy coasts have pale, sandy soil.
-feedback.vi: Bờ biển cát có đất cát nhạt màu.
+feedback.en: Coast soil is sandy, not dark.
+feedback.vi: Đất ven biển cát là đất cát, không sẫm màu.
 label.en: a sandy coast forest
 label.vi: rừng ven biển cát
 image.brief: Dùng lại hình `tray_casuarina`. Từ khoá tìm ảnh (EN): casuarina trees sand coast Vietnam
@@ -438,13 +449,14 @@ image.alt.vi: Đất nâu xám mềm trên ruộng
 sentence.en: Rivers bring silt that makes {1}.
 sentence.vi: Sông mang bùn mịn về, bồi thành {1}.
 answers: q2_alluvial
-hint.en: Think of a big river flooding its banks.
-hint.vi: Em nghĩ tới lúc một con sông lớn tràn bờ nhé.
-explanation_correct.en: Each flood season, rivers leave new silt on fields.
-explanation_correct.vi: Mỗi mùa lũ, sông để lại bùn mịn mới trên ruộng.
-explanation_wrong.en: Rivers carry silt that builds alluvial soil.
-explanation_wrong.vi: Sông mang bùn mịn về, bồi thành đất phù sa.
+hint.en: Think of mud left after a flood.
+hint.vi: Em nghĩ tới lớp bùn còn lại sau một trận lũ nhé.
+explanation_correct.en: Floods leave silt on fields, so soil builds up.
+explanation_correct.vi: Lũ để lại bùn mịn trên ruộng, nên đất dày thêm.
+explanation_wrong.en: Rivers leave silt, so the soil there is alluvial.
+explanation_wrong.vi: Sông để lại bùn mịn, nên đất ở đó là đất phù sa.
 > SK-063 (G5): gợi ý cũ "Think of the Mekong Delta after the floods." chỉ có ví dụ Việt Nam; gợi ý mới nói chung. Chạy lại `tts` cho hai chuỗi gợi ý. Câu, thẻ giữ.
+> SK-140: gợi ý nay là so sánh của ô (bùn sau lũ, K12); giải thích có "so" (K13), không chép câu chính. Đếm từ EN: hint 7, correct 9, wrong 8.
 
 #### bank q2_pumice
 label.en: pumice
@@ -483,12 +495,13 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_erosion` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Từ khoá tìm ảnh (EN): muddy river eroded riverbank
 image.alt.en: A river with a worn bank
 image.alt.vi: Dòng sông có bờ bị lở
-hint.en: Think about where rivers leave their silt.
-hint.vi: Em nghĩ xem sông để bùn mịn lại ở đâu nhé.
-explanation_correct.en: Big rivers leave silt on the flat land beside them.
-explanation_correct.vi: Sông lớn để bùn mịn lại trên vùng đất phẳng hai bên.
-explanation_wrong.en: Nile fields and delta rice fields have alluvial soil.
-explanation_wrong.vi: Ruộng bên sông Nin và ruộng lúa đồng bằng có đất phù sa.
+hint.en: Think about where floods leave mud.
+hint.vi: Em nghĩ xem lũ để bùn lại ở đâu nhé.
+explanation_correct.en: Floods leave silt on plains, so soil forms there.
+explanation_correct.vi: Lũ để bùn mịn lại trên đồng bằng, nên đất hình thành ở đó.
+explanation_wrong.en: Both fields sit beside rivers that leave silt.
+explanation_wrong.vi: Cả hai cánh đồng nằm cạnh những con sông bồi bùn mịn.
+> SK-140: gợi ý đổi sang "Think about where floods leave mud." (6 từ, so sánh của ô, không dùng thuật ngữ); giải thích nói "plains" (ví dụ ba, bốn ô Đất phù sa), không còn chữ "delta". Đếm từ EN: correct 8, wrong 8, feedback coffee 9.
 > SK-063: câu mới thay câu "cây nào hợp đất phù sa" (cây trồng), giữ id. DOK 2: áp "sông bồi" vào ba nơi. Đồi cà phê có sức hút (cũng là nơi trồng cây). Ba ảnh là ba món kệ Chơi; hai đáp án đúng (một ví dụ thế giới, một ví dụ Việt Nam).
 
 #### option q3_nile
@@ -501,8 +514,8 @@ image.alt.vi: Ruộng xanh bên một con sông lớn
 
 #### option q3_coffee
 correct: false
-feedback.en: Coffee hills have red soil from old lava rock.
-feedback.vi: Đồi cà phê có đất đỏ từ đá dung nham xưa.
+feedback.en: This hill has red soil from old lava rock.
+feedback.vi: Đồi này có đất đỏ từ đá dung nham xưa.
 label.en: a coffee hill
 label.vi: đồi cà phê
 image.brief: Dùng lại hình `tray_coffee`. Từ khoá tìm ảnh (EN): coffee plantation red soil rows
@@ -511,7 +524,7 @@ image.alt.vi: Những hàng cà phê trên đồi
 
 #### option q3_rice
 correct: true
-label.en: delta rice fields
+label.en: rice fields on a plain
 label.vi: ruộng lúa đồng bằng
 image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
@@ -529,10 +542,10 @@ image.alt.en: A wide, grassy plain
 image.alt.vi: Đồng cỏ rộng
 hint.en: Think what grass roots become when they rot.
 hint.vi: Em nghĩ xem rễ cỏ mục đi thì làm đất ra sao nhé.
-explanation_correct.en: Rotted roots make grassland soil dark and crumbly.
-explanation_correct.vi: Rễ cỏ mục làm đất đồng cỏ sẫm màu, tơi xốp.
-explanation_wrong.en: Grassland soil is usually dark and crumbly.
-explanation_wrong.vi: Đất đồng cỏ thường sẫm màu và tơi xốp.
+explanation_correct.en: Rotted roots darken the soil, so pick the dark one.
+explanation_correct.vi: Rễ mục làm đất sẫm màu, nên chọn nắm đất sẫm.
+explanation_wrong.en: Grassland soil is dark from rotted roots.
+explanation_wrong.vi: Đất đồng cỏ sẫm màu vì rễ cỏ mục.
 > SK-063: câu cũ "Which soil is most likely on a coffee hill?" thay bằng câu đất đồng cỏ (giữ id, giữ bốn hình vẽ lựa chọn). Đáp án đổi từ `q4_red` sang `q4_dark`; hai dòng `feedback` sửa theo vai mới. Hình câu hỏi đổi từ cành cà phê (hình vẽ, bỏ) sang ảnh đồng cỏ mới (không thấy đất, để không lộ màu đất).
 > DOK 2: từ nơi (đồng cỏ) suy ra vẻ ngoài của đất (ô Đất đen). Ba lựa chọn sai là vẻ ngoài của ba loại đất khác.
 > 22/11: ảnh câu hỏi này cũng là lựa chọn đúng `q1_grassland` của câu q1 (hai vai không trái nhau). Ảnh không thấy đất nên vẫn không lộ đáp án q4.
@@ -586,13 +599,14 @@ prompt.vi: So với đất đỏ, hạt đất cát thế nào?
 image.brief: Dùng lại hình `magnifying_glass` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): magnifying glass plain background
 image.alt.en: A magnifying glass
 image.alt.vi: Chiếc kính lúp
-hint.en: Remember the Sand and clay picture.
-hint.vi: Em nhớ lại ô Cát và sét nhé.
-explanation_correct.en: You can feel each big sandy grain between your fingers.
-explanation_correct.vi: Sờ đất cát, em cảm thấy từng hạt to.
-explanation_wrong.en: Sandy soil has bigger grains than red soil.
-explanation_wrong.vi: Đất cát có hạt to hơn đất đỏ.
+hint.en: Think of sugar grains next to flour.
+hint.vi: Em nghĩ tới hạt đường đặt cạnh bột mì nhé.
+explanation_correct.en: Sand is like sugar, and red soil is finer.
+explanation_correct.vi: Cát giống hạt đường, còn đất đỏ mịn hơn.
+explanation_wrong.en: Sand grains are bigger, so they feel rough.
+explanation_wrong.vi: Hạt cát to hơn, nên sờ thấy ráp.
 > SK-063: gợi ý đổi tên ô ("Sandy soil" · "Đất cát" thành "Sand and clay" · "Cát và sét"); chạy lại `tts` cho hai chuỗi gợi ý.
+> SK-140: câu hỏi so cỡ hạt đất cát với đất đỏ: ô Cát và sét ví dụ một (đường, bột mì) cho cát to; ô Đất đỏ ví dụ bốn ("small, fine grains") cho đất đỏ nhỏ mịn, nên K10 đạt (trước đó cỡ hạt đất đỏ không có ở ô nào). Gợi ý trỏ so sánh đường, bột mì (K12). Đếm từ EN: hint 7, correct 9, wrong 8.
 > DOK 2: so sánh hai loại đất theo một đặc điểm (cỡ hạt), sửa đúng `all_soil_is_same`. Ba lựa chọn là ba hình vẽ cùng khung.
 > [CẦN KIỂM] Đất đỏ ba-dan nhiều sét, hạt mịn hơn đất cát.
 
@@ -647,13 +661,13 @@ image.alt.en: A handful of soil in a hand
 image.alt.vi: Nắm đất trong lòng bàn tay
 hint.en: Imagine rubbing each soil between your fingers.
 hint.vi: Em tưởng tượng xoa từng loại đất giữa các ngón tay nhé.
-explanation_correct.en: Big grains feel rough and let water drain fast.
-explanation_correct.vi: Hạt to sờ ráp, nước thoát nhanh nên mau khô.
-explanation_wrong.en: Rough soil that dries fast is sandy soil.
-explanation_wrong.vi: Đất sờ ráp, mau khô là đất cát.
-feedback_false.en: Water drains fast through the big gaps in sand.
-feedback_false.vi: Nước thoát nhanh qua khe rộng giữa hạt cát.
-> DOK 3: bé dùng hai bằng chứng (sờ ráp, mau khô) để nhận ra một loại đất. "Sờ ráp" có ở ô Cát và sét; "mau khô" không có ở ô nào, bé phải suy ra từ "khe hở rộng" (ô Cát và sét) và bài tám (nước đi vào khe hở). Bé còn nghĩ đất nào cũng như nhau sẽ chọn "Na chưa đúng". Ảnh nắm đất (USDA NRCS, phạm vi công cộng; tay không đeo găng).
+explanation_correct.en: Wide gaps let water drain, so sand dries fast.
+explanation_correct.vi: Khe hở rộng cho nước thoát, nên đất cát mau khô.
+explanation_wrong.en: Rough sand has wide gaps, so it dries fast.
+explanation_wrong.vi: Cát sờ ráp có khe hở rộng, nên mau khô.
+feedback_false.en: Sand has wide gaps, so water drains fast.
+feedback_false.vi: Cát có khe hở rộng, nên nước thoát nhanh.
+> DOK 3: bé dùng hai bằng chứng (sờ ráp, mau khô) để nhận ra một loại đất. "Sờ ráp" và "wide gaps" có ở ô Cát và sét (ví dụ hai); "mau khô" không có ở ô nào, bé phải suy ra từ "khe hở rộng" và bài tám (nước đi vào khe hở). SK-140: giải thích, `feedback_false` có "so" (K13); gợi ý giữ. Đếm từ EN: correct 9, wrong 8, feedback_false 8. Bé còn nghĩ đất nào cũng như nhau sẽ chọn "Na chưa đúng". Ảnh nắm đất (USDA NRCS, phạm vi công cộng; tay không đeo găng).
 
 ## Từ vựng
 
@@ -693,28 +707,18 @@ image.alt.en: Sandy soil with big grains
 image.alt.vi: Đất cát hạt to
 > SK-063: ô `explore_sandy` nay là hình ghép hình vẽ; ảnh này giữ làm hình gốc của từ vựng và lựa chọn câu w3.
 
-### texture
-id: 89388d64-3e4a-4ee2-b5d4-32c66e4ab8c9
+### silt
+id: c1cdc34f-91ff-4242-bec0-6ddb49df90c9
 tier: extra
-term.en: texture
-term.vi: độ thô mịn khi sờ
-example.en: Rub soil in your fingers to feel its texture.
-example.vi: Em xoa đất giữa các ngón tay để biết đất thô hay mịn.
-image.brief: [hình vẽ] Bàn tay đeo găng làm vườn xoa một nhúm đất giữa ngón cái và ngón trỏ, vài hạt đất rơi xuống, vẽ gần; nền kem trơn; không thấy mặt, không có chữ.
-image.alt.en: Gloved fingers rubbing a pinch of soil
-image.alt.vi: Ngón tay đeo găng xoa một nhúm đất
-
-### loam
-id: 4ac2b0e0-55e9-4d22-8509-2dee6304e177
-tier: extra
-term.en: loam
-term.vi: đất thịt
-example.en: Loam mixes sand, silt, clay and organic matter.
-example.vi: Đất thịt trộn lẫn cát, bùn mịn, đất sét và chất hữu cơ.
-image.brief: Dùng lại hình `soil` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): hand holding garden soil
-image.alt.en: Garden soil in a hand
-image.alt.vi: Nắm đất vườn trong lòng bàn tay
-> [CẦN KIỂM] Đất thịt là hỗn hợp cát, bùn mịn, đất sét và chất hữu cơ.
+term.en: silt
+term.vi: bùn mịn
+example.en: Rivers leave silt on their banks.
+example.vi: Sông để lại bùn mịn trên bờ.
+image.brief: Dùng lại hình `silt` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): silt deposit riverbank close up
+image.alt.en: Smooth grey silt
+image.alt.vi: Lớp bùn mịn màu xám
+> SK-140 (08/12): khối mới (`id:` trống), tier extra, từ đã học ở bài tám (K14 không tính); thay hai khối bỏ để từ vựng còn bốn khối.
+> SK-140 (08/12): **bỏ khối `texture`** (id 89388d64-3e4a-4ee2-b5d4-32c66e4ab8c9) và **khối `loam`** (id 4ac2b0e0-55e9-4d22-8509-2dee6304e177), hai từ đọc thêm tier extra, vì K14 (hai thuật ngữ thừa; bài 12 không dùng `loam`). Hình `texture` (ngón tay đeo găng xoa đất) chuyển chủ sang hình câu `q1`; `loam` dùng lại ảnh `soil`, không có hình riêng.
 
 ## Thưởng
 
@@ -767,11 +771,12 @@ image.alt.vi: Đất đỏ trên ruộng
   - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_alluvial_group`, `tray_red_group`, `tray_sandy_group`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1, w3), `true_false` (w2, Sai). DOK 1. `recall_from.lesson`: `da-va-dat/dat-gom-nhung-gi` (w1, w2), `be-mat-trai-dat/nui-lua` (w3).
   - Quiz: `single_choice` (q1 ba lựa chọn, q4 bốn lựa chọn, q5 ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, ba lựa chọn, hai đúng), `true_false` (q6 Đúng, `speaker: na`, `misconception: all_soil_is_same`).
+- **SK-140 (08/12, content-editor I):** viết lại chữ Học, ý chính, Khởi động, Quiz theo K1–K16. Bỏ khối từ vựng `texture`, `loam` (extra); thêm khối `silt` (extra, `id:` trống). `version` `explore` 3. Chữ EN thôi dùng "delta", "black soil". Chạy lại `tts` cho: tên ô cuối, bốn ô Học (câu chính, ví dụ đổi), ba ý chính, nhãn thẻ "Rice fields on a plain" và lựa chọn q3, `prompt` q1 và w3, mọi `hint`/`explanation_*`/`feedback` đổi ở Khởi động w1–w3, q1–q6, ví dụ từ `silt`.
 - **Id (SK-063):** giữ mọi id cũ (bài, câu, block, năm từ vựng). Thẻ `coffee_card` xoá; thẻ `red_soil_card` mới `id:` trống. Câu q1, q3, q4 giữ id, đổi chữ.
 - **`version` (tester SK-063 N1, 22/11):** `explore` 2, `tray` 2, q1 2, q3 2, q4 2 (soạn lại), q2 3 (gợi ý), q5 2 (gợi ý). w1, w2, w3, `new_words`, q6 giữ.
 - **`tts`:** chạy lại cho tên bài VI, Mục tiêu, ba ý chính, câu ô `explore_sandy`, các ví dụ ô đổi, ô `explore_black`, `messages.balanced`, câu q1, q3, q4 (cả lựa chọn, `feedback`), gợi ý q2, q5, hai câu ví dụ từ vựng, thẻ thưởng.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Rừng phi lao vào giỏ "Đất phù sa" → thẻ trượt về kệ, hiện `feedback` "Look under the trees. What is the ground made of?"; sai lần hai → giỏ "Đất cát" sáng; Đồi cà phê vào "Đất đỏ ba-dan" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
 - **Nhãn dài:** "Green fields by the Nile", "Desert with small bushes" (thẻ Chơi). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:** Học khoảng hai mươi chín (mục tiêu 7, hướng dẫn 3, bốn nhãn 8, câu dài nhất 10, ô Từ mới 6). Quiz nhiều chữ nhất: q4 (câu hỏi 8, bốn nhãn 12), q3 (câu hỏi 6, hướng dẫn 5, ba nhãn 11), q6 (mười chín).
-- **Từ EN có thể ngoài Starters/Movers:** alluvial soil, red soil, sandy soil, clay, silt, texture, loam, grassland, desert, Nile, Egypt, Mekong, delta, Brazil, India, Central Highlands, casuarina, crumbly, rotted, tarmac, cement, pumice, lava.
+- **Từ EN có thể ngoài Starters/Movers:** alluvial soil, red soil, sandy soil, silt, grains, grassland, desert, plain, flood, Nile, Egypt, Mekong, Brazil, India, Central Highlands, casuarina, crumble, rotted, rust, sugar, flour, pumice, lava (SK-140: bỏ texture, loam, delta, tarmac, cement).
 - **Giọng đọc:** "ba-dan", "Bra-xin", "Ấn Độ", "Ai Cập", "sông Nin" trong chuỗi VI; EN "Mekong", "Nile", "Central Highlands". Chuỗi VI không có chữ số, không ký hiệu, không dấu "—".

@@ -30,7 +30,10 @@ vi: Em so sánh được vỏ Trái Đất dưới đất liền và dưới bi�
 2.vi: Vỏ dưới đất liền dày hơn vỏ dưới đáy biển.
 3.en: The deepest hole people drilled did not get through it.
 3.vi: Hố khoan sâu nhất của con người vẫn chưa xuyên hết lớp vỏ.
-> Ba ý đi từ thứ bé đứng lên (lớp đá dưới chân, nối bài mười hai), tới so sánh hai nơi (đất liền, biển), tới điều con người đã thử mà chưa làm được (khoan xuyên lớp vỏ).
+> Ba ý đi từ thứ bé đứng lên (lớp đá dưới chân, nối bài mười hai), tới so sánh hai nơi (đất liền, biển), tới điều con người đã thử mà chưa làm được (khoan xuyên lớp vỏ). Ý chính giữ chữ cũ (đạt K8, K9; `crust` đã học ở #1, "thin", "thick" là tính từ thường).
+> K1–K16 (SK-140, 08/12): trước, K5 trượt (nặng, không câu hỏi trục, không câu hỏi dẫn); K4 trượt (nặng: ý "dày dưới núi" không có so sánh); K1 gần trượt (ô đầu không nhắc mô hình quả trứng); K13, K15 trượt nhẹ (giải thích chép câu chính; ô Hố khoan sâu nhất có số "hai mươi năm" cạnh "mười hai" ý khác, bốn ví dụ mỗi ô); sau, đạt cả 16. Bậc: viết lại chữ (hai nặng, K4 và K5). K14 tay = 2 thuật ngữ (ocean floor, drill); `thick`, `thin` là tính từ thường (như fuel, squeeze ở K14), `crust`, `mantle`, `bedrock`, `basalt`, `granite` đã học (#1, bài 04, bài 12). Máy có thể báo 4 hay hơn (thick, thin, grassland, eggshell…): đề nghị pm nhận từ thường, xem `terms`. Đã đổi "peel", "rind" thành "skin" ở nhãn, giải thích và alt q5 để bớt từ lạ. K16: ô Hố khoan sâu nhất bỏ số; không ô nào có số.
+> **G4 với *Bề mặt Trái Đất* 03 (xử lý):** ô đầu "Under your feet" chỉ nhắc lại mô hình quả trứng ("In the egg model, we stand on the outside layer"), không dạy lại tên ba lớp. Đào sâu ba điều #1 chưa dạy: (1) đá gốc dưới lớp đất là phần trên của vỏ (nối bài 12); (2) vỏ dày mỏng khác nhau, dày dưới núi, mỏng dưới biển (so sánh "rễ núi"); (3) hố khoan sâu nhất vẫn chưa xuyên hết vỏ. Ô "Mỏng như vỏ trứng" chỉ thêm "rất mỏng so với cả Trái Đất, cả lớp vỏ bằng đá", không nhắc lại ba lớp.
+> Soát K5, K8, K10, K13: K5 đạt (trục dưới `## Học`, hai vế; ví dụ ba ô "Thin as an eggshell" "but is it thin everywhere?" là câu hỏi dẫn, VI cũng là câu hỏi; ô cuối "The deepest hole" trả lời cả hai vế: khoan sâu hơn núi cao nhất mà chưa xuyên vỏ, nên vỏ còn dày hơn). K8 đạt (ba ý không có "X is <thuật ngữ mới>"). K10 đạt (q1 ← ô Mỏng như vỏ trứng "rocky" và ô đầu ví dụ một; q2, q3 ← ô Chỗ dày, chỗ mỏng; q4 ← ô đó ví dụ hai; q5 ← ô Mỏng như vỏ trứng ví dụ một; q6 ← ô Chỗ dày chỗ mỏng và ô Hố khoan sâu nhất ví dụ ba "mantle far below"; w1 ← bài 12; w2 ← #1; w3 ← bài 04 và ô Chỗ dày, chỗ mỏng ví dụ ba "dark lava rock"). K13 đạt (đã sửa mọi `explanation_*`, `hint`, `feedback` bài này có vì/nên/so sánh; đếm tay ≤ 10 từ).
 > [CẦN KIỂM] Vỏ dày khoảng năm tới mười ki-lô-mét dưới đáy biển, ba mươi tới bảy mươi ki-lô-mét dưới lục địa (dày nhất dưới các dãy núi lớn). Lỗ khoan Kola sâu khoảng mười hai ki-lô-mét, vẫn nằm trong lớp vỏ. Từ mặt đất tới tâm Trái Đất khoảng sáu nghìn ba trăm bảy mươi ki-lô-mét. Chữ cho trẻ không đưa số nào trong các số này (SK-063 khuyến nghị 5).
 
 ## Khởi động
@@ -54,10 +57,10 @@ image.alt.en: A hill cut open beside a road
 image.alt.vi: Quả đồi bị xẻ bên đường
 hint.en: Remember digging down in the last lesson.
 hint.vi: Em nhớ lại lúc đào xuống ở bài trước nhé.
-explanation_correct.en: Bedrock is the top part of Earth's crust.
-explanation_correct.vi: Đá gốc là phần trên của vỏ Trái Đất.
-explanation_wrong.en: Bedrock is the solid rock under everything.
-explanation_wrong.vi: Đá gốc là khối đá rắn nằm dưới cùng.
+explanation_correct.en: Bedrock is solid rock, so it is crust.
+explanation_correct.vi: Đá gốc là đá rắn, nên nó thuộc vỏ Trái Đất.
+explanation_wrong.en: Soil is soft. Bedrock is the hard rock below it.
+explanation_wrong.vi: Đất mềm. Đá gốc là khối đá cứng nằm bên dưới.
 > Ba lựa chọn là ba ảnh chụp gần từng lớp của bài mười hai (không dùng bốn bản làm nổi hình mặt cắt đất, vì vị trí lớp được làm nổi sẽ lộ đáp án). Giải thích khi đúng bắc cầu sang ý chính một hôm nay.
 > [CẦN KIỂM] Đá gốc là phần trên cùng của vỏ Trái Đất.
 
@@ -104,10 +107,10 @@ image.alt.vi: Làng quê nhìn từ trên cao
 answer: false
 hint.en: Remember the egg model of Earth.
 hint.vi: Em nhớ lại mô hình quả trứng của Trái Đất nhé.
-explanation_correct.en: The crust is the outside layer we live on.
-explanation_correct.vi: Vỏ Trái Đất là lớp ngoài cùng, nơi mình sống.
-explanation_wrong.en: The mantle lies under the crust, deep below.
-explanation_wrong.vi: Lớp manti nằm dưới lớp vỏ, sâu bên dưới.
+explanation_correct.en: The crust is the shell, so it lies outside.
+explanation_correct.vi: Lớp vỏ giống vỏ trứng, nên nằm ở ngoài cùng.
+explanation_wrong.en: Like egg white, the mantle lies under the shell.
+explanation_wrong.vi: Giống lòng trắng trứng, lớp manti nằm dưới lớp vỏ.
 feedback_true.en: The mantle is under the crust, like the egg white.
 feedback_true.vi: Lớp manti nằm dưới vỏ, như lòng trắng trứng.
 > Gọi lại *Bên trong Trái Đất* (ý chính một, hai; mô hình quả trứng). Câu đáp án Sai: `explanation_correct` đứng một mình được. Hình câu hỏi là làng quê nhìn từ trên cao (nơi mình sống), không phải sơ đồ các lớp.
@@ -124,10 +127,10 @@ prompt.vi: Dung nham nguội tạo nên loại đá sẫm màu nào?
 image.brief: Dùng lại hình `q4_slope` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava flow volcano slope
 image.alt.en: Red-hot lava on a volcano
 image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
-hint.en: Remember the From melted rock picture in lesson four.
-hint.vi: Em nhớ lại ô Từ đá nóng chảy ở bài bốn nhé.
-explanation_correct.en: Most crust under the oceans is basalt.
-explanation_correct.vi: Phần lớn vỏ dưới đại dương là đá ba-dan.
+hint.en: Think of lava on a volcano, cooling down.
+hint.vi: Em nghĩ tới dung nham trên núi lửa đang nguội dần nhé.
+explanation_correct.en: Basalt is cooled lava, so it is dark and hard.
+explanation_correct.vi: Đá ba-dan là dung nham đã nguội, nên sẫm màu và cứng.
 explanation_wrong.en: Basalt forms when lava cools and hardens.
 explanation_wrong.vi: Đá ba-dan hình thành khi dung nham nguội và cứng lại.
 > Chữ câu hỏi khác câu q1 bài bốn ("Which rock forms when lava cools?"). Ba lựa chọn là ba mẫu đá cùng nền kem, mỗi mẫu một cách hình thành.
@@ -163,6 +166,9 @@ image.alt.vi: Hòn đá trắng lấp lánh
 
 ## Học
 
+> Câu hỏi trục: How thick is Earth's crust, and can people get through it? · Vỏ Trái Đất dày cỡ nào, và con người xuyên qua nó được chưa?
+> SK-140 (08/12): bốn ô vẫn theo thứ tự cũ. Ô đầu nhắc lại mô hình quả trứng và nối bài 12 (không ghép ý chính, như cũ); ô hai (ý chính một) đặt câu hỏi dẫn "thin everywhere?"; ô ba (ý chính hai) có so sánh "rễ núi"; ô cuối trả lời cả hai vế của trục.
+> [CẦN KIỂM] So sánh "phần vỏ dày dưới núi vươn xuống như rễ": vỏ lục địa dày nhất dưới các dãy núi lớn, phần dưới cắm sâu vào lớp manti như "rễ núi" (biên tập nhớ, như thẻ Thưởng). Điểm giống: phần chìm sâu hơn phần nhô lên; điểm khác: rễ cây là sống, vỏ là đá. Câu không nói số đo.
 > Bốn ô: lớp đá dưới chân (ý chính một), mỏng như vỏ trứng (ý chính một, so sánh), chỗ dày chỗ mỏng (ý chính hai), hố khoan sâu nhất (ý chính ba).
 > Ô hai dùng lại hình ghép của *Bên trong Trái Đất* (mặt cắt Trái Đất cạnh vỏ trứng): bé nhận ra mô hình đã học, ô này nói thêm điều mới (vỏ mỏng nhất trong các lớp, mỏng như vậy so với cả Trái Đất).
 > Ô bốn dùng lại hình thẻ `deep_hole` của *Bên trong Trái Đất*. Thẻ đó đã nói "hố sâu khoảng mười hai ki-lô-mét vẫn chưa qua hết vỏ"; bài này biến ý đó thành ý chính, thêm so sánh không có số (sâu hơn núi cao nhất) và lý do (vỏ dày).
@@ -180,36 +186,34 @@ complete_when: all_seen
 label.en: Under your feet
 label.vi: Dưới chân em
 color: nau_dat
-sentence.en: Under soil and sea, the crust is solid rock.
-sentence.vi: Dưới đất và dưới biển, vỏ Trái Đất là đá rắn.
+sentence.en: In the egg model, we stand on the outside layer.
+sentence.vi: Trong mô hình quả trứng, mình đứng trên lớp ngoài cùng.
 image.brief: [tự vẽ] Giấy cắt style E, mặt cắt ngang một khoảnh đất nhìn thẳng: dải cỏ xanh mỏng trên cùng, dải đất nâu sẫm mỏng, rồi một dải đá nâu xám rất dày chiếm gần hết hình (lớp vỏ), dưới đáy hình hé một dải đỏ cam (lớp manti, trông như đá nóng, không chảy, không sủi bọt); trên mặt đất có một bạn nhỏ nhìn từ phía sau, chỉ thấy dáng, đứng cạnh một cái cây; không nét viền, không chữ, không số, không mũi tên, không châu lục, không bản đồ, không bờ biển. Câu q3 dùng lại hình này (hình câu hỏi); từ `crust` dùng lại.
 image.alt.en: A slice of ground, mostly rock under a thin soil
 image.alt.vi: Mặt cắt đất, dưới lớp đất mỏng là đá dày
-examples.1.en: soil on top, rock below
-examples.1.vi: trên là đất, dưới là đá
+examples.1.en: soil on top, solid rock below
+examples.1.vi: trên là đất, dưới là đá rắn
 examples.2.en: bedrock is the top of the crust
 examples.2.vi: đá gốc là phần trên của lớp vỏ
 examples.3.en: the sea floor is crust, too
 examples.3.vi: đáy biển cũng là vỏ Trái Đất
-examples.4.en: mountains are crust standing tall
-examples.4.vi: núi là phần vỏ nhô cao
-> Ví dụ một, hai nối bài mười hai. Ví dụ ba nhắc lại món "ocean floor" ở ô Vỏ Trái Đất của *Bên trong Trái Đất*, không dạy lại.
+> G4: ô này chỉ nhắc mô hình quả trứng (câu chính) rồi nối bài 12 (ví dụ một, hai); ví dụ ba nhắc lại món "ocean floor" ở ô Vỏ Trái Đất của *Bên trong Trái Đất*, không dạy lại. Bỏ ví dụ "mountains are crust standing tall" (K15; ý núi nằm ở ô Chỗ dày, chỗ mỏng).
 
 #### group explore_eggshell
 label.en: Thin as an eggshell
 label.vi: Mỏng như vỏ trứng
 color: vang_hoe
-sentence.en: Next to all of Earth, the crust is very thin.
-sentence.vi: So với cả Trái Đất, lớp vỏ rất mỏng.
+sentence.en: Next to the whole Earth, the rocky crust is thin.
+sentence.vi: So với cả Trái Đất, lớp vỏ bằng đá rất mỏng.
 image.brief: Dùng lại hình `explore_crust` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth's crust next to an eggshell
 image.alt.vi: Vỏ Trái Đất bên cạnh vỏ trứng
 examples.1.en: like the shell around an egg
 examples.1.vi: như lớp vỏ bọc quả trứng
-examples.2.en: the thinnest of Earth's layers
-examples.2.vi: mỏng nhất trong các lớp của Trái Đất
-examples.3.en: the mantle below is far thicker
-examples.3.vi: lớp manti bên dưới dày hơn rất nhiều
+examples.2.en: the mantle below is far thicker
+examples.2.vi: lớp manti bên dưới dày hơn rất nhiều
+examples.3.en: but is it thin everywhere?
+examples.3.vi: nhưng chỗ nào cũng mỏng như nhau sao?
 > [CẦN KIỂM] So theo tỉ lệ, vỏ Trái Đất còn mỏng hơn vỏ trứng so với cả quả (ghi chú ở *Bên trong Trái Đất*: vỏ trứng khoảng một phần sáu mươi bán kính quả, vỏ lục địa khoảng một phần hai trăm bán kính Trái Đất). Chữ cho trẻ chỉ nói "mỏng như vỏ trứng", không nói "mỏng hơn".
 
 #### group explore_thick_thin
@@ -221,14 +225,12 @@ sentence.vi: Vỏ dưới đất liền dày hơn vỏ dưới đáy biển.
 image.brief: [sơ đồ ghép ảnh] Hai ảnh cạnh nhau, cùng cỡ, trên nền kem: bên trái là dãy núi cao phủ tuyết `tray_himalaya`, bên phải là đại dương xanh thẫm không thấy bờ `tray_deep_ocean`; không có chữ, không có mũi tên, không có bản đồ.
 image.alt.en: High mountains next to a deep ocean
 image.alt.vi: Dãy núi cao bên cạnh đại dương sâu
-examples.1.en: thickest under big mountains
-examples.1.vi: dày nhất dưới những dãy núi lớn
-examples.2.en: thinner under the deep ocean
-examples.2.vi: mỏng hơn dưới đáy đại dương sâu
-examples.3.en: ocean crust is dark lava rock
-examples.3.vi: vỏ dưới đại dương là đá dung nham sẫm màu
-examples.4.en: land crust has lots of granite
-examples.4.vi: vỏ dưới đất liền có nhiều đá hoa cương
+examples.1.en: under big mountains, it is thickest
+examples.1.vi: dưới những dãy núi lớn, vỏ dày nhất
+examples.2.en: that thick part reaches down like roots
+examples.2.vi: phần dày đó vươn xuống như rễ cây
+examples.3.en: under the sea, it is dark lava rock
+examples.3.vi: dưới biển, vỏ là đá dung nham sẫm màu
 > Ô này dùng ảnh hai nơi (không dùng hình giấy cắt hai cột vỏ dày, vỏ mỏng), để ba hình giấy cắt của câu q4 đều là hình mới với bé, đáp án không là hình duy nhất bé đã thấy.
 > [CẦN KIỂM] Vỏ lục địa dày nhất dưới các dãy núi lớn; vỏ đại dương chủ yếu là đá ba-dan (đá dung nham sẫm màu); vỏ lục địa có nhiều đá giống đá hoa cương.
 
@@ -243,12 +245,10 @@ image.alt.en: A drilling tower and a very deep hole
 image.alt.vi: Tháp khoan và một hố khoan rất sâu
 examples.1.en: deeper than the tallest mountain is high
 examples.1.vi: sâu hơn cả chiều cao của núi cao nhất
-examples.2.en: it took about twenty years to drill
-examples.2.vi: khoan mất khoảng hai mươi năm
-examples.3.en: deep down, the rock got very hot
-examples.3.vi: càng xuống sâu, đá càng nóng
-examples.4.en: the mantle is still far below
-examples.4.vi: lớp manti vẫn còn ở rất xa bên dưới
+examples.2.en: so the crust is even thicker
+examples.2.vi: nên lớp vỏ còn dày hơn thế nữa
+examples.3.en: the mantle is still far below
+examples.3.vi: lớp manti vẫn còn ở rất xa bên dưới
 > [CẦN KIỂM] Lỗ khoan siêu sâu Kola (Nga) sâu khoảng mười hai ki-lô-mét, khoan từ năm một nghìn chín trăm bảy mươi tới khoảng năm một nghìn chín trăm tám mươi chín (gần hai mươi năm); đỉnh Everest cao khoảng tám ki-lô-mét tám trăm, nên lỗ khoan sâu hơn núi cao nhất; đáy lỗ khoan nóng khoảng một trăm tám mươi độ C; vỏ ở đó dày khoảng ba mươi lăm tới bốn mươi lăm ki-lô-mét. Chữ cho trẻ không nêu tên lỗ khoan, tên nước hay con số (như thẻ `deep_hole`).
 
 ### new_words
@@ -336,10 +336,10 @@ image.alt.en: A village, a beach and the sea on the crust
 image.alt.vi: Làng, bãi cát và biển nằm trên vỏ Trái Đất
 hint.en: Remember what lies under the soil.
 hint.vi: Em nhớ lại thứ nằm dưới lớp đất nhé.
-explanation_correct.en: Soil and seas sit on top of rocky crust.
-explanation_correct.vi: Đất và biển nằm trên lớp vỏ bằng đá.
-explanation_wrong.en: The crust is mostly solid rock.
-explanation_wrong.vi: Vỏ Trái Đất phần lớn là đá rắn.
+explanation_correct.en: Bedrock is rock, so the crust is mostly rock.
+explanation_correct.vi: Đá gốc là đá, nên lớp vỏ phần lớn là đá.
+explanation_wrong.en: Soil and water sit on top. The crust itself is rock.
+explanation_wrong.vi: Đất và nước nằm phía trên. Bản thân lớp vỏ là đá.
 > DOK 1: nhớ lại ý chính một. Đất và nước biển có sức hút vì bé thấy chúng trên mặt Trái Đất. Ba ảnh chụp: một mẫu đá, một nắm đất, mặt nước biển.
 
 #### option q1_rock
@@ -385,10 +385,10 @@ sentence.vi: Vỏ Trái Đất mỏng nhất ở dưới {1}.
 answers: q2_ocean_floor
 hint.en: Picture the crust under land, then under the sea.
 hint.vi: Em hình dung lớp vỏ dưới đất liền, rồi dưới biển nhé.
-explanation_correct.en: Under the deep ocean, the crust is much thinner.
-explanation_correct.vi: Dưới đáy đại dương sâu, lớp vỏ mỏng hơn nhiều.
-explanation_wrong.en: The crust is thinnest under the ocean floor.
-explanation_wrong.vi: Vỏ Trái Đất mỏng nhất ở dưới đáy đại dương.
+explanation_correct.en: Ocean crust is thin, while land crust is thick.
+explanation_correct.vi: Vỏ dưới đại dương mỏng, còn vỏ dưới đất liền dày.
+explanation_wrong.en: Land crust is thick. Only the sea floor has thin crust.
+explanation_wrong.vi: Vỏ dưới đất liền dày. Chỉ dưới đáy biển vỏ mới mỏng.
 > Câu Từ mới: ô trống là từ core `ocean_floor`. Câu không có chữ "ocean", "floor". Hai thẻ sai là hai nơi trên đất liền, nơi vỏ dày. Ba thẻ là ảnh chụp cảnh.
 
 #### bank q2_mountains
@@ -430,8 +430,8 @@ image.alt.en: A slice of ground, mostly rock under a thin soil
 image.alt.vi: Mặt cắt đất, dưới lớp đất mỏng là đá dày
 hint.en: Think where there is land under your feet.
 hint.vi: Em nghĩ xem nơi nào dưới chân là đất liền nhé.
-explanation_correct.en: Land crust is thick, and thickest under mountains.
-explanation_correct.vi: Vỏ dưới đất liền dày, dày nhất dưới núi lớn.
+explanation_correct.en: Crust is thicker under land, and thickest under mountains.
+explanation_correct.vi: Vỏ dưới đất liền dày hơn, và dày nhất dưới núi lớn.
 explanation_wrong.en: Crust is thick under mountains and wide flat land.
 explanation_wrong.vi: Vỏ dày ở dưới núi và dưới đất liền rộng.
 > DOK 2: xếp bốn nơi mới vào hai kiểu vỏ. Hai đáp án đúng. Bốn ảnh là bốn món kệ Chơi (bé vừa xếp), cùng là ảnh cảnh chụp xa; bé phải gộp nhóm "dày nhất" và "dày" thành "dày".
@@ -484,10 +484,10 @@ image.alt.en: High mountains next to a deep ocean
 image.alt.vi: Dãy núi cao bên cạnh đại dương sâu
 hint.en: Picture a big mountain, then the deep sea.
 hint.vi: Em hình dung một ngọn núi lớn, rồi biển sâu nhé.
-explanation_correct.en: Land crust is thick. Ocean crust is thin.
-explanation_correct.vi: Vỏ dưới đất liền dày. Vỏ dưới đại dương mỏng.
-explanation_wrong.en: The crust is thicker under land than under the sea.
-explanation_wrong.vi: Vỏ dưới đất liền dày hơn vỏ dưới biển.
+explanation_correct.en: Mountains have deep roots, so land crust is thick.
+explanation_correct.vi: Núi có rễ cắm sâu, nên vỏ dưới đất liền dày.
+explanation_wrong.en: Thick under the mountain, thin under the sea.
+explanation_wrong.vi: Dày dưới ngọn núi, mỏng dưới biển.
 > DOK 2: đọc mô hình. Ba lựa chọn là ba hình giấy cắt mới, cùng khung, cùng màu, chỉ khác độ dày dải vỏ; không hình nào trùng hình bé đã thấy ở ô Học (ô Chỗ dày, chỗ mỏng dùng ảnh hai nơi). Nhãn tả hình, không nói hình nào đúng.
 
 #### option q4_right
@@ -547,22 +547,23 @@ image.alt.vi: Nửa quả trứng còn vỏ
 
 #### option q5_orange
 correct: false
-feedback.en: Orange peel is thick next to the fruit.
-feedback.vi: Vỏ cam khá dày so với cả quả.
-label.en: orange peel
+feedback.en: Next to the fruit, orange skin is thicker than eggshell.
+feedback.vi: So với quả, vỏ cam dày hơn vỏ trứng.
+> SK-140 vòng 3 (08/12, tester): câu cũ "thick" chỉ đúng tương đối; nay so độ dày vỏ cam với vỏ trứng (cùng "so với cả quả"). [CẦN KIỂM] Vỏ cam (cả cùi) dày hơn vỏ trứng so với cả quả.
+label.en: orange skin
 label.vi: vỏ cam
 image.brief: [hình vẽ] Nửa quả cam bổ ngang, nhìn thẳng mặt cắt, vỏ cam dày màu cam và lớp cùi trắng thấy rõ, cùng nét và cùng cỡ với hai hình kia; nền kem trơn; không có dao, tay, chữ. Từ khoá tìm ảnh (EN): orange halved thick peel
-image.alt.en: Half an orange with its peel
+image.alt.en: Half an orange with its skin
 image.alt.vi: Nửa quả cam còn vỏ
 
 #### option q5_melon
 correct: false
-feedback.en: Watermelon rind is very thick.
+feedback.en: Watermelon skin is very thick.
 feedback.vi: Vỏ dưa hấu rất dày.
-label.en: watermelon rind
+label.en: watermelon skin
 label.vi: vỏ dưa hấu
 image.brief: [hình vẽ] Một miếng dưa hấu bổ từ quả tròn nhỏ, nhìn thẳng mặt cắt, vỏ xanh và cùi trắng dày thấy rõ, cùng nét và cùng cỡ với hai hình kia; nền kem trơn; không có dao, tay, chữ. Từ khoá tìm ảnh (EN): watermelon slice thick rind
-image.alt.en: A slice of watermelon with its rind
+image.alt.en: A slice of watermelon with its skin
 image.alt.vi: Miếng dưa hấu còn vỏ
 
 ### q6

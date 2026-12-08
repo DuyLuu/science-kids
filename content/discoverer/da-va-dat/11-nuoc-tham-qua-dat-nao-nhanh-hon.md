@@ -23,14 +23,16 @@ vi: Em làm được một thí nghiệm công bằng với đất và nước.
 > Bài vận dụng (`apply`): bé dùng cỡ hạt (bài 11, 12) để dự đoán và đọc kết quả. Sửa `all_soil_drains_same` ở ý chính ba, ô Kết quả, câu q4, q5 và câu q6 (gắn key, Na chưa đúng). Vế "đất ướt hay khô chỉ do mưa nhiều hay ít" của Oak chạm ở ô Kết quả (đất sét còn ướt lâu) và thẻ thưởng.
 
 ## Ý chính
-1.en: Pour water through sandy soil and clay soil to compare.
-1.vi: Đổ nước qua đất cát và đất sét để so sánh.
-2.en: In a fair test, you change only one thing.
-2.vi: Trong thí nghiệm công bằng, em chỉ thay đổi một thứ.
+1.en: Ask a question, then plan a test to find out.
+1.vi: Em đặt câu hỏi, rồi lên kế hoạch thử để tìm câu trả lời.
+2.en: Change only one thing, and keep the rest the same. We call it a fair test.
+2.vi: Em chỉ đổi một thứ, giữ nguyên mọi thứ còn lại. Ta gọi đó là thí nghiệm công bằng.
 3.en: Water goes through big grains faster than tiny grains.
 3.vi: Nước đi qua đất hạt to nhanh hơn đất hạt rất nhỏ.
 > [CẦN KIỂM] Hạt cát to, khe hở giữa các hạt lớn nên nước qua nhanh; hạt sét rất nhỏ, khe hở rất nhỏ nên nước qua chậm và đất giữ nước lâu (`all_soil_drains_same` ở `_topic.md`).
-> Ba ý đi từ việc làm (đổ nước), tới luật của thí nghiệm, tới điều rút ra.
+> Ba ý đi từ việc làm (hỏi, lập kế hoạch), tới luật của thí nghiệm, tới điều rút ra. Khớp ô (SK-140): ý 1 ↔ ô Plan, ý 2 ↔ ô Keep it fair, ý 3 ↔ ô Results ([1,2,3] không đổi).
+> K1–K16 (SK-140, 08/12): K1 ô một mở bằng câu hỏi quen "Which soil lets water through fastest?", ô hai bằng cuộc đua công bằng, ô ba bằng "big grains, big gaps" (bài chín), ô bốn bằng "same result again?". K2 mỗi ô một ý. K3 "fair test" đứng sau việc làm (ý 2: đổi một thứ, giữ phần còn lại, rồi "We call it a fair test"; ô Keep it fair nói việc làm, tên ở ví dụ ba). K4 cuộc đua công bằng (cùng chỗ xuất phát, cùng đường chạy). K5 trục có; ô một mở bằng câu hỏi, ô cuối trả lời ("làm lại, thấy cùng kết quả thì tin được"). K6 câu chính ≤ 10 từ, ví dụ ≤ 10. K8 ý 1, 3 không thuật ngữ; ý 2 có "fair test" sau lời tả. K9 mỗi ý ≤ 2 câu, mỗi câu ≤ 10 từ. K10 q1 ← ô Plan ví dụ ba; q2, q3 ← ô Keep it fair; q4, q5 ← ô Results ví dụ một; q6 ← ô Results ví dụ hai (đất vườn hạt nhỏ hơn cát, thêm mới, trước đó chỉ nằm ở feedback). K13 mọi explanation/hint/feedback ≤ 10 từ, có "so" hay so sánh. K14 tay = 3 (fair test, bar chart, data); `measure`, `result` là từ thường; `permeable` đã học bài năm. K15 ≤ 3 ví dụ mỗi ô; bỏ ví dụ an toàn (găng, rửa tay) khỏi ô Học (G3; nằm ở mục Thí nghiệm ở nhà). K16 một số mỗi ô ("two or three times").
+> Soát K5, K8, K10, K13: K5 đạt (trục, câu hỏi ở ô một, ô cuối trả lời). K8 đạt. K10 đạt (xem trên). K13 đạt (đếm tay).
 
 ## Khởi động
 
@@ -41,7 +43,7 @@ vi: Em làm được một thí nghiệm công bằng với đất và nước.
 ### w1
 id: d9b739c7-74e3-4635-b23d-ebd0038a9bcd
 format: single_choice
-version: 2
+version: 3
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: da-va-dat/the-nao-la-dat-tot
@@ -52,10 +54,10 @@ image.alt.en: Dark, rotting leaves on the forest floor
 image.alt.vi: Lá mục sẫm màu trên mặt đất rừng
 hint.en: Think of what crawls out after heavy rain.
 hint.vi: Em nghĩ tới con vật hay bò lên sau cơn mưa to nhé.
-explanation_correct.en: Worms also pull dead leaves down into the soil.
-explanation_correct.vi: Giun còn kéo lá rụng xuống đất.
-explanation_wrong.en: Earthworms dig tunnels and mix the soil.
-explanation_wrong.vi: Giun đất đào đường hầm và xới trộn đất.
+explanation_correct.en: Worms dig tunnels, so air and water get in.
+explanation_correct.vi: Giun đào đường hầm, nên không khí và nước vào được đất.
+explanation_wrong.en: Earthworms dig tunnels, so air gets into soil.
+explanation_wrong.vi: Giun đất đào đường hầm, nên không khí vào được đất.
 > Hình câu hỏi là mặt đất rừng lá mục của bài mười (không thấy con vật). Gợi ý trỏ một bằng chứng đời thường, không gọi tên ô Đường hầm (câu của ô đó là đáp án).
 > [CẦN KIỂM] Giun đất hay bò lên mặt đất sau mưa to.
 > Sâu ăn lá có sức hút (thân dài, mềm, trông giống giun). Ảnh muỗi cùng ảnh nguồn với *Não bộ và giác quan* bài hai, nên đáp án không là ảnh duy nhất bé đã thấy. Ba ảnh là con vật nhỏ chụp gần; ảnh muỗi cắt sát (ghi chú dưới `w1_mosquito`).
@@ -70,8 +72,8 @@ image.alt.vi: Con giun đất trên đất ẩm
 
 #### option w1_caterpillar
 correct: false
-feedback.en: A caterpillar lives on plants and eats leaves.
-feedback.vi: Sâu sống trên lá và ăn lá cây.
+feedback.en: A caterpillar eats leaves, but it does not dig.
+feedback.vi: Sâu ăn lá, nhưng không đào đất.
 label.en: a caterpillar
 label.vi: sâu ăn lá
 image.brief: [ảnh] Một con sâu xanh đang bò trên chiếc lá có vết gặm, chụp gần; không có tay người, không có chữ. Cùng kiểu chụp gần một con vật nhỏ như hai ảnh kia. Từ khoá tìm ảnh (EN): green caterpillar eating leaf close up
@@ -80,8 +82,8 @@ image.alt.vi: Con sâu xanh trên chiếc lá
 
 #### option w1_mosquito
 correct: false
-feedback.en: A mosquito flies around and does not dig soil.
-feedback.vi: Muỗi bay quanh, không đào xới đất.
+feedback.en: A mosquito flies, so it does not dig soil.
+feedback.vi: Muỗi bay, nên không đào xới đất.
 label.en: a mosquito
 label.vi: con muỗi
 image.brief: [ảnh] Một con muỗi đậu trên da, cắt sát con muỗi cho cùng cỡ con vật trong khung với giun đất và sâu xanh; cùng ảnh nguồn (CDC, public domain) với ô "To the brain" của *Não bộ và giác quan* bài hai; không thấy máu, không thấy mặt, không có chữ. Từ khoá tìm ảnh (EN): mosquito on human arm skin close up
@@ -92,7 +94,7 @@ image.alt.vi: Con muỗi đậu trên cánh tay
 ### w2
 id: 8cb1117b-fa51-478b-8351-a68208cd9196
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: da-va-dat/da-nao-tham-nuoc
@@ -104,8 +106,8 @@ image.alt.vi: Mỏ đá lộ thiên
 answer: true
 hint.en: Remember the water test with rocks.
 hint.vi: Em nhớ lại bài thử nhỏ nước lên đá nhé.
-explanation_correct.en: Like sandstone, soil can let water soak through too.
-explanation_correct.vi: Đất cũng như sa thạch, có thể cho nước thấm qua.
+explanation_correct.en: Soil has tiny spaces, so water can soak in too.
+explanation_correct.vi: Đất có những khe hở nhỏ, nên nước cũng thấm vào được.
 explanation_wrong.en: Permeable rocks, like sandstone, let water soak in.
 explanation_wrong.vi: Đá thấm nước như sa thạch cho nước thấm vào.
 feedback_false.en: A drop of water disappears into sandstone.
@@ -114,13 +116,15 @@ feedback_false.vi: Giọt nước biến mất vào sa thạch.
 
 ## Học
 
-> Bốn ô theo hai lesson Oak: lập kế hoạch (Lập kế hoạch, Giữ công bằng), rồi làm và đánh giá (Kết quả, Làm tốt hơn). Bốn hình là bộ "Thí nghiệm chai" (hình gốc `explore_setup`), cùng nét với kệ Chơi.
-> Ô Kết quả nói luật cỡ hạt và hình vẽ cặp đất cát, đất sét sau khi đổ nước. Câu q6 hỏi cặp đất vườn, đất cát (bài chưa nói bên nào nhanh hơn), để bé tự áp luật cỡ hạt vào cặp mới (rà chữ tester 11/11, N2).
+> Câu hỏi trục: How can we be sure which soil is fastest? · Làm sao em chắc chắn đất nào cho nước qua nhanh nhất?
+
+> Bốn ô (SK-140 viết lại chữ; thứ tự ô, nhãn, khoá, ảnh giữ): lập kế hoạch (Plan, Keep it fair), rồi làm và đánh giá (Results, Do it better). Ô cuối trả lời trục: làm lại và thấy cùng kết quả thì tin được. Bốn hình là bộ "Thí nghiệm chai" (hình gốc `explore_setup`), cùng nét với kệ Chơi.
+> Ô Kết quả nói luật cỡ hạt, thêm ví dụ "garden soil has smaller grains than sand" để câu q6 (cặp đất vườn, đất cát) áp luật vào cặp mới mà không cần điều ô không nói (K10). Hình vẽ cặp đất cát, đất sét sau khi đổ nước giữ.
 
 ### explore
 id: 1a65819c-2af7-4f75-a5eb-9dabb7fbc058
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -129,19 +133,18 @@ complete_when: all_seen
 label.en: Plan
 label.vi: Lập kế hoạch
 color: cham
-sentence.en: Ask a question, predict, then get your tools ready.
-sentence.vi: Em đặt câu hỏi, dự đoán, rồi chuẩn bị dụng cụ.
+sentence.en: Ask a question, guess, then plan how to find out.
+sentence.vi: Em đặt câu hỏi, đoán trước, rồi lên kế hoạch để tìm ra.
 image.brief: [hình vẽ] Hình gốc bộ "Thí nghiệm chai": hai nửa chai nhựa trong úp ngược làm phễu, đặt trên hai cốc nhựa trong giống hệt nhau, lót giấy lọc; chai bên trái đựng đất cát vàng nhạt, chai bên phải đựng đất sét nâu xám, cùng một lượng; phía trước là một ca đong nhựa đầy nước, không có vạch số; chưa đổ nước; vẽ ngang, nền kem trơn; không có tay, không có người, không có đồng hồ, không có chữ, không có nhãn. Câu q1, q3 dùng lại; bài 15 (câu w1) dùng lại.
 image.alt.en: Two test bottles of soil and a jug of water
 image.alt.vi: Hai chai thí nghiệm đựng đất và một ca nước
 examples.1.en: Which soil lets water through fastest?
 examples.1.vi: Đất nào cho nước qua nhanh nhất?
-examples.2.en: make a prediction
-examples.2.vi: đưa ra dự đoán
-examples.3.en: half bottles and filter paper
-examples.3.vi: nửa chai nhựa và giấy lọc
-examples.4.en: a measuring jug and a timer
-examples.4.vi: ca đong và đồng hồ
+examples.2.en: guess first, before you pour
+examples.2.vi: đoán trước khi đổ nước
+examples.3.en: a measuring jug and a timer
+examples.3.vi: ca đong và đồng hồ
+> SK-140: bỏ "half bottles and filter paper" (ví dụ 4 → còn 3); "make a prediction" đổi thành "guess first" (bỏ từ `prediction`, K14). Ví dụ ba là gốc của q1.
 > Hình gốc bắt buộc (`_topic.md`: 14 · `explore_setup`). Hình không vẽ đồng hồ, để làm được hình câu hỏi q1 (dụng cụ nào đo thời gian) mà không lộ đáp án.
 
 #### group explore_fair
@@ -153,14 +156,13 @@ sentence.vi: Em chỉ thay một thứ, mọi thứ khác giữ nguyên.
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai chai giống hệt nhau, trước mỗi chai một ca nước cùng mực nước, cạnh mỗi chai một đống đất cùng cỡ (bên trái vàng nhạt, bên phải nâu xám); vẽ ngang, nền kem trơn; không có tay, không có chữ, không có vạch số. Từ fair_test dùng lại.
 image.alt.en: Two same bottles, two same jugs, two soils
 image.alt.vi: Hai chai giống nhau, hai ca nước giống nhau, hai loại đất
-examples.1.en: same amount of soil
-examples.1.vi: cùng một lượng đất
-examples.2.en: same amount of water
-examples.2.vi: cùng một lượng nước
-examples.3.en: pour at the same time
-examples.3.vi: đổ nước cùng một lúc
-examples.4.en: change only the soil
-examples.4.vi: chỉ đổi loại đất
+examples.1.en: like a fair race: same start, same track
+examples.1.vi: như cuộc đua công bằng: cùng chỗ xuất phát, cùng đường chạy
+examples.2.en: same amounts of soil and water, same bottles
+examples.2.vi: cùng lượng đất, cùng lượng nước, cùng cỡ chai
+examples.3.en: only the soil changes: we call it a fair test
+examples.3.vi: chỉ loại đất thay đổi: ta gọi đó là thí nghiệm công bằng
+> SK-140: ví dụ ba cũ "pour at the same time" bỏ, ví dụ bốn cũ "change only the soil" gộp vào ví dụ ba (nay có tên). Ví dụ một là so sánh mới (K4), [CẦN KIỂM] cuộc đua công bằng cho trẻ Việt quen (chạy thi cùng vạch xuất phát).
 
 #### group explore_results
 label.en: Results
@@ -171,14 +173,12 @@ sentence.vi: Hạt to cho nước qua nhanh, hạt rất nhỏ thì chậm.
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai", cùng hai chai như `explore_setup` nhưng sau khi đổ nước: cốc dưới chai đất cát (bên trái) có nhiều nước; cốc dưới chai đất sét (bên phải) chỉ có một ít nước, mặt đất sét còn đọng một lớp nước; cạnh hai chai là một đồng hồ bấm giờ không chữ số; nền kem trơn; không có tay, không có chữ, không có vạch số. Từ result dùng lại.
 image.alt.en: Lots of water under one bottle, little under the other
 image.alt.vi: Một cốc hứng nhiều nước, cốc kia ít nước
-examples.1.en: big grains, big spaces
-examples.1.vi: hạt to, khe hở to
-examples.2.en: tiny grains, tiny spaces
-examples.2.vi: hạt rất nhỏ, khe hở rất nhỏ
-examples.3.en: write down what you measure
-examples.3.vi: ghi lại điều em đo được
-examples.4.en: show it on a bar chart
-examples.4.vi: vẽ thành biểu đồ cột
+examples.1.en: big grains, big gaps: water rushes through
+examples.1.vi: hạt to, khe hở to: nước ào qua
+examples.2.en: garden soil has smaller grains than sand
+examples.2.vi: đất vườn có hạt nhỏ hơn cát
+examples.3.en: write what you measure (your data); draw a bar chart
+examples.3.vi: ghi lại số đo (dữ liệu), rồi vẽ biểu đồ cột
 > [CẦN KIỂM] Đất sét giữ nước lâu, mặt đất còn đọng nước (vế "đất ướt hay khô chỉ do mưa" của Oak). `alt` không gọi tên đất của chai nào.
 
 #### group explore_better
@@ -190,15 +190,13 @@ sentence.vi: Em làm lại thí nghiệm để kiểm tra kết quả.
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai bàn tay đeo găng làm vườn rót nước từ ca đong vào một chai thí nghiệm, chỉ thấy hai bàn tay, không thấy mặt; nền kem trơn; không có chữ, không có vạch số. Câu q2 dùng lại làm hình câu hỏi.
 image.alt.en: Gloved hands pouring water into a test bottle
 image.alt.vi: Bàn tay đeo găng rót nước vào chai thí nghiệm
-examples.1.en: do it two or three times
-examples.1.vi: làm lại hai, ba lần
-examples.2.en: measure carefully
-examples.2.vi: đo thật cẩn thận
-examples.3.en: wear gloves with soil
-examples.3.vi: đeo găng tay khi cầm đất
-examples.4.en: wash your hands after
-examples.4.vi: rửa tay sau khi làm xong
-> Ví dụ ba, bốn theo mục An toàn của `_topic.md`. [CẦN KIỂM] khuyến cáo vệ sinh khi trẻ cầm đất.
+examples.1.en: same result again? Now you can trust it
+examples.1.vi: lại ra cùng kết quả? Giờ em tin được rồi
+examples.2.en: do it two or three times
+examples.2.vi: làm lại hai, ba lần
+examples.3.en: measure carefully each time
+examples.3.vi: mỗi lần đo thật cẩn thận
+> SK-140: bỏ hai ví dụ an toàn (đeo găng, rửa tay) khỏi ô Học (G3, K15 ≤ 3); an toàn vẫn ở mục Thí nghiệm ở nhà (Ghi chú cho dev). Ảnh đôi tay đeo găng giữ. Ví dụ một trả lời trục.
 
 ### new_words
 id: 73a5eeb4-14bb-4abb-91be-5e3c43ae49bb
@@ -327,24 +325,24 @@ feedback.vi: Trước khi đổ nước, em đã biết điều này chưa?
 ### q1
 id: e3311bd3-7051-4e06-937a-dc4f56f84729
 format: single_choice
-version: 1
+version: 2
 dok: 1
 prompt.en: Which tool do you use to time the water?
 prompt.vi: Dụng cụ nào đo thời gian nước chảy?
 image.brief: Dùng lại hình `explore_setup`.
 image.alt.en: Two test bottles of soil and a jug of water
 image.alt.vi: Hai chai thí nghiệm đựng đất và một ca nước
-hint.en: Remember the Plan picture.
-hint.vi: Em nhớ lại ô Lập kế hoạch nhé.
-explanation_correct.en: Start the timer as soon as you pour the water.
-explanation_correct.vi: Em bấm đồng hồ ngay khi rót nước vào.
-explanation_wrong.en: A timer measures how long the water takes.
-explanation_wrong.vi: Đồng hồ đo xem nước chảy mất bao lâu.
+hint.en: Think of a tool that counts seconds.
+hint.vi: Em nghĩ tới dụng cụ đếm giây nhé.
+explanation_correct.en: A timer counts seconds, so it shows how long.
+explanation_correct.vi: Đồng hồ đếm giây, nên cho em biết nước chảy mất bao lâu.
+explanation_wrong.en: A timer counts seconds, so it times the water.
+explanation_wrong.vi: Đồng hồ đếm giây, nên đo được thời gian nước chảy.
 > Câu nhớ lại ví dụ bốn ô Lập kế hoạch. Hai lựa chọn sai cũng là dụng cụ đo (nhiệt kế đã học ở *Thời tiết* bài hai, thước kẻ), nên có sức hút. Hình câu hỏi `explore_setup` không vẽ đồng hồ.
 
 #### option q1_thermometer
 correct: false
-feedback.en: A thermometer measures how hot or cold it is.
+feedback.en: A thermometer shows hot or cold, not time.
 feedback.vi: Nhiệt kế đo nóng hay lạnh, không đo thời gian.
 label.en: a thermometer
 label.vi: nhiệt kế
@@ -355,7 +353,7 @@ image.alt.vi: Nhiệt kế treo trong bóng râm
 
 #### option q1_ruler
 correct: false
-feedback.en: A ruler measures how long something is.
+feedback.en: A ruler shows length, not time.
 feedback.vi: Thước kẻ đo độ dài, không đo thời gian.
 label.en: a ruler
 label.vi: thước kẻ
@@ -386,10 +384,10 @@ sentence.vi: Trong {1}, em chỉ thay đổi một thứ.
 answers: q2_fair_test
 hint.en: Think of the test with two bottles of soil.
 hint.vi: Em nghĩ tới thí nghiệm hai chai đất nhé.
-explanation_correct.en: Then you know the one change caused the result.
-explanation_correct.vi: Nhờ vậy em biết kết quả là do thứ được đổi.
-explanation_wrong.en: A fair test changes one thing and keeps the rest.
-explanation_wrong.vi: Thí nghiệm công bằng chỉ đổi một thứ, giữ nguyên phần còn lại.
+explanation_correct.en: Only one thing changes, so you know what caused it.
+explanation_correct.vi: Chỉ một thứ thay đổi, nên em biết nguyên nhân là gì.
+explanation_wrong.en: In a fair test, only one thing is different.
+explanation_wrong.vi: Trong thí nghiệm công bằng, chỉ một thứ khác nhau.
 > SK-047 (15/11, nháp AI): câu Từ mới phải điền một từ core của bài (fair test, measure, result); câu cũ điền "one thing". Câu mới là ý chính hai, chỗ trống là từ `fair_test`. Ba thẻ là ba danh từ của bài thí nghiệm: thí nghiệm công bằng, kết quả (từ `result`), biểu đồ cột (hình của từ `data`); đều là hình vẽ dùng lại, không cần hình mới. `version` 2; ba thẻ khối gỗ bỏ (ba hình đó không còn dùng). Gợi ý cũ trỏ ô "Keep it fair", tên ô gần như là đáp án.
 > (Bản trước 15/11: "A fair test changes {1}." với ba thẻ một thứ, hai thứ, mọi thứ; câu đó hỏi đúng nghĩa của luật, câu mới hỏi tên của luật.)
 
@@ -403,8 +401,8 @@ image.alt.vi: Hai chai giống nhau, hai ca nước giống nhau, hai loại đ�
 #### bank q2_result
 label.en: result
 label.vi: kết quả
-feedback.en: A result is what you find out at the end.
-feedback.vi: Kết quả là điều em biết được lúc cuối.
+feedback.en: A result is what you find, not what you change.
+feedback.vi: Kết quả là điều em tìm ra, không phải điều em thay đổi.
 image.brief: Dùng lại hình `explore_results`.
 image.alt.en: Lots of water under one bottle, little under the other
 image.alt.vi: Một cốc hứng nhiều nước, cốc kia ít nước
@@ -412,8 +410,8 @@ image.alt.vi: Một cốc hứng nhiều nước, cốc kia ít nước
 #### bank q2_chart
 label.en: bar chart
 label.vi: biểu đồ cột
-feedback.en: A bar chart shows your results as bars.
-feedback.vi: Biểu đồ cột vẽ kết quả thành các cột.
+feedback.en: A bar chart shows results, not a test.
+feedback.vi: Biểu đồ cột cho thấy kết quả, nhưng nó không phải là một thí nghiệm.
 image.brief: Dùng lại hình `data`.
 image.alt.en: A bar chart with three bars
 image.alt.vi: Biểu đồ cột có ba cột
@@ -421,21 +419,22 @@ image.alt.vi: Biểu đồ cột có ba cột
 ### q3
 id: 74c83e04-0402-40ae-bb8c-962dae147405
 format: multi_choice
-version: 2
+version: 3
 dok: 2
-prompt.en: Testing which soil holds water, what stays the same?
-prompt.vi: Thử xem đất nào giữ nước, thứ gì giữ nguyên?
+prompt.en: Testing how fast water goes through, what stays the same?
+prompt.vi: Thử xem nước thấm qua đất nhanh thế nào, thứ gì giữ nguyên?
+> SK-140 vòng 3 (08/12, tester K11): câu cũ "which soil holds water" lệch với bài (đất nào cho nước qua nhanh nhất); đổi cho khớp; lựa chọn giữ; `version` 3 (đếm tay 10 từ EN).
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_setup`.
 image.alt.en: Two test bottles of soil and a jug of water
 image.alt.vi: Hai chai thí nghiệm đựng đất và một ca nước
-hint.en: Remember the Keep it fair picture.
-hint.vi: Em nhớ lại ô Giữ công bằng nhé.
-explanation_correct.en: Same bottles and same amounts make the test fair.
-explanation_correct.vi: Chai giống nhau, lượng bằng nhau thì thí nghiệm công bằng.
-explanation_wrong.en: Keep the soil, the water and the bottles the same.
-explanation_wrong.vi: Giữ nguyên lượng đất, lượng nước và cỡ chai.
+hint.en: Think of a fair race. What is the same?
+hint.vi: Em nghĩ tới cuộc đua công bằng. Thứ gì giống nhau nhỉ?
+explanation_correct.en: Same amounts and bottles, so only the soil differs.
+explanation_correct.vi: Lượng và chai giống nhau, nên chỉ có đất khác nhau.
+explanation_wrong.en: Only the soil changes, so keep the rest the same.
+explanation_wrong.vi: Chỉ loại đất thay đổi, nên giữ nguyên phần còn lại.
 > SK-047 (15/11, nháp AI): câu có ba đáp án đúng (luật phân bố MC của chủ đề). Lựa chọn sai `q3_drips` thay bằng `q3_bottles` (cỡ chai, đúng), dùng lại hình kệ Chơi; `version` 2. Bẫy mạnh nhất giữ: loại đất là thứ được thay đổi. Hai lời giải thích sửa theo.
 > A2 (SK-043, 14/11): câu hỏi cũ mười sáu chữ (hai câu, có nhân vật Lan), nay mười chữ.
 > DOK 2: áp luật thí nghiệm công bằng vào một câu hỏi mới (đất nào giữ nước tốt nhất). Hai lựa chọn sai có sức hút mạnh: loại đất là thứ được thay đổi; lượng nước chảy xuống là thứ cần đo (sẽ khác nhau). Bốn lựa chọn ứng với ba nhóm phần Chơi, cùng là hình vẽ bộ "Thí nghiệm chai".
@@ -488,9 +487,9 @@ image.alt.en: Two test bottles of soil and a jug of water
 image.alt.vi: Hai chai thí nghiệm đựng đất và một ca nước
 chart.unit.en: cups of water caught in one minute
 chart.unit.vi: số cốc nước hứng được trong một phút
-hint.en: More water makes a taller bar.
-hint.vi: Nước càng nhiều thì cột càng cao.
-explanation_correct.en: Sandy soil has big grains, so water ran through fast.
+hint.en: Look at which bar is tallest.
+hint.vi: Em nhìn xem cột nào cao nhất nhé.
+explanation_correct.en: Sandy soil has big grains, so water ran fast.
 explanation_correct.vi: Đất cát hạt to, nên nước chảy qua nhanh.
 explanation_wrong.en: Sandy soil has the tallest bar, so the most water.
 explanation_wrong.vi: Cột đất cát cao nhất, tức là nhiều nước nhất.
@@ -552,8 +551,8 @@ hint.en: Think about grain size and water.
 hint.vi: Em nghĩ về cỡ hạt và nước nhé.
 explanation_correct.en: Sand leaves big gaps, so rain drains away fast.
 explanation_correct.vi: Cát để khe rộng, nên nước mưa thoát nhanh.
-explanation_wrong.en: Sand's big grains let water drain through.
-explanation_wrong.vi: Hạt cát to cho nước thấm qua.
+explanation_wrong.en: Big grains let water through, so sand fixes puddles.
+explanation_wrong.vi: Hạt to cho nước qua, nên cát giúp hết vũng nước.
 > A2 (SK-043, 14/11): câu hỏi cũ hai mươi hai chữ (hai câu), nay tám chữ; hình câu hỏi (sân đất đọng vũng sau mưa) giữ ngữ cảnh.
 > DOK 2: áp ý chính ba vào một việc thật ở trường (ví dụ Oak là sân bóng bầu dục lầy, đổi thành sân bóng đất của trường). Hai lựa chọn sai đều là hạt rất nhỏ (đất sét, bùn mịn), có sức hút vì cũng là thành phần của đất.
 > Ba hình vẽ đất của bài 11 (cát, đất sét, bùn mịn), cùng nét.
@@ -569,8 +568,8 @@ image.alt.vi: Một đống cát nhỏ
 
 #### option q5_clay
 correct: false
-feedback.en: Clay has tiny grains that hold water in.
-feedback.vi: Đất sét hạt nhỏ, giữ nước lại.
+feedback.en: Clay has tiny grains, so it holds water in.
+feedback.vi: Đất sét hạt rất nhỏ, nên giữ nước lại.
 label.en: clay
 label.vi: đất sét
 image.brief: Dùng lại hình `clay` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): lump of wet clay soil
@@ -609,16 +608,16 @@ answer: false
 image.brief: Dùng lại hình `tray_garden_sand`.
 image.alt.en: A pile of garden soil and one of sand
 image.alt.vi: Một đống đất vườn và một đống đất cát
-hint.en: Remember the grains in each soil.
-hint.vi: Em nhớ lại hạt của từng loại đất nhé.
-explanation_correct.en: Sand's big grains let water rush through faster.
-explanation_correct.vi: Đất cát hạt to nhất nên nước chảy qua nhanh hơn.
-explanation_wrong.en: Water goes faster through sand than garden soil.
-explanation_wrong.vi: Nước thấm qua đất cát nhanh hơn đất vườn.
+hint.en: Compare the grains of garden soil and sand.
+hint.vi: Em so sánh hạt của đất vườn và đất cát nhé.
+explanation_correct.en: Sand has bigger grains, so water rushes through faster.
+explanation_correct.vi: Cát có hạt to hơn, nên nước ào qua nhanh hơn.
+explanation_wrong.en: Garden soil has finer grains, so water goes slower.
+explanation_wrong.vi: Đất vườn có hạt mịn hơn, nên nước đi chậm hơn.
 feedback_true.en: Garden soil has smaller grains than sand.
 feedback_true.vi: Đất vườn có hạt nhỏ hơn đất cát.
 > Rà chữ tester 11/11 (N2): lời Na cũ ("Water goes through sand and clay at the same speed.") chỉ ở mức DOK 2, vì cặp đất cát và đất sét bé đã gặp ba lần trong bài (ô Kết quả, câu q4, hình `explore_setup`). Lời Na mới là cặp đất vườn và đất cát: có ở kệ Chơi (`tray_garden_sand`) nhưng bài chưa nói bên nào nhanh hơn. Giữ key `all_soil_drains_same`, đáp án Sai. Lệch chữ so với `_topic.md` (mục "Câu sáu, lời Na"), giữ ý. Cả màn mười bảy từ EN.
-> DOK 3: bé phải nối "đất vườn có hạt nhỏ, bùn mịn, đất sét và chất hữu cơ" (bài 11, bài 12 từ `loam`) với luật cỡ hạt (ô Kết quả) để bác lời Na.
+> DOK 3: bé phải nối "đất vườn có hạt nhỏ hơn cát" (ô Kết quả ví dụ hai, SK-140) với luật cỡ hạt (ô Kết quả) để bác lời Na. (Bản cũ nhắc từ `loam`, đã bỏ ở bài chín.)
 > [CẦN KIỂM] Đất vườn nhiều hạt nhỏ và chất hữu cơ nên cho nước qua chậm hơn đất cát.
 > Giải thích khi đúng không mở đầu bằng "Yes!" (đáp án Sai).
 
@@ -737,7 +736,8 @@ image.alt.vi: Ruộng lúa bậc thang
   - Khởi động: `single_choice` (w1, ba lựa chọn), `true_false` (w2, Đúng). DOK một. `recall_from.lesson`: `da-va-dat/the-nao-la-dat-tot`, `da-va-dat/da-nao-tham-nuoc`.
   - Quiz: `single_choice` (q1, q5; ba lựa chọn), `picture_bar_chart` (q4, ba cột), `fill_blank_bank` (q2, ba thẻ), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q6 Sai, `speaker: na`, `misconception: all_soil_drains_same`). Năm format.
   - **q4 `picture_bar_chart` (14/11, `version` 2, theo dev SK-043):** `#### option` thứ i ứng với `#### bar` thứ i, cùng nhãn; lựa chọn không có hình; cột không có hình. Cột trái sang phải: `q4_bar_garden` (sáu), `q4_bar_sand` (chín), `q4_bar_clay` (hai), `value` [CẦN KIỂM]. `chart.unit` "water caught in one minute". Hình câu hỏi là ô ảnh đất cát (màn `chart-ask`). `FORMAT_FIRST_APP_VERSION.picture_bar_chart` còn `null` tới khi ios-dev có renderer, nên `build` có thể báo `format_not_rendered` cho bài này.
-- **`version` (tester SK-063 N1, 22/11):** w1 lên 2 (đổi câu hỏi, gợi ý, giải thích khi đúng). Câu, khối khác giữ.
+- **`version` (SK-140, 08/12):** w1 3 (giải thích khi đúng đổi nghĩa), w2 2 (giải thích khi đúng), `explore` 2, q1 2 (giải thích khi đúng). Câu, khối khác giữ; q4 giữ nguyên cấu trúc (cột, lựa chọn, `chart.unit`, key) nên `SK047FlowUITests` không đổi. Không id nào bỏ, không block mới. `tts` chạy lại: Mục tiêu, ý chính 1, 2, câu hỏi trục, câu chính và ví dụ ô Học (cả bốn ô), mọi hint/explanation/feedback Quiz và Khởi động.
+- **Ghi chú cũ (SK-063, 22/11):** w1 lên 2 (đổi câu hỏi, gợi ý, giải thích khi đúng).
 - **Tham chiếu:** chạy `ids` cho bài 5 và bài 13 trước bài này (số bài cũ; theo SK-062 là bài 5 và bài 10, cả hai đã có id).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ; cột biểu đồ không xáo).
 - **15/11 (SK-047):** q2 câu Từ mới "fair test", `version` 2; q3 `multi_choice` ba đáp án đúng, `version` 2; q4 hỏi dữ liệu ("Which soil let the most water through?"), hình câu hỏi `explore_setup`, đơn vị "cups of water", `version` 3.

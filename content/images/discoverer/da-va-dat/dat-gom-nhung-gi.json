@@ -135,7 +135,12 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
     },
     "q1": {
-      "same_as": "vocab.prediction"
+      "own": {
+        "file": "content/images/own/da-va-dat/b11-prediction.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar of muddy water, just shaken",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-140 (designer 08/12): chủ ảnh chuyển từ từ vựng `prediction` (bỏ khỏi bài, K14) sang hình câu q1; câu q4 và bài 09 (w1) dùng lại. File giữ tên b11-prediction.jpg (khoá cache)."
     },
     "q1.q1_stones": {
       "same_as": "tray.tray_stones"
@@ -199,7 +204,7 @@
       "same_as": "tray.tray_plastic_bag"
     },
     "q4": {
-      "same_as": "vocab.prediction"
+      "same_as": "q1"
     },
     "q4.q4_clay_bottom": {
       "own": {
@@ -294,14 +299,6 @@
       "title": "A lump of soft clay",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Không có ảnh khối đất sét hợp lệ (Commons 11/11)."
     },
-    "vocab.prediction": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b11-prediction.jpg",
-        "method": "drawn"
-      },
-      "title": "A jar of muddy water, just shaken",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
     "reward.spoon_soil_card": {
       "own": {
         "file": "content/images/own/da-va-dat/b11-spoon_soil_card.jpg",
@@ -327,7 +324,7 @@
       "note": "SK-071/SK-079 (designer 29/11): nơi giữ brief gốc; chép mục ảnh đang trỏ ({\"same_as\":\"tray.tray_honey\",\"lesson\":\"da-va-dat/hoa-thach-hinh-thanh-the-nao\"}), cùng ảnh, cùng crop, để chỗ khác same_as về đây."
     },
     "w1.w1_resin": {
-      "same_as": "vocab.resin",
+      "same_as": "tray.tray_amber_group",
       "lesson": "da-va-dat/hoa-thach-hinh-thanh-the-nao"
     },
     "w1.w1_ice": {

@@ -256,7 +256,7 @@
         "file": "content/images/own/da-va-dat/vo-trai-dat.q5.q5_orange.jpg",
         "method": "drawn"
       },
-      "title": "Half an orange with its peel",
+      "title": "Half an orange with its skin",
       "note": "Designer (agent) 22/11 vẽ bằng SVG (brief [hình vẽ]): nửa quả cam bổ ngang nhìn thẳng mặt cắt, vỏ cam dày, cùi trắng, mười múi; cạnh vỏ thấy ở dưới. Cùng nét, cùng cỡ với q5_egg, q5_melon. Nền giấy, 1024×410. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.q5.q5_orange.svg"
     },
     "q5.q5_melon": {
@@ -264,7 +264,7 @@
         "file": "content/images/own/da-va-dat/vo-trai-dat.q5.q5_melon.jpg",
         "method": "drawn"
       },
-      "title": "A slice of watermelon with its rind",
+      "title": "A slice of watermelon with its skin",
       "note": "Designer (agent) 22/11 vẽ bằng SVG (brief [hình vẽ]): miếng dưa hấu nửa tròn bổ từ quả tròn nhỏ, nhìn thẳng mặt cắt, vỏ xanh và cùi trắng xanh dày, ruột đỏ có hạt. Cùng nét, cùng cỡ với q5_egg, q5_orange. Nền giấy, 1024×410. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.q5.q5_melon.svg"
     },
     "q6": {

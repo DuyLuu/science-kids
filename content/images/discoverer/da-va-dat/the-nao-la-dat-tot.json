@@ -98,8 +98,8 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "SK-063 (designer 22/11): lớp lá rụng mùa thu dày phủ kín mặt đất dưới tán rừng, chụp thấp gần mặt đất; không người, không đường đi, không chữ. Chỉ thấy lá, không thấy đất mùn (khác ảnh explore_humus)."
     },
-    "vocab.nutrient": {
-      "same_as": "tray_rotting_leaves",
+    "vocab.organic_matter": {
+      "same_as": "learn.explore.explore_organic",
       "lesson": "da-va-dat/dat-gom-nhung-gi"
     },
     "vocab.earthworm": {
@@ -195,7 +195,7 @@
       "lesson": "da-va-dat/hoa-thach-hinh-thanh-the-nao"
     },
     "q3.q3_earthworm": {
-      "same_as": "vocab.earthworm"
+      "same_as": "tray.tray_earthworm"
     },
     "q3.q3_dragonfly": {
       "same_as": "q3.q3_dragonfly",

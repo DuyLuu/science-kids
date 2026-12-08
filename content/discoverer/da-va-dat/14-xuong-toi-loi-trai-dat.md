@@ -14,7 +14,7 @@ ai_draft: true
 en: Down to Earth's core
 vi: Xuống tới lõi Trái Đất
 > Khớp từng chữ SK-062 bảng 1c, bài 14. Bài `extension` cuối chuỗi ba bài cấu tạo Trái Đất, thay chỗ bài lưu kho `15-nha-dia-chat-lam-gi.md`. Bài cuối chủ đề nên `stage: review`: Khởi động ôn trộn (bài mười ba, bài mười hai, *Bên trong Trái Đất*), câu q5 nhớ lại lớp manti là đá nóng (điền từ, ảnh vật liệu).
-> **Tên gọi:** tên bài dùng "lõi Trái Đất" (danh mục SK-062). *Bên trong Trái Đất* và sách Địa lí lớp sáu dùng "nhân Trái Đất" [CẦN KIỂM tên theo sách]. Bài này nối hai chữ ở Mục tiêu và ô Học đầu tiên ("lõi Trái Đất, tức nhân Trái Đất"), rồi dùng "nhân ngoài", "nhân trong" trong cả bài, cho khớp bài bé đã học. Đề xuất PM ở mục Còn mở của `_topic.md`.
+> **Tên gọi:** tên bài dùng "lõi Trái Đất" (danh mục SK-062). *Bên trong Trái Đất* và sách Địa lí lớp sáu dùng "nhân Trái Đất" [CẦN KIỂM tên theo sách]. Bài này nối hai chữ ở Mục tiêu ("lõi Trái Đất và vì sao ta biết về nó"; SK-140: ô Học đầu không còn câu "lõi, tức nhân" nữa), rồi dùng "nhân", "nhân ngoài", "nhân trong" trong cả bài, cho khớp bài bé đã học. Đề xuất PM ở mục Còn mở của `_topic.md`.
 
 ## Mục tiêu
 en: I can describe the core and how we know it.
@@ -25,14 +25,17 @@ vi: Em mô tả được lõi Trái Đất và vì sao ta biết về nó.
 > Misconception mới `cannot_know_core` (`_topic.md`), gắn câu q6 (Na chưa đúng). Bài sửa ở ý chính ba, ô Sóng động đất và câu q3 (Chơi mới không còn nhóm "Manh mối").
 
 ## Ý chính
-1.en: The outer core is hot liquid metal.
-1.vi: Nhân ngoài là kim loại lỏng, rất nóng.
-2.en: At the very centre, the inner core is solid metal.
-2.vi: Ở chính giữa, nhân trong là kim loại rắn.
+1.en: Under the mantle, hot metal slowly flows. We call it the outer core.
+1.vi: Dưới lớp manti, kim loại nóng chảy rất chậm. Ta gọi nó là nhân ngoài.
+2.en: At the very centre, hot metal is squeezed solid. We call it the inner core.
+2.vi: Ở chính giữa, kim loại nóng bị ép chặt thành rắn. Ta gọi nó là nhân trong.
 3.en: Nobody has been there. Earthquake waves tell us what it is like.
 3.vi: Chưa ai xuống tới đó. Sóng động đất cho ta biết nhân ra sao.
-> SK-065 mục F2 (23/11; góp ý một của tester SK-063): ý chính hai rút còn một câu, mười từ EN (trước là hai câu, mười lăm từ). Giữ ý "kim loại rắn"; thêm "ở chính giữa" cho khớp câu ví dụ từ `inner_core` và câu w1 của *Trái Đất tự quay: ngày và đêm*. Ý "nóng gần bằng bề mặt Mặt Trời" không vừa mười từ cùng ý kim loại rắn, nên ở lại ô Học: ví dụ hai của ô `explore_inner` ("nearly as hot as the Sun's surface" · "nóng gần bằng bề mặt Mặt Trời") đã có từ trước, giữ chữ "bề mặt Mặt Trời". Phiên chính chạy lại `tts` EN và VI cho ý chính hai.
-> Ý chính ba vẫn hai câu, mỗi câu tối đa mười từ. Ba ý đi từ ngoài vào trong (nhân ngoài, nhân trong), rồi tới câu hỏi trừu tượng nhất: làm sao biết được nơi không ai tới. Ghép ý chính với ô (`KeyPointPictures.match`, tính lại 23/11): ý hai vẫn ghép ô Nhân trong (inner, core, solid, metal).
+> Ba ý đi từ ngoài vào trong (nhân ngoài, nhân trong), rồi tới câu hỏi trừu tượng nhất: làm sao biết được nơi không ai tới. Ý 1, 2 viết lại (SK-140): tả trước, tên sau, che "outer core", "inner core" vẫn còn một điều bé hiểu; ý 3 giữ chữ cũ (không cần clip mới). Ghép ý chính với ô (tính tay): ý một ↔ ô Nhân ngoài (under, mantle, hot, metal, flows), ý hai ↔ ô Nhân trong (centre, squeezed, solid, metal), ý ba ↔ ô Sóng động đất (earthquake, waves, inside).
+> K1–K16 (SK-140, 08/12): trước, trượt K1 (ô đầu mở bằng "core", không nhắc điều đã học), K3, K4, K5, K8 (ý 1, 2 "X is <thuật ngữ>"), K14 (máy 5: outer core, inner core, liquid, solid, metal), K15 (ô hai, ba, bốn 3–4 ví dụ, ba sự kiện mỗi ô), K13 (nhiều giải thích chép câu chính; audit B1) và K12, K11 nhẹ; sau, đạt cả 16. Bậc: dựng lại theo luật đếm (K14 vượt, trượt 6 nặng); mức sửa thực: viết lại ý chính 1, 2, câu chính cả bốn ô, ví dụ ô, giải thích/gợi ý Khởi động và Quiz; **giữ** thứ tự bốn ô, Chơi `stack` năm tầng, định dạng và đáp án mọi câu Quiz, ảnh. K14 tay = 3 (outer core, inner core, liquid); **K14 máy 4 / thật 3: `earthquake waves` là cụm từ đã học (`earthquake` ở *Bề mặt Trái Đất* 05, `waves`), nghĩa tự hiểu được, chỉ là nhãn ô 4, không là khối từ vựng; pm nhận ở mức bài 08/12 (SK-140 Quyết định đã ghi)**; `solid` đã học (#1 "mostly solid", bài 12), `earthquake` (#1 bài 5), `core`, `mantle`, `crust` (#1) đã học; `metal`, `iron` là từ thường (vẫn là khối từ vựng extra, pm quyết nhận). K16: không số (Mặt Trời làm mốc "nóng gần bằng bề mặt").
+> Vòng 3 (08/12, tester; nháp AI): ô Sóng động đất ví dụ hai "record the shaking", ví dụ ba "the waves bring clues from deep inside" (bỏ sự kiện sóng dừng, K15); q3 gợi ý đổi "Think how scientists hear inside Earth." (hết trùng q6); `explore` `version` 2. Nợ (giữ): q5 điền "mantle" (`vocab_item_uses_lesson_word`; "mantle" có ở ý chính 1 và w1, bài `stage: review`, tester cho chấp nhận); K11 ba câu "định nghĩa → tên" (w3, q5, q1) vì đổi q1 sẽ đổi hình/lựa chọn.
+> **G4 với *Bề mặt Trái Đất* 03 (xử lý):** ô đầu "Two parts" chỉ nhắc mô hình quả trứng ("In the egg model, the core is the yolk"), không dạy lại ba lớp. Đào sâu điều #1 chưa dạy (#1 ghi rõ để dành): nhân có hai phần (ngoài chảy chậm, trong bị ép chặt nên rắn), và cách ta biết bên trong mà chưa ai tới: sóng động đất.
+> Soát K5, K8, K10, K13: K5 đạt (trục dưới `## Học`; ví dụ ba ô Nhân ngoài "so what is in the middle?" và ví dụ ba ô Nhân trong "nobody has been there, so how do we know?" là câu hỏi dẫn, VI cũng là câu hỏi; ô cuối Sóng động đất trả lời). K8 đạt (ý 1, 2 tả trước "We call it …" sau; ý 3 không thuật ngữ mới). K10 đạt (q1 ← ô Nhân ngoài ví dụ một; q2 ← ô Nhân trong câu chính và ví dụ một; q3 ← ô Sóng động đất; q4 ← ô Hai phần và hai ô nhân; q5 ← w1 hôm nay ôn "manti là đá nóng" (#1) và ô Nhân ngoài "Under the mantle"; q6 ← ô Nhân trong ví dụ ba và ô Sóng động đất; w1 ← #1; w2 ← bài 13; w3 ← bài 12). K13 đạt (mỗi `explanation_*` có vì/nên/so sánh; đã đếm tay ≤ 10 từ).
 > [CẦN KIỂM] Nhân ngoài là sắt, ni-ken lỏng; nhân trong là sắt, ni-ken rắn vì sức ép cực lớn; nhân trong nóng khoảng năm nghìn tới sáu nghìn độ C, bề mặt Mặt Trời khoảng năm nghìn năm trăm độ C, nên nói "nóng gần bằng"; từ mặt đất tới tâm Trái Đất khoảng sáu nghìn ba trăm bảy mươi ki-lô-mét; một loại sóng động đất (sóng ngang) không đi qua được chất lỏng, nên không qua được nhân ngoài: đó là bằng chứng nhân ngoài lỏng. Chữ cho trẻ không đưa số nào (khuyến nghị 5).
 
 ## Khởi động
@@ -57,10 +60,10 @@ image.alt.vi: Mặt cắt Trái Đất, tô rõ lớp manti
 answer: true
 hint.en: Think of the egg white in the egg model.
 hint.vi: Em nghĩ tới lòng trắng trong mô hình quả trứng nhé.
-explanation_correct.en: Even very hot, the mantle stays mostly solid.
-explanation_correct.vi: Dù rất nóng, lớp manti phần lớn vẫn rắn.
-explanation_wrong.en: The mantle is very hot, but mostly still solid.
-explanation_wrong.vi: Lớp manti rất nóng, nhưng phần lớn vẫn rắn.
+explanation_correct.en: Like boiled egg white, the mantle is mostly solid.
+explanation_correct.vi: Giống lòng trắng trứng luộc, lớp manti phần lớn là rắn.
+explanation_wrong.en: Like egg white, the mantle is hot but mostly solid.
+explanation_wrong.vi: Giống lòng trắng trứng, lớp manti nóng nhưng phần lớn vẫn rắn.
 feedback_false.en: Even very hot rock can stay solid deep down.
 feedback_false.vi: Ở rất sâu, đá rất nóng vẫn có thể rắn.
 > Câu khẳng định khớp ý chính hai và món ví dụ "mostly solid" ở ô Lớp manti của *Bên trong Trái Đất*. Gợi ý trỏ mô hình quả trứng luộc (lòng trắng rắn), không trỏ tên ô. Không nhắc "biển dung nham" ở bất kỳ chỗ nào (khuyến nghị 5).
@@ -78,12 +81,12 @@ prompt.vi: Vỏ Trái Đất mỏng nhất ở đâu?
 image.brief: Dùng lại hình `deep_hole` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): drilling rig island sea ice aerial
 image.alt.en: A drilling tower and a very deep hole
 image.alt.vi: Tháp khoan và một hố khoan rất sâu
-hint.en: Remember the ship in the last lesson's challenge.
-hint.vi: Em nhớ lại con tàu ở câu thử thách bài trước nhé.
-explanation_correct.en: Ocean crust is thin, dark lava rock.
-explanation_correct.vi: Vỏ dưới đại dương là lớp đá dung nham sẫm màu, mỏng.
-explanation_wrong.en: The crust is thinnest under the deep ocean.
-explanation_wrong.vi: Vỏ Trái Đất mỏng nhất ở dưới đại dương sâu.
+hint.en: Think of the crust under land and under sea.
+hint.vi: Em nghĩ tới lớp vỏ dưới đất liền và dưới biển nhé.
+explanation_correct.en: Under the sea, crust is thinner than under land.
+explanation_correct.vi: Dưới biển, lớp vỏ mỏng hơn dưới đất liền.
+explanation_wrong.en: Land crust is thick. Sea crust is the thin one.
+explanation_wrong.vi: Vỏ dưới đất liền dày. Vỏ dưới biển mới là loại mỏng.
 > Ba lựa chọn là ba món kệ Chơi bài mười ba, cùng là ảnh cảnh chụp xa. Gợi ý trỏ bằng chứng (câu q6 bài mười ba: khoan từ tàu thì gần lớp manti hơn), không trỏ tên ô.
 
 #### option w2_ocean
@@ -128,10 +131,10 @@ image.alt.en: A deep pit dug in a field
 image.alt.vi: Hố đào sâu giữa đồng
 hint.en: Remember digging down through the layers.
 hint.vi: Em nhớ lại lúc đào xuống qua các lớp nhé.
-explanation_correct.en: Under bedrock, the crust goes on, then the mantle.
-explanation_correct.vi: Dưới đá gốc là phần còn lại của vỏ, rồi tới lớp manti.
-explanation_wrong.en: Bedrock is the solid rock under the soil.
-explanation_wrong.vi: Đá gốc là khối đá rắn dưới lớp đất.
+explanation_correct.en: Bedrock lies under soil, so it tops the crust.
+explanation_correct.vi: Đá gốc nằm dưới lớp đất, nên là phần trên của vỏ.
+explanation_wrong.en: Loose soil sits on top. Bedrock is whole rock.
+explanation_wrong.vi: Đất tơi nằm trên cùng. Đá gốc là khối đá liền.
 > Ba lựa chọn là ba ảnh chụp gần từng lớp của bài mười hai.
 
 #### option w3_bedrock
@@ -164,13 +167,16 @@ image.alt.vi: Mảnh đá góc cạnh lẫn đất
 
 ## Học
 
+> Câu hỏi trục: How do we know what is inside Earth? · Làm sao ta biết bên trong Trái Đất có gì?
+> SK-140 (08/12): bài cuối chủ đề trả lời Câu hỏi lớn bằng một mạch: nhắc mô hình quả trứng (ô một), nhân ngoài chảy chậm (ô hai), nhân trong bị ép chặt nên rắn (ô ba), rồi ta biết được nhờ sóng động đất (ô cuối). Hai câu hỏi dẫn nối ô: "so what is in the middle?" (ô hai) và "nobody has been there, so how do we know?" (ô ba).
+> [CẦN KIỂM] Hai so sánh mới. (1) "Bị ép như người trên xe buýt đông chật": nhân trong rắn vì sức ép rất lớn nên các hạt không chuyển động tự do; điểm giống: bị ép chặt thì không xoay xở, không chảy; điểm khác: xe buýt không nóng và người vẫn cựa quậy được. Câu không nói "chặt thì rắn". (2) "Gõ vào quả dưa để nghe bên trong": sóng âm đi qua dưa cho manh mối về bên trong; sóng động đất cũng đi xuyên vật chất và đổi theo vật chất nó đi qua. Điểm khác: sóng động đất đi xuyên cả Trái Đất, máy ghi ở xa.
 > Bốn ô, từ toàn bộ nhân (hai phần), tới từng phần (ngoài lỏng, trong rắn), tới cách nhà khoa học biết.
 > Bốn hình giấy cắt style E cùng một mặt cắt Trái Đất bị cắt bỏ một góc (Duy cho phép 20/11, SK-063 mục E; không có ảnh thật cho bên trong Trái Đất). Mặt ngoài tô một màu chàm trơn (designer 22/11, cùng màu mặt ngoài ở *Bên trong Trái Đất*; brief cũ ghi xanh lục), **không vẽ châu lục, bản đồ, bờ biển**. Lớp manti trông như đá nóng (đỏ, cam sẫm), không chảy, không sủi bọt; nhân không có ngọn lửa (giữ cách vẽ của *Bên trong Trái Đất*). Tỉ lệ [CẦN KIỂM]: vỏ là viền mỏng; lớp manti dày; nhân ngoài là vành dày; nhân trong là khối cầu nhỏ ở giữa.
 
 ### explore
 id: 6cfa86a5-3356-4c3b-a1d9-99ce748f6019
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -179,74 +185,71 @@ complete_when: all_seen
 label.en: Two parts
 label.vi: Hai phần
 color: vang_hoe
-sentence.en: Earth's core has two parts, outer and inner.
-sentence.vi: Lõi Trái Đất, tức nhân Trái Đất, có hai phần: nhân ngoài và nhân trong.
+sentence.en: In the egg model, the core is the yolk.
+sentence.vi: Trong mô hình quả trứng, nhân Trái Đất là lòng đỏ.
 image.brief: [tự vẽ] Giấy cắt style E, hình gốc của bài: Trái Đất tròn bị cắt bỏ một góc như cắt múi bưởi, thấy bên trong: viền vỏ nâu rất mỏng, lớp manti đỏ cam sẫm dày, vành nhân ngoài màu cam vàng, khối cầu nhân trong vàng nhạt ở chính giữa; mặt ngoài Trái Đất một màu chàm trơn (như *Bên trong Trái Đất*); không nét viền, không chữ, không số, không mũi tên, không châu lục, không bản đồ, không bờ biển, không ngọn lửa. Ba ô sau là ba bản của hình này, mỗi bản làm nổi một phần. Câu q1 dùng lại hình này (hình câu hỏi).
 image.alt.en: Earth cut open, with a two-part core
 image.alt.vi: Mặt cắt Trái Đất, nhân có hai phần
-examples.1.en: the outer core
-examples.1.vi: nhân ngoài
-examples.2.en: the inner core, right in the middle
-examples.2.vi: nhân trong, ở chính giữa
-examples.3.en: both made mostly of iron
-examples.3.vi: cả hai chủ yếu là sắt
-examples.4.en: about half as wide as Earth
-examples.4.vi: rộng khoảng một nửa Trái Đất
-> Câu VI nối chữ "lõi" của tên bài với chữ "nhân" bé đã học; câu EN chỉ một chữ "core". [Nghe thử] câu VI có dấu phẩy và dấu hai chấm.
-> [CẦN KIỂM] Nhân chủ yếu là sắt (và ni-ken); bán kính nhân khoảng ba nghìn năm trăm ki-lô-mét, hơn một nửa bán kính Trái Đất, nên "rộng khoảng một nửa Trái Đất".
+examples.1.en: but the real core has two parts
+examples.1.vi: nhưng nhân thật có hai phần
+examples.2.en: one part wraps around the other
+examples.2.vi: một phần bọc quanh phần kia
+examples.3.en: so what is each part like?
+examples.3.vi: vậy mỗi phần ra sao?
+> G4: ô đầu chỉ nhắc mô hình quả trứng của *Bề mặt Trái Đất* 03 (K1), rồi mở điều #1 chưa dạy: nhân có hai phần. Câu VI bỏ "lõi Trái Đất, tức nhân Trái Đất"; tên bài vẫn "lõi" (danh mục SK-062), trong bài chỉ dùng "nhân" (K7, như audit B1); đề xuất pm ở `_topic.md` mục Còn mở giữ nguyên. Bỏ hai ví dụ "both made mostly of iron", "about half as wide as Earth" (K15, K16; ý "sắt" nằm ở thẻ từ vựng `metal`).
+> [CẦN KIỂM] Nhân chủ yếu là sắt (và ni-ken); bán kính nhân khoảng ba nghìn năm trăm ki-lô-mét, hơn một nửa bán kính Trái Đất (chữ cho trẻ không đưa số này).
 
 #### group explore_outer
 label.en: Outer core
 label.vi: Nhân ngoài
 color: do_son
-sentence.en: The outer core is hot liquid metal that slowly flows.
-sentence.vi: Nhân ngoài là kim loại lỏng rất nóng, chảy rất chậm.
+sentence.en: Under the mantle, hot metal slowly flows.
+sentence.vi: Dưới lớp manti, kim loại nóng chảy rất chậm.
 image.brief: [tự vẽ] Cùng hình giấy cắt gốc của ô `explore_two_parts`; bản này giữ rõ vành nhân ngoài màu cam vàng (thêm vài đường cong nhẹ như dòng chảy chậm, không phải lửa), làm nhạt các lớp còn lại. Không có chữ. Câu q1 dùng lại hình này (lựa chọn đúng); từ `outer_core` dùng lại.
 image.alt.en: Earth cut open, the outer core shown
 image.alt.vi: Mặt cắt Trái Đất, tô rõ nhân ngoài
-examples.1.en: liquid, like melted iron
-examples.1.vi: lỏng như sắt nóng chảy
-examples.2.en: just under the mantle
-examples.2.vi: ngay dưới lớp manti
-examples.3.en: it moves very slowly
-examples.3.vi: chuyển động rất chậm
-> [CẦN KIỂM] Nhân ngoài là kim loại lỏng, chuyển động (dòng đối lưu) rất chậm.
+examples.1.en: a liquid, like melted iron
+examples.1.vi: là chất lỏng, như sắt nóng chảy
+examples.2.en: it wraps around the middle
+examples.2.vi: nó bọc quanh phần chính giữa
+examples.3.en: so what is in the middle?
+examples.3.vi: vậy ở chính giữa có gì?
+> [CẦN KIỂM] Nhân ngoài là kim loại lỏng, chuyển động (dòng đối lưu) rất chậm. Bỏ ví dụ "just under the mantle" (đã ở câu chính) và "it moves very slowly" (đã ở câu chính "slowly flows"): K15.
 
 #### group explore_inner
 label.en: Inner core
 label.vi: Nhân trong
 color: gi_dong
-sentence.en: The inner core is a solid ball of metal.
-sentence.vi: Nhân trong là một khối cầu kim loại rắn.
+sentence.en: At the very centre, hot metal is squeezed solid.
+sentence.vi: Ở chính giữa, kim loại nóng bị ép chặt thành rắn.
 image.brief: [tự vẽ] Cùng hình giấy cắt gốc của ô `explore_two_parts`; bản này giữ rõ khối cầu nhân trong vàng nhạt ở chính giữa, làm nhạt các lớp còn lại; không có ngọn lửa, không có tia sáng. Không có chữ. Câu q1 (lựa chọn sai), hình câu q2 và từ `inner_core` dùng lại hình này.
 image.alt.en: Earth cut open, the inner core shown
 image.alt.vi: Mặt cắt Trái Đất, tô rõ nhân trong
-examples.1.en: the hottest part of Earth
-examples.1.vi: phần nóng nhất của Trái Đất
+examples.1.en: squeezed like people on a full bus
+examples.1.vi: bị ép chặt như người trên xe buýt đông
 examples.2.en: nearly as hot as the Sun's surface
 examples.2.vi: nóng gần bằng bề mặt Mặt Trời
-examples.3.en: squeezed so hard it stays solid
-examples.3.vi: bị ép chặt tới mức vẫn rắn
-> Ví dụ hai là so sánh duy nhất về độ nóng (khuyến nghị 5); không có hình Mặt Trời trong bài (SK-063 mục E: không dùng ảnh Mặt Trời làm ví dụ "nóng như Mặt Trời"). [CẦN KIỂM] như ghi chú ở Ý chính.
+examples.3.en: nobody has been there, so how do we know?
+examples.3.vi: chưa ai xuống tới đó, vậy làm sao ta biết?
+> Ví dụ một là so sánh K4 cho "bị ép chặt" (xem [CẦN KIỂM] dưới `## Học`; audit B1). Ví dụ hai là so sánh duy nhất về độ nóng (khuyến nghị 5); không có hình Mặt Trời trong bài (SK-063 mục E: không dùng ảnh Mặt Trời làm ví dụ "nóng như Mặt Trời"). Ví dụ ba là câu hỏi dẫn sang ô cuối (K5). Bỏ "the hottest part of Earth" (đã ở ví dụ hai). [CẦN KIỂM] như ghi chú ở Ý chính. Ví dụ ba có 9 từ EN (trên 8, trong trần 10).
 
 #### group explore_quake_waves
 label.en: Earthquake waves
 label.vi: Sóng động đất
 color: cham
-sentence.en: Earthquake waves travel through Earth and show what is inside.
-sentence.vi: Sóng động đất đi xuyên qua Trái Đất, cho ta biết bên trong có gì.
+sentence.en: Earthquake waves that cross Earth show what is inside.
+sentence.vi: Sóng động đất đi xuyên qua Trái Đất cho ta biết bên trong có gì.
 image.brief: [tự vẽ] Cùng hình giấy cắt gốc của ô `explore_two_parts`, các lớp tô nhạt đều nhau; một ngôi sao nhỏ ở sát mặt ngoài (chỗ động đất) và năm sáu đường cong mảnh màu trắng toả ra đi xuyên qua lớp manti; vài đường đi tiếp qua nhân, vài đường dừng lại ở mép nhân ngoài; không chữ, không số, không mũi tên có chữ, không châu lục, không bản đồ, không bờ biển. Từ `earthquake` dùng lại hình này.
 image.alt.en: Quake waves travelling through Earth
 image.alt.vi: Sóng động đất đi xuyên qua Trái Đất
-examples.1.en: nobody has been to the core
-examples.1.vi: chưa ai xuống tới nhân
-examples.2.en: machines far away record the waves
-examples.2.vi: máy ở rất xa ghi lại sóng
-examples.3.en: some waves cannot pass through liquid
-examples.3.vi: có loại sóng không đi qua được chất lỏng
-examples.4.en: so we know the outer core is liquid
-examples.4.vi: nhờ đó ta biết nhân ngoài là chất lỏng
-> Nối *Bề mặt Trái Đất* bài 5 (động đất), không dạy lại vì sao có động đất. Ví dụ ba, bốn là lý do nhà khoa học biết nhân ngoài lỏng. [CẦN KIỂM] như ghi chú ở Ý chính (sóng ngang không qua chất lỏng).
+examples.1.en: like tapping a melon to hear inside
+examples.1.vi: giống như gõ vào quả dưa để nghe bên trong
+examples.2.en: machines far away record the shaking
+examples.2.vi: máy ở rất xa ghi lại sự rung chuyển
+examples.3.en: the waves bring clues from deep inside
+examples.3.vi: sóng mang manh mối từ sâu bên trong
+> SK-140 vòng 3 (08/12, tester K15 + góp ý): ví dụ hai thêm chữ "shaking" (sóng rung đi qua đất, khác sóng biển ở *Bề mặt Trái Đất* 05); ví dụ ba bỏ sự kiện "một số sóng dừng ở phần lỏng" (bé chưa có nền), thay bằng "mang manh mối" (7 từ). `version` explore 1 → 2.
+> Nối *Bề mặt Trái Đất* bài 5 (động đất), không dạy lại vì sao có động đất. Ví dụ một là so sánh K4 (xem [CẦN KIỂM] dưới `## Học`; "gõ dưa" quen với trẻ Việt Nam). Ví dụ ba gọn lại thành một sự kiện (bé tự suy ra nhân ngoài lỏng từ ô Nhân ngoài ví dụ một). Bỏ ví dụ "nobody has been to the core" (đã ở ý chính ba và ví dụ ba ô Nhân trong) và "so we know the outer core is liquid" (K15, chuỗi suy luận riêng). [CẦN KIỂM] như ghi chú ở Ý chính (sóng ngang không qua chất lỏng).
 
 ### new_words
 id: b1963d34-dc95-43fa-8625-e0c76cff2709
@@ -356,12 +359,12 @@ prompt.vi: Phần nào của nhân là chất lỏng?
 image.brief: Dùng lại hình `explore_two_parts`.
 image.alt.en: Earth cut open, with a two-part core
 image.alt.vi: Mặt cắt Trái Đất, nhân có hai phần
-hint.en: Think of the waves that cannot pass through.
-hint.vi: Em nghĩ tới loại sóng không đi qua được nhé.
-explanation_correct.en: The outer core flows slowly around the inner core.
-explanation_correct.vi: Nhân ngoài chảy chậm quanh nhân trong.
-explanation_wrong.en: The outer core is the liquid part.
-explanation_wrong.vi: Nhân ngoài là phần lỏng.
+hint.en: Think of metal that melts and pours.
+hint.vi: Em nghĩ tới kim loại nóng chảy rồi rót ra nhé.
+explanation_correct.en: It is hot metal that flows, like melted iron.
+explanation_correct.vi: Đó là kim loại nóng chảy, như sắt nóng chảy.
+explanation_wrong.en: The inner core is squeezed solid. The outer core flows.
+explanation_wrong.vi: Nhân trong bị ép chặt thành rắn. Nhân ngoài mới chảy được.
 > DOK 1: nhớ lại ý chính một. Ba lựa chọn là ba bản giấy cắt cùng hình gốc (hai bản ở ô Học, một bản mới làm nổi lớp manti), nên đáp án không là hình duy nhất bé đã thấy.
 
 #### option q1_outer
@@ -406,12 +409,12 @@ sentence.en: Though very hot, the inner core stays {1}.
 sentence.vi: Dù rất nóng, nhân trong vẫn {1}.
 > Sửa 22/11 (cảnh báo `age_words_en`): đảo vế, câu EN còn tám từ kể cả ô trống; câu VI đảo theo, ô trống vẫn ở cuối. Chạy lại `tts` cho hai chuỗi.
 answers: q2_solid
-hint.en: Think how hard the middle is squeezed.
-hint.vi: Em nghĩ xem phần chính giữa bị ép chặt cỡ nào nhé.
-explanation_correct.en: Huge pressure keeps the inner core solid.
-explanation_correct.vi: Sức ép cực lớn giữ cho nhân trong vẫn rắn.
-explanation_wrong.en: The inner core is solid, squeezed from all sides.
-explanation_wrong.vi: Nhân trong là chất rắn, bị ép từ mọi phía.
+hint.en: Think of people squeezed on a full bus.
+hint.vi: Em nghĩ tới những người bị ép chặt trên xe buýt đông nhé.
+explanation_correct.en: It is squeezed so hard that it cannot flow.
+explanation_correct.vi: Nó bị ép chặt đến mức không chảy được.
+explanation_wrong.en: Only the outer core flows. The inner core is squeezed.
+explanation_wrong.vi: Chỉ nhân ngoài chảy được. Nhân trong bị ép chặt.
 > Câu Từ mới: ô trống là từ core `solid`; thẻ "liquid" cũng là từ core của bài (cùng loại từ). Câu không có gốc từ "solid". "Hollow" có sức hút với bé nghĩ giữa Trái Đất trống rỗng. Ba thẻ cùng là ảnh chụp. Chữ VI để `{1}` sau "vẫn" để câu đọc xuôi với nhãn "rắn", "lỏng", "rỗng".
 > [CẦN KIỂM] Nhân trong rắn vì sức ép cực lớn.
 
@@ -452,12 +455,12 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `q2` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open to show its layers
 image.alt.vi: Mặt cắt Trái Đất thấy các lớp bên trong
-hint.en: Think about what can travel all through Earth.
-hint.vi: Em nghĩ xem thứ gì đi xuyên được cả Trái Đất nhé.
-explanation_correct.en: Machines far away catch quake waves that crossed Earth.
-explanation_correct.vi: Máy ở rất xa bắt được sóng động đất đã đi qua Trái Đất.
-explanation_wrong.en: Earthquake waves help us learn about the core.
-explanation_wrong.vi: Sóng động đất giúp ta tìm hiểu về nhân.
+hint.en: Think how scientists hear inside Earth.
+hint.vi: Em nghĩ xem nhà khoa học nghe bên trong Trái Đất bằng cách nào nhé.
+explanation_correct.en: Waves cross Earth, so machines far away hear clues.
+explanation_correct.vi: Sóng đi xuyên Trái Đất, nên máy ở rất xa nghe được manh mối.
+explanation_wrong.en: Only waves that cross Earth bring clues from the core.
+explanation_wrong.vi: Chỉ có sóng đi xuyên Trái Đất mới mang manh mối từ nhân.
 > DOK 2: phân loại ba cách "nhìn vào lòng đất". Hang sâu có sức hút (bé nghĩ vào hang là xuống sâu), kính thiên văn có sức hút (dụng cụ của nhà khoa học). **Một đáp án đúng** (luật phân bố `multi_choice` của chủ đề, SK-047: chủ đề cần một câu một đáp án; xem `_topic.md`). Đáp án là món kệ Chơi; hai lựa chọn sai là ảnh mới. Ba ảnh chụp.
 > [CẦN KIỂM] Hang sâu nhất thế giới sâu khoảng hai ki-lô-mét, chỉ ở phần trên của vỏ Trái Đất (biên tập nhớ).
 
@@ -499,12 +502,12 @@ prompt.vi: Quả cầu nào giống bên trong Trái Đất nhất?
 image.brief: Dùng lại hình `q1_core` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): Earth layers cutaway diagram
 image.alt.en: Earth cut open, the core shown
 image.alt.vi: Mặt cắt Trái Đất, tô rõ nhân
-hint.en: Remember the two parts at the centre.
-hint.vi: Em nhớ lại hai phần ở chính giữa nhé.
-explanation_correct.en: Thin shell, thick middle, then liquid and solid metal.
-explanation_correct.vi: Vỏ mỏng, lớp giữa dày, trong cùng là kim loại lỏng và rắn.
-explanation_wrong.en: Earth has layers, with a two-part metal core.
-explanation_wrong.vi: Trái Đất có nhiều lớp, ở giữa là nhân hai phần bằng kim loại.
+hint.en: Think of an egg cut in half, layer by layer.
+hint.vi: Em nghĩ tới quả trứng bổ đôi, từng lớp một nhé.
+explanation_correct.en: Like an egg, Earth has layers. Metal fills the middle.
+explanation_correct.vi: Giống quả trứng, Trái Đất có nhiều lớp. Kim loại lấp đầy chính giữa.
+explanation_wrong.en: Earth is full inside, with layers like an egg.
+explanation_wrong.vi: Bên trong Trái Đất đặc, có nhiều lớp như quả trứng.
 > DOK 2: chọn mô hình đúng giữa ba mô hình. Ba lựa chọn là ba hình giấy cắt mới, cùng khung (quả cầu bổ đôi nhìn thẳng mặt cắt, khác kiểu "cắt bỏ một góc" của ô Học), cùng bảng màu. "Rỗng bên trong" và "đá liền một khối" là hai hình dung bé hay có về lòng Trái Đất.
 
 #### option q4_layers
@@ -538,29 +541,27 @@ image.alt.vi: Quả cầu toàn đá
 ### q5
 id: e435e27b-1b23-4067-a280-eaedb80acc82
 format: fill_blank_bank
-version: 3
+version: 4
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q4` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): hand dug well unlined soil wall
 image.alt.en: Looking down into a deep, round dug hole
 image.alt.vi: Nhìn xuống một hố đào tròn, sâu
-sentence.en: The hot rock under the crust is the {1}.
-sentence.vi: Lớp đá nóng nằm dưới vỏ Trái Đất là {1}.
-answers: q5_mantle
-hint.en: It is rock, not metal.
-hint.vi: Em nhớ lớp này là đá, không phải kim loại nhé.
-explanation_correct.en: The mantle is very hot rock, mostly solid.
-explanation_correct.vi: Lớp manti là đá rất nóng, phần lớn vẫn rắn.
-explanation_wrong.en: The mantle is hot rock between the crust and the core.
-explanation_wrong.vi: Lớp manti là đá nóng, nằm giữa vỏ và nhân.
+sentence.en: The core layer of liquid metal is the {1}.
+sentence.vi: Phần nhân làm bằng kim loại lỏng là {1}.
+answers: q5_outer
+hint.en: Think of metal that can flow.
+hint.vi: Em nghĩ tới kim loại có thể chảy nhé.
+explanation_correct.en: It is liquid, so it flows slowly.
+explanation_correct.vi: Nó là chất lỏng, nên chảy rất chậm.
+explanation_wrong.en: The inner core is solid. The mantle is rock.
+explanation_wrong.vi: Nhân trong là kim loại rắn. Lớp manti là đá.
 > Đổi 06/12 (SK-117 lô 5, content-editor, nháp AI, chờ pm duyệt): q5 cũ là `order_sequence` xếp bốn lớp cùng thứ tự, cùng ảnh với Chơi; nay là `fill_blank_bank`, DOK 2 giữ nguyên, `id:` giữ. Câu hỏi về **vật liệu** của lớp: bé phải nhớ manti là đá nóng, còn hai phần nhân là kim loại (lỏng, rắn). Không còn thứ tự năm tầng, nên Chơi không bị lặp. Ba thẻ là ba ảnh vật liệu có sẵn (mẫu đá manti, sắt nóng chảy, quả cầu sắt), cùng là ảnh chụp, đã dùng ở Chơi và q2. Thẻ `q5_crust` bỏ (ảnh `q1_bedrock` vẫn là thẻ Chơi), vì câu đã nói "dưới vỏ Trái Đất". Câu EN chín từ kể cả ô trống; câu VI đọc xuôi với nhãn "lớp manti", "nhân ngoài", "nhân trong". Ba thẻ khác nhau rõ: một đá, hai kim loại.
 
 #### bank q5_outer
 label.en: outer core
 label.vi: nhân ngoài
-feedback.en: The outer core is liquid metal, not rock.
-feedback.vi: Nhân ngoài là kim loại lỏng, không phải đá.
 image.brief: Dùng lại hình `tray_molten_iron`. Từ khoá tìm ảnh (EN): molten iron pouring foundry
 image.alt.en: Glowing melted iron being poured
 image.alt.vi: Sắt nóng chảy rực sáng đang rót
@@ -568,8 +569,8 @@ image.alt.vi: Sắt nóng chảy rực sáng đang rót
 #### bank q5_inner
 label.en: inner core
 label.vi: nhân trong
-feedback.en: The inner core is solid metal, not rock.
-feedback.vi: Nhân trong là kim loại rắn, không phải đá.
+feedback.en: The inner core is solid, so it cannot flow.
+feedback.vi: Nhân trong là kim loại rắn, nên không chảy được.
 image.brief: Dùng lại hình `tray_iron_ball`. Từ khoá tìm ảnh (EN): solid iron ball plain background
 image.alt.en: A heavy, solid iron ball
 image.alt.vi: Quả cầu sắt đặc, nặng
@@ -577,6 +578,8 @@ image.alt.vi: Quả cầu sắt đặc, nặng
 #### bank q5_mantle
 label.en: mantle
 label.vi: lớp manti
+feedback.en: The mantle is hot rock, not liquid metal.
+feedback.vi: Lớp manti là đá nóng, không phải kim loại lỏng.
 image.brief: [ảnh] Mẫu đá xanh lục lấm tấm (đá từ lớp manti được núi lửa đưa lên, nằm trong đá dung nham đen), chụp gần trên nền trơn; ưu tiên ảnh USGS hay Smithsonian (phạm vi công cộng, CC0); không có nhãn mẫu vật, thước, chữ. Từ khoá tìm ảnh (EN): peridotite mantle xenolith basalt
 image.alt.en: A green rock from deep down
 image.alt.vi: Hòn đá xanh lục từ rất sâu
@@ -605,12 +608,12 @@ image.brief: [ảnh] Nhìn từ trên xuống một giếng khoan, ống thép s
 image.alt.en: Looking down a deep, dark mine shaft
 image.alt.vi: Nhìn xuống một giếng mỏ sâu tối đen
 > Ảnh thật (designer 22/11, SK-063): giếng mỏ khung gỗ nhìn từ trên xuống, không phải giếng khoan ống thép. Giữ ảnh (vẫn là một hố sâu tối, không thấy đáy, đúng vai tình huống), `alt` sửa theo ảnh. Chữ bé nghe không đổi.
-hint.en: Think what travels through Earth during a quake.
-hint.vi: Em nghĩ xem khi động đất, thứ gì đi xuyên qua Trái Đất nhé.
-explanation_correct.en: Quake waves let us learn about places nobody can visit.
-explanation_correct.vi: Nhờ sóng động đất, ta biết về nơi không ai tới được.
-explanation_wrong.en: Earthquake waves carry clues from deep inside.
-explanation_wrong.vi: Sóng động đất mang manh mối từ sâu bên trong.
+hint.en: Think of tapping a melon to hear inside.
+hint.vi: Em nghĩ tới việc gõ vào quả dưa để nghe bên trong nhé.
+explanation_correct.en: Waves cross Earth, so we can learn about the core.
+explanation_correct.vi: Sóng đi xuyên Trái Đất, nên ta tìm hiểu được về nhân.
+explanation_wrong.en: Quake waves carry clues, like a tap on a melon.
+explanation_wrong.vi: Sóng động đất mang manh mối, như tiếng gõ vào quả dưa.
 feedback_true.en: Scientists learn a lot from quake waves.
 feedback_true.vi: Nhà khoa học biết rất nhiều nhờ sóng động đất.
 > DOK 3: bắt lỗi một lập luận về cách biết (vế đầu đúng: chưa ai xuống tới nhân; kết luận sai: vậy không biết gì). Bé phải dùng ý chính ba và ô Sóng động đất. Lời Na mười từ; cả màn khoảng mười bảy từ EN. Đáp án Sai (câu `true_false` Khởi động của bài là Đúng); `explanation_correct` đứng một mình được.

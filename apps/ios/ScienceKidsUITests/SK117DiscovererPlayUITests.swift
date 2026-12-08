@@ -75,6 +75,20 @@ import XCTest
 /// - `testWeatherLesson3BasketsToReward`: *thoi-tiet-va-thien-tai* lesson 3 (rebuilt: key point 2,
 ///   every Học group, words typhoon, eye, hurricane; `spin` left; two baskets).
 ///
+/// SK-139 / SK-140 (08/12): *Rocks and soils* (`rocks-and-soils`, not bundled) rewritten to the
+/// K1–K16 rubric (SK-125 lô 4), lessons 01–07 (SK-139) and 08–14 (SK-140). Already played on the
+/// new words, read from the pack: lesson 7 q4 `order_sequence` (card `q4_decay` reworded, keys and
+/// order kept; `SK047FlowUITests.testOrderSequenceLocksCardsInPlace`) and lesson 11 q4
+/// `picture_bar_chart` (`SK047FlowUITests.testChartQuestionShowsItsBars`). To Thưởng with Tổng
+/// kết checked against the pack (`PackPlay.recapToRewardCheckingPack`):
+///
+/// - `testRocksLesson7BasketsToReward` (SK-139): lesson 7 *How fossils are formed* (three
+///   baskets, six fossils; q4 `order_sequence`; words sediment, imprint, amber; `decay`,
+///   `minerals` and `resin` left, so Tổng kết must not show them).
+/// - `testRocksLesson14StackFiveToReward` (SK-140, above): lesson 14 now also reads Tổng kết
+///   against the pack (key points 1, 2 reworded; words outer core, inner core, liquid, solid;
+///   q5 asks the outer core, `version` 4).
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -197,7 +211,8 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         XCTAssertTrue(check.isEnabled, "every tier filled; \(A2Lesson.screenNow(app))")
         check.tap()
         A2Lesson.tap(app, "lesson.play.done", timeout: 10)
-        quizToReward(lesson, in: app, shotPrefix: "sk117-r14")
+        // SK-140: Tổng kết read against the pack on the way (shots `sk140-r14-*`).
+        quizToReward(lesson, in: app, shotPrefix: "sk140-r14", checkRecap: true)
     }
 
     // MARK: SK-131
@@ -258,6 +273,17 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         XCTAssertFalse(lesson.sortCards.isEmpty, "thoi-tiet-va-thien-tai lesson 3: cards in baskets")
         XCTAssertFalse(lesson.words.isEmpty, "thoi-tiet-va-thien-tai lesson 3 has new words")
         playToRewardCheckingRecap(lesson, shotPrefix: "sk137-w3")
+    }
+
+    // MARK: SK-139 / SK-140
+
+    func testRocksLesson7BasketsToReward() throws {
+        let lesson = try lesson("rocks-and-soils", 7)
+        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "da-va-dat lesson 7 plays baskets")
+        XCTAssertEqual(Set(lesson.sortCards.map(\.group)).count, 3, "da-va-dat lesson 7: three baskets")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "order_sequence" }, "da-va-dat lesson 7 has an order_sequence question")
+        XCTAssertFalse(lesson.words.isEmpty, "da-va-dat lesson 7 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk139-r7")
     }
 
     func testEveryBatch4LessonOpensItsPlay() throws {
@@ -394,13 +420,20 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         app.terminate()
     }
 
-    /// The quiz all right, Tổng kết, Thưởng.
-    private func quizToReward(_ lesson: Pack.Lesson, in app: XCUIApplication, shotPrefix: String) {
+    /// The quiz all right, Tổng kết, Thưởng. SK-140: `checkRecap` reads Tổng kết against the
+    /// pack on the way (`PackPlay.recapToRewardCheckingPack`).
+    private func quizToReward(_ lesson: Pack.Lesson, in app: XCUIApplication, shotPrefix: String, checkRecap: Bool = false) {
         A2Lesson.waitQuiz(app)
         for (index, item) in lesson.quiz.enumerated() {
             PackPlay.answerRight(item, in: app)
             if item.format == "order_sequence" { PackPlay.shot(self, "\(shotPrefix)-02-quiz-order-q\(index + 1)") }
             A2Lesson.next(app)
+        }
+        if checkRecap {
+            PackPlay.recapToRewardCheckingPack(lesson, in: app, test: self,
+                                               shots: ("\(shotPrefix)-03-recap1", "\(shotPrefix)-04-recap2", "\(shotPrefix)-05-reward"))
+            app.terminate()
+            return
         }
         A2Lesson.throughRecap(app)
         PackPlay.shot(self, "\(shotPrefix)-03-reward")

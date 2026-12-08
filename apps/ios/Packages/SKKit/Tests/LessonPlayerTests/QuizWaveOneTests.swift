@@ -213,7 +213,8 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
     static let answer = ["q4_snail", "q4_decay", "q4_layers", "q4_found"]
 
     /// `da-va-dat/08` q4 (file `07-…` since SK-062; q4 unchanged by SK-063): snail, layers, decay, found → snail (place 1) and found (place 4) stay
-    /// and are locked; decay and layers go back.
+    /// and are locked; decay and layers go back. SK-139 (08/12): the card `q4_decay` now reads
+    /// "its soft body rots away" (`version` 3); its key, the four keys and their order are kept.
     @Test func rightPlacesLockAfterAWrongTry() {
         let wrong = ["q4_snail", "q4_layers", "q4_decay", "q4_found"]
         let status = QuestionStatus.retry(last: .order(wrong))
@@ -614,19 +615,11 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
     static let table: [String: [Int]] = [
         "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat": [1, 3, 2],
         "be-mat-trai-dat/cac-chau-luc-va-dai-duong": [1, 3, 2],
-        "da-va-dat/lam-quen-voi-da": [1, 3, 4],
-        "da-va-dat/da-nao-cung-hon": [1, 2, 4],
-        "da-va-dat/da-nao-tham-nuoc": [1, 2, 4],
-        "da-va-dat/hoa-thach-hinh-thanh-the-nao": [2, 3, 4],
-        "da-va-dat/dat-gom-nhung-gi": [1, 4, 3],
-        "da-va-dat/the-nao-la-dat-tot": [1, 2, 4],
+        // `da-va-dat/*`: moved to the SK-138 / SK-139 / SK-140 block below (rewritten 08/12).
         // `khung-long/hoa-thach-ke-chuyen-khung-long`: moved to the SK-133 / SK-134 block below.
         // `nao-bo-va-giac-quan/*`, `thoi-tiet-va-thien-tai/*`: moved to the SK-136 / SK-137 block
         // below (rewritten 08/12).
-        // SK-063 new lessons (ios-dev 22/11).
-        "da-va-dat/duoi-lop-dat-la-gi": [1, 2, 4],
-        "da-va-dat/vo-trai-dat": [2, 3, 4],
-        "da-va-dat/xuong-toi-loi-trai-dat": [2, 3, 4],
+        // SK-063 new lessons (ios-dev 22/11); `da-va-dat/*` moved to the SK-138 / SK-139 / SK-140 block.
         "chuoi-thuc-an/con-vat-kiem-an-the-nao": [1, 2, 4],
         "chuoi-thuc-an/chuoi-thuc-an-la-gi": [1, 4, 3],
         "chuoi-thuc-an/moi-loai-mot-vai": [1, 2, 4],
@@ -773,13 +766,8 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "cay-song-the-nao/re-hut-nuoc": [2, 3, 5],
         "cay-song-the-nao/thi-nghiem-cay-thieu-mot-thu-thi-sao": [1, 3, 4],
         // Scientist #1 `he-mat-troi-va-trong-luc`: moved to the SK-133 block below (rewritten 08/12).
-        "khi-hau-tren-trai-dat/cac-doi-khi-hau": [1, 3, 5],
-        "khi-hau-tren-trai-dat/dong-hai-luu": [1, 3, 5],
-        "khi-hau-tren-trai-dat/gio-mua": [2, 3, 5],
-        "khi-hau-tren-trai-dat/khi-hau-va-su-song": [1, 4, 5],
-        "khi-hau-tren-trai-dat/sa-mac-hinh-thanh": [1, 2, 4],
-        "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau": [1, 2, 4],
-        "khi-hau-tren-trai-dat/vi-sao-xich-dao-nong": [2, 3, 4],
+        // Scientist #4 `khi-hau-tren-trai-dat`: moved to the SK-138 / SK-139 / SK-140 block below
+        // (rewritten 08/12).
         // Scientist #3 `trai-dat-chuyen-dong`: moved to the SK-136 / SK-137 block below (rewritten 08/12).
         "vong-doi-va-sinh-san/con-vat-mang-thai-bao-lau": [2, 3, 4],
         "vong-doi-va-sinh-san/di-xa-de-sinh-san": [1, 2, 4],
@@ -918,6 +906,49 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "thoi-tiet-va-thien-tai/nang-mua-gio-may": [1, 3, 4],
         "thoi-tiet-va-thien-tai/giong-sam-va-set": [1, 3, 4],
         "thoi-tiet-va-thien-tai/mua-mua-bao": [2, 3, 4],
+        // SK-138 / SK-139 / SK-140 (ios-dev 08/12, pack not built yet): Scientist #4 and Discoverer
+        // #6 *Đá và đất* (14 lessons shown) rewritten to the K1–K16 rubric (SK-125 lô 4). Rows from
+        // dev's tables of `validate --key-points` ("dev đo lại sau vòng 3" of SK-138 and SK-140),
+        // each score and shared word read again with a port of `KeyPointPictures.match` on the md
+        // after content-editor vòng 4 (lead sentences of `khi-hau` 01, 02, 03, 04, 06 reworded):
+        // the 21 lessons give these rows, none different. To be checked on the built pack with
+        // `keyPointPictures` of reference-engine.mjs. Three rows change: `dat-gom-nhung-gi`
+        // [1, 4, 3] → [2, 3, 4] (key point 1 "Soil has tiny bits of broken rock" takes Bits of rock,
+        // {bit, rock, tiny}; 2 takes Organic matter, 3 Tiny spaces); `nhin-ky-cac-loai-da` joins
+        // with [1, 2, 4] (key point 3 "Some rocks have layers…" takes Layers, {layer, rock});
+        // `cac-loai-dat-o-viet-nam` joins again with [1, 2, 4] (key point 2 "Silt from rivers and
+        // crumbled lava…" takes Alluvial soil, {make, river, silt, soil}, over Red soil 3; key point
+        // 3 "Each kind of soil has its own colour and grains" takes Dark soil). The other 15 rows
+        // keep their numbers; `da-sinh-ra-the-nao`, `da-bi-bao-mon-theo-thoi-gian` and
+        // `nuoc-tham-qua-dat-nao-nhanh-hon` keep 1, 2, 3 (not in the table).
+        // Weak but not wrong (two shared words, or one more than the runner-up; one word less and
+        // the key point falls back on its place): `thoi-tiet-va-khi-hau` 1 {stormy, sunny};
+        // `gio-mua` 1 {cool, faster, heat, sea} (4/3); `cac-doi-khi-hau` 3 {bend, mountain, sea}
+        // (3/2); `dong-hai-luu` 2 {coast, flow, past, warm} (4/3); `khi-hau-va-su-song` 3 {climate,
+        // far, place} (3/2); `lam-quen-voi-da` 1 (5/4); `nhin-ky-cac-loai-da` 2 {grain, rock, see}
+        // (3/2), 3 {layer, rock} (2/1); `da-nao-cung-hon` 1, 3 (3/2); `da-nao-tham-nuoc` 3 (4/3);
+        // `dat-gom-nhung-gi` 1 (3/2); `cac-loai-dat-o-viet-nam` 2 (4/3); `vo-trai-dat` 1 {crust,
+        // earth, thin} (3/2); `xuong-toi-loi-trai-dat` 3 {earthquake, wave} (2, no other group).
+        "khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau": [1, 2, 4],
+        "khi-hau-tren-trai-dat/vi-sao-xich-dao-nong": [2, 3, 4],
+        "khi-hau-tren-trai-dat/cac-doi-khi-hau": [1, 3, 5],
+        "khi-hau-tren-trai-dat/gio-mua": [2, 3, 5],
+        "khi-hau-tren-trai-dat/sa-mac-hinh-thanh": [1, 2, 4],
+        "khi-hau-tren-trai-dat/dong-hai-luu": [1, 3, 5],
+        "khi-hau-tren-trai-dat/khi-hau-va-su-song": [1, 4, 5],
+        // SK-139: lessons 01–07 (rocks, fossils).
+        "da-va-dat/lam-quen-voi-da": [1, 3, 4],
+        "da-va-dat/nhin-ky-cac-loai-da": [1, 2, 4],
+        "da-va-dat/da-nao-cung-hon": [1, 2, 4],
+        "da-va-dat/da-nao-tham-nuoc": [1, 2, 4],
+        "da-va-dat/hoa-thach-hinh-thanh-the-nao": [2, 3, 4],
+        // SK-140: lessons 08–14 (soils, inside the Earth).
+        "da-va-dat/dat-gom-nhung-gi": [2, 3, 4],
+        "da-va-dat/cac-loai-dat-o-viet-nam": [1, 2, 4],
+        "da-va-dat/the-nao-la-dat-tot": [1, 2, 4],
+        "da-va-dat/duoi-lop-dat-la-gi": [1, 2, 4],
+        "da-va-dat/vo-trai-dat": [2, 3, 4],
+        "da-va-dat/xuong-toi-loi-trai-dat": [2, 3, 4],
     ]
 
     @Test func wordsAndStems() {
