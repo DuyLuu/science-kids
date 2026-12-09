@@ -25,14 +25,17 @@ vi: Em kể được những sinh vật sống ở sông và hồ.
 > G1–G5: tên bài, Mục tiêu, ý chính chỉ nói sinh vật và nơi sống. Ví dụ: sông Mê Kông đứng cạnh sông A-ma-dôn; cá bám đá ở suối Việt Nam đứng cạnh cá hồi Bắc Mỹ; hà mã sông Nin (châu Phi); thú mỏ vịt (Ô-xtrây-li-a).
 
 ## Ý chính
-1.en: Rivers and lakes are fresh water. Fish, shrimps, snails and plants live there.
-1.vi: Sông, hồ là nước ngọt. Cá, tôm, ốc và cây cỏ dưới nước sống ở đó.
-2.en: Young frogs and dragonflies live underwater. Later, frogs hop out and dragonflies fly.
-2.vi: Ếch và chuồn chuồn lúc nhỏ sống dưới nước. Lớn lên, ếch nhảy lên bờ, chuồn chuồn bay đi.
+1.en: River, lake and pond water is not salty. We call it fresh water.
+1.vi: Nước sông, hồ và ao không mặn. Ta gọi đó là nước ngọt.
+2.en: Young frogs and dragonflies live underwater. Later, they leave the water.
+2.vi: Ếch và chuồn chuồn lúc nhỏ sống dưới nước. Lớn lên, chúng rời khỏi nước.
 3.en: Fast streams and still ponds have different living things.
 3.vi: Suối chảy xiết và ao nước lặng có những sinh vật khác nhau.
-> Ba ý của SK-068 mục B bài 7, sửa chữ, không đổi ý. Ý một hai câu, sáu và bảy từ EN; ý hai hai câu, sáu và bảy từ; ý ba chín từ. Đi từ điều bé biết (cá, tôm, ốc ở nước ngọt), tới điều bé ít thấy (con non dưới nước), tới so sánh hai nơi sống (xiết và lặng).
+> Ba ý của SK-068 mục B bài 7, giữ ý, sửa chữ (SK-155). Ý một hai câu, sáu và bảy từ EN; ý hai hai câu, sáu và năm từ; ý ba chín từ. Đi từ điều bé biết (cá, tôm, ốc ở nước ngọt), tới điều bé ít thấy (con non dưới nước), tới so sánh hai nơi sống (xiết và lặng). Ý hai: câu hai nói một việc ("rời khỏi nước"); "ếch nhảy lên bờ, chuồn chuồn bay đi" xuống ví dụ ô Lúc nhỏ dưới nước (K15).
 > Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng (bảng ghép ở mục Học).
+> Vòng 2 (09/12): ý một tả trước, tên sau ("not salty" rồi "We call it fresh water", thêm "pond" cho q3); "Fish, shrimps, snails and plants live there" xuống ví dụ một ô Nước ngọt; ô Xiết hay lặng ví dụ một tả "current" ở thác (điều kiện cho thẻ Chơi thác, hồ), ví dụ hai nói hồ và ao; q2 nay hỏi cá bám đá trong dòng nước xiết (`version` 2); q1 nhãn "a fish" (ảnh cá hồi ở ô Nước ngọt, ảnh cá chép ở lựa chọn, alt do designer); w1 hỏi lại ý sáu Oak của bài 6; lời Na q6 bỏ "only ever", "never".
+> K1–K16 (SK-155, 09/12): bậc **dựng lại** (đổi thứ tự ô để ô cuối trả lời trục; giữ ảnh, Chơi, khung Quiz). Trước trượt 4/16 (K5: không trục, ô cuối Ven sông không trả lời; K10: lựa chọn q1, q2, q3 và `feedback` nhắc rạn san hô, thuỷ triều, vũng triều, sóng mà ô Học không nói; w1 hỏi "trời lạnh vũng nước thôi bay hơi" mà bài 6 nay không nói; w3 nhắc "hang"; K13: q1 đến q5 giải thích chép câu hỏi; K15: mỗi ô bốn ví dụ) → sau 0/16 (đếm tay; còn một chỗ K10 nhẹ ở bốn thẻ Chơi bài 2, 4, xem Chơi). K14 tay = 3 (freshwater, current, otter; `fresh water` đã học Explorer *Đại dương* bài 2; `tadpole`, `dragonfly` học ở Explorer; không thêm thuật ngữ mới, `platypus` chỉ ở thẻ thưởng).
+> Soát K3, K5, K8, K10, K13 đạt. K3, K8: ô Dòng nước tả trước ("a fast current"), từ `current` đã nằm trong ví dụ, tên không đứng riêng; ô Ven sông không thêm tên mới. K5: trục "Who lives in rivers and lakes, and where?"; ô đầu hỏi ở ví dụ ba, ô Xiết hay lặng (ô cuối) trả lời (cá bám đá ở suối xiết, ốc ở ao lặng). K10: w1 ↔ bài 6 ô Mây và mưa ví dụ hai; w2 ↔ bài 1 ý chính một; w3 ↔ bài 5 ô Nước ngầm; q1 ↔ ô Mang và da ví dụ hai, ô Nước ngọt; q2 ↔ ô Xiết hay lặng ví dụ một; q3 ↔ ô Mang và da ví dụ hai; q4 ↔ ô Xiết hay lặng ví dụ hai; q5 ↔ ô Xiết hay lặng ví dụ một; q6 ↔ ô Lúc nhỏ dưới nước ví dụ một, hai. K13: mọi `explanation_*` có "so", "because" hay so sánh "like a push" (q6 `explanation_correct` miễn).
 > [CẦN KIỂM] Nòng nọc và ấu trùng chuồn chuồn sống dưới nước; ếch trưởng thành nhiều loài vẫn sống gần nước (chữ cho trẻ nói "nhảy lên bờ", không nói "sống hẳn trên cạn").
 
 ## Khởi động
@@ -46,25 +49,25 @@ vi: Em kể được những sinh vật sống ở sông và hồ.
 ### w1
 id: b8cfdfd0-9554-4d82-bee5-b1fabc10bb44
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc
-prompt.en: When the weather turns cold, puddles stop evaporating.
-prompt.vi: Khi trời trở lạnh, vũng nước thôi không bay hơi nữa.
+prompt.en: On a cold day, the water cycle stops.
+prompt.vi: Vào ngày lạnh, vòng tuần hoàn của nước dừng lại.
 image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter
 image.alt.en: A frozen lake in winter
 image.alt.vi: Mặt hồ đóng băng giữa mùa đông
 answer: false
-hint.en: Think of wet clothes drying on a cool day.
-hint.vi: Em nghĩ tới quần áo ướt vẫn khô vào ngày mát trời nhé.
-explanation_correct.en: Puddles still evaporate on cold days, just more slowly.
-explanation_correct.vi: Ngày lạnh, vũng nước vẫn bay hơi, chỉ chậm hơn.
-explanation_wrong.en: Water evaporates on cold days too, only more slowly.
-explanation_wrong.vi: Ngày lạnh nước cũng bay hơi, chỉ chậm hơn.
-feedback_true.en: Even on cold days, puddles slowly shrink.
-feedback_true.vi: Ngay cả ngày lạnh, vũng nước vẫn nhỏ dần.
-> Ôn ví dụ bốn ô `explore_evaporate` bài 6 (Oak lesson 14 ý sáu, giãn cách một bài sau câu q5 bài 6). Câu đáp án Sai (cân bảng Đúng/Sai cả chủ đề), nói về vũng nước, khác chữ câu q5 bài 6 (nói về cả vòng). `explanation_correct` đứng một mình được (SK-047). Gợi ý đưa bằng chứng quen (quần áo phơi, ví dụ ba ô Bay hơi #9 bài 5), không trỏ tên ô.
+hint.en: Think what water does on a cold day.
+hint.vi: Em nghĩ xem nước làm gì vào một ngày lạnh nhé.
+explanation_correct.en: Water still evaporates when cold, just more slowly.
+explanation_correct.vi: Trời lạnh nước vẫn bay hơi, chỉ là chậm hơn.
+explanation_wrong.en: Water evaporates slowly when cold, so the cycle goes on.
+explanation_wrong.vi: Trời lạnh nước bay hơi chậm, nên vòng tuần hoàn vẫn tiếp tục.
+feedback_true.en: Cold only slows it, so the cycle goes on.
+feedback_true.vi: Lạnh chỉ làm nó chậm lại, nên vòng vẫn tiếp tục.
+> dựa trên bài `vong-tuan-hoan-cua-nuoc` ô Evaporating (ví dụ một "on a cold day, water still evaporates, just more slowly"; Oak ý sáu). SK-155 vòng 2 (09/12): câu trở lại hỏi ý sáu Oak (bài 6 nay có ví dụ này ở ô Bay hơi, `version` 2 đã tăng ở vòng 1, không tăng thêm). Đáp án Sai (cân bảng Đúng/Sai cả chủ đề). Ảnh hồ đóng băng giữ (ngày lạnh, đúng tình huống). K13: giải thích có "so" hay so sánh "more slowly".
 
 ### w2
 id: acb41120-3d64-418f-9691-5243ec8812ea
@@ -78,12 +81,13 @@ prompt.vi: Nước sông từ đâu mà có?
 image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
 image.alt.en: A small stream over rocks
 image.alt.vi: Con suối nhỏ chảy qua đá
-hint.en: Think back to where rivers begin, high up.
-hint.vi: Em nhớ lại sông bắt đầu từ đâu, ở trên cao nhé.
-explanation_correct.en: Yes! Rivers begin high up, then flow down to the sea.
-explanation_correct.vi: Đúng rồi! Sông bắt đầu trên cao, rồi chảy xuống biển.
-explanation_wrong.en: River water comes from rain, snow and springs up high.
-explanation_wrong.vi: Nước sông đến từ mưa, tuyết tan và mạch nước trên cao.
+hint.en: Think back to the very first part of a river.
+hint.vi: Em nhớ lại chỗ đầu tiên của dòng sông nhé.
+explanation_correct.en: Yes! Rivers begin high up, so water flows down.
+explanation_correct.vi: Đúng rồi! Sông bắt đầu trên cao, nên nước chảy xuống.
+explanation_wrong.en: Rain, snow and springs feed rivers, so they start high.
+explanation_wrong.vi: Mưa, tuyết và mạch nước nuôi sông, nên sông bắt đầu trên cao.
+> dựa trên bài `song-bat-dau-tu-dau` ý chính một ("Rivers begin high up, from springs, melting snow and rain.", đọc 09/12; bài 01 của G chưa chốt, G đổi chữ thì soát lại câu này và nhãn `w2_high`). K13 (SK-155): giải thích có "so". `version` giữ.
 > 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("River water comes from rain, melting snow and springs.", Đúng) sang `single_choice`, giữ ý và `recall_from`; `prompt` nay đúng chữ câu "Em nghĩ sao?" của bài 1. Ba lựa chọn ảnh chụp: đỉnh núi tuyết nơi suối bắt đầu (ô Học bài 1, đáp án), sóng biển (quan niệm `rivers_come_from_sea`, không gắn key vì Khởi động không tính), đồi cát khô. Hình câu hỏi giữ (app ẩn khi mọi lựa chọn có hình; khác ảnh mọi lựa chọn). Gợi ý, hai giải thích giữ (đã có clip). Chữ mới: `prompt`, ba nhãn, hai `feedback`. `feedback_false` cũ bỏ.
 > Ảnh trong lượt (luật ảnh 11): `explore_source`, `q3_waves` (bài 1), `tray_sand` không hiện ở câu nào khác của bài này (câu q3 dùng ảnh biển khơi `tray_deep_ocean`, khác ảnh sóng).
 
@@ -97,8 +101,8 @@ image.alt.vi: Đỉnh núi tuyết, băng trên thung lũng sỏi, nơi một co
 
 #### option w2_sea
 correct: false
-feedback.en: Rivers flow into the sea. Sea water does not flow uphill.
-feedback.vi: Sông chảy ra biển. Nước biển không tự chảy ngược lên núi.
+feedback.en: Rivers flow down to the sea. They do not begin there.
+feedback.vi: Sông chảy xuống biển. Sông không bắt đầu ở đó.
 label.en: the sea
 label.vi: biển
 image.brief: Dùng lại hình `q3_waves` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): ocean waves breaking sandy beach
@@ -107,8 +111,8 @@ image.alt.vi: Sóng vỗ vào bãi biển có đá
 
 #### option w2_sand
 correct: false
-feedback.en: Dry sand has no water to give.
-feedback.vi: Cát khô không có nước để chảy đi.
+feedback.en: Rivers begin from springs, snow and rain.
+feedback.vi: Sông bắt đầu từ mạch nước, tuyết và mưa.
 label.en: dry sand dunes
 label.vi: đồi cát khô
 image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
@@ -123,36 +127,38 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam
-prompt.en: Most groundwater is a big lake inside a cave.
-prompt.vi: Phần lớn nước ngầm là một cái hồ lớn trong hang.
+prompt.en: Most groundwater is a big lake under the ground.
+prompt.vi: Phần lớn nước ngầm là một cái hồ lớn dưới lòng đất.
 image.brief: Dùng lại hình `explore_oasis` ở bài `song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam`. Từ khoá tìm ảnh (EN): oasis Sahara palm trees pool dunes
 image.alt.en: A pool with palm trees and reeds below sand dunes
 image.alt.vi: Hồ nước có cây cọ, lau sậy dưới đồi cát cao
 answer: false
 hint.en: Think how water sits between grains of sand.
 hint.vi: Em nghĩ xem nước nằm giữa những hạt cát ra sao nhé.
-explanation_correct.en: Most groundwater fills tiny gaps in sand and rock.
-explanation_correct.vi: Phần lớn nước ngầm nằm trong những khe nhỏ giữa cát và đá.
-explanation_wrong.en: Groundwater mostly fills tiny gaps, not a big lake.
-explanation_wrong.vi: Nước ngầm phần lớn nằm trong khe nhỏ, không phải một cái hồ lớn.
-feedback_true.en: Groundwater hides in gaps between grains of sand.
-feedback_true.vi: Nước ngầm nằm trong khe giữa những hạt cát.
-> `prompt` gần chữ `statement` đề xuất của `groundwater_is_underground_lake`; `explanation_correct` đúng chữ `correction`, đứng một mình được. Câu Sai, khác câu q6 bài 5 (Na đúng), để bé không đoán theo đáp án cũ. Hình câu hỏi là ảnh ốc đảo bài 5 (tình huống), không phải hình phóng to hạt cát (bằng chứng).
+explanation_correct.en: Water fills tiny gaps in sand and rock. So it is not a lake.
+explanation_correct.vi: Nước lấp các khe nhỏ trong cát và đá. Nên đó không phải một cái hồ.
+explanation_wrong.en: It sits in tiny gaps, so it is no lake.
+explanation_wrong.vi: Nước nằm trong khe nhỏ, nên đó không phải một cái hồ.
+feedback_true.en: It hides in gaps, so it is not a lake.
+feedback_true.vi: Nước ẩn trong khe, nên đó không phải một cái hồ.
+> dựa trên bài `nuoc-ngam` ô Nước ngầm ("Deep down, water fills gaps in sand and rock. We call it groundwater."; "wet sand holds it, like a sponge", soát 09/12). SK-155: bỏ chữ "hang" khỏi `prompt` (bài 5 nay không nói hang, K10); K13: giải thích có "so". Chữ cùng nghĩa, đáp án Sai giữ, `version` giữ. `prompt` gần chữ `statement` đề xuất của `groundwater_is_underground_lake`. Câu Sai, khác câu q6 bài 5 (Na đúng), để bé không đoán theo đáp án cũ. Hình câu hỏi là ảnh ốc đảo bài 5 (tình huống), không phải hình phóng to hạt cát (bằng chứng).
 
 ## Học
 
-> Năm ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, ô cuối là sinh vật kiếm ăn ven sông (ví dụ nhiều châu lục):
+> Câu hỏi trục: Who lives in rivers and lakes, and where? · Ai sống ở sông và hồ, và sống ở đâu?
+> SK-155 (09/12): **đổi thứ tự ô** thành Mang và da · Nước ngọt · Lúc nhỏ dưới nước · Ven sông · Xiết hay lặng. Ô cuối trả lời trục (K5). Mỗi ô tối đa ba ví dụ (K15). Các gạch đầu dòng dưới đây tả bản SK-068; chỗ lệch (thứ tự ô, số ví dụ, "săn mồi", cá hồi) thì theo dòng này và chữ trong từng ô.
+> Năm ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, ô Ven sông là sinh vật kiếm ăn ven sông (ví dụ nhiều châu lục):
 > - Mang và da (ô nhắc lại): câu chính nhắc *Hô hấp* bài 4 (ý chính một, hai); ví dụ một nhắc Explorer *Gọi tên và nhóm động vật* bài 4; ví dụ hai nhắc *Đại dương* bài 2; ví dụ ba nhắc Explorer bài 4 (nòng nọc là ếch con); ví dụ bốn dẫn vào bài.
 > - Nước ngọt (ý chính một): ảnh dưới nước một con sông trong. Ví dụ một, hai đặt sông Mê Kông cạnh sông A-ma-dôn (G5).
 > - Lúc nhỏ dưới nước (ý chính hai): ảnh chuồn chuồn vừa lột xác cạnh lớp vỏ ấu trùng (bằng chứng con non sống dưới nước). Ví dụ hai là **câu duy nhất về chuồn chuồn non dưới nước** (SK-068 mục B bài 7); không kể vòng đời đủ các giai đoạn.
 > - Xiết hay lặng (ý chính ba): hình ghép hai ảnh trên dưới (suối xiết, ao lặng). Ví dụ ba là cá hồi về nơi sinh ra (nối di cư bài 4); ví dụ bốn đặt Việt Nam cạnh Bắc Mỹ (G5).
 > - Ven sông: chim, thú kiếm ăn ở sông, hồ (bói cá, rái cá, hà mã, thú mỏ vịt), bốn châu lục. Không câu cá, không bắt cá của người (G2).
-> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay): ý một ghép ô Fresh water (fresh, water, river, lak, fish, shrimp, snail, plant, liv, there = mười; ô Gills and skin chỉ một: fish); ý hai ghép ô Young in water (young, frog, dragonfly, liv, underwater, later, hop, fly = tám; ô đứng thứ hai là Fresh water, một: liv); ý ba ghép ô Fast or still (fast, still, stream, pond, have, different, liv, thing = tám; ô đứng thứ ba là Young in water, một: liv). Ô Along the banks chung với ý một hai từ (river, lak), thấp hơn ô Fresh water. "live" và "living" cùng cắt thành "liv". Dòng gần "yếu" nhất: ý một, ô Along the banks hai điểm so với mười.
+> Ghép ý chính với ô, **tính lại SK-155** (`KeyPointPictures.match`, tính tay): ý một ghép ô Fresh water (fresh, water, river, lak, fish, shrimp, snail, plant, liv, there = mười; ô Gills and skin một: fish; ô Along the banks hai: river, lak); ý hai ghép ô Young in water (young, frog, dragonfly, liv, underwater, later, leav, water, the = chín; ô đứng thứ hai là Fresh water, hai: liv, water; ô Gills and skin một: frog); ý ba ghép ô Fast or still (fast, stream, still, pond, have, different, liv, thing = tám; ô đứng thứ hai là Fresh water, một: liv). Ô đúng theo thứ tự mới là ô 2, 3, 5. Dòng gần "yếu" nhất: ý một, ô Along the banks hai điểm so với mười (hơn tám). Đoạn sau đây là tính tay của bản SK-068, lỗi thời, chỉ giữ để so: ý một ghép ô Fresh water (fresh, water, river, lak, fish, shrimp, snail, plant, liv, there = mười; ô Gills and skin chỉ một: fish); ý hai ghép ô Young in water (young, frog, dragonfly, liv, underwater, later, hop, fly = tám; ô đứng thứ hai là Fresh water, một: liv); ý ba ghép ô Fast or still (fast, still, stream, pond, have, different, liv, thing = tám; ô đứng thứ ba là Young in water, một: liv). Ô Along the banks chung với ý một hai từ (river, lak), thấp hơn ô Fresh water. "live" và "living" cùng cắt thành "liv". Dòng gần "yếu" nhất: ý một, ô Along the banks hai điểm so với mười.
 
 ### explore
 id: ddbce5b7-e93f-4f96-9a87-7b0270e5118a
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -168,73 +174,48 @@ image.alt.en: A frog on a lotus leaf
 image.alt.vi: Con ếch trên lá sen
 examples.1.en: fish and frogs live in water
 examples.1.vi: cá và ếch sống ở dưới nước
-examples.2.en: river and lake water is fresh, not salty
-examples.2.vi: nước sông, nước hồ là nước ngọt, không mặn
-examples.3.en: a tadpole is a baby frog
-examples.3.vi: nòng nọc là ếch con
-examples.4.en: who else lives in rivers and lakes?
-examples.4.vi: còn ai sống ở sông và hồ nữa?
-> Câu chính ghép ý chính một, hai *Hô hấp* bài 4. Ví dụ một, ba nhắc Explorer *Gọi tên và nhóm động vật* bài 4 (ví dụ ba đúng chữ câu ô `explore_tadpoles`); ví dụ hai nhắc *Đại dương* bài 2 (ô `explore_fresh_salty`). Không dạy lại.
+examples.2.en: sea water is salty, but river water is not
+examples.2.vi: nước biển mặn, còn nước sông thì không
+examples.3.en: so who lives in rivers and lakes, and where?
+examples.3.vi: vậy ai sống ở sông và hồ, và sống ở đâu?
+> K5, K15 (SK-155): ba ví dụ (trước bốn); ví dụ ba là câu hỏi dẫn vào trục. Bỏ ví dụ "nòng nọc là ếch con" (còn ở từ `tadpole` và ví dụ một ô Lúc nhỏ dưới nước). Câu chính ghép ý chính một, hai *Hô hấp* bài 4. Ví dụ một nhắc Explorer *Gọi tên và nhóm động vật* bài 4; ví dụ hai nhắc *Đại dương* bài 2 (ô `explore_fresh_salty`; nền cho q1, q3). Không dạy lại.
 > Ảnh `q3_frog` là ảnh lựa chọn câu q3 của *Trái Đất rất lâu về trước* (trước là ảnh kệ Chơi `tray_frog`, không phải ảnh ô Học); designer mở lại, xét như ảnh mới (luật ảnh 10).
 
 #### group explore_fresh
 label.en: Fresh water
 label.vi: Nước ngọt
 color: cham
-sentence.en: Rivers and lakes are fresh water. Fish, shrimps, snails and plants live there.
-sentence.vi: Sông, hồ là nước ngọt. Cá, tôm, ốc và cây cỏ dưới nước sống ở đó.
+sentence.en: River, lake and pond water is not salty. We call it fresh water.
+sentence.vi: Nước sông, hồ và ao không mặn. Ta gọi đó là nước ngọt.
 image.brief: [ảnh] Dưới nước một con sông trong: đàn cá hồi bơi trên nền sỏi, chụp dưới nước (designer đã chọn `Coho salmon Big Quilcene River 4 December 2021.png`, phạm vi công cộng, USFWS; cá lớn, không thấy cây thuỷ sinh); ưu tiên U.S. Fish and Wildlife Service, USGS, NPS (phạm vi công cộng) hay CC0, CC BY; không người, thợ lặn, lưỡi câu, lưới, bể kính, chữ. Hình câu q1 và từ `freshwater` dùng lại. Từ khoá tìm ảnh (EN): freshwater fish underwater river plants pebbles
-image.alt.en: Many salmon swimming over pebbles in a clear river
-image.alt.vi: Đàn cá hồi bơi trên nền sỏi giữa dòng sông trong
-examples.1.en: the Mekong has many, many kinds of fish
-examples.1.vi: sông Mê Kông có rất, rất nhiều loài cá
-examples.2.en: pink river dolphins swim in the Amazon
-examples.2.vi: cá heo hồng bơi ở sông A-ma-dôn
-examples.3.en: snails and shrimps hide among water plants
-examples.3.vi: ốc và tôm ẩn mình giữa cây cỏ dưới nước
-examples.4.en: plants give food and hiding places
-examples.4.vi: cây cỏ dưới nước cho thức ăn và chỗ trốn
-> Ví dụ một (Việt Nam) đứng cạnh ví dụ hai (Nam Mỹ) (G5). Cá heo sông chỉ là ví dụ nơi sống, không nói bị đe doạ (#14 bài 5).
+image.alt.en: Many fish swimming over pebbles in a clear river
+image.alt.vi: Đàn cá bơi trên nền sỏi giữa dòng sông trong
+examples.1.en: fish, shrimps, snails and plants live there
+examples.1.vi: cá, tôm, ốc và cây cỏ dưới nước sống ở đó
+examples.2.en: the Mekong has many, many kinds of fish
+examples.2.vi: sông Mê Kông có rất, rất nhiều loài cá
+examples.3.en: pink river dolphins swim in the Amazon
+examples.3.vi: cá heo hồng bơi ở sông A-ma-dôn
+> SK-155: ba ví dụ (trước bốn; K15); bỏ ví dụ "cây cỏ cho thức ăn và chỗ trốn" (không câu nào dựa vào). Ví dụ một (Việt Nam) đứng cạnh ví dụ hai (Nam Mỹ) (G5). Cá heo sông chỉ là ví dụ nơi sống, không nói bị đe doạ (#14 bài 5).
 > [CẦN KIỂM] Sông Mê Kông là một trong những con sông có nhiều loài cá nước ngọt nhất thế giới (chữ cho trẻ nói "rất, rất nhiều"; nguồn: Ủy hội sông Mê Kông, WWF; người duyệt chọn nguồn mở). Cá heo hồng (cá heo sông A-ma-dôn) sống ở lưu vực sông A-ma-dôn (NOAA Fisheries không có; nguồn: IUCN, Smithsonian).
 
 #### group explore_young
 label.en: Young in water
 label.vi: Lúc nhỏ dưới nước
 color: gi_dong
-sentence.en: Young frogs and dragonflies live underwater. Later, frogs hop out and dragonflies fly.
-sentence.vi: Ếch và chuồn chuồn lúc nhỏ sống dưới nước. Lớn lên, ếch nhảy lên bờ, chuồn chuồn bay đi.
+sentence.en: Young frogs and dragonflies live underwater. Later, they leave the water.
+sentence.vi: Ếch và chuồn chuồn lúc nhỏ sống dưới nước. Lớn lên, chúng rời khỏi nước.
 image.brief: [ảnh] Một con chuồn chuồn vừa lột xác, cánh còn mềm óng, ngay cạnh lớp vỏ ấu trùng rỗng, bám trên cọc gỗ, chụp đêm nền đen (designer đã chọn `A teneral Odonate emerging from nymph 01.jpg`, CC BY 4.0, Kingshuk Mondal; chưa chắc chuồn chuồn ngô hay chuồn chuồn kim, tester đối chiếu); chụp gần, nhìn ngang; **đúng chuồn chuồn** (bộ Chuồn chuồn), không nhầm phù du, cà cuống, ve sầu (luật ảnh 9); không tay người, chữ. Từ `dragonfly` dùng lại. Từ khoá tìm ảnh (EN): dragonfly emerging exuvia reed
 image.alt.en: A new dragonfly with soft wings beside its old skin
 image.alt.vi: Chuồn chuồn vừa lột xác, cánh còn mềm óng, cạnh lớp vỏ cũ
 examples.1.en: a tadpole grows legs, then hops onto land
 examples.1.vi: nòng nọc mọc chân, rồi nhảy lên bờ
-examples.2.en: a young dragonfly hunts underwater, then climbs out to fly
-examples.2.vi: chuồn chuồn non săn mồi dưới nước, rồi bò lên để bay
-examples.3.en: look for empty dragonfly skins on reeds
-examples.3.vi: em thử tìm lớp vỏ chuồn chuồn rỗng trên cọng sậy
-> Ví dụ một nhắc Explorer *Lớn lên* bài 4 (nòng nọc lớn lên thành ếch), không dạy lại các giai đoạn. Ví dụ hai là câu duy nhất về chuồn chuồn non dưới nước (SK-068 mục B bài 7). Ví dụ ba là việc quan sát ngoài tự nhiên (G1: không bắt, không mang về).
+examples.2.en: young dragonflies live in streams or ponds
+examples.2.vi: chuồn chuồn non sống ở suối hoặc ở ao
+examples.3.en: look at the empty dragonfly skin in the picture
+examples.3.vi: em nhìn lớp vỏ chuồn chuồn rỗng trong hình
+> SK-155: ví dụ hai đổi từ "săn mồi dưới nước, rồi bò lên để bay" (cảnh săn mồi, và hai việc) thành "sống ở suối hoặc ở ao", là nền cho thẻ Chơi `tray_nymph` (K10) và nối ý "xiết hay lặng". Ví dụ một nhắc Explorer *Lớn lên* bài 4 (nòng nọc lớn lên thành ếch, "nhảy lên bờ"), không dạy lại các giai đoạn; nền cho gợi ý q6. Ví dụ hai là câu duy nhất về chuồn chuồn non dưới nước (SK-068 mục B bài 7). Ví dụ ba là việc quan sát ngoài tự nhiên (G1: không bắt, không mang về).
 > [CẦN KIỂM] Ấu trùng chuồn chuồn sống dưới nước, săn mồi, có loài vài tháng, có loài vài năm, rồi bò lên cọng cây lột xác thành chuồn chuồn (nguồn mở: Smithsonian, U.S. Fish and Wildlife Service, British Dragonfly Society). Chữ cho trẻ không nói bao lâu.
-
-#### group explore_fast_still
-label.en: Fast or still
-label.vi: Xiết hay lặng
-color: do_son
-sentence.en: Fast streams and still ponds have different living things.
-sentence.vi: Suối chảy xiết và ao nước lặng có những sinh vật khác nhau.
-image.brief: [sơ đồ ghép ảnh] Hai ảnh xếp trên dưới, cùng bề ngang, nền kem, vừa khung dọc 0,8 tới 0,89 trên 1 của trang Học: trên là `q5` (suối núi chảy xiết sủi bọt qua ghềnh đá), dưới là `q3_pond` (ao lặng phủ lá súng, ao Crosagny; designer ghép lại 25/11 theo tester vòng 2, `sinh-vat-o-song-va-ho.learn.explore.explore_fast_still.jpg`, 869×1024, giấy phép theo phần nghiêm nhất CC BY 3.0); không chữ, không mũi tên, không người.
-image.alt.en: A rushing stream above a still pond with lily leaves
-image.alt.vi: Suối chảy xiết ở trên, ao lặng phủ lá súng ở dưới
-examples.1.en: in fast streams, some fish cling to rocks
-examples.1.vi: ở suối xiết, có loài cá bám chặt vào đá
-examples.2.en: in still ponds, water lilies and lotus float
-examples.2.vi: ở ao lặng, hoa súng và lá sen nổi trên mặt nước
-examples.3.en: in North America, salmon swim upriver to where they hatched
-examples.3.vi: ở Bắc Mỹ, cá hồi bơi ngược dòng về nơi chúng nở ra
-examples.4.en: Vietnam's mountain streams have clinging fish too
-examples.4.vi: suối núi ở Việt Nam cũng có loài cá bám đá
-> Ví dụ ba nối di cư (bài 4; *Đại dương* bài 6, từ `migrate`), một ví dụ. Ví dụ bốn (Việt Nam) đứng cạnh ví dụ ba (Bắc Mỹ) (G5). Súng, sen chỉ là nơi sống, không nói cây thích nghi (#11 bài 9).
-> Ảnh ghép xếp trên dưới (TEMPLATE luật khung 1). Nửa dưới là ảnh ao Crosagny của `q3_pond` (cùng ảnh bài 4 `q2`; thay ảnh `Water lily pads ponds` nguồn nhỏ, 25/11); không dùng ảnh `tray_pond` của *Đất và nước trên Trái Đất* (có người trên cầu).
-> [CẦN KIỂM] Cá bám đá (họ cá bám đá, ví dụ cá bám đá ở suối miền núi phía Bắc Việt Nam) có miệng, vây bụng bám vào đá ở suối xiết. Cá hồi Thái Bình Dương bơi ngược sông về đúng nơi chúng nở ra để đẻ trứng (NOAA Fisheries, mục "Pacific Salmon"; U.S. Fish and Wildlife Service).
 
 #### group explore_bank
 label.en: Along the banks
@@ -245,16 +226,33 @@ sentence.vi: Chim và thú tìm tới sông, hồ để kiếm ăn.
 image.brief: [ảnh] Một con rái cá sông hoang dã đang bơi, đầu nhô trên mặt nước, chụp ngang (designer đã chọn `River Otter (Lontra canadensis).jpg`, phạm vi công cộng, Neal Herbert, NPS Yellowstone); ưu tiên rái cá sông Bắc Mỹ của U.S. Fish and Wildlife Service, NPS (phạm vi công cộng) hay CC BY; không người, lưới, bể kính, chuồng, vòng cổ, chữ. Từ `otter` dùng lại. Từ khoá tìm ảnh (EN): river otter wild riverbank rock
 image.alt.en: A river otter swimming with its head above the water
 image.alt.vi: Rái cá bơi, đầu nhô trên mặt nước
-examples.1.en: kingfishers dive into the water to catch fish
-examples.1.vi: chim bói cá lao xuống nước bắt cá
-examples.2.en: otters swim fast and hunt in rivers
-examples.2.vi: rái cá bơi nhanh, săn mồi dưới sông
-examples.3.en: hippos rest in the Nile by day
-examples.3.vi: hà mã ngâm mình ở sông Nin ban ngày
-examples.4.en: in Australia, the platypus hunts in streams
-examples.4.vi: ở Ô-xtrây-li-a, thú mỏ vịt săn mồi trong suối
-> Bốn châu lục (Bắc Mỹ qua ảnh rái cá, châu Phi, Ô-xtrây-li-a; bói cá có ở nhiều châu). Ví dụ bốn báo trước thẻ thưởng.
+examples.1.en: kingfishers dive into the water for fish
+examples.1.vi: chim bói cá lao xuống nước tìm cá
+examples.2.en: otters swim in rivers and in lakes
+examples.2.vi: rái cá bơi ở sông và cả ở hồ
+examples.3.en: hippos feed beside the Nile at night
+examples.3.vi: hà mã kiếm ăn bên sông Nin vào ban đêm
+> SK-155 (09/12): ba ví dụ (trước bốn; K15). **Không còn cảnh săn mồi** ("hunt", "săn mồi" đổi thành "tìm cá", bỏ); ví dụ hai nói rái cá bơi ở sông và hồ, là nền cho thẻ Chơi `tray_otter` (giỏ "Ở cả hai"). Bỏ ví dụ thú mỏ vịt (thẻ thưởng `platypus_card` tự đứng, `fact` không cần ví dụ báo trước). Ba châu lục (Bắc Mỹ qua ảnh rái cá, châu Phi; bói cá có ở nhiều châu). **Ô đứng trước ô Xiết hay lặng** (K5).
 > [CẦN KIỂM] Hà mã ngâm mình dưới nước ban ngày, lên bờ ăn cỏ ban đêm (Smithsonian's National Zoo, mục "Hippopotamus"). Thú mỏ vịt sống ở sông, suối miền đông Ô-xtrây-li-a, kiếm mồi dưới nước (Australian Museum).
+
+#### group explore_fast_still
+label.en: Fast or still
+label.vi: Xiết hay lặng
+color: do_son
+sentence.en: Fast streams and still ponds have different living things.
+sentence.vi: Suối chảy xiết và ao nước lặng có những sinh vật khác nhau.
+image.brief: [sơ đồ ghép ảnh] Hai ảnh xếp trên dưới, cùng bề ngang, nền kem, vừa khung dọc 0,8 tới 0,89 trên 1 của trang Học: trên là `q5` (suối núi chảy xiết sủi bọt qua ghềnh đá), dưới là `q3_pond` (ao lặng phủ lá súng, ao Crosagny; designer ghép lại 25/11 theo tester vòng 2, `sinh-vat-o-song-va-ho.learn.explore.explore_fast_still.jpg`, 869×1024, giấy phép theo phần nghiêm nhất CC BY 3.0); không chữ, không mũi tên, không người.
+image.alt.en: A rushing stream above a still pond with lily leaves
+image.alt.vi: Suối chảy xiết ở trên, ao lặng phủ lá súng ở dưới
+examples.1.en: a fast current rushes down waterfalls. Some fish cling to rocks
+examples.1.vi: dòng nước xiết lao xuống thác. Có loài cá bám chặt vào đá
+examples.2.en: still lakes and ponds have many snails
+examples.2.vi: hồ và ao nước lặng có nhiều ốc
+examples.3.en: mountain streams in Vietnam and the Andes have clinging fish
+examples.3.vi: suối núi ở Việt Nam và dãy An-đét có loài cá bám đá
+> **Ô cuối, trả lời trục** (K5): ai sống ở sông và hồ, và ở đâu (cá bám đá ở dòng xiết, ốc và cây nổi ở ao lặng). K1, K15 (SK-155): ba ví dụ (trước bốn; ví dụ Việt Nam không tính). Ví dụ một có chữ "current" (nền cho q2, q5); ví dụ hai nền cho q4 (ao lặng nhiều ốc). **Bỏ ví dụ cá hồi Bắc Mỹ** (di cư, ý ngoài ba ý chính; không câu nào dựa vào) và ví dụ "hoa súng, lá sen nổi" gộp thành "cây nổi". Ví dụ ba (Việt Nam) đứng sau ví dụ một (G5). Súng, sen chỉ là nơi sống, không nói cây thích nghi (#11 bài 9).
+> Ảnh ghép xếp trên dưới (TEMPLATE luật khung 1). Nửa dưới là ảnh ao Crosagny của `q3_pond` (cùng ảnh bài 4 `q2`; thay ảnh `Water lily pads ponds` nguồn nhỏ, 25/11); không dùng ảnh `tray_pond` của *Đất và nước trên Trái Đất* (có người trên cầu).
+> [CẦN KIỂM] Cá bám đá (họ cá bám đá, ví dụ cá bám đá ở suối miền núi phía Bắc Việt Nam) có miệng, vây bụng bám vào đá ở suối xiết. Nhiều loài ốc nước ngọt sống nhiều ở nước lặng, nhiều cây; cũng có loài ở suối (chữ cho trẻ nói "ao lặng có nhiều ốc").
 
 ### new_words
 id: 728d4258-6bee-4cd6-8642-fb943748954f
@@ -273,6 +271,8 @@ term_keys: freshwater, dragonfly, current
 > - **Ảnh:** ba ảnh giỏ khác sáu ảnh thẻ. Giỏ "Nước chảy" là `q5` (suối xiết, ba chỗ trong bài: hình câu q5, hình ghép `explore_fast_still`, giỏ), giỏ "Nước lặng" là `q4_bar_pond` (hai chỗ), giỏ "Ở cả hai" là `q4_bar_river` (khúc sông lặng có ghềnh nhỏ, hai chỗ).
 > - **Ảnh gốc chuyển chỗ** (grep 06/12 `content/`): `tray_carp` → `q1_carp`; `tray_tadpoles` → từ `tadpole`; `tray_water_lily` → hình câu q2; `tray_nymph` giữ khoá, thành thẻ "Ở cả hai". Đã sửa brief trỏ theo ở `am-thanh-quanh-ta/05-am-cao-va-am-thap.md` (hai dòng). Thôi dùng: `tray_starfish`, `tray_lotus` (`w1_lotus`), `tray_reef_fish`, `tray_pond_fish` (ảnh bluegill USFWS, không chỗ nào trỏ).
 > - Khoá nhóm cũ `tray_plant_group`, `tray_fish_group`, `tray_young_group`, `tray_sea_group` bỏ; nhóm mới `tray_running`, `tray_still`, `tray_both`. Giữ `id` khối cũ.
+
+> SK-155 (09/12, K10): chữ, ảnh, `version` giữ. Hai thẻ "Ở cả hai" dựa trên ô Ven sông ví dụ hai ("otters swim in rivers and in lakes") và ô Lúc nhỏ dưới nước ví dụ hai ("young dragonflies live in streams or ponds"). Bốn thẻ thác và hồ (bài 2, 4) là ôn chéo bài (bài ôn, `thinking_tool: comparison`): chữ của chúng nằm ở bài 2, 4, không ở ô Học bài này. **Câu hỏi cho pm:** chấp nhận ngoại lệ K10 cho Chơi bài ôn, hay đổi bốn thẻ thành thẻ của bài 7 (cần ảnh mới).
 
 ### tray
 id: 0db63917-7bf5-4835-9ee7-e581bb669fdb
@@ -384,20 +384,20 @@ dok: 1
 prompt.en: Which one lives in rivers and lakes?
 prompt.vi: Con nào sống ở sông và hồ?
 image.brief: Dùng lại hình `explore_fresh`. Từ khoá tìm ảnh (EN): freshwater fish underwater river plants pebbles
-image.alt.en: Many salmon swimming over pebbles in a clear river
-image.alt.vi: Đàn cá hồi bơi trên nền sỏi giữa dòng sông trong
+image.alt.en: Many fish swimming over pebbles in a clear river
+image.alt.vi: Đàn cá bơi trên nền sỏi giữa dòng sông trong
 hint.en: Think which one needs fresh, not salty, water.
 hint.vi: Em nghĩ xem con nào cần nước ngọt, không phải nước mặn nhé.
-explanation_correct.en: Yes! Carp swim in rivers, lakes and ponds.
-explanation_correct.vi: Đúng rồi! Cá chép bơi ở sông, hồ và ao.
-explanation_wrong.en: The answer is the carp. It lives in fresh water.
-explanation_wrong.vi: Đáp án là cá chép. Cá chép sống ở nước ngọt.
-> DOK 1: nhớ lại ý chính một. Ba ảnh chụp con vật dưới nước (cá chép ảnh mới của bài này, thay ảnh Explorer nghi bể nuôi; rùa biển, cá voi ở *Đại dương*). Hình câu hỏi (đàn cá hồi trong sông) không phải lựa chọn nào; app ẩn hình này. `alt` cá chép nói "green water", không nói "lake" để khỏi lộ đáp án.
+explanation_correct.en: Yes! Fish live in fresh water, so rivers suit them.
+explanation_correct.vi: Đúng rồi! Cá sống ở nước ngọt, nên sông hợp với chúng.
+explanation_wrong.en: It is the fish, because it lives in fresh water.
+explanation_wrong.vi: Là con cá, vì cá sống ở nước ngọt.
+> dựa trên ô Mang và da (ví dụ một "fish and frogs live in water"; ví dụ hai "river and lake water is fresh, not salty") và ô Nước ngọt. K10, K13 (SK-155): giải thích có "so", "because"; hai lựa chọn sai chỉ nói "nước mặn". DOK 1: nhớ lại ý chính một. Ba ảnh chụp con vật dưới nước (cá chép ảnh mới của bài này, thay ảnh Explorer nghi bể nuôi; rùa biển, cá voi ở *Đại dương*). Hình câu hỏi (đàn cá hồi trong sông) không phải lựa chọn nào; app ẩn hình này. `alt` cá chép nói "green water", không nói "lake" để khỏi lộ đáp án.
 
 #### option q1_turtle
 correct: false
-feedback.en: This sea turtle swims over salty coral reefs.
-feedback.vi: Con rùa biển này bơi trên rạn san hô nước mặn.
+feedback.en: A sea turtle lives in salty water, not fresh.
+feedback.vi: Rùa biển sống ở nước mặn, không phải nước ngọt.
 label.en: sea turtle
 label.vi: rùa biển
 image.brief: Dùng lại hình `tray_turtle` ở bài `dai-duong/ran-san-ho`. Từ khoá tìm ảnh (EN): green sea turtle swimming coral reef
@@ -406,16 +406,16 @@ image.alt.vi: Rùa biển bơi trên rạn san hô
 
 #### option q1_carp
 correct: true
-label.en: carp
-label.vi: cá chép
+label.en: a fish
+label.vi: con cá
 image.brief: [ảnh] Một con cá chép bơi trong nước hồ xanh, chụp dưới nước ngoài tự nhiên (designer đã chọn `Karpfen (159381151).jpeg`, CC0, Sven Riewe; thay ảnh `explore_fish` của *Cá và lưỡng cư* vì nền đen, nghi trong bể nuôi); không người, lưỡi câu, lưới, bể kính, chữ. Ảnh gốc chuyển chỗ từ kệ `tray_carp` (SK-117 lô 5). Từ khoá tìm ảnh (EN): common carp swimming lake water
-image.alt.en: A carp swimming in green water
-image.alt.vi: Cá chép bơi trong làn nước xanh
+image.alt.en: A fish swimming in green water
+image.alt.vi: Con cá bơi trong làn nước xanh
 
 #### option q1_whale
 correct: false
-feedback.en: A whale lives in the wide, salty ocean.
-feedback.vi: Cá voi sống ở đại dương rộng, nước mặn.
+feedback.en: A whale lives in salty water, not fresh.
+feedback.vi: Cá voi sống ở nước mặn, không phải nước ngọt.
 label.en: whale
 label.vi: cá voi
 image.brief: Dùng lại hình `tray_pacific` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): humpback whale breaching ocean
@@ -425,29 +425,29 @@ image.alt.vi: Cá voi giữa đại dương xanh
 ### q2
 id: baa92478-1af3-4243-98f2-d130f4756f65
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: [ảnh] Một bông hoa súng trắng nở giữa những lá tròn nổi, nhìn từ trên xuống (designer đã chọn `American White Waterlily Nymphaea Odorata Moraine Hills State Park Illinois 2024-0133.jpg`, CC BY 4.0, Prburley); không người, thuyền, chữ; không phải hoa sen. Ảnh gốc chuyển chỗ từ kệ `tray_water_lily` (SK-117 lô 5). Từ khoá tìm ảnh (EN): water lily flower floating leaves pond
 image.alt.en: A white water lily among floating leaves
 image.alt.vi: Hoa súng trắng giữa những lá nổi
-sentence.en: Fish in fast streams swim against the strong {1}.
-sentence.vi: Cá ở suối xiết phải bơi ngược {1} mạnh.
+sentence.en: Some fish cling to rocks in a fast {1}.
+sentence.vi: Có loài cá bám chặt vào đá trong {1} xiết.
 answers: q2_current
 hint.en: Think of water rushing downhill over rocks.
 hint.vi: Em nghĩ tới nước lao xuống dốc qua ghềnh đá nhé.
 explanation_correct.en: A current is water moving one way, like a push.
 explanation_correct.vi: Dòng nước là nước chảy về một phía, như một sức đẩy.
-explanation_wrong.en: Fish in fast streams swim against the current.
-explanation_wrong.vi: Cá ở suối xiết bơi ngược dòng nước.
-> Câu Từ mới (SK-047): ô trống là từ core `current`. Ba thẻ cùng là danh từ số ít chỉ nước chuyển động (thuỷ triều, dòng nước, con sóng). Ba thẻ và hình câu hỏi là ảnh chụp; hình câu hỏi (hoa súng) không phải thẻ nào, app ẩn.
+explanation_wrong.en: A fast stream has a current, so fish cling.
+explanation_wrong.vi: Suối xiết có dòng nước mạnh, nên cá bám chặt vào đá.
+> dựa trên ô Xiết hay lặng (ví dụ một "in a fast current, some fish cling to rocks"). K10, K13 (SK-155): `explanation_correct` có so sánh "like a push" (giữ); `explanation_wrong` có "so". Câu Từ mới (SK-047): ô trống là từ core `current`. Ba thẻ cùng là danh từ số ít chỉ nước chuyển động (thuỷ triều, dòng nước, con sóng). Ba thẻ và hình câu hỏi là ảnh chụp; hình câu hỏi (hoa súng) không phải thẻ nào, app ẩn.
 
 #### bank q2_tide
 label.en: tide
 label.vi: thuỷ triều
-feedback.en: Tides rise and fall in the sea, not streams.
-feedback.vi: Thuỷ triều lên xuống ở biển, không ở suối.
+feedback.en: A tide is sea water. A stream has a current.
+feedback.vi: Thuỷ triều là nước biển. Suối thì có dòng nước.
 image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
@@ -462,8 +462,8 @@ image.alt.vi: Nước suối sủi bọt trắng chảy qua đá
 #### bank q2_wave
 label.en: wave
 label.vi: con sóng
-feedback.en: Waves are pushed up by wind on wide water.
-feedback.vi: Sóng do gió đẩy lên trên mặt nước rộng.
+feedback.en: A wave is on wide water. A stream has a current.
+feedback.vi: Con sóng ở mặt nước rộng. Suối thì có dòng nước.
 image.brief: Dùng lại hình `explore_wind` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): windy sea whitecaps spray
 image.alt.en: Windy sea with white-topped waves
 image.alt.vi: Biển ngày gió, sóng bạc đầu
@@ -482,17 +482,18 @@ image.alt.en: A young dragonfly underwater on a muddy stone
 image.alt.vi: Chuồn chuồn non dưới nước trên hòn đá bùn
 hint.en: Think which water the salty sea fills.
 hint.vi: Em nghĩ xem chỗ nào là nước biển mặn tràn vào nhé.
-explanation_correct.en: Ponds hold fresh water. Tide pools and seas are salty.
-explanation_correct.vi: Ao chứa nước ngọt. Vũng triều và biển thì mặn.
-explanation_wrong.en: Only the pond has fresh water. The others are salty.
-explanation_wrong.vi: Chỉ có ao là nước ngọt. Những nơi kia nước mặn.
+explanation_correct.en: Ponds have fresh water, so they are not salty.
+explanation_correct.vi: Ao có nước ngọt, nên nước ao không mặn.
+explanation_wrong.en: Only the pond is fresh, so the others are salty.
+explanation_wrong.vi: Chỉ ao là nước ngọt, nên những nơi kia là nước mặn.
+> dựa trên ô Mang và da (ví dụ hai "river and lake water is fresh, not salty") và ô Nước ngọt (câu chính). K10, K13 (SK-155): hai lựa chọn sai (vũng triều, biển khơi) chỉ nói "nước mặn, không ngọt"; nhãn và ảnh giữ (đổi nhãn cần ảnh mới). Giải thích có "so".
 > DOK 2: phân loại ba nơi theo ý chính một và *Đại dương* (vũng triều giữ nước biển khi triều xuống). **Một đáp án đúng** (SK-047: chủ đề có câu một đáp án đúng; `instruction` giữ "Pick all the right answers."). Vũng triều là bẫy có chủ ý: nhỏ, lặng như ao nhưng là nước biển. Ba ảnh chụp; hình câu hỏi (chuồn chuồn non) không phải lựa chọn nào, app ẩn.
 > Tester vòng 2 góp ý 2 (25/11): câu "chọn nhiều" mà một ô đúng. **Giữ `multi_choice` một đáp án đúng** (content-editor, 25/11), vì: (1) đổi sang `single_choice` thì chủ đề còn năm câu `multi_choice`, ba câu hai đáp án đúng vượt giới hạn `max(1, floor(0.5 × 5)) = 2` của `multi_choice_correct_spread` (mức lỗi, `validate` dừng); (2) thêm một nơi nước ngọt đúng thì chủ đề có bốn câu hai đáp án trên sáu, vượt giới hạn ba, cũng lỗi; (3) TEMPLATE mục Quiz ghi chủ đề nên có câu một đáp án đúng, giữ `instruction` "Pick all the right answers." cả khi chỉ một đáp án (bé học rằng "chọn tất cả" có khi chỉ một). Lý do ghi ở ticket.
 
 #### option q3_pool
 correct: false
-feedback.en: A tide pool is filled by the salty sea.
-feedback.vi: Vũng triều chứa nước biển mặn.
+feedback.en: This water is salty, not fresh.
+feedback.vi: Nước ở đây mặn, không phải nước ngọt.
 label.en: tide pool
 label.vi: vũng triều
 image.brief: Dùng lại hình `explore_pool` ở bài `dai-duong/bo-bien-va-vung-trieu`. Từ khoá tìm ảnh (EN): tide pool anemones starfish
@@ -509,8 +510,8 @@ image.alt.vi: Ao phủ đầy lá súng, có lau sậy quanh bờ
 
 #### option q3_sea
 correct: false
-feedback.en: The open sea is salty all the way.
-feedback.vi: Biển khơi nước mặn ở khắp nơi.
+feedback.en: The sea is salty, not fresh.
+feedback.vi: Nước biển mặn, không phải nước ngọt.
 label.en: open sea
 label.vi: biển khơi
 image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
@@ -531,10 +532,11 @@ chart.unit.en: snails seen
 chart.unit.vi: số ốc đếm được
 hint.en: Find the tallest bar.
 hint.vi: Em tìm cột cao nhất nhé.
-explanation_correct.en: Yes! Calm water suits many slow snails.
-explanation_correct.vi: Đúng rồi! Nước lặng hợp với nhiều loài ốc chậm chạp.
-explanation_wrong.en: The still pond has the tallest bar.
-explanation_wrong.vi: Ao nước lặng có cột cao nhất.
+explanation_correct.en: Still ponds have many snails, so that bar is tallest.
+explanation_correct.vi: Ao nước lặng có nhiều ốc, nên cột đó cao nhất.
+explanation_wrong.en: The pond bar is tallest, so it has most snails.
+explanation_wrong.vi: Cột ao cao nhất, nên ao có nhiều ốc nhất.
+> dựa trên ô Xiết hay lặng (ví dụ hai "still ponds have many snails and floating plants"). K10, K13 (SK-155): giải thích có "so". Cột "sông chảy chậm" là mức giữa, không có chữ riêng trong ô Học; bé đọc từ chiều cao cột.
 > DOK 2: đọc biểu đồ cột, rồi nối với ý chính ba (nơi xiết, nơi lặng có sinh vật khác nhau). Số liệu là số giả định cho bé đọc biểu đồ, không phải số đo thật. Giá trị hai, năm, tám (nhỏ hơn mười), app vẽ khối đếm (`BarChartLayout`, SK-047). Cột giữ thứ tự `#### bar` (xiết, chậm, lặng). `#### option` thứ i ứng với `#### bar` thứ i, cùng nhãn.
 > Lựa chọn của biểu đồ **không có hình**, như *Hệ Mặt Trời* bài 6 câu q5 và *Đá và đất* bài 11 câu q4 (`validate` không đòi hình ở lựa chọn của biểu đồ); hình nằm ở ba cột, để một ảnh không hiện hai lần trên cùng màn (luật ảnh 11). Phiên chính hay PM muốn lựa chọn cũng có hình thì báo, biên tập đổi.
 > [CẦN KIỂM] Nhiều loài ốc nước ngọt sống nhiều ở nước lặng, nhiều cây (ao, đầm); cũng có loài ốc sống ở suối (chữ cho trẻ nói "nhiều loài").
@@ -595,12 +597,13 @@ image.alt.vi: Suối chảy xiết sủi bọt qua đá giữa rừng
 answer: true
 hint.en: Think what strong currents do to things that let go.
 hint.vi: Em nghĩ xem dòng nước mạnh làm gì với thứ không bám chặt nhé.
-explanation_correct.en: Yes! Clinging stops the current from washing them away.
-explanation_correct.vi: Đúng rồi! Bám chặt giúp cá không bị dòng nước cuốn trôi.
-explanation_wrong.en: Clinging fish live in fast streams. They hold on tight.
-explanation_wrong.vi: Cá bám đá sống ở suối xiết. Chúng bám thật chặt.
-feedback_false.en: In still ponds, fish have no need to cling.
-feedback_false.vi: Ở ao lặng, cá không cần bám vào đá.
+explanation_correct.en: They cling, so the current cannot wash them away.
+explanation_correct.vi: Chúng bám chặt, nên dòng nước không cuốn trôi được.
+explanation_wrong.en: Clinging fish hold on, so they live in fast streams.
+explanation_wrong.vi: Cá bám đá bám chặt, nên sống được ở suối xiết.
+feedback_false.en: Still ponds have no current, so fish need not cling.
+feedback_false.vi: Ao lặng không có dòng nước xiết, nên cá không cần bám.
+> dựa trên ô Xiết hay lặng (ví dụ một "in a fast current, some fish cling to rocks"). K13 (SK-155): giải thích và feedback có "so".
 > DOK 2: suy ra nơi sống từ một đặc điểm (ý chính ba, ví dụ một ô Xiết hay lặng). Câu Đúng. Hình là tình huống (suối xiết), không có con cá nào (không lộ đáp án). Gợi ý trỏ cách nghĩ, không nói phán quyết.
 > [CẦN KIỂM] Như ô `explore_fast_still`: cá bám đá có miệng, vây bám để không bị nước xiết cuốn.
 
@@ -614,8 +617,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: I only ever see dragonflies flying. So they never live in water.
-statement.vi: Chỉ thấy chuồn chuồn bay trên trời thôi. Vậy chuồn chuồn không bao giờ sống dưới nước.
+statement.en: Dragonflies fly in the sky. So they do not live in water.
+statement.vi: Chuồn chuồn bay trên trời. Vậy chuồn chuồn không sống dưới nước.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -629,10 +632,11 @@ hint.en: Think where a frog lives before it has legs.
 hint.vi: Em nghĩ xem ếch sống ở đâu khi chưa có chân nhé.
 explanation_correct.en: Young dragonflies live underwater before they can fly.
 explanation_correct.vi: Chuồn chuồn lúc nhỏ sống dưới nước, rồi mới bay được.
-explanation_wrong.en: Young dragonflies hide underwater, where we rarely see them.
-explanation_wrong.vi: Chuồn chuồn non ẩn dưới nước, nên ta ít khi thấy.
-feedback_true.en: We rarely see young dragonflies. They hide underwater.
-feedback_true.vi: Ta ít khi thấy chuồn chuồn non. Chúng ẩn dưới nước.
+explanation_wrong.en: Young dragonflies live underwater, so we rarely see them.
+explanation_wrong.vi: Chuồn chuồn non sống dưới nước, nên ta ít khi thấy.
+feedback_true.en: They live underwater, so we rarely see young ones.
+feedback_true.vi: Chuồn chuồn non sống dưới nước, nên ta ít khi thấy.
+> dựa trên ô Lúc nhỏ dưới nước (câu chính; ví dụ một "a tadpole grows legs, then hops onto land" cho gợi ý; ví dụ hai, ba). K13 (SK-155): `explanation_wrong`, `feedback_true` có "so"; `explanation_correct` giữ chữ `correction` (miễn K13).
 > DOK 3: bắt lỗi một lập luận "chỉ thấy bay, vậy không bao giờ ở dưới nước" (vế đầu đúng: ta hay thấy chuồn chuồn bay; kết luận sai: chuồn chuồn non sống dưới nước mà ta không thấy). Bé dùng ý chính hai và bằng chứng ở ô Lúc nhỏ dưới nước (vỏ lột). Gợi ý đưa một trường hợp giống (nòng nọc), không trỏ tên ô, không nói phán quyết. Lời Na hai câu, sáu và sáu từ EN. Cả màn khoảng hai mươi hai từ EN.
 > `explanation_correct` đúng chữ `correction` đề xuất cho `_topic.md`, đứng một mình được (SK-047). Hình là chuồn chuồn trưởng thành đậu trên cành (tình huống), không phải ảnh vỏ lột (bằng chứng).
 
@@ -643,11 +647,11 @@ id: 5f4704f4-555e-447d-9bdb-61a3c80e0c79
 tier: core
 term.en: freshwater
 term.vi: nước ngọt
-example.en: Carp and snails live in freshwater lakes.
-example.vi: Cá chép và ốc sống ở hồ nước ngọt.
+example.en: Fish and snails live in freshwater lakes.
+example.vi: Cá và ốc sống ở hồ nước ngọt.
 image.brief: Dùng lại hình `explore_fresh`, cắt riêng bản 4:3 quanh đàn cá (TEMPLATE luật khung 1, 2). Từ khoá tìm ảnh (EN): freshwater fish underwater river plants pebbles
-image.alt.en: Many salmon swimming over pebbles in a clear river
-image.alt.vi: Đàn cá hồi bơi trên nền sỏi giữa dòng sông trong
+image.alt.en: Many fish swimming over pebbles in a clear river
+image.alt.vi: Đàn cá bơi trên nền sỏi giữa dòng sông trong
 > Câu chính, ý chính viết "fresh water" (hai chữ, danh từ); từ vựng là "freshwater" (một chữ, tính từ đứng trước danh từ: "freshwater lakes"), đúng cách viết EN Anh. Nghe thử EN.
 
 ### dragonfly
@@ -716,6 +720,7 @@ image.alt.vi: Thú mỏ vịt bơi trên mặt sông sẫm
 
 ## Ghi chú cho hoạ sĩ
 
+- **SK-155 (09/12): chữ đổi, ảnh giữ.** Không ảnh mới. Ô Học đổi thứ tự (Ven sông trước Xiết hay lặng), ảnh từng ô giữ nguyên khoá. Ví dụ thú mỏ vịt bỏ khỏi ô Ven sông; thẻ `platypus_card` giữ ảnh, không ảnh nào đổi chỗ dùng.
 - **Hình giấy cắt:** không có. Cả bài là ảnh chụp.
 - **Ảnh mới cần tìm (chín):** ô `explore_fresh` (dưới nước sông trong, đàn cá, cây thuỷ sinh), `explore_young` (chuồn chuồn vừa lột xác cạnh vỏ ấu trùng), `explore_bank` (rái cá hoang dã ven sông); thẻ `tray_nymph` (ấu trùng chuồn chuồn dưới nước), hình câu q2 (hoa súng, trước là kệ `tray_water_lily`); hình câu q4 (ốc nước ngọt), cột `q4_bar_river` (khúc sông chảy chậm), hình câu q5 (suối xiết, cũng là nửa trên hình ghép `explore_fast_still`); thẻ `platypus_card`. Tổng mười chỗ, chín ảnh (q5 dùng hai chỗ).
 - **Hình ghép:** ô `explore_fast_still` = `q5` (trên) + `q3_pond` (ao súng, dưới), xếp trên dưới, khung dọc 0,8 tới 0,89 (designer đợt 2 đã ghép, 869×1024).
@@ -750,6 +755,8 @@ image.alt.vi: Thú mỏ vịt bơi trên mặt sông sẫm
 - **Màu:** Học: Mang và da `vang_hoe`, Nước ngọt `cham`, Lúc nhỏ dưới nước `gi_dong`, Xiết hay lặng `do_son`, Ven sông `nau_dat`. Chơi: Nước chảy `do_son`, Nước lặng `cham`, Ở cả hai `vang_hoe`.
 
 ## Ghi chú cho dev
+
+- **SK-155 (09/12):** `explore` **`version` 2** (đổi thứ tự ô: Mang và da · Nước ngọt · Lúc nhỏ dưới nước · Ven sông · Xiết hay lặng; ghép ý chính ô 2, 3, 5; ios-dev kiểm `QuizWaveOneTests`, `KeyPointPicturesTests`). `w1` **`version` 2** (đổi câu: "Only rain falls from clouds. Snow and hail do not.", đáp án Sai giữ). Câu khác giữ `version` 1. Cần clip mới cho chữ đã đổi.
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: freshwater, dragonfly, current).

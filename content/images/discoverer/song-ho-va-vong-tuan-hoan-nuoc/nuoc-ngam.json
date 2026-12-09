@@ -288,14 +288,6 @@
       "same_as": "reward.oasis_card",
       "note": "SK-068 designer sửa theo tester vòng 2 (25/11): thẻ từ oasis dùng ảnh hồ Gaberoun (thấy nước) thay khóm cọ 49 Palms (không thấy nước); 49 Palms chỉ còn ở kệ."
     },
-    "vocab.well": {
-      "own": {
-        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.vocab.well.jpg",
-        "method": "drawn"
-      },
-      "title": "Looking down an old stone well to the water",
-      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền. Bản 4:3 riêng cho thẻ từ."
-    },
     "reward.oasis_card": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Gaberoun_(5282881127).jpg",
@@ -321,12 +313,28 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "crop": {
-        "left": 0.1892,
-        "top": 0.22,
-        "width": 0.5851,
-        "height": 0.78
+        "left": 0.16,
+        "top": 0.1,
+        "width": 0.675,
+        "height": 0.9
       },
-      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (chùm rễ trong đất ở giữa) từ ảnh của da-va-dat/the-nao-la-dat-tot learn.explore.explore_roots; ghi đủ nguồn vì same_as không mang crop riêng."
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (chùm rễ trong đất ở giữa) từ ảnh của da-va-dat/the-nao-la-dat-tot learn.explore.explore_roots; ghi đủ nguồn vì same_as không mang crop riêng. Designer B 09/12 (SK-155): crop rộng hơn 599 → 691 px (nguồn Flickr _b chỉ 1024×768, không có bản lớn hơn cùng nguồn); vẫn rễ ở giữa, thêm ít lá phía trên."
+    },
+    "arrange.arrange_wet_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wet_sand_(2604439248).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Wet_sand_%282604439248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wet sand (2604439248)",
+      "author": "Ruth Hartnup from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Designer B 09/12 (SK-155): thẻ Chơi 'Cát ướt' (arrange_wet_sand), crop vuông 1:1. Ruth Hartnup (Flickr, qua Commons, CC BY 2.0; đã mở trang Commons): cát ướt sũng ở bãi triều Spanish Banks, vệt cát bóng nước, vũng nước nông ở trên; không sóng, người, vật nhân tạo, chữ. Nguồn 3264×2448. Cùng kiểu ảnh chụp ngoài trời với ba thẻ kia."
     },
     "arrange.arrange_bedrock": {
       "source": "Openverse/Flickr",
@@ -363,10 +371,10 @@
       "lesson": "da-va-dat/da-nao-cung-hon",
       "note": "Designer 29/11 chiều (SK-080 Khởi động mới): mẫu đá ghép 4:3 trên nền trơn, không crop riêng (cùng cách câu w1 bài 3); khung 5:2 cắt bớt nền trên dưới."
     },
-    "w3.w3_granite": {
-      "same_as": "vocab.granite",
+    "w3.w3_slate": {
+      "same_as": "tray.tray_slate",
       "lesson": "da-va-dat/nhin-ky-cac-loai-da",
-      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): mẫu đá ghép 4:3 trên nền trơn, không crop riêng (cùng cách câu w1 bài 3); khung 5:2 cắt bớt nền trên dưới."
+      "note": "Designer B 09/12 (SK-155 vòng 2): thay w3_granite; mẫu đá ghép 4:3 trên nền trơn như hai lựa chọn kia, không crop riêng."
     }
   }
 }

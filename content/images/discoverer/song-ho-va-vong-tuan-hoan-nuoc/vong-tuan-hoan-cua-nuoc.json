@@ -195,10 +195,6 @@
       "title": "Rain and snow falling on the mountains",
       "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
     },
-    "q5": {
-      "same_as": "explore_freeze",
-      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
-    },
     "q6": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Thunderstorm_over_Yellowstone_Lake,_Mt_(686aaa1f-a36d-4470-a6ef-aad316832529).jpg",

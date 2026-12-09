@@ -70,7 +70,6 @@ const jobs = [
   [`${L5}.q4.q4_rain`, () => doc(CARD, gw({ rain: "full", seep: false, spot: "rain" }))],
   [`${L5}.q4.q4_soak`, () => doc(CARD, gw({ rain: "last", seep: false, spot: "soak" }))],
   [`${L5}.q4.q4_deep`, () => doc(CARD, gw({ rain: "none", seep: false, spot: "deep", sunX: 790 }))],
-  [`${L5}.vocab.well`, () => doc(Q43, wellTop(...Q43))],
   // SK-068 tester vòng 2: thẻ từ spring (bài 1 và bài 5) là giấy cắt chân đồi có nước ngầm chảy ra thành suối (ảnh Cave Spring không thấy nước)
   [`${L5}.vocab.spring`, () => docZoom(Q43, gw({ rain: "none", seep: false }), [420, 372, 576, 432])],
   [`${L5}.q4.q4_spring`, () => doc(CARD, gw({ rain: "none", seep: false, spot: "spring", sunX: 790 }))],

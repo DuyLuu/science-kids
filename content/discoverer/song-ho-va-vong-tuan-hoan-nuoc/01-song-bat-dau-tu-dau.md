@@ -21,7 +21,7 @@ en: I can tell where rivers begin and where they go.
 vi: Em kể được sông bắt đầu từ đâu và chảy về đâu.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-068, ngày 24/11/2026. Mọi dòng `id:` để trống.
 > Bài mở chủ đề (`opener`): trả lời cả hai vế của Câu hỏi lớn ở mức biết (từ đâu tới: nơi cao; đi về đâu: biển, hồ). Không khép vòng nước (Quyết định 5): bài chỉ nói sông chảy ra biển, không nói nước biển đi đâu tiếp.
-> G1–G5: tên bài, Mục tiêu, ý chính không có tên người, tên nước, nghề, dụng cụ. Ví dụ Việt Nam (sông Hồng, sông Mê Kông) luôn đứng cạnh sông nơi khác (A-ma-dôn, Đa-nuýp, Nin).
+> G1–G5: tên bài, Mục tiêu, ý chính không có tên người, tên nước, nghề, dụng cụ. Ví dụ Việt Nam (sông Hồng, sông Mê Kông) luôn đứng cạnh sông nơi khác (A-ma-dôn, Nin) và cảnh chung (mạch nước, cửa sông). Ví dụ sông Đa-nuýp bỏ ở SK-155 (nhường chỗ cho câu tả mạch nước, K3, K15).
 > Kế thừa: ô Học đầu nhắc lại ba ý, mỗi ý một câu: sông dài, nước chảy (Explorer *Núi, sông và biển* bài 4, chỉ ở ô Học, không trỏ ở Khởi động); mưa rơi từ mây (*Thời tiết và thiên tai* bài 1); băng tan chảy thành suối (*Nước đổi dạng* bài 7, ô Sông băng).
 > Không dạy: lũ, mưa nơi xa làm sông dâng (*Thời tiết và thiên tai* bài 4); vì sao nước chảy xuống (lực, trọng lực); chữ "lưu vực", "phụ lưu".
 
@@ -33,6 +33,8 @@ vi: Em kể được sông bắt đầu từ đâu và chảy về đâu.
 3.en: River water always flows downhill. It ends in the sea or a lake.
 3.vi: Nước sông luôn chảy từ cao xuống thấp, rồi đổ ra biển hay vào hồ.
 > Ba ý của SK-068 mục B bài 1, sửa chữ, không đổi ý. Ý một EN mười từ; ý ba tách hai câu (năm và tám từ).
+> K1–K16 (SK-155, 09/12): bậc viết lại chữ (trước trượt 3 nặng: K3, K5, K10); trước trượt 5/16 (K2 ví dụ muối mở ý khác, K3 "springs" chưa tả, K5 thiếu câu hỏi trục, K10 chưa có dòng "dựa trên" và chữ "wide" ở q4 chưa có ở ô Học, K13 giải thích thiếu lý do) → sau 0/16; K14 = 1 (source; `spring`, `stream`, `downhill` là từ thường hay từ không đếm, `glacier` đã học ở *Nước đổi dạng* bài 7).
+> Soát K3, K5, K8, K10, K13: K3 mạch nước được tả ("nước từ trong lòng đất chảy ra") ở ví dụ hai ô Nơi sông bắt đầu trước khi bé gặp từ ở lựa chọn q3; K5 câu hỏi trục + ví dụ ba ô đầu là câu hỏi dẫn, ô cuối trả lời; K8 ý chính không có "X là Y"; K10 mỗi câu có dòng `> dựa trên`; K13 mọi giải thích, `feedback` có "vì/nên" hay so sánh (ngoại lệ: `explanation_correct` q6 = `correction`).
 > [CẦN KIỂM] "Sông bắt đầu ở nơi cao" là cách nói giản lược: có sông bắt đầu từ hồ hay đầm lầy ở vùng không cao lắm (sông Mi-xi-xi-pi bắt đầu từ hồ Itasca). Chữ cho trẻ nói "nơi cao" theo nghĩa cao hơn chỗ sông chảy tới. Nguồn mở: USGS Water Science School, mục "Rivers and streams".
 
 ## Khởi động
@@ -57,12 +59,13 @@ image.alt.vi: Dải băng rộng nằm giữa những ngọn núi
 answer: true
 hint.en: Think what ice turns into when it melts.
 hint.vi: Em nghĩ xem băng tan thì thành gì nhé.
-explanation_correct.en: Yes! Many rivers begin with melting ice and snow.
-explanation_correct.vi: Đúng rồi! Nhiều dòng sông bắt đầu từ băng tuyết tan.
-explanation_wrong.en: Glacier ice melts into water. It runs into streams.
-explanation_wrong.vi: Băng của sông băng tan thành nước, chảy thành suối.
-feedback_false.en: Melted ice is water, and water flows downhill.
-feedback_false.vi: Băng tan thành nước, mà nước thì chảy xuống thấp.
+explanation_correct.en: Yes! Melted ice is water, so it can fill streams.
+explanation_correct.vi: Đúng rồi! Băng tan là nước, nên có thể chảy đầy suối.
+explanation_wrong.en: Glacier ice melts into water, so it can feed streams.
+explanation_wrong.vi: Băng của sông băng tan thành nước, nên có thể nuôi dòng suối.
+feedback_false.en: Melted ice is water, so it can run into streams.
+feedback_false.vi: Băng tan là nước, nên có thể chảy vào suối.
+> dựa trên bài *Băng ở hai cực và trên núi cao*, ô Glaciers (ví dụ ba: băng của sông băng tan chảy vào suối).
 > Câu khẳng định khớp ví dụ ba ô `explore_glacier` của bài được ôn ("melting glacier ice runs into streams"). Hình là sông băng (tình huống), không phải dòng suối (bằng chứng).
 
 ### w2
@@ -80,12 +83,13 @@ image.alt.vi: Tảng băng nằm trên bãi cát đen
 answer: false
 hint.en: Think of ice on a sunny day.
 hint.vi: Em nghĩ tới tảng băng dưới nắng nhé.
-explanation_correct.en: When ice gets warm, it melts into water.
-explanation_correct.vi: Băng gặp ấm thì tan thành nước.
-explanation_wrong.en: Warm ice melts. It turns into water.
-explanation_wrong.vi: Băng gặp ấm sẽ tan ra, thành nước.
-feedback_true.en: Warm ice cannot stay hard. It melts.
-feedback_true.vi: Băng gặp ấm không cứng mãi được, băng tan ra.
+explanation_correct.en: Warm ice melts into water. So it cannot stay hard.
+explanation_correct.vi: Băng gặp ấm thì tan thành nước. Nên băng không giữ cứng mãi được.
+explanation_wrong.en: Ice melts when warm, so it does not stay hard.
+explanation_wrong.vi: Băng gặp ấm thì tan, nên không giữ cứng mãi được.
+feedback_true.en: Warm ice melts, so it cannot stay hard.
+feedback_true.vi: Băng gặp ấm thì tan, nên không thể cứng mãi.
+> dựa trên bài *Băng tan, nước đóng băng*, ô Melting (băng gặp ấm thì thành nước).
 > Đáp án Sai; `explanation_correct` đúng câu chính ô `explore_melt` của bài được ôn, đứng một mình được (thẻ "Ý sai → Ý đúng").
 
 ### w3
@@ -102,10 +106,11 @@ image.alt.en: Raindrops falling into a puddle, making rings
 image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
 hint.en: Think what the sky looks like before rain.
 hint.vi: Em nghĩ xem trước cơn mưa, bầu trời trông thế nào nhé.
-explanation_correct.en: Yes! Rain falls from clouds, then runs into streams.
-explanation_correct.vi: Đúng rồi! Mưa rơi từ mây xuống, rồi chảy vào suối.
-explanation_wrong.en: Rain is water from clouds. Clouds are tiny water drops.
-explanation_wrong.vi: Mưa là nước từ mây. Mây là những giọt nước nhỏ li ti.
+explanation_correct.en: Yes! Clouds are water drops, so rain falls from them.
+explanation_correct.vi: Đúng rồi! Mây là những giọt nước, nên mưa rơi xuống từ mây.
+explanation_wrong.en: Clouds are tiny water drops, so rain comes from clouds.
+explanation_wrong.vi: Mây là những giọt nước nhỏ li ti, nên mưa đến từ mây.
+> dựa trên bài *Nắng, mưa, gió, mây*, ô Rain (mưa là nước rơi từ mây), ô Clouds (mây là giọt nước), ô Wind (gió đẩy mây đi).
 > 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("Rain is water that falls from clouds.", Đúng) sang `single_choice`, giữ ý (mưa là nước rơi từ mây) và `recall_from`. Ba lựa chọn là ba ảnh ô Học của bài được ôn (nắng, gió, mây), bé đã gặp cả ba. Hình câu hỏi giữ (app ẩn khi lựa chọn có hình). `explanation_correct` đổi chữ (chín từ EN), `explanation_wrong` giữ. Chữ mới: `prompt`, `explanation_correct`, ba nhãn, hai `feedback`.
 
 #### option w3_clouds
@@ -118,8 +123,8 @@ image.alt.vi: Mây trắng và mây xám trên cánh đồng
 
 #### option w3_sun
 correct: false
-feedback.en: The sun gives light and heat, not rain.
-feedback.vi: Mặt Trời cho ánh sáng và hơi ấm, không cho mưa.
+feedback.en: Sunny days are dry. So rain is not from the sun.
+feedback.vi: Ngày nắng thì khô ráo. Nên mưa không từ Mặt Trời mà ra.
 label.en: the sun
 label.vi: Mặt Trời
 image.brief: Dùng lại hình `explore_sunny` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): bright sun blue sky
@@ -128,8 +133,8 @@ image.alt.vi: Mặt Trời sáng chói trên bầu trời
 
 #### option w3_wind
 correct: false
-feedback.en: Wind can push rain along, but rain falls from clouds.
-feedback.vi: Gió có thể đẩy mưa đi, nhưng mưa rơi xuống từ mây.
+feedback.en: Wind only pushes clouds, so rain comes from clouds.
+feedback.vi: Gió chỉ đẩy mây đi, nên mưa vẫn rơi xuống từ mây.
 label.en: the wind
 label.vi: gió
 image.brief: Dùng lại hình `explore_windy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): wind blowing rice field
@@ -139,17 +144,18 @@ image.alt.vi: Cánh đồng lúa xanh, lá lúa ngả về một phía
 
 ## Học
 
-> Bốn ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, đi từ nơi cao xuống biển.
+> Câu hỏi trục: How does a river travel from the mountains to the sea? · Dòng sông đi từ núi ra biển thế nào?
+> Bốn ô: ô đầu nhắc lại và đặt câu hỏi, ba ô ứng với ba ý chính, đi từ nơi cao xuống biển. Ô cuối (Xuôi về biển) trả lời câu hỏi trục: nước luôn chảy xuống thấp, tới biển hay hồ.
 > - Sông chảy (nhắc lại ba ý, mỗi ý một câu; ví dụ ba là câu hỏi dẫn vào bài).
-> - Nơi sông bắt đầu (ý chính một): A-ma-dôn, Đa-nuýp, Mê Kông.
+> - Nơi sông bắt đầu (ý chính một): A-ma-dôn, Mê Kông; ví dụ hai tả mạch nước (nước từ trong lòng đất chảy ra) để q3 hỏi tới được.
 > - Suối gặp nhau (ý chính hai): A-ma-dôn, sông Hồng, Mê Kông.
-> - Xuôi về biển (ý chính ba): Nin, sông Hồng; cửa sông mang chút muối ra biển (một câu, nối *Đại dương* bài 2); có sông đổ vào hồ.
+> - Xuôi về biển (ý chính ba): đất bằng sông rộng, chảy chậm (nền cho q4); cửa sông; có sông đổ vào hồ; sông Hồng. Bỏ ví dụ muối và sông Nin (SK-155: mở ý khác, quá ba ví dụ).
 > Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Where rivers begin (bảy từ; ô Rivers flow một từ), ý hai ghép ô Streams join (bảy từ), ý ba ghép ô Downhill to the sea (tám từ; ô Rivers flow ba từ). Mỗi ô dùng đúng nguyên câu ý chính.
 
 ### explore
 id: e1ac18ad-d4a6-42ff-afed-4ce47cbf9dd9
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -180,16 +186,14 @@ sentence.vi: Sông bắt đầu từ nơi cao: mạch nước, tuyết tan và m
 image.brief: [ảnh] Nguồn sông thật trên núi cao: đỉnh núi phủ tuyết, băng trên một thung lũng sỏi, nơi một con suối bắt đầu, chụp từ máy bay (designer đã chọn `McCarthy Creek Headwaters (21602383192).jpg`, phạm vi công cộng, NPS Alaska; dòng suối chỉ thấy nhỏ ở đáy thung lũng); phải là suối đầu nguồn, không phải khúc sông lớn giữa thung lũng hay đồng bằng (luật ảnh 9); không người, lều, đường, cầu, biển báo, chữ. Thẻ ngân hàng `q2_source`, từ `source` dùng lại. Từ khoá tìm ảnh (EN): river source headwaters snowfield meltwater stream
 image.alt.en: Snowy, icy peaks above a valley where a creek begins
 image.alt.vi: Đỉnh núi tuyết, băng trên thung lũng sỏi, nơi một con suối bắt đầu
-examples.1.en: the Amazon begins high in the Andes
-examples.1.vi: sông A-ma-dôn bắt đầu trên dãy núi An-đét
-examples.2.en: the Danube begins in a forest in Germany
-examples.2.vi: sông Đa-nuýp bắt đầu từ một khu rừng ở Đức
-examples.3.en: the Mekong begins on cold mountains, far away
-examples.3.vi: sông Mê Kông bắt đầu từ vùng núi lạnh, rất xa nước ta
-examples.4.en: the place a river begins is its source
-examples.4.vi: nơi sông bắt đầu gọi là nguồn
-> G5: ba sông ba châu lục (Nam Mỹ, châu Âu, châu Á); sông Mê Kông là ví dụ Việt Nam, đứng cạnh hai sông kia. Không gọi tên nước có nguồn sông Mê Kông.
-> [CẦN KIỂM] Nguồn sông A-ma-dôn ở dãy An-đét (Pê-ru); nguồn sông Đa-nuýp ở vùng rừng Schwarzwald, Đức (hai suối Brigach và Breg gặp nhau ở Donaueschingen); nguồn sông Mê Kông ở cao nguyên Tây Tạng. Nguồn mở: Encyclopaedia Britannica các mục sông; NASA Earth Observatory.
+examples.1.en: the Amazon and the Mekong begin high in the mountains
+examples.1.vi: sông A-ma-dôn và sông Mê Kông đều bắt đầu từ núi cao
+examples.2.en: water comes out of the ground at a spring
+examples.2.vi: ở mạch nước, nước từ trong lòng đất chảy ra
+examples.3.en: the place a river begins is its source
+examples.3.vi: nơi sông bắt đầu gọi là nguồn
+> G5: sông A-ma-dôn (Nam Mỹ) đứng cạnh sông Mê Kông (châu Á) trong ví dụ một; mạch nước là cảnh chung. Không gọi tên nước có nguồn sông Mê Kông. Ví dụ hai nói mạch nước bằng lời thường rồi mới gọi tên (K3). Vòng 2 (09/12): gộp A-ma-dôn và Mê Kông thành một ví dụ cho đủ ba ví dụ (K15).
+> [CẦN KIỂM] Nguồn sông A-ma-dôn ở dãy An-đét (Pê-ru); nguồn sông Mê Kông ở cao nguyên Tây Tạng; mạch nước là chỗ nước ngầm tự trồi lên mặt đất (USGS). Nguồn mở: Encyclopaedia Britannica các mục sông; NASA Earth Observatory.
 
 #### group explore_join
 label.en: Streams join
@@ -220,17 +224,15 @@ sentence.vi: Nước sông luôn chảy từ cao xuống thấp, rồi đổ ra 
 image.brief: [ảnh] Cửa sông đổ ra biển: một dòng sông rộng nhiều nhánh loang ra biển xanh, chụp từ máy bay (designer đã chọn `Rakaia River mouth, NZ.jpg`, CC BY 2.0, Phillip Capper; có ruộng ở mép trái, không là chủ thể); không phải ảnh vệ tinh, không thấy vùng Đông Nam Á; không phải châu thổ nhiều nhánh (để bài 3); không thuyền, cảng, thành phố, người, chữ. Món kệ `tray_sea_end`, thẻ ngân hàng `q2_mouth` dùng lại. Từ khoá tìm ảnh (EN): river mouth meets sea aerial sediment plume
 image.alt.en: A wide, braided river spreading into the blue sea
 image.alt.vi: Dòng sông rộng nhiều nhánh loang ra biển xanh
-examples.1.en: on flat land, the river slows and bends
-examples.1.vi: tới đất bằng, sông chảy chậm và uốn khúc
-examples.2.en: the Nile and the Red River reach the sea
-examples.2.vi: sông Nin và sông Hồng chảy ra tới biển
-examples.3.en: at the river mouth, it brings a little salt
-examples.3.vi: ở cửa sông, nước sông mang chút muối ra biển
-examples.4.en: some rivers flow into a lake instead
-examples.4.vi: có sông lại đổ vào hồ
-> Ví dụ ba nối *Đại dương* bài 2 (sông mang chút muối ra biển), một câu, không dạy lại. Ví dụ một là chỗ duy nhất nói sông chậm lại ở đồng bằng; bài 3 dạy tiếp phù sa lắng.
+examples.1.en: on flat land, the river grows wide and slow
+examples.1.vi: tới đất bằng, sông rộng ra và chảy chậm
+examples.2.en: at its mouth, a river reaches the sea
+examples.2.vi: ở cửa sông, dòng sông gặp biển
+examples.3.en: the Amazon and the Red River both reach the sea
+examples.3.vi: sông A-ma-dôn và sông Hồng đều chảy ra tới biển
+> Ví dụ một nói sông rộng và chảy chậm ở đất bằng (nền cho thẻ "sông rộng trên đồng bằng" ở q4; bài 3 dạy tiếp phù sa lắng). Ví dụ hai gọi "cửa sông" (nền cho từ `river_mouth` và thẻ `q2_mouth`). Vòng 2 (09/12): ví dụ ba gộp sông A-ma-dôn với sông Hồng (G5: sông Hồng không đứng một mình); bỏ ví dụ "có sông đổ vào hồ" (câu chính đã nói "biển hay hồ"), còn ba ví dụ. Bỏ ví dụ muối (nối *Đại dương* bài 2) vì mở ý khác (K2).
 > Không nói tiếp nước biển đi đâu (Quyết định 5: vòng nước để bài 6).
-> [CẦN KIỂM] Sông Nin đổ ra Địa Trung Hải, sông Hồng đổ ra vịnh Bắc Bộ (chữ cho trẻ chỉ nói "ra biển", không gọi tên biển, SK-058).
+> [CẦN KIỂM] Sông Hồng đổ ra vịnh Bắc Bộ (chữ cho trẻ chỉ nói "ra biển", không gọi tên biển, SK-058).
 
 ### new_words
 id: 1d38293b-08b0-4ec3-9379-08e4b5b887fa
@@ -327,16 +329,17 @@ image.alt.en: Two rivers meeting and winding across a green valley
 image.alt.vi: Hai con sông gặp nhau, uốn khúc qua thung lũng xanh
 hint.en: Think which way river water always flows.
 hint.vi: Em nghĩ xem nước sông luôn chảy theo hướng nào nhé.
-explanation_correct.en: Yes! Rivers start high up, then flow down.
-explanation_correct.vi: Đúng rồi! Sông bắt đầu ở nơi cao, rồi chảy xuống.
-explanation_wrong.en: The answer is high in the mountains. Rivers flow down from there.
-explanation_wrong.vi: Đáp án là trên núi cao. Sông từ đó chảy xuống.
+explanation_correct.en: Yes! Water flows down, so rivers start high up.
+explanation_correct.vi: Đúng rồi! Nước chảy xuống, nên sông bắt đầu từ nơi cao.
+explanation_wrong.en: The answer is the mountains. Water runs down, so rivers begin high.
+explanation_wrong.vi: Đáp án là trên núi cao. Nước chảy xuống, nên sông bắt đầu từ nơi cao.
+> dựa trên ô Where rivers begin (ví dụ một, nguồn ở nơi cao) và ô Downhill to the sea (nước luôn chảy xuống).
 > DOK 1: nhớ lại ý chính một. Hai bẫy: đồng cỏ phẳng (nơi thấp, sông chảy qua), đáy biển nông (nơi sông kết thúc). Ba ảnh chụp, đều đã gặp ở chủ đề trước.
 
 #### option q1_field
 correct: false
-feedback.en: Flat land is low. Rivers flow through it.
-feedback.vi: Đất bằng là nơi thấp. Sông chỉ chảy ngang qua.
+feedback.en: Flat land is low, so rivers only flow across it.
+feedback.vi: Đất bằng là nơi thấp, nên sông chỉ chảy ngang qua.
 label.en: flat, grassy field
 label.vi: cánh đồng cỏ phẳng
 image.brief: Dùng lại hình `explore_sky` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): clear blue sky flat grassy field
@@ -353,8 +356,8 @@ image.alt.vi: Những tảng đá lớn bên dòng suối trên núi
 
 #### option q1_sea
 correct: false
-feedback.en: The sea is low. Rivers end there.
-feedback.vi: Biển là nơi thấp. Sông kết thúc ở đó.
+feedback.en: The sea is low, so rivers end there.
+feedback.vi: Biển là nơi thấp, nên sông kết thúc ở đó.
 label.en: under the sea
 label.vi: dưới biển
 image.brief: Dùng lại hình `tray_shallows` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): shallow sea sandy bottom sunlight underwater
@@ -376,17 +379,18 @@ sentence.vi: Nơi một dòng sông bắt đầu gọi là {1} của sông.
 answers: q2_source
 hint.en: Think of the very first part of a river.
 hint.vi: Em nghĩ tới chỗ đầu tiên của dòng sông nhé.
-explanation_correct.en: Yes! A river's source is often a cold mountain stream.
-explanation_correct.vi: Đúng rồi! Nguồn sông thường là một dòng suối lạnh trên núi.
-explanation_wrong.en: The answer is source. A river begins at its source.
-explanation_wrong.vi: Đáp án là nguồn. Sông bắt đầu từ nguồn.
+explanation_correct.en: Yes! The river starts here, so this is its source.
+explanation_correct.vi: Đúng rồi! Sông bắt đầu từ đây, nên đây là nguồn của sông.
+explanation_wrong.en: The answer is source, because a river begins there.
+explanation_wrong.vi: Đáp án là nguồn, vì sông bắt đầu từ đó.
+> dựa trên ô Where rivers begin (ví dụ bốn: nơi sông bắt đầu là nguồn).
 > Câu Từ mới (SK-047): ô trống là từ core `source`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ, cùng ảnh chụp. Không dùng thẻ "lake" vì có sông bắt đầu từ hồ (dòng `[CẦN KIỂM]` ở Ý chính); thẻ "mouth" là đầu kia của dòng sông.
 
 #### bank q2_mouth
 label.en: mouth
 label.vi: cửa sông
-feedback.en: The mouth is where a river ends, at the sea.
-feedback.vi: Cửa sông là nơi sông kết thúc, đổ ra biển.
+feedback.en: Rivers end at the mouth, so they cannot start there.
+feedback.vi: Sông kết thúc ở cửa sông, nên không thể bắt đầu từ đó.
 image.brief: Dùng lại hình `explore_downhill`. Từ khoá tìm ảnh (EN): river mouth meets sea aerial sediment plume
 image.alt.en: A wide, braided river spreading into the blue sea
 image.alt.vi: Dòng sông rộng nhiều nhánh loang ra biển xanh
@@ -401,8 +405,8 @@ image.alt.vi: Đỉnh núi tuyết, băng trên thung lũng sỏi, nơi một co
 #### bank q2_cloud
 label.en: cloud
 label.vi: đám mây
-feedback.en: Clouds bring rain, but a river begins on land.
-feedback.vi: Mây cho mưa, còn sông bắt đầu trên mặt đất.
+feedback.en: Clouds float in the sky, so rivers cannot begin there.
+feedback.vi: Mây trôi trên trời, nên sông không thể bắt đầu từ đó.
 image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cloud white blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
@@ -422,10 +426,11 @@ image.alt.en: A small stream over rocks
 image.alt.vi: Con suối nhỏ chảy qua đá
 hint.en: Think where a river's water comes from.
 hint.vi: Em nghĩ xem nước sông từ đâu mà có nhé.
-explanation_correct.en: Yes! Snow, rain and springs all feed rivers.
-explanation_correct.vi: Đúng rồi! Tuyết tan, mưa và mạch nước đều đưa nước vào sông.
-explanation_wrong.en: Melting snow, rain and springs send water into rivers.
-explanation_wrong.vi: Tuyết tan, mưa và mạch nước đưa nước vào sông.
+explanation_correct.en: Yes! They all add water, so the river fills up.
+explanation_correct.vi: Đúng rồi! Cả ba đều thêm nước, nên sông đầy lên.
+explanation_wrong.en: Snow, rain and springs add water, so rivers fill up.
+explanation_wrong.vi: Tuyết tan, mưa và mạch nước thêm nước, nên sông đầy lên.
+> dựa trên ô Where rivers begin (câu chính: mạch nước, tuyết tan, mưa; ví dụ hai: mạch nước).
 > DOK 2: phân loại năm cảnh theo ý chính một (nơi cho nước, nơi không). **Ba đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Ba đáp án đúng trông khác hẳn nhau (tuyết tan, mưa nặng hạt trên mặt hồ, nước mạch tuôn ra từ sườn đồi rêu); `alt` không chung một chữ gọi tên đáp án. Bẫy sóng biển nhắm quan niệm `rivers_come_from_sea` (câu q6). Năm ảnh chụp.
 
 #### option q3_snow
@@ -438,8 +443,8 @@ image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
 
 #### option q3_waves
 correct: false
-feedback.en: Sea waves stay in the sea. Rivers end there.
-feedback.vi: Sóng biển ở lại ngoài biển. Sông chảy ra đó.
+feedback.en: Waves are sea water, so they cannot feed rivers.
+feedback.vi: Sóng là nước biển, nên không thể đổ nước vào sông.
 label.en: sea waves
 label.vi: sóng biển
 image.brief: [ảnh] Sóng vỗ vào một bãi biển có đá, chụp ngang tầm (designer đã chọn `Northern coast Crete rocks waves detail.jpg`, CC0), chỉ thấy biển và bãi, không thấy sông hay cửa sông; không người, thuyền, nhà, chữ. Từ khoá tìm ảnh (EN): ocean waves breaking sandy beach
@@ -456,8 +461,8 @@ image.alt.vi: Mưa nặng hạt rơi từ mây đen xuống mặt hồ
 
 #### option q3_sand
 correct: false
-feedback.en: Dry sand has no water to give.
-feedback.vi: Cát khô không có nước để chảy đi.
+feedback.en: Dry sand has no water, so it feeds no river.
+feedback.vi: Cát khô không có nước, nên không đưa nước vào sông.
 label.en: dry sand dunes
 label.vi: đồi cát khô
 image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
@@ -485,10 +490,11 @@ image.alt.vi: Đỉnh núi phủ tuyết dưới trời xanh
 answer: q4_source, q4_streams, q4_plain, q4_mouth
 hint.en: Water flows from high places to low places.
 hint.vi: Nước chảy từ chỗ cao xuống chỗ thấp.
-explanation_correct.en: Yes! A river grows bigger on its way down.
-explanation_correct.vi: Đúng rồi! Dòng sông lớn dần trên đường xuống.
-explanation_wrong.en: Source, streams joining, wide river, then the sea.
-explanation_wrong.vi: Nguồn, rồi suối gặp nhau, rồi sông rộng, rồi ra biển.
+explanation_correct.en: Yes! Streams join as it flows down, so it grows.
+explanation_correct.vi: Đúng rồi! Suối nhập vào trên đường xuống, nên sông lớn dần.
+explanation_wrong.en: Water flows downhill, so it goes source, streams, river, sea.
+explanation_wrong.vi: Nước chảy xuống thấp, nên đi từ nguồn, suối, sông, rồi ra biển.
+> dựa trên ô Streams join (suối gặp nhau thì sông lớn dần) và ô Downhill to the sea (ví dụ một: sông rộng, chảy chậm ở đất bằng; ví dụ hai: cửa sông gặp biển).
 > DOK 2: xếp bốn chặng của một dòng sông (ý chính một tới ba). Bốn thẻ giấy cắt cùng một phong cảnh, cùng góc, mỗi thẻ sáng một chặng (luật ảnh 4, mục E: chuỗi khung, không mũi tên, không bản đồ). Thẻ dọc khoảng 0,72:1. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
 #### item q4_plain
@@ -532,12 +538,13 @@ image.alt.vi: Hai con sông gặp nhau, uốn khúc qua thung lũng xanh
 answer: true
 hint.en: Think what happens when you add water to water.
 hint.vi: Em nghĩ xem đổ thêm nước vào nước thì thế nào nhé.
-explanation_correct.en: Yes! That is how a small stream grows into a river.
-explanation_correct.vi: Đúng rồi! Suối nhỏ cứ thế lớn dần thành sông.
-explanation_wrong.en: Two streams together carry more water. The river grows.
-explanation_wrong.vi: Hai dòng suối gộp lại mang nhiều nước hơn. Dòng sông lớn lên.
+explanation_correct.en: Yes! Both streams pour in, so the river grows.
+explanation_correct.vi: Đúng rồi! Cả hai dòng suối cùng đổ vào, nên sông lớn lên.
+explanation_wrong.en: Two streams carry more water than one. So the river grows.
+explanation_wrong.vi: Hai dòng suối mang nhiều nước hơn một dòng. Nên sông lớn lên.
 feedback_false.en: Both streams pour in, so the water adds up.
 feedback_false.vi: Cả hai dòng suối cùng đổ vào, nên nước nhiều thêm.
+> dựa trên ô Streams join (ví dụ hai: suối gặp nhau, dòng sông lớn dần).
 > DOK 2: áp ý chính hai vào một chỗ hợp lưu cụ thể (ảnh). Câu khẳng định, đáp án Đúng.
 
 ### q6
@@ -565,10 +572,11 @@ hint.en: Think about which way water runs down a slope.
 hint.vi: Em nghĩ xem trên dốc, nước chảy về phía nào nhé.
 explanation_correct.en: River water comes from rain, snow and springs up high.
 explanation_correct.vi: Nước sông đến từ mưa, tuyết tan và mạch nước ở nơi cao.
-explanation_wrong.en: Na mixed up the ends. Rivers begin high up, far from the sea.
-explanation_wrong.vi: Na nhầm hai đầu sông. Sông bắt đầu ở nơi cao, xa biển.
-feedback_true.en: The sea is where rivers end, not where they begin.
-feedback_true.vi: Biển là nơi sông kết thúc, không phải nơi sông bắt đầu.
+explanation_wrong.en: Water flows down, so rivers start high, not at sea.
+explanation_wrong.vi: Nước chảy xuống, nên sông bắt đầu ở nơi cao, không phải ở biển.
+feedback_true.en: Rivers run down to the sea. So it is the end.
+feedback_true.vi: Sông chảy xuống tới biển. Nên biển là nơi cuối, không phải nơi đầu.
+> dựa trên ô Downhill to the sea (nước luôn chảy xuống, kết thúc ở biển hay hồ) và ô Where rivers begin (sông bắt đầu ở nơi cao).
 > DOK 3: bắt lỗi một lập luận đảo chiều (sông chảy ra biển nên nước từ biển tới) bằng ý chính ba (nước chỉ chảy từ cao xuống thấp). Lời Na hai câu, năm và bảy từ EN.
 > `hint` trỏ bằng chứng (nước chảy xuống dốc), không phải phán quyết: bé còn phải nối "nước chảy xuống" với "nguồn sông ở nơi cao, không ở biển" (SK-047). Tester vòng 1 (24/11) góp ý: bản trước là câu hỏi có/không ("Can water flow uphill from the sea by itself?"), nay đổi thành câu trỏ bằng chứng, khác chữ `hint` câu q1.
 > `explanation_correct` đúng chữ `correction` của `rivers_come_from_sea`, đứng một mình được. Hình là tình huống (dòng sông), không phải bằng chứng.
@@ -686,5 +694,6 @@ image.alt.vi: Suối trong chảy qua đá giữa rừng xanh
   - Chưa có schema thì câu q6 kiểm đúng ý này sau bài học; bài 7 hỏi lại ở Khởi động bằng một câu thường.
 - **Màn Chơi, ví dụ để kiểm (SK-080):** mở màn → app tự đọc `start`; đặt Sông vào ô một, Nguồn ô hai, Suối ô ba, Biển ô bốn → bấm kiểm tra lần một: ô bốn khoá (đúng), ba thẻ kia về kho, nút loa đổi sang "Nghe gợi ý" (đọc `feedback` từng thẻ vừa về kho); đặt lại Nguồn, Suối, Sông → lần hai đúng hết → `done`, +10 XP `xp_game_complete`. Lần hai vẫn sai → `revealed`, thẻ đúng hiện ở ô sai.
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm từ (mục tiêu mười, hướng dẫn ba, bốn nhãn chín, câu dài nhất mười, ô Từ mới khoảng năm), hơi quá ba mươi như #7 tới #9. Quiz nhiều chữ nhất: q6 (khoảng hai mươi lăm), q3 (khoảng hai mươi).
-- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "A-ma-dôn", "An-đét", "Đa-nuýp", "Mê Kông", "sông Nin", "mạch nước", "cửa sông", "róc rách". Nghe thử EN "Danube", "Andes", "Mekong", "source", "downhill".
+- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "A-ma-dôn", "An-đét", "Mê Kông", "mạch nước", "cửa sông", "róc rách". Nghe thử EN "Andes", "Mekong", "source", "downhill".
+- **SK-155 (09/12):** khối `explore` tăng `version` 2 (đổi ví dụ ô Nơi sông bắt đầu và ô Xuôi về biển; ý chính, nhãn, câu chính, ảnh giữ). Khởi động, Quiz, Chơi: chỉ đổi chữ cùng nghĩa nên giữ `version` 1. Ghép ý chính không đổi (nhãn, câu chính giữ).
 - **Từ EN có thể ngoài Starters/Movers:** source, stream, downhill, spring, river mouth, melting, glacier, valley, trickle, gather, dunes.

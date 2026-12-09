@@ -30,9 +30,11 @@ vi: Em kể được nước làm nên thác nước và hẻm núi thế nào.
 1.vi: Thác nước là chỗ dòng sông đổ xuống từ một vách đá cao.
 2.en: Water wears away soft rock faster than hard rock. That makes a step for a waterfall.
 2.vi: Nước bào mòn đá mềm nhanh hơn đá cứng, nên lòng sông thành bậc cho thác đổ.
-3.en: Very, very slowly, a river cuts a deep canyon.
-3.vi: Qua rất, rất lâu, dòng sông khoét đá thành hẻm núi sâu.
-> Ba ý của SK-068 mục B bài 2, sửa chữ, không đổi ý. Ý hai tách hai câu (chín và bảy từ EN). Ý ba EN nói "very, very slowly" (chín từ) thay cho "qua rất, rất lâu" để vừa mười từ; VI giữ đúng chữ ticket.
+3.en: Very, very slowly, a river cuts a deep valley. We call it a canyon.
+3.vi: Qua rất, rất lâu, dòng sông khoét đá thành thung lũng sâu. Ta gọi đó là hẻm núi.
+> Ba ý của SK-068 mục B bài 2, sửa chữ, không đổi ý. Ý hai tách hai câu (chín và bảy từ EN). Ý ba (SK-155, K3, K8) tả trước, tên sau: thung lũng sâu do sông khoét, rồi mới "We call it a canyon" (chín và năm từ EN); bản trước nói "a deep canyon" khi bé chưa biết hẻm núi là gì.
+> K1–K16 (SK-155, 09/12): bậc viết lại chữ (trước trượt 4 nặng: K3, K4, K5, K10); trước trượt 6/16 (K3 "canyon" đứng trước phần tả, K4 "rất, rất lâu" và cát khoét đá chưa có so sánh, K5 thiếu câu hỏi trục, K10 q3, q6 hỏi đá phấn, cát mà ô Học chưa nói và chưa có dòng "dựa trên", K13 giải thích thiếu lý do, K15 ô Đá mềm, đá cứng bốn ví dụ) → sau 0/16; K14 = 1 (canyon; `waterfall`, `cliff`, `erosion`, `wear away` đã học hay từ thường).
+> Soát K3, K5, K8, K10, K13: K3 ô Hẻm núi mở bằng "a deep valley" rồi mới gọi tên; K5 câu hỏi trục "How can water cut through rock?", ô Hẻm núi (ô cuối trước ô Cùng người lớn) trả lời bằng cát cọ vào đá, năm này qua năm khác; K8 ý ba "We call it a canyon" đứng sau phần tả; K10 mỗi câu có dòng `> dựa trên`, đá phấn mềm, đá hoa cương, ba-dan cứng nay ở ô đầu, cát cọ đá ở ô Hẻm núi; K13 giải thích, `feedback` có "vì/nên" hoặc so sánh (ngoại lệ: `explanation_correct` q6 = `correction`).
 > [CẦN KIỂM] Thác hình thành ở chỗ lớp đá cứng nằm trên lớp đá mềm: nước bào mòn lớp mềm nhanh hơn, tạo bậc và mái đá nhô ra (USGS; Niagara Parks, mục địa chất). Có thác hình thành cách khác (đứt gãy, sông băng khoét thung lũng); bài không dạy.
 
 ## Khởi động
@@ -56,10 +58,11 @@ image.alt.en: A river winding through green fields and forest
 image.alt.vi: Dòng sông uốn khúc qua đồng cỏ và rừng xanh
 hint.en: Think how a river grows on its way down.
 hint.vi: Em nghĩ xem dòng sông lớn dần thế nào trên đường xuống nhé.
-explanation_correct.en: Yes! Streams join, and the river grows bigger.
-explanation_correct.vi: Đúng rồi! Suối gặp nhau, dòng sông lớn dần.
-explanation_wrong.en: Small streams meet and join. Together they make a river.
-explanation_wrong.vi: Suối nhỏ gặp nhau, nhập lại. Gộp lại thành dòng sông.
+explanation_correct.en: Yes! Streams add their water, so the river grows.
+explanation_correct.vi: Đúng rồi! Các suối thêm nước vào nhau, nên sông lớn dần.
+explanation_wrong.en: Streams add their water, so together they make a river.
+explanation_wrong.vi: Các suối thêm nước vào nhau, nên gộp lại thành dòng sông.
+> dựa trên bài 1 (hôm trước), ô Streams join (suối gặp nhau thành sông lớn).
 > 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("Many small streams join to make a big river.", Đúng) sang `single_choice`, giữ ý (suối nhập thành sông) và `recall_from`. Ba lựa chọn ảnh chụp: chỗ hai sông gặp nhau của ô Học bài 1 (đáp án), sông băng, đồi cát khô. Hình câu hỏi giữ (app ẩn khi mọi lựa chọn có hình; khác ảnh mọi lựa chọn). Gợi ý, hai giải thích giữ (đã có clip). Chữ mới: `prompt`, ba nhãn, hai `feedback`. `feedback_false` cũ bỏ.
 > Ảnh trong lượt (luật ảnh 11): `explore_join` (bài 1), `explore_glacier`, `tray_sand` không hiện ở câu nào khác của bài này.
 
@@ -83,8 +86,8 @@ image.alt.vi: Dải băng rộng nằm giữa những ngọn núi
 
 #### option w1_dunes
 correct: false
-feedback.en: Sand dunes are dry. Streams bring water, not sand hills.
-feedback.vi: Đồi cát thì khô. Suối mang nước tới, không tạo đồi cát.
+feedback.en: Dunes are dry sand, so streams do not make them.
+feedback.vi: Đồi cát là cát khô, nên suối không tạo ra đồi cát.
 label.en: sand dunes
 label.vi: đồi cát
 image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
@@ -106,12 +109,13 @@ image.alt.vi: Mưa rơi trên những tảng đá
 answer: false
 hint.en: Think what rain and wind do over many years.
 hint.vi: Em nghĩ xem mưa và gió làm gì với đá qua nhiều năm nhé.
-explanation_correct.en: Rain, wind, heat and roots change rocks very slowly.
-explanation_correct.vi: Mưa, gió, nắng, rễ cây làm đá thay đổi rất chậm.
-explanation_wrong.en: Rocks change very slowly. Rain and wind wear them down.
-explanation_wrong.vi: Đá thay đổi rất chậm. Mưa và gió bào mòn đá.
-feedback_true.en: Rocks do change, just too slowly to see.
-feedback_true.vi: Đá có thay đổi, chỉ là chậm quá nên ta không thấy.
+explanation_correct.en: Rocks change very slowly, so we do not see it.
+explanation_correct.vi: Đá thay đổi rất chậm, nên mắt ta không thấy được.
+explanation_wrong.en: Rain and wind wear rocks down, so they do change.
+explanation_wrong.vi: Mưa và gió làm đá mòn đi, nên đá có thay đổi.
+feedback_true.en: Rocks change so slowly that we cannot see it.
+feedback_true.vi: Đá thay đổi chậm tới mức ta không thấy được.
+> dựa trên bài *Đá bị bào mòn theo thời gian*, ô đầu (mưa, gió, nắng, rễ cây làm đá thay đổi rất chậm; ví dụ ba: đá có giữ nguyên mãi không?).
 > Đáp án Sai; `explanation_correct` đúng câu chính ô `explore_forces` của bài được ôn, đứng một mình được. Hình gốc là hình vẽ nét cũ (*Đá và đất*); câu `true_false` chỉ có một hình nên không trộn kiểu.
 
 ### w3
@@ -129,28 +133,30 @@ image.alt.vi: Ba hòn đá xếp thành hàng
 answer: true
 hint.en: Think what a fingernail can scratch.
 hint.vi: Em nghĩ xem móng tay cào xước được loại đá nào nhé.
-explanation_correct.en: Yes! Even a fingernail can scratch soft chalk.
-explanation_correct.vi: Đúng rồi! Móng tay cũng cào xước được đá phấn mềm.
-explanation_wrong.en: Chalk is soft. A fingernail can scratch it.
-explanation_wrong.vi: Đá phấn mềm. Móng tay cào xước được.
+explanation_correct.en: Yes! A fingernail scratches chalk, so chalk is soft.
+explanation_correct.vi: Đúng rồi! Móng tay cào xước được đá phấn, nên đá phấn mềm.
+explanation_wrong.en: A fingernail can scratch chalk, so it is soft.
+explanation_wrong.vi: Móng tay cào xước được đá phấn, nên đá phấn mềm.
+> dựa trên bài *Đá nào cứng hơn*, ô Soft (đá phấn mềm, móng tay cào xước được).
 feedback_false.en: Chalk scratches easily, so it is a soft rock.
 feedback_false.vi: Đá phấn dễ bị cào xước, nên là đá mềm.
 > Bài được ôn có ví dụ "chalk" ở ô `explore_soft` và câu w2 của *Đá bị bào mòn* ("Chalk is a soft rock."). Hình là hàng ba mẫu đá (đá phấn, đá hoa, đá hoa cương), không phải riêng đá phấn. Không dùng ảnh `explore_scratch` (có ngón tay, luật ảnh 7).
 
 ## Học
 
-> Năm ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, ô cuối "Cùng người lớn":
-> - Nước mang đá đi (nhắc lại xói mòn và đá mềm, đá cứng; mỗi ý một câu; ví dụ ba là câu hỏi dẫn vào bài).
+> Câu hỏi trục: How can water cut through rock? · Nước khoét được đá bằng cách nào?
+> Năm ô: ô đầu nhắc lại và đặt câu hỏi ("what can a river do to rock?"), ba ô ứng với ba ý chính, ô cuối "Cùng người lớn". Ô Hẻm núi (ô cuối không tính ô an toàn) trả lời câu hỏi trục: cát của sông cọ vào đá, năm này qua năm khác, rất, rất lâu.
+> - Nước mang đá đi (nhắc lại xói mòn và đá mềm, đá cứng; ví dụ một nay nói đá phấn mềm, đá hoa cương và ba-dan cứng để q3, w3 hỏi được; ví dụ ba là câu hỏi dẫn vào bài).
 > - Thác nước (ý chính một): I-goa-xu, Vích-to-ri-a, Đray Nur; hõm nước dưới chân thác.
-> - Đá mềm, đá cứng (ý chính hai): hình giấy cắt lát cắt thác (đá cứng trên, đá mềm dưới bị khoét); Ni-a-ga-ra.
-> - Hẻm núi (ý chính ba): Hẻm núi lớn sông Cô-lô-ra-đô, hẻm Tu Sản.
+> - Đá mềm, đá cứng (ý chính hai): hình giấy cắt lát cắt thác (đá cứng trên, đá mềm dưới bị khoét). Bỏ ví dụ Ni-a-ga-ra (SK-155: quá ba ví dụ, K15).
+> - Hẻm núi (ý chính ba): cát cọ đá như bàn chải cứng; năm này qua năm khác; Hẻm núi lớn sông Cô-lô-ra-đô; hẻm Tu Sản.
 > - Cùng người lớn (an toàn, SK-068 mục D): nhóm cuối của khối `explore`, màu `nau_dat`.
-> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Waterfalls (bốn từ; ô Water moves rock một từ), ý hai ghép ô Soft and hard rock (mười từ; ô Waterfalls một từ), ý ba ghép ô Canyons (năm từ; ô Soft and hard rock không từ nào). Ô Water moves rock, With grown-ups không ghép.
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Waterfalls (bốn từ; ô Water moves rock một từ), ý hai ghép ô Soft and hard rock (mười từ; ô Waterfalls một từ), ý ba ghép ô Canyons (bảy từ: slowly, river, cut, deep, valley, call, canyon; ô Water moves rock một từ: river). Ô Water moves rock, With grown-ups không ghép (SK-155: đếm tay, ios-dev xác nhận).
 
 ### explore
 id: 4f20eab6-829a-487a-a817-83be5cf9d286
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -164,8 +170,8 @@ sentence.vi: Sông cuốn cát và đá vụn đi nơi khác. Đó là xói mòn
 image.brief: [ảnh] Nước trong chảy qua những hòn đá tròn nhẵn cỡ to, chụp gần (designer đã chọn `Priest Hole Recreation Site (27804520653).jpg`, phạm vi công cộng, BLM); ảnh mới, khác `explore_solid` của *Nước đổi dạng* (luật ảnh 11: hai ô Học không chung ảnh); không người, tay, chân, chữ. Hình câu q2, q3 (app ẩn) dùng lại. Từ khoá tìm ảnh (EN): smooth round pebbles stream bed clear water
 image.alt.en: Clear water flowing over smooth, round stones
 image.alt.vi: Nước trong chảy qua những hòn đá tròn nhẵn
-examples.1.en: some rocks are soft, some are hard
-examples.1.vi: có đá mềm, có đá cứng
+examples.1.en: chalk is soft; granite and basalt are hard
+examples.1.vi: đá phấn mềm; đá hoa cương và đá ba-dan cứng
 examples.2.en: a fingernail can scratch soft rock
 examples.2.vi: móng tay cào xước được đá mềm
 examples.3.en: what can a river do to rock?
@@ -207,29 +213,29 @@ examples.2.en: soft rock below wears away faster
 examples.2.vi: lớp đá mềm bên dưới mòn nhanh hơn
 examples.3.en: a step forms, and the water drops
 examples.3.vi: thế là thành một bậc, nước đổ xuống
-examples.4.en: Niagara Falls has hard rock on top
-examples.4.vi: thác Ni-a-ga-ra có lớp đá cứng ở trên
 > Hình vẽ vì đây là sơ đồ lát cắt, ảnh không chụp được (mục E "Nguồn ảnh"). Biên tập thêm hình này vào danh sách giấy cắt của ticket (mục E chỉ ghi chuỗi khung hẻm núi và ô "Cùng người lớn" cho bài 2).
-> [CẦN KIỂM] Thác Ni-a-ga-ra: lớp đá đô-lô-mít cứng ở trên, lớp đá phiến sét mềm bên dưới bị bào mòn (Niagara Parks; USGS). Thác lùi dần về phía nguồn vì mái đá cứng gãy sập: chỉ ghi ở đây, chữ cho trẻ không nói.
+> SK-155: bỏ ví dụ thác Ni-a-ga-ra (ví dụ bốn cũ) cho đủ ba ví dụ (K15).
+> [CẦN KIỂM] Thác hình thành ở chỗ lớp đá cứng nằm trên lớp đá mềm, nước bào mòn lớp mềm nhanh hơn (USGS; Niagara Parks, mục địa chất). Thác lùi dần về phía nguồn vì mái đá cứng gãy sập: chỉ ghi ở đây, chữ cho trẻ không nói.
 
 #### group explore_canyon
 label.en: Canyons
 label.vi: Hẻm núi
 color: gi_dong
-sentence.en: Very, very slowly, a river cuts a deep canyon.
-sentence.vi: Qua rất, rất lâu, dòng sông khoét đá thành hẻm núi sâu.
+sentence.en: Very, very slowly, a river cuts a deep valley. We call it a canyon.
+sentence.vi: Qua rất, rất lâu, dòng sông khoét đá thành thung lũng sâu. Ta gọi đó là hẻm núi.
 image.brief: [ảnh] Hẻm núi lớn sông Cô-lô-ra-đô (Grand Canyon) nhìn từ Plateau Point, vách đá nhiều lớp và dòng sông xanh tít dưới đáy (designer đã chọn `Colorado River as Seen from Plateau Point off the Bright Angel Trail - Grand Canyon National Park 2130.jpg`, CC BY 2.0, ghi công Grand Canyon NPS); không người, lan can, lối đi, bè, máy bay, chữ. Ô Học khung dọc: dòng sông dưới đáy nằm trong vùng an toàn. Món kệ `tray_grand`, thẻ `q2_canyon` dùng lại. Từ khoá tìm ảnh (EN): Grand Canyon Colorado River from rim NPS
 image.alt.en: A deep canyon with a green river far below
 image.alt.vi: Hẻm núi sâu, dòng sông xanh tít dưới đáy
-examples.1.en: the Grand Canyon in the USA has colourful layers
-examples.1.vi: Hẻm núi lớn ở Mỹ có nhiều lớp đá nhiều màu
-examples.2.en: the Colorado River still flows at the bottom
-examples.2.vi: sông Cô-lô-ra-đô vẫn chảy dưới đáy hẻm
-examples.3.en: Tu San Canyon in Vietnam holds the Nho Que River
-examples.3.vi: hẻm Tu Sản ở Hà Giang có sông Nho Quế chảy dưới đáy
-examples.4.en: it took a very, very long time
-examples.4.vi: phải mất rất, rất lâu mới thành
-> [CẦN KIỂM] Hẻm núi lớn do sông Cô-lô-ra-đô khoét trong khoảng năm tới sáu triệu năm (NPS, Grand Canyon, mục "Geology"); hẻm Tu Sản trên sông Nho Quế (Mèo Vạc, Hà Giang), vách sâu khoảng bảy tới tám trăm mét (báo du lịch, chưa có nguồn khoa học). Chữ cho trẻ nói "rất, rất lâu", không có số.
+examples.1.en: river sand rubs rock, like a rough brush
+examples.1.vi: cát của sông cọ vào đá, như bàn chải cứng cọ đi cọ lại
+examples.2.en: year after year, it cuts a little deeper
+examples.2.vi: năm này qua năm khác, sông khoét sâu thêm một chút
+examples.3.en: the Colorado River cut the Grand Canyon
+examples.3.vi: sông Cô-lô-ra-đô khoét nên Hẻm núi lớn ở Mỹ
+examples.4.en: Tu San Canyon in Vietnam holds the Nho Que River
+examples.4.vi: hẻm Tu Sản ở Hà Giang có sông Nho Quế chảy dưới đáy
+> SK-155 (K4, K5, K15): ô cuối trả lời câu hỏi trục. Ví dụ một là so sánh cho "nước khoét đá" (cát mà sông mang theo cọ vào đá như bàn chải cứng); ví dụ hai nối q4 (hẻm sâu dần) và "rất, rất lâu"; ví dụ ba, bốn giữ hai hẻm núi (G5, ví dụ bốn là Việt Nam, không tính K15). Bỏ ví dụ "nhiều lớp đá màu", "sông vẫn chảy dưới đáy", "mất rất, rất lâu" (ý đã có ở câu chính và ví dụ hai).
+> [CẦN KIỂM] So sánh "cát của sông cọ vào đá như bàn chải cứng": nước chảy bào mòn đá chủ yếu nhờ cát, sỏi mà nó mang theo cọ vào lòng sông (USGS; NPS Grand Canyon). Hẻm núi lớn do sông Cô-lô-ra-đô khoét trong khoảng năm tới sáu triệu năm (NPS, Grand Canyon, mục "Geology"); hẻm Tu Sản trên sông Nho Quế (Mèo Vạc, Hà Giang), vách sâu khoảng bảy tới tám trăm mét (báo du lịch, chưa có nguồn khoa học). Chữ cho trẻ nói "rất, rất lâu", không có số.
 
 #### group explore_grown_up
 label.en: With grown-ups
@@ -282,8 +288,8 @@ label.en: Waterfall
 label.vi: Thác nước
 color: cham
 image.brief: Dùng lại hình `q3_waterfall` ở bài `dai-duong/song-va-thuy-trieu` (ảnh chụp *Waterfall Forest*; bản cắt vuông trước nằm ở món kệ `tray_waterfall` của *Nước đổi dạng* bài 6, món đó bỏ ở SK-117 lô 2, designer giữ bản cắt vuông theo khoá mới). Khác ảnh hai thẻ thác (I-goa-xu, thác giữa rừng).
-image.alt.en: A wide waterfall pouring into a dark pool in a mossy forest
-image.alt.vi: Thác nước rộng đổ xuống vực nước tối giữa rừng rêu
+image.alt.en: A wide waterfall pouring into a dark forest pool
+image.alt.vi: Thác nước rộng đổ xuống vực nước tối trong rừng
 > 29/11 tối: giỏ đổi từ hình giấy cắt `explore_steps` sang ảnh chụp (designer, SK-080 mục C). Ảnh này một chỗ trong bài.
 
 #### group tray_canyon
@@ -355,16 +361,17 @@ image.alt.en: A tall rock cliff above a river and gravel bank
 image.alt.vi: Vách đá cao bên sông có bãi sỏi
 hint.en: Look at how the water moves in each picture.
 hint.vi: Em nhìn xem nước trong mỗi hình chuyển động thế nào nhé.
-explanation_correct.en: Yes! Here the river drops over cliffs.
-explanation_correct.vi: Đúng rồi! Ở đây dòng sông đổ xuống từ vách đá.
-explanation_wrong.en: The answer is the falls. The water drops over cliffs.
-explanation_wrong.vi: Đáp án là những dòng thác. Nước đổ xuống từ vách đá.
+explanation_correct.en: Yes! Water drops over cliffs, so it is a waterfall.
+explanation_correct.vi: Đúng rồi! Nước đổ xuống từ vách đá, nên đây là thác nước.
+explanation_wrong.en: The answer is the falls, because water drops over cliffs.
+explanation_wrong.vi: Đáp án là những dòng thác, vì nước đổ xuống từ vách đá.
+> dựa trên ô Waterfalls (câu chính: dòng sông đổ xuống từ vách đá).
 > DOK 1: nhận ra thác theo ý chính một. Bẫy: suối chảy xiết (nước chảy mạnh nhưng không đổ từ vách), hồ phẳng lặng. Ba ảnh chụp.
 
 #### option q1_rapids
 correct: false
-feedback.en: This water rushes over rocks, but it does not drop.
-feedback.vi: Nước suối này chảy xiết qua đá, nhưng không đổ từ trên cao xuống.
+feedback.en: It rushes along, so it does not drop over cliffs.
+feedback.vi: Nước này chảy xiết dọc đường, nên không đổ từ vách đá xuống.
 label.en: rushing stream
 label.vi: suối chảy xiết
 image.brief: Dùng lại hình `explore_signs` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): white water stream foam rapids rocks
@@ -373,8 +380,8 @@ image.alt.vi: Nước suối sủi bọt trắng chảy qua đá
 
 #### option q1_lake
 correct: false
-feedback.en: A still lake does not fall anywhere.
-feedback.vi: Mặt hồ phẳng lặng, nước không đổ đi đâu cả.
+feedback.en: A still lake has no cliff, so nothing falls.
+feedback.vi: Hồ phẳng lặng không có vách đá, nên không có gì đổ xuống.
 label.en: still lake
 label.vi: hồ phẳng lặng
 image.brief: Dùng lại hình `q1_water` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta` (trước SK-117 khoá `tray_still_lake`). Từ khoá tìm ảnh (EN): calm lake mirror reflection mountains
@@ -402,19 +409,20 @@ image.alt.vi: Nước trong chảy qua những hòn đá tròn nhẵn
 sentence.en: A river cut this deep valley. It is a {1}.
 sentence.vi: Dòng sông đã khoét nên thung lũng sâu này. Đây là một {1}.
 answers: q2_canyon
-hint.en: Think of deep valleys with rock layers.
-hint.vi: Em nghĩ tới những thung lũng sâu có nhiều lớp đá nhé.
-explanation_correct.en: Yes! A canyon has steep rock walls on both sides.
-explanation_correct.vi: Đúng rồi! Hẻm núi có vách đá dựng đứng ở hai bên.
-explanation_wrong.en: The answer is canyon. A river cuts it, very slowly.
-explanation_wrong.vi: Đáp án là hẻm núi. Dòng sông khoét nên nó, rất chậm.
+hint.en: Look back at the deep valley a river cuts.
+hint.vi: Em nhớ lại thung lũng sâu mà dòng sông khoét nên nhé.
+explanation_correct.en: Yes! The river cut it deep. So it is a canyon.
+explanation_correct.vi: Đúng rồi! Dòng sông khoét sâu nơi này. Nên đó là một hẻm núi.
+explanation_wrong.en: The answer is canyon, because a river cut it deep.
+explanation_wrong.vi: Đáp án là hẻm núi, vì dòng sông đã khoét sâu nơi này.
+> dựa trên ô Canyons (câu chính: thung lũng sâu do sông khoét, ta gọi là hẻm núi).
 > Câu Từ mới (SK-047): ô trống là từ core `canyon`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ chỉ cảnh tự nhiên, cùng ảnh chụp ngoài trời.
 
 #### bank q2_cliff
 label.en: cliff
 label.vi: vách đá
-feedback.en: A cliff is one steep rock wall, not a valley.
-feedback.vi: Vách đá chỉ là một bức tường đá dựng đứng, không phải thung lũng.
+feedback.en: A cliff is one wall, so it is no valley.
+feedback.vi: Vách đá chỉ là một bức tường, nên không phải thung lũng.
 image.brief: Dùng lại hình `cliff`. Từ khoá tìm ảnh (EN): tall steep rock cliff river
 image.alt.en: A tall rock cliff above a river and gravel bank
 image.alt.vi: Vách đá cao bên sông có bãi sỏi
@@ -429,8 +437,8 @@ image.alt.vi: Hẻm núi sâu, dòng sông xanh tít dưới đáy
 #### bank q2_volcano
 label.en: volcano
 label.vi: núi lửa
-feedback.en: A volcano is a mountain made by lava.
-feedback.vi: Núi lửa là ngọn núi do dung nham tạo nên.
+feedback.en: A volcano stands up, so it is not a valley.
+feedback.vi: Núi lửa nhô cao lên, nên không phải thung lũng.
 image.brief: Dùng lại hình `explore_erupt` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
 image.alt.en: A volcano with red lava
 image.alt.vi: Núi lửa có dung nham đỏ
@@ -447,10 +455,11 @@ image.alt.en: Clear water flowing over smooth, round stones
 image.alt.vi: Nước trong chảy qua những hòn đá tròn nhẵn
 hint.en: Think which rock a fingernail can scratch.
 hint.vi: Em nghĩ xem móng tay cào xước được loại đá nào nhé.
-explanation_correct.en: Yes! Soft chalk wears away much faster than hard rock.
-explanation_correct.vi: Đúng rồi! Đá phấn mềm mòn nhanh hơn đá cứng nhiều.
-explanation_wrong.en: The answer is chalk. Soft rock wears away fastest.
-explanation_wrong.vi: Đáp án là đá phấn. Đá mềm mòn nhanh nhất.
+explanation_correct.en: Yes! Chalk is soft, so water wears it away fastest.
+explanation_correct.vi: Đúng rồi! Đá phấn mềm, nên nước bào mòn nhanh nhất.
+explanation_wrong.en: The answer is chalk, because soft rock wears away fastest.
+explanation_wrong.vi: Đáp án là đá phấn, vì đá mềm bị bào mòn nhanh nhất.
+> dựa trên ô Soft and hard rock (nước bào mòn đá mềm nhanh hơn đá cứng) và ô Water moves rock (ví dụ một: đá phấn mềm, đá hoa cương và ba-dan cứng; ví dụ hai: móng tay cào xước được đá mềm).
 > DOK 2: áp ý chính hai (đá mềm mòn nhanh hơn) vào ba loại đá bé đã học ở *Đá nào cứng hơn*. `hint` trỏ cách thử độ cứng (bằng chứng), không trỏ tên đá. Ba ảnh mẫu đá cùng kiểu (luật ảnh 5).
 > [CẦN KIỂM] Đá phấn bị nước bào mòn nhanh hơn đá hoa cương, đá ba-dan (vách đá phấn ven biển lở nhanh; British Geological Survey). Đá phấn còn bị nước khoét theo cách khác (chỉ ghi ở đây, không nói "hoà tan").
 
@@ -493,12 +502,13 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-068), khung 4:3: cận cảnh
 image.alt.en: A rock wall with many coloured layers
 image.alt.vi: Vách đá có nhiều lớp màu
 answer: q4_shallow, q4_deeper, q4_deep
-hint.en: A river cuts a little deeper, year after year.
-hint.vi: Năm này qua năm khác, dòng sông khoét sâu thêm một chút.
-explanation_correct.en: Yes! The canyon grew deeper over a very long time.
-explanation_correct.vi: Đúng rồi! Hẻm núi sâu dần qua rất, rất lâu.
-explanation_wrong.en: First a shallow valley, then deeper, then a deep canyon.
-explanation_wrong.vi: Đầu tiên là thung lũng nông, rồi sâu hơn, rồi thành hẻm núi sâu.
+hint.en: Think of a ditch you keep digging, day after day.
+hint.vi: Em nghĩ tới cái rãnh mà em đào mãi, ngày này qua ngày khác nhé.
+explanation_correct.en: Yes! Each year it cuts deeper, so the canyon grows.
+explanation_correct.vi: Đúng rồi! Mỗi năm sông khoét sâu thêm, nên hẻm núi lớn dần.
+explanation_wrong.en: It cuts deeper year after year, so shallow comes first.
+explanation_wrong.vi: Sông khoét sâu thêm năm này qua năm khác, nên thung lũng nông đứng đầu.
+> dựa trên ô Canyons (ví dụ hai: năm này qua năm khác, sông khoét sâu thêm một chút).
 > DOK 2: xếp ba khung hẻm núi sâu dần (ý chính ba; SK-068 mục B bài 2, luật ảnh 4). Ba thẻ giấy cắt cùng cảnh, cùng góc, cùng ánh sáng, thẻ dọc khoảng 0,72:1. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
 #### item q4_deep
@@ -533,14 +543,15 @@ image.brief: Dùng lại hình `tray_gorge`. Từ khoá tìm ảnh (EN): narrow 
 image.alt.en: A narrow, deep gorge with a river far below
 image.alt.vi: Hẻm núi hẹp, sâu, dòng sông tít dưới đáy
 answer: false
-hint.en: Think how slowly water wears rock away.
-hint.vi: Em nghĩ xem nước bào mòn đá chậm thế nào nhé.
-explanation_correct.en: A deep canyon takes a very, very long time.
-explanation_correct.vi: Một hẻm núi sâu phải mất rất, rất lâu mới thành.
-explanation_wrong.en: Rivers cut rock very slowly. Canyons take a very long time.
-explanation_wrong.vi: Sông khoét đá rất chậm. Hẻm núi phải mất rất lâu mới thành.
-feedback_true.en: Water wears rock a tiny bit at a time.
-feedback_true.vi: Nước bào mòn đá từng chút, từng chút một.
+hint.en: Think about how much rock a river cuts each year.
+hint.vi: Em nghĩ xem mỗi năm dòng sông khoét được bao nhiêu đá nhé.
+explanation_correct.en: Rivers cut a little each year, so canyons take long.
+explanation_correct.vi: Mỗi năm sông chỉ khoét được một chút, nên hẻm núi phải mất rất lâu mới thành.
+explanation_wrong.en: Each year a river cuts only a little. So canyons take long.
+explanation_wrong.vi: Mỗi năm sông chỉ khoét một chút. Nên hẻm núi phải mất rất lâu.
+feedback_true.en: Rivers cut only a little each year. So one year is too short.
+feedback_true.vi: Mỗi năm sông chỉ khoét được một chút. Nên một năm là quá ngắn.
+> dựa trên ô Canyons (câu chính: rất, rất lâu; ví dụ hai: năm này qua năm khác, sông khoét sâu thêm một chút).
 > DOK 2: áp ý chính ba (rất, rất chậm) vào một hẻm núi mới. Đáp án Sai; `explanation_correct` đứng một mình được.
 
 ### q6
@@ -564,15 +575,16 @@ answer: true
 image.brief: Dùng lại hình `q3_waterfall` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): waterfall forest cliff
 image.alt.en: A waterfall pouring over a cliff
 image.alt.vi: Thác nước đổ xuống vách đá
-hint.en: Think of smooth pebbles in a stream bed.
-hint.vi: Em nghĩ tới những hòn cuội nhẵn dưới lòng suối nhé.
+hint.en: Think of a rough brush scrubbing, day after day.
+hint.vi: Em nghĩ tới chiếc bàn chải cứng cọ đi cọ lại mỗi ngày nhé.
 explanation_correct.en: Flowing water carries sand that slowly wears rock away.
 explanation_correct.vi: Nước chảy mang theo cát, bào mòn đá dần dần.
-explanation_wrong.en: Na is right. Rivers slowly cut waterfalls and canyons.
-explanation_wrong.vi: Na nói đúng. Dòng sông từ từ khoét nên thác và hẻm núi.
-feedback_false.en: Deep canyons show that water can wear rock away.
-feedback_false.vi: Những hẻm núi sâu cho thấy nước bào mòn được đá.
-> DOK 3: đánh giá một lời nói bằng bằng chứng (cuội nhẵn, hẻm núi). **Na nói đúng**: bé còn giữ ý sai `water_too_soft_to_cut_rock` ("nước mềm nên không khoét được đá") sẽ chọn "Na chưa đúng". Lời Na hai câu, ba và tám từ EN.
+explanation_wrong.en: Na is right. Sand in water rubs rock, so canyons form.
+explanation_wrong.vi: Na nói đúng. Cát trong nước cọ vào đá, nên hẻm núi mới thành.
+feedback_false.en: Water cut deep canyons, so water can cut rock.
+feedback_false.vi: Nước đã khoét nên hẻm núi sâu, vì vậy nước khoét được đá.
+> dựa trên ô Canyons (ví dụ một: cát của sông cọ vào đá; câu chính: sông khoét thung lũng sâu) và ô Water moves rock (sông cuốn cát và đá vụn đi). Bỏ gợi ý "cuội nhẵn dưới lòng suối" vì ô Học không nói cuội (SK-155, K10).
+> DOK 3: đánh giá một lời nói bằng bằng chứng (cát cọ vào đá, hẻm núi sâu). Hình thác là tình huống, không phải bằng chứng. **Na nói đúng**: bé còn giữ ý sai `water_too_soft_to_cut_rock` ("nước mềm nên không khoét được đá") sẽ chọn "Na chưa đúng". Lời Na hai câu, ba và tám từ EN.
 > `explanation_correct` đúng chữ `correction` của `water_too_soft_to_cut_rock`, đứng một mình được (thẻ "Ý sai → Ý đúng" hiện lời Na kèm dấu gật).
 > [CẦN KIỂM] Nước chảy bào mòn đá chủ yếu nhờ cát, sỏi nó mang theo cọ vào lòng sông (USGS; NPS Grand Canyon). Chữ cho trẻ nói "mang theo cát".
 
@@ -673,6 +685,7 @@ image.alt.vi: Dòng sông uốn vòng sâu trong hẻm núi có vách đá nhi�
   - Quiz: `single_choice` (q1, q3; ba lựa chọn), `fill_blank_bank` (q2), `order_sequence` (q4, ba thẻ), `true_false` (q5 Sai; q6 **Đúng**, `speaker: na`, `misconception: water_too_soft_to_cut_rock`). Bốn format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: song-ho-va-vong-tuan-hoan-nuoc`; `misconception: water_too_soft_to_cut_rock` (key mới ở `_topic.md`).
 - **Màn Chơi, ví dụ để kiểm (29/11, giỏ cùng lúc):** mở màn → app đọc `start`; nhấc Hẻm núi lớn, thả vào "Thác nước" → nảy về kệ, in `feedback`; thả vào "Hẻm núi" → nằm trong giỏ; xếp hết bốn thẻ → `done`, +10 XP `xp_game_complete`.
+- **SK-155 (09/12):** khối `explore` tăng `version` 2 (đổi câu chính ô Hẻm núi, ví dụ ô Nước mang đá đi, ô Đá mềm, đá cứng, ô Hẻm núi; nhãn, ảnh giữ). Ý chính ba đổi chữ (tả trước, tên sau; ghép ô Canyons giữ). Khởi động, Quiz, Chơi: chỉ đổi chữ cùng nghĩa (hint q4, q5, q6 đổi lối gợi, không đổi câu hỏi, đáp án, lựa chọn) nên giữ `version` 1.
 - **Số từ EN trên một màn:** Học khoảng bốn mươi lăm từ (mục tiêu chín, hướng dẫn ba, năm nhãn mười hai, câu dài nhất mười sáu ở ô Đá mềm, đá cứng (hai câu), ô Từ mới khoảng năm), quá ba mươi; bài có ô "Cùng người lớn" được vượt (SK-068 mục B luật 6). Quiz nhiều chữ nhất: q6 (khoảng hai mươi lăm).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "I-goa-xu", "Vích-to-ri-a", "Đray Nur", "Ni-a-ga-ra", "Cô-lô-ra-đô", "Tu Sản", "Nho Quế", "ba-dan", "hẻm núi", "hõm nước". Nghe thử EN "Iguazu", "Dray Nur", "Tu San", "Nho Que", "canyon", "basalt".
 - **Từ EN có thể ngoài Starters/Movers:** waterfall, canyon, cliff, wear away, erosion, basalt, granite, chalk, curtain, layer, slippery, mossy, gorge.

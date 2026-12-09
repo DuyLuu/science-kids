@@ -20,7 +20,7 @@ vi: Sông bồi đất: đồng bằng và châu thổ
 en: I can tell how rivers build plains and deltas.
 vi: Em kể được sông bồi nên đồng bằng và châu thổ thế nào.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-068, ngày 24/11/2026. Mọi dòng `id:` để trống.
-> G1–G5: ý chính chỉ có sông, cát, bùn, phù sa, đồng bằng, châu thổ. Ví dụ ba châu lục (Nin và Ô-ca-van-gô ở châu Phi, Mi-xi-xi-pi ở Bắc Mỹ, A-ma-dôn ở Nam Mỹ) đứng cạnh sông Hồng, sông Mê Kông, châu thổ sông Hồng, sông Cửu Long. Không nói trồng lúa (#11 bài 4): "đất phù sa màu mỡ nên cây cỏ tốt tươi" là một câu, không nói cây trồng.
+> G1–G5: ý chính chỉ có sông, cát, bùn, phù sa, đồng bằng, châu thổ. Ví dụ hai châu lục (Nin ở châu Phi, A-ma-dôn ở Nam Mỹ; SK-155 bỏ Mi-xi-xi-pi, Ô-ca-van-gô cho đủ ba ví dụ mỗi ô) đứng cạnh sông Hồng, sông Mê Kông, châu thổ sông Hồng, sông Cửu Long. Không nói trồng lúa (#11 bài 4): "đất phù sa màu mỡ nên cây cỏ tốt tươi" là một câu, không nói cây trồng.
 > Kế thừa: ô Học đầu nhắc lại *Đá bị bào mòn theo thời gian* (sông mang đất đá đi, gọi là xói mòn; câu q4 bãi đất mới ở cửa sông), *Các loại đất ở Việt Nam* (đất phù sa do sông bồi) và Explorer *Núi, sông và biển* bài 3 (đồng bằng gần sông lớn), mỗi ý một câu. Không dạy lại.
 > Không dạy: trồng lúa; đê, kênh, đắp đập (#14); nước mặn lấn vào đồng bằng (#14, Scientist); lũ, cảnh ngập nhà ("mùa nước lên" là hiện tượng tự nhiên); châu thổ đang lở; chữ "bồi tụ", "deposition".
 
@@ -29,9 +29,11 @@ vi: Em kể được sông bồi nên đồng bằng và châu thổ thế nào.
 1.vi: Sông chảy chậm lại thì cát và bùn lắng xuống đáy.
 2.en: In the rainy season, a river spills over its banks. It leaves new silt on the plain.
 2.vi: Mùa nước lên, sông tràn bờ, phủ một lớp phù sa mới lên đồng bằng.
-3.en: At the river mouth, silt builds a delta. The river splits into many branches.
-3.vi: Ở cửa sông, phù sa bồi thành châu thổ, chia dòng sông thành nhiều nhánh.
-> Ba ý của SK-068 mục B bài 3, sửa chữ, không đổi ý. Ý hai, ý ba tách hai câu (mười và bảy từ; tám và sáu từ EN). EN nói "rainy season" (mùa mưa, mùa nước lên), không nói "flood" (mục C: bài 3 không dạy lũ); không viết "high-water" để máy đếm từ không tính dấu gạch nối thành hai từ. VI giữ đúng chữ ticket "mùa nước lên".
+3.en: At the river mouth, silt builds new land. We call it a delta.
+3.vi: Ở cửa sông, phù sa bồi thành đất mới. Ta gọi đó là châu thổ.
+> Ba ý của SK-068 mục B bài 3, sửa chữ, không đổi ý. Ý hai tách hai câu (mười và bảy từ). Ý ba (SK-155, K3, K8) tả trước, tên sau: phù sa bồi đất mới ở cửa sông, rồi mới "We call it a delta" (tám và năm từ EN); ý "sông chia nhiều nhánh" chuyển thành ví dụ hai ô Châu thổ (bản trước gọi "delta" khi bé chưa biết nó là gì).
+> K1–K16 (SK-155, 09/12): bậc viết lại chữ (trước trượt 3 nặng: K3, K5, K10); trước trượt 6/16 (K2 ví dụ "cây cỏ mọc tốt" mở ý khác, K3 "delta" đứng trước phần tả, K5 thiếu câu hỏi trục, K10 chưa có dòng "dựa trên" và q1, q3 dùng điều ô Học chưa nói, K13 giải thích thiếu lý do, K15 hai ô bốn ví dụ) → sau 0/16; K14 = 1 (delta; `silt`, `alluvial`, `erosion`, `settle` đã học; `sandbank` là từ thường, máy HEAD không đếm).
+> Soát K3, K5, K8, K10, K13: K3 ô Châu thổ mở bằng "silt builds new land" rồi mới gọi "delta"; K5 câu hỏi trục "Where does the mud from a river go?", ví dụ bốn ô đầu là câu hỏi dẫn, ô Châu thổ (ô cuối) trả lời; K8 ý ba "We call it a delta" sau phần tả; K10 mỗi câu có dòng `> dựa trên`; K13 giải thích, `feedback` có "vì/nên" hoặc so sánh (ngoại lệ: `explanation_correct` q6 = `correction`). EN nói "rainy season" (mùa mưa, mùa nước lên), không nói "flood" (mục C: bài 3 không dạy lũ); không viết "high-water" để máy đếm từ không tính dấu gạch nối thành hai từ. VI giữ đúng chữ ticket "mùa nước lên".
 > [CẦN KIỂM] Sông chậm lại thì phù sa lắng (USGS Water Science School, mục "Sediment and suspended sediment"); bãi bồi ven sông được phủ phù sa khi nước tràn bờ (USGS, mục "Floodplains"); châu thổ hình thành ở cửa sông, sông chia nhánh (NOAA Ocean Service, mục "What is a delta?").
 
 ## Khởi động
@@ -55,10 +57,11 @@ image.alt.en: Clear water flowing over smooth, round stones
 image.alt.vi: Nước trong chảy qua những hòn đá tròn nhẵn
 hint.en: Think which rock a fingernail scratches easily.
 hint.vi: Em nghĩ xem móng tay dễ cào xước loại đá nào nhé.
-explanation_correct.en: Yes! That is how a step forms for a waterfall.
-explanation_correct.vi: Đúng rồi! Nhờ thế mà lòng sông thành bậc cho thác đổ.
-explanation_wrong.en: Soft rock wears away faster. Hard rock lasts longer.
-explanation_wrong.vi: Đá mềm mòn nhanh hơn. Đá cứng bền lâu hơn.
+explanation_correct.en: Yes! Chalk is soft, so running water wears it fastest.
+explanation_correct.vi: Đúng rồi! Đá phấn mềm, nên nước chảy bào mòn nhanh nhất.
+explanation_wrong.en: Soft rock wears away faster, so chalk goes first.
+explanation_wrong.vi: Đá mềm mòn nhanh hơn, nên đá phấn mòn trước.
+> dựa trên bài 2 (hôm trước), ô Soft and hard rock (nước bào mòn đá mềm nhanh hơn đá cứng) và ô Water moves rock (đá phấn mềm; đá hoa cương, ba-dan cứng).
 > Hình là cuội (tình huống), không phải lát cắt thác `explore_steps` (bằng chứng).
 > 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("Water wears away soft rock faster than hard rock.", Đúng) sang `single_choice`, giữ ý (đá mềm mòn nhanh hơn) và `recall_from`. Ba lựa chọn đá phấn, đá hoa cương, đá ba-dan cùng ảnh câu q3 bài 2 (bé đã gặp); chữ câu hỏi khác câu q3 bài 2. Hình câu hỏi giữ (app ẩn). Chữ mới: `prompt`; nhãn, `feedback` chép câu q3 bài 2 (đã có clip).
 
@@ -105,13 +108,14 @@ image.alt.vi: Ruộng đất đỏ vừa cày dưới một ngọn đồi tròn 
 answer: false
 hint.en: Think where the red soil's rock came from.
 hint.vi: Em nghĩ xem đất đỏ đến từ loại đá nào nhé.
-explanation_correct.en: Rivers make alluvial soil. Old lava rock makes red soil.
-explanation_correct.vi: Sông bồi nên đất phù sa. Đá núi lửa xưa tạo nên đất đỏ.
-explanation_wrong.en: Red soil comes from old volcano rock, not rivers.
-explanation_wrong.vi: Đất đỏ đến từ đá núi lửa xưa, không phải do sông.
-feedback_true.en: Rivers leave alluvial soil. Red soil comes from old lava.
-feedback_true.vi: Sông để lại đất phù sa. Đất đỏ đến từ đá núi lửa xưa.
-> Đáp án Sai; `explanation_correct` đúng nguyên ý chính hai của bài được ôn, đứng một mình được. Câu nhắc chữ "đất phù sa" ngay trước bài học về phù sa.
+explanation_correct.en: Old lava rock crumbled into red soil. So rivers did not make it.
+explanation_correct.vi: Đá núi lửa xưa vụn ra thành đất đỏ. Nên không phải sông bồi nên.
+explanation_wrong.en: Old lava crumbled into red soil, so rivers did not.
+explanation_wrong.vi: Đá núi lửa xưa vụn thành đất đỏ, nên không phải sông bồi nên.
+feedback_true.en: Old lava made red soil, so rivers did not.
+feedback_true.vi: Đá núi lửa xưa tạo nên đất đỏ, nên không phải sông.
+> dựa trên bài *Các loại đất ở Việt Nam*, ô Red soil (đá núi lửa xưa vụn thành đất đỏ) và ô Silt (sông để lại đất phù sa mềm).
+> Đáp án Sai; `explanation_correct` đứng một mình được. Câu nhắc chữ "đất phù sa" ngay trước bài học về phù sa.
 
 ### w3
 id: 57f2f6d4-6fbf-47f0-bee5-a5aa367d3521
@@ -128,27 +132,29 @@ image.alt.vi: Hai con sông gặp nhau, uốn khúc qua thung lũng xanh
 answer: true
 hint.en: Think which way water moves on a slope.
 hint.vi: Em nghĩ xem trên dốc, nước chảy theo hướng nào nhé.
-explanation_correct.en: Yes! So rivers carry their mud down to low land.
-explanation_correct.vi: Đúng rồi! Vì thế sông mang bùn xuống tận nơi thấp.
-explanation_wrong.en: Water flows from high places down to low places.
-explanation_wrong.vi: Nước chảy từ chỗ cao xuống chỗ thấp.
-feedback_false.en: Water cannot climb uphill by itself. It flows down.
-feedback_false.vi: Nước không tự chảy ngược lên dốc được. Nước chảy xuống.
+explanation_correct.en: Yes! Water runs down, so rivers carry mud to low land.
+explanation_correct.vi: Đúng rồi! Nước chảy xuống, nên sông mang bùn tới nơi thấp.
+explanation_wrong.en: Water flows down, so rivers always run downhill.
+explanation_wrong.vi: Nước chảy xuống, nên sông luôn chảy từ cao xuống thấp.
+feedback_false.en: Water cannot climb uphill, so it flows down.
+feedback_false.vi: Nước không tự chảy ngược lên dốc, nên nước chảy xuống.
+> dựa trên bài 1 (hai bài trước), ô Downhill to the sea (nước sông luôn chảy từ cao xuống thấp).
 > Câu khẳng định khớp câu đầu ý chính ba bài 1.
 
 ## Học
 
-> Bốn ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, đi từ khúc sông (lắng) ra đồng bằng (mùa nước lên) rồi ra cửa sông (châu thổ).
-> - Sông mang đi (nhắc lại ba ý, mỗi ý một câu; ví dụ bốn là câu hỏi dẫn vào bài).
-> - Lắng xuống (ý chính một): bãi cát bồi ở khúc sông cong; lọ nước bùn để yên (nối *Đất gồm những gì*, đất lắng thành lớp).
-> - Mùa nước lên (ý chính hai): A-ma-dôn, sông Hồng, sông Mê Kông.
-> - Châu thổ (ý chính ba): Nin, Mi-xi-xi-pi, Ô-ca-van-gô, sông Hồng và sông Cửu Long.
-> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Settling (năm từ; ô Carried away một từ), ý hai ghép ô High water (chín từ; ô Settling một từ), ý ba ghép ô Deltas (bảy từ; ô High water hai từ). Mỗi ô dùng đúng nguyên câu ý chính.
+> Câu hỏi trục: Where does the mud from a river go? · Bùn của dòng sông đi về đâu?
+> Bốn ô: ô đầu nhắc lại và đặt câu hỏi, ba ô ứng với ba ý chính, đi từ khúc sông (lắng) ra đồng bằng (mùa nước lên) rồi ra cửa sông (châu thổ). Ô cuối (Châu thổ) trả lời câu hỏi trục: bùn lắng lại thành đất mới ở cửa sông.
+> - Sông mang đi (nhắc lại ba ý, mỗi ý một câu; ví dụ ba là câu hỏi dẫn vào bài). Bỏ ví dụ "đồng bằng nằm cạnh sông lớn" (SK-155: quá ba ví dụ).
+> - Lắng xuống (ý chính một): nước xiết cuốn bùn, nước chậm thả bùn (một ví dụ); bãi cát bồi ở khúc sông cong; lọ nước bùn để yên (nối *Đất gồm những gì*, đất lắng thành lớp).
+> - Mùa nước lên (ý chính hai): A-ma-dôn, sông Hồng và sông Mê Kông, phù sa mới sau khi nước rút. Bỏ ví dụ "cây cỏ mọc tốt" (SK-155: mở ý khác).
+> - Châu thổ (ý chính ba): sông chậm lại ở biển nên phù sa chất đống; sông chia nhánh; sông Nin; sông Hồng và sông Cửu Long. Bỏ sông Mi-xi-xi-pi, Ô-ca-van-gô (SK-155: quá ba ví dụ).
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Settling (năm từ; ô Carried away một từ), ý hai ghép ô Rainy season (mười một từ sau khi đổi nhãn từ High water, vòng 2 09/12; ô Settling một từ), ý ba ghép ô Deltas (tám từ: river, mouth, silt, build, new, land, call, delta; ô Rainy season ba từ: river, silt, new). Mỗi ô dùng đúng nguyên câu ý chính (SK-155: đếm tay, ios-dev xác nhận).
 
 ### explore
 id: f0798eb9-42e4-419d-82d0-7a1029e54d25
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -166,11 +172,9 @@ examples.1.en: this carrying is called erosion
 examples.1.vi: việc sông mang đất đá đi gọi là xói mòn
 examples.2.en: rivers leave soft alluvial soil
 examples.2.vi: sông để lại đất phù sa mềm
-examples.3.en: big plains often lie by big rivers
-examples.3.vi: đồng bằng rộng thường nằm cạnh sông lớn
-examples.4.en: so where does all the mud go?
-examples.4.vi: vậy bao nhiêu bùn ấy đi đâu?
-> Câu chính nhắc *Đá bị bào mòn* ô Xói mòn; ví dụ hai nhắc *Các loại đất ở Việt Nam*; ví dụ ba nhắc Explorer *Núi, sông và biển* bài 3 (chỉ ở ô Học). "Xói mòn" chỉ ở đây (mục C).
+examples.3.en: so where does all the mud go?
+examples.3.vi: vậy bao nhiêu bùn ấy đi đâu?
+> Câu chính nhắc *Đá bị bào mòn* ô Xói mòn; ví dụ hai nhắc *Các loại đất ở Việt Nam*; ví dụ ba là câu hỏi dẫn vào bài (K5), cũng là câu hỏi trục của bài. "Xói mòn" chỉ ở đây (mục C). Bỏ ví dụ "đồng bằng rộng thường nằm cạnh sông lớn" (Explorer *Núi, sông và biển* bài 3): ô Mùa nước lên đã nói "đồng bằng".
 
 #### group explore_settle
 label.en: Settling
@@ -181,19 +185,17 @@ sentence.vi: Sông chảy chậm lại thì cát và bùn lắng xuống đáy.
 image.brief: [ảnh] Một khúc sông cong nhìn từ máy bay: bờ trong khúc cong có bãi cát bồi nhạt màu (designer đã chọn `Meandering river aerial photography.jpg`, phạm vi công cộng, USFWS, A-lát-xca); cảnh tự nhiên; không thuyền, nhà, ruộng, người, chữ; không ảnh vệ tinh. Không dùng ảnh đã làm ô Học bài 1 (`Alatna.jpg` nếu designer chọn cho `explore_join`; luật ảnh 11). Món kệ `tray_sandbar`, thẻ `q2_settle` dùng lại. Từ khoá tìm ảnh (EN): river bend sandbar point bar aerial
 image.alt.en: A river bend with a pale sandbank on the inside
 image.alt.vi: Khúc sông cong có bãi cát bồi nhạt màu ở bờ trong
-examples.1.en: fast water carries mud along
-examples.1.vi: nước chảy xiết cuốn bùn đi theo
-examples.2.en: slow water lets it drop
-examples.2.vi: nước chảy chậm thả bùn xuống
-examples.3.en: sandbanks grow on the inside of river bends
-examples.3.vi: bãi cát bồi lớn dần ở bờ trong khúc sông cong
-examples.4.en: in a still jar, mud sinks to the bottom
-examples.4.vi: trong lọ nước để yên, bùn chìm xuống đáy
-> Ví dụ bốn nối *Đất gồm những gì* (đất lắng thành lớp trong lọ nước), là nền cho câu q4. Không dùng chữ "bồi tụ" (luật chung 4).
+examples.1.en: fast water carries mud; slow water drops it
+examples.1.vi: nước chảy xiết cuốn bùn đi; nước chảy chậm thả bùn xuống
+examples.2.en: sandbanks grow on the inside of river bends
+examples.2.vi: bãi cát bồi lớn dần ở bờ trong khúc sông cong
+examples.3.en: in a still jar, mud sinks to the bottom
+examples.3.vi: trong lọ nước để yên, bùn chìm xuống đáy
+> SK-155 (K15): gộp hai ví dụ nước xiết, nước chậm thành một (nền cho q5, thẻ Chơi "suối xiết cuốn bùn"). Ví dụ ba nối *Đất gồm những gì* (đất lắng thành lớp trong lọ nước), là so sánh đời thường (K4) và nền cho câu q4. Không dùng chữ "bồi tụ" (luật chung 4).
 > [CẦN KIỂM] Bãi bồi hình thành ở bờ trong khúc sông cong, nơi nước chảy chậm (USGS; National Geographic Education, mục "Point bar").
 
 #### group explore_high_water
-label.en: High water
+label.en: Rainy season
 label.vi: Mùa nước lên
 color: gi_dong
 sentence.en: In the rainy season, a river spills over its banks. It leaves new silt on the plain.
@@ -207,30 +209,28 @@ examples.2.en: the Red River and the Mekong rise, too
 examples.2.vi: sông Hồng và sông Mê Kông cũng dâng nước
 examples.3.en: when the water goes down, new silt is left
 examples.3.vi: nước rút đi, để lại lớp phù sa mới
-examples.4.en: plants grow well in this soft, rich soil
-examples.4.vi: cây cỏ mọc tốt trên lớp đất mềm, màu mỡ ấy
-> Không lấy sông Nin làm ví dụ mùa nước lên: sông Nin nay không còn dâng mỗi năm như xưa (lý do là đập, chữ cho trẻ không nói; Quyết định 9). Ví dụ bốn là câu duy nhất về đất màu mỡ, không nói trồng lúa.
+> Không lấy sông Nin làm ví dụ mùa nước lên: sông Nin nay không còn dâng mỗi năm như xưa (lý do là đập, chữ cho trẻ không nói; Quyết định 9). SK-155: bỏ ví dụ "cây cỏ mọc tốt trên đất màu mỡ" (mở ý khác, K2). Còn ba ví dụ, hai ví dụ chung (A-ma-dôn, phù sa mới) và một ví dụ Việt Nam đứng cạnh.
 > [CẦN KIỂM] Sông A-ma-dôn dâng nhiều mét mỗi mùa mưa, rừng ven sông ngập theo mùa (Britannica, mục "Amazon River"); sông Hồng, sông Mê Kông dâng vào mùa mưa (khoảng tháng sáu tới tháng mười); trước khi có đập lớn, sông Nin dâng mỗi mùa hè, mang phù sa (chỉ ghi ở đây).
 
 #### group explore_delta
 label.en: Deltas
 label.vi: Châu thổ
 color: nau_dat
-sentence.en: At the river mouth, silt builds a delta. The river splits into many branches.
-sentence.vi: Ở cửa sông, phù sa bồi thành châu thổ, chia dòng sông thành nhiều nhánh.
+sentence.en: At the river mouth, silt builds new land. We call it a delta.
+sentence.vi: Ở cửa sông, phù sa bồi thành đất mới. Ta gọi đó là châu thổ.
 image.brief: [ảnh] Một châu thổ thật chụp từ máy bay: sông nâu chia thành nhiều nhánh khi ra tới biển (designer đã chọn châu thổ Wax Lake, Mỹ: `Sea Grant - Wax Lake Outlet.jpg`, CC BY 2.0, Louisiana Sea Grant, khung dọc); phải là châu thổ nhiều nhánh, không phải một cửa sông thường (luật ảnh 9); ảnh máy bay, không ảnh vệ tinh thấy Đông Nam Á (Quyết định 11; ảnh NASA từ vũ trụ chỉ dùng khi khung không có Đông Nam Á, không chữ, không đường biên); khác thẻ `delta_card` (ứng viên designer cho ô này: `Sea Grant - Wax Lake Outlet.jpg`, khổ dọc); không thành phố, thuyền, người, chữ. Lựa chọn `q3_delta`, từ `delta` dùng lại. Từ khoá tìm ảnh (EN): river delta aerial branches distributaries
 image.alt.en: A brown river splitting into many branches at the sea
 image.alt.vi: Sông nâu chia nhiều nhánh khi ra tới biển
-examples.1.en: the Nile Delta in Egypt is shaped like a fan
-examples.1.vi: châu thổ sông Nin ở Ai Cập có hình cái quạt
-examples.2.en: the Mississippi Delta looks like a bird's foot
-examples.2.vi: châu thổ sông Mi-xi-xi-pi ở Mỹ trông như bàn chân chim
-examples.3.en: the Okavango fans out on dry land
-examples.3.vi: sông Ô-ca-van-gô toả ra giữa vùng đất khô
+examples.1.en: the river slows, so silt piles up
+examples.1.vi: sông chảy chậm lại, nên phù sa chất đống
+examples.2.en: the river splits into many branches
+examples.2.vi: dòng sông chia thành nhiều nhánh
+examples.3.en: the Nile Delta in Egypt looks like a fan
+examples.3.vi: châu thổ sông Nin ở Ai Cập trông như cái quạt
 examples.4.en: the Red River and Mekong deltas in Vietnam
 examples.4.vi: châu thổ sông Hồng và sông Cửu Long ở nước ta
-> G5: châu Phi (Nin, Ô-ca-van-gô), Bắc Mỹ (Mi-xi-xi-pi); hai châu thổ Việt Nam đứng cạnh, không là ví dụ duy nhất. Tên VI "sông Cửu Long" cho phần sông Mê Kông ở nước ta, như *Đá bị bào mòn*, *Các loại đất ở Việt Nam*. Không nói châu thổ đang lấn ra biển hay đang lở (SK-068 mục B bài 3).
-> [CẦN KIỂM] Châu thổ sông Nin hình quạt, châu thổ sông Mi-xi-xi-pi hình chân chim (NOAA Ocean Service; USGS); Ô-ca-van-gô là châu thổ giữa đất liền, toả ra ở vùng Ka-la-ha-ri, không đổ ra biển (UNESCO, mục "Okavango Delta").
+> SK-155 (K3, K4, K5, K15): ô cuối trả lời câu hỏi trục. Ví dụ một nêu lý do (sông chậm lại thì phù sa chất đống, nối ô Lắng xuống); ví dụ hai là ý "sông chia nhánh" chuyển từ ý chính ba cũ (nền cho ảnh và lựa chọn `q3_delta`). G5: Nin (châu Phi) và hai châu thổ Việt Nam đứng cạnh (ví dụ bốn không tính K15). Bỏ sông Mi-xi-xi-pi, Ô-ca-van-gô (quá ba ví dụ). Tên VI "sông Cửu Long" cho phần sông Mê Kông ở nước ta, như *Đá bị bào mòn*, *Các loại đất ở Việt Nam*. Không nói châu thổ đang lấn ra biển hay đang lở (SK-068 mục B bài 3).
+> [CẦN KIỂM] Sông chậm lại khi ra biển nên phù sa lắng, châu thổ hình thành (NOAA Ocean Service, mục "What is a delta?"); châu thổ sông Nin hình quạt (NOAA Ocean Service; USGS).
 
 ### new_words
 id: 5b6bfd7c-5896-43b9-bd75-896111892bd8
@@ -337,16 +337,17 @@ image.alt.en: A wide, muddy brown river between green forests
 image.alt.vi: Dòng sông rộng nước nâu đục giữa rừng xanh
 hint.en: Think what a river carries down from the hills.
 hint.vi: Em nghĩ xem sông mang gì từ trên đồi xuống nhé.
-explanation_correct.en: Yes! Silt from the river piles up at its mouth.
-explanation_correct.vi: Đúng rồi! Phù sa của sông bồi dần ở cửa sông.
-explanation_wrong.en: The answer is river silt. It builds up at the mouth.
-explanation_wrong.vi: Đáp án là phù sa của sông. Phù sa bồi dần ở cửa sông.
+explanation_correct.en: Yes! The river slows, so its silt piles up.
+explanation_correct.vi: Đúng rồi! Sông chảy chậm lại, nên phù sa của sông chất đống.
+explanation_wrong.en: Silt piles up where rivers slow, so it builds land.
+explanation_wrong.vi: Phù sa bồi lại ở nơi sông chảy chậm, nên bồi nên đất.
+> dựa trên ô Deltas (phù sa bồi đất mới ở cửa sông; ví dụ một: sông chảy chậm lại nên phù sa chất đống).
 > DOK 1: nhớ lại ý chính ba. Hai bẫy: dung nham (bồi đất núi lửa, *Núi lửa*), cát do gió (đồi cát, *Đá bị bào mòn*). Ba ảnh chụp.
 
 #### option q1_lava
 correct: false
-feedback.en: Lava builds volcano land, not river deltas.
-feedback.vi: Dung nham bồi nên đất núi lửa, không bồi nên châu thổ.
+feedback.en: Lava is not river silt, so it builds no delta.
+feedback.vi: Dung nham không phải phù sa của sông, nên không bồi nên châu thổ.
 label.en: lava from a volcano
 label.vi: dung nham từ núi lửa
 image.brief: Dùng lại hình `explore_erupt` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
@@ -363,8 +364,8 @@ image.alt.vi: Dòng sông rộng nhiều nhánh loang ra biển xanh
 
 #### option q1_wind_sand
 correct: false
-feedback.en: Wind piles sand into dunes, not deltas.
-feedback.vi: Gió thổi cát thành đồi cát, không thành châu thổ.
+feedback.en: Sand blown by wind is not silt, so no delta.
+feedback.vi: Cát do gió thổi không phải phù sa, nên không bồi nên châu thổ.
 label.en: sand blown by wind
 label.vi: cát do gió thổi
 image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
@@ -386,17 +387,18 @@ sentence.vi: Ở chỗ nước chảy chậm, cát và bùn {1} xuống đáy.
 answers: q2_settle
 hint.en: Think of a still jar of muddy water.
 hint.vi: Em nghĩ tới lọ nước bùn để yên nhé.
-explanation_correct.en: Yes! Settled mud slowly builds new land.
-explanation_correct.vi: Đúng rồi! Bùn lắng lại dần dần bồi nên đất mới.
-explanation_wrong.en: The answer is settle. Slow water lets mud settle.
-explanation_wrong.vi: Đáp án là lắng. Nước chảy chậm để bùn lắng xuống.
+explanation_correct.en: Yes! Slow water drops mud, so it settles.
+explanation_correct.vi: Đúng rồi! Nước chảy chậm thả bùn xuống, nên bùn lắng lại.
+explanation_wrong.en: The answer is settle, because slow water drops its mud.
+explanation_wrong.vi: Đáp án là lắng, vì nước chảy chậm thả bùn xuống.
+> dựa trên ô Settling (câu chính: sông chảy chậm thì cát và bùn lắng xuống; ví dụ ba: lọ nước để yên).
 > Câu Từ mới (SK-047): ô trống là từ core `settle`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là động từ, cùng ảnh chụp. Không có thẻ "sink" (cũng đúng nghĩa) để chỉ một đáp án.
 
 #### bank q2_float
 label.en: float
 label.vi: nổi
-feedback.en: Floating things stay on top, not at the bottom.
-feedback.vi: Vật nổi ở trên mặt nước, không xuống đáy.
+feedback.en: Mud sinks in still water, so it does not float.
+feedback.vi: Bùn chìm trong nước để yên, nên không nổi lên.
 image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): ice floes river spring thaw
 image.alt.en: Ice floating on a cold lake
 image.alt.vi: Băng nổi trên mặt hồ lạnh
@@ -404,8 +406,8 @@ image.alt.vi: Băng nổi trên mặt hồ lạnh
 #### bank q2_freeze
 label.en: freeze
 label.vi: đóng băng
-feedback.en: Freezing turns water into ice. It does not drop mud.
-feedback.vi: Đóng băng làm nước thành băng, không làm bùn lắng xuống.
+feedback.en: Mud settles because water slows, not because it is cold.
+feedback.vi: Bùn lắng vì nước chảy chậm lại, không phải vì trời lạnh.
 image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter ice cracks
 image.alt.en: A frozen lake in winter
 image.alt.vi: Mặt hồ đóng băng giữa mùa đông
@@ -431,10 +433,11 @@ image.alt.en: A wide, braided river spreading into the blue sea
 image.alt.vi: Dòng sông rộng nhiều nhánh loang ra biển xanh
 hint.en: Did the river add land there, or take it away?
 hint.vi: Ở đó dòng sông bồi thêm đất, hay cuốn đất đi?
-explanation_correct.en: Yes! River silt built the delta and the riverside land.
-explanation_correct.vi: Đúng rồi! Phù sa của sông bồi nên châu thổ và bãi đất ven sông.
-explanation_wrong.en: The delta and the land along the river. Silt built them.
-explanation_wrong.vi: Đáp án là châu thổ và bãi đất ven sông. Phù sa của sông bồi nên.
+explanation_correct.en: Yes! Silt piled up there, so a river built both.
+explanation_correct.vi: Đúng rồi! Phù sa bồi lại ở đó, nên dòng sông đã bồi nên cả hai.
+explanation_wrong.en: The delta and riverside land, because silt built them.
+explanation_wrong.vi: Đáp án là châu thổ và bãi đất ven sông, vì phù sa của sông bồi nên chúng.
+> dựa trên ô Deltas (phù sa bồi đất mới), ô Rainy season (nước tràn bờ, phủ phù sa mới lên đồng bằng) và ô Carried away (sông mang đất đá đi).
 > DOK 2: phân loại bốn cảnh: sông bồi đất hay sông khoét đất (nối bài 2), cộng một cảnh không do sông. **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Hai đáp án đúng trông khác hẳn (nhánh sông nhìn từ máy bay; nước nâu tràn bãi cỏ); `alt` không chung chữ gọi tên đáp án. Bẫy hẻm núi nhắm quan niệm `rivers_only_take_land` từ phía ngược lại (câu q6). Bốn ảnh chụp.
 > `hint` là câu hỏi hai vế, mỗi lựa chọn bé tự trả lời; câu hỏi không chỉ ra lựa chọn nào (SK-047).
 
@@ -448,8 +451,8 @@ image.alt.vi: Sông nâu chia nhiều nhánh khi ra tới biển
 
 #### option q3_canyon
 correct: false
-feedback.en: A river cut this canyon. It took rock away.
-feedback.vi: Dòng sông khoét nên hẻm núi này, cuốn đá đi.
+feedback.en: The river carried rock away here, so it built nothing.
+feedback.vi: Ở đây dòng sông cuốn đá đi, nên không bồi nên gì cả.
 label.en: canyon
 label.vi: hẻm núi
 image.brief: Dùng lại hình `explore_canyon` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): Grand Canyon Colorado River from rim NPS
@@ -466,8 +469,8 @@ image.alt.vi: Nước bùn nâu tràn vào rừng xanh
 
 #### option q3_glacier
 correct: false
-feedback.en: Thick ice fills this valley, not river silt.
-feedback.vi: Lớp băng dày lấp thung lũng này, không phải phù sa.
+feedback.en: A glacier is ice, so no river silt built it.
+feedback.vi: Sông băng là băng, nên không phải phù sa của sông bồi nên.
 label.en: glacier
 label.vi: sông băng
 image.brief: Dùng lại hình `explore_glacier` ở bài `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`. Từ khoá tìm ảnh (EN): valley glacier Alaska NPS
@@ -485,12 +488,13 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-068), khung 4:3: một khúc 
 image.alt.en: A brown, muddy river
 image.alt.vi: Dòng sông nước nâu đục
 answer: q4_cloudy, q4_settling, q4_clear
-hint.en: Heavy bits sink first, little by little.
-hint.vi: Những hạt nặng chìm xuống trước, từng chút một.
-explanation_correct.en: Yes! Mud settles the same way in a slow river.
-explanation_correct.vi: Đúng rồi! Ở khúc sông chảy chậm, bùn cũng lắng y như thế.
-explanation_wrong.en: Cloudy first, then clearing, then clear with mud below.
-explanation_wrong.vi: Đầu tiên đục, rồi trong dần, rồi trong hẳn, bùn nằm dưới đáy.
+hint.en: Think what you see if you leave muddy water alone.
+hint.vi: Em nghĩ xem để yên nước bùn một lúc thì thấy gì nhé.
+explanation_correct.en: Yes! Mud sinks little by little, so the water clears.
+explanation_correct.vi: Đúng rồi! Bùn chìm dần từng chút, nên nước trong dần.
+explanation_wrong.en: Mud sinks slowly, so the water is cloudy first.
+explanation_wrong.vi: Bùn chìm từ từ, nên lúc đầu nước còn đục.
+> dựa trên ô Settling (ví dụ ba: trong lọ nước để yên, bùn chìm xuống đáy).
 > DOK 2: quan sát theo thời gian, xếp ba khung lọ nước bùn để yên (ý chính một; nối *Đất gồm những gì*). Ba thẻ giấy cắt cùng một lọ, cùng nền, cùng ánh sáng (luật ảnh 4), thẻ dọc khoảng 0,72:1. Lọ là đồ vật, chỉ ở câu này (luật chung 3). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
 #### item q4_clear
@@ -527,10 +531,11 @@ image.alt.vi: Nước suối sủi bọt trắng chảy qua đá
 answer: false
 hint.en: Think how fast water and slow water differ.
 hint.vi: Em nghĩ xem nước chảy xiết và nước chảy chậm khác nhau thế nào nhé.
-explanation_correct.en: Fast water carries mud along. Slow water drops it.
-explanation_correct.vi: Nước chảy xiết cuốn bùn đi theo. Nước chảy chậm mới thả bùn xuống.
-explanation_wrong.en: Fast streams keep their mud moving. It settles where water slows.
-explanation_wrong.vi: Suối chảy xiết cuốn bùn đi tiếp. Bùn lắng xuống ở chỗ nước chậm.
+explanation_correct.en: Fast water carries mud, so it drops little.
+explanation_correct.vi: Nước chảy xiết cuốn bùn đi, nên thả xuống rất ít.
+explanation_wrong.en: Fast water keeps mud moving. So it settles where water slows.
+explanation_wrong.vi: Nước chảy xiết cuốn bùn đi tiếp. Nên bùn lắng ở chỗ nước chậm.
+> dựa trên ô Settling (ví dụ một: nước chảy xiết cuốn bùn đi, nước chảy chậm thả bùn xuống).
 feedback_true.en: Fast water keeps mud moving, so it cannot settle.
 feedback_true.vi: Nước xiết cuốn bùn đi, nên bùn không lắng được.
 > DOK 2: áp ý chính một vào một dòng suối xiết. Đáp án Sai; `explanation_correct` đúng nguyên hai ví dụ một, hai của ô Lắng xuống, đứng một mình được.
@@ -545,8 +550,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Rivers wash land away. So they never build new land.
-statement.vi: Sông cuốn đất đi. Vậy sông không bao giờ bồi thêm đất mới.
+statement.en: Rivers wash land away. So they do not build new land.
+statement.vi: Sông cuốn đất đi. Vậy sông không bồi thêm đất mới.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -560,10 +565,11 @@ hint.en: Think where the river's mud ends up.
 hint.vi: Em nghĩ xem bùn của sông cuối cùng đi đâu nhé.
 explanation_correct.en: Rivers also build land. Their silt makes plains and deltas.
 explanation_correct.vi: Sông còn bồi đất. Phù sa của sông làm nên đồng bằng và châu thổ.
-explanation_wrong.en: Rivers take land here and build it somewhere else.
-explanation_wrong.vi: Sông lấy đất ở chỗ này, rồi bồi đất ở chỗ khác.
-feedback_true.en: The mud a river carries settles and builds deltas.
-feedback_true.vi: Bùn sông mang đi sẽ lắng lại, bồi nên châu thổ.
+explanation_wrong.en: A river drops its mud, so it builds new land.
+explanation_wrong.vi: Sông thả bùn của mình xuống, nên bồi nên đất mới.
+feedback_true.en: The mud it carries settles, so it builds deltas.
+feedback_true.vi: Bùn sông mang đi sẽ lắng lại, nên bồi nên châu thổ.
+> dựa trên ô Deltas (phù sa bồi đất mới ở cửa sông), ô Settling (bùn lắng khi nước chậm) và ô Carried away (sông mang đất đá đi).
 > DOK 3: bắt lỗi một lập luận chỉ thấy một nửa (thấy bờ lở, kết luận sông không bao giờ bồi). Bé dùng ý chính một tới ba. Lời Na hai câu, bốn và sáu từ EN.
 > `explanation_correct` đúng chữ `correction` của `rivers_only_take_land`, đứng một mình được. Hình là tình huống Na nhìn thấy (bờ sông lở), không phải bằng chứng. Ảnh mượn (luật ảnh 10): designer mở lại, phóng to.
 
@@ -630,7 +636,7 @@ fact.vi: Có châu thổ năm nào cũng lớn thêm, nhờ phù sa bồi dần.
 image.brief: [ảnh] Một châu thổ trẻ chụp từ máy bay: các nhánh sông nâu tách ra quanh những bãi đất bùn mới, đổ ra biển; ngoài châu Á, không phải châu thổ Mê Kông (đã có `mekong_delta_card` ở Explorer), không ảnh vệ tinh; khác ảnh ô Học `explore_delta` (ứng viên designer 24/11: `Sea Grant - Wax Lake Pass.jpg`, CC BY 2.0, Louisiana Sea Grant, cắt bỏ mép cửa sổ máy bay); không người, máy bay, thuyền, chữ. Thẻ vuông: các nhánh sông ở giữa khung. Món kệ `tray_delta` dùng lại. Từ khoá tìm ảnh (EN): young river delta aerial new land channels
 image.alt.en: Brown river channels around new muddy land
 image.alt.vi: Các nhánh sông nâu quanh bãi bùn mới
-> [CẦN KIỂM] Châu thổ Wax Lake (Louisiana, Mỹ) lớn thêm mỗi năm nhờ phù sa (USGS; Louisiana Sea Grant). Chữ cho trẻ nói "có châu thổ", không nói tên, không nói châu thổ nào đang lở (SK-068 mục B bài 3). Bản trước dùng Ô-ca-van-gô; designer 24/11 không tìm được ảnh máy bay đạt (ảnh có thanh chống cánh máy bay), nên đổi. Ô-ca-van-gô còn ở ví dụ ba ô Châu thổ. Bộ `set: rivers_lakes`; key không trùng thẻ đã có.
+> [CẦN KIỂM] Châu thổ Wax Lake (Louisiana, Mỹ) lớn thêm mỗi năm nhờ phù sa (USGS; Louisiana Sea Grant). Chữ cho trẻ nói "có châu thổ", không nói tên, không nói châu thổ nào đang lở (SK-068 mục B bài 3). Bản trước dùng Ô-ca-van-gô; designer 24/11 không tìm được ảnh máy bay đạt (ảnh có thanh chống cánh máy bay), nên đổi. (SK-155: Ô-ca-van-gô không còn ở ô Châu thổ.) Bộ `set: rivers_lakes`; key không trùng thẻ đã có.
 
 ## Ghi chú cho hoạ sĩ
 
@@ -663,6 +669,7 @@ image.alt.vi: Các nhánh sông nâu quanh bãi bùn mới
   - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Sai; q6 Sai, `speaker: na`, `misconception: rivers_only_take_land`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: song-ho-va-vong-tuan-hoan-nuoc`; `misconception: rivers_only_take_land` (key mới ở `_topic.md`).
 - **Màn Chơi, ví dụ để kiểm (SK-080):** mở màn → ô một (suối xiết) và ô năm (châu thổ) hiện sẵn có ghim; kho ba thẻ. Đặt Bùn lắng ở ô hai, Sông chậm ở ô ba, Phù sa bồi ở ô bốn → kiểm tra lần một: ô bốn khoá, hai thẻ về kho; đặt lại → lần hai đúng hết → `done`, +10 XP. Chạm ô mốc → không đổi gì (`fixed.arrange_s1`).
+- **SK-155 (09/12):** khối `explore` tăng `version` 2 (đổi câu chính ô Châu thổ, ví dụ ô Sông mang đi, Lắng xuống, Mùa nước lên, Châu thổ; nhãn, ảnh giữ). Ý chính ba đổi chữ (tả trước, tên sau). Khởi động, Quiz, Chơi: chỉ đổi chữ cùng nghĩa (hint q4 đổi lối gợi, không đổi câu hỏi, đáp án) nên giữ `version` 1.
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm từ (mục tiêu chín, hướng dẫn ba, bốn nhãn bảy, câu dài nhất mười bảy ở ô Mùa nước lên (hai câu), ô Từ mới khoảng năm), hơi quá ba mươi như #7 tới #9. Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai).
-- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "phù sa", "châu thổ", "lắng xuống", "Mi-xi-xi-pi", "Ô-ca-van-gô", "sông Cửu Long", "nước rút". Nghe thử EN "silt", "delta", "settle", "Mississippi", "Okavango".
+- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "phù sa", "châu thổ", "lắng xuống", "sông Cửu Long", "nước rút". Nghe thử EN "silt", "delta", "settle", "Nile".
 - **Từ EN có thể ngoài Starters/Movers:** delta, silt, settle, plain, erosion, alluvial, sandbank, bend, branch, spill, glacier, lava, dunes.

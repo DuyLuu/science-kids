@@ -28,13 +28,15 @@ vi: Em kể được nước bay hơi, ngưng tụ và đi thành vòng ra sao.
 ## Ý chính
 1.en: The sun evaporates water from seas, rivers, lakes and land.
 1.vi: Nắng làm nước ở biển, sông, hồ và mặt đất bay hơi.
-2.en: In the cold air up high, vapour condenses into clouds. Rain and snow fall.
-2.vi: Lên cao trời lạnh, hơi nước ngưng tụ thành mây. Mưa và tuyết rơi xuống.
-3.en: Water flows back to the sea, then evaporates again. It goes round forever.
-3.vi: Nước chảy về biển, rồi lại bay hơi. Nước cứ đi vòng mãi.
-> Ba ý của SK-068 mục B bài 6, sửa chữ, không đổi ý. Ý một mười từ EN; ý hai hai câu, mười và bốn từ; ý ba hai câu, chín và bốn từ. Đi từ điều bé thấy (vũng nước khô, biển dưới nắng), tới điều ở trên cao (mây, mưa, tuyết), tới cả vòng (trừu tượng).
-> Ý một nói "land" · "mặt đất"; ô Bay hơi ví dụ hai nói rõ "mặt đất ướt, vũng nước" (Oak ý một). Ý hai nói "cold" · "lạnh" (Oak ý hai: hơi nước lên cao, lạnh đi, ngưng tụ).
-> Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng (bảng ghép ở mục Học).
+2.en: Up high, water vapour cools and condenses into clouds. Rain and snow fall from the clouds.
+2.vi: Trên cao, hơi nước lạnh đi và ngưng tụ thành mây. Mưa và tuyết rơi xuống từ mây.
+3.en: Water flows back to the sea, then evaporates again. We call this the water cycle.
+3.vi: Nước chảy về biển, rồi lại bay hơi. Ta gọi cả vòng này là vòng tuần hoàn của nước.
+> Ba ý của SK-068 mục B bài 6, giữ ý, sửa chữ (SK-155). Ý một mười từ EN; ý hai hai câu, chín và tám từ; ý ba hai câu, chín và sáu từ. Đi từ điều bé thấy (vũng nước khô, biển dưới nắng), tới điều ở trên cao (mây, mưa, tuyết), tới cả vòng (trừu tượng). Ý ba nay **gọi tên "water cycle"** sau khi tả vòng (K3, K8; trước chỉ có nhãn ô); "đi vòng mãi, không mới, không mất" chuyển sang ví dụ ô cuối.
+> Ý một nói "land" · "mặt đất"; ô Bay hơi ví dụ một nói rõ "mặt đất ướt, vũng nước" (Oak ý một). Ý hai nói "cools" · "lạnh đi" (Oak ý hai: hơi nước lên cao, lạnh đi, ngưng tụ), tách câu "mưa, tuyết rơi" khỏi câu chính ô Mây và mưa (K15, mỗi câu chính một sự kiện).
+> Mỗi ý chính trùng với câu chính của ô Học tương ứng (ý hai: câu đầu là câu chính, câu hai nằm ở ví dụ một, hai; bảng ghép ở mục Học).
+> K1–K16 (SK-155, 09/12): bậc **viết lại chữ** (đổi thứ tự ô để ô cuối trả lời trục; giữ ảnh, Chơi, ba câu Khởi động). Trước trượt 5/16 (K4: ý "đi vòng mãi" không có so sánh; K5: không trục, ô cuối Ba thể không trả lời; K10: q3 lựa chọn "glacier" ô Học không nói, q5 xếp "ao", "giọt nước" ô Học không nói; K13: q1, q2, q3, q4, q5 giải thích chép câu hỏi hay câu chính; K15: mỗi ô bốn ví dụ, câu chính ô Mây và mưa hai sự kiện) → sau 0/16 (đếm tay). K14 tay = 1 (water cycle; `evaporate`, `condense`, `water vapour` học ở #9; `cloud`, `hail`, `snow`, `glacier` đã học). **Rủi ro:** tên bài có chữ "water cycle" là tên danh mục, không đổi; nếu máy đếm cả `droplet` thì chỉ ở bài khác (bài này không dùng).
+> Soát K3, K5, K8, K10, K13 đạt. K3, K8: ý hai tả "vapour cools and condenses into clouds" (đã học ở #9); ý ba tả "flows back to the sea, then evaporates again" rồi "We call this the water cycle" (một thuật ngữ mới). K5: trục "Where does rain come from, and where does it go?"; ô Hơi nước và giọt nước hỏi ở ví dụ ba, ô Vòng tuần hoàn của nước (ô cuối) trả lời (mưa là nước cũ đã bay hơi; sông và nước ngầm đưa nước về biển). K10: w1 ↔ bài 05 ô Nước ngầm; w2 ↔ *Nước đổi dạng* bài 06 ô Condensing; w3 ↔ *Thời tiết và thiên tai* bài 04 ô Rain far away; q1 ↔ ô Mây và mưa ví dụ một, hai, ba; q2 ↔ ô Vòng tuần hoàn của nước ví dụ ba; q3 ↔ ô Ba thể ví dụ một, ba, ô Mây và mưa; q4 ↔ ô Bay hơi, Mây và mưa, Vòng tuần hoàn của nước; q5 ↔ ô Bay hơi ví dụ một (vũng, ao, hồ), ô Mây và mưa ví dụ một (giọt nước); q6 ↔ ô Vòng tuần hoàn của nước ví dụ hai. K13: mọi `explanation_*` có "so", "because" hay so sánh "like running laps" (q6 `explanation_correct` miễn).
 > [CẦN KIỂM] Nước trên Trái Đất gần như không thêm, không bớt qua rất lâu; cùng chừng ấy nước cứ đi vòng (USGS Water Science School, "The Water Cycle"; NASA Earth Observatory, "The Water Cycle"). Mưa, tuyết, mưa đá là nước từ mây rơi xuống; mây có cả giọt nước và tinh thể băng (`thoi-tiet-va-thien-tai/_topic.md` đã ghi).
 
 ## Khởi động
@@ -59,11 +61,11 @@ image.alt.en: Sandy ground with big grains and tiny green plants
 image.alt.vi: Mặt đất cát hạt to, có vài cây non nhỏ
 hint.en: Think of water hiding between grains of sand.
 hint.vi: Em nghĩ tới nước nằm ẩn giữa những hạt cát nhé.
-explanation_correct.en: Rain that soaks in becomes groundwater. It comes back up at springs.
-explanation_correct.vi: Nước mưa thấm xuống thành nước ngầm. Rồi nước ngầm trồi lên ở mạch nước.
-explanation_wrong.en: It is not gone. It becomes groundwater.
-explanation_wrong.vi: Nước không mất đi. Nước thành nước ngầm.
-> Ôn ý chính một và ba bài 5. `explanation_correct` hai câu, sáu và sáu từ EN, đứng một mình được (SK-047).
+explanation_correct.en: Rain soaks in, so it becomes groundwater.
+explanation_correct.vi: Nước mưa thấm xuống, nên thành nước ngầm.
+explanation_wrong.en: It fills gaps deep down, so it is groundwater.
+explanation_wrong.vi: Nước lấp các khe sâu dưới đất, nên là nước ngầm.
+> dựa trên bài `nuoc-ngam` ô Nước ngầm (câu chính "Deep down, water fills gaps in sand and rock. We call it groundwater.") và ô Thấm xuống (soát 09/12, chữ bài 05 mới). K13 (SK-155): giải thích có "so". Chữ cùng nghĩa, `version` giữ. Ôn ý chính hai bài 5.
 > 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("Rain that soaks into the ground is gone for good.", Sai) sang `single_choice`, giữ ý (nước thấm xuống không mất, thành nước ngầm) và `recall_from`. Ba lựa chọn ảnh chụp: nước mạch rỉ ra dưới gờ đá (bài 5, đáp án), hồ đóng băng, mặt đá liền. Hình câu hỏi đổi từ giấy cắt `explore_soak` sang ảnh mặt đất cát ô Học bài 5 (một kiểu hình với lựa chọn; app ẩn khi mọi lựa chọn có hình). Gợi ý đổi: bản cũ "Remember where a spring's water comes from." gần như trỏ thẳng ảnh đáp án (nước mạch). Chữ mới: `prompt`, `hint`, ba nhãn, hai `feedback`. Hai giải thích giữ (đã có clip). `feedback_true` cũ bỏ.
 > Ảnh trong lượt (luật ảnh 11): `q2_groundwater` (bài 5), `explore_freeze`, `q1_bedrock` không hiện ở câu nào khác của bài này (`explore_freeze` trước ở câu q5 cũ, nay q5 là `arrange_board`).
 
@@ -77,8 +79,8 @@ image.alt.vi: Nước mạch rỉ ra dưới tảng đá, chảy vào vũng nư�
 
 #### option w1_ice
 correct: false
-feedback.en: Underground, rainwater stays liquid. It does not freeze.
-feedback.vi: Dưới lòng đất, nước mưa vẫn ở thể lỏng, không đóng băng.
+feedback.en: Water fills gaps deep down. It is not ice.
+feedback.vi: Nước lấp các khe sâu dưới đất. Đó không phải băng.
 label.en: ice
 label.vi: băng
 image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter
@@ -87,8 +89,8 @@ image.alt.vi: Mặt hồ đóng băng giữa mùa đông
 
 #### option w1_rock
 correct: false
-feedback.en: Water fills gaps in sand and rock. It stays water.
-feedback.vi: Nước lấp kẽ trong cát và đá. Nước vẫn là nước.
+feedback.en: Water fills gaps in rock. It does not become rock.
+feedback.vi: Nước lấp các khe trong đá. Nước không biến thành đá.
 label.en: rock
 label.vi: đá
 image.brief: Dùng lại hình `q1_bedrock` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): bedrock surface close up solid rock
@@ -108,15 +110,15 @@ image.brief: Dùng lại hình `tray_peak_cloud` ở bài `nuoc-doi-dang/bang-o-
 image.alt.en: White clouds wrapping a rocky mountain top
 image.alt.vi: Mây trắng quấn quanh đỉnh núi đá
 answer: true
-hint.en: Think what happens to vapour when it meets cold.
-hint.vi: Em nghĩ xem hơi nước gặp lạnh thì ra sao nhé.
-explanation_correct.en: Yes! Up high, water vapour condenses into tiny drops.
-explanation_correct.vi: Đúng rồi! Trên cao, hơi nước ngưng tụ thành giọt nước nhỏ.
-explanation_wrong.en: Clouds are tiny drops. They come from water vapour.
-explanation_wrong.vi: Mây là giọt nước nhỏ. Mây sinh ra từ hơi nước.
-feedback_false.en: Clouds are not smoke. They are tiny water drops.
-feedback_false.vi: Mây không phải khói. Mây là những giọt nước nhỏ.
-> Câu gần chữ ý chính ba #9 bài 6 ("Clouds and fog are tiny droplets made from water vapour."). "invisible" là từ `core` #9 bài 2. Lần đầu "hơi nước" trong bài, đi kèm "không nhìn thấy được" (SK-068 mục B luật 5). `feedback_false` nhắc quan niệm `clouds_are_smoke` của #5 (không gắn key).
+hint.en: Think how clouds are made up high.
+hint.vi: Em nghĩ xem mây được tạo ra thế nào trên cao nhé.
+explanation_correct.en: Yes! Vapour cools up high, so it condenses into drops.
+explanation_correct.vi: Đúng rồi! Hơi nước lạnh đi trên cao, nên ngưng tụ thành giọt nước.
+explanation_wrong.en: Vapour condenses into drops, so clouds are tiny drops.
+explanation_wrong.vi: Hơi nước ngưng tụ thành giọt, nên mây là những giọt nước nhỏ.
+feedback_false.en: Vapour condenses, so clouds are tiny drops of water.
+feedback_false.vi: Hơi nước ngưng tụ, nên mây là những giọt nước nhỏ.
+> dựa trên *Nước đổi dạng* bài 06 (ý chính "Clouds and fog are made of tiny drops of water."; ô Condensing: "Water vapour meets something cold and turns into drops. We say it condenses.", soát 09/12 còn đúng chữ). K10, K13 (SK-155): bỏ chữ "smoke" khỏi `feedback_false` (không ô nào nói); giải thích có "so". Chữ cùng nghĩa, `version` giữ. Câu gần chữ ý chính ba #9 bài 6 ("Clouds and fog are tiny droplets made from water vapour."). "invisible" là từ `core` #9 bài 2. Lần đầu "hơi nước" trong bài, đi kèm "không nhìn thấy được" (SK-068 mục B luật 5). `feedback_false` nhắc quan niệm `clouds_are_smoke` của #5 (không gắn key).
 
 ### w3
 id: 490978cd-b709-463c-ab22-2de9161e500c
@@ -133,28 +135,31 @@ image.alt.vi: Màn mưa xám rơi từ mây đen xuống núi
 answer: true
 hint.en: Think of water always running downhill.
 hint.vi: Em nghĩ tới nước luôn chảy từ cao xuống thấp nhé.
-explanation_correct.en: Yes! Rivers carry mountain rain far away, to the sea.
-explanation_correct.vi: Đúng rồi! Sông mang nước mưa trên núi đi rất xa, ra tới biển.
-explanation_wrong.en: Mountain rain runs into rivers and travels far.
-explanation_wrong.vi: Mưa trên núi chảy xuống sông và đi rất xa.
+explanation_correct.en: Yes! Rain runs into rivers, so it travels far.
+explanation_correct.vi: Đúng rồi! Nước mưa chảy vào sông, nên đi được rất xa.
+explanation_wrong.en: Mountain rain runs into rivers, so it travels far.
+explanation_wrong.vi: Mưa trên núi chảy vào sông, nên đi rất xa.
+> dựa trên *Thời tiết và thiên tai* bài 04 ô Rain far away ("Rain in the mountains runs down rivers to other places."; "the river carries it far, like a pipe", soát 09/12). K13 (SK-155). Gợi ý "water always running downhill" khớp ô Hơi nước và giọt nước ví dụ hai bài này ("rivers run downhill"). `version` giữ.
 feedback_false.en: Mountain rain gathers in streams, then joins rivers.
 feedback_false.vi: Mưa trên núi gom vào suối, rồi chảy ra sông.
 > Câu đúng chữ câu chính ô `explore_far_rain` *Lũ lụt và hạn hán*. Không nói lũ (`flood_only_where_it_rains` thuộc bài đó). Hình là ảnh ô `explore_clouds` của bài này (ảnh chụp), không dùng hình vẽ nét cũ `explore_far_rain` của #5 (Quy ước hình #9 mục 3: không dùng lại hình vẽ nét cũ).
 
 ## Học
 
-> Năm ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, ô cuối là ba thể của nước trên đường đi (Oak ý năm):
+> Câu hỏi trục: Where does rain come from, and where does it go? · Mưa từ đâu tới, và nước mưa đi đâu?
+> SK-155 (09/12): **đổi thứ tự ô** thành Hơi nước và giọt nước · Bay hơi · Mây và mưa · Ba thể · Vòng tuần hoàn của nước. Ô cuối trả lời trục (K5): nước mưa từng bay hơi từ biển, hồ, đất; mưa rơi, sông và nước ngầm đưa nước về biển, rồi lại bay hơi. Ô đầu hỏi ở ví dụ ba. Mọi ô còn tối đa ba ví dụ (K15). Các gạch đầu dòng ngay dưới tả bản SK-068; chỗ nào lệch (số ví dụ, thứ tự ô) thì theo dòng này và theo chữ trong từng ô.
+> Năm ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, ô cuối là ba thể của nước trên đường đi (Oak ý năm; nay đứng trước ô Vòng tuần hoàn):
 > - Hơi nước và giọt nước (ô nhắc lại): câu chính nhắc #9 bài 5, 6 (bay hơi, ngưng tụ); ví dụ một nhắc "hơi nước không nhìn thấy được" (#9 bài 5); ví dụ hai nhắc #9 bài 7 (băng tuyết trên núi cao); ví dụ ba nhắc bài 1 (sông chảy ra biển); ví dụ bốn nhắc bài 5 (thấm thành nước ngầm). Mỗi ý một câu.
-> - Bay hơi (ý chính một): khung một của chuỗi giấy cắt (Mặt Trời, mặt nước lấp lánh; không làn khói). Ví dụ hai là "mặt đất ướt" (Oak ý một); ví dụ bốn là "ngày lạnh vẫn bay hơi" (Oak ý sáu).
+> - Bay hơi (ý chính một): khung một của chuỗi giấy cắt (Mặt Trời, mặt nước lấp lánh; không làn khói). Ví dụ một là "ngày lạnh vẫn bay hơi" (Oak ý sáu, vòng 2); ví dụ hai là "mặt đất ướt" (Oak ý một).
 > - Mây và mưa (ý chính hai): ảnh màn mưa rơi từ mây xuống núi (luật ảnh 9: thấy rõ mưa). Ví dụ ba, bốn: tuyết, mưa đá cũng là nước từ mây (Oak ý ba; Quyết định 6).
-> - Vòng tuần hoàn của nước (ý chính ba): **cảnh toàn giấy cắt có dải giấy khép kín, không đầu mũi tên** (Quyết định 7), gọi tên lần đầu. Ví dụ hai "không có nước mới, không mất đi" (Oak ý bốn); ví dụ bốn "nóng hay lạnh đều chạy" (Oak ý sáu).
+> - Vòng tuần hoàn của nước (ý chính ba): **cảnh toàn giấy cắt có dải giấy khép kín, không đầu mũi tên** (Quyết định 7), gọi tên lần đầu. Ví dụ hai "không có nước mới, không mất đi" (Oak ý bốn).
 > - Ba thể (Oak ý năm): ảnh hồ núi, đỉnh tuyết, mây cùng một khung; ví dụ một tới ba gọi tên ba thể; ví dụ bốn đặt sông Mê Kông cạnh sông Hằng (G5).
-> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay): ý một ghép ô Evaporating (evaporat, sun, water, sea, river, lak, land, from = tám; ô Vapour and drops chỉ hai: water, evaporat); ý hai ghép ô Clouds and rain (cold, air, high, vapour, condens, cloud, rain, snow, fall = chín; ô đứng thứ hai là Evaporating, không từ nào chung); ý ba ghép ô The water cycle (water, cycl, flow, back, sea, then, evaporat, again, goe, round, forever = mười một; ô đứng thứ ba là Clouds and rain, không từ nào chung). Ô Vapour and drops chung với ý hai hai từ (vapour, condens), với ý ba ba từ (water, evaporat, then); ô Evaporating chung với ý ba ba từ (water, sea, evaporat): đều thấp hơn ô đúng. Ô Three forms chung với mỗi ý nhiều nhất một từ (water).
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, SK-155): ý một ghép ô Evaporating (sun, evaporat, water, sea, river, lak, land, from, the = chín, câu chính trùng nguyên; ô Vapour and drops hai: water, evaporat); ý hai ghép ô Clouds and rain (up, high, water, vapour, cool, condens, cloud, rain = tám; ô đứng thứ hai là Vapour and drops, ba: water, vapour, condens); ý ba ghép ô The water cycle (water, flow, back, sea, then, evaporat, again, we, call, this, the, cycl = mười hai; ô đứng thứ hai là Evaporating, ba: water, sea, evaporat; ô Three forms một: water). Dòng gần "yếu" nhất: ý hai, ô thứ hai ba điểm so với tám (hơn năm).
 
 ### explore
 id: b7ffa5a7-2460-4dd0-91af-f0a83666584c
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -170,13 +175,11 @@ image.alt.en: Dew drops on blades of grass
 image.alt.vi: Giọt sương đọng trên những ngọn cỏ
 examples.1.en: water vapour is a gas we cannot see
 examples.1.vi: hơi nước là chất khí, không nhìn thấy được
-examples.2.en: high mountains keep snow and ice all year
-examples.2.vi: núi rất cao có băng và tuyết quanh năm
-examples.3.en: rivers run downhill, all the way to the sea
-examples.3.vi: sông chảy từ cao xuống thấp, ra tới biển
-examples.4.en: some rain soaks down and becomes groundwater
-examples.4.vi: một phần nước mưa thấm xuống thành nước ngầm
-> Câu chính ghép ý chính một #9 bài 5 và ý chính một #9 bài 6. Ví dụ một đúng chữ ví dụ một ô Bay hơi #9 bài 5; ví dụ hai nhắc ý chính một #9 bài 7; ví dụ ba nhắc bài 1 (chữ của bài 1 do biên tập viên bài 1–4 chốt; ý "nước sông chảy từ cao xuống thấp, ra biển" theo SK-068 mục B); ví dụ bốn nhắc bài 5. Không dạy lại.
+examples.2.en: rivers run downhill, all the way to the sea
+examples.2.vi: sông chảy từ cao xuống thấp, ra tới biển
+examples.3.en: where does rain come from, and where does it go?
+examples.3.vi: vậy mưa từ đâu tới, và nước mưa đi đâu?
+> K5, K15 (SK-155): ba ví dụ (trước bốn); ví dụ ba là câu hỏi dẫn vào trục. Câu chính ghép ý chính một #9 bài 5 và ý chính một #9 bài 6 (chữ #9 soát 09/12: "evaporate", "water vapour", "condenses" còn đúng). Ví dụ một đúng chữ #9 bài 5 ("hơi nước không nhìn thấy được"); ví dụ hai nhắc bài 1 (ý "nước sông chảy từ cao xuống thấp, ra biển"; G sửa chữ bài 1 thì soát lại câu này). Bỏ ví dụ "núi cao có tuyết quanh năm" (#9 bài 7; ý này còn ở q3 qua ô Ba thể ví dụ ba) và "thấm thành nước ngầm" (bài 5; còn ở w1 và ô Vòng tuần hoàn ví dụ một). Không dạy lại.
 > Ảnh `tray_dew_grass` là ảnh kệ Chơi #9 bài 6 (không phải ảnh ô Học), giọt sương là nước ngưng tụ thấy được.
 
 #### group explore_evaporate
@@ -188,56 +191,32 @@ sentence.vi: Nắng làm nước ở biển, sông, hồ và mặt đất bay h�
 image.brief: [hình vẽ] Giấy cắt style E (SK-068), khung một của chuỗi bốn khung cùng cảnh với ô `explore_cycle` (như mẫu `mau.vong-tuan-hoan-1-bay-hoi.jpg`, vẽ lại khổ 1024 vuông cho ô Học; cùng biển bên trái, bờ đất có dòng sông, núi phủ tuyết phía sau; thêm một hồ nhỏ, một vũng nước trên đất nếu vừa): khung này giữ sáng Mặt Trời tròn vàng hoe và mặt biển, mặt hồ, mặt sông, một vũng nước trên đất, mỗi mặt nước có vài vệt giấy sáng lấp lánh; mây, núi tô nhạt. **Không vẽ làn khói, làn trắng bốc lên** (hơi nước không nhìn thấy; SK-067 Quyết định 5). 1024 vuông, chủ thể trong khung dọc 0,8 tới 0,89 trên 1. Không mũi tên, không chữ, không số, không nét viền. Từ `evaporate` dùng lại.
 image.alt.en: Sun shining on the sea, a lake and wet land
 image.alt.vi: Mặt Trời chiếu xuống biển, hồ và mặt đất ướt
-examples.1.en: water leaves every sea and lake as vapour
-examples.1.vi: nước rời biển, rời hồ thành hơi nước
-examples.2.en: wet ground and puddles evaporate too
-examples.2.vi: mặt đất ướt và vũng nước cũng bay hơi
+examples.1.en: on a cold day, water still evaporates, just more slowly
+examples.1.vi: ngày lạnh, nước vẫn bay hơi, chỉ là chậm hơn
+examples.2.en: wet ground, small puddles, bigger ponds, huge lakes: all evaporate
+examples.2.vi: mặt đất ướt, vũng nước nhỏ, ao to hơn, hồ rất lớn: tất cả đều bay hơi
 examples.3.en: the vapour rises high into the sky
 examples.3.vi: hơi nước bốc lên cao trên trời
-examples.4.en: on cold days, water still evaporates, just slowly
-examples.4.vi: ngày lạnh, nước vẫn bay hơi, chỉ chậm hơn
-> Ví dụ hai: Oak ý một (cả mặt đất). Ví dụ bốn: Oak ý sáu và lesson 15 (bay hơi ở mọi nhiệt độ), nối ví dụ bốn ô Nhanh hơn #9 bài 5; nền cho câu q5.
+> K15 (SK-155): ba ví dụ (trước bốn). Vòng 2 (09/12): **ví dụ một trả lại ý sáu Oak** ("on a cold day, water still evaporates, just more slowly"; thay ví dụ lặp câu chính; `explore` giữ `version` 2); bài 7 câu w1 hỏi lại ý này. Ví dụ hai: Oak ý một (cả mặt đất) và nói cỡ vũng nhỏ, ao to hơn, hồ rất lớn, nền cho q5 (K10). [CẦN KIỂM] Nước vẫn bay hơi khi lạnh, chậm hơn khi nóng (USGS, "Evaporation and the Water Cycle").
 > Khung này vẽ vì "nước bay hơi khắp nơi" không chụp được trong một khung; cùng bộ mảnh với ô `explore_cycle` và bốn thẻ câu q4.
 
 #### group explore_clouds
 label.en: Clouds and rain
 label.vi: Mây và mưa
 color: cham
-sentence.en: In the cold air up high, vapour condenses into clouds. Rain and snow fall.
-sentence.vi: Lên cao trời lạnh, hơi nước ngưng tụ thành mây. Mưa và tuyết rơi xuống.
+sentence.en: Up high, water vapour cools and condenses into clouds.
+sentence.vi: Trên cao, hơi nước lạnh đi và ngưng tụ thành mây.
 image.brief: [ảnh] Một màn mưa xám rơi từ mây đen xuống sườn một dãy núi, thấy rõ dải mưa nối đáy mây với núi (luật ảnh 9: thấy rõ mưa); chụp từ xa (designer đã chọn `Rain over the Wrangell Mountains (40029449241).jpg`, phạm vi công cộng, NPS Alaska); không người, nhà, đường, cột điện, cầu, chữ; không mưa có nhà gỗ làm chủ thể (bài học SK-067). Câu w3 và hình câu q6 dùng lại. Từ khoá tìm ảnh (EN): rain shaft falling from cloud over mountains
 image.alt.en: Grey rain falling from dark clouds onto mountains
 image.alt.vi: Màn mưa xám rơi từ mây đen xuống núi
-examples.1.en: rising vapour cools and turns into cloud drops
-examples.1.vi: hơi nước bốc lên, lạnh đi, thành giọt nước trong mây
-examples.2.en: when the drops grow big, they fall as rain
-examples.2.vi: giọt nước lớn dần thì rơi xuống thành mưa
-examples.3.en: in very cold air, snow falls instead
-examples.3.vi: không khí rất lạnh thì tuyết rơi thay cho mưa
-examples.4.en: storm clouds can drop hail, little balls of ice
-examples.4.vi: mây giông có khi rơi xuống mưa đá, là những viên băng nhỏ
-> Ví dụ một: Oak ý hai (lên cao, lạnh đi, ngưng tụ). Ví dụ hai nhắc ví dụ bốn ô Mây và sương mù #9 bài 6. Ví dụ ba, bốn: Oak ý ba, mưa không phải thứ duy nhất từ mây rơi xuống (Quyết định 6, không dạy chữ "precipitation"). Ví dụ bốn nhắc *Giông, sấm và sét* (ô `explore_ice`).
+examples.1.en: the tiny drops in a cloud grow bigger
+examples.1.vi: những giọt nước nhỏ trong mây lớn dần
+examples.2.en: big drops fall as rain, or as snow if cold
+examples.2.vi: giọt lớn rơi xuống thành mưa, hoặc thành tuyết nếu lạnh
+examples.3.en: storm clouds can drop hail, balls of ice
+examples.3.vi: mây giông có khi rơi mưa đá, là những viên băng
+> K1, K15 (SK-155): câu chính chỉ một sự kiện (ngưng tụ thành mây; trước có thêm "mưa và tuyết rơi"); "mưa, tuyết rơi" chuyển xuống ví dụ hai và câu hai của ý chính hai. Ba ví dụ (trước bốn). Ví dụ một: giọt nước trong mây (nền cho thẻ "giọt nước" ở q5) và nhắc ô Mây và sương mù #9 bài 6. Ví dụ hai, ba: Oak ý ba, mưa không phải thứ duy nhất từ mây rơi xuống (Quyết định 6, không dạy chữ "precipitation"). Ví dụ ba nhắc *Giông, sấm và sét*. Nền cho q1: mưa, tuyết, mưa đá đều rơi từ mây.
 > [CẦN KIỂM] Giọt nước trong mây va nhau, lớn dần, đủ nặng thì rơi thành mưa; mây đủ lạnh thì tinh thể băng lớn lên thành tuyết; mưa đá hình thành trong mây giông (NOAA SciJinks, "How do clouds form?", "What is hail?"; USGS "Precipitation and the Water Cycle").
-
-#### group explore_cycle
-label.en: The water cycle
-label.vi: Vòng tuần hoàn của nước
-color: gi_dong
-sentence.en: Water flows back to the sea, then evaporates again. It goes round forever.
-sentence.vi: Nước chảy về biển, rồi lại bay hơi. Nước cứ đi vòng mãi.
-image.brief: [hình vẽ] Giấy cắt style E (SK-068), cảnh toàn của bài = mẫu `mau.vong-tuan-hoan.jpg` (bản đã sửa dải sau duyệt 24/11, "Ghi chú designer" của ticket): biển bên trái, bờ đất có hồ nhỏ, một dòng sông từ chân núi chảy ra biển, núi phủ tuyết phía sau, mây trên núi đang đổ mưa (vệt giấy xám) và tuyết (chấm trắng), Mặt Trời tròn vàng hoe; một **dải giấy mảnh màu kem khép kín** vòng qua mặt biển, lên mây, xuống núi, theo sông về biển, **không đầu mũi tên** (như dải quỹ đạo SK-065); mọi chặng sáng đều nhau. Không làn khói cho hơi nước, không mũi tên, không chữ, không số, không nét viền, không người, nhà, thuyền. 1024 vuông, chủ thể trong khung dọc 0,8 tới 0,89 trên 1. Từ `water_cycle` dùng lại (cắt riêng bản 4:3).
-image.alt.en: Sea, clouds, snowy mountains and a river in one loop
-image.alt.vi: Biển, mây, núi tuyết và dòng sông nối thành một vòng
-examples.1.en: rivers and groundwater carry water back to the sea
-examples.1.vi: sông và nước ngầm đưa nước về lại biển
-examples.2.en: no new water is made, and none is lost
-examples.2.vi: không có nước mới sinh ra, cũng không có nước mất đi
-examples.3.en: the same water keeps going round, again and again
-examples.3.vi: vẫn là chừng ấy nước, cứ đi vòng hết lần này tới lần khác
-examples.4.en: it never stops, in hot or cold weather
-examples.4.vi: vòng này không bao giờ dừng, dù trời nóng hay lạnh
-> **Chỗ gọi tên "vòng tuần hoàn của nước" lần đầu trong chủ đề** (Quyết định 5). Ví dụ một: Oak ý bốn (chảy về sông, thấm xuống đất, ra biển; nối bài 5). Ví dụ hai, ba: Oak ý bốn (không có nước mới, không mất đi); nền cho câu q6. Ví dụ bốn: Oak ý sáu; nền cho câu q5.
-> Ô không có ảnh chụp vì vòng tuần hoàn là sơ đồ không chụp được trong một khung (SK-068 mục E). Dải giấy khép kín không có điểm đầu, nên câu q4 cố định chỗ bắt đầu ở `prompt` (Quyết định 7). Designer thấy cảnh không đọc được nếu thiếu mũi tên thì ghi lệch vào ticket kèm ảnh, PM quyết; không tự thêm mũi tên.
 
 #### group explore_three
 label.en: Three forms
@@ -248,17 +227,34 @@ sentence.vi: Trên đường đi, nước ở thể lỏng, thể khí, hay th�
 image.brief: [ảnh] Một hồ nước xanh dưới những đỉnh núi nhọn phủ tuyết, mây trắng, cả ba trong cùng một khung (designer đã chọn Torres del Paine, Chi-lê: `A view towards Torres Del Paine.jpg`, CC BY 2.0, Winky); không người, thuyền, nhà, đường, cầu, lều, chữ. Thẻ `q2_cycle` dùng lại. Từ khoá tìm ảnh (EN): mountain lake snowy peaks clouds
 image.alt.en: A blue lake below snowy, jagged peaks and white clouds
 image.alt.vi: Hồ xanh dưới những đỉnh núi nhọn phủ tuyết và mây trắng
-examples.1.en: liquid in seas, rivers, rain and clouds
-examples.1.vi: thể lỏng: biển, sông, nước mưa và giọt nước trong mây
+examples.1.en: liquid in seas, streams, rain and clouds
+examples.1.vi: thể lỏng: biển, suối, nước mưa và giọt nước trong mây
 examples.2.en: gas as water vapour, which we cannot see
 examples.2.vi: thể khí: hơi nước, mà ta không nhìn thấy được
-examples.3.en: solid as ice, snow and hail
-examples.3.vi: thể rắn: băng, tuyết và mưa đá
-examples.4.en: melting snow feeds rivers like the Mekong and Ganges
-examples.4.vi: tuyết tan nuôi những con sông như sông Mê Kông, sông Hằng
-> Oak ý năm (nước ở cả ba thể trên đường đi). Tên ba thể theo `nuoc-doi-dang/_topic.md` mục Tên gọi ("vật rắn, chất lỏng, chất khí"; ở đây nói "thể rắn, thể lỏng, thể khí" như tên bài 1 #9). Ví dụ bốn đặt sông Mê Kông cạnh sông Hằng (G5), nối #9 bài 7 (băng tan chảy thành suối) và bài 1.
+examples.3.en: solid as ice, snow, hail and glaciers
+examples.3.vi: thể rắn: băng, tuyết, mưa đá và sông băng
+> K10, K15 (SK-155): **ô chuyển lên trước ô Vòng tuần hoàn** (để ô cuối trả lời trục); ba ví dụ (trước bốn); ví dụ ba thêm "sông băng" cho lựa chọn q3 (glacier; #9 bài 7 đã dạy), bỏ ví dụ Mê Kông, Hằng (không câu nào dựa vào; hai tên sông không còn ở bài). Oak ý năm (nước ở cả ba thể trên đường đi). Tên ba thể theo `nuoc-doi-dang/_topic.md` mục Tên gọi (nói "thể rắn, thể lỏng, thể khí" như tên bài 1 #9). Ví dụ một "mây" là giọt nước (thể lỏng); hơi nước ở ví dụ hai luôn kèm "không nhìn thấy được".
 > Ảnh hồ núi: hồ (lỏng), đỉnh tuyết (rắn), mây (giọt nước); hơi nước có trong không khí mà không thấy (ví dụ hai).
-> [CẦN KIỂM] Mây gồm giọt nước và tinh thể băng (ví dụ một nói giọt nước trong mây là thể lỏng; chữ cho trẻ không nói tinh thể băng trong mây). Sông Mê Kông, sông Hằng nhận một phần nước từ tuyết và băng tan trên cao nguyên Tây Tạng và dãy Hi-ma-lay-a (USGS không có; người duyệt tra NASA Earth Observatory hay nguồn chuyên môn). Chữ cho trẻ nói "nuôi", không đưa phần trăm.
+> [CẦN KIỂM] Mây gồm giọt nước và tinh thể băng (ví dụ một nói giọt nước trong mây là thể lỏng; chữ cho trẻ không nói tinh thể băng trong mây).
+
+#### group explore_cycle
+label.en: The water cycle
+label.vi: Vòng tuần hoàn của nước
+color: gi_dong
+sentence.en: Water flows back to the sea, then evaporates again. We call this the water cycle.
+sentence.vi: Nước chảy về biển, rồi lại bay hơi. Ta gọi cả vòng này là vòng tuần hoàn của nước.
+image.brief: [hình vẽ] Giấy cắt style E (SK-068), cảnh toàn của bài = mẫu `mau.vong-tuan-hoan.jpg` (bản đã sửa dải sau duyệt 24/11, "Ghi chú designer" của ticket): biển bên trái, bờ đất có hồ nhỏ, một dòng sông từ chân núi chảy ra biển, núi phủ tuyết phía sau, mây trên núi đang đổ mưa (vệt giấy xám) và tuyết (chấm trắng), Mặt Trời tròn vàng hoe; một **dải giấy mảnh màu kem khép kín** vòng qua mặt biển, lên mây, xuống núi, theo sông về biển, **không đầu mũi tên** (như dải quỹ đạo SK-065); mọi chặng sáng đều nhau. Không làn khói cho hơi nước, không mũi tên, không chữ, không số, không nét viền, không người, nhà, thuyền. 1024 vuông, chủ thể trong khung dọc 0,8 tới 0,89 trên 1. Từ `water_cycle` dùng lại (cắt riêng bản 4:3).
+image.alt.en: Sea, clouds, snowy mountains and a river in one loop
+image.alt.vi: Biển, mây, núi tuyết và dòng sông nối thành một vòng
+examples.1.en: rivers and groundwater carry water back to the sea
+examples.1.vi: sông và nước ngầm đưa nước về lại biển
+examples.2.en: no new water is made, and none is lost
+examples.2.vi: không có nước mới sinh ra, cũng không có nước mất đi
+> **Ô cuối, trả lời trục** (K5), và **chỗ gọi tên "vòng tuần hoàn của nước" lần đầu trong chủ đề** (Quyết định 5; K3, K8: tả vòng trước, tên sau). SK-155: ba ví dụ (trước bốn); bỏ ví dụ ba "cùng chừng ấy nước đi vòng" (gộp vào ví dụ hai) và ví dụ bốn "nóng hay lạnh đều chạy" (Oak ý sáu, xem ô Bay hơi). Ví dụ một: Oak ý bốn (chảy về sông, thấm xuống đất, ra biển; nối bài 5; nền cho q4 thẻ sông). Ví dụ hai: Oak ý bốn (không có nước mới, không mất đi); nền cho q6.
+examples.3.en: it goes round and round, like laps
+examples.3.vi: nước đi vòng mãi, như chạy vòng quanh sân
+> K4 (SK-155): so sánh "như chạy vòng quanh sân" (một vòng khép kín, hết vòng này tới vòng khác). [CẦN KIỂM] So sánh đúng ở điểm được so (đi hết vòng lại bắt đầu lại); không nói nước có "đích" hay "người chạy".
+> Ô không có ảnh chụp vì vòng tuần hoàn là sơ đồ không chụp được trong một khung (SK-068 mục E). Dải giấy khép kín không có điểm đầu, nên câu q4 cố định chỗ bắt đầu ở `prompt` (Quyết định 7). Designer thấy cảnh không đọc được nếu thiếu mũi tên thì ghi lệch vào ticket kèm ảnh, PM quyết; không tự thêm mũi tên.
 
 ### new_words
 id: 753b782b-6298-4a7e-bab7-9922199c16b6
@@ -368,16 +364,16 @@ image.alt.en: A calm lake with trees
 image.alt.vi: Hồ nước có hàng cây
 hint.en: Look up when the rain begins.
 hint.vi: Em nhìn lên trời lúc trời bắt đầu mưa nhé.
-explanation_correct.en: Yes! All three are water falling from clouds.
-explanation_correct.vi: Đúng rồi! Cả ba đều là nước từ mây rơi xuống.
-explanation_wrong.en: The answer is clouds. Rain, snow and hail fall from them.
-explanation_wrong.vi: Đáp án là mây. Mưa, tuyết và mưa đá rơi xuống từ mây.
-> DOK 1: nhớ lại ý chính hai và ví dụ ba, bốn ô Mây và mưa (Oak ý ba). Ba ảnh chụp. Lựa chọn sai "đỉnh núi" là bẫy có chủ ý (tuyết nằm trên núi nhưng rơi từ mây). Hình câu hỏi (hồ lặng) không phải lựa chọn nào; app ẩn hình này.
+explanation_correct.en: Yes! Clouds hold the drops, so all three fall from them.
+explanation_correct.vi: Đúng rồi! Mây chứa các giọt nước, nên cả ba đều rơi từ mây.
+explanation_wrong.en: It is clouds, because the drops grow big up there.
+explanation_wrong.vi: Là mây, vì giọt nước lớn dần ở trên đó.
+> dựa trên ô Mây và mưa (ví dụ một, hai, ba). K13 (SK-155): giải thích có "so", "because". DOK 1: nhớ lại ý chính hai và ví dụ hai, ba ô Mây và mưa (Oak ý ba). Ba ảnh chụp. Lựa chọn sai "đỉnh núi" là bẫy có chủ ý (tuyết nằm trên núi nhưng rơi từ mây). Hình câu hỏi (hồ lặng) không phải lựa chọn nào; app ẩn hình này.
 
 #### option q1_peaks
 correct: false
-feedback.en: Snow lands on mountains, but it falls from clouds.
-feedback.vi: Tuyết phủ trên núi, nhưng tuyết rơi xuống từ mây.
+feedback.en: Snow falls from clouds. It may pile up on mountains.
+feedback.vi: Tuyết rơi từ mây xuống. Tuyết có thể phủ trắng đỉnh núi.
 label.en: mountain tops
 label.vi: đỉnh núi
 image.brief: Dùng lại hình `q1_peaks` ở bài `song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc` (núi Denali, phạm vi công cộng, NPS; cắt 5:2 bỏ đám mây nhỏ vì câu này có lựa chọn "mây"; designer sửa theo tester vòng 2, 25/11, thay ảnh `explore_all_year` của *Nước đổi dạng* vì khung cắt chỉ còn một bông hoa tím nhoè). Từ khoá tìm ảnh (EN): snowy icy mountain peaks clear sky
@@ -394,8 +390,8 @@ image.alt.vi: Mây trắng và mây xám trên cánh đồng
 
 #### option q1_sea
 correct: false
-feedback.en: The sea is down low. Rain falls from up high.
-feedback.vi: Biển ở dưới thấp. Mưa rơi từ trên cao xuống.
+feedback.en: Water leaves the sea as vapour. Rain falls from clouds.
+feedback.vi: Nước rời biển thành hơi nước. Mưa rơi xuống từ mây.
 label.en: the sea
 label.vi: biển
 image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
@@ -417,17 +413,18 @@ sentence.vi: Từ biển lên trời rồi trở về, đó là {1}.
 answers: q2_cycle
 hint.en: Think of water going round and round.
 hint.vi: Em nghĩ tới nước cứ đi vòng mãi nhé.
-explanation_correct.en: The water cycle carries water round and round.
-explanation_correct.vi: Vòng tuần hoàn đưa nước đi vòng mãi.
-explanation_wrong.en: Sea to sky and back again is the water cycle.
-explanation_wrong.vi: Từ biển lên trời rồi trở về là vòng tuần hoàn của nước.
+explanation_correct.en: It goes round and round, so it is a cycle.
+explanation_correct.vi: Nước đi vòng mãi, nên đó là vòng tuần hoàn của nước.
+explanation_wrong.en: Water goes round, so we call it the water cycle.
+explanation_wrong.vi: Nước đi hết một vòng, nên ta gọi là vòng tuần hoàn của nước.
+> dựa trên ô Vòng tuần hoàn của nước (câu chính, ví dụ ba). K13 (SK-155): giải thích có "so". Câu hỏi không chứa "water" hay "cycle"; hai giải thích đọc sau khi bé đã chọn.
 > Câu Từ mới (SK-047): ô trống là từ core `water_cycle`. Câu không chứa "water" hay "cycle". Ba thẻ cùng là danh từ chỉ một hiện tượng hay một nơi có nước (cầu vồng, vòng tuần hoàn, cửa sông); "river mouth" là từ `extra` bài 1. Ba thẻ và hình câu hỏi là ảnh chụp. Hình câu hỏi trùng hình câu q1 (cả hai bị app ẩn vì mọi lựa chọn có hình; không tính là hiện hai lần, luật ảnh 11).
 
 #### bank q2_rainbow
 label.en: rainbow
 label.vi: cầu vồng
-feedback.en: A rainbow is sunlight shining through raindrops.
-feedback.vi: Cầu vồng là ánh nắng chiếu qua giọt mưa.
+feedback.en: Water goes round and round. A rainbow does not.
+feedback.vi: Nước đi vòng mãi. Cầu vồng thì không.
 image.brief: Dùng lại hình `rainbow_card` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): rainbow field; rainbow over rice field; rainbow countryside
 image.alt.en: A rainbow over the fields
 image.alt.vi: Cầu vồng trên cánh đồng
@@ -442,8 +439,8 @@ image.alt.vi: Hồ xanh dưới những đỉnh núi nhọn phủ tuyết và m�
 #### bank q2_mouth
 label.en: river mouth
 label.vi: cửa sông
-feedback.en: A river mouth is where a river meets the sea.
-feedback.vi: Cửa sông là nơi sông gặp biển.
+feedback.en: A river mouth is one stop on the trip.
+feedback.vi: Cửa sông chỉ là một chặng trên đường đi.
 image.brief: Dùng lại hình `explore_water` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river mouth sea aerial
 image.alt.en: A river flowing into the sea
 image.alt.vi: Dòng sông chảy ra biển
@@ -462,10 +459,11 @@ image.alt.en: White clouds wrapping a rocky mountain top
 image.alt.vi: Mây trắng quấn quanh đỉnh núi đá
 hint.en: Look for water that is hard and cold.
 hint.vi: Em tìm nước đang cứng và lạnh nhé.
-explanation_correct.en: Hail, snow and glaciers are all frozen water.
-explanation_correct.vi: Mưa đá, tuyết và sông băng đều là nước đã đóng băng.
-explanation_wrong.en: Hail, snow and glacier ice are water as a solid.
-explanation_wrong.vi: Mưa đá, tuyết và băng của sông băng là nước ở thể rắn.
+explanation_correct.en: Hail, snow and glaciers are ice, so they are solid.
+explanation_correct.vi: Mưa đá, tuyết và sông băng là băng, nên ở thể rắn.
+explanation_wrong.en: Ice is solid, so hail, snow and glaciers all count.
+explanation_wrong.vi: Băng ở thể rắn, nên mưa đá, tuyết và sông băng đều đúng.
+> dựa trên ô Ba thể (ví dụ một "streams, rain", ví dụ ba "ice, snow, hail and glaciers") và ô Mây và mưa (ví dụ hai, ba). K10, K13 (SK-155): "stream", "rain" nay có chữ trong ô; giải thích có "so".
 > DOK 2: phân loại năm ảnh theo thể (Oak ý năm, mẹo "đang ở thể nào"). **Ba đáp án đúng**, trông khác hẳn nhau (hạt mưa đá chụp gần trên cỏ; đồi tuyết mùa đông chụp rộng; dòng băng giữa núi đá chụp từ trên cao). Nhãn và `alt` ba đáp án đúng không có chữ "ice" chung (luật ảnh 3). Năm ảnh chụp. Hình câu hỏi (mây trên đỉnh núi) không phải lựa chọn nào; app ẩn hình này.
 > [CẦN KIỂM] Tuyết là tinh thể băng; mưa đá là viên băng; sông băng là băng (đã ghi ở #9 bài 3, 7 và *Giông, sấm và sét*).
 
@@ -526,10 +524,11 @@ image.alt.vi: Biển, núi và dòng sông dưới nắng
 answer: q4_sea, q4_cloud, q4_fall, q4_river
 hint.en: Think where the water goes after it evaporates.
 hint.vi: Em nghĩ xem nước bay hơi rồi thì đi đâu nhé.
-explanation_correct.en: Yes! Up as vapour, down as rain, back by river.
-explanation_correct.vi: Đúng rồi! Bay lên thành hơi nước, rơi xuống thành mưa, theo sông trở về.
-explanation_wrong.en: Sea, then clouds, then rain and snow, then a river.
-explanation_wrong.vi: Biển, rồi mây, rồi mưa và tuyết, rồi dòng sông.
+explanation_correct.en: It rises, so rain falls, then rivers carry it back.
+explanation_correct.vi: Nước bay lên, nên mưa rơi xuống, rồi sông đưa nước về.
+explanation_wrong.en: Vapour makes clouds, so rain comes next, then a river.
+explanation_wrong.vi: Hơi nước tạo thành mây, nên mưa đến kế tiếp, rồi tới dòng sông.
+> dựa trên ô Bay hơi, ô Mây và mưa và ô Vòng tuần hoàn của nước (ví dụ một). K13 (SK-155): giải thích có "so".
 > Bốn thẻ là bốn mẫu designer đã dựng và phiên chính duyệt 24/11: `mau.vong-tuan-hoan-1-bay-hoi.jpg` (`q4_sea`), `-2-may.jpg` (`q4_cloud`), `-3-mua-tuyet.jpg` (`q4_fall`), `-4-song-ve-bien.jpg` (`q4_river`); mỗi thẻ một đoạn dải sáng vàng hoè. Brief dưới đây tả đúng các mẫu đó. Designer vẽ lại 25/11 theo tester vòng 2: **bốn thẻ cùng một màu nền trời** (bản trước thẻ đầu `q4_sea` nền kem, chỉ điểm thẻ đầu bằng màu); thời tiết chỉ đọc qua mây mưa, Mặt Trời, mặt nước.
 > DOK 2: xếp bốn chặng của vòng (Oak mẹo "đi đâu tiếp"). **`prompt` cố định chỗ bắt đầu ở biển** (Quyết định 7), vì vòng không có điểm đầu: thẻ biển phải đứng đầu, nên chỉ có một thứ tự đúng. Chuỗi bốn khung giấy cắt cùng cảnh với ô `explore_evaporate` và `explore_cycle` (luật ảnh 4, 5), mỗi thẻ sáng một chặng. Thẻ dọc khoảng 0,72:1, vẽ riêng từng thẻ, không `same_as` tới hình ô Học (TEMPLATE luật khung 2). Hình câu hỏi bỏ dải giấy và `alt` không kể các chặng theo thứ tự (không lộ đáp án). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
@@ -571,17 +570,18 @@ prompt.en: Order these from less water to more water.
 prompt.vi: Em xếp từ ít nước đến nhiều nước nhé.
 hint.en: Think how big each one is, side by side.
 hint.vi: Em nghĩ xem mỗi nơi to cỡ nào, đặt cạnh nhau.
-explanation_correct.en: Yes! A lake holds the most water of all.
-explanation_correct.vi: Đúng rồi! Hồ chứa nhiều nước nhất.
-explanation_wrong.en: Drops, then a puddle, then a pond, then a lake.
-explanation_wrong.vi: Vài giọt nước, rồi vũng nước, rồi ao, rồi hồ.
+explanation_correct.en: A lake is biggest, so it holds the most water.
+explanation_correct.vi: Hồ to nhất, nên chứa nhiều nước nhất.
+explanation_wrong.en: Bigger places hold more water, so the lake is last.
+explanation_wrong.vi: Nơi càng to thì chứa càng nhiều nước, nên hồ đứng cuối.
+> dựa trên ô Bay hơi (ví dụ một "lake"; ví dụ hai "puddles and ponds") và ô Mây và mưa (ví dụ một "tiny drops in a cloud"): bốn thẻ đều có chữ trong ô Học; thứ tự to nhỏ bé đọc từ hình thẻ (hint "how big each one is"). K10, K13 (SK-155).
 axis.low.en: Less water
 axis.low.vi: Ít nước
 axis.high.en: More water
 axis.high.vi: Nhiều nước
 > SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): thay câu q5 `true_false` cũ ("On a freezing winter day, the water cycle stops.", Sai; Oak ý sáu) bằng `arrange_board` `axis` theo lộ trình `_topic.md` (khối 06, `q5: arrange_board/axis`), đúng mẫu canvas designer (ít → nhiều nước, bốn thẻ). Giữ khung sáu vai: câu 5 vẫn DOK 2 (so sánh, xếp theo một thang), không gắn `misconception:` (key của bài ở câu q6). Không `ticks` (không số đo): bậc vẫn 3 do Chơi `cycle` có tên mũi tên (bảng bậc SK-081).
 > `id` để trống: câu mới, khác format và đáp án (chạy `ids`). Không có `image.*` của câu (bảng là hình, dev quyết định 5). Thẻ không có `feedback` (tuỳ chọn ở câu quiz; app đọc `hint`).
-> **Oak ý sáu rời khỏi Quiz bài 6:** ý "vòng chạy cả khi trời lạnh" còn ở ví dụ bốn ô Bay hơi, ví dụ bốn ô Vòng tuần hoàn và câu w1 bài 7 (đáp án Sai, "When the weather turns cold, puddles stop evaporating."). Bảng "Sáu ý bắt buộc" ở `_topic.md` (dòng ý 6) cần PM sửa cột "Chỗ trong bài 6" (bỏ "câu q5"); content-editor không sửa bảng đó lượt này.
+> **Oak ý sáu rời khỏi Quiz bài 6:** ý "vòng chạy cả khi trời lạnh" nay ở ví dụ một ô Bay hơi (vòng 2, 09/12) và câu w1 bài 7 (đáp án Sai, "On a cold day, the water cycle stops."). Bảng "Sáu ý bắt buộc" ở `_topic.md` đã sửa khớp.
 > Ảnh trong lượt (luật ảnh 11): bốn ảnh thẻ không hiện ở câu nào khác của bài này. Ảnh `explore_freeze` của câu q5 cũ chuyển sang lựa chọn `w1_ice` (Khởi động).
 > Giữ `axis` dù `validate` cảnh báo `arrange_layout_mismatch` với `thinking_tool: feedback_loop`: lộ trình đã duyệt ở `_topic.md` (khối 06) ghi `q5: arrange_board/axis`; Chơi đã là vòng `cycle`, câu 5 tập kỹ năng khác (so sánh trên một thang).
 
@@ -652,10 +652,11 @@ hint.en: Think where the cloud drops came from before.
 hint.vi: Em nghĩ xem giọt nước trong mây trước đó từ đâu tới nhé.
 explanation_correct.en: Rain is old water that evaporated and came back down.
 explanation_correct.vi: Nước mưa là nước cũ, đã bay hơi rồi rơi trở lại.
-explanation_wrong.en: The rain once evaporated from seas, lakes or land.
-explanation_wrong.vi: Nước mưa từng bay hơi lên từ biển, hồ hay mặt đất.
-feedback_true.en: Clouds are made from water vapour, not from nothing.
-feedback_true.vi: Mây sinh ra từ hơi nước, không phải từ chỗ không có gì.
+explanation_wrong.en: It evaporated from the sea, so it is old water.
+explanation_wrong.vi: Nó từng bay hơi từ biển, nên là nước cũ.
+feedback_true.en: Clouds form from vapour, so they make no new water.
+feedback_true.vi: Mây thành hình từ hơi nước, nên mây không làm ra nước mới.
+> dựa trên ô Vòng tuần hoàn của nước (ví dụ hai "no new water is made, and none is lost"), ô Bay hơi (ví dụ một) và ô Mây và mưa (câu chính). K13 (SK-155): `explanation_wrong`, `feedback_true` có "so"; `explanation_correct` giữ chữ `correction` (miễn K13).
 > DOK 3: bắt lỗi một lời nói (vế đầu "mưa từ mây" đúng; kết luận "nước mới, từ chỗ không có gì" sai). Bé phải lần ngược vòng (mẹo Oak "nước từ đâu tới"): mây từ hơi nước, hơi nước từ biển, hồ, đất (ý chính một, hai; ví dụ hai, ba ô Vòng tuần hoàn). Lời Na hai câu, năm và sáu từ EN. Cả màn khoảng hai mươi hai từ EN.
 > `explanation_correct` đúng chữ `correction` đề xuất cho `_topic.md`, đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047). Hình là tình huống (mưa đang rơi), không phải bằng chứng. Gợi ý trỏ chỗ cần nghĩ (giọt nước trong mây), không trỏ tên ô.
 > Khác `evaporated_water_is_gone` (#9 bài 5: nước bay hơi là mất). Key này là chiều ngược lại: mưa là nước mới sinh ra.
@@ -789,6 +790,7 @@ image.alt.vi: Màn mưa rơi từ mây xuống biển
 
 ## Ghi chú cho dev
 
+- **SK-155 (09/12):** `explore` **`version` 2** (đổi thứ tự ô: Hơi nước và giọt nước · Bay hơi · Mây và mưa · Ba thể · Vòng tuần hoàn của nước; ghép ý chính vẫn ô 2, 3, 5 theo thứ tự mới là ô 2, 3, 5; ios-dev kiểm `QuizWaveOneTests` và `KeyPointPicturesTests`). Chữ đổi, ảnh giữ; không ảnh mới. Mọi câu khác giữ `version` 1 (đáp án, lựa chọn giữ). Ô Ba thể bỏ ví dụ sông Mê Kông, sông Hằng; ô Bay hơi bỏ ví dụ "ngày lạnh vẫn bay hơi" (xem câu hỏi cho pm).
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: water_cycle, evaporate, condense).
   - Chơi (SK-080, 29/11): `arrange_board` (`arrange`), `layout: cycle`, bốn ô theo chiều mũi tên, `fixed: arrange_s1` (biển), ba thẻ bé đặt, bốn `arrow.*` (ô một mang mũi tên từ ô bốn về), `background_image` (nền `vong-tuan-hoan-nuoc.svg`). Discoverer `check_all`. `thinking_tool: feedback_loop` ở frontmatter.
@@ -810,5 +812,5 @@ image.alt.vi: Màn mưa rơi từ mây xuống biển
 | 3. Mưa, tuyết, mưa đá đều là nước từ mây | ý chính hai (câu hai); ô `explore_clouds` ví dụ hai tới bốn | q1; q3; Chơi mũi tên "rơi thành mưa"; q4 thẻ `q4_fall`; từ `hail`, `snow` |
 | 4. Chảy về sông, thấm xuống đất, ra biển, lại bay hơi; đi vòng mãi, không nước mới | ý chính ba; ô `explore_cycle` (câu chính, ví dụ một tới ba); ô `explore_recall` ví dụ ba, bốn | w1; w3; Chơi (cả vòng, mũi tên "chảy về"); q2; q4; q6 (`rain_is_new_water`) |
 | 5. Nước ở cả ba thể | ô `explore_three` (câu chính, ví dụ một tới ba) | q3 |
-| 6. Vòng chạy cả khi lạnh | ô `explore_evaporate` ví dụ bốn; ô `explore_cycle` ví dụ bốn | bài 7 câu w1 (câu q5 cũ đổi sang `arrange_board` `axis` 29/11, SK-080; PM xem có cần thêm chỗ hỏi trong bài 6 không) |
+| 6. Vòng chạy cả khi lạnh | ô `explore_evaporate` ví dụ một; ô `explore_cycle` ví dụ bốn | bài 7 câu w1 (câu q5 cũ đổi sang `arrange_board` `axis` 29/11, SK-080; PM xem có cần thêm chỗ hỏi trong bài 6 không) |
 | Mẹo Oak (từ đâu, đi đâu tiếp, thể nào) | | q6 (từ đâu), q4 (đi đâu tiếp), q3 (thể nào) |
