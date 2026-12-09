@@ -1,6 +1,6 @@
 # SK-147 · Lô 6 Scientist: viết lại #8 *Đa dạng sự sống* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: done · Ngày: 2026-12-09 · Phụ trách: content-editor (E: bài 01–04 + phần chung `_topic.md`; F: bài 05–08) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done (09/12, commit `1e3a240`) · Ngày: 2026-12-09 · Phụ trách: content-editor (E: bài 01–04 + phần chung `_topic.md`; F: bài 05–08) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, phân loại 4 bậc, luật ghép câu đầu đoạn cuối 6.2); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8 (SK-127); `docs/audit/sk-125-mau-truoc-sau.md` bài 1 (giọng mẫu Scientist, Duy gật 07/12); SK-143 (lô 5 Scientist: luật soạn, bài học, quyết định K14); SK-138 mục "Luật soạn"; `content/scientist/da-dang-su-song/_topic.md` (Ranh giới, An toàn, Quy ước hình, Lệch Oak); SK-107 (soạn gốc chủ đề); SK-100b (Duy 02/12 "Giữ cả 2" bài vi sinh vật); SK-149 (máy đếm K14 bản mới).
 
 ## Mục tiêu

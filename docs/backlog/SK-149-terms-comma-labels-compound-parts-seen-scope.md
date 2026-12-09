@@ -1,6 +1,6 @@
 # SK-149 · Máy đếm K14: nhãn có dấu phẩy, từ lẻ cạnh cụm, "đã gặp" của luật cụm quá rộng
 
-Trạng thái: in_progress · Ngày: 2026-12-09 · Phụ trách: dev · Tester: tester
+Trạng thái: done (09/12, commit `e3537cd`) · Ngày: 2026-12-09 · Phụ trách: dev · Tester: tester
 Nguồn: SK-145 Quyết định đã ghi (hai lỗi đếm cũ, "đã gặp" rộng); SK-144 dev pha A (`he-mat-troi/01` "Sunrise, sunset" máy 5 / thật 4; `07` `shooting` cạnh "Shooting star" máy 4 / thật 3); `docs/progress-2026-12-09.md` mục "Nợ mới" (máy đếm); SK-128, SK-141, SK-145 (bản `terms` hiện hành).
 
 ## Mục tiêu
@@ -21,9 +21,9 @@ Pm không phải nhận tay ở mức bài những chỗ máy đếm sai cùng m
 ## Tiêu chí nghiệm thu
 - [x] Ba điểm 1–3 có test đơn vị và ca thật (bản HEAD): `he-mat-troi/01` không còn `sunrise, sunset`; `he-mat-troi/07` không còn `shooting`; `clay pot`/`spot kitten` xử theo luật mới, lý do ghi ở Thảo luận.
 - [x] Không làm yếu đếm cũ: từ lẻ in đậm/từ vựng vẫn đếm; cụm được dạy (`rain shadow`) vẫn đếm; `da-va-dat/14` `earthquake waves` vẫn bỏ (mọi từ gặp ở phần dạy) hoặc nêu lý do nếu đổi.
-- [ ] Bảng mọi bài đổi K14 (ba nhóm, trước → sau, nguyên nhân) ở Thảo luận; pm đọc và nhận từng dòng trước khi đóng.
+- [x] Bảng mọi bài đổi K14 (ba nhóm, trước → sau, nguyên nhân) ở Thảo luận; pm đọc và nhận từng dòng trước khi đóng. (pm nhận 09/12, Quyết định đã ghi.)
 - [x] `npm test` pass (số test trước → sau), `tsc` sạch; `validate` toàn kho 0 lỗi (số `rubric_term_ceiling` trước → sau).
-- [ ] Số "trước" của SK-147, SK-148 đo bằng bản mới, ghi vào hai ticket.
+- [x] Số "trước" của SK-147, SK-148 đo bằng bản mới, ghi vào hai ticket. (Mục `### dev số trước (HEAD 1445b00)` ở SK-147, SK-148.)
 - [x] Tester review diff, chạy lại `npm test` một lần, commit một lần bằng `git commit -- <đường dẫn>` (không simulator).
 
 ## Phụ thuộc

@@ -1,6 +1,6 @@
 # SK-146 · `SyllabusTests` đỏ hai test vì giả định cũ về `lessonId` trong `syllabus.json`
 
-Trạng thái: in_progress (09/12, lô 6) · Ngày: 2026-12-09 · Phụ trách: tester (xác nhận đỏ từ khi nào) → ios-dev (sửa test) · Tester: tester
+Trạng thái: done (09/12, commit `b792845`; `SyllabusTests` 6/6 trên iPhone 16) · Ngày: 2026-12-09 · Phụ trách: tester (xác nhận đỏ từ khi nào) → ios-dev (sửa test) · Tester: tester
 Nguồn: SK-143, SK-144 Thảo luận `### tester nghiệm thu (09/12)` (lượt iPhone 16 lô 5); `apps/ios/Packages/SKKit/Tests/ContentModelTests/SyllabusTests.swift` dòng 83, 169–170.
 
 ## Mục tiêu

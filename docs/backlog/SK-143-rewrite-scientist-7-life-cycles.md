@@ -633,3 +633,16 @@ Xong thì `xcrun simctl shutdown 3E0435D8-0B03-460B-B11D-6C953E81D0EA`; không d
 - `git diff -- design/`: `kit58.mjs` chỉ thêm tuỳ chọn `gill`, `clean` mặc định giữ hành vi cũ cho `salmon()`; svg đổi/xoá/thêm chỉ ở bài 06, 07, 08 (`di-xa-de-sinh-san`, `hat-ngu-cho-nay-mam`, `loai-de-it`); không hình bài khác xuất lại.
 - `git diff -U0 content | grep '^[-+]id:'`: SK-143 chỉ bài 01 (bỏ `reproduce`, `pouch`, `teenager`; thêm `mammal`, `life_cycle`) khớp ghi ở vé; SK-144 chỉ bài 04 (`crater`, `moon_rock` bỏ; `crescent` mới) và bài 07 (`shooting_star`, `meteor_shower` bỏ; `crater` mới) khớp ghi ở vé. `sensitive: false` không đổi (0 dòng sensitive trong diff); mục An toàn `_topic.md` Vòng đời không có hunk.
 - Tiêu chí tick theo bằng chứng: tester vòng 2 (rubric), dev pha A2/B1/B2 (validate, terms, ký tự, tts, build, check-pack/bundle), lượt này (test iOS, ảnh, id, design).
+
+### tester 09/12 (sau nghiệm thu): q1_grow, q1_feed
+
+Mở JPEG bằng Read (`content/images/own/vong-doi-va-sinh-san/di-xa-de-sinh-san.q1.q1_grow.jpg`, `q1_feed`, và `q1_hatch` để so); `grep -c 'stroke|Gradient|<text'` ở ba SVG `design/illustrations/vong-doi-va-sinh-san/svg/di-xa-de-sinh-san.q1.q1_{grow,feed,hatch}.svg` = 0.
+
+**q1_grow: đạt.** Ba cá bạc nhỏ, vừa, to xếp chéo từ dưới trái lên trên phải, cỡ khác rõ (khoảng 1 : 2 : 3,5), khớp title "Three salmon in a row: small, middle, big". Không cá nào bị cắt khung (cá to chạm sát mép phải khoảng 50 px, vẫn trọn). Không viền mang, không vệt sáng mép thân (đã bỏ), không nét viền, gradient, chữ, số, mũi tên. Hình khối phẳng giấy cắt, bóng đổ nhẹ cùng kiểu `q1_feed`.
+
+**q1_feed: đạt.** Cá hồi bạc cùng mẫu với `q1_grow`, vây cá nhỏ xung quanh, nước hai tầng cùng màu; không viền, gradient, chữ.
+
+**Góp ý (không chặn, designer tự quyết):**
+- `q1_hatch` khác hai hình kia: nền kem phẳng, cá con màu ô liu và trứng cam, trứng có rìa tối hơn (đọc như viền mỏng); `q1_grow` và `q1_feed` là cảnh nước xanh. Cùng một câu hỏi nên ba lựa chọn nhìn không cùng cảnh; chấp nhận được nếu thấy "cá con chưa ra biển" là lý do có chủ ý.
+- Cá to ở `q1_grow` có vây lưng tam giác nhọn, đọc hơi giống cá mập; nếu muốn rõ là cá hồi thì bo vây lưng và đuôi (không bắt buộc).
+- Các dấu "^" nhỏ trong nước (vệt sóng) có thể bị đọc là chim hoặc mũi tên ở cỡ nhỏ trên iPhone; kiểm lại ở kích thước thật khi có lượt máy.

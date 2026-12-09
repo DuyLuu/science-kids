@@ -1,6 +1,6 @@
 # SK-148 · Lô D6 Discoverer: viết lại #8 *Đại dương* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: in_progress · Ngày: 2026-12-09 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–08) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done (09/12, commit `18555ff`) · Ngày: 2026-12-09 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–08) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8; `docs/audit/sk-125-mau-truoc-sau.md` bài 2 (giọng mẫu Discoverer, bài trăng); SK-144 (lô D5: luật soạn, bài học, quyết định K14); SK-131, SK-134, SK-137, SK-139, SK-140 (lô D1–D4); `content/discoverer/dai-duong/_topic.md` (Tên gọi thống nhất, Ranh giới, **Chữ cấm**, An toàn, Quy ước hình, Ghép ý chính, Khởi động); SK-066 (soạn gốc chủ đề), SK-117 lô 1 (Chơi mới của chủ đề); SK-149 (máy đếm K14 bản mới).
 
 ## Mục tiêu
@@ -43,7 +43,7 @@ Bé Discoverer (lớp 2–4) đọc 8 bài *Đại dương* là hiểu: mỗi b�
 - [x] Ảnh mới (nếu có) đúng giấy phép, credit, không AI; ảnh bỏ đã grep `same_as` chéo chủ đề; không khoá mồ côi, không con trỏ chết.
 - [x] `tts` EN + VI (VI trên đầu ra EN), `build` (phẳng + `--split`), `check-pack`, `check-bundle` exit 0; số clip mới ở Thảo luận; cờ ASR VI vào `docs/cho-duy.md` mục 8.
 - [x] Test iOS xanh: `KeyPointPicturesTests` (dòng `dai-duong/*`), `SK117DiscovererPlayUITests` (bài *Đại dương*, gồm `testOceansLesson8RowToReward`), **`OnboardingTests`** (~525, slug; lượt lô 5 chưa chạy riêng, lượt này phải chạy), test khác grep được theo slug, khoá chủ đề `new-oceans` và chữ ghi cứng; `SK116` quét bảng Discoverer của chủ đề; iPhone 16 (tắt tiếng) chơi trọn **một bài** của lô. Swap < 0,5 GB thì ghi nợ "chưa chạy simulator".
-- [ ] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9.
+- [x] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9. (pm 09/12, dòng "Thêm 09/12 lô 6".)
 
 ## Phụ thuộc
 - SK-149 (máy đếm) trước pha A. SK-147 song song; một lần build, một lượt simulator chung (kèm SK-146).

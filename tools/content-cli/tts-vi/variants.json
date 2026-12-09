@@ -207,6 +207,25 @@
           ],
           "chosen_at": "2026-12-03T08:03:08.467Z"
         },
+        "Ba con này ăn phù du. Cỏ biển thì là một loài cây.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ba con này ăn phù du cỏ biển thì là một loài cây",
+            "ba con này ăn phù du cỏ biển thì là một loài cây"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.418Z"
+        },
         "Ba con sống ở chỗ tối hay nước đục.": {
           "variant": 4,
           "flags_before": [
@@ -907,6 +926,27 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.370Z"
+        },
+        "Biển lặng, sóng nhỏ, sóng lớn ngày bão. Gió càng mạnh, sóng càng to.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "biển lặng sóng nhỏ sóng lớn ngay bão gió càng mạnh sóng càng to",
+            "biển lặng sóng nhỏ sóng lớn ngày bão gió càng mạnh sóng càng to"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.395Z"
         },
         "Biển lộng gió": {
           "variant": 1,
@@ -5819,6 +5859,27 @@
           ],
           "chosen_at": "2026-11-19T23:12:23.998Z"
         },
+        "Chim và thú giữ cơ thể ấm cả vào ngày lạnh. Chúng là động vật hằng nhiệt: tự tạo nhiệt trong cơ thể. Chim có lông vũ, thú có lông mao. Cá, lưỡng cư và bò sát ấm lên hay mát đi theo nơi ở quanh chúng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "chim và thú giữ cơ thể ấm cả vào ngày lạnh chúng là động vật hằng nhiệt tự tạo nhiệt trong cơ thể chim có lông vũ thú có lông mau cá lưỡng cư và bò sát ấm lên hay mát đi theo nơi ở quanh chúng",
+            "chim và thú giữ cơ thể ấm cả vào ngày lạnh chúng là động vật hằng nhiệt tự tạo nhiệt trong cơ thể chim có lông vũ thú có lông mau cá lưỡng cư và bò sát ấm lên hay mát đi theo nơi ở quanh chúng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.464Z"
+        },
         "Chim và thú là động vật hằng nhiệt: cơ thể chúng luôn ấm, cả vào ngày lạnh. Chim có lông vũ và đẻ trứng vỏ cứng. Thú có lông mao và nuôi con bằng sữa. Cá, lưỡng cư và bò sát ấm lên hay mát đi theo nơi ở quanh chúng.": {
           "variant": 0,
           "flags_before": [
@@ -7048,6 +7109,25 @@
             4
           ],
           "chosen_at": "2026-12-03T01:01:14.663Z"
+        },
+        "Chúng không bơi xa được, nên dòng nước mang chúng đi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chúng không bơi xa được nên dòng nước mang chúng đi",
+            "chúng không bơi xa được nên dòng nước mang chúng đi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.416Z"
         },
         "Chúng lớn lên và tách đôi": {
           "variant": 2,
@@ -10519,6 +10599,25 @@
           ],
           "chosen_at": "2026-11-14T06:36:14.617Z"
         },
+        "Con sên mềm khắp người và không có chân có khớp.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con sênh mềm khắp người và không có chân có khớp",
+            "con sênh mềm khắp người và không có chân có khớp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.473Z"
+        },
         "Con sói nghe được tiếng vọng của chính nó như thế nào?": {
           "variant": 1,
           "flags_before": [
@@ -13156,6 +13255,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.461Z"
         },
+        "Cá voi to nhất ăn rất rất nhiều tôm tí hon. Nhiều tôm nhỏ làm nó no, như những hạt gạo.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cá voi to nhất ăn rất rất nhiều tôm tí hon nhiều tôm nhỏ làm nó no như những hạt gạo",
+            "cá voi to nhất ăn rất rất nhiều tôm tí hon nhiều tôm nhỏ làm nó no như những hạt gạo"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.419Z"
+        },
         "Cá voi trắng": {
           "variant": 4,
           "flags_before": [
@@ -14184,6 +14302,25 @@
           ],
           "chosen_at": "2026-11-10T02:15:02.158Z"
         },
+        "Các nhà khoa học so con bọ mới với họ hàng gần của nó.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các nhà khoa học so con bọ mới với họ hàng gần của nó",
+            "các nhà khoa học so con bọ mới với họ hàng gần của nó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.514Z"
+        },
         "Các nhà khoa học tìm ra khí hậu của một nơi thế nào? Em xếp các bước theo thứ tự.": {
           "variant": 1,
           "flags_before": [
@@ -14283,6 +14420,27 @@
           ],
           "chosen_at": "2026-12-04T04:37:34.924Z"
         },
+        "Các nhà khoa học xếp nhóm sinh vật theo những nét họ kiểm tra được. Lông mao, lông vũ, lá và sáu chân là những đặc điểm. Đặc điểm tốt thì không đổi và dễ thấy. Sinh vật có chung đặc điểm thì vào cùng một nhóm.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "các nhà khoa học xếp nhóm sinh vật theo những nét họ kiểm tra được lông mau lông vũ lá và sáu trân là những đặc điểm đặc điểm tốt thì không đổi và dễ thấy sinh vật có chung đặc điểm thì vào cùng một nhóm",
+            "các nhà khoa học xếp nhóm sinh vật theo những nét họ kiểm tra được lông mau lông vũ lá và sáu trân là những đặc điểm đặc điểm tốt thì không đổi và dễ thấy sinh vật có chung đặc điểm thì vào cùng một nhóm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.457Z"
+        },
         "Các nhà khoa học xếp nhóm sinh vật theo những đặc điểm kiểm tra được. Đặc điểm là một nét riêng, như lông mao, lông vũ, lá hay sáu chân. Đặc điểm tốt thì không đổi và dễ thấy. Sinh vật có chung những đặc điểm quan trọng thì vào cùng một nhóm.": {
           "variant": 2,
           "flags_before": [
@@ -14303,6 +14461,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.827Z"
+        },
+        "Các nhà khoa học xếp thực vật theo việc chúng có ra hoa hay không. Cây có hoa thì ra hoa, và hoa tạo ra hạt. Hạt lớn lên trong quả. Cây xoài, cây lúa và cây hoa hồng đều là cây có hoa. Những cây không ra hoa thuộc nhóm không có hoa.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các nhà khoa học xếp thực vật theo việc chúng có ra hoa hay không cây có hoa thì ra hoa và hoa tạo ra hạt hạt lớn lên trong quả cây xoài cây lúa và cây hoa hồng đều là cây có hoa những cây không ra hoa thuộc nhóm không có hoa",
+            "các nhà khoa học xếp thực vật theo việc chúng có ra hoa hay không cây có hoa thì ra hoa và hoa tạo ra hạt hạt lớn lên trong quả cây xoài cây lúa và cây hoa hồng đều là cây có hoa những cây không ra hoa thuộc nhóm không có hoa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.479Z"
         },
         "Các nhà khoa học xếp vi sinh vật vào nhóm: vi khuẩn, nấm tí hon và tảo tí hon. Họ xem đặc điểm, như khi xếp nhóm con vật và cây. Vi khuẩn nhỏ nhất và đơn giản nhất. Tảo tí hon tự làm ra thức ăn. Nấm tí hon không tự làm thức ăn, mà ăn những thứ khác.": {
           "variant": 0,
@@ -16924,6 +17101,27 @@
           ],
           "chosen_at": "2026-11-16T11:17:45.024Z"
         },
+        "Câu này đúng. Ai cũng kiểm tra được lông mao hay số chân, nên các nhà khoa học dùng chúng để xếp nhóm.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "câu này đúng ai cũng kiểm tra được lông mau hay số chân nên các nhà khoa học dùng chúng để xếp nhóm",
+            "câu này đúng ai cũng kiểm tra được lông mau hay số chân nên các nhà khoa học dùng chúng để xếp nhóm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.464Z"
+        },
         "Câu này đúng. Ban đêm sao lấp lánh.": {
           "variant": 2,
           "flags_before": [
@@ -16942,6 +17140,25 @@
             4
           ],
           "chosen_at": "2026-11-19T23:12:23.990Z"
+        },
+        "Câu này đúng. Biển cuốn theo những sinh vật tí hon.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "câu này đúng biển cuốn theo những sinh vật tí hon",
+            "câu này đúng biển cuốn theo những sinh vật tí hon"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.485Z"
         },
         "Câu này đúng. Bàn chân trần thấy cỏ ướt mát lạnh.": {
           "variant": 0,
@@ -18450,6 +18667,27 @@
           ],
           "chosen_at": "2026-11-17T18:08:12.620Z"
         },
+        "Cây không bắt thức ăn. Pô-líp san hô thì có.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cây không bắt thức ăn bộ líp sang hô thì có",
+            "cây không bắt thức ăn polyp sang hô thì có"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.402Z"
+        },
         "Cây không phải là nơi duy nhất giữ các-bon. Biển, đất, than bùn và cỏ biển cũng giữ các-bon.": {
           "variant": 0,
           "flags_before": [
@@ -18489,6 +18727,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.900Z"
+        },
+        "Cây lá kim, như cây thông, tạo hạt trong nón thay cho hoa. Nón thông cứng như gỗ, có nhiều vảy cứng. Khi nón khô, vảy mở ra và hạt rơi ra ngoài. Hạt thông có cánh mỏng, nên xoay tròn bay theo gió.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cây lá kim như cây thông tạo hạt trong nón thay cho hoa nón thông cứng như gỗ có nhiều vẫy cứng khi nón khô vẫy mở ra và hạt rơi ra ngoài hạt thông có cánh mỏng nên xoay tròn bay theo gió",
+            "cây lá kim như cây thông tạo hạt trong nón thay cho hoa nón thông cứng như gỗ có nhiều vẫy cứng khi nón khô vẫy mở ra và hạt rơi ra ngoài hạt thông có cánh mỏng nên xoay tròn bay theo gió"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.479Z"
         },
         "Cây lúa mọc lên từ hạt thóc.": {
           "variant": 2,
@@ -19296,6 +19555,25 @@
             4
           ],
           "chosen_at": "2026-12-04T12:13:57.333Z"
+        },
+        "Có con vật biển sâu trên núi ngầm sống hàng nghìn năm.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có con vật biển sâu trên núi ngầm sống hàng nghìn năm",
+            "có con vật biển sâu trên núi ngầm sống hàng nghìn năm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.387Z"
         },
         "Có con vật mỗi năm sinh rất nhiều con; có con vật chỉ sinh vài con. Chuột nhắt hai tháng tuổi đã bắt đầu đẻ con. Mỗi lứa có thể có sáu con, mỗi năm nhiều lứa. Ếch đẻ hàng nghìn trứng. Phần lớn không lớn nổi, nhưng vẫn đủ số con lớn lên.": {
           "variant": 2,
@@ -20120,6 +20398,63 @@
             4
           ],
           "chosen_at": "2026-12-07T13:03:05.030Z"
+        },
+        "Có những sinh vật nhỏ tới mức mắt thường không thấy được. Những vi sinh vật này có ở khắp nơi. Một thìa đất có thể chứa hàng triệu con. Mỗi con được tạo nên từ một phần sống tí hon, gọi là tế bào. Phần lớn chỉ có một.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có những sinh vật nhỏ tới mức mắt thường không thấy được những vi sinh vật này có ở khắp nơi một thìa đất có thể chứa hàng triệu con mỗi con được tạo nên từ một phần sống tí hon gọi là tế bào phần lớn chỉ có một",
+            "có những sinh vật nhỏ tới mức mắt thường không thấy được những vi sinh vật này có ở khắp nơi một thìa đất có thể chứa hàng triệu con mỗi con được tạo nên từ một phần sống tí hon gọi là tế bào phần lớn chỉ có một"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.485Z"
+        },
+        "Có những sinh vật tí hon trôi theo nước biển.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có những sinh vật tí hon trôi theo nước biển",
+            "có những sinh vật tí hon trôi theo nước biển"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.483Z"
+        },
+        "Có những sinh vật tí hon trôi theo nước biển. Ta gọi chúng là sinh vật phù du.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có những sinh vật tí hon trôi theo nước biển ta gọi chúng là sinh vật phù du",
+            "có những sinh vật tí hon trôi theo nước biển ta gọi chúng là sinh vật phù du"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.411Z"
         },
         "Có những tin trên dây thần kinh đi nhanh hơn cả ô tô đang chạy rất nhanh.": {
           "variant": 1,
@@ -21232,6 +21567,25 @@
             4
           ],
           "chosen_at": "2026-11-22T10:24:11.836Z"
+        },
+        "Cả sinh vật tí hon cũng ăn, lớn lên và sinh sản.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cả sinh vật tí hon cũng ăn lớn lên và sinh sản",
+            "cả sinh vật tí hon cũng ăn lớn lên và sinh sản"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.483Z"
         },
         "Cả tháng biển vẫn có chừng ấy nước. Nước chỉ dồn lên nhiều hơn thôi.": {
           "variant": 2,
@@ -24927,6 +25281,27 @@
           ],
           "chosen_at": "2026-11-18T09:41:13.531Z"
         },
+        "Dương xỉ và rêu không tạo hạt. Thay vào đó, chúng tạo bào tử li ti. Bào tử của dương xỉ nằm ở đâu? Em lật mặt dưới lá dương xỉ: có thể thấy những chấm nâu. Mỗi chấm chứa rất nhiều bào tử, nhỏ như hạt bụi. Gió mang chúng bay đi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dương sỉ và rêu không tạo hạt thay vào đó chúng tạo bào tử ly ti bào tử của dương sỉ nằm ở đâu em lật mặt dưới lá dương sỉ có thể thấy những chấm nâu mỗi chấm chứa rất nhiều bào tử nhỏ như hạt bụi gió mang chúng bay đi",
+            "dương sỉ và rêu không tạo hạt thay vào đó chúng tạo bào tử ly ti bào tử của dương sỉ nằm ở đâu em lật mặt dưới lá dương sỉ có thể thấy những chấm nâu mỗi chấm chứa rất nhiều bào tử nhỏ như hạt bụi gió mang chúng bay đi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.479Z"
+        },
         "Dưới biển, thợ lặn lúc nào cũng cần thứ gì?": {
           "variant": 1,
           "flags_before": [
@@ -27351,6 +27726,25 @@
           ],
           "chosen_at": "2026-11-18T20:03:42.061Z"
         },
+        "Em nghĩ tới chú ếch tí hon và rất nhiều loài bọ nhỏ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ tới chú ếch tí hon và rất nhiều loài bọ nhỏ",
+            "em nghĩ tới chú ếch tí hon và rất nhiều loài bọ nhỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.510Z"
+        },
         "Em nghĩ tới chú ếch tí hon. Ở đây ai nhỏ hơn?": {
           "variant": 1,
           "flags_before": [
@@ -29529,6 +29923,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.987Z"
+        },
+        "Em nghĩ xem con nào phải giữ nước bên trong lúc triều xuống nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nghĩ xem con nào phải giữ nước bên trong lúc chiều xuống nhé",
+            "em nghĩ xem con nào phải giữ nước bên trong lúc chiều xuống nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.410Z"
         },
         "Em nghĩ xem con ong thả phấn hoa ở đâu.": {
           "variant": 2,
@@ -35751,6 +36164,25 @@
           ],
           "chosen_at": "2026-11-25T16:19:28.474Z"
         },
+        "Giun đất nhỏ hơn con bò nhiều, nhưng to hơn bọ rùa.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dung đất nhỏ hơn con bò nhiều nhưng to hơn bọ rùa",
+            "dung đất nhỏ hơn con bò nhiều nhưng to hơn bọ rùa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.498Z"
+        },
         "Giun đất sống trong đất, xa những bông hoa.": {
           "variant": 1,
           "flags_before": [
@@ -36033,6 +36465,25 @@
           ],
           "chosen_at": "2026-11-22T10:40:36.319Z"
         },
+        "Gió càng nhẹ, sóng càng nhỏ, nên biển lặng đứng đầu.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gió càng nhẹ sóng càng nhỏ nên biển lặng đứng đầu",
+            "gió càng nhẹ sóng càng nhỏ nên biển lặn đứng đầu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.393Z"
+        },
         "Gió cũng mất dần hơi nước trên đường dài qua đất liền. Sa mạc Gô-bi ở châu Á nằm sâu trong đất liền, rất xa đại dương. Phía nam nó còn có những dãy núi cao. Vì thế gió tới Gô-bi chỉ còn rất ít hơi nước. Mùa hè ở đó nóng, còn mùa đông thì lạnh buốt.": {
           "variant": 0,
           "flags_before": [
@@ -36195,6 +36646,46 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.375Z"
         },
+        "Gió làm ra sóng. Gió càng mạnh, sóng càng to.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "gió làm ra sóng gió càng mạnh sóng càng to",
+            "gió làm ra sống gió càng mạnh sống càng to"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.406Z"
+        },
+        "Gió làm ra sóng. Mặt Trăng kéo nước biển làm ra thuỷ triều, như triều xuống này.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gió làm ra sóng mặt trăng kéo nước biển làm ra thủy chiều như chiều xuống này",
+            "gió làm ra sóng mặt trăng kéo nước biển làm ra thủy chiều như chiều xuống này"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.391Z"
+        },
         "Gió mạnh trên biển còn làm sóng dâng cao.": {
           "variant": 1,
           "flags_before": [
@@ -36335,6 +36826,27 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.354Z"
+        },
+        "Gió thổi trên mặt nước, nên làm ra sóng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "gió thổi trên mặt nước nên làm ra sóng",
+            "gió thổi trên mặt nước nên làm ra sống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.406Z"
         },
         "Gió tác dụng một lực mạnh lên con diều.": {
           "variant": 0,
@@ -37657,6 +38169,25 @@
             4
           ],
           "chosen_at": "2026-12-07T22:45:37.186Z"
+        },
+        "Gần đất liền, đáy biển nông và thoai thoải. Ta gọi phần này là thềm lục địa.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gần đất liền đáy biển nông và thoai thoải ta gọi phần này là thềm lục địa",
+            "gần đất liền đáy biển nông và thoai thoải ta gọi phần này là thềm lục địa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.377Z"
         },
         "Gỉ sắt trong bụi và đất đá làm Sao Hoả có màu đỏ.": {
           "variant": 1,
@@ -42645,6 +43176,25 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.469Z"
         },
+        "Khoá tốt hỏi về những đặc điểm rõ ràng, không thay đổi. Màu sắc và kích thước là lựa chọn kém. Ếch non nhỏ hơn ếch trưởng thành. Có loài ếch đổi màu. Chân, cánh và xương sống thì không đổi, nên ai cũng trả lời giống nhau.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "khóa tốt hỏi về những đặc điểm rõ ràng không thay đổi màu sắc và kích thước là lựa chọn kém ếch non nhỏ hơn ếch trưởng thành có loài ếch đổi màu chân cánh và xương sống thì không đổi nên ai cũng trả lời giống nhau",
+            "khóa tốt hỏi về những đặc điểm rõ ràng không thay đổi màu sắc và kích thước là lựa chọn kém ếch non nhỏ hơn ếch trưởng thành có loài ếch đổi màu chân cánh và xương sống thì không đổi nên ai cũng trả lời giống nhau"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.503Z"
+        },
         "Khoáng vật dần lấp đầy xương, biến xương thành đá.": {
           "variant": 1,
           "flags_before": [
@@ -44064,6 +44614,27 @@
             4
           ],
           "chosen_at": "2026-11-18T09:41:13.526Z"
+        },
+        "Không phải tất cả. Tảo thải ra ô-xi và vi khuẩn làm sữa chua, nên nhiều loài có ích.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "không phải tất cả tạo thải ra oxy và vi khuẩn làm sữa chua nên nhiều loài có ích",
+            "không phải tất cả tạo thải ra oxy và vi khuẩn làm sữa chua nên nhiều loài có ích"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.500Z"
         },
         "Không phải từ sinh vật": {
           "variant": 1,
@@ -46064,6 +46635,25 @@
             4
           ],
           "chosen_at": "2026-11-26T03:59:17.543Z"
+        },
+        "Loài vật chân có khớp lớn nhất trên cạn": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "loài vật chân có khớp lớn nhất trên cạn",
+            "loài vật chân có khớp lớn nhất trên cạn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.475Z"
         },
         "Loại đá nào hình thành khi dung nham nguội đi?": {
           "variant": 1,
@@ -48126,6 +48716,25 @@
           ],
           "chosen_at": "2026-11-28T20:44:45.181Z"
         },
+        "Lớp vỏ cứng của con vật che chở nó, nhưng lớp vỏ không lớn lên được. Vậy con vật lớn lên thế nào? Nó làm nứt lớp vỏ cũ rồi chui ra. Ta gọi việc này là lột xác. Lớp vỏ mới lúc đầu còn mềm, nên con vật phồng to ra. Rồi lớp vỏ cứng lại.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "lớp vỏ cứng của con vật che trở nó nhưng lớp vỏ không lớn lên được vậy con vật lớn lên thế nào nó làm nứt lớp vỏ cũ rồi chui ra ta gọi việc này là lột xác lớp vỏ mới lúc đầu còn mềm nên con vật phồng to ra rồi lớp vỏ cứng lại",
+            "lớp vỏ cứng của con vật che trở nó nhưng lớp vỏ không lớn lên được vậy con vật lớn lên thế nào nó làm nứt lớp vỏ cũ rồi chui ra ta gọi việc này là lột xác lớp vỏ mới lúc đầu còn mềm nên con vật phồng to ra rồi lớp vỏ cứng lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.468Z"
+        },
         "Lớp vỏ này bọc quanh cái gì nhỉ?": {
           "variant": 0,
           "flags_before": [
@@ -49151,6 +49760,27 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.925Z"
+        },
+        "Muối trộn vào nước, nên cốc nước trông vẫn trong.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "muối trộn vào nước nên cốc nước trong vẫn trong",
+            "muối trộn vào nước nên cốc nước trong vẫn trong"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.388Z"
         },
         "Muối được nước cuốn ra từ đất đá trên cạn.": {
           "variant": 2,
@@ -53761,6 +54391,25 @@
           ],
           "chosen_at": "2026-12-05T07:14:34.510Z"
         },
+        "Mọi sinh vật đều ăn, lớn lên và sinh sản. Trong ao ấm và nắng, những tế bào xanh tí hon dùng ánh nắng làm ra thức ăn. Mỗi tế bào lớn lên, rồi tách làm hai. Hai thành bốn, rồi thành tám. Chẳng bao lâu nước ao ngả màu xanh.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mọi sinh vật đều ăn lớn lên và sinh sản trong ao ấm và nắng những tế bào xanh tí hon dùng ánh nắng làm ra thức ăn mỗi tế bào lớn lên rồi tách làm hai hai thành bốn rồi thành tám chẳng bao lâu nước ao ngã màu xanh",
+            "mọi sinh vật đều ăn lớn lên và sinh sản trong ao ấm và nắng những tế bào xanh tí hon dùng ánh nắng làm ra thức ăn mỗi tế bào lớn lên rồi tách làm hai hai thành bốn rồi thành tám chẳng bao lâu nước ao ngã màu xanh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.487Z"
+        },
         "Mọi thiên hà có cùng một hình không? Không! Có thiên hà, như của ta, có nhánh cong như chong chóng. Có thiên hà là khối bầu dục trơn như quả trứng. Ta gọi đó là thiên hà elip. Có thiên hà lộn xộn, không có hình rõ. Ta gọi đó là thiên hà không đều.": {
           "variant": 1,
           "flags_before": [
@@ -53905,6 +54554,25 @@
           ],
           "chosen_at": "2026-11-10T02:15:02.198Z"
         },
+        "Mỗi con vật có cách giữ mình riêng. Ốc đóng nắp, sao biển bám chặt đá, cua trốn vào khe.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mỗi con vật có cách giữ mình riêng ốc đóng nắp sao biển bám chặt đá cua trốn vào khe",
+            "mỗi con vật có cách giữ mình riêng ốc đóng nắp sao biển bám chặt đá cua trốn vào khe"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.406Z"
+        },
         "Mỗi con vật tí hon của san hô gọi là một …": {
           "variant": 2,
           "flags_before": [
@@ -53944,6 +54612,25 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.386Z"
+        },
+        "Mỗi con vật tí hon xây quanh mình một bộ khung cứng như đá. Rất nhiều bộ khung chồng lên nhau thành rạn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "mỗi con vật tí hon xây quanh mình một bộ khung cứng như đá rất nhiều bộ khung trồng lên nhau thành rạng",
+            "mỗi con vật tí hon xây quanh mình một bộ khung cứng như đá rất nhiều bộ khung trồng lên nhau thành rạng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.397Z"
         },
         "Mỗi cái đẩy hay cái kéo được gọi là một …": {
           "variant": 1,
@@ -54079,6 +54766,48 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.379Z"
+        },
+        "Mỗi khối san hô gồm rất nhiều con vật tí hon. Ta gọi mỗi con là một pô-líp.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mỗi khối sang hô gồm rất nhiều con vật tí hon ta gọi mỗi con là một polyp",
+            "mỗi khối sang hô gồm rất nhiều con vật tí hon ta gọi mỗi con là một bô líp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.397Z"
+        },
+        "Mỗi loài có một cái tên gồm hai phần, cho biết nhóm của loài đó. Hổ là Pan te ra ti gơ rít. Sư tử là Pan te ra lê ô. Chữ đầu là tên chi, một nhóm nhỏ gồm các loài họ hàng gần. Nhà khoa học ở mọi nước dùng cùng một tên khoa học.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mỗi loài có một cái tên gồm hai phần cho biết nhóm của loài đó hổ là pántera tigurit sư tử là pántera leo chữ đầu là tên chi một nhóm nhỏ gồm các loài họ hàng gần nhà khoa học ở mọi nước dùng cùng một tên khoa học",
+            "mỗi loài có một cái tên gồm hai phần cho biết nhóm của loài đó hổ là pántera tigurit sư tử là pántera leo chữ đầu là tên chi một nhóm nhỏ gồm các loài họ hàng gần nhà khoa học ở mọi nước dùng cùng một tên khoa học"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.508Z"
         },
         "Mỗi loài có một tên khoa học gồm hai phần, cho biết nhóm của loài đó. Hổ là Pan te ra ti gơ rít. Sư tử là Pan te ra lê ô. Chữ đầu là tên chi, một nhóm nhỏ gồm các loài họ hàng gần. Nhà khoa học ở mọi nơi dùng cùng một tên, dù nói tiếng gì.": {
           "variant": 3,
@@ -55745,6 +56474,25 @@
             4
           ],
           "chosen_at": "2026-12-04T03:46:17.353Z"
+        },
+        "Một vi khuẩn chỉ là một tế bào, và nó đang sống.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "một vi khuẩn chỉ là một tế bào và nó đang sống",
+            "một vi khuẩn chỉ là một tế bào và nó đang sống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.500Z"
         },
         "Một vách đồi bị xẻ cho thấy nhiều lớp.": {
           "variant": 3,
@@ -59236,6 +59984,27 @@
           ],
           "chosen_at": "2026-12-02T16:25:12.633Z"
         },
+        "Nhiều pô-líp làm nên một khối san hô. Ta gọi mỗi con là pô-líp.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "nhiều polyp làm nên một khối sang hô ta gọi mỗi con là polyp",
+            "nhiều polyp làm nên một khối sang hô ta gọi mỗi con là polyp"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.402Z"
+        },
         "Nhiều pô-líp thành một khối san hô, nhiều khối san hô thành rạn.": {
           "variant": 0,
           "flags_before": [
@@ -59983,6 +60752,25 @@
           ],
           "chosen_at": "2026-12-04T07:29:01.729Z"
         },
+        "Nhóm lớn chia thành những nhóm nhỏ hơn, giống nhau hơn. Những nhóm lớn nhất gọi là giới. Động vật ăn thức ăn, còn thực vật tự làm thức ăn nhờ ánh nắng. Nấm mũ thường sống nhờ lá mục và gỗ mục. Nó là một loại nấm.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nhóm lớn chia thành những nhóm nhỏ hơn giống nhau hơn những nhóm lớn nhất gọi là giới động vật ăn thức ăn còn thực vật tự làm thức ăn nhờ ánh nắng nấm mũ thường sống nhờ lá mục và gỗ mục nó là một loại nấm",
+            "nhóm lớn chia thành những nhóm nhỏ hơn giống nhau hơn những nhóm lớn nhất gọi là giới động vật ăn thức ăn còn thực vật tự làm thức ăn nhờ ánh nắng nấm mũ thường sống nhờ lá mục và gỗ mục nó là một loại nấm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.463Z"
+        },
         "Nhóm lớn chia thành những nhóm nhỏ hơn, gồm các sinh vật giống nhau hơn. Những nhóm lớn nhất gọi là giới. Động vật ăn thức ăn, thực vật tự làm thức ăn nhờ ánh nắng. Nhiều loài nấm, như nấm mũ, sống nhờ lá mục và gỗ mục. Động vật lại chia thành nhóm như thú, chim.": {
           "variant": 1,
           "flags_before": [
@@ -60448,6 +61236,27 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.424Z"
+        },
+        "Những con vật lớn vẫn có thể làm ta bất ngờ. Các nhà khoa học tìm ra sao la trong rừng Việt Nam và Lào. Ít lâu sau, họ tìm ra mang lớn, một loài hươu to, ở gần đó. Ở Pa-pua Niu Ghi-nê, họ tìm ra một loài ếch nhỏ hơn móng tay.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "những con vật lớn vẫn có thể làm ta bất ngờ các nhà khoa học tìm ra sao la trong rừng việt nam và lào ít lâu sau họ tìm ra mang lớn một loài hưu to ở gần đó ở bà pua new guinea họ tìm ra một loài ếch nhỏ hơn móng tay",
+            "những con vật lớn vẫn có thể làm ta bất ngờ các nhà khoa học tìm ra sao la trong rừng việt nam và lào ít lâu sau họ tìm ra mang lớn một loài hưu to ở gần đó ở bà pua new guinea họ tìm ra một loài ếch nhỏ hơn móng tay"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.508Z"
         },
         "Những con vật lớn vẫn có thể làm ta bất ngờ. Hơn ba mươi năm trước, các nhà khoa học tìm ra sao la trong rừng Việt Nam và Lào. Ít lâu sau, họ tìm ra mang lớn, một loài hươu to, ở cùng vùng rừng. Ở Pa-pua Niu Ghi-nê xa xôi, họ tìm ra một loài ếch nhỏ hơn móng tay.": {
           "variant": 1,
@@ -60918,6 +61727,25 @@
           ],
           "chosen_at": "2026-12-04T06:54:23.798Z"
         },
+        "Những sinh vật tí hon sống gần như khắp nơi, cả trong dạ dày con bò.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "những sinh vật tí hon sống gần như khắp nơi cả trong dạ dày con bò",
+            "những sinh vật tí hon sống gần như khắp nơi cả trong dạ dày con bò"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.483Z"
+        },
         "Những sinh vật đầu tiên là tế bào đơn lẻ tí hon. Cá xuất hiện sau đó hàng tỉ năm.": {
           "variant": 3,
           "flags_before": [
@@ -61253,6 +62081,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.882Z"
+        },
+        "Những động vật không xương sống khác có thân mềm và không có chân có khớp. Giun dài và mềm. Ốc có thân mềm và vỏ, còn bạch tuộc không có vỏ. Sứa mềm và trong suốt, có những tua chích. Sao biển có năm cánh và da gai.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "những động vật không sương sống khác có thân mềm và không có chân có khớp dung dài và mềm ốc có thân mềm và vỏ còn bạch tuột không có vỏ sứa mềm và trong suốt có những tua trích sao biển có năm cánh và da gai",
+            "những động vật không sương sống khác có thân mềm và không có chân có khớp dung dài và mềm ốc có thân mềm và vỏ còn bạch tuột không có vỏ sứa mềm và trong suốt có những tua trích sao biển có năm cánh và da gai"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.471Z"
         },
         "Những ống nhỏ li ti trong thân dẫn nước.": {
           "variant": 0,
@@ -63258,6 +64105,25 @@
           ],
           "chosen_at": "2026-11-24T09:21:38.590Z"
         },
+        "Nước biển có muối trộn trong đó, nên nếm thấy mặn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nước biển có muối trộn trong đó nên nếm thấy mặn",
+            "nước biển có muối trộn trong đó nên nếm thấy mặn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.388Z"
+        },
         "Nước biển mặn phủ phần lớn bề mặt Trái Đất.": {
           "variant": 0,
           "flags_before": [
@@ -64549,6 +65415,25 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.950Z"
+        },
+        "Nấm mốc là một loại nấm. Nó mọc thành sợi xù trên lá cũ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nấm mốc là một loại nấm nó mọc thành sợi sù trên lá cũ",
+            "nấm mốc là một loại nấm nó mọc thành sợi sù trên lá cũ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.501Z"
         },
         "Nấm và tảo sống chung làm một": {
           "variant": 6,
@@ -66783,6 +67668,25 @@
           ],
           "chosen_at": "2026-12-05T23:52:49.058Z"
         },
+        "Phần lớn các loài động vật không có xương sống.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "phần lớn các loài động vật không có xương sống",
+            "phần lớn các loài động vật không có xương sống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.466Z"
+        },
         "Phần lớn các loài động vật không có xương sống: chúng là động vật không xương sống.": {
           "variant": 0,
           "flags_before": [
@@ -68236,6 +69140,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.950Z"
         },
+        "Rêu là những cây nhỏ, mềm, mọc ở nơi ẩm và râm. Rêu không có hoa, không có hạt và không có rễ thật. Dương xỉ có rễ, thân và lá, nhưng cũng cần nơi ẩm. Bào tử của chúng mọc tốt nhất trên đất ướt.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "rêu là những cây nhỏ mềm mọc ở nơi ẩm và râm rêu không có hoa không có hạt và không có rễ thật dương sỉ có rễ thân và lá nhưng cũng cần nơi ẩm bào tử của chúng mọc tốt nhất trên đất ướt",
+            "rêu là những cây nhỏ mềm mọc ở nơi ẩm và râm rêu không có hoa không có hạt và không có rễ thật dương sỉ có rễ thân và lá nhưng cũng cần nơi ẩm bào tử của chúng mọc tốt nhất trên đất ướt"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.481Z"
+        },
         "Rìu tay vừa lòng bàn tay và có hai cạnh sắc.": {
           "variant": 2,
           "flags_before": [
@@ -68593,6 +69516,25 @@
             4
           ],
           "chosen_at": "2026-12-07T18:55:45.543Z"
+        },
+        "Rùa mẹ đẻ trứng trên bãi, nên đào một cái tổ.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "rùa mẹ đẻ trứng trên bãi nên đào một cái tổ",
+            "rùa mẹ đẻ trứng trên bãi nên đào một cái tổ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.404Z"
         },
         "Rùa và cá sấu có vảy, ngày nay vẫn còn.": {
           "variant": 0,
@@ -68975,6 +69917,25 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.392Z"
+        },
+        "Rất nhiều con vật biển làm nhà trong rạn san hô.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "rất nhiều con vật biển làm nhà trong rạng sang hô",
+            "rất nhiều con vật biển làm nhà trong rạng sang hô"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.401Z"
         },
         "Rất nhiều nhím biển đang đói. Chúng ăn gì?": {
           "variant": 0,
@@ -70177,6 +71138,25 @@
           ],
           "chosen_at": "2026-12-05T23:52:48.998Z"
         },
+        "San hô trông giống cây, nhưng do những con vật tí hon xây nên.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sang hô trông giống cây nhưng do những con vật tí hon xây nên",
+            "sang hô trông giống cây nhưng do những con vật tí hon xây nên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.412Z"
+        },
         "San hô trông giống cây. Thật ra đó là những con vật tí hon.": {
           "variant": 1,
           "flags_before": [
@@ -70853,6 +71833,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.993Z"
         },
+        "Sao la mới được tìm ra cách đây không lâu. Còn nhiều loài nữa ngoài kia.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sao la mới được tìm ra cách đây không lâu còn nhiều loài nữa ngoài kia",
+            "sao la mới được tìm ra cách đây không lâu còn nhiều loài nữa ngoài kia"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.513Z"
+        },
         "Sao la mới được tìm ra khoảng ba mươi năm trước. Còn nhiều loài nữa ngoài kia.": {
           "variant": 2,
           "flags_before": [
@@ -71342,6 +72341,44 @@
             4
           ],
           "chosen_at": "2026-12-05T07:14:34.510Z"
+        },
+        "Sinh vật tí hon còn có những dấu hiệu sự sống khác. Nhiều vi khuẩn bơi nhờ đuôi mảnh. Chúng nhận biết thức ăn ở gần và bơi tới đó. Chúng dùng thức ăn lấy năng lượng và thải chất thải, giống em. Nhờ vậy các nhà khoa học biết chúng đang sống.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sinh vật tí hon còn có những dấu hiệu sự sống khác nhiều vi khuẩn bơi nhờ đuôi mảnh chúng nhận biết thức ăn ở gần và bơi tới đó chúng dùng thức ăn lấy năng lượng và thải chất thải giống em nhờ vậy các nhà khoa học biết chúng đang sống",
+            "sinh vật tí hon còn có những dấu hiệu sự sống khác nhiều vi khuẩn bơi nhờ đuôi mảnh chúng nhận biết thức ăn ở gần và bơi tới đó chúng dùng thức ăn lấy năng lượng và thải chất thải giống em nhờ vậy các nhà khoa học biết chúng đang sống"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.489Z"
+        },
+        "Sinh vật tí hon sống gần như khắp nơi, cả trong dạ dày con bò. Có loài sống trong suối nước nóng, có loài sống trong băng vùng cực. Trong bụng bò, chúng giúp phân giải cỏ dai. Vậy một thứ tí hon vẫn có thể sống. Nó còn có ích nữa.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sinh vật tí hon sống gần như khắp nơi cả trong dạ dày con bò có loài sống trong suối nước nóng có loài sống trong băng vùng cực trong bụng bò chúng giúp phân giải cỏ dai vậy một thứ tí hon vẫn có thể sống nó còn có ít nữa",
+            "sinh vật tí hon sống gần như khắp nơi cả trong dạ dày con bò có loài sống trong suối nước nóng có loài sống trong băng vùng cực trong bụng bò chúng giúp phân giải cỏ dai vậy một thứ tí hon vẫn có thể sống nó còn có ít nữa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.495Z"
         },
         "Sinh vật tí hon trong biển dần làm không khí có ô-xi, nhờ ánh nắng. Giống cây cối ngày nay, chúng dùng ánh nắng để làm ra thức ăn. Khi làm vậy, chúng thải ra ô-xi. Qua hàng trăm triệu năm, ô-xi tích dần trong không khí. Về sau, nhiều sinh vật dùng ô-xi để thở.": {
           "variant": 1,
@@ -76862,6 +77899,27 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.328Z"
         },
+        "Thềm lục địa, đáy rộng, rồi vực sâu. Đi ra xa, đáy biển sâu dần.": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "thìm lục địa đáy rộng rồi vực sâu đi ra xa đáy biển sâu dần",
+            "thềm lục địa đáy rộng rồi vực sâu đi ra xa đáy biển sâu dần"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.385Z"
+        },
         "Thịt bơ giống lớp manti, nằm dưới lớp vỏ.": {
           "variant": 1,
           "flags_before": [
@@ -78936,6 +79994,25 @@
           ],
           "chosen_at": "2026-12-07T13:03:05.040Z"
         },
+        "To con không có nghĩa là ăn mồi to. Tôm tí hon rất nhỏ.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "to con không có nghĩa là ăn mồi to tôm tí hon rất nhỏ",
+            "to con không có nghĩa là ăn mồi to tôm tí hon rất nhỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.420Z"
+        },
         "To xác không có nghĩa là ăn mồi to. Tôm tí hon rất nhỏ.": {
           "variant": 0,
           "flags_before": [
@@ -79776,6 +80853,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.824Z"
+        },
+        "Trái Đất có rất nhiều sự sống. Các nhà khoa học đã đặt tên cho khoảng hai triệu loài sinh vật. Còn rất nhiều loài chưa ai biết. Không ai nhớ hết được. Vậy các nhà khoa học làm sao theo dõi? Họ xếp chúng thành nhóm. Việc này gọi là phân loại.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "",
+            ""
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.455Z"
         },
         "Trái Đất dẹt thì không che được phần dưới con tàu, nên mặt đất trông phẳng chưa chứng minh gì.": {
           "variant": 2,
@@ -81675,6 +82773,25 @@
           ],
           "chosen_at": "2026-11-10T02:15:02.185Z"
         },
+        "Trứng phải có trước, nên rùa con mới nở ra và bò đi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trứng phải có trước nên rùa con mới nở ra và bò đi",
+            "trứng phải có trước nên rùa con mới nở ra và bò đi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.405Z"
+        },
         "Trứng và nòng nọc của nó cần nước để lớn": {
           "variant": 2,
           "flags_before": [
@@ -81933,6 +83050,25 @@
             4
           ],
           "chosen_at": "2026-12-04T04:09:47.596Z"
+        },
+        "Tuyết được sinh vật tí hon nhuộm màu": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tuyết được sinh vật tí hon nhuộm màu",
+            "tuyết được sinh vật tí hon nhuộm màu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.500Z"
         },
         "Tuyệt! Chim có lông vũ. Bò sát có vảy.": {
           "variant": 0,
@@ -83924,6 +85060,25 @@
           ],
           "chosen_at": "2026-12-04T22:56:27.864Z"
         },
+        "Tế bào xanh tí hon lớn lên và sinh sôi": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "tế bào xanh tí hon lớn lên và sinh sôi",
+            "tế bào xanh tí hon lớn lên và sinh sôi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.496Z"
+        },
         "Tổ hoá thạch cho thấy khủng long đẻ trứng trên cạn.": {
           "variant": 1,
           "flags_before": [
@@ -85261,6 +86416,27 @@
           ],
           "chosen_at": "2026-12-03T01:01:14.655Z"
         },
+        "Từ những chấm li ti dưới lá": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "từ những chấm ly ti dưới lá",
+            "từ những chấm ly ti dưới lá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.481Z"
+        },
         "Từ những hạt li ti dưới lá": {
           "variant": 0,
           "flags_before": [
@@ -85786,6 +86962,48 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.969Z"
+        },
+        "Vi khuẩn và nấm làm xác sinh vật mục ra, trả chất dinh dưỡng về cho đất. Khi một chiếc lá rụng, sợi nấm mốc lan khắp chiếc lá. Vi khuẩn cũng ăn chiếc lá. Rồi chúng phân huỷ chiếc lá thành mùn. Không có chúng, lá rụng sẽ chất đống khắp nơi.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vi khuẩn và nấm làm sát sinh vật mục ra trả chất dinh dưỡng về cho đất khi một chiếc lá rụng sợi nấm mốc lan khắp chiếc lá vi khuẩn cũng ăn chiếc lá rồi chúng phân hủy chiếc lá thành mùn không có chúng lá rụng sẽ chất đóng khắp nơi",
+            "vi khuẩn và nấm làm sát sinh vật mục ra trả chất dinh dưỡng về cho đất khi một chiếc lá rụng sợi nấm mốc lan khắp chiếc lá vi khuẩn cũng ăn chiếc lá rồi chúng phân hủy chiếc lá thành mùn không có chúng lá rụng sẽ chất đóng khắp nơi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.500Z"
+        },
+        "Vi khuẩn và nấm làm xác sinh vật mục ra, trả chất dinh dưỡng về cho đất. Khi một chiếc lá rụng, sợi nấm mốc và vi khuẩn lan khắp chiếc lá. Rồi chúng phân huỷ chiếc lá thành mùn. Không có chúng, lá rụng sẽ chất đống.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vi khuẩn và nấm làm sát sinh vật mục ra trả chất dinh dưỡng về cho đất khi một chiếc lá rụng sợi nấm mốc và vi khuẩn lan khắp chiếc lá rồi chúng phân hủy chiếc lá thành mùng không có chúng lá rụng sẽ chất đóng",
+            "vi khuẩn và nấm làm sát sinh vật mục ra trả chất dinh dưỡng về cho đất khi một chiếc lá rụng sợi nấm mốc và vi khuẩn lan khắp chiếc lá rồi chúng phân hủy chiếc lá thành mùng không có chúng lá rụng sẽ chất đóng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-09T00:39:29.994Z"
         },
         "Vi khuẩn và nấm phân huỷ xác sinh vật, trả chất dinh dưỡng về cho đất. Khi một chiếc lá rụng, sợi nấm mốc lan khắp chiếc lá. Vi khuẩn cũng ăn chiếc lá. Dần dần, lá vụn ra thành mùn sẫm màu. Không có chúng, lá rụng và cành gãy sẽ chất đống khắp nơi.": {
           "variant": 2,
@@ -90526,6 +91744,25 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.881Z"
         },
+        "ai sống ở bờ đá nhỉ?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ai sống ở bờ đá nhỉ",
+            "ai sống ở bờ đá nhỉ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.407Z"
+        },
         "ao hồ, sông suối cạn nước": {
           "variant": 1,
           "flags_before": [
@@ -92322,6 +93559,25 @@
           ],
           "chosen_at": "2026-12-03T12:29:07.227Z"
         },
+        "chúng bơi được xa tới đâu nhỉ?": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "chúng bơi được xa tới đâu nhỉ",
+            "chúng bơi được xa tới đâu nhỉ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.404Z"
+        },
         "chúng dùng mắt, tai và mũi để tìm mồi": {
           "variant": 1,
           "flags_before": [
@@ -93477,6 +94733,27 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.457Z"
         },
+        "cá ngừ lớn ăn những con cá nhỏ": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cá ngự lớn ăn những con cá nhỏ",
+            "cá ngự lớn ăn những con cá nhỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.414Z"
+        },
         "cá sấu Mỹ": {
           "variant": 8,
           "flags_before": [
@@ -93599,6 +94876,25 @@
           ],
           "chosen_at": "2026-12-04T07:50:44.965Z"
         },
+        "cá voi lưng gù, cá nhỏ và con hà cũng ăn phù du": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cá voi lưng gù cá nhỏ và con hà cũng ăn phù du",
+            "cá voi lưng gù cá nhỏ và con hà cũng ăn phù du"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.414Z"
+        },
         "cá voi ngoi lên mặt nước để thở": {
           "variant": 0,
           "flags_before": [
@@ -93677,6 +94973,25 @@
           ],
           "chosen_at": "2026-12-03T11:46:11.621Z"
         },
+        "cá voi xanh ăn rất rất nhiều tôm tí hon": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cá voi xanh ăn rất rất nhiều tôm tí hon",
+            "cá voi xanh ăn rất rất nhiều tôm tí hon"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.413Z"
+        },
         "cá và ếch sống ở dưới nước": {
           "variant": 0,
           "flags_before": [
@@ -93714,6 +95029,25 @@
             4
           ],
           "chosen_at": "2026-11-22T10:24:11.835Z"
+        },
+        "các bộ khung chồng lên nhau như gạch, thành rạn": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "các bộ khung trồng lên nhau như gạch thành rạng",
+            "các bộ khung trồng lên nhau như gạch thành rạng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.400Z"
         },
         "các chuỗi đan nhau thành lưới": {
           "variant": 1,
@@ -94530,6 +95864,25 @@
             4
           ],
           "chosen_at": "2026-11-19T23:12:23.997Z"
+        },
+        "có loài cá và loài sứa phát sáng": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có loài cá và loài sứa phát sáng",
+            "có loài cá và loài sứa phát sáng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.402Z"
         },
         "có loài nhỏ còn có lông vũ": {
           "variant": 1,
@@ -98011,6 +99364,25 @@
           ],
           "chosen_at": "2026-11-24T18:06:46.550Z"
         },
+        "khuấy muối vào một cốc nước": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "khuấy muối vào một cốc nước",
+            "khuấy muối vào một cốc nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.387Z"
+        },
         "khuỷu tay": {
           "variant": 0,
           "flags_before": [
@@ -99146,6 +100518,25 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.919Z"
+        },
+        "muối tan hết, nên em không nhìn thấy nữa": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "muối tan hết nên em không nhìn thấy nữa",
+            "muối tan hết nên em không nhìn thấy nữa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.388Z"
         },
         "muối ở lại trên đá": {
           "variant": 0,
@@ -100729,6 +102120,25 @@
           ],
           "chosen_at": "2026-12-02T16:25:12.595Z"
         },
+        "ngôi nhà nhỏ, cho tới khi biển lên lại": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "ngôi nhà nhỏ cho tới khi biển lên lại",
+            "ngôi nhà nhỏ cho tới khi biển lên lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.409Z"
+        },
         "ngôi sao ban đêm": {
           "variant": 4,
           "flags_before": [
@@ -102109,6 +103519,25 @@
           ],
           "chosen_at": "2026-11-11T09:52:29.467Z"
         },
+        "nước dâng cao lên bãi, đó là triều lên": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nước dân cao lên bãi đó là chiều lên",
+            "nước dâng cao lên bãi đó là chiều lên"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.390Z"
+        },
         "nước dồn xuống các thung lũng hẹp": {
           "variant": 0,
           "flags_before": [
@@ -102380,6 +103809,25 @@
             4
           ],
           "chosen_at": "2026-12-02T16:25:12.651Z"
+        },
+        "nắng chiếu tới đáy, nên cỏ biển mọc được": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nắng chiếu tới đáy nên cỏ biển mọc được",
+            "nắng chiếu tới đáy nên cỏ biển mọc được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.380Z"
         },
         "nắng chiếu vào bụi nước tạo ra cầu vồng": {
           "variant": 0,
@@ -103710,6 +105158,27 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.417Z"
         },
+        "rùa ngoi đầu lên để thở": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "rùa ngôi đầu lên để thở",
+            "rùa ngoi đầu lên để thở"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.402Z"
+        },
         "rùa xanh đẻ trứng ở Cô-xta Ri-ca, nước Úc và Côn Đảo của Việt Nam": {
           "variant": 1,
           "flags_before": [
@@ -104057,6 +105526,25 @@
             4
           ],
           "chosen_at": "2026-11-23T11:15:07.380Z"
+        },
+        "sao biển bám bằng chân nhỏ, con hà dính chặt vào đá": {
+          "variant": 4,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sao biển bám bằng chân nhỏ con hà dính chặt vào đá",
+            "sao biển bám bằng chân nhỏ con hà dính chặt vào đá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.408Z"
         },
         "sao chổi": {
           "variant": 1,
@@ -111990,6 +113478,25 @@
           ],
           "chosen_at": "2026-11-17T19:16:41.867Z"
         },
+        "Đáp án là bám chặt vào đá. Sóng khó cuốn nó đi được.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đáp án là bám chặt vào đá sóng khó cuốn nó đi được",
+            "đáp án là bám chặt vào đá sóng khó cuốn nó đi được"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.409Z"
+        },
         "Đáp án là bánh mì cháy. Em báo người lớn nhé.": {
           "variant": 1,
           "flags_before": [
@@ -114015,6 +115522,25 @@
             4
           ],
           "chosen_at": "2026-12-07T13:03:05.011Z"
+        },
+        "Đáp án là nước biển. Muối đã trộn trong đó.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đáp án là nước biển muối đã trộn trong đó",
+            "đáp án là nước biển muối đã trộn trong đó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.388Z"
         },
         "Đáp án là nước. Mây là những giọt nước li ti.": {
           "variant": 0,
@@ -116182,6 +117708,25 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.927Z"
+        },
+        "Đúng rồi! Bò, giun đất, bọ rùa, hạt cát, vi khuẩn: từ to nhất tới nhỏ nhất.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đúng rồi bò dung đất bọ rùa hạt cát vi khuẩn từ to nhất tới nhỏ nhất",
+            "đúng rồi bò dung đất bọ rùa hạt cát vi khuẩn từ to nhất tới nhỏ nhất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.500Z"
         },
         "Đúng rồi! Băng trên đất liền thêm nước cho biển, và lớp băng phủ lớn nhất chứa nhiều nhất.": {
           "variant": 1,
@@ -120480,6 +122025,27 @@
           ],
           "chosen_at": "2026-12-05T15:05:34.718Z"
         },
+        "Đúng rồi. Bò sát có vảy khô và đẻ trứng trên cạn, và trăn có cả hai.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi bò sát có vẫy khô và đẻ trứng trên cạn và chăn có cả hai",
+            "đúng rồi bò sát có vẫy khô và đẻ trứng trên cạn và chăn có cả hai"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.466Z"
+        },
         "Đúng rồi. Bướm đêm, ong và muỗi có bốn chặng, nên chúng có nhộng.": {
           "variant": 2,
           "flags_before": [
@@ -121444,6 +123010,27 @@
           ],
           "chosen_at": "2026-12-02T13:51:25.447Z"
         },
+        "Đúng rồi. Không có chúng, lá chất đống và rễ cây thiếu chất dinh dưỡng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi không có chúng lá chất đóng và rễ cây thiếu chất dinh dưỡng",
+            "đúng rồi không có chúng lá chất đóng và rễ cây thiếu chất dinh dưỡng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.500Z"
+        },
         "Đúng rồi. Không có sinh vật phân huỷ, lá chất đống và rễ cây thiếu chất dinh dưỡng.": {
           "variant": 0,
           "flags_before": [
@@ -121542,6 +123129,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.839Z"
+        },
+        "Đúng rồi. Lông mao, lông vũ và sáu chân đều kiểm tra được, nên dùng chúng để xếp nhóm sinh vật.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi lông mau lông vũ và sáu chân đều kiểm tra được nên dùng chúng để xếp nhóm sinh vật",
+            "đúng rồi lông mau lông vũ và sáu chân đều kiểm tra được nên dùng chúng để xếp nhóm sinh vật"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.464Z"
         },
         "Đúng rồi. Lần mờ nghĩa là hành tinh đã chắn ánh sáng. Độ sâu cho biết cỡ, khoảng cách cho biết thời gian một vòng.": {
           "variant": 2,
@@ -124730,6 +126338,25 @@
           ],
           "chosen_at": "2026-11-28T22:06:47.749Z"
         },
+        "Để dựng một khoá, em liệt kê các sinh vật. Rồi tìm một đặc điểm chia chúng làm hai. Cứ đặt câu hỏi mới tới khi mỗi nhóm chỉ còn một sinh vật. Cùng một nhóm có thể dùng nhiều khoá khác nhau. Vài câu hỏi tốt có thể gọi tên mọi sinh vật.": {
+          "variant": 1,
+          "flags_before": [
+            "long_pause"
+          ],
+          "flags_after": [],
+          "heard": [
+            "để dựng một khóa em liệt kê các sinh vật rồi tìm một đặc điểm chia chúng làm hai cứ đặt câu hỏi mới tới khi mỗi nhóm chỉ còn một sinh vật cùng một nhóm có thể dùng nhiều khóa khác nhau vài câu hỏi tốt có thể gọi tên mọi sinh vật",
+            "để dựng một khóa em liệt kê các sinh vật rồi tìm một đặc điểm chia chúng làm hai cứ đặt câu hỏi mới tới khi mỗi nhóm chỉ còn một sinh vật cùng một nhóm có thể dùng nhiều khóa khác nhau vài câu hỏi tốt có thể gọi tên mọi sinh vật"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.505Z"
+        },
         "Để hoa dại mọc": {
           "variant": 2,
           "flags_before": [
@@ -124826,6 +126453,25 @@
             4
           ],
           "chosen_at": "2026-11-19T03:35:52.055Z"
+        },
+        "Đỉnh núi vẫn nằm dưới nước. Nên đó là núi ngầm, không phải hòn đảo.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đỉnh núi vẫn nằm dưới nước nên đó là núi ngầm không phải hòn đảo",
+            "đỉnh núi vẫn nằm dưới nước nên đó là núi ngầm không phải hòn đảo"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.383Z"
         },
         "Đỉnh Ê-vơ-rét mỗi năm vẫn cao thêm vài mi-li-mét!": {
           "variant": 0,
@@ -125486,6 +127132,27 @@
             4
           ],
           "chosen_at": "2026-12-04T22:56:27.995Z"
+        },
+        "Động vật có xương sống chia thành năm nhóm. Cá thở bằng mang. Ếch có da ẩm và đẻ trứng trong nước. Chúng là lưỡng cư. Rắn có vảy khô và đẻ trứng trên cạn. Chúng là bò sát. Chim và thú là hai nhóm còn lại.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "động vật có xương sống chia thành năm nhóm cá thở bằng mang ếch có da ẩm và đẻ trứng trong nước chúng là lưỡng cư rắn có vẫy khô và đẻ trứng trên cạn chúng là bò sát chim và thú là hai nhóm còn lại",
+            "động vật có xương sống chia thành năm nhóm cá thở bằng mang ếch có da ẩm và đẻ trứng trong nước chúng là lưỡng cư rắn có vẫy khô và đẻ trứng trên cạn chúng là bò sát chim và thú là hai nhóm còn lại"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T22:24:20.464Z"
         },
         "Động vật có xương sống chia thành năm nhóm: cá, lưỡng cư, bò sát, chim và thú. Cá sống dưới nước và thở bằng mang. Lưỡng cư, như ếch, có da ẩm và đẻ trứng có lớp nhầy trong nước. Bò sát có vảy khô và đẻ trứng vỏ dai.": {
           "variant": 0,
@@ -129269,6 +130936,27 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.659Z"
+        },
+        "ở bể bơi sâu, nước cũng ép vào tai em": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ở bể bơi sâu nước cũng ép vào tay em",
+            "ở bể bơi sâu nước cũng ép vào tay em"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-12-08T23:00:23.402Z"
         },
         "ở gần Sa Pa, miền Bắc": {
           "variant": 1,
