@@ -81,7 +81,7 @@
           }
         ]
       },
-      "title": "Two kinds of plankton, magnified many times",
+      "title": "Two kinds of plankton, made many times bigger",
       "note": "Designer ghép 23/11: tray_green (trên) và tray_copepod (dưới) xếp dọc, cách nhau dải giấy điệp, khung 0,85:1; không chữ, nhãn, mũi tên, vạch tỉ lệ."
     },
     "learn.explore.explore_eaters": {
@@ -302,7 +302,7 @@
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Back_to_the_basics.png",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Back_to_the_basics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tiny glassy shapes, magnified many times",
+      "title": "Tiny glassy shapes, made many times bigger",
       "author": "Nicholas Wedige",
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Back_to_the_basics.png",
@@ -391,9 +391,6 @@
     },
     "vocab.krill": {
       "same_as": "q4.q4_krill"
-    },
-    "vocab.magnify": {
-      "same_as": "learn.explore.explore_drift"
     },
     "reward.glowing_sea_card": {
       "source": "Wikimedia Commons",

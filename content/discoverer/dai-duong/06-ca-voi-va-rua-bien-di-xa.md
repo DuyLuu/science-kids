@@ -30,6 +30,9 @@ vi: Em kể được cá voi và rùa biển di cư thế nào.
 3.en: Sea turtles live at sea. Mother turtles come to the beach to lay eggs.
 3.vi: Rùa biển sống ngoài biển. Rùa mẹ lên bãi biển để đẻ trứng.
 > Mỗi ý là hai câu ngắn, câu dài nhất chín từ EN. Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng (bảng ghép ở ticket).
+> K1–K16 (SK-148, 09/12): trước sửa trượt nặng K5 (không câu hỏi trục; câu hỏi duy nhất là ví dụ ô Rùa biển "scientists still study"), K10 (q4 "the babies swim off, years later mothers return" và q2 "she covers the nest with sand" nói điều ô Học không dạy); nhẹ K4 (di cư, "rất xa" chỉ có tên nơi, không so sánh), K13 (giải thích q1, q3, q4, q5 chép câu chính), K15 (ô Cá voi lưng gù, Rùa biển, Rùa con 4 ví dụ). Bậc **viết lại chữ**. Sau: đạt cả 16; K14 tay 3 khái niệm (migrate, nest, hatch), tên con vật có ảnh: humpback whale; máy 4 → thật 1, pm nhận ở mức bài 09/12: `humpback whales` là tên con vật có ảnh; `air breathers` là nhãn ô đời thường; `migration` cùng gốc với `migrate` (luật 1.1, máy tách vì hậu tố, lỗi máy ghi nợ dev).
+> Soát K5, K8, K10, K13: K5 trục dưới `## Học`, ô cuối trả lời ("they come back"), câu hỏi dẫn ở ví dụ ba ô đầu. K8 ba ý tả trước, "They migrate" là câu đặt tên đứng sau lời tả. K10 q1 ↔ ô Cá voi lưng gù; q2, q3 ↔ ô Rùa biển ví dụ một; q4 ↔ ô Rùa biển, Rùa con; q5 ↔ ô Rùa biển ví dụ hai; q6 ↔ ô Rùa biển. K13 các `explanation_correct` có "so"/"to"/"Like" hoặc là câu Từ mới (q2).
+> Soát vòng 3 (SK-148, 09/12): K13 q2, q5, q6 `explanation_correct` có "so" thay vì chép ví dụ hay `correction` trần; q5 bỏ "Like going home" (nhân hoá nhẹ) và dòng [CẦN KIỂM] về so sánh đó; q6 đổi cùng `correction` của `sea_turtles_live_on_beach` ở `_topic.md`. `version` giữ (đổi chữ cùng nghĩa). K1–K16 vẫn đạt; K14 không đổi.
 > [CẦN KIỂM] Một số đàn cá voi lưng gù đi khoảng tám nghìn ki-lô-mét mỗi chiều (giữa vùng biển gần Nam Cực và vùng biển ấm gần nước Úc; giữa A-lát-xca và Ha-oai); cá voi con sinh ra ở vùng biển ấm. Rùa biển cái thường quay về đẻ trứng ở vùng bãi biển nơi nó nở ra; rùa đực gần như không lên bờ.
 
 ## Khởi động
@@ -57,8 +60,8 @@ sentence.vi: Ở biển sâu không có cây nào mọc. Vì dưới đó không
 answers: w1_sunlight
 hint.en: Remember the plant in a dark cupboard.
 hint.vi: Em nhớ lại cái cây để trong tủ tối nhé.
-explanation_correct.en: Deep sea animals eat food that sinks from above.
-explanation_correct.vi: Con vật biển sâu ăn thức ăn từ trên chìm xuống.
+explanation_correct.en: Plants need sunlight, so none grow where it is dark.
+explanation_correct.vi: Cây cần ánh nắng, nên chỗ tối không cây nào mọc.
 explanation_wrong.en: There is no sunlight, so no plants can grow.
 explanation_wrong.vi: Không có ánh nắng nên không cây nào mọc được.
 > Ôn ô Không có cây và câu q6 bài 5 (gợi ý chép cảnh "cây trong tủ tối" của q6). Ba thẻ là danh từ chỉ thứ có trong tự nhiên, cùng là ảnh chụp; cát và muối đều có ở biển sâu nên là bẫy hợp lý. Hình câu hỏi là đáy biển sâu tối (cùng ảnh ô Không có cây bài 5), không phải thẻ nào.
@@ -136,15 +139,16 @@ feedback_false.vi: Vực sâu đi xuống còn xa hơn núi vươn lên.
 > [CẦN KIỂM] Vực Ma-ri-a-na sâu khoảng mười một ki-lô-mét; đỉnh Ê-vơ-rét cao khoảng tám phẩy tám ki-lô-mét (đã ghi ở bài 1).
 
 ## Học
+> Câu hỏi trục: Do sea animals come back after a long trip? · Con vật biển đi xa rồi có quay về không?
 
-> Năm ô: nhắc lại (cá voi, rùa biển ngoi lên thở; rùa con bò ra biển), ý một (di cư), ý hai (cá voi lưng gù), ý ba (rùa biển), rồi ô Rùa con (nửa sau hành trình của rùa, nền cho câu q4, q5).
+> Năm ô: nhắc lại (cá voi, rùa biển ngoi lên thở; ví dụ ba là câu hỏi dẫn "bơi được xa tới đâu"), ý một (di cư), ý hai (cá voi lưng gù), ý ba (rùa biển), rồi ô Rùa con (nửa sau hành trình của rùa, nền cho câu q4, q5; câu chính trả lời trục: rùa con ra biển, nhiều năm sau rùa mẹ quay về làm tổ).
 > Ô Di cư là sơ đồ giấy cắt (SK-066 mục E: biển lạnh và biển ấm nối bằng dải đường đi, cá voi ở ba vị trí mờ dần, không bản đồ). Bốn ô còn lại là ảnh chụp.
 > Chữ cần dạy trước khi hỏi: "to have babies" (q1) ở ô Cá voi lưng gù; "nest" (q2) ở ví dụ một ô Rùa biển; "where she hatched" (q5) ở ví dụ hai ô Rùa biển; bốn bước của câu q4 ở ô Rùa biển và ô Rùa con.
 
 ### explore
 id: c3ea059b-4066-44d9-9714-63b2eca3a184
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -160,11 +164,11 @@ image.alt.en: A whale breathing out at the top of the sea
 image.alt.vi: Cá voi thở ra trên mặt biển
 examples.1.en: a whale breathes out a tall spray
 examples.1.vi: cá voi thở ra một cột hơi nước phun cao
-examples.2.en: baby turtles crawl to the sea
-examples.2.vi: rùa con bò ra biển
-examples.3.en: both can swim very, very far
-examples.3.vi: cả hai đều bơi được rất, rất xa
-> Nhắc lại *Hô hấp* bài 1, 4 (thở bằng phổi) và Explorer #9 bài 5 Khởi động (rùa con bò ra biển), không dạy lại. Ví dụ ba dẫn sang ô Di cư.
+examples.2.en: a turtle lifts its head to breathe
+examples.2.vi: rùa ngoi đầu lên để thở
+examples.3.en: how far can they swim?
+examples.3.vi: chúng bơi được xa tới đâu nhỉ?
+> Nhắc lại *Hô hấp* bài 1, 4 (thở bằng phổi), không dạy lại. SK-148: ví dụ hai thay "rùa con bò ra biển" (ý đó nay ở ô Rùa con, K15); ví dụ ba là câu hỏi dẫn (K5) sang ô Di cư.
 
 #### group explore_migrate
 label.en: Migration
@@ -175,13 +179,14 @@ sentence.vi: Có con vật biển mỗi năm bơi rất xa rồi quay về. Đó
 image.brief: [hình vẽ] Giấy cắt style E (SK-066), khung dọc vừa khung ô Học 0,8 tới 0,89 trên 1, nhìn nghiêng từ trên cao xuống mặt biển: nửa trên là biển lạnh (nước chàm nhạt, vài tảng băng trắng trôi, một đám chấm hồng nhỏ là thức ăn); nửa dưới là biển ấm (nước gỉ đồng sáng, vài đảo tròn xanh lá không giống nơi thật nào; "ấm" chỉ thể hiện bằng màu nước, không vẽ Mặt Trời vì nhìn từ trên xuống bé sẽ đọc thành vật tròn nổi trên biển). Một dải đường đi màu kem nhạt cong mềm nối biển lạnh với biển ấm. Trên dải có ba con cá voi lưng gù giấy cắt (thân sẫm, vây ngực dài trắng), bản gần biển lạnh mờ nhất, bản ở biển ấm rõ nhất và có một cá voi con nhỏ bơi sát bên. Không Mặt Trời, không bản đồ, không đất liền thật, không bờ biển thật, không mũi tên, không chữ, không số, không mặt người trên con vật. Mọi chủ thể cách mép khung dọc 0,8 ít nhất ba mươi lăm điểm ảnh. Từ `migrate` dùng lại.
 image.alt.en: Whales swimming from a cold sea to a warm sea
 image.alt.vi: Cá voi bơi từ biển lạnh tới biển ấm
-examples.1.en: a long trip, made again every year
-examples.1.vi: một chuyến đi dài, năm nào cũng lặp lại
-examples.2.en: they travel to find food or a place for babies
-examples.2.vi: chúng đi tìm thức ăn, hay tìm chỗ để sinh con
+examples.1.en: like a trip home for Tet, and back
+examples.1.vi: như chuyến về quê ăn Tết rồi quay lại
+examples.2.en: they go to find food or have babies
+examples.2.vi: chúng đi tìm thức ăn, hoặc để sinh con
 examples.3.en: some fish and birds migrate, too
 examples.3.vi: có loài cá và loài chim cũng di cư
 > Hình chỉ tả một chiều đi (lạnh tới ấm) bằng bản mờ dần; chiều về nằm ở chữ ("then return", ví dụ một). Không vẽ mũi tên (SK-066 mục E).
+> SK-148: ví dụ một đổi thành so sánh đời thường (K4, ý "đi rất xa rồi quay về, năm nào cũng vậy"); ví dụ hai nói lý do đi (nối ô Cá voi lưng gù). [CẦN KIỂM] so sánh mới "chuyến về quê ăn Tết rồi quay lại": đúng ở điểm đi xa rồi quay về, năm nào cũng lặp lại; khác ở chỗ cá voi không "về nhà" mà về nơi kiếm ăn.
 
 #### group explore_humpback
 label.en: Humpback whales
@@ -192,15 +197,13 @@ sentence.vi: Cá voi lưng gù kiếm ăn ở biển lạnh. Chúng bơi tới b
 image.brief: [ảnh] Cá voi lưng gù mẹ và cá voi con bơi sát nhau dưới làn nước xanh trong của vùng biển ấm, chụp dưới nước; ảnh NOAA Fisheries phạm vi công cộng (thường chụp theo giấy phép nghiên cứu; đọc dòng credit, loại ảnh "Courtesy of" người ngoài); không người, không thuyền, không chữ, không số giấy phép in trên ảnh. Thẻ Chơi `tray_calf`, lựa chọn câu q1, từ `humpback_whale` dùng lại. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
 image.alt.en: A big whale and a baby whale swimming
 image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
-examples.1.en: cold seas are full of food
-examples.1.vi: biển lạnh có rất nhiều thức ăn
-examples.2.en: some swim from near Antarctica to near Australia
-examples.2.vi: có đàn bơi từ vùng biển gần Nam Cực tới gần nước Úc
-examples.3.en: others swim from Alaska to Hawaii
-examples.3.vi: có đàn bơi từ A-lát-xca tới Ha-oai
-examples.4.en: the calf grows, then swims back with its mother
-examples.4.vi: cá voi con lớn lên rồi theo mẹ bơi về
-> G5: hai đường đi ở hai đại dương khác nhau, không gắn với Việt Nam. Ví dụ là tên nơi, không vẽ thành bản đồ.
+examples.1.en: some swim from Alaska to Hawaii
+examples.1.vi: có đàn bơi từ A-lát-xca tới Ha-oai
+examples.2.en: others swim from Antarctica to Australia
+examples.2.vi: có đàn bơi từ vùng biển Nam Cực tới nước Úc
+examples.3.en: the calf swims back with its mother
+examples.3.vi: cá voi con theo mẹ bơi về
+> G5: hai đường đi ở hai đại dương khác nhau, không gắn với Việt Nam. Ví dụ là tên nơi, không vẽ thành bản đồ. SK-148: bỏ "biển lạnh có rất nhiều thức ăn" (ý mới, K15 ≤ ba ví dụ; q1 chỉ cần "kiếm ăn ở biển lạnh" của câu chính) và rút "gần Nam Cực, gần nước Úc" thành tên nơi; ví dụ ba còn đúng điều thẻ Chơi "mẹ con bơi về" cần.
 > [CẦN KIỂM] như dòng `>` dưới Ý chính; cá voi con lớn lên ở biển ấm rồi theo mẹ về biển lạnh.
 
 #### group explore_turtle
@@ -218,17 +221,15 @@ examples.2.en: she often returns near the beach where she hatched
 examples.2.vi: rùa mẹ thường quay về gần bãi biển nơi nó đã nở ra
 examples.3.en: green turtles nest in Costa Rica, Australia and Vietnam
 examples.3.vi: rùa xanh đẻ trứng ở Cô-xta Ri-ca, nước Úc và Côn Đảo của Việt Nam
-examples.4.en: scientists still study how they find the way
-examples.4.vi: các nhà khoa học vẫn đang tìm hiểu chúng tìm đường thế nào
-> Ô sửa `sea_turtles_live_on_beach` (câu q6). G5: Côn Đảo (đảo ven bờ, luật SK-058) đứng cạnh Cô-xta Ri-ca và nước Úc. Ví dụ bốn là câu duy nhất về cách tìm đường (ticket bài 6), không nói từ trường.
+> Ô sửa `sea_turtles_live_on_beach` (câu q6). G5: Côn Đảo (đảo ven bờ, luật SK-058) đứng cạnh Cô-xta Ri-ca và nước Úc (ví dụ Việt Nam không tính K15). SK-148: bỏ ví dụ bốn "nhà khoa học vẫn đang tìm hiểu chúng tìm đường thế nào" (ý mới, không Quiz nào hỏi, K15 ≤ ba ví dụ); vẫn không nói từ trường.
 > [CẦN KIỂM] Rùa xanh đẻ trứng ở Côn Đảo, Cô-xta Ri-ca (Tortuguero), nước Úc; rùa cái thường quay về vùng bãi biển nơi nó nở ra.
 
 #### group explore_babies
 label.en: Baby turtles
 label.vi: Rùa con
 color: nau_dat
-sentence.en: Baby turtles hatch and crawl straight to the sea.
-sentence.vi: Rùa con nở ra rồi bò thẳng ra biển.
+sentence.en: Baby turtles hatch and crawl to the sea. Years later, mother turtles come back to nest.
+sentence.vi: Rùa con nở ra rồi bò ra biển. Nhiều năm sau, rùa mẹ quay về làm tổ.
 image.brief: Dùng lại hình `tray_turtles` ở bài `lon-len/con-vat-de-trung`. Từ khoá tìm ảnh (EN): sea turtle hatchlings beach; Chelonia mydas hatchlings; baby sea turtles crawling sand
 image.alt.en: Baby turtles on the sand
 image.alt.vi: Rùa con bò trên cát
@@ -238,9 +239,7 @@ examples.2.en: they head for the bright sea
 examples.2.vi: chúng bò về phía mặt biển sáng
 examples.3.en: they swim far and grow for many years
 examples.3.vi: rùa con bơi ra xa và lớn lên trong nhiều năm
-examples.4.en: years later, mothers come back to nest
-examples.4.vi: nhiều năm sau, rùa mẹ quay về làm tổ
-> Nửa sau hành trình của rùa; câu q4 xếp bốn bước. Không tả nguy hiểm trên đường ra biển (không cảnh ăn mồi, luật chung 10).
+> Nửa sau hành trình của rùa; câu q4 xếp bốn bước. Không tả nguy hiểm trên đường ra biển (không cảnh ăn mồi, luật chung 10). SK-148: ô cuối trả lời câu hỏi trục (có quay về: "Years later, mother turtles come back to nest"); chuyển vế "nhiều năm sau, rùa mẹ quay về" từ ví dụ bốn lên câu chính, bỏ ví dụ bốn (K15 ≤ ba ví dụ). Câu chính hai câu cùng một mạch thời gian, mỗi câu ≤ tám từ.
 > [CẦN KIỂM] Rùa con mới nở bò về phía chân trời sáng hơn (mặt biển); rùa xanh mất nhiều năm mới trưởng thành (rùa cái khoảng 25 tới 35 năm, NOAA Fisheries; bản trước ghi "hai mươi năm hay hơn", sửa theo tester SK-066 vòng 3).
 
 ### new_words
@@ -342,10 +341,10 @@ image.alt.en: Big waves on a wide ocean
 image.alt.vi: Sóng lớn giữa đại dương rộng
 hint.en: Think what each sea is best for.
 hint.vi: Em nghĩ xem mỗi vùng biển hợp với việc gì nhé.
-explanation_correct.en: Calves are born and grow strong in warm water.
-explanation_correct.vi: Cá voi con chào đời và lớn khoẻ ở vùng nước ấm.
-explanation_wrong.en: The answer is to have babies.
-explanation_wrong.vi: Đáp án là để sinh con.
+explanation_correct.en: They swim there so their babies can be born.
+explanation_correct.vi: Chúng bơi tới đó để cá voi con được sinh ra.
+explanation_wrong.en: The answer is to have babies. Cold seas are for food.
+explanation_wrong.vi: Đáp án là để sinh con. Biển lạnh là nơi kiếm ăn.
 > DOK 1: nhớ lại ý hai. Hình câu hỏi là mặt đại dương, không thấy cá voi con. Lựa chọn sai: kiếm ăn (đúng việc, sai nơi), đẻ trứng (việc của rùa).
 
 #### option q1_food
@@ -391,12 +390,11 @@ sentence.vi: Rùa mẹ đẻ trứng vào một cái {1}.
 answers: q2_nest
 hint.en: Remember what she digs in the sand first.
 hint.vi: Em nhớ lại rùa mẹ đào gì trong cát trước nhé.
-explanation_correct.en: She covers the nest with sand, then returns to sea.
-explanation_correct.vi: Rùa mẹ lấp cát lên tổ rồi quay về biển.
+explanation_correct.en: She lays eggs on land, so she digs a nest.
+explanation_correct.vi: Rùa mẹ đẻ trứng trên bãi, nên đào một cái tổ.
 explanation_wrong.en: The answer is nest, a hole dug in sand.
 explanation_wrong.vi: Đáp án là tổ, một cái hố đào trong cát.
-> Câu Từ mới: ô trống là từ core `nest`; câu không có chữ "nest". Ba thẻ là danh từ số ít chỉ nơi chốn, cùng là ảnh chụp. Hình câu hỏi là vệt rùa bò (không thấy tổ, không thấy trứng).
-> [CẦN KIỂM] Rùa mẹ lấp cát lên tổ trước khi về biển.
+> Câu Từ mới: ô trống là từ core `nest`; câu không có chữ "nest". Ba thẻ là danh từ số ít chỉ nơi chốn, cùng là ảnh chụp. Hình câu hỏi là vệt rùa bò (không thấy tổ, không thấy trứng). SK-148 (K10): `explanation_correct` bỏ "lấp cát lên tổ rồi về biển" (ô Học không nói), chỉ còn "đào tổ trong cát" (ô Rùa biển ví dụ một).
 
 #### bank q2_wave
 label.en: wave
@@ -437,8 +435,8 @@ image.alt.en: Soft, pale sand by calm water
 image.alt.vi: Bãi cát mịn, màu nhạt bên làn nước lặng
 hint.en: Think where each animal spends most of its days.
 hint.vi: Em nghĩ xem mỗi con vật sống phần lớn thời gian ở đâu nhé.
-explanation_correct.en: Only mother sea turtles come onto beaches, to nest.
-explanation_correct.vi: Chỉ rùa biển mẹ lên bãi biển, để làm tổ đẻ trứng.
+explanation_correct.en: Mother turtles live at sea. So they come ashore only to nest.
+explanation_correct.vi: Rùa mẹ sống ngoài biển. Nên chúng chỉ lên bờ để làm tổ.
 explanation_wrong.en: The answer is the sea turtle. Mothers nest on beaches.
 explanation_wrong.vi: Đáp án là rùa biển. Rùa mẹ lên bãi biển làm tổ.
 > DOK 2: so ba con vật biển theo nơi sống. **Một** đáp án đúng (`_topic.md` bảng `multi_choice`). Bẫy: cá heo (sống cả đời dưới nước), cua cát (ở bãi cát hằng ngày). Cả ba ảnh chụp; ảnh rùa là rùa đang bơi, không phải rùa trên cát (để không lộ đáp án bằng hình).
@@ -485,8 +483,8 @@ image.alt.vi: Rùa biển đang bơi
 answer: q4_mother, q4_eggs, q4_hatch, q4_to_sea
 hint.en: Think what must happen before babies can hatch.
 hint.vi: Em nghĩ xem phải có gì trước thì rùa con mới nở được nhé.
-explanation_correct.en: The babies swim off. Years later, mothers return.
-explanation_correct.vi: Rùa con bơi đi. Nhiều năm sau, rùa mẹ quay về.
+explanation_correct.en: Eggs must come first, so babies can hatch and crawl.
+explanation_correct.vi: Trứng phải có trước, nên rùa con mới nở ra và bò đi.
 explanation_wrong.en: First the mother comes up and lays eggs. Babies hatch, then crawl to sea.
 explanation_wrong.vi: Đầu tiên rùa mẹ lên bãi đẻ trứng. Rùa con nở ra rồi bò ra biển.
 > DOK 2: xếp bốn bước hành trình của rùa (gợi ý của ticket bài 6). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. Bốn thẻ ảnh chụp, cắt dọc khoảng 0,72 trên 1; không thẻ nào trỏ `same_as` tới hình ghép ngang. Hình câu hỏi là rùa đang bơi giữa biển, không phải thẻ nào.
@@ -532,11 +530,12 @@ image.alt.en: Baby turtles on the sand
 image.alt.vi: Rùa con bò trên cát
 hint.en: Remember the mother turtle's long trip back.
 hint.vi: Em nhớ lại chuyến đi dài trở về của rùa mẹ nhé.
-explanation_correct.en: Mothers often nest near the beach where they hatched.
-explanation_correct.vi: Rùa mẹ thường làm tổ gần bãi biển nơi nó đã nở ra.
-explanation_wrong.en: The answer is a beach near here.
-explanation_wrong.vi: Đáp án là một bãi biển gần nơi này.
+explanation_correct.en: She returns near where she hatched, so she nests there.
+explanation_correct.vi: Rùa mẹ quay về gần nơi nó nở ra, nên làm tổ ở đó.
+explanation_wrong.en: The answer is a beach near here. She returns to where she hatched.
+explanation_wrong.vi: Đáp án là bãi biển gần nơi này. Rùa mẹ quay về nơi nó nở ra.
 > DOK 2: áp ví dụ hai ô Rùa biển vào một tình huống mới. Hình câu hỏi là rùa con trên cát (tình huống), không phải lựa chọn nào. Cả bốn ảnh chụp.
+> SK-148 vòng 3 (09/12): bỏ so sánh "Like going home" (nhân hoá nhẹ); `explanation_correct` nói thẳng lý do theo ví dụ hai ô Rùa biển, nên không còn so sánh mới cần [CẦN KIỂM].
 
 #### option q5_deep
 correct: false
@@ -589,14 +588,14 @@ image.alt.en: A big turtle crawling up the sand
 image.alt.vi: Con rùa lớn bò lên bãi cát
 hint.en: Think why a turtle would come onto the sand.
 hint.vi: Em nghĩ xem vì sao một con rùa lại lên bãi cát nhé.
-explanation_correct.en: Sea turtles live at sea. Mothers come ashore to lay eggs.
-explanation_correct.vi: Rùa biển sống ngoài biển. Chỉ rùa mẹ lên bờ để đẻ trứng.
+explanation_correct.en: Sea turtles live at sea. So mothers come ashore only to lay eggs.
+explanation_correct.vi: Rùa biển sống ngoài biển. Nên chỉ rùa mẹ lên bờ để đẻ trứng.
 explanation_wrong.en: Sea turtles spend almost all their lives at sea.
 explanation_wrong.vi: Rùa biển sống gần như cả đời ngoài biển.
 feedback_true.en: Those turtles were mothers nesting, or new babies.
 feedback_true.vi: Những con rùa đó là rùa mẹ lên đẻ trứng, hoặc rùa con mới nở.
 > DOK 3: bắt lỗi một suy luận từ điều thấy được (thấy rùa trên bãi cát nên nghĩ rùa sống ở đó). Hình câu hỏi là điều Na thấy (rùa mẹ bò lên bãi cát), không phải bằng chứng bác lời Na.
-> `explanation_correct` đúng chữ `correction` của key ở `_topic.md` (năm và sáu từ EN), đứng một mình được.
+> `explanation_correct` đúng chữ `correction` của key ở `_topic.md` (năm và tám từ EN), đứng một mình được. SK-148 vòng 3: cả hai thêm "So" cho có lý do (K13), `version` giữ.
 
 ## Từ vựng
 

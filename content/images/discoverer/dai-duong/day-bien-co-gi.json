@@ -267,9 +267,6 @@
       "same_as": "q2_ocean_floor",
       "lesson": "da-va-dat/vo-trai-dat"
     },
-    "vocab.plain": {
-      "same_as": "tray.tray_deep_mud"
-    },
     "reward.seamount_card": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Coral_garden_Sibelius_Seamount.jpg",

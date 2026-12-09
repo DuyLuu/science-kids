@@ -382,7 +382,7 @@ label.en: taste
 label.vi: vị
 feedback.en: Salt has a taste. Shadows do not.
 feedback.vi: Muối có vị. Bóng thì không.
-image.brief: Dùng lại hình `crystal` ở bài `dai-duong/vi-sao-nuoc-bien-man`. Từ khoá tìm ảnh (EN): salt crystals macro cubes
+image.brief: Dùng lại hình `q2_salty` ở bài `anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay`. Từ khoá tìm ảnh (EN): salt crystals macro cubes
 image.alt.en: Tiny salt crystals shaped like cubes
 image.alt.vi: Tinh thể muối nhỏ hình khối vuông
 
@@ -606,7 +606,7 @@ image.alt.vi: Ki-ốt nhỏ giữa trưa gần như không có bóng
 
 - **Hình giấy cắt style E:** ô Học `explore_path` (ba Mặt Trời theo vòng cung, không vẽ bóng), `explore_sides` (hai nửa, bóng ngả ngược nhau); nền Chơi 5:6 (màu trời một ngày, không cây, không Mặt Trời) và bốn thẻ Chơi cùng một cái cây (sáng, trưa, chiều, đêm không bóng); hình câu q4 và bốn thẻ q4 (không vẽ Mặt Trời, bóng ngắn dần).
 - **Ảnh mới cần tìm (mười):** ô Học `explore_long` (cây một mình trên tuyết, bóng rất dài), `explore_short` (hàng dừa giữa trưa); lựa chọn `q3_cow`, `q3_rock` (mấy hòn đá nhỏ ở Balos), `q3_snow_tree`, `q3_sunset`; hình câu q5 (hai cây trên bãi cỏ công viên), q6 (ngựa vằn trong vườn thú); từ `sundial` (có số La Mã); thẻ `zero_shadow_day_card` (ki-ốt ở Lahaina).
-- **Ảnh mượn:** bài 5 `explore_closer`, `arrange_wall`, `arrange_middle`, `arrange_torch`, `explore_block`, `explore_cloud`, `q2_smell`; bài 1 `arrange_dawn`, `arrange_starry`; *Trái Đất tự quay* `explore_rise`; *Lá làm thức ăn cho cây* `tray_sunlight`; *Vì sao nước biển mặn* `crystal`.
+- **Ảnh mượn:** bài 5 `explore_closer`, `arrange_wall`, `arrange_middle`, `arrange_torch`, `explore_block`, `explore_cloud`, `q2_smell`; bài 1 `arrange_dawn`, `arrange_starry`; *Trái Đất tự quay* `explore_rise`; *Lá làm thức ăn cho cây* `tray_sunlight`; bài 1 `q2_salty`.
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_short` ba (ô Học, lựa chọn q1, từ noon); `explore_long` ba (ô Học, thẻ q2, từ length); `explore_sides` hai (ô Học, từ opposite). Mọi ảnh khác một chỗ.
 - **Đúng khoa học:** bóng ngả **ngược** phía Mặt Trời ở mọi hình; thẻ Trưa bóng ngắn ngay dưới gốc; thẻ Đêm không có bóng (không trăng). Ảnh q5: bóng phải ngả về phía người chụp hay ra xa nguồn sáng, đúng hướng.
 - **Màu:** Học: Đường đi của Mặt Trời `vang_hoe`, Mặt Trời thấp `do_son`, Mặt Trời cao `gi_dong`, Hai phía ngược nhau `cham`.

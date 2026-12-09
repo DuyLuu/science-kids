@@ -22,16 +22,19 @@ vi: Em nói được cái gì làm ra sóng và thuỷ triều.
 > G1–G5: tên bài, Mục tiêu, ý chính chỉ nói hiện tượng tự nhiên. Ví dụ Việt Nam (bãi cát rộng lúc triều xuống) đứng cạnh ví dụ nơi khác (vịnh ở Ca-na-đa).
 > Kế thừa: ô Học đầu nhắc lại *Mùa mưa bão* (bão mang sóng lớn), *Động đất và sóng thần* (sóng thần bắt đầu từ đáy biển) và *Mặt Trăng: trăng tròn, trăng khuyết* (Mặt Trăng đi quanh Trái Đất), mỗi ý một ví dụ, không dạy lại.
 > **Cách nói thuỷ triều (Quyết định 3):** "The Moon pulls on the sea." · "Mặt Trăng kéo nước biển." Không "gravity", "trọng lực", "lực hấp dẫn"; không nói số lần triều mỗi ngày; không giải thích vì sao nước dâng cả phía bên kia Trái Đất; không nói vai trò Mặt Trời, triều cường, triều kém. Chữ bé nghe chỉ là "nước lên, nước xuống mỗi ngày".
-> Không dạy: sóng thần (chỉ nhắc một ví dụ); bão (#5 bài 3); sóng bào mòn bờ đá (*Đá bị bào mòn theo thời gian*, nhắc một ví dụ). An toàn chỉ ở ô "Cùng người lớn" (SK-066 mục D); không câu Khởi động, Quiz nào hỏi về an toàn.
+> Không dạy: sóng thần (chỉ nhắc một ví dụ); bão (#5 bài 3); sóng bào mòn bờ đá (*Đá bị bào mòn theo thời gian*; vòng K15 đã bỏ, bài này không nhắc). An toàn chỉ ở ô "Cùng người lớn" (SK-066 mục D); không câu Khởi động, Quiz nào hỏi về an toàn.
 
 ## Ý chính
 1.en: Wind blowing over the sea makes waves. Stronger wind makes bigger waves.
 1.vi: Gió thổi trên mặt biển tạo ra sóng. Gió càng mạnh, sóng càng to.
-2.en: Every day, the sea rises and falls. This is the tide.
-2.vi: Mỗi ngày, nước biển dâng lên rồi rút xuống. Đó là thuỷ triều.
+2.en: Every day, the sea rises and falls. We call this the tide.
+2.vi: Mỗi ngày, nước biển dâng lên rồi rút xuống. Ta gọi đó là thuỷ triều.
 3.en: The Moon pulls on the sea. That pull makes the tides.
 3.vi: Mặt Trăng kéo nước biển. Nhờ vậy mới có thuỷ triều.
-> Ba ý của SK-066 bài 3, sửa chữ, không đổi ý. Mỗi ý hai câu, câu dài nhất bảy từ EN. Đi từ điều bé thấy và cảm được (gió, sóng), tới điều thấy được qua thời gian (nước lên xuống trong ngày), tới nguyên nhân không thấy (Mặt Trăng kéo).
+> Ba ý của SK-066 bài 3, giữ ý. Mỗi ý hai câu, mỗi câu ≤ 10 từ EN (đếm tay: 7 · 5 · 7 · 5 · 6 · 5). Đi từ điều bé thấy và cảm được (gió, sóng), tới điều thấy được qua thời gian (nước lên xuống trong ngày), tới nguyên nhân không thấy (Mặt Trăng kéo).
+> K1–K16 (SK-148, 09/12): trước trượt K3, K8 (ý hai "This is the tide"), K13 (q1–q5), K14 (máy có thể đếm wave, tide, high tide, low tide), K15 (ô Biển chuyển động, Sóng do gió, Mặt Trăng kéo mỗi ô bốn ví dụ; ví dụ sóng thần, bào mòn, nơi có triều lớn nhỏ là sự kiện mới), K4 (ý "Mặt Trăng kéo" không có so sánh; xem dòng K4 ở ô Mặt Trăng kéo); sau: 0 trượt (đếm tay), K14 tay = 3 (tide, high tide, low tide; `wave` đã học ở *Động đất và sóng thần*, hạ xuống `extra`).
+> Soát K5 đạt (trục "What moves the sea every day?", ô Biển chuyển động hỏi ở ví dụ ba, ô Mặt Trăng kéo là ô cuối trước "Cùng người lớn" trả lời); K8 đạt (ý hai "We call this the tide" là dạng được nhận; ý một, ba không thuật ngữ mới); K10 đạt (q1 ↔ ô Sóng do gió; q2 ↔ ô Thuỷ triều, Mặt Trăng kéo; q3 ↔ ô Thuỷ triều, Mặt Trăng kéo; q4 ↔ ô Sóng do gió ví dụ một, hai; q5 ↔ ô Thuỷ triều ví dụ hai; q6 ↔ ô Mặt Trăng kéo ví dụ hai, ba); K13 đạt (mọi `explanation_correct` có "so", "because" hay đối chiếu gió/Mặt Trăng).
+> Soát vòng 3 (SK-148, 09/12): q3 `explanation_wrong` nói đúng cả hai ("The Moon's pull makes tides, like this low tide"), hết ý "chỉ triều xuống do Mặt Trăng"; ô Thuỷ triều ví dụ ba nói nước ở vịnh (không phải vịnh dâng), ví dụ hai thêm "wet sand… sea floor" cho khớp lựa chọn đúng q5 và gợi ý cát ướt của thẻ Chơi (ô vẫn ba ví dụ, trừ ví dụ Việt Nam; `explore` `version` 2 → 3); q2 `explanation_correct` có lý do (K13). K1–K16 vẫn đạt; K14 không đổi.
 > [CẦN KIỂM] Phần lớn sóng biển do gió (sóng thần, sóng do tàu là ngoại lệ). Thuỷ triều do lực hút của Mặt Trăng và một phần của Mặt Trời; chữ cho trẻ chỉ nói Mặt Trăng kéo (Quyết định 3). Có nơi mỗi ngày một lần triều (phần lớn Vịnh Bắc Bộ), nhiều nơi hai lần, nên chữ cho trẻ không nói số lần.
 
 ## Khởi động
@@ -56,8 +59,8 @@ image.alt.vi: Dòng sông chảy ra biển
 answer: true
 hint.en: Think of where rivers flow before the sea.
 hint.vi: Em nghĩ xem sông chảy qua đâu trước khi ra biển nhé.
-explanation_correct.en: Rivers carry it there, a little at a time.
-explanation_correct.vi: Sông mang muối ra biển, mỗi lần một chút.
+explanation_correct.en: Rivers carry it there, so the sea gets salty.
+explanation_correct.vi: Sông mang muối ra đó, nên biển mặn dần.
 explanation_wrong.en: Sea salt comes from rocks, carried by rivers.
 explanation_wrong.vi: Muối biển đến từ đất đá, do sông mang ra.
 feedback_false.en: Rain and rivers carry salt from rocks to the sea.
@@ -79,8 +82,8 @@ image.alt.vi: Trăng tròn sáng trên nền trời đen
 answer: true
 hint.en: Think of the Moon's shapes over a month.
 hint.vi: Em nghĩ tới hình dạng trăng thay đổi trong một tháng nhé.
-explanation_correct.en: One trip around Earth takes about a month.
-explanation_correct.vi: Mỗi vòng quanh Trái Đất mất khoảng một tháng.
+explanation_correct.en: It goes round like a runner, one trip a month.
+explanation_correct.vi: Trăng đi vòng như người chạy quanh sân, mỗi tháng một vòng.
 explanation_wrong.en: The Moon goes around Earth in about a month.
 explanation_wrong.vi: Mặt Trăng đi một vòng quanh Trái Đất mất khoảng một tháng.
 feedback_false.en: The Moon travels around Earth about once a month.
@@ -112,9 +115,11 @@ feedback_true.vi: Gió bão mạnh làm biển động dữ dội.
 
 ## Học
 
+> Câu hỏi trục: What moves the sea every day? · Điều gì làm biển chuyển động mỗi ngày?
+> SK-148 (09/12): ô Biển chuyển động hỏi (ví dụ ba, EN và VI đều là câu hỏi); ô Mặt Trăng kéo (ô cuối, không tính "Cùng người lớn") trả lời: Mặt Trăng kéo nước biển, mỗi ngày nước lên xuống. Ô Sóng do gió, Thuỷ triều đi trước. Thứ tự ô và ghép ý chính [2,3,4] giữ.
 > Năm ô: ô đầu nhắc lại, ba ô giữa ứng với ba ý chính, ô cuối "Cùng người lớn":
 > - Biển chuyển động: nhắc lại #5 bài 3 (ví dụ một), #1 bài 5 (ví dụ hai), #7 bài 4 (ví dụ ba), mỗi ý một ví dụ. Ví dụ bốn là câu hỏi dẫn vào bài.
-> - Sóng do gió (ý chính một): ví dụ một, hai là "gió càng mạnh, sóng càng to"; ví dụ bốn nhắc sóng bào mòn bờ đá (*Đá bị bào mòn theo thời gian*), một câu.
+> - Sóng do gió (ý chính một): ví dụ một, hai là "gió càng mạnh, sóng càng to"; ví dụ bốn (sóng bào mòn bờ đá) đã bỏ ở vòng K15, còn ba ví dụ (xem dòng K15 bên dưới).
 > - Thuỷ triều (ý chính hai): cặp ảnh cùng một bờ biển lúc triều lên và triều xuống; ví dụ Việt Nam đứng cạnh Ca-na-đa (G5).
 > - Mặt Trăng kéo (ý chính ba): ảnh trăng tròn trên biển (*Mặt Trăng: trăng tròn, trăng khuyết*). Ví dụ hai, ba là bằng chứng sửa `tide_made_by_wind` (ngày lặng gió vẫn có triều).
 > - Cùng người lớn: an toàn (SK-066 mục D). App 0.1.0 chỉ hiện `explore_groups` đầu tiên, nên ô này là nhóm thứ năm của cùng khối.
@@ -123,7 +128,7 @@ feedback_true.vi: Gió bão mạnh làm biển động dữ dội.
 ### explore
 id: 6196942f-6e7f-4cc3-84e8-d5bd8130d12f
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -139,13 +144,11 @@ image.alt.en: Rows of waves rolling onto a beach
 image.alt.vi: Những hàng sóng xô vào bãi cát
 examples.1.en: storms bring big, rough waves
 examples.1.vi: bão mang tới sóng lớn, biển động
-examples.2.en: a tsunami is different: it starts from the sea floor
-examples.2.vi: sóng thần thì khác, nó bắt đầu từ đáy biển
-examples.3.en: the Moon goes around Earth
-examples.3.vi: Mặt Trăng đi quanh Trái Đất
-examples.4.en: what moves the sea every day?
-examples.4.vi: điều gì làm biển chuyển động mỗi ngày?
-> Ba ví dụ đầu nhắc lại ba bài trước, mỗi bài một câu, không dạy lại. Ví dụ hai khớp `correction` của `tsunami_from_wind` ở *Động đất và sóng thần* (sóng thần bắt đầu từ đáy biển). Chữ VI ví dụ hai dùng dấu phẩy thay dấu hai chấm cho dễ nghe.
+examples.2.en: the Moon goes around Earth
+examples.2.vi: Mặt Trăng đi quanh Trái Đất
+examples.3.en: what moves the sea every day?
+examples.3.vi: điều gì làm biển chuyển động mỗi ngày?
+> K15 (SK-148): ba ví dụ; bỏ "a tsunami is different: it starts from the sea floor" (sự kiện riêng, không câu nào hỏi; ý sóng thần vẫn ở *Động đất và sóng thần*). Ví dụ một, hai nhắc lại *Mùa mưa bão* và *Mặt Trăng*, không dạy lại. Ví dụ ba là câu hỏi trục (K5): ô Mặt Trăng kéo trả lời.
 
 #### group explore_wind
 label.en: Wind waves
@@ -162,9 +165,7 @@ examples.2.en: a strong wind makes big waves
 examples.2.vi: gió mạnh làm ra sóng to
 examples.3.en: waves roll in and break on the shore
 examples.3.vi: sóng xô vào rồi vỡ tung trên bờ
-examples.4.en: over many years, waves wear away rocky shores
-examples.4.vi: qua nhiều năm, sóng bào mòn bờ đá
-> Ví dụ một, hai là vế sau của ý chính một (nền cho câu q4). Ví dụ bốn nhắc *Đá bị bào mòn theo thời gian* một câu.
+> K15 (SK-148): ba ví dụ; bỏ "over many years, waves wear away rocky shores" (sự kiện riêng, không câu nào hỏi; ý bào mòn vẫn ở *Đá bị bào mòn theo thời gian*). Ví dụ một, hai là vế sau của ý chính một (chữ cho K10 của q1, q4).
 
 #### group explore_tide
 label.en: Tide
@@ -176,15 +177,15 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-066), chuỗi hai khung cùng
 image.alt.en: The same beach at high tide and low tide
 image.alt.vi: Cùng một bãi biển lúc triều lên và lúc triều xuống
 > Designer 23/11: dùng phương án dự phòng (không có cặp ảnh thật cùng chỗ hợp lệ), nên ô này là hình giấy cắt, không còn là hình ghép từ `tray_high_tide`, `tray_low_tide`. `alt` giữ vì vẫn tả đúng hình (một bãi biển, hai lúc). Kệ Chơi và Quiz vẫn toàn ảnh chụp; ô Học không tính vào luật một câu một kiểu hình.
-examples.1.en: high tide: the water comes far up
-examples.1.vi: triều lên, nước dâng cao lên bãi
-examples.2.en: low tide: wide sand and rocks appear
-examples.2.vi: triều xuống, lộ ra bãi cát, bãi đá rộng
-examples.3.en: in Canada, some bays rise very, very high
+examples.1.en: the water comes far up: high tide
+examples.1.vi: nước dâng cao lên bãi, đó là triều lên
+examples.2.en: wet sand, rocks and sea floor appear: low tide
+examples.2.vi: lộ ra bãi cát ướt, bãi đá và đáy biển, đó là triều xuống
+examples.3.en: in some Canadian bays, the water rises very high
 examples.3.vi: ở Ca-na-đa, có vịnh nước dâng lên rất, rất cao
 examples.4.en: on Vietnam's beaches, low tide shows wide sand
 examples.4.vi: ở bãi biển Việt Nam, triều xuống lộ bãi cát rộng
-> Ví dụ Việt Nam đứng cạnh Ca-na-đa (G5). Không nói số lần triều mỗi ngày (Quyết định 3). Chữ VI dùng dấu phẩy thay dấu hai chấm.
+> K3 (SK-148): ví dụ một, hai đặt tên sau lời tả ("the water comes far up: high tide"; "wide sand and rocks appear: low tide"). Ví dụ Việt Nam đứng cạnh Ca-na-đa (G5, không tính vào ba ví dụ). Không nói số lần triều mỗi ngày (Quyết định 3). Chữ VI dùng dấu phẩy thay dấu hai chấm.
 > [CẦN KIỂM] Vịnh Fundy (Ca-na-đa) có nơi nước lên xuống chênh khoảng mười lăm tới mười sáu mét; Mont-Saint-Michel (Pháp) nối bờ lúc triều thấp (chỉ ở dòng `>`, không đưa vào chữ bé nghe vì kèm công trình người xây).
 
 #### group explore_moon
@@ -202,9 +203,7 @@ examples.2.en: the wind does not make the tides
 examples.2.vi: gió không làm ra thuỷ triều
 examples.3.en: tides come even on calm days
 examples.3.vi: ngày lặng gió vẫn có thuỷ triều
-examples.4.en: some places get big tides, some get small ones
-examples.4.vi: có nơi nước lên xuống nhiều, có nơi ít
-> Câu chính đúng cách nói của Quyết định 3. Ví dụ hai, ba là bằng chứng cho câu q3, q6 (gợi ý câu q6 trỏ "ngày lặng gió", không trỏ câu chính của ô). Không vẽ "bọc nước phồng", không sơ đồ Trái Đất và Mặt Trăng (Quyết định 3); ảnh thật trăng trên biển.
+> K4, K15 (SK-148): ba ví dụ (bỏ "some places get big tides, some get small ones", sự kiện mới không câu nào hỏi). K4: **không có so sánh an toàn** cho lực kéo của Mặt Trăng (nam châm bị cấm vì bé suy ra Mặt Trăng là nam châm); tả bằng kết quả bé thấy được: nước lên xuống mỗi ngày, ngày lặng gió vẫn có. Câu chính đúng cách nói của Quyết định 3. Ví dụ hai, ba là bằng chứng cho câu q3, q6 (gợi ý câu q6 trỏ "ngày lặng gió", không trỏ câu chính của ô). Không vẽ "bọc nước phồng", không sơ đồ Trái Đất và Mặt Trăng (Quyết định 3); ảnh thật trăng trên biển.
 
 #### group explore_grown_up
 label.en: With grown-ups
@@ -229,10 +228,10 @@ examples.4.vi: chưa chắc thì em hỏi người lớn
 ### new_words
 id: e25ec255-8091-412c-8cca-f7eaabad6b8f
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ mới
-term_keys: wave, tide, high_tide, low_tide
+term_keys: tide, high_tide, low_tide
 
 ## Chơi
 
@@ -322,8 +321,8 @@ image.alt.en: Big waves on a rough sea
 image.alt.vi: Sóng lớn trên biển động
 hint.en: Look at the waves. What pushes on the water?
 hint.vi: Em nhìn những con sóng. Cái gì đẩy lên mặt nước nhỉ?
-explanation_correct.en: Yes! Stronger wind makes bigger waves.
-explanation_correct.vi: Đúng rồi! Gió càng mạnh, sóng càng to.
+explanation_correct.en: Stronger wind pushes harder, so waves grow bigger.
+explanation_correct.vi: Gió mạnh hơn đẩy mạnh hơn, nên sóng lớn hơn.
 explanation_wrong.en: The answer is the wind blowing over the sea.
 explanation_wrong.vi: Đáp án là gió thổi trên mặt biển.
 > DOK 1: nhớ lại ý chính một. Câu hỏi có "most" vì sóng thần, sóng do tàu là ngoại lệ. Ba ảnh chụp, đều đã gặp (#7, #5, #1). Mặt Trăng là bẫy có chủ ý (làm ra thuỷ triều, không làm ra sóng). Hình câu hỏi là sóng (vật được hỏi), không phải lựa chọn nào.
@@ -371,10 +370,10 @@ sentence.vi: Nước biển dâng lên rồi rút xuống mỗi ngày gọi là 
 answers: q2_tide
 hint.en: Think of sand that is covered, then uncovered.
 hint.vi: Em nghĩ tới bãi cát lúc bị nước phủ, lúc lộ ra nhé.
-explanation_correct.en: Tides come even on calm days, with no wind.
-explanation_correct.vi: Ngày lặng gió vẫn có thuỷ triều.
-explanation_wrong.en: The sea rising and falling each day is the tide.
-explanation_wrong.vi: Nước biển dâng lên rồi rút xuống mỗi ngày là thuỷ triều.
+explanation_correct.en: The Moon pulls the sea, so it rises and falls.
+explanation_correct.vi: Mặt Trăng kéo nước biển, nên nước lên rồi lại xuống.
+explanation_wrong.en: Waves come and go fast. The slow daily rise and fall is the tide.
+explanation_wrong.vi: Sóng đến rồi đi rất nhanh. Nước lên xuống chậm mỗi ngày là thuỷ triều.
 > Câu Từ mới (SK-047): ô trống là từ core `tide`. Câu không chứa gốc "tide". Ba thẻ cùng là danh từ số ít, cùng là ảnh chụp. Gợi ý trỏ cảnh bé thấy (bãi cát lúc phủ, lúc lộ), không trỏ tên ô.
 
 #### bank q2_wave
@@ -416,10 +415,10 @@ image.alt.en: A full Moon above the night sea
 image.alt.vi: Trăng tròn trên mặt biển đêm
 hint.en: Think what still changes on a calm day.
 hint.vi: Em nghĩ xem ngày lặng gió vẫn có gì thay đổi nhé.
-explanation_correct.en: Low tide comes from the Moon's pull, not the wind.
-explanation_correct.vi: Triều xuống là do Mặt Trăng kéo nước, không do gió.
-explanation_wrong.en: Only the low tide comes from the Moon's pull.
-explanation_wrong.vi: Chỉ có cảnh triều xuống là do Mặt Trăng kéo nước.
+explanation_correct.en: Low tide comes because the Moon pulls the sea.
+explanation_correct.vi: Triều xuống có là vì Mặt Trăng kéo nước biển.
+explanation_wrong.en: Wind makes waves. The Moon's pull makes tides, like this low tide.
+explanation_wrong.vi: Gió làm ra sóng. Mặt Trăng kéo nước biển làm ra thuỷ triều, như triều xuống này.
 > DOK 2: phân loại bốn ảnh theo nguyên nhân (Mặt Trăng hay gió), dùng ý chính một, ba. **Một đáp án đúng** (bảng `multi_choice` ở `_topic.md`): bãi đá lộ ra lúc triều xuống. Ba bẫy: hai cảnh sóng (do gió), thác nước (nước trên đất liền). Bốn ảnh chụp, đều đã gặp ở kệ Chơi hoặc ô Học. Hình câu hỏi là trăng trên biển (vật được hỏi), không phải lựa chọn nào.
 
 #### option q3_wave
@@ -473,10 +472,10 @@ image.alt.vi: Hàng dừa cong rạp trong gió mạnh
 answer: q4_calm, q4_small, q4_big
 hint.en: Look at how tall each wave is.
 hint.vi: Em nhìn xem mỗi con sóng cao tới đâu nhé.
-explanation_correct.en: Yes! With no wind, the sea is almost flat.
-explanation_correct.vi: Đúng rồi! Không có gió, mặt biển gần như phẳng lặng.
-explanation_wrong.en: Calm sea, then small waves, then big storm waves.
-explanation_wrong.vi: Biển lặng, rồi sóng nhỏ, rồi sóng lớn ngày bão.
+explanation_correct.en: Less wind makes smaller waves, so calm comes first.
+explanation_correct.vi: Gió càng nhẹ, sóng càng nhỏ, nên biển lặng đứng đầu.
+explanation_wrong.en: Calm sea, small waves, big storm waves. Stronger wind, bigger waves.
+explanation_wrong.vi: Biển lặng, sóng nhỏ, sóng lớn ngày bão. Gió càng mạnh, sóng càng to.
 > DOK 2: áp vế sau ý chính một (gió càng mạnh, sóng càng to) để suy sức gió từ cỡ sóng: bé nhìn sóng, xếp theo gió (đại lượng không thấy). Ba ảnh chụp mặt biển, cắt thẻ dọc khoảng 0,72:1 (ba ảnh gốc đều không phải hình ghép). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. Hình câu hỏi (hàng dừa trong gió) không phải thẻ nào.
 
 #### item q4_big
@@ -512,8 +511,8 @@ image.alt.en: Rows of waves rolling onto a beach
 image.alt.vi: Những hàng sóng xô vào bãi cát
 hint.en: Think about where the water has gone.
 hint.vi: Em nghĩ xem nước đã đi đâu nhé.
-explanation_correct.en: Yes! When the sea falls back, the sea floor shows.
-explanation_correct.vi: Đúng rồi! Nước rút xuống thì đáy biển ướt lộ ra.
+explanation_correct.en: The sea falls back, so the wet sea floor shows.
+explanation_correct.vi: Nước biển rút ra xa, nên đáy biển ướt lộ ra.
 explanation_wrong.en: The answer is the wet sea floor. The sea went back.
 explanation_wrong.vi: Đáp án là đáy biển ướt lộ ra. Nước biển đã rút ra xa.
 > DOK 2: áp ý chính hai vào một tình huống (em tới bãi biển lúc triều xuống). Ba ảnh chụp, đều đã gặp. Bẫy sóng lớn ngày bão kiểm bé có lẫn sóng với thuỷ triều không.
@@ -583,7 +582,7 @@ feedback_true.vi: Không có gió, nước triều vẫn lên.
 
 ### wave
 id: 45b5d242-178e-47bf-99ef-95b0dfaf18db
-tier: core
+tier: extra
 term.en: wave
 term.vi: sóng
 example.en: Wind blowing on the sea makes waves.
@@ -591,7 +590,7 @@ example.vi: Gió thổi trên mặt biển làm ra sóng.
 image.brief: Dùng lại hình `explore_wind`. Từ khoá tìm ảnh (EN): windy sea whitecaps spray
 image.alt.en: Windy sea with white-topped waves
 image.alt.vi: Biển ngày gió, sóng bạc đầu
-> *Động đất và sóng thần* có "wave" là từ `extra` (ảnh mép sóng); ở đây là từ `core`, nghĩa sóng do gió.
+> *Động đất và sóng thần* có "wave" là từ `extra` (ảnh mép sóng). SK-148 (09/12): ở đây cũng `extra` (đã học, K14; nghĩa sóng do gió nằm ở ô Sóng do gió); `core` còn tide, high tide, low tide.
 
 ### tide
 id: 03edef67-eec7-46c2-a90e-0914704442a8
@@ -671,7 +670,7 @@ image.alt.vi: Con sóng lớn đang cuộn
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, năm nhóm, nhóm năm là ô "Cùng người lớn"), `word_list` (`new_words`, bốn từ core: wave, tide, high tide, low tide).
+  - Học: `explore_groups` (`explore`, năm nhóm, nhóm năm là ô "Cùng người lớn"), `word_list` (`new_words`, ba từ core: tide, high tide, low tide; SK-148: `wave` hạ xuống `extra`, `version` 2).
   - Chơi (SK-117): `arrange_board` (`arrange`, `layout: cycle`): bốn ô, ô mốc `arrange_s1`, ba thẻ bé đặt, không nhãn mũi tên, không hình nền. Khối mới, `id` để trống.
   - Khởi động: `true_false` (w1 Đúng, `recall_from.lesson: dai-duong/vi-sao-nuoc-bien-man`; w2 Đúng, `recall_from.lesson: he-mat-troi/mat-trang-trang-tron-trang-khuyet`; w3 Sai, `recall_from.lesson: thoi-tiet-va-thien-tai/mua-mua-bao`). DOK 1.
   - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `order_sequence` (q4, ba thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: tide_made_by_wind`). Năm format. DOK 1, 1, 2, 2, 2, 3.

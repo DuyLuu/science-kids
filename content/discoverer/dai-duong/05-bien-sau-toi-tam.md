@@ -30,6 +30,9 @@ vi: Em mô tả được biển sâu và những con vật sống ở đó.
 3.vi: Nhiều con vật biển sâu tự phát sáng để tìm mồi.
 > Ý ba rút chữ cho vừa mười từ: vế "tìm nhau" của ticket nằm ở ví dụ bốn ô Phát sáng ("flashes help them find each other"). Viết "deep sea" không gạch nối ở mọi chỗ, để máy đếm từ không lệch.
 > Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng (bảng ghép ở ticket, mục "Ghi chú content-editor (bài 5–8)").
+> K1–K16 (SK-148, 09/12): trước sửa trượt nặng K5 (không câu hỏi trục; ô cuối "Không có cây" không trả lời gì), K10 (q3 cá rìu, sứa và q5 hải sâm chỉ có ở hình, chưa có ở chữ ô Học); nhẹ K13 (giải thích q1, q3, q4, q5 chép câu chính, không nói vì sao), K15 (ô Ánh sáng nhạt dần, Phát sáng, Lạnh và đè nặng 4, 4, 3 ví dụ; ví dụ mở ý mới "cá lồng đèn", "thân mềm"), K4 (nước đè nặng chỉ có hình ảnh "khối nước phía trên"). Bậc **viết lại chữ**. Sau: đạt cả 16; K14 tay 3 (deep sea, sunlight, glow; cá rìu, rong biển là tên con vật, vật có ảnh, từ extra); máy 4 → thật 1–2, pm nhận ở mức bài 09/12: `hatchetfish`, `cucumber` (sea cucumber) là tên con vật có ảnh, không core, Quiz không hỏi như khái niệm; `light fades` là nhãn ô đời thường; `seaweed` từ thường.
+> Soát K5, K8, K10, K13: K5 trục dưới `## Học`, ô cuối trả lời, câu hỏi dẫn ở ví dụ một ô cuối. K8 ba ý tả trước, không thuật ngữ. K10 q1 ↔ ô Tít dưới sâu, Ánh sáng nhạt dần; q3 ↔ ô Phát sáng (ví dụ hai nói cá và sứa phát sáng); q4 ↔ ô Ánh sáng nhạt dần; q5 ↔ ô Không có cây (ví dụ ba hải sâm); q6 ↔ ô Không có cây ví dụ một. K13 sáu `explanation_correct` đều có "so"/"Like" hoặc là câu Từ mới (q2).
+> Soát vòng 3 (SK-148, 09/12): q2 `explanation_correct` đổi từ chép ví dụ ba ("Every ocean has a deep sea.") sang có lý do ("Little sunlight comes down, so it is cold and dark."; ý ô Ánh sáng nhạt dần và Lạnh và đè nặng; `version` giữ). K1–K16 vẫn đạt; K14 không đổi.
 > [CẦN KIỂM] Ánh nắng đủ cho tảo, rong sống chỉ xuống tới khoảng hai trăm mét; dưới khoảng một nghìn mét gần như tối hẳn. Nước biển sâu thường chỉ khoảng hai tới bốn độ C. Phần lớn con vật ở vùng nước sâu, tối có thể tự phát sáng (NOAA Ocean Exploration nêu khoảng 90% con vật vùng nước khơi phát sáng; bản trước ghi "ba phần tư", sửa theo tester SK-066 vòng 3; chữ cho trẻ nói "nhiều").
 
 ## Khởi động
@@ -104,8 +107,8 @@ image.alt.vi: Trăng tròn sáng trên nền trời đen
 answer: false
 hint.en: Remember why only one half of the Moon is bright.
 hint.vi: Em nhớ lại vì sao chỉ một nửa Mặt Trăng sáng nhé.
-explanation_correct.en: The Moon only shines with light from the Sun.
-explanation_correct.vi: Mặt Trăng chỉ sáng nhờ ánh Mặt Trời chiếu vào.
+explanation_correct.en: The Moon is not a lamp. Sunlight makes it shine.
+explanation_correct.vi: Mặt Trăng không phải cái đèn. Ánh Mặt Trời làm trăng sáng lên.
 explanation_wrong.en: The Moon has no light of its own.
 explanation_wrong.vi: Mặt Trăng không có ánh sáng của riêng nó.
 feedback_true.en: The Moon is rock. Sunlight makes it bright.
@@ -137,15 +140,16 @@ feedback_false.vi: Cú đi săn ban đêm. Đôi mắt to của cú đón đư�
 > [CẦN KIỂM] Mắt to giúp cú nhìn trong ánh sáng yếu (đã ghi ở bài gốc).
 
 ## Học
+> Câu hỏi trục: What do deep sea animals eat, with no plants? · Dưới biển sâu không có cây, con vật ăn gì?
 
-> Năm ô: nhắc lại (biển sâu nằm tít dưới sóng; Explorer #4 bài 5, bài 1), ý một (ánh sáng nhạt dần), ý hai (lạnh, đè nặng), ý ba (phát sáng), rồi ô Không có cây (ô sửa `plants_grow_in_deep_sea`, nối bài 8).
+> Năm ô: nhắc lại (biển sâu nằm tít dưới sóng; Explorer #4 bài 5, bài 1), ý một (ánh sáng nhạt dần), ý hai (lạnh, đè nặng), ý ba (phát sáng, "để tìm mồi" đặt câu hỏi "ăn gì"), rồi ô Không có cây (trả lời trục; ô sửa `plants_grow_in_deep_sea`, nối bài 8). SK-148: ô cuối đổi câu chính thành "Plants need sunlight, so none grow here." (đúng chữ `correction` mới), câu hỏi dẫn ở ví dụ một, hai ví dụ sau trả lời "ăn gì".
 > Ô Ánh sáng nhạt dần là sơ đồ giấy cắt (mẫu thứ hai của SK-066 mục E). Ô Con vật phát sáng cũng là giấy cắt (đổi 23/11, ảnh sứa thật quá nhỏ cho ô Học). Ba ô còn lại là ảnh chụp.
 > Chữ cần dạy trước khi hỏi: "cold and dark" (q1) ở ô đầu và ô Lạnh; "silver scales" (q3) không cần dạy, lời phản hồi tự nói; "falls from above" (q5) ở ô Không có cây; "plants need sunlight" (q6) ở ô Không có cây.
 
 ### explore
 id: 315ebb48-91bc-4dfb-a914-ae1b1f0ef072
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -182,9 +186,7 @@ examples.2.en: lower down, it turns dark blue
 examples.2.vi: xuống thấp hơn, nước xanh thẫm dần
 examples.3.en: deep down, it is as dark as night
 examples.3.vi: xuống thật sâu, tối như ban đêm
-examples.4.en: the real sea is much deeper than this drawing
-examples.4.vi: biển thật sâu hơn hình vẽ này rất nhiều
-> Ví dụ bốn là câu "không đúng tỉ lệ" cho sơ đồ. [CẦN KIỂM] như dòng `>` dưới Ý chính (hai trăm mét, một nghìn mét); chữ cho trẻ không có số.
+> SK-148: bỏ ví dụ bốn ("không đúng tỉ lệ", K15 ≤ ba ví dụ; ý "biển thật sâu hơn hình" đã ở ô Tít dưới sâu ví dụ một). "Tối như ban đêm" là so sánh đời thường cho ý ánh sáng tắt dần (K4). [CẦN KIỂM] như dòng `>` dưới Ý chính (hai trăm mét, một nghìn mét); chữ cho trẻ không có số.
 
 #### group explore_cold
 label.en: Cold, heavy
@@ -199,10 +201,10 @@ examples.1.en: almost as cold as a fridge
 examples.1.vi: lạnh gần bằng trong tủ lạnh
 examples.2.en: all the water above presses down
 examples.2.vi: cả khối nước phía trên đè xuống
-examples.3.en: many animals here have soft bodies, like jelly
-examples.3.vi: nhiều con vật ở đây có thân mềm như thạch
-> Không dùng "pressure", "áp suất" (luật chung 4); ví dụ hai nói bằng hình ảnh "cả khối nước đè xuống".
-> [CẦN KIỂM] Nước biển sâu khoảng hai tới bốn độ C, ngăn mát tủ lạnh khoảng bốn độ C; càng sâu nước đè càng nặng; nhiều con vật biển sâu thân mềm, nhiều nước.
+examples.3.en: in a deep pool, water presses your ears
+examples.3.vi: ở bể bơi sâu, nước cũng ép vào tai em
+> Không dùng "pressure", "áp suất" (luật chung 4). SK-148: ví dụ hai tả ý bằng hình ảnh "khối nước phía trên đè xuống", ví dụ ba là cảm giác quen (K4, nước đè nặng): bơi xuống đáy bể bơi sâu thì tai bị ép; không thợ lặn, không tàu lặn. Bỏ ví dụ "thân mềm như thạch" (ý mới, không Quiz nào hỏi; K15 ≤ ba ví dụ).
+> [CẦN KIỂM] Nước biển sâu khoảng hai tới bốn độ C, ngăn mát tủ lạnh khoảng bốn độ C; càng sâu nước đè càng nặng. So sánh mới: ở bể bơi sâu, nước ép vào tai (đúng ở điểm "càng xuống sâu nước càng ép mạnh"; khác ở chỗ bể bơi chỉ sâu vài mét).
 
 #### group explore_glow
 label.en: Glowing animals
@@ -213,34 +215,33 @@ sentence.vi: Nhiều con vật biển sâu tự phát sáng để tìm mồi.
 image.brief: [hình vẽ] Giấy cắt style E (SK-066), khung dọc vừa khung ô Học 0,8 tới 0,89 trên 1, chủ thể trong vùng an toàn giữa: nền nước chàm gần đen (hai lớp) phủ kín khung; một con cá nhỏ thân dẹt có một hàng tám đốm sáng xanh nhạt dọc bụng; một con sứa dù trong mờ, xúc tu mảnh, vành dù có đốm sáng vàng hoè; thêm hai đốm sáng ở xa và vài chấm sáng li ti. Ánh sáng là các đốm giấy sáng màu trên chính con vật, không tia chiếu từ ngoài vào. Không chữ, không số, không mũi tên, không gradient, không nét viền, không tàu, không người, không mặt người trên con vật. File `content/images/own/dai-duong/bien-sau-toi-tam.learn.explore.explore_glow.jpg` (designer 23/11). Từ `glow` dùng lại (cắt riêng bản 4:3).
 image.alt.en: Deep sea animals with glowing spots in the dark
 image.alt.vi: Con vật biển sâu có đốm sáng trong bóng tối
-examples.1.en: an anglerfish has a little light on its head
-examples.1.vi: cá lồng đèn có một chiếc đèn nhỏ trên đầu
-examples.2.en: small fish swim close to the light
-examples.2.vi: cá nhỏ bơi lại gần ánh sáng
-examples.3.en: some squid and jellyfish glow, too
-examples.3.vi: có loài mực và loài sứa cũng phát sáng
-examples.4.en: flashes help them find each other
-examples.4.vi: những chớp sáng giúp chúng tìm thấy nhau
-> Không dùng "bioluminescence", "phát quang sinh học" (luật chung 4). Ví dụ hai nói cá nhỏ bơi lại gần, không tả cảnh ăn (luật chung 10).
+examples.1.en: like a torch, they make their own light
+examples.1.vi: như đèn pin, chúng tự tạo ra ánh sáng
+examples.2.en: some fish and jellyfish glow
+examples.2.vi: có loài cá và loài sứa phát sáng
+examples.3.en: small fish swim close to the glow
+examples.3.vi: cá nhỏ bơi lại gần chỗ phát sáng
+> Không dùng "bioluminescence", "phát quang sinh học" (luật chung 4). Ví dụ ba nói cá nhỏ bơi lại gần, không tả cảnh ăn (luật chung 10).
+> SK-148: bỏ "cá lồng đèn" (tên con vật không hình, K14) và "chớp sáng tìm nhau" (ý mới, K15 ≤ ba ví dụ). Ví dụ một là so sánh đời thường "tự phát sáng giống đèn pin" (K4; cũng là so sánh của q3 sau). Ví dụ hai đưa "cá và sứa phát sáng" vào chữ để q3 (cá rìu, sứa) hỏi đúng điều ô Học nói (K10).
 > Đổi sang giấy cắt 23/11 (SK-066, tester vòng 1 lỗi 3): ảnh sứa chụp thật chỉ còn khoảng hai trăm hai mươi bảy nhân hai trăm sáu mươi bảy điểm ảnh, quá mờ ở ô Học. Ảnh đó nay là nguồn của lựa chọn `q3_jelly` (thẻ nhỏ; trước SK-117 là món kệ `tray_glow_jelly`); thẻ `q4_black` dùng lại. Con cá trong hình vẽ giống cá rìu (đốm sáng dọc bụng), con sứa giống ảnh sứa thật, để bé nhận ra hai con vật ở thẻ Chơi và câu q3.
-> [CẦN KIỂM] Đốm sáng trên đầu cá lồng đèn (con cái) dụ cá nhỏ lại gần; nhiều con vật biển sâu dùng chớp sáng để nhận ra bạn cùng loài.
+> [CẦN KIỂM] Ở cá lồng đèn (con cái), đốm sáng trên đầu dụ cá nhỏ lại gần (ví dụ ba nói chung "cá nhỏ bơi lại gần chỗ phát sáng", không gọi tên loài); cá và sứa biển sâu tự phát sáng; "tự phát sáng giống đèn pin" đúng ở điểm "tự tạo ra ánh sáng" (đèn pin dùng pin, con vật dùng hoá chất trong cơ thể; chữ cho trẻ không nói tới).
 
 #### group explore_no_plants
 label.en: No plants
 label.vi: Không có cây
 color: nau_dat
-sentence.en: With no sunlight, no plants or algae can grow.
-sentence.vi: Không có ánh nắng, cây và tảo không mọc được.
+sentence.en: Plants need sunlight, so none grow here.
+sentence.vi: Cây cần ánh nắng, nên ở đây không cây nào mọc.
 image.brief: Dùng lại hình `tray_deep_mud` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): NOAA abyssal plain sea cucumber deep seafloor
 image.alt.en: A sea cucumber on flat, dark mud
 image.alt.vi: Hải sâm trên đáy bùn phẳng, tối
-examples.1.en: food falls slowly from the water above
-examples.1.vi: thức ăn từ lớp nước phía trên rơi chầm chậm xuống
-examples.2.en: tiny bits sink down like snow
-examples.2.vi: những mẩu tí hon chìm xuống như tuyết rơi
-examples.3.en: many deep sea animals eat this food
-examples.3.vi: nhiều con vật biển sâu ăn thức ăn này
-> Ô sửa `plants_grow_in_deep_sea` (câu q6). "Tảo" là từ `extra` của bài 4 (`_topic.md` Tên gọi); câu chính gần đúng chữ `correction` của key. Ví dụ một, ba nối bài 8 (chuỗi thức ăn biển bắt đầu từ phù du ở trên). Ảnh là hải sâm trên đáy bùn trơn của bài 1 (designer 23/11: ảnh `q2_ocean_floor` của *Vỏ Trái Đất* có san hô, bọt biển màu cam, dễ đọc thành "cây", nên không dùng). Hải sâm cũng là đáp án câu q5; ô Học chỉ cho thấy con vật trên đáy trơn, câu q5 bắt bé nối "thức ăn rơi xuống" với con vật nào sống ở đó, nên vẫn là DOK 2.
+examples.1.en: so what do the animals eat?
+examples.1.vi: vậy các con vật ăn gì?
+examples.2.en: food sinks down from above, like snow
+examples.2.vi: thức ăn từ phía trên chìm xuống như tuyết rơi
+examples.3.en: sea cucumbers on the floor eat it
+examples.3.vi: hải sâm nằm trên đáy ăn thức ăn đó
+> Ô sửa `plants_grow_in_deep_sea` (câu q6) và là ô cuối trả lời câu hỏi trục (K5). SK-148: câu chính đúng chữ `correction` mới của key (có "so", K13); ví dụ một là câu hỏi dẫn; ví dụ hai, ba trả lời "ăn gì" và dạy đúng điều q5 hỏi (hải sâm ăn thức ăn chìm xuống, K10). Bỏ "algae"/"tảo" khỏi câu chính (K14; rong biển nói ở từ vựng `seaweed`). Ý nối bài 8 (chuỗi thức ăn biển bắt đầu từ phù du ở trên) giữ ở ví dụ hai. Ảnh là hải sâm trên đáy bùn trơn của bài 1 (designer 23/11: ảnh `q2_ocean_floor` của *Vỏ Trái Đất* có san hô, bọt biển màu cam, dễ đọc thành "cây", nên không dùng). Hải sâm cũng là đáp án câu q5; ô Học chỉ cho thấy con vật trên đáy trơn, câu q5 bắt bé nối "thức ăn rơi xuống" với con vật nào sống ở đó, nên vẫn là DOK 2.
 > [CẦN KIỂM] "Tuyết biển" là những mẩu xác sinh vật, phân, chất nhầy chìm dần xuống, là nguồn thức ăn chính của nhiều con vật đáy biển sâu.
 
 ### new_words
@@ -333,10 +334,10 @@ image.alt.en: Sunlight fading into deep blue water
 image.alt.vi: Nắng nhạt dần trong làn nước xanh thẳm
 hint.en: Think about how far the sunlight reaches.
 hint.vi: Em nghĩ xem ánh nắng chiếu xuống được tới đâu nhé.
-explanation_correct.en: Far from the sunlight, deep water is dark and cold.
-explanation_correct.vi: Xa ánh nắng, nước biển sâu vừa tối vừa lạnh.
-explanation_wrong.en: The answer is cold and dark.
-explanation_wrong.vi: Đáp án là lạnh và tối.
+explanation_correct.en: Warm sunlight stays near the top. So deep water is cold and dark.
+explanation_correct.vi: Ánh nắng ấm ở gần mặt biển. Nên nước sâu vừa lạnh vừa tối.
+explanation_wrong.en: The answer is cold and dark. Sunlight stays near the top.
+explanation_wrong.vi: Đáp án là lạnh và tối. Ánh nắng chỉ ở gần mặt biển.
 > DOK 1: nhớ lại ý một, hai. Hình câu hỏi là ảnh nắng nhạt dần trong nước xanh thẳm (ô đầu), `alt` không có chữ "cold", "dark". Lựa chọn sai: ấm và có nắng (rạn san hô), đầy rong (rừng rong) là hai cảnh nước nông có nắng.
 
 #### option q1_warm
@@ -382,8 +383,8 @@ sentence.vi: {1} lạnh, tối và nằm tít bên dưới những con sóng.
 answers: q2_deep_sea
 hint.en: Think where sunlight never reaches.
 hint.vi: Em nghĩ xem nơi nào ánh nắng không bao giờ chiếu tới nhé.
-explanation_correct.en: Every ocean has a deep sea.
-explanation_correct.vi: Đại dương nào cũng có vùng biển sâu.
+explanation_correct.en: Little sunlight comes down, so it is cold and dark.
+explanation_correct.vi: Ánh nắng xuống tới đó rất ít, nên biển sâu lạnh và tối.
 explanation_wrong.en: The deep sea is cold, dark and far below.
 explanation_wrong.vi: Biển sâu lạnh, tối và nằm tít dưới sâu.
 > Câu Từ mới: ô trống là từ core `deep_sea`; câu không có chữ "deep", "sea". Ba thẻ là danh từ chỉ nơi ở biển, số ít, cùng là ảnh chụp. Hình câu hỏi là mặt đại dương có sóng, không phải thẻ nào.
@@ -427,10 +428,10 @@ image.alt.en: Sunlight fading into deep blue water
 image.alt.vi: Nắng nhạt dần trong làn nước xanh thẳm
 hint.en: Picture each one in a totally dark room.
 hint.vi: Em hình dung từng thứ ở trong một căn phòng tối om nhé.
-explanation_correct.en: Both animals make light inside their own bodies.
-explanation_correct.vi: Cả hai con vật đều tự tạo ra ánh sáng trong cơ thể.
-explanation_wrong.en: The hatchetfish and the jellyfish make their own light.
-explanation_wrong.vi: Cá rìu và con sứa tự phát ra ánh sáng.
+explanation_correct.en: Like a torch, both make their own light.
+explanation_correct.vi: Giống cái đèn pin, cả hai tự tạo ra ánh sáng.
+explanation_wrong.en: The answer is hatchetfish and jellyfish. They glow like torches.
+explanation_wrong.vi: Đáp án là cá rìu và con sứa. Chúng phát sáng như đèn pin.
 > DOK 2: phân loại "tự phát sáng" và "sáng nhờ ánh sáng khác chiếu vào". **Hai** đáp án đúng. Cá rìu là con vật mới bé chưa thấy ở ô Học (chỉ gặp ở thẻ Chơi): bé áp dụng ý ba vào con vật đó. Con sứa là con vật của ô Phát sáng (hình vẽ ở ô Học, ảnh thật lần đầu ở câu này), không còn là con vật mới. Hai bẫy: Mặt Trăng (ôn câu w2), cá vảy bạc lấp lánh dưới nắng. Cả bốn ảnh chụp.
 > Đổi 23/11 (SK-066): cá lồng đèn và mực có chấm sáng không có ảnh hợp lệ, thay bằng cá rìu và con sứa.
 > `alt` hai lựa chọn đúng viết trung tính, không có chữ "glowing", "phát sáng" (tester vòng 1 lỗi 10: VoiceOver đọc thẳng đáp án). Không viết "deep sea" ở cả hai (thành dấu hiệu riêng của hai đáp án đúng); "dark" cũng có ở `alt` Mặt Trăng ("black sky") nên không riêng của đáp án đúng. Còn mở: hai ảnh đúng đều là vệt sáng xanh trên nền đen, bé có thể chọn theo màu nền; tester đề xuất đổi một đáp án đúng sang con vật phát sáng trông khác hẳn (ví dụ sóng phát sáng `explore_glow_sea` của bài 8). Chờ PM chốt.
@@ -485,10 +486,10 @@ image.alt.vi: Nắng lấp lánh trên mặt biển ấm
 answer: q4_bright, q4_dim, q4_black
 hint.en: Think where the sunlight comes from.
 hint.vi: Em nghĩ xem ánh nắng chiếu từ đâu xuống nhé.
-explanation_correct.en: The deeper the water, the less sunlight gets in.
-explanation_correct.vi: Nước càng sâu, ánh nắng chiếu tới càng ít.
-explanation_wrong.en: Bright blue is on top, then dark blue, then black.
-explanation_wrong.vi: Trên cùng là nước xanh sáng, rồi xanh thẫm, rồi tối đen.
+explanation_correct.en: Less sunlight reaches deeper down, so the water gets darker.
+explanation_correct.vi: Xuống càng sâu, ánh nắng càng ít, nên nước càng tối.
+explanation_wrong.en: The order is bright, dim, then dark. Sunlight fades going down.
+explanation_wrong.vi: Thứ tự là sáng, mờ, rồi tối. Ánh nắng nhạt dần khi xuống sâu.
 > DOK 2: áp ý một vào ba ảnh thật (ô Học là sơ đồ, thẻ là ảnh chụp, nên bé không chỉ nhận lại hình). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. Ba thẻ ảnh dọc khoảng 0,72 trên 1, không trỏ hình ghép ngang.
 > Nếu không tìm được ảnh thật rõ cho `q4_dim`: cả câu đổi sang giấy cắt (ba thẻ cắt dọc từ bộ mảnh của `explore_light`, hình câu hỏi là một hình giấy cắt mặt biển có nắng), ghi lệch vào ticket.
 
@@ -525,10 +526,10 @@ image.alt.en: Tiny white bits floating in blue water
 image.alt.vi: Những mẩu trắng tí hon lơ lửng trong nước xanh
 hint.en: Think which one lives where no plants grow.
 hint.vi: Em nghĩ xem con nào sống ở nơi không có cây nào mọc nhé.
-explanation_correct.en: On the deep floor, sea cucumbers eat what sinks down.
-explanation_correct.vi: Dưới đáy biển sâu, hải sâm ăn những gì chìm xuống.
-explanation_wrong.en: The answer is the sea cucumber on the deep mud.
-explanation_wrong.vi: Đáp án là con hải sâm trên bùn đáy biển sâu.
+explanation_correct.en: There are no plants, so sea cucumbers eat what sinks.
+explanation_correct.vi: Ở đó không có cây, nên hải sâm ăn những gì chìm xuống.
+explanation_wrong.en: The answer is the sea cucumber. It eats food that sinks.
+explanation_wrong.vi: Đáp án là con hải sâm. Nó ăn thức ăn chìm xuống.
 > DOK 2: áp ô Không có cây vào ba con vật ở ba nơi khác nhau. Hai lựa chọn sai đều sống ở nước nông có nắng, có thức ăn khác.
 > [CẦN KIỂM] Hải sâm biển sâu ăn chất hữu cơ lắng trong bùn, phần lớn từ "tuyết biển" chìm xuống; rùa xanh trưởng thành gặm cỏ biển.
 
@@ -583,10 +584,10 @@ image.alt.en: Tall seaweed swaying in the sea
 image.alt.vi: Rong biển cao đung đưa trong nước
 hint.en: Think of a plant left in a dark cupboard.
 hint.vi: Em nghĩ tới một cái cây để trong tủ tối nhé.
-explanation_correct.en: With no sunlight, plants and algae cannot grow there.
-explanation_correct.vi: Không có ánh nắng, cây và tảo không mọc được ở đó.
-explanation_wrong.en: No plants grow there. It is far too dark.
-explanation_wrong.vi: Ở đó không cây nào mọc được. Ở đó tối quá.
+explanation_correct.en: Plants need sunlight, so none grow in the deep sea.
+explanation_correct.vi: Cây cần ánh nắng, nên ở biển sâu không cây nào mọc.
+explanation_wrong.en: It is too dark there, so no plants grow.
+explanation_wrong.vi: Ở đó tối quá, nên không cây nào mọc được.
 feedback_true.en: Plants need sunlight, too. None reaches the deep floor.
 feedback_true.vi: Cây còn cần ánh nắng. Nắng không chiếu tới đáy biển sâu.
 > DOK 3: bắt lỗi một lập luận nghe hợp lý (cây cần nước, biển sâu nhiều nước). Hình câu hỏi là điều Na dựa vào (rong biển mọc trong nước), không phải bằng chứng bác lời Na. Gợi ý là cảnh quen ở nhà (cây trong tủ tối), không nói đáp án.

@@ -24,14 +24,18 @@ vi: Em nói được đáy biển trông như thế nào.
 > Không dạy: vì sao có vực, núi ngầm, sống núi giữa đại dương (mảng kiến tạo, Scientist); người ta đo đáy biển thế nào (sóng âm, tàu: G2, #13); số đo độ sâu.
 
 ## Ý chính
-1.en: Near land, the ocean floor is shallow. This part is the shelf.
-1.vi: Gần đất liền, đáy biển nông và thoai thoải. Phần này là thềm lục địa.
-2.en: Far out, the floor has very deep trenches. The deepest one could hold the tallest mountain.
-2.vi: Xa bờ, đáy biển có những vực rất sâu. Vực sâu nhất có thể chứa trọn ngọn núi cao nhất.
-3.en: The ocean floor has mountains, too: seamounts. Some rise above the sea as islands.
-3.vi: Đáy biển cũng có núi, gọi là núi ngầm. Có ngọn nhô lên khỏi mặt nước thành đảo.
-> Ba ý của SK-066 bài 1, sửa chữ, không đổi ý. Mỗi ý hai câu, câu dài nhất tám từ EN. Đi từ chỗ bé hình dung được (nước nông gần bờ), tới chỗ không ai thấy (vực sâu), tới điều bé nối được với cái đã biết (đảo là đỉnh núi).
-> Ý hai dùng so sánh thay số đo (SK-066 luật chung 8).
+1.en: Near land, the ocean floor is shallow. We call this part the shelf.
+1.vi: Gần đất liền, đáy biển nông và thoai thoải. Ta gọi phần này là thềm lục địa.
+2.en: Far out, the floor has very deep valleys. The deepest one could hold the tallest mountain.
+2.vi: Xa bờ, đáy biển có những thung lũng rất sâu. Thung lũng sâu nhất có thể chứa trọn ngọn núi cao nhất.
+3.en: Tall mountains stand under the sea, too. Some rise up as islands.
+3.vi: Dưới biển cũng có những ngọn núi cao. Có ngọn nhô lên thành hòn đảo.
+> Ba ý của SK-066 bài 1, giữ ý. Mỗi ý hai câu, mỗi câu ≤ 10 từ EN (đếm tay: 7 · 6 · 8 · 8 · 6 · 5). Đi từ chỗ bé hình dung được (nước nông gần bờ), tới chỗ không ai thấy (vực sâu), tới điều bé nối được với cái đã biết (đảo là đỉnh núi).
+> Ý hai dùng so sánh thay số đo (SK-066 luật chung 8). Ý hai, ba tả bằng lời thường, tên (`trench`, `seamount`) chỉ ở câu chính ô Học (K8: không "X is <thuật ngữ>").
+> K1–K16 (SK-148, 09/12): trước trượt K3 (ô Núi ngầm "A seamount is a mountain…"), K5 (không trục), K8 (ý một "This part is the shelf", ý ba "mountains, too: seamounts"), K13 (q2, q3, q4, q5), K14 (máy có thể đếm `plain`, `coral`), K15 (ô Thềm, Vực, Núi ngầm, Đảo núi lửa mỗi ô bốn ví dụ); sau: 0 trượt (đếm tay), K14 tay = 3 (shelf, trench, seamount; `ocean_floor`, `crust`, `volcano` đã học ở #1 và *Đá và đất*).
+> Soát K5 đạt (trục "What is under an island?", ô 1 hỏi, ô Đảo núi lửa cuối trả lời); K8 đạt (ý một "We call this part the shelf" là dạng được nhận; ý hai, ba không thuật ngữ); K10 đạt (q1 ↔ ô Thềm ví dụ ba "seagrass"; q2 ↔ ô Núi ngầm; q3 ↔ ô Núi ngầm, Đảo núi lửa; q4 ↔ ô Thềm, Vực; q5 ↔ ô Vực ví dụ hai; q6 ↔ ô Đảo núi lửa); K13 đạt (mọi `explanation_correct` có "so" hay so sánh).
+> Soát vòng 3 (SK-148, 09/12): q6 `explanation_correct` có lý do ("Because of trenches and mountains, the floor is not flat."; đổi cùng `correction` của `ocean_floor_is_flat` ở `_topic.md`, giữ hai chữ bằng nhau); biên K10 q3 "mountain on land": ô Núi ngầm ví dụ một nay nói "like a mountain on land" (ô vẫn ba ví dụ; `explore` `version` 3 → 4), giữ ghép ý ba [2,3,4] (câu chính ô không đổi). K1–K16 vẫn đạt; K14 không đổi.
+> [CẦN KIỂM] Núi ngầm giống núi trên đất liền (đều là núi mọc lên từ nền đất đá; chỉ khác nằm dưới nước).
 > [CẦN KIỂM] Vực Ma-ri-a-na ở Thái Bình Dương sâu khoảng mười một nghìn mét; đỉnh Ê-vơ-rét cao khoảng tám nghìn tám trăm năm mươi mét so với mặt biển, nên đặt vào vực vẫn còn khoảng hai nghìn mét nước phía trên. Thềm lục địa sâu tới khoảng một trăm năm mươi tới hai trăm mét ở mép thềm. Phần lớn núi ngầm là núi lửa (đã tắt hoặc còn hoạt động).
 
 ## Khởi động
@@ -129,8 +133,8 @@ image.alt.vi: Hòn đảo nhỏ giữa biển
 answer: false
 hint.en: Think what lies under an island, deep down.
 hint.vi: Em nghĩ xem sâu bên dưới hòn đảo có gì nhé.
-explanation_correct.en: An island is land rising up from the ocean floor.
-explanation_correct.vi: Hòn đảo là đất nhô lên từ đáy biển.
+explanation_correct.en: It stands on the ocean floor, so it cannot float.
+explanation_correct.vi: Đảo đứng trên đáy biển, nên không thể nổi.
 explanation_wrong.en: Islands do not float. They rise from the ocean floor.
 explanation_wrong.vi: Đảo không nổi. Đảo nhô lên từ đáy biển.
 feedback_true.en: An island stands on the ocean floor.
@@ -139,6 +143,8 @@ feedback_true.vi: Hòn đảo đứng trên đáy biển.
 
 ## Học
 
+> Câu hỏi trục: What is under an island? · Dưới một hòn đảo có gì?
+> SK-148 (09/12): ô Đại dương hỏi (ví dụ ba, EN và VI đều là câu hỏi); ô cuối Đảo núi lửa trả lời (ví dụ một, hai: đảo là đỉnh một ngọn núi, phần lớn chìm dưới nước). Ô Thềm, Vực, Núi ngầm đi từ gần bờ ra xa rồi lên núi.
 > Năm ô: ô đầu nhắc lại, ba ô giữa ứng với ba ý chính, ô cuối nối ý chính ba với *Núi lửa*:
 > - Đại dương: nhắc lại *Bề mặt Trái Đất* bài 1, 2 (câu chính), Explorer #9 bài 5 (ví dụ một), *Đá và đất* bài 13 (ví dụ hai). Ví dụ ba là câu hỏi dẫn vào bài.
 > - Thềm lục địa (ý chính một): ảnh nước nông chuyển dần sang nước sâu nhìn từ trên cao là bằng chứng thấy được.
@@ -150,7 +156,7 @@ feedback_true.vi: Hòn đảo đứng trên đáy biển.
 ### explore
 id: 990ca3b6-03f2-4597-8806-3fa6101c0a10
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -164,13 +170,13 @@ sentence.vi: Nước biển mặn phủ phần lớn bề mặt Trái Đất.
 image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
 image.alt.en: Deep blue ocean with no land
 image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
-examples.1.en: an island stands on the ocean floor
-examples.1.vi: hòn đảo đứng trên đáy biển
+examples.1.en: the sea near Vietnam is part of it
+examples.1.vi: biển gần Việt Nam cũng là một phần của đại dương
 examples.2.en: the ocean floor is rocky crust, too
 examples.2.vi: đáy biển cũng là vỏ Trái Đất bằng đá
-examples.3.en: what shapes hide under all that water?
-examples.3.vi: dưới làn nước ấy có những hình dạng gì?
-> Câu chính và ví dụ nhắc lại ý đã học (mức thấy và mức biết), bé chưa học vẫn hiểu. Không dạy lại tên năm đại dương (SK-066 luật chung 3).
+examples.3.en: what is under an island in the sea?
+examples.3.vi: dưới một hòn đảo giữa biển có gì?
+> Câu chính và ví dụ nhắc lại ý đã học (mức thấy và mức biết), bé chưa học vẫn hiểu. Không dạy lại tên năm đại dương (SK-066 luật chung 3). Ví dụ ba là câu hỏi trục (K5); bỏ ví dụ cũ "an island stands on the ocean floor" vì nó trả lời trục ngay ở ô đầu.
 > [CẦN KIỂM] Đại dương phủ khoảng bảy mươi mốt phần trăm bề mặt Trái Đất; chữ cho trẻ nói "phần lớn".
 
 #### group explore_shelf
@@ -186,71 +192,65 @@ examples.1.en: the floor slopes down gently
 examples.1.vi: đáy biển dốc xuống thoai thoải
 examples.2.en: near the shore, you can see the bottom
 examples.2.vi: gần bờ, em nhìn thấy cả đáy
-examples.3.en: many fish and seaweeds live here
-examples.3.vi: nhiều cá và rong biển sống ở đây
-examples.4.en: at its edge, the floor drops steeply
-examples.4.vi: tới mép thềm, đáy biển dốc đứng xuống sâu
-> Ví dụ bốn nối sang ô Vực sâu. Ví dụ hai nói "gần bờ" (nước rất nông), không nói ánh nắng chiếu tới đáy khắp thềm.
+examples.3.en: sunlight reaches it, so seagrass grows
+examples.3.vi: nắng chiếu tới đáy, nên cỏ biển mọc được
+> K15 (SK-148): ba ví dụ; bỏ "many fish and seaweeds live here" và "at its edge, the floor drops steeply" (ô Vực sâu đã nói "far out, the floor drops"). Ví dụ ba là chữ cho K10 của câu q1 và thẻ Chơi `tray_seagrass` (cỏ biển cần nắng). Ví dụ hai nói "gần bờ" (nước rất nông), không nói ánh nắng chiếu tới đáy khắp thềm.
 > [CẦN KIỂM] Thềm lục địa sâu tới khoảng một trăm năm mươi tới hai trăm mét ở mép thềm; có nơi rộng hàng trăm ki-lô-mét, có nơi rất hẹp. Vùng thềm có nhiều sinh vật nhất trong đại dương.
 
 #### group explore_trench
 label.en: Trench
 label.vi: Vực sâu
 color: nau_dat
-sentence.en: Far out, the floor drops into deep trenches.
-sentence.vi: Xa bờ, đáy biển hạ xuống những vực rất sâu.
+sentence.en: Far out, the floor drops into deep valleys, called trenches.
+sentence.vi: Xa bờ, đáy biển hạ xuống những thung lũng rất sâu, gọi là vực.
 image.brief: [hình vẽ] Giấy cắt style E (SK-066), **sơ đồ mẫu mặt cắt đáy biển** (designer gửi phiên chính xem trước khi vẽ hết, SK-066 mục E). Nhìn ngang, không đúng tỉ lệ (kéo cao cho dễ nhìn), khung dọc khoảng 0,85:1, mọi chủ thể nằm trong vùng an toàn giữa khung. Trên cùng là dải trời kem nhạt và mặt nước là một đường giấy gỉ đồng mảnh nằm ngang. Từ trái sang phải: đất liền (bãi cát, một đồi xanh nhỏ); thềm nông thoai thoải (lớp nước gỉ đồng sáng); mép thềm dốc xuống; đồng bằng sâu phẳng và rộng (nước chàm); một núi ngầm nhọn đỉnh, đỉnh còn dưới mặt nước; một núi khác nhô lên khỏi mặt nước thành đảo có vài cây; tận cùng bên phải là một vực hẹp rất sâu, đáy vực ở mép dưới khung. Nước càng sâu càng sẫm (các lớp giấy từ gỉ đồng nhạt tới chàm sẫm). Không mũi tên, không chữ, không số, không thước đo, không người, không tàu, không con vật, không bản đồ.
 image.alt.en: The ocean floor, from shore to deep trench
 image.alt.vi: Đáy biển từ bờ ra tới vực sâu
-examples.1.en: most of the deep floor is wide and flat
-examples.1.vi: phần lớn đáy biển sâu là đồng bằng rộng, phẳng
-examples.2.en: the deepest trench is in the Pacific Ocean
-examples.2.vi: vực sâu nhất ở Thái Bình Dương
-examples.3.en: the tallest mountain could fit inside it
-examples.3.vi: ngọn núi cao nhất có thể nằm gọn trong vực đó
-examples.4.en: the real floor is flatter than this picture
-examples.4.vi: đáy biển thật thoải hơn hình vẽ này nhiều
-> Ví dụ bốn là câu "không đúng tỉ lệ" của sơ đồ kéo cao (SK-066 mục B bài 1). Ví dụ hai dùng tên đại dương làm ví dụ, không dạy lại. Không nêu tên vực.
+examples.1.en: the deep floor is mostly wide and flat
+examples.1.vi: phần lớn đáy biển sâu rộng và phẳng
+examples.2.en: the tallest mountain could fit inside it
+examples.2.vi: ngọn núi cao nhất có thể nằm gọn trong đó
+examples.3.en: the real floor is flatter than this picture
+examples.3.vi: đáy biển thật thoải hơn hình vẽ này nhiều
+> K3, K15 (SK-148): "trenches" đứng sau lời tả "deep valleys"; ba ví dụ (bỏ "the deepest trench is in the Pacific Ocean", mười một nghìn mét vẫn ở dòng [CẦN KIỂM], không thêm sự kiện). Ví dụ một là chữ cho thẻ q4 "wide, flat floor" (thay từ `plain`, K14). Ví dụ hai là so sánh K4 (núi cao nhất nằm gọn trong vực), cũng là chữ cho q5. Ví dụ ba là câu "không đúng tỉ lệ" của sơ đồ kéo cao (SK-066 mục B bài 1). Không nêu tên vực.
 > [CẦN KIỂM] Vực Ma-ri-a-na (Thái Bình Dương) sâu khoảng mười một nghìn mét; đỉnh Ê-vơ-rét cao khoảng tám nghìn tám trăm năm mươi mét. Đồng bằng biển thẳm (sâu khoảng ba tới sáu nghìn mét) chiếm phần lớn đáy đại dương sâu.
 
 #### group explore_seamount
 label.en: Seamount
 label.vi: Núi ngầm
 color: vang_hoe
-sentence.en: A seamount is a mountain under the sea.
-sentence.vi: Núi ngầm là ngọn núi nằm dưới biển.
+sentence.en: Tall mountains under the sea are called seamounts.
+sentence.vi: Những ngọn núi cao nằm dưới biển gọi là núi ngầm.
 image.brief: [ảnh] Sườn hoặc đỉnh một núi ngầm ở biển sâu, chụp từ thiết bị lặn tự hành của NOAA Ocean Exploration (phạm vi công cộng; đọc credit trang gốc, loại ảnh đối tác như Schmidt Ocean Institute, MBARI): đá sẫm dốc lên, phủ san hô biển sâu và bọt biển màu cam, vàng, trắng, có thể có vài con cá; nền nước tối. Cắt bỏ dải chữ, giờ, toạ độ, hai chấm laser đỏ; cánh tay máy, đèn tàu không ở giữa hình; không người, không chữ. Câu q1, q2, q3, món kệ `tray_seamount`, từ `seamount` dùng lại. Từ khoá tìm ảnh (EN): NOAA seamount deep sea corals sponges
 image.alt.en: Corals and sponges on an undersea mountain
 image.alt.vi: San hô và bọt biển trên một ngọn núi dưới biển
-examples.1.en: it rises up from the ocean floor
-examples.1.vi: núi mọc lên từ đáy biển
+examples.1.en: it rises from the floor, like a mountain on land
+examples.1.vi: núi mọc lên từ đáy biển, như núi trên đất liền
 examples.2.en: its top stays under the water
 examples.2.vi: đỉnh núi vẫn nằm dưới mặt nước
-examples.3.en: corals, sponges and fish live on it
-examples.3.vi: san hô, bọt biển và cá sống trên núi
-examples.4.en: every ocean has many seamounts
-examples.4.vi: đại dương nào cũng có rất nhiều núi ngầm
-> Ví dụ ba báo trước bài 4 (san hô), không dạy.
+examples.3.en: sea animals live on it, too
+examples.3.vi: các con vật biển cũng sống trên núi
+> K3, K14, K15 (SK-148): câu chính tả trước ("mountains under the sea"), tên sau; ba ví dụ (bỏ "every ocean has many seamounts"). Ví dụ ba đổi từ "corals, sponges and fish" thành "sea animals" để `coral` (core bài 4, chưa học) không vào K14; ảnh vẫn là san hô, bọt biển trên núi ngầm. Chữ "corals" ở nhãn thẻ Chơi `tray_seamount`, lựa chọn `q1_seamount` và `fact` thẻ thưởng cũng đổi.
 > [CẦN KIỂM] Núi ngầm là núi dưới biển cao từ khoảng một nghìn mét trở lên so với đáy, đỉnh không nhô khỏi mặt nước; số núi ngầm cao từ một nghìn mét trở lên được ước tính hơn một trăm nghìn (NOAA Ocean Service, "What is a seamount?"; tester SK-066 vòng 3 sửa từ "hàng chục nghìn"). Chữ cho trẻ không đưa số.
 
 #### group explore_volcano_island
 label.en: Volcano island
 label.vi: Đảo núi lửa
 color: do_son
-sentence.en: Many seamounts are volcanoes. Some grew into islands.
-sentence.vi: Nhiều núi ngầm là núi lửa. Có ngọn lớn dần thành đảo.
+sentence.en: Some undersea volcanoes grew into islands.
+sentence.vi: Có những núi lửa dưới biển lớn dần thành đảo.
 image.brief: [ảnh] Một hòn đảo núi lửa hình nón nhô lên giữa biển, chụp từ biển hoặc từ trên cao, thấy nước bao quanh chân đảo; ưu tiên ảnh đảo Surtsey (Ai-xơ-len) đang mọc lên từ biển năm một nghìn chín trăm sáu mươi ba (NOAA Photo Library, phạm vi công cộng; có thể có cột hơi nước trắng) hoặc một đảo núi lửa ở Ha-oai (USGS, NPS); không dung nham đỏ, không người, không thuyền làm chủ thể, không chữ. Ảnh giỏ Chơi "Sea mountain", câu q2, q3 dùng lại; bài 2 câu w1 có thể dùng. Từ khoá tìm ảnh (EN): volcanic island rising from sea Surtsey
 image.alt.en: A volcano island rising out of the sea
 image.alt.vi: Đảo núi lửa nhô lên giữa biển
-examples.1.en: Hawaii and Iceland have volcano islands
-examples.1.vi: Ha-oai và Ai-xơ-len có đảo núi lửa
-examples.2.en: Ly Son Island was made by volcanoes long ago
-examples.2.vi: đảo Lý Sơn do núi lửa tạo thành từ rất lâu
-examples.3.en: an island is the top of a tall mountain
-examples.3.vi: hòn đảo là đỉnh của một ngọn núi rất cao
-examples.4.en: most of that mountain is under water
-examples.4.vi: phần lớn ngọn núi ấy chìm dưới nước
-> Nối *Núi lửa* đúng một câu (câu chính vế một). Ví dụ Việt Nam (Lý Sơn, đảo ven bờ, luật SK-058) đứng cạnh Ha-oai, Ai-xơ-len (G5). Ví dụ ba, bốn là bằng chứng cho câu q6 (gợi ý trỏ "một hòn đảo ở xa ngoài biển").
+examples.1.en: an island is the top of a tall mountain
+examples.1.vi: hòn đảo là đỉnh của một ngọn núi rất cao
+examples.2.en: most of that mountain is under water
+examples.2.vi: phần lớn ngọn núi ấy chìm dưới nước
+examples.3.en: Hawaii and Iceland have volcano islands
+examples.3.vi: Ha-oai và Ai-xơ-len có đảo núi lửa
+examples.4.en: Ly Son Island was made by volcanoes long ago
+examples.4.vi: đảo Lý Sơn do núi lửa tạo thành từ rất lâu
+> K5, K15 (SK-148): ô cuối trả lời trục "What is under an island?" (ví dụ một, hai); câu chính một sự kiện (bỏ vế "many seamounts are volcanoes", ý này vẫn đúng ở dòng [CẦN KIỂM] dưới, không câu nào hỏi). Ví dụ Việt Nam (Lý Sơn, đảo ven bờ, luật SK-058) đứng cạnh Ha-oai, Ai-xơ-len (G5), không tính vào ba ví dụ. Ví dụ một, hai là bằng chứng cho câu q6 (gợi ý trỏ "một hòn đảo ở xa ngoài biển"). Nối *Núi lửa* đúng một câu ("undersea volcanoes").
 > [CẦN KIỂM] Quần đảo Ha-oai là đỉnh các núi lửa mọc từ đáy Thái Bình Dương; Surtsey nhô lên từ biển năm một nghìn chín trăm sáu mươi ba; đảo Lý Sơn hình thành từ núi lửa (đã ghi ở *Núi lửa*). Không phải đảo nào cũng là núi lửa (có đảo là một phần lục địa, có đảo san hô), nên chữ cho trẻ nói "có ngọn", "nhiều".
 
 ### new_words
@@ -327,8 +327,8 @@ image.alt.en: The dark sea floor deep underwater
 image.alt.vi: Đáy biển sâu tối dưới nước
 
 #### item tray_seamount
-label.en: Peak with corals
-label.vi: Đỉnh có san hô
+label.en: Peak with sea life
+label.vi: Đỉnh đầy sinh vật biển
 group: tray_mount_group
 feedback.en: Look at the shape. Does it rise up from the floor?
 feedback.vi: Em nhìn hình dạng. Nó có nhô cao lên từ đáy không?
@@ -412,8 +412,8 @@ image.alt.vi: Cỏ biển xanh trong làn nước nông, sáng
 correct: false
 feedback.en: This peak rises far out, in deep water.
 feedback.vi: Đỉnh núi này ở xa bờ, giữa nước sâu.
-label.en: corals on a seamount
-label.vi: san hô trên núi ngầm
+label.en: sea life on a seamount
+label.vi: sinh vật biển trên núi ngầm
 image.brief: Dùng lại hình `explore_seamount`. Từ khoá tìm ảnh (EN): NOAA seamount deep sea corals sponges
 image.alt.en: Corals and sponges on an undersea mountain
 image.alt.vi: San hô và bọt biển trên một ngọn núi dưới biển
@@ -433,8 +433,8 @@ sentence.vi: Một đỉnh nhô cao nằm sâu dưới nước là một {1}.
 answers: q2_seamount
 hint.en: Picture the ocean floor with no water.
 hint.vi: Em hình dung đáy biển khi không còn nước nhé.
-explanation_correct.en: A seamount's top stays under the water.
-explanation_correct.vi: Đỉnh núi ngầm vẫn nằm dưới mặt nước.
+explanation_correct.en: The top stays under water. So it is a seamount, not an island.
+explanation_correct.vi: Đỉnh núi vẫn nằm dưới nước. Nên đó là núi ngầm, không phải hòn đảo.
 explanation_wrong.en: A peak deep under the water is a seamount.
 explanation_wrong.vi: Đỉnh núi nằm sâu dưới nước là núi ngầm.
 > Câu Từ mới (SK-047): ô trống là từ core `seamount`. Câu EN không có "sea", "mount", "mountain"; câu VI không có chữ "núi" (đáp án VI là "núi ngầm"). Ba thẻ cùng là danh từ chỉ nơi, số ít, cùng là ảnh chụp. Thẻ "island" là bẫy gần nhất: cũng là đỉnh núi mọc từ đáy biển, nhưng nhô khỏi mặt nước (chữ "deep under the water" loại được).
@@ -478,10 +478,10 @@ image.alt.en: Light blue shallow water turning deep blue
 image.alt.vi: Nước nông xanh nhạt chuyển dần sang xanh thẫm
 hint.en: Look at the shape, not the water around it.
 hint.vi: Em nhìn hình dạng, đừng nhìn nước xung quanh nhé.
-explanation_correct.en: Mountains rise on land and from the ocean floor.
-explanation_correct.vi: Núi mọc trên đất liền và cả từ đáy biển.
-explanation_wrong.en: All three peaks are mountains. Some stand in the sea.
-explanation_wrong.vi: Cả ba đỉnh đều là núi. Có ngọn đứng giữa biển.
+explanation_correct.en: They all rise up high, so they are mountains.
+explanation_correct.vi: Cả ba đều nhô cao lên, nên cả ba là núi.
+explanation_wrong.en: All three rise high above the floor. So all are mountains.
+explanation_wrong.vi: Cả ba đều nhô cao khỏi nền. Nên cả ba là núi.
 > DOK 2: phân loại theo hình dạng, không theo nơi (Chơi chỉ xếp phần đáy biển; câu này thêm núi trên đất liền). **Ba đáp án đúng** (bảng `multi_choice` ở `_topic.md`): núi ngầm, đảo núi lửa, núi trên đất liền. Hai bẫy là hai đáy biển phẳng (nông và sâu). Năm ảnh chụp, đều đã gặp. Hình câu hỏi không phải lựa chọn nào.
 
 #### option q3_seamount
@@ -539,12 +539,12 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-066), cùng bộ mảnh với
 image.alt.en: The sea from the shore, its floor hidden
 image.alt.vi: Biển nhìn từ bờ, không thấy đáy
 answer: q4_shelf, q4_plain, q4_trench
-hint.en: Think how the floor gets deeper going out.
-hint.vi: Em nghĩ xem đi ra xa, đáy biển sâu dần thế nào nhé.
-explanation_correct.en: Yes! Trenches are deeper than the wide, flat plain.
-explanation_correct.vi: Đúng rồi! Vực còn sâu hơn cả đồng bằng rộng, phẳng.
-explanation_wrong.en: Shelf, then deep plain, then the deepest trench.
-explanation_wrong.vi: Thềm lục địa, rồi đồng bằng sâu, rồi vực sâu nhất.
+hint.en: Think of wading out from the beach.
+hint.vi: Em nghĩ tới lúc lội ra xa khỏi bãi biển nhé.
+explanation_correct.en: The floor gets deeper going out. So the trench comes last.
+explanation_correct.vi: Đi ra xa, đáy biển sâu dần. Nên vực sâu đứng cuối.
+explanation_wrong.en: Shelf, wide floor, then trench. The floor gets deeper going out.
+explanation_wrong.vi: Thềm lục địa, đáy rộng, rồi vực sâu. Đi ra xa, đáy biển sâu dần.
 > DOK 2: xếp ba phần đáy biển theo khoảng cách tới bờ, dùng ý chính một, hai và ví dụ một ô Vực sâu. Ba thẻ giấy cắt cắt riêng (thẻ dọc khoảng 0,72:1, không `same_as` tới sơ đồ `explore_trench`), cùng bộ mảnh, cùng cỡ khung, mỗi thẻ một phần: bé phải biết phần nào gần bờ, không đọc được thứ tự từ một hình. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
 #### item q4_trench
@@ -562,8 +562,8 @@ image.alt.en: Shallow floor sloping gently from the beach
 image.alt.vi: Đáy nông dốc thoai thoải từ bãi cát
 
 #### item q4_plain
-label.en: deep, flat plain
-label.vi: đồng bằng sâu, phẳng
+label.en: wide, flat floor
+label.vi: đáy rộng, phẳng
 image.brief: [hình vẽ] Giấy cắt style E (SK-066), thẻ dọc khoảng 0,72:1, cùng bộ mảnh với `explore_trench`: lớp nước chàm dày, đáy là một dải giấy nâu xám phẳng nằm ngang ở phần dưới thẻ; mặt nước là đường gỉ đồng mảnh ở mép trên; không bờ, không núi. Không mũi tên, không chữ, không số.
 image.alt.en: A wide, flat floor under deep water
 image.alt.vi: Đáy phẳng, rộng dưới làn nước sâu
@@ -581,10 +581,10 @@ image.alt.vi: Dãy núi cao phủ tuyết
 answer: false
 hint.en: Compare how deep and how tall they are.
 hint.vi: Em so xem vực sâu bao nhiêu, núi cao bao nhiêu nhé.
-explanation_correct.en: The tallest mountain would be hidden under deep water.
-explanation_correct.vi: Ngọn núi cao nhất sẽ chìm hẳn dưới làn nước sâu.
-explanation_wrong.en: The trench is deeper, so the mountain stays hidden.
-explanation_wrong.vi: Vực sâu hơn núi cao, nên ngọn núi chìm hẳn.
+explanation_correct.en: The trench is deeper, so the mountain hides under water.
+explanation_correct.vi: Vực sâu hơn núi cao, nên ngọn núi chìm dưới nước.
+explanation_wrong.en: The mountain would fit inside, with water above it.
+explanation_wrong.vi: Ngọn núi sẽ nằm gọn trong vực, còn nước ở phía trên.
 feedback_true.en: The deepest trench could hold the whole mountain.
 feedback_true.vi: Vực sâu nhất chứa trọn được cả ngọn núi.
 > DOK 2: áp ý chính hai vào một tình huống tưởng tượng (đặt núi vào vực). Câu khẳng định, đáp án Sai; `explanation_correct` đứng một mình được. Hình là núi cao (vật được so), không phải vực. Gợi ý là cách nghĩ (so sâu và cao), không nói bên nào hơn.
@@ -613,8 +613,8 @@ image.alt.en: Sunlight on a shallow sandy sea floor
 image.alt.vi: Nắng chiếu trên đáy cát nông
 hint.en: Think of an island far out at sea.
 hint.vi: Em nghĩ tới một hòn đảo ở xa ngoài biển nhé.
-explanation_correct.en: The ocean floor has shelves, deep trenches and tall mountains.
-explanation_correct.vi: Đáy biển có thềm lục địa, vực rất sâu và núi cao.
+explanation_correct.en: Because of trenches and mountains, the floor is not flat.
+explanation_correct.vi: Vì có vực sâu và núi cao, đáy biển không phẳng.
 explanation_wrong.en: Flat near the beach, but far out are deep trenches.
 explanation_wrong.vi: Gần bờ thì phẳng, nhưng xa bờ có những vực rất sâu.
 feedback_true.en: Far from the beach, the floor has peaks and trenches.
@@ -671,18 +671,6 @@ image.alt.en: The dark sea floor deep underwater
 image.alt.vi: Đáy biển sâu tối dưới nước
 > Từ `core` của *Vỏ Trái Đất* (dịch "đáy đại dương"); ở đây là từ `extra`, chỉ nhắc, dịch "đáy biển" theo tên gọi của chủ đề.
 
-### plain
-id: 156073bd-2155-4a22-a453-7787da7c6d50
-tier: extra
-term.en: plain
-term.vi: đồng bằng
-example.en: Much of the deep ocean floor is a flat plain.
-example.vi: Phần lớn đáy biển sâu là đồng bằng phẳng.
-image.brief: Dùng lại hình `tray_deep_mud`. Từ khoá tìm ảnh (EN): NOAA abyssal plain sea cucumber deep seafloor
-image.alt.en: A sea cucumber on flat, dark mud
-image.alt.vi: Hải sâm trên đáy bùn phẳng, tối
-> Explorer *Đồng bằng và ruộng lúa* có từ `plain` (đồng bằng trên cạn); ở đây là nghĩa mở rộng: đáy biển cũng có đồng bằng.
-
 ## Thưởng
 
 ### seamount_card
@@ -693,8 +681,8 @@ name.en: Seamount
 name.vi: Núi ngầm
 tag.en: Mountain under the sea
 tag.vi: Ngọn núi dưới biển
-fact.en: Deep-sea corals on seamounts can live for thousands of years.
-fact.vi: San hô biển sâu trên núi ngầm có thể sống hàng nghìn năm.
+fact.en: Some deep-sea animals on seamounts live for thousands of years.
+fact.vi: Có con vật biển sâu trên núi ngầm sống hàng nghìn năm.
 image.brief: [ảnh] Sườn đá sẫm của một núi ngầm phủ vườn san hô biển sâu (quạt biển hồng, san hô tre), nền nước tối; ảnh NOAA Office of Ocean Exploration and Research, tàu Okeanos Explorer chuyến EX1708, Commons "Coral garden Sibelius Seamount", phạm vi công cộng. Khác ảnh `explore_seamount`. Không dải chữ, chấm laser, cánh tay máy, người. Thẻ vuông: sườn đá và san hô ở giữa khung. Từ khoá tìm ảnh (EN): coral garden Sibelius Seamount NOAA
 image.alt.en: Deep-sea corals on the rocky side of a seamount
 image.alt.vi: San hô biển sâu trên sườn đá của núi ngầm
@@ -713,6 +701,7 @@ image.alt.vi: San hô biển sâu trên sườn đá của núi ngầm
 - **Dùng lại từ bài khác:** *Vỏ Trái Đất* `explore_thick_thin`, `tray_deep_ocean`, `q2_ocean_floor`, `tray_himalaya`; *Đất và nước trên Trái Đất* `surface`, `explore_land`, `tray_lake`, `tray_island`, `tray_mountain`; *Các loại đất ở Việt Nam* `tray_desert`.
 - **Dùng lại trong bài:** `explore_seamount` (món kệ, lựa chọn q1, thẻ q2, lựa chọn q3, từ `seamount`), `explore_volcano_island` (món kệ, thẻ q2, lựa chọn q3), `explore_shelf` (hình câu q3, từ `shelf`), `tray_shallows` (thẻ q2, lựa chọn q3, hình câu q6), `tray_seagrass` (lựa chọn q1), `tray_deep_mud` (lựa chọn q1, q3, từ `plain`), `q4_trench` (từ `trench`).
 - **Bài sau dùng lại:** bài 2 `tray_shallows`, `explore_seamount`; bài 5, 8 có thể dùng `explore_trench`, `tray_deep_mud`.
+- **SK-148 (09/12, chữ đổi, ảnh giữ):** bỏ khối từ vựng `plain` (K14): khoá ảnh `vocab.plain` bỏ (cùng ảnh `tray_deep_mud`, vẫn dùng ở Chơi, q1, q3; designer grep `same_as`). Nhãn thẻ q4 `q4_plain` đổi "deep, flat plain" thành "wide, flat floor" (khoá và ảnh giữ). Nhãn thẻ Chơi `tray_seamount` và lựa chọn `q1_seamount` bỏ chữ "corals" (đổi "sea life"); ảnh giữ. Thẻ thưởng `seamount_card`: `fact` không còn chữ "corals" (ảnh giữ). Không ảnh mới.
 - **Màu:** Học: Đại dương `cham`, Thềm lục địa `gi_dong`, Vực sâu `nau_dat`, Núi ngầm `vang_hoe`, Đảo núi lửa `do_son`. Chơi: Thềm nông `gi_dong`, Đáy biển sâu `cham`, Núi ở biển `vang_hoe`.
 - **Chơi giỏ (SK-117, 05/12):** ảnh giỏ Thềm nông `explore_sandy` (Explorer *Bãi biển, đảo và vịnh*), Đáy biển sâu `explore_far_below` (bài 5), Núi ở biển `explore_volcano_island`. Thẻ: Thềm nông `tray_shallows`, `tray_seagrass`; Đáy biển sâu `tray_dark_floor`, `tray_deep_mud`; Núi ở biển `tray_seamount`, `tray_seamount_peak`. **Ảnh mới (một):** `tray_seamount_peak` (sống đá basalt núi ngầm, NOAA Photo Library `Expl0005`, phạm vi công cộng, ít san hô, khác `explore_seamount` và `seamount_card`). **Bản cắt vuông (một):** ảnh giỏ `tray_shelf_group` là mục riêng trong file chọn ảnh, cùng ảnh Koh Mak của `explore_sandy`, cắt lấy bãi cát và nước nông, bỏ chòi ghế đỏ và người. Bỏ khỏi bài: `tray_land_mountain`, `tray_desert` (ảnh mượn, không chỗ nào trỏ tới), món `tray_volcano_island` (cùng ảnh `explore_volcano_island`, nay là ảnh giỏ).
 

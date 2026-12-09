@@ -103,6 +103,17 @@ import XCTest
 ///   card per key point with its words, `word_list` only, the objective), Thưởng. Shots
 ///   `sk144-s4-*`.
 ///
+/// SK-148 (09/12): Discoverer #8 *Oceans* (`new-oceans`, not bundled) rewritten to the K1–K16
+/// rubric (SK-125 lô 6). Lessons 2 and 8 reordered their Học groups so the last one answers the
+/// axis question (key points now take groups 2, 4, 5 and 2, 3, 5, `KeyPointPicturesTests`); the
+/// words `plain`, `crystal`, `algae`, `magnify` left. Chơi kept (`testEveryLessonOfBothTopicsOpensItsPlay`
+/// reads the pack and needs no change).
+///
+/// - `testOceansLesson8RowToReward` (above) now plays through `playToRewardCheckingRecap`: five
+///   Học pages in the new order, the `row` board, the quiz all right, Tổng kết read against the
+///   pack (one card per key point with its words, `word_list` only, so no `magnify`; the
+///   objective), Thưởng. Shots `sk148-o8-*`.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -131,7 +142,10 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         XCTAssertEqual(lesson.playLayout, "row", "dai-duong lesson 8 plays a row board")
         XCTAssertEqual(slotCount(lesson), 6, "dai-duong lesson 8: 6 places")
         XCTAssertFalse(lesson.arrangePlaces.isEmpty, "free places on the board")
-        playToReward(lesson, shotPrefix: "sk117-o8")
+        // SK-148: Học reordered (key points take groups 2, 3, 5); Tổng kết read against the pack.
+        XCTAssertFalse(lesson.exploreGroupKeys.isEmpty, "dai-duong lesson 8 has Học groups")
+        XCTAssertFalse(lesson.words.isEmpty, "dai-duong lesson 8 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk148-o8")
     }
 
     func testWaterLesson6StackToReward() throws {

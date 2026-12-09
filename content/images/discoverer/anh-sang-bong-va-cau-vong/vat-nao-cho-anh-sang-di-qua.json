@@ -41,8 +41,8 @@
       "note": "SK-096 designer 03/12: ảnh w1.w1_sand của dai-duong/ca-voi-va-rua-bien-di-xa, cắt riêng 5:2 cho thẻ ba lựa chọn; credit giữ nguyên."
     },
     "w2.w2_salt": {
-      "same_as": "crystal",
-      "lesson": "dai-duong/vi-sao-nuoc-bien-man"
+      "same_as": "q2.q2_salty",
+      "lesson": "anh-sang-bong-va-cau-vong/can-anh-sang-de-nhin-thay"
     },
     "learn.explore.explore_clear": {
       "source": "Wikimedia Commons",

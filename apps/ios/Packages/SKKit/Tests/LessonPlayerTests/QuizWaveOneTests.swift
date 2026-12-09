@@ -698,14 +698,21 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // above came out as before). Every lesson opens on a context group (Ocean, Fresh or salty,
         // Moving sea, Warm seas, Far below, Air breathers, Tides, Food chains) that no key point
         // names, so all eight take groups 2, 3, 4, each the group that says the same thing.
+        // SK-148 (ios-dev 09/12; `validate --key-points` on the md, dev pha A2 and again after
+        // content-editor vòng 4, 0 `key_point_picture`, 0 ties): the eight lessons rewritten to the K1–K16
+        // rubric. Two rows move because the Học groups were reordered so the last group answers
+        // the axis question: `vi-sao-nuoc-bien-man` [2, 3, 4] → [2, 4, 5] (Fresh or salty,
+        // Dissolved, Dried up, From rocks, Salt stays) and `sinh-vat-phu-du` [2, 3, 4] → [2, 3, 5]
+        // (Food chains, Tiny drifters, Two kinds, Glowing waves, Food for many). The other six keep
+        // 2, 3, 4; `day-bien-co-gi` key point 3 takes Seamount 3 shared words against 1.
         "dai-duong/day-bien-co-gi": [2, 3, 4],
-        "dai-duong/vi-sao-nuoc-bien-man": [2, 3, 4],
+        "dai-duong/vi-sao-nuoc-bien-man": [2, 4, 5],
         "dai-duong/song-va-thuy-trieu": [2, 3, 4],
         "dai-duong/ran-san-ho": [2, 3, 4],
         "dai-duong/bien-sau-toi-tam": [2, 3, 4],
         "dai-duong/ca-voi-va-rua-bien-di-xa": [2, 3, 4],
         "dai-duong/bo-bien-va-vung-trieu": [2, 3, 4],
-        "dai-duong/sinh-vat-phu-du": [2, 3, 4],
+        "dai-duong/sinh-vat-phu-du": [2, 3, 5],
         // SK-067 (ios-dev 24/11): *Nước đổi dạng*, each key point read against its Học groups on the
         // pack of 24/11 (the app's matcher, built from `LessonRecap.swift`, run on the Mac on every
         // lesson of the pack: the 69 rows above came out as before). Six lessons open on a context
@@ -788,6 +795,11 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // SK-107 (pack 44778bfee12d, 05/12): Scientist #8 `da-dang-su-song`, read against
         // `keyPointPictures` of reference-engine.mjs on every lesson of the pack (154 rows move);
         // lesson 6 `xep-nhom-vi-sinh-vat` keeps 1, 2, 3.
+        // SK-147 (ios-dev 09/12; `validate --key-points` on the md, dev pha A2 and again after
+        // content-editor vòng 4, 0 `key_point_picture`, 0 ties): the eight lessons rewritten to the K1–K16
+        // rubric keep their rows; lesson 6 still keeps 1, 2, 3 (no row). Weak but not wrong (one
+        // point ahead of the next paragraph): `vi-sao-xep-nhom` 1 (paragraph 2 over 5),
+        // `vi-sinh-vat` 2 (paragraph 3 over 5), `khoa-phan-loai` 1 (paragraph 1 over 5).
         "da-dang-su-song/vi-sao-xep-nhom": [2, 4, 5],
         "da-dang-su-song/dong-vat-co-xuong-song": [2, 3, 4],
         "da-dang-su-song/dong-vat-khong-xuong-song": [1, 3, 5],

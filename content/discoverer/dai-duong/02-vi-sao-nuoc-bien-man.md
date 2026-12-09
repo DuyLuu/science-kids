@@ -24,13 +24,16 @@ vi: Em nói được muối trong nước biển từ đâu mà có.
 > Không dạy: bay hơi, ngưng tụ, vòng tuần hoàn nước (#9, #10); ruộng muối; nổi hay chìm trong nước mặn (bản rà 8.5); uống nước biển (an toàn, không làm câu); muối từ miệng phun dưới đáy biển (chỉ ở dòng `>`). Nói "nước khô đi, muối ở lại", không "bay hơi" (Quyết định 4).
 
 ## Ý chính
-1.en: Sea water has salt dissolved in it. So it tastes salty.
-1.vi: Nước biển có muối hoà tan trong đó, nên nếm thấy mặn.
+1.en: Sea water has salt mixed into it. So it tastes salty.
+1.vi: Nước biển có muối trộn trong đó. Nên nếm thấy mặn.
 2.en: Rain and rivers flow over rocks. They carry a little salt to the sea.
 2.vi: Mưa và sông chảy qua đất đá, mang theo một chút muối ra biển.
 3.en: The salt stays in the sea. Over a very long time, the sea became salty.
 3.vi: Muối ở lại trong biển. Qua rất, rất lâu, biển mặn dần.
-> Ba ý của SK-066 bài 2, sửa chữ, không đổi ý. Mỗi ý hai câu, câu dài nhất chín từ EN. Đi từ điều bé nếm được (vị mặn), tới đường đi của muối (từ đất đá, theo sông), tới thời gian rất dài.
+> Ba ý của SK-066 bài 2, giữ ý. Mỗi ý hai câu, mỗi câu ≤ 10 từ EN (đếm tay: 7 · 4 · 6 · 8 · 6 · 9). Đi từ điều bé nếm được (vị mặn), tới đường đi của muối (từ đất đá, theo sông), tới thời gian rất dài.
+> K1–K16 (SK-148, 09/12): trước trượt K3 (ý một "has salt dissolved in it"; ô Hoà tan mở bằng "is dissolved"), K5 (không trục; ô cuối Khô đi không trả lời), K13 (q1–q5 chép định nghĩa, không lý do), K14 (máy có thể đếm `crystal`), K15 (ô Khô đi, Từ đất đá, Muối ở lại mỗi ô bốn ví dụ, ví dụ sự kiện mới), K4 (không so sánh cho "rất, rất lâu"); sau: 0 trượt (đếm tay), K14 tay = 3 (salt, salty, dissolve; `fresh water` là nhãn, từ thường).
+> Soát K5 đạt (trục "How did the sea become salty?", ô Ngọt hay mặn hỏi, ô Muối ở lại cuối trả lời); K8 đạt (ý một đổi "dissolved" thành "mixed", không thuật ngữ ở cả ba ý); K10 đạt (q1 ↔ ô Hoà tan; q2 ↔ ô Hoà tan ví dụ một, hai; q3 ↔ ô Từ đất đá; q4 ↔ ô Từ đất đá, Muối ở lại; q5 ↔ ô Khô đi ví dụ ba, ô Từ đất đá; q6 ↔ ô Từ đất đá); K13 đạt (mọi `explanation_correct` có "so" hay lý do).
+> Soát vòng 3 (SK-148, 09/12): câu chính ô Ngọt hay mặn đổi "a lake is fresh" → "most lakes are fresh" (khớp ví dụ Biển Chết ở ô Muối ở lại; ≤ 10 từ, không phải ô ghép ý chính); w2 `explanation_correct` có lý do (K13: "Oceans cover most of Earth, so most water is salty"). `version` giữ (đổi chữ cùng nghĩa). K1–K16 vẫn đạt; K14 không đổi.
 > Ý ba viết thì quá khứ ("became"): độ mặn đại dương nay gần như không đổi.
 > [CẦN KIỂM] Nguồn muối chính của biển là đất đá bị mưa bào mòn, sông mang ra; một phần từ miệng phun nước nóng dưới đáy biển. Muối tích lại qua hàng trăm triệu năm; nay lượng muối mang vào và lượng muối lắng xuống đáy gần cân bằng, nên độ mặn gần như không đổi. Nước biển trung bình có khoảng ba mươi lăm gam muối mỗi lít.
 
@@ -44,25 +47,25 @@ vi: Em nói được muối trong nước biển từ đâu mà có.
 ### w1
 id: 80217b33-dbc1-40ba-a478-0bdd3a052ba7
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: dai-duong/day-bien-co-gi
-prompt.en: Some seamounts rise above the sea as islands.
-prompt.vi: Có núi ngầm nhô lên khỏi mặt biển thành đảo.
+prompt.en: Some mountains under the sea rise up as islands.
+prompt.vi: Có những ngọn núi dưới biển nhô lên thành đảo.
 image.brief: Dùng lại hình `explore_seamount` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): NOAA seamount deep sea corals sponges
 image.alt.en: Corals and sponges on an undersea mountain
 image.alt.vi: San hô và bọt biển trên một ngọn núi dưới biển
 answer: true
-hint.en: Think how tall some undersea mountains grow.
-hint.vi: Em nghĩ xem có ngọn núi ngầm cao tới đâu nhé.
-explanation_correct.en: Volcano islands are tops of huge undersea mountains.
-explanation_correct.vi: Đảo núi lửa là đỉnh của những ngọn núi ngầm khổng lồ.
-explanation_wrong.en: Some seamounts grow so tall, they become islands.
-explanation_wrong.vi: Có núi ngầm cao tới mức nhô lên thành đảo.
-feedback_false.en: Some seamounts reach the air and become islands.
-feedback_false.vi: Có núi ngầm vươn lên khỏi mặt nước, thành đảo.
-> Câu khẳng định gần đúng chữ ý chính ba bài 1. Hình là núi ngầm dưới nước (không phải đảo), nên không lộ đáp án.
+hint.en: Think what an island stands on.
+hint.vi: Em nghĩ xem hòn đảo đứng trên cái gì nhé.
+explanation_correct.en: The top pokes out, so it is an island.
+explanation_correct.vi: Đỉnh núi nhô lên khỏi mặt nước, nên đó là một hòn đảo.
+explanation_wrong.en: Some mountains under the sea rise up as islands.
+explanation_wrong.vi: Có những ngọn núi dưới biển nhô lên thành đảo.
+feedback_false.en: Some mountains reach the air and become islands.
+feedback_false.vi: Có ngọn núi vươn lên khỏi mặt nước, thành đảo.
+> Câu khẳng định khớp ý chính ba bài 1 (SK-148: "Mountains stand under the sea, too. Some rise up as islands."). Đổi từ "seamounts" thành "mountains under the sea" vì ô Núi ngầm bài 1 nay nói đỉnh núi ngầm nằm dưới nước (câu cũ mâu thuẫn). Hình là núi ngầm dưới nước (không phải đảo), nên không lộ đáp án.
 
 ### w2
 id: affd932c-ad29-4a61-b2d2-bdb791635351
@@ -79,8 +82,8 @@ image.alt.vi: Sóng lớn giữa đại dương rộng
 answer: true
 hint.en: Think of a swim in the sea.
 hint.vi: Em nghĩ tới lúc tắm biển nhé.
-explanation_correct.en: Ocean water is salty. Today, we find out why.
-explanation_correct.vi: Nước đại dương mặn. Hôm nay mình tìm hiểu vì sao.
+explanation_correct.en: Oceans cover most of Earth, so most water is salty. Today, we find out why.
+explanation_correct.vi: Đại dương phủ phần lớn Trái Đất, nên phần lớn nước là nước mặn. Hôm nay mình tìm hiểu vì sao.
 explanation_wrong.en: Oceans are huge areas of salty water.
 explanation_wrong.vi: Đại dương là những vùng nước mặn rất rộng.
 feedback_false.en: Sea water tastes salty, not fresh.
@@ -113,7 +116,9 @@ feedback_true.vi: Nước sông có vị ngọt, không mặn.
 
 ## Học
 
-> Năm ô: ô đầu nhắc lại, ba ô giữa ứng với ba ý chính, ô cuối là bằng chứng thấy được:
+> Câu hỏi trục: How did the sea become salty? · Biển đã trở nên mặn như thế nào?
+> SK-148 (09/12): ô Ngọt hay mặn hỏi (ví dụ ba, EN và VI đều là câu hỏi); ô cuối Muối ở lại trả lời (sông cứ mang thêm muối, dồn lại qua rất lâu). **Đổi thứ tự ô:** Ngọt hay mặn · Hoà tan · Khô đi · Từ đất đá · Muối ở lại (ô Khô đi chuyển lên trước Từ đất đá làm bằng chứng cho Hoà tan). Ghép ý chính đổi thành ô 2, 4, 5.
+> Năm ô (thứ tự cũ, dưới đây giữ để tra): ô đầu nhắc lại, ba ô giữa ứng với ba ý chính, ô cuối là bằng chứng thấy được:
 > - Ngọt hay mặn: nhắc lại Explorer #4 bài 5 và *Các châu lục và đại dương*. Ví dụ ba là câu hỏi dẫn vào bài.
 > - Hoà tan (ý chính một): nước biển trông trong nhưng có muối; ví dụ hai là thí nghiệm bé tự làm được ở nhà (khuấy muối vào cốc nước).
 > - Từ đất đá (ý chính hai): ví dụ ba là câu "nước sông cũng có chút muối, ít quá nên không nếm thấy" (Học gợi ý); ví dụ bốn đặt sông Mê Công cạnh sông A-ma-dôn (G5).
@@ -124,7 +129,7 @@ feedback_true.vi: Nước sông có vị ngọt, không mặn.
 ### explore
 id: b6714df2-4eb5-48f1-90ed-00c444ee104f
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -133,8 +138,8 @@ complete_when: all_seen
 label.en: Fresh or salty
 label.vi: Ngọt hay mặn
 color: cham
-sentence.en: The sea is salty, but a lake is fresh.
-sentence.vi: Nước biển mặn, còn nước hồ thì ngọt.
+sentence.en: The sea is salty, but most lakes are fresh.
+sentence.vi: Nước biển mặn, còn phần lớn các hồ thì ngọt.
 image.brief: [sơ đồ ghép ảnh] Hai ảnh xếp trên dưới, cùng bề ngang, trên nền kem, vừa khung dọc 0,8 tới 0,89 trên 1 của trang Học: trên là `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat` (đại dương xanh thẫm tới chân trời), dưới là `tray_lake` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (hồ nước lặng có hàng cây); không chữ, không mũi tên, không bản đồ.
 image.alt.en: A wide sea and a calm lake
 image.alt.vi: Biển rộng và hồ nước lặng
@@ -142,26 +147,44 @@ examples.1.en: rain is fresh water, too
 examples.1.vi: nước mưa cũng là nước ngọt
 examples.2.en: most of Earth's water is salty sea water
 examples.2.vi: phần lớn nước trên Trái Đất là nước biển mặn
-examples.3.en: so where does the sea's salt come from?
-examples.3.vi: vậy muối trong biển từ đâu mà có?
+examples.3.en: so how did the sea become salty?
+examples.3.vi: vậy biển đã trở nên mặn như thế nào?
 > [CẦN KIỂM] Khoảng chín mươi bảy phần trăm nước trên Trái Đất là nước mặn ở biển và đại dương; chữ cho trẻ nói "phần lớn".
 
 #### group explore_dissolved
 label.en: Dissolved
 label.vi: Hoà tan
 color: gi_dong
-sentence.en: Salt is dissolved in sea water, so it tastes salty.
-sentence.vi: Muối hoà tan trong nước biển, nên nước có vị mặn.
+sentence.en: Salt mixes into sea water, so it tastes salty.
+sentence.vi: Muối trộn vào nước biển, nên nước có vị mặn.
 image.brief: Dùng lại hình `tray_shallows` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): shallow sea sandy bottom sunlight underwater
 image.alt.en: Sunlight on a shallow sandy sea floor
 image.alt.vi: Nắng chiếu trên đáy cát nông
-examples.1.en: sea water looks clear, with no salt to see
-examples.1.vi: nước biển trông trong, không thấy hạt muối nào
-examples.2.en: stir salt into water, and it dissolves
-examples.2.vi: khuấy muối vào nước, muối tan hết
-examples.3.en: the water still tastes salty
+examples.1.en: stir salt into a glass of water
+examples.1.vi: khuấy muối vào một cốc nước
+examples.2.en: it dissolves, so you cannot see it
+examples.2.vi: muối tan hết, nên em không nhìn thấy nữa
+examples.3.en: but the water still tastes salty
 examples.3.vi: nhưng nước vẫn có vị mặn
-> Ảnh nước biển trong vắt (bài 1) là bằng chứng cho ví dụ một: muối có đó mà không thấy. Ví dụ hai là thí nghiệm ở nhà, không nói nếm nước biển (không rủ bé uống nước biển).
+> K3, K4 (SK-148): so sánh đời thường là cốc nước khuấy muối (thí nghiệm bé tự làm); "dissolves" đứng sau lời tả "stir salt into a glass of water" (ví dụ hai). Ảnh nước biển trong vắt (bài 1) khớp ý "trông trong, muối có đó mà không thấy". Không nói nếm nước biển (không rủ bé uống nước biển). Chữ cho K10 của q1, q2.
+
+#### group explore_dried
+label.en: Dried up
+label.vi: Khô đi
+color: do_son
+sentence.en: When sea water dries up, white salt is left.
+sentence.vi: Khi nước biển khô đi, muối trắng còn lại.
+image.brief: [ảnh] Một hõm đá ven biển, vũng nước biển trong đó đã khô, để lại lớp muối trắng kết tinh đọng trên mặt đá sẫm; biển ở mép ảnh nếu được; chụp gần vừa; không phải ruộng muối, không người, không chữ. Từ `salt` dùng lại. Từ khoá tìm ảnh (EN): sea salt crust dried rock pool
+image.alt.en: White salt left on a dry rock
+image.alt.vi: Muối trắng đọng lại trên tảng đá khô
+examples.1.en: a puddle of sea water dries on a rock
+examples.1.vi: vũng nước biển trên đá khô đi dưới nắng
+examples.2.en: the water goes, but the salt stays
+examples.2.vi: nước đi mất, muối ở lại
+examples.3.en: dried river water leaves only a tiny bit
+examples.3.vi: nước sông khô đi chỉ để lại rất ít
+> SK-148 (09/12): ô chuyển lên trước Từ đất đá (bằng chứng thấy được cho "muối trộn trong nước biển"). Bỏ ví dụ "so salt was hidden in the sea water" (kết luận, K15). Ví dụ ba là nền cho câu q5 (và chữ K10 của nó).
+> [CẦN KIỂM] Nước sông khô đi để lại một lớp cặn khoáng rất mỏng (có muối); lượng rất ít so với nước biển.
 
 #### group explore_rivers
 label.en: From rocks
@@ -176,7 +199,7 @@ examples.1.en: rain slowly wears away rock
 examples.1.vi: mưa bào mòn đất đá từng chút một
 examples.2.en: the water picks up a little salt
 examples.2.vi: nước cuốn theo một chút muối
-examples.3.en: river water still tastes fresh: too little salt
+examples.3.en: river water tastes fresh: too little salt
 examples.3.vi: nước sông vẫn ngọt vì muối quá ít
 examples.4.en: the Amazon and the Mekong carry salt, too
 examples.4.vi: sông A-ma-dôn và sông Mê Công cũng mang muối ra biển
@@ -194,34 +217,13 @@ image.alt.en: White salt piled up by a very salty sea
 image.alt.vi: Muối trắng đọng thành khối bên một vùng biển rất mặn
 examples.1.en: rivers keep bringing a little more
 examples.1.vi: sông cứ mang thêm một chút muối
-examples.2.en: over a very, very long time, it adds up
-examples.2.vi: qua rất, rất lâu, muối dồn lại thật nhiều
+examples.2.en: like drops slowly filling a bucket
+examples.2.vi: như từng giọt nước đầy dần một cái xô
 examples.3.en: the Dead Sea is so salty, salt piles up
 examples.3.vi: Biển Chết mặn tới mức muối đọng thành khối
-examples.4.en: near big river mouths, the sea is less salty
-examples.4.vi: gần cửa sông lớn, nước biển nhạt hơn
-> Ví dụ ba, bốn là "có biển mặn hơn, có biển nhạt hơn" (Học gợi ý), không đưa số.
+> K4, K5, K15 (SK-148): ô cuối trả lời trục "How did the sea become salty?" (sông cứ mang thêm muối, dồn lại qua rất lâu). So sánh mới "từng giọt đầy dần cái xô" cho ý "rất lâu" (ví dụ hai). Ba ví dụ: bỏ "over a very, very long time, it adds up" (đã là chữ ý chính ba và so sánh xô thay) và "near big river mouths, the sea is less salty" (sự kiện mới không câu nào hỏi). Không đưa số.
+> [CẦN KIỂM] So sánh "như từng giọt nước đầy dần một cái xô": chỉ so việc dồn từng chút một qua thời gian; thật ra nước mặn không "đầy" (độ mặn nay gần như không đổi, ghi ở ý chính ba), nên chữ cho trẻ không nói biển "đầy muối".
 > [CẦN KIỂM] Biển Chết thật ra là một hồ nước mặn không thông ra biển, mặn khoảng gấp chín tới mười lần nước biển; chữ cho trẻ chỉ lấy làm ví dụ nước rất mặn. Nước biển gần cửa sông lớn nhạt hơn vì nước sông đổ vào.
-
-#### group explore_dried
-label.en: Dried up
-label.vi: Khô đi
-color: do_son
-sentence.en: When sea water dries up, white salt is left.
-sentence.vi: Khi nước biển khô đi, muối trắng còn lại.
-image.brief: [ảnh] Một hõm đá ven biển, vũng nước biển trong đó đã khô, để lại lớp muối trắng kết tinh đọng trên mặt đá sẫm; biển ở mép ảnh nếu được; chụp gần vừa; không phải ruộng muối, không người, không chữ. Từ `salt` dùng lại. Từ khoá tìm ảnh (EN): sea salt crust dried rock pool
-image.alt.en: White salt left on a dry rock
-image.alt.vi: Muối trắng đọng lại trên tảng đá khô
-examples.1.en: a puddle of sea water dries on a rock
-examples.1.vi: vũng nước biển trên đá khô đi dưới nắng
-examples.2.en: the water goes, but the salt stays
-examples.2.vi: nước đi mất, muối ở lại
-examples.3.en: so salt was hidden in the sea water
-examples.3.vi: vậy là trong nước biển có muối giấu kín
-examples.4.en: dried river water leaves only a tiny bit
-examples.4.vi: nước sông khô đi chỉ để lại rất ít
-> Bằng chứng tự nhiên thấy được cho ý chính một (Quyết định 4). Ví dụ bốn là nền cho câu q5.
-> [CẦN KIỂM] Nước sông khô đi để lại một lớp cặn khoáng rất mỏng (có muối); lượng rất ít so với nước biển.
 
 ### new_words
 id: e14cb4d0-48bb-42a2-9aca-2d71d44b6980
@@ -318,10 +320,10 @@ image.alt.en: A glass full of water
 image.alt.vi: Cốc đầy nước
 hint.en: Remember where the salt ends up.
 hint.vi: Em nhớ xem muối đổ về đâu nhé.
-explanation_correct.en: Yes! Sea water has salt dissolved in it.
-explanation_correct.vi: Đúng rồi! Nước biển có muối hoà tan.
-explanation_wrong.en: The answer is sea water. Its salt is dissolved.
-explanation_wrong.vi: Đáp án là nước biển. Muối đã hoà tan trong đó.
+explanation_correct.en: Sea water has salt mixed in, so it tastes salty.
+explanation_correct.vi: Nước biển có muối trộn trong đó, nên nếm thấy mặn.
+explanation_wrong.en: The answer is sea water. Its salt is mixed in.
+explanation_wrong.vi: Đáp án là nước biển. Muối đã trộn trong đó.
 > DOK 1: nhớ lại ý chính một và ô Ngọt hay mặn. Ba ảnh chụp, đều đã gặp. Hình câu hỏi là cốc nước (vật được hỏi: nước), không phải lựa chọn nào.
 
 #### option q1_river
@@ -367,10 +369,10 @@ sentence.vi: Muối có thể {1} trong nước, nên em không nhìn thấy mu�
 answers: q2_dissolve
 hint.en: Think of stirring salt into a glass of water.
 hint.vi: Em nghĩ tới lúc khuấy muối vào cốc nước nhé.
-explanation_correct.en: Dissolved salt mixes into the water, too small to see.
-explanation_correct.vi: Muối hoà tan trộn vào nước, nhỏ tới mức không nhìn thấy.
-explanation_wrong.en: Salt dissolves in water, so you cannot see it.
-explanation_wrong.vi: Muối hoà tan trong nước, nên em không nhìn thấy.
+explanation_correct.en: It mixes into the water, so the glass looks clear.
+explanation_correct.vi: Muối trộn vào nước, nên cốc nước trông vẫn trong.
+explanation_wrong.en: Stir salt in. It dissolves, and the water looks clear.
+explanation_wrong.vi: Em khuấy muối vào. Muối tan hết, và nước vẫn trong.
 > Câu Từ mới (SK-047): ô trống là từ core `dissolve`. Câu không chứa gốc "dissolv". Ba thẻ cùng là động từ, dạng nguyên mẫu. Gợi ý trỏ thí nghiệm ở nhà (ví dụ hai ô Hoà tan), không trỏ tên ô.
 > Designer 23/11: không có ảnh chụp hợp lệ cảnh muối tan trong cốc nước, nên **ba thẻ là giấy cắt style E**; hình câu hỏi đổi theo sang giấy cắt (luật một câu một kiểu hình; trước là ảnh `tray_shallows`). Hình câu hỏi `q2` là hình mới, designer vẽ thêm cùng bộ mảnh với ba thẻ. `alt` của hình câu hỏi không nói muối, không nói tan.
 
@@ -414,10 +416,10 @@ image.alt.en: Deep blue ocean with no land
 image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
 hint.en: Think of water running over rock.
 hint.vi: Em nghĩ tới nước chảy qua đất đá nhé.
-explanation_correct.en: Rain and rivers wash a little salt off rocks.
-explanation_correct.vi: Mưa và sông cuốn một chút muối từ đất đá.
-explanation_wrong.en: Rain and rivers bring salt from rocks to the sea.
-explanation_wrong.vi: Mưa và sông mang muối từ đất đá ra biển.
+explanation_correct.en: Water flows over rocks, so it picks up some salt.
+explanation_correct.vi: Nước chảy qua đất đá, nên cuốn theo một chút muối.
+explanation_wrong.en: Rain and streams flow over rocks. They carry the salt.
+explanation_wrong.vi: Mưa và suối chảy qua đất đá. Chúng mang muối đi.
 > DOK 2: phân loại năm ảnh theo ý chính hai (cái gì mang muối). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`): con suối, mưa. Ba bẫy: cá voi, đàn cá (quan niệm `sea_animals_make_salt`), ánh nắng (có liên quan tới biển nhưng không mang muối). Năm ảnh chụp.
 
 #### option q3_stream
@@ -479,10 +481,10 @@ image.alt.vi: Muối trắng đọng thành khối bên một vùng biển rất
 answer: q4_rock, q4_river, q4_sea
 hint.en: Think where rain falls first.
 hint.vi: Em nghĩ xem mưa rơi xuống đâu trước nhé.
-explanation_correct.en: Yes! Then the salt stays in the sea.
-explanation_correct.vi: Đúng rồi! Rồi muối ở lại trong biển.
-explanation_wrong.en: Rocks, then a river, then the sea.
-explanation_wrong.vi: Đất đá, rồi sông, rồi biển.
+explanation_correct.en: Rivers carry the salt on, so the sea keeps it.
+explanation_correct.vi: Sông mang muối đi tiếp, nên biển giữ lại muối.
+explanation_wrong.en: Rocks first, then a river. The salt ends in the sea.
+explanation_wrong.vi: Đất đá trước, rồi tới sông. Muối cuối cùng ở lại biển.
 > DOK 2: xếp ba bước theo ý chính hai, ba. Ba ảnh chụp, cắt thẻ dọc khoảng 0,72:1 (ba ảnh gốc đều không phải hình ghép). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. Hình câu hỏi (muối bên Biển Chết) không phải thẻ nào.
 
 #### item q4_river
@@ -519,8 +521,8 @@ image.alt.vi: Dòng sông có con đò nhỏ
 answer: true
 hint.en: Think about what rivers carry to the sea.
 hint.vi: Em nghĩ xem sông mang gì ra biển nhé.
-explanation_correct.en: Yes! River water hides a little salt, too little to taste.
-explanation_correct.vi: Đúng rồi! Nước sông có một chút muối, ít quá nên không nếm thấy.
+explanation_correct.en: Rivers carry a little salt, so drying leaves a bit.
+explanation_correct.vi: Sông mang một chút muối, nên khi khô còn lại một ít.
 explanation_wrong.en: River water has a little salt. Drying leaves it behind.
 explanation_wrong.vi: Nước sông có một chút muối. Nước khô đi thì muối còn lại.
 feedback_false.en: Rivers carry a little salt, even if they taste fresh.
@@ -607,18 +609,6 @@ image.brief: Dùng lại hình `tray_lake` ở bài `be-mat-trai-dat/dat-va-nuoc
 image.alt.en: A calm lake with trees
 image.alt.vi: Hồ nước có hàng cây
 
-### crystal
-id: a0099b63-0c36-4c5f-bef2-8820cd52b0b5
-tier: extra
-term.en: crystal
-term.vi: tinh thể
-example.en: Salt crystals look like tiny cubes.
-example.vi: Tinh thể muối trông như những khối vuông nhỏ xíu.
-image.brief: [ảnh] Chụp rất gần (macro) vài tinh thể muối trong suốt hình khối vuông trên nền tối trơn; không có thìa, bao bì, nhãn hiệu, chữ. Từ khoá tìm ảnh (EN): salt crystals macro cubes
-image.alt.en: Tiny salt crystals shaped like cubes
-image.alt.vi: Tinh thể muối nhỏ hình khối vuông
-> [CẦN KIỂM] Tinh thể muối ăn (natri clorua) có dạng khối lập phương.
-
 ## Thưởng
 
 ### sea_salt_card
@@ -646,6 +636,7 @@ image.alt.vi: Tinh thể muối biển trên đá ven biển
 - **Dùng lại trong bài:** `tray_rain_rocks` (thẻ ô mốc Chơi, thẻ `q4_rock`), `q3_fish` (gốc mới của ảnh đàn cá, trước là `tray_fish_school`; hình câu q6), `explore_salt_stays` (thẻ Chơi `arrange_salt_stays`, hình câu q4), `explore_dried` (từ `salt`), `q2_dissolve` (từ `dissolve`).
 - **Chơi `arrange_board` `row` (SK-117, 05/12):** bốn thẻ ảnh chụp vuông 1:1, đều có sẵn: `tray_rain_rocks` (ô mốc), `tray_stream`, `tray_big_river` (ảnh `tray_river` của *Đất và nước trên Trái Đất*), `arrange_salt_stays` (ảnh `explore_salt_stays`, cắt vuông). Không ảnh mới. **Đổi khoá file chọn ảnh:** `tray.tray_fish_school` → `q3.q3_fish` (ảnh gốc), câu q6 `same_as` `q3_fish`; `tray.tray_rain_rocks`, `tray.tray_stream`, `tray.tray_big_river` thành mục của `play.cards`.
 - **Màu:** Học: Ngọt hay mặn `cham`, Hoà tan `gi_dong`, Từ đất đá `nau_dat`, Muối ở lại `vang_hoe`, Khô đi `do_son`. Chơi: bảng ráp hình dùng màu của app.
+- **SK-148 (09/12, chữ đổi, ảnh giữ):** bỏ khối từ vựng `crystal` (K14, từ `extra` không cần cho ý chính): khoá ảnh `vocab.crystal` bỏ, **không cần tìm ảnh tinh thể muối** (ảnh mới "cần tìm" giảm từ sáu còn năm). Ô Học đổi thứ tự (Khô đi lên trước Từ đất đá): thứ tự ảnh trong ô Học đổi theo, khoá giữ. Không ảnh mới.
 
 ## Ghi chú cho dev
 

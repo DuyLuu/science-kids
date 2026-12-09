@@ -25,13 +25,17 @@ vi: Em kể được những sinh vật phù du tí hon nuôi cả đại dươn
 > [CẦN KIỂM] Phù du thực vật làm ra khoảng một nửa lượng khí ô-xy trên Trái Đất (chỉ ghi ở dòng này, không vào chữ bé nghe, theo Quyết định 13).
 
 ## Ý chính
-1.en: Plankton are tiny living things that drift with the sea.
-1.vi: Sinh vật phù du là những sinh vật tí hon trôi theo nước biển.
+1.en: Tiny living things drift with the sea. We call them plankton.
+1.vi: Có những sinh vật tí hon trôi theo nước biển. Ta gọi chúng là sinh vật phù du.
 2.en: Some are like tiny plants, using sunlight for food. Others are tiny animals.
 2.vi: Có loại giống cây tí hon, dùng ánh nắng làm thức ăn. Có loại là con vật tí hon.
 3.en: Many sea animals eat plankton, even the biggest whale.
 3.vi: Rất nhiều con vật biển ăn phù du, kể cả cá voi to nhất.
-> Ý một mười từ EN; ý hai hai câu chín và bốn từ; ý ba chín từ. Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng (bảng ghép ở ticket).
+> Ý một hai câu (bảy và bốn từ), ý hai hai câu chín và bốn từ; ý ba chín từ. Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng (bảng ghép ở ticket). SK-148: ý một đổi từ "Plankton are tiny living things…" (K8: "X là <thuật ngữ>", tên đứng trước ý) sang tả trước, "We call them plankton" sau.
+> K1–K16 (SK-148, 09/12): trước sửa trượt nặng K1/K3/K8 (câu chính và ý một mở bằng tên "Plankton are tiny living things…"), K5 (không câu hỏi trục; ô cuối "Sóng phát sáng" không trả lời gì), K10 (q3 hà ăn phù du, cá voi lưng gù, q4 cá nhỏ → cá ngừ, tôm tí hon ăn phù du: ô Học không nói); nhẹ K4 (trôi theo nước, "lượng rất lớn" không so sánh), K13 (giải thích q1, q2, q3, q4, q5), K15 (ô Chuỗi thức ăn, Hai loại, Thức ăn của nhiều loài 4 ví dụ, ví dụ mở ý mới "tảo trong san hô", "cua con, cá con là phù du"). Bậc **viết lại chữ**. Sau: đạt cả 16; K14 tay 3 khái niệm (plankton, drift, food chain) + krill (tên con vật có ảnh, pm xét); bỏ từ `magnify`; máy 4 → thật 3, pm nhận ở mức bài 09/12: `krill` là tên con vật có ảnh, không core, Quiz không hỏi như khái niệm; `drifters` (nhãn ô) cùng gốc với `drift` (luật 1.1, máy tách vì hậu tố, lỗi máy ghi nợ dev).
+> Soát K5, K8, K10, K13: K5 trục dưới `## Học`, ô cuối (Thức ăn của nhiều loài) trả lời, câu hỏi dẫn ở ví dụ ba ô Chuỗi thức ăn. K8 ý một, hai, ba tả trước, chỉ một tên (plankton) đứng sau; ý hai, ba không thuật ngữ. K10 q1 ↔ ô Trôi theo nước; q2 ↔ ví dụ ba ô Trôi theo nước; q3 ↔ ví dụ một, hai ô Thức ăn của nhiều loài; q4 ↔ ô Hai loại ví dụ hai, ba, ô Thức ăn của nhiều loài ví dụ hai, ba; q5 ↔ ô Hai loại ví dụ một; q6 ↔ ô Thức ăn của nhiều loài ví dụ một. K13 sáu `explanation_correct` có "so"/"Like" hoặc là câu Từ mới (q2 có "so").
+> **Đổi thứ tự ô (SK-148):** ô Sóng phát sáng lên vị trí 4, ô Thức ăn của nhiều loài xuống vị trí 5 để ô cuối trả lời câu hỏi trục (K5). Ghép ý chính 3 đổi từ ô 4 sang ô 5: bảng `QuizWaveOneTests` bài này [2, 3, 4] → [2, 3, 5] (→ ios-dev).
+> Soát vòng 3 (SK-148, 09/12): w2 gợi ý đổi sang "Think of an island far out at sea." (hết lộ đáp án) và `explanation_correct` thành "Some islands are mountain tops…" (đúng bài 1, không nói mọi đảo); cỏ biển nói đúng là cây thật (q3 `explanation_correct`, `feedback` lựa chọn, bỏ "like a plant"); VI "To con" thay "To xác". Mọi `version` giữ. K1–K16 vẫn đạt; K14 không đổi.
 > [CẦN KIỂM] Phù du gồm phù du thực vật (tảo đơn bào, tảo silic) và phù du động vật (giáp xác chân chèo, nhuyễn thể krill, ấu trùng cua, cá); cá voi xanh ăn chủ yếu krill, mỗi ngày nhiều tấn.
 
 ## Khởi động
@@ -40,7 +44,7 @@ vi: Em kể được những sinh vật phù du tí hon nuôi cả đại dươn
 > - w1 ôn bài 7 (hôm trước): con vật nào đổi sang vỏ ốc to hơn khi lớn (ốc mượn hồn).
 > - w2 ôn bài 1 (bảy bài trước, khoảng một tuần), `true_false` Đúng: **hỏi lại câu "Em nghĩ sao?" của bài 1** ("Is the ocean floor flat, like a floor?"), viết thành câu khẳng định đáp án Đúng để khác câu q6 bài 1 (Sai). Bé tự so với câu trả lời của mình ở bài 1.
 > - w3 ôn bài 4 (bốn bài trước), `true_false` Sai: hỏi lại quan niệm `coral_is_a_plant` (giãn cách bốn bài). Nối ví dụ ba ô Học đầu (trong san hô có tảo tí hon).
-> Bài này không có mốc "rất xa": ba câu đều ôn trong chủ đề, theo yêu cầu "ôn trộn bài 1 tới 7" của ticket; cả chủ đề vẫn đủ ba mốc (bài 5, 6, 7 có mốc rất xa, như #7 bài 8).
+> Bài này không có mốc "rất xa": ba câu đều ôn trong chủ đề, theo yêu cầu "ôn trộn bài 1 tới 7" của ticket; cả chủ đề vẫn đủ ba mốc (bài 5, 6 có mốc rất xa; bài 7 đổi ở SK-148 vòng 3 sang ôn bài 3, như #7 bài 8).
 
 ### w1
 id: b1ef0d9b-6aee-41f3-82aa-1c6d9fbb9c15
@@ -104,10 +108,10 @@ image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat
 image.alt.en: Deep blue ocean with no land
 image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
 answer: true
-hint.en: Remember the island that is a mountain top.
-hint.vi: Em nhớ lại hòn đảo là đỉnh của một ngọn núi nhé.
-explanation_correct.en: It has wide plains, deep trenches and undersea mountains.
-explanation_correct.vi: Đáy biển có đồng bằng rộng, vực sâu và núi ngầm.
+hint.en: Think of an island far out at sea.
+hint.vi: Em nghĩ tới một hòn đảo xa giữa biển nhé.
+explanation_correct.en: Some islands are mountain tops, so it is not flat.
+explanation_correct.vi: Có đảo là đỉnh núi, nên đáy biển không phẳng.
 explanation_wrong.en: The ocean floor has trenches and mountains.
 explanation_wrong.vi: Đáy biển có vực sâu và núi.
 feedback_false.en: Some islands are tops of mountains on the ocean floor.
@@ -129,8 +133,8 @@ image.alt.vi: Rạn san hô dưới biển
 answer: false
 hint.en: Remember the stony skeletons piling up into a reef.
 hint.vi: Em nhớ lại những bộ khung cứng như đá chồng lên nhau thành rạn nhé.
-explanation_correct.en: Coral is made of tiny animals that catch food.
-explanation_correct.vi: San hô gồm những con vật tí hon biết bắt thức ăn.
+explanation_correct.en: Coral looks like a plant, but tiny animals build it.
+explanation_correct.vi: San hô trông giống cây, nhưng do những con vật tí hon xây nên.
 explanation_wrong.en: Coral is tiny animals living close together.
 explanation_wrong.vi: San hô là những con vật tí hon sống sát bên nhau.
 feedback_true.en: Coral looks like a plant. It is really tiny animals.
@@ -138,15 +142,16 @@ feedback_true.vi: San hô trông giống cây. Thật ra đó là những con v�
 > Câu đúng chữ `statement` của `coral_is_a_plant` (`_topic.md`); không gắn `misconception:` (Khởi động không tính, và key đã gắn ở câu q6 bài 4). `explanation_correct` đúng chữ `correction` của key, đứng một mình được. Gợi ý trỏ ý chính hai bài 4 (bộ khung chồng lên thành rạn).
 
 ## Học
+> Câu hỏi trục: Why do tiny plankton feed the whole ocean? · Vì sao sinh vật phù du tí hon nuôi được cả đại dương?
 
-> Năm ô: nhắc lại (chuỗi thức ăn bắt đầu từ cây; Explorer #3, bài 4, bài 5), ý một (trôi theo nước), ý hai (hai loại), ý ba (thức ăn của nhiều loài), rồi ô Sóng phát sáng (nối bài 5).
+> Năm ô: nhắc lại (chuỗi thức ăn bắt đầu từ cây; Explorer #3, bài 5; ví dụ ba là câu hỏi dẫn), ý một (trôi theo nước), ý hai (hai loại), ô Sóng phát sáng (nối bài 5), rồi ý ba (thức ăn của nhiều loài, ô cuối trả lời trục). SK-148: hai ô cuối đổi chỗ so với bản 23/11.
 > Không ô nào là giấy cắt. Ô Hai loại là hình ghép hai ảnh phóng to, xếp trên dưới cho vừa khung dọc.
 > Chữ cần dạy trước khi hỏi: "drift" (q2) ở ô Trôi theo nước; "using sunlight" (q5) ở ô Hai loại; "krill", "small fish" (q4) ở ô Thức ăn của nhiều loài; "the biggest whale" (q6) ở câu chính ô Thức ăn của nhiều loài. "Barnacles" (q3) đã học ở bài 7.
 
 ### explore
 id: 9032a790-a8b3-4e49-993e-d923a1d76e77
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -155,8 +160,8 @@ complete_when: all_seen
 label.en: Food chains
 label.vi: Chuỗi thức ăn
 color: nau_dat
-sentence.en: A food chain starts with a plant.
-sentence.vi: Chuỗi thức ăn bắt đầu từ cây.
+sentence.en: Food starts with a plant. Then something eats it.
+sentence.vi: Thức ăn bắt đầu từ cây. Sau đó có con vật khác ăn cây.
 image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
 image.alt.en: A grasshopper on a leaf
 image.alt.vi: Con châu chấu trên lá
@@ -164,28 +169,26 @@ examples.1.en: grass, then a grasshopper, then a frog
 examples.1.vi: cỏ, rồi châu chấu, rồi con ếch
 examples.2.en: deep sea animals eat food that sinks down
 examples.2.vi: con vật biển sâu ăn thức ăn chìm xuống
-examples.3.en: coral has tiny algae living inside
-examples.3.vi: bên trong san hô có tảo tí hon
-examples.4.en: so where does food in the sea begin?
-examples.4.vi: vậy ở biển, thức ăn bắt đầu từ đâu?
-> Nhắc lại, không dạy lại: câu chính và ví dụ một là ý Explorer #3 bài 2; ví dụ hai là ô Không có cây bài 5; ví dụ ba là ô Học bài 4 (tảo tí hon trong san hô). Ví dụ bốn là câu dẫn vào bài. Không mũi tên (Explorer #3 có key `arrow_means_eats`).
+examples.3.en: so where does food in the sea begin?
+examples.3.vi: vậy ở biển, thức ăn bắt đầu từ đâu?
+> Nhắc lại, không dạy lại: câu chính và ví dụ một là ý Explorer #3 bài 2 (cỏ, châu chấu, ếch); ví dụ hai là ô Không có cây bài 5 (nối thẻ Chơi "Mẩu vụn chìm"). Ví dụ ba là câu hỏi dẫn vào bài (K5). SK-148: bỏ "bên trong san hô có tảo tí hon" (K14 "algae", K15; câu w3 chỉ cần bài 4). Không mũi tên (Explorer #3 có key `arrow_means_eats`).
 
 #### group explore_drift
 label.en: Tiny drifters
 label.vi: Trôi theo nước
 color: cham
-sentence.en: Plankton are tiny living things that drift with the sea.
-sentence.vi: Sinh vật phù du là những sinh vật tí hon trôi theo nước biển.
-image.brief: [ảnh] Ảnh phóng to dưới kính của nhiều loại sinh vật phù du lẫn nhau: tảo silic hình đĩa, hình que như thuỷ tinh, vài con giáp xác tí hon có râu và chân; nền tối hay nền sáng trơn; ảnh NOAA phạm vi công cộng hay CC BY; không thước đo, không vạch tỉ lệ, không chữ, không số. Ảnh vuông hay dọc (khung ô Học 0,8 tới 0,89 trên 1; khung 4:3 câu q3). Lựa chọn câu q1, hình câu hỏi q3, từ `magnify` dùng lại. Từ khoá tìm ảnh (EN): plankton microscope NOAA diatoms copepod
-image.alt.en: Tiny sea life, magnified many times
+sentence.en: Tiny living things drift with the sea. We call them plankton.
+sentence.vi: Có những sinh vật tí hon trôi theo nước biển. Ta gọi chúng là sinh vật phù du.
+image.brief: [ảnh] Ảnh phóng to dưới kính của nhiều loại sinh vật phù du lẫn nhau: tảo silic hình đĩa, hình que như thuỷ tinh, vài con giáp xác tí hon có râu và chân; nền tối hay nền sáng trơn; ảnh NOAA phạm vi công cộng hay CC BY; không thước đo, không vạch tỉ lệ, không chữ, không số. Ảnh vuông hay dọc (khung ô Học 0,8 tới 0,89 trên 1; khung 4:3 câu q3). Lựa chọn câu q1, hình câu hỏi q3 dùng lại (SK-148: bỏ từ `magnify`). Từ khoá tìm ảnh (EN): plankton microscope NOAA diatoms copepod
+image.alt.en: Tiny sea life, made many times bigger
 image.alt.vi: Sinh vật biển tí hon, phóng to rất nhiều lần
-examples.1.en: most are too small to see with our eyes
-examples.1.vi: phần lớn nhỏ quá, mắt ta không nhìn thấy
-examples.2.en: this picture is magnified many, many times
-examples.2.vi: hình này được phóng to rất, rất nhiều lần
-examples.3.en: they go wherever the water goes
-examples.3.vi: nước trôi tới đâu, chúng trôi theo tới đó
-> Câu "phóng to rất nhiều lần" ở cả `alt` và ví dụ hai (SK-066 mục B bài 8). Không nói "kính hiển vi" (dụng cụ, G2).
+examples.1.en: most are too small to see
+examples.1.vi: phần lớn nhỏ quá, mắt ta không thấy được
+examples.2.en: this picture is made many times bigger
+examples.2.vi: hình này được phóng to rất nhiều lần
+examples.3.en: they cannot swim far, like a leaf in a stream
+examples.3.vi: chúng không bơi xa được, như chiếc lá trên dòng suối
+> Câu "phóng to rất nhiều lần" ở `alt.vi` và ví dụ hai (SK-066 mục B bài 8). Không nói "kính hiển vi" (dụng cụ, G2). SK-148: EN "magnified" đổi thành "made many times bigger" (K14, bỏ từ `magnify`); ví dụ ba là so sánh đời thường cho ý "trôi" (K4: chiếc lá trên dòng suối; cùng so sánh ở gợi ý q2) và dạy "không bơi xa được" cho câu q2. [CẦN KIỂM] so sánh mới: sinh vật phù du như chiếc lá trên dòng suối (đúng ở điểm đi theo dòng nước, không tự bơi ngược; khác ở chỗ một số loài phù du con vật vẫn bơi lên xuống một quãng ngắn).
 
 #### group explore_two_kinds
 label.en: Two kinds
@@ -194,36 +197,16 @@ color: vang_hoe
 sentence.en: Some are like tiny plants, using sunlight for food. Others are tiny animals.
 sentence.vi: Có loại giống cây tí hon, dùng ánh nắng làm thức ăn. Có loại là con vật tí hon.
 image.brief: [sơ đồ ghép ảnh] Hai ảnh phóng to xếp trên dưới, cách nhau một dải giấy nền, cả hình vừa khung dọc 0,8 tới 0,89 trên 1, mỗi chủ thể nằm trong vùng an toàn giữa: phần trên là `tray_green` (phù du giống cây, màu xanh lục, vàng nâu); phần dưới là `tray_copepod` (con vật phù du tí hon có râu, chân, mắt). Không chữ, không nhãn, không mũi tên, không vạch tỉ lệ.
-image.alt.en: Two kinds of plankton, magnified many times
+image.alt.en: Two kinds of plankton, made many times bigger
 image.alt.vi: Hai loại sinh vật phù du, phóng to rất nhiều lần
 examples.1.en: the plant kind lives where sunlight reaches
 examples.1.vi: loại giống cây sống ở nơi có nắng chiếu tới
 examples.2.en: the animal kind eats the plant kind
 examples.2.vi: loại con vật ăn loại giống cây
-examples.3.en: some baby crabs and fish are plankton, too
-examples.3.vi: có những con cua con, cá con cũng là phù du
-> Không dùng "photosynthesis", "quang hợp" (luật chung 4, Quyết định 13): nói "dùng ánh nắng làm thức ăn, như cây". Ví dụ một nối ý một bài 5.
-> [CẦN KIỂM] Ấu trùng cua và cá con trôi theo nước một thời gian, được tính là phù du động vật.
-
-#### group explore_eaters
-label.en: Food for many
-label.vi: Thức ăn của nhiều loài
-color: do_son
-sentence.en: Many sea animals eat plankton, even the biggest whale.
-sentence.vi: Rất nhiều con vật biển ăn phù du, kể cả cá voi to nhất.
-image.brief: [ảnh] Một con cá voi xanh nổi dài trên mặt biển xanh, chụp từ trên cao hay ngang mặt nước, thấy rõ thân rất dài; ảnh NOAA phạm vi công cộng (thường chụp theo giấy phép nghiên cứu, đọc credit; số giấy phép không in trên ảnh); không thuyền, không người, không chữ. Hình câu hỏi q6, từ `food_chain` dùng lại. Từ khoá tìm ảnh (EN): blue whale surfacing aerial NOAA
-image.alt.en: A huge blue whale at the top of the sea
-image.alt.vi: Con cá voi xanh khổng lồ nổi trên mặt biển
-examples.1.en: the blue whale eats tiny krill in cold seas
-examples.1.vi: cá voi xanh ăn tôm tí hon ở biển lạnh
-examples.2.en: it eats a huge amount every day
-examples.2.vi: mỗi ngày nó ăn một lượng rất lớn
-examples.3.en: small fish, shrimp and clams eat plankton, too
-examples.3.vi: cá nhỏ, tôm và nghêu cũng ăn phù du
-examples.4.en: a sea food chain starts with plankton
-examples.4.vi: chuỗi thức ăn ở biển bắt đầu từ phù du
-> Ô sửa `big_animals_eat_big_food` (câu q6). Ví dụ bốn trả lời câu hỏi ví dụ bốn ô đầu. "Tôm tí hon" là cách gọi VI của krill trong cả bài (đề xuất thêm vào `_topic.md` Tên gọi).
-> [CẦN KIỂM] Cá voi xanh là con vật to nhất từng có; ăn chủ yếu krill ở vùng biển lạnh, mỗi ngày nhiều tấn; nghêu, sò lọc phù du từ nước.
+examples.3.en: tiny krill are animal plankton, too
+examples.3.vi: tôm tí hon cũng là phù du con vật
+> Không dùng "photosynthesis", "quang hợp" (luật chung 4, Quyết định 13): nói "dùng ánh nắng làm thức ăn, như cây". Ví dụ một nối ý một bài 5. SK-148: ví dụ ba thay "cua con, cá con cũng là phù du" (ý mới, K15) bằng "tôm tí hon là phù du con vật", để chuỗi q4 (phù du → tôm tí hon) và thẻ Chơi dùng được điều ô Học nói (K10).
+> [CẦN KIỂM] Krill (tôm tí hon) là phù du động vật, ăn phù du thực vật; ấu trùng cua và cá con cũng là phù du động vật (bỏ khỏi chữ trẻ đọc).
 
 #### group explore_glow_sea
 label.en: Glowing waves
@@ -240,8 +223,26 @@ examples.2.en: they glow like deep sea animals
 examples.2.vi: chúng phát sáng giống những con vật biển sâu
 examples.3.en: the light flashes when the water moves
 examples.3.vi: ánh sáng loé lên khi nước chuyển động
-> G5: Việt Nam đứng cạnh Man-đi-vơ, Pu-éc-tô Ri-cô. Ví dụ hai nối ý ba bài 5. Không nói "tảo nở hoa", "thuỷ triều đỏ" (#14).
+> G5: Việt Nam đứng cạnh Man-đi-vơ, Pu-éc-tô Ri-cô. Ví dụ hai nối ý ba bài 5. Không nói "tảo nở hoa", "thuỷ triều đỏ" (#14). SK-148: ô này lên vị trí 4 (trước ô Thức ăn của nhiều loài), nội dung giữ nguyên.
 > [CẦN KIỂM] Biển phát sáng do tảo đơn bào (tảo giáp) loé sáng khi nước bị khuấy; đã thấy ở Man-đi-vơ, Pu-éc-tô Ri-cô và một số vùng biển Việt Nam (ví dụ Quan Lạn, Phú Quốc; chữ cho trẻ không nêu tên đảo).
+
+#### group explore_eaters
+label.en: Food for many
+label.vi: Thức ăn của nhiều loài
+color: do_son
+sentence.en: Many sea animals eat plankton, even the biggest whale.
+sentence.vi: Rất nhiều con vật biển ăn phù du, kể cả cá voi to nhất.
+image.brief: [ảnh] Một con cá voi xanh nổi dài trên mặt biển xanh, chụp từ trên cao hay ngang mặt nước, thấy rõ thân rất dài; ảnh NOAA phạm vi công cộng (thường chụp theo giấy phép nghiên cứu, đọc credit; số giấy phép không in trên ảnh); không thuyền, không người, không chữ. Hình câu hỏi q6, từ `food_chain` dùng lại. Từ khoá tìm ảnh (EN): blue whale surfacing aerial NOAA
+image.alt.en: A huge blue whale at the top of the sea
+image.alt.vi: Con cá voi xanh khổng lồ nổi trên mặt biển
+examples.1.en: the blue whale eats huge amounts of tiny krill
+examples.1.vi: cá voi xanh ăn rất rất nhiều tôm tí hon
+examples.2.en: humpbacks, small fish and barnacles eat plankton, too
+examples.2.vi: cá voi lưng gù, cá nhỏ và con hà cũng ăn phù du
+examples.3.en: big tuna eat the small fish
+examples.3.vi: cá ngừ lớn ăn những con cá nhỏ
+> Ô sửa `big_animals_eat_big_food` (câu q6) và là ô cuối trả lời câu hỏi trục (K5). SK-148: ví dụ một đúng chữ `correction` của key; ví dụ hai, ba dạy đúng điều q3 (cá voi lưng gù, cá nhỏ, con hà ăn phù du) và q4 (cá ngừ ăn cá nhỏ) hỏi (K10); bỏ "nghêu", "tôm" và "một lượng rất lớn mỗi ngày" (K15 ≤ ba ví dụ; K16). Ví dụ bốn "chuỗi thức ăn ở biển bắt đầu từ phù du" bỏ khỏi ô: ý đó nay do thẻ Chơi và từ vựng `food_chain` nói. "Tôm tí hon" là cách gọi VI của krill trong cả bài.
+> [CẦN KIỂM] Cá voi xanh là con vật to nhất từng có; ăn chủ yếu krill ở vùng biển lạnh, mỗi ngày nhiều tấn; con hà vớt phù du bằng chân như chiếc lược; cá voi lưng gù ăn krill và cá nhỏ; cá ngừ lớn ăn cá nhỏ.
 
 ### new_words
 id: ea50d0da-0d02-40df-bbb1-a6e8f6c90162
@@ -317,7 +318,7 @@ label.vi: Phù du xanh
 feedback.en: It uses sunlight to make food. What does it need?
 feedback.vi: Nó dùng ánh nắng làm thức ăn. Nó cần gì trước?
 image.brief: [ảnh] Ảnh phóng to phù du thực vật màu xanh lục: những tế bào tròn hay chuỗi tế bào xanh, nền tối hay nền sáng trơn; ảnh NOAA phạm vi công cộng hay CC BY; không vạch tỉ lệ, không chữ; không ảnh vệt tảo trên mặt biển nhìn từ vệ tinh. Phần trên hình ghép `explore_two_kinds`, hình câu hỏi q5 dùng lại. Từ khoá tìm ảnh (EN): green phytoplankton microscope
-image.alt.en: Tiny green living things, magnified many times
+image.alt.en: Tiny green living things, made many times bigger
 image.alt.vi: Sinh vật xanh tí hon, phóng to rất nhiều lần
 
 #### card arrange_sun
@@ -367,10 +368,10 @@ prompt.vi: Sinh vật phù du là gì?
 image.brief: Dùng lại hình `ocean` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Atlantic Ocean waves
 image.alt.en: Big waves on a wide ocean
 image.alt.vi: Sóng lớn giữa đại dương rộng
-hint.en: Think about the tiny shapes seen magnified.
-hint.vi: Em nghĩ tới những hình thù tí hon khi được phóng to nhé.
-explanation_correct.en: Plankton are alive. They drift wherever the water goes.
-explanation_correct.vi: Phù du là sinh vật sống. Nước trôi tới đâu, chúng theo tới đó.
+hint.en: Think about tiny things that go with the water.
+hint.vi: Em nghĩ tới những thứ tí hon đi theo dòng nước nhé.
+explanation_correct.en: Plankton are living things, so sand and bubbles are not.
+explanation_correct.vi: Sinh vật phù du là sinh vật sống, nên hạt cát và bọt khí thì không.
 explanation_wrong.en: Plankton are tiny living things that drift.
 explanation_wrong.vi: Phù du là những sinh vật tí hon trôi theo nước.
 > DOK 1: nhớ lại ý một. Hình câu hỏi là mặt đại dương (không thấy phù du). Hai lựa chọn sai cũng là thứ tí hon có trong nước biển (hạt cát, bọt khí) nhưng không sống.
@@ -390,7 +391,7 @@ correct: true
 label.en: tiny living drifters
 label.vi: sinh vật tí hon trôi theo nước
 image.brief: Dùng lại hình `explore_drift`. Từ khoá tìm ảnh (EN): plankton microscope NOAA diatoms copepod
-image.alt.en: Tiny sea life, magnified many times
+image.alt.en: Tiny sea life, made many times bigger
 image.alt.vi: Sinh vật biển tí hon, phóng to rất nhiều lần
 
 #### option q1_bubbles
@@ -411,15 +412,15 @@ dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `q4_plankton`. Từ khoá tìm ảnh (EN): diatoms microscope glass shapes
-image.alt.en: Tiny glassy shapes, magnified many times
+image.alt.en: Tiny glassy shapes, made many times bigger
 image.alt.vi: Những hình thù tí hon như thuỷ tinh, phóng to rất nhiều lần
 sentence.en: Plankton cannot swim far. They {1} with the water.
 sentence.vi: Phù du không bơi xa được. Chúng {1} theo dòng nước.
 answers: q2_drift
 hint.en: Think of a leaf on a moving stream.
 hint.vi: Em nghĩ tới chiếc lá nằm trên dòng suối đang chảy nhé.
-explanation_correct.en: Waves and currents carry plankton all over the ocean.
-explanation_correct.vi: Sóng và dòng nước mang phù du đi khắp đại dương.
+explanation_correct.en: They cannot swim far, so the water carries them.
+explanation_correct.vi: Chúng không bơi xa được, nên dòng nước mang chúng đi.
 explanation_wrong.en: The answer is drift. Plankton go where water goes.
 explanation_wrong.vi: Đáp án là trôi. Nước đi đâu, phù du theo đó.
 > Câu Từ mới: ô trống là từ core `drift`; câu không có chữ "drift". Ba thẻ là động từ, cùng là ảnh chụp tả việc đó. Hình câu hỏi là ảnh phóng to tảo silic (vật được nói tới), không phải thẻ nào.
@@ -459,12 +460,12 @@ prompt.vi: Con nào ăn sinh vật phù du?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_drift`. Từ khoá tìm ảnh (EN): plankton microscope NOAA diatoms copepod
-image.alt.en: Tiny sea life, magnified many times
+image.alt.en: Tiny sea life, made many times bigger
 image.alt.vi: Sinh vật biển tí hon, phóng to rất nhiều lần
 hint.en: Think what each one eats, and how it gets food.
 hint.vi: Em nghĩ xem mỗi loài ăn gì, và lấy thức ăn bằng cách nào nhé.
-explanation_correct.en: Whales gulp plankton. Fish and barnacles catch it, too.
-explanation_correct.vi: Cá voi nuốt phù du. Cá và con hà cũng bắt phù du.
+explanation_correct.en: These three eat plankton. Seagrass is a plant instead.
+explanation_correct.vi: Ba con này ăn phù du. Cỏ biển thì là một loài cây.
 explanation_wrong.en: Humpback whales, small fish and barnacles all eat plankton.
 explanation_wrong.vi: Cá voi lưng gù, cá nhỏ và con hà đều ăn phù du.
 > DOK 2: phân loại bốn sinh vật bé đã gặp ở bài 1, 5, 6, 7 theo cách kiếm ăn. **Ba** đáp án đúng (`_topic.md` bảng `multi_choice`). Bẫy duy nhất là cỏ biển (giống cây, tự dùng ánh nắng). Hình câu hỏi là ảnh phóng to phù du, không phải lựa chọn nào.
@@ -480,8 +481,8 @@ image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
 
 #### option q3_seagrass
 correct: false
-feedback.en: Seagrass is like a plant. It uses sunlight for food.
-feedback.vi: Cỏ biển giống cây, dùng ánh nắng làm thức ăn.
+feedback.en: Seagrass is a plant. It uses sunlight for food.
+feedback.vi: Cỏ biển là một loài cây, dùng ánh nắng làm thức ăn.
 label.en: seagrass
 label.vi: cỏ biển
 image.brief: Dùng lại hình `tray_seagrass` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): seagrass meadow shallow water sunlight
@@ -517,8 +518,8 @@ image.alt.vi: Nắng nhạt dần trong làn nước xanh thẳm
 answer: q4_plankton, q4_krill, q4_small_fish, q4_tuna
 hint.en: Think who eats whom, starting from the tiniest.
 hint.vi: Em nghĩ xem con nào ăn con nào, bắt đầu từ loài tí hon nhất nhé.
-explanation_correct.en: Every animal here needs the plankton at the start.
-explanation_correct.vi: Mọi con vật ở đây đều cần phù du ở đầu chuỗi.
+explanation_correct.en: Each eats the one before, so plankton come first.
+explanation_correct.vi: Mỗi con ăn con đứng trước nó, nên phù du ở đầu tiên.
 explanation_wrong.en: Plankton, then krill, then small fish, then big tuna.
 explanation_wrong.vi: Phù du, rồi tôm tí hon, rồi cá nhỏ, rồi cá ngừ lớn.
 > DOK 2: xếp bốn mắt xích (gợi ý của ticket bài 8). Thẻ ảnh, **không mũi tên** (Explorer #3 có key `arrow_means_eats`). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. Bốn thẻ cắt dọc khoảng 0,72 trên 1, không trỏ hình ghép ngang.
@@ -542,7 +543,7 @@ image.alt.vi: Con cá ngừ lớn bơi trong nước xanh
 label.en: plankton like tiny plants
 label.vi: phù du giống cây tí hon
 image.brief: [ảnh] Ảnh phóng to tảo silic: nhiều vỏ hình đĩa, hình que, hình thuyền trong suốt như thuỷ tinh, có màu vàng nâu bên trong; nền tối hay nền sáng trơn; ảnh NOAA phạm vi công cộng hay CC BY; không vạch tỉ lệ, không chữ. Khác `explore_drift` (ảnh này chỉ có tảo, không có con vật). Thẻ dọc khoảng 0,72 trên 1; hình câu hỏi q2 dùng lại. Gốc chuyển từ món kệ `tray_diatoms` (SK-117, 05/12): designer đổi khoá file chọn ảnh. Từ khoá tìm ảnh (EN): diatoms microscope glass shapes
-image.alt.en: Tiny glassy shapes, magnified many times
+image.alt.en: Tiny glassy shapes, made many times bigger
 image.alt.vi: Những hình thù tí hon như thuỷ tinh, phóng to rất nhiều lần
 
 #### item q4_krill
@@ -560,12 +561,12 @@ dok: 2
 prompt.en: Where do plankton like tiny plants grow best?
 prompt.vi: Phù du giống cây tí hon sống tốt nhất ở đâu?
 image.brief: Dùng lại hình `tray_green`. Từ khoá tìm ảnh (EN): green phytoplankton microscope
-image.alt.en: Tiny green living things, magnified many times
+image.alt.en: Tiny green living things, made many times bigger
 image.alt.vi: Sinh vật xanh tí hon, phóng to rất nhiều lần
 hint.en: Remember the layers of light in the deep sea lesson.
 hint.vi: Em nhớ lại các lớp nước sáng tối ở bài biển sâu nhé.
-explanation_correct.en: Near the top, sunlight helps them make food.
-explanation_correct.vi: Ở gần mặt biển, ánh nắng giúp chúng làm ra thức ăn.
+explanation_correct.en: Like plants, they need sunlight. It reaches only the top.
+explanation_correct.vi: Giống cây, chúng cần ánh nắng. Ánh nắng chỉ tới lớp nước trên.
 explanation_wrong.en: The answer is the sunny top water. They need sunlight.
 explanation_wrong.vi: Đáp án là lớp nước có nắng ở trên. Chúng cần ánh nắng.
 > DOK 2: áp ý hai bài này vào ý một bài 5 (nắng chỉ chiếu tới lớp nước trên). Gợi ý trỏ sơ đồ `explore_light` bài 5, không nói tên lựa chọn. Hình câu hỏi là ảnh phóng to phù du xanh, không phải lựa chọn nào. Cả bốn ảnh chụp.
@@ -623,12 +624,12 @@ image.alt.en: A huge blue whale at the top of the sea
 image.alt.vi: Con cá voi xanh khổng lồ nổi trên mặt biển
 hint.en: Think of a big bowl full of tiny rice grains.
 hint.vi: Em nghĩ tới một bát cơm đầy những hạt gạo nhỏ nhé.
-explanation_correct.en: The biggest whale eats huge amounts of tiny krill.
-explanation_correct.vi: Cá voi to nhất ăn rất rất nhiều tôm tí hon.
+explanation_correct.en: The biggest whale eats huge amounts of tiny krill. Many tiny krill fill it up, like rice grains.
+explanation_correct.vi: Cá voi to nhất ăn rất rất nhiều tôm tí hon. Nhiều tôm nhỏ làm nó no, như những hạt gạo.
 explanation_wrong.en: A blue whale fills up on tiny krill.
 explanation_wrong.vi: Cá voi xanh ăn no bằng tôm tí hon.
 feedback_true.en: Big size does not mean big food. Krill is tiny.
-feedback_true.vi: To xác không có nghĩa là ăn mồi to. Tôm tí hon rất nhỏ.
+feedback_true.vi: To con không có nghĩa là ăn mồi to. Tôm tí hon rất nhỏ.
 > DOK 3: bắt lỗi một suy luận nghe hợp lý (con vật to thì ăn mồi to). Hình câu hỏi là điều Na dựa vào (cá voi xanh rất to), không phải ảnh krill (bằng chứng bác lời Na). Gợi ý là cảnh quen của mâm cơm Việt Nam: rất nhiều hạt nhỏ cũng làm no.
 > `explanation_correct` chín từ EN, đứng một mình được. **Khác** `correction.en` hiện tại ở `_topic.md` ("The biggest whale eats tiny animals, lots and lots of them.", mười một từ, quá luật mười): đề xuất sửa `correction` thành đúng câu này (ghi ở ticket, mục "Ghi chú content-editor (bài 5–8)").
 
@@ -680,17 +681,7 @@ image.alt.en: A swarm of tiny pink shrimp
 image.alt.vi: Một đàn tôm tí hon màu hồng
 > "Tôm tí hon" là cách gọi VI của krill trong cả chủ đề (không dùng "nhuyễn thể" vì tiếng Việt thường ngày dùng chữ này cho ốc, trai, mực). Nghe thử.
 
-### magnify
-id: f6ea210d-0a87-4a09-a0e6-55ad48338c77
-tier: extra
-term.en: magnify
-term.vi: phóng to
-example.en: We magnify plankton to see them clearly.
-example.vi: Ta phóng to sinh vật phù du để nhìn rõ chúng.
-image.brief: Dùng lại hình `explore_drift`. Từ khoá tìm ảnh (EN): plankton microscope NOAA diatoms copepod
-image.alt.en: Tiny sea life, magnified many times
-image.alt.vi: Sinh vật biển tí hon, phóng to rất nhiều lần
-> Ba từ `core` (plankton, drift, food chain), hai từ `extra` (krill, magnify), tổng năm. Lệch gợi ý ticket: bỏ "tiny" khỏi từ vựng (từ thường gặp, dùng khắp bài, ba `core` đủ ngân sách Discoverer); thêm `extra` "magnify" vì bài nói "phóng to" nhiều lần.
+> Ba từ `core` (plankton, drift, food chain), một từ `extra` (krill), tổng bốn (đủ trần dưới). SK-148: bỏ khối `magnify` (K14: "phóng to" nói bằng lời thường "made many times bigger"; id `f6ea210d-0a87-4a09-a0e6-55ad48338c77` bỏ). Bỏ "tiny" khỏi từ vựng (từ thường gặp, dùng khắp bài).
 
 ## Thưởng
 
@@ -732,7 +723,7 @@ image.alt.vi: Bờ biển đêm sáng lên vì sóng xanh
 - **Màn Chơi, ví dụ để kiểm:**
   - ô một đặt sẵn Nắng ở mặt biển; kéo Cá nhỏ vào ô hai → thẻ bật lại, hiện `feedback` của Cá nhỏ; kéo Hải sâm vào ô năm → `feedback` của Hải sâm;
   - ô hai tới ô sáu: Phù du xanh, Phù du con vật, Cá nhỏ, Mẩu vụn chìm, Hải sâm → `done`.
-- **Số từ EN trên màn Học:** khoảng bốn mươi (mục tiêu 9, hướng dẫn 3, năm nhãn 11, chữ dài nhất là ô Hai loại 13 (hai câu chín và bốn từ), ô Từ mới 4). Quá ba mươi như #7 (SK-065 Quyết định PM 2); mỗi câu vẫn tối đa mười từ.
-- **Từ EN có thể ngoài Starters, Movers:** plankton, drift, drifter, algae, krill, magnify, magnified, barnacles, seagrass, tuna, currents, Maldives, Puerto Rico. Nghe thử giọng EN "plankton", "krill"; giọng VI "phù du", "tôm tí hon", "Man-đi-vơ", "Pu-éc-tô Ri-cô".
+- **Số từ EN trên màn Học:** khoảng bốn mươi (mục tiêu 9, hướng dẫn 3, năm nhãn 11, chữ dài nhất là ô Hai loại 13 (hai câu chín và bốn từ), ô Từ mới 4). Quá ba mươi như #7 (SK-065 Quyết định PM 2); mỗi câu vẫn tối đa mười từ. SK-148: ô Sóng phát sáng và ô Thức ăn của nhiều loài đổi chỗ (ô cuối trả lời câu hỏi trục); bảng ghép `QuizWaveOneTests` bài này [2, 3, 4] → [2, 3, 5]; bỏ từ vựng `magnify` (còn bốn khối: plankton, drift, food_chain, krill).
+- **Từ EN có thể ngoài Starters, Movers:** plankton, drift, krill, barnacles, humpbacks, seagrass, tuna, Maldives, Puerto Rico. Nghe thử giọng EN "plankton", "krill"; giọng VI "phù du", "tôm tí hon", "Man-đi-vơ", "Pu-éc-tô Ri-cô".
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—".
 - **Bộ thẻ:** `set: ocean`, `rarity: rare` (thẻ duy nhất `rare` của bộ).

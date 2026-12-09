@@ -284,10 +284,6 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-117 lô 1 (designer 05/12): gỡ image_reused places_in_lesson (explore_skeleton 4 chỗ): ảnh khác cùng ý cho từ skeleton. Cận cảnh san hô sao lớn còn sống, mặt cứng có nhiều ô tròn (Cartagena; Commons CC BY 2.0), 4:3 sẵn; không chữ."
     },
-    "vocab.algae": {
-      "same_as": "arrange.tray_green",
-      "lesson": "dai-duong/sinh-vat-phu-du"
-    },
     "reward.brain_coral_card": {
       "source": "Openverse/Flickr",
       "openverse_id": "cb304d32-e6cc-4ab9-8092-93a3e5cf01e2",

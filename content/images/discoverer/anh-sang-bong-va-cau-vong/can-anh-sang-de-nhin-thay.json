@@ -148,8 +148,15 @@
       "same_as": "learn.explore.explore_dim"
     },
     "q2.q2_salty": {
-      "same_as": "crystal",
-      "lesson": "dai-duong/vi-sao-nuoc-bien-man"
+      "source": "Openverse/Flickr",
+      "openverse_id": "269ea883-12d0-4cc3-b551-852e2e65f416",
+      "source_url": "https://www.flickr.com/photos/12357841@N02/40054041895",
+      "file_url": "https://live.staticflickr.com/4781/40054041895_17ce179b42_b.jpg",
+      "title": "Do These Look Like Ice Cubes?",
+      "author": "Me in ME",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-148 (designer 09/12): chuyển từ dai-duong/vi-sao-nuoc-bien-man vocab.crystal (khối từ vựng bị bỏ). SK-066 (designer 23/11): tinh thể muối ăn hình khối vuông chụp rất gần trên nền tối (mô tả trang gốc: crystals of table salt); không thìa, bao bì, chữ."
     },
     "q2.q2_sticky": {
       "source": "Wikimedia Commons",

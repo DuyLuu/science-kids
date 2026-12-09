@@ -27,9 +27,12 @@ vi: Em kể được con vật ở bờ biển sống thế nào khi nước lê
 1.vi: Nước triều lúc phủ kín bờ đá, lúc rút đi để bờ khô.
 2.en: Shore animals must survive big waves and drying out.
 2.vi: Con vật ở bờ biển phải chịu được sóng lớn và lúc bị phơi khô.
-3.en: Snails shut tight, starfish cling, and crabs hide in cracks.
-3.vi: Ốc đóng nắp, sao biển bám chặt đá, cua trốn vào khe.
-> Ý một là ý "vùng triều là dải bờ lúc ngập, lúc khô" của ticket, viết bằng động từ cho bé thấy (nhãn ô là "Tide zone" · "Vùng triều"). Ý ba mười từ EN. Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng (bảng ghép ở ticket).
+3.en: Each animal stays safe in its own way. Snails shut tight, starfish cling, crabs hide.
+3.vi: Mỗi con vật có cách giữ mình riêng. Ốc đóng nắp, sao biển bám chặt đá, cua trốn vào khe.
+> Ý một là ý "vùng triều là dải bờ lúc ngập, lúc khô" của ticket, viết bằng động từ cho bé thấy (nhãn ô là "Tide zone" · "Vùng triều"). Ý một, hai trùng nguyên câu chính của ô Học tương ứng; ý ba: câu một trùng câu chính ô Giữ mình, câu hai là ba ví dụ của ô đó (SK-148: bản cũ gộp ba con vật, ba hành động vào một câu chính, K15).
+> K1–K16 (SK-148, 09/12): trước sửa trượt nặng K5 (không câu hỏi trục; ô cuối Vũng triều không trả lời gì), K1/K3 không (ô Vùng triều mở bằng điều quen); nhẹ K4 (ô Thuỷ triều, Vùng triều không so sánh; ô khắc nghiệt chỉ có tả), K13 (giải thích q3, q4, q5 chép câu chính hay thêm "tránh chim" ô Học không nói, K10), K15 (câu chính ô Giữ mình ba sự kiện; ô Vũng triều, Thuỷ triều, Cùng người lớn 4, 3, 4 ví dụ). Bậc **viết lại chữ**. Sau: đạt cả 16; K14 tay 3 khái niệm (tide pool, shell, cling; shore là từ đời thường); tên con vật có ảnh pm xét ở mức bài (starfish, hermit crab, barnacle, mussels, sea snail, sea anemone; ô Học chỉ gọi tên sao biển, ốc, cua, hà, hàu, hải quỳ, ốc mượn hồn); máy 5 → thật 3 (tide pool, cling, tide zone), pm nhận ở mức bài 09/12: `barnacle`, `hermit crab` là tên con vật có ảnh, không core, Quiz không hỏi như khái niệm.
+> Soát K5, K8, K10, K13: K5 trục dưới `## Học`, ô cuối (trước ô Cùng người lớn) trả lời, câu hỏi dẫn ở ô Thuỷ triều và ô Nơi ở khắc nghiệt. K8 ba ý tả trước, không thuật ngữ. K10 q1 ↔ ô Nơi ở khắc nghiệt, Giữ mình; q2 ↔ ví dụ một ô Giữ mình; q3 ↔ ô Vũng triều; q4 ↔ ô Nơi ở khắc nghiệt ví dụ hai, ô Giữ mình ví dụ ba; q5 ↔ ô Giữ mình ví dụ một; q6 ↔ ô Vũng triều ví dụ một. K13 `explanation_correct` q1, q2, q3, q4, q5, q6 đều có "so"/"to"/"like".
+> Soát vòng 3 (SK-148, 09/12): w3 Khởi động đổi sang ôn bài 3 (sóng do gió), hết K10 trượt nặng; K10 biên đóng: ví dụ một, hai ô Giữ mình nay có vẹm ("snail or mussel") và con hà ("barnacles stay glued") cho khớp thẻ Chơi; q1 bỏ "like suckers" (ô Học không nói). K14 không đổi (mussel, barnacle là tên con vật có ảnh). K1–K16 vẫn đạt.
 > [CẦN KIỂM] Ốc biển vùng triều đóng nắp (vảy miệng) để giữ nước khi triều xuống; sao biển bám bằng rất nhiều chân ống nhỏ; cua trốn vào khe đá để tránh khô và tránh chim.
 
 ## Khởi động
@@ -37,7 +40,7 @@ vi: Em kể được con vật ở bờ biển sống thế nào khi nước lê
 > Ba câu, DOK 1, đủ ba mốc:
 > - w1 ôn bài 6 (hôm trước): rùa mẹ đẻ trứng ở bãi cát. Bãi cát là một kiểu bờ biển, mở đường cho bài hôm nay.
 > - w2 ôn bài 2 (năm bài trước, khoảng một tuần), `true_false` Đúng: nước biển khô đi trên đá thì muối ở lại (Quyết định 4: nói "khô đi", không "bay hơi"). Là cảnh thật ở bờ đá lúc triều xuống.
-> - w3 ôn *Đá và đất* bài 6 (hai mươi ba bài trước, rất xa), `true_false` Đúng: sóng làm mòn dần đá ở bờ biển. Cầu sang ô Nơi ở khắc nghiệt.
+> - w3 ôn bài 3 của chủ đề (bốn bài trước), `true_false` Đúng: gió thổi trên mặt biển tạo ra sóng (SK-148 vòng 3; trước ôn *Đá và đất* bài 6, ý đó không còn bài nào dạy). Cầu sang ô Nơi ở khắc nghiệt (sóng đập vào bờ).
 > Không hỏi lại "Mặt Trăng kéo nước biển": bài 4 w1 đã hỏi câu đó (`_topic.md` bảng Khởi động). Ý bài 3 (nước lên xuống mỗi ngày) nằm ở ô Học đầu.
 
 ### w1
@@ -54,8 +57,8 @@ image.alt.en: A sea turtle swimming
 image.alt.vi: Rùa biển đang bơi
 hint.en: Remember the tracks leading up from the sea.
 hint.vi: Em nhớ lại vệt bò dẫn từ biển lên nhé.
-explanation_correct.en: Mothers dig nests in the sand, then return to sea.
-explanation_correct.vi: Rùa mẹ đào tổ trong cát rồi quay về biển.
+explanation_correct.en: Mothers dig nests in sand, so they use a beach.
+explanation_correct.vi: Rùa mẹ đào tổ trong cát, nên chúng chọn bãi biển.
 explanation_wrong.en: The answer is the sandy beach.
 explanation_wrong.vi: Đáp án là bãi cát.
 > Ôn ý chính ba bài 6. Hình câu hỏi là rùa đang bơi (con vật được hỏi), không có cát. Ba lựa chọn là ba nơi bé đã gặp (bãi cát, biển sâu bài 5, rạn san hô bài 4), cùng là ảnh chụp.
@@ -104,8 +107,8 @@ image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 answer: true
 hint.en: Think of your skin after a swim in the sea.
 hint.vi: Em nghĩ tới làn da sau khi tắm biển, lúc đã khô nhé.
-explanation_correct.en: The water dries up, but the salt stays.
-explanation_correct.vi: Nước khô đi, nhưng muối ở lại.
+explanation_correct.en: The water dries up, so the salt stays behind.
+explanation_correct.vi: Nước khô đi, nên muối ở lại phía sau.
 explanation_wrong.en: Salt stays behind when sea water dries.
 explanation_wrong.vi: Muối ở lại khi nước biển khô đi.
 feedback_false.en: Sea water has salt in it. Salt does not dry away.
@@ -115,37 +118,37 @@ feedback_false.vi: Nước biển có muối. Muối không khô đi mất.
 ### w3
 id: 0f0443f0-2624-4b26-907c-45fcbec6d218
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
-recall_from.lesson: da-va-dat/da-bi-bao-mon-theo-thoi-gian
-prompt.en: Waves slowly wear away rocks on the shore.
-prompt.vi: Sóng làm mòn dần đá ở bờ biển.
+recall_from.lesson: dai-duong/song-va-thuy-trieu
+prompt.en: Wind blowing over the sea makes waves.
+prompt.vi: Gió thổi trên mặt biển tạo ra sóng.
 image.brief: Dùng lại hình `explore_rocky` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): rocky beach waves
 image.alt.en: Big round rocks by the sea
 image.alt.vi: Tảng đá tròn lớn bên bờ biển
 answer: true
-hint.en: Think of round, smooth pebbles on a beach.
-hint.vi: Em nghĩ tới những viên sỏi tròn nhẵn trên bãi biển nhé.
-explanation_correct.en: Over many years, waves break rock into pebbles and sand.
-explanation_correct.vi: Qua rất nhiều năm, sóng làm đá vỡ thành sỏi và cát.
-explanation_wrong.en: Waves wear rocks away, very slowly.
-explanation_wrong.vi: Sóng làm mòn đá, rất chậm.
-feedback_false.en: Waves hit the rocks again and again for years.
-feedback_false.vi: Sóng đập vào đá hết lần này tới lần khác, suốt nhiều năm.
-> Ôn ví dụ "waves wash the shore" ô Erosion của *Đá và đất* bài 6. Không dùng chữ "erosion", "bào mòn" (từ của bài đó) để câu dễ nghe.
-> [CẦN KIỂM] Sóng bào mòn bờ đá, làm đá vỡ thành sỏi, cát qua thời gian dài.
+hint.en: Think of a windy day at the sea.
+hint.vi: Em nghĩ tới một ngày biển có gió nhé.
+explanation_correct.en: Wind blows over the water, so it makes waves.
+explanation_correct.vi: Gió thổi trên mặt nước, nên làm ra sóng.
+explanation_wrong.en: Wind blowing over the sea makes waves.
+explanation_wrong.vi: Gió thổi trên mặt biển tạo ra sóng.
+feedback_false.en: Wind makes waves. A stronger wind makes bigger waves.
+feedback_false.vi: Gió làm ra sóng. Gió càng mạnh, sóng càng to.
+> SK-148 vòng 3 (09/12): đổi từ "sóng làm mòn đá bờ biển" (không bài nào còn dạy, K10) sang ôn ý chính một bài 3 của chủ đề (ô Sóng do gió, câu chính), `version` 1 → 2. Hình giữ `explore_rocky` (sóng, đá ở bờ), không đổi `content/images`. Chữ "wave", "wind" đã học ở bài 3.
 
 ## Học
+> Câu hỏi trục: Where do shore animals go when the tide goes out? · Lúc triều xuống, con vật ở bờ biển đi đâu?
 
-> Sáu ô: nhắc lại (nước lên xuống mỗi ngày; bãi cát, bãi đá; ốc, sao biển), ý một (vùng triều), ý hai (nơi ở khắc nghiệt), ý ba (ba cách giữ mình), ô Vũng triều (ô sửa `tide_pool_animals_are_stuck`), ô "Cùng người lớn" (an toàn, nhóm cuối).
+> Sáu ô: nhắc lại (nước lên xuống mỗi ngày; câu hỏi dẫn "ai sống ở bờ đá"), ý một (vùng triều), ý hai (nơi ở khắc nghiệt; ví dụ ba là câu hỏi dẫn "xoay xở thế nào"), ý ba (cách giữ mình), ô Vũng triều (ô cuối trả lời trục; ô sửa `tide_pool_animals_are_stuck`), ô "Cùng người lớn" (an toàn, nhóm cuối, giữ nguyên chữ).
 > Ô Vùng triều và ô Cùng người lớn là giấy cắt (SK-066 mục E). Bốn ô còn lại là ảnh chụp.
 > Chữ cần dạy trước khi hỏi: "clings" (q1) ở ô Bám chặt; "shell" (q2) ở ví dụ một ô Bám chặt; "sea anemones", "hermit crab" (q3) ở ô Vũng triều; "crack" (q4) ở ô Bám chặt; "shuts its door" (q5) ở ví dụ một ô Bám chặt; "the sea comes back" (q6) ở ví dụ bốn ô Vũng triều.
 
 ### explore
 id: 52d8a580-967a-4010-b0fb-ddc64fcd8906
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -161,11 +164,11 @@ image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 examples.1.en: some beaches are sandy, some are rocky
 examples.1.vi: có bãi biển cát, có bãi biển đá
-examples.2.en: sea snails and starfish live on rocky shores
-examples.2.vi: ốc biển và sao biển sống ở bờ đá
+examples.2.en: who lives on a rocky shore?
+examples.2.vi: ai sống ở bờ đá nhỉ?
 examples.3.en: the Moon pulls on the sea
 examples.3.vi: Mặt Trăng kéo nước biển
-> Nhắc lại, không dạy lại: câu chính là ý chính hai bài 3; ví dụ một là Explorer #9 bài 5; ví dụ hai là Explorer #1 bài 8; ví dụ ba là ý chính ba bài 3 (câu chuẩn của Quyết định 3). Không nói số lần triều mỗi ngày.
+> Nhắc lại, không dạy lại: câu chính là ý chính hai bài 3; ví dụ một là Explorer #9 bài 5; ví dụ ba là ý chính ba bài 3 (câu chuẩn của Quyết định 3). SK-148: ví dụ hai đổi thành câu hỏi dẫn (K5; trước là Explorer #1 bài 8 "ốc biển và sao biển sống ở bờ đá"). Không nói số lần triều mỗi ngày.
 
 #### group explore_zone
 label.en: Tide zone
@@ -197,46 +200,44 @@ examples.1.en: waves crash in and pull back
 examples.1.vi: sóng đập vào rồi kéo ra
 examples.2.en: at low tide, the sun dries the rocks
 examples.2.vi: lúc triều xuống, nắng hong khô mặt đá
-examples.3.en: barnacles and oysters are glued to rock
-examples.3.vi: hà và hàu dính chặt vào đá
-> Không dùng "adaptation" (luật chung 4). Ví dụ ba theo gợi ý ô Học của ticket (hàu, hà bám chặt đá).
+examples.3.en: so how do the animals cope?
+examples.3.vi: vậy các con vật xoay xở thế nào?
+> Không dùng "adaptation" (luật chung 4). SK-148: ví dụ ba đổi thành câu hỏi dẫn sang ô Giữ mình (K5); ý "hà và hàu dính chặt vào đá" bỏ ở đây (ô Giữ mình dạy cách bám; từ vựng `barnacle` vẫn nói hà dính một chỗ suốt đời).
 > [CẦN KIỂM] Hà và hàu gắn chặt cả đời vào đá; con vật vùng triều phải chịu sóng đập và lúc bị phơi khô dưới nắng.
 
 #### group explore_hold
 label.en: Holding on
 label.vi: Giữ mình
 color: do_son
-sentence.en: Snails shut tight, starfish cling, and crabs hide in cracks.
-sentence.vi: Ốc đóng nắp, sao biển bám chặt đá, cua trốn vào khe.
+sentence.en: Each animal stays safe in its own way.
+sentence.vi: Mỗi con vật có cách giữ mình riêng.
 image.brief: [ảnh] Tảng đá ướt lúc triều xuống có sao biển màu cam, tím bám chặt, có vỏ hà nhỏ (ảnh NOAA fish4613, Dwayne Meadows, CC BY 2.0, Commons `Pisaster_ochraceus_(9787123101).jpg`); chụp gần từ trên chéo xuống; ảnh NPS, NOAA phạm vi công cộng hay CC BY; không tay người, không chữ. Từ khoá tìm ảnh (EN): ochre sea stars low tide rocks mussels
 image.alt.en: Starfish clinging to a wet rock
 image.alt.vi: Sao biển bám chặt trên tảng đá ướt
-examples.1.en: a snail shuts its door to keep water in
-examples.1.vi: ốc đóng nắp vỏ để giữ nước bên trong
-examples.2.en: a starfish grips with many tiny feet
-examples.2.vi: sao biển bám bằng rất nhiều chân nhỏ
-examples.3.en: a crab squeezes into a crack between rocks
-examples.3.vi: cua lách vào khe giữa các tảng đá
-> Ba cách là ba giỏ Chơi và ba câu q1, q4, q5. Explorer #9 bài 5 đã có "crabs hide between the rocks" (mức thấy); ở đây thêm lý do (tránh khô, tránh sóng).
+examples.1.en: a snail or mussel shuts its shell to stay wet
+examples.1.vi: ốc hay vẹm đóng vỏ lại để giữ ẩm
+examples.2.en: starfish cling with tiny feet; barnacles stay glued
+examples.2.vi: sao biển bám bằng chân nhỏ, con hà dính chặt vào đá
+examples.3.en: a crab hides in a crack between rocks
+examples.3.vi: cua trốn vào khe giữa các tảng đá
+> Ba cách là ba giỏ Chơi và ba câu q1, q4, q5. Explorer #9 bài 5 đã có "crabs hide between the rocks" (mức thấy); ở đây thêm lý do (tránh khô, tránh sóng). SK-148: câu chính nói ý chung (K15, một sự kiện), ba con vật nằm ở ba ví dụ; ví dụ dùng đúng chữ ý chính ba ("shut", "cling", "hide") và chữ q2, q5 ("shell", "stay wet").
 
 #### group explore_pool
 label.en: Tide pools
 label.vi: Vũng triều
 color: cham
-sentence.en: A tide pool keeps water when the tide goes out.
-sentence.vi: Vũng triều giữ lại nước biển khi triều xuống.
+sentence.en: At low tide, rock holes keep water. We call them tide pools.
+sentence.vi: Lúc triều xuống, những hõm đá giữ lại nước. Ta gọi đó là vũng triều.
 image.brief: [ảnh] Một vũng triều nước trong vắt giữa bờ đá lúc triều xuống, thấy hải quỳ xanh, sao biển, ốc, rong dưới nước; chụp từ trên chéo xuống; ảnh NPS, NOAA phạm vi công cộng hay CC BY; không tay, chân người, không xô, vợt, không chữ. Hình câu hỏi q6, từ `tide_pool`, hình câu hỏi w1 bài 8 dùng lại (designer chọn ảnh **không có ốc mượn hồn**, vì câu w1 bài 8 hỏi con vật đó). Từ khoá tìm ảnh (EN): tide pool anemones starfish
 image.alt.en: A rocky pool full of sea life
 image.alt.vi: Vũng nước giữa đá đầy sinh vật biển
-examples.1.en: a small home for many animals
-examples.1.vi: ngôi nhà nhỏ của nhiều con vật
-examples.2.en: fish, shrimp and sea anemones live here
-examples.2.vi: cá, tôm và hải quỳ sống ở đây
+examples.1.en: a small home, until the sea returns
+examples.1.vi: ngôi nhà nhỏ, cho tới khi biển lên lại
+examples.2.en: starfish and sea anemones live here
+examples.2.vi: sao biển và hải quỳ sống ở đây
 examples.3.en: a hermit crab finds a bigger shell as it grows
 examples.3.vi: ốc mượn hồn tìm vỏ to hơn khi lớn lên
-examples.4.en: soon the sea comes back and covers it
-examples.4.vi: chẳng bao lâu, nước biển lại lên phủ kín vũng
-> Ô sửa `tide_pool_animals_are_stuck` (câu q6): vũng triều là nhà, biển sẽ quay lại.
+> Ô sửa `tide_pool_animals_are_stuck` (câu q6): vũng triều là nhà, biển sẽ quay lại. SK-148: ô cuối trả lời câu hỏi trục (con vật ở lại trong vũng triều); câu chính tả trước (hõm đá giữ nước), tên "vũng triều" đứng sau ở câu đặt tên "We call them tide pools." (K3); ví dụ một gộp "nhà" và "biển lên lại" (bỏ ví dụ bốn, K15 ≤ ba ví dụ); ví dụ hai chỉ còn hai con vật đúng điều q3 hỏi.
 > [CẦN KIỂM] Ốc mượn hồn đổi sang vỏ ốc rỗng to hơn khi lớn lên.
 
 #### group explore_safe
@@ -393,12 +394,12 @@ image.alt.en: Waves crashing onto dark rocks
 image.alt.vi: Sóng đập vào những tảng đá sẫm màu
 hint.en: Think about its many tiny feet underneath.
 hint.vi: Em nghĩ tới rất nhiều chân nhỏ bên dưới sao biển nhé.
-explanation_correct.en: Its tiny feet grip the rock like suckers.
-explanation_correct.vi: Những chân nhỏ của nó bám vào đá như giác hút.
-explanation_wrong.en: A starfish clings tight to the rock with tiny feet.
-explanation_wrong.vi: Sao biển bám chặt vào đá bằng những chân nhỏ.
+explanation_correct.en: Its tiny feet grip the rock tightly.
+explanation_correct.vi: Những chân nhỏ của nó bám chặt vào đá.
+explanation_wrong.en: The answer is clings to the rock. Waves cannot easily sweep it away.
+explanation_wrong.vi: Đáp án là bám chặt vào đá. Sóng khó cuốn nó đi được.
 > DOK 1: nhớ lại một vế của ý ba. Hình câu hỏi là sóng đập vào đá (tình huống), không thấy sao biển.
-> [CẦN KIỂM] Chân ống của sao biển bám vào đá như giác hút.
+> [CẦN KIỂM] Chân ống của sao biển bám chặt vào đá. (SK-148 vòng 3: bỏ so sánh "giác hút", K10: ô Học không nói.)
 
 #### option q1_swim
 correct: false
@@ -489,8 +490,8 @@ image.alt.en: Black mussels shut tight on a rock
 image.alt.vi: Cụm vẹm đen khép chặt vỏ trên đá
 hint.en: Think which animals can live where water comes and goes.
 hint.vi: Em nghĩ xem con nào sống được ở nơi nước lúc lên lúc xuống nhé.
-explanation_correct.en: Starfish, anemones and hermit crabs all live in tide pools.
-explanation_correct.vi: Sao biển, hải quỳ và ốc mượn hồn đều sống ở vũng triều.
+explanation_correct.en: Tide pools keep water, so these animals can live there.
+explanation_correct.vi: Vũng triều giữ lại nước, nên những con vật này sống được ở đó.
 explanation_wrong.en: The tide pool animals are starfish, anemones and hermit crabs.
 explanation_wrong.vi: Con vật ở vũng triều là sao biển, hải quỳ và ốc mượn hồn.
 > DOK 2: phân loại theo nơi sống, ôn trộn bài 5 (bạch tuộc Dumbo ở biển sâu: ô Lạnh và đè nặng, thẻ thưởng bài 5). **Ba** đáp án đúng (`_topic.md` bảng `multi_choice`). Hình câu hỏi là cụm vẹm trên đá (một con vật vùng triều không có trong lựa chọn), `alt` không gọi tên lựa chọn nào.
@@ -540,14 +541,14 @@ prompt.vi: Triều đã xuống, nắng rất gắt. Cua sẽ trốn ở đâu?
 image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
 image.alt.en: Seaweedy rocks out of the water
 image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
-hint.en: Think where it stays cool and damp.
-hint.vi: Em nghĩ xem chỗ nào mát và ẩm nhé.
-explanation_correct.en: Cracks stay cool and wet, and hide it from birds.
-explanation_correct.vi: Khe đá mát, ẩm, lại giúp cua tránh được chim.
+hint.en: Think where the hot sun cannot dry it.
+hint.vi: Em nghĩ xem chỗ nào nắng gắt không làm khô được cua nhé.
+explanation_correct.en: A crack is shady, so the crab stays wet.
+explanation_correct.vi: Khe đá râm mát, nên cua giữ được ẩm.
 explanation_wrong.en: The answer is the shady crack. It stays damp.
 explanation_wrong.vi: Đáp án là khe đá râm mát. Ở đó luôn ẩm.
 > DOK 2: áp ý hai, ba vào một tình huống quen (trưa nắng lúc triều xuống). Hình câu hỏi là bãi đá lúc triều xuống, không thấy con cua. Cả bốn ảnh chụp.
-> [CẦN KIỂM] Cua vùng triều trốn trong khe đá, dưới tảng đá để tránh khô, tránh nóng và tránh chim.
+> [CẦN KIỂM] Cua vùng triều trốn trong khe đá, dưới tảng đá để tránh khô và tránh nóng (SK-148: bỏ "tránh chim" khỏi chữ trẻ đọc, ô Học không nói; K10).
 
 #### option q4_top
 correct: false
@@ -569,8 +570,8 @@ image.alt.vi: Con cua ló ra từ khe đá
 
 #### option q4_sand
 correct: false
-feedback.en: Open sand is hot, and birds can see it.
-feedback.vi: Cát trống rất nóng, chim lại dễ thấy nó.
+feedback.en: Open sand is hot, so the crab would dry out.
+feedback.vi: Cát trống rất nóng, nên cua sẽ bị khô.
 label.en: on open, dry sand
 label.vi: trên bãi cát trống
 image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
@@ -587,12 +588,12 @@ prompt.vi: Con nào đóng kín mình trong vỏ để giữ ẩm?
 image.brief: Dùng lại hình `explore_rocky` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): rocky beach waves
 image.alt.en: Big round rocks by the sea
 image.alt.vi: Tảng đá tròn lớn bên bờ biển
-hint.en: Remember the three tricks: shut, cling and hide.
-hint.vi: Em nhớ lại ba cách: đóng chặt, bám chặt và trốn kín nhé.
-explanation_correct.en: A snail shuts its door and keeps water inside.
-explanation_correct.vi: Ốc đóng nắp lại và giữ nước bên trong.
-explanation_wrong.en: The answer is the snail. It shuts its door.
-explanation_wrong.vi: Đáp án là con ốc. Ốc đóng nắp lại.
+hint.en: Think which one must keep water in at low tide.
+hint.vi: Em nghĩ xem con nào phải giữ nước bên trong lúc triều xuống nhé.
+explanation_correct.en: A snail shuts its shell, so water stays inside.
+explanation_correct.vi: Ốc đóng vỏ lại, nên nước ở lại bên trong.
+explanation_wrong.en: The answer is the snail. It shuts its shell to stay wet.
+explanation_wrong.vi: Đáp án là con ốc. Ốc đóng vỏ lại để giữ ẩm.
 > DOK 2: phân loại ba con vật theo ba cách giữ mình (ý ba). Không có hà, vẹm, ốc mượn hồn trong lựa chọn (chúng cũng khép vỏ được, dễ thành hai đáp án). Hình câu hỏi là bãi đá, không thấy con vật nào.
 
 #### option q5_crab
@@ -646,14 +647,14 @@ image.alt.en: A rocky pool full of sea life
 image.alt.vi: Vũng nước giữa đá đầy sinh vật biển
 hint.en: Think what the sea does every day.
 hint.vi: Em nghĩ xem ngày nào biển cũng làm gì nhé.
-explanation_correct.en: A tide pool is their home. The sea comes back.
-explanation_correct.vi: Vũng triều là nhà của chúng. Nước biển sẽ lên lại.
+explanation_correct.en: The sea returns, so a tide pool is their home.
+explanation_correct.vi: Biển sẽ lên lại, nên vũng triều là nhà của chúng.
 explanation_wrong.en: Na is right. The sea comes back each day.
 explanation_wrong.vi: Na nói đúng. Ngày nào nước biển cũng lên lại.
 feedback_false.en: The sea will come back and cover the pool again.
 feedback_false.vi: Nước biển sẽ lên lại và phủ kín vũng.
 > DOK 3: Na nói đúng (`_topic.md` gợi ý có một câu q6 Na đúng, như #7 bài 7). Bé còn giữ ý "con vật bị kẹt, cần được cứu" sẽ chọn "Na chưa đúng", nên câu vẫn bắt `tide_pool_animals_are_stuck`. Lời Na không rủ bé bắt hay thả con vật (SK-066 mục B bài 7). Câu Đúng nên không có câu phủ định kép.
-> `explanation_correct` đúng chữ `correction` của key ở `_topic.md`.
+> `explanation_correct` đúng chữ `correction` của key ở `_topic.md` (SK-148: cả hai đổi thành "The sea returns, so a tide pool is their home." để có lý do, K13).
 
 ## Từ vựng
 
@@ -759,7 +760,7 @@ image.alt.vi: Ốc mượn hồn mang vỏ bò đi
   - Chơi: `sort_into_groups` (`tray`, giữ id cũ): ba giỏ có ảnh, sáu thẻ, hai thẻ mỗi giỏ, mỗi thẻ có `feedback`. Không `role`, không thẻ bẫy.
   - Khởi động: `single_choice` (w1), `true_false` (w2 Đúng, w3 Đúng). DOK 1.
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, ba đúng), `true_false` (q6 **Đúng**, `speaker: na`, `misconception: tide_pool_animals_are_stuck`). Bốn format. DOK 1, 1, 2, 2, 2, 3.
-- **Tham chiếu:** `recall_from.lesson` trỏ `dai-duong/ca-voi-va-rua-bien-di-xa` (bài 6), `dai-duong/vi-sao-nuoc-bien-man` (bài 2), `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Hình dùng lại trỏ bài 3 `q3_low_rocks`, `q2_tide` (key lấy từ bảng Hình dùng chung của `_topic.md`; bài 3 đổi key thì sửa brief ở đây).
+- **Tham chiếu:** `recall_from.lesson` trỏ `dai-duong/ca-voi-va-rua-bien-di-xa` (bài 6), `dai-duong/vi-sao-nuoc-bien-man` (bài 2), `dai-duong/song-va-thuy-trieu` (w3, bài 3; SK-148 vòng 3). Hình dùng lại trỏ bài 3 `q3_low_rocks`, `q2_tide` (key lấy từ bảng Hình dùng chung của `_topic.md`; bài 3 đổi key thì sửa brief ở đây).
 - **Màn Chơi, ví dụ để kiểm:**
   - kéo Con hà vào giỏ Đóng chặt → thẻ bật lại, hiện `feedback` của Con hà; kéo Ốc mượn hồn vào giỏ Đóng chặt → `feedback` của Ốc mượn hồn;
   - đủ sáu thẻ đúng giỏ (Ốc biển, Vẹm · Sao biển, Con hà · Cua đá, Ốc mượn hồn) → `done`.

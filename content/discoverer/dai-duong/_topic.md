@@ -34,8 +34,8 @@ vi: Dưới những con sóng có gì, và ai sống ở đó?
 id: b1ec0719-5ef2-4ab8-a162-afd56d17d5e2
 statement.en: The ocean floor is flat and sandy everywhere.
 statement.vi: Đáy biển ở đâu cũng phẳng và toàn cát.
-correction.en: The ocean floor has shelves, deep trenches and tall mountains.
-correction.vi: Đáy biển có thềm lục địa, vực rất sâu và núi cao.
+correction.en: Because of trenches and mountains, the floor is not flat.
+correction.vi: Vì có vực sâu và núi cao, đáy biển không phẳng.
 > [CẦN KIỂM] Trẻ hay hình dung đáy biển như đáy bể bơi: phẳng, có cát, sâu đều (biên tập nhớ từ tài liệu dạy khoa học Trái Đất cho trẻ, chưa tra nguồn cụ thể). Bằng chứng ở mức biết: đảo là đỉnh núi mọc từ đáy biển.
 note: Bài một (*Đáy biển có gì*): ý chính một tới ba; câu q6 gắn key (Na chưa đúng: "The beach is flat sand. So the whole sea floor is flat, too."); `explanation_correct` câu q6 đúng chữ `correction`. Câu "Em nghĩ sao?" của bài một hỏi đúng ý này; bài tám hỏi lại ở Khởi động. Khác key Explorer `islands_float` (mức thấy: đảo không nổi). Nháp AI 23/11/2026.
 
@@ -70,17 +70,18 @@ note: Bài bốn (*Rạn san hô*): ý chính một; ô `explore_polyp` (ví d�
 id: 87b10bf3-b188-4777-9797-53e638ed3b3b
 statement.en: Plants grow on the dark deep-sea floor.
 statement.vi: Dưới đáy biển sâu tối tăm vẫn có cây mọc.
-correction.en: With no sunlight, plants and algae cannot grow there.
-correction.vi: Không có ánh nắng, cây và tảo không mọc được ở đó.
+correction.en: Plants need sunlight, so none grow in the deep sea.
+correction.vi: Cây cần ánh nắng, nên ở biển sâu không cây nào mọc.
 > [CẦN KIỂM] Ánh sáng đủ cho tảo chỉ xuống tới khoảng hai trăm mét.
-note: Bài năm (*Biển sâu tối tăm*): ô `explore_no_plants` (câu chính gần đúng chữ `correction`); Chơi `stack` (thẻ rong biển cao thuộc tầng nắng trên cùng, SK-117); câu q1 (lựa chọn sai "đầy rong"); câu q6 gắn key (Na chưa đúng: "Plants love water. So the deep sea must be full of plants."), `explanation_correct` đúng chữ `correction`. Bài sáu w1 ôn lại. Nháp AI 23/11/2026.
+> SK-148 (H, 09/12): `correction` đổi từ "With no sunlight, plants and algae cannot grow there." (không có lý do, có "algae", K13/K14) sang bản có "so"; ô `explore_no_plants` câu chính "Plants need sunlight, so none grow here." (đúng ý, "here" thay "in the deep sea").
+note: Bài năm (*Biển sâu tối tăm*): ô `explore_no_plants` (câu chính đúng ý `correction`, ô cuối trả lời câu hỏi trục); Chơi `stack` (thẻ rong biển cao thuộc tầng nắng trên cùng, SK-117); câu q1 (lựa chọn sai "đầy rong"); câu q6 gắn key (Na chưa đúng: "Plants love water. So the deep sea must be full of plants."), `explanation_correct` đúng chữ `correction`. Bài sáu w1 ôn lại. Nháp AI 23/11/2026.
 
 ### sea_turtles_live_on_beach
 id: 61935d35-d3a0-47e1-bc67-20d18ce860f2
 statement.en: Sea turtles live on the beach.
 statement.vi: Rùa biển sống trên bãi biển.
-correction.en: Sea turtles live at sea. Mothers come ashore to lay eggs.
-correction.vi: Rùa biển sống ngoài biển. Chỉ rùa mẹ lên bờ để đẻ trứng.
+correction.en: Sea turtles live at sea. So mothers come ashore only to lay eggs.
+correction.vi: Rùa biển sống ngoài biển. Nên chỉ rùa mẹ lên bờ để đẻ trứng.
 > [CẦN KIỂM] Rùa biển đực gần như không bao giờ lên bờ sau khi nở; rùa cái lên bờ để đẻ trứng.
 note: Bài sáu (*Cá voi và rùa biển đi xa*): ý chính ba; ô `explore_turtle`; câu q3 (con nào chỉ lên bãi để đẻ trứng); câu q6 gắn key (Na chưa đúng: "I saw sea turtles on the beach. They must live there."), `explanation_correct` đúng chữ `correction`. Bài bảy w1 ôn lại. Không trùng key Explorer (Explorer có thẻ `sea_turtle_card`, không có key này). Nháp AI 23/11/2026.
 
@@ -88,10 +89,11 @@ note: Bài sáu (*Cá voi và rùa biển đi xa*): ý chính ba; ô `explore_tu
 id: 19ba8f5a-fcfb-4597-9181-d990cfddb0dc
 statement.en: Animals in a tide pool are lost and need rescuing.
 statement.vi: Con vật trong vũng triều bị lạc, cần được cứu.
-correction.en: A tide pool is their home. The sea comes back.
-correction.vi: Vũng triều là nhà của chúng. Nước biển sẽ lên lại.
+correction.en: The sea returns, so a tide pool is their home.
+correction.vi: Biển sẽ lên lại, nên vũng triều là nhà của chúng.
 > Câu Na nói về nơi sống của con vật, không rủ bé bắt hay thả con vật (SK-066 mục B bài 7, mục D).
-note: Bài bảy (*Bờ biển và vùng triều*): ô `explore_pool` (ví dụ bốn: nước biển sẽ lên lại); câu q6 gắn key, **Na nói đúng** ("These animals are not lost. The pool is their home.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction`. Nối bài ba (nước lên xuống mỗi ngày). Nháp AI 23/11/2026.
+> SK-148 (H, 09/12): `correction` đổi từ "A tide pool is their home. The sea comes back." sang bản có "so" (K13), mười từ EN.
+note: Bài bảy (*Bờ biển và vùng triều*): ô `explore_pool` (ví dụ một: "a small home, until the sea returns"); câu q6 gắn key, **Na nói đúng** ("These animals are not lost. The pool is their home.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction`. Nối bài ba (nước lên xuống mỗi ngày). Nháp AI 23/11/2026.
 
 ### big_animals_eat_big_food
 id: 29cfd1b9-66f6-4849-8d72-b81f3828b159
@@ -101,7 +103,7 @@ correction.en: The biggest whale eats huge amounts of tiny krill.
 correction.vi: Cá voi to nhất ăn rất rất nhiều tôm tí hon.
 > [CẦN KIỂM] Cá voi xanh ăn chủ yếu krill (chữ cho trẻ gọi "tôm tí hon"), mỗi ngày nhiều tấn.
 > `correction` sửa 23/11 (biên tập viên bài 5–8): bản cũ "The biggest whale eats tiny animals, lots and lots of them." mười một từ EN, quá luật; nay chín từ, đúng chữ `explanation_correct` câu q6 bài tám.
-note: Bài tám (*Sinh vật phù du*): ý chính ba; ô `explore_eaters`; câu q3 (cá voi lưng gù, cá nhỏ, hà ăn phù du); câu q6 gắn key (Na chưa đúng: "The blue whale is the biggest animal. It must eat big fish."), `explanation_correct` đúng chữ `correction`. Nháp AI 23/11/2026.
+note: Bài tám (*Sinh vật phù du*): ý chính ba; ô `explore_eaters` (nay là ô cuối, ví dụ một đúng chữ `correction`); câu q3 (cá voi lưng gù, cá nhỏ, hà ăn phù du); câu q6 gắn key (Na chưa đúng: "The blue whale is the biggest animal. It must eat big fish."), `explanation_correct` câu một đúng chữ `correction`, câu hai thêm so sánh "như hạt gạo" (SK-148, K13). Nháp AI 23/11/2026.
 
 ## Lộ trình
 
@@ -116,6 +118,7 @@ q5: true_false
 q6: true_false
 tier: 1
 > SK-117: ba giỏ cùng lúc Shallow shelf · Deep floor · Sea mountain, sáu thẻ (bậc 1). Như Bảng rà.
+> SK-148 (09/12): Chơi giữ dạng và giỏ; chỉ đổi chữ nhãn thẻ `tray_seamount` "Peak with corals" thành "Peak with sea life" (K14, bỏ "corals"); ảnh giữ. `q5`, `q6` giữ.
 
 ### 02-vi-sao-nuoc-bien-man
 thinking_tool: sequence
@@ -124,6 +127,7 @@ q5: true_false
 q6: true_false
 tier: 1
 > SK-117: `row` bốn ô, ô mốc "Rain on rocks", ba thẻ bé đặt: suối nhỏ → sông rộng → muối ở lại biển; không nhãn mũi tên (bậc 1). Lệch Bảng rà: thêm ô "muối ở lại biển" để chuỗi tới ý chính ba.
+> SK-148 (09/12): Chơi giữ nguyên chữ và dạng. Ô Học đổi thứ tự (Khô đi lên trước Từ đất đá); `q5`, `q6` giữ.
 
 ### 03-song-va-thuy-trieu
 thinking_tool: feedback_loop
@@ -132,6 +136,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > SK-117: `cycle` bốn ô, ô mốc "High tide · Triều lên", không nhãn mũi tên: nước rút dần → triều xuống → nước dâng dần (bậc 2). Bốn thẻ giấy cắt cùng cảnh `explore_tide`.
+> SK-148 (09/12): Chơi giữ nguyên chữ và dạng. `q5`, `q6` giữ.
 
 ### 04-ran-san-ho
 thinking_tool: cluster
@@ -140,6 +145,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > SK-117: ba giỏ cùng lúc Coral · Fish · Other animals, sáu thẻ (bậc 2: giỏ "Other animals" ngầm nói san hô là con vật). Tên giỏ ngắn hơn Bảng rà ("Fish" thay "Cá rạn").
+> SK-148 (09/12): Chơi giữ nguyên chữ và dạng. `q5`, `q6` giữ.
 
 ### 05-bien-sau-toi-tam
 thinking_tool: layer
@@ -148,6 +154,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > SK-117: `stack` ba tầng **không nhãn** trên nền giấy cắt (sáng có nắng · xanh thẫm mờ · tối, đáy bùn); ba thẻ sinh vật: rong biển cao → cá rìu phát sáng → hải sâm (bậc 2).
+> SK-148 (09/12, H): Chơi giữ nguyên chữ và dạng. `q5`, `q6` giữ.
 
 ### 06-ca-voi-va-rua-bien-di-xa
 thinking_tool: feedback_loop
@@ -156,6 +163,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > SK-117: `cycle` bốn ô, ô mốc "Food in cold sea", **không nhãn mũi tên**: bơi đi rất xa → cá voi con ra đời → mẹ con bơi về (bậc 2). Liền bài 5 khác dạng; cách bài 3 một bài.
+> SK-148 (09/12, H): Chơi giữ nguyên chữ và dạng. `q5`, `q6` giữ.
 
 ### 07-bo-bien-va-vung-trieu
 thinking_tool: cluster
@@ -164,6 +172,7 @@ q5: single_choice
 q6: true_false
 tier: 2
 > SK-117: ba giỏ cùng lúc Shuts tight · Clings on · Hides away, sáu thẻ chỉ gọi tên con vật (bậc 2). Như Bảng rà.
+> SK-148 (09/12, H): Chơi giữ nguyên chữ, dạng và ba giỏ (nhãn giỏ "Shuts tight · Clings on · Hides away" khớp ba ví dụ ô Giữ mình). `q5`, `q6` giữ.
 
 ### 08-sinh-vat-phu-du
 thinking_tool: sequence
@@ -173,6 +182,7 @@ q6: true_false
 tier: 4
 capstone: true
 > SK-117: capstone `row` sáu ô, ô mốc "Sunlight on top", năm thẻ: phù du xanh → phù du con vật → cá nhỏ → mẩu vụn chìm → hải sâm (bậc 4; ráp ý bài 1, 5, 8). Lệch Bảng rà: bỏ "cá lớn → cá voi" (cá voi không ăn cá lớn, ngược `big_animals_eat_big_food`, và trùng câu q4), thay bằng nhánh xuống đáy sâu.
+> SK-148 (09/12, H): Chơi giữ nguyên chữ, dạng và sáu ô (bảng `row` 6 chỗ, một chỗ cố định). Ô Học đổi thứ tự (Sóng phát sáng lên số 4, Thức ăn của nhiều loài xuống số 5). `q5`, `q6` giữ.
 
 ## Ghi chú
 
@@ -209,19 +219,20 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-066 mụ
 
 | Bài · file | Tên EN · VI | `stage` | Ý chính (rút gọn) | Key câu q6 · Na | Từ `core` · `extra` | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 · `01-day-bien-co-gi.md` | The ocean floor · Đáy biển có gì: thềm, vực sâu, núi ngầm | `opener` | Gần đất liền đáy biển nông, đó là thềm lục địa · xa bờ có vực rất sâu, vực sâu nhất chứa trọn được núi cao nhất · đáy biển có núi ngầm, có ngọn nhô lên thành đảo | `ocean_floor_is_flat` · chưa đúng | shelf, trench, seamount · ocean floor, plain | `seamount_card` |
-| 2 · `02-vi-sao-nuoc-bien-man.md` | Why is the sea salty? · Vì sao nước biển mặn? | `core` | Nước biển có muối hoà tan nên mặn · mưa và sông chảy qua đất đá, mang một chút muối ra biển · muối ở lại, qua rất lâu biển mặn dần | `sea_animals_make_salt` · chưa đúng | salt, salty, dissolve · fresh water, crystal | `sea_salt_card` |
-| 3 · `03-song-va-thuy-trieu.md` | Waves and tides · Sóng và thuỷ triều | `core` | Gió thổi trên mặt biển tạo ra sóng, gió càng mạnh sóng càng to · mỗi ngày nước biển dâng lên rồi rút xuống, đó là thuỷ triều · Mặt Trăng kéo nước biển nên có thuỷ triều | `tide_made_by_wind` · chưa đúng | wave, tide, high tide, low tide · wind | `big_wave_card` |
-| 4 · `04-ran-san-ho.md` | Coral reefs · Rạn san hô | `core` | San hô là con vật tí hon (pô-líp) sống thành đàn rất đông · mỗi pô-líp xây bộ khung cứng như đá, khung chồng lên thành rạn · rạn là nhà của cá, rùa, tôm, ốc | `coral_is_a_plant` · chưa đúng | coral, reef, polyp · skeleton, algae | `brain_coral_card` |
+| 1 · `01-day-bien-co-gi.md` | The ocean floor · Đáy biển có gì: thềm, vực sâu, núi ngầm | `opener` | Gần đất liền đáy biển nông, đó là thềm lục địa · xa bờ có vực rất sâu, vực sâu nhất chứa trọn được núi cao nhất · đáy biển có núi ngầm, có ngọn nhô lên thành đảo | `ocean_floor_is_flat` · chưa đúng | shelf, trench, seamount · ocean floor | `seamount_card` |
+| 2 · `02-vi-sao-nuoc-bien-man.md` | Why is the sea salty? · Vì sao nước biển mặn? | `core` | Nước biển có muối trộn trong đó nên mặn · mưa và sông chảy qua đất đá, mang một chút muối ra biển · muối ở lại, qua rất lâu biển mặn dần | `sea_animals_make_salt` · chưa đúng | salt, salty, dissolve · fresh water | `sea_salt_card` |
+| 3 · `03-song-va-thuy-trieu.md` | Waves and tides · Sóng và thuỷ triều | `core` | Gió thổi trên mặt biển tạo ra sóng, gió càng mạnh sóng càng to · mỗi ngày nước biển dâng lên rồi rút xuống, ta gọi là thuỷ triều · Mặt Trăng kéo nước biển nên có thuỷ triều | `tide_made_by_wind` · chưa đúng | tide, high tide, low tide · wave, wind | `big_wave_card` |
+| 4 · `04-ran-san-ho.md` | Coral reefs · Rạn san hô | `core` | Mỗi khối san hô gồm rất nhiều con vật tí hon, gọi là pô-líp · mỗi con vật tí hon xây bộ khung cứng như đá, khung chồng lên thành rạn · nhiều con vật biển làm nhà trong rạn: cá, rùa, tôm, ốc | `coral_is_a_plant` · chưa đúng | coral, reef, polyp · skeleton | `brain_coral_card` |
+| (SK-148, 09/12) | Bài 1 bỏ từ `plain`; bài 2 bỏ `crystal`; bài 3 hạ `wave` xuống `extra` (đã học); bài 4 bỏ `algae`: giảm K14. Bài 2 đổi thứ tự ô Học (Khô đi lên trước Từ đất đá). Bài 1 ý hai, ba tả bằng lời thường (thung lũng, núi dưới biển), không còn "trenches", "seamounts" ở ý chính. | | | | | |
 | 5 · `05-bien-sau-toi-tam.md` | The dark deep sea · Biển sâu tối tăm và những con vật lạ | `core` | Ánh nắng chỉ xuống lớp nước gần mặt, nước càng sâu càng tối · dưới sâu rất lạnh, nước đè rất nặng · nhiều con vật biển sâu tự phát sáng để tìm mồi | `plants_grow_in_deep_sea` · chưa đúng | deep sea, sunlight, glow · hatchetfish, seaweed | `dumbo_octopus_card` |
 | 6 · `06-ca-voi-va-rua-bien-di-xa.md` | Whales and turtles travel far · Cá voi và rùa biển đi xa | `core` | Có con vật mỗi năm đi rất xa rồi quay lại, đó là di cư · cá voi lưng gù đi từ biển lạnh tới biển ấm để sinh con · rùa sống ngoài biển, rùa mẹ về bãi để đẻ trứng | `sea_turtles_live_on_beach` · chưa đúng | migrate, journey, nest · humpback whale, hatch | `humpback_whale_card` |
 | 7 · `07-bo-bien-va-vung-trieu.md` | Seashores and tide pools · Bờ biển và vùng triều: cua, ốc, sao biển | `core` | Vùng triều lúc ngập lúc khô · con vật chịu được sóng và lúc khô · ốc đóng vỏ, sao biển bám đá, cua trốn vào khe | `tide_pool_animals_are_stuck` · **đúng** | shore, tide pool, shell, cling · hermit crab, barnacle | `hermit_crab_card` |
-| 8 · `08-sinh-vat-phu-du.md` | Plankton: tiny ocean life · Sinh vật phù du: những sinh vật tí hon nuôi cả đại dương | `review` | Phù du là sinh vật tí hon trôi theo nước · có loại giống cây tí hon dùng nắng, có loại là con vật tí hon · nhiều con vật ăn phù du, kể cả cá voi to nhất | `big_animals_eat_big_food` · chưa đúng | plankton, drift, food chain · krill, magnify | `glowing_sea_card` |
+| 8 · `08-sinh-vat-phu-du.md` | Plankton: tiny ocean life · Sinh vật phù du: những sinh vật tí hon nuôi cả đại dương | `review` | Sinh vật tí hon trôi theo nước biển, ta gọi là phù du · có loại giống cây tí hon dùng nắng, có loại là con vật tí hon · nhiều con vật ăn phù du, kể cả cá voi to nhất | `big_animals_eat_big_food` · chưa đúng | plankton, drift, food chain · krill | `glowing_sea_card` |
 
 - Slug giữ đúng phần sau `nn-` của tên file ở bảng (bài 1 tới 4 không đổi slug).
 - Bài 1 có đề xuất câu "Em nghĩ sao?" (`think_first`, chưa có trong schema; ghi ở Ghi chú cho dev của bài 1): "Is the ocean floor flat, like a floor?" · "Đáy biển có phẳng như sàn nhà không?". **Bài 8 hỏi lại câu này ở Khởi động** (SK-066 bài 8).
 - Thứ tự các bài giữ như danh mục (Quyết định 12).
-- Từ vựng bài 5 tới 8 lệch gợi ý ticket (lý do ở ticket): bài 5 bỏ "dark" (từ Starters), "sunlight" lên `core`, thêm `extra` "seaweed"; bài 6 `extra` "hatch" thay "sea turtle"; bài 8 bỏ "tiny" (ba `core` đủ ngân sách), thêm `extra` "magnify".
+- Từ vựng bài 5 tới 8 lệch gợi ý ticket (lý do ở ticket): bài 5 bỏ "dark" (từ Starters), "sunlight" lên `core`, thêm `extra` "seaweed"; bài 6 `extra` "hatch" thay "sea turtle"; bài 8 bỏ "tiny" (ba `core` đủ ngân sách), thêm `extra` "magnify" (SK-148, 09/12: bỏ "magnify", "phóng to" nói bằng lời thường).
 - Từ `core` của bài 1 tới 4 không trùng từ `core` Discoverer đã có: "salty" (*Các châu lục và đại dương*) và "wave" (*Động đất và sóng thần*) ở đó là từ `extra`; "ocean floor" (*Vỏ Trái Đất*) ở bài 1 là từ `extra`.
 
 ### Luật chung cho cả tám bài (SK-066 mục B, tóm tắt)
@@ -244,21 +255,21 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-066 mụ
 | đáy biển | ocean floor; floor; sea floor (chỉ ở `alt`) | đáy biển | Từ `extra` bài 1. *Vỏ Trái Đất* dịch "đáy đại dương"; chủ đề này dùng "đáy biển" cho tự nhiên |
 | thềm lục địa | shelf | thềm lục địa; thềm nông (nhãn kệ bài 1) | Từ `core` bài 1. EN không dùng "continental shelf" (dài, khó đọc) |
 | vực sâu | trench | vực sâu; vực | Từ `core` bài 1 |
-| đồng bằng (đáy biển sâu) | plain | đồng bằng | Từ `extra` bài 1; Explorer đã có `plain` (đồng bằng trên cạn) |
+| đồng bằng (đáy biển sâu) | plain | đồng bằng | SK-148: bỏ khỏi bài 1 (không còn khối từ vựng, không còn chữ "plain" ở nhãn thẻ q4; thẻ nay "wide, flat floor" · "đáy rộng, phẳng") để giảm K14 |
 | núi ngầm | seamount; undersea mountain | núi ngầm; núi dưới biển | Từ `core` bài 1. Nhóm kệ bài 1 "Sea mountain" · "Núi ở biển" gộp núi ngầm và đảo núi lửa |
 | đảo núi lửa | volcano island | đảo núi lửa | Bài 1 |
 | muối · mặn | salt · salty | muối · mặn | Từ `core` bài 2 |
-| hoà tan | dissolve; dissolved | hoà tan; tan hết | Từ `core` bài 2 |
+| hoà tan | dissolve; dissolved | hoà tan; tan hết | Từ `core` bài 2. SK-148: ý chính một nói "muối trộn trong nước" (mixed), "dissolves" chỉ ở ví dụ ô Hoà tan sau lời tả "khuấy muối vào cốc nước" |
 | nước ngọt | fresh water; fresh | nước ngọt | Từ `extra` bài 2 |
 | khô đi | dry up; dries | khô đi | Quyết định 4: không "bay hơi", "evaporate" |
-| sóng | wave | sóng; con sóng | Từ `core` bài 3 |
+| sóng | wave | sóng; con sóng | Từ `extra` bài 3 (SK-148: hạ từ `core`, đã học ở *Động đất và sóng thần*) |
 | thuỷ triều | tide | thuỷ triều | Từ `core` bài 3 |
 | triều lên · triều xuống | high tide · low tide | triều lên · triều xuống | Từ `core` bài 3. Không "triều cường", "triều kém" |
 | Mặt Trăng kéo | the Moon pulls; the Moon's pull | Mặt Trăng kéo nước biển | Quyết định 3. Không "gravity", "trọng lực", "lực hấp dẫn" |
 | san hô · rạn san hô | coral · coral reef; reef | san hô · rạn san hô; rạn | Từ `core` bài 4 |
 | pô-líp | polyp | pô-líp | Từ `core` bài 4. VI viết "pô-líp" để máy đọc đúng; nghe thử |
 | bộ khung | skeleton; stony skeleton | bộ khung; bộ khung cứng | Từ `extra` bài 4. Không "bộ xương" (*Khủng long* dùng `skeleton` nghĩa bộ xương) |
-| tảo | algae | tảo; tảo tí hon | Từ `extra` bài 4. Không "quang hợp" (Quyết định 13) |
+| tảo | algae | tảo; tảo tí hon | SK-148: bỏ khỏi bài 4 (không khối từ vựng, không còn ví dụ về tảo trong san hô; K14). Bài 5 `correction` `plants_grow_in_deep_sea` vẫn dùng chữ "algae" (phần của H). Không "quang hợp" (Quyết định 13) |
 | người lớn | a grown-up | người lớn | Ô "Cùng người lớn" bài 3, 7: nhãn "With grown-ups" · "Cùng người lớn" như #5, #7 |
 | nước Úc | Australia | nước Úc | Nói quốc gia, không nói châu lục |
 | biển sâu | deep sea | biển sâu | Từ `core` bài 5; viết không gạch nối trong chữ bé nghe |
@@ -281,7 +292,7 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-066 mụ
 | trôi | drift | trôi; trôi theo nước | Từ `core` bài 8 |
 | chuỗi thức ăn | food chain | chuỗi thức ăn | Từ `core` bài 8. Không "food web", "lưới thức ăn" |
 | tôm tí hon | krill | tôm tí hon | Từ `extra` bài 8; không "nhuyễn thể" (tiếng Việt thường ngày dùng cho ốc, trai, mực) |
-| phóng to | magnify; magnified | phóng to | Từ `extra` bài 8; không "kính hiển vi" trong chữ bé nghe |
+| phóng to | made many times bigger (không còn từ `extra` `magnify`, SK-148) | phóng to | Bài 8, nói bằng lời thường; không "kính hiển vi" trong chữ bé nghe |
 
 - **Đọc bằng máy:** nghe thử EN "seamount", "trench", "polyp", "Surtsey" (chỉ ở brief), "Fundy" (chỉ ở `>`), "anglerfish", "hatchetfish", "Dumbo octopus", "algae", "humpback", "anemone", "plankton", "krill"; VI "pô-líp", "Ha-oai", "Ai-xơ-len", "Ca-na-đa", "Biển Chết", "Côn Đảo", "thềm lục địa", "cá lồng đèn", "cá rìu", "bạch tuộc Dumbo" (nếu máy đọc sai thì viết "Đăm-bô"), "hải sâm", "lưng gù", "A-lát-xca", "Cô-xta Ri-ca", "ốc mượn hồn", "hải quỳ", "vùng triều" và "vũng triều" (đứng gần nhau), "phù du", "tôm tí hon", "Man-đi-vơ", "Pu-éc-tô Ri-cô".
 - Chuỗi VI không chữ số, không ký hiệu, không viết tắt, không dấu "—".
@@ -296,7 +307,7 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-066 mụ
 | Vỏ dưới đáy biển | *Đá và đất* bài 13 (`ocean_floor`) | Bài 1 câu w1 và một ví dụ ô Học | |
 | Biển mặn | Explorer #4 bài 5, *Bề mặt Trái Đất* bài 2 | Bài 2: vì sao mặn (nước khô đi, muối ở lại) | Bay hơi, ruộng muối: #9 bài 5; vòng tuần hoàn nước: #10 bài 6; nổi, chìm trong nước mặn: không dạy |
 | Thuỷ triều | *Hệ Mặt Trời* bài 4 để dành | Bài 3: nước lên xuống mỗi ngày, Mặt Trăng kéo nước biển | Trọng lực, số lần triều mỗi ngày, vai trò Mặt Trời: Scientist |
-| Sóng | #5 bài 3 (sóng to khi bão); *Đá và đất* bài 6 (sóng bào mòn) | Bài 3: gió làm ra sóng, gió càng mạnh sóng càng to; nhắc bào mòn một ví dụ | |
+| Sóng | #5 bài 3 (sóng to khi bão); *Đá và đất* bài 6 (sóng bào mòn) | Bài 3: gió làm ra sóng, gió càng mạnh sóng càng to | |
 | Rạn san hô | Explorer #4 bài 5 (ấm, nhiều cá) | Bài 4: san hô là con vật xây rạn | San hô bị hại, tẩy trắng: #14 bài 4, Scientist #9; phân loại: Scientist #8; san hô sinh sản: không dạy |
 | Biển sâu | Explorer #4 bài 5 (tối, lạnh) | Bài 5: ánh sáng nhạt dần theo độ sâu, lạnh và đè nặng, con vật tự phát sáng, không có cây (thức ăn rơi từ trên xuống) | Nguồn sáng: #12 bài 2; áp suất, vì sao ánh sáng không xuống được: Scientist |
 | Cá voi, rùa biển | *Hô hấp* bài 1, 4; Explorer #1, #4, #9 | Bài 6: di cư (cá voi lưng gù giữa biển lạnh và biển ấm; rùa sống ngoài biển, rùa mẹ lên bãi đẻ trứng); ô đầu chỉ nhắc thở; bài 2 dùng ảnh cá voi làm món bẫy | Tiếng cá voi: #13 bài 3; cách tìm đường, từ trường: không dạy; loài nguy cấp: #14 bài 5; vòng đời: Scientist #7 |
@@ -402,14 +413,16 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-066 mụ
 
 | Bài | Ý 1 → ô (điểm) | Ý 2 → ô (điểm) | Ý 3 → ô (điểm) | Ô không ghép |
 | --- | --- | --- | --- | --- |
-| 1 | Shelf (near, land, ocean, floor, shallow, shelf = 6) | Trench (far, floor, deep, trench = 4) | Seamount (seamount, mountain, sea = 3; ô Volcano island chỉ 2: seamount, island) | Ocean, Volcano island |
-| 2 | Dissolved (salt, water, dissolv, sea, tast, salty = 6) | From rocks (river, carry, littl, salt, rock, sea = 6) | Salt stays (salt, stay, sea, long, tim = 5) | Fresh or salty, Dried up |
+| 1 | Shelf (near, land, ocean, floor, shallow, shelf = 6) | Trench (far, floor, deep, valley = 4; chữ "trench" không còn ở ý chính, SK-148) | Seamount (mountain, sea = 2, tính tay; có thể 3 nếu "under" không là từ dừng; ô Volcano island chỉ 1: island; ô Shelf, Trench 0) | Ocean, Volcano island |
+| 2 | Dissolved (salt, water, sea, mix, tast, salty = 6; "dissolv" không còn ở ý chính, SK-148) | From rocks (river, carry, littl, salt, rock, sea = 6) | Salt stays (salt, stay, sea, long, tim = 5) | Fresh or salty, Dried up |
 | 3 | Wind waves (wind, blow, sea, mak, wav = 5) | Tide (day, sea, ris, fall, tid = 5) | The Moon's pull (moon, pull, sea, mak, tid = 5) | Moving sea, With grown-ups |
-| 4 | Tiny animals (coral, tiny, animal, call, polyp = 5) | Stony skeleton (polyp, build, stony, skeleton, around, itself = 6) | Busy home (coral, reef, hom, animal = 4) | Warm seas |
+| 4 | Tiny animals (coral, made, many, tiny, animal, call, polyp = 7; SK-148) | Skeleton (tiny, animal, build, stony, skeleton, around, itself = 7; SK-148: nhãn ô "Stony skeleton" đổi thành "Skeleton", câu chính "Each tiny animal builds…") | Busy home (many, sea, animal, make, home, coral, reef = 7; SK-148: câu chính "Many sea animals make their home in a coral reef.") | Warm seas |
+
+- SK-148 (09/12): thứ tự ô bài 2 đổi (Ngọt hay mặn · Hoà tan · Khô đi · Từ đất đá · Muối ở lại), nên ghép bài 2 theo vị trí là [2,4,5] (trước [2,3,4]); ba bài còn lại [2,3,4] giữ. Bảng này tính tay, chờ `validate --key-points`.
 | 5 | Light fades (sunlight, reach, top, sea, deeper, water, darker = 7) | Cold, heavy (deep, down, water, cold, press, hard = 6) | Glowing animals (deep, sea, animal, glow, find, food = 6) | Far below, No plants |
 | 6 | Migration (sea, animal, swim, far, year, return, migrat = 7) | Humpback whales (humpback, whale, feed, cold, sea, swim, warm, baby = 8) | Sea turtles (sea, turtl, liv, mother, com, beach, lay, egg = 8) | Air breathers, Baby turtles |
-| 7 | Tide zone (tid, cover, rocky, shor, leav, dry = 6) | A tough home (shor, animal, must, surviv, big, wav, dry = 7) | Holding on (snail, shut, tight, starfish, cling, crab, hid, crack = 8) | Tides, Tide pools, With grown-ups |
-| 8 | Tiny drifters (plankton, tiny, liv, thing, drift, sea = 6) | Two kinds (tiny, plant, using, sunlight, food, other, animal = 7) | Food for many (sea, animal, eat, plankton, even, biggest, whale = 7) | Food chains, Glowing waves |
+| 7 | Tide zone (tid, cover, rocky, shor, leav, dry = 6) | A tough home (shor, animal, must, surviv, big, wav, dry = 7) | Holding on (animal, stay, safe, own, way = 5, cộng "each" nếu không phải từ dừng; ô A tough home chỉ 1: animal) | Tides, Tide pools, With grown-ups |
+| 8 | Tiny drifters (tiny, liv, thing, drift, sea, call, plankton = 7) | Two kinds (tiny, plant, using, sunlight, food, other, animal = 7) | Food for many (sea, animal, eat, plankton, even, biggest, whale = 7); **ô số 5** (SK-148: ô Sóng phát sáng lên số 4) | Food chains, Glowing waves |
 
 - Bài 1 ý 1 cũng chung một từ (ocean) với ô Ocean; ý 3 chung hai từ với ô Shelf (ocean, floor) nhưng ô Seamount ba điểm, xếp trước.
 - Bài 2: "sea" và "salt" có ở cả ba ý chính và gần hết các ô, nên mỗi ý chính được viết để chung ít nhất năm từ với ô của nó. Ô Dried up chung ba từ với ý 1 (sea, water, salt) nhưng ô Dissolved sáu điểm.
@@ -423,19 +436,19 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | Bài | w1 | w2 | w3 |
 | --- | --- | --- | --- |
 | 1 | `da-va-dat/vo-trai-dat` (mười bài, khoảng một tuần), TF "The crust under the ocean is thinner than under land." · Đúng | `be-mat-trai-dat/cac-chau-luc-va-dai-duong` (bốn mươi bốn bài, rất xa), SC "What is an ocean?" · vùng nước mặn rất rộng ✓; vùng đất rất rộng; hồ nước ngọt | `prior_knowledge` (Explorer #9 bài 5), TF "An island floats on the sea, like a boat." · Sai |
-| 2 | bài 1 (hôm trước), TF "Some seamounts rise above the sea as islands." · Đúng | `be-mat-trai-dat/cac-chau-luc-va-dai-duong` (bốn mươi lăm bài, rất xa), TF "Oceans are huge areas of salty water." · Đúng | `prior_knowledge` (Explorer #4 bài 5), TF "River water is as salty as sea water." · Sai |
+| 2 | bài 1 (hôm trước), TF "Some mountains under the sea rise up as islands." · Đúng (SK-148: trước "Some seamounts rise above the sea as islands", mâu thuẫn với ô Núi ngầm bài 1 "đỉnh nằm dưới nước"; `version` 2) | `be-mat-trai-dat/cac-chau-luc-va-dai-duong` (bốn mươi lăm bài, rất xa), TF "Oceans are huge areas of salty water." · Đúng | `prior_knowledge` (Explorer #4 bài 5), TF "River water is as salty as sea water." · Sai |
 | 3 | bài 2 (hôm trước), TF "Sea salt comes from rocks on land." · Đúng | `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (bảy bài, khoảng một tuần), TF "The Moon goes around Earth." · Đúng | `thoi-tiet-va-thien-tai/mua-mua-bao` (hai mươi bảy bài, rất xa), TF "A typhoon brings calm, flat seas." · Sai |
 | 4 | bài 3 (hôm trước), SC "What makes the tide come in each day?" · Mặt Trăng kéo ✓; gió; mưa | `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat` (chín bài, khoảng một tuần), TF "The Sun gives us light and warmth." · Đúng | `prior_knowledge` (Explorer #4 bài 5), TF "Coral reefs are cold and have few fish." · Sai |
 | 5 | bài 4 (hôm trước), SC "Where do coral reefs grow best?" · biển ấm và nông ✓; biển có băng; dòng sông | `he-mat-troi/mat-trang-trang-tron-trang-khuyet` (chín bài, khoảng một tuần), TF "The Moon makes its own light." · Sai | `nao-bo-va-giac-quan/giac-quan-cua-con-vat` (ba mươi hai bài, rất xa), TF "Owls see well when there is very little light." · Đúng |
 | 6 | bài 5 (hôm trước), FBB "No plants grow in the deep sea. There is no {1}." · sunlight ✓; sand; salt | `ho-hap/moi-loai-tho-mot-kieu` (ba mươi bảy bài, rất xa), TF "A whale comes up to breathe air." · Đúng | bài 1 (năm bài, khoảng một tuần), TF "The deepest sea is deeper than the tallest mountain." · Đúng |
-| 7 | bài 6 (hôm trước), SC "Where do mother sea turtles lay their eggs?" · bãi cát ✓; biển sâu; rạn san hô | bài 2 (năm bài, khoảng một tuần), TF "When sea water dries on a rock, salt is left." · Đúng | `da-va-dat/da-bi-bao-mon-theo-thoi-gian` (hai mươi ba bài, rất xa), TF "Waves slowly wear away rocks on the shore." · Đúng |
+| 7 | bài 6 (hôm trước), SC "Where do mother sea turtles lay their eggs?" · bãi cát ✓; biển sâu; rạn san hô | bài 2 (năm bài, khoảng một tuần), TF "When sea water dries on a rock, salt is left." · Đúng | bài 3 (bốn bài trước), TF "Wind blowing over the sea makes waves." · Đúng (SK-148 vòng 3: trước `da-va-dat/da-bi-bao-mon-theo-thoi-gian`, "Waves slowly wear away rocks on the shore.", ý đó không còn bài nào dạy; `version` 2) |
 | 8 | bài 7 (hôm trước), SC "Which animal moves into empty shells as it grows?" · ốc mượn hồn ✓; sao biển; con hà | bài 1 (bảy bài, khoảng một tuần), TF "The ocean floor has deep trenches and tall mountains." · Đúng (hỏi lại câu "Em nghĩ sao?") | bài 4 (bốn bài), TF "Coral is a plant that grows on rocks." · Sai |
 
 - Bài 1 tới 4 đã đủ ba mốc cho cả chủ đề (SK-065 Quyết định PM 1): "hôm trước" (bài 2, 3, 4), "khoảng một tuần" (bài 1 w1, bài 3 w2, bài 4 w2), "rất xa" (bài 1 w2, bài 2 w2, bài 3 w3).
 - Bài 1 không có câu "hôm trước": bài liền trước là *Nhật thực và nguyệt thực* (#7 bài 8), không nối được với đáy biển.
-- Bài 5 tới 8 là bài thứ năm mươi tới năm mươi ba. Bài 5, 6, 7 mỗi bài đủ ba mốc. Bài 8 (bài ôn) chỉ ôn trong chủ đề (bài 7, 1, 4) và hỏi lại câu "Em nghĩ sao?" của bài 1, như #7 bài 8; câu w3 cách bài 4 bốn bài, chọn vì nối ô Học đầu (tảo trong san hô).
+- Bài 5 tới 8 là bài thứ năm mươi tới năm mươi ba. Bài 5, 6 mỗi bài đủ ba mốc; bài 7 có "hôm trước" (bài 6), "khoảng một tuần" (bài 2) và một câu bốn bài trước (bài 3, SK-148 vòng 3, pm chọn hướng này), không còn mốc "rất xa". Bài 8 (bài ôn) chỉ ôn trong chủ đề (bài 7, 1, 4) và hỏi lại câu "Em nghĩ sao?" của bài 1, như #7 bài 8; câu w3 cách bài 4 bốn bài, chọn vì nối ô Học đầu (tảo trong san hô).
 - Bài 7 không hỏi lại "Mặt Trăng kéo nước biển" vì bài 4 w1 đã hỏi; ý bài 3 nằm ở ô Học đầu bài 7.
-- Bài được ôn dạy đúng ý câu ôn: bài 4 ô Warm seas; *Hệ Mặt Trời* bài 4 ý một; *Não bộ và giác quan* bài 4 ô `explore_night` (đúng nguyên câu); bài 5 ô Không có cây; *Hô hấp* bài 4 ô `explore_all`; bài 1 ý chính hai; bài 6 ý chính ba; bài 2 ô Dried up; *Đá và đất* bài 6 ví dụ "waves wash the shore"; bài 7 ô Vũng triều; bài 1 ý chính ba và câu "Em nghĩ sao?"; bài 4 `coral_is_a_plant` (đúng chữ `statement`).
+- Bài được ôn dạy đúng ý câu ôn: bài 4 ô Warm seas; *Hệ Mặt Trời* bài 4 ý một; *Não bộ và giác quan* bài 4 ô `explore_night` (đúng nguyên câu); bài 5 ô Không có cây; *Hô hấp* bài 4 ô `explore_all`; bài 1 ý chính hai; bài 6 ý chính ba; bài 2 ô Dried up; bài 3 ô Sóng do gió (câu chính, w3 bài 7); bài 7 ô Vũng triều; bài 1 ý chính ba và câu "Em nghĩ sao?"; bài 4 `coral_is_a_plant` (đúng chữ `statement`).
 - Ý Explorer chỉ hỏi bằng `prior_knowledge`, không trỏ bài Explorer.
 
 ### Đáp án Đúng/Sai
@@ -446,7 +459,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 1 | w3 "An island floats on the sea, like a boat." | Sai |
 | 1 | q5 "Put the tallest mountain in the deepest trench. Its top would stick out." | Sai |
 | 1 | q6 `ocean_floor_is_flat` "The beach is flat sand. So the whole sea floor is flat, too." | Sai |
-| 2 | w1 "Some seamounts rise above the sea as islands." | Đúng |
+| 2 | w1 "Some mountains under the sea rise up as islands." (SK-148) | Đúng |
 | 2 | w2 "Oceans are huge areas of salty water." | Đúng |
 | 2 | w3 "River water is as salty as sea water." | Sai |
 | 2 | q5 "Let river water dry up. A tiny bit of salt stays." | Đúng |
@@ -465,7 +478,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 6 | w3 "The deepest sea is deeper than the tallest mountain." | Đúng |
 | 6 | q6 `sea_turtles_live_on_beach` "I saw sea turtles on the beach. They must live there." | Sai |
 | 7 | w2 "When sea water dries on a rock, salt is left." | Đúng |
-| 7 | w3 "Waves slowly wear away rocks on the shore." | Đúng |
+| 7 | w3 "Wind blowing over the sea makes waves." (SK-148 vòng 3) | Đúng |
 | 7 | q6 `tide_pool_animals_are_stuck` "These animals are not lost. The pool is their home." | **Đúng** |
 | 8 | w2 "The ocean floor has deep trenches and tall mountains." | Đúng |
 | 8 | w3 "Coral is a plant that grows on rocks." | Sai |
@@ -495,7 +508,7 @@ Key `ocean`, tên "Ocean cards" · "Thẻ đại dương" (SK-066 Quyết địn
 
 | Bài | Key · tên EN · VI | `rarity` | `tag` EN · VI | Em có biết? (`fact`) EN · VI | Hình |
 | --- | --- | --- | --- | --- | --- |
-| 1 | `seamount_card` Seamount · Núi ngầm | common | Mountain under the sea · Ngọn núi dưới biển | Deep-sea corals on seamounts can live for thousands of years. · San hô biển sâu trên núi ngầm có thể sống hàng nghìn năm. | ảnh mới NOAA Okeanos Explorer "Coral garden Sibelius Seamount" (đổi 23/11): vườn san hô trên sườn đá núi ngầm, khác `explore_seamount` |
+| 1 | `seamount_card` Seamount · Núi ngầm | common | Mountain under the sea · Ngọn núi dưới biển | Some deep-sea animals on seamounts live for thousands of years. · Có con vật biển sâu trên núi ngầm sống hàng nghìn năm. (SK-148: bỏ chữ "corals", K14; ảnh giữ) | ảnh mới NOAA Okeanos Explorer "Coral garden Sibelius Seamount" (đổi 23/11): vườn san hô trên sườn đá núi ngầm, khác `explore_seamount` |
 | 2 | `sea_salt_card` Sea salt · Muối biển | common | Left by the sea · Biển để lại | Spread all the sea's salt over the land. It would be taller than a tall building. · Thử trải hết muối trong biển lên đất liền. Lớp muối sẽ cao hơn cả một toà nhà cao tầng. | ảnh mới, tinh thể muối đọng tự nhiên trên đá ven biển, không ruộng muối |
 | 3 | `big_wave_card` Big wave · Sóng lớn | common | Made by wind · Do gió tạo ra | A wave can cross a whole ocean to reach a beach. · Một con sóng có thể đi qua cả đại dương mới tới một bãi biển. | ảnh mới, sóng lớn cuộn tròn, không người lướt sóng |
 | 4 | `brain_coral_card` Brain coral · San hô não | common | Looks like a brain · Trông như bộ não | A big brain coral can be hundreds of years old. · Một khối san hô não lớn có thể đã sống mấy trăm năm. | ảnh mới, khối san hô não dưới nước (NOAA) |

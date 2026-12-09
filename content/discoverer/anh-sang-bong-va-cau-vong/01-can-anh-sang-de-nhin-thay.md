@@ -396,7 +396,7 @@ label.en: salty
 label.vi: mặn
 feedback.en: Salty is a taste, like sea water.
 feedback.vi: Mặn là một vị, như vị nước biển.
-image.brief: Dùng lại hình `crystal` ở bài `dai-duong/vi-sao-nuoc-bien-man`. Từ khoá tìm ảnh (EN): salt crystals macro cubes
+image.brief: [ảnh] Muối ăn chụp rất gần: các hạt muối hình khối vuông, trắng, trong, nằm trên nền trơn; không tay người, không thìa, không chữ. Ảnh thật đã có ở khoá `q2.q2_salty` (chuyển từ `crystal` của bài `dai-duong/vi-sao-nuoc-bien-man`, Flickr CC BY 2.0); bài này là chủ ảnh, bài `04` và `06` dùng lại. Từ khoá tìm ảnh (EN): salt crystals macro cubes
 image.alt.en: Tiny salt crystals shaped like cubes
 image.alt.vi: Tinh thể muối nhỏ hình khối vuông
 
@@ -633,7 +633,7 @@ image.alt.vi: Con khỉ lùn nhỏ xíu có đôi mắt tròn to trên cành
 
 - **Hình giấy cắt style E (sáu):** ô Học `explore_bounce` (Mặt Trời, bông hoa đỏ, con ếch, hai dải sáng thẳng không đầu mũi tên); hình câu q4 (cùng cảnh, không dải sáng) và bốn thẻ q4 dọc khoảng 0,72:1, cùng cảnh, chỉ khác chỗ của một chấm sáng vàng hoe (sát Mặt Trời; trên cánh hoa; giữa hoa và ếch; trong mắt ếch). Không mũi tên, không chữ, không số.
 - **Ảnh mới cần tìm (mười hai):** ô Học `explore_light` (đồng hoa có bướm), `explore_dim` (cú đậu trong bụi cỏ khô), `explore_dark` (cá hang mù); Chơi `arrange_starry`, `arrange_dawn`, `arrange_noon`; lựa chọn `q1_soil` (đất đỏ nâu có một mầm), `q3_cave` (nhìn từ trong hang ra); thẻ từ `q2_sticky` (mật ong từ que múc xuống hũ); hình câu q6 (cú lợn bay lúc chạng vạng); từ `pupil`; thẻ `tarsier_card`.
-- **Ảnh mượn (mở lại, phóng to như ảnh mới):** *Cây thích nghi với nơi khó* `explore_lily` (w1); *Lá làm thức ăn cho cây* `explore_sun` (hình câu w2, app ẩn), `tray_sunlight` (w2), `q3_moonlight` (Chơi, q3), `tray_air` (q1); *Trái Đất tự quay: ngày và đêm* `explore_rise` (hình câu q1); *Mặt Trăng tròn khuyết* `explore_sunlit` (hình câu q2); *Nước bay hơi* `tray_rain` (w2); *Thí nghiệm: cây thiếu một thứ thì sao?* `explore_nutrients` (w2); *Biển sâu tối tăm* `explore_far_below` (w3); *Vì sao nước biển mặn* `crystal` (q2); *Trái Đất quay quanh Mặt Trời một năm* `q1_moon` (q5).
+- **Ảnh mượn (mở lại, phóng to như ảnh mới):** *Cây thích nghi với nơi khó* `explore_lily` (w1); *Lá làm thức ăn cho cây* `explore_sun` (hình câu w2, app ẩn), `tray_sunlight` (w2), `q3_moonlight` (Chơi, q3), `tray_air` (q1); *Trái Đất tự quay: ngày và đêm* `explore_rise` (hình câu q1); *Mặt Trăng tròn khuyết* `explore_sunlit` (hình câu q2); *Nước bay hơi* `tray_rain` (w2); *Thí nghiệm: cây thiếu một thứ thì sao?* `explore_nutrients` (w2); *Biển sâu tối tăm* `explore_far_below` (w3); `q2.q2_salty` (q2; ảnh của bài này, trước mượn `crystal` của *Vì sao nước biển mặn*); *Trái Đất quay quanh Mặt Trời một năm* `q1_moon` (q5).
 - **Ảnh khó:** cá hang mù hợp giấy phép (Commons có nhiều ảnh Astyanax mexicanus; tránh ảnh bể có nhãn); cú bay đêm không đèn flash quá gắt; tarsier không bị người cầm (nhiều ảnh du lịch có tay người).
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba):**
   - `explore_light`: ô Học, lựa chọn `q1_light` (hai).

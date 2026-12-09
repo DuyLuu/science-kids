@@ -24,14 +24,17 @@ vi: Em giải thích được san hô xây rạn thế nào.
 > Không dạy: san hô bị hại, tẩy trắng, nước ấm lên (#14 bài 4, Scientist #9; Quyết định 7, kể cả ô Học); phân loại pô-líp (Scientist #8); san hô sinh sản; quang hợp (Quyết định 13: chỉ một câu "tảo dùng ánh nắng làm thức ăn", không chữ "quang hợp").
 
 ## Ý chính
-1.en: Corals are tiny animals called polyps. They live together in huge groups.
-1.vi: San hô là những con vật tí hon gọi là pô-líp. Chúng sống cùng nhau thành đàn rất đông.
-2.en: Each polyp builds a stony skeleton around itself. Skeletons pile up into a reef.
-2.vi: Mỗi pô-líp xây quanh mình một bộ khung cứng như đá. Rất nhiều bộ khung chồng lên nhau thành rạn.
-3.en: A coral reef is home to many animals. Fish, turtles, shrimp and snails live there.
-3.vi: Rạn san hô là nhà của rất nhiều loài vật: cá, rùa, tôm, ốc.
-> Ba ý của SK-066 bài 4, sửa chữ, không đổi ý. Mỗi ý hai câu, câu dài nhất tám từ EN. Đi từ con vật tí hon (pô-líp), tới thứ chúng xây (bộ khung, rạn), tới cả một nơi sống (nhà của nhiều loài).
-> Ý một dùng từ "polyp" (SK-066 cho chọn "polyp" hay "tiny animal"): một từ ngắn, dễ đọc, là tên đúng; VI viết "pô-líp" để máy đọc đúng.
+1.en: A coral is made of many tiny animals. We call each one a polyp.
+1.vi: Mỗi khối san hô gồm rất nhiều con vật tí hon. Ta gọi mỗi con là một pô-líp.
+2.en: Each tiny animal builds a stony skeleton around itself. Skeletons pile up into a reef.
+2.vi: Mỗi con vật tí hon xây quanh mình một bộ khung cứng như đá. Rất nhiều bộ khung chồng lên nhau thành rạn.
+3.en: Many sea animals make their home in a coral reef. Fish, turtles, shrimp and snails live there.
+3.vi: Rất nhiều con vật biển làm nhà trong rạn san hô. Có cá, rùa, tôm và ốc sống ở đó.
+> Ba ý của SK-066 bài 4, giữ ý. Mỗi ý hai câu, mỗi câu ≤ 10 từ EN (đếm tay: 8 · 6 · 9 · 6 · 10 · 7; SK-148 cũng đổi ý hai, ba và câu chính ô Bộ khung, Nhà của nhiều loài để câu đầu ô không mở bằng thuật ngữ mới, `rubric_lead_sentence`; nhãn ô "Stony skeleton" thành "Skeleton" vì máy đếm cả nhãn thành thuật ngữ mới). Đi từ con vật tí hon (pô-líp), tới thứ chúng xây (bộ khung, rạn), tới cả một nơi sống (nhà của nhiều loài).
+> Ý một (SK-148): tả trước ("a coral is made of many tiny animals"), tên sau ("We call each one a polyp"), thay "Corals are tiny animals called polyps" (dạng "X are … called Y", và nói mỗi khối san hô là một con vật tí hon, không đúng). Ý hai, ba giữ chữ. VI viết "pô-líp" để máy đọc đúng.
+> K1–K16 (SK-148, 09/12): trước trượt K3, K8 (ý một "called polyps"), K4 (không so sánh cho "bộ khung chồng thành rạn"), K5 (không trục; ô cuối Nhà của nhiều loài không trả lời gì), K13 (q1, q3, q4, q5), K14 (máy đếm coral, reef, polyp, algae, có thể skeleton), K15 (ô Con vật tí hon, Bộ khung cứng mỗi ô bốn ví dụ, có "thousands", "thousands of years"), K16 ("thousands", "thousands of years" không mốc); sau: 0 trượt (đếm tay), K14 tay = 3 (coral, reef, polyp; `skeleton` đã học ở *Hoá thạch kể chuyện khủng long*; bỏ `algae`).
+> Soát K5 đạt (trục "Who lives on a coral reef?", ô Biển ấm hỏi ở ví dụ ba, ô Nhà của nhiều loài cuối trả lời); K8 đạt (ý một "We call each one a polyp"; ý hai chỉ có "reef" sau lời tả "pile up"; ý ba không thuật ngữ mới); K10 đạt (q1 ↔ ô Con vật tí hon ví dụ ba; q2 ↔ ô Con vật tí hon; q3 ↔ ô Bộ khung cứng; q4 ↔ ô Con vật tí hon, Bộ khung cứng ví dụ hai; q5 ↔ ô Biển ấm; q6 ↔ ô Con vật tí hon ví dụ hai); K13 đạt (mọi `explanation_correct` có "so", "because" hay so sánh viên gạch).
+> Soát vòng 3 (SK-148, 09/12): w3 `explanation_correct` có lý do ("Reefs are warm, so many fish live there."); biên K10 q3 "branching coral", "hard coral" (nhãn lựa chọn, thẻ Chơi): ô Bộ khung cứng ví dụ một nay nói "branching and hard corals have skeletons like stone" (ô vẫn ba ví dụ; `explore` `version` 3 → 4); ghép ý hai [2,3,4] giữ (câu chính ô không đổi, ví dụ không tính). K1–K16 vẫn đạt; K14 không đổi ("branching", "hard" là tính từ thường, không thuật ngữ).
 > [CẦN KIỂM] San hô tạo rạn là động vật; mỗi khối san hô là một tập đoàn gồm rất nhiều pô-líp; pô-líp tiết ra bộ khung đá vôi. Rạn lớn lên chậm, thường vài mi-li-mét tới vài xăng-ti-mét mỗi năm.
 
 ## Khởi động
@@ -55,8 +58,8 @@ image.alt.en: Sea water all around tall rocks at high tide
 image.alt.vi: Nước biển dâng quanh các cột đá lúc triều lên
 hint.en: Think of high tide on a calm day.
 hint.vi: Em nghĩ tới lúc triều lên vào ngày lặng gió nhé.
-explanation_correct.en: The Moon pulls on the sea every day.
-explanation_correct.vi: Ngày nào Mặt Trăng cũng kéo nước biển.
+explanation_correct.en: The Moon pulls the sea, so the tide comes in.
+explanation_correct.vi: Mặt Trăng kéo nước biển, nên thuỷ triều lên.
 explanation_wrong.en: The answer is the Moon. Its pull makes tides.
 explanation_wrong.vi: Đáp án là Mặt Trăng. Mặt Trăng kéo nước làm ra thuỷ triều.
 > Câu nhớ lại ý chính ba bài 3. Ba ảnh chụp, đều đã gặp ở bài 3 (câu q1). Hình câu hỏi là nước triều lên (vật được hỏi), không phải lựa chọn nào.
@@ -128,8 +131,8 @@ image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
 answer: false
 hint.en: Think of a reef in a picture book.
 hint.vi: Em nghĩ tới rạn san hô trong sách tranh nhé.
-explanation_correct.en: Coral reefs are warm and full of fish.
-explanation_correct.vi: Rạn san hô ấm và có rất nhiều cá.
+explanation_correct.en: Reefs are warm, so many fish live there.
+explanation_correct.vi: Rạn san hô ấm, nên có rất nhiều cá sống ở đó.
 explanation_wrong.en: Reefs are warm, and busy with fish.
 explanation_wrong.vi: Rạn san hô ấm áp, đông vui cá.
 feedback_true.en: Reefs grow in warm water, full of life.
@@ -138,6 +141,8 @@ feedback_true.vi: Rạn san hô ở vùng nước ấm, đầy sự sống.
 
 ## Học
 
+> Câu hỏi trục: Who lives on a coral reef? · Ai sống ở rạn san hô?
+> SK-148 (09/12): ô Biển ấm hỏi (ví dụ ba, EN và VI đều là câu hỏi; ví dụ hai hỏi "san hô là cây, là đá hay con vật" cho K10 của q1); ô cuối Nhà của nhiều loài trả lời (cá, rùa, tôm, ốc). Thứ tự ô và ghép ý chính [2,3,4] giữ.
 > Bốn ô: ô đầu nhắc lại Explorer và nói nơi rạn mọc, ba ô sau ứng với ba ý chính:
 > - Biển ấm: nhắc lại Explorer #4 bài 5 (ví dụ một); câu chính là Học gợi ý "san hô cần nước ấm, nông, trong và có nắng"; ví dụ ba là câu duy nhất của bài về tảo (Quyết định 13; nối bài 8); ví dụ bốn là câu hỏi dẫn vào bài và vào câu q6.
 > - Con vật tí hon (ý chính một): ảnh cận cảnh pô-líp xoè xúc tu; ví dụ hai là bằng chứng "san hô bắt thức ăn" (gợi ý câu q1, q6 trỏ vào đây).
@@ -148,7 +153,7 @@ feedback_true.vi: Rạn san hô ở vùng nước ấm, đầy sự sống.
 ### explore
 id: 463295ff-c698-47c2-bb05-41821b0e4905
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -157,20 +162,18 @@ complete_when: all_seen
 label.en: Warm seas
 label.vi: Biển ấm
 color: cham
-sentence.en: Coral reefs grow in warm, shallow, sunny seas.
-sentence.vi: Rạn san hô mọc ở vùng biển ấm, nông và nhiều nắng.
+sentence.en: Some seas are warm, shallow and sunny.
+sentence.vi: Có những vùng biển ấm, nông và nhiều nắng.
 image.brief: [ảnh] Rạn san hô nông nhìn sát mặt nước hoặc ngay dưới mặt nước: nước trong xanh ngọc, nắng chiếu thành vệt, thấy mảng san hô nâu, vàng, tím dưới đáy; ưu tiên NOAA hoặc U.S. Fish and Wildlife Service (phạm vi công cộng); không người, không thuyền, không san hô trắng bệch, không rác, không chữ. Khác ảnh `explore_reef_home` (ảnh đó đông cá, có rùa). Thẻ q2 (hình câu hỏi), lựa chọn `q5_warm` dùng lại. Từ khoá tìm ảnh (EN): shallow coral reef sunlight clear water
 image.alt.en: A sunny reef in clear, shallow water
 image.alt.vi: Rạn san hô trong làn nước nông, trong, đầy nắng
-examples.1.en: reefs are full of colour and fish
-examples.1.vi: rạn san hô đầy màu sắc và rất nhiều cá
-examples.2.en: corals need clear water and sunshine
-examples.2.vi: san hô cần nước trong và ánh nắng
-examples.3.en: tiny algae inside corals use sunlight for food
-examples.3.vi: tảo tí hon sống trong san hô dùng ánh nắng làm thức ăn
-examples.4.en: is coral a plant, a rock or an animal?
-examples.4.vi: san hô là cây, là đá hay là con vật?
-> Ví dụ ba là câu duy nhất về tảo (Quyết định 13): không "photosynthesis", "quang hợp".
+examples.1.en: corals grow best in clear water and sunshine
+examples.1.vi: san hô mọc tốt nhất ở nơi nước trong và nhiều nắng
+examples.2.en: is coral a plant, a rock or an animal?
+examples.2.vi: san hô là cây, là đá hay là con vật?
+examples.3.en: and who lives on a coral reef?
+examples.3.vi: vậy ai sống ở rạn san hô?
+> K14, K15 (SK-148): ba ví dụ. Bỏ "tiny algae inside corals use sunlight for food" (`algae` là từ mới không cần cho ý chính; câu q5 chỉ cần "cần nước trong và ánh nắng") và "reefs are full of colour and fish" (ý Explorer, câu w3 là `prior_knowledge`). Ví dụ ba là câu hỏi trục (K5).
 > [CẦN KIỂM] San hô tạo rạn ở vùng nhiệt đới sống ở nước ấm (khoảng hai mươi tới ba mươi độ), nông (thường dưới năm mươi mét), trong. Ở biển sâu lạnh cũng có san hô sống không cần nắng, nhưng phần lớn không xây rạn đá mà mọc thành bụi, rừng hình cây, quạt (NOAA Fisheries, deep-sea coral habitat; sửa theo tester SK-066 vòng 3); chữ cho trẻ nói về rạn san hô nước ấm, câu q5 hỏi "most likely".
 
 #### group explore_polyp
@@ -188,37 +191,34 @@ examples.2.en: at night, they catch tiny bits of food
 examples.2.vi: ban đêm, chúng bắt những mẩu thức ăn tí hon
 examples.3.en: corals look like plants, but they are animals
 examples.3.vi: san hô trông như cây, nhưng là con vật
-examples.4.en: thousands of polyps live side by side
-examples.4.vi: hàng nghìn pô-líp sống sát bên nhau
-> Ví dụ hai là bằng chứng cho câu q1, q6 (san hô bắt thức ăn như con vật). Ví dụ ba sửa `coral_is_a_plant` ngay ở ô Học.
+> K15, K16 (SK-148): ba ví dụ (bỏ "thousands of polyps live side by side", số "nghìn" không mốc; "nhiều" đã có ở câu chính). Ví dụ hai là bằng chứng cho câu q1, q6 (san hô bắt thức ăn như con vật). Ví dụ ba sửa `coral_is_a_plant` ngay ở ô Học (chữ cho K10 của q1).
 > [CẦN KIỂM] Nhiều loài pô-líp san hô xoè xúc tu bắt sinh vật phù du vào ban đêm; một khối san hô có thể có hàng nghìn tới hàng triệu pô-líp.
 
 #### group explore_skeleton
-label.en: Stony skeleton
-label.vi: Bộ khung cứng
+label.en: Skeleton
+label.vi: Bộ khung
 color: nau_dat
-sentence.en: Each polyp builds a stony skeleton around itself.
-sentence.vi: Mỗi pô-líp xây quanh mình một bộ khung cứng như đá.
+sentence.en: Each tiny animal builds a stony skeleton around itself.
+sentence.vi: Mỗi con vật tí hon xây quanh mình một bộ khung cứng như đá.
 image.brief: [ảnh] Cận cảnh một khối san hô cứng còn sống dưới nước (san hô khối hoặc san hô sao), thấy rõ mặt cứng có rất nhiều ô nhỏ tròn hay sao, mỗi ô là chỗ ở của một pô-líp; màu tự nhiên (nâu, vàng, xanh), **không trắng bệch**; ưu tiên NOAA; không tay người, không chữ. Khác ảnh thẻ `brain_coral_card` (san hô não). Thẻ Chơi `tray_hard_coral`, lựa chọn `q3_hard`, từ `skeleton` dùng lại. Từ khoá tìm ảnh (EN): hard coral close up corallites
 image.alt.en: Hard coral with many tiny cups
 image.alt.vi: San hô cứng có rất nhiều ô nhỏ
-examples.1.en: the skeleton is hard, like stone
-examples.1.vi: bộ khung cứng như đá
-examples.2.en: new polyps build on top of old skeletons
-examples.2.vi: pô-líp mới xây tiếp lên trên bộ khung cũ
+examples.1.en: branching and hard corals have skeletons like stone
+examples.1.vi: san hô nhánh và san hô cứng đều có bộ khung cứng như đá
+examples.2.en: skeletons pile up like bricks into a reef
+examples.2.vi: các bộ khung chồng lên nhau như gạch, thành rạn
 examples.3.en: a reef grows very slowly, year after year
 examples.3.vi: rạn lớn lên rất chậm, năm này qua năm khác
-examples.4.en: the biggest reef took thousands of years to grow
-examples.4.vi: rạn lớn nhất phải mất hàng nghìn năm mới thành
-> Ví dụ ba, bốn là Học gợi ý "rạn lớn lên rất chậm" (so sánh bằng thời gian, không số đo).
+> K4, K15, K16 (SK-148): ba ví dụ; bỏ "new polyps build on top of old skeletons" (gộp vào ví dụ hai) và "the biggest reef took thousands of years to grow" (số "nghìn năm" không mốc, K16). So sánh mới "chồng lên như gạch" cho ý bộ khung thành rạn (ví dụ hai; "reef" đứng sau lời tả). Ví dụ ba là "rạn lớn lên rất chậm" (thời gian, không số đo).
+> [CẦN KIỂM] So sánh bộ khung chồng thành rạn như gạch xếp thành bức tường: chỉ so việc chồng lên nhau; thật ra các pô-líp mới xây trên bộ khung cũ của chính khối san hô, không có "người xếp".
 > [CẦN KIỂM] Phần rạn san hô Great Barrier đang sống hình thành trong khoảng sáu tới tám nghìn năm qua, trên nền những rạn cũ hơn nhiều. San hô khối lớn lên vài mi-li-mét mỗi năm; san hô nhánh có thể vài xăng-ti-mét.
 
 #### group explore_reef_home
 label.en: Busy home
 label.vi: Nhà của nhiều loài
 color: vang_hoe
-sentence.en: A coral reef is home to many sea animals.
-sentence.vi: Rạn san hô là nhà của rất nhiều con vật biển.
+sentence.en: Many sea animals make their home in a coral reef.
+sentence.vi: Rất nhiều con vật biển làm nhà trong rạn san hô.
 image.brief: [ảnh] Một rạn san hô sống động dưới nước: nhiều loài san hô màu sắc, đàn cá nhỏ nhiều màu, một con rùa biển đang bơi qua; ưu tiên NOAA hoặc U.S. Fish and Wildlife Service (phạm vi công cộng); không người, không thợ lặn, không thuyền, không san hô trắng bệch, không rác, không chữ. Hình câu q1, q3 dùng lại. Từ khoá tìm ảnh (EN): coral reef fish sea turtle NOAA
 image.alt.en: A busy reef with fish and a turtle
 image.alt.vi: Rạn san hô đông vui với cá và rùa
@@ -230,7 +230,7 @@ examples.3.en: reefs grow near Australia, the Caribbean and the Red Sea
 examples.3.vi: có rạn san hô ở gần nước Úc, ở biển Ca-ri-bê và Biển Đỏ
 examples.4.en: Vietnam has reefs at Nha Trang and Con Dao
 examples.4.vi: Việt Nam có rạn san hô ở Nha Trang, Côn Đảo
-> Ví dụ Việt Nam đứng cạnh ba nơi khác (G5). Côn Đảo là ví dụ ticket nêu (SK-066 mục B bài 4); không đảo xa bờ nào khác.
+> K5, K15 (SK-148): ô cuối trả lời trục "Who lives on a coral reef?" (ví dụ một, hai: cá, rùa, tôm, ốc). Ví dụ ba (nước Úc, biển Ca-ri-bê, Biển Đỏ) và bốn (Việt Nam) là ví dụ nơi chốn G5, không thêm sự kiện. Côn Đảo là ví dụ ticket nêu (SK-066 mục B bài 4); không đảo xa bờ nào khác.
 > [CẦN KIỂM] Rạn san hô Great Barrier (nước Úc) dài hơn hai nghìn ki-lô-mét, là rạn lớn nhất. Vịnh Nha Trang và Côn Đảo có rạn san hô được bảo vệ (biên tập nhớ, chưa tra nguồn).
 
 ### new_words
@@ -362,16 +362,16 @@ image.alt.en: A busy reef with fish and a turtle
 image.alt.vi: Rạn san hô đông vui với cá và rùa
 hint.en: Think about how corals get their food.
 hint.vi: Em nghĩ xem san hô kiếm thức ăn thế nào nhé.
-explanation_correct.en: Yes! Each coral is made of tiny animals.
-explanation_correct.vi: Đúng rồi! Mỗi khối san hô gồm những con vật tí hon.
+explanation_correct.en: It catches food at night, so it is an animal.
+explanation_correct.vi: San hô bắt thức ăn vào ban đêm, nên nó là con vật.
 explanation_wrong.en: The answer is an animal. Corals catch tiny food.
 explanation_wrong.vi: Đáp án là con vật. San hô biết bắt thức ăn tí hon.
 > DOK 1: nhớ lại ý chính một. Lựa chọn là ảnh của ba loại vật (cỏ biển là cây, pô-líp là con vật, ghềnh đá), như #7 bài 3 câu q1. Ba ảnh chụp, đều đã gặp. Gợi ý trỏ cách nghĩ (kiếm thức ăn), không trỏ ô nào.
 
 #### option q1_plant
 correct: false
-feedback.en: Plants have roots and leaves. Coral has neither.
-feedback.vi: Cây có rễ và lá. San hô thì không có.
+feedback.en: Plants do not catch food. Coral polyps do.
+feedback.vi: Cây không bắt thức ăn. Pô-líp san hô thì có.
 label.en: a plant
 label.vi: một loài cây
 image.brief: Dùng lại hình `tray_seagrass` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): seagrass meadow shallow water sunlight
@@ -414,8 +414,8 @@ hint.en: Think of the close-up photo of coral.
 hint.vi: Em nghĩ tới ảnh chụp cận cảnh san hô nhé.
 explanation_correct.en: Polyps are tiny, but together they build huge reefs.
 explanation_correct.vi: Pô-líp tí hon, nhưng cùng nhau chúng xây nên những rạn rất lớn.
-explanation_wrong.en: One tiny coral animal is called a polyp.
-explanation_wrong.vi: Mỗi con vật tí hon của san hô gọi là pô-líp.
+explanation_wrong.en: Many polyps make a coral. We call each one a polyp.
+explanation_wrong.vi: Nhiều pô-líp làm nên một khối san hô. Ta gọi mỗi con là pô-líp.
 > Câu Từ mới (SK-047): ô trống là từ core `polyp`. Câu không chứa gốc "polyp". Ba thẻ cùng là danh từ số ít, cùng là ảnh chụp một vật (một pô-líp, một vỏ ốc, một viên sỏi), khớp nhãn số ít. Gợi ý trỏ ảnh ô Con vật tí hon (tên ô không phải đáp án).
 
 #### bank q2_shell
@@ -457,8 +457,8 @@ image.alt.en: A busy reef with fish and a turtle
 image.alt.vi: Rạn san hô đông vui với cá và rùa
 hint.en: Think about what a reef is made of.
 hint.vi: Em nghĩ xem rạn san hô được làm từ gì nhé.
-explanation_correct.en: Corals build the reef from their stony skeletons.
-explanation_correct.vi: San hô xây rạn bằng bộ khung cứng của mình.
+explanation_correct.en: Corals build stony skeletons, so they make the reef.
+explanation_correct.vi: San hô xây bộ khung cứng, nên chính chúng làm ra rạn.
 explanation_wrong.en: Only the corals build it. The others live there.
 explanation_wrong.vi: Chỉ san hô xây rạn. Các con khác sống ở đó.
 > DOK 2: phân loại con vật của rạn thành "thợ xây" (ý chính hai) và "người ở" (ý chính ba); khác giỏ Chơi (ở đó xếp theo loại con vật: san hô, cá, con vật khác; ở đây hỏi việc làm: ai xây rạn). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`): san hô nhánh, san hô cứng. Bốn ảnh chụp, đều đã gặp ở thẻ Chơi hoặc ô Học. Hình câu hỏi không phải lựa chọn nào.
@@ -512,8 +512,8 @@ image.alt.vi: Rùa biển bơi trên rạn san hô
 answer: q4_polyp, q4_coral, q4_reef
 hint.en: Think how many polyps each one holds.
 hint.vi: Em nghĩ xem mỗi thứ có bao nhiêu pô-líp nhé.
-explanation_correct.en: Many polyps make a coral; many corals make a reef.
-explanation_correct.vi: Nhiều pô-líp thành một khối san hô, nhiều khối san hô thành rạn.
+explanation_correct.en: Skeletons pile up like bricks, so a reef is biggest.
+explanation_correct.vi: Bộ khung chồng lên như gạch, nên rạn là lớn nhất.
 explanation_wrong.en: A polyp, then a coral, then a whole reef.
 explanation_wrong.vi: Một pô-líp, rồi một khối san hô, rồi cả một rạn.
 > DOK 2: xếp cỡ bằng hiểu biết, không bằng mắt: ba ảnh chụp cùng chiếm gần kín thẻ, nên ảnh không cho thấy cỡ thật (như #7 bài 3 câu q5). Bé dùng ý chính một, hai (pô-líp thành khối, khối chồng lên thành rạn). Ba ảnh gốc không phải hình ghép; cắt thẻ dọc khoảng 0,72:1. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
@@ -549,10 +549,10 @@ prompt.vi: Rạn san hô dễ mọc lên ở đâu nhất?
 image.brief: Dùng lại hình `tray_reef_fish`. Từ khoá tìm ảnh (EN): colorful reef fish around coral NOAA
 image.alt.en: Colourful fish around coral
 image.alt.vi: Những con cá nhiều màu quanh san hô
-hint.en: Think about what the algae inside corals need.
-hint.vi: Em nghĩ xem tảo sống trong san hô cần gì nhé.
-explanation_correct.en: Reef corals grow best in warm, clear, sunny seas.
-explanation_correct.vi: San hô tạo rạn mọc tốt nhất ở biển ấm, trong và nhiều nắng.
+hint.en: Think what corals need to grow.
+hint.vi: Em nghĩ xem san hô cần gì để lớn lên nhé.
+explanation_correct.en: Corals need warm, clear, sunny water, so reefs grow there.
+explanation_correct.vi: San hô cần nước ấm, trong và nhiều nắng, nên rạn mọc ở đó.
 explanation_wrong.en: The answer is the warm, shallow, sunny sea.
 explanation_wrong.vi: Đáp án là vùng biển ấm, nông và nhiều nắng.
 > DOK 2: áp câu chính ô Biển ấm và ví dụ ba (tảo cần ánh nắng) vào việc chọn nơi. "Most likely" vì ở biển sâu lạnh cũng có san hô xây rạn (dòng `[CẦN KIỂM]` ô Biển ấm). Ba ảnh chụp: đáp án là ảnh ô Học, hai bẫy đã gặp ở #6 và bài 2.
@@ -666,19 +666,6 @@ image.alt.en: Close-up of hard coral with many round cups
 image.alt.vi: San hô cứng chụp cận, có nhiều ô tròn nhỏ
 > *Hoá thạch kể chuyện khủng long* có từ `skeleton` nghĩa bộ xương; ở đây dịch "bộ khung" (tên gọi ở `_topic.md`).
 
-### algae
-id: 1df7e3d9-fbb6-4e1f-b59e-55f80e02a237
-tier: extra
-term.en: algae
-term.vi: tảo
-example.en: Tiny algae live inside corals and use sunlight.
-example.vi: Tảo tí hon sống trong san hô và dùng ánh nắng.
-image.brief: Dùng lại hình `tray_green` ở bài `dai-duong/sinh-vat-phu-du`. Từ khoá tìm ảnh (EN): green phytoplankton microscope
-image.alt.en: Tiny green algae, magnified many times
-image.alt.vi: Tảo xanh tí hon, phóng to nhiều lần
-> Đổi hình 23/11 (tester vòng 1 lỗi 14): ảnh rạn san hô cũ không thấy tảo. Ảnh mới là tảo xanh tí hon phóng to của bài 8 (tảo sống tự do, không phải tảo trong san hô); câu ví dụ nói tảo trong san hô vẫn đúng, hình cho bé thấy tảo tí hon trông thế nào.
-> Không "photosynthesis", "quang hợp" (Quyết định 13). Bài 8 nối lại (phù du có loại giống cây tí hon dùng ánh nắng).
-
 ## Thưởng
 
 ### brain_coral_card
@@ -706,6 +693,7 @@ image.alt.vi: Khối san hô não tròn có rãnh ngoằn ngoèo
 - **Dùng lại trong bài:** `explore_warm` (hình câu q2, lựa chọn q5), `explore_polyp` (lựa chọn q1, ảnh giỏ San hô), `explore_skeleton` (thẻ Chơi, lựa chọn q3), `explore_reef_home` (hình câu q1, q3), `tray_branch_coral` (lựa chọn q3, thẻ q4), `q6` (từ `coral`), `tray_reef_fish` (lựa chọn q3, hình câu q5), `tray_turtle` (lựa chọn q3, hình câu q4), `q2_polyp` (thẻ q4, từ `polyp`), `q4_reef` (từ `reef`).
 - **Ảnh mới SK-117 (hai, gỡ lỗi ảnh dùng quá ba chỗ trong bài):** hình câu `q6` (san hô sừng hươu sống, Florida Keys National Marine Sanctuary, NOAA, phạm vi công cộng; từ `coral` dùng lại) thay chỗ `tray_branch_coral` (trước năm chỗ); từ `skeleton` (cận cảnh san hô sao *Montastraea cavernosa*, Ryan McMinds, CC BY 2.0) thay chỗ `explore_skeleton` (trước bốn chỗ).
 - **Bài sau dùng lại:** bài 6 có thể dùng `tray_turtle`; bài 8 có thể dùng `explore_polyp`, `explore_warm`.
+- **SK-148 (09/12, chữ đổi, ảnh giữ):** bỏ khối từ vựng `algae` (K14): khoá ảnh `vocab.algae` bỏ (ảnh trỏ `same_as` tới `tray_green` bài 8; designer grep `same_as` trước khi gỡ, ảnh gốc ở bài 8 giữ). Không ảnh mới. Ô Học: ví dụ ảnh giữ theo ô (không ô nào đổi chủ thể).
 - **Màu:** Học: Biển ấm `cham`, Con vật tí hon `do_son`, Bộ khung cứng `nau_dat`, Nhà của nhiều loài `vang_hoe`. Chơi: giỏ San hô `do_son`, Cá `vang_hoe`, Con vật khác `cham`.
 
 ## Ghi chú cho dev
