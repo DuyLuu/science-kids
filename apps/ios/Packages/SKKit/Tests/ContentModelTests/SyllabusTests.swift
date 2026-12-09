@@ -19,6 +19,58 @@ import Testing
         try Syllabus.decode(from: Data(contentsOf: fileURL))
     }
 
+    /// SK-146: the lessons written in `content/`, read from front matter like `content-cli --all`:
+    /// each folder with a `_topic.md` is a topic, each `NN-slug.md` in it a lesson. A lesson is
+    /// archived when its front matter or its topic's says `archived: true`.
+    struct Written {
+        /// The lesson ids under each topic id not archived, archived lessons left out.
+        var lessons: [UUID: Set<UUID>] = [:]
+        var archived: Set<UUID> = []
+    }
+
+    struct FrontMatterError: Error, CustomStringConvertible {
+        let path: String
+        var description: String { "no `id` in the front matter of \(path)" }
+    }
+
+    static func written() throws -> Written {
+        let fileManager = FileManager.default
+        func children(_ url: URL) -> [URL] {
+            ((try? fileManager.contentsOfDirectory(at: url, includingPropertiesForKeys: nil, options: .skipsHiddenFiles)) ?? [])
+                .sorted { $0.lastPathComponent < $1.lastPathComponent }
+        }
+        var written = Written()
+        for folder in children(fileURL.deletingLastPathComponent()).flatMap(children) {
+            let topicFile = folder.appendingPathComponent("_topic.md")
+            guard fileManager.fileExists(atPath: topicFile.path) else { continue }
+            let topic = try frontMatter(topicFile)
+            for file in children(folder) where file.lastPathComponent.range(of: #"^\d{2}-.+\.md$"#, options: .regularExpression) != nil {
+                let lesson = try frontMatter(file)
+                if topic.archived || lesson.archived {
+                    written.archived.insert(lesson.id)
+                } else {
+                    written.lessons[topic.id, default: []].insert(lesson.id)
+                }
+            }
+        }
+        return written
+    }
+
+    /// `id` and `archived` from the top-level `key: value` lines between the two `---`.
+    static func frontMatter(_ url: URL) throws -> (id: UUID, archived: Bool) {
+        let lines = try String(contentsOf: url, encoding: .utf8).components(separatedBy: .newlines)
+        var fields: [String: String] = [:]
+        if lines.first == "---" {
+            for line in lines.dropFirst() {
+                if line == "---" { break }
+                guard !line.hasPrefix(" "), let colon = line.firstIndex(of: ":") else { continue }
+                fields[String(line[..<colon])] = line[line.index(after: colon)...].trimmingCharacters(in: .whitespaces)
+            }
+        }
+        guard let id = fields["id"].flatMap(UUID.init(uuidString:)) else { throw FrontMatterError(path: url.path) }
+        return (id, fields["archived"] == "true")
+    }
+
     @Test func decodesTheApprovedSyllabus() throws {
         let syllabus = try Self.syllabus()
         #expect(syllabus.schemaVersion == 1)
@@ -76,11 +128,16 @@ import Testing
         #expect(scientist.map(\.oakYear) == [5, nil, nil, nil, 5, 6, nil, 6, 6])
         #expect(scientist.map(\.lessons.count) == [8, 8, 7, 7, 8, 8, 7, 6, 8], "SK-100b: #8 has 8 lessons")
         #expect(scientist.allSatisfy { $0.topicId != nil }, "every Scientist topic points at its _topic.md id")
-        // SK-101: the sample lesson (Scientist #1 lesson 4, *Why do we have seasons?*) is the only
-        // Scientist lesson written; every other slot is still empty.
+        // SK-101: the sample lesson (Scientist #1 lesson 4, *Why do we have seasons?*) keeps its slot.
         let sample = UUID(uuidString: "1ab2572a-882b-4887-aaf0-35ad26c852c4")
         #expect(scientist.first?.lessons.first { $0.number == 4 }?.lessonId == sample, "earth-sun-and-moon lesson 4 is the SK-101 sample")
-        #expect(scientist.flatMap(\.lessons).compactMap(\.lessonId) == [sample].compactMap { $0 }, "only the sample lesson has an id")
+        // SK-146: "only the sample has an id" (SK-101) held until SK-102 (2180eec, 03/12) wrote more;
+        // now each Scientist topic carries the ids of the lessons written in its folder, not archived.
+        let written = try Self.written()
+        for entry in scientist {
+            let inFolder: Set<UUID> = entry.topicId.flatMap { written.lessons[$0] } ?? []
+            #expect(Set(entry.lessons.compactMap(\.lessonId)) == inFolder, "\(entry.key): its ids are the lessons written in content/, archived ones left out")
+        }
         let topic = try #require(syllabus.topics(for: .discoverer).first { $0.key == "rocks-and-soils" })
         let again = try JSONDecoder().decode(Syllabus.TopicEntry.self, from: JSONEncoder().encode(topic))
         #expect(again == topic)
@@ -166,8 +223,6 @@ import Testing
         #expect(rivers.lessons.map(\.lessonId) == riverIds, "every lesson of #10 has its id, in order")
         #expect(rivers.lessons.first { $0.number == 6 }?.title.en == "The water cycle")
         #expect(topics.prefix(10).flatMap(\.lessons).compactMap(\.lessonId).count == 67)
-        #expect(topics.dropFirst(10).allSatisfy { $0.lessons.allSatisfy { $0.lessonId == nil } }, "#11–#14 not written yet")
-        #expect(try Self.syllabus().groups.flatMap(\.topics).flatMap(\.lessons).compactMap(\.lessonId).count == 132, "64 Explorer + 67 Discoverer + the Scientist sample (SK-101)")
         // Ăn uống lành mạnh (topic d3a514ef…, lessons 4b11eb40…, 23603940…) is archived (SK-062).
         let gone = ["d3a514ef-02cd-4386-a358-f01e425a10f8", "4b11eb40-9a47-4e5e-b4b5-bea60264ded3", "23603940-87a2-435b-bf7d-c6c18f79e349"]
             .compactMap { UUID(uuidString: $0) }
@@ -176,6 +231,19 @@ import Testing
         #expect(all.allSatisfy { topic in
             !gone.contains { $0 == topic.topicId } && topic.lessons.allSatisfy { lesson in !gone.contains { $0 == lesson.lessonId } }
         })
+        // SK-146: "#11–#14 not written yet" (SK-068) and 132 ids (SK-101) held until 2180eec (03/12).
+        // The rule now, read from content/ rather than counted: every lesson written and not archived
+        // has its id in a slot of its own topic (Đá và đất too: its archived lessons keep none).
+        let written = try Self.written()
+        let slotted = all.flatMap(\.lessons).compactMap(\.lessonId)
+        #expect(Set(slotted).count == slotted.count, "a lesson id sits in one slot only")
+        #expect(Set(slotted) == Set(written.lessons.values.joined()), "the ids are the lessons written in content/, archived ones left out")
+        #expect(written.archived.isDisjoint(with: slotted), "no archived lesson keeps a slot")
+        for entry in all {
+            guard let topicId = entry.topicId else { continue }
+            let inFolder: Set<UUID> = written.lessons[topicId] ?? []
+            #expect(Set(entry.lessons.compactMap(\.lessonId)) == inFolder, "\(entry.key): its slots carry the lessons written in its folder")
+        }
         // More topics get written over time; a lesson id only ever sits in a topic that has its id.
         #expect(topics.allSatisfy { $0.topicId != nil || $0.lessons.allSatisfy { $0.lessonId == nil } })
     }
