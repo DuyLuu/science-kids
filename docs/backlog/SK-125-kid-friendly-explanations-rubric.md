@@ -1,6 +1,6 @@
 # SK-125 · Giải thích cho trẻ: nguyên tắc "học sinh lớp 5", rubric K1–K16, rà mẫu, bài mẫu trước/sau
 
-Trạng thái: **giai đoạn 1 done `4806a59`** (07/12, Duy "Đúng, sửa hàng loạt") · **giai đoạn 2 in_progress**: bước 0 xong (SK-126 `5320488`, SK-127 `fcefa58`, SK-128 + SK-129 `7dd9a71`), lô 1 xong (SK-130 `87c40a0`, SK-131 `100c039`); lô 2 xong 08/12 (SK-133 `e390a26`, SK-134 `29cedbd`; kèm SK-132 `e91cb76`, SK-135 `503c519`); lô 3 xong 08/12 (SK-136 `703ba65`, SK-137 `802f204`); lô 4 xong 08/12 (SK-138 `8c4d063`, SK-139 `dee6e31`, SK-140 `0fe51ca`; kèm SK-141 `097c02c`, SK-142 `5fe9210`); lô 5 xong 08–09/12 (SK-143 `623ab12`, SK-144 `8c0fe35`; kèm SK-145 `7e917fc`); lô 6 xong 09/12 (SK-147 `1e3a240`, SK-148 `18555ff`; kèm SK-149 `e3537cd`, SK-146 `b792845`); lô 7 xong 09/12 (SK-151 `3c5f095`, SK-152 `7374c3c`; kèm SK-150 `87e3a7b`, SK-153 `1609111`, nợ SK-147 `fd89440`); **113/164 bài** (Scientist 53/67, Discoverer 60/97), Discoverer pilot #1–#6 đã viết lại hết; kế: lô 8 (đề xuất Scientist #6 *Di truyền và thích nghi*, Discoverer #10 *Sông, hồ và vòng tuần hoàn nước*) · Ngày: 2026-12-07 · Sửa: 2026-12-09 · Phụ trách: pm (triết lý, rubric, điều phối), content-editor (rà mẫu, bài mẫu) · Tester: pm nghiệm thu giai đoạn 1 (chỉ tài liệu, không có gì để chạy); tester từ giai đoạn 2
+Trạng thái: **giai đoạn 1 done `4806a59`** (07/12, Duy "Đúng, sửa hàng loạt") · **giai đoạn 2 in_progress**: bước 0 xong (SK-126 `5320488`, SK-127 `fcefa58`, SK-128 + SK-129 `7dd9a71`), lô 1 xong (SK-130 `87c40a0`, SK-131 `100c039`); lô 2 xong 08/12 (SK-133 `e390a26`, SK-134 `29cedbd`; kèm SK-132 `e91cb76`, SK-135 `503c519`); lô 3 xong 08/12 (SK-136 `703ba65`, SK-137 `802f204`); lô 4 xong 08/12 (SK-138 `8c4d063`, SK-139 `dee6e31`, SK-140 `0fe51ca`; kèm SK-141 `097c02c`, SK-142 `5fe9210`); lô 5 xong 08–09/12 (SK-143 `623ab12`, SK-144 `8c0fe35`; kèm SK-145 `7e917fc`); lô 6 xong 09/12 (SK-147 `1e3a240`, SK-148 `18555ff`; kèm SK-149 `e3537cd`, SK-146 `b792845`); lô 7 xong 09/12 (SK-151 `3c5f095`, SK-152 `7374c3c`; kèm SK-150 `87e3a7b`, SK-153 `1609111`, nợ SK-147 `fd89440`); lô 8 xong 10/12 (SK-154 `99593bb`, SK-155 `f48adec`); **126/164 bài** (Scientist 59/67, Discoverer 67/97), Discoverer pilot #1–#6 đã viết lại hết; kế: lô 9 (đề xuất Scientist #9 *Trái Đất đang nóng lên*, Discoverer #11 *Cây sống thế nào?*) · Ngày: 2026-12-07 · Sửa: 2026-12-10 · Phụ trách: pm (triết lý, rubric, điều phối), content-editor (rà mẫu, bài mẫu) · Tester: pm nghiệm thu giai đoạn 1 (chỉ tài liệu, không có gì để chạy); tester từ giai đoạn 2
 Nguồn: Duy 07/12 (nguyên văn dưới); [docs/learning-philosophy.md](../learning-philosophy.md) mục 1.3, 3.2, 3.3, 4, 6; `content/TEMPLATE.md` mục A; `syllabus-progression.md` mục 7, 8; bài `content/scientist/cac-vi-sao-va-vu-tru/01-sao-sinh-ra-va-chet-di.md`.
 
 > Duy 07/12, sau khi đọc bài trên máy thật: "cần review lại tất những bài học, đặc biệt là bên discover vs scientist. t thấy những giải thích, cách dẫn dắt đang khó hiểu? phải đặt vô ngữ cảnh là cho trẻ em, phải update vô philosophy là ngữ cảnh là có giải thích những thứ phức tạp cho học sinh lớp 5. cách dẫn truyện, xây dựng quiz, nội dung được đưa ra phải phù hợp."
@@ -240,6 +240,19 @@ Ticket đã mở (07/12):
   - kiểm chéo thứ tự học của máy đếm với ticket trước khi nhận K14 (SK-153 lộ ra lỗi áp từ SK-128);
   - tách nhỏ vòng cuối (4, 4b) và cho dev A3 chặn trước TTS giữ TTS chỉ chạy một lần;
   - `images fetch` phải nằm trong lệnh pha build khi có ảnh mới, kể cả hình tự vẽ đổi `title`.
+
+### Kết quả lượt 09–10/12 (lô 8)
+| Ticket | Commit | Ghi chú |
+| --- | --- | --- |
+| [SK-154](SK-154-rewrite-scientist-6-inheritance-adaptation.md) Scientist #6 *Di truyền và thích nghi* (6 bài) | `99593bb` | rubric 2 vòng (vòng 2 đạt 6/6), chữ 3 vòng; bài 03 dựng lại; luật nhạy cảm (không ví dụ người, không Lamarck, không "mạnh nhất") đạt; nghiệm thu vòng 1 |
+| [SK-155](SK-155-rewrite-discoverer-10-rivers-lakes-water-cycle.md) Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (7 bài) | `f48adec` | tester chấm 5 bài (05, 07 dựng lại); ý 6 Oak trở lại bài 06; ghép ý 05, 06, 07 → [2, 3, 5]; nghiệm thu vòng 1 |
+
+- **Bài đã sửa: 126 / 164** (Scientist 59/67, Discoverer 67/97). Explorer chưa soi.
+- **K14 máy:** *Di truyền* 2·3·5·5·1·3 → 2·3·3·3·1·3, *Sông hồ* 1·1·1·2·1·1·3; 0 bài vượt trần. Ngoài lô: `vong-doi-va-sinh-san/08` `--unbold group` 5 → 6 (`drought`), pm nhận, nợ A5. Bài Scientist vượt trần 10 → 8, Discoverer 18.
+- **TTS:** EN 527, VI 518 clip mới; **30 clip VI mới còn cờ** (17 / 13, đều `asr`), `cho-duy.md` mục 8. VI 8 821 s + 4 855 s. Sự cố hai `run-vi.sh` chạy trùng, dừng kịp trước khi ghi clip.
+- **Gói:** phẳng `9214f26ca30d` → `56527c6a175e`, tách `8016008f0063` → `11c1b0575cde`; sáu bước exit 0.
+- **iPhone 16** (swap trống 775 MB): 137 test 0 fail, UI 9/9, fit 30/30, gap nhỏ nhất 30,3 pt. **Không nợ simulator.**
+- **Bài học cho lô sau:** tester dán bảng chấm vòng 2 vào Thảo luận; dev A3 ghi rõ chỗ đỏ lần đầu; kiểm `pgrep run-vi.sh` rỗng trước khi chạy TTS VI tách phiên (đề xuất dev thêm khoá). Chi tiết: [progress-2026-12-10.md](../progress-2026-12-10.md).
 
 Lô Discoverer chia lại (pm 07/12): lô đầu của bảng dưới (#1 + #2 + #3) tách thành lô D1 = #1 (SK-131), lô D2 = #2 + #3. Lý do: lượt đầu kiểm cả quy trình (bước 0, pipeline, test) nên giữ lô nhỏ; chủ đề #1 nằm trong bundle đóng sẵn (SK-123) nên sửa sớm.
 

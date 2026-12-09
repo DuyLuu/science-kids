@@ -1,6 +1,6 @@
 # SK-155 · Lô D8 Discoverer: viết lại #10 *Sông, hồ và vòng tuần hoàn nước* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: done (10/12; pm nghiệm thu; commit: phiên chính điền hash) · Ngày: 2026-12-09 · Sửa: 2026-12-10 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–07) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done (10/12; pm nghiệm thu; commit `f48adec`) · Ngày: 2026-12-09 · Sửa: 2026-12-10 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–07) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8; `docs/audit/sk-125-mau-truoc-sau.md` bài 2 (giọng mẫu Discoverer, bài trăng); SK-152 (lô D7: luật soạn, quyết định K14, `version`); SK-148, SK-144 (lô D5–D6); `content/discoverer/song-ho-va-vong-tuan-hoan-nuoc/_topic.md` (Chốt sớm, **Tên gọi thống nhất**, Ranh giới, **Chữ cấm**, An toàn, Quy ước hình, Hình dùng chung, Ghép ý chính, Khởi động, Đáp án Đúng/Sai); SK-068 (soạn gốc chủ đề); SK-150 (máy đếm K14 bản mới).
 
 ## Mục tiêu
@@ -55,7 +55,7 @@ Danh sách từ `_topic.md` mục "Chữ cấm trong chữ bé nghe" (áp cho m�
 - [x] `tts` EN + VI (VI trên đầu ra EN), `build` (phẳng + `--split`), `publish --dry-run`, `check-pack` (phẳng + remote), `check-bundle` exit 0; số clip mới ở Thảo luận; cờ ASR VI vào `docs/cho-duy.md` mục 8. (dev A3 + TTS + build: EN 258 / VI 257 clip mới, VI 4 855 s; 13 clip VI có cờ `asr`, 0 `long_pause`; sáu bước exit 0; gói như SK-154; pm cộng vào `cho-duy.md` mục 8 ngày 10/12.)
 - [x] Test iOS xanh: `KeyPointPicturesTests` (dòng `song-ho-va-vong-tuan-hoan-nuoc/*`), `ContentPackTests`, `InfoPlistTests`, test khác grep được theo slug và khoá chủ đề; iPhone 16 (tắt tiếng SK-113) chơi trọn **một bài** của lô. Swap < 0,5 GB thì ghi nợ. (tester nghiệm thu 10/12: 137 test, 0 fail; `testRiversLesson6CycleToReward` bài 06 tới Thưởng có Tổng kết, `testEveryRiversLessonOpensItsPlay` 7 bài; SK116 Discoverer 4 bảng 0 cắt; swap trống 775 MB.)
 - [x] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9. (pm 10/12: mục "pm nghiệm thu (10/12)" dưới đây; `cho-duy.md` mục 9 dòng "lô 8".)
-- [ ] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-155`, dòng cuối `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. (Chưa: phiên chính commit sau nghiệm thu này rồi điền hash vào dòng Trạng thái.)
+- [x] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-155`, dòng cuối `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. (`f48adec`, 10/12.)
 
 ## Phụ thuộc
 - SK-150 (máy đếm) trước pha A. SK-154 song song; một lần build, một lượt simulator chung.

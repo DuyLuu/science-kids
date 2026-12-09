@@ -1,6 +1,6 @@
 # SK-154 · Lô 8 Scientist: viết lại #6 *Di truyền và thích nghi* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: done (10/12; pm nghiệm thu; commit: phiên chính điền hash) · Ngày: 2026-12-09 · Sửa: 2026-12-10 · Phụ trách: content-editor (E: bài 01–03 + phần chung `_topic.md`; F: bài 04–06) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done (10/12; pm nghiệm thu; commit `99593bb`) · Ngày: 2026-12-09 · Sửa: 2026-12-10 · Phụ trách: content-editor (E: bài 01–03 + phần chung `_topic.md`; F: bài 04–06) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, phân loại 4 bậc, luật ghép câu đầu đoạn cuối 6.2); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8 (SK-127); `docs/audit/sk-125-mau-truoc-sau.md` bài 1 (giọng mẫu Scientist, Duy gật 07/12); SK-151 mục "Luật soạn" và Quyết định đã ghi (lô 7, bài học nặng nhất); SK-143 (lô 5, luật nội dung nhạy cảm); `content/scientist/di-truyen-va-thich-nghi/_topic.md` (Ranh giới, An toàn, Quy ước hình, Thẻ thưởng, Lệch Oak); SK-109 (soạn gốc chủ đề); SK-150 (máy đếm K14 bản mới).
 
 ## Mục tiêu
@@ -59,7 +59,7 @@ Bé Scientist (lớp 4–5) tự đọc 6 bài *Di truyền và thích nghi* là
 - [x] `tts` EN + VI (VI trên đầu ra EN, chạy tách phiên), `build` (phẳng + `--split`), `publish --dry-run`, `check-pack` (phẳng + remote), `check-bundle` exit 0; số clip mới EN/VI ở Thảo luận; clip VI mới có cờ ASR vào `docs/cho-duy.md` mục 8. (dev A3 + TTS + build: EN 269 / VI 261 clip mới, VI 8 821 s; 17 clip VI có cờ `asr`, 0 `long_pause`; sáu bước exit 0; gói phẳng `56527c6a175e`, tách `11c1b0575cde`; pm cộng vào `cho-duy.md` mục 8 ngày 10/12.)
 - [x] Test iOS phụ thuộc chữ bài xanh: `KeyPointPicturesTests` (dòng `di-truyen-va-thich-nghi/*`), `SK109ScientistTopic8UITests`, `ContentPackTests`, `InfoPlistTests` (bộ thẻ `adaptations`), test khác grep được (slug, khoá chủ đề, khoá lựa chọn đổi); iPhone 16 (tắt tiếng SK-113) chơi trọn **một bài** của lô; **đo fit mọi đoạn bật VI** của 6 bài (30 đoạn; thẻ không tràn hàng nút). Swap < 0,5 GB lúc tới lượt thì ghi nợ "chưa chạy simulator" vào ticket và `cho-duy.md`, commit phần nội dung khi tester đạt phần không cần simulator. (tester nghiệm thu 10/12: 137 test, 0 fail, 0 skip; UI 9/9 (SK109 5: bài 1, 3, 6 tới Thưởng; SK117 2; SK116 2); fit 30 đoạn, `DOES NOT FIT` 0, gap nhỏ nhất 30,3 pt; swap trống 775 MB. Ngoài tiêu chí: `swift test` SKKit trên macOS không chạy được do `Package.swift` (có từ trước) → nợ A5, ios-dev.)
 - [x] `[CẦN KIỂM]` mới liệt kê ở Thảo luận, pm cộng vào `docs/cho-duy.md` mục 9. (pm 10/12: mục "pm nghiệm thu (10/12)" dưới đây; `cho-duy.md` mục 9 dòng "lô 8".)
-- [ ] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-154`, dòng cuối `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. (Chưa: phiên chính commit sau nghiệm thu này rồi điền hash vào dòng Trạng thái.)
+- [x] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-154`, dòng cuối `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. (`99593bb`, 10/12.)
 
 ## Phụ thuộc
 - SK-150 (máy đếm) trước pha A của dev; dev đo "số trước" trên bản chép HEAD bằng bản máy mới. SK-155 song song (một lần build, một lượt simulator chung).
