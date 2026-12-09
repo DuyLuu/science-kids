@@ -27,14 +27,18 @@ vi: Em dùng và dựng được một khoá gồm những câu hỏi có hay kh
 > G5: ví dụ chung (bọ cánh cứng, nhện, ếch, thằn lằn, ong, bướm, bọ cạp, lá rụng); không nêu tên nước.
 
 ## Ý chính
-1.en: A classification key uses yes-or-no questions to identify a living thing.
-1.vi: Khoá phân loại dùng những câu hỏi có hay không để nhận ra một sinh vật.
+1.en: A classification key asks yes-or-no questions to name a living thing.
+1.vi: Khoá phân loại hỏi những câu có hay không để gọi tên một sinh vật.
 2.en: Each question splits a group in two, using observable features.
 2.vi: Mỗi câu hỏi chia một nhóm làm hai, dựa vào đặc điểm quan sát được.
 3.en: A good key asks about clear features that do not change.
 3.vi: Khoá tốt hỏi về những đặc điểm rõ ràng, không thay đổi.
 > Từ cụ thể tới trừu tượng: khoá để làm gì → mỗi câu hỏi làm gì → câu hỏi thế nào là tốt. Câu EN mười hai (mười bốn nếu đếm "yes-or-no" là ba), mười, mười một từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points`): ý một ↔ đoạn một (trùng nguyên câu, bỏ `**`); ý hai ↔ đoạn hai (trùng nguyên câu, bỏ `**`); ý ba ↔ đoạn bốn (trùng nguyên câu). Đoạn ba ("Try it with a spider.") không chung từ nào với ý ba; đoạn một chung với ý hai một từ (question).
+> K1–K16 (SK-147, 09/12): bậc sửa tại chỗ. Trước trượt 3 tiêu chí (K5 thiếu trục, K15 đoạn hai quá ngưỡng, câu EN > 12 từ ở đoạn hai, bốn; K14 nhẹ ở câu q3 dùng pollinate, hibernate); sau 0 (tay). K14 = 4 (classification key, identify, split, observable; in đậm + Từ vựng), đúng trần. Thí nghiệm hạt khô giữ nguyên (chỉ đổi chữ ở bước nếu cần). Khoá là cách suy luận (G2): không có "sách tra", "ứng dụng" trong tên bài, Mục tiêu, ý chính.
+> Vòng 4 (SK-147, 09/12): câu đầu đoạn một "use" → "ask" ("You can ask yes-or-no questions to name a living thing.", mười một từ, 55 ký tự, độ dài đoạn không đổi) để có thêm một từ chung với ý một ("asks") nếu máy ghép theo gốc từ; nếu ghép theo chữ nguyên thì vẫn 4 như cũ, không yếu đi. Không đổi ô ghép dự kiến.
+> Vòng 3 (SK-147, 09/12): K8 ý một "A classification key asks yes-or-no questions to name a living thing." (chỉ `classification key` là thuật ngữ; `identify` ra khỏi ý, còn ở đoạn một); ghép ý một ↔ đoạn một: câu đầu đoạn một "You can use yes-or-no questions to name a living thing" chung yes, question, name, living, thing = 5; đoạn bốn chung key, ask = 2 (hơn 3); K11 q4 `instruction` "Pick the question that works." (một đáp án); K13 q2, q3, q6 `explanation_correct` có lý do ("so", "because") thay chép câu đoạn.
+> Soát K5, K8, K10, K13: K5 đạt (trục + câu dẫn + đoạn năm trả lời); K8 đạt (ý chính không "X is called Y"); K10 đạt (mỗi câu có dòng `>` dựa trên đoạn nào); K13 đạt (giải thích đúng có "because", "so" hay so sánh).
+> Ghép ý chính (đếm tay) với **câu đầu** đoạn đọc (dev chạy `validate --key-points`): ý một ↔ đoạn một (trùng nguyên câu, bỏ `**`); ý hai ↔ đoạn hai (trùng nguyên câu, bỏ `**`); ý ba ↔ đoạn bốn (trùng nguyên câu). Đoạn ba ("Try it with a spider.") không chung từ nào với ý ba; đoạn một chung với ý hai một từ (question).
 
 ## Khởi động
 
@@ -147,7 +151,8 @@ feedback_true.vi: Em đếm lại nhé: nhện có bốn đôi chân.
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười hai từ EN (đếm tay 04/12: bốn mươi bốn, bốn mươi sáu, bốn mươi mốt, bốn mươi ba, ba mươi tám; "yes-or-no" tính ba từ), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 217 · 250 · 212 · 235 · 216. VI khoảng 210 · 244 · 215 · 230 · 205; dài nhất đoạn hai khoảng hai trăm năm mươi. Dưới mức soạn 290 / 270.
+> Câu hỏi trục: How can a few questions name any living thing? · Làm sao vài câu hỏi có thể gọi tên một sinh vật bất kỳ?
+> Sửa 09/12 (SK-147, nháp AI): cắt đoạn hai, bốn, năm cho câu EN ≤ 12 từ và ≤ 245 ký tự. Ký tự EN (bỏ `**`, đếm tay): khoảng 217 · 227 · 212 · 222 · 236. VI khoảng 210 · 215 · 215 · 218 · 237 (máy đếm lại). Câu dẫn trục: câu hỏi "Does it have six legs?" (đoạn hai), ví dụ con nhện (đoạn ba), câu dừng nghĩ; đoạn năm trả lời trục ("A few good questions can name any living thing"). Đoạn năm vẫn có đủ năm bước của q2 (list, feature, question, repeat, stop); "measure" bỏ khỏi đoạn hai.
 > Mạch: một con vật lạ dưới khúc gỗ, khoá hỏi từng câu → mỗi câu chia nhóm làm hai bằng đặc điểm quan sát được → chạy thử với con nhện; khoá dùng cho mọi nhóm, cả vi sinh vật → câu hỏi tốt là về đặc điểm không đổi; màu, cỡ là kém → tự dựng khoá; nhiều khoá đều đúng.
 > Dừng lại nghĩ sau đoạn ba: khoá hỏi "Nó có màu xanh không?" về ếch, có tốt không; đoạn bốn trả lời. Không chấm (D6).
 > Từ in đậm: classification key, identify (đoạn một), splits (`split`), observable (đoạn hai). `feature`, `backbone`, `insect`, `spider` là từ core Explorer, không in đậm.
@@ -162,15 +167,15 @@ stop.question.en: A key asks, "Is it green?" to sort frogs. Is that a good quest
 stop.question.vi: Một khoá hỏi "Nó có màu xanh không?" để xếp ếch. Câu hỏi đó có tốt không?
 
 #### paragraph read_p1
-text.en: A **classification key** uses yes-or-no questions to **identify** a living thing. Imagine you spot a small creature under a log. You do not know its name. A key asks one question at a time. Your answers lead you to its name.
-text.vi: Khoá phân loại dùng những câu hỏi có hay không để nhận ra một sinh vật. Thử tưởng tượng em thấy một con vật nhỏ dưới khúc gỗ. Em không biết tên nó. Khoá hỏi từng câu một. Câu trả lời của em dẫn tới tên của nó.
+text.en: You can ask yes-or-no questions to name a living thing. A **classification key** does this. Imagine you spot a small creature under a log. You do not know its name. A key asks one question at a time. Your answers help you **identify** it.
+text.vi: Em có thể hỏi những câu có hay không để gọi tên một sinh vật. Khoá phân loại làm đúng việc đó. Thử tưởng tượng em thấy một con vật nhỏ dưới khúc gỗ. Em không biết tên nó. Khoá hỏi từng câu một. Câu trả lời của em giúp em nhận ra nó.
 image.brief: [ảnh] Một con bọ cánh cứng đen nhỏ bò trên một khúc gỗ mục ẩm ở nền rừng, chụp cận ngoài trời. Commons CC0 hay CC BY (không CC BY-SA), USFWS, NPS; không tay, không người, không chữ, không lọ, không bẫy. Bé chỉ nhìn, không bắt (luật chủ đề). Từ khoá tìm ảnh (EN): ground beetle on rotting log forest floor
 image.alt.en: A small black beetle on a damp, rotting log
 image.alt.vi: Con bọ cánh cứng đen nhỏ trên khúc gỗ mục ẩm
 
 #### paragraph read_p2
-text.en: Each question **splits** a group in two, using **observable** features. Observable features are ones you can see, count or measure, like legs or wings. Does it have six legs? A yes leads one way; a no leads the other. Step by step, the group gets smaller.
-text.vi: Mỗi câu hỏi chia một nhóm làm hai, dựa vào đặc điểm quan sát được. Đặc điểm quan sát được là điều em nhìn, đếm hay đo được, như chân hay cánh. Nó có sáu chân không? Có thì đi một đường; không thì đi đường kia. Từng bước, nhóm nhỏ dần.
+text.en: Each question divides a group in two, using clear features. **Observable** features, like legs or wings, can be seen or counted. Does it have six legs? A yes leads one way; a no leads the other. Step by step, the group **splits** and gets smaller.
+text.vi: Mỗi câu hỏi chia một nhóm làm hai, dựa vào đặc điểm rõ ràng. Đặc điểm quan sát được, như chân hay cánh, là điều em nhìn hay đếm được. Nó có sáu chân không? Có thì đi một đường; không thì đi đường kia. Từng bước, nhóm chia nhỏ dần.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), mẫu `keySplit` khung ngang nền kem: phía trên một nhóm bốn con vật giấy cắt đứng cạnh nhau (con ong, con bướm, con nhện, con giun đất); từ nhóm đó hai dải giấy mảnh rẽ xuống trái và phải; dưới trái là con ong và con bướm, dưới phải là con nhện và con giun. Dải giấy là nhánh, **không mũi tên**, không chữ "yes/no", không số, không dấu hỏi.
 image.alt.en: A group of four animals splitting into two pairs
 image.alt.vi: Nhóm bốn con vật tách thành hai cặp
@@ -207,16 +212,16 @@ image.alt.vi: Một con ếch xanh rất to chiếm gần hết lá súng
 > Ba hình là kết quả, không chấm; đoạn bốn trả lời. Câu hỏi hai câu, chín và sáu từ; lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p4
-text.en: A good key asks about clear features that do not change. Colour and size are poor choices. A young frog is smaller than an adult, and some frogs change colour. Legs, wings and backbones stay the same, so everyone gets the same answer.
-text.vi: Khoá tốt hỏi về những đặc điểm rõ ràng, không thay đổi. Màu sắc và kích thước là lựa chọn kém. Ếch non nhỏ hơn ếch trưởng thành, và có loài ếch đổi màu. Chân, cánh và xương sống thì không đổi, nên ai cũng trả lời giống nhau.
+text.en: A good key asks about clear features that do not change. Colour and size are poor choices. A young frog is smaller than an adult. Some frogs change colour. Legs, wings and backbones stay the same, so everyone agrees.
+text.vi: Khoá tốt hỏi về những đặc điểm rõ ràng, không thay đổi. Màu sắc và kích thước là lựa chọn kém. Ếch non nhỏ hơn ếch trưởng thành. Có loài ếch đổi màu. Chân, cánh và xương sống thì không đổi, nên ai cũng trả lời giống nhau.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), mẫu `threeFrogs` khung ngang nền kem: ba con ếch **cùng loài**, cùng hình dáng, đứng thành hàng trên bờ ao: một ếch non nhỏ màu xanh, một ếch trưởng thành to màu xanh, một ếch trưởng thành to màu nâu xám; cả ba cùng có bốn chân rõ. Không mũi tên, không chữ, không số.
 image.alt.en: Three frogs of one kind: small, big green, big grey
 image.alt.vi: Ba con ếch cùng loài: nhỏ, to xanh, to xám
 > [CẦN KIỂM] Có loài ếch cây đổi màu theo nền, nhiệt độ (ví dụ ếch cây xám *Hyla versicolor*, ếch cây Thái Bình Dương). Nguồn (chưa mở): Encyclopaedia Britannica, "Tree frog"; Smithsonian's National Zoo, "Gray tree frog". Chữ cho trẻ nói "some frogs", không nêu loài. Đoạn này trả lời Dừng lại nghĩ.
 
 #### paragraph read_p5
-text.en: You can build a key yourself. First, list the living things. Find one feature that splits them into two groups. Keep asking new questions until each group holds just one. Different keys can work for the same group.
-text.vi: Em có thể tự dựng một khoá. Trước hết, liệt kê các sinh vật. Tìm một đặc điểm chia chúng thành hai nhóm. Cứ đặt câu hỏi mới tới khi mỗi nhóm chỉ còn một sinh vật. Cùng một nhóm có thể dùng nhiều khoá khác nhau.
+text.en: To build a key, list the living things. Then find one feature that splits them in two. Keep asking new questions until each group holds just one. Different keys can work for the same group. A few good questions can name any living thing.
+text.vi: Để dựng một khoá, em liệt kê các sinh vật. Rồi tìm một đặc điểm chia chúng làm hai. Cứ đặt câu hỏi mới tới khi mỗi nhóm chỉ còn một sinh vật. Cùng một nhóm có thể dùng nhiều khoá khác nhau. Vài câu hỏi tốt có thể gọi tên mọi sinh vật.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), mẫu `leafKey` khung ngang 2:1 nền kem: bốn chiếc lá rụng khác nhau (lá tròn mép trơn, lá dài mép răng cưa, lá xẻ thuỳ, lá hình kim) xếp hai lần: hàng trên chia thành hai cặp theo mép lá, hàng dưới chia thành hai cặp khác theo hình lá; giữa hai cặp mỗi hàng có một khe trống. Không mũi tên, không chữ, không số, không tay. Cắt khung 2:1 để dùng chung cho câu hỏi mở 5:2.
 image.alt.en: Four leaves sorted into pairs in two different ways
 image.alt.vi: Bốn chiếc lá chia cặp theo hai cách khác nhau
@@ -492,8 +497,8 @@ image.alt.vi: Bốn chiếc lá chia cặp theo hai cách khác nhau
 answer: q2_list, q2_feature, q2_question, q2_repeat, q2_done
 hint.en: Think about what you need before you can write any question.
 hint.vi: Em nghĩ xem cần có gì trước khi viết được câu hỏi nào.
-explanation_correct.en: Yes. List, find a feature, ask yes or no, repeat, then stop at one each.
-explanation_correct.vi: Đúng rồi. Liệt kê, tìm đặc điểm, hỏi có hay không, hỏi tiếp, rồi dừng khi mỗi nhóm còn một.
+explanation_correct.en: Yes. Questions need a list and a feature first, so those steps come before asking.
+explanation_correct.vi: Đúng rồi. Muốn hỏi phải có danh sách và đặc điểm trước, nên các bước đó đứng trước.
 explanation_wrong.en: List them, find a feature, write the question, repeat, then stop at one each.
 explanation_wrong.vi: Liệt kê, tìm đặc điểm, viết câu hỏi, hỏi tiếp, rồi dừng khi mỗi nhóm còn một.
 > DOK 2: áp đoạn năm vào một chuỗi bước. Năm thẻ giấy cắt khung `order_item` cùng một nhóm bốn con vật (ong, bướm, nhện, giun, như `read_p2`), mỗi thẻ đổi một chút. Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo. Hình câu hỏi app ẩn. Câu dài nhất mười lăm từ (`explanation_correct`, đếm "yes or no" ba từ).
@@ -536,7 +541,7 @@ image.alt.vi: Bốn con vật, mỗi con đứng riêng ở cuối nhánh
 ### q3
 id: 9a836d61-573e-4505-be2f-1ac3f444d5ff
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -548,11 +553,11 @@ sentence.vi: Mai thấy một con bọ cánh cứng dưới khúc gỗ. Khoá gi
 answers: q3_identify
 hint.en: Think about the new word for finding out what a living thing is.
 hint.vi: Em nghĩ tới từ mới chỉ việc tìm ra một sinh vật là loài gì.
-explanation_correct.en: Yes. A key helps you identify a living thing, one question at a time.
-explanation_correct.vi: Đúng rồi. Khoá giúp em nhận ra một sinh vật, từng câu hỏi một.
+explanation_correct.en: Yes. Each question splits the group, so you can identify the right living thing.
+explanation_correct.vi: Đúng rồi. Mỗi câu hỏi chia nhóm ra, nên em nhận ra được sinh vật đúng.
 explanation_wrong.en: The word is identify. Mai found out what the beetle was with her key.
 explanation_wrong.vi: Từ cần điền là nhận ra. Nhờ khoá, Mai biết con bọ đó là loài gì.
-> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `identify`, đặt vào cảnh mới (Mai và con bọ, chỉ nhìn, không bắt). Câu không chứa gốc "identif". Bốn thẻ động từ nguyên mẫu; ba thẻ sai là từ đã học (`decompose` bài 6; `pollinate` Discoverer *Cây sống thế nào?*; `hibernate` Discoverer). Bốn thẻ giấy cắt mới cùng khung ngang nền kem. Hai câu, bảy và mười từ. Hình câu hỏi app ẩn. Tên VI "bọ chân chạy" (ground beetle) [CẦN KIỂM] thuật ngữ.
+> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `identify`, đặt vào cảnh mới (Mai và con bọ, chỉ nhìn, không bắt). Câu không chứa gốc "identif". Bốn thẻ động từ nguyên mẫu; ba thẻ sai là từ đã học (`decompose` bài 6; `germinate` và `reproduce` Scientist *Vòng đời và sinh sản*; đổi 09/12 thay `pollinate`, `hibernate` của Discoverer; hai thẻ sai nay có hình mới; vòng 2 pm 09/12: `version` tăng 1 → 2 vì lựa chọn đổi). Bốn thẻ giấy cắt mới cùng khung ngang nền kem. Hai câu, bảy và mười từ. Hình câu hỏi app ẩn. Tên VI "bọ chân chạy" (ground beetle) [CẦN KIỂM] thuật ngữ.
 
 #### bank q3_identify
 label.en: identify
@@ -570,23 +575,23 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khung: một chi�
 image.alt.en: A crumbling brown leaf with white mould threads
 image.alt.vi: Lá nâu đang vụn có sợi mốc trắng
 
-#### bank q3_pollinate
-label.en: pollinate
-label.vi: thụ phấn
-feedback.en: Bees pollinate flowers by carrying pollen. Mai is not moving any pollen.
-feedback.vi: Ong thụ phấn cho hoa bằng cách mang phấn. Mai không mang phấn hoa nào.
-image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khung: một con ong đậu trên bông hoa vàng, chân dính phấn. Không mũi tên, không chữ.
-image.alt.en: A bee with pollen on its legs on a flower
-image.alt.vi: Con ong chân dính phấn đậu trên hoa
+#### bank q3_germinate
+label.en: germinate
+label.vi: nảy mầm
+feedback.en: Seeds germinate when they start to grow. Mai is looking at a beetle.
+feedback.vi: Hạt nảy mầm khi bắt đầu lớn lên. Mai đang nhìn một con bọ.
+image.brief: [hình vẽ] HÌNH MỚI (09/12, thay thẻ `pollinate`). Giấy cắt style E, cùng khung ngang nền kem: một hạt đậu nứt vỏ, rễ trắng nhỏ nhú ra và một mầm xanh nhỏ nhô lên. Không mũi tên, không chữ.
+image.alt.en: A bean seed with a white root and green shoot
+image.alt.vi: Hạt đậu có rễ trắng nhỏ và mầm xanh
 
-#### bank q3_hibernate
-label.en: hibernate
-label.vi: ngủ đông
-feedback.en: Hibernating is a long winter sleep. Mai is wide awake, looking closely.
-feedback.vi: Ngủ đông là giấc ngủ dài qua mùa đông. Mai đang thức, nhìn thật kỹ.
-image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khung: một con nhím cuộn tròn ngủ trong ổ lá khô. Không mũi tên, không chữ.
-image.alt.en: A hedgehog curled up asleep in dry leaves
-image.alt.vi: Con nhím cuộn tròn ngủ trong ổ lá khô
+#### bank q3_reproduce
+label.en: reproduce
+label.vi: sinh sản
+feedback.en: Reproduce means make more of itself. Mai is only looking closely.
+feedback.vi: Sinh sản là tạo thêm sinh vật mới. Mai chỉ đang nhìn thật kỹ.
+image.brief: [hình vẽ] HÌNH MỚI (09/12, thay thẻ `hibernate`). Giấy cắt style E, cùng khung ngang nền kem: một con gà mái nâu và ba con gà con vàng đứng cạnh nhau. Không mũi tên, không chữ.
+image.alt.en: A brown hen with three yellow chicks
+image.alt.vi: Gà mái nâu và ba gà con vàng
 
 ### q4
 id: 63d22915-f99a-48e9-8a97-337592b94f3e
@@ -595,8 +600,8 @@ version: 1
 dok: 2
 prompt.en: Which question would split a frog from a lizard?
 prompt.vi: Câu hỏi nào tách được con ếch và con thằn lằn?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+instruction.en: Pick the question that works.
+instruction.vi: Chọn câu hỏi tách được.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung ngang nền kem: một con ếch xanh và một con thằn lằn nâu cùng ngồi trên một hòn đá. Không mũi tên, không chữ.
 image.alt.en: A frog and a lizard sitting on one rock
 image.alt.vi: Con ếch và con thằn lằn ngồi trên cùng hòn đá
@@ -606,7 +611,7 @@ explanation_correct.en: Yes. A lizard has dry, scaly skin; a frog has smooth, da
 explanation_correct.vi: Đúng rồi. Thằn lằn có da khô, có vảy; ếch có da trơn, ẩm.
 explanation_wrong.en: Only one question works: dry, scaly skin. Lizards have it; frogs do not.
 explanation_wrong.vi: Chỉ một câu hỏi tách được: da khô có vảy. Thằn lằn có; ếch thì không.
-> DOK 2: áp đoạn hai, bốn (câu hỏi phải chia nhóm làm hai) vào một cặp mới; nối bài 2 (lưỡng cư và bò sát). `multi_choice` năm lựa chọn, **một** đáp án đúng (giữ `instruction` "Pick all the right answers.", SK-047). Bốn lựa chọn sai: hai con đều có xương sống, đều bốn chân, đều có mắt; màu không rõ (cả hai đều có con xanh). Năm lựa chọn giấy cắt khung tròn nền kem, mỗi lựa chọn làm nổi một bộ phận trên cùng cặp ếch và thằn lằn. Hình câu hỏi app ẩn.
+> DOK 2: áp đoạn hai, bốn (câu hỏi phải chia nhóm làm hai) vào một cặp mới; nối bài 2 (lưỡng cư và bò sát). `multi_choice` năm lựa chọn, **một** đáp án đúng (vòng 3, 09/12: `instruction` đổi từ "Pick all the right answers." thành "Pick the question that works." vì chỉ một đáp án đúng, K11; `format` giữ `multi_choice`, `version` giữ). Bốn lựa chọn sai: hai con đều có xương sống, đều bốn chân, đều có mắt; màu không rõ (cả hai đều có con xanh). Năm lựa chọn giấy cắt khung tròn nền kem, mỗi lựa chọn làm nổi một bộ phận trên cùng cặp ếch và thằn lằn. Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Thằn lằn (bò sát) có da khô phủ vảy sừng; ếch (lưỡng cư) có da trơn, ẩm, không vảy. Nguồn (chưa mở): Encyclopaedia Britannica, "Reptile", "Amphibian"; San Diego Zoo Wildlife Alliance, "Amphibians", "Reptiles".
 
 #### option q4_scales
@@ -738,8 +743,8 @@ image.alt.en: Four different fallen leaves laid out flat
 image.alt.vi: Bốn chiếc lá rụng khác nhau xếp phẳng
 hint.en: Think about the different questions you could ask about the same four leaves.
 hint.vi: Em nghĩ tới những câu hỏi khác nhau em có thể hỏi về cùng bốn chiếc lá.
-explanation_correct.en: Different keys can sort the same group, as long as each question uses clear features.
-explanation_correct.vi: Nhiều khoá khác nhau có thể xếp cùng một nhóm, miễn mỗi câu hỏi dùng đặc điểm rõ ràng.
+explanation_correct.en: Many keys can work, because different clear features can split the same group.
+explanation_correct.vi: Nhiều khoá đều dùng được, vì những đặc điểm rõ ràng khác nhau đều chia được cùng một nhóm.
 explanation_wrong.en: Many keys can work. Each one just needs clear yes-or-no questions.
 explanation_wrong.vi: Nhiều khoá đều dùng được. Mỗi khoá chỉ cần những câu hỏi có hay không rõ ràng.
 feedback_true.en: You could split leaves by edge first, or by shape first. Both keys can work.

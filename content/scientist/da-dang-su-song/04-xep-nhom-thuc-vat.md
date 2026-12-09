@@ -24,14 +24,17 @@ vi: Em xếp được thực vật thành nhóm theo cách chúng tạo ra cây 
 > Ranh giới (G4): Explorer *Cây quanh em* bài 4 dạy bộ phận cây có hoa (`flowering plant` core); Discoverer *Cây sống thế nào?* bài 1 nói rêu không có rễ thật (`moss` core); `fern`, `conifer` đã là core ở chủ đề khác. Không in đậm lại. Phần mới: cây không có hoa, hạt trong nón, bào tử, lá dương xỉ, xếp nhóm theo cách tạo cây mới.
 
 ## Ý chính
-1.en: Scientists sort plants into flowering and non-flowering plants.
-1.vi: Các nhà khoa học chia thực vật thành cây có hoa và cây không có hoa.
+1.en: Scientists sort plants by whether they grow flowers.
+1.vi: Các nhà khoa học xếp thực vật theo việc chúng có ra hoa hay không.
 2.en: Conifers, like pines, make seeds inside cones instead of flowers.
 2.vi: Cây lá kim, như cây thông, tạo hạt trong nón thay cho hoa.
-3.en: Plants are grouped by how they make new plants: with seeds or with spores.
-3.vi: Thực vật được xếp nhóm theo cách chúng tạo cây mới: bằng hạt hay bằng bào tử.
-> Từ cụ thể tới trừu tượng: hai nhóm quen (có hoa, không có hoa) → một nhóm lạ có hạt mà không có hoa (cây lá kim) → luật xếp nhóm chung (hạt hay bào tử). Câu EN tám, mười, mười bốn từ.
-> Ghép ý chính với đoạn đọc: ý một ↔ đoạn một, ý hai ↔ đoạn hai, ý ba ↔ đoạn năm (cả ba trùng nguyên câu đầu đoạn). Đoạn ba, bốn không ghép ý chính.
+3.en: Plants are grouped by how they make new plants.
+3.vi: Thực vật được xếp nhóm theo cách chúng tạo cây mới.
+> Từ cụ thể tới trừu tượng: hai nhóm quen (có hoa, không có hoa) → một nhóm lạ có hạt mà không có hoa (cây lá kim) → luật xếp nhóm chung (cách tạo cây mới: hạt hay bào tử, nói ở đoạn năm). Câu EN tám, mười một, chín từ. Ý một bỏ chữ `non-flowering` và ý ba bỏ vế "seeds or spores" để ý chính ngắn và câu đầu đoạn không có từ in đậm.
+> Ghép ý chính với câu đầu đoạn (đếm tay theo luật key-points): ý một ↔ đoạn một, ý hai ↔ đoạn hai, ý ba ↔ đoạn năm (cả ba trùng nguyên câu đầu đoạn). Câu đầu đoạn bốn chung với ý một chỉ plant, grow = 2, thấp hơn đoạn một (6). Đoạn ba, bốn không ghép ý chính.
+> K1–K16 (SK-147, 09/12): trước khi sửa trượt K5 (thiếu câu hỏi trục và câu hỏi dẫn), K8 (câu đầu đoạn một in đậm `non-flowering`; ý chính một, ba có tên thuật ngữ), K10 (bốn đoạn EN 250–265 ký tự, câu mười bốn từ ở đoạn hai và đoạn năm), K14 tay 5 (`capsule` ở câu q3, `hips` ở q1_rose, `speck`). Bậc: viết lại chữ. Sau sửa: K14 máy 3 (non-flowering, spore, frond; cone, conifer, moss đã gặp ở bài trước), tay 4 (thêm `cone` nếu máy không tính là đã gặp); đạt K1–K16.
+> Vòng 3 (SK-147, 09/12): K10 q2 đổi sang "A cactus makes seeds inside a fruit, so it is a flowering plant." (tiền đề trong câu, luật ở đoạn một; hint, giải thích bỏ quả thanh long), `version` 1 → 2, ảnh giữ; K13 q1, q3 `explanation_correct` thêm lý do "so" thay chép câu đoạn. Chưa sửa (nhẹ): hint q1 "needle-shaped leaves". K14 giữ 3 (tay 4 nếu máy không tính `cone`).
+> Soát K5, K8, K10, K13: K5 có câu hỏi trục + câu hỏi dẫn ở đoạn ba ("Where are a fern's spores?"), đoạn năm trả lời; K8 ba ý chính không dạng gọi tên, câu đầu đoạn không in đậm; K10 đoạn ≤245 ký tự, câu ≤12 từ; K13 giải thích, gợi ý, phản hồi ≤15 từ mỗi câu (đếm tay), không `**` trong `text.vi`.
 
 ## Khởi động
 
@@ -121,7 +124,8 @@ feedback_false.vi: Rêu thấm nước qua khắp cơ thể, không cần rễ t
 
 ## Đọc
 
-> Năm đoạn, hai trăm ba mươi tư từ EN (đếm tay 04/12: bốn mươi ba, năm mươi mốt, bốn mươi sáu, bốn mươi sáu, bốn mươi tám), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 255 · 265 · 250 · 265 · 260. VI khoảng 225 · 230 · 245 · 240 · 260. Dưới mức 290 / 270 (máy đếm lại).
+> Câu hỏi trục: How do scientists sort plants into groups? · Các nhà khoa học xếp thực vật vào nhóm thế nào?
+> Viết lại 09/12 (SK-147). Mỗi câu EN tối đa mười hai từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 241 · 226 · 234 · 217 · 219; VI khoảng 231 · 195 · 227 · 190 · 200. Tất cả dưới 245. Câu hỏi dẫn ở đoạn ba; đoạn năm trả lời câu hỏi trục. Đoạn một bỏ câu "Even grasses…", đoạn hai bỏ câu "Seeds sit under the scales", đoạn bốn bỏ câu "Tiny threads…" để đủ chỗ.
 > Mạch: hai nhóm lớn có hoa, không có hoa → cây lá kim có hạt trong nón, không có hoa → dương xỉ, rêu không có hạt, tạo bào tử → rêu, dương xỉ cần nơi ẩm → luật xếp nhóm: hạt hay bào tử, rồi quả hay nón.
 > Dừng lại nghĩ sau đoạn hai: dương xỉ không hoa, không nón, tạo cây mới bằng cách nào; đoạn ba trả lời. Không chấm (D6).
 > Từ in đậm: non-flowering (đoạn một), cone (đoạn hai), spores, frond (đoạn ba). `flowering plant`, `conifer`, `fern`, `moss` đã là core nơi khác: không in đậm.
@@ -136,26 +140,26 @@ stop.question.en: A fern has no flowers and no cones. How does it make new ferns
 stop.question.vi: Dương xỉ không có hoa, cũng không có nón. Nó tạo cây mới bằng cách nào?
 
 #### paragraph read_p1
-text.en: Scientists sort plants into flowering and **non-flowering** plants. A flowering plant grows flowers, and its flowers make seeds. The seeds grow inside a fruit. A mango tree, a rice plant and a rose are all flowering plants. Even grasses have small, plain flowers.
-text.vi: Các nhà khoa học chia thực vật thành cây có hoa và cây không có hoa. Cây có hoa thì ra hoa, và hoa tạo ra hạt. Hạt lớn lên trong quả. Cây xoài, cây lúa và cây hoa hồng đều là cây có hoa. Cả cỏ cũng có những bông hoa nhỏ, giản dị.
+text.en: Scientists sort plants by whether they grow flowers. A flowering plant grows flowers, and its flowers make seeds. The seeds grow inside a fruit. Mango trees, rice and roses are all flowering plants. Plants without flowers are **non-flowering**.
+text.vi: Các nhà khoa học xếp thực vật theo việc chúng có ra hoa hay không. Cây có hoa thì ra hoa, và hoa tạo ra hạt. Hạt lớn lên trong quả. Cây xoài, cây lúa và cây hoa hồng đều là cây có hoa. Những cây không ra hoa thuộc nhóm không có hoa.
 image.brief: [ảnh] Một cánh đồng hướng dương nở vàng, thấy rõ vài bông to ở gần (Commons CC0, CC BY); khác ảnh hướng dương ở Chơi. Không người, không nhà, không chữ. Từ khoá tìm ảnh (EN): sunflower field big yellow heads
 image.alt.en: Sunflowers with big yellow heads in a field
 image.alt.vi: Những bông hướng dương vàng to trên cánh đồng
-> Bốn mươi ba từ; câu dài nhất mười ba từ. `**non-flowering**` trỏ từ `non_flowering`. Câu cuối chuẩn bị cho ý "có hoa không phải lúc nào cũng to, sặc sỡ" (câu q4 tre).
+> Câu dài nhất mười hai từ (câu hai). `**non-flowering**` trỏ từ `non_flowering`. Lúa là cây có hoa (hoa nhỏ) nên câu q4 về lúa và tre vẫn giải thích được ở phần phản hồi.
 > [CẦN KIỂM] Lúa, cỏ (họ Hoà thảo) là cây có hoa, hoa nhỏ thụ phấn nhờ gió. Nguồn (chưa mở): Royal Botanic Gardens Kew, "Grasses"; Encyclopaedia Britannica, "Grass".
 
 #### paragraph read_p2
-text.en: Conifers, like pines, make seeds inside cones instead of flowers. A **cone** is woody and has many hard scales. Seeds sit under the scales. When the cone dries, the scales open and the seeds fall out. Many pine seeds have a thin wing, so they spin away in the wind.
-text.vi: Cây lá kim, như cây thông, tạo hạt trong nón thay cho hoa. Nón thông cứng như gỗ, có nhiều vảy cứng. Hạt nằm dưới các vảy. Khi nón khô, vảy mở ra và hạt rơi ra ngoài. Nhiều hạt thông có một cánh mỏng, nên chúng xoay tròn bay theo gió.
+text.en: Conifers, like pines, make seeds inside cones instead of flowers. A **cone** is woody and has many hard scales. When the cone dries, the scales open and the seeds fall out. Pine seeds have thin wings and spin away in the wind.
+text.vi: Cây lá kim, như cây thông, tạo hạt trong nón thay cho hoa. Nón thông cứng như gỗ, có nhiều vảy cứng. Khi nón khô, vảy mở ra và hạt rơi ra ngoài. Hạt thông có cánh mỏng, nên xoay tròn bay theo gió.
 image.brief: [ảnh] Một quả nón thông đã khô, vảy mở rộng, còn trên cành có lá kim (Commons CC0, CC BY); khác các ảnh nón ở câu q3 và thẻ thưởng. Không người, không tay, không chữ. Từ khoá tìm ảnh (EN): open pine cone on branch needles
 image.alt.en: An open pine cone on a branch
 image.alt.vi: Một nón thông đã mở vảy trên cành
-> Năm mươi mốt từ; câu dài nhất mười bốn từ (câu năm). Đoạn bác ý sai `every_plant_has_flowers` lần một (cây có hạt mà không có hoa).
+> Câu dài nhất mười hai từ (câu ba). Đoạn bác ý sai `every_plant_has_flowers` lần một (cây có hạt mà không có hoa).
 > [CẦN KIỂM] Cây hạt trần (thông, tùng, bách, linh sam) có noãn, hạt nằm trên vảy nón, không có hoa, không có quả thật; nhiều loài thông có hạt mang cánh phát tán nhờ gió. Nguồn (chưa mở): Encyclopaedia Britannica, "Gymnosperm", "Pine"; Royal Botanic Gardens Kew, "Conifers". Câu "Seeds sit under the scales" là nét chung (thường hai hạt mỗi vảy).
 
 #### think read_think_spores
-label.en: From tiny specks under its leaves
-label.vi: Từ những hạt li ti dưới lá
+label.en: From tiny dots under its leaves
+label.vi: Từ những chấm li ti dưới lá
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung tròn trên nền giấy điệp: một lá dương xỉ lật ngửa, mặt dưới có hai hàng chấm nâu tròn nhỏ. Ba lựa chọn cùng khung, cùng một cây dương xỉ, cùng nền đất rừng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): fern leaf underside brown dots illustration
 image.alt.en: A fern leaf with brown dots underneath
 image.alt.vi: Lá dương xỉ có chấm nâu ở mặt dưới
@@ -176,30 +180,30 @@ image.alt.vi: Một cây dương xỉ đứng một mình trên đất rừng
 > Câu hỏi mười ba từ (hai câu, tám và năm từ); lựa chọn dài nhất sáu từ. Ba hình là kết quả, không chấm; đoạn ba trả lời. Lựa chọn "roots" không sai hẳn (nhiều dương xỉ cũng lan bằng thân rễ) nhưng không phải cách đoạn ba nói; vì không chấm nên giữ.
 
 #### paragraph read_p3
-text.en: Ferns and mosses make no seeds at all. Instead, they make tiny **spores**. A spore is as small as a speck of dust. Look under a fern's leaf, called a **frond**: you may see brown dots. Each dot holds many spores. The wind carries them away to grow.
-text.vi: Dương xỉ và rêu hoàn toàn không tạo hạt. Thay vào đó, chúng tạo ra bào tử li ti. Một bào tử nhỏ như hạt bụi. Em lật mặt dưới lá dương xỉ: có thể thấy những chấm nâu. Mỗi chấm chứa rất nhiều bào tử. Gió mang bào tử bay đi xa để mọc cây mới.
+text.en: Ferns and mosses make no seeds at all. Instead, they make tiny **spores**. Where are a fern's spores? Look under its leaf, called a **frond**: you may see brown dots. Each dot holds many spores, as small as dust. The wind carries them away.
+text.vi: Dương xỉ và rêu không tạo hạt. Thay vào đó, chúng tạo bào tử li ti. Bào tử của dương xỉ nằm ở đâu? Em lật mặt dưới lá dương xỉ: có thể thấy những chấm nâu. Mỗi chấm chứa rất nhiều bào tử, nhỏ như hạt bụi. Gió mang chúng bay đi.
 image.brief: [ảnh] Mặt dưới một lá dương xỉ chụp cận, thấy rõ các hàng chấm nâu tròn (ổ bào tử) dọc hai bên gân (Commons CC0, CC BY). Không người, không tay, không chữ. Từ khoá tìm ảnh (EN): fern frond underside sori close up
 image.alt.en: Brown spore dots under a fern frond
 image.alt.vi: Những chấm bào tử nâu dưới lá dương xỉ
-> Bốn mươi sáu từ; câu dài nhất mười ba từ (câu bốn). `**spores**` trỏ từ `spore` (đuôi -s); `**frond**` trỏ từ `frond`. Đoạn bác ý sai lần hai.
+> Câu dài nhất mười một từ (câu bốn). `**spores**` trỏ từ `spore` (đuôi -s); `**frond**` trỏ từ `frond`. Đoạn bác ý sai lần hai.
 > [CẦN KIỂM] Ổ bào tử (sori) ở mặt dưới lá dương xỉ chứa túi bào tử; bào tử cỡ vài chục micromet, phát tán nhờ gió. Rêu mang bào tử trong nang trên cuống mảnh. Nguồn (chưa mở): Royal Botanic Gardens Kew, "Ferns and lycophytes"; Encyclopaedia Britannica, "Fern". Tên VI cho "frond": "lá dương xỉ" (PM chốt; có tài liệu gọi "lá lược", nghe lạ với trẻ).
 
 #### paragraph read_p4
-text.en: Mosses are small, soft plants that grow in damp, shady places. They have no flowers, no seeds and no real roots. Tiny threads hold them onto rocks and bark. Ferns have roots, stems and fronds, but they need damp places too. Their spores grow best on wet ground.
-text.vi: Rêu là những cây nhỏ, mềm, mọc ở nơi ẩm và râm. Rêu không có hoa, không có hạt và không có rễ thật. Những sợi nhỏ giữ rêu bám vào đá và vỏ cây. Dương xỉ có rễ, thân và lá, nhưng cũng cần nơi ẩm. Bào tử của chúng mọc tốt nhất trên đất ướt.
+text.en: Mosses are small, soft plants that grow in damp, shady places. They have no flowers, no seeds and no real roots. Ferns have roots, stems and fronds, but they need damp places too. Their spores grow best on wet ground.
+text.vi: Rêu là những cây nhỏ, mềm, mọc ở nơi ẩm và râm. Rêu không có hoa, không có hạt và không có rễ thật. Dương xỉ có rễ, thân và lá, nhưng cũng cần nơi ẩm. Bào tử của chúng mọc tốt nhất trên đất ướt.
 image.brief: [ảnh] Một tảng đá phủ rêu xanh dày bên bờ suối trong rừng, ánh sáng dịu (Commons CC0, CC BY); khác ảnh rêu `explore_moss` của Discoverer (ảnh đó là đám rêu nhỏ trên hòn đá) và ảnh rêu ở Chơi. Không người, không chữ. Từ khoá tìm ảnh (EN): moss covered rock by forest stream
 image.alt.en: Thick moss covering a rock by a stream
 image.alt.vi: Rêu dày phủ tảng đá bên suối
-> Bốn mươi sáu từ; câu dài nhất mười một từ. Đoạn bác ý sai lần ba. Đoạn gợi ý cho câu hỏi mở (nơi ẩm) nhưng không nói hết lý do.
+> Câu dài nhất mười hai từ (câu ba). Đoạn bác ý sai lần ba. Đoạn gợi ý cho câu hỏi mở (nơi ẩm) nhưng không nói hết lý do.
 > [CẦN KIỂM] Bào tử dương xỉ nảy mầm thành nguyên tản cần nước để thụ tinh; rêu cũng cần nước cho tinh trùng bơi. Chữ cho trẻ chỉ nói "spores grow best on wet ground". Nguồn (chưa mở): Encyclopaedia Britannica, "Fern: life cycle"; Royal Botanic Gardens Kew, "Mosses".
 
 #### paragraph read_p5
-text.en: Plants are grouped by how they make new plants: with seeds or with spores. Seed plants split again. Flowering plants grow seeds in fruits. Conifers grow seeds in cones. Spore plants include ferns and mosses. So a tall pine with seeds is still not a flowering plant.
-text.vi: Thực vật được xếp nhóm theo cách chúng tạo cây mới: bằng hạt hay bằng bào tử. Cây có hạt lại chia nhóm nữa. Cây có hoa tạo hạt trong quả. Cây lá kim tạo hạt trong nón. Dương xỉ và rêu là cây có bào tử. Vậy cây thông cao có hạt vẫn không phải cây có hoa.
+text.en: Plants are grouped by how they make new plants. Some plants make seeds, and some make spores. Flowering plants and conifers make seeds. Ferns and mosses make spores. So a tall pine with seeds is not a flowering plant.
+text.vi: Thực vật được xếp nhóm theo cách chúng tạo cây mới. Có cây tạo hạt, có cây tạo bào tử. Cây có hoa và cây lá kim đều tạo hạt. Dương xỉ và rêu tạo bào tử. Vậy cây thông cao có hạt không phải cây có hoa.
 image.brief: [ảnh] Một khoảng rừng thông, dưới gốc thông mọc dày dương xỉ xanh (Commons CC0, CC BY, hoặc NPS, USFS phạm vi công cộng). Không người, không đường mòn có biển, không chữ. Từ khoá tìm ảnh (EN): ferns growing under pine trees forest
 image.alt.en: Green ferns growing under tall pine trees
 image.alt.vi: Dương xỉ xanh mọc dưới những cây thông cao
-> Bốn mươi tám từ; câu dài nhất mười bốn từ (câu một). Ảnh có cả nhóm hạt (thông) và nhóm bào tử (dương xỉ) trong một khung.
+> Câu dài nhất mười một từ (câu năm: "So a tall pine with seeds is not a flowering plant" mười một). Ảnh có cả nhóm hạt (thông) và nhóm bào tử (dương xỉ) trong một khung.
 > [CẦN KIỂM] Cách chia này đơn giản hoá (bỏ cây hạt trần khác như tuế, bạch quả; bỏ thạch tùng). Nguồn (chưa mở): Natural History Museum (London), "Plant groups"; Royal Botanic Gardens Kew, "Plant classification".
 
 ### new_words
@@ -302,8 +306,8 @@ image.alt.en: An open pine cone on a branch
 image.alt.vi: Một nón thông đã mở vảy trên cành
 hint.en: Look for the tree with needle-shaped leaves.
 hint.vi: Em tìm cây có lá nhọn như cây kim.
-explanation_correct.en: Yes. A pine is a conifer, and it makes seeds inside cones.
-explanation_correct.vi: Đúng rồi. Cây thông là cây lá kim, nó tạo hạt bên trong nón.
+explanation_correct.en: Yes. A pine has no flowers, so it makes its seeds inside cones.
+explanation_correct.vi: Đúng rồi. Cây thông không có hoa, nên nó tạo hạt bên trong nón.
 explanation_wrong.en: The answer is the pine tree. Conifers make seeds inside cones.
 explanation_wrong.vi: Đáp án là cây thông. Cây lá kim tạo hạt bên trong nón.
 > Bốn ảnh chụp cả cây ngoài trời. Hình câu hỏi là ảnh đoạn hai (nón thông); app ẩn. Hint mười từ (needle-shaped tính hai).
@@ -338,7 +342,7 @@ image.alt.vi: Cây dương xỉ thân gỗ trong rừng ẩm
 
 #### option q1_rose
 correct: false
-feedback.en: A rose has flowers. Its seeds grow inside small fruits called hips.
+feedback.en: A rose has flowers. Its seeds grow inside small fruits.
 feedback.vi: Hoa hồng có hoa. Hạt của nó nằm trong những quả nhỏ.
 label.en: Rose
 label.vi: Hoa hồng
@@ -349,23 +353,24 @@ image.alt.vi: Một bông hồng đỏ giữa lá xanh
 ### q2
 id: d2f20db2-8822-4afb-86b8-9b6b9a67fd88
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: A cactus is a flowering plant.
-prompt.vi: Cây xương rồng là cây có hoa.
+prompt.en: A cactus makes seeds inside a fruit, so it is a flowering plant.
+prompt.vi: Cây xương rồng tạo hạt trong quả, nên nó là cây có hoa.
 image.brief: [ảnh] Một cây xương rồng cột xanh mọc trên đất khô, không có hoa, không có quả (Commons CC0, CC BY, hoặc NPS phạm vi công cộng). Không người, không chậu có chữ, không chữ. Từ khoá tìm ảnh (EN): green cactus desert no flowers
 image.alt.en: A spiny green cactus on dry ground
 image.alt.vi: Cây xương rồng xanh nhiều gai trên đất khô
 answer: true
-hint.en: Think about where a dragon fruit grows.
-hint.vi: Em nghĩ xem quả thanh long mọc trên cây gì.
-explanation_correct.en: Yes. A cactus grows flowers, and its fruits hold seeds.
-explanation_correct.vi: Đúng rồi. Cây xương rồng ra hoa, và quả của nó chứa hạt.
-explanation_wrong.en: It is true. Cactus flowers make fruits with seeds, like dragon fruit.
-explanation_wrong.vi: Câu này đúng. Hoa xương rồng tạo ra quả có hạt, như quả thanh long.
-feedback_false.en: A cactus may not flower every day, but it does grow flowers.
-feedback_false.vi: Xương rồng không ra hoa mọi lúc, nhưng nó có ra hoa.
-> DOK 2: ảnh cố ý không có hoa; bé phải áp luật "tạo hạt trong quả là cây có hoa" (đoạn một, năm) chứ không dựa vào lúc nhìn. Chuẩn bị cho câu q5, q6.
+hint.en: Remember which plants make seeds inside a fruit.
+hint.vi: Em nhớ lại cây nào tạo hạt trong quả.
+explanation_correct.en: Yes. Seeds inside a fruit come from a flower, so the cactus has flowers.
+explanation_correct.vi: Đúng rồi. Hạt trong quả đến từ hoa, nên xương rồng có hoa.
+explanation_wrong.en: It is true. Seeds inside a fruit come from a flower.
+explanation_wrong.vi: Câu này đúng. Hạt trong quả đến từ hoa.
+feedback_false.en: Seeds inside a fruit come from a flower, so the cactus is a flowering plant.
+feedback_false.vi: Hạt trong quả đến từ hoa, nên xương rồng là cây có hoa.
+> DOK 2: ảnh cố ý không có hoa; bé phải áp luật "tạo hạt trong quả là cây có hoa" (đoạn một) chứ không dựa vào lúc nhìn. Chuẩn bị cho câu q5, q6.
+> Vòng 3 (09/12, K10): câu cũ "A cactus is a flowering plant." dựa vào kiến thức xương rồng ra hoa (ngoài bài); nay tiền đề "tạo hạt trong quả" nằm trong câu, bé chỉ áp luật đoạn một. Đổi lời hỏi, đáp án vẫn Đúng: `version` 1 → 2. Gợi ý bỏ quả thanh long (chi tiết mới).
 > [CẦN KIỂM] Xương rồng (họ Cactaceae) là cây có hoa; thanh long là quả của cây xương rồng thuộc chi *Selenicereus*. Nguồn (chưa mở): Encyclopaedia Britannica, "Cactus", "Pitaya".
 
 ### q3
@@ -378,13 +383,13 @@ prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: Brown spore dots under a fern frond
 image.alt.vi: Những chấm bào tử nâu dưới lá dương xỉ
-sentence.en: A moss makes no seeds. Its tiny capsules hold {1}.
-sentence.vi: Rêu không tạo hạt. Những nang nhỏ của rêu chứa {1}.
+sentence.en: A moss makes no seeds. Its tiny pods hold {1}.
+sentence.vi: Rêu không tạo hạt. Những túi nhỏ của rêu chứa {1}.
 answers: q3_spores
 hint.en: Remember what ferns and mosses make instead of seeds.
 hint.vi: Em nhớ lại dương xỉ và rêu tạo ra gì thay cho hạt.
-explanation_correct.en: Yes. A moss makes spores, and the wind carries them away.
-explanation_correct.vi: Đúng rồi. Rêu tạo ra bào tử, và gió mang chúng bay đi.
+explanation_correct.en: Yes. A moss has no seeds, so it makes spores instead.
+explanation_correct.vi: Đúng rồi. Rêu không có hạt, nên nó tạo bào tử thay vào đó.
 explanation_wrong.en: The word is spores. Mosses and ferns make spores, not seeds.
 explanation_wrong.vi: Từ cần điền là bào tử. Rêu và dương xỉ tạo bào tử, không tạo hạt.
 > Câu Từ mới (SK-047), DOK 2: dùng từ core `spore` (số nhiều -s) cho rêu (đoạn ba chỉ cho thấy bào tử ở dương xỉ). Câu không chứa gốc từ. Bốn thẻ danh từ số nhiều, cùng ảnh chụp cận khung thẻ từ 4:3. Hình câu hỏi là ảnh đoạn ba; app ẩn.
@@ -702,6 +707,6 @@ image.alt.vi: Cây thông lông cứng già có thân xoắn
 - **Block và format:** Khởi động `single_choice` (w1, ôn `cay-quanh-em/cay-co-hoa-re-than-la-hoa`), `true_false` (w2, ôn `cay-song-the-nao/re-hut-nuoc`, mượn `explore_moss` bài đó). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `axis` (bốn ô, **không** `fixed`, bốn thẻ, hai nhãn đầu trục, không nền). Không Thí nghiệm. Quiz: `single_choice` ×2, `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, **một** đáp án đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `bristlecone_pine` (common, bộ `variety_of_life`).
 - **Tham chiếu:** `misconception: every_plant_has_flowers` (q6) → `_topic.md`. Mượn hình: w2 → `cay-song-the-nao/re-hut-nuoc` `explore_moss`.
 - **Bold khác dạng từ:** `**non-flowering**` (key `non_flowering`, term.en có gạch nối, như `warm_blooded` bài 2), `**spores**` (đuôi -s).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 43 · 51 · 46 · 46 · 48 = 234; câu Dừng lại nghĩ mười ba; câu hỏi mở 11; câu mẫu 27; ý dài nhất 4. Câu EN dài nhất mười bốn từ (ý chính ba, đoạn hai câu năm, đoạn năm câu một). Mục tiêu mười hai từ.
+- **Số liệu (đếm tay 09/12, SK-147, máy đếm lại):** đoạn EN khoảng 241 · 226 · 234 · 217 · 219 ký tự (dưới 245); câu EN dài nhất trong phần Đọc mười hai từ; câu Dừng lại nghĩ mười ba; câu hỏi mở 11; câu mẫu 27; ý dài nhất 4. Có `> Câu hỏi trục` dưới `## Đọc`. K14 máy 3, tay 4; ảnh mới 0 (q3 đổi chữ "capsules" thành "pods", giữ ảnh nang rêu; `read_think_spores` đổi nhãn "specks" thành "dots"). Mục tiêu mười hai từ.
 - **Giọng đọc:** VI không chữ số; nghe thử "bào tử", "nón", "lá dương xỉ", "cây lá kim", "thông lông cứng", "nang rêu", "thanh long". EN nghe thử "non-flowering", "frond", "spore", "conifer", "bristlecone".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** non-flowering, conifer, cone, spore, frond, moss, fern, capsule, scale, speck, bamboo, cactus, bristlecone.

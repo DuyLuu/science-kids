@@ -316,21 +316,21 @@
       "title": "A crumbling brown leaf with white mould threads",
       "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
     },
-    "q3.q3_pollinate": {
+    "q3.q3_germinate": {
       "own": {
-        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q3.q3_pollinate.jpg",
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q3.q3_germinate.jpg",
         "method": "drawn"
       },
-      "title": "A bee with pollen on its legs on a flower",
-      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+      "title": "A bean seed with a white root and green shoot",
+      "note": "SK-147 (designer 09/12): thay thẻ pollinate. Giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (hàm bank, kind germinate; mảnh germBean của vong-doi-va-sinh-san/kit58.mjs). Vòng 2 (09/12): title khớp alt mới."
     },
-    "q3.q3_hibernate": {
+    "q3.q3_reproduce": {
       "own": {
-        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q3.q3_hibernate.jpg",
+        "file": "content/images/own/da-dang-su-song/khoa-phan-loai.q3.q3_reproduce.jpg",
         "method": "drawn"
       },
-      "title": "A hedgehog curled up asleep in dry leaves",
-      "note": "SK-107 (designer 2, 05/12): giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (mảnh riêng ở kit58.mjs)."
+      "title": "A brown hen with three yellow chicks",
+      "note": "SK-147 (designer 09/12): thay thẻ hibernate. Giấy cắt style E, design/illustrations/da-dang-su-song/bai7.mjs (hàm bank, kind reproduce; gà mái đứng với ba gà con, không ấp trứng)."
     },
     "q4": {
       "own": {

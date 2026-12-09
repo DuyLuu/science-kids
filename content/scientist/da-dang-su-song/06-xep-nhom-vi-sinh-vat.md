@@ -33,7 +33,11 @@ vi: Em xếp được vi sinh vật vào nhóm và giải thích việc chúng l
 3.en: Tiny algae make food from sunlight and give out oxygen.
 3.vi: Tảo tí hon dùng ánh nắng làm ra thức ăn và thải ra khí ô-xi.
 > Từ cụ thể tới trừu tượng: xếp nhóm → việc trong rừng (thấy được: lá mục) → việc khắp hành tinh (ô-xi). Câu EN mười một, mười một, mười từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points`): ý một ↔ đoạn một (trùng nguyên câu); ý hai ↔ đoạn hai (trùng nguyên câu); ý ba ↔ đoạn ba (trùng nguyên câu). Đoạn một chung với ý hai hai từ (bacteria, fungi), ít hơn đoạn hai; đoạn bốn ("Fungi, like mushrooms, are not plants…") chung với ý một một từ (fungi), với ý ba hai từ (make, food), ít hơn đoạn ba.
+> K1–K16 (SK-147, 09/12): bậc sửa tại chỗ + viết lại chữ vài đoạn. Trước trượt 3 tiêu chí (K5 thiếu trục, K15 đoạn một, hai, bốn vượt 245 ký tự, K12 nhẹ); sau 0 (tay). K14 = 4 (algae, decompose, mould, yeast; in đậm + Từ vựng); `nutrient`, `oxygen`, `humus` đã dạy ở Discoverer; `fungus` core bài 01 chủ đề, `bacteria`, `cell` core bài 05. Không dùng "decomposers", "plankton". Ba ý chính không đổi chữ (không có "X is called Y").
+> Vòng 3 (SK-147, 09/12): **luật vi sinh vật:** đoạn năm gộp "gây bệnh" còn một câu ("Only a few kinds live inside a plant or animal and harm it", không còn "illness"), đứng liền sau "Most microorganisms are harmless, and many are helpful", câu cuối vẫn trả lời trục; K13 q1, q2, q4, q6 `explanation_correct` có lý do; q1_bacterium bỏ "smallest and simplest"; q3 giữ quả cam (designer đã giữ ảnh), vocab `mould` thêm "Mould is a fungus" (K10); bỏ "mầm bệnh", "germs", "illness" khỏi ghi chú soạn (dev không đưa vào TTS). Chưa sửa: K11 w2 "Lots of tiny bones", "Many little leaves" và q5_oxygen (lựa chọn lấp chỗ, cần ảnh mới, ghi nợ).
+> Soát K5, K8, K10, K13: K5 đạt (trục ở trên; câu dẫn cuối đoạn một; đoạn năm trả lời); K8 đạt; K10 đạt (mỗi câu có dòng `>` dựa trên đoạn nào); K13 đạt (giải thích đúng có "so", "because" hoặc so sánh).
+> Soát luật vi sinh vật: không virus; không tên bệnh, không cách lây, không vệ sinh, thuốc; "gây bệnh" chỉ một câu ở đoạn năm, liền sau "Most microorganisms are harmless, and many are helpful" (mức sinh học: bên trong cây hay con vật); sữa chua, bột nở là hiện tượng, không công thức; không từ đáng sợ; so sánh "rất nhỏ" không dùng ở bài này; kính hiển vi không là ý chính.
+> Ghép ý chính (đếm tay): ý một ↔ đoạn một, ý hai ↔ đoạn hai, ý ba ↔ đoạn ba (lead trùng nguyên câu). Đoạn một chung với ý hai hai từ (bacteria, fungi), ít hơn đoạn hai; đoạn bốn chung với ý một một từ (fungi), ý ba không còn (câu lead đổi, không còn "make food"); không hoà. Dự kiến `QuizWaveOneTests`: `xep-nhom-vi-sinh-vat` [1, 2, 3] (bảng cũ chưa có dòng này, ios-dev thêm).
 
 ## Khởi động
 
@@ -122,7 +126,8 @@ image.alt.vi: Một chùm lá xanh nhỏ
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười từ EN (đếm tay 04/12: bốn mươi sáu, bốn mươi hai, ba mươi lăm, bốn mươi tám, ba mươi chín), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 271 · 253 · 200 · 259 · 220. VI khoảng 259 · 244 · 210 · 262 · 225; dài nhất đoạn bốn khoảng hai trăm sáu mươi hai. Dưới mức soạn 290 / 270 (đoạn một, bốn sát; máy đếm lại).
+> Câu hỏi trục: What do tiny living things do in nature? · Sinh vật tí hon làm gì trong tự nhiên?
+> Sửa 09/12 (SK-147, nháp AI): cắt đoạn một, hai, bốn cho ≤ 245 ký tự. Ký tự EN (bỏ `**`, đếm tay): khoảng 224 · 221 · 200 · 236 · 220 (đoạn hai rút tiếp 09/12 vòng 5 vì không vừa màn iPhone 16 khi bật VI). VI khoảng 209 · 219 · 210 · 239 · 225 (đếm tay, máy đếm lại). Câu dẫn của trục: cuối đoạn một "What do these groups do in nature?" và câu dừng nghĩ; đoạn năm trả lời trục ("Life on Earth needs them…"). Bỏ câu "Bacteria are the smallest and simplest" (đoạn một) và "and logs" (đoạn hai) cho gọn; ý sai `fungi_are_plants` vẫn ở đoạn bốn.
 > Mạch: ba nhóm và đặc điểm để xếp → vi khuẩn, nấm mốc phân huỷ lá rụng, trả chất dinh dưỡng cho đất → tảo tí hon làm thức ăn, thải ô-xi; sống trong san hô → nấm không phải cây; nấm men thải khí làm bột nở; vi khuẩn biến sữa thành sữa chua → chỉ ít loài gây bệnh, phần lớn vô hại, nhiều loài có ích.
 > Dừng lại nghĩ sau đoạn một: rừng rụng hàng triệu chiếc lá mỗi mùa thu, vì sao không bị vùi lấp; đoạn hai trả lời. Không chấm (D6).
 > Từ in đậm: algae (đoạn một), decompose, mould (đoạn hai), yeast (đoạn bốn). `fungus` là từ core bài 1 (người A, in đậm `**fungi**{fungus}` ở bài 1; `_topic.md` Ranh giới), bài này dùng không in đậm. `bacteria`, `cell` là từ core bài 5; `humus`, `nutrient` core Discoverer *Đá và đất*; `oxygen` core Discoverer *Cây sống thế nào?*: không in đậm.
@@ -137,8 +142,8 @@ stop.question.en: Every autumn, a forest drops millions of leaves. Why is it not
 stop.question.vi: Mỗi mùa thu, khu rừng rụng hàng triệu chiếc lá. Vì sao rừng không bị lá vùi lấp?
 
 #### paragraph read_p1
-text.en: Scientists sort microorganisms into groups: bacteria, tiny fungi and tiny **algae**. They look at features, as with animals and plants. Bacteria are the smallest and simplest. Tiny algae make their own food. Tiny fungi cannot make food; they feed on other things.
-text.vi: Các nhà khoa học xếp vi sinh vật vào nhóm: vi khuẩn, nấm tí hon và tảo tí hon. Họ xem đặc điểm, như khi xếp nhóm con vật và cây. Vi khuẩn nhỏ nhất và đơn giản nhất. Tảo tí hon tự làm ra thức ăn. Nấm tí hon không tự làm thức ăn, mà ăn những thứ khác.
+text.en: Scientists sort microorganisms into groups: bacteria and tiny fungi. A third group is tiny **algae**. Tiny algae make their own food. Tiny fungi cannot; they feed on other things. What do these groups do in nature?
+text.vi: Các nhà khoa học xếp vi sinh vật vào nhóm: vi khuẩn và nấm tí hon. Nhóm thứ ba là tảo tí hon. Tảo tí hon tự làm ra thức ăn. Nấm tí hon thì không, chúng ăn những thứ khác. Các nhóm này làm gì trong tự nhiên?
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), mẫu `microbeGroups` khung ngang nền kem: ba vòng tròn sáng cùng cỡ đặt cạnh nhau, mỗi vòng một nhóm: vòng trái vài vi khuẩn hình que, hình tròn màu cam nhạt; vòng giữa vài tế bào nấm men bầu dục và một nhánh sợi nấm mốc trắng; vòng phải tảo silic tròn vàng nâu và tảo xanh tròn. Không mũi tên, không chữ, không nhãn, không vạch tỉ lệ.
 image.alt.en: Three circles: bacteria, tiny fungi and tiny algae
 image.alt.vi: Ba vòng tròn: vi khuẩn, nấm tí hon và tảo tí hon
@@ -167,8 +172,8 @@ image.alt.vi: Con hươu ăn lá rụng trên nền rừng
 > Ba hình là kết quả, không chấm; đoạn hai trả lời. Câu hỏi hai câu, tám và sáu từ; lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p2
-text.en: Bacteria and fungi **decompose** dead things, returning nutrients to the soil. When a leaf falls, **mould** threads spread through it. Bacteria feed on it too. Slowly, the leaf crumbles into dark humus. Without them, dead leaves and logs would pile up everywhere.
-text.vi: Vi khuẩn và nấm phân huỷ xác sinh vật, trả chất dinh dưỡng về cho đất. Khi một chiếc lá rụng, sợi nấm mốc lan khắp chiếc lá. Vi khuẩn cũng ăn chiếc lá. Dần dần, lá vụn ra thành mùn sẫm màu. Không có chúng, lá rụng và cành gãy sẽ chất đống khắp nơi.
+text.en: Bacteria and fungi break down dead things, returning nutrients to the soil. When a leaf falls, **mould** threads and bacteria spread through it. Then they **decompose** the leaf into humus. Without them, dead leaves would pile up.
+text.vi: Vi khuẩn và nấm làm xác sinh vật mục ra, trả chất dinh dưỡng về cho đất. Khi một chiếc lá rụng, sợi nấm mốc và vi khuẩn lan khắp chiếc lá. Rồi chúng phân huỷ chiếc lá thành mùn. Không có chúng, lá rụng sẽ chất đống.
 image.brief: [ảnh] Cận cảnh lá rụng ẩm trên nền rừng, có mạng sợi nấm trắng mảnh (sợi nấm) lan trên mặt lá, vài lá đã mục thủng lỗ. Commons CC0 hay CC BY (không CC BY-SA), USDA Forest Service; không tay, không người, không chữ, không nấm mũ lớn làm chủ thể. Ảnh phải đúng khoa học: sợi trắng là sợi nấm (mycelium) trên lá, không phải mạng nhện. Khác hình đống lá mục của Discoverer (w1). Từ khoá tìm ảnh (EN): fungal mycelium on decaying leaves forest floor
 image.alt.en: White fungus threads spreading over damp fallen leaves
 image.alt.vi: Sợi nấm trắng lan trên lá rụng ẩm
@@ -183,20 +188,20 @@ image.alt.vi: Nhiều tảo tí hon như thuỷ tinh, phóng to nhiều lần
 > [CẦN KIỂM] (1) Phù du thực vật (tảo đơn bào, vi khuẩn lam) tạo ra khoảng năm mươi phần trăm lượng ô-xi sinh ra trên Trái Đất mỗi năm. (2) Tảo đơn bào (zooxanthellae) sống trong mô san hô, quang hợp và chia đường cho san hô. Nguồn (chưa mở): NOAA Ocean Service, "How much oxygen comes from the ocean?" (trang nói ít nhất một nửa ô-xi trên Trái Đất đến từ đại dương, phần lớn do phù du thực vật); NOAA Ocean Service, "What are zooxanthellae?". Chữ cho trẻ nói "tiny algae" gộp cả vi khuẩn lam (chuyên gia có thể tách: "tiny algae and some bacteria"); người duyệt chốt. Discoverer *Đại dương* bài 4 nhắc tảo trong san hô ở `examples`; ở đây nói rõ hơn một câu.
 
 #### paragraph read_p4
-text.en: Fungi, like mushrooms, are not plants: they cannot make food from sunlight. **Yeast** is a fungus with just one cell. It feeds on sugar and gives out a gas. In bread dough, that gas makes bubbles, so the dough rises. Some bacteria turn milk into yoghurt.
-text.vi: Nấm, như nấm mũ, không phải là cây: nấm không dùng ánh nắng làm ra thức ăn. Nấm men là một loài nấm chỉ có một tế bào. Nấm men ăn đường và thải ra một chất khí. Trong bột bánh mì, khí đó tạo bọt, nên bột nở lên. Có loài vi khuẩn biến sữa thành sữa chua.
+text.en: Fungi, like mushrooms, are not plants. They cannot make food from sunlight. **Yeast** is a fungus with just one cell. It feeds on sugar and gives out a gas. In dough, the gas makes bubbles, so it rises. Some bacteria turn milk into yoghurt.
+text.vi: Nấm, như nấm mũ, không phải là cây. Nấm không dùng ánh nắng làm ra thức ăn. Nấm men là nấm chỉ có một tế bào. Nó ăn đường và thải ra một chất khí. Trong bột bánh mì, khí đó tạo bọt, nên bột nở lên. Có loài vi khuẩn biến sữa thành sữa chua.
 image.brief: [ảnh] Cận cảnh một khối bột bánh mì đã nở phồng tròn, có lẫn vài hạt nam việt quất khô; khung chỉ có khối bột, không thấy bát; không tay, không người, không bao bì men có nhãn, không chữ, không lò. Commons CC0 hay CC BY (không CC BY-SA). Đây là hiện tượng (bột nở vì khí), không phải ảnh nấu ăn. Từ khoá tìm ảnh (EN): risen bread dough close up
 image.alt.en: A puffy ball of risen bread dough
 image.alt.vi: Khối bột bánh mì nở phồng
 > [CẦN KIỂM] (1) Nấm (nấm men, nấm mốc, nấm lớn) không có diệp lục, không quang hợp; nấm được xếp thành giới riêng, gần động vật hơn thực vật. (2) Nấm men ăn đường, thải khí các-bon đi-ô-xít, làm bột bánh mì nở. (3) Vi khuẩn lactic biến đường trong sữa thành a-xít, làm sữa đặc lại thành sữa chua. Nguồn (chưa mở): Encyclopaedia Britannica, "Fungus", "Yeast", "Yogurt"; Microbiology Society, "Microbes and food". Chữ cho trẻ nói "a gas", không nói tên khí; không nói "a-xít". Đoạn này bác ý sai `fungi_are_plants` (câu q3).
 
 #### paragraph read_p5
-text.en: Only a few kinds of microorganisms cause illness. They multiply inside a plant or animal and harm it. Most microorganisms are harmless, and many are helpful. Life on Earth needs them to recycle dead things and make oxygen.
-text.vi: Chỉ có ít loài vi sinh vật gây bệnh. Chúng sinh sôi bên trong cây hay con vật và làm hại sinh vật đó. Phần lớn vi sinh vật vô hại, và nhiều loài có ích. Sự sống trên Trái Đất cần chúng để tái chế xác sinh vật và làm ra khí ô-xi.
+text.en: Most microorganisms are harmless, and many are helpful. Only a few kinds live inside a plant or animal and harm it. Life on Earth needs microorganisms to recycle dead things and make oxygen.
+text.vi: Phần lớn vi sinh vật vô hại, và nhiều loài có ích. Chỉ có ít loài sống bên trong cây hay con vật và làm hại sinh vật đó. Sự sống trên Trái Đất cần vi sinh vật để tái chế xác sinh vật và làm ra khí ô-xi.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), mẫu `manyHelpers` khung ngang nền kem: một cây xanh, một con bò và một con chim đứng trên dải cỏ; quanh rễ cây, trong đất và trong không khí có rất nhiều chấm vi sinh vật nhỏ màu cam, vàng, xanh nhạt (vô hại); không có sinh vật ốm, không lá héo, không con vật nằm. Không mũi tên, không chữ, không số.
 image.alt.en: A tree, a cow and a bird among microbes
 image.alt.vi: Cây, con bò và con chim giữa nhiều vi sinh vật tí hon
-> [CẦN KIỂM] Phần lớn vi sinh vật vô hại hay có ích; chỉ một phần rất nhỏ gây bệnh cho người, con vật, cây (mầm bệnh). Nguồn (chưa mở): Microbiology Society, "Microbes and disease" và "Microbes and the environment"; American Society for Microbiology, "Microbes are everywhere". Chữ cho trẻ giữ **mức sinh học** (`_topic.md` Lộ trình): không ví dụ bệnh người, không cách phòng, không rửa tay, không thuốc. Đoạn này bác ý sai `all_microbes_harmful` (câu q6).
+> [CẦN KIỂM] Phần lớn vi sinh vật vô hại hay có ích; chỉ một phần rất nhỏ sống trong sinh vật khác và làm hại nó. Vòng 3 (09/12): đoạn năm chỉ còn **một** câu về loài làm hại ("Only a few kinds live inside a plant or animal and harm it"), đứng liền sau "Most… harmless, and many… helpful"; bỏ chữ "illness". Nguồn (chưa mở): Microbiology Society, "Microbes and disease" và "Microbes and the environment"; American Society for Microbiology, "Microbes are everywhere". Chữ cho trẻ giữ **mức sinh học** (`_topic.md` Lộ trình): không ví dụ bệnh người, không cách phòng, không rửa tay, không thuốc. Đoạn này bác ý sai `all_microbes_harmful` (câu q6).
 
 ### new_words
 id: a6e99db3-45cd-412c-9abe-6c445fae9d34
@@ -306,8 +311,8 @@ image.alt.en: Three circles: bacteria, tiny fungi and tiny algae
 image.alt.vi: Ba vòng tròn: vi khuẩn, nấm tí hon và tảo tí hon
 hint.en: Think about which of these belongs in the same group as mushrooms.
 hint.vi: Em nghĩ xem sinh vật nào cùng nhóm với nấm mũ.
-explanation_correct.en: Yes. Yeast is a fungus with just one cell.
-explanation_correct.vi: Đúng rồi. Nấm men là một loài nấm chỉ có một tế bào.
+explanation_correct.en: Yes. Yeast cannot make food from sunlight, so it is a fungus, not an alga.
+explanation_correct.vi: Đúng rồi. Nấm men không tự làm thức ăn từ ánh nắng, nên là nấm, không phải tảo.
 explanation_wrong.en: The answer is yeast. It is a one-celled fungus that feeds on sugar.
 explanation_wrong.vi: Đáp án là nấm men. Đó là loài nấm một tế bào, ăn đường.
 > Bốn lựa chọn giấy cắt khung tròn nền kem, cùng vòng tròn sáng như thẻ Chơi bài 5 (mẫu `microbeDisc`), nhưng là hình mới (không dùng lại thẻ bài 5). Hình câu hỏi app ẩn.
@@ -332,8 +337,8 @@ image.alt.vi: Một chuỗi tảo xanh tròn
 
 #### option q1_bacterium
 correct: false
-feedback.en: A bacterium is in its own group: the smallest and simplest cells.
-feedback.vi: Vi khuẩn thuộc nhóm riêng: những tế bào nhỏ nhất, đơn giản nhất.
+feedback.en: A bacterium is in its own group, separate from fungi and algae.
+feedback.vi: Vi khuẩn thuộc nhóm riêng, tách khỏi nấm và tảo.
 label.en: Bacterium
 label.vi: Vi khuẩn
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khung tròn: vài vi khuẩn hình xoắn màu cam nhạt (khác hình que của bài 5). Không mũi tên, không chữ.
@@ -365,8 +370,8 @@ sentence.vi: Một khúc gỗ đổ nằm trong rừng nhiều năm. Nấm và v
 answers: q2_decompose
 hint.en: Think about the new word for breaking dead things down.
 hint.vi: Em nghĩ tới từ mới chỉ việc làm xác sinh vật vụn ra.
-explanation_correct.en: Yes. Fungi and bacteria decompose dead wood, returning nutrients to the soil.
-explanation_correct.vi: Đúng rồi. Nấm và vi khuẩn phân huỷ gỗ mục, trả chất dinh dưỡng về đất.
+explanation_correct.en: Yes. Fungi and bacteria decompose the log, so it slowly turns to crumbs.
+explanation_correct.vi: Đúng rồi. Nấm và vi khuẩn phân huỷ khúc gỗ, nên nó dần vụn ra.
 explanation_wrong.en: The word is decompose. Fungi and bacteria break the log down slowly.
 explanation_wrong.vi: Từ cần điền là phân huỷ. Nấm và vi khuẩn làm khúc gỗ vụn ra dần dần.
 > Câu Từ mới (SK-047), DOK 2: ô trống là từ core `decompose`, đặt vào vật mới (khúc gỗ đổ). Câu không chứa gốc "decompos". Bốn thẻ động từ nguyên mẫu; ba thẻ sai là từ đã học (`germinate` Scientist *Vòng đời và sinh sản*; `evaporate`, `migrate` Discoverer). Bốn thẻ giấy cắt mới cùng khung ngang nền kem. Hai câu, chín và mười ba từ. Hình câu hỏi app ẩn.
@@ -427,6 +432,7 @@ explanation_wrong.vi: Câu này sai. Nấm mốc là một loại nấm, nó ăn
 feedback_true.en: Being green does not make it a plant. Mould cannot make food from sunlight.
 feedback_true.vi: Có màu xanh không có nghĩa là cây. Nấm mốc không tự làm thức ăn từ ánh nắng.
 > DOK 2: áp đặc điểm nhóm (đoạn một, bốn) vào một vật quen mà màu dễ gây nhầm. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn). Ý sai `fungi_are_plants` (ứng viên "nấm là cây" ở `_topic.md`). Không nói ăn hay không ăn quả mốc (không thành bài vệ sinh thực phẩm).
+> Vòng 3 (09/12): giữ cảnh quả cam rụng theo kết luận designer vòng 2 (ảnh Commons CC0, khung chỉ có quả cam, không bếp, không đĩa; không phải thức ăn để lâu trong nhà), nên chữ q3 không đổi. Vocab `mould` thêm "Mould is a fungus" (K10) và bỏ "fruit" khỏi ví dụ.
 > [CẦN KIỂM] Mốc xanh trên cam, chanh thường là *Penicillium*; màu xanh do bào tử, không phải diệp lục. Nguồn (chưa mở): Encyclopaedia Britannica, "Penicillium"; Microbiology Society, "Fungi".
 
 ### q4
@@ -443,8 +449,8 @@ image.alt.en: A tree, a cow and a bird among microbes
 image.alt.vi: Cây, con bò và con chim giữa nhiều vi sinh vật tí hon
 hint.en: Think about the jobs of each group: bacteria, fungi and algae.
 hint.vi: Em nghĩ tới việc của từng nhóm: vi khuẩn, nấm và tảo.
-explanation_correct.en: Yes. They break down dead leaves, give out oxygen and turn milk into yoghurt.
-explanation_correct.vi: Đúng rồi. Chúng phân huỷ lá rụng, thải ra ô-xi và biến sữa thành sữa chua.
+explanation_correct.en: Yes. Each group does its own job, so microorganisms do many useful jobs.
+explanation_correct.vi: Đúng rồi. Mỗi nhóm có việc riêng, nên vi sinh vật làm được nhiều việc có ích.
 explanation_wrong.en: Three are right: breaking down leaves, giving out oxygen, and making yoghurt.
 explanation_wrong.vi: Có ba điều đúng: phân huỷ lá, thải ra ô-xi và làm sữa chua.
 > DOK 2: gom đoạn hai, ba, bốn. `multi_choice` năm lựa chọn, **ba** đáp án đúng, mỗi đáp án đúng một nhóm việc khác nhau và một cảnh khác nhau (lá trên nền rừng; biển; cốc sữa chua). Hai lựa chọn sai: làm biển mặn (muối từ đá, Discoverer *Đại dương* bài 2), làm lá cây xanh (lá tự có màu xanh). Năm lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
@@ -506,11 +512,11 @@ image.alt.en: A small forest with a thin layer of leaves
 image.alt.vi: Khu rừng nhỏ có lớp lá rụng mỏng
 hint.en: Think about what happens to a fallen leaf, step by step.
 hint.vi: Em nghĩ xem một chiếc lá rụng sẽ ra sao, từng bước một.
-explanation_correct.en: Yes. Without decomposers, leaves pile up and roots find fewer nutrients.
-explanation_correct.vi: Đúng rồi. Không có sinh vật phân huỷ, lá chất đống và rễ cây thiếu chất dinh dưỡng.
+explanation_correct.en: Yes. Without them, leaves pile up and roots find fewer nutrients.
+explanation_correct.vi: Đúng rồi. Không có chúng, lá chất đống và rễ cây thiếu chất dinh dưỡng.
 explanation_wrong.en: Dead leaves would pile up, and the soil would slowly lose its nutrients.
 explanation_wrong.vi: Lá rụng sẽ chất đống, và đất dần mất chất dinh dưỡng.
-> DOK 3 "điều gì sẽ xảy ra nếu…": suy luận ngược từ đoạn hai và vòng ở Chơi (hai mắt xích: lá không phân huỷ → đất không được bù chất dinh dưỡng). "decomposers" ở `explanation_correct` là từ đọc thêm, nghĩa đã rõ từ câu. Ba lựa chọn sai: cây lớn nhanh hơn (ngược), mất hết ô-xi ngay (ô-xi đến từ tảo và cây, không từ vi khuẩn, nấm của rừng), không gì thay đổi (ý sai "nhỏ quá nên không quan trọng"). Câu hỏi hai câu, mười một và bốn từ. Bốn lựa chọn giấy cắt khung dọc 4:5 cùng khu rừng ba cây. Hình câu hỏi app ẩn.
+> DOK 3 "điều gì sẽ xảy ra nếu…": suy luận ngược từ đoạn hai và vòng ở Chơi (hai mắt xích: lá không phân huỷ → đất không được bù chất dinh dưỡng). Sửa 09/12: bỏ "decomposers" khỏi chữ trẻ đọc (K14). Ba lựa chọn sai: cây lớn nhanh hơn (ngược), mất hết ô-xi ngay (ô-xi đến từ tảo và cây, không từ vi khuẩn, nấm của rừng), không gì thay đổi (ý sai "nhỏ quá nên không quan trọng"). Câu hỏi hai câu, mười một và bốn từ. Bốn lựa chọn giấy cắt khung dọc 4:5 cùng khu rừng ba cây. Hình câu hỏi app ẩn.
 
 #### option q5_pile
 correct: true
@@ -522,8 +528,8 @@ image.alt.vi: Lá chất cao quanh những cây nhạt, thưa lá
 
 #### option q5_faster
 correct: false
-feedback.en: Trees need nutrients from rotted leaves. Without decomposers, those nutrients stay locked in.
-feedback.vi: Cây cần chất dinh dưỡng từ lá mục. Không có sinh vật phân huỷ, chất ấy bị giữ lại trong lá.
+feedback.en: Trees need nutrients from rotted leaves. Without bacteria and fungi, those nutrients stay locked in.
+feedback.vi: Cây cần chất dinh dưỡng từ lá mục. Không có vi khuẩn và nấm, chất ấy bị giữ lại trong lá.
 label.en: Trees grow faster with no one to share food
 label.vi: Cây lớn nhanh hơn vì không ai tranh thức ăn
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khu rừng: ba cây cao vọt, tán xanh rậm, nền rừng sạch lá. Không mũi tên, không chữ.
@@ -560,8 +566,8 @@ prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: All microorganisms are germs that make living things ill.
-statement.vi: Vi sinh vật nào cũng là mầm bệnh làm sinh vật bị ốm.
+statement.en: Every microorganism harms the living things around it.
+statement.vi: Vi sinh vật nào cũng làm hại những sinh vật quanh nó.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
@@ -573,13 +579,13 @@ image.alt.en: A bowl of thick white yoghurt on a table
 image.alt.vi: Bát sữa chua trắng đặc trên bàn
 hint.en: Think about what turns milk into yoghurt, and what clears away fallen leaves.
 hint.vi: Em nghĩ xem điều gì biến sữa thành sữa chua, và điều gì dọn sạch lá rụng.
-explanation_correct.en: Only a few microorganisms cause illness. Most are harmless, and many are helpful.
-explanation_correct.vi: Chỉ ít loài vi sinh vật gây bệnh. Phần lớn vô hại, và nhiều loài có ích.
+explanation_correct.en: Not all. Algae give out oxygen and bacteria make yoghurt, so many are helpful.
+explanation_correct.vi: Không phải tất cả. Tảo thải ra ô-xi và vi khuẩn làm sữa chua, nên nhiều loài có ích.
 explanation_wrong.en: Most microorganisms are harmless. Many recycle dead things, make oxygen or make yoghurt.
 explanation_wrong.vi: Phần lớn vi sinh vật vô hại. Nhiều loài tái chế xác sinh vật, làm ra ô-xi hay làm sữa chua.
-feedback_true.en: Bacteria make yoghurt and algae make oxygen. Those microorganisms are not germs.
-feedback_true.vi: Vi khuẩn làm ra sữa chua và tảo làm ra ô-xi. Những vi sinh vật đó không phải mầm bệnh.
-> DOK 3: bắt lỗi lời Na (ý sai `all_microbes_harmful`: nghe "vi khuẩn" là nghĩ tới bệnh). Gợi ý trỏ hai việc có ích, không trỏ câu đầu đoạn năm. `explanation_correct` đứng một mình (thẻ ôn), hai câu, bảy và sáu từ. Lời Na chín từ; "germs" là từ quen, không là từ mới. Câu giữ mức sinh học (không ví dụ bệnh, không cách phòng).
+feedback_true.en: Bacteria make yoghurt and algae make oxygen. They do no harm.
+feedback_true.vi: Vi khuẩn làm ra sữa chua và tảo làm ra ô-xi. Chúng không làm hại ai.
+> DOK 3: bắt lỗi lời Na (ý sai `all_microbes_harmful`: nghe "vi khuẩn" là nghĩ tới bệnh). Gợi ý trỏ hai việc có ích, không trỏ câu đầu đoạn năm. `explanation_correct` đứng một mình (thẻ ôn), hai câu, bảy và sáu từ. Sửa 09/12: bỏ "germs", "ill", "ốm", "mầm bệnh" khỏi lời Na và giải thích (luật vi sinh vật: "gây bệnh" tối đa một câu, ở đoạn năm); `version` không đổi (đáp án Sai, nghĩa giữ).
 
 ## Câu hỏi mở
 
@@ -645,8 +651,8 @@ id: d79929e8-bf8b-45e3-8844-6f2bf3442a94
 tier: core
 term.en: mould
 term.vi: nấm mốc
-example.en: Mould grows as fuzzy threads on old leaves and fruit.
-example.vi: Nấm mốc mọc thành sợi xù trên lá cũ và quả rụng.
+example.en: Mould is a fungus. It grows as fuzzy threads on old leaves.
+example.vi: Nấm mốc là một loại nấm. Nó mọc thành sợi xù trên lá cũ.
 image.brief: Dùng lại hình `arrange_decompose`.
 image.alt.en: A brown leaf with white mould threads and holes
 image.alt.vi: Lá nâu có sợi mốc trắng và lỗ thủng
@@ -714,5 +720,5 @@ image.alt.vi: Mảng địa y xanh xám mép lượn sóng trên vỏ cây
 - **Recall và ảnh mượn:** w1 trỏ `da-va-dat/the-nao-la-dat-tot`, hình mượn `tray_rotting_leaves` ở `da-va-dat/dat-gom-nhung-gi`; w2 trỏ bài 5 và mượn `read_p2` bài 5 (chạy `ids` bài 5 trước bài 6).
 - **Tham chiếu:** `misconception: fungi_are_plants` (q3), `all_microbes_harmful` (q6) → `_topic.md` (đề xuất).
 - **Số từ (đếm tay, máy đếm lại):** năm đoạn 46 · 42 · 35 · 48 · 39 = 210; câu Dừng lại nghĩ mười bốn (hai câu); câu hỏi mở 12; câu mẫu 32. Câu EN dài nhất mười lăm từ (`feedback` của `arrange_decompose` và `q5_oxygen`); còn lại tối đa mười bốn.
-- **Giọng đọc:** VI không chữ số; nghe thử "nấm men", "nấm mốc", "nấm mũ", "phân huỷ", "tảo tí hon", "khí ô-xi", "mùn", "sữa chua", "địa y", "mầm bệnh". EN nghe thử "fungi", "fungus", "algae", "mould", "yeast", "decompose", "lichen", "yoghurt".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** fungi, fungus, algae, decompose, decomposers, mould, yeast, nutrients, humus, crumbles, logs, oxygen, corals, mushrooms, dough, yoghurt, illness, harmless, recycle, germs, moss, evaporate, germinate, migrate, lichen.
+- **Giọng đọc:** VI không chữ số; nghe thử "nấm men", "nấm mốc", "nấm mũ", "phân huỷ", "tảo tí hon", "khí ô-xi", "mùn", "sữa chua", "địa y". EN nghe thử "fungi", "fungus", "algae", "mould", "yeast", "decompose", "lichen", "yoghurt".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** fungi, fungus, algae, decompose, decomposers, mould, yeast, nutrients, humus, crumbles, logs, oxygen, corals, mushrooms, dough, yoghurt, harmless, recycle, moss, evaporate, germinate, migrate, lichen.

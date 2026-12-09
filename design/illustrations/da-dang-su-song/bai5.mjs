@@ -2,7 +2,7 @@
 // (content/scientist/da-dang-su-song/05-vi-sinh-vat.md, brief "[hình vẽ]"; mảnh riêng ở kit58.mjs).
 // Chạy từ gốc repo: node design/illustrations/da-dang-su-song/bai5.mjs [--repo] [lọc]
 import {
-  SQ, Q43, R45, R32, R52, BG56, V, T, D, M, doc, card, roundWin, g, P, circ, ell, rect, rng, mix, tornBand, taperRibbon,
+  SQ, Q43, R45, R32, R52, BG56, V, T, D, M, doc, card, roundWin, g, P, circ, ell, rect, rng, mix, blob, poly, tornBand, taperRibbon,
   lensDisc, rod, yeast, alga, diatom, diatomBoat, foodBits, bubbles, earthworm, ant, seed, saltCrystals, sunDisc, wave, rib,
   cow, ladybird, leaf, microscope, groundBand, grassTuft, run,
 } from "./kit58.mjs";
@@ -113,9 +113,40 @@ function q5opt(kind) {
 // Thẻ Chơi và thẻ từ (vuông, nền kem; ba thẻ vi sinh vật cùng cỡ vòng sáng)
 const LR = 360;
 const lensCard = (inner) => () => card(SQ.W, SQ.H, lensDisc(SQ.W / 2, SQ.H / 2, LR, inner));
-const yeastCard = lensCard((cx, cy) => yeast(cx - 90, cy - 40, 92, -10, { bud: true }) + yeast(cx + 120, cy + 90, 70, 30) + yeast(cx + 90, cy - 150, 56, 60) + yeast(cx - 130, cy + 170, 60, -30));
 const bacteriumCard = lensCard((cx, cy) => rod(cx + 20, cy - 20, 220, 64, -12, { tail: 2 }) + rod(cx - 150, cy + 160, 130, 42, 30) + rod(cx + 170, cy + 170, 120, 40, -40) + rod(cx - 120, cy - 190, 110, 38, 18));
-const algaCard = lensCard((cx, cy) => diatom(cx - 40, cy - 20, 170) + alga(cx + 190, cy + 170, 62));
+/** SK-147 (designer 09/12): thẻ Chơi mới "Con bò" (thay thẻ nấm men): cùng con bò nâu ở q2, đứng nhìn nghiêng trên cỏ. */
+function cowCard() {
+  const { W, H } = SQ;
+  let s = rect(-5, -5, W + 10, H + 10, "#E8EFE2");
+  s += g(P(tornBand(-20, W + 20, H * 0.62, H + 20, 8, 4), V.grassTop), "paperFlat") + g(P(tornBand(-20, W + 20, H * 0.76, H + 20, 7, 8), V.grass), "paperFlat");
+  s += grassTuft(W * 0.08, H * 0.9, 60) + grassTuft(W * 0.92, H * 0.88, 54);
+  s += cow(W * 0.36, H * 0.8, 1.3, { twoHorns: true, softNeck: true });
+  return card(W, H, s);
+}
+/** SK-147 (designer 09/12): thẻ Chơi mới "Hạt cát" (thay thẻ tảo): một hạt cát vàng nâu giữa thẻ, vài hạt nhỏ hơn quanh nó. */
+function sandCard() {
+  const { W, H } = SQ;
+  // Nền cát cả thẻ: hai dải cát chồng, vài chấm sẫm li ti; một hạt cát to trong, sáng, có cạnh (như tinh thể thạch anh), nhiều hạt nhỏ quanh.
+  let s = rect(-5, -5, W + 10, H + 10, "#E8D6A8");
+  s += g(P(tornBand(-20, W + 20, H * 0.5, H + 20, 9, 5), "#DCC590"), "paperFlat") + g(P(tornBand(-20, W + 20, H * 0.76, H + 20, 8, 9), "#CDB07A"), "paperFlat");
+  const rand = rng(23);
+  let dots = "";
+  for (let i = 0; i < 70; i++) dots += circ(30 + rand() * (W - 60), 30 + rand() * (H - 60), 2 + rand() * 3.5, rand() < 0.5 ? "#B8935A" : "#F7EEDA", ' opacity="0.8"');
+  s += dots;
+  // Hạt có cạnh: đa giác thẳng, mặt sáng gần trong suốt (kem trắng ngả vàng), mặt nghiêng tối hơn, một vệt sáng; không bóng bầu dục.
+  const grain = (x, y, r, rot, col) => {
+    const pts = [[-1, 0.1], [-0.55, -0.72], [0.18, -0.95], [0.9, -0.38], [0.82, 0.5], [0.05, 0.92], [-0.7, 0.62]].map(([u, v]) => [x + u * r, y + v * r * 0.9]);
+    const tf = ` transform="rotate(${rot} ${x} ${y})"`;
+    const inner = [[-0.55, -0.72], [0.18, -0.95], [0.12, -0.05], [-0.4, 0.05]].map(([u, v]) => [x + u * r, y + v * r * 0.9]);
+    const side = [[0.18, -0.95], [0.9, -0.38], [0.82, 0.5], [0.12, -0.05]].map(([u, v]) => [x + u * r, y + v * r * 0.9]);
+    return g(P(poly(pts), col.deep, tf), "paperE") + P(poly(side), col.side, tf) + P(poly(inner), col.face, tf) + P(poly([[x - r * 0.45, y - r * 0.55], [x - r * 0.05, y - r * 0.7], [x - r * 0.1, y - r * 0.35]]), col.light, tf + ' opacity="0.9"');
+  };
+  const A = { face: "#FBF5E4", side: "#EAD9AE", deep: "#B99A5E", light: "#FFFFFF" };
+  const B = { face: "#EBDDB8", side: "#D9BF8A", deep: "#BE9E64", light: "#FBF3DC" };
+  s += grain(W * 0.5, H * 0.46, 200, -10, A);
+  for (const [u, v, r, rot, k] of [[0.18, 0.74, 54, 20, 0], [0.78, 0.76, 48, -30, 1], [0.24, 0.22, 38, 50, 1], [0.8, 0.22, 44, 10, 0], [0.55, 0.88, 36, 0, 1], [0.12, 0.46, 30, -20, 1], [0.9, 0.5, 28, 35, 0], [0.4, 0.72, 26, -45, 1], [0.68, 0.64, 24, 15, 0]]) s += grain(W * u, H * v, r, rot, k ? B : A);
+  return card(W, H, s);
+}
 function earthwormCard() {
   const { W, H } = SQ;
   let s = groundBand(W, H, H * 0.56, 4, V.soilLight) + g(P(tornBand(-20, W + 20, H * 0.62, H + 20, 8, 6), V.soil), "paperFlat");
@@ -131,12 +162,13 @@ function ladybirdCard() {
 /** Nền bảng 5:6: năm dải giấy; hai dải trên đất và lá, ba dải dưới có vòng sáng nhạt dần. */
 function background() {
   const { W, H } = BG56;
-  const cols = ["#E8DCC0", "#D7E3C2", "#DDEAE7", "#E9E4EE", "#F6F1E4"];
+  // SK-147 (09/12): chỉ dải cuối (vi khuẩn) là vòng kính; bò, giun, bọ rùa, hạt cát nhìn bằng mắt thường: giấy đất, lá, cát.
+  const cols = ["#E8DCC0", "#D7E3C2", "#E4E3C6", "#EBDDB8", "#DDEAE7"];
   let s = "";
   cols.forEach((c, i) => {
     const y0 = (H / 5) * i - 10;
     s += g(P(tornBand(-20, W + 20, y0, y0 + H / 5 + 30, 7, 10 + i), c), "paperFlat");
-    if (i >= 2) s += g(circ(W * (i === 3 ? 0.62 : 0.4), y0 + H / 10 + 8, H * 0.075, mix(c, "#FFFFFF", 0.5)), "paperCut");
+    if (i === 4) s += g(circ(W * 0.5, y0 + H / 10 + 8, H * 0.075, mix(c, "#FFFFFF", 0.5)), "paperCut");
   });
   return doc(W, H, s, { bg: cols[0] });
 }
@@ -196,11 +228,11 @@ await run([
   [N("learn.read.read_think_algae"), think({ dots: 70 })],
   [N("learn.read.read_think_dust"), think({ water: M.waterClear, dust: true, clearUnder: false })],
   [N("learn.read.read_think_itself"), think({ water: M.pond, dots: 0 })],
-  [N("arrange.arrange_yeast"), yeastCard],
+  [N("arrange.arrange_cow"), cowCard],
   [N("arrange.arrange_earthworm"), earthwormCard],
   [N("arrange.arrange_bacterium"), bacteriumCard],
   [N("arrange.arrange_ladybird"), ladybirdCard],
-  [N("arrange.arrange_alga"), algaCard],
+  [N("arrange.arrange_sand"), sandCard],
   [N("arrange.background_image"), background],
   [N("q2.q2_microbes"), () => q2("microbes")],
   [N("q2.q2_teeth"), () => q2("teeth")],

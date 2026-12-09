@@ -332,15 +332,8 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "SK-107 (designer 1, 05/12): dùng lại ảnh đã kiểm ở chủ đề khác, chép nguyên credit, CC0 1.0."
     },
-    "q4.q4_sponge": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Yellow_Tube_Sponge_(Aplysina_fistularis)_-_Bonaire_-_2021.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Yellow_Tube_Sponge_%28Aplysina_fistularis%29_-_Bonaire_-_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Yellow Tube Sponge (Aplysina fistularis) - Bonaire - 2021",
-      "author": "Jean-Paul Boerekamps",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    "q4.q4_bat": {
+      "same_as": "learn.read.read_p3"
     },
     "q4.q4_mushroom": {
       "source": "Wikimedia Commons",

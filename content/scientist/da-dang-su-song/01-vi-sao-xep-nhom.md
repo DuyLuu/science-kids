@@ -26,12 +26,16 @@ vi: Em giải thích được vì sao các nhà khoa học xếp sinh vật thà
 ## Ý chính
 1.en: Scientists group living things by characteristics they can check.
 1.vi: Các nhà khoa học xếp nhóm sinh vật theo những đặc điểm kiểm tra được.
-2.en: Big groups split into smaller groups of living things that are more alike.
-2.vi: Nhóm lớn chia thành những nhóm nhỏ hơn, gồm các sinh vật giống nhau hơn.
+2.en: Big groups split into smaller groups that are more alike.
+2.vi: Nhóm lớn chia thành những nhóm nhỏ hơn, giống nhau hơn.
 3.en: Groups help scientists learn about living things more easily.
 3.vi: Xếp nhóm giúp các nhà khoa học tìm hiểu sinh vật dễ hơn.
-> Từ cụ thể tới trừu tượng: xếp theo đặc điểm → nhóm lồng nhau → nhóm giúp hiểu và chia sẻ. Câu EN chín, mười ba, chín từ.
-> Ghép ý chính với đoạn đọc (đếm tay; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu); ý hai ↔ đoạn bốn (trùng nguyên câu đầu); ý ba ↔ đoạn năm (trùng nguyên câu đầu). Đoạn một, ba không ghép ý chính.
+> Từ cụ thể tới trừu tượng: xếp theo đặc điểm → nhóm lồng nhau → nhóm giúp hiểu và chia sẻ. Câu EN chín, mười, chín từ.
+> Ghép ý chính với câu đầu đoạn (đếm tay, theo luật key-points: bỏ từ dừng, cắt đuôi): ý một ↔ đoạn hai (câu đầu "Scientists group living things by features they can check" chung scientist, group, living, thing, check = 5 từ); ý hai ↔ đoạn bốn (câu đầu chung big, group, split, smaller, alike = 5; không đoạn nào khác chung quá 1); ý ba ↔ đoạn năm (trùng nguyên câu đầu). Đoạn một, ba không ghép ý chính; đoạn ba chung với ý một chỉ "group" nên không hoà điểm.
+> K1–K16 (SK-147, 09/12): trước khi sửa trượt K5 (thiếu câu hỏi trục và câu hỏi dẫn), K8 (câu đầu đoạn hai có chữ in đậm và định nghĩa "A characteristic is…"), K10 (đoạn bốn dài khoảng 280 ký tự, câu đầu ba có từ mới); K14 máy 6 (số dev đo HEAD: characteristics, classify, kingdoms, fungi, eagle, fungus; `fungi` và `fungus` đếm hai gốc), tay 4 (classify, characteristic, kingdom, fungus). Bậc: sửa tại chỗ. Sau sửa: đạt K1–K13, K15, K16; đoạn bốn đổi `**fungi**{fungus}` thành `**fungus**` (một gốc) nên K14 máy còn 5 (characteristics, classify, kingdoms, fungus, eagle); `eagle` là tên con vật ở nhãn thẻ Chơi (có ảnh, Quiz không hỏi như khái niệm): xin pm nhận ở mức bài (như SK-143), nếu không thì tay vẫn 4.
+> Vòng 2 (SK-147, 09/12): **K14 máy 5 / thật 4.** Bốn khái niệm thật: characteristic, classify, kingdom, fungus. Phần vượt là `eagle`: nhãn thẻ tên con vật (đại bàng) ở Chơi, có ảnh, không core, Quiz không hỏi như khái niệm; pm nhận ở mức bài ngày 09/12 (luật SK-143: tên sinh vật cụ thể không vào danh sách chung `non-concept-words-en.txt`). Đổi nhãn sẽ phá chuỗi sinh học của Chơi (đại bàng là nấc "thêm xương sống").
+> Vòng 3 (SK-147, 09/12): K3 đoạn một đảo "They sort them into groups. We call this **classifying**." (tả trước, tên sau; K14 vẫn gốc `classify`); đoạn bốn "A mushroom often feeds… It is a **fungus**." (tên sau); K10 q4 đáp án bọt biển → con dơi (đoạn ba), `version` 2; K13 q1 (correct, wrong) và q3 (correct) thêm lý do "so". K14 vẫn máy 5 / thật 4.
+> Soát K5, K8, K10, K13: K5 có câu hỏi trục + câu hỏi dẫn ở đoạn một, đoạn năm trả lời; K8 ba ý chính không phải dạng gọi tên, câu đầu đoạn không có từ mới; K10 mỗi đoạn EN ≤245 ký tự, câu ≤12 từ (đoạn bốn câu đầu mười từ); K13 giải thích, gợi ý, phản hồi ≤15 từ mỗi câu (đếm tay), không `**` trong `text.vi`.
 
 ## Khởi động
 
@@ -120,10 +124,12 @@ image.alt.vi: Một lá phong xanh dưới nắng
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười chín từ EN (đếm tay 04/12: bốn mươi, bốn mươi hai, bốn mươi bảy, bốn mươi bảy, bốn mươi ba), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 225 · 255 · 235 · 280 · 230. VI khoảng 225 · 235 · 240 · 265 · 230. Dưới mức 290 / 270 (đoạn bốn sát, máy đếm lại).
+> Câu hỏi trục: Why do scientists put living things in groups? · Vì sao các nhà khoa học xếp sinh vật vào nhóm?
+> Viết lại 09/12 (SK-147). Năm đoạn, mỗi câu EN tối đa mười hai từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 238 · 237 · 232 · 228 · 237; VI khoảng 236 · 215 · 235 · 226 · 235. Tất cả dưới 245. Câu hỏi dẫn nằm ở đoạn một ("So how do scientists keep track?"); đoạn năm trả lời câu hỏi trục.
+> Câu đầu mỗi đoạn không in đậm, không từ mới, không dạng "X is a Y". Đoạn hai nói "features" ở câu đầu rồi mới gọi tên `characteristics`; đoạn ba đổi "characteristic" thành "feature" ở câu đầu.
 > Mạch: Trái Đất có rất nhiều loài, không ai nhớ hết, nên phải phân loại → xếp theo đặc điểm kiểm tra được → biết bay không phải đặc điểm tốt (bác ý sai) → nhóm lớn nhất là giới, nhóm lớn chia thành nhóm nhỏ → nhóm giúp hiểu nhanh và chia sẻ được.
 > Dừng lại nghĩ sau đoạn hai: dơi, chim, ong có nên chung một nhóm; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: classify (đoạn một), characteristics (đoạn hai), kingdoms, fungi (đoạn bốn).
+> Từ in đậm: classify (đoạn một), characteristics (đoạn hai), kingdoms, fungus (đoạn bốn).
 > Hình: bốn ảnh thật (rạn san hô nhiều loài, dơi bay, dê con bú mẹ) và hai hình giấy cắt (bốn đặc điểm, ba giới trong một góc rừng).
 
 ### read
@@ -135,21 +141,21 @@ stop.question.en: Bats, birds and bees can all fly. Should they share one group?
 stop.question.vi: Dơi, chim và ong đều biết bay. Chúng có nên chung một nhóm không?
 
 #### paragraph read_p1
-text.en: Earth is full of life. Scientists have named about two million kinds of living things. Many more are still unknown. Nobody can remember them all one by one. So scientists **classify** them, which means they sort them into groups.
-text.vi: Trái Đất có rất nhiều sự sống. Các nhà khoa học đã đặt tên cho khoảng hai triệu loài sinh vật. Còn rất nhiều loài chưa ai biết. Không ai nhớ hết được từng loài một. Vì vậy, các nhà khoa học phân loại sinh vật, nghĩa là xếp chúng thành nhóm.
+text.en: Earth is full of life. Scientists have named about two million kinds of living things. Many more are still unknown. Nobody can remember them all. So how do scientists keep track? They sort them into groups. We call this **classifying**{classify}.
+text.vi: Trái Đất có rất nhiều sự sống. Các nhà khoa học đã đặt tên cho khoảng hai triệu loài sinh vật. Còn rất nhiều loài chưa ai biết. Không ai nhớ hết được. Vậy các nhà khoa học làm sao theo dõi? Họ xếp chúng thành nhóm. Việc này gọi là phân loại.
 image.brief: [ảnh] Một rạn san hô đông đúc nhiều loài: san hô nhiều hình, nhiều đàn cá màu khác nhau, có thể có sao biển hay hải quỳ, chụp dưới nước trong (NOAA phạm vi công cộng, Commons CC0, CC BY). Không thợ lặn, không người, không chữ. Từ khoá tìm ảnh (EN): coral reef many fish species
 image.alt.en: A coral reef crowded with many kinds of life
 image.alt.vi: Một rạn san hô đông đúc nhiều loài sinh vật
-> Bốn mươi từ; câu dài nhất mười một từ.
+> Câu dài nhất mười một từ.
 > [CẦN KIỂM] Đã có khoảng hai triệu loài được mô tả và đặt tên (Catalogue of Life khoảng hai triệu mốt); ước tính tổng số loài lớn hơn nhiều (một ước tính phổ biến khoảng tám triệu bảy trăm nghìn loài sinh vật nhân thực). Nguồn (chưa mở): Catalogue of Life, "Checklist"; Mora và cộng sự, PLOS Biology 2011, "How many species are there on Earth and in the ocean?". Chữ cho trẻ chỉ nói "khoảng hai triệu" và "còn rất nhiều loài chưa ai biết".
 
 #### paragraph read_p2
-text.en: Scientists group living things by **characteristics** they can check. A characteristic is a feature, like fur, feathers, leaves or six legs. Good characteristics stay the same and are easy to see. Living things that share important characteristics go in the same group.
-text.vi: Các nhà khoa học xếp nhóm sinh vật theo những đặc điểm kiểm tra được. Đặc điểm là một nét riêng, như lông mao, lông vũ, lá hay sáu chân. Đặc điểm tốt thì không đổi và dễ thấy. Sinh vật có chung những đặc điểm quan trọng thì vào cùng một nhóm.
+text.en: Scientists group living things by features they can check. Fur, feathers, leaves and six legs are **characteristics**. Good characteristics stay the same and are easy to see. Living things that share characteristics go in the same group.
+text.vi: Các nhà khoa học xếp nhóm sinh vật theo những nét họ kiểm tra được. Lông mao, lông vũ, lá và sáu chân là những đặc điểm. Đặc điểm tốt thì không đổi và dễ thấy. Sinh vật có chung đặc điểm thì vào cùng một nhóm.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung ngang 3:2, nền kem: bốn ô tròn xếp một hàng, mỗi ô một đặc điểm: một mảng lông mao vằn cam đen, một chiếc lông vũ xanh, một chiếc lá xanh có gân, một con bọ cánh cứng nhìn từ trên thấy rõ sáu chân. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): fur feather leaf beetle features illustration
 image.alt.en: Fur, a feather, a leaf and a six-legged beetle
 image.alt.vi: Lông mao, lông vũ, chiếc lá và con bọ sáu chân
-> Bốn mươi hai từ; câu dài nhất mười hai từ. `**characteristics**` là số nhiều của từ `characteristic` (máy nhận đuôi -s).
+> Câu dài nhất mười hai từ (câu một, chín từ; câu bốn mười từ). `**characteristics**` là số nhiều của từ `characteristic` (máy nhận đuôi -s).
 
 #### think read_think_yes
 label.en: Yes, they all fly
@@ -174,21 +180,21 @@ image.alt.vi: Dơi và chim đậu chung, ong ở riêng
 > Câu hỏi mười hai từ (hai câu, sáu và sáu); lựa chọn dài nhất năm từ. Ba hình là kết quả, không chấm; đoạn ba trả lời.
 
 #### paragraph read_p3
-text.en: Flying is not a good characteristic for grouping. A bat has fur and feeds its babies milk, so it is a mammal. A bird has feathers and lays eggs. A bee has six legs and no backbone. Scientists look at the whole body, not just one skill.
+text.en: Flying is not a good feature for grouping. A bat has fur and feeds its babies milk. So it is a mammal. A bird has feathers and lays eggs. A bee has six legs and no backbone. Scientists look at the whole body, not just one skill.
 text.vi: Biết bay không phải đặc điểm tốt để xếp nhóm. Dơi có lông mao và nuôi con bằng sữa, nên dơi là thú. Chim có lông vũ và đẻ trứng. Ong có sáu chân và không có xương sống. Các nhà khoa học xem cả cơ thể, không chỉ một việc con vật làm được.
 image.brief: [ảnh] Một con dơi đang bay, cánh dang rộng thấy rõ màng da giữa các ngón, nền trời chiều hay nền tối trơn (Commons CC0, CC BY, hoặc USFWS phạm vi công cộng). Không người, không tay, không chữ. Từ khoá tìm ảnh (EN): bat flying wings spread
 image.alt.en: A bat flying with its wings spread wide
 image.alt.vi: Con dơi đang bay, cánh dang rộng
-> Bốn mươi bảy từ; câu dài nhất mười bốn từ (câu hai). Đoạn bác ý sai `flying_animals_one_group`.
+> Câu dài nhất chín từ (câu hai tách đôi: tám và năm từ). Đoạn bác ý sai `flying_animals_one_group`.
 
 #### paragraph read_p4
-text.en: Big groups split into smaller groups of living things that are more alike. The biggest groups are called **kingdoms**. Animals eat food, and plants make food from sunlight. Many **fungi**{fungus}, like mushrooms, feed on dead leaves and wood. Animals then split into groups like mammals and birds.
-text.vi: Nhóm lớn chia thành những nhóm nhỏ hơn, gồm các sinh vật giống nhau hơn. Những nhóm lớn nhất gọi là giới. Động vật ăn thức ăn, thực vật tự làm thức ăn nhờ ánh nắng. Nhiều loài nấm, như nấm mũ, sống nhờ lá mục và gỗ mục. Động vật lại chia thành nhóm như thú, chim.
+text.en: Big groups split into smaller groups that are more alike. The biggest groups are called **kingdoms**. Animals eat food, and plants make it from sunlight. A mushroom often feeds on dead leaves and wood. It is a **fungus**.
+text.vi: Nhóm lớn chia thành những nhóm nhỏ hơn, giống nhau hơn. Những nhóm lớn nhất gọi là giới. Động vật ăn thức ăn, còn thực vật tự làm thức ăn nhờ ánh nắng. Nấm mũ thường sống nhờ lá mục và gỗ mục. Nó là một loại nấm.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung ngang 3:2, nền kem: một góc rừng có ba giới đứng cạnh nhau: một con cáo đỏ đứng trên lá khô (động vật), một cây non và vài lá dương xỉ (thực vật), một khúc gỗ đổ có ba cây nấm mũ nâu mọc trên đó (nấm). Không mũi tên, không chữ, không vòng tròn chia nhóm. Từ khoá tìm ảnh (EN): fox plant mushrooms on log forest corner illustration
 image.alt.en: A fox, a young plant and mushrooms on a log
 image.alt.vi: Con cáo, cây non và nấm mọc trên khúc gỗ
-> Bốn mươi bảy từ; câu dài nhất mười ba từ (câu một). `**kingdoms**` nhận đuôi -s; `**fungi**{fungus}` là số nhiều bất quy tắc.
-> [CẦN KIỂM] Hệ phân loại hiện đại có từ năm tới bảy giới tuỳ hệ (Whittaker năm giới; Cavalier-Smith bảy giới); đoạn chỉ kể ba giới bé nhìn thấy được, không nói "chỉ có ba". Vi khuẩn và sinh vật tí hon khác để bài 5, 6. Nhiều loài nấm sống nhờ chất hữu cơ chết (phân huỷ); có loài sống nhờ cây sống hay cộng sinh với rễ, nên chữ viết "Many fungi". Nguồn (chưa mở): Encyclopaedia Britannica, "Kingdom (taxonomy)"; Royal Botanic Gardens Kew, "What are fungi?".
+> Câu dài nhất mười từ (câu một). Bỏ câu "Animals then split…" để đoạn dưới 245 ký tự. `**kingdoms**` nhận đuôi -s; `**fungus**` khớp nguyên `term.en`.
+> [CẦN KIỂM] Hệ phân loại hiện đại có từ năm tới bảy giới tuỳ hệ (Whittaker năm giới; Cavalier-Smith bảy giới); đoạn chỉ kể ba giới bé nhìn thấy được, không nói "chỉ có ba". Vi khuẩn và sinh vật tí hon khác để bài 5, 6. Nhiều loài nấm sống nhờ chất hữu cơ chết (phân huỷ); có loài sống nhờ cây sống hay cộng sinh với rễ, nên chữ viết "A fungus … often feeds on" (09/12, thay "Many fungi"). Nguồn (chưa mở): Encyclopaedia Britannica, "Kingdom (taxonomy)"; Royal Botanic Gardens Kew, "What are fungi?".
 
 #### paragraph read_p5
 text.en: Groups help scientists learn about living things more easily. If you know an animal is a mammal, you already know a lot. It has hair and feeds its babies milk. Scientists everywhere use the same groups, so they can share what they find.
@@ -431,10 +437,10 @@ image.alt.vi: Lông mao, lông vũ, chiếc lá và con bọ sáu chân
 answer: true
 hint.en: Remember how scientists decide which group a living thing belongs to.
 hint.vi: Em nhớ lại cách các nhà khoa học quyết định một sinh vật thuộc nhóm nào.
-explanation_correct.en: Yes. Features like fur, feathers and six legs help sort living things.
-explanation_correct.vi: Đúng rồi. Những nét như lông mao, lông vũ và sáu chân giúp xếp nhóm sinh vật.
-explanation_wrong.en: It is true. Scientists sort living things by features they can check.
-explanation_wrong.vi: Câu này đúng. Các nhà khoa học xếp nhóm sinh vật theo những nét kiểm tra được.
+explanation_correct.en: Yes. Fur, feathers and six legs can be checked, so they sort living things.
+explanation_correct.vi: Đúng rồi. Lông mao, lông vũ và sáu chân đều kiểm tra được, nên dùng chúng để xếp nhóm sinh vật.
+explanation_wrong.en: It is true. Anyone can check fur or legs, so scientists use them to sort.
+explanation_wrong.vi: Câu này đúng. Ai cũng kiểm tra được lông mao hay số chân, nên các nhà khoa học dùng chúng để xếp nhóm.
 feedback_false.en: A characteristic is a feature you can check, like fur or six legs.
 feedback_false.vi: Đặc điểm là một nét em kiểm tra được, như lông mao hay sáu chân.
 > Hình đoạn hai (giấy cắt bốn đặc điểm): tả vật được nói tới.
@@ -510,8 +516,8 @@ sentence.vi: Động vật, thực vật và nấm là ba trong những nhóm l�
 answers: q3_kingdom
 hint.en: Think of the groups that come first, before mammals or birds.
 hint.vi: Em nghĩ tới những nhóm đứng đầu tiên, trước cả thú hay chim.
-explanation_correct.en: Yes. Each kingdom then splits into smaller and smaller groups.
-explanation_correct.vi: Đúng rồi. Mỗi giới lại chia thành những nhóm nhỏ dần.
+explanation_correct.en: Yes. Kingdoms are the biggest groups, so each one splits into smaller groups.
+explanation_correct.vi: Đúng rồi. Giới là nhóm lớn nhất, nên mỗi giới lại chia thành những nhóm nhỏ hơn.
 explanation_wrong.en: The word is kingdom. Kingdoms are the biggest groups of living things.
 explanation_wrong.vi: Từ cần điền là giới. Giới là những nhóm lớn nhất của sinh vật.
 > Câu Từ mới (SK-047), DOK 2: dùng từ core `kingdom` cho ba nhóm. Câu không chứa gốc từ. Bốn thẻ là danh từ số ít, cùng giấy cắt khung thẻ từ vuông 1:1. Hình câu hỏi là hình đoạn bốn (giấy cắt); app ẩn.
@@ -553,7 +559,7 @@ image.alt.vi: Một cây nửa lá xanh, nửa lá cam đang rụng
 ### q4
 id: d0d74724-a9d5-4062-b62f-a0b084320e04
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these belong to the animal kingdom?
 prompt.vi: Những sinh vật nào dưới đây thuộc giới động vật?
@@ -564,12 +570,13 @@ image.alt.en: A coral reef crowded with many kinds of life
 image.alt.vi: Một rạn san hô đông đúc nhiều loài sinh vật
 hint.en: Ask which ones take in food, and which make it or soak it up.
 hint.vi: Em hỏi xem cái nào phải ăn thức ăn, cái nào tự làm hay hút thức ăn.
-explanation_correct.en: Yes. Jellyfish and sea sponges eat tiny bits of food, so they are animals.
-explanation_correct.vi: Đúng rồi. Sứa và bọt biển ăn những mẩu thức ăn tí hon, nên chúng là động vật.
-explanation_wrong.en: Two are right: the jellyfish and the sea sponge. Both eat food, like all animals.
-explanation_wrong.vi: Hai đáp án đúng: con sứa và bọt biển. Cả hai đều ăn thức ăn, như mọi động vật.
-> DOK 2: áp ý "động vật ăn thức ăn, thực vật tự làm thức ăn, nấm sống nhờ vật mục" (đoạn bốn) vào bốn sinh vật. `multi_choice` hai đáp án đúng (`_topic.md`). Hai đáp án đúng khác hẳn nhau về màu, nền, dáng (sứa trong suốt trôi giữa nước xanh; bọt biển cam dạng ống trên đá). Bốn ảnh chụp màu. Hình câu hỏi là ảnh đoạn một; app ẩn.
-> [CẦN KIỂM] Bọt biển (ngành Thân lỗ) là động vật: lọc nước lấy mẩu thức ăn; sứa (ngành Thích ty bào) bắt sinh vật nhỏ bằng tua. Nguồn (chưa mở): Smithsonian Ocean, "Sponges"; NOAA Ocean Service, "Are jellyfish fish?". Explorer *Gọi tên và nhóm động vật* bài 8 đã nói bọt biển là động vật.
+explanation_correct.en: Yes. A bat and a jellyfish both eat food, so they are animals.
+explanation_correct.vi: Đúng rồi. Con dơi và con sứa đều ăn thức ăn, nên chúng là động vật.
+explanation_wrong.en: Two are right: the bat and the jellyfish. Both eat food, like all animals.
+explanation_wrong.vi: Hai đáp án đúng: con dơi và con sứa. Cả hai đều ăn thức ăn, như mọi động vật.
+> DOK 2: áp ý "động vật ăn thức ăn, thực vật tự làm thức ăn, nấm sống nhờ vật mục" (đoạn bốn) vào bốn sinh vật. `multi_choice` hai đáp án đúng (`_topic.md`). Hai đáp án đúng khác hẳn nhau về màu, nền, dáng (sứa trong suốt trôi giữa nước xanh; dơi dang cánh, dùng lại `read_p3`). Bốn ảnh chụp màu. Hình câu hỏi là ảnh đoạn một; app ẩn.
+> Vòng 3 (09/12): đáp án đúng "bọt biển" đổi thành "con dơi" (đoạn ba nói dơi là thú, đoạn bốn nói động vật ăn thức ăn); `version` 1 → 2, khoá lựa chọn `q4_sponge` → `q4_bat` (→ designer). Giải thích bỏ "mẩu thức ăn tí hon" (chi tiết mới).
+> [CẦN KIỂM] Sứa (ngành Thích ty bào) bắt sinh vật nhỏ bằng tua nên là động vật. Nguồn (chưa mở): NOAA Ocean Service, "Are jellyfish fish?".
 
 #### option q4_jellyfish
 correct: true
@@ -579,13 +586,13 @@ image.brief: [ảnh] Một con sứa trong suốt trôi giữa làn nước xanh
 image.alt.en: A see-through jellyfish drifting in blue water
 image.alt.vi: Con sứa trong suốt trôi trong nước xanh
 
-#### option q4_sponge
+#### option q4_bat
 correct: true
-label.en: Sea sponge
-label.vi: Bọt biển
-image.brief: [ảnh] Một bọt biển dạng ống màu cam hay vàng mọc trên đá dưới đáy biển (NOAA phạm vi công cộng, Commons CC0, CC BY); khác ảnh Explorer. Không thợ lặn, không chữ. Từ khoá tìm ảnh (EN): tube sponge orange reef
-image.alt.en: An orange tube sponge growing on a rock
-image.alt.vi: Bọt biển hình ống màu cam mọc trên đá
+label.en: Bat
+label.vi: Con dơi
+image.brief: Dùng lại hình `read_p3` (con dơi đang bay, cánh dang rộng; ảnh chụp, đã có). Thay lựa chọn bọt biển (vòng 3, K10: bọt biển không có trong đoạn đọc).
+image.alt.en: A bat flying with its wings spread wide
+image.alt.vi: Con dơi đang bay, cánh dang rộng
 
 #### option q4_mushroom
 correct: false
@@ -776,7 +783,7 @@ example.vi: Nấm có thể mọc trên một khúc gỗ cũ, ẩm.
 image.brief: Dùng lại hình `q4_mushroom`.
 image.alt.en: Brown mushrooms growing on a rotting log
 image.alt.vi: Nấm mũ nâu mọc trên khúc gỗ mục
-> Số nhiều "fungi" (đoạn bốn in đậm `**fungi**{fungus}`). Ví dụ không nói "nấm không phải cây" (ý sai đó để bài 6 của người B).
+> Đoạn bốn in đậm `**fungus**` (số nhiều "fungi" chỉ còn ở câu q3, q4 dạng chữ thường). Ví dụ không nói "nấm không phải cây" (ý sai đó để bài 6 của người B).
 
 ## Thưởng
 
@@ -797,7 +804,7 @@ image.alt.vi: Hươu đùi vằn có chân sọc giữa lá xanh
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh thật (hai mươi):** w1 ngựa vằn gặm cỏ; bốn lá w2 (lá lúa, lá sen, lá khoai môn, lá phong xanh ngược sáng, thuỳ nông); `read_p1` rạn san hô nhiều loài; `read_p3` dơi bay; `read_p5` dê con bú mẹ; năm thẻ Chơi (cây xoài, bọ cánh cứng, đại bàng, chó, hổ); bốn lựa chọn q4 (sứa, bọt biển, nấm trên gỗ mục, xương rồng); q6 ong mật bay; thẻ thưởng hươu đùi vằn. Không người, không tay, không chữ, không vòng cổ, biển vườn thú; không con mồi, không cảnh săn.
+- **Ảnh thật (hai mươi):** w1 ngựa vằn gặm cỏ; bốn lá w2 (lá lúa, lá sen, lá khoai môn, lá phong xanh ngược sáng, thuỳ nông); `read_p1` rạn san hô nhiều loài; `read_p3` dơi bay; `read_p5` dê con bú mẹ; năm thẻ Chơi (cây xoài, bọ cánh cứng, đại bàng, chó, hổ); ba lựa chọn q4 (sứa, nấm trên gỗ mục, xương rồng; lựa chọn con dơi dùng lại `read_p3`); q6 ong mật bay; thẻ thưởng hươu đùi vằn. Không người, không tay, không chữ, không vòng cổ, biển vườn thú; không con mồi, không cảnh săn.
 - **Giấy cắt style E (SK-107), hai mươi bốn hình mới:** `read_p2` bốn đặc điểm; `read_p4` góc rừng ba giới; ba `think` (dơi, chim sẻ, ong; cùng khung tròn); bốn lựa chọn q2; bốn thẻ q3; bốn lựa chọn q5; mẫu `twoSorts` cho thí nghiệm (ba Dự đoán, năm bước; Quan sát dùng lại Dự đoán); câu hỏi mở 5:2. Không mũi tên, không chữ, không số, không vòng tròn lồng nhau có nhãn.
 - **Chuỗi cùng cảnh (luật khung 8):** mẫu `twoSorts` giữ cùng bàn gỗ, cùng hai tờ giấy, cùng tám chiếc lá (cùng hình, cùng màu) qua ba Dự đoán và năm bước; bước bốn chưa lộ lá nào đổi nhóm.
 - **Mẫu giấy cắt mới cho kit chủ đề:** `featureRing` (bốn đặc điểm), `threeKingdoms` (cáo, cây non, nấm trên gỗ), `flyersTrio` (dơi, chim sẻ, ong), `twoSorts` (hai tờ giấy, tám lá), `pondMix` (ao nhiều loài, dùng cho q2 và câu hỏi mở).
@@ -807,7 +814,7 @@ image.alt.vi: Hươu đùi vằn có chân sọc giữa lá xanh
 | --- | --- | --- |
 | `read_p1` | đoạn một, hình câu q4 (ẩn) | 2 |
 | `read_p2` | đoạn hai, hình câu q1 (hiện), hình câu q5 (ẩn) | 3 |
-| `read_p3` | đoạn ba, từ `classify` | 2 |
+| `read_p3` | đoạn ba, từ `classify`, lựa chọn q4 `q4_bat` | 3 |
 | `read_p4` | đoạn bốn, hình câu q2 (ẩn), hình câu q3 (ẩn) | 3 |
 | `read_p5` | đoạn năm, hình câu w2 (ẩn) | 2 |
 | `q2_feathers` | lựa chọn q2, từ `characteristic` | 2 |
@@ -818,13 +825,13 @@ image.alt.vi: Hươu đùi vằn có chân sọc giữa lá xanh
 
 - Trong lượt, ảnh hiện: w1 ngựa vằn, bốn lá w2, `read_p2` (q1), bốn lựa chọn q2, bốn thẻ q3, bốn lựa chọn q4, bốn lựa chọn q5, ảnh ong q6. Không ảnh nào hiện hai lần; không ảnh nào vừa là lựa chọn vừa là thẻ.
 - **Kiểu hình mỗi câu** (kể cả hình câu hỏi ẩn): w2 ảnh (hình câu hỏi `read_p5` ảnh); q2, q3, q5 giấy cắt (hình câu hỏi `read_p4`, `read_p2` giấy cắt); q4 ảnh (hình câu hỏi `read_p1` ảnh).
-- **Khó tìm:** lá lúa xanh chụp cận không có bông; bọt biển dạng ống không thợ lặn; hươu đùi vằn ngoài vườn thú không biển chữ (ảnh vườn thú được nếu không thấy hàng rào, biển). Ong bay cạnh hoa: không chọn ảnh có thùng nuôi ong có chữ.
+- **Khó tìm:** lá lúa xanh chụp cận không có bông; hươu đùi vằn ngoài vườn thú không biển chữ (ảnh vườn thú được nếu không thấy hàng rào, biển). Ong bay cạnh hoa: không chọn ảnh có thùng nuôi ong có chữ.
 
 ## Ghi chú cho dev
 
 - **Block và format:** Khởi động `true_false` (w1, ôn `goi-ten-va-nhom-dong-vat/con-vat-an-gi`), `single_choice` (w2, ôn `cay-quanh-em/la-cay-nhieu-hinh-nhieu-co`; cả hai bài đã có `id`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `axis` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, hai nhãn đầu trục, không nền). Thí nghiệm: `home_experiment` (ba đồ dùng `leaf`, `paper`, `pencil`; ba Dự đoán, năm bước, ba Quan sát; `minutes: 15`). Quiz: `true_false` ×2 (q6 lời Na), `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, hai đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `okapi` (`rare`, bộ mới `variety_of_life`).
 - **Tham chiếu:** `misconception: flying_animals_one_group` (q6) → `_topic.md`. Không mượn hình bài khác. Chạy `ids` theo thứ tự `_topic.md` → bài 1 → 2 → 3 → 4 (bài 2 ôn bài 1; bài 3 mượn hình bài 2).
-- **Bold khác dạng từ:** `**characteristics**` (đuôi -s), `**kingdoms**` (đuôi -s), `**fungi**{fungus}` (số nhiều bất quy tắc).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 40 · 42 · 47 · 47 · 43 = 219; câu Dừng lại nghĩ mười hai; câu hỏi mở 11; câu mẫu 27; ý dài nhất 5. Câu EN dài nhất mười bốn từ (đoạn ba câu hai, `prompt` q5 câu một chín từ). Mục tiêu tám từ. Đoạn bốn sát mức ký tự (khoảng 280 EN, 265 VI): nhờ máy đếm.
+- **Bold khác dạng từ:** `**classifying**{classify}` (đoạn một, đuôi -ing, khoá rõ), `**characteristics**` (đuôi -s), `**kingdoms**` (đuôi -s); `**fungus**` khớp nguyên từ.
+- **Số liệu (đếm tay 09/12, SK-147, máy đếm lại):** năm đoạn EN khoảng 238 · 237 · 223 · 228 · 237 ký tự (dưới 245); câu EN dài nhất mười hai từ trong phần Đọc; câu Dừng lại nghĩ mười hai; câu hỏi mở 11; câu mẫu 27; ý dài nhất 5. Mục tiêu tám từ. Đã có `> Câu hỏi trục` dưới `## Đọc`. K14 máy 5 (nhãn thẻ Chơi `eagle`), tay 4; không thêm ảnh mới (0).
 - **Giọng đọc:** VI không chữ số; nghe thử "hươu đùi vằn", "bọt biển", "lá khoai môn", "nấm mũ", "giới". EN nghe thử "fungi", "characteristic", "okapi".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** classify, characteristic, kingdom, fungus, fungi, okapi, sponge, jagged, palm, coral reef.

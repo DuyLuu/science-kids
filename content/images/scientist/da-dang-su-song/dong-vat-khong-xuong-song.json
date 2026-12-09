@@ -269,7 +269,7 @@
       "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 4.0."
     },
     "q4": {
-      "same_as": "learn.read.read_p4"
+      "same_as": "learn.read.read_p3"
     },
     "q4.q4_slug": {
       "source": "Wikimedia Commons",
@@ -281,15 +281,8 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC BY 2.0."
     },
-    "q4.q4_centipede": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tiger_centipede_(Scolopendra_polymorpha).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tiger_centipede_%28Scolopendra_polymorpha%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tiger centipede (Scolopendra polymorpha)",
-      "author": "Jbjensen1",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-107 (designer 1, 05/12): đã mở trang gốc, CC0 1.0."
+    "q4.q4_crab": {
+      "same_as": "learn.read.read_p2"
     },
     "q4.q4_jellyfish": {
       "source": "Wikimedia Commons",
@@ -375,9 +368,6 @@
     },
     "vocab.arachnid": {
       "same_as": "q2.q2_arachnids"
-    },
-    "vocab.crustacean": {
-      "same_as": "q2.q2_crustaceans"
     },
     "reward.coconut_crab": {
       "source": "Wikimedia Commons",

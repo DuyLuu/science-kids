@@ -23,17 +23,20 @@ vi: Em giải thích được các nhà khoa học tìm, kiểm tra và đặt t
 > **Bài capstone** (`tier: 4`, `capstone: true` ở `_topic.md` Lộ trình): câu hỏi mở trả lời lại Câu hỏi lớn "How do scientists sort millions of different living things?". Nối **hai mạch** (R4 SK-081): mạch **động vật** (có xương sống bài 2, không xương sống bài 3) và mạch **thực vật, nấm, vi sinh vật** (bài 1 giới, bài 4, 5, 6), cùng cách suy luận của bài 7 (đặc điểm quan sát được). Chơi ráp hình lớn `axis`: sáu nhóm lồng nhau của một loài mới (sao la), từ "nhóm lớn nhất" tới "một loài", bé chuyển chuỗi của con hổ ở đoạn năm sang một loài khác.
 > G2: không xoay quanh một nhà khoa học; chữ nói "scientists", "other scientists". Ý tên khoa học hai phần lấy từ lesson Oak về Linnaeus nhưng không nêu tên ông (`_topic.md` Lệch Oak).
 > G5: sao la, mang lớn (rừng Việt Nam và Lào) đứng cạnh ếch tí hon ở Pa-pua Niu Ghi-nê, bọ cánh cứng, nấm, vi sinh vật khắp nơi; thẻ thưởng chồn olinguito ở Nam Mỹ. Không bản đồ.
-> G4: `species` core Discoverer *Bảo vệ thiên nhiên*; `kingdom`, `fungus` bài 1; `vertebrate` bài 2; `arachnid`, `crustacean` bài 3; `microorganism` bài 5: dùng không in đậm. Điều mới: mẫu vật, so với họ hàng, tên khoa học hai phần, chi. Không thí nghiệm (chủ đề đã có bài 1, bài 7).
+> G4: `species` core Discoverer *Bảo vệ thiên nhiên*; `kingdom`, `fungus` bài 1; `vertebrate` bài 2; `arachnid` bài 3; `microorganism` bài 5: dùng không in đậm. Điều mới: mẫu vật, so với họ hàng, tên khoa học hai phần, chi. Không thí nghiệm (chủ đề đã có bài 1, bài 7).
 
 ## Ý chính
 1.en: Scientists still find thousands of new species every year.
 1.vi: Mỗi năm, các nhà khoa học vẫn tìm ra hàng nghìn loài mới.
-2.en: To show a species is new, scientists compare it with all its known relatives.
-2.vi: Để chứng tỏ một loài là loài mới, các nhà khoa học so nó với mọi loài họ hàng đã biết.
+2.en: Scientists compare a new species with all its known relatives.
+2.vi: Các nhà khoa học so một loài mới với mọi loài họ hàng đã biết.
 3.en: Each species gets a two-part scientific name that shows its group.
 3.vi: Mỗi loài có một tên khoa học gồm hai phần, cho biết nhóm của loài đó.
 > Từ cụ thể tới trừu tượng: vẫn còn loài mới → làm sao chắc là mới → đặt tên thế nào cho cả thế giới hiểu. Câu EN chín, mười bốn, mười hai từ ("two-part" tính hai).
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points`): ý một ↔ đoạn một (trùng nguyên câu); ý hai ↔ đoạn ba (trùng nguyên câu, bỏ `**`, `{relative}`); ý ba ↔ đoạn bốn (trùng nguyên câu, bỏ `**`). Đoạn hai ("Big animals can still surprise us.") không chung từ nào với ý hai; đoạn năm chung với ý ba một từ (group).
+> K1–K16 (SK-147, 09/12): bậc viết lại chữ (giữ khung, Chơi, Quiz). Trước trượt: K15 (đoạn một, hai, ba vượt 245), K14 (4 từ mới + `family`), K5 (thiếu trục, đoạn cuối chưa trả lại Câu hỏi lớn), K16 (số "thirty years"), câu EN > 12 từ; sau 0 (tay), riêng `family` xin pm nhận. K14 bài = 3 (specimen, scientific name, genus). G2: không nhà khoa học nào làm trung tâm; G5: sao la, mang lớn đứng cạnh ếch ở Pa-pua Niu Ghi-nê, bọ cánh cứng, hổ, sư tử, không bản đồ.
+> Vòng 3 (SK-147, 09/12): K5 trục đổi thành "Have scientists found every kind of living thing yet?" (đoạn năm trả lời "Many species are still unknown" và "sorting them, group by group"; câu dẫn vẫn là "What else is still hidden?" cuối đoạn một; đoạn năm EN ~238 ký tự, VI ~236, năm câu ≤ 12 từ); K10 q5 thêm dòng `> dựa trên bài 03 đoạn hai và đoạn năm (capstone ôn)`; K13 q1, q3, q5, q6 `explanation_correct` có lý do; q6 feedback_true bỏ "thirty years" (số mới); hint q1 thêm bọ nhỏ (G5). `version` giữ. Đoạn năm bỏ "Groups fit inside bigger groups" để đủ chỗ cho câu trả lời trục. Ghép ý chính không đổi (đoạn một, ba, bốn). K14 giữ.
+> Soát K5, K8, K10, K13: K5 đạt; K8 đạt (ý chính không "X is called Y"; ý hai đổi thành câu 10 từ); K10 đạt; K13 đạt.
+> Ghép ý chính (đếm tay) với **câu đầu** đoạn đọc (dev chạy `validate --key-points`): ý một ↔ đoạn một (trùng nguyên câu); ý hai ↔ đoạn ba (trùng nguyên câu mới, "relatives" nay chữ thường); ý ba ↔ đoạn bốn (trùng nguyên câu, bỏ `**`). Đoạn hai ("Big animals can still surprise us.") không chung từ nào với ý hai; đoạn năm chung với ý ba một từ (group), ít hơn đoạn bốn.
 
 ## Khởi động
 
@@ -144,10 +147,12 @@ image.alt.vi: Con ếch nâu ngồi bên mép ao
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười bảy từ EN (đếm tay 05/12: bốn mươi bốn, bốn mươi tám, bốn mươi bốn, bốn mươi tư, ba mươi bảy; "two-part" tính hai), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{…}`, đếm tay): khoảng 262 · 269 · 268 · 245 · 222. VI khoảng 255 · 262 · 268 · 240 · 230. Dưới mức soạn 290 / 270 (đoạn hai, ba sát; máy đếm lại).
+> Câu hỏi trục: Have scientists found every kind of living thing yet? · Các nhà khoa học đã tìm ra mọi loài sinh vật chưa?
+> Vòng 3 (09/12, K5): trục đổi sang câu nối Câu hỏi lớn và ý sai `all_species_known`; đoạn một mở bằng "thousands of new species" và kết "What else is still hidden?" (câu dẫn); mạch tìm → kiểm tra → đặt tên ở đoạn hai, ba, bốn là mạch kể; đoạn năm trả lời trục ("Many species are still unknown") và Câu hỏi lớn ("sorting them, group by group"). Mục tiêu bài ("find, check and name") giữ.
+> Sửa 09/12 (SK-147, nháp AI): cắt đoạn một, hai, ba, năm cho ≤ 245 ký tự và câu EN ≤ 12 từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 240 · 226 · 221 · 245 · 240. VI khoảng 233 · 225 · 225 · 240 · 203 (máy đếm lại). Câu dẫn trục: cuối đoạn một "What else is still hidden?", câu dừng nghĩ sau đoạn hai; đoạn năm trả lời lại Câu hỏi lớn ("So scientists sort millions of species, group by group"). K16: đoạn một "thousands", đoạn năm "millions" là cỡ chung, không số cụ thể; đã bỏ "over thirty years ago" ở đoạn hai.
 > Mạch: vẫn còn hàng nghìn loài mới mỗi năm, phần lớn nhỏ → cả con vật lớn: sao la, mang lớn; ếch tí hon ở nơi khác → làm sao chắc là mới: mẫu vật, so với họ hàng, nhà khoa học khác kiểm tra → tên khoa học hai phần, chi → nhóm lồng trong nhóm, từ loài tới mọi sinh vật.
 > Dừng lại nghĩ sau đoạn hai: em thấy một con bọ trông lạ, làm sao nhà khoa học chắc nó là loài mới; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: relatives (`{relative}`), specimen (đoạn ba), scientific name, genus (đoạn bốn).
+> Từ in đậm: specimen (đoạn ba), scientific name, genus (đoạn bốn). "relatives" (họ hàng) nay là chữ thường, không in đậm, không ở Từ vựng (xuống K14 = 3 khái niệm mới của bài; `family` là chữ thường ở đoạn năm và thẻ Chơi: xin pm nhận).
 > Hình: một ảnh thật (rừng mưa rậm) và bốn hình giấy cắt (sao la, mang lớn, ếch tí hon; ngăn kéo bảo tàng; hổ và sư tử; nhóm lồng nhau bằng số con vật ít dần). Sao la, mang lớn rất hiếm ảnh tự do giấy phép nên vẽ giấy cắt.
 
 ### read
@@ -159,16 +164,16 @@ stop.question.en: You spot a beetle that looks new. How could a scientist be sur
 stop.question.vi: Em thấy một con bọ trông như loài mới. Làm sao nhà khoa học chắc chắn được?
 
 #### paragraph read_p1
-text.en: Scientists still find thousands of new species every year. Most are small, like beetles, fungi and microorganisms. Some live deep in the sea or high on mountains. Others hide in thick rainforests. Every find shows how much we still have to learn.
-text.vi: Mỗi năm, các nhà khoa học vẫn tìm ra hàng nghìn loài mới. Phần lớn là sinh vật nhỏ, như bọ cánh cứng, nấm và vi sinh vật. Có loài sống dưới biển sâu hay trên núi cao. Có loài ẩn trong rừng mưa rậm rạp. Mỗi lần tìm ra cho thấy ta còn phải học rất nhiều.
+text.en: Scientists still find thousands of new species every year. Most are small, like beetles, fungi and microorganisms. Some live deep in the sea or high on mountains. Others hide in thick rainforests. What else is still hidden?
+text.vi: Mỗi năm, các nhà khoa học vẫn tìm ra hàng nghìn loài mới. Phần lớn là sinh vật nhỏ, như bọ cánh cứng, nấm và vi sinh vật. Có loài sống dưới biển sâu hay trên núi cao. Có loài ẩn trong rừng mưa rậm rạp. Còn điều gì đang ẩn giấu nữa?
 image.brief: [ảnh] Rừng mưa nhiệt đới rậm rạp nhiều tầng lá, có sương mù, chụp từ lối mòn hay bờ suối; không người, không biển chữ, không nhà. Commons CC0 hay CC BY (không CC BY-SA), NPS (rừng mưa ôn đới cũng được). Không nêu nước trong `credit.title` nếu tên ảnh có địa danh nhạy cảm. Từ khoá tìm ảnh (EN): dense rainforest mist layers of leaves
 image.alt.en: A thick, misty rainforest with many layers of leaves
 image.alt.vi: Rừng mưa rậm rạp, nhiều tầng lá, có sương mù
 > [CẦN KIỂM] Mỗi năm các nhà khoa học mô tả khoảng mười lăm tới mười tám nghìn loài mới, phần lớn là côn trùng và chân khớp khác, rồi tới thực vật, nấm; vi sinh vật được mô tả thêm hằng năm. Nguồn (chưa mở): SUNY College of Environmental Science and Forestry, "State of Observed Species" (báo cáo hằng năm); Natural History Museum (London), "How many species are there?"; Royal Botanic Gardens Kew, "State of the World's Plants and Fungi". Chữ cho trẻ nói "thousands", không nêu số.
 
 #### paragraph read_p2
-text.en: Big animals can still surprise us. Over thirty years ago, scientists found the saola in forests of Vietnam and Laos. Soon after, they found the giant muntjac, a large deer, in the same forests. Far away in Papua New Guinea, they found a frog smaller than a fingernail.
-text.vi: Những con vật lớn vẫn có thể làm ta bất ngờ. Hơn ba mươi năm trước, các nhà khoa học tìm ra sao la trong rừng Việt Nam và Lào. Ít lâu sau, họ tìm ra mang lớn, một loài hươu to, ở cùng vùng rừng. Ở Pa-pua Niu Ghi-nê xa xôi, họ tìm ra một loài ếch nhỏ hơn móng tay.
+text.en: Big animals can still surprise us. Scientists found the saola in the forests of Vietnam and Laos. Soon after, they found the giant muntjac, a large deer, nearby. In Papua New Guinea, they found a frog smaller than a fingernail.
+text.vi: Những con vật lớn vẫn có thể làm ta bất ngờ. Các nhà khoa học tìm ra sao la trong rừng Việt Nam và Lào. Ít lâu sau, họ tìm ra mang lớn, một loài hươu to, ở gần đó. Ở Pa-pua Niu Ghi-nê, họ tìm ra một loài ếch nhỏ hơn móng tay.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), mẫu `newFinds` khung ngang nền kem, ba ô cạnh nhau cùng nền rừng xanh: ô trái một con sao la nâu sẫm có hai sừng dài thẳng hơi cong ra sau và vệt trắng trên mặt; ô giữa một con mang lớn nâu vàng, sừng ngắn; ô phải một con ếch nâu tí hon ngồi trên một chiếc lá rụng nhỏ bên cạnh một quả sồi (để thấy ếch rất nhỏ). Không người, không tay, không bản đồ, không cờ, không mũi tên, không chữ.
 image.alt.en: A saola, a giant muntjac and a tiny frog
 image.alt.vi: Sao la, mang lớn và một chú ếch tí hon
@@ -197,24 +202,24 @@ image.alt.vi: Con bọ xanh lam, lưng xanh sáng rực
 > Ba hình là kết quả, không chấm; đoạn ba trả lời (và bài 7 đã dạy màu là đặc điểm kém). Câu hỏi hai câu, bảy và tám từ; lựa chọn dài nhất sáu từ.
 
 #### paragraph read_p3
-text.en: To show a species is new, scientists compare it with all its known **relatives**{relative}. They study a **specimen**, a real example kept safely in a museum. They measure its body and count its features. Other scientists check the work before the new name is used.
-text.vi: Để chứng tỏ một loài là loài mới, các nhà khoa học so nó với mọi loài họ hàng đã biết. Họ nghiên cứu một mẫu vật, là một cá thể thật giữ cẩn thận trong bảo tàng. Họ đo cơ thể và đếm các đặc điểm của nó. Các nhà khoa học khác kiểm tra lại trước khi dùng tên mới.
+text.en: Scientists compare a new species with all its known relatives. They study a **specimen**, a real example kept in a museum. They measure its body and count its features. Other scientists check the work before the name is used.
+text.vi: Các nhà khoa học so một loài mới với mọi loài họ hàng đã biết. Họ nghiên cứu một mẫu vật, là một cá thể thật giữ trong bảo tàng. Họ đo cơ thể và đếm các đặc điểm của nó. Các nhà khoa học khác kiểm tra lại trước khi dùng tên.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), mẫu `museumDrawer` khung ngang nền kem: một ngăn kéo gỗ mở, trong đó ba hàng bọ cánh cứng cùng dáng nằm ngay ngắn trên nền trắng; một con ở góc khác hơn một chút (sọc trên lưng khác), không làm nổi quá. Không nhãn, không chữ, không ghim to, không tay, không mũi tên.
 image.alt.en: A museum drawer with rows of similar beetles
 image.alt.vi: Ngăn kéo bảo tàng có những hàng bọ gần giống nhau
 > [CẦN KIỂM] Mô tả loài mới: so mẫu vật với các loài họ hàng gần (hình thái, thường thêm ADN); chọn một mẫu chuẩn (holotype) lưu ở bảo tàng; bài mô tả được nhà khoa học khác đọc duyệt trước khi in. Nguồn (chưa mở): Natural History Museum (London), "How are new species discovered and named?"; International Commission on Zoological Nomenclature, "What is a type specimen?". Chữ cho trẻ không nói ADN. Đoạn này trả lời Dừng lại nghĩ.
 
 #### paragraph read_p4
-text.en: Each species gets a two-part **scientific name** that shows its group. The tiger is Panthera tigris. The lion is Panthera leo. The first word is the **genus**, a small group of close relatives. Scientists everywhere use the same name, in every language.
-text.vi: Mỗi loài có một tên khoa học gồm hai phần, cho biết nhóm của loài đó. Hổ là Panthera tigris. Sư tử là Panthera leo. Chữ đầu là tên chi, một nhóm nhỏ gồm các loài họ hàng gần. Nhà khoa học ở mọi nơi dùng cùng một tên, dù nói tiếng gì.
+text.en: Each species gets a two-part name that shows its group. The tiger is Panthera tigris. The lion is Panthera leo. The first word is the **genus**, a small group of close relatives. Scientists in every country use the same **scientific name**.
+text.vi: Mỗi loài có một cái tên gồm hai phần, cho biết nhóm của loài đó. Hổ là Panthera tigris. Sư tử là Panthera leo. Chữ đầu là tên chi, một nhóm nhỏ gồm các loài họ hàng gần. Nhà khoa học ở mọi nước dùng cùng một tên khoa học.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), mẫu `bigCats` khung ngang nền kem: một con hổ và một con sư tử đứng cạnh nhau trên đồng cỏ khô, cùng tư thế, thấy rõ dáng mèo lớn giống nhau. Không chữ, không tên Latinh, không mũi tên.
 image.alt.en: A tiger and a lion standing side by side
 image.alt.vi: Hổ và sư tử đứng cạnh nhau
 > [CẦN KIỂM] Hổ *Panthera tigris*, sư tử *Panthera leo*, cùng chi *Panthera* (với báo hoa mai, báo đốm). Tên hai phần: chi và tính ngữ loài, dùng chung mọi ngôn ngữ. Nguồn (chưa mở): Encyclopaedia Britannica, "Binomial nomenclature", "Panthera"; Natural History Museum (London), "What is a scientific name?". Chữ cho trẻ không in nghiêng (định dạng chỉ có `**`). **Cách đọc (pm 05/12, quyết định 4):** chữ trên màn giữ "Panthera tigris", "Panthera leo"; giọng EN đọc nguyên; giọng VI đọc phiên âm: Panthera đọc là Pan-te-ra, tigris đọc là ti-grít, leo (trong "Panthera leo" và "tigris và leo") đọc là lê-ô. Định dạng bài không có dòng chữ đọc riêng, nên dev đưa cách đọc vào bảng phiên âm `READINGS` của CLI (xem Ghi chú cho dev).
 
 #### paragraph read_p5
-text.en: Groups fit inside bigger groups. The tiger belongs to the cat family. Cats are mammals, and mammals are vertebrates. Vertebrates are animals, and animals are living things. Plants, fungi and microorganisms share that biggest group too.
-text.vi: Nhóm nằm trong nhóm lớn hơn. Hổ thuộc họ mèo. Họ mèo là thú, và thú là động vật có xương sống. Động vật có xương sống là động vật, và động vật là sinh vật. Thực vật, nấm và vi sinh vật cũng ở trong nhóm lớn nhất ấy.
+text.en: The tiger belongs to the cat family. Cats are mammals, and mammals are vertebrates. Animals, plants, fungi and microorganisms are living things. Many species are still unknown. Scientists keep finding them and sorting them, group by group.
+text.vi: Hổ thuộc họ mèo. Họ mèo là thú, và thú là động vật có xương sống. Động vật, thực vật, nấm và vi sinh vật đều là sinh vật sống. Nhiều loài vẫn chưa ai biết. Các nhà khoa học cứ tiếp tục tìm ra và xếp chúng vào nhóm, từng nhóm một.
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), mẫu `nestedCount` khung ngang 2:1 nền kem: sáu cụm giấy cắt xếp thành hàng từ trái sang phải, mỗi cụm ít thành viên hơn cụm trước: cụm một (cây, nấm mũ, vòng tròn sáng có vi sinh vật, cá, chim, con hổ); cụm hai (cá, ong, chim, con hổ); cụm ba (cá, chim, con hổ); cụm bốn (dơi, con hổ); cụm năm (mèo nhà, con hổ); cụm sáu (chỉ con hổ). Cùng một con hổ ở mọi cụm. **Không** vòng tròn lồng có nhãn, không cành cây nối nhóm (không cây phát sinh), không mũi tên, không chữ, không số. Cắt khung 2:1 để dùng chung câu hỏi mở 5:2.
 image.alt.en: Six groups shrinking down to just one tiger
 image.alt.vi: Sáu nhóm nhỏ dần tới chỉ còn một con hổ
@@ -226,7 +231,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ vựng
-term_keys: relative, specimen, scientific_name, genus
+term_keys: specimen, scientific_name, genus, relative
 
 ## Chơi
 
@@ -343,10 +348,10 @@ image.brief: Dùng lại hình `read_p1`.
 image.alt.en: A thick, misty rainforest with many layers of leaves
 image.alt.vi: Rừng mưa rậm rạp, nhiều tầng lá, có sương mù
 answer: true
-hint.en: Think about the saola and the tiny frog.
-hint.vi: Em nghĩ tới sao la và chú ếch tí hon.
-explanation_correct.en: Yes. Thousands of new species are found every year, most of them small.
-explanation_correct.vi: Đúng rồi. Mỗi năm có hàng nghìn loài mới được tìm ra, phần lớn là loài nhỏ.
+hint.en: Think about the tiny frog and the many small beetles.
+hint.vi: Em nghĩ tới chú ếch tí hon và rất nhiều loài bọ nhỏ.
+explanation_correct.en: Yes. Many species are hidden in the sea, mountains and rainforests, so more are found.
+explanation_correct.vi: Đúng rồi. Nhiều loài ẩn dưới biển, trên núi và trong rừng mưa, nên vẫn tìm ra thêm.
 explanation_wrong.en: It is true. Scientists find thousands of new species each year.
 explanation_wrong.vi: Câu này đúng. Mỗi năm các nhà khoa học tìm ra hàng nghìn loài mới.
 feedback_false.en: Even big animals, like the saola, were found not long ago.
@@ -420,8 +425,8 @@ image.alt.vi: Sao la, mang lớn và một chú ếch tí hon
 answer: q3_spot, q3_collect, q3_compare, q3_check, q3_name
 hint.en: Think about what scientists need before they can compare anything.
 hint.vi: Em nghĩ xem nhà khoa học cần có gì trước khi so sánh.
-explanation_correct.en: Yes. Spot it, keep a specimen, compare, get it checked, then name it.
-explanation_correct.vi: Đúng rồi. Phát hiện, giữ mẫu vật, so sánh, nhờ kiểm tra, rồi đặt tên.
+explanation_correct.en: Yes. Scientists need a specimen to compare, so keeping one comes before comparing.
+explanation_correct.vi: Đúng rồi. Các nhà khoa học cần mẫu vật để so sánh, nên giữ mẫu vật đứng trước bước so sánh.
 explanation_wrong.en: First spot it and keep a specimen. Compare, get it checked, then name it.
 explanation_wrong.vi: Trước hết phát hiện và giữ mẫu vật. So sánh, nhờ kiểm tra, rồi mới đặt tên.
 > DOK 2: áp đoạn ba, bốn vào một chuỗi bước. Năm thẻ giấy cắt khung `order_item` cùng một con bọ cánh cứng xanh lam (như ba `think`), mỗi thẻ một chặng. Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo. Hình câu hỏi app ẩn.
@@ -531,11 +536,12 @@ image.alt.en: A tiny pale eight-legged animal on a cave wall
 image.alt.vi: Con vật tí hon nhạt màu tám chân trên vách hang
 hint.en: Count its legs, then think about which group shares that feature.
 hint.vi: Em đếm chân nó, rồi nghĩ xem nhóm nào có cùng đặc điểm ấy.
-explanation_correct.en: Yes. Arachnids, like spiders and scorpions, have eight legs and no wings.
-explanation_correct.vi: Đúng rồi. Lớp hình nhện, như nhện và bọ cạp, có tám chân và không có cánh.
+explanation_correct.en: Yes. Spiders and scorpions have eight legs and no wings, so the new animal matches arachnids.
+explanation_correct.vi: Đúng rồi. Nhện và bọ cạp có tám chân và không có cánh, nên con vật mới giống lớp hình nhện.
 explanation_wrong.en: Compare it with arachnids. They have eight legs and no wings.
 explanation_wrong.vi: Hãy so với lớp hình nhện. Chúng có tám chân và không có cánh.
-> DOK 3 "chọn bằng chứng và suy": bé dùng đặc điểm quan sát được (bài 7) và nhóm của bài 3 (người A: `arachnid` core, `crustacean` extra) cho một con vật mới trong cảnh mới; bước "so với họ hàng" của đoạn ba. Câu hỏi ba câu, chín, bảy và chín từ. Bốn lựa chọn giấy cắt khung dọc 4:5 nền kem, mỗi lựa chọn một nhóm đại diện. Hình câu hỏi app ẩn.
+> dựa trên bài 03 đoạn hai và đoạn năm (capstone ôn; pm nhận 09/12): nhóm lớp hình nhện, tám chân, đã dạy ở bài 03 của chủ đề; bài 08 không nhắc lại trong đoạn đọc.
+> DOK 3 "chọn bằng chứng và suy": bé dùng đặc điểm quan sát được (bài 7) và nhóm của bài 3 (người A: `arachnid` core; vòng 2 SK-147: nhãn sai "Crustaceans, like crabs" đổi thành "Crabs and shrimps", bỏ chữ `crustacean`, cùng ý, giữ `version`) cho một con vật mới trong cảnh mới; bước "so với họ hàng" của đoạn ba. Câu hỏi ba câu, chín, bảy và chín từ. Bốn lựa chọn giấy cắt khung dọc 4:5 nền kem, mỗi lựa chọn một nhóm đại diện. Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Lớp hình nhện: tám chân, không cánh, không râu (nhện, bọ cạp, ve, bét; nhiều loài sống trong hang). Côn trùng: sáu chân. Giáp xác như cua: mười chân. Nguồn như `_topic.md` mục `spiders_are_insects`.
 
 #### option q5_arachnids
@@ -560,8 +566,8 @@ image.alt.vi: Bọ cánh cứng và con ong trên đá
 correct: false
 feedback.en: Crabs have ten legs and a hard shell. Count this animal's legs again.
 feedback.vi: Cua có mười chân và mai cứng. Em đếm lại chân con vật này nhé.
-label.en: Crustaceans, like crabs
-label.vi: Giáp xác, như cua
+label.en: Crabs and shrimps
+label.vi: Cua và tôm
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), cùng khung, cùng nền đá: một con cua đỏ nâu càng khép. Không chữ, không mũi tên.
 image.alt.en: A red-brown crab on a rock
 image.alt.vi: Con cua nâu đỏ trên đá
@@ -599,12 +605,12 @@ image.alt.en: A white butterfly on a garden flower
 image.alt.vi: Con bướm trắng đậu trên bông hoa trong vườn
 hint.en: Think about the frog smaller than a fingernail.
 hint.vi: Em nghĩ tới chú ếch nhỏ hơn móng tay.
-explanation_correct.en: Thousands of new species are named every year, and many more wait to be found.
-explanation_correct.vi: Mỗi năm có hàng nghìn loài mới được đặt tên, và còn rất nhiều loài chờ được tìm ra.
+explanation_correct.en: Many species are still unknown, so scientists keep finding and naming new ones.
+explanation_correct.vi: Nhiều loài vẫn chưa ai biết, nên các nhà khoa học cứ tìm ra và đặt tên loài mới.
 explanation_wrong.en: Na is not right. Scientists still find new species every year.
 explanation_wrong.vi: Na chưa đúng. Mỗi năm các nhà khoa học vẫn tìm ra loài mới.
-feedback_true.en: The saola was only found about thirty years ago. More are still out there.
-feedback_true.vi: Sao la mới được tìm ra khoảng ba mươi năm trước. Còn nhiều loài nữa ngoài kia.
+feedback_true.en: The saola was found only recently. More are still out there.
+feedback_true.vi: Sao la mới được tìm ra cách đây không lâu. Còn nhiều loài nữa ngoài kia.
 > DOK 3: bắt lỗi lời Na (ý sai `all_species_known`). `explanation_correct` đứng một mình (thẻ ôn), mười bốn từ. Lời Na mười một từ.
 > [CẦN KIỂM] Ước tính số loài trên Trái Đất lớn hơn nhiều số đã đặt tên (khoảng hai triệu loài đã mô tả; ước tính tổng từ vài triệu tới hàng chục triệu, chưa kể vi sinh vật). Nguồn (chưa mở): Mora và cộng sự (2011), PLOS Biology, "How many species are there on Earth and in the ocean?"; Natural History Museum (London). Chữ cho trẻ không nêu số.
 
@@ -642,18 +648,7 @@ text.vi: So sánh rồi đặt tên
 
 ## Từ vựng
 
-> Bốn từ core (relative, specimen, scientific name, genus), không từ `extra`. Cả bốn in đậm một lần ở phần Đọc: `**relatives**{relative}`, `**specimen**` (đoạn ba), `**scientific name**`, `**genus**` (đoạn bốn). `species` core Discoverer *Bảo vệ thiên nhiên*; `kingdom` bài 1; `vertebrate` bài 2; `microorganism` bài 5: không lặp.
-
-### relative
-id: 2dc663ea-0621-4e02-a74f-34d6498103e8
-tier: core
-term.en: relative
-term.vi: họ hàng (loài gần gũi)
-example.en: The lion is a close relative of the tiger.
-example.vi: Sư tử là họ hàng gần của hổ.
-image.brief: Dùng lại hình `read_p5`.
-image.alt.en: Six groups shrinking down to just one tiger
-image.alt.vi: Sáu nhóm nhỏ dần tới chỉ còn một con hổ
+> Bốn từ core (specimen, scientific name, genus, relative), không từ `extra`. Vòng 2 (SK-147, 09/12): schema đòi ≥ 4 từ nên đưa `relative` về lại mục Từ vựng, giữ id cũ. `relative` là từ thường (đoạn ba, bốn: "relatives" chữ thường, không in đậm) nên K14 máy vẫn 3 (máy đếm chữ in đậm và nhãn); nếu máy đếm thêm thì K14 = 4, đúng trần. Ba từ đầu in đậm một lần ở phần Đọc: `**specimen**` (đoạn ba), `**scientific name**`, `**genus**` (đoạn bốn). `species` core Discoverer *Bảo vệ thiên nhiên*; `kingdom` bài 1; `vertebrate` bài 2; `microorganism` bài 5: không lặp.
 
 ### specimen
 id: 68ca2676-da18-45b5-a588-d426b3ec69c6
@@ -687,6 +682,17 @@ example.vi: Hổ và sư tử thuộc cùng một chi.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A tiger and a lion standing side by side
 image.alt.vi: Hổ và sư tử đứng cạnh nhau
+
+### relative
+id: 2dc663ea-0621-4e02-a74f-34d6498103e8
+tier: core
+term.en: relative
+term.vi: họ hàng (loài gần nhau)
+example.en: Scientists compare a new beetle with its close relatives.
+example.vi: Các nhà khoa học so con bọ mới với họ hàng gần của nó.
+image.brief: Dùng lại hình `read_think_compare`.
+image.alt.en: A blue beetle beside a row of similar beetles
+image.alt.vi: Con bọ xanh lam bên hàng bọ trông gần giống
 
 ## Thưởng
 
@@ -727,7 +733,7 @@ image.alt.vi: Chồn olinguito lông nâu cam xù trên cành cây
 | `read_p2` | đoạn hai, hình câu q3 (ẩn) | 2 |
 | `read_p3` | đoạn ba, hình câu q2 (ẩn), từ `specimen` | 3 |
 | `read_p4` | đoạn bốn, hình câu q4 (hiện), từ `genus` | 3 |
-| `read_p5` | đoạn năm, câu hỏi mở (hiện), từ `relative` | 3 |
+| `read_p5` | đoạn năm, câu hỏi mở (hiện) (từ `relative` đã bỏ 09/12) | 2 |
 | `q3_name` | thẻ q3 (hiện), từ `scientific_name` | 2 |
 | còn lại | một chỗ | 1 |
 
@@ -742,5 +748,5 @@ image.alt.vi: Chồn olinguito lông nâu cam xù trên cành cây
 - **Tham chiếu:** `misconception: all_species_known` (q6) → `_topic.md`.
 - **Số từ (đếm tay, máy đếm lại):** năm đoạn 44 · 48 · 44 · 44 · 37 = 217; câu Dừng lại nghĩ mười lăm (hai câu); câu hỏi mở 11; câu mẫu 34. Câu EN dài nhất mười lăm từ (`explanation_correct` q6, `done` Chơi tính lại); còn lại tối đa mười bốn.
 - **Tên Latinh, giọng VI (pm 05/12):** chữ trên màn giữ nguyên; giọng VI đọc phiên âm "Pan-te-ra ti-grít", "Pan-te-ra lê-ô". Chỗ có tên: đoạn bốn `read_p4` (`text.vi`), câu q4 (`prompt.vi`, `explanation_correct.vi`), lựa chọn `q4_species` (`feedback.vi`: "tigris và leo"). Đề xuất thêm vào `READINGS`: `panthera` → "pan te ra", `tigris` → "ti grít". **Không** thêm `leo` một mình, vì "leo" là chữ tiếng Việt (leo cây) ở bài khác; cần khớp theo cụm ("Panthera leo", "tigris và leo") hoặc bảng nhận khoá nhiều chữ. Nếu CLI chưa làm được thì báo, biên tập cân nhắc cách khác.
-- **Giọng đọc:** VI không chữ số; nghe thử "sao la", "mang lớn", "Pa-pua Niu Ghi-nê", "mẫu vật", "tên khoa học", "chi", "Panthera tigris", "Panthera leo", "lớp hình nhện", "giáp xác", "họ trâu bò", "chồn olinguito". EN nghe thử "saola", "muntjac", "Papua New Guinea", "specimen", "genus", "Panthera tigris", "arachnids", "crustaceans", "olinguito".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** species, microorganisms, rainforests, saola, muntjac, fingernail, relatives, specimen, museum, scientific, genus, Panthera, vertebrates, mammals, fossil, habitat, predator, arachnids, crustaceans, cattle, antelope, olinguito, brand-new.
+- **Giọng đọc:** VI không chữ số; nghe thử "sao la", "mang lớn", "Pa-pua Niu Ghi-nê", "mẫu vật", "tên khoa học", "chi", "Panthera tigris", "Panthera leo", "lớp hình nhện", "cua và tôm", "họ trâu bò", "chồn olinguito". EN nghe thử "saola", "muntjac", "Papua New Guinea", "specimen", "genus", "Panthera tigris", "arachnids", "shrimps", "olinguito".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** species, microorganisms, rainforests, saola, muntjac, fingernail, relatives, specimen, museum, scientific, genus, Panthera, vertebrates, mammals, fossil, habitat, predator, arachnids, shrimps, cattle, antelope, olinguito, brand-new.

@@ -674,11 +674,12 @@ export function kitten(x, y, s = 1, o = {}) {
  * Bò nâu đỏ có mảng kem. young: bê con (chân dài tương đối, không sừng). belly/ghost: bò mẹ có bóng bê. pose: "stand" |
  * "lie" (bê nằm cuộn). graze: cúi đầu. s = 1 ≈ dài 420, cao 300.
  */
-export function cow(x, y, s = 1, { dir = 1, young: isYoung = false, belly = false, ghost = false, pose = "stand", closed = false, graze = false } = {}) {
+export function cow(x, y, s = 1, { dir = 1, young: isYoung = false, belly = false, ghost = false, pose = "stand", closed = false, graze = false, twoHorns = false, softNeck = false } = {}) {
   const L = mk(x, y, s, dir), c = isYoung ? { ...V.cow, face: mix(V.cow.face, "#C99464", 0.45), deep: mix(V.cow.deep, "#A8784C", 0.4) } : V.cow;
   let out = "";
   const headAt = (hx, hy, r, shut) => {
-    let h = g(P(blob([L.pt(hx - r * 0.6, hy - r * 0.5), L.pt(hx - r * 1.05, hy - r * 0.72), L.pt(hx - r * 0.7, hy - r * 0.2)]), c.deep), "paperFlat"); // tai
+    let h = twoHorns && !isYoung ? g(P(ribbonL(L, [[hx - r * 0.6, hy - r * 0.7], [hx - r * 0.62, hy - r * 1.18], [hx - r * 0.38, hy - r * 1.34]], 10, 4, 6), mix(V.tusk, c.deep, 0.35)), "paperFlat") : "";
+    h += g(P(blob([L.pt(hx - r * 0.6, hy - r * 0.5), L.pt(hx - r * 1.05, hy - r * 0.72), L.pt(hx - r * 0.7, hy - r * 0.2)]), c.deep), "paperFlat"); // tai
     h += g(P(blob([L.pt(hx - r * 0.7, hy - r * 0.6), L.pt(hx, hy - r * 0.95), L.pt(hx + r * 0.7, hy - r * 0.5), L.pt(hx + r * 1.15, hy + r * 0.5), L.pt(hx + r * 0.9, hy + r * 1.0), L.pt(hx + r * 0.1, hy + r * 0.6), L.pt(hx - r * 0.7, hy + r * 0.1)]), c.face));
     h += g(P(blob([L.pt(hx - r * 0.1, hy - r * 0.9), L.pt(hx + r * 0.4, hy - r * 0.85), L.pt(hx + r * 0.95, hy + r * 0.4), L.pt(hx + r * 0.6, hy + r * 0.45), L.pt(hx + r * 0.1, hy - r * 0.3)]), c.light), "paperCut"); // sọc trắng trán
     h += g(P(blob([L.pt(hx + r * 0.6, hy + r * 0.45), L.pt(hx + r * 1.2, hy + r * 0.45), L.pt(hx + r * 1.12, hy + r * 1.02), L.pt(hx + r * 0.7, hy + r * 1.0)]), c.nose), "paperFlat");
@@ -702,7 +703,8 @@ export function cow(x, y, s = 1, { dir = 1, young: isYoung = false, belly = fals
   out += g(P(blob([L.pt(-170, bodyTop + 40), L.pt(-90, bodyTop + 20), L.pt(-60, bodyTop + 90), L.pt(-120, bodyBot - 10), L.pt(-180, bodyBot - 30)]), c.light) + P(blob([L.pt(40, bodyTop + 30), L.pt(110, bodyTop + 26), L.pt(120, bodyTop + 90), L.pt(60, bodyTop + 100)]), c.light), "paperCut");
   if (ghost) out += young(L.X(-20), L.Y((bodyTop + bodyBot) / 2 + 20), 56, "calf", { dir: L.dir });
   out += g(legShape(L, -170, legTop, legBot, 42, 28, c.face, { hoof: T.than_tre }) + legShape(L, 150, legTop, legBot, 42, 28, c.face, { hoof: T.than_tre }), "paperE");
-  out += g(P(ribbonL(L, [[150, bodyTop + 40], [200, bodyTop + (graze ? 120 : 40)], [226, bodyTop + (graze ? 200 : 20)]], 70, 50), c.face), "paperE"); // cổ
+  if (softNeck && !graze) out += g(P(blob([L.pt(90, bodyTop + 6), L.pt(160, bodyTop - 14), L.pt(222, bodyTop - 36), L.pt(262, bodyTop - 8), L.pt(262, bodyTop + 50), L.pt(222, bodyTop + 98), L.pt(176, bodyTop + 130), L.pt(120, bodyTop + 140), L.pt(96, bodyTop + 80)]), c.face), "paperE"); // cổ khối: dày ở vai, thon dần về đầu, yếm bò
+  else out += g(P(ribbonL(L, [[150, bodyTop + 40], [200, bodyTop + (graze ? 120 : 40)], [226, bodyTop + (graze ? 200 : 20)]], 70, 50), c.face), "paperE"); // cổ
   out += headAt(graze ? 250 : 246, graze ? bodyTop + 230 : bodyTop - 2, isYoung ? 54 : 50, closed);
   return out;
 }

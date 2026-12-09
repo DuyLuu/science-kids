@@ -21,17 +21,21 @@ vi: Động vật có xương sống
 en: I can sort vertebrates into five groups by their characteristics.
 vi: Em xếp được động vật có xương sống vào năm nhóm theo đặc điểm.
 > Mười từ EN. G1–G5: một nhóm sinh vật chung. Ví dụ cá, ếch, trăn, chim cánh cụt, dơi, cá heo, cá voi, sóc; không ví dụ nào chỉ có ở Việt Nam.
-> Ranh giới: Explorer *Gọi tên và nhóm động vật* bài 2, 3, 4, 7 đã dạy `mammal`, `bird`, `reptile`, `fish`, `amphibian`, `feathers`, `scales`, `gills`, `backbone`; Discoverer *Hô hấp* đã dạy `lungs`. Không in đậm lại. Phần mới: chữ `vertebrate`, năm nhóm xếp theo đặc điểm, hằng nhiệt, da ẩm của lưỡng cư, cá heo thở qua lỗ thở nên là thú.
+> Ranh giới: Explorer *Gọi tên và nhóm động vật* bài 2, 3, 4, 7 đã dạy `mammal`, `bird`, `reptile`, `fish`, `amphibian`, `feathers`, `scales`, `gills`, `backbone`; Discoverer *Hô hấp* đã dạy `lungs`. Riêng `amphibian`, `reptile` trong Scientist vẫn tính K14 là từ mới (SK-147 luật dòng 29, đính chính 09/12): `amphibian` in đậm một lần ở đoạn hai (tả ếch rồi mới gọi tên), `reptile` nói sau khi tả rắn, không in đậm. Phần mới: chữ `vertebrate`, năm nhóm xếp theo đặc điểm, hằng nhiệt, da ẩm của lưỡng cư, cá heo thở qua một lỗ trên đầu nên là thú (không dạy chữ `blowhole`).
 
 ## Ý chính
-1.en: Vertebrates are sorted into five groups: fish, amphibians, reptiles, birds and mammals.
-1.vi: Động vật có xương sống chia thành năm nhóm: cá, lưỡng cư, bò sát, chim và thú.
-2.en: Birds and mammals are warm-blooded: their bodies stay warm on cold days.
-2.vi: Chim và thú là động vật hằng nhiệt: cơ thể chúng luôn ấm, cả vào ngày lạnh.
+1.en: Animals with a backbone fall into five groups by their features.
+1.vi: Động vật có xương sống chia thành năm nhóm theo đặc điểm.
+2.en: Birds and mammals keep their bodies warm on cold days.
+2.vi: Chim và thú giữ cơ thể ấm cả vào ngày lạnh.
 3.en: Scientists look at many characteristics together, not just one.
 3.vi: Các nhà khoa học xem nhiều đặc điểm cùng lúc, không chỉ một.
-> Từ cụ thể tới trừu tượng: năm nhóm → một đặc điểm chia đôi năm nhóm (hằng nhiệt) → luật chung khi xếp (xem nhiều đặc điểm cùng lúc). Câu EN mười hai, mười hai, chín từ.
-> Ghép ý chính với đoạn đọc (đếm tay; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu); ý hai ↔ đoạn ba (trùng nguyên câu đầu); ý ba ↔ đoạn bốn (trùng nguyên câu đầu). Đoạn một, năm không ghép ý chính.
+> Từ cụ thể tới trừu tượng: năm nhóm → một đặc điểm chia đôi năm nhóm (giữ ấm cơ thể) → luật chung khi xếp (xem nhiều đặc điểm cùng lúc). Câu EN mười một, chín, chín từ.
+> Ghép ý chính với câu đầu đoạn (đếm tay theo luật key-points): ý một ↔ đoạn hai (câu đầu "Animals with backbones fall into five groups.": chung animals, backbone, fall, five, groups = 5; đoạn một chung 0, đoạn bốn 0, đoạn năm chỉ group = 1); ý hai ↔ đoạn ba (trùng nguyên câu đầu; chung với đoạn hai chỉ birds, mammals = 2, thấp hơn nên không hoà điểm); ý ba ↔ đoạn bốn (trùng nguyên câu đầu). Đoạn một, năm không ghép ý chính.
+> K1–K16 (SK-147, 09/12): trước khi sửa trượt K5 (thiếu câu hỏi trục, câu hỏi dẫn), K8 (câu đầu đoạn ba có chữ in đậm `warm-blooded`; ý chính hai đặt tên thuật ngữ), K10 (đoạn hai khoảng 260 ký tự, sát trần). K14 máy 4 (số dev đo HEAD: vertebrate, warm-blooded, blowhole, bottlenose dolphin; `moist` máy không đếm), tay 4 (vertebrate, warm-blooded, moist, blowhole), không vượt trần bốn nên không phải bỏ từ nào; không thay đổi so với HEAD. Bậc: sửa tại chỗ. Sau sửa: đạt K1–K16.
+> Vòng 4 (SK-147, 09/12, pm đính chính dòng 83): K14 thật trước vòng này là 5 (vertebrate, warm-blooded, blowhole, amphibian, reptile; `moist` tính từ thường) và ý 1 có ba thuật ngữ (K8 trượt). Sau vòng: K14 thật = 4 (vertebrate, warm-blooded, amphibian, reptile); `bottlenose dolphin` nhãn thẻ Chơi nhận mức bài (pm 09/12); `moist` từ thường, vẫn có khối từ vựng. Đã bỏ chữ `blowhole` khỏi chữ bé đọc, ý 1 viết lại ("Animals with a backbone fall into five groups by their features.": một chủ đề, không thuật ngữ mới, không tên năm nhóm) để K8 đạt; tên các nhóm ra ở đoạn hai sau khi tả (K3). K15 đoạn hai: ba câu sự kiện mới (cá, ếch, rắn), bốn câu đỡ (khung, hai câu gọi tên, chim và thú nêu tên).
+> Vòng 3 (SK-147, 09/12): K13 q2 `explanation_correct` ("Reptiles have dry scales and lay eggs on land, and a python does both") và q6 `explanation_correct` ("…milk, so it is a mammal") thêm lý do, không lặp đề; `version` giữ. Ý chính một (`02:27`) giữ theo quyết định pm.
+> Soát K5, K8, K10, K13: K5 có câu hỏi trục + câu hỏi dẫn, đoạn năm trả lời; K8 ý chính hai nói điều bé quan sát được (giữ ấm), tên `warm-blooded` ra sau ở câu hai đoạn ba; K10 đoạn ≤245 ký tự, câu ≤12 từ; K13 giải thích, gợi ý, phản hồi ≤15 từ mỗi câu (đếm tay), không `**` trong `text.vi`.
 
 ## Khởi động
 
@@ -119,10 +123,12 @@ image.alt.vi: Con mèo nhà cạnh con sư tử
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười một từ EN (đếm tay 04/12: bốn mươi ba, bốn mươi hai, bốn mươi mốt, bốn mươi lăm, bốn mươi), mỗi câu tối đa mười ba từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 225 · 260 · 245 · 240 · 240. VI khoảng 230 · 240 · 230 · 215 · 235. Dưới mức 290 / 270.
+> Câu hỏi trục: How do scientists sort vertebrates into groups? · Các nhà khoa học xếp động vật có xương sống vào nhóm thế nào?
+> Viết lại 09/12 (SK-147). Mỗi câu EN tối đa mười hai từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 226 · 240 · 236 · 230 · 239 (vòng 4: đoạn hai viết lại 240, đoạn bốn bỏ `blowhole` 230); VI khoảng 232 · 204 · 235 · 232 · 235. Tất cả dưới 245. Câu hỏi dẫn ở đoạn bốn ("Is a dolphin a fish?"); đoạn năm trả lời câu hỏi trục. Đoạn ba bỏ chi tiết "trứng vỏ cứng" của chim (đoạn dưới 245 ký tự); ý này vẫn có ở câu hỏi mở.
+> Câu đầu mỗi đoạn không in đậm, không câu định nghĩa. Đoạn ba mở bằng "Birds and mammals keep their bodies warm on cold days." rồi mới gọi tên `warm-blooded`.
 > Mạch: em sờ xương sống của mình → năm nhóm và đặc điểm của cá, lưỡng cư, bò sát → chim, thú và hằng nhiệt → cá heo có vây mà là thú: xem nhiều đặc điểm cùng lúc → mỗi nhóm có vài đặc điểm thành viên nào cũng có.
 > Dừng lại nghĩ sau đoạn ba: cá heo thuộc nhóm nào; đoạn bốn trả lời. Không chấm (D6).
-> Từ in đậm: vertebrate (đoạn một), moist (đoạn hai), warm-blooded (đoạn ba), blowhole (đoạn bốn).
+> Từ in đậm: vertebrate (đoạn một), moist và amphibians (đoạn hai), warm-blooded (đoạn ba). Đoạn bốn không còn từ in đậm (nói "a hole on its head").
 > Hình: bốn ảnh thật (ếch trong ao, thằn lằn phơi nắng, cá heo thở, chim cánh cụt) và một hình giấy cắt (con mèo thấy xương sống).
 
 ### read
@@ -139,25 +145,26 @@ text.vi: Em lấy ngón tay vuốt dọc giữa lưng mình. Những chỗ gồ 
 image.brief: [hình vẽ] Giấy cắt style E (SK-107), khung ngang 3:2, nền kem: dáng một con mèo đang bước nhìn nghiêng, màu cam ấm; dọc lưng là một chuỗi đốt xương nhỏ màu kem nối nhau từ cổ tới đuôi, hiện như nhìn xuyên qua lớp giấy mờ. Không cơ quan khác, không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): cat silhouette with backbone showing illustration
 image.alt.en: A cat shape with its backbone showing
 image.alt.vi: Dáng con mèo thấy rõ xương sống
-> Bốn mươi ba từ; câu dài nhất mười từ. Câu một rủ bé tự sờ lưng mình (không cần đồ, không cần người lớn).
+> Câu dài nhất mười từ. Câu một rủ bé tự sờ lưng mình (không cần đồ, không cần người lớn).
 > [CẦN KIỂM] Xương sống gồm nhiều đốt sống, bao quanh và bảo vệ tuỷ sống (bó dây thần kinh); chữ cho trẻ nói "protects the nerves inside". Nguồn (chưa mở): Natural History Museum (London), "What is a vertebrate?"; Encyclopaedia Britannica, "Vertebral column".
 
 #### paragraph read_p2
-text.en: Vertebrates are sorted into five groups: fish, amphibians, reptiles, birds and mammals. Fish live in water and breathe with gills. Amphibians, like frogs, have **moist** skin and lay jelly eggs in water. Reptiles have dry scales and lay eggs with leathery shells.
-text.vi: Động vật có xương sống chia thành năm nhóm: cá, lưỡng cư, bò sát, chim và thú. Cá sống dưới nước và thở bằng mang. Lưỡng cư, như ếch, có da ẩm và đẻ trứng có lớp nhầy trong nước. Bò sát có vảy khô và đẻ trứng vỏ dai.
+text.en: Animals with backbones fall into five groups. Fish breathe with gills. Frogs have **moist** skin and lay eggs in water. They are **amphibians**. Snakes have dry scales and lay eggs on land. They are reptiles. Birds and mammals are the other groups.
+text.vi: Động vật có xương sống chia thành năm nhóm. Cá thở bằng mang. Ếch có da ẩm và đẻ trứng trong nước. Chúng là lưỡng cư. Rắn có vảy khô và đẻ trứng trên cạn. Chúng là bò sát. Chim và thú là hai nhóm còn lại.
 image.brief: [ảnh] Một con ếch ngồi ở chỗ nước nông trong ao, nửa thân trên mặt nước, nhìn nghiêng (Commons CC0, CC BY); khác ảnh ếch của Explorer và của chủ đề *Vòng đời và sinh sản*. Không người, không tay, không chữ. Từ khoá tìm ảnh (EN): frog sitting shallow pond water
 image.alt.en: A frog sitting in a shallow pond
 image.alt.vi: Con ếch ngồi trong ao nước nông
-> Bốn mươi hai từ; câu dài nhất mười hai từ (câu một, câu ba). Năm nhóm theo cách xếp quen dùng ở trường; người duyệt có thể thêm một dòng ghi chú (không cho trẻ) rằng các nhà khoa học còn chia "cá" thành nhiều nhóm.
-> [CẦN KIỂM] Lưỡng cư đẻ trứng không vỏ, bọc lớp nhầy, trong nước hay chỗ ẩm; bò sát đẻ trứng có vỏ dai (rùa, rắn, thằn lằn) hay vỏ cứng (cá sấu), một số loài rắn, thằn lằn đẻ con. Nguồn (chưa mở): Natural History Museum (London), "Amphibians"; Encyclopaedia Britannica, "Reptile". Chữ cho trẻ nói "lay eggs with leathery shells" như nét chung của nhóm.
+> Vòng 4 (09/12): câu dài nhất chín từ ("Snakes have dry scales and lay eggs on land."), câu đầu "Animals with backbones fall into five groups." không có thuật ngữ mới; tả ếch rồi mới gọi `amphibians` (in đậm một lần), tả rắn rồi mới gọi reptiles (không in đậm), chim và thú chỉ nêu tên (đoạn ba nói tiếp). Ký tự EN 240, VI 204. "Lay eggs on land" khớp câu q2 (trăn); bỏ "vỏ dai" cho đỡ chữ khó.
+> Năm nhóm theo cách xếp quen dùng ở trường; người duyệt có thể thêm một dòng ghi chú (không cho trẻ) rằng các nhà khoa học còn chia "cá" thành nhiều nhóm.
+> [CẦN KIỂM] Lưỡng cư đẻ trứng không vỏ, bọc lớp nhầy, trong nước hay chỗ ẩm; bò sát đẻ trứng trên cạn (vỏ dai hay vỏ cứng; rùa biển lên bãi cát đẻ), một số loài rắn, thằn lằn đẻ con. Nguồn (chưa mở): Natural History Museum (London), "Amphibians"; Encyclopaedia Britannica, "Reptile". Chữ cho trẻ nói "lay eggs on land" như nét chung của nhóm (vòng 4 đổi từ "leathery shells").
 
 #### paragraph read_p3
-text.en: Birds and mammals are **warm-blooded**: their bodies stay warm on cold days. Birds have feathers and lay eggs with hard shells. Mammals have hair and feed their young milk. Fish, amphibians and reptiles warm up or cool down with their surroundings.
-text.vi: Chim và thú là động vật hằng nhiệt: cơ thể chúng luôn ấm, cả vào ngày lạnh. Chim có lông vũ và đẻ trứng vỏ cứng. Thú có lông mao và nuôi con bằng sữa. Cá, lưỡng cư và bò sát ấm lên hay mát đi theo nơi ở quanh chúng.
+text.en: Birds and mammals keep their bodies warm on cold days. They are **warm-blooded**: they make heat inside their bodies. Birds have feathers, and mammals have hair. Fish, amphibians and reptiles warm up or cool down with their surroundings.
+text.vi: Chim và thú giữ cơ thể ấm cả vào ngày lạnh. Chúng là động vật hằng nhiệt: tự tạo nhiệt trong cơ thể. Chim có lông vũ, thú có lông mao. Cá, lưỡng cư và bò sát ấm lên hay mát đi theo nơi ở quanh chúng.
 image.brief: [ảnh] Một con thằn lằn nằm phơi nắng trên một tảng đá ấm, nhìn nghiêng thấy rõ vảy (Commons CC0, CC BY, hoặc NPS phạm vi công cộng). Không người, không tay, không chữ. Từ khoá tìm ảnh (EN): lizard basking on sunny rock
 image.alt.en: A lizard warming itself on a sunny rock
 image.alt.vi: Con thằn lằn sưởi nắng trên tảng đá
-> Bốn mươi mốt từ; câu dài nhất mười hai từ (câu một, tính "warm-blooded" là hai). Ảnh thằn lằn phơi nắng minh hoạ câu bốn.
+> Câu dài nhất mười một từ (câu một). Ảnh thằn lằn phơi nắng minh hoạ câu bốn.
 > [CẦN KIỂM] Thuật ngữ: "warm-blooded" (hằng nhiệt, nội nhiệt) và nhóm biến nhiệt (cá, lưỡng cư, bò sát); một số cá như cá ngừ, cá mập trắng giữ ấm một phần cơ thể. Chữ cho trẻ nói nét chung của nhóm. Nguồn (chưa mở): Encyclopaedia Britannica, "Warm-bloodedness"; Natural History Museum (London), "Reptiles". PM chốt VI "hằng nhiệt" (sách giáo khoa Việt Nam) hay "máu nóng".
 
 #### think read_think_fish
@@ -176,12 +183,12 @@ image.alt.vi: Cá heo mẹ và cá heo con ở mặt nước
 > Câu hỏi mười ba từ (hai câu, chín và bốn); lựa chọn dài nhất hai từ. Hai hình là kết quả, không chấm; đoạn bốn trả lời.
 
 #### paragraph read_p4
-text.en: Scientists look at many characteristics together, not just one. A dolphin has fins and lives in the sea, like a fish. But it breathes air through a **blowhole** on its head. A mother dolphin feeds her calf milk. So a dolphin is a mammal.
-text.vi: Các nhà khoa học xem nhiều đặc điểm cùng lúc, không chỉ một. Cá heo có vây và sống ở biển, giống cá. Nhưng cá heo thở không khí qua lỗ thở trên đầu. Cá heo mẹ nuôi con bằng sữa. Vì vậy, cá heo là thú.
+text.en: Scientists look at many characteristics together, not just one. Is a dolphin a fish? It has fins and lives in the sea. But it breathes air through a hole on its head. A mother dolphin feeds her calf milk. So a dolphin is a mammal.
+text.vi: Các nhà khoa học xem nhiều đặc điểm cùng lúc, không chỉ một. Cá heo có phải cá không? Nó có vây và sống ở biển. Nhưng nó thở không khí qua lỗ thở trên đầu. Cá heo mẹ nuôi con bằng sữa. Vì vậy, cá heo là thú.
 image.brief: [ảnh] Một con cá heo mũi chai nhô lưng lên mặt biển để thở, thấy rõ lỗ thở trên đầu (NOAA phạm vi công cộng, Commons CC0, CC BY). Không người, không thuyền, không chữ, không bể nuôi. Từ khoá tìm ảnh (EN): bottlenose dolphin surfacing blowhole
-image.alt.en: A dolphin breathing at the surface through its blowhole
+image.alt.en: A dolphin breathing through a hole on its head
 image.alt.vi: Cá heo nhô lên mặt nước thở qua lỗ thở
-> Bốn mươi lăm từ; câu dài nhất mười ba từ. Đoạn bác ý sai `whales_are_fish` (cá heo, cá voi thở bằng phổi, nuôi con bằng sữa).
+> Câu dài nhất mười hai từ (câu một); câu mới "But it breathes air through a hole on its head." mười từ. Vòng 4 bỏ chữ `blowhole`. Đoạn bác ý sai `whales_are_fish` (cá heo, cá voi thở bằng phổi, nuôi con bằng sữa).
 
 #### paragraph read_p5
 text.en: Each group has a few characteristics that every member shares. Every bird has feathers, even a penguin that cannot fly. Every mammal feeds its young milk, even a bat. Check these key characteristics, and you can sort almost any vertebrate.
@@ -189,15 +196,15 @@ text.vi: Mỗi nhóm có vài đặc điểm mà mọi thành viên đều có. 
 image.brief: [ảnh] Một nhóm chim cánh cụt đứng trên băng hay bãi đá, nhìn nghiêng thấy rõ lông và cánh ngắn (Commons CC0, CC BY, hoặc NOAA, USFWS phạm vi công cộng). Không người, không tàu, không chữ. Từ khoá tìm ảnh (EN): penguins standing on ice group
 image.alt.en: Penguins standing together on the ice
 image.alt.vi: Đàn chim cánh cụt đứng trên băng
-> Bốn mươi từ; câu dài nhất mười một từ. "Almost any" vì có loài lạ như thú mỏ vịt (chủ đề *Vòng đời và sinh sản* bài 1).
+> Câu dài nhất mười một từ. "Almost any" vì có loài lạ như thú mỏ vịt (chủ đề *Vòng đời và sinh sản* bài 1).
 
 ### new_words
 id: 783a8e33-3509-4961-b5c1-9a84108c7899
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: vertebrate, warm_blooded, moist, blowhole
+term_keys: vertebrate, warm_blooded, moist, amphibian
 
 ## Chơi
 
@@ -355,8 +362,8 @@ image.alt.vi: Con trăn cuộn mình trên cành cây
 answer: true
 hint.en: Compare the python's skin and eggs with the five groups you read about.
 hint.vi: Em so da và trứng của trăn với năm nhóm em vừa đọc.
-explanation_correct.en: Yes. Dry scales and eggs on land are characteristics of reptiles.
-explanation_correct.vi: Đúng rồi. Vảy khô và trứng đẻ trên cạn là đặc điểm của bò sát.
+explanation_correct.en: Yes. Reptiles have dry scales and lay eggs on land, and a python does both.
+explanation_correct.vi: Đúng rồi. Bò sát có vảy khô và đẻ trứng trên cạn, và trăn có cả hai.
 explanation_wrong.en: It is true. Dry scales and eggs on land make a python a reptile.
 explanation_wrong.vi: Câu này đúng. Vảy khô và trứng đẻ trên cạn cho biết trăn là bò sát.
 feedback_false.en: A python is dry and scaly, like a lizard. Amphibians have moist skin.
@@ -573,8 +580,8 @@ image.alt.en: A whale's tail rising out of the sea
 image.alt.vi: Đuôi cá voi nhô lên khỏi mặt biển
 hint.en: Think about how a whale breathes, and what its calf drinks.
 hint.vi: Em nghĩ xem cá voi thở thế nào, và cá voi con uống gì.
-explanation_correct.en: A whale breathes air and feeds its calf milk. It is a mammal, not a fish.
-explanation_correct.vi: Cá voi thở không khí và nuôi con bằng sữa. Cá voi là thú, không phải cá.
+explanation_correct.en: A whale breathes air and feeds its calf milk, so it is a mammal.
+explanation_correct.vi: Cá voi thở không khí và nuôi con bằng sữa, nên cá voi là thú.
 explanation_wrong.en: It is false. A whale breathes air with lungs, so it is a mammal.
 explanation_wrong.vi: Câu này sai. Cá voi thở không khí bằng phổi, nên cá voi là thú.
 feedback_true.en: Fins and a sea home are not enough. A whale comes up to breathe air.
@@ -617,7 +624,7 @@ text.vi: Biết bay không phải luật của nhóm
 
 ## Từ vựng
 
-> Bốn từ core (vertebrate, warm-blooded, moist, blowhole), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core đã học (`backbone`, `fish`, `amphibian`, `reptile`, `bird`, `mammal`, `gills`, `scales`, `lungs`, `classify`, `characteristic`, `kingdom`).
+> Bốn từ core (vertebrate, warm-blooded, moist, amphibian), cả bốn in đậm một lần ở phần Đọc (vòng 4: bỏ `blowhole`, thêm `amphibian`; `moist` là tính từ thường, giữ khối từ vựng). Không lặp từ core đã học (`backbone`, `fish`, `reptile`, `bird`, `mammal`, `gills`, `scales`, `lungs`, `classify`, `characteristic`, `kingdom`). `reptile` nói ở đoạn hai không in đậm, không có khối từ vựng (K14 tính).
 
 ### vertebrate
 id: 9e665ee2-b330-4fb8-8d34-627852193046
@@ -653,16 +660,16 @@ image.brief: Dùng lại hình `q4_moist`.
 image.alt.en: Green moss covered in tiny water drops
 image.alt.vi: Rêu xanh lấm tấm giọt nước
 
-### blowhole
-id: 3beda0a6-25ac-4138-9920-45af3bcb5346
+### amphibian
+id: 9f86eb47-9309-4405-a71f-f000feb8b8c1
 tier: core
-term.en: blowhole
-term.vi: lỗ thở
-example.en: A whale breathes out through its blowhole with a big puff.
-example.vi: Cá voi thở ra qua lỗ thở thành một luồng hơi lớn.
-image.brief: Dùng lại hình `read_p4`.
-image.alt.en: A dolphin breathing at the surface through its blowhole
-image.alt.vi: Cá heo nhô lên mặt nước thở qua lỗ thở
+term.en: amphibian
+term.vi: lưỡng cư
+example.en: An amphibian, like a frog, has moist skin and lays eggs in water.
+example.vi: Lưỡng cư, như ếch, có da ẩm và đẻ trứng trong nước.
+image.brief: Dùng lại hình `read_p2`.
+image.alt.en: A frog sitting in a shallow pond
+image.alt.vi: Con ếch ngồi trong ao nước nông
 
 ## Thưởng
 
@@ -692,9 +699,9 @@ image.alt.vi: Cá mập voi có chấm trắng bơi gần mặt nước
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
 | `read_p1` | đoạn một, hình câu w2 (ẩn), hình câu q5 (ẩn) | 3 |
-| `read_p2` | đoạn hai, hình câu q4 (ẩn) | 2 |
+| `read_p2` | đoạn hai, hình câu q4 (ẩn), từ `amphibian` | 3 |
 | `read_p3` | đoạn ba, hình câu q3 (ẩn) | 2 |
-| `read_p4` | đoạn bốn, từ `blowhole` (bài 3 câu w2 mượn) | 2 (+1 bài khác) |
+| `read_p4` | đoạn bốn (bài 3 câu w2 mượn) | 1 (+1 bài khác) |
 | `read_p5` | đoạn năm, hình câu q1 (ẩn), từ `warm_blooded` | 3 |
 | `arrange_vertebrates` | thẻ Chơi, từ `vertebrate` | 2 |
 | `q4_moist` | thẻ q4, từ `moist` | 2 |
@@ -706,9 +713,9 @@ image.alt.vi: Cá mập voi có chấm trắng bơi gần mặt nước
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` (w1, ôn `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`), `single_choice` (w2, ôn `da-dang-su-song/vi-sao-xep-nhom`: bài 1 phải có `id` trước). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, hai `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, không nền). Không Thí nghiệm. Quiz: `single_choice` ×2, `true_false` ×2 (q6 lời Na), `multi_choice` (sáu lựa chọn, ba đúng), `fill_blank_bank` (bốn thẻ). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `whale_shark` (common, bộ `variety_of_life`).
+- **Block và format:** Khởi động `true_false` (w1, ôn `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`), `single_choice` (w2, ôn `da-dang-su-song/vi-sao-xep-nhom`: bài 1 phải có `id` trước). Đọc: `read_passage` (năm đoạn, `stop.after: 3`, hai `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core: vertebrate, warm_blooded, moist, amphibian; khối `blowhole` id `3beda0a6-25ac-4138-9920-45af3bcb5346` đã xoá, `amphibian` id trống). Chơi: `arrange_board` `row` (năm ô, `fixed: arrange_s1`, bốn thẻ bé đặt, không nền). Không Thí nghiệm. Quiz: `single_choice` ×2, `true_false` ×2 (q6 lời Na), `multi_choice` (sáu lựa chọn, ba đúng), `fill_blank_bank` (bốn thẻ). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `whale_shark` (common, bộ `variety_of_life`).
 - **Tham chiếu:** `misconception: whales_are_fish` (q6) → `_topic.md`. Bài 3 câu w2 mượn `read_p4` của bài này.
 - **Từ có gạch nối:** key `warm_blooded`, `term.en: warm-blooded`; in đậm `**warm-blooded**` ở đoạn ba (trùng nguyên `term.en`). Nhờ kiểm parser nhận gạch nối trong bold.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 43 · 42 · 41 · 45 · 40 = 211; câu Dừng lại nghĩ mười ba; câu hỏi mở 11; câu mẫu 27; ý dài nhất 5. Câu EN dài nhất mười bốn từ (`statement` q6, `prompt` q2). Mục tiêu mười từ.
-- **Giọng đọc:** VI không chữ số; nghe thử "hằng nhiệt", "lưỡng cư", "lỗ thở", "cá heo mũi chai", "cá mập voi", "ô-xi". EN nghe thử "vertebrate", "warm-blooded", "blowhole", "bottlenose".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** vertebrate, amphibian, reptile, warm-blooded, moist, blowhole, leathery, python, heron, otter, bottlenose, plankton.
+- **Số liệu (đếm tay 09/12, SK-147, máy đếm lại):** đoạn EN khoảng 226 · 240 · 236 · 230 · 239 ký tự (dưới 245; vòng 4 đổi đoạn hai, bốn); câu EN dài nhất trong phần Đọc mười hai từ; câu Dừng lại nghĩ mười ba; câu hỏi mở 11; câu mẫu 27; ý dài nhất 11 (ý một vòng 4). Có `> Câu hỏi trục` dưới `## Đọc`. K14 thật 4 (vertebrate, warm-blooded, amphibian, reptile; `bottlenose dolphin` nhãn thẻ Chơi nhận mức bài, `moist` từ thường); máy đếm in đậm dự kiến 3 (vertebrate, warm-blooded, amphibian) cộng nhãn thẻ; ảnh mới 0. Mục tiêu mười từ.
+- **Giọng đọc:** VI không chữ số; nghe thử "hằng nhiệt", "lưỡng cư", "lỗ thở", "cá heo mũi chai", "cá mập voi", "ô-xi". EN nghe thử "vertebrate", "warm-blooded", "amphibians", "bottlenose".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** vertebrate, amphibian, reptile, warm-blooded, moist, leathery (chỉ ở ghi chú cũ, chữ bé đọc không còn), python, heron, otter, bottlenose, plankton.

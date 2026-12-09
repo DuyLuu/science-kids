@@ -332,9 +332,6 @@
     "open_response.open": {
       "same_as": "learn.read.read_p5"
     },
-    "vocab.relative": {
-      "same_as": "learn.read.read_p5"
-    },
     "vocab.specimen": {
       "same_as": "learn.read.read_p3"
     },
@@ -359,6 +356,9 @@
         "height": 1
       },
       "note": "SK-107 (designer 2, 05/12): đã mở trang gốc, CC0 1.0. Olinguito trên cành; crop vuông."
+    },
+    "vocab.relative": {
+      "same_as": "learn.read.read_think_compare"
     }
   }
 }

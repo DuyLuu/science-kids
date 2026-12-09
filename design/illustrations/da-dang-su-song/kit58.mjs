@@ -15,7 +15,7 @@
 //
 // Chạy một bài: node design/illustrations/da-dang-su-song/bai5.mjs [--repo] [lọc]
 import {
-  SQ, Q43, R45, R32, R52, BG56, R85, V, T, D, doc, card, roundWin, g, P, circ, ell, rect, r2, rng, mix, blob, tornBand,
+  SQ, Q43, R45, R32, R52, BG56, R85, V, T, D, doc, card, roundWin, g, P, circ, ell, rect, r2, rng, mix, blob, poly, tornBand,
   leafyTree, taperRibbon, cow, bee, fishSide, lizard, batHang, sparrow, lion, beetleTop, mushroom, fern, frogA, owl, penguin,
   forestFloor, lilyPad, pondScene, meadow, reed, grassTuft, crab, run,
 } from "./kit14.mjs";
@@ -25,7 +25,7 @@ import { butterfly, ladybird } from "../bao-ve-thien-nhien/kit14.mjs";
 import { antelope } from "../khi-hau-tren-trai-dat/kit57.mjs";
 import { pencil } from "../he-mat-troi-va-trong-luc/scene.mjs";
 
-export { SQ, Q43, R45, R32, R52, BG56, R85, V, T, D, doc, card, roundWin, g, P, circ, ell, rect, r2, rng, mix, blob, tornBand };
+export { SQ, Q43, R45, R32, R52, BG56, R85, V, T, D, doc, card, roundWin, g, P, circ, ell, rect, r2, rng, mix, blob, poly, tornBand };
 export { leafyTree, taperRibbon, cow, bee, fishSide, lizard, batHang, sparrow, lion, beetleTop, mushroom, fern, frogA, owl, penguin };
 export { forestFloor, lilyPad, pondScene, meadow, reed, grassTuft, crab, run, cat, worm, deer, butterfly, ladybird, antelope, pencil };
 

@@ -90,11 +90,11 @@ note: Bài 6 (đoạn một, bốn bác; câu q1; câu q3 `true_false` không ph
 
 ### all_microbes_harmful
 id: f26db159-90d2-40fa-903d-e00c5fb8e7d4
-statement.en: All microorganisms are germs that make living things ill.
-statement.vi: Vi sinh vật nào cũng là mầm bệnh làm sinh vật bị ốm.
-correction.en: Only a few kinds cause illness. Most are harmless, and many are helpful: they recycle dead things and make oxygen.
-correction.vi: Chỉ ít loài gây bệnh. Phần lớn vô hại, nhiều loài có ích: chúng tái chế xác sinh vật và làm ra khí ô-xi.
-> [CẦN KIỂM] Phần lớn vi sinh vật vô hại hay có ích; chỉ một phần nhỏ là mầm bệnh. Nguồn (chưa mở): Microbiology Society, "Microbes and disease"; American Society for Microbiology, "Microbes are everywhere". Giữ mức sinh học (An toàn): không ví dụ bệnh người, không rửa tay, không thuốc. Ý sai sinh ra vì trẻ nghe "vi khuẩn" gần như chỉ trong lời dặn giữ vệ sinh.
+statement.en: Every microorganism harms the living things around it.
+statement.vi: Vi sinh vật nào cũng làm hại những sinh vật quanh nó.
+correction.en: Only a few kinds cause harm. Most are harmless, and many are helpful: they recycle dead things and make oxygen.
+correction.vi: Chỉ ít loài gây hại. Phần lớn vô hại, nhiều loài có ích: chúng tái chế xác sinh vật và làm ra khí ô-xi.
+> [CẦN KIỂM] Phần lớn vi sinh vật vô hại hay có ích; chỉ một phần nhỏ sống trong sinh vật khác và làm hại nó. Nguồn (chưa mở): Microbiology Society, "Microbes and disease"; American Society for Microbiology, "Microbes are everywhere". Giữ mức sinh học (An toàn): không ví dụ bệnh người, không rửa tay, không thuốc. Ý sai sinh ra vì trẻ nghe "vi khuẩn" gần như chỉ trong lời dặn giữ vệ sinh.
 note: Bài 6 (đoạn hai, ba, năm bác; câu q4; câu q6 lời Na). Thêm 05/12 cho SK-107 (người B), nháp AI.
 
 ### only_one_key
@@ -134,7 +134,7 @@ play: arrange_board/axis
 q5: single_choice
 q6: true_false
 tier: 1
-> Bậc 1 (soạn 04/12): Chơi `axis` năm ô "giống sư tử ít → nhiều" (cây xoài làm ô mốc → bọ cánh cứng → đại bàng → con chó → con hổ), bé đặt bốn thẻ, hai nhãn đầu trục, không số đo. Ý: hai sinh vật chung càng nhiều nhóm thì càng giống nhau. Khởi động w1 ôn Explorer *Gọi tên và nhóm động vật* bài 6, w2 ôn Explorer *Cây quanh em* bài 6. Từ core classify, characteristic, kingdom, fungus. Misconception `flying_animals_one_group`; `multi_choice` hai đáp án đúng. **Thí nghiệm duy nhất của bài 1–4:** "Sort your leaves". Thẻ thưởng `okapi` (`rare`). Khớp bài thật.
+> Bậc 1 (soạn 04/12): Chơi `axis` năm ô "giống sư tử ít → nhiều" (cây xoài làm ô mốc → bọ cánh cứng → đại bàng → con chó → con hổ), bé đặt bốn thẻ, hai nhãn đầu trục, không số đo. Ý: hai sinh vật chung càng nhiều nhóm thì càng giống nhau. Khởi động w1 ôn Explorer *Gọi tên và nhóm động vật* bài 6, w2 ôn Explorer *Cây quanh em* bài 6. Từ core classify, characteristic, kingdom, fungus. Câu hỏi trục (09/12 SK-147) "Why do scientists put living things in groups?". Misconception `flying_animals_one_group`; `multi_choice` hai đáp án đúng. **Thí nghiệm duy nhất của bài 1–4:** "Sort your leaves". Thẻ thưởng `okapi` (`rare`). Khớp bài thật.
 
 ### 02-dong-vat-co-xuong-song
 thinking_tool: sequence
@@ -142,7 +142,7 @@ play: arrange_board/row
 q5: single_choice
 q6: true_false
 tier: 1
-> Bậc 1 (soạn 04/12): Chơi `row` năm ô "thu hẹp từ nhóm lớn tới một loài" (động vật làm ô mốc → có xương sống → thú → cá voi, cá heo → cá heo mũi chai), bé đặt bốn thẻ, không nhãn mũi tên. Năm nhóm có xương sống, hằng nhiệt, cá heo là thú. Khởi động w1 ôn Explorer *Gọi tên và nhóm động vật* bài 3, w2 ôn bài 1 chủ đề này. Từ core vertebrate, warm-blooded, moist, blowhole. Misconception `whales_are_fish`; `multi_choice` ba đáp án đúng. Không thí nghiệm. Thẻ thưởng `whale_shark` (common). Khớp bài thật.
+> Bậc 1 (soạn 04/12): Chơi `row` năm ô "thu hẹp từ nhóm lớn tới một loài" (động vật làm ô mốc → có xương sống → thú → cá voi, cá heo → cá heo mũi chai), bé đặt bốn thẻ, không nhãn mũi tên. Năm nhóm có xương sống, hằng nhiệt, cá heo là thú. Khởi động w1 ôn Explorer *Gọi tên và nhóm động vật* bài 3, w2 ôn bài 1 chủ đề này. Từ core vertebrate, warm-blooded, moist, amphibian (SK-147 vòng 4 đổi `blowhole` thành `amphibian`; `reptile` nói không in đậm, K14 tính). Câu hỏi trục (09/12 SK-147) "How do scientists sort vertebrates into groups?". Misconception `whales_are_fish`; `multi_choice` ba đáp án đúng. Không thí nghiệm. Thẻ thưởng `whale_shark` (common). Khớp bài thật.
 
 ### 03-dong-vat-khong-xuong-song
 thinking_tool: feedback_loop
@@ -150,7 +150,7 @@ play: arrange_board/cycle
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (soạn 04/12): Chơi `cycle` năm ô "cua lớn lên" (vỏ vừa khít làm ô mốc → vỏ chật dần → vỏ cũ nứt ra → cua chui ra → vỏ mới cứng lại → về ô đầu), bé đặt bốn thẻ, có hình nền, không nhãn mũi tên. G4: Explorer *Gọi tên và nhóm động vật* bài 7, 8 đã đếm chân côn trùng, nhện, cua và gọi tên thân mềm; bài này đào sâu: phần lớn loài động vật không có xương sống, bộ xương ngoài và lột xác, nhóm theo chân, phần cơ thể, vỏ. Câu q3 `order_sequence` xếp năm con vật theo số chân (giun đất → kiến → nhện → cua → bọ cuộn), khác chuỗi Chơi. Từ core invertebrate, exoskeleton, moult, arachnid; extra crustacean. Misconception `spiders_are_insects`. Không thí nghiệm, không bắt, nuôi con vật. Thẻ thưởng `coconut_crab` (common). Khớp bài thật.
+> Bậc 2 (soạn 04/12): Chơi `cycle` năm ô "cua lớn lên" (vỏ vừa khít làm ô mốc → vỏ chật dần → vỏ cũ nứt ra → cua chui ra → vỏ mới cứng lại → về ô đầu), bé đặt bốn thẻ, có hình nền, không nhãn mũi tên. G4: Explorer *Gọi tên và nhóm động vật* bài 7, 8 đã đếm chân côn trùng, nhện, cua và gọi tên thân mềm; bài này đào sâu: phần lớn loài động vật không có xương sống, bộ xương ngoài và lột xác, nhóm theo chân, phần cơ thể, vỏ. Câu q3 `order_sequence` xếp năm con vật theo số chân (giun đất → kiến → nhện → cua → bọ cuộn), khác chuỗi Chơi. Từ core invertebrate, exoskeleton, moult, arachnid (09/12 SK-147: bỏ extra `crustacean` và chữ `mollusc` để K14 không quá bốn; q2 đổi hai thẻ sai thành "shrimps", "mussels"; q4 đổi đáp án đúng, `version` 2: vòng 3 09/12 từ con rết sang con cua vì rết không có trong đoạn đọc). Câu hỏi trục "How do scientists sort invertebrates into groups?". Misconception `spiders_are_insects`. Không thí nghiệm, không bắt, nuôi con vật. Thẻ thưởng `coconut_crab` (common). Khớp bài thật.
 
 ### 04-xep-nhom-thuc-vat
 thinking_tool: spectrum
@@ -158,7 +158,7 @@ play: arrange_board/axis
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (soạn 04/12): Chơi `axis` bốn ô **không ô mốc** "có rễ, hạt, hoa: không có cái nào → có đủ cả ba" (rêu → dương xỉ → cây thông → hoa hướng dương), bé đặt bốn thẻ, hai nhãn đầu trục, không số đo. Cây có hoa, cây không có hoa; hạt trong quả, hạt trong nón, bào tử. Khởi động w1 ôn Explorer *Cây quanh em* bài 4, w2 ôn Discoverer *Cây sống thế nào?* bài 1 (rêu không có rễ thật). Từ core non-flowering, cone, spore, frond (`conifer` đã là core Scientist *Khí hậu trên Trái Đất* bài 7, dùng không in đậm). Misconception `every_plant_has_flowers`; `multi_choice` **một** đáp án đúng. Không thí nghiệm. Thẻ thưởng `bristlecone_pine` (common). Khớp bài thật.
+> Bậc 2 (soạn 04/12): Chơi `axis` bốn ô **không ô mốc** "có rễ, hạt, hoa: không có cái nào → có đủ cả ba" (rêu → dương xỉ → cây thông → hoa hướng dương), bé đặt bốn thẻ, hai nhãn đầu trục, không số đo. Cây có hoa, cây không có hoa; hạt trong quả, hạt trong nón, bào tử. Khởi động w1 ôn Explorer *Cây quanh em* bài 4, w2 ôn Discoverer *Cây sống thế nào?* bài 1 (rêu không có rễ thật). Từ core non-flowering, cone, spore, frond (`conifer` đã là core Scientist *Khí hậu trên Trái Đất* bài 7, dùng không in đậm). Câu hỏi trục (09/12 SK-147) "How do scientists sort plants into groups?". Misconception `every_plant_has_flowers`; `multi_choice` **một** đáp án đúng. Không thí nghiệm. Thẻ thưởng `bristlecone_pine` (common). Khớp bài thật.
 
 ### 05-vi-sinh-vat
 thinking_tool: layer
@@ -166,7 +166,7 @@ play: arrange_board/stack
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người B soạn 04–05/12): Chơi `stack` năm tầng "phóng to dần", **không ô mốc**, không nhãn tầng (giun đất → bọ rùa → tảo tí hon → tế bào nấm men → vi khuẩn), bé đặt năm thẻ, to nhất ở trên. Căn cứ xếp là đoạn hai (vi khuẩn khoảng một phần nghìn mi-li-mét, nấm men to hơn vài lần, tảo to hơn nữa). Vi sinh vật là sinh vật sống tí hon; bằng chứng chúng sống; chúng ở khắp nơi. Kính hiển vi chỉ một câu và một từ vựng (G2). Khởi động w1 ôn Discoverer *Đại dương* bài 8 (sinh vật phù du), w2 ôn Discoverer *Cây sống thế nào?* bài 3 (lá làm thức ăn). Từ core microorganism, bacteria, cell, microscope. Misconception `microbes_not_alive`; `multi_choice` hai đáp án đúng. Không thí nghiệm, không nuôi vi sinh vật. Thẻ thưởng `watermelon_snow` (common). Khớp bài thật.
+> Bậc 2 (người B soạn 04–05/12): Chơi `stack` năm tầng "phóng to dần", **không ô mốc**, không nhãn tầng (con bò → giun đất → bọ rùa → hạt cát → vi khuẩn; đổi 09/12 SK-147, bỏ nấm men và tảo vì là từ core bài 6), bé đặt năm thẻ, to nhất ở trên. Căn cứ xếp là đoạn hai (hàng trăm vi khuẩn xếp vừa ngang một hạt cát) và điều bé thấy hằng ngày. Vi sinh vật là sinh vật sống tí hon; bằng chứng chúng sống; chúng ở khắp nơi. Câu hỏi trục "Can something so tiny be alive?". Kính hiển vi chỉ một câu và một từ vựng (G2). Khởi động w1 ôn Discoverer *Đại dương* bài 8 (sinh vật tí hon trôi theo nước, không còn chữ "plankton" trong câu), w2 ôn Discoverer *Cây sống thế nào?* bài 3 (lá làm thức ăn). Từ core microorganism, bacteria, cell, microscope; không dạy yeast, alga ở bài này. Misconception `microbes_not_alive`; `multi_choice` hai đáp án đúng. Không thí nghiệm, không nuôi vi sinh vật. Thẻ thưởng `watermelon_snow` (common). Khớp bài thật.
 
 ### 06-xep-nhom-vi-sinh-vat
 thinking_tool: feedback_loop
@@ -174,7 +174,7 @@ play: arrange_board/cycle
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người B soạn 04–05/12): Chơi `cycle` năm ô "lá rụng quay về đất", **có ô mốc** ở ô một (lá trên cây làm ô mốc → lá rụng → mốc và vi khuẩn phân huỷ → đất màu mỡ hơn → rễ hút vào → về ô đầu), bé đặt bốn thẻ. Ba nhóm vi sinh vật (vi khuẩn, nấm tí hon, tảo tí hon); phân huỷ; tảo làm thức ăn và ô-xi; nấm không phải cây; chỉ ít loài gây bệnh, nói ở mức sinh học. "Tiny algae" không gộp vi khuẩn lam (pm 05/12). Khởi động w1 ôn Discoverer *Đá và đất* bằng `recall_from.lesson: da-va-dat/the-nao-la-dat-tot` (bài "Life in the soil", file số 10), w2 ôn bài 5. `fungus` là từ core bài 1, bài 6 dùng không in đậm. Từ core algae, decompose, mould, yeast. Hai misconception: `fungi_are_plants` (câu q3 `true_false`), `all_microbes_harmful` (câu q6 lời Na); `multi_choice` ba đáp án đúng. Không thí nghiệm ủ men, ủ sữa chua, nuôi mốc. Thẻ thưởng `lichen` (common). Khớp bài thật.
+> Bậc 2 (người B soạn 04–05/12): Chơi `cycle` năm ô "lá rụng quay về đất", **có ô mốc** ở ô một (lá trên cây làm ô mốc → lá rụng → mốc và vi khuẩn phân huỷ → đất màu mỡ hơn → rễ hút vào → về ô đầu), bé đặt bốn thẻ. Ba nhóm vi sinh vật (vi khuẩn, nấm tí hon, tảo tí hon); phân huỷ; tảo làm thức ăn và ô-xi; nấm không phải cây; chỉ ít loài gây bệnh, nói ở mức sinh học (một câu ở đoạn năm; lời Na và giải thích q6 dùng "harm", không dùng "germs"/"ill", SK-147 09/12). Câu hỏi trục "What do tiny living things do in nature?". "Tiny algae" không gộp vi khuẩn lam (pm 05/12). Khởi động w1 ôn Discoverer *Đá và đất* bằng `recall_from.lesson: da-va-dat/the-nao-la-dat-tot` (bài "Life in the soil", file số 10), w2 ôn bài 5. `fungus` là từ core bài 1, bài 6 dùng không in đậm. Từ core algae, decompose, mould, yeast. Hai misconception: `fungi_are_plants` (câu q3 `true_false`), `all_microbes_harmful` (câu q6 lời Na); `multi_choice` ba đáp án đúng. Không thí nghiệm ủ men, ủ sữa chua, nuôi mốc. Thẻ thưởng `lichen` (common). Khớp bài thật.
 
 ### 07-khoa-phan-loai
 thinking_tool: layer
@@ -182,7 +182,7 @@ play: arrange_board/stack
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người B soạn 04–05/12): Chơi `stack` năm tầng **không ô mốc**, nhãn tầng là câu hỏi có hay không; bé chạy khoá từ trên xuống, đặt mỗi sinh vật vào câu đầu tiên nó trả lời "có" (vi khuẩn "Too small to see?" → dương xỉ "Makes own food?" → nấm mũ "Grows in one spot?" → ếch "Has a backbone?" → nhện "Has eight legs?"). Năm sinh vật lấy từ năm nhóm của bài 2 tới 6. Chọn `stack` thay `row` của khung vì `row` không có nhãn ô, không hiện được câu hỏi của khoá (pm nhận 05/12); layout `tree` chưa có (SK-080). Khoá dùng cho mọi nhóm, câu hỏi về đặc điểm quan sát được, không đổi; nhiều khoá đều đúng. Khởi động w1 ôn bài 2 (`vertebrate`), w2 ôn bài 6 (nấm men, nấm mốc là nấm), w3 ôn Explorer *Gọi tên và nhóm động vật* bài 7 (nhện tám chân). Từ core classification key, identify, split, observable; `arachnid`, `crustacean` của bài 3 dùng không in đậm. Misconception `only_one_key`; `multi_choice` một đáp án đúng. **Thí nghiệm** "Build a seed key" (`seeds`, `plate`, `paper`, `pencil`). Thẻ thưởng `leafy_seadragon` (common). Khớp bài thật.
+> Bậc 2 (người B soạn 04–05/12): Chơi `stack` năm tầng **không ô mốc**, nhãn tầng là câu hỏi có hay không; bé chạy khoá từ trên xuống, đặt mỗi sinh vật vào câu đầu tiên nó trả lời "có" (vi khuẩn "Too small to see?" → dương xỉ "Makes own food?" → nấm mũ "Grows in one spot?" → ếch "Has a backbone?" → nhện "Has eight legs?"). Năm sinh vật lấy từ năm nhóm của bài 2 tới 6. Chọn `stack` thay `row` của khung vì `row` không có nhãn ô, không hiện được câu hỏi của khoá (pm nhận 05/12); layout `tree` chưa có (SK-080). Khoá dùng cho mọi nhóm, câu hỏi về đặc điểm quan sát được, không đổi; nhiều khoá đều đúng. Câu hỏi trục "How can a few questions name any living thing?" (09/12 SK-147; q3 sai chọn từ Scientist: germinate, reproduce). Khởi động w1 ôn bài 2 (`vertebrate`), w2 ôn bài 6 (nấm men, nấm mốc là nấm), w3 ôn Explorer *Gọi tên và nhóm động vật* bài 7 (nhện tám chân). Từ core classification key, identify, split, observable; `arachnid` của bài 3 dùng không in đậm (vòng 2 SK-147: bỏ `crustacean`, bài 3 không còn dạy từ này). Misconception `only_one_key`; `multi_choice` một đáp án đúng. **Thí nghiệm** "Build a seed key" (`seeds`, `plate`, `paper`, `pencil`). Thẻ thưởng `leafy_seadragon` (common). Khớp bài thật.
 
 ### 08-tim-loai-moi
 thinking_tool: spectrum
@@ -191,7 +191,7 @@ q5: single_choice
 q6: true_false
 tier: 4
 capstone: true
-> Bậc 4, capstone (người B soạn 04–05/12): ráp hình lớn `axis` sáu ô **không ô mốc**, hai nhãn đầu trục "Biggest group" → "One species"; bé đặt sáu thẻ nhóm lồng nhau của sao la (sinh vật → động vật → có xương sống → thú → họ trâu bò → sao la), chuyển chuỗi của con hổ ở đoạn năm sang loài mới, có một tầng chưa học (họ). Nối hai mạch: động vật (bài 2, 3) với thực vật, nấm, vi sinh vật (bài 1, 4, 5, 6), cùng cách suy luận của bài 7. Không dùng `stack` của khung vì bài 7 là `stack` (pm nhận 05/12). Loài mới vẫn được tìm ra mỗi năm; so với họ hàng, mẫu vật; tên khoa học hai phần (hổ *Panthera tigris*, sư tử *Panthera leo*; giọng VI đọc phiên âm, pm 05/12). G2: không nêu tên nhà khoa học nào; G5: sao la, mang lớn đứng cạnh ếch tí hon ở Pa-pua Niu Ghi-nê; không bản đồ. Khởi động w1 ôn bài 7, w2 ôn bài 5, w3 ôn Explorer *Gọi tên và nhóm động vật* bài 2 (dơi là thú, nối `flying_animals_one_group`). Từ core relative, specimen, scientific name, genus. Misconception `all_species_known`; không `multi_choice`. Không thí nghiệm. Câu hỏi mở trả lời lại Câu hỏi lớn. Thẻ thưởng `olinguito` (`rare`, thẻ rare thứ hai). Khớp bài thật.
+> Bậc 4, capstone (người B soạn 04–05/12): ráp hình lớn `axis` sáu ô **không ô mốc**, hai nhãn đầu trục "Biggest group" → "One species"; bé đặt sáu thẻ nhóm lồng nhau của sao la (sinh vật → động vật → có xương sống → thú → họ trâu bò → sao la), chuyển chuỗi của con hổ ở đoạn năm sang loài mới, có một tầng chưa học (họ). Nối hai mạch: động vật (bài 2, 3) với thực vật, nấm, vi sinh vật (bài 1, 4, 5, 6), cùng cách suy luận của bài 7. Không dùng `stack` của khung vì bài 7 là `stack` (pm nhận 05/12). Loài mới vẫn được tìm ra mỗi năm; so với họ hàng, mẫu vật; tên khoa học hai phần (hổ *Panthera tigris*, sư tử *Panthera leo*; giọng VI đọc phiên âm, pm 05/12). G2: không nêu tên nhà khoa học nào; G5: sao la, mang lớn đứng cạnh ếch tí hon ở Pa-pua Niu Ghi-nê; không bản đồ. Khởi động w1 ôn bài 7, w2 ôn bài 5, w3 ôn Explorer *Gọi tên và nhóm động vật* bài 2 (dơi là thú, nối `flying_animals_one_group`). Từ core specimen, scientific name, genus (09/12 SK-147 bỏ `relative` khỏi từ core, "relatives" là chữ thường). Câu hỏi trục (vòng 3, 09/12) "Have scientists found every kind of living thing yet?" (đoạn năm trả lời; trước đó "How do scientists find, check and name a new species?" không được đoạn cuối trả lời). Đoạn năm chuyển chuỗi hổ → họ mèo → thú → có xương sống rồi nói còn nhiều loài chưa ai biết. Misconception `all_species_known`; không `multi_choice`. Không thí nghiệm. Câu hỏi mở trả lời lại Câu hỏi lớn. Thẻ thưởng `olinguito` (`rare`, thẻ rare thứ hai). Khớp bài thật.
 
 ## Ghi chú
 
@@ -219,7 +219,7 @@ capstone: true
 - **Discoverer *Bảo vệ thiên nhiên* bài 3:** `species` đã là từ core; bài 1–4 dùng không in đậm (bài 8 của người B cũng vậy). **Discoverer *Đại dương*:** `skeleton` (bài 4), `plankton`, `magnify` (bài 8).
 - **Scientist *Vòng đời và sinh sản* (học ngay trước):** `reproduce`, `offspring`, `marsupial` (bài 1), `metamorphosis` (bài 3), `embryo` (bài 6) đã là từ core; bài 2 nhắc thú mỏ vịt (đẻ trứng mà vẫn là thú) ở câu q5 bài 1, không dạy lại.
 - **Scientist *Di truyền và thích nghi*, *Lịch sử Trái Đất và sự sống* (học sau):** chủ đề này **không** dạy tiến hoá, họ hàng theo thời gian, cây phát sinh; bài 4 xếp rêu → dương xỉ → thông → cây có hoa theo **số bộ phận**, không nói loài nào có trước.
-- **Trong chủ đề:** `classify`, `characteristic`, `kingdom`, `fungus` là từ core bài 1; `vertebrate`, `warm-blooded`, `moist`, `blowhole` bài 2; `invertebrate`, `exoskeleton`, `moult`, `arachnid` (core), `crustacean` (extra) bài 3; `non-flowering`, `cone`, `spore`, `frond` bài 4; `microorganism`, `bacteria`, `cell`, `microscope` bài 5; `algae`, `decompose`, `mould`, `yeast` bài 6; `classification key`, `identify`, `split`, `observable` bài 7; `relative`, `specimen`, `scientific name`, `genus` bài 8. Bài sau dùng không in đậm.
+- **Trong chủ đề:** `classify`, `characteristic`, `kingdom`, `fungus` là từ core bài 1; `vertebrate`, `warm-blooded`, `moist`, `amphibian` bài 2 (SK-147 vòng 4: bỏ `blowhole`; `reptile` nói không in đậm); `invertebrate`, `exoskeleton`, `moult`, `arachnid` bài 3 (09/12 SK-147: bỏ extra `crustacean`); `non-flowering`, `cone`, `spore`, `frond` bài 4; `microorganism`, `bacteria`, `cell`, `microscope` bài 5; `algae`, `decompose`, `mould`, `yeast` bài 6; `classification key`, `identify`, `split`, `observable` bài 7; `relative`, `specimen`, `scientific name`, `genus` bài 8. Bài sau dùng không in đậm.
 
 ### An toàn
 

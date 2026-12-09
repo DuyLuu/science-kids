@@ -9,6 +9,8 @@ import {
 } from "./kit58.mjs";
 import { rabbitA, leafCut, D as D14 } from "./kit14.mjs";
 import { flower5 } from "../cay-song-the-nao/kit69.mjs";
+import { germBean, soilCard } from "../vong-doi-va-sinh-san/kit58.mjs";
+import { mk as mkL, poly, blob, eye as eyeL } from "../vong-doi-va-sinh-san/kit14.mjs";
 
 const L = "khoa-phan-loai";
 
@@ -190,6 +192,38 @@ function expStep(n) {
 
 // ---------------------------------------------------------------------------
 // q3 thẻ từ có hình (vuông)
+/** Gà mái đứng nhìn nghiêng (không ấp trứng). (x, y) điểm chạm đất; s = 1 ≈ cao 280. */
+function henStand(x, y, s = 1, dir = 1) {
+  const L = mkL(x, y, s, dir), COMB = "#B8452E", HEN = { face: "#B8763F", deep: "#8A5430", breast: "#D9A060" };
+  let o = "";
+  for (const lx of [-20, 24]) o += g(P(poly([L.pt(lx - 5, -80), L.pt(lx + 5, -80), L.pt(lx + 4, -4), L.pt(lx - 4, -4)]), "#D08A3A") + P(poly([L.pt(lx - 14, 0), L.pt(lx + 22, 0), L.pt(lx + 6, -10)]), "#D08A3A"), "paperCut");
+  o += g(P(blob([L.pt(-110, -130), L.pt(-170, -230), L.pt(-130, -200), L.pt(-96, -180)]), HEN.deep) + P(blob([L.pt(-118, -120), L.pt(-186, -190), L.pt(-146, -160), L.pt(-100, -150)]), "#6E4228"), "paperFlat");
+  o += g(P(blob([L.pt(-130, -120), L.pt(-110, -190), L.pt(-30, -220), L.pt(70, -200), L.pt(112, -150), L.pt(80, -90), L.pt(-30, -76), L.pt(-110, -84)]), HEN.face));
+  o += g(P(blob([L.pt(30, -190), L.pt(100, -170), L.pt(100, -120), L.pt(40, -100), L.pt(20, -140)]), HEN.breast), "paperCut");
+  o += g(P(blob([L.pt(-110, -140), L.pt(-60, -190), L.pt(20, -170), L.pt(0, -120), L.pt(-70, -104)]), HEN.deep), "paperFlat");
+  o += g(P(blob([L.pt(60, -170), L.pt(90, -250), L.pt(124, -262), L.pt(134, -230), L.pt(110, -170)]), HEN.face), "paperFlat");
+  o += g(circ(L.X(112), L.Y(-262), 36 * s, HEN.face), "paperE");
+  o += g(circ(L.X(98), L.Y(-304), 13 * s, COMB) + circ(L.X(114), L.Y(-310), 14 * s, COMB) + circ(L.X(130), L.Y(-302), 12 * s, COMB), "paperFlat");
+  o += g(P(poly([L.pt(140, -268), L.pt(172, -256), L.pt(140, -246)]), "#E2A52A"), "paperCut");
+  o += g(P(blob([L.pt(134, -246), L.pt(146, -240), L.pt(142, -222), L.pt(132, -230)]), COMB), "paperCut");
+  o += eyeL(L.X(122), L.Y(-270), 6 * s, { dir });
+  return o;
+}
+/** Gà con lông tơ vàng đứng nhìn nghiêng. (x, y) điểm chạm đất; s = 1 ≈ cao 150. */
+function chickStand(x, y, s = 1, dir = 1, seed = 3) {
+  const L = mkL(x, y, s, dir), col = { face: "#F2D27A", deep: "#D6B052" };
+  const fl = (cx, cy, rx, ry, n, amp, sd) => { const r = rng(sd), pts = []; for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2, k = 1 + (i % 2 ? amp : -amp * 0.4) + (r() - 0.5) * amp * 0.5; pts.push([cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k]); } return pts; };
+  let o = "";
+  for (const lx of [-14, 16]) o += g(P(poly([L.pt(lx - 4, -46), L.pt(lx + 4, -46), L.pt(lx + 4, -4), L.pt(lx - 4, -4)]), "#D08A3A") + P(poly([L.pt(lx - 12, 0), L.pt(lx + 20, 0), L.pt(lx + 6, -8)]), "#D08A3A"), "paperCut");
+  const by = -92;
+  o += g(P(blob(fl(L.X(0), L.Y(by), 62 * s, 50 * s, 22, 0.07, seed)), col.face));
+  o += g(P(blob([L.pt(-52, by - 6), L.pt(-18, by - 28), L.pt(24, by - 16), L.pt(8, by + 18), L.pt(-38, by + 24)]), col.deep), "paperFlat");
+  o += g(P(blob(fl(L.X(46), L.Y(by - 48), 32 * s, 30 * s, 14, 0.06, seed + 2)), col.face), "paperE");
+  o += g(P(poly([L.pt(70, by - 58), L.pt(92, by - 50), L.pt(70, by - 42)]), "#E09A3A"), "paperCut");
+  o += eyeL(L.X(56), L.Y(by - 56), 5.5 * s, { dir });
+  return o;
+}
+
 function bank(kind) {
   const { W, H } = SQ;
   let s = rect(-5, -5, W + 10, H + 10, "#E8EFE2");
@@ -204,17 +238,17 @@ function bank(kind) {
     s += leaf(W * 0.1, H * 0.56, W * 0.82, W * 0.42, -14, "#8E6236", { holes: 3, edge: "#6E5236" });
     s += mouldThreads(W * 0.5, H * 0.46, 260, { n: 8, seed: 3, w: 9 });
   }
-  if (kind === "pollinate") {
-    s += g(rib([[W * 0.5, H + 20], [W * 0.48, H * 0.6]], 28, 20, D.leaf.b), "paperFlat");
-    s += flower5(W * 0.48, H * 0.52, 330, { petal: "#EFC04E", back: "#D49D2E", center: "#C9822E", centerR: 0.3 });
-    s += bee(W * 0.52, H * 0.4, 3.2);
-    s += g(circ(W * 0.48, H * 0.47, 14, "#F6D877") + circ(W * 0.53, H * 0.48, 14, "#F6D877"), "paperCut");
+  // SK-147 (designer 09/12): thay pollinate, hibernate bằng germinate (hạt đậu nứt vỏ, rễ trắng, mầm xanh) và reproduce (gà mái đứng với ba gà con).
+  if (kind === "germinate") {
+    const gy = H * 0.4;
+    s = soilCard(0, 0, W, H, gy, { wet: true, seed: 6, grass: false });
+    s += germBean(W * 0.48, H * 0.6, 118, gy, "shoot", { rootLen: 230 });
   }
-  if (kind === "hibernate") {
-    s += g(ell(W * 0.5, H * 0.7, W * 0.46, H * 0.2, "#B78E58"), "paperE");
-    const rand = rng(4);
-    for (let i = 0; i < 18; i++) s += leaf(W * 0.1 + rand() * W * 0.75, H * 0.62 + rand() * H * 0.22, 90, 46, rand() * 360, ["#A97A48", "#C99A3E", "#8E6236"][i % 3], { vein: false });
-    s += hedgehog(W * 0.5, H * 0.56, 2.6);
+  if (kind === "reproduce") {
+    s = rect(-5, -5, W + 10, H * 0.62, "#E9E3CB");
+    s += g(P(tornBand(-20, W + 20, H * 0.6, H + 20, 7, 4), V.grassTop), "paperFlat") + g(P(tornBand(-20, W + 20, H * 0.72, H + 20, 7, 9), V.grass), "paperFlat");
+    s += henStand(W * 0.7, H * 0.86, 1.55, -1);
+    s += chickStand(W * 0.2, H * 0.9, 0.9, 1, 3) + chickStand(W * 0.36, H * 0.84, 0.78, 1, 5) + chickStand(W * 0.5, H * 0.92, 0.82, 1, 7);
   }
   return card(W, H, s);
 }
@@ -299,7 +333,7 @@ await run([
   [N("experiment.exp.exp_pred_dark"), predDark],
   ...[1, 2, 3, 4, 5].map((n) => [N(`experiment.exp.exp_s${n}`), () => expStep(n)]),
   ...["list", "feature", "question", "repeat", "done"].map((k) => [N(`q2.q2_${k}`), () => keyStage(k)]),
-  ...["identify", "decompose", "pollinate", "hibernate"].map((k) => [N(`q3.q3_${k}`), () => bank(k)]),
+  ...["identify", "decompose", "germinate", "reproduce"].map((k) => [N(`q3.q3_${k}`), () => bank(k)]),
   [N("q4"), q4],
   ...["scales", "backbone", "legs", "green", "eyes"].map((k) => [N(`q4.q4_${k}`), () => q4opt(k === "backbone" ? "spine" : k)]),
   [N("q5"), q5],

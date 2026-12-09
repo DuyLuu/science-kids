@@ -377,8 +377,8 @@
     "vocab.moist": {
       "same_as": "q4.q4_moist"
     },
-    "vocab.blowhole": {
-      "same_as": "learn.read.read_p4"
+    "vocab.amphibian": {
+      "same_as": "learn.read.read_p2"
     },
     "reward.whale_shark": {
       "source": "Wikimedia Commons",
