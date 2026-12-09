@@ -53,7 +53,7 @@ ids: điền UUID vào các dòng "id:" còn trống (frontmatter và ngay dư�
 
 const TERMS_USAGE = `Cách dùng (báo cáo thuật ngữ K14, SK-128):
   node src/cli.ts terms [<thư mục chủ đề, thư mục nhóm hoặc file bài .md>...] [--group explorer|discoverer|scientist]
-                        [--below] [--json] [--unknown-limit <n>] [--out <file>] [--content-root <thư mục>]
+                        [--below] [--unbold off|topic|group|all] [--json] [--unknown-limit <n>] [--out <file>] [--content-root <thư mục>]
   Từ gốc repo: npm --prefix tools/content-cli run terms -- content/scientist/cac-vi-sao-va-vu-tru
 
 terms: với mỗi bài (không có đối số: cả kho), theo THỨ TỰ HỌC trong cùng nhóm tuổi (Scientist: chủ đề 1, 2, 3, 4, 7, 8, 5, 6, 9;
@@ -61,10 +61,15 @@ terms: với mỗi bài (không có đối số: cả kho), theo THỨ TỰ HỌ
        - thuật ngữ mới (K14 máy): từ in đậm, từ ở ## Từ vựng (core, extra), nhãn thẻ Chơi và nhãn ô Học, chưa có ở bài trước
          trong nhóm, cùng gốc tính một (supernova, supernovas), không tính cụm chỉ gồm từ thường (data/common-words-en.txt,
          data/non-concept-words-en.txt); mỗi từ kèm file:dòng lần đầu trong bài và nguồn (bold, vocab, label);
+       - cùng nguồn (SK-150): thuật ngữ in đậm / ## Từ vựng ở bài khác (xem --unbold) mà bài này dùng KHÔNG in đậm, chưa gặp
+         ở bài trước: tính vào K14 máy, nguồn ghi "không in đậm"; gốc khác hậu tố (migrate, migration) tính một theo
+         data/same-root-en.txt;
        - từ lạ khác: từ EN ở mọi chữ bé đọc hay nghe, không thường, không phải tên riêng, chưa gặp ở bài trước.
      Luôn đọc cả nhóm để biết "đã học", chỉ in các bài được hỏi. Bảng markdown ở cuối; không ghi gì trừ khi có --out.
   --group <nhóm>       chỉ nhóm này (không có đối số: thư mục nhóm đó)
   --below              tính cả bài của nhóm nhỏ hơn là đã học (tham khảo; mặc định chỉ tính trong nhóm)
+  --unbold <phạm vi>   thuật ngữ dùng KHÔNG in đậm (SK-150) lấy từ đâu: topic (mặc định: từ in đậm / ## Từ vựng ở bài khác của
+                       CÙNG chủ đề), group (cùng nhóm tuổi), all (cả kho), off (không tìm, như SK-149)
   --json               in JSON thay cho text
   --unknown-limit <n>  số từ lạ khác in ở mỗi bài (mặc định 40)
   --out <file>         ghi thêm ra file (vd content/.build/terms.md; content/.build không commit)
@@ -827,6 +832,7 @@ async function main(): Promise<number> {
         options: {
           group: { type: "string" },
           below: { type: "boolean", default: false },
+          unbold: { type: "string" },
           json: { type: "boolean", default: false },
           "unknown-limit": { type: "string", default: "40" },
           out: { type: "string" },
@@ -848,6 +854,11 @@ async function main(): Promise<number> {
       console.error(`--unknown-limit ${values["unknown-limit"]} không hợp lệ (số nguyên từ 0).`);
       return 2;
     }
+    const { UNBOLD_SCOPES } = await import("./terms/lexicon.ts");
+    if (values.unbold !== undefined && !(UNBOLD_SCOPES as readonly string[]).includes(values.unbold)) {
+      console.error(`--unbold ${values.unbold} không hợp lệ: ${UNBOLD_SCOPES.join(", ")}.`);
+      return 2;
+    }
     const other = positionals.filter((target) => /\.[A-Za-z0-9]+$/.test(path.basename(target)) && !target.toLowerCase().endsWith(".md"));
     if (other.length > 0) {
       console.error(`terms chỉ đọc file .md hoặc thư mục: ${other.join(", ")}`);
@@ -859,6 +870,7 @@ async function main(): Promise<number> {
       contentRoot: values["content-root"] ? fromUser(values["content-root"]) : undefined,
       group: values.group,
       below: values.below,
+      unbold: values.unbold as import("./terms/lexicon.ts").UnboldScope | undefined,
       json: values.json,
       out: values.out ? fromUser(values.out) : undefined,
       unknownLimit: limit,

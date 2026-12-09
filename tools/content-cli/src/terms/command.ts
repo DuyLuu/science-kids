@@ -3,7 +3,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { contentRootFor, DEFAULT_CONTENT_ROOT, discover, readParsed } from "../markdown/files.ts";
-import { GROUP_RANK, groupLessons, knownGroup } from "./group.ts";
+import { GROUP_RANK, knownGroup } from "./group.ts";
+import { listsWithKnownTerms, readGroups, type UnboldScope } from "./lexicon.ts";
 import { analyzeGroup, lessonsBelow, renderTerms, termsJson, type LessonReport } from "./report.ts";
 
 export type TermsOptions = {
@@ -17,6 +18,8 @@ export type TermsOptions = {
   /** Also write the output to this file (e.g. content/.build/terms.md; content/.build is not committed). */
   out?: string;
   unknownLimit: number;
+  /** Where "terms used without bold" come from (default topic; off = SK-149 count). */
+  unbold?: UnboldScope;
   display: (file: string) => string;
 };
 
@@ -42,11 +45,13 @@ export function runTerms(options: TermsOptions): number {
     if (knownGroup(group) && (options.group === undefined || options.group === group)) groups.add(group);
   }
 
+  const byGroup = readGroups(root, options.display, extraDirs);
+  const known = listsWithKnownTerms(byGroup, options.unbold);
   const reports: LessonReport[] = [];
   for (const group of GROUP_RANK.filter((name) => groups.has(name))) {
-    const lessons = groupLessons(root, group, options.display, extraDirs);
+    const lessons = byGroup.get(group)!;
     const below = options.below ? lessonsBelow(root, group, options.display) : [];
-    reports.push(...analyzeGroup(lessons, undefined, below).filter(({ lesson }) => selected.has(path.resolve(lesson.file))));
+    reports.push(...analyzeGroup(lessons, known, below).filter(({ lesson }) => selected.has(path.resolve(lesson.file))));
   }
   const view = { reports, display: options.display, unknownLimit: options.unknownLimit };
   const text = options.json ? `${JSON.stringify(termsJson(view), null, 2)}\n` : `${renderTerms(view)}\n`;

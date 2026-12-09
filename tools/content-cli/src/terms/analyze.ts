@@ -9,7 +9,7 @@
 //   feedback, hint, explanation, title or question.
 import type { ParsedMd } from "../markdown/syntax.ts";
 import { boldPhrases, termMentions, textItems, type TermMention, type TermSource, type TextItem } from "./collect.ts";
-import { isProperName, midSentence, phraseKeys, stemOf, tokenize, type WordLists } from "./words.ts";
+import { isProperName, midSentence, phraseKeys, stemOf, tokenize, type RootAlias, type WordLists } from "./words.ts";
 
 /** Text of everything the group has shown so far, as stem keys: " star | form gas | ". Phrase test = substring. */
 export class SeenText {
@@ -18,15 +18,21 @@ export class SeenText {
   private readonly words = new Set<string>();
   /** SK-149: stem keys of what earlier lessons taught (TextItem.taught) or wrote in bold. */
   private readonly taught = new Set<string>();
+  private readonly alias: RootAlias | undefined;
+
+  /** `alias`: lists.sameRoot, so "migration" written before counts for "migrate" (SK-150). */
+  constructor(alias?: RootAlias) {
+    this.alias = alias;
+  }
 
   /** Adds the EN text of one lesson (items are separated so a phrase never spans two fields). */
   add(items: readonly TextItem[]): void {
     for (const item of items) {
-      const keys = phraseKeys(item.text);
+      const keys = phraseKeys(item.text, this.alias);
       for (const key of keys) this.words.add(key);
       this.text += `${keys.join(" ")} | `;
       if (item.taught) for (const key of keys) this.taught.add(key);
-      for (const phrase of boldPhrases(item.raw)) for (const key of phraseKeys(phrase)) this.taught.add(key);
+      for (const phrase of boldPhrases(item.raw)) for (const key of phraseKeys(phrase, this.alias)) this.taught.add(key);
     }
   }
 
@@ -86,7 +92,7 @@ function firstLine(keys: readonly string[], itemKeys: { line: number; padded: st
 function trimCommon(phrase: string, lists: WordLists): { keys: string[]; text: string; whole?: { keys: string[]; text: string } } {
   const plain = (key: string) => lists.common.has(key) || lists.nonConcept.has(key);
   const tokens = tokenize(phrase);
-  const keys = tokens.map((token) => stemOf(token.word));
+  const keys = tokens.map((token) => stemOf(token.word, lists.sameRoot));
   let from = 0;
   let to = keys.length;
   while (from < to && plain(keys[from]!)) from++;
@@ -101,13 +107,13 @@ function trimCommon(phrase: string, lists: WordLists): { keys: string[]; text: s
  * and never in lower case there: "Asia", "Pacific Ocean". A phrase seen only at the start of a text
  * ("Crust" as a label) is undecided and counts as a term.
  */
-export function isProperPhrase(keys: readonly string[], items: readonly TextItem[]): boolean {
+export function isProperPhrase(keys: readonly string[], items: readonly TextItem[], alias?: RootAlias): boolean {
   let capital = 0;
   let lower = 0;
   for (const item of items) {
     const tokens = tokenize(item.text);
     for (let at = 0; at + keys.length <= tokens.length; at++) {
-      if (!keys.every((key, k) => stemOf(tokens[at + k]!.word) === key)) continue;
+      if (!keys.every((key, k) => stemOf(tokens[at + k]!.word, alias) === key)) continue;
       const first = tokens[at]!;
       if (!midSentence(item.text, first)) continue;
       if (keys.every((_, k) => /^\p{Lu}/u.test(tokens[at + k]!.word))) capital++;
@@ -127,16 +133,58 @@ export function isSeenCompound(keys: readonly string[], sources: ReadonlySet<Ter
   return keys.every((key) => lists.common.has(key) || lists.nonConcept.has(key) || seen.hasTaughtWord(key));
 }
 
+/** Longest phrase of a term of another lesson (SK-150), in words. */
+const KNOWN_PHRASE_MAX_WORDS = 4;
+
+/**
+ * SK-150: terms of other lessons ("known": bold or Từ vựng term anywhere in the repository) that THIS lesson uses without
+ * bold, anywhere a child reads or hears them (Học, ví dụ, Chơi, Quiz kể cả lựa chọn sai…): the rubric counts a new term
+ * whether or not it is in bold. Longest phrase first ("rain shadow" before "rain"); a term already a mention of the lesson
+ * (bold, Từ vựng, label) or a word of one ("giant" inside "red giant") is not added again, so a term in bold and plain
+ * in one lesson counts once. Plain words (common / non-concept) are never added. Whether it is NEW (not seen
+ * before, not a compound of taught words) is decided by the caller as for any candidate.
+ */
+function addUnboldTerms(merged: Map<string, { mention: TermMention; sources: Set<TermSource>; whole?: { keys: string[]; text: string } }>, items: readonly TextItem[], lists: WordLists): void {
+  const known = lists.known!;
+  const inMentions = new Set([...merged.keys()].flatMap((id) => id.split(" ")));
+  for (const item of items) {
+    const tokens = tokenize(item.text);
+    const keys = tokens.map((token) => stemOf(token.word, lists.sameRoot));
+    for (let at = 0; at < keys.length; ) {
+      let matched = 0;
+      for (let size = Math.min(KNOWN_PHRASE_MAX_WORDS, keys.length - at); size >= 1; size--) {
+        if (known.has(keys.slice(at, at + size).join(" "))) {
+          matched = size;
+          break;
+        }
+      }
+      if (matched === 0) {
+        at++;
+        continue;
+      }
+      const span = keys.slice(at, at + matched);
+      const id = span.join(" ");
+      const plain = span.every((key) => lists.common.has(key) || lists.nonConcept.has(key));
+      if (!plain && !merged.has(id) && !span.some((key) => inMentions.has(key))) {
+        const phrase = item.text.slice(tokens[at]!.index, tokens[at + matched - 1]!.end);
+        merged.set(id, { mention: { phrase, line: item.line, source: "plain" }, sources: new Set<TermSource>(["plain"]) });
+      }
+      at += matched;
+    }
+  }
+}
+
 export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): LessonTerms {
   const items = textItems(doc);
-  const itemKeys = items.map((item) => ({ line: item.line, padded: ` ${phraseKeys(item.text).join(" ")} ` }));
+  const alias = lists.sameRoot;
+  const itemKeys = items.map((item) => ({ line: item.line, padded: ` ${phraseKeys(item.text, alias).join(" ")} ` }));
   // `whole`: the label a fragment came from ("Shooting star") while every mention of the id is such a fragment.
   const merged = new Map<string, { mention: TermMention; sources: Set<TermSource>; whole?: { keys: string[]; text: string } }>();
   const ignored: string[] = [];
   for (const mention of termMentions(doc)) {
     // A label ("More continents", "Old volcanoes") is title case and often carries plain words around the term.
     const trimmed = mention.source === "label" ? trimCommon(mention.phrase, lists) : undefined;
-    const keys = trimmed ? trimmed.keys : phraseKeys(mention.phrase);
+    const keys = trimmed ? trimmed.keys : phraseKeys(mention.phrase, alias);
     if (keys.length === 0) {
       ignored.push(mention.phrase);
       continue;
@@ -173,6 +221,8 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
     else merged.set(wholeId, { mention: { ...entry.mention, phrase: whole.text }, sources: entry.sources });
   }
 
+  if (lists.known) addUnboldTerms(merged, items, lists);
+
   const candidates: Candidate[] = [];
   const alreadySeen: Candidate[] = [];
   const compoundSeen: Candidate[] = [];
@@ -183,7 +233,7 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
       ignored.push(mention.phrase);
       continue;
     }
-    if (isProperPhrase(keys, items)) {
+    if (isProperPhrase(keys, items, alias)) {
       proper.push(mention.phrase);
       continue;
     }
@@ -202,7 +252,7 @@ export function analyzeLesson(doc: ParsedMd, seen: SeenText, lists: WordLists): 
   const strangeByKey = new Map<string, StrangeWord>();
   for (const item of items) {
     for (const token of tokenize(item.text)) {
-      const key = stemOf(token.word);
+      const key = stemOf(token.word, alias);
       if (key.length < 3 || lists.common.has(key) || termWords.has(key) || strangeByKey.has(key)) continue;
       if (isProperName(item.text, token) || seen.has([key])) continue;
       strangeByKey.set(key, { word: token.word.toLowerCase(), line: item.line });

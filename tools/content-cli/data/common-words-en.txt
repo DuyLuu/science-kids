@@ -718,6 +718,7 @@ tiger
 bear
 snake
 spider
+tail
 bee
 butterfly
 ant

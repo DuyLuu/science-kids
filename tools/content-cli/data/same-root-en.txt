@@ -1,0 +1,33 @@
+# same-root-en.txt (SK-150): words of ONE root that the report must count as one word (docs/learning-philosophy.md
+# section 6, "Luật đếm 1.1": cùng gốc tính một), though the stemmer of words.ts keeps them apart because the ending
+# is not -s/-es/-ies/-ed/-ing/-e: "migrate" and "migration", "drift" and "drifters".
+#
+# One group per line, words separated by spaces; the FIRST word is the base. Written by the dev agent from general
+# knowledge of English (no third-party list). Inflections (plural, -ed, -ing) need no entry of their own.
+#
+# A CURATED LIST ON PURPOSE, not a rule on endings: -er/-ers/-ion/-ation/-or joined by rule would also join
+# layer/lay, flower/flow, mother/moth, corner/corn, tuber/tub, shower/show, ruler/rule, station/stat, sweater/sweat,
+# pitcher/pitch, rubber/rub (measured on the 3 age groups, SK-150 Thảo luận; tests keep these apart). A missing
+# line only shows an extra candidate (the reader sees it and adds a line); a wrong line silently hides a term.
+# Add a line only when both words name ONE concept for a child, and both occur in lessons.
+migrate migration
+drift drifter
+pollinate pollination pollinator
+erupt eruption
+vibrate vibration
+survive survivor
+germinate germination
+extinct extinction
+reflect reflection
+protect protection
+discover discoverer
+hunt hunter
+farm farmer
+swim swimmer
+dig digger
+breed breeder
+burrow burrower
+adapt adaptation
+evolve evolution
+explode explosion
+vary variation

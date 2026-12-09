@@ -1,6 +1,6 @@
 // SK-128: `content-cli terms` (K14 by learning order): words, analysis, order of the group, CLI.
 import assert from "node:assert/strict";
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
@@ -9,7 +9,8 @@ import { parseMarkdown } from "../src/markdown/syntax.ts";
 import { analyzeLesson, isProperPhrase, SeenText } from "../src/terms/analyze.ts";
 import { boldPhrases, plainText, termMentions, textItems } from "../src/terms/collect.ts";
 import { groupLessons, learningRank } from "../src/terms/group.ts";
-import { analyzeGroup } from "../src/terms/report.ts";
+import { knownTerms, listsWithKnownTerms, readGroups } from "../src/terms/lexicon.ts";
+import { analyzeGroup, renderTerms } from "../src/terms/report.ts";
 import { loadWordLists, phraseKeys, stem } from "../src/terms/words.ts";
 import { CLI_ROOT } from "./helpers.ts";
 
@@ -214,6 +215,161 @@ describe("analyze: nhãn có dấu phẩy, từ lẻ cạnh cụm, 'đã gặp' 
   });
 });
 
+describe("analyze: thuật ngữ dùng không in đậm (SK-150 a)", () => {
+  const row = (order: number, o: Parameters<typeof lessonMd>[0], topicSlug = "t", group = "scientist") => ({ group, topicSlug, topicOrder: 1, topicRank: 1, lessonOrder: order, file: `/x/0${order}-a.md`, doc: parse(lessonMd(o), `0${order}-a.md`) });
+  /** `known` = bold + Từ vựng terms of the lessons themselves (same topic scope). */
+  const run = (...lessons: ReturnType<typeof row>[]) => {
+    const withKnown = { ...lists, known: knownTerms(lessons, lists) };
+    return analyzeGroup(lessons, withKnown).map((report) => report.terms);
+  };
+  test("từ vựng ở bài sau, bài này dùng không in đậm và chưa gặp: tính, nguồn plain; bài sau thành đã gặp", () => {
+    const [one, two] = run(row(1, { read: ["Hot lava runs down. A **crust** forms."], vocab: ["crust"] }), row(2, { read: ["**Lava** is melted rock."], vocab: ["lava"] }));
+    assert.deepEqual(one!.candidates.map((c) => [c.term, c.sources.join("+")]).sort(), [["crust", "bold+vocab"], ["lava", "plain"]]);
+    assert.deepEqual(two!.candidates, []);
+    assert.deepEqual(two!.alreadySeen.map((c) => c.term), ["lava"]);
+  });
+  test("dòng đầu của lần dùng không in đậm là dòng báo cáo; số nhiều và hoa thường cùng một từ", () => {
+    const [one] = run(row(1, { read: ["Hot lavas run down."], quiz: ["Is Lava hot?"] }), row(2, { read: ["**Lava** is melted rock."], vocab: ["lava"] }));
+    assert.equal(one!.candidates.length, 1);
+    assert.equal(one!.candidates[0]!.term, "lavas");
+    assert.ok(one!.candidates[0]!.line < one!.items.find((item) => item.text.startsWith("Is Lava"))!.line);
+  });
+  test("từ thường (common) in đậm ở bài khác thì dùng không in đậm không tính", () => {
+    const [one] = run(row(1, { read: ["The water is cold."] }), row(2, { read: ["The **water** moves."], vocab: ["water"] }));
+    assert.deepEqual(one!.candidates, []);
+  });
+  test("từ đã gặp ở bài trước không tính lại", () => {
+    const [, two] = run(row(1, { read: ["Lava is hot."] }), row(2, { read: ["Lava runs far."] }), row(3, { read: ["**Lava** cools."], vocab: ["lava"] }));
+    assert.deepEqual(two!.candidates, []);
+    assert.deepEqual(two!.alreadySeen.map((c) => c.term), ["lava"]);
+  });
+  test("vừa in đậm vừa không in đậm trong bài: đếm một lần, nguồn bold", () => {
+    const [one] = run(row(1, { read: ["Lava is hot. A **lava** flow is slow."], vocab: ["lava"] }));
+    assert.deepEqual(one!.candidates.map((c) => [c.term, c.sources.join("+")]), [["lava", "bold+vocab"]]);
+  });
+  test("từ nằm trong cụm đã in đậm của bài không bị đếm lại (giant trong red giant)", () => {
+    const [one] = run(row(1, { read: ["A **red giant** is big. Giant stars swell."], vocab: ["red giant", "giant"] }));
+    assert.deepEqual(one!.candidates.map((c) => c.term), ["red giant"]);
+  });
+  test("cụm dài nhất thắng: 'rain shadow' không tách thành 'rain'", () => {
+    const [one] = run(row(1, { read: ["A rain shadow is dry."] }), row(2, { read: ["A **rain shadow** is dry."], vocab: ["rain shadow", "rain"] }));
+    assert.deepEqual(one!.candidates.map((c) => c.term), ["rain shadow"]);
+  });
+  test("không có tập known (mặc định, hoặc --unbold off): không tìm từ không in đậm", () => {
+    const lessons = [row(1, { read: ["Hot lava runs down."] }), row(2, { read: ["**Lava** is melted rock."], vocab: ["lava"] })];
+    assert.deepEqual(analyzeGroup(lessons, lists)[0]!.terms.candidates, []);
+  });
+  test("câu ở dòng > và alt không tính (không phải chữ bé đọc)", () => {
+    const [one] = run(row(1, { read: ["Nothing here."], notes: ["Lava ở ghi chú"] }), row(2, { read: ["**Lava** is melted rock."], vocab: ["lava"] }));
+    assert.deepEqual(one!.candidates, []);
+  });
+  test("tên riêng viết hoa giữa câu vẫn không tính", () => {
+    const [one] = run(row(1, { read: ["We saw Asia. Asia is big."] }), row(2, { read: ["**Asia** is big."], vocab: ["Asia"] }));
+    assert.deepEqual(one!.candidates, []);
+    assert.deepEqual(one!.proper, ["Asia"]);
+  });
+  test("báo cáo chữ ghi nguồn 'không in đậm'", () => {
+    const lessons = [row(1, { read: ["Hot lava runs down."] }), row(2, { read: ["**Lava** is melted rock."], vocab: ["lava"] })];
+    const reports = analyzeGroup(lessons, { ...lists, known: knownTerms(lessons, lists) });
+    const text = renderTerms({ reports, display: (file) => file, unknownLimit: 5 });
+    assert.match(text, /lava \([^)]*; không in đậm\)/);
+  });
+});
+
+describe("lexicon: phạm vi của thuật ngữ không in đậm (SK-150 a)", () => {
+  test("topic (mặc định) chỉ lấy từ cùng chủ đề; group lấy cả nhóm; all lấy cả kho; off không lấy gì", () => {
+    const root = mkdtempSync(path.join(tmpdir(), "terms-lexicon-"));
+    try {
+      const topic = (group: string, slug: string, order: number, body: string) => {
+        const dir = path.join(root, group, slug);
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(path.join(dir, "_topic.md"), `---\nslug: ${slug}\nage_group: ${group}\norder: ${order}\narchived: false\n---\n`);
+        writeFileSync(path.join(dir, "01-a.md"), body);
+      };
+      topic("scientist", "ta", 1, lessonMd({ read: ["Hot lava runs. Tiny plankton float."] }));
+      topic("scientist", "tb", 2, lessonMd({ read: ["**Lava** is rock."], vocab: ["lava"] }));
+      topic("discoverer", "td", 1, lessonMd({ read: ["**Plankton** drift."], vocab: ["plankton"] }));
+      const display = (file: string) => file;
+      const keysOf = (scope: "off" | "topic" | "group" | "all") => {
+        const lists = listsWithKnownTerms(readGroups(root, display), scope);
+        return { sci: lists.knownBy?.("scientist", "ta") ?? lists.known, own: lists.knownBy?.("scientist", "tb") };
+      };
+      assert.equal(keysOf("off").sci, undefined);
+      assert.deepEqual([...keysOf("topic").sci!], []);
+      assert.deepEqual([...keysOf("topic").own!], ["lava"]);
+      assert.deepEqual([...keysOf("group").sci!], ["lava"]);
+      assert.deepEqual([...keysOf("all").sci!].sort(), ["lava", "plankton"]);
+      // Same result through the group analysis: the lesson of topic ta counts "lava" only when the scope reaches topic tb.
+      const lessons = groupLessons(root, "scientist", display);
+      const count = (scope: "topic" | "group") => analyzeGroup(lessons, listsWithKnownTerms(readGroups(root, display), scope))[0]!.terms.candidates.map((c) => c.term);
+      assert.deepEqual(count("topic"), []);
+      assert.deepEqual(count("group"), ["lava"]);
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("words: gốc từ khác hậu tố (SK-150 b)", () => {
+  const key = (word: string) => phraseKeys(word, lists.sameRoot)[0];
+  test("migrate và migration, drift và drifters, pollinate và pollinator cùng một khoá; số nhiều vẫn theo luật cũ", () => {
+    assert.equal(key("migration"), key("migrate"));
+    assert.equal(key("migrations"), key("migrate"));
+    assert.equal(key("drifters"), key("drift"));
+    assert.equal(key("pollinators"), key("pollination"));
+    assert.equal(key("pollination"), key("pollinate"));
+  });
+  test("ca âm: những cặp trông giống mà khác nghĩa không bị gộp", () => {
+    const pairs = [["plant", "planet"], ["cell", "cellar"], ["layer", "lay"], ["flower", "flow"], ["mother", "moth"], ["corner", "corn"], ["tuber", "tub"], ["shower", "show"], ["ruler", "rule"], ["station", "state"], ["sweater", "sweat"], ["pitcher", "pitch"], ["observatory", "observe"], ["meteor", "meteorite"], ["water", "wat"]];
+    for (const [a, b] of pairs) assert.notEqual(key(a!), key(b!), `${a} / ${b}`);
+  });
+  test("file same-root-en.txt: mỗi dòng ít nhất hai từ, không từ nào ở hai dòng, từ gốc không là từ khác của dòng khác", () => {
+    const text = readFileSync(path.join(CLI_ROOT, "data", "same-root-en.txt"), "utf8");
+    const seen = new Map<string, string>();
+    for (const raw of text.split(/\r?\n/)) {
+      const line = raw.trim();
+      if (line === "" || line.startsWith("#")) continue;
+      const words = line.split(/\s+/);
+      assert.ok(words.length >= 2, line);
+      for (const word of words) {
+        const own = stem(word);
+        assert.equal(seen.get(own), undefined, `${word} ở hai dòng`);
+        seen.set(own, line);
+      }
+    }
+  });
+  test("cặp gộp: migrate (từ vựng) và nhãn Migration cùng bài là một thuật ngữ; từ đã gặp ở dạng khác không tính lại", () => {
+    const one = analyzeLesson(parse(lessonMd({ read: ["Whales **migrate** far."], vocab: ["migrate"], cards: ["Migration"] })), new SeenText(lists.sameRoot), lists);
+    assert.deepEqual(one.candidates.map((c) => c.term), ["migrate"]);
+    const seen = new SeenText(lists.sameRoot);
+    seen.add(analyzeLesson(parse(lessonMd({ read: ["The migration is long."] })), seen, lists).items);
+    const later = analyzeLesson(parse(lessonMd({ read: ["Whales **migrate**."], vocab: ["migrate"] })), seen, lists);
+    assert.deepEqual(later.candidates, []);
+    assert.deepEqual(later.alreadySeen.map((c) => c.term), ["migrate"]);
+  });
+  test("drifters là dạng của drift (từ thường): nhãn 'Drifters' không thành thuật ngữ mới", () => {
+    const result = analyzeLesson(parse(lessonMd({ read: ["Tiny things drift."], cards: ["Drifters"] })), new SeenText(lists.sameRoot), lists);
+    assert.deepEqual(result.candidates, []);
+  });
+  test("ca âm trong bài: 'layer' in đậm vẫn tính dù 'lay' là từ thường; 'plant' và 'planet' là hai từ", () => {
+    const result = analyzeLesson(parse(lessonMd({ read: ["Hens lay eggs. A **layer** of rock. The **planet** and a **plant**."], vocab: ["layer"] })), new SeenText(lists.sameRoot), lists);
+    assert.ok(result.candidates.some((c) => c.term === "layer"));
+    assert.ok(result.candidates.some((c) => c.term === "planet") || lists.common.has(stem("planet")));
+  });
+});
+
+describe("data: tail và từ thường thiếu (SK-150 c)", () => {
+  test("tail là từ thường: nhãn 'Tail kitten' chỉ còn 'kitten', 'Tail' một mình bị bỏ", () => {
+    assert.ok(lists.common.has(stem("tail")));
+    const result = analyzeLesson(parse(lessonMd({ read: ["A kitten has a tail."], cards: ["Tail kitten", "Tail"] })), new SeenText(lists.sameRoot), lists);
+    assert.ok(!result.candidates.some((c) => c.keys.includes(stem("tail"))));
+    assert.ok(result.ignored.includes("Tail"));
+  });
+  test("không thêm từ khái niệm: wing, fur, beak, feather, claw vẫn là ứng viên khi in đậm", () => {
+    for (const word of ["wing", "fur", "beak", "feather", "claw", "gill", "fin"]) assert.equal(lists.common.has(stem(word)), false, word);
+  });
+});
+
 describe("thứ tự học: bài sau không tính lại từ ở bài trước", () => {
   const lesson1 = (name: string) => ({ group: "scientist", topicSlug: "t", topicOrder: 1, topicRank: 1, lessonOrder: 1, file: `/x/${name}`, doc: parse(lessonMd({ read: ["A **nebula** is a cloud. A **comet** has a tail."], vocab: ["nebula", "comet"] }), name) });
   const lesson2 = { group: "scientist", topicSlug: "t", topicOrder: 1, topicRank: 1, lessonOrder: 2, file: "/x/02-b.md", doc: parse(lessonMd({ read: ["A **nebula** makes stars. A **quasar** is far."], vocab: ["nebula", "quasar"] }), "02-b.md") };
@@ -282,6 +438,8 @@ describe("CLI terms", () => {
       assert.equal(rows[0].terms[0].term, "nebula");
       assert.equal(run(path.join(root, "missing")).status, 1);
       assert.equal(run("--group", "nope").status, 2);
+      assert.equal(run("--unbold", "nope").status, 2);
+      for (const scope of ["off", "topic", "group", "all"]) assert.equal(JSON.parse(run(dir, "--content-root", root, "--unbold", scope, "--json").stdout)[0].k14, 1, scope);
       assert.match(run("--help").stdout, /K14 máy|thuật ngữ mới/);
     } finally {
       rmSync(root, { recursive: true, force: true });

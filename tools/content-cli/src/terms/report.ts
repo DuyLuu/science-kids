@@ -16,11 +16,12 @@ export type LessonReport = { lesson: GroupLesson; terms: LessonTerms };
  * "đã học" inside the group).
  */
 export function analyzeGroup(lessons: readonly GroupLesson[], lists: WordLists = loadWordLists(), below: readonly GroupLesson[] = []): LessonReport[] {
-  const seen = new SeenText();
+  const seen = new SeenText(lists.sameRoot);
   for (const lesson of below) seen.add(textItems(lesson.doc));
   const reports: LessonReport[] = [];
   for (const lesson of lessons) {
-    const terms = analyzeLesson(lesson.doc, seen, lists);
+    const known = lists.knownBy?.(lesson.group, lesson.topicSlug) ?? lists.known;
+    const terms = analyzeLesson(lesson.doc, seen, known === lists.known ? lists : { ...lists, known });
     reports.push({ lesson, terms });
     seen.add(terms.items);
   }
@@ -35,8 +36,11 @@ export function lessonsBelow(root: string, group: string, display: (file: string
 /** "01-sao-sinh-ra-va-chet-di.md:27": the file name is enough inside a block headed by the full path. */
 const place = (file: string, line: number) => `${file.slice(file.lastIndexOf("/") + 1)}:${line}`;
 
+/** Source names as the report prints them: `plain` is a term of another lesson used without bold (SK-150). */
+const SOURCE_NAME: Readonly<Record<string, string>> = { plain: "không in đậm" };
+
 function candidateLine(candidate: Candidate, display: string): string {
-  return `${candidate.term} (${place(display, candidate.line)}; ${candidate.sources.join("+")})`;
+  return `${candidate.term} (${place(display, candidate.line)}; ${candidate.sources.map((source) => SOURCE_NAME[source] ?? source).join("+")})`;
 }
 
 export type TermsView = { reports: LessonReport[]; display: (file: string) => string; unknownLimit: number };

@@ -28,8 +28,10 @@ export type TextItem = {
 /** A card or group label of at most this many words is a word card (a term source); longer ones are sentence cards. */
 export const WORD_CARD_MAX_WORDS = 2;
 
-export type TermSource = "bold" | "vocab" | "label";
-export type TermMention = { phrase: string; line: number; source: TermSource };
+/** `plain` (SK-150): a term of another lesson used here without bold (not a mention of termMentions; found by analyzeLesson). */
+export type TermSource = "bold" | "vocab" | "label" | "plain";
+/** `tier` (vocab only): the `tier:` of the Từ vựng entry, "core" or "extra" (SK-150). */
+export type TermMention = { phrase: string; line: number; source: TermSource; tier?: string };
 
 /** Learn fields a child is taught from; `prompt`, `title` and `stop.question` ask or head, they do not teach. */
 const TAUGHT_LEARN_FIELD = /^(text|sentence|fact|label)\.en$|^examples\.\d+\.en$/;
@@ -86,7 +88,7 @@ export function termMentions(doc: ParsedMd): TermMention[] {
       }
       if (kind === "vocab" && owner !== section) {
         const term = fields.find((field) => field.name === "term.en" && field.value !== "");
-        if (term) out.push({ phrase: plainText(term.value).trim(), line: term.line, source: "vocab" });
+        if (term) out.push({ phrase: plainText(term.value).trim(), line: term.line, source: "vocab", tier: fields.find((field) => field.name === "tier")?.value });
       }
       // Chơi cards and Học groups: the label is a word card.
       const isCard = kind === "play" && "type" in owner && owner.type === "card";
