@@ -171,13 +171,13 @@
       "title": "A grey planet wrapped in rain clouds",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
     },
-    "q2.q2_moon": {
+    "q2.q2_crash": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q2.q2_moon.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q2.q2_crash.jpg",
         "method": "drawn"
       },
-      "title": "A grey planet with a small Moon close by",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+      "title": "Two rocks flying towards a grey planet",
+      "note": "SK-151 (designer A, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
     },
     "q2.q2_frozen": {
       "own": {
@@ -241,21 +241,21 @@
       "title": "Thick rain pouring into a low hollow",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
     },
-    "q4.q4_snow": {
+    "q4.q4_iron": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q4.q4_snow.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q4.q4_iron.jpg",
         "method": "drawn"
       },
-      "title": "Snowy mountains with melting streams",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+      "title": "Dark grey drops sinking into a glowing planet",
+      "note": "SK-151 (designer A, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
     },
-    "q4.q4_plants": {
+    "q4.q4_moon": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q4.q4_plants.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/trai-dat-ra-doi.q4.q4_moon.jpg",
         "method": "drawn"
       },
-      "title": "Green plants with drops of water on leaves",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
+      "title": "Bits of rock flying up towards a small round moon",
+      "note": "SK-151 (designer A, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai1.mjs."
     },
     "q5": {
       "same_as": "learn.read.read_p2"

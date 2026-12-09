@@ -25,14 +25,17 @@ vi: Em giải thích được những sinh vật đầu tiên trông như thế 
 > Không dạy nguồn gốc sự sống như một điều đã biết: đoạn hai nói rõ "chưa ai biết chắc".
 
 ## Ý chính
-1.en: The first living things in the sea were tiny and single-celled.
-1.vi: Những sinh vật đầu tiên trong biển rất nhỏ và chỉ có một tế bào.
-2.en: Tiny sea life slowly filled the air with oxygen, using sunlight.
-2.vi: Sinh vật tí hon trong biển dần làm không khí có ô-xi, nhờ ánh nắng.
-3.en: Over billions of years, life became bigger and more varied.
-3.vi: Qua hàng tỉ năm, sự sống to dần lên và ngày càng đa dạng.
-> Từ cụ thể tới trừu tượng: sinh vật đầu tiên trông thế nào → chúng đổi bầu không khí → sự sống thay đổi qua thời gian dài (bắc cầu tới bài 7). Câu EN mười một, mười, mười từ.
-> Ghép ý chính với đoạn đọc (đếm tay; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu); ý hai ↔ đoạn bốn (trùng nguyên câu đầu); ý ba ↔ đoạn năm (trùng nguyên câu đầu). Đoạn một, ba không ghép ý chính.
+1.en: The first living things were tiny, and each was just one cell.
+1.vi: Những sinh vật đầu tiên rất nhỏ, và mỗi sinh vật chỉ là một tế bào.
+2.en: Tiny sea life used sunlight and slowly filled the air with oxygen.
+2.vi: Sinh vật tí hon trong biển dùng ánh nắng và dần làm đầy không khí bằng ô-xi.
+3.en: Over a very long time, life became bigger and more varied.
+3.vi: Qua một thời gian rất dài, sự sống to dần lên và đa dạng hơn.
+> Từ cụ thể tới trừu tượng: sinh vật đầu tiên trông thế nào → chúng đổi bầu không khí → sự sống thay đổi qua thời gian dài (bắc cầu tới bài 7). Câu EN mười một, mười một, mười một từ. Không thuật ngữ mới trong ý chính (K8; bỏ "single-celled", bỏ "billions of years").
+> Ghép ý chính với câu đầu đoạn (đếm tay; dev chạy `--key-points`): ý một ↔ đoạn hai (câu đầu "Pond water holds living things too tiny to see.": chung living, things, tiny = 3; đoạn năm chỉ tiny = 1); ý hai ↔ đoạn bốn ("Plants use sunlight and give out oxygen.": chung use, sunlight, oxygen = 3; đoạn năm tiny, life = 2); ý ba ↔ đoạn năm ("For a very long time, life stayed tiny.": chung very, long, time, life = 4). Đoạn một, ba không ghép ý chính.
+> K1–K16 (SK-151, 09/12): bậc viết lại chữ; trước trượt 8/16 (K1, K3, K4, K5, K8, K10, K14 sát, K16) → sau 0/16; K14 tay = 3 (single-celled, stromatolite, many-celled; bỏ `ancient` khỏi bài, xem Từ vựng; `sponge`, `shell`, `mat` là từ thường, `oxygen`, `fossil`, `cell` đã học). Số: một chỗ ở đoạn hai ("ba tỉ rưỡi năm", mốc "trước mọi con vật, cái cây"); đoạn khác không số.
+> Vòng 3 (S1, 09/12): sửa K10 (q4 hỏi "ô-xi đầu tiên, từ rất lâu trước khi có cây", đoạn bốn nói rõ sinh vật tí hon làm ô-xi trước khi có cây, bỏ hint "Think of plants"; q1 "almost no oxygen"; q4_shelled bỏ "eat food"), K15 (đoạn ba còn ba câu sự kiện, đoạn bốn gộp "thải" và "tích lại"), K12 (q6 hint), K13 (q1 explanation_wrong có lý do). Tự chấm lại: 0/16 trượt.
+> Soát K3, K5, K8, K10, K13: K3 ba từ in đậm (single-celled, stromatolites, many-celled) đều đứng sau câu tả; K5 có `> Câu hỏi trục`, câu hỏi dẫn đoạn một, nối Then, Later, So, đoạn năm trả lời; K8 ba ý không thuật ngữ; K10 mỗi câu có `> dựa trên` và chữ đáp án, lựa chọn, feedback có trong đoạn (đã đổi lựa chọn sai không có trong đoạn); K13 giải thích có lý do hoặc dùng lại so sánh (nước ao, chồng bánh, cây xanh).
 
 ## Khởi động
 
@@ -121,10 +124,13 @@ image.alt.vi: Vài giọt nước trong
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười lăm từ EN (đếm tay 05/12: ba mươi bảy, bốn mươi hai, bốn mươi bảy, bốn mươi lăm, bốn mươi lăm), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 195 · 240 · 250 · 245 · 260. VI khoảng 190 · 245 · 260 · 240 · 255. Dưới mức 290 / 270 (đoạn ba VI sát, máy đếm lại).
-> Mạch: Trái Đất có biển nhưng chưa có sự sống, không khí thiếu ô-xi (nhắc lại) → sinh vật đầu tiên đơn bào, chưa ai biết chắc sự sống bắt đầu thế nào → bằng chứng: đá xtrô-ma-tô-lít → sinh vật tí hon làm ra ô-xi → rất lâu sau mới có sinh vật nhiều tế bào, con vật có vỏ, có mắt.
-> Dừng lại nghĩ sau đoạn hai: tế bào tí hon không để lại xương, làm sao biết chúng từng sống; đoạn ba trả lời.
-> Từ in đậm: single-celled (đoạn hai), stromatolites (đoạn ba), many-celled, ancient (đoạn năm). Không in đậm `bacteria`, `cell`, `oxygen`, `fossil`, `sponge`.
+> Câu hỏi trục: How did life begin, and how did it change? · Sự sống bắt đầu thế nào, và đổi thay ra sao?
+> Viết lại 09/12 (SK-151). Mỗi câu EN tối đa mười hai từ. Số từ EN đếm tay: 40 · 43 · 45 · 35 · 40 = 203 (dev đo lại). Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 206 · 235 · 234 · 185 · 221. VI khoảng 200 · 232 · 215 · 200 · 227. Không đoạn EN nào quá 235; đoạn hai, ba EN 235 · 234, VI ≤ 235 nên đạt luật ≤ 235 (dev đo, nếu VI ≥ 235 thì EN đã ≤ 235).
+> Mạch kể: Trái Đất có biển nhưng đất trơ trụi, không khí thiếu ô-xi, trong biển có gì sống chưa (câu hỏi dẫn) → sự sống đầu tiên giống những vật sống trong giọt nước ao, mỗi con một tế bào → chồng bánh rán lớn từng lớp, gò đá do sinh vật tí hon xây, là manh mối → như cây xanh, sinh vật tí hon dùng ánh nắng và thải ô-xi → rất lâu sau mới có nhiều tế bào, con vật có vỏ và mắt, tóm: sự sống bắt đầu tí hon rồi to dần.
+> Số năm (K16): chỉ "ba tỉ rưỡi năm" ở đoạn hai, kèm mốc "trước mọi con vật và cái cây"; đoạn ba, bốn, năm không số (đã bỏ "hàng trăm triệu năm", "hàng tỉ năm"). Hai đoạn liền không cùng có số lớn.
+> Dừng lại nghĩ sau đoạn hai: tế bào tí hon không để lại xương, làm sao biết chúng từng sống; đoạn ba trả lời. Không đổi chữ, không đổi ba hình.
+> Từ in đậm: single-celled (đoạn hai), stromatolites (đoạn ba), many-celled (đoạn năm). Không in đậm `bacteria`, `cell`, `oxygen`, `fossil`, `sponge`. Đã bỏ `ancient` khỏi chữ bé đọc.
+> Đã bỏ khỏi chữ đoạn: "Nobody knows exactly how life began" (đoạn hai không còn chỗ; đoạn hai chỉ nói "sống từ ít nhất ba tỉ rưỡi năm trước", không nói sự sống bắt đầu thế nào, nên không khẳng định nguồn gốc), "living stromatolites in warm bays" (đã có ở thẻ thưởng), "built up over hundreds of millions of years".
 > Hình: bốn hình giấy cắt (biển xưa chưa có sự sống, sinh vật đơn bào phóng to, sinh vật làm ô-xi trong nước nông, biển xưa có bọt biển và con vật có vỏ) và một ảnh thật (đá xtrô-ma-tô-lít sống ở vịnh nông).
 
 ### read
@@ -136,21 +142,24 @@ stop.question.en: Tiny cells leave no bones. How could scientists know they live
 stop.question.vi: Tế bào tí hon không để lại xương. Làm sao các nhà khoa học biết chúng từng sống?
 
 #### paragraph read_p1
-text.en: After the oceans formed, Earth was still a strange place. There was no grass, no trees and no animals. The air had almost no oxygen to breathe. Yet in the sea, something new was about to begin.
-text.vi: Sau khi đại dương hình thành, Trái Đất vẫn là một nơi rất lạ. Không có cỏ, không có cây, không có con vật nào. Không khí gần như không có ô-xi để thở. Thế nhưng trong biển, một điều mới sắp bắt đầu.
+text.en: After the oceans formed, Earth was still a strange place. On land there was only bare rock and sand. There was no grass, no trees and no animals. The air had almost no oxygen. Was anything alive in the sea?
+text.vi: Sau khi có đại dương, Trái Đất vẫn là một nơi rất lạ. Trên cạn chỉ có đá trơ trụi và cát. Không có cỏ, không có cây, không có con vật nào. Không khí gần như không có ô-xi. Vậy trong biển đã có gì sống chưa?
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2: bờ biển xưa trơ trụi, đá sẫm và núi lửa xa, bầu trời màu cam nâu nhạt, mặt biển xanh xám phẳng; không cây, không con vật, không người. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): bare ancient shore orange sky no life illustration
 image.alt.en: A bare rocky shore under an orange sky
 image.alt.vi: Bờ biển đá trơ trụi dưới bầu trời cam
-> Ba mươi bảy từ; câu dài nhất mười từ.
+> Bốn mươi từ; câu dài nhất mười từ. Câu một nhắc bài 1 (K1); câu cuối là câu hỏi dẫn (K5). K15: ba câu sự kiện (đất trơ trụi, chưa có cây và con vật, không khí gần như không ô-xi), hai câu đỡ (nhắc bài 1, câu hỏi). Không số, không in đậm. Đã bỏ "Yet in the sea, something new was about to begin" (ẩn dụ).
+> dựa trên: q1 (đáp án sai nói cạn, không khí, rừng), q3, w1 (ôn bài 1); hình ảnh đoạn một vẫn là bờ biển trơ trụi.
 > [CẦN KIỂM] Không khí sớm của Trái Đất gần như không có ô-xi tự do (chủ yếu ni-tơ, khí các-bô-níc, hơi nước); bầu trời có thể có màu cam hơi đục do khí mê-tan (một giả thuyết), hình chỉ tô cam nhạt. Nguồn (chưa mở): NASA Astrobiology, "The Great Oxygenation Event"; Encyclopaedia Britannica, "Atmosphere: Evolution". Nếu người duyệt thấy trời cam là chưa chắc thì designer tô trời xám nhạt.
 
 #### paragraph read_p2
-text.en: The first living things in the sea were tiny and **single-celled**. Each was just one cell, like bacteria today. They appeared at least three and a half billion years ago. Nobody knows exactly how life began. Scientists are still searching for clues.
-text.vi: Những sinh vật đầu tiên trong biển rất nhỏ và chỉ có một tế bào. Mỗi sinh vật chỉ là một tế bào, giống vi khuẩn ngày nay. Chúng xuất hiện từ ít nhất ba tỉ rưỡi năm trước. Chưa ai biết chắc sự sống bắt đầu thế nào. Các nhà khoa học vẫn đang tìm manh mối.
+text.en: Pond water holds living things too tiny to see. The first living things were like that: each was one cell. We call this **single-celled**. They lived at least three and a half billion years ago. That is long before any animal or tree.
+text.vi: Nước ao có những sinh vật tí hon, nhỏ tới mức không nhìn thấy. Những sinh vật đầu tiên cũng như vậy: mỗi con chỉ là một tế bào. Ta gọi đó là đơn bào. Chúng sống từ ít nhất ba tỉ rưỡi năm trước. Khi đó chưa có con vật hay cái cây nào.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2, nền nước xanh lam nhạt như nhìn qua kính phóng to: nhiều sinh vật tí hon hình tròn và hình que, màu xanh lục nhạt và vàng nhạt, trôi rời nhau; vài hạt cát làm mốc cỡ. Không mũi tên, không chữ, không thước đo. Từ khoá tìm ảnh (EN): single cells round rod shapes water magnified illustration
 image.alt.en: Tiny round and rod-shaped life in shallow water
 image.alt.vi: Sinh vật tí hon hình tròn và hình que trong nước nông
-> Bốn mươi hai từ; câu dài nhất mười một từ (câu một và câu ba). `**single-celled**` trùng đúng `term.en` (key `single_celled`).
+> Bốn mươi ba từ (9 · 11 · 4 · 11 · 8); câu dài nhất mười một từ. `**single-celled**` trùng đúng `term.en` (key `single_celled`), đứng sau hai câu tả (K3). K15: ba câu sự kiện (sinh vật đầu tiên mỗi con một tế bào, sống ít nhất ba tỉ rưỡi năm trước, trước mọi con vật), hai câu đỡ (nước ao, câu gọi tên). Câu đầu ghép ý một. Đã bỏ "like bacteria today" (nhường chỗ cho nước ao), "Nobody knows exactly how life began", "Scientists are still searching for clues" (đoạn quá 245 ký tự nếu giữ).
+> [CẦN KIỂM] So sánh mới: giọt nước ao đầy sinh vật tí hon không nhìn thấy, giống sự sống đầu tiên (đúng ở điểm "nhỏ, mỗi con một tế bào"; sinh vật ở nước ao ngày nay còn nhiều loại phức tạp hơn). Mốc "trước mọi con vật và cái cây": cây gỗ đầu tiên khoảng ba trăm tám mươi triệu năm trước, động vật khoảng sáu trăm triệu năm trước, đều sau sự sống đầu tiên hơn hai tỉ năm.
+> dựa trên: q6, q5 (hình ẩn), w2 (hình ẩn), Chơi `arrange_cells`, từ `single-celled`.
 > [CẦN KIỂM] Bằng chứng sự sống chắc chắn sớm nhất là đá xtrô-ma-tô-lít khoảng ba phẩy năm tỉ năm (Pilbara, Tây Úc); có công bố sớm hơn (ba phẩy bảy tỉ năm, Greenland) còn tranh luận. Nơi sự sống bắt đầu (miệng phun thuỷ nhiệt dưới đáy biển, hay vũng nước nông) chưa ai biết chắc. Nguồn (chưa mở): NASA Astrobiology, "Earliest evidence of life"; Natural History Museum (London), "Oldest fossils". Chữ cho trẻ "ít nhất ba tỉ rưỡi năm" và "chưa ai biết chắc".
 
 #### think read_think_rocks
@@ -176,39 +185,46 @@ image.alt.vi: Một hàng dấu chân nhỏ trên bùn
 > Câu hỏi mười một từ (hai câu, năm và sáu); lựa chọn dài nhất sáu từ. Hai lựa chọn "xương", "dấu chân" là cách bé biết từ Discoverer *Khủng long* bài 3; đoạn ba cho thấy sinh vật đơn bào để lại bằng chứng khác.
 
 #### paragraph read_p3
-text.en: Some tiny sea life built rocks called **stromatolites**. They grew as sticky mats in shallow, sunny water. Sand stuck to each mat, and a new mat grew on top. Layer by layer, a rocky mound rose up. Living stromatolites still grow in a few warm bays today.
-text.vi: Một số sinh vật tí hon trong biển đã xây nên những khối đá gọi là đá xtrô-ma-tô-lít. Chúng mọc thành lớp thảm dính ở vùng nước nông, nhiều nắng. Cát dính vào lớp thảm, rồi lớp thảm mới mọc lên trên. Từng lớp một, gò đá cao dần. Ngày nay, vài vịnh ấm vẫn còn những gò như vậy.
+text.en: A stack of pancakes grows one layer at a time. Some tiny sea life built rock mounds the same way. Sticky mats trapped sand, layer after layer. We call these mounds **stromatolites**. Old ones in rocks are clues that life was there.
+text.vi: Chồng bánh rán cao lên từng lớp. Một số sinh vật tí hon trong biển cũng xây gò đá theo cách ấy. Thảm dính giữ cát lại, hết lớp này đến lớp khác. Ta gọi những gò này là đá xtrô-ma-tô-lít. Gò cổ trong đá là manh mối cho thấy có sự sống.
 image.brief: [ảnh] Đá xtrô-ma-tô-lít sống: nhiều gò đá tròn sẫm màu nhô lên khỏi mặt nước nông trong veo ở một vịnh ấm, chụp lúc nước ròng (Commons CC0, CC BY, **không** CC BY-SA). Không người, không lối đi gỗ, không biển chữ. Từ khoá tìm ảnh (EN): living stromatolites shallow bay
 image.alt.en: Dark rounded rock mounds in clear shallow water
 image.alt.vi: Những gò đá tròn sẫm trong làn nước nông trong veo
-> Bốn mươi bảy từ; câu dài nhất mười hai từ. `**stromatolites**` nhận đuôi -s.
+> Bốn mươi lăm từ (10 · 10 · 10 · 5 · 10); câu dài nhất mười từ. `**stromatolites**` nhận đuôi -s, đứng sau câu tả gò đá (K3). K15: ba câu sự kiện (sinh vật tí hon xây gò, thảm giữ cát, gò cổ là manh mối), hai câu đỡ (chồng bánh rán, câu gọi tên). Không số. Câu cuối trả lời câu Dừng lại nghĩ sau đoạn hai ("làm sao biết chúng từng sống"). Đã bỏ "shallow, sunny water" (đoạn dưới 245 ký tự; hình đoạn ba vẫn là gò đá trong nước nông) và "living stromatolites… warm bays" (đã có ở thẻ thưởng).
+> [CẦN KIỂM] So sánh mới: chồng bánh rán lớn lên từng lớp giống gò đá lớn lên từng lớp (đúng ở điểm "từng lớp một chồng lên"; gò đá do sinh vật sống tạo, bánh do người làm; câu sau nói "the same way" chỉ về cách lớn lên từng lớp).
+> Vòng 3 (S1): câu ba "Sticky mats trapped sand, layer after layer." (bỏ "and new mats grew on top"; K15 tester: bốn sự kiện → ba: tiny life built mounds, mats trapped sand, old ones are clues). EN khoảng 227 ký tự, VI khoảng 235.
+> dựa trên: q1 (hình ẩn), q2, q5, thẻ Chơi `arrange_mounds`, từ `stromatolite`.
 > [CẦN KIỂM] Xtrô-ma-tô-lít do thảm vi sinh vật (phần lớn là vi khuẩn lam) giữ cát và chất khoáng, mọc lớp này chồng lớp kia; còn sống ở vịnh Shark Bay (Tây Úc), Exuma (Bahamas) và vài nơi khác. Nguồn (chưa mở): Western Australian Museum, "Stromatolites of Shark Bay"; UNESCO World Heritage, "Shark Bay, Western Australia". Thuật ngữ VI "đá xtrô-ma-tô-lít" (viết phiên âm để giọng đọc VI đọc đúng) chờ người chuyên môn chốt.
 
 #### paragraph read_p4
-text.en: Tiny sea life slowly filled the air with oxygen, using sunlight. Like plants today, they made food from sunlight. They gave out oxygen as they did. Over hundreds of millions of years, oxygen built up in the air. Later, many living things used it to breathe.
-text.vi: Sinh vật tí hon trong biển dần làm không khí có ô-xi, nhờ ánh nắng. Giống cây cối ngày nay, chúng dùng ánh nắng để làm ra thức ăn. Khi làm vậy, chúng thải ra ô-xi. Qua hàng trăm triệu năm, ô-xi tích dần trong không khí. Về sau, nhiều sinh vật dùng ô-xi để thở.
+text.en: Plants use sunlight and fill the air with oxygen. Tiny sea life did the same, long before any tree grew. For ages, they gave out oxygen, and it slowly built up. Then animals could breathe it.
+text.vi: Cây xanh dùng ánh nắng và làm đầy không khí bằng ô-xi. Sinh vật tí hon trong biển cũng làm vậy, từ rất lâu trước khi có cây. Suốt rất lâu, chúng thải ra ô-xi, và ô-xi dần tích lại. Rồi con vật mới thở được.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2: mặt cắt vùng nước nông có nắng chiếu xiên xuống, dưới đáy là những thảm xanh lục mỏng (sinh vật tí hon), từ thảm nổi lên những bọt khí nhỏ tròn tới mặt nước; trên mặt nước là bầu trời. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): green mats in sunny shallow water bubbles rising illustration
 image.alt.en: Green mats in sunny water, with bubbles rising
 image.alt.vi: Thảm xanh dưới nước có nắng, bọt khí nổi lên
-> Bốn mươi lăm từ; câu dài nhất mười hai từ (câu bốn). `oxygen` là từ core Discoverer: không in đậm.
+> Ba mươi lăm từ (7 · 7 · 9 · 7 · 5); câu dài nhất chín từ. `oxygen` là từ core Discoverer: không in đậm. Câu đầu (cây dùng nắng, thải ô-xi) là cảnh quen, ghép ý hai (chung use, sunlight, oxygen). K15: ba câu sự kiện (sinh vật tí hon cũng làm vậy, thải ô-xi suốt rất lâu, ô-xi đầy không khí, con vật mới thở được: gộp "thải suốt rất lâu" và "đầy không khí" thành một chuỗi), câu đỡ: câu cây xanh. Không số (đã bỏ "hundreds of millions of years"). Đã bỏ "Like plants today, they made food from sunlight" (thành câu đầu, bỏ "làm thức ăn": giữ một ý).
+> Vòng 3 (S1): câu hai "Tiny sea life did the same, long before any tree grew." (mười một từ; thứ tự: sinh vật tí hon trước, cây sau, để q4 hỏi "ô-xi đầu tiên"); câu ba gộp "gave out" và "built up": "For ages, they gave out oxygen, and it slowly built up." (mười một từ). K15: ba câu sự kiện (tiny life did the same long before trees; gave out, built up; animals could breathe it), một câu đỡ (cây xanh). EN khoảng 189 ký tự, VI khoảng 206. Câu đầu giữ (ghép ý hai).
+> [CẦN KIỂM] Cây gỗ đầu tiên khoảng ba trăm tám mươi triệu năm trước, sinh vật quang hợp tí hon thải ô-xi sớm hơn rất nhiều (xem dòng trên): "long before any tree grew" đúng.
+> dựa trên: q3, q4 (hint, explanation), w2 không, Chơi không.
 > [CẦN KIỂM] Vi khuẩn lam quang hợp và thải ô-xi; ô-xi tích trong khí quyển rõ rệt từ khoảng hai phẩy bốn tỉ năm trước (Sự kiện Ô-xi hoá Lớn), sau hàng trăm triệu năm bị đá và biển hấp thụ trước. Nguồn (chưa mở): NASA Astrobiology, "The Great Oxygenation Event"; Encyclopaedia Britannica, "Great Oxidation Event". Ticket SK-107 (pm 05/12) chốt không nhắc "vi khuẩn lam" ở *Đa dạng sự sống*; bài này cũng không gọi tên, nói "tiny sea life".
 
 #### paragraph read_p5
-text.en: Over billions of years, life became bigger and more varied. For a very long time, every living thing had just one cell. Then **many-celled** life appeared, like soft sea sponges. Later, animals with shells and eyes swam the seas. These **ancient** animals left many fossils.
-text.vi: Qua hàng tỉ năm, sự sống to dần lên và ngày càng đa dạng. Rất lâu, sinh vật nào cũng chỉ có một tế bào. Rồi sinh vật nhiều tế bào xuất hiện, như bọt biển mềm. Về sau, những con vật có vỏ cứng và có mắt bơi khắp biển. Những con vật cổ xưa này để lại nhiều hoá thạch.
+text.en: For a very long time, life stayed tiny. Then life with many cells appeared, like sea sponges. We call it **many-celled**. Later, animals with shells and eyes swam the seas. So life began tiny, then grew bigger and more varied.
+text.vi: Rất lâu, sự sống vẫn tí hon. Rồi xuất hiện sự sống có nhiều tế bào, như bọt biển. Ta gọi đó là đa bào. Về sau, những con vật có vỏ và có mắt bơi khắp biển. Vậy sự sống bắt đầu tí hon, rồi to dần và đa dạng dần.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2, đáy biển xưa xanh lam: bên trái vài bọt biển hình ống mềm màu cam nhạt, bên phải vài con vật nhỏ có vỏ chia đốt và đôi mắt bò trên cát, một con vật có vỏ khác đang bơi. Không cá, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): ancient seafloor sponges shelled animals illustration
 image.alt.en: An old seafloor with sponges and shelled animals
 image.alt.vi: Đáy biển xưa có bọt biển và con vật có vỏ
-> Bốn mươi lăm từ; câu dài nhất mười hai từ (câu hai). `**many-celled**` trùng đúng `term.en` (key `many_celled`). Con vật có vỏ chia đốt là bọ ba thuỳ, nhưng tên `trilobite` để bài 3 (từ core bài 3), đoạn này không gọi tên.
+> Bốn mươi từ (8 · 9 · 4 · 9 · 10); câu dài nhất mười từ. `**many-celled**` trùng đúng `term.en` (key `many_celled`), đứng sau câu tả "life with many cells" (K3). Đoạn cuối trả lời câu hỏi trục: câu cuối "life began tiny, then grew bigger and more varied" (K5). K15: ba câu sự kiện (rất lâu vẫn tí hon, nhiều tế bào, con vật có vỏ và mắt), hai câu đỡ (câu gọi tên, câu tóm). Không số. Con vật có vỏ chia đốt là bọ ba thuỳ, nhưng tên `trilobite` để bài 3, đoạn này không gọi tên. Đã bỏ `ancient`, "left many fossils", "soft", "hàng tỉ năm".
+> dựa trên: q4 (đáp án sai bọt biển, con vật có vỏ), q5 (shells, sponges), Chơi `arrange_sponges`, `arrange_shelled`, từ `many-celled`.
 > [CẦN KIỂM] Gần ba tỉ năm chỉ có sinh vật đơn bào; sinh vật nhiều tế bào lớn xuất hiện khoảng sáu trăm triệu năm trước, bọt biển thuộc nhóm động vật sớm nhất; khoảng năm trăm bốn mươi triệu năm trước (bùng nổ kỷ Cambri) có nhiều con vật có vỏ cứng, có mắt. Nguồn (chưa mở): Smithsonian National Museum of Natural History, "Burgess Shale"; Encyclopaedia Britannica, "Cambrian explosion".
 
 ### new_words
 id: 21d814cf-7350-4fdd-8296-e35abde62c0d
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: single_celled, stromatolite, many_celled, ancient
+term_keys: single_celled, stromatolite, many_celled, cell
 
 ## Chơi
 
@@ -311,13 +327,13 @@ prompt.vi: Những sinh vật đầu tiên trên Trái Đất sống ở đâu?
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: Dark rounded rock mounds in clear shallow water
 image.alt.vi: Những gò đá tròn sẫm trong làn nước nông trong veo
-hint.en: Think about what every living thing needs, and where there was plenty of it.
-hint.vi: Em nghĩ xem sinh vật nào cũng cần gì, và ở đâu có thật nhiều thứ ấy.
-explanation_correct.en: Yes. Life began in the sea, long before anything lived on land.
-explanation_correct.vi: Đúng rồi. Sự sống bắt đầu trong biển, rất lâu trước khi có sinh vật trên cạn.
-explanation_wrong.en: The answer is the sea. The first tiny life lived in water.
-explanation_wrong.vi: Đáp án là biển. Những sinh vật tí hon đầu tiên sống trong nước.
-> DOK 1: nhớ lại. Bốn lựa chọn ảnh chụp màu ngoài trời, nhìn rộng, không người. Hình câu hỏi là ảnh đoạn ba; app ẩn; `alt` nói "water" nhưng không nói "sea" (chấp nhận được ở câu DOK 1; ảnh bị ẩn).
+hint.en: Remember what the land and the air were like.
+hint.vi: Em nhớ lại đất liền và không khí khi đó như thế nào.
+explanation_correct.en: Yes. The land was bare and the air had almost no oxygen. Life began in the sea.
+explanation_correct.vi: Đúng rồi. Đất liền trơ trụi và không khí gần như không có ô-xi. Sự sống bắt đầu trong biển.
+explanation_wrong.en: The answer is the sea. The land was bare, but tiny sea life built rock mounds.
+explanation_wrong.vi: Đáp án là biển. Đất liền trơ trụi, nhưng sinh vật tí hon trong biển đã xây gò đá.
+> dựa trên đoạn 1 (đất trơ trụi, chưa có cây, không khí gần như không ô-xi) và đoạn 2 (nước ao). SK-151: đổi hint, `explanation_correct`, và phản hồi ba lựa chọn sai cho khớp chữ đoạn một; lựa chọn, hình giữ; `version` giữ. DOK 1: nhớ lại. Bốn lựa chọn ảnh chụp màu ngoài trời, nhìn rộng, không người. Hình câu hỏi là ảnh đoạn ba; app ẩn; `alt` nói "water" nhưng không nói "sea" (chấp nhận được ở câu DOK 1; ảnh bị ẩn).
 
 #### option q1_sea
 correct: true
@@ -329,19 +345,19 @@ image.alt.vi: Mặt biển xanh gợn sóng nhỏ
 
 #### option q1_forest
 correct: false
-feedback.en: Forests need trees, and trees came billions of years later.
-feedback.vi: Rừng cần có cây, mà cây có sau đó hàng tỉ năm.
+feedback.en: A forest needs trees, and there were no trees yet.
+feedback.vi: Rừng cần có cây, mà khi đó chưa có cây nào.
 label.en: In a forest
 label.vi: Trong rừng
 image.brief: [ảnh] Một khu rừng xanh rậm nhìn từ trong lối mòn, nắng xuyên tán lá (Commons CC0, CC BY, hoặc USDA Forest Service phạm vi công cộng). Không người, không biển chữ. Từ khoá tìm ảnh (EN): green forest sunlight trees
 image.alt.en: A green forest with sunlight between the trees
 image.alt.vi: Khu rừng xanh có nắng xuyên qua tán cây
-> [CẦN KIỂM] Cây gỗ đầu tiên khoảng ba trăm tám mươi triệu năm trước. Nguồn (chưa mở): Natural History Museum (London), "The first forests".
+> [CẦN KIỂM] Cây gỗ đầu tiên khoảng ba trăm tám mươi triệu năm trước (chữ cho trẻ chỉ nói "chưa có cây"). Nguồn (chưa mở): Natural History Museum (London), "The first forests".
 
 #### option q1_desert
 correct: false
-feedback.en: Living things need water, and a dry desert has very little.
-feedback.vi: Sinh vật cần nước, mà sa mạc khô có rất ít nước.
+feedback.en: On land there was only bare rock and sand.
+feedback.vi: Trên cạn khi đó chỉ có đá trơ trụi và cát.
 label.en: In a desert
 label.vi: Trong sa mạc
 image.brief: [ảnh] Những đồi cát vàng gợn sóng dưới trời xanh (Commons CC0, CC BY, hoặc NPS phạm vi công cộng). Không người, không xe, không dấu chân lớn, không chữ. Từ khoá tìm ảnh (EN): sand dunes desert blue sky
@@ -350,8 +366,8 @@ image.alt.vi: Đồi cát vàng dưới trời xanh
 
 #### option q1_mountain
 correct: false
-feedback.en: Bare mountain rock was dry and had no shelter from the Sun.
-feedback.vi: Đá núi trơ trụi thì khô, không có chỗ tránh nắng.
+feedback.en: Bare rock on land had no grass, no trees and no animals.
+feedback.vi: Đá trơ trụi trên cạn không có cỏ, không có cây, không có con vật.
 label.en: On a mountain top
 label.vi: Trên đỉnh núi
 image.brief: [ảnh] Một đỉnh núi đá trơ trụi không có cây, trời xanh (Commons CC0, CC BY, hoặc NPS phạm vi công cộng). Không người, không cột mốc, không chữ. Từ khoá tìm ảnh (EN): bare rocky mountain peak
@@ -362,7 +378,7 @@ image.alt.vi: Một đỉnh núi đá trơ trụi
 ### q2
 id: da966b6e-6654-439d-83bd-04119c6da9bb
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -372,13 +388,13 @@ image.alt.vi: Thảm xanh dưới nước có nắng, bọt khí nổi lên
 sentence.en: Tiny sea life trapped sand, layer by layer. It built rock mounds called {1}.
 sentence.vi: Sinh vật tí hon trong biển giữ cát lại, từng lớp một. Chúng xây nên những gò đá gọi là {1}.
 answers: q2_stromatolites
-hint.en: Think of the rocks that grow slowly in warm, shallow bays.
-hint.vi: Em nghĩ tới những khối đá lớn chậm ở các vịnh nông, ấm.
-explanation_correct.en: Yes. Old stromatolites in rock are some of the first clues of life.
-explanation_correct.vi: Đúng rồi. Đá xtrô-ma-tô-lít cổ là một trong những manh mối đầu tiên về sự sống.
+hint.en: Think of the stack of pancakes, one layer at a time.
+hint.vi: Em nghĩ tới chồng bánh rán cao lên từng lớp một.
+explanation_correct.en: Yes. Mats trapped sand, layer by layer, and the mounds are called stromatolites.
+explanation_correct.vi: Đúng rồi. Thảm giữ cát lại từng lớp một, và các gò ấy gọi là đá xtrô-ma-tô-lít.
 explanation_wrong.en: The word is stromatolites. They are rock mounds built by tiny life.
 explanation_wrong.vi: Từ cần điền là đá xtrô-ma-tô-lít. Đó là gò đá do sinh vật tí hon xây nên.
-> Câu Từ mới (SK-047), DOK 2: dùng từ core `stromatolite` (số nhiều) cho một cách tả mới (giữ cát, gò đá). Câu không chứa gốc từ. Bốn thẻ danh từ số nhiều, giấy cắt khung thẻ từ vuông 1:1. Hình câu hỏi là hình đoạn bốn (giấy cắt); app ẩn.
+> dựa trên đoạn 3 (câu "built rock mounds", "mats trapped sand", "We call these mounds stromatolites"); lựa chọn sai là từ có trong đoạn: `mats` (đoạn ba), `cells` (đoạn hai), `sponges` (đoạn năm). SK-151: thay ba lựa chọn sai `volcanoes`, `crystals`, `icebergs` (không có trong đoạn) bằng `mats`, `cells`, `sponges`; bỏ `hint` nhắc "bays" (đoạn không còn nói); `version` 1 → 2; ba hình mới (xem Ghi chú cho hoạ sĩ). Câu Từ mới (SK-047), DOK 2: dùng từ core `stromatolite` (số nhiều) cho một cách tả mới (giữ cát, gò đá). Câu không chứa gốc từ. Bốn thẻ danh từ số nhiều, giấy cắt khung thẻ từ vuông 1:1. Hình câu hỏi là hình đoạn bốn (giấy cắt); app ẩn.
 
 #### bank q2_stromatolites
 label.en: stromatolites
@@ -387,33 +403,33 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung vuông 1:1, nền
 image.alt.en: Layered rock mounds rising from shallow water
 image.alt.vi: Gò đá nhiều lớp nhô lên khỏi nước nông
 
-#### bank q2_volcanoes
-label.en: volcanoes
-label.vi: núi lửa
-feedback.en: Volcanoes are built by melted rock from inside Earth, not by living things.
-feedback.vi: Núi lửa do đá nóng chảy từ trong lòng Trái Đất tạo nên, không do sinh vật.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: hai ngọn núi lửa nâu sẫm nhô lên từ biển, phun hơi xám. Không lửa ngọn, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two volcanoes rising from sea illustration
-image.alt.en: Two volcanoes rising out of the sea
-image.alt.vi: Hai ngọn núi lửa nhô lên khỏi biển
+#### bank q2_mats
+label.en: mats
+label.vi: thảm
+feedback.en: A mat is the sticky layer. The rock mound is what it built up.
+feedback.vi: Thảm là lớp dính. Gò đá là thứ mà các lớp thảm tạo nên.
+image.brief: [hình vẽ, MỚI SK-151] Giấy cắt style E, khung vuông 1:1, cùng nền nước nông xanh: một thảm xanh lục mỏng trải trên đáy cát, vài hạt cát dính trên mặt; không gò đá. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): thin green mat on sandy seabed illustration
+image.alt.en: A thin green mat on a sandy seabed
+image.alt.vi: Một thảm xanh mỏng trên đáy cát
 
-#### bank q2_crystals
-label.en: crystals
-label.vi: tinh thể
-feedback.en: Crystals grow from minerals in water or rock. No living thing builds them.
-feedback.vi: Tinh thể lớn lên từ khoáng chất trong nước hay đá. Không sinh vật nào xây chúng.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: một chùm tinh thể nhọn trong suốt màu tím nhạt trên nền đá. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): pointed crystals on rock illustration
-image.alt.en: Pointed purple crystals on a rock
-image.alt.vi: Tinh thể nhọn màu tím trên đá
+#### bank q2_cells
+label.en: cells
+label.vi: tế bào
+feedback.en: A cell is one tiny living unit, not a rock mound.
+feedback.vi: Tế bào là một đơn vị sống tí hon, không phải gò đá.
+image.brief: [hình vẽ, MỚI SK-151] Giấy cắt style E, khung vuông 1:1, cùng nền: vài sinh vật tí hon hình tròn và hình que trôi riêng rẽ; khác hình thẻ Chơi `arrange_cells` (bố cục, số lượng khác) và `read_p2`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): few tiny round cells floating illustration
+image.alt.en: A few tiny round cells floating in water
+image.alt.vi: Vài tế bào tí hon hình tròn trôi trong nước
 
-#### bank q2_icebergs
-label.en: icebergs
-label.vi: núi băng
-feedback.en: Icebergs are frozen water. They float, and nothing builds them layer by layer.
-feedback.vi: Núi băng là nước đóng băng. Chúng nổi, và không ai xây chúng từng lớp.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: hai khối băng trắng xanh nổi trên mặt biển. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two icebergs floating illustration
-image.alt.en: Two white icebergs floating in the sea
-image.alt.vi: Hai núi băng trắng nổi trên biển
-> `q2_crystals` khác hình `w2_crystals` (thẻ từ khác lựa chọn Khởi động, luật khung 7): nền khác, dáng chùm khác; designer vẽ hai hình riêng.
+#### bank q2_sponges
+label.en: sponges
+label.vi: bọt biển
+feedback.en: Sponges came much later than the first tiny life.
+feedback.vi: Bọt biển xuất hiện sau sinh vật tí hon đầu tiên rất lâu.
+image.brief: [hình vẽ, MỚI SK-151] Giấy cắt style E, khung vuông 1:1, cùng nền: hai bọt biển hình ống mềm màu cam nhạt mọc trên đáy; khác `arrange_sponges`, `q4_sponge` (số lượng, góc). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two soft orange tube sponges card illustration
+image.alt.en: Two soft orange tube sponges
+image.alt.vi: Hai bọt biển hình ống mềm màu cam
+> Ba hình `q2_mats`, `q2_cells`, `q2_sponges` thay `q2_volcanoes`, `q2_crystals`, `q2_icebergs` (designer gỡ hình cũ nếu không nơi khác dùng).
 
 ### q3
 id: 18fe0a9b-8f21-4f2e-b64c-9375a3680ecf
@@ -434,27 +450,27 @@ explanation_wrong.en: It is false. Oxygen built up only after tiny sea life star
 explanation_wrong.vi: Câu này sai. Ô-xi chỉ tích lại sau khi sinh vật tí hon trong biển bắt đầu làm ra nó.
 feedback_true.en: Oxygen in the air is given out by living things. Were there any yet?
 feedback_true.vi: Ô-xi trong không khí do sinh vật thải ra. Khi đó đã có sinh vật chưa?
-> DOK 2: áp ý đoạn một, bốn vào một khẳng định mới. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn), không mở đầu "Yes". Hình đoạn một (bờ biển trơ trụi) tả lúc được nói tới; không có thứ gì cho thấy ô-xi.
+> dựa trên đoạn 1 ("The air had almost no oxygen") và đoạn 4 (sinh vật tí hon thải ô-xi, ô-xi đầy không khí). SK-151: chữ giữ, đã khớp đoạn; `version` giữ. DOK 2: áp ý đoạn một, bốn vào một khẳng định mới. Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn), không mở đầu "Yes". Hình đoạn một (bờ biển trơ trụi) tả lúc được nói tới; không có thứ gì cho thấy ô-xi.
 
 ### q4
 id: feaa4703-b232-4a1f-985d-89bc9f433c32
 format: multi_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which of these gave out the oxygen that filled Earth's air?
-prompt.vi: Những sinh vật nào dưới đây đã thải ra ô-xi làm đầy không khí Trái Đất?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng.
+prompt.en: Which of these gave out the first oxygen?
+prompt.vi: Những sinh vật nào dưới đây đã thải ra ô-xi đầu tiên?
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, một hay nhiều.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: An old seafloor with sponges and shelled animals
 image.alt.vi: Đáy biển xưa có bọt biển và con vật có vỏ
-hint.en: Ask which ones make food from sunlight, and which ones eat food.
-hint.vi: Em hỏi xem cái nào làm ra thức ăn nhờ ánh nắng, cái nào phải ăn thức ăn.
-explanation_correct.en: Yes. Only tiny life that used sunlight gave out the oxygen.
-explanation_correct.vi: Đúng rồi. Chỉ sinh vật tí hon dùng ánh nắng mới thải ra ô-xi.
+hint.en: Think about what lived on Earth before any tree grew.
+hint.vi: Em nghĩ xem trước khi có cây, Trái Đất có những gì sống.
+explanation_correct.en: Yes. Tiny sea life used sunlight and gave out oxygen, long before trees.
+explanation_correct.vi: Đúng rồi. Sinh vật tí hon trong biển dùng ánh nắng và thải ra ô-xi, từ rất lâu trước khi có cây.
 explanation_wrong.en: Only one is right: tiny sea life using sunlight. Animals breathe oxygen in.
 explanation_wrong.vi: Chỉ một đáp án đúng: sinh vật tí hon trong biển dùng ánh nắng. Con vật hít ô-xi vào.
-> DOK 2: áp ý "làm ra thức ăn nhờ nắng thì thải ô-xi, con vật hít ô-xi" (đoạn bốn). `multi_choice` **một** đáp án đúng (`_topic.md`); `instruction` giữ "Pick all" (SK-047). Bốn hình giấy cắt cùng khung dọc 4:5, cùng nền nước biển. Hình câu hỏi là hình đoạn năm; app ẩn.
+> dựa trên đoạn 4 (cây xanh dùng nắng và thải ô-xi, sinh vật tí hon làm vậy, con vật thở ô-xi) và đoạn 1, 5 (chưa có cỏ, cây; con vật có vỏ, bọt biển xuất hiện sau). SK-151: thay lựa chọn sai `q4_volcano` (núi lửa không có trong đoạn) bằng `q4_trees` ("Grass and trees": đoạn một nói chưa có cỏ, cây); đổi phản hồi `q4_sponge` (bỏ "filters food", đoạn không nói); `version` 1 → 2; một hình mới. DOK 2: áp ý "dùng nắng thì thải ô-xi, con vật thở ô-xi vào" (đoạn bốn). `multi_choice` **một** đáp án đúng (`_topic.md`); `instruction` giữ "Pick all" (SK-047). Bốn hình giấy cắt cùng khung dọc 4:5, cùng nền nước biển. Hình câu hỏi là hình đoạn năm; app ẩn.
 
 #### option q4_tiny_life
 correct: true
@@ -464,20 +480,20 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung dọc 4:5, nền 
 image.alt.en: A thin green mat in sunny water
 image.alt.vi: Một thảm xanh mỏng dưới nước có nắng
 
-#### option q4_volcano
+#### option q4_trees
 correct: false
-feedback.en: Volcanoes give out steam and other gases, but very little oxygen.
-feedback.vi: Núi lửa phun hơi nước và các khí khác, nhưng rất ít ô-xi.
-label.en: Volcanoes under the sea
-label.vi: Núi lửa dưới biển
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền nước: một ngọn núi lửa nhỏ dưới đáy biển phun cột khói đen lên. Không lửa ngọn, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): undersea volcano dark plume illustration
-image.alt.en: A small volcano on the seabed puffing dark smoke
-image.alt.vi: Núi lửa nhỏ dưới đáy biển phun khói đen
+feedback.en: There was no grass or trees yet.
+feedback.vi: Khi đó chưa có cỏ và cây.
+label.en: Grass and trees
+label.vi: Cỏ và cây
+image.brief: [hình vẽ, MỚI SK-151] Giấy cắt style E, khung dọc 4:5, cùng nền nước biển: một cụm cỏ xanh và hai cây lá xanh mọc trên một mỏm đất nhỏ nhô lên khỏi mặt nước. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): grass and trees on small island illustration
+image.alt.en: Grass and two trees on a small island
+image.alt.vi: Cỏ và hai cây trên một đảo nhỏ
 
 #### option q4_shelled
 correct: false
-feedback.en: Animals with shells eat food. They breathe oxygen in, not out.
-feedback.vi: Con vật có vỏ phải ăn thức ăn. Chúng hít ô-xi vào, không thải ra.
+feedback.en: Animals with shells came later. They breathe oxygen in, not out.
+feedback.vi: Con vật có vỏ xuất hiện sau. Chúng hít ô-xi vào, không thải ra.
 label.en: Animals with shells
 label.vi: Con vật có vỏ
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: hai con vật nhỏ có vỏ chia đốt và đôi mắt bò trên đáy cát. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): shelled segmented animals on seabed illustration
@@ -486,8 +502,8 @@ image.alt.vi: Hai con vật có vỏ bò dưới đáy biển
 
 #### option q4_sponge
 correct: false
-feedback.en: A sponge is an animal. It filters food from water and uses oxygen.
-feedback.vi: Bọt biển là con vật. Nó lọc thức ăn trong nước và dùng ô-xi.
+feedback.en: Sponges came much later than the first tiny life.
+feedback.vi: Bọt biển xuất hiện sau sinh vật tí hon đầu tiên rất lâu.
 label.en: Sea sponges
 label.vi: Bọt biển
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: hai bọt biển hình ống mềm màu cam nhạt trên đáy cát. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two soft tube sponges seabed illustration
@@ -498,10 +514,10 @@ image.alt.vi: Hai bọt biển mềm màu cam dưới đáy
 ### q5
 id: 090bdc09-b196-4e5f-9960-db5e2cede149
 format: single_choice
-version: 1
+version: 2
 dok: 3
-prompt.en: Scientists find stromatolites in rocks over three billion years old. What does this show?
-prompt.vi: Các nhà khoa học tìm thấy đá xtrô-ma-tô-lít trong đá hơn ba tỉ năm tuổi. Điều này cho thấy gì?
+prompt.en: Scientists find stromatolites in very old rocks. What does this show?
+prompt.vi: Các nhà khoa học tìm thấy đá xtrô-ma-tô-lít trong những tảng đá rất cổ. Điều này cho thấy gì?
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: Tiny round and rod-shaped life in shallow water
 image.alt.vi: Sinh vật tí hon hình tròn và hình que trong nước nông
@@ -511,7 +527,7 @@ explanation_correct.en: Yes. Stromatolites are built by living things, so tiny l
 explanation_correct.vi: Đúng rồi. Đá xtrô-ma-tô-lít do sinh vật xây nên, nên khi đó đã có sự sống tí hon.
 explanation_wrong.en: The answer is that tiny life already lived then. Only living mats build stromatolites.
 explanation_wrong.vi: Đáp án là khi đó đã có sự sống tí hon. Chỉ thảm sinh vật sống mới xây được đá xtrô-ma-tô-lít.
-> DOK 3 "bằng chứng nói lên điều gì": từ một vật tìm thấy suy ra điều chắc chắn, loại kết luận sai thời (con vật có vỏ), sai nguyên nhân (núi lửa), trái bằng chứng (không có biển). Câu hỏi hai câu, mười một và bốn từ. Bốn lựa chọn giấy cắt cùng khung dọc 4:5. Hình câu hỏi là hình đoạn hai; app ẩn.
+> dựa trên đoạn 3 (sinh vật tí hon xây gò, "Old ones in rocks are clues that life was there") và đoạn 5 (bọt biển, con vật có vỏ đến sau). SK-151: bỏ "over three billion years old" khỏi câu hỏi (đoạn ba không có số, K10 và K16), thay lựa chọn sai `q5_volcano` (núi lửa không có trong đoạn) bằng `q5_sponges` (bọt biển xây gò: ý của bài đặt sai chỗ); `version` 1 → 2; một hình mới. DOK 3 "bằng chứng nói lên điều gì": từ một vật tìm thấy suy ra điều chắc chắn, loại kết luận sai thời (con vật có vỏ), sai người xây (bọt biển), trái bằng chứng (không có biển). Câu hỏi hai câu, mười một và bốn từ. Bốn lựa chọn giấy cắt cùng khung dọc 4:5. Hình câu hỏi là hình đoạn hai; app ẩn.
 
 #### option q5_life
 correct: true
@@ -523,28 +539,28 @@ image.alt.vi: Thảm xanh trên gò đá thấp dưới nước
 
 #### option q5_shells
 correct: false
-feedback.en: Animals with shells came billions of years later than that.
-feedback.vi: Con vật có vỏ xuất hiện sau đó hàng tỉ năm.
+feedback.en: Animals with shells came much later than the first tiny life.
+feedback.vi: Con vật có vỏ xuất hiện sau sinh vật tí hon đầu tiên rất lâu.
 label.en: Animals with shells lived then
 label.vi: Khi đó đã có con vật có vỏ
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: một con vật có vỏ chia đốt bò cạnh gò đá. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): shelled animal beside rock mound illustration
 image.alt.en: A shelled animal crawling beside a rock
 image.alt.vi: Con vật có vỏ bò cạnh gò đá
 
-#### option q5_volcano
+#### option q5_sponges
 correct: false
-feedback.en: Volcano rock does not grow in thin layers of trapped sand.
-feedback.vi: Đá núi lửa không mọc thành từng lớp cát mỏng bị giữ lại.
-label.en: A volcano made the layers
-label.vi: Núi lửa tạo ra các lớp ấy
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền nhưng trên mặt nước: một núi lửa nhỏ phun khói xám bên bờ. Không lửa ngọn, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small volcano by water smoke illustration
-image.alt.en: A small volcano puffing smoke by the water
-image.alt.vi: Núi lửa nhỏ phun khói bên bờ nước
+feedback.en: Sponges came much later than the first tiny life.
+feedback.vi: Bọt biển xuất hiện sau sinh vật tí hon đầu tiên rất lâu.
+label.en: Sea sponges built the mounds
+label.vi: Bọt biển xây nên các gò đá
+image.brief: [hình vẽ, MỚI SK-151] Giấy cắt style E, khung dọc 4:5, cùng nền nước nông xanh: một gò đá thấp, hai bọt biển hình ống màu cam nhạt mọc cạnh gò; khác hình bọt biển của `q4_sponge`, `q2_sponges`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sponges beside low rock mound illustration
+image.alt.en: Two sponges beside a low rock mound
+image.alt.vi: Hai bọt biển cạnh một gò đá thấp
 
 #### option q5_no_sea
 correct: false
-feedback.en: Stromatolites grow in shallow water, so there must have been seas.
-feedback.vi: Đá xtrô-ma-tô-lít mọc ở nước nông, nên khi đó phải có biển rồi.
+feedback.en: Tiny sea life built stromatolites, so there must have been a sea.
+feedback.vi: Sinh vật tí hon trong biển đã xây đá xtrô-ma-tô-lít, nên khi đó phải có biển rồi.
 label.en: Earth had no seas then
 label.vi: Khi đó Trái Đất chưa có biển
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung: mặt đất đá khô nứt nẻ, không có nước. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dry cracked rocky ground no water illustration
@@ -572,15 +588,15 @@ answer: false
 image.brief: [ảnh] Một đàn cá nhỏ bạc bơi gần nhau trong nước biển xanh, chụp dưới nước (NOAA phạm vi công cộng, Commons CC0, CC BY). Không thợ lặn, không người, không chữ. Từ khoá tìm ảnh (EN): school of small silver fish underwater
 image.alt.en: A school of small silver fish swimming
 image.alt.vi: Một đàn cá nhỏ màu bạc đang bơi
-hint.en: Think about how many cells a fish has, compared with the first life.
-hint.vi: Em nghĩ xem một con cá có bao nhiêu tế bào, so với sự sống đầu tiên.
-explanation_correct.en: The first living things were tiny single cells. Fish came billions of years later.
-explanation_correct.vi: Những sinh vật đầu tiên là tế bào đơn lẻ tí hon. Cá xuất hiện sau đó hàng tỉ năm.
-explanation_wrong.en: It is false. Life began as single cells, far smaller and simpler than fish.
-explanation_wrong.vi: Câu này sai. Sự sống bắt đầu từ những tế bào đơn lẻ, nhỏ và đơn giản hơn cá rất nhiều.
-feedback_true.en: A fish has millions of cells, eyes and a backbone. Was early life like that?
-feedback_true.vi: Một con cá có hàng triệu tế bào, có mắt và xương sống. Sự sống đầu tiên có như vậy không?
-> DOK 3: bắt lỗi lời Na (ý sai `first_life_animals`). Câu `statement` mười hai từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu bảy và bảy từ. Ảnh đàn cá tả vật được nói tới, không lộ đáp án.
+hint.en: Remember the pond water and the first living things.
+hint.vi: Em nhớ lại nước ao và những sinh vật đầu tiên.
+explanation_correct.en: The first living things were tiny single cells. Animals came much later.
+explanation_correct.vi: Những sinh vật đầu tiên là tế bào đơn lẻ tí hon. Con vật xuất hiện sau đó rất lâu.
+explanation_wrong.en: It is false. Life began as single cells, far smaller than any animal.
+explanation_wrong.vi: Câu này sai. Sự sống bắt đầu từ những tế bào đơn lẻ, nhỏ hơn mọi con vật rất nhiều.
+feedback_true.en: Animals with shells and eyes came much later. Was early life like that?
+feedback_true.vi: Con vật có vỏ và có mắt xuất hiện sau rất lâu. Sự sống đầu tiên có như vậy không?
+> dựa trên đoạn 2 (mỗi con một tế bào, trước mọi con vật) và đoạn 5 (con vật có vỏ, có mắt đến sau). SK-151: đổi hint, giải thích, phản hồi để không dùng "cá" và "hàng tỉ năm" (đoạn không nói); lời Na giữ; `version` giữ (cùng ý, cùng đáp án). DOK 3: bắt lỗi lời Na (ý sai `first_life_animals`). Câu `statement` mười hai từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu bảy và bảy từ. Ảnh đàn cá tả vật được nói tới, không lộ đáp án.
 > [CẦN KIỂM] Cá sớm nhất khoảng năm trăm hai mươi triệu năm trước. Nguồn (chưa mở): Natural History Museum (London), "The first fish". `feedback_true` nói "hàng triệu tế bào": cá nhỏ có ít nhất hàng triệu tế bào (đúng ở mức "rất nhiều"), người duyệt xem lại.
 
 ## Câu hỏi mở
@@ -601,8 +617,8 @@ hints.1.en: What do animals need to breathe?
 hints.1.vi: Con vật cần gì để thở?
 hints.2.en: How much of it was in the early air?
 hints.2.vi: Không khí thuở đầu có nhiều thứ ấy không?
-sample.en: Animals need oxygen to breathe. Early air had almost none. Tiny sea life made oxygen slowly, for millions of years. Only then could animals live.
-sample.vi: Con vật cần ô-xi để thở. Không khí thuở đầu gần như không có ô-xi. Sinh vật tí hon trong biển làm ra ô-xi rất chậm, suốt hàng triệu năm. Chỉ khi đó con vật mới sống được.
+sample.en: Animals need oxygen to breathe. Early air had almost none. Tiny sea life made oxygen slowly, for a very long time. Only then could animals live.
+sample.vi: Con vật cần ô-xi để thở. Không khí thuở đầu gần như không có ô-xi. Sinh vật tí hon trong biển làm ra ô-xi rất chậm, suốt một thời gian rất dài. Chỉ khi đó con vật mới sống được.
 > Câu hỏi mười ba từ; câu mẫu hai mươi lăm từ (giới hạn bốn mươi). Ý chấm ba, năm, bốn từ.
 
 #### point open_breathe
@@ -619,7 +635,7 @@ text.vi: Sinh vật tí hon làm ra từ từ
 
 ## Từ vựng
 
-> Bốn từ core (single-celled, stromatolite, many-celled, ancient), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core đã học (`cell`, `bacteria`, `microorganism`, `oxygen`, `fossil`, `species`).
+> SK-151: ba từ core (single-celled, stromatolite, many-celled), cả ba in đậm một lần ở phần Đọc; bỏ `ancient` (tính từ thường, không còn trong chữ đoạn; bài còn ba từ, đúng mức core 3–5; đề xuất → pm: nếu cần đủ bốn từ thì thêm từ thường `mat`, tier extra, ví dụ "A green mat grew on the sand"). `version` của `new_words` 1 → 2. Không lặp từ core đã học (`cell`, `bacteria`, `microorganism`, `oxygen`, `fossil`, `species`).
 
 ### single_celled
 id: 5d7e963c-8151-4776-a068-c4f05804ef8c
@@ -656,16 +672,18 @@ image.brief: [ảnh] Một bọt biển hình ống màu vàng cam mọc trên r
 image.alt.en: A yellow tube sponge growing on a reef
 image.alt.vi: Bọt biển hình ống màu vàng mọc trên rạn
 
-### ancient
-id: 0c6d9a3c-c9b4-43df-bc62-874f247f9736
-tier: core
-term.en: ancient
-term.vi: cổ xưa
-example.en: Ancient rocks can hold clues about the first life.
-example.vi: Đá cổ xưa có thể giữ manh mối về sự sống đầu tiên.
-image.brief: Dùng lại hình `read_p3`.
-image.alt.en: Dark rounded rock mounds in clear shallow water
-image.alt.vi: Những gò đá tròn sẫm trong làn nước nông trong veo
+### cell
+id: fd76fb13-76cb-412b-9769-1f4184b9dd7f
+tier: extra
+term.en: cell
+term.vi: tế bào
+example.en: A bacterium is one cell, too small to see.
+example.vi: Một con vi khuẩn là một tế bào, nhỏ tới mức không nhìn thấy.
+image.brief: Dùng lại hình `read_p4` ở bài `da-dang-su-song/vi-sinh-vat`.
+image.alt.en: Rod-shaped bacteria with thin tails swimming towards food
+image.alt.vi: Vi khuẩn hình que có đuôi mảnh bơi về phía thức ăn
+> SK-151 vòng 2 (09/12): khối thứ tư theo yêu cầu schema (cần ít nhất bốn từ). `cell` đã dạy ở Scientist *Đa dạng sự sống* bài 5, không in đậm ở phần Đọc, không tính K14; `same_as` theo designer A (`vocab.cell` đã có trong file chọn ảnh).
+
 
 ## Thưởng
 

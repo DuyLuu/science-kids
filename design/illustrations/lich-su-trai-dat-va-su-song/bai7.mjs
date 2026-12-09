@@ -351,6 +351,17 @@ const bankDescendants = () => storyCard((x, y, w, h) => {
   pos.forEach(([fx, fy, dir, pose], i) => { s += kitten(x + w * fx, y + h * fy, 1.15, { col: KITC[i], dir, pose }); });
   return s;
 });
+// SK-151: thẻ q3 `q3_layers` (thay q3_descendants): ba lớp đá nằm ngang chồng nhau (nâu, vàng, xám), không hoá thạch
+const bankLayers = () => storyCard((x, y, w, h) => {
+  let s = rect(x, y, w, h, "#E6DAC0");
+  const cols = [{ face: "#6F5848", deep: "#58443A" }, { face: "#D6B35C", deep: "#B4923E" }, { face: "#8B939A", deep: "#6D757C" }];
+  const th = h * 0.26, top = y + h * 0.18;
+  [...cols.entries()].reverse().forEach(([i, c]) => {
+    const y0 = top + (2 - i) * th;
+    s += gD(pD(tornBand(x - 20, x + w + 20, y0, y + h + 20, 4, 5 + i), c.deep), "paperFlat") + gD(pD(tornBand(x - 20, x + w + 20, y0 + 5, y + h + 20, 3, 15 + i), c.face), "paperCut");
+  });
+  return s;
+});
 const bankFossils = () => storyCard((x, y, w, h) => {
   let s = rect(x, y, w, h, "#E6DAC0");
   const slab = blob([[x + w * 0.1, y + h * 0.3], [x + w * 0.5, y + h * 0.2], [x + w * 0.9, y + h * 0.28], [x + w * 0.94, y + h * 0.7], [x + w * 0.56, y + h * 0.84], [x + w * 0.08, y + h * 0.74]]);
@@ -491,13 +502,13 @@ await run([
   [N("q3"), q3],
   [N("q3.q3_generations"), bankGenerations],
   [N("q3.q3_ancestors"), bankAncestors],
-  [N("q3.q3_descendants"), bankDescendants],
+  [N("q3.q3_layers"), bankLayers],
   [N("q3.q3_fossils"), bankFossils],
   [N("q4"), q4],
   ...["toes", "colours", "foal", "fast"].map((k) => [N(`q4.q4_${k}`), () => q4opt(k)]),
   [N("q5"), q5],
-  ...["descendant", "one_animal", "deeper_younger", "same_day"].map((k) => [N(`q5.q5_${k}`), () => q5opt(k)]),
-  [N("vocab.hoof"), vocabHoof],
+  [N("q5.q5_group"), () => q5opt("descendant")],
+  ...["one_animal", "deeper_younger", "same_day"].map((k) => [N(`q5.q5_${k}`), () => q5opt(k)]),
   [N("open_response.open"), openCliff],
   [N("reward.ambulocetus"), reward],
 ], "sk108d2");

@@ -4,7 +4,7 @@
 import {
   R32, R52, SQ, P45, Q43, E, LY, T, C, gD, pD, cD, rect, ell, r2, rng, at, poly, mix, blob, tornBand,
   card, docLight, roundWin, earlySky, greyCloud, waveSea, earlyLand, volcano, steamColumn, ashCloud, shallowWater, seabed,
-  microbe, microbes, greenMat, bubbles, stromatolite, sponge, trilobite, boneFossil, rockChunk, run,
+  microbe, microbes, greenMat, leafyTree, bubbles, stromatolite, sponge, trilobite, boneFossil, rockChunk, run,
 } from "./kit14.mjs";
 import { iceberg } from "../khi-hau-tren-trai-dat/kit14.mjs";
 
@@ -164,6 +164,19 @@ function q2(kind) {
   return docLight(W, H, water(s));
 }
 
+// SK-151 (designer A, 09/12): ba thẻ bank q2 mới (vuông, nước nông xanh, nền kem cát ở đáy)
+function q2new(kind) {
+  const { W, H } = SQ, fy = H * 0.7;
+  let s = shallowWater(W, H, { surfaceY: H * 0.12, floorY: fy, sun: false, seed: 17 });
+  if (kind === "mats") {
+    s += greenMat(-10, W + 10, fy + 6, { th: 56, seed: 8 });
+    for (const [x, y, r] of [[0.2, 0.84, 18], [0.46, 0.9, 13], [0.74, 0.86, 17], [0.9, 0.93, 10]]) s += rockChunk(W * x, H * y, r, r * 0.7, E.sand, { seed: Math.round(x * 50), n: 7 });
+  }
+  if (kind === "cells") s += microbes(W * 0.14, H * 0.28, W * 0.72, H * 0.44, 4, { seed: 23, r: 74 });
+  if (kind === "sponges") s += sponge(W * 0.36, fy + 12, H * 0.46, { n: 1, seed: 11 }) + sponge(W * 0.66, fy + 14, H * 0.3, { n: 1, seed: 13, lean: 0.1 });
+  return docLight(W, H, s);
+}
+
 // Câu q4 (4:5, nước nông có nắng)
 function q4(kind) {
   const { W, H } = P45, fy = H * 0.8;
@@ -174,6 +187,19 @@ function q4(kind) {
     s += ashCloud(W * 0.5, fy - H * 0.24, W * 0.22, H * 0.4, 5).replace(/#8F8B86/g, "#4E4843").replace(/#6F6B66/g, "#38332F").replace(/#B3AFA8/g, "#6B635C");
   }
   if (kind === "shelled") s += trilobite(W * 0.3, fy + H * 0.06, H * 0.17, { rot: 70 }) + trilobite(W * 0.7, fy + H * 0.09, H * 0.15, { rot: -80 });
+  if (kind === "trees") {
+    // mỏm đất nhô khỏi mặt nước: trời trên, nước dưới, mỏm cắt ngang từ đáy lên khỏi mặt
+    const sy = H * 0.5;
+    s = shallowWater(W, H, { surfaceY: sy, floorY: H * 0.9, sun: false, seed: 14 });
+    const mound = (k, col) => pD(`M${W * (0.1 + k)} ${H * 0.92} C${W * (0.14 + k)} ${H * 0.62} ${W * (0.26 + k)} ${H * 0.44} ${W * 0.5} ${H * 0.43} C${W * (0.74 - k)} ${H * 0.44} ${W * (0.86 - k)} ${H * 0.62} ${W * (0.9 - k)} ${H * 0.92} Z`, col);
+    s += gD(mound(0, "#8A6A44"), "paperE") + gD(mound(0.03, "#A98A5E"), "paperCut");
+    s += gD(pD(`M${W * 0.3} ${H * 0.5} C${W * 0.36} ${H * 0.43} ${W * 0.64} ${H * 0.43} ${W * 0.7} ${H * 0.5} L${W * 0.7} ${H * 0.52} L${W * 0.3} ${H * 0.52} Z`, C.grassDeep), "paperFlat");
+    let g = "";
+    for (let i = 0; i < 9; i++) { const x = W * (0.36 + i * 0.035); g += pD(`M${x - 6} ${H * 0.47} L${x + (i % 2 ? 4 : -4)} ${H * (0.4 - (i % 3) * 0.012)} L${x + 6} ${H * 0.47} Z`, "#5C9A47"); }
+    s += gD(g, "paperCut");
+    s += leafyTree(W * 0.4, H * 0.45, H * 0.3, 3) + leafyTree(W * 0.62, H * 0.45, H * 0.24, 6);
+    return docLight(W, H, s);
+  }
   if (kind === "sponge") s += sponge(W * 0.32, fy + 10, H * 0.3, { n: 1, seed: 7 }) + sponge(W * 0.66, fy + 10, H * 0.38, { n: 1, seed: 8 });
   return docLight(W, H, s);
 }
@@ -191,6 +217,7 @@ function q5(kind) {
   }
   let s = shallowWater(W, H, { surfaceY: H * 0.12, floorY: fy, sun: false, seed: 13 });
   if (kind === "life") s += stromatolite(W * 0.5, fy + 12, W * 0.66, H * 0.2, { seed: 5 }) + microbes(W * 0.08, H * 0.24, W * 0.84, H * 0.28, 6, { seed: 4, r: 22 });
+  if (kind === "sponges") s += stromatolite(W * 0.3, fy + 12, W * 0.5, H * 0.16, { mat: false, seed: 6 }) + sponge(W * 0.68, fy + 12, H * 0.3, { n: 1, seed: 15 }) + sponge(W * 0.84, fy + 14, H * 0.22, { n: 1, seed: 16 });
   if (kind === "shells") s += stromatolite(W * 0.3, fy + 12, W * 0.5, H * 0.16, { mat: false, seed: 6 }) + trilobite(W * 0.72, fy + H * 0.07, H * 0.17, { rot: -80 });
   return docLight(W, H, s);
 }
@@ -229,16 +256,16 @@ export const jobs = [
   [`${L}.arrange.arrange_sponges`, () => arrange("sponges")],
   [`${L}.arrange.arrange_shelled`, () => arrange("shelled")],
   [`${L}.q2.q2_stromatolites`, () => q2("stromatolites")],
-  [`${L}.q2.q2_volcanoes`, () => q2("volcanoes")],
-  [`${L}.q2.q2_crystals`, () => q2("crystals")],
-  [`${L}.q2.q2_icebergs`, () => q2("icebergs")],
+  [`${L}.q2.q2_mats`, () => q2new("mats")],
+  [`${L}.q2.q2_cells`, () => q2new("cells")],
+  [`${L}.q2.q2_sponges`, () => q2new("sponges")],
+  [`${L}.q4.q4_trees`, () => q4("trees")],
+  [`${L}.q5.q5_sponges`, () => q5("sponges")],
   [`${L}.q4.q4_tiny_life`, () => q4("tiny_life")],
-  [`${L}.q4.q4_volcano`, () => q4("volcano")],
   [`${L}.q4.q4_shelled`, () => q4("shelled")],
   [`${L}.q4.q4_sponge`, () => q4("sponge")],
   [`${L}.q5.q5_life`, () => q5("life")],
   [`${L}.q5.q5_shells`, () => q5("shells")],
-  [`${L}.q5.q5_volcano`, () => q5("volcano")],
   [`${L}.q5.q5_no_sea`, () => q5("no_sea")],
   [`${L}.open_response.open`, openQ],
   [`${L}.vocab.single_celled`, vocabSingle],

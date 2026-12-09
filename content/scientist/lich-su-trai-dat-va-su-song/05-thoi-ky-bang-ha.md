@@ -24,14 +24,17 @@ vi: Em giải thích được thời kỳ băng hà là gì và voi ma mút số
 > G4: Discoverer *Khủng long* bài 2 đã dạy "voi ma mút không phải khủng long" (từ `mammoth`); Discoverer *Nước đổi dạng* bài 7 dạy `glacier`; Scientist *Khí hậu trên Trái Đất* bài 1 dạy `climate`. Ba từ ấy dùng không in đậm. Điều mới: băng phủ lục địa, mực nước biển hạ, cầu đất, voi ma mút hợp với giá lạnh, băng hà đến rồi đi, dấu vết băng để lại.
 
 ## Ý chính
-1.en: In an ice age, thick ice sheets cover large parts of the land.
-1.vi: Trong thời kỳ băng hà, những lớp băng phủ dày che kín nhiều vùng đất rộng.
-2.en: Woolly mammoths had thick fur, small ears and fat to keep warm.
-2.vi: Voi ma mút lông xoăn có bộ lông dày, tai nhỏ và lớp mỡ để giữ ấm.
-3.en: Ice ages come and go, so Earth's climate changes over long times.
-3.vi: Băng hà đến rồi đi, nên khí hậu Trái Đất đổi thay qua thời gian rất dài.
-> Từ cụ thể tới trừu tượng: băng phủ trông thế nào → con vật sống trong đó → băng hà lặp lại, khí hậu đổi thay. Câu EN mười hai, mười hai, mười hai từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn một (trùng nguyên câu, bỏ `**`); ý hai ↔ đoạn ba (trùng nguyên câu); ý ba ↔ đoạn năm (trùng nguyên câu). Đoạn hai nói mực nước biển và cầu đất (Chơi, thí nghiệm, q2, q3), không là ý chính riêng.
+1.en: Thick ice covered the cold lands in an ice age.
+1.vi: Trong thời kỳ băng hà, băng dày phủ những vùng đất lạnh.
+2.en: Thick fur, small ears and fat kept mammoths warm.
+2.vi: Bộ lông dày, tai nhỏ và lớp mỡ giữ ấm cho voi ma mút.
+3.en: Cold times come and go, and change the land and the sea.
+3.vi: Những thời kỳ lạnh đến rồi đi, và làm đổi cả đất lẫn biển.
+> Từ cụ thể tới trừu tượng: băng phủ trông thế nào → con vật sống trong đó → thời kỳ lạnh lặp lại và làm đổi đất, biển. Câu EN mười, chín, mười hai từ. K8 (SK-151): ý 1 một thuật ngữ (ice age) đứng cuối; ý 2 mô tả trước, tên con vật sau; ý 3 không thuật ngữ.
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay 09/12, tính từ nội dung): ý một ↔ đoạn một (câu đầu "Thick ice builds up in a freezer that stays cold.": chung thick, ice, cold = 3; đoạn năm chỉ cold, land = 2); ý hai ↔ đoạn ba (câu đầu "A thick fur coat keeps an animal warm.": thick, fur, warm = 3; đoạn một chỉ thick = 1); ý ba ↔ đoạn năm (trùng nguyên câu đầu). Đoạn hai (băng lấy nước từ biển, mực nước biển, cầu đất) và đoạn bốn không ghép ý chính riêng; chúng phục vụ Chơi, thí nghiệm, q2, q3.
+> K1–K16 (SK-151, 09/12): bậc **viết lại chữ**; trước trượt khoảng 8/16 (K1 đoạn một mở bằng số liệu, K3 `ice sheets`/`tusks` in đậm trước ý, K5 thiếu câu hỏi trục, K8 ý 1 và ý 3 đều là thuật ngữ đặt trước, K10 q1, q2, q6 dùng chữ ngoài đoạn, K14 = 8 (ice age, ice sheet, sea level, land bridge, tusk, mammoth, glacier, iceberg), K16 đoạn một có hai số) → sau 0/16 tự chấm. K14 tay = 4 (ice age, sea level, land bridge, mammoth); bỏ `ice sheet`, `tusk` khỏi từ vựng và chữ bé đọc, `glacier` và `iceberg` khỏi Khởi động (nói bằng lời thường). Tên con vật `woolly rhino`, `giant deer` (đoạn bốn, có ảnh, không hỏi như khái niệm) xin pm nhận mức bài; `dinosaur` (w1) chưa chắc, theo máy.
+> Soát K3, K5, K8, K10, K13: K3 `ice age` đứng sau "Thick ice covered…", `sea level` sau "the sea sank lower", `land bridge` sau "Dry land then joined two shores"; K5 có câu hỏi trục dưới `## Đọc`, câu hỏi dẫn ở đoạn hai và bốn, đoạn năm trả lời; K8 xem dòng trên; K10 mọi câu có `> dựa trên đoạn n`, chữ lựa chọn và feedback đã có trong đoạn đó; K13 giải thích, gợi ý, phản hồi ≤ 15 từ mỗi câu (đếm tay), có "vì/nên" hay so sánh.
+> Soát K3, K5, K8, K10, K13 vòng 3 (09/12): đã sửa chữ cho khớp tester vòng 1 (xem Thảo luận SK-151 mục vòng 3 S2). K3/K14: `ice sheet` hết ở gợi ý Câu hỏi mở và alt (read_p1, q1, từ `climate`); K10: w1 chỉ "fur, not scales", "came much later" (Discoverer *Khủng long* bài 2); q2 `q2_drift`, `q2_swim`, q5 `q5_river`, Chơi `arrange_cool/snow/ice` chỉ dùng đoạn một, hai, năm; q3 thẻ `plains` (đoạn bốn); K11: w3 đổi sang câu dùng khí hậu (còn 2 câu "định nghĩa → tên": w2, q3); K12: hint w2, q5; K13: q1 `explanation_correct` có "so". Còn mở: K2 đoạn năm (ba ý: lạnh lặp lại, dấu vết băng, voi ma mút biến mất) và K5 nối p2→p3, p4→p5 bằng câu hỏi, để như hiện nay, xin pm nhận (tester xếp nhẹ).
 
 ## Khởi động
 
@@ -52,33 +55,35 @@ image.alt.vi: Voi ma mút lông xoăn đứng trên đồng cỏ có tuyết
 answer: false
 hint.en: Think about its fur, and when it lived.
 hint.vi: Em nghĩ tới bộ lông của nó, và nó sống vào thời nào.
-explanation_correct.en: Mammoths were furry mammals. They lived long after the dinosaurs died out.
-explanation_correct.vi: Voi ma mút là thú có lông. Chúng sống rất lâu sau khi khủng long tuyệt chủng.
-explanation_wrong.en: It is false. A mammoth was a mammal, related to elephants.
-explanation_wrong.vi: Câu này sai. Voi ma mút là thú, họ hàng với voi.
-feedback_true.en: Dinosaurs had scales or feathers. Mammoths had thick fur, like other mammals.
-feedback_true.vi: Khủng long có vảy hay lông vũ. Voi ma mút có lông mao dày như các loài thú khác.
+explanation_correct.en: Mammoths had fur, not scales. They came long after the dinosaurs died out.
+explanation_correct.vi: Voi ma mút có lông, không có vảy. Chúng đến rất lâu sau khi khủng long biến mất.
+explanation_wrong.en: It is false. A mammoth had fur, not scales, and came much later.
+explanation_wrong.vi: Câu này sai. Voi ma mút có lông, không có vảy, và đến muộn hơn nhiều.
+feedback_true.en: Mammoths had thick fur, not scales. They came much later than dinosaurs.
+feedback_true.vi: Voi ma mút có lông dày, không có vảy. Chúng đến muộn hơn khủng long nhiều.
 > Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn). Bài nguồn dạy "Mammoths came much later" (`big_old_animal_is_dinosaur`).
+> dựa trên bài được trỏ: Discoverer *Khủng long* bài 2 (voi ma mút không phải khủng long); nền cho đoạn ba, bốn. `dinosaur` K14 chưa chắc (từ Discoverer, bài 3, 4 của chủ đề dùng nhiều): xin pm nhận hay để máy đo.
 
 ### w2
 id: 16401091-40fa-4541-b99c-dc5d8d9a19f8
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao
-prompt.en: Which of these is a glacier?
-prompt.vi: Đâu là sông băng?
+prompt.en: Which of these is a huge mass of ice that slides slowly downhill?
+prompt.vi: Đâu là khối băng khổng lồ trượt rất chậm xuống dốc?
 image.brief: [ảnh] Dãy núi cao phủ tuyết dưới trời xanh, chụp từ xa, không thấy rõ sông băng hay hồ; không người, không nhà, không đường, không chữ. Commons CC0 hay CC BY (không CC BY-SA), hoặc NPS. Từ khoá tìm ảnh (EN): snowy mountain range blue sky
 image.alt.en: A range of snowy mountains under a blue sky
 image.alt.vi: Dãy núi phủ tuyết dưới trời xanh
-hint.en: Think about ice that slides down a mountain very slowly.
-hint.vi: Em nghĩ tới khối băng trượt xuống núi rất chậm.
-explanation_correct.en: Yes. A glacier is a huge mass of ice that moves very slowly.
-explanation_correct.vi: Đúng rồi. Sông băng là một khối băng khổng lồ, di chuyển rất chậm.
+hint.en: Think about where ice lies on high mountains.
+hint.vi: Em nghĩ xem băng nằm ở đâu trên núi cao.
+explanation_correct.en: Yes. Ice piles up on mountains and moves very slowly downhill.
+explanation_correct.vi: Đúng rồi. Băng dồn lại trên núi và trượt rất chậm xuống dốc.
 explanation_wrong.en: The answer is the river of ice in a mountain valley.
 explanation_wrong.vi: Đáp án là dòng băng nằm trong thung lũng núi.
 > Bốn lựa chọn ảnh thật màu, chụp ngoài trời (một kiểu hình). Hình câu hỏi app ẩn.
+> SK-151 (K14): bỏ chữ `glacier` và `iceberg` khỏi chữ bé đọc (nói bằng lời thường), cùng ý, cùng ảnh, `version` giữ. Ôn Discoverer *Nước đổi dạng* bài 7 (băng trên núi trượt chậm); nền cho đoạn một, hai.
 
 #### option w2_glacier
 correct: true
@@ -100,18 +105,18 @@ image.alt.vi: Hồ nước xanh phẳng lặng trên núi cao
 
 #### option w2_iceberg
 correct: false
-feedback.en: An iceberg floats in the sea. A glacier lies on land.
-feedback.vi: Núi băng trôi nổi trên biển. Sông băng nằm trên đất liền.
-label.en: An iceberg at sea
-label.vi: Núi băng trôi trên biển
+feedback.en: This ice floats in the sea. The answer lies on land.
+feedback.vi: Băng này nổi trên biển. Đáp án nằm trên đất liền.
+label.en: Ice floating at sea
+label.vi: Băng nổi trên biển
 image.brief: [ảnh] Một tảng băng trôi trắng nổi giữa biển xanh, không thấy bờ; không tàu, không người, không chữ. NOAA hay Commons CC0. Từ khoá tìm ảnh (EN): iceberg floating open sea
 image.alt.en: A white iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trắng nổi trên biển
 
 #### option w2_snowfall
 correct: false
-feedback.en: Falling snow is light and soft. A glacier is old, packed ice.
-feedback.vi: Tuyết rơi thì nhẹ và xốp. Sông băng là băng cũ nén chặt.
+feedback.en: Falling snow is light and soft. Packed ice is hard and heavy.
+feedback.vi: Tuyết rơi thì nhẹ và xốp. Băng nén chặt thì cứng và nặng.
 label.en: Snow falling in a forest
 label.vi: Tuyết rơi trong rừng
 image.brief: [ảnh] Tuyết đang rơi dày trong rừng thông, thấy rõ hạt tuyết; không người, không đường, không chữ. Từ khoá tìm ảnh (EN): snow falling pine forest
@@ -121,33 +126,36 @@ image.alt.vi: Tuyết rơi trong rừng thông
 ### w3
 id: 27f0b797-6ff2-4e8e-8aab-6ff79610f59d
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau
-prompt.en: Climate is the usual weather of a place, year after year.
-prompt.vi: Khí hậu là thời tiết thường gặp của một nơi, năm này qua năm khác.
+prompt.en: One cold week does not change the climate of a place.
+prompt.vi: Một tuần lạnh không làm đổi khí hậu của một nơi.
 image.brief: Dùng lại hình `read_p3` ở bài `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`. Từ khoá tìm ảnh (EN): tropical rainforest hills mist
 image.alt.en: Mist hanging over green rainforest hills
 image.alt.vi: Mây mù phủ trên những đồi rừng mưa xanh
 answer: true
-hint.en: Think about the difference between one rainy day and many years of rain.
-hint.vi: Em nghĩ xem một ngày mưa khác với nhiều năm mưa thế nào.
-explanation_correct.en: Yes. Weather changes day by day, but climate is the pattern over many years.
-explanation_correct.vi: Đúng rồi. Thời tiết đổi từng ngày, còn khí hậu là kiểu thời tiết qua nhiều năm.
-explanation_wrong.en: It is true. Climate is the usual weather over about thirty years.
-explanation_wrong.vi: Câu này đúng. Khí hậu là thời tiết thường gặp trong khoảng ba mươi năm.
-feedback_false.en: One stormy day is weather. Climate looks at many years together.
-feedback_false.vi: Một ngày bão là thời tiết. Khí hậu nhìn vào nhiều năm gộp lại.
-> Câu chép gần nguyên câu đầu đoạn một của bài nguồn (ôn từ `climate`). Ý ba của bài này dùng chữ "climate".
+hint.en: Think about one cold week compared with many years.
+hint.vi: Em nghĩ xem một tuần lạnh so với nhiều năm thì ra sao.
+explanation_correct.en: Yes. Climate is the usual pattern, so one cold week does not change it.
+explanation_correct.vi: Đúng rồi. Khí hậu là kiểu thời tiết thường gặp, nên một tuần lạnh không làm đổi nó.
+explanation_wrong.en: It is true. One cold week is weather, not the usual pattern.
+explanation_wrong.vi: Câu này đúng. Một tuần lạnh là thời tiết, không phải kiểu thường gặp.
+feedback_false.en: One cold week is weather. Climate is the pattern over many years.
+feedback_false.vi: Một tuần lạnh là thời tiết. Khí hậu là kiểu thời tiết qua nhiều năm.
+> SK-151 vòng 3 (09/12, K11): câu cũ là câu "định nghĩa → tên" thứ ba (cùng w2, q3; luật ≤ 2) → đổi sang câu dùng khí hậu, hỏi điều khác nên `version` 1 → 2; đáp án vẫn Đúng. dựa trên bài được trỏ: Scientist *Khí hậu trên Trái Đất* bài 1, đoạn ba ("one cold week does not change a place's usual pattern"; "weather", "climate", "usual pattern"). Nền cho ý ba ("thời kỳ lạnh đến rồi đi"). Ảnh mượn giữ.
 
 ## Đọc
 
-> Năm đoạn, khoảng hai trăm mười tám từ EN (đếm tay 05/12: bốn mươi mốt, năm mươi hai, bốn mươi lăm, ba mươi tám, bốn mươi hai), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 230 · 260 · 242 · 205 · 242. VI khoảng 230 · 250 · 250 · 205 · 248. Dưới mức soạn 290 / 270 (đoạn hai sát; máy đếm lại).
-> Mạch: băng phủ dày ở đâu, khi nào → băng lấy nước từ biển, nước biển hạ, lộ cầu đất → voi ma mút hợp với giá lạnh (có `fact`) → con vật khác cùng thời, con người cũng đã có, bằng chứng từ xương, lông → băng hà đến rồi đi, dấu vết băng để lại, voi ma mút biến mất.
+> Câu hỏi trục: How did an ice age change the land, the sea and the animals? · Thời kỳ băng hà đã làm đổi đất, biển và con vật thế nào?
+> Viết lại 09/12 (SK-151). Mỗi câu EN ≤ 12 từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 227 · 229 · 192 · 171 · 216. VI khoảng 235 · 213 · 183 · 175 · 219. Tất cả ≤ 245; đoạn > 235 ký tự: không (đoạn một VI ≈ 235, sát; máy đếm lại).
+> Mạch kể theo thời gian + câu hỏi dẫn (đoạn hai "Where did all that ice come from?", đoạn bốn "Where did mammoths live?"): băng dày phủ vùng lạnh (so với ngăn đá tủ lạnh) → băng lấy nước từ biển, biển hạ (so với múc nước khỏi xô), lộ cầu đất → áo lông giữ ấm voi ma mút → đồng cỏ lạnh, con vật cùng thời, đi qua cầu đất → thời kỳ lạnh đến rồi đi, dấu vết băng, voi ma mút biến mất (đoạn cuối trả lời câu hỏi trục).
 > Dừng lại nghĩ sau đoạn một: nước biển thành băng trên đất liền thì biển ra sao; đoạn hai trả lời. Thí nghiệm làm điều ngược lại (băng trên đất tan), để bé tự suy chiều kia. Không chấm (D6).
-> Từ in đậm: ice age, ice sheets (đoạn một); sea level, land bridges (đoạn hai); tusks (đoạn ba, `extra`).
-> Hình: hai ảnh thật (băng phủ, thung lũng chữ U), một ảnh mô hình voi ma mút, hai hình giấy cắt (cùng một bờ biển hai khung; đồng cỏ băng hà).
+> Từ in đậm: ice age (đoạn một); sea level, land bridge (đoạn hai). Bỏ `ice sheet`, `tusk` (nói "thick ice", "long, curved teeth"), bỏ `glacier`, `iceberg`.
+> Số (K16): đoạn một đúng một số ("twenty thousand years ago" kèm mốc "before farms or cities"); đoạn hai bỏ "một trăm hai mươi mét" (không câu hỏi nào cần); `fact` đoạn ba một số kèm mốc kim tự tháp; đoạn bốn, năm không số.
+> Hình: hai ảnh thật (băng phủ, thung lũng chữ U), một ảnh mô hình voi ma mút, hai hình giấy cắt (cùng một bờ biển hai khung; đồng cỏ băng hà). Giữ hết ảnh đoạn.
+> [CẦN KIỂM] so sánh mới: (1) băng dày lên dần trong ngăn đá tủ lạnh ↔ băng phủ lớn dần khi tuyết không tan (đơn giản hoá, cùng cơ chế "tuyết/hơi nước đóng lại không tan"); (2) múc nước khỏi xô thì mặt nước hạ ↔ nước biển bị giữ lại thành băng thì mực nước biển hạ; (3) "long before farms or cities": nông nghiệp bắt đầu khoảng mười một nghìn năm trước, thành phố đầu tiên khoảng sáu nghìn năm trước, nên lần lạnh nhất khoảng hai mươi nghìn năm trước là đúng "trước cả". Số mới: "about twenty thousand years ago" (đoạn một, khoảng hai mươi sáu tới mười chín nghìn năm: [CẦN KIỂM] như HEAD).
 
 ### read
 id: e66a0021-ab3a-4f0d-aed6-43002afa9ba9
@@ -158,10 +166,10 @@ stop.question.en: If sea water ends up as ice on land, what happens to the sea?
 stop.question.vi: Nếu nước biển trở thành băng nằm trên đất liền, biển sẽ ra sao?
 
 #### paragraph read_p1
-text.en: In an **ice age**, thick **ice sheets** cover large parts of the land. The last ice age was coldest about twenty thousand years ago. Ice then covered much of North America and northern Europe. In places, it was over two kilometres thick.
-text.vi: Trong thời kỳ băng hà, những lớp băng phủ dày che kín nhiều vùng đất rộng. Lần băng hà gần nhất lạnh nhất vào khoảng hai mươi nghìn năm trước. Khi ấy, băng phủ phần lớn Bắc Mỹ và miền bắc châu Âu. Có nơi băng dày hơn hai ki-lô-mét.
+text.en: Thick ice covers the cold walls of a freezer. Long ago, thick ice covered the cold lands. Warm lands stayed free of it. That time is an **ice age**. It was coldest about twenty thousand years ago, long before farms or cities.
+text.vi: Băng dày phủ kín thành ngăn đá tủ lạnh. Từ rất lâu, băng dày phủ những vùng đất lạnh. Những vùng đất ấm không có băng. Đó là một thời kỳ băng hà. Lúc lạnh nhất cách đây khoảng hai mươi nghìn năm, lâu trước khi có nông trại hay thành phố.
 image.brief: [ảnh] Mặt một lớp băng phủ lục địa (Greenland hay Nam Cực) trắng trải tới chân trời, chụp từ máy bay hay trên mặt băng; không thấy cánh máy bay, không người, không lều, không cờ, không chữ, không thấy bờ biển hay bản đồ. NASA (Operation IceBridge, PD) hay USAP (PD). Cắt khung 3:2 (khung `read_paragraph`). Ảnh thật: mặt băng Greenland có vài hồ nước tan xanh nhỏ (designer 2, 05/12). Từ khoá tìm ảnh (EN): Greenland ice sheet surface aerial NASA
-image.alt.en: A vast white ice sheet stretching to the horizon
+image.alt.en: White ice stretching away to the horizon
 image.alt.vi: Lớp băng phủ trắng trải tới tận chân trời
 > [CẦN KIỂM] (1) "Ice age" ở đây là cách nói thường cho thời kỳ băng giá (glacial period); về địa chất, Trái Đất vẫn đang ở trong một kỷ băng hà, giữa hai thời kỳ băng giá. (2) Thời kỳ lạnh nhất gần đây (Last Glacial Maximum) khoảng hai mươi sáu tới mười chín nghìn năm trước. (3) Lớp băng Laurentide (Bắc Mỹ) có nơi dày hơn ba ki-lô-mét; lớp băng Bắc Âu phủ Scandinavia, Anh, Bắc Đức. Nguồn (chưa mở): NOAA NCEI, "What are ice ages?"; NASA Earth Observatory, "Paleoclimatology"; National Snow and Ice Data Center (NSIDC), "Ice sheets". Chữ cho trẻ: "about twenty thousand years ago", "over two kilometres".
 
@@ -188,16 +196,16 @@ image.alt.vi: Cùng bờ đá, mép nước ở giữa
 > Ba hình là kết quả, không chấm; đoạn hai trả lời. Câu hỏi mười bốn từ; lựa chọn dài nhất năm từ.
 
 #### paragraph read_p2
-text.en: Where did all that ice come from? It came from sea water. Water rose from the sea, fell as snow and stayed frozen on land. So the **sea level** dropped by about one hundred and twenty metres. Dry strips of land, called **land bridges**, joined places now split by sea.
-text.vi: Băng ấy từ đâu ra? Từ nước biển. Nước bốc hơi từ biển, rơi xuống thành tuyết rồi đóng băng trên đất liền. Vì vậy mực nước biển hạ xuống khoảng một trăm hai mươi mét. Những dải đất khô, gọi là cầu đất, nối liền những nơi nay bị biển chia cắt.
+text.en: Where did all that ice come from? Water left the sea, fell as snow and stayed frozen on land. Like water scooped from a bucket, the sea sank lower. We say the **sea level** fell. Dry land then joined two shores. We call it a **land bridge**.
+text.vi: Băng ấy từ đâu ra? Nước rời biển, rơi xuống thành tuyết và nằm lại đóng băng trên đất liền. Như múc bớt nước trong xô, biển thấp xuống. Ta nói mực nước biển hạ. Rồi đất khô nối liền hai bờ. Ta gọi đó là cầu đất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `coastTwoFrames` khung 3:2 (khung `read_paragraph`): hai khung rời đặt ngang hàng, đọc trái sang phải, không nối, cùng một cảnh nhìn nghiêng từ trên cao của hai vùng đất cách nhau một eo biển. Khung trái: mặt biển xanh cao, hai vùng đất tách rời. Khung phải: mặt biển thấp hơn, mép nước lùi xa, một dải đất nâu xanh nối liền hai vùng đất, vài con thú nhỏ (bóng voi ma mút, hươu) đi trên dải đất. Không bản đồ, không hình dạng bờ biển thật nào, không mũi tên, không chữ.
 image.alt.en: One coast twice: sea high, then sea low with land
 image.alt.vi: Cùng một bờ biển: biển cao, rồi biển thấp lộ đất
 > [CẦN KIỂM] Mực nước biển thời lạnh nhất thấp hơn nay khoảng một trăm hai mươi tới một trăm ba mươi mét; lộ cầu đất Bering nối châu Á và Bắc Mỹ, nối Anh với châu Âu, nối nhiều đảo Đông Nam Á với đất liền. Nguồn (chưa mở): NOAA, "How did sea level change in the last ice age?"; National Park Service, "Bering Land Bridge National Preserve: The Bering Land Bridge"; Smithsonian National Museum of Natural History, "Sea level change". Chữ cho trẻ không nêu tên nơi, hình không vẽ bờ biển thật (luật bản đồ).
 
 #### paragraph read_p3
-text.en: Woolly mammoths had thick fur, small ears and fat to keep warm. Small ears lose less heat than big ones. Their long, curved **tusks** may have brushed snow off the grass they ate. Herds roamed cold grasslands across Europe, Asia and North America.
-text.vi: Voi ma mút lông xoăn có bộ lông dày, tai nhỏ và lớp mỡ để giữ ấm. Tai nhỏ mất ít nhiệt hơn tai to. Cặp ngà dài, cong có lẽ giúp chúng gạt tuyết khỏi đám cỏ chúng ăn. Từng đàn đi lại trên những đồng cỏ lạnh khắp châu Âu, châu Á và Bắc Mỹ.
+text.en: A thick fur coat keeps an animal warm. Woolly mammoths had thick fur, small ears and fat. Small ears lose less heat than big ones. Their long, curved teeth may have brushed snow off the grass.
+text.vi: Bộ lông dày giữ ấm cho con vật. Voi ma mút lông xoăn có bộ lông dày, tai nhỏ và lớp mỡ. Tai nhỏ mất ít nhiệt hơn tai to. Hai chiếc ngà dài, cong có lẽ giúp chúng gạt tuyết khỏi đám cỏ.
 image.brief: [ảnh mô hình] Mô hình voi ma mút lông xoăn cỡ thật trong bảo tàng hay công viên, thấy cả con, hơi chéo từ phía trước: lông nâu dày, tai nhỏ, ngà dài cong. Không người, không biển tên, không nhãn, không chữ. **Khác** ảnh mô hình Royal BC Museum đã dùng ở Discoverer *Khủng long* (`khung-long-la-gi/tray_mammoth`). Commons CC0 hay CC BY (không CC BY-SA). Cắt khung 3:2 (khung `read_paragraph`). Ảnh thật: mô hình ở bảo tàng Anthropos, có thêm một mô hình voi con; ngà bị cắt một phần để bỏ tượng người phục dựng ở mép phải (designer 2, 05/12). Từ khoá tìm ảnh (EN): woolly mammoth model museum full body
 image.alt.en: A life-size model of a woolly mammoth
 image.alt.vi: Mô hình voi ma mút lông xoăn cỡ thật
@@ -207,17 +215,17 @@ fact.vi: Vài con voi ma mút còn sống trên một hòn đảo nhỏ ở Bắ
 > [CẦN KIỂM] Đặc điểm giữ ấm: lông hai lớp, tai và đuôi ngắn (mất ít nhiệt), lớp mỡ dưới da; ngà có thể dùng gạt tuyết tìm cỏ (giả thuyết, nên "may have"); sống trên "thảo nguyên voi ma mút" khắp bắc Á-Âu và Bắc Mỹ. Nguồn (chưa mở): Natural History Museum (London), "Woolly mammoth"; Royal BC Museum; San Diego Zoo Wildlife Alliance, "Extinct: Woolly mammoth". Tên VI "voi ma mút lông xoăn" [CẦN KIỂM thuật ngữ], bài Discoverer gọi "voi ma mút".
 
 #### paragraph read_p4
-text.en: Mammoths shared the cold with woolly rhinos, giant deer and cave lions. People lived then too, and they painted mammoths on cave walls. We also know mammoths from bones, teeth and fur kept in frozen ground.
-text.vi: Voi ma mút sống cùng tê giác lông dài, hươu khổng lồ và sư tử hang. Thời ấy đã có con người, và họ vẽ voi ma mút lên vách hang. Ta còn biết về voi ma mút nhờ xương, răng và lông được giữ trong đất đóng băng.
+text.en: Where did mammoths live? Herds ate grass on cold plains, far from the ice. Woolly rhinos and giant deer grazed there too. Some herds walked over land bridges to new lands.
+text.vi: Voi ma mút sống ở đâu? Từng đàn ăn cỏ trên những đồng bằng lạnh, xa chỗ có băng. Tê giác lông dài và hươu khổng lồ cũng gặm cỏ ở đó. Có đàn đi bộ qua cầu đất tới vùng đất mới.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `iceAgeSteppe` khung 3:2 (khung `read_paragraph`) nền kem: một đồng cỏ lạnh rộng có tuyết lấm tấm, xa xa là dải băng trắng; một đàn voi ma mút ba con, một con tê giác lông dài, hai con hươu khổng lồ sừng to đang gặm cỏ. Không sư tử, không người, không con vật bị thương, không xác, không mũi tên, không chữ.
 image.alt.en: Mammoths, a woolly rhino and giant deer on cold grassland
 image.alt.vi: Voi ma mút, tê giác lông dài và hươu khổng lồ trên đồng cỏ lạnh
-> Alt EN mười từ. Không vẽ tranh hang (ảnh tranh hang thật thường không có giấy phép tự do; người không làm chủ thể). Không ảnh xác voi ma mút đông lạnh (luật ticket: không xác động vật); chữ chỉ nói "bones, teeth and fur".
+> Alt EN mười từ. Không ảnh xác voi ma mút đông lạnh (luật ticket: không xác động vật). SK-151: đoạn bốn bỏ sư tử hang, tranh hang, xương răng lông (K15: ba câu sự kiện + một câu hỏi dẫn; hình giữ nguyên, hình có tê giác và hươu như chữ). Câu "Some herds walked over land bridges" là chỗ dựa của q2 và câu hỏi mở. [CẦN KIỂM] "far from the ice": đồng cỏ voi ma mút nằm ngoài rìa băng (đã ghi ở q6).
 > [CẦN KIỂM] Cùng thời với voi ma mút lông xoăn: tê giác lông dài (*Coelodonta*), hươu khổng lồ (*Megaloceros*), sư tử hang (*Panthera spelaea*). Người vẽ voi ma mút trên vách hang (ví dụ hang Rouffignac, Pháp; hang Chauvet). Xương, răng, lông voi ma mút được giữ trong đất đóng băng vĩnh cửu ở Siberia, Alaska. Nguồn (chưa mở): Natural History Museum (London), "Ice Age animals"; Smithsonian, "Ice Age Mammals"; Bradshaw Foundation, "Rouffignac Cave".
 
 #### paragraph read_p5
-text.en: Ice ages come and go, so Earth's climate changes over long times. Warmer times, like today, come in between. Where ice once lay, we still find scratched rocks and wide, U-shaped valleys. When the last ice age ended, most mammoths died out.
-text.vi: Băng hà đến rồi đi, nên khí hậu Trái Đất đổi thay qua thời gian rất dài. Xen giữa là những lúc ấm hơn, như bây giờ. Nơi từng có băng còn để lại đá bị cào xước và thung lũng rộng hình chữ U. Khi băng hà gần nhất kết thúc, phần lớn voi ma mút biến mất.
+text.en: Cold times come and go, and change the land and the sea. Moving ice scratched rocks and carved wide, U-shaped valleys. We can still see those marks today. Most mammoths died out when the last ice age ended.
+text.vi: Những thời kỳ lạnh đến rồi đi, và làm đổi cả đất lẫn biển. Băng trôi cào xước đá và tạc những thung lũng rộng hình chữ U. Hôm nay ta vẫn thấy những dấu vết ấy. Phần lớn voi ma mút biến mất khi băng hà gần nhất kết thúc.
 image.brief: [ảnh] Một thung lũng hình chữ U rộng do băng tạc, hai vách đá dựng, đáy phẳng có rừng hay đồng cỏ, nhìn dọc thung lũng (Yosemite, Lauterbrunnen, Glen Coe hay tương tự); không người, không xe, không đường lớn, không biển chữ. NPS (PD) hay Commons CC0, CC BY. Cắt khung 3:2 (khung `read_paragraph`); không cần bản 5:2 (chỉ ô Học, từ vựng). Ảnh thật: Glen Coe chụp từ đáy thung lũng nhìn dọc, không phải từ trên cao (designer 2, 05/12). Từ khoá tìm ảnh (EN): U-shaped glacial valley aerial view
 image.alt.en: A wide U-shaped valley carved long ago by ice
 image.alt.vi: Thung lũng rộng hình chữ U do băng tạc từ lâu
@@ -226,10 +234,10 @@ image.alt.vi: Thung lũng rộng hình chữ U do băng tạc từ lâu
 ### new_words
 id: 8394cd40-df5a-444d-8ff3-c1f50166ab03
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: ice_age, ice_sheet, sea_level, land_bridge
+term_keys: ice_age, sea_level, land_bridge, climate
 
 ## Chơi
 
@@ -247,8 +255,10 @@ prompt.en: Build the chain from a colder Earth to animals reaching new lands.
 prompt.vi: Em ráp chuỗi từ lúc Trái Đất lạnh đi tới lúc con vật đến được vùng đất mới.
 messages.start.en: Start with what happened to the weather first.
 messages.start.vi: Em bắt đầu từ điều xảy ra với thời tiết trước tiên.
-messages.done.en: Yes! Ice locked up water, seas dropped, and animals walked to new lands.
+messages.done.en: Yes! Ice kept the water, the sea sank, and animals walked to new lands.
 messages.done.vi: Đúng rồi! Băng giữ lại nước, biển hạ xuống, và con vật đi bộ tới vùng đất mới.
+> SK-151: thẻ `arrange_ice` đổi nhãn "Ice sheets grow" → "Thick ice grows" (bỏ `ice sheet`; EN 15, VI 17 ký tự); alt EN đổi, ảnh giữ; `feedback` ≤ 15 từ. K10: mọi thẻ khớp đoạn một, hai ("snow … stayed frozen on land", "the sea sank lower", "Dry land then joined two shores", "Some herds walked over land bridges").
+> SK-151 vòng 3 (09/12, K10): thẻ `arrange_snow` nhãn "Snow never melts" → "Snow stays frozen" (EN 17, VI 15 ký tự; bỏ "never", đúng đoạn hai "stayed frozen on land"); `feedback` `arrange_cool` ("An ice age is a cold time. What does cold do to snow?": đoạn một nói "cold lands", "coldest"), `arrange_snow`, `arrange_ice` chỉ dùng chữ đoạn một, hai; bỏ "A colder Earth comes before…", "Snow stays all summer…", "never melts away". Ảnh thẻ giữ (alt `arrange_snow` không nói "never"). `version` giữ (cùng ý, cùng thứ tự).
 
 #### slot arrange_s1
 answer: arrange_cool
@@ -292,8 +302,8 @@ label.vi: Trái Đất lạnh đi
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng thẻ: một mặt trời giấy nhỏ, nhạt màu, sau đám mây xám trên đồng cỏ có sương giá trắng. Không nhiệt kế, không số, không mũi tên, không chữ.
 image.alt.en: A pale sun over a frosty grassland
 image.alt.vi: Mặt trời nhạt trên đồng cỏ phủ sương giá
-feedback.en: A colder Earth comes before any snow can pile up.
-feedback.vi: Trái Đất lạnh đi thì tuyết mới đóng lại thành lớp được.
+feedback.en: An ice age is a cold time. What does cold do to snow?
+feedback.vi: Thời kỳ băng hà là thời gian lạnh. Lạnh thì tuyết sẽ ra sao?
 
 #### card arrange_bridge
 label.en: Land bridges open
@@ -305,22 +315,22 @@ feedback.en: A land bridge appears only when the water pulls back.
 feedback.vi: Cầu đất chỉ lộ ra khi nước biển rút xuống.
 
 #### card arrange_snow
-label.en: Snow never melts
-label.vi: Tuyết không tan
+label.en: Snow stays frozen
+label.vi: Tuyết đóng băng
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng thẻ: sườn đồi phủ tuyết dày dưới nắng nhạt, cây lá xanh mùa hè lấp ló dưới tuyết (gợi mùa hè mà tuyết vẫn còn). Không mũi tên, không chữ.
 image.alt.en: Thick snow still lying under a summer sun
 image.alt.vi: Tuyết dày vẫn nằm dưới nắng mùa hè
-feedback.en: Snow stays all summer only after the weather turns colder.
-feedback.vi: Tuyết chỉ nằm suốt mùa hè khi thời tiết đã lạnh hơn.
+feedback.en: Snow fell and stayed frozen on land. What kept it frozen?
+feedback.vi: Tuyết rơi và nằm lại đóng băng trên đất liền. Điều gì giữ nó đóng băng?
 
 #### card arrange_ice
-label.en: Ice sheets grow
-label.vi: Băng phủ lan rộng
+label.en: Thick ice grows
+label.vi: Băng dày lan rộng
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng thẻ: một khối băng trắng dày phủ lên đồi núi, mép băng lấn xuống thung lũng. Không mũi tên, không chữ.
-image.alt.en: A thick white ice sheet spreading over hills
+image.alt.en: Thick white ice spreading over hills
 image.alt.vi: Lớp băng trắng dày lan phủ đồi núi
-feedback.en: Ice sheets build up from snow that never melts away.
-feedback.vi: Băng phủ dày lên từ lớp tuyết không bao giờ tan.
+feedback.en: Thick ice came from snow that stayed frozen on land.
+feedback.vi: Băng dày có từ lớp tuyết nằm lại đóng băng trên đất liền.
 > Thẻ trong file không theo thứ tự đúng. `feedback` nói điều cần có trước, không nói ô số mấy. Nhãn dài nhất EN mười tám ký tự ("Animals cross over"), VI mười bảy ("Băng phủ lan rộng"); từ EN dài nhất bảy ký tự ("animals", "bridges"). `prompt` mười hai từ; `start` tám từ (bốn mươi tám ký tự); `done` mười hai từ (bảy mươi hai ký tự EN); `feedback` dài nhất bảy mươi ký tự EN.
 > [CẦN KIỂM] Chuỗi đơn giản hoá: thời kỳ băng giá bắt đầu khi mùa hè ở vùng cực bắc đủ mát để tuyết mùa đông không tan hết, tích lại thành băng phủ; nước bốc hơi từ biển thành tuyết trên đất liền nên mực nước biển hạ. Nguồn như đoạn một, hai.
 
@@ -467,42 +477,42 @@ image.alt.vi: Mặt nước trong hộp ngang băng dính
 ### q1
 id: c38646f0-4684-4a26-8853-27ae4d51b774
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: During the last ice age, ice covered much of North America.
-prompt.vi: Trong lần băng hà gần nhất, băng phủ phần lớn Bắc Mỹ.
+prompt.en: In an ice age, thick ice covered the cold lands.
+prompt.vi: Trong thời kỳ băng hà, băng dày phủ những vùng đất lạnh.
 image.brief: Dùng lại hình `read_p1`.
-image.alt.en: A vast white ice sheet stretching to the horizon
+image.alt.en: White ice stretching away to the horizon
 image.alt.vi: Lớp băng phủ trắng trải tới tận chân trời
 answer: true
-hint.en: Remember where the thick ice lay twenty thousand years ago.
-hint.vi: Em nhớ lại băng dày nằm ở đâu vào hai mươi nghìn năm trước.
-explanation_correct.en: Yes. In places, that ice was over two kilometres thick.
-explanation_correct.vi: Đúng rồi. Có nơi lớp băng ấy dày hơn hai ki-lô-mét.
-explanation_wrong.en: It is true. Ice sheets covered much of North America and northern Europe.
-explanation_wrong.vi: Câu này đúng. Băng phủ phần lớn Bắc Mỹ và miền bắc châu Âu.
-feedback_false.en: Ice sheets once spread over most of Canada and the north of the United States.
-feedback_false.vi: Băng phủ từng lan khắp gần hết Ca-na-đa và miền bắc nước Mỹ.
-> Ảnh `read_p1` là băng phủ Greenland hay Nam Cực (không lộ đáp án: không thấy Bắc Mỹ, không bản đồ).
+hint.en: Think about where the thick ice lay, and where it did not.
+hint.vi: Em nghĩ xem băng dày nằm ở đâu, và không nằm ở đâu.
+explanation_correct.en: Yes. It was cold there, so thick ice covered those lands.
+explanation_correct.vi: Đúng rồi. Ở đó lạnh, nên băng dày phủ những vùng đất ấy.
+explanation_wrong.en: It is true. Thick ice covered the cold lands long ago.
+explanation_wrong.vi: Câu này đúng. Từ rất lâu, băng dày đã phủ những vùng đất lạnh.
+feedback_false.en: Thick ice did cover cold lands, even though warm lands stayed free.
+feedback_false.vi: Băng dày đã phủ vùng đất lạnh, dù vùng đất ấm vẫn không có băng.
+> dựa trên đoạn 1. SK-151: câu chuyển từ "Bắc Mỹ" (tên không còn trong đoạn) sang điều đoạn một nói; hỏi điều khác nên `version` 1 → 2. Ảnh `read_p1` giữ. Đáp án Đúng, gợi ý không lộ.
 
 ### q2
 id: 1ce764db-4b46-4a8c-9320-003fdb9f9c9c
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Twenty thousand years ago, how could animals walk from Asia to North America?
-prompt.vi: Hai mươi nghìn năm trước, làm sao con vật đi bộ được từ châu Á sang Bắc Mỹ?
+prompt.en: How could animals walk between two lands that the sea splits today?
+prompt.vi: Làm sao con vật đi bộ được giữa hai vùng đất mà nay biển ngăn cách?
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang nền kem: một con voi ma mút đứng trên bờ biển lạnh, nhìn ra eo biển xanh, bờ bên kia mờ xa. Không bản đồ, không bờ biển thật, không mũi tên, không chữ.
 image.alt.en: A mammoth on a cold shore looking across the sea
 image.alt.vi: Voi ma mút đứng trên bờ lạnh nhìn ra biển
-hint.en: Think about where the water for the ice sheets came from.
-hint.vi: Em nghĩ xem nước làm nên lớp băng phủ đến từ đâu.
+hint.en: Think about where the water for all that ice came from.
+hint.vi: Em nghĩ xem nước làm nên cả lớp băng ấy đến từ đâu.
 explanation_correct.en: Yes. Water was locked up as ice, so the sea dropped and land appeared.
 explanation_correct.vi: Đúng rồi. Nước bị giữ lại thành băng, nên biển hạ và đất lộ ra.
 explanation_wrong.en: The answer is the land bridge. The low sea left dry land between them.
 explanation_wrong.vi: Đáp án là cầu đất. Biển hạ thấp để lộ đất khô nối hai bên.
-> DOK 2: áp đoạn hai vào một chỗ cụ thể (eo Bering, không nêu tên). Bốn lựa chọn giấy cắt khung tròn nền kem, cùng eo biển, mỗi hình đổi một điều. Hình câu hỏi app ẩn.
-> [CẦN KIỂM] Cầu đất Bering nối Siberia và Alaska khi mực nước biển hạ; châu Á và Bắc Mỹ không trôi lại gần nhau trong thời gian ấy (mảng trôi vài xăng-ti-mét mỗi năm). Nguồn như đoạn hai; *Trái Đất chuyển động* bài 2.
+> dựa trên đoạn 2, 4. DOK 2: áp đoạn hai (biển hạ, đất khô nối hai bờ) và đoạn bốn (đàn đi bộ qua cầu đất) vào hai vùng đất chung chung (không nêu tên, không bản đồ). Bốn lựa chọn giấy cắt khung tròn nền kem, cùng eo biển. Hình câu hỏi app ẩn. SK-151: bỏ "Asia, North America, twenty thousand years" (chữ ngoài đoạn); lựa chọn `q2_drift` đổi chữ thành "hai vùng đất xích lại gần" (bỏ `continents`, "vài xăng-ti-mét", đều ngoài đoạn), ảnh giữ; `version` 1 → 2.
+> [CẦN KIỂM] Cầu đất nối các vùng đất khi mực nước biển hạ (ví dụ Bering nối Siberia và Alaska); các mảng không dịch lại gần nhau trong thời gian ấy. Nguồn như đoạn hai.
 
 #### option q2_bridge
 correct: true
@@ -514,8 +524,8 @@ image.alt.vi: Hai bờ nối nhau bằng một dải đất khô
 
 #### option q2_frozen
 correct: false
-feedback.en: Sea ice cracks and drifts. It makes no safe road for a herd.
-feedback.vi: Băng trên biển nứt vỡ và trôi đi. Nó không thành đường an toàn cho cả đàn.
+feedback.en: The ice stayed on land. The sea was still water.
+feedback.vi: Băng nằm lại trên đất liền. Biển vẫn là nước.
 label.en: The sea froze into a road
 label.vi: Biển đóng băng thành đường
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn, cùng hai bờ: mặt biển giữa phủ những tảng băng trắng nứt rời. Không mũi tên, không chữ.
@@ -524,8 +534,8 @@ image.alt.vi: Hai bờ, giữa là băng biển nứt rời
 
 #### option q2_swim
 correct: false
-feedback.en: Mammoths and deer could not swim across a wide, freezing sea.
-feedback.vi: Voi ma mút và hươu không bơi qua được một vùng biển rộng, lạnh buốt.
+feedback.en: Animals walked on dry land that showed up when the sea sank.
+feedback.vi: Con vật đi bộ trên đất khô lộ ra khi biển hạ xuống.
 label.en: They swam across the sea
 label.vi: Chúng bơi qua biển
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn, cùng hai bờ: mặt biển xanh rộng, sóng nhỏ, không dải đất, không băng. Không con vật, không mũi tên, không chữ.
@@ -534,10 +544,10 @@ image.alt.vi: Hai bờ, giữa là biển rộng
 
 #### option q2_drift
 correct: false
-feedback.en: Continents drift only a few centimetres a year. That is far too slow.
-feedback.vi: Các lục địa chỉ trôi vài xăng-ti-mét mỗi năm. Như vậy quá chậm.
-label.en: The continents drifted together
-label.vi: Hai lục địa trôi lại gần
+feedback.en: The land stayed where it was. The sea dropped instead.
+feedback.vi: Đất liền vẫn ở yên chỗ cũ. Biển hạ xuống mới là điều xảy ra.
+label.en: The two lands moved close
+label.vi: Hai vùng đất xích lại gần
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: hai bờ đất xích sát vào nhau, khe nước giữa rất hẹp, mép bờ có vệt sóng giấy gợi chuyển động (không mũi tên). Không chữ.
 image.alt.en: Two shores pushed close together
 image.alt.vi: Hai bờ đất xích sát vào nhau
@@ -545,23 +555,23 @@ image.alt.vi: Hai bờ đất xích sát vào nhau
 ### q3
 id: 7e3c5f62-320c-4f7b-a6dd-b6f763ce2020
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: One coast twice: sea high, then sea low with land
 image.alt.vi: Cùng một bờ biển: biển cao, rồi biển thấp lộ đất
-sentence.en: When the ice sheets grew, the {1} fell, and new beaches appeared.
-sentence.vi: Khi băng phủ lớn dần, {1} hạ xuống, và lộ ra những bãi biển mới.
+sentence.en: When the ice grew, the {1} fell, and dry land showed.
+sentence.vi: Khi băng lớn dần, {1} hạ xuống, và đất khô lộ ra.
 answers: q3_sea_level
-hint.en: Think about which word means how high the sea reaches.
-hint.vi: Em nghĩ tới từ chỉ mặt biển lên cao tới đâu.
+hint.en: Think about what sank when water stayed frozen on land.
+hint.vi: Em nghĩ xem điều gì hạ xuống khi nước nằm lại đóng băng trên đất liền.
 explanation_correct.en: Yes. The sea level fell because so much water was frozen on land.
 explanation_correct.vi: Đúng rồi. Mực nước biển hạ vì rất nhiều nước đã đóng băng trên đất liền.
 explanation_wrong.en: The word is sea level: how high the sea's surface reaches.
 explanation_wrong.vi: Từ cần điền là mực nước biển: mặt biển lên cao tới đâu.
-> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `sea_level`, đặt vào cảnh bãi biển mới (đoạn hai nói "dry strips of land", không nói "beaches"). Câu EN không chứa "sea" hay "level" (ngoài ô trống). Bốn thẻ danh từ số ít, ba thẻ sai là từ của bài (`land_bridge`, `ice_age`) và `tusk` (`extra`). Câu mười hai từ kể `{1}`. Bốn thẻ giấy cắt cùng khung vuông nền kem. Hình câu hỏi app ẩn.
+> dựa trên đoạn 2. Câu Từ mới (SK-047), DOK 2: ô trống là từ core `sea_level` ("We say the sea level fell"). Câu EN không chứa "sea" hay "level" (ngoài ô trống), "dry land" có ở đoạn hai. Bốn thẻ danh từ số ít, ba thẻ sai là `land_bridge`, `ice_age` và `plains` (đoạn bốn "cold plains"; thay `tusk`, SK-151: `version` 1 → 2, ảnh mới → designer; vòng 3: nhãn `grassland` → `plains`, id lựa chọn `q3_grassland` và ảnh giữ, alt đổi "grassy plain"). Câu mười một từ kể `{1}`. Bốn thẻ giấy cắt cùng khung vuông nền kem. Hình câu hỏi app ẩn. Một câu "định nghĩa → tên" ở Quiz (q3), Khởi động không có câu thứ hai (K11 ≤ 2).
 
 #### bank q3_sea_level
 label.en: sea level
@@ -588,14 +598,14 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung: toàn cả
 image.alt.en: Hills and mountains buried under white ice
 image.alt.vi: Đồi núi chìm dưới lớp băng trắng
 
-#### bank q3_tusk
-label.en: tusk
-label.vi: ngà
-feedback.en: A tusk is a mammoth's long tooth. It has nothing to do with the sea.
-feedback.vi: Ngà là chiếc răng dài của voi ma mút. Nó không liên quan tới biển.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung: một chiếc ngà voi ma mút cong màu kem nằm trên nền đất nâu nhạt. Không mũi tên, không chữ.
-image.alt.en: One long, curved mammoth tusk
-image.alt.vi: Một chiếc ngà voi ma mút dài, cong
+#### bank q3_grassland
+label.en: plains
+label.vi: đồng bằng
+feedback.en: Plains are where herds ate grass. They do not fall like the sea.
+feedback.vi: Đồng bằng là nơi từng đàn ăn cỏ. Nó không hạ xuống như biển.
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung vuông 1:1 nền kem: một đồng cỏ rộng có vài cụm cỏ vàng dưới trời nhạt, không con vật, không tuyết. Cùng khung, cùng nền với ba thẻ kia. Không mũi tên, không chữ. (Ảnh mới thay `q3_tusk`; designer gỡ ảnh tusk.)
+image.alt.en: A wide grassy plain under a pale sky
+image.alt.vi: Đồng bằng cỏ rộng dưới bầu trời nhạt
 
 ### q4
 id: f4846a0a-77c5-47a1-b189-b60a065eb861
@@ -615,7 +625,7 @@ explanation_correct.en: Yes. Thick fur traps warmth, and small ears lose less he
 explanation_correct.vi: Đúng rồi. Lông dày giữ hơi ấm, còn tai nhỏ làm mất ít nhiệt.
 explanation_wrong.en: Two are right: thick fur and small ears. Both keep heat in.
 explanation_wrong.vi: Có hai đáp án đúng: lông dày và tai nhỏ. Cả hai giữ nhiệt lại.
-> DOK 2: áp đoạn ba vào bốn đặc điểm, hai cái có ở voi ma mút, hai cái của voi châu Phi nơi nóng. `multi_choice` bốn lựa chọn, **hai** đáp án đúng. Bốn lựa chọn giấy cắt khung tròn nền kem; hai đáp án đúng không trông giống nhau (một cận lông, một cận đầu và tai). Hình câu hỏi app ẩn.
+> dựa trên đoạn 3. DOK 2: áp đoạn ba vào bốn đặc điểm, hai cái có ở voi ma mút (lông dày, tai nhỏ), hai cái ngược lại (tai to, da trơn). `multi_choice` bốn lựa chọn, **hai** đáp án đúng. Bốn lựa chọn giấy cắt khung tròn nền kem; hai đáp án đúng không trông giống nhau (một cận lông, một cận đầu và tai). Hình câu hỏi app ẩn. SK-151: `feedback` hai lựa chọn sai bỏ "voi châu Phi", "nơi nóng" (ngoài đoạn), chỉ dùng "mất nhiệt" và "lông dày" của đoạn ba; hình voi châu Phi giữ (không nói tên trong chữ); `version` giữ.
 > [CẦN KIỂM] Voi châu Phi có tai to, da gần như trơn, giúp toả nhiệt ở xứ nóng. Nguồn (chưa mở): San Diego Zoo Wildlife Alliance, "African elephant"; Smithsonian's National Zoo, "Elephants".
 
 #### option q4_fur
@@ -636,8 +646,8 @@ image.alt.vi: Đầu voi ma mút với cái tai nhỏ có lông
 
 #### option q4_big_ears
 correct: false
-feedback.en: Big, flapping ears let heat escape. They help elephants cool down in hot places.
-feedback.vi: Tai to vỗ vỗ làm nhiệt thoát ra. Nó giúp voi mát hơn ở nơi nóng.
+feedback.en: Big ears lose more heat. Mammoths had small ears to lose less.
+feedback.vi: Tai to mất nhiều nhiệt hơn. Voi ma mút có tai nhỏ để mất ít nhiệt hơn.
 label.en: Big, flapping ears
 label.vi: Tai to, vỗ vỗ
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: đầu một con voi châu Phi xám với đôi tai rất to xoè rộng, nền đồng cỏ khô. Không mũi tên, không chữ.
@@ -646,8 +656,8 @@ image.alt.vi: Voi châu Phi có đôi tai rất to
 
 #### option q4_bare_skin
 correct: false
-feedback.en: Almost bare skin lets warmth escape. It suits a hot place, not an icy one.
-feedback.vi: Da gần như trơn làm hơi ấm thoát ra. Nó hợp với nơi nóng, không hợp nơi băng giá.
+feedback.en: Bare skin does not keep warmth in. Mammoths had thick fur instead.
+feedback.vi: Da trơn không giữ được hơi ấm. Voi ma mút có bộ lông dày thay vào đó.
 label.en: Almost bare skin
 label.vi: Da gần như trơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: cận cảnh da xám nhăn của voi châu Phi, gần như không có lông. Không mũi tên, không chữ.
@@ -664,13 +674,13 @@ prompt.vi: Một thung lũng nay không có băng, nhưng có đá bị cào xư
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang nền kem: một thung lũng rộng hai vách dốc, đáy phẳng có cỏ xanh và dòng suối nhỏ; trên một tảng đá xám ở đáy có những vệt xước thẳng song song. Không băng, không người, không mũi tên, không chữ.
 image.alt.en: A green valley with scratched grey rocks
 image.alt.vi: Thung lũng xanh có tảng đá xám bị cào xước
-hint.en: Think about what could move across rock and scrape it.
-hint.vi: Em nghĩ xem thứ gì có thể trượt qua mặt đá và cào xước nó.
+hint.en: Think about what could leave long scratches in a hard rock.
+hint.vi: Em nghĩ xem thứ gì có thể để lại vệt xước dài trên đá cứng.
 explanation_correct.en: Yes. Moving ice scraped the rocks and carved the valley into a U shape.
 explanation_correct.vi: Đúng rồi. Băng trôi đã cào xước đá và tạc thung lũng thành hình chữ U.
 explanation_wrong.en: The answer is that ice once filled this valley. Moving ice leaves these marks.
 explanation_wrong.vi: Đáp án là băng từng lấp đầy thung lũng này. Băng trôi để lại những dấu ấy.
-> DOK 3 "dùng bằng chứng để suy": bé đọc dấu vết (đoạn năm) ở một thung lũng nay không còn băng. Câu hỏi hai câu, mười bốn và bốn từ. Bốn lựa chọn giấy cắt khung tròn nền kem cùng thung lũng, mỗi hình một "câu chuyện". Hình câu hỏi app ẩn.
+> dựa trên đoạn 5 ("Moving ice scratched rocks and carved wide, U-shaped valleys"). DOK 3 "dùng bằng chứng để suy": bé đọc dấu vết ở một thung lũng nay không còn băng. Câu hỏi hai câu, mười bốn và bốn từ. Bốn lựa chọn giấy cắt khung tròn nền kem cùng thung lũng, mỗi hình một "câu chuyện". Hình câu hỏi app ẩn. SK-151: `feedback` hai lựa chọn sai bỏ "chữ V", "vật rất nặng" (ngoài đoạn); `version` giữ (cùng hỏi, cùng đáp án). "Ice" ở đáp án đúng và `explanation` dùng "moving ice" của đoạn năm.
 > [CẦN KIỂM] Sông thường tạc thung lũng hẹp hình chữ V; sông băng tạc thung lũng chữ U và để lại vết xước (striation) trên đá gốc. Nguồn (chưa mở): USGS, "Glacial landforms"; National Park Service, "Glacial Landforms".
 
 #### option q5_ice
@@ -683,8 +693,8 @@ image.alt.vi: Cùng thung lũng, lấp đầy băng trắng
 
 #### option q5_river
 correct: false
-feedback.en: A river cuts a narrow V shape, and it takes far longer than a year.
-feedback.vi: Sông tạc ra hình chữ V hẹp, và phải mất lâu hơn một năm rất nhiều.
+feedback.en: Moving ice carved the wide valley long ago. A river did not.
+feedback.vi: Băng trôi đã tạc thung lũng rộng từ rất lâu. Một con sông thì không.
 label.en: A river made it last year
 label.vi: Một con sông tạo ra năm ngoái
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn, cùng thung lũng: một con sông nâu đục chảy xiết giữa lòng thung lũng. Không mũi tên, không chữ.
@@ -703,10 +713,10 @@ image.alt.vi: Cùng thung lũng, có hai voi ma mút gặm cỏ
 
 #### option q5_always
 correct: false
-feedback.en: Scratches on rock show that something heavy once moved across it.
-feedback.vi: Vết xước trên đá cho thấy từng có vật rất nặng trượt qua.
-label.en: It has always looked like this
-label.vi: Nó luôn trông như vậy
+feedback.en: Moving ice scratched these rocks, so the valley has changed.
+feedback.vi: Băng trôi đã cào xước những tảng đá này, nên thung lũng đã đổi khác.
+label.en: It has looked the same for ages
+label.vi: Nó giữ nguyên dáng đó từ rất lâu
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: cùng thung lũng y như hình câu hỏi, cỏ xanh, không thêm gì. Không mũi tên, không chữ.
 image.alt.en: The same green valley, just as it is
 image.alt.vi: Cùng thung lũng xanh, như hiện nay
@@ -734,13 +744,13 @@ image.alt.en: A huge field of cracked glacier ice
 image.alt.vi: Cánh đồng băng nứt nẻ mênh mông
 hint.en: Think about where the mammoths found grass to eat.
 hint.vi: Em nghĩ xem voi ma mút tìm cỏ ăn ở đâu.
-explanation_correct.en: In an ice age, ice covers cold lands and high mountains. Warmer lands stay free of ice.
-explanation_correct.vi: Thời băng hà, băng phủ vùng lạnh và núi cao. Những vùng ấm hơn vẫn không có băng.
-explanation_wrong.en: Na is not right. Mammoths grazed on grasslands that had no ice sheets.
-explanation_wrong.vi: Na chưa đúng. Voi ma mút gặm cỏ trên những đồng cỏ không có băng phủ.
-feedback_true.en: Herds of mammoths grazed on open grasslands, so much of the land had no ice.
-feedback_true.vi: Từng đàn voi ma mút gặm cỏ trên đồng cỏ, nên nhiều vùng đất không có băng.
-> DOK 3: bắt lỗi lời Na bằng bằng chứng của đoạn ba, bốn (đồng cỏ, con vật gặm cỏ). `explanation_correct` đứng một mình (thẻ ôn), hai câu mười một và bảy từ. Lời Na mười từ.
+explanation_correct.en: In an ice age, thick ice covers the cold lands. Warm lands stay free of ice.
+explanation_correct.vi: Thời băng hà, băng dày phủ những vùng đất lạnh. Những vùng đất ấm vẫn không có băng.
+explanation_wrong.en: Na is not right. Mammoths ate grass on plains far from the ice.
+explanation_wrong.vi: Na chưa đúng. Voi ma mút ăn cỏ trên đồng bằng xa chỗ có băng.
+feedback_true.en: Herds of mammoths ate grass far from the ice, so not all land was frozen.
+feedback_true.vi: Từng đàn voi ma mút ăn cỏ xa chỗ có băng, nên không phải đất nào cũng đóng băng.
+> dựa trên đoạn 1, 4 (đoạn một: "Warm lands stayed free of it"; đoạn bốn: "Herds ate grass on cold plains, far from the ice"). DOK 3: bắt lỗi lời Na bằng bằng chứng đồng cỏ xa băng. `explanation_correct` đứng một mình (thẻ ôn) và khớp `correction` mới ở `_topic.md`, hai câu mười hai và bảy từ. Lời Na mười từ. SK-151: bỏ "ice sheets", "high mountains" (ngoài đoạn); `version` giữ (cùng hỏi, cùng đáp án).
 > [CẦN KIỂM] Thời lạnh nhất, băng phủ khoảng một phần tư diện tích đất liền (nay khoảng một phần mười); vùng nhiệt đới vẫn không có băng phủ, chỉ lạnh và khô hơn. Nguồn (chưa mở): NSIDC, "Quick facts on ice sheets"; NOAA NCEI, "Glacial-Interglacial Cycles". Ý sai "Trái Đất quả cầu tuyết" (hàng trăm triệu năm trước) khác thời kỳ băng hà gần đây; bài không nhắc.
 
 ## Câu hỏi mở
@@ -757,13 +767,13 @@ prompt.vi: Vì sao voi ma mút đi bộ tới được những nơi nay là đ�
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 5:2 nền kem: một hòn đảo xanh giữa biển, bờ đất liền ở xa; trên đảo có một con voi ma mút nhỏ đứng (gợi "làm sao nó đến được đây?"). Không bản đồ, không đảo thật, không mũi tên, không chữ.
 image.alt.en: A mammoth standing on an island in the sea
 image.alt.vi: Voi ma mút đứng trên một hòn đảo giữa biển
-hints.1.en: Think about where the water for the ice sheets came from.
-hints.1.vi: Em nghĩ xem nước làm nên băng phủ lấy từ đâu ra.
+hints.1.en: Think about where the water for the thick ice came from.
+hints.1.vi: Em nghĩ xem nước làm nên lớp băng dày ấy lấy từ đâu ra.
 hints.2.en: Think about what appears when the sea drops.
 hints.2.vi: Em nghĩ xem khi biển hạ thì cái gì lộ ra.
-sample.en: In the ice age, lots of water was frozen on land. So the sea level dropped. Land bridges joined many islands to the mainland, and mammoths walked across.
-sample.vi: Thời băng hà, rất nhiều nước đóng băng trên đất liền. Vì vậy mực nước biển hạ xuống. Cầu đất nối nhiều hòn đảo với đất liền, và voi ma mút đi bộ sang.
-> Câu hỏi mười từ; câu mẫu hai mươi tám từ (giới hạn bốn mươi), câu dài nhất mười hai từ. Gợi ý hai trùng ý `hint` q2 không trùng chữ.
+sample.en: In the ice age, lots of water was frozen on land. So the sea level dropped. Land bridges joined lands that the sea splits today, and mammoths walked across.
+sample.vi: Thời băng hà, rất nhiều nước đóng băng trên đất liền. Vì vậy mực nước biển hạ xuống. Cầu đất nối những vùng đất mà ngày nay biển ngăn cách, và voi ma mút đi bộ sang.
+> dựa trên đoạn 2, 4 (băng lấy nước từ biển, đất khô nối hai bờ, đàn đi bộ qua cầu đất). Câu hỏi mười từ; câu mẫu hai mươi tám từ (giới hạn bốn mươi), câu dài nhất mười hai từ. Gợi ý hai trùng ý `hint` q2 không trùng chữ. SK-151: câu mẫu giữ nguyên chữ (từ "islands", "mainland" là từ thường).
 > [CẦN KIỂM] Ví dụ thật: voi ma mút tới đảo Wrangel khi đảo còn nối với Siberia; nước biển dâng thì đảo tách ra. Nguồn như `fact` đoạn ba.
 
 #### point open_frozen
@@ -778,30 +788,18 @@ text.vi: Cầu đất nối các đảo
 
 ## Từ vựng
 
-> Bốn từ core (ice age, ice sheet, sea level, land bridge) và một từ `extra` (tusk). Cả năm in đậm một lần ở phần Đọc: `**ice age**`, `**ice sheets**` (đoạn một), `**sea level**`, `**land bridges**` (đoạn hai), `**tusks**` (đoạn ba). `mammoth` (Discoverer *Khủng long*), `glacier` (Discoverer *Nước đổi dạng*), `climate` (Scientist *Khí hậu*) không lặp.
+> SK-151: ba từ core (ice age, sea level, land bridge), không `extra`. In đậm một lần ở phần Đọc: `**ice age**` (đoạn một), `**sea level**`, `**land bridge**` (đoạn hai). Bỏ `ice_sheet` và `tusk` (id `c7ef712a-…`, `a045baed-…` bỏ có lý do K14 ≤ 4; designer gỡ ảnh `q3_tusk`, thẻ từ `tusk`/`ice_sheet`, grep `same_as`). `mammoth` (tên bài), `climate` (Scientist *Khí hậu*) dùng không in đậm.
 
 ### ice_age
 id: d01e8210-ce6a-4e52-8153-5e2821724033
 tier: core
 term.en: ice age
 term.vi: thời kỳ băng hà
-example.en: In the last ice age, ice covered much of northern Europe.
-example.vi: Trong lần băng hà gần nhất, băng phủ phần lớn miền bắc châu Âu.
+example.en: In an ice age, thick ice covers the cold lands.
+example.vi: Trong thời kỳ băng hà, băng dày phủ những vùng đất lạnh.
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: Mammoths, a woolly rhino and giant deer on cold grassland
 image.alt.vi: Voi ma mút, tê giác lông dài và hươu khổng lồ trên đồng cỏ lạnh
-
-### ice_sheet
-id: c7ef712a-d9ed-4a36-ad5a-33ecd8c5e8d5
-tier: core
-term.en: ice sheet
-term.vi: lớp băng phủ (băng lục địa)
-example.en: An ice sheet still covers most of Greenland today.
-example.vi: Ngày nay một lớp băng phủ vẫn che gần hết Greenland.
-image.brief: Dùng lại hình `read_p1`.
-image.alt.en: A vast white ice sheet stretching to the horizon
-image.alt.vi: Lớp băng phủ trắng trải tới tận chân trời
-> [CẦN KIỂM] Greenland và Nam Cực là hai lớp băng phủ còn lại ngày nay. Nguồn: NSIDC, "Ice sheets". Tên VI [CẦN KIỂM thuật ngữ]: "lớp băng phủ", "băng lục địa"; bài dùng "lớp băng phủ", "băng phủ".
 
 ### sea_level
 id: fe9f1222-bc49-4111-92ea-efdfa78f2912
@@ -820,24 +818,24 @@ id: a7ea1f4b-7eeb-44f0-8246-8c2279754166
 tier: core
 term.en: land bridge
 term.vi: cầu đất
-example.en: Mammoths crossed a land bridge from Asia to North America.
-example.vi: Voi ma mút đi qua một cầu đất từ châu Á sang Bắc Mỹ.
+example.en: Mammoths walked over a land bridge to a new land.
+example.vi: Voi ma mút đi bộ qua một cầu đất tới vùng đất mới.
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: One coast twice: sea high, then sea low with land
 image.alt.vi: Cùng một bờ biển: biển cao, rồi biển thấp lộ đất
 > [CẦN KIỂM] Voi ma mút lông xoăn từ châu Á sang Bắc Mỹ qua cầu đất Bering. Nguồn: National Park Service, "Bering Land Bridge". Tên VI "cầu đất" [CẦN KIỂM thuật ngữ] (có sách gọi "cầu lục địa").
 
-### tusk
-id: a045baed-12a4-477f-a138-430638d1a5e1
+### climate
+id: 173aad8f-9912-44fe-9ef7-066f0e71a4bf
 tier: extra
-term.en: tusk
-term.vi: ngà
-example.en: A mammoth's tusk could be longer than a car.
-example.vi: Ngà voi ma mút có thể dài hơn một chiếc ô tô.
-image.brief: Dùng lại hình `q3_tusk`.
-image.alt.en: One long, curved mammoth tusk
-image.alt.vi: Một chiếc ngà voi ma mút dài, cong
-> [CẦN KIỂM] Ngà voi ma mút lông xoăn dài tới khoảng bốn mét. Nguồn: Natural History Museum (London), "Woolly mammoth".
+term.en: climate
+term.vi: khí hậu
+example.en: In an ice age, the climate was much colder.
+example.vi: Trong thời kỳ băng hà, khí hậu lạnh hơn nhiều.
+image.brief: Dùng lại hình `read_p1`.
+image.alt.en: White ice stretching away to the horizon
+image.alt.vi: Lớp băng phủ trắng trải tới tận chân trời
+> SK-151 vòng 2 (09/12): khối thứ tư theo yêu cầu schema. `climate` đã dạy ở Scientist *Khí hậu trên Trái Đất* bài 1, không in đậm ở phần Đọc, không tính K14. `same_as` `learn.read.read_p1` → designer/dev thêm `vocab.climate` vào `thoi-ky-bang-ha.json`. Ví dụ chỉ nói thời băng hà, không nói khí hậu ngày nay.
 
 ## Thưởng
 
@@ -857,6 +855,8 @@ image.alt.vi: Glyptodon mai tròn có hoa văn trên đồng cỏ
 > [CẦN KIỂM] *Glyptodon* sống ở Nam Mỹ trong các thời kỳ băng hà, dài khoảng ba mét, mai cao khoảng một mét rưỡi; họ hàng của tatu (armadillo), không phải tê tê, không phải rùa. Nguồn (chưa mở): Natural History Museum (London), "Glyptodon"; Florida Museum of Natural History, "Glyptodonts". Tên VI: chưa có tên phổ biến; "tatu khổng lồ Glyptodon" là đề xuất (không gọi "tê tê": khác họ) [CẦN KIỂM thuật ngữ]. Thẻ cho G5 (Nam Mỹ). Bộ thẻ `earth_history` là đề xuất, chờ người A chốt khoá và tên bộ.
 
 ## Ghi chú cho hoạ sĩ
+
+- **SK-151 (09/12, → designer):** chữ đổi, ảnh đoạn giữ. **Ảnh mới một:** thẻ q3 `q3_grassland` (giấy cắt vuông 1:1 đồng cỏ, thay `q3_tusk`). **Ảnh gỡ:** `q3_tusk`, thẻ từ `ice_sheet` (dùng `read_p1`), thẻ từ `tusk`; grep `same_as` chéo bài trước khi gỡ. Hình `read_p1` vẫn dùng ở q1 (hiện); hình `read_p4` (tê giác, hươu) khớp chữ đoạn bốn mới; hai ảnh w2 `w2_iceberg` đổi nhãn "Ice floating at sea", ảnh giữ. Bảng đếm chỗ dùng ảnh bên dưới cũ ở hàng `q3_tusk`, `read_p1` (từ `ice_sheet` bỏ → còn 2 chỗ).
 
 - **Ảnh thật mới:** `read_p1` (băng phủ Greenland có vài hồ nước tan nhỏ), `read_p3` (mô hình voi ma mút ở bảo tàng Anthropos kèm voi con, khác ảnh của Discoverer), `read_p5` (Glen Coe, chụp từ đáy thung lũng), bốn lựa chọn w2 và hình câu w2 (sông băng, hồ núi, núi băng trôi, tuyết rơi trong rừng; núi tuyết), `q6` (mặt sông băng Greenland nứt nẻ, khác `read_p1`).
 - **Khung (theo hình thật, designer 2 05/12):** mọi ô `read_paragraph` là 3:2, không phải dọc 0,8; đoạn hai là hai khung rời ngang hàng, đọc trái sang phải. Thẻ `bank` q3 vuông 1:1. Không CC BY-SA, không ảnh AI, không rawpixel; không người, không tay, không chữ.
@@ -888,10 +888,11 @@ image.alt.vi: Glyptodon mai tròn có hoa văn trên đồng cỏ
 
 ## Ghi chú cho dev
 
-- **Block và format:** Khởi động `true_false` (w1 ôn `khung-long/khung-long-la-gi`), `single_choice` (w2 ôn `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`), `true_false` (w3 ôn `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`). Đọc: `read_passage` (năm đoạn, `stop.after: 1`, ba `think`, một `fact` ở đoạn ba, năm từ in đậm: `**ice age**`, `**ice sheets**`, `**sea level**`, `**land bridges**`, `**tusks**`), `word_list` (bốn core). Chơi: `arrange_board` `row` (sáu ô, không ô mốc). Thí nghiệm: `home_experiment` (năm đồ dùng, ba Dự đoán, năm bước, ba Quan sát). Quiz: `true_false` ×2 (q6 lời Na), `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, hai đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `glyptodon` (`common`, bộ `earth_history`, chờ A chốt).
+- **Block và format:** Khởi động `true_false` (w1 ôn `khung-long/khung-long-la-gi`), `single_choice` (w2 ôn `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`), `true_false` (w3 ôn `khi-hau-tren-trai-dat/thoi-tiet-va-khi-hau`). Đọc: `read_passage` (năm đoạn, `stop.after: 1`, ba `think`, một `fact` ở đoạn ba, ba từ in đậm: `**ice age**`, `**sea level**`, `**land bridge**` (SK-151: bỏ `ice sheet`, `tusk`), `word_list` (ba core). Chơi: `arrange_board` `row` (sáu ô, không ô mốc). Thí nghiệm: `home_experiment` (năm đồ dùng, ba Dự đoán, năm bước, ba Quan sát). Quiz: `true_false` ×2 (q6 lời Na), `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, hai đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `glyptodon` (`common`, bộ `earth_history`, chờ A chốt).
 - **Lộ trình:** khối `05-thoi-ky-bang-ha` ở `_topic.md` nên là `thinking_tool: causal_chain`, `play: arrange_board/row`, `q5: single_choice`, `q6: true_false`, `tier: 2`; đề xuất ở ticket cho người A.
 - **Tham chiếu:** `misconception: ice_age_whole_earth_frozen` (q6) → `_topic.md` (B đã thêm cuối mục Misconceptions).
 - **Đồ dùng:** năm món (cảnh báo khi hơn bốn), lý do ở dòng `>` dưới `## Thí nghiệm`. `glass_jar` có chữ "plastic" · "nhựa" theo `material_label_requires`.
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 41 · 52 · 45 · 38 · 42 = 218; câu Dừng lại nghĩ mười bốn; câu hỏi mở mười; câu mẫu hai mươi tám; `fact` mười lăm và mười. Câu EN dài nhất mười lăm (`fact`, `feedback_false` q1 mười lăm); còn lại tối đa mười bốn.
+- **SK-151 (09/12):** số từ và ký tự đoạn bên dưới là số cũ, máy đếm lại sau khi viết lại (mỗi đoạn EN ≤ 245 ký tự, mỗi câu ≤ 12 từ theo ý định). Các dòng `[CẦN KIỂM]` dưới đoạn một, bốn còn nhắc số/sinh vật cũ (sư tử hang, tranh hang): giữ làm nguồn, chỉ có hiệu lực với chữ còn trong bài.
+- **Số từ cũ (đếm tay, máy đếm lại):** năm đoạn 41 · 52 · 45 · 38 · 42 = 218; câu Dừng lại nghĩ mười bốn; câu hỏi mở mười; câu mẫu hai mươi tám; `fact` mười lăm và mười. Câu EN dài nhất mười lăm (`fact`, `feedback_false` q1 mười lăm); còn lại tối đa mười bốn.
 - **Giọng đọc:** VI không chữ số; nghe thử "voi ma mút lông xoăn", "Ca-na-đa", "ki-lô-mét", "hình chữ U", "Glyptodon", "Ai Cập". EN nghe thử "woolly mammoths", "U-shaped", "Glyptodon", "Arctic".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** ice sheet, kilometres, sea level, land bridge, woolly, mammoth, tusk, herd, rhino, deer, valley, U-shaped, climate, continent, glacier, iceberg, shaggy, Glyptodon, pyramids, Arctic.

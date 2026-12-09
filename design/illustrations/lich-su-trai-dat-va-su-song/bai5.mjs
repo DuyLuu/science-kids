@@ -373,14 +373,21 @@ function bankIceAge() {
   s += gD(pD(blob(front), F.snowDeep), "paperE") + gD(pD(blob(front.map(([a, b]) => [a, b + 6])), F.snow), "paperCut");
   return card(W, H, s);
 }
-function bankTusk() {
+function bankGrassland() {
+  // SK-151: thẻ q3 `q3_grassland` (thay q3_tusk): đồng cỏ rộng, vài cụm cỏ vàng, trời nhạt, không con vật, không tuyết
   const { W, H } = SQ;
-  let s = rect(-5, -5, W + 10, H + 10, "#D9C29A");
-  s += gD(pD(tornBand(-20, W + 20, H * 0.3, H + 20, 6, 4), "#C9AE80"), "paperFlat");
-  const c = F.mammoth;
-  const tk = `M${W * 0.12} ${H * 0.7} C${W * 0.3} ${H * 0.86} ${W * 0.72} ${H * 0.84} ${W * 0.86} ${H * 0.4} C${W * 0.88} ${H * 0.34} ${W * 0.84} ${H * 0.3} ${W * 0.8} ${H * 0.36} C${W * 0.7} ${H * 0.7} ${W * 0.36} ${H * 0.72} ${W * 0.16} ${H * 0.58} Z`;
-  s += gD(pD(tk, c.tuskDeep), "paperE") + gD(`<g transform="translate(-3 -5)">${pD(tk, c.tusk)}</g>`, "paperCut");
-  s += gD(pD(`M${W * 0.22} ${H * 0.66} C${W * 0.4} ${H * 0.74} ${W * 0.64} ${H * 0.72} ${W * 0.78} ${H * 0.48} L${W * 0.8} ${H * 0.5} C${W * 0.66} ${H * 0.76} ${W * 0.4} ${H * 0.78} ${W * 0.22} ${H * 0.69} Z`, "#FFFFFF", ' opacity="0.6"'), "paperCut");
+  let s = steppe(W, H, { gy: H * 0.5, ice: false, snow: 0, sky: F.skyCold, seed: 8 });
+  const rand = rng(31);
+  const tuft = (x, y, h, col) => {
+    let b = "";
+    for (let i = 0; i < 7; i++) {
+      const dx = (i - 3) * h * 0.09, lean = (i - 3) * h * 0.07 + (rand() - 0.5) * h * 0.1, hh = h * (0.7 + rand() * 0.3);
+      b += poly([[x + dx - 5, y], [x + dx + lean, y - hh], [x + dx + 5, y]]);
+    }
+    return gD(pD(b, col), "paperCut");
+  };
+  const spots = [[0.2, 0.6, 0.16], [0.52, 0.56, 0.12], [0.8, 0.62, 0.15], [0.34, 0.76, 0.2], [0.7, 0.82, 0.22], [0.12, 0.9, 0.18], [0.9, 0.94, 0.16]];
+  for (const [kx, ky, kh] of spots) s += tuft(W * kx, H * ky, H * kh * 1.15, ky > 0.7 ? "#B9962E" : "#CDAE48");
   return card(W, H, s);
 }
 function q4() {
@@ -480,7 +487,7 @@ await run([
   [N("q3.q3_sea_level"), bankSeaLevel],
   [N("q3.q3_land_bridge"), bankLandBridge],
   [N("q3.q3_ice_age"), bankIceAge],
-  [N("q3.q3_tusk"), bankTusk],
+  [N("q3.q3_grassland"), bankGrassland],
   [N("q4"), q4],
   ...["fur", "small_ears", "big_ears", "bare_skin"].map((k) => [N(`q4.q4_${k}`), () => q4opt(k)]),
   [N("q5"), q5],

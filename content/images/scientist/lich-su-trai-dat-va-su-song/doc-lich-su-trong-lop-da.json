@@ -284,51 +284,35 @@
         "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_trilobites.jpg",
         "method": "drawn"
       },
-      "title": "Two segmented sea animals crawling on sand",
+      "title": "A segmented sea animal fossil in blue-grey rock",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
     },
-    "q2.q2_ammonites": {
+    "q2.q2_dinosaurs": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_ammonites.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_dinosaurs.jpg",
         "method": "drawn"
       },
-      "title": "Two swimming animals with coiled shells",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+      "title": "Dinosaur bones in reddish rock",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
     },
-    "q2.q2_jellyfish": {
+    "q2.q2_mammals": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_jellyfish.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_mammals.jpg",
         "method": "drawn"
       },
-      "title": "Two see-through jellyfish drifting",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+      "title": "A small mammal jaw in pale rock",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
     },
-    "q2.q2_sponges": {
+    "q2.q2_fossils": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_sponges.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q2.q2_fossils.jpg",
         "method": "drawn"
       },
-      "title": "Two orange sponges on the seabed",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+      "title": "Three small fossils on grey rock",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
     },
     "q3": {
       "same_as": "learn.read.read_p3"
-    },
-    "q3.q3_fish_first": {
-      "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q3.q3_fish_first.jpg",
-        "method": "drawn"
-      },
-      "title": "Cliff layers with the low fish fossil lit up",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
-    },
-    "q3.q3_fern_first": {
-      "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q3.q3_fern_first.jpg",
-        "method": "drawn"
-      },
-      "title": "Cliff layers with the high fern fossil lit up",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
     },
     "q3.q3_same": {
       "own": {
@@ -345,6 +329,22 @@
       },
       "title": "Cliff layers hidden behind white mist",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q3.q3_trilobites_first": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q3.q3_trilobites_first.jpg",
+        "method": "drawn"
+      },
+      "title": "Cliff layers with the low trilobite fossil lit up",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+    },
+    "q3.q3_mammals_first": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q3.q3_mammals_first.jpg",
+        "method": "drawn"
+      },
+      "title": "Cliff layers with the high mammal jaw lit up",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
     },
     "q4": {
       "same_as": "learn.read.read_p5"
@@ -365,13 +365,13 @@
       "title": "Three fossils stacked in rock, low to high",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
     },
-    "q4.q4_gone": {
+    "q4.q4_older": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q4.q4_gone.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da.q4.q4_older.jpg",
         "method": "drawn"
       },
-      "title": "A dinosaur fossil under a meadow of deer",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
+      "title": "Two rock bands: a shell below, a bone above",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs."
     },
     "q4.q4_sound": {
       "own": {
@@ -457,16 +457,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC0 1.0."
     },
-    "vocab.ammonite": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "a4d2213d-d89c-4c43-95f4-4d7b6f52597e",
-      "source_url": "https://www.flickr.com/photos/16176711@N02/52286881071",
-      "file_url": "https://live.staticflickr.com/65535/52286881071_ebe5d2703d_b.jpg",
-      "title": "Ammonite",
-      "author": "conall..",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "SK-108 (designer 1, 05/12): đã mở trang gốc, kiểm góc ảnh không chữ, không watermark; CC BY 2.0."
+    "vocab.fossil": {
+      "same_as": "vocab.fossil",
+      "lesson": "trai-dat-chuyen-dong/cac-mang-troi-cham"
     },
     "vocab.fossil_record": {
       "same_as": "learn.read.read_p4"

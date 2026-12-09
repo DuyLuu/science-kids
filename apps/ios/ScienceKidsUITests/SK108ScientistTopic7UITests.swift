@@ -12,6 +12,27 @@ import XCTest
 ///   whole experiment, the quiz, the open question, Tổng kết.
 /// - `testLesson7CapstoneAxisToReward`: lesson 7 (capstone, `axis` board, no experiment) to Thưởng.
 ///
+/// SK-151 (09/12): the topic rewritten to the K1–K16 rubric (SK-125 lô 7). The tests read every
+/// key, answer and card from the pack, so the changed keys need no change here (lesson 1 q2
+/// `q2_crash`, q4 `q4_iron`, `q4_moon`; lesson 2 q2 `q2_cells`, `q2_mats`, `q2_sponges`, q4
+/// `q4_trees`, q5 `q5_sponges`, word `cell`; lesson 3 q2, q3, q4 new choices, word `fossil` for
+/// `ammonite`; lesson 4 q5 `q5_big`, `q5_plant`; lesson 5 q3 `q3_grassland`, word `climate` for
+/// `ice_sheet`, `tusk`; lesson 6 Chơi card `arrange_shaped_stone` for `arrange_hand_axe`, q1, q2,
+/// q5 new choices, words `skull`, `fossil`; lesson 7 q3 `q3_layers`, q5 `q5_group`, word
+/// `species`). The two experiments (lessons 3 and 5; lesson 5 still the same five materials on a
+/// `row` board) and lesson 7's `axis` board are kept, so the three tests above hold as they are.
+///
+/// - `testLesson6RewrittenStackToReward`: lesson 6 *Con người xuất hiện* (the lesson that moved
+///   most: new Chơi card on the `stack` over a cave-floor background, quiz q1, q2, q5 with new
+///   choices, two new words) from Khởi động to Thưởng, Tổng kết read against the pack
+///   (`checkRecap`: one card per key point with its words, the new words and no word the rewrite
+///   left, the objective).
+/// - `testEveryParagraphWithVIFits`: SK-129 on the device for this topic: every paragraph of the
+///   7 lessons with the VI subtitle on (35), one `SK102 fit` line each, then a summary tightest
+///   first (`sk151-fit-summary`); fails for a paragraph that needs a scroll at the default text
+///   size (the card must end above the bottom row). `TEST_RUNNER_SK_FIT_LESSONS` narrows it
+///   (`PackPlay.expectEveryParagraphFits`).
+///
 /// Every lesson decodes: `ContentPackTests` (SKKit) opens the whole pack. Lessons, answers and keys
 /// are read from the pack (`Pack`), never written here. Helpers: `PackPlay`
 /// (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
@@ -53,6 +74,25 @@ final class SK108ScientistTopic7UITests: XCTestCase {
         XCTAssertEqual(lesson.playLayout, "axis", "lesson 7 plays an axis board")
         XCTAssertFalse(lesson.arrangePlaces.isEmpty, "lesson 7 has free places on the board")
         PackPlay.scientistToReward(lesson, test: self, shotPrefix: "sk108-l7")
+    }
+
+    // MARK: - SK-151
+
+    func testLesson6RewrittenStackToReward() throws {
+        let lesson = try lesson(6)
+        XCTAssertFalse(lesson.hasExperiment)
+        XCTAssertEqual(lesson.playLayout, "stack", "lesson 6 plays a stack board")
+        XCTAssertNotNil((lesson.raw["play"] as? [String: Any])?["background_image"], "lesson 6: the stack has a background picture")
+        XCTAssertFalse(lesson.arrangePlaces.isEmpty, "lesson 6 has free places on the board")
+        XCTAssertFalse(lesson.words.isEmpty, "lesson 6 has new words")
+        XCTAssertEqual(lesson.paragraphCount, 5, "lesson 6 reads five paragraphs")
+        PackPlay.scientistToReward(lesson, test: self, shotPrefix: "sk151-l6", checkRecap: true)
+    }
+
+    func testEveryParagraphWithVIFits() throws {
+        let paragraphs = pack.lessons(ofTopic: Self.topicKey).map { $0.lesson.paragraphCount }
+        XCTAssertEqual(paragraphs, Array(repeating: 5, count: 7), "five paragraphs in each of the 7 lessons (35)")
+        PackPlay.expectEveryParagraphFits(pack, defaultTopic: Self.topicKey, test: self, shotPrefix: "sk151-fit")
     }
 
     private func lesson(_ number: Int) throws -> Pack.Lesson {

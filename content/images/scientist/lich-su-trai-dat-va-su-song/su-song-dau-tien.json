@@ -206,29 +206,29 @@
       "title": "Layered rock mounds rising from shallow water",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
     },
-    "q2.q2_volcanoes": {
+    "q2.q2_mats": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_volcanoes.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_mats.jpg",
         "method": "drawn"
       },
-      "title": "Two volcanoes rising out of the sea",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+      "title": "A thin green mat on a sandy seabed",
+      "note": "SK-151 (designer A, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
     },
-    "q2.q2_crystals": {
+    "q2.q2_cells": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_crystals.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_cells.jpg",
         "method": "drawn"
       },
-      "title": "Pointed purple crystals on a rock",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+      "title": "A few tiny round cells floating in water",
+      "note": "SK-151 (designer A, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
     },
-    "q2.q2_icebergs": {
+    "q2.q2_sponges": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_icebergs.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q2.q2_sponges.jpg",
         "method": "drawn"
       },
-      "title": "Two white icebergs floating in the sea",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+      "title": "Two soft orange tube sponges",
+      "note": "SK-151 (designer A, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
     },
     "q3": {
       "same_as": "learn.read.read_p1"
@@ -244,13 +244,13 @@
       "title": "A thin green mat in sunny water",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
     },
-    "q4.q4_volcano": {
+    "q4.q4_trees": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q4.q4_volcano.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q4.q4_trees.jpg",
         "method": "drawn"
       },
-      "title": "A small volcano on the seabed puffing dark smoke",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+      "title": "Grass and two trees on a small island",
+      "note": "SK-151 (designer A, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
     },
     "q4.q4_shelled": {
       "own": {
@@ -279,20 +279,20 @@
       "title": "A green mat on a low rock in water",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
     },
+    "q5.q5_sponges": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q5.q5_sponges.jpg",
+        "method": "drawn"
+      },
+      "title": "Two sponges beside a low rock mound",
+      "note": "SK-151 (designer A, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
     "q5.q5_shells": {
       "own": {
         "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q5.q5_shells.jpg",
         "method": "drawn"
       },
       "title": "A shelled animal crawling beside a rock",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
-    },
-    "q5.q5_volcano": {
-      "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/su-song-dau-tien.q5.q5_volcano.jpg",
-        "method": "drawn"
-      },
-      "title": "A small volcano puffing smoke by the water",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
     },
     "q5.q5_no_sea": {
@@ -328,6 +328,10 @@
       },
       "title": "One tiny rod-shaped living thing, magnified",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai2.mjs."
+    },
+    "vocab.cell": {
+      "same_as": "learn.read.read_p4",
+      "lesson": "da-dang-su-song/vi-sinh-vat"
     },
     "vocab.stromatolite": {
       "same_as": "q2.q2_stromatolites"

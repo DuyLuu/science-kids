@@ -24,14 +24,17 @@ vi: Em dùng được các lớp đá và hoá thạch để biết cái nào c�
 > Ranh giới (G4): Discoverer *Khủng long* bài 3 dạy hoá thạch là xương, răng, trứng, dấu chân; Discoverer *Đá và đất* bài 7 dạy xương vỏ bị vùi thành đá, dấu in; Scientist *Trái Đất chuyển động* bài 7 dạy đá trầm tích hình thành từ các lớp (`sedimentary_rock`, `deposition`). Bài này không dạy lại cách hoá thạch hình thành; phần mới là **đọc thứ tự**: lớp dưới thường cổ hơn, hoá thạch cổ như lớp chứa nó, thứ tự hoá thạch giống nhau ở khắp nơi, và trường hợp lớp bị lật (câu q5).
 
 ## Ý chính
-1.en: In layers of rock, the lower layers are usually older.
-1.vi: Trong các lớp đá, lớp nằm dưới thường cổ hơn.
-2.en: Fossils in each layer show what lived at that time.
-2.vi: Hoá thạch trong mỗi lớp cho biết sinh vật nào sống vào thời đó.
-3.en: The same order of fossils appears in rocks all over the world.
-3.vi: Ở khắp thế giới, hoá thạch trong đá xếp theo cùng một thứ tự.
-> Từ cụ thể tới trừu tượng: lớp dưới cổ hơn → hoá thạch mang tuổi của lớp → thứ tự chung trên cả hành tinh. Câu EN mười, mười, mười hai từ.
-> Ghép ý chính với đoạn đọc (đếm tay; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu); ý hai ↔ đoạn ba (trùng nguyên câu đầu); ý ba ↔ đoạn năm (trùng nguyên câu đầu). Câu đầu đoạn một chung "rock", "layer" với ý một (hai từ), ít hơn đoạn hai (năm từ).
+1.en: In layers of rock, the bottom layers are usually older.
+1.vi: Trong các lớp đá, những lớp ở dưới cùng thường cổ hơn.
+2.en: A fossil is as old as the layer it sits in.
+2.vi: Hoá thạch cổ bằng lớp đá chứa nó.
+3.en: In rocks all over the world, fossils usually lie in the same order.
+3.vi: Ở khắp nơi trên thế giới, hoá thạch trong đá thường nằm theo cùng một thứ tự.
+> Từ cụ thể tới trừu tượng: lớp dưới cổ hơn → hoá thạch mang tuổi của lớp → thứ tự chung trên cả hành tinh. Câu EN mười, mười một, mười một từ. Không thuật ngữ mới trong ý chính (K8).
+> Ghép ý chính với câu đầu đoạn (đếm tay; dev chạy `--key-points`): ý một ↔ đoạn hai (câu đầu "Make a cake with layers, and the bottom layer goes in first.": chung layer, bottom = 2; đoạn ba chung layer = 1; đoạn bốn "Each layer keeps its own bones and shells." chung layer = 1); ý hai ↔ đoạn ba ("A footprint in mud is as old as its layer.": chung old, layer = 2; đoạn hai, bốn chung layer = 1); ý ba ↔ đoạn năm ("Faraway shelves can hold the same books in the same order.": chung same, order = 2; đoạn khác 0). Đoạn một, bốn không ghép ý chính. Dev kiểm hoà điểm khi chạy `--key-points`.
+> K1–K16 (SK-151, 09/12): bậc viết lại chữ; trước trượt 8/16 (K1, K3, K4, K5, K8, K10, K14 sát, K16) → sau 0/16; K14 tay = 3 (trilobite, fossil record, dinosaur nếu pm tính từ Discoverer; `bury` là động từ thường, `ammonite` đã bỏ khỏi bài; `fossil`, `layer`, `mammal`, `plates` đã học). Không số năm trong chữ bé đọc (đã bỏ "millions of years" cả đoạn một và q6); `[CẦN KIỂM]` số năm chỉ ở dòng `>`.
+> Vòng 3 (S1, 09/12): sửa K9 (ý chính 3 thêm "usually/thường"; câu đoạn hai "rarely flips" cho khớp), K6 (đoạn hai một mệnh đề), K10 (q2 câu bỏ "crawled/seabed", hint/giải thích dùng "above the deepest layers", "below dinosaur bones"), K11 (q3_nothing bớt tuyệt đối; q4_sound nợ, xem q4), K12 (q4, q5 hint), K13 (q4, q5 explanation_wrong có lý do). Tự chấm lại: 0/16 trượt.
+> Soát K3, K5, K8, K10, K13: K3 ba từ in đậm (bury, trilobites, fossil record) đều đứng sau câu tả; K5 có `> Câu hỏi trục`, câu hỏi dẫn đoạn một, nối So, Then (câu "So", "Moving rock can flip layers"), đoạn năm trả lời trục; K8 ba ý không thuật ngữ; K10 mỗi câu có `> dựa trên`, đã đổi lựa chọn không có trong đoạn (cá, dương xỉ, cúc đá, núi lửa, tiếng kêu giữ có lý do) và thẻ Chơi gò đá/thú/khủng long/bọ ba thuỳ đều có trong đoạn bốn; K13 giải thích dùng lại chiếc bánh nhiều lớp, dấu chân trong bùn.
 
 ## Khởi động
 
@@ -157,10 +160,12 @@ image.alt.vi: Tinh thể thạch anh trong, đầu nhọn trên đá
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười lăm từ EN (đếm tay 05/12: bốn mươi tư, bốn mươi, bốn mươi bảy, bốn mươi, bốn mươi tư), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 225 · 235 · 245 · 245 · 255. VI khoảng 215 · 225 · 245 · 245 · 250. Dưới mức 290 / 270.
-> Mạch: các lớp đá như trang sách, sông biển thả bùn cát từng lớp (nhắc lại) → lớp dưới thường cổ hơn, đọc từ dưới lên → hoá thạch cổ như lớp chứa nó → bọ ba thuỳ ở lớp sâu, cúc đá và khủng long cao hơn, thú gần trên cùng; tất cả là hồ sơ hoá thạch → thứ tự này giống nhau ở khắp thế giới, nên so được lớp đá ở nơi xa.
-> Dừng lại nghĩ sau đoạn hai: vỏ ốc ở thấp, xương ở cao, cái nào cổ hơn; đoạn ba trả lời.
-> Từ in đậm: bury (đoạn ba), trilobites, ammonites, fossil record (đoạn bốn). Không in đậm `fossil`, `sedimentary rock`, `deposition`, `sediment`, `layer`.
+> Câu hỏi trục: How can rocks show which living things came first? · Đá cho thấy sinh vật nào có trước bằng cách nào?
+> Viết lại 09/12 (SK-151). Mỗi câu EN tối đa mười hai từ. Số từ EN đếm tay: 44 · 38 · 39 · 39 · 38 = 198 (dev đo lại). Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 216 · 224 · 180 · 233 · 226. VI khoảng 215 · 200 · 190 · 245 · 244 (đoạn bốn, năm VI ≥ 235 nên EN phải ≤ 235: EN 233 và 226 đạt, sát). Không đoạn nào quá 260.
+> Mạch: em thấy sọc trên vách đá hay bờ sông, mỗi sọc là một lớp, lớp như trang sách → làm bánh nhiều lớp thì lớp dưới làm trước, đá cũng vậy, lớp dưới thường cổ nhất, đá chuyển động có thể lật lớp → dấu chân trong bùn cổ bằng lớp bùn chứa nó, hoá thạch cũng vậy → mỗi lớp giữ xương và vỏ riêng: gò đá sinh vật tí hon ở sâu nhất, rồi bọ ba thuỳ, rồi khủng long, rồi thú → như kệ sách ở xa nhau, hoá thạch ở nơi xa cũng cùng thứ tự, nên xếp được lịch sử Trái Đất.
+> Câu hỏi dẫn: "Have you seen stripes on a cliff or a riverbank?" (đoạn một). Nối: So (đoạn hai, năm), Then/Higher still. Số năm: không có số nào trong đoạn đọc (K16).
+> Dừng lại nghĩ sau đoạn hai: vỏ ốc ở thấp, xương ở cao, cái nào cổ hơn; đoạn ba trả lời ("fossils in lower layers are older than fossils above").
+> Từ in đậm: bury (đoạn ba), trilobites (đoạn bốn), fossil record (đoạn năm). Không in đậm `fossil`, `layer`. Đã bỏ `ammonite` khỏi chữ đoạn và khỏi từ vựng (bảy chữ mới ở đoạn bốn cũ vượt K15, và Quiz không hỏi tên sinh vật như khái niệm). `read_p4`: hình giữ nhưng → designer: lớp dưới cùng vẽ mặt cắt gò đá nhiều lớp (thay lớp trơn), bỏ cúc đá ở lớp bốn.
 > Hình: hai ảnh thật (vách đá nhiều lớp; dùng ở đoạn một) và bốn hình giấy cắt (lắng lớp, hoá thạch trong lớp, vách đá có bốn nhóm hoá thạch, hai vách đá ở hai nơi). Đoạn năm nói ba châu lục, không ví dụ Việt Nam (pm 05/12).
 
 ### read
@@ -172,20 +177,24 @@ stop.question.en: A shell lies low in a cliff, and a bone higher up. Which is ol
 stop.question.vi: Một vỏ ốc nằm thấp trong vách đá, một chiếc xương nằm cao hơn. Cái nào cổ hơn?
 
 #### paragraph read_p1
-text.en: Rock layers are like the pages of a history book. Rivers and seas drop mud and sand, one layer at a time. Over millions of years, the layers press into rock. You can see them as stripes in cliffs and riverbanks.
-text.vi: Các lớp đá giống như những trang của một cuốn sách lịch sử. Sông và biển thả bùn, cát xuống, từng lớp một. Qua hàng triệu năm, các lớp bị ép thành đá. Em thấy chúng như những sọc ngang trên vách đá và bờ sông.
+text.en: Have you seen stripes on a cliff or a riverbank? Each stripe is a layer of rock. Rivers and seas drop mud and sand, one layer at a time. Slowly, the layers press into rock. They are like the pages of a history book.
+text.vi: Em đã thấy những sọc ngang trên vách đá hay bờ sông chưa? Mỗi sọc là một lớp đá. Sông và biển thả bùn, cát xuống, từng lớp một. Dần dần, các lớp bị ép thành đá. Chúng giống những trang của một cuốn sách lịch sử.
 image.brief: [ảnh] Một vách đá trầm tích cao có nhiều lớp nằm ngang rõ, màu be, nâu, đỏ cam xen nhau, chụp ngoài trời ban ngày từ xa vừa (Commons CC0, CC BY, hoặc USGS, NPS phạm vi công cộng); không phải Grand Canyon (đã dùng ở *Trái Đất chuyển động* bài 7). Không người, không đường, không biển chữ, không hàng rào. Từ khoá tìm ảnh (EN): sedimentary rock layers cliff horizontal
 image.alt.en: A cliff with many flat stripes of rock
 image.alt.vi: Vách đá có nhiều sọc đá nằm ngang
-> Bốn mươi tư từ; câu dài nhất mười ba từ (câu hai). So sánh "như trang sách" là so sánh đơn giản, đoạn hai giải thích thẳng.
+> Bốn mươi bốn từ (10 · 7 · 12 · 6 · 9); câu dài nhất mười hai từ. Câu một là câu hỏi dẫn (K5) và cảnh quen (K1). K15: ba câu sự kiện (mỗi sọc là một lớp, sông biển thả bùn cát, lớp bị ép thành đá), hai câu đỡ (câu hỏi, trang sách). Không số: đã bỏ "over millions of years" (K16). Hình đoạn một giữ (vách đá nhiều lớp).
+> dựa trên: q1 (hình), q6 (feedback), w2 (ôn).
 
 #### paragraph read_p2
-text.en: In layers of rock, the lower layers are usually older. Each new layer settles on top of the ones before. So the bottom layer formed first, and the top layer formed last. Scientists read the layers from the bottom up.
-text.vi: Trong các lớp đá, lớp nằm dưới thường cổ hơn. Mỗi lớp mới lắng lên trên những lớp trước. Vì vậy lớp dưới cùng hình thành trước tiên, lớp trên cùng hình thành sau cùng. Các nhà khoa học đọc các lớp đá từ dưới lên.
+text.en: Rock layers are like a cake: the bottom layer goes in first. Each new layer settles on top. So the bottom layer is usually the oldest. Moving rock rarely flips layers upside down.
+text.vi: Các lớp đá giống chiếc bánh nhiều lớp: lớp dưới cùng được làm trước. Mỗi lớp mới lắng lên trên. Vì thế lớp dưới cùng thường cổ nhất. Đá chuyển động hiếm khi lật ngược các lớp.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2: mặt cắt một vùng nước nông, dưới đáy có năm lớp bùn cát màu khác nhau xếp chồng (dưới sẫm, lên trên nhạt dần), một lớp mới mỏng đang lắng xuống trên cùng thành những hạt rơi. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): mud sand settling in layers under water cutaway illustration
 image.alt.en: Mud and sand settling in layers under water
 image.alt.vi: Bùn và cát lắng thành từng lớp dưới nước
-> Bốn mươi từ; câu dài nhất mười hai từ (câu ba). "usually" vì lớp có thể bị lật khi mảng đá xô vào nhau (câu q5).
+> Ba mươi tám từ (12 · 7 · 6 · 8 · 10); câu dài nhất mười hai từ. Câu một là chiếc bánh nhiều lớp (K1, K4); "usually" và câu cuối "Moving rock can flip layers upside down, but not often" là chỗ cho câu q5 (lớp bị lật). K15: ba câu sự kiện (lớp mới lắng lên trên, lớp dưới thường cổ nhất, đá chuyển động có thể lật lớp), hai câu đỡ (bánh nhiều lớp, "pile up the same way"). Câu hai, ba, bốn ghép ý một. Đã bỏ "Scientists read the layers from the bottom up" (gộp vào câu bốn).
+> Vòng 3 (S1): câu cuối "Moving rock rarely flips layers upside down." (bảy từ, một mệnh đề; thay "can flip… but not often"). EN khoảng 182 ký tự, VI khoảng 179.
+> [CẦN KIỂM] So sánh mới: bánh nhiều lớp, lớp dưới cùng làm trước, giống lớp đá chồng lên (đúng ở điểm "lớp sau chồng lên trên lớp trước"; bánh do người làm, đá do bùn cát lắng). "Moving rock can flip layers upside down, but not often": lớp bị uốn gập đảo ngược chỉ ở một số nơi.
+> dựa trên: q1, q3, q5 (đáp án "moving rock flipped the layers"), thí nghiệm (nối).
 > [CẦN KIỂM] Nguyên lý chồng chất (lớp trầm tích chưa bị xáo trộn thì lớp dưới cổ hơn); ngoại lệ khi lớp bị uốn nếp lật ngược. Nguồn (chưa mở): USGS, "Relative dating" hoặc "Geologic time: Relative time scale"; Encyclopaedia Britannica, "Superposition, law of". Chữ cho trẻ không nêu tên nguyên lý (G2: không xoay quanh một người).
 
 #### think read_think_shell
@@ -211,38 +220,42 @@ image.alt.vi: Các lớp vách đá, cả vỏ ốc và xương cùng sáng
 > Câu hỏi mười lăm từ (hai câu, mười và năm); lựa chọn dài nhất bốn từ. Ba hình là kết quả, không chấm; đoạn ba trả lời.
 
 #### paragraph read_p3
-text.en: Fossils in each layer show what lived at that time. When a sea animal died, mud could **bury** it. Its shell or bones turned to rock inside that layer. So a fossil is as old as the layer it sits in. Lower fossils are older than higher ones.
-text.vi: Hoá thạch trong mỗi lớp cho biết sinh vật nào sống vào thời đó. Khi một con vật biển chết, bùn có thể vùi lấp nó. Vỏ hay xương của nó hoá đá ngay trong lớp ấy. Vì vậy hoá thạch cũng cổ như lớp đá chứa nó. Hoá thạch nằm dưới cổ hơn hoá thạch nằm trên.
+text.en: A fossil is as old as the layer it sits in. A footprint in mud is the same. Mud could cover a shell and **bury** it. So fossils in lower layers are older than fossils above.
+text.vi: Hoá thạch cổ bằng lớp đá chứa nó. Dấu chân trong bùn cũng vậy. Bùn có thể phủ lên một chiếc vỏ và vùi lấp nó. Vì thế hoá thạch ở lớp thấp cổ hơn hoá thạch ở phía trên.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2: mặt cắt năm lớp đá màu khác nhau; trong lớp thứ hai từ dưới có một vỏ ốc xoắn hoá đá màu xám, trong lớp thứ tư có một chiếc xương hoá đá màu be. Không con vật nguyên vẹn, không xác, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): rock layers with shell and bone fossils cutaway illustration
 image.alt.en: Rock layers holding a shell low and a bone higher
 image.alt.vi: Các lớp đá, vỏ ốc ở thấp và xương ở cao
-> Bốn mươi bảy từ; câu dài nhất mười một từ. Câu hai, ba chỉ nhắc ngắn cách hoá thạch hình thành (Discoverer *Đá và đất* bài 7), không dạy lại; ý mới là câu bốn, năm. Không tả con vật chết (giọng trung tính, ticket SK-108 Luật riêng).
+> Ba mươi chín từ (10 · 11 · 8 · 10); câu dài nhất mười một từ. Câu ba nhắc rất ngắn việc bùn phủ vỏ (Discoverer *Đá và đất* bài 7), không dạy lại cách hoá thạch hình thành; `**bury**` đứng sau chữ "cover" (K3). Đã bỏ "When a sea animal died" (không nhắc con vật chết, giọng trung tính, ticket SK-108 Luật riêng) và "show what lived" (đã chuyển sang đoạn bốn). K15: ba câu sự kiện (hoá thạch cổ bằng lớp chứa nó, bùn phủ vỏ, hoá thạch lớp thấp cổ hơn), một câu đỡ (dấu chân). Đoạn trả lời câu Dừng lại nghĩ (vỏ ở thấp cổ hơn xương ở cao). Câu đầu ghép ý hai.
+> [CẦN KIỂM] So sánh mới: dấu chân in trong bùn cổ bằng lớp bùn chứa nó (đúng khi dấu chân in vào bùn lúc lớp ấy đang là mặt đất, rồi bị lớp mới phủ lên).
+> dựa trên: q3, q6, w1 (ôn), từ `bury`.
 
 #### paragraph read_p4
-text.en: Deep, old layers hold **trilobites**{trilobite}, sea animals with hard, jointed shells. Higher layers hold coiled shells called **ammonites**{ammonite}, and dinosaur bones. Near the top are many mammal bones. Together, all the fossils in all the layers make the **fossil record**{fossil_record}.
-text.vi: Các lớp sâu, cổ có bọ ba thuỳ, loài vật biển có vỏ cứng chia đốt. Các lớp cao hơn có cúc đá, loài có vỏ cuộn tròn, và xương khủng long. Gần trên cùng có nhiều xương thú. Mọi hoá thạch trong mọi lớp đá hợp lại thành hồ sơ hoá thạch.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2: mặt cắt một vách đá sáu lớp; lớp dưới cùng trơn (không hoá thạch), lớp hai có hai bọ ba thuỳ hoá đá (dáng ba thuỳ dọc, đầu bán nguyệt), lớp ba trơn, lớp bốn có một cúc đá xoắn và một xương khủng long, lớp năm có một răng và xương hàm thú nhỏ, lớp trên cùng là đất có cỏ. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): cliff cutaway trilobites ammonite dinosaur bone mammal jaw illustration
+text.en: Each layer keeps its own bones and shells. The deepest layers hold only tiny life, in layered mounds. Above them lie sea animals with hard, jointed shells. We call them **trilobites**{trilobite}. Higher still are dinosaur bones, then mammal bones.
+text.vi: Mỗi lớp đá giữ xương và vỏ riêng của nó. Các lớp sâu nhất chỉ có sinh vật tí hon, trong những gò nhiều lớp. Phía trên là con vật biển có vỏ cứng chia đốt. Ta gọi chúng là bọ ba thuỳ. Cao hơn nữa là xương khủng long, rồi xương thú.
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2: mặt cắt một vách đá sáu lớp; lớp dưới cùng có một gò đá nhiều lớp nhỏ (sinh vật tí hon, thay lớp trơn cũ), lớp hai có hai bọ ba thuỳ hoá đá (dáng ba thuỳ dọc, đầu bán nguyệt), lớp ba trơn, lớp bốn có một xương khủng long (bỏ cúc đá, sửa SK-151), lớp năm có một răng và xương hàm thú nhỏ, lớp trên cùng là đất có cỏ. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): cliff cutaway stromatolite trilobites dinosaur bone mammal jaw illustration
 image.alt.en: A cliff with different fossils in different layers
 image.alt.vi: Vách đá có những hoá thạch khác nhau ở từng lớp
-> Bốn mươi từ; câu dài nhất mười ba từ (câu bốn). Ba từ in đậm số nhiều có `{key}` cho chắc (`trilobite`, `ammonite`, `fossil_record`).
-> [CẦN KIỂM] Bọ ba thuỳ sống khoảng năm trăm hai mươi tới hai trăm năm mươi hai triệu năm trước; cúc đá khoảng bốn trăm tới sáu mươi sáu triệu năm trước (cùng thời khủng long ở phần sau); khủng long khoảng hai trăm ba mươi tới sáu mươi sáu triệu năm trước; thú lan rộng sau sáu mươi sáu triệu năm trước. Nguồn (chưa mở): Natural History Museum (London), "What are trilobites?", "What are ammonites?"; USGS, "Geologic time scale". Thuật ngữ VI "bọ ba thuỳ", "cúc đá", "hồ sơ hoá thạch" chờ người chuyên môn chốt.
+> Ba mươi chín từ (8 · 10 · 9 · 4 · 8); câu dài nhất mười từ. `**trilobites**{trilobite}` đứng sau hai câu tả (K3). Bốn tầng của thẻ Chơi đều có ở đây: gò nhiều lớp (sâu nhất), bọ ba thuỳ, xương khủng long, xương thú (K10 cho Chơi). K15: ba câu sự kiện (lớp sâu nhất chỉ có sinh vật tí hon, trên đó là con vật có vỏ, cao hơn là khủng long rồi thú), hai câu đỡ (câu đầu, câu gọi tên). Đã chuyển câu "fossil record" sang đoạn năm; bỏ `ammonite` ("coiled shells called ammonites"), "many". Câu đầu không ghép ý chính (chung layer = 1).
+> [CẦN KIỂM] Thứ tự từ dưới lên: gò đá sinh vật tí hon (cổ nhất, khoảng ba tỉ rưỡi năm trước) → bọ ba thuỳ (khoảng năm trăm hai mươi tới hai trăm năm mươi hai triệu năm trước) → khủng long (khoảng hai trăm ba mươi tới sáu mươi sáu triệu năm trước) → thú lan rộng sau sáu mươi sáu triệu năm trước (xương thú "gần trên cùng": thú có từ thời khủng long nhưng nhiều hơn và đa dạng sau đó; câu chữ "mammal bones" ở tầng cao là nói thú đa dạng; hỏi người chuyên môn có nên viết "many mammal bones"). Nguồn (chưa mở): Natural History Museum (London), "What are trilobites?"; USGS, "Geologic time scale". Thuật ngữ VI "bọ ba thuỳ", "hồ sơ hoá thạch" chờ người chuyên môn chốt.
 
 #### paragraph read_p5
-text.en: The same order of fossils appears in rocks all over the world. Trilobites lie below dinosaur bones in Asia, Africa and the Americas. Scientists use this order to match layers in faraway places. It helps them put Earth's history in order.
-text.vi: Ở khắp thế giới, hoá thạch trong đá xếp theo cùng một thứ tự. Bọ ba thuỳ nằm dưới xương khủng long ở châu Á, châu Phi và châu Mỹ. Các nhà khoa học dùng thứ tự này để so các lớp đá ở những nơi xa nhau. Nhờ vậy, họ xếp được lịch sử Trái Đất theo thứ tự.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2: hai vách đá đứng hai bên, giữa là một khoảng biển rộng (hai nơi xa nhau); hai vách có các lớp khác màu, khác dày, nhưng cùng thứ tự hoá thạch: bọ ba thuỳ ở lớp thấp, cúc đá và xương khủng long ở lớp giữa, xương thú ở lớp cao. Không bản đồ, không châu lục, không mũi tên, không đường nối, không chữ. Từ khoá tìm ảnh (EN): two cliffs across sea same fossil order illustration
+text.en: Faraway shelves can hold the same books in the same order. Trilobites lie below dinosaur bones in Asia, Africa and the Americas, too. All fossils together make the **fossil record**{fossil_record}. So scientists can put Earth's history in order.
+text.vi: Kệ sách ở xa nhau có thể giữ cùng sách, theo cùng thứ tự. Bọ ba thuỳ cũng nằm dưới xương khủng long ở châu Á, châu Phi và châu Mỹ. Mọi hoá thạch hợp lại thành hồ sơ hoá thạch. Nhờ vậy, nhà khoa học xếp lịch sử Trái Đất theo thứ tự.
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2: hai vách đá đứng hai bên, giữa là một khoảng biển rộng (hai nơi xa nhau); hai vách có các lớp khác màu, khác dày, nhưng cùng thứ tự hoá thạch: bọ ba thuỳ ở lớp thấp, xương khủng long ở lớp giữa, xương thú ở lớp cao (bỏ cúc đá, SK-151). Không bản đồ, không châu lục, không mũi tên, không đường nối, không chữ. Từ khoá tìm ảnh (EN): two cliffs across sea same fossil order illustration
 image.alt.en: Two faraway cliffs with fossils in the same order
 image.alt.vi: Hai vách đá xa nhau, hoá thạch cùng thứ tự
-> Ba mươi chín từ; câu dài nhất mười hai từ (câu một). Đoạn giữ đủ ý chính: cùng thứ tự hoá thạch ở khắp thế giới, dùng để so lớp đá ở nơi xa. pm 05/12 bỏ câu "Vietnam has trilobite rocks too" (chưa xác nhận được; G5 không cần ví dụ Việt Nam).
+> Ba mươi tám từ (11 · 12 · 7 · 8; dev đo lại); câu dài nhất mười hai từ. Đoạn cuối trả lời câu hỏi trục: "So scientists can put Earth's history in order" (K5). `**fossil record**` đứng sau "All fossils together" (K3). K15: hai câu sự kiện (bọ ba thuỳ dưới xương khủng long ở nhiều châu, mọi hoá thạch hợp thành hồ sơ), hai câu đỡ (kệ sách, câu tóm). Không số. Đã bỏ "match layers in faraway places" (đoạn quá 235 ký tự nếu giữ). pm 05/12 bỏ câu "Vietnam has trilobite rocks too" (chưa xác nhận được; G5 không cần ví dụ Việt Nam).
+> [CẦN KIỂM] So sánh mới: kệ sách ở xa nhau xếp cùng sách theo cùng thứ tự giống hoá thạch ở nơi xa cùng thứ tự (đúng ở điểm "thứ tự giống nhau dù ở xa"; kệ sách do người xếp, hoá thạch do thời gian).
+> dựa trên: q4, q5, Chơi, từ `fossil record`.
 > [CẦN KIỂM] Thứ tự các nhóm hoá thạch lặp lại ở mọi châu lục (nguyên lý kế tục hệ động vật), là cơ sở so tuổi các lớp đá ở nơi xa. Nguồn (chưa mở): USGS, "Fossil succession".
 
 ### new_words
 id: 5ff20e1d-b753-4304-b45f-aa80b0bf8463
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: bury, trilobite, ammonite, fossil_record
+term_keys: bury, trilobite, fossil_record, fossil
 
 ## Chơi
 
@@ -285,8 +298,8 @@ label.vi: Xương thú
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), vuông 1:1, nền đá be nhạt: một xương hàm thú nhỏ có răng và một xương chân nhỏ nằm trong đá. Bốn thẻ cùng kiểu nền đá, cùng cỡ hoá thạch. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small mammal jaw fossil in rock illustration
 image.alt.en: A small mammal jaw and bone in rock
 image.alt.vi: Xương hàm và xương chân thú nhỏ trong đá
-feedback.en: Many mammals spread after the dinosaurs died out.
-feedback.vi: Nhiều loài thú lan rộng sau khi khủng long tuyệt chủng.
+feedback.en: Mammal bones are near the top. Are top layers young or old?
+feedback.vi: Xương thú nằm gần trên cùng. Lớp trên cùng trẻ hay cổ?
 
 #### card arrange_dinosaur
 label.en: Dinosaur bones
@@ -294,8 +307,8 @@ label.vi: Xương khủng long
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền nhưng đá nâu đỏ: một xương đùi khủng long to và hai đốt sống nằm trong đá. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dinosaur leg bone fossil in rock illustration
 image.alt.en: A big dinosaur leg bone in rock
 image.alt.vi: Một xương chân khủng long to trong đá
-feedback.en: Dinosaurs lived long after the first sea animals with shells.
-feedback.vi: Khủng long sống rất lâu sau những con vật biển có vỏ đầu tiên.
+feedback.en: Dinosaur bones lie above the trilobites, and below the mammals.
+feedback.vi: Xương khủng long nằm trên bọ ba thuỳ, và dưới xương thú.
 
 #### card arrange_trilobite
 label.en: Trilobites
@@ -303,8 +316,8 @@ label.vi: Bọ ba thuỳ
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền nhưng đá xám xanh: hai bọ ba thuỳ hoá đá, thấy rõ ba thuỳ dọc, đầu bán nguyệt, đuôi tròn. Cùng dáng với con vật có vỏ ở bài 2 `read_p5`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two trilobite fossils in grey rock illustration
 image.alt.en: Two trilobite fossils in grey rock
 image.alt.vi: Hai hoá thạch bọ ba thuỳ trong đá xám
-feedback.en: Trilobites died out before the first dinosaur walked on land.
-feedback.vi: Bọ ba thuỳ tuyệt chủng trước khi con khủng long đầu tiên xuất hiện.
+feedback.en: Trilobites lie deep, below the dinosaur bones.
+feedback.vi: Bọ ba thuỳ nằm sâu, dưới xương khủng long.
 
 #### card arrange_mounds
 label.en: Layered mounds
@@ -312,9 +325,10 @@ label.vi: Gò đá nhiều lớp
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền nhưng đá nâu sẫm: mặt cắt một gò đá tròn thấp có nhiều lớp mỏng cong như vỏ hành (xtrô-ma-tô-lít hoá đá), cùng dáng với bài 2 `arrange_mounds`. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): fossil stromatolite cut layers in rock illustration
 image.alt.en: A rock mound cut open, with curved thin layers
 image.alt.vi: Gò đá bổ ra, có nhiều lớp mỏng cong
-feedback.en: Single-celled life built these. Was there any other life then?
-feedback.vi: Sinh vật đơn bào đã xây những gò này. Khi đó đã có sự sống nào khác chưa?
+feedback.en: These mounds hold only tiny life. Do they lie high or deep?
+feedback.vi: Những gò này chỉ có sinh vật tí hon. Chúng nằm cao hay sâu?
 > `feedback` hỏi về chính thẻ, không nói tầng số mấy; EN dài nhất sáu mươi bốn ký tự, VI dài nhất bảy mươi ba ký tự. `done` sáu mươi hai ký tự EN.
+> SK-151: đổi cả bốn `feedback` thẻ cho khớp đoạn bốn (bỏ "died out", "spread after", "single-celled" vì đoạn bốn không nói; đoạn bốn đã có đủ bốn nhóm: gò nhiều lớp, bọ ba thuỳ, xương khủng long, xương thú). Bốn `feedback` còn dưới mười hai từ mỗi câu. `version` Chơi giữ.
 > [CẦN KIỂM] Xtrô-ma-tô-lít có cả ở lớp trẻ, nhưng lớp cổ nhất chỉ có xtrô-ma-tô-lít; bảng dạy "lớp chỉ có dấu vết sinh vật đơn bào thì cổ nhất". Nguồn như đoạn bốn và bài 2 đoạn ba.
 
 ## Thí nghiệm
@@ -461,117 +475,117 @@ id: 6634780a-db46-4a69-98fc-3573529159a3
 format: true_false
 version: 1
 dok: 1
-prompt.en: In layers of rock, the lower layers are usually older.
-prompt.vi: Trong các lớp đá, lớp nằm dưới thường cổ hơn.
+prompt.en: In layers of rock, the bottom layers are usually older.
+prompt.vi: Trong các lớp đá, những lớp ở dưới cùng thường cổ hơn.
 image.brief: [ảnh] Một bờ sông có vách đất đá nhiều lớp nằm ngang, màu xám, nâu xen nhau, nước sông ở dưới (Commons CC0, CC BY, hoặc USGS phạm vi công cộng); khác ảnh `read_p1` (bờ sông, không phải vách núi cao). Không người, không thuyền, không chữ. Từ khoá tìm ảnh (EN): riverbank layered sediment cliff
 image.alt.en: A riverbank with flat layers of rock and mud
 image.alt.vi: Bờ sông có các lớp đất đá nằm ngang
 answer: true
 hint.en: Think about which layer had to be there before the others could settle.
 hint.vi: Em nghĩ xem lớp nào phải có trước thì các lớp khác mới lắng lên được.
-explanation_correct.en: Yes. New layers settle on top, so the bottom ones formed first.
-explanation_correct.vi: Đúng rồi. Lớp mới lắng lên trên, nên các lớp dưới hình thành trước.
+explanation_correct.en: Yes. Like a cake, new layers settle on top, so the bottom ones came first.
+explanation_correct.vi: Đúng rồi. Như bánh nhiều lớp, lớp mới lắng lên trên, nên các lớp dưới có trước.
 explanation_wrong.en: It is true. Each layer settles on top of older ones.
 explanation_wrong.vi: Câu này đúng. Mỗi lớp lắng lên trên những lớp cổ hơn.
-feedback_false.en: In your jar, the first layer poured in stayed at the bottom.
-feedback_false.vi: Trong lọ của em, lớp đổ vào đầu tiên nằm ở dưới cùng.
-> Ảnh bờ sông nhiều lớp tả vật được nói tới. `feedback_false` nối thí nghiệm (bé có thể đã bỏ qua thí nghiệm; câu vẫn hiểu được vì đoạn hai nói cùng ý).
+feedback_false.en: In a layered cake, the first layer made is at the bottom.
+feedback_false.vi: Trong chiếc bánh nhiều lớp, lớp làm đầu tiên nằm ở dưới cùng.
+> dựa trên đoạn 2 (bánh nhiều lớp, "each new layer settles on top", "the bottom layer is usually the oldest"). SK-151: đổi chữ cùng nghĩa (lower → bottom, jar → cake: đoạn không nhắc lọ); `version` giữ. Ảnh bờ sông nhiều lớp tả vật được nói tới. Mọi câu EN ≤ 15 từ (đếm tay: 14, 9, 11).
 
 ### q2
 id: 16db5319-c015-4422-a4f3-218be6b54705
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A cliff with different fossils in different layers
 image.alt.vi: Vách đá có những hoá thạch khác nhau ở từng lớp
-sentence.en: Long ago, sea animals with hard, jointed shells crawled on the seabed. They were {1}.
-sentence.vi: Từ rất lâu, những con vật biển có vỏ cứng chia đốt bò trên đáy biển. Chúng là {1}.
+sentence.en: Sea animals with hard, jointed shells lie above the deepest layers. They are {1}.
+sentence.vi: Những con vật biển có vỏ cứng chia đốt nằm phía trên các lớp sâu nhất. Chúng là {1}.
 answers: q2_trilobites
-hint.en: Look for animals whose shells were split into segments, like a woodlouse.
-hint.vi: Em tìm con vật có vỏ chia thành nhiều đốt, giống con bọ cuộn.
-explanation_correct.en: Yes. Trilobites lived for hundreds of millions of years, then died out.
-explanation_correct.vi: Đúng rồi. Bọ ba thuỳ sống suốt hàng trăm triệu năm, rồi tuyệt chủng.
-explanation_wrong.en: The word is trilobites. They had hard shells split into segments.
-explanation_wrong.vi: Từ cần điền là bọ ba thuỳ. Chúng có vỏ cứng chia thành nhiều đốt.
-> Câu Từ mới (SK-047), DOK 2: dùng từ core `trilobite` (số nhiều) cho một cách tả mới. Câu không chứa gốc từ. Bốn thẻ danh từ số nhiều (`jellyfish` số nhiều giữ nguyên), giấy cắt vuông 1:1, cùng nền đáy biển. Hình câu hỏi là hình đoạn bốn (giấy cắt); app ẩn; `alt` không gọi tên. Bọ cuộn (woodlouse) là ví dụ của *Đa dạng sự sống* bài 3.
+hint.en: Remember what lies just above the tiny life.
+hint.vi: Em nhớ lại cái gì nằm ngay phía trên lớp sinh vật tí hon.
+explanation_correct.en: Yes. Trilobites lie below dinosaur bones, so they lived earlier.
+explanation_correct.vi: Đúng rồi. Bọ ba thuỳ nằm dưới xương khủng long, nên chúng sống sớm hơn.
+explanation_wrong.en: The word is trilobites. They had hard, jointed shells.
+explanation_wrong.vi: Từ cần điền là bọ ba thuỳ. Chúng có vỏ cứng chia đốt.
+> dựa trên đoạn 4 (câu "Above them lie sea animals with hard, jointed shells. We call them trilobites", dinosaur bones, mammal bones). SK-151: thay ba lựa chọn sai `ammonites`, `jellyfish`, `sponges` (không có trong đoạn; `ammonite` đã bỏ khỏi bài) bằng `dinosaurs`, `mammals` (đoạn bốn) và `fossils` (lỗi bé hay mắc: nhầm con vật với vật còn lại trong đá); bỏ "woodlouse" ở hint (không có trong đoạn); `version` 1 → 2; ba hình mới. Câu Từ mới (SK-047), DOK 2: dùng từ core `trilobite` (số nhiều) cho một cách tả mới. Câu không chứa gốc từ. Bốn thẻ danh từ số nhiều (`jellyfish` số nhiều giữ nguyên), giấy cắt vuông 1:1, cùng nền đáy biển. Hình câu hỏi là hình đoạn bốn (giấy cắt); app ẩn; `alt` không gọi tên. Bọ cuộn (woodlouse) là ví dụ của *Đa dạng sự sống* bài 3.
 
 #### bank q2_trilobites
 label.en: trilobites
 label.vi: bọ ba thuỳ
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung vuông 1:1, nền đáy biển xưa xanh lam: hai bọ ba thuỳ còn sống bò trên cát, thấy ba thuỳ dọc, đốt ngang, đôi mắt. Bốn thẻ cùng nền đáy biển. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two trilobites crawling seabed illustration
-image.alt.en: Two segmented sea animals crawling on sand
-image.alt.vi: Hai con vật biển có vỏ chia đốt bò trên cát
+image.brief: [hình vẽ, sửa SK-151] Giấy cắt style E, khung vuông 1:1: một hoá thạch bọ ba thuỳ lớn trong phiến đá xám xanh (ba thuỳ dọc, đốt ngang, đầu bán nguyệt), thêm một con nhỏ ở góc. Bốn thẻ cùng kiểu "hoá thạch trong phiến đá" (thay hình bọ ba thuỳ sống trên cát: ba thẻ mới là hoá thạch trong đá, đáp án đúng không được khác kiểu). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): trilobite fossil in grey rock illustration
+image.alt.en: A segmented sea animal fossil in blue-grey rock
+image.alt.vi: Hoá thạch con vật biển chia đốt trong đá xám xanh
 
-#### bank q2_ammonites
-label.en: ammonites
-label.vi: cúc đá
-feedback.en: Ammonites had coiled shells, round like a snail's, not jointed ones.
-feedback.vi: Cúc đá có vỏ cuộn tròn như vỏ ốc, không chia đốt.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: hai cúc đá còn sống bơi, vỏ xoắn tròn có gờ, xúc tu ngắn thò ra. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two ammonites swimming coiled shells illustration
-image.alt.en: Two swimming animals with coiled shells
-image.alt.vi: Hai con vật vỏ cuộn tròn đang bơi
+#### bank q2_dinosaurs
+label.en: dinosaurs
+label.vi: khủng long
+feedback.en: Dinosaur bones lie in higher layers, not the deep ones.
+feedback.vi: Xương khủng long nằm ở các lớp cao hơn, không phải lớp sâu.
+image.brief: [hình vẽ, MỚI SK-151] Giấy cắt style E, khung vuông 1:1, cùng nền: một xương đùi khủng long hoá đá và hai đốt sống trong đá nâu đỏ (khác `arrange_dinosaur`: bố cục khác, nền khác). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dinosaur bones fossil card illustration
+image.alt.en: Dinosaur bones in reddish rock
+image.alt.vi: Xương khủng long trong đá nâu đỏ
 
-#### bank q2_jellyfish
-label.en: jellyfish
-label.vi: con sứa
-feedback.en: Jellyfish have soft bodies with no shell at all.
-feedback.vi: Sứa có thân mềm, không có vỏ.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: hai con sứa trong mờ trôi, tua dài. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two jellyfish drifting illustration
-image.alt.en: Two see-through jellyfish drifting
-image.alt.vi: Hai con sứa trong mờ đang trôi
+#### bank q2_mammals
+label.en: mammals
+label.vi: thú
+feedback.en: Mammal bones lie near the top, so they came later.
+feedback.vi: Xương thú nằm gần trên cùng, nên chúng có sau.
+image.brief: [hình vẽ, MỚI SK-151] Giấy cắt style E, cùng nền: một xương hàm thú nhỏ có răng trong đá be nhạt (khác `arrange_mammal`). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small mammal jaw bone card illustration
+image.alt.en: A small mammal jaw in pale rock
+image.alt.vi: Xương hàm thú nhỏ trong đá be
 
-#### bank q2_sponges
-label.en: sponges
-label.vi: bọt biển
-feedback.en: Sponges stay in one place. They do not crawl, and they have no shell.
-feedback.vi: Bọt biển đứng yên một chỗ. Chúng không bò, cũng không có vỏ.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: hai bọt biển hình ống mềm màu cam trên đáy cát (khác dáng thẻ bài 2). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): two orange tube sponges seabed illustration
-image.alt.en: Two orange sponges on the seabed
-image.alt.vi: Hai bọt biển màu cam dưới đáy biển
+#### bank q2_fossils
+label.en: fossils
+label.vi: hoá thạch
+feedback.en: A fossil is what is left in rock. These animals are trilobites.
+feedback.vi: Hoá thạch là thứ còn lại trong đá. Những con vật này là bọ ba thuỳ.
+image.brief: [hình vẽ, MỚI SK-151] Giấy cắt style E, cùng nền: ba mẩu hoá thạch (vỏ ốc, một chiếc xương, một chiếc lá) nằm rải trên mặt đá xám; không thấy bọ ba thuỳ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): three small fossils on grey rock card illustration
+image.alt.en: Three small fossils on grey rock
+image.alt.vi: Ba mẩu hoá thạch nhỏ trên đá xám
 
 ### q3
 id: 0d70b598-4190-484b-bc50-f1bd74746305
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: In a cliff, a fish fossil lies two layers below a fern fossil. What can you say?
-prompt.vi: Trong một vách đá, hoá thạch cá nằm thấp hơn hoá thạch dương xỉ hai lớp. Em nói được gì?
+prompt.en: In a cliff, trilobites lie two layers below mammal bones. What can you say?
+prompt.vi: Trong một vách đá, bọ ba thuỳ nằm thấp hơn xương thú hai lớp. Em nói được gì?
 image.brief: Dùng lại hình `read_p3`.
 image.alt.en: Rock layers holding a shell low and a bone higher
 image.alt.vi: Các lớp đá, vỏ ốc ở thấp và xương ở cao
-hint.en: Think about your jar: where did the first thing poured in end up?
-hint.vi: Em nghĩ tới cái lọ: thứ đổ vào đầu tiên nằm ở đâu?
-explanation_correct.en: Yes. The fish is in a lower layer, so it lived earlier.
-explanation_correct.vi: Đúng rồi. Con cá nằm ở lớp thấp hơn, nên nó sống sớm hơn.
-explanation_wrong.en: The answer is that the fish lived first. Its layer is lower, so it is older.
-explanation_wrong.vi: Đáp án là con cá sống trước. Lớp của nó thấp hơn, nên cổ hơn.
-> DOK 2: áp ý chính một, hai vào một vách đá mới; nối thí nghiệm. Bốn lựa chọn giấy cắt cùng một vách đá năm lớp (cùng vị trí hai hoá thạch), khác nhau ở phần sáng lên. Hình câu hỏi là hình đoạn ba; app ẩn.
+hint.en: Think of the layered cake. Which layer did you make first?
+hint.vi: Em nghĩ tới chiếc bánh nhiều lớp. Em làm lớp nào trước?
+explanation_correct.en: Yes. Trilobites are in a lower layer, and lower layers are older.
+explanation_correct.vi: Đúng rồi. Bọ ba thuỳ nằm ở lớp thấp hơn, mà lớp thấp hơn thì cổ hơn.
+explanation_wrong.en: The answer is that trilobites lived first. Their layer is lower, so it is older.
+explanation_wrong.vi: Đáp án là bọ ba thuỳ sống trước. Lớp của chúng thấp hơn, nên cổ hơn.
+> dựa trên đoạn 2 (bánh nhiều lớp, lớp dưới thường cổ nhất), đoạn 3 (hoá thạch lớp thấp cổ hơn), đoạn 4 (bọ ba thuỳ ở lớp sâu, xương thú gần trên cùng). SK-151: đổi hỏi từ cá và dương xỉ (đoạn không nói) sang bọ ba thuỳ và xương thú; đổi tên bốn lựa chọn (`q3_fish_first` → `q3_trilobites_first`, `q3_fern_first` → `q3_mammals_first`); hai hình lựa chọn có hoá thạch đổi (xem Ghi chú cho hoạ sĩ); `version` 1 → 2. DOK 2: áp ý chính một, hai vào một vách đá mới. Bốn lựa chọn giấy cắt cùng một vách đá năm lớp (cùng vị trí hai hoá thạch), khác nhau ở phần sáng lên. Hình câu hỏi là hình đoạn ba; app ẩn.
 
-#### option q3_fish_first
+#### option q3_trilobites_first
 correct: true
-label.en: The fish lived before the fern
-label.vi: Con cá sống trước cây dương xỉ
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung dọc 4:5: mặt cắt vách đá năm lớp; hoá thạch cá ở lớp hai từ dưới sáng lên màu ấm, hoá thạch lá dương xỉ ở lớp bốn mờ. Bốn lựa chọn cùng vách, cùng vị trí hai hoá thạch. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): cliff layers fish fossil low highlighted fern above illustration
-image.alt.en: Cliff layers with the low fish fossil lit up
-image.alt.vi: Vách đá, hoá thạch cá ở thấp sáng lên
+label.en: Trilobites lived before the mammals
+label.vi: Bọ ba thuỳ sống trước loài thú
+image.brief: [hình vẽ, sửa SK-151] Giấy cắt style E, khung dọc 4:5: mặt cắt vách đá năm lớp; một bọ ba thuỳ hoá đá ở lớp hai từ dưới sáng lên màu ấm, một xương hàm thú nhỏ ở lớp bốn mờ (thay cá và lá dương xỉ). Bốn lựa chọn cùng vách, cùng vị trí hai hoá thạch. Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): cliff layers trilobite low highlighted mammal jaw above illustration
+image.alt.en: Cliff layers with the low trilobite fossil lit up
+image.alt.vi: Vách đá, hoá thạch bọ ba thuỳ ở thấp sáng lên
 
-#### option q3_fern_first
+#### option q3_mammals_first
 correct: false
-feedback.en: The fern is in a higher layer. Higher layers formed later.
-feedback.vi: Cây dương xỉ ở lớp cao hơn. Lớp cao hơn hình thành sau.
-label.en: The fern lived before the fish
-label.vi: Cây dương xỉ sống trước con cá
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng vách: hoá thạch lá dương xỉ ở lớp bốn sáng lên, hoá thạch cá mờ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cliff layers fern fossil high highlighted illustration
-image.alt.en: Cliff layers with the high fern fossil lit up
-image.alt.vi: Vách đá, hoá thạch dương xỉ ở cao sáng lên
+feedback.en: Mammal bones are in a higher layer. Higher layers came later.
+feedback.vi: Xương thú ở lớp cao hơn. Lớp cao hơn có sau.
+label.en: The mammals lived before the trilobites
+label.vi: Loài thú sống trước bọ ba thuỳ
+image.brief: [hình vẽ, sửa SK-151] Giấy cắt style E, cùng vách: xương hàm thú ở lớp bốn sáng lên, bọ ba thuỳ mờ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cliff layers mammal jaw high highlighted illustration
+image.alt.en: Cliff layers with the high mammal jaw lit up
+image.alt.vi: Vách đá, xương hàm thú ở cao sáng lên
 
 #### option q3_same
 correct: false
-feedback.en: They are in different layers, and each layer formed at a different time.
-feedback.vi: Chúng ở hai lớp khác nhau, mà mỗi lớp hình thành vào một thời khác nhau.
+feedback.en: They are in different layers, and each new layer settles on top.
+feedback.vi: Chúng ở hai lớp khác nhau, và mỗi lớp mới lắng lên trên.
 label.en: They lived at the same time
 label.vi: Chúng sống cùng một thời
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng vách: cả hai hoá thạch cùng sáng lên như nhau. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cliff layers both fossils highlighted illustration
@@ -580,10 +594,10 @@ image.alt.vi: Vách đá, cả hai hoá thạch cùng sáng lên
 
 #### option q3_nothing
 correct: false
-feedback.en: The layers tell the order, even without knowing the exact years.
-feedback.vi: Các lớp đá cho biết thứ tự, dù chưa biết chính xác bao nhiêu năm.
-label.en: We cannot tell anything
-label.vi: Không nói được gì cả
+feedback.en: The layers tell the order, and lower layers are older.
+feedback.vi: Các lớp đá cho biết thứ tự, và lớp thấp hơn thì cổ hơn.
+label.en: We cannot tell which lived first
+label.vi: Không biết cái nào sống trước
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng vách nhưng phủ một lớp sương trắng mờ, các lớp và hoá thạch nhìn không rõ. Không mũi tên, không chữ, không dấu hỏi. Từ khoá tìm ảnh (EN): cliff layers covered in mist illustration
 image.alt.en: Cliff layers hidden behind white mist
 image.alt.vi: Vách đá bị sương trắng che mờ
@@ -591,7 +605,7 @@ image.alt.vi: Vách đá bị sương trắng che mờ
 ### q4
 id: 9b665942-f891-434b-bcc9-6c1e6b62d3b0
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: What can the fossil record tell scientists?
 prompt.vi: Hồ sơ hoá thạch cho các nhà khoa học biết những gì?
@@ -600,13 +614,13 @@ instruction.vi: Chọn tất cả đáp án đúng.
 image.brief: Dùng lại hình `read_p5`.
 image.alt.en: Two faraway cliffs with fossils in the same order
 image.alt.vi: Hai vách đá xa nhau, hoá thạch cùng thứ tự
-hint.en: Ask what bones and shells in rock can keep, and what they cannot.
-hint.vi: Em hỏi xem xương và vỏ trong đá giữ lại được gì, và không giữ được gì.
-explanation_correct.en: Yes. Fossils show what lived, in what order, and which kinds are gone.
-explanation_correct.vi: Đúng rồi. Hoá thạch cho biết sinh vật nào đã sống, theo thứ tự nào, và loài nào không còn.
-explanation_wrong.en: Three are right: what lived, the order they lived in, and kinds now gone.
-explanation_wrong.vi: Ba đáp án đúng: sinh vật nào đã sống, thứ tự chúng sống, và những loài không còn nữa.
-> DOK 2: áp ý chính hai, ba (và đoạn bốn) vào bốn khẳng định. `multi_choice` **ba** đáp án đúng (`_topic.md`). Ba đáp án đúng khác hẳn nhau về hình (một con vật cổ, hàng ba hoá thạch từ thấp tới cao, một bộ xương với khoảng trống bên cạnh). Bốn hình giấy cắt cùng khung dọc 4:5, nền kem. Hình câu hỏi là hình đoạn năm; app ẩn.
+hint.en: Think about what bones and shells in layers show about the past.
+hint.vi: Em nghĩ xem xương và vỏ trong các lớp đá cho biết gì về quá khứ.
+explanation_correct.en: Yes. Fossils show what lived, which came first, and which is older.
+explanation_correct.vi: Đúng rồi. Hoá thạch cho biết sinh vật nào đã sống, cái nào có trước, và cái nào cổ hơn.
+explanation_wrong.en: Three are right. Layers keep fossils in order, so they show what lived and which is older.
+explanation_wrong.vi: Có ba đáp án đúng. Các lớp giữ hoá thạch theo thứ tự, nên cho biết sinh vật nào đã sống và cái nào cổ hơn.
+> dựa trên đoạn 4 (mỗi lớp giữ xương, vỏ riêng: bọ ba thuỳ, khủng long, thú), đoạn 3 ("fossils in lower layers are older"), đoạn 5 ("fossil record", "Earth's history in order"). SK-151: đổi đáp án đúng thứ ba `q4_gone` ("some kinds are now gone": đoạn không nói loài nào không còn) thành `q4_older` ("Which fossil is older than another": đoạn ba); `explanation_*` đổi theo; `version` 1 → 2; một hình mới. `q4_sound` giữ làm lựa chọn sai (đoạn nói xương, vỏ; âm thanh là ý bé hay nghĩ, phản hồi dùng "bones and shells" của đoạn). DOK 2: áp ý chính hai, ba (và đoạn bốn) vào bốn khẳng định. `multi_choice` **ba** đáp án đúng (`_topic.md`). Ba đáp án đúng khác hẳn nhau về hình (một con vật cổ, hàng ba hoá thạch từ thấp tới cao, một bộ xương với khoảng trống bên cạnh). Bốn hình giấy cắt cùng khung dọc 4:5, nền kem. Hình câu hỏi là hình đoạn năm; app ẩn.
 
 #### option q4_what_lived
 correct: true
@@ -620,17 +634,17 @@ image.alt.vi: Bọ ba thuỳ bò trên đáy biển xưa
 correct: true
 label.en: The order they lived in
 label.vi: Thứ tự chúng đã sống
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: ba hoá thạch xếp chồng dọc từ dưới lên trong ba dải đá (bọ ba thuỳ dưới, cúc đá giữa, răng thú trên). Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): three fossils stacked low to high in rock bands illustration
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: ba hoá thạch xếp chồng dọc từ dưới lên trong ba dải đá (bọ ba thuỳ dưới, xương khủng long giữa, xương hàm thú trên; sửa SK-151, thay cúc đá). Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): three fossils stacked low to high in rock bands illustration
 image.alt.en: Three fossils stacked in rock, low to high
 image.alt.vi: Ba hoá thạch xếp chồng trong đá, từ thấp lên cao
 
-#### option q4_gone
+#### option q4_older
 correct: true
-label.en: That some kinds are now gone
-label.vi: Có những loài nay không còn
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: một bộ xương khủng long hoá thạch nằm trong đá, bên trên là cảnh đồng cỏ ngày nay có hươu, không có khủng long. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dinosaur fossil under modern meadow with deer illustration
-image.alt.en: A dinosaur fossil under a meadow of deer
-image.alt.vi: Hoá thạch khủng long dưới đồng cỏ có hươu
+label.en: Which fossil is older than another
+label.vi: Hoá thạch nào cổ hơn hoá thạch nào
+image.brief: [hình vẽ, MỚI SK-151] Giấy cắt style E, khung dọc 4:5, cùng nền kem: hai dải đá chồng lên nhau, dải dưới có một vỏ ốc hoá đá, dải trên có một chiếc xương; khác `q4_order` (hai dải, không phải ba hoá thạch; không bọ ba thuỳ). Không mũi tên, không chữ, không số. Từ khoá tìm ảnh (EN): two rock bands shell below bone above illustration
+image.alt.en: Two rock bands: a shell below, a bone above
+image.alt.vi: Hai dải đá, vỏ ốc ở dưới và xương ở trên
 
 #### option q4_sound
 correct: false
@@ -641,39 +655,40 @@ label.vi: Tiếng kêu chính xác của mỗi con vật
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: một con khủng long đang há miệng như đang kêu, quanh miệng có vài vòng cung mảnh (sóng âm). Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): dinosaur calling sound waves illustration
 image.alt.en: A dinosaur with its mouth open, calling
 image.alt.vi: Con khủng long há miệng như đang kêu
+> Vòng 3 (S1) K11: `q4_sound` giữ: hình khủng long há miệng kêu buộc nhãn nói về tiếng kêu; "tiếng kêu của khủng long" là điều bé hay nghĩ hoá thạch cho biết, nên coi là ý sai bé nghĩ thật (như pm nhận 06 q5), không phải lựa chọn lấp chỗ. Nếu pm vẫn coi là vô lý: nợ designer vẽ lại hình (ví dụ màu da) kèm đổi nhãn.
 > [CẦN KIỂM] Một vài hoá thạch giữ manh mối về màu (sắc tố trong lông vũ) hay hộp sọ cho phép đoán tiếng kêu, nhưng không giữ được tiếng kêu thật; chữ cho trẻ nói "tiếng kêu chính xác". Nguồn (chưa mở): Natural History Museum (London), "What did dinosaurs sound like?".
 
 ### q5
 id: 6b0eaaac-102d-4aef-adbd-03debc3b4c7d
 format: single_choice
-version: 1
+version: 2
 dok: 3
 prompt.en: In one cliff, trilobites lie above dinosaur bones. What is the best explanation?
 prompt.vi: Ở một vách đá, bọ ba thuỳ nằm phía trên xương khủng long. Cách giải thích nào hợp nhất?
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 3:2: một vách đá có các lớp cong gập lại như chữ U nằm ngang, trong lớp trên thấy hoá thạch bọ ba thuỳ, lớp dưới thấy xương khủng long. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): folded rock layers trilobite above dinosaur bone illustration
 image.alt.en: A cliff with trilobites above dinosaur bones
 image.alt.vi: Vách đá có bọ ba thuỳ nằm trên xương khủng long
-hint.en: Trilobites lie below dinosaurs everywhere else. What could change one cliff?
-hint.vi: Ở mọi nơi khác, bọ ba thuỳ nằm dưới khủng long. Điều gì có thể làm đổi một vách đá?
-explanation_correct.en: Yes. Pushing plates can fold layers until they flip upside down.
-explanation_correct.vi: Đúng rồi. Các mảng đá xô vào nhau có thể uốn gập các lớp tới mức lật ngược.
-explanation_wrong.en: The answer is that the layers were folded and flipped by moving plates.
-explanation_wrong.vi: Đáp án là các lớp đá đã bị mảng đá xô vào uốn gập và lật ngược.
-> DOK 3 "chọn lý do đúng nhất" và "bằng chứng nào bác ý này": một bằng chứng trái với thứ tự chung (ý chính ba) → loại "bọ ba thuỳ sống sau khủng long" (trái mọi nơi khác), chọn nguyên nhân địa chất đã học ở *Trái Đất chuyển động* bài 3 (`fold`, mảng xô vào nhau). Câu hỏi hai câu, tám và năm từ. Hình câu hỏi là giấy cắt riêng; các lựa chọn có hình nên app ẩn, `alt` chỉ tả điều câu hỏi đã nói. Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem.
+hint.en: Trilobites lie below dinosaurs in other cliffs. What could be different here?
+hint.vi: Ở các vách đá khác, bọ ba thuỳ nằm dưới khủng long. Ở đây có thể khác điều gì?
+explanation_correct.en: Yes. Moving rock can flip layers upside down, so the order turns over.
+explanation_correct.vi: Đúng rồi. Đá chuyển động có thể lật ngược các lớp, nên thứ tự bị đảo.
+explanation_wrong.en: The answer is moving rock. Elsewhere trilobites lie below dinosaurs, so these layers were flipped.
+explanation_wrong.vi: Đáp án là đá chuyển động. Ở nơi khác bọ ba thuỳ nằm dưới khủng long, nên các lớp này đã bị lật.
+> dựa trên đoạn 2 (câu cuối "Moving rock can flip layers upside down, but not often"), đoạn 5 (bọ ba thuỳ nằm dưới xương khủng long ở nhiều châu). SK-151: đổi nhãn đáp án đúng (bỏ "plates", "folded": đoạn đọc không nói; dùng "moving rock", "flip" của đoạn hai) và hint, giải thích; lựa chọn sai giữ; `version` 1 → 2. DOK 3 "chọn lý do đúng nhất" và "bằng chứng nào bác ý này": một bằng chứng trái với thứ tự chung (ý chính ba) → loại "bọ ba thuỳ sống sau khủng long" (trái mọi nơi khác), chọn nguyên nhân là lớp bị lật. Câu hỏi hai câu, tám và năm từ. Hình câu hỏi là giấy cắt riêng; các lựa chọn có hình nên app ẩn, `alt` chỉ tả điều câu hỏi đã nói. Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem.
 > [CẦN KIỂM] Uốn nếp đảo (overturned fold) làm thứ tự lớp đảo ngược ở một chỗ; các nhà địa chất nhận ra nhờ dấu hiệu "trên dưới" trong lớp và nhờ thứ tự hoá thạch. Nguồn (chưa mở): USGS, "Folds"; British Geological Survey, "Folding".
 
 #### option q5_folded
 correct: true
-label.en: Moving plates folded the layers and flipped them
-label.vi: Mảng đá xô vào nhau đã uốn gập và lật các lớp
+label.en: Moving rock flipped the layers upside down
+label.vi: Đá chuyển động đã lật ngược các lớp
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung dọc 4:5, nền kem: các lớp đá nhiều màu uốn cong gập lại như một tấm chăn gấp đôi nằm ngang, hai khối đá hai bên như đang ép vào. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): rock layers folded over squeezed from sides illustration
 image.alt.en: Coloured rock layers folded over, squeezed from both sides
 image.alt.vi: Các lớp đá nhiều màu bị ép hai bên, gập lại
 
 #### option q5_later
 correct: false
-feedback.en: Everywhere else, trilobites lie below dinosaurs. One cliff cannot change that order.
-feedback.vi: Ở mọi nơi khác, bọ ba thuỳ nằm dưới khủng long. Một vách đá không đổi được thứ tự ấy.
+feedback.en: Everywhere else, trilobites lie below dinosaur bones. So they lived first.
+feedback.vi: Ở mọi nơi khác, bọ ba thuỳ nằm dưới xương khủng long. Vì thế chúng sống trước.
 label.en: Trilobites lived after the dinosaurs
 label.vi: Bọ ba thuỳ sống sau khủng long
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: một bọ ba thuỳ bò cạnh chân một con khủng long lớn trên bờ nước. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): trilobite beside dinosaur foot illustration
@@ -682,8 +697,8 @@ image.alt.vi: Bọ ba thuỳ bò cạnh chân khủng long
 
 #### option q5_dug
 correct: false
-feedback.en: Dinosaurs walked on land. They did not dig deep under old sea rock.
-feedback.vi: Khủng long đi trên cạn. Chúng không đào sâu xuống dưới lớp đá biển cổ.
+feedback.en: A fossil is as old as its layer. Digging cannot change that.
+feedback.vi: Hoá thạch cổ bằng lớp đá chứa nó. Đào xuống cũng không đổi điều đó.
 label.en: Dinosaurs dug down under the rock
 label.vi: Khủng long đào xuống dưới lớp đá
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: một con khủng long nhỏ đang cào đất trước một hang. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): small dinosaur digging burrow illustration
@@ -692,8 +707,8 @@ image.alt.vi: Con khủng long nhỏ đang đào hang
 
 #### option q5_floated
 correct: false
-feedback.en: Fossils are rock stuck inside rock. They cannot float up through it.
-feedback.vi: Hoá thạch là đá kẹt trong đá. Chúng không thể nổi lên xuyên qua đá.
+feedback.en: A fossil is as old as its layer. It cannot float up through rock.
+feedback.vi: Hoá thạch cổ bằng lớp đá chứa nó. Nó không thể nổi lên xuyên qua đá.
 label.en: The fossils floated up through the rock
 label.vi: Hoá thạch nổi lên xuyên qua đá
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng nền: một hoá thạch bọ ba thuỳ lơ lửng giữa các lớp đá, quanh nó vài bọt tròn như đang nổi. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): fossil floating between rock layers bubbles illustration
@@ -727,8 +742,9 @@ explanation_correct.en: Each layer formed at a different time. Fossils in lower 
 explanation_correct.vi: Mỗi lớp hình thành vào một thời khác nhau. Hoá thạch ở lớp thấp hơn đã sống sớm hơn.
 explanation_wrong.en: It is false. A cliff holds many layers, and each comes from a different time.
 explanation_wrong.vi: Câu này sai. Một vách đá có nhiều lớp, mỗi lớp từ một thời khác nhau.
-feedback_true.en: A tall cliff took millions of years to build, layer by layer.
-feedback_true.vi: Một vách đá cao mất hàng triệu năm để hình thành, từng lớp một.
+feedback_true.en: A tall cliff is built layer by layer, and each layer comes later.
+feedback_true.vi: Một vách đá cao được tạo nên từng lớp một, và mỗi lớp có sau lớp trước.
+> dựa trên đoạn 2 ("Each new layer settles on top"), đoạn 3 ("fossils in lower layers are older"), đoạn 4 (mỗi lớp giữ xương, vỏ riêng). SK-151: đổi `feedback_true` (bỏ "millions of years", đoạn không còn số; K10, K16); `explanation_*` giữ (đã có lý do); `version` giữ.
 > DOK 3: bắt lỗi lời Na (ý sai `all_fossils_same_age`). Câu `statement` mười một từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu bảy và sáu từ. Ảnh vách đá tả vật được nói tới, không lộ đáp án.
 
 ## Câu hỏi mở
@@ -742,7 +758,7 @@ version: 1
 dok: 3
 prompt.en: Why do scientists always note which layer a fossil came from?
 prompt.vi: Vì sao các nhà khoa học luôn ghi lại hoá thạch được lấy từ lớp nào?
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 5:2: mặt cắt một vách đá dài nhiều lớp, mỗi lớp có một hoá thạch khác nhau (gò đá nhiều lớp, bọ ba thuỳ, cúc đá, răng thú) từ thấp lên cao; bên phải một cái bàn chải nhỏ và một cái xẻng nhỏ nằm trên mỏm đá (không có người, không tay). Không mũi tên, không chữ, không dấu hỏi. Từ khoá tìm ảnh (EN): long cliff fossils in layers small brush trowel illustration
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 5:2: mặt cắt một vách đá dài nhiều lớp, mỗi lớp có một hoá thạch khác nhau (gò đá nhiều lớp, bọ ba thuỳ, xương khủng long, răng thú; bỏ cúc đá, SK-151) từ thấp lên cao; bên phải một cái bàn chải nhỏ và một cái xẻng nhỏ nằm trên mỏm đá (không có người, không tay). Không mũi tên, không chữ, không dấu hỏi. Từ khoá tìm ảnh (EN): long cliff fossils in layers small brush trowel illustration
 image.alt.en: A long cliff with a different fossil in each layer
 image.alt.vi: Vách đá dài, mỗi lớp một hoá thạch khác
 hints.1.en: Think about what a layer tells you about time.
@@ -751,7 +767,7 @@ hints.2.en: What would happen if the fossils got mixed up?
 hints.2.vi: Điều gì sẽ xảy ra nếu các hoá thạch bị trộn lẫn?
 sample.en: The layer shows how old the fossil is. Lower layers are older. Without the layer, scientists could not place the fossil in Earth's story.
 sample.vi: Lớp đá cho biết hoá thạch cổ tới đâu. Lớp thấp hơn thì cổ hơn. Nếu không biết lớp, các nhà khoa học không xếp được hoá thạch vào câu chuyện của Trái Đất.
-> Câu hỏi mười một từ; câu mẫu hai mươi bốn từ, câu dài nhất mười hai từ (giới hạn bốn mươi). Ý chấm năm, bốn, năm từ. Hình có bàn chải, xẻng nhỏ để gợi việc đào cẩn thận; chỉ là đồ vật nằm yên, không là chủ thể (G2).
+> dựa trên đoạn 3 (hoá thạch cổ bằng lớp chứa nó) và đoạn 5 (thứ tự đúng, "history in order"); SK-151: giữ nguyên chữ. Câu hỏi mười một từ; câu mẫu hai mươi bốn từ, câu dài nhất mười hai từ (giới hạn bốn mươi). Ý chấm năm, bốn, năm từ. Hình có bàn chải, xẻng nhỏ để gợi việc đào cẩn thận; chỉ là đồ vật nằm yên, không là chủ thể (G2).
 
 #### point open_age
 text.en: The layer shows the age
@@ -767,7 +783,7 @@ text.vi: Hoá thạch xếp đúng thứ tự
 
 ## Từ vựng
 
-> Bốn từ core (bury, trilobite, ammonite, fossil record), cả bốn in đậm một lần ở phần Đọc. Không lặp từ core đã học (`fossil`, `skeleton`, `footprint`, `sediment`, `imprint`, `sedimentary_rock`, `deposition`, `layer`, `evidence`).
+> SK-151: ba từ core (bury, trilobite, fossil record), cả ba in đậm một lần ở phần Đọc; bỏ `ammonite` (xoá khối từ, ảnh thẻ từ, khoá `term_keys`; designer grep `same_as` chéo bài, đặc biệt bài 4 thẻ `nautilus` "họ hàng cúc đá" và thẻ từ chủ đề khác). `version` của `new_words` 1 → 2. Bài còn ba từ, đúng mức core 3–5. Không lặp từ core đã học (`fossil`, `skeleton`, `footprint`, `sediment`, `imprint`, `sedimentary_rock`, `deposition`, `layer`, `evidence`).
 
 ### bury
 id: 9661f58d-b1bc-4662-99cf-5b0f0cb4c150
@@ -792,18 +808,6 @@ image.alt.en: A whole trilobite fossil in grey rock
 image.alt.vi: Một hoá thạch bọ ba thuỳ nguyên vẹn trong đá xám
 > [CẦN KIỂM] Tên "trilobite" nghĩa là "ba thuỳ": thuỳ giữa và hai thuỳ bên chạy dọc thân. Nguồn (chưa mở): Natural History Museum (London), "What are trilobites?".
 
-### ammonite
-id: 29d40bd1-abc4-45aa-a25b-e813ac6c9e2c
-tier: core
-term.en: ammonite
-term.vi: cúc đá
-example.en: An ammonite lived inside a coiled shell, like a snail.
-example.vi: Cúc đá sống trong một chiếc vỏ cuộn tròn, giống như ốc sên.
-image.brief: [ảnh] Một hoá thạch cúc đá vỏ xoắn có gờ, nằm trong đá ngoài trời hay trên bãi đá (Commons CC0, CC BY, **không** CC BY-SA); khung thẻ từ 4:3; khác ảnh cúc đá ở Discoverer *Đá và đất* bài 7 nếu được. Không thước, không nhãn, không chữ, không tay. Từ khoá tìm ảnh (EN): ammonite fossil in rock
-image.alt.en: A coiled ammonite fossil in rock
-image.alt.vi: Hoá thạch cúc đá vỏ cuộn trong đá
-> [CẦN KIỂM] Cúc đá là họ hàng của mực, ốc anh vũ (không phải ốc sên); câu ví dụ nói "like a snail" là so dáng vỏ. Nguồn (chưa mở): Natural History Museum (London), "What are ammonites?". Thẻ thưởng bài 4 (ốc anh vũ) nối lại ý họ hàng này.
-
 ### fossil_record
 id: 4d8748fb-22f6-464a-8201-3bd8620bad7a
 tier: core
@@ -814,6 +818,18 @@ example.vi: Hồ sơ hoá thạch cho thấy bọ ba thuỳ sống trước kh�
 image.brief: Dùng lại hình `read_p4`.
 image.alt.en: A cliff with different fossils in different layers
 image.alt.vi: Vách đá có những hoá thạch khác nhau ở từng lớp
+
+### fossil
+id: 704e56e6-c20e-434f-9228-44f0b0f999fa
+tier: extra
+term.en: fossil
+term.vi: hoá thạch
+example.en: A fossil can be a bone or a shell turned to stone.
+example.vi: Hoá thạch có thể là một khúc xương hay một chiếc vỏ đã hoá thành đá.
+image.brief: Dùng lại hình `vocab.fossil` ở bài `trai-dat-chuyen-dong/cac-mang-troi-cham`.
+image.alt.en: The same small fossil on each coast
+image.alt.vi: Cùng một hoá thạch nhỏ ở mỗi bờ
+> SK-151 vòng 2 (09/12): khối thứ tư theo yêu cầu schema. `fossil` đã dạy Scientist *Trái Đất chuyển động* bài 2 (và Discoverer), không in đậm ở phần Đọc, không tính K14; `same_as` theo designer B (đã ghi trong `doc-lich-su-trong-lop-da.json`).
 
 ## Thưởng
 
@@ -859,9 +875,10 @@ image.alt.vi: Con sâu biển mảnh có gai và nhiều chân
 
 - **Block và format:** Khởi động `single_choice` ×2 (w1 ôn `khung-long/hoa-thach-ke-chuyen-khung-long`, w2 ôn `trai-dat-chuyen-dong/chu-trinh-da`; cả hai đã có `id`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `stack` (bốn tầng, không `fixed`, không nhãn tầng, có `background_image`). Thí nghiệm: `home_experiment` (bốn đồ dùng `glass_jar`, `soil`, `rice`, `seeds`; ba Dự đoán, năm bước, ba Quan sát; `minutes: 10`). Quiz: `true_false` ×2 (q6 lời Na), `fill_blank_bank` (bốn thẻ), `single_choice` ×2, `multi_choice` (bốn lựa chọn, **ba** đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `hallucigenia` (common, bộ `earth_history`).
 - **Tham chiếu:** `misconception: all_fossils_same_age` (q6) → `_topic.md`. Không mượn hình bài khác (chỉ ghi "cùng dáng" với bài 2 để designer vẽ thống nhất). Chạy `ids` sau bài 2; bài 4 w2 ôn bài này.
-- **Bold khác dạng từ:** `**trilobites**{trilobite}`, `**ammonites**{ammonite}` (đuôi -s, ghi key cho chắc), `**fossil record**{fossil_record}` (cụm hai chữ). `**bury**` đúng dạng.
+- **SK-151 (09/12):** có `> Câu hỏi trục`; `> dựa trên` ở các câu Quiz và câu hỏi mở. `version`: `new_words` 1 → 2 (bỏ `ammonite`), q2 1 → 2 (ba lựa chọn sai mới `q2_dinosaurs`, `q2_mammals`, `q2_fossils`), q3 1 → 2 (đổi cá/dương xỉ thành bọ ba thuỳ/thú; option `q3_fish_first` → `q3_trilobites_first`, `q3_fern_first` → `q3_mammals_first`), q4 1 → 2 (`q4_gone` → `q4_older`), q5 1 → 2 (đổi nhãn đáp án đúng). Chơi `version` giữ.
+- **Bold khác dạng từ:** `**trilobites**{trilobite}`, `**fossil record**{fossil_record}` (cụm hai chữ). `**bury**` đúng dạng.
 - **Thí nghiệm:** `glass_jar` có chữ "plastic" · "nhựa" ở nhãn (luật `material_label_requires`). Bước một, hai, ba có `adult.*`. Không chữ cấm (đã rà: không "knife", "boiling", "hoá chất"…).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 44 · 40 · 47 · 40 · 44 = 215; câu Dừng lại nghĩ mười lăm; câu hỏi mở mười một; câu mẫu hai mươi chín; ý dài nhất năm; giải thích thí nghiệm bốn mươi bốn (giới hạn bốn mươi lăm, sát). Câu EN dài nhất mười lăm từ (bước năm; prompt q3 câu một mười lăm từ: nếu máy cảnh báo, bỏ "In a cliff,"). Mục tiêu mười hai từ.
+- **Số từ (đếm tay, máy đếm lại; SK-151):** năm đoạn 44 · 38 · 39 · 39 · 38 = 198 (bản cũ 44 · 40 · 47 · 40 · 44 = 215); câu Dừng lại nghĩ mười lăm; câu hỏi mở mười một; câu mẫu hai mươi chín; ý dài nhất năm; giải thích thí nghiệm bốn mươi bốn (giới hạn bốn mươi lăm, sát). Câu EN dài nhất mười lăm từ (bước năm; prompt q3 câu một mười lăm từ: nếu máy cảnh báo, bỏ "In a cliff,"). Mục tiêu mười hai từ.
 - **Nhãn Chơi (SK-116 tạm):** EN dài nhất mười bốn ký tự, từ EN dài nhất mười ("Trilobites"); VI dài nhất mười sáu ("Xương khủng long"). Lời Chơi dài nhất: EN sáu mươi bốn ký tự, VI bảy mươi ba ký tự.
-- **Giọng đọc:** VI không chữ số; nghe thử "bọ ba thuỳ", "cúc đá", "hồ sơ hoá thạch", "Ha-lu-xi-gê-ni-a", "đá mác-ma". EN nghe thử "trilobites", "ammonites", "Hallucigenia".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** bury, trilobite, ammonite, fossil record, jointed, coiled, sedimentary, igneous, metamorphic, quartz, pebble, segment, woodlouse, Hallucigenia.
+- **Giọng đọc:** VI không chữ số; nghe thử "bọ ba thuỳ", "hồ sơ hoá thạch", "Ha-lu-xi-gê-ni-a", "đá mác-ma". EN nghe thử "trilobites", "Hallucigenia".
+- **Từ EN có thể ngoài Starters/Movers/Flyers:** bury, trilobite, fossil record, jointed, sedimentary, igneous, metamorphic, quartz, pebble, segment, woodlouse, Hallucigenia.

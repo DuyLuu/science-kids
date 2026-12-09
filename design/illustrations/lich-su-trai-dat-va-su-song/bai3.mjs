@@ -3,7 +3,7 @@
 // Chạy từ gốc repo: node design/illustrations/lich-su-trai-dat-va-su-song/bai3.mjs [--repo] [lọc]
 import {
   R32, R52, R85, SQ, P45, Q43, B56, E, CL, T, C, gD, pD, cD, rect, ell, r2, rng, at, poly, mix, blob, tornBand, dim,
-  card, docLight, roundWin, shallowWater, seabed, cliff, layerJar, stoneSlab, fossilItem, trilobite, ammonite, jellyfish,
+  card, docLight, roundWin, shallowWater, seabed, cliff, layerJar, stoneSlab, fossilItem, trilobite, fernFossil, jellyfish,
   sponge, snailShell, stromatolite, jawFossil, boneFossil, femurFossil, vertebra, toothFossil, theropod, smallDino,
   deer, leafyTree, burrow, bubbles, rockChunk, waveSea, run,
 } from "./kit14.mjs";
@@ -80,10 +80,10 @@ function p3() {
   return docLight(W, H, sky(W, H * 0.1) + cliff(-10, H * 0.08, W + 20, H * 0.94, five({}, {}), { grass: true, seed: 11 }).svg);
 }
 const SIX = (o = {}) => [
-  { col: CL[0], t: 1 },
+  { col: CL[0], t: 1, items: [["stromatolite", 0.5, 0.38, 54]] },
   { col: CL[1], t: 1.1, items: [["trilobite", 0.26, 0.5, 92, { rot: 80 }], ["trilobite", 0.58, 0.55, 80, { rot: -70 }]] },
   { col: CL[5], t: 0.8 },
-  { col: CL[2], t: 1.2, items: [["ammonite", 0.2, 0.5, 90], ["femur", 0.64, 0.5, 210]] },
+  { col: CL[2], t: 1.2, items: [["femur", 0.5, 0.5, 210]] },
   { col: CL[3], t: 1, items: [["jaw", 0.42, 0.5, 140], ["tooth", 0.78, 0.45, 70]] },
   { col: CL[4], t: 0.7 },
 ];
@@ -97,11 +97,11 @@ function p5() {
   s += waveSea(W, wy, H + 10, { col: E.water, seed: 4, waves: 6 });
   const A = [
     { col: CL[0], t: 0.8 }, { col: CL[1], t: 1, items: [["trilobite", 0.5, 0.5, 46, { rot: 80 }]] },
-    { col: CL[2], t: 1.3, items: [["ammonite", 0.3, 0.5, 44], ["femur", 0.7, 0.5, 80, { rot: -20 }]] }, { col: CL[3], t: 1, items: [["jaw", 0.5, 0.5, 70]] }, { col: CL[4], t: 0.6 },
+    { col: CL[2], t: 1.3, items: [["femur", 0.5, 0.5, 80, { rot: -20 }]] }, { col: CL[3], t: 1, items: [["jaw", 0.5, 0.5, 70]] }, { col: CL[4], t: 0.6 },
   ];
   const B = [
     { col: CL[5], t: 1.2 }, { col: CL[1], t: 0.7, items: [["trilobite", 0.5, 0.5, 40, { rot: -75 }]] },
-    { col: CL[4], t: 1.5, items: [["ammonite", 0.65, 0.5, 40], ["femur", 0.3, 0.5, 74, { rot: 15 }]] }, { col: CL[2], t: 0.9, items: [["jaw", 0.5, 0.5, 64]] }, { col: CL[3], t: 0.8 },
+    { col: CL[4], t: 1.5, items: [["femur", 0.4, 0.5, 74, { rot: 15 }]] }, { col: CL[2], t: 0.9, items: [["jaw", 0.5, 0.5, 64]] }, { col: CL[3], t: 0.8 },
   ];
   s += cliff(-10, H * 0.14, W * 0.34, H * 0.9, A, { grass: true, seed: 3 }).svg;
   s += cliff(W * 0.68, H * 0.2, W * 0.34, H * 0.84, B, { grass: true, seed: 5 }).svg;
@@ -139,21 +139,34 @@ const pred = (lit) => () => docLight(R32.W, R32.H, layerJar(R32.W, R32.H, { laye
 const step = (o) => () => docLight(R85.W, R85.H, layerJar(R85.W, R85.H, o));
 
 // ---------------------------------------------------------------------------
-// Câu q2 (vuông, đáy biển xưa)
+// Câu q2 (vuông, SK-151): bốn thẻ cùng kiểu "hoá thạch trong phiến đá", cùng cỡ, cùng bóng; đáp án đúng không khác kiểu
 function q2(kind) {
-  const { W, H } = SQ, fy = H * 0.78;
-  let s = seabed(W, H, { floorY: fy, col: E.water, seed: 9 });
-  if (kind === "trilobites") s += trilobite(W * 0.32, fy + H * 0.08, H * 0.24, { rot: 70 }) + trilobite(W * 0.7, fy + H * 0.1, H * 0.2, { rot: -78 });
-  if (kind === "ammonites") s += ammonite(W * 0.34, H * 0.36, H * 0.26, { dir: -1 }) + ammonite(W * 0.68, H * 0.6, H * 0.2, { dir: -1 });
-  if (kind === "jellyfish") s += jellyfish(W * 0.32, H * 0.28, H * 0.3, { seed: 3 }) + jellyfish(W * 0.7, H * 0.42, H * 0.24, { seed: 5 });
-  if (kind === "sponges") s += sponge(W * 0.32, fy + 12, H * 0.4, { n: 2, seed: 11, lean: -0.1 }) + sponge(W * 0.72, fy + 12, H * 0.3, { n: 2, seed: 13, lean: 0.1 });
+  const { W, H } = SQ;
+  const RUST = { face: "#A8613F", deep: "#844B2F", light: "#BF7C58" };
+  if (kind === "trilobites") {
+    let s = stoneSlab(W, H, CL[1], { seed: 21 }) + trilobite(W * 0.5, H * 0.5, W * 0.62, { fossil: true, rot: 8 });
+    s += trilobite(W * 0.8, H * 0.82, W * 0.2, { fossil: true, rot: -40 });
+    return docLight(W, H, s);
+  }
+  if (kind === "dinosaurs") {
+    let s = stoneSlab(W, H, RUST, { seed: 22 }) + femurFossil(W * 0.5, H * 0.7, W * 0.66, { rot: 9 });
+    s += vertebra(W * 0.3, H * 0.34, W * 0.2, { rot: 12 }) + vertebra(W * 0.62, H * 0.3, W * 0.2, { rot: -8 });
+    return docLight(W, H, s);
+  }
+  if (kind === "mammals") {
+    let s = stoneSlab(W, H, CL[3], { seed: 23 }) + jawFossil(W * 0.5, H * 0.5, W * 0.78, { rot: 14, dir: -1 });
+    return docLight(W, H, s);
+  }
+  // fossils: vỏ ốc, xương, lá dương xỉ rải trên đá xám; không bọ ba thuỳ
+  let s = stoneSlab(W, H, CL[5], { seed: 24 }) + snailShell(W * 0.3, H * 0.34, W * 0.3, { fossil: true, rot: -20 }) + boneFossil(W * 0.62, H * 0.62, W * 0.42, { rot: -22 }) + fernFossil(W * 0.28, H * 0.74, W * 0.3, { rot: 70 });
   return docLight(W, H, s);
 }
-// Câu q3 (4:5): cá ở lớp 2 từ dưới (1), dương xỉ ở lớp 4 (3)
+// Câu q3 (4:5, SK-151): bọ ba thuỳ ở lớp 2 từ dưới (1), xương hàm thú ở lớp 4 (3); sáng / mờ theo lựa chọn
 function q3(kind) {
   const { W, H } = P45;
-  const layers = [{ col: CL[0] }, { col: CL[1], items: [["fish", 0.4, 0.5, 200, kind === "fish_first" || kind === "same" ? { glow: true } : {}]] }, { col: CL[2] }, { col: CL[3], items: [["fern", 0.56, 0.5, 220, kind === "fern_first" || kind === "same" ? { glow: true, rot: -80 } : { rot: -80 }]] }, { col: CL[4] }];
-  const itemDim = kind === "fish_first" ? { "3:0": true } : kind === "fern_first" ? { "1:0": true } : {};
+  const both = kind === "same";
+  const layers = [{ col: CL[0] }, { col: CL[1], items: [["trilobite", 0.5, 0.5, 170, { rot: 80, glow: kind === "trilobites_first" || both }]] }, { col: CL[2] }, { col: CL[3], items: [["jaw", 0.5, 0.5, 190, { glow: kind === "mammals_first" || both }]] }, { col: CL[4] }];
+  const itemDim = kind === "trilobites_first" ? { "3:0": true } : kind === "mammals_first" ? { "1:0": true } : {};
   return docLight(W, H, sky(W, H * 0.06) + cliff(-10, H * 0.05, W + 20, H * 0.97, layers, { itemDim, grass: true, seed: 19, mist: kind === "nothing" ? 0.82 : 0 }).svg);
 }
 // Câu q4 (4:5, nền kem)
@@ -165,21 +178,13 @@ function q4(kind) {
     return card(W, H, s);
   }
   if (kind === "order") {
-    const layers = [{ col: CL[1], items: [["trilobite", 0.5, 0.5, 150, { rot: 90 }]] }, { col: CL[2], items: [["ammonite", 0.5, 0.5, 150]] }, { col: CL[3], items: [["tooth", 0.5, 0.5, 120]] }];
+    const layers = [{ col: CL[1], items: [["trilobite", 0.5, 0.5, 130, { rot: 90 }]] }, { col: CL[2], items: [["femur", 0.5, 0.5, 190, { rot: -6 }]] }, { col: CL[3], items: [["jaw", 0.5, 0.5, 150]] }];
     return card(W, H, cliff(W * 0.12, H * 0.08, W * 0.76, H * 0.84, layers, { seed: 23 }).svg);
   }
-  if (kind === "gone") {
-    let s = sky(W, H * 0.4) + gD(pD(tornBand(-20, W + 20, H * 0.36, H + 20, 10, 3), C.grass), "paperFlat");
-    s += leafyTree(W * 0.8, H * 0.42, H * 0.26, 4) + deer(W * 0.36, H * 0.42, 0.62, { dir: 1 });
-    const cl = cliff(-10, H * 0.46, W + 20, H * 0.56, [{ col: CL[0] }, { col: CL[2], t: 1.6 }, { col: CL[3] }], { seed: 25 }).svg;
-    s += cl;
-    // bộ xương khủng long nằm trong lớp giữa (xương rời xếp dáng)
-    const by = H * 0.78;
-    let sk = "";
-    for (let i = 0; i < 9; i++) sk += vertebra(W * (0.18 + i * 0.07), by - Math.sin(i / 8 * Math.PI) * 30, 34, { rot: 90 });
-    sk += boneFossil(W * 0.36, by + 60, 120, { rot: 70 }) + boneFossil(W * 0.58, by + 60, 120, { rot: 100 });
-    sk += rockChunk(W * 0.86, by - 30, 50, 34, E.bone, { seed: 5, n: 8 });
-    return card(W, H, s + sk);
+  if (kind === "older") {
+    // hai dải đá chồng nhau: vỏ ốc ở dưới, xương ở trên (khác q4_order: hai dải, vách thấp hơn, không bọ ba thuỳ)
+    const layers = [{ col: CL[4], items: [["snail", 0.5, 0.5, 190, { rot: -16 }]] }, { col: CL[5], items: [["bone", 0.5, 0.5, 280, { rot: -10 }]] }];
+    return card(W, H, cliff(W * 0.12, H * 0.2, W * 0.76, H * 0.6, layers, { seed: 41 }).svg);
   }
   // sound: khủng long há miệng, vòng cung mảnh
   let s = sky(W, H) + gD(pD(tornBand(-20, W + 20, H * 0.82, H + 20, 8, 3), C.grass), "paperFlat");
@@ -255,7 +260,7 @@ function openQ() {
   const { W, H } = R52;
   const layers = [
     { col: CL[0], items: [["stromatolite", 0.14, 0.5, 70]] }, { col: CL[1], items: [["trilobite", 0.32, 0.5, 56, { rot: 80 }]] },
-    { col: CL[2], items: [["ammonite", 0.5, 0.5, 56]] }, { col: CL[3], items: [["tooth", 0.66, 0.5, 48]] }, { col: CL[4] },
+    { col: CL[2], items: [["femur", 0.5, 0.5, 96, { rot: -6 }]] }, { col: CL[3], items: [["tooth", 0.66, 0.5, 48]] }, { col: CL[4] },
   ];
   let s = sky(W, H) + cliff(-10, H * 0.08, W * 0.8, H * 0.94, layers, { grass: true, seed: 29 }).svg;
   // mỏm đá + bàn chải + xẻng nhỏ
@@ -332,16 +337,16 @@ export const jobs = [
   [`${L}.experiment.exp.exp_s4`, step({ layers: JAR3, bean: { layer: 1, fx: 0.18 }, eye: true })],
   [`${L}.experiment.exp.exp_s5`, step({ layers: JAR3, bean: { layer: 1, fx: 0.18 }, extras: "sketch", jx: R85.W * 0.36 })],
   [`${L}.q2.q2_trilobites`, () => q2("trilobites")],
-  [`${L}.q2.q2_ammonites`, () => q2("ammonites")],
-  [`${L}.q2.q2_jellyfish`, () => q2("jellyfish")],
-  [`${L}.q2.q2_sponges`, () => q2("sponges")],
-  [`${L}.q3.q3_fish_first`, () => q3("fish_first")],
-  [`${L}.q3.q3_fern_first`, () => q3("fern_first")],
+  [`${L}.q2.q2_dinosaurs`, () => q2("dinosaurs")],
+  [`${L}.q2.q2_mammals`, () => q2("mammals")],
+  [`${L}.q2.q2_fossils`, () => q2("fossils")],
+  [`${L}.q3.q3_trilobites_first`, () => q3("trilobites_first")],
+  [`${L}.q3.q3_mammals_first`, () => q3("mammals_first")],
   [`${L}.q3.q3_same`, () => q3("same")],
   [`${L}.q3.q3_nothing`, () => q3("nothing")],
   [`${L}.q4.q4_what_lived`, () => q4("what_lived")],
   [`${L}.q4.q4_order`, () => q4("order")],
-  [`${L}.q4.q4_gone`, () => q4("gone")],
+  [`${L}.q4.q4_older`, () => q4("older")],
   [`${L}.q4.q4_sound`, () => q4("sound")],
   [`${L}.q5`, q5Main],
   [`${L}.q5.q5_folded`, () => q5("folded")],

@@ -69,30 +69,33 @@ function p3() {
   return docLight(W, H, s);
 }
 function p4() {
-  const { W, H } = R32, mid = H * 0.5;
-  // nửa trên: bờ biển phủ băng, nước rút xa, đáy nông lộ ra
-  let s = sky(W, mid, "#C9D6DC");
-  s += waveSea(W, mid * 0.5, mid, { col: E.waterGrey, seed: 3, waves: 4 });
-  s += gD(pD(`M-10 ${mid + 10} L-10 ${mid * 0.62} C${W * 0.3} ${mid * 0.6} ${W * 0.5} ${mid * 0.7} ${W * 0.7} ${mid + 10} Z`, E.sand.deep), "paperFlat");
-  s += gD(pD(`M-10 ${mid + 10} L-10 ${mid * 0.66} C${W * 0.3} ${mid * 0.64} ${W * 0.48} ${mid * 0.74} ${W * 0.66} ${mid + 10} Z`, E.sand.face), "paperCut");
-  s += gD(pD(`M-10 ${mid * 0.7} L-10 ${mid * 0.3} C${W * 0.15} ${mid * 0.26} ${W * 0.3} ${mid * 0.4} ${W * 0.4} ${mid * 0.62} C${W * 0.25} ${mid * 0.72} ${W * 0.1} ${mid * 0.7} -10 ${mid * 0.7} Z`, "#E8EEF0"), "paperE");
-  s += gD(pD(`M${W * 0.05} ${mid * 0.4} L${W * 0.28} ${mid * 0.46} L${W * 0.3} ${mid * 0.5} L${W * 0.06} ${mid * 0.46} Z`, "#BFCDD3"), "paperCut");
-  // dải giấy chia
-  s += gD(rect(-5, mid - 5, W + 10, 10, T.diep), "paperFlat");
-  // nửa dưới: trời tối, vệt sáng đá vũ trụ xa
-  s += rect(-5, mid + 5, W + 10, H, E.skyDark);
-  s += spaceBg(W, H - mid - 5, { seed: 9, n: 10 }).replace(/<rect[^>]*\/>/, "").replace(/<g /, `<g transform="translate(0 ${mid + 5})" `);
-  s += spaceRock(W * 0.62, H * 0.74, 18, { ang: -150, len: 7 });
-  s += gD(pD(tornBand(-20, W + 20, H * 0.92, H + 20, 10, 5, 80), "#2A2629"), "paperFlat");
+  // SK-151 vòng 3: một khung, đúng chữ đoạn bốn: đá vũ trụ rơi, bụi xám che Mặt Trời mờ, cây thấp ngừng lớn (không con vật, không băng)
+  const { W, H } = R32, gy = H * 0.7;
+  let s = sky(W, gy, E.skyDark);
+  s += spaceBg(W, gy, { seed: 9, n: 10 }).replace(/<rect[^>]*\/>/, "");
+  s += spaceRock(W * 0.76, H * 0.2, 16, { ang: -150, len: 6 });
+  s += gD(cD(W * 0.3, H * 0.34, H * 0.12, "#E8C66A", ' opacity="0.6"') + cD(W * 0.3, H * 0.34, H * 0.078, "#F6DE9A", ' opacity="0.6"'), "paperCut");
+  s += greyCloud(W * 0.24, H * 0.4, W * 0.34, { seed: 3, col: "#6F6A66", deep: "#58534F", light: "#8A8581" });
+  s += greyCloud(W * 0.38, H * 0.36, W * 0.24, { seed: 6, col: "#7E7A76", deep: "#66625E", light: "#9A9692" });
+  s += greyCloud(W * 0.14, H * 0.28, W * 0.2, { seed: 8, col: "#7E7A76", deep: "#66625E", light: "#9A9692" });
+  // đất xám và cây thấp, màu xỉn
+  s += gD(pD(tornBand(-20, W + 20, gy, H + 20, 8, 3), "#4C4A40"), "paperFlat") + gD(pD(tornBand(-20, W + 20, gy + 8, H + 20, 7, 4), "#6A6A52"), "paperCut");
+  s += fernBush(W * 0.14, H * 0.9, H * 0.16, { seed: 3 }) + fernBush(W * 0.42, H * 0.96, H * 0.13, { seed: 5 });
+  s += fernBush(W * 0.66, H * 0.92, H * 0.15, { seed: 7 }) + fernBush(W * 0.9, H * 0.97, H * 0.12, { seed: 9 });
+  s += gD(rect(-5, -5, W + 10, H + 10, "#3E3A3F", ' opacity="0.18"'), "paperCut");
   return docLight(W, H, s);
 }
 function p5() {
+  // SK-151: đồng cỏ vắng, rừng thưa; chồn nhỏ ở miệng hang, vài con vật nhỏ đi vào chỗ trống, vài cây mới mọc, hộp sọ ở góc
   const { W, H } = R32, gy = H * 0.62;
   let s = sky(W, gy) + dayCloud(W * 0.7, H * 0.14, W * 0.2, 4);
-  s += leafyTree(W * 0.12, gy + 10, H * 0.4, 3) + leafyTree(W * 0.86, gy + 6, H * 0.34, 7) + leafyTree(W * 0.62, gy + 4, H * 0.24, 9);
+  s += leafyTree(W * 0.08, gy + 10, H * 0.38, 3) + leafyTree(W * 0.92, gy + 6, H * 0.3, 7);
   s += grass(W, H, gy, 7);
-  s += smallMammal(W * 0.28, H * 0.84, 1.3, { kind: "weasel" }) + smallMammal(W * 0.52, H * 0.76, 1.3, { kind: "deerlet", dir: -1 }) + smallMammal(W * 0.72, H * 0.9, 1.4, { kind: "horselet" }) + smallMammal(W * 0.44, H * 0.95, 1, { kind: "shrew", dir: -1 });
-  s += dinoSkull(W * 0.9, H * 0.98, W * 0.16, { dir: -1 });
+  s += burrow(W * 0.62, H * 0.84, W * 0.2) + smallMammal(W * 0.5, H * 0.86, 1.3, { kind: "weasel" });
+  s += smallMammal(W * 0.24, H * 0.94, 1, { kind: "shrew", dir: 1 }) + smallMammal(W * 0.8, H * 0.96, 1, { kind: "shrew", dir: -1 });
+  // cây mới mọc: ba cây non nhỏ trên đồng trống
+  s += leafyTree(W * 0.38, gy + 40, H * 0.13, 11) + leafyTree(W * 0.74, gy + 36, H * 0.11, 12) + leafyTree(W * 0.2, gy + 56, H * 0.1, 13);
+  s += dinoSkull(W * 0.92, H * 0.99, W * 0.14, { dir: -1 });
   return docLight(W, H, s);
 }
 function think(kind) {
@@ -173,8 +176,8 @@ function q4(kind) {
 // Câu q5 (4:5, nền kem)
 function q5(kind) {
   const { W, H } = P45, gy = H * 0.78;
-  if (kind === "sea_reptile") return card(W, H, seabed(W, H, { floorY: H * 0.86, col: E.water, seed: 5 }) + seaReptile(W * 0.4, H * 0.5, 1.6));
-  let s = sky(W, gy) + grass(W, H, gy, 15);
+  let s = sky(W, gy, kind === "plant" ? "#B8C7CD" : E.skyBlue) + grass(W, H, gy, 15);
+  if (kind === "plant") s += leafyTree(W * 0.5, gy + 14, H * 0.6, 9);
   if (kind === "burrower") {
     s += burrow(W * 0.7, gy + 40, W * 0.34) + smallMammal(W * 0.3, gy + 60, 2.6, { kind: "shrew", dir: 1 });
     let seeds = "";
@@ -182,7 +185,7 @@ function q5(kind) {
     s += gD(seeds, "paperFlat") + gD(ell(W * 0.88, H * 0.9, 18, 12, "#2E2A24") + cD(W * 0.92, H * 0.89, 7, "#2E2A24"), "paperFlat");
   }
   if (kind === "giant") s += leafyTree(W * 0.82, gy + 6, H * 0.62, 3) + sauropod(W * 0.42, gy + 40, 1.45, { neck: "high" });
-  if (kind === "hunter") s += theropod(W * 0.5, gy + 40, 2.2, { mouth: "closed" });
+  if (kind === "big") s += theropod(W * 0.5, gy + 40, 2.2, { mouth: "closed" });
   return card(W, H, s);
 }
 function openQ() {
@@ -228,8 +231,8 @@ export const jobs = [
   [`${L}.q4.q4_plants`, () => q4("plants")],
   [`${L}.q5.q5_burrower`, () => q5("burrower")],
   [`${L}.q5.q5_giant`, () => q5("giant")],
-  [`${L}.q5.q5_hunter`, () => q5("hunter")],
-  [`${L}.q5.q5_sea_reptile`, () => q5("sea_reptile")],
+  [`${L}.q5.q5_big`, () => q5("big")],
+  [`${L}.q5.q5_plant`, () => q5("plant")],
   [`${L}.open_response.open`, openQ],
 ];
 if (!process.env.SK_NO_RUN) await run(jobs);

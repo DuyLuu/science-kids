@@ -152,7 +152,8 @@ function q2(kind) {
   let s = spaceBg(W, H, { seed: 29, avoid: [[cx, cy, R * 1.5]] });
   if (kind === "melted") s += moltenHalf(cx, cy, R, { seed: 25, drops: 18 });
   if (kind === "rain") s += planetBall(cx, cy, R, "rainy", { seed: 31 });
-  if (kind === "moon") s += planetBall(cx - R * 0.2, cy + R * 0.1, R, "grey", { seed: 33 }) + moonBall(cx + R * 0.95, cy - R * 0.95, R * 0.27, { seed: 7, craters: 3 });
+  // SK-151 (designer A, 09/12): q2_crash thay q2_moon; cùng cỡ quả cầu, hai khối đá nhỏ lao vào mặt ngoài
+  if (kind === "crash") s += planetBall(cx + R * 0.15, cy + R * 0.12, R, "grey", { seed: 33 }) + rockBits([[cx - R * 0.95, cy - R * 0.95, 70], [cx - R * 1.3, cy - R * 0.1, 46]], { seed: 93 });
   if (kind === "frozen") s += planetBall(cx, cy, R, "ice", { seed: 35 });
   return spaceDoc(W, H, s);
 }
@@ -186,6 +187,19 @@ function q3(kind) {
 // Câu q4 (4:5, trời xám)
 function q4(kind) {
   const { W, H } = P45;
+  // SK-151 (designer A, 09/12): q4_iron thay q4_snow, q4_moon thay q4_plants (cùng trời xám, giấy cắt)
+  if (kind === "iron") {
+    let s = earlySky(W, H, "grey") + greyCloud(W * 0.2, H * 0.14, W * 0.42, { seed: 3 }) + greyCloud(W * 0.84, H * 0.86, W * 0.5, { seed: 6 });
+    return docLight(W, H, s + moltenHalf(W * 0.5, H * 0.5, W * 0.3, { seed: 27, drops: 40 }));
+  }
+  if (kind === "moon") {
+    let s = earlySky(W, H, "grey") + greyCloud(W * 0.8, H * 0.52, W * 0.4, { seed: 5 });
+    const rand = rng(8), bits = [];
+    for (let i = 0; i < 12; i++) { const t = (i + 0.5) / 12; bits.push([W * 0.44 + t * W * 0.1 + (rand() - 0.5) * 40, H * 0.66 - t * H * 0.36 + (rand() - 0.5) * 10, 11 + rand() * 12]); }
+    s += rockBits(bits, { col: { face: "#C9B8A6", deep: "#9C8A78", light: "#E2D6C8" }, seed: 9 });
+    s += planetBall(W * 0.5, H * 0.9, W * 0.34, "grey", { seed: 37 }) + moonBall(W * 0.56, H * 0.2, W * 0.1, { seed: 3, craters: 3 });
+    return docLight(W, H, s);
+  }
   if (kind === "steam") return docLight(W, H, earlyLand(W, H, { sky: "grey", gy: H * 0.68, volcanoes: [[W * 0.3, W * 0.42, H * 0.26, "steam"], [W * 0.74, W * 0.36, H * 0.2, "steam"]], clouds: 0, seed: 11 }));
   if (kind === "rain") return docLight(W, H, earlyLand(W, H, { sky: "grey", gy: H * 0.62, rain: true, pools: [[W * 0.5, W * 0.6]], clouds: 2, seed: 13 }));
   if (kind === "snow") {
@@ -276,7 +290,7 @@ export const jobs = [
   [`${L}.arrange.arrange_rain`, () => arrange("rain")],
   [`${L}.q2.q2_melted`, () => q2("melted")],
   [`${L}.q2.q2_rain`, () => q2("rain")],
-  [`${L}.q2.q2_moon`, () => q2("moon")],
+  [`${L}.q2.q2_crash`, () => q2("crash")],
   [`${L}.q2.q2_frozen`, () => q2("frozen")],
   [`${L}.q3.q3_impact`, () => q3("impact")],
   [`${L}.q3.q3_cloud`, () => q3("cloud")],
@@ -284,8 +298,8 @@ export const jobs = [
   [`${L}.q3.q3_volcano`, () => q3("volcano")],
   [`${L}.q4.q4_steam`, () => q4("steam")],
   [`${L}.q4.q4_rain`, () => q4("rain")],
-  [`${L}.q4.q4_snow`, () => q4("snow")],
-  [`${L}.q4.q4_plants`, () => q4("plants")],
+  [`${L}.q4.q4_iron`, () => q4("iron")],
+  [`${L}.q4.q4_moon`, () => q4("moon")],
   [`${L}.q5.q5_from_earth`, () => q5("from_earth")],
   [`${L}.q5.q5_older`, () => q5("older")],
   [`${L}.q5.q5_star`, () => q5("star")],

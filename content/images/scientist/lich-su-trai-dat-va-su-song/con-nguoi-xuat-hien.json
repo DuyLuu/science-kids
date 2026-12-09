@@ -93,7 +93,7 @@
         "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.learn.read.read_p4.jpg",
         "method": "drawn"
       },
-      "title": "A chipped pebble, a hand axe and a bone needle",
+      "title": "A chipped pebble, a shaped stone and a bone needle",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
     },
     "learn.read.read_p5": {
@@ -128,13 +128,13 @@
       "title": "Chipped stones scattered through every layer",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
     },
-    "arrange.arrange_hand_axe": {
+    "arrange.arrange_shaped_stone": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.arrange.arrange_hand_axe.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.arrange.arrange_shaped_stone.jpg",
         "method": "drawn"
       },
-      "title": "A stone hand axe shaped on both sides",
-      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+      "title": "A stone shaped on both sides",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs). SK-151 (designer B, 09/12): đổi tên khoá từ arrange_hand_axe; vẽ lại bằng bai6.mjs."
     },
     "arrange.arrange_pot": {
       "own": {
@@ -179,21 +179,21 @@
     "q1": {
       "same_as": "learn.read.read_p1"
     },
-    "q1.q1_300k": {
+    "q1.q1_last_seconds": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q1.q1_300k.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q1.q1_last_seconds.jpg",
         "method": "drawn"
       },
       "title": "A time strip with a dot at the very end",
-      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs). SK-151 (designer B, 09/12): đổi tên khoá từ q1_300k; vẽ lại bằng bai6.mjs."
     },
-    "q1.q1_300m": {
+    "q1.q1_middle": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q1.q1_300m.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q1.q1_middle.jpg",
         "method": "drawn"
       },
-      "title": "A time strip with a dot two thirds along",
-      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+      "title": "A time strip with a dot in the middle",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs."
     },
     "q1.q1_dinosaurs": {
       "own": {
@@ -214,21 +214,21 @@
     "q2": {
       "same_as": "learn.read.read_p2"
     },
-    "q2.q2_brow_ridge": {
+    "q2.q2_skull": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q2.q2_brow_ridge.jpg",
-        "method": "drawn"
-      },
-      "title": "A thick bony ridge above an old skull's eye",
-      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
-    },
-    "q2.q2_braincase": {
-      "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q2.q2_braincase.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q2.q2_skull.jpg",
         "method": "drawn"
       },
       "title": "A skull with its rounded top lit up",
-      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs). SK-151 (designer B, 09/12): đổi tên khoá từ q2_braincase; vẽ lại bằng bai6.mjs."
+    },
+    "q2.q2_dinosaur": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q2.q2_dinosaur.jpg",
+        "method": "drawn"
+      },
+      "title": "A long-necked dinosaur among ferns",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs."
     },
     "q2.q2_stone_tool": {
       "own": {
@@ -310,7 +310,7 @@
         "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q4.q4_hand_axe.jpg",
         "method": "drawn"
       },
-      "title": "A teardrop-shaped stone hand axe",
+      "title": "A teardrop-shaped shaped stone",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
     },
     "q4.q4_dino_egg": {
@@ -337,13 +337,13 @@
       "title": "Many stones on a dry stream bed",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
     },
-    "q5.q5_hand_axe": {
+    "q5.q5_shaped": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q5.q5_hand_axe.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.q5.q5_shaped.jpg",
         "method": "drawn"
       },
-      "title": "A neat, even hand axe on gravel",
-      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+      "title": "A neat, even shaped stone on gravel",
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs). SK-151 (designer B, 09/12): đổi tên khoá từ q5_hand_axe; vẽ lại bằng bai6.mjs."
     },
     "q5.q5_frost": {
       "own": {
@@ -390,28 +390,14 @@
         "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.open_response.open.jpg",
         "method": "drawn"
       },
-      "title": "A skull and a hand axe in a deep layer",
+      "title": "A skull and a shaped stone in a deep layer",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
     },
     "vocab.early_human": {
       "same_as": "learn.read.read_p3"
     },
-    "vocab.braincase": {
-      "same_as": "q2.q2_braincase"
-    },
-    "vocab.brow_ridge": {
-      "same_as": "q2.q2_brow_ridge"
-    },
     "vocab.stone_tool": {
       "same_as": "learn.read.read_p4"
-    },
-    "vocab.hand_axe": {
-      "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.vocab.hand_axe.jpg",
-        "method": "drawn"
-      },
-      "title": "A teardrop-shaped stone hand axe on a flat rock",
-      "note": "SK-108 (designer, 05/12): vẽ riêng đúng khung để hết lệch khung, giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
     },
     "reward.laetoli_footprints": {
       "own": {
@@ -420,6 +406,17 @@
       },
       "title": "Two trails of footprints in hard grey ash",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "vocab.skull": {
+      "same_as": "q2.q2_skull"
+    },
+    "vocab.fossil": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien.vocab.fossil.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown fossil skull lying on rock",
+      "note": "SK-151 vòng 3 (designer 09/12): bản 4:3 của hình q4_skull (cùng hộp sọ nâu, cùng nền đá), giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai6.mjs (vocabFossil); thay same_as q4.q4_skull để hết lệch khung."
     }
   }
 }

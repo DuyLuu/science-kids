@@ -72,15 +72,15 @@
         "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_p4.jpg",
         "method": "drawn"
       },
-      "title": "An icy shore above, a falling space rock below",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+      "title": "A space rock falling and dust hiding the Sun",
+      "note": "SK-151 vòng 3 (designer 09/12): bỏ nửa hình băng; một khung: đá vũ trụ rơi, Mặt Trời mờ sau bụi xám, cây thấp trên đất xám. Mã bai4.mjs (p4)."
     },
     "learn.read.read_p5": {
       "own": {
         "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.learn.read.read_p5.jpg",
         "method": "drawn"
       },
-      "title": "Many kinds of small mammals across a meadow",
+      "title": "Small animals moving across an empty meadow",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
     },
     "learn.read.read_think_same": {
@@ -236,7 +236,7 @@
         "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q4.q4_survivors.jpg",
         "method": "drawn"
       },
-      "title": "Two small mammals peeping out of a burrow",
+      "title": "Two small animals peeping out of a burrow",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
     },
     "q4.q4_giants": {
@@ -282,21 +282,21 @@
       "title": "A long-necked giant eating leaves from a tree",
       "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
     },
-    "q5.q5_hunter": {
+    "q5.q5_plant": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q5.q5_hunter.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q5.q5_plant.jpg",
         "method": "drawn"
       },
-      "title": "A large meat-eating dinosaur standing still",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+      "title": "A tall leafy plant under a grey sky",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
     },
-    "q5.q5_sea_reptile": {
+    "q5.q5_big": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q5.q5_sea_reptile.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/nhung-lan-tuyet-chung-lon.q5.q5_big.jpg",
         "method": "drawn"
       },
-      "title": "A huge sea reptile swimming alone",
-      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs."
+      "title": "A large dinosaur standing still",
+      "note": "SK-108 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai4.mjs. SK-151 (designer B, 09/12): đổi tên khoá từ q5_hunter; vẽ lại bằng bai4.mjs."
     },
     "q6": {
       "source": "Openverse/Flickr",

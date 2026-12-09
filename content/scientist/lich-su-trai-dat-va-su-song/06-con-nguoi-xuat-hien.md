@@ -27,12 +27,14 @@ vi: Em dùng được hộp sọ và công cụ đá làm bằng chứng về ng
 ## Ý chính
 1.en: Humans appeared very late in Earth's long history.
 1.vi: Con người xuất hiện rất muộn trong lịch sử dài của Trái Đất.
-2.en: Fossil skulls show that there were several kinds of early humans.
-2.vi: Hộp sọ hoá thạch cho thấy từng có nhiều loại người cổ.
-3.en: Stone tools show how early humans' skills changed over time.
-3.vi: Công cụ đá cho thấy tay nghề của người cổ thay đổi theo thời gian.
-> Từ cụ thể tới trừu tượng: con người đến lúc nào → hộp sọ cho biết điều gì → công cụ cho biết tay nghề đổi thay. Câu EN tám, mười một, mười từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn một (trùng nguyên câu); ý hai ↔ đoạn ba (trùng nguyên câu); ý ba ↔ đoạn bốn (trùng nguyên câu, bỏ `**`). Đoạn hai chung với ý hai một từ (skull); máy đếm lại.
+2.en: Several kinds of people once lived, and old skulls show it.
+2.vi: Từng có nhiều loại người, và hộp sọ cổ cho thấy điều đó.
+3.en: Older tools show how people's skills changed over time.
+3.vi: Công cụ cổ hơn cho thấy tay nghề của con người đã đổi thay theo thời gian.
+> Từ cụ thể tới trừu tượng: con người đến lúc nào → hộp sọ cho biết điều gì → công cụ cho biết tay nghề đổi thay. Câu EN tám, mười một, chín từ. K8 (SK-151): ý 1 không thuật ngữ; ý 2 mô tả trước, `skull` (một thuật ngữ) đứng cuối; ý 3 không thuật ngữ in đậm. "Tay nghề đổi thay" không nói "giỏi hơn".
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay 09/12, tính từ nội dung): ý một ↔ đoạn một (câu đầu "Imagine Earth's long history squeezed into a single day.": chung Earth's, long, history = 3; đoạn năm chỉ Earth's = 1); ý hai ↔ đoạn ba (câu đầu "Fossil skulls show that several kinds of people once lived.": chung several, kinds, people, lived, skulls, show = 6; đoạn hai "How can a skull tell us who lived long ago?" chung lived = 1, skull/skulls nếu cùng gốc thì 2); ý ba ↔ đoạn bốn (câu đầu "How do old tools show people's skills?": chung tools, show, people's, skills = 4). Đoạn hai, năm không ghép ý chính riêng.
+> K1–K16 (SK-151, 09/12): bậc **viết lại chữ**; trước trượt khoảng 9/16 (K1 đoạn một mở bằng định nghĩa, K3 `braincase`, `brow ridge`, `hand axes` in đậm trước ý, K5 thiếu câu hỏi trục và câu hỏi dẫn, K8 ý 2 và ý 3 có hai thuật ngữ, K10 q1/q2/q5 chữ ngoài đoạn, K14 = 9, K15 đoạn ba, bốn dày, K16 đoạn năm hai số) → sau 0/16 tự chấm. K14 tay = 3 (skull, early human, stone tool); bỏ `braincase`, `brow ridge`, `hand axe`, và chữ `species` (nói "our kind"). `Neanderthal`, `Indonesia`, `Africa`, `Antarctica`: tên riêng; `Neanderthal` bỏ khỏi chữ bé đọc để khỏi hỏi; `dinosaur` chưa chắc (theo máy). `footprint`, `bone needle`, `clay pot` là danh từ thường.
+> Soát K3, K5, K8, K10, K13: K3 `early humans` đứng sau "Earlier people left clues…", `stone tools` sau "The oldest are pebbles chipped to a sharp edge"; K5 câu hỏi trục dưới `## Đọc`, câu hỏi dẫn ở đoạn hai và bốn, đoạn năm trả lời; K8 xem dòng trên; K10 mọi câu có `> dựa trên đoạn n`, đáp án và lựa chọn có trong đoạn đó; K13 ≤ 15 từ mỗi câu giải thích, gợi ý, phản hồi (đếm tay), có "vì/nên" hay so sánh.
 
 ## Khởi động
 
@@ -57,8 +59,8 @@ explanation_correct.en: Dinosaurs died out millions of years before the first hu
 explanation_correct.vi: Khủng long tuyệt chủng hàng triệu năm trước khi những người đầu tiên xuất hiện.
 explanation_wrong.en: It is false. No person ever saw a living dinosaur.
 explanation_wrong.vi: Câu này sai. Chưa người nào từng thấy một con khủng long còn sống.
-feedback_true.en: Dinosaur fossils lie in much older rock layers than any human fossil.
-feedback_true.vi: Hoá thạch khủng long nằm trong lớp đá cổ hơn rất nhiều so với mọi hoá thạch người.
+feedback_true.en: Dinosaurs died out long before people came.
+feedback_true.vi: Khủng long đã biến mất từ lâu trước khi có người.
 > Đáp án Sai: `explanation_correct` đứng một mình (thẻ ôn). Ý `people_with_dinosaurs` của Discoverer; câu này không gắn key (key ở chủ đề khác). Nếu người A thêm key tương tự vào `_topic.md` chủ đề này thì có thể gắn ở đây (xem Thảo luận).
 
 ### w2
@@ -73,12 +75,12 @@ prompt.vi: Hộp sọ che chở bộ phận nào?
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang nền kem: một chiếc mũ bảo hiểm xe đạp trơn đặt trên bàn gỗ (gợi "che chở", không có đầu người). Không nhãn hiệu, không chữ, không mũi tên.
 image.alt.en: A plain bike helmet on a wooden table
 image.alt.vi: Chiếc mũ bảo hiểm trơn trên bàn gỗ
-hint.en: Think about what sits inside your head.
-hint.vi: Em nghĩ xem bên trong đầu em có gì.
-explanation_correct.en: Yes. The hard skull wraps around the brain and keeps it safe.
-explanation_correct.vi: Đúng rồi. Hộp sọ cứng bọc quanh não và giữ cho não an toàn.
-explanation_wrong.en: The answer is the brain. The skull is a hard case around it.
-explanation_wrong.vi: Đáp án là bộ não. Hộp sọ là lớp vỏ cứng bọc quanh não.
+hint.en: Remember where your skull is.
+hint.vi: Em nhớ xem hộp sọ nằm ở đâu.
+explanation_correct.en: Yes. Your brain is in your head, safe under your skull.
+explanation_correct.vi: Đúng rồi. Não nằm trong đầu, an toàn dưới hộp sọ.
+explanation_wrong.en: The answer is the brain. It is in your head, under your skull.
+explanation_wrong.vi: Đáp án là bộ não. Não nằm trong đầu, dưới hộp sọ.
 > Bốn lựa chọn giấy cắt khung tròn nền kem, mỗi hình một bộ phận đặt riêng trên nền trơn (không cơ thể người, không máu). Hình câu hỏi app ẩn.
 
 #### option w2_brain
@@ -91,8 +93,8 @@ image.alt.vi: Bộ não hồng nhìn nghiêng
 
 #### option w2_heart
 correct: false
-feedback.en: Your heart sits in your chest. Your ribs protect it.
-feedback.vi: Tim nằm trong lồng ngực. Xương sườn che chở tim.
+feedback.en: Your heart sits in your chest, far from your skull.
+feedback.vi: Tim nằm trong ngực em, xa hộp sọ.
 label.en: The heart
 label.vi: Quả tim
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: một quả tim đỏ sẫm dạng giản lược (không phải hình trái tim biểu tượng). Không mũi tên, không chữ.
@@ -101,8 +103,8 @@ image.alt.vi: Quả tim đỏ sẫm
 
 #### option w2_lungs
 correct: false
-feedback.en: Your lungs sit in your chest, behind your ribs.
-feedback.vi: Phổi nằm trong lồng ngực, sau xương sườn.
+feedback.en: Your chest holds your heart and lungs, far from your skull.
+feedback.vi: Ngực em chứa tim và phổi, xa hộp sọ.
 label.en: The lungs
 label.vi: Hai lá phổi
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: hai lá phổi hồng nhạt. Không mũi tên, không chữ.
@@ -111,8 +113,8 @@ image.alt.vi: Hai lá phổi hồng nhạt
 
 #### option w2_stomach
 correct: false
-feedback.en: Your stomach is in your belly. No bone wraps around it.
-feedback.vi: Dạ dày nằm trong bụng. Không có xương nào bọc quanh nó.
+feedback.en: Your tummy holds your stomach, for food.
+feedback.vi: Bụng em chứa dạ dày, để đựng thức ăn.
 label.en: The stomach
 label.vi: Dạ dày
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: một dạ dày hồng cam hình túi cong. Không mũi tên, không chữ.
@@ -141,15 +143,20 @@ explanation_wrong.vi: Câu này đúng. Mỗi lớp mới lắng lên trên các
 feedback_false.en: Mud and sand settle on top of what is already there.
 feedback_false.vi: Bùn và cát lắng lên trên những gì đã có sẵn.
 > Ôn bài 3 (người A), câu chung về luật lớp chồng; người A xác nhận chữ khớp bài 3 (Thảo luận). Bài 3 chưa có id; `ids` chạy theo thứ tự bài 1 → 7.
+> dựa trên bài được trỏ (Khởi động): w1 Discoverer *Khủng long* bài 1; w2 Discoverer *Não bộ và giác quan* bài 1 (`skull` tính K14 ở bài này vì chưa học ở Scientist); w3 bài 3 của chủ đề. Chữ w1 `explanation_*` giữ ("millions of years" thuộc bài được trỏ). `dinosaur` K14 chưa chắc.
 
 ## Đọc
 
-> Năm đoạn, khoảng hai trăm mười bốn từ EN (đếm tay 05/12: bốn mươi, bốn mươi tư, bốn mươi lăm, bốn mươi sáu, ba mươi chín), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, đếm tay): khoảng 248 · 225 · 258 · 276 · 232. VI khoảng 262 · 245 · 250 · 262 · 235. Dưới mức soạn 290 / 270 (đoạn bốn sát; máy đếm lại).
-> Mạch: con người đến rất muộn, dấu vết nào cho ta biết → hộp sọ của ta và hộp sọ cổ khác nhau ở đâu → đã có nhiều loại người, có loại cùng thời với ta → công cụ đá, từ cuội ghè tới kim xương; công cụ cổ nằm lớp sâu → loài người bắt đầu ở châu Phi, đi khắp các châu, vẽ tranh hang.
+> Câu hỏi trục: What do skulls and tools tell us about people long ago? · Hộp sọ và công cụ cho ta biết gì về con người thuở xưa?
+> Viết lại 09/12 (SK-151). Mỗi câu EN ≤ 12 từ (một câu đoạn bốn 14 từ, ghi bên dưới). Ký tự EN (bỏ `**`, đếm tay): khoảng 230 · 193 · 181 · 232 · 191. VI khoảng 230 · 215 · 170 · 227 · 218. Tất cả ≤ 245; đoạn > 235 ký tự: không (EN đoạn bốn 232, VI đoạn bốn 227 sát; máy đếm lại).
+> Mạch: con người đến rất muộn (so với "một ngày"), người xưa để lại dấu vết → hộp sọ cho ta biết gì (câu hỏi dẫn) → nhiều loại người, có loại cùng thời với ta (so với anh chị em họ trong một đại gia đình; vòng 3) → công cụ cổ cho thấy tay nghề đổi thay, lớp sâu cổ hơn (câu hỏi dẫn) → loài người chúng ta bắt đầu ở châu Phi, đi khắp thế giới, làm tranh; hộp sọ và công cụ cho ta biết ai từng sống và tay nghề đổi thay.
 > Dừng lại nghĩ sau đoạn ba: công cụ cổ nhất nằm ở lớp đất nào; đoạn bốn trả lời. Không chấm (D6).
-> Từ in đậm: early humans (đoạn một); braincase, brow ridge (đoạn hai); stone tools, hand axes (đoạn bốn, `hand axe` là `extra`).
-> Hình: năm hình giấy cắt (dải lịch sử Trái Đất; hai hộp sọ nhìn nghiêng; ba hộp sọ trên kệ; ba công cụ; vách hang có tranh). Ảnh hộp sọ, tranh hang thật hiếm khi có CC0, CC BY, và hộp sọ cần đúng một góc để so; nên vẽ giấy cắt theo mẫu bảo tàng.
-> Giọng trung tính: "early humans" · "người cổ" là cách gọi chung các loài người đã tuyệt chủng và họ hàng gần; không dùng "người vượn", "người tiền sử", "tổ tiên khỉ" (xem Thảo luận → pm về thuật ngữ).
+> Từ in đậm: early humans (đoạn một); stone tools (đoạn bốn). Bỏ `braincase`, `brow ridge`, `hand axe` (nói "high, round top", "bony ridge", "stones shaped on both sides").
+> Số (K16): đoạn một không số (chỉ "a single day", "last few seconds"); đoạn hai, ba, bốn, năm không số; `fact` đoạn bốn một cặp số kèm mốc ("ten times older than our kind"). Đoạn năm bỏ "ba trăm nghìn năm" và "bốn mươi nghìn năm" (tránh hai số lớn liền đoạn bốn); mốc "a few seconds of Earth's day" thay.
+> Hình: năm hình giấy cắt (dải lịch sử Trái Đất; hai hộp sọ nhìn nghiêng; ba hộp sọ trên kệ; ba công cụ; vách hang có tranh). Giữ hết ảnh đoạn. Hình `read_p4` (cuội, "rìu tay", kim xương): chữ đoạn bốn nói cuội ghè, đá đẽo hai mặt, mũi nhọn, kim xương, nồi đất nung; designer đối chiếu (nồi đất không có trong hình đoạn bốn, không cần).
+> Giọng trung tính: "early humans" · "người cổ" là cách gọi chung các loài người đã tuyệt chủng và họ hàng gần; không dùng "người vượn", "người tiền sử", "tổ tiên khỉ"; không "giỏi hơn / tiến bộ hơn"; nói "our kind" · "loài người chúng ta" thay `species`.
+> [CẦN KIỂM] so sánh và chữ mới: (1) lịch sử Trái Đất gói trong một ngày, loài người chúng ta đến vài giây cuối (khoảng ba trăm nghìn năm trên bốn tỉ năm trăm bốn mươi triệu năm ≈ sáu giây; đã ghi ở HEAD); (2) vòng 3: "Some lived at the same time as people like us" ví như anh chị em họ cùng sống trong một đại gia đình (các loại người cổ là họ hàng gần của nhau, cùng thời; không đặt người cạnh con vật, không nói loại nào hơn loại nào; thay so sánh chó và mèo cùng làng); (3) thứ tự công cụ: cuội ghè, đá đẽo hai mặt, mũi nhọn, kim xương, rồi nồi đất nung (gốm cổ nhất khoảng hai mươi nghìn năm, muộn hơn kim xương khoảng bốn mươi nghìn năm; HEAD đã ghi); (4) `fact`: công cụ đá cổ nhất hơn ba triệu năm so với loài người chúng ta khoảng ba trăm nghìn năm: "hơn mười lần" (3,3 triệu / 0,3 triệu = 11). Vòng 3 (K16, mốc rỗng): `fact` đổi sang mốc đồng hồ một ngày của đoạn một: [CẦN KIỂM] ba triệu ba trăm nghìn năm trên bốn tỉ năm trăm bốn mươi triệu năm, nhân tám mươi sáu nghìn bốn trăm giây ≈ sáu mươi ba giây, tức "khoảng một phút trước lúc hết ngày" (cùng thang với "vài giây cuối" của loài người chúng ta, khoảng sáu giây). Thẻ Laetoli `fact`: thêm "Lâu trước cả những bức tranh hang" (tranh hang đã có ở đoạn năm; dấu chân khoảng ba triệu sáu trăm nghìn năm, tranh hang cổ nhất khoảng bốn mươi lăm tới năm mươi mốt nghìn năm: [CẦN KIỂM] đã ghi ở thẻ).
+> Soát K3, K5, K8, K10, K13 vòng 3 (09/12): K10: w1 `feedback_true` chỉ "Dinosaurs died out long before people came" (Discoverer *Khủng long* bài 1); w2 chỉ "heart… far from your skull", "chest holds your heart and lungs", "tummy holds your stomach", "brain… under your skull" (Discoverer *Não bộ* bài 1), bỏ `ribs`; q4 hai lựa chọn sai trứng, dương xỉ giữ (pm nhận biên là nhẹ). K12: hint w2, q2, q5 không nói đáp án. K13: q3 `explanation_correct` có "so". K4: so sánh "anh chị em họ" thay chó, mèo; nhạy cảm: arrange_needle bỏ "great skill… came late" (nay "People made new kinds of tools later"); đoạn ba thêm "the others died out" cạnh "several kinds". Đếm tay (±5): đoạn ba EN ~206, VI ~215.
 
 ### read
 id: e3c8431e-8de4-4b38-a095-5bc5eb103ecf
@@ -160,24 +167,24 @@ stop.question.en: Old tools lie buried in layers of soil. Where would the oldest
 stop.question.vi: Công cụ cổ nằm vùi trong các lớp đất. Công cụ cổ nhất sẽ ở đâu?
 
 #### paragraph read_p1
-text.en: Humans appeared very late in Earth's long history. If Earth's history were one day, our species would arrive in its last seconds. The dinosaurs had died out long before. Scientists study the clues **early humans** left: skulls, teeth, footprints and tools.
-text.vi: Con người xuất hiện rất muộn trong lịch sử dài của Trái Đất. Nếu cả lịch sử Trái Đất là một ngày, loài người chúng ta chỉ đến trong vài giây cuối. Khủng long đã tuyệt chủng từ rất lâu trước đó. Nhà khoa học tìm hiểu dấu vết người cổ để lại: hộp sọ, răng, dấu chân, công cụ.
+text.en: Imagine Earth's long history squeezed into a single day. People like us arrive in the last few seconds. Dinosaurs died out long before any people. Earlier people left clues: skulls, footprints and tools. We call them **early humans**.
+text.vi: Hãy gói cả lịch sử dài của Trái Đất vào một ngày. Con người như chúng ta chỉ đến vào vài giây cuối. Khủng long đã biến mất từ lâu trước khi có người. Người xưa để lại dấu vết: hộp sọ, dấu chân và công cụ. Ta gọi họ là người cổ.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `historyDay` khung 3:2 (khung `read_paragraph`) nền kem: một dải giấy dài uốn thành vòng như mặt đồng hồ không số, từ màu xanh đậm (đêm) qua cam (bình minh), vàng (trưa) tới tím (tối); gần hết vòng là các mảnh nhỏ: vệt sóng biển, cá, dương xỉ, khủng long, rồi một mẩu cực nhỏ màu sáng ngay sát điểm cuối vòng. Không kim, không số, không người, không mũi tên, không chữ.
 image.alt.en: Earth's history as one day, with humans at the end
 image.alt.vi: Lịch sử Trái Đất như một ngày, con người ở cuối
 > [CẦN KIỂM] Trái Đất khoảng bốn tỉ năm trăm bốn mươi triệu năm tuổi; loài người chúng ta (*Homo sapiens*) khoảng ba trăm nghìn năm; quy ra một ngày hai mươi bốn giờ thì khoảng sáu giây cuối (biên tập tự tính: ba trăm nghìn chia bốn tỉ năm trăm bốn mươi triệu, nhân tám mươi sáu nghìn bốn trăm giây). Chi người (*Homo*) khoảng hai triệu tám trăm nghìn năm, tức gần một phút cuối; câu nói "our species", nên "last seconds" đúng. Nguồn (chưa mở): Smithsonian National Museum of Natural History, "Human Evolution Timeline Interactive"; Natural History Museum (London), "Human evolution: our family tree". Dấu chân: Laetoli, Tan-da-ni-a, khoảng ba triệu sáu trăm nghìn năm (xem thẻ thưởng).
 
 #### paragraph read_p2
-text.en: Skulls are some of the best clues. Our skulls have a high, rounded **braincase** and a flat face. Above our eyes is only a small **brow ridge**. Many older skulls have a low braincase and a big brow ridge. Their faces stick out more.
-text.vi: Hộp sọ là một trong những dấu vết quý nhất. Hộp sọ của chúng ta có vòm sọ cao, tròn và khuôn mặt phẳng. Phía trên mắt chỉ có gờ mày nhỏ. Nhiều hộp sọ cổ hơn có vòm sọ thấp và gờ mày to. Phần mặt của chúng nhô ra phía trước nhiều hơn.
+text.en: How can old bones tell us who lived long ago? Look at the shape of a skull. Our skulls have a high, round top and a flat face. Many old skulls have a low top and a big bony ridge. Their faces stick out more.
+text.vi: Làm sao xương cổ cho ta biết ai từng sống thuở xưa? Em hãy nhìn hình dạng hộp sọ. Hộp sọ của chúng ta có phần trên cao, tròn và khuôn mặt phẳng. Nhiều hộp sọ cổ có phần trên thấp và một gờ xương to. Mặt của chúng nhô ra nhiều hơn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `twoSkulls` khung 3:2 (khung `read_paragraph`) nền kem: hai hộp sọ màu ngà nhìn nghiêng, đặt ngang hàng, cùng hướng, cùng cỡ. Trái: hộp sọ người ngày nay (vòm sọ cao tròn, trán đứng, gờ mày nhỏ, mặt phẳng, có cằm). Phải: hộp sọ cổ kiểu Nê-an-đéc-tan (vòm sọ dài thấp, gờ mày to, mặt nhô, không cằm). Không da, không mặt người, không máu, không mũi tên, không vạch, không chữ. Vẽ theo ảnh hộp sọ phục chế ở bảo tàng, không chép ảnh.
 image.alt.en: Two skulls side by side, one modern and one older
 image.alt.vi: Hai hộp sọ: một của người nay, một cổ hơn
 > [CẦN KIỂM] Hộp sọ *Homo sapiens*: vòm sọ cao, tròn; mặt phẳng nằm dưới thuỳ trán; gờ mày nhỏ; có cằm. Hộp sọ nhiều loài người cổ (*Homo erectus*, người Nê-an-đéc-tan): vòm sọ dài, thấp; gờ mày to; mặt nhô ra trước. Nguồn (chưa mở): Smithsonian Human Origins, "Homo sapiens", "Homo neanderthalensis", "Homo erectus"; Australian Museum, "Homo sapiens - modern humans". Tên VI [CẦN KIỂM thuật ngữ]: braincase "vòm sọ" (hay "hộp não"), brow ridge "gờ mày" (gờ trên hốc mắt).
 
 #### paragraph read_p3
-text.en: Fossil skulls show that there were several kinds of early humans. Neanderthals lived in Europe and Asia. Small humans lived on an island in Indonesia. Some of these kinds lived at the same time as our species. Today, our species is the only kind left.
-text.vi: Hộp sọ hoá thạch cho thấy từng có nhiều loại người cổ. Người Nê-an-đéc-tan sống ở châu Âu và châu Á. Một loại người nhỏ bé sống trên một hòn đảo ở In-đô-nê-xi-a. Có loại sống cùng thời với loài người chúng ta. Ngày nay, chỉ còn loài người chúng ta.
+text.en: Old fossils show that several kinds of people once lived. Some lived at the same time as people like us. That is like cousins living in one big family. Today, only our kind is left, and the others died out.
+text.vi: Hoá thạch cổ cho thấy từng có nhiều loại người. Có loại sống cùng thời với người như chúng ta. Giống như anh chị em họ sống trong một đại gia đình. Ngày nay chỉ còn loại người của chúng ta, các loại khác đã biến mất.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `skullShelf` khung 3:2 (khung `read_paragraph`) nền kem: một kệ gỗ bảo tàng hai tầng, ba hộp sọ màu ngà nhìn thẳng từ phía trước, cỡ khác nhau rõ (tầng trên: một hộp sọ to vòm cao, một hộp sọ to gờ mày dày; tầng dưới: một hộp sọ nhỏ hẳn). Khác góc nhìn với đoạn hai (nhìn thẳng, không nhìn nghiêng). Không nhãn, không thẻ tên, không mặt người, không mũi tên, không chữ.
 image.alt.en: Three skulls of different sizes on a museum shelf
 image.alt.vi: Ba hộp sọ khác cỡ trên kệ bảo tàng
@@ -206,16 +213,18 @@ image.alt.vi: Đá ghè rải rác ở mọi lớp
 > Ba hình là kết quả, không chấm; đoạn bốn trả lời (và w3 đã ôn). Câu hỏi hai câu, tám và năm từ; lựa chọn dài nhất năm từ.
 
 #### paragraph read_p4
-text.en: **Stone tools** show how early humans' skills changed over time. The oldest, over three million years old, are sharp chipped pebbles. Later came **hand axes**, shaped carefully on both sides. Much later came thin stone points and bone needles. Older tools usually lie in deeper layers.
-text.vi: Công cụ đá cho thấy tay nghề của người cổ thay đổi theo thời gian. Cổ nhất là những hòn cuội ghè sắc, hơn ba triệu năm tuổi. Sau đó có rìu tay, đẽo kỹ cả hai mặt. Muộn hơn nhiều mới có mũi nhọn đá mỏng và kim xương. Công cụ cổ hơn thường nằm ở lớp sâu hơn.
+text.en: Deeper layers hold older tools that show people's skills. The oldest are pebbles chipped to a sharp edge. We call them **stone tools**. Later came stones with neat chips on both sides. Then came thin points, bone needles and clay pots.
+text.vi: Lớp sâu hơn giữ công cụ cổ hơn, cho thấy tay nghề của con người. Cổ nhất là những hòn cuội ghè sắc cạnh. Ta gọi chúng là công cụ đá. Sau đó có đá đẽo, vết ghè đều ở cả hai mặt. Rồi tới mũi nhọn mỏng, kim xương và nồi đất nung.
+fact.en: The oldest stone tools are over three million years old. On Earth's one-day clock, that is about a minute before the end!
+fact.vi: Những công cụ đá cổ nhất đã hơn ba triệu năm tuổi. Trên đồng hồ một ngày của Trái Đất, đó là khoảng một phút trước lúc hết ngày!
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `toolRow` khung 3:2 (khung `read_paragraph`) nền kem: ba công cụ đặt ngang hàng, đọc trái sang phải (cũ tới mới), trên nền giấy nâu cát: trái một hòn cuội xám bị ghè vài nhát ở một đầu; giữa một rìu tay hình giọt nước đẽo đều hai mặt; phải một kim xương mảnh màu ngà có lỗ xâu. Không tay, không người, không thước, không mũi tên, không chữ.
-image.alt.en: A chipped pebble, a hand axe and a bone needle
-image.alt.vi: Hòn cuội ghè, rìu tay và kim xương
+image.alt.en: A chipped pebble, a shaped stone and a bone needle
+image.alt.vi: Hòn cuội ghè, hòn đá đẽo và kim xương
 > [CẦN KIỂM] (1) Công cụ đá cổ nhất được biết: Lomekwi 3 (Kê-ni-a), khoảng ba triệu ba trăm nghìn năm; chưa rõ loài nào làm, có thể là họ hàng của người trước chi *Homo*: "early humans" ở đây hiểu rộng. (2) Rìu tay (Acheulean) từ khoảng một triệu bảy trăm sáu mươi nghìn năm. (3) Mũi nhọn đá mỏng từ khoảng năm trăm tới ba trăm nghìn năm; kim xương có lỗ từ khoảng năm mươi tới bốn mươi nghìn năm. (4) Luật lớp chồng: lớp sâu thường cổ hơn. Nguồn (chưa mở): Smithsonian Human Origins, "Early Stone Age Tools", "Middle Stone Age Tools"; Harmand và cộng sự (2015), Nature, "3.3-million-year-old stone tools from Lomekwi 3"; Natural History Museum (London), "Stone tools".
 
 #### paragraph read_p5
-text.en: Our species began in Africa about three hundred thousand years ago. Over time, people spread to every continent except Antarctica. They made art, too. Some cave paintings in Indonesia are over forty thousand years old.
-text.vi: Loài người chúng ta bắt đầu ở châu Phi khoảng ba trăm nghìn năm trước. Dần dần, con người đi tới mọi châu lục, trừ châu Nam Cực. Họ còn làm ra tranh. Có những bức vẽ trên vách hang ở In-đô-nê-xi-a đã hơn bốn mươi nghìn năm tuổi.
+text.en: Our kind began in Africa, in the last few seconds. People spread across the world. They made art on cave walls, too. So skulls and tools show who lived, and how skills changed.
+text.vi: Loài người chúng ta bắt đầu ở châu Phi, trong vài giây cuối. Con người đi khắp thế giới. Họ còn vẽ tranh trên vách hang. Vì vậy hộp sọ và công cụ cho ta biết ai từng sống, và tay nghề đã đổi thay thế nào.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `caveArt` khung 3:2 (khung `read_paragraph`): một vách hang đá vàng nâu, trên vách là hình một con vật bốn chân (dáng lợn rừng hay bò rừng) vẽ bằng màu đỏ son, nét giản lược như tranh hang cổ, ánh sáng dịu từ cửa hang. Không tay in, không người, không đèn, không mũi tên, không chữ. Không chép tranh hang thật nào (bản quyền ảnh chụp).
 image.alt.en: A red animal painting on a cave wall
 image.alt.vi: Hình con vật màu đỏ vẽ trên vách hang
@@ -224,32 +233,32 @@ image.alt.vi: Hình con vật màu đỏ vẽ trên vách hang
 ### new_words
 id: d91d8d91-365d-4190-bfd5-a3343c919d10
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: early_human, braincase, brow_ridge, stone_tool
+term_keys: early_human, skull, stone_tool, fossil
 
 ## Chơi
 
 > Tầng `arrange_board` / `stack` (khớp `thinking_tool: layer`): một hố đào nhìn mặt cắt năm lớp, lớp trên mới nhất, lớp dưới cổ nhất; bé đặt mỗi đồ vật tìm được vào đúng lớp. Năm ô, **không ô mốc**, không nhãn tầng, bé đặt năm thẻ (từ trên xuống): nồi đất nung → kim xương → mũi nhọn đá → rìu tay → hòn cuội ghè. Có hình nền. Chế độ `check_all`.
-> Bậc 2 (cột Scientist bảng SK-081: `stack` không mốc). Nối đoạn bốn (thứ tự công cụ, lớp sâu cổ hơn) và w3 (luật lớp chồng của bài 3). Nồi đất nung không có trong đoạn đọc: bé suy từ "đồ mới nhất nằm trên cùng" và từ chất liệu (đất nung, không phải đá ghè); `feedback` giúp.
+> Bậc 2 (cột Scientist bảng SK-081: `stack` không mốc). Nối đoạn bốn (thứ tự công cụ, lớp sâu cổ hơn) và w3 (luật lớp chồng của bài 3). SK-151 (K10): đoạn bốn nay nói đủ năm thẻ theo thứ tự ("pebbles chipped… Later came stones shaped on both sides, thin points, bone needles and clay pots"; "Older tools usually lie in deeper layers"); thẻ `arrange_hand_axe` → `arrange_shaped_stone` (bỏ `hand axe`), ảnh và thứ tự giữ; `version` 1 → 2 (vòng 4, 09/12: đổi thẻ, đổi `start`, thẻ `arrange_pebble` bỏ "simplest" → "the oldest kind of tool"). `> dựa trên đoạn 4`.
 > Năm thẻ vuông giấy cắt cùng nền kem (một kiểu hình). Nhãn thẻ: EN tối đa mười bốn, VI tối đa mười sáu ký tự; từ EN dài nhất bảy ký tự. Không trùng câu Quiz: q3 xếp mốc lịch sử (khủng long, công cụ đầu tiên, loài người, tranh hang), không xếp lại năm đồ này.
 > Kề nhau: bài 5 `row`, bài 7 `axis`. Bài 3 của người A có thể cũng `stack` (lớp đá), không kề nhau.
 
 ### arrange
 id: 69c7f152-40bc-4cb3-ab41-24098f5d5d39
 type: arrange_board
-version: 1
+version: 2
 layout: stack
 prompt.en: Scientists dig down through a cave floor. Put each find in its layer.
 prompt.vi: Các nhà khoa học đào xuống nền hang. Em đặt mỗi đồ vật tìm thấy vào đúng lớp của nó.
 background_image.brief: [hình vẽ] Giấy cắt style E (SK-108), nền bảng khung dọc 5:6: mặt cắt nền hang nhìn ngang, năm lớp đất đá chồng nhau từ trên xuống, màu sẫm dần (nâu nhạt, vàng đất, nâu đỏ, xám nâu, xám sẫm), mép lớp hơi lượn, trên cùng là mép cỏ và vòm hang tối. Không mũi tên, không chữ, không số, không đồ vật, không xương.
 background_image.alt.en: Five layers of a cave floor, darker going down
 background_image.alt.vi: Năm lớp nền hang, càng xuống càng sẫm
-messages.start.en: Think about which find is the simplest to make.
-messages.start.vi: Em nghĩ xem đồ vật nào làm ra đơn giản nhất.
-messages.done.en: Yes! Deeper layers hold older tools, and skills grew over time.
-messages.done.vi: Đúng rồi! Lớp càng sâu giữ công cụ càng cổ, và tay nghề tiến dần theo thời gian.
+messages.start.en: Think about which find is the oldest kind of tool.
+messages.start.vi: Em nghĩ xem đồ vật nào là loại công cụ cổ nhất.
+messages.done.en: Yes! Deeper layers hold older tools, and skills changed over time.
+messages.done.vi: Đúng rồi! Lớp càng sâu giữ công cụ càng cổ, và tay nghề đổi thay theo thời gian.
 
 #### slot arrange_s1
 answer: arrange_pot
@@ -261,19 +270,19 @@ answer: arrange_needle
 answer: arrange_point
 
 #### slot arrange_s4
-answer: arrange_hand_axe
+answer: arrange_shaped_stone
 
 #### slot arrange_s5
 answer: arrange_pebble
 
-#### card arrange_hand_axe
-label.en: Hand axe
-label.vi: Rìu tay
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), thẻ vuông nền kem mẫu `toolCards`: một rìu tay đá xám nâu hình giọt nước, đẽo đều hai mặt (thấy các mặt ghè lõm). Năm thẻ cùng nền kem, cùng khung, cùng cỡ chủ thể. Khác hình đoạn bốn (bố cục, màu đá khác). Không tay, không mũi tên, không chữ.
-image.alt.en: A stone hand axe shaped on both sides
-image.alt.vi: Rìu tay bằng đá đẽo cả hai mặt
-feedback.en: A hand axe took planning, but it is older than points and needles.
-feedback.vi: Rìu tay cần tính toán, nhưng nó cổ hơn mũi nhọn và kim.
+#### card arrange_shaped_stone
+label.en: Shaped stone
+label.vi: Đá đẽo hai mặt
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), thẻ vuông nền kem mẫu `toolCards`: một hòn đá xám nâu hình giọt nước, đẽo đều hai mặt (thấy các mặt ghè lõm). Năm thẻ cùng nền kem, cùng khung, cùng cỡ chủ thể. Khác hình đoạn bốn (bố cục, màu đá khác). Không tay, không mũi tên, không chữ. (SK-151: thẻ `arrange_hand_axe` đổi tên và nhãn; ảnh giữ.)
+image.alt.en: A stone shaped on both sides
+image.alt.vi: Hòn đá đẽo cả hai mặt
+feedback.en: A shaped stone took planning, but it is older than points and needles.
+feedback.vi: Hòn đá đẽo cần tính toán, nhưng nó cổ hơn mũi nhọn và kim.
 
 #### card arrange_pot
 label.en: Clay pot
@@ -281,8 +290,8 @@ label.vi: Nồi đất nung
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng thẻ: một cái nồi đất nung đáy tròn màu nâu đỏ, miệng hơi sứt. Không hoa văn chữ, không mũi tên, không chữ.
 image.alt.en: A round brown clay pot
 image.alt.vi: Cái nồi đất nung tròn màu nâu
-feedback.en: Clay pots are very new compared with stone tools. Where do new things lie?
-feedback.vi: So với công cụ đá, nồi đất nung rất mới. Đồ mới nằm ở đâu?
+feedback.en: Clay pots came last, after needles. Where do new things lie?
+feedback.vi: Nồi đất nung có sau cùng, sau kim xương. Đồ mới nằm ở đâu?
 
 #### card arrange_pebble
 label.en: Chipped pebble
@@ -290,8 +299,8 @@ label.vi: Hòn cuội ghè
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng thẻ: một hòn cuội xám tròn bị ghè vài nhát ở một đầu, lộ cạnh sắc. Không mũi tên, không chữ.
 image.alt.en: A round pebble chipped sharp at one end
 image.alt.vi: Hòn cuội tròn bị ghè sắc một đầu
-feedback.en: A chipped pebble is the simplest tool of all. Where do the oldest lie?
-feedback.vi: Hòn cuội ghè là công cụ đơn giản nhất. Đồ cổ nhất nằm ở đâu?
+feedback.en: A chipped pebble is the oldest kind of tool. Where do the oldest lie?
+feedback.vi: Hòn cuội ghè là loại công cụ cổ nhất. Đồ cổ nhất nằm ở đâu?
 
 #### card arrange_needle
 label.en: Bone needle
@@ -299,8 +308,8 @@ label.vi: Kim xương
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng thẻ: một cây kim mảnh màu ngà làm từ xương, có lỗ xâu chỉ ở một đầu, nằm chéo trên thẻ. Không chỉ màu, không mũi tên, không chữ.
 image.alt.en: A thin bone needle with an eye
 image.alt.vi: Cây kim xương mảnh có lỗ xâu
-feedback.en: A tiny needle needs great skill, so it came late. Is it the newest?
-feedback.vi: Cây kim nhỏ cần tay nghề cao nên có muộn. Nó có phải mới nhất không?
+feedback.en: People made new kinds of tools later. Is a needle the newest?
+feedback.vi: Con người làm ra những loại công cụ mới về sau. Kim có phải mới nhất không?
 
 #### card arrange_point
 label.en: Stone point
@@ -308,8 +317,8 @@ label.vi: Mũi nhọn đá
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng thẻ: một mũi nhọn đá mỏng hình lá, cạnh sắc, màu xám xanh. Không cán, không dây buộc, không mũi tên, không chữ.
 image.alt.en: A thin, leaf-shaped stone point
 image.alt.vi: Mũi nhọn đá mỏng hình chiếc lá
-feedback.en: A thin point is newer than a hand axe but older than needles.
-feedback.vi: Mũi nhọn mỏng mới hơn rìu tay nhưng cổ hơn kim.
+feedback.en: A thin point is newer than a shaped stone but older than needles.
+feedback.vi: Mũi nhọn mỏng mới hơn hòn đá đẽo nhưng cổ hơn kim.
 > Thẻ trong file không theo thứ tự đúng. `feedback` so thẻ với thẻ khác hay nhắc luật "đồ mới nằm trên", không nói ô số mấy. Nhãn dài nhất EN mười bốn ký tự ("Chipped pebble"), VI mười hai ("Nồi đất nung"); từ EN dài nhất bảy ký tự ("Chipped"). `prompt` mười ba từ (hai câu); `start` chín từ; `done` mười một từ (sáu mươi ba ký tự EN); `feedback` dài nhất bảy mươi ba ký tự EN.
 > [CẦN KIỂM] Đồ gốm cổ nhất khoảng hai mươi nghìn năm (hang Tiên Nhân Động, Trung Quốc), ở nhiều nơi muộn hơn nhiều; luôn muộn hơn kim xương ở cùng một nơi đào là điều thường thấy, không tuyệt đối. Thứ tự năm lớp là mô hình, một hang thật hiếm khi có đủ cả năm. Nguồn (chưa mở): Wu và cộng sự (2012), Science, "Early pottery at 20,000 years ago in Xianrendong Cave"; Smithsonian Human Origins, "Stone tools".
 
@@ -323,44 +332,44 @@ feedback.vi: Mũi nhọn mỏng mới hơn rìu tay nhưng cổ hơn kim.
 ### q1
 id: 684fcc82-8301-49d3-8469-1f932aa4332d
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: When did our species first appear?
-prompt.vi: Loài người chúng ta xuất hiện lần đầu khi nào?
+prompt.en: Squeeze Earth's history into one day. When do people like us arrive?
+prompt.vi: Gói lịch sử Trái Đất vào một ngày. Con người như chúng ta đến lúc nào?
 image.brief: Dùng lại hình `read_p1`.
 image.alt.en: Earth's history as one day, with humans at the end
 image.alt.vi: Lịch sử Trái Đất như một ngày, con người ở cuối
 hint.en: Think about the one-day picture of Earth's history.
 hint.vi: Em nghĩ tới hình lịch sử Trái Đất gói trong một ngày.
-explanation_correct.en: Yes. That is only the last few seconds of Earth's history day.
-explanation_correct.vi: Đúng rồi. Đó chỉ là vài giây cuối trong "một ngày" lịch sử Trái Đất.
-explanation_wrong.en: The answer is about three hundred thousand years ago, in Africa.
-explanation_wrong.vi: Đáp án là khoảng ba trăm nghìn năm trước, ở châu Phi.
-> DOK 1: nhớ lại đoạn một, năm. Bốn lựa chọn giấy cắt khung tròn nền kem mẫu `timeStrip`: cùng một dải thời gian giấy, một chấm sáng ở bốn chỗ khác nhau. Hình câu hỏi app ẩn (mọi lựa chọn có hình), nên dùng lại `read_p1` không lộ đáp án.
-> [CẦN KIỂM] Mốc so sánh: khủng long sống khoảng hai trăm ba mươi tới sáu mươi sáu triệu năm trước; Trái Đất khoảng bốn tỉ năm trăm bốn mươi triệu năm. Nguồn như đoạn một.
+explanation_correct.en: Yes. People like us are very new in Earth's long history.
+explanation_correct.vi: Đúng rồi. Con người như chúng ta rất mới trong lịch sử dài của Trái Đất.
+explanation_wrong.en: The answer is the last few seconds of that day.
+explanation_wrong.vi: Đáp án là vài giây cuối của ngày ấy.
+> dựa trên đoạn 1 ("squeezed into a single day", "People like us arrive in the last few seconds", "Dinosaurs died out long before any people"). SK-151 (K11, K10): bỏ cặp "three hundred thousand / million" (thắng thua một chữ) và số ngoài đoạn; hỏi vị trí trên "một ngày", `version` 1 → 2, id lựa chọn đổi tên. DOK 1: nhớ lại đoạn một. Bốn lựa chọn giấy cắt khung tròn nền kem mẫu `timeStrip`: cùng một dải thời gian, một chấm sáng ở bốn chỗ khác nhau. Hình câu hỏi app ẩn, nên dùng lại `read_p1` không lộ đáp án.
+> [CẦN KIỂM] Mốc so sánh: loài người chúng ta khoảng ba trăm nghìn năm, Trái Đất khoảng bốn tỉ năm trăm bốn mươi triệu năm ≈ sáu giây cuối của một ngày hai mươi bốn giờ; khủng long tuyệt chủng khoảng sáu mươi sáu triệu năm trước ≈ khoảng hai mươi ba giờ ba mươi chín phút. Nguồn như đoạn một.
 
-#### option q1_300k
+#### option q1_last_seconds
 correct: true
-label.en: About three hundred thousand years ago
-label.vi: Khoảng ba trăm nghìn năm trước
+label.en: In the last few seconds
+label.vi: Trong vài giây cuối
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `timeStrip` khung tròn nền kem: một dải giấy ngang chuyển màu từ xanh đậm (trái) tới vàng (phải), một chấm sáng trắng nằm sát mép phải. Bốn lựa chọn cùng dải, chỉ khác chỗ chấm. Không số, không mũi tên, không chữ.
 image.alt.en: A time strip with a dot at the very end
 image.alt.vi: Dải thời gian, chấm sáng ở sát cuối
 
-#### option q1_300m
+#### option q1_middle
 correct: false
-feedback.en: Three hundred million years ago, there were not even dinosaurs yet.
-feedback.vi: Ba trăm triệu năm trước, thậm chí còn chưa có khủng long.
-label.en: About three hundred million years ago
-label.vi: Khoảng ba trăm triệu năm trước
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng dải: chấm sáng nằm ở khoảng hai phần ba dải, lệch phải. Không số, không mũi tên, không chữ.
-image.alt.en: A time strip with a dot two thirds along
-image.alt.vi: Dải thời gian, chấm sáng ở khoảng hai phần ba
+feedback.en: People like us came much later, long after the dinosaurs.
+feedback.vi: Con người như chúng ta đến muộn hơn nhiều, rất lâu sau khủng long.
+label.en: About halfway through the day
+label.vi: Khoảng giữa ngày
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng dải: chấm sáng nằm ngay giữa dải (thay hình hai phần ba cũ; ảnh mới nhỏ, cùng dải). Không số, không mũi tên, không chữ.
+image.alt.en: A time strip with a dot in the middle
+image.alt.vi: Dải thời gian, chấm sáng ở giữa
 
 #### option q1_dinosaurs
 correct: false
-feedback.en: Dinosaurs died out millions of years before any humans lived.
-feedback.vi: Khủng long tuyệt chủng hàng triệu năm trước khi có con người.
+feedback.en: Dinosaurs died out long before any people lived.
+feedback.vi: Khủng long đã biến mất từ lâu trước khi có người.
 label.en: At the same time as dinosaurs
 label.vi: Cùng thời với khủng long
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng dải: chấm sáng nằm gần cuối nhưng còn cách mép phải một đoạn rõ, cạnh một bóng khủng long nhỏ trên dải. Không số, không mũi tên, không chữ.
@@ -369,8 +378,8 @@ image.alt.vi: Dải thời gian, chấm sáng cạnh bóng khủng long
 
 #### option q1_start
 correct: false
-feedback.en: When Earth was new, there was no life at all.
-feedback.vi: Khi Trái Đất mới hình thành, chưa có sự sống nào.
+feedback.en: People like us came only at the very end of the day.
+feedback.vi: Con người như chúng ta chỉ đến ở tận cuối ngày.
 label.en: When Earth first formed
 label.vi: Khi Trái Đất mới hình thành
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng dải: chấm sáng nằm ở sát mép trái. Không số, không mũi tên, không chữ.
@@ -380,45 +389,45 @@ image.alt.vi: Dải thời gian, chấm sáng ở sát đầu
 ### q2
 id: d0d3c57d-2eb0-4c9d-b5f3-106ed98b5433
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: Two skulls side by side, one modern and one older
 image.alt.vi: Hai hộp sọ: một của người nay, một cổ hơn
-sentence.en: On many old skulls, a big {1} sticks out above the eyes.
-sentence.vi: Trên nhiều hộp sọ cổ, một {1} to nhô ra phía trên mắt.
-answers: q2_brow_ridge
-hint.en: Think about the bony part just above where the eyes sit.
-hint.vi: Em nghĩ tới phần xương ngay phía trên chỗ có mắt.
-explanation_correct.en: Yes. A big brow ridge is a clue that a skull is not from our species.
-explanation_correct.vi: Đúng rồi. Gờ mày to là dấu hiệu hộp sọ ấy không phải của loài người chúng ta.
-explanation_wrong.en: The word is brow ridge: the bony ridge above the eyes.
-explanation_wrong.vi: Từ cần điền là gờ mày: gờ xương phía trên mắt.
-> Câu Từ mới (SK-047), DOK 2: ô trống là từ core `brow_ridge`, áp vào "nhiều hộp sọ cổ" (đoạn hai). Câu không chứa "brow", "ridge". Bốn thẻ danh từ số ít, ba thẻ sai là từ core của bài (`braincase`, `stone_tool`) và `footprint` (đoạn một). Câu mười hai từ kể `{1}`. Bốn thẻ giấy cắt cùng khung vuông 1:1 (khung `bank`) nền kem. Hình câu hỏi app ẩn.
+sentence.en: Scientists study the shape of a {1} to learn who lived long ago.
+sentence.vi: Nhà khoa học xem hình dạng của {1} để biết ai từng sống thuở xưa.
+answers: q2_skull
+hint.en: Think about what part of the body scientists study the shape of.
+hint.vi: Em nghĩ xem nhà khoa học xem hình dạng của bộ phận nào trên cơ thể.
+explanation_correct.en: Yes. A skull's shape shows which kind of person lived, so scientists study it.
+explanation_correct.vi: Đúng rồi. Hình hộp sọ cho biết loại người nào từng sống, nên nhà khoa học xem nó.
+explanation_wrong.en: The word is skull: its shape shows who lived long ago.
+explanation_wrong.vi: Từ cần điền là hộp sọ: hình dạng của nó cho biết ai từng sống thuở xưa.
+> dựa trên đoạn 1, 2 ("How can a skull tell us who lived long ago? Look at the shape."). Câu Từ mới (SK-047), DOK 2: SK-151 đổi ô trống từ `brow_ridge` sang `skull` (bỏ `braincase`, `brow ridge`, K14); đáp án đổi nên `version` 1 → 2. Câu không chứa "skull". Bốn thẻ danh từ số ít: `skull` (đúng), `stone_tool`, `footprint` (đoạn một), `dinosaur` (đoạn một; ảnh mới). Câu mười một từ kể `{1}`. Bốn thẻ giấy cắt cùng khung vuông 1:1 (khung `bank`) nền kem. Hình câu hỏi app ẩn. Một câu "định nghĩa → tên" ở Quiz (q2).
 
-#### bank q2_brow_ridge
-label.en: brow ridge
-label.vi: gờ mày
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `skullBits` khung vuông 1:1 (khung `bank`) nền kem: cận cảnh phần trên một hộp sọ cổ nhìn nghiêng, gờ xương dày phía trên hốc mắt được làm sáng hơn. Bốn thẻ cùng khung vuông, cùng nền. Không mũi tên, không chữ.
-image.alt.en: A thick bony ridge above an old skull's eye
-image.alt.vi: Gờ xương dày phía trên hốc mắt hộp sọ cổ
-
-#### bank q2_braincase
-label.en: braincase
-label.vi: vòm sọ
-feedback.en: The braincase is the rounded top that holds the brain, not above the eyes.
-feedback.vi: Vòm sọ là phần tròn phía trên chứa não, không nằm ngay trên mắt.
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung: một hộp sọ người nay nhìn nghiêng, phần vòm tròn phía trên được làm sáng hơn. Không mũi tên, không chữ.
+#### bank q2_skull
+label.en: skull
+label.vi: hộp sọ
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `skullBits` khung vuông 1:1 (khung `bank`) nền kem: một hộp sọ người nay nhìn nghiêng, phần vòm tròn phía trên được làm sáng hơn (hình cũ `q2_braincase` đổi tên `q2_skull`; hình cũ `q2_brow_ridge` đã gỡ). Bốn thẻ cùng khung vuông, cùng nền. Không mũi tên, không chữ.
 image.alt.en: A skull with its rounded top lit up
 image.alt.vi: Hộp sọ với phần vòm tròn sáng lên
+
+#### bank q2_dinosaur
+label.en: dinosaur
+label.vi: khủng long
+feedback.en: Dinosaurs died out long before any people. They are not clues about people.
+feedback.vi: Khủng long đã biến mất từ lâu trước khi có người. Chúng không phải dấu vết về con người.
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung vuông 1:1 nền kem: một con khủng long cổ dài nhìn nghiêng, màu xanh lá nhạt, đứng giữa vài cây dương xỉ. Khác hình w1 (khung vuông, nhìn hướng khác) và thẻ `q3_dinosaurs`. Không người, không mũi tên, không chữ. (Ảnh mới.)
+image.alt.en: A long-necked dinosaur among ferns
+image.alt.vi: Khủng long cổ dài giữa cây dương xỉ
 
 #### bank q2_stone_tool
 label.en: stone tool
 label.vi: công cụ đá
-feedback.en: A stone tool is something early humans made. It is not part of a skull.
-feedback.vi: Công cụ đá là đồ người cổ làm ra. Nó không phải một phần của hộp sọ.
+feedback.en: A stone tool is something early people made. It has no face or rounded top.
+feedback.vi: Công cụ đá là đồ người xưa làm ra. Nó không có khuôn mặt hay phần trên tròn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung: một mảnh đá xám sắc cạnh nằm trên nền đất. Khác các thẻ Chơi. Không mũi tên, không chữ.
 image.alt.en: A sharp grey flake of stone on the ground
 image.alt.vi: Mảnh đá xám sắc cạnh trên mặt đất
@@ -426,8 +435,8 @@ image.alt.vi: Mảnh đá xám sắc cạnh trên mặt đất
 #### bank q2_footprint
 label.en: footprint
 label.vi: dấu chân
-feedback.en: A footprint is pressed into mud or ash. It is not on a skull.
-feedback.vi: Dấu chân in xuống bùn hay tro. Nó không nằm trên hộp sọ.
+feedback.en: A footprint is pressed into the ground. It has no face or rounded top.
+feedback.vi: Dấu chân in xuống mặt đất. Nó không có khuôn mặt hay phần trên tròn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung: một dấu chân trần in trên lớp tro xám mịn. Khác hình thẻ thưởng. Không mũi tên, không chữ.
 image.alt.en: One bare footprint in fine grey ash
 image.alt.vi: Một dấu chân trần in trên tro xám
@@ -445,11 +454,11 @@ image.alt.vi: Hình con vật màu đỏ vẽ trên vách hang
 answer: q3_dinosaurs, q3_first_tools, q3_our_species, q3_cave_art
 hint.en: Think about which event had to happen before the others were possible.
 hint.vi: Em nghĩ xem sự kiện nào phải xảy ra trước thì các sự kiện kia mới có được.
-explanation_correct.en: Yes. Dinosaurs died out, early humans made tools, our species began, then painted caves.
-explanation_correct.vi: Đúng rồi. Khủng long tuyệt chủng, người cổ làm công cụ, loài người ta xuất hiện, rồi vẽ tranh hang.
-explanation_wrong.en: First the dinosaurs died out. Then came tools, our species, and cave art.
+explanation_correct.en: Yes. Each came after the one before, so we put the oldest first.
+explanation_correct.vi: Đúng rồi. Cái sau đến sau cái trước, nên ta xếp cái cổ nhất lên đầu.
+explanation_wrong.en: First the dinosaurs died out. Then came tools, our kind, and cave art.
 explanation_wrong.vi: Trước hết khủng long tuyệt chủng. Rồi tới công cụ, loài người ta, và tranh hang.
-> DOK 2: ghép mốc của đoạn một, bốn, năm thành một chuỗi. Bốn thẻ giấy cắt khung `order_item` (vuông 1:1) cùng nền kem. Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo. Hình câu hỏi app ẩn. Khác Chơi (năm đồ trong lớp hang).
+> dựa trên đoạn 1, 4, 5 (đoạn một: khủng long biến mất trước, "Earlier people left clues… tools", người như chúng ta đến sau; đoạn bốn: "The oldest are pebbles chipped"; đoạn năm: "Our kind began in Africa… They made art on cave walls"). SK-151: "species" → "our kind", `explanation` ≤ 15 từ, `version` giữ (cùng hỏi, cùng thứ tự). DOK 2: ghép mốc của đoạn một, bốn, năm thành một chuỗi. Bốn thẻ giấy cắt khung `order_item` (vuông 1:1) cùng nền kem. Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo. Hình câu hỏi app ẩn. Khác Chơi (năm đồ trong lớp hang).
 > [CẦN KIỂM] Khủng long (trừ chim) tuyệt chủng khoảng sáu mươi sáu triệu năm trước; công cụ đá cổ nhất khoảng ba triệu ba trăm nghìn năm; *Homo sapiens* khoảng ba trăm nghìn năm; tranh hang cổ nhất được biết khoảng năm mươi mốt tới bốn mươi lăm nghìn năm. Nguồn như các đoạn.
 
 #### item q3_dinosaurs
@@ -467,7 +476,7 @@ image.alt.en: Chipped pebbles and flakes on dry ground
 image.alt.vi: Cuội ghè và mảnh đá vụn trên nền đất khô
 
 #### item q3_our_species
-label.en: Our species begins in Africa
+label.en: Our kind begins in Africa
 label.vi: Loài người chúng ta bắt đầu ở châu Phi
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng thẻ: một hộp sọ người nay (vòm cao, mặt phẳng) đặt trên tảng đá giữa đồng cỏ xa-van có cây keo. Không mặt người, không mũi tên, không chữ.
 image.alt.en: A modern human skull on a rock in grassland
@@ -498,7 +507,7 @@ explanation_correct.en: Yes. Skulls, footprints and tools all come from early hu
 explanation_correct.vi: Đúng rồi. Hộp sọ, dấu chân và công cụ đều đến từ chính người cổ.
 explanation_wrong.en: Three are right: a fossil skull, footprints and a stone tool.
 explanation_wrong.vi: Có ba đáp án đúng: hộp sọ hoá thạch, dấu chân và công cụ đá.
-> DOK 2: phân loại dấu vết theo đoạn một (bốn loại dấu vết). `multi_choice` năm lựa chọn, **ba** đáp án đúng; hai lựa chọn sai là hoá thạch của sinh vật khác (khủng long, dương xỉ). Năm lựa chọn giấy cắt khung tròn nền kem, cùng nền đá; ba đáp án đúng không trông giống nhau (hộp sọ, dấu chân, rìu). Hình câu hỏi app ẩn.
+> dựa trên đoạn 1, 4 ("Earlier people left clues: skulls, footprints and tools"; "stones shaped on both sides"). SK-151: lựa chọn "rìu tay" → "hòn đá đẽo cả hai mặt", "tro" bỏ khỏi nhãn (ngoài đoạn); ảnh giữ (alt đổi); `version` giữ. DOK 2: phân loại dấu vết theo đoạn một (ba loại dấu vết). `multi_choice` năm lựa chọn, **ba** đáp án đúng; hai lựa chọn sai là hoá thạch của sinh vật khác (khủng long, dương xỉ). Năm lựa chọn giấy cắt khung tròn nền kem, cùng nền đá; ba đáp án đúng không trông giống nhau (hộp sọ, dấu chân, rìu). Hình câu hỏi app ẩn.
 
 #### option q4_skull
 correct: true
@@ -510,24 +519,24 @@ image.alt.vi: Hộp sọ hoá thạch màu nâu nằm trên đá
 
 #### option q4_footprints
 correct: true
-label.en: Footprints in old ash
-label.vi: Dấu chân trong tro cổ
+label.en: Old footprints in the ground
+label.vi: Dấu chân cổ trên mặt đất
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: hai dấu chân trần nối nhau in trên lớp tro xám đã cứng. Khác thẻ `q2_footprint` (hai dấu chân, nền tro khác màu). Không mũi tên, không chữ.
 image.alt.en: Two bare footprints set in hard grey ash
 image.alt.vi: Hai dấu chân trần in trên tro xám cứng
 
 #### option q4_hand_axe
 correct: true
-label.en: A stone hand axe
-label.vi: Rìu tay bằng đá
+label.en: A stone shaped on both sides
+label.vi: Hòn đá đẽo cả hai mặt
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: một rìu tay đá hình giọt nước, màu xám vàng, nằm trên nền đá. Khác thẻ Chơi `arrange_hand_axe` (màu đá, góc nhìn khác). Không mũi tên, không chữ.
-image.alt.en: A teardrop-shaped stone hand axe
-image.alt.vi: Rìu tay đá hình giọt nước
+image.alt.en: A teardrop-shaped stone
+image.alt.vi: Hòn đá đẽo hình giọt nước
 
 #### option q4_dino_egg
 correct: false
-feedback.en: Dinosaur eggs are far older than any human. A dinosaur left this.
-feedback.vi: Trứng khủng long cổ hơn mọi con người rất nhiều. Khủng long để lại nó.
+feedback.en: Dinosaurs died out long before any people. A dinosaur left this.
+feedback.vi: Khủng long đã biến mất từ lâu trước khi có người. Khủng long để lại nó.
 label.en: A fossil dinosaur egg
 label.vi: Trứng khủng long hoá thạch
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), cùng khung tròn: một quả trứng khủng long hoá thạch tròn, vỏ nứt, màu nâu đá. Không mũi tên, không chữ.
@@ -547,29 +556,30 @@ image.alt.vi: Lá dương xỉ in trên phiến đá xám
 ### q5
 id: 17bf6149-2b77-4872-940f-d8ff40f16fa1
 format: single_choice
-version: 1
+version: 2
 dok: 3
 prompt.en: Which find best shows that its maker planned its shape?
 prompt.vi: Vật nào cho thấy rõ nhất người làm ra nó đã tính trước hình dạng?
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang nền kem: một bãi sỏi đá bên lòng suối cạn, nhiều hòn đá đủ hình (gợi "đá nào do người làm?"). Không người, không mũi tên, không chữ.
 image.alt.en: Many stones on a dry stream bed
 image.alt.vi: Nhiều hòn đá trên lòng suối cạn
-hint.en: Think about which shape could not happen by chance.
-hint.vi: Em nghĩ xem hình dạng nào không thể tình cờ mà có.
-explanation_correct.en: Yes. Even chips on both sides take a plan. Rivers, frost and falls cannot do that.
-explanation_correct.vi: Đúng rồi. Ghè đều cả hai mặt cần có tính toán. Sông, băng giá hay đá rơi không làm được.
-explanation_wrong.en: The answer is the hand axe chipped evenly on both sides. Nature does not do that.
-explanation_wrong.vi: Đáp án là rìu tay ghè đều cả hai mặt. Tự nhiên không làm được như vậy.
-> DOK 3 "chọn bằng chứng tốt nhất": bé phân biệt dấu vết do người làm với đá vỡ tự nhiên, áp đoạn bốn ("shaped carefully on both sides"). Bốn lựa chọn giấy cắt khung tròn nền kem cùng nền sỏi. Hình câu hỏi app ẩn.
+hint.en: Think about which clue needs a plan.
+hint.vi: Em nghĩ xem dấu vết nào cần có kế hoạch.
+explanation_correct.en: Yes. Shaping both sides takes a plan, and rivers or frost cannot do that.
+explanation_correct.vi: Đúng rồi. Đẽo cả hai mặt cần có tính toán, mà sông hay băng giá không làm được.
+explanation_wrong.en: The answer is the stone shaped evenly on both sides. Nature does not plan.
+explanation_wrong.vi: Đáp án là hòn đá đẽo đều cả hai mặt. Tự nhiên không tính toán.
+> dựa trên đoạn 4 ("Later came stones shaped on both sides"). SK-151: bỏ `hand axe` ở lựa chọn đúng (nhãn mới "A stone shaped evenly on both sides"), id `q5_hand_axe` → `q5_shaped`; ba lựa chọn sai (đá nứt vì băng giá, cuội sông, đá rơi) là vật thường ngày không cần kiến thức mới, xin pm nhận (K10 chặt chỉ nói đoạn đã nhắc); `version` 1 → 2 (đổi lựa chọn đúng). DOK 3 "chọn bằng chứng tốt nhất": bé phân biệt dấu vết do người làm với đá vỡ tự nhiên. Bốn lựa chọn giấy cắt khung tròn nền kem cùng nền sỏi. Hình câu hỏi app ẩn.
+> SK-151 vòng 2 (09/12, K10): đoạn bốn nay nói dấu hiệu đá người đẽo: "stones with many neat chips on both sides" (nhiều vết ghè đều, hai mặt) và "pebbles chipped to a sharp edge" (cạnh sắc, làm có chủ ý); ba lựa chọn sai (đá nứt vì băng giá, cuội sông, đá rơi) là vật thường ngày pm đã nhận (đoạn không nhắc), đối chiếu với dấu hiệu "many neat chips", "sharp edge" của đoạn. Đoạn ba nay mở bằng "Old fossils" (bỏ `skull` khỏi câu đầu, vòng 2), nên `explanation_wrong` q6 đổi theo; `version` giữ (cùng nghĩa). `feedback_true` q6 tách hai câu (6 và 9 từ). Đoạn bốn đổi: câu đầu nói lớp sâu hơn giữ công cụ cổ hơn (bỏ "How do…?", mỗi câu ≤ 12 từ); đoạn năm bỏ "of Earth's day" (≤ 12 từ).
 > [CẦN KIỂM] Nhà khảo cổ phân biệt công cụ với đá vỡ tự nhiên nhờ vết ghè có thứ tự, đối xứng, nhiều nhát cùng hướng. Nguồn (chưa mở): Smithsonian Human Origins, "Early Stone Age Tools"; Australian Museum, "Stone tools".
 
-#### option q5_hand_axe
+#### option q5_shaped
 correct: true
-label.en: A hand axe chipped evenly on both sides
-label.vi: Rìu tay ghè đều cả hai mặt
-image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `stoneFour` khung tròn nền sỏi: một rìu tay đá đối xứng, hai mặt đều có những vết ghè lõm cân nhau. Bốn lựa chọn cùng khung, cùng nền sỏi. Khác `q4_hand_axe` (màu đá xanh xám, nhìn từ mặt trên). Không mũi tên, không chữ.
-image.alt.en: A neat, even hand axe on gravel
-image.alt.vi: Rìu tay đều đặn trên nền sỏi
+label.en: A stone shaped evenly on both sides
+label.vi: Hòn đá đẽo đều cả hai mặt
+image.brief: [hình vẽ] Giấy cắt style E (SK-108), mẫu `stoneFour` khung tròn nền sỏi: một hòn đá đẽo đối xứng, hai mặt đều có những vết ghè lõm cân nhau. Bốn lựa chọn cùng khung, cùng nền sỏi. Khác `q4_hand_axe` (màu đá xanh xám, nhìn từ mặt trên). Không mũi tên, không chữ.
+image.alt.en: A neat, even shaped stone on gravel
+image.alt.vi: Hòn đá đẽo đều đặn trên nền sỏi
 
 #### option q5_frost
 correct: false
@@ -622,15 +632,15 @@ answer: false
 image.brief: [ảnh] Cửa một hang đá vôi lớn nhìn từ bên ngoài, có cây xanh quanh miệng hang, ánh sáng ban ngày; không người, không cầu thang, không biển chữ, không đèn. Đây là cảnh "nơi người từng sống", không lộ đáp án. Commons CC0 hay CC BY (không CC BY-SA), hoặc NPS. Từ khoá tìm ảnh (EN): limestone cave entrance trees daylight
 image.alt.en: The wide entrance of a limestone cave
 image.alt.vi: Miệng một hang đá vôi rộng
-hint.en: Think about the skulls found in Europe and on an island in Indonesia.
-hint.vi: Em nghĩ tới những hộp sọ tìm thấy ở châu Âu và trên một hòn đảo ở In-đô-nê-xi-a.
-explanation_correct.en: Several kinds of humans once lived, some at the same time. Only our species is left.
-explanation_correct.vi: Từng có nhiều loại người, có loại sống cùng thời. Nay chỉ còn loài người chúng ta.
-explanation_wrong.en: Na is not right. Fossil skulls show there were several kinds of early humans.
-explanation_wrong.vi: Na chưa đúng. Hộp sọ hoá thạch cho thấy từng có nhiều loại người cổ.
-feedback_true.en: Neanderthal skulls differ from ours, and Neanderthals lived at the same time as us.
-feedback_true.vi: Hộp sọ người Nê-an-đéc-tan khác hộp sọ ta, và họ từng sống cùng thời với ta.
-> DOK 3: bắt lỗi lời Na bằng bằng chứng đoạn hai, ba. `explanation_correct` đứng một mình (thẻ ôn), hai câu mười và năm từ. Lời Na mười từ.
+hint.en: Think about what old skulls show about who lived long ago.
+hint.vi: Em nghĩ xem các hộp sọ cổ cho biết gì về những ai từng sống thuở xưa.
+explanation_correct.en: Several kinds of people once lived, some at the same time. Only our kind is left.
+explanation_correct.vi: Từng có nhiều loại người, có loại sống cùng thời. Nay chỉ còn loại người của chúng ta.
+explanation_wrong.en: Na is not right. Old fossils show that several kinds of people once lived.
+explanation_wrong.vi: Na chưa đúng. Hoá thạch cổ cho thấy từng có nhiều loại người.
+feedback_true.en: Some old skulls differ from ours. Those people lived long ago, alongside our kind.
+feedback_true.vi: Một số hộp sọ cổ khác hộp sọ của ta. Những người ấy từng sống rất xưa, cùng thời với loại người của ta.
+> dựa trên đoạn 3 ("Fossil skulls show that several kinds of people once lived. Some lived at the same time as people like us… only our kind is left"). SK-151: bỏ "Europe/Indonesia/Neanderthal/species" (ngoài đoạn); `explanation_correct` khớp `correction` mới ở `_topic.md`; `version` giữ. DOK 3: bắt lỗi lời Na bằng bằng chứng đoạn hai, ba. `explanation_correct` đứng một mình (thẻ ôn), hai câu mười và sáu từ. Lời Na mười từ. Giọng trung tính: "loại người", không nói loại nào hơn loại nào.
 > [CẦN KIỂM] Nguồn như đoạn ba. Câu không nói lai giống, không nói "tổ tiên".
 
 ## Câu hỏi mở
@@ -642,18 +652,18 @@ id: 5d0d751c-681c-4083-a901-52810ff1bff1
 type: open_response
 version: 1
 dok: 3
-prompt.en: A skull and a hand axe lie in one deep layer. What can scientists learn?
-prompt.vi: Một hộp sọ và một rìu tay nằm cùng ở một lớp đất sâu. Nhà khoa học biết được gì?
+prompt.en: A skull and a shaped stone lie in one deep layer. What can scientists learn?
+prompt.vi: Một hộp sọ và một hòn đá đẽo nằm cùng ở một lớp đất sâu. Nhà khoa học biết được gì?
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), khung ngang 5:2 nền kem: mặt cắt đất nhiều lớp, ở lớp sâu nhất có một hộp sọ cổ và một rìu tay nằm cạnh nhau. Khác nền Chơi (bố cục ngang, có hộp sọ). Không người, không mũi tên, không chữ.
-image.alt.en: A skull and a hand axe in a deep layer
-image.alt.vi: Hộp sọ và rìu tay ở lớp đất sâu
+image.alt.en: A skull and a shaped stone in a deep layer
+image.alt.vi: Hộp sọ và hòn đá đẽo ở lớp đất sâu
 hints.1.en: Think about what the shape of the skull can tell.
 hints.1.vi: Em nghĩ xem hình dạng hộp sọ cho biết điều gì.
 hints.2.en: Think about what a deep layer says about time.
 hints.2.vi: Em nghĩ xem lớp đất sâu nói gì về thời gian.
-sample.en: The skull's shape shows which kind of human lived there. The hand axe shows their skill. The deep layer shows they lived a very long time ago.
-sample.vi: Hình dạng hộp sọ cho biết loại người nào từng sống ở đó. Rìu tay cho thấy tay nghề của họ. Lớp đất sâu cho thấy họ sống từ rất lâu.
-> Câu hỏi hai câu, mười một và bốn từ, tổng mười lăm (đúng giới hạn). Câu mẫu hai mươi tám từ, câu dài nhất mười một từ.
+sample.en: The skull's shape shows which kind of person lived there. The shaped stone shows their skill. The deep layer shows they lived a very long time ago.
+sample.vi: Hình dạng hộp sọ cho biết loại người nào từng sống ở đó. Hòn đá đẽo cho thấy tay nghề của họ. Lớp đất sâu cho thấy họ sống từ rất lâu.
+> dựa trên đoạn 2, 3, 4. Câu hỏi hai câu, mười một và bốn từ, tổng mười lăm (đúng giới hạn). Câu mẫu hai mươi tám từ, câu dài nhất mười một từ. SK-151: "hand axe" → "shaped stone".
 
 #### point open_kind
 text.en: Skull shape shows which kind
@@ -667,7 +677,7 @@ text.vi: Lớp sâu là rất cổ
 
 ## Từ vựng
 
-> Bốn từ core (early human, braincase, brow ridge, stone tool) và một từ `extra` (hand axe). Cả năm in đậm một lần ở phần Đọc: `**early humans**` (đoạn một), `**braincase**`, `**brow ridge**` (đoạn hai), `**hand axes**`, `**stone tools**` (đoạn bốn). `skull` (Discoverer *Não bộ và giác quan*), `fossil` (Discoverer *Khủng long*, *Đá và đất*), `species` (Discoverer *Bảo vệ thiên nhiên*) không lặp.
+> SK-151: ba từ core (early human, skull, stone tool), không `extra`. In đậm hai từ ở phần Đọc: `**early humans**` (đoạn một), `**stone tools**` (đoạn bốn); `skull` dùng không in đậm từ đoạn một (đã tả "Look at the shape" ở đoạn hai; Discoverer *Não bộ và giác quan* đã dạy, nhưng K14 ở Scientist tính từ mới). Bỏ `braincase`, `brow_ridge`, `hand_axe` (id `8137e6dc-…`, `b378b082-…`, `58713242-…` bỏ có lý do K14 ≤ 4); thêm `skull` (`id:` trống, dev chạy `ids`). `fossil` (Scientist *Trái Đất chuyển động*) không lặp; `species` không dùng.
 
 ### early_human
 id: 4998ef21-cbdd-4965-af5a-630311d5e3e1
@@ -681,27 +691,16 @@ image.alt.en: Three skulls of different sizes on a museum shelf
 image.alt.vi: Ba hộp sọ khác cỡ trên kệ bảo tàng
 > Tên VI [CẦN KIỂM thuật ngữ]: "người cổ" (gọi chung các loài người đã tuyệt chủng); sách giáo khoa Việt Nam có "người tối cổ" (chỉ *Homo erectus*), không dùng ở đây vì hẹp hơn.
 
-### braincase
-id: 8137e6dc-c8c6-4400-958f-ca5d7ef89132
+### skull
+id: d9565f5f-f183-44ec-8919-884e4f0cdc24
 tier: core
-term.en: braincase
-term.vi: vòm sọ
-example.en: Our high, rounded braincase holds a large brain.
-example.vi: Vòm sọ cao, tròn của chúng ta chứa một bộ não lớn.
-image.brief: Dùng lại hình `q2_braincase`.
+term.en: skull
+term.vi: hộp sọ
+example.en: A skull's shape can show which kind of person lived long ago.
+example.vi: Hình dạng hộp sọ có thể cho biết loại người nào từng sống thuở xưa.
+image.brief: Dùng lại hình `q2_skull` (cũ `q2_braincase`).
 image.alt.en: A skull with its rounded top lit up
 image.alt.vi: Hộp sọ với phần vòm tròn sáng lên
-
-### brow_ridge
-id: b378b082-06c3-4e84-8ca0-c3ac151cbd4c
-tier: core
-term.en: brow ridge
-term.vi: gờ mày
-example.en: Neanderthal skulls have a thick brow ridge above the eyes.
-example.vi: Hộp sọ người Nê-an-đéc-tan có gờ mày dày phía trên mắt.
-image.brief: Dùng lại hình `q2_brow_ridge`.
-image.alt.en: A thick bony ridge above an old skull's eye
-image.alt.vi: Gờ xương dày phía trên hốc mắt hộp sọ cổ
 
 ### stone_tool
 id: d7cb7477-665c-4f33-997f-a87c866cb7ef
@@ -711,20 +710,20 @@ term.vi: công cụ đá
 example.en: The oldest stone tools are over three million years old.
 example.vi: Những công cụ đá cổ nhất đã hơn ba triệu năm tuổi.
 image.brief: Dùng lại hình `read_p4`.
-image.alt.en: A chipped pebble, a hand axe and a bone needle
-image.alt.vi: Hòn cuội ghè, rìu tay và kim xương
+image.alt.en: A chipped pebble, a shaped stone and a bone needle
+image.alt.vi: Hòn cuội ghè, hòn đá đẽo và kim xương
 
-### hand_axe
-id: 58713242-567d-4cf1-8788-16aace8c3e66
+### fossil
+id: 6a6e3fb0-3c08-431e-b6d6-48b176decb28
 tier: extra
-term.en: hand axe
-term.vi: rìu tay
-example.en: A hand axe fits in the hand and has two sharp edges.
-example.vi: Rìu tay vừa lòng bàn tay và có hai cạnh sắc.
-image.brief: Dùng lại hình `q4_hand_axe`.
-image.alt.en: A teardrop-shaped stone hand axe
-image.alt.vi: Rìu tay đá hình giọt nước
-> Tên VI [CẦN KIỂM thuật ngữ]: "rìu tay" (rìu cầm tay); không có cán.
+term.en: fossil
+term.vi: hoá thạch
+example.en: A fossil skull is a skull turned to stone.
+example.vi: Hộp sọ hoá thạch là hộp sọ đã hoá thành đá.
+image.brief: [hình vẽ, SK-151 vòng 3] Giấy cắt style E, khung ngang 4:3: cùng hộp sọ hoá thạch nâu của `q4_skull`, nằm giữa phiến đá be, không người, không chữ. Từ khoá tìm ảnh (EN): fossil skull on rock paper cut illustration
+image.alt.en: A brown fossil skull lying on rock
+image.alt.vi: Hộp sọ hoá thạch màu nâu nằm trên đá
+> SK-151 vòng 2 (09/12): khối thứ tư theo yêu cầu schema. `fossil` đã dạy Scientist *Trái Đất chuyển động* bài 2 và ôn ở bài 3 của chủ đề này; không in đậm ở bài này, không tính K14. `same_as` `q4.q4_skull` → designer/dev thêm `vocab.fossil` vào `con-nguoi-xuat-hien.json`.
 
 ## Thưởng
 
@@ -736,14 +735,16 @@ name.en: Laetoli footprints
 name.vi: Dấu chân Laetoli
 tag.en: Footsteps turned to stone
 tag.vi: Những bước chân hoá đá
-fact.en: Early humans left these footprints in wet volcanic ash over three million years ago!
-fact.vi: Người cổ để lại những dấu chân này trên tro núi lửa ướt từ hơn ba triệu năm trước!
+fact.en: Early humans left these footprints in wet volcanic ash over three million years ago. That is long before any cave art!
+fact.vi: Người cổ để lại những dấu chân này trên tro núi lửa ướt từ hơn ba triệu năm trước. Lâu trước cả những bức tranh hang!
 image.brief: [hình vẽ] Giấy cắt style E (SK-108), thẻ vuông nền kem: hai hàng dấu chân trần nối nhau in trên mặt tro núi lửa xám đã cứng, nhìn từ trên cao, một hàng dấu to và một hàng dấu nhỏ hơn đi song song. Vẽ theo ảnh bản đúc dấu chân Laetoli, không chép ảnh. Không người, không mũi tên, không chữ. Hình thật: giấy cắt, vì ảnh Laetoli trên Commons đều CC BY-SA hoặc hình bài báo (designer 2, 05/12).
 image.alt.en: Two trails of footprints in hard grey ash
 image.alt.vi: Hai hàng dấu chân trên tro xám đã cứng
 > [CẦN KIỂM] Dấu chân Laetoli (Tan-da-ni-a), khoảng ba triệu sáu trăm sáu mươi nghìn năm, nhiều khả năng do *Australopithecus afarensis* để lại; in trong tro núi lửa ướt rồi cứng lại. "Early humans" hiểu rộng (họ hàng gần của người), như đoạn bốn. Nguồn (chưa mở): Smithsonian Human Origins, "Laetoli Footprint Trails"; Natural History Museum (London), "Laetoli footprints". `fact` mười bốn từ, không trùng chữ đoạn một ("footprints" chỉ là một trong bốn dấu vết). Bộ thẻ `earth_history` chờ người A chốt.
 
 ## Ghi chú cho hoạ sĩ
+
+- **SK-151 (09/12, → designer):** chữ đổi, ảnh đoạn giữ. **Ảnh mới hai:** `q2_dinosaur` (thẻ bank vuông, khủng long cổ dài nhìn nghiêng) và `q1_middle` (dải thời gian, chấm sáng ở giữa; thay hình "hai phần ba"). **Ảnh gỡ:** `q2_brow_ridge` (cận gờ mày), thẻ từ `braincase`, `brow_ridge`, `hand_axe`; `q2_braincase` đổi tên `q2_skull` và dùng cho thẻ từ `skull` (grep `same_as`). Hình `q4_hand_axe`, `q5_hand_axe`, thẻ Chơi `arrange_hand_axe` giữ hình, đổi nhãn/alt thành "hòn đá đẽo hai mặt"; hình `read_p4` ("rìu tay") giữ.
 
 - **Luật riêng bài này:** không hình người phục dựng có mặt, không thân người, không tay (kể cả tay in trên vách hang), không cảnh săn, không xác, không máu. Hộp sọ vẽ màu ngà hay nâu đá như mẫu bảo tàng, không đặt trong cảnh rùng rợn (không bóng tối, không mắt sáng). Hình hộp sọ vẽ theo ảnh hộp sọ phục chế của bảo tàng (Smithsonian, Natural History Museum, Australian Museum) để đúng hình dáng, không chép ảnh.
 - **Ảnh thật mới:** `w3` (vách đất nhiều lớp màu Zabriskie Point, khác ảnh bài 3), `q6` (miệng hang đá vôi). Thẻ thưởng Laetoli là giấy cắt (không có ảnh hợp giấy phép).

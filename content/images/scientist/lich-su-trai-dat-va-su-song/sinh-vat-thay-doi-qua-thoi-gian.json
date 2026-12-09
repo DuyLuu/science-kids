@@ -207,20 +207,20 @@
       "title": "Three cats in a row: grandmother, mother, kitten",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
     },
+    "q3.q3_layers": {
+      "own": {
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q3.q3_layers.jpg",
+        "method": "drawn"
+      },
+      "title": "Three stacked layers of rock",
+      "note": "SK-151 (designer B, 09/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs."
+    },
     "q3.q3_ancestors": {
       "own": {
         "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q3.q3_ancestors.jpg",
         "method": "drawn"
       },
       "title": "A striped wild cat among dry bushes",
-      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
-    },
-    "q3.q3_descendants": {
-      "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q3.q3_descendants.jpg",
-        "method": "drawn"
-      },
-      "title": "Five small kittens playing together",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
     },
     "q3.q3_fossils": {
@@ -244,7 +244,7 @@
         "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q4.q4_toes.jpg",
         "method": "drawn"
       },
-      "title": "A four-toed fossil foot beside a one-hoofed foot",
+      "title": "A four-toed fossil foot beside a one-toed foot",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
     },
     "q4.q4_colours": {
@@ -279,13 +279,13 @@
       "title": "Two similar fossils in a low and a high layer",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
     },
-    "q5.q5_descendant": {
+    "q5.q5_group": {
       "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q5.q5_descendant.jpg",
+        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.q5.q5_group.jpg",
         "method": "drawn"
       },
       "title": "A small fossil below, a longer-legged one above",
-      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+      "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs). SK-151 (designer B, 09/12): đổi tên khoá từ q5_descendant; vẽ lại bằng bai7.mjs."
     },
     "q5.q5_one_animal": {
       "own": {
@@ -332,28 +332,17 @@
         "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.open_response.open.jpg",
         "method": "drawn"
       },
-      "title": "A wide cliff of rock layers, each holding different fossils",
+      "title": "A cliff of rock layers, each holding different fossils",
       "note": "SK-108 (designer, 05/12): vẽ riêng đúng khung để hết lệch khung, giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
     },
     "vocab.ancestor": {
       "same_as": "arrange.arrange_horse"
-    },
-    "vocab.descendant": {
-      "same_as": "learn.read.read_p5"
     },
     "vocab.generation": {
       "same_as": "q3.q3_generations"
     },
     "vocab.evolve": {
       "same_as": "learn.read.read_p3"
-    },
-    "vocab.hoof": {
-      "own": {
-        "file": "content/images/own/lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian.vocab.hoof.jpg",
-        "method": "drawn"
-      },
-      "title": "A four-toed fossil foot beside a one-hoofed foot",
-      "note": "SK-108 (designer, 05/12): vẽ riêng đúng khung để hết lệch khung, giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
     },
     "reward.ambulocetus": {
       "own": {
@@ -362,6 +351,10 @@
       },
       "title": "A long-bodied whale relative standing at the water's edge",
       "note": "SK-108 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/lich-su-trai-dat-va-su-song/bai7.mjs (mảnh riêng ở kit57.mjs)."
+    },
+    "vocab.species": {
+      "same_as": "read_p4",
+      "lesson": "da-dang-su-song/tim-loai-moi"
     }
   }
 }

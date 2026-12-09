@@ -219,6 +219,11 @@ function bankSkull(kind) {
     s += gD(pD(tornBand(-20, W + 20, H * 0.5, H + 20, 6, 3), "#B79A70"), "paperFlat") + gD(pD(tornBand(-20, W + 20, H * 0.56, H + 20, 5, 4), "#C9AE84"), "paperCut");
     s += stonePoint(W * 0.5, H * 0.66, W * 0.5, { c: F.flint, rot: -78 }) + flakesBits(W * 0.3, H * 0.84, 60, 20, 3, { seed: 3 });
   }
+  if (kind === "dinosaur") {
+    // SK-151: khủng long cổ dài nhìn nghiêng (hướng trái, khác w1), giữa vài cây dương xỉ; cùng khung vuông nền kem
+    s += gD(pD(tornBand(-20, W + 20, H * 0.56, H + 20, 6, 3), "#8FA462"), "paperFlat") + gD(pD(tornBand(-20, W + 20, H * 0.62, H + 20, 5, 4), "#A3B573"), "paperCut");
+    s += fernBush(W * 0.12, H * 0.86, H * 0.28, { seed: 3 }) + sauropod(W * 0.54, H * 0.84, 1.6, { dir: -1 }) + fernBush(W * 0.88, H * 0.92, H * 0.24, { seed: 7 });
+  }
   if (kind === "footprint") {
     s += rect(-5, -5, W + 10, H + 10, F.ash.face);
     let g2 = "";
@@ -354,6 +359,17 @@ function vocabHandAxe() {
   s += handAxe(W * 0.5, H * 0.5, H * 0.62, { c: { face: "#B5A078", deep: "#8E7C58", light: "#D2C29E" }, rot: 30, seed: 9 });
   return card(W, H, s);
 }
+/** vocab.fossil (khung 4:3, SK-151 vòng 3, hết lệch khung): cùng hộp sọ hoá thạch nâu của q4_skull, nằm trên phiến đá. */
+function vocabFossil() {
+  const { W, H } = Q43;
+  let s = rect(-5, -5, W + 10, H + 10, "#CDBFA6");
+  let g2 = "";
+  const rand = rng(8);
+  for (let i = 0; i < 26; i++) g2 += ell(rand() * W, rand() * H, 22 + rand() * 26, 12 + rand() * 10, "#BEAF94");
+  s += gD(g2, "paperCut");
+  s += skullSide(W * 0.48, H * 0.48, H / 480, { kind: "neander", c: F.boneFos });
+  return card(W, H, s);
+}
 function openDig() {
   const { W, H } = R52;
   let s = rect(-5, -5, W + 10, H + 10, F.sky);
@@ -385,19 +401,24 @@ await run([
   [N("learn.read.read_p4"), toolRow],
   [N("learn.read.read_p5"), caveArt],
   ...["deep", "top", "any"].map((k) => [N(`learn.read.read_think_${k}`), () => think(k)]),
-  ...["hand_axe", "pot", "pebble", "needle", "point"].map((k) => [N(`arrange.arrange_${k}`), () => toolCard(k)]),
+  [N("arrange.arrange_shaped_stone"), () => toolCard("hand_axe")],
+  ...["pot", "pebble", "needle", "point"].map((k) => [N(`arrange.arrange_${k}`), () => toolCard(k)]),
   [N("arrange.background_image"), caveFloorBg],
-  [N("q1.q1_300k"), () => timeStrip(0.985)],
-  [N("q1.q1_300m"), () => timeStrip(0.66)],
+  [N("q1.q1_last_seconds"), () => timeStrip(0.985)],
+  [N("q1.q1_middle"), () => timeStrip(0.5)],
   [N("q1.q1_dinosaurs"), () => timeStrip(0.9, { dino: true })],
   [N("q1.q1_start"), () => timeStrip(0.02)],
-  ...["brow_ridge", "braincase", "stone_tool", "footprint"].map((k) => [N(`q2.q2_${k}`), () => bankSkull(k)]),
+  [N("q2.q2_skull"), () => bankSkull("braincase")],
+  [N("q2.q2_dinosaur"), () => bankSkull("dinosaur")],
+  [N("q2.q2_stone_tool"), () => bankSkull("stone_tool")],
+  [N("q2.q2_footprint"), () => bankSkull("footprint")],
   ...["dinosaurs", "first_tools", "our_species", "cave_art"].map((k) => [N(`q3.q3_${k}`), () => eventCard(k)]),
   [N("q4"), q4],
   ...["skull", "footprints", "hand_axe", "dino_egg", "fern"].map((k) => [N(`q4.q4_${k}`), () => find(k)]),
   [N("q5"), q5],
-  ...["hand_axe", "frost", "river", "fallen"].map((k) => [N(`q5.q5_${k}`), () => stoneOpt(k)]),
+  [N("q5.q5_shaped"), () => stoneOpt("hand_axe")],
+  ...["frost", "river", "fallen"].map((k) => [N(`q5.q5_${k}`), () => stoneOpt(k)]),
+  [N("vocab.fossil"), vocabFossil],
   [N("open_response.open"), openDig],
-  [N("vocab.hand_axe"), vocabHandAxe],
   [N("reward.laetoli_footprints"), laetoli],
 ], "sk108d2");
