@@ -1080,13 +1080,12 @@ struct SortStep<Header: View>: View {
         current.launchTilt = tilt
         current.landScale = min(1, look.disc / max(current.home.width, 1))
         current.progress = 0
-        drag = current
         let key = current.key
         flightNumber += 1
         let flight = flightNumber
-        // SK-089 L6: the card lands once, by the animation's completion or, if SwiftUI never
-        // calls it (seen on iPhone 16: the card stood at the end of its arc, never in), by a
-        // timer a little after the flight's end.
+        // SK-089 L6: the card lands once, by the clock's last frame (Duy 07/12: `FlightClock`,
+        // run by the drawn frames, no `withAnimation` 16 ms after the card appeared) or, if no
+        // frame is drawn, by a timer after the flight's end.
         let land = {
             guard onScreen, landedFlight < flight else { return }
             landedFlight = flight
@@ -1094,14 +1093,10 @@ struct SortStep<Header: View>: View {
             then()
             if drag?.landing == true { finishDrag() } else { settleTouches() }
         }
+        current.clock = FlightClock(duration: duration, onFinish: land)
+        drag = current
         Task { @MainActor in
-            try? await Task.sleep(for: .milliseconds(16))
-            withAnimation(PlayDragMetrics.flightAnimation(duration: duration)) {
-                drag?.progress = 1
-            } completion: {
-                land()
-            }
-            try? await Task.sleep(for: .seconds(duration + PlayDragMetrics.flightGrace))
+            try? await Task.sleep(for: .seconds(PlayDragMetrics.flightFallback(duration: duration)))
             land()
         }
     }
@@ -1131,29 +1126,32 @@ struct SortStep<Header: View>: View {
             let heldScale = current.returning ? 1 : (over ? PlayDragMetrics.overTrayScale : PlayDragMetrics.liftScale)
             let heldTilt = current.returning ? 0 : PlayDragMetrics.liftTilt
             let shape = RoundedRectangle(cornerRadius: ageGroup.radius, style: .continuous)
-            Group {
-                if isDiscoverer {
-                    discovererCardFace(item, cell: current.home.height)
-                } else {
-                    ContentPicture(image: item.image, color: nil, size: current.home.height - 2 * Tokens.Space.s6, box: .fillWidth)
-                        .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s6, style: .continuous))
-                        .padding(Tokens.Space.s6)
+            // Duy 07/12: flying, the progress comes from the card's `FlightClock`, frame by frame.
+            FlightFrames(clock: current.clock, still: current.progress) { progress in
+                Group {
+                    if isDiscoverer {
+                        discovererCardFace(item, cell: current.home.height)
+                    } else {
+                        ContentPicture(image: item.image, color: nil, size: current.home.height - 2 * Tokens.Space.s6, box: .fillWidth)
+                            .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s6, style: .continuous))
+                            .padding(Tokens.Space.s6)
+                    }
                 }
-            }
                 .frame(width: current.home.width, height: current.home.height)
                 .background(shape.fill(Tokens.Role.surfacePaper))
                 .paperShadow(Tokens.Shadow.offsetAccent, in: shape)
                 .choiceHintBounce(.soft, trigger: focusBounces)
                 // Held or sliding home: at `location` (progress 0, from = to). Flying in: along
                 // the arc (`FlightPath`). One modifier for both, so the card keeps its identity.
-                .modifier(FlightPath(progress: current.progress, from: current.launch ?? current.location, to: current.location,
+                .modifier(FlightPath(progress: progress, from: current.launch ?? current.location, to: current.location,
                                      fromScale: current.launch == nil ? heldScale : current.launchScale,
                                      toScale: current.launch == nil ? heldScale : current.landScale,
                                      fromTilt: current.launch == nil ? heldTilt : current.launchTilt))
                 .position(current.location)
                 .animation(reduced ? nil : .easeOut(duration: PlayDragMetrics.lightUp), value: over)
-                .allowsHitTesting(false)
-                .accessibilityHidden(true)
+            }
+            .allowsHitTesting(false)
+            .accessibilityHidden(true)
         }
     }
 }
@@ -1174,6 +1172,8 @@ struct SortDragging: Equatable {
     var launchTilt: Double = 0
     var landScale: CGFloat = 1
     var progress: CGFloat = 0
+    /// Duy 07/12: the flight's clock (set while flying in): the arc's progress, frame by frame.
+    var clock: FlightClock?
 }
 
 enum SortStepMetrics {

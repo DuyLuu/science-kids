@@ -40,7 +40,10 @@ struct OneBasketSortStep<Header: View>: View {
     @State private var closing: String?
     @State private var height: CGFloat?
     @State private var cellFrames: [String: CGRect] = [:]
-    @State private var openFrame: CGRect?
+    /// Each basket's frame in the step's space, by group key (Duy 09/12: one shared `openFrame`
+    /// took whichever basket reported last; the first basket, shrinking to the left as the second
+    /// opened, could report after it, and the second basket's cards flew left first).
+    @State private var basketFrames: [String: CGRect] = [:]
     @State private var flying: Flying?
     @State private var drag: Flying?
     @State private var refusedKey: String?
@@ -103,6 +106,8 @@ struct OneBasketSortStep<Header: View>: View {
     }
     /// The basket drawn big: the engine's open basket, except while a full one closes.
     private var shownOpen: String? { heldOpen ?? state?.currentGroup }
+    /// The frame of the basket shown open (big, in the middle), from its own report.
+    private var openFrame: CGRect? { shownOpen.flatMap { basketFrames[$0] } }
     /// Every basket closed and the last lid down: the done row and the arrow.
     private var showsDone: Bool { state?.done == true && heldOpen == nil }
 
@@ -483,7 +488,6 @@ struct OneBasketSortStep<Header: View>: View {
                 } label: { face }
                     .buttonStyle(.paperPress)
                     .allowsHitTesting(touchOpen)
-                    .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(PlayDragMetrics.space)) } action: { openFrame = $0 }
                     .accessibilityRepresentation {
                         Button { tapOpenBasket() } label: { openLabel(group, index: index, cards: cards) }
                             .accessibilityIdentifier("lesson.sort.basket.\(group.key)")
@@ -497,6 +501,8 @@ struct OneBasketSortStep<Header: View>: View {
                     .accessibilityIdentifier("lesson.sort.basket.\(group.key)")
             }
         }
+        // Every role reports, under its own key: a basket's frame never stands in for another's.
+        .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(PlayDragMetrics.space)) } action: { basketFrames[group.key] = $0 }
         .overlay(alignment: .topTrailing) {
             if isClosed, let seal {
                 Seal(icon: .check, size: seal, tone: .correct, animated: !reduced, delay: role == .open ? OneBasketMetrics.sealDelay : 0)
@@ -849,9 +855,10 @@ struct OneBasketSortStep<Header: View>: View {
     }
 
     /// Duy 30/11: one arc from `from` into the slot of the open basket's mouth (`flight`, ease-in-
-    /// out), then `then` (the move), then the touches settle. The card is drawn at its start for
-    /// one frame before it moves, so the arc always starts where the card is (a view inserted and
-    /// animated in the same update may skip its first state).
+    /// out), then `then` (the move), then the touches settle. Duy 07/12: the arc runs on a
+    /// `FlightClock` driven by the drawn frames (`FlightFrames`), not a `withAnimation` 16 ms after
+    /// the card appeared: its first frame is always the card where it was, no frame skips a
+    /// stretch of the arc, and the frame that reaches the slot lands it.
     private func flyIn(_ card: Flying, from start: CGPoint, scale: CGFloat, tilt: Double, duration: Double,
                        then: @escaping () -> Void) {
         guard let landing else {
@@ -867,11 +874,10 @@ struct OneBasketSortStep<Header: View>: View {
         card.launchTilt = tilt
         card.landScale = min(1, landing.side / max(card.home.width, 1))
         card.progress = 0
-        flying = card
         let key = card.key
         flightNumber += 1
         let flight = flightNumber
-        // SK-089 L6: lands once, by the completion or by a timer if SwiftUI never calls it.
+        // SK-089 L6: lands once, by the clock's last frame or by a timer if no frame is drawn.
         let land = {
             guard onScreen, landedFlight < flight else { return }
             landedFlight = flight
@@ -880,14 +886,10 @@ struct OneBasketSortStep<Header: View>: View {
             then()
             settleTouches()
         }
+        card.clock = FlightClock(duration: duration, onFinish: land)
+        flying = card
         Task { @MainActor in
-            try? await Task.sleep(for: .milliseconds(16))
-            withAnimation(PlayDragMetrics.flightAnimation(duration: duration)) {
-                flying?.progress = 1
-            } completion: {
-                land()
-            }
-            try? await Task.sleep(for: .seconds(duration + PlayDragMetrics.flightGrace))
+            try? await Task.sleep(for: .seconds(PlayDragMetrics.flightFallback(duration: duration)))
             land()
         }
     }
@@ -969,20 +971,23 @@ struct OneBasketSortStep<Header: View>: View {
             let shape = RoundedRectangle(cornerRadius: Tokens.Radius.explorer, style: .continuous)
             // Held: at the finger (progress 0, from = to). Flying: along the arc (`FlightPath`).
             // One modifier for both, so the card keeps its identity from the drop to the landing.
+            // Duy 07/12: flying, the progress comes from the card's `FlightClock`, frame by frame.
             let held = current.overOpen ? PlayDragMetrics.overTrayScale : PlayDragMetrics.liftScale
-            ContentPicture(image: item.image, color: nil, size: current.home.height - 2 * Tokens.Space.s8, box: .fillWidth)
-                .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s6, style: .continuous))
-                .padding(Tokens.Space.s6)
-                .frame(width: current.home.width, height: current.home.height)
-                .background(shape.fill(Tokens.Role.surfacePaper))
-                .paperShadow(Tokens.Shadow.offsetAccent, in: shape)
-                .modifier(FlightPath(progress: current.progress, from: current.launch ?? current.location, to: current.location,
-                                     fromScale: current.launch == nil ? held : current.launchScale,
-                                     toScale: current.launch == nil ? held : current.landScale,
-                                     fromTilt: current.launch == nil ? PlayDragMetrics.liftTilt : current.launchTilt))
-                .position(current.location)
-                .allowsHitTesting(false)
-                .accessibilityHidden(true)
+            FlightFrames(clock: current.clock, still: current.progress) { progress in
+                ContentPicture(image: item.image, color: nil, size: current.home.height - 2 * Tokens.Space.s8, box: .fillWidth)
+                    .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s6, style: .continuous))
+                    .padding(Tokens.Space.s6)
+                    .frame(width: current.home.width, height: current.home.height)
+                    .background(shape.fill(Tokens.Role.surfacePaper))
+                    .paperShadow(Tokens.Shadow.offsetAccent, in: shape)
+                    .modifier(FlightPath(progress: progress, from: current.launch ?? current.location, to: current.location,
+                                         fromScale: current.launch == nil ? held : current.launchScale,
+                                         toScale: current.launch == nil ? held : current.landScale,
+                                         fromTilt: current.launch == nil ? PlayDragMetrics.liftTilt : current.launchTilt))
+                    .position(current.location)
+            }
+            .allowsHitTesting(false)
+            .accessibilityHidden(true)
         }
     }
 }
@@ -1003,6 +1008,8 @@ struct Flying: Equatable {
     var launchTilt: Double = 0
     var landScale: CGFloat = 1
     var progress: CGFloat = 0
+    /// Duy 07/12: the flight's clock (set while flying in): the arc's progress, frame by frame.
+    var clock: FlightClock?
 }
 
 /// Numbers of the one-basket screen (designer 28–29/11 §1–§4).

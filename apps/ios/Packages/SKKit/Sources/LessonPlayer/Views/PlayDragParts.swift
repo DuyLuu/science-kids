@@ -56,8 +56,83 @@ enum PlayDragMetrics {
     static let basketNodDuration: Double = 0.3
 
     /// Ease-in-out without a hard start: the first frames move a little, the last ones settle.
-    static func flightAnimation(duration: Double) -> Animation {
-        .timingCurve(0.45, 0, 0.25, 1, duration: duration)
+    /// Duy 07/12: the flight no longer runs as a SwiftUI animation; `FlightClock` eases with the
+    /// same curve (`flightCurve`), frame by frame.
+    static let flightCurve = UnitCurve.bezier(startControlPoint: UnitPoint(x: 0.45, y: 0), endControlPoint: UnitPoint(x: 0.25, y: 1))
+
+    /// Duy 07/12: one drawn frame moves the flight's clock on at most this much, so a frame the
+    /// device drew late (a hitch, ProMotion waking up from 10–24 Hz) never skips a stretch of the
+    /// arc; the flight takes a little longer instead.
+    static let flightFrameMost: Double = 1.0 / 30
+
+    /// A flight that never reached its end on screen (no frames drawn: the screen covered, the
+    /// app sent away) lands this long after it set off: twice its time plus `flightGrace`.
+    static func flightFallback(duration: Double) -> Double {
+        duration * 2 + flightGrace
+    }
+}
+
+/// Duy 07/12 (iPhone 13 Pro Max, "sometimes it jumps to the left, then goes in"): the clock of a
+/// card flying into a basket, run by the frames that are actually drawn (`TimelineView`), not by a
+/// `withAnimation` started 16 ms after the card was put on screen.
+///
+/// Before, the card was inserted at progress 0 and a `Task` set progress 1 in a `withAnimation`
+/// 16 ms later. On a ProMotion iPhone resting at a low refresh rate (10–24 Hz, 40–100 ms a frame)
+/// the 16 ms could end before the card's first frame was drawn: both changes then reached SwiftUI
+/// in the same update, and a view inserted and animated in the same update shows its end state
+/// (the card stood at once in the basket's mouth, left of the shelf, then landed). A late frame in
+/// the first part of the animation (the screen re-laid out for the touch lock, the new card's
+/// picture) skipped a stretch of the arc the same way. The simulator draws at a steady 60 Hz, so
+/// it never showed.
+///
+/// Now: the first frame drawn is progress 0 (the card exactly where it was), each next frame adds
+/// the time since the last one, at most `flightFrameMost`, eased by `flightCurve`; the frame that
+/// reaches 1 lands the card (`finish`), once.
+@MainActor final class FlightClock: Equatable {
+    let duration: Double
+    /// Seconds of flight shown so far (the sum of the capped frame steps).
+    private(set) var elapsed: Double = 0
+    private var lastFrame: Date?
+    private var onFinish: (() -> Void)?
+
+    init(duration: Double, onFinish: (() -> Void)? = nil) {
+        self.duration = max(duration, 0.001)
+        self.onFinish = onFinish
+    }
+
+    nonisolated static func == (lhs: FlightClock, rhs: FlightClock) -> Bool { lhs === rhs }
+
+    /// The share of the flight's time shown, 0 → 1 (not eased).
+    var fraction: Double { min(elapsed / duration, 1) }
+
+    var isDone: Bool { fraction >= 1 }
+
+    /// The eased progress along the arc for a frame drawn at `date`. The first frame is 0; the
+    /// same date again (a body evaluated twice in one frame) or an earlier one adds nothing.
+    func progress(at date: Date) -> CGFloat {
+        if let lastFrame {
+            let step = date.timeIntervalSince(lastFrame)
+            if step > 0 {
+                elapsed += min(step, PlayDragMetrics.flightFrameMost)
+                self.lastFrame = date
+            }
+        } else {
+            lastFrame = date
+        }
+        return Self.eased(fraction)
+    }
+
+    static func eased(_ fraction: Double) -> CGFloat {
+        let t = min(max(fraction, 0), 1)
+        if t >= 1 { return 1 }
+        return CGFloat(PlayDragMetrics.flightCurve.value(at: t))
+    }
+
+    /// Lands the card: runs `onFinish` once (the frame that reached 1, or the fallback timer).
+    func finish() {
+        guard let onFinish else { return }
+        self.onFinish = nil
+        onFinish()
     }
 }
 
@@ -103,6 +178,26 @@ struct FlightPath: ViewModifier, Animatable {
         let u = 1 - t
         return CGPoint(x: u * u * from.x + 2 * u * t * c.x + t * t * to.x,
                        y: u * u * from.y + 2 * u * t * c.y + t * t * to.y)
+    }
+}
+
+/// The floating card's frames (Duy 07/12): while `clock` is set the content gets the clock's
+/// progress on every drawn frame and the frame that reaches the end calls `clock.finish()`; with
+/// no clock (held under the finger, sliding home) the timeline is paused and the content gets
+/// `still`. One view for both, so the card keeps its identity from the drop to the landing.
+struct FlightFrames<Content: View>: View {
+    let clock: FlightClock?
+    let still: CGFloat
+    @ViewBuilder let content: (CGFloat) -> Content
+
+    var body: some View {
+        TimelineView(.animation(minimumInterval: nil, paused: clock == nil)) { context in
+            let progress = clock?.progress(at: context.date) ?? still
+            content(progress)
+                .onChange(of: clock?.isDone == true) { _, done in
+                    if done { clock?.finish() }
+                }
+        }
     }
 }
 
