@@ -114,6 +114,19 @@ import XCTest
 ///   pack (one card per key point with its words, `word_list` only, so no `magnify`; the
 ///   objective), Thưởng. Shots `sk148-o8-*`.
 ///
+/// SK-152 (09/12): Discoverer #9 *Water changes state* (`introduction-to-states-of-matter-and-changing-states`,
+/// not bundled) rewritten to the K1–K16 rubric (SK-125 lô 7). Lessons 2, 3, 5, 6 and 7 reordered
+/// their Học groups so the last one answers the axis question (key points of 2, 3, 5, 7 now take
+/// groups 2, 3, 5; lesson 6 reordered its key points too and keeps 2, 3, 4;
+/// `KeyPointPicturesTests`); the words `degree` (lesson 4), `droplet` and `mist` (lesson 6)
+/// left, `cloud` (lesson 6) new. Chơi kept, card keys too (lesson 6 `arrange_cloud` has a new
+/// picture only), so `testEveryLessonOfBothTopicsOpensItsPlay` reads the pack and needs no change.
+///
+/// - `testWaterLesson6StackToReward` (above) now plays through `playToRewardCheckingRecap`: four
+///   Học pages in the new order (Condensing last), the 3-tier `stack`, the quiz all right, Tổng
+///   kết read against the pack (one card per key point with its words; `word_list` only, so no
+///   `droplet`, no `mist`; the objective), Thưởng. Shots `sk152-w6-*`.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -152,7 +165,12 @@ final class SK117DiscovererPlayUITests: XCTestCase {
         let lesson = try lesson(Self.waterKey, 6)
         XCTAssertEqual(lesson.playLayout, "stack", "nuoc-doi-dang lesson 6 plays a stack board")
         XCTAssertNotNil(play(lesson)["background_image"], "nuoc-doi-dang lesson 6: the stack has a background picture")
-        playToReward(lesson, shotPrefix: "sk117-w6")
+        // SK-152: Học reordered (Condensing last; key points take groups 2, 3, 4), words `droplet`,
+        // `mist` left and `cloud` new; Tổng kết read against the pack.
+        XCTAssertEqual(slotCount(lesson), 3, "nuoc-doi-dang lesson 6: 3 tiers")
+        XCTAssertFalse(lesson.exploreGroupKeys.isEmpty, "nuoc-doi-dang lesson 6 has Học groups")
+        XCTAssertFalse(lesson.words.isEmpty, "nuoc-doi-dang lesson 6 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk152-w6")
     }
 
     func testSolarLesson4CycleToReward() throws {

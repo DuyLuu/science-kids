@@ -58,7 +58,7 @@
         "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.learn.explore.explore_boil.jpg",
         "method": "drawn"
       },
-      "title": "Water boiling hard in a glass pot",
+      "title": "Water boiling hard with big bubbles",
       "note": "Giấy cắt style E (SK-067), designer vẽ 24/11: nồi thuỷ tinh trên mặt bếp trơn, bọt to trồi lên, làn trắng mỏng phía trên; không lửa, không thang số. Phiên chính 24/11 thay ảnh suối nước nóng (suối sôi ở khoảng chín mươi ba độ C, lệch câu một trăm độ C). alt bài cần sửa, xem ticket."
     },
     "learn.explore.explore_different": {
@@ -327,16 +327,6 @@
     },
     "vocab.boil": {
       "same_as": "learn.explore.explore_boil"
-    },
-    "vocab.degree": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Frozen_Lake_Superior_shoreline_%286264ee06-e64a-49e9-ac7f-0e8d9dc53694%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Frozen Lake Superior shoreline",
-      "author": "NPS",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
-      "note": "Cùng ảnh learn.explore.explore_freeze của bài bang-tan-nuoc-dong-bang, cắt riêng cho thẻ từ vựng 4:3."
     },
     "vocab.heat": {
       "same_as": "q4.q4_slope",

@@ -25,19 +25,22 @@ vi: Em nói được băng tan và nước đóng băng như thế nào.
 > Không dạy: nhiệt độ tan, đóng băng (bài 4); nước đóng băng nở ra (chỉ dòng `>`, nối bài 7); nhiệt độ đông của chất khác nước (Oak lesson 4 có, bài không dạy).
 
 ## Ý chính
-1.en: When ice gets warm, it melts into water. This is melting.
-1.vi: Băng gặp ấm thì tan thành nước. Đó là sự tan chảy.
-2.en: When water gets very cold, it freezes into ice. This is freezing.
-2.vi: Nước gặp rất lạnh thì đông lại thành băng. Đó là sự đóng băng.
+1.en: Warm ice turns into water. We call this melting.
+1.vi: Băng gặp ấm thì thành nước. Ta gọi đó là sự tan chảy.
+2.en: Very cold water turns into ice. We call this freezing.
+2.vi: Nước gặp rất lạnh thì đông lại thành băng. Ta gọi đó là sự đóng băng.
 3.en: Ice and water are the same stuff in different forms.
 3.vi: Băng và nước là cùng một thứ, chỉ khác dạng.
 > Ba ý của SK-067 bài 3, sửa chữ, không đổi ý. Đi từ điều thấy được (tuyết tan, hồ đóng băng) tới điều phải suy ra (băng và nước là một). Câu dài nhất mười từ EN.
+> SK-152 (09/12): ý một, hai nay tả trước ("turns into"), tên sau ("We call this melting", dạng được nhận như *Sóng và thuỷ triều* ý hai), thay "melts… This is melting" (K3, K8). Đếm tay EN từng câu: 5 · 4 · 6 · 4 · 10 (ý ba mười từ, dài nhất).
+> K1–K16 (SK-152, 09/12): trước trượt K3 (câu chính ô Tan chảy, Đóng băng dùng "melts", "freezes" khi chưa tả), K5 (không có câu hỏi trục; ô cuối là Đá cũng tan chảy), K8 (ý một, hai "This is melting/freezing" sau câu đã có "melts/freezes"), K10 (lựa chọn đúng "iceberg" câu q3 không có trong ô; w2 giải thích thêm "hail melts"), K13 (q1–q5 giải thích kể lại hoặc không có lý do), K15 (ô Hai cực, Tan chảy, Đóng băng, Đá cũng tan chảy mỗi ô bốn ví dụ); sau: 0 trượt (đếm tay). K14 tay = 3 (melt, freeze, ice; `icicle` là tên vật có ảnh và thẻ thưởng, `snow` là từ thường, xin pm nhận; `iceberg` không còn trong chữ bé đọc, nhãn lựa chọn q3 đổi).
+> Soát K3, K5, K8, K10, K13 đạt: K3 (hai câu chính tả "turns into", tên ở ví dụ và ý chính); K5 (trục "Are ice and water the same stuff?", ô Hai cực hỏi ở ví dụ ba, ô Cùng là nước là ô cuối trả lời); K8 (ý một, hai tả trước, "We call this…" sau); K10 (mỗi câu có dòng "dựa trên ô"; q3 nhãn "huge ice in the sea" khớp "covered in ice" của ô Hai cực); K13 (mọi `explanation_*` có "so", "because" hay so sánh).
 
 ## Khởi động
 
 > Ba câu, DOK một, mọi câu trỏ bài Discoverer (bảng Khởi động ở `_topic.md`):
 > - w1 ôn bài 2 (hôm trước): cái chai trông như rỗng đầy không khí (đúng chữ `correction` của `empty_bottle_has_nothing`).
-> - w2 ôn *Giông, sấm và sét* (ba mươi sáu bài trước, rất xa): mưa đá là băng rơi từ mây giông. Giải thích khi đúng bắc cầu: mưa đá rơi xuống đất ấm thì tan.
+> - w2 ôn *Giông, sấm và sét* (ba mươi sáu bài trước, rất xa): mưa đá là băng rơi từ mây giông. SK-152: giải thích khi đúng nay nói chuỗi của bài đó (băng va nhau trong mây, rồi rơi thành mưa đá), không còn bắc cầu "mưa đá tan" (kiến thức của bài này).
 > - w3 ôn bài 1 (hai bài trước): băng là vật rắn. Giải thích khi đúng dẫn vào ý chính một ("cho tới khi tan").
 
 ### w1
@@ -61,6 +64,7 @@ explanation_correct.en: Air is invisible, but it takes up space.
 explanation_correct.vi: Ta không nhìn thấy không khí, nhưng nó vẫn chiếm chỗ.
 explanation_wrong.en: It is full of air. Air takes up space.
 explanation_wrong.vi: Chai đầy không khí. Không khí chiếm chỗ.
+> dựa trên ô Takes up space của bài 2 (ví dụ một "a bottle that looks empty is full of air"; đã đọc lại 09/12: ô đó nay là ô cuối của bài 2, vẫn đúng chữ).
 > Câu ôn câu q6 bài 2 (cùng hình). Ba thẻ cùng là danh từ chỉ thứ, cùng ảnh chụp.
 
 #### bank w1_water
@@ -103,13 +107,14 @@ image.alt.vi: Hạt mưa đá trên bãi cỏ
 answer: true
 hint.en: Think how hail feels when you touch it.
 hint.vi: Em nghĩ xem sờ vào hạt mưa đá thấy thế nào nhé.
-explanation_correct.en: Yes! On warm ground, hail soon melts into water.
-explanation_correct.vi: Đúng rồi! Rơi xuống đất ấm, mưa đá tan dần thành nước.
+explanation_correct.en: Ice bumps around in the cloud, then falls as hail.
+explanation_correct.vi: Băng va vào nhau trong đám mây, rồi rơi xuống thành mưa đá.
 explanation_wrong.en: Hail is balls of ice from tall storm clouds.
 explanation_wrong.vi: Mưa đá là những viên băng rơi từ mây giông cao.
 feedback_false.en: Hail is hard, cold balls of ice.
 feedback_false.vi: Mưa đá là những viên băng cứng và lạnh.
-> Câu khẳng định đúng nguyên ví dụ từ `hail` của bài được ôn. Ảnh gốc có "vài hạt đang tan" (brief của bài đó), dẫn vào ý chính một. "Mưa đá" là từ ghép có sẵn, như *Thời tiết và thiên tai* (Tên gọi).
+> dựa trên *Giông, sấm và sét*: ô Bits of ice ("Bits of ice in the cloud bump and make electricity.", ví dụ một "wind tosses the ice up and down", ví dụ ba "some ice falls as hail"; đã đọc lại 09/12: bài đó nay vẫn dạy "mưa đá là băng rơi từ mây giông").
+> SK-152: `explanation_correct` bỏ "On warm ground, hail soon melts" (kiến thức của bài 3, không thuộc bài được ôn, K10) và nay dùng đúng chuỗi của bài đó (K13). "Mưa đá" là từ ghép có sẵn, như *Thời tiết và thiên tai* (Tên gọi). Ảnh gốc giữ.
 
 ### w3
 id: 09eb3117-fa55-4094-bb2e-b08f5dab6306
@@ -129,6 +134,7 @@ explanation_correct.en: Yes! Ice keeps its shape, until it melts.
 explanation_correct.vi: Đúng rồi! Băng giữ nguyên hình dạng, cho tới khi tan.
 explanation_wrong.en: The answer is the ice. It keeps its own shape.
 explanation_wrong.vi: Đáp án là tảng băng. Băng giữ nguyên hình dạng.
+> dựa trên ô Solids của bài 1 (ví dụ một "pebbles, logs and ice"; câu chính "A solid keeps its own shape.").
 > Ba ảnh chụp của bài 1: một vật rắn, một chất lỏng, một chất khí. Hình câu hỏi không phải lựa chọn nào.
 
 #### option w3_honey
@@ -161,18 +167,20 @@ image.alt.vi: Bọt khí nổi lên trong làn nước trong
 
 ## Học
 
-> Năm ô: ô đầu nhắc lại, ba ô giữa ứng với ba ý chính, ô cuối nối *Núi lửa* (tan chảy và đông cứng không chỉ ở nước; Oak lesson 6):
-> - Hai cực băng giá (nhắc lại): Bắc Cực, Nam Cực phủ băng; ví dụ hai báo trước bài 7 (đỉnh núi cao có băng); ví dụ bốn là câu hỏi dẫn vào bài.
-> - Tan chảy (ý chính một): ảnh tuyết tan thành suối; ví dụ bốn theo ý Oak lesson 3 (phòng ấm cũng làm băng tan, không cần bếp).
+> Câu hỏi trục: Are ice and water the same stuff? · Băng và nước có phải là cùng một thứ không?
+> SK-152 (09/12): ô Hai cực băng giá hỏi ở ví dụ ba ("what happens to ice when it gets warm?", EN và VI đều là câu hỏi); ô Cùng là nước (**nay là ô cuối**, bài không có "Cùng người lớn") trả lời: tan rồi đóng băng lại, đổi qua đổi lại được. **Đổi thứ tự ô:** Hai cực băng giá, Tan chảy, Đóng băng, Đá cũng tan chảy, Cùng là nước (trước: Cùng là nước đứng thứ tư). Mạch kể: băng ở hai cực → băng ấm lên thì tan → nước lạnh thì đóng băng → đá cũng tan, nguội lại cứng (mọi thứ đổi dạng) → vậy băng và nước là một. Ghép ý chính đổi từ [2,3,4] thành **[2,3,5]**.
+> Năm ô: ô đầu nhắc lại, ba ô giữa ứng với ý chính một, hai và ba (ý ba nay ở ô cuối), ô Đá cũng tan chảy nối *Núi lửa* (tan chảy và đông cứng không chỉ ở nước; Oak lesson 6):
+> - Hai cực băng giá (nhắc lại): Bắc Cực, Nam Cực phủ băng; ví dụ hai báo trước bài 7 (đỉnh núi cao có băng); ví dụ ba là câu hỏi dẫn vào ô Tan chảy.
+> - Tan chảy (ý chính một): ảnh tuyết tan thành suối; câu chính tả bằng lời thường, tên "melt" ở các ví dụ (K3).
 > - Đóng băng (ý chính hai): ảnh hồ đóng băng; ví dụ Việt Nam đứng cạnh Ca-na-đa, Nga (G5).
-> - Cùng là nước (ý chính ba): ảnh băng trôi trên hồ (bài 1); bằng chứng cho câu q6.
 > - Đá cũng tan chảy: dung nham là đá nóng chảy, nguội đi thành đá rắn; bằng chứng cho câu q5.
-> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Melting (năm từ), ý hai ghép ô Freezing (năm từ, hơn ô Melting ba từ), ý ba ghép ô Same water (sáu từ). Ô Icy poles, Rock melts too không ghép.
+> - Cùng là nước (ý chính ba, ô cuối): ảnh băng trôi trên hồ (bài 1); bằng chứng cho câu q6.
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Melting, ý hai ghép ô Freezing, ý ba ghép ô Same water. Ô Icy poles, Rock melts too không ghép.
 
 ### explore
 id: 7122687f-3c11-43df-a1f7-bc8f5f8a6488
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -186,40 +194,36 @@ sentence.vi: Bắc Cực và Nam Cực phủ đầy băng.
 image.brief: [ảnh] Ba chú chim cánh cụt Adélie đứng trên băng biển phủ tuyết ở Nam Cực (designer đã chọn `Three Adélie penguins.jpg`, CC BY 4.0, John Hardin; thay ảnh cũ có du khách); không người, tàu, chữ. Hình câu q1 dùng lại. Từ khoá tìm ảnh (EN): Adelie penguins sea ice snow
 image.alt.en: Three penguins standing on snowy sea ice
 image.alt.vi: Ba chú chim cánh cụt đứng trên băng biển phủ tuyết
-examples.1.en: it is freezing cold there all year
-examples.1.vi: ở đó lạnh giá quanh năm
+examples.1.en: it is very cold there all year
+examples.1.vi: ở đó rất lạnh quanh năm
 examples.2.en: high mountain peaks have ice too
 examples.2.vi: đỉnh núi cao cũng có băng
-examples.3.en: volcanoes pour out hot, melted rock
-examples.3.vi: còn núi lửa thì phun ra đá nóng chảy
-examples.4.en: how does water turn into ice?
-examples.4.vi: nước thành băng như thế nào?
-> Câu chính nhắc lại ý Explorer #4 và *Các châu lục và đại dương* (mức thấy), ví dụ ba nhắc *Núi lửa* (SK-067 mục B bài 3: ô đầu nhắc cả hai), bé chưa học vẫn hiểu. Không dạy sông băng, tảng băng trôi (bài 7). Ảnh gốc là chim cánh cụt trên đất phủ băng, không gấu Bắc Cực.
+examples.3.en: what happens to ice when it gets warm?
+examples.3.vi: băng gặp ấm thì sẽ thế nào?
+> Câu chính nhắc lại ý Explorer #4 và *Các châu lục và đại dương* (mức thấy), bé chưa học vẫn hiểu. SK-152: ví dụ ba là câu hỏi dẫn sang ô Tan chảy (K5; EN và VI đều là câu hỏi); bỏ ví dụ "volcanoes pour out hot, melted rock" (K15; *Núi lửa* nhắc ở ô Đá cũng tan chảy) và "how does water turn into ice?" (ô Đóng băng trả lời). Không dạy sông băng, tảng băng trôi (bài 7). Ảnh gốc là chim cánh cụt trên đất phủ băng, không gấu Bắc Cực.
 
 #### group explore_melt
 label.en: Melting
 label.vi: Tan chảy
 color: vang_hoe
-sentence.en: When ice gets warm, it melts into water.
-sentence.vi: Băng gặp ấm thì tan thành nước.
+sentence.en: When ice gets warm, it turns into water.
+sentence.vi: Băng gặp ấm thì thành nước.
 image.brief: [ảnh] Đầu mùa xuân trên núi: tuyết và băng đang tan, nước chảy thành dòng suối nhỏ len giữa những mảng tuyết còn sót, chụp gần vừa; không người, nhà, đường, chữ. Ô Học khung dọc: dòng nước và mảng tuyết ở giữa khung. Ảnh giỏ `tray_melt_group`, lựa chọn `q1_melt` dùng lại; bài 4 (ô `explore_recall`, hình câu q1, q3) dùng lại. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
 image.alt.en: Melting snow running into a stream
 image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
-examples.1.en: in spring, snow on the Alps melts into streams
-examples.1.vi: mùa xuân, tuyết trên núi An-pơ tan thành suối
-examples.2.en: icicles drip on a sunny day
-examples.2.vi: ngày nắng, cột băng nhỏ giọt
-examples.3.en: an ice cube melts in your drink
-examples.3.vi: viên nước đá tan dần trong cốc nước
-examples.4.en: a warm room can melt ice, too
-examples.4.vi: trong phòng ấm, băng cũng tan
-> Ví dụ ba là đồ vật quen (viên nước đá), chỉ là ví dụ (luật chung 3). Ví dụ bốn theo ý Oak lesson 3 (không chỉ bếp, lò mới làm nóng), viết lại.
+examples.1.en: an ice cube in warm water is melting
+examples.1.vi: viên nước đá trong cốc nước ấm đang tan chảy
+examples.2.en: in spring, snow on the Alps melts into streams
+examples.2.vi: mùa xuân, tuyết trên núi An-pơ tan thành suối
+examples.3.en: icicles drip on a sunny day
+examples.3.vi: ngày nắng, cột băng nhỏ giọt
+> SK-152. K3: câu chính tả bằng lời thường ("turns into water"), tên "melt" xuất hiện sau, ở các ví dụ. K15: ba ví dụ; bỏ "a warm room can melt ice, too" (ý Oak lesson 3, không câu nào hỏi). Ví dụ một là đồ vật quen (viên nước đá), chỉ là ví dụ (luật chung 3), đứng đầu cho K1. Ví dụ hai là bằng chứng cho câu q1.
 
 #### group explore_freeze
 label.en: Freezing
 label.vi: Đóng băng
 color: gi_dong
-sentence.en: When water gets very cold, it freezes into ice.
+sentence.en: When water gets very cold, it turns into ice.
 sentence.vi: Nước gặp rất lạnh thì đông lại thành băng.
 image.brief: [ảnh] Một hồ nước giữa mùa đông giá rét đã đóng băng, mặt băng phẳng có vết nứt trắng, bờ hồ có cây trơ lá hay cây thông phủ tuyết (ưu tiên hồ ở Ca-na-đa hay Nga, ví dụ hồ Bai-can); không người trượt băng, lều, xe, chữ. Ảnh giỏ `tray_freeze_group`, lựa chọn `q1_frozen_lake` dùng lại; bài 4 (lựa chọn q1, từ `degree`) dùng lại. Từ khoá tìm ảnh (EN): frozen lake winter ice cracks
 image.alt.en: A frozen lake in winter
@@ -228,12 +232,27 @@ examples.1.en: lakes in Canada and Russia freeze in winter
 examples.1.vi: hồ ở Ca-na-đa, ở Nga đóng băng vào mùa đông
 examples.2.en: on high peaks in north Vietnam, water can freeze
 examples.2.vi: trên đỉnh núi cao phía Bắc Việt Nam, nước có thể đóng băng
-examples.3.en: a freezer turns water into ice cubes
-examples.3.vi: ngăn đông tủ lạnh biến nước thành viên nước đá
-examples.4.en: even waterfalls can freeze
-examples.4.vi: thác nước cũng có thể đóng băng
-> Ví dụ Việt Nam (ví dụ hai) đứng cạnh Ca-na-đa, Nga (G5). Ví dụ ba là đồ vật quen, chỉ là ví dụ; dùng "ngăn đông", không "ngăn đá" (Tên gọi). Ví dụ bốn báo trước thẻ bài 4.
+examples.3.en: even waterfalls can freeze
+examples.3.vi: thác nước cũng có thể đóng băng
+> Ví dụ Việt Nam (ví dụ hai) đứng cạnh Ca-na-đa, Nga (G5; không tính vào ba ví dụ). SK-152. K3: câu chính tả bằng lời thường, tên "freeze" ở ví dụ. K15: bỏ "a freezer turns water into ice cubes" (đồ vật; ngăn đông vẫn là chữ Tên gọi cho bài khác). Ví dụ ba báo trước thẻ bài 4 và thẻ Chơi thác đóng băng; ví dụ một là bằng chứng cho câu q2.
 > [CẦN KIỂM] Những đêm rét đậm, nước đọng trên đỉnh núi cao phía Bắc Việt Nam (Sa Pa, Mẫu Sơn, Phja Oắc) có thể đóng băng, có năm có băng giá, tuyết (Explorer #5 bài 3 đã ghi). Nước đóng băng nở ra (nối bài 7: băng nổi) chỉ ghi ở đây, không vào chữ cho trẻ.
+
+#### group explore_lava
+label.en: Rock melts too
+label.vi: Đá cũng tan chảy
+color: nau_dat
+sentence.en: Very hot rock melts. Lava cools into solid rock.
+sentence.vi: Đá rất nóng thì tan chảy. Dung nham nguội đi thành đá rắn.
+image.brief: Dùng lại hình `explore_new_rock` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava field cooled coast ferns
+image.alt.en: Cooled lava made new land by the sea
+image.alt.vi: Dung nham nguội thành đất mới bên bờ biển
+examples.1.en: lava is a liquid, like water
+examples.1.vi: dung nham là chất lỏng, như nước
+examples.2.en: as it cools, it turns solid
+examples.2.vi: nguội đi, dung nham đông cứng lại
+examples.3.en: beeswax and butter melt and harden too
+examples.3.vi: sáp ong, bơ cũng tan ra rồi đông lại
+> Nối *Núi lửa*, *Đá sinh ra thế nào* đúng một câu (câu chính). SK-152: **ô chuyển lên trước ô Cùng là nước** (ô cuối trả lời câu hỏi trục, K5); K15: bỏ ví dụ "melted rock is called lava" (câu chính đã nói dung nham, bé đã học ở *Núi lửa*). Ví dụ ba theo ý Oak lesson 6 (ví dụ đời thường), đồ vật chỉ là ví dụ; "sáp ong" thay "sáp nến" để khỏi gợi ngọn lửa (G3). Ví dụ một, hai là bằng chứng cho câu q5.
 
 #### group explore_same
 label.en: Same water
@@ -250,26 +269,7 @@ examples.2.en: freeze that water, and you get ice
 examples.2.vi: nước ấy lạnh đi lại thành băng
 examples.3.en: it can change back and forth many times
 examples.3.vi: nước đổi qua đổi lại được nhiều lần
-> Ví dụ một là bằng chứng cho câu q6 (gợi ý trỏ "băng tan thì thành gì", không trỏ tên ô). Không nói băng nổi (bài 7).
-
-#### group explore_lava
-label.en: Rock melts too
-label.vi: Đá cũng tan chảy
-color: nau_dat
-sentence.en: Very hot rock melts. Lava cools into solid rock.
-sentence.vi: Đá rất nóng thì tan chảy. Dung nham nguội đi thành đá rắn.
-image.brief: Dùng lại hình `explore_new_rock` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava field cooled coast ferns
-image.alt.en: Cooled lava made new land by the sea
-image.alt.vi: Dung nham nguội thành đất mới bên bờ biển
-examples.1.en: melted rock is called lava
-examples.1.vi: đá nóng chảy gọi là dung nham
-examples.2.en: lava is a liquid, like water
-examples.2.vi: dung nham là chất lỏng, như nước
-examples.3.en: as it cools, it turns solid
-examples.3.vi: nguội đi, dung nham đông cứng lại
-examples.4.en: beeswax and butter melt and harden too
-examples.4.vi: sáp ong, bơ cũng tan ra rồi đông lại
-> Nối *Núi lửa*, *Đá sinh ra thế nào* đúng một câu (câu chính). Ví dụ bốn theo ý Oak lesson 6 (ví dụ đời thường), đồ vật chỉ là ví dụ; "sáp ong" thay "sáp nến" để khỏi gợi ngọn lửa (G3). Bằng chứng cho câu q5.
+> Ví dụ một là bằng chứng cho câu q6 (gợi ý trỏ "băng tan thì thành gì", không trỏ tên ô). Không nói băng nổi (bài 7). SK-152: **ô cuối**, trả lời câu hỏi trục "Are ice and water the same stuff?" (có: tan rồi đóng băng lại, đổi qua đổi lại).
 
 ### new_words
 id: 55239cf2-d12e-4bf9-b475-fa355de538dc
@@ -389,13 +389,14 @@ prompt.vi: Cảnh nào cho thấy băng đang tan?
 image.brief: Dùng lại hình `explore_poles`. Từ khoá tìm ảnh (EN): Adelie penguins sea ice snow
 image.alt.en: Three penguins standing on snowy sea ice
 image.alt.vi: Ba chú chim cánh cụt đứng trên băng biển phủ tuyết
-hint.en: Think what a warm spring day does to snow.
-hint.vi: Em nghĩ xem ngày xuân ấm áp làm tuyết thế nào nhé.
-explanation_correct.en: Yes! The warm spring sun melts the snow.
-explanation_correct.vi: Đúng rồi! Nắng xuân ấm làm tuyết tan.
-explanation_wrong.en: The answer is the melting snow. It turns into water.
-explanation_wrong.vi: Đáp án là tuyết đang tan. Tuyết tan thành nước.
-> DOK 1: nhớ lại ý chính một. Bẫy: hồ đóng băng (cũng có băng, nhưng là đóng băng), đá cuội (vật rắn không tan). Ba ảnh chụp, đều đã gặp ở ô Học hoặc kệ Chơi. Hình câu hỏi (vùng đất phủ băng) không phải lựa chọn nào.
+hint.en: Think what warm weather does to ice.
+hint.vi: Em nghĩ xem thời tiết ấm làm băng thế nào nhé.
+explanation_correct.en: The warm sun melts snow, so it runs as water.
+explanation_correct.vi: Nắng ấm làm tuyết tan, nên tuyết chảy thành nước.
+explanation_wrong.en: The snow is getting warm, so it turns into water.
+explanation_wrong.vi: Tuyết đang ấm lên, nên đang thành nước.
+> dựa trên ô Melting (ví dụ hai "in spring, snow on the Alps melts into streams"; câu chính "When ice gets warm, it turns into water.").
+> DOK 1: nhớ lại ý chính một. SK-152: hint không còn "snow" (lộ đáp án, K4); `explanation_*` có lý do (K13). Bẫy: hồ đóng băng (cũng có băng, nhưng là đóng băng), đá cuội (vật rắn không tan). Ba ảnh chụp, đều đã gặp ở ô Học hoặc kệ Chơi. Hình câu hỏi (vùng đất phủ băng) không phải lựa chọn nào.
 
 #### option q1_frozen_lake
 correct: false
@@ -440,11 +441,12 @@ sentence.vi: Khi ao rất lạnh, nước trong ao {1}.
 answers: q2_freezes
 hint.en: Think of lakes in a very cold winter.
 hint.vi: Em nghĩ tới mặt hồ trong mùa đông giá rét nhé.
-explanation_correct.en: Yes! Cold water turns into a sheet of ice.
-explanation_correct.vi: Đúng rồi! Nước lạnh đông lại thành một lớp băng.
-explanation_wrong.en: Very cold water freezes. It turns into ice.
-explanation_wrong.vi: Nước rất lạnh thì đông lại thành băng.
-> Câu Từ mới (SK-047): ô trống là từ core `freeze` (dạng "freezes"). Câu EN không có "freez", "ice"; câu VI không có "băng". Ba thẻ cùng là động từ ngôi ba số ít, cùng ảnh chụp. Hình câu hỏi là cái ao **chưa** đóng băng (tình huống trước), không phải thẻ nào.
+explanation_correct.en: It gets very cold, so the water turns into ice.
+explanation_correct.vi: Trời rất lạnh, nên nước đông lại thành băng.
+explanation_wrong.en: Water turns into ice in the cold, so it freezes.
+explanation_wrong.vi: Gặp lạnh, nước đông lại thành băng, nên gọi là đóng băng.
+> dựa trên ô Freezing (câu chính "When water gets very cold, it turns into ice."; ví dụ một "lakes in Canada and Russia freeze in winter").
+> SK-152: `explanation_*` có lý do, không chép câu chính (K13). Câu Từ mới (SK-047): ô trống là từ core `freeze` (dạng "freezes"). Câu EN không có "freez", "ice"; câu VI không có "băng". Ba thẻ cùng là động từ ngôi ba số ít, cùng ảnh chụp. Hình câu hỏi là cái ao **chưa** đóng băng (tình huống trước), không phải thẻ nào.
 
 #### bank q2_melts
 label.en: melts
@@ -474,7 +476,7 @@ image.alt.vi: Con suối nhỏ chảy qua đá
 ### q3
 id: 9342abb8-3c60-4f15-b47d-5d6abb213e63
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which ones are frozen water?
 prompt.vi: Những thứ nào là nước đã đóng băng?
@@ -485,16 +487,17 @@ image.alt.en: Dry sand trickling down a dune
 image.alt.vi: Cát khô chảy xuống sườn đồi cát
 hint.en: Think which ones would melt into water.
 hint.vi: Em nghĩ xem thứ nào sẽ tan thành nước nhé.
-explanation_correct.en: Icebergs and snow both melt back into water.
-explanation_correct.vi: Tảng băng trôi và tuyết đều tan lại thành nước.
-explanation_wrong.en: The iceberg and the snow are frozen water.
-explanation_wrong.vi: Tảng băng trôi và tuyết là nước đã đóng băng.
-> DOK 2: phân loại bốn vật trắng hay sáng màu theo "có phải nước đóng băng không" (ý chính ba). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`): tảng băng trôi (xanh trắng giữa biển), tuyết trên cành thông (trắng xốp trên lá xanh); hai ảnh khác hẳn nhau, `alt` không chung chữ gọi tên đáp án. Hai bẫy: đá cẩm thạch trắng, vỏ ốc. Bốn ảnh chụp. Hình câu hỏi (cát) không phải lựa chọn nào.
+explanation_correct.en: Both are ice, so both melt back into water.
+explanation_correct.vi: Cả hai đều là băng, nên đều tan lại thành nước.
+explanation_wrong.en: Big sea ice and snow are frozen water.
+explanation_wrong.vi: Khối băng lớn trên biển và tuyết là nước đã đóng băng.
+> dựa trên ô Icy poles (câu chính "The North and South Poles are covered in ice.") và ô Melting (ví dụ hai "snow on the Alps"); ô Same water ví dụ một "melt ice, and you get water".
+> SK-152: nhãn lựa chọn "iceberg" → "huge ice in the sea" (K10: `iceberg` không có trong ô nào của bài; K14: `iceberg` là từ `core` bài 7); `version` 1 → 2. `explanation_*` có lý do (K13). DOK 2: phân loại bốn vật trắng hay sáng màu theo "có phải nước đóng băng không" (ý chính ba). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`): khối băng lớn trên biển (xanh trắng giữa biển), tuyết trên cành thông (trắng xốp trên lá xanh); hai ảnh khác hẳn nhau, `alt` không chung chữ gọi tên đáp án. Hai bẫy: đá cẩm thạch trắng, vỏ ốc. Bốn ảnh chụp. Hình câu hỏi (cát) không phải lựa chọn nào.
 
 #### option q3_iceberg
 correct: true
-label.en: iceberg
-label.vi: tảng băng trôi
+label.en: huge ice in the sea
+label.vi: khối băng khổng lồ trên biển
 image.brief: Ảnh thật một tảng băng trôi nổi trên mặt biển, vách băng trắng, trời sáng; ảnh StockSnap CC0 `iceberg-ocean-SADCRYGJ8O`; không tàu, người, chữ. Từ khoá tìm ảnh (EN): iceberg floating sea
 image.alt.en: An iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trên biển
@@ -540,11 +543,12 @@ image.alt.vi: Tảng đá phẳng dưới nắng ấm
 answer: q4_block, q4_smaller, q4_puddle
 hint.en: Think how ice changes as it warms up.
 hint.vi: Em nghĩ xem băng thay đổi thế nào khi ấm dần lên nhé.
-explanation_correct.en: Yes! The ice melted into a puddle of water.
-explanation_correct.vi: Đúng rồi! Tảng băng đã tan thành một vũng nước.
-explanation_wrong.en: Big ice, then smaller ice, then only water.
-explanation_wrong.vi: Tảng băng to, rồi nhỏ dần, rồi chỉ còn vũng nước.
-> DOK 2: xếp ba khung của một lần băng tan (ý chính một). Ba thẻ giấy cắt cùng tảng đá, cùng nắng, cùng góc nhìn (TEMPLATE luật khung 8: không có loạt ảnh thật cùng cảnh thì chuỗi khung giấy cắt), thẻ dọc khoảng 0,72:1. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+explanation_correct.en: The sun warmed the ice, so it became a puddle.
+explanation_correct.vi: Nắng làm băng ấm lên, nên băng thành một vũng nước.
+explanation_wrong.en: Warm ice melts bit by bit, so it gets smaller.
+explanation_wrong.vi: Băng ấm lên thì tan dần, nên nhỏ lại.
+> dựa trên ô Melting (câu chính "When ice gets warm, it turns into water."; ví dụ một "an ice cube in warm water is melting").
+> SK-152: `explanation_*` có lý do, không chỉ kể lại thứ tự (K13). DOK 2: xếp ba khung của một lần băng tan (ý chính một). Ba thẻ giấy cắt cùng tảng đá, cùng nắng, cùng góc nhìn (TEMPLATE luật khung 8: không có loạt ảnh thật cùng cảnh thì chuỗi khung giấy cắt), thẻ dọc khoảng 0,72:1. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
 #### item q4_puddle
 label.en: just water
@@ -582,10 +586,11 @@ hint.en: Think how lava moves before it cools.
 hint.vi: Em nghĩ xem dung nham di chuyển thế nào trước khi nguội nhé.
 explanation_correct.en: Yes! Like water, hot lava turns solid when it cools.
 explanation_correct.vi: Đúng rồi! Giống nước, dung nham nóng nguội đi thì thành vật rắn.
-explanation_wrong.en: Flowing lava is a liquid. Cooled lava is solid rock.
-explanation_wrong.vi: Dung nham đang chảy là chất lỏng. Dung nham nguội là đá rắn.
+explanation_wrong.en: Cooled lava stops flowing, so it is solid rock.
+explanation_wrong.vi: Dung nham nguội thì thôi chảy, nên là đá rắn.
 feedback_false.en: Lava flows like a liquid, then hardens into rock.
 feedback_false.vi: Dung nham chảy như chất lỏng, rồi cứng lại thành đá.
+> dựa trên ô Rock melts too (ví dụ một "lava is a liquid, like water"; ví dụ hai "as it cools, it turns solid").
 > DOK 2: áp ý "lỏng thành rắn khi lạnh đi" (ý chính hai) cho một chất khác nước (ô Đá cũng tan chảy; Oak lesson 6). Câu khẳng định, đáp án Đúng.
 
 ### q6
@@ -617,6 +622,7 @@ explanation_wrong.en: Ice and water are the same stuff, in two forms.
 explanation_wrong.vi: Băng và nước là cùng một thứ, ở hai dạng.
 feedback_true.en: Ice melts back into water. They are the same stuff.
 feedback_true.vi: Băng tan lại thành nước. Hai thứ là một.
+> dựa trên ô Same water (ví dụ một "melt ice, and you get water"; ví dụ hai "freeze that water, and you get ice").
 > DOK 3: bắt lỗi một lập luận (vế đầu đúng điều bé thấy: băng cứng, nước chảy; kết luận sai: khác dạng thì khác chất). Bé phải dùng ý chính ba và bằng chứng "băng tan lại thành nước" (ví dụ một ô Cùng là nước, câu q4). Lời Na hai câu, năm và năm từ EN.
 > `explanation_correct` đúng chữ `correction` của `ice_is_not_water`, đứng một mình được. Hình là tình huống (băng và nước cạnh nhau).
 
@@ -650,8 +656,8 @@ id: c74e7b58-e2d7-48d7-9a13-34df718b936f
 tier: core
 term.en: ice
 term.vi: băng
-example.en: An iceberg is a huge piece of ice.
-example.vi: Tảng băng trôi là một khối băng khổng lồ.
+example.en: A huge piece of ice sits in the sea.
+example.vi: Một khối băng khổng lồ nằm giữa biển.
 image.brief: Dùng lại hình `q3_iceberg`. Từ khoá tìm ảnh (EN): iceberg floating sea
 image.alt.en: An iceberg floating in the sea
 image.alt.vi: Tảng băng trôi trên biển
@@ -725,6 +731,7 @@ image.alt.vi: Những cột băng dài rủ xuống từ mỏm đá
   - Chơi: `sort_into_groups` (`tray`, giữ `id` khay cũ, SK-117 lô 2): hai giỏ mở cùng lúc, mỗi giỏ có ảnh; sáu thẻ, ba thẻ mỗi giỏ, thẻ nào cũng có `feedback`.
   - Khởi động: `fill_blank_bank` (w1, `recall_from.lesson: nuoc-doi-dang/khong-khi-o-quanh-ta`), `true_false` (w2 Đúng, `thoi-tiet-va-thien-tai/giong-sam-va-set`), `single_choice` (w3, `nuoc-doi-dang/the-ran-long-va-khi`). DOK 1. Bài 1, 2 chủ đề này chưa có id: chạy `ids` theo thứ tự.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: ice_is_not_water`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+- **SK-152 (09/12):** `explore` `version` 2: **đổi thứ tự ô** (Hai cực băng giá, Tan chảy, Đóng băng, Đá cũng tan chảy, Cùng là nước), ghép ý chính [2,3,5] (trước [2,3,4]) → ios-dev sửa `QuizWaveOneTests` (~723–729, hàng bài 03); ý chính một, hai đổi chữ. `q3` `version` 2: nhãn lựa chọn `q3_iceberg` "iceberg" → "huge ice in the sea" (khoá, ảnh, `alt` giữ; ios-dev grep chữ ghi cứng "iceberg"). Ví dụ từ `ice` đổi (bỏ "iceberg"). Không ảnh mới.
 - **Tham chiếu:** `topic: nuoc-doi-dang`; `misconception: ice_is_not_water` (key mới ở `_topic.md`). Bài 4 trỏ bài này ở câu w1.
 - **Màn Chơi, ví dụ để kiểm:**
   - thả Mưa đá đang tan vào giỏ Đóng băng → thẻ bật về, hiện `feedback` "It fell on warm grass…";

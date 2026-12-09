@@ -25,13 +25,16 @@ vi: Em tìm được dấu hiệu cho thấy không khí có ở khắp quanh ta
 > Không dạy: thành phần không khí, ô-xy (để #11, Scientist); hô hấp (#3); không khí nặng, áp suất; ô nhiễm không khí (#14).
 
 ## Ý chính
-1.en: Air is a gas. It is invisible, but it is everywhere.
-1.vi: Không khí là chất khí. Ta không nhìn thấy được, nhưng không khí có ở khắp nơi.
-2.en: Air takes up space. Things that look empty are full of air.
-2.vi: Không khí chiếm chỗ. Những chỗ trông như trống rỗng thật ra đầy không khí.
-3.en: We can see signs of air, like bubbles and wind.
-3.vi: Ta thấy được dấu vết của không khí, như bọt khí và gió.
-> Ba ý của SK-067 bài 2, sửa chữ, không đổi ý. Ý hai viết chung "chỗ trông như trống rỗng" thay "cái chai rỗng" của ticket, để ý chính không là đồ vật; cái chai ở ví dụ một ô Chiếm chỗ và câu q6. Câu dài nhất mười từ EN.
+1.en: We cannot see air, but it is everywhere. Air is an invisible gas.
+1.vi: Ta không nhìn thấy không khí, nhưng nó có ở khắp nơi. Không khí là chất khí không nhìn thấy được.
+2.en: We can see signs of air, like bubbles and wind.
+2.vi: Ta thấy được dấu vết của không khí, như bọt khí và gió.
+3.en: Air takes up space. Things that look empty are full of air.
+3.vi: Không khí chiếm chỗ. Những chỗ trông như trống rỗng thật ra đầy không khí.
+> Ba ý của SK-067 bài 2, sửa chữ, không đổi ý. Ý ba viết chung "chỗ trông như trống rỗng" thay "cái chai rỗng" của ticket, để ý chính không là đồ vật; cái chai ở ví dụ một ô Chiếm chỗ và câu q6. Câu dài nhất mười từ EN.
+> SK-152 (09/12): **đổi thứ tự ý chính hai và ba** (dấu vết trước, chiếm chỗ sau) để ô cuối "Chiếm chỗ" trả lời câu hỏi trục; ý một tả trước ("We cannot see air"), tên sau ("invisible gas", K8). Đếm tay EN từng câu: 8 · 5 · 10 · 4 · 8 (câu dài nhất là ý hai, mười từ).
+> K1–K16 (SK-152, 09/12): trước trượt K3 (ô Không khí là chất khí mở bằng "invisible gas" trước phần tả), K4 (ý "chiếm chỗ" chỉ có vỏ ốc, chai; không so sánh quen), K5 (không có câu hỏi trục; ô cuối là Không khí trong đất), K8 (ý một "It is invisible" là dạng "X is <thuật ngữ>"), K10 (lựa chọn đúng hạt bồ công anh q3 không có trong ô; q2 hình "blue" cần ý màu không có trong ô), K13 (q1–q4 và w1, w3 giải thích chép câu chính hoặc không có lý do), K15 (ô Không khí là chất khí, Chiếm chỗ, Dấu vết, Không khí trong đất mỗi ô bốn ví dụ); sau: 0 trượt (đếm tay). K14 tay = 1 (invisible; `breeze` là từ thường, nếu máy đếm thì 2; air, bubble đã học ở *Đá nào thấm nước*, *Hô hấp*).
+> Soát K3, K5, K8, K10, K13 đạt: K3 (ô Không khí là chất khí tả "We cannot see air" trước, "invisible gas" ở ví dụ một); K5 (trục "Is anything really empty?", ô Hít thở hỏi ở ví dụ ba "can you see the air?", ô Chiếm chỗ là ô cuối trả lời); K8 (ý một, hai, ba tả trước, tên sau); K10 (mỗi câu có dòng "dựa trên ô"; q3 hạt cây có ở ô Dấu vết ví dụ hai; q2 "blue" bỏ ý màu); K13 (mọi `explanation_*` có "so", "like" hay đối chiếu).
 
 ## Khởi động
 
@@ -55,13 +58,14 @@ image.alt.vi: Bọt khí nổi lên trong làn nước trong
 answer: false
 hint.en: Think what a gas does in a big cave.
 hint.vi: Em nghĩ xem chất khí làm gì trong một hang động lớn nhé.
-explanation_correct.en: A gas spreads out to fill any space.
-explanation_correct.vi: Chất khí lan ra đầy mọi chỗ trống.
+explanation_correct.en: A gas spreads out, so it cannot keep one shape.
+explanation_correct.vi: Chất khí lan ra, nên không giữ được một hình dạng.
 explanation_wrong.en: A gas has no shape. It spreads out.
 explanation_wrong.vi: Chất khí không có hình dạng riêng. Nó lan ra khắp nơi.
 feedback_true.en: Rock keeps its shape. A gas spreads out.
 feedback_true.vi: Đá giữ nguyên hình dạng. Chất khí thì lan ra.
-> Câu khẳng định, đáp án Sai; `explanation_correct` đúng nguyên câu chính ô Chất khí bài 1, đứng một mình được.
+> dựa trên ô Gases của bài 1 (câu chính "A gas spreads out to fill any space.", ví dụ một "the smell of cooking rice spreads through the house"; đã đọc lại 09/12).
+> Câu khẳng định, đáp án Sai. SK-152: `explanation_correct` có lý do và không chép câu chính (K13).
 
 ### w2
 id: 3b8715d4-0a48-48aa-baf7-2b9f6dcc2f29
@@ -80,11 +84,12 @@ hint.en: Think of the sea on a windy day.
 hint.vi: Em nghĩ tới biển vào ngày nhiều gió nhé.
 explanation_correct.en: Yes! Wind is moving air. It pushes the water.
 explanation_correct.vi: Đúng rồi! Gió là không khí chuyển động. Gió đẩy mặt nước.
-explanation_wrong.en: Wind makes waves. Stronger wind makes bigger waves.
-explanation_wrong.vi: Gió tạo ra sóng. Gió càng mạnh, sóng càng to.
+explanation_wrong.en: Strong wind pushes more water, so waves grow.
+explanation_wrong.vi: Gió mạnh đẩy nhiều nước hơn, nên sóng lớn lên.
 feedback_false.en: On windy days, the sea has bigger waves.
 feedback_false.vi: Ngày nhiều gió, biển có sóng to hơn.
-> Câu khẳng định đúng nguyên ý chính một của *Sóng và thuỷ triều*. Hình là mặt biển lặng (không phải ảnh sóng bạc đầu `explore_wind`, ảnh đó gần như nói đáp án).
+> dựa trên ô Wind waves của *Sóng và thuỷ triều* (câu chính "Wind blowing over the sea makes waves.", ví dụ hai "a strong wind makes big waves"; đã đọc lại 09/12: ý chính một của bài đó vẫn đúng chữ này). `explanation_correct` nối "gió là không khí chuyển động" (đã học ở *Nắng, mưa, gió, mây*) làm cầu sang bài này.
+> SK-152: `explanation_wrong` không còn chép ý chính bài kia (K13). Câu khẳng định đúng ý chính một của *Sóng và thuỷ triều*. Hình là mặt biển lặng (không phải ảnh sóng bạc đầu `explore_wind`, ảnh đó gần như nói đáp án).
 
 ### w3
 id: 06786dac-f3e7-4655-9daa-450ad86e9660
@@ -100,11 +105,12 @@ image.alt.en: Big rocks by a mountain stream
 image.alt.vi: Những tảng đá lớn bên dòng suối trên núi
 hint.en: Think which one is alive.
 hint.vi: Em nghĩ xem thứ nào là vật sống nhé.
-explanation_correct.en: Yes! Birds breathe air into their lungs.
-explanation_correct.vi: Đúng rồi! Chim hít không khí vào phổi.
-explanation_wrong.en: The answer is the sparrow. Living animals breathe air.
-explanation_wrong.vi: Đáp án là chim sẻ. Con vật sống thì hít thở không khí.
-> Câu ôn kệ Chơi của *Vì sao ta phải thở* (quả bóng bay ở nhóm "Không biết thở"). Ba ảnh chụp, đều đã gặp. Hình câu hỏi là cảnh suối bài 1, không phải lựa chọn nào.
+explanation_correct.en: A sparrow is alive, so it breathes air, like you.
+explanation_correct.vi: Chim sẻ là vật sống, nên hít thở không khí, giống như em.
+explanation_wrong.en: Only living things breathe. A sparrow is alive.
+explanation_wrong.vi: Chỉ vật sống mới hít thở. Chim sẻ là vật sống.
+> dựa trên kệ Chơi và ô Animals của *Vì sao ta phải thở* (nhóm "Breathes": chim sẻ; nhóm "Does not breathe": quả bóng bay, vỏ ốc; ô Animals "Animals breathe, too"; đã đọc lại 09/12).
+> SK-152: `explanation_*` có lý do, không thêm "lungs" (kiến thức ngoài bài ôn, K10, K13). Câu ôn kệ Chơi của *Vì sao ta phải thở* (quả bóng bay ở nhóm "Không biết thở"). Ba ảnh chụp, đều đã gặp. Hình câu hỏi là cảnh suối bài 1, không phải lựa chọn nào.
 
 #### option w3_balloon
 correct: false
@@ -136,18 +142,20 @@ image.alt.vi: Vỏ ốc biển trên cát
 
 ## Học
 
+> Câu hỏi trục: Is anything really empty? · Có chỗ nào thật sự trống rỗng không?
+> SK-152 (09/12): ô Hít thở hỏi ở ví dụ ba ("but can you see the air?", EN và VI đều là câu hỏi); ô Chiếm chỗ (**nay là ô cuối**, bài không có "Cùng người lớn") trả lời: chỗ trông như rỗng thật ra đầy không khí. **Đổi thứ tự ô:** Hít thở, Không khí là chất khí, Dấu vết, Không khí trong đất, Chiếm chỗ (trước: Chiếm chỗ đứng thứ ba). Mạch kể: không nhìn thấy không khí → vẫn thấy dấu vết → trong đất cũng có → vậy chỗ trông rỗng thật ra đầy không khí. Ghép ý chính đổi từ [2,3,4] thành **[2,3,5]**.
 > Năm ô: ô đầu nhắc lại, ba ô giữa ứng với ba ý chính, ô cuối nối *Đá và đất*:
 > - Hít thở (nhắc lại): ta hít không khí vào phổi (*Hô hấp* bài 1, 2), gió là không khí chuyển động (*Thời tiết và thiên tai* bài 1), cá heo ngoi lên để thở (*Mỗi loài thở một kiểu*). Ví dụ ba là câu hỏi dẫn vào bài.
-> - Không khí là chất khí (ý chính một): ảnh trời trong; ví dụ "không khí có cả trong nước và trong đất" dẫn tới ô cuối.
-> - Chiếm chỗ (ý chính hai): **hình giấy cắt hai khung** vỏ ốc trên cát rồi bị nước triều phủ, bọt khí thoát ra (bằng chứng không khí ở trong vỏ). Ví dụ một là cái chai (đồ vật, chỉ là ví dụ).
-> - Dấu vết của không khí (ý chính ba): ảnh suối sủi bọt trắng; ví dụ: bọt khí, gió, cánh diều.
-> - Không khí trong đất: nối *Đất gồm những gì* (đất có không khí) và *Thế nào là đất tốt* (đường hầm giun); bằng chứng cho câu q5.
-> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Air is a gas (air, gas, invisibl, everywher), ý hai ghép ô Takes up space (bảy từ), ý ba ghép ô Signs of air (see, sign, air, bubbl, wind). Ô Breathing, Air in soil không ghép.
+> - Không khí là chất khí (ý chính một): ảnh trời trong; câu chính tả "không nhìn thấy, ở khắp nơi", ví dụ một mới gọi tên "invisible gas" (K3); ví dụ ba là so sánh K4 với bài 1 (lan ra như mọi chất khí).
+> - Dấu vết của không khí (ý chính hai): ảnh suối sủi bọt trắng; ba ví dụ: bọt trắng ở suối, gió làm cỏ nghiêng và mang hạt cây, cánh diều.
+> - Không khí trong đất: nối *Đất gồm những gì* (đất có không khí) và *Thế nào là đất tốt* (đường hầm giun); bằng chứng cho câu q5; bỏ ví dụ "rễ cây cần không khí này" (K15).
+> - Chiếm chỗ (ý chính ba, ô cuối): **hình giấy cắt hai khung** vỏ ốc trên cát rồi bị nước triều phủ, bọt khí thoát ra (bằng chứng không khí ở trong vỏ). Ví dụ một là cái chai (đồ vật, chỉ là ví dụ); ví dụ ba là quả bóng bay phình ra (K4).
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Air is a gas, ý hai ghép ô Signs of air, ý ba ghép ô Takes up space. Ô Breathing, Air in soil không ghép.
 
 ### explore
 id: df021671-a493-42d6-af6e-17a1a063dfdf
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -161,51 +169,32 @@ sentence.vi: Ta hít không khí vào phổi.
 image.brief: [ảnh] Một con cá heo hoang dã nhô lên khỏi mặt biển để thở, thấy lỗ thở trên đỉnh đầu, chụp ngang mặt nước; không tàu, người, chữ; không phải cá heo nuôi trong bể; không chọn ảnh cột nước phun trắng xoá. Hình câu q3 dùng lại. Từ khoá tìm ảnh (EN): wild dolphin surfacing breathing blowhole
 image.alt.en: A dolphin coming up for air
 image.alt.vi: Cá heo ngoi lên mặt nước để thở
-examples.1.en: wind is air that is moving
-examples.1.vi: gió là không khí đang chuyển động
+examples.1.en: we breathe air in and out all day
+examples.1.vi: ta hít không khí vào, thở ra suốt cả ngày
 examples.2.en: dolphins and whales come up to breathe air
 examples.2.vi: cá heo, cá voi ngoi lên để hít thở không khí
 examples.3.en: but can you see the air?
 examples.3.vi: nhưng em có nhìn thấy không khí không?
 > Câu chính và ví dụ một, hai nhắc lại ý đã học, bé chưa học vẫn hiểu. Không dạy ô-xy, phổi làm gì (#3).
+> SK-152 vòng 3 (09/12): K2, ví dụ một "wind is air that is moving" bỏ khỏi ô này (ý gió, không khí chuyển động đã nằm ở ô Signs of air, ví dụ hai, ba, đủ cho q3); thay bằng ý hít thở. K13: giải thích khi đúng của q4, q5 nay có "so" (vì/nên). Chữ cùng nghĩa, `version` giữ.
 
 #### group explore_sky
 label.en: Air is a gas
 label.vi: Không khí là chất khí
 color: cham
-sentence.en: Air is an invisible gas. It is everywhere.
-sentence.vi: Không khí là chất khí ta không nhìn thấy được. Không khí có ở khắp nơi.
+sentence.en: We cannot see air, but it is everywhere.
+sentence.vi: Ta không nhìn thấy không khí, nhưng nó có ở khắp nơi.
 image.brief: [ảnh] Bầu trời xanh trong, gần như không mây, trên một cánh đồng cỏ phẳng có một cái cây, chụp rộng (designer đã chọn ảnh cánh đồng ở vùng đồi Shan, Myanmar, CC BY 4.0); không người, nhà, dây điện, máy bay, chữ. Lựa chọn `q1_air`, từ `air` dùng lại; bài 3 (thẻ w1) dùng lại. Từ khoá tìm ảnh (EN): clear blue sky flat grassy field
 image.alt.en: A clear sky over a flat, grassy field
 image.alt.vi: Bầu trời trong trên cánh đồng cỏ phẳng
-examples.1.en: air fills the sky, caves and holes
-examples.1.vi: không khí đầy bầu trời, hang động và các hốc
-examples.2.en: clean air has no colour
-examples.2.vi: không khí sạch không có màu
+examples.1.en: so air is an invisible gas
+examples.1.vi: vì vậy không khí là chất khí không nhìn thấy được
+examples.2.en: it fills the sky, caves and holes
+examples.2.vi: không khí đầy bầu trời, hang động và các hốc
 examples.3.en: it spreads out, like every gas
 examples.3.vi: không khí lan ra, như mọi chất khí
-examples.4.en: it is even in water and soil
-examples.4.vi: không khí có cả trong nước và trong đất
-> [CẦN KIỂM] Một lượng không khí nhỏ trông không màu; bầu trời xanh vì ánh nắng tán xạ trong lớp không khí rất dày (chỉ ở dòng này, chữ cho trẻ không giải thích). Ví dụ bốn: không khí có trong nước (cá lấy ô-xy từ nước, *Mỗi loài thở một kiểu*) và trong đất (*Đất gồm những gì*); không dùng chữ "hoà tan".
-
-#### group explore_space
-label.en: Takes up space
-label.vi: Chiếm chỗ
-color: vang_hoe
-sentence.en: Air takes up space. Things that look empty are full of air.
-sentence.vi: Không khí chiếm chỗ. Những chỗ trông như trống rỗng thật ra đầy không khí.
-image.brief: [hình vẽ] Giấy cắt style E (SK-067). Khung dọc khoảng 0,85:1, mọi chủ thể trong vùng an toàn giữa khung; chuỗi hai khung xếp trên dưới, cùng một bờ cát nhìn ngang, cùng một vỏ ốc (vỏ ốc xoắn màu kem có vân nâu): khung trên, vỏ ốc rỗng nằm nghiêng trên cát ướt, miệng vỏ hướng lên, biển và sóng nhỏ ở xa; khung dưới, nước triều đã phủ kín vỏ ốc (lớp nước gỉ đồng nhạt), một chuỗi bọt khí tròn màu kem nổi lên từ miệng vỏ tới mặt nước. Không mũi tên, không chữ, không số, không tay người, không con vật trong vỏ. Bộ mảnh cho hình câu q4 và ba thẻ q4.
-image.alt.en: A shell under water, with bubbles coming out
-image.alt.vi: Vỏ ốc chìm dưới nước, bọt khí thoát ra
-examples.1.en: a bottle that looks empty is full of air
-examples.1.vi: cái chai trông như rỗng thật ra đầy không khí
-examples.2.en: when water covers a shell, bubbles come out
-examples.2.vi: khi nước phủ lên vỏ ốc, bọt khí thoát ra
-examples.3.en: the bubbles are the air from inside
-examples.3.vi: bọt khí chính là không khí ở bên trong vỏ
-examples.4.en: water gets in only as air gets out
-examples.4.vi: nước chỉ vào được khi không khí thoát ra
-> Ô dùng hình giấy cắt vì cảnh "vỏ ốc bị nước phủ, bọt khí thoát ra" khó có ảnh thật hợp lệ, và cần hai khung cùng cảnh (TEMPLATE luật khung 8). Ví dụ hai, ba là bằng chứng cho câu q4, q6.
+> SK-152. K3: câu chính tả "không nhìn thấy, ở khắp nơi" bằng lời thường; ví dụ một mới gọi tên "invisible gas". K4: ví dụ ba so với ý đã học ở bài 1 (chất khí lan ra đầy chỗ trống). K15: bỏ "clean air has no colour" (câu q2 "blue" nay không cần ý màu) và "it is even in water and soil" (ô Không khí trong đất nói ý đất; cá lấy khí trong nước ở *Hô hấp*).
+> [CẦN KIỂM] Bầu trời, biển trông xanh vì ánh nắng tán xạ trong lớp không khí rất dày, nhưng một ít không khí gần mắt ta thì không thấy màu (chỉ ở dòng này; chữ cho trẻ chỉ nói "ta không nhìn thấy không khí").
 
 #### group explore_signs
 label.en: Signs of air
@@ -216,14 +205,13 @@ sentence.vi: Ta thấy được dấu vết của không khí, như bọt khí v
 image.brief: [ảnh] Nước suối chảy xiết qua những tảng đá, sủi bọt trắng xoá, chụp gần vừa; không người, thuyền, áo phao, chữ. Món kệ `tray_foam`, từ `bubble` dùng lại. Từ khoá tìm ảnh (EN): white water stream foam rapids rocks
 image.alt.en: White, bubbly water rushing over rocks
 image.alt.vi: Nước suối sủi bọt trắng chảy qua đá
-examples.1.en: bubbles rise up in ponds and streams
-examples.1.vi: bọt khí nổi lên trong ao, trong suối
-examples.2.en: white foam in a fast stream is full of air
-examples.2.vi: bọt trắng ở suối chảy xiết chứa đầy không khí
-examples.3.en: wind bends grass and shakes leaves
-examples.3.vi: gió làm cỏ nghiêng, làm lá rung
-examples.4.en: a kite flies on moving air
-examples.4.vi: cánh diều bay nhờ không khí chuyển động
+examples.1.en: foam in a fast stream is full of air bubbles
+examples.1.vi: bọt trắng ở suối chảy xiết chứa đầy bọt khí
+examples.2.en: wind bends grass and carries seeds
+examples.2.vi: gió làm cỏ nghiêng và mang hạt cây đi
+examples.3.en: a kite flies on moving air
+examples.3.vi: cánh diều bay nhờ không khí chuyển động
+> SK-152 (K15, K10): ba ví dụ. Ví dụ một khớp ảnh suối sủi bọt; ví dụ hai thêm "mang hạt cây đi" (lựa chọn đúng hạt bồ công anh câu q3 cần có trong ô); bỏ "bubbles rise up in ponds and streams" (ý bọt khí chứa không khí nằm ở ô Chiếm chỗ).
 > [CẦN KIỂM] Màu trắng của nước suối chảy xiết là do vô số bọt khí nhỏ lẫn trong nước.
 
 #### group explore_soil
@@ -241,10 +229,26 @@ examples.2.en: pour water on dry soil, and bubbles come up
 examples.2.vi: tưới nước lên đất khô, bọt khí sủi lên
 examples.3.en: the water pushes the air out
 examples.3.vi: nước đẩy không khí ra ngoài
-examples.4.en: plant roots need this air too
-examples.4.vi: rễ cây cũng cần không khí này
-> Nối *Đất gồm những gì* ý chính hai ("đất có những mẩu đá nhỏ, không khí và nước") và *Thế nào là đất tốt* (đường hầm giun cho không khí vào). Ví dụ hai, ba là bằng chứng cho câu q5.
-> [CẦN KIỂM] Tưới nước lên đất khô thấy bọt khí sủi lên vì nước chiếm chỗ không khí trong khe đất (SK-067 mục B bài 2 ghi `[CẦN KIỂM]` ý "đất có không khí"); rễ cây cần không khí trong đất.
+> Nối *Đất gồm những gì* ý chính hai ("đất có những mẩu đá nhỏ, không khí và nước") và *Thế nào là đất tốt* (đường hầm giun cho không khí vào). Ví dụ hai, ba là bằng chứng cho câu q5. SK-152 (K15): bỏ ví dụ "rễ cây cũng cần không khí này" (sự kiện riêng, không câu nào hỏi).
+> [CẦN KIỂM] Tưới nước lên đất khô thấy bọt khí sủi lên vì nước chiếm chỗ không khí trong khe đất (SK-067 mục B bài 2 ghi `[CẦN KIỂM]` ý "đất có không khí").
+
+#### group explore_space
+label.en: Takes up space
+label.vi: Chiếm chỗ
+color: vang_hoe
+sentence.en: Air takes up space. Things that look empty are full of air.
+sentence.vi: Không khí chiếm chỗ. Những chỗ trông như trống rỗng thật ra đầy không khí.
+image.brief: [hình vẽ] Giấy cắt style E (SK-067). Khung dọc khoảng 0,85:1, mọi chủ thể trong vùng an toàn giữa khung; chuỗi hai khung xếp trên dưới, cùng một bờ cát nhìn ngang, cùng một vỏ ốc (vỏ ốc xoắn màu kem có vân nâu): khung trên, vỏ ốc rỗng nằm nghiêng trên cát ướt, miệng vỏ hướng lên, biển và sóng nhỏ ở xa; khung dưới, nước triều đã phủ kín vỏ ốc (lớp nước gỉ đồng nhạt), một chuỗi bọt khí tròn màu kem nổi lên từ miệng vỏ tới mặt nước. Không mũi tên, không chữ, không số, không tay người, không con vật trong vỏ. Bộ mảnh cho hình câu q4 và ba thẻ q4.
+image.alt.en: A shell under water, with bubbles coming out
+image.alt.vi: Vỏ ốc chìm dưới nước, bọt khí thoát ra
+examples.1.en: a bottle that looks empty is full of air
+examples.1.vi: cái chai trông như rỗng thật ra đầy không khí
+examples.2.en: water fills a shell as the air bubbles out
+examples.2.vi: nước vào đầy vỏ ốc khi không khí sủi bọt thoát ra
+examples.3.en: a balloon swells when you blow air in
+examples.3.vi: quả bóng bay phình to khi em thổi không khí vào
+> Ô dùng hình giấy cắt vì cảnh "vỏ ốc bị nước phủ, bọt khí thoát ra" khó có ảnh thật hợp lệ, và cần hai khung cùng cảnh (TEMPLATE luật khung 8). SK-152: **ô chuyển xuống cuối** (ô trả lời câu hỏi trục, K5). Ví dụ hai gộp "bọt khí thoát ra" và "nước chỉ vào được khi không khí ra" (bằng chứng cho câu q1, q4, q6, Chơi); ví dụ ba là so sánh K4 (quả bóng bay phình vì không khí chiếm chỗ bên trong); bỏ ví dụ "bọt khí chính là không khí bên trong vỏ" (gộp vào ví dụ hai). Ảnh giữ.
+> [CẦN KIỂM] So sánh quả bóng bay: không khí thổi vào chiếm chỗ bên trong bóng nên bóng phình ra (đúng ở điểm "không khí chiếm chỗ"; không nói tới sức căng của vỏ bóng).
 
 ### new_words
 id: 63e02696-a7fd-4bcd-9eeb-fc1ae4e98b56
@@ -343,11 +347,12 @@ image.alt.en: Bubbles rising through clear water
 image.alt.vi: Bọt khí nổi lên trong làn nước trong
 hint.en: Think what came out of the shell under water.
 hint.vi: Em nghĩ xem thứ gì thoát ra từ vỏ ốc dưới nước nhé.
-explanation_correct.en: Yes! A bubble is a little pocket of air.
-explanation_correct.vi: Đúng rồi! Bọt khí là một túi không khí nhỏ.
-explanation_wrong.en: The answer is air. Bubbles are air under water.
-explanation_wrong.vi: Đáp án là không khí. Bọt khí là không khí ở dưới nước.
-> DOK 1: nhớ lại ý chính ba và ô Chiếm chỗ. Hình câu hỏi là bọt khí (vật được hỏi), `alt` không nói "air". Gợi ý trỏ bằng chứng (vỏ ốc), không trỏ tên ô.
+explanation_correct.en: Air bubbled out of the shell, so bubbles hold air.
+explanation_correct.vi: Không khí sủi ra từ vỏ ốc, nên bọt khí chứa không khí.
+explanation_wrong.en: A bubble is air, like the air from the shell.
+explanation_wrong.vi: Bọt khí là không khí, giống như không khí thoát ra từ vỏ ốc.
+> dựa trên ô Takes up space (ví dụ hai "water fills a shell as the air bubbles out"; hình hai khung vỏ ốc).
+> DOK 1: nhớ lại ý chính ba và ô Chiếm chỗ. SK-152: `explanation_*` có lý do (K13). Hình câu hỏi là bọt khí (vật được hỏi), `alt` không nói "air". Gợi ý trỏ bằng chứng (vỏ ốc), không trỏ tên ô.
 
 #### option q1_water
 correct: false
@@ -392,20 +397,21 @@ sentence.vi: Em cảm thấy gió, nhưng chính không khí thì {1}.
 answers: q2_invisible
 hint.en: Try to spot the air between you and a tree.
 hint.vi: Em thử tìm không khí giữa em và một cái cây nhé.
-explanation_correct.en: Air is all around, yet we cannot see it.
-explanation_correct.vi: Không khí ở khắp quanh ta, vậy mà ta không nhìn thấy.
-explanation_wrong.en: Air is invisible. We see only what it moves.
-explanation_wrong.vi: Ta không nhìn thấy không khí. Ta chỉ thấy những thứ nó làm chuyển động.
-> Câu Từ mới (SK-047): ô trống là từ core `invisible`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là tính từ, cùng ảnh chụp. Thẻ "blue" là bẫy (trời, biển trông xanh). Hình câu hỏi là biển ngày gió (thấy thứ gió làm chuyển động), không phải thẻ nào.
+explanation_correct.en: Air is invisible, so we see only what it moves.
+explanation_correct.vi: Không khí không nhìn thấy được, nên ta chỉ thấy thứ nó làm chuyển động.
+explanation_wrong.en: We cannot see air, so it is invisible.
+explanation_wrong.vi: Ta không nhìn thấy không khí, nên nó là thứ không nhìn thấy được.
+> dựa trên ô Air is a gas (câu chính "We cannot see air, but it is everywhere."; ví dụ một "so air is an invisible gas").
+> SK-152: `explanation_*` có lý do (K13). Câu Từ mới (SK-047): ô trống là từ core `invisible`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là tính từ, cùng ảnh chụp. Thẻ "blue" là bẫy (trời, biển trông xanh). Hình câu hỏi là biển ngày gió (thấy thứ gió làm chuyển động), không phải thẻ nào.
 
 #### bank q2_blue
 label.en: blue
 label.vi: màu xanh
-feedback.en: The sea and sky look blue. Air close up has no colour.
-feedback.vi: Biển và trời trông xanh. Nhìn gần, không khí không có màu.
-image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
-image.alt.en: Deep blue ocean with no land
-image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
+feedback.en: We cannot see air, so it is not blue.
+feedback.vi: Ta không nhìn thấy không khí, nên không khí không phải màu xanh.
+image.brief: Dùng lại hình `w1_sky` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong` (cắt vuông, phần trời xanh). Từ khoá tìm ảnh (EN): blue sky white clouds
+image.alt.en: A blue sky
+image.alt.vi: Bầu trời xanh
 
 #### bank q2_invisible
 label.en: invisible
@@ -437,11 +443,12 @@ image.alt.en: A dolphin coming up for air
 image.alt.vi: Cá heo ngoi lên mặt nước để thở
 hint.en: Think what wind can lift or carry.
 hint.vi: Em nghĩ xem gió nâng lên hay mang đi được những gì nhé.
-explanation_correct.en: Moving air lifts kites and carries seeds far away.
-explanation_correct.vi: Không khí chuyển động nâng cánh diều, mang hạt cây bay thật xa.
+explanation_correct.en: Wind is moving air, so it lifts kites and seeds.
+explanation_correct.vi: Gió là không khí chuyển động, nên nâng được cánh diều và hạt cây.
 explanation_wrong.en: The kite and the seeds ride on moving air.
 explanation_wrong.vi: Cánh diều và hạt bồ công anh bay nhờ không khí chuyển động.
-> DOK 2: áp ý chính ba (gió là dấu vết của không khí) để phân loại bốn thứ. **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`): cánh diều (thứ con người làm, đã gặp ở *Hô hấp*) và hạt bồ công anh (tự nhiên); hai ảnh trông khác hẳn nhau, `alt` không chung chữ gọi tên đáp án. Hai bẫy: hòn cuội (quá nặng), rùa biển (bơi bằng chân chèo). Bốn ảnh chụp. Hình câu hỏi không phải lựa chọn nào.
+> dựa trên ô Signs of air (ví dụ hai "wind bends grass and carries seeds"; ví dụ ba "a kite flies on moving air"). Hòn cuội, rùa biển là lựa chọn sai, không cần có trong ô.
+> SK-152: `explanation_correct` có lý do (K13); ô Dấu vết nay có "carries seeds" (K10). DOK 2: áp ý chính hai (trước là ý ba) (gió là dấu vết của không khí) để phân loại bốn thứ. **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`): cánh diều (thứ con người làm, đã gặp ở *Hô hấp*) và hạt bồ công anh (tự nhiên); hai ảnh trông khác hẳn nhau, `alt` không chung chữ gọi tên đáp án. Hai bẫy: hòn cuội (quá nặng), rùa biển (bơi bằng chân chèo). Bốn ảnh chụp. Hình câu hỏi không phải lựa chọn nào.
 
 #### option q3_kite
 correct: true
@@ -492,11 +499,12 @@ image.alt.vi: Sóng nhỏ đang tràn lên bờ cát
 answer: q4_dry, q4_bubbles, q4_full
 hint.en: Think where the air goes as water comes in.
 hint.vi: Em nghĩ xem nước tràn vào thì không khí đi đâu nhé.
-explanation_correct.en: Yes! Water got in only after the air bubbled out.
-explanation_correct.vi: Đúng rồi! Nước chỉ vào được sau khi không khí sủi bọt thoát ra.
-explanation_wrong.en: Dry shell, then bubbles come out, then it fills.
-explanation_wrong.vi: Vỏ ốc khô, rồi bọt khí thoát ra, rồi nước đầy vỏ.
-> DOK 2: xếp ba khung của một hiện tượng, dùng ý chính hai và ví dụ hai tới bốn ô Chiếm chỗ. Ba thẻ giấy cắt cắt riêng (thẻ dọc khoảng 0,72:1, không `same_as` tới hình hai khung `explore_space`), cùng bộ mảnh, cùng cỡ khung. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+explanation_correct.en: Yes! Water needs room. Air bubbles out as water comes in.
+explanation_correct.vi: Đúng rồi! Nước cần chỗ. Không khí sủi bọt ra khi nước vào.
+explanation_wrong.en: Air bubbles out as water fills the shell.
+explanation_wrong.vi: Không khí sủi bọt ra khi nước vào đầy vỏ ốc.
+> dựa trên ô Takes up space (ví dụ hai "water fills a shell as the air bubbles out"; hình hai khung).
+> SK-152: `explanation_wrong` có lý do, không chỉ kể lại thứ tự (K13). DOK 2: xếp ba khung của một hiện tượng, dùng ý chính hai và ví dụ hai tới bốn ô Chiếm chỗ. Ba thẻ giấy cắt cắt riêng (thẻ dọc khoảng 0,72:1, không `same_as` tới hình hai khung `explore_space`), cùng bộ mảnh, cùng cỡ khung. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
 #### item q4_bubbles
 label.en: bubbles come out
@@ -532,13 +540,14 @@ image.alt.vi: Đất khô nứt nẻ nhìn gần
 answer: true
 hint.en: Think what fills the tiny gaps in dry soil.
 hint.vi: Em nghĩ xem thứ gì nằm trong những khe nhỏ của đất khô nhé.
-explanation_correct.en: Yes! Water pushes out the air hiding in the soil.
-explanation_correct.vi: Đúng rồi! Nước đẩy không khí trốn trong đất ra ngoài.
+explanation_correct.en: Yes! Air fills the gaps, so water pushes it out.
+explanation_correct.vi: Đúng rồi! Không khí đầy trong khe đất, nên nước đẩy nó ra.
 explanation_wrong.en: Dry soil holds air. Water pushes it out as bubbles.
 explanation_wrong.vi: Đất khô chứa không khí. Nước đẩy không khí ra thành bọt.
 feedback_false.en: The gaps in dry soil are full of air.
 feedback_false.vi: Những khe nhỏ trong đất khô đầy không khí.
-> DOK 2: dự đoán điều xảy ra từ ý chính hai và ô Không khí trong đất. Hình là đất (tình huống), không thấy bọt khí.
+> dựa trên ô Air in soil (ví dụ hai "pour water on dry soil, and bubbles come up"; ví dụ ba "the water pushes the air out").
+> DOK 2: dự đoán điều xảy ra từ ý chính ba và ô Không khí trong đất. Hình là đất (tình huống), không thấy bọt khí.
 > [CẦN KIỂM] Như ô Không khí trong đất.
 
 ### q6
@@ -570,6 +579,7 @@ explanation_wrong.en: Na is right. Under water, air would bubble out of it.
 explanation_wrong.vi: Na nói đúng. Dưới nước, không khí trong chai sẽ sủi bọt thoát ra.
 feedback_false.en: Air is invisible, but it fills the bottle.
 feedback_false.vi: Ta không nhìn thấy không khí, nhưng nó đầy trong chai.
+> dựa trên ô Takes up space (ví dụ một "a bottle that looks empty is full of air"; ví dụ hai, vỏ ốc là bằng chứng).
 > DOK 3: **Na nói đúng** (như *Đại dương* bài 7): bé còn giữ ý sai "chai rỗng không có gì" sẽ chọn "Na chưa đúng". Bé phải dùng bằng chứng vỏ ốc (ô Chiếm chỗ, câu q4) cho một vật mới (cái chai). Gợi ý trỏ bằng chứng, không trỏ tên ô. Lời Na hai câu, bốn và sáu từ EN.
 > `explanation_correct` đúng chữ `correction` của `empty_bottle_has_nothing`, đứng một mình được. Hình là cái chai (tình huống, đồ vật chỉ ở câu này; luật chung 3).
 
@@ -644,7 +654,7 @@ image.alt.vi: Bọt khí tròn nổi lên trong làn nước trong
 - **Hình giấy cắt style E (năm, SK-067 mục E):** ô Học `explore_space` (hai khung trên dưới: vỏ ốc trên cát, rồi nước triều phủ, bọt khí thoát ra); hình câu q4 (bờ cát, sóng nhỏ tràn lên, chưa có vỏ ốc); ba thẻ q4 `q4_dry`, `q4_bubbles`, `q4_full` (thẻ dọc khoảng 0,72:1, dựng riêng từ bộ mảnh, không `same_as` tới `explore_space`). Không mũi tên, không chữ, không số, không tay người, không con vật trong vỏ. Bọt khí là hình tròn giấy màu kem, không vẽ làn khói.
 - **SK-117 (Chơi `row`, giấy cắt):** ba hình giấy cắt mới vuông 1:1 `arrange_dry_sand` (cát khô, biển xa), `arrange_sand_bubbles` (bọt khí sủi lên từ mặt cát dưới lớp nước nông, không vỏ ốc), `arrange_wet_sand` (cát sẫm ướt đẫm, không còn bọt); thẻ `arrange_wave_in` cắt bản vuông 1:1 từ hình câu q4. Cùng bộ mảnh, cùng bờ cát với `explore_space`. Không mũi tên, chữ, số, không vỏ ốc, con vật, người. Đổi khoá file chọn ảnh: `tray_still_lake` → `q1_water`, `tray_kite` → `q3_kite`, `tray_seeds` → `q3_seeds`; `tray_raindrops` thôi dùng.
 - **Ảnh mới cần tìm (tám, trước SK-117):** ô Học `explore_breathe` (cá heo hoang dã ngoi lên thở), `explore_sky` (trời trong trên cánh đồng cỏ phẳng), `explore_signs` (suối chảy xiết sủi bọt trắng); lựa chọn `q1_water` (hồ phẳng lặng như gương; trước là món kệ `tray_still_lake`), `q3_kite`, `q3_seeds` (trước là món kệ `tray_kite`, `tray_seeds`); Quiz `q6` (chai thuỷ tinh rỗng, không nhãn); thẻ `air_bubbles_card`. Ảnh `tray_raindrops` thôi dùng (SK-117).
-- **Dùng lại từ bài khác:** bài 1 `explore_gas`, `explore_around`, `tray_sand`; *Sóng và thuỷ triều* `explore_wind`; *Vỏ Trái Đất* `tray_deep_ocean`; *Vì sao ta phải thở* `w1`, `w1_balloon`, `w1_stone`, `tray_sparrow` (designer vòng 2, 24/11: `tray_kite` nay là ảnh riêng chuỗi diều, `air_bubbles_card` là giấy cắt); *Núi lửa* `tray_shell`; *Đất gồm những gì* `soil`; *Làm quen với đá* `q3_driftwood`; *Rạn san hô* `tray_turtle`.
+- **Dùng lại từ bài khác:** bài 1 `explore_gas`, `explore_around`, `tray_sand`; *Sóng và thuỷ triều* `explore_wind`; *Vỏ Trái Đất* `tray_deep_ocean` (câu w2; thẻ `q2_blue` từ vòng 2 SK-152 dùng `w1_sky` của *Các châu lục và đại dương*); *Vì sao ta phải thở* `w1`, `w1_balloon`, `w1_stone`, `tray_sparrow` (designer vòng 2, 24/11: `tray_kite` nay là ảnh riêng chuỗi diều, `air_bubbles_card` là giấy cắt); *Núi lửa* `tray_shell`; *Đất gồm những gì* `soil`; *Làm quen với đá* `q3_driftwood`; *Rạn san hô* `tray_turtle`.
 - **Không dùng lại hình vẽ nét cũ** `tray_wet_leaf`, `tray_puddle`, `tray_bending` của *Nắng, mưa, gió, mây*: kệ, câu của bài này toàn ảnh chụp.
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba):**
   - `explore_gas` (bài 1): hình câu w1, hình câu q1 (hai; món `tray_pond_bubbles` bỏ ở SK-117).
@@ -666,6 +676,7 @@ image.alt.vi: Bọt khí tròn nổi lên trong làn nước trong
   - Chơi: `arrange_board` (`arrange`, id mới để trống; id khay cũ `f9145cb5-…` thôi dùng; SK-117) `layout: row`, bốn ô, `fixed: arrange_s1`, không nhãn mũi tên, không hình nền; ba thẻ bé đặt có `feedback`. `thinking_tool: causal_chain`, bậc 1.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: nuoc-doi-dang/the-ran-long-va-khi`; w2 Đúng, `dai-duong/song-va-thuy-trieu`), `single_choice` (w3, `ho-hap/vi-sao-ta-phai-tho`). DOK 1. Bài 1 chủ đề này chưa có id: chạy `ids` cho bài 1 trước bài này.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 **Đúng**, `speaker: na`, `misconception: empty_bottle_has_nothing`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+- **SK-152 (09/12):** `explore` `version` 2: **đổi thứ tự ô** (Hít thở, Không khí là chất khí, Dấu vết, Không khí trong đất, Chiếm chỗ), ý chính hai và ba đổi chỗ; ghép ý chính [2,3,5] (trước [2,3,4]) → ios-dev sửa `QuizWaveOneTests` (~723–729, hàng bài 02). Không ảnh mới, `alt` giữ; ảnh trong ô Học đổi thứ tự theo ô (khoá giữ).
 - **Tham chiếu:** `topic: nuoc-doi-dang`; `misconception: empty_bottle_has_nothing` (key mới ở `_topic.md`). Bài 3 trỏ bài này ở câu w1.
 - **Màn Chơi, ví dụ để kiểm:**
   - ô một đặt sẵn Cát khô; đặt Bọt khí sủi lên vào ô hai, Sóng tràn lên vào ô ba, Cát đầy nước vào ô bốn, bấm kiểm tra → ô bốn khoá, hai thẻ kia về kho, hiện `feedback` của Bọt khí sủi lên và Sóng tràn lên;

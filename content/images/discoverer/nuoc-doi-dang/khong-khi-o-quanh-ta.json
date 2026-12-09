@@ -228,8 +228,20 @@
       "lesson": "dai-duong/song-va-thuy-trieu"
     },
     "q2.q2_blue": {
-      "same_as": "arrange.tray_deep_ocean",
-      "lesson": "da-va-dat/vo-trai-dat"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bright_blue_sky_with_scenic_white_cloud_patterns.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bright_blue_sky_with_scenic_white_cloud_patterns.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bright blue sky with scenic white cloud patterns",
+      "author": "Trixia Lao",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.25,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "SK-152 vòng 2 (designer 09/12): đổi từ tray_deep_ocean (trùng w2 trong lượt) sang bầu trời xanh, chép mục be-mat-trai-dat/cac-chau-luc-va-dai-duong w1.w1_sky (CC0 1.0), cắt vuông cho thẻ bank 1:1."
     },
     "q2.q2_invisible": {
       "same_as": "w1",

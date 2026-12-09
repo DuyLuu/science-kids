@@ -27,12 +27,15 @@ vi: Em tả được sông băng, tảng băng trôi và băng ở hai cực.
 ## Ý chính
 1.en: At the poles and high mountains, ice stays all year.
 1.vi: Ở hai cực và trên núi rất cao, băng và tuyết còn quanh năm.
-2.en: A glacier is thick ice that slides slowly downhill.
-2.vi: Sông băng là lớp băng rất dày, trượt rất chậm xuống núi.
-3.en: Ice floats on water. Most of an iceberg hides underwater.
-3.vi: Băng nổi trên nước. Phần lớn tảng băng trôi nằm dưới mặt nước.
-> Ba ý của SK-067 mục B bài 7, sửa chữ, không đổi ý. Ý một mười từ EN; ý hai chín từ; ý ba hai câu, bốn và sáu từ. Đi từ nơi có băng (thấy qua ảnh), tới băng chuyển động (sông băng), tới băng nổi (tảng băng trôi, phần lớn ẩn dưới nước).
+2.en: Thick ice slides slowly down a mountain. We call it a glacier.
+2.vi: Lớp băng rất dày trượt chậm xuống núi. Ta gọi đó là sông băng.
+3.en: Big pieces of ice float, with most underwater. We call them icebergs.
+3.vi: Những tảng băng lớn nổi trên nước, phần lớn nằm dưới nước. Ta gọi đó là tảng băng trôi.
+> Ba ý của SK-067 mục B bài 7, giữ ý, sửa chữ cho ý trước, tên sau (K3, K8). Câu dài nhất mười từ EN (đếm tay: ý một 10; ý hai 8 và 6; ý ba 9 và 5). Đi từ nơi có băng (thấy qua ảnh), tới băng chuyển động (sông băng), tới băng nổi (tảng băng trôi, phần lớn ẩn dưới nước).
 > Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng.
+> K1–K16 (SK-152, 09/12): trước trượt K3 và K8 (ý hai "A glacier is thick ice…" là dạng "X là <thuật ngữ>"; ý ba "Most of an iceberg hides underwater" dùng tên trước khi tả), K4 (sông băng "trượt rất chậm", tảng băng "ẩn dưới nước" không so sánh), K5 (không trục; ô cuối Tan nhanh hơn không trả lời), K10 (q5 "stays frozen forever" ô Học không nói; q6 gợi ý cá dưới băng hồ), K13 (q1, q2, q3 chép định nghĩa), K15 (ô Băng quanh năm, Sông băng, Tảng băng trôi mỗi ô bốn ví dụ), K14 (máy: glacier, iceberg, float, pole = 4); sau: 0 trượt (đếm tay). K14 tay = 3 (glacier, iceberg, pole; `float` đã học ở *Cây sống thế nào* bài 7 *Hạt đi xa*; `snow`, `ice` đã học ở bài 3 của chủ đề; `frost` bỏ khỏi ví dụ Việt Nam, nói "thin ice"). Bậc: **viết lại chữ** (đổi thứ tự ô để ô cuối trả lời trục; giữ ảnh, Chơi, ba câu Khởi động).
+> Soát K3, K5, K8, K10, K13 đạt. K3, K8: ý hai tả "thick ice slides slowly down a mountain" rồi "We call it a glacier"; ý ba tả "big pieces of ice float, with most underwater" rồi "icebergs". K5: trục "How does ice travel from a mountain to the sea?", ô Nước đóng băng hỏi ở ví dụ ba, ô Tảng băng trôi (ô cuối) trả lời; ô Tan nhanh hơn (câu cầu nối Quyết định 6) chuyển lên trước ô cuối. K10: w1 ↔ bài 6 ô Sương ví dụ hai; w2 ↔ bài 1; w3 ↔ bài 3; q1 ↔ ô Băng quanh năm; q2 ↔ ô Sông băng; q3 ↔ ô Nước đóng băng ví dụ một, ôn bài 1, 6; q4 ↔ ô Băng quanh năm ví dụ một, ô Sông băng, ô Tảng băng trôi ví dụ một; q5 ↔ ô Sông băng ví dụ ba, ô Tan nhanh hơn, ôn bài 3; q6 ↔ ô Tảng băng trôi (câu chính, ví dụ hai). K13: mọi `explanation_correct` có "so", "like" hay "because".
+> **Ôn và trả lời Câu hỏi lớn ("How can water be solid, liquid and gas?")**: ô Nước đóng băng (băng là nước ở thể rắn; băng tan lại thành nước), Khởi động ôn bài 6 (hơi nước), 1, 3, và bảng Chơi sáu ô (băng → suối → sông → hơi nước/mây → tuyết) cho bé tự ráp đủ ba thể.
 > [CẦN KIỂM] Khoảng chín phần mười thể tích tảng băng trôi nằm dưới mặt nước; chữ cho trẻ nói "phần lớn" (nguồn cũ không còn: trang NOAA Ocean Service `oceanservice.noaa.gov/facts/iceberg-water.html` và trang iceberg của NSIDC đã 404 ngày 24/11; trang NOAA `facts/iceberg.html` còn sống nhưng không có con số; người duyệt tra tay nguồn khác). Sông băng hình thành khi tuyết dồn lại qua nhiều năm, bị nén thành băng, rồi trượt xuống theo sức nặng của chính nó (NSIDC, mục "All About Glaciers"; chữ cho trẻ không nói sức nặng).
 
 ## Khởi động
@@ -64,6 +67,7 @@ explanation_wrong.en: Dew comes from water vapour we cannot see.
 explanation_wrong.vi: Sương đến từ hơi nước mà ta không nhìn thấy.
 feedback_true.en: Dew also forms on webs, which hold no water.
 feedback_true.vi: Sương còn đọng trên mạng nhện, mà mạng nhện không chứa nước.
+> dựa trên bài `suong-may-va-giot-nuoc` ô Sương (câu chính "drops form on leaves and webs"; ví dụ hai "the drops come from the air, not from inside leaves", soát 09/12 theo bản viết lại của bài 6). Chữ không đổi, `version` giữ.
 > Câu khẳng định đáp án Sai; `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047) và là chỗ "hơi nước" xuất hiện lần đầu trong bài, nên đi kèm "không nhìn thấy được". Gợi ý trỏ bằng chứng (mạng nhện cũng đọng sương), không trỏ tên ô.
 
 ### w2
@@ -87,6 +91,7 @@ explanation_wrong.en: Sand pours, but each grain is a solid.
 explanation_wrong.vi: Cát rót được, nhưng mỗi hạt là vật rắn.
 feedback_false.en: One grain keeps its shape, like a tiny rock.
 feedback_false.vi: Một hạt cát giữ nguyên hình, như một hòn đá tí hon.
+> dựa trên bài `the-ran-long-va-khi` (ý "mỗi hạt cát là một vật rắn nhỏ xíu": ví dụ ba ô Vật rắn / câu `correction` của `pours_so_liquid`). **Giữ câu cát** theo yêu cầu; bài 01 đang do G viết lại, nếu G đổi ý này thì sửa câu và dòng này. Chữ không đổi, `version` giữ.
 > Hỏi lại câu "Em nghĩ sao?" của bài 1 (SK-067 mục B bài 1, bài 7; `_topic.md` Kế hoạch bảy bài). Câu khẳng định đáp án Đúng, gần chữ `correction` của `pours_so_liquid`, khác câu q6 bài 1 (Sai). Hình câu hỏi là ảnh `tray_sand` của bài 1 (cát khô chảy xuống sườn đồi cát: tình huống "cát rót được"), theo `_topic.md` mục "Hình dùng chung".
 
 ### w3
@@ -110,22 +115,25 @@ explanation_wrong.en: Ice and water are the same thing, in two forms.
 explanation_wrong.vi: Băng và nước là cùng một thứ, ở hai dạng.
 feedback_true.en: Melted ice becomes water. Frozen water becomes ice.
 feedback_true.vi: Băng tan thành nước. Nước đóng băng thành băng.
+> dựa trên bài `bang-tan-nuoc-dong-bang` (ý chính ba "băng và nước là cùng một thứ" và ô `explore_same`; bài 03 do G viết lại, nếu G đổi `correction`/câu này thì sửa dòng này) và ô Nước đóng băng bài này (ví dụ một, hai). Chữ không đổi, `version` giữ.
 > `prompt` đúng chữ `statement`, `explanation_correct` đúng chữ `correction` của `ice_is_not_water` ở `_topic.md`; `explanation_correct` đứng một mình được. Hình là ảnh `tray_frozen_puddle` của bài 3 (`_topic.md` mục "Hình dùng chung"): vũng nước đóng băng, tình huống trung tính.
 
 ## Học
 
-> Năm ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, ô cuối là câu cầu nối (Quyết định 6):
-> - Nước đóng băng: nhắc lại bài 3 (nước gặp rất lạnh thì đóng băng) và Explorer #4 bài 1, 2, Explorer #9 bài 2 (mỗi ý một ví dụ); ví dụ bốn là câu hỏi dẫn vào bài.
-> - Băng quanh năm (ý chính một): ảnh mùa hè trên núi cao còn băng (bằng chứng "quanh năm"); ví dụ một là tuyết nén thành băng; ví dụ bốn là băng giá Việt Nam, mau tan (so sánh, G5).
-> - Sông băng (ý chính hai): ví dụ ba là câu duy nhất về băng tan thành suối (để #10 bài 1 dạy sông từ đâu).
-> - Tảng băng trôi (ý chính ba): hình giấy cắt cắt ngang mặt nước; ví dụ ba, bốn là băng nổi ở chỗ quen (mặt hồ, cốc nước đá).
+> Câu hỏi trục: How does ice travel from a mountain to the sea? · Băng đi từ trên núi xuống biển thế nào?
+> SK-152 (09/12): ô Nước đóng băng hỏi (ví dụ ba, EN và VI đều là câu hỏi); ô Tảng băng trôi (**ô cuối**) trả lời: băng trượt xuống thành sông băng, vỡ ra ở biển thành tảng băng trôi nổi. **Đổi thứ tự ô:** Nước đóng băng · Băng quanh năm · Sông băng · Tan nhanh hơn · Tảng băng trôi (ô cầu nối Tan nhanh hơn đứng giữa, sau ví dụ băng tan thành suối ở ô Sông băng). Ghép ý chính đổi thành ô 2, 3, 5.
+> Năm ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, một ô là câu cầu nối (Quyết định 6):
+> - Nước đóng băng: nhắc lại bài 3 (nước gặp rất lạnh thì đóng băng; băng tan lại thành nước) và ý "băng là nước ở thể rắn" (chữ K10 của q3); ví dụ ba là câu hỏi dẫn vào bài. Bỏ "the tops of tall mountains can have snow" (Explorer #9; ý đã ở ô Băng quanh năm ví dụ ba, K15).
+> - Băng quanh năm (ý chính một): ảnh mùa hè trên núi cao còn băng (bằng chứng "quanh năm"); ví dụ một là tuyết nén thành băng, so sánh quả cầu tuyết (K4); ví dụ bốn là băng mỏng trên núi cao Việt Nam, mau tan (so sánh, G5; ví dụ Việt Nam không tính K15).
+> - Sông băng (ý chính hai): ví dụ hai là so sánh "như một dòng sông, nhưng chậm" (K4); ví dụ ba là câu duy nhất về băng tan thành suối (để #10 bài 1 dạy sông từ đâu). Bỏ "at the sea, big pieces break off" (K15; ý nằm ở ô cuối).
 > - Tan nhanh hơn: một câu cầu nối, không ý chính, không quiz, không nguyên nhân, không "biến đổi khí hậu", "nước biển dâng" (Quyết định 6). Ảnh trung tính (suối chảy ra từ chân sông băng), không ảnh "trước và sau", không con vật.
-> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay): ý một ghép ô Ice all year (ice, year, pol, high, mountain, stay = sáu); ý hai ghép ô Glaciers (glacier, thick, ice, slid, slowly, downhill = sáu); ý ba ghép ô Icebergs (ice, float, water, iceberg, hid, underwater = sáu). Ô Frozen water chung với ý ba hai từ (ice, water), ô Icebergs sáu điểm, xếp trước; chung với ý một, hai một từ (ice). Ô Melting faster chung với mỗi ý một từ (ice).
+> - Tảng băng trôi (ý chính ba, ô cuối): hình giấy cắt cắt ngang mặt nước; ví dụ hai là viên nước đá nổi trong cốc (so sánh đời thường cho "phần lớn ở dưới nước", K4). Bỏ "ice on a lake floats, so fish live below" (K15; q6 gợi ý nay dùng viên nước đá).
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay): ý một ghép ô Ice all year (ice, year, pol, high, mountain, stay = sáu; own 1: ice với ô Frozen water); ý hai ghép ô Glaciers (glacier, thick, ice, slid, slowly, down, mountain, call = tám, bảy nếu `down` là từ dừng; own 2: ice, mountain với ô Ice all year); ý ba ghép ô Icebergs (big, piec, ice, float, most, underwater, call, iceberg = tám; own 2: ice, call với ô Glaciers). Ô Frozen water, Melting faster chỉ chung một từ (ice) với mỗi ý. Máy xác nhận ở pha A.
 
 ### explore
 id: 3a08f69d-cbe6-4169-82d9-eacd5313d64e
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -139,15 +147,13 @@ sentence.vi: Khi trời rất lạnh, nước đóng băng.
 image.brief: [ảnh] Một chú chim cánh cụt đi trên mặt băng biển phủ tuyết trải dài tới chân trời ở Nam Cực (designer đã chọn `Corp2458 - Flickr - NOAA Photo Library.jpg`, phạm vi công cộng, Michael Van Woert, NOAA); không người, tàu, chữ. Từ khoá tìm ảnh (EN): penguin walking sea ice Antarctica NOAA
 image.alt.en: A penguin walking across wide, snowy sea ice
 image.alt.vi: Chú chim cánh cụt đi trên mặt băng biển rộng phủ tuyết
-examples.1.en: the Arctic and Antarctica are very cold
-examples.1.vi: Bắc Cực và Nam Cực rất lạnh
-examples.2.en: the tops of tall mountains can have snow
-examples.2.vi: đỉnh núi cao có thể có tuyết
-examples.3.en: ice is water that has become solid
-examples.3.vi: băng là nước ở thể rắn
-examples.4.en: where does ice stay all year?
-examples.4.vi: băng còn quanh năm ở đâu?
-> Ví dụ một nhắc Explorer #4 bài 1, 2; ví dụ hai nhắc Explorer #9 bài 2; câu chính nhắc bài 3. Không dạy lại.
+examples.1.en: ice is water that has become solid
+examples.1.vi: băng là nước ở thể rắn
+examples.2.en: ice melts back into water when it warms
+examples.2.vi: băng gặp ấm thì tan lại thành nước
+examples.3.en: where does ice stay all year?
+examples.3.vi: băng còn quanh năm ở đâu?
+> K1, K5, K15 (SK-152): ba ví dụ (trước bốn); câu chính nhắc bài 3. Ví dụ một là chữ K10 của q3 ("ice is a solid"); ví dụ hai nhắc băng tan (bài 3) cho q5 và trả lời Câu hỏi lớn ở mức ôn (băng ↔ nước); ví dụ ba là câu hỏi dẫn (K5). Bỏ "the Arctic and Antarctica are very cold" và "the tops of tall mountains can have snow" (nhắc Explorer; ý đã ở ô Băng quanh năm). Không dạy lại.
 
 #### group explore_all_year
 label.en: Ice all year
@@ -158,56 +164,36 @@ sentence.vi: Ở hai cực và trên núi rất cao, băng và tuyết còn quan
 image.brief: [ảnh] Mùa hè trên núi cao: đồng cỏ xanh có hoa ở phía trước, phía sau là những đỉnh núi phủ tuyết và băng trắng (như dãy An-pơ, hay núi ở A-lát-xca), trời xanh; thấy rõ mùa hè và băng cùng một khung; không người, nhà, cáp treo, đường, chữ. Từ khoá tìm ảnh (EN): summer alpine meadow glacier peaks
 image.alt.en: Green summer meadow below icy peaks
 image.alt.vi: Đồng cỏ xanh mùa hè dưới những đỉnh núi phủ băng
-examples.1.en: snow piles up and presses into ice
-examples.1.vi: tuyết dồn lại, nén chặt thành băng
+examples.1.en: snow piles up and presses into ice, like a snowball
+examples.1.vi: tuyết dồn lại, nén chặt thành băng, giống quả cầu tuyết
 examples.2.en: Antarctica and Greenland are covered in thick ice
 examples.2.vi: châu Nam Cực và đảo Grin-len phủ lớp băng dày
 examples.3.en: even in summer, high peaks keep their ice
 examples.3.vi: kể cả mùa hè, đỉnh núi cao vẫn còn băng
-examples.4.en: frost on Vietnam's high hills melts in a day
-examples.4.vi: băng giá trên núi cao Việt Nam tan trong ngày
-> Ví dụ ba sửa quan niệm Oak lesson 5 ("chỉ hai cực mới có băng quanh năm"). Ví dụ bốn đặt Việt Nam cạnh nơi khác, làm ví dụ so sánh (G5).
+examples.4.en: thin ice on Vietnam's high hills melts in a day
+examples.4.vi: lớp băng mỏng trên núi cao Việt Nam tan trong ngày
+> K4, K14 (SK-152): ví dụ một thêm so sánh quả cầu tuyết (bé nắm tuyết thành cục chắc); ví dụ bốn đổi "frost" → "thin ice" (K14: `frost` không có trong khối từ vựng nào đã học; VI "lớp băng mỏng" thay "băng giá"). Ví dụ ba sửa quan niệm Oak lesson 5 ("chỉ hai cực mới có băng quanh năm"). Ví dụ bốn đặt Việt Nam cạnh nơi khác, làm ví dụ so sánh (G5; không tính K15, còn ba ví dụ khác). Ví dụ một là chữ K10 của q4.
+> [CẦN KIỂM] So sánh mới: tuyết dồn lại qua nhiều năm bị nén thành băng, "giống quả cầu tuyết" chỉ đúng ở điểm "tuyết bị nén chặt thì cứng lại như băng"; chữ cho trẻ không nói "nhiều năm" ở ví dụ này. Câu VI nghe thử "quả cầu tuyết".
 > [CẦN KIỂM] Băng giá (sương muối, băng mỏng) trên núi cao phía Bắc Việt Nam như Sa Pa, Mẫu Sơn có vào vài sáng mùa đông rất lạnh và tan khi nắng lên (Explorer #5 bài 3 đã ghi cần kiểm); lớp băng phủ Grin-len và châu Nam Cực (NSIDC, mục "Ice Sheets").
 
 #### group explore_glacier
 label.en: Glaciers
 label.vi: Sông băng
 color: nau_dat
-sentence.en: A glacier is thick ice that slides slowly downhill.
-sentence.vi: Sông băng là lớp băng rất dày, trượt rất chậm xuống núi.
+sentence.en: Thick ice slides slowly down a mountain. We call it a glacier.
+sentence.vi: Lớp băng rất dày trượt chậm xuống núi. Ta gọi đó là sông băng.
 image.brief: [ảnh] Một sông băng lớn chảy giữa hai sườn núi đá xuống thung lũng, thấy rõ dòng băng trắng xám có vệt đá chạy dọc, chụp xa từ trên cao; ưu tiên ảnh cơ quan Mỹ ở A-lát-xca (NPS, USGS, USDA Forest Service; đọc dòng credit ở trang gốc; ứng viên designer: sông băng La Perouse, CC0, USDA Forest Service); không người, máy bay, thuyền, công trình, chữ. Câu q2 (thẻ `q2_glacier`) và từ `glacier` dùng lại. Từ khoá tìm ảnh (EN): valley glacier Alaska NPS
 image.alt.en: A wide band of ice between mountains
 image.alt.vi: Dải băng rộng nằm giữa những ngọn núi
 examples.1.en: glaciers in Alaska, the Alps, the Himalayas and Patagonia
 examples.1.vi: sông băng ở A-lát-xca, An-pơ, Hi-ma-lay-a và Pa-ta-gô-ni-a
-examples.2.en: it moves too slowly for us to see
-examples.2.vi: nó trôi chậm tới mức mắt ta không thấy
+examples.2.en: like a river, but too slow for us to see
+examples.2.vi: giống một dòng sông, nhưng chậm tới mức mắt ta không thấy
 examples.3.en: melting glacier ice runs into streams
 examples.3.vi: băng của sông băng tan chảy thành suối
-examples.4.en: at the sea, big pieces break off
-examples.4.vi: ra tới biển, những mảng lớn vỡ ra
-> Ví dụ ba là câu duy nhất về băng tan thành suối (SK-067 mục B bài 7). Ví dụ bốn dẫn sang ô Tảng băng trôi và câu q4.
+> K3, K4, K15 (SK-152): câu chính tả trước ("Thick ice slides slowly down a mountain"), tên sau ("We call it a glacier"); ví dụ hai là so sánh với dòng sông (tên "sông băng" cũng từ so sánh này; chữ K10 của q2); ba ví dụ (bỏ "at the sea, big pieces break off": ý ở ô cuối Tảng băng trôi, ví dụ một). Ví dụ ba là câu duy nhất về băng tan thành suối (SK-067 mục B bài 7; đứng ngay trước ô Tan nhanh hơn).
+> [CẦN KIỂM] So sánh mới: sông băng "chảy như dòng sông chậm" (NSIDC: "flow like slow rivers of ice"), đúng ở điểm "băng dịch chuyển xuống thấp" và "chậm".
 > [CẦN KIỂM] Sông băng trượt rất chậm, mắt không thấy được (NSIDC, `nsidc.org/learn/parts-cryosphere/glaciers`: "flow like slow rivers of ice"). Bỏ dải tốc độ "vài xăng-ti-mét tới vài mét mỗi ngày": NSIDC chỉ nói "several meters per day" cho sông băng trượt nhanh bất thường (surge), không phải tốc độ thường (tester vòng 1 ngày 24/11). Chữ cho trẻ không có số.
-
-#### group explore_iceberg
-label.en: Icebergs
-label.vi: Tảng băng trôi
-color: vang_hoe
-sentence.en: Ice floats on water. Most of an iceberg hides underwater.
-sentence.vi: Băng nổi trên nước. Phần lớn tảng băng trôi nằm dưới mặt nước.
-image.brief: [hình vẽ] Giấy cắt style E (SK-067), 1024×1024, chủ thể trong khung dọc 0,8 tới 0,89 trên 1: mặt cắt ngang một tảng băng trôi trên biển; mặt nước là một đường ngang ở khoảng một phần ba từ trên xuống; phần băng trên mặt nước nhỏ (trắng, đỉnh nhọn), phần dưới nước to hơn nhiều (xanh băng nhạt, khối rộng); nước gỉ đồng sáng ở trên, chàm sẫm dần xuống dưới; trời kem nhạt. Không mũi tên, chữ, số, nét viền, thuyền, con vật. Chủ thể không chạm mép ở mọi khung. Hình câu q5 dùng lại. Đây là mẫu thứ hai designer gửi phiên chính xem trước (SK-067 mục E; bản mẫu `content/images/own/nuoc-doi-dang/mau.tang-bang-troi.jpg`, phần nổi khoảng một phần bảy, chữ bé nghe nói "phần lớn" nên không cần đúng một phần chín).
-image.alt.en: An iceberg cut away to show it under water
-image.alt.vi: Tảng băng trôi cắt ngang, thấy cả phần dưới nước
-examples.1.en: icebergs break off glaciers into the sea
-examples.1.vi: tảng băng trôi vỡ ra từ sông băng
-examples.2.en: they drift near Antarctica and Greenland
-examples.2.vi: chúng trôi quanh châu Nam Cực và Grin-len
-examples.3.en: ice on a lake floats, so fish live below
-examples.3.vi: băng trên mặt hồ nổi, nên cá sống được bên dưới
-examples.4.en: an ice cube floats in a glass, too
-examples.4.vi: viên nước đá cũng nổi trong cốc
-> Ô không nói vì sao băng nổi (mức hiểu). Ví dụ ba là nền cho gợi ý câu q6.
-> [CẦN KIỂM] Tảng băng trôi vỡ ra từ sông băng hay thềm băng; ở Bắc Đại Tây Dương phần lớn từ Grin-len (NSIDC, mục "Icebergs"). Băng trên mặt hồ nổi, nước bên dưới vẫn là nước lỏng nên cá sống được qua mùa đông.
 
 #### group explore_melting_faster
 label.en: Melting faster
@@ -220,8 +206,26 @@ image.alt.en: A stream flowing out from the end of a glacier
 image.alt.vi: Dòng suối chảy ra từ chân một sông băng
 examples.1.en: when you are older, you can find out why
 examples.1.vi: khi lớn hơn, em sẽ tìm hiểu vì sao
-> **Câu cầu nối duy nhất của Quyết định 6.** Câu chính đúng chữ Quyết định 6; một ví dụ (luật khung: một tới bốn ví dụ), không nói nguyên nhân, không thêm số liệu, không chữ "biến đổi khí hậu", "nóng lên toàn cầu", "nước biển dâng". Không vào ý chính, không vào quiz, không vào Khởi động.
+> **Câu cầu nối duy nhất của Quyết định 6.** Câu chính đúng chữ Quyết định 6; một ví dụ (luật khung: một tới bốn ví dụ), không nói nguyên nhân, không thêm số liệu, không chữ "biến đổi khí hậu", "nóng lên toàn cầu", "nước biển dâng". Không vào ý chính, không vào quiz, không vào Khởi động. SK-152: ô chuyển lên trước ô cuối (K5: ô cuối Tảng băng trôi trả lời trục); đứng sau ví dụ ba ô Sông băng (băng tan thành suối), ảnh suối chảy ra từ chân sông băng nối liền.
 > [CẦN KIỂM] Nhiều sông băng và lớp băng ở hai cực đang mất băng nhanh hơn trước (NASA, mục "Vital Signs: Ice Sheets"; NSIDC). Chuyên môn xác nhận câu nói chung "băng ở nhiều nơi" là đúng mà không cần nêu nơi cụ thể.
+
+#### group explore_iceberg
+label.en: Icebergs
+label.vi: Tảng băng trôi
+color: vang_hoe
+sentence.en: Big pieces of ice float, with most underwater. We call them icebergs.
+sentence.vi: Những tảng băng lớn nổi trên nước, phần lớn nằm dưới nước. Ta gọi đó là tảng băng trôi.
+image.brief: [hình vẽ] Giấy cắt style E (SK-067), 1024×1024, chủ thể trong khung dọc 0,8 tới 0,89 trên 1: mặt cắt ngang một tảng băng trôi trên biển; mặt nước là một đường ngang ở khoảng một phần ba từ trên xuống; phần băng trên mặt nước nhỏ (trắng, đỉnh nhọn), phần dưới nước to hơn nhiều (xanh băng nhạt, khối rộng); nước gỉ đồng sáng ở trên, chàm sẫm dần xuống dưới; trời kem nhạt. Không mũi tên, chữ, số, nét viền, thuyền, con vật. Chủ thể không chạm mép ở mọi khung. Hình câu q5 dùng lại. Đây là mẫu thứ hai designer gửi phiên chính xem trước (SK-067 mục E; bản mẫu `content/images/own/nuoc-doi-dang/mau.tang-bang-troi.jpg`, phần nổi khoảng một phần bảy, chữ bé nghe nói "phần lớn" nên không cần đúng một phần chín).
+image.alt.en: An iceberg cut away to show it under water
+image.alt.vi: Tảng băng trôi cắt ngang, thấy cả phần dưới nước
+examples.1.en: icebergs break off glaciers into the sea
+examples.1.vi: tảng băng trôi vỡ ra từ sông băng
+examples.2.en: an ice cube floats in a glass, too
+examples.2.vi: viên nước đá cũng nổi trong cốc
+examples.3.en: they drift near Antarctica and Greenland
+examples.3.vi: chúng trôi quanh châu Nam Cực và Grin-len
+> **Ô cuối, trả lời trục** (K5): băng từ trên núi trượt xuống thành sông băng, vỡ ra ở biển thành tảng băng trôi và nổi. K3, K4, K8, K15 (SK-152): tả trước ("big pieces of ice float, with most underwater"), tên sau ("We call them icebergs"); ba ví dụ (bỏ "ice on a lake floats, so fish live below": ô không nói vì sao cá sống được; K15). Ví dụ hai là so sánh đời thường viên nước đá trong cốc (nổi, phần lớn chìm trong nước; chữ K10 của q6 và gợi ý). Ô không nói vì sao băng nổi (mức hiểu); không nói "nhẹ hơn".
+> [CẦN KIỂM] Tảng băng trôi vỡ ra từ sông băng hay thềm băng; ở Bắc Đại Tây Dương phần lớn từ Grin-len (NSIDC, mục "Icebergs"). So sánh mới: viên nước đá nổi trong cốc có phần lớn (khoảng chín phần mười) nằm dưới mặt nước, giống tảng băng trôi (băng nổi vì chiếm nhiều chỗ hơn nước cùng lượng; chữ cho trẻ không nói lý do).
 
 ### new_words
 id: 8cb57dbc-5b0d-4bec-abd1-98a4b205ce46
@@ -347,6 +351,7 @@ explanation_correct.en: Yes! High mountains stay cold enough to keep ice.
 explanation_correct.vi: Đúng rồi! Núi rất cao đủ lạnh để giữ băng.
 explanation_wrong.en: The answer is the high, snowy mountains.
 explanation_wrong.vi: Đáp án là dãy núi cao phủ tuyết.
+> dựa trên ô Băng quanh năm (câu chính "At the poles and high mountains, ice stays all year."; ví dụ ba "even in summer, high peaks keep their ice"). Chữ không đổi, `version` giữ.
 > DOK 1: nhớ lại ý chính một. Ba ảnh chụp, đều đã gặp ở chủ đề trước. Hình câu hỏi là nước đá trong cốc (vật được hỏi: băng), không phải lựa chọn nào.
 
 #### option q1_beach
@@ -392,10 +397,11 @@ sentence.vi: {1} là lớp băng rất dày, trượt chậm xuống núi.
 answers: q2_glacier
 hint.en: Remember the slow ice between the mountains.
 hint.vi: Em nhớ lại khối băng trôi chậm giữa các ngọn núi nhé.
-explanation_correct.en: A glacier moves too slowly for us to see.
-explanation_correct.vi: Sông băng trôi chậm tới mức mắt ta không thấy.
-explanation_wrong.en: A glacier is thick ice sliding slowly downhill.
-explanation_wrong.vi: Sông băng là lớp băng dày trượt chậm xuống núi.
+explanation_correct.en: Thick ice slides down like a very slow river.
+explanation_correct.vi: Lớp băng dày trượt xuống giống như một dòng sông rất chậm.
+explanation_wrong.en: Thick ice slides slowly down: that is a glacier.
+explanation_wrong.vi: Lớp băng dày trượt chậm xuống núi, đó là sông băng.
+> dựa trên ô Sông băng (câu chính "Thick ice slides slowly down a mountain. We call it a glacier."; ví dụ hai "like a river, but too slow for us to see"). K10, K13 (SK-152): ô nay tả "slides slowly down a mountain" thay "downhill", nên câu hỏi giữ "slides slowly downhill" cùng nghĩa; giải thích đúng dùng so sánh dòng sông. Chữ cùng nghĩa, `version` giữ.
 > Câu Từ mới (SK-047): ô trống là từ core `glacier`. Câu EN không chứa gốc "glacier"; câu VI không chứa chữ "sông" (gợi ý cũng không nói "sông", vì tên VI "sông băng" sẽ lộ đáp án). Ba thẻ cùng là danh từ số ít chỉ một cảnh nước hay băng. Ba thẻ là ảnh chụp; hình câu hỏi là dãy núi tuyết (tình huống), không thấy rõ dòng sông băng, khác ảnh thẻ `q2_glacier`.
 > `tray_himalaya` ở bài này dùng hai chỗ (lựa chọn `q1_peaks`, hình câu q2; SK-117 lô 2 bỏ món kệ); hình câu hỏi không phải lựa chọn hay thẻ, nên không phạm luật ảnh 3 (SK-067 mục E).
 
@@ -438,10 +444,11 @@ image.alt.en: A stream flowing out from the end of a glacier
 image.alt.vi: Dòng suối chảy ra từ chân một sông băng
 hint.en: Look for one that keeps its own shape.
 hint.vi: Em tìm thứ giữ nguyên hình dạng của nó nhé.
-explanation_correct.en: Only the iceberg keeps its shape. It is solid ice.
-explanation_correct.vi: Chỉ tảng băng trôi giữ nguyên hình. Băng là vật rắn.
+explanation_correct.en: Ice is solid, so an iceberg keeps its shape.
+explanation_correct.vi: Băng là vật rắn, nên tảng băng trôi giữ nguyên hình.
 explanation_wrong.en: The answer is the iceberg. Ice is a solid.
 explanation_wrong.vi: Đáp án là tảng băng trôi. Băng là vật rắn.
+> dựa trên ô Nước đóng băng ví dụ một ("ice is water that has become solid") và ô Tảng băng trôi (câu chính). Phần "chất lỏng" của ba lựa chọn sai ôn bài 1 (nước chảy được) và bài 6 (sương mù là giọt nước); `feedback` của chúng giữ. K13: `explanation_correct` có "so". Chữ cùng nghĩa, `version` giữ.
 > DOK 2: phân loại bốn ảnh theo bài 1 (vật rắn giữ hình) và bài 6 (sương mù, mưa là giọt nước lỏng). **Một đáp án đúng** (bảng `multi_choice` cả chủ đề ở ticket). Bốn ảnh chụp. Hình câu hỏi (suối chảy ra từ sông băng) có cả băng và nước, không phải lựa chọn nào; app ẩn hình này khi mọi lựa chọn có hình.
 
 #### option q3_sea
@@ -500,7 +507,8 @@ explanation_correct.en: Yes! Snow becomes glacier ice, then icebergs break off.
 explanation_correct.vi: Đúng rồi! Tuyết thành băng của sông băng, rồi vỡ ra thành tảng băng trôi.
 explanation_wrong.en: Snow on peaks, then a glacier, then an iceberg.
 explanation_wrong.vi: Tuyết trên đỉnh núi, rồi sông băng, rồi tảng băng trôi.
-> DOK 2: xếp ba bước theo ý chính hai, ba và ví dụ một ô Băng quanh năm (tuyết nén thành băng), ví dụ bốn ô Sông băng. Chuỗi ba khung giấy cắt cùng vịnh, cùng dãy núi làm mốc (luật ảnh 5, SK-067 mục E). Thẻ dọc khoảng 0,72:1, vẽ riêng từng thẻ, không `same_as`. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+> dựa trên ô Băng quanh năm ví dụ một ("snow piles up and presses into ice"), ô Sông băng (câu chính) và ô Tảng băng trôi ví dụ một ("icebergs break off glaciers into the sea"). Ví dụ "at the sea, big pieces break off" của ô Sông băng đã bỏ (K15), nay ý đó ở ô cuối. Chữ không đổi, `version` giữ.
+> DOK 2: xếp ba bước theo ý chính hai, ba và ví dụ một ô Băng quanh năm (tuyết nén thành băng). Chuỗi ba khung giấy cắt cùng vịnh, cùng dãy núi làm mốc (luật ảnh 5, SK-067 mục E). Thẻ dọc khoảng 0,72:1, vẽ riêng từng thẻ, không `same_as`. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
 #### item q4_iceberg
 label.en: iceberg at sea
@@ -536,12 +544,13 @@ image.alt.vi: Tảng băng trôi cắt ngang, thấy cả phần dưới nước
 answer: false
 hint.en: Think of an ice cube left in the sun.
 hint.vi: Em nghĩ tới viên nước đá để ngoài nắng nhé.
-explanation_correct.en: In warm water, an iceberg slowly melts.
-explanation_correct.vi: Trong nước ấm, tảng băng trôi tan dần.
+explanation_correct.en: Warm water melts ice, so an iceberg slowly shrinks.
+explanation_correct.vi: Nước ấm làm băng tan, nên tảng băng trôi nhỏ dần.
 explanation_wrong.en: Warm water melts the ice, bit by bit.
 explanation_wrong.vi: Nước ấm làm băng tan dần từng chút.
 feedback_true.en: Ice meets warmth and melts, even huge icebergs.
 feedback_true.vi: Băng gặp ấm thì tan, kể cả tảng băng khổng lồ.
+> dựa trên ô Nước đóng băng ví dụ hai ("ice melts back into water when it warms") và ô Sông băng ví dụ ba ("melting glacier ice runs into streams"); ôn bài 3 (băng gặp ấm thì tan). K13 (SK-152): `explanation_correct` có "so". Chữ cùng nghĩa, `version` giữ.
 > DOK 2: áp ý chính một của bài 3 (băng gặp ấm thì tan) vào một tình huống mới (tảng băng trôi khổng lồ). Câu đáp án Sai (cân bảng Đúng/Sai cả chủ đề); `explanation_correct` đứng một mình được (SK-047). Câu nói về một tảng băng trôi vào vùng biển ấm, không nói "băng tan nhanh hơn trước", không phải câu cầu nối (Quyết định 6). Hình là hình giấy cắt duy nhất của câu, nên không phạm luật một câu một kiểu hình.
 
 ### q6
@@ -565,14 +574,15 @@ answer: false
 image.brief: Dùng lại hình `q3_ice` ở bài `nuoc-doi-dang/the-ran-long-va-khi`.
 image.alt.en: A chunk of ice on a black beach
 image.alt.vi: Tảng băng nằm trên bãi cát đen
-hint.en: Think of a frozen lake with fish swimming below.
-hint.vi: Em nghĩ tới mặt hồ đóng băng, cá vẫn bơi bên dưới nhé.
-explanation_correct.en: Ice floats on water. Most of an iceberg is underwater.
-explanation_correct.vi: Băng nổi trên nước. Phần lớn tảng băng trôi nằm dưới nước.
-explanation_wrong.en: Ice floats. Icebergs and lake ice stay on top.
-explanation_wrong.vi: Băng nổi. Tảng băng trôi và băng mặt hồ đều ở trên mặt nước.
+hint.en: Think of ice cubes in a glass of water.
+hint.vi: Em nghĩ tới những viên nước đá trong cốc nước nhé.
+explanation_correct.en: Like an ice cube, an iceberg floats, with most underwater.
+explanation_correct.vi: Giống viên nước đá, tảng băng trôi nổi, phần lớn nằm dưới nước.
+explanation_wrong.en: Ice floats. Icebergs and ice cubes stay on top.
+explanation_wrong.vi: Băng nổi. Tảng băng trôi và viên nước đá đều ở trên mặt nước.
 feedback_true.en: Look at icebergs: huge ice still floats on the sea.
 feedback_true.vi: Em xem tảng băng trôi: khối băng khổng lồ vẫn nổi trên biển.
+> dựa trên ô Tảng băng trôi (câu chính "Big pieces of ice float, with most underwater. We call them icebergs."; ví dụ hai "an ice cube floats in a glass, too"). K4, K10, K12, K13 (SK-152): gợi ý đổi từ "hồ đóng băng, cá bơi bên dưới" (ô không còn nói) sang viên nước đá trong cốc (đúng ví dụ hai); `explanation_correct` dùng so sánh viên nước đá và nói cả "nổi" lẫn "phần lớn ở dưới" (đúng `correction` mới ở `_topic.md`). Chữ đáp án không đổi, `version` giữ.
 > DOK 3: bắt lỗi một lập luận (vế đầu đúng: băng là vật rắn, ôn bài 1; kết luận sai: vậy băng chìm). Bé phải dùng ý chính ba và ví dụ ba ô Tảng băng trôi. Lời Na hai câu, bốn và năm từ EN. Cả màn khoảng hai mươi mốt từ EN.
 > `explanation_correct` đúng chữ `correction` của `ice_sinks_in_water` ở `_topic.md`, đứng một mình được. Hình là ảnh `q3_ice` của bài 1 (tảng băng trên bãi cát đen, `_topic.md` mục "Hình dùng chung"): tình huống, không phải bằng chứng băng nổi. Gợi ý trỏ một cảnh quen (mặt hồ đóng băng), không trỏ tên ô.
 > Nổi hay chìm không thành bài (SK-067 mục C, bản rà 20/11 mục 8.5): chỉ ý "băng nổi trên nước", không dạy vật nào nổi, vật nào chìm.
@@ -666,7 +676,8 @@ image.alt.vi: Tảng băng trôi khổng lồ trắng xanh trên biển lặng
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: glacier, iceberg, float).
+  - Học: `explore_groups` (`explore`, năm nhóm, **`version` 2**; SK-152 đổi thứ tự: Nước đóng băng · Băng quanh năm · Sông băng · Tan nhanh hơn · Tảng băng trôi; **ghép ý chính đổi thành ô 2, 3, 5**, ios-dev sửa `QuizWaveOneTests` ~723–729 và `KeyPointPicturesTests`), `word_list` (`new_words`, ba từ core: glacier, iceberg, float; thêm hai từ extra pole, snow).
+  - SK-152: chữ đổi, ảnh giữ; không khối từ vựng bị bỏ; không `id` nào bỏ. `alt` ô Học và hình không đổi.
   - Chơi: `arrange_board` (`arrange`, `layout: row`, `id:` trống, SK-117 lô 2): sáu ô, `fixed: arrange_s1`, năm thẻ có `feedback`; bài cuối, bậc 4 (ráp hình lớn). `id` khay cũ `23fed60a-1b70-4ed6-9275-eefbf581bf1a` thôi dùng.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: nuoc-doi-dang/suong-may-va-giot-nuoc`; w2 Đúng, `recall_from.lesson: nuoc-doi-dang/the-ran-long-va-khi`; w3 Sai, `recall_from.lesson: nuoc-doi-dang/bang-tan-nuoc-dong-bang`). DOK 1.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Sai; q6 Sai, `speaker: na`, `misconception: ice_sinks_in_water`). Năm format. DOK 1, 1, 2, 2, 2, 3.

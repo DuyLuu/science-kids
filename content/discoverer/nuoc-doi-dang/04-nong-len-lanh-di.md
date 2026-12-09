@@ -28,20 +28,23 @@ vi: Em nói được khi nào nước đóng băng, khi nào băng tan và khi n
 ## Ý chính
 1.en: Water freezes and ice melts at zero degrees Celsius.
 1.vi: Nước đóng băng và băng tan ở không độ C.
-2.en: Water that gets very hot boils and bubbles. This happens at a hundred degrees Celsius.
-2.vi: Nước nóng lên rất nhiều thì sôi và sủi bọt. Nước sôi ở một trăm độ C.
+2.en: Very hot water bubbles hard. It boils at a hundred degrees Celsius.
+2.vi: Nước rất nóng thì sủi bọt mạnh. Nước sôi ở một trăm độ C.
 3.en: Different things melt at different temperatures. Ice melts easily, but rock needs huge heat.
 3.vi: Mỗi thứ tan chảy ở một mức nóng riêng. Băng dễ tan, còn đá phải rất rất nóng mới tan.
 > Ba ý của SK-067 bài 4, sửa chữ, không đổi ý. Hai số chỉ "không độ C" và "một trăm độ C", viết bằng chữ (Quyết định 4); "một trăm độ C" chỉ ở ý chính hai và ô Nước sôi, không vào quiz.
 > Ý ba: ticket gợi ý "sô-cô-la tan trong tay, đá cần rất nóng"; biên tập đổi vế đầu thành "băng dễ tan" để ý chính chỉ có vật tự nhiên (luật chung 3, G1). Sô-cô-la ở ví dụ ô "Mỗi thứ một khác" và lựa chọn sai câu q3.
 > [CẦN KIỂM] Nước tinh khiết đóng băng và băng tan ở không độ C; nước sôi ở khoảng một trăm độ C ở mực nước biển, thấp hơn trên núi cao (khoảng chín mươi độ C ở độ cao ba nghìn mét). Nước biển mặn đóng băng thấp hơn không độ C. Ba ý này chỉ ở dòng `>`, chữ cho trẻ nói mốc tròn. Nguồn mở đối chiếu: USGS Water Science School, NOAA SciJinks.
+> SK-152 (09/12): ý hai nay tả trước ("bubbles hard"), tên sau ("boils"), thay "boils and bubbles… This happens" (K3, K8); ý một, ba giữ chữ (K8 đạt: "freezes", "melts" đã học ở bài 3; "temperatures" đã nói ở ô Nhiệt kế). Đếm tay EN từng câu: 9 · 5 · 7 · 6 · 8 (ý một 9; ý hai "Very hot water bubbles hard." 5, "It boils at a hundred degrees Celsius." 7; ý ba "Different things melt at different temperatures." 6, "Ice melts easily, but rock needs huge heat." 8). K16: mỗi ý chỉ một số (không độ C, một trăm độ C).
+> K1–K16 (SK-152, 09/12): trước trượt K3 (ô Nước sôi, Nhiệt kế nêu "boils", "thermometer" trước khi tả), K5 (không có câu hỏi trục; ô cuối là Cùng người lớn, không tính, ô trước đó "Mỗi thứ một khác" chưa trả lời câu nào), K8 (ý hai "boils and bubbles… This happens at"), K13 (q1–q4, w1–w3 giải thích chép câu chính hoặc không có lý do), K15 (ô Nhiệt kế, Không độ C, Mỗi thứ một khác mỗi ô bốn ví dụ), K16 (ô Không độ C lặp "zero" bốn lần; nay ba), K14 (tay 4: temperature, thermometer, boil, degree; nay 3); sau: 0 trượt (đếm tay). K14 tay = 3 (temperature, thermometer, boil; bỏ khối từ vựng `degree`; `heat` đã học ở *Đá sinh ra thế nào*, giữ làm khối thứ tư; `mist` ở ô Cùng người lớn, `kettle`, `chocolate` là tên vật; "degrees Celsius" là đơn vị đi cùng số, xin pm nhận nếu máy đếm; "water vapour" **bỏ khỏi bài này**).
+> Soát K3, K5, K8, K10, K13 đạt: K3 (câu chính ô Nhiệt kế, Nước sôi tả bằng lời thường, tên ở ví dụ); K5 (trục "How warm is warm enough to melt something?", ô Tan và đóng băng hỏi ở ví dụ một, ô Mỗi thứ một khác là ô cuối trước "Cùng người lớn" trả lời); K8 (ý một, hai, ba); K10 (mỗi câu có dòng "dựa trên ô"; q5, q6 nay dựa trên ví dụ ba ô Zero degrees "ice cubes the same size make a fair test", vòng 3 09/12; gợi ý q5 trỏ cảnh, không nói luật); K13 (mọi `explanation_*` có "so", "but" hay so sánh).
 
 ## Khởi động
 
 > Ba câu `true_false`, DOK một, mọi câu trỏ bài Discoverer (bảng Khởi động ở `_topic.md`):
 > - w1 ôn bài 3 (hôm trước): băng và nước là cùng một thứ (ý chính ba bài 3).
 > - w2 ôn *Mặt Trời là ngôi sao gần ta nhất* (mười bảy bài trước): Mặt Trời là quả cầu khí rất nóng, không phải đá.
-> - w3 ôn *Nắng, mưa, gió, mây* (ba mươi tám bài trước, rất xa): Mặt Trời làm mặt đất và không khí ấm lên. Giải thích khi đúng bắc cầu: đất, không khí ấm làm băng tuyết tan.
+> - w3 ôn *Nắng, mưa, gió, mây* (ba mươi tám bài trước, rất xa): Mặt Trời làm mặt đất và không khí ấm lên. SK-152: giải thích khi đúng nay nói chuỗi của bài đó (Mặt Trời sưởi mặt đất, không khí ấm theo), không còn bắc cầu "làm băng tuyết tan".
 
 ### w1
 id: f9dc5e93-0447-4c7c-8581-ac94389c79f9
@@ -58,13 +61,14 @@ image.alt.vi: Băng nổi trên mặt hồ lạnh
 answer: true
 hint.en: Think what happens when ice melts.
 hint.vi: Em nghĩ xem băng tan thì thế nào nhé.
-explanation_correct.en: Yes! Melt ice and you get water back.
-explanation_correct.vi: Đúng rồi! Băng tan lại thành nước.
-explanation_wrong.en: Ice is frozen water. They are the same stuff.
-explanation_wrong.vi: Băng là nước đã đóng băng. Hai thứ là một.
+explanation_correct.en: Yes! Melted ice gives water, so they are one stuff.
+explanation_correct.vi: Đúng rồi! Băng tan ra nước, nên hai thứ là một.
+explanation_wrong.en: Ice melts into water, and water freezes into ice.
+explanation_wrong.vi: Băng tan thành nước, và nước đóng băng lại thành băng.
 feedback_false.en: Ice melts into water, so they are the same stuff.
 feedback_false.vi: Băng tan thành nước, nên hai thứ là một.
-> Câu khẳng định khớp ý chính ba bài 3 (cùng hình câu q6 bài đó). Đáp án Đúng: bé còn giữ ý sai `ice_is_not_water` sẽ chọn Sai.
+> dựa trên ô Same water của bài 3 (ý chính ba "Ice and water are the same stuff in different forms."; ví dụ một, hai "melt ice, and you get water", "freeze that water, and you get ice"; đã đọc lại 09/12: ô đó nay là ô cuối của bài 3).
+> Câu khẳng định khớp ý chính ba bài 3 (cùng hình câu q6 bài đó). SK-152: `explanation_wrong` kể lại hai chiều đổi, không chép lại ý chính (K13). Đáp án Đúng: bé còn giữ ý sai `ice_is_not_water` sẽ chọn Sai.
 
 ### w2
 id: d70a43e3-0e95-44ca-9909-eecc77ab086e
@@ -73,21 +77,22 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat
-prompt.en: The Sun is a huge ball of burning rock.
-prompt.vi: Mặt Trời là một khối đá khổng lồ đang cháy.
+prompt.en: The Sun is a huge ball of very hot rock.
+prompt.vi: Mặt Trời là một khối đá khổng lồ rất nóng.
 image.brief: Dùng lại hình `explore_star` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): Sun SDO full disk NASA
 image.alt.en: The Sun, photographed from space
 image.alt.vi: Mặt Trời chụp từ vũ trụ
 answer: false
 hint.en: Remember what every star is made of.
 hint.vi: Em nhớ lại mỗi ngôi sao được tạo thành từ gì nhé.
-explanation_correct.en: The Sun is a star, a ball of hot gas.
-explanation_correct.vi: Mặt Trời là một ngôi sao, một quả cầu khí rất nóng.
+explanation_correct.en: The Sun has no solid ground, only glowing gas.
+explanation_correct.vi: Mặt Trời không có đất rắn, chỉ có khí sáng rực.
 explanation_wrong.en: The Sun is not rock. It is a ball of hot gas.
 explanation_wrong.vi: Mặt Trời không phải đá. Nó là quả cầu khí rất nóng.
 feedback_true.en: The Sun is made of very hot gas, not rock.
 feedback_true.vi: Mặt Trời được tạo thành từ khí rất nóng, không phải đá.
-> Câu khẳng định, đáp án Sai; `explanation_correct` đúng nguyên câu chính ô `explore_star` của bài được ôn, đứng một mình được.
+> dựa trên ô A star của *Mặt Trời là ngôi sao gần ta nhất* (câu chính "The Sun is a ball of hot gas, a star.", ví dụ hai "no solid ground, only glowing gas"; đã đọc lại 09/12: bài đó nay vẫn dạy đúng ý này).
+> Câu khẳng định, đáp án Sai. SK-152: `explanation_correct` dùng ví dụ hai của ô đó, không chép câu chính (K13); đứng một mình được.
 
 ### w3
 id: 9cdc3444-d74f-47a1-8413-4b5ca9f40236
@@ -104,29 +109,32 @@ image.alt.vi: Mặt Trời chói sáng trên trời
 answer: true
 hint.en: Think how a road feels at noon in summer.
 hint.vi: Em nghĩ xem buổi trưa mùa hè, mặt đường thế nào nhé.
-explanation_correct.en: Yes! Warm ground and air can melt ice and snow.
-explanation_correct.vi: Đúng rồi! Mặt đất và không khí ấm làm băng tuyết tan.
+explanation_correct.en: The Sun heats the ground, so the air warms too.
+explanation_correct.vi: Mặt Trời sưởi nóng mặt đất, nên không khí cũng ấm lên.
 explanation_wrong.en: Sunshine warms the ground, and the ground warms the air.
 explanation_wrong.vi: Nắng sưởi ấm mặt đất, mặt đất làm không khí ấm lên.
 feedback_false.en: Sunny days feel warm because the Sun heats things.
 feedback_false.vi: Ngày nắng thấy ấm vì Mặt Trời sưởi nóng mọi thứ.
-> Câu khẳng định khớp câu chính ô `explore_sunny` của bài được ôn (hình gốc của ô đó là ảnh `q3_sun` của *Núi lửa*). `explanation_wrong` chép ý dòng `[CẦN KIỂM]` của ô đó (cách nói giản lược).
+> dựa trên ô về ngày nắng của *Nắng, mưa, gió, mây* (câu chính "On sunny days, the sun warms the ground and air."; đã đọc lại 09/12: bài đó nay vẫn dạy đúng câu này).
+> Câu khẳng định khớp câu chính ô đó (hình gốc của ô đó là ảnh `q3_sun` của *Núi lửa*). `explanation_wrong` chép ý dòng `[CẦN KIỂM]` của ô đó (cách nói giản lược). SK-152: `explanation_correct` bỏ "can melt ice and snow" (kiến thức của bài này, không thuộc bài được ôn, K10) và có lý do (K13).
 
 ## Học
 
+> Câu hỏi trục: How warm is warm enough to melt something? · Phải ấm đến mức nào thì một thứ mới tan?
+> SK-152 (09/12): ô Tan và đóng băng hỏi ở ví dụ một ("but how warm is warm?", EN và VI đều là câu hỏi); ô Mỗi thứ một khác (ô cuối không tính "Cùng người lớn") trả lời: mỗi thứ tan ở một mức nóng riêng, băng dễ tan, đá phải nóng đỏ rực. Thứ tự ô và ghép ý chính [3,4,5] giữ (ý một → Không độ C, ý hai → Nước sôi, ý ba → Mỗi thứ một khác).
 > Sáu ô: ô đầu nhắc lại, một ô nhiệt kế, ba ô ứng với ba ý chính, ô cuối "Cùng người lớn":
 > - Tan và đóng băng (nhắc lại bài 3, một câu); ví dụ là câu hỏi dẫn vào bài: "ấm là ấm bao nhiêu?".
-> - Nhiệt kế: **đúng một ô** (G2), hình giấy cắt không vạch, không số (mẫu thứ nhất của designer). Ví dụ bốn theo ý Oak lesson 7 (nhiệt kế đo được cả không khí).
-> - Không độ C (ý chính một): ví dụ ba, bốn là bằng chứng cho câu q6 (`big_ice_melts_hotter`).
-> - Nước sôi (ý chính hai): hình giấy cắt nồi nước sôi, không lửa, không người (phiên chính chốt 24/11, thay ảnh suối nước nóng). Hơi nước lần đầu xuất hiện ở ví dụ hai, kèm "không nhìn thấy được".
-> - Mỗi thứ một khác (ý chính ba): ảnh dung nham; ví dụ sô-cô-la (đồ vật, chỉ là ví dụ).
+> - Nhiệt kế: **đúng một ô** (G2), hình giấy cắt không vạch, không số (mẫu thứ nhất của designer). SK-152: ví dụ một so sánh thước đo (K4), ví dụ ba gọi "temperature" (câu q2).
+> - Không độ C (ý chính một): ví dụ một cho câu q1, q2; ví dụ hai là bằng chứng cho câu q6 (`big_ice_melts_hotter`); ví dụ ba (SK-152 vòng 3) dạy luật thí nghiệm công bằng cho q5, q6.
+> - Nước sôi (ý chính hai): hình giấy cắt nồi nước sôi, không lửa, không người (phiên chính chốt 24/11, thay ảnh suối nước nóng). SK-152: ô không còn nêu hơi nước (bài 1 đã gọi tên; K14).
+> - Mỗi thứ một khác (ý chính ba, ô cuối trả lời câu hỏi trục): ảnh dung nham; ví dụ băng và sô-cô-la trong bàn tay ấm (đồ vật, chỉ là ví dụ).
 > - Cùng người lớn (an toàn, SK-067 mục D): nhóm cuối của khối `explore`, màu `nau_dat`.
 > Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Zero degrees (bảy từ, hơn ô Melt and freeze bốn từ), ý hai ghép ô Boiling (sáu từ), ý ba ghép ô Not all the same (bốn từ). Ô Melt and freeze, Thermometer, With grown-ups không ghép.
 
 ### explore
 id: 284bb327-a89f-46eb-8c1f-5ed44fc2f67b
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -152,20 +160,20 @@ examples.3.vi: ta đo được điều đó
 label.en: Thermometer
 label.vi: Nhiệt kế
 color: gi_dong
-sentence.en: A thermometer shows how hot or cold something is.
-sentence.vi: Nhiệt kế cho biết một thứ nóng hay lạnh bao nhiêu.
+sentence.en: A tube with red liquid shows how hot things are.
+sentence.vi: Ống có chất lỏng màu đỏ cho biết mọi thứ nóng bao nhiêu.
 image.brief: [hình vẽ] Giấy cắt style E (SK-067), **mẫu thứ nhất** (designer đã dựng bản mẫu `content/images/own/nuoc-doi-dang/mau.nhiet-ke.jpg`, gửi phiên chính xem trước khi vẽ hết; SK-067 mục E). Khổ 1024 vuông, mọi chủ thể trong vùng an toàn của khung dọc 0,8; hai khung đứng cạnh nhau, cùng một cảnh hai mùa, cùng góc (đồi xa, hồ, cây thông, hòn đá, một nhiệt kế giấy cắm giữa: ống sáng có bầu tròn, cột đỏ son): khung trái mùa đông, tuyết phủ, hồ đóng băng, khối băng cạnh nhiệt kế, cột đỏ rất thấp; khung phải mùa hè, cỏ xanh, hồ nước, Mặt Trời giấy ở góc, cột đỏ cao gần đỉnh ống. Không vạch chia, không số, không chữ, không mũi tên, không người, không màn hình số. Hình câu q4 dùng lại; từ `thermometer` dùng bản 4:3 cắt riêng (`mau.nhiet-ke-43.jpg`).
 image.alt.en: A thermometer in winter and in summer
 image.alt.vi: Nhiệt kế mùa đông và mùa hè
-examples.1.en: the red line goes up when it is hot
-examples.1.vi: trời nóng, cột đỏ dâng cao
-examples.2.en: it goes down when it is cold
-examples.2.vi: trời lạnh, cột đỏ tụt xuống
-examples.3.en: we measure in degrees Celsius
-examples.3.vi: ta đo bằng độ C
-examples.4.en: it can measure air, water or ice
-examples.4.vi: nhiệt kế đo được không khí, nước hay băng
-> Ô dụng cụ duy nhất của bài (G2; bản rà 20/11 chuyển ý nhiệt kế về đây từ bài lưu kho `do-thoi-tiet`). Không đọc số, không vạch: hình chỉ có cột đỏ thấp, cao. Ví dụ bốn theo ý Oak lesson 7 (không cần chạm vật mới đo được), viết lại. Không "data logger" (luật chung 4).
+examples.1.en: like a ruler for hot and cold: a thermometer
+examples.1.vi: giống thước đo nóng lạnh, gọi là nhiệt kế
+examples.2.en: the red line goes up when hot, down when cold
+examples.2.vi: trời nóng, cột đỏ dâng lên; trời lạnh, cột đỏ tụt xuống
+examples.3.en: how hot or cold: its temperature, in degrees Celsius
+examples.3.vi: nóng hay lạnh bao nhiêu, đó là nhiệt độ, tính bằng độ C
+> Ô dụng cụ duy nhất của bài (G2; bản rà 20/11 chuyển ý nhiệt kế về đây từ bài lưu kho `do-thoi-tiet`). Không đọc số, không vạch: hình chỉ có cột đỏ thấp, cao. Không "data logger" (luật chung 4).
+> SK-152. K3: câu chính tả bằng lời thường ("a tube with red liquid"), tên "thermometer", "temperature" gọi sau ở ví dụ một, ba. K4: ví dụ một so với cái thước (thước đo chiều dài, nhiệt kế đo mức nóng; đúng ở điểm "dụng cụ để đo"). K15: ba ví dụ (gộp "goes up / goes down"; bỏ "it can measure air, water or ice", ý Oak lesson 7, không câu nào hỏi). Ví dụ ba là chỗ duy nhất nêu "temperature" (câu q2 cần).
+> [CẦN KIỂM] So sánh "thước đo nóng lạnh" (nhiệt kế là dụng cụ đo mức nóng lạnh như thước đo chiều dài; không nói nhiệt kế đo "nhiệt" hay "nhiệt năng"). Nhiệt kế rượu, thuỷ ngân có cột chất lỏng đỏ hoặc bạc; câu chính nói "cột chất lỏng màu đỏ" khớp hình giấy cắt.
 
 #### group explore_zero
 label.en: Zero degrees
@@ -176,34 +184,33 @@ sentence.vi: Nước đóng băng và băng tan ở không độ C.
 image.brief: [ảnh] Mép một hồ hay một dòng suối buổi sáng giá lạnh: lớp băng mỏng trong suốt đang hình thành sát bờ, ngay cạnh phần nước chưa đóng băng; cỏ bờ úa vàng; chụp gần vừa; không người, nhiệt kế, chữ. Ô Học khung dọc: đường ranh băng và nước ở giữa khung. Hình câu q2, từ `temperature` dùng lại. Từ khoá tìm ảnh (EN): thin ice forming edge of stream cold morning
 image.alt.en: Thin ice at the edge of cold water
 image.alt.vi: Lớp băng mỏng ở mép nước lạnh
-examples.1.en: colder than zero, water turns to ice
-examples.1.vi: lạnh hơn không độ C, nước thành băng
-examples.2.en: warmer than zero, ice slowly melts
-examples.2.vi: ấm hơn không độ C, băng tan dần
-examples.3.en: big or small, ice melts at zero
-examples.3.vi: băng to hay nhỏ đều tan ở không độ C
-examples.4.en: a big block just takes longer
-examples.4.vi: khối băng to chỉ tan lâu hơn
-> Câu chính đúng nguyên ý chính một. Ví dụ ba, bốn là ý "băng to hay nhỏ đều tan ở cùng mức lạnh, băng to chỉ tan lâu hơn" của SK-067 mục B bài 4, bằng chứng cho câu q6.
+examples.1.en: colder than that, water freezes; warmer, ice melts
+examples.1.vi: lạnh hơn mức đó, nước đóng băng; ấm hơn, băng tan
+examples.2.en: big or small, ice melts at zero; big takes longer
+examples.2.vi: băng to hay nhỏ đều tan ở không độ C; băng to tan lâu hơn
+examples.3.en: ice cubes the same size make a fair test
+examples.3.vi: hai viên đá cùng cỡ thì thí nghiệm mới công bằng
+> SK-152 vòng 3 (09/12): K16 ô chỉ còn "zero" ở câu chính và ví dụ hai (trước ba lần); ví dụ ba mới là chỗ dạy luật thí nghiệm công bằng cho q5, q6 (tester vòng 1, K10): đá cùng cỡ thì mới so được chỗ nắng với chỗ râm. Ví dụ hai gộp "a big block just takes longer" vào. Ví dụ một đổi "zero" thành "that" (câu hỏi q1 vẫn dựa được: câu chính ngay trên nói không độ C). Ví dụ EN 9–10 từ.
+> Câu chính đúng nguyên ý chính một. Ví dụ hai, ba là ý "băng to hay nhỏ đều tan ở cùng mức lạnh, băng to chỉ tan lâu hơn" của SK-067 mục B bài 4, bằng chứng cho câu q6. SK-152 (K15, K16): gộp ví dụ "colder than zero" và "warmer than zero" thành một (ví dụ một, bằng chứng cho câu q1, q2); ô chỉ có một số, "không độ C", lặp lại một mốc.
 > [CẦN KIỂM] Như dòng `[CẦN KIỂM]` ở Ý chính (nước tinh khiết; nước mặn đóng băng thấp hơn).
 
 #### group explore_boil
 label.en: Boiling
 label.vi: Nước sôi
 color: do_son
-sentence.en: Very hot water boils at a hundred degrees Celsius.
-sentence.vi: Nước rất nóng sẽ sôi ở một trăm độ C.
+sentence.en: Very hot water bubbles hard.
+sentence.vi: Nước rất nóng thì sủi bọt mạnh.
 image.brief: [hình vẽ] Giấy cắt style E (SK-067; phiên chính chốt 24/11 thay ảnh suối nước nóng): một nồi thuỷ tinh đặt trên mặt bếp trơn, không thấy lửa; nước trong nồi sôi sùng sục, bọt to trồi từ đáy, mặt nước gồ lên; làn trắng mỏng phía trên (giọt nước nhỏ, Quyết định 5). Khổ 1024 vuông, chủ thể trong dải y 150 tới 880 để bản 4:3 của từ `boil` cắt vẫn đủ. Không người, không tay, không nhãn hiệu, không thang số, không mũi tên, không chữ, không số. Từ `boil` dùng lại.
 image.alt.en: Water boiling hard with big bubbles
 image.alt.vi: Nước sôi sùng sục, bọt to
-examples.1.en: big bubbles rise and burst
-examples.1.vi: bọt to trồi lên rồi vỡ
-examples.2.en: the bubbles hold water vapour, a gas you cannot see
-examples.2.vi: trong bọt là hơi nước, chất khí không nhìn thấy được
+examples.1.en: big bubbles rise and burst: this is boiling
+examples.1.vi: bọt to trồi lên rồi vỡ, đó là nước sôi
+examples.2.en: water boils at a hundred degrees Celsius
+examples.2.vi: nước sôi ở một trăm độ C
 examples.3.en: some hot springs bubble like this
 examples.3.vi: có suối nước nóng sôi sùng sục như thế
-> Câu chính là chỗ duy nhất (cùng ý chính hai) có "một trăm độ C" (Quyết định 4). Hình là giấy cắt nồi nước sôi (phiên chính chốt 24/11, vì ảnh suối nước nóng sôi ở khoảng chín mươi ba độ C dễ gây hiểu nhầm): không lửa, không người, không gợi bé tự đun; ví dụ ba vẫn nói suối nước nóng (chữ bé nghe giữ nguyên). Ví dụ hai là lần đầu hơi nước xuất hiện trong bài, kèm "không nhìn thấy được" (Quyết định 5); không "steam".
-> [CẦN KIỂM] Bọt trong nước đang sôi là hơi nước. Suối nước nóng ở Yellowstone (độ cao khoảng hai nghìn bốn trăm mét) sôi ở khoảng chín mươi ba độ C, thấp hơn một trăm; bọt ở vài suối nước nóng còn là khí khác thoát ra từ lòng đất. Chữ cho trẻ chỉ nói "có suối nước nóng sôi sùng sục như thế". Ảnh suối nước nóng nay chỉ ở thẻ Chơi `tray_hot_spring`.
+> SK-152. K3: câu chính tả bằng lời thường ("bubbles hard"), tên "boil" ở ví dụ một. "Một trăm độ C" chuyển xuống ví dụ hai (vẫn chỉ ở ý chính hai và ô này, Quyết định 4; K16: một số mỗi ô). K14: bỏ ví dụ "the bubbles hold water vapour, a gas you cannot see" (nêu "water vapour" làm từ mới thứ tư; bài 1 đã gọi tên, bài 5 dạy). Hình là giấy cắt nồi nước sôi (phiên chính chốt 24/11, vì ảnh suối nước nóng sôi ở khoảng chín mươi ba độ C dễ gây hiểu nhầm): không lửa, không người, không gợi bé tự đun; ví dụ ba vẫn nói suối nước nóng (chữ bé nghe giữ nguyên, thẻ Chơi `tray_hot_spring` cần). Không "steam".
+> [CẦN KIỂM] Suối nước nóng ở Yellowstone (độ cao khoảng hai nghìn bốn trăm mét) sôi ở khoảng chín mươi ba độ C, thấp hơn một trăm; bọt ở vài suối nước nóng còn là khí khác thoát ra từ lòng đất. Chữ cho trẻ chỉ nói "có suối nước nóng sôi sùng sục như thế". Ảnh suối nước nóng nay chỉ ở thẻ Chơi `tray_hot_spring`.
 
 #### group explore_different
 label.en: Not all the same
@@ -214,15 +221,13 @@ sentence.vi: Mỗi thứ tan chảy ở một mức nóng riêng.
 image.brief: Dùng lại hình `q4_slope` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava flow volcano slope
 image.alt.en: Red-hot lava on a volcano
 image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
-examples.1.en: ice melts just above zero
-examples.1.vi: băng tan khi ấm hơn không độ C một chút
-examples.2.en: chocolate melts in a warm hand
-examples.2.vi: sô-cô-la tan ngay trong bàn tay ấm
-examples.3.en: rock must be red-hot to melt
-examples.3.vi: đá phải nóng đỏ rực mới tan chảy
-examples.4.en: melted rock is lava
-examples.4.vi: đá nóng chảy chính là dung nham
-> Ý Oak lesson 8–10 (mỗi vật tan ở một nhiệt độ khác), thu về so sánh, không số. Ví dụ hai là đồ vật quen, chỉ là ví dụ (luật chung 3). Ví dụ ba, bốn nối *Núi lửa*, *Bên trong Trái Đất*.
+examples.1.en: ice and chocolate melt in a warm hand
+examples.1.vi: băng và sô-cô-la tan ngay trong bàn tay ấm
+examples.2.en: rock must be red-hot to melt
+examples.2.vi: đá phải nóng đỏ rực mới tan chảy
+examples.3.en: melted rock is lava
+examples.3.vi: đá nóng chảy chính là dung nham
+> Ý Oak lesson 8–10 (mỗi vật tan ở một nhiệt độ khác), thu về so sánh, không số. Ví dụ một là đồ vật quen, chỉ là ví dụ (luật chung 3). Ví dụ hai, ba nối *Núi lửa*, *Bên trong Trái Đất*. SK-152 (K15): gộp "ice melts just above zero" và "chocolate melts in a warm hand" thành một (ô Không độ C đã nói băng tan ở không độ C); ví dụ một, hai là bằng chứng cho câu q3, ví dụ hai, ba cho câu q4.
 > [CẦN KIỂM] Sô-cô-la tan khoảng ba mươi tới ba mươi lăm độ C (thân nhiệt khoảng ba mươi bảy độ C); đá ba-dan tan khoảng một nghìn tới một nghìn hai trăm độ C. Chỉ ở dòng này; chữ cho trẻ nói "tan trong tay ấm", "nóng đỏ rực".
 
 #### group explore_grown_up
@@ -245,7 +250,7 @@ examples.3.vi: cần nước nóng thì em nhờ người lớn
 ### new_words
 id: cce57ddc-8e48-46f0-ac62-b24940713e56
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ mới
 term_keys: temperature, thermometer, boil
@@ -341,11 +346,12 @@ image.alt.en: Melting snow running into a stream
 image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
 hint.en: Think what water does below zero.
 hint.vi: Em nghĩ xem dưới không độ C, nước sẽ thế nào nhé.
-explanation_correct.en: Yes! Below zero, the lake water froze solid.
-explanation_correct.vi: Đúng rồi! Dưới không độ C, nước hồ đã đông cứng.
-explanation_wrong.en: The answer is the frozen lake. Below zero, water freezes.
-explanation_wrong.vi: Đáp án là hồ đóng băng. Dưới không độ C, nước đóng băng.
-> DOK 1: nhớ lại ý chính một (nước đóng băng ở không độ C) để nhận ra nơi lạnh hơn không độ C. Hai bẫy là nước đang chảy (suối, biển nông nắng). Ba ảnh chụp, đều đã gặp. Hình câu hỏi (tuyết tan) không phải lựa chọn nào.
+explanation_correct.en: Below zero, water freezes, so the lake is ice.
+explanation_correct.vi: Dưới không độ C, nước đóng băng, nên cái hồ thành băng.
+explanation_wrong.en: Flowing water is above zero. The frozen lake is below.
+explanation_wrong.vi: Nước đang chảy thì ấm hơn không độ C. Hồ đóng băng thì lạnh hơn.
+> dựa trên ô Zero degrees (câu chính "zero degrees Celsius" và ví dụ một "colder than that, water freezes; warmer, ice melts").
+> SK-152: `explanation_*` có lý do hoặc đối chiếu (K13). DOK 1: nhớ lại ý chính một (nước đóng băng ở không độ C) để nhận ra nơi lạnh hơn không độ C. Hai bẫy là nước đang chảy (suối, biển nông nắng). Ba ảnh chụp, đều đã gặp. Hình câu hỏi (tuyết tan) không phải lựa chọn nào.
 
 #### option q1_stream
 correct: false
@@ -390,11 +396,12 @@ sentence.vi: Băng tan khi {1} lên cao hơn không độ C.
 answers: q2_temperature
 hint.en: Think what a thermometer tells you.
 hint.vi: Em nghĩ xem nhiệt kế cho em biết điều gì nhé.
-explanation_correct.en: Yes! Above zero degrees, ice starts to melt.
-explanation_correct.vi: Đúng rồi! Ấm hơn không độ C, băng bắt đầu tan.
-explanation_wrong.en: The temperature tells how warm it is.
-explanation_wrong.vi: Nhiệt độ cho biết trời ấm hay lạnh bao nhiêu.
-> Câu Từ mới (SK-047): ô trống là từ core `temperature`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ, cùng ảnh chụp. Gợi ý trỏ ô Nhiệt kế bằng điều nó làm, không trỏ chữ "temperature".
+explanation_correct.en: The temperature rose, so the ice began to melt.
+explanation_correct.vi: Nhiệt độ tăng lên, nên băng bắt đầu tan.
+explanation_wrong.en: We read warm or cold from the temperature.
+explanation_wrong.vi: Ta biết ấm hay lạnh nhờ nhiệt độ.
+> dựa trên ô Thermometer (ví dụ ba "how hot or cold: its temperature, in degrees Celsius") và ô Zero degrees (ví dụ một "warmer, ice melts").
+> SK-152: `explanation_*` có lý do, không chép câu chính (K13). Câu Từ mới (SK-047): ô trống là từ core `temperature`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ, cùng ảnh chụp. Gợi ý trỏ ô Nhiệt kế bằng điều nó làm, không trỏ chữ "temperature".
 
 #### bank q2_wind
 label.en: wind
@@ -428,18 +435,19 @@ version: 1
 dok: 2
 prompt.en: Which ones need huge heat to melt?
 prompt.vi: Những thứ nào phải rất rất nóng mới tan chảy?
-instruction.en: Pick all the right answers.
-instruction.vi: Chọn tất cả đáp án đúng
+instruction.en: Pick the right answer or answers.
+instruction.vi: Chọn đáp án đúng, một hay nhiều.
 image.brief: Dùng lại hình `explore_melt` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
 image.alt.en: Melting snow running into a stream
 image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
 hint.en: Think which one stays hard on a hot day.
 hint.vi: Em nghĩ xem thứ nào vẫn cứng trong ngày nắng nóng nhé.
-explanation_correct.en: Yes! Rock melts only when it is red-hot.
-explanation_correct.vi: Đúng rồi! Đá chỉ tan chảy khi nóng đỏ rực.
+explanation_correct.en: Rock must be red-hot. Ice melts in a warm hand.
+explanation_correct.vi: Đá phải nóng đỏ rực. Băng tan ngay trong bàn tay ấm.
 explanation_wrong.en: Only the rock needs huge heat. The others melt easily.
 explanation_wrong.vi: Chỉ có đá phải rất rất nóng. Những thứ kia tan dễ dàng.
-> DOK 2: so sánh mức nóng để tan của bốn vật (ý chính ba). **Một đáp án đúng** (bảng `multi_choice` ở `_topic.md`; vẫn giữ lời dặn "Chọn tất cả đáp án đúng", SK-047). Ba bẫy đều tan dễ: viên nước đá, sô-cô-la, tuyết. Bốn ảnh chụp. Hình câu hỏi không phải lựa chọn nào.
+> dựa trên ô Not all the same (ví dụ một "ice and chocolate melt in a warm hand"; ví dụ hai "rock must be red-hot to melt"). Tuyết (lựa chọn sai) không có trong ô; feedback chỉ nói tuyết tan ngày nắng dịu, không là đáp án.
+> SK-152: `explanation_correct` đối chiếu đá với băng (K13). DOK 2: so sánh mức nóng để tan của bốn vật (ý chính ba). **Một đáp án đúng** (bảng `multi_choice` ở `_topic.md`; vẫn giữ lời dặn "Chọn tất cả đáp án đúng", SK-047). Ba bẫy đều tan dễ: viên nước đá, sô-cô-la, tuyết. Bốn ảnh chụp. Hình câu hỏi không phải lựa chọn nào.
 
 #### option q3_ice
 correct: false
@@ -494,9 +502,10 @@ hint.en: Think how warm each place would feel.
 hint.vi: Em nghĩ xem mỗi nơi ấm hay lạnh thế nào nhé.
 explanation_correct.en: Yes! Lava is far hotter than any sunny day.
 explanation_correct.vi: Đúng rồi! Dung nham nóng hơn mọi ngày nắng rất nhiều.
-explanation_wrong.en: Icy lake, then sunny field, then red-hot lava.
-explanation_wrong.vi: Hồ băng, rồi cánh đồng nắng, rồi dung nham đỏ rực.
-> DOK 2: so sánh, xếp ba nơi theo nhiệt độ (ô Nhiệt kế, ý chính ba). Ba thẻ giấy cắt cắt riêng (thẻ dọc khoảng 0,72:1, không `same_as` tới `explore_thermometer`), cùng bộ mảnh, cùng cỡ khung; **không có nhiệt kế trên thẻ** (bé phải tự so, không đọc từ cột đỏ). Hình câu hỏi là sơ đồ nhiệt kế (cùng kiểu giấy cắt), không phải thẻ nào. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+explanation_wrong.en: Ice is cold, a field is warm, lava is hottest.
+explanation_wrong.vi: Băng thì lạnh, cánh đồng thì ấm, dung nham nóng nhất.
+> dựa trên ô Thermometer (ví dụ hai "the red line goes up when hot, down when cold") và ô Not all the same (ví dụ hai, ba "rock must be red-hot", "melted rock is lava").
+> SK-152: `explanation_wrong` nói vì sao (K13). DOK 2: so sánh, xếp ba nơi theo nhiệt độ (ô Nhiệt kế, ý chính ba). Ba thẻ giấy cắt cắt riêng (thẻ dọc khoảng 0,72:1, không `same_as` tới `explore_thermometer`), cùng bộ mảnh, cùng cỡ khung; **không có nhiệt kế trên thẻ** (bé phải tự so, không đọc từ cột đỏ). Hình câu hỏi là sơ đồ nhiệt kế (cùng kiểu giấy cắt), không phải thẻ nào. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
 #### item q4_sunny
 label.en: sunny field
@@ -530,14 +539,15 @@ image.brief: Dùng lại hình `explore_light` ở bài `he-mat-troi/mat-troi-la
 image.alt.en: Sunbeams shining down through a forest
 image.alt.vi: Tia nắng chiếu xuyên qua tán rừng
 answer: true
-hint.en: Remember: a fair test changes only one thing.
-hint.vi: Em nhớ: thí nghiệm công bằng chỉ thay đổi một thứ.
-explanation_correct.en: Yes! Then only the place changes, so the test is fair.
-explanation_correct.vi: Đúng rồi! Khi đó chỉ có chỗ đặt là khác, nên thí nghiệm công bằng.
+hint.en: Picture two ice cubes, one in sun, one in shade.
+hint.vi: Em hình dung hai viên đá, một viên ở nắng, một viên ở râm nhé.
+explanation_correct.en: Only the place changes, so the test is fair.
+explanation_correct.vi: Chỉ có chỗ đặt là khác, nên thí nghiệm công bằng.
 explanation_wrong.en: Same-size ice keeps it fair. Only the place changes.
 explanation_wrong.vi: Băng to bằng nhau thì thí nghiệm công bằng. Chỉ có chỗ đặt là khác.
 feedback_false.en: Different sizes would change two things at once.
 feedback_false.vi: Băng khác cỡ là đổi hai thứ cùng lúc.
+> dựa trên ô Zero degrees (ví dụ ba "ice cubes the same size make a fair test"; SK-152 vòng 3: luật nay nằm ngay trong bài, gợi ý chỉ trỏ cảnh hai viên đá, không nói luật).
 > DOK 2: áp luật thí nghiệm công bằng (*Nước thấm qua đất nào nhanh hơn* ý chính hai) vào thí nghiệm băng (ý Oak lesson 8–9, không đun nóng). Câu "Điều gì phải giữ nguyên?" của ticket viết thành câu khẳng định. Hình là chỗ có nắng và bóng râm (tình huống), không có băng. Mai là nhân vật của app, không phải tên người thật.
 
 ### q6
@@ -569,6 +579,7 @@ explanation_wrong.en: Na changed size and place, so the test was unfair.
 explanation_wrong.vi: Na đổi cả cỡ băng lẫn chỗ đặt, nên thí nghiệm không công bằng.
 feedback_true.en: Na changed two things. Big ice simply melts slower.
 feedback_true.vi: Na đã đổi hai thứ. Băng to chỉ tan chậm hơn thôi.
+> dựa trên ô Zero degrees (ví dụ hai "big or small, ice melts at zero; big takes longer"; ví dụ ba "ice cubes the same size make a fair test").
 > DOK 3: bắt lỗi một lập luận từ một thí nghiệm không công bằng (đổi cả cỡ băng lẫn chỗ đặt) dẫn tới quan niệm sai `big_ice_melts_hotter`. Bé dùng câu q5 (chỉ đổi một thứ) và ví dụ ba, bốn ô Không độ C. Gợi ý trỏ cách nghĩ (đếm thứ bị đổi), không trỏ tên ô. Lời Na hai câu, tám và chín từ EN. Cả màn khoảng hai mươi lăm từ EN.
 > `explanation_correct` đúng chữ `correction` của `big_ice_melts_hotter`, đứng một mình được. Hình là tình huống Na kể, không phải bằng chứng.
 
@@ -609,17 +620,7 @@ image.alt.en: Water boiling hard with big bubbles
 image.alt.vi: Nước sôi sùng sục, bọt to
 > Câu ví dụ không có số (Quyết định 4: "một trăm độ C" chỉ ở ý chính, ô Học).
 
-### degree
-id: adcc99cd-5571-4567-b8c0-dc183d9b5537
-tier: extra
-term.en: degree
-term.vi: độ
-example.en: Lakes freeze at zero degrees Celsius.
-example.vi: Hồ đóng băng ở không độ C.
-image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter ice cracks
-image.alt.en: A frozen lake in winter
-image.alt.vi: Mặt hồ đóng băng giữa mùa đông
-> Câu ví dụ dùng mốc "không độ C" (Còn mở 3 ở `_topic.md`).
+> SK-152 (09/12): **bỏ khối từ vựng `degree`** (`id: adcc99cd-5571-4567-b8c0-dc183d9b5537`, từ `extra`): K14, từ không cần cho ý chính ("degrees Celsius" đi cùng số, nói ở ô Nhiệt kế ví dụ ba). Từ vựng còn temperature, thermometer, boil, heat (4; `heat` đã học ở *Đá sinh ra thế nào*).
 
 ### heat
 id: 5311bfb7-1a1f-4473-ad57-76f0ee8d0d42
@@ -684,6 +685,7 @@ image.alt.vi: Thác nước đóng băng thành những cột băng xanh trắng
   - Chơi: `arrange_board` (`arrange`, `layout: axis`, `id:` trống, SK-117 lô 2): bốn ô, không ô mốc, bốn thẻ có `feedback`. `id` khay cũ `eeeea0b6-499e-4932-9887-19be01769848` thôi dùng.
   - Khởi động: ba câu `true_false` (w1 Đúng, `recall_from.lesson: nuoc-doi-dang/bang-tan-nuoc-dong-bang`; w2 Sai, `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`; w3 Đúng, `thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK 1. Bài 3 chủ đề này chưa có id: chạy `ids` theo thứ tự.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, một đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: big_ice_melts_hotter`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+- **SK-152 (09/12):** `explore` `version` 2 (ví dụ ô Nhiệt kế, Không độ C, Nước sôi, Mỗi thứ một khác đổi; câu chính ô Nhiệt kế, Nước sôi đổi); ghép ý chính [3,4,5] giữ; ý chính hai đổi chữ. Bỏ khối từ vựng `degree` (`new_words` `term_keys` không đổi, `version` giữ); designer grep `same_as` của ảnh `vocab.degree` (cùng `explore_freeze` bài 3, ảnh gốc giữ) trước khi gỡ khoá. Không ảnh mới, `alt` giữ. Ô "Cùng người lớn" **không đổi** (câu chính, nhãn, vị trí, ba ví dụ, màu `nau_dat`); nhiệt kế đúng một ô.
 - **Tham chiếu:** `topic: nuoc-doi-dang`; `misconception: big_ice_melts_hotter` (key mới ở `_topic.md`).
 - **Màn Chơi, ví dụ để kiểm:**
   - đặt Bãi biển nắng vào ô một (đầu Rất lạnh) → thẻ bật về, hiện `feedback` "The water is warm, but is it bubbling?";

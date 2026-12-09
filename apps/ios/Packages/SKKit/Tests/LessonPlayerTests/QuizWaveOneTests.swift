@@ -720,13 +720,25 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // that no key point names, so they take groups 2, 3, 4; *Nóng lên, lạnh đi* opens on two
         // (Melt and freeze, Thermometer) and takes 3, 4, 5. Every key point shares four words or
         // more with the group it takes: none is weak.
+        // SK-152 (ios-dev 09/12; `validate --key-points` on the md, dev pha A2, 0 `key_point_picture`,
+        // 0 ties, every gap 2 or more): the seven lessons rewritten to the K1–K16 rubric. Four rows
+        // move because the Học groups were reordered so the last group answers the axis question
+        // and a group no key point names sits fourth: `khong-khi-o-quanh-ta` [2, 3, 4] → [2, 3, 5]
+        // (Breathing, Air is a gas, Signs of air, Air in soil, Takes up space),
+        // `bang-tan-nuoc-dong-bang` → [2, 3, 5] (Icy poles, Melting, Freezing, Rock melts too, Same
+        // water), `nuoc-bay-hoi` → [2, 3, 5] (Salt left behind, Evaporating, Faster, Salt flats,
+        // Still there), `bang-o-hai-cuc-va-tren-nui-cao` → [2, 3, 5] (Frozen water, Ice all year,
+        // Glaciers, Melting faster, Icebergs). `the-ran-long-va-khi` keeps [2, 3, 4];
+        // `suong-may-va-giot-nuoc` keeps [2, 3, 4] (Học and key points reordered together: Into the
+        // air, Dew, Clouds and fog, Condensing); `nong-len-lanh-di` keeps [3, 4, 5] (six groups, the
+        // last With grown-ups).
         "nuoc-doi-dang/the-ran-long-va-khi": [2, 3, 4],
-        "nuoc-doi-dang/khong-khi-o-quanh-ta": [2, 3, 4],
-        "nuoc-doi-dang/bang-tan-nuoc-dong-bang": [2, 3, 4],
+        "nuoc-doi-dang/khong-khi-o-quanh-ta": [2, 3, 5],
+        "nuoc-doi-dang/bang-tan-nuoc-dong-bang": [2, 3, 5],
         "nuoc-doi-dang/nong-len-lanh-di": [3, 4, 5],
-        "nuoc-doi-dang/nuoc-bay-hoi": [2, 3, 4],
+        "nuoc-doi-dang/nuoc-bay-hoi": [2, 3, 5],
         "nuoc-doi-dang/suong-may-va-giot-nuoc": [2, 3, 4],
-        "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao": [2, 3, 4],
+        "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao": [2, 3, 5],
         // SK-068 (ios-dev 25/11): *Sông, hồ và vòng tuần hoàn nước*, each key point read against its
         // Học groups (the app's matcher, built from `LessonRecap.swift`, run on the Mac on the seven
         // lessons of `content/.build/json` of 25/11). Every lesson opens on a context group (Rivers
@@ -811,6 +823,12 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // `lich-su-trai-dat-va-su-song` 7/7 and Scientist #6 `di-truyen-va-thich-nghi` 6/6 move,
         // read against `keyPointPictures` of reference-engine.mjs on every lesson of the pack
         // (167 rows, the 154 before unchanged; the 8 archived rows above still left out).
+        // SK-151 (ios-dev 09/12; `validate --key-points` on the md at dev pha A2, then
+        // `keyPointPictures` of reference-engine.mjs on the md after content-editor vòng 4):
+        // Scientist #5 rewritten to the K1–K16 rubric; the seven rows hold. Weak but not wrong:
+        // `doc-lich-su-trong-lop-da` 3 (paragraph 5 one point over 2 and 3, {same, order});
+        // `nhung-lan-tuyet-chung-lon` 3 after vòng 4 ties paragraphs 2 and 5 ({kind, live}) and
+        // takes 5 only because key point 1 holds paragraph 2 with 6 words.
         "lich-su-trai-dat-va-su-song/trai-dat-ra-doi": [2, 3, 5],
         "lich-su-trai-dat-va-su-song/su-song-dau-tien": [2, 4, 5],
         "lich-su-trai-dat-va-su-song/doc-lich-su-trong-lop-da": [2, 3, 5],

@@ -17,7 +17,7 @@ vi: Sương, mây và giọt nước
 
 ## Mục tiêu
 en: I can tell how water vapour turns back into drops.
-vi: Em nói được hơi nước trở lại thành giọt nước thế nào.
+vi: Em nói được hơi nước, thứ ta không nhìn thấy được, trở lại thành giọt nước thế nào.
 > Trạng thái: **nháp do AI soạn (content-editor, biên tập viên bài 5–7), chưa duyệt.** Ticket SK-067 mục B, bài 6, ngày 24/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` theo thứ tự `_topic.md` (câu w1 trỏ bài 5, câu w2 trỏ bài 1).
 > Oak lesson 12 (khí thành lỏng khi lạnh đi) và 13 (ví dụ bay hơi, ngưng tụ quanh ta). Mục tiêu theo lesson 12.
 > Kế thừa: ô Học đầu nhắc lại bài 5 (nước bay hơi thành hơi nước), *Thời tiết và thiên tai* bài 1 (mây là giọt nước li ti; lớp mờ trên kính lạnh), *Hô hấp* bài 1 (hà hơi vào kính lạnh, kính mờ: câu q5 của bài đó), Explorer #5 bài 3 (sáng mùa đông có sương mù), mỗi ý một ví dụ, không dạy lại.
@@ -26,15 +26,17 @@ vi: Em nói được hơi nước trở lại thành giọt nước thế nào.
 > G1–G5: ý chính và ảnh chính là sương, mây, sương mù (tự nhiên). Cốc nước lạnh (đồ vật) chỉ ở ví dụ ô Học, câu q2, câu q6. Sương mù: dãy An-pơ, dãy An-đét, bờ biển (ảnh), miền Bắc Việt Nam đứng cạnh.
 
 ## Ý chính
-1.en: Water vapour meets something cold and turns into drops. We say it condenses.
-1.vi: Hơi nước gặp chỗ lạnh thì thành giọt nước. Ta gọi đó là ngưng tụ.
-2.en: In the early morning, dew forms on leaves and webs.
-2.vi: Sáng sớm, giọt sương đọng trên lá cây và mạng nhện.
-3.en: Clouds and fog are tiny droplets made from water vapour.
-3.vi: Mây và sương mù là vô số giọt nước nhỏ, sinh ra từ hơi nước.
-> Ba ý của SK-067 mục B bài 6, sửa chữ, không đổi ý. Ý một hai câu, chín và bốn từ EN; ý hai mười từ; ý ba chín từ. Đi từ điều chung (gặp lạnh thành giọt), tới điều bé thấy buổi sáng (sương), tới điều ở xa và ở trên cao (sương mù, mây).
-> "Ngưng tụ" xuất hiện một lần ở ý một (gọi tên, như "bay hơi" ở bài 5); chữ bé nghe còn lại chủ yếu nói "thành giọt nước" (SK-067 mục B luật 5).
+1.en: In the early morning, drops form on leaves and webs. We call them dew.
+1.vi: Sáng sớm, những giọt nước đọng trên lá cây và mạng nhện. Ta gọi đó là sương.
+2.en: Clouds and fog are made of tiny drops of water.
+2.vi: Mây và sương mù gồm vô số giọt nước nhỏ.
+3.en: Water vapour meets something cold and turns into drops. We say it condenses.
+3.vi: Hơi nước gặp chỗ lạnh thì thành giọt nước. Ta nói hơi nước ngưng tụ.
+> Ba ý của SK-067 mục B bài 6, giữ ý, **đổi thứ tự** (cụ thể tới chung) và sửa chữ cho ý trước, tên sau (K3, K8). Câu dài nhất mười từ EN (đếm tay: ý một 10 và 4, ý hai 10, ý ba 9 và 4). Đi từ điều bé thấy buổi sáng (sương), tới điều ở trên cao và sát đất (mây, sương mù), tới điều chung giải thích cả hai (hơi nước gặp lạnh thì ngưng tụ).
+> "Ngưng tụ" xuất hiện một lần ở ý ba (gọi tên, như "bay hơi" ở bài 5); chữ bé nghe còn lại chủ yếu nói "thành giọt nước" (SK-067 mục B luật 5).
 > Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng.
+> K1–K16 (SK-152, 09/12): trước trượt K3 và K8 (ý một mở bằng "Water vapour … We say it condenses" và ô Ngưng tụ đứng trước ô Sương, Mây; ý hai và ba mở bằng thuật ngữ "dew", "droplets"), K4 (ô Ngưng tụ không so sánh ngoài cốc nước), K5 (không trục; ô cuối Mây và sương mù không trả lời), K10 (q3 lựa chọn đúng "white breath" ô Học nói "mist is tiny drops" nhưng q6 "from the air, not through the glass" ô Học không nói), K13 (q1, q2, q3 chép định nghĩa), K14 (máy: condense, dew, droplet, fog, mist = 5), K15 (ô Ngưng tụ, Sương, Mây và sương mù mỗi ô bốn ví dụ); sau: 0 trượt (đếm tay). K14 tay = 3 (condense, dew, fog; `water vapour`, `evaporate` đã học ở bài 5; `cloud` đã học ở *Thời tiết và thiên tai* bài 1). Bỏ khỏi chữ bé đọc: `droplet` (nói "tiny drops"), `mist` (nói "white breath"). **Rủi ro:** tên bài (danh mục, không đổi được) có chữ "droplets": nếu máy đếm tiêu đề thì K14 = 4, hỏi pm. Bậc: **viết lại chữ** (đổi thứ tự ô và thứ tự ý chính; giữ ảnh, Chơi, câu Khởi động).
+> Soát K3, K5, K8, K10, K13 đạt. K3, K8: ý một tả "drops form on leaves" rồi "We call them dew"; ý ba tả "meets something cold and turns into drops" rồi "We say it condenses". K5: trục "Where do dew and clouds come from?", ô Bay vào không khí hỏi ở ví dụ ba, ô Ngưng tụ (ô cuối) trả lời. K10: w1 ↔ bài 5 ô Vẫn còn đó; w2 ↔ bài 1; w3 ↔ *Thời tiết và thiên tai* bài 1 ô Mây; q1 ↔ ô Sương, ô Ngưng tụ; q2 ↔ ô Ngưng tụ ví dụ hai, ba; q3 ↔ ô Mây và sương mù, ô Ngưng tụ ví dụ một; q4 ↔ ô Sương ví dụ ba; q5 ↔ ô Mây và sương mù ví dụ một; q6 ↔ ô Ngưng tụ ví dụ hai. K13: mọi `explanation_correct` có "so", "because" hay "made from".
 > [CẦN KIỂM] Mây có thể gồm cả giọt nước và tinh thể băng nhỏ (đã ghi ở `thoi-tiet-va-thien-tai/_topic.md`); chữ cho trẻ chỉ nói "giọt nước nhỏ". Sương mù là mây ở sát mặt đất (đúng về chuyên môn, nhưng chưa có nguồn đối chiếu: trang NWS "Fog" `weather.gov/safety/fog` chỉ nói an toàn giao thông, từ điển NWS chỉ có advection, radiation, freezing fog; tester vòng 1 ngày 24/11; người duyệt tìm nguồn khác, ví dụ Met Office "What is fog?").
 
 ## Khởi động
@@ -55,17 +57,18 @@ recall_from.lesson: nuoc-doi-dang/nuoc-bay-hoi
 prompt.en: When ponds dry up, their water is gone forever.
 prompt.vi: Khi ao hồ cạn khô, nước của chúng mất hẳn.
 image.brief: Dùng lại hình `explore_faster` ở bài `nuoc-doi-dang/nuoc-bay-hoi`. Từ khoá tìm ảnh (EN): drying waterhole savanna dry season cracked mud
-image.alt.en: A small waterhole with cracked mud around it
-image.alt.vi: Vũng nước nhỏ, quanh mép bùn khô nứt nẻ
+image.alt.en: A small pond with cracked mud around it
+image.alt.vi: Ao nhỏ, quanh mép bùn khô nứt nẻ
 answer: false
-hint.en: Think of a gas we cannot see.
-hint.vi: Em nghĩ tới một chất khí ta không nhìn thấy nhé.
+hint.en: Think about where the pond water goes.
+hint.vi: Em nghĩ xem nước ở ao đi đâu nhé.
 explanation_correct.en: Pond water evaporates into water vapour we cannot see.
 explanation_correct.vi: Nước ao hồ bay hơi thành hơi nước, không nhìn thấy được.
 explanation_wrong.en: The water became water vapour we cannot see.
 explanation_wrong.vi: Nước đã thành hơi nước, không nhìn thấy được.
 feedback_true.en: The water is not gone. It went into the air.
 feedback_true.vi: Nước không mất đi. Nước đã bay vào không khí.
+> dựa trên bài `nuoc-bay-hoi` ô Vẫn còn đó (câu chính "The water is still there, a gas we cannot see. We call it water vapour.") và ô Bay hơi. SK-152: gợi ý cũ "Think of a gas we cannot see" lộ đáp án (K4, K12), đổi sang hỏi nước đi đâu (trục bài 5); chữ cùng nghĩa, `version` giữ. Lần đầu "hơi nước" của bài này ở `explanation_correct` đi kèm "we cannot see".
 > Ôn ý chính một và ba bài 5, hỏi lại quan niệm `evaporated_water_is_gone` (giãn cách một bài sau câu q6 bài 5); không gắn `misconception:` (Khởi động không tính). Câu đáp án Sai; `explanation_correct` đứng một mình được và là chỗ "hơi nước" xuất hiện lần đầu trong bài, nên đi kèm "không nhìn thấy được". Hình câu hỏi là hình ô Nhanh hơn và câu q6 bài 5 (vũng nước gần cạn), không phải bằng chứng.
 
 ### w2
@@ -89,6 +92,7 @@ explanation_wrong.en: Water vapour is a gas. It spreads out like air.
 explanation_wrong.vi: Hơi nước là chất khí. Nó lan ra như không khí.
 feedback_true.en: A liquid can be poured. Water vapour spreads through air.
 feedback_true.vi: Chất lỏng rót được. Hơi nước lan ra trong không khí.
+> dựa trên bài `the-ran-long-va-khi` (ví dụ ba ô Chất khí: "water vapour is water as a gas" ở bản hiện tại; bài 01 đang do G viết lại, nếu G bỏ ý này thì đổi `recall_from` sang bài 05) và bài `nuoc-bay-hoi` ô Vẫn còn đó ("a gas we cannot see").
 > Câu đáp án Sai (cân bảng Đúng/Sai bài 5 tới 7); `explanation_correct` đứng một mình được. Ôn ý chính ba bài 1 (SK-067 mục B: "chất khí lan ra đầy chỗ chứa, thường không nhìn thấy: không khí, hơi nước"). Tên VI "vật rắn, chất lỏng, chất khí" theo `_topic.md` mục Tên gọi. Hình là trời trong của bài 2 (`_topic.md` mục "Hình dùng chung"; không khí có hơi nước mà không thấy gì), không có làn trắng.
 
 ### w3
@@ -104,30 +108,33 @@ image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai
 image.alt.en: White and grey clouds over the fields
 image.alt.vi: Mây trắng và mây xám trên cánh đồng
 answer: true
-hint.en: Think of the fog on a cold window.
-hint.vi: Em nghĩ tới lớp mờ trên cửa kính lạnh nhé.
-explanation_correct.en: Yes! Today we find out where those drops come from.
-explanation_correct.vi: Đúng rồi! Hôm nay mình tìm hiểu những giọt nước ấy từ đâu ra.
+hint.en: Look at the clouds in the picture.
+hint.vi: Em nhìn những đám mây trong hình nhé.
+explanation_correct.en: Yes! Many tiny drops make a cloud.
+explanation_correct.vi: Đúng rồi! Rất nhiều giọt nước nhỏ làm nên một đám mây.
 explanation_wrong.en: Clouds are made of tiny drops of water.
 explanation_wrong.vi: Mây gồm rất nhiều giọt nước nhỏ li ti.
 feedback_false.en: Clouds are tiny water drops, not smoke or cotton.
 feedback_false.vi: Mây là giọt nước li ti, không phải khói hay bông.
-> Câu đúng chữ ý chính ba *Nắng, mưa, gió, mây*. Gợi ý trỏ ví dụ ba ô `explore_cloudy` của bài đó ("like the fog on cold glass"). `feedback_false` nhắc hai lựa chọn sai của câu q2 bài đó (khói, bông). Mốc rất xa: bốn mươi bài.
+> dựa trên bài `thoi-tiet-va-thien-tai/nang-mua-gio-may` ô Mây (câu chính "Clouds are made of tiny drops of water.", soát 09/12 còn đúng chữ). SK-152: bỏ chữ "fog" khỏi gợi ý (fog là từ K14 của bài này, chưa dạy); `explanation_correct` nói vì sao (nhiều giọt nhỏ làm nên mây) thay câu nối. Chữ cùng nghĩa, `version` giữ.
+> Câu đúng chữ ý chính ba *Nắng, mưa, gió, mây*. `feedback_false` nhắc hai lựa chọn sai của câu q2 bài đó (khói, bông). Mốc rất xa: bốn mươi bài.
 
 ## Học
 
+> Câu hỏi trục: Where do dew and clouds come from? · Sương và mây từ đâu mà có?
+> SK-152 (09/12): ô Bay vào không khí hỏi (ví dụ ba, EN và VI đều là câu hỏi); ô Ngưng tụ (**ô cuối**) trả lời: hơi nước gặp chỗ lạnh thì thành giọt nước. **Đổi thứ tự ô:** Bay vào không khí · Sương · Mây và sương mù · Ngưng tụ (từ cụ thể tới chung; ý chính cùng đổi thứ tự: sương, mây và sương mù, ngưng tụ). Ghép ý chính đổi thành ô 2, 3, 4.
 > Bốn ô: ô đầu nhắc lại, ba ô ứng với ba ý chính:
-> - Vào không khí: nhắc lại bài 5 một câu (câu chính); ví dụ một tới ba nhắc *Thời tiết và thiên tai* bài 1, *Hô hấp* bài 1, Explorer #5 bài 3, mỗi ý một ví dụ; ví dụ bốn là câu hỏi dẫn vào bài.
-> - Ngưng tụ (ý chính một): ảnh con vật thở ra làn trắng buổi sáng lạnh (tự nhiên); cốc nước đá, gương là đồ vật, chỉ ở ví dụ. Ví dụ bốn nói đúng Quyết định 5: làn trắng là giọt nước nhỏ, không phải hơi nước.
-> - Sương (ý chính hai): ví dụ ba sửa quan niệm Oak lesson 12 "sương là nước từ trong lá thoát ra"; ví dụ bốn nối bài 5 (sương bay hơi khi nắng lên).
-> - Mây và sương mù (ý chính ba): ví dụ một "sương mù là mây sát mặt đất"; ví dụ bốn là câu duy nhất về mưa (nhắc #5 bài 1), không nối mưa xuống sông, ra biển, bay hơi.
+> - Bay vào không khí: nhắc lại bài 5 một câu (câu chính); ví dụ một, hai nhắc *Thời tiết và thiên tai* bài 1, *Hô hấp* bài 1, mỗi ý một ví dụ; ví dụ ba là câu hỏi dẫn vào bài. Bỏ ví dụ "winter mornings can be foggy" (Explorer #5; `fog` là từ K14 của bài này, chưa dạy ở ô đầu).
+> - Sương (ý chính một): tả "giọt nước đọng trên lá" rồi gọi tên; ví dụ hai sửa quan niệm Oak lesson 12 "sương là nước từ trong lá thoát ra"; ví dụ ba nối bài 5 (sương bay hơi khi nắng lên; nền cho q4).
+> - Mây và sương mù (ý chính hai): ví dụ một "sương mù là mây sát mặt đất"; ví dụ ba Việt Nam đứng cạnh An-pơ, An-đét. Bỏ ví dụ mưa (K15; ý mưa là bài của *Sông hồ*).
+> - Ngưng tụ (ý chính ba, ô cuối): tả "gặp chỗ lạnh thì thành giọt nước" rồi gọi tên; ví dụ một hơi thở ngày lạnh (tự nhiên), ví dụ hai cốc nước đá (so sánh đời thường, đồ vật; chữ K10 của q6), ví dụ ba gương, kính lạnh.
 > App 0.1.0 chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên; bài chỉ có một khối mỗi loại.
-> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay): ý một ghép ô Condensing (condens, water, vapour, meet, something, cold, turn, drop, say = chín); ý hai ghép ô Dew (early, morning, dew, form, leav, web = sáu); ý ba ghép ô Clouds and fog (cloud, fog, tiny, droplet, mad, water, vapour = bảy). Ô Into the air chung với ý một và ý ba hai từ (water, vapour), ô của mỗi ý nhiều điểm hơn, xếp trước. Ý hai không chung từ nào với ô khác.
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay): ý một ghép ô Dew (early, morning, drop, form, leav, web, call, dew = tám; own 0 với ô Into the air); ý hai ghép ô Clouds and fog (cloud, fog, mad, tiny, drop, water = sáu; own 1: drop với ô Dew); ý ba ghép ô Condensing (water, vapour, meet, something, cold, turn, drop, say, condens = chín; own 2: water, drop với ô Clouds and fog). Ô Into the air chung với ý hai một từ (water) và ý ba hai từ (water, vapour), ô của mỗi ý nhiều điểm hơn, xếp trước.
 
 ### explore
 id: 9d022f1e-2a3c-4a84-b118-6a6ea3ddd273
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -143,60 +150,36 @@ image.alt.en: A small puddle with a dark wet ring around it
 image.alt.vi: Vũng nước nhỏ, quanh mép còn vệt ướt sẫm màu
 examples.1.en: clouds are made of tiny drops
 examples.1.vi: mây gồm những giọt nước li ti
-examples.2.en: breathe on cold glass, and it fogs up
+examples.2.en: breathe on cold glass, and it goes blurry
 examples.2.vi: hà hơi vào kính lạnh, kính bị mờ
-examples.3.en: winter mornings can be foggy
-examples.3.vi: sáng mùa đông có khi có sương mù
-examples.4.en: how does vapour turn back into drops?
-examples.4.vi: hơi nước trở lại thành giọt nước thế nào?
-> Ví dụ hai nhắc câu q5 *Hô hấp* bài 1 và câu w2 *Nắng, mưa, gió, mây*; ví dụ ba nhắc Explorer #5 bài 3 (`winter_means_snow`: mùa đông ở nhiều nơi không có tuyết, có sương mù).
-
-#### group explore_condense
-label.en: Condensing
-label.vi: Ngưng tụ
-color: gi_dong
-sentence.en: Water vapour meets something cold and turns into drops. We say it condenses.
-sentence.vi: Hơi nước gặp chỗ lạnh thì thành giọt nước. Ta gọi đó là ngưng tụ.
-image.brief: [ảnh] Một con bò rừng bison đứng ngoài trời vào sáng sớm giá lạnh ở Yellowstone, thở ra một làn trắng từ mũi, nhìn nghiêng (designer đã chọn `Bison breath on a cool morning (33792426748).jpg`, phạm vi công cộng; nửa dưới ảnh có mặt đường, cắt bớt nếu được); không người, xe, chữ. Câu q3 (lựa chọn `q3_breath`) và từ `mist` dùng lại. Ảnh chụp, khác hình vẽ con trâu `explore_breath_out` của *Hô hấp* bài 1 (câu q3 toàn ảnh chụp). Từ khoá tìm ảnh (EN): bison breath cold morning
-image.alt.en: A bison breathing out white mist on a cold morning
-image.alt.vi: Con bò rừng thở ra làn sương trắng vào buổi sáng lạnh
-examples.1.en: warm breath meets cold air and makes white mist
-examples.1.vi: hơi thở ấm gặp không khí lạnh thành làn sương trắng
-examples.2.en: a glass of ice water gets wet outside
-examples.2.vi: cốc nước đá đọng nước ở mặt ngoài
-examples.3.en: a cold mirror or window fogs up
-examples.3.vi: gương hay cửa kính lạnh bị mờ
-examples.4.en: the white mist is tiny drops, not water vapour
-examples.4.vi: làn sương trắng là giọt nước nhỏ, không phải hơi nước
-> Ví dụ bốn nói đúng Quyết định 5. VI dùng "làn sương trắng" như *Hô hấp* bài 1 (không "làn khói", không "làn hơi", để khỏi lẫn với "hơi nước").
-> [CẦN KIỂM] Làn trắng khi thở ra trời lạnh là hơi nước trong hơi thở gặp không khí lạnh, ngưng tụ thành giọt nước rất nhỏ (NOAA SciJinks, mục "Why can you see your breath when it's cold?").
+examples.3.en: where do those drops come from?
+examples.3.vi: những giọt nước ấy từ đâu ra?
+> K15 (SK-152): ba ví dụ; bỏ "winter mornings can be foggy" (nhắc Explorer #5; `fog` là từ K14 của bài này). Ví dụ hai nhắc câu q5 *Hô hấp* bài 1 và câu w2 *Nắng, mưa, gió, mây*. Ví dụ ba là câu hỏi dẫn (K5); ô Ngưng tụ (ô cuối) trả lời.
 
 #### group explore_dew
 label.en: Dew
 label.vi: Sương
 color: cham
-sentence.en: In the early morning, dew forms on leaves and webs.
-sentence.vi: Sáng sớm, giọt sương đọng trên lá cây và mạng nhện.
+sentence.en: In the early morning, drops form on leaves and webs. We call them dew.
+sentence.vi: Sáng sớm, những giọt nước đọng trên lá cây và mạng nhện. Ta gọi đó là sương.
 image.brief: [ảnh] Một mạng nhện giăng giữa cành cây hay ngọn cỏ lúc sáng sớm, đọng đầy giọt sương tròn lấp lánh, nền xanh mờ; con nhện (nếu có) nhỏ, ở góc, không phải chủ thể; không người, chữ. Câu q1 (lựa chọn `q1_dew`) dùng lại. Từ khoá tìm ảnh (EN): dew drops spider web morning
 image.alt.en: Shiny drops on a spider web
 image.alt.vi: Những giọt nước lấp lánh trên mạng nhện
 examples.1.en: at night, leaves and grass get cool
 examples.1.vi: ban đêm, lá và cỏ mát lạnh đi
-examples.2.en: water vapour in the air condenses on them
-examples.2.vi: hơi nước trong không khí thành giọt nước đọng trên đó
-examples.3.en: dew comes from the air, not from inside leaves
-examples.3.vi: sương đến từ không khí, không phải từ trong lá
-examples.4.en: later, the sun evaporates the dew again
-examples.4.vi: lúc sau, nắng lên làm sương bay hơi
-> Ví dụ ba sửa quan niệm Oak lesson 12 ("sương là nước từ trong lá thoát ra"); bài 7 câu w1 hỏi lại. Ví dụ bốn là nền cho câu q4.
+examples.2.en: the drops come from the air, not from inside leaves
+examples.2.vi: những giọt nước đến từ không khí, không phải từ trong lá
+examples.3.en: when the sun comes up, dew evaporates again
+examples.3.vi: khi Mặt Trời lên, sương lại bay hơi
+> K3, K15 (SK-152): ba ví dụ (trước bốn); câu chính tả trước ("drops form on leaves and webs"), tên sau ("We call them dew"). Ví dụ hai sửa quan niệm Oak lesson 12 ("sương là nước từ trong lá thoát ra"; hỏi lại ở bài 7 câu w1 và `cold_glass_leaks`); bỏ "water vapour in the air condenses on them" (cơ chế nay nằm ở ô cuối Ngưng tụ, nơi "ngưng tụ" được gọi tên). Ví dụ ba là chữ K10 của q4 (sương bay hơi khi nắng lên).
 > [CẦN KIỂM] Sương đọng khi mặt lá, cỏ nguội đi vào ban đêm và hơi nước trong không khí sát đó ngưng tụ (National Weather Service, mục "Dew"). Một số cây có thể ứa giọt nước ở mép lá vào ban đêm (hiện tượng ứa nước), khác với sương; chữ cho trẻ không nói.
 
 #### group explore_fog
 label.en: Clouds and fog
 label.vi: Mây và sương mù
 color: nau_dat
-sentence.en: Clouds and fog are tiny droplets made from water vapour.
-sentence.vi: Mây và sương mù là vô số giọt nước nhỏ, sinh ra từ hơi nước.
+sentence.en: Clouds and fog are made of tiny drops of water.
+sentence.vi: Mây và sương mù gồm vô số giọt nước nhỏ.
 image.brief: [ảnh] Sương mù trắng dày phủ kín một thung lũng núi lúc sáng sớm, chụp từ trên cao nhìn xuống, đỉnh đồi và ngọn cây nhô lên khỏi biển sương; ưu tiên thung lũng ở dãy An-pơ hay dãy An-đét; không người, nhà, đường, cầu, chữ. Thẻ Chơi `arrange_fog` và hình câu q5 dùng lại; bài 7 câu q3 (lựa chọn `q3_fog`) dùng lại. Từ khoá tìm ảnh (EN): valley fog morning mountains
 image.alt.en: White fog filling a valley below hills
 image.alt.vi: Sương mù trắng phủ kín thung lũng dưới chân đồi
@@ -206,18 +189,34 @@ examples.2.en: fog fills valleys in the Alps and the Andes
 examples.2.vi: sương mù phủ thung lũng ở dãy An-pơ, dãy An-đét
 examples.3.en: winter mornings in northern Vietnam can be foggy
 examples.3.vi: sáng mùa đông ở miền Bắc Việt Nam hay có sương mù
-examples.4.en: when cloud drops grow big, they fall as rain
-examples.4.vi: giọt nước trong mây lớn lên thì rơi xuống thành mưa
-> Ví dụ ba (Việt Nam) đứng cạnh ví dụ hai (châu Âu, Nam Mỹ) (G5). Ví dụ bốn là câu duy nhất về mưa (SK-067 mục B luật 4), không nối thành vòng.
-> [CẦN KIỂM] Sương mù sáng mùa đông thường gặp ở miền Bắc Việt Nam; giọt nước trong mây va nhau, lớn dần, đủ nặng thì rơi thành mưa (mô tả đơn giản; NOAA SciJinks, mục "How do clouds form?").
+> K3, K8, K15 (SK-152): câu chính tả trước ("made of tiny drops of water"), không còn "droplets", "made from water vapour" (cơ chế ở ô cuối). Hai ví dụ cộng một ví dụ Việt Nam (ví dụ ba, đứng cạnh An-pơ, An-đét, G5; không tính K15); bỏ ví dụ "when cloud drops grow big, they fall as rain" (K15; mưa để *Sông hồ* bài 6, `_topic.md` Ranh giới cho phép bỏ).
+> [CẦN KIỂM] Sương mù sáng mùa đông thường gặp ở miền Bắc Việt Nam; sương mù là mây sát mặt đất (cùng nguồn Met Office đã ghi ở Ý chính).
+
+#### group explore_condense
+label.en: Condensing
+label.vi: Ngưng tụ
+color: gi_dong
+sentence.en: Water vapour meets something cold and turns into drops. We say it condenses.
+sentence.vi: Hơi nước gặp chỗ lạnh thì thành giọt nước. Ta nói hơi nước ngưng tụ.
+image.brief: [ảnh] Một con bò rừng bison đứng ngoài trời vào sáng sớm giá lạnh ở Yellowstone, thở ra một làn trắng từ mũi, nhìn nghiêng (designer đã chọn `Bison breath on a cool morning (33792426748).jpg`, phạm vi công cộng; nửa dưới ảnh có mặt đường, cắt bớt nếu được); không người, xe, chữ. Câu q3 (lựa chọn `q3_breath`) dùng lại. Ảnh chụp, khác hình vẽ con trâu `explore_breath_out` của *Hô hấp* bài 1 (câu q3 toàn ảnh chụp). Từ khoá tìm ảnh (EN): bison breath cold morning
+image.alt.en: A bison with white breath on a cold morning
+image.alt.vi: Con bò rừng có hơi thở trắng vào buổi sáng lạnh
+examples.1.en: on cold days, your breath makes tiny white drops
+examples.1.vi: ngày lạnh, hơi thở của em thành những giọt nước nhỏ màu trắng
+examples.2.en: a cold glass gets wet outside, from the air
+examples.2.vi: cốc lạnh đọng nước ở mặt ngoài, nước ấy đến từ không khí
+examples.3.en: a cold mirror or window goes blurry
+examples.3.vi: gương hay cửa kính lạnh bị mờ đi
+> **Ô cuối, trả lời trục** (K5): hơi nước gặp chỗ lạnh thì thành giọt nước, nên có sương và mây. K3, K4, K15 (SK-152): tả trước ("meets something cold and turns into drops"), tên sau ("We say it condenses"); so sánh đời thường là cốc nước lạnh đọng nước ngoài (bé tự thấy, ví dụ hai; chữ K10 của q6 "from the air, not through the glass"). Ba ví dụ (bỏ "the white mist is tiny drops, not water vapour": ý đã gộp vào ví dụ một, `mist` bỏ khỏi chữ bé đọc, K14). Quyết định 5 giữ: làn trắng là giọt nước nhỏ, không phải hơi nước. VI dùng "hơi thở" và "giọt nước nhỏ màu trắng", không "làn khói", không "làn hơi".
+> [CẦN KIỂM] Làn trắng khi thở ra trời lạnh là hơi nước trong hơi thở gặp không khí lạnh, ngưng tụ thành giọt nước rất nhỏ (NOAA SciJinks, mục "Why can you see your breath when it's cold?"). So sánh mới: cốc lạnh đọng nước ở mặt ngoài là nước từ không khí, không thấm qua cốc (đúng; ví dụ kinh điển).
 
 ### new_words
 id: 9dac4e6e-29d2-4705-8f36-5f44e3e186af
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ mới
-term_keys: condense, dew, droplet
+term_keys: condense, dew, fog, cloud
 
 ## Chơi
 
@@ -271,7 +270,7 @@ label.en: Cloud
 label.vi: Đám mây
 feedback.en: Look where it floats. Is it near the ground?
 feedback.vi: Em xem nó trôi ở đâu. Có sát mặt đất không?
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (cắt vuông 1:1, đám mây ở giữa khung, chỉ thấy trời). Từ khoá tìm ảnh (EN): cloud white blue sky
+image.brief: [ảnh] Một đám mây trắng cumulus dày giữa nền trời xanh, cắt vuông 1:1, đám mây ở giữa khung, chỉ thấy trời; không người, chim, máy bay, đường chân trời, chữ. Ảnh Commons "Cumulus congestus clouds" CC0 (designer 09/12). Từ khoá tìm ảnh (EN): cumulus cloud white blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
 
@@ -299,15 +298,16 @@ dok: 1
 prompt.en: What forms on cool leaves early in the morning?
 prompt.vi: Sáng sớm, thứ gì đọng trên lá cây mát lạnh?
 image.brief: Dùng lại hình `explore_sunrise` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): misty sunrise rice field; sunrise fog farmland; dawn mist countryside
-image.alt.en: A pink sky over misty fields
-image.alt.vi: Trời hồng trên cánh đồng sương
+image.alt.en: A pink sky over fields at dawn
+image.alt.vi: Trời hồng trên cánh đồng lúc bình minh
 hint.en: Think what cool air does to water vapour.
 hint.vi: Em nghĩ xem không khí mát làm gì với hơi nước nhé.
 explanation_correct.en: Yes! Dew forms when water vapour meets cool leaves.
 explanation_correct.vi: Đúng rồi! Sương đọng lại khi hơi nước gặp lá mát.
 explanation_wrong.en: The answer is dew, made from water vapour.
 explanation_wrong.vi: Đáp án là sương, sinh ra từ hơi nước.
-> DOK 1: nhớ lại ý chính hai. Ba ảnh chụp, đều đã gặp (sương trên mạng nhện ở ô Học bài này; cát ở *Đại dương* bài 6; tinh thể muối ở *Đại dương* bài 2). Hình câu hỏi là bình minh trên đồng (tình huống "sáng sớm"), không phải lựa chọn nào, không thấy giọt sương.
+> dựa trên ô Sương (câu chính "drops form on leaves and webs. We call them dew", ví dụ một "leaves and grass get cool") và ô Ngưng tụ (câu chính "meets something cold"). Chữ không đổi, `version` giữ.
+> DOK 1: nhớ lại ý chính một (sương). Ba ảnh chụp, đều đã gặp (sương trên mạng nhện ở ô Học bài này; cát ở *Đại dương* bài 6; tinh thể muối ở *Đại dương* bài 2). Hình câu hỏi là bình minh trên đồng (tình huống "sáng sớm"), không phải lựa chọn nào, không thấy giọt sương.
 
 #### option q1_sand
 correct: false
@@ -352,10 +352,11 @@ sentence.vi: Trên cốc lạnh, hơi nước có thể {1} thành giọt nướ
 answers: q2_condense
 hint.en: Think of breath on a cold window.
 hint.vi: Em nghĩ tới hơi thở trên cửa kính lạnh nhé.
-explanation_correct.en: Cold glass turns water vapour from the air into drops.
-explanation_correct.vi: Cốc lạnh làm hơi nước trong không khí thành giọt nước.
-explanation_wrong.en: Water vapour can condense into drops on cold glass.
-explanation_wrong.vi: Hơi nước có thể ngưng tụ thành giọt nước trên cốc lạnh.
+explanation_correct.en: The glass is cold, so vapour turns into drops.
+explanation_correct.vi: Cốc lạnh, nên hơi nước thành giọt nước.
+explanation_wrong.en: Cold turns water vapour into drops. We say it condenses.
+explanation_wrong.vi: Lạnh làm hơi nước thành giọt nước. Ta nói hơi nước ngưng tụ.
+> dựa trên ô Ngưng tụ (câu chính; ví dụ hai "a cold glass gets wet outside", ví dụ ba "a cold mirror or window goes blurry"). K13 (SK-152): hai giải thích có "so" hay "turns … into"; `explanation_wrong` không chép câu hỏi. Chữ cùng nghĩa, `version` giữ.
 > Câu Từ mới (SK-047): ô trống là từ core `condense`. Câu không chứa gốc "condens". Ba thẻ cùng là động từ nguyên mẫu, cùng là đổi dạng của nước (ngưng tụ, bay hơi, tan), ôn lại bài 3 và bài 5. Ba thẻ là ảnh chụp; hình câu hỏi là ảnh chụp cốc nước đá (tình huống), khác ảnh thẻ `q2_condense`.
 
 #### bank q2_evaporate
@@ -397,10 +398,11 @@ image.alt.en: A calm lake with trees
 image.alt.vi: Hồ nước có hàng cây
 hint.en: Think what water vapour makes when it meets cold.
 hint.vi: Em nghĩ xem hơi nước gặp lạnh thì tạo ra gì nhé.
-explanation_correct.en: Clouds and white breath are both tiny water drops.
-explanation_correct.vi: Mây và làn hơi thở trắng đều là giọt nước nhỏ.
+explanation_correct.en: Both are tiny drops made when vapour meets cold.
+explanation_correct.vi: Cả hai là giọt nước nhỏ, tạo ra khi hơi nước gặp lạnh.
 explanation_wrong.en: Clouds and white breath are tiny floating drops.
-explanation_wrong.vi: Mây và làn hơi thở trắng là những giọt nước nhỏ lơ lửng.
+explanation_wrong.vi: Mây và hơi thở trắng là những giọt nước nhỏ lơ lửng.
+> dựa trên ô Mây và sương mù (câu chính "made of tiny drops of water") và ô Ngưng tụ ví dụ một ("your breath makes tiny white drops"). K10, K13 (SK-152): nhãn "white breath" đúng chữ ví dụ một ô Ngưng tụ; `explanation_correct` nói vì sao (gặp lạnh). Chữ cùng nghĩa, `version` giữ.
 > DOK 2: phân loại bốn ảnh theo ý chính một và ba: giọt nước lơ lửng (mây, làn hơi thở trắng), khác băng (tuyết) và nước chảy trên mặt đất (sông). **Hai đáp án đúng**, trông khác hẳn nhau (bầu trời mây trên đồng; con bò rừng thở ra làn trắng). `alt` hai đáp án đúng không chung chữ gọi tên đáp án ("drop", "droplet"). Bốn ảnh chụp.
 > [CẦN KIỂM] Tuyết là tinh thể băng (feedback của `q3_snow`).
 
@@ -408,9 +410,9 @@ explanation_wrong.vi: Mây và làn hơi thở trắng là những giọt nướ
 correct: true
 label.en: clouds
 label.vi: mây
-image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
-image.alt.en: White and grey clouds over the fields
-image.alt.vi: Mây trắng và mây xám trên cánh đồng
+image.brief: Dùng lại hình `q1_white` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set` (cắt 4:5). Từ khoá tìm ảnh (EN): small white fluffy clouds blue sky
+image.alt.en: Small white clouds in a blue sky
+image.alt.vi: Mấy đám mây trắng nhỏ trên trời xanh
 
 #### option q3_snow
 correct: false
@@ -427,8 +429,8 @@ correct: true
 label.en: white breath
 label.vi: hơi thở trắng
 image.brief: Dùng lại hình `explore_condense`. Từ khoá tìm ảnh (EN): bison breath cold morning
-image.alt.en: A bison breathing out white mist on a cold morning
-image.alt.vi: Con bò rừng thở ra làn sương trắng vào buổi sáng lạnh
+image.alt.en: A bison with white breath on a cold morning
+image.alt.vi: Con bò rừng có hơi thở trắng vào buổi sáng lạnh
 
 #### option q3_river
 correct: false
@@ -457,7 +459,8 @@ explanation_correct.en: Yes! As the sun warms the web, dew evaporates.
 explanation_correct.vi: Đúng rồi! Nắng sưởi ấm mạng nhện, sương bay hơi dần.
 explanation_wrong.en: Lots of dew at dawn, less later, none at noon.
 explanation_wrong.vi: Sáng sớm nhiều sương, lúc sau ít hơn, buổi trưa hết sương.
-> DOK 2: xếp ba khung theo ý chính hai và bài 5 (sương bay hơi khi nắng lên). Chuỗi ba khung giấy cắt cùng mạng nhện, cùng hai cành (luật ảnh 5, SK-067 mục E); chỉ đổi số giọt sương và chỗ Mặt Trời, nên chỉ có một thứ tự đúng (không vòng lại). Thẻ dọc khoảng 0,72:1, vẽ riêng từng thẻ, không `same_as`. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+> dựa trên ô Sương (ví dụ một "leaves and grass get cool"; ví dụ ba "when the sun comes up, dew evaporates again"). Chữ giải thích đúng ví dụ ba (K10); `version` giữ.
+> DOK 2: xếp ba khung theo ý chính một và bài 5 (sương bay hơi khi nắng lên). Chuỗi ba khung giấy cắt cùng mạng nhện, cùng hai cành (luật ảnh 5, SK-067 mục E); chỉ đổi số giọt sương và chỗ Mặt Trời, nên chỉ có một thứ tự đúng (không vòng lại). Thẻ dọc khoảng 0,72:1, vẽ riêng từng thẻ, không `same_as`. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 > Hình không vẽ làn trắng bốc lên từ mạng nhện (Quyết định 5: hơi nước không nhìn thấy).
 
 #### item q4_noon
@@ -500,7 +503,8 @@ explanation_wrong.en: Fog and clouds are both tiny water drops.
 explanation_wrong.vi: Sương mù và mây đều là giọt nước nhỏ.
 feedback_false.en: Fog is a cloud close to the ground.
 feedback_false.vi: Sương mù là đám mây sát mặt đất.
-> DOK 2: so sánh hai thứ ở hai chỗ khác nhau (trên cao, sát đất) theo ý chính ba và ví dụ một ô Mây và sương mù. Câu Đúng. Gợi ý trỏ một cảnh (leo núi vào mây), không trỏ tên ô.
+> dựa trên ô Mây và sương mù (câu chính "made of tiny drops of water"; ví dụ một "fog is a cloud close to the ground"). Chữ không đổi, `version` giữ.
+> DOK 2: so sánh hai thứ ở hai chỗ khác nhau (trên cao, sát đất) theo ý chính hai và ví dụ một ô Mây và sương mù. Câu Đúng. Gợi ý trỏ một cảnh (leo núi vào mây), không trỏ tên ô.
 
 ### q6
 id: 5c3d5146-d9ee-457a-9a32-4702a47dafee
@@ -529,8 +533,9 @@ explanation_correct.en: Invisible water vapour forms drops on the cold glass.
 explanation_correct.vi: Hơi nước không nhìn thấy trong không khí gặp cốc lạnh thành giọt nước.
 explanation_wrong.en: Water vapour in the air condensed on the cold glass.
 explanation_wrong.vi: Hơi nước trong không khí đã ngưng tụ trên cốc lạnh.
-feedback_false.en: Glass has no holes. Water inside cannot get out.
-feedback_false.vi: Cốc không có lỗ. Nước bên trong không ra ngoài được.
+feedback_false.en: Glass has no holes. The drops came from the air.
+feedback_false.vi: Cốc không có lỗ. Giọt nước đến từ không khí.
+> dựa trên ô Ngưng tụ ví dụ hai ("a cold glass gets wet outside, from the air") và câu chính ("Water vapour meets something cold and turns into drops"); `explanation_correct` đúng chữ `correction` (nói "invisible", từ core bài 2 đã học, kèm "water vapour" đã giới thiệu ở bài 5 và Khởi động w1). Chữ không đổi, `version` giữ.
 > **Na nói đúng** (đáp án Đúng). Câu gắn `misconception: cold_glass_leaks` (SK-067 mục B bài 6): bé còn giữ ý "nước bên trong rỉ ra" sẽ chọn "Na chưa đúng" và nhận `feedback_false`. Như *Đại dương* bài 7 (`tide_pool_animals_are_stuck`).
 > DOK 3: đánh giá một lời giải thích bằng bằng chứng mới. Gợi ý đưa bằng chứng bé chưa gặp trong ô Học: cốc rỗng lấy từ tủ lạnh cũng đọng nước ở ngoài, vậy nước không thể từ trong cốc ra. Gợi ý không nói phán quyết.
 > `explanation_correct` đúng chữ `correction` của `cold_glass_leaks` ở `_topic.md`, đứng một mình được. Lời Na mười từ EN. Cả màn khoảng hai mươi hai từ EN.
@@ -561,16 +566,17 @@ image.alt.en: Dew drops on blades of grass
 image.alt.vi: Giọt sương đọng trên những ngọn cỏ
 > `term.vi` có dấu phẩy: nhờ nghe thử giọng VI.
 
-### droplet
-id: 11098fa6-ec69-4589-b1c8-4b7d3b1f670d
+### cloud
+id: a022933c-9862-41ec-a9c9-33ebb36edeab
 tier: core
-term.en: droplet
-term.vi: giọt nước nhỏ
-example.en: A cloud is made of many tiny droplets.
+term.en: cloud
+term.vi: đám mây
+example.en: A cloud is made of many tiny drops.
 example.vi: Đám mây gồm rất nhiều giọt nước nhỏ.
 image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
 image.alt.en: White and grey clouds over the fields
 image.alt.vi: Mây trắng và mây xám trên cánh đồng
+> SK-152 (09/12): thay khối `droplet` (id `11098fa6-ec69-4589-b1c8-4b7d3b1f670d` bỏ, K14: nói "tiny drops" bằng lời thường). `cloud` đã học ở *Thời tiết và thiên tai* bài 1 nên máy không đếm; thêm để đủ bốn khối từ vựng. Khối mới `id:` trống.
 
 ### fog
 id: d1768f47-1225-4a8f-8cca-f5943b11d3c8
@@ -583,16 +589,7 @@ image.brief: [ảnh] Sương mù dày trôi vào một bờ biển đá, che m�
 image.alt.en: Thick fog over a rocky coast
 image.alt.vi: Sương mù dày trên bờ biển đá
 
-### mist
-id: 2a3e9acb-d47f-4233-8b34-7b719fca5e5c
-tier: extra
-term.en: mist
-term.vi: làn sương
-example.en: Your breath makes white mist on cold days.
-example.vi: Ngày lạnh, hơi thở của em thành làn sương trắng.
-image.brief: Dùng lại hình `explore_condense`. Từ khoá tìm ảnh (EN): bison breath cold morning
-image.alt.en: A bison breathing out white mist on a cold morning
-image.alt.vi: Con bò rừng thở ra làn sương trắng vào buổi sáng lạnh
+> SK-152 (09/12): bỏ khối `mist` (id `2a3e9acb-d47f-4233-8b34-7b719fca5e5c`; K14, chữ "white breath" thay "white mist"). Số khối từ vựng: condense, dew, droplet→cloud, fog = 4.
 
 ## Thưởng
 
@@ -618,14 +615,15 @@ image.alt.vi: Những giọt sương tròn lấp lánh chụp gần
 - **Ảnh mới cần tìm (bảy):** ô Học `explore_condense` (bò rừng bison thở ra làn trắng sáng giá lạnh, designer đã chọn), `explore_dew` (sương trên mạng nhện), `explore_fog` (sương mù thung lũng, nhìn từ trên cao); thẻ Chơi `tray_dew_grass` (sương trên ngọn cỏ); từ `fog` (sương mù bờ biển đá, không cầu; gốc trước là món kệ `tray_sea_fog`, SK-117 lô 2); thẻ từ `q2_condense` (cốc nước đá đọng giọt ngoài, không nhãn hiệu); thẻ thưởng `dewdrops_card` (giọt sương trên lá, macro). Ảnh `tray_peak_cloud` (dãy Ergaki) chuyển gốc sang thẻ Chơi bài 7 (cùng khoá).
 - **Dùng lại trong chủ đề:** bài 5 `explore_evaporate` (ô đầu, thẻ `q2_evaporate`), `explore_faster` (câu w1); bài 3 `explore_melt` (thẻ `q2_melt`); bài 2 `explore_sky` (câu w2). Key bài 2, 3 theo `_topic.md` mục "Hình dùng chung".
 - **Dùng lại từ chủ đề khác:** *Nắng, mưa, gió, mây* `explore_cloudy`; *Bầu trời ngày và đêm* (Explorer) `explore_sunrise`; *Đại dương* bài 6 `w1_sand`; *Ánh sáng, bóng và cầu vồng* bài 1 `q2_salty`; *Núi lửa* `q1_ice`; *Đất và nước trên Trái Đất* `tray_lake`, `tray_river`, `q2_cloud` (thẻ Chơi `arrange_cloud`, cắt vuông); *Trái Đất quay quanh Mặt Trời* `q4_winter` (trước SK-117 lô 3 là `tray_snow`). SK-117 lô 2 bỏ món `tray_stream`, `tray_waterfall` (không còn dùng `q3_waterfall` của *Đại dương* bài 3 ở bài này).
-- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_dew` (ô Học, lựa chọn `q1_dew`); `explore_fog` (ô Học, thẻ Chơi `arrange_fog`, hình câu q5); `explore_condense` (ô Học, lựa chọn `q3_breath`, từ `mist`); `q2_condense` (thẻ q2, từ `condense`; designer vòng 2 đổi sang `Cold water (1733066814).jpg`, hình câu q6 giữ ảnh cũ `川越 水` làm ảnh riêng); `explore_cloudy` của #5 (câu w3, lựa chọn `q3_cloud`, từ `droplet`); `tray_dew_grass` (thẻ Chơi, từ `dew`); ảnh sương mù bờ biển (từ `fog`, một chỗ). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác; không thẻ Chơi nào là lựa chọn hay thẻ Quiz.
+- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_dew` (ô Học, lựa chọn `q1_dew`); `explore_fog` (ô Học, thẻ Chơi `arrange_fog`, hình câu q5); `explore_condense` (ô Học, lựa chọn `q3_breath`, từ `mist`); `q2_condense` (thẻ q2, từ `condense`; designer vòng 2 đổi sang `Cold water (1733066814).jpg`, hình câu q6 giữ ảnh cũ `川越 水` làm ảnh riêng); `explore_cloudy` của #5 (câu w3, từ `cloud`; lựa chọn `q3_cloud` từ vòng 2 SK-152 dùng `q1_white` của *Giông, sấm và sét*); `tray_dew_grass` (thẻ Chơi, từ `dew`); ảnh sương mù bờ biển (từ `fog`, một chỗ). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác; không thẻ Chơi nào là lựa chọn hay thẻ Quiz.
 - **Không dùng:** nồi, ấm, bếp, làn trắng trên nồi (bài không có ô "Cùng người lớn"); đồ uống có nhãn hiệu; ảnh cầu Cổng Vàng hay công trình nổi tiếng trong sương mù; bản đồ, ảnh vệ tinh.
 - **Màu:** Học: Vào không khí `vang_hoe`, Ngưng tụ `gi_dong`, Sương `cham`, Mây và sương mù `nau_dat`. Chơi: bảng `stack` không màu nhóm; màu ba tầng nằm ở nền.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: condense, dew, droplet).
+  - Học: `explore_groups` (`explore`, bốn nhóm, **`version` 2**; SK-152 đổi thứ tự ô: Bay vào không khí · Sương · Mây và sương mù · Ngưng tụ; thứ tự ý chính đổi theo: sương, mây và sương mù, ngưng tụ; **ghép ý chính đổi thành ô 2, 3, 4**, ios-dev sửa `QuizWaveOneTests` ~723–729 và `KeyPointPicturesTests`), `word_list` (`new_words`, **`version` 2**, bốn từ: condense, dew, fog, cloud; **bỏ** `droplet`, `mist`; thêm `cloud` với `id:` trống).
+  - SK-152: `alt` "waterhole" → "pond" ở hình câu w1 (dùng lại ảnh bài 5); `alt` "white mist" → "white breath" ở ô Ngưng tụ và lựa chọn `q3_breath` (ảnh giữ).
   - Chơi: `arrange_board` (`arrange`, `layout: stack`, `id:` trống, SK-117 lô 2): ba tầng có nhãn, có `background_image`, không ô mốc, ba thẻ có `feedback`. `id` khay cũ `fa314c9e-ae92-4549-80ee-1652294b3621` thôi dùng.
   - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: nuoc-doi-dang/nuoc-bay-hoi`; w2 Sai, `recall_from.lesson: nuoc-doi-dang/the-ran-long-va-khi`; w3 Đúng, `recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK 1.
   - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 **Đúng**, `speaker: na`, `misconception: cold_glass_leaks`). Năm format. DOK 1, 1, 2, 2, 2, 3.

@@ -33,6 +33,8 @@ vi: Em xếp được các thứ quanh em thành vật rắn, chất lỏng và 
 3.vi: Chất khí lan ra đầy mọi chỗ trống. Không khí là chất khí mà ta không nhìn thấy.
 > Ba ý của SK-067 bài 1, sửa chữ, không đổi ý. Đi từ thứ cầm được (hòn cuội), tới thứ chảy được (nước suối), tới thứ không nhìn thấy (không khí). Câu dài nhất mười từ EN.
 > [CẦN KIỂM] Mật ong là chất lỏng sệt (chảy chậm nhưng vẫn chảy, có hình dạng của vật chứa); xếp mật ong vào chất lỏng là cách sách khoa học tiểu học hay dùng (SK-067 mục B bài 1).
+> K1–K16 (SK-152, 09/12): trước trượt K3 (ví dụ "water vapour is a gas you cannot see" nêu tên trước phần tả), K4 (ý "chất khí lan đầy chỗ trống" không có so sánh), K5 (không có câu hỏi trục; ô cuối chưa trả lời câu nào), K13 (w2, q1–q5: giải thích chép câu chính hoặc không có lý do), K15 (ô Chất lỏng, Chất khí, Ba dạng của nước mỗi ô bốn ví dụ); sau: 0 trượt (đếm tay). K14 tay = 1 (water vapour; `container` là từ thường nếu máy đếm thì 2; solid, liquid đã học ở *Xuống tới lõi Trái Đất*, gas ở *Mặt Trời là ngôi sao*, lava ở *Núi lửa*, bubble ở *Đá nào thấm nước*, comet ở *Sao chổi*). Ý chính giữ chữ: K8 đạt (tả trước, tên sau; solid, liquid, gas không phải từ mới).
+> Soát K3, K5, K8, K10, K13 đạt: K3 (ô Chất khí nói "chất khí mắt không nhìn thấy" ở ví dụ 3, ô Ba dạng của nước gọi tên "water vapour" sau đó); K5 (trục "Is water a solid, a liquid or a gas?", ô Quanh ta hỏi ở ví dụ 3, ô Ba dạng của nước là ô cuối trả lời); K8 (ba ý chính tả trước, tên sau); K10 (mỗi câu có dòng "dựa trên ô"; mọi chữ đáp án có trong ô); K13 (mọi `explanation_*` q1–q5, w2, w3 có "so" hay so sánh, không chép câu chính).
 
 ## Khởi động
 
@@ -63,7 +65,8 @@ explanation_wrong.en: A comet is ice and dust. Near the Sun, it grows a tail.
 explanation_wrong.vi: Sao chổi là băng lẫn bụi. Tới gần Mặt Trời, nó mọc ra đuôi dài.
 feedback_false.en: A comet holds lots of ice, mixed with dust.
 feedback_false.vi: Sao chổi có rất nhiều băng, trộn lẫn với bụi.
-> Câu khẳng định đúng nguyên câu chính ô `explore_comet` của bài được ôn. Hình là ảnh sao chổi gốc, `alt` không nói băng.
+> dựa trên ô Comet của *Sao chổi, thiên thạch và sao băng* (câu chính "A ball of ice and dust is called a comet.", đã đọc lại 09/12: bài đó nay vẫn dạy đúng ý này).
+> Câu khẳng định đúng ý câu chính ô đó. Hình là ảnh sao chổi gốc, `alt` không nói băng.
 
 ### w2
 id: 059f9b76-d15e-4627-93fb-7142953b1b02
@@ -80,13 +83,14 @@ image.alt.vi: Mây trắng và mây xám trên cánh đồng
 answer: false
 hint.en: Think of the fog on cold glass.
 hint.vi: Em nghĩ tới lớp mờ trên mặt kính lạnh nhé.
-explanation_correct.en: Clouds are made of tiny drops of water.
-explanation_correct.vi: Mây gồm rất nhiều giọt nước nhỏ li ti.
-explanation_wrong.en: Clouds are tiny drops of water, not smoke.
-explanation_wrong.vi: Mây là những giọt nước li ti, không phải khói.
+explanation_correct.en: Clouds hold rain because they are made of water.
+explanation_correct.vi: Mây chứa mưa vì mây được tạo thành từ nước.
+explanation_wrong.en: Clouds are drops of water, not smoke from a fire.
+explanation_wrong.vi: Mây là những giọt nước, không phải khói từ lửa.
 feedback_true.en: Smoke comes from fires. Clouds bring rain.
 feedback_true.vi: Khói bốc lên từ lửa. Mây thì mang mưa tới.
-> Câu khẳng định, đáp án Sai; `explanation_correct` đúng nguyên câu chính ô `explore_cloudy`, đứng một mình được. Gợi ý trỏ ví dụ ba của ô đó (lớp mờ trên kính lạnh), không trỏ tên ô. Câu không nói mây hình thành ra sao (để bài 6).
+> dựa trên ô về mây của *Nắng, mưa, gió, mây* (câu chính "Clouds are made of tiny drops of water.", ví dụ một "like the fog on cold glass"; đã đọc lại 09/12).
+> Câu khẳng định, đáp án Sai. SK-152: `explanation_*` không còn chép câu chính của bài kia, có lý do (K13). Gợi ý trỏ ví dụ một của ô đó (lớp mờ trên kính lạnh), không trỏ tên ô. Câu không nói mây hình thành ra sao (để bài 6).
 
 ### w3
 id: 628381c8-510b-4b23-bbc7-b7abd7ab410f
@@ -103,28 +107,31 @@ image.alt.vi: Mặt cắt Trái Đất, nhân có hai phần
 answer: false
 hint.en: Remember: only one part of the core is solid.
 hint.vi: Em nhớ lại: nhân có hai phần, chỉ một phần là rắn.
-explanation_correct.en: The outer core is hot liquid metal that slowly flows.
-explanation_correct.vi: Nhân ngoài là kim loại lỏng rất nóng, chảy rất chậm.
+explanation_correct.en: It flows like melted iron, so it is not solid.
+explanation_correct.vi: Nhân ngoài chảy như sắt nóng chảy, nên không phải vật rắn.
 explanation_wrong.en: It is hot liquid metal. It slowly flows.
 explanation_wrong.vi: Nhân ngoài là kim loại lỏng rất nóng. Nó chảy rất chậm.
 feedback_true.en: The outer core flows, so it is not solid.
 feedback_true.vi: Nhân ngoài chảy được, nên không phải vật rắn.
-> Câu khẳng định, đáp án Sai; `explanation_correct` đúng nguyên câu chính ô `explore_outer` của bài được ôn. Hình là sơ đồ giấy cắt gốc của bài đó (câu một kiểu hình). Tên "nhân ngoài" theo *Xuống tới lõi Trái Đất*.
+> dựa trên ô Outer core của *Xuống tới lõi Trái Đất* (câu chính "Under the mantle, hot metal slowly flows.", ví dụ một "a liquid, like melted iron"; đã đọc lại 09/12: bài đó nay vẫn dạy đúng ý này).
+> Câu khẳng định, đáp án Sai. SK-152: `explanation_correct` có lý do và so sánh của bài đó, không chép câu chính (K13). Hình là sơ đồ giấy cắt gốc của bài đó (câu một kiểu hình). Tên "nhân ngoài" theo *Xuống tới lõi Trái Đất*.
 
 ## Học
 
+> Câu hỏi trục: Is water a solid, a liquid or a gas? · Nước là vật rắn, chất lỏng hay chất khí?
+> SK-152 (09/12): ô Quanh ta hỏi (ví dụ 3, EN và VI đều là câu hỏi); ô Ba dạng của nước (ô cuối, bài không có "Cùng người lớn") trả lời: nước là cả ba, tuỳ lúc. Thứ tự ô và ghép ý chính [2,3,4] giữ.
 > Năm ô: ô đầu nhắc lại, ba ô giữa ứng với ba ý chính, ô cuối dẫn vào cả chủ đề (nước có ba dạng):
-> - Quanh ta (nhắc lại): mây là giọt nước (*Thời tiết và thiên tai* bài 1), ta hít thở không khí (*Hô hấp*); ví dụ ba là câu hỏi dẫn vào bài.
+> - Quanh ta (nhắc lại): mây là giọt nước và gió là không khí chuyển động (*Thời tiết và thiên tai* bài 1); ví dụ ba là câu hỏi trục.
 > - Vật rắn (ý chính một): ảnh đá cuội; ví dụ ba "cát đổ được, nhưng mỗi hạt là vật rắn" (Oak lesson 2) là bằng chứng cho câu q3, q6.
-> - Chất lỏng (ý chính hai): ảnh suối; ví dụ bốn nối dung nham (*Bề mặt Trái Đất* bài 4) là bằng chứng cho câu q5.
-> - Chất khí (ý chính ba): ảnh bọt khí dưới nước. Hơi nước xuất hiện lần đầu ở ví dụ hai, kèm "không nhìn thấy được" (Tên gọi). Ví dụ bốn nối *Mặt Trời là ngôi sao*.
-> - Ba dạng của nước: băng, nước mưa, hơi nước; ví dụ bốn báo trước bài 3, 4.
+> - Chất lỏng (ý chính hai): ảnh suối; ba ví dụ (ao, mật ong, dung nham; bỏ "nước suối chảy xuống chỗ thấp" cho đủ ≤ 3, K15): ví dụ một cho câu q4, ví dụ hai cho câu q1, ví dụ ba nối dung nham (*Bề mặt Trái Đất* bài 4) cho câu q5.
+> - Chất khí (ý chính ba): ảnh bọt khí dưới nước. Ví dụ một là so sánh K4 (mùi cơm lan khắp nhà); ví dụ hai cho thẻ Chơi bọt khí; ví dụ ba cho "chất khí mắt không nhìn thấy" (Tên gọi: hơi nước kèm "không nhìn thấy được" lần đầu). Bỏ ví dụ Mặt Trời (bài 4 w2 ôn từ *Mặt Trời là ngôi sao*, không cần ở đây).
+> - Ba dạng của nước: băng, nước mưa, hơi nước; ví dụ ba gọi tên "water vapour" sau phần tả ở ô Chất khí (K3). Bỏ ví dụ bốn "nóng lên hay lạnh đi làm nước đổi dạng" (bài 3, 4 dạy).
 > Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô Solids (solid, keep, own, shap), ý hai ghép ô Liquids (liquid, flow, tak, shap, container), ý ba ghép ô Gases (gas, spread, fill, any, spac). Ô All around us, Water's three forms không ghép.
 
 ### explore
 id: 0bfcc29c-7dc1-4d82-8da2-0ddfd4e96553
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -140,11 +147,11 @@ image.alt.en: Big rocks by a mountain stream
 image.alt.vi: Những tảng đá lớn bên dòng suối trên núi
 examples.1.en: clouds are tiny drops of water
 examples.1.vi: mây gồm rất nhiều giọt nước li ti
-examples.2.en: we breathe air in and out
-examples.2.vi: ta hít vào, thở ra không khí
-examples.3.en: is each one a solid, a liquid or a gas?
-examples.3.vi: mỗi thứ là vật rắn, chất lỏng hay chất khí?
-> Câu chính và ví dụ nhắc lại ý đời sống và ý đã học, bé chưa học vẫn hiểu. Không dạy lại mây hình thành ra sao (bài 6).
+examples.2.en: wind is air that moves
+examples.2.vi: gió là không khí đang chuyển động
+examples.3.en: is water a solid, a liquid or a gas?
+examples.3.vi: nước là vật rắn, chất lỏng hay chất khí?
+> SK-152: ví dụ hai nay là "gió là không khí chuyển động" (thay "ta hít thở không khí"; thẻ Chơi Gió cần ý này, K10); ví dụ ba là câu hỏi trục (K5). Câu chính và ví dụ nhắc lại ý đã học, bé chưa học vẫn hiểu. Không dạy lại mây hình thành ra sao (bài 6).
 
 #### group explore_solid
 label.en: Solids
@@ -172,15 +179,13 @@ sentence.vi: Chất lỏng chảy được và có hình dạng của vật ch�
 image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
 image.alt.en: A small stream over rocks
 image.alt.vi: Con suối nhỏ chảy qua đá
-examples.1.en: a stream flows downhill
-examples.1.vi: nước suối chảy xuống chỗ thấp
-examples.2.en: in a pond, water takes the pond's shape
-examples.2.vi: trong ao, nước có hình dạng của cái ao
-examples.3.en: honey flows too, just slowly
-examples.3.vi: mật ong cũng chảy, chỉ là chảy chậm
-examples.4.en: lava is melted rock that flows
-examples.4.vi: dung nham là đá nóng chảy, chảy được như chất lỏng
-> Ảnh suối gốc là ảnh 4:3 của kệ *Đất và nước trên Trái Đất*; ô Học khung dọc, designer xem thử, chủ thể chạm mép thì cắt riêng bản dọc (luật khung 1). Ví dụ bốn nối *Núi lửa* đúng một câu; là bằng chứng cho câu q5.
+examples.1.en: in a pond, water takes the pond's shape
+examples.1.vi: trong ao, nước có hình dạng của cái ao
+examples.2.en: honey flows, just slowly
+examples.2.vi: mật ong cũng chảy, chỉ là chảy chậm
+examples.3.en: lava is melted rock that flows
+examples.3.vi: dung nham là đá nóng chảy, chảy được như chất lỏng
+> Ảnh suối gốc là ảnh 4:3 của kệ *Đất và nước trên Trái Đất*; ô Học khung dọc, designer xem thử, chủ thể chạm mép thì cắt riêng bản dọc (luật khung 1). SK-152 (K15): bỏ ví dụ "nước suối chảy xuống chỗ thấp" (ảnh suối đã cho thấy chảy; câu chính nói "flows"). Ví dụ một là bằng chứng câu q4, ví dụ hai câu q1, ví dụ ba (nối *Núi lửa*) câu q5.
 > [CẦN KIỂM] Dung nham là đá nóng chảy, ở thể lỏng (có thể lẫn tinh thể rắn); chữ cho trẻ nói "chảy được như chất lỏng".
 
 #### group explore_gas
@@ -192,15 +197,14 @@ sentence.vi: Chất khí lan ra đầy mọi chỗ trống.
 image.brief: [ảnh] Bọt khí tròn nổi lên thành chuỗi trong làn nước trong của suối hay hồ, chụp dưới nước, có nắng chiếu; không thợ lặn, người, chai lọ, chữ; không phải nước có ga trong cốc. Món kệ `tray_bubbles`, hình câu q2 dùng lại; bài 2 (câu w1, q1, món kệ), bài 3 (câu w3) dùng lại. Từ khoá tìm ảnh (EN): air bubbles underwater rising clear water
 image.alt.en: Bubbles rising through clear water
 image.alt.vi: Bọt khí nổi lên trong làn nước trong
-examples.1.en: air is a gas
-examples.1.vi: không khí là chất khí
-examples.2.en: water vapour is a gas you cannot see
-examples.2.vi: hơi nước là chất khí, mắt không nhìn thấy được
-examples.3.en: a bubble under water holds a gas
-examples.3.vi: bọt khí dưới nước chứa chất khí
-examples.4.en: the Sun is a ball of hot gas
-examples.4.vi: Mặt Trời là một quả cầu khí rất nóng
-> Ví dụ hai là lần đầu hơi nước xuất hiện trong bài, kèm "không nhìn thấy được" (Tên gọi, Quyết định 5). Ví dụ bốn nối *Mặt Trời là ngôi sao* đúng một câu.
+examples.1.en: the smell of cooking rice spreads through the house
+examples.1.vi: mùi cơm đang nấu lan ra khắp nhà
+examples.2.en: a bubble holds air, and air is a gas
+examples.2.vi: bọt khí chứa không khí, mà không khí là chất khí
+examples.3.en: water in air is a gas you cannot see
+examples.3.vi: nước trong không khí là chất khí, mắt không nhìn thấy được
+> SK-152. K4: ví dụ một là so sánh cho ý "chất khí lan ra đầy chỗ trống" (mùi cơm lan khắp nhà, cảnh bé quen). K15: bỏ "air is a gas" (nay ở ví dụ hai) và ví dụ Mặt Trời. Ví dụ ba là lần đầu có hơi nước trong bài, kèm "không nhìn thấy được" (Tên gọi, Quyết định 5); tên "water vapour" gọi sau, ở ô Ba dạng của nước (K3).
+> [CẦN KIỂM] So sánh mùi cơm: mùi lan khắp nhà vì những phần rất nhỏ của thức ăn trộn vào không khí rồi lan ra; chữ cho trẻ chỉ nói "mùi lan ra khắp nhà", so với chất khí lan ra đầy chỗ trống (đúng ở điểm lan ra; không nói mùi là chất khí).
 
 #### group explore_three
 label.en: Water's three forms
@@ -215,11 +219,9 @@ examples.1.en: ice is water as a solid
 examples.1.vi: băng là nước ở thể rắn
 examples.2.en: rain is water as a liquid
 examples.2.vi: nước mưa là nước ở thể lỏng
-examples.3.en: water vapour is water as a gas
-examples.3.vi: hơi nước là nước ở thể khí
-examples.4.en: warm or cold can change water's form
-examples.4.vi: nóng lên hay lạnh đi làm nước đổi dạng
-> Ô dẫn vào cả chủ đề (Câu hỏi lớn). Không dạy băng tan, đóng băng (bài 3), bay hơi (bài 5).
+examples.3.en: water as a gas is called water vapour
+examples.3.vi: nước ở thể khí gọi là hơi nước
+> Ô dẫn vào cả chủ đề (Câu hỏi lớn) và trả lời câu hỏi trục. SK-152: ví dụ ba gọi tên "water vapour" sau lời tả ở ô Chất khí (K3); bỏ ví dụ bốn "nóng lên hay lạnh đi làm nước đổi dạng" (K15; bài 3, 4 dạy). Không dạy băng tan, đóng băng (bài 3), bay hơi (bài 5).
 
 ### new_words
 id: 3fe50fd0-4a6c-4c46-b1ec-29005c7a157c
@@ -347,13 +349,14 @@ prompt.vi: Thứ nào là chất lỏng?
 image.brief: Dùng lại hình `explore_around`. Từ khoá tìm ảnh (EN): mountain stream boulders blue sky
 image.alt.en: Big rocks by a mountain stream
 image.alt.vi: Những tảng đá lớn bên dòng suối trên núi
-hint.en: Think which one could flow, even slowly.
-hint.vi: Em nghĩ xem thứ nào chảy được, dù chảy chậm nhé.
-explanation_correct.en: Yes! Honey flows slowly, but it is a liquid.
-explanation_correct.vi: Đúng rồi! Mật ong chảy chậm, nhưng vẫn là chất lỏng.
-explanation_wrong.en: The answer is honey. It flows and drips.
-explanation_wrong.vi: Đáp án là mật ong. Mật ong chảy và nhỏ giọt.
-> DOK 1: nhớ lại ý chính hai và ví dụ ba ô Chất lỏng. Hai bẫy là vật rắn: khúc gỗ (vật tự nhiên), viên nước đá (băng, cũng là nước nhưng ở thể rắn). Hình câu hỏi là cảnh suối (không phải lựa chọn nào); `alt` không nói mật ong.
+hint.en: Think which one flows when you tip it.
+hint.vi: Em nghĩ xem thứ nào chảy ra khi em nghiêng nó nhé.
+explanation_correct.en: Honey flows, even slowly, so it is a liquid.
+explanation_correct.vi: Mật ong chảy, dù chảy chậm, nên là chất lỏng.
+explanation_wrong.en: Honey flows and drips, so it is a liquid.
+explanation_wrong.vi: Mật ong chảy và nhỏ giọt, nên là chất lỏng.
+> dựa trên ô Liquids (ví dụ 2 "honey flows, just slowly"; khúc gỗ, nước đá ở ô Solids ví dụ 1).
+> DOK 1: nhớ lại ý chính hai và ví dụ hai ô Chất lỏng. SK-152: hint không còn "even slowly" (lộ đáp án, K4); `explanation_*` có lý do (K13). Hai bẫy là vật rắn: khúc gỗ (vật tự nhiên), viên nước đá (băng, cũng là nước nhưng ở thể rắn). Hình câu hỏi là cảnh suối (không phải lựa chọn nào); `alt` không nói mật ong.
 
 #### option q1_log
 correct: false
@@ -398,11 +401,12 @@ sentence.vi: Một {1} luôn giữ nguyên hình dạng của nó.
 answers: q2_solid
 hint.en: Think of a pebble in your hand.
 hint.vi: Em nghĩ tới hòn cuội nằm trong tay em nhé.
-explanation_correct.en: Rock, wood and ice keep their own shape.
-explanation_correct.vi: Đá, gỗ và băng đều giữ nguyên hình dạng.
-explanation_wrong.en: A solid keeps its own shape.
-explanation_wrong.vi: Vật rắn giữ nguyên hình dạng của nó.
-> Câu Từ mới (SK-047): ô trống là từ core `solid`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ là ba từ core của bài, cùng là danh từ số ít, cùng ảnh chụp. Hình câu hỏi là bọt khí (một chất khí), không phải thẻ nào của câu.
+explanation_correct.en: Rock and ice keep their shape, so they are solids.
+explanation_correct.vi: Đá và băng giữ nguyên hình dạng, nên là vật rắn.
+explanation_wrong.en: A pebble keeps its shape, so it is a solid.
+explanation_wrong.vi: Hòn cuội giữ nguyên hình dạng, nên là vật rắn.
+> dựa trên ô Solids (câu chính "A solid keeps its own shape."; ví dụ một "pebbles, logs and ice").
+> SK-152: `explanation_*` không chép câu chính, có lý do (K13). Câu Từ mới (SK-047): ô trống là từ core `solid`. Câu EN, VI không chứa gốc từ của đáp án. Ba thẻ là ba từ core của bài, cùng là danh từ số ít, cùng ảnh chụp. Hình câu hỏi là bọt khí (một chất khí), không phải thẻ nào của câu.
 
 #### bank q2_liquid
 label.en: liquid
@@ -441,13 +445,14 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_around`. Từ khoá tìm ảnh (EN): mountain stream boulders blue sky
 image.alt.en: Big rocks by a mountain stream
 image.alt.vi: Những tảng đá lớn bên dòng suối trên núi
-hint.en: Look for things that keep their own shape.
-hint.vi: Em tìm những thứ giữ nguyên hình dạng của nó nhé.
-explanation_correct.en: Sand, pebbles and ice all keep their own shape.
-explanation_correct.vi: Cát, đá cuội và băng đều giữ nguyên hình dạng.
-explanation_wrong.en: Sand, pebbles and ice are solids. Waves and waterfalls flow.
-explanation_wrong.vi: Cát, đá cuội và băng là vật rắn. Sóng biển và thác nước thì chảy.
-> DOK 2: phân loại năm vật tự nhiên, có bẫy cát (đổ được nhưng là vật rắn). **Ba đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Ba đáp án đúng trông khác hẳn nhau (đồi cát vàng, cuội xám, băng trong trên cát đen); `alt` của chúng không chung chữ gọi tên đáp án (TEMPLATE luật khung 7). Hai bẫy là nước đang chảy (thác, sóng). Năm ảnh chụp.
+hint.en: Try holding each one in your hand.
+hint.vi: Em thử hình dung cầm từng thứ trong tay nhé.
+explanation_correct.en: Each grain of sand keeps its shape, like a pebble.
+explanation_correct.vi: Mỗi hạt cát giữ nguyên hình dạng, giống hòn cuội.
+explanation_wrong.en: Sand, pebbles and ice keep their shape, but waves flow.
+explanation_wrong.vi: Cát, đá cuội và băng giữ nguyên hình dạng, còn sóng thì chảy.
+> dựa trên ô Solids (ví dụ một "pebbles, logs and ice"; ví dụ ba "sand pours, but each grain is a solid").
+> SK-152: hint không dùng định nghĩa làm lời dẫn (K12); `explanation_*` có so sánh hoặc đối chiếu, không chép câu chính (K13). DOK 2: phân loại năm vật tự nhiên, có bẫy cát (đổ được nhưng là vật rắn). **Ba đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Ba đáp án đúng trông khác hẳn nhau (đồi cát vàng, cuội xám, băng trong trên cát đen); `alt` của chúng không chung chữ gọi tên đáp án (TEMPLATE luật khung 7). Hai bẫy là nước đang chảy (thác, sóng). Năm ảnh chụp.
 
 #### option q3_sand
 correct: true
@@ -506,13 +511,14 @@ image.alt.vi: Một hốc tròn, chưa có nước, trên mặt đá
 answer: true
 hint.en: Think of water in a pond, then in a puddle.
 hint.vi: Em nghĩ tới nước trong ao, rồi nước trong vũng nhé.
-explanation_correct.en: Yes! In a round hole, the water is round too.
-explanation_correct.vi: Đúng rồi! Trong hốc tròn, nước cũng có hình tròn.
-explanation_wrong.en: Water is a liquid. It takes the shape of the hole.
-explanation_wrong.vi: Nước là chất lỏng. Nước có hình dạng của cái hốc.
+explanation_correct.en: The water fills the hole, so it is round too.
+explanation_correct.vi: Nước lấp đầy cái hốc, nên nước cũng có hình tròn.
+explanation_wrong.en: Water flows into every corner, so it fits the hole.
+explanation_wrong.vi: Nước chảy vào mọi góc, nên vừa khít cái hốc.
 feedback_false.en: Water flows to fill every part of the hole.
 feedback_false.vi: Nước chảy lấp đầy mọi chỗ trong hốc.
-> DOK 2: áp ý chính hai vào một tình huống tự nhiên mới (hốc đá đọng nước mưa). Hình là hốc đá **khô** (tình huống trước khi mưa), không phải bằng chứng.
+> dựa trên ô Liquids (ví dụ một "in a pond, water takes the pond's shape").
+> SK-152: `explanation_*` có lý do, không chép câu chính (K13). DOK 2: áp ý chính hai vào một tình huống tự nhiên mới (hốc đá đọng nước mưa). Hình là hốc đá **khô** (tình huống trước khi mưa), không phải bằng chứng.
 
 ### q5
 id: 49fd9cdc-b05c-4775-bfe8-7994a12fd399
@@ -525,15 +531,16 @@ image.brief: Dùng lại hình `q4_slope` ở bài `be-mat-trai-dat/nui-lua`. T�
 image.alt.en: Red-hot lava on a volcano
 image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
 answer: true
-hint.en: Compare lava with a stream running downhill.
-hint.vi: Em so dung nham với dòng suối chảy xuống dốc nhé.
-explanation_correct.en: Yes! Lava is melted rock. It cools into a solid.
-explanation_correct.vi: Đúng rồi! Dung nham là đá nóng chảy. Nguội đi, nó thành vật rắn.
-explanation_wrong.en: Lava flows like a stream, so it is a liquid.
-explanation_wrong.vi: Dung nham chảy như dòng suối, nên là chất lỏng.
+hint.en: Think how lava moves down the slope.
+hint.vi: Em nghĩ xem dung nham di chuyển thế nào xuống sườn núi nhé.
+explanation_correct.en: Lava flows like a stream, so it is a liquid.
+explanation_correct.vi: Dung nham chảy như dòng suối, nên là chất lỏng.
+explanation_wrong.en: It runs downhill like water, so it is a liquid.
+explanation_wrong.vi: Nó chảy xuống dốc như nước, nên là chất lỏng.
 feedback_false.en: Lava flows downhill, just like water does.
 feedback_false.vi: Dung nham chảy xuống dốc, giống hệt nước.
-> DOK 2: xếp một thứ bé biết từ *Núi lửa* vào nhóm mới (chất lỏng) bằng tính chất "chảy được". Giải thích khi đúng báo trước bài 3 (dung nham nguội thành vật rắn).
+> dựa trên ô Liquids (ví dụ ba "lava is melted rock that flows").
+> SK-152: hint không còn "compare with a stream" (lộ đáp án, K4); `explanation_correct` bỏ "cools into a solid" (kiến thức bài 3, K10). DOK 2: xếp một thứ bé biết từ *Núi lửa* vào nhóm mới (chất lỏng) bằng tính chất "chảy được". Giải thích khi đúng báo trước bài 3 (dung nham nguội thành vật rắn).
 > [CẦN KIỂM] Dung nham là đá nóng chảy ở thể lỏng (xem ô Chất lỏng).
 
 ### q6
@@ -565,6 +572,7 @@ explanation_wrong.en: One grain keeps its shape. Sand is many tiny solids.
 explanation_wrong.vi: Mỗi hạt cát giữ nguyên hình dạng. Cát là rất nhiều vật rắn nhỏ.
 feedback_true.en: Each grain of sand keeps its own hard shape.
 feedback_true.vi: Mỗi hạt cát vẫn giữ hình dạng cứng của nó.
+> dựa trên ô Solids (ví dụ ba "sand pours, but each grain is a solid"; câu chính "A solid keeps its own shape.").
 > DOK 3: bắt lỗi một lập luận (vế đầu đúng điều bé thấy: cát đổ được như nước; kết luận sai). Bé phải dùng ý chính một và bằng chứng "mỗi hạt giữ nguyên hình dạng" (ví dụ ba ô Vật rắn; gợi ý trỏ cách nhìn, không trỏ tên ô). Lời Na hai câu, năm và năm từ EN. Cả màn khoảng hai mươi hai từ EN.
 > `explanation_correct` đúng chữ `correction` của `pours_so_liquid`, đứng một mình được. Hình là tình huống (cát đang chảy), không phải bằng chứng.
 
@@ -648,6 +656,7 @@ image.alt.vi: Bông tuyết sáu nhánh chụp phóng to
 ## Ghi chú cho hoạ sĩ
 
 - **Ảnh mới cần tìm (mười, trước SK-117 là mười một):** ô Học `explore_around` (suối trên núi, đá lớn, trời xanh), `explore_solid` (đá cuội đủ cỡ), `explore_gas` (bọt khí dưới nước, không phải nước có ga), `explore_three` (mảng băng trôi trên hồ đầu xuân, không sương mù dày); thẻ giỏ Chơi `tray_honey` (mật ong nhỏ giọt từ tổ, không lọ có nhãn), `tray_sand` (cát khô chảy xuống sườn đồi cát, **ảnh chụp**); Quiz `q3_waterfall`, `q3_ice` (tảng băng trên bãi cát đen), `q4` (hốc đá khô); thẻ `snowflake_card`.
+- **SK-152 (09/12): không ảnh mới, không đổi `alt`.** Chỉ đổi chữ ô Học (ví dụ), giải thích và gợi ý Quiz. Ảnh `explore_gas` (bọt khí) giữ làm ảnh ô Chất khí; ví dụ mới của ô là mùi cơm lan, bọt khí chứa không khí, nước trong không khí (ảnh không đổi).
 - **Không có hình vẽ mới.** Câu w3 dùng lại sơ đồ giấy cắt `explore_two_parts` của *Xuống tới lõi Trái Đất*.
 - **Không dùng lại hình vẽ nét cũ** trong kệ, câu toàn ảnh chụp: `tray_sand` của *Đất gồm những gì*, `tray_shadow` của *Nắng, mưa, gió, mây* là hình vẽ; bài này dùng ảnh chụp mới cho cát, ảnh tia nắng của *Mặt Trời là ngôi sao* thay bóng cây.
 - **Dùng lại từ bài khác:** *Sao chổi* `explore_comet`; *Nắng, mưa, gió, mây* `explore_cloudy`; *Xuống tới lõi* `explore_two_parts`; *Đất và nước trên Trái Đất* `tray_stream` (ô Học khung dọc: xem thử, cắt riêng bản dọc nếu chủ thể chạm mép); *Mặt Trời là ngôi sao* `explore_light`; *Vì sao ta phải thở* `w1` (lúa rạp theo gió), `w1_stone`; *Làm quen với đá* `q3_driftwood`; *Núi lửa* `q1_ice`, `q4_slope`; *Sóng và thuỷ triều* `explore_wind`.

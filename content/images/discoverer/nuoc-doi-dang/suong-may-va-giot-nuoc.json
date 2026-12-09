@@ -231,21 +231,20 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q3.q3_cloud": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "e9b7cf8e-e9ae-4b4e-9cb8-604b8727f197",
-      "source_url": "https://www.flickr.com/photos/58411470@N00/54221197912",
-      "file_url": "https://live.staticflickr.com/65535/54221197912_94425a7332_b.jpg",
-      "title": "Cumulus cloud formation over rural landscape",
-      "author": "kewl",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_Humilis_Clouds_-_Tennessee,_USA_-_July_7,_2014.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cumulus_Humilis_Clouds_-_Tennessee%2C_USA_-_July_7%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus Humilis Clouds - Tennessee, USA - July 7, 2014",
+      "author": "Lee Ann Ratledge",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.2328,
+        "left": 0.05,
         "top": 0.0,
-        "width": 0.5343,
+        "width": 0.533,
         "height": 1.0
       },
-      "note": "Chép mục thoi-tiet-va-thien-tai/nang-mua-gio-may learn.explore.explore_cloudy (discoverer), cắt riêng cho lựa chọn 4:5."
+      "note": "SK-152 vòng 2 (designer 09/12): đổi từ explore_cloudy (trùng w3 trong lượt) sang mây trắng xốp trên trời xanh, chép mục thoi-tiet-va-thien-tai/giong-sam-va-set tray.tray_white_cloud (Cumulus Humilis Clouds, CC BY 4.0), cắt 4:5."
     },
     "q3.q3_snow": {
       "source": "Openverse/Flickr",
@@ -353,7 +352,7 @@
     "vocab.dew": {
       "same_as": "arrange.tray_dew_grass"
     },
-    "vocab.droplet": {
+    "vocab.cloud": {
       "same_as": "learn.explore.explore_cloudy",
       "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
     },
@@ -372,22 +371,6 @@
         "height": 1.0
       },
       "note": "Sowls Art, U.S. Fish and Wildlife Service (PD): sương mù dày phủ vách đá ven biển Bering, mặt nước mờ; không tàu, nhà, đèn biển, người. SK-117 lô 2 (designer 05/12): mục gốc chuyển từ món kệ tray.tray_sea_fog (kệ bỏ) sang từ fog, giữ nguyên ảnh và crop."
-    },
-    "vocab.mist": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bison_breath_on_a_cool_morning_(33792426748).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bison_breath_on_a_cool_morning_%2833792426748%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Bison breath on a cool morning (33792426748)",
-      "author": "Yellowstone National Park",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Bison_breath_on_a_cool_morning_(33792426748).jpg",
-      "crop": {
-        "left": 0.0,
-        "top": 0.0,
-        "width": 0.8888,
-        "height": 1.0
-      },
-      "note": "Cùng ảnh learn.explore.explore_condense, cắt riêng cho thẻ từ vựng 4:3."
     },
     "reward.dewdrops_card": {
       "source": "Wikimedia Commons",

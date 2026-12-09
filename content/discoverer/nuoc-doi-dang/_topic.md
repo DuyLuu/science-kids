@@ -47,7 +47,7 @@ statement.vi: Cái chai rỗng thì bên trong không có gì.
 correction.en: A bottle that looks empty is full of air.
 correction.vi: Cái chai trông như rỗng thật ra đầy không khí.
 > Oak lesson 1 nêu "khí không có gì"; quan niệm "chai rỗng không chứa gì" là ví dụ kinh điển trong tài liệu dạy khoa học về không khí.
-note: Bài hai (*Không khí ở quanh ta*): ý chính hai; ô `explore_space`; câu q4 (vỏ ốc chìm dần, bọt khí thoát ra); câu q6 gắn key, **Na nói đúng** ("The bottle looks empty. But it is full of air.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction`. Bài ba câu w1 ôn lại. Nháp AI 24/11/2026.
+note: Bài hai (*Không khí ở quanh ta*): ý chính ba (SK-152 09/12: trước là ý hai; hai ý đổi chỗ); ô `explore_space` (nay ô cuối, ví dụ một cái chai); câu q4 (vỏ ốc chìm dần, bọt khí thoát ra); câu q6 gắn key, **Na nói đúng** ("The bottle looks empty. But it is full of air.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction`. Bài ba câu w1 ôn lại. Nháp AI 24/11/2026.
 
 ### ice_is_not_water
 id: 602b8099-da9f-4d1d-97e2-e67f3e125002
@@ -56,7 +56,7 @@ statement.vi: Băng và nước là hai thứ khác nhau.
 correction.en: Ice is frozen water. Melt it and you get water.
 correction.vi: Băng là nước đã đóng băng. Băng tan lại thành nước.
 > [CẦN KIỂM] Trẻ hay coi băng và nước là hai chất khác nhau vì trông, sờ khác hẳn; Oak lesson 1 ghi quan niệm gần nghĩa "một chất chỉ có một thể" (biên tập chưa tra nguồn nghiên cứu cụ thể).
-note: Bài ba (*Băng tan, nước đóng băng*): ý chính ba; ô `explore_same`; câu q6 gắn key (Na chưa đúng: "Ice is hard, and water flows. So ice is not water."), `explanation_correct` đúng chữ `correction`. Bài bốn câu w1 ôn lại. Nháp AI 24/11/2026.
+note: Bài ba (*Băng tan, nước đóng băng*): ý chính ba; ô `explore_same` (SK-152 09/12: nay ô cuối, trả lời câu hỏi trục); câu q6 gắn key (Na chưa đúng: "Ice is hard, and water flows. So ice is not water."), `explanation_correct` đúng chữ `correction`. Bài bốn câu w1 ôn lại. Nháp AI 24/11/2026.
 
 ### big_ice_melts_hotter
 id: 41c39826-e0f0-441e-a9b4-f549a5844609
@@ -66,7 +66,7 @@ statement.vi: Khối băng to cần chỗ nóng hơn mới tan.
 correction.en: Big or small, ice melts at zero. Big ice just takes longer.
 correction.vi: Băng to hay nhỏ đều tan ở không độ C. Băng to chỉ tan lâu hơn.
 > [CẦN KIỂM] Trẻ hay lẫn "tan lâu hơn" với "cần nóng hơn mới tan" (biên tập nhớ, chưa tra nguồn cụ thể). Băng nước tinh khiết tan ở không độ C bất kể cỡ; khối to cần nhận nhiều nhiệt hơn nên tan lâu hơn (chữ cho trẻ không nói "nhận nhiệt").
-note: Bài bốn (*Nóng lên, lạnh đi*): ô `explore_zero` ví dụ ba, bốn; câu q5 (thí nghiệm công bằng hai viên băng cùng cỡ); câu q6 gắn key (Na chưa đúng, thí nghiệm của Na đổi cả cỡ lẫn chỗ: "The small ice in the sun melted first. So big ice needs a hotter place to melt."), `explanation_correct` đúng chữ `correction`. Không dùng lại key `feel_tells_temperature` (SK-067 Quyết định 10). Nháp AI 24/11/2026.
+note: Bài bốn (*Nóng lên, lạnh đi*): ô `explore_zero` ví dụ hai, ba (SK-152 09/12: trước là ví dụ ba, bốn); câu q5 (thí nghiệm công bằng hai viên băng cùng cỡ); câu q6 gắn key (Na chưa đúng, thí nghiệm của Na đổi cả cỡ lẫn chỗ: "The small ice in the sun melted first. So big ice needs a hotter place to melt."), `explanation_correct` đúng chữ `correction`. Không dùng lại key `feel_tells_temperature` (SK-067 Quyết định 10). Nháp AI 24/11/2026.
 
 ### evaporated_water_is_gone
 id: b2bfbf8b-1387-4708-bcdf-891d78288004
@@ -76,7 +76,7 @@ correction.en: The water became invisible water vapour in the air.
 correction.vi: Nước đã thành hơi nước bay vào không khí, mắt không nhìn thấy được.
 > Oak lesson 11, 15 (nước không "biến mất", nước vẫn còn ở dạng hơi). Biên tập bài 5–7 được sửa chữ `statement`, `correction` (giữ key, giữ ý; câu EN tối đa mười từ), ghi lý do ở dòng `>`.
 > [CẦN KIỂM] Nguồn quan niệm: biên tập bài 5–7 nhớ dự án SPACE (Anh, khoảng 1990, báo cáo "Evaporation and condensation") ghi trẻ tiểu học hay nói nước "biến mất"; chưa tra lại.
-note: Bài năm (*Nước bay hơi*): ý chính ba, ô `explore_still_there`; câu q6 gắn key (Na chưa đúng: "I cannot see the water. So it is gone forever."), `explanation_correct` đúng chữ `correction`. Bài sáu câu w1 hỏi lại (không gắn key). Nháp AI 24/11/2026.
+note: Bài năm (*Nước bay hơi*): ý chính ba, ô `explore_still_there` (SK-152 09/12: nay là **ô cuối**, trả lời câu hỏi trục; ví dụ một so sánh với không khí); câu q6 gắn key (Na chưa đúng: "I cannot see the water. So it is gone forever."), `explanation_correct` đúng chữ `correction`. Bài sáu câu w1 hỏi lại (không gắn key). Nháp AI 24/11/2026.
 
 ### cold_glass_leaks
 id: 33f377f4-40cb-4aaa-97ef-e71cfd1d6284
@@ -85,16 +85,17 @@ statement.vi: Nước bám bên ngoài cốc lạnh là nước trong cốc rỉ
 correction.en: Invisible water vapour forms drops on the cold glass.
 correction.vi: Hơi nước không nhìn thấy trong không khí gặp cốc lạnh thành giọt nước.
 > Oak lesson 12 (giọt nước ngoài cốc lạnh; sương là nước từ lá thoát ra). Biên tập bài 5–7 được sửa chữ như trên.
-note: Bài sáu (*Sương, mây và giọt nước*): ý chính một, ví dụ hai ô `explore_condense`; câu q6 gắn key, **Na nói đúng** ("These drops came from the air, not through the glass.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction`. Ví dụ ba ô `explore_dew` sửa quan niệm gần nghĩa "sương từ trong lá ra" (Oak lesson 12); bài bảy câu w1 hỏi lại. Nháp AI 24/11/2026.
+note: Bài sáu (*Sương, mây và giọt nước*): ý chính ba (SK-152 09/12: ý chính đổi thứ tự, ngưng tụ nay là ý ba), ví dụ hai ô `explore_condense` (nay là **ô cuối**: "a cold glass gets wet outside, from the air"); câu q6 gắn key, **Na nói đúng** ("These drops came from the air, not through the glass.", đáp án Đúng): bé còn giữ ý sai sẽ chọn "Na chưa đúng". `explanation_correct` đúng chữ `correction`. Ví dụ hai ô `explore_dew` ("the drops come from the air, not from inside leaves") sửa quan niệm gần nghĩa "sương từ trong lá ra" (Oak lesson 12); bài bảy câu w1 hỏi lại. Nháp AI 24/11/2026.
 
 ### ice_sinks_in_water
 id: 3e9254e8-8206-47d1-81e3-d2b51182d3b3
 statement.en: Ice is a solid, so it must sink in water.
 statement.vi: Băng là vật rắn, nên chắc chắn chìm trong nước.
-correction.en: Ice floats on water. Most of an iceberg is underwater.
-correction.vi: Băng nổi trên nước. Phần lớn tảng băng trôi nằm dưới nước.
+correction.en: Like an ice cube, an iceberg floats, with most underwater.
+correction.vi: Giống viên nước đá, tảng băng trôi nổi, phần lớn nằm dưới nước.
+> SK-152 (09/12, content-editor H): `correction` đổi chữ (giữ ý: băng nổi, phần lớn tảng băng trôi ở dưới nước) để có so sánh viên nước đá trong cốc (K4, K13); `statement` giữ. Bản cũ: "Ice floats on water. Most of an iceberg is underwater." Câu EN mười từ.
 > [CẦN KIỂM] Khoảng chín phần mười thể tích tảng băng trôi nằm dưới nước (chữ cho trẻ nói "phần lớn"). Nguồn cũ không còn: trang NOAA Ocean Service "How much of an iceberg is below the water?" và trang iceberg của NSIDC đã 404 (tester vòng 1, 24/11); người duyệt tra tay nguồn khác. Chưa tìm được nghiên cứu ghi đích danh quan niệm; giữ key của ticket vì lập luận "vật rắn thì chìm" hay gặp.
-note: Bài bảy (*Băng ở hai cực và trên núi cao*): ý chính ba, ô `explore_iceberg` (ví dụ ba: băng mặt hồ nổi, cá sống bên dưới); câu q6 gắn key (Na chưa đúng: "Ice is a solid. So it must sink in water."), `explanation_correct` đúng chữ `correction`. Nổi, chìm không thành bài (mục C). Nháp AI 24/11/2026.
+note: Bài bảy (*Băng ở hai cực và trên núi cao*): ý chính ba, ô `explore_iceberg` (SK-152 09/12: nay là **ô cuối**; ví dụ hai: viên nước đá nổi trong cốc, thay ví dụ băng mặt hồ, cá sống bên dưới); câu q6 gắn key (Na chưa đúng: "Ice is a solid. So it must sink in water."), `explanation_correct` đúng chữ `correction`. Nổi, chìm không thành bài (mục C). Nháp AI 24/11/2026.
 
 ## Lộ trình
 
@@ -109,6 +110,7 @@ q5: true_false
 q6: true_false
 tier: 1
 > SK-117: ba giỏ cùng lúc Solid · Liquid · Gas, sáu thẻ (bậc 1). Như Bảng rà.
+> SK-152 (09/12): Chơi không đổi (dạng, thẻ, đáp án, `id`). Chữ ô Học đổi để thẻ Chơi có chỗ dựa (K10): thẻ Gió ↔ ô Quanh ta ví dụ hai "wind is air that moves"; thẻ Bọt khí ↔ ô Chất khí ví dụ hai.
 
 ### 02-khong-khi-o-quanh-ta
 thinking_tool: causal_chain
@@ -117,6 +119,7 @@ q5: true_false
 q6: true_false
 tier: 1
 > SK-117: `row` bốn ô, ô mốc "Dry sand", ba thẻ bé đặt: sóng tràn lên cát → bọt khí sủi lên → cát ướt đẫm (bậc 1). Lệch Bảng rà: cát bãi biển thay cái chai úp chậu nước (chai chỉ ở ô Học và câu q6; Chơi bằng chai làm lộ đáp án q6; chai úp thẳng không sủi bọt); vẫn dạy ý "không khí chiếm chỗ" (lý do đủ ở bài 2).
+> SK-152 (09/12): Chơi không đổi. Ô "Chiếm chỗ" (chỗ dựa của Chơi, câu q4, q6) nay là ô cuối của bài (ví dụ hai "water fills a shell as the air bubbles out").
 
 ### 03-bang-tan-nuoc-dong-bang
 thinking_tool: cluster
@@ -125,6 +128,7 @@ q5: true_false
 q6: true_false
 tier: 2
 > SK-117: hai giỏ cùng lúc Melting · Freezing, sáu thẻ, cả sáu đều có băng (bậc 2). Như Bảng rà.
+> SK-152 (09/12): Chơi không đổi. Hai câu chính ô Tan chảy, Đóng băng nay là "turns into water", "turns into ice" (ý trước, tên sau); thẻ Chơi vẫn dựa vào hai ô đó ("ấm lên" hay "rất lạnh").
 
 ### 04-nong-len-lanh-di
 thinking_tool: spectrum
@@ -133,6 +137,7 @@ q5: true_false
 q6: true_false
 tier: 2
 > SK-117: `axis` Very cold → Very hot, **không mốc số đo**, không ô mốc, bốn thẻ: vũng đóng băng → băng hồ đang tan → bãi biển nắng → suối nước nóng (bậc 2). Lệch Bảng rà: thẻ là nơi có nước, không phải "nước mát, nước ấm, nước sôi" (ảnh suối, biển nông đã là lựa chọn q1; nồi nước sôi không vào Chơi).
+> SK-152 (09/12): Chơi không đổi (trục lạnh → nóng, thẻ, đáp án). Chữ "bubbles" ở lời nhắn mở màn và lời chúc (thẻ Suối nước nóng) vẫn khớp ô Nước sôi ("Very hot water bubbles hard.", ví dụ ba "some hot springs bubble like this").
 
 ### 05-nuoc-bay-hoi
 thinking_tool: cluster
@@ -236,14 +241,15 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-067 mụ
 | Bài · file | Tên EN · VI | `stage` | Ý chính (rút gọn) | Key câu q6 · Na | Từ `core` · `extra` | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 · `01-the-ran-long-va-khi.md` | Solids, liquids and gases · Thể rắn, lỏng và khí | `opener` | Vật rắn giữ nguyên hình dạng (đá, gỗ, băng) · chất lỏng chảy được, có hình dạng của vật chứa (nước, mật ong) · chất khí lan ra đầy chỗ trống, không khí là chất khí không nhìn thấy | `pours_so_liquid` · chưa đúng | solid, liquid, gas · shape, pour | `snowflake_card` |
-| 2 · `02-khong-khi-o-quanh-ta.md` | Air is all around us · Không khí ở quanh ta | `core` | Không khí là chất khí, không nhìn thấy nhưng ở khắp nơi · không khí chiếm chỗ, chỗ trông rỗng thật ra đầy không khí · thấy dấu vết không khí: bọt khí, gió | `empty_bottle_has_nothing` · **đúng** | air, bubble, invisible · breeze | `air_bubbles_card` |
-| 3 · `03-bang-tan-nuoc-dong-bang.md` | Melting and freezing · Băng tan, nước đóng băng | `core` | Băng gặp ấm thì tan thành nước · nước gặp rất lạnh thì đông lại thành băng · băng và nước là cùng một thứ, khác dạng | `ice_is_not_water` · chưa đúng | melt, freeze, ice · icicle, snow | `icicle_card` |
-| 4 · `04-nong-len-lanh-di.md` | Heating and cooling water · Nóng lên, lạnh đi: nước đổi dạng khi nào? | `core` | Nước đóng băng, băng tan ở không độ C · nước rất nóng thì sôi, sủi bọt, ở một trăm độ C · mỗi thứ tan ở một mức nóng riêng: băng dễ tan, đá phải rất nóng | `big_ice_melts_hotter` · chưa đúng | temperature, thermometer, boil · degree, heat | `frozen_waterfall_card` |
-| 5 · `05-nuoc-bay-hoi.md` | Water evaporates · Nước bay hơi | `core` | Nước bay hơi, thành hơi nước trong không khí · nắng, hơi ấm, gió làm bay hơi nhanh hơn · không thấy hơi nước nhưng nước vẫn còn | `evaporated_water_is_gone` · chưa đúng | evaporate, water vapour, dry · puddle, salt flat | `salt_flat_card` |
-| 6 · `06-suong-may-va-giot-nuoc.md` | Dew, clouds and droplets · Sương, mây và giọt nước | `core` | Hơi nước gặp lạnh thành giọt nước, gọi là ngưng tụ · sáng sớm sương đọng trên lá, mạng nhện · mây và sương mù là giọt nước nhỏ từ hơi nước | `cold_glass_leaks` · **đúng** | condense, dew, droplet · fog, mist | `dewdrops_card` |
-| 7 · `07-bang-o-hai-cuc-va-tren-nui-cao.md` | Ice at the poles and on mountains · Băng ở hai cực và trên núi cao | `review` | Ở hai cực và núi cao băng còn quanh năm · sông băng là lớp băng dày trượt chậm xuống núi · băng nổi, phần lớn tảng băng trôi ở dưới nước | `ice_sinks_in_water` · chưa đúng | glacier, iceberg, float · pole, snow | `iceberg_card` (`rare`) |
+| 2 · `02-khong-khi-o-quanh-ta.md` | Air is all around us · Không khí ở quanh ta | `core` | Không khí không nhìn thấy nhưng ở khắp nơi, là chất khí không nhìn thấy được · thấy dấu vết không khí: bọt khí, gió · không khí chiếm chỗ, chỗ trông rỗng thật ra đầy không khí (SK-152: ý hai, ba đổi chỗ) | `empty_bottle_has_nothing` · **đúng** | air, bubble, invisible · breeze | `air_bubbles_card` |
+| 3 · `03-bang-tan-nuoc-dong-bang.md` | Melting and freezing · Băng tan, nước đóng băng | `core` | Băng gặp ấm thì thành nước, ta gọi là sự tan chảy · nước gặp rất lạnh thì đông lại thành băng, ta gọi là sự đóng băng · băng và nước là cùng một thứ, khác dạng (SK-152: ý một, hai tả trước, tên sau) | `ice_is_not_water` · chưa đúng | melt, freeze, ice · icicle, snow | `icicle_card` |
+| 4 · `04-nong-len-lanh-di.md` | Heating and cooling water · Nóng lên, lạnh đi: nước đổi dạng khi nào? | `core` | Nước đóng băng, băng tan ở không độ C · nước rất nóng thì sủi bọt mạnh, sôi ở một trăm độ C (SK-152: tả trước, tên sau) · mỗi thứ tan ở một mức nóng riêng: băng dễ tan, đá phải rất nóng | `big_ice_melts_hotter` · chưa đúng | temperature, thermometer, boil · heat (SK-152: bỏ `degree`) | `frozen_waterfall_card` |
+| 5 · `05-nuoc-bay-hoi.md` | Water evaporates · Nước bay hơi | `core` | Nước trong vũng bay lên không khí, ta nói nước bay hơi · nắng, hơi ấm, gió làm bay hơi nhanh hơn · nước vẫn còn đó, là chất khí không nhìn thấy được, ta gọi là hơi nước (SK-152: tả trước, tên sau) | `evaporated_water_is_gone` · chưa đúng | evaporate, water vapour, dry · puddle, salt flat | `salt_flat_card` |
+| 6 · `06-suong-may-va-giot-nuoc.md` | Dew, clouds and droplets · Sương, mây và giọt nước | `core` | Sáng sớm giọt nước đọng trên lá, mạng nhện, ta gọi là sương · mây và sương mù là giọt nước nhỏ li ti · hơi nước gặp lạnh thành giọt nước, ta nói nước ngưng tụ (SK-152: ý đổi thứ tự, ngưng tụ là ý ba, ô cuối) | `cold_glass_leaks` · **đúng** | condense, dew · fog, cloud (SK-152: bỏ `droplet`, `mist` khỏi chữ bé đọc, K14; `cloud` đã học ở *Thời tiết* bài 1; tên bài vẫn "droplets") | `dewdrops_card` |
+| 7 · `07-bang-o-hai-cuc-va-tren-nui-cao.md` | Ice at the poles and on mountains · Băng ở hai cực và trên núi cao | `review` | Ở hai cực và núi cao băng còn quanh năm · lớp băng dày trượt chậm xuống núi, ta gọi là sông băng · những tảng băng lớn nổi trên biển, phần lớn ở dưới nước, ta gọi là tảng băng trôi (SK-152: tả trước, tên sau) | `ice_sinks_in_water` · chưa đúng | glacier, iceberg, float · pole, snow | `iceberg_card` (`rare`) |
 
 - Bài 1 có đề xuất câu "Em nghĩ sao?" (`think_first`, chưa có trong schema; ghi ở Ghi chú cho dev của bài 1): "Is sand a solid or a liquid?" · "Cát là vật rắn hay chất lỏng?". **Bài 7 hỏi lại câu này ở Khởi động** (SK-067 mục B bài 7).
+- **SK-152 (content-editor G, 09/12, nháp AI): câu hỏi trục bài 1–4** (`> Câu hỏi trục:` dưới `## Học`, ô cuối không tính "Cùng người lớn" trả lời): bài 1 "Is water a solid, a liquid or a gas?" (ô cuối Ba dạng của nước) · bài 2 "Is anything really empty?" (ô cuối **Chiếm chỗ**, **đổi thứ tự ô**) · bài 3 "Are ice and water the same stuff?" (ô cuối **Cùng là nước**, **đổi thứ tự ô**) · bài 4 "How warm is warm enough to melt something?" (ô cuối Mỗi thứ một khác). Từ `core` mỗi bài không đổi; bỏ khối từ vựng `degree` (bài 4, K14). Bài 5–7: H.
 - Bài 4 ý chính ba: ticket gợi ý "sô-cô-la tan trong tay, đá cần rất nóng"; biên tập đổi vế đầu thành "băng dễ tan" để ý chính chỉ có vật tự nhiên (luật chung 3, G1). Sô-cô-la ở ví dụ ô Học và lựa chọn sai câu q3.
 - Bài 2 ý chính hai: ticket gợi ý "cái chai rỗng thật ra đầy không khí"; biên tập viết chung "chỗ trông rỗng thật ra đầy không khí" (cái chai là đồ vật, chỉ ở ví dụ ô Học và câu q6; luật chung 3).
 - Từ `core` trùng từ `core` Discoverer đã có: `solid`, `liquid` (*Xuống tới lõi Trái Đất*, nghĩa ở lõi Trái Đất), `gas` (*Mặt Trời là ngôi sao*). Giữ vì đây là ba từ trung tâm của chủ đề (ticket gợi ý). Bài 2 chọn `invisible` thay `space` vì `space` là từ `core` của *Trái Đất tự quay* với nghĩa "vũ trụ".
@@ -282,15 +288,15 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-067 mụ
 | sông băng · vùng cực | glacier · pole | sông băng; vùng cực, hai cực | Từ `core` `glacier`, `extra` `pole` bài 7 |
 | nổi | float | nổi | Từ `core` bài 7 |
 | băng giá | frost (trên núi cao Việt Nam) | băng giá | Bài 3, bài 7 ví dụ Việt Nam; không dạy sương giá (hơi nước thành băng ngay) |
-| hơi nước | water vapour | hơi nước; **luôn kèm "không nhìn thấy được" lần đầu xuất hiện mỗi bài** | EN viết "vapour" (chính tả Anh, như "colour", "centre" đang dùng ở `content/`). Không "steam" (Quyết định 5). Làn trắng trên nồi, sương mù, mây là "giọt nước nhỏ", không phải hơi nước |
+| hơi nước | water vapour | hơi nước; **luôn kèm "không nhìn thấy được" lần đầu xuất hiện mỗi bài** (SK-152 09/12: bài 1 nói "nước trong không khí là chất khí mắt không nhìn thấy được" ở ô Chất khí ví dụ ba rồi **gọi tên** "water vapour" ở ô Ba dạng của nước ví dụ ba, sau lời tả; **bài 2, 3, 4 không nêu** hơi nước, để K14; bài 5 trở đi H quyết) | EN viết "vapour" (chính tả Anh, như "colour", "centre" đang dùng ở `content/`). Không "steam" (Quyết định 5). Làn trắng trên nồi, sương mù, mây là "giọt nước nhỏ", không phải hơi nước |
 | làn hơi nóng | hot mist | làn hơi nóng | **Chỉ** ở ô "Cùng người lớn" (câu an toàn của ticket) |
 | không khí | air | không khí | Từ `core` bài 2 |
 | bọt khí | bubble; air bubble | bọt khí | Từ `core` bài 2 (`extra` ở *Đá nào thấm nước*) |
 | không nhìn thấy được | invisible | không nhìn thấy được; "ta không nhìn thấy" | Từ `core` bài 2. Không "vô hình" (từ Hán Việt, khó nghe với trẻ) |
 | gió nhẹ | breeze | làn gió nhẹ | Từ `extra` bài 2 |
 | nhiệt độ | temperature | nhiệt độ; "mức nóng" (nói chung) | Từ `core` bài 4. Không "điểm nóng chảy", "điểm sôi" (nói "tan ở…", "sôi ở…") |
-| nhiệt kế | thermometer | nhiệt kế | Từ `core` bài 4, đúng một ô Học (G2) |
-| độ C | degrees Celsius | độ C | Chỉ "không độ C", "một trăm độ C" (Quyết định 4). Không kể chuyện ông Celsius |
+| nhiệt kế | thermometer | nhiệt kế | Từ `core` bài 4, đúng một ô Học (G2). SK-152: câu chính ô tả "ống có chất lỏng màu đỏ cho biết mọi thứ nóng bao nhiêu", tên gọi ở ví dụ một ("như thước đo nóng lạnh") |
+| độ C | degrees Celsius | độ C | Chỉ "không độ C", "một trăm độ C" (Quyết định 4). Không kể chuyện ông Celsius. SK-152: bỏ khối từ vựng `degree` (K14); "degrees Celsius" nói ở ô Nhiệt kế ví dụ ba, ô Không độ C, ô Nước sôi |
 | sôi | boil; boiling | sôi; sủi bọt | Từ `core` bài 4. Không câu Khởi động, Quiz nào hỏi về đun nước, nước sôi |
 | sức nóng | heat | sức nóng; "rất rất nóng" | Từ `extra` bài 4. Không "năng lượng nhiệt", "nhiệt năng" |
 | dung nham · đá nóng chảy | lava; melted rock | dung nham; đá nóng chảy | Như *Bề mặt Trái Đất*. Nhân ngoài Trái Đất: "nhân ngoài" như *Xuống tới lõi Trái Đất* |
@@ -317,7 +323,7 @@ Tên EN · VI khớp từng chữ danh mục. Ý chính là ý của SK-067 mụ
 | Mặt Trời là khí nóng | *Mặt Trời là ngôi sao* | Bài 1 ví dụ ô Chất khí; bài 4 câu w2 ôn | |
 | Thí nghiệm công bằng | *Nước thấm qua đất nào nhanh hơn* | Bài 4 câu q5, q6 (hai viên băng) | |
 | Nước sôi | Không | Bài 4 ý chính hai, ô "Nước sôi" (một trăm độ C) | Vì sao sôi, sôi thấp hơn trên núi: không dạy (chỉ dòng `>`) |
-| Bay hơi, ngưng tụ, sương | *Đại dương* bài 2 (cố ý chưa dùng "bay hơi"); *Thời tiết và thiên tai* bài 1 (mây là giọt nước) | Bài 1–4 **không** dạy; hơi nước chỉ được nhắc là chất khí không nhìn thấy (bài 1, bài 4 ô Nước sôi) | Bài 5, 6 |
+| Bay hơi, ngưng tụ, sương | *Đại dương* bài 2 (cố ý chưa dùng "bay hơi"); *Thời tiết và thiên tai* bài 1 (mây là giọt nước) | Bài 1–4 **không** dạy; hơi nước chỉ được nhắc là chất khí không nhìn thấy (bài 1; SK-152: bài 4 ô Nước sôi không còn nhắc) | Bài 5, 6 |
 
 Ranh giới phần bài 5–7 (từ ghi chú biên tập viên bài 5–7):
 - Vòng tuần hoàn nước không có ở #9; bài 6 chỉ một câu "giọt nước trong mây lớn lên thì rơi thành mưa" (nhắc *Thời tiết và thiên tai* bài 1), để #10 bài 6.
@@ -416,18 +422,19 @@ Ranh giới phần bài 5–7 (từ ghi chú biên tập viên bài 5–7):
 | Bài | Ý 1 → ô (điểm; own) | Ý 2 → ô (điểm; own) | Ý 3 → ô (điểm; own) | Ô không ghép |
 | --- | --- | --- | --- | --- |
 | 1 | Solids (solid, keep, own, shap = 4; own 1: rock với ô All around us) | Liquids (liquid, flow, tak, shap, container = 5; own 1: shap) | Gases (gas, spread, fill, any, spac = 5; own 0) | All around us, Water's three forms |
-| 2 | Air is a gas (air, gas, invisibl, everywher = 4; own 1: air) | Takes up space (air, tak, spac, thing, look, empty, full = 7; own 1) | Signs of air (see, sign, air, bubbl, wind = 5; own 1) | Breathing, Air in soil |
-| 3 | Melting (melt, ice, get, warm, water = 5; own 1: ice) | Freezing (freez, water, get, cold, ice = 5; own 3: water, get, ice với ô Melting) | Same water (ice, water, sam, stuff, different, form = 6; own 2) | Icy poles, Rock melts too |
-| 4 | Zero degrees (water, freez, ice, melt, zero, degre, celsiu = 7; own 4 với ô Melt and freeze) | Boiling (water, hot, boil, hundr, degre, celsiu = 6; own 1: hot với ô Thermometer) | Not all the same (different, thing, melt, temperatur = 4; own 2: ice, melt với ô Zero degrees) | Melt and freeze, Thermometer, With grown-ups |
-| 5 | Evaporating (evaporat, water, turn, vapour, air = 5) | Faster (faster, sun, warmth, wind, mak, water, evaporat = 7) | Still there (still, cannot, see, water, vapour = 5) | Salt left behind, Salt flats |
-| 6 | Condensing (condens, water, vapour, meet, something, cold, turn, drop, say = 9) | Dew (early, morning, dew, form, leav, web = 6) | Clouds and fog (cloud, fog, tiny, droplet, mad, water, vapour = 7) | Into the air |
-| 7 | Ice all year (ice, year, pol, high, mountain, stay = 6) | Glaciers (glacier, thick, ice, slid, slowly, downhill = 6) | Icebergs (ice, float, water, iceberg, hid, underwater = 6) | Frozen water, Melting faster |
+| 2 (SK-152: ô đổi thứ tự, ý hai ↔ ba đổi chỗ; ghép [2,3,5]) | Air is a gas (air, gas, cannot, see, everywher = 5; own 1: air với ô Breathing) | Signs of air (see, sign, air, bubbl, wind = 5; own 2: see, air với ô Air is a gas) | Takes up space (air, tak, spac, thing, look, empty, full = 7; own 1: air với ô Signs of air) | Breathing, Air in soil |
+| 3 (SK-152: ô đổi thứ tự, ghép [2,3,5]) | Melting (melt, ice, warm, turn, water = 5; own 1: ice với ô Icy poles) | Freezing (freez, very, cold, water, turn, ice = 6; own 3: water, turn, ice với ô Melting) | Same water (same, water, ice, stuff, different, form = 6; own 2: ice, water với ô Freezing) | Icy poles, Rock melts too |
+| 4 (SK-152: ghép [3,4,5] giữ) | Zero degrees (water, freez, ice, melt, zero, degre, celsiu = 7; own 4 với ô Melt and freeze) | Boiling (very, hot, water, bubbl, hard, boil = 6; own 1: hot với ô Thermometer) | Not all the same (different, thing, melt, temperatur = 4; own 2: ice, melt với ô Zero degrees) | Melt and freeze, Thermometer, With grown-ups |
+| 5 (SK-152: ô Muối còn lại · Bay hơi · Nhanh hơn · Cánh đồng muối · Vẫn còn đó; ghép [2,3,5]) | Evaporating (puddl, water, air, say, evaporat = 5; own 1: water với ô Salt left behind) | Faster (faster, sun, warmth, wind, mak, water, evaporat = 7; own 2: water, evaporat với ô Evaporating) | Still there (still, gas, cannot, see, call, water, vapour = 7; own 1: water với ô Faster) | Salt left behind, Salt flats |
+| 6 (SK-152: ô Bay vào không khí · Sương · Mây và sương mù · Ngưng tụ; ý đổi thứ tự; ghép [2,3,4]) | Dew (early, morning, drop, form, leav, web, call, dew = 8; own 0 với ô Into the air) | Clouds and fog (cloud, fog, mad, tiny, drop, water = 6; own 1: drop với ô Dew) | Condensing (water, vapour, meet, something, cold, turn, drop, say, condens = 9; own 2: water, drop với ô Clouds and fog) | Into the air |
+| 7 (SK-152: ô Nước đóng băng · Băng quanh năm · Sông băng · Tan nhanh hơn · Tảng băng trôi; ghép [2,3,5]) | Ice all year (ice, year, pol, high, mountain, stay = 6; own 1: ice với ô Frozen water) | Glaciers (glacier, thick, ice, slid, slowly, mountain, call = 7, tám nếu `down` đếm; own 2: ice, mountain với ô Ice all year) | Icebergs (big, piec, ice, float, most, underwater, call, iceberg = 8; own 2 hay thấp hơn: ice, call với ô Glaciers) | Frozen water, Melting faster |
 
-- Bài 5–7: mỗi ý chính trùng nguyên câu chính ô của nó. Dòng gần "yếu" nhất: bài 5 ý 1 chung hai từ với ô Still there (water, vapour); bài 6 ý 1 và ý 3 chung hai từ với ô Into the air (water, vapour); bài 7 ý 3 chung hai từ với ô Frozen water (ice, water). Ô đúng của mỗi ý năm điểm trở lên. Tester vòng 1 (`kp.py`, bản chép `KeyPointPictures.match`) xác nhận 21/21 ý chính ghép đúng ô.
+- Bài 5–7: mỗi ý chính trùng nguyên câu chính ô của nó. Dòng gần "yếu" nhất (SK-152): bài 5 ý 1 (năm điểm; ô khác nhiều nhất hai điểm); bài 6 ý 3 chung hai từ với ô Into the air (water, vapour), ô Condensing chín điểm; bài 7 ý 3 chung hai từ với ô Glaciers (ice, call). Ô đúng của mỗi ý năm điểm trở lên. Máy (`--key-points`, pha A) xác nhận 05 [2,3,5] gap 4, 5, 6; 06 [2,3,4] gap 7, 4, 7; 07 [2,3,5] gap 4, 6, 5. Tester vòng 1 (`kp.py`, bản chép `KeyPointPictures.match`) xác nhận 21/21 ý chính ghép đúng ô.
 - Bài 1: "water", "liquid", "solid", "gas" có ở ô Water's three forms, nên ý hai chung hai từ với ô đó; ô Liquids năm điểm, xếp trước.
-- Bài 2: "air" có ở mọi ô; mỗi ý chính được viết để chung ít nhất bốn từ với ô của nó. Ô Air in soil chung hai từ với ý hai (air, full); ô Takes up space bảy điểm.
-- Bài 3: dòng gần "yếu" nhất là ý hai: ô Freezing năm điểm so với ba điểm ở ô Melting; hai ô cùng câu mẫu "When … gets …, it … into …" nên giữ đúng chữ ý chính trong câu chính ô.
-- Bài 4: dòng gần "yếu" nhất là ý một (ô Melt and freeze bốn điểm vì nhắc lại bài 3); ô Zero degrees trùng nguyên câu ý một nên bảy điểm. Ô With grown-ups chung ba từ với ý hai (boil, water, hot), thấp hơn ô Boiling.
+- Bài 2: "air" có ở mọi ô; mỗi ý chính được viết để chung ít nhất bốn từ với ô của nó. Ô Air in soil chung hai từ với ý ba (air, full); ô Takes up space bảy điểm. SK-152: câu chính ô Air is a gas nay "We cannot see air, but it is everywhere." (ý một ghép ô này năm điểm, hơn ô Signs of air hai điểm); ý hai, ba đổi chỗ để ô cuối Takes up space trả lời câu hỏi trục.
+- Bài 3: dòng gần "yếu" nhất là ý một, hai: hai ô cùng câu mẫu "When … gets …, it turns into …"; ý một ghép ô Melting năm điểm (melt, ice, warm, turn, water) so với ba điểm ở ô Freezing, ý hai ghép ô Freezing sáu điểm so với ba điểm ở ô Melting. SK-152: câu chính nay "turns into" (không "melts", "freezes"), tên "melting", "freezing" ở nhãn ô và ý chính; ô Same water là ô cuối.
+- Bài 4: dòng gần "yếu" nhất là ý một (ô Melt and freeze bốn điểm vì nhắc lại bài 3); ô Zero degrees trùng nguyên câu ý một nên bảy điểm. SK-152: ý hai ghép ô Boiling sáu điểm (very, hot, water, bubbl, hard, boil); ô With grown-ups chung ba từ với ý hai (boil, water, hot), thấp hơn ô Boiling. Ý ba giữ chữ.
+- **SK-152 → ios-dev:** bảng ghép của `QuizWaveOneTests.swift` ~723–729: bài 02 `[2, 3, 4]` → `[2, 3, 5]`; bài 03 `[2, 3, 4]` → `[2, 3, 5]`; bài 01, 04 giữ (đếm tay, chờ `validate --key-points`).
 
 ### Khởi động (giãn cách)
 
@@ -476,7 +483,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 5 | w1 "Ice melts and water freezes at zero degrees Celsius." | Đúng |
 | 5 | w2 "At low tide, the sun dries the rocks." | Đúng |
 | 5 | w3 "In a long drought, ponds and rivers stay full." | Sai |
-| 5 | q1 "We can see water vapour, like a white cloud." | Sai |
+| 5 | q1 "We can see water vapour in the air." (SK-152: bỏ "like a white cloud") | Sai |
 | 5 | q6 `evaporated_water_is_gone` "I cannot see the water. So it is gone forever." | Sai |
 | 6 | w1 "When ponds dry up, their water is gone forever." | Sai |
 | 6 | w2 "Water vapour is a liquid." | Sai |
@@ -499,7 +506,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 2 | q3 "Which ones are pushed by moving air?" | hai |
 | 3 | q3 "Which ones are frozen water?" | hai |
 | 4 | q3 "Which ones need huge heat to melt?" | một |
-| 5 | q3 "Which ones show water evaporating?" (vũng nước mùa khô, cánh đồng muối, bãi đá lúc triều xuống; sai: mưa, thác nước) | ba |
+| 5 | q3 "Which ones show water evaporating?" (SK-152: ao nước vào mùa nóng, cánh đồng muối, đá ướt ven biển; sai: mưa, thác nước) | ba |
 | 6 | q3 "Which ones are tiny water drops floating in air?" (mây, hơi thở trắng; sai: tuyết, dòng sông) | hai |
 | 7 | q3 "Which ones are solids?" (tảng băng trôi; sai: nước biển, sương mù, mưa) | một |
 

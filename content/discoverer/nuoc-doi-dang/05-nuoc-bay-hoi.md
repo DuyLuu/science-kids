@@ -25,16 +25,19 @@ vi: Em nói được nước đi đâu khi vũng nước khô đi.
 > G1–G5: tên bài, Mục tiêu, ý chính chỉ nói hiện tượng tự nhiên. Ví dụ cánh đồng muối: Bô-li-vi-a, Hoa Kỳ (ảnh), nước Úc, Bắc Mỹ; ruộng muối Việt Nam là một ví dụ đứng cạnh, không làm ý chính, không làm ảnh, không làm thẻ (Quyết định 8). Quần áo phơi là đồ vật, chỉ ở ví dụ ô Học.
 
 ## Ý chính
-1.en: Water can evaporate. It turns into water vapour in the air.
-1.vi: Nước có thể bay hơi. Nước biến thành hơi nước, bay vào không khí.
+1.en: Puddle water goes up into the air. We say it evaporates.
+1.vi: Nước trong vũng bay lên không khí. Ta nói nước bay hơi.
 2.en: Sun, warmth and wind make water evaporate faster.
 2.vi: Nắng, hơi ấm và gió làm nước bay hơi nhanh hơn.
-3.en: We cannot see water vapour. The water is still there.
-3.vi: Ta không nhìn thấy hơi nước. Nhưng nước vẫn còn đó.
-> Ba ý của SK-067 mục B bài 5, sửa chữ, không đổi ý. Câu dài nhất chín từ EN. Đi từ điều bé thấy (vũng nước khô đi), tới điều làm nhanh hơn (nắng, ấm, gió), tới điều không thấy được (hơi nước vẫn ở trong không khí).
+3.en: The water is still there, a gas we cannot see. We call it water vapour.
+3.vi: Nước vẫn còn đó, là chất khí mà ta không nhìn thấy được. Ta gọi đó là hơi nước.
+> Ba ý của SK-067 mục B bài 5, giữ ý, sửa chữ cho ý trước, tên sau (K3, K8). Câu dài nhất mười từ EN (đếm tay: 7 · 5 · 8 · 10 · 10 · 5). Đi từ điều bé thấy (vũng nước khô đi), tới điều làm nhanh hơn (nắng, ấm, gió), tới nơi nước đi (vẫn còn trong không khí, là chất khí không thấy được).
 > Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng (bảng ghép ở mục Học).
-> "Hơi nước" lần đầu trong bài (ô `explore_evaporate`) đi kèm "không nhìn thấy được" ở ví dụ một của chính ô đó (SK-067 mục B luật 5).
+> "Hơi nước" lần đầu trong bài ở ý ba và ô Vẫn còn đó, đi kèm "a gas we cannot see" · "chất khí mà ta không nhìn thấy được" ngay trong câu chính (Tên gọi thống nhất). Trước đó trong ô Học không chữ "hơi nước" nào đứng một mình.
+> K1–K16 (SK-152, 09/12): trước trượt K1 (câu chính ô Bay hơi mở bằng "Water can evaporate"), K3 và K8 (ý một, ba mở bằng thuật ngữ, ý ba là "We cannot see water vapour"), K4 (ý "không thấy mà vẫn còn" không có so sánh), K5 (không trục; ô cuối là Cánh đồng muối, không trả lời), K10 (q3 lựa chọn "rocks at low tide", q5 lựa chọn đúng "same dishes, same water" ô Học không nói; q1 giải thích "Clouds are tiny drops" ô Học không nói), K13 (q1, q2, q3, q4 chép định nghĩa), K15 (ô Bay hơi, Nhanh hơn, Cánh đồng muối mỗi ô bốn ví dụ); sau: 0 trượt (đếm tay). K14 tay = 3 (evaporate, water vapour, salt flat; `puddle`, `drought`, `salt`, `shade`, `invisible` đã học ở #1–#8 hoặc bài 02 của chủ đề, `dry` từ thường, `waterhole` bỏ khỏi chữ bé đọc, thay "pond"). Bậc: **viết lại chữ** (đổi thứ tự ô để ô cuối trả lời trục; giữ ảnh, Chơi, ba câu Khởi động).
+> Soát K3, K5, K8, K10, K13 đạt. K3, K8: ý một tả "goes up into the air" rồi "We say it evaporates"; ý ba tả "a gas we cannot see" rồi "water vapour". K5: trục "Where does puddle water go when it dries?", ô Muối còn lại hỏi ở ví dụ hai, ô Vẫn còn đó (ô cuối) trả lời. K8: ý một, hai, ba mỗi ý ≤ 1 thuật ngữ mới (evaporate; evaporate đã học ở ý một; water vapour). K10: w1 ↔ bài 4 ý chính một; w2 ↔ *Đại dương* bài 7 ví dụ hai ô Bám chặt, ô Giữ mình; w3 ↔ *Thời tiết và thiên tai* bài 4 ô Hạn hán ví dụ hai; q1 ↔ ô Vẫn còn đó; q2 ↔ ô Nhanh hơn ví dụ một, ô Bay hơi; q3 ↔ ô Muối còn lại, Nhanh hơn ví dụ hai, Cánh đồng muối; q4 ↔ ô Cánh đồng muối; q5 ↔ ô Nhanh hơn ví dụ ba; q6 ↔ ô Vẫn còn đó. K13: mọi `explanation_*` có "so", "as" hay so sánh "like air".
 > [CẦN KIỂM] Nước bay hơi ở mọi nhiệt độ, kể cả khi trời mát; nắng, hơi ấm, gió và không khí khô làm bay hơi nhanh hơn (USGS Water Science School, mục "Evaporation and the Water Cycle"). Chữ cho trẻ không nói "không khí khô".
+> [CẦN KIỂM] So sánh mới: "like air, we cannot see it, but it is there" (hơi nước là một chất khí trong không khí, như không khí mà bé đã học ở bài 2). Đúng ở điểm được so (không thấy mà vẫn có). Không so với khói, không so với làn trắng.
 
 ## Khởi động
 
@@ -65,6 +68,7 @@ explanation_wrong.en: Ice melts and water freezes at zero degrees Celsius.
 explanation_wrong.vi: Băng tan và nước đóng băng ở không độ C.
 feedback_false.en: Melting and freezing happen at the same mark.
 feedback_false.vi: Băng tan và nước đóng băng ở cùng một mốc.
+> dựa trên bài `nong-len-lanh-di` ý chính một ("Water freezes and ice melts at zero degrees Celsius."; câu này đổi trật tự từ, cùng nghĩa). Nếu G đổi ý chính một bài 4 thì sửa dòng này.
 > Câu khẳng định gần đúng chữ ý chính một của bài 4 (SK-067 mục B bài 4). Hình là ảnh ô `explore_zero` của bài 4 (`_topic.md` mục "Hình dùng chung"), không dùng hình nhiệt kế (hình câu hỏi sẽ thành hình lộ mốc). Bài 4 đổi key ô đó thì sửa dòng này.
 > "độ C" viết như Quyết định 4; nghe thử VI "không độ C".
 
@@ -83,13 +87,14 @@ image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
 answer: true
 hint.en: Remember why snails shut tight at low tide.
 hint.vi: Em nhớ xem vì sao ốc đóng chặt nắp lúc triều xuống nhé.
-explanation_correct.en: Yes! Snails shut tight to keep their water in.
-explanation_correct.vi: Đúng rồi! Ốc đóng chặt nắp để giữ nước trong mình.
+explanation_correct.en: Yes! Snails shut their shells to stay wet.
+explanation_correct.vi: Đúng rồi! Ốc đóng chặt vỏ để giữ cho mình khỏi khô.
 explanation_wrong.en: The sun dries the rocks when the sea goes out.
 explanation_wrong.vi: Nắng làm khô bãi đá khi nước biển rút đi.
 feedback_false.en: Wet rocks in the sun slowly become dry.
 feedback_false.vi: Đá ướt phơi nắng sẽ khô dần.
-> Ôn ví dụ "at low tide, the sun dries the rocks" của ô `explore_tough` *Bờ biển và vùng triều*. Gợi ý trỏ ví dụ "a snail shuts its door to keep water in" của ô `explore_hold` (bằng chứng: con vật phải giữ nước vì đá bị phơi khô), không trỏ tên ô.
+> dựa trên bài `dai-duong/bo-bien-va-vung-trieu` ("at low tide, the sun dries the rocks", ví dụ hai ô Bám chặt/Vùng triều; "a snail or mussel shuts its shell to stay wet", ví dụ một ô Giữ mình, đã soát 09/12 còn đúng chữ).
+> Ôn ví dụ "at low tide, the sun dries the rocks" của *Bờ biển và vùng triều*. Gợi ý trỏ ví dụ ốc "shuts its shell to stay wet" (bằng chứng: con vật phải giữ ẩm vì đá bị phơi khô), không trỏ tên ô.
 
 ### w3
 id: 2f894a59-4918-46c4-a1a7-45d69e1a5227
@@ -106,28 +111,31 @@ image.alt.vi: Mặt đất khô nứt thành nhiều mảng
 answer: false
 hint.en: Think of weeks and weeks with little rain.
 hint.vi: Em nghĩ tới nhiều tuần liền ít mưa nhé.
-explanation_correct.en: In a drought, ponds and rivers get low.
-explanation_correct.vi: Khi hạn hán, ao hồ và sông suối cạn dần.
+explanation_correct.en: With so little rain, ponds and rivers get low.
+explanation_correct.vi: Mưa quá ít nên ao hồ và sông suối cạn dần.
 explanation_wrong.en: Ponds and rivers get low. Where does the water go?
 explanation_wrong.vi: Ao hồ, sông suối cạn dần. Vậy nước đi đâu?
-feedback_true.en: In a drought, the ground dries and cracks.
-feedback_true.vi: Khi hạn hán, đất khô và nứt nẻ.
+feedback_true.en: A drought has too little rain, so water runs low.
+feedback_true.vi: Hạn hán là mưa quá ít, nên nước cạn dần.
+> dựa trên bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han` ô Hạn hán (câu chính "a long time with too little rain"; ví dụ hai "ponds, rivers and wells run low"; đã soát 09/12). Bài đó nay bỏ "the ground dries and cracks" khỏi ô, nên `feedback_true` cũ đổi sang nói thiếu mưa (chữ cùng nghĩa với ô, `version` giữ).
 > Ôn ví dụ hai ô `explore_drought` ("ponds and rivers get low"), viết thành câu đáp án Sai để các câu Đúng/Sai của bài 5 tới 7 không nghiêng về Đúng (bảng Đúng/Sai ở ticket). `explanation_correct` đứng một mình được (SK-047). Hình câu hỏi là hình gốc của ô đó (đất nứt nẻ). Mốc rất xa: ba mươi sáu bài.
 
 ## Học
 
-> Năm ô: ô đầu nhắc lại *Đại dương* bài 2, ba ô giữa ứng với ba ý chính, ô cuối là ví dụ tự nhiên thấy được ở nhiều châu lục:
-> - Muối còn lại: nhắc lại *Đại dương* bài 2 một câu ("nước biển khô đi, muối ở lại"), rồi hỏi "nước đi đâu?". Dùng lại ảnh `explore_dried` của bài đó.
-> - Bay hơi (ý chính một): gọi tên "bay hơi" (Quyết định 8). Ví dụ một nói hơi nước "không nhìn thấy được"; ví dụ ba là đồ vật (quần áo phơi), chỉ là ví dụ; ví dụ bốn nối lại ô đầu.
-> - Nhanh hơn (ý chính hai): ví dụ một là thí nghiệm nắng và râm (nền cho câu q5); ví dụ bốn là ý Oak lesson 15 "bay hơi xảy ra ở mọi nhiệt độ".
-> - Vẫn còn đó (ý chính ba): nước vẫn ở trong không khí; ví dụ bốn báo trước bài 6. Ô không nói câu sửa nguyên văn của `evaporated_water_is_gone`; câu q6 để bé tự áp ý chính ba.
-> - Cánh đồng muối: ví dụ tự nhiên (G1, G3), ruộng muối Việt Nam đứng cạnh (G5, Quyết định 8).
-> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay theo bốn bước của `LessonRecap.swift`): ý một ghép ô Evaporating (evaporat, water, turn, vapour, air = năm); ý hai ghép ô Faster (faster, sun, warmth, wind, mak, water, evaporat = bảy); ý ba ghép ô Still there (still, cannot, see, water, vapour = năm). Ô Salt left behind chung với mỗi ý một từ (water); ô Salt flats chung với ý một, hai một từ (evaporat). Dòng gần "yếu" nhất: ý một chung hai từ với ô Still there (water, vapour), ô của nó năm điểm, xếp trước.
+> Câu hỏi trục: Where does puddle water go when it dries? · Nước trong vũng đi đâu khi vũng khô đi?
+> SK-152 (09/12): ô Muối còn lại hỏi (ví dụ hai, EN và VI đều là câu hỏi); ô Vẫn còn đó (**ô cuối**) trả lời: nước vẫn còn, là chất khí không thấy được trong không khí. **Đổi thứ tự ô:** Muối còn lại · Bay hơi · Nhanh hơn · Cánh đồng muối · Vẫn còn đó (ô Cánh đồng muối chuyển lên trước ô cuối). Ghép ý chính đổi thành ô 2, 3, 5.
+> Năm ô: ô đầu nhắc lại *Đại dương* bài 2, ba ô giữa ứng với ý chính một, hai và ví dụ tự nhiên, ô cuối trả lời trục:
+> - Muối còn lại: nhắc lại *Đại dương* bài 2, 7 một câu ("nước biển khô đi, muối ở lại"), rồi hỏi "nước đi đâu?". Dùng lại ảnh `explore_dried` của bài đó. Hai ví dụ (bỏ "today, we give it a name": câu báo trước, K15).
+> - Bay hơi (ý chính một): tả "nước bay lên không khí", rồi gọi tên (K3, Quyết định 8). Ví dụ hai là so sánh quần áo phơi (K4). Ví dụ ba nối lại ô đầu. Bỏ ví dụ "hơi nước là chất khí…" (hơi nước nay chỉ ở ô cuối, kèm "không nhìn thấy được").
+> - Nhanh hơn (ý chính hai): ví dụ một quần áo ướt phơi nắng và gió; ví dụ hai ao châu Phi mùa nóng (nền cho q3); ví dụ ba là cách làm thí nghiệm công bằng (nền cho q5, K10). Bỏ "gió mang hơi nước đi" (hơi nước chưa dạy ở ô này) và "ngày mát vẫn bay hơi" (K15; ý vẫn ở [CẦN KIỂM] của Ý chính).
+> - Cánh đồng muối: ví dụ tự nhiên (G1, G3), ruộng muối Việt Nam đứng cạnh (G5, Quyết định 8). Bỏ ví dụ bốn (K15: nắng làm nước bay hơi, muối ở lại đã ở ô đầu và ô Bay hơi).
+> - Vẫn còn đó (ý chính ba, ô cuối): tả "nước vẫn còn, là chất khí không thấy được" rồi gọi tên "hơi nước". Ví dụ một là so sánh với không khí (K4, bài 2). Ví dụ ba báo trước bài 6, không nói "ngưng tụ", mây, mưa.
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay theo bốn bước của `LessonRecap.swift`): ý một ghép ô Evaporating (puddl, water, air, say, evaporat = năm; own 1: water với ô Salt left behind); ý hai ghép ô Faster (faster, sun, warmth, wind, mak, water, evaporat = bảy; own 2: water, evaporat với ô Evaporating); ý ba ghép ô Still there (water, still, gas, cannot, see, call, vapour = bảy; own 1: water với ô Faster). Ô Salt left behind, Salt flats không ghép; ô Salt left behind chung với mỗi ý một từ (water). Dòng gần "yếu" nhất: ý ba chung một từ (water) với mọi ô khác.
 
 ### explore
 id: 485e1556-229e-47d5-a81c-93570df2572c
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -145,28 +153,24 @@ examples.1.en: the salt stays on the rock
 examples.1.vi: muối ở lại trên đá
 examples.2.en: but where did the water go?
 examples.2.vi: nhưng nước đã đi đâu?
-examples.3.en: today, we give it a name
-examples.3.vi: hôm nay, mình gọi tên việc này
-> Câu chính đúng chữ câu w2 bài 7 *Đại dương* ("When sea water dries on a rock, salt is left."). Không dạy lại vì sao biển mặn; không nói "hoà tan".
+> K15 (SK-152): hai ví dụ; bỏ "today, we give it a name" (câu báo trước, không sự kiện). Câu chính đúng chữ ví dụ một ô Khô đi của *Đại dương* bài 2 ("sea water dries … salt is left") và câu w2 bài 7. Không dạy lại vì sao biển mặn; không nói "hoà tan". Ví dụ hai là câu hỏi dẫn (K5).
 
 #### group explore_evaporate
 label.en: Evaporating
 label.vi: Bay hơi
 color: gi_dong
-sentence.en: Water can evaporate. It turns into water vapour in the air.
-sentence.vi: Nước có thể bay hơi. Nước biến thành hơi nước, bay vào không khí.
+sentence.en: Puddle water goes up into the air. We say it evaporates.
+sentence.vi: Nước trong vũng bay lên không khí. Ta nói nước bay hơi.
 image.brief: [ảnh] Một vũng nước trên đường đất hoặc mặt đá phẳng sau mưa, đang khô dần dưới nắng: giữa vũng còn nước, quanh mép có một vệt ướt sẫm màu cho thấy vũng từng to hơn; chụp gần vừa, hơi chếch từ trên xuống; không người, chân người, xe, dấu giày rõ, rác, chữ. Câu q2 (thẻ `q2_evaporate`) và từ `evaporate` dùng lại; bài 6 dùng lại ở ô đầu và câu q2. Từ khoá tìm ảnh (EN): drying puddle wet edge sunny ground
 image.alt.en: A small puddle with a dark wet ring around it
 image.alt.vi: Vũng nước nhỏ, quanh mép còn vệt ướt sẫm màu
-examples.1.en: water vapour is a gas you cannot see
-examples.1.vi: hơi nước là chất khí, không nhìn thấy được
-examples.2.en: a puddle gets smaller and smaller, then dries
-examples.2.vi: vũng nước nhỏ dần, nhỏ dần rồi khô hẳn
-examples.3.en: wet clothes on a line dry the same way
-examples.3.vi: quần áo ướt phơi trên dây cũng khô như thế
-examples.4.en: sea water evaporates, and the salt stays
-examples.4.vi: nước biển bay hơi, còn muối ở lại
-> Ví dụ bốn nối lại ô đầu: "nước biển khô đi" của *Đại dương* bài 2 nay có tên là bay hơi.
+examples.1.en: a puddle gets smaller and smaller, then dries
+examples.1.vi: vũng nước nhỏ dần, nhỏ dần rồi khô hẳn
+examples.2.en: wet clothes on a line dry the same way
+examples.2.vi: quần áo ướt phơi trên dây cũng khô như thế
+examples.3.en: sea water evaporates, and the salt stays
+examples.3.vi: nước biển bay hơi, còn muối ở lại
+> K1, K3, K4, K15 (SK-152): câu chính mở bằng thứ bé thấy (vũng nước), tả trước ("goes up into the air"), tên sau ("We say it evaporates"); ba ví dụ (bỏ "water vapour is a gas you cannot see": hơi nước nay chỉ ở ô cuối). Ví dụ hai là so sánh đời thường (quần áo ướt phơi khô, bé tự thấy). Ví dụ ba nối lại ô đầu: "nước biển khô đi" của *Đại dương* bài 2 nay có tên là bay hơi.
 
 #### group explore_faster
 label.en: Faster
@@ -175,38 +179,16 @@ color: do_son
 sentence.en: Sun, warmth and wind make water evaporate faster.
 sentence.vi: Nắng, hơi ấm và gió làm nước bay hơi nhanh hơn.
 image.brief: [ảnh] Một vũng nước uống của thú hoang giữa thảo nguyên châu Phi vào mùa khô: nước đã co lại thành vũng nhỏ, quanh mép là một vành bùn khô nứt nẻ rộng, trời nắng gắt; thú (nếu có) đứng xa, nhỏ, không phải chủ thể; không có ảnh hợp lệ thì lòng sông cạn chỉ còn một vũng nước ở Ô-xtrây-li-a (ứng viên designer `Moonie River was just a puddle…`, CC0), sửa `alt` theo ảnh; không con vật chết hay gầy trơ xương, không người, xe, đường, chữ. Câu q3 (lựa chọn `q3_waterhole`) và hình câu q6 dùng lại; bài 6 câu w1 dùng lại. Từ khoá tìm ảnh (EN): drying waterhole savanna dry season cracked mud
-image.alt.en: A small waterhole with cracked mud around it
-image.alt.vi: Vũng nước nhỏ, quanh mép bùn khô nứt nẻ
-examples.1.en: a puddle in the sun dries before one in shade
-examples.1.vi: vũng nước ngoài nắng khô trước vũng trong bóng râm
-examples.2.en: wind carries the water vapour away
-examples.2.vi: gió mang hơi nước đi chỗ khác
-examples.3.en: in the hot, dry season, lakes in Africa shrink
-examples.3.vi: mùa khô nóng nực, hồ nước ở châu Phi cạn dần
-examples.4.en: on cool days, water still evaporates, just slowly
-examples.4.vi: ngày mát trời, nước vẫn bay hơi, chỉ chậm hơn
-> Ví dụ một là thí nghiệm của Oak lesson 15, 16 nói bằng quan sát (không dụng cụ, không đun nóng; G1, G2), nền cho câu q5. Ví dụ bốn: bay hơi xảy ra ở mọi nhiệt độ (Oak lesson 15).
-> [CẦN KIỂM] Hồ, vũng nước mùa khô cạn đi là do bay hơi cộng nước thấm xuống đất; chữ cho trẻ nói "cạn dần", không nói "chỉ do bay hơi" (SK-067 mục B bài 5). Gió mang hơi nước đi làm nước bay hơi nhanh hơn (USGS Water Science School).
-
-#### group explore_still_there
-label.en: Still there
-label.vi: Vẫn còn đó
-color: cham
-sentence.en: We cannot see water vapour. The water is still there.
-sentence.vi: Ta không nhìn thấy hơi nước. Nhưng nước vẫn còn đó.
-image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
-image.alt.en: Deep blue ocean with no land
-image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
-examples.1.en: the air around us holds water vapour
-examples.1.vi: không khí quanh ta có chứa hơi nước
-examples.2.en: sea water evaporates every day, in every ocean
-examples.2.vi: nước biển bay hơi mỗi ngày, ở khắp các đại dương
-examples.3.en: only the water evaporates; the salt stays behind
-examples.3.vi: chỉ có nước bay hơi, muối thì ở lại
-examples.4.en: next, we see how it turns back into drops
-examples.4.vi: bài sau, mình xem hơi nước trở lại thành giọt nước thế nào
-> Ảnh biển khơi trời trong: chỗ có rất nhiều hơi nước mà mắt không thấy gì. Không vẽ làn khói hay làn trắng cho hơi nước (Quyết định 5). Ví dụ bốn báo trước bài 6, không nói "ngưng tụ", không nói mây, mưa (để không thành vòng tuần hoàn).
-> Từ `water_vapour` dùng lại hình ô này.
+image.alt.en: A small pond with cracked mud around it
+image.alt.vi: Ao nhỏ, quanh mép bùn khô nứt nẻ
+examples.1.en: wet clothes dry fastest in sun and wind
+examples.1.vi: quần áo ướt khô nhanh nhất khi có nắng và gió
+examples.2.en: in the hot season, ponds in Africa shrink
+examples.2.vi: mùa nóng, những ao nước ở châu Phi cạn dần
+examples.3.en: to test sun, keep the dishes and water the same
+examples.3.vi: muốn thử nắng, phải giữ đĩa và lượng nước giống nhau
+> K10, K15 (SK-152): ba ví dụ (trước bốn). Ví dụ một là chữ K10 của q2 và gốc của gợi ý "quần áo phơi"; ví dụ hai là chữ K10 của lựa chọn đúng q3 (ao nước mùa nóng); ví dụ ba là cách thử công bằng (nền cho q5, đúng chữ lựa chọn đúng "same dishes, same water"; thí nghiệm bằng quan sát, không dụng cụ, không đun nóng; G1, G2). Bỏ "gió mang hơi nước đi" (hơi nước chưa dạy ở ô này), bỏ "ngày mát vẫn bay hơi" (K15). `alt` đổi "waterhole" → "pond" (K14: tên vật, bỏ khỏi chữ bé đọc; ảnh giữ; lựa chọn q3, hình q6, câu w1 bài 6 đổi `alt` theo).
+> [CẦN KIỂM] Ao, vũng nước mùa khô cạn đi là do bay hơi cộng nước thấm xuống đất; chữ cho trẻ nói "cạn dần", không nói "chỉ do bay hơi" (SK-067 mục B bài 5). Quần áo ướt khô nhanh hơn khi có nắng và gió (USGS Water Science School).
 
 #### group explore_salt_flat
 label.en: Salt flats
@@ -223,10 +205,27 @@ examples.2.en: Australia and North America have salt flats too
 examples.2.vi: nước Úc và Bắc Mỹ cũng có cánh đồng muối
 examples.3.en: in Vietnam, people dry sea water in salt fields
 examples.3.vi: ở Việt Nam, người ta phơi nước biển trên ruộng muối
-examples.4.en: the sun evaporates the water, and salt stays
-examples.4.vi: nắng làm nước bay hơi, muối ở lại
-> Ruộng muối chỉ là ví dụ ba, đứng cạnh cánh đồng muối tự nhiên ở ba châu lục (Quyết định 8, G2, G5); không có ảnh ruộng muối, không có người làm muối.
+> K15 (SK-152): bỏ ví dụ bốn "the sun evaporates the water, and salt stays" (đã ở ô đầu và ô Bay hơi). Ruộng muối chỉ là ví dụ ba, đứng cạnh cánh đồng muối tự nhiên ở ba châu lục (Quyết định 8, G2, G5); không có ảnh ruộng muối, không có người làm muối. Ô chuyển lên trước ô cuối để ô cuối trả lời trục (K5). K10: q4 (hồ đầy → hồ nhỏ → mặt muối) dựa vào câu chính "salty lakes evaporate, white salt flats are left".
 > [CẦN KIỂM] Salar de Uyuni (Bô-li-vi-a) là cánh đồng muối lớn nhất thế giới, rộng khoảng mười nghìn ki-lô-mét vuông; cánh đồng muối hình thành khi hồ nước mặn khô đi (NASA Earth Observatory có bài về Uyuni). Nước Úc có hồ muối Ây-rơ (Kati Thanda); Bắc Mỹ có Bonneville, Badwater. Chữ cho trẻ không đưa số.
+
+#### group explore_still_there
+label.en: Still there
+label.vi: Vẫn còn đó
+color: cham
+sentence.en: The water is still there, a gas we cannot see. We call it water vapour.
+sentence.vi: Nước vẫn còn đó, là chất khí mà ta không nhìn thấy được. Ta gọi đó là hơi nước.
+image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
+image.alt.en: Deep blue ocean with no land
+image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
+examples.1.en: like air, we cannot see it, but it is there
+examples.1.vi: giống không khí, ta không thấy nhưng nó vẫn ở đó
+examples.2.en: sea water evaporates every day, in every ocean
+examples.2.vi: nước biển bay hơi mỗi ngày, ở khắp các đại dương
+examples.3.en: next, we see how it turns back into drops
+examples.3.vi: bài sau, mình xem nó trở lại thành giọt nước thế nào
+> **Ô cuối, trả lời trục** (K5): nước đi vào không khí và vẫn còn. K3, K4, K8 (SK-152): tả trước ("still there, a gas we cannot see"), tên sau ("water vapour"); so sánh "like air" (bài 2: không khí không thấy mà ở khắp nơi). Ba ví dụ (bỏ "the air around us holds water vapour", ý đã ở ví dụ một; bỏ "only the water evaporates; the salt stays behind", đã ở ô đầu, ô Bay hơi). Ô không nói câu sửa nguyên văn của `evaporated_water_is_gone`; câu q6 để bé tự áp ý chính ba.
+> Ảnh biển khơi trời trong: chỗ có rất nhiều hơi nước mà mắt không thấy gì. Không vẽ làn khói hay làn trắng cho hơi nước (Quyết định 5). Ví dụ ba báo trước bài 6, không nói "ngưng tụ", không nói mây, mưa (để không thành vòng tuần hoàn).
+> Từ `water_vapour` dùng lại hình ô này.
 
 ### new_words
 id: f7296e84-13f7-4adc-a8d3-95d307b6618c
@@ -350,21 +349,22 @@ id: 3115214e-5f2e-420b-8c00-7f2a567cb538
 format: true_false
 version: 1
 dok: 1
-prompt.en: We can see water vapour, like a white cloud.
-prompt.vi: Ta nhìn thấy được hơi nước, như một đám mây trắng.
+prompt.en: We can see water vapour in the air.
+prompt.vi: Ta nhìn thấy được hơi nước trong không khí.
 image.brief: Dùng lại hình `tray_lake` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): lake calm trees shore
 image.alt.en: A calm lake with trees
 image.alt.vi: Hồ nước có hàng cây
 answer: false
 hint.en: Look at the air above the lake.
 hint.vi: Em nhìn khoảng không khí trên mặt hồ nhé.
-explanation_correct.en: Water vapour is a gas we cannot see.
-explanation_correct.vi: Hơi nước là chất khí mà ta không nhìn thấy được.
-explanation_wrong.en: We cannot see water vapour. Clouds are tiny drops.
-explanation_wrong.vi: Ta không nhìn thấy hơi nước. Mây là những giọt nước nhỏ.
-feedback_true.en: The air over a lake looks clear, yet holds vapour.
+explanation_correct.en: Like air, water vapour is a gas we cannot see.
+explanation_correct.vi: Giống không khí, hơi nước là chất khí mà ta không nhìn thấy.
+explanation_wrong.en: We cannot see water vapour. It is in the air.
+explanation_wrong.vi: Ta không nhìn thấy hơi nước. Hơi nước ở trong không khí.
+feedback_true.en: The air over a lake looks clear, but holds vapour.
 feedback_true.vi: Không khí trên mặt hồ trông trong vắt, nhưng vẫn có hơi nước.
-> DOK 1: nhớ lại ý chính ba và ví dụ một ô Bay hơi. Câu đáp án Sai (Quyết định 5: hơi nước không nhìn thấy; mây là giọt nước, đã học ở *Nắng, mưa, gió, mây*), để bảng Đúng/Sai của chủ đề cân (`_topic.md` đề nghị bài 5–7 nghiêng về Sai). Không gắn `misconception:` (câu q6 mới gắn). `explanation_correct` đứng một mình được (SK-047). Hình là mặt hồ và khoảng trời trong (tình huống), không có làn trắng nào.
+> dựa trên ô Vẫn còn đó (câu chính "a gas we cannot see"; ví dụ một "like air"). K10, K13 (SK-152): bỏ "like a white cloud" khỏi câu hỏi (gieo ý hơi nước giống mây; Quyết định 5) và bỏ "Clouds are tiny drops" khỏi giải thích (ô Học bài này không nói). `version` giữ (đổi chữ, đáp án cùng nghĩa: câu vẫn Sai).
+> DOK 1: nhớ lại ý chính ba. Câu đáp án Sai (Quyết định 5: hơi nước không nhìn thấy), để bảng Đúng/Sai của chủ đề cân (`_topic.md` đề nghị bài 5–7 nghiêng về Sai). Không gắn `misconception:` (câu q6 mới gắn). `explanation_correct` đứng một mình được (SK-047). Hình là mặt hồ và khoảng trời trong (tình huống), không có làn trắng nào.
 
 ### q2
 id: 40b9f461-6c38-4b26-9d8d-92dad23444ed
@@ -381,10 +381,11 @@ sentence.vi: Dưới nắng ấm, nước trong vũng sẽ từ từ {1}.
 answers: q2_evaporate
 hint.en: Think of wet clothes drying on a sunny line.
 hint.vi: Em nghĩ tới quần áo ướt phơi ngoài nắng nhé.
-explanation_correct.en: The water turns into water vapour in the air.
-explanation_correct.vi: Nước biến thành hơi nước, bay vào không khí.
-explanation_wrong.en: In the sun, puddle water will evaporate.
-explanation_wrong.vi: Dưới nắng, nước trong vũng sẽ bay hơi.
+explanation_correct.en: Water goes up into the air, so the puddle shrinks.
+explanation_correct.vi: Nước bay lên không khí, nên vũng nước nhỏ dần.
+explanation_wrong.en: Sun warms the puddle, so its water evaporates.
+explanation_wrong.vi: Nắng sưởi ấm vũng nước, nên nước trong vũng bay hơi.
+> dựa trên ô Nhanh hơn (câu chính "Sun, warmth and wind make water evaporate faster"; ví dụ một quần áo ướt phơi nắng) và ô Bay hơi. K13 (SK-152): hai giải thích có "so". `version` giữ.
 > Câu Từ mới (SK-047): ô trống là từ core `evaporate`. Câu không chứa gốc "evaporat". Ba thẻ cùng là động từ nguyên mẫu, cùng là đổi dạng của nước (bay hơi, đóng băng, tan), để bé phải phân biệt ba việc. Ba thẻ là ảnh chụp, hình câu hỏi là ảnh chụp.
 
 #### bank q2_freeze
@@ -415,7 +416,7 @@ image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
 ### q3
 id: c4497d85-fea9-435a-a402-71bdfad768de
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which ones show water evaporating?
 prompt.vi: Những hình nào cho thấy nước đang bay hơi?
@@ -426,20 +427,21 @@ image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
 hint.en: Look for places where water is getting less.
 hint.vi: Em tìm những nơi nước đang ít dần đi nhé.
-explanation_correct.en: Water leaves ponds, salt lakes and wet rocks as vapour.
-explanation_correct.vi: Nước rời ao hồ, hồ nước mặn và đá ướt thành hơi nước.
-explanation_wrong.en: Water evaporates from the waterhole, salt flat and rocks.
-explanation_wrong.vi: Nước bay hơi ở vũng nước, cánh đồng muối và bãi đá.
-> DOK 2: phân loại năm ảnh theo ý chính một: nơi nước đang rời đi (bay hơi) và nơi nước đang đổ xuống (mưa, thác). **Ba đáp án đúng**, trông khác hẳn nhau (bùn nâu thảo nguyên, mặt muối trắng, bãi đá phủ rong). Nhãn và `alt` của ba đáp án đúng không có chữ "dry", "drying", "evaporate" (luật ảnh 4 ở SK-067 mục E). Năm ảnh chụp.
+explanation_correct.en: Their water goes up into the air, so they shrink.
+explanation_correct.vi: Nước của chúng bay lên không khí, nên chúng nhỏ dần.
+explanation_wrong.en: These lose water into the air. Rain adds water.
+explanation_wrong.vi: Những thứ này mất nước vào không khí. Mưa thì thêm nước.
+> dựa trên ô Muối còn lại (đá ướt ven biển: "sea water dries on a rock"), ô Nhanh hơn ví dụ hai (ao châu Phi mùa nóng), ô Cánh đồng muối (câu chính). K10, K13 (SK-152): đổi nhãn "a waterhole" → "a pond in the hot season" (đúng chữ ví dụ hai ô Nhanh hơn), "rocks at low tide" → "wet rocks by the sea" (đúng ô Muối còn lại); giải thích có "so". **`version` 1 → 2** (lựa chọn đổi nhãn).
+> DOK 2: phân loại năm ảnh theo ý chính một: nơi nước đang rời đi (bay hơi) và nơi nước đang đổ xuống (mưa, thác). **Ba đáp án đúng**, trông khác hẳn nhau (bùn nâu thảo nguyên, mặt muối trắng, ghềnh đá đen ướt). Nhãn và `alt` của ba đáp án đúng không có chữ "dry", "drying", "evaporate" (luật ảnh 4 ở SK-067 mục E). Năm ảnh chụp.
 > Hình câu hỏi (gió trên đồng lúa) không phải lựa chọn nào; app ẩn hình này khi mọi lựa chọn có hình.
 
 #### option q3_waterhole
 correct: true
-label.en: a waterhole
-label.vi: một vũng nước
+label.en: a pond in the hot season
+label.vi: một ao nước vào mùa nóng
 image.brief: Dùng lại hình `explore_faster`. Từ khoá tìm ảnh (EN): drying waterhole savanna dry season cracked mud
-image.alt.en: A small waterhole with cracked mud around it
-image.alt.vi: Vũng nước nhỏ, quanh mép bùn khô nứt nẻ
+image.alt.en: A small pond with cracked mud around it
+image.alt.vi: Ao nhỏ, quanh mép bùn khô nứt nẻ
 
 #### option q3_rain
 correct: false
@@ -471,11 +473,11 @@ image.alt.vi: Thác nước đổ qua vách đá
 
 #### option q3_rocks
 correct: true
-label.en: rocks at low tide
-label.vi: bãi đá lúc triều xuống
-image.brief: Dùng lại hình `q3_low_rocks` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): low tide rocks seaweed exposed shore
-image.alt.en: Seaweedy rocks out of the water
-image.alt.vi: Bãi đá phủ rong lộ khỏi mặt nước
+label.en: wet rocks by the sea
+label.vi: đá ướt ven biển
+image.brief: Dùng lại hình `tray_shore_rocks` ở bài `be-mat-trai-dat/nui-lua` (cắt 4:5, phần đá và mép biển). Từ khoá tìm ảnh (EN): dark wet rocks by the sea
+image.alt.en: Dark wet rocks beside the sea
+image.alt.vi: Ghềnh đá đen ướt cạnh biển
 
 ### q4
 id: 5cb88307-4598-4579-a841-ff47010faed6
@@ -492,8 +494,9 @@ hint.en: Think what the hot sun does, day after day.
 hint.vi: Em nghĩ xem ngày này qua ngày khác, nắng nóng làm gì nhé.
 explanation_correct.en: Yes! Only the water evaporates, so the salt stays.
 explanation_correct.vi: Đúng rồi! Chỉ có nước bay hơi, nên muối ở lại.
-explanation_wrong.en: A full lake, then a smaller lake, then salt.
-explanation_wrong.vi: Hồ đầy nước, rồi hồ nhỏ lại, rồi còn muối.
+explanation_wrong.en: The lake shrinks as water leaves. Only salt is left.
+explanation_wrong.vi: Hồ nhỏ dần khi nước rời đi. Chỉ còn lại muối.
+> dựa trên ô Cánh đồng muối (câu chính "When salty lakes evaporate, white salt flats are left") và ô Muối còn lại (câu chính "salt is left"). K13 (SK-152): giải thích sai nói vì sao (nước rời đi, muối ở lại). `version` giữ.
 > DOK 2: xếp ba bước của một quá trình bằng ý chính một và ô Cánh đồng muối. Chuỗi ba khung giấy cắt cùng cảnh (cùng dãy đồi làm mốc, cùng Mặt Trời, cùng ánh sáng), vì không có loạt ảnh thật cùng một hồ (luật ảnh 5, SK-067 mục E). Thẻ dọc khoảng 0,72:1, vẽ riêng từng thẻ, không `same_as`. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
 
 #### item q4_salt
@@ -531,15 +534,15 @@ hint.en: Only one thing should differ: sun or shade.
 hint.vi: Chỉ một điều được khác nhau thôi: nắng hay râm.
 explanation_correct.en: Yes! Same dishes, same water. Only the place changes.
 explanation_correct.vi: Đúng rồi! Cùng loại đĩa, cùng lượng nước. Chỉ khác chỗ đặt.
-explanation_wrong.en: The fair pair has the same dishes and water.
-explanation_wrong.vi: Cặp công bằng có đĩa giống nhau và nước bằng nhau.
+explanation_wrong.en: A fair test changes only one thing: sun or shade.
+explanation_wrong.vi: Thử công bằng chỉ đổi một điều: nắng hay râm.
+> dựa trên ô Nhanh hơn ví dụ ba ("to test sun, keep the dishes and water the same"). K10, K13 (SK-152): lựa chọn đúng "two same dishes, same water" nay có chữ trong ô; hai `feedback` của lựa chọn sai chỉ nói "khác một điều ngoài nắng" (bỏ "a wide dish dries faster", "less water dries first": ô không nói; K10). Hai `feedback` đổi chữ, lựa chọn không đổi: `version` giữ.
 > Thí nghiệm công bằng của Oak lesson 15, 16 (SK-067 mục B bài 5, Quiz gợi ý), không đun nóng (G1). Ba lựa chọn là ba cặp đồ đựng vẽ cùng nét, cùng nền, cùng cỡ khung (thẻ lựa chọn 5:2); bé phải nhìn kỹ cỡ đĩa và mực nước. Lựa chọn đúng không phải hình duy nhất khác kiểu.
-> [CẦN KIỂM] Đĩa rộng, nông khô nhanh hơn cốc sâu chứa cùng lượng nước vì mặt nước rộng hơn (feedback của `q5_sizes`).
 
 #### option q5_sizes
 correct: false
-feedback.en: A wide dish dries faster than a deep cup.
-feedback.vi: Đĩa rộng khô nhanh hơn cốc sâu.
+feedback.en: A dish and a cup differ. Change only one thing.
+feedback.vi: Đĩa và cốc khác nhau. Chỉ nên đổi một điều thôi.
 label.en: a wide dish and a deep cup
 label.vi: một đĩa rộng và một cốc sâu
 image.brief: [hình vẽ] Giấy cắt style E (SK-067), thẻ 5:2: một đĩa nông rộng có nước và một cốc sâu hẹp có nước, đặt cạnh nhau, nhìn chéo từ trên xuống; nền kem trơn. Không mũi tên, không chữ, không số, không vạch đo, không nét viền.
@@ -556,8 +559,8 @@ image.alt.vi: Hai đĩa nước giống nhau
 
 #### option q5_amounts
 correct: false
-feedback.en: Less water dries first, so this is not fair.
-feedback.vi: Ít nước thì khô trước, nên chưa công bằng.
+feedback.en: The water amounts differ. Change only one thing.
+feedback.vi: Lượng nước khác nhau. Chỉ nên đổi một điều thôi.
 label.en: one full dish, one half full
 label.vi: một đĩa đầy, một đĩa vơi
 image.brief: [hình vẽ] Giấy cắt style E (SK-067), thẻ 5:2: hai đĩa nông giống hệt nhau đặt cạnh nhau, một đĩa đầy nước, một đĩa chỉ có nửa nước; nhìn chéo từ trên xuống; nền kem trơn. Không mũi tên, không chữ, không số, không vạch đo, không nét viền.
@@ -582,17 +585,18 @@ labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
-image.brief: Dùng lại hình `explore_faster`. Từ khoá tìm ảnh (EN): drying waterhole savanna dry season cracked mud
-image.alt.en: A small waterhole with cracked mud around it
-image.alt.vi: Vũng nước nhỏ, quanh mép bùn khô nứt nẻ
-hint.en: Think about the air above the dry pond.
-hint.vi: Em nghĩ tới không khí phía trên vũng nước đã cạn nhé.
+image.brief: Dùng lại hình của từ `puddle` (khối từ vựng của bài này), cắt 4:3. Từ khoá tìm ảnh (EN): puddle on dirt path
+image.alt.en: A puddle on a flat dirt path
+image.alt.vi: Vũng nước trên đường đất phẳng
+hint.en: Think about the air above the drying puddle.
+hint.vi: Em nghĩ tới không khí phía trên vũng nước đang cạn nhé.
 explanation_correct.en: The water became invisible water vapour in the air.
 explanation_correct.vi: Nước đã thành hơi nước bay vào không khí, mắt không nhìn thấy được.
 explanation_wrong.en: The water evaporated into the air. It is not gone.
 explanation_wrong.vi: Nước đã bay hơi vào không khí. Nước không mất đi.
 feedback_true.en: We cannot see water vapour, but it is there.
 feedback_true.vi: Ta không nhìn thấy hơi nước, nhưng nó vẫn ở đó.
+> dựa trên ô Vẫn còn đó (câu chính "The water is still there, a gas we cannot see"; ví dụ một "like air"). K10, K13 (SK-152): giải thích đúng nói "invisible" (từ core bài 2, đã học) và có nơi nước đi ("in the air"); chữ không đổi, `version` giữ.
 > DOK 3: bắt lỗi một lập luận "không thấy, vậy là không còn" (vế đầu đúng: mắt không thấy nước; kết luận sai: nước mất hẳn). Bé phải dùng ý chính ba và ví dụ một ô Bay hơi. Lời Na hai câu, năm và sáu từ EN. Cả màn khoảng hai mươi hai từ EN.
 > `explanation_correct` đúng chữ `correction` của `evaporated_water_is_gone` ở `_topic.md` ("invisible" là từ `core` bài 2), đứng một mình được (thẻ "Ý sai → Ý đúng", SK-047). Hình là tình huống (vũng nước gần cạn), không phải bằng chứng. Gợi ý trỏ chỗ cần nghĩ (không khí phía trên), không trỏ tên ô.
 
@@ -680,14 +684,15 @@ image.alt.vi: Cánh đồng muối sáng loáng như tấm gương
 - **Giỏ Chơi (SK-117 lô 2):** ba ảnh giỏ khác sáu thẻ. Hai thẻ mới dùng lại `arrange_noon` (*Cần ánh sáng để nhìn thấy*), `tray_air` (*Lá làm thức ăn cho cây*); cả hai đã là ảnh vuông 1:1. Bỏ món `tray_bright_sun`, `tray_windy_field` (ảnh của chúng nay là ảnh giỏ Nắng, Gió).
 - **Dùng lại từ bài 3, bài 4 của chủ đề** (key theo `_topic.md` mục "Hình dùng chung"): bài 4 `explore_zero` (câu w1); bài 3 `explore_freeze` (thẻ `q2_freeze`), `explore_melt` (thẻ `q2_melt`).
 - **Dùng lại từ chủ đề khác:** *Đại dương* bài 2 `explore_dried`; *Đại dương* bài 3 `q3_low_rocks`, `explore_wind`, `q3_waterfall` (trước SK-117 khoá `tray_low_rocks`, `tray_waterfall`); *Núi lửa* `q3_sun` (designer vòng 2, 24/11: `tray_rain` nay là ảnh riêng giọt mưa xuống vũng nước, không dùng lại `q1_rain`); *Động đất và sóng thần* `q2`; *Vỏ Trái Đất* `tray_deep_ocean`; *Đất và nước trên Trái Đất* `tray_lake`; *Hô hấp* bài 1 `w1`; *Các loại đất ở Việt Nam* `tray_desert`; *Nắng, mưa, gió, mây* `explore_cloudy`; *Dưới lớp đất là gì* `tray_puddle` (ảnh chụp). Không dùng hình vẽ nét cũ của #1 tới #6.
-- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_evaporate` (ô Học, thẻ `q2_evaporate`, từ `evaporate`); `explore_faster` (ô Học, lựa chọn `q3_waterhole`, hình câu q6); `explore_salt_flat` (ô Học, lựa chọn `q3_salt_flat`, từ `salt_flat`); `q3_low_rocks` của *Đại dương* bài 3 (câu w2, lựa chọn `q3_rocks`, từ `dry`); `tray_deep_ocean` (ô Vẫn còn đó, từ `water_vapour`); `q3_sun` (ảnh giỏ Nắng, hình câu q2); `tray_rain` (thẻ Chơi, lựa chọn `q3_rain`); `w1` của *Hô hấp* (ảnh giỏ Gió, hình câu q3); `explore_wind`, `tray_desert`, `explore_cloudy`, `arrange_noon`, `tray_air` (thẻ Chơi, một chỗ). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác.
+- **Dùng lại trong bài (không ảnh nào quá ba chỗ):** `explore_evaporate` (ô Học, thẻ `q2_evaporate`, từ `evaporate`); `explore_faster` (ô Học, lựa chọn `q3_waterhole`; hình câu q6 từ vòng 2 SK-152 dùng ảnh vũng nước của từ `puddle`); `explore_salt_flat` (ô Học, lựa chọn `q3_salt_flat`, từ `salt_flat`); `q3_low_rocks` của *Đại dương* bài 3 (câu w2, từ `dry`; lựa chọn `q3_rocks` từ vòng 2 SK-152 dùng `tray_shore_rocks` của *Núi lửa*); `tray_deep_ocean` (ô Vẫn còn đó, từ `water_vapour`); `q3_sun` (ảnh giỏ Nắng, hình câu q2); `tray_rain` (thẻ Chơi, lựa chọn `q3_rain`); `w1` của *Hô hấp* (ảnh giỏ Gió, hình câu q3); `explore_wind`, `tray_desert`, `explore_cloudy`, `arrange_noon`, `tray_air` (thẻ Chơi, một chỗ). Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác.
 - **Không dùng:** ruộng muối, người làm muối (Quyết định 8); nồi, ấm, bếp, máy sấy; ảnh có thang nhiệt độ, nhiệt kế; làn khói hay làn trắng gợi "hơi nước" (Quyết định 5); bản đồ, ảnh vệ tinh.
 - **Màu:** Học: Muối còn lại `vang_hoe`, Bay hơi `gi_dong`, Nhanh hơn `do_son`, Vẫn còn đó `cham`, Cánh đồng muối `nau_dat`. Chơi: giỏ Nắng `vang_hoe`, Gió `gi_dong`, Lâu khô `cham`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: evaporate, water_vapour, dry).
+  - Học: `explore_groups` (`explore`, năm nhóm, **`version` 2**; SK-152 đổi thứ tự: Muối còn lại · Bay hơi · Nhanh hơn · Cánh đồng muối · Vẫn còn đó; **ghép ý chính đổi thành ô 2, 3, 5**, ios-dev sửa `QuizWaveOneTests` ~723–729 và `KeyPointPicturesTests`), `word_list` (`new_words`, ba từ core: evaporate, water_vapour, dry; thêm hai từ extra puddle, salt_flat).
+  - SK-152: `q3` **`version` 2** (hai lựa chọn đổi nhãn: "a pond in the hot season", "wet rocks by the sea"); `alt` "waterhole" → "pond" ở ô Nhanh hơn, lựa chọn `q3_waterhole`, hình câu q6 (và câu w1 bài 6); `q1` bỏ "like a white cloud" khỏi câu hỏi (đáp án vẫn Sai).
   - Chơi: `sort_into_groups` (`tray`, giữ `id` khay cũ, SK-117 lô 2): ba giỏ mở cùng lúc, mỗi giỏ có ảnh; sáu thẻ, hai thẻ mỗi giỏ, thẻ nào cũng có `feedback`.
   - Khởi động: `true_false` (w1 Đúng, `recall_from.lesson: nuoc-doi-dang/nong-len-lanh-di`; w2 Đúng, `recall_from.lesson: dai-duong/bo-bien-va-vung-trieu`; w3 Sai, `recall_from.lesson: thoi-tiet-va-thien-tai/lu-lut-va-han-han`). DOK 1.
   - Quiz: `true_false` (q1 Sai; q6 Sai, `speaker: na`, `misconception: evaporated_water_is_gone`), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, ba đúng), `order_sequence` (q4, ba thẻ), `single_choice` (q5, ba lựa chọn). Năm format. DOK 1, 1, 2, 2, 2, 3.
