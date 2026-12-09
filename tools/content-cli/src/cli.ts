@@ -56,8 +56,8 @@ const TERMS_USAGE = `Cách dùng (báo cáo thuật ngữ K14, SK-128):
                         [--below] [--unbold off|topic|group|all] [--json] [--unknown-limit <n>] [--out <file>] [--content-root <thư mục>]
   Từ gốc repo: npm --prefix tools/content-cli run terms -- content/scientist/cac-vi-sao-va-vu-tru
 
-terms: với mỗi bài (không có đối số: cả kho), theo THỨ TỰ HỌC trong cùng nhóm tuổi (Scientist: chủ đề 1, 2, 3, 4, 7, 8, 5, 6, 9;
-     Explorer, Discoverer: theo order; trong chủ đề theo số bài; bài và chủ đề lưu kho bỏ qua), in:
+terms: với mỗi bài (không có đối số: cả kho), theo THỨ TỰ HỌC trong cùng nhóm tuổi (mọi nhóm: theo order của chủ đề,
+     order là vị trí học; trong chủ đề theo số bài; bài và chủ đề lưu kho bỏ qua), in:
        - thuật ngữ mới (K14 máy): từ in đậm, từ ở ## Từ vựng (core, extra), nhãn thẻ Chơi và nhãn ô Học, chưa có ở bài trước
          trong nhóm, cùng gốc tính một (supernova, supernovas), không tính cụm chỉ gồm từ thường (data/common-words-en.txt,
          data/non-concept-words-en.txt); mỗi từ kèm file:dòng lần đầu trong bài và nguồn (bold, vocab, label);

@@ -1,7 +1,7 @@
 // SK-128: the lessons of an age group in learning order (the order "đã học" is counted in).
-//   Explorer, Discoverer: topic `order`, then lesson number. Scientist: topics in the order
-//   1, 2, 3, 4, 7, 8, 5, 6, 9 (`order` of _topic.md is the syllabus number; neither syllabus.json
-//   nor _topic.md says the learning order, so it is the constant below, as docs/autopilot.md has it).
+//   Every group: topic `order`, then lesson number. `order` of _topic.md IS the learning position
+//   (syllabus.md section 5 "Thứ tự học" column; Scientist: 5 Vòng đời, 6 Đa dạng sự sống, 7 Lịch sử
+//   Trái Đất, 8 Di truyền). The old 1, 2, 3, 4, 7, 8, 5, 6, 9 list was the topic CODE (#), not `order` (SK-153).
 //   Archived topics and lessons are left out (never published, never learnt).
 import { existsSync, statSync } from "node:fs";
 import path from "node:path";
@@ -9,8 +9,8 @@ import { AGE_GROUPS } from "../build/rules.ts";
 import { isArchived, LESSON_NAME, lessonFilesOf, readParsed, TOPIC_FILE, topicDirsUnder } from "../markdown/files.ts";
 import type { ParsedMd } from "../markdown/syntax.ts";
 
-/** Learning order of the `order` values of a group, where it is not 1, 2, 3… (pm 02/12, SK-100). */
-export const LEARNING_ORDER: Readonly<Record<string, readonly number[]>> = { scientist: [1, 2, 3, 4, 7, 8, 5, 6, 9] };
+/** Optional per-group list of `order` values in learning order, for a group whose `order` is not the learning position. None today (SK-153). */
+export const LEARNING_ORDER: Readonly<Record<string, readonly number[]>> = {};
 
 /** Groups from the youngest, as the app lists them ("below" = the ones before). */
 export const GROUP_RANK: readonly string[] = ["explorer", "discoverer", "scientist"];

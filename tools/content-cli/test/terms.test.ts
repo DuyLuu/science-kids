@@ -394,8 +394,8 @@ describe("thứ tự học: bài sau không tính lại từ ở bài trước",
 });
 
 describe("group: thứ tự chủ đề và bài", () => {
-  test("Scientist đọc theo 1, 2, 3, 4, 7, 8, 5, 6, 9; bài và chủ đề lưu kho bỏ qua; Discoverer theo order", () => {
-    assert.deepEqual([1, 2, 3, 4, 5, 6, 7, 8, 9].map((order) => learningRank("scientist", order)), [1, 2, 3, 4, 7, 8, 5, 6, 9]);
+  test("Scientist đọc theo order 1…9 (order là vị trí học, SK-153); bài và chủ đề lưu kho bỏ qua; Discoverer theo order", () => {
+    assert.deepEqual([1, 2, 3, 4, 5, 6, 7, 8, 9].map((order) => learningRank("scientist", order)), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
     assert.deepEqual([1, 2, 3].map((order) => learningRank("discoverer", order)), [1 + 0, 2 + 0, 3 + 0]);
     const root = mkdtempSync(path.join(tmpdir(), "terms-group-"));
     try {
@@ -409,11 +409,34 @@ describe("group: thứ tự chủ đề và bài", () => {
       topic("scientist", "old", 3, true);
       topic("discoverer", "d1", 1);
       const slugs = groupLessons(root, "scientist", (file) => file).map((lesson) => `${lesson.topicSlug}/${lesson.lessonOrder}`);
-      assert.deepEqual(slugs.filter((slug) => slug.endsWith("/1")).map((slug) => slug.split("/")[0]), ["t1", "t2", "t3", "t4", "t7", "t8", "t5", "t6", "t9"]);
+      assert.deepEqual(slugs.filter((slug) => slug.endsWith("/1")).map((slug) => slug.split("/")[0]), ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]);
       assert.ok(!slugs.some((slug) => slug.startsWith("old/")), "chủ đề lưu kho");
       assert.ok(!slugs.includes("t6/2"), "bài lưu kho");
       assert.deepEqual(slugs.slice(0, 2), ["t1/1", "t1/2"], "trong chủ đề theo số bài");
       assert.ok(groupLessons(root, "discoverer", (file) => file).every((lesson) => lesson.group === "discoverer"));
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  });
+});
+
+describe("group: từ ở chủ đề order 6 đã học khi tới order 7, không ngược lại (SK-153)", () => {
+  test("Scientist: bacteria dạy ở order 6 (Đa dạng) là đã gặp ở order 7 (Lịch sử); order 7 không làm order 6 mất từ", () => {
+    const root = mkdtempSync(path.join(tmpdir(), "terms-order-"));
+    try {
+      const make = (slug: string, order: number, word: string) => {
+        const dir = path.join(root, "scientist", slug);
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(path.join(dir, "_topic.md"), `---\nslug: ${slug}\nage_group: scientist\norder: ${order}\narchived: false\n---\n`);
+        writeFileSync(path.join(dir, "01-a.md"), lessonMd({ read: [`A **${word}** is tiny. A **bacteria** lives here.`], vocab: [word, "bacteria"] }));
+      };
+      make("six", 6, "microbe");
+      make("seven", 7, "fossil");
+      const rows = analyzeGroup(groupLessons(root, "scientist", (file) => file), lists);
+      assert.deepEqual(rows.map((row) => path.basename(path.dirname(row.lesson.file))), ["six", "seven"]);
+      assert.ok(rows[0]!.terms.candidates.some((c) => c.term === "bacteria"));
+      assert.ok(!rows[1]!.terms.candidates.some((c) => c.term === "bacteria"));
+      assert.ok(rows[1]!.terms.alreadySeen.some((c) => c.term === "bacteria"));
     } finally {
       rmSync(root, { recursive: true, force: true });
     }
