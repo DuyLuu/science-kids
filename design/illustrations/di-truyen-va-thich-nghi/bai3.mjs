@@ -448,7 +448,7 @@ function kallima(x, y, s) {
 
 // ---------------------------------------------------------------------------
 // THẰN LẰN nhìn nghiêng; lift: nhấc một chân trước và một chân sau khỏi cát
-export function lizardLift(x, gy, s = 1, { dir = 1, c = K.lizard, lift = false } = {}) {
+export function lizardLift(x, gy, s = 1, { dir = 1, c = K.lizard, lift = false, extra = false } = {}) {
   const L = mk(x, gy, s, dir);
   let o = "";
   const leg = (bx, by, up, far) => {
@@ -464,6 +464,12 @@ export function lizardLift(x, gy, s = 1, { dir = 1, c = K.lizard, lift = false }
   o += g(P(blobL(L, [[110, -60], [170, -66], [220, -40], [200, -22], [120, -24]]), c.face), "paperE");
   o += eye(L.X(176), L.Y(-46), 6 * s, { dir });
   o += g(leg(-110, -26, lift, false) + leg(40, -30, false, false), "paperE");
+  if (extra) {
+    // SK-154: một đôi chân phụ nhạt hơn, ngắn và tròn, như vừa mọc ra
+    const pale = c3(mix(c.face, "#FFFFFF", 0.55), mix(c.deep, "#FFFFFF", 0.4), "#FFFFFF");
+    const pl = (bx) => P(ribL(L, [[bx, -34], [bx + 12, 4], [bx + 24, 16]], 18, 11, 6), pale.face) + P(blobL(L, [[bx + 14, 6], [bx + 40, 8], [bx + 38, 20], [bx + 12, 20]]), pale.face);
+    o += g(pl(-34) + pl(4), "paperE");
+  }
   return o;
 }
 function beetleSmall(x, y, s) {
@@ -570,6 +576,21 @@ function q2() {
   for (const [x, y, l, d] of leaves.slice(9)) s += leaf(x, y, l, l * 0.34, d, K.leaf);
   return doc(W, Hh, s);
 }
+// vịt mẹ (mẹ = nâu, cao) và vịt con (vàng, tròn): thân + đầu + mỏ, hướng sang trái
+function duck(x, gy, s = 1, mum = false) {
+  const body = mum ? c3("#9A7650", "#7A5C3C", "#B58F66") : c3("#F2CF5C", "#D4AE3E", "#F8E08E");
+  const bill = mum ? "#E0A53A" : "#E89A3A";
+  let o = g(ell(x - 16 * s, gy - 4 * s, 14 * s, 4 * s, "#E0A53A") + ell(x + 12 * s, gy - 4 * s, 14 * s, 4 * s, "#E0A53A"), "paperFlat");
+  const bw = (mum ? 110 : 90) * s, bh = (mum ? 70 : 64) * s;
+  o += g(ell(x, gy - 26 * s - bh * 0.5, bw, bh, body.face), "paperE");
+  o += g(P(blob([[x + bw * 0.7, gy - 26 * s - bh * 0.9], [x + bw * 1.1, gy - 26 * s - bh * 1.3], [x + bw * 1.0, gy - 26 * s - bh * 0.5]]), body.deep), "paperFlat");
+  o += g(ell(x - bw * 0.1, gy - 26 * s - bh * 0.5, bw * 0.55, bh * 0.45, body.deep), "paperCut");
+  const hx = x - bw * 0.84, hy = gy - 26 * s - bh * (mum ? 1.0 : 0.95), hr = (mum ? 38 : 34) * s;
+  o += g(circ(hx, hy, hr, body.face), "paperE");
+  o += g(P(blob([[hx - hr * 0.9, hy - hr * 0.1], [hx - hr * 1.9, hy + hr * 0.1], [hx - hr * 0.9, hy + hr * 0.5]]), bill), "paperCut");
+  o += g(circ(hx - hr * 0.25, hy - hr * 0.2, Math.max(4, hr * 0.14), "#2A2522"), "paperCut");
+  return o;
+}
 function q2opt(k) {
   const { W, H: Hh } = SQ;
   let s = rect(-5, -5, W + 10, Hh + 10, V.cream);
@@ -579,8 +600,15 @@ function q2opt(k) {
     for (let i = 0; i < 7; i++) s += dryLeaf(60 + rand() * 820, 700 + rand() * 260, 200 + rand() * 60, rand() * 360, i % 2 ? K.dry : K.dry2);
     s += kallima(520, 760, 1.25);
     s += dryLeaf(700, 900, 230, 200, K.dry2) + dryLeaf(260, 880, 240, -20, K.dry);
-  } else if (k === "blubber") {
-    s += ICECARD(W, Hh, 700) + seal(560, 800, 1.35, { cut: true });
+  } else if (k === "hump") {
+    // SK-154: cận cảnh cái bướu trên lưng lạc đà (lông ngắn)
+    const c = K.camel;
+    s += camel(300, 1451, 2.2, {});
+    let fur = ""; const rand = rng(8);
+    for (let i = 0; i < 30; i++) { const fx = 40 + rand() * 600, fy = 700 + rand() * 250; fur += P(taperRibbon([[fx, fy], [fx + 12, fy - 20], [fx + 4, fy - 40]], 6, 1, 5), c.deep); }
+    s += g(fur, "paperCut");
+  } else if (k === "generation") {
+    s += floorCream(W, 860) + duck(290, 800, 1.5, true) + duck(560, 810, 0.72) + duck(720, 810, 0.72) + duck(880, 810, 0.72);
   } else if (k === "behaviour") {
     s += g(P(smoothBand([[-20, 760], [300, 520], [620, 480], [W + 20, 620]], Hh + 20), K.sand.face), "paperE");
     s += g(ell(600, 720, 150, 90, "#7A5A34"), "paperCut");
@@ -631,6 +659,9 @@ function q3opt(k) {
     s += g(st, "paperCut");
     s += g(P(taperRibbon([[640, 640], [760, 600], [840, 560]], 40, 20, 8), b.deep), "paperE");
     s += owl(460, 650, 1.55);
+  } else if (k === "grew") {
+    s += SANDCARD(W, Hh, 700);
+    s += lizardLift(480, 840, 1.4, { lift: false, extra: true });
   } else {
     s += g(P(smoothBand([[-20, 640], [W / 2, 620], [W + 20, 640]], Hh + 20), "#C9A880"), "paperFlat");
     s += dryLeaf(540, 700, 250, -14, K.dry);
@@ -661,6 +692,7 @@ function q5opt(k) {
     for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2, r0 = 330, cx = 410, cy = 560; const x0 = cx + Math.cos(a) * r0, y0 = cy + Math.sin(a) * r0 * 0.9; const x1 = cx + Math.cos(a + 0.18) * (r0 + 60), y1 = cy + Math.sin(a + 0.18) * (r0 + 60) * 0.9; ht += P(taperRibbon([[x0, y0], [(x0 + x1) / 2 + (rand() - 0.5) * 30, (y0 + y1) / 2], [x1, y1]], 14, 4, 8), K.heat[i % 3]); }
     s += g(ht, "paperFlat") + floorCream(W, 860) + polarBear(360, 840, 1.0, { cut: true });
   } else if (k === "grow_thin") s += SANDCARD(W, Hh, 820) + polarBear(360, 880, 1.0, { v: "short" });
+  else if (k === "hump") s += SANDCARD(W, Hh, 780) + polarBear(210, 880, 0.55) + camel(620, 880, 0.55, { dir: -1 });
   else if (k === "hide") s += rect(-5, -5, W + 10, 760, "#F5E2B2") + dunes(W, Hh, 640, { seed: 2, ripples: false }) + polarBear(360, 900, 1.0);
   else s += ICECARD(W, Hh, 720) + rect(-5, 900, W + 10, 140, K.sea.face) + seal(430, 860, 1.25);
   return doc(W, Hh, s);
@@ -695,17 +727,17 @@ export const jobs = [
   [`${L3}.arrange.arrange_fennec`, () => foxCard("fennec")],
   [`${L3}.q2`, q2],
   [`${L3}.q2.q2_camouflage`, () => q2opt("camouflage")],
-  [`${L3}.q2.q2_blubber`, () => q2opt("blubber")],
-  [`${L3}.q2.q2_behaviour`, () => q2opt("behaviour")],
-  [`${L3}.q2.q2_diet`, () => q2opt("diet")],
+  [`${L3}.q2.q2_burrow`, () => q2opt("behaviour")],
+  [`${L3}.q2.q2_hump`, () => q2opt("hump")],
+  [`${L3}.q2.q2_generation`, () => q2opt("generation")],
   [`${L3}.q3`, q3],
   [`${L3}.q3.q3_behaviour`, () => q3opt("behaviour")],
   [`${L3}.q3.q3_body`, () => q3opt("body")],
   [`${L3}.q3.q3_camouflage`, () => q3opt("camouflage")],
-  [`${L3}.q3.q3_diet`, () => q3opt("diet")],
+  [`${L3}.q3.q3_grew`, () => q3opt("grew")],
   [`${L3}.q4`, q4],
   [`${L3}.q4.q4_thick_fur`, () => q4opt("thick_fur")],
-  [`${L3}.q4.q4_blubber`, () => q4opt("blubber")],
+  [`${L3}.q4.q4_fat`, () => q4opt("blubber")],
   [`${L3}.q4.q4_small_ears`, () => q4opt("small_ears")],
   [`${L3}.q4.q4_huge_ears`, () => q4opt("huge_ears")],
   [`${L3}.q4.q4_thin_fur`, () => q4opt("thin_fur")],
@@ -713,7 +745,7 @@ export const jobs = [
   [`${L3}.q5.q5_heat`, () => q5opt("heat")],
   [`${L3}.q5.q5_grow_thin`, () => q5opt("grow_thin")],
   [`${L3}.q5.q5_hide`, () => q5opt("hide")],
-  [`${L3}.q5.q5_seals`, () => q5opt("seals")],
+  [`${L3}.q5.q5_hump`, () => q5opt("hump")],
   [`${L3}.open_response.open`, openQ],
 ];
 if (!process.env.SK_NO_RUN) await run(jobs);

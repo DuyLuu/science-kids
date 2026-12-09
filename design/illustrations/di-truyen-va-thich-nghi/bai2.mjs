@@ -5,7 +5,7 @@ import {
   H, T, V, g, P, circ, ell, rect, r2, rng, mix, doc, card, roundWin, meadow, SQ, Q43, R45, R32, R52, c3,
   horseStand, horseLie, scarOn, dog, flamingo, lakeBg, shrimp, algae, pot, plantIn, sunflower, daisy, groundBand,
   shadePatch, sunPatch, sunDisc, woodBg, bean, bowl, dogBed, wateringCan, windowBg, tigerCub, clothBag, tornBand,
-  taperRibbon, poly, blob, run, bush,
+  taperRibbon, poly, blob, run, bush, eye,
 } from "./kit13.mjs";
 import { podOpen } from "../vong-doi-va-sinh-san/kit58.mjs";
 
@@ -21,8 +21,30 @@ function w1opt(k) {
   if (k === "both") { s += dog(130, 640, 0.95, { pose: "stand", ears: "flop", col: H.dogTan }) + dog(700, 640, 0.95, { pose: "stand", ears: "up", col: H.dogBrown, dir: -1 }) + dog(380, 950, 1.3, { ears: "flop", young: true, col: H.dogTan }); }
   else if (k === "mother") s += dog(330, 880, 1.45, { pose: "stand", ears: "flop", col: H.dogTan });
   else if (k === "food") s += bowl(W / 2, 860, 460, { full: true });
-  else s += dogBed(W / 2, 860, 640);
+  else {
+    // SK-154: ba chó con cùng lứa nằm sát nhau, mỗi con một kiểu đốm
+    s += litterThree(W / 2 - 30, 900, 680);
+  }
   return cream(W, Hh, s);
+}
+// ba chó con nằm sát nhau (cùng nền kem, không ổ, không chó lớn)
+function litterThree(x, base, w) {
+  const dots = [[[-0.05, -0.02, 0.035], [0.03, -0.05, 0.028], [-0.08, 0.03, 0.022]], [[0.04, -0.01, 0.07]], [[-0.04, -0.04, 0.03], [0.05, 0.02, 0.026]]];
+  const cols = [H.dogWhite, H.dogWhite, H.dogWhite];
+  const spot = [H.dogBlack.face, H.dogBrown.face, H.dogTan.face];
+  const pos = [[-0.3, 0.0, 1], [0.27, 0.0, 1], [-0.02, -0.11, 1]];
+  let s = "";
+  [2, 0, 1].forEach((i) => {
+    const [a, b, d] = pos[i];
+    const bx = x + a * w, by = base - w * 0.12 + b * w, c = cols[i];
+    s += g(ell(bx, by, w * 0.21, w * 0.115, c.face), "paperE");
+    let sp = ""; dots[i].forEach(([dx, dy, rr]) => { sp += circ(bx + dx * w, by + dy * w, rr * w, spot[i]); });
+    s += g(sp, "paperCut");
+    s += g(circ(bx + d * w * 0.17, by - w * 0.025, w * 0.082, c.face) + ell(bx + d * w * 0.115, by - w * 0.04, w * 0.036, w * 0.065, spot[i]), "paperFlat");
+    s += g(ell(bx + d * w * 0.23, by - w * 0.005, w * 0.03, w * 0.02, c.deep), "paperCut");
+    s += eye(bx + d * w * 0.185, by - w * 0.035, w * 0.012, { closed: true });
+  });
+  return s;
 }
 // twoPots: chậu trái nắng (cây thấp rậm), chậu phải râm (cây cao mảnh nhạt)
 function twoPots(W, Hh, { grown = true, seeds = false, scale = 1 } = {}) {
@@ -100,7 +122,11 @@ function q1opt(k) {
   if (k === "stripes") s += tigerCub(440, 900, 2.0);
   else if (k === "scar") s += horseStand(400, 900, 1.25, { c: H.bay, scar: [78, -84, 46, -70] });
   else if (k === "pink") s += flamingo(400, 960, 1.6, { tone: "pink", pose: "front" });
-  else s += dog(330, 880, 1.45, { pose: "stand", ears: "flop", curly: true, trim: true, col: H.dogCream });
+  else {
+    // SK-154: cây non cao, mảnh, nhợt trong chậu trơn dưới bóng râm
+    s += shadePatch(-10, 120, W + 20, Hh, 0.4);
+    s += pot(W / 2, 880, 300) + plantIn(W / 2, 640, 540, { kind: "leggy", seed: 5 });
+  }
   return cream(W, Hh, s);
 }
 const q2 = p3;
@@ -187,7 +213,7 @@ export const jobs = [
   [`${L}.w1.w1_both`, () => w1opt("both")],
   [`${L}.w1.w1_mother`, () => w1opt("mother")],
   [`${L}.w1.w1_food`, () => w1opt("food")],
-  [`${L}.w1.w1_bed`, () => w1opt("bed")],
+  [`${L}.w1.w1_siblings`, () => w1opt("siblings")],
   [`${L}.learn.read.read_p3`, p3],
   [`${L}.learn.read.read_p4`, p4],
   [`${L}.learn.read.read_p5`, p5],
@@ -203,7 +229,7 @@ export const jobs = [
   [`${L}.q1.q1_stripes`, () => q1opt("stripes")],
   [`${L}.q1.q1_scar`, () => q1opt("scar")],
   [`${L}.q1.q1_pink`, () => q1opt("pink")],
-  [`${L}.q1.q1_haircut`, () => q1opt("haircut")],
+  [`${L}.q1.q1_shade`, () => q1opt("shade")],
   [`${L}.q3`, q3],
   [`${L}.q3.q3_seeds`, () => q3opt("seeds")],
   [`${L}.q3.q3_sow`, () => q3opt("sow")],

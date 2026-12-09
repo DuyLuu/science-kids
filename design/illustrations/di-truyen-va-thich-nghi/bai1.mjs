@@ -146,14 +146,9 @@ function q2opt(kind) {
     s += bowl(600, 900, 260, { full: true });
     s += dog(300, 900, 1.7, { pose: "eat", ears: "flop", curly: true, young: true, col: H.dogCream });
   } else {
-    s += lineBetween(80, 740, 300, { post: 640 });
-    // hai đôi tai giấy, hai mảng lông giấy treo trên dây
-    s += g(P(poly([[150, 304], [190, 304], [170, 400]]), H.dogBrown.face) + P(poly([[200, 304], [240, 304], [220, 400]]), H.dogBrown.face), "paperE");
-    s += g(P(blob([[300, 304], [340, 304], [346, 380], [320, 420], [296, 380]]), H.dogTan.deep) + P(blob([[352, 304], [392, 304], [398, 380], [372, 420], [348, 380]]), H.dogTan.deep), "paperE");
-    let cur = ""; for (let i = 0; i < 9; i++) cur += circ(470 + (i % 3) * 30, 330 + Math.floor(i / 3) * 30, 20, H.dogCream.face);
-    s += g(cur, "paperE");
-    s += g(rect(600, 304, 100, 100, H.dogTan.face), "paperE");
-    s += dog(400, 950, 1.75, { ears: "flop", curly: true, young: true, col: H.dogCream });
+    // SK-154: chó mẹ và chó con giống hệt (cùng màu, cùng tai), không có chó bố
+    s += dog(220, 890, 1.35, { ears: "flop", col: H.dogTan });
+    s += dog(600, 900, 1.2, { ears: "flop", young: true, col: H.dogTan });
   }
   return cream(W, Hh, s);
 }
@@ -195,10 +190,10 @@ function q4opt(kind) {
     s += g(ell(W / 2, 880, 380, 30, "#E2D6B8"), "paperCut");
     s += catSit(270, 880, 1.25, { coat: "ginger" }) + dog(560, 880, 1.15, { ears: "up", col: H.dogBrown, dir: -1 });
   } else {
-    s += rect(-5, 520, W + 10, Hh, H.water.face) + g(P(tornBand(-20, W + 20, 520, Hh + 20, 5, 4), H.water.deep), "paperFlat") + g(P(tornBand(-20, W + 20, 534, Hh + 20, 5, 5), H.water.face), "paperFlat");
-    s += lilyPad(430, 520, 250, 70);
-    s += frog(440, 500, 1.15, -1).svg;
-    s += tadpole(360, 820, 3);
+    // SK-154: ngựa mẹ và ngựa con nhỏ hơn, cùng màu, cùng dáng
+    s += g(ell(W / 2, 900, 380, 30, "#E2D6B8"), "paperCut");
+    s += horseStand(280, 880, 1.05, { c: H.bay });
+    s += horseStand(640, 900, 0.78, { c: H.bay, foal: true, dir: -1 });
   }
   return cream(W, Hh, s);
 }
@@ -218,16 +213,18 @@ function q5opt(kind) {
     s += sunflower(W / 2, 640, 120, 210, { leaves: 0 });
     const st = ["wide", "thin", "dark", "pale", "mid"];
     st.forEach((k, i) => { s += seedKind(170 + i * 120, 860, 120, { stripe: k }); });
-  } else if (kind === "water") {
-    s += groundBand(-20, W + 20, 820, Hh + 20, { seed: 3 }) + g(P(tornBand(440, W + 20, 826, Hh + 20, 4, 9), H.soilDry.face), "paperFlat");
-    s += sunflower(260, 830, 520, 74, { leaves: 3 }) + sunflower(600, 830, 500, 70, { seed: 9, leaves: 3 });
-    s += wateringCan(130, 300, 220, { pour: true, tilt: 28 });
-  } else if (kind === "tried") {
+  } else if (kind === "mother") {
+    // SK-154 vòng 2: một bông hướng dương nối với một hạt bằng dải giấy mảnh (chỉ một bông)
+    s += link([[W / 2, 600], [W / 2, 800]], 12, "#C9B993");
+    s += sunflower(W / 2, 640, 120, 210, { leaves: 0 });
+    s += seedKind(W / 2, 880, 130, { stripe: "mid" });
+  } else if (kind === "copy") {
+    // SK-154 vòng 2: một bông hướng dương, năm hạt giống hệt nhau xếp hàng
+    s += sunflower(W / 2, 640, 120, 210, { leaves: 0 });
+    for (let i = 0; i < 5; i++) s += seedKind(170 + i * 120, 860, 120, { stripe: "mid" });
+  } else {
     s += groundBand(-20, W + 20, 880, Hh + 20, { seed: 4 });
     s += sunflower(W / 2, 890, 800, 80, { leaves: 4 });
-  } else {
-    s += g(ell(W / 2, 860, 360, 40, "#E2D6B8"), "paperCut");
-    s += seedKind(250, 360, 230, { kind: "sun" }) + seedKind(570, 360, 230, { kind: "pumpkin" }) + seedKind(250, 700, 200, { kind: "corn" }) + seedKind(570, 700, 220, { kind: "bean" });
   }
   return cream(W, Hh, s);
 }
@@ -270,7 +267,7 @@ export const jobs = [
   [`${L}.q2.q2_inherited`, () => q2opt("inherited")],
   [`${L}.q2.q2_copied`, () => q2opt("copied")],
   [`${L}.q2.q2_food`, () => q2opt("food")],
-  [`${L}.q2.q2_chose`, () => q2opt("chose")],
+  [`${L}.q2.q2_one`, () => q2opt("one")],
   [`${L}.q3`, q3],
   [`${L}.q3.q3_litter`, () => q3bank("litter")],
   [`${L}.q3.q3_herd`, () => q3bank("herd")],
@@ -280,12 +277,12 @@ export const jobs = [
   [`${L}.q4.q4_puppies`, () => q4opt("puppies")],
   [`${L}.q4.q4_snails`, () => q4opt("snails")],
   [`${L}.q4.q4_cat_dog`, () => q4opt("cat_dog")],
-  [`${L}.q4.q4_tadpole`, () => q4opt("tadpole")],
+  [`${L}.q4.q4_foal`, () => q4opt("foal")],
   [`${L}.q5`, q5],
   [`${L}.q5.q5_mix`, () => q5opt("mix")],
-  [`${L}.q5.q5_water`, () => q5opt("water")],
+  [`${L}.q5.q5_mother`, () => q5opt("mother")],
   [`${L}.q5.q5_tried`, () => q5opt("tried")],
-  [`${L}.q5.q5_kinds`, () => q5opt("kinds")],
+  [`${L}.q5.q5_copy`, () => q5opt("copy")],
   [`${L}.open_response.open`, openQ],
   [`${L}.vocab.family_tree`, vocabTree],
 ];

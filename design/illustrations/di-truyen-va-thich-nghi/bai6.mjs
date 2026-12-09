@@ -12,6 +12,8 @@ import {
   selectionRing, win, panels, storyCard, think, opt, full, run,
 } from "./kit46.mjs";
 
+import { frog as frogK } from "./kit13.mjs";
+
 const L6 = "thich-nghi-tot-thi-song-sot";
 
 // ---------------------------------------------------------------------------
@@ -41,6 +43,18 @@ function family(x, y, w, h, young, { s = 0.9, ys = 0.42 } = {}) {
 
 // ---------------------------------------------------------------------------
 // Đọc
+/** read_p1 (SK-154 vòng 2): một đám ếch con cùng dáng quanh mép ao, to nhỏ và hướng khác chút; không chim. */
+function p1() {
+  return full(R32, (x, y, w, h) => {
+    let s = rect(-5, -5, w + 10, h + 10, "#BCD3D0");
+    s += gD(pD(tornBand(-20, w + 20, h * 0.2, h + 20, 7, 3), "#8FB0AE"), "paperFlat");
+    s += soilBg(0, h * 0.34, w, h * 0.66, { seed: 7, pebbles: 7, leaves: 5, c: G.soil });
+    s += gD(pD(tornBand(-20, w + 20, h * 0.3, h * 0.4, 8, 5), "#5F4630"), "paperFlat");
+    const pts = [[0.1, 0.52, 0.34, 1], [0.27, 0.7, 0.4, -1], [0.42, 0.5, 0.36, 1], [0.56, 0.74, 0.42, 1], [0.7, 0.54, 0.34, -1], [0.86, 0.72, 0.4, -1], [0.18, 0.9, 0.36, 1], [0.5, 0.94, 0.34, -1], [0.78, 0.92, 0.38, 1], [0.93, 0.5, 0.3, -1]];
+    for (const [a, b, k, d] of pts.sort((p, q) => p[1] - q[1])) s += frogK(w * a, h * b, k, d).svg;
+    return s;
+  });
+}
 /** read_p2: mười bọ cùng dáng trên đất nâu, năm nâu lẫn vào đất, năm xanh nổi; góc trên một chim nhỏ bay qua. */
 function p2() {
   return full(R32, (x, y, w, h) => {
@@ -219,13 +233,8 @@ function q4() {
   });
 }
 const q4Moths = () => opt((x, y, w, h) => bark(x - 5, y - 5, w + 10, h + 10, { kind: "dark", seed: 5 }) + moth(x + w * 0.36, y + h * 0.3, w / 360, { kind: "dark", rotDeg: -10, seed: 2 }) + moth(x + w * 0.66, y + h * 0.52, w / 360, { kind: "dark", rotDeg: 12, seed: 3 }) + moth(x + w * 0.4, y + h * 0.76, w / 360, { kind: "dark", rotDeg: 4, seed: 4 }));
-const q4Finches = () => opt((x, y, w, h) => {
-  let s = rect(x - 5, y - 5, w + 10, h + 10, G.skyHot);
-  s += gD(pD(tornBand(x - 20, x + w + 20, y + h * 0.5, y + h + 20, 6, 3), G.dryGround.deep), "paperFlat") + gD(pD(tornBand(x - 20, x + w + 20, y + h * 0.54, y + h + 20, 5, 4), G.dryGround.face), "paperCut");
-  s += cracks(x, x + w, y + h * 0.58, y + h * 0.98, { n: 7, seed: 5, w: 6 });
-  s += spikySeed(x + w * 0.5, y + h * 0.9, w * 0.04) + spikySeed(x + w * 0.84, y + h * 0.7, w * 0.035, { rotDeg: 90 });
-  return s + finch(x + w * 0.22, y + h * 0.76, w / 520, { beak: "deep" }) + finch(x + w * 0.72, y + h * 0.84, w / 520, { beak: "deep", dir: -1 });
-});
+/** SK-154 vòng 2, q4_beetles: nhiều bọ nâu gần như lẫn vào đất nâu, một bọ xanh nổi; không chim. */
+const q4Beetles = () => opt((x, y, w, h) => soilBg(x, y, w, h, { seed: 14, pebbles: 8, leaves: 5 }) + beetles(x, y + h * 0.08, w, h * 0.86, [...rep("hide", 8), "green"].sort((a, b) => (a === "green" ? 1 : b === "green" ? -1 : 0)), { s: w / 760, seed: 33, pad: 0.1 }));
 const q4Trick = () => opt((x, y, w, h) => {
   let s = rect(x - 5, y - 5, w + 10, h + 10, "#E6D7B4");
   s += gD(pD(tornBand(x - 20, x + w + 20, y + h * 0.78, y + h + 20, 5, 3), "#C9B48A"), "paperFlat");
@@ -300,6 +309,7 @@ function rewardMoth() {
 
 const N = (k) => `${L6}.${k}`;
 await run([
+  [N("learn.read.read_p1"), p1],
   [N("learn.read.read_p2"), p2],
   [N("learn.read.read_p3"), p3],
   [N("learn.read.read_p4"), p4],
@@ -333,7 +343,7 @@ await run([
   [N("q3.q3_pollination"), bankPoll],
   [N("q4"), q4],
   [N("q4.q4_moths"), q4Moths],
-  [N("q4.q4_finches"), q4Finches],
+  [N("q4.q4_beetles"), q4Beetles],
   [N("q4.q4_trick"), q4Trick],
   [N("q4.q4_tall"), q4Tall],
   [N("q5"), q5],

@@ -25,14 +25,16 @@ vi: Em giải thích được đặc điểm của cây hợp với nơi sống 
 > G1–G5: rừng mưa (châu Phi, châu Mỹ, châu Á), cây nắp ấm (Đông Nam Á, có ở Việt Nam), cây bẫy ruồi (Bắc Mỹ). Tên bài, Mục tiêu, ý chính không có địa danh.
 
 ## Ý chính
-1.en: Many rainforest leaves have drip tips, so heavy rain runs off fast.
-1.vi: Nhiều lá cây rừng mưa có mũi nhỏ giọt, nên nước mưa to chảy đi nhanh.
-2.en: In poor, boggy soil, carnivorous plants catch insects to get nutrients.
-2.vi: Ở đất lầy nghèo chất, cây ăn thịt bắt côn trùng để lấy chất khoáng.
-3.en: Well-suited plants make more seeds, so their features spread over many generations.
-3.vi: Cây hợp nơi sống cho nhiều hạt hơn, nên đặc điểm của chúng lan rộng qua nhiều thế hệ.
-> Từ cụ thể tới trừu tượng: một đặc điểm của lá → một đặc điểm cả cây → vì sao cả một nơi đầy cây hợp nơi ấy. Câu EN mười hai, mười một, mười hai từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn hai (trùng nguyên câu, bỏ `**`); ý hai ↔ đoạn bốn (trùng nguyên câu); ý ba ↔ đoạn năm (trùng nguyên câu). Đoạn một là đoạn mở, đoạn ba là tầng rừng (nền cho Chơi).
+1.en: Many rainforest leaves have long, thin tips, so rain runs off fast.
+1.vi: Nhiều lá cây rừng mưa có chóp dài và mảnh, nên nước mưa chảy đi nhanh.
+2.en: In poor soil, some plants catch insects for the nutrients they need.
+2.vi: Ở đất nghèo chất, có cây bắt côn trùng để lấy chất khoáng chúng cần.
+3.en: Plants that suit a place make more seeds, so their features spread.
+3.vi: Cây hợp với nơi sống cho nhiều hạt hơn, nên đặc điểm của chúng lan rộng.
+> Từ cụ thể tới trừu tượng: một đặc điểm của lá → một đặc điểm cả cây → vì sao cả một nơi đầy cây hợp nơi ấy. Câu EN mười hai, mười hai, mười hai từ. K8 (SK-154): cả ba ý không thuật ngữ mới (`drip tip`, `carnivorous` ở lại đoạn đọc, đứng sau phần tả); che chữ nào cũng không mất ý.
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay 09/12, tính từ nội dung; dev chạy `validate --key-points`): ý một ↔ đoạn hai (câu đầu trùng nguyên ý: 10 từ chung; đoạn một chung heavy, rain = 2); ý hai ↔ đoạn bốn (câu đầu "In poor soil, some plants catch insects for the nutrients they need." trùng nguyên: 7 từ; đoạn một, năm chung plant = 1); ý ba ↔ đoạn năm (câu đầu trùng nguyên: 8 từ; đoạn một, bốn chung plant = 1). Đoạn một là đoạn mở, đoạn ba là tầng rừng (nền cho Chơi).
+> K1–K16 (SK-154, 09/12): bậc **viết lại chữ** (đoạn, ý chính, chữ Quiz, nhãn thẻ Chơi; giữ thứ tự ý, ảnh, dạng Chơi); trước trượt khoảng 9/16 (K1 đoạn ba mở bằng cảnh quen nhưng đoạn bốn mở bằng thuật ngữ, K3 `carnivorous` đứng đầu câu đầu đoạn bốn, K4 "over many generations" không so sánh, K5 thiếu câu hỏi trục, K8 ý hai có `carnivorous`, K10 q2 "orchids", q4 "climbing", Chơi feedback "strong wind", q6 "bean plant", K14 = 5, K15 đoạn bốn) → sau 0/16 tự chấm. K14 tay = 3 (drip tip, epiphyte, carnivorous); bỏ `canopy` (nói "mái lá"), `pitcher plant` (nói "chiếc cốc trơn"; chỉ còn ở tên thẻ thưởng, xin pm nhận như tên sinh vật có ảnh); `generation` (đã học *Lịch sử Trái Đất* bài 7) vào khối từ vựng thay `canopy` (ôn, K14 không tăng). `nutrient`, `moss`, `adaptation`, `orchid` không tính (đã học hay từ thường).
+> Soát K3, K5, K8, K10, K13: K3 `drip tip` sau "long, thin tips… runs off fast", `epiphytes` sau "live high on branches with no soil", `carnivorous` sau "catch insects for the nutrients they need"; K5 có `> Câu hỏi trục`, câu hỏi dẫn ở đoạn một, nối So (đoạn một, ba, năm), đoạn năm trả lời trục; K8 xem dòng trên; K10 mọi câu Quiz, Khởi động, thẻ Chơi có `> dựa trên đoạn n`, chữ đáp án, lựa chọn, feedback có trong đoạn đó; K13 mọi giải thích, feedback có "so" hay lý do.
 
 ## Khởi động
 
@@ -60,16 +62,17 @@ explanation_wrong.vi: Câu này đúng. Những rễ này nhô lên khỏi bùn 
 feedback_false.en: Wet mud has very little air in it. Roots need air too.
 feedback_false.vi: Bùn ướt có rất ít không khí. Rễ cây cũng cần không khí.
 > Câu EN mười bốn từ. `alt` chép đúng bài gốc. Ảnh hiện một lần trong lượt.
+> `> dựa trên bài được trỏ` (K10, Khởi động): w1 Discoverer *Cây sống thế nào?* bài `cay-thich-nghi-voi-noi-kho` (rễ thở cây ngập mặn); w2 *Vòng đời và sinh sản* bài 5 `hat-hay-canh` đoạn ba ("Pollen often comes from another plant, so each seed has two parents… mixes features", đã kiểm 09/12). Cả hai giữ nguyên (không đổi chữ, `version` giữ).
 
 ### w2
 id: e2206de6-bb0a-44eb-bad5-d5efab92367a
 format: true_false
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: vong-doi-va-sinh-san/hat-hay-canh
-prompt.en: Seeds from one plant always grow into young plants that are exactly alike.
-prompt.vi: Hạt của cùng một cây luôn mọc thành những cây con giống hệt nhau.
+prompt.en: Seeds from one plant grow into young plants that are exactly alike.
+prompt.vi: Hạt của cùng một cây mọc thành những cây con giống hệt nhau.
 image.brief: Dùng lại hình `read_p3` ở bài `vong-doi-va-sinh-san/hat-hay-canh`. Từ khoá tìm ảnh (EN): seedlings from one pod growing differently illustration
 image.alt.en: Five seedlings grown from one pod's seeds
 image.alt.vi: Năm cây con mọc từ hạt của một quả đậu
@@ -86,12 +89,15 @@ feedback_true.vi: Phấn hoa thường đến từ một cây khác, nên mỗi 
 
 ## Đọc
 
-> Năm đoạn, khoảng hai trăm hai mươi lăm từ EN (đếm tay 05/12: ba mươi tám, bốn mươi bảy, bốn mươi lăm, bốn mươi bảy, năm mươi; "well-suited", "drip-tip" tính một), mỗi câu tối đa mười lăm từ. Ký tự EN (bỏ `**`, `{…}`, đếm tay): khoảng 205 · 225 · 249 · 275 · 275. VI khoảng 200 · 200 · 242 · 254 · 238. Dưới mức soạn 290 / 270; đoạn bốn, năm EN sát nhất, máy đếm lại.
-> Mạch: cây không đi được, phải hợp nơi hạt rơi (mở) → mũi nhỏ giọt (mưa nhiều) → tầng tán, lá to dưới bóng, cây biểu sinh (thiếu sáng) → cây ăn thịt (đất nghèo) → vì sao cả một nơi đầy cây hợp nơi ấy (góc Scientist).
-> Dừng lại nghĩ sau đoạn hai: dưới tán rừng tối, cây nhỏ vươn tới ánh sáng bằng cách nào; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: drip tip (đoạn hai), canopy, epiphyte (`{epiphyte}`) (đoạn ba), carnivorous, pitcher plant (`extra`) (đoạn bốn). Đoạn năm không có từ mới: không in đậm "inherit" (từ core của bài 1, người A).
-> `fact` ở đoạn ba (cây biểu sinh giữ nước mưa).
-> Hình: bốn ảnh thật (cây con trên nền rừng, lá có mũi nhỏ giọt, dương xỉ và rêu trên cành, cây nắp ấm) và một hình giấy cắt (đoạn năm, hạt rơi nhiều chỗ).
+> Câu hỏi trục: How does a plant come to fit its home? · Một loài cây hợp với nơi sống của nó bằng cách nào?
+> Viết lại 09/12 (SK-154). Mỗi câu EN ≤ 12 từ. Ký tự EN (bỏ `**`, `{…}`, đếm tay ±3): khoảng 186 · 184 · 197 · 190 · 229. VI khoảng 180 · 180 · 200 · 190 · 226. Tất cả ≤ 245 (soạn); đoạn > 235 ký tự: không (EN đoạn năm ~229 sát nhất; máy đếm lại).
+> Mạch: cây không đi được (câu hỏi dẫn: "So how can a plant live well there?") → lá có chóp dài cho mưa chảy đi → rừng tối như căn phòng có mái, ba cách tìm ánh sáng → đất nghèo, cây bắt côn trùng → vì sao cả một nơi đầy cây hợp nơi ấy (trả lời câu hỏi trục; nối "So").
+> Dừng lại nghĩ sau đoạn hai: dưới tán rừng tối, cây nhỏ vươn tới ánh sáng bằng cách nào; đoạn ba trả lời (lá to, leo thân, mọc trên cành cao). Không chấm (D6).
+> Từ in đậm: drip tip (đoạn hai, sau "long, thin tips"), epiphytes (`{epiphyte}`) (đoạn ba, sau "live high on branches with no soil"), carnivorous (đoạn bốn, sau "catch insects for the nutrients they need"). Bỏ `canopy` ("a roof"), `pitcher plant` ("a slippery cup"), `generation` ở đoạn năm không in đậm (đã học).
+> K15: đoạn hai 3 sự kiện (chóp dài, nước trượt, lá mau khô) + câu đặt tên; đoạn ba 3 (lá to, leo thân, mọc trên cành) + câu đỡ so sánh (lead) + câu đặt tên; đoạn bốn 3 (bắt côn trùng, cốc trơn, vẫn tự làm thức ăn) + câu đặt tên; đoạn năm 3 (nhiều hạt, nhiều thế hệ, cây không hợp ít hạt) + câu đỡ so sánh mèo con. K16: không số nào trong đoạn.
+> [CẦN KIỂM] So sánh mới: (1) "dark… like a room with a roof of leaves" · "như căn phòng có mái": tầng lá che ánh sáng, đúng ở điểm "che bớt sáng"; khác thật ở chỗ lá vẫn cho lọt ít sáng. (2) "as kittens do" · "như mèo con": con nhận đặc điểm từ bố mẹ (bài 1 chủ đề này đã nói mèo con cùng lứa), đúng ở điểm "nhận đặc điểm từ bố mẹ"; chữ cho trẻ không so cây với mèo ở điểm khác.
+> `fact` ở đoạn ba (cây biểu sinh giữ nước mưa) giữ nguyên.
+> Hình giữ nguyên: bốn ảnh thật (cây con trên nền rừng, lá có chóp dài, dương xỉ và rêu trên cành, cây nắp ấm) và một hình giấy cắt (đoạn năm, hạt rơi nhiều chỗ). Alt không còn "pitcher plant".
 
 ### read
 id: f459479e-d899-446a-9ce8-c6f071d0dccd
@@ -102,24 +108,24 @@ stop.question.en: Under the tall trees, it is dark. How could a small plant reac
 stop.question.vi: Dưới những cây cao, trời rất tối. Một cây nhỏ có thể vươn tới ánh sáng bằng cách nào?
 
 #### paragraph read_p1
-text.en: A plant cannot walk away from heavy rain, deep shade or poor soil. It must live where its seed lands. So each kind of plant has features that suit one kind of home. These features are its adaptations.
-text.vi: Cây không thể bỏ đi khỏi mưa to, bóng râm dày hay đất nghèo. Hạt rơi ở đâu, cây phải sống ở đó. Vì vậy mỗi loài cây có những đặc điểm hợp với một kiểu nơi sống. Những đặc điểm ấy là sự thích nghi của cây.
+text.en: A plant cannot walk away from heavy rain or deep shade. Its seed lands in one place. There the plant stays. So how can a plant live well there? Each kind has features that suit its home.
+text.vi: Cây không thể bỏ đi khỏi mưa to hay bóng râm dày. Hạt rơi ở một chỗ. Cây ở lại chỗ đó. Vậy làm sao cây sống tốt ở nơi ấy? Mỗi loài cây có những đặc điểm hợp với nơi sống của nó.
 image.brief: [ảnh] Một cây con nhỏ vừa nảy mầm, hai ba lá non, mọc giữa lớp lá mục trên nền rừng ẩm, ánh sáng dịu, chụp gần ngang mặt đất; không tay, không người, không chậu, không nhãn, không chữ. Commons CC0 hay CC BY (không CC BY-SA). Cắt khung 3:2 (khung `read_paragraph`). Từ khoá tìm ảnh (EN): tree seedling sprouting forest floor leaf litter
 image.alt.en: A tiny seedling among fallen leaves on a forest floor
 image.alt.vi: Một cây con nhỏ xíu mọc giữa lá rụng trên nền rừng
-> Từ "adaptations" không in đậm: đã là từ core của bài 3 (người A xác nhận).
+> SK-154: bỏ câu "These features are its adaptations." (K8, K15; `adaptation` đã học bài 3, không cần nhắc lại). Câu hỏi dẫn K5 ở câu bốn.
 
 #### paragraph read_p2
-text.en: Many rainforest leaves have **drip tips**, so heavy rain runs off fast. A drip tip is a long, thin point at the end of a leaf. Rain slides down to it and drips away. The leaf dries quickly, so moss and mould struggle to grow on it.
-text.vi: Nhiều lá cây rừng mưa có mũi nhỏ giọt, nên nước mưa to chảy đi nhanh. Mũi nhỏ giọt là một chóp dài, mảnh ở đầu lá. Nước mưa trượt xuống chóp rồi nhỏ đi. Lá mau khô, nên rêu và nấm mốc khó mọc trên lá.
+text.en: Many rainforest leaves have long, thin tips, so rain runs off fast. Each tip is a **drip tip**. Rain slides down it and drips away. The leaf dries quickly, so moss finds it hard to grow.
+text.vi: Nhiều lá cây rừng mưa có chóp dài và mảnh, nên nước mưa chảy đi nhanh. Mỗi chóp ấy là một mũi nhỏ giọt. Nước mưa trượt xuống chóp rồi nhỏ đi. Lá mau khô, nên rêu khó mọc trên lá.
 image.brief: [ảnh] Cận cảnh một chiếc lá xanh có chóp dài, mảnh (mũi nhỏ giọt), ví dụ lá cây bồ đề (*Ficus religiosa*) hay lá cây rừng mưa, một giọt nước treo ở đầu chóp, nền lá xanh mờ; không tay, không người, không chữ. Commons CC0 hay CC BY (không CC BY-SA). Cắt khung 3:2. Từ khoá tìm ảnh (EN): leaf drip tip water drop rainforest
 image.alt.en: A pointed leaf tip with a raindrop hanging from it
 image.alt.vi: Chóp lá nhọn có một giọt mưa treo ở đầu
 > [CẦN KIỂM] Mũi nhỏ giọt (drip tip) thường gặp ở lá cây rừng mưa nhiệt đới; giả thuyết được chấp nhận rộng: giúp nước mưa thoát nhanh, lá mau khô, giảm rêu, tảo, nấm bám trên lá. Bằng chứng còn được bàn; chữ cho trẻ nói "struggle to grow", không nói "cannot grow". Nguồn (chưa mở): Encyclopaedia Britannica, "Drip tip"; Royal Botanic Gardens Kew, "Rainforest plant adaptations"; Smithsonian Tropical Research Institute. Tên VI "mũi nhỏ giọt" cần người chuyên môn chốt (có sách gọi "đuôi nhỏ giọt", "mũi lá nhọn").
 
 #### paragraph read_p3
-text.en: Tall trees spread their leaves into a thick roof, the **canopy**. A few giant trees poke out above it. Below, it is dark, so many plants grow huge leaves to catch dim light. **Epiphytes**{epiphyte}, like many orchids, grow high on branches without touching the soil.
-text.vi: Cây cao xoè lá thành một mái che dày, gọi là tầng tán. Vài cây khổng lồ vươn cao hơn cả tầng tán. Bên dưới trời tối, nên nhiều cây mọc lá thật to để hứng chút ánh sáng yếu. Cây biểu sinh, như nhiều loài phong lan, mọc trên cành cao mà không chạm đất.
+text.en: Tall trees spread leaves like a roof, so it is dark below. Some plants there have huge leaves that catch dim light. Some climb trunks up to the sun. Others live high on branches with no soil. These are **epiphytes**{epiphyte}.
+text.vi: Cây cao xoè lá như một mái nhà, nên bên dưới rất tối. Có cây ở dưới mọc lá thật to, hứng được chút ánh sáng yếu. Có cây leo theo thân lên chỗ có nắng. Có cây mọc trên cành cao, không cần đất. Những cây ấy là cây biểu sinh.
 image.brief: [ảnh] Dương xỉ và rêu mọc bám trên một cành cây lớn trong rừng mưa, không có phong lan (ảnh đã chọn); không người, không nhãn, không chữ. Commons CC0 hay CC BY (không CC BY-SA). Cắt khung 3:2. Chữ đoạn đọc nhắc phong lan vẫn đúng: dương xỉ cũng là cây biểu sinh. Từ khoá tìm ảnh (EN): epiphytic ferns moss rainforest tree branch
 image.alt.en: Ferns and moss growing on a rainforest branch
 image.alt.vi: Dương xỉ và rêu mọc trên cành cây trong rừng mưa
@@ -127,6 +133,7 @@ fact.en: Some epiphytes hold rainwater in a cup of leaves. Tiny frogs raise tadp
 fact.vi: Có loài cây biểu sinh giữ nước mưa trong một chiếc cốc bằng lá. Ếch tí hon còn nuôi nòng nọc trong đó!
 > [CẦN KIỂM] (1) Rừng mưa có tầng tán dày; vài cây vượt tán cao hơn; tầng dưới tối, nhiều cây ưa bóng có lá to. (2) Cây biểu sinh (phong lan, dương xỉ, dứa cảnh) sống bám trên cây khác để gần ánh sáng, lấy nước từ mưa và không khí, không hút nhựa cây chủ. (3) `fact`: cây họ dứa (bromeliad) ở châu Mỹ giữ nước trong nõn lá; một số loài ếch phi tiêu thả nòng nọc vào đó. Nguồn (chưa mở): Smithsonian Tropical Research Institute, "Bromeliads"; Encyclopaedia Britannica, "Epiphyte", "Tropical rainforest: vertical layers"; Smithsonian's National Zoo, "Poison dart frogs". `fact` mười và năm từ. Không trùng `fact` thẻ thưởng.
 > Câu "many plants grow huge leaves to catch dim light" là nền cho thẻ Chơi `arrange_leaves` và lựa chọn q4.
+> K15: đoạn ba có ba cách tìm ánh sáng (lá to, leo thân, mọc trên cành) cùng một ý "cây tìm ánh sáng dưới tán tối", xếp song song bằng "Some… Some… Others…", cộng một câu mở và một câu đặt tên; nhận tạm, nhờ pm xác nhận. Lý do: câu đầu là cảnh so sánh quen ("like a roof", tán lá như mái nhà) làm lead, không thêm sự kiện. SK-154 vòng 2: câu một rút còn 12 từ (bỏ "their").
 
 #### think read_think_climb
 label.en: Climb up towards the light
@@ -151,30 +158,32 @@ image.alt.vi: Cây nhỏ trong bóng tối dưới gốc cây
 > Ba hình là cách nghĩ, không chấm; đoạn ba nói cả leo lẫn mọc trên cành, và có cây vẫn sống dưới nền tối với lá to. Câu hỏi hai câu, bảy và chín từ; lựa chọn dài nhất năm từ.
 
 #### paragraph read_p4
-text.en: In poor, boggy soil, **carnivorous** plants catch insects to get nutrients. A **pitcher plant** traps insects in a slippery cup. A Venus flytrap snaps its leaf shut. The insects add nutrients that the soil lacks. These plants still make their own food in their leaves, using sunlight.
-text.vi: Ở đất lầy nghèo chất, cây ăn thịt bắt côn trùng để lấy chất khoáng. Cây nắp ấm nhốt côn trùng trong một chiếc cốc trơn. Cây bẫy ruồi gập lá lại thật nhanh. Côn trùng bù chất khoáng mà đất thiếu. Những cây này vẫn tự làm thức ăn trong lá nhờ ánh nắng.
+text.en: Soil gives plants nutrients. In poor soil, some plants catch insects for the nutrients they need. Such plants are **carnivorous**. One kind holds insects in a slippery cup. All of them still make their own food in sunlight.
+text.vi: Đất cho cây chất khoáng. Ở đất nghèo chất, có cây bắt côn trùng để lấy chất khoáng chúng cần. Những cây như vậy gọi là cây ăn thịt. Một loài giữ côn trùng trong chiếc cốc trơn. Tất cả vẫn tự làm thức ăn nhờ ánh nắng.
 image.brief: [ảnh] Một cây nắp ấm (*Nepenthes*, ví dụ *Nepenthes mirabilis* có ở Đông Nam Á và Việt Nam) với vài chiếc nắp ấm xanh pha đỏ treo ở đầu lá, mọc giữa cỏ ẩm, chụp gần; không côn trùng nhìn rõ trong nắp, không tay, không chậu có nhãn, không chữ. Commons CC0 hay CC BY (không CC BY-SA). Cắt khung 3:2. Từ khoá tìm ảnh (EN): Nepenthes pitcher plant wild pitchers
-image.alt.en: A pitcher plant with cup traps hanging from its leaves
+image.alt.en: A plant with cup traps hanging from its leaves
 image.alt.vi: Cây nắp ấm có những chiếc bẫy hình cốc treo ở đầu lá
 > [CẦN KIỂM] Cây ăn thịt thường sống ở đất lầy, đất chua nghèo đạm và lân; côn trùng bổ sung chất khoáng (nhất là đạm), cây vẫn quang hợp để làm thức ăn. Nắp ấm (*Nepenthes*) có miệng trơn, côn trùng trượt vào dịch ở đáy; cây bẫy ruồi (*Dionaea muscipula*) chỉ mọc tự nhiên ở vùng đầm lầy Bắc và Nam Carolina (Mỹ). *Nepenthes mirabilis* có ở Việt Nam. Nguồn (chưa mở): Royal Botanic Gardens Kew, "Carnivorous plants"; U.S. Fish and Wildlife Service, "Venus flytrap"; Encyclopaedia Britannica, "Pitcher plant". Tên VI "cây bẫy ruồi" (có nơi gọi "cây bắt ruồi"), "cây ăn thịt" cần chốt.
-> Câu cuối chặn ý sai "cây ăn thịt sống bằng côn trùng" (câu q3).
+> SK-154 vòng 2: thêm câu mở "Soil gives plants nutrients." làm cầu nối từ đoạn ba (cây biểu sinh không cần đất) sang đoạn bốn (K1); câu này chung soil, plants, nutrients với ý hai nên ghép ý chính không yếu đi.
+> SK-154 vòng 4 (phiên chính, sau dev A3): bỏ câu mở vòng 3 "Unlike epiphytes, most plants need nutrients from soil." (EN 246 / VI 248 > trần; `rubric_lead_sentence` vì `epiphytes` ở câu đầu), trả về câu cầu nối vòng 2.
+> Câu cuối chặn ý sai "cây ăn thịt sống bằng côn trùng" (câu q3). SK-154: bỏ "boggy", cây bẫy ruồi, "nutrients that the soil lacks" (K15 ≤ 3 sự kiện; K14); cây bẫy ruồi vẫn là hình câu q6, chỉ không nói ở đoạn đọc.
 
 #### paragraph read_p5
-text.en: Well-suited plants make more seeds, so their features spread over many generations. A plant cannot choose its features. Each seed gets them from its parent plants. A seed that lands in the wrong place rarely grows. One that lands in the right place grows, and makes seeds of its own.
-text.vi: Cây hợp nơi sống cho nhiều hạt hơn, nên đặc điểm của chúng lan rộng qua nhiều thế hệ. Cây không tự chọn đặc điểm của mình. Mỗi hạt nhận đặc điểm từ cây bố mẹ. Hạt rơi nhầm chỗ thì hiếm khi mọc được. Hạt rơi đúng chỗ thì mọc lên, rồi lại cho hạt.
+text.en: Plants that suit a place make more seeds, so their features spread. Seeds get features from parent plants, as kittens do. Over many generations, the place fills with plants that suit it. Plants that do not suit it make few seeds.
+text.vi: Cây hợp với nơi sống cho nhiều hạt hơn, nên đặc điểm của chúng lan rộng. Hạt nhận đặc điểm từ cây bố mẹ, như mèo con giống bố mẹ. Qua nhiều thế hệ, nơi ấy đầy những cây hợp với nó. Cây không hợp thì cho ít hạt.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), mẫu `seedLanding` khung 3:2 (khung `read_paragraph`) nền kem: ba khung rời ngang hàng, đọc trái sang phải, không nối: trái một cây mẹ lá có mũi nhỏ giọt thả vài hạt; giữa hạt rơi xuống hai chỗ, một chỗ đất rừng ẩm có cây con mọc, một chỗ bãi đá khô hạt nằm trơ; phải chỗ đất rừng ẩm đã có nhiều cây cùng dáng lá mũi nhỏ giọt. Không mũi tên, không chữ, không số.
 image.alt.en: Seeds fall; those in damp forest grow into many plants
 image.alt.vi: Hạt rơi xuống; hạt ở đất rừng ẩm mọc thành nhiều cây
-> Góc Scientist của bài (pm 05/12). Không nói "chọn lọc tự nhiên" (bài 6 đặt tên), không nói khác biệt giữa các cây con (bài 1, bài 6). "Wrong place", "right place" là cách nói cho bé 9–11, nghĩa là nơi đặc điểm của cây không hợp hay hợp.
+> Góc Scientist của bài (pm 05/12). Không nói "chọn lọc tự nhiên" (bài 6 đặt tên), không nói khác biệt giữa các cây con (bài 1, bài 6). SK-154: đoạn năm trả lời Câu hỏi trục; bỏ "A plant cannot choose its features" và "wrong/right place" (K15; "suit"/"do not suit" thay). Không nhân hoá mục đích: cây "suit" một nơi, không "muốn". `generation` đã học (*Lịch sử Trái Đất* bài 7), không in đậm.
 > [CẦN KIỂM] Cây không tự đổi đặc điểm di truyền theo ý muốn; đặc điểm truyền qua hạt; cây hợp điều kiện sống sinh sản nhiều hơn. (Cây có thể thay đổi một ít trong đời theo môi trường, ví dụ lá ở chỗ râm to hơn; chữ cho trẻ không nói ngược điều này, chỉ nói "cannot choose".) Nguồn (chưa mở): University of California Museum of Paleontology (UCMP), "Understanding Evolution: Natural selection"; Natural History Museum (London), "What is natural selection?".
 
 ### new_words
 id: 6af0ee43-5383-4647-9da8-18c54acf7b26
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: drip_tip, canopy, epiphyte, carnivorous
+term_keys: drip_tip, epiphyte, carnivorous, generation
 
 ## Chơi
 
@@ -216,35 +225,36 @@ label.vi: Lá to bản
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), thẻ vuông nền kem mẫu `layerCards`: một cây bụi thấp có ba bốn chiếc lá rất to, rộng hình tim, trong bóng xanh tối, một vệt sáng nhỏ rọi xuống. Bốn thẻ cùng nền kem, cùng khung, cùng cỡ chủ thể. Khác lựa chọn `q4_leaves` (bố cục, dáng lá khác). Không mũi tên, không chữ.
 image.alt.en: A low plant with huge, heart-shaped leaves in shade
 image.alt.vi: Cây thấp có lá rất to hình tim trong bóng râm
-feedback.en: Wide leaves catch the little light that gets through the roof.
-feedback.vi: Lá to bản hứng chút ánh sáng lọt qua mái tán.
+feedback.en: Huge leaves catch the dim light below the roof.
+feedback.vi: Lá thật to hứng chút ánh sáng yếu bên dưới mái lá.
 
 #### card arrange_seedling
-label.en: Tiny tree seedling
-label.vi: Cây gỗ con nhỏ xíu
+label.en: Plant in the dark
+label.vi: Cây trong bóng tối
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng thẻ: một cây gỗ con hai lá mọc giữa lá rụng nâu trên đất sẫm, rất ít sáng. Không mũi tên, không chữ.
 image.alt.en: A tiny tree seedling among dark fallen leaves
 image.alt.vi: Cây gỗ con nhỏ xíu giữa lá rụng sẫm màu
-feedback.en: A young tree starts life on the dark ground, waiting for light.
-feedback.vi: Cây gỗ con bắt đầu sống trên mặt đất tối, chờ ánh sáng.
+feedback.en: It is dark below the roof of leaves, so this plant sits at the bottom.
+feedback.vi: Dưới mái lá rất tối, nên cây này nằm ở tầng thấp nhất.
 
 #### card arrange_giant
-label.en: Giant tree crown
-label.vi: Tán cây khổng lồ
+label.en: Tall tree top
+label.vi: Ngọn cây cao
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng thẻ: ngọn một cây rất cao xoè tán rộng dưới trời xanh và Mặt Trời, bên dưới chỉ thấy mép những tán lá khác thấp hơn. Không mũi tên, không chữ.
 image.alt.en: A huge tree crown in the sunshine above other trees
 image.alt.vi: Tán cây khổng lồ dưới nắng, cao hơn các cây khác
-feedback.en: This crown is so high that it gets full sun and strong wind.
-feedback.vi: Tán cây này cao tới mức đón trọn nắng và gió mạnh.
+feedback.en: Tall trees spread their leaves on top, like a roof.
+feedback.vi: Cây cao xoè lá ở trên cùng, như một mái nhà.
 
 #### card arrange_orchid
-label.en: Orchid on a branch
-label.vi: Lan bám trên cành
+label.en: Plant on a high branch
+label.vi: Cây trên cành cao
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng thẻ: một khóm phong lan hoa trắng tím bám trên cành cây giữa tán lá xanh, rễ trắng ôm cành, có nắng xuyên qua lá. Không mũi tên, không chữ.
-image.alt.en: An orchid clinging to a branch among sunny leaves
+image.alt.en: A flowering plant clinging to a branch among sunny leaves
 image.alt.vi: Khóm phong lan bám trên cành giữa tán lá có nắng
-feedback.en: This plant perches on a branch near the light, with no soil.
-feedback.vi: Cây này bám trên cành, gần ánh sáng, không cần đất.
+feedback.en: This plant lives high on a branch, with no soil.
+feedback.vi: Cây này sống trên cành cao, không cần đất.
+> SK-154 (K10, `> dựa trên đoạn 3`): nhãn và feedback chỉ dùng chữ đoạn ba ("tall trees", "roof", "huge leaves", "high on branches with no soil", "dark below"); bỏ "orchid", "seedling", "strong wind", "waiting for light". Nhãn "Plant on a high branch" 22 ký tự EN (đúng mức SK-116, nhờ quét fit); "Plant in the dark" 17. Ảnh thẻ giữ (lan, cây gỗ con vẫn đúng nghĩa nhãn rộng hơn). `version` Chơi giữ (cùng đáp án, nhãn rộng hơn).
 > Thẻ trong file không theo thứ tự đúng. `feedback` nói ánh sáng hay chỗ sống của chính thẻ, không nói tầng số mấy. `prompt` mười một từ; `start` tám từ (bốn mươi bảy ký tự); `done` chín từ (bốn mươi bảy ký tự EN, khoảng năm mươi tám VI); `feedback` dài nhất `arrange_leaves` (sáu mươi mốt ký tự EN), `arrange_orchid` (sáu mươi ba ký tự EN). Dưới bảy mươi tám EN, một trăm VI.
 > Nhãn không lộ tầng (không viết "canopy", "floor", "shade"). Tầng hai là cây biểu sinh vì đoạn ba nói "grow high on branches"; tầng ba là lá to vì "below, it is dark… huge leaves".
 > [CẦN KIỂM] Bốn tầng rừng mưa: tầng vượt tán (emergent), tầng tán (canopy, nhiều cây biểu sinh nhất), tầng dưới tán (understorey, cây bụi lá to ưa bóng), nền rừng (forest floor, rất ít sáng, cây con chờ khoảng trống). Nguồn (chưa mở): Encyclopaedia Britannica, "Tropical rainforest: vertical layers"; Rainforest Alliance, "Layers of the rainforest"; Mongabay Kids, "Rainforest layers".
@@ -273,6 +283,7 @@ explanation_correct.vi: Đúng rồi. Nước mưa chảy khỏi chóp lá, nên
 explanation_wrong.en: The answer is letting rain run off fast. Then the leaf dries quickly.
 explanation_wrong.vi: Đáp án là cho nước mưa chảy đi nhanh. Nhờ vậy lá mau khô.
 > DOK 1: nhớ lại đoạn hai. Bốn lựa chọn giấy cắt khung tròn nền kem, cùng một chiếc lá gốc. Hình câu hỏi app ẩn.
+> dựa trên đoạn 2 (đáp án "rain runs off fast", "dries quickly"); các lựa chọn sai: cốc trơn giữ côn trùng (đoạn 4), leo thân (đoạn 3), trữ nước (đối lập "rain slides down… drips away", đoạn 2). SK-154: feedback bỏ "pitcher plant", "grip with stems".
 
 #### option q1_shed
 correct: true
@@ -284,18 +295,18 @@ image.alt.vi: Giọt nước trượt khỏi chóp lá dài
 
 #### option q1_catch
 correct: false
-feedback.en: Catching insects is the job of a pitcher plant's slippery cup.
-feedback.vi: Bắt côn trùng là việc của chiếc cốc trơn ở cây nắp ấm.
+feedback.en: A slippery cup holds insects. A leaf tip does not.
+feedback.vi: Chiếc cốc trơn giữ côn trùng. Chóp lá thì không.
 label.en: Catch insects
 label.vi: Bắt côn trùng
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: một chiếc nắp ấm xanh pha đỏ, một con ruồi nhỏ bay gần miệng nắp. Không mũi tên, không chữ.
-image.alt.en: A fly flying near a pitcher plant's cup
+image.alt.en: A fly flying near a slippery plant cup
 image.alt.vi: Con ruồi bay gần miệng nắp ấm
 
 #### option q1_store
 correct: false
-feedback.en: A drip tip lets water go. It does not keep water in.
-feedback.vi: Mũi nhỏ giọt để nước đi. Nó không giữ nước lại.
+feedback.en: Rain slides down a drip tip and drips away. It does not stay.
+feedback.vi: Nước mưa trượt xuống mũi nhỏ giọt rồi nhỏ đi. Nước không ở lại.
 label.en: Store water inside
 label.vi: Trữ nước bên trong
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: một chiếc lá dày mọng nước, phồng tròn như cái gối nhỏ. Không mũi tên, không chữ.
@@ -304,34 +315,35 @@ image.alt.vi: Chiếc lá dày, mọng đầy nước
 
 #### option q1_climb
 correct: false
-feedback.en: Climbing plants grip trunks with their stems, not with leaf tips.
-feedback.vi: Cây leo bám vào thân cây bằng thân của nó, không bằng chóp lá.
+feedback.en: Some plants climb trunks to reach the sun. A leaf tip is not for that.
+feedback.vi: Có cây leo thân để lên chỗ nắng. Chóp lá không dùng để làm việc đó.
 label.en: Hold on to a tree
 label.vi: Bám vào thân cây
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: tua cuốn xanh của một dây leo quấn chặt quanh một thân cây nâu. Không mũi tên, không chữ.
-image.alt.en: A green tendril wrapped around a brown trunk
+image.alt.en: A green curly stem wrapped around a brown trunk
 image.alt.vi: Tua cuốn xanh quấn quanh thân cây nâu
 
 ### q2
 id: b1fc9312-5adb-4fb6-9735-f0f55c68db6d
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3 nền kem: một cành cây lớn trong rừng mưa, trên cành có hai khóm phong lan hoa trắng, rễ trắng ôm cành, không có đất. Không mũi tên, không chữ.
-image.alt.en: Two orchids growing on a big branch
-image.alt.vi: Hai khóm phong lan mọc trên một cành lớn
-sentence.en: Orchids that grow on high branches, without soil, are {1}.
-sentence.vi: Phong lan mọc trên cành cao, không cần đất, là {1}.
+image.alt.en: Two plants growing on a big branch
+image.alt.vi: Hai khóm cây mọc trên một cành lớn
+sentence.en: Plants that live high on branches, with no soil, are {1}.
+sentence.vi: Cây sống trên cành cao, không cần đất, là {1}.
 answers: q2_epiphytes
-hint.en: Think about the plants that perch up in the canopy.
-hint.vi: Em nghĩ tới những cây đậu trên cao ở tầng tán.
-explanation_correct.en: Yes. Epiphytes perch high up, close to the light.
-explanation_correct.vi: Đúng rồi. Cây biểu sinh đậu trên cao, gần ánh sáng.
-explanation_wrong.en: The word is epiphytes: plants that grow on other plants, not in soil.
-explanation_wrong.vi: Từ cần điền là cây biểu sinh: cây mọc trên cây khác, không mọc trong đất.
-> Câu Từ mới (SK-047), DOK 2: áp định nghĩa vào phong lan. Ô trống là từ core `epiphyte` (số nhiều "-s"). Câu không chứa "epiphyte". Bốn thẻ danh từ số nhiều; `drip tips` là từ core, `pitcher plants` là từ `extra`, `seedlings` là từ đã học. Câu mười từ kể `{1}`. Bốn thẻ giấy cắt khung vuông 1:1 (khung `bank`) nền kem. Hình câu hỏi app ẩn.
+hint.en: Think about the plants in the story that sit up on branches.
+hint.vi: Em nghĩ tới những cây trong bài đậu trên cành cao.
+explanation_correct.en: Yes. These plants live on branches, so they need no soil.
+explanation_correct.vi: Đúng rồi. Những cây này sống trên cành, nên không cần đất.
+explanation_wrong.en: The word is epiphytes: plants that live on branches, not in soil.
+explanation_wrong.vi: Từ cần điền là cây biểu sinh: cây sống trên cành, không sống trong đất.
+> dựa trên đoạn 3 ("Others live high on branches with no soil. These are epiphytes."); thẻ sai: drip tips (đoạn 2), carnivorous plants (đoạn 4), young plants ("seeds", đoạn 1, 5).
+> Câu Từ mới (SK-047), DOK 2: áp định nghĩa. Ô trống là từ core `epiphyte` (số nhiều "-s"). Câu không chứa "epiphyte". Câu EN mười một từ kể `{1}`; đáp án khác định nghĩa ở đoạn ba một chút (đổi "grow" → "live"). `version` 1 → 2 (đổi hai thẻ sai: `q2_pitcher_plants` thành "carnivorous plants", `q2_seedlings` thành "young plants"; khoá giữ). Hình câu hỏi app ẩn; alt bỏ "orchids" (K10).
 
 #### bank q2_epiphytes
 label.en: epiphytes
@@ -343,28 +355,28 @@ image.alt.vi: Dương xỉ và một cây nhỏ bám trên cành
 #### bank q2_drip_tips
 label.en: drip tips
 label.vi: mũi nhỏ giọt
-feedback.en: Drip tips are the pointed ends of leaves, not whole plants.
-feedback.vi: Mũi nhỏ giọt là chóp nhọn của lá, không phải cả một cây.
+feedback.en: Drip tips are the thin tips of leaves, not whole plants.
+feedback.vi: Mũi nhỏ giọt là chóp mảnh của lá, không phải cả một cây.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung: ba chiếc lá xanh có chóp dài, mỗi chóp treo một giọt nước. Khác lựa chọn `q1_shed` (ba lá, không có giọt đang rơi). Không mũi tên, không chữ.
 image.alt.en: Three leaves with long tips, each holding a drop
 image.alt.vi: Ba chiếc lá chóp dài, mỗi chóp treo một giọt nước
 
 #### bank q2_seedlings
-label.en: seedlings
+label.en: young plants
 label.vi: cây con
-feedback.en: Seedlings are young plants that grow up from the soil.
-feedback.vi: Cây con là cây non mọc lên từ đất.
+feedback.en: Young plants grow from seeds. These plants live on branches.
+feedback.vi: Cây con mọc lên từ hạt. Những cây này sống trên cành.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung: ba cây con hai lá mọc từ đất nâu. Không mũi tên, không chữ.
 image.alt.en: Three small seedlings growing from brown soil
 image.alt.vi: Ba cây con nhỏ mọc từ đất nâu
 
 #### bank q2_pitcher_plants
-label.en: pitcher plants
-label.vi: cây nắp ấm
-feedback.en: Pitcher plants grow in boggy ground and catch insects in cups.
-feedback.vi: Cây nắp ấm mọc ở đất lầy và bắt côn trùng bằng những chiếc cốc.
+label.en: carnivorous plants
+label.vi: cây ăn thịt
+feedback.en: Carnivorous plants catch insects in poor soil. They do not live on branches.
+feedback.vi: Cây ăn thịt bắt côn trùng ở đất nghèo chất. Chúng không sống trên cành.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung: hai chiếc nắp ấm xanh pha đỏ đứng trên đất lầy ẩm, không côn trùng. Khác lựa chọn `q1_catch` (hai nắp, không ruồi). Không mũi tên, không chữ.
-image.alt.en: Two pitcher plant cups on wet, boggy ground
+image.alt.en: Two plant cups on wet ground
 image.alt.vi: Hai chiếc nắp ấm trên đất lầy ẩm
 
 ### q3
@@ -372,21 +384,21 @@ id: 51fe007d-18be-49ca-a736-286c4c8e56a2
 format: true_false
 version: 1
 dok: 2
-prompt.en: A pitcher plant gets all its food from the insects it catches.
-prompt.vi: Cây nắp ấm lấy toàn bộ thức ăn từ côn trùng nó bắt được.
+prompt.en: A plant that catches insects gets all its food from them.
+prompt.vi: Cây bắt côn trùng lấy toàn bộ thức ăn từ côn trùng.
 image.brief: Dùng lại hình `read_p4`. Từ khoá tìm ảnh (EN): Nepenthes pitcher plant wild pitchers
-image.alt.en: A pitcher plant with cup traps hanging from its leaves
-image.alt.vi: Cây nắp ấm có những chiếc bẫy hình cốc treo ở đầu lá
+image.alt.en: A plant with cup traps hanging from its leaves
+image.alt.vi: Cây có những chiếc bẫy hình cốc treo ở đầu lá
 answer: false
 hint.en: Think about what the plant's green leaves do in sunlight.
 hint.vi: Em nghĩ xem lá xanh của cây làm gì dưới ánh nắng.
-explanation_correct.en: A pitcher plant makes its food in its leaves; insects only add nutrients.
-explanation_correct.vi: Cây nắp ấm tự làm thức ăn trong lá; côn trùng chỉ bù thêm chất khoáng.
+explanation_correct.en: These plants make their food in sunlight, so insects only add nutrients.
+explanation_correct.vi: Những cây này làm thức ăn nhờ ánh nắng, nên côn trùng chỉ bù thêm chất khoáng.
 explanation_wrong.en: It is false. The plant makes food using sunlight, and insects add nutrients.
 explanation_wrong.vi: Câu này sai. Cây làm thức ăn nhờ ánh nắng, còn côn trùng bù chất khoáng.
 feedback_true.en: Its green leaves still make food from sunlight. Insects add missing nutrients.
 feedback_true.vi: Lá xanh của cây vẫn làm thức ăn nhờ ánh nắng. Côn trùng bù chất khoáng còn thiếu.
-> DOK 2: tách "thức ăn" (cây tự làm) với "chất khoáng" (côn trùng bù), áp đoạn bốn và kiến thức lá làm thức ăn (Discoverer *Cây sống thế nào?* bài 3). `explanation_correct` đứng một mình (thẻ ôn), mười hai từ. Ảnh hiện một lần trong lượt (đoạn bốn không tính lượt).
+> dựa trên đoạn 4 ("catch insects for the nutrients they need", "still make their own food in sunlight"). DOK 2: tách "thức ăn" (cây tự làm) với "chất khoáng" (côn trùng bù). SK-154: prompt bỏ "pitcher plant" (K14), `version` giữ (cùng ý, cùng đáp án). Ảnh hiện một lần trong lượt.
 
 ### q4
 id: f679cd44-e9ac-4cca-b010-b123f0aab833
@@ -402,16 +414,17 @@ image.alt.en: A thin sunbeam shining into a dark forest
 image.alt.vi: Một vệt nắng mảnh rọi vào rừng tối
 hint.en: Think about where the light is, and how a plant could reach it.
 hint.vi: Em nghĩ xem ánh sáng ở đâu, và cây có thể tới đó bằng cách nào.
-explanation_correct.en: Yes. Wide leaves, perching high and climbing all help a plant catch light.
-explanation_correct.vi: Đúng rồi. Lá rộng, mọc trên cao và leo lên đều giúp cây hứng ánh sáng.
-explanation_wrong.en: Three are right: very wide leaves, growing on a high branch, and climbing a trunk.
-explanation_wrong.vi: Có ba đáp án đúng: lá rất rộng, mọc trên cành cao, và leo lên thân cây.
+explanation_correct.en: Yes. Huge leaves, high branches and climbing all help a plant find light.
+explanation_correct.vi: Đúng rồi. Lá thật to, cành cao và leo thân đều giúp cây tìm được ánh sáng.
+explanation_wrong.en: Three are right: huge leaves, living on a high branch, and climbing a trunk.
+explanation_wrong.vi: Có ba đáp án đúng: lá thật to, sống trên cành cao, và leo lên thân cây.
+> dựa trên đoạn 3 (ba đáp án đúng: "huge leaves", "climb trunks up to the sun", "live high on branches"), đoạn 2, 4 (hai lựa chọn sai). SK-154: nhãn "Huge leaves" khớp chữ đoạn ba; `version` giữ (cùng nghĩa, cùng ba đáp án).
 > DOK 2: phân loại đặc điểm theo việc nó giúp (ánh sáng, mưa, chất khoáng), áp đoạn hai tới bốn. `multi_choice` năm lựa chọn, **ba** đáp án đúng (SK-047). Hai lựa chọn sai là hai đặc điểm thật của bài nhưng giúp việc khác. Năm lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
 
 #### option q4_leaves
 correct: true
-label.en: Very wide leaves
-label.vi: Lá rất rộng
+label.en: Huge leaves
+label.vi: Lá thật to
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), mẫu `lightFive` khung tròn nền kem: một chiếc lá rất rộng hình bầu dục nằm ngang dưới một vệt sáng nhỏ. Năm lựa chọn cùng khung tròn, cùng nền. Khác thẻ `arrange_leaves` (một lá, không cây bụi). Không mũi tên, không chữ.
 image.alt.en: One very wide leaf under a small patch of light
 image.alt.vi: Một chiếc lá rất rộng dưới vệt sáng nhỏ
@@ -434,18 +447,18 @@ image.alt.vi: Dây leo bò dọc thân cây lên chỗ có nắng
 
 #### option q4_cup
 correct: false
-feedback.en: A slippery cup helps the plant get nutrients from insects, not light.
-feedback.vi: Chiếc cốc trơn giúp cây lấy chất khoáng từ côn trùng, không phải ánh sáng.
+feedback.en: A slippery cup holds insects for nutrients, not for light.
+feedback.vi: Chiếc cốc trơn giữ côn trùng để lấy chất khoáng, không phải ánh sáng.
 label.en: A slippery insect cup
 label.vi: Chiếc cốc trơn bắt côn trùng
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: một chiếc nắp ấm đứng một mình, miệng bóng loáng. Không côn trùng, không mũi tên, không chữ.
-image.alt.en: A single pitcher plant cup with a shiny rim
+image.alt.en: A single plant cup with a shiny rim
 image.alt.vi: Một chiếc nắp ấm có miệng bóng loáng
 
 #### option q4_tip
 correct: false
-feedback.en: A drip tip helps with heavy rain, not with reaching light.
-feedback.vi: Mũi nhỏ giọt giúp cây với mưa to, không giúp vươn tới ánh sáng.
+feedback.en: A drip tip lets heavy rain run off, but it does not bring light.
+feedback.vi: Mũi nhỏ giọt cho mưa to chảy đi, nhưng không mang ánh sáng tới.
 label.en: A drip tip on each leaf
 label.vi: Mũi nhỏ giọt trên mỗi lá
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: một cành nhỏ có bốn lá chóp dài, không giọt nước. Không mũi tên, không chữ.
@@ -457,8 +470,8 @@ id: 0e7c03f8-cea9-4c67-b3e4-e2b8e91954dd
 format: single_choice
 version: 1
 dok: 3
-prompt.en: Most plants in a rainforest have drip-tip leaves. What best explains this?
-prompt.vi: Phần lớn cây trong rừng mưa có lá mũi nhỏ giọt. Điều gì giải thích hợp lý nhất?
+prompt.en: Many plants in a rainforest have drip-tip leaves. What best explains this?
+prompt.vi: Nhiều cây trong rừng mưa có lá mũi nhỏ giọt. Điều gì giải thích hợp lý nhất?
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3 nền kem: một góc rừng mưa nhiều cây khác nhau, lá cây nào cũng có chóp dài, mưa rơi. Không mũi tên, không chữ.
 image.alt.en: Many rainforest plants, all with long-tipped leaves
 image.alt.vi: Nhiều cây rừng mưa, lá cây nào cũng có chóp dài
@@ -468,6 +481,7 @@ explanation_correct.en: Yes. Drip-tip plants grew well and made more seeds, so t
 explanation_correct.vi: Đúng rồi. Cây có mũi nhỏ giọt mọc tốt và cho nhiều hạt hơn, nên đặc điểm ấy lan rộng.
 explanation_wrong.en: Plants with drip tips made more seeds, and their young had drip tips too.
 explanation_wrong.vi: Cây có mũi nhỏ giọt cho nhiều hạt hơn, và cây con cũng có mũi nhỏ giọt.
+> dựa trên đoạn 2 (mưa chảy khỏi lá) và đoạn 5 (cây hợp cho nhiều hạt; hạt nhận đặc điểm từ cây bố mẹ; nhiều thế hệ). SK-154: feedback ba lựa chọn sai chỉ dùng chữ hai đoạn ấy (bỏ "dry or cold places", "pull a leaf"). `version` giữ.
 > DOK 3 "chọn lý do đúng nhất": nối đoạn hai (mũi nhỏ giọt có ích khi mưa nhiều) với đoạn năm (cây hợp nơi sống cho nhiều hạt, đặc điểm truyền qua hạt). Lựa chọn `q5_grew` bắt ý sai cùng họ với q6 nhưng ở dạng khác (cây tự mọc đặc điểm khi bị ướt); câu này không gắn key. Câu hỏi hai câu, chín và năm từ. Bốn lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
 
 #### option q5_seeds
@@ -480,8 +494,8 @@ image.alt.vi: Cây lá chóp dài cùng nhiều cây con giống nó
 
 #### option q5_grew
 correct: false
-feedback.en: A plant cannot grow a new feature just because it gets wet.
-feedback.vi: Cây không thể mọc đặc điểm mới chỉ vì bị ướt.
+feedback.en: Seeds get features from parent plants. A wet plant does not grow new ones.
+feedback.vi: Hạt nhận đặc điểm từ cây bố mẹ. Cây bị ướt không mọc thêm đặc điểm mới.
 label.en: Each plant grew drip tips when it got wet
 label.vi: Mỗi cây tự mọc mũi nhỏ giọt khi bị ướt
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: một cây lá tròn đứng dưới mưa, một chiếc lá của nó đang kéo dài chóp ra như đang cố vươn. Không mũi tên, không chữ.
@@ -490,8 +504,8 @@ image.alt.vi: Cây lá tròn dưới mưa đang kéo dài một chiếc lá
 
 #### option q5_rain
 correct: false
-feedback.en: Rain runs off leaves. It cannot pull a leaf into a new shape.
-feedback.vi: Nước mưa chảy khỏi lá. Mưa không kéo được lá thành hình mới.
+feedback.en: Seeds get leaf shapes from parent plants, so rain does not shape them.
+feedback.vi: Hạt nhận dáng lá từ cây bố mẹ, nên mưa không tạo ra dáng lá.
 label.en: Rain stretched the leaves into points
 label.vi: Mưa kéo lá dài ra thành chóp nhọn
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: những vệt mưa xiên rơi lên một chiếc lá tròn. Không mũi tên, không chữ.
@@ -500,8 +514,8 @@ image.alt.vi: Mưa xiên rơi lên một chiếc lá tròn
 
 #### option q5_all
 correct: false
-feedback.en: Plants in many dry or cold places have no drip tips at all.
-feedback.vi: Cây ở nhiều nơi khô hay lạnh hoàn toàn không có mũi nhỏ giọt.
+feedback.en: Drip tips suit a rainy home. Plants in other homes have other features.
+feedback.vi: Mũi nhỏ giọt hợp với nơi nhiều mưa. Cây ở nơi khác có đặc điểm khác.
 label.en: Every plant on Earth has drip tips
 label.vi: Cây nào trên Trái Đất cũng có mũi nhỏ giọt
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: ba cây nhỏ đứng cạnh nhau (một cây lá kim, một cây cỏ, một cây lá chóp dài). Không mũi tên, không chữ.
@@ -527,16 +541,17 @@ labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
 image.brief: [ảnh] Một cây bẫy ruồi (*Dionaea muscipula*) mọc trên đất lầy rêu, vài chiếc bẫy mở có viền gai mềm, chụp gần; không côn trùng nhìn rõ, không tay, không chậu có nhãn, không chữ. Commons CC0 hay CC BY (không CC BY-SA). Cảnh làm Na nghĩ "cây nào ở đất nghèo cũng sẽ thành như vậy", không lộ đáp án. Từ khoá tìm ảnh (EN): Venus flytrap open traps bog
-image.alt.en: A Venus flytrap with its traps open
-image.alt.vi: Cây bẫy ruồi đang mở bẫy
-hint.en: Think about a bean plant growing in poor, sandy soil.
-hint.vi: Em nghĩ tới một cây đậu mọc trên đất cát nghèo chất.
+image.alt.en: A plant with its leaf traps open
+image.alt.vi: Cây đang mở bẫy lá
+hint.en: Think about where a plant gets its features from.
+hint.vi: Em nghĩ xem cây nhận đặc điểm của mình từ đâu.
 explanation_correct.en: A plant cannot grow a new feature when it needs one. Its features come from its parent plants.
 explanation_correct.vi: Cây không thể mọc thêm đặc điểm mới khi cần. Đặc điểm của cây đến từ cây bố mẹ.
-explanation_wrong.en: Na is not right. Only plants whose parents had traps can catch insects.
-explanation_wrong.vi: Na chưa đúng. Chỉ cây có bố mẹ mang bẫy mới bắt được côn trùng.
-feedback_true.en: A bean plant in poor soil just grows weakly. It grows no traps.
-feedback_true.vi: Cây đậu ở đất nghèo chỉ mọc yếu đi. Nó không mọc ra bẫy.
+explanation_wrong.en: Na is not right. A plant catches insects if its parent plants did.
+explanation_wrong.vi: Na chưa đúng. Cây bắt được côn trùng khi cây bố mẹ của nó cũng bắt được.
+feedback_true.en: Its features come from parent plants, so it grows no insect cups.
+feedback_true.vi: Đặc điểm của nó đến từ cây bố mẹ, nên nó không mọc ra chiếc cốc bắt côn trùng.
+> dựa trên đoạn 4 (cây bắt côn trùng, cốc trơn) và đoạn 5 ("Seeds get features from parent plants"). SK-154: hint bỏ "bean plant", feedback bỏ "traps" (không có trong đoạn).
 > DOK 3: bắt lỗi lời Na (ý sai `plants_grow_features_when_needed`: cây mọc đặc điểm khi cần). `explanation_correct` đứng một mình (thẻ ôn), hai câu mười một và bảy từ. Lời Na mười một từ.
 > [CẦN KIỂM] Cây không bắt côn trùng thì ở đất nghèo chỉ còi cọc, không phát triển bẫy; bẫy là đặc điểm di truyền của nhóm cây ăn thịt. Nguồn như đoạn bốn và đoạn năm.
 
@@ -558,9 +573,9 @@ hints.1.en: Think about where seeds land, and which ones grow well.
 hints.1.vi: Em nghĩ xem hạt rơi ở những đâu, và hạt nào mọc tốt.
 hints.2.en: Think about what each seed gets from its parent plants.
 hints.2.vi: Em nghĩ xem mỗi hạt nhận được gì từ cây bố mẹ.
-sample.en: Seeds land in many places, but only well-suited ones grow well there. They make more seeds with the same features. Over many generations, the place fills with plants that suit it.
-sample.vi: Hạt rơi ở nhiều nơi, nhưng chỉ hạt của cây hợp nơi sống mới mọc tốt ở đó. Chúng cho thêm nhiều hạt mang cùng đặc điểm. Qua nhiều thế hệ, nơi ấy đầy những cây hợp với nó.
-> Câu hỏi mười hai từ; câu mẫu ba mươi mốt từ (giới hạn bốn mươi), câu dài nhất mười hai từ. Ba ý không trùng chữ gợi ý.
+sample.en: Seeds land in many places, but plants that suit a place grow best there. They make more seeds with the same features. Over many generations, the place fills with plants that suit it.
+sample.vi: Hạt rơi ở nhiều nơi, nhưng cây hợp với nơi sống mọc tốt nhất ở đó. Chúng cho thêm nhiều hạt mang cùng đặc điểm. Qua nhiều thế hệ, nơi ấy đầy những cây hợp với nó.
+> dựa trên đoạn 5. Câu hỏi mười hai từ; câu mẫu ba mươi hai từ (giới hạn bốn mươi), câu dài nhất mười bốn từ (câu một, ghi lý do: hai ý nối bằng "but", bé đọc to mẫu). Ba ý không trùng chữ gợi ý. SK-154: bỏ "well-suited" khỏi mẫu. `version` giữ.
 
 #### point open_suited
 text.en: Suited plants grow well
@@ -574,7 +589,7 @@ text.vi: Hạt mang đặc điểm của cây bố mẹ
 
 ## Từ vựng
 
-> Bốn từ core (drip tip, canopy, epiphyte, carnivorous) và một từ `extra` (pitcher plant). Cả năm in đậm một lần ở phần Đọc: `**drip tips**` (đoạn hai), `**canopy**`, `**Epiphytes**{epiphyte}` (đoạn ba), `**carnivorous**`, `**pitcher plant**` (đoạn bốn). `nutrient` (Discoverer *Cây sống thế nào?* bài 4), `orchid` (Discoverer *Bảo vệ thiên nhiên* bài 5), `adapted` (Discoverer bài 9), `generation` (Scientist *Lịch sử Trái Đất* bài 7), `seed` không lặp.
+> SK-154: ba từ mới (drip tip, epiphyte, carnivorous), in đậm một lần ở phần Đọc: `**drip tip**` (đoạn hai), `**epiphytes**{epiphyte}` (đoạn ba), `**carnivorous**` (đoạn bốn). Khối thứ tư `generation` là từ **đã học** (Scientist *Lịch sử Trái Đất* bài 7, *Vòng đời* bài 8), ôn ở đoạn năm (không in đậm), để đủ bốn khối từ vựng; K14 không tăng. Lý do bỏ khối `pitcher_plant` (vòng 2): từ chỉ tên một loài cây, đoạn đọc đã nói "slippery cup" nên không cần định nghĩa riêng; giữ khối sẽ đẩy K14 lên bốn từ mới. Bỏ khối `canopy`, `pitcher_plant` (designer gỡ ảnh thẻ từ `canopy`, `q2_pitcher_plants` giữ làm hình lựa chọn q2; grep `same_as` trước). `nutrient`, `orchid`, `adapted` không lặp.
 
 ### drip_tip
 id: 2730447d-3506-45c5-b558-3978ad55e568
@@ -586,17 +601,6 @@ example.vi: Nước mưa nhỏ xuống từ mũi nhỏ giọt của lá cây r�
 image.brief: Dùng lại hình `read_p2`.
 image.alt.en: A pointed leaf tip with a raindrop hanging from it
 image.alt.vi: Chóp lá nhọn có một giọt mưa treo ở đầu
-
-### canopy
-id: db88a7a4-2baf-4ba8-b3fd-5049cc460239
-tier: core
-term.en: canopy
-term.vi: tầng tán
-example.en: Many birds and monkeys live high up in the canopy.
-example.vi: Nhiều loài chim và khỉ sống trên cao ở tầng tán.
-image.brief: [ảnh] Tán rừng mưa nhìn từ trên cao hay từ ngang tầm ngọn cây, một mái lá xanh dày liền nhau, vài ngọn cây nhô cao hơn; không người, không cầu treo, không nhà, không chữ. Commons CC0 hay CC BY (không CC BY-SA). Khung thẻ từ 4:3. Từ khoá tìm ảnh (EN): rainforest canopy from above treetops
-image.alt.en: A thick green roof of rainforest treetops
-image.alt.vi: Mái lá xanh dày của những ngọn cây rừng mưa
 
 ### epiphyte
 id: bb42ded9-685e-4127-ac72-719802afc3de
@@ -615,23 +619,23 @@ id: 370f9896-d012-4b69-8b19-672c8abefca2
 tier: core
 term.en: carnivorous
 term.vi: ăn thịt
-example.en: A Venus flytrap is a carnivorous plant.
-example.vi: Cây bẫy ruồi là một loài cây ăn thịt.
+example.en: A plant that catches insects is a carnivorous plant.
+example.vi: Cây bắt côn trùng là một cây ăn thịt.
 image.brief: Dùng lại hình `q6`.
-image.alt.en: A Venus flytrap with its traps open
-image.alt.vi: Cây bẫy ruồi đang mở bẫy
+image.alt.en: A plant with its leaf traps open
+image.alt.vi: Cây đang mở bẫy lá
 
-### pitcher_plant
-id: 9458a7c7-66fd-4229-a8fd-fbc1a637e795
-tier: extra
-term.en: pitcher plant
-term.vi: cây nắp ấm
-example.en: Insects slip into the cup of a pitcher plant.
-example.vi: Côn trùng trượt chân rơi vào chiếc cốc của cây nắp ấm.
-image.brief: Dùng lại hình `q2_pitcher_plants`.
-image.alt.en: Two pitcher plant cups on wet, boggy ground
-image.alt.vi: Hai chiếc nắp ấm trên đất lầy ẩm
-> Câu ví dụ EN chín, tám, tám, bảy, chín từ.
+### generation
+id: f6afcfb7-9658-4de0-b19e-09d30adabba8
+tier: core
+term.en: generation
+term.vi: thế hệ
+example.en: Seeds grow into plants that make seeds: a new generation.
+example.vi: Hạt mọc thành cây rồi cho hạt: đó là một thế hệ mới.
+image.brief: Dùng lại hình `read_p5` của bài này (`same_as`; giấy cắt style E, cây mẹ thả hạt, hạt mọc thành nhiều cây: khớp câu ví dụ hạt mọc thành cây rồi cho hạt). Từ khoá tìm ảnh (EN): seeds fall and grow into many plants paper cut
+image.alt.en: Seeds fall; those in damp forest grow into many plants
+image.alt.vi: Hạt rơi xuống; hạt ở đất rừng ẩm mọc thành nhiều cây
+> Từ đã học (K14 không tăng). Khối mới `id:` trống, dev chạy `ids`. Câu ví dụ EN chín, chín, mười, tám từ (drip tip, epiphyte, carnivorous, generation).
 
 ## Thưởng
 
@@ -674,7 +678,7 @@ image.alt.vi: Chiếc nắp ấm to màu đỏ tía trên nền rừng
 | `read_p3` | đoạn ba, từ `epiphyte` | 2 |
 | `read_p4` | đoạn bốn, hình câu q3 (hiện) | 2 |
 | `q6` | hình câu q6 (hiện), từ `carnivorous` | 2 |
-| `q2_pitcher_plants` | thẻ q2 (hiện), từ `pitcher_plant` | 2 |
+| `q2_pitcher_plants` | thẻ q2 (hiện; SK-154: không còn từ `pitcher_plant`) | 1 |
 | còn lại | một chỗ | 1 |
 
 - Trong lượt, ảnh hiện: w1, w2 (mượn), bốn lựa chọn q1, bốn thẻ q2, `read_p4` (q3), năm lựa chọn q4, bốn lựa chọn q5, `q6`, câu hỏi mở. Không ảnh nào hiện hai lần. Thẻ Chơi không trùng ảnh lựa chọn nào (`option_and_card` 0).
@@ -683,11 +687,11 @@ image.alt.vi: Chiếc nắp ấm to màu đỏ tía trên nền rừng
 ## Ghi chú cho dev
 
 - **Block và format:** Khởi động `true_false` ×2 (w1 ôn `cay-song-the-nao/cay-thich-nghi-voi-noi-kho`, w2 ôn `vong-doi-va-sinh-san/hat-hay-canh`). Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, một `fact` ở đoạn ba, năm từ in đậm: `**drip tips**`, `**canopy**`, `**Epiphytes**{epiphyte}`, `**carnivorous**`, `**pitcher plant**`), `word_list` (bốn core). Chơi: `arrange_board` `stack` (bốn ô, không ô mốc, không nhãn tầng, có `background_image`). Không thí nghiệm. Quiz: `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `true_false` ×2 (q6 lời Na), `multi_choice` (năm lựa chọn, ba đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `nepenthes_rajah` (`common`, bộ `adaptations`).
-- **Khoá từ vựng nhiều chữ:** `drip_tip` (term "drip tip"), `pitcher_plant` (term "pitcher plant"). In đậm `**drip tips**` (số nhiều), `**pitcher plant**`, `**Epiphytes**{epiphyte}` (viết hoa đầu câu, số nhiều).
+- **SK-154 (09/12):** `new_words` `version` 1 → 2, `term_keys: drip_tip, epiphyte, carnivorous, generation` (bỏ khối `canopy`, `pitcher_plant`; thêm khối `generation` `id:` trống, `same_as` `q3_generations` của *Lịch sử Trái Đất* bài 7). q2 `version` 1 → 2 (hai thẻ sai đổi nhãn, khoá `q2_pitcher_plants`, `q2_seedlings` giữ). Khoá in đậm: `**drip tip**` (số ít), `**epiphytes**{epiphyte}`, `**carnivorous**`. Mọi chỗ còn "pitcher" chỉ ở tên thẻ thưởng và khoá/brief nội bộ.
 - **Lộ trình:** khối `04-thuc-vat-thich-nghi` ở `_topic.md` nên là `thinking_tool: layer`, `play: arrange_board/stack`, `q5: single_choice`, `q6: true_false`, `tier: 2`; đề xuất ở ticket cho người A.
 - **Recall và ảnh mượn:** w1 trỏ Discoverer `cay-song-the-nao/cay-thich-nghi-voi-noi-kho` (đã có id), w2 trỏ `vong-doi-va-sinh-san/hat-hay-canh` (đã có id). Chạy `ids` sau bài 1–3 của người A (bài 5, 6 trỏ về bài này).
 - **Tham chiếu:** `misconception: plants_grow_features_when_needed` (q6) → `_topic.md` (B đã thêm cuối mục Misconceptions).
 - **`play_message_long`:** mọi `feedback`, `messages` đếm tay dưới bảy mươi tám ký tự EN, một trăm ký tự VI; dài nhất `arrange_orchid` (sáu mươi ba EN).
 - **Số từ (đếm tay, máy đếm lại):** năm đoạn 38 · 47 · 45 · 47 · 50 = 227; câu Dừng lại nghĩ hai câu bảy và chín từ; câu hỏi mở mười hai; câu mẫu ba mươi mốt. Câu EN dài nhất mười lăm từ (gợi ý q5 mười bốn; `explanation_wrong` q4 mười bốn). Ký tự đoạn bốn, năm EN khoảng 275, nhờ máy đếm.
 - **Giọng đọc:** VI không chữ số; nghe thử "mũi nhỏ giọt", "tầng tán", "cây biểu sinh", "cây nắp ấm", "cây bẫy ruồi". EN nghe thử "epiphytes", "carnivorous", "Venus flytrap".
-- **Từ EN có thể ngoài Starters/Movers/Flyers:** adaptation, rainforest, drip tip, mould, canopy, epiphyte, orchid, boggy, carnivorous, pitcher plant, Venus flytrap, nutrient, well-suited, generation, tendril (chỉ ở alt).
+- **Từ EN có thể ngoài Starters/Movers/Flyers (SK-154):** rainforest, drip tip, epiphyte, carnivorous, nutrient, slippery, generation (đã học), moss.

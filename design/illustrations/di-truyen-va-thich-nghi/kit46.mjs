@@ -683,6 +683,10 @@ export function beakShape(bx, by, r, kind = "mid", dir = 1) {
   switch (kind) {
     case "deep": // mỏ to, dày, ngắn (hình nón sâu)
       return `M${pt(0, -0.62)} C${pt(0.55, -0.6)} ${pt(1.0, -0.2)} ${pt(1.12, 0.12)} C${pt(0.9, 0.36)} ${pt(0.5, 0.6)} ${pt(0, 0.62)} Z`;
+    case "stubby": // SK-154 vòng 2: mỏ nhỏ, ngắn mà dày (cao gần bằng dài)
+      return `M${pt(0, -0.58)} C${pt(0.4, -0.56)} ${pt(0.72, -0.24)} ${pt(0.8, 0.08)} C${pt(0.64, 0.36)} ${pt(0.34, 0.58)} ${pt(0, 0.58)} Z`;
+    case "huge": // SK-154 vòng 2: mỏ rất to, bầu, to hơn "deep"
+      return `M${pt(0, -1.0)} C${pt(0.8, -0.98)} ${pt(1.5, -0.4)} ${pt(1.7, 0.16)} C${pt(1.4, 0.7)} ${pt(0.7, 1.02)} ${pt(0, 1.0)} Z`;
     case "mid":
       return `M${pt(0, -0.42)} C${pt(0.45, -0.4)} ${pt(0.85, -0.12)} ${pt(0.98, 0.08)} C${pt(0.75, 0.26)} ${pt(0.4, 0.4)} ${pt(0, 0.42)} Z`;
     case "small":

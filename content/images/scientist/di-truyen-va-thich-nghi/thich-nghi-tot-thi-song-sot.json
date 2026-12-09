@@ -29,20 +29,12 @@
       "lesson": "vong-doi-va-sinh-san/loai-de-it"
     },
     "learn.read.read_p1": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Olive_Ridley_Sea_Turtle_Hatchlings.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Olive_Ridley_Sea_Turtle_Hatchlings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Olive Ridley Sea Turtle Hatchlings",
-      "author": "Bethany McCarter",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0,
-        "top": 0.06,
-        "width": 1,
-        "height": 0.8889
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.learn.read.read_p1.jpg",
+        "method": "drawn"
       },
-      "note": "SK-109 (designer 2, 05/12): Rùa biển Olive Ridley con bò trên cát về phía mép sóng, chụp thấp sát cát, phía xa nhiều con khác; không thấy người, tay, đèn hay chim săn; đã xem ảnh lớn: không chữ, không nhãn hiệu, không dấu ngày giờ, không thước, không người. Cắt 3:2. Nguồn 4032×3024."
+      "title": "Many tiny young frogs on wet mud by a pond",
+      "note": "SK-154 (designer A, vòng 2, 09/12): thay ảnh rùa biển; giấy cắt style E, mười ếch con cùng dáng quanh mép ao, không chim; mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (hàm p1, ếch kit13). Không có ảnh miễn phí hợp lệ nhiều ếch con không tay."
     },
     "learn.read.read_p2": {
       "own": {
@@ -336,13 +328,13 @@
       "title": "Three dark moths on black tree bark",
       "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
     },
-    "q4.q4_finches": {
+    "q4.q4_beetles": {
       "own": {
-        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q4.q4_finches.jpg",
+        "file": "content/images/own/di-truyen-va-thich-nghi/thich-nghi-tot-thi-song-sot.q4.q4_beetles.jpg",
         "method": "drawn"
       },
-      "title": "Two deep-beaked birds on dry, cracked ground",
-      "note": "SK-109 (designer 2, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (kit chung kit46.mjs), SVG trong design/illustrations/di-truyen-va-thich-nghi/svg/."
+      "title": "Many brown beetles on brown soil and one green one",
+      "note": "SK-154 (designer A, vòng 2, 09/12): giấy cắt style E tự vẽ, mã design/illustrations/di-truyen-va-thich-nghi/bai6.mjs (beetles() trên soilBg, không chim)."
     },
     "q4.q4_trick": {
       "own": {
@@ -423,9 +415,6 @@
     },
     "vocab.natural_selection": {
       "same_as": "arrange.arrange_suit"
-    },
-    "vocab.pass_on": {
-      "same_as": "arrange.arrange_pass"
     },
     "vocab.evolution": {
       "same_as": "learn.read.read_p5"

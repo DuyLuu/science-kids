@@ -23,17 +23,19 @@ vi: Em giải thích được chọn lọc tự nhiên làm sinh vật thay đ�
 > **Bài capstone** (`tier: 4`, `capstone: true` ở `_topic.md` Lộ trình): câu hỏi mở chính là Câu hỏi lớn của chủ đề ("Why do living things look like their parents, and how do they fit their homes?"). Nối **hai mạch** (R4 SK-081, `capstone_strands_min: 2`): mạch **di truyền** (con giống bố mẹ nhưng hơi khác: bài 1; đặc điểm truyền từ bố mẹ: bài 2) và mạch **thích nghi** (động vật bài 3, thực vật bài 4, bằng chứng mỏ chim bài 5). Chơi ráp hình lớn `cycle` sáu ô: mỗi chặng của vòng chọn lọc lấy ý từ một bài.
 > **Cầu từ** *Lịch sử Trái Đất và sự sống* bài 7: bài ấy dạy động từ `evolve` và hỏi "vì sao mỗi con non hơi khác bố mẹ?"; bài này trả lời trọn và đưa danh từ `evolution` (đoạn năm, w2). Đoạn năm nhắc lại hoá thạch.
 > **Luật riêng SK-109:** chọn lọc tự nhiên qua nhiều thế hệ; không cảnh săn mồi có máu (chim "spot" bọ, không tả chim ăn; thẻ Chơi vẽ chim bay qua, bọ xanh vắng đi, không xác); không gen, ADN; không ví dụ người, không gia đình người; không xếp hạng "loài cao, loài thấp", không "thang tiến hoá".
-> G2: không nêu tên nhà khoa học. G5: rùa biển, bồ công anh (khắp thế giới), bướm sâu đo bạch dương (nước Anh), chim sẻ đảo (bài 5), bọ cánh cứng mô hình; thí nghiệm bằng giấy và đất.
+> G2: không nêu tên nhà khoa học. G5: ếch, bồ công anh (khắp thế giới), bướm sâu đo bạch dương (nước Anh), chim sẻ đảo (bài 5), bọ cánh cứng mô hình; thí nghiệm bằng giấy và đất.
 
 ## Ý chính
-1.en: Living things have more young than can survive, and the young all differ a little.
-1.vi: Sinh vật sinh ra nhiều con hơn số có thể sống sót, và mỗi con hơi khác nhau.
-2.en: The best-suited survive and pass on their features: this is natural selection.
-2.vi: Những con thích nghi tốt nhất sống sót và truyền lại đặc điểm: đó là chọn lọc tự nhiên.
-3.en: Over many generations, natural selection makes living things evolve.
-3.vi: Qua rất nhiều thế hệ, chọn lọc tự nhiên làm sinh vật tiến hoá.
-> Từ cụ thể tới trừu tượng: điều ai cũng thấy (nhiều con non, mỗi con một khác) → quy luật có tên (chọn lọc tự nhiên) → hệ quả rất lâu dài (tiến hoá). Câu EN mười lăm, mười hai, chín từ.
-> Ghép ý chính với **câu đầu** đoạn đọc (dev chạy `validate --key-points` và dán bảng): ý một ↔ đoạn một, ý hai ↔ đoạn ba, ý ba ↔ đoạn năm (đều trùng nguyên câu, bỏ `**`). Đoạn hai là ví dụ bọ cánh cứng, đoạn bốn là nơi sống đổi thay (bướm).
+1.en: Living things make many more young than can survive.
+1.vi: Sinh vật sinh ra nhiều con hơn rất nhiều so với số sống sót được.
+2.en: The ones that suit their home best survive and have young.
+2.vi: Những con hợp với nơi sống nhất thì sống sót và sinh con.
+3.en: Over many generations, a whole group slowly changes.
+3.vi: Qua rất nhiều thế hệ, cả một nhóm sinh vật đổi dần.
+> Từ cụ thể tới trừu tượng: điều ai cũng thấy (nhiều con non hơn số sống được) → con hợp nơi sống nhất sống sót → hệ quả rất lâu dài (cả nhóm đổi dần). Câu EN chín, mười một, tám từ. K8 (SK-154): cả ba ý không thuật ngữ (`natural selection`, `best-suited`, `evolution` đứng sau phần tả ở đoạn đọc); K9: mỗi ý một điều (HEAD ý một có hai điều, ý hai "this is natural selection", ý ba hai thuật ngữ).
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay 09/12, tính từ nội dung; dev chạy `validate --key-points`): ý một ↔ đoạn một (câu đầu "Dandelions and sea turtles make many more young than can survive." chung make, many, more, young, survive = 5; đoạn ba chung young, survive = 2); ý hai ↔ đoạn ba (câu đầu trùng nguyên: 7 từ; đoạn một chung young, survive = 2); ý ba ↔ đoạn năm (câu đầu trùng nguyên: 6 từ; đoạn một chung many = 1). Đoạn hai là ví dụ bọ cánh cứng, đoạn bốn là nơi sống đổi thay (bướm).
+> K1–K16 (SK-154, 09/12): bậc **viết lại chữ** (đoạn đọc, ý chính, chữ Quiz và feedback Chơi; giữ Chơi, thí nghiệm, ảnh, đáp án); trước trượt khoảng 9/16 (K1 đoạn một, bốn mở bằng luận điểm, K3, K5 thiếu câu hỏi trục, K8 ý hai "this is natural selection" và ý ba hai thuật ngữ, K9 ý một hai điều, K10 w3 "thousands", q1 số "hundred", q3 `called`, q5 feedback ngoài đoạn, Chơi feedback "breed", K15 đoạn ba bốn sự kiện, K16 đoạn một hai số) → sau 0/16 tự chấm. K14 tay = 3 (natural selection, compete, best-suited); `pass on`, `evolution` (cùng gốc `evolve` đã học ở *Lịch sử Trái Đất* bài 7), `survive`, `generation`, `fossil`, `peppered moth` không tính.
+> Soát K3, K5, K8, K10, K13: K3 `compete` sau "not enough food or space for them all", `pass on` sau "Their young are brown too", `natural selection` sau "survive and have young… pass on", `best-suited` sau "the ones that suit their home best", `evolution` sau "a whole group slowly changes… add up"; K5 có `> Câu hỏi trục`, câu hỏi dẫn ở đoạn hai ("Which are harder for a bird to spot?") và câu Dừng lại nghĩ, nối So (đoạn một, hai, bốn, năm), đoạn năm trả lời trục; K8 xem dòng trên; K10 mọi câu có `> dựa trên đoạn n` (biên ghi rõ ở q3, q4); K13 mọi giải thích, feedback có "so/because" hay lý do.
 
 ## Khởi động
 
@@ -127,29 +129,34 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: vong-doi-va-sinh-san/loai-de-it
-prompt.en: Frogs lay thousands of eggs, but most never grow up.
-prompt.vi: Ếch đẻ hàng nghìn trứng, nhưng phần lớn không lớn nổi.
+prompt.en: A frog lays a huge clump of eggs, but most never grow up.
+prompt.vi: Ếch đẻ một đám trứng thật to, nhưng phần lớn không lớn nổi.
 image.brief: Dùng lại hình `read_p1` ở bài `vong-doi-va-sinh-san/loai-de-it`. Từ khoá tìm ảnh (EN): frogspawn clump in pond
 image.alt.en: A clump of jelly-like frog eggs in a pond
 image.alt.vi: Một đám trứng ếch như thạch trong ao
 answer: true
-hint.en: Think about how many frogs one pond could feed.
-hint.vi: Em nghĩ xem một cái ao nuôi được bao nhiêu con ếch.
-explanation_correct.en: Yes. Only a few of all those eggs become adult frogs.
-explanation_correct.vi: Đúng rồi. Trong ngần ấy trứng, chỉ vài quả thành ếch trưởng thành.
-explanation_wrong.en: It is true. Most frog eggs and tadpoles never become adult frogs.
-explanation_wrong.vi: Câu này đúng. Phần lớn trứng ếch và nòng nọc không thành ếch trưởng thành.
-feedback_false.en: One pond cannot feed thousands of frogs, so most never grow up.
-feedback_false.vi: Một cái ao không nuôi nổi hàng nghìn con ếch, nên phần lớn không lớn nổi.
+hint.en: Think about how many of the eggs grow up.
+hint.vi: Em nghĩ xem có bao nhiêu quả trứng lớn nổi.
+explanation_correct.en: Yes. Most never grow up, so only some eggs become adult frogs.
+explanation_correct.vi: Đúng rồi. Phần lớn không lớn nổi, nên chỉ một số trứng thành ếch trưởng thành.
+explanation_wrong.en: It is true. A huge clump of eggs, but most never grow up.
+explanation_wrong.vi: Câu này đúng. Một đám trứng thật to, nhưng phần lớn không lớn nổi.
+feedback_false.en: A huge clump holds many eggs, yet most never grow up.
+feedback_false.vi: Một đám trứng to có rất nhiều trứng, nhưng phần lớn không lớn nổi.
+> dựa trên bài được trỏ (K10, Khởi động): w1 bài 5 đoạn bốn; w2 *Lịch sử Trái Đất* bài 7 đoạn hai ("Fossils in younger rocks show bigger horses with fewer toes"); w3 *Vòng đời* bài 8 đoạn một ("A frog lays a huge clump of eggs in a pond. Most never grow up."). SK-154: w3 bỏ "thousands", "one pond cannot feed" (không ở bài 8 mới); `version` giữ (cùng ý).
 
 ## Đọc
 
-> Năm đoạn, khoảng hai trăm mười bốn từ EN (đếm tay 05/12: bốn mươi bảy, bốn mươi mốt, bốn mươi, bốn mươi ba, bốn mươi ba; "best-suited", "well-hidden", "easy-to-see" tính một), câu dài nhất mười lăm từ (câu đầu đoạn một). Ký tự EN (bỏ `**`, `{…}`, đếm tay): khoảng 254 · 213 · 260 · 248 · 257. VI khoảng 259 · 222 · 264 · 235 · 247. Dưới mức soạn 290 / 270; đoạn ba sát nhất, máy đếm lại.
-> Mạch: nhiều con non hơn số sống được, mỗi con hơi khác (nối bài 1, *Vòng đời* bài 8) → một khác biệt có ích ở một nơi (nối bài 3, 4) → con hợp nhất sống sót, truyền đặc điểm (nối bài 2, bài 5): chọn lọc tự nhiên; "hợp nhất" không phải "to khoẻ nhất" → nơi sống đổi thì đặc điểm hợp nhất cũng đổi (bướm) → qua rất nhiều thế hệ: tiến hoá, loài mới; hoá thạch và mỏ chim là bằng chứng (nối *Lịch sử Trái Đất* bài 7, bài 5).
+> Câu hỏi trục: How does a group of living things come to fit its home? · Một nhóm sinh vật hợp với nơi sống của nó bằng cách nào?
+> Viết lại 09/12 (SK-154). Mỗi câu EN ≤ 12 từ. Ký tự EN (bỏ `**`, `{…}`, đếm tay ±3): khoảng 211 · 197 · 232 · 232 · 222. VI khoảng 195 · 185 · 240 · 215 · 236. Tất cả ≤ 245; đoạn EN ≤ 235 khi VI ≥ 235: đoạn năm VI 236 → EN 222 ✓; đoạn ba EN 232 sát, VI ~240 (máy đếm lại; nếu EN > 235 thì bỏ "or strongest"). Bài ~200 từ EN. HEAD đoạn một 254 và ba 260 ký tự EN (vượt trần).
+> Mạch: nhiều loài cho nhiều con hơn số sống được, thiếu thức ăn và chỗ nên cạnh tranh, mỗi con hơi khác (đoạn một, nối bài 1, *Vòng đời* bài 8) → ví dụ bọ nâu và bọ xanh trên đất nâu, câu hỏi dẫn "Which are harder for a bird to spot?" (nối bài 3) → con hợp nơi sống nhất sống sót, truyền đặc điểm: chọn lọc tự nhiên; hợp nhất không phải to khoẻ nhất (nối bài 2) → nơi sống đổi thì con hợp nhất đổi (bướm) → qua rất nhiều thế hệ, cả nhóm đổi dần: tiến hoá, hoá thạch và mỏ chim sẻ là bằng chứng (đoạn năm trả lời trục, nối *Lịch sử Trái Đất* bài 7, bài 5).
 > Dừng lại nghĩ sau đoạn hai: con của bọ nâu phần lớn màu gì; đoạn ba trả lời. Không chấm (D6).
-> Từ in đậm: compete (đoạn một); best-suited (`extra`), pass on, natural selection (đoạn ba); evolution (đoạn năm). `evolve` (Scientist *Lịch sử Trái Đất* bài 7) không in đậm.
+> Từ in đậm: compete (đoạn một); natural selection, best-suited (`extra`) (đoạn ba); evolution (đoạn năm). SK-154 vòng 2: bỏ in đậm `pass on` (đã dạy bài 2). `evolve`, `generation`, `fossil` đã học, không in đậm. K3: mỗi từ in đậm đứng sau câu tả.
+> K15: đoạn một 3 sự kiện + câu đặt tên; đoạn hai 3 + câu hỏi dẫn; đoạn ba 3 (hợp nơi sống thì sống sót, con giống bố mẹ, hợp nhất không phải khoẻ nhất) + câu đặt tên + ví dụ; đoạn bốn 3 + câu bài học; đoạn năm 2 + so sánh + câu đặt tên + câu trả lời trục. K16: không số trong đoạn (bỏ "about a hundred", "hundreds").
+> Nhạy cảm (SK-154): chim "spot" bọ, không "eat/kill/eaten"; "Fewer… survive", không cảnh chết; "fittest" thành "suit their home best", không "mạnh nhất"; khói thời xưa trung tính (không nói khí hậu ngày nay, bỏ "England"); không người, không người chọn giống, không gen, ADN; không "thang", không "cao hơn".
+> [CẦN KIỂM] So sánh mới: (1) "Small changes add up, like drops filling a cup" · "như giọt nước làm đầy cốc": dùng lại so sánh của *Lịch sử Trái Đất* bài 7 (đã `[CẦN KIỂM]` ở đó), đúng ở điểm "nhiều phần nhỏ cộng dồn"; khác thật ở chỗ sinh vật không "đầy" tới một đích, và giọt nước giống nhau còn thay đổi giữa các con thì ngẫu nhiên. (2) "Imagine beetles on brown soil", "A brown beetle blends in" · "lẫn vào đất": mô hình, không phải loài thật; HEAD đã có.
 > Không `fact` (thẻ thưởng bướm giữ điều bất ngờ).
-> Hình: một ảnh thật (rùa biển con bò ra biển) và bốn hình giấy cắt (bọ trên đất nâu; bọ xanh to và bọ nâu nhỏ; bướm trên hai kiểu vỏ cây; hoá thạch và chim sẻ).
+> Hình giữ nguyên: một ảnh thật (vòng 2: ếch con nhỏ xíu trên bùn bờ ao, thay rùa biển) và bốn hình giấy cắt (bọ trên đất nâu; bọ xanh to và bọ nâu nhỏ; bướm trên hai kiểu vỏ cây; hoá thạch và chim sẻ). Đoạn năm bỏ ví dụ chim sẻ trong vài năm nên hình `read_p5` (hoá thạch ngựa và chim sẻ) vẫn khớp câu "Fossils and finch beaks show it".
 
 ### read
 id: 9a8ca7d8-a90a-4c7c-90d0-1e32b1829812
@@ -160,16 +167,17 @@ stop.question.en: Brown beetles survive and have young. What colour will most of
 stop.question.vi: Bọ nâu sống sót và sinh con. Phần lớn bọ con sẽ có màu gì?
 
 #### paragraph read_p1
-text.en: Living things have more young than can survive, and the young all differ a little. A sea turtle lays about a hundred eggs at a time. A dandelion makes hundreds of seeds. They all **compete** for food and space. Some hatchlings crawl a little faster than the rest.
-text.vi: Sinh vật sinh ra nhiều con hơn số có thể sống sót, và mỗi con hơi khác nhau. Một con rùa biển đẻ khoảng một trăm trứng mỗi lần. Một cây bồ công anh cho hàng trăm hạt. Tất cả cạnh tranh để giành thức ăn và chỗ ở. Có rùa con bò nhanh hơn những con khác một chút.
-image.brief: [ảnh] Nhiều rùa biển con vừa nở bò trên cát về phía mép sóng, chụp thấp gần mặt cát; không người, không tay, không đèn, không chim săn, không chữ. Ảnh NOAA, USFWS (phạm vi công cộng; đọc dòng credit) hay Commons CC0, CC BY (không CC BY-SA). Cắt khung 3:2. Khác ảnh trứng ếch của *Vòng đời* bài 8 (bài ấy đã dùng ví dụ ếch). Từ khoá tìm ảnh (EN): sea turtle hatchlings crawling to ocean
-image.alt.en: Many baby sea turtles crawling across sand to the sea
-image.alt.vi: Nhiều rùa biển con bò trên cát ra biển
-> [CẦN KIỂM] (1) Rùa biển đẻ mỗi ổ khoảng tám mươi tới một trăm hai mươi trứng (tuỳ loài), một mùa vài ổ; rất ít con sống tới trưởng thành. (2) Một bông bồ công anh có khoảng một trăm năm mươi tới hai trăm hạt; một cây cho hàng trăm tới hàng nghìn hạt. Nguồn (chưa mở): NOAA Fisheries, "Sea turtles"; U.S. Fish and Wildlife Service, "Green sea turtle"; Encyclopaedia Britannica, "Dandelion". Không nhắc chuyện con non bị ăn (luật riêng SK-109).
+text.en: Dandelions and frogs make many more young than can survive. There is not enough food or space for them all. So the young **compete**. Each one is a little different from the rest.
+text.vi: Bồ công anh và ếch sinh ra nhiều con hơn rất nhiều so với số sống sót được. Thức ăn và chỗ ở không đủ cho tất cả. Vì vậy các con non phải cạnh tranh. Mỗi con hơi khác những con còn lại.
+image.brief: [ảnh, ĐỔI SK-154 vòng 2: rùa biển → ếch] Nhiều ếch con nhỏ xíu (ếch mới hoá, chưa còn đuôi) ngồi trên bùn ẩm hay lá cỏ sát mép ao, thấy được vài con cùng lúc, chụp thấp; không người, không tay, không chim săn, không chữ. Commons CC0, CC BY (không CC BY-SA). Cắt khung 3:2. Khác ảnh đám trứng ếch của *Vòng đời* bài 8 (đó là trứng; đây là ếch con). Từ khoá tìm ảnh (EN): many tiny froglets on wet mud pond edge
+image.alt.en: Many tiny young frogs on wet mud by a pond
+image.alt.vi: Nhiều ếch con nhỏ xíu ngồi trên bùn ẩm bên ao
+> SK-154 vòng 2: đổi rùa biển → ếch (rùa biển con chết chủ yếu vì kẻ săn mồi, không vì tranh thức ăn và chỗ ở; ếch đúng với câu "not enough food or space"). Ếch cũng là ví dụ w3 (*Vòng đời* bài 8): ôn lại, không mới.
+> [CẦN KIỂM] (1) Ếch đẻ một đám trứng rất lớn (có loài hàng trăm tới hàng nghìn trứng), rất ít con sống tới trưởng thành. (2) Một bông bồ công anh có khoảng một trăm năm mươi tới hai trăm hạt; một cây cho hàng trăm tới hàng nghìn hạt. Nguồn (chưa mở): NOAA Fisheries, "Sea turtles"; U.S. Fish and Wildlife Service, "Green sea turtle"; Encyclopaedia Britannica, "Dandelion". Không nhắc chuyện con non bị ăn (luật riêng SK-109).
 
 #### paragraph read_p2
-text.en: Some of those small differences help in a certain home. Imagine beetles living on brown soil. A brown beetle is hard for a bird to spot. A green one stands out. So more brown beetles survive long enough to have young.
-text.vi: Vài khác biệt nhỏ ấy có ích ở một nơi sống nhất định. Hãy tưởng tượng bọ cánh cứng sống trên đất nâu. Chim khó nhìn thấy con bọ màu nâu. Con màu xanh thì nổi bật. Vì vậy, nhiều bọ nâu sống đủ lâu để sinh con hơn.
+text.en: Imagine beetles living on brown soil. Some are brown and some are green. Which are harder for a bird to spot? Brown ones blend in. Green ones stand out. So more brown beetles survive to have young.
+text.vi: Hãy tưởng tượng bọ cánh cứng sống trên đất nâu. Có con màu nâu, có con màu xanh. Con nào chim khó nhìn thấy hơn? Bọ nâu lẫn vào đất. Bọ xanh thì nổi bật. Vì vậy nhiều bọ nâu sống sót để sinh con hơn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), mẫu `beetleSoil` khung 3:2 (khung `read_paragraph`) nền đất nâu: mười con bọ cánh cứng nhỏ cùng dáng rải trên đất nâu, năm con màu nâu gần như lẫn vào đất, năm con màu xanh lá nổi bật; góc trên một con chim nhỏ đang bay, nhìn xuống. Không chim mổ bọ, không mũi tên, không chữ.
 image.alt.en: Brown beetles blend into brown soil; green ones stand out
 image.alt.vi: Bọ nâu lẫn vào đất nâu, bọ xanh nổi bật
@@ -196,8 +204,8 @@ image.alt.vi: Hai bọ nâu với bọ con bốn màu khác nhau
 > Ba hình là kết quả, không chấm; đoạn ba trả lời. Câu hỏi hai câu, sáu và chín từ; lựa chọn dài nhất bốn từ.
 
 #### paragraph read_p3
-text.en: The **best-suited** survive and **pass on** their features: this is **natural selection**. Young brown beetles are mostly brown, like their parents. Best-suited does not mean biggest or strongest. A small, well-hidden beetle can do better than a big, easy-to-see one.
-text.vi: Những con thích nghi tốt nhất sống sót và truyền lại đặc điểm: đó là chọn lọc tự nhiên. Bọ nâu con phần lớn cũng màu nâu, giống bố mẹ. Thích nghi tốt nhất không có nghĩa là to nhất hay khoẻ nhất. Một con bọ nhỏ, khéo ẩn mình có thể sống tốt hơn một con to, dễ thấy.
+text.en: The ones that suit their home best survive and have young. Their young are brown too. They pass on their features. This is **natural selection**. The **best-suited** are not always the biggest or strongest. A small hidden one can do better.
+text.vi: Những con hợp với nơi sống nhất thì sống sót và sinh con. Con của chúng cũng màu nâu. Chúng truyền lại đặc điểm. Đó là chọn lọc tự nhiên. Con thích nghi nhất không luôn là con to hay khoẻ nhất. Con nhỏ mà ẩn mình có thể sống tốt hơn.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), mẫu `bigSmall` khung 3:2 (khung `read_paragraph`) nền đất nâu: một con bọ cánh cứng xanh lá to, bóng loáng, nổi rõ giữa khung; một con bọ nâu nhỏ gần như lẫn vào đất ở góc; bóng mờ một con chim nhỏ lướt phía trên. Không chim mổ bọ, không mũi tên, không chữ.
 image.alt.en: A big green beetle shows; a small brown one hides
 image.alt.vi: Bọ xanh to nổi bật, bọ nâu nhỏ ẩn mình
@@ -205,30 +213,30 @@ image.alt.vi: Bọ xanh to nổi bật, bọ nâu nhỏ ẩn mình
 > [CẦN KIỂM] Chọn lọc tự nhiên: trong một quần thể có biến dị di truyền, cá thể có đặc điểm hợp môi trường hơn sống sót và sinh sản nhiều hơn, nên đặc điểm ấy phổ biến dần qua các thế hệ; "fittest" nghĩa là hợp môi trường nhất, không phải khoẻ nhất. Nguồn (chưa mở): UCMP, "Understanding Evolution: Natural selection", "Misconceptions about natural selection"; Natural History Museum (London), "What is natural selection?". Tên VI "chọn lọc tự nhiên" theo sách Sinh học Việt Nam.
 
 #### paragraph read_p4
-text.en: When a home changes, the best-suited features can change too. Peppered moths rest on tree bark. Long ago, smoke blackened trees in England. Dark moths were harder to spot there, so they became common. When the air got cleaner, pale moths came back.
-text.vi: Khi nơi sống đổi, đặc điểm hợp nhất cũng có thể đổi theo. Bướm sâu đo bạch dương hay đậu trên vỏ cây. Ngày xưa, khói làm đen thân cây ở nước Anh. Bướm sẫm màu khó thấy hơn, nên dần nhiều lên. Khi không khí sạch lại, bướm màu nhạt quay về.
+text.en: Think of peppered moths on tree bark. Long ago, smoke made trees dark. Dark moths were hard to spot there, so they became common. When the air got cleaner, pale moths came back. So when a home changes, the best-suited can change too.
+text.vi: Hãy nghĩ tới bướm sâu đo bạch dương đậu trên vỏ cây. Ngày xưa, khói làm cây sẫm màu. Bướm sẫm màu khó thấy ở đó, nên dần nhiều lên. Khi không khí sạch lại, bướm màu nhạt quay về. Vậy khi nơi sống đổi, con hợp nhất cũng có thể đổi.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), mẫu `mothBark` khung 3:2 (khung `read_paragraph`) nền kem: hai khung rời ngang hàng, cùng cỡ, không nối: trái một khúc thân cây vỏ nhạt có địa y xám, trên đó một bướm nhạt lốm đốm gần như lẫn vào vỏ và một bướm sẫm nổi rõ; phải cùng khúc thân cây nhưng vỏ đen sẫm, bướm sẫm lẫn vào, bướm nhạt nổi rõ. Không ống khói, không nhà máy, không chim, không mũi tên, không chữ.
 image.alt.en: Pale and dark moths on pale bark and dark bark
 image.alt.vi: Bướm nhạt và bướm sẫm trên vỏ cây nhạt và vỏ cây sẫm
 > [CẦN KIỂM] Bướm sâu đo bạch dương (*Biston betularia*): ở Anh thế kỷ mười chín, bồ hóng làm đen thân cây, dạng sẫm màu tăng mạnh (ở vùng Manchester có lúc tới khoảng chín mươi tám phần trăm); sau luật không khí sạch (từ những năm một nghìn chín trăm năm mươi), dạng nhạt trở lại phổ biến. Chim ăn bướm là tác nhân chọn lọc chính (thí nghiệm của Majerus khẳng định lại). Nguồn (chưa mở): Natural History Museum (London), "Peppered moth"; UCMP, "Understanding Evolution: The peppered moth"; Cook và cộng sự, *Biology Letters* 2012. Tên VI "bướm sâu đo bạch dương" theo sách Sinh học 12; nhờ chuyên môn chốt. Chữ cho trẻ không tả chim ăn bướm.
-> G2: nước Anh là ví dụ bên trong đoạn, không lên tên bài, Mục tiêu, ý chính.
+> G2: SK-154 bỏ "England" khỏi chữ đoạn (đoạn EN ≤ 235); nơi bướm sống chỉ còn ở ghi chú nguồn. Nói khói thời xưa trung tính, không nói biến đổi khí hậu ngày nay. Đoạn thêm câu bài học cuối ("when a home changes, the best-suited can change too").
 
 #### paragraph read_p5
-text.en: Over many generations, natural selection makes living things evolve. This slow change is called **evolution**. Small changes add up, and one species can split into new ones. Fossils show evolution over millions of years. Finch beaks show it working within a few years.
-text.vi: Qua rất nhiều thế hệ, chọn lọc tự nhiên làm sinh vật tiến hoá. Sự đổi thay chậm ấy là tiến hoá. Thay đổi nhỏ cộng dồn, một loài có thể tách thành loài mới. Hoá thạch cho thấy tiến hoá qua hàng triệu năm. Mỏ chim sẻ cho thấy nó diễn ra trong vài năm.
+text.en: Over many generations, a whole group slowly changes. Small changes add up, like drops filling a cup. This slow change is **evolution**. Fossils and finch beaks show it. So natural selection slowly makes a group suit its home.
+text.vi: Qua rất nhiều thế hệ, cả một nhóm sinh vật đổi dần. Thay đổi nhỏ cộng lại, như giọt nước làm đầy cốc. Sự đổi thay chậm ấy là tiến hoá. Hoá thạch và mỏ chim sẻ cho thấy điều đó. Vậy chọn lọc tự nhiên dần làm cả nhóm hợp với nơi sống.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), mẫu `twoEvidence` khung 3:2 (khung `read_paragraph`) nền kem: hai khung rời ngang hàng, không nối: trái một vách đá ba lớp, mỗi lớp có hoá thạch chân ngựa (dưới bốn ngón, trên một móng); phải ba chú chim sẻ nhìn nghiêng trên đá, ba kiểu mỏ (dày, mảnh, dài). Không cây phát sinh, không "thang tiến hoá", không mũi tên, không chữ, không số.
 image.alt.en: Horse fossils in rock layers beside finches with different beaks
 image.alt.vi: Hoá thạch ngựa trong lớp đá bên chim sẻ nhiều kiểu mỏ
-> Nối *Lịch sử Trái Đất* bài 7 (hoá thạch ngựa, `evolve`) và bài 5 (mỏ chim). Không nói "con người tiến hoá từ khỉ", không vẽ cây phát sinh. "Finch beaks show it working within a few years" nói về chọn lọc tự nhiên thấy được trong vài năm (thay đổi nhỏ trong một loài); câu trước nói loài mới cần rất nhiều thế hệ.
+> Nối *Lịch sử Trái Đất* bài 7 (hoá thạch ngựa, `evolve`, so sánh giọt nước làm đầy cốc) và bài 5 (mỏ chim). Không nói "con người tiến hoá từ khỉ", không vẽ cây phát sinh. SK-154: bỏ "one species can split into new ones", "millions of years" và "within a few years" (K15, K16; ý "một loài thành nhiều loài" đã dạy ở bài 5); câu cuối trả lời Câu hỏi trục.
 > [CẦN KIỂM] Tiến hoá là sự thay đổi đặc điểm di truyền của quần thể qua các thế hệ; loài mới hình thành khi các nhóm tách ra và khác dần. Nguồn (chưa mở): UCMP, "Evolution 101"; Natural History Museum (London), "What is evolution?". Tên VI "tiến hoá" (danh từ "sự tiến hoá"; đoạn viết "là tiến hoá" cho gọn, nhờ chuyên môn xem).
 
 ### new_words
 id: 9ec0d050-f422-4892-b30b-6b6a90b6e844
 type: word_list
-version: 1
+version: 2
 title.en: New words
 title.vi: Từ vựng
-term_keys: compete, natural_selection, pass_on, evolution
+term_keys: compete, natural_selection, best_suited, evolution
 
 ## Chơi
 
@@ -251,8 +259,8 @@ background_image.alt.en: Brown soil with a ring of six empty spaces
 background_image.alt.vi: Nền đất nâu với một vòng sáu chỗ trống
 messages.start.en: Many young have hatched. What happens to them next?
 messages.start.vi: Nhiều con non đã nở ra. Điều gì xảy ra với chúng tiếp theo?
-messages.done.en: Yes! Round after round, natural selection changes the group.
-messages.done.vi: Đúng rồi! Vòng này qua vòng khác, chọn lọc tự nhiên làm cả nhóm đổi thay.
+messages.done.en: Yes! Over many generations, natural selection changes the group.
+messages.done.vi: Đúng rồi! Qua nhiều thế hệ, chọn lọc tự nhiên làm cả nhóm đổi thay.
 
 #### slot arrange_s1
 answer: arrange_many
@@ -278,8 +286,8 @@ label.vi: Con hợp sống sót
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), thẻ vuông nền đất nâu mẫu `selectionCards`: một con chim nhỏ bay qua phía trên; trên đất còn sáu bọ nâu và chỉ một bọ xanh. Sáu thẻ cùng nền, cùng khung, cùng dáng bọ. Không chim mổ bọ, không xác, không mũi tên, không chữ.
 image.alt.en: A bird flies over; mostly brown beetles remain
 image.alt.vi: Chim bay qua; trên đất còn lại phần lớn bọ nâu
-feedback.en: The well-hidden ones are more likely to live long enough to breed.
-feedback.vi: Những con khéo ẩn mình dễ sống đủ lâu để sinh con hơn.
+feedback.en: Brown beetles blend in, so more of them survive to have young.
+feedback.vi: Bọ nâu lẫn vào đất, nên nhiều con sống sót để sinh con hơn.
 
 #### card arrange_change
 label.en: Group slowly changes
@@ -287,8 +295,8 @@ label.vi: Cả nhóm đổi dần
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng thẻ: một đàn mười hai bọ trên đất nâu, mười một con nâu, một con xanh. Không mũi tên, không chữ.
 image.alt.en: A crowd of beetles, almost all brown
 image.alt.vi: Một đàn bọ, gần như toàn màu nâu
-feedback.en: After many rounds, most of the group shares the helpful feature.
-feedback.vi: Sau nhiều vòng, phần lớn cả nhóm mang đặc điểm có ích.
+feedback.en: Over many generations, the whole group slowly changes.
+feedback.vi: Qua nhiều thế hệ, cả nhóm đổi dần.
 
 #### card arrange_differ
 label.en: Young differ a little
@@ -296,8 +304,8 @@ label.vi: Mỗi con hơi khác
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng thẻ: năm bọ con xếp hàng ngang, màu chuyển dần từ xanh lá tới nâu sẫm. Không mũi tên, không chữ.
 image.alt.en: Five young beetles from green to dark brown
 image.alt.vi: Năm bọ con màu từ xanh lá tới nâu sẫm
-feedback.en: Even young from the same parents are not all the same.
-feedback.vi: Ngay cả con non cùng bố mẹ cũng không giống hệt nhau.
+feedback.en: Each young one is a little different from the rest.
+feedback.vi: Mỗi con non hơi khác những con còn lại.
 
 #### card arrange_many
 label.en: Many young hatch
@@ -312,8 +320,8 @@ label.vi: Con non giống bố mẹ
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng thẻ: hai bọ nâu lớn, cạnh đó ba bọ con nâu cùng dáng. Khác `read_think_brown` (khung vuông, ba bọ con). Không mũi tên, không chữ.
 image.alt.en: Two brown beetles beside three brown young
 image.alt.vi: Hai bọ nâu lớn bên ba bọ con màu nâu
-feedback.en: Young of the survivors get their features from their parents.
-feedback.vi: Con non của những con sống sót nhận đặc điểm từ bố mẹ.
+feedback.en: Their young are brown too, so they pass on their features.
+feedback.vi: Con của chúng cũng màu nâu, nên chúng truyền lại đặc điểm.
 
 #### card arrange_suit
 label.en: Some suit the home
@@ -321,8 +329,9 @@ label.vi: Có con hợp nơi sống
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng thẻ: trên đất nâu, ba bọ nâu gần như lẫn vào đất, ba bọ xanh nổi rõ. Khác hình đoạn hai (khung vuông, không chim, ít bọ hơn). Không mũi tên, không chữ.
 image.alt.en: Brown beetles hidden on soil, green ones easy to see
 image.alt.vi: Bọ nâu ẩn trên đất, bọ xanh dễ thấy
-feedback.en: A difference only helps if it fits the place where they live.
-feedback.vi: Một khác biệt chỉ có ích khi nó hợp với nơi chúng sống.
+feedback.en: Brown beetles blend in on brown soil, so they suit it.
+feedback.vi: Bọ nâu lẫn vào đất nâu, nên chúng hợp với nơi sống.
+> `> dựa trên đoạn 1, 2, 3, 5`: SK-154 viết lại feedback chỉ dùng chữ đoạn đọc (bỏ "breed", "helpful feature", "only helps"); nhãn thẻ, đáp án, thứ tự, `version` giữ. Thẻ `arrange_survive` hình chim bay qua, còn phần lớn bọ nâu: giữ (không mổ, không xác).
 > Thẻ trong file không theo thứ tự đúng. Thẻ ô mốc `arrange_many` không có `feedback`. `feedback` nói ý của chính thẻ, không nói ô số mấy. `prompt` chín từ; `start` chín từ (năm mươi mốt ký tự); `done` chín từ (sáu mươi ký tự EN, khoảng bảy mươi ba VI); `feedback` dài nhất `arrange_survive` (sáu mươi lăm ký tự EN), `arrange_change` (sáu mươi bốn). Dưới bảy mươi tám EN, một trăm VI.
 > Nhãn "Con non giống bố mẹ" (VI) nói ý di truyền theo cách bé quen; EN "Features passed on" dùng từ core `pass on`.
 
@@ -476,13 +485,14 @@ image.alt.vi: Quả bồ công anh tròn đầy hạt
 answer: true
 hint.en: Think about how many seeds one dandelion makes, and how many grow.
 hint.vi: Em nghĩ xem một cây bồ công anh cho bao nhiêu hạt, và bao nhiêu hạt mọc được.
-explanation_correct.en: Yes. A dandelion makes hundreds of seeds, but only a few grow into plants.
-explanation_correct.vi: Đúng rồi. Bồ công anh cho hàng trăm hạt, nhưng chỉ vài hạt mọc thành cây.
-explanation_wrong.en: It is true. Many more young are born than can grow up.
-explanation_wrong.vi: Câu này đúng. Số con sinh ra nhiều hơn hẳn số có thể lớn lên.
-feedback_false.en: A sea turtle lays about a hundred eggs, but few grow up.
-feedback_false.vi: Rùa biển đẻ khoảng một trăm trứng, nhưng ít con lớn được.
-> DOK 1: nhớ lại đoạn một. Ảnh khác đoạn một (rùa).
+explanation_correct.en: Yes. A dandelion makes a great many seeds, so only a few can grow.
+explanation_correct.vi: Đúng rồi. Bồ công anh cho rất nhiều hạt, nên chỉ vài hạt mọc được.
+explanation_wrong.en: It is true. Many more young are born than can survive.
+explanation_wrong.vi: Câu này đúng. Số con sinh ra nhiều hơn hẳn số có thể sống sót.
+feedback_false.en: Frogs make many more young than can survive.
+feedback_false.vi: Ếch sinh ra nhiều con hơn nhiều so với số sống sót được.
+> dựa trên đoạn 1 ("Dandelions and frogs make many more young than can survive"). SK-154: bỏ số "hundreds", "about a hundred" (K16, không ở đoạn); vòng 2: rùa biển → ếch theo đoạn một; `version` giữ (cùng ý).
+> DOK 1: nhớ lại đoạn một. Ảnh khác đoạn một (quả bồ công anh, không phải ếch con).
 
 ### q2
 id: 8803b221-892f-4f31-9514-b7d8a9948be4
@@ -497,10 +507,11 @@ image.alt.vi: Bọ nâu lẫn vào đất nâu, bọ xanh nổi bật
 answer: q2_half, q2_more, q2_most, q2_all
 hint.en: Think about which colour survives better in each generation.
 hint.vi: Em nghĩ xem ở mỗi thế hệ, màu nào sống sót tốt hơn.
-explanation_correct.en: Yes. Each generation, a few more brown beetles survive to have young.
-explanation_correct.vi: Đúng rồi. Mỗi thế hệ, lại thêm vài bọ nâu sống sót để sinh con.
+explanation_correct.en: Yes. Brown ones blend in, so more brown beetles survive each generation.
+explanation_correct.vi: Đúng rồi. Bọ nâu lẫn vào đất, nên mỗi thế hệ có thêm bọ nâu sống sót.
 explanation_wrong.en: First half and half, then more and more brown, until almost all are brown.
 explanation_wrong.vi: Đầu tiên nửa nọ nửa kia, rồi nâu nhiều dần, tới khi gần như toàn nâu.
+> dựa trên đoạn 2, 3 ("Brown ones blend in. Green ones stand out", "Their young are brown too") và đoạn 5 ("a whole group slowly changes"). SK-154: explanation_correct có lý do "so" (K13); explanation_wrong giữ.
 > DOK 2: áp đoạn hai, ba (và thí nghiệm) vào bốn ảnh chụp nhanh của một đàn qua các thế hệ. Bốn thẻ giấy cắt khung `order_item` (vuông 1:1) cùng một mảng đất nâu, cùng mười hai con bọ, chỉ khác tỉ lệ màu. Thẻ trong file theo thứ tự đúng ở dòng `answer`; app xáo. Câu hỏi hai câu, chín và tám từ. Hình câu hỏi app ẩn. Khác thẻ Chơi `arrange_change` (thẻ Chơi có một con xanh trong mười hai; thẻ q2 `q2_all` vẽ khác bố cục).
 
 #### item q2_half
@@ -539,17 +550,18 @@ dok: 2
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3 nền kem: một bờ cỏ có ba chú chim sẻ mỏ dày đứng cạnh những hạt to, phía xa một chú chim sẻ mỏ nhỏ bay đi. Không mũi tên, không chữ.
-image.alt.en: Deep-beaked finches by big seeds; a small-beaked one leaves
-image.alt.vi: Chim sẻ mỏ dày bên hạt to; một con mỏ nhỏ bay đi
-sentence.en: The best-suited survive and pass on their features. This is called {1}.
-sentence.vi: Những con thích nghi tốt nhất sống sót và truyền lại đặc điểm. Điều này gọi là {1}.
+image.alt.en: Deep-beaked finches by big seeds as one flies away
+image.alt.vi: Chim sẻ mỏ dày bên hạt to, một con bay đi
+sentence.en: The ones that suit their home best survive and pass on their features. This is {1}.
+sentence.vi: Những con hợp với nơi sống nhất thì sống sót và truyền lại đặc điểm. Đó là {1}.
 answers: q3_natural_selection
 hint.en: Think about how the brown beetles came to fill the brown soil.
 hint.vi: Em nghĩ xem vì sao bọ nâu dần phủ kín đất nâu.
-explanation_correct.en: Yes. Nature keeps the best-suited, generation after generation.
-explanation_correct.vi: Đúng rồi. Tự nhiên giữ lại những con thích nghi tốt nhất, thế hệ này qua thế hệ khác.
-explanation_wrong.en: The words are natural selection: the best-suited survive and pass on features.
-explanation_wrong.vi: Từ cần điền là chọn lọc tự nhiên: con thích nghi tốt nhất sống sót và truyền lại đặc điểm.
+explanation_correct.en: Yes. The best-suited survive and pass on features, so over many generations they spread.
+explanation_correct.vi: Đúng rồi. Con thích nghi nhất sống sót và truyền đặc điểm, nên qua nhiều thế hệ chúng lan rộng.
+explanation_wrong.en: The words are natural selection. The best-suited survive and pass on features.
+explanation_wrong.vi: Từ cần điền là chọn lọc tự nhiên. Con thích nghi nhất sống sót và truyền lại đặc điểm.
+> dựa trên đoạn 3 ("The ones that suit their home best survive and have young… They pass on their features. This is natural selection."). SK-154: câu hỏi bỏ "called" (K11, K3) và "best-suited" ở đầu câu; giải thích có lý do "so". Ba thẻ sai (`metamorphosis`, `germination`, `pollination`) là từ đã học ở *Vòng đời*, ý của khoá học đặt sai chỗ; chữ không ở đoạn đọc bài này: **biên K10, xin tester/pm quyết** (giữ để khỏi vẽ lại ba ảnh; nếu tester trượt thì đổi thành `compete`, `evolution`, `survive`, ba hình giấy cắt 1:1 mới, `version` 1 → 2).
 > Câu Từ mới (SK-047), DOK 2: áp định nghĩa vào chim sẻ (bài 5). Ô trống là từ core `natural selection`. Câu không chứa "natural", "selection". Bốn thẻ danh từ chỉ quá trình; ba thẻ sai là từ đã học ở *Vòng đời và sinh sản* (`metamorphosis` bài 3, `germination` bài 6, `pollination` Discoverer). Câu hai câu, chín và năm từ (kể `{1}`). Bốn thẻ giấy cắt khung vuông 1:1 (khung `bank`) nền kem. Hình câu hỏi app ẩn.
 
 #### bank q3_natural_selection
@@ -589,7 +601,7 @@ image.alt.vi: Con ong dính phấn đậu trên bông hoa vàng
 ### q4
 id: edb695e9-d5c7-4161-a7f0-7146fee278c1
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these are examples of natural selection?
 prompt.vi: Đâu là những ví dụ về chọn lọc tự nhiên?
@@ -600,32 +612,33 @@ image.alt.en: A meadow with small birds, moths and beetles
 image.alt.vi: Đồng cỏ có chim nhỏ, bướm và bọ
 hint.en: Think about which ones change a whole group over generations.
 hint.vi: Em nghĩ xem điều nào làm cả một nhóm đổi thay qua các thế hệ.
-explanation_correct.en: Yes. In both, the best-suited survived and passed on their features.
-explanation_correct.vi: Đúng rồi. Ở cả hai, con thích nghi tốt nhất sống sót và truyền lại đặc điểm.
-explanation_wrong.en: Two are right: the dark moths and the big-beaked finches.
-explanation_wrong.vi: Có hai đáp án đúng: bướm sẫm màu và chim sẻ mỏ to.
+explanation_correct.en: Yes. In both, the ones that suit their home best survived and had young.
+explanation_correct.vi: Đúng rồi. Ở cả hai, con hợp với nơi sống nhất sống sót và sinh con.
+explanation_wrong.en: Two are right: the dark moths and the brown beetles.
+explanation_wrong.vi: Có hai đáp án đúng: bướm sẫm màu và bọ nâu.
+> dựa trên đoạn 3, 4, 5 (hợp nơi sống thì sống sót và có con; bướm sẫm khó thấy trên cây sẫm; "a whole group slowly changes"). SK-154: bỏ "sooty" (không ở đoạn). SK-154 vòng 2: lựa chọn đúng `q4_finches` (chim sẻ mỏ to, "drought" ngoài đoạn đọc) đổi thành `q4_beetles` "bọ nâu nhiều lên trên đất nâu" (đoạn hai, ba); `version` 1 → 2; **hình mới** (designer), gỡ hình `q4_finches`.
 > DOK 2: phân loại thay đổi qua thế hệ (chọn lọc) với điều học được, lớn lên trong một đời. `multi_choice` bốn lựa chọn, **hai** đáp án đúng (SK-047). Hai đáp án đúng khác hẳn nhau (bướm trên vỏ cây, chim sẻ bổ hạt), `alt` không chung chữ gọi tên đáp án (luật khung 7). Bốn lựa chọn giấy cắt khung tròn nền kem. Hình câu hỏi app ẩn.
 
 #### option q4_moths
 correct: true
-label.en: Dark moths became common on sooty trees
-label.vi: Bướm sẫm màu nhiều lên trên cây ám khói
+label.en: Dark moths became common on dark trees
+label.vi: Bướm sẫm màu nhiều lên trên cây sẫm màu
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), mẫu `selectFour` khung tròn nền kem: một khúc thân cây vỏ đen sẫm, trên đó ba bướm sẫm gần như lẫn vào vỏ. Bốn lựa chọn cùng khung tròn. Khác hình đoạn bốn (một khung, chỉ bướm sẫm). Không mũi tên, không chữ.
 image.alt.en: Three dark moths on black tree bark
 image.alt.vi: Ba con bướm sẫm trên vỏ cây đen
 
-#### option q4_finches
+#### option q4_beetles
 correct: true
-label.en: Big-beaked finches survived a drought
-label.vi: Chim sẻ mỏ to sống sót qua hạn hán
-image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: hai chú chim sẻ mỏ dày đứng trên đất khô nứt cạnh hạt to có gai. Khác thẻ Chơi bài 5. Không mũi tên, không chữ.
-image.alt.en: Two deep-beaked birds on dry, cracked ground
-image.alt.vi: Hai chú chim mỏ dày trên đất khô nứt
+label.en: Brown beetles became common on brown soil
+label.vi: Bọ nâu nhiều lên trên đất nâu
+image.brief: [hình vẽ, MỚI SK-154 vòng 2; thay `q4_finches`] Giấy cắt style E (SK-109), mẫu `selectFour` khung tròn nền kem: một mảng đất nâu có nhiều bọ cánh cứng nâu gần như lẫn vào đất, chỉ một con bọ xanh nổi bật; không chim. Khác thẻ `q3_natural_selection` (không bóng chim, nhiều bọ nâu hơn) và khác hình `read_p2`. Bốn lựa chọn cùng khung tròn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): many brown beetles brown soil one green illustration
+image.alt.en: Many brown beetles on brown soil and one green one
+image.alt.vi: Nhiều bọ nâu trên đất nâu và một bọ xanh
 
 #### option q4_trick
 correct: false
-feedback.en: A trick is learned in one life. Puppies do not get it from parents.
-feedback.vi: Một trò là thứ học được trong một đời. Chó con không nhận nó từ bố mẹ.
+feedback.en: A trick is learned, not passed on. Puppies do not get it from parents.
+feedback.vi: Một trò là thứ học được, không truyền lại. Chó con không nhận nó từ bố mẹ.
 label.en: A dog learns a new trick
 label.vi: Một chú chó học trò mới
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: một chú chó ngồi, giơ một chân trước lên, cạnh một quả bóng. Không người, không tay, không mũi tên, không chữ.
@@ -634,8 +647,8 @@ image.alt.vi: Chú chó ngồi giơ một chân trước
 
 #### option q4_tall
 correct: false
-feedback.en: Growing taller happens in one tree's life, not over generations.
-feedback.vi: Cao lên là chuyện trong đời một cái cây, không phải qua các thế hệ.
+feedback.en: One tree growing taller is not a change over many generations.
+feedback.vi: Một cái cây cao lên không phải là đổi thay qua nhiều thế hệ.
 label.en: A tree grows taller each year
 label.vi: Một cái cây cao thêm mỗi năm
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng khung tròn: một cây non và chính cây ấy lúc đã cao hơn đứng cạnh nhau (cùng dáng, cùng màu lá). Không mũi tên, không chữ.
@@ -654,10 +667,11 @@ image.alt.en: A pale tree trunk under a clear sky
 image.alt.vi: Thân cây vỏ nhạt dưới bầu trời trong
 hint.en: Think about which moths birds could see easily on clean, pale bark.
 hint.vi: Em nghĩ xem trên vỏ cây sạch, nhạt màu, chim dễ thấy bướm nào.
-explanation_correct.en: Yes. On clean, pale bark, pale moths hid better, so more survived to breed.
-explanation_correct.vi: Đúng rồi. Trên vỏ cây sạch, nhạt màu, bướm nhạt ẩn tốt hơn, nên nhiều con sống sót để sinh sản.
-explanation_wrong.en: Pale moths hid better on clean bark, so more of them survived and bred.
-explanation_wrong.vi: Bướm nhạt ẩn tốt hơn trên vỏ cây sạch, nên nhiều con sống sót và sinh sản hơn.
+explanation_correct.en: Yes. Pale moths were hard to spot, so more survived.
+explanation_correct.vi: Đúng rồi. Bướm nhạt khó bị thấy, nên nhiều con sống sót hơn.
+explanation_wrong.en: Pale moths were hard to spot on clean bark, so more survived.
+explanation_wrong.vi: Bướm nhạt khó bị thấy trên vỏ cây sạch, nên nhiều con sống sót hơn.
+> dựa trên đoạn 4 ("Dark moths were hard to spot there, so they became common. When the air got cleaner, pale moths came back"), đoạn 3 ("hidden one can do better"). SK-154: bỏ "hid better", "breed" (không ở đoạn); mỗi câu ≤ 12 từ.
 > DOK 3 "chọn lý do đúng nhất": đoạn bốn chỉ nêu sự việc (bướm nhạt quay về), không nêu lý do; bé nối đoạn hai, ba (khéo ẩn thì sống sót) với nơi sống đổi. Ba lựa chọn sai bắt ba ý sai: cá thể tự đổi màu; hết tác nhân chọn lọc vẫn có màu thắng; cố gắng thì đổi. Câu hỏi hai câu, chín và bốn từ. Bốn lựa chọn giấy cắt khung tròn nền kem, cùng khúc thân cây. Hình câu hỏi app ẩn.
 
 #### option q5_hidden
@@ -670,8 +684,8 @@ image.alt.vi: Bướm nhạt ẩn trên vỏ nhạt, bướm sẫm lộ rõ
 
 #### option q5_turned
 correct: false
-feedback.en: A moth keeps the same colour all its life. It cannot change it.
-feedback.vi: Một con bướm giữ nguyên màu suốt đời. Nó không tự đổi màu được.
+feedback.en: Features are passed on from parents, so one moth does not turn pale.
+feedback.vi: Đặc điểm được truyền lại từ bố mẹ, nên một con bướm không tự chuyển sang màu nhạt.
 label.en: Dark moths turned pale in clean air
 label.vi: Bướm sẫm tự chuyển sang màu nhạt khi không khí sạch
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng thân cây: cùng một con bướm hai lần, lần đầu sẫm, lần sau nhạt (cùng hoa văn cánh). Không mũi tên, không chữ.
@@ -683,7 +697,7 @@ correct: false
 feedback.en: If birds stopped looking, neither colour would do better than the other.
 feedback.vi: Nếu chim thôi tìm bướm, thì không màu nào có lợi hơn màu nào.
 label.en: Birds stopped looking for moths
-label.vi: Chim thôi tìm bướm để ăn
+label.vi: Chim thôi tìm bướm
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng thân cây: một chú chim nhỏ quay lưng bay đi, trên vỏ cây hai bướm nhạt và sẫm. Không mũi tên, không chữ.
 image.alt.en: A bird flying away from moths on bark
 image.alt.vi: Chú chim bay đi khỏi những con bướm trên vỏ cây
@@ -721,12 +735,13 @@ image.alt.en: A big rhinoceros beetle with a long horn
 image.alt.vi: Con bọ hung tê giác to có sừng dài
 hint.en: Think about the small brown beetles on brown soil.
 hint.vi: Em nghĩ tới những con bọ nâu nhỏ trên đất nâu.
-explanation_correct.en: The best-suited survive, not always the strongest. A small, well-hidden animal can survive best.
-explanation_correct.vi: Con thích nghi tốt nhất mới sống sót, không phải lúc nào cũng là con khoẻ nhất. Một con vật nhỏ, khéo ẩn mình có thể sống sót tốt nhất.
-explanation_wrong.en: Na is not right. A small, hidden beetle can outlive a big, easy-to-see one.
-explanation_wrong.vi: Na chưa đúng. Một con bọ nhỏ, khéo ẩn có thể sống lâu hơn một con to mà dễ thấy.
-feedback_true.en: Being big and strong does not help if birds can spot you easily.
-feedback_true.vi: To và khoẻ cũng chẳng giúp gì nếu chim dễ dàng nhìn thấy mình.
+explanation_correct.en: The best-suited are not always the strongest. A small hidden one can do better.
+explanation_correct.vi: Con thích nghi nhất không luôn là con khoẻ nhất. Con nhỏ mà ẩn mình có thể sống tốt hơn.
+explanation_wrong.en: Na is not right. A small hidden beetle can do better than a big one.
+explanation_wrong.vi: Na chưa đúng. Một con bọ nhỏ ẩn mình có thể sống tốt hơn con to.
+feedback_true.en: Big and strong does not help if birds can spot you easily.
+feedback_true.vi: To và khoẻ cũng không giúp gì nếu chim dễ nhìn thấy mình.
+> dựa trên đoạn 3 ("not always the biggest or strongest. A small hidden one can do better"). SK-154: `explanation_correct` ≤ 14 từ, chữ đoạn ba; `version` giữ.
 > DOK 3: bắt lỗi lời Na (ý sai `fittest_means_strongest`), áp cho con bọ to trong ảnh. `explanation_correct` đứng một mình (thẻ ôn), hai câu tám và bảy từ. Lời Na chín từ. "Bọ hung tê giác" là con vật quen với bé Việt Nam, đứng cạnh ví dụ ở nơi khác của bài (G5).
 > [CẦN KIỂM] Bọ hung tê giác *Xylotrupes gideon* phân bố Đông Nam Á, có ở Việt Nam. Nguồn (chưa mở): Encyclopaedia Britannica, "Rhinoceros beetle"; Australian Museum, "Rhinoceros beetle".
 
@@ -750,8 +765,9 @@ hints.2.en: Think about which young survive in a home, and why.
 hints.2.vi: Em nghĩ xem ở một nơi sống, con non nào sống sót, và vì sao.
 hints.3.en: Think about what happens over many generations.
 hints.3.vi: Em nghĩ xem điều gì xảy ra qua rất nhiều thế hệ.
-sample.en: Young inherit features from their parents, but each is a little different. The best-suited survive and have young. Over many generations, natural selection makes a group fit its home.
-sample.vi: Con non thừa hưởng đặc điểm từ bố mẹ, nhưng mỗi con hơi khác. Những con thích nghi tốt nhất sống sót và sinh con. Qua rất nhiều thế hệ, chọn lọc tự nhiên làm cả nhóm hợp với nơi sống.
+sample.en: Young inherit features from their parents, but each is a little different. The ones that suit their home best survive and have young. Over many generations, a whole group slowly changes to suit its home.
+sample.vi: Con non thừa hưởng đặc điểm từ bố mẹ, nhưng mỗi con hơi khác. Con hợp với nơi sống nhất thì sống sót và sinh con. Qua rất nhiều thế hệ, cả một nhóm đổi dần để hợp với nơi sống.
+> dựa trên đoạn 1, 3, 5 và bài 1, 2 (`inherit`, "a little different"). Câu mẫu trả lời đúng Câu hỏi trục ở đoạn năm. SK-154: sample ba câu, câu dài nhất mười bốn từ; `version` giữ.
 > Câu hỏi mười bốn từ (đúng Câu hỏi lớn); câu mẫu hai mươi chín từ (giới hạn bốn mươi), câu dài nhất mười hai từ. Câu mẫu dùng "inherit" (từ core bài 1 của người A, không in đậm ở đây).
 > Ảnh hiện lần duy nhất trong lượt.
 
@@ -762,12 +778,12 @@ text.vi: Đặc điểm đến từ bố mẹ
 text.en: Each young is a little different
 text.vi: Mỗi con non hơi khác nhau
 #### point open_selection
-text.en: Best-suited survive and breed
+text.en: Best-suited survive and have young
 text.vi: Con hợp nhất sống sót, sinh con
 
 ## Từ vựng
 
-> Bốn từ core (compete, natural selection, pass on, evolution) và một từ `extra` (best-suited). Cả năm in đậm một lần ở phần Đọc: `**compete**` (đoạn một), `**best-suited**`, `**pass on**`, `**natural selection**` (đoạn ba), `**evolution**` (đoạn năm). `evolve`, `generation`, `ancestor` (Scientist *Lịch sử Trái Đất* bài 7), `population`, `offspring` (Scientist *Vòng đời và sinh sản*), `survive` (Discoverer *Khủng long*), `species` (Discoverer *Bảo vệ thiên nhiên*) không lặp.
+> Ba từ core (compete, natural selection, evolution) và một từ `extra` (best-suited), in đậm một lần ở phần Đọc: `**compete**` (đoạn một), `**best-suited**`, `**natural selection**` (đoạn ba), `**evolution**` (đoạn năm). SK-154 vòng 2: bỏ in đậm và khối `pass_on` (`pass on` đã dạy ở bài 2); còn bốn khối. `evolve`, `generation`, `ancestor` (Scientist *Lịch sử Trái Đất* bài 7), `population`, `offspring` (Scientist *Vòng đời và sinh sản*), `survive` (Discoverer *Khủng long*), `species` (Discoverer *Bảo vệ thiên nhiên*) không lặp.
 
 ### compete
 id: a384a601-d4b8-4190-9dd5-c0e605ef5bab
@@ -777,8 +793,8 @@ term.vi: cạnh tranh
 example.en: Young plants compete for light, water and space.
 example.vi: Cây non cạnh tranh nhau để giành ánh sáng, nước và chỗ mọc.
 image.brief: Dùng lại hình `read_p1`.
-image.alt.en: Many baby sea turtles crawling across sand to the sea
-image.alt.vi: Nhiều rùa biển con bò trên cát ra biển
+image.alt.en: Many tiny young frogs on wet mud by a pond
+image.alt.vi: Nhiều ếch con nhỏ xíu ngồi trên bùn ẩm bên ao
 
 ### natural_selection
 id: 98ca7a66-affb-4deb-b05e-6c376ae57884
@@ -790,17 +806,6 @@ example.vi: Chọn lọc tự nhiên làm bọ nâu trở nên phổ biến trê
 image.brief: Dùng lại hình `arrange_suit`.
 image.alt.en: Brown beetles hidden on soil, green ones easy to see
 image.alt.vi: Bọ nâu ẩn trên đất, bọ xanh dễ thấy
-
-### pass_on
-id: 6f0ea794-3a00-4ace-b30d-640adbe2faf7
-tier: core
-term.en: pass on
-term.vi: truyền lại
-example.en: Parents pass on their features to their young.
-example.vi: Bố mẹ truyền lại đặc điểm của mình cho con.
-image.brief: Dùng lại hình `arrange_pass`.
-image.alt.en: Two brown beetles beside three brown young
-image.alt.vi: Hai bọ nâu lớn bên ba bọ con màu nâu
 
 ### evolution
 id: 7a6f2c47-198f-45f7-93f7-fdc3c141ac74
@@ -844,9 +849,9 @@ image.alt.vi: Bướm sâu đo bạch dương nhạt và sẫm trên vỏ cây
 
 ## Ghi chú cho hoạ sĩ
 
-- **Ảnh thật mới:** `read_p1` (rùa biển con bò ra biển), `q1` (quả bồ công anh), `q6` (bọ hung tê giác đứng trên mặt gỗ). Thẻ thưởng (bướm sâu đo bạch dương hai dạng) là **giấy cắt** vì không có ảnh hợp lệ. Không CC BY-SA, không ảnh AI, không rawpixel; không người, không tay, không chữ, không hộp mẫu, không ghim.
+- **Ảnh thật mới:** `read_p1` (ếch con nhỏ xíu trên bùn bờ ao; vòng 2 thay rùa biển), `q1` (quả bồ công anh), `q6` (bọ hung tê giác đứng trên mặt gỗ). Thẻ thưởng (bướm sâu đo bạch dương hai dạng) là **giấy cắt** vì không có ảnh hợp lệ. Không CC BY-SA, không ảnh AI, không rawpixel; không người, không tay, không chữ, không hộp mẫu, không ghim.
 - **Luật riêng SK-109:** không cảnh săn có máu: chim chỉ bay qua hay nhìn xuống, không mổ, không ngậm bọ hay bướm; không xác; bọ xanh "vắng đi" thì vẽ ít hơn, không vẽ bọ chết. Không người, không gia đình người. Không "thang tiến hoá", không cây phát sinh.
-- **Ảnh đúng khoa học (luật khung 10):** `read_p1` là rùa biển con vừa nở (không phải rùa cạn, rùa nuôi); `q6` là bọ hung tê giác thật (*Xylotrupes* hay họ hàng gần), không phải bọ kẹp kìm; thẻ thưởng đúng *Biston betularia*.
+- **Ảnh đúng khoa học (luật khung 10):** `read_p1` là ếch con mới hoá (không phải trứng, không phải nòng nọc còn đuôi); `q6` là bọ hung tê giác thật (*Xylotrupes* hay họ hàng gần), không phải bọ kẹp kìm; thẻ thưởng đúng *Biston betularia*.
 - **Mẫu giấy cắt của bài (đề xuất tên trong kit chủ đề):**
   - Một **dáng bọ cánh cứng chung** cho cả bài (đoạn hai, ba; ba `think`; sáu thẻ Chơi; bốn thẻ q2; thẻ q3; thí nghiệm dùng mảnh giấy, không phải bọ vẽ): thân bầu dục, sáu chân ngắn, hai màu xanh lá và nâu (nâu gần màu đất nền), không mặt cười.
   - `beetleSoil` (đoạn hai), `bigSmall` (đoạn ba: bọ xanh to, bọ nâu nhỏ), `mothBark` (đoạn bốn: hai khung vỏ nhạt và vỏ sẫm), `twoEvidence` (đoạn năm: vách đá có hoá thạch chân ngựa, ba chim sẻ ba kiểu mỏ; dáng chân ngựa theo `horseClues` của *Lịch sử Trái Đất* bài 7, dáng chim theo `beakThree` bài 5).
@@ -871,7 +876,7 @@ image.alt.vi: Bướm sâu đo bạch dương nhạt và sẫm trên vỏ cây
 | `read_p3` | đoạn ba, từ `best_suited` | 2 |
 | `read_p5` | đoạn năm, từ `evolution` | 2 |
 | `arrange_suit` | thẻ Chơi, từ `natural_selection` | 2 |
-| `arrange_pass` | thẻ Chơi, từ `pass_on` | 2 |
+| `arrange_pass` | thẻ Chơi (vòng 2: khối từ `pass_on` đã bỏ) | 1 |
 | `exp_pred_brown`, `exp_pred_green`, `exp_pred_same` | Dự đoán, Quan sát | 2 mỗi ảnh |
 | còn lại | một chỗ | 1 |
 

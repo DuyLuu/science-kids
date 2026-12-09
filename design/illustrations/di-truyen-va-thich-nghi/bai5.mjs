@@ -40,29 +40,23 @@ const headFinch = (x, y, w, h, o = {}) => finch(x + w * 0.2, y + h * 1.36, w / 1
 
 // ---------------------------------------------------------------------------
 // Đọc
-/** read_p2: ba khung, cùng một chú chim, ba kiểu mỏ với ba thức ăn. */
+/** read_p2: hai khung, cùng một chú chim, hai kiểu mỏ với hai thức ăn (SK-154 09/12: chữ đoạn hai nói hai mỏ, bỏ khung mỏ dài ở xương rồng). */
 function p2() {
   return panels(R32.W, R32.H, [
     (x, y, w, h) => {
       let s = dryIsland(x, y, w, h, { gy: 0.72, rocks: false, n: 4 });
-      s += finch(x + w * 0.32, y + h * 0.86, w / 230, { beak: "deep" });
-      const bx = x + w * 0.32 + (50 + 30 * 0.82) * (w / 230) + 30 * (w / 230) * 0.95, by = y + h * 0.86 - (30 + 80 - 6) * (w / 230);
+      const k = w / 300;
+      s += finch(x + w * 0.3, y + h * 0.86, k, { beak: "deep" });
+      const bx = x + w * 0.3 + (50 + 30 * 0.82) * k + 30 * k * 0.95, by = y + h * 0.86 - (30 + 80 - 6) * k;
       s += spikySeed(bx + w * 0.08, by + h * 0.01, w * 0.045);
       return s;
     },
     (x, y, w, h) => {
       let s = rect(x - 5, y - 5, w + 10, h + 10, "#CFE0C4");
       s += stem([[x - 10, y + h * 0.82], [x + w * 0.5, y + h * 0.78], [x + w + 10, y + h * 0.74]], h * 0.05, h * 0.035, G.twig.face, "paperE");
-      s += finch(x + w * 0.3, y + h * 0.8, w / 230, { beak: "thin", pose: "perch" });
-      s += roundLeaf(x + w * 0.62, y + h * 0.76, w * 0.36, w * 0.18, -40, G.leaf);
-      s += caterpillar(x + w * 0.66, y + h * 0.66, w * 0.16, { c: G.leafPale });
-      return s;
-    },
-    (x, y, w, h) => {
-      let s = rect(x - 5, y - 5, w + 10, h + 10, G.skyHot);
-      s += gD(pD(tornBand(x - 20, x + w + 20, y + h * 0.86, y + h + 20, 5, 3), G.dryGround.face), "paperFlat");
-      s += cactusPad(x + w * 0.66, y + h * 0.9, h * 0.62, { flowers: 2 });
-      s += finch(x + w * 0.14, y + h * 0.66, w / 240, { beak: "long", pose: "perch" });
+      s += finch(x + w * 0.3, y + h * 0.8, w / 300, { beak: "thin", pose: "perch" });
+      s += roundLeaf(x + w * 0.66, y + h * 0.76, w * 0.3, w * 0.15, -40, G.leaf);
+      s += caterpillar(x + w * 0.7, y + h * 0.67, w * 0.13, { c: G.leafPale });
       return s;
     },
   ]);
@@ -319,7 +313,7 @@ await run([
   [N("arrange.arrange_small_gone"), cardSmallGone],
   [N("q1"), q1],
   [N("q2"), q2],
-  ...["thin", "deep", "flat", "hooked"].map((k) => [N(`q2.q2_${k}`), () => headOpt(k)]),
+  ...[["thin", "thin"], ["deep", "deep"], ["small_deep", "stubby"], ["very_big", "huge"]].map(([k, b]) => [N(`q2.q2_${k}`), () => headOpt(b)]),
   [N("q3"), q3],
   ...["beak", "wing", "tail", "foot"].map((k) => [N(`q3.q3_${k}`), () => partCard(k)]),
   [N("q4"), q4],
@@ -333,6 +327,5 @@ await run([
   [N("q5.q5_shrink"), q5Shrink],
   [N("q5.q5_stop"), q5Stop],
   [N("open_response.open"), openTwo],
-  [N("vocab.record"), vocabRecord],
   [N("reward.woodpecker_finch"), rewardWoodpecker],
 ], "sk109d2");

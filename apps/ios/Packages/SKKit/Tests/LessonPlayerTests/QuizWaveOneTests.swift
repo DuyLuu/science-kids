@@ -745,13 +745,22 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // flow, Water moves rock, Carried away, Lakes and swamps, Sand and clay, Vapour and drops,
         // Gills and skin) that no key point names, so all seven take groups 2, 3, 4. Every key point
         // shares five words or more with the group it takes: none is weak.
+        // SK-155 (ios-dev 09/12; `validate --key-points` on the md, dev pha A2, and again with
+        // `keyPointPictures` of reference-engine.mjs on the md: 0 `key_point_picture`, 0 ties,
+        // every key point 4 or more words ahead of the next group): the seven lessons rewritten to
+        // the K1–K16 rubric. Lessons 1–4 keep [2, 3, 4]. Three rows move because lessons 5 and 7
+        // were rebuilt and lesson 6 reordered so the last group answers the axis question:
+        // `nuoc-ngam` [2, 3, 4] → [2, 3, 5] (Sand and clay, Soaking in, Groundwater, Oasis,
+        // Springs), `vong-tuan-hoan-cua-nuoc` → [2, 3, 5] (Vapour and drops, Evaporating, Clouds
+        // and rain, Three forms, The water cycle), `sinh-vat-o-song-va-ho` → [2, 3, 5] (Gills and
+        // skin, Fresh water, Young in water, Along the banks, Fast or still).
         "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau": [2, 3, 4],
         "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui": [2, 3, 4],
         "song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat": [2, 3, 4],
         "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc": [2, 3, 4],
-        "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam": [2, 3, 4],
-        "song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc": [2, 3, 4],
-        "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho": [2, 3, 4],
+        "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam": [2, 3, 5],
+        "song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc": [2, 3, 5],
+        "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho": [2, 3, 5],
         // SK-101 (ios-dev vòng 3, 02/12): the Scientist sample *Vì sao có mùa?* has no
         // `explore_groups`; its groups are the five paragraphs of `read_passage` (label "", the
         // lead sentence; pm (f)), as `LessonSession.recapGroups` reads them. Same result as
@@ -836,8 +845,14 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "lich-su-trai-dat-va-su-song/thoi-ky-bang-ha": [1, 3, 5],
         "lich-su-trai-dat-va-su-song/con-nguoi-xuat-hien": [1, 3, 4],
         "lich-su-trai-dat-va-su-song/sinh-vat-thay-doi-qua-thoi-gian": [1, 4, 5],
+        // SK-154 (ios-dev 09/12; `validate --key-points` on the md, dev pha A2, and again with
+        // `keyPointPictures` of reference-engine.mjs on the md: 0 `key_point_picture`, 0 ties):
+        // Scientist #6 rewritten to the K1–K16 rubric. One row moves: `di-truyen-hay-moi-truong`
+        // [1, 2, 4] → [1, 3, 4] (key point 2 "Some features come from what is around a living
+        // thing" now takes paragraph 3). The other five hold. Weak but not wrong (one point over
+        // the next paragraph): `dong-vat-thich-nghi` 2, `thich-nghi-tot-thi-song-sot` 1.
         "di-truyen-va-thich-nghi/con-giong-bo-me": [2, 3, 4],
-        "di-truyen-va-thich-nghi/di-truyen-hay-moi-truong": [1, 2, 4],
+        "di-truyen-va-thich-nghi/di-truyen-hay-moi-truong": [1, 3, 4],
         "di-truyen-va-thich-nghi/dong-vat-thich-nghi": [2, 3, 5],
         "di-truyen-va-thich-nghi/thuc-vat-thich-nghi": [2, 4, 5],
         "di-truyen-va-thich-nghi/mo-chim-tren-dao": [2, 4, 5],

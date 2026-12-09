@@ -24,14 +24,16 @@ vi: Em giải thích được vì sao con giống bố mẹ, nhưng không giố
 > Ranh giới (G4): *Vòng đời và sinh sản* bài 5 đã dạy "hạt có hai bố mẹ nên mỗi cây con hơi khác; cành giâm một bố mẹ nên là bản sao". Bài này chỉ ôn ý đó ở w2, rồi đào sâu sang con vật: thừa hưởng từ cả hai bên, lứa con khác nhau, từ `variation`, cây gia đình của con vật.
 
 ## Ý chính
-1.en: Offspring inherit features from both of their parents.
-1.vi: Con thừa hưởng đặc điểm từ cả bố và mẹ.
+1.en: A young animal gets features from both of its parents.
+1.vi: Con non nhận đặc điểm từ cả bố và mẹ.
 2.en: Offspring of the same parents are all a little different.
-2.vi: Các con của cùng bố mẹ đều hơi khác nhau.
-3.en: A family tree shows how features pass down through generations.
-3.vi: Cây gia đình cho thấy đặc điểm truyền qua các thế hệ thế nào.
-> Từ cụ thể tới trừu tượng: con thừa hưởng từ hai bên → anh chị em cùng lứa khác nhau (biến dị) → đặc điểm truyền qua nhiều đời. Câu EN tám, mười, mười từ.
-> Ghép ý chính với đoạn đọc (đếm tay; máy chạy `--key-points` lại): ý một ↔ đoạn hai (trùng nguyên câu đầu); ý hai ↔ đoạn ba (trùng nguyên câu đầu); ý ba ↔ đoạn bốn (trùng nguyên câu đầu). Đoạn một chung "offspring", "parents" với ý một (hai từ), ít hơn đoạn hai (năm từ).
+2.vi: Các con của cùng một bố mẹ đều hơi khác nhau.
+3.en: A feature can pass down from parents to young again and again.
+3.vi: Một đặc điểm có thể truyền từ bố mẹ sang con, hết đời này tới đời khác.
+> Từ cụ thể tới trừu tượng: con nhận từ hai bên → con cùng bố mẹ khác nhau → đặc điểm truyền qua nhiều đời. Câu EN mười, mười một, mười hai từ. Cả ba ý không có thuật ngữ mới (K8): `inherit`, `variation`, `family tree` chỉ ở đoạn đọc sau câu tả; `offspring` đã học ở *Vòng đời và sinh sản* bài 1.
+> Ghép ý chính với **câu đầu** đoạn đọc (đếm tay 09/12, từ nội dung đã cắt đuôi): ý một ↔ đoạn hai (câu đầu "A young animal gets features from both its mother and its father.": chung young, animal, get, feature, both = 5; đoạn năm "So why are kittens like their parents, but not the same?" chung parent = 1; đoạn ba chung parent = 1; đoạn bốn chung feature = 1). Ý hai ↔ đoạn ba (câu đầu "But offspring of the same parents are all a little different.": chung offspring, same, parent, little, different = 5; đoạn năm chung same, parent = 2). Ý ba ↔ đoạn bốn (câu đầu "Can one feature pass down again and again?": chung feature, pass, down, again = 4; đoạn hai chung feature, young = 2). Cần `--key-points` máy xác nhận.
+> K1–K16 (SK-154, 09/12): bậc **viết lại chữ**; trước trượt khoảng 8/16 (K1 đoạn hai, bốn mở bằng thuật ngữ; K3 `inherit`, `family tree` đứng trước câu tả; K4 "thông tin truyền từ bố mẹ" không có so sánh; K5 thiếu câu hỏi trục; K6 câu 14 từ; K8 ý một, ba có thuật ngữ; K12 gợi ý q4 dùng định nghĩa; K13 giải thích q4 chép định nghĩa) → sau 0/16 tự chấm. K14 tay = 4 (inherit, variation, litter, family tree); `offspring` đã học (*Vòng đời* bài 1); foal, calf, kitten, zebra là tên con vật có ảnh, không core, không hỏi như khái niệm. Máy đo HEAD = 2 (inherit, chin kitten).
+> Soát K3, K5, K8, K10, K13: K3 `inherits` đứng sau "A calf may have Mum's white face…", `litter` sau "Five kittens born together to one mother are a", `variation` sau hai ví dụ, `family tree` sau "Lines can link…"; K5 câu hỏi trục dưới `## Đọc`, câu hỏi dẫn ở đoạn một, bốn, đoạn năm trả lời, từ nối But (đoạn ba), So (đoạn năm); K8 xem dòng trên; K10 mọi câu Quiz có `> dựa trên đoạn n`; K13 giải thích, gợi ý, phản hồi mỗi câu ≤ 15 từ (đếm tay), có "vì/nên/so" hay so sánh.
 
 ## Khởi động
 
@@ -40,7 +42,7 @@ vi: Em giải thích được vì sao con giống bố mẹ, nhưng không giố
 ### w1
 id: fad30d1b-82bd-4750-b4b9-0b5c69042902
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: lon-len/con-vat-doi-hinh-dang
@@ -51,8 +53,8 @@ image.alt.en: A grassy meadow beside a pond
 image.alt.vi: Bãi cỏ xanh bên bờ ao
 hint.en: Look for a young animal with the same body shape as a grown-up.
 hint.vi: Em tìm con non có dáng cơ thể giống con trưởng thành.
-explanation_correct.en: Yes. A foal is born with long legs and a mane, like its parents.
-explanation_correct.vi: Đúng rồi. Ngựa con sinh ra đã có chân dài và bờm, giống bố mẹ.
+explanation_correct.en: Yes. A foal is born with a mane and the body shape of its parents.
+explanation_correct.vi: Đúng rồi. Ngựa con sinh ra đã có bờm và dáng cơ thể giống bố mẹ.
 explanation_wrong.en: The answer is the foal. It already has the body shape of a horse.
 explanation_wrong.vi: Đáp án là ngựa con. Nó đã có dáng cơ thể của một con ngựa.
 > Bốn lựa chọn ảnh chụp màu ngoài trời. Hình câu hỏi là cảnh trống (app ẩn); `alt` không gọi tên đáp án.
@@ -85,16 +87,18 @@ image.brief: [ảnh] Một con sâu bướm xanh bò trên lá (Commons CC0, CC 
 image.alt.en: A green caterpillar on a leaf
 image.alt.vi: Một con sâu bướm xanh trên lá
 
-#### option w1_ladybird_larva
+#### option w1_chrysalis
 correct: false
-feedback.en: A ladybird larva is long and spiky. Its parents are round and spotted.
-feedback.vi: Ấu trùng bọ rùa dài và có gai. Bố mẹ nó thì tròn và có chấm.
-label.en: A ladybird larva
-label.vi: Ấu trùng bọ rùa
-image.brief: [ảnh] Một ấu trùng bọ rùa dài, sẫm màu có đốm cam, bò trên lá (Commons CC0, CC BY), không có bọ rùa trưởng thành trong ảnh. Đúng ấu trùng bọ rùa, không nhầm sâu khác. Không tay, không chữ. Từ khoá tìm ảnh (EN): ladybird larva on leaf
-image.alt.en: A long, spiky ladybird larva on a leaf
-image.alt.vi: Ấu trùng bọ rùa dài, có gai trên lá
-> Ba lựa chọn sai là con non biến thái (Explorer *Lớn lên* bài 4, *Vòng đời* bài 3), nên chỉ ngựa con giống bố mẹ ngay khi sinh.
+feedback.en: A chrysalis does not look like a butterfly yet. It changes first.
+feedback.vi: Nhộng chưa trông giống bướm. Nó còn phải thay đổi.
+label.en: A chrysalis
+label.vi: Nhộng
+image.brief: [ảnh, MỚI SK-154 vòng 2; thay `w1_ladybird_larva`] Một cái nhộng bướm xanh hay nâu treo trên một cành nhỏ hoặc mặt dưới lá (Commons CC0, CC BY), chụp cận, không có bướm hay sâu trong ảnh. Cùng kiểu ảnh chụp màu ngoài trời với ba lựa chọn kia. Không tay, không chữ. Từ khoá tìm ảnh (EN): butterfly chrysalis hanging on twig
+image.alt.en: A green chrysalis hanging from a twig
+image.alt.vi: Một cái nhộng xanh treo trên cành nhỏ
+> SK-154 vòng 2: thay `w1_ladybird_larva` (bài được trỏ không có ấu trùng bọ rùa) bằng `w1_chrysalis` (bài được trỏ dạy "chrysalis"); `version` 1 → 2; designer gỡ hình `w1.w1_ladybird_larva`, thêm hình `w1.w1_chrysalis`. Chữ giải thích đáp án nói bờm và dáng cơ thể, đúng cả khi ảnh ngựa con cắt thấy chân hay không.
+> Ba lựa chọn sai là con non đổi dạng (Explorer *Lớn lên* bài 4, *Vòng đời* bài 3), nên chỉ ngựa con giống bố mẹ ngay khi sinh.
+> dựa trên bài được trỏ `lon-len/con-vat-doi-hinh-dang` (Explorer *Lớn lên* bài 4: con non giống bố mẹ ngay khi sinh; nòng nọc, sâu bướm, nhộng đổi dạng); bài đó còn slug `con-vat-doi-hinh-dang` (đã grep 09/12).
 
 ### w2
 id: 4ca449d5-eb42-404d-9f96-35b867794bcd
@@ -117,14 +121,18 @@ explanation_wrong.en: It is true. A cutting has one parent, so it is an exact co
 explanation_wrong.vi: Câu này đúng. Cành giâm có một bố mẹ, nên là bản sao giống hệt.
 feedback_false.en: A cutting comes from just one plant. Nothing from a second parent mixes in.
 feedback_false.vi: Cành giâm đến từ đúng một cây. Không có gì từ bố mẹ thứ hai trộn vào.
+> dựa trên bài được trỏ `vong-doi-va-sinh-san/hat-hay-canh` (*Vòng đời* bài 5: cành giâm lấy từ một cây nên là bản sao; còn slug `hat-hay-canh`, đã grep 09/12). Bài này đoạn hai (nắm hạt cườm từ hai túi) đối lập với một bố mẹ của cành giâm.
 
 ## Đọc
 
-> Năm đoạn, hai trăm mười bảy từ EN (đếm tay 05/12: bốn mươi tư, bốn mươi, bốn mươi sáu, bốn mươi ba, bốn mươi tư), mỗi câu tối đa mười bốn từ. Ký tự EN (bỏ `**`, `{key}`, đếm tay): khoảng 215 · 235 · 267 · 262 · 244. VI khoảng 175 · 210 · 230 · 256 · 255. Dưới mức 290 / 270; dài nhất là đoạn ba EN.
-> Mạch: con luôn cùng loài và giống bố mẹ (nhắc lại) → con thừa hưởng từ cả hai bên, mỗi con một kiểu pha trộn → anh chị em cùng lứa khác nhau, đó là biến dị → cây gia đình của ngựa cho thấy một đặc điểm truyền qua ba đời → biến dị có ở khắp nơi; có khác biệt do bố mẹ, có khác biệt do nơi sống (cầu sang bài 2).
+> Câu hỏi trục: Why do young animals look like their parents, but not exactly? · Vì sao con non giống bố mẹ, nhưng không giống hệt?
+> Năm đoạn, một trăm tám mươi ba từ EN (đếm tay 09/12: 29 · 41 · 38 · 37 · 38), mỗi câu tối đa mười hai từ. Ký tự EN (bỏ `**`, đếm tay): 139 · 221 · 217 · 215 · 208; VI khoảng 150 · 200 · 190 · 212 · 220. Không đoạn nào quá 235, nên không dính luật VI ≥ 235.
+> Mạch kể: con cùng loài và giống bố mẹ, vì sao? (đoạn một) → con nhận đặc điểm từ cả hai bên, như nắm hạt cườm từ hai túi (đoạn hai) → nhưng con cùng bố mẹ lại khác nhau, đó là biến dị (đoạn ba) → một đặc điểm truyền qua nhiều đời, cây gia đình ngựa (đoạn bốn) → trả lời: giống vì nhận từ cả hai, khác vì mỗi con một nắm hạt riêng (đoạn năm).
 > Dừng lại nghĩ sau đoạn hai: mèo mẹ có năm con, chúng có giống hệt nhau không; đoạn ba trả lời.
-> Từ in đậm: inherit (đoạn hai), litter, variation (đoạn ba), family tree (đoạn bốn). Không in đậm `offspring`, `generation`, `characteristic` (từ của *Vòng đời*, *Đa dạng sự sống*).
-> Không ví dụ người, không "em giống ai trong nhà" (ticket SK-109 Luật riêng). "Information" thay cho gen, ADN.
+> Từ in đậm: inherit (đoạn hai), litter, variation (đoạn ba), family tree (đoạn bốn); mỗi từ đứng sau câu tả (K3). Không in đậm `offspring` (*Vòng đời* bài 1), `generation`, `characteristic`.
+> So sánh mới (K4): "một nắm hạt cườm lấy từ túi của mỗi bên bố mẹ" cho ý "mỗi con nhận một phần từ mỗi bên, và mỗi con một kiểu"; đoạn năm nhắc lại. Hạt cườm là từng hạt rời, không trộn thành một màu, nên bé không suy ra "con là màu pha giữa bố và mẹ".
+> [CẦN KIỂM] So sánh hạt cườm: mỗi bên bố mẹ góp một phần đặc điểm, mỗi con nhận phần khác nhau (hợp với sinh sản hữu tính; không nói gen). Người duyệt xem có chấp nhận làm phép so, và xem bé có hiểu nhầm "đặc điểm là vật rời" không.
+> Không ví dụ người, không "em giống ai trong nhà" (ticket SK-109 Luật riêng). "Information" thay cho gen, ADN. Câu dài nhất 12 từ (đoạn hai câu ba, đoạn năm câu một và ba).
 
 ### read
 id: 350fdabe-80d8-4754-8801-e03017272b18
@@ -135,20 +143,20 @@ stop.question.en: One mother cat has five kittens. Will they all look exactly th
 stop.question.vi: Một mèo mẹ sinh năm mèo con. Chúng có giống hệt nhau không?
 
 #### paragraph read_p1
-text.en: A kitten grows up to be a cat, never a dog. Offspring are always the same kind of living thing as their parents. They also look a lot like them. A foal has long legs and a mane, just like its mum and dad.
-text.vi: Mèo con lớn lên thành mèo, không bao giờ thành chó. Con luôn cùng loài với bố mẹ. Con cũng trông rất giống bố mẹ. Ngựa con có chân dài và bờm, cũng như ngựa bố và ngựa mẹ.
+text.en: A kitten grows up to be a cat, never a dog. A foal has long legs and a mane, like its parents. Why do young animals look like their parents?
+text.vi: Mèo con lớn lên thành mèo, không bao giờ thành chó. Ngựa con có chân dài và bờm, giống bố mẹ. Vì sao con non lại giống bố mẹ như vậy?
 image.brief: [ảnh] Một con ngựa mẹ và ngựa con đứng cạnh nhau trên đồng cỏ, nhìn nghiêng, thấy rõ chân dài và bờm của cả hai (Commons CC0, CC BY); khác ảnh `w1_foal`. Không người, không yên cương, không chữ. Từ khoá tìm ảnh (EN): mare and foal meadow side view
 image.alt.en: A mother horse and her foal on grass
 image.alt.vi: Ngựa mẹ và ngựa con trên đồng cỏ
-> Bốn mươi bốn từ; câu dài nhất mười hai từ (câu hai). Nhắc lại `offspring` (*Vòng đời* bài 1), không in đậm.
+> 29 từ; câu dài nhất 11 từ. Câu hỏi dẫn ở câu ba (K5); mở bằng thứ bé đã thấy (K1). Ba sự kiện: mèo con thành mèo, ngựa con giống bố mẹ, câu hỏi.
 
 #### paragraph read_p2
-text.en: Offspring **inherit** features from both of their parents. Information passes from each parent to the young. So a calf may have its mother's white face and its father's black coat. Each young animal gets its own mix of both parents.
-text.vi: Con thừa hưởng đặc điểm từ cả bố và mẹ. Thông tin truyền từ bố và từ mẹ sang con. Vì vậy, một con bê có thể có mặt trắng giống mẹ và bộ lông đen giống bố. Mỗi con non nhận một kiểu pha trộn riêng của bố và mẹ.
+text.en: A young animal gets features from both its mother and its father. A calf may have Mum's white face and Dad's black coat. It is like taking a handful of beads from each parent's bag. We say the calf **inherits** features from both.
+text.vi: Con non nhận đặc điểm từ cả mẹ lẫn bố. Một con bê có thể có mặt trắng của mẹ và bộ lông đen của bố. Giống như bốc một nắm hạt cườm từ túi của mỗi bên bố mẹ. Ta nói bê con thừa hưởng đặc điểm từ cả hai.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 3:2, mẫu ba con bò đứng trên cỏ, cách nhau, nhìn nghiêng: bò mẹ lông nâu đỏ mặt trắng (bên trái), bò bố lông đen tuyền (bên phải), con bê lông đen mặt trắng ở giữa, nhỏ hơn. Không đường nối, không mũi tên, không chữ, không người. Từ khoá tìm ảnh (EN): red cow white face black bull black calf white face illustration
 image.alt.en: Red cow, black bull and their white-faced calf
 image.alt.vi: Bò mẹ nâu đỏ, bò bố đen và con bê mặt trắng
-> Bốn mươi từ; câu dài nhất mười bốn từ (câu ba). `inherit` in đậm đúng dạng.
+> 41 từ; câu dài nhất 12 từ (câu ba, so sánh hạt cườm). `inherits` in đậm (khớp `inherit`), đứng sau ba câu tả (K3). Sự kiện mới: con nhận từ cả hai, ví dụ con bê; câu đỡ: so sánh hạt cườm, câu đặt tên.
 > [CẦN KIỂM] Bò Hereford (nâu đỏ, mặt trắng) lai bò Angus (đen) cho bê đen mặt trắng ("black baldy"): mặt trắng và lông đen đều là đặc điểm trội. Nguồn (chưa mở): Oklahoma State University, "Breeds of Livestock: Black Baldy"; University of Nebraska–Lincoln Extension, "Coat color inheritance in cattle". Chữ trẻ đọc nói "may have", không giải thích trội lặn.
 
 #### think read_think_same
@@ -174,30 +182,30 @@ image.alt.vi: Mèo mẹ và năm mèo con y hệt mẹ
 > Câu hỏi mười ba từ (hai câu, bảy và sáu); lựa chọn dài nhất sáu từ. Ba hình là kết quả, không chấm; đoạn ba trả lời. Hai hình "giống hệt nhau" và "y như mẹ" khác nhau ở chỗ mèo con có giống mèo mẹ không.
 
 #### paragraph read_p3
-text.en: Offspring of the same parents are all a little different. Look at a **litter** of kittens, born together to one mother. One has more white fur, another has a striped tail. Their sizes differ, too. These differences between living things of one kind are called **variation**.
-text.vi: Các con của cùng bố mẹ đều hơi khác nhau. Em hãy nhìn một lứa mèo con, cùng một mẹ sinh ra. Con này nhiều lông trắng hơn, con kia có đuôi vằn. Chúng cũng to nhỏ khác nhau. Sự khác nhau giữa các sinh vật cùng loài gọi là biến dị.
+text.en: But offspring of the same parents are all a little different. Five kittens born together to one mother are a **litter**. One kitten has more white fur. Another has a striped tail. We call differences like these **variation**.
+text.vi: Nhưng các con của cùng một bố mẹ đều hơi khác nhau. Năm mèo con sinh cùng lúc từ một mẹ gọi là một lứa. Con này nhiều lông trắng hơn. Con kia có đuôi vằn. Ta gọi những khác biệt như thế là biến dị.
 image.brief: [ảnh] Một lứa bốn tới sáu mèo con nằm chung trong một giỏ hay ổ vải, màu lông khác nhau rõ (đen trắng, vằn, vàng, xám), nhìn từ trên hơi chéo (Commons CC0, CC BY). Không người, không tay, không chữ, không nhãn trên giỏ. Từ khoá tìm ảnh (EN): litter of kittens different colours basket
 image.alt.en: A litter of kittens with different coats
 image.alt.vi: Một lứa mèo con với bộ lông khác nhau
-> Bốn mươi sáu từ; câu dài nhất mười một từ (câu hai, câu năm). `**litter**`, `**variation**` đúng dạng.
+> 38 từ; câu dài nhất 11 từ (câu một). `**litter**` đứng sau cụm tả "born together to one mother"; `**variation**` đứng sau hai ví dụ (K3). Sự kiện mới: con cùng bố mẹ khác nhau; câu đỡ: ví dụ lông trắng và đuôi vằn, hai câu đặt tên. Từ nối "But" (K5).
 > [CẦN KIỂM] Thuật ngữ VI "biến dị" (sách Sinh học lớp chín dùng "biến dị"); có thể nhẹ hơn cho bé chín tới mười một tuổi: "sự khác nhau giữa các cá thể". Nhờ pm hỏi người chuyên môn. Mèo con cùng lứa có thể khác bố (mèo mẹ giao phối với nhiều mèo đực); chữ trẻ đọc nói "one mother", không nói "one father".
 
 #### paragraph read_p4
-text.en: A **family tree** shows how features pass down through generations. Lines link grandparents to parents, and parents to their offspring. Look at one horse family. The grandmother, mother and foal all have a white face stripe. Other features change a little each time.
-text.vi: Cây gia đình cho thấy đặc điểm truyền qua các thế hệ thế nào. Các đường nối ông bà với bố mẹ, rồi bố mẹ với con. Em hãy nhìn một gia đình ngựa. Ngựa bà, ngựa mẹ và ngựa con đều có một vệt trắng trên mặt. Những đặc điểm khác thì đổi đi một chút qua mỗi đời.
+text.en: Can one feature pass down again and again? Look at one horse family. The grandmother, mother and foal all have a white face stripe. Lines can link grandparents, parents and young. We call this picture a **family tree**.
+text.vi: Một đặc điểm có truyền xuống mãi được không? Em hãy nhìn một gia đình ngựa. Ngựa bà, ngựa mẹ và ngựa con đều có vệt trắng trên mặt. Các đường nối ông bà với bố mẹ, rồi bố mẹ với con. Ta gọi hình này là cây gia đình.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), mẫu `horseTree`, khung ngang 3:2: cây gia đình ba đời của ngựa, đọc từ trên xuống. Hàng trên: ngựa bà (nâu, vệt trắng dọc mặt) và ngựa ông (xám); hàng giữa: ngựa mẹ (nâu nhạt, vệt trắng) và ngựa bố (đen); hàng dưới: ngựa con (nâu sẫm, vệt trắng). Mỗi con là một đầu ngựa nhìn chính diện trong một ô tròn; dải giấy mảnh nối cặp ông bà xuống ngựa mẹ, nối cặp bố mẹ xuống ngựa con. Không mũi tên, không chữ, không tên, không số. Từ khoá tìm ảnh (EN): horse family tree three generations white blaze illustration
 image.alt.en: A horse family tree with a face stripe passed down
 image.alt.vi: Cây gia đình ngựa, vệt trắng trên mặt truyền xuống
-> Bốn mươi ba từ; câu dài nhất mười một từ (câu bốn). Cây gia đình chỉ vẽ cho ngựa, không người (ticket SK-109 Luật riêng). VI "Ngựa bà" nghe thử; nếu lạ tai thì đổi "Ngựa bà ngoại".
+> 37 từ; câu dài nhất 11 từ (câu ba). Câu hỏi dẫn ở câu một (K5); `**family tree**` ở câu cuối, sau khi tả hình (K3). Sự kiện mới: vệt trắng qua ba đời, các đường nối; câu đỡ: câu hỏi, câu đặt tên. Đã bỏ câu "Other features change a little each time" (K15, ý đã ở đoạn ba). Cây gia đình chỉ vẽ cho ngựa, không người (ticket SK-109 Luật riêng). VI "Ngựa bà" nghe thử; nếu lạ tai thì đổi "Ngựa bà ngoại".
 > [CẦN KIỂM] Vệt trắng trên mặt ngựa (blaze, star, stripe) phần lớn do di truyền, đi theo dòng họ. Nguồn (chưa mở): UC Davis Veterinary Genetics Laboratory, "Horse Coat Color Tests" phần white markings; The Horse, "Genetics of white markings". Thuật ngữ VI "cây gia đình" (bài dùng thay "sơ đồ phả hệ") chờ người chuyên môn chốt.
 
 #### paragraph read_p5
-text.en: Variation is everywhere in nature. No two zebras have the same stripes. No two leaves on a tree are exactly alike. Some differences come from parents, but some come from where a living thing grows. The next lesson shows how to tell them apart.
-text.vi: Biến dị có ở khắp nơi trong tự nhiên. Không có hai con ngựa vằn nào có sọc giống nhau. Không có hai chiếc lá nào trên một cây giống hệt nhau. Có khác biệt do bố mẹ truyền cho, có khác biệt do nơi sinh vật lớn lên. Bài sau sẽ giúp em phân biệt hai loại này.
+text.en: So why are kittens like their parents, but not the same? They inherit features from both parents. Each one gets its own mix, like its own handful of beads. Every zebra has its own pattern of stripes.
+text.vi: Vậy vì sao mèo con giống bố mẹ, nhưng không giống hệt? Chúng thừa hưởng đặc điểm từ cả bố và mẹ. Mỗi con nhận một kiểu pha trộn riêng, như một nắm hạt cườm riêng. Con ngựa vằn nào cũng có kiểu sọc của riêng mình.
 image.brief: [ảnh] Hai con ngựa vằn đứng sát cạnh nhau trên đồng cỏ khô, nhìn nghiêng, thấy rõ sọc mỗi con một kiểu (Commons CC0, CC BY, hoặc NPS, USFWS phạm vi công cộng). Không người, không xe, không hàng rào, không chữ. Từ khoá tìm ảnh (EN): two zebras side by side stripes
 image.alt.en: Two zebras side by side with different stripes
 image.alt.vi: Hai con ngựa vằn đứng cạnh nhau, sọc khác nhau
-> Bốn mươi bốn từ; câu dài nhất mười bốn từ (câu bốn). Câu bốn, năm là cầu sang bài 2.
+> 38 từ; câu dài nhất 12 từ (câu ba). **Đoạn cuối trả lời câu hỏi trục** (giống vì nhận từ cả hai bên, khác vì mỗi con một nắm hạt riêng; K5). Từ nối "So". Bỏ câu "Some differences come from parents, but some come from where a living thing grows" và "No two leaves…" (ý chuyển sang bài 2; K15, K16 "No two"). Câu trục dùng "kittens" thay "young animals" để câu đầu đoạn không chung từ với ý một (ghép ý chính).
 > [CẦN KIỂM] Mỗi con ngựa vằn có kiểu sọc riêng, không con nào trùng. Nguồn (chưa mở): Smithsonian's National Zoo, "Grevy's zebra"; San Diego Zoo Wildlife Alliance, "Zebra".
 
 ### new_words
@@ -314,9 +322,9 @@ predict.question.en: Will ten beans of one kind all be the same length?
 predict.question.vi: Mười hạt đậu cùng một loại có dài bằng nhau không?
 observe.question.en: What did you find when you measured your beans?
 observe.question.vi: Em thấy gì khi đo các hạt đậu?
-explanation.en: Most beans are close in length, but they are rarely all the same. Each bean is the offspring of a plant, and offspring vary. Most sit near the middle, with a few short and a few long. Kittens in a litter vary too.
-explanation.vi: Phần lớn hạt đậu dài gần bằng nhau, nhưng hiếm khi bằng hệt nhau. Mỗi hạt đậu là con của một cây, mà con thì khác nhau. Phần lớn nằm ở khoảng giữa, vài hạt ngắn, vài hạt dài. Mèo con trong một lứa cũng khác nhau như vậy.
-> Giải thích bốn mươi ba từ EN (giới hạn bốn mươi lăm). Mục tiêu tám từ. Câu dự đoán mười từ.
+explanation.en: Beans of one kind are rarely all the same length. Most beans are middle-sized. A few are short or long. Kittens in a litter differ in the same way, too.
+explanation.vi: Các hạt đậu cùng một loại hiếm khi dài bằng hệt nhau. Phần lớn hạt có cỡ vừa. Vài hạt ngắn hoặc dài. Mèo con cùng một lứa cũng khác nhau như vậy.
+> SK-154: viết lại cho K6 (mỗi câu một ý, ≤ 10 từ): giải thích 32 từ EN (giới hạn bốn mươi lăm), câu dài nhất 10 từ. Bỏ "offspring vary" (hai mệnh đề). Mục tiêu tám từ. Câu dự đoán mười từ.
 > Kết quả ở nhà có thể khác: hạt đậu trong túi mua có thể đã được sàng cho đều cỡ, nên chênh lệch nhỏ, chỉ một hai mi-li-mét. Giải thích nói điều thường thấy, không nói em làm sai.
 > [CẦN KIỂM] Hạt cùng giống, cùng túi vẫn chênh chiều dài vài mi-li-mét, phân bố dồn ở giữa. Nguồn (chưa mở): Royal Society of Biology, "Variation in seeds" (hoạt động lớp học); Science Learning Hub (New Zealand), "Variation". Kiểm thêm: đậu đỏ, đậu tây khô sống có chất độc nếu ăn (lectin), nên câu an toàn đúng.
 
@@ -432,41 +440,41 @@ image.alt.vi: Mười hạt đậu xếp hàng, từ tí xíu tới rất to
 ### q1
 id: 12f98ea1-3c06-48f0-b5a0-418991900529
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: Offspring are always the same kind of living thing as their parents.
-prompt.vi: Con luôn cùng loài với bố mẹ.
+prompt.en: A duckling gets features from both its mother and its father.
+prompt.vi: Vịt con nhận đặc điểm từ cả vịt mẹ lẫn vịt bố.
 image.brief: [ảnh] Một vịt mẹ bơi trên mặt ao, theo sau là một hàng vịt con (Commons CC0, CC BY). Không người, không thuyền, không chữ. Từ khoá tìm ảnh (EN): mother duck ducklings swimming pond
 image.alt.en: A mother duck swimming with her ducklings
 image.alt.vi: Vịt mẹ bơi cùng đàn vịt con
 answer: true
-hint.en: Think of any young animal you know. What does it grow into?
-hint.vi: Em nghĩ tới một con non em biết. Nó lớn lên thành con gì?
-explanation_correct.en: Yes. Ducklings grow into ducks, and kittens grow into cats.
-explanation_correct.vi: Đúng rồi. Vịt con lớn thành vịt, mèo con lớn thành mèo.
-explanation_wrong.en: It is true. Offspring are always the same kind as their parents.
-explanation_wrong.vi: Câu này đúng. Con luôn cùng loài với bố mẹ.
-feedback_false.en: A duckling never grows into a hen. It always becomes a duck.
-feedback_false.vi: Vịt con không bao giờ lớn thành gà. Nó luôn thành vịt.
-> Ảnh vịt mẹ và vịt con tả vật được nói tới. Câu mười hai từ.
+hint.en: Think of the calf with its mother's face and its father's coat.
+hint.vi: Em nhớ con bê có mặt giống mẹ và bộ lông giống bố.
+explanation_correct.en: Yes. Each parent gives some features, so the duckling has a bit of both.
+explanation_correct.vi: Đúng rồi. Mỗi bên bố mẹ cho con một phần đặc điểm, nên vịt con có một chút của cả hai.
+explanation_wrong.en: It is true. Each parent gives some features, so the young has a bit of both.
+explanation_wrong.vi: Câu này đúng. Mỗi bên bố mẹ cho con một phần đặc điểm, nên con có một chút của cả hai.
+feedback_false.en: The father gives features too, so a duckling gets some from each parent.
+feedback_false.vi: Vịt bố cũng cho con đặc điểm, nên vịt con nhận một phần từ mỗi bên.
+> dựa trên đoạn 2 (con nhận đặc điểm từ cả mẹ lẫn bố; con bê có mặt của mẹ, lông của bố; nắm hạt cườm từ túi mỗi bên). SK-154: đổi câu hỏi từ "cùng loài" (đoạn một mới chỉ ngầm nói qua mèo con thành mèo) sang điều đoạn hai nói rõ, nên `version` 1 → 2. Ảnh vịt mẹ và vịt con tả vật được nói tới, không lộ đáp án. Câu 11 từ; giải thích 14, 14; phản hồi 13 từ.
 
 ### q2
 id: 2a2dfe90-1979-4bba-a7b2-f90de7510ced
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: A puppy has its mother's floppy ears and its father's curly fur. Why?
 prompt.vi: Một chú chó con có tai cụp giống mẹ và lông xoăn giống bố. Vì sao?
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3: một chú chó con tai cụp, lông xoăn màu kem ngồi trên cỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): puppy floppy ears curly fur sitting illustration
 image.alt.en: A puppy with floppy ears and curly fur
 image.alt.vi: Chó con tai cụp, lông xoăn
-hint.en: Think about where each of the puppy's features could come from.
-hint.vi: Em nghĩ xem mỗi đặc điểm của chó con có thể đến từ đâu.
-explanation_correct.en: Yes. Each puppy gets its own mix of features from Mum and Dad.
-explanation_correct.vi: Đúng rồi. Mỗi chó con nhận một kiểu pha trộn đặc điểm riêng từ mẹ và bố.
-explanation_wrong.en: The answer is that it inherited features from both parents. Each parent passes some on.
-explanation_wrong.vi: Đáp án là nó thừa hưởng đặc điểm từ cả bố và mẹ. Mỗi bên truyền cho nó một phần.
-> DOK 2: áp ý chính một vào một con vật mới (đoạn hai dùng con bê). Câu hỏi hai câu, mười hai và một từ. Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem. Hình câu hỏi giấy cắt (app ẩn).
+hint.en: Think of the calf with Mum's face and Dad's coat.
+hint.vi: Em nhớ con bê có mặt của mẹ và bộ lông của bố.
+explanation_correct.en: Yes. Each parent gives some features, so the puppy has a bit of both.
+explanation_correct.vi: Đúng rồi. Mỗi bên bố mẹ cho con một phần đặc điểm, nên chó con có một chút của cả hai.
+explanation_wrong.en: Each parent gives a handful of features, like beads from two bags.
+explanation_wrong.vi: Mỗi bên bố mẹ cho con một nắm đặc điểm, như hạt cườm từ hai túi.
+> dựa trên đoạn 2 (con nhận từ cả hai bên; nắm hạt cườm). SK-154: DOK 2, áp ý chính một vào một con vật mới (đoạn hai dùng con bê). Lựa chọn sai `q2_chose` (tự chọn đặc điểm, vô lý; K11) đổi thành `q2_one` "all from one parent" (ý sai bé nghĩ thật; đoạn hai nói rõ cả hai bên): `version` 1 → 2; **hình mới** (designer). Hai lựa chọn "bắt chước", "thức ăn" là ý sai bé có thể nghĩ thật (thức ăn quay lại ở bài 2). Câu hỏi hai câu, mười hai và một từ. Giải thích 12, 12 từ. Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem. Hình câu hỏi giấy cắt (app ẩn).
 
 #### option q2_inherited
 correct: true
@@ -478,8 +486,8 @@ image.alt.vi: Chó mẹ tai cụp, chó bố lông xoăn và chó con
 
 #### option q2_copied
 correct: false
-feedback.en: Copying is something an animal learns. Ear shape and fur are not learned.
-feedback.vi: Bắt chước là điều con vật học được. Hình dạng tai và bộ lông thì không học được.
+feedback.en: Ears and fur are not learned, so they must come from the parents.
+feedback.vi: Tai và bộ lông không phải học mà có, nên chúng phải đến từ bố mẹ.
 label.en: It copied its parents as it grew
 label.vi: Nó bắt chước bố mẹ khi lớn lên
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: chó con đứng nhìn theo hai chó lớn đang đi phía trước, như đang học theo. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): puppy watching two adult dogs walking illustration
@@ -488,23 +496,23 @@ image.alt.vi: Chó con nhìn theo hai chó lớn đi phía trước
 
 #### option q2_food
 correct: false
-feedback.en: Food helps a puppy grow, but it does not set its ear shape.
-feedback.vi: Thức ăn giúp chó con lớn, nhưng không quyết định hình dạng tai.
+feedback.en: Food helps a puppy grow. It does not give the puppy its mother's ears.
+feedback.vi: Thức ăn giúp chó con lớn. Nó không cho chó con đôi tai của mẹ.
 label.en: Its food made its ears floppy
 label.vi: Thức ăn làm tai nó cụp xuống
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: chó con cúi ăn trong một cái bát trơn. Bát không chữ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): puppy eating from bowl illustration
 image.alt.en: A puppy eating from a bowl
 image.alt.vi: Chó con đang ăn trong bát
 
-#### option q2_chose
+#### option q2_one
 correct: false
-feedback.en: No animal can pick its features. It is born with them.
-feedback.vi: Không con vật nào chọn được đặc điểm của mình. Nó sinh ra đã có.
-label.en: It picked the features it liked
-label.vi: Nó tự chọn đặc điểm nó thích
-image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: chó con ngồi trước một dây phơi có treo hai đôi tai giấy và hai mảng lông giấy khác nhau, như đang chọn. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): puppy choosing paper ears on line illustration
-image.alt.en: A puppy in front of paper ears and fur
-image.alt.vi: Chó con ngồi trước những đôi tai và mảng lông giấy
+feedback.en: The puppy has its mother's ears and its father's fur, so both gave features.
+feedback.vi: Chó con có tai của mẹ và lông của bố, nên cả hai bên đều cho đặc điểm.
+label.en: It got all its features from one parent
+label.vi: Nó nhận mọi đặc điểm từ một bên bố hoặc mẹ
+image.brief: [hình vẽ, MỚI SK-154] Giấy cắt style E, cùng nền kem, khung dọc 4:5: một chó mẹ và một chó con đứng cạnh nhau, chỉ có hai con, chó con giống hệt chó mẹ; không có chó bố. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): mother dog and puppy only illustration
+image.alt.en: A mother dog beside her puppy
+image.alt.vi: Chó mẹ đứng cạnh chó con
 
 ### q3
 id: aed28369-fb5a-405a-b548-5666c9fdbc1d
@@ -519,13 +527,13 @@ image.alt.vi: Thỏ mẹ và sáu thỏ con nhỏ xíu trong ổ
 sentence.en: A mother rabbit gives birth to six babies at once. Together they are one {1}.
 sentence.vi: Một thỏ mẹ sinh sáu thỏ con cùng một lúc. Chúng hợp thành một {1}.
 answers: q3_litter
-hint.en: Think about kittens born to one cat on the same day.
-hint.vi: Em nghĩ tới những mèo con cùng một mẹ sinh ra trong một ngày.
-explanation_correct.en: Yes. Kittens, puppies and baby rabbits are often born in a litter.
-explanation_correct.vi: Đúng rồi. Mèo con, chó con và thỏ con thường được sinh ra theo lứa.
-explanation_wrong.en: The word is litter. It means babies born together to one mother.
-explanation_wrong.vi: Từ cần điền là lứa. Lứa là những con non cùng một mẹ sinh ra một lúc.
-> Câu Từ mới (SK-047), DOK 2: dùng từ core `litter` cho một con vật mới (đoạn ba dùng mèo). Câu không chứa gốc từ. Bốn thẻ danh từ số ít, giấy cắt vuông 1:1, cùng nền kem. Hình câu hỏi giấy cắt (app ẩn); `alt` không gọi tên đáp án.
+hint.en: The six babies were born at the same time. What group are they?
+hint.vi: Sáu thỏ con sinh ra cùng một lúc. Chúng hợp thành nhóm gì?
+explanation_correct.en: Yes. The six babies were born together to one mother, so they are one litter.
+explanation_correct.vi: Đúng rồi. Sáu thỏ con cùng một mẹ sinh ra một lúc, nên chúng là một lứa.
+explanation_wrong.en: The word is litter. These babies were born together to one mother.
+explanation_wrong.vi: Từ cần điền là lứa. Các thỏ con này cùng một mẹ sinh ra một lúc.
+> dựa trên đoạn 3 ("Five kittens born together to one mother are a litter"). SK-154: câu Từ mới (SK-047), DOK 2: dùng từ core `litter` cho một con vật mới (đoạn ba dùng mèo); đây là câu "tả → tên" duy nhất của lượt (K11: Khởi động không có câu nào như vậy). Câu không chứa gốc từ. Bốn thẻ danh từ số ít, giấy cắt vuông 1:1, cùng nền kem. Hình câu hỏi giấy cắt (app ẩn); `alt` không gọi tên đáp án. Ba thẻ sai (herd, flock, nest) là từ nhóm con vật quen (`herd` core *Vòng đời* bài 4); phản hồi chỉ nói vì sao không hợp, không thêm dữ kiện mới.
 
 #### bank q3_litter
 label.en: litter
@@ -537,8 +545,8 @@ image.alt.vi: Những chó con mới sinh ngủ thành đống
 #### bank q3_herd
 label.en: herd
 label.vi: đàn bò
-feedback.en: A herd is a group of big grazing animals, like cows or deer.
-feedback.vi: Đàn bò là một nhóm con vật lớn ăn cỏ, như bò hay hươu.
+feedback.en: A herd is a group of animals living together, not babies born together.
+feedback.vi: Đàn bò là một nhóm bò sống cùng nhau, không phải những con non sinh cùng lúc.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: một đàn bò trưởng thành đứng gặm cỏ. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): herd of cows grazing illustration
 image.alt.en: A group of grown cows grazing
 image.alt.vi: Một đàn bò lớn đang gặm cỏ
@@ -546,8 +554,8 @@ image.alt.vi: Một đàn bò lớn đang gặm cỏ
 #### bank q3_flock
 label.en: flock
 label.vi: bầy chim
-feedback.en: A flock is a group of birds or sheep moving together.
-feedback.vi: Bầy là một nhóm chim hay cừu đi cùng nhau.
+feedback.en: A flock is a group of birds living together, not babies born together.
+feedback.vi: Bầy chim là một nhóm chim sống cùng nhau, không phải những con non sinh cùng lúc.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: một bầy chim trưởng thành bay theo hình chữ V trên trời. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): flock of birds flying illustration
 image.alt.en: A group of birds flying together
 image.alt.vi: Một bầy chim bay cùng nhau
@@ -555,8 +563,8 @@ image.alt.vi: Một bầy chim bay cùng nhau
 #### bank q3_nest
 label.en: nest
 label.vi: tổ
-feedback.en: A nest is a home that animals build. It is not a group of babies.
-feedback.vi: Tổ là chỗ ở con vật làm ra. Tổ không phải một nhóm con non.
+feedback.en: A nest is a home for babies. It is not the group of babies.
+feedback.vi: Tổ là chỗ ở của con non. Tổ không phải nhóm các con non.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: một tổ chim đan bằng cành nhỏ, trống, đặt trên chạc cây. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): empty bird nest on branch illustration
 image.alt.en: An empty bird nest on a branch
 image.alt.vi: Một tổ chim trống trên chạc cây
@@ -565,7 +573,7 @@ image.alt.vi: Một tổ chim trống trên chạc cây
 ### q4
 id: 3b31719e-9f78-4180-beaf-9774bbb31b71
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which of these are examples of variation?
 prompt.vi: Những điều nào dưới đây là ví dụ về biến dị?
@@ -574,13 +582,14 @@ instruction.vi: Chọn tất cả đáp án đúng.
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung ngang 4:3, nền kem: bốn con chim cánh cụt cùng loài đứng thành hàng, cùng dáng, mảng trắng trên ngực mỗi con hơi khác. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): four penguins in a row slightly different chests illustration
 image.alt.en: Four penguins of one kind standing in a row
 image.alt.vi: Bốn chim cánh cụt cùng loài đứng thành hàng
-hint.en: Variation compares living things of the same kind. Check each pair.
-hint.vi: Biến dị là so các sinh vật cùng một loài. Em xét từng cặp nhé.
-explanation_correct.en: Yes. Variation means differences between living things of the same kind.
-explanation_correct.vi: Đúng rồi. Biến dị là sự khác nhau giữa các sinh vật cùng loài.
-explanation_wrong.en: Two are right: the puppies and the snails. Each pair is one kind.
-explanation_wrong.vi: Có hai đáp án đúng: các chó con và các con ốc. Mỗi cặp cùng một loài.
-> DOK 2: áp định nghĩa `variation` (đoạn ba) vào bốn cặp mới. `multi_choice` **hai** đáp án đúng (`_topic.md`). Hai đáp án đúng khác hẳn nhau về hình (chó con đốm; vỏ ốc sọc), `alt` không chung chữ gọi tên đáp án. Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem; hình câu hỏi giấy cắt riêng (app ẩn), khác con vật với mọi lựa chọn, để một câu một kiểu hình.
+hint.en: Ask: do the animals have the same parents, with only small differences?
+hint.vi: Em hỏi: các con có cùng bố mẹ, chỉ khác nhau chút ít không?
+explanation_correct.en: Yes. Each pair is one kind, yet each animal looks a little different.
+explanation_correct.vi: Đúng rồi. Mỗi cặp cùng một loài, nhưng mỗi con trông hơi khác nhau.
+explanation_wrong.en: Two are right: the puppies and the snails. Each is one kind with small differences.
+explanation_wrong.vi: Có hai đáp án đúng: các chó con và các con ốc. Mỗi cặp cùng một loài, chỉ khác chút ít.
+> dựa trên đoạn 3 (con cùng bố mẹ khác nhau; "differences like these" là biến dị) và đoạn 5 (ngựa vằn cùng loài, mỗi con một kiểu sọc). SK-154: lựa chọn sai `q4_tadpole` (nòng nọc và ếch, ngoài đoạn đọc) đổi thành `q4_foal` "ngựa con nhỏ hơn ngựa mẹ" (khác vì tuổi; ngựa con ở đoạn một; ý sai bé nghĩ thật): `version` 1 → 2; **hình mới** (designer). Gợi ý không dùng chữ "biến dị", không nêu định nghĩa (K12).
+> DOK 2: áp ý hai (`variation`, đoạn ba) vào bốn cặp mới. `multi_choice` **hai** đáp án đúng (`_topic.md`). Hai đáp án đúng khác hẳn nhau về hình (chó con đốm; vỏ ốc sọc), `alt` không chung chữ gọi tên đáp án. Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem; hình câu hỏi giấy cắt riêng (app ẩn), khác con vật với mọi lựa chọn, để một câu một kiểu hình.
 
 #### option q4_puppies
 correct: true
@@ -601,28 +610,28 @@ image.alt.vi: Bốn ốc sên trên lá, vỏ có dải màu khác nhau
 
 #### option q4_cat_dog
 correct: false
-feedback.en: Variation is about differences within one kind. A cat and a dog are two kinds.
-feedback.vi: Biến dị là khác nhau trong cùng một loài. Mèo và chó là hai loài.
+feedback.en: A cat and a dog are two kinds of animal, not one kind.
+feedback.vi: Mèo và chó là hai loài khác nhau, không phải cùng một loài.
 label.en: A cat and a dog look different
 label.vi: Con mèo và con chó trông khác nhau
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: một con mèo và một con chó ngồi cạnh nhau. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): cat and dog sitting side by side illustration
 image.alt.en: A cat and a dog sitting side by side
 image.alt.vi: Con mèo và con chó ngồi cạnh nhau
 
-#### option q4_tadpole
+#### option q4_foal
 correct: false
-feedback.en: A tadpole and a frog are one animal at two ages.
-feedback.vi: Nòng nọc và ếch là cùng một con vật ở hai độ tuổi.
-label.en: A tadpole looks different from a frog
-label.vi: Nòng nọc trông khác con ếch
-image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: một nòng nọc trong nước và một con ếch ngồi trên lá súng phía trên. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): tadpole in water frog on lily pad illustration
-image.alt.en: A tadpole in water below a frog
-image.alt.vi: Nòng nọc dưới nước, ếch ở phía trên
+feedback.en: A foal is smaller because it is young. That is age, not variation.
+feedback.vi: Ngựa con nhỏ hơn vì còn non. Đó là do tuổi, không phải biến dị.
+label.en: A foal is smaller than its mother
+label.vi: Ngựa con nhỏ hơn ngựa mẹ
+image.brief: [hình vẽ, MỚI SK-154] Giấy cắt style E, cùng nền kem, khung dọc 4:5: một ngựa mẹ nâu đứng và một ngựa con nâu nhỏ hơn đứng sát bên, cùng màu, cùng dáng, chỉ khác cỡ. Bốn lựa chọn cùng nền. Không mũi tên, không chữ, không người. Từ khoá tìm ảnh (EN): mare and smaller foal standing together illustration
+image.alt.en: A mare standing beside a smaller foal
+image.alt.vi: Ngựa mẹ đứng cạnh ngựa con nhỏ hơn
 
 ### q5
 id: baa04ba6-ee6d-4a6d-ba11-cb23619ac0a4
 format: single_choice
-version: 1
+version: 2
 dok: 3
 prompt.en: Seeds from one sunflower grow in one bed, with the same water and light. Their heights differ. What best explains this?
 prompt.vi: Hạt của cùng một cây hướng dương mọc trong một luống, cùng nước, cùng ánh sáng. Các cây cao thấp khác nhau. Điều gì giải thích hợp nhất?
@@ -631,11 +640,12 @@ image.alt.en: Five sunflowers of different heights in one bed
 image.alt.vi: Năm cây hướng dương cao thấp khác nhau trong một luống
 hint.en: The water and light were the same. What else could make plants differ?
 hint.vi: Nước và ánh sáng như nhau. Còn điều gì khác làm các cây khác nhau?
-explanation_correct.en: Yes. The surroundings were the same, so the differences came from the parents.
-explanation_correct.vi: Đúng rồi. Môi trường như nhau, nên sự khác nhau đến từ bố mẹ.
-explanation_wrong.en: The answer is the mix from the parents. Water and light were kept the same.
-explanation_wrong.vi: Đáp án là kiểu pha trộn từ bố mẹ. Nước và ánh sáng đã được giữ như nhau.
-> DOK 3 "chọn lý do đúng nhất" và "điều gì phải giữ nguyên": môi trường giữ như nhau, nên khác biệt là biến dị thừa hưởng (ý chính một, hai); cầu sang bài 2 (phép thử công bằng). Câu hỏi ba câu: mười bốn, ba, bốn từ. Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem. Hình câu hỏi giấy cắt (app ẩn).
+explanation_correct.en: Yes. Water and light were equal, so each seed's own mix made the difference.
+explanation_correct.vi: Đúng rồi. Nước và ánh sáng như nhau, nên kiểu pha trộn riêng của mỗi hạt tạo ra khác biệt.
+explanation_wrong.en: The answer is each seed's own mix. Water and light were the same.
+explanation_wrong.vi: Đáp án là kiểu pha trộn riêng của mỗi hạt. Nước và ánh sáng như nhau.
+> dựa trên đoạn 2, 5 (mỗi con nhận một nắm hạt riêng từ cả hai bên; "its own mix") áp cho cây; Khởi động w2 (cây có bố mẹ). SK-154: DOK 3 "chọn lý do đúng nhất" và "điều gì phải giữ nguyên": nước và ánh sáng như nhau (đề bài nói rõ), nên khác biệt đến từ kiểu pha trộn riêng của mỗi hạt (ý hai). Câu hỏi ba câu: mười bốn, ba, bốn từ. Giải thích 14, 11 từ. Bốn lựa chọn giấy cắt khung dọc 4:5, nền kem. Hình câu hỏi giấy cắt (app ẩn). Không còn từ "môi trường" trong chữ giải thích (đoạn đọc bài này chưa dạy từ đó; bài 2 dạy).
+> SK-154 vòng 2: hai lựa chọn sai `q5_water`, `q5_kinds` bị đề tự loại ("cùng nước", "một cây") nên đổi thành `q5_mother` (chỉ nhận từ cây mẹ; đoạn hai: từ cả hai bên) và `q5_copy` (bản sao giống hệt; đoạn ba, năm: mỗi con khác); `version` 1 → 2; **hai hình mới** (designer), gỡ hình `q5_water`, `q5_kinds`.
 > Ranh giới: *Vòng đời* bài 5 dạy "hạt có hai bố mẹ nên mỗi cây con hơi khác"; câu này dùng ý đó để suy luận, không dạy lại.
 
 #### option q5_mix
@@ -646,35 +656,35 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-109), khung dọc 4:5, nền 
 image.alt.en: A sunflower above five slightly different seeds
 image.alt.vi: Bông hướng dương và năm hạt hơi khác nhau
 
-#### option q5_water
+#### option q5_mother
 correct: false
-feedback.en: The question says every plant got the same water and light.
-feedback.vi: Câu hỏi nói mọi cây đều được cùng nước, cùng ánh sáng.
-label.en: Some plants got more water than others
-label.vi: Có cây được tưới nhiều nước hơn
-image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: một bình tưới nghiêng rót nước vào một cây hướng dương, cây bên cạnh đất khô. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): watering can pouring on one sunflower illustration
-image.alt.en: A watering can pouring on just one plant
-image.alt.vi: Bình tưới chỉ rót nước cho một cây
+feedback.en: Each plant gets features from both parents, not from one parent only.
+feedback.vi: Mỗi cây nhận đặc điểm từ cả hai bên bố mẹ, không phải chỉ từ một bên.
+label.en: Each seed got its features from its mother only
+label.vi: Mỗi hạt chỉ nhận đặc điểm từ cây mẹ
+image.brief: [hình vẽ, MỚI SK-154 vòng 2; thay `q5_water`] Giấy cắt style E (SK-109), cùng nền kem, khung dọc 4:5: một bông hướng dương to ở giữa, một dải giấy mảnh nối bông ấy với một hạt hướng dương nhỏ phía dưới; chỉ có một bông, không có bông thứ hai. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): one sunflower head and one seed illustration
+image.alt.en: One sunflower head linked to one seed
+image.alt.vi: Một bông hướng dương nối với một hạt
 
 #### option q5_tried
 correct: false
-feedback.en: Plants cannot try harder. Their growth comes from parents and surroundings.
-feedback.vi: Cây không thể cố gắng hơn. Cây lớn nhờ bố mẹ và môi trường.
+feedback.en: A plant cannot choose to grow taller. Its features come from its parents.
+feedback.vi: Cây không chọn được việc mọc cao hơn. Đặc điểm của cây đến từ bố mẹ.
 label.en: The tallest plants tried harder to grow
 label.vi: Cây cao nhất đã cố gắng mọc hơn
 image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: một cây hướng dương vươn thật cao, lá giơ lên như đang cố với. Không mặt người, không mắt mũi vẽ lên cây, không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sunflower stretching up tall illustration
 image.alt.en: A sunflower stretching up very tall
 image.alt.vi: Cây hướng dương vươn thật cao
 
-#### option q5_kinds
+#### option q5_copy
 correct: false
-feedback.en: All the seeds came from one sunflower, so they are one kind.
-feedback.vi: Mọi hạt đều từ một cây hướng dương, nên chúng cùng một loài.
-label.en: The seeds came from different kinds of plant
-label.vi: Các hạt đến từ những loài cây khác nhau
-image.brief: [hình vẽ] Giấy cắt style E (SK-109), cùng nền: bốn hạt khác loài hẳn nhau (hạt hướng dương, hạt bí, hạt ngô, hạt đậu) xếp hàng. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): four different kinds of seeds row illustration
-image.alt.en: Four very different kinds of seeds
-image.alt.vi: Bốn loại hạt khác hẳn nhau
+feedback.en: Each one gets its own mix, so the plants are not all the same.
+feedback.vi: Mỗi hạt nhận một kiểu pha trộn riêng, nên các cây không giống hệt nhau.
+label.en: Each seed got an exact copy of its parent
+label.vi: Mỗi hạt nhận một bản sao giống hệt cây bố mẹ
+image.brief: [hình vẽ, MỚI SK-154 vòng 2; thay `q5_kinds`] Giấy cắt style E (SK-109), cùng nền kem, khung dọc 4:5: một bông hướng dương to ở trên, phía dưới năm hạt hướng dương giống hệt nhau xếp hàng, cùng sọc, cùng cỡ. Bốn lựa chọn cùng nền. Không mũi tên, không chữ. Từ khoá tìm ảnh (EN): sunflower head five identical seeds illustration
+image.alt.en: A sunflower above five identical seeds
+image.alt.vi: Bông hướng dương và năm hạt giống hệt nhau
 
 ### q6
 id: 5ec0a20c-4101-41c6-8453-f845fe4a4bdb
@@ -699,13 +709,13 @@ image.alt.en: A black-and-white cat resting in the sun
 image.alt.vi: Một con mèo đen trắng nằm nghỉ trong nắng
 hint.en: Think of two kittens or puppies from one litter that you have seen.
 hint.vi: Em nghĩ tới hai mèo con hay chó con cùng lứa mà em từng thấy.
-explanation_correct.en: Each kitten gets its own mix of features from both parents. So kittens in a litter vary.
-explanation_correct.vi: Mỗi mèo con nhận một kiểu pha trộn đặc điểm riêng từ cả bố và mẹ. Vì vậy các mèo con trong một lứa khác nhau.
+explanation_correct.en: Each kitten gets its own mix from both parents, so kittens in a litter differ.
+explanation_correct.vi: Mỗi mèo con nhận một kiểu pha trộn riêng từ cả bố và mẹ, nên các mèo con cùng lứa khác nhau.
 explanation_wrong.en: It is false. Each kitten gets its own mix, so they look a little different.
 explanation_wrong.vi: Câu này sai. Mỗi mèo con nhận một kiểu pha trộn riêng, nên trông hơi khác nhau.
-feedback_true.en: Even kittens born on the same day have different coats and sizes.
-feedback_true.vi: Ngay cả mèo con sinh cùng một ngày cũng có bộ lông và cỡ người khác nhau.
-> DOK 3: bắt lỗi lời Na (ý sai `offspring_identical`), bé phải dùng ý chính một và hai. `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn): hai câu mười hai và năm từ. Ảnh một con mèo trưởng thành, không có mèo con, nên không lộ đáp án.
+feedback_true.en: Kittens born on one day still differ, because each gets its own mix.
+feedback_true.vi: Mèo con sinh cùng một ngày vẫn khác nhau, vì mỗi con nhận một kiểu pha trộn riêng.
+> dựa trên đoạn 3, 5 (con cùng bố mẹ khác nhau; mỗi con một nắm hạt riêng). SK-154: DOK 3, bắt lỗi lời Na (ý sai `offspring_identical`), bé phải dùng ý chính một và hai. `statement` mười từ. `explanation_correct` đứng một mình (thẻ ôn): một câu mười lăm từ, có "so". Phản hồi 12 từ, có "because". Ảnh một con mèo trưởng thành, không có mèo con, nên không lộ đáp án.
 
 ## Câu hỏi mở
 
@@ -725,9 +735,9 @@ hints.1.en: What does a foal get from each of its parents?
 hints.1.vi: Ngựa con nhận được gì từ mỗi bên bố mẹ?
 hints.2.en: Do offspring always look exactly like their parents?
 hints.2.vi: Con có luôn giống hệt bố mẹ không?
-sample.en: Probably, yes. The foal inherits features from both parents, and both have a stripe. But each foal gets its own mix, so it could look a little different.
-sample.vi: Có lẽ là có. Ngựa con thừa hưởng đặc điểm từ cả bố và mẹ, mà cả hai đều có vệt trắng. Nhưng mỗi ngựa con có một kiểu pha trộn riêng, nên có thể trông hơi khác.
-> Câu hỏi mười bốn từ (ba câu: chín, năm, một); câu mẫu hai mươi tám từ, câu dài nhất mười bốn từ (giới hạn bốn mươi). Ý chấm năm, sáu, năm từ. Hình: ngựa con khuất để bé tự đoán.
+sample.en: Probably, yes. Both parents have a stripe, so the foal likely gets one. But its mix is its own, so it may look different.
+sample.vi: Có lẽ là có. Cả bố và mẹ đều có vệt trắng, nên ngựa con nhiều khả năng cũng có. Nhưng kiểu pha trộn của nó là riêng, nên nó có thể trông hơi khác.
+> SK-154: câu mẫu viết lại cho K6 (mỗi câu một ý): 29 từ, câu dài nhất 11 từ. Câu hỏi mười bốn từ (ba câu: chín, năm, một). Ý chấm năm, sáu, năm từ. Hình: ngựa con khuất để bé tự đoán. Dựa trên đoạn 2, 4, 5.
 > [CẦN KIỂM] Hai bố mẹ đều có vệt trắng trên mặt thì con thường có vệt trắng, nhưng hình dạng, độ lớn có thể khác. Nguồn như đoạn bốn.
 
 #### point open_both
@@ -832,7 +842,9 @@ image.alt.vi: Sư tử trắng non nằm trên cỏ xanh
 - **Block và format:** Khởi động `single_choice` (w1 ôn `lon-len/con-vat-doi-hinh-dang`), `true_false` (w2 ôn `vong-doi-va-sinh-san/hat-hay-canh`); cả hai bài được trỏ đã có `id`. Đọc: `read_passage` (năm đoạn, `stop.after: 2`, ba `think`, không `fact`, bốn từ in đậm), `word_list` (bốn từ core). Chơi: `arrange_board` `axis` (năm ô, `fixed: arrange_s3`, hai nhãn đầu trục, không `background_image`). Thí nghiệm: `home_experiment` (bốn đồ dùng `seeds`, `ruler`, `squared_paper`, `pencil`; ba Dự đoán, năm bước, ba Quan sát; `minutes: 15`; không bước nào có `adult.*` vì không có việc người lớn phải làm). Quiz: `true_false` ×2 (q6 lời Na), `single_choice` ×2, `fill_blank_bank` (bốn thẻ), `multi_choice` (bốn lựa chọn, **hai** đúng). DOK 1, 2, 2, 2, 3, 3. Câu hỏi mở: `open_response` (hai gợi ý, ba ý). Thưởng: `white_lion` (`rare`, bộ `adaptations`, khoá mới `collectible.set.adaptations`).
 - **Tham chiếu:** `misconception: offspring_identical` (q6) → `_topic.md`. Chạy `ids` theo thứ tự `_topic.md` → bài 1 → bài 2 (bài 2 w1 trỏ bài này).
 - **Bold:** `**inherit**`, `**litter**`, `**variation**` đúng dạng; `**family tree**` cụm hai chữ, key `family_tree` (nếu máy không tự khớp, ghi `**family tree**{family_tree}`).
-- **Số từ (đếm tay, máy đếm lại):** năm đoạn 44 · 40 · 46 · 43 · 44 = 217; câu Dừng lại nghĩ mười ba; câu hỏi mở mười bốn; câu mẫu hai mươi tám; ý dài nhất sáu; giải thích thí nghiệm bốn mươi ba. Câu EN dài nhất mười bốn từ (đoạn hai câu ba, đoạn năm câu bốn, q5 câu một, câu mẫu). Mục tiêu mười hai từ.
+- **Số từ (đếm tay 09/12, máy đếm lại):** năm đoạn 29 · 41 · 38 · 37 · 38 = 183; câu Dừng lại nghĩ mười ba; câu hỏi mở mười bốn; câu mẫu hai mươi chín; ý dài nhất mười hai; giải thích thí nghiệm ba mươi hai. Câu EN dài nhất mười hai từ trong đoạn đọc (q5 câu một mười bốn từ, nêu tình huống). Mục tiêu mười hai từ.
+- **SK-154 (09/12) đổi gì cho dev, designer:** ảnh **giữ** gần hết. **Mới:** `q2_one` (chó mẹ và chó con, không chó bố, thay `q2_chose`), `q4_foal` (ngựa mẹ và ngựa con nhỏ hơn, thay `q4_tadpole`). **Gỡ:** ảnh `q2_chose` (chó con trước dây tai giấy), `q4_tadpole` (nòng nọc và ếch). `version`: q1 1 → 2 (đổi câu hỏi), q2 1 → 2, q4 1 → 2 (đổi lựa chọn). Chơi, Thí nghiệm, từ vựng, thẻ thưởng giữ; chữ giải thích Thí nghiệm đổi (cùng nghĩa, `version` 1). `id:` giữ hết, khối mới không có.
+- **Ý chính, đoạn đọc đổi chữ (TTS lại):** ý một, ba; đoạn một tới năm (EN và VI); các câu giải thích, gợi ý, phản hồi q1 tới q6, `sample` câu hỏi mở.
 - **Nhãn Chơi (SK-116):** EN dài nhất hai mươi mốt ký tự ("Kitten in white socks"), từ EN dài nhất mười ("White-chin"); VI dài nhất hai mươi ký tự ("Mèo con đi tất trắng"). Lời Chơi dài nhất: EN bảy mươi mốt ký tự, VI bảy mươi hai ký tự. Nhờ máy đếm lại và quét `fit85`.
 - **Giọng đọc:** VI nghe thử "biến dị", "cây gia đình", "thừa hưởng", "mi-li-mét", "Ngựa bà", "đàn bò" / "bầy chim". EN nghe thử "litter", "variation", "millimetres".
 - **Từ EN có thể ngoài Starters/Movers/Flyers:** inherit, variation, litter, family tree, offspring, mane, calf, larva, tadpole, caterpillar, floppy, curly, millimetres, generation.

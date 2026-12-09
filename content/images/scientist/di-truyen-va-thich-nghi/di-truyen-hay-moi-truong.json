@@ -32,13 +32,13 @@
       "title": "A bowl full of dog food",
       "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
     },
-    "w1.w1_bed": {
+    "w1.w1_siblings": {
       "own": {
-        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.w1.w1_bed.jpg",
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.w1.w1_siblings.jpg",
         "method": "drawn"
       },
-      "title": "An empty round dog bed",
-      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+      "title": "Three puppies lying close together",
+      "note": "SK-154 (designer A, 09/12): giấy cắt style E tự vẽ, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (hàm litterThree)."
     },
     "w2": {
       "source": "Wikimedia Commons",
@@ -196,13 +196,13 @@
       "title": "A pink flamingo standing tall",
       "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
     },
-    "q1.q1_haircut": {
+    "q1.q1_shade": {
       "own": {
-        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q1.q1_haircut.jpg",
+        "file": "content/images/own/di-truyen-va-thich-nghi/di-truyen-hay-moi-truong.q1.q1_shade.jpg",
         "method": "drawn"
       },
-      "title": "A dog with neatly trimmed curly fur",
-      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (mảnh riêng ở kit13.mjs)."
+      "title": "A tall, thin, pale plant in a pot in shade",
+      "note": "SK-154 (designer A, 09/12): giấy cắt style E tự vẽ, mã design/illustrations/di-truyen-va-thich-nghi/bai2.mjs (chậu trơn, bóng râm, cây cao nhợt)."
     },
     "q2": {
       "same_as": "learn.read.read_p3"

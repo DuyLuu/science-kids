@@ -38,28 +38,28 @@ vi: Vì sao con giống bố mẹ, và sinh vật hợp với nơi sống thế 
 id: 55f65d9f-9b38-4a91-b513-f8531deb6012
 statement.en: Kittens from the same two parents always look exactly alike.
 statement.vi: Mèo con của cùng một cặp bố mẹ lúc nào cũng giống hệt nhau.
-correction.en: Each kitten gets its own mix of features from both parents. So kittens in a litter vary.
-correction.vi: Mỗi mèo con nhận một kiểu pha trộn đặc điểm riêng từ cả bố và mẹ. Vì vậy các mèo con trong một lứa khác nhau.
+correction.en: Each kitten gets its own mix from both parents, so kittens in a litter differ.
+correction.vi: Mỗi mèo con nhận một kiểu pha trộn riêng từ cả bố và mẹ, nên các mèo con cùng lứa khác nhau.
 > [CẦN KIỂM] Con sinh ra từ sinh sản hữu tính nhận một nửa thông tin di truyền từ mỗi bên bố mẹ, theo tổ hợp khác nhau ở mỗi con, nên anh chị em cùng lứa khác nhau (trừ sinh đôi cùng trứng, không nói tới). Nguồn (chưa mở): Natural History Museum (London), "What is DNA?" phần inheritance; BBC Bitesize KS2 Science, "Inheritance". Ý sai sinh ra vì trẻ thấy con non "giống bố mẹ" và nghĩ là bản sao.
-note: Bài 1 (đoạn ba bác; Chơi `axis` mèo con; thí nghiệm hạt đậu; câu q6 lời Na). Thêm 05/12 cho SK-109 (người A), nháp AI.
+note: Bài 1 (đoạn ba bác, đoạn năm nhắc; Chơi `axis` mèo con; thí nghiệm hạt đậu; câu q6 lời Na). Thêm 05/12 cho SK-109 (người A), nháp AI. SK-154 09/12: `correction` đổi cho khớp `explanation_correct` q6 mới (một câu, có "so"); hình ảnh nắm hạt cườm ở đoạn hai.
 
 ### acquired_traits_inherited
 id: 91cff0b5-f67e-4481-a73a-ce90788b852f
 statement.en: A tree bent by strong wind will make seeds that grow into bent trees.
 statement.vi: Cây bị gió mạnh uốn cong sẽ cho hạt mọc thành cây cong.
-correction.en: A bend from wind is gained during life. The tree's seeds can still grow straight.
-correction.vi: Thân cong vì gió là đặc điểm có được trong đời sống. Hạt của cây vẫn có thể mọc thẳng.
+correction.en: Wind bent this tree during its life, so the bend is not passed on.
+correction.vi: Gió uốn cong cây này trong đời nó, nên chỗ cong không truyền sang con.
 > [CẦN KIỂM] Đặc điểm có được trong đời (sẹo, thân cong vì gió, màu hồng do thức ăn của hồng hạc) không truyền sang con; cây con mọc từ hạt cây cong vì gió, trồng ở chỗ kín gió, mọc thẳng. Nguồn (chưa mở): BBC Bitesize KS2 Science, "Inherited and environmental characteristics"; UCMP Berkeley, "Understanding Evolution: Misconceptions" (mục acquired characteristics). Ý sai gần "cố gắng thì đổi", có nghiên cứu ghi nhận ở trẻ tiểu học.
-note: Bài 2 (đoạn bốn bác; Chơi `row` hồng hạc; câu q5, q6 lời Na). Thêm 05/12 cho SK-109 (người A), nháp AI.
+note: Bài 2 (đoạn bốn bác; Chơi `row` hồng hạc; câu q5, q6 lời Na). Thêm 05/12 cho SK-109 (người A), nháp AI. SK-154 09/12: `correction` đổi cho khớp `explanation_correct` q6 mới, một câu có "nên"; ví dụ cây cong vì gió vẫn chỉ ở q6, không có trong đoạn đọc (bé suy ra từ ngựa có sẹo ở đoạn bốn).
 
 ### adapt_by_wanting
 id: a021b8d9-e2c6-4e7f-b20a-30cd43c65b3d
 statement.en: If its pond dries up, a fish will grow legs to walk to water.
 statement.vi: Nếu ao cạn nước, con cá sẽ mọc chân để đi tìm nước.
-correction.en: One animal cannot grow new body parts because it needs them. Adaptations build up over many generations.
-correction.vi: Một con vật không thể mọc bộ phận mới chỉ vì nó cần. Đặc điểm thích nghi hình thành qua rất nhiều thế hệ.
+correction.en: No animal grows new parts because it needs them. Changes take many generations.
+correction.vi: Không con vật nào mọc bộ phận mới chỉ vì nó cần. Thay đổi cần rất nhiều thế hệ.
 > [CẦN KIỂM] Đặc điểm thích nghi được thừa hưởng, hình thành chậm qua nhiều thế hệ; cá thể không mọc bộ phận mới theo nhu cầu (quan niệm "nhu cầu sinh ra thay đổi", có nghiên cứu ghi nhận). Có loài cá sống qua mùa cạn bằng cách vùi mình trong bùn (cá phổi), đó là đặc điểm thích nghi có sẵn, không phải mọc ra lúc cần. Nguồn (chưa mở): UCMP Berkeley, "Understanding Evolution: Misconceptions about evolution"; Natural History Museum (London), "What is an adaptation?".
-note: Bài 3 (đoạn năm bác; câu q5, q6 lời Na). Thêm 05/12 cho SK-109 (người A), nháp AI.
+note: Bài 3 (đoạn năm bác; câu q3 lựa chọn `q3_grew`; câu q5 lựa chọn `q5_grow_thin`; câu q6 lời Na). Thêm 05/12 cho SK-109 (người A), nháp AI. SK-154 09/12: `correction` đổi cho khớp `explanation_correct` q6 mới (bỏ "adaptations").
 
 ### plants_grow_features_when_needed
 id: 18878b3e-117d-437c-95a1-d62a94ad1662
@@ -73,18 +73,18 @@ note: Bài 4 (đoạn năm bác; câu q5 lựa chọn `q5_grew`; câu q6 lời N
 ### beaks_grew_in_drought
 id: 742a04e6-389f-4273-9751-098c55c2c2a2
 statement.en: In the drought, each finch's beak grew bigger so it could crack hard seeds.
-statement.vi: Trong mùa hạn, mỏ của từng con chim sẻ to ra để nó tách được hạt cứng.
+statement.vi: Trong năm hạn hán, mỏ của từng con chim sẻ to ra để bổ được hạt cứng.
 correction.en: Beaks did not grow to fit the food. Finches born with bigger beaks survived and passed them on.
-correction.vi: Mỏ không tự to ra cho vừa thức ăn. Những con chim sẻ sinh ra đã có mỏ to sống sót và truyền mỏ to cho con.
+correction.vi: Mỏ không tự lớn cho hợp thức ăn. Chim sẻ sinh ra đã có mỏ to hơn thì sống sót và truyền lại cho con.
 > [CẦN KIỂM] Nghiên cứu dài hạn trên đảo Daphne Major (Peter và Rosemary Grant): sau đợt hạn năm một nghìn chín trăm bảy mươi bảy, chim sẻ đất cỡ vừa có mỏ to hơn sống sót nhiều hơn; thế hệ con sinh ra có mỏ trung bình to hơn. Mỏ của từng con trưởng thành không đổi theo thức ăn. Nguồn (chưa mở): HHMI BioInteractive, "The Origin of Species: The Beak of the Finch"; Grant và Grant, *Science* (2002), "Unpredictable evolution in a thirty-year study of Darwin's finches".
 note: Bài 5 (đoạn bốn, năm bác; câu q5 lựa chọn `q5_shrink`; câu q6 lời Na). Thêm 05/12 cho SK-109 (người B), nháp AI.
 
 ### fittest_means_strongest
 id: 69552a92-559f-4699-b748-e34eb644b42b
 statement.en: In nature, only the biggest and strongest animals survive.
-statement.vi: Trong tự nhiên, chỉ những con vật to nhất và khoẻ nhất mới sống sót.
-correction.en: The best-suited survive, not always the strongest. A small, well-hidden animal can survive best.
-correction.vi: Con hợp với nơi sống nhất mới sống sót, không phải lúc nào cũng là con khoẻ nhất. Một con vật nhỏ, nấp kín có thể sống sót tốt nhất.
+statement.vi: Trong tự nhiên, chỉ những con vật to nhất, khoẻ nhất mới sống sót.
+correction.en: The best-suited are not always the strongest. A small hidden one can do better.
+correction.vi: Con thích nghi nhất không luôn là con khoẻ nhất. Con nhỏ mà ẩn mình có thể sống tốt hơn.
 > [CẦN KIỂM] "Survival of the fittest" nghĩa là hợp với môi trường nhất (để lại nhiều con nhất), không phải mạnh nhất; đây là ý sai phổ biến. Nguồn (chưa mở): UCMP Berkeley, "Understanding Evolution: Misconceptions about natural selection"; Natural History Museum (London), "What is natural selection?". Không ví dụ người, không ưu sinh (luật riêng SK-109).
 note: Bài 6 (đoạn ba bác; câu q6 lời Na). Thêm 05/12 cho SK-109 (người B), nháp AI.
 
@@ -124,7 +124,7 @@ play: arrange_board/axis
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người A soạn 05/12): Chơi `axis` bốn ô "nơi lạnh hơn → nơi nóng hơn", **không ô mốc**, bé đặt bốn loài cáo theo cỡ tai và độ dày lông (cáo Bắc Cực → cáo đỏ → cáo kit → cáo fennec). Ý: đặc điểm thích nghi là đặc điểm di truyền giúp sinh vật sống sót; có thể là bộ phận cơ thể hay tập tính; hình thành qua nhiều thế hệ, không trong một đời. Khởi động w1 ôn Explorer *Nơi sống trên Trái Đất* bài 1, w2 ôn Scientist *Lịch sử Trái Đất* bài 7. Từ core adaptation, blubber, camouflage, behaviour. Misconception `adapt_by_wanting`; `multi_choice` ba đáp án đúng. Không thí nghiệm. Thẻ thưởng `wood_frog` (common). Khớp bài thật.
+> Bậc 2 (người A soạn 05/12): Chơi `axis` bốn ô "nơi lạnh hơn → nơi nóng hơn", **không ô mốc**, bé đặt bốn loài cáo theo cỡ tai và độ dày lông (cáo Bắc Cực → cáo đỏ → cáo kit → cáo fennec). Ý: đặc điểm thừa hưởng giúp con vật sống ở nơi sống của nó; có đặc điểm là bộ phận cơ thể, có đặc điểm là việc con vật làm; hình thành qua nhiều thế hệ, không trong một đời. Khởi động w1 ôn Explorer *Nơi sống trên Trái Đất* bài 1, w2 ôn Scientist *Lịch sử Trái Đất* bài 7. Từ core adaptation, camouflage; hai khối ôn `extra` generation, inherit (SK-154 09/12: bỏ `blubber`, `behaviour` thành lời thường "thick fat under the skin", "something an animal does"; K14 = 3 gồm tên cáo fennec). Misconception `adapt_by_wanting`; `multi_choice` ba đáp án đúng. Không thí nghiệm. Thẻ thưởng `wood_frog` (common). Khớp bài thật.
 > G4: Explorer *Nơi sống trên Trái Đất* bài 1, 7 và Discoverer *Âm thanh quanh ta* bài 2 đã so hai con cáo (tai nhỏ giữ ấm, tai to toả nhiệt). Bài này đào sâu: một dải bốn loài, bé suy ra nơi sống từ đặc điểm, và nói rõ đặc điểm ấy được thừa hưởng.
 
 ### 04-thuc-vat-thich-nghi
@@ -133,7 +133,7 @@ play: arrange_board/stack
 q5: single_choice
 q6: true_false
 tier: 2
-> Bậc 2 (người B soạn 05/12): Chơi `stack` bốn tầng rừng mưa từ trên xuống, **không ô mốc** (cây vươn khỏi tán → lan biểu sinh trên cành → lá mũi nhỏ giọt dưới tán → cây non nền rừng), nền `rainLayers`. Ý: lá mũi nhỏ giọt, cây biểu sinh, cây ăn thịt ở đất nghèo; cây hợp nơi sống cho nhiều hạt nên đặc điểm lan qua nhiều thế hệ. Khởi động w1 ôn Discoverer *Cây sống thế nào?* bài 9 (rừng ngập mặn), w2 ôn Scientist *Vòng đời và sinh sản* bài 5. Từ core drip tip, canopy, epiphyte, carnivorous (extra pitcher plant). Misconception `plants_grow_features_when_needed`; `multi_choice` ba đáp án đúng. Không thí nghiệm. Thẻ thưởng `nepenthes_rajah` (common). Khớp bài thật.
+> Bậc 2 (người B soạn 05/12): Chơi `stack` bốn tầng rừng mưa từ trên xuống, **không ô mốc** (cây vươn khỏi tán → lan biểu sinh trên cành → lá mũi nhỏ giọt dưới tán → cây non nền rừng), nền `rainLayers`. Ý: lá mũi nhỏ giọt, cây biểu sinh, cây ăn thịt ở đất nghèo; cây hợp nơi sống cho nhiều hạt nên đặc điểm lan qua nhiều thế hệ. Khởi động w1 ôn Discoverer *Cây sống thế nào?* bài 9 (rừng ngập mặn), w2 ôn Scientist *Vòng đời và sinh sản* bài 5. Từ core drip tip, epiphyte, carnivorous và `generation` (đã học, khối ôn) (SK-154 09/12: bỏ `canopy` và extra `pitcher plant` để K14 = 3; "pitcher plant" chỉ còn là tên thẻ thưởng). Misconception `plants_grow_features_when_needed`; `multi_choice` ba đáp án đúng. Không thí nghiệm. Thẻ thưởng `nepenthes_rajah` (common). Khớp bài thật.
 > Góc Scientist theo pm 05/12: vì sao cây có đặc điểm ấy qua nhiều thế hệ; rễ thở, thân trữ nước, lá gai của Discoverer *Cây sống thế nào?* bài 9 chỉ được ôn ở Khởi động.
 
 ### 05-mo-chim-tren-dao
@@ -151,7 +151,7 @@ q5: single_choice
 q6: true_false
 tier: 4
 capstone: true
-> Bậc 4, capstone (người B soạn 05/12): Chơi `cycle` sáu ô, ô một đặt sẵn, vòng chọn lọc của bọ cánh cứng (nhiều con non → khác nhau chút ít → con hợp nơi sống → sống sót → truyền đặc điểm → cả nhóm đổi dần, rồi lại nhiều con non), nền `selectionRing`. Ý: sinh nhiều con hơn số sống được, mỗi con khác chút ít; con hợp nhất sống sót và truyền đặc điểm (chọn lọc tự nhiên); qua nhiều thế hệ sinh vật tiến hoá. Khởi động w1 ôn bài 5, w2 ôn Scientist *Lịch sử Trái Đất và sự sống* bài 7, w3 ôn *Vòng đời và sinh sản* bài 8. Từ core compete, natural selection, pass on, evolution (extra best-suited). Misconception `fittest_means_strongest`; `multi_choice` hai đáp án đúng; câu q2 `order_sequence`. **Thí nghiệm** "Hidden beetles". Thẻ thưởng `peppered_moth` (**rare**). Câu hỏi mở trả lời lại Câu hỏi lớn. Không cảnh săn mồi có máu. Khớp bài thật.
+> Bậc 4, capstone (người B soạn 05/12): Chơi `cycle` sáu ô, ô một đặt sẵn, vòng chọn lọc của bọ cánh cứng (nhiều con non → khác nhau chút ít → con hợp nơi sống → sống sót → truyền đặc điểm → cả nhóm đổi dần, rồi lại nhiều con non), nền `selectionRing`. Ý: sinh nhiều con hơn số sống được, mỗi con khác chút ít; con hợp nhất sống sót và truyền đặc điểm (chọn lọc tự nhiên); qua nhiều thế hệ sinh vật tiến hoá. Khởi động w1 ôn bài 5, w2 ôn Scientist *Lịch sử Trái Đất và sự sống* bài 7, w3 ôn *Vòng đời và sinh sản* bài 8. Từ core compete, natural selection, pass on, evolution (extra best-suited). Misconception `fittest_means_strongest`; `multi_choice` hai đáp án đúng; câu q2 `order_sequence`. **Thí nghiệm** "Hidden beetles". Thẻ thưởng `peppered_moth` (**rare**). Câu hỏi mở trả lời lại Câu hỏi lớn. Không cảnh săn mồi có máu. Khớp bài thật. (SK-154 09/12: ý chính không còn thuật ngữ; từ in đậm vẫn compete, pass on, natural selection, best-suited, evolution; K14 = 3.)
 > Bướm sâu đo bạch dương là bằng chứng chọn lọc **chỉ ở bài này** (đoạn bốn, câu q4, q5, thẻ thưởng). Bài 3 dạy nguỵ trang bằng bọ que, bọ lá, cú, bướm lá; không dùng bướm đêm trên vỏ cây (người A đổi 05/12, lượt 9).
 
 ## Ghi chú
@@ -177,7 +177,7 @@ capstone: true
 - **Scientist *Lịch sử Trái Đất và sự sống* bài 7:** `ancestor`, `descendant`, `evolve`, "không con vật nào tự đổi cơ thể". Bài 3 ôn ở w2, rồi nói rõ vì sao (đặc điểm thích nghi được thừa hưởng); chọn lọc tự nhiên để bài 6.
 - **Scientist *Đa dạng sự sống*:** `characteristic` (bài 1), `algae` (bài 6). Dùng không in đậm.
 - **Explorer *Nơi sống trên Trái Đất*:** "lông dày và mỡ giữ ấm" (bài 1), cáo fennec tai to (bài 7), "con vật có cơ thể giúp sống ở nơi đó" (bài 8); `habitat` (bài 8). **Explorer *Lớn lên* bài 4:** "có con non giống bố mẹ". **Discoverer *Khủng long* bài 5:** `survive`. **Discoverer *Bảo vệ thiên nhiên*:** `predator`, `prey` (bài 2), `habitat` (bài 4), `litter` nghĩa **rác** (bài 4; bài 1 ở đây dùng `litter` nghĩa **lứa con**, khác nghĩa, ghi rõ ở từ vựng). **Discoverer *Cây sống thế nào?* bài 9:** `adapted`, rễ thở, thân trữ nước, lá gai (bài 4 của B chỉ ôn). **Discoverer *Cây sống thế nào?* bài 4, *Đá và đất* bài 11:** `fair test`. Dùng không in đậm.
-- **Trong chủ đề:** `inherit`, `variation`, `litter`, `family tree` bài 1; `environment`, `diet`, `pigment`, `scar` bài 2; `adaptation`, `blubber`, `camouflage`, `behaviour` bài 3; `drip tip`, `canopy`, `epiphyte`, `carnivorous` bài 4 (extra `pitcher plant`); `finch`, `beak`, `crack`, `record` bài 5; `compete`, `natural selection`, `pass on`, `evolution` bài 6 (extra `best-suited`). Hai mươi bốn từ core, không từ nào lặp giữa hai bài (người A rà 05/12, lượt 9). Bài sau dùng không in đậm.
+- **Trong chủ đề:** `inherit`, `variation`, `litter`, `family tree` bài 1; `environment`, `diet`, `pigment`, `scar` bài 2; `adaptation`, `camouflage` bài 3 (extra ôn `generation`, `inherit`); `drip tip`, `epiphyte`, `carnivorous` bài 4 (ôn `generation`); `finch`, `beak`, `crack`, `record` bài 5; `compete`, `natural selection`, `pass on`, `evolution` bài 6 (extra `best-suited`). SK-154 09/12: bài 3 bỏ `blubber`, `behaviour` (nay là lời thường); bài 4 bỏ `canopy`, extra `pitcher plant` (F làm). Khối từ vựng còn hai mươi hai từ core, không từ nào lặp giữa hai bài; K14 (từ mới học ở Scientist) đo riêng từng bài: bài 1 = 4, bài 2 = 4, bài 3 = 3. Bài sau dùng không in đậm. [pm nhờ F xác nhận: coordinator nói bài 5 dạy `finch`, bài 6 dạy `natural selection`, `compete`, `best-suited`; khối từ vựng ở file 05 và 06 vẫn còn `beak`, `crack`, `record`, `pass on`, `evolution` là core; nếu F đã bỏ thì dòng này cần sửa lại.]
 - **Trùng chữ khác nghĩa với nhóm tuổi khác:** `litter` (bài 1, lứa con; Discoverer *Bảo vệ thiên nhiên* bài 4, rác) và `crack` (bài 5, động từ tách vỏ hạt; Discoverer *Đá và đất* bài 6, khe nứt). Key riêng mỗi bài; pm 05/12 giữ `litter`.
 - **Ngoài phạm vi:** gen, ADN, nhiễm sắc thể, trội lặn, xác suất di truyền (chỉ "thông tin truyền từ bố mẹ", mức Oak Y6); biến đổi khí hậu ngày nay (SK-110).
 
@@ -186,7 +186,7 @@ capstone: true
 - **Không ví dụ người trong gia đình bé (ticket SK-109 Luật riêng):** không bắt bé vẽ cây gia đình của chính mình, không hỏi "em giống bố hay mẹ", không ví dụ con người (con nuôi, gia đình một bố hoặc một mẹ). Mọi ví dụ là con vật và cây; cây gia đình chỉ vẽ cho ngựa, mèo, chó.
 - **Không gen, ADN chi tiết:** chữ trẻ đọc chỉ nói "information passed from parents" · "thông tin truyền từ bố mẹ".
 - **Không ưu sinh, không chủng tộc:** không xếp hạng con người, không gắn đặc điểm người với nhóm dân tộc, không nói giống vật "tốt hơn". Không nói chuyện người chọn giống vật nuôi.
-- **Không cảnh săn mồi có máu:** nguỵ trang, tập tính nói là "giúp trốn", "giúp tìm thức ăn"; hình không có con vật bị ăn, bị thương. Vết sẹo vẽ là một đường nhạt đã lành, không máu.
+- **Không cảnh săn mồi có máu:** nguỵ trang, việc con vật làm (trốn hang, vùi bùn) nói là "giúp trốn", "giúp tìm thức ăn"; hình không có con vật bị ăn, bị thương. Vết sẹo vẽ là một đường nhạt đã lành, không máu.
 - **Thí nghiệm:** bài 1 chỉ đồ khô (hạt đậu, thước, giấy, bút chì); không bỏ hạt đậu vào miệng, mũi, tai; hạt đậu khô sống không ăn được. Bài 6 bọ giấy tự tô, bút sáp, đất khô trong khay; không dùng bọ thật; không cho đất vào miệng, mắt. Rửa tay sau khi làm. Không nuôi, không bắt, không chạm con vật thật.
 
 ### Quy ước hình
@@ -216,4 +216,4 @@ capstone: true
 
 ### Chấm Mức (tạm)
 
-A3 · B3 · C3 · D3 · E3 = mười lăm điểm, Mức 5. A3: thông tin truyền qua thế hệ, thích nghi qua nhiều thế hệ. B3: cần *Vòng đời và sinh sản*, *Lịch sử Trái Đất*, Explorer *Nơi sống trên Trái Đất*. C3: ba ý sai bền ("con là bản sao", "đặc điểm có được thì truyền", "cần thì mọc"). D3: inherit, variation, environment, pigment, adaptation, camouflage. E3: phép thử công bằng, suy luận từ bằng chứng.
+A3 · B3 · C3 · D3 · E3 = mười lăm điểm, Mức 5. A3: thông tin truyền qua thế hệ, thích nghi qua nhiều thế hệ. B3: cần *Vòng đời và sinh sản*, *Lịch sử Trái Đất*, Explorer *Nơi sống trên Trái Đất*. C3: ba ý sai bền ("con là bản sao", "đặc điểm có được thì truyền", "cần thì mọc"). D3: inherit, variation, environment, pigment, adaptation, camouflage (SK-154 09/12: tải từ bài 3 giảm từ năm xuống ba, vẫn D3; tổng điểm không đổi, Mức 5). E3: phép thử công bằng, suy luận từ bằng chứng.

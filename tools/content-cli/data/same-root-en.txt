@@ -31,3 +31,5 @@ adapt adaptation
 evolve evolution
 explode explosion
 vary variation
+bacterium bacteria
+oasis oases

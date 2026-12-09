@@ -30,7 +30,7 @@
         "width": 0.518,
         "height": 1
       },
-      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung. Ngựa con một mình, khác ảnh đoạn một."
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung. Ngựa con một mình, khác ảnh đoạn một. SK-154 (designer A, vòng 2, 09/12): w1 có bốn lựa chọn (khung 4:5), crop 4:5 giữ nguyên."
     },
     "w1.w1_tadpole": {
       "source": "Wikimedia Commons",
@@ -46,7 +46,7 @@
         "width": 0.461,
         "height": 1
       },
-      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung. SK-154 (designer A, vòng 2, 09/12): w1 có bốn lựa chọn (khung 4:5), crop 4:5 giữ nguyên."
     },
     "w1.w1_caterpillar": {
       "source": "Wikimedia Commons",
@@ -62,23 +62,23 @@
         "width": 1,
         "height": 0.937
       },
-      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung."
+      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; Public domain, cắt theo khung. SK-154 (designer A, vòng 2, 09/12): w1 có bốn lựa chọn (khung 4:5), crop 4:5 giữ nguyên."
     },
-    "w1.w1_ladybird_larva": {
+    "w1.w1_chrysalis": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Ladybird_larva_-_Flickr_-_gailhampshire.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ladybird_larva_-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Ladybird larva - Flickr - gailhampshire",
-      "author": "gailhampshire from Cradley, Malvern, U.K",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monarch_Chrysalis_on_Butterfly_Weed_(51261518416).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Monarch_Chrysalis_on_Butterfly_Weed_%2851261518416%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Monarch Chrysalis on Butterfly Weed (51261518416)",
+      "author": "U.S. Fish and Wildlife Service - Midwest Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Monarch_Chrysalis_on_Butterfly_Weed_(51261518416).jpg",
       "crop": {
-        "left": 0.036,
-        "top": 0,
-        "width": 0.928,
-        "height": 1
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.828
       },
-      "note": "SK-109 (designer 1, 05/12): đã mở trang gốc, xem ảnh lớn kiểm không chữ, không logo, không watermark, không dấu ngày giờ, không người; CC BY 2.0, cắt theo khung. Ấu trùng bọ rùa một mình, không có bọ rùa trưởng thành."
+      "note": "SK-154 (designer A, vòng 2, 09/12): thay w1_ladybird_larva. Đã mở ảnh lớn kiểm: nhộng bướm xanh treo trên lá cây, không bướm, không sâu, không tay, không người, không chữ, không logo; Public domain (USFWS); cắt 4:5 quanh cái nhộng."
     },
     "w2": {
       "own": {
@@ -325,13 +325,13 @@
       "title": "A puppy eating from a bowl",
       "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
     },
-    "q2.q2_chose": {
+    "q2.q2_one": {
       "own": {
-        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q2.q2_chose.jpg",
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q2.q2_one.jpg",
         "method": "drawn"
       },
-      "title": "A puppy in front of paper ears and fur",
-      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+      "title": "A mother dog beside her puppy",
+      "note": "SK-154 (designer A, 09/12): giấy cắt style E tự vẽ, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (chó mẹ và chó con giống hệt, không chó bố)."
     },
     "q3": {
       "own": {
@@ -405,13 +405,13 @@
       "title": "A cat and a dog sitting side by side",
       "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
     },
-    "q4.q4_tadpole": {
+    "q4.q4_foal": {
       "own": {
-        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q4.q4_tadpole.jpg",
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q4.q4_foal.jpg",
         "method": "drawn"
       },
-      "title": "A tadpole in water below a frog",
-      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+      "title": "A mare standing beside a smaller foal",
+      "note": "SK-154 (designer A, 09/12): giấy cắt style E tự vẽ, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (ngựa mẹ và ngựa con nhỏ hơn, cùng màu)."
     },
     "q5": {
       "own": {
@@ -429,13 +429,21 @@
       "title": "A sunflower above five slightly different seeds",
       "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
     },
-    "q5.q5_water": {
+    "q5.q5_mother": {
       "own": {
-        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q5.q5_water.jpg",
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q5.q5_mother.jpg",
         "method": "drawn"
       },
-      "title": "A watering can pouring on just one plant",
-      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
+      "title": "One sunflower head linked to one seed",
+      "note": "SK-154 (designer A, vòng 2, 09/12): giấy cắt style E tự vẽ, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (bông hướng dương nối một hạt)."
+    },
+    "q5.q5_copy": {
+      "own": {
+        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q5.q5_copy.jpg",
+        "method": "drawn"
+      },
+      "title": "A sunflower above five identical seeds",
+      "note": "SK-154 (designer A, vòng 2, 09/12): giấy cắt style E tự vẽ, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (một bông và năm hạt giống hệt)."
     },
     "q5.q5_tried": {
       "own": {
@@ -443,14 +451,6 @@
         "method": "drawn"
       },
       "title": "A sunflower stretching up very tall",
-      "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
-    },
-    "q5.q5_kinds": {
-      "own": {
-        "file": "content/images/own/di-truyen-va-thich-nghi/con-giong-bo-me.q5.q5_kinds.jpg",
-        "method": "drawn"
-      },
-      "title": "Four very different kinds of seeds",
       "note": "SK-109 (designer 1, 05/12): giấy cắt style E, mã design/illustrations/di-truyen-va-thich-nghi/bai1.mjs (mảnh riêng ở kit13.mjs)."
     },
     "q6": {
