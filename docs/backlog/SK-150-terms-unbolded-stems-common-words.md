@@ -1,6 +1,6 @@
 # SK-150 · Máy đếm K14: thuật ngữ dùng không in đậm, gốc từ khác hậu tố, `tail`
 
-Trạng thái: review (dev xong 09/12, chờ tester) · Ngày: 2026-12-09 · Phụ trách: dev · Tester: tester
+Trạng thái: done (09/12, commit `87e3a7b`; pm nghiệm thu) · Ngày: 2026-12-09 · Phụ trách: dev · Tester: tester
 Nguồn: SK-147 Quyết định đã ghi (đính chính 09/12: `amphibian`, `reptile` bài 02 máy không đếm vì không in đậm); SK-148 Quyết định (pm sau dev pha A: `migration` cạnh `migrate`, `drifters` cạnh `drift` cùng gốc mà máy tách); SK-149 Quyết định (`tail kitten`; `tail` có thể thiếu ở `common-words-en.txt`); `docs/progress-2026-12-09.md` mục "Nợ mới" lô 6; `docs/learning-philosophy.md` mục 6 (định nghĩa "thuật ngữ mới", luật đếm 1.1); SK-128, SK-141, SK-145, SK-149 (bản `terms` hiện hành).
 
 ## Mục tiêu

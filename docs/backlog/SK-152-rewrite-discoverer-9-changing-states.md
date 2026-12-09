@@ -1,6 +1,6 @@
 # SK-152 · Lô D7 Discoverer: viết lại #9 *Nước đổi dạng* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: in_progress · Ngày: 2026-12-09 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–07) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done (09/12, commit `7374c3c`; pm nghiệm thu) · Ngày: 2026-12-09 · Phụ trách: content-editor (G: bài 01–04 + phần chung `_topic.md`; H: bài 05–07) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8; `docs/audit/sk-125-mau-truoc-sau.md` bài 2 (giọng mẫu Discoverer, bài trăng); SK-148 (lô D6: luật soạn, quyết định K14, `version`); SK-144, SK-139, SK-140 (lô D4–D5); `content/discoverer/nuoc-doi-dang/_topic.md` (Kế hoạch bảy bài, Luật chung, **Tên gọi thống nhất**, Ranh giới, **Chữ cấm**, An toàn, Quy ước hình, Hình dùng chung, Ghép ý chính, Khởi động, Đáp án Đúng/Sai); SK-067 (soạn gốc chủ đề), SK-117 lô 2 (Chơi mới của chủ đề); SK-150 (máy đếm K14 bản mới).
 
 ## Mục tiêu
@@ -34,16 +34,16 @@ Bé Discoverer (lớp 2–4) đọc 7 bài *Nước đổi dạng* là hiểu: m
 - Giữ G1–G5 (bài tự nhiên; ví dụ tự nhiên trước, đồ vật sau; ví dụ chung thế giới, Việt Nam đứng cạnh), luật `_topic.md`, song ngữ, luật hình, SK-044, SK-047.
 
 ## Tiêu chí nghiệm thu
-- [ ] 7/7 bài có dòng tự chấm và `> Câu hỏi trục:`; **tester chấm lại ≥ 3 bài trước TTS** đủ K1–K16 (một của G, một của H, gồm bài 05 bay hơi hoặc 06 ngưng tụ, và bài 04) và soát K3, K5, K8, K10, K13 các bài còn lại; không trượt tiêu chí nặng.
-- [ ] Chữ cấm của `_topic.md`: tester grep cả chủ đề (chữ bé đọc, nghe; trừ dòng `>`, `image.brief`, `note`, mục Ghi chú), đọc từng chỗ còn lại; so sánh mới không trái mục K4 ở trên.
+- [x] 7/7 bài có dòng tự chấm và `> Câu hỏi trục:`; **tester chấm lại ≥ 3 bài trước TTS** đủ K1–K16 (một của G, một của H, gồm bài 05 bay hơi hoặc 06 ngưng tụ, và bài 04) và soát K3, K5, K8, K10, K13 các bài còn lại; không trượt tiêu chí nặng. (pm 09/12: tester vòng 1 chấm đủ 02, 04, 06, bắt 1 nặng `04` q5/q6; vòng 2 ĐẠT.)
+- [x] Chữ cấm của `_topic.md`: tester grep cả chủ đề (chữ bé đọc, nghe; trừ dòng `>`, `image.brief`, `note`, mục Ghi chú), đọc từng chỗ còn lại; so sánh mới không trái mục K4 ở trên. (tester vòng 1, 2: 0; pm grep lại sau vòng 4 trên `0*.md`, đủ danh sách Luật soạn + "vô hình", "chất rắn": mọi chỗ khớp đều ở dòng `>`, `image.brief` hay danh sách "Không dùng" của Quy ước hình; chữ bé đọc, nghe 0.)
 - [x] `content-cli terms` chủ đề (bản sau SK-150): không bài K14 máy > 3, hoặc phần vượt chỉ là từ đời thường / tên vật cụ thể pm nhận có lý do; bảng trước → sau ở Thảo luận; `terms` cả nhóm Discoverer: không bài ngoài lô tăng K14 (hoặc pm nhận).
 - [x] `validate` toàn kho 0 lỗi; `validate --key-points` 0 `key_point_picture` ở chủ đề; `rubric_*` trước → sau ở Thảo luận; `rubric_axis_question` = 0; `age_words_en`, `hint_too_long`, `hint_names_position` mới = 0 **trước TTS**.
-- [ ] Không `id:` cũ bị đổi/xoá ngoài khối bỏ có lý do; `version` đúng quy ước (HEAD + 1).
-- [ ] Ảnh mới (nếu có) đúng giấy phép, credit, không AI; ảnh bỏ đã grep `same_as` chéo chủ đề; không khoá mồ côi, không con trỏ chết.
-- [ ] `tts` EN + VI (VI trên đầu ra EN), `build` (phẳng + `--split`), `check-pack`, `check-bundle` exit 0; số clip mới ở Thảo luận; cờ ASR VI vào `docs/cho-duy.md` mục 8.
+- [x] Không `id:` cũ bị đổi/xoá ngoài khối bỏ có lý do; `version` đúng quy ước (HEAD + 1). (dev A2, A3: 0 lệch; `04 new_words` = 2.)
+- [x] Ảnh mới (nếu có) đúng giấy phép, credit, không AI; ảnh bỏ đã grep `same_as` chéo chủ đề; không khoá mồ côi, không con trỏ chết. (designer vòng 2: 0 ảnh mới, 4 chỗ `image_reused` đổi sang ảnh có sẵn kèm credit CC0 / CC BY 2.0 / CC BY 4.0; `images check` 0 / 0 / 0.)
+- [x] `tts` EN + VI (VI trên đầu ra EN), `build` (phẳng + `--split`), `check-pack`, `check-bundle` exit 0; số clip mới ở Thảo luận; cờ ASR VI vào `docs/cho-duy.md` mục 8. (dev A3: EN 143 / VI 140, 9 cờ `asr`; `nuoc-doi-dang` `d6527426675d` → `b78f288457ed`; exit 0.)
 - [x] Test iOS xanh: `KeyPointPicturesTests` (dòng `nuoc-doi-dang/*`), `SK117DiscovererPlayUITests` (bài *Nước đổi dạng*, gồm `testWaterLesson6StackToReward`), `OnboardingTests` (~529, slug), test khác grep được theo slug, khoá chủ đề và chữ ghi cứng; `SK116` quét bảng Discoverer của chủ đề; iPhone 16 (tắt tiếng) chơi trọn **một bài** của lô. Swap < 0,5 GB thì ghi nợ "chưa chạy simulator".
-- [ ] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9.
-- [ ] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-152`, dòng cuối `Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>`.
+- [x] `[CẦN KIỂM]` mới liệt kê ở Thảo luận → pm cộng vào `cho-duy.md` mục 9.
+- [x] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-152`, dòng cuối `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` (đổi từ Fable 5.2 theo phiên chính 09/12). (`7374c3c`, 15 file.)
 
 ## Phụ thuộc
 - SK-150 (máy đếm) trước pha A. SK-151 song song; một lần build, một lượt simulator chung.

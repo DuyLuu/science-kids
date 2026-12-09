@@ -1,6 +1,6 @@
 # SK-151 · Lô 7 Scientist: viết lại #5 *Lịch sử Trái Đất và sự sống* theo rubric K1–K16 (SK-125 giai đoạn 2)
 
-Trạng thái: in_progress · Ngày: 2026-12-09 · Phụ trách: content-editor (E: bài 01–04 + phần chung `_topic.md`; F: bài 05–07) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
+Trạng thái: done (09/12, commit `3c5f095`; pm nghiệm thu) · Ngày: 2026-12-09 · Phụ trách: content-editor (E: bài 01–04 + phần chung `_topic.md`; F: bài 05–07) → designer (ảnh mới nếu cần) → dev (pipeline) → ios-dev (test) · Tester: tester
 Nguồn: `docs/learning-philosophy.md` mục 6 (rubric K1–K16 bản 1.1, phân loại 4 bậc, luật ghép câu đầu đoạn cuối 6.2); `content/TEMPLATE.md` (SK-126); `syllabus-progression.md` mục 7, 8 (SK-127); `docs/audit/sk-125-mau-truoc-sau.md` bài 1 (giọng mẫu Scientist, Duy gật 07/12); SK-147 mục "Luật soạn" và Quyết định đã ghi (lô 6, bài học nặng nhất); SK-143 (lô 5, luật nội dung nhạy cảm); `content/scientist/lich-su-trai-dat-va-su-song/_topic.md` (Ranh giới, An toàn, Quy ước hình, Thẻ thưởng, Lệch Oak); SK-108 (soạn gốc chủ đề); SK-150 (máy đếm K14 bản mới).
 
 ## Mục tiêu
@@ -47,17 +47,17 @@ Bé Scientist (lớp 4–5) tự đọc 7 bài *Lịch sử Trái Đất và s�
 - Giữ G1–G5 (bài tự nhiên; ví dụ chung thế giới, Việt Nam chỉ đứng cạnh), thứ tự Oak và mục "Lệch Oak" của `_topic.md`, mục An toàn, song ngữ cùng ý, luật hình, SK-044, SK-047.
 
 ## Tiêu chí nghiệm thu
-- [ ] 7/7 bài có dòng tự chấm K1–K16 dưới `## Ý chính` và `> Câu hỏi trục:`; **tester chấm lại đủ K1–K16 cả 7 bài trước TTS** (bài học lô 6), soi riêng K3, K8, K10 (đáp án, lựa chọn, feedback có trong đoạn đọc) và feedback đúng dữ kiện; không trượt tiêu chí nặng (K1, K3, K4, K5, K8, K10, K14).
+- [x] 7/7 bài có dòng tự chấm K1–K16 dưới `## Ý chính` và `> Câu hỏi trục:`; **tester chấm lại đủ K1–K16 cả 7 bài trước TTS** (bài học lô 6), soi riêng K3, K8, K10 (đáp án, lựa chọn, feedback có trong đoạn đọc) và feedback đúng dữ kiện; không trượt tiêu chí nặng (K1, K3, K4, K5, K8, K10, K14). (pm 09/12: tester vòng 1 bắt 16 nặng, vòng 2 bắt 1 nặng mới 2 chỗ; vòng 4 sửa; tester nghiệm thu xác nhận 0 nặng.)
 - [x] **Luật nội dung nhạy cảm:** tester đọc cả 7 bài và khối misconception theo mục trên; grep chữ cấm ("kill", "giết", "climate change", "biến đổi khí hậu", "endangered", "nguy cấp", "from monkeys", "từ khỉ") chỉ còn ở dòng `>`/ghi chú hoặc lời Na sai có lý do.
 - [x] `content-cli terms content/scientist/lich-su-trai-dat-va-su-song` (bản sau SK-150): không bài nào K14 máy > 4, hoặc phần vượt là từ pm nhận có lý do; bảng trước (HEAD) → sau ở Thảo luận; `terms` cả nhóm Scientist: không bài ngoài lô tăng K14 (hoặc pm nhận).
 - [x] `validate` toàn kho 0 lỗi; `validate --key-points` 0 `key_point_picture` ở chủ đề; `rubric_*` trước → sau ở Thảo luận; `rubric_axis_question` = 0; `age_words_en`, `hint_too_long`, `hint_names_position` mới = 0 **trước TTS**; mọi lệnh miễn `> K<số>:` có lý do, pm nhận.
 - [x] **Ký tự đoạn đếm lại sau mỗi vòng sửa chữ, trước TTS:** mọi đoạn EN ≤ 260, VI ≤ 260; bảng đoạn > 235 ở Thảo luận.
-- [ ] Không `id:` cũ bị đổi/xoá ngoài khối bỏ có lý do (`git diff -U0 | grep '^[-+]id:'`); `version` đúng quy ước (HEAD + 1).
-- [ ] Ảnh mới (nếu có) đúng giấy phép, có credit, không AI, đúng Quy ước hình; `images check` không lệch khung mới; mỗi ảnh hiện một lần trong lượt; không khoá mồ côi, không con trỏ chết.
-- [ ] `tts` EN + VI (VI trên đầu ra EN, chạy tách phiên), `build` (phẳng + `--split`), `publish --dry-run`, `check-pack` (phẳng + remote), `check-bundle` exit 0; số clip mới EN/VI ở Thảo luận; clip VI mới có cờ ASR vào `docs/cho-duy.md` mục 8.
+- [x] Không `id:` cũ bị đổi/xoá ngoài khối bỏ có lý do (`git diff -U0 | grep '^[-+]id:'`); `version` đúng quy ước (HEAD + 1). (dev A2, A3: `id:` bỏ khớp danh sách có lý do; không khối nào > HEAD + 1; `06` Chơi `arrange`, `05` w2 = 2.)
+- [x] Ảnh mới (nếu có) đúng giấy phép, có credit, không AI, đúng Quy ước hình; `images check` không lệch khung mới; mỗi ảnh hiện một lần trong lượt; không khoá mồ côi, không con trỏ chết. (designer vòng 2, 3 + dev A2: lệch khung 0, `image_small` 0, `image_reused` 0; hình mới là giấy cắt tự vẽ; nợ nhẹ: mục thừa `vocab.ancient` trong `su-song-dau-tien.json`.)
+- [x] `tts` EN + VI (VI trên đầu ra EN, chạy tách phiên), `build` (phẳng + `--split`), `publish --dry-run`, `check-pack` (phẳng + remote), `check-bundle` exit 0; số clip mới EN/VI ở Thảo luận; clip VI mới có cờ ASR vào `docs/cho-duy.md` mục 8. (dev A3: EN 329 / VI 322, 35 cờ `asr`; VI 125 phút tách phiên; gói phẳng `9214f26ca30d`, tách `8016008f0063`; sáu bước exit 0.)
 - [x] Test iOS phụ thuộc chữ bài xanh: `KeyPointPicturesTests` (dòng `lich-su-trai-dat-va-su-song/*`: bài lệch 1-2-3 có dòng, bài giữ 1-2-3 không dòng), `SK108ScientistTopic7UITests`, `ContentPackTests` (~121), `InfoPlistTests` (bộ thẻ `earth_history`), test khác grep được (slug, khoá chủ đề, khoá lựa chọn đổi); iPhone 16 (tắt tiếng SK-113) chơi trọn **một bài** của lô; **đo fit mọi đoạn bật VI** của 7 bài (35 đoạn; thẻ không tràn hàng nút). Swap < 0,5 GB lúc tới lượt thì ghi nợ "chưa chạy simulator" vào ticket và `cho-duy.md`, commit phần nội dung khi tester đạt phần không cần simulator.
-- [ ] `[CẦN KIỂM]` mới liệt kê ở Thảo luận, pm cộng vào `docs/cho-duy.md` mục 9.
-- [ ] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-151`, dòng cuối `Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>`.
+- [x] `[CẦN KIỂM]` mới liệt kê ở Thảo luận, pm cộng vào `docs/cho-duy.md` mục 9.
+- [x] Commit một lần bằng `git commit -- <đường dẫn>`, message có `SK-151`, dòng cuối `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` (đổi từ Fable 5.2 theo phiên chính 09/12). (`3c5f095`, 133 file.)
 
 ## Phụ thuộc
 - SK-150 (máy đếm) trước pha A của dev; dev đo "số trước" trên bản chép HEAD bằng bản máy mới. SK-152 song song (một lần build, một lượt simulator chung).

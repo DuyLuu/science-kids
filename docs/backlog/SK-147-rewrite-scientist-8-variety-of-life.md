@@ -95,9 +95,9 @@ Bé Scientist (lớp 4–5) tự đọc 8 bài *Đa dạng sự sống* là hi�
 
 ## Nợ nhẹ sửa sau khi đóng (lượt 09/12 lô 7, pm)
 Chỉ sửa khi làm được **bằng chữ** (không ảnh mới, không đổi Chơi); không được thì để nợ. Commit **riêng** mã SK-147 (không gộp SK-151), vì nợ thuộc ticket này và file khác hẳn lô 7; TTS và build đi chung pipeline lô 7.
-- [ ] `03` w2 `feedback_false` "like a whale" và `05` w1 hint "biggest whale": Khởi động phải dùng điều **bài được trỏ** (`recall_from`) đã nói (K10). Bài được trỏ không nói cá voi thì đổi chữ sang vật bài đó nói; nói rồi thì ghi `> dựa trên <bài> đoạn <n>`.
-- [ ] `03` q4 lựa chọn nhiễu "sên": lựa chọn sai phải là ý sai bé nghĩ thật hoặc ý của bài đặt sai chỗ (K11). Sửa bằng chữ nếu được (đổi nhãn sang con vật đoạn đã nói **mà ảnh hiện có vẫn đúng**, hoặc thêm một ví dụ vào đoạn liên quan trong trần ký tự ≤ 235 và K15); đổi lựa chọn → tăng `version` q4 chỉ khi chưa HEAD + 1 (q4 đã tăng ở lô 6 thì giữ). Cần ảnh mới thì để nợ.
-- [ ] dev `validate` + `--key-points` + `terms` chủ đề + ký tự đoạn đổi; TTS chuỗi đổi; tester kiểm trong lượt nghiệm thu lô 7; commit `git commit -- <đường dẫn>` message `SK-147: …`, dòng cuối `Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>`.
+- [x] `03` w2 `feedback_false` "like a whale" và `05` w1 hint "biggest whale": Khởi động phải dùng điều **bài được trỏ** (`recall_from`) đã nói (K10). Bài được trỏ không nói cá voi thì đổi chữ sang vật bài đó nói; nói rồi thì ghi `> dựa trên <bài> đoạn <n>`. (tester 09/12 đạt.)
+- [x] `03` q4 lựa chọn nhiễu "sên" (sửa thành "sên trần" có trong đoạn 4, ảnh giữ; tester vòng 2 + nghiệm thu đạt): lựa chọn sai phải là ý sai bé nghĩ thật hoặc ý của bài đặt sai chỗ (K11). Sửa bằng chữ nếu được (đổi nhãn sang con vật đoạn đã nói **mà ảnh hiện có vẫn đúng**, hoặc thêm một ví dụ vào đoạn liên quan trong trần ký tự ≤ 235 và K15); đổi lựa chọn → tăng `version` q4 chỉ khi chưa HEAD + 1 (q4 đã tăng ở lô 6 thì giữ). Cần ảnh mới thì để nợ.
+- [x] dev `validate` + `--key-points` + `terms` chủ đề + ký tự đoạn đổi; TTS chuỗi đổi; tester kiểm trong lượt nghiệm thu lô 7; commit `git commit -- <đường dẫn>` message `SK-147: …`, dòng cuối `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` (đổi theo phiên chính 09/12). (dev A3: EN 2 / VI 4 clip mới, 0 cờ; `da-dang-su-song` `e105dcb97e49` → `d6f1a0ed61b1`; commit `fd89440`. Còn nợ cũ: bài 05 K14 máy 5 sau SK-153, như HEAD.)
 
 ## Câu hỏi còn mở
 

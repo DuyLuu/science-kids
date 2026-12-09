@@ -1,6 +1,6 @@
 # SK-153 · Máy đếm K14: thứ tự học Scientist áp nhầm lên trường `order`
 
-Trạng thái: in_progress · Ngày: 2026-12-09 · Phụ trách: dev · Tester: tester
+Trạng thái: done (09/12, commit `1609111`; pm nghiệm thu) · Ngày: 2026-12-09 · Phụ trách: dev · Tester: tester
 Nguồn: SK-151 `### dev pha A (09/12)` (dev hỏi thứ tự học thật); `tools/content-cli/src/terms/group.ts:13` (`LEARNING_ORDER = { scientist: [1, 2, 3, 4, 7, 8, 5, 6, 9] }`, ghi "pm 02/12, SK-100"); `content/scientist/*/_topic.md` trường `order`; SK-100 (danh mục Scientist, thứ tự học); SK-128 (báo cáo `terms` gốc).
 
 ## Mục tiêu
@@ -24,7 +24,7 @@ Nguồn: SK-151 `### dev pha A (09/12)` (dev hỏi thứ tự học thật); `to
 - [x] Chẩn đoán xác nhận (hoặc bác) bằng ba nguồn ở điểm 1, ghi ở Thảo luận.
 - [x] Test thứ tự mới xanh; `npm test` pass (số trước → sau), `tsc` sạch.
 - [x] Bảng bài Scientist đổi K14 (trước → sau, từ) ở Thảo luận; Discoverer, Explorer 0 bài đổi; pm nhận trước khi đóng. (pm nhận 09/12, Quyết định đã ghi.)
-- [ ] Số K14 lô 7 theo thứ tự đúng ghi vào SK-151.
+- [x] Số K14 lô 7 theo thứ tự đúng ghi vào SK-151. (dev SK-153 và dev pha A2, A3 trên HEAD `1609111`: 2·4·2·3·3·4·2, 0 bài vượt trần; ngoài lô `trai-dat-dang-nong-len/03` 3 → 5 ghi nợ A5.)
 - [x] Tester review diff, chạy lại `npm test` một lần, commit một lần bằng `git commit -- <đường dẫn>` (không simulator), message có `SK-153`, dòng cuối `Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>`.
 
 ## Phụ thuộc
