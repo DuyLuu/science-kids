@@ -117,8 +117,9 @@ explanation_correct.en: Yes. Breathing air and feeding young milk make a dolphin
 explanation_correct.vi: Đúng rồi. Thở không khí và nuôi con bằng sữa cho biết cá heo là thú.
 explanation_wrong.en: It is true. A dolphin breathes air and feeds its calf milk.
 explanation_wrong.vi: Câu này đúng. Cá heo thở không khí và nuôi con bằng sữa.
-feedback_false.en: A dolphin has fins, but it breathes air, like a whale.
-feedback_false.vi: Cá heo có vây, nhưng nó thở không khí, như cá voi.
+feedback_false.en: A dolphin has fins and lives in the sea, but it breathes air. So it is a mammal.
+feedback_false.vi: Cá heo có vây và sống ở biển, nhưng nó thở không khí. Vì vậy cá heo là thú.
+> dựa trên bài `da-dang-su-song/dong-vat-co-xuong-song` đoạn 4 (K10, 09/12 nợ lô 6): bài đó không nói cá voi trong phần Đọc, chỉ nói cá heo có vây, sống ở biển, thở không khí, là thú; bỏ "like a whale". Câu một 13 từ (≤ 15), câu hai 5 từ (sửa số 09/12 vòng 2).
 > Mượn ảnh đoạn bốn bài 2 (ảnh hiện; trong lượt bài này chỉ hiện một lần). Bài 2 phải có `id` trước.
 
 ## Đọc
@@ -190,12 +191,14 @@ image.alt.vi: Xác ve sầu rỗng còn bám trên thân cây
 > [CẦN KIỂM] Chân khớp tiết lớp vỏ mới mềm bên dưới vỏ cũ, tách vỏ cũ, chui ra, hút nước hay không khí để phồng to rồi vỏ mới cứng lại trong vài giờ tới vài ngày. Nguồn (chưa mở): Encyclopaedia Britannica, "Molting"; NOAA Fisheries, "Blue crab molting". Không nói côn trùng trưởng thành thường không lột xác nữa (chi tiết thừa).
 
 #### paragraph read_p4
-text.en: Other animals have soft bodies and no jointed legs. Worms are long and soft. Snails have soft bodies and shells, but octopuses have no shell. Jellyfish are soft and see-through, with stinging arms. Starfish have five arms and spiny skin.
-text.vi: Những động vật không xương sống khác có thân mềm và không có chân có khớp. Giun dài và mềm. Ốc có thân mềm và vỏ, còn bạch tuộc không có vỏ. Sứa mềm và trong suốt, có những tua chích. Sao biển có năm cánh và da gai.
+text.en: Other animals have soft bodies and no jointed legs. Worms are long and soft. Snails have soft bodies and shells. Slugs have no shell. Jellyfish are soft and see-through, with stinging arms. Starfish have five arms and spiny skin.
+text.vi: Những động vật không xương sống khác có thân mềm và không có chân có khớp. Giun dài và mềm. Ốc có thân mềm và vỏ. Sên trần không có vỏ. Sứa mềm và trong suốt, có những tua chích. Sao biển có năm cánh và da gai.
 image.brief: [ảnh] Một con ốc sên bò trên đất ẩm có cỏ non, thấy rõ vỏ xoắn và thân mềm (Commons CC0, CC BY). Không người, không tay, không chữ. Từ khoá tìm ảnh (EN): snail with shell on damp soil
 image.alt.en: A snail with its shell on damp soil
 image.alt.vi: Con ốc sên mang vỏ trên đất ẩm
-> Câu dài nhất mười một từ (câu một). Không dùng chữ `mollusc` (Explorer đã dạy nhưng không tính "đã học" cho K14). Sứa: chữ nói đặc điểm cơ thể, không kể chuyện bị chích (`_topic.md` An toàn).
+> Nợ lô 6 (09/12, K11): "octopuses" đổi thành "slugs" để lựa chọn nhiễu `q4_slug` có trong đoạn đọc; ảnh sên trần của lựa chọn giữ nguyên (không ảnh mới). Ký tự EN khoảng 233 (cũ 237 đếm cùng cách), VI khoảng 228; số sự kiện mới không đổi (một con vật thay một con vật).
+> Vòng 4 (09/12): câu ba tách hai câu (K6, bỏ "but"): "Snails have soft bodies and shells." (sáu từ) · "Slugs have no shell." (bốn từ). Sáu câu nay chín · năm · sáu · bốn · tám · bảy từ; câu dài nhất là câu một, chín từ (dòng cũ ghi "mười một từ" là sai). EN khoảng 229, VI khoảng 210 (máy đếm lại; dev đo trước vòng 233 và 214).
+> Không dùng chữ `mollusc` (Explorer đã dạy nhưng không tính "đã học" cho K14). Sứa: chữ nói đặc điểm cơ thể, không kể chuyện bị chích (`_topic.md` An toàn).
 > [CẦN KIỂM] Thân mềm (Mollusca) gồm ốc, sên (không vỏ ngoài), trai, mực, bạch tuộc; sứa (Thích ty bào) có tế bào gai ở tua; sao biển (Da gai) phần lớn có năm cánh. Nguồn (chưa mở): Natural History Museum (London), "Molluscs"; Smithsonian Ocean, "Invertebrates".
 
 #### paragraph read_p5
@@ -468,9 +471,9 @@ image.alt.vi: Con cua có mai cứng và chân có khớp
 #### option q4_slug
 correct: false
 feedback.en: A slug is soft all over and has no jointed legs.
-feedback.vi: Con sên mềm khắp người và không có chân có khớp.
+feedback.vi: Con sên trần mềm khắp người và không có chân có khớp.
 label.en: Slug
-label.vi: Con sên
+label.vi: Con sên trần
 image.brief: [ảnh] Một con sên trần màu nâu hay cam bò trên lá ướt, không có vỏ (Commons CC0, CC BY). Không người, không tay, không chữ. Từ khoá tìm ảnh (EN): slug on wet leaf no shell
 image.alt.en: A slug with no shell on a wet leaf
 image.alt.vi: Con sên không vỏ trên lá ướt

@@ -93,6 +93,12 @@ Bé Scientist (lớp 4–5) tự đọc 8 bài *Đa dạng sự sống* là hi�
 - (pm 09/12, sau tester nghiệm thu vòng 1/3) **Lỗi chặn fit `06` đoạn 2** (EN 245 / VI 239; thẻ tràn hàng nút 3 pt khi bật VI, `testEveryParagraphWithVIFits`): content-editor rút đoạn còn EN ≤ 225, VI ≤ 220 ký tự, giữ nguyên câu đầu (ghép ý 2) và hai chữ in đậm `mould`, `decompose`; dev chạy lại validate, `--key-points`, ký tự, TTS (chỉ chuỗi đổi), build, check; tester build-for-testing + chạy lại test fit và các suite đọc gói, rồi commit SK-147. Bài học: đoạn 245 ký tự EN vẫn có thể tràn khi bản VI có chữ dài (ở lô 5 đoạn 245/244 vừa với gap 30 pt); từ lô 7 soạn ≤ 235 cho đoạn có nhiều từ VI dài. Tiêu chí "gap ≥ 0" đọc là "thẻ không tràn hàng nút, không cần cuộn" (đúng điều test kiểm). `moist`: giữ quyết định là từ thường (tính từ, không tên khái niệm; rubric mục 6 "fuel, squeeze, swell" không tính dù in đậm), K14 thật bài 02 vẫn 4.
 - (pm 09/12) **Ảnh (designer vòng 2, song song vòng 3):** `title` khớp alt mới `q3_germinate` (`07`), `arrange.background_image` (`05`); `vocab.relative` `same_as` `read_p4` (`08`); `arrange_sand` dễ đọc thành hạt đậu/sỏi → làm rõ là hạt cát (nhiều hạt nhỏ sáng màu, có thể thêm nền cát), `arrange_cow` sửa cổ khối và một sừng; ảnh q3 bài 06 (mốc trên quả cam): nếu ảnh là thức ăn trong bếp/đĩa thì thay bằng quả rụng ngoài trời hoặc nấm mốc trên gỗ/lá (CC0/PD/CC BY), không thì giữ và ghi lý do.
 
+## Nợ nhẹ sửa sau khi đóng (lượt 09/12 lô 7, pm)
+Chỉ sửa khi làm được **bằng chữ** (không ảnh mới, không đổi Chơi); không được thì để nợ. Commit **riêng** mã SK-147 (không gộp SK-151), vì nợ thuộc ticket này và file khác hẳn lô 7; TTS và build đi chung pipeline lô 7.
+- [ ] `03` w2 `feedback_false` "like a whale" và `05` w1 hint "biggest whale": Khởi động phải dùng điều **bài được trỏ** (`recall_from`) đã nói (K10). Bài được trỏ không nói cá voi thì đổi chữ sang vật bài đó nói; nói rồi thì ghi `> dựa trên <bài> đoạn <n>`.
+- [ ] `03` q4 lựa chọn nhiễu "sên": lựa chọn sai phải là ý sai bé nghĩ thật hoặc ý của bài đặt sai chỗ (K11). Sửa bằng chữ nếu được (đổi nhãn sang con vật đoạn đã nói **mà ảnh hiện có vẫn đúng**, hoặc thêm một ví dụ vào đoạn liên quan trong trần ký tự ≤ 235 và K15); đổi lựa chọn → tăng `version` q4 chỉ khi chưa HEAD + 1 (q4 đã tăng ở lô 6 thì giữ). Cần ảnh mới thì để nợ.
+- [ ] dev `validate` + `--key-points` + `terms` chủ đề + ký tự đoạn đổi; TTS chuỗi đổi; tester kiểm trong lượt nghiệm thu lô 7; commit `git commit -- <đường dẫn>` message `SK-147: …`, dòng cuối `Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>`.
+
 ## Câu hỏi còn mở
 
 ## Thảo luận
@@ -887,3 +893,50 @@ Chạy lại pipeline cho `read_p2` bài 06 (content-editor vòng 5). Script/log
   - `SK107ScientistTopic6UITests/testEveryParagraphWithVIFits`: passed (280,7 s); 40 đoạn, 0 dòng `DOES NOT FIT`; min gap 30,3 pt (bài 01 đoạn 1, 5; bài 02 đoạn 5; bài 03 đoạn 2; bài 07 đoạn 1, 2, 5); **bài 06 đoạn 2: EN 222 / VI 215, gap 58,0 pt** (vòng 1: 14,7 pt, tràn).
   - `ContentPackTests` 16 test passed; `KeyPointPicturesTests` 2 test passed; `BundledContentTests` 11 test passed.
 - Log: `apps/ios/build/sk147-r2-build.log`, `apps/ios/build/sk147-r2-test.log`, `apps/ios/build/sk147-r2.xcresult`.
+
+### content-editor 09/12 (nợ lô 6, nháp AI)
+
+Ba việc, chỉ bằng chữ; không ảnh mới, không đổi Chơi, không đổi `id:`. Số là đếm tay (không có Bash); dev/tester đếm lại.
+
+1. **`03` w2 `feedback_false`** (`03-dong-vat-khong-xuong-song.md` dòng 120–121). Bài được trỏ `da-dang-su-song/dong-vat-co-xuong-song` không nói cá voi trong phần Đọc (đoạn 4 chỉ nói cá heo có vây, sống ở biển, thở không khí, là thú) nên đổi chữ sang cá heo.
+   - EN cũ "A dolphin has fins, but it breathes air, like a whale." → mới "A dolphin has fins and lives in the sea, but it breathes air. So it is a mammal." (12 + 5 từ).
+   - VI cũ "Cá heo có vây, nhưng nó thở không khí, như cá voi." → mới "Cá heo có vây và sống ở biển, nhưng nó thở không khí. Vì vậy cá heo là thú."
+   - Thêm dòng `> dựa trên … đoạn 4`. `version` w2 giữ 1 (cùng nghĩa, chỉ đổi chữ).
+2. **`05` w1 hint** "biggest whale": bài được trỏ `dai-duong/sinh-vat-phu-du` có đúng câu "Many sea animals eat plankton, even the biggest whale." (ý chính 3, ô Học 3, câu q6). Không đổi chữ; chỉ thêm dòng `> dựa trên bài dai-duong/sinh-vat-phu-du ô Học 3` (`05-vi-sinh-vat.md` sau dòng 65). `version` giữ.
+3. **`03` q4 lựa chọn nhiễu "sên"**: ảnh `q4_slug` là sên trần không vỏ nên không đổi nhãn sang con vật khác được; thêm ví dụ vào đoạn thì đoạn bốn vượt trần. Chọn cách thứ ba: trong đoạn bốn (`read_p4`, dòng 193–194) thay "octopuses" bằng "slugs" (octopus chỉ xuất hiện ở đoạn này, không câu nào hỏi tới).
+   - EN cũ "Snails have soft bodies and shells, but octopuses have no shell." → mới "…but slugs have no shell."
+   - VI cũ "Ốc có thân mềm và vỏ, còn bạch tuộc không có vỏ." → mới "Ốc có thân mềm và vỏ, còn sên không có vỏ."
+   - Ký tự đoạn bốn: EN khoảng 237 → **233**; VI khoảng 234 → **228** (cả hai ≤ 235; ghi chú cũ ghi EN 242 theo cách đếm khác, dev đếm lại bằng máy). K15: vẫn 4 con vật, không thêm sự kiện mới. Câu dài nhất vẫn 11 từ.
+   - Ảnh đoạn bốn (ốc sên có vỏ) và ảnh `q4_slug` giữ nguyên. `q4` giữ `version: 2` (đã tăng ở lô 6; lựa chọn q4 không đổi, chữ đoạn đổi). `read` giữ `version: 1`.
+   - Dòng `> Ghi chú` cũ ở `03` đoạn bốn đã thêm một dòng "Nợ lô 6". Còn chữ "bạch tuộc"/"octopus" ở ghi chú nội bộ (dòng 23, 128, 199) là ghi chú soạn, không phải chữ bé đọc; không sửa.
+
+**Nợ còn lại:** không. **Chuỗi cần TTS lại:** `03` w2 `feedback_false` (EN + VI); `03` đoạn `read_p4` (EN + VI). `05` w1 không đổi chữ. Dev chạy lại `validate --key-points`, `terms` chủ đề (K14 `03` giữ 4; không từ mới) và đếm ký tự đoạn `03` p4.
+
+### tester 09/12 (nợ lô 6)
+
+Kiểm ba sửa của content-editor (lượt "nợ lô 6") bằng `git diff` hai file và đọc bài được trỏ; chạy `content-cli validate --key-points` và `terms` chủ đề (chỉ đọc), không `tts`/`build`/simulator, không sửa `content/`.
+
+**Kết luận: đạt cả ba; không tạo lỗi K mới.** `validate` chủ đề: 0 lỗi, 14 cảnh báo (cùng loại với trước: `md_needs_check`, `rubric_term_ceiling` 01 · 05 · 08, `rubric_lead_sentence` 04 · 06; không cảnh báo mới ở `03`, `05`, không `read_paragraph_chars`, không `age_words_en`); `--key-points` không `key_point_picture`; `terms`: `03` K14 máy 4 (trần 4, `slugs` chỉ vào "từ lạ khác", không tính), `05` giữ 5 như trước lượt này (không do sửa).
+
+1. **`03` w2 `feedback_false` (`03-dong-vat-khong-xuong-song.md:120–121`): đạt.** Bài được trỏ `02-dong-vat-co-xuong-song.md` `read_p4` (dòng 186) có đúng chuỗi "It has fins and lives in the sea. But it breathes air… So a dolphin is a mammal." nên "fins", "lives in the sea", "breathes air", "mammal" đều là điều bài đó đã nói; "whale" đã bỏ; có "So" (K13); khớp ảnh w2 (cá heo thở qua lỗ thở). VI cùng ý ("Vì vậy cá heo là thú"). Dòng `> dựa trên … đoạn 4` có. Nhẹ: dòng `>` ghi "Câu một 12 từ" nhưng đếm được **13** từ ("A dolphin has fins and lives in the sea, but it breathes air."); không cảnh báo máy, nên chỉ sửa số ghi hoặc tách thành hai câu.
+2. **`03` `read_p4` "slugs" thay "octopuses" (dòng 194–195): đạt.** EN 233 / VI 209 ký tự (đếm lại bằng script, bỏ `**`; ≤ 245, máy không báo); câu dài nhất 11 từ; vẫn 4 con vật (giun, ốc, sứa, sao biển) nên K15 giữ; ý nhóm thân mềm không mất (ốc có vỏ, sên không vỏ vẫn là hai thân mềm); ảnh đoạn (ốc sên có vỏ, `alt` "A snail with its shell") khớp câu "Snails have soft bodies and shells"; lựa chọn nhiễu `q4_slug` ("Slug", ảnh sên trần, dòng 470–478) nay có chỗ dựa trong đoạn đọc, K10 và K11 đạt. `version` đúng: `read` 1, w2 1, `q4` 2, không đổi so HEAD (chỉ đổi chữ ví dụ, không đổi đáp án/lựa chọn; pm xác nhận nếu muốn tăng `read`). Góp ý nhẹ VI: "sên" đứng một mình (dòng 195) dễ bị đọc là "ốc sên" (chính alt ảnh đoạn dòng 198 gọi con ốc là "ốc sên"), trái với "không có vỏ"; nên "sên trần" ở đoạn và ở `q4_slug` (dòng 475).
+3. **`05` w1 hint "biggest whale" (dòng 65–66): đạt.** `dai-duong/08-sinh-vat-phu-du.md` ô Food for many (`:233`) và ý chính ba (`:32`) có đúng "Many sea animals eat plankton, even the biggest whale."; dòng `> dựa trên` có. Nhẹ: dòng ghi "ô Học 3" nhưng ô đó là ô thứ **5** của bài (nhãn Food for many; "3" là số của ý chính); sửa thành "ô Food for many". Hint không lộ đáp án (Đúng của câu "tí hon trôi theo nước biển").
+
+**Chuỗi cần TTS lại (xác nhận):** `03` w2 `feedback_false` EN + VI; `03` `read_p4` EN + VI. `05` w1 không đổi chữ, không TTS.
+
+### content-editor 09/12 (nợ lô 6, vòng 2, nháp AI)
+Không chạy lệnh (không có Bash). Không commit. Sửa ba chỗ nhẹ tester nêu:
+- `03-dong-vat-khong-xuong-song.md` `read_p4` VI (dòng 195): "còn sên không có vỏ" → "còn sên trần không có vỏ" (VI khoảng 214 ký tự, ≤ 235). EN giữ.
+- `03` `q4_slug` `label.vi` (dòng 475): "Con sên" → "Con sên trần".
+- `03` dòng `>` w2 (dòng 122): số từ câu một sửa 12 → 13 (≤ 15 Scientist), câu hai 5.
+- `05-vi-sinh-vat.md` dòng `>` w1 (dòng 66): "ô Học 3" → "ô Food for many".
+`version`: không đổi (chữ cùng nghĩa). **Cần TTS lại:** `03` `read_p4` VI; `03` `q4_slug` `label.vi` VI. Không chuỗi EN nào đổi.
+
+### content-editor vòng 4 (09/12, nháp AI) — trả lời hai nhẹ của mục tester dưới
+Đã làm ở `da-dang-su-song/03-dong-vat-khong-xuong-song.md`: `q4_slug` `feedback.vi` "Con sên trần mềm khắp người…"; đoạn 4 tách câu "but" thành "Snails have soft bodies and shells. Slugs have no shell." (EN khoảng 229, VI khoảng 210) và sửa dòng `>` (câu dài nhất là câu một, chín từ). `version` không đổi. Cần TTS lại `read_p4` (EN + VI) và `q4_slug` feedback VI. Chi tiết ở SK-151 Thảo luận `### content-editor vòng 4`.
+
+### tester 09/12 (nợ lô 6, đọc lại sau vòng 2)
+(tester 09/12, chỉ đọc) **Đạt.** `da-dang-su-song/03`: VI "sên trần" đã sửa ở `read_p4` (`03:195`) và `q4_slug` `label.vi` (`03:475`); dòng `>` w2 (`03:122`) "Câu một 13 từ, câu hai 5 từ" đúng với `feedback_false` mới (13 và 5 từ); w2 `feedback_false` không còn "like a whale", có "So it is a mammal" (K10, K13 đạt). `05`: dòng `>` w1 (`05:66`) nay "ô Food for many", khớp bài `dai-duong/sinh-vat-phu-du`. Nhẹ, cho vòng 4 nếu tiện (không chặn): (1) `03:473` `q4_slug` `feedback.vi` "Con sên mềm khắp người…" còn "sên" trong khi nhãn là "Con sên trần" (dễ nghe thành ốc sên; đổi "Con sên trần mềm khắp người…"); (2) dòng `>` `03:200` "Câu dài nhất mười một từ (câu một)": câu 11 từ là câu ba ("Snails have soft bodies and shells, but slugs have no shell"; câu một 9 từ), và câu đó hai mệnh đề nối "but" (K6, ghi lý do giữ hoặc tách).
+
+### tester nghiệm thu nợ nhẹ lô 6 (09/12)
+(tester 09/12.) Đã đọc `git diff` `da-dang-su-song/03`, `05`: sên trần (`read_p4` tách "Snails have soft bodies and shells. Slugs have no shell.", `q4_slug` label/feedback VI "sên trần"), w2 `feedback_false` "dolphin" thay "whale", dòng `>` w1 "ô Food for many". `validate` chủ đề 0 lỗi, 14 cảnh báo (như trước, không mới ở 03, 05); `terms`: 03 = 4, 05 = 5 (đã có từ trước, 01 = 6 và 08 = 5 cũng cũ; nợ, không do lượt này). Gói `8016008f0063` chạy `BundledContentTests`, `ContentPackTests` ✔ trong lượt simulator lô 7. **Đạt.**

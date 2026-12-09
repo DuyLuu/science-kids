@@ -63,6 +63,7 @@ explanation_wrong.en: It is true. The sea carries tiny living things along.
 explanation_wrong.vi: Câu này đúng. Biển cuốn theo những sinh vật tí hon.
 feedback_false.en: Tiny things feed, grow and multiply. They are alive, just very small.
 feedback_false.vi: Sinh vật tí hon ăn, lớn lên và sinh sôi. Chúng đang sống, chỉ là rất nhỏ.
+> dựa trên bài `dai-duong/sinh-vat-phu-du` ô Food for many "Many sea animals eat plankton, even the biggest whale." (K10, 09/12 nợ lô 6): hint "the biggest whale" lấy đúng chữ ô đó; giữ nguyên.
 > Câu chép đúng ý chính một của bài Discoverer (EN thay "with the sea" giữ nguyên). Hình mượn ô Học bài đó (khác chủ đề, một chỗ ở bài này); alt chép nguyên.
 
 ### w2
