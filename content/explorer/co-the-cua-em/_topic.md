@@ -142,6 +142,17 @@ capstone: true
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (máy không đọc mục này). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
 > **Người viết bài 1 đến 6:** những gì ghi ở đây là chung, không tự đổi: tên gọi, slug và tên file, key ô Học và key hình gốc, dạng câu, DOK, đáp án và các lựa chọn (key, nhãn, hình) của từng câu, nhóm và món phần Chơi, màu, thẻ thưởng, từ vựng. Chữ câu hỏi EN và VI, câu chính ô Học, ý chính, mục tiêu trong các bảng là **bản chốt**; chỉ sửa khi `validate` báo hoặc khi viết thấy sai, và khi sửa thì ghi một dòng `>` trong bài và báo phiên chính để sửa file này. `hint`, `feedback`, giải thích, ví dụ ô Học (ngoài các ví dụ ghi "bắt buộc"), câu ví dụ của từ, lời nhắn phần Chơi chưa ghi sẵn, `brief` và `alt` của hình mới là phần người viết tự soạn theo luật, theo các bảng dưới.
 
+### Cập nhật SK-162 (content-editor V2, 10/12/2026)
+
+> **Các bảng dưới đây (nháp 17/11 và SK-070/071) có chỗ đã cũ; bài trong thư mục là bản đúng.** Chỗ đổi ở lô soi Explorer #6 (nháp AI, chưa duyệt):
+> - **Bài 3 (`bo-phan-ben-trong-co-the`):** pm nhận K14 = 3 (heart, lungs, brain) ở mức bài theo (c), 5 điều kiện (ngoại lệ chủ đề cơ thể người, không là tiền lệ cho bài khác). Ô Heart dùng hình **mới `explore_heart`** (không còn `blood`; thân người không mặt, quả tim tô đỏ); `blood` chỉ còn ở câu chính ô Heart và giải thích q3. Bỏ "skull" (ô Brain `fact` "Touch your head. Your brain is inside."; q6 `feedback_true` "inside your head"). Ô Stomach `fact` "Food goes from your mouth to it.". Ý chính 1–3 đổi (một tên mỗi ý). Các dòng bảng 259, 264, 372–375, 492, 501, 583, 868 cũ.
+> - **Bài 2:** q2 (bump 1 → 2) hỏi ngón cái chạm từng ngón tay (hết hỏi mắt, tai trên đầu); q5 (bump 1 → 2) lựa chọn `q5_foot` thay `q5_eye`; `fact` ô Hands "each finger" (bỏ fingertips), ô Legs "Your feet carry you all day." (bỏ bone).
+> - **Bài 4:** `fact` ô Taste "Your tongue helps you eat and talk." (lời dặn người lớn chỉ còn ở `examples` ô đó và ô "Ask first" bài 6: **lệch Luật 5, Quyết định 22, chờ pm**); "cheeks" → "face" ở q6.
+> - **Bài 5 (G1: không giao thông):** ô See `fact` "Eyes tell you when a mango is ripe."; q3 (bump 1 → 2) hỏi xoài chín (`q3_green` xoài xanh · `q3_ripe` xoài vàng), bỏ đèn xanh, đèn đỏ khỏi Quiz; ô Smell `fact` "A burning smell is a warning.", ô Hear `fact` "A siren is a loud warning sound."; Ý chính 2 "Your senses can warn us."; thẻ Nose "many smells" (bỏ "thousands"). **Còn giữ:** ô Keep safe, Chơi (giỏ Danger/Safe, thẻ đèn đỏ), q4–q6, ý chính 3 (SK-049, PM chốt 26/11): pm cân nhắc có bỏ nốt theo G1 không. Dòng bảng 282, 394, 456, 608, 636, 719, 811 cũ.
+> - **Bài 6:** Ý chính 1 "Your tongue tastes sweet and sour." (một tên, bỏ liệt kê ba vị).
+> - **Bài 1:** `fact` ô Groups "Only birds have feathers today." (bỏ chữ `feature`); hint, giải thích q2, q4, q5 đổi chữ.
+> - **Chữ thường Explorer (phiên chính 10/12):** sour, salty, bitter, prickly, clothes, tummy.
+
 ### Nguồn
 
 - **Sườn Oak:** `docs/oak/human-body-parts.md` (Science KS1 Year 1, unit 3 *Human body parts*, đọc 17/11). Sáu bài app = sáu lesson Oak, đúng thứ tự, không gộp, không bỏ; `oak_unit_ref: human-body-parts`; `oak_lessons` trong `content/syllabus.json` đã đúng slug từng lesson. Chỉ lấy mục tiêu, ý chính, từ khoá, misconception; không chép câu, hình, ví dụ, câu quiz của Oak; không nhắc tên Oak trong chữ cho bé.

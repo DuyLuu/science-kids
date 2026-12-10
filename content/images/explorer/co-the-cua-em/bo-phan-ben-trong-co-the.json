@@ -34,11 +34,11 @@
     },
     "learn.explore.explore_heart": {
       "own": {
-        "file": "content/images/own/ho-hap/blood-vessels.jpg",
+        "file": "content/images/own/co-the-cua-em/body-heart.jpg",
         "method": "drawn"
       },
-      "title": "A body drawing with blood paths to the arms and legs",
-      "note": "Chép mục gốc discoverer/ho-hap/tho-khi-chay-nhay vocab.blood (same_as không trỏ sang nhóm tuổi khác hoặc khung khác)"
+      "title": "A body drawing with the heart coloured red",
+      "note": "Designer (agent) 10/12 (SK-162) vẽ giấy cắt SVG style E, xuất JPEG 1024×768 (nguồn design/illustrations/explorer-e1/co-the-cua-em.mjs, SVG ở explorer-e1/svg/co-the-cua-em.explore_heart.svg); cùng khuôn explore_food (thân trên nhìn thẳng, không mặt, phổi nhạt, một bộ phận tô đậm): tim đỏ son ở giữa ngực, hơi lệch bên trái của bé, giữa hai lá phổi; không đường máu, không viền, không chữ. Thay bản chép `blood` của Hô hấp (không đổi khoá gốc ở ho-hap)."
     },
     "learn.explore.explore_breathe": {
       "own": {

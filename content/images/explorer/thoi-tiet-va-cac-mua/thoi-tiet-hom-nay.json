@@ -363,20 +363,8 @@
       "note": "SK-050 (designer 17/11): cùng ảnh `explore_rainy`, crop 17:10."
     },
     "q4.q4_sunny": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:The_sun_shines_back_from_the_blue_skies.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_sun_shines_back_from_the_blue_skies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "The sun shines back from the blue skies",
-      "author": "Philsacor",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0,
-        "width": 1,
-        "height": 0.4412
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `explore_sunny`, crop 17:10."
+      "same_as": "learn.explore.explore_dry_season",
+      "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
     },
     "q5": {
       "source": "Wikimedia Commons",

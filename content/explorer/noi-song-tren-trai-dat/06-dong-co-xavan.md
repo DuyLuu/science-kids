@@ -19,7 +19,7 @@ vi: Đồng cỏ xavan
 ## Mục tiêu
 en: I can say what a savanna is like.
 vi: Em nói được đồng cỏ xavan như thế nào.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 đến 5 (câu w1 trỏ bài 5).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Lô E2 (SK-162), dựng lại 10/12/2026: bỏ thuật ngữ `herd` (đổi "group"), bỏ thẻ voi khỏi Chơi (voi ăn cả lá lẫn cỏ), `fact` ô Dry season và Giraffe viết lại cho câu Quiz. Ticket gốc SK-048.
 > Không có lesson Oak KS1 nào cho xavan (`_topic.md` mục Nguồn). Ý chính, loài, ảnh theo `docs/explorer-habitats-proposal.md` mục 4 bài 6 và mục 7: bỏ cặp ảnh mùa mưa, mùa khô và ảnh vũng nước; không câu hỏi nào dựa vào ảnh mùa.
 > Bài core: nơi nóng, khô theo mùa, đứng giữa rừng mưa (bài 3) và sa mạc (bài 7). Sửa `lions_live_in_jungle` ở `fact` ô Học "Savanna" (từ SK-070, 25/11; trước là ví dụ ba, nay app không đọc `examples`), nhóm "Eats meat" ở phần Chơi, giải thích đúng câu q5 và câu q6 (gắn key).
 
@@ -28,8 +28,9 @@ vi: Em nói được đồng cỏ xavan như thế nào.
 1.vi: Đồng cỏ xavan nóng và có cỏ cao.
 2.en: It has a rainy and a dry season.
 2.vi: Ở đó có mùa mưa và mùa khô.
-3.en: Big herds walk far to find water.
+3.en: Big groups walk far to find water.
 3.vi: Những đàn thú lớn đi rất xa để tìm nước.
+> K1–K16 (SK-162, 10/12): K1 ô đầu cảnh cỏ cao, cây thưa, K3 nói dấu hiệu ngay trong câu chính; K2 mỗi ô một ý; K4 không có ý bé không thấy; K5 mạch kể nơi, mùa, đàn đi xa, ô cuối ăn lá; K6 câu ≤ 8 từ; K8, K9 ý chính ghép câu chính ô; K10 mọi câu có dòng dựa trên; K11 không phủ định; K12 hint không "?"; K13 một lý do; K14 = 2 (savanna, dry season; `herd` đổi "group"); K15 `fact` một ý; K16 không số. Bỏ `herd`, bỏ thẻ voi.
 > Lệch `_topic.md`: ý một bản VI ở `_topic.md` là "Đồng cỏ xavan nóng, cỏ cao, ít cây.", nói thêm "ít cây" mà bản EN không có (Lỗi hay gặp số bảy). Bản EN thêm "and few trees" thì thành mười từ, nên giữ EN và bỏ "ít cây" ở VI. Ý "ít cây" dạy ở câu chính ô "Savanna" (cũng là chữ câu q2). Đề nghị phiên chính sửa dòng ý chính bài 6 ở `_topic.md`.
 > Từ cụ thể tới trừu tượng: cảnh nhìn thấy (cỏ cao, nóng), rồi thay đổi theo mùa (mùa mưa, mùa khô, chỉ giới thiệu; mùa dạy ở chủ đề Explorer số năm *Thời tiết và các mùa*, đứng ngay sau), rồi điều con vật làm vì nơi đó khô (đàn thú đi xa tìm nước).
 > [CẦN KIỂM] Xavan châu Phi có mùa mưa và mùa khô; đàn linh dương đầu bò, ngựa vằn đi theo mưa để tìm cỏ và nước.
@@ -61,6 +62,7 @@ feedback_true.en: The deep sea is cold and dark.
 feedback_true.vi: Biển sâu mới lạnh và tối.
 > Câu nói đặc điểm của biển sâu gán cho rạn san hô (đúng ý `sea_same_everywhere` của bài 5). Ảnh rạn san hô nhiều màu, nước trong là bằng chứng cho phía đúng, không đẩy bé về phía sai. Gợi ý trỏ tới màu sắc nhìn thấy trong ảnh.
 > `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng" ở Tổng kết), dùng lại đúng chữ "warm and full of fish" bé đã nghe ở bài 5.
+> ôn bài bien-va-dai-duong, ô Coral reef (câu chính "Coral reefs are warm and full of fish.")
 
 ### w2
 id: 19a25e55-8851-47df-a112-be93898e89b8
@@ -85,9 +87,11 @@ feedback_true.en: A crocodile catches fish in the river.
 feedback_true.vi: Cá sấu bắt cá dưới sông.
 > Câu mới, không chép câu cũ của bài đó. Ôn ba nhóm "ăn thực vật, ăn thịt" của *Gọi tên và nhóm động vật* bài sáu (trước là ví dụ "a crocodile eats fish"; từ SK-070 lô 1, 25/11, là `fact` ô "Meat-eaters" "Crocodiles and egrets both like to eat fish."), để bé vào phần Chơi hôm nay với ý "con vật ăn gì". Gợi ý trỏ tới cái hàm dài, khoẻ nhìn thấy trong ảnh (dấu hiệu con vật bắt mồi), không nói thẳng "ăn thịt".
 > "Bắt", không "giết" (mục An toàn).
+> ôn bài con-vat-an-gi, ô Meat-eaters (`fact` "Crocodiles and egrets both like to eat fish.")
 > Sửa 16/11 theo ảnh mới (designer đổi ảnh cá sấu cả chủ đề sang `tray_croc` bài 1, cá sấu Xiêm non miệng khép, không thấy răng): `hint` cũ "Look at the crocodile's sharp teeth." · "Em nhìn hàm răng nhọn của cá sấu nhé." bảo bé nhìn thứ không có trong ảnh. Câu mới trỏ tới cái hàm dài vẫn thấy rõ; không lặp ý `feedback_true` (bắt cá dưới sông).
 
 ## Học
+> Câu hỏi trục: What is a savanna like? · Đồng cỏ xavan như thế nào?
 
 > Bốn ô, từ cảnh tới con vật: nơi sống (cỏ cao, ít cây, nóng), mùa khô (một ô nói cả hai mùa bằng lời, chỉ có ảnh mùa khô), đàn thú đi xa tìm nước, hươu cao cổ (con vật ăn lá cây cao, chuẩn bị câu q4).
 > Ô "Savanna" mang ý sửa misconception: `fact` "Lions here sleep most of the day." (từ SK-070; trước là ví dụ ba "lions rest in the tall grass", nay app không đọc). Ảnh ô này không có sư tử (cảnh trống, là đáp án câu q5).
@@ -110,6 +114,7 @@ sentence.en: A savanna has tall grass and few trees.
 sentence.vi: Đồng cỏ xavan có cỏ cao và ít cây.
 fact.en: Lions here sleep most of the day.
 fact.vi: Sư tử ở đây ngủ gần như cả ngày.
+> K1, K3: `explore_savanna` cho thấy cỏ cao và cây thưa; câu chính nói đúng hai dấu hiệu đó, tên `savanna` đã ở nhãn ô cùng hình.
 > Đã kiểm SK-111 (San Diego Zoo Wildlife Alliance; dòng ghi lại lời trang) Sư tử châu Phi sống ở xavan, đồng cỏ; phần lớn thời gian trong ngày là ngủ, nằm nghỉ. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Lion", https://animals.sandiegozoo.org/animals/lion (trang nói sư tử dành phần lớn đời mình để ngủ và nằm nghỉ, tổng cộng tới khoảng hai mươi mốt giờ mỗi ngày; sống ở rừng thưa, đồng cỏ rậm).
 > `fact` giữ ý "sư tử ở đồng cỏ" của ví dụ ba ("lions rest in the tall grass") cho câu q6 (`lions_live_in_jungle`) và giải thích câu q5 (SK-070 B4): chữ "here" · "ở đây" là đồng cỏ xavan của ô. Ảnh ô này không có sư tử; câu nói chung về sư tử ở xavan, không tả ảnh.
 > VI sửa 25/11 theo tester (Nên sửa 1): bản trước "Sư tử sống ở đây và ngủ gần như suốt ngày." có thêm "sống ở đây" mà EN không có. Nay VI cùng nội dung với EN.
@@ -134,8 +139,9 @@ label.vi: Mùa khô
 color: nau_dat
 sentence.en: In the dry season, the grass turns yellow.
 sentence.vi: Vào mùa khô, cỏ chuyển sang màu vàng.
-fact.en: Elephants dig in sand to find water.
-fact.vi: Voi biết đào cát để tìm nước.
+fact.en: Ponds dry up. Animals dig for water.
+fact.vi: Ao hồ cạn nước. Con vật phải đào đất tìm nước.
+> SK-162 (10/12): `fact` đổi để câu q4 ("Ponds dry up in the dry season") có dấu hiệu ở chữ bé nghe, và bỏ tên `elephant` (hình ô là cỏ vàng, không có voi). Ô 8 + 7 = 15 từ. Ý "voi đào giếng ở lòng sông cạn" đã kiểm SK-111 ở dòng trên vẫn đúng với câu chung "con vật đào tìm nước".
 > Đã kiểm SK-111 (National Geographic, ElephantVoices; dòng ghi lại lời trang) Mùa khô, voi châu Phi đào lòng sông cạn đầy cát để lấy nước ngầm. Nguồn (đã mở 25/11): National Geographic, "African savanna elephant", https://www.nationalgeographic.com/animals/mammals/facts/african-savanna-elephant (trang nói mùa khô voi đào đất để lộ mạch nước ngầm) và ElephantVoices, "Dig water", https://www.elephantvoices.org/the-elephant-ethogram/dig-water (trang nói voi đào giếng để lấy nước dưới mặt lòng sông đầy cát).
 > Ảnh cỏ vàng không có voi, không có lòng sông; câu nói một việc voi làm được trong mùa khô, không tả ảnh. Voi bé gặp ở kệ Chơi và câu q4.
 image.brief: [ảnh] Đồng cỏ xavan châu Phi vào mùa khô: thảm cỏ khô màu vàng, cao, phủ kín phần gần, vài cây thưa ở xa, trời nắng; ảnh ngang chụp rộng; không có con vật, không có người, xe, khói, lửa, đất cháy đen hay chữ. Khác hẳn ảnh ô Đồng cỏ xavan: không cùng ảnh, không cùng góc. Không cần ảnh cặp mùa mưa (proposal mục 7 đã bỏ). Từ khoá tìm ảnh (EN): savanna dry season; dry grass savanna; dry savanna grassland
@@ -152,11 +158,11 @@ examples.3.vi: vào mùa mưa, cỏ lại xanh tươi
 > [CẦN KIỂM] Mùa khô ở xavan: cỏ khô vàng, các vũng nước cạn dần; mùa mưa cỏ mọc xanh lại.
 
 #### group explore_herd
-label.en: Herd
-label.vi: Đàn thú
+label.en: Big group
+label.vi: Đàn lớn
 color: cham
-sentence.en: Big herds walk far to find water.
-sentence.vi: Những đàn thú lớn đi rất xa để tìm nước.
+sentence.en: Wildebeest walk far to find water.
+sentence.vi: Linh dương đầu bò đi rất xa để tìm nước.
 fact.en: They follow the rain to find green grass.
 fact.vi: Cả đàn đi theo những cơn mưa để tìm cỏ xanh.
 > Đã kiểm SK-111 (NASA Earth Observatory; dòng ghi lại lời trang) Đàn linh dương đầu bò đi theo mưa tới nơi cỏ mới mọc xanh. Nguồn (đã mở 25/11): NASA Earth Observatory, "Circling the Serengeti", https://science.nasa.gov/earth/earth-observatory/circling-the-serengeti-145568/ (trang nói đàn linh dương đầu bò đi vòng quanh đồng bằng, theo những cơn mưa và đám cỏ xanh tốt mà mưa làm mọc lên).
@@ -180,8 +186,9 @@ label.vi: Hươu cao cổ
 color: gi_dong
 sentence.en: Giraffes eat leaves from tall trees.
 sentence.vi: Hươu cao cổ ăn lá trên những cây cao.
-fact.en: A giraffe is even taller than an elephant.
-fact.vi: Hươu cao cổ còn cao hơn cả con voi.
+fact.en: A giraffe is the tallest animal on land.
+fact.vi: Hươu cao cổ là con vật cao nhất trên cạn.
+> SK-162 (10/12): `fact` đổi từ "taller than an elephant" (tên `elephant` không có hình ở ô; thẻ voi bỏ khỏi Chơi). Câu q4 cũ về chiều cao đã bỏ từ 29/11 nên không câu nào cần so với voi. Nguồn kiểm SK-111 ở dòng dưới nói thẳng "cao nhất trên cạn" (San Diego Zoo, National Geographic): hết cờ "nguồn đỡ một phần". Thẻ thưởng `giraffe_card` giữ `fact` về cái lưỡi nên không trùng.
 > [CẦN KIỂM] Hươu cao cổ trưởng thành cao hơn voi châu Phi (đo tới đỉnh đầu). Nguồn (đã mở 25/11): National Geographic, "Giraffe", https://www.nationalgeographic.com/animals/mammals/facts/giraffe (trang nói hươu cao cổ là loài thú cao nhất thế giới) và San Diego Zoo Wildlife Alliance, "Giraffe", https://animals.sandiegozoo.org/animals/giraffe (trang nói hươu cao cổ là con vật cao nhất trên cạn). **Nguồn đỡ một phần:** không trang nào nói thẳng "cao hơn voi"; câu suy ra vì voi cũng là con vật trên cạn. Người duyệt chuyên môn xem; muốn câu so sánh trực tiếp thì cần thêm nguồn. SK-111 giữ cờ: nguồn đỡ một phần (không trang nào so trực tiếp với voi).
 > `fact` mang ý của ví dụ hai, vì câu q4 (xếp ngựa vằn, voi, hươu cao cổ từ thấp tới cao) cần ý này (SK-070 B4). Từ 25/11 (tester Nên sửa 3) `fact` thẻ `giraffe_card` đổi sang ý khác (cái lưỡi), nên ô này và thẻ không còn gần trùng.
 image.brief: Dùng lại hình `tray_africa` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): savanna giraffe acacia
@@ -202,11 +209,11 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ mới
-term_keys: savanna, herd
+term_keys: savanna, dry_season
 
 ## Chơi
 
-> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ là ba nhóm `required` cũ theo thức ăn: "Eats leaves" · "Ăn lá cây" (hươu cao cổ, voi), "Eats grass" · "Ăn cỏ" (ngựa vằn, linh dương đầu bò), "Eats meat" · "Ăn thịt" (sư tử). Năm thẻ, đều là con vật xavan. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ theo thức ăn: "Eats leaves" · "Ăn lá cây" (hươu cao cổ), "Eats grass" · "Ăn cỏ" (ngựa vằn, linh dương đầu bò), "Eats meat" · "Ăn thịt" (sư tử). **Bốn thẻ** (SK-162 bỏ thẻ voi, ăn cả lá lẫn cỏ), đều là con vật xavan. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong. Các dòng ghi chú dưới có chỗ còn nhắc "hai thẻ giỏ lá" và voi: đọc theo dòng này.
 > Theo luật ticket (mỗi nhóm `required` một giỏ). Giỏ nối ý chính một (cỏ cao: thức ăn của đàn thú) và ô Học "Giraffe" (ăn lá cây cao). Sư tử ở giỏ "Eats meat" cạnh ngựa vằn, hươu cao cổ: `done` nói cả ba sống ở đồng cỏ xavan (sửa `lions_live_in_jungle`). Nhóm `limit` "Not a savanna animal" không phải ý chính của bài, nên bỏ cả ba món bẫy (trâu, con lười, gấu trắng), không thành giỏ. Ý của bẫy cũ (con vật nơi khác không sống ở xavan) vẫn ở câu q1 (lựa chọn sai chim cánh cụt hoàng đế, con lười) và q6.
 > Thứ tự giỏ: "Eats leaves" mở trước (hươu cao cổ cổ dài, dễ thấy nhất), rồi "Eats grass", "Eats meat" là giỏ cuối. Voi ăn cả lá lẫn cỏ (`[CẦN KIỂM]` dưới thẻ voi): giỏ lá mở trước nên voi vào giỏ lá trước khi giỏ cỏ mở, không có lần từ chối nào trái với ý có lý của bé.
 > Ảnh giỏ không lấy ô Học: "Savanna", "Dry season" (cỏ) đã ba chỗ; "Herd" (linh dương đầu bò) và "Giraffe" là thẻ và đã bốn, năm chỗ. Mỗi giỏ dùng ảnh một con vật khác loài thẻ, ăn đúng thứ ghi trên giỏ, bé đã gặp ở chủ đề trước: "Eats leaves" là con voọc trên cây (*Gọi tên và nhóm động vật*; `fact` "Doucs climb tall trees to eat leaves." ở *Sinh vật sống ở đâu?* bài bốn), "Eats grass" là con trâu gặm cỏ (ô Học "Plant-eaters" *Gọi tên và nhóm động vật* bài sáu), "Eats meat" là cá sấu (câu w2 hôm nay: cá sấu ăn thịt). Ba con này không sống ở xavan, nhưng ảnh giỏ chỉ là ví dụ của cách ăn, không phải thẻ.
@@ -295,19 +302,7 @@ feedback.vi: Mặt đất chỗ chúng đi phủ đầy gì nhỉ?
 > Ảnh đàn; designer làm mục cắt vuông riêng thấy rõ một vài con, để món tên "Wildebeest" (số ít) khớp hình.
 > [CẦN KIỂM] Linh dương đầu bò ăn cỏ.
 
-#### item tray_elephant
-label.en: Elephant
-label.vi: Con voi
-group: tray_leaves
-image.brief: [ảnh] Một con voi châu Phi đứng hoặc đi trên đồng cỏ xavan, nhìn thẳng, thấy cả con, rõ đôi tai rất to xoè rộng và cặp ngà; ảnh ngang có khoảng trống quanh con vật (dùng khung vuông kệ Chơi và thẻ vuông câu q4); không phải voi châu Á (tai nhỏ); không có người cưỡi, xích, hàng rào, xe, vòng cổ hay chữ. Ảnh khó (Commons khoảng hai ảnh qua luật, một CC0 ở Masai Mara, một CC BY ở Zambia): tìm thêm ở Openverse; một ảnh dùng cho cả hai chỗ. Từ khoá tìm ảnh (EN): Loxodonta africana; African elephant savanna
-image.alt.en: An African elephant
-image.alt.vi: Voi châu Phi
-feedback.en: What can its long trunk reach?
-feedback.vi: Cái vòi dài của nó với tới được đâu nhỉ?
-> Hình gốc (câu q4). Không dùng voi châu Á `explore_big_small` của *Gọi tên và nhóm động vật* (luật Explorer số bảy).
-> `brief` sửa 16/11 theo ảnh thật (designer): voi đứng nhìn thẳng, hai tai xoè, cặp ngà, nên "nhìn ngang" thành "nhìn thẳng". `alt` giữ.
-> [CẦN KIỂM] Voi châu Phi ăn nhiều lá cây, cành non (cũng ăn cỏ); xếp vào giỏ "ăn lá cây" ở Chơi (giỏ này mở trước giỏ "ăn cỏ").
-> `feedback` năm tới tám từ EN, không gọi tên giỏ (không nói "eats leaves", "eats grass", "eats meat"). Ngựa vằn, linh dương: trỏ thứ mọc dưới chân; hươu, voi: trỏ cổ dài, vòi dài với lên cao; sư tử: hỏi lại cách ăn, không nói "thịt".
+> **Thẻ voi (`tray_elephant`) bỏ khỏi Chơi (SK-162, 10/12; pm chốt (f)):** voi châu Phi ăn cả lá lẫn cỏ nên thẻ hai nghĩa. Khoá ảnh `tray_elephant` là hình gốc mà `goi-ten-va-nhom-dong-vat/02-dong-vat-co-vu` (thẻ `arrange_elephant`) mượn: giữ ảnh trong JSON, designer/dev xử lý chỗ trỏ (ghi ở Thảo luận ticket). `feedback` các thẻ còn lại không đổi.
 
 ## Quiz
 
@@ -332,6 +327,7 @@ explanation_correct.vi: Đúng rồi! Ngựa vằn ăn cỏ cao ở đó.
 explanation_wrong.en: The answer is the zebra. It eats savanna grass.
 explanation_wrong.vi: Đáp án là ngựa vằn. Ngựa vằn ăn cỏ ở đồng cỏ xavan.
 > Hai lựa chọn sai là con vật của hai nơi bé đã học trong chủ đề (Nam Cực, rừng mưa); đáp án là món bé vừa gặp ở kệ Chơi, không phải ảnh mới duy nhất.
+> dựa trên ô Savanna (cỏ cao) và thẻ Chơi: ngựa vằn ở giỏ "Eats grass", câu `done` "…live on the savanna".
 
 #### option q1_emperor
 correct: false
@@ -381,14 +377,16 @@ explanation_wrong.vi: Câu này đúng. Đồng cỏ xavan phần lớn là cỏ
 feedback_false.en: Tall grass grows almost everywhere there.
 feedback_false.vi: Ở đó, cỏ cao mọc gần như khắp nơi.
 > DOK 1: nhớ lại câu chính ô "Savanna", kèm quan sát ảnh (như câu q2 bài 1). Ảnh mùa khô chỉ làm nền; câu không hỏi về mùa. Gợi ý trỏ tới điều nhìn thấy, không trỏ tới ô Học.
+> dựa trên ô Savanna (câu chính "A savanna has tall grass and few trees.").
 
 ### q3
 id: 388b1b3f-04cb-4627-b9c3-e376abadf333
 format: true_false
 version: 1
 dok: 1
-prompt.en: Wildebeest walk far in big herds.
+prompt.en: Wildebeest walk far in big groups.
 prompt.vi: Linh dương đầu bò đi rất xa thành đàn lớn.
+> version giữ 1 (SK-162, vòng 2): chỉ đổi lời ("herd" thành "big groups"), cùng điều hỏi (đàn đi xa tìm nước), cùng đáp án Đúng.
 image.brief: Dùng lại hình `explore_herd`. Từ khoá tìm ảnh (EN): wildebeest herd
 image.alt.en: Many wildebeest together
 image.alt.vi: Rất nhiều linh dương đầu bò
@@ -399,10 +397,11 @@ explanation_correct.en: Yes! Wildebeest walk far to find water.
 explanation_correct.vi: Đúng rồi! Linh dương đầu bò đi rất xa để tìm nước.
 explanation_wrong.en: This is true. They walk far to find water.
 explanation_wrong.vi: Câu này đúng. Chúng đi rất xa để tìm nước.
-feedback_false.en: In the dry season, the herd walks far.
-feedback_false.vi: Vào mùa khô, cả đàn đi rất xa.
+feedback_false.en: In the dry season, they walk far.
+feedback_false.vi: Vào mùa khô, chúng đi rất xa.
 > SK-081 (29/11 tối, nháp AI): đổi `single_choice` (con lười, con còng, đàn linh dương) → `true_false`, cùng ý, cùng vai (Hiểu, DOK 1), để dãy sáu format khác bài 5 và bài 7 (trước bài 5, 6, 7, 8 cùng dãy SC · TF · SC · OS · SC · TF). Câu khẳng định, đáp án Đúng. Hình là ảnh đàn linh dương của ô Học "Herd" (trước là ảnh đáp án; số chỗ dùng ảnh trong bài không đổi). Ảnh đàn đông không tự nói "đi xa"; gợi ý là cách nghĩ (mùa khô). Bỏ hai lựa chọn con lười, con còng (ảnh "Dùng lại hình", không bài nào trỏ khoá của câu này). Chữ mới **cần clip**: `prompt`, `explanation_wrong`, `feedback_false` (EN, VI).
-> Chữ "walk far" dạy ở câu chính ô "Herd".
+> Chữ "walk far" dạy ở câu chính ô "Big group" (SK-162: trước là "Herd"); "big groups" thấy trong hình ô (nhiều con đi cùng nhau).
+> dựa trên ô Big group (câu chính "Wildebeest walk far to find water.", hình đàn đông).
 
 ### q4
 id: 85ea40b0-c016-4f7e-87d4-35d4f5e588ca
@@ -415,15 +414,16 @@ image.brief: Dùng lại hình `tray_zebra`. Từ khoá tìm ảnh (EN): zebra S
 image.alt.en: A zebra on the plain
 image.alt.vi: Ngựa vằn trên đồng rộng
 answer: false
-hint.en: What happens to the grass and ponds?
-hint.vi: Mùa khô, cỏ và ao hồ thế nào nhỉ?
-explanation_correct.en: In the dry season, ponds dry up. Herds walk far.
-explanation_correct.vi: Mùa khô, ao hồ cạn nước. Đàn thú phải đi thật xa.
+hint.en: Think about the yellow grass.
+hint.vi: Em nghĩ tới đám cỏ vàng nhé.
+explanation_correct.en: Ponds dry up in the dry season.
+explanation_correct.vi: Mùa khô, ao hồ cạn nước.
 explanation_wrong.en: This is false. Water is hard to find then.
 explanation_wrong.vi: Câu này sai. Mùa khô rất khó tìm nước.
-feedback_true.en: Herds walk far to find water then.
-feedback_true.vi: Lúc đó đàn thú phải đi xa để tìm nước.
+feedback_true.en: Wildebeest walk far to find water then.
+feedback_true.vi: Lúc đó linh dương đầu bò phải đi xa để tìm nước.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 6 · q4): câu cũ `order_sequence` "Order from shortest to tallest." (ngựa vằn, voi, hươu cao cổ) không gắn ý chính nào; đổi sang `true_false` về ý hai (xavan có mùa mưa và mùa khô), nối ý ba (đàn thú đi xa tìm nước), ý hai trước chưa có câu nào hỏi. Không thêm OS mới (bỏ OS cũ được, vì câu không gắn ý). Giữ ô q4, DOK 2: bé suy từ "mùa khô" ra "ít nước", không có câu Học nào nói thẳng. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!". Hình là ngựa vằn trên đồng (thẻ Chơi), không phải ảnh cỏ vàng mùa khô của ô Học (bằng chứng). Dãy bài này thành SC · TF · TF · TF · SC · TF, khác bài 5 (SC · TF · SC · OS · SC · TF) và bài 7 (SC · TF · SC · OS · SC · TF). Đổi cả câu; bỏ ba thẻ `q4_giraffe` (mục ảnh cắt vuông riêng, thành khoá lạ, designer bỏ), `q4_zebra`, `q4_elephant`. Ý "hươu cao cổ cao hơn voi" còn ở `fact` ô "Giraffe". Cờ cũ (so chiều cao ba con) hết chỗ dùng.
+> dựa trên ô Dry season (câu chính "the grass turns yellow", `fact` "Ponds dry up."). SK-162: hint đổi (bản cũ kết thúc "?"), giải thích chỉ còn một lý do ≤ 8 từ.
 
 ### q5
 id: 8031b951-ff01-49b6-b444-b23f2bfc3ab3
@@ -444,6 +444,7 @@ explanation_wrong.vi: Đáp án là đồng cỏ xavan. Ở đó cỏ mọc cao.
 > DOK 2: áp ý chính một vào ba nơi, xét cùng lúc hai điều (nóng và cỏ cao). Rừng mưa cũng nóng nhưng đầy cây cao; băng biển không nóng, không cỏ. Ba cảnh khác nhau rõ bằng mắt; hai lựa chọn sai là ô Học của bài 1 và bài 3.
 > `alt` của đáp án không có chữ "grass", "hot". Giải thích đúng nhắc lại ý sư tử ở đồng cỏ ngay trước câu q6; ở Học ý này nằm ở `fact` ô "Savanna" ("Lions here sleep most of the day.", từ SK-070; trước là ví dụ ba, nay app không đọc).
 > `hint` giữ (tester n2, 16/11): ngựa vằn không có trên màn, bé vẫn phải nhớ nơi sống của ngựa vằn rồi so với ba cảnh; câu thay "Think about where tall grass grows best." lại nhắc chữ "grass" của câu hỏi.
+> dựa trên ô Savanna (câu chính "tall grass and few trees", hình `explore_savanna`).
 
 #### option q5_savanna
 correct: true
@@ -498,6 +499,7 @@ feedback_true.vi: Rừng mưa nhiệt đới râm mát dưới tán cây dày.
 > Gợi ý là cách nghĩ (sư tử nằm phơi nắng), phản hồi nói rừng mưa râm mát dưới tán cây: hai câu không lặp ý, ghép lại thành lý do.
 > `explanation_correct` đứng một mình được, đúng chữ `correction.en` ở `_topic.md`: "Lions live in the thick rainforest." → "Lions live on the grassy savanna.".
 > [CẦN KIỂM] Sư tử châu Phi không sống trong rừng mưa nhiệt đới rậm; rừng mưa râm, tán cây dày.
+> dựa trên ô Savanna (`fact` "Lions here sleep most of the day.") và thẻ Chơi: sư tử ở xavan (`done`).
 
 ## Từ vựng
 
@@ -512,16 +514,17 @@ image.brief: Dùng lại hình `explore_savanna`. Từ khoá tìm ảnh (EN): sa
 image.alt.en: A wide plain with a few trees
 image.alt.vi: Đồng bằng rộng có vài cây
 
-### herd
-id: 377c325e-2ead-4649-b2fb-4c7f6e7f9087
-tier: core
-term.en: herd
-term.vi: đàn thú
-example.en: A herd of wildebeest walks far.
-example.vi: Một đàn linh dương đầu bò đi rất xa.
+### wildebeest
+id: 443e1e93-c899-445b-9c31-923354b43124
+tier: extra
+term.en: wildebeest
+term.vi: linh dương đầu bò
+example.en: Wildebeest walk far to find water.
+example.vi: Linh dương đầu bò đi rất xa để tìm nước.
 image.brief: Dùng lại hình `explore_herd`. Từ khoá tìm ảnh (EN): wildebeest herd
 image.alt.en: Many wildebeest together
 image.alt.vi: Rất nhiều linh dương đầu bò
+> SK-162 (10/12): thay từ `herd` (K14; bài 06 từ 3 xuống 2). Khối `herd` (id `377c325e-2ead-4649-b2fb-4c7f6e7f9087`) bỏ có lý do này; khối mới để trống `id:`.
 
 ### zebra
 id: b2c7d6f8-8dd7-4fd6-9361-da7c5deb1b1c
@@ -547,7 +550,7 @@ image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
 
 ### dry_season
 id: c1622d23-881b-43e0-b362-ce00d0cf535f
-tier: extra
+tier: core
 term.en: dry season
 term.vi: mùa khô
 example.en: Little rain falls in the dry season.
@@ -555,7 +558,7 @@ example.vi: Mùa khô trời rất ít mưa.
 image.brief: Dùng lại hình `explore_dry`. Từ khoá tìm ảnh (EN): savanna dry season
 image.alt.en: Yellow grass in the dry season
 image.alt.vi: Cỏ vàng mùa khô
-> Chỉ là từ đọc thêm, không câu hỏi nào dùng (mùa dạy ở chủ đề Explorer số năm *Thời tiết và các mùa*; bài 4 của chủ đề đó nâng `dry_season` lên `core`, cố ý trùng từ này).
+> SK-162 (10/12): nâng lên `core` (thay `herd`): câu q4 hỏi chữ này, ô Học "Dry season" dạy. Mùa dạy kỹ ở chủ đề Explorer số năm *Thời tiết và các mùa* (bài 4 cố ý trùng từ này).
 
 ## Thưởng
 
@@ -579,7 +582,7 @@ image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
 ## Ghi chú cho hoạ sĩ
 
 - **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu. Con vật hoang dã: không chuồng, hàng rào sở thú, vòng cổ, người, xe safari, khinh khí cầu, chữ. Không cảnh săn mồi, con mồi, máu, xác; sư tử nằm nghỉ, miệng khép. Không cảnh cháy cỏ, đất cháy đen.
-- **Ảnh mới (sáu):** đồng cỏ xavan có cây keo, không con vật (`explore_savanna`); xavan mùa khô cỏ vàng (`explore_dry`); đàn linh dương đầu bò (`explore_herd`); ngựa vằn (`tray_zebra`); voi châu Phi (`tray_elephant`); sư tử nằm nghỉ (`tray_lion`). Sáu ảnh đều là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key và `alt`.
+- **Ảnh mới (sáu):** đồng cỏ xavan có cây keo, không con vật (`explore_savanna`); xavan mùa khô cỏ vàng (`explore_dry`); đàn linh dương đầu bò (`explore_herd`); ngựa vằn (`tray_zebra`); voi châu Phi (`tray_elephant`, SK-162: không dùng ở bài này nữa, giữ khoá trong JSON cho `dong-vat-co-vu`); sư tử nằm nghỉ (`tray_lion`). Sáu ảnh đều là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key và `alt`.
 - **Ảnh dùng lại:**
   - trong chủ đề: `tray_emperor` bài 2 (q1); `explore_trees` bài 3 (kệ Chơi, q1, q3); `explore_vietnam` bài 3 (q5); `explore_crab` bài 4 (q3); `explore_ice` bài 1 (q5); `explore_bear` bài 1 (gấu trắng: kệ Chơi) và `tray_croc` bài 1 (cá sấu: w2), từ 16/11 thay `tray_arctic` của *Bề mặt Trái Đất* và `q1_reptiles` của *Khủng long*;
   - chủ đề khác: *Bề mặt Trái Đất* bài hai `tray_africa` (hươu cao cổ: ô Học, kệ Chơi, q4, từ, thẻ); *Hô hấp* bài một `q4` (rạn san hô: w1); *Khủng long* `w1_buffalo` (trâu: kệ Chơi); *Gọi tên và nhóm động vật* `w1` (hàng rào tre: hình câu q1, q3, q4, q5).
@@ -605,7 +608,7 @@ image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
   | `bac-cuc/tray_croc` cá sấu | w2, giỏ "Eats meat" | 2 |
   | `tray_zebra` ngựa vằn | thẻ, q1_zebra, q4_zebra, từ `zebra` | 4 (quá luật 7 từ trước, không do giỏ; SK-077) |
   | `tray_lion` sư tử | thẻ, q6 | 2 |
-  | `tray_elephant` voi | thẻ, q4_elephant | 2 |
+  | `tray_elephant` voi | (SK-162: không còn chỗ dùng trong bài này) | 0 |
   | `explore_herd` linh dương đầu bò | ô Học, thẻ, q3_herd, từ `herd` | 4 (quá luật 7 từ trước; SK-077) |
   | `be-mat-trai-dat/tray_africa` hươu cao cổ | ô Học, thẻ, q4_giraffe, từ `giraffe`, thẻ thưởng | 5 (quá luật 7 từ trước; SK-077) |
   | `rung-mua…/explore_trees` con lười | q1_sloth, q3_sloth | 2 (bỏ thẻ) |
@@ -617,5 +620,5 @@ image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: q1 đáp án ở chỗ hai, q3 chỗ ba, q5 chỗ một. Thẻ `order_sequence` trong file không theo thứ tự đúng.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Eats leaves" mở; chạm Ngựa vằn → thẻ về kệ, đọc `feedback` ("Look down. What grows by its feet?"); chạm Hươu cao cổ, Con voi → giỏ đóng, giỏ "Eats grass" mở; chạm Sư tử → thẻ về kệ, đọc `feedback` ("Does a lion nibble grass or leaves?"); chạm Ngựa vằn, Linh dương đầu bò → giỏ đóng, giỏ "Eats meat" mở; chạm Sư tử → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/bien-va-dai-duong` (bài 5, cần có id trước: chạy `ids` theo thứ tự bài), w2 → `goi-ten-va-nhom-dong-vat/con-vat-an-gi` (đã có id).
-- **Key thẻ khác key giỏ:** giỏ `tray_leaves`, `tray_grass`, `tray_meat`; thẻ `tray_zebra`, `tray_giraffe`, `tray_lion`, `tray_wildebeest`, `tray_elephant`. Bỏ `tray_buffalo`, `tray_sloth`, `tray_bear` (SK-071; đều là ảnh dùng lại, khoá gốc ở bài khác còn nguyên).
+- **Key thẻ khác key giỏ:** giỏ `tray_leaves`, `tray_grass`, `tray_meat`; thẻ `tray_zebra`, `tray_giraffe`, `tray_lion`, `tray_wildebeest` (SK-162: bỏ thẻ `tray_elephant`). Bỏ `tray_buffalo`, `tray_sloth`, `tray_bear` (SK-071; đều là ảnh dùng lại, khoá gốc ở bài khác còn nguyên).
 - **Từ EN có thể ngoài Starters/Movers:** savanna, herd, wildebeest, zebra, giraffe, coral reef, crocodile, jaws, emperor penguin, sloth, fiddler crab, rainforest, sea ice, plain, season, pools, spots, shady, grassy. Nghe thử giọng EN đọc "savanna", "wildebeest"; giọng VI đọc "xavan", "linh dương đầu bò".

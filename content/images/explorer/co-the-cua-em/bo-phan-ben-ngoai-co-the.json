@@ -188,12 +188,7 @@
       "note": "Designer (agent) 17/11: bản khung 5:2 của nao-bo-va-giac-quan/day-than-kinh-truyen-tin.q5.q5_hand.jpg (cắt bớt nền trống trên dưới, đệm nền kem hai bên, không cắt mất bộ phận); cùng hình, cùng nét."
     },
     "q2": {
-      "own": {
-        "file": "content/images/own/nao-bo-va-giac-quan/nao-dieu-khien-co-the.q1.q1_head.jpg",
-        "method": "drawn"
-      },
-      "title": "A child, the head shaded yellow",
-      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the q1.q1_head (same_as không trỏ sang nhóm tuổi khác hoặc khung khác)"
+      "same_as": "tray.tray_finger"
     },
     "q3": {
       "same_as": "w1",
@@ -256,8 +251,8 @@
       "title": "An elbow",
       "note": "Designer (agent) 17/11: bản khung 5:2 của co-the-cua-em/elbow.jpg (cắt bớt nền trống trên dưới, đệm nền kem hai bên, không cắt mất bộ phận); cùng hình, cùng nét."
     },
-    "q5.q5_foot": {
-      "same_as": "q1.q1_foot"
+    "q5.q5_eye": {
+      "same_as": "q3.q3_eye"
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -349,6 +344,9 @@
         "height": 0.56
       },
       "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_move` ở discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "q4.q4_elbow": {
+      "same_as": "tray.tray_elbow"
     }
   }
 }

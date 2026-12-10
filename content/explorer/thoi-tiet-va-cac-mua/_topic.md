@@ -714,6 +714,13 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới; người viết
 **Chương trình và nguồn**
 > [CẦN KIỂM] Nguồn misconception: Vosniadou và Brewer (1994); William Friedman về hiểu biết tháng, mùa theo vòng ở trẻ; nguyên văn mục tiêu bắt buộc Science Year 1 của chương trình Anh (bốn mùa, thời tiết theo mùa, độ dài ngày); tháng trong năm ở Toán Year 1 (Anh) và Toán lớp một, hai (Việt Nam); SGK Tự nhiên và Xã hội lớp hai (CT GDPT 2018) dạy các mùa thế nào. SK-111 giữ cờ: đối chiếu chương trình, cần người chuyên môn.
 
+### Soi Explorer lô E2 (SK-162, content-editor V1, 10/12)
+- **Bài 2** *Mùa xuân và mùa hè* dựng lại: bỏ tên autumn, winter, "bloom" khỏi chữ bé nghe (K14 bài 2 về 2: spring, summer); ô đầu "A year has four seasons." giữ hình ghép bốn mùa; `fact` ô Summer "Summer days are long." thay hoa sen; q1, q2, q5 đổi điều được hỏi sang điều chung (bump). Nhãn lựa chọn mùa đông ở q5 thành "cold season"; nhãn `q3_autumn` thành "yellow leaf". Tên autumn, winter bắt đầu ở bài 3.
+- **Bài 5** ô Tet là câu chung về năm mới ("A new year starts. We call it Tet." + "People in many places celebrate a new year."), hoa mai và bánh chưng chỉ làm hình (G5; ý Duy chốt SK-050 giữ: Tết, mười hai tháng vẫn trong bài). Bỏ từ `festival`. w2, q3, q5 bump.
+- **Bài 6** w1, q5 bump (bỏ chữ "Tết" khỏi chữ chính của q5, "bloom" thành "have flowers"). `fact` ô Again and again "Many birds come back every year." (bỏ swallows).
+- **Bảng Tên gọi / Hình dùng chung:** khoá `q3_lotus`, `q3_flame`, `q5_tet`, `vocab.festival` (bài 5) hết dùng; khoá mới `q3_holiday`, `q3_tet`, `q3_school`, `q5_cold` (bài 5, dùng lại ảnh có sẵn). Nhãn ảnh `q3_autumn` (bài 2) đổi nhãn "autumn leaf" thành "yellow leaf", giữ khoá và hình.
+- Các dòng `>` lịch sử trong bài còn nhắc tên cũ (hoa mai ở q3, ví dụ miền Bắc/Nam, Úc) là ghi chú, không phải chữ bé nghe.
+
 ### Lỗi hay gặp
 
 Đọc mười bốn mục "Lỗi hay gặp" ở `content/explorer/noi-song-tren-trai-dat/_topic.md` trước khi viết. Thêm cho chủ đề này:

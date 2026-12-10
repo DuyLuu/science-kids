@@ -19,19 +19,21 @@ vi: Năm giác quan của em
 ## Mục tiêu
 en: I can match senses to body parts.
 vi: Em ghép được mỗi giác quan với một bộ phận cơ thể.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-049. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 đến 3.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E2 Explorer, ticket SK-162, ngày 10/12/2026 (content-editor V2; bậc ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-049, ngày 17/11/2026.
 > Sườn: lesson 4 `body-parts-for-our-senses` (`docs/oak/human-body-parts.md`). Dùng ý, viết lại; không chép câu quiz (không "nghe chim hót, nhìn tranh, ăn táo, sờ đá trơn, ngửi hoa"). Mẹo "cho trẻ nếm, ngửi thật" không vào app; thay bằng hình và lời dặn "chỉ nếm thứ người lớn đưa cho".
 > Sửa `touch_only_hands` ở ý chính ba, ô Học "Touch" (ảnh bàn chân trần trên cỏ; ví dụ bàn chân, má, từ SK-070 lô 2 không còn được đọc) và câu q6 (gắn key).
 
 ## Ý chính
-1.en: We have five main senses.
-1.vi: Em có năm giác quan chính.
+1.en: Eyes see and ears hear.
+1.vi: Mắt nhìn và tai nghe.
 > [CẦN KIỂM] "Năm giác quan chính" là cách dạy lớp một (Tự nhiên và Xã hội lớp một). Khoa học kể thêm cảm giác thăng bằng, nóng lạnh, đau. Bài nói "chính", không nói "người chỉ có năm giác quan".
-2.en: Each sense uses a body part.
-2.vi: Mỗi giác quan dùng một bộ phận cơ thể.
+2.en: Your nose smells and your tongue tastes.
+2.vi: Mũi em ngửi và lưỡi em nếm.
+> Vòng 2 (L5, 11/12): ý 1, 2 đổi để chung ≥ 2 từ với ô See/Hear và Smell/Taste (ý "năm giác quan" nằm ở `fact` ô Touch và Từ vựng `sense`). Dev đo lại; ios-dev sửa `KeyPointPicturesTests` dòng `nam-giac-quan-cua-em`. K10 q5 (chỗ mắt, mũi, lưỡi trên đầu): **miễn, giữ** vì bé nhìn mặt mình trong gương và ba thẻ có hình rõ; pm nhận (nợ nhẹ, ghi lại).
 3.en: Skin all over your body can feel.
 3.vi: Da khắp cơ thể em đều cảm nhận được.
 > [CẦN KIỂM] Da cảm nhận được ở khắp cơ thể (độ nhạy khác nhau, đầu ngón tay nhạy nhất). Bài chỉ nói da người.
+> K1–K16 (SK-162, 10/12): bậc **sửa tại chỗ** (trước: K10 q3 ("sense") và các câu thiếu `> dựa trên`; `kp_pic` ý 1, 3; `fact` ô Taste là lời dặn không phải điều thú vị về lưỡi; chữ "cheeks" ngoài danh sách; hint w1 nhắc "skull" đã bỏ ở bài 3; K5 chưa có câu trục) → nay 0/16 (tự soát, chưa chạy máy). K1: câu chính ô See "You see with your eyes." không từ mới. K3: bốn ô đầu là hình đúng bộ phận; ô Touch là ảnh bàn chân trần. K14: `sense` (nghe ở `fact` ô Touch "five senses", sau năm ô), `sour` nay chỉ ở `examples` (app không đọc) và ô tiếng Việt: máy có thể vẫn đếm, dev báo. "Sense" được tả bằng năm ô trước khi nêu tên (K3). `kp_pic` ý 1, 3 chưa đổi (chờ số dev A1). K13: giải thích q3 nhắc "five main senses" là điều học ở Ý chính, đạt. Không bump `version` (chỉ `fact`, hint, giải thích).
 > Từ cụ thể tới trừu tượng: đếm và gọi tên các giác quan, ghép mỗi giác quan với một bộ phận nhìn thấy được, rồi ý "da phủ khắp người nên chỗ nào cũng cảm nhận được" (sửa misconception).
 
 ## Khởi động
@@ -45,18 +47,19 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/bo-phan-ben-trong-co-the
+> ôn bài bo-phan-ben-trong-co-the, ô Brain
 prompt.en: Which part is inside your head?
 prompt.vi: Bộ phận nào nằm trong đầu em?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: A hard skull keeps this part safe.
-hint.vi: Hộp sọ cứng che chở bộ phận này.
+hint.en: Remember touching your head.
+hint.vi: Em nhớ lại lúc em sờ lên đầu mình nhé.
 explanation_correct.en: Yes! Your brain helps you think.
 explanation_correct.vi: Đúng rồi! Bộ não giúp em suy nghĩ.
 explanation_wrong.en: The answer is the brain. It is inside your head.
 explanation_wrong.vi: Đáp án là bộ não. Bộ não nằm trong đầu em.
-> "Trong đầu" (bộ não), không "trên đầu" (bảng Tên gọi). Gợi ý trỏ tới ví dụ "a hard skull keeps it safe" của ô Brain bài 3 (bằng chứng; từ SK-070 lô 2 là `fact` ô đó "Your brain floats safely inside your hard skull."), không nhắc việc "suy nghĩ" (câu chính của ô đó).
+> "Trong đầu" (bộ não), không "trên đầu" (bảng Tên gọi). SK-162 (10/12): gợi ý trỏ tới `fact` mới ô Brain bài 3 ("Touch your head. Your brain is inside."), thay hint "skull" (đã bỏ ở bài 3); không nhắc việc "suy nghĩ" (câu chính của ô đó).
 
 #### option w1_lungs
 correct: false
@@ -83,6 +86,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/con-nguoi-cung-la-dong-vat
+> ôn bài con-nguoi-cung-la-dong-vat, ô Mammals
 prompt.en: A dog and a person are both mammals.
 prompt.vi: Chó và con người đều là động vật có vú.
 image.brief: Dùng lại hình `explore_pets` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
@@ -101,6 +105,7 @@ feedback_false.vi: Chó có lông, còn em có tóc.
 
 ## Học
 
+> Câu hỏi trục: Which body part do we use for each sense? · Mỗi giác quan dùng bộ phận cơ thể nào?
 > Năm ô, mỗi ô một giác quan (`_topic.md` mục Ô Học, Còn mở 3 đã chốt năm ô). Bốn ô đầu là hình vẽ bộ phận của Discoverer; ô Touch là ảnh bàn chân trần trên cỏ, cố ý không phải bàn tay, để sửa `touch_only_hands` ngay từ hình.
 > Ô Taste có ví dụ dặn an toàn "chỉ nếm thứ người lớn đưa cho". Không bản đồ lưỡi, không "mũi giúp nếm", không dây thần kinh, không "tin gửi về não".
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lời dặn an toàn bắt buộc ô Taste ("taste only what grown-ups give") nay là `fact` ô đó, nói bằng lý do (luật 5, Quyết định 22). Ý "da khắp cơ thể" (ví dụ một ô Touch; ý chính ba, câu q6 `touch_only_hands`) không đưa vào `fact`, để câu q6 (DOK 2) không thành nhớ lại: ảnh ô Touch là bàn chân trần (không phải bàn tay), câu chính nói "with your skin", gợi ý q6 trỏ ảnh đó. Câu q2 (hoa nhài) và q3 (trống trường) dựa vào câu chính và hình câu hỏi; ví dụ "jasmine flowers", "the school drum" không còn được đọc. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
@@ -181,9 +186,9 @@ label.vi: Nếm
 color: nau_dat
 sentence.en: You taste with your tongue.
 sentence.vi: Em nếm bằng lưỡi.
-fact.en: Ask a grown-up, because some things are unsafe.
-fact.vi: Em hãy hỏi người lớn, vì có những thứ không an toàn.
-> [CẦN KIỂM] Lời dặn an toàn: trẻ không tự nếm đồ lạ; nhiều thứ trong nhà (thuốc, hoá chất, quả lạ) trông như đồ ăn mà không an toàn. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Preventing Poisonings", https://khpi.kidshealth.org/en/parent/2063.html ("Teach kids to never put anything but food in their mouths without permission from an adult."); Minnesota Poison Control System, "Lesson 4: We Ask First!" (PDF), https://training.mnpoison.org/wp-content/uploads/2025/02/MN-Lesson-4-We-Ask-First.pdf ("you should never touch or taste anything unless you ask a grown-up/adult first."). Đỡ đủ, nhưng là lời khuyên an toàn, không phải sự thật về tự nhiên (giữ có lý do, ticket mục "Chốt nguồn 26/11"). SK-111 giữ cờ: dòng an toàn, chờ người kiểm.
+fact.en: Your tongue helps you eat and talk.
+fact.vi: Lưỡi giúp em ăn và nói.
+> SK-162 (10/12): `fact` cũ "Ask a grown-up, because some things are unsafe." bỏ (lời dặn an toàn, không phải điều thú vị về lưỡi; G1 không làm bài an toàn). Lời dặn nếm đồ lạ còn ở `examples` ô này (app không đọc) và ô "Ask first" bài 6 (**lệch Luật 5, Quyết định 22 "lời dặn bắt buộc ở ô Taste": báo pm**). `fact` mới: kiến thức phổ thông, bé tự thấy. [Đã bỏ khỏi chữ bé nghe; dòng nguồn để lưu] Lời dặn an toàn: trẻ không tự nếm đồ lạ; nhiều thứ trong nhà (thuốc, hoá chất, quả lạ) trông như đồ ăn mà không an toàn. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Preventing Poisonings", https://khpi.kidshealth.org/en/parent/2063.html ("Teach kids to never put anything but food in their mouths without permission from an adult."); Minnesota Poison Control System, "Lesson 4: We Ask First!" (PDF), https://training.mnpoison.org/wp-content/uploads/2025/02/MN-Lesson-4-We-Ask-First.pdf ("you should never touch or taste anything unless you ask a grown-up/adult first."). Đỡ đủ, nhưng là lời khuyên an toàn, không phải sự thật về tự nhiên (giữ có lý do, ticket mục "Chốt nguồn 26/11"). SK-111 giữ cờ: dòng an toàn, chờ người kiểm.
 > Lời dặn an toàn bắt buộc của ô (trước là ví dụ ba "taste only what grown-ups give"), nói bằng lý do (luật 5, Quyết định 22); không khuôn "look, but never touch". Không nhắc thuốc, hoá chất trong chữ bé nghe. *Nếm và sờ* (bài 6) có ô "Ask first" nói lại bằng một lý do khác.
 image.brief: Dùng lại hình `q1_tongue` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`.
 image.alt.en: A tongue
@@ -201,9 +206,9 @@ label.vi: Sờ
 color: do_son
 sentence.en: You feel things with your skin.
 sentence.vi: Em cảm nhận mọi thứ bằng da.
-fact.en: Your skin sweats to cool you down.
-fact.vi: Làn da em đổ mồ hôi để giúp em mát hơn.
-> Đã kiểm SK-111 (MedlinePlus, KidsHealth) Da tiết mồ hôi, mồ hôi bay hơi làm cơ thể mát đi. Nguồn (đã mở 26/11): MedlinePlus (US National Library of Medicine), "Sweat", https://medlineplus.gov/sweat.html ("Sweating is how your body cools itself."); KidsHealth (Nemours), "Your Skin", https://kidshealth.org/en/kids/skin.html (da "helps control body temperature through sweating when we're hot.").
+fact.en: Eyes, ears, nose, tongue, skin: five senses.
+fact.vi: Mắt, tai, mũi, lưỡi, da: năm giác quan.
+> [Đã bỏ khỏi chữ bé nghe, SK-162: `fact` mồ hôi đã thay bằng "five senses"; nguồn để lưu] Đã kiểm SK-111 (MedlinePlus, KidsHealth) Da tiết mồ hôi, mồ hôi bay hơi làm cơ thể mát đi. Nguồn (đã mở 26/11): MedlinePlus (US National Library of Medicine), "Sweat", https://medlineplus.gov/sweat.html ("Sweating is how your body cools itself."); KidsHealth (Nemours), "Your Skin", https://kidshealth.org/en/kids/skin.html (da "helps control body temperature through sweating when we're hot.").
 > Không nói "skin all over your body" (câu q6, DOK 2) và không nói "da lớn nhất" (tester 17/11 N5, chữ "organ" cấm của chủ đề). Không trùng `fact` thẻ da bài 6 ("from head to toe") và câu ví dụ từ `skin`. Không "nóng" như cảm giác chạm (câu nói cơ thể mát đi). Luật 7: ảnh bàn chân trần trên cỏ, không thấy mồ hôi.
 image.brief: [ảnh] Đôi bàn chân trần của một bạn nhỏ đứng trên bãi cỏ xanh, chụp thấp từ một bên, chỉ thấy bàn chân, cổ chân và cỏ; không thấy mặt, không giày dép, không vết thương, không chữ; ảnh ngang có khoảng trống quanh bàn chân (dùng ở khung vuông ô Học, thẻ từ hai một, hình câu đúng sai bốn ba của bài 6 câu q5 và thẻ thưởng `skin_card` bài 6). Từ khoá tìm ảnh (EN): child bare feet grass
 image.alt.en: Bare feet on the grass
@@ -212,8 +217,8 @@ examples.1.en: skin covers all of your body
 examples.1.vi: da bao phủ khắp cơ thể em
 examples.2.en: feet feel a cool floor
 examples.2.vi: bàn chân thấy nền gạch mát
-examples.3.en: cheeks feel the wind
-examples.3.vi: má em thấy gió thổi
+examples.3.en: your face feels the wind
+examples.3.vi: mặt em thấy gió thổi
 > Hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): bài 6 dùng lại ở câu q5 và thẻ `skin_card`. Không "nóng" trong ví dụ sờ.
 > Ô dùng `do_son` vì năm ô cần năm màu (`_topic.md` mục Ô Học); từ SK-071 Chơi không còn nhóm `limit`.
 
@@ -335,6 +340,7 @@ id: f6781fd0-07b4-4c6a-a7b7-50e8de9c0e54
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô See (câu chính "You see with your eyes.")
 prompt.en: Which part do you see with?
 prompt.vi: Em nhìn bằng bộ phận nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -381,6 +387,7 @@ id: ca539652-4f12-44de-aff6-8beb88c76416
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Smell (câu chính "You smell with your nose.")
 prompt.en: You smell flowers with your nose.
 prompt.vi: Em ngửi mùi hoa bằng mũi.
 image.brief: Dùng lại hình `w2` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): jasmine flowers white close up
@@ -402,6 +409,7 @@ id: 0233cd62-8f6f-448c-96e3-50ee06f1e25b
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Touch (`fact` "Eyes, ears, nose, tongue, skin: five senses."), năm ô Học
 prompt.en: Which one is one of your senses?
 prompt.vi: Đâu là một giác quan của em?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -449,6 +457,7 @@ id: 9cdbc0f0-c9cf-49e2-ab54-6e49107bafde
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Taste (câu chính "You taste with your tongue.")
 prompt.en: Which part tells you a mango is sweet?
 prompt.vi: Bộ phận nào cho em biết xoài có vị ngọt?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -496,6 +505,7 @@ id: 66b9ffe3-2123-4c61-9174-12391c7432b1
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô See, ô Smell, ô Taste (tên ba bộ phận); chỗ trên đầu bé tự biết, không ô nào dạy (nợ nhẹ, ghi Thảo luận)
 prompt.en: Order from top to bottom on your head.
 prompt.vi: Xếp từ trên xuống dưới trên đầu em.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -538,6 +548,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: touch_only_hands
+> dựa trên ô Touch (câu chính "You feel things with your skin.", ảnh bàn chân trần)
 prompt.en: Only the skin on your hands can feel.
 prompt.vi: Chỉ có da ở bàn tay mới cảm nhận được.
 image.brief: Dùng lại hình `q5_hand` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
@@ -548,10 +559,10 @@ hint.en: Think about bare feet on the grass.
 hint.vi: Em nghĩ tới đôi bàn chân trần trên bãi cỏ nhé.
 explanation_correct.en: Skin all over your body can feel.
 explanation_correct.vi: Da khắp cơ thể em đều cảm nhận được.
-explanation_wrong.en: This is false. Your feet and cheeks feel, too.
-explanation_wrong.vi: Câu này sai. Bàn chân và má em cũng cảm nhận được.
-feedback_true.en: Your cheeks feel the wind, too.
-feedback_true.vi: Má em cũng thấy gió thổi.
+explanation_wrong.en: This is false. Your feet and face feel, too.
+explanation_wrong.vi: Câu này sai. Bàn chân và mặt em cũng cảm nhận được.
+feedback_true.en: Your face feels the wind, too.
+feedback_true.vi: Mặt em cũng thấy gió thổi.
 > Câu misconception (`touch_only_hands`), bằng hình, DOK 2: bé còn nghĩ "chỉ sờ bằng bàn tay" sẽ chạm Đúng. Bé áp ý chính ba và ô "Touch" (bàn chân, má) để bác câu nói. Từ SK-070 lô 2 ví dụ ô "Touch" không còn được đọc và cố ý không đưa vào `fact` (bài học lô 1 mục 6): bé dựa vào ảnh bàn chân trần và câu chính "with your skin" (app không đọc câu ví dụ từ vựng; tester lô 2 Nên sửa 1). Câu chỉ kiểm một việc: ngoài bàn tay, chỗ khác trên cơ thể có cảm nhận được không.
 > Hình là bàn tay xoè (đúng vật được nói tới), không làm bằng chứng cho phía nào. Gợi ý trỏ tới ảnh ô "Touch" (bằng chứng); phản hồi nói một chỗ khác (má), không lặp ý gợi ý.
 > `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "Only the skin on your hands can feel." → "Skin all over your body can feel.".
@@ -567,7 +578,7 @@ term.vi: giác quan
 example.en: Seeing is one of your senses.
 example.vi: Nhìn là một giác quan của em.
 image.brief: Dùng lại hình `explore_five` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`.
-image.alt.en: An eye, an ear, a nose, a tongue and a hand
+image.alt.en: An eye, ear, nose, tongue and hand
 image.alt.vi: Mắt, tai, mũi, lưỡi và bàn tay
 
 ### tongue

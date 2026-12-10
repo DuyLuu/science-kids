@@ -19,19 +19,21 @@ vi: Bộ phận bên trong cơ thể
 ## Mục tiêu
 en: I can name some parts inside my body.
 vi: Em gọi tên được vài bộ phận bên trong cơ thể.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-049. Mọi dòng `id:` để trống; chạy `ids` sau bài 2, trước bài 4.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E2 Explorer, ticket SK-162, ngày 10/12/2026 (content-editor V2; bậc và điểm ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-049, ngày 17/11/2026.
 > Sườn: lesson 3 `body-parts-on-the-inside` (`docs/oak/human-body-parts.md`). Không dùng chữ "organs" · "cơ quan" ở bất cứ đâu; dạ dày "chứa và trộn đều" thay "nghiền nhỏ"; mẹo "nhìn vào bên trong" thành hình vẽ cơ thể như trong suốt. Thêm ô tổng "Inside you" (năm ô).
 > Sửa `body_parts_only_outside` ở ý chính một, ô Inside you, phần Chơi (giỏ "Outside" và "Inside"; bộ phận bên trong bị từ chối ở giỏ "Outside", SK-071 bước 2) và câu q6 (gắn key).
 > Mỗi bộ phận chỉ "tên và một việc". Phổi chỉ "giúp em thở". Bộ não chỉ "giúp em suy nghĩ" (ví dụ thêm "ghi nhớ"). Không dây thần kinh, không "não điều khiển", không đường đi của không khí, không ruột (ranh giới với *Não bộ và giác quan*, *Hô hấp*, *Tiêu hoá*).
 
 ## Ý chính
-1.en: Some body parts are inside your body.
-1.vi: Có những bộ phận nằm bên trong cơ thể em.
-2.en: Your heart, lungs, stomach and brain are inside.
-2.vi: Tim, phổi, dạ dày và bộ não nằm bên trong.
-3.en: Each inside part has its own job.
+1.en: Some parts are hidden inside you.
+1.vi: Có những bộ phận nằm khuất bên trong em.
+2.en: You can feel your heart beat.
+2.vi: Em cảm thấy tim mình đập.
+3.en: Each part does its own job.
 3.vi: Mỗi bộ phận bên trong làm một việc riêng.
-> Từ cụ thể tới trừu tượng: điều cảm nhận được (tim đập, bụng sôi), tên bốn bộ phận bên trong và chỗ của chúng, rồi ý mỗi bộ phận có một việc riêng (nối ý chính hai của bài 2).
+> SK-162 (10/12): Ý chính đổi theo điều kiện (c) của phiên chính: ý 1 không tên, ý 2 một tên (tim; 6 từ, vòng 2 bỏ "in your chest" cho ≤ 8 từ và chung "heart" với ô Heart), ý 3 không tên, bỏ "inside" để khác ý 1 khi ghép ô (K8, K9; vòng 2, 11/12). Ý "ngực" nay chỉ ở hình ô Inside you và q5. Ý 1, 3 chung chữ "inside" với ô Inside you; ý 2 chung "heart" với ô Heart (K9). Ios-dev cập nhật `KeyPointPicturesTests` dòng `ct/03`.
+> Từ cụ thể tới trừu tượng: điều cảm nhận được (tim đập, bụng sôi), chỗ của tim trong lồng ngực, rồi ý mỗi bộ phận có một việc riêng (nối ý chính hai của bài 2).
+> K1–K16 (SK-162, 10/12): bậc **sửa tại chỗ theo (c)** (phiên chính nhận K14 = 3: heart, lungs, brain; stomach là chữ thường; `rubric_term_ceiling` còn cảnh báo, đã nhận). Trước: K4 trượt (ô Heart, Brain không có so sánh bé cảm được), K8 trượt (ý 2 bốn tên), K10 trượt (q4, q5 dựa `examples`), K5 chưa có câu trục; nay 0/16 (tự soát, chưa chạy máy). K1 ô Inside you mở bằng "Some body parts are inside you." (không từ mới). K3 mỗi bộ phận có hình riêng lúc nói tên: Heart `explore_heart` (mới), Lungs `explore_lungs`, Stomach `explore_food`, Brain `explore_head`. K4: Heart "Feel your heart beat with your hand."; Lungs "spongy, like a kitchen sponge"; Stomach "Food goes from your mouth to it."; Brain "Touch your head. Your brain is inside." (bé sờ được). K6: mỗi việc ≤ 8 từ (7, 6, 7, 6 từ). K14: bỏ "skull" (đã hết ở chữ bé nghe, kể cả q6 `feedback_true`); "blood" chỉ ở ô Heart và giải thích q3. K10: q4 nay dựa `fact` ô Stomach, q5 dựa `fact` ô Heart và hình ô Inside you. K16 đạt (không số).
 > Bên trong ngực nói "lồng ngực"; "bụng" là phía ngoài, "dạ dày" là bộ phận bên trong; bộ não nằm "trong đầu" (bảng Tên gọi ở `_topic.md`).
 
 ## Khởi động
@@ -45,6 +47,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/bo-phan-ben-ngoai-co-the
+> ôn bài bo-phan-ben-ngoai-co-the, ô Elbows and knees
 prompt.en: Which part helps you bend your leg?
 prompt.vi: Bộ phận nào giúp em co chân?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -82,6 +85,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: sinh-vat-song-o-dau/vat-song-hay-khong-song
+> ôn bài vat-song-hay-khong-song, ô People
 prompt.en: People grow, like all living things.
 prompt.vi: Con người lớn lên, giống như mọi vật sống.
 image.brief: Dùng lại hình `explore_people` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): baby hand holding adult finger
@@ -100,9 +104,10 @@ feedback_false.vi: Quần áo cũ của em dần chật đi.
 
 ## Học
 
+> Câu hỏi trục: Which parts are inside your body? · Những bộ phận nào nằm bên trong cơ thể em?
 > Năm ô: ô tổng "Inside you" (ý chính một, sửa `body_parts_only_outside`) rồi bốn bộ phận, mỗi ô một tên và một việc (ý chính hai, ba). Phiên chính chốt 17/11: bài này được năm ô.
 > Ô Heart không nói "ngực" (để câu q5 là DOK 2); bé thấy chỗ của tim ở hình ô Inside you và hình ô Heart, và nghe "lồng ngực" ở ô Lungs.
-> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Hệ quả: "dạ dày nằm trong bụng" (ví dụ hai ô Stomach; câu q2, DOK 1) nay ở `fact` ô Stomach; "hộp sọ cứng che bộ não" (ví dụ hai ô Brain; gợi ý câu w1 bài 4) nay ở `fact` ô Brain; "bụng sôi" (ví dụ hai ô Inside you; gợi ý câu q6) nay ở `fact` ô Inside you. "Two lungs in your chest" (ví dụ một ô Lungs; câu q5, DOK 2) không chuyển: bé dựa vào hình ô Inside you (tim giữa hai lá phổi trong lồng ngực) và nhóm "In your chest" của kệ Chơi (nhóm này bỏ từ SK-071 bước 2; giỏ "Inside" dùng lại hình ô Inside you) (app không đọc câu ví dụ từ vựng, nên câu "Your lungs are inside your chest." không là căn cứ; tester lô 2 Nên sửa 1); `fact` ô Lungs không nói tim, không nói ngực, để câu q5 vẫn phải suy. "Food goes down from your mouth" (ví dụ một ô Stomach; câu q4, DOK 2) không chuyển: bé biết mình ăn bằng miệng, câu thành suy luận thật. "Feel it beat with your hand" (ô Heart; gợi ý w2 bài 6) không chuyển: việc bé tự làm được. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
+> [Lịch sử, đã cũ một phần: `fact` ô Heart, Stomach, Brain đổi ở SK-162, 10/12; Quiz q4, q5 nay dựa `fact`, xem ghi chú từng câu] SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Hệ quả: "dạ dày nằm trong bụng" (ví dụ hai ô Stomach; câu q2, DOK 1) nay ở `fact` ô Stomach; "hộp sọ cứng che bộ não" (ví dụ hai ô Brain; gợi ý câu w1 bài 4) nay ở `fact` ô Brain; "bụng sôi" (ví dụ hai ô Inside you; gợi ý câu q6) nay ở `fact` ô Inside you. "Two lungs in your chest" (ví dụ một ô Lungs; câu q5, DOK 2) không chuyển: bé dựa vào hình ô Inside you (tim giữa hai lá phổi trong lồng ngực) và nhóm "In your chest" của kệ Chơi (nhóm này bỏ từ SK-071 bước 2; giỏ "Inside" dùng lại hình ô Inside you) (app không đọc câu ví dụ từ vựng, nên câu "Your lungs are inside your chest." không là căn cứ; tester lô 2 Nên sửa 1); `fact` ô Lungs không nói tim, không nói ngực, để câu q5 vẫn phải suy. "Food goes down from your mouth" (ví dụ một ô Stomach; câu q4, DOK 2) không chuyển: bé biết mình ăn bằng miệng, câu thành suy luận thật. "Feel it beat with your hand" (ô Heart; gợi ý w2 bài 6) không chuyển: việc bé tự làm được. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 1e0919d4-5310-45a8-92d6-91dba5d14114
@@ -141,13 +146,14 @@ label.vi: Trái tim
 color: do_son
 sentence.en: Your heart pumps blood around your body.
 sentence.vi: Tim bơm máu đi khắp cơ thể em.
-fact.en: A mouse's heart beats much faster than yours.
-fact.vi: Tim của chú chuột đập nhanh hơn tim em rất nhiều.
-> [CẦN KIỂM] Tim chuột nhắt đập khoảng bốn trăm năm mươi tới sáu trăm lần một phút (Merck; một nguồn khác ghi bốn trăm tới tám trăm); tim người lúc nghỉ khoảng sáu mươi tới một trăm lần một phút (số của người lớn theo AHA; số riêng cho trẻ em đã bỏ vì không có nguồn dẫn trong dòng). Dù lấy số nào, tim chuột vẫn nhanh hơn tim người nhiều lần, nên câu "much faster" đứng được. Nguồn (đã mở 26/11): Merck Veterinary Manual, "Mice at a Glance", https://www.merckvetmanual.com/multimedia/table/mice-at-a-glance ("Heart rate: 450 to 600 beats per minute"); American Heart Association, "All About Heart Rate", https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse ("A normal resting heart rate is between 60 and 100 beats per minute"). Ghép hai trang. Phụ, so sánh trực tiếp: PubMed Central PMC5801060, https://pmc.ncbi.nlm.nih.gov/articles/PMC5801060/ (chuột "400–800 beats per min", tim người "60–70 bpm at rest"). SK-111 giữ cờ: dòng số liệu (PM quyết định 7: dòng có con số giữ cờ); câu bé nghe ("much faster") nguồn đỡ. Sửa 01/12 (SK-111): số ghi chú cũ "năm trăm tới bảy trăm" (lệch Merck) đổi theo nguồn; số trẻ em cũ "bảy mươi tới một trăm hai mươi" bỏ (trang AHA chỉ nói người lớn). Chữ bé nghe không đổi.
-> Chữ bé nghe không có số, không chữ "máu". Không nói "tim đập nhanh khi chạy" (ranh giới *Hô hấp*). Không trùng `fact` thẻ tim (to cỡ nắm tay) và câu ví dụ từ `heart`. Con chuột bé đã gặp ở *Chuỗi thức ăn*. Luật 7: ảnh đường máu trong cơ thể người, không thấy chuột.
-image.brief: Dùng lại hình `blood` ở bài `ho-hap/tho-khi-chay-nhay`.
-image.alt.en: A body drawing with blood paths to the arms and legs
-image.alt.vi: Hình vẽ cơ thể, các đường máu chạy tới tay chân
+fact.en: Feel your heart beat with your hand.
+fact.vi: Em dùng bàn tay sờ thử, em sẽ thấy tim đập.
+> [Đã bỏ, SK-162: `fact` chuột và số nhịp tim không còn trong chữ bé nghe; dòng nguồn dưới chỉ để lưu] Tim chuột nhắt đập khoảng bốn trăm năm mươi tới sáu trăm lần một phút (Merck; một nguồn khác ghi bốn trăm tới tám trăm); tim người lúc nghỉ khoảng sáu mươi tới một trăm lần một phút (số của người lớn theo AHA; số riêng cho trẻ em đã bỏ vì không có nguồn dẫn trong dòng). Dù lấy số nào, tim chuột vẫn nhanh hơn tim người nhiều lần, nên câu "much faster" đứng được. Nguồn (đã mở 26/11): Merck Veterinary Manual, "Mice at a Glance", https://www.merckvetmanual.com/multimedia/table/mice-at-a-glance ("Heart rate: 450 to 600 beats per minute"); American Heart Association, "All About Heart Rate", https://www.heart.org/en/health-topics/high-blood-pressure/the-facts-about-high-blood-pressure/all-about-heart-rate-pulse ("A normal resting heart rate is between 60 and 100 beats per minute"). Ghép hai trang. Phụ, so sánh trực tiếp: PubMed Central PMC5801060, https://pmc.ncbi.nlm.nih.gov/articles/PMC5801060/ (chuột "400–800 beats per min", tim người "60–70 bpm at rest"). SK-111 giữ cờ: dòng số liệu (PM quyết định 7: dòng có con số giữ cờ); câu bé nghe ("much faster") nguồn đỡ. Sửa 01/12 (SK-111): số ghi chú cũ "năm trăm tới bảy trăm" (lệch Merck) đổi theo nguồn; số trẻ em cũ "bảy mươi tới một trăm hai mươi" bỏ (trang AHA chỉ nói người lớn). Chữ bé nghe không đổi.
+> SK-162: `fact` mới "Feel your heart beat with your hand." là so sánh bé cảm được (K4, điều kiện 3 của (c)); không số, không "chest" (để q5 là DOK 2). Câu chính có "blood" (chỗ duy nhất của chữ này ở chữ Học). Không "tim đập nhanh khi chạy" (ranh giới *Hô hấp*). Không trùng `fact` thẻ tim (to cỡ nắm tay) và câu ví dụ từ `heart`.
+image.brief: [hình vẽ] Hình giấy cắt style E, thân người không mặt, phổi nhạt, quả tim tô đỏ ở ngực hơi lệch trái của hình, có cung động mạch; cùng khuôn `explore_lungs` và `explore_food`; không máu chảy, không chữ, không nhãn, không mũi tên. Khoá `explore_heart` (designer, SK-162, 10/12; tệp `content/images/own/co-the-cua-em/body-heart.jpg`).
+image.alt.en: A body drawing with the heart coloured red
+image.alt.vi: Hình vẽ cơ thể, quả tim tô đỏ ở giữa ngực
+> SK-162 (10/12): hình ô Heart đổi từ `blood` (đường máu) sang `explore_heart` mới, để bé thấy chính quả tim lúc nghe tên (điều kiện (c) mục 1). Từ vựng `heart` giữ hình quả tim riêng.
 examples.1.en: it beats all day and night
 examples.1.vi: tim đập suốt ngày đêm
 examples.2.en: feel it beat with your hand
@@ -186,10 +192,10 @@ label.vi: Dạ dày
 color: vang_hoe
 sentence.en: Your stomach holds and mixes your food.
 sentence.vi: Dạ dày chứa thức ăn và trộn đều thức ăn.
-fact.en: It stretches in your tummy as you eat.
-fact.vi: Dạ dày căng ra trong bụng em khi em ăn.
-> Đã kiểm SK-111 (Cleveland Clinic, Australian Academy of Science) Dạ dày giãn ra để chứa thức ăn khi mình ăn. Nguồn (đã mở 26/11): Cleveland Clinic, "Stomach", https://my.clevelandclinic.org/health/body/21758-stomach ("It has small ridges (rugae) that allow it to expand when you eat."); Australian Academy of Science, Curious, "What happens when you eat too much", https://curious.science.org.au/node/276 ("Your stomach can stretch to the volume of about 1 litre.").
-> `fact` mang ý ví dụ hai ("it is inside your tummy"): câu q2 ("Your stomach is inside your tummy.", DOK 1) cần (ngoại lệ một luật 4), thêm điều bất ngờ (dạ dày căng ra). "It" là dạ dày (tên ô và câu chính vừa đọc); bản VI gọi tên. Không nói "nghiền nhỏ", không nói ruột. Gần câu ví dụ từ `stomach` ("My stomach is full after lunch."): khác chữ, `fact` nói dạ dày giãn ra, câu ví dụ nói cảm giác no.
+fact.en: Food goes from your mouth to it.
+fact.vi: Thức ăn đi từ miệng xuống dạ dày.
+> SK-162 (10/12): `fact` cũ "It stretches in your tummy as you eat." · "Dạ dày căng ra trong bụng em khi em ăn." bỏ. `fact` mới mang điều q4 hỏi (thức ăn đi từ miệng tới dạ dày; kiến thức phổ thông, không số); "It" là dạ dày (tên ô và câu chính vừa đọc), bản VI gọi tên. Bảy từ EN. q2 ("inside your tummy") dựa hình ô Inside you và `fact` bụng sôi ở ô đó. Nguồn dưới là của `fact` cũ, giữ để lưu. Dạ dày giãn ra để chứa thức ăn (đã kiểm SK-111). Nguồn (đã mở 26/11): Cleveland Clinic, "Stomach", https://my.clevelandclinic.org/health/body/21758-stomach ("It has small ridges (rugae) that allow it to expand when you eat."); Australian Academy of Science, Curious, "What happens when you eat too much", https://curious.science.org.au/node/276 ("Your stomach can stretch to the volume of about 1 litre.").
+> Không nói "nghiền nhỏ", không nói ruột.
 image.brief: [hình vẽ] Cùng sơ đồ thân trên gốc của `explore_lungs` ở bài `ho-hap/duong-di-cua-khong-khi` (bạn nhỏ nhìn thẳng), bản tô màu dạ dày: thực quản và dạ dày tô nâu đất, mọi phần khác nhạt; không chữ, không mũi tên.
 image.alt.en: A body drawing with the stomach coloured
 image.alt.vi: Hình vẽ cơ thể, tô màu dạ dày
@@ -208,13 +214,13 @@ label.vi: Bộ não
 color: gi_dong
 sentence.en: Your brain helps you think.
 sentence.vi: Bộ não giúp em suy nghĩ.
-fact.en: Your brain floats safely inside your hard skull.
-fact.vi: Bộ não nằm nổi an toàn trong hộp sọ cứng.
-> Đã kiểm SK-111 (University of Houston, KidsHealth) Bộ não nằm trong hộp sọ, được một lớp dịch (dịch não tuỷ) bao quanh, đỡ cho não như nổi trong nước. Nguồn (đã mở 26/11): University of Houston, Department of Psychology, "The Floating Brain" (tờ cho trẻ, PDF), https://www.uh.edu/class/psychology/dcbn/_docs/children/thefloatingbrain.pdf ("That your brain is actually floating inside of your skull!!!" · "It floats in a fluid called CSF that helps protect the brain"); KidsHealth (Nemours), "Your Brain & Nervous System", https://kidshealth.org/en/kids/brain.html ("the brain by the bones of the skull" · "cushioned by … a special fluid called cerebrospinal fluid."). Phụ: University of Washington, Neuroscience for Kids, https://faculty.washington.edu/chudler/vent.html.
-> `fact` mang ý ví dụ hai ("a hard skull keeps it safe"): gợi ý câu w1 bài 4 ("A hard skull keeps this part safe.") cần (ngoại lệ một luật 4), thêm điều bất ngờ (não "nổi"). Không chữ "dịch não tuỷ" (khái niệm mới). Không "não điều khiển", không dây thần kinh. Hợp ảnh đầu bạn nhỏ thấy não trong hộp sọ.
+fact.en: Touch your head. Your brain is inside.
+fact.vi: Em sờ đầu mình. Bộ não nằm ở bên trong.
+> SK-162 (10/12): `fact` cũ "Your brain floats safely inside your hard skull." bỏ (thuật ngữ thứ tư "skull", không so sánh bé cảm được). `fact` mới là việc bé tự làm (sờ đầu), hợp hình đầu bạn nhỏ có bộ não bên trong; kiến thức phổ thông, không số. Nguồn dưới là của `fact` cũ, giữ để lưu. Bộ não nằm trong hộp sọ, được lớp dịch bao quanh (đã kiểm SK-111). Nguồn (đã mở 26/11): University of Houston, Department of Psychology, "The Floating Brain" (tờ cho trẻ, PDF), https://www.uh.edu/class/psychology/dcbn/_docs/children/thefloatingbrain.pdf ("That your brain is actually floating inside of your skull!!!" · "It floats in a fluid called CSF that helps protect the brain"); KidsHealth (Nemours), "Your Brain & Nervous System", https://kidshealth.org/en/kids/brain.html ("the brain by the bones of the skull" · "cushioned by … a special fluid called cerebrospinal fluid."). Phụ: University of Washington, Neuroscience for Kids, https://faculty.washington.edu/chudler/vent.html.
+> Không chữ "dịch não tuỷ", không "não điều khiển", không dây thần kinh. Gợi ý w1 bài 4 ("A hard skull keeps this part safe.") nay không còn dựa `fact` ô này: báo content-editor bài `nam-giac-quan-cua-em` (ct/04) xem lại hint w1 (V2 đã kiểm ở bài 4, xem Thảo luận).
 image.brief: Dùng lại hình `explore_head` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
-image.alt.en: A head with the brain inside the skull
-image.alt.vi: Đầu một bạn nhỏ, bộ não nằm trong hộp sọ
+image.alt.en: A head with the brain inside
+image.alt.vi: Đầu một bạn nhỏ, bộ não nằm bên trong
 examples.1.en: it is inside your head
 examples.1.vi: bộ não nằm trong đầu em
 examples.2.en: a hard skull keeps it safe
@@ -341,6 +347,7 @@ id: aec8f3c2-5dc1-45f7-b4a8-b1bd10c1ed69
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Brain
 prompt.en: Which part helps you think?
 prompt.vi: Bộ phận nào giúp em suy nghĩ?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -387,6 +394,7 @@ id: 1095d644-5ff9-4fbe-ab07-fa0e751d028c
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Inside you (hình dạ dày ở bụng, `fact` bụng sôi), ô Stomach
 prompt.en: Your stomach is inside your tummy.
 prompt.vi: Dạ dày nằm bên trong bụng em.
 image.brief: Dùng lại hình `stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
@@ -408,6 +416,7 @@ id: 3d5548e2-2e9a-4b3e-9eb7-4beced466806
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Lungs, ô Heart
 prompt.en: You breathe with your heart.
 prompt.vi: Em thở bằng trái tim.
 image.brief: Dùng lại hình `heart` ở bài `ho-hap/tho-khi-chay-nhay`.
@@ -429,6 +438,7 @@ id: 559b2577-ff0b-4ae3-a1cc-e9863468d1fa
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Stomach (câu chính và `fact` "Food goes from your mouth to it.")
 prompt.en: Order how food goes into you.
 prompt.vi: Xếp thứ tự thức ăn đi vào cơ thể em.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -439,8 +449,8 @@ hint.en: Think where food goes in first.
 hint.vi: Em nghĩ xem thức ăn vào chỗ nào trước tiên nhé.
 explanation_correct.en: Yes! Then your stomach mixes the food.
 explanation_correct.vi: Đúng rồi! Rồi dạ dày trộn đều thức ăn.
-explanation_wrong.en: The order is banana, mouth, then stomach.
-explanation_wrong.vi: Thứ tự là quả chuối, miệng, rồi dạ dày.
+explanation_wrong.en: Food enters your mouth, then your stomach.
+explanation_wrong.vi: Thức ăn vào miệng, rồi tới dạ dày.
 > DOK 2: bé áp ví dụ ô Stomach ("food goes down from your mouth"; từ SK-070 lô 2 không còn được đọc, bé suy từ việc mình ăn bằng miệng và câu chính "Your stomach holds and mixes your food.") vào một món ăn cụ thể và xếp ba bước. Đúng một thứ tự (thức ăn, rồi miệng, rồi dạ dày); không có bước sau dạ dày (ruột để dành *Tiêu hoá*). Gợi ý chỉ nhắc một đầu dải. Thẻ trong file không theo thứ tự đúng.
 > Ba thẻ cùng là hình vẽ (quả chuối lấy hình vẽ của Discoverer, không lấy ảnh nải chuối).
 
@@ -470,6 +480,7 @@ id: 4816380b-6b2b-44f1-932b-9d74e2ce5a02
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Heart (`fact` sờ tim đập), ô Inside you (hình tim giữa lồng ngực)
 prompt.en: Where can you feel your heart beat?
 prompt.vi: Em cảm thấy tim đập ở chỗ nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -519,6 +530,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: body_parts_only_outside
+> dựa trên ô Inside you
 prompt.en: All your body parts are on the outside.
 prompt.vi: Mọi bộ phận cơ thể em đều ở bên ngoài.
 image.brief: Dùng lại hình `q1` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
@@ -531,8 +543,8 @@ explanation_correct.en: Your heart and lungs are inside your body.
 explanation_correct.vi: Tim và phổi nằm bên trong cơ thể em.
 explanation_wrong.en: This is false. Some parts are inside you.
 explanation_wrong.vi: Câu này sai. Có những bộ phận nằm bên trong em.
-feedback_true.en: Your brain is hidden inside your skull.
-feedback_true.vi: Bộ não nằm khuất trong hộp sọ.
+feedback_true.en: Your brain is hidden inside your head.
+feedback_true.vi: Bộ não nằm khuất bên trong đầu em.
 > Câu misconception (`body_parts_only_outside`), bằng hình, DOK 2: bé còn nghĩ "bộ phận nào cũng nhìn thấy được" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: có bộ phận nằm bên trong không. Gợi ý trỏ tới bằng chứng cảm nhận được (bụng sôi khi đói), không trỏ tới ô Inside you.
 > Hình là khuôn người nhìn nghiêng không tô, không thấy bộ phận bên trong: không đẩy bé về phía nào. `explanation_correct` đứng một mình được: "All your body parts are on the outside." → "Your heart and lungs are inside your body.".
 
@@ -615,7 +627,7 @@ image.alt.vi: Trái tim
 
 - **Loại hình:** toàn hình vẽ gần thực tế, kiểu sách thiếu nhi, màu dịu, cùng nét, nền kem với bộ cơ quan của *Hô hấp* (`tray_heart`, `tray_lungs`, `tray_stomach`, sơ đồ thân trên `explore_lungs`, sơ đồ máu `blood`) và bộ khuôn người, bộ giác quan của *Não bộ và giác quan*. Riêng ảnh câu w2 (bàn tay em bé) và hàng rào tre là ảnh chụp. Không ảnh nội tạng thật, không ảnh mổ, không X-quang, không máu chảy, không nhãn số, không chữ, không mũi tên (SK-049 quyết định 5). Tim là hình tim thật, không phải biểu tượng trái tim.
 - **Hình vẽ mới (hai):** `explore_inside` (bạn nhỏ nhìn thẳng, cơ thể như trong suốt, thấy bộ não, hai lá phổi, trái tim, dạ dày đúng chỗ; khuôn trơn như mặc áo và quần soóc nhạt; dùng ở ô Học và thẻ từ 2:1), `explore_food` (bản tô dạ dày của sơ đồ thân trên gốc `explore_lungs` ở *Hô hấp*; dùng ở ô Học và thẻ từ 2:1). Cả hai là hình gốc của chủ đề.
-- **Hình dùng lại:** *Hô hấp*: `blood` (ô Heart), `explore_lungs` (ô Lungs, từ `lungs`), `tray_heart` (món Chơi, q3, từ `heart`, thẻ thưởng), `tray_lungs` (món Chơi, q1, q3), `tray_stomach` (món Chơi, q1, q2, q4), `tray_nose` (món Chơi), `tray_mouth` (q4). *Não bộ và giác quan*: `explore_head` (ô Brain), `q2_brain` (món Chơi, q1, q3, từ `brain`), `w1_ear` (món Chơi), `q5_hand` (món Chơi, w1), `q1_head`, `q1_tummy`, `q1_chest` (q5), `q1` (q6), `q5_banana` (q4). Bài 2 chủ đề này: `tray_knee` (w1). *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), `explore_people` (w2).
+- **Hình dùng lại:** *Hô hấp*: (SK-162: ô Heart nay dùng hình mới `explore_heart`, không còn `blood`), `explore_lungs` (ô Lungs, từ `lungs`), `tray_heart` (món Chơi, q3, từ `heart`, thẻ thưởng), `tray_lungs` (món Chơi, q1, q3), `tray_stomach` (món Chơi, q1, q2, q4), `tray_nose` (món Chơi), `tray_mouth` (q4). *Não bộ và giác quan*: `explore_head` (ô Brain), `q2_brain` (món Chơi, q1, q3, từ `brain`), `w1_ear` (món Chơi), `q5_hand` (món Chơi, w1), `q1_head`, `q1_tummy`, `q1_chest` (q5), `q1` (q6), `q5_banana` (q4). Bài 2 chủ đề này: `tray_knee` (w1). *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), `explore_people` (w2).
 - **Khung:** hình vẽ của Discoverer (1024×768, nền kem) dùng ở thẻ ba lựa chọn 5:2, thẻ hai lựa chọn 17:10 (w1), thẻ từ 2:1: làm mục riêng đệm nền kem hai bên, không cắt mất bộ phận. Thẻ `order_sequence` và món Chơi vuông. Hình câu `true_false` (q2 dạ dày, q6 khuôn người) khung 4:3.
 - **Nếu lệch khung ô Học:** năm ô trộn ba hình dùng lại (thân người có tim và đường máu, sơ đồ thân trên tô phổi, đầu có bộ não nhìn nghiêng) với hai hình vẽ mới. Nếu designer thấy lệch, phương án thay là một bộ năm hình cùng khuôn `explore_inside` (bản gốc và bốn bản tô tim, phổi, dạ dày, não), thêm ba hình vẽ mới; báo phiên chính trước khi đổi.
 - **Màu:** Học: Inside you `nau_dat`, Heart `do_son`, Lungs `cham`, Stomach `vang_hoe`, Brain `gi_dong`. Chơi (giỏ, SK-071): Bên ngoài `vang_hoe`, Bên trong `nau_dat` (như ô Inside you).
@@ -630,4 +642,4 @@ image.alt.vi: Trái tim
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** giỏ "Outside" mở trước. Chạm Bộ não → thẻ lắc, về kệ, đọc "Can you see it in a mirror?". Chạm Tai, Mũi, Bàn tay → vào giỏ, giỏ đóng, giỏ "Inside" mở. Chạm Bộ não, Trái tim, Dạ dày → `messages.done` "Great! Some parts are hidden inside you.", mũi tên sang Quiz.
 - **Khởi động:** w1 → `co-the-cua-em/bo-phan-ben-ngoai-co-the` (bài 2; cần chạy `ids` cho bài 2 trước, nếu không `validate` báo `md_ref_unknown` "chưa có id"), w2 → `sinh-vat-song-o-dau/vat-song-hay-khong-song` (đã có id).
 - **Năm ô Học** (phiên chính chốt 17/11); `est_minutes` vẫn 6 (Còn mở 3 ở `_topic.md`).
-- **Từ EN có thể ngoài Starters/Movers:** heart, lungs, stomach, brain, skull, blood, pumps, breathe, rumble, hidden, mixes, swallow, chest, tummy, jigsaw puzzle, balloon, fist, grown-ups. Nghe thử giọng EN "lungs", "stomach", "rumble"; giọng VI "lồng ngực", "ùng ục", "dạ dày".
+- **Từ EN có thể ngoài Starters/Movers:** heart, lungs, stomach, brain, blood, pumps, breathe, rumble, hidden, mixes, swallow, chest, tummy, jigsaw puzzle, balloon, fist, grown-ups. Nghe thử giọng EN "lungs", "stomach", "rumble"; giọng VI "lồng ngực", "ùng ục", "dạ dày".

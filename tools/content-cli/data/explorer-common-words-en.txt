@@ -3,6 +3,7 @@
 # never of Discoverer or Scientist, because light, sound, rock, air, plant, soil are concept words in their topics.
 # One word per line, base form (stemmed like common-words-en.txt). It can only lower an Explorer K14 count.
 # Source and licence: written for this repo by the dev agent (10/12/2026) from the list pm approved in SK-161; no third-party file.
+# SK-162 bước 0 (phiên chính 10/12/2026): + sour, salty, bitter, prickly (vị/xúc giác bé cảm ngay trên hình, anh em của sweet, soft, hard, smooth đã là chữ thường), clothes, tummy.
 plant
 rubbish
 harm
@@ -22,3 +23,10 @@ flow
 shade
 soil
 human
+ice
+sour
+salty
+bitter
+prickly
+clothes
+tummy

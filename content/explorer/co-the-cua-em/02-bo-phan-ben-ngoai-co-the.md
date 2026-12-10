@@ -19,19 +19,21 @@ vi: Bộ phận bên ngoài cơ thể
 ## Mục tiêu
 en: I can name outside parts and their jobs.
 vi: Em gọi tên được bộ phận bên ngoài và việc của chúng.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-049. Mọi dòng `id:` để trống; chạy `ids` sau bài 1, trước bài 3.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E2 Explorer, ticket SK-162, ngày 10/12/2026 (content-editor V2; bậc ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-049, ngày 17/11/2026.
 > Sườn: lesson 2 `body-parts-on-the-outside` (`docs/oak/human-body-parts.md`). "Vẽ và dán nhãn" thành chỉ hình, chọn hình, xếp hình (SK-049 quyết định 7). Không dùng bài hát của sườn. Bộ phận dạy theo việc (cầm, co, đi); vai, cổ, lưng, mắt cá chân chỉ ở ví dụ.
 > Sửa `body_is_one_part` ở cả ba ý chính, bốn ô Học (nhất là ô Working together), phần Chơi (ba việc, ba bộ phận) và câu q6 (gắn key).
 
 ## Ý chính
-1.en: Your body has many parts.
-1.vi: Cơ thể em có rất nhiều bộ phận.
-2.en: Each part has its own job.
-2.vi: Mỗi bộ phận làm một việc riêng.
-3.en: The parts work together all day.
-3.vi: Các bộ phận cùng làm việc suốt ngày.
+1.en: Hands and fingers are body parts.
+1.vi: Bàn tay và ngón tay là bộ phận cơ thể.
+2.en: Elbows and knees help you bend.
+2.vi: Khuỷu tay và đầu gối giúp em co duỗi.
+3.en: Many parts work together.
+3.vi: Nhiều bộ phận cùng làm việc.
+> Vòng 2 (L5, 11/12): ba ý chính đổi để mỗi ý chung ≥ 2 từ với một ô khác nhau (ô Hands, Elbows and knees, Working together); ý "mỗi bộ phận một việc" nay nằm trong ô và giỏ Chơi. Dev đo lại `--key-points`; ios-dev sửa `KeyPointPicturesTests` dòng `bo-phan-ben-ngoai-co-the`.
 > Từ cụ thể tới trừu tượng: các bộ phận nhìn thấy (bàn tay, khuỷu tay, đầu gối, chân), việc riêng của từng bộ phận, rồi ý nhiều bộ phận cùng làm một việc (đạp xe).
 > VI không để "tay" đứng một mình (bảng Tên gọi ở `_topic.md`): luôn "bàn tay", "cánh tay", "ngón tay", "khuỷu tay".
+> K1–K16 (SK-162, 10/12): bậc **sửa tại chỗ** (trước: K10 trượt q2 hỏi mắt, tai trên đầu mà bài không có ô đầu, q3 dựa `examples`; `kp_pic` ý 1, 3; chữ "fingertips", "bone" ngoài danh sách; `foot` lặp q1, q3, q5; K5 chưa có câu trục) → nay 0/16 (tự soát, chưa chạy máy). K1: câu chính ô Hands "Hands and fingers hold things." không từ mới. K3: tên bộ phận ngoài là tên thấy được, mỗi ô có hình đúng bộ phận (tay, khuỷu tay, chân, người đạp xe). K4: không bộ phận bên trong (bỏ "longest bone"). K6: câu chính + `fact` ≤ 8 từ mỗi câu (ô Together câu chính 8 từ). K10: q2 nay hỏi điều ô Hands dạy (ngón cái), q3 dựa `fact` ô Together. Còn nợ: q4 (tai) không ô nào dạy chỗ của tai, bé dựa hình thẻ và gợi ý; `kp_pic` ý 1, 3 chưa ghép thêm từ (chờ số dev A1). K14: bỏ "fingertips" (→ fingers), "bone". **Bump `version` 1 → 2: q2 (đổi điều được hỏi), q5 (đổi lựa chọn sai: bỏ `foot`, thêm `eye`).**
 
 ## Khởi động
 
@@ -44,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/con-nguoi-cung-la-dong-vat
+> ôn bài con-nguoi-cung-la-dong-vat, ô Needs
 prompt.en: Which one needs food, water and air?
 prompt.vi: Thứ nào cần thức ăn, nước và không khí?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -82,6 +85,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/chim-va-bo-sat
+> ôn bài chim-va-bo-sat, ô Birds
 prompt.en: A hen has a beak and two wings.
 prompt.vi: Con gà mái có mỏ và hai cánh.
 image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
@@ -100,6 +104,7 @@ feedback_false.vi: Gà mái mổ thức ăn bằng chiếc mỏ cứng.
 
 ## Học
 
+> Câu hỏi trục: What jobs do the parts outside your body do? · Những bộ phận bên ngoài cơ thể làm việc gì?
 > Bốn ô theo việc: cầm (bàn tay, ngón tay), co (khuỷu tay, đầu gối), đi (chân, bàn chân), rồi nhiều bộ phận cùng làm việc khi đạp xe (sửa `body_is_one_part`).
 > Không dạy từ "khớp" · "joint" (để dành *Bộ xương và cơ bắp*). Không hỏi đếm ngón tay, ngón chân; ví dụ không khẳng định số ngón.
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q1 (cầm thìa) dựa vào câu chính ô Hands ("hold things") và cảnh bữa ăn ở gợi ý; câu q3 (đứng trên bàn chân) dựa vào câu chính ô Legs and feet và việc bé tự biết; câu q4 (từ đầu tới ngón chân) dựa vào ba thẻ hình (tai, đầu gối, bàn chân) và cụm "head to toe" bé quen (`toe` là từ `extra`, không ở `term_keys`, nên trang Từ mới không có; tester lô 2 Nên sửa 1); câu q5 (DOK 2) vẫn dựa vào câu chính ô Elbows and knees. Ví dụ ô Working together (bàn tay, chân, mắt khi đạp xe) không chuyển: câu chính đã nói "many parts work together", câu q6 (DOK 2) áp sang cảnh chạy bắt bóng. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
@@ -118,8 +123,8 @@ label.vi: Bàn tay
 color: vang_hoe
 sentence.en: Hands and fingers hold things.
 sentence.vi: Bàn tay và ngón tay cầm nắm đồ vật.
-fact.en: Your thumb can touch your other fingertips.
-fact.vi: Ngón tay cái chạm được vào đầu các ngón tay khác.
+fact.en: Your thumb can touch each finger.
+fact.vi: Ngón tay cái chạm được vào từng ngón tay khác.
 > [CẦN KIỂM] Ngón cái của người xoay đối diện được với các ngón khác, chạm được vào đầu từng ngón, nhờ vậy cầm nắm chắc. Nguồn (đã mở 26/11): Medical News Today, "Is the thumb a finger and what is its function?", https://www.medicalnewstoday.com/articles/is-a-thumb-a-finger ("Its unique position and proportional length allow the thumb to firmly contact the other fingers"); Visible Body, "Fingers and Thumbs", https://www.visiblebody.com/blog/a-digital-post-fingers-and-thumbs ("Then touch the tip of your thumb to the tip of each of your other fingers." · "the opposition of the thumb and digits"). Hai nguồn uy tín trung bình (nguồn y khoa chuẩn chặn máy); tester mở lại. SK-111 giữ cờ: nguồn đỡ đúng ý nhưng chính dòng ghi uy tín trung bình, chờ tester mở nguồn y khoa.
 > Việc bé tự thử được (chạm ngón cái vào từng đầu ngón). Không đếm ngón (ghi chú trên). Không trùng `fact` thẻ ngón tay (dấu vân tay) và câu ví dụ từ `finger` (cầm bút chì). VI dùng "ngón cái", "ngón tay", không "tay" đứng một mình.
 image.brief: Dùng lại hình `explore_think` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): child hands jigsaw puzzle table top view
@@ -161,10 +166,10 @@ label.vi: Chân và bàn chân
 color: gi_dong
 sentence.en: Legs and feet help you walk and run.
 sentence.vi: Chân và bàn chân giúp em đi và chạy.
-fact.en: Your longest bone is in your leg.
-fact.vi: Khúc xương dài nhất của em nằm ở chân.
-> Đã kiểm SK-111 (Cleveland Clinic, NLM MeSH) Xương đùi là xương dài nhất cơ thể người. Nguồn (đã mở 26/11): Cleveland Clinic, "Femur", https://my.clevelandclinic.org/health/body/22503-femur ("The femur is the longest, strongest bone in your body."); US National Library of Medicine, MeSH "Femur", https://meshb.nlm.nih.gov/record/ui?ui=D005269 ("The longest and largest bone of the skeleton, it is situated between the hip and the knee.").
-> Không số (không "206 bones"), không chữ "femur". Luật 7: ảnh đôi chân đá bóng, không thấy xương.
+fact.en: Your feet carry you all day.
+fact.vi: Đôi bàn chân đưa em đi suốt ngày.
+> SK-162 (10/12): `fact` cũ "Your longest bone is in your leg." bỏ (xương là bộ phận bên trong, bé không thấy, không so sánh bé cảm được; thuật ngữ "bone"). `fact` mới nói điều bé tự thấy trong ngày (đi suốt ngày), không số, không cần nguồn. Nguồn dưới là của `fact` cũ, giữ để lưu. Đã kiểm SK-111 (Cleveland Clinic, NLM MeSH) Xương đùi là xương dài nhất cơ thể người. Nguồn (đã mở 26/11): Cleveland Clinic, "Femur", https://my.clevelandclinic.org/health/body/22503-femur ("The femur is the longest, strongest bone in your body."); US National Library of Medicine, MeSH "Femur", https://meshb.nlm.nih.gov/record/ui?ui=D005269 ("The longest and largest bone of the skeleton, it is situated between the hip and the knee.").
+> Không số, không chữ "bone", "femur". Luật 7: ảnh đôi chân đá bóng, khớp `fact` mới.
 image.brief: Dùng lại hình `explore_move` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): child legs kicking football grass
 image.alt.en: Legs kicking a ball
 image.alt.vi: Đôi chân đang đá bóng
@@ -181,8 +186,8 @@ label.vi: Cùng làm việc
 color: nau_dat
 sentence.en: Many parts work together to ride a bike.
 sentence.vi: Nhiều bộ phận cùng làm việc khi em đạp xe.
-fact.en: Keeping your balance uses many body parts.
-fact.vi: Muốn giữ thăng bằng, em cần nhiều bộ phận.
+fact.en: Eyes, hands and feet work together.
+fact.vi: Mắt, bàn tay và bàn chân cùng làm việc.
 > Đã kiểm SK-111 (NIDCD, Cleveland Clinic) Giữ thăng bằng cần tai trong, mắt, cơ và khớp cùng làm việc. Nguồn (đã mở 26/11): US National Institute on Deafness and Other Communication Disorders, "Balance Disorders", https://www.nidcd.nih.gov/health/balance-disorders ("Your sense of balance relies on a series of signals to your brain from several organs and structures in your body"); Cleveland Clinic, "Vestibular System", https://my.clevelandclinic.org/health/body/vestibular-system ("Your brain integrates this data with sensory information from your eyes, muscles and joints.").
 > Đổi 26/11 (chốt nguồn): bản trước "Even standing still uses lots of parts." · "Cả lúc đứng yên, em cũng dùng nhiều bộ phận." chỉ đỡ một phần (không nguồn nào nói "đứng yên"). Ý bất ngờ: giữ thăng bằng (lúc đạp xe) cần nhiều bộ phận, không chỉ chân. Gần ý `fact` ô Hear bài 4 ("Your ears help you keep your balance."): hai bài khác nhau, ý bổ sung nhau. Không nói "não điều khiển" (ranh giới *Não bộ và giác quan*). Không chữ "one part" của câu q6.
 image.brief: Dùng lại hình `tray_bike` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): child riding bicycle helmet back view
@@ -287,8 +292,8 @@ label.en: Finger
 label.vi: Ngón tay
 group: tray_hold
 image.brief: [hình vẽ] Đầu ngón trỏ của một bạn nhỏ chạm nhẹ lên mặt bàn gỗ, vẽ cận cảnh gần thực tế, chỉ thấy ngón trỏ và một phần bàn tay; không có chữ; nền kem trơn, cùng nét với bộ giác quan. Ảnh gốc chuyển chỗ từ món khay cũ `tray_fingertip` bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin` về đây (SK-117 lô 5, khay Discoverer bỏ), giữ đúng hình đã vẽ.
-image.alt.en: A fingertip touching a table
-image.alt.vi: Đầu ngón tay chạm mặt bàn
+image.alt.en: A finger touching a table
+image.alt.vi: Ngón tay chạm mặt bàn
 feedback.en: Try picking up one grain of rice.
 feedback.vi: Em thử nhặt một hạt cơm xem.
 
@@ -315,6 +320,7 @@ id: 4aea4036-3f1e-43da-b276-cfbde9238ae0
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Hands (câu chính "Hands and fingers hold things.")
 prompt.en: Which part helps you hold a spoon?
 prompt.vi: Bộ phận nào giúp em cầm thìa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -359,29 +365,31 @@ image.alt.vi: Một bàn tay
 ### q2
 id: 79eab74c-6c9b-4934-8671-33a2b98ab8c8
 format: true_false
-version: 1
+version: 2
 dok: 1
-prompt.en: Your eyes and ears are on your head.
-prompt.vi: Mắt và tai nằm trên đầu em.
-image.brief: Dùng lại hình `q1_head` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
-image.alt.en: A child, the head shaded yellow
-image.alt.vi: Bạn nhỏ, phần đầu tô màu vàng
+> dựa trên ô Hands (`fact` "Your thumb can touch each finger.")
+prompt.en: Your thumb can touch your other fingers.
+prompt.vi: Ngón tay cái chạm được vào các ngón tay khác.
+image.brief: Dùng lại hình `tray_finger` (cùng bài; designer 11/12 đã trỏ `q2` `same_as` `tray_finger`).
+image.alt.en: A finger touching a table
+image.alt.vi: Ngón tay chạm mặt bàn
 answer: true
-hint.en: Look at the yellow part of the child.
-hint.vi: Em nhìn phần tô màu vàng trên người bạn nhỏ nhé.
-explanation_correct.en: Yes! Your nose and mouth are there, too.
-explanation_correct.vi: Đúng rồi! Mũi và miệng cũng nằm trên đầu.
-explanation_wrong.en: This is true. They are on your head.
-explanation_wrong.vi: Câu này đúng. Mắt và tai nằm trên đầu em.
-feedback_false.en: Ears are on the sides of your head.
-feedback_false.vi: Tai nằm ở hai bên đầu em.
-> DOK 1: nhìn hình khuôn người tô đầu và nhớ lại chỗ các bộ phận. "Trên đầu" cho bộ phận bên ngoài (bảng Tên gọi).
+hint.en: Try it with your own hand.
+hint.vi: Em thử bằng bàn tay của mình nhé.
+explanation_correct.en: Yes! Your thumb helps you pick things up.
+explanation_correct.vi: Đúng rồi! Ngón tay cái giúp em nhặt đồ vật.
+explanation_wrong.en: This is true. Your thumb touches each finger.
+explanation_wrong.vi: Câu này đúng. Ngón tay cái chạm được vào từng ngón.
+feedback_false.en: Touch each finger with your thumb.
+feedback_false.vi: Em chạm ngón cái vào từng ngón tay xem.
+> SK-162 (10/12, bump 1 → 2): câu cũ "Your eyes and ears are on your head." (hình `q1_head`) bỏ vì bài không có ô đầu (K10, bé không có chỗ để học). Câu mới hỏi điều ô Hands dạy (ngón cái chạm từng ngón), bé tự thử được. DOK 1: nhớ lại `fact`. Đáp án Đúng (như câu cũ), nên dùng `feedback_false`. Hình `q1_head` hết dùng ở bài này (grep: `ct/03` q5 vẫn dùng làm lựa chọn, khoá giữ). Hình mới `tray_finger` cho câu `true_false` khung 4:3 (designer thêm mục chọn ảnh `q2` `same_as` `tray_finger`).
 
 ### q3
 id: 214f14c2-ffbe-4f39-bd6e-ae3f7c3e2c0e
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Working together (câu chính và `fact` "Eyes, hands and feet work together.")
 prompt.en: You ride a bike. Which part watches the road?
 prompt.vi: Em đạp xe. Bộ phận nào nhìn đường?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -427,20 +435,22 @@ image.alt.vi: Một bàn chân có các ngón chân
 ### q4
 id: b31d398f-feee-402c-823d-86ef24273ace
 format: order_sequence
-version: 1
+version: 2
 dok: 2
-prompt.en: Order from head to toe.
-prompt.vi: Xếp từ đầu đến chân.
+> dựa trên ô Elbows and knees (khuỷu tay, đầu gối), ô Legs and feet (bàn chân)
+> SK-162 vòng 2 (L21, 11/12, bump 1 → 2): thẻ `q4_ear` (tai, không ô nào dạy) thay `q4_elbow` (khuỷu tay, dạy ở ô Elbows and knees); đáp án nay q4_elbow, q4_knee, q4_foot; `prompt` "Order from top to bottom." Khi đứng thẳng, khuỷu tay ở trên đầu gối. Khoá JSON `q4.q4_ear` **giữ** (chủ đề khác mượn); dev/designer thêm `q4.q4_elbow` `same_as` `tray.tray_elbow` (thẻ vuông). `tray_elbow` có thêm một chỗ (q4): designer xem `places_in_lesson`.
+prompt.en: Order from top to bottom.
+prompt.vi: Xếp từ trên xuống dưới.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-answer: q4_ear, q4_knee, q4_foot
-hint.en: Start with the part on your head.
-hint.vi: Em bắt đầu từ bộ phận nằm trên đầu nhé.
+answer: q4_elbow, q4_knee, q4_foot
+hint.en: Start with the part on your arm.
+hint.vi: Em bắt đầu từ bộ phận nằm trên cánh tay nhé.
 explanation_correct.en: Yes! Your knee is halfway down your leg.
 explanation_correct.vi: Đúng rồi! Đầu gối nằm ở khoảng giữa chân.
-explanation_wrong.en: The order is ear, knee, then foot.
-explanation_wrong.vi: Thứ tự là tai, đầu gối, rồi bàn chân.
+explanation_wrong.en: The order is elbow, knee, then foot.
+explanation_wrong.vi: Thứ tự là khuỷu tay, đầu gối, rồi bàn chân.
 > DOK 2: bé so chỗ ba bộ phận trên cơ thể rồi xếp từ trên xuống. Khi đứng thẳng, tai luôn ở trên đầu gối, đầu gối ở trên bàn chân: đúng một thứ tự. Gợi ý chỉ nhắc một đầu dải. Thẻ trong file không theo thứ tự đúng.
 > "Toe" bé đã gặp ở ví dụ ô Legs and feet và từ `toe` (từ SK-070 lô 2 ví dụ không còn được đọc; `toe` không ở `term_keys` nên trang Từ mới cũng không có). Bé xếp nhờ ba thẻ hình và gợi ý "Start with the part on your head."; thẻ bàn chân thấy rõ ngón chân.
 > [CẦN KIỂM] Khi đứng thẳng, tai ở trên đầu gối, đầu gối ở trên bàn chân.
@@ -459,18 +469,19 @@ image.brief: Dùng lại hình `q5_toe` ở bài `nao-bo-va-giac-quan/day-than-k
 image.alt.en: A foot with toes
 image.alt.vi: Một bàn chân có các ngón chân
 
-#### item q4_ear
-label.en: ear
-label.vi: tai
-image.brief: Dùng lại hình `w1_ear` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
-image.alt.en: An ear
-image.alt.vi: Một cái tai
+#### item q4_elbow
+label.en: elbow
+label.vi: khuỷu tay
+image.brief: Dùng lại hình `tray_elbow`.
+image.alt.en: An elbow
+image.alt.vi: Khuỷu tay
 
 ### q5
 id: 9fde296a-edc6-46e7-b2f0-1dbebf8cfdc0
 format: single_choice
-version: 1
+version: 2
 dok: 2
+> dựa trên ô Elbows and knees (câu chính "Elbows and knees help you bend.")
 prompt.en: Which part bends when you brush your teeth?
 prompt.vi: Bộ phận nào gập lại khi em đánh răng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -503,15 +514,16 @@ image.brief: Dùng lại hình `tray_elbow`.
 image.alt.en: An elbow
 image.alt.vi: Khuỷu tay
 
-#### option q5_foot
+#### option q5_eye
 correct: false
-feedback.en: A foot helps you stand at the sink.
-feedback.vi: Bàn chân giúp em đứng cạnh bồn rửa.
-label.en: foot
-label.vi: bàn chân
-image.brief: Dùng lại hình `q5_toe` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
-image.alt.en: A foot with toes
-image.alt.vi: Một bàn chân có các ngón chân
+feedback.en: Your eye helps you see the brush.
+feedback.vi: Mắt giúp em nhìn thấy bàn chải.
+label.en: eye
+label.vi: mắt
+image.brief: Dùng lại hình `q3_eye` (cùng bài, cùng khung 5:2; designer 11/12 thay `w1_eye` khác bài để khỏi lệch khung).
+image.alt.en: An eye
+image.alt.vi: Một con mắt
+> SK-162 (10/12, bump): lựa chọn `q5_foot` bỏ (`foot` lặp ở q1, q3, q5: `twice_in_run`), thay `q5_eye` (khoá lựa chọn mới; dev và designer đổi `q5.q5_foot` → `q5.q5_eye` `same_as` `w1_eye`).
 
 ### q6
 id: d1f796ea-8cd6-4273-93a6-72b880cacabe
@@ -519,6 +531,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: body_is_one_part
+> dựa trên ô Working together (câu chính "Many parts work together to ride a bike.")
 prompt.en: Your whole body is just one part.
 prompt.vi: Cả cơ thể em chỉ là một bộ phận.
 image.brief: Dùng lại hình `explore_faster` ở bài `ho-hap/tho-khi-chay-nhay`. Từ khoá tìm ảnh (EN): children silhouettes playing sunset
@@ -579,8 +592,8 @@ term.vi: ngón tay
 example.en: I hold a pencil with my fingers.
 example.vi: Em cầm bút chì bằng các ngón tay.
 image.brief: Dùng lại hình `tray_finger`.
-image.alt.en: A fingertip touching a table
-image.alt.vi: Đầu ngón tay chạm mặt bàn
+image.alt.en: A finger touching a table
+image.alt.vi: Ngón tay chạm mặt bàn
 
 ## Thưởng
 
@@ -595,8 +608,8 @@ tag.vi: Cầm và nhặt đồ vật
 fact.en: Nobody else has fingerprints like yours.
 fact.vi: Không ai có dấu vân tay giống hệt em.
 image.brief: Dùng lại hình `tray_finger`.
-image.alt.en: A fingertip touching a table
-image.alt.vi: Đầu ngón tay chạm mặt bàn
+image.alt.en: A finger touching a table
+image.alt.vi: Ngón tay chạm mặt bàn
 > [CẦN KIỂM] Dấu vân tay mỗi người là riêng, kể cả anh chị em sinh đôi cùng trứng.
 > Bộ `set: body` đã có; thẻ Ngón tay chưa có.
 
@@ -613,7 +626,7 @@ image.alt.vi: Đầu ngón tay chạm mặt bàn
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (elbow, knee). Chơi `sort_into_groups` (SK-071 bước 2, từng giỏ một): ba giỏ (`tray_hold`, `tray_bend`, `tray_walk`, theo thứ tự mở), năm thẻ (hai, hai, một), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`body_is_one_part`). Không có `labels` ở câu `true_false`.
-- **Thứ tự đúng `order_sequence` q4:** `q4_ear`, `q4_knee`, `q4_foot` (thẻ trong file: `q4_knee`, `q4_foot`, `q4_ear`).
+- **Thứ tự đúng `order_sequence` q4:** `q4_elbow`, `q4_knee`, `q4_foot` (thẻ trong file: `q4_knee`, `q4_foot`, `q4_elbow`; vòng 2 SK-162 đổi từ `q4_ear`).
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 chỗ hai (trên hai), q1 chỗ ba, q3 chỗ một, q5 chỗ hai.
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** giỏ "For holding" mở trước. Chạm Đầu gối → thẻ lắc, về kệ, đọc "Sit down. Where does your leg fold?". Chạm Bàn tay, Ngón tay → vào giỏ, giỏ đóng, giỏ "For bending" mở. Chạm Bàn chân → về kệ, đọc "What touches the floor when you step?". Chạm Khuỷu tay, Đầu gối → giỏ đóng, giỏ "For walking" mở. Chạm Bàn chân → vào giỏ → `messages.done` "Great! Each part has its own job.", mũi tên sang Quiz.
 - **Khởi động:** w1 → `co-the-cua-em/con-nguoi-cung-la-dong-vat` (bài 1; cần chạy `ids` cho bài 1 trước, nếu không `validate` báo `md_ref_unknown` "chưa có id"), w2 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (đã có id).

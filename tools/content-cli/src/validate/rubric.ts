@@ -101,9 +101,14 @@ export function countedNumbers(text: string): { text: string; value: number }[] 
 
 const keysIn = (text: string) => ` ${phraseKeys(text).join(" ")} `;
 
-/** "X is a/an …", "… is called …", "we call …", "… gọi là …": a definition, not a familiar opening. */
+/**
+ * "X is a/an …", "X is the place where …", "X is where …", "… is called …", "we call …", "… gọi là …":
+ * a definition, not a familiar opening. (SK-162 D0.2: "is the place where …" and "is where …" are definitions too.)
+ */
 export function definitionShape(en: string, vi = ""): string | undefined {
-  const match = /\b(?:is|are)\s+(?:a|an)\b[^.!?]*/i.exec(en) ?? /\b(?:is|are|was|were)\s+called\b[^.!?]*|\bwe call\b[^.!?]*|\bis known as\b[^.!?]*/i.exec(en);
+  const match = /\b(?:is|are)\s+(?:a|an)\b[^.!?]*/i.exec(en)
+    ?? /(?<!\b(?:here|this|that|it|there)\s+)\b(?:is|are)\s+(?:the\s+place\s+)?where\b[^.!?]*/i.exec(en) // not "This is where I sleep", "Here is the place where we play" (a scene the child sees)
+    ?? /\b(?:is|are|was|were)\s+called\b[^.!?]*|\bwe call\b[^.!?]*|\bis known as\b[^.!?]*/i.exec(en);
   if (match) return `dạng định nghĩa ("${match[0].trim().slice(0, 40)}")`;
   const viMatch = /(?:được\s+)?gọi\s+là/iu.exec(vi);
   return viMatch ? `dạng định nghĩa ("${viMatch[0]}" ở bản VI)` : undefined;

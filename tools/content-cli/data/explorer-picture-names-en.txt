@@ -44,6 +44,29 @@ moss
 vine
 sensitive plant
 fern
+# SK-162 (D0.1), list pm approved 10/12/2026 for lot E2 (#4 noi-song-tren-trai-dat, #5 thoi-tiet-va-cac-mua, #6 co-the-cua-em):
+polar bear
+seal
+arctic fox
+walrus
+emperor penguin
+whale
+gibbon
+hornbill
+sloth
+fiddler crab
+crane
+camel
+fennec fox
+giraffe
+cicada
+# things you can hold or see (clothes, weather things, a tool)
+raincoat
+scarf
+coat
+t-shirt
+puddle
+torch
 # --- outer body parts ---
 fur
 feathers
@@ -57,3 +80,22 @@ tail
 stem
 roots
 bark
+hump
+# SK-162 (D0.1, addendum 10/12/2026, approved by the main session from the lesson writer's proposal): animals, plants and outer parts of an animal
+reindeer
+snowy owl
+wildebeest
+lion
+elephant
+macaw
+poison dart frog
+egret
+climbing perch
+lotus
+clownfish
+sea turtle
+lizard
+date palm
+tusk
+flipper
+claw

@@ -19,7 +19,7 @@ vi: Mùa lại về
 ## Mục tiêu
 en: I can tell how a year's weather changes.
 vi: Em kể được thời tiết đổi ra sao trong một năm.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-050. Mọi dòng `id:` để trống; chạy `ids` sau bài 5 (Khởi động trỏ bài 5 và bài 2 của chủ đề này).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E2 (SK-162, content-editor V1, 10/12): bậc sửa tại chỗ (G5: w1, q5 bump; fact én, reflect bỏ).
 > Chủ đề mới, không bám sườn lesson nào (`_topic.md` mục Nguồn). Mục tiêu tám từ EN (lệch đề xuất PM, đã ghi ở `_topic.md` mục Lệch).
 > Bài tổng kết (`review`): gom bài 1 tới 5. Đặt hai cách chia mùa cạnh nhau (có nơi bốn mùa, có nơi mùa mưa và mùa khô; trước SK-075 nói theo miền Bắc, miền Nam), nói mùa quay lại mỗi năm, và mặc theo mùa. Không dạy vì sao có mùa; không nói "mùa đông ngày càng ấm" (để dành Scientist số mười sáu).
 > Sửa `same_weather_all_year` ở ý chính một, bốn ô Học, kệ Chơi (ba mùa, ba kiểu đồ) và câu q6 (gắn key).
@@ -32,6 +32,7 @@ vi: Em kể được thời tiết đổi ra sao trong một năm.
 2.vi: Năm nào các mùa cũng quay lại.
 3.en: We dress for hot days and cold days.
 3.vi: Ngày nóng, ngày lạnh, mình mặc khác nhau.
+> K1–K16 (SK-162, 10/12): bậc sửa tại chỗ. K1, K3: ô đầu "Four seasons" câu chính nêu "bốn mùa" cạnh hình ghép bốn mùa; tên mùa đã học ở bài 2 và 3. K5: mạch tổng kết hai kiểu nơi → quần áo → mùa quay lại. K8: ý 1 → ô Four seasons, ý 2 → ô Again and again, ý 3 → ô Clothes. K14 dự kiến 0 (change, warm, clothes là chữ thường hoặc đã học; bỏ reflect, swallows). G5: ô Four seasons, ô Rainy and dry, `fact` én đều là ví dụ chung nơi khác; w1, q5 hết Tết làm chữ chính (Tết chỉ còn ở hình, w1).
 > Chữ chốt ở `_topic.md`. Từ cụ thể tới trừu tượng: thời tiết đổi theo mùa ở hai kiểu nơi (bé thấy được), rồi mùa quay vòng, rồi việc bé làm theo mùa (mặc đồ). Ý chính ba quay về điều cụ thể để bài kết thúc bằng việc bé tự làm được.
 > SK-075 (27/11): ý chính ba cũ "We dress to suit each season." · "Mỗi mùa mình mặc cho hợp." không chung từ nào với ô "Clothes"; câu mới chung `hot`, `day`, `cold`. Tám từ EN. Lời nhắn `balanced` của khay giữ "We dress to suit each season." (đúng với mọi bộ ba đạt).
 > Ghép ý chính (theo `validate --key-points` 28/11): ý một ghép ô "Four seasons" (chung `weather`, `season`), ý hai ghép ô "Again and again" (chung `com`, `back`, `year`), ý ba ghép ô "Clothes" (chung `hot`, `day`, `cold`). Ô "Rainy and dry" không có ý chính.
@@ -43,22 +44,24 @@ vi: Em kể được thời tiết đổi ra sao trong một năm.
 ### w1
 id: 7c121ce7-87ab-44d9-a95f-6edcf81b8bf9
 format: single_choice
-version: 1
+version: 2
+> `version` 1 → 2 (SK-162, 10/12, G5): đổi điều được hỏi, từ "dịp nào đến vào khoảng đầu năm" sang "dịp nào cùng đón năm mới" (khớp câu chính mới ô Tet bài 5); đáp án vẫn Tết; giải thích bỏ bánh chưng.
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/muoi-hai-thang
-prompt.en: Which comes near the start of the year?
-prompt.vi: Dịp nào đến vào khoảng đầu năm?
+> ôn bài muoi-hai-thang, ô Tet
+prompt.en: Which one celebrates a new year?
+prompt.vi: Dịp nào cùng đón năm mới?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of the order of the year.
-hint.vi: Em nghĩ về thứ tự các dịp trong năm nhé.
-explanation_correct.en: Yes! Families wrap banh chung for Tet.
-explanation_correct.vi: Đúng rồi! Nhà nhà gói bánh chưng đón Tết.
-explanation_wrong.en: The answer is Tet. It comes early in the year.
-explanation_wrong.vi: Đáp án là Tết. Tết đến vào khoảng đầu năm.
-> Ôn câu chính ô Tet bài 5. Lựa chọn là dịp: ảnh là dấu hiệu (bánh chưng, bãi biển), `label` gọi tên dịp. Gợi ý là cách nghĩ (thứ tự trong năm, câu q4 bài 5), không gọi tên dịp nào.
+hint.en: Think of people having a party.
+hint.vi: Em nghĩ tới lúc mọi người cùng vui chơi nhé.
+explanation_correct.en: Yes! Tet is a new year time.
+explanation_correct.vi: Đúng rồi! Tết là dịp đón năm mới.
+explanation_wrong.en: The answer is Tet. A new year starts.
+explanation_wrong.vi: Đáp án là Tết. Lúc ấy năm mới bắt đầu.
+> Ôn câu chính và `fact` ô Tet bài 5 (đã bỏ chữ "banh chung" khỏi giải thích; bánh chưng chỉ là hình). Lựa chọn là dịp: ảnh là dấu hiệu (bánh chưng, bãi biển), `label` gọi tên dịp. Gợi ý là cách nghĩ (thứ tự trong năm, câu q4 bài 5), không gọi tên dịp nào.
 
 #### option w1_tet
 correct: true
@@ -85,6 +88,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/mua-xuan-va-mua-he
+> ôn bài mua-xuan-va-mua-he, ô Summer
 prompt.en: Summer days are short.
 prompt.vi: Ngày mùa hè ngắn.
 image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Delonix regia
@@ -109,6 +113,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/con-vat-an-gi
+> ôn bài con-vat-an-gi, ô Plant-eaters
 prompt.en: A buffalo eats small fish.
 prompt.vi: Con trâu ăn cá nhỏ.
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
@@ -128,6 +133,8 @@ feedback_true.vi: Con mèo thích ăn cá.
 
 ## Học
 
+> Câu hỏi trục: How does the weather change through the year? · Thời tiết đổi thế nào trong một năm?
+> Trật tự ô (K5): hai kiểu nơi (bốn mùa, mùa mưa và mùa khô) → quần áo theo mùa → mùa quay lại.
 > Bốn ô, theo `_topic.md` mục Bài 6: hai kiểu nơi (bốn mùa; mùa mưa và mùa khô), quần áo theo mùa, mùa quay lại. Hai ô đầu đặt hai cách chia cạnh nhau; không nói "Việt Nam có bốn mùa" hay "Việt Nam có hai mùa". SK-075 (27/11): hai ô đầu thôi gọi theo miền.
 > Chữ dạy trước cho Quiz: câu chính và ví dụ hai ô Clothes (q1, q4); câu chính ô Again and again (q2, q5); ví dụ hai ô North (q3: thu mát; lá vàng đã dạy ở bài 3); ví dụ ô North và ô South (q6). Từ SK-070 lô 2 ví dụ không còn được đọc; xem dòng `>` dưới (mỗi câu vẫn có câu chính hay hình để dựa).
 > Không bản đồ, không chữ, không người nhìn rõ mặt.
@@ -193,8 +200,9 @@ label.vi: Quần áo theo mùa
 color: vang_hoe
 sentence.en: Thin clothes for hot days, coats for cold.
 sentence.vi: Ngày nóng mặc đồ mỏng, ngày lạnh mặc áo khoác.
-fact.en: Light-coloured clothes reflect more sunlight.
-fact.vi: Quần áo sáng màu hắt lại nhiều nắng hơn.
+fact.en: Light clothes feel cooler in the sun.
+fact.vi: Quần áo sáng màu mặc nắng thấy mát hơn.
+> [CẦN KIỂM] SK-162 (10/12): vải sáng màu hấp thụ ít nắng hơn vải tối nên mặc mát hơn (so sánh quần áo sáng và tối màu).
 > Đã kiểm SK-111 (US National Weather Service, Frontiers for Young Minds) Màu sáng hắt lại nhiều ánh nắng hơn màu tối. Nguồn (đã mở 26/11): US National Weather Service, "During a Heat Wave", https://www.weather.gov/safety/heat-during ("Wear lightweight, loose fitting, light-colored clothing to reflect heat and sunlight."); Frontiers for Young Minds, https://kids.frontiersin.org/articles/10.3389/frym.2023.1113553 ("The white car reflects a bigger amount of the incoming solar radiation"; trang nói xe, cùng nguyên lý).
 > Đổi 26/11 (chốt nguồn): bản trước "White clothes stay cooler in the sun." · "Quần áo trắng mặc dưới nắng mát hơn." chỉ đỡ một phần (một trang là lời khuyên, một trang nói xe); câu mới sát chữ NWS. "Light-coloured" là một từ (gạch nối); EN năm từ, chữ in mười ba. Không chữ "cold days to hot days" của câu q4 (DOK 2). Không trùng câu ví dụ từ `clothes`, `t_shirt`. Luật 7: hình ba chiếc áo; câu nói chung về màu sáng, không tả áo nào trong hình.
 image.brief: [sơ đồ ghép ảnh] Ba ảnh đồ vật đã có, cắt vuông cùng cỡ, giữa các ô có khe hở mỏng màu nền; hai ô trên: áo phao `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (trên trái), áo tay dài `q4_long_sleeve` (trên phải); một ô dưới ở giữa: áo cộc tay `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`; đọc theo hàng vẫn từ dày tới mỏng. Bản 2:1 của từ `clothes` giữ một hàng ba ô cùng thứ tự. Không người mặc, không chữ, không mũi tên, không viền nét quanh ô.
@@ -215,9 +223,9 @@ label.vi: Lại về
 color: gi_dong
 sentence.en: Spring comes back every year.
 sentence.vi: Năm nào mùa xuân cũng quay lại.
-fact.en: Many swallows come back to old nests.
-fact.vi: Nhiều chú chim én bay về tổ cũ.
-> [CẦN KIỂM] Nhiều chim én quay về chỗ làm tổ cũ năm này qua năm khác, có khi dùng lại tổ cũ. Nguồn (đã mở 26/11): Rutgers Cooperative Extension, FS1378, https://extension.rutgers.edu/FS1378/ ("individuals often return to the same nesting sites year after year."); US Fish & Wildlife Service, "Nuisance swallows", https://fws.gov/story/nuisance-swallows ("they may use old nests" · "old nests can be reused … before the birds arrive from winter migration"). Nguồn nói én ở Bắc Mỹ. **Đỡ một phần** (tester lô 2 góp ý 8): trang mở được cho máy (Rutgers) nói "nesting sites", chữ "old nests" chỉ ở trang FWS chặn máy; người duyệt mở FWS bằng trình duyệt. SK-111 giữ cờ: nguồn đỡ một phần (SK-082 đã liệt kê).
+fact.en: Many birds come back every year.
+fact.vi: Mỗi năm, nhiều loài chim lại bay về.
+> (đã bỏ, SK-162: bỏ chữ "swallows" để K14; `fact` nay là điều chung, không số liệu; cờ dưới đây nói chim én, chỉ còn giá trị lịch sử) Nhiều chim én quay về chỗ làm tổ cũ năm này qua năm khác, có khi dùng lại tổ cũ. Nguồn (đã mở 26/11): Rutgers Cooperative Extension, FS1378, https://extension.rutgers.edu/FS1378/ ("individuals often return to the same nesting sites year after year."); US Fish & Wildlife Service, "Nuisance swallows", https://fws.gov/story/nuisance-swallows ("they may use old nests" · "old nests can be reused … before the birds arrive from winter migration"). Nguồn nói én ở Bắc Mỹ. **Đỡ một phần** (tester lô 2 góp ý 8): trang mở được cho máy (Rutgers) nói "nesting sites", chữ "old nests" chỉ ở trang FWS chặn máy; người duyệt mở FWS bằng trình duyệt. SK-111 giữ cờ: nguồn đỡ một phần (SK-082 đã liệt kê).
 > Đổi 26/11 (chốt nguồn): bản trước "Each spring, swallows return to old nests." · "Mỗi mùa xuân, chim én lại bay về tổ cũ." quá tuyệt đối (nguồn nói "often", "may").
 > `fact` thêm một ví dụ "mùa quay lại" (ý chính hai) bằng con vật, không chép ví dụ "after winter, spring again" và chữ câu q2 ("The seasons come back every year."). Nối với `fact` ô "Back to school" bài 5 (chim bay đi khi hè qua). Luật 7: ảnh cành hoa đào, không thấy chim.
 image.brief: Dùng lại hình `explore_spring` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Prunus persica blossom
@@ -321,6 +329,7 @@ id: 4a2368dd-91de-44fc-bbfe-de859ea15e7c
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Clothes
 prompt.en: Which one do you wear on cold days?
 prompt.vi: Ngày lạnh, em mặc gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -369,6 +378,7 @@ id: 7b513677-91df-442c-8327-d00c57e8c96c
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Again and again
 prompt.en: The seasons come back every year.
 prompt.vi: Năm nào các mùa cũng quay lại.
 image.brief: Dùng lại hình `explore_spring` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Prunus persica blossom
@@ -390,6 +400,7 @@ id: 5547e716-c769-4fe1-9dad-c0972d0ca8e9
 format: true_false
 version: 1
 dok: 1
+> ôn bài mua-thu-va-mua-dong, ô Autumn
 prompt.en: Some leaves turn yellow in autumn.
 prompt.vi: Mùa thu, có cây lá chuyển vàng.
 image.brief: Dùng lại hình `q4_yellow` ở bài `thoi-tiet-va-cac-mua/mua-thu-va-mua-dong`. Từ khoá tìm ảnh (EN): autumn leaf on branch
@@ -412,6 +423,7 @@ id: d77c5ccd-cf7a-4158-adb0-81150b29770a
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Clothes (hình ba chiếc áo từ dày tới mỏng)
 prompt.en: Order from cold days to hot days.
 prompt.vi: Em xếp từ ngày lạnh tới ngày nóng nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -430,16 +442,16 @@ explanation_wrong.vi: Thứ tự là áo khoác, áo tay dài, rồi áo cộc t
 #### item q4_tshirt
 label.en: T-shirt
 label.vi: áo cộc tay
-image.brief: Dùng lại hình `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): plain t-shirt
+image.brief: [ảnh] → designer (SK-162 vòng 2, L15): một chiếc áo cộc tay trơn màu, khác `tray_tshirt` (màu hoặc góc khác), trải phẳng hoặc trên móc, ảnh dọc cho thẻ xếp thứ tự; không người mặc, không chữ, không hình in, không nhãn hiệu; chỉ CC0, PD, CC BY. Thay ảnh dùng lại để hết `option_and_card` với `q1_tshirt`. Từ khoá tìm ảnh (EN): plain t-shirt flat; short sleeve shirt
 image.alt.en: A short-sleeved T-shirt
 image.alt.vi: Chiếc áo cộc tay
 
 #### item q4_coat
 label.en: coat
 label.vi: áo khoác
-image.brief: Dùng lại hình `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): winter coat hanger
-image.alt.en: A warm coat on a hanger
-image.alt.vi: Chiếc áo khoác ấm trên móc
+image.brief: [ảnh] → designer (SK-162 vòng 2, L15): một chiếc áo khoác dày trơn màu, khác `explore_cold` (màu hoặc góc khác), trên móc hoặc trải phẳng, ảnh dọc cho thẻ xếp thứ tự; không người mặc, không chữ, không nhãn hiệu; chỉ CC0, PD, CC BY. Thay ảnh dùng lại để hết `option_and_card` với `q1_coat`. Từ khoá tìm ảnh (EN): winter coat hanger; padded jacket
+image.alt.en: A thick coat
+image.alt.vi: Chiếc áo khoác dày
 
 #### item q4_long_sleeve
 label.en: long-sleeved shirt
@@ -453,22 +465,24 @@ image.alt.vi: Chiếc áo tay dài
 ### q5
 id: 15c3e538-434b-4140-8c87-298abbf77553
 format: single_choice
-version: 1
+version: 2
+> `version` 1 → 2 (SK-162, 10/12, G5): bỏ "bloom" và gợi ý Tết (chữ chỉ Việt Nam); câu hỏi giờ dựa trên ô Again and again và bài 2 (cây đào có hoa vào mùa xuân). Đáp án vẫn mùa xuân.
 dok: 2
-prompt.en: Peach trees bloom again. Which season is back?
-prompt.vi: Hoa đào lại nở. Mùa nào đã trở lại?
+> ôn bài mua-xuan-va-mua-he, ô Spring (cây đào có hoa vào mùa xuân) và dựa trên ô Again and again
+prompt.en: Peach trees have flowers again. Which season is back?
+prompt.vi: Cây đào lại có hoa. Mùa nào đã trở lại?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of when families get ready for Tet.
-hint.vi: Em nghĩ tới dịp cả nhà chuẩn bị đón Tết nhé.
+hint.en: Think of warm days after the cold.
+hint.vi: Em nghĩ tới những ngày ấm sau mùa lạnh nhé.
 explanation_correct.en: Yes! Spring brings new leaves and flowers.
 explanation_correct.vi: Đúng rồi! Mùa xuân có lộc non và hoa nở.
-explanation_wrong.en: The answer is spring. Peach trees bloom then.
-explanation_wrong.vi: Đáp án là mùa xuân. Hoa đào nở vào mùa xuân.
+explanation_wrong.en: The answer is spring. Peach trees have flowers then.
+explanation_wrong.vi: Đáp án là mùa xuân. Lúc ấy cây đào có hoa.
 > DOK 2: áp ý "mùa quay lại" (ô Again and again) vào một dấu hiệu, chọn ảnh dấu hiệu của đúng mùa. Lựa chọn là mùa: ảnh là dấu hiệu cụ thể (lộc non, trời thu, phố mùa đông trong sương mù), `label` gọi tên mùa. Không ảnh hoa đào nào trong ba lựa chọn (chữ "Peach trees" đã ở `prompt`).
 > Gợi ý trỏ tới cảnh quen (chuẩn bị Tết), không gọi tên mùa. Phản hồi nói về dấu hiệu trên ảnh bé chọn.
-> [CẦN KIỂM] Hoa đào nở cuối đông, đầu xuân; bé có thể nghĩ tới mùa đông vì dịp Tết ở miền Bắc thường còn rét (`_topic.md` Còn mở số hai). Phản hồi của lựa chọn mùa đông không nói "đào không nở mùa đông".
+> (đã bỏ phần Tết ở gợi ý, SK-162) [CẦN KIỂM] Hoa đào nở cuối đông, đầu xuân; bé có thể nghĩ tới mùa đông vì dịp Tết ở miền Bắc thường còn rét (`_topic.md` Còn mở số hai). Phản hồi của lựa chọn mùa đông không nói "đào không nở mùa đông".
 
 #### option q5_spring
 correct: true
@@ -505,6 +519,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: same_weather_all_year
+> dựa trên ô Four seasons (hình ghép bốn mùa) và ô Clothes
 prompt.en: The weather changes from season to season.
 prompt.vi: Thời tiết thay đổi từ mùa này sang mùa khác.
 image.brief: Dùng lại hình `explore_seasons` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`.
@@ -513,8 +528,8 @@ image.alt.vi: Bốn hình trong một năm
 answer: true
 hint.en: Look at the four pictures closely.
 hint.vi: Em nhìn thật kỹ bốn hình nhé.
-explanation_correct.en: The weather changes with the seasons.
-explanation_correct.vi: Thời tiết thay đổi theo mùa.
+explanation_correct.en: Each season has its own weather.
+explanation_correct.vi: Mỗi mùa có một kiểu thời tiết riêng.
 explanation_wrong.en: This is true. Winter is cold, summer is hot.
 explanation_wrong.vi: Câu này đúng. Mùa đông lạnh, mùa hè nóng.
 feedback_false.en: Each picture shows a different season.

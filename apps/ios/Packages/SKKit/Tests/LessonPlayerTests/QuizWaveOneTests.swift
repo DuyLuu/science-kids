@@ -645,11 +645,17 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "sinh-vat-song-o-dau/noi-song-cua-con-vat": [2, 1, 3],
         "sinh-vat-song-o-dau/nhung-noi-song-nho-xiu": [1, 4, 2],
         // Added by the tester 19/11 (SK-053 lượt 2); each one read against its Học groups.
-        "noi-song-tren-trai-dat/moi-con-vat-mot-noi-song": [2, 1, 3],
+        // SK-162 (ios-dev 11/12, lô E2, pack not built yet): Explorer #4–#6 reviewed to the K1–K16
+        // rubric at the Explorer threshold. Rows from dev's "dev pha A2" table of `validate
+        // --key-points` (20 lessons, 14 as before; dev A3 measures again on the built pack). Six
+        // rows change: `moi-con-vat-mot-noi-song` [2, 1, 3] → [3, 2, 1], `nam-cuc` [1, 3, 2] left
+        // (now 1, 2, 3), `sa-mac` joins with [1, 3, 4], `thoi-tiet-hom-nay` [2, 1, 3] → [1, 3, 4],
+        // `nam-giac-quan-cua-em` [1, 2, 5] → [1, 3, 5], `nhin-ngui-va-nghe` [2, 4, 3] → [2, 1, 4].
+        "noi-song-tren-trai-dat/moi-con-vat-mot-noi-song": [3, 2, 1],
         "noi-song-tren-trai-dat/bien-va-dai-duong": [1, 2, 4],
         "noi-song-tren-trai-dat/bac-cuc": [1, 3, 2],
-        "noi-song-tren-trai-dat/nam-cuc": [1, 3, 2],
-        "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay": [2, 1, 3],
+        "noi-song-tren-trai-dat/sa-mac": [1, 3, 4],
+        "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay": [1, 3, 4],
         // SK-075 (SK-074 đợt 3, 27/11): `mua-mua-va-mua-kho` now keeps 1, 2, 3 and left the
         // table; three reworked lessons move (same rows as `validate --key-points`).
         "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he": [1, 2, 4],
@@ -657,10 +663,11 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho": [1, 3, 4],
         "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong": [1, 2, 4],
         "co-the-cua-em/bo-phan-ben-ngoai-co-the": [1, 2, 4],
-        "co-the-cua-em/nam-giac-quan-cua-em": [1, 2, 5],
-        // Weak but not wrong: key point 1 names eyes, noses and ears and takes the nose group
-        // (two shared words); key point 3 is a safety line that no group illustrates.
-        "co-the-cua-em/nhin-ngui-va-nghe": [2, 4, 3],
+        "co-the-cua-em/nam-giac-quan-cua-em": [1, 3, 5],
+        // SK-162 (was [2, 4, 3]): groups are Look, Smell (bread), Hear, Keep safe; key points 2 and
+        // 3 both fit Keep safe best (`same_best_group`, warning accepted by phiên chính 11/12): 3
+        // takes it, 2 takes Look, 1 takes Smell.
+        "co-the-cua-em/nhin-ngui-va-nghe": [2, 1, 4],
         "cay-quanh-em/cay-co-hoa-re-than-la-hoa": [1, 3, 4],
         // Weak but not wrong: key point 3 ("do not pick them") has no group of its own and takes
         // the leftover one.

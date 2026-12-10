@@ -209,35 +209,19 @@
     },
     "q3.q3_green": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Traffic_lights_at_night1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Traffic_lights_at_night1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Traffic lights at night1",
-      "author": "LimeSpiked",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.18,
-        "top": 0.57,
-        "width": 0.64,
-        "height": 0.2511
-      },
-      "note": "Designer (agent) 17/11, SK-049: cột đèn giao thông lúc đêm, crop chỉ lấy ngọn đèn xanh đang sáng (đèn đỏ, vàng phía trên ở ngoài khung). Không có ảnh đèn xanh cùng bộ với ảnh đèn đỏ của Não bộ và giác quan (ảnh NARA 1970s)."
-    },
-    "q3.q3_red": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:BIRD_RESTS_IN_TRAFFIC_LIGHT_AT_ROOSEVELT_AND_23RD_STREET_-_NARA_-_544065.tif",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/BIRD_RESTS_IN_TRAFFIC_LIGHT_AT_ROOSEVELT_AND_23RD_STREET_-_NARA_-_544065.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "BIRD RESTS IN TRAFFIC LIGHT AT ROOSEVELT AND 23RD STREET",
-      "author": "Cornelius M. Keyes",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:BIRD_RESTS_IN_TRAFFIC_LIGHT_AT_ROOSEVELT_AND_23RD_STREET_-_NARA_-_544065.tif",
+      "source_url": "https://commons.wikimedia.org/wiki/File:An_Unripe_Mango_Of_Ratnagiri_(India).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/An_Unripe_Mango_Of_Ratnagiri_%28India%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "An Unripe Mango Of Ratnagiri (India)",
+      "author": "Pranav011 at en.wikipedia",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
       "crop": {
         "left": 0,
-        "top": 0.0633,
+        "top": 0.165,
         "width": 1,
-        "height": 0.8735
+        "height": 0.7843
       },
-      "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao q3 (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · Đèn đỏ đang sáng, nền trời, không số đếm ngược, không chữ."
+      "note": "Designer (agent) 11/12 (SK-162): cùng ảnh tray.tray_green_mango của nem-va-so (quả xoài xanh treo trên cây), crop 17:10 riêng cho thẻ hai lựa chọn của q3."
     },
     "q4": {
       "same_as": "w1",
@@ -451,6 +435,22 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_join` ở discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "q3.q3_ripe": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alphonso_Ripe_Mango_from_north_India.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Alphonso_Ripe_Mango_from_north_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alphonso Ripe Mango from north India",
+      "author": "umstwit",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.7273
+      },
+      "note": "Designer (agent) 11/12 (SK-162): hai quả xoài chín vàng trên nền trắng (Alphonso, Bắc Ấn Độ, CC BY 2.0), vàng rõ, khác ảnh explore_join ở ô See; crop 17:10 cho thẻ hai lựa chọn của q3. Ảnh gốc 741×600: crop còn 741×436, vẫn trên ngưỡng image_small. Ảnh trước (CC0 \"A ripe yellow mango 2025\", Bangladesh) bỏ vì quả còn vàng xanh, khó phân biệt với xoài xanh."
     }
   }
 }

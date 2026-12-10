@@ -19,7 +19,7 @@ vi: Con người cũng là động vật
 ## Mục tiêu
 en: I can say why people are animals.
 vi: Em nói được vì sao con người cũng là động vật.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-049. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`, trước bài 2.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E2 Explorer, ticket SK-162, ngày 10/12/2026 (content-editor V2; bậc ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-049, ngày 17/11/2026.
 > Sườn: lesson 1 `humans-are-animals` (`docs/oak/human-body-parts.md`). Chỉ lấy mục tiêu, ý chính, từ khoá, misconception; câu, hình, ví dụ, câu quiz là bản viết mới. Không dùng "máu nóng", "đẻ con" làm dấu hiệu của động vật có vú.
 > Bài mở chủ đề. Sửa `humans_not_animals` ở ý chính ba, ô Mammals và ô People, phần Chơi (thẻ con người vào giỏ "Hair or fur" cùng mèo, trâu; SK-071 bước 2), câu q4 và câu q6 (gắn key).
 
@@ -31,6 +31,7 @@ vi: Em nói được vì sao con người cũng là động vật.
 3.en: People are animals. We are mammals.
 3.vi: Con người cũng là động vật. Chúng mình là động vật có vú.
 > Từ cụ thể tới trừu tượng: điều con vật cần (thấy được), xếp nhóm theo đặc điểm, rồi bé tự xếp mình vào nhóm động vật có vú.
+> K1–K16 (SK-162, 10/12): bậc **sửa tại chỗ** (trước: K3 "feature" chưa tả; K10 q4, q5 hỏi bú sữa mà không có `> ôn bài`; K12 hint q2 có "?"; K13 giải thích q5 nhắc lại kết luận; K5 chưa có câu trục) → nay 0/16 (tự soát, chưa chạy máy). K1: câu chính ô Needs "Animals need food, water and air." không có từ mới. K3: "feature" được tả bằng ô Groups (gà mẹ gà con thấy lông vũ, ví dụ "birds have feathers") và thẻ Từ vựng; `fact` ô Groups bỏ chữ "feature" (máy tính là thuật ngữ): "Only birds have feathers today." K14: `feature`, `mammal` (thuật ngữ khái niệm bài mở chủ đề, đúng ≤ 2); `human` là chữ thường. K4 không có bộ phận bên trong. K10: q4, q5 ôn bài `dong-vat-co-vu`, ô Milk (bú sữa học ở chủ đề *Gọi tên và nhóm động vật*, không dạy lại ở bài này, có `> ôn bài`). K16: không số. Không bump `version` (chỉ sửa `fact`, hint, giải thích).
 > [CẦN KIỂM] Con vật nào cũng cần thức ăn, nước và không khí (cách nói lớp một).
 > [CẦN KIỂM] Mọi động vật có vú cho con bú sữa và có lông hoặc tóc ở một lúc nào đó trong đời (cá voi, cá heo lông rất ít); "đẻ con" có ngoại lệ (thú mỏ vịt, thú lông nhím), bài không dùng.
 
@@ -45,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/dong-vat-co-vu
+> ôn bài dong-vat-co-vu, ô Milk
 prompt.en: A mother dog lays eggs.
 prompt.vi: Chó mẹ đẻ trứng.
 image.brief: Dùng lại hình `explore_pets` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
@@ -69,6 +71,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/co-the-cac-con-vat
+> ôn bài co-the-cac-con-vat, ô Special parts
 prompt.en: Which animal uses its trunk to eat?
 prompt.vi: Con nào dùng vòi để lấy thức ăn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -103,6 +106,7 @@ image.alt.vi: Con trâu
 
 ## Học
 
+> Câu hỏi trục: Why are people animals? · Vì sao con người cũng là động vật?
 > Bốn ô, từ cụ thể tới trừu tượng: điều con vật cần (con trâu uống nước), xếp nhóm theo đặc điểm (gà có lông vũ, cá có vây), nhóm động vật có vú (mèo, trâu, con người), rồi con người là động vật.
 > Ô Mammals và ô People mang ý sửa `humans_not_animals`: câu chính ô Mammals đặt con người cạnh mèo và trâu; câu chính ô People nói thẳng "chúng mình cũng là động vật".
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Không câu nào chỉ dựa vào ví dụ: q1 dựa vào câu chính ô Needs; q2 vào câu chính ô Needs và ô People (ví dụ "we eat and drink every day" không còn được đọc; gợi ý "do you eat and drink?" là việc bé tự biết); q3 vào ảnh bàn tay vuốt lông mèo và chữ "hair or fur" trong câu hỏi; q4, q5 (bú sữa) vào dấu hiệu "bú sữa" bé đã học ở *Gọi tên và nhóm động vật* bài hai, gợi ý q4 và câu w1; q6 vào câu chính ô People. `fact` không nói chuyện bú sữa, để câu q5 (DOK 2) không thành nhớ lại. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
@@ -141,11 +145,11 @@ label.en: Groups
 label.vi: Xếp nhóm
 color: cham
 sentence.en: Animals with the same features form groups.
-sentence.vi: Con vật có đặc điểm giống nhau thì xếp chung một nhóm.
+sentence.vi: Con vật có dấu hiệu giống nhau thì xếp chung một nhóm.
 fact.en: Only birds have feathers today.
 fact.vi: Ngày nay, chỉ loài chim có lông vũ.
 > Đã kiểm SK-111 (Missouri Department of Conservation, Will County Forest Preserve) Lông vũ chỉ có ở chim (trong các con vật còn sống ngày nay; một số khủng long xưa cũng có). Nguồn (đã mở 26/11): Missouri Department of Conservation, "Bird Feathers", https://mdc.mo.gov/blogs/discover-nature-notes/bird-feathers ("Only birds have feathers, and every bird has them."); Forest Preserve District of Will County, "Nature curiosity: Why do birds have feathers and not fur or scales?", https://www.reconnectwithnature.org/headlines/news/nature-curiosity-why-birds-have-feathers ("All birds have them, but only birds have them.").
-> Một đặc điểm cho một nhóm, đúng ý của ô. "Today" để không trái với khủng long có lông (Discoverer). Hợp ảnh gà mẹ và gà con (thấy lông vũ). Không trùng câu ví dụ từ `feature` ("Soft fur is a feature of a rabbit.").
+> SK-162 (10/12): `fact` "Feathers are a feature of birds." bỏ (có chữ "feature", máy tính là thuật ngữ trong chữ bé nghe). `fact` "Only birds have feathers today." (bản trước SK-111) lấy lại: năm từ, một đặc điểm cho một nhóm. "Today" để không trái với khủng long có lông (Discoverer). Hợp ảnh gà mẹ và gà con (thấy lông vũ). Kiến thức phổ thông (nguồn SK-111 ở dòng trên giữ nguyên).
 image.brief: Dùng lại hình `explore_animals` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
 image.alt.en: A hen and chicks looking for food
 image.alt.vi: Gà mẹ và gà con tìm thức ăn
@@ -167,9 +171,9 @@ fact.en: Buffaloes have hair, but only a little.
 fact.vi: Con trâu có lông, nhưng chỉ lưa thưa thôi.
 > Đã kiểm SK-111 (Animal Diversity Web, National Geographic) Trâu nước có lông rất thưa (nên hay đầm bùn cho khỏi nắng, côn trùng). Nguồn (đã mở 26/11): Animal Diversity Web, "Bubalus bubalis", https://animaldiversity.org/accounts/Bubalus_bubalis/ ("Water buffalo have sparse hair that is long and ashy gray to black."); National Geographic, "Water buffalo", https://www.nationalgeographic.com/animals/mammals/w/water-buffalo/ ("…formidable mammals with sparse gray-black coats."; trang nói trâu rừng).
 > Ý bất ngờ: con trâu trông như không có lông vẫn là động vật có lông (dấu hiệu động vật có vú). Khớp Chơi (thẻ trâu vào giỏ "Hair or fur"; câu gợi ý thẻ trâu "Look closely at its back and tail.", SK-071). Không nói bú sữa (câu q5, DOK 2). Không trùng `fact` thẻ tóc (tóc dài ra mỗi ngày). Luật 7: ảnh bàn tay vuốt mèo, không thấy trâu.
-image.brief: [ảnh] Bàn tay người (ưu tiên tay trẻ em) vuốt nhẹ lưng một con mèo đang nằm, chụp gần, chỉ thấy bàn tay, cổ tay và con mèo, rõ bộ lông; không thấy mặt người, không vòng cổ có chữ, không có chữ. Ảnh ngang có khoảng trống quanh con mèo (dùng ở ô Học và thẻ từ 2:1). Từ khoá tìm ảnh (EN): hand stroking cat; child hand petting cat
-image.alt.en: A hand stroking a cat
-image.alt.vi: Bàn tay vuốt lưng con mèo
+image.brief: [ảnh] Bàn tay người xoa nhẹ đầu một con mèo, chụp gần, chỉ thấy bàn tay, cẳng tay và con mèo, rõ bộ lông; không thấy mặt người, không vòng cổ có chữ, không có chữ. Ảnh ngang có khoảng trống quanh con mèo (dùng ở ô Học và thẻ từ 2:1). Ảnh designer chọn: Cat_petted (CC0). Từ khoá tìm ảnh (EN): hand petting cat head
+image.alt.en: A hand petting a cat's head
+image.alt.vi: Bàn tay xoa đầu con mèo
 examples.1.en: a cat has soft fur
 examples.1.vi: con mèo có bộ lông mềm
 examples.2.en: you have hair on your head
@@ -309,6 +313,7 @@ id: 299d975c-04dd-4ee9-b8dd-97539e6875bb
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Needs
 prompt.en: What do animals need to live?
 prompt.vi: Con vật cần gì để sống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -355,14 +360,15 @@ id: c8f3daa2-3f9e-4849-89da-c65c0b656e43
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô People (câu chính "We are animals, just like cats."), ô Needs
 prompt.en: People need food, water and air, too.
 prompt.vi: Con người cũng cần thức ăn, nước và không khí.
 image.brief: Dùng lại hình `explore_humans`. Từ khoá tìm ảnh (EN): child seen from behind
 image.alt.en: A child seen from behind
 image.alt.vi: Một bạn nhỏ nhìn từ phía sau
 answer: true
-hint.en: Think: do you eat and drink?
-hint.vi: Em nghĩ xem: em có ăn, uống không?
+hint.en: Think about your lunch today.
+hint.vi: Em nghĩ tới bữa trưa hôm nay của em nhé.
 explanation_correct.en: Yes! We need them, just like animals.
 explanation_correct.vi: Đúng rồi! Chúng mình cần những thứ đó, giống con vật.
 explanation_wrong.en: This is true. People need food, water and air.
@@ -376,6 +382,7 @@ id: 3997e9f8-2369-476b-a19c-784de1ab8f20
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Groups (câu chính, `fact` "Only birds have feathers today.", ảnh gà mẹ gà con)
 prompt.en: Which feature do all birds have?
 prompt.vi: Loài chim nào cũng có đặc điểm gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -383,8 +390,8 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of the hen and her chicks.
 hint.vi: Em nhớ lại gà mẹ và gà con nhé.
-explanation_correct.en: Yes! Feathers put birds in one group.
-explanation_correct.vi: Đúng rồi! Có lông vũ thì chim xếp chung một nhóm.
+explanation_correct.en: Yes! All birds have feathers.
+explanation_correct.vi: Đúng rồi! Loài chim nào cũng có lông vũ.
 explanation_wrong.en: The answer is feathers. Only birds have them.
 explanation_wrong.vi: Đáp án là lông vũ. Chỉ loài chim có lông vũ.
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #6 1·q3):** câu cũ "Which animal has hair or fur, like you?" (ý 1.3, đã hỏi năm lần) thay bằng câu hỏi ý chính hai (1.2, chưa hỏi), có từ `core` "feature". Cùng ô, cùng format SC, cùng DOK 1; `## Lộ trình` không khoá ô này. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
@@ -424,13 +431,14 @@ id: dad386fa-b341-4db2-b150-b0c8fd4f56ff
 format: single_choice
 version: 1
 dok: 2
+> ôn bài dong-vat-co-vu, ô Milk (bú sữa); ô Mammals (câu chính "Cats, buffaloes and people are mammals.")
 prompt.en: Which animal is a mammal, like you?
 prompt.vi: Con nào là động vật có vú, giống em?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think what baby mammals drink.
-hint.vi: Em nghĩ xem con non của động vật có vú uống gì nhé.
+hint.en: Think about what a baby drinks.
+hint.vi: Em nghĩ xem em bé uống gì nhé.
 explanation_correct.en: Yes! Puppies drink milk, like human babies.
 explanation_correct.vi: Đúng rồi! Chó con bú sữa mẹ, giống em bé.
 explanation_wrong.en: The answer is the dog. It has fur.
@@ -470,6 +478,7 @@ id: 64990499-8f09-4ae8-a7e4-dfcb84f62bda
 format: true_false
 version: 1
 dok: 2
+> ôn bài dong-vat-co-vu, ô Milk (bú sữa); ô Mammals (ví dụ mèo con, em bé không đọc; câu chính nói con người cạnh mèo)
 prompt.en: Human babies and kittens both drink milk.
 prompt.vi: Em bé và mèo con đều bú sữa mẹ.
 image.brief: Dùng lại hình `q4` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
@@ -478,8 +487,8 @@ image.alt.vi: Mèo con ngẩng đầu nhìn lên
 answer: true
 hint.en: Think which group both of them are in.
 hint.vi: Em nghĩ xem em bé và mèo con cùng thuộc nhóm nào nhé.
-explanation_correct.en: Yes! Drinking milk is a mammal sign.
-explanation_correct.vi: Đúng rồi! Bú sữa mẹ là một dấu hiệu của động vật có vú.
+explanation_correct.en: Yes! Both are baby mammals.
+explanation_correct.vi: Đúng rồi! Cả hai đều là con non của động vật có vú.
 explanation_wrong.en: This is true. Both drink their mother's milk.
 explanation_wrong.vi: Câu này đúng. Cả hai đều bú sữa mẹ.
 feedback_false.en: A kitten drinks milk from its mother.
@@ -492,6 +501,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: humans_not_animals
+> dựa trên ô People (câu chính "We are animals, just like cats."), ô Mammals
 prompt.en: People and animals are different groups.
 prompt.vi: Con người và động vật là hai nhóm khác nhau.
 image.brief: Dùng lại hình `explore_people` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): baby hand holding adult finger
@@ -540,9 +550,9 @@ term.en: mammal
 term.vi: động vật có vú
 example.en: A cat is a mammal with soft fur.
 example.vi: Con mèo là động vật có vú, có bộ lông mềm.
-image.brief: Dùng lại hình `explore_mammals`. Từ khoá tìm ảnh (EN): hand stroking cat
-image.alt.en: A hand stroking a cat
-image.alt.vi: Bàn tay vuốt lưng con mèo
+image.brief: Dùng lại hình `explore_mammals`. Từ khoá tìm ảnh (EN): hand petting cat head
+image.alt.en: A hand petting a cat's head
+image.alt.vi: Bàn tay xoa đầu con mèo
 > Cố ý trùng từ `core` của *Gọi tên và nhóm động vật* bài hai, để ôn (Đề xuất PM số ba ở `_topic.md`).
 
 ### hair

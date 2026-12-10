@@ -14,7 +14,7 @@
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     },
     "w2": {
-      "same_as": "learn.explore.explore_spring",
+      "same_as": "learn.explore.explore_buds",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
     "learn.explore.explore_months": {
@@ -113,11 +113,10 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q3.q3_lotus": {
-      "same_as": "w1.w1_lotus",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    "q3.q3_holiday": {
+      "same_as": "q1.q1_bucket"
     },
-    "q3.q3_mai": {
+    "q3.q3_tet": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:ช้างน้าว_Ochna_integerrima_(Lour.)_Merr_(1).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%A7_Ochna_integerrima_%28Lour.%29_Merr_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -131,11 +130,7 @@
         "width": 1,
         "height": 0.6
       },
-      "note": "SK-050 (designer 17/11): cùng ảnh learn.explore.explore_tet, crop 5:2 cho thẻ ba lựa chọn."
-    },
-    "q3.q3_flame": {
-      "same_as": "q1.q1_flame",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
+      "note": "SK-050 (designer 17/11; đổi khoá q3_mai → q3_tet 10/12, SK-162): cùng ảnh learn.explore.explore_tet, crop 5:2 cho thẻ ba lựa chọn."
     },
     "q4": {
       "same_as": "learn.explore.explore_school",
@@ -153,9 +148,6 @@
     "q5": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q5.q5_tet": {
-      "same_as": "q1.q1_banh_chung"
     },
     "q5.q5_holiday": {
       "same_as": "q3",
@@ -196,22 +188,6 @@
       "same_as": "q3",
       "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
     },
-    "vocab.festival": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:ช้างน้าว_Ochna_integerrima_(Lour.)_Merr_(1).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E0%B8%8A%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%A7_Ochna_integerrima_%28Lour.%29_Merr_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "ช้างน้าว Ochna integerrima (Lour.) Merr (1)",
-      "author": "PEAK99",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0,
-        "top": 0.1,
-        "width": 1,
-        "height": 0.75
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh learn.explore.explore_tet, crop 2:1 cho thẻ từ."
-    },
     "reward.banh_chung_card": {
       "same_as": "tray.tray_banh_chung",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
@@ -245,6 +221,26 @@
       "same_as": "learn.explore.explore_cold",
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
       "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "q5.q5_cold": {
+      "same_as": "q1.q1_coat",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "vocab.cold": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anorak01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Anorak01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Red puffer jacket on a hanger",
+      "author": "sand",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Anorak01.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.01,
+        "width": 1,
+        "height": 0.6736
+      },
+      "note": "SK-162 (designer 11/12): bản 2:1 của explore_cold (áo khoác đỏ trên móc, bài 1), cùng ảnh với vocab.coat của bài 3."
     }
   }
 }

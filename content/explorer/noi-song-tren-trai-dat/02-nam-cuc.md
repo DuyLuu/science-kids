@@ -19,7 +19,7 @@ vi: Nam Cực
 ## Mục tiêu
 en: I can name animals of the Antarctic.
 vi: Em kể được tên con vật sống ở Nam Cực.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 (câu w1 trỏ tới bài 1).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Lô E2 (SK-162), sửa tại chỗ 10/12/2026: đổi thứ tự ý chính hai, ba cho khớp thứ tự ô Học; `fact` ô Huddle đổi sang việc thay phiên vào giữa đàn (khớp ảnh đàn), `fact` ô Seal nói chân chèo (để q4 có căn cứ); q5 hỏi so hai cách giữ ấm (bump 2, trước trùng q2); rút hai câu phản hồi 9 từ; thêm dòng dựa trên, câu hỏi trục. Ticket gốc SK-048.
 > Sườn một phần: Oak Địa lý Year 2, unit 3 *Cold places*, lesson 6 `antarctic-wildlife` (`docs/oak/geography-y2-cold-and-hot-places.md`). Dùng ý: con vật Nam Cực kiếm ăn ở biển; chim cánh cụt hoàng đế đứng sát nhau cho ấm; misconception của lesson. Viết lại, không chép câu quiz.
 > Bỏ: chim cánh cụt tới và đi theo mùa, "chỉ chim cánh cụt hoàng đế ở lại qua mùa đông" (mùa, để dành cho chủ đề Explorer số năm *Thời tiết và các mùa*; chủ đề đó chỉ dạy mùa ở Việt Nam, nên ý này vẫn chưa dạy ở đâu); chim bố ấp trứng (vòng đời, *Lớn lên*, Explorer số 8 trong danh mục); từ "breeding", "species", "survive"; ý "chim cánh cụt chỉ sống ở nửa phía nam" không thành ý chính (chim cánh cụt Galápagos).
 > Bài `core` thứ nhất, nối bài 1 từ phía ngược lại. Sửa `polar_bears_in_antarctic` ở `fact` ô Học "Icy land" (từ SK-070, 25/11; trước là ví dụ ba, nay app không đọc `examples`), thẻ gấu trắng ở Chơi (giỏ "In the Arctic", SK-071 29/11; trước là món bẫy của khay) và câu q6 (gắn key).
@@ -27,10 +27,12 @@ vi: Em kể được tên con vật sống ở Nam Cực.
 ## Ý chính
 1.en: The Antarctic is icy land, far south.
 1.vi: Nam Cực là vùng đất phủ băng, ở tận phía nam.
-2.en: Its animals find food in the sea.
-2.vi: Con vật ở Nam Cực tìm thức ăn dưới biển.
-3.en: Emperor penguins huddle to keep warm.
-3.vi: Chim cánh cụt hoàng đế đứng sát nhau cho ấm.
+2.en: Emperor penguins huddle to keep warm.
+2.vi: Chim cánh cụt hoàng đế đứng sát nhau cho ấm.
+3.en: Antarctic animals find food in the sea.
+3.vi: Con vật ở Nam Cực tìm thức ăn dưới biển.
+> SK-162 (K5, K8): đổi chỗ ý hai và ba cho khớp thứ tự ô Học (Icy land, Huddle, Food in the sea, Seal); "Its animals" ở ý cũ bỏ thành "Antarctic animals" (ý đứng một mình được, khớp đúng câu chính ô Food in the sea). Phiên chính sửa bảng ý chính ở `_topic.md` theo thứ tự này.
+> K1–K16 (SK-162, 10/12): K1 ô đầu núi tuyết trên đất liền, "icy" thấy được; K2 mỗi ô một ý; K3 `huddle` cạnh ảnh cả đàn đứng sát nhau, `seal` cạnh ảnh hải cẩu; K4 ý "đứng sát nhau cho ấm" có cảnh bé quen (ôm nhau ngày lạnh, ở gợi ý q2); K5 mạch từ nơi sống tới cách giữ ấm tới thức ăn tới hải cẩu (hai cách giữ ấm: đứng sát, mỡ dày); K6 câu ≤ 8 từ; K8, K9 ý một → ô Icy land, ý hai → ô Huddle, ý ba → ô Food in the sea; K10 mọi câu có dòng dựa trên; K11 không phủ định; K12 hint không "?", không nêu đáp án; K13 giải thích một lý do ngắn; K14 = 2 (antarctic, huddle; `flippers` là tên bộ phận trong `fact`, không tính theo danh sách từ chung, dev A1 đo lại); K15 `fact` một ý; K16 không số.
 > Từ cụ thể tới trừu tượng: nơi sống nhìn thấy (đất phủ băng), con vật ở đó sống nhờ đâu (thức ăn dưới biển), rồi một cách giữ ấm nhìn thấy được (đứng sát nhau). Chữ chốt ở `_topic.md`; ý chính hai mở bằng "Its", nên câu chính ô Học "Food in the sea" gọi đủ "Antarctic animals".
 > Nam Cực nói là "đất phủ băng" (khớp Discoverer *Bề mặt Trái Đất* bài hai); không dùng chữ "Antarctica", "châu Nam Cực" trong chữ cho bé.
 > [CẦN KIỂM] Mọi con vật ở Nam Cực kiếm ăn ở biển (chim cánh cụt, hải cẩu, cá voi); Nam Cực là vùng đất phủ băng.
@@ -57,6 +59,7 @@ explanation_correct.en: Yes! Fat keeps a walrus warm in icy water.
 explanation_correct.vi: Đúng rồi! Lớp mỡ giữ ấm cho hải mã cả trong nước lạnh giá.
 explanation_wrong.en: The answer is the walrus. It has thick fat.
 explanation_wrong.vi: Đáp án là con hải mã. Hải mã có lớp mỡ dày.
+> ôn bài bac-cuc, ô Walrus (câu chính "Thick fat keeps the walrus warm.").
 > Ôn câu chính ô "Walrus" bài 1 ("Thick fat keeps the walrus warm."). Gợi ý trỏ tới cách nghĩ (con vật nơi lạnh), không tả thân hình, để không lặp ý với `feedback` của voọc.
 
 #### option w1_walrus
@@ -98,11 +101,13 @@ explanation_wrong.en: This is true. Penguins swim with their wings.
 explanation_wrong.vi: Câu này đúng. Chim cánh cụt bơi bằng đôi cánh.
 feedback_false.en: A penguin flaps its wings under the water.
 feedback_false.vi: Chim cánh cụt vỗ cánh khi ở dưới nước.
+> ôn bài chim-va-bo-sat, ô Some birds cannot fly (`fact` "Its wings work like paddles in water.").
 > Ôn ô "Some birds cannot fly" bài đó (trước là ví dụ "its wings help it swim"; từ SK-070 lô 1, 25/11, là `fact` "Its wings work like paddles in water."); câu mới, không chép câu cũ. Ảnh chim cánh cụt đứng trên đá, không đang bơi, nên ảnh không làm bằng chứng.
 > Ảnh `tray_penguin` chưa rõ loài (designer kiểm, `_topic.md` mục Đề xuất). Câu nói chung về chim cánh cụt nên loài nào cũng đúng; ảnh này chỉ dùng ở câu w2, không dùng chỗ nào khác của bài.
 > [CẦN KIỂM] Chim cánh cụt dùng cánh để bơi (như ở *Gọi tên và nhóm động vật* bài ba).
 
 ## Học
+> Câu hỏi trục: How do animals live in the Antarctic? · Con vật sống ở Nam Cực thế nào?
 
 > Bốn ô: nơi sống (đất phủ băng), cách giữ ấm của chim cánh cụt hoàng đế (đứng sát nhau), nơi con vật kiếm ăn (biển), rồi một con vật giữ ấm bằng lớp mỡ (hải cẩu). Cá voi trước chỉ nhắc ở ví dụ ô "Food in the sea"; từ SK-070 (app không đọc `examples`) bé gặp cá voi ở kệ Chơi.
 > Ô "Icy land" mang ý sửa misconception (`fact` "Penguins live here, but polar bears do not.", từ SK-070; trước là ví dụ ba "no polar bears live here"). Ví dụ hai so với Bắc Cực của bài 1 (không còn được đọc; bài 8 ô "Cold" nhắc lại).
@@ -130,6 +135,7 @@ fact.vi: Ở đây có chim cánh cụt, nhưng không có gấu trắng.
 image.brief: [ảnh] Vùng đất Nam Cực phủ băng tuyết: đỉnh núi phủ tuyết, cánh đồng băng trắng trải rộng, trời xanh; nhìn rõ là đất liền, không phải biển; không có người, không trạm, không lều, không xe, không cờ, không máy bay; không có con vật. Từ khoá tìm ảnh (EN): Transantarctic Mountains; Antarctica ice sheet
 image.alt.en: Snowy mountains on icy land
 image.alt.vi: Núi tuyết trên vùng đất phủ băng
+> K1, K3: ảnh đầu là núi tuyết trên đất liền phủ băng; "icy" thấy ngay trong ảnh, câu chính nêu tên Nam Cực cạnh ảnh.
 examples.1.en: ice and snow cover the land
 examples.1.vi: băng và tuyết phủ kín mặt đất
 examples.2.en: even colder than the Arctic
@@ -147,10 +153,10 @@ label.vi: Đứng sát nhau
 color: vang_hoe
 sentence.en: Emperor penguins huddle to keep warm.
 sentence.vi: Chim cánh cụt hoàng đế đứng sát nhau cho ấm.
-fact.en: Emperor penguins slide on their tummies over ice.
-fact.vi: Chim cánh cụt hoàng đế nằm sấp, trượt bụng trên băng.
-> Đã kiểm SK-111 (WHOI; dòng ghi lại lời trang) Chim cánh cụt hoàng đế nằm sấp trượt trên băng tuyết, đẩy bằng chân và cánh. Nguồn (đã mở 25/11): Woods Hole Oceanographic Institution, "Why do emperor penguins toboggan?", https://www.whoi.edu/know-your-ocean/did-you-know/did-you-know-why-do-emperor-penguins-toboggan/ (trang nói chim cánh cụt hoàng đế trượt bằng bụng trên băng khi di chuyển, gọi là "toboggan").
-> Ảnh ô này là đàn đứng sát nhau, không thấy con nào đang trượt; câu không trái ảnh vì nói một việc chim làm được, không tả ảnh.
+fact.en: They take turns standing in the middle.
+fact.vi: Chúng thay phiên nhau vào đứng giữa đàn.
+> SK-162 (K3, K15): `fact` cũ "slide on their tummies over ice" (nguồn WHOI "Why do emperor penguins toboggan?", đã kiểm SK-111) là ý lạ, không nối với `huddle` và ảnh cả đàn đứng sát nhau. Câu mới nói đúng điều ảnh đàn cho thấy (đàn đông, có con ở giữa, có con ở rìa) và là ví dụ hai cũ của ô. Câu `fact` cũ bỏ, hết chỗ dùng; không nơi nào khác trỏ tới "tummies" (đã grep).
+> [CẦN KIỂM] Chim cánh cụt hoàng đế thay phiên nhau từ rìa vào giữa đàn để đỡ lạnh (ví dụ ghi ở Ý [CẦN KIỂM] ô này). Nguồn cần chốt lại vì `fact` cũ đã bỏ cùng nguồn WHOI.
 image.brief: [ảnh] Một đàn chim cánh cụt hoàng đế trưởng thành đứng sát vào nhau trên băng, ảnh ngang chụp từ xa vừa đủ thấy cả đàn, nhiều con quay lưng ra ngoài; có thể có tuyết bay; không thấy trứng trên chân, không có chim non nổi bật, không có người, trạm nghiên cứu hay chữ. Từ khoá tìm ảnh (EN): emperor penguin huddle; Aptenodytes forsteri colony
 image.alt.en: A big group of emperor penguins
 image.alt.vi: Một đàn chim cánh cụt hoàng đế đông đúc
@@ -196,8 +202,10 @@ label.vi: Hải cẩu
 color: nau_dat
 sentence.en: Thick fat keeps the seal warm.
 sentence.vi: Lớp mỡ dày giữ ấm cho hải cẩu.
-fact.en: Seals swim under ice, then breathe at holes.
-fact.vi: Hải cẩu bơi dưới lớp băng, rồi tìm lỗ trên băng để thở.
+fact.en: Seals swim under ice with flippers.
+fact.vi: Hải cẩu bơi dưới lớp băng nhờ đôi chân chèo.
+> SK-162 (K10, câu q4): `fact` cũ "Seals swim under ice, then breathe at holes." không có chữ chân chèo mà q4 hỏi "thân hình hợp để bơi" và giải thích dạy "flippers"; nay `fact` nêu "flippers" ngay cạnh ảnh hải cẩu. Ý thở ở lỗ trên băng bỏ (không câu nào hỏi; ví dụ ba cũ cùng ý). Nguồn NOAA Fisheries về chân chèo đã kiểm SK-111 ở q4 (dòng "Đã kiểm" dưới q4).
+> [CẦN KIỂM] Hải cẩu Weddell bơi dưới lớp băng, dùng chân chèo để bơi (như dòng [CẦN KIỂM] ô này).
 > [CẦN KIỂM] Hải cẩu Weddell bơi, kiếm ăn dưới lớp băng và ngoi lên thở ở những lỗ thở trên băng. Nguồn: Australian Antarctic Division, "Weddell seal", https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/ (tester mở được 25/11, không báo lỗi) và Britannica, "Weddell seal", https://www.britannica.com/animal/Weddell-seal (máy không mở được, người duyệt mở bằng trình duyệt). SK-111 giữ cờ: nguồn chỉ có tên trang, không câu trích hay lời trang.
 > `fact` gộp ví dụ ba ô này ("breathes at holes in the ice") với ví dụ hai ô "Food in the sea" ("seals swim under the ice"), vì câu q4 bản cũ ("Which one swims under the ice to eat?") cần ý hải cẩu bơi dưới băng (SK-070 B4). Từ 25/11 (lô 1) câu q4 hỏi thân hình hợp để bơi; `fact` giữ vì ý chính hai ("Its animals find food in the sea") cần một con vật xuống biển dưới băng, và để bé nghĩ tới chuyện hải cẩu bơi. Không nói hải cẩu dùng răng giữ lỗ thở.
 > Sửa 25/11 theo tester (Nên sửa 1): bản trước EN "Under the ice, seals breathe at small holes." thiếu ý "bơi dưới lớp băng" mà câu q4 cần, VI lại có. Nay EN và VI cùng hai ý: bơi dưới băng, thở ở lỗ trên băng. VI bỏ chữ "ngoi" (máy nghe nhầm thành "ngồi").
@@ -347,6 +355,7 @@ explanation_correct.en: Yes! Emperor penguins swim in icy seas.
 explanation_correct.vi: Đúng rồi! Chim cánh cụt hoàng đế bơi trong biển lạnh giá.
 explanation_wrong.en: The answer is the emperor penguin. It lives on the ice.
 explanation_wrong.vi: Đáp án là chim cánh cụt hoàng đế. Loài chim này sống trên băng.
+> dựa trên ô Icy land (`fact` "Penguins live here, but polar bears do not.") và thẻ hoàng đế ở Chơi; câu chính ô Icy land "The Antarctic is icy land, far south.".
 > Hai lựa chọn sai là con vật nơi ấm bé đã gặp ở chủ đề trước (voọc, trâu); đáp án là ảnh bé vừa gặp ở kệ Chơi, không phải ảnh mới duy nhất.
 
 #### option q1_douc
@@ -396,6 +405,7 @@ explanation_wrong.en: This is true. Huddling keeps the penguins warm.
 explanation_wrong.vi: Câu này đúng. Đứng sát nhau giữ ấm cho chim cánh cụt.
 feedback_false.en: Close together, penguins share their warmth.
 feedback_false.vi: Đứng sát nhau, chim cánh cụt sưởi ấm cho nhau.
+> dựa trên ô Huddle (câu chính "Emperor penguins huddle to keep warm.").
 > DOK 1: nhớ lại câu chính ô "Huddle" (từ `core`). Hình là **một** con chim cánh cụt hoàng đế, không phải ảnh đàn, để ảnh không làm bằng chứng.
 > Gợi ý dùng cảnh quen (ôm nhau cho ấm), không trỏ tới ô Học có câu chính là phán quyết.
 > [CẦN KIỂM] Giữa đàn chim cánh cụt hoàng đế ấm hơn rìa đàn.
@@ -417,8 +427,9 @@ explanation_correct.en: Yes! The icy sea is full of food.
 explanation_correct.vi: Đúng rồi! Biển lạnh giá có rất nhiều thức ăn.
 explanation_wrong.en: This is true. Fish swim in the icy sea.
 explanation_wrong.vi: Câu này đúng. Biển lạnh giá có rất nhiều cá.
-feedback_false.en: Penguins and seals dive into the sea to eat.
-feedback_false.vi: Chim cánh cụt và hải cẩu lặn xuống biển kiếm ăn.
+feedback_false.en: Penguins and seals dive for fish.
+feedback_false.vi: Chim cánh cụt và hải cẩu lặn xuống bắt cá.
+> dựa trên ô Food in the sea (câu chính "Antarctic animals find food in the sea."). SK-162: `feedback_false` rút từ chín từ EN xuống sáu (`age_words_en`).
 > SK-081 (29/11 tối, nháp AI): đổi `single_choice` (rừng, ao, biển) → `true_false`, cùng ý, cùng vai (Hiểu, DOK 1), để dãy sáu format khác bài 1 (trước cả hai bài là SC · TF · SC · SC · TF · TF; `topic_quiz_same_sequence`). Câu khẳng định, đáp án Đúng. Hình là ảnh sóng đại dương (trước là lựa chọn đáp án), không có băng, không có chim cánh cụt (ảnh mép băng `explore_sea_food` của ô Học có câu chính là đáp án). Bỏ hai lựa chọn rừng, ao (ảnh "Dùng lại hình", không bài nào trỏ khoá của câu này). Chữ mới **cần clip**: `prompt`, `explanation_wrong`, `feedback_false` (EN, VI).
 > DOK 1: nhớ lại câu chính ô "Food in the sea". [CẦN KIỂM] Biển quanh Nam Cực có rất nhiều thức ăn (nhuyễn thể nhỏ, cá, mực).
 
@@ -438,6 +449,7 @@ explanation_correct.en: Yes! A seal swims with its flippers.
 explanation_correct.vi: Đúng rồi! Hải cẩu bơi bằng đôi chân chèo.
 explanation_wrong.en: The answer is the seal. It has flippers.
 explanation_wrong.vi: Đáp án là con hải cẩu. Hải cẩu có chân chèo.
+> dựa trên ô Seal (nhãn "Seal", ảnh hải cẩu, `fact` "Seals swim under ice with flippers."). SK-162: `fact` ô Seal đã nói "flippers" nên q4 có căn cứ; giải thích vẫn dạy chữ sau khi bé chọn. Câu hỏi, đáp án, lựa chọn giữ: không bump. Hint "Look at each animal's body and feet." không nêu tên con nào.
 > Câu hỏi đổi 25/11 (SK-070 lô 1, tester vòng 2 Nên sửa 3): bản trước "Which one swims under the ice to eat?" · "Con nào bơi dưới lớp băng để kiếm ăn?" gần như nhắc lại `fact` ô "Seal" ("Seals swim under ice, then breathe at holes."), nên câu DOK 2 thành nhớ lại. Giữ ba lựa chọn có hình và gợi ý cũ.
 > DOK 2: bé so ba thân hình nhìn thấy trong ảnh (thân thuôn có chân chèo, bốn chân dài có móng, đôi cánh) để chọn con hợp để bơi. Không câu Học nào nói "flippers" (ví dụ hai ô "Seal" không còn được đọc từ SK-070), nên bé phải suy từ hình; giải thích dạy chữ "flippers" · "chân chèo" sau khi bé chọn. Ba con đều nằm, đứng trên băng tuyết, nên nền ảnh không chỉ ra đáp án. `fact` ô "Seal" (bơi dưới băng) và câu chính ô "Food in the sea" cho bé biết hải cẩu xuống biển, đủ để nghĩ tới chuyện bơi.
 > Tuần lộc và cú tuyết bé đã gặp ở bài 1 (kệ Chơi, câu q4); hải cẩu bé vừa gặp ở Học và Chơi.
@@ -477,22 +489,25 @@ image.alt.vi: Cú tuyết trên nền tuyết
 ### q5
 id: 484d4465-f108-4d10-a68e-385504adea85
 format: true_false
-version: 1
+version: 2
 dok: 2
-prompt.en: In a big group, penguins stay warmer.
-prompt.vi: Đứng thành đàn đông, chim cánh cụt ấm hơn.
+prompt.en: Penguins and seals keep warm the same way.
+prompt.vi: Chim cánh cụt và hải cẩu giữ ấm theo cùng một cách.
 image.brief: Dùng lại hình `explore_sea_food`. Từ khoá tìm ảnh (EN): Pygoscelis adeliae
 image.alt.en: A penguin at the edge of the sea
 image.alt.vi: Chim cánh cụt bên mép biển
-answer: true
-hint.en: Think of standing close on a windy day.
-hint.vi: Em nghĩ tới lúc đứng sát nhau khi gió lạnh nhé.
-explanation_correct.en: Yes! They huddle close and share warmth.
-explanation_correct.vi: Đúng rồi! Chúng đứng sát nhau, sưởi ấm cho nhau.
-explanation_wrong.en: This is true. Huddling keeps penguins warm.
-explanation_wrong.vi: Câu này đúng. Đứng túm tụm giúp chim cánh cụt ấm.
-feedback_false.en: Penguins huddle close to stay warm in the wind.
-feedback_false.vi: Chim cánh cụt đứng sát nhau cho ấm khi gió lạnh.
+answer: false
+hint.en: Think about what keeps each animal warm.
+hint.vi: Em nghĩ xem mỗi con giữ ấm nhờ điều gì nhé.
+explanation_correct.en: Penguins huddle. Seals have thick fat.
+explanation_correct.vi: Chim cánh cụt đứng sát nhau. Hải cẩu có lớp mỡ dày.
+explanation_wrong.en: This is false. Each one has its own way.
+explanation_wrong.vi: Câu này sai. Mỗi con có một cách riêng.
+feedback_true.en: Look at how each animal keeps warm.
+feedback_true.vi: Em nhìn xem mỗi con giữ ấm bằng cách nào nhé.
+> **SK-162 (10/12): q5 đổi câu hỏi (bump 1 → 2).** Bản cũ "In a big group, penguins stay warmer." chỉ nói lại q2 ("Emperor penguins huddle to keep warm.") nên hai câu cùng ý. Nay q5 so hai ô: ô Huddle (đứng sát nhau) với ô Seal (lớp mỡ dày), DOK 2; đáp án Sai; câu khẳng định, không chữ phủ định. `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng".
+> dựa trên ô Huddle (câu chính "Emperor penguins huddle to keep warm.") và ô Seal (câu chính "Thick fat keeps the seal warm."). Ảnh một con chim cánh cụt bên mép biển không làm bằng chứng cho phía nào (không thấy cách giữ ấm).
+> [CẦN KIỂM] Chim cánh cụt hoàng đế giữ ấm bằng đứng sát nhau (và lớp mỡ, lông; bài chỉ nói đứng sát nhau); hải cẩu giữ ấm bằng lớp mỡ dày. Hai câu không nói con nào chỉ có một cách.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 2 · q5): câu cũ "Thick feathers keep a penguin warm." (ôn ý hai bài một, ý hỏi quá nhiều) đổi sang ý ba của bài (chim cánh cụt hoàng đế đứng túm tụm cho ấm), ý chỉ hỏi ở DOK 1. Giữ ô q5, `true_false` (khớp Lộ trình câu 5), DOK 2: bé suy ra tác dụng của việc đứng thành đàn (ấm hơn), không chỉ nhớ lại "chúng đứng túm tụm". Hình là một con chim cánh cụt đứng một mình bên mép biển (ảnh ô "Food in the sea"), không phải ảnh cả đàn túm tụm của ô Học (bằng chứng). Đáp án Đúng. Câu EN bảy từ. Đổi cả câu. Cờ cũ ("lông vũ ngắn, dày, lớp mỡ giữ ấm") hết chỗ dùng ở câu này.
 > Khoa học: chim cánh cụt hoàng đế đứng túm tụm thành đàn để giữ ấm trong gió lạnh, như ý chính ba và ô Học của bài (nguồn đã dẫn ở dòng `>` ô đó).
 
@@ -516,6 +531,7 @@ explanation_wrong.en: This is false. Polar bears live in the Arctic.
 explanation_wrong.vi: Câu này sai. Gấu trắng sống ở Bắc Cực.
 feedback_true.en: Penguins and seals live on the Antarctic ice.
 feedback_true.vi: Chim cánh cụt và hải cẩu sống trên băng Nam Cực.
+> dựa trên ô Icy land (`fact` "Penguins live here, but polar bears do not.").
 > Câu misconception (`polar_bears_in_antarctic`, misconception của sườn), bằng hình, DOK 2: bé còn nghĩ "nơi băng giá nào cũng có gấu trắng" sẽ chạm ngón cái lên. Bé áp điều đã học (`fact` ô "Icy land" từ SK-070, trước là ví dụ ba; thẻ gấu trắng bị từ chối ở giỏ "In the Antarctic" phần Chơi, SK-071; `fact` ô "Polar bear" bài 1) để bác câu nói. Câu chỉ kiểm một việc: gấu trắng có sống ở Nam Cực không.
 > Hình là gấu trắng một mình trên băng trôi (Bắc Cực), không có chim cánh cụt, không cảnh săn mồi. Ảnh băng trôi giống băng ở Nam Cực, nên ảnh không làm bằng chứng cho phía nào.
 > Gợi ý trỏ tới các con vật bé gặp hôm nay (chim cánh cụt, hải cẩu, cá voi), không trỏ tới ô "Icy land". `feedback_true` nói con vật thật sự sống ở Nam Cực, không lặp `explanation_wrong`.

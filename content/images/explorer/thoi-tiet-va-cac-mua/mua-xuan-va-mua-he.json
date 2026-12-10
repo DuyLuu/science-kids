@@ -132,22 +132,6 @@
       "same_as": "learn.explore.explore_cold",
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     },
-    "tray.tray_cicada": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cicada. Cicadidae - Flickr - gailhampshire",
-      "author": "gailhampshire from Cradley, Malvern, U.K",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.08,
-        "width": 1,
-        "height": 0.7594
-      },
-      "note": "SK-050 (designer 17/11): hình gốc của chủ đề. Con ve sầu trưởng thành màu xanh bạc bám trên thân cây, nhìn từ trên xuống, thấy rõ cánh trong; không xác lột, không tay người. Crop vuông."
-    },
     "tray.tray_spring": {
       "source": "Openverse/Flickr",
       "openverse_id": "a40ec961-816b-4aa3-beb6-cb49c0dce5c1",
@@ -188,22 +172,6 @@
     "tray.tray_scarf": {
       "same_as": "tray.tray_scarf",
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
-    "tray.tray_lotus": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_flower_(978659).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lotus_flower_%28978659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lotus flower (978659)",
-      "author": "Hong Zhang ( jennyzhh2008 )",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.1667,
-        "top": 0.0,
-        "width": 0.6667,
-        "height": 1
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `w1_lotus` ở goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha (sen hồng, CC0), crop vuông riêng."
     },
     "q1": {
       "same_as": "w1",
@@ -246,20 +214,8 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cicada. Cicadidae - Flickr - gailhampshire",
-      "author": "gailhampshire from Cradley, Malvern, U.K",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.12,
-        "width": 1,
-        "height": 0.5696
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `tray_cicada`, crop 4:3 cho hình câu đúng/sai."
+      "same_as": "q3",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
     },
     "q3": {
       "same_as": "w1",
@@ -330,7 +286,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_summer": {
-      "same_as": "q1.q1_flame"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Delonix_regia_(4169166726).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Delonix_regia_%284169166726%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Delonix regia (4169166726)",
+      "author": "Tatters ❀ from Brisbane, Australia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "SK-162 (designer 11/12, vòng 2): Delonix regia ra hoa (Tatters, CC BY 2.0), crop 5:2 cho q5_summer; thay bản Flame tree mali để q4_flame (thẻ) ở bài 3 không cùng ảnh gốc."
     },
     "q5.q5_spring": {
       "same_as": "q3.q3_buds"
@@ -456,6 +425,46 @@
       "same_as": "q4.q4_yellow",
       "lesson": "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong",
       "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q4_yellow` (thoi-tiet-va-cac-mua/mua-thu-va-mua-dong) → ảnh gốc thoi-tiet-va-cac-mua/mua-thu-va-mua-dong q4.q4_yellow"
+    },
+    "tray.tray_sun": {
+      "same_as": "learn.explore.explore_sunny",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "tray.tray_tshirt": {
+      "same_as": "tray.tray_tshirt",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "tray.tray_lotus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_flower_(978659).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lotus_flower_%28978659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lotus flower (978659)",
+      "author": "Hong Zhang ( jennyzhh2008 )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1667,
+        "top": 0.0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "SK-050 (designer 17/11): cùng ảnh `w1_lotus` ở goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha (sen hồng, CC0), crop vuông riêng. · SK-162 (phiên chính 11/12): khoá khôi phục sau khi md bài này bỏ thẻ; giữ vì cay-quanh-em (E3) trỏ same_as vào đây (như tray_elephant)."
+    },
+    "tray.tray_cicada": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Cicada._Cicadidae_-_Flickr_-_gailhampshire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cicada. Cicadidae - Flickr - gailhampshire",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.7594
+      },
+      "note": "SK-050 (designer 17/11): hình gốc của chủ đề. Con ve sầu trưởng thành màu xanh bạc bám trên thân cây, nhìn từ trên xuống, thấy rõ cánh trong; không xác lột, không tay người. Crop vuông. · SK-162 (phiên chính 11/12): khoá khôi phục sau khi md bài này bỏ thẻ; giữ vì cay-quanh-em (E3) trỏ same_as vào đây (như tray_elephant)."
     }
   }
 }

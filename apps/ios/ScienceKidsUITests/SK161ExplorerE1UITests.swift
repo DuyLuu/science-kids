@@ -216,93 +216,29 @@ final class SK161ExplorerE1UITests: XCTestCase {
         XCTAssertEqual(seen, 19, "19 lessons opened at Chơi")
     }
 
-    // MARK: Helpers
+    // MARK: Helpers (shared with SK-162: `ExplorerBatch`)
 
-    /// One lesson opened right at Chơi: a basket open (Explorer: one at a time) or the Explorer
-    /// board (one place at a time, no check button) with its first card. False when neither shows.
+    private func play(_ lesson: Pack.Lesson) -> [String: Any] { ExplorerBatch.play(lesson) }
+    private func groupLabels(_ lesson: Pack.Lesson) -> [String] { ExplorerBatch.groupLabels(lesson) }
+    private func vocabKeys(_ lesson: Pack.Lesson) -> [String] { ExplorerBatch.vocabKeys(lesson) }
+    private func englishLines(_ value: Any) -> [String] { ExplorerBatch.englishLines(value) }
+
     private func openPlay(_ lesson: Pack.Lesson, name: String, shot: String) -> Bool {
-        let type = play(lesson)["type"] as? String
-        XCTAssertTrue(type == "sort_into_groups" || type == "arrange_board", "\(name): play is \(type ?? "none")")
-        let app = SKApp.make()
-        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
-                               "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKReduceMotion", "YES",
-                               "-SKOpenLesson", lesson.id, "-SKOpenAtPlay", "YES"]
-            + PlayDrag.noHint + LearnGate.off + PlayDrag.probe
-        app.launch()
-        defer { app.terminate() }
-        if type == "arrange_board" {
-            let first = lesson.arrangeCards.first ?? ""
-            XCTAssertFalse(first.isEmpty, "\(name): no card on the board")
-            guard app.buttons["lesson.arrange.card.\(first)"].firstMatch.waitForExistence(timeout: 20) else {
-                XCTFail("\(name): no board card \(first); \(A2Lesson.screenNow(app))"); return false
-            }
-            XCTAssertFalse(app.buttons["lesson.arrange.check"].firstMatch.exists, "\(name): Explorer has no check button")
-        } else {
-            let groups = Set(lesson.sortCards.map(\.group))
-            XCTAssertFalse(groups.isEmpty, "\(name): no card in the baskets")
-            guard waitAnyBasket(app, groups) else {
-                XCTFail("\(name): no basket of \(groups.sorted()); \(A2Lesson.screenNow(app))"); return false
-            }
-            XCTAssertTrue(A2Lesson.element(app, "lesson.play.sort.stage").exists, "\(name): one basket at a time (stage probe)")
-        }
-        usleep(PlayDrag.settle)
-        PackPlay.shot(self, shot)
-        return true
+        ExplorerBatch.openPlay(lesson, name: name, shot: shot, test: self)
     }
 
-    /// One of the baskets `groups` shows (one basket at a time opens the first of the content's).
-    private func waitAnyBasket(_ app: XCUIApplication, _ groups: Set<String>, timeout: TimeInterval = 20) -> Bool {
-        let deadline = Date().addingTimeInterval(timeout)
-        repeat {
-            if groups.contains(where: { app.buttons["lesson.sort.basket.\($0)"].exists }) { return true }
-            usleep(250_000)
-        } while Date() < deadline
-        return false
-    }
+    private func waitAnyBasket(_ app: XCUIApplication, _ groups: Set<String>) -> Bool { ExplorerBatch.waitAnyBasket(app, groups) }
 
-    /// One Explorer question right on the first try (the content's answer; the screen shuffles).
     private func answerRight(_ item: Pack.Item, in app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
-        switch item.format {
-        case "true_false": A2Lesson.tap(app, "lesson.tf.\(item.isTrue)", timeout: 20, file: file, line: line)
-        case "order_sequence":
-            for key in item.answerOrder { A2Lesson.tap(app, "lesson.order.card.\(key)", timeout: 20, file: file, line: line) }
-        default: A2Lesson.tap(app, "lesson.choice.\(item.rightKeys.first ?? "")", timeout: 20, file: file, line: line)
-        }
+        ExplorerBatch.answerRight(item, in: app, file: file, line: line)
     }
 
-    /// The Explorer arrow once the question is done (after the right answer's name is said).
     private func next(_ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
-        A2Lesson.tap(app, "lesson.explorer.next", timeout: 15, file: file, line: line)
+        ExplorerBatch.next(app, file: file, line: line)
     }
 
-    /// The Explorer quiz has no printed prompt: an answer button shows and the Khởi động tag is gone.
     private func waitQuiz(_ app: XCUIApplication, _ slug: String, file: StaticString = #filePath, line: UInt = #line) {
-        let answer = app.buttons.matching(NSPredicate(format:
-            "identifier BEGINSWITH 'lesson.choice.' OR identifier BEGINSWITH 'lesson.tf.' OR identifier BEGINSWITH 'lesson.order.card.'")).firstMatch
-        XCTAssertTrue(answer.waitForExistence(timeout: 10) && !A2Lesson.element(app, "lesson.warmup.tag").exists,
-                      "\(slug): the quiz did not open; \(A2Lesson.screenNow(app))", file: file, line: line)
-    }
-
-    private func play(_ lesson: Pack.Lesson) -> [String: Any] { lesson.raw["play"] as? [String: Any] ?? [:] }
-
-    /// The EN labels of the Học groups (`explore_groups`).
-    private func groupLabels(_ lesson: Pack.Lesson) -> [String] {
-        let explore = lesson.learn.first { $0["type"] as? String == "explore_groups" }
-        return (explore?["groups"] as? [[String: Any]] ?? []).compactMap { ($0["label"] as? [String: Any])?["en"] as? String }
-    }
-
-    private func vocabKeys(_ lesson: Pack.Lesson) -> [String] {
-        (lesson.raw["vocab"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
-    }
-
-    /// Every English line of a lesson (`{"en": …}` anywhere in it).
-    private func englishLines(_ value: Any) -> [String] {
-        if let object = value as? [String: Any] {
-            let own = (object["en"] as? String).map { [$0] } ?? []
-            return own + object.values.flatMap { englishLines($0) }
-        }
-        if let array = value as? [Any] { return array.flatMap { englishLines($0) } }
-        return []
+        ExplorerBatch.waitQuiz(app, slug, file: file, line: line)
     }
 
     private func lesson(_ topic: String, _ number: Int) throws -> Pack.Lesson {

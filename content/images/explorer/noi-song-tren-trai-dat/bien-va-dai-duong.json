@@ -160,19 +160,19 @@
     },
     "q3.q3_deep": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bathykorus_bouilloni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Bathykorus bouilloni",
-      "author": "Kevin Raskoff",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dumbo-hires_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Dumbo-hires_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dumbo-hires (cropped)",
+      "author": "NOAA Okeanos Explorer",
       "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dumbo-hires_(cropped).jpg",
       "crop": {
         "left": 0,
-        "top": 0.2,
+        "top": 0.1,
         "width": 1,
-        "height": 0.4
+        "height": 0.47
       },
-      "note": "SK-048 (designer 16/11): sứa biển sâu Bathykorus bouilloni trong suốt trên nền tối (NOAA, chuyến Hidden Ocean Bắc Băng Dương 2005; trang gốc ghi deep-sea). Ảnh vuông 800 px. Hình gốc của chủ đề. Crop thẻ ba lựa chọn 5:2: thân sứa (mất một phần tua)."
+      "note": "SK-162 (designer 11/12): cùng ảnh explore_cold của dai-duong/bien-sau-toi-tam (bạch tuộc Dumbo, NOAA), chép mục gốc vì same_as không qua nhóm tuổi; crop 5:2 cho thẻ q3."
     },
     "q3.q3_reef": {
       "source": "Wikimedia Commons",
@@ -198,11 +198,21 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q4.q4_reef": {
-      "same_as": "learn.explore.explore_reef"
-    },
     "q4.q4_deep": {
-      "same_as": "learn.explore.explore_deep"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marinesnow-splash.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Marinesnow-splash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Marinesnow-splash",
+      "author": "NOAA National Ocean Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Marinesnow-splash.jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-162 (designer 11/12): nước sâu tối có tuyết biển (NOAA, phạm vi công cộng), crop vuông cho thẻ xếp thứ tự q4; không sinh vật."
     },
     "q4.q4_beach": {
       "same_as": "learn.explore.explore_beach"
@@ -212,7 +222,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_jellyfish": {
-      "same_as": "q3.q3_deep"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bathykorus_bouilloni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bathykorus bouilloni",
+      "author": "Kevin Raskoff",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.4
+      },
+      "note": "SK-162 (designer 11/12): bản crop 5:2 của explore_deep (sứa), trước là q3_deep; nay chỉ ở q5_jellyfish."
     },
     "q5.q5_clownfish": {
       "source": "Wikimedia Commons",
@@ -307,6 +330,22 @@
         "height": 1
       },
       "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_cold` ở discoverer/dai-duong/bien-sau-toi-tam (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "q4.q4_open": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocean_water_surface.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ocean_water_surface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ocean water surface",
+      "author": "Florence Lilly",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ocean_water_surface.jpg",
+      "crop": {
+        "left": 0.4,
+        "top": 0.64,
+        "width": 0.2266,
+        "height": 0.34
+      },
+      "note": "SK-162 (designer 11/12): chỉ phần mặt nước (bỏ chân trời, thuyền, bờ), crop vuông cho thẻ xếp thứ tự q4."
     }
   }
 }

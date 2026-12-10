@@ -39,19 +39,19 @@
     },
     "w2": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2024-10-24_-_vivid_yellow_ginkgo_leaf_on_distant_twig_against_a_blue_sky_-_DSM4694.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/2024-10-24_-_vivid_yellow_ginkgo_leaf_on_distant_twig_against_a_blue_sky_-_DSM4694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "2024-10-24 - vivid yellow ginkgo leaf on distant twig against a blue sky - DSM4694",
-      "author": "Franz van Duns",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leaf_leaves_branch_poplar_autumn.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Leaf_leaves_branch_poplar_autumn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Leaf leaves branch poplar autumn",
+      "author": "Titus Tscharntke",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Leaf_leaves_branch_poplar_autumn.jpg",
       "crop": {
-        "left": 0,
-        "top": 0.29,
-        "width": 1,
-        "height": 0.5
+        "left": 0.15,
+        "top": 0.05,
+        "width": 0.55,
+        "height": 0.431
       },
-      "note": "SK-050 (designer 18/11): cùng ảnh `q4_yellow`, crop 4:3."
+      "note": "SK-162 (designer 11/12): cành dương lá vàng trên nền tối (Titus Tscharntke, phạm vi công cộng), crop 17:10 phần cụm lá bên trái; khác q4_yellow."
     },
     "learn.explore.explore_autumn": {
       "source": "Wikimedia Commons",
@@ -210,7 +210,20 @@
       "note": "SK-050 (designer 17/11): cùng ảnh `tray_cicada` ở bài 2, crop 5:2."
     },
     "q2": {
-      "same_as": "w2"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-10-24_-_vivid_yellow_ginkgo_leaf_on_distant_twig_against_a_blue_sky_-_DSM4694.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/2024-10-24_-_vivid_yellow_ginkgo_leaf_on_distant_twig_against_a_blue_sky_-_DSM4694.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "2024-10-24 - vivid yellow ginkgo leaf on distant twig against a blue sky - DSM4694",
+      "author": "Franz van Duns",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.29,
+        "width": 1,
+        "height": 0.5
+      },
+      "note": "SK-050 (designer 18/11): cùng ảnh `q4_yellow`, crop 4:3. SK-162: trước là w2; nay là hình q2 (khoá q2 giữ ảnh lá bạch quả)."
     },
     "q3": {
       "source": "Wikimedia Commons",
@@ -249,32 +262,44 @@
       "note": "SK-050 (designer 18/11, sửa sau chạy thử): thay lá phong có đốm đen, lỗ thủng. Lá bạch quả vàng tươi, lành, trên cành nhỏ, nền trời xanh trong; không tuyết, không người, không chữ. Không tìm được ảnh lá vàng của cây hay gặp ở Việt Nam hợp luật và sạch (lá bàng đã dùng cho lá đỏ, `almond_card`). Hình gốc của chủ đề; crop vuông lấy trọn chiếc lá trên và một phần lá dưới."
     },
     "q4.q4_peach": {
-      "same_as": "learn.explore.explore_spring",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peach_blossom_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Peach_blossom_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Peach blossom 2",
+      "author": "Hyunjung Kim",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.5,
+        "height": 1
+      },
+      "note": "SK-162 (designer 11/12): cành hoa đào hồng (Hyunjung Kim, CC0), crop dọc cho thẻ xếp thứ tự; khác explore_spring."
     },
     "q4.q4_flame": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Coral_Gables_Royal_Poinciana.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Coral_Gables_Royal_Poinciana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Royal poinciana in bloom",
-      "author": "NancyHeise",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Coral_Gables_Royal_Poinciana.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flame_tree_mali.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Flame_tree_mali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Flame tree mali",
+      "author": "Robin Taylor from Bamako, Mali",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.2,
-        "top": 0,
-        "width": 0.4,
-        "height": 0.6022
+        "left": 0.478,
+        "top": 0.04,
+        "width": 0.228,
+        "height": 0.456
       },
-      "note": "SK-050 (designer 17/11): cùng ảnh `explore_summer` ở bài 2, crop vuông phần tán hoa bên trái (512 px; crop sát chùm hoa chỉ còn 256 px vì fetch lấy bản 1280 px)."
+      "note": "SK-162 (designer 11/12): chùm hoa phượng đỏ trên cành (Flame tree mali, Robin Taylor, CC BY 2.0), crop dọc 3:4 lấy phần tán hoa trên cao, khác explore_summer."
     },
     "q5": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q5.q5_summer": {
-      "same_as": "q1.q1_flame",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
+      "same_as": "q3",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
     },
     "q5.q5_spring": {
       "same_as": "q3.q3_buds",

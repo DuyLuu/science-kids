@@ -19,7 +19,7 @@ vi: Bắc Cực
 ## Mục tiêu
 en: I can name animals of the Arctic.
 vi: Em kể được tên con vật sống ở Bắc Cực.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Lô E2 (SK-162), sửa tại chỗ nhẹ 10/12/2026: thêm câu hỏi trục, dòng dựa trên cho mọi câu Khởi động và Quiz, dòng tự chấm K1–K16; giải thích q2 nói bàn chân (đúng `fact` ô Arctic fox) thay cái đuôi; hint q5 bỏ dấu hỏi. Ticket gốc SK-048.
 > Sườn một phần: Oak Địa lý Year 2, unit 3 *Cold places*, lesson 5 `arctic-wildlife` (`docs/oak/geography-y2-cold-and-hot-places.md`). Dùng ý, viết lại; không chép câu quiz. Bỏ "ngủ đông", băng theo tháng, biến đổi khí hậu.
 > Bài mở chủ đề: nơi xa nhất, lạnh nhất. Sửa `polar_bears_eat_penguins` ở ý chính ba, `fact` ô Học "Polar bear" (từ SK-070, 25/11; trước là ví dụ ba, nay app không đọc `examples`), thẻ chim cánh cụt ở phần Chơi (giỏ "Not in the Arctic", SK-071 29/11; trước là món bẫy của khay) và câu q6 (gắn key).
 
@@ -32,6 +32,7 @@ vi: Em kể được tên con vật sống ở Bắc Cực.
 3.vi: Gấu trắng và chim cánh cụt sống ở hai nơi rất xa nhau.
 > Từ cụ thể tới trừu tượng: nơi sống nhìn thấy (băng tuyết), điều giúp con vật sống được ở đó (lông, mỡ), rồi ý so sánh hai nơi sống xa nhau (sửa misconception, mở đường cho bài hai). Nói "giữ ấm", "giúp" (Duy chốt câu 5 = a, xem `_topic.md` mục Tên gọi).
 > [CẦN KIỂM] Gấu trắng sống tự nhiên chỉ ở vùng Bắc Cực; mọi loài chim cánh cụt sống ở nửa phía nam Trái Đất (chim cánh cụt Galápagos sát xích đạo), nên ngoài tự nhiên hai loài không gặp nhau.
+> K1–K16 (SK-162, 10/12): K1 ô đầu băng biển, "icy" thấy được; K2 mỗi ô một ý; K3 tên con vật cùng ảnh của nó (`tusks` trong `fact` hải mã là bộ phận thấy rõ trong ảnh, thuộc tên hình); K4 băng cứng như đá trong ngăn đá (ví dụ ô Ice, không đọc, `fact` giữ ý nước biển đóng băng); K5 mạch từ nơi sống tới ba con vật giữ ấm; K6 câu ≤ 8 từ; K8, K9 ý một → ô Ice and snow, ý hai → ô Arctic fox, Walrus, ý ba → ô Polar bear (`fact` "never meet penguins"); K10 mọi câu có dòng dựa trên; K11 không phủ định trong câu hỏi (q6 đáp án Sai bằng khẳng định); K12 hint không "?"; K13 một lý do ngắn; K14 = 2 (arctic, ice); K15 `fact` một ý; K16 không số.
 
 ## Khởi động
 
@@ -58,6 +59,7 @@ explanation_wrong.en: This is true. A habitat gives animals what they need.
 explanation_wrong.vi: Câu này đúng. Nơi sống cho con vật những thứ nó cần.
 feedback_false.en: Animals eat, drink and hide in their habitat.
 feedback_false.vi: Con vật ăn, uống và trú ẩn ở nơi sống của nó.
+> ôn bài noi-song-cua-con-vat, ô Habitat (nơi sống cho thức ăn, nước, chỗ trú).
 > Câu hỏi nói ý chung (nơi sống cho thức ăn, nước, chỗ trú), không hỏi về cái ao. Hình là ảnh ao làng, cũng là hình của từ `habitat` bé đã học ở *Sinh vật sống ở đâu?* bài bốn; ảnh không thấy con vật đang ăn hay đang trốn, nên không làm bằng chứng.
 > Câu mới, không chép ý chính hai của bài đó ("A habitat has food, water and hiding places.").
 
@@ -79,6 +81,7 @@ explanation_correct.en: Yes! A douc finds its own food.
 explanation_correct.vi: Đúng rồi! Voọc tự tìm thức ăn trong rừng.
 explanation_wrong.en: The answer is the douc. It finds its own food.
 explanation_wrong.vi: Đáp án là con voọc. Voọc tự tìm thức ăn.
+> ôn bài con-vat-nuoi-trong-nha, ô Wild animals (con vật hoang dã tự tìm thức ăn).
 > Ôn "động vật hoang dã tự tìm thức ăn, nước, chỗ ở" (tên gọi của chủ đề số một). Cả chủ đề này nói về động vật hoang dã.
 
 #### option w2_cat
@@ -100,6 +103,7 @@ image.alt.en: A douc in a tree
 image.alt.vi: Con voọc trên cây
 
 ## Học
+> Câu hỏi trục: How do animals live in the Arctic? · Con vật sống ở Bắc Cực thế nào?
 
 > Bốn ô: nơi sống (băng biển), rồi ba con vật mà mỗi con giữ ấm một cách nhìn thấy được (lông trắng dày, lông dày và đuôi xù, lớp mỡ dày). Cú tuyết và tuần lộc gặp ở phần Chơi.
 > Ô "Polar bear" mang ý sửa misconception: gấu trắng bắt hải cẩu (chỉ bằng lời, không có ảnh hải cẩu, không cảnh săn mồi) và `fact` "Wild polar bears never meet penguins." (từ SK-070; trước là ví dụ ba "no penguins live here", nay app không đọc).
@@ -126,6 +130,7 @@ fact.vi: Ở đây lạnh tới mức nước biển cũng đóng thành băng.
 image.brief: [ảnh] Băng biển ở Bắc Cực: nhiều mảng băng trắng, phẳng, phủ tuyết, nổi sát nhau trên mặt biển xanh thẫm, có khe nước giữa các mảng; ảnh ngang chụp rộng, trời sáng; không có con vật, không có người, không có tàu, không có cờ, không có chữ; không phải núi băng cao, không phải đất liền phủ tuyết, không phải ảnh chụp từ vũ trụ. Ưu tiên ảnh phạm vi công cộng của NOAA, NASA hoặc USGS mà trang gốc ghi chụp ở Bắc Băng Dương. Từ khoá tìm ảnh (EN): Arctic sea ice; sea ice floes
 image.alt.en: Sea ice on a cold sea
 image.alt.vi: Băng nổi trên biển lạnh
+> K1, K3: ảnh đầu là băng biển trắng nổi trên nước xanh thẫm, "icy" thấy ngay; câu chính nêu tên Bắc Cực cạnh ảnh.
 examples.1.en: far away, in the far north
 examples.1.vi: ở rất xa, tận phía bắc Trái Đất
 examples.2.en: ice floats on the cold sea
@@ -140,8 +145,9 @@ examples.3.vi: băng cứng, giống đá trong ngăn đá tủ lạnh
 label.en: Polar bear
 label.vi: Gấu trắng
 color: vang_hoe
-sentence.en: Polar bears catch seals on the sea ice.
-sentence.vi: Gấu trắng bắt hải cẩu trên băng biển.
+sentence.en: Polar bears hunt on the sea ice.
+sentence.vi: Gấu trắng đi săn trên băng biển.
+> SK-162 vòng 2 (L22, K3): bỏ tên `seals` khỏi câu chính vì hình ô là gấu trắng, hải cẩu chỉ có hình ở bài 2.
 fact.en: Wild polar bears never meet penguins.
 fact.vi: Ngoài tự nhiên, gấu trắng không bao giờ gặp chim cánh cụt.
 > Đã kiểm SK-111 (WHOI Polar Discovery, Australian Antarctic Division; dòng ghi lại lời trang) Gấu trắng sống tự nhiên chỉ ở vùng Bắc Cực; mọi loài chim cánh cụt sống ở nửa phía nam Trái Đất, nên ngoài tự nhiên hai loài không gặp nhau. Nguồn (đã mở 25/11): Woods Hole Oceanographic Institution, Polar Discovery, "The Poles", https://polardiscovery.whoi.edu/poles/index.html (trang nói gấu trắng chỉ có ở Bắc Cực, chim cánh cụt chỉ có ở Nam Cực) và Australian Antarctic Division, "Penguins", https://www.antarctica.gov.au/about-antarctica/animals/penguins/ (trang nói chim cánh cụt chỉ có ở nửa phía nam Trái Đất).
@@ -339,6 +345,7 @@ explanation_correct.en: Yes! A walrus rests on the sea ice.
 explanation_correct.vi: Đúng rồi! Hải mã nằm nghỉ trên băng biển.
 explanation_wrong.en: The answer is the walrus. Thick fat keeps it warm.
 explanation_wrong.vi: Đáp án là con hải mã. Lớp mỡ dày giữ ấm cho hải mã.
+> dựa trên ô Walrus (nhãn "Walrus", ảnh hải mã nằm trên băng, câu chính "Thick fat keeps the walrus warm.").
 > Hai lựa chọn sai là con vật nơi nóng bé đã gặp ở hai chủ đề trước (voọc, cá thòi lòi); đáp án là ảnh bé vừa xem ở Học, không phải ảnh mới duy nhất.
 
 #### option q1_douc
@@ -383,12 +390,13 @@ image.alt.vi: Cáo Bắc Cực trên tuyết
 answer: true
 hint.en: Look closely at the fox's fur.
 hint.vi: Em nhìn kỹ bộ lông của con cáo nhé.
-explanation_correct.en: Yes! Its fluffy tail keeps it warm, too.
-explanation_correct.vi: Đúng rồi! Cái đuôi xù cũng giúp cáo giữ ấm.
+explanation_correct.en: Yes! Its furry feet keep it warm, too.
+explanation_correct.vi: Đúng rồi! Bàn chân đầy lông cũng giúp cáo giữ ấm.
 explanation_wrong.en: This is true. Thick fur keeps the fox warm.
 explanation_wrong.vi: Câu này đúng. Bộ lông dày giữ ấm cho cáo.
 feedback_false.en: Its thick fur even covers its feet.
 feedback_false.vi: Lông dày phủ kín cả bàn chân cáo.
+> dựa trên ô Arctic fox (câu chính "Thick fur keeps the Arctic fox warm.", `fact` "Small ears and furry feet keep it warm."). SK-162: giải thích đúng cũ nói cái đuôi xù, ý chỉ có ở ví dụ ô (không đọc); nay nói bàn chân đầy lông, đúng `fact`. Cùng ý, không bump.
 > DOK 1: nhớ lại câu chính ô "Arctic fox". Ảnh thấy bộ lông dày (nhớ lại kèm quan sát, như câu mở đầu của các chủ đề trước).
 > [CẦN KIỂM] Lông phủ dưới bàn chân cáo Bắc Cực; đuôi xù giúp giữ ấm.
 
@@ -408,6 +416,7 @@ explanation_correct.en: Yes! Sea ice floats on the cold sea.
 explanation_correct.vi: Đúng rồi! Băng biển nổi trên mặt biển lạnh.
 explanation_wrong.en: The answer is the sea ice. It is very cold.
 explanation_wrong.vi: Đáp án là băng biển. Ở đó rất lạnh.
+> dựa trên ô Ice and snow (nhãn "Ice and snow", ảnh băng biển, câu chính "The Arctic is icy and very cold.").
 > Ba ảnh cảnh khác nhau rõ bằng mắt. Hai lựa chọn sai là nơi sống bé đã học ở *Sinh vật sống ở đâu?* bài bốn (rừng, ao); đáp án là ô Học hôm nay. `alt` của đáp án không có chữ "Arctic".
 > Gợi ý trỏ tới ảnh gấu trắng trên băng ở ô "Polar bear", không nói thẳng "băng".
 
@@ -455,6 +464,7 @@ explanation_correct.en: Yes! A reindeer has thick, warm fur.
 explanation_correct.vi: Đúng rồi! Tuần lộc có bộ lông dày và ấm.
 explanation_wrong.en: The answer is the reindeer. Its fur is thick.
 explanation_wrong.vi: Đáp án là con tuần lộc. Lông tuần lộc rất dày.
+> dựa trên ô Arctic fox (câu chính "Thick fur keeps the Arctic fox warm.") và ô Walrus (câu chính "Thick fat keeps the walrus warm.").
 > DOK 2: áp ý chính hai ("lông dày, lớp mỡ giữ ấm") vào ba con vật, so lớp phủ cơ thể (lông dày, vảy, lông thưa). Tuần lộc bé đã gặp ở kệ Chơi; cá sấu và trâu bé đã gặp từ chủ đề số một.
 > Cả ba ảnh đều không có tuyết (sửa theo tester N1, 16/11): ảnh tuần lộc là ảnh riêng `q4_reindeer`, chụp trên vùng đất lạnh không tuyết, nên bé phải so bộ lông chứ không chọn theo nền ảnh. Trâu và tuần lộc cùng có sừng, gạc nhưng khác hẳn bằng mắt (lông, màu).
 
@@ -500,8 +510,9 @@ image.brief: Dùng lại hình `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi
 image.alt.en: A short-sleeved T-shirt
 image.alt.vi: Chiếc áo cộc tay
 answer: false
-hint.en: Is the Arctic hot or cold?
-hint.vi: Bắc Cực nóng hay lạnh nhỉ?
+hint.en: Think about the ice and snow there.
+hint.vi: Em nghĩ tới băng và tuyết ở đó nhé.
+> dựa trên ô Ice and snow (câu chính "The Arctic is icy and very cold."). SK-162: hint cũ "Is the Arctic hot or cold?" kết thúc "?" (K12); hint mới nói cách nghĩ, không nêu đáp án.
 explanation_correct.en: The Arctic is icy and very cold. Wear a warm coat!
 explanation_correct.vi: Bắc Cực đầy băng và rất lạnh. Em phải mặc áo thật ấm!
 explanation_wrong.en: This is false. The Arctic is very cold.
@@ -530,6 +541,7 @@ explanation_wrong.en: This is false. No penguins live in the Arctic.
 explanation_wrong.vi: Câu này sai. Ở Bắc Cực không có chim cánh cụt.
 feedback_true.en: Polar bears catch seals on the sea ice.
 feedback_true.vi: Gấu trắng bắt hải cẩu trên băng biển.
+> dựa trên ô Polar bear (`fact` "Wild polar bears never meet penguins.").
 > Câu misconception (`polar_bears_eat_penguins`, misconception của sườn), bằng hình, DOK 2: bé còn nghĩ "nơi lạnh nào cũng có chim cánh cụt" sẽ chạm ngón cái lên. Bé áp điều đã học (`fact` ô "Polar bear" từ SK-070, trước là ví dụ ba; thẻ chim cánh cụt bị từ chối ở giỏ "In the Arctic" phần Chơi, SK-071) để bác câu nói. Câu chỉ kiểm một việc: gấu trắng và chim cánh cụt có ở cùng một nơi không.
 > Hình là gấu trắng một mình trên băng, không có chim cánh cụt, không cảnh săn mồi; ảnh không làm bằng chứng cho phía nào. Gợi ý trỏ tới các con vật bé đã gặp trên băng Bắc Cực (gấu trắng, cáo, hải mã, cú tuyết), không nói thẳng.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "Polar bears eat penguins." → "Penguins live far away from polar bears.".

@@ -19,17 +19,19 @@ vi: Thời tiết hôm nay
 ## Mục tiêu
 en: I can say what the weather is like.
 vi: Em nói được hôm nay trời thế nào.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-050. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`.
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E2 (SK-162, content-editor V1, 10/12): bậc sửa tại chỗ (ý chính 1, 3 ghép ô; `fact` ô Sunny cho q4); không bump.
 > Chủ đề mới, không bám Oak (`_topic.md` mục Nguồn). Ý gộp từ bốn lesson "weather in …" của hai unit Year 1 cũ: chỉ lấy ý "tả thời tiết bằng từ đơn giản", viết lại toàn bộ.
 > Bài mở chủ đề: thời tiết nhìn thấy hằng ngày (nắng, nhiều mây, mưa, lạnh) và cách mặc theo thời tiết. Sửa `sun_gone_when_cloudy` ở ô Học "Cloudy" (ví dụ bắt buộc "the Sun is still there") và câu q6 (gắn key).
 
 ## Ý chính
-1.en: The weather can be sunny, cloudy or rainy.
-1.vi: Trời có thể nắng, nhiều mây hoặc mưa.
-2.en: Some days are hot. Some days are cold.
-2.vi: Có ngày trời nóng, có ngày trời lạnh.
-3.en: We dress for the weather.
-3.vi: Mình mặc quần áo hợp với thời tiết.
+1.en: Sunny days are bright and hot.
+1.vi: Ngày nắng trời sáng và nóng.
+2.en: Rain falls. Everything gets wet.
+2.vi: Trời mưa. Mọi thứ đều ướt.
+3.en: On cold days, we wear warm clothes.
+3.vi: Ngày lạnh, mình mặc quần áo ấm.
+> K1–K16 (SK-162, 10/12): bậc sửa tại chỗ. K1, K3: ô đầu "Sunny" câu chính "Sunny days are bright and often hot." cạnh ảnh Mặt Trời sáng trên trời xanh (không mở bằng định nghĩa "weather"). K5: mạch nắng → mây → mưa → lạnh → mặc đồ. K8: vòng 2 (11/12) đổi ý 1, 2 để hết `same_best_group`: ý 1 → ô Sunny (chung sunny, days, are, bright, hot), ý 2 → ô Rainy (chung rain, falls, everything, gets, wet), ý 3 → ô Cold (chung on, cold, days, wear, warm); ý chính 1 bỏ "cloudy" (ô Cloudy vẫn học ở Học). K14 dự kiến 1–2 (weather; `clothes` chữ thường theo danh sách Explorer đã nạp). K16: 0 số.
+> (Ý chính 1 cũ "The weather can be sunny, cloudy or rainy."; ý 3 cũ "We dress for the weather." chỉ chung một từ với ô nào, máy `key_point_picture`.)
 > Từ cụ thể tới trừu tượng: điều nhìn thấy trên bầu trời, rồi điều cảm thấy trên da (nóng, lạnh), rồi việc mình làm theo thời tiết. Ý chính một đổi "windy" thành "cloudy" theo mục Lệch của `_topic.md` (phiên chính đã chấp nhận).
 > [CẦN KIỂM] "Sunny days are often hot" đúng với trẻ Việt Nam (ngày nắng mùa đông miền Bắc vẫn lạnh, nên câu dùng "often" · "thường").
 
@@ -44,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: noi-song-tren-trai-dat/bac-cuc
+> ôn bài bac-cuc, ô Ice and snow
 prompt.en: Which place is very cold?
 prompt.vi: Nơi nào rất lạnh?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -83,6 +86,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/chim-va-bo-sat
+> ôn bài chim-va-bo-sat, ô Some birds cannot fly
 prompt.en: A penguin flies high in the sky.
 prompt.vi: Chim cánh cụt bay cao trên trời.
 image.brief: Dùng lại hình `tray_penguin` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): penguin standing rocks side view
@@ -102,6 +106,8 @@ feedback_true.vi: Chim cánh cụt đi bộ trên cạn và bơi dưới nước
 
 ## Học
 
+> Câu hỏi trục: What is the weather like today? · Hôm nay trời thế nào?
+> Trật tự ô (K5): nắng → nhiều mây → mưa → lạnh (và mặc đồ), từ điều nhìn thấy trên trời tới điều cảm thấy trên da.
 > Bốn ô, từ điều nhìn thấy trên bầu trời (nắng, mây, mưa) tới điều cảm thấy và cách mặc (lạnh). Gió chỉ nói ở ví dụ ô "Cold" (mục Lệch của `_topic.md`).
 > Ô "Cloudy" mang ý sửa misconception (ví dụ bắt buộc "the Sun is still there"). Ô "Sunny" có ví dụ an toàn bắt buộc "never look straight at the Sun".
 > Chữ cần dạy trước khi hỏi: "clothes dry fast" (q4) ở ô "Sunny", thay gợi ý "drink lots of water"; "wear a hat in the sun" (bài 2 q4) cũng ở ô "Sunny".
@@ -122,9 +128,9 @@ label.vi: Trời nắng
 color: vang_hoe
 sentence.en: Sunny days are bright and often hot.
 sentence.vi: Ngày nắng trời sáng và thường nóng.
-fact.en: Looking at the Sun can hurt your eyes.
-fact.vi: Nhìn vào Mặt Trời có thể làm hại mắt em.
-> [CẦN KIỂM] Nhìn thẳng vào Mặt Trời, kể cả trong thời gian ngắn, có thể làm hỏng mắt. Nguồn (đã mở 26/11): NASA Science, "Eclipse Safety", https://science.nasa.gov/eclipses/safety/ ("it is not safe to look directly at the Sun without specialized eye protection for solar viewing."); Cleveland Clinic, "Solar Retinopathy", https://my.clevelandclinic.org/health/diseases/solar-retinopathy ("Staring at the sun … can damage the retinas in your eyes"). SK-111 giữ cờ: dòng an toàn (mắt); nguồn NASA, Cleveland Clinic đỡ đúng câu, chờ người kiểm.
+fact.en: Wet clothes dry fast in the sun.
+fact.vi: Quần áo ướt phơi nắng khô rất nhanh.
+> (đã bỏ, SK-162: `fact` cũ về mắt đổi thành "Wet clothes dry fast in the sun." cho câu q4; không còn lời dặn nhìn Mặt Trời trong chữ bé nghe) Nhìn thẳng vào Mặt Trời, kể cả trong thời gian ngắn, có thể làm hỏng mắt. Nguồn (đã mở 26/11): NASA Science, "Eclipse Safety", https://science.nasa.gov/eclipses/safety/ ("it is not safe to look directly at the Sun without specialized eye protection for solar viewing."); Cleveland Clinic, "Solar Retinopathy", https://my.clevelandclinic.org/health/diseases/solar-retinopathy ("Staring at the sun … can damage the retinas in your eyes"). SK-111 giữ cờ: dòng an toàn (mắt); nguồn NASA, Cleveland Clinic đỡ đúng câu, chờ người kiểm.
 > Lời dặn an toàn bắt buộc của ô (trước là ví dụ một "never look straight at the Sun"), nay nói bằng lý do (luật 5, Quyết định 22), không dùng khuôn "look, but never touch". Không bảo bé nhìn lên trời.
 image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
@@ -329,6 +335,8 @@ id: 6eca02d6-8ad2-4fb5-b219-9d64f9700e11
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Rainy
+> K10: áo mưa (raincoat) không có chữ ở ô Rainy; bé vừa xếp thẻ áo mưa vào giỏ "Rainy" ở phần Chơi ngay trước Quiz, và câu hỏi "What do we wear on rainy days?" có ảnh ba món để chọn. Miễn, chờ pm nhận (L20).
 prompt.en: What do we wear on rainy days?
 prompt.vi: Trời mưa, mình mặc gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -376,6 +384,7 @@ id: 77ec7d77-0ad3-4ab7-b59e-1e8d4039791d
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Sunny
 prompt.en: Sunny days are often hot.
 prompt.vi: Ngày nắng thường nóng.
 image.brief: Dùng lại hình `explore_sunny`. Từ khoá tìm ảnh (EN): sun bright blue sky
@@ -397,6 +406,7 @@ id: fb4f0d94-44c9-449b-ad57-fe743a3ac7e9
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Rainy
 prompt.en: Which picture shows rainy weather?
 prompt.vi: Hình nào là thời tiết mưa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -445,6 +455,7 @@ id: 18617641-84c3-42b1-8d77-2ac19786000f
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Sunny (`fact`: quần áo ướt phơi nắng khô nhanh) và ô Rainy (câu chính "everything gets wet")
 prompt.en: Which day is best for drying clothes?
 prompt.vi: Ngày nào phơi quần áo mau khô nhất?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -472,15 +483,17 @@ image.alt.vi: Mưa to đang rơi
 correct: true
 label.en: sunny day
 label.vi: ngày nắng
-image.brief: Dùng lại hình `explore_sunny`. Từ khoá tìm ảnh (EN): sun bright blue sky
-image.alt.en: The bright sun in the sky
-image.alt.vi: Mặt Trời chói sáng trên trời
+image.brief: Dùng lại hình `tray_sunny` (ảnh giỏ "Sunny": con đường khô dưới nắng, gốc `explore_dry_season` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`). Từ khoá tìm ảnh (EN): sunny dry road
+image.alt.en: A dry road in the sunshine
+image.alt.vi: Con đường khô dưới nắng
+> SK-162 (11/12): đổi ảnh khỏi `explore_sunny` (ba lần trong lượt Quiz), theo designer vòng 1.
 
 ### q5
 id: 01dc9a0a-833f-4742-8949-954eda06bf38
 format: true_false
 version: 1
 dok: 2
+> dựa trên ô Cold
 prompt.en: A scarf is good for a hot day.
 prompt.vi: Khăn len hợp với ngày nắng nóng.
 image.brief: Dùng lại hình `tray_scarf`. Từ khoá tìm ảnh (EN): knitted wool scarf
@@ -503,6 +516,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: sun_gone_when_cloudy
+> dựa trên ô Cloudy
 prompt.en: On cloudy days, the Sun goes away.
 prompt.vi: Trời nhiều mây là Mặt Trời đi mất.
 image.brief: Dùng lại hình `explore_cloudy`. Từ khoá tìm ảnh (EN): sun behind clouds

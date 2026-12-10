@@ -19,7 +19,7 @@ vi: Mười hai tháng
 ## Mục tiêu
 en: I know a year has twelve months.
 vi: Em biết một năm có mười hai tháng.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-050. Mọi dòng `id:` để trống; chạy `ids` sau bài 4 (Khởi động trỏ bài 4 và bài 2 của chủ đề này).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E2 (SK-162, content-editor V1, 10/12): bậc sửa tại chỗ nặng ở G5 (ô Tet, w2, q3, q5; bump), bỏ từ `festival`.
 > Chủ đề mới, không bám sườn lesson nào (`_topic.md` mục Nguồn). Mục tiêu bảy từ EN (lệch đề xuất PM, đã ghi ở `_topic.md` mục Lệch).
 > Bài áp dụng (`apply`): bé dùng các mùa đã học ở bài 2 tới 4 để đặt ba mốc quen (Tết, nghỉ hè, khai giảng) vào một năm quay vòng. Không dạy cách đếm tháng, không hỏi tên tháng hay tháng thứ mấy. Chỉ dùng dương lịch; không nói về tháng sinh của bé; không lễ tôn giáo.
 > Sửa `months_stop_after_december` ở ý chính hai, hình vòng mười hai hạt (ô Twelve months), câu ví dụ của từ `year` và câu q6 (gắn key).
@@ -31,6 +31,8 @@ vi: Em biết một năm có mười hai tháng.
 2.vi: Hết tháng Mười Hai, một năm lại bắt đầu.
 3.en: Special times, like summer holidays, come every year.
 3.vi: Năm nào cũng có những dịp đặc biệt, như nghỉ hè.
+> K1–K16 (SK-162, 10/12): bậc sửa tại chỗ. K1, K3: ô đầu "Twelve months" câu chính "A year has twelve months." cạnh hình vòng mười hai hạt bé thấy. K5: mạch năm quay vòng (vòng tháng → năm mới → nghỉ hè → khai giảng). K8: ý 1 → ô Twelve months, ý 2 → ô Tet (chung `year`, `starts`), ý 3 → ô Summer holiday. K14 dự kiến 2 (Tet, December tính tay; đã bỏ `festival`; month, year, holiday là chữ thường). G5: ô Tet nay là câu chung về năm mới cạnh Tết (ví dụ nơi khác), món Việt Nam (bánh chưng, hoa mai) chỉ làm hình.
+> K16: "twelve" lớn hơn mười, miễn có lý do: bé thấy mười hai hạt cùng một lúc trong vòng khép kín, ý "mười hai tháng" là mục tiêu của bài (Duy chốt SK-050); không có số khác trong chữ bé nghe.
 > Chữ chốt ở `_topic.md`. Từ cụ thể tới trừu tượng: con số mười hai (nhìn thấy mười hai hạt), rồi ý quay vòng, rồi các mốc lặp lại mỗi năm.
 > SK-075 (27/11, nháp AI, G2, G5): ý chính ba cũ "Every year has Tet and a summer holiday." · "Năm nào cũng có Tết, có nghỉ hè." (Tết ở ý chính). Ý mới nói chung "dịp đặc biệt", lấy nghỉ hè (có ở nhiều nước) làm ví dụ; Tết còn ở ô Học "Tet", câu q1, q3, q4, q5 và kệ Chơi, đứng cạnh nghỉ hè, khai giảng. Tám từ EN. Ý chính hai cũ "After December, January comes again." · "Hết tháng Mười Hai lại đến tháng Một." chỉ chung một từ với ô Học nào (`no_shared_words`, máy báo 27/11, app lấy ảnh ô "Tet"); câu mới giữ ý quay vòng, chung `year`, `start` với ô "Tet". Câu `correction` của `months_stop_after_december` (giải thích khi đúng câu q6) giữ "After December, January comes again.".
 > Ghép ý chính (theo `validate --key-points` 28/11): ý một ghép ô "Twelve months" (chung `twelve`, `month`, `year`), ý hai ghép ô "Tet" (chung `year`, `start`; ô "Back to school" sau SK-075 chỉ chung `start`, `again`, không hơn), ý ba ghép ô "Summer holiday" (chung `summer`, `holiday`). Ô "Back to school" không có ý chính (bốn ô, ba ý).
@@ -47,6 +49,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/mua-mua-va-mua-kho
+> ôn bài mua-mua-va-mua-kho, ô Dry season
 prompt.en: What helps plants in the dry season?
 prompt.vi: Mùa khô, cái gì giúp cây?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -82,29 +85,34 @@ image.alt.vi: Chiếc áo mưa vàng có mũ
 ### w2
 id: cbd000d2-62f6-40be-ad54-b91d36fe3687
 format: true_false
-version: 1
+version: 2
+> `version` 1 → 2 (SK-162, 10/12, G5): câu cũ "Peach trees bloom in summer." (Sai, hoa đào, Tết chỉ ở Việt Nam) đổi sang điều chung "Many trees grow new leaves in spring." (Đúng) ôn ô New leaves của bài 2; ảnh đổi sang lộc non.
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/mua-xuan-va-mua-he
-prompt.en: Peach trees bloom in summer.
-prompt.vi: Hoa đào nở vào mùa hè.
-image.brief: Dùng lại hình `explore_spring` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Prunus persica blossom
-image.alt.en: Pink blossoms on a branch
-image.alt.vi: Cành hoa màu hồng
-answer: false
-hint.en: Think of the days around Tet.
-hint.vi: Em nghĩ tới những ngày quanh Tết nhé.
-explanation_correct.en: Peach trees bloom in spring, at Tet.
-explanation_correct.vi: Hoa đào nở vào mùa xuân, dịp Tết.
-explanation_wrong.en: This is false. Peach trees bloom in spring.
-explanation_wrong.vi: Câu này sai. Hoa đào nở vào mùa xuân.
-feedback_true.en: Summer brings red flame tree flowers.
-feedback_true.vi: Mùa hè là mùa hoa phượng đỏ.
-> Ôn câu chính ô Spring bài 2. Hình là cành hoa đào (đúng vật được nói tới). Gợi ý trỏ tới một cảnh quen (dịp Tết), không gọi tên mùa. Phản hồi nói về mùa hè (điều bé vừa chọn), không lặp gợi ý.
+> ôn bài mua-xuan-va-mua-he, ô New leaves
+prompt.en: Many trees grow new leaves in spring.
+prompt.vi: Nhiều cây ra lộc non vào mùa xuân.
+image.brief: Dùng lại hình `explore_buds` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): leaf buds spring
+image.alt.en: Tiny light-green leaves on a twig
+image.alt.vi: Những chiếc lá nhỏ màu xanh nhạt trên cành
+answer: true
+hint.en: Think of a tree after the cold days.
+hint.vi: Em nghĩ tới cái cây sau những ngày lạnh nhé.
+explanation_correct.en: Yes! Small green leaves come out in spring.
+explanation_correct.vi: Đúng rồi! Mùa xuân, lá non xanh nhú ra.
+explanation_wrong.en: This is true. Many trees grow new leaves in spring.
+explanation_wrong.vi: Câu này đúng. Nhiều cây ra lộc non vào mùa xuân.
+feedback_false.en: Spring brings small green leaves.
+feedback_false.vi: Mùa xuân có những chiếc lá nhỏ xanh non.
+> Ôn câu chính ô New leaves bài 2 (đã bỏ ghi chú cũ về hoa đào, hoa phượng).
+> (ghi chú cũ, đã bỏ) Ôn câu chính ô Spring bài 2. Hình là cành hoa đào (đúng vật được nói tới). Gợi ý trỏ tới một cảnh quen (dịp Tết), không gọi tên mùa. Phản hồi nói về mùa hè (điều bé vừa chọn), không lặp gợi ý.
 > `explanation_correct` đứng một mình được (không "Yes!"), dù câu này ở Khởi động.
 
 ## Học
 
+> Câu hỏi trục: How does a year go round? · Một năm quay vòng thế nào?
+> Trật tự ô (K5): vòng mười hai tháng → năm mới (Tết) → nghỉ hè → khai giảng; ba mốc theo thứ tự trong năm.
 > Bốn ô, theo `_topic.md` mục Bài 5: vòng mười hai tháng, rồi ba mốc trong năm theo đúng thứ tự Tết, nghỉ hè, khai giảng (thứ tự ô cũng là thứ tự đúng của câu q4).
 > Chữ dạy trước cho Quiz: ví dụ một ô Summer holiday và ảnh xô xẻng ở kệ Chơi (q1); câu chính ô Twelve months (q2); ví dụ hai ô Tet (q3); câu chính ba ô Tet, Summer holiday, Back to school (q4); ví dụ hai ô Summer holiday (q5); ý chính hai, hình vòng hạt và câu ví dụ từ `year` (q6). Từ SK-070 lô 2 các ví dụ không còn được đọc: q1 dựa vào ảnh bãi biển ô Summer holiday, q3 vào ảnh hoa mai ô Tet, q5 thành suy luận từ bài 2 (xem dòng `>` trên).
 > Không tờ lịch, không chữ số, không đồng hồ trong hình. Không bảng tháng theo mùa.
@@ -147,11 +155,12 @@ examples.3.vi: tháng Chín, tháng Mười, tháng Mười Một, tháng Mườ
 label.en: Tet
 label.vi: Tết
 color: vang_hoe
-sentence.en: Tet comes near the start of the year.
-sentence.vi: Tết đến vào khoảng đầu năm.
-fact.en: Yellow apricot blossoms usually have five petals.
-fact.vi: Hoa mai vàng thường có năm cánh.
-> [CẦN KIỂM] Hoa mai vàng (*Ochna integerrima*) thường có năm cánh (có giống mai nhiều cánh). Nguồn (đã mở 26/11): Flora of China, vol. 12, Ochnaceae (PDF), https://www.iplant.cn/foc/pdf/Ochnaceae.pdf (mục *Ochna integerrima*: "Petals 5(or 7), ovate, 1.3–2 cm"); Wikipedia, "Ochna integerrima", https://en.wikipedia.org/wiki/Ochna_integerrima ("whose flowers have five petals is called mai vàng", dẫn Tạp chí Khoa học Trường Đại học Cần Thơ, 2015). **Đỡ một phần:** chỉ một tổ chức (Flora of China); nguồn hai là Wikipedia. Không có trang tổ chức thứ hai mở được (NParks 404, eFloras 403). PM chốt 26/11, Quyết định 26–29 (Quyết định 28): giữ câu, ghi "đỡ một phần"; người duyệt chuyên môn mở bài Tạp chí Khoa học ĐH Cần Thơ 2015. Lô 3 (agent web, đã mở 26/11): Flora of China nay trả 403 (lô 2 đã mở được). Thêm hai nguồn, cả hai yếu: Tạp chí Phân tích Hóa, Lý và Sinh học, tập 29 số 2 (2023), nhóm Khoa Khoa học Tự nhiên, Trường Đại học Cần Thơ (PDF), https://vjol.info.vn/index.php/TCPTHLS/article/download/88287/74954 ("loài Mai vàng 5 cánh có tên khoa học là Ochna integerrima (Lour.) Merr., thuộc họ Ochnaceae"; chỉ là tên gọi, không mô tả hình thái); Bishop Museum (BISH), nhãn tiêu bản qua Plants of Hawaii, https://plantsofhawaii.org/detail/{D4239DB5-B86C-4462-B996-E8DA86BD5E9D} ("flowers yellow, petals 5, 1 smaller than other 4"; một mẫu tiêu bản). NParks mở được nhưng không nói số cánh; POWO, EOL trả 403. World Flora Online được nhắc là "Petals 5-6(-10)" (chưa mở), nên giữ "usually". Vẫn **đỡ một phần**. SK-111 giữ cờ: nguồn đỡ một phần, dòng số liệu (số cánh).
+sentence.en: A new year starts. We call it Tet.
+sentence.vi: Năm mới bắt đầu. Mình gọi là Tết.
+fact.en: Many places celebrate a new year.
+fact.vi: Nhiều nơi cùng đón năm mới.
+> SK-162 (10/12, G5): câu chính và `fact` thành điều chung về năm mới; Tết là tên của người Việt cạnh "nhiều nơi". Món Việt Nam (hoa mai trong ảnh, bánh chưng ở Chơi) làm hình, không còn là chữ. Bảy + tám = mười lăm từ. Câu "celebrate" là điều chung, không số liệu.
+> (đã bỏ, SK-162: `fact` cũ về năm cánh hoa mai không còn trong chữ bé nghe; cờ dưới đây chỉ còn giá trị lịch sử) [CẦN KIỂM] Hoa mai vàng (*Ochna integerrima*) thường có năm cánh (có giống mai nhiều cánh). Nguồn (đã mở 26/11): Flora of China, vol. 12, Ochnaceae (PDF), https://www.iplant.cn/foc/pdf/Ochnaceae.pdf (mục *Ochna integerrima*: "Petals 5(or 7), ovate, 1.3–2 cm"); Wikipedia, "Ochna integerrima", https://en.wikipedia.org/wiki/Ochna_integerrima ("whose flowers have five petals is called mai vàng", dẫn Tạp chí Khoa học Trường Đại học Cần Thơ, 2015). **Đỡ một phần:** chỉ một tổ chức (Flora of China); nguồn hai là Wikipedia. Không có trang tổ chức thứ hai mở được (NParks 404, eFloras 403). PM chốt 26/11, Quyết định 26–29 (Quyết định 28): giữ câu, ghi "đỡ một phần"; người duyệt chuyên môn mở bài Tạp chí Khoa học ĐH Cần Thơ 2015. Lô 3 (agent web, đã mở 26/11): Flora of China nay trả 403 (lô 2 đã mở được). Thêm hai nguồn, cả hai yếu: Tạp chí Phân tích Hóa, Lý và Sinh học, tập 29 số 2 (2023), nhóm Khoa Khoa học Tự nhiên, Trường Đại học Cần Thơ (PDF), https://vjol.info.vn/index.php/TCPTHLS/article/download/88287/74954 ("loài Mai vàng 5 cánh có tên khoa học là Ochna integerrima (Lour.) Merr., thuộc họ Ochnaceae"; chỉ là tên gọi, không mô tả hình thái); Bishop Museum (BISH), nhãn tiêu bản qua Plants of Hawaii, https://plantsofhawaii.org/detail/{D4239DB5-B86C-4462-B996-E8DA86BD5E9D} ("flowers yellow, petals 5, 1 smaller than other 4"; một mẫu tiêu bản). NParks mở được nhưng không nói số cánh; POWO, EOL trả 403. World Flora Online được nhắc là "Petals 5-6(-10)" (chưa mở), nên giữ "usually". Vẫn **đỡ một phần**. SK-111 giữ cờ: nguồn đỡ một phần, dòng số liệu (số cánh).
 > Đổi 26/11 (tester lô 2 Nên sửa 3): bản trước "Most of these flowers have five petals." · "Phần lớn những bông hoa này có năm cánh." không có chỗ bám trong chữ bé nghe ("these" chỉ trỏ vào ảnh; câu chính không nhắc hoa nào). Câu mới gọi tên hoa bằng đúng tên EN của chủ đề ("yellow apricot blossom", như nhãn lựa chọn câu q3 và bảng Tên gọi `_topic.md`; tên thật là mai vàng *Ochna integerrima*, không phải cây mơ). EN bảy từ, chữ in mười lăm. "Usually" vì có giống mai nhiều cánh (nguồn: "Petals 5(or 7)").
 > Câu cũng trả lại một nửa ý hai miền đã mất (ví dụ bắt buộc "miền Nam có hoa mai vàng"): bé nghe tên hoa mai ở ô Tết. Ý "miền Bắc có hoa đào" bé đã nghe ở câu chính ô Spring bài 2. Bỏ ý so hai miền ở ô này, lý do ở `_topic.md` (ô `explore_tet`). Câu q3 (DOK 1, "Which flower do we see at Tet?") nay có cả ảnh lẫn tên hoa. Một con số (năm). Nói về bông hoa, không xoay quanh phong tục (G5). Không đặt hoa đào cạnh hoa mai.
 image.brief: [ảnh] Một cành hoa mai vàng đang nở (loài Ochna integerrima, hoa năm cánh vàng, nhuỵ dài), chụp gần, nền trời hoặc tường mờ; không lẫn hoa đào, không mai chiếu thuỷ, không có người, không câu đối, không bao lì xì, không chữ. Từ khoá tìm ảnh (EN): Ochna integerrima; yellow mai flower branch
@@ -176,10 +185,11 @@ label.vi: Nghỉ hè
 color: cham
 sentence.en: School stops for the summer holiday.
 sentence.vi: Nghỉ hè, em được nghỉ học.
-fact.en: Sand is tiny bits of rocks and shells.
-fact.vi: Hạt cát là những mảnh đá và vỏ sò nhỏ xíu.
-> Đã kiểm SK-111 (NOAA Ocean Service, National Park Service) Cát gồm những mảnh rất nhỏ của đá (khoáng vật) và vỏ sò, san hô vỡ. Nguồn (đã mở 26/11): NOAA Ocean Service, "How does sand form?", https://oceanservice.noaa.gov/facts/sand.html ("Sand forms when rocks break down from weathering and eroding"); National Park Service, "Coastal sediments: parent material", https://home.nps.gov/articles/coastal-sediments-parent-material.htm ("Biogenic sediments are grains derived from the hard parts of organisms, such as skeletal debris, shells, and teeth."). Ý đá ở NOAA, ý vỏ sò ở NPS.
-> Hợp ảnh bãi biển vắng. Ý "đi chơi biển" (câu q1, DOK 1) bé thấy ở ảnh ô này, và món xô xẻng ở kệ Chơi (app không đọc câu ví dụ từ vựng; `holiday` không ở `term_keys`).
+fact.en: Many families go to the beach.
+fact.vi: Nhiều gia đình đi chơi biển.
+> SK-162 vòng 2 (11/12, L24): `fact` cũ về hạt cát lệch ý câu chính; nay cùng ý nghỉ hè (đi biển, căn cứ q1). Ghi chú nguồn dưới đây nói về hạt cát, chỉ còn là lịch sử.
+> (lịch sử) Đã kiểm SK-111 (NOAA Ocean Service, National Park Service) Cát gồm những mảnh rất nhỏ của đá (khoáng vật) và vỏ sò, san hô vỡ. Nguồn (đã mở 26/11): NOAA Ocean Service, "How does sand form?", https://oceanservice.noaa.gov/facts/sand.html ("Sand forms when rocks break down from weathering and eroding"); National Park Service, "Coastal sediments: parent material", https://home.nps.gov/articles/coastal-sediments-parent-material.htm ("Biogenic sediments are grains derived from the hard parts of organisms, such as skeletal debris, shells, and teeth."). Ý đá ở NOAA, ý vỏ sò ở NPS.
+> Hợp ảnh bãi biển vắng. Ý "đi chơi biển" (câu q1, DOK 1) nay có ở `fact` ô này, và món xô xẻng ở kệ Chơi (app không đọc câu ví dụ từ vựng; `holiday` không ở `term_keys`).
 image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): empty beach blue sea
 image.alt.en: A beach by the sea
 image.alt.vi: Bãi biển vắng
@@ -304,6 +314,7 @@ id: 67b1d6bc-1fdc-4c9e-94c9-0394662f8a76
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Summer holiday
 prompt.en: Which one is for the summer holiday?
 prompt.vi: Cái nào dành cho kỳ nghỉ hè?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -351,6 +362,7 @@ id: 6449d2ba-a1e6-4c37-a7e6-9b0c29e89140
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Twelve months
 prompt.en: A year has twelve months.
 prompt.vi: Một năm có mười hai tháng.
 image.brief: Dùng lại hình `explore_months`. Từ khoá tìm ảnh (EN): wooden beads circle
@@ -370,57 +382,51 @@ feedback_false.vi: Vòng tròn có đủ các tháng trong năm.
 ### q3
 id: 701d9e65-8218-407e-a031-650f168c085d
 format: single_choice
-version: 1
+version: 2
+> `version` 1 → 2 (SK-162, 10/12, G5): đổi điều được hỏi, từ "dịp Tết mình thấy hoa nào" (hoa mai, chỉ Việt Nam) sang "dịp nào đón năm mới" (điều chung, đáp án vẫn Tết); lựa chọn đổi từ ba hoa sang ba dịp.
 dok: 1
-prompt.en: Which flower do we see at Tet?
-prompt.vi: Dịp Tết, mình thấy hoa nào?
+> dựa trên ô Tet
+prompt.en: Which one celebrates a new year?
+prompt.vi: Dịp nào cùng đón năm mới?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of families getting ready for Tet.
-hint.vi: Em nghĩ tới lúc nhà nhà chuẩn bị đón Tết nhé.
-explanation_correct.en: Yes! Many families buy them for Tet.
-explanation_correct.vi: Đúng rồi! Nhiều nhà mua hoa mai về đón Tết.
-explanation_wrong.en: The answer is the yellow apricot blossom. It blooms at Tet.
-explanation_wrong.vi: Đáp án là hoa mai. Hoa mai nở dịp Tết.
-> DOK 1: nhớ lại ô Tet (ảnh cành hoa mai, `fact` "Yellow apricot blossoms usually have five petals." gọi tên hoa; ví dụ hai không còn được đọc từ SK-070 lô 2). Hoa sen và hoa phượng là hai lựa chọn sai; không có hoa đào (hoa đào cũng đúng dịp Tết, và luật không đặt hoa đào cạnh hoa mai). Ba hoa khác hẳn màu và dáng (vàng nhỏ trên cành, hồng to trên mặt ao, đỏ trên cây to).
+hint.en: Think of people having a party.
+hint.vi: Em nghĩ tới lúc mọi người cùng vui chơi nhé.
+explanation_correct.en: Yes! Tet is a new year time.
+explanation_correct.vi: Đúng rồi! Tết là dịp đón năm mới.
+explanation_wrong.en: The answer is Tet. A new year starts.
+explanation_wrong.vi: Đáp án là Tết. Lúc ấy năm mới bắt đầu.
+> (đã bỏ, SK-162: ghi chú dưới đây nói câu hỏi hoa mai và hai lựa chọn hoa; nay ba lựa chọn là ba dịp: Tết (ảnh hoa mai của ô Tet), nghỉ hè (xô xẻng), khai giảng (cặp sách).) DOK 1: nhớ lại ô Tet (ảnh cành hoa mai, `fact` "Yellow apricot blossoms usually have five petals." gọi tên hoa; ví dụ hai không còn được đọc từ SK-070 lô 2). Hoa sen và hoa phượng là hai lựa chọn sai; không có hoa đào (hoa đào cũng đúng dịp Tết, và luật không đặt hoa đào cạnh hoa mai). Ba hoa khác hẳn màu và dáng (vàng nhỏ trên cành, hồng to trên mặt ao, đỏ trên cây to).
 > `alt` hoa mai không có chữ "Tet". Giải thích khi đúng không nhắc miền Nam. Từ SK-070 lô 2 (26/11) bài không còn nhắc hai miền ở ô Tet (ví dụ bắt buộc không còn được đọc; quyết định ghi ở `_topic.md`, ô `explore_tet`); bé nghe tên hoa mai ở `fact` ô Tet.
-> [CẦN KIỂM] Nhiều gia đình mua cành mai hay chậu mai chưng Tết (nhất là ở miền Nam).
+> (đã bỏ, SK-162: câu hỏi hoa mai không còn) Nhiều gia đình mua cành mai hay chậu mai chưng Tết (nhất là ở miền Nam).
 
-#### option q3_lotus
+#### option q3_holiday
 correct: false
-feedback.en: Lotus flowers bloom in hot summer.
-feedback.vi: Hoa sen nở vào mùa hè nóng.
-label.en: lotus
-label.vi: hoa sen
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
-> [CẦN KIỂM] Hoa sen nở vào mùa hè (như bài 2).
+feedback.en: School stops for the summer holiday.
+feedback.vi: Nghỉ hè là lúc em được nghỉ học.
+label.en: summer holiday
+label.vi: nghỉ hè
+image.brief: Dùng lại hình `q1_bucket` (xô và xẻng xúc cát, bài này). Từ khoá tìm ảnh (EN): sand bucket spade
+image.alt.en: A bucket and spade
+image.alt.vi: Xô và xẻng xúc cát
 
-#### option q3_mai
+#### option q3_tet
 correct: true
-label.en: yellow apricot blossom
-label.vi: hoa mai
+label.en: Tet
+label.vi: Tết
 image.brief: Dùng lại hình `explore_tet`. Từ khoá tìm ảnh (EN): Ochna integerrima; yellow mai flower branch
 image.alt.en: Yellow blossoms on a branch
 image.alt.vi: Cành hoa vàng
 
-#### option q3_flame
-correct: false
-feedback.en: Flame trees bloom red in summer.
-feedback.vi: Hoa phượng nở đỏ vào mùa hè.
-label.en: flame tree
-label.vi: hoa phượng
-image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Delonix regia
-image.alt.en: Red flowers on a big tree
-image.alt.vi: Hoa đỏ trên cây to
+> SK-162 (11/12): bỏ lựa chọn `q3_school` (ảnh `explore_school` đã năm chỗ, trần ba); q3 còn hai lựa chọn (Tết, nghỉ hè) như w1 và q4.
 
 ### q4
 id: 0b038a28-3f83-4bbf-b72d-625b6e7fb2f9
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Back to school (câu chính "when summer ends") và ô Summer holiday
 prompt.en: School starts again. What came just before?
 prompt.vi: Năm học mới bắt đầu. Ngay trước đó là dịp gì?
 image.brief: Dùng lại hình `explore_school`. Từ khoá tìm ảnh (EN): school backpack
@@ -456,31 +462,33 @@ image.alt.vi: Hai chiếc bánh vuông gói lá
 ### q5
 id: da5a3170-7742-4467-836b-a92b09f5353a
 format: single_choice
-version: 1
+version: 2
+> `version` 1 → 2 (SK-162, 10/12, G5): lựa chọn đổi, bỏ "Tết" (chỉ Việt Nam) thay bằng "mùa lạnh"; đáp án vẫn nghỉ hè. Bỏ "bloom".
 dok: 2
-prompt.en: Flame trees bloom. What time of year?
-prompt.vi: Hoa phượng nở. Đó là dịp nào trong năm?
+> ôn bài mua-xuan-va-mua-he, ô Summer
+prompt.en: Flame trees have red flowers. What time of year?
+prompt.vi: Cây phượng có hoa đỏ. Đó là dịp nào trong năm?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of hot, sunny days.
 hint.vi: Em nghĩ tới những ngày nắng nóng nhé.
-explanation_correct.en: Yes! Flame trees bloom in the summer holiday.
+explanation_correct.en: Yes! They come out in the summer holiday.
 explanation_correct.vi: Đúng rồi! Hoa phượng nở đúng dịp nghỉ hè.
-explanation_wrong.en: The answer is the summer holiday. Flame trees bloom in summer.
-explanation_wrong.vi: Đáp án là nghỉ hè. Hoa phượng nở vào mùa hè.
-> DOK 2: nối một dấu hiệu mùa (hoa phượng, bài 2) với một mốc trong năm. "Flame trees are red" dạy ở ví dụ hai ô Summer holiday; từ SK-070 lô 2 ví dụ không còn được đọc, bé nối câu chính ô "Summer" bài 2 ("Flame trees bloom red in summer.") với câu chính ô "Summer holiday", gợi ý "hot, sunny days" dẫn bé.
+explanation_wrong.en: The answer is the summer holiday. It is hot then.
+explanation_wrong.vi: Đáp án là nghỉ hè. Lúc ấy trời nóng.
+> DOK 2: nối một dấu hiệu mùa (hoa phượng, câu chính ô Summer bài 2 "Flame trees have red flowers in hot summer.") với một mốc trong năm (ô Summer holiday), gợi ý "hot, sunny days" dẫn bé. SK-162: lựa chọn "Tết" (bánh chưng) đổi thành "mùa lạnh" (áo khoác ấm, ảnh ô mùa đông của Chơi).
 > Lựa chọn là dịp: ảnh là dấu hiệu cụ thể, `label` gọi tên dịp. Không ảnh hoa phượng nào trong ba lựa chọn (chữ "Flame trees" đã ở `prompt`). Phản hồi nói về dấu hiệu trên ảnh bé chọn, không nói tên đáp án.
 
-#### option q5_tet
+#### option q5_cold
 correct: false
-feedback.en: Families wrap banh chung for Tet.
-feedback.vi: Nhà nhà gói bánh chưng đón Tết.
-label.en: Tet
-label.vi: Tết
-image.brief: Dùng lại hình `tray_banh_chung` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): banh chung
-image.alt.en: Two square cakes wrapped in leaves
-image.alt.vi: Hai chiếc bánh vuông gói lá
+feedback.en: A warm coat is for cold days.
+feedback.vi: Áo khoác ấm dùng cho ngày lạnh.
+label.en: cold days
+label.vi: ngày lạnh
+image.brief: Dùng lại hình `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): winter coat hanger
+image.alt.en: A warm coat on a hanger
+image.alt.vi: Chiếc áo khoác ấm trên móc
 
 #### option q5_holiday
 correct: true
@@ -506,6 +514,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: months_stop_after_december
+> dựa trên ô Twelve months (hình vòng hạt khép kín) và ô Tet (câu chính "A new year starts.")
 prompt.en: After December, the months stop.
 prompt.vi: Hết tháng Mười Hai là hết tháng.
 image.brief: Dùng lại hình `explore_months`. Từ khoá tìm ảnh (EN): wooden beads circle
@@ -563,17 +572,19 @@ image.alt.en: A beach by the sea
 image.alt.vi: Bãi biển vắng
 > "Some families" · "có nhà": không ngầm cho rằng nhà bé nào cũng đi biển.
 
-### festival
-id: b6d5b2c3-0dc6-48ae-872f-ed787f689ffc
+### cold
+id: 5b958d0d-9156-4e4b-96ff-861aa187f1d6
 tier: extra
-term.en: festival
-term.vi: ngày hội
-example.en: Tet is a big festival.
-example.vi: Tết là ngày hội lớn.
-image.brief: Dùng lại hình `explore_tet`. Từ khoá tìm ảnh (EN): Ochna integerrima; yellow mai flower branch
-image.alt.en: Yellow blossoms on a branch
-image.alt.vi: Cành hoa vàng
-> `festival` thay `calendar` của đề xuất PM (`_topic.md` mục Lệch, phiên chính đã chấp nhận).
+term.en: cold
+term.vi: lạnh
+example.en: A warm coat is for cold days.
+example.vi: Áo khoác ấm dùng cho ngày lạnh.
+image.brief: Dùng lại hình `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): winter coat hanger
+image.alt.en: A warm coat on a hanger
+image.alt.vi: Chiếc áo khoác ấm trên móc
+> SK-162 (11/12): từ thứ tư thay `festival` (tối thiểu 4 từ). `cold` là chữ thường đã học ở bài 1, có hình áo khoác ở thẻ Chơi `arrange_winter` và `q5_cold`, không tính K14. Designer thêm khoá `vocab.cold` (`same_as` `explore_cold` bài 1) vào file chọn ảnh.
+
+> Đã bỏ từ `festival` (SK-162, 10/12): K14 (thuật ngữ khái niệm thứ ba), ô Tet không còn câu nào dùng từ này; id `b6d5b2c3-0dc6-48ae-872f-ed787f689ffc` hết dùng.
 
 ## Thưởng
 

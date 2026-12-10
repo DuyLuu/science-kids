@@ -406,8 +406,8 @@
       "note": "SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung. Tách khỏi same_as w1 (bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) vì khung khác tỉ lệ."
     },
     "arrange.arrange_elephant": {
-      "same_as": "tray_elephant",
-      "lesson": "noi-song-tren-trai-dat/dong-co-xavan"
+      "same_as": "tray.tray_elephant",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
     },
     "arrange.arrange_cat": {
       "source": "Wikimedia Commons",

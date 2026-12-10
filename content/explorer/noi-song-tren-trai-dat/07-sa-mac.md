@@ -19,17 +19,19 @@ vi: Sa mạc
 ## Mục tiêu
 en: I can say how animals live in deserts.
 vi: Em biết con vật sống ở sa mạc ra sao.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 đến 6 (câu w1 trỏ bài 6, câu w3 trỏ bài 1).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Lô E2 (SK-162), sửa tại chỗ 10/12/2026: câu chính ô Sahara nói cát, `fact` ô Oasis thêm so sánh cái giếng, bỏ chữ `herd` (bài 6 đổi "group"), thêm dòng ôn bài / dựa trên. Ticket gốc SK-048.
 > Sườn một phần: Oak Địa lý Year 2, unit 4 *Hot places*, lesson 3 `hot-deserts-climate-and-location` (`docs/oak/geography-y2-cold-and-hot-places.md`). Dùng ý, viết lại: Xa-ha-ra là sa mạc nóng rất rộng ở châu Phi; ban ngày rất nóng, rất ít mưa; ít sự sống (nói "ít", không nói "không có"). Không chép câu quiz. Bỏ con người, người Tuareg, ý "Xa-ha-ra đang rộng ra" (biến đổi khí hậu), câu "cây ở sa mạc là xương rồng", con số người sống ở đó. Lesson đó không nêu tên con vật nào; loài theo `_topic.md`.
 > Bài `apply`: so sánh với bài 1 (cáo Bắc Cực: câu w3, câu q5, thẻ của giỏ "In the Arctic" ở Chơi, SK-071; trước là món bẫy), bài 3 và bài 6 (câu q4 từ khô tới ướt), bài 5 (rùa biển, câu q1). Sửa `camel_hump_water` ở `fact` ô Học "Camel" ("Its hump stores fat, like a lunchbox.", từ SK-070 25/11; trước là ví dụ một, nay app không đọc `examples`) và câu q6 (gắn key).
 
 ## Ý chính
-1.en: A desert is very dry. Rain is rare.
-1.vi: Sa mạc rất khô, hiếm khi có mưa.
-2.en: Days are hot. Nights can be cold.
-2.vi: Ban ngày nóng. Ban đêm có thể lạnh.
-3.en: Some animals hide from the sun all day.
-3.vi: Có con vật trốn nắng suốt ban ngày.
+1.en: A desert is dry and sandy. Rain is rare.
+1.vi: Sa mạc khô và nhiều cát, hiếm khi có mưa.
+2.en: Camels walk far on hot sand.
+2.vi: Lạc đà đi xa trên cát nóng.
+3.en: Big ears help desert animals stay cool.
+3.vi: Đôi tai to giúp con vật sa mạc mát mẻ.
+> SK-162 vòng 2 (L6, `key_point_picture`): ba ý chính viết lại dùng đúng chữ câu chính ô Học để ghép ảnh: ý một ↔ ô Sahara ("dry, sandy desert"), ý hai ↔ ô Camel, ý ba ↔ ô Fennec fox. Ý "ngày nóng, đêm lạnh" vẫn ở `fact` ô Sahara; ý "trốn nắng" ở `fact` ô Fennec fox. Dev A1 đo lại `--key-points`; `KeyPointPicturesTests` (ios-dev) cần theo.
+> K1–K16 (SK-162, 10/12): K1, K3 ô đầu `explore_sahara` thấy đồi cát, câu chính nói "dry, sandy" cùng tên desert; K2 mỗi ô một ý; K4 nước ốc đảo sâu dưới đất so với cái giếng (`> [CẦN KIỂM]`); K5 mạch nơi, nước, hai con vật; K6 câu ≤ 8 từ; K8, K9 ý chính ghép ô Sahara, Oasis (ngày nóng, đêm lạnh), Fennec; K10 mọi câu có dòng dựa trên, q4 ôn ba nơi đã học có ghi bài; K11 không phủ định; K12 hint không "?" và ≤ 8 từ; K13 một lý do, q4 có câu quan hệ; K14 = 2 (desert, oasis); K15 `fact` một ý; K16 không số.
 > Từ cụ thể tới trừu tượng: điều nhìn thấy (khô, ít mưa), rồi điều phải nghĩ mới biết (ngày nóng, đêm lạnh: chỉ nói bằng lời, không có ảnh đêm), rồi cách con vật sống ở đó (trốn nắng). Nói "giúp", không nói con vật "thay đổi để" (Duy chốt câu 5 = a).
 > [CẦN KIỂM] Ở Xa-ha-ra ban ngày rất nóng, ban đêm có thể lạnh; cáo fennec ngủ trong hang ban ngày, ra ngoài ban đêm.
 
@@ -44,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: noi-song-tren-trai-dat/dong-co-xavan
+> version giữ 1 (SK-162, vòng 2): chỉ đổi nhãn lựa chọn "herd" thành "wildebeest" (cùng ảnh, cùng điều hỏi, cùng đáp án).
 prompt.en: Which ones walk far to find water?
 prompt.vi: Con nào đi rất xa để tìm nước?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -53,9 +56,10 @@ hint.en: Remember the yellow grass of the dry season.
 hint.vi: Em nhớ lại thảm cỏ vàng của mùa khô nhé.
 explanation_correct.en: Yes! Wildebeest follow the rain to fresh grass.
 explanation_correct.vi: Đúng rồi! Linh dương đầu bò đi theo mưa tới nơi cỏ xanh.
-explanation_wrong.en: The answer is the wildebeest herd. They walk far.
-explanation_wrong.vi: Đáp án là đàn linh dương đầu bò. Cả đàn đi rất xa.
-> Ôn ý chính ba của bài 6. Gợi ý nhắc ô "Dry season" (cỏ vàng, vũng nước cạn), không nhắc ô "Herd" (câu chính của ô đó là phán quyết). Nối sang bài hôm nay: sa mạc còn khô hơn mùa khô ở xavan.
+explanation_wrong.en: The answer is the wildebeest. They walk far.
+explanation_wrong.vi: Đáp án là linh dương đầu bò. Chúng đi rất xa.
+> Ôn ý chính ba của bài 6. Gợi ý nhắc ô "Dry season" (cỏ vàng, vũng nước cạn), không nhắc ô "Big group" (câu chính của ô đó là phán quyết). Nối sang bài hôm nay: sa mạc còn khô hơn mùa khô ở xavan. SK-162: bài 6 bỏ chữ `herd`, nhãn lựa chọn đổi thành "wildebeest".
+> ôn bài dong-co-xavan, ô Big group (câu chính "Wildebeest walk far to find water.")
 
 #### option w1_sloth
 correct: false
@@ -69,8 +73,8 @@ image.alt.vi: Con lười treo trên cành cây
 
 #### option w1_herd
 correct: true
-label.en: wildebeest herd
-label.vi: đàn linh dương đầu bò
+label.en: wildebeest
+label.vi: linh dương đầu bò
 image.brief: Dùng lại hình `explore_herd` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Từ khoá tìm ảnh (EN): wildebeest herd
 image.alt.en: Many wildebeest together
 image.alt.vi: Rất nhiều linh dương đầu bò
@@ -98,6 +102,7 @@ feedback_false.en: This lizard's skin is covered in scales.
 feedback_false.vi: Da con thằn lằn này phủ đầy vảy.
 > Câu mới, không chép ý chính hai của bài đó ("Reptiles have dry skin with scales."): câu nói về một con thằn lằn cụ thể trong ảnh bé đã gặp ở bài đó. Ảnh thằn lằn bóng chỉ dùng ở câu này; thằn lằn đuôi gai của bài hôm nay ở câu khác (luật Explorer số bảy).
 > [CẦN KIỂM] Nhiều loài thằn lằn sống ở nơi nóng và khô.
+> ôn bài chim-va-bo-sat, ô Reptiles (bò sát có da khô phủ vảy)
 
 ### w3
 id: 5aabf82f-ed57-433d-8a29-3bd15876d26c
@@ -122,8 +127,10 @@ feedback_false.en: Its ears are short and furry.
 feedback_false.vi: Tai cáo ngắn và nhiều lông.
 > Nhớ lại `fact` ô "Arctic fox" của bài 1 ("Small ears and furry feet keep it warm.", từ SK-070; trước là ví dụ ba "small, round ears"). Câu này chuẩn bị câu q5 (so tai cáo Bắc Cực với tai cáo fennec).
 > [CẦN KIỂM] Tai nhỏ giúp cáo Bắc Cực giữ ấm (ít mất nhiệt); tai cáo Bắc Cực ngắn, có lông.
+> ôn bài bac-cuc, ô Arctic fox (`fact` "Small ears and furry feet keep it warm.")
 
 ## Học
+> Câu hỏi trục: How do animals live in a desert? · Con vật sống ở sa mạc ra sao?
 
 > Bốn ô: nơi sống (đồi cát Xa-ha-ra), chỗ có nước (ốc đảo), rồi hai con vật, mỗi con sống được ở sa mạc nhờ một điều nhìn thấy (lạc đà đi xa trên cát nóng; cáo fennec tai to, trốn nắng). Thằn lằn đuôi gai gặp ở phần Chơi.
 > "Ban đêm lạnh" chỉ nói bằng lời (ví dụ ba ô "Sahara"; từ SK-070 là `fact` của ô đó); không ảnh sa mạc ban đêm. Không bọ cạp, không chuột nhảy, không linh dương Dorcas, không xương rồng, không con người sống ở sa mạc. Không gọi lạc đà là động vật hoang dã.
@@ -143,10 +150,11 @@ complete_when: all_seen
 label.en: Sahara
 label.vi: Xa-ha-ra
 color: vang_hoe
-sentence.en: The Sahara is a huge, hot, dry desert.
-sentence.vi: Sa mạc Xa-ha-ra rất rộng, rất nóng và rất khô.
+sentence.en: The Sahara is a dry, sandy desert.
+sentence.vi: Xa-ha-ra là sa mạc khô, đầy cát.
 fact.en: At night, the sand can get cold.
 fact.vi: Ban đêm, cát nóng ở đây có thể trở nên lạnh.
+> K1, K3: `explore_sahara` cho thấy đồi cát; câu chính nói "dry, sandy" (dấu hiệu thấy được) cùng câu với tên `desert`. SK-162: bỏ "huge, hot" (ý rất rộng bé không thấy, "hot" không thấy trong ảnh); "ngày nóng" bé nghe ở Ý chính hai và `fact` về đêm lạnh.
 > [CẦN KIỂM] Ở Xa-ha-ra, ban ngày nóng nhưng ban đêm nhiệt độ hạ nhanh, có thể lạnh (mùa đông có đêm gần không độ C). Nguồn (đã mở 25/11): NASA Earth Observatory, "Dust plumes off western Africa", https://science.nasa.gov/earth/earth-observatory/dust-plumes-off-western-africa-39014/ (trang nói nhiệt độ mặt đất Xa-ha-ra đi từ mức đóng băng ban đêm tới hơn năm mươi tư độ C ban ngày). SK-111 giữ cờ: dòng số liệu (độ C); nguồn đỡ, chờ người kiểm.
 > Câu chính đổi 25/11 (SK-070 B4): bản trước "The Sahara is a huge, hot desert." · "Sa mạc Xa-ha-ra rất rộng và rất nóng." Ý "khô, ít mưa" chỉ có ở ví dụ hai, mà câu q2 ("Deserts get lots of rain."), câu q4 (khô tới ướt) và bài 8 câu q4 cần ý này. `fact` mang ý của ví dụ ba (ý chính hai, ban đêm lạnh), không ảnh đêm.
 > **Ngoại lệ ghi ở TEMPLATE (25/11, tester Nên sửa 2):** `fact` này gần trùng ý chính hai ("Days are hot. Nights can be cold."). Giữ, vì ý chính chỉ đọc ở Tổng kết (sau Quiz) và ô Học không còn chỗ nào khác nói ban đêm lạnh: đổi sang ý khác thì bé không nghe ý chính hai trước Tổng kết. Câu chính đã dài tám từ, không thêm được. Chưa có ý thay nào có nguồn mở.
@@ -169,8 +177,9 @@ label.vi: Ốc đảo
 color: gi_dong
 sentence.en: An oasis has water and date palms.
 sentence.vi: Ốc đảo có nước và cây chà là.
-fact.en: Its water comes from deep under the ground.
-fact.vi: Nước ở ốc đảo đến từ sâu dưới lòng đất.
+fact.en: Its water is deep underground, like a well.
+fact.vi: Nước ở ốc đảo nằm sâu dưới đất, giống nước giếng.
+> [CẦN KIỂM] SK-162 (K4): so sánh "like a well" · "giống nước giếng": nước giếng cũng là nước ngầm lấy từ dưới đất; đúng ở điểm được so (nước nằm dưới đất), không nói ốc đảo là giếng. Nguồn National Geographic Education ở dòng trên (mạch nước ngầm, tầng chứa nước). Người duyệt chuyên môn xác nhận.
 > Đã kiểm SK-111 (National Geographic Education; dòng ghi lại lời trang) Phần lớn ốc đảo có nước từ mạch nước ngầm (tầng chứa nước dưới lòng đất). Nguồn (đã mở 25/11): National Geographic Education, "Oasis", https://education.nationalgeographic.org/resource/oasis/ (trang nói phần lớn ốc đảo được cấp nước từ các mạch nước ngầm gọi là tầng chứa nước).
 > `fact` đổi 25/11 theo tester (LC1, LC2): bản trước "Tiny fish can live in some oasis ponds." · "Ở vài hồ nước trong ốc đảo có cả những chú cá nhỏ." có link hỏng, và không trang mở được nào nói có cá trong hồ ốc đảo (trang cá pupfish nói suối sa mạc ở Mỹ). Câu mới mang ý ví dụ một ("water from deep under the ground"), không còn được đọc; ý bất ngờ với bé: giữa sa mạc khô vẫn có nước, vì nước ở dưới đất. "Its" là ốc đảo của ô. Hợp ảnh (thấy mặt nước), không trùng câu chính ("An oasis has water and date palms."). Không câu Khởi động, Chơi, Quiz nào dựa vào ý cá ở hồ ốc đảo (đã rà 25/11).
 image.brief: [ảnh] Một ốc đảo giữa sa mạc: hàng cây chà là xanh mọc quanh một hồ nước nhỏ, xung quanh là cát; chụp rộng, ảnh ngang, trời nắng; mặt nước phải nhìn thấy rõ (ảnh là đáp án câu q3 hỏi con vật tìm nước ở đâu); không có người, nhà, lều, xe, đường, lạc đà có yên, cây xương rồng hay chữ. Trang gốc ghi Xa-ha-ra hay Bắc Phi thì tốt, không bắt buộc (brief và alt không ghi tên nơi). Từ khoá tìm ảnh (EN): oasis date palms; oasis Sahara; oasis Libya
@@ -339,11 +348,12 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of a hot, dry place with sand.
 hint.vi: Em nghĩ tới một nơi nóng, khô, nhiều cát nhé.
-explanation_correct.en: Yes! This lizard has a spiny tail.
-explanation_correct.vi: Đúng rồi! Con thằn lằn này có cái đuôi đầy gai.
+explanation_correct.en: Yes! It rests on hot, dry ground.
+explanation_correct.vi: Đúng rồi! Nó nằm nghỉ trên nền đất nóng và khô.
 explanation_wrong.en: The answer is the lizard. It lives in hot, dry places.
 explanation_wrong.vi: Đáp án là con thằn lằn. Thằn lằn sống ở nơi nóng và khô.
 > Hai lựa chọn sai là con vật của hai nơi nhiều nước bé đã học (hải mã ở bài 1, rùa biển ở bài 5); đáp án là món bé vừa gặp ở kệ Chơi, không phải ảnh mới duy nhất.
+> dựa trên ô Sahara (câu chính "dry, sandy desert") và thẻ Chơi: thằn lằn ở giỏ "In the desert". SK-162: giải thích đúng đổi từ "đuôi gai" (không ở ô nào) sang lý do thấy được trong hình.
 
 #### option q1_walrus
 correct: false
@@ -395,6 +405,7 @@ feedback_true.vi: Cát sa mạc khô gần như quanh năm.
 > DOK 1: nhớ lại ý chính một. Câu khẳng định, đáp án Sai, không chữ phủ định ("lots of" là khẳng định). Ảnh đồi cát khô, trời quang là bằng chứng cho phía đúng; gợi ý trỏ tới điều nhìn thấy.
 > `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng" ở Tổng kết).
 > [CẦN KIỂM] Ở sa mạc nóng, có nơi nhiều tháng liền không mưa.
+> dựa trên ô Sahara (câu chính "The Sahara is a dry, sandy desert.", hình đồi cát khô).
 
 ### q3
 id: 96074282-2e73-4aea-8cec-7c12cf34921e
@@ -406,13 +417,14 @@ prompt.vi: Con vật sa mạc nào trốn nắng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of an animal that sleeps in a hole.
-hint.vi: Em nghĩ tới con vật ngủ trong hang nhé.
+hint.en: Think of who sleeps in a hole.
+hint.vi: Em nghĩ tới con ngủ trong hang nhé.
 explanation_correct.en: Yes! A fennec fox sleeps under the sand.
 explanation_correct.vi: Đúng rồi! Cáo fennec ngủ trong hang dưới cát.
 explanation_wrong.en: The answer is the fennec fox. It hides all day.
 explanation_wrong.vi: Đáp án là cáo fennec. Cáo trốn nắng cả ngày.
 > E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 7 · q3): câu cũ "Where can desert animals find water?" (ốc đảo; ý một, đã hỏi bốn lần) đổi sang ý ba (có con vật trốn nắng cả ngày), ý chưa có câu nào hỏi. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại `fact` ô "Fennec fox"), hai lựa chọn, đều là ô Học hôm nay. Lạc đà đi trên cát nóng ban ngày (câu chính ô "Camel"), nên là lựa chọn sai rõ. Câu q6 (bướu lạc đà, misconception chủ đề) giữ. Câu EN bảy từ. Đổi cả câu; khoá mới `q3_fennec`, `q3_camel`; bỏ `q3_oasis`, `q3_dunes` (dùng lại ảnh ô Học, không chỗ nào trỏ khoá của bài này).
+> dựa trên ô Fennec fox (`fact` "It sleeps under the sand all day."). SK-162: hint rút còn bảy từ (`hint_too_long`).
 
 #### option q3_fennec
 correct: true
@@ -447,11 +459,15 @@ hint.en: Think about how much rain each place gets.
 hint.vi: Em nghĩ xem mỗi nơi có nhiều mưa hay ít mưa nhé.
 explanation_correct.en: Yes! The savanna has rainy and dry seasons.
 explanation_correct.vi: Đúng rồi! Đồng cỏ xavan có mùa mưa và mùa khô.
-explanation_wrong.en: The order is desert, savanna, rainforest.
-explanation_wrong.vi: Thứ tự là sa mạc, đồng cỏ xavan, rừng mưa nhiệt đới.
+explanation_wrong.en: The order is desert, savanna, rainforest. Each place gets more rain.
+explanation_wrong.vi: Thứ tự là sa mạc, đồng cỏ xavan, rừng mưa nhiệt đới. Nơi sau mưa nhiều hơn nơi trước.
 > DOK 2, câu `apply`: so sánh ba nơi sống của ba bài (bài 3 "rất mưa", bài 6 "mùa mưa và mùa khô", bài 7 "hiếm khi có mưa") theo lượng mưa. Chỉ một thứ tự đúng. Thẻ trong file không theo thứ tự đúng.
 > Giải thích đúng nói vì sao xavan đứng giữa (có mùa mưa, cũng có mùa khô). Ba cảnh cùng cắt vuông, cùng cỡ.
 > [CẦN KIỂM] Đồng cỏ xavan mưa nhiều hơn sa mạc, ít hơn rừng mưa nhiệt đới.
+> dựa trên ô Sahara (câu chính "dry, sandy desert").
+> ôn bài dong-co-xavan, ô Dry season (câu chính "In the dry season, the grass turns yellow."; Ý chính hai: mùa mưa và mùa khô)
+> ôn bài rung-mua-nhiet-doi, ô Hot, rainy forest (câu chính "Hot, rainy forests are called rainforests.")
+> pm 10/12: không miễn K10; ba nơi, ba dòng nguồn. SK-162 K13: giải thích sai có thêm câu quan hệ ("Each place gets more rain.").
 
 #### item q4_rainforest
 label.en: rainforest
@@ -493,6 +509,7 @@ explanation_wrong.vi: Đáp án là cáo fennec. Đôi tai to giúp cáo mát m�
 > DOK 2, câu `apply`: so hai con cáo (cùng là cáo, khác tai, khác lông) rồi suy ra con nào hợp nơi nóng, dùng câu chính ô "Fennec fox" và câu w3 (cáo Bắc Cực tai nhỏ). Gợi ý trỏ tới bằng chứng nhìn thấy (tai), không nói tai nào hợp nơi nào.
 > Hai ảnh khác nhau rõ bằng mắt (lông trắng trên tuyết, lông màu cát trên cát). `alt` của đáp án không có chữ "desert", "hot".
 > `explanation_correct.en` sửa 16/11 (tester n1): bản trước mở đầu "It" không có chủ ngữ, trong khi VI gọi tên cáo fennec; nay EN cũng gọi tên (tám từ sau "Yes!"), VI giữ nguyên.
+> dựa trên ô Fennec fox (câu chính "Big ears help a fennec fox stay cool.") và ôn bài bac-cuc, ô Arctic fox (tai nhỏ).
 
 #### option q5_fox
 correct: false
@@ -536,6 +553,7 @@ feedback_true.vi: Lạc đà uống rất nhiều nước trong một lần.
 > Hình là lạc đà đứng trên cát, thấy bướu; ảnh không làm bằng chứng cho phía nào. Gợi ý là cách nghĩ (mỡ là thức ăn để dành cho chuyến đi xa), không trỏ tới ô "Camel" (`fact` của ô là phán quyết, từ SK-070; trước là ví dụ một). Phản hồi nói chỗ nước thật sự đi vào (lạc đà uống rất nhiều một lần), không lặp ý gợi ý.
 > `explanation_correct` đứng một mình được, đúng chữ `correction.en` ở `_topic.md`: "A camel keeps water in its hump." → "A camel's hump is full of fat.".
 > [CẦN KIỂM] Bướu lạc đà chứa mỡ, là thức ăn để dành khi đi xa; lạc đà uống được rất nhiều nước trong một lần.
+> dựa trên ô Camel (`fact` "Its hump stores fat, like a lunchbox.").
 
 ## Từ vựng
 

@@ -19,19 +19,20 @@ vi: Nếm và sờ
 ## Mục tiêu
 en: I can tell things by taste and touch.
 vi: Em nhận ra mọi thứ nhờ nếm và sờ.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-049. Mọi dòng `id:` để trống; chạy `ids` sau bài 5.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soi lại lô E2 Explorer, ticket SK-162, ngày 10/12/2026 (content-editor V2; bậc ở dòng K1–K16 dưới Ý chính). Ticket gốc SK-049, ngày 17/11/2026.
 > Sườn: lesson 6 `more-about-taste-and-touch` (`docs/oak/human-body-parts.md`). Dùng ý, viết lại. Không dùng ví dụ cánh tay chạm kim loại lạnh làm bằng chứng "nhiều giác quan cùng lúc" (chỉ một giác quan); dùng ăn xoài, ăn phở. Hộp sờ của sườn thay bằng mít, gối bông, đá viên. Ý "chỉ sờ bằng bàn tay" đã gắn key ở bài 4; bài này chỉ ôn ở câu q5, không gắn key.
 > Bài `review`: Khởi động ba câu ôn bài 5, bài 3 và *Chuỗi thức ăn*. Sửa `one_sense_at_a_time` ở ý chính ba, ô "Many senses" và câu q6 (gắn key).
 > An toàn: chỉ nếm thứ người lớn đưa cho (ô "Ask first"; từ SK-071 bước 2 kệ Chơi không còn món bẫy bi thuỷ tinh, xà phòng); không câu nào rủ bé nếm, ngửi, sờ đồ lạ; không "nóng" trong ví dụ sờ. Không bản đồ lưỡi, không "mũi giúp nếm" (`taste_only_tongue` thuộc Discoverer *Não bộ và giác quan*).
 
 ## Ý chính
-1.en: Your tongue tastes sweet, sour, salty and bitter.
-1.vi: Lưỡi em nếm được vị ngọt, chua, mặn và đắng.
+1.en: Your tongue tastes sweet and sour.
+1.vi: Lưỡi em nếm được vị ngọt và vị chua.
 > [CẦN KIỂM] Lưỡi nhận vị ở mọi vùng có nụ vị giác; "bản đồ lưỡi" (mỗi vùng một vị) là sai; còn vị umami, bài không dạy.
 2.en: Your skin feels soft, hard, prickly or cold.
 2.vi: Da em cảm nhận được mềm, cứng, có gai hay lạnh.
 3.en: You use many senses at the same time.
 3.vi: Em dùng nhiều giác quan cùng một lúc.
+> K1–K16 (SK-162, 10/12): bậc **sửa tại chỗ** (trước: K8 ý 1 liệt kê ba vị; K1, K3 ô Tastes một câu nêu bốn vị, ảnh chỉ quả chanh; `kp_name`; K5 chưa có câu trục; K10 thiếu `> dựa trên`) → nay 0/16 (tự soát, chưa chạy máy). K1, K3: câu chính ô Tastes tách mỗi vị một câu ngắn ghép ảnh chanh ("Lime tastes sour. Sugar tastes sweet."), `sour`, `sweet` là chữ thường; `salty`, `bitter`, `prickly` đã vào danh sách chữ thường Explorer (phiên chính 10/12). Ý chính 1 chỉ giữ hai vị bé nghe ở ô Tastes (ngọt, chua); `salty`, `bitter` còn ở Chơi, Quiz q2, q4 và Từ vựng. K14: sour, salty, bitter, prickly không tính (đã nhận); không thuật ngữ khái niệm. K4: ô Many senses ("You see, smell, taste and feel it.") là điều bé làm được khi ăn xoài. K16: không số. Không bump `version`. Nợ nhẹ: ô Touch `fact` "biggest fruit" giữ cờ [CẦN KIỂM] cũ (so sánh).
 > Từ cụ thể tới trừu tượng: bốn vị lưỡi nếm được, các cảm giác da nhận ra khi chạm, rồi ý "một lúc dùng nhiều giác quan" (sửa misconception) và lời dặn hỏi người lớn trước khi nếm.
 
 ## Khởi động
@@ -45,6 +46,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/nhin-ngui-va-nghe
+> ôn bài nhin-ngui-va-nghe, ô Keep safe
 prompt.en: A burning smell means you need a grown-up.
 prompt.vi: Ngửi thấy mùi khét là phải đi tìm người lớn.
 image.brief: Dùng lại hình `tray_burnt` ở bài `co-the-cua-em/nhin-ngui-va-nghe`. Từ khoá tìm ảnh (EN): burnt toast plate
@@ -67,6 +69,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/bo-phan-ben-trong-co-the
+> ôn bài bo-phan-ben-trong-co-the, ô Heart (câu `fact` tim đập) và ô Inside you (hình tim giữa lồng ngực)
 prompt.en: Which part is inside your chest?
 prompt.vi: Bộ phận nào nằm trong lồng ngực em?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -105,6 +108,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: chuoi-thuc-an/con-vat-kiem-an-the-nao
+> ôn bài con-vat-kiem-an-the-nao, ô Need food
 prompt.en: People and animals both need food.
 prompt.vi: Con người và con vật đều cần thức ăn.
 image.brief: Dùng lại hình `explore_fed` ở bài `chuoi-thuc-an/con-vat-kiem-an-the-nao`. Từ khoá tìm ảnh (EN): hand feeding chickens grain yard
@@ -123,6 +127,7 @@ feedback_false.vi: Đàn gà này đang ăn thóc.
 
 ## Học
 
+> Câu hỏi trục: How do we taste and touch things? · Em nếm và sờ mọi thứ bằng cách nào?
 > Bốn ô: các vị (lưỡi), các cảm giác khi chạm (da), một lúc dùng nhiều giác quan (ăn xoài), và lời dặn hỏi người lớn trước khi nếm.
 > Ô "Tastes" chỉ nói vị, không vẽ, không nói vùng lưỡi. Ô "Many senses" nói mũi ngửi thấy mùi thơm, không nói mũi giúp nếm.
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Bốn ví dụ bắt buộc ô "Many senses" (nhìn, ngửi, nếm, sờ khi ăn xoài; câu q6 `one_sense_at_a_time`) nay gộp thành `fact` ô đó ("You see, smell, taste and feel it."); câu q6 vẫn là áp dụng sang bát phở (DOK 2). Lời dặn "chỉ nếm thứ người lớn đưa cho" (ví dụ một ô "Ask first") đã ở câu chính ô đó; `fact` thêm lý do (luật 5). Câu q1 (chanh chua) dựa vào ảnh chanh ô "Tastes" (câu chính có "sour"), món quả chanh ở nhóm "Sour" của kệ Chơi (từ SK-071 bước 2: ảnh chanh là ảnh giỏ "Sour") và gợi ý (app không đọc câu ví dụ từ vựng; `sour` không ở `term_keys`; tester lô 2 Nên sửa 1); câu q2 (đường không mặn) là hiểu biết đời thường; câu q3 (mít có gai) dựa vào câu chính ô "Touch" ("prickly") và ảnh quả mít. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
@@ -139,8 +144,8 @@ complete_when: all_seen
 label.en: Tastes
 label.vi: Các vị
 color: vang_hoe
-sentence.en: Your tongue tastes sweet, sour, salty and bitter.
-sentence.vi: Lưỡi em nếm được vị ngọt, chua, mặn và đắng.
+sentence.en: Lime tastes sour. Sugar tastes sweet.
+sentence.vi: Quả chanh có vị chua. Đường có vị ngọt.
 fact.en: Tiny bumps help your tongue taste.
 fact.vi: Những nốt nhỏ xíu giúp lưỡi em nếm được vị.
 > Đã kiểm SK-111 (KidsHealth, NIDCD) Mặt lưỡi có nhiều nốt nhỏ (gai lưỡi), trong đó có nụ vị giác giúp nếm. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Your Tongue", https://kidshealth.org/en/kids/tongue.html ("the top of your tongue is covered with a layer of bumps called papillae" · "they contain your taste buds"); US National Institute on Deafness and Other Communication Disorders, "Taste Disorders", https://www.nidcd.nih.gov/health/taste-disorders ("Many of the small bumps on the tip of your tongue contain taste buds.").
@@ -355,6 +360,7 @@ id: 87f0f3c4-9f4a-4810-8239-17ede5f3afe8
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Tastes (câu chính "Lime tastes sour.")
 prompt.en: Which one tastes sour?
 prompt.vi: Thứ nào có vị chua?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -401,6 +407,7 @@ id: 0255139d-fe11-4a85-a276-914ac973ab50
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Tastes (câu chính "Sugar tastes sweet.")
 prompt.en: Sugar tastes salty.
 prompt.vi: Đường có vị mặn.
 image.brief: Dùng lại hình `tray_sugar` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): white sugar bowl spoon
@@ -422,6 +429,7 @@ id: 164e11e7-a56a-42c5-919c-e0c2db2bfbd3
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Touch (câu chính "Your skin feels soft, hard, prickly or cold.", ảnh quả mít)
 prompt.en: Which one feels prickly when you touch it?
 prompt.vi: Thứ nào sờ vào thấy sần sùi, có gai?
 > **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #6 6·q3):** giữ ý 6.2, SC, DOK 1, ba lựa chọn và đáp án; `prompt.en` thêm từ `core` "touch" (trước "Which one feels prickly?"). Tám từ EN; VI đã có "sờ vào", giữ. Cần `tts` lại `prompt.en` (id giữ).
@@ -469,6 +477,7 @@ id: fa11ccce-903f-4b90-b790-a9ccc6c5cb7c
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Tastes (câu chính "Sugar tastes sweet.")
 prompt.en: Which one tastes sweet, like sugar?
 prompt.vi: Thứ nào có vị ngọt, giống đường?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -517,6 +526,7 @@ id: 6b8a48c5-ec0f-4795-b5b2-7e5abeb78928
 format: true_false
 version: 1
 dok: 2
+> ôn bài nam-giac-quan-cua-em, ô Touch (da khắp cơ thể); ô Touch của bài này (câu chính, "cold")
 prompt.en: Your feet can feel cold, wet grass.
 prompt.vi: Bàn chân em cảm nhận được cỏ ướt và lạnh.
 image.brief: Dùng lại hình `explore_touch` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): child bare feet grass
@@ -539,6 +549,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: one_sense_at_a_time
+> dựa trên ô Many senses (câu chính và `fact` "You see, smell, taste and feel it.")
 prompt.en: You use one sense at a time.
 prompt.vi: Mỗi lúc em chỉ dùng được một giác quan.
 image.brief: Dùng lại hình `explore_taste` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): pho bowl steaming Vietnamese noodle soup

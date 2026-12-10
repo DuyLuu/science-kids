@@ -19,7 +19,7 @@ vi: Mùa mưa và mùa khô
 ## Mục tiêu
 en: I can tell rainy and dry seasons apart.
 vi: Em phân biệt được mùa mưa và mùa khô.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-050. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 đến 3 (câu w1 trỏ bài 3; nhiều hình dùng lại của bài 1, 2, 3).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E2 (SK-162, content-editor V1, 10/12): bậc sửa tại chỗ (`fact` ô Dry season cho q5, `fact` ô Rice fields bỏ "crops"; không bump).
 > Chủ đề mới, không bám Oak; không có lesson Oak nào cho mùa mưa, mùa khô (`_topic.md` mục Nguồn). Mục tiêu "I can…" tự viết.
 > Bài core. Sửa `four_seasons_everywhere` ở ý chính một và câu q6 (gắn key).
 > SK-075 (27/11, nháp AI, G1–G5): bài thôi nói theo miền. Ý chung: có nơi ấm áp một năm có mùa mưa và mùa khô (khác những nơi có bốn mùa ở bài 2, 3). Câu chính ô "Rainy season" đổi "In the south" thành "In warm places"; câu q6 thôi nói "miền Nam". Thành phố Hồ Chí Minh chỉ còn ở ví dụ ô "Rainy season" (không đọc), đứng cạnh miền bắc nước Úc. Ruộng lúa giữ trong ô Học (không ở tên bài, Mục tiêu, ý chính).
@@ -31,6 +31,7 @@ vi: Em phân biệt được mùa mưa và mùa khô.
 2.vi: Chiều chiều, mây đen thường mang mưa tới.
 3.en: The dry season is sunny, with little rain.
 3.vi: Mùa khô nắng nhiều, ít mưa.
+> K1–K16 (SK-162, 10/12): bậc sửa tại chỗ. K1, K3: ô đầu "Rainy season" câu chính "In warm places, heavy rain falls, then stops." tả điều bé thấy trên ảnh mưa to; tên mùa là nhãn ô. K5: mạch mùa mưa → mây đen → mùa khô → ruộng lúa. K8: ý 1 → ô Rainy season, ý 2 → ô Dark clouds, ý 3 → ô Dry season. K14 dự kiến 0 (bỏ "crops"; season đã học). G5: mọi ô có ví dụ chung nơi khác (`fact`), "Ho Chi Minh City or northern Australia" ở ghi chú; ô Rice fields nay là điều chung (lúa mọc tốt trong nước). K16: 0 số.
 > Từ cụ thể tới trừu tượng: cách chia năm ở nơi ấm áp (hai mùa, khác bốn mùa bé vừa học ở bài 2, 3), rồi điều nhìn thấy của từng mùa (mây đen, mưa chiều; nắng, ít mưa).
 > SK-075 (27/11): ý chính một cũ "In the south, a year has two seasons." · "Ở miền Nam, một năm có hai mùa." (G2, G5). Ý chính hai cũ "The rainy season often has afternoon rain." · "Mùa mưa hay có mưa vào buổi chiều.": đổi để ghép đúng ô "Dark clouds" (luật ảnh 4). Ý cũ chung ba từ với ô "Rainy season", nên ý một và ý hai cùng nhắm ô đó (`same_best_group`) và ý một rơi vào ô "Dark clouds". Ý mới giữ ý mưa chiều.
 > Ghép ý chính (theo `validate --key-points` 28/11): ý một ghép ô "Rainy season" (chung `warm`, `plac`, `rainy`, `season`), ý hai ghép ô "Dark clouds" (chung `dark`, `cloud`, `often`, `afternoon`), ý ba ghép ô "Dry season" (chung năm từ).
@@ -47,6 +48,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/mua-thu-va-mua-dong
+> ôn bài mua-thu-va-mua-dong, ô Winter
 prompt.en: Which one keeps you warm in winter?
 prompt.vi: Mùa đông, cái gì giữ ấm cho em?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -86,6 +88,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: noi-song-tren-trai-dat/dong-co-xavan
+> ôn bài dong-co-xavan, ô Dry season
 prompt.en: Savanna grass turns yellow in the dry season.
 prompt.vi: Mùa khô, cỏ ở đồng cỏ xavan chuyển vàng.
 image.brief: Dùng lại hình `explore_dry` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Từ khoá tìm ảnh (EN): savanna dry season
@@ -105,6 +108,8 @@ feedback_false.vi: Cỏ trong hình này đã khô rồi.
 
 ## Học
 
+> Câu hỏi trục: What are the rainy and dry seasons like? · Mùa mưa và mùa khô thế nào?
+> Trật tự ô (K5): mùa mưa (mưa to rồi tạnh) → mây đen báo mưa chiều → mùa khô (nắng, ít mưa) → ruộng lúa xanh nhờ mưa.
 > SK-075 (27/11): ô "Rainy season" nay nói "ở những nơi ấm áp" thay "ở miền Nam"; các dòng `>` lô 2 ngay dưới giữ làm lịch sử. Câu q6 suy từ câu chính này, hai ô mùa và ý "có nơi bốn mùa" của bài 2.
 > Bốn ô: mùa mưa (mưa to rồi tạnh, ở nơi ấm áp), mây đen (mây kéo tới buổi chiều, báo sắp mưa), mùa khô (nắng nhiều, ít mưa), ruộng lúa (mưa làm ruộng xanh). Đúng bốn ô của `_topic.md`.
 > Ý "hai mùa" (sửa `four_seasons_everywhere`) ở ý chính một và ví dụ bắt buộc ô Rainy season ("in the south, like Ho Chi Minh City"; từ SK-070 lô 2: "In the south" ở câu chính ô đó; "two seasons" chỉ ở ý chính một, để câu q6 giữ DOK 2). Không ô nào nói "miền Bắc" hay "bốn mùa".
@@ -173,8 +178,8 @@ label.vi: Mùa khô
 color: vang_hoe
 sentence.en: The dry season is sunny, with little rain.
 sentence.vi: Mùa khô nắng nhiều, ít mưa.
-fact.en: Some frogs sleep underground until rain comes.
-fact.vi: Có loài ếch ngủ dưới đất cho tới khi mưa về.
+fact.en: Gardens need watering when it is dry.
+fact.vi: Mùa khô, vườn cần được tưới nước.
 > Đã kiểm SK-111 (Animal Diversity Web, Parks Australia) Một số loài ếch (ví dụ ếch giữ nước ở Úc) đào hang xuống đất, ngủ qua mùa khô, có mưa mới chui lên. Nguồn (đã mở 26/11): Animal Diversity Web, "Litoria platycephala", https://animaldiversity.org/accounts/Litoria_platycephala ("During hot, dry conditions, the water-holding frog buries itself in the sandy ground" · "only emerges from deep underground after it rains to breed."); Parks Australia (Uluru-Kata Tjuta), "Water-holding frogs", https://uluru.gov.au/discover/nature/animals/water-holding-frogs (ếch "bury themselves deep in the sand"; khi mưa ngấm xuống, chúng "emerge to breed").
 > Ví dụ chung của thế giới (G5), "some" vì chỉ vài loài. Luật 7: ảnh con đường khô, không thấy ếch. Không nói cây khô héo, đất nứt (mùa khô không phải thiên tai). Câu q5 ("Plants need watering in the dry season.", DOK 2) không bị lộ.
 image.brief: [ảnh] Một con đường đất đỏ khô ráo dưới hàng cây xanh, nắng xuyên qua tán, bóng cây đổ rõ trên mặt đường, không thấy trời; không đất nứt nẻ, không cây chết hay khô héo, không bụi mù, không người nhìn rõ mặt, không biển hiệu, biển số hay chữ; không thấy Mặt Trời chói trong khung. Hình gốc của cả chủ đề (bài 6 ghép lại). Từ khoá tìm ảnh (EN): sunny dry road; village road sunshine Vietnam; tree lined road sunny
@@ -196,8 +201,9 @@ label.vi: Ruộng lúa
 color: gi_dong
 sentence.en: Rain makes the rice fields green.
 sentence.vi: Mưa làm ruộng lúa xanh tốt.
-fact.en: Unlike most crops, rice can grow in water.
-fact.vi: Không như phần lớn cây trồng, lúa mọc được trong nước.
+fact.en: Rice grows well in water.
+fact.vi: Lúa mọc tốt trong nước.
+> SK-162 (10/12): `fact` bỏ "Unlike most crops" (K14 `crop`, và bỏ so sánh nhiều cây). Lúa mọc ở nhiều nước; câu không chỉ nói Việt Nam. Ghi chú nguồn dưới đây nói ý "lúa sống được khi ngập", vẫn đỡ câu mới.
 > Đã kiểm SK-111 (UC Riverside, Purdue) Lúa nước mọc được trên ruộng ngập nước, điều mà các cây lương thực chính khác không chịu được. Nguồn (đã mở 26/11): University of California, Riverside (Plant Biology), "Grains and rain", https://plantbiology.ucr.edu/news/2019/09/18/grains-rain ("Of the major food crops, only rice is currently able to survive flooding."); Purdue University, Janick, *Tropical Horticulture*, Reading 20, https://www.hort.purdue.edu/NEWCROP/hort_403/readings/Reading_20.pdf ("Most rice is grown in paddy fields of standing water").
 > Đổi 26/11 (chốt nguồn): "most plants" · "các loài cây" → "most crops" · "cây trồng" (nguồn so với cây lương thực, không phải mọi loài cây).
 > Hợp ảnh ruộng lúa xanh. Khác `fact` ô "Start" *Chuỗi thức ăn* bài ba (lúa cần nắng). Ví dụ (ếch, cá trong ruộng; cấy lúa) không câu nào cần.
@@ -312,6 +318,8 @@ id: b089aa88-2cae-4832-bea0-d808ca2f0627
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Rainy season
+> K10: áo mưa (raincoat) là thẻ giỏ "Rainy season" ở phần Chơi bé vừa xếp; ô Học nói mưa to, không nói áo mưa. Miễn, chờ pm nhận (L20).
 prompt.en: What do you bring in the rainy season?
 prompt.vi: Mùa mưa, em mang theo gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -358,6 +366,7 @@ id: 6ed8ea6e-a58b-481e-a360-22c3b22dbfb3
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Dry season
 prompt.en: The dry season has lots of rain.
 prompt.vi: Mùa khô có rất nhiều mưa.
 image.brief: Dùng lại hình `explore_dry_season`. Từ khoá tìm ảnh (EN): sunny dry road
@@ -379,6 +388,7 @@ id: 60b520cd-2aa0-4e94-bb2f-1ae22e90c81c
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Dry season
 prompt.en: Which picture shows the dry season?
 prompt.vi: Hình nào là mùa khô?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -417,6 +427,8 @@ id: c30e30fa-873b-4560-8f7d-fe081cb7397d
 format: single_choice
 version: 1
 dok: 2
+> dựa trên ô Rainy season (câu chính "heavy rain falls, then stops")
+> K10: vũng nước (puddle) bé thấy ở hình lựa chọn (ảnh vũng nước sau mưa), ô Học chỉ nói "rain stops"; tên thấy được có hình lúc hỏi. Miễn, chờ pm nhận (L20).
 prompt.en: What comes after heavy rain?
 prompt.vi: Mưa to xong thì có gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -458,6 +470,7 @@ id: 9dde0c5b-86fc-4358-b88f-94d70d3d35cf
 format: true_false
 version: 1
 dok: 2
+> dựa trên ô Dry season (`fact`: gardens need watering when it is dry)
 prompt.en: Plants need watering in the dry season.
 prompt.vi: Mùa khô, cây cần được tưới nước.
 image.brief: Dùng lại hình `tray_watering_can`. Từ khoá tìm ảnh (EN): watering can
@@ -480,6 +493,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: four_seasons_everywhere
+> dựa trên ô Rainy season (câu chính "In warm places…")
 prompt.en: Every place has four seasons.
 prompt.vi: Nơi nào cũng có bốn mùa.
 image.brief: Dùng lại hình `explore_seasons` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Hình ghép, không tìm ảnh.

@@ -299,9 +299,9 @@ feedback.vi: Cá heo dài hơn cả người lớn.
 #### card arrange_elephant
 label.en: Elephant
 label.vi: Con voi
-image.brief: Dùng lại hình `tray_elephant` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Cắt vuông lấy cả con voi, thấy vòi và bốn chân. Từ khoá tìm ảnh (EN): African elephant savanna
-image.alt.en: An African elephant
-image.alt.vi: Voi châu Phi
+image.brief: Dùng lại hình `tray_elephant` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi` (SK-162: bài `noi-song-tren-trai-dat/dong-co-xavan` bỏ thẻ voi; designer trỏ `same_as` của `arrange.arrange_elephant` trong JSON sang khoá này; ảnh thật "Elephants with calf", voi mẹ và voi con trên cạn — designer vòng 2, alt sửa theo). Cắt vuông lấy cả con voi, thấy vòi và bốn chân. Từ khoá tìm ảnh (EN): African elephant savanna
+image.alt.en: An elephant and her calf
+image.alt.vi: Voi mẹ và voi con
 > Thẻ ô mốc, không cần `feedback`. Ảnh một con voi xavan (designer đề xuất ở SK-114 mục Thảo luận), khác ảnh voi dưới nước của ô Học (ảnh đó có hai con). Từ SK-114 vòng 2 câu q4 không còn thẻ voi.
 > `feedback` ba thẻ bảy hoặc tám từ EN ("grown-up" một từ): mỗi câu cho bé một điều để hình dung cỡ con vật ngoài đời, không so với con khác, không nói ô.
 

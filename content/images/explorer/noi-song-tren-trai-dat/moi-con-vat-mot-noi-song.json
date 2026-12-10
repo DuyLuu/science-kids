@@ -47,7 +47,7 @@
       "note": "SK-048 (designer 16/11): cùng ảnh `w1.w1_lotus` của goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha (bông sen hồng trên mặt ao). Crop 4:3 cho hình câu đúng/sai."
     },
     "learn.explore.explore_cold": {
-      "same_as": "learn.explore.explore_ice",
+      "same_as": "learn.explore.explore_bear",
       "lesson": "noi-song-tren-trai-dat/bac-cuc"
     },
     "learn.explore.explore_hot_dry": {
@@ -116,8 +116,8 @@
       "note": "SK-048 (designer 16/11): lạc đà một bướu đứng trên cát sa mạc gần Nefta, Tunisia; không yên, không dây cương, không người (Flickr, CC BY 2.0, đã mở trang gốc kiểm). Hình gốc của chủ đề. Crop thẻ ba lựa chọn 5:2 (chân sát mép dưới)."
     },
     "q1.q1_sloth": {
-      "same_as": "q3.q3_sloth",
-      "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay"
+      "same_as": "q4.q4_sloth",
+      "lesson": "noi-song-tren-trai-dat/rung-mua-nhiet-doi"
     },
     "q1.q1_walrus": {
       "same_as": "q1.q1_walrus",

@@ -1,0 +1,190 @@
+import XCTest
+
+/// Shared by the Explorer review batches (SK-161 lô E1, SK-162 lô E2): reading a lesson of the
+/// built pack, opening it right at Chơi, playing it from Khởi động to Thưởng with every answer
+/// right on the first try, and checking Tổng kết against the pack.
+@MainActor
+enum ExplorerBatch {
+    // MARK: Pack readers
+
+    static func play(_ lesson: Pack.Lesson) -> [String: Any] { lesson.raw["play"] as? [String: Any] ?? [:] }
+
+    /// The EN labels of the Học groups (`explore_groups`).
+    static func groupLabels(_ lesson: Pack.Lesson) -> [String] {
+        let explore = lesson.learn.first { $0["type"] as? String == "explore_groups" }
+        return (explore?["groups"] as? [[String: Any]] ?? []).compactMap { ($0["label"] as? [String: Any])?["en"] as? String }
+    }
+
+    static func vocabKeys(_ lesson: Pack.Lesson) -> [String] {
+        (lesson.raw["vocab"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
+    }
+
+    /// Every English line of a lesson (`{"en": …}` anywhere in it), leaving out the values of the
+    /// keys in `skipping` (e.g. `examples`, which the app no longer reads aloud).
+    static func englishLines(_ value: Any, skipping: Set<String> = []) -> [String] {
+        if let object = value as? [String: Any] {
+            let own = (object["en"] as? String).map { [$0] } ?? []
+            return own + object.filter { !skipping.contains($0.key) }.values.flatMap { englishLines($0, skipping: skipping) }
+        }
+        if let array = value as? [Any] { return array.flatMap { englishLines($0, skipping: skipping) } }
+        return []
+    }
+
+    /// The app's rule (`LessonRecap.myth`): the last quiz question with a `misconception_id`, when
+    /// it is a `true_false` whose answer is false (Explorer), gives the myth card. Nil: no card.
+    static func mythItem(_ lesson: Pack.Lesson) -> Pack.Item? {
+        guard let item = lesson.quiz.last(where: { $0.raw["misconception_id"] != nil }),
+              item.format == "true_false", !item.isTrue else { return nil }
+        return item
+    }
+
+    // MARK: Chơi
+
+    /// One lesson opened right at Chơi: a basket open (Explorer: one at a time) or the Explorer
+    /// board (one place at a time, no check button) with its first card. False when neither shows.
+    static func openPlay(_ lesson: Pack.Lesson, name: String, shot: String, test: XCTestCase) -> Bool {
+        let type = play(lesson)["type"] as? String
+        XCTAssertTrue(type == "sort_into_groups" || type == "arrange_board", "\(name): play is \(type ?? "none")")
+        let app = SKApp.make()
+        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
+                               "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKReduceMotion", "YES",
+                               "-SKOpenLesson", lesson.id, "-SKOpenAtPlay", "YES"]
+            + PlayDrag.noHint + LearnGate.off + PlayDrag.probe
+        app.launch()
+        defer { app.terminate() }
+        if type == "arrange_board" {
+            let first = lesson.arrangeCards.first ?? ""
+            XCTAssertFalse(first.isEmpty, "\(name): no card on the board")
+            guard app.buttons["lesson.arrange.card.\(first)"].firstMatch.waitForExistence(timeout: 20) else {
+                XCTFail("\(name): no board card \(first); \(A2Lesson.screenNow(app))"); return false
+            }
+            XCTAssertFalse(app.buttons["lesson.arrange.check"].firstMatch.exists, "\(name): Explorer has no check button")
+        } else {
+            let groups = Set(lesson.sortCards.map(\.group))
+            XCTAssertFalse(groups.isEmpty, "\(name): no card in the baskets")
+            guard waitAnyBasket(app, groups) else {
+                XCTFail("\(name): no basket of \(groups.sorted()); \(A2Lesson.screenNow(app))"); return false
+            }
+            XCTAssertTrue(A2Lesson.element(app, "lesson.play.sort.stage").exists, "\(name): one basket at a time (stage probe)")
+        }
+        usleep(PlayDrag.settle)
+        PackPlay.shot(test, shot)
+        return true
+    }
+
+    /// One of the baskets `groups` shows (one basket at a time opens the first of the content's).
+    static func waitAnyBasket(_ app: XCUIApplication, _ groups: Set<String>, timeout: TimeInterval = 20) -> Bool {
+        let deadline = Date().addingTimeInterval(timeout)
+        repeat {
+            if groups.contains(where: { app.buttons["lesson.sort.basket.\($0)"].exists }) { return true }
+            usleep(250_000)
+        } while Date() < deadline
+        return false
+    }
+
+    // MARK: Questions
+
+    /// One Explorer question right on the first try (the content's answer; the screen shuffles).
+    static func answerRight(_ item: Pack.Item, in app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
+        switch item.format {
+        case "true_false": A2Lesson.tap(app, "lesson.tf.\(item.isTrue)", timeout: 20, file: file, line: line)
+        case "order_sequence":
+            for key in item.answerOrder { A2Lesson.tap(app, "lesson.order.card.\(key)", timeout: 20, file: file, line: line) }
+        default: A2Lesson.tap(app, "lesson.choice.\(item.rightKeys.first ?? "")", timeout: 20, file: file, line: line)
+        }
+    }
+
+    /// The Explorer arrow once the question is done (after the right answer's name is said).
+    static func next(_ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
+        A2Lesson.tap(app, "lesson.explorer.next", timeout: 15, file: file, line: line)
+    }
+
+    /// The Explorer quiz has no printed prompt: an answer button shows and the Khởi động tag is gone.
+    static func waitQuiz(_ app: XCUIApplication, _ slug: String, file: StaticString = #filePath, line: UInt = #line) {
+        let answer = app.buttons.matching(NSPredicate(format:
+            "identifier BEGINSWITH 'lesson.choice.' OR identifier BEGINSWITH 'lesson.tf.' OR identifier BEGINSWITH 'lesson.order.card.'")).firstMatch
+        XCTAssertTrue(answer.waitForExistence(timeout: 10) && !A2Lesson.element(app, "lesson.warmup.tag").exists,
+                      "\(slug): the quiz did not open; \(A2Lesson.screenNow(app))", file: file, line: line)
+    }
+
+    // MARK: A whole lesson
+
+    /// A `sort_into_groups` Explorer lesson from Khởi động to Thưởng, all right on the first try:
+    /// Học page by page, the baskets one at a time, the quiz, Tổng kết read against the pack (one
+    /// card per key point with its words; page 2 exactly the words of `word_list`, the objective,
+    /// the myth card when the app's rule gives one, with its claim), Thưởng. Shots `<shots>-00…05`.
+    static func playToReward(_ lesson: Pack.Lesson, test: XCTestCase, shots: String, name: String,
+                             file: StaticString = #filePath, line: UInt = #line) {
+        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "\(name) plays baskets", file: file, line: line)
+        XCTAssertFalse(lesson.sortCards.isEmpty, "\(name): cards in the baskets", file: file, line: line)
+        let app = PackPlay.launch(openLesson: lesson.id)
+        defer { app.terminate() }
+
+        // Khởi động: every question right, then the arrow.
+        for item in lesson.warmup {
+            answerRight(item, in: app, file: file, line: line)
+            next(app, file: file, line: line)
+        }
+
+        // Học: the picture book, page by page, to Chơi.
+        XCTAssertTrue(A2Lesson.element(app, "lesson.learn.page").waitForExistence(timeout: 10), "\(name) Học; \(A2Lesson.screenNow(app))",
+                      file: file, line: line)
+        PackPlay.shot(test, "\(shots)-00-learn1")
+        A2Lesson.learn(app, file: file, line: line)
+
+        // Chơi: one basket at a time, every card in, the arrow.
+        let groups = Set(lesson.sortCards.map(\.group))
+        XCTAssertTrue(waitAnyBasket(app, groups), "\(name): a basket of \(groups.sorted()); \(A2Lesson.screenNow(app))", file: file, line: line)
+        usleep(PlayDrag.settle)
+        PackPlay.shot(test, "\(shots)-01-baskets")
+        PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug, file: file, line: line)
+
+        // Quiz: every question right on the first try.
+        waitQuiz(app, lesson.slug, file: file, line: line)
+        for (index, item) in lesson.quiz.enumerated() {
+            answerRight(item, in: app, file: file, line: line)
+            if index >= lesson.quiz.count - 2 { PackPlay.shot(test, "\(shots)-02-quiz-q\(index + 1)") }
+            next(app, file: file, line: line)
+        }
+
+        // Tổng kết page 1: one card per key point, its words the pack's (Song ngữ: English).
+        XCTAssertTrue(A2Lesson.element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "\(name) Tổng kết; \(A2Lesson.screenNow(app))",
+                      file: file, line: line)
+        for (index, keyPoint) in lesson.keyPoints.enumerated() {
+            let card = A2Lesson.element(app, "lesson.recap.key_point.\(index + 1)")
+            XCTAssertTrue(card.exists, "\(name): no key point card \(index + 1)", file: file, line: line)
+            XCTAssertTrue(card.label.contains(keyPoint), "\(name) key point \(index + 1): '\(card.label)' is not '\(keyPoint)'", file: file, line: line)
+        }
+        XCTAssertFalse(A2Lesson.element(app, "lesson.recap.key_point.\(lesson.keyPoints.count + 1)").exists, "\(name): one card too many",
+                       file: file, line: line)
+        PackPlay.shot(test, "\(shots)-03-recap1")
+
+        // Page 2: exactly the words of `word_list`, the objective, the myth card by the app's rule.
+        A2Lesson.tap(app, "lesson.recap.next", file: file, line: line)
+        let objective = A2Lesson.element(app, "lesson.recap.objective")
+        XCTAssertTrue(objective.waitForExistence(timeout: 5), "\(name) Tổng kết page 2; \(A2Lesson.screenNow(app))", file: file, line: line)
+        let shown = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.recap.word.'"))
+            .allElementsBoundByIndex.map(\.identifier)
+        XCTAssertEqual(Set(shown), Set(lesson.words.map { "lesson.recap.word.\($0)" }), "\(name): the words on Tổng kết", file: file, line: line)
+        XCTAssertTrue(objective.label.contains(lesson.objective), "\(name) objective: '\(objective.label)'", file: file, line: line)
+        let myth = A2Lesson.element(app, "lesson.recap.myth")
+        if let claim = mythItem(lesson) {
+            let shownClaim = A2Lesson.element(app, "lesson.recap.claim")
+            if myth.exists && shownClaim.exists {
+                XCTAssertTrue(shownClaim.label.contains(claim.prompt), "\(name) myth claim: '\(shownClaim.label)' is not '\(claim.prompt)'",
+                              file: file, line: line)
+            } else {
+                XCTFail("\(name): the myth card of \(claim.key) (claim '\(claim.prompt)')", file: file, line: line)
+            }
+        } else {
+            XCTAssertFalse(myth.exists, "\(name): no myth card", file: file, line: line)
+        }
+        PackPlay.shot(test, "\(shots)-04-recap2")
+
+        // Thưởng.
+        A2Lesson.tap(app, "lesson.recap.to_reward", file: file, line: line)
+        XCTAssertTrue(A2Lesson.element(app, "lesson.reward.title").waitForExistence(timeout: 15), "\(name) Thưởng; \(A2Lesson.screenNow(app))",
+                      file: file, line: line)
+        PackPlay.shot(test, "\(shots)-05-reward")
+    }
+}

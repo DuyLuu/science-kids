@@ -283,10 +283,10 @@ Như vậy trẻ trong nhóm pilot (7–9 tuổi) phần lớn mới ở mức *
 | | Explorer 5–7 | Discoverer 7–9 | Scientist 9–11 |
 | --- | --- | --- | --- |
 | Mốc tham chiếu (Cambridge YLE) | Pre A1 Starters, đang làm quen | Starters → Movers (Pre A1–A1) | Movers → một phần Flyers (A1–A2) |
-| Số từ mỗi câu | ≤ 6–8 | ≤ 8–10 | soạn ≤ 12, trần 15 (câu 13–15 từ ghi lý do; 07/12/2026) |
+| Số từ mỗi câu | ≤ 8 (SK-161, 10/12/2026; trước ≤ 6–8) | ≤ 8–10 | soạn ≤ 12, trần 15 (câu 13–15 từ ghi lý do; 07/12/2026) |
 | Số từ EN trên một màn hình | ≤ 15 | ≤ 25–30 | ≤ 40–50 |
 | Từ mới mỗi bài | **2–3** | **2–4** (trước 3–4; 07/12/2026) | **3–5** (trước 4–5; 07/12/2026) |
-| Thuật ngữ mới mỗi bài, tối đa (K14) *(07/12/2026)* | **2** | **3** | **4** |
+| Thuật ngữ mới mỗi bài, tối đa (K14) *(07/12/2026)* | **2** (thuật ngữ khái niệm; tên thấy được không tính, SK-161) | **3** | **4** |
 | Số lần gặp lại mỗi từ | ≥ 8–10 (trong bài và các lần ôn) | ≥ 10 | ≥ 10 |
 | Hỗ trợ tiếng Việt | Audio EN và VI đọc toàn bộ (bé chưa đọc được chữ) | Phụ đề VI bật mặc định | Phụ đề VI có thể ẩn, chạm để xem |
 

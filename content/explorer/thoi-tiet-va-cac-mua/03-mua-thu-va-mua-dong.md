@@ -19,18 +19,19 @@ vi: Mùa thu và mùa đông
 ## Mục tiêu
 en: I can name signs of autumn and winter.
 vi: Em kể được dấu hiệu của mùa thu và mùa đông.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-050. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`, bài 1 và bài 2 (câu w1 trỏ bài 2).
+> Trạng thái: **nháp do AI soạn, chưa duyệt.** Soi Explorer lô E2 (SK-162, content-editor V1, 10/12): bậc sửa tại chỗ (ý chính 1 đổi cho ghép ô; q5 bỏ "foggy"; không bump). Tên autumn, winter nay bắt đầu ở bài này (bài 2 đã bỏ hai tên).
 > Chủ đề mới, không bám Oak (`_topic.md` mục Nguồn). Ý lấy từ `signs-of-autumn`, `signs-of-winter`, `weather-in-autumn`, `weather-in-winter`, `day-length-in-winter`; viết lại bằng dấu hiệu miền Bắc Việt Nam; không chép câu, hình, câu quiz.
 > Bài core. Sửa `winter_means_snow` ở ô Học "Winter" (ảnh phố mùa đông không tuyết) và câu q6 (gắn key).
 > SK-075 (27/11, nháp AI, G1–G5): tên bài, Mục tiêu, ba ý chính vốn không nói miền hay Việt Nam, giữ nguyên. Bài thôi gắn với miền Bắc: mùa thu, mùa đông là của "những nơi có bốn mùa" (ý chính một bài 2). Chỗ duy nhất bé nghe "Hà Nội" là giải thích câu q6; nay nói ý chung "nhiều nơi mùa đông không có tuyết" (sửa luôn `correction` của `winter_means_snow` ở `_topic.md`). Ví dụ Việt Nam còn lại (lá bàng đỏ, ảnh phố Hà Nội, ví dụ không đọc: Trung thu, hoa sữa) đều đứng cạnh ví dụ nơi khác trong cùng ô (`fact` ô "Autumn", "Red leaves" dẫn nguồn cây vùng ôn đới; `fact` ô "Winter" nói sương mù chung).
 
 ## Ý chính
-1.en: Autumn is cool. Some leaves turn yellow.
-1.vi: Mùa thu trời mát. Có cây lá chuyển vàng.
+1.en: Cool days with blue skies come in autumn.
+1.vi: Mùa thu có những ngày mát, trời xanh.
 2.en: Winter is cold. We wear warm clothes.
 2.vi: Mùa đông trời lạnh. Mình mặc áo ấm.
 3.en: Winter days are short. It gets dark early.
 3.vi: Mùa đông ngày ngắn. Trời tối sớm.
+> K1–K16 (SK-162, 10/12): bậc sửa tại chỗ. K1, K3: ô đầu "Autumn" câu chính "Autumn days are cool, with blue skies." cạnh ảnh trời xanh, hàng cây; ý chính 1 mở bằng điều thấy ("cool days with blue skies") rồi mới gọi tên mùa; vòng 2 (11/12) đổi từ "Some leaves turn yellow in autumn." vì máy ghép nhầm ô Red leaves (`declared_mismatch`), nay ghép ô Autumn (chung cool, days, blue, skies, autumn). K5: mạch thu → đông → đông đỏ lá → ngày ngắn. K8: ý 1 → ô Autumn, ý 2 → ô Winter, ý 3 → ô Short days. K14 dự kiến 2 (autumn, winter; fog đã bỏ ở ô Winter, K14 hết tính fog). K16: 0 số.
 > Từ cụ thể tới trừu tượng: điều nhìn thấy, cảm thấy ở mùa thu (trời mát, lá vàng), điều mình làm khi mùa đông lạnh (mặc áo ấm), rồi ý độ dài ngày (ngày ngắn, tối sớm). Không dạy vì sao ngày ngắn (Scientist #6).
 > [CẦN KIỂM] Ở những nơi có bốn mùa, mùa thu mát, mùa đông lạnh, ngày mùa đông ngắn hơn ngày mùa hè (ví dụ Hà Nội: trời tối sớm hơn rõ).
 > Ghép ý chính (theo `validate --key-points` 28/11): ý một ghép ô "Autumn" (chung `autumn`, `cool`), ý hai ghép ô "Winter" (chung `winter`, `cold`), ý ba ghép ô "Short days" (chung sáu từ). SK-075 không đổi chữ nào ở ba ý và bốn câu chính.
@@ -46,6 +47,7 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/mua-xuan-va-mua-he
+> ôn bài mua-xuan-va-mua-he, ô Summer
 prompt.en: Which flower blooms in summer?
 prompt.vi: Hoa nào nở vào mùa hè?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -53,8 +55,8 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think of hot days when school ends.
 hint.vi: Em nghĩ tới những ngày nắng nóng, lúc được nghỉ hè nhé.
-explanation_correct.en: Yes! Students call it the school flower.
-explanation_correct.vi: Đúng rồi! Hoa phượng còn được gọi là hoa học trò.
+explanation_correct.en: Yes! Flame trees have red flowers in summer.
+explanation_correct.vi: Đúng rồi! Cây phượng có hoa đỏ vào mùa hè.
 explanation_wrong.en: The answer is the flame tree. It blooms in summer.
 explanation_wrong.vi: Đáp án là hoa phượng. Hoa phượng nở vào mùa hè.
 > Gợi ý trỏ tới một cảnh quen (những ngày nóng lúc nghỉ hè; thống nhất với bài 5 câu q5 "phượng nở đúng dịp nghỉ hè", sửa 17/11 theo rà chữ g7), không trỏ tới ô Summer (câu chính ô đó là phán quyết). `explanation_correct` thêm ý "hoa học trò" (khớp thẻ `flame_tree_card` bài 2).
@@ -70,7 +72,7 @@ image.alt.vi: Hoa đỏ trên cây to
 
 #### option w1_peach
 correct: false
-feedback.en: Peach trees bloom at Tet, in spring.
+feedback.en: Peach trees have flowers in spring.
 feedback.vi: Hoa đào nở dịp Tết, vào mùa xuân.
 label.en: peach blossom
 label.vi: hoa đào
@@ -85,11 +87,12 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song
+> ôn bài dang-song-da-chet-chua-tung-song, ô Dead
 prompt.en: A yellow leaf was once green.
 prompt.vi: Chiếc lá vàng từng là lá xanh.
-image.brief: Dùng lại hình `q4_yellow`. Từ khoá tìm ảnh (EN): autumn leaf on branch
-image.alt.en: A yellow leaf on a branch
-image.alt.vi: Chiếc lá vàng trên cành
+image.brief: [ảnh] → designer (SK-162, 11/12): chiếc lá vàng thứ hai, khác `q4_yellow` (lá hoặc cành khác, góc khác), nền trời hoặc lá mờ, không tuyết, không người, không chữ; chỉ CC0, PD, CC BY. Để `q4_yellow` chỉ còn ở q2 và thẻ q4 (hết `twice_in_run`). Từ khoá tìm ảnh (EN): yellow leaf green leaves tree; autumn leaf on branch
+image.alt.en: Yellow leaves on a branch
+image.alt.vi: Cành lá vàng
 answer: true
 hint.en: Think of a fresh leaf on a tree.
 hint.vi: Em nghĩ tới chiếc lá tươi vừa mọc trên cây nhé.
@@ -104,6 +107,9 @@ feedback_false.vi: Chiếc lá có màu xanh khi còn đang lớn.
 
 ## Học
 
+> Câu hỏi trục: What are autumn and winter like? · Mùa thu và mùa đông thế nào?
+> Trật tự ô (K5): mùa thu → mùa đông → lá bàng đỏ (dấu hiệu mùa đông) → ngày ngắn.
+> (đã bỏ, SK-162: ghi chú dưới đây nói `fact` ô Winter về sương mù và ví dụ; `fact` nay là "Winter wind feels cold on your face.", câu chính "Mornings are often grey.")
 > Bốn ô: mùa thu (trời mát, trời xanh), mùa đông (lạnh, mặc áo ấm, không tuyết), lá bàng đỏ (dấu hiệu mùa đông nhìn thấy được), ngày ngắn (tối sớm). Đúng bốn ô của `_topic.md`.
 > Ô "Winter" mang ý sửa misconception: ví dụ một bắt buộc "Hanoi is cold, but has no snow". Ảnh ô này là phố Hà Nội mùa đông trong sương mù, không tuyết (cũng là hình câu q6).
 > Không "gió mùa đông bắc" (nói "gió lạnh"); Trung thu chỉ là dấu hiệu, không nói ngày trong lịch; không vì sao ngày ngắn; không nói cây rụng lá hay cây thường xanh (để dành *Cây quanh em*).
@@ -125,6 +131,7 @@ sentence.en: Autumn days are cool, with blue skies.
 sentence.vi: Mùa thu trời mát, bầu trời xanh trong.
 fact.en: Some leaves turn yellow when their green fades.
 fact.vi: Có những chiếc lá ngả vàng khi màu xanh nhạt dần.
+> K1, K3: explore_autumn cho thấy tán cây xanh dưới bầu trời xanh trong ("blue skies" bé thấy ngay trên hình); câu chính tả điều thấy ("cool", "blue skies") trước, tên mùa là nhãn ô.
 > Đã kiểm SK-111 (SUNY ESF, Harvard Forest) Lá chuyển vàng vì chất màu xanh (diệp lục) mất dần, màu vàng có sẵn trong lá hiện ra. Nguồn (đã mở 26/11): SUNY College of Environmental Science and Forestry, "Why Leaves Change Color", https://www.esf.edu/ecenter/eis/leaves.php ("The chlorophyll breaks down, the green color disappears, and the yellow to orange colors become visible"); Harvard Forest, "Leaf process", https://harvardforest.fas.harvard.edu/leaf-process ("Chlorophylls break down to reveal remaining carotenoids."). Nguồn nói cây vùng ôn đới.
 > `fact` mang ý ví dụ một ("some leaves turn yellow"): câu q2 ("Some leaves turn yellow in autumn.", DOK 1) cần (ngoại lệ một luật 4), thêm chi tiết bất ngờ (màu xanh nhạt đi). Giữ chữ "some" như câu q2. Không chữ "diệp lục" (khái niệm mới). Luật 7: ảnh tán cây xanh dưới trời xanh, không thấy lá vàng (lá vàng ở câu w2, q2).
 image.brief: [ảnh] Tán cây xanh dưới bầu trời xanh trong, nhìn từ dưới lên, nắng nhẹ; không có lá đỏ rực kiểu ôn đới, không tuyết, không người nhìn rõ mặt, không biển hiệu, biển số hay chữ. Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): blue sky trees; autumn trees Hanoi; tree lined street blue sky
@@ -144,10 +151,10 @@ examples.3.vi: hoa sữa thơm nồng
 label.en: Winter
 label.vi: Mùa đông
 color: cham
-sentence.en: Winter is cold. Mornings are often foggy.
-sentence.vi: Mùa đông trời lạnh. Sáng sớm thường có sương mù.
-fact.en: Fog is a cloud that touches the ground.
-fact.vi: Sương mù là mây sà xuống sát mặt đất.
+sentence.en: Winter is cold. Mornings are often grey.
+sentence.vi: Mùa đông trời lạnh. Sáng sớm thường xám xịt.
+fact.en: Winter wind feels cold on your face.
+fact.vi: Gió mùa đông thổi lạnh vào mặt em.
 > Đã kiểm SK-111 (NOAA NESDIS, Met Office) Sương mù là mây (những giọt nước nhỏ) nằm sát mặt đất. Nguồn (đã mở 26/11): NOAA NESDIS (K-12), "What's the difference between fog and clouds?", https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/whats-the-difference-between-fog-and-clouds ("Fog is a kind of cloud that touches the ground."); Met Office, "Fog", https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog ("Fog is essentially a cloud at ground level").
 > Hợp ảnh phố trong sương mù. Nối với `fact` ô "Cloudy" bài 1 (mây là giọt nước). Không nói tuyết (câu q6 vẫn phải suy từ ảnh). Không trùng câu ví dụ từ `winter` ("Winter mornings can be cold and foggy.").
 image.brief: [ảnh] Một khoảng đường ở Hà Nội trong sương mù dày buổi sáng mùa đông, mặt đường ướt, cây mờ trong sương, đèn đường ở xa; không người, không tuyết, không băng, không cây phủ trắng; không biển hiệu, biển số xe, không chữ. Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): fog in Hanoi; foggy winter street
@@ -328,6 +335,7 @@ id: f38b1cf8-0f22-4e47-90bd-db5e1e0846ac
 format: single_choice
 version: 1
 dok: 1
+> dựa trên ô Winter
 prompt.en: Which one is a sign of winter?
 prompt.vi: Cái nào là dấu hiệu của mùa đông?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -366,7 +374,7 @@ feedback.en: Cicadas sing loudly on hot summer days.
 feedback.vi: Ve kêu râm ran vào những ngày hè nóng.
 label.en: cicada
 label.vi: con ve
-image.brief: Dùng lại hình `tray_cicada` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): cicada tree bark
+image.brief: Dùng lại hình `cicada` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (khoá `vocab.cicada`, trước là `tray_cicada`). Từ khoá tìm ảnh (EN): cicada tree bark
 image.alt.en: A cicada on tree bark
 image.alt.vi: Con ve trên thân cây
 
@@ -375,6 +383,7 @@ id: cf5a87e3-fcb8-45ff-bd5a-8b7c8cb85e81
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Autumn
 prompt.en: Some leaves turn yellow in autumn.
 prompt.vi: Mùa thu, có cây lá chuyển vàng.
 image.brief: Dùng lại hình `q4_yellow`. Từ khoá tìm ảnh (EN): autumn leaf on branch
@@ -396,6 +405,7 @@ id: a31176da-9b25-49c7-84db-9722ee081de2
 format: true_false
 version: 1
 dok: 1
+> dựa trên ô Short days
 prompt.en: Winter days are long.
 prompt.vi: Ngày mùa đông dài.
 image.brief: Dùng lại hình `explore_short_days`. Từ khoá tìm ảnh (EN): street lights dusk
@@ -417,6 +427,7 @@ id: 39ccec28-a0b2-452d-837f-603f66a72332
 format: order_sequence
 version: 1
 dok: 2
+> dựa trên ô Autumn và ô Winter (thứ tự bốn mùa của hình ghép ô Four seasons bài mua-xuan-va-mua-he)
 prompt.en: Spring comes first. Put them in order.
 prompt.vi: Mùa xuân đến trước. Em xếp theo thứ tự nhé.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
@@ -425,8 +436,8 @@ image.alt.vi: Hàng rào tre trước khu vườn
 answer: q4_peach, q4_flame, q4_yellow
 hint.en: Think of the hot days after spring.
 hint.vi: Em nghĩ tới những ngày nóng sau mùa xuân nhé.
-explanation_correct.en: Yes! After autumn, winter comes.
-explanation_correct.vi: Đúng rồi! Hết mùa thu là đến mùa đông.
+explanation_correct.en: Yes! Flowers come first, then leaves turn yellow.
+explanation_correct.vi: Đúng rồi! Hoa nở trước, rồi lá mới ngả vàng.
 explanation_wrong.en: The order is peach, flame tree, yellow leaf.
 explanation_wrong.vi: Thứ tự là hoa đào, hoa phượng, lá vàng.
 > DOK 2: xếp ba dấu hiệu theo ba mùa liền nhau, bắt đầu từ mùa xuân (`prompt` nêu thẻ đầu, Lỗi hay gặp số mười chín). Gợi ý chỉ nhắc một mốc (mùa hè nóng sau mùa xuân), không gọi tên cả ba.
@@ -444,24 +455,26 @@ image.alt.vi: Chiếc lá vàng trên cành
 #### item q4_peach
 label.en: peach blossom
 label.vi: hoa đào
-image.brief: Dùng lại hình `explore_spring` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Prunus persica blossom
+image.brief: [ảnh] → designer (SK-162, 11/12): một cành hoa đào hồng khác ảnh `explore_spring` (góc khác, không cùng cành), ảnh dọc cho thẻ xếp thứ tự, cánh hoa hồng rõ, nền mờ; không mai vàng, không người, không chữ; chỉ CC0, PD, CC BY. Thay ảnh dùng lại để hết `option_and_card` với `w1_peach`. Từ khoá tìm ảnh (EN): Prunus persica blossom vertical; peach blossom branch
 image.alt.en: Pink blossoms on a branch
 image.alt.vi: Cành hoa màu hồng
 
 #### item q4_flame
 label.en: flame tree
 label.vi: hoa phượng
-image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Delonix regia
-image.alt.en: Red flowers on a big tree
-image.alt.vi: Hoa đỏ trên cây to
+image.brief: [ảnh] → designer (SK-162, 11/12): chùm hoa phượng đỏ chụp gần, khác ảnh `explore_summer` (không thấy cả tán), ảnh dọc cho thẻ xếp thứ tự, nền lá hoặc trời mờ; không người, không biển hiệu, không chữ; chỉ CC0, PD, CC BY. Thay ảnh dùng lại để hết `option_and_card` với `w1_flame`. Từ khoá tìm ảnh (EN): Delonix regia flower cluster close; flame tree flowers close up
+image.alt.en: A bunch of red flowers
+image.alt.vi: Chùm hoa đỏ
 
 ### q5
 id: 975492e6-7c20-418e-a237-50371798cbe8
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Red leaves, foggy mornings. Which season is it?
-prompt.vi: Lá bàng đỏ, sáng sớm có sương mù. Đang là mùa nào?
+> version giữ 1 (SK-162, 11/12): chỉ đổi lời ("foggy mornings" → "grey mornings"); cùng điều hỏi (mùa nào), đáp án mùa đông, cùng ba lựa chọn.
+> dựa trên ô Red leaves và ô Winter (câu chính "Mornings are often grey")
+prompt.en: Red leaves, grey mornings. Which season is it?
+prompt.vi: Lá bàng đỏ, sáng sớm trời xám. Đang là mùa nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -469,21 +482,22 @@ hint.en: Think of the days when you feel cold.
 hint.vi: Em nghĩ tới những ngày em thấy lạnh nhé.
 explanation_correct.en: Yes! We wear warm coats in winter.
 explanation_correct.vi: Đúng rồi! Mùa đông mình mặc áo khoác ấm.
-explanation_wrong.en: The answer is winter. It is cold and foggy.
-explanation_wrong.vi: Đáp án là mùa đông. Trời lạnh và có sương mù.
+explanation_wrong.en: The answer is winter. It is cold and grey.
+explanation_wrong.vi: Đáp án là mùa đông. Trời lạnh và xám.
 > DOK 2: nghe hai dấu hiệu (lá bàng đỏ, sương mù buổi sáng), nhận ra mùa, rồi chọn ảnh một dấu hiệu khác của cùng mùa (áo khoác ấm: câu chính ô "Cold" bài 1, ý chính hai, ảnh giỏ "Cold days" ở Chơi từ SK-071; từ SK-070 lô 2 ví dụ hai ô "Winter" không còn được đọc). Mỗi lựa chọn là ảnh một dấu hiệu, `label` gọi tên mùa (`_topic.md` Khuôn chung). Dấu hiệu trên ảnh không trùng chữ trong `prompt`.
 > Đổi 18/11: ảnh sương mù nay là ảnh ô Học "Winter" và câu q6 (cùng ảnh gốc), nên thẻ mùa đông đổi sang ảnh áo khoác `explore_cold` (như bài 2 q5) để bé không chọn theo trí nhớ hình vừa xem; `prompt` đổi "warm coats" thành "foggy mornings" để dấu hiệu trên ảnh không trùng chữ câu hỏi.
 > `feedback` nói dấu hiệu trên ảnh bé chọn, không nói tên đáp án (Lỗi hay gặp số mười tám).
 
 #### option q5_summer
 correct: false
-feedback.en: Flame trees bloom in hot summer.
-feedback.vi: Hoa phượng nở vào mùa hè nóng.
+feedback.en: Beaches are busy on hot days.
+feedback.vi: Ngày nóng, bãi biển đông vui.
 label.en: summer
 label.vi: mùa hè
-image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Delonix regia
-image.alt.en: Red flowers on a big tree
-image.alt.vi: Hoa đỏ trên cây to
+image.brief: Dùng lại hình `tray_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (bãi biển vắng). Từ khoá tìm ảnh (EN): empty beach blue sea
+image.alt.en: A beach by the sea
+image.alt.vi: Bãi biển vắng
+> SK-162 vòng 2 (11/12): ảnh lựa chọn đổi từ hoa phượng sang bãi biển để hết `option_and_card` với thẻ `q4_flame`; chỉ đổi hình và `feedback`, nhãn và đáp án giữ (version giữ 1).
 
 #### option q5_spring
 correct: false
@@ -510,6 +524,7 @@ format: true_false
 version: 1
 dok: 2
 misconception: winter_means_snow
+> dựa trên ô Winter (ảnh phố mùa đông không tuyết)
 prompt.en: Winter always brings snow.
 prompt.vi: Mùa đông lúc nào cũng có tuyết.
 image.brief: Dùng lại hình `explore_winter`. Từ khoá tìm ảnh (EN): fog in Hanoi

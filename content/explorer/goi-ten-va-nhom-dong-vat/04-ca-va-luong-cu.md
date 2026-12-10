@@ -445,8 +445,8 @@ image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
 hint.en: Remember the Amphibians picture.
 hint.vi: Em nhớ hình Lưỡng cư nhé.
-explanation_correct.en: Yes! Frog eggs hatch into tadpoles.
-explanation_correct.vi: Đúng rồi! Trứng ếch nở thành nòng nọc.
+explanation_correct.en: Yes! Frog eggs turn into tadpoles.
+explanation_correct.vi: Đúng rồi! Trứng ếch biến thành nòng nọc.
 explanation_wrong.en: The answer is the frog eggs. They are soft, in water.
 explanation_wrong.vi: Đáp án là trứng ếch. Trứng ếch mềm, nằm dưới nước.
 > dựa trên ô Amphibians (`fact`: ếch đẻ trứng mềm như thạch dưới nước) và ô Baby frogs (nòng nọc là ếch con); trứng gà bé đã gặp ở ô Eggs bài ba, cá chép ở ô Fish.
@@ -464,8 +464,8 @@ image.alt.vi: Trứng ếch dưới nước
 
 #### option q4_hen_eggs
 correct: false
-feedback.en: Hen eggs have hard shells. Chicks hatch out.
-feedback.vi: Trứng gà có vỏ cứng. Gà con nở ra từ đó.
+feedback.en: Hen eggs have hard shells. Chicks come out of eggs.
+feedback.vi: Trứng gà có vỏ cứng. Gà con chui ra từ trứng.
 label.en: hen eggs
 label.vi: trứng gà
 image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest

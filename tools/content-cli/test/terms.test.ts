@@ -479,6 +479,21 @@ describe("SK-161: tên thấy được của Explorer (data/explorer-picture-nam
     for (const word of ["dolphin", "sea sponge", "sensitive plant", "fur", "feathers", "roots", "bark", "mudskipper"]) assert.ok(lists.explorerPictureNames!.has(phraseKeys(word, lists.sameRoot).join(" ")), word);
     for (const word of ["mammal", "reptile", "amphibian", "insect", "arthropod", "mollusc", "pets", "gills", "backbone", "brain", "habitat", "graze", "hunt", "food chain", "arrow", "role"]) assert.equal(lists.explorerPictureNames!.has(phraseKeys(word, lists.sameRoot).join(" ")), false, word);
   });
+  test("SK-162 (D0.1): tên con vật, vật và bộ phận ngoài của lô E2 có trong danh sách; nơi sống, mùa, thời tiết, bộ phận trong thì không", () => {
+    const lists = loadWordLists();
+    const has = (word: string) => lists.explorerPictureNames!.has(phraseKeys(word, lists.sameRoot).join(" "));
+    for (const word of ["polar bear", "seal", "arctic fox", "walrus", "emperor penguin", "whale", "gibbon", "hornbill", "sloth", "fiddler crab", "crane", "camel", "fennec fox", "giraffe", "cicada", "hump", "raincoat", "scarf", "coat", "t-shirt", "puddle", "torch"]) assert.ok(has(word), word);
+    for (const word of ["rainforest", "savanna", "swamp", "desert", "oasis", "ocean", "ice", "weather", "season", "spring", "summer", "autumn", "winter", "herd", "huddle", "sense", "heart", "lungs", "stomach", "brain"]) assert.equal(has(word), false, word);
+  });
+  test("SK-162 (A1, góp ý tester D0): 17 từ bổ sung ở picture-names; ice và sáu từ phiên chính ở explorer-common; không từ nào vào danh sách chung", () => {
+    const lists = loadWordLists();
+    const key = (word: string) => phraseKeys(word, lists.sameRoot).join(" ");
+    for (const word of ["reindeer", "snowy owl", "wildebeest", "lion", "elephant", "macaw", "poison dart frog", "egret", "climbing perch", "lotus", "clownfish", "sea turtle", "lizard", "date palm", "tusk", "flipper", "claw"]) assert.ok(lists.explorerPictureNames!.has(key(word)), `picture-names: ${word}`);
+    for (const word of ["ice", "sour", "salty", "bitter", "prickly", "clothes", "tummy"]) {
+      assert.ok(lists.explorerCommon!.has(key(word)), `explorer-common: ${word}`);
+      assert.equal(lists.common.has(key(word)), false, `không ở danh sách chung: ${word}`);
+    }
+  });
   test("Explorer: tên thấy được không tính, in riêng ở pictureNames (cả cụm và số nhiều); tên nhóm vẫn tính", () => {
     const terms = analyzeGroup([row("explorer", names)], lists)[0]!.terms;
     assert.deepEqual(terms.candidates.map((c) => c.term), ["mammal"]);

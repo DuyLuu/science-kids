@@ -136,6 +136,23 @@ describe("rubric_lead_sentence (K1, K3)", () => {
     assert.ok(definitionShape("This is called lava."));
     assert.equal(definitionShape("We walk on the ground."), undefined);
   });
+  test("definitionShape (SK-162 D0.2): 'is the place where …' và 'is where …' là dạng định nghĩa; 'live where' thì không", () => {
+    assert.match(definitionShape("A swamp is the place where the water stays.") ?? "", /dạng định nghĩa/);
+    assert.match(definitionShape("An oasis is where a spring comes out of the sand.") ?? "", /is where/);
+    assert.match(definitionShape("Swamps are the place where frogs live.") ?? "", /dạng định nghĩa/);
+    assert.equal(definitionShape("Camels live where it is dry."), undefined, "đạt: không có 'is where'");
+    assert.equal(definitionShape("Where is the kitten? It is here."), undefined, "đạt: 'Where is' đảo thứ tự");
+    assert.equal(definitionShape("We walk to the place where we eat."), undefined, "đạt: không 'is/are' trước 'the place where'");
+    for (const scene of ["Here is the place where we play.", "This is where I sleep.", "Look, here is where we start.", "It is where bears walk."]) assert.equal(definitionShape(scene), undefined, `đạt (chủ ngữ here/this/it, cảnh bé thấy): ${scene}`);
+    assert.ok(definitionShape("Snow is the place where polar bears walk."), "vẫn trượt khi chủ ngữ là danh từ");
+  });
+  test("Explorer K1 (SK-162 D0.2): câu chính ô đầu 'is the place where' / 'is where' báo; câu tả cảnh bé thấy thì không", () => {
+    const lead = (first: string) => run(explorer({ first }), "explorer").filter((i) => i.code === "rubric_lead_sentence");
+    assert.equal(lead("A swamp is the place where the water stays.").length, 1, "trượt: is the place where");
+    assert.equal(lead("The desert is where camels live.").length, 1, "trượt: is where");
+    assert.equal(lead("Camels live where it is dry.").length, 0, "đạt");
+    assert.equal(lead("We see sand and a hot sun.").length, 0, "đạt");
+  });
 });
 
 describe("rubric_axis_question (K5)", () => {

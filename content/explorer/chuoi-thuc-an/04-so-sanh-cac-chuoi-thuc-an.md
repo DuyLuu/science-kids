@@ -385,7 +385,7 @@ image.alt.vi: Con ếch nhìn từ phía trước
 #### option q1_sparrow
 correct: false
 feedback.en: A sparrow eats seeds and insects.
-feedback.vi: Chim sẻ ăn hạt và sâu bọ.
+feedback.vi: Chim sẻ ăn hạt và côn trùng.
 label.en: sparrow
 label.vi: chim sẻ
 image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
