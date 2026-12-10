@@ -33,12 +33,14 @@ vi: Em giải thích được ở đâu tiếng vọng to, ở đâu tiếng v�
 3.vi: Tuyết mềm và lá cây hút bớt âm thanh. Tiếng vọng mất dần.
 > Từ chỗ có tiếng vọng (vách núi) tới thời gian (vách xa) rồi tới chỗ tiếng vọng mất (vật mềm). Mười; chín; tám và hai từ.
 > [CẦN KIỂM] Mặt cứng, nhẵn phản xạ âm tốt; vật mềm, xốp (tuyết mới, lá, rêu) hấp thụ âm; vách càng xa thì tiếng vọng về càng muộn. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection and absorption of sound"; Encyclopaedia Britannica, "Echo"; U.S. National Park Service, "Soundscapes: snow and sound".
+> K1–K16 (SK-159, 10/12): bậc **viết lại chữ** (trượt K4, K5, K10 là ba tiêu chí nặng; giữ thứ tự ô, ảnh, Chơi, lựa chọn câu hỏi, trừ q2 đổi một lựa chọn K11 và w2 đổi từ "gorge" thành "canyon"). Trước: K4 (hang, vách: dội lại và hút âm chưa có so sánh); K5 (chưa có câu trục); K12 (q2, q3, q4 gợi ý chép câu chính hoặc lộ đáp án); K13 (q1, q3, q4, q5, q6 giải thích chưa có lý do); K11 (q2 lựa chọn "freeze" lấp chỗ); w1, w2 hỏi chi tiết cũ (K10: bài 06 nay nói "muddy"; bài *Thác nước* bỏ từ "gorge"); `arrange_label_long` ×3. Sau: tự chấm 0/16 trượt. K14 = 0 (soak up, fade, wall, howl là từ thường; máy cũng 0). Tự soát K3 (so sánh bọt biển trước tên "soak up"), K5 (ô cuối trả lời câu trục), K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8 từ; ≤ 3 ví dụ mỗi ô.
+> **Capstone trả lời lại Câu hỏi lớn** ("How are sounds made, and how do they travel?"): màn Chơi ghép cả chuỗi (cổ họng rung → tiếng đi qua không khí → chạm vách → dội lại, nhỏ dần → sói nghe), nên bài này không thêm ô Học riêng; câu trục của bài hẹp hơn (vì sao nơi này vọng, nơi kia không).
 
 ## Khởi động
 
 > Hai câu, DOK một, hai format. Bài này là bài thứ chín mươi mốt của Discoverer.
-> - w1 ôn bài 6 (hôm trước): cá heo dùng tiếng vọng.
-> - w2 ôn *Thác nước và hẻm núi* (hai mươi chín bài trước, mốc "khoảng một tháng"): hẻm núi có vách đá dựng. Nối sang vách hắt tiếng vọng.
+> - w1 ôn bài 6 (hôm trước): cá heo dùng tiếng vọng. Bài 6 nay viết "muddy water" ở câu chính; "murky" chỉ ở ví dụ và từ vựng, nên chữ ở đây dùng "muddy".
+> - w2 ôn *Thác nước và hẻm núi* (hai mươi chín bài trước, mốc "khoảng một tháng"): hẻm núi có vách đá dựng. Nối sang vách hắt tiếng vọng. **Đổi** (SK-159): bài đó đã bỏ từ "gorge" (ghi ở dòng 636 của bài: "gorge" và "canyon" dễ lẫn), chỉ dạy "canyon" ("A river cuts a deep valley. We call it a canyon."), nên câu hỏi dùng "canyon".
 
 ### w1
 id: 0ee877f6-1886-441b-8081-83da87b0ce4d
@@ -53,41 +55,42 @@ image.brief: Dùng lại hình `explore_dolphin` ở bài `am-thanh-quanh-ta/doi
 image.alt.en: Dolphins swimming under the sea
 image.alt.vi: Đàn cá heo bơi dưới biển
 answer: true
-hint.en: Remember the clicks in murky water.
+hint.en: Remember the clicks in muddy water.
 hint.vi: Em nhớ tiếng lách cách trong nước đục.
-explanation_correct.en: Yes! Dolphins click and listen for the echoes.
-explanation_correct.vi: Đúng rồi! Cá heo phát tiếng lách cách rồi nghe tiếng vọng.
-explanation_wrong.en: It is true. Echoes show dolphins where fish are.
-explanation_wrong.vi: Câu này đúng. Tiếng vọng cho cá heo biết cá ở đâu.
-feedback_false.en: How does a dolphin find fish in murky water?
-feedback_false.vi: Trong nước đục, cá heo tìm cá bằng cách nào?
+explanation_correct.en: Yes! Clicks bounce off fish, so dolphins hear echoes.
+explanation_correct.vi: Đúng rồi! Tiếng lách cách dội lại từ cá, nên cá heo nghe được tiếng vọng.
+explanation_wrong.en: True. Echoes come back from fish, so dolphins find them.
+explanation_wrong.vi: Câu này đúng. Tiếng vọng dội lại từ cá, nên cá heo tìm ra chúng.
+feedback_false.en: Eyes see little in mud. What helps a dolphin?
+feedback_false.vi: Trong nước đục mắt thấy rất ít. Điều gì giúp cá heo?
+> dựa trên bài 6 (`doi-va-ca-heo-nhin-bang-am-thanh`), ô Dolphins (ý chính hai; ví dụ ba: tiếng vọng dội lại từ con cá). K13: giải thích có "so". `version` giữ 1 (câu, đáp án không đổi).
 
 ### w2
 id: 18f618d0-5e02-41f3-b877-96360f706601
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui
-prompt.en: Which picture shows a deep gorge?
+prompt.en: Which picture shows a deep canyon?
 prompt.vi: Hình nào là một hẻm núi sâu?
 image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): smooth round pebbles stream bed clear water
 image.alt.en: Clear water flowing over smooth, round stones
 image.alt.vi: Nước trong chảy qua những hòn đá tròn nhẵn
 hint.en: Look for steep rock walls on both sides.
 hint.vi: Em tìm hai vách đá dựng đứng hai bên.
-explanation_correct.en: Yes! A gorge has steep walls and a river below.
-explanation_correct.vi: Đúng rồi! Hẻm núi có vách dựng đứng và dòng sông dưới đáy.
-explanation_wrong.en: The narrow gorge. Its rock walls are very steep.
-explanation_wrong.vi: Đáp án là hẻm núi hẹp. Vách đá của nó dựng đứng.
-> Ba ảnh mượn, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn.
+explanation_correct.en: Yes! A river cut it, so it has steep walls.
+explanation_correct.vi: Đúng rồi! Dòng sông đã cắt ra nó, nên hai bên có vách dựng đứng.
+explanation_wrong.en: The deep canyon. A river cut its steep rock walls.
+explanation_wrong.vi: Đáp án là hẻm núi sâu. Dòng sông đã cắt nên vách đá dựng đứng.
+> dựa trên bài *Thác nước và hẻm núi*, ô Hẻm núi (câu chính: sông cắt thung lũng sâu, gọi là canyon). Ba ảnh mượn; hình câu hỏi app ẩn. **`version` 1 → 2**: lựa chọn đúng đổi nhãn "a narrow gorge" → "a deep canyon" (bài kia đã bỏ "gorge"); đáp án vẫn là hẻm núi sâu, ảnh `tray_gorge` giữ (khác ảnh `explore_canyon` ở q3 nên không lặp trong lượt). `alt` đổi "gorge" → "canyon" để không dùng từ bé chưa học. K13: câu đúng có "so".
 
 #### option w2_gorge
 correct: true
-label.en: a narrow gorge
-label.vi: hẻm núi hẹp
+label.en: a deep canyon
+label.vi: hẻm núi sâu
 image.brief: Dùng lại hình `tray_gorge` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): narrow deep gorge river below cliffs
-image.alt.en: A narrow, deep gorge with a river far below
+image.alt.en: A narrow, deep canyon with a river far below
 image.alt.vi: Hẻm núi hẹp, sâu, dòng sông tít dưới đáy
 
 #### option w2_falls
@@ -112,8 +115,11 @@ image.alt.vi: Nước suối sủi bọt trắng chảy qua đá
 
 ## Học
 
-> Bốn ô: vách núi (ý một), tiếng vọng là tiếng của chính mình (giấy cắt, chuẩn bị cho câu q6), hang lớn và vách xa (ý hai), tuyết và lá mềm (ý ba).
-> Ghép ý chính với ô: ý một ghép ô Cliffs; ý hai ghép ô Big caves; ý ba ghép ô Soft places (đều nguyên câu). Ô Your own sound chung "sound", "back", "echo" với ý một (ba từ, khác câu). Nhờ dev chạy `validate --key-points`.
+> Câu hỏi trục: Why do we hear echoes in some places, but not in others? · Vì sao có nơi nghe được tiếng vọng, có nơi thì không?
+
+> Bốn ô, giữ thứ tự: vách núi (ý một), tiếng vọng là tiếng của chính mình (giấy cắt, chuẩn bị cho câu q6), hang lớn và vách xa (ý hai), tuyết và lá mềm (ý ba; **ô cuối trả lời câu trục**: nơi mềm hút âm thì không có tiếng vọng).
+> Ghép ý chính với ô: ý một ghép ô Cliffs; ý hai ghép ô Big caves; ý ba ghép ô Soft places (đều nguyên câu). Ô Your own sound chung "sound", "back", "echo" với ý một (ba từ, khác câu). **Vị trí ô ghép vẫn [1, 3, 4]** (→ ios-dev: dòng 780 `QuizWaveOneTests.swift` không đổi). Nhờ dev chạy `validate --key-points`.
+> SK-159: câu chính cả bốn ô **giữ nguyên**; chỉ đổi ví dụ (so sánh quả bóng, bọt biển; hang có vách cứng; câu hỏi dẫn ở ô cuối). `version` ô Học giữ 1 (chữ cùng nghĩa, thêm ví dụ).
 
 ### explore
 id: 8dd72e38-f258-48f7-8b8b-b1be1c661510
@@ -137,8 +143,9 @@ image.alt.en: Tall rock cliffs on both sides of a valley
 image.alt.vi: Vách đá cao dựng đứng hai bên thung lũng
 examples.1.en: a wolf howls near a cliff
 examples.1.vi: con sói tru gần vách núi
-examples.2.en: the hard rock bounces the howl back
-examples.2.vi: đá cứng hắt tiếng tru trở lại
+examples.2.en: hard rock bounces the howl, like a ball
+examples.2.vi: đá cứng hắt tiếng tru lại, như quả bóng
+> [CẦN KIỂM] So sánh quả bóng nảy lại khỏi bức tường cứng (đã dùng ở bài 6, ô What is an echo?): âm thanh "bật" lại khi gặp mặt cứng, nhẵn. Chỗ khác thật: âm thanh không phải vật. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection of sound"; Encyclopaedia Britannica, "Echo".
 examples.3.en: the wolf hears the same howl again
 examples.3.vi: con sói nghe lại đúng tiếng tru ấy
 
@@ -150,7 +157,7 @@ sentence.en: An echo is your own sound bouncing back.
 sentence.vi: Tiếng vọng là âm thanh của chính em dội ngược lại.
 fact.en: An echo sounds just like the call, only quieter.
 fact.vi: Tiếng vọng nghe giống hệt tiếng gọi, chỉ nhỏ hơn.
-> [CẦN KIỂM] Tiếng vọng giữ cao độ của tiếng gốc, yếu hơn vì đi xa hơn và một phần bị hút. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection of sound"; Encyclopaedia Britannica, "Echo". Câu của ô là `correction` của `echo_is_new_sound` (bé nghe trước khi gặp câu q6).
+> [CẦN KIỂM] Tiếng vọng giữ độ cao của tiếng gốc, yếu hơn vì đi xa hơn và một phần bị hút. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection of sound"; Encyclopaedia Britannica, "Echo". Câu của ô là `correction` của `echo_is_new_sound` (bé nghe trước khi gặp câu q6).
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), khung Học, chạng vạng tím: con sói xám đứng trên mỏm đá bên trái, ngửa cổ tru; vách núi nâu đất bên phải; vòng cung giấy vàng hoe từ miệng sói tới vách, vòng cung chàm nhỏ hơn quay về phía sói (cùng màu với bài 6). Không chữ, không mũi tên, không số. Từ `fade` dùng lại (hai chỗ).
 image.alt.en: A wolf's howl bouncing back from a cliff
 image.alt.vi: Tiếng tru của sói dội lại từ vách núi
@@ -177,8 +184,9 @@ examples.1.en: a near wall sends a quick echo
 examples.1.vi: vách gần gửi tiếng vọng về nhanh
 examples.2.en: a far wall sends a slow echo
 examples.2.vi: vách xa gửi tiếng vọng về chậm
-examples.3.en: big caves can echo again and again
-examples.3.vi: hang lớn có thể vọng đi vọng lại nhiều lần
+examples.3.en: big caves have hard walls, so they echo
+examples.3.vi: hang lớn có vách cứng nên vang tiếng vọng
+> K10 cho q3: ví dụ ba nói hang lớn có vách cứng (cũ: "hang lớn vọng đi vọng lại", không nói vì sao).
 
 #### group explore_soft
 label.en: Soft places
@@ -192,12 +200,14 @@ fact.vi: Tuyết mới rơi làm khu rừng trở nên rất yên tĩnh.
 image.brief: [ảnh] Rừng vân sam phủ tuyết mới ở Denali, tuyết đang rơi, chụp ngang (NPS, phạm vi công cộng); không người, không dấu chân, không đường, không chữ. Khác ảnh tuyết rơi `q3_snow` của bài 4. Thẻ từ `q2_fade` dùng lại (hai chỗ); `q4_snow` là ảnh riêng. Từ khoá tìm ảnh (EN): Denali first snow spruce forest
 image.alt.en: Spruce trees covered in fresh snow
 image.alt.vi: Rừng vân sam phủ tuyết mới
-examples.1.en: soft snow soaks up the sound
-examples.1.vi: tuyết mềm hút bớt âm thanh
-examples.2.en: thick moss and leaves do it too
-examples.2.vi: rêu dày và lá cây cũng vậy
-examples.3.en: the echo is weak, then gone
-examples.3.vi: tiếng vọng yếu đi rồi mất hẳn
+examples.1.en: where does an echo go in deep snow?
+examples.1.vi: trong tuyết dày, tiếng vọng đi đâu?
+examples.2.en: like a sponge, soft snow soaks up sound
+examples.2.vi: như miếng bọt biển, tuyết mềm hút bớt âm thanh
+examples.3.en: thick moss and leaves do it too
+examples.3.vi: rêu dày và lá cây cũng vậy
+> [CẦN KIỂM] So sánh mới (K4, K3): vật mềm, xốp hút âm giống bọt biển hút nước (ví dụ hai, đặt sau câu chính có "soak up"; phiên chính 10/12 sửa ghi chú theo tester vòng 2). Chỗ khác thật: âm thanh không biến thành nước; phần năng lượng của nó thành rất ít nhiệt trong vật xốp, bé không cần biết. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection and absorption of sound"; U.S. National Park Service, "Soundscapes: snow".
+> K5: ví dụ một là câu hỏi dẫn, ví dụ hai trả lời bằng so sánh. Câu hỏi nằm trước ví dụ trả lời (ví dụ hai).
 
 ### new_words
 id: 448327d6-b407-4c21-8574-704dcd955d2f
@@ -227,6 +237,8 @@ messages.start.vi: Cổ họng sói đã đặt sẵn. Em ghép cả đường �
 messages.done.en: Great! The howl went out, bounced, and came back.
 messages.done.vi: Tuyệt! Tiếng tru đi ra, dội lại, rồi quay về.
 > `prompt` tám từ; `start` năm và bốn từ; `done` tám từ. Chữ mới, **cần clip**.
+> SK-159: rút ba nhãn thẻ EN (trần 22) để hết `arrange_label_long` 07:250, :258, :276: `arrange_throat` "The wolf's throat shakes" 24 → "A wolf's throat shakes" 22; `arrange_back` "It travels back, quieter" 24 → "It goes back, quieter" 21; `arrange_hear` "The wolf hears its echo" 23 → "The wolf hears itself" 21 (VI "Sói nghe tiếng mình" 19; nhãn nói đúng ý ô Your own sound, không còn từ echo ở nhãn). Nghĩa giữ; `feedback`, `alt`, thứ tự thẻ không đổi. `messages.start` "The wolf's throat is set." vẫn đúng. → ios-dev: nếu test UI đọc nhãn EN theo chữ, cập nhật.
+> Capstone trả lời Câu hỏi lớn: chuỗi sáu thẻ nối bài 1 (rung), bài 2 (đi qua không khí, tới tai), bài 4 (nhỏ dần), bài 6 và 7 (dội lại).
 
 #### slot arrange_s1
 answer: arrange_throat
@@ -247,7 +259,7 @@ answer: arrange_back
 answer: arrange_hear
 
 #### card arrange_throat
-label.en: The wolf's throat shakes
+label.en: A wolf's throat shakes
 label.vi: Cổ họng sói rung
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1: con sói xám trên mỏm đá bên trái, ngửa cổ tru; hai vòng cung giấy mảnh sát quanh cổ họng; vách núi nâu đất bên phải, chưa có vòng nào gần vách. Không chữ, không mũi tên, không số.
 image.alt.en: A howling wolf, small rings by its throat
@@ -255,7 +267,7 @@ image.alt.vi: Con sói đang tru, vòng nhỏ quanh cổ họng
 > Thẻ ô mốc, không cần `feedback`.
 
 #### card arrange_back
-label.en: It travels back, quieter
+label.en: It goes back, quieter
 label.vi: Tiếng đi về, nhỏ dần
 feedback.en: The echo is on its way. Has it arrived yet?
 feedback.vi: Tiếng vọng đang trên đường về. Nó đã tới chưa?
@@ -273,8 +285,8 @@ image.alt.en: Big sound rings touching the cliff
 image.alt.vi: Vòng âm thanh lớn chạm vào vách núi
 
 #### card arrange_hear
-label.en: The wolf hears its echo
-label.vi: Sói nghe tiếng vọng
+label.en: The wolf hears itself
+label.vi: Sói nghe tiếng mình
 feedback.en: Is this the start of the trip, or the end?
 feedback.vi: Đây là lúc tiếng tru mới bắt đầu, hay lúc đã về?
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1, cùng cảnh: con sói đã ngậm miệng, tai dựng; một vòng cung chàm nhỏ, nhạt chạm tai sói. Không chữ, không mũi tên, không số.
@@ -318,18 +330,18 @@ image.alt.vi: Vách đá cao dựng đứng hai bên thung lũng
 answer: true
 hint.en: Remember the wolf and the cliff.
 hint.vi: Em nhớ con sói và vách núi.
-explanation_correct.en: Yes! Hard walls bounce the sound back to us.
-explanation_correct.vi: Đúng rồi! Vách cứng hắt âm thanh trở lại phía ta.
-explanation_wrong.en: It is true. An echo is sound bouncing back.
-explanation_wrong.vi: Câu này đúng. Tiếng vọng là âm thanh dội lại.
+explanation_correct.en: Yes! Hard walls bounce sound, so we hear it again.
+explanation_correct.vi: Đúng rồi! Vách cứng hắt âm thanh lại, nên ta nghe thấy lần nữa.
+explanation_wrong.en: True. A hard wall bounces sound, so it comes back.
+explanation_wrong.vi: Câu này đúng. Vách cứng hắt âm thanh lại nên âm thanh quay về.
 feedback_false.en: Think of the bat's clicks. What came back?
 feedback_false.vi: Em nghĩ tới tiếng lách cách của dơi. Cái gì quay về?
-> DOK 1: nhớ ô Học bài 6 và bài này. Tám từ EN.
+> dựa trên ô Your own sound ("An echo is your own sound bouncing back.") và ô Cliffs; nhắc bài 6. DOK 1: nhớ ô Học bài 6 và bài này. Tám từ EN. K13: giải thích có "so" (cũ chép câu hỏi). `version` giữ 1.
 
 ### q2
 id: 1e5b9c17-6ccd-445e-bb7b-68fbcd0144a7
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -339,13 +351,13 @@ image.alt.vi: Con dơi bay trong đêm, miệng hé mở
 sentence.en: In a snowy forest, echoes quickly {1}.
 sentence.vi: Trong rừng tuyết, tiếng vọng nhanh chóng {1}.
 answers: q2_fade
-hint.en: Soft snow soaks up sound. What happens to echoes?
-hint.vi: Tuyết mềm hút bớt âm thanh. Tiếng vọng sẽ thế nào?
+hint.en: Think of a sponge soaking up water.
+hint.vi: Em nghĩ tới miếng bọt biển thấm nước.
 explanation_correct.en: Yes! Soft snow soaks up sound, so echoes fade.
 explanation_correct.vi: Đúng rồi! Tuyết mềm hút âm thanh, nên tiếng vọng mất dần.
-explanation_wrong.en: The answer is fade. Snow soaks up the sound.
-explanation_wrong.vi: Đáp án là mất dần. Tuyết hút bớt âm thanh.
-> Câu Từ mới (SK-047): ô trống là từ core `fade`. Ba thẻ cùng là động từ. Hình câu hỏi app ẩn.
+explanation_wrong.en: Fade. Snow soaks up sound, so the echo gets weak.
+explanation_wrong.vi: Đáp án là mất dần. Tuyết hút bớt âm thanh nên tiếng vọng yếu đi.
+> dựa trên ô Soft places (câu chính; ví dụ hai: như bọt biển). Câu Từ mới (SK-047): ô trống là từ core `fade`. Ba thẻ cùng là động từ. Hình câu hỏi app ẩn. K12: gợi ý cũ chép câu chính ô; nay nhắc so sánh bọt biển. K11 (SK-159): thẻ `freeze` ("Water can freeze. Sounds cannot.") là lựa chọn lấp chỗ, đổi thành `grow` (bé có thể nghĩ "tuyết làm tiếng vọng lớn lên"). **`version` 1 → 2**: đổi lựa chọn (không còn `q2_freeze`; thêm `q2_grow`, `id:` trống); đáp án vẫn `q2_fade`.
 
 #### bank q2_fade
 label.en: fade
@@ -363,34 +375,34 @@ image.brief: Dùng lại hình `explore_everything` ở bài `anh-sang-bong-va-c
 image.alt.en: A rough, layered sandstone cliff by the sea
 image.alt.vi: Vách đá cát nhiều lớp sần sùi bên bờ biển
 
-#### bank q2_freeze
-label.en: freeze
-label.vi: đóng băng
-feedback.en: Water can freeze. Sounds cannot.
-feedback.vi: Nước có thể đóng băng. Âm thanh thì không.
-image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter
-image.alt.en: A frozen lake in winter
-image.alt.vi: Mặt hồ đóng băng giữa mùa đông
+#### bank q2_grow
+label.en: grow
+label.vi: lớn lên
+feedback.en: Snow soaks up sound, so echoes do not grow.
+feedback.vi: Tuyết hút bớt âm thanh nên tiếng vọng không lớn lên.
+image.brief: Dùng lại hình `tray_sunflower` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): single sunflower plant growing field soil
+image.alt.en: Sunflowers growing tall in a field
+image.alt.vi: Hướng dương cao mọc trên ruộng
 
 ### q3
 id: 417fbfc4-6bc6-4cd6-8a3d-692080477245
 format: multi_choice
 version: 1
 dok: 2
-prompt.en: Where would a call make a strong echo?
-prompt.vi: Ở đâu một tiếng gọi sẽ vọng lại rõ?
+prompt.en: Where would a wolf's howl make a strong echo?
+prompt.vi: Ở đâu tiếng tru của sói sẽ vọng lại rõ?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_far` ở bài `am-thanh-quanh-ta/to-va-nho-gan-va-xa`. Từ khoá tìm ảnh (EN): howling wolf Blacktail Deer Plateau
 image.alt.en: A tiny wolf howling in a wide, snowy valley
 image.alt.vi: Con sói nhỏ xíu tru giữa thung lũng tuyết rộng
-hint.en: Look for hard rock walls.
-hint.vi: Em tìm những vách đá cứng.
-explanation_correct.en: Yes! The canyon and the cave both have hard rock walls.
-explanation_correct.vi: Đúng rồi! Hẻm núi và hang đều có vách đá cứng.
-explanation_wrong.en: The canyon and the cave. Hard walls bounce sound back.
-explanation_wrong.vi: Đáp án là hẻm núi và hang. Vách cứng hắt âm thanh lại.
-> DOK 2: áp ý một cho nơi mới. **Hai đáp án đúng.** Hai chỗ sai là nơi rộng, không có vách. Hình câu hỏi app ẩn.
+hint.en: Think of where a ball would bounce back.
+hint.vi: Em nghĩ xem quả bóng nảy lại ở đâu.
+explanation_correct.en: Yes! Both have hard rock walls, so sound bounces back.
+explanation_correct.vi: Đúng rồi! Cả hai có vách đá cứng nên âm thanh dội lại.
+explanation_wrong.en: Canyon and cave. Hard walls bounce sound, so they echo.
+explanation_wrong.vi: Đáp án là hẻm núi và hang. Vách cứng hắt âm thanh nên vang tiếng vọng.
+> dựa trên ô Cliffs (fact: hẻm núi sâu vọng lại nhiều lần; vách cứng hắt tiếng) và ô Big caves (ví dụ ba: hang lớn có vách cứng). DOK 2: áp ý một cho nơi mới. **Hai đáp án đúng.** Hai chỗ sai là nơi rộng, không có vách. Hình câu hỏi app ẩn. Câu hỏi đổi "a call" → "a wolf's howl" (rõ chủ thể, không gợi bé gọi hay hét; giữ nghĩa, `version` giữ 1). K12: gợi ý cũ chép "hard rock walls"; nay nhắc quả bóng. K13: có "so".
 
 #### option q3_canyon
 correct: true
@@ -440,12 +452,13 @@ image.brief: Dùng lại hình `explore_wood` ở bài `am-thanh-quanh-ta/am-tha
 image.alt.en: A woodpecker clinging to a branch with lichen
 image.alt.vi: Chim gõ kiến bám trên cành cây có địa y
 answer: q4_rock, q4_forest, q4_snow
-hint.en: Hard rock bounces most. Soft snow soaks up most.
-hint.vi: Đá cứng hắt lại nhiều nhất. Tuyết mềm hút nhiều nhất.
-explanation_correct.en: Yes! Bare rock, then a leafy forest, then soft snow.
-explanation_correct.vi: Đúng rồi! Vách đá trơ, rồi rừng nhiều lá, rồi tuyết mềm.
-explanation_wrong.en: Rock wall first, then the forest, then the snowy forest.
-explanation_wrong.vi: Vách đá trước, rồi khu rừng, rồi rừng tuyết.
+hint.en: Think of a ball hitting hard things and soft things.
+hint.vi: Em nghĩ tới quả bóng đập vào vật cứng và vật mềm.
+explanation_correct.en: Yes! Hard rock bounces most, and snow soaks up most.
+explanation_correct.vi: Đúng rồi! Đá cứng hắt lại nhiều nhất, còn tuyết hút nhiều nhất.
+explanation_wrong.en: Rock bounces most, leaves soak some, snow soaks most.
+explanation_wrong.vi: Đá hắt lại nhiều nhất, lá hút bớt một phần, tuyết hút nhiều nhất.
+> dựa trên ô Cliffs (đá cứng hắt lại), ô Soft places (ví dụ ba: rêu dày và lá cây cũng hút; tuyết như bọt biển). K12: gợi ý cũ nói hai đầu (đá, tuyết) gần như lộ đáp án; nay nhắc so sánh quả bóng. K13: giải thích nói rõ vì sao. `version` giữ 1.
 > DOK 2: áp ý một và ý ba, xếp theo mức. Ba ảnh chụp cùng kiểu (cảnh ngoài trời, chụp ngang). Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Rừng lá có thân cây phản xạ một phần, lá và nền rừng hút một phần, nên tiếng vọng yếu hơn vách đá trơ nhưng mạnh hơn rừng phủ tuyết mới. Nguồn (chưa mở): Encyclopaedia Britannica, "Sound: absorption"; U.S. National Park Service, "Soundscapes". Nếu chuyên gia thấy thứ tự rừng và rừng tuyết chưa chắc, đổi mục giữa thành bãi cỏ thưa.
 
@@ -482,14 +495,15 @@ image.brief: Dùng lại hình `tray_snow` ở bài `anh-sang-bong-va-cau-vong/n
 image.alt.en: A snowy mountain peak shining in the sun
 image.alt.vi: Đỉnh núi tuyết sáng loá dưới nắng
 answer: false
-hint.en: Is fresh snow hard or soft?
-hint.vi: Tuyết mới rơi cứng hay mềm?
-explanation_correct.en: Yes! Soft snow soaks up sound. Echoes get weaker.
-explanation_correct.vi: Đúng rồi! Tuyết mềm hút âm thanh. Tiếng vọng yếu đi.
+hint.en: Think of a sponge.
+hint.vi: Em nghĩ tới miếng bọt biển.
+explanation_correct.en: Yes! Snow is soft, so it soaks up sound.
+explanation_correct.vi: Đúng rồi! Tuyết mềm nên hút bớt âm thanh.
 explanation_wrong.en: It is false. Snow soaks up sound, so echoes fade.
 explanation_wrong.vi: Câu này sai. Tuyết hút âm thanh, nên tiếng vọng mất dần.
 feedback_true.en: The rocks are hard. But what covers them now?
 feedback_true.vi: Đá thì cứng. Nhưng giờ thứ gì phủ lên đá?
+> dựa trên ô Soft places (câu chính; ví dụ hai: như bọt biển; fact: tuyết mới làm rừng rất yên). K13: `explanation_correct` có "so" (cũ chép câu hỏi). `version` giữ 1.
 > DOK 2: áp ý ba vào cảnh mới (núi đá phủ tuyết): bé phải nhận ra tuyết phủ lên đá cứng. Năm từ EN.
 
 ### q6
@@ -517,10 +531,11 @@ hint.en: Whose howl was it in the first place?
 hint.vi: Lúc đầu, tiếng tru ấy là của ai?
 explanation_correct.en: An echo is your own sound bouncing back.
 explanation_correct.vi: Tiếng vọng là âm thanh của chính em dội ngược lại.
-explanation_wrong.en: Na mixed it up. The wolf howled. The cliff only bounced it.
-explanation_wrong.vi: Na nhầm rồi. Sói tru. Vách núi chỉ hắt tiếng tru lại.
-feedback_true.en: Does a cliff shake by itself to make a sound?
-feedback_true.vi: Vách núi có tự rung để tạo ra tiếng không?
+explanation_wrong.en: The wolf howled, so the cliff only bounced it back.
+explanation_wrong.vi: Sói đã tru, nên vách núi chỉ hắt tiếng tru lại.
+feedback_true.en: A cliff cannot shake alone, so it makes no sound.
+feedback_true.vi: Vách núi không tự rung được nên không tự phát ra tiếng.
+> dựa trên ô Your own sound (câu chính: tiếng vọng là âm thanh của chính em dội lại; ví dụ một: vách núi không tự phát ra tiếng; ví dụ hai: nó chỉ gửi trả lại tiếng của em). K13: `explanation_wrong`, `feedback_true` có "so" (nối bài 1: âm thanh bắt đầu từ vật rung). K12: gợi ý "Whose howl was it in the first place?" là một bước suy luận, giữ. `version` giữ 1.
 > DOK 3: bắt lỗi "tiếng vọng là tiếng mới của vách"; `feedback_true` nối bài 1 (mọi âm thanh bắt đầu từ vật rung). Lời Na hai câu, bảy và bốn từ. `explanation_correct` đúng chữ `correction` của `echo_is_new_sound` (cũng là câu ô Học Your own sound).
 
 ## Từ vựng
@@ -595,7 +610,7 @@ image.alt.vi: Cát trượt xuống sườn dốc của cồn cát
   - Chơi capstone, sáu thẻ vuông 1:1 cùng cảnh với `explore_own`: cổ họng sói rung; vòng vàng hoe lan giữa sói và vách; vòng vàng hoe chạm vách; vòng chàm đầu tiên rời vách (còn đậm); vòng chàm nhạt ở nửa đường về; vòng chàm nhạt chạm tai sói (sói đã ngậm miệng).
   - **Không mũi tên, không chữ, không số.** Phân biệt các thẻ bằng vị trí, màu, độ nhạt của vòng cung. Màu tiếng ra và tiếng vọng giống bài 6.
 - **Ảnh mới (sáu, đã chọn 03/12):** ô Học `explore_cliffs` (thung lũng Yosemite, hai vách granit, có cây), `explore_cave` (hang ống dung nham Sentinel có cột nắng, không phải hang đá vôi có nhũ), `explore_soft` (rừng vân sam phủ tuyết mới, Denali); mục `q4_rock` (vách đá trơ hẻm Santa Elena), `q4_snow` (rừng tuyết gần lối vào Denali, ảnh riêng); thẻ `singing_dunes_card`.
-- **Ảnh mượn:** `explore_dolphin`, `explore_bat` (bài 6); `tray_gorge`, `tray_forest_falls`, `q1_rapids`, `explore_recall`, `explore_canyon` (*Thác nước và hẻm núi*); `explore_everything` (*Mặt hồ, gương và ánh sáng phản chiếu*); `explore_freeze` (*Băng tan, nước đóng băng*); `explore_far` (bài 4); `explore_sky` (*Không khí ở quanh ta*); `explore_recall` (*Cây thích nghi với nơi khó*); `explore_wood` (bài 2); `explore_forest` (*Ánh sáng đi theo đường thẳng*); `tray_snow` (*Nguồn sáng trong tự nhiên*); `tray_wolf` (bài 1); `explore_moss` (*Rễ hút nước*).
+- **Ảnh mượn:** `explore_dolphin`, `explore_bat` (bài 6); `tray_gorge`, `tray_forest_falls`, `q1_rapids`, `explore_recall`, `explore_canyon` (*Thác nước và hẻm núi*); `explore_everything` (*Mặt hồ, gương và ánh sáng phản chiếu*); `tray_sunflower` (*Rễ hút nước*, **mới SK-159**, lựa chọn `q2_grow`; thay `explore_freeze` của *Băng tan, nước đóng băng*, nay không mượn nữa); `explore_far` (bài 4); `explore_sky` (*Không khí ở quanh ta*); `explore_recall` (*Cây thích nghi với nơi khó*); `explore_wood` (bài 2); `explore_forest` (*Ánh sáng đi theo đường thẳng*); `tray_snow` (*Nguồn sáng trong tự nhiên*); `tray_wolf` (bài 1); `explore_moss` (*Rễ hút nước*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_cliffs` ba (ô Học, hình câu q1, từ wall); `explore_soft` hai (ô Học, thẻ từ q2; mục q4 có ảnh riêng); `explore_cave` hai (ô Học, lựa chọn q3); `explore_own` hai (ô Học, từ fade); `tray_wolf` (bài 1) hai (hình câu q6, từ howl).
 - **Đúng khoa học và an toàn:** không người trong hang, không người leo vách, không ai đang hét; cồn cát không xe, không người trượt cát.
 - **Màu:** Học: Vách núi `nau_dat`, Tiếng của chính mình `cham`, Hang lớn `gi_dong`, Nơi mềm xốp `do_son`.

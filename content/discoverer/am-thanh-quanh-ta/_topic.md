@@ -76,7 +76,7 @@ statement.vi: Tiếng cao lúc nào cũng là tiếng to.
 correction.en: High or low is different from loud or quiet.
 correction.vi: Cao hay thấp khác với to hay nhỏ.
 > [CẦN KIỂM] Trẻ lẫn cao độ với độ to ("tiếng cao" = "tiếng to", "vặn nhỏ" = "hạ giọng") (ghi nhận trong tài liệu dạy âm thanh tiểu học, ví dụ Institute of Physics, "Supporting physics teaching: sound"; chưa tra lại). Nguồn khoa học: BBC Bitesize KS2 "Pitch and volume".
-note: Bài năm (*Âm cao và âm thấp*): ý chính hai; câu q6 gắn key, **Na nói đúng** ("That bird is far away. Its song is high but quiet.", đáp án Đúng). Bài sáu câu w1 hỏi lại (Sai, không gắn key). Nháp AI 03/12/2026.
+note: Bài năm (*Âm cao và âm thấp*): ô Học "High is not loud" (sấm to mà trầm, muỗi nhỏ mà cao; SK-159, K10); câu q6 gắn key, **Na nói đúng** ("That bird is far away. Its song is high but quiet.", đáp án Đúng). Bài sáu câu w1 hỏi lại (Sai, không gắn key). Nháp AI 03/12/2026.
 
 ### bats_are_blind
 id: 82670320-7fcc-48bb-9579-778d3982827d
@@ -85,7 +85,7 @@ statement.vi: Dơi bị mù.
 correction.en: Bats can see. Echoes help them hunt in the dark.
 correction.vi: Dơi nhìn thấy được. Tiếng vọng giúp dơi săn mồi trong bóng tối.
 > [CẦN KIỂM] Thành ngữ tiếng Anh "blind as a bat" làm quan niệm này rất phổ biến. Nguồn khoa học: Bat Conservation International, "Bat myths"; U.S. Fish and Wildlife Service, "Bat myths and facts".
-note: Bài sáu (*Dơi và cá heo "nhìn" bằng âm thanh*): ý chính một; câu q6 gắn key (Na chưa đúng: "Bats hunt with sound. So bats must be blind."), hình câu là dơi ăn quả mắt to. Nháp AI 03/12/2026.
+note: Bài sáu (*Dơi và cá heo "nhìn" bằng âm thanh*): ý chính một; ô Bats ví dụ một nói dơi nhìn thấy được (SK-159, K10); câu q6 gắn key (Na chưa đúng: "Bats hunt with sound. So bats must be blind."), hình câu là dơi ăn quả mắt to. Nháp AI 03/12/2026.
 
 ### echo_is_new_sound
 id: f0713080-323e-4594-905e-233e101d8a98
@@ -139,7 +139,7 @@ play: sort_into_groups
 q5: true_false
 q6: true_false
 tier: 3
-> Chơi: hai giỏ "High sound" · "Low sound"; sáu thẻ ảnh (chuột nhắt, chim non, dế · ễnh ương, cá sấu Mỹ, sư tử gầm). Bậc 3: không gợi ý cỡ trong giỏ, bé áp quy luật "con nhỏ thường kêu cao" cho con vật mới và phải tách to/nhỏ khỏi cao/thấp (sư tử to tiếng mà trầm, dế nhỏ tiếng mà cao).
+> Chơi: hai giỏ "High sound" · "Low sound"; sáu thẻ ảnh (chuột nhắt, chim non, dế · ễnh ương, cá sấu Mỹ, sư tử gầm). Bậc 3: không gợi ý cỡ trong giỏ, bé áp quy luật "con nhỏ thường kêu cao" cho con vật mới và phải tách to/nhỏ khỏi cao/thấp (sư tử to tiếng mà trầm, dế nhỏ tiếng mà cao). SK-159: ô Học "High is not loud" nêu ý tách bằng sấm và muỗi (không dùng sư tử, dế), nên hai thẻ khó vẫn là chuyển giao sang con vật mới. Ô Học: High and low · High is not loud · Fast and slow · Small and big (ô ghép ý chính vẫn [1, 3, 4]). Câu trục: "Why does a mouse squeak high, but a bullfrog croak low?"
 
 ### 06-doi-va-ca-heo-nhin-bang-am-thanh
 thinking_tool: feedback_loop
@@ -147,7 +147,7 @@ play: arrange_board/cycle
 q5: true_false
 q6: true_false
 tier: 3
-> Chơi: vòng săn mồi của dơi bốn ô, ô mốc "The bat clicks"; bốn nhãn mũi tên "flies out" · "bounces back" · "reaches its ears" · "clicks again" (bậc 3). Nền giấy cắt 5:6 (đêm, bìa rừng, cửa hang); bốn thẻ giấy cắt cùng con dơi và bướm đêm.
+> Chơi: vòng săn mồi của dơi bốn ô, ô mốc "The bat clicks"; bốn nhãn mũi tên "flies out" · "bounces back" · "reaches its ears" · "clicks again" (bậc 3). Nền giấy cắt 5:6 (đêm, bìa rừng, cửa hang); bốn thẻ giấy cắt cùng con dơi và bướm đêm. SK-159: rút nhãn VI hai thẻ ("Dơi kêu lách cách", "Tiếng chạm bướm đêm"). Câu trục: "How does a bat know where a moth is in the dark?" (ô cuối Near or far trả lời).
 
 ### 07-tieng-vong-trong-hang-va-trong-nui
 thinking_tool: causal_chain
@@ -156,7 +156,7 @@ q5: true_false
 q6: true_false
 tier: 4
 capstone: true
-> Chơi (capstone, bậc 4): chuỗi lớn sáu ô từ cổ họng sói tới tai sói, ô mốc đầu "The wolf's throat shakes", năm thẻ bé đặt, không nhãn mũi tên: tiếng tru đi qua không khí → chạm vách núi → dội lại → đi về, nhỏ dần → sói nghe tiếng vọng. Mỗi thẻ là ý của một bài trước (rung động bài 1, đi qua không khí và tới tai bài 2, nhỏ dần khi xa bài 4, dội lại bài 6 và 7). Kế chuỗi bốn ô của bài 2, nay dài hơn và có đoạn quay về.
+> Chơi (capstone, bậc 4): chuỗi lớn sáu ô từ cổ họng sói tới tai sói, ô mốc đầu "A wolf's throat shakes" (SK-159: rút nhãn EN thẻ, không đổi ý), năm thẻ bé đặt, không nhãn mũi tên: tiếng tru đi qua không khí → chạm vách núi → dội lại → đi về, nhỏ dần ("It goes back, quieter") → sói nghe lại chính mình ("The wolf hears itself"). Mỗi thẻ là ý của một bài trước (rung động bài 1, đi qua không khí và tới tai bài 2, nhỏ dần khi xa bài 4, dội lại bài 6 và 7). Kế chuỗi bốn ô của bài 2, nay dài hơn và có đoạn quay về.
 
 ## Ghi chú
 
@@ -164,17 +164,12 @@ capstone: true
 > Mọi dòng `id:` để trống. Thứ tự chạy `ids`: file này trước, rồi bài 1 tới bài 7 đúng thứ tự (Khởi động bài sau trỏ bài trước).
 > Trong mục Ghi chú, số bài viết bằng chữ số cho dễ tra (máy không đọc mục này). Mọi chữ trẻ đọc hay nghe vẫn viết số bằng chữ.
 
-### Tiến độ (03/12)
+### Viết lại theo rubric K1–K16 (SK-159, 10/12)
 
-| Bài | File | Trạng thái |
-| --- | --- | --- |
-| 1 | `01-am-thanh-sinh-ra-tu-rung-dong.md` | soạn xong, chờ `ids`, `validate` (Chơi giỏ) |
-| 2 | `02-am-thanh-di-toi-tai.md` | soạn xong, chờ `ids`, `validate` (Chơi `row` bốn ô) |
-| 3 | `03-am-thanh-duoi-nuoc.md` | soạn xong, chờ `ids`, `validate` (Chơi giỏ) |
-| 4 | `04-to-va-nho-gan-va-xa.md` | soạn xong, chờ `ids`, `validate` (Chơi `axis`) |
-| 5 | `05-am-cao-va-am-thap.md` | soạn xong, chờ `ids`, `validate` (Chơi giỏ) |
-| 6 | `06-doi-va-ca-heo-nhin-bang-am-thanh.md` | soạn xong, chờ `ids`, `validate` (Chơi `cycle` có nhãn mũi tên) |
-| 7 | `07-tieng-vong-trong-hang-va-trong-nui.md` | soạn xong, chờ `ids`, `validate` (Chơi `row` sáu ô, capstone) |
+- Bài 01–04 (content-editor O) và phần chung của file này viết lại 10/12; bài 05–07 do content-editor P. Bản vẫn là **nháp do AI soạn**, chờ tester.
+- Bản cũ có bảng "Tiến độ (03/12)" (bảy bài "chờ `ids`, `validate`"); đã xoá vì lỗi thời (bảy bài đã qua `ids` và `validate`).
+- Mỗi bài có `> Câu hỏi trục:` ngay dưới `## Học` và dòng tự chấm `> K1–K16 (SK-159, …)` dưới `## Ý chính`; mỗi câu Khởi động và Quiz có dòng `> Dựa trên ô …`.
+- K14 máy ≤ 3 mỗi bài (trần Discoverer). Bài 01 từ 6 xuống 3: từ vựng `croak` thay bằng `shake`; bỏ `howl`, `click` khỏi chữ bài 01.
 
 ### Nguồn
 
@@ -194,7 +189,7 @@ capstone: true
 | 2 Âm thanh đi tới tai | `how-vibrations-travel`, `vibrations-and-solid-materials` | có | Đi qua không khí và vật rắn (đất, gỗ); tai đón rung động (mức biết, không cấu tạo tai trong) |
 | 3 Âm thanh dưới nước: cá voi gọi nhau | (không) | mở rộng | Âm thanh đi trong nước; cá voi, cá, tôm, hải cẩu |
 | 4 To và nhỏ, gần và xa: tiếng sấm | `louder-and-quieter-sounds`, `measuring-the-volume-of-sounds`, `distance-from-sounds-plan`, `-do-and-review` | có | Rung mạnh thì to; xa thì nhỏ; chớp trước sấm sau, đếm giây. Không máy đo, không đề-xi-ben |
-| 5 Âm cao và âm thấp: tiếng chim, tiếng ếch | `higher-and-lower-sounds`, `changing-the-pitch-of-sounds` | có | Rung nhanh thì cao; con nhỏ thường kêu cao. Không đổi cao độ bằng ống hút, dây đàn |
+| 5 Âm cao và âm thấp: tiếng chim, tiếng ếch | `higher-and-lower-sounds`, `changing-the-pitch-of-sounds` | có | Rung nhanh thì cao; con nhỏ thường kêu cao. Không đổi độ cao của tiếng bằng ống hút, dây đàn |
 | 6 Dơi và cá heo "nhìn" bằng âm thanh | (không) | mở rộng | Tiếng vọng để tìm mồi; vọng nhanh là gần |
 | 7 Tiếng vọng trong hang và trong núi | (không) | mở rộng | Bài ôn cuối, capstone |
 
@@ -207,7 +202,7 @@ capstone: true
 | A. Mức trừu tượng | 2 | Rung động thấy được (cánh ong, túi kêu ếch, sóng); "âm thanh đi qua không khí" không thấy được nhưng có bằng chứng (nghe qua đất, nước, tiếng vọng). Không sóng dọc, không tần số. |
 | B. Kiến thức nền | 2 | *Nước đổi dạng* (thể rắn, lỏng, khí; không khí ở quanh ta), #12 *Ánh sáng, bóng và cầu vồng* (ánh sáng đi thẳng, hắt lại, phản chiếu), *Đại dương* (cá voi), *Sông, hồ* (hẻm núi, ếch). Mỗi chỗ nối một câu ở Khởi động hay ô Học. |
 | C. Misconception | 3 | Nhiều quan niệm bền: âm thanh chỉ đi qua không khí, biển im lặng, sấm xảy ra sau chớp, cao lẫn với to, dơi mù, tiếng vọng là tiếng mới. |
-| D. Tải từ vựng EN | 2 | Ba từ `core` mỗi bài; từ trừu tượng (vibration, pitch, echo) mỗi bài một từ, có hình. |
+| D. Tải từ vựng EN | 2 | Ba từ `core` mỗi bài (bài 01: vibration, buzz, shake) và một từ `extra`; từ trừu tượng (vibration, pitch, echo) mỗi bài một từ, có hình. K14 máy ≤ 3 mỗi bài (SK-159). |
 | E. Kỹ năng khoa học | 2 | So sánh, phân loại, xếp thứ tự; bài 4 nối "khoảng cách" với "độ to" và đếm giây (đo đơn giản, không dụng cụ). |
 
 - `prerequisites: [nuoc-doi-dang, anh-sang-bong-va-cau-vong]`: thể rắn, lỏng, khí và không khí (bài 1, 2); ánh sáng đi thẳng, hắt lại (bài 1, 4, 6). #12 không bắt buộc về nội dung nhưng là chủ đề liền trước cùng mạch `energy_forces`.
@@ -218,7 +213,7 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 
 | Bài · file | Tên EN · VI | Ý chính (rút gọn) | Key câu q6 · Na | Từ `core` · `extra` | Thẻ thưởng |
 | --- | --- | --- | --- | --- | --- |
-| 1 · `01-am-thanh-sinh-ra-tu-rung-dong.md` | Sounds come from vibrations · Âm thanh sinh ra từ rung động | Con vật rung cánh hay cổ họng để kêu · mọi âm thanh bắt đầu từ vật rung · hết rung thì hết tiếng | `sound_without_vibration` · chưa đúng | vibration, buzz, croak · throat | `cicada_card` |
+| 1 · `01-am-thanh-sinh-ra-tu-rung-dong.md` | Sounds come from vibrations · Âm thanh sinh ra từ rung động | Con vật rung một bộ phận cơ thể (cánh, cổ họng) để kêu · mọi âm thanh bắt đầu từ vật rung · hết rung thì âm thanh im lặng | `sound_without_vibration` · chưa đúng | vibration, buzz, shake · throat | `cicada_card` |
 | 2 · `02-am-thanh-di-toi-tai.md` | Sound travels to our ears · Âm thanh đi tới tai | Rung động đi qua không khí tới tai · âm thanh đi qua vật rắn (đất, gỗ) · tai đón rung động, tai to đón nhiều | `sound_only_in_air` · **đúng** | travel, solid, rumble · woodpecker | `golden_mole_card` |
 | 3 · `03-am-thanh-duoi-nuoc.md` | Sounds under water · Âm thanh dưới nước: cá voi gọi nhau | Cá voi hát, gọi nhau · cá, tôm, hải cẩu cũng kêu dưới nước · âm thanh đi trong nước xa hơn trong không khí | `sea_is_silent` · chưa đúng | underwater, song, call · beluga | `snapping_shrimp_card` |
 | 4 · `04-to-va-nho-gan-va-xa.md` | Loud and quiet, near and far · To và nhỏ, gần và xa: tiếng sấm | Rung mạnh thì to · đi xa thì nhỏ dần · thấy chớp trước, nghe sấm sau | `thunder_comes_later` · chưa đúng | loud, quiet, thunder · distance | `howler_monkey_card` |
@@ -249,7 +244,8 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | Khái niệm | EN | VI | Ghi chú |
 | --- | --- | --- | --- |
 | âm thanh | sound | âm thanh; tiếng | |
-| rung động · rung | vibration · shake, vibrate | rung động · rung | Từ `core` bài 1. "shake" cho câu dễ, "vibrate" khi cần chính xác |
+| rung động · rung | vibration · shake, vibrate | rung động · rung | Từ `core` bài 1: vibration, shake (SK-159 thay `croak`). "shake" cho câu dễ, "vibrate" khi cần chính xác. Từ `extra`: throat (cổ họng) |
+| kêu (tiếng con vật) | call; croak, howl | kêu; gọi; tru | SK-159: bài 01 chỉ dùng "call" ("calls", "calling"); `howl` là từ vựng bài 07, `click` bài 06: không dùng ở bài 01 (máy tính K14 sớm) |
 | truyền đi | travel | đi; đi qua | Từ `core` bài 2. Không "truyền âm", "lan truyền" trong chữ bé nghe |
 | vật rắn | solid | vật rắn | Từ `core` bài 2, cùng nghĩa *Thể rắn, lỏng và khí* |
 | gầm trầm (voi) | rumble | tiếng gầm trầm; gầm gừ | Từ `core` bài 2 |
@@ -257,8 +253,8 @@ Tên EN · VI khớp từng chữ danh mục. `stage`: bài 1 `opener`, bài 2�
 | tiếng hát · tiếng gọi (cá voi) | song · call | bài hát; tiếng hát · tiếng gọi | Từ `core` bài 3 |
 | to · nhỏ (độ to) | loud · quiet | to · nhỏ | Từ `core` bài 4. Không "âm lượng" trong chữ bé nghe |
 | tiếng sấm · tia chớp, tia sét | thunder · lightning, flash | tiếng sấm · tia chớp; tia sét | `thunder` `core` bài 4 |
-| cao · thấp (cao độ) | high · low | cao · thấp; trầm | Từ `core` bài 5 |
-| cao độ | pitch | cao độ | Từ `core` bài 5 |
+| cao · thấp | high · low | cao · thấp; trầm | Từ `core` bài 5 |
+| độ cao của tiếng | pitch | độ cao của tiếng | Từ `core` bài 5. SK-159: thay "cao độ" (thuật ngữ nhạc, khó cho bé). `[CẦN KIỂM]` tên VI chờ người duyệt chuyên môn |
 | tiếng vọng | echo | tiếng vọng | Từ `core` bài 6. Không "tiếng vang" (dễ lẫn với "vang to") |
 | tiếng lách cách (dơi, cá heo) | click | tiếng lách cách | Từ `core` bài 6 |
 | đục (nước) | murky | đục; đục ngầu | Từ `core` bài 6 |
@@ -328,22 +324,23 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 
 | Bài | w1 | w2 | w3 |
 | --- | --- | --- | --- |
-| 1 (85) | `anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau` (hôm trước), TF "Sunlight is a mix of many colours." · Đúng | `anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang` (sáu bài), SC "Which one shows the path light takes?" · cột nắng vào hang | `nuoc-doi-dang/khong-khi-o-quanh-ta` (ba mươi bài, rất xa), TF "Air is all around us, but we cannot see it." · Đúng |
+| 1 (85) | `anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau` (hôm trước), TF "Sunlight hides a mix of colours." · Đúng | `anh-sang-bong-va-cau-vong/anh-sang-di-theo-duong-thang` (sáu bài), SC "Which one shows the path light takes?" · cột nắng vào hang | `nuoc-doi-dang/khong-khi-o-quanh-ta` (ba mươi bài, rất xa), TF "Air is all around us, but we cannot see it." · Đúng |
 | 2 (86) | bài 1 (hôm trước), TF "Every sound starts with something shaking." · Đúng | `nuoc-doi-dang/the-ran-long-va-khi` (ba mươi hai bài, rất xa), SC "Which one is a gas?" · bọt khí | — |
 | 3 (87) | bài 2 (hôm trước), TF "Sound can travel through the ground." · Đúng | `dai-duong/ca-voi-va-rua-bien-di-xa` (ba mươi sáu bài, rất xa), SC "Why do mother sea turtles come to the beach?" · đẻ trứng trong cát | — |
 | 4 (88) | bài 3 (hôm trước), TF "Sound travels well in water." · Đúng | `anh-sang-bong-va-cau-vong/nguon-sang-trong-tu-nhien` (mười bài), SC "Which one only bounces light?" · núi tuyết | — |
 | 5 (89) | bài 4 (hôm trước), TF "Sounds get louder as they travel farther away." · Sai | `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho` (hai mươi hai bài, rất xa), SC "Which picture shows baby frogs?" · nòng nọc | — |
 | 6 (90) | bài 5 (hôm trước), TF "Slow vibrations make high sounds." · Sai | `anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu` (bảy bài), SC "Which one shows a clear reflection?" · diệc trên ao lặng | — |
-| 7 (91) | bài 6 (hôm trước), TF "Dolphins use echoes to find fish." · Đúng | `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui` (hai mươi chín bài, rất xa), SC "Which picture shows a deep gorge?" · hẻm núi hẹp | — |
+| 7 (91) | bài 6 (hôm trước), TF "Dolphins use echoes to find fish." · Đúng | `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui` (hai mươi chín bài, rất xa), SC "Which picture shows a deep canyon?" · hẻm núi sâu | — |
 
 - Bài 1 ba câu (đủ ba mốc, ôn #12 như ticket gợi ý); bài 2–7 hai câu, hai format. Mọi câu trỏ bài Discoverer.
+- SK-159 (10/12, O): soát bốn câu trỏ #12 với câu chính hiện tại của #12 (`08:130` "Sunlight looks white, but it is a mix of colours." (N đổi 10/12 thành "…but it hides a mix of colours."), `03:133` "Sunbeams look straight. Light travels in straight lines.", `02:217` "Many bright things only bounce light, like water and snow.", `07:149` "Smooth, still water reflects a clear picture, like a mirror."): ba câu 01 w1, 01 w2, 04 w2 còn đúng; 01 w1 đổi chữ theo N ("Sunlight hides a mix of colours."), ba câu giữ `version`. Câu 06 w2 do P. Nếu M, N đổi câu chính thì báo ở Thảo luận SK-158 và SK-159; O, P soát lại ở vòng 2.
 - Bài 4 w2 cách mười bài (mép trên mốc "khoảng một tuần"). Bài 6 w2 cùng chữ câu q1 của bài gốc nhưng khác lựa chọn (câu ôn).
 
 ### Đáp án Đúng/Sai
 
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
-| 1 | w1 "Sunlight is a mix of many colours." | Đúng |
+| 1 | w1 "Sunlight hides a mix of colours." (SK-159: trước "…is a mix of many colours.") | Đúng |
 | 1 | w3 "Air is all around us, but we cannot see it." | Đúng |
 | 1 | q5 "Crashing waves make the air vibrate." | Đúng |
 | 1 | q6 `sound_without_vibration` "This cricket sits still. So nothing shakes when it chirps." | Sai |
@@ -379,7 +376,7 @@ Mốc theo `rules.json` (`discoverer.warmup`): "hôm trước" là bài liền t
 | 4 | q3 "Which of these make loud sounds?" (thác nước khổng lồ, sóng đập vào đá; sai: bướm, tuyết rơi) | hai |
 | 5 | q3 "Which wings beat fast enough to whine high?" (muỗi; sai: bướm, cú, đại bàng) | một |
 | 6 | q3 "Which animals click to find their way?" (cá heo, cá voi trắng, chim yến hang; sai: cú) | ba |
-| 7 | q3 "Where would a call make a strong echo?" (hẻm núi sâu, hang lớn; sai: cánh đồng phẳng, sa mạc trống) | hai |
+| 7 | q3 "Where would a wolf's howl make a strong echo?" (hẻm núi sâu, hang lớn; sai: cánh đồng phẳng, sa mạc trống) | hai |
 
 - Phân bổ: một đáp án hai câu, hai đáp án ba câu, ba đáp án hai câu; không số nào quá một nửa (`multi_choice_correct_spread`).
 - Bài 1 và bài 5 cùng bốn ảnh bướm, cú, đại bàng (bài 5 thay ong nghệ bằng muỗi): hai bài cách nhau, mỗi bài một lượt; câu hỏi khác ý (có nghe được không · cao hay không).
@@ -390,7 +387,7 @@ Key `nature_sounds`, tên "Nature sounds cards" · "Thẻ âm thanh thiên nhiê
 
 | Bài | Key · tên EN · VI | `rarity` | `tag` EN · VI | Em có biết? EN · VI |
 | --- | --- | --- | --- | --- |
-| 1 | `cicada_card` Cicada · Ve sầu | common | A drum on its body · Chiếc trống trên thân | A cicada sings by clicking tiny drums on its sides. · Ve sầu kêu bằng cách làm rung những mặt trống nhỏ hai bên thân. |
+| 1 | `cicada_card` Cicada · Ve sầu | common | A drum on its body · Chiếc trống trên thân | A cicada sings by shaking tiny drums on its sides. · Ve sầu kêu bằng cách làm rung những mặt trống nhỏ hai bên thân. |
 | 2 | `golden_mole_card` Golden mole · Chuột chũi vàng | common | Listens through the sand · Nghe qua lớp cát | It feels sand shake to find termites in the dark. · Nó cảm nhận cát rung để tìm mối trong bóng tối. |
 | 3 | `snapping_shrimp_card` Snapping shrimp · Tôm gõ mõ | common | A claw that pops · Chiếc càng nổ lách tách | Its claw snaps so fast it makes a loud pop. · Càng của nó khép nhanh đến mức tạo ra tiếng nổ to. |
 | 4 | `howler_monkey_card` Howler monkey · Khỉ rú | common | A very loud voice · Giọng cực to | Its howls can carry far across the rainforest. · Tiếng rú của nó vang rất xa khắp rừng mưa. |
@@ -403,7 +400,5 @@ Key `nature_sounds`, tên "Nature sounds cards" · "Thẻ âm thanh thiên nhiê
 
 ### Còn mở
 
-1. *(dev)* Chạy `ids` (file này trước, rồi bài 1 tới 7), gắn `topic_id` và bảy `lesson_id` vào `content/syllabus.json` key `introduction-to-sound`, rồi `validate --min-app-version 0.3.0 --topic-summary`. Bảy bài chưa qua máy lần nào.
-2. *(ios-dev)* Bộ thẻ mới `nature_sounds`: khoá `collectible.set.nature_sounds`, EN "Nature sounds cards", VI "Thẻ âm thanh thiên nhiên".
-3. *(chuyên môn, Duy)* `[CẦN KIỂM]` của cả chủ đề; nguồn `fact` chưa mở (tester mở). Chỗ cần xem kỹ: thứ tự tiếng vọng vách đá > rừng lá > rừng tuyết (bài 7 câu q4); "con nhỏ thường kêu cao" (bài 5, xu hướng có ngoại lệ); voi con kêu cao hơn voi mẹ (bài 5 câu q5); số lần đập cánh của muỗi, ong (bài 1, 5); tên thác Victoria "khói biết gầm" (bài 4); khoảng ba mươi nơi có cồn cát hát (chỉ ở ghi chú).
-4. *(designer)* Ảnh khó tìm hợp giấy phép: thác Victoria, ếch peeper đang kêu, voi mẹ và voi con, dơi đang bay ban đêm, cá heo sông Amazon, chim yến trong hang, chim dầu, cồn cát đang chảy, khỉ rú đang rú, ếch coquí. Xem từng bài và mục Thảo luận của SK-097.
+1. *(chuyên môn, Duy)* `[CẦN KIỂM]` của cả chủ đề; nguồn `fact` chưa mở (tester mở). Chỗ cần xem kỹ: thứ tự tiếng vọng vách đá > rừng lá > rừng tuyết (bài 7 câu q4); "con nhỏ thường kêu cao" (bài 5, xu hướng có ngoại lệ); voi con kêu cao hơn voi mẹ (bài 5 câu q5); số lần đập cánh của muỗi, ong (bài 1, 5); tên thác Victoria "khói biết gầm" (bài 4); khoảng ba mươi nơi có cồn cát hát (chỉ ở ghi chú). **So sánh mới SK-159 (O):** rung động như khối thạch lắc (bài 1); rung động lan ra như vòng sóng trên mặt ao (bài 2, nhắc lại ở bài 4); tai hứng âm thanh như cái bát (bài 2); ánh sáng và âm thanh như cuộc chạy đua (bài 4); cú đập cánh chậm nên bay êm (bài 1 q3, chữ bé chỉ nói "đập chậm").
+2. *(designer)* Ảnh khó tìm hợp giấy phép: thác Victoria, ếch peeper đang kêu, voi mẹ và voi con, dơi đang bay ban đêm, cá heo sông Amazon, chim yến trong hang, chim dầu, cồn cát đang chảy, khỉ rú đang rú, ếch coquí. Xem từng bài và mục Thảo luận của SK-097.

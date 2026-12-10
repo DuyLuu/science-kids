@@ -33,12 +33,13 @@ vi: Em giải thích được âm thanh đi tới tai em thế nào.
 3.vi: Tai đón lấy rung động. Tai to đón được nhiều âm thanh hơn.
 > Từ đường đi quen (qua không khí) tới đường đi lạ (qua vật rắn), rồi tới chỗ âm thanh tới (tai). Tám; chín; bốn và năm từ.
 > [CẦN KIỂM] Âm thanh truyền qua chất khí, lỏng, rắn; không truyền qua chân không. Vành tai to hứng được nhiều năng lượng âm hơn (ví dụ cáo sa mạc, thỏ rừng). Nguồn (chưa mở): BBC Bitesize KS2 "How does sound travel?"; Institute of Physics, "Sound needs a medium".
+> K1–K16 (SK-159, 10/12): bậc **sửa tại chỗ** (trước trượt K4 "rung lan ra" và "tai đón" chưa so sánh, K5 chưa có câu trục, K10 feedback hải cẩu, rùa nói "vành tai" mà ô Học chỉ có "outer ears", K13 q1–q3 giải thích không có lý do; 4 thẻ Chơi `arrange_label_long`; "tiếng vang" 02:171; `q2_cloud` trỏ chết) → sau 0/16 (tự soát, chưa chạy máy). K14 = 2 (rumble, woodpecker; máy HEAD = 2; `travel`, `solid` đã gặp). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8; ≤ 3 ví dụ mỗi ô. Ví dụ: vượn (châu Á), voi (châu Phi), gõ kiến, cáo sa mạc (Bắc Phi), nhện, rắn.
 
 ## Khởi động
 
 > Hai câu, DOK một, hai format. Bài này là bài thứ tám mươi sáu của Discoverer.
-> - w1 ôn bài 1 (hôm trước): âm thanh bắt đầu từ vật rung.
-> - w2 ôn *Thể rắn, lỏng và khí* (ba mươi hai bài trước, rất xa): không khí là chất khí. Mở đường cho ý chính một, hai.
+> - w1 ôn bài 1 (hôm trước): âm thanh bắt đầu từ vật rung. Dựa trên bài 1 ô Vibration ("Every sound starts with something shaking.").
+> - w2 ôn *Thể rắn, lỏng và khí* (ba mươi hai bài trước, rất xa): không khí là chất khí. Mở đường cho ý chính một, hai. Dựa trên `nuoc-doi-dang/the-ran-long-va-khi` ô Gases ("A gas spreads out to fill any space." và "a bubble holds air, and air is a gas").
 
 ### w1
 id: e8e2c7d9-6764-4bf1-a8a1-f005e10b2cff
@@ -74,8 +75,8 @@ prompt.vi: Thứ nào là chất khí?
 image.brief: Dùng lại hình `explore_around` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): mountain stream boulders blue sky
 image.alt.en: Big rocks by a mountain stream
 image.alt.vi: Những tảng đá lớn bên dòng suối trên núi
-hint.en: A gas spreads out to fill any space.
-hint.vi: Chất khí lan ra đầy mọi chỗ trống.
+hint.en: Think of what fills a balloon.
+hint.vi: Em nghĩ tới thứ làm phồng quả bóng bay.
 explanation_correct.en: Yes! Bubbles are air, and air is a gas.
 explanation_correct.vi: Đúng rồi! Bọt khí là không khí, mà không khí là chất khí.
 explanation_wrong.en: The answer is air bubbles. Air is a gas.
@@ -112,7 +113,9 @@ image.alt.vi: Con suối nhỏ chảy qua đá
 
 ## Học
 
-> Bốn ô: qua không khí (ý một), qua mặt đất (ý hai), qua gỗ (ví dụ thêm), tai đón âm thanh (ý ba).
+> Câu hỏi trục: How does a sound reach your ears? · Âm thanh tới tai em bằng cách nào?
+
+> Bốn ô: qua không khí (ý một), qua mặt đất (ý hai), qua gỗ (ví dụ thêm), tai đón âm thanh (ý ba). Ô cuối trả lời câu trục (tai đón rung động là chặng cuối). Câu hỏi dẫn ở ví dụ một ô Through the air.
 > Ghép ý chính với ô: ý một ghép ô Through the air; ý hai ghép ô Through the ground; ý ba ghép ô Catching sound (đều nguyên câu). Nhờ dev chạy `validate --key-points`.
 
 ### explore
@@ -135,12 +138,13 @@ fact.vi: Ngoài vũ trụ không có không khí, nên ở đó im lặng.
 image.brief: [ảnh] Một con vượn (gibbon) đang đu trên cành cao giữa rừng, miệng ngậm, chụp từ dưới lên; không người, không chuồng, không dây, không chữ. Hình câu q1 (app ẩn) và từ `travel` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): gibbon swinging in rainforest canopy
 image.alt.en: A gibbon swinging high in the rainforest
 image.alt.vi: Con vượn đu cành trên cao giữa rừng mưa
-examples.1.en: a gibbon's song fills the forest air
-examples.1.vi: tiếng hót của vượn vang khắp không khí trong rừng
-examples.2.en: the shaking spreads out in every direction
-examples.2.vi: rung động lan ra mọi phía
+examples.1.en: how does a gibbon's song reach you?
+examples.1.vi: tiếng hót của vượn tới tai em bằng cách nào?
+examples.2.en: the shaking spreads like ripples on a pond
+examples.2.vi: rung động lan ra như vòng sóng trên mặt ao
 examples.3.en: then it reaches the ears of other gibbons
 examples.3.vi: rồi tới tai những con vượn khác
+> [CẦN KIỂM] So sánh mới (SK-159): rung động trong không khí lan ra như vòng sóng trên mặt ao, vì từ chỗ vật rung, rung động truyền dần sang chỗ kế bên theo mọi hướng. Chỗ khác: sóng nước nhấp nhô lên xuống mặt nước, còn không khí rung tới lui theo hướng đi; câu cho bé chỉ nói "lan ra". Nguồn (chưa mở): BBC Bitesize KS2 "How does sound travel?"; Institute of Physics, "Sound and vibration".
 
 #### group explore_ground
 label.en: Through the ground
@@ -167,9 +171,9 @@ label.vi: Gõ trên gỗ
 color: vang_hoe
 sentence.en: A woodpecker drums on a tree. The trunk carries the sound.
 sentence.vi: Chim gõ kiến gõ vào thân cây. Thân cây mang âm thanh đi.
-fact.en: Woodpeckers often drum on hollow trees, which sound louder.
-fact.vi: Chim gõ kiến hay gõ vào cây rỗng, vì tiếng vang to hơn.
-> [CẦN KIỂM] Gõ kiến chọn chỗ gỗ khô, rỗng để tiếng gõ báo lãnh thổ vang xa. Nguồn (chưa mở): Cornell Lab of Ornithology, "Why do woodpeckers drum?", https://www.allaboutbirds.org/; Audubon, "Woodpecker drumming".
+fact.en: Hollow trees carry the drumming even better.
+fact.vi: Cây rỗng mang tiếng gõ đi còn tốt hơn.
+> [CẦN KIỂM] SK-159 vòng 2: fact đổi để minh hoạ "thân cây mang âm thanh" (không nói to nhỏ, bài 04 mới dạy); thân rỗng dội tiếng gõ vang xa hơn thân đặc. Gõ kiến chọn chỗ gỗ khô, rỗng để tiếng gõ báo lãnh thổ vang xa. Nguồn (chưa mở): Cornell Lab of Ornithology, "Why do woodpeckers drum?", https://www.allaboutbirds.org/; Audubon, "Woodpecker drumming".
 image.brief: [ảnh] Một con gõ kiến bám dọc cành cây có địa y, chụp nghiêng (mỏ chưa chạm vỏ); không người, không chữ khắc trên cây. Hình câu q6 và từ `woodpecker` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): woodpecker clinging to branch lichen
 image.alt.en: A woodpecker clinging to a branch with lichen
 image.alt.vi: Chim gõ kiến bám trên cành cây có địa y
@@ -194,10 +198,11 @@ image.alt.en: A desert fox with very big ears
 image.alt.vi: Con cáo sa mạc có đôi tai rất to
 examples.1.en: a fox turns its ears toward a sound
 examples.1.vi: cáo xoay tai về phía có tiếng động
-examples.2.en: rabbits and deer turn their ears, too
-examples.2.vi: thỏ và hươu cũng xoay tai được
+examples.2.en: an ear scoops up sound, like a bowl
+examples.2.vi: tai hứng âm thanh như cái bát múc nước
 examples.3.en: our outer ears help catch sound too
 examples.3.vi: vành tai của em cũng giúp đón âm thanh
+> [CẦN KIỂM] So sánh mới (SK-159): vành tai hứng âm thanh như cái bát múc nước, vì vành tai to gom được nhiều rung động hơn vành tai nhỏ. Chỗ khác: tai không chứa âm thanh như bát chứa nước, chỉ dồn rung động vào trong; câu cho bé chỉ nói "hứng". Nguồn (chưa mở): BBC Bitesize KS2 "How do we hear?"; Smithsonian's National Zoo, "Fennec fox".
 
 ### new_words
 id: 4c06ccf3-d47b-40ac-b7f0-ee2b95e6a231
@@ -240,7 +245,7 @@ answer: arrange_spread
 answer: arrange_ear
 
 #### card arrange_throat
-label.en: The frog's throat shakes
+label.en: Frog's throat shakes
 label.vi: Cổ họng ếch rung
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1: một con ếch xanh ngồi trên lá súng giữa ao đêm, túi kêu phồng tròn, hai vòng cung giấy mảnh sát quanh túi kêu. Không chữ, không mũi tên, không số.
 image.alt.en: A frog on a lily pad, its throat puffed out
@@ -248,8 +253,8 @@ image.alt.vi: Con ếch trên lá súng, túi kêu phồng to
 > Thẻ ô mốc, không cần `feedback`.
 
 #### card arrange_ear
-label.en: The rabbit's ears catch it
-label.vi: Tai thỏ đón lấy tiếng kêu
+label.en: Rabbit ears catch it
+label.vi: Tai thỏ đón tiếng
 feedback.en: Hearing comes last, when the shaking arrives.
 feedback.vi: Nghe thấy là bước cuối, khi rung động đã tới nơi.
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1: cùng ao đêm; con thỏ nâu trên bờ, hai tai dựng đứng quay về phía ao; vài vòng cung giấy mảnh vừa chạm tới tai thỏ. Không chữ, không mũi tên, không số.
@@ -257,8 +262,8 @@ image.alt.en: A rabbit on the bank, ears turned to the pond
 image.alt.vi: Con thỏ trên bờ dựng tai về phía ao
 
 #### card arrange_spread
-label.en: The shaking spreads through the air
-label.vi: Rung động lan dần trong không khí
+label.en: Shaking spreads out
+label.vi: Rung động lan ra xa
 feedback.en: The shaking must start near the frog first.
 feedback.vi: Rung động phải bắt đầu sát bên con ếch trước đã.
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1: cùng ao đêm, nhìn rộng; nhiều vòng cung giấy mảnh to dần trải ngang mặt ao, từ phía con ếch nhỏ ở mép trái sang phía bờ; không thấy thỏ. Không chữ, không mũi tên, không số.
@@ -266,14 +271,15 @@ image.alt.en: Rings of shaking air spreading across the pond
 image.alt.vi: Những vòng không khí rung lan khắp mặt ao
 
 #### card arrange_air
-label.en: The air next to it shakes
-label.vi: Không khí sát bên rung theo
+label.en: Nearby air shakes
+label.vi: Không khí kế bên rung
 feedback.en: Before it spreads, the air close by must shake.
 feedback.vi: Trước khi lan xa, không khí sát bên phải rung đã.
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1: phóng to quanh túi kêu của con ếch; ba bốn vòng cung giấy mảnh màu nhạt dày sát nhau ngay cạnh túi kêu. Không chữ, không mũi tên, không số.
 image.alt.en: Close rings of air shaking beside the frog
 image.alt.vi: Những vòng không khí rung sát bên con ếch
 > `feedback` mọi thẻ tối đa mười từ, nói trước sau bằng ý khoa học, không nói số ô.
+> SK-159: rút nhãn bốn thẻ cho `arrange_label_long` (EN ≤ 22, VI ≤ 21 ký tự, đếm tay: EN 20 · 20 · 19 · 17; VI 17 · 17 · 19 · 21). Cùng nghĩa, `version` giữ. Thứ tự thẻ, ảnh, đáp án không đổi.
 
 ## Quiz
 
@@ -292,11 +298,12 @@ image.alt.en: A gibbon swinging high in the rainforest
 image.alt.vi: Con vượn đu cành trên cao giữa rừng mưa
 hint.en: Remember the game with the frog and the rabbit.
 hint.vi: Em nhớ trò chơi con ếch và con thỏ.
-explanation_correct.en: Yes! The song travels through the air to us.
-explanation_correct.vi: Đúng rồi! Tiếng hót đi qua không khí tới chỗ ta.
+explanation_correct.en: Yes! Shaking air spreads like pond ripples to our ears.
+explanation_correct.vi: Đúng rồi! Không khí rung lan ra như vòng sóng ao, tới tai ta.
 explanation_wrong.en: The answer is the air. Vibrations travel through it.
 explanation_wrong.vi: Đáp án là không khí. Rung động lan qua không khí.
 > DOK 1: nhớ ý chính một. Hình câu hỏi app ẩn.
+> Dựa trên ô Through the air (ví dụ "the shaking spreads like ripples on a pond").
 
 #### option q1_air
 correct: true
@@ -318,11 +325,11 @@ image.alt.vi: Tia nắng chiếu xuống qua những đám mây
 
 #### option q1_cloud
 correct: false
-feedback.en: Clouds are high up. The song does not ride on them.
-feedback.vi: Mây ở trên cao. Tiếng hót không cưỡi mây mà đi.
+feedback.en: Clouds are high up. The song goes through the air near us.
+feedback.vi: Mây ở trên cao. Tiếng hót đi qua không khí ngay gần ta.
 label.en: the clouds
 label.vi: những đám mây
-image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): white cloud blue sky
+image.brief: Dùng lại hình `w3_cloud` ở bài `cay-song-the-nao/re-hut-nuoc` (SK-159: khoá cũ `q2_cloud` của `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` không còn). Từ khoá tìm ảnh (EN): white cloud blue sky
 image.alt.en: A white cloud in the sky
 image.alt.vi: Đám mây trắng trên trời
 
@@ -341,10 +348,11 @@ sentence.vi: Âm thanh có thể {1} qua mặt đất.
 answers: q2_travel
 hint.en: Sound moves from one place to another. Which word?
 hint.vi: Âm thanh chuyển từ chỗ này sang chỗ khác. Từ nào?
-explanation_correct.en: Yes! Sound can travel through solid ground.
-explanation_correct.vi: Đúng rồi! Âm thanh đi được qua mặt đất rắn.
+explanation_correct.en: Yes! Ground is a solid, and solids carry sound.
+explanation_correct.vi: Đúng rồi! Mặt đất là vật rắn, mà vật rắn mang được âm thanh.
 explanation_wrong.en: The answer is travel. Sound moves through the ground.
 explanation_wrong.vi: Đáp án là đi. Âm thanh đi qua được mặt đất.
+> Dựa trên ô Through the ground ("Sound also travels through solids, like ground and wood.").
 > Câu Từ mới (SK-047): ô trống là từ core `travel`. Ba thẻ cùng là động từ. Hình câu hỏi app ẩn (cùng ảnh với hình câu w2, cũng ẩn).
 
 #### bank q2_travel
@@ -360,8 +368,8 @@ label.vi: mọc
 feedback.en: Plants grow. Sound does not grow from soil.
 feedback.vi: Cây thì mọc. Âm thanh không mọc lên từ đất.
 image.brief: Dùng lại hình `tray_sunflower` ở bài `cay-song-the-nao/re-hut-nuoc`. Từ khoá tìm ảnh (EN): tall sunflower field
-image.alt.en: A tall sunflower growing in a field
-image.alt.vi: Cây hướng dương cao mọc trên ruộng
+image.alt.en: Sunflowers growing tall in a field
+image.alt.vi: Hướng dương cao mọc trên ruộng
 
 #### bank q2_sparkle
 label.en: sparkle
@@ -386,10 +394,11 @@ image.alt.en: Clear water flowing over smooth, round stones
 image.alt.vi: Nước trong chảy qua những hòn đá tròn nhẵn
 hint.en: Which ones rest their body or feet on the ground?
 hint.vi: Con nào đặt thân hay chân trên mặt đất?
-explanation_correct.en: Yes! Elephants and snakes feel the ground shake.
-explanation_correct.vi: Đúng rồi! Voi và rắn cảm nhận được mặt đất rung.
+explanation_correct.en: Yes! They touch the ground, so they feel it shake.
+explanation_correct.vi: Đúng rồi! Chúng chạm mặt đất, nên cảm nhận được nó rung.
 explanation_wrong.en: The elephant and the snake. They touch the ground.
 explanation_wrong.vi: Đáp án là voi và rắn. Chúng chạm vào mặt đất.
+> Dựa trên ô Through the ground (ví dụ "an elephant's deep rumble shakes the ground", "some snakes feel footsteps through the ground").
 > DOK 2: áp ý chính hai vào con vật; bé suy từ chỗ con vật chạm đất. **Hai đáp án đúng.** Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Nhiều loài rắn cảm nhận rung động mặt đất qua hàm và thân. Nguồn (chưa mở): Friedel và cộng sự 2008, "Sand-borne vibrations prompt the snake to strike", Physical Review Letters; Encyclopaedia Britannica, "Snake: hearing".
 
@@ -439,12 +448,13 @@ prompt.vi: Đôi tai nào đón được nhiều âm thanh nhất?
 image.brief: Dùng lại hình `explore_far_below` ở bài `dai-duong/bien-sau-toi-tam`. Từ khoá tìm ảnh (EN): open ocean underwater looking down deep blue
 image.alt.en: Sunlight fading into deep blue water
 image.alt.vi: Nắng nhạt dần trong làn nước xanh thẳm
-hint.en: Think of a dish that scoops up water.
+hint.en: Think of a bowl that scoops up water.
 hint.vi: Em nghĩ tới cái bát múc nước.
 explanation_correct.en: Yes! Big ears scoop up more sound.
 explanation_correct.vi: Đúng rồi! Tai to hứng được nhiều âm thanh hơn.
-explanation_wrong.en: The desert fox. Its big ears catch more sound.
+explanation_wrong.en: The desert fox. Big ears scoop up more sound.
 explanation_wrong.vi: Đáp án là cáo sa mạc. Tai to đón nhiều âm thanh hơn.
+> Dựa trên ô Catching sound (ví dụ "an ear scoops up sound, like a bowl", "our outer ears help catch sound too"). SK-159 (K10): feedback hải cẩu, rùa chỉ nói "không có vành tai" / "tai nhỏ"; bỏ "lỗ tai nhỏ sau mắt" ngoài ô.
 > DOK 2: áp ý chính ba vào ba con vật. Hình câu hỏi app ẩn.
 
 #### option q4_fox
@@ -457,8 +467,8 @@ image.alt.vi: Con cáo sa mạc có đôi tai rất to
 
 #### option q4_seal
 correct: false
-feedback.en: A seal has tiny ear holes, with no ear flaps.
-feedback.vi: Hải cẩu chỉ có lỗ tai nhỏ, không có vành tai.
+feedback.en: A seal has no outer ears to catch sound.
+feedback.vi: Hải cẩu không có vành tai để đón âm thanh.
 label.en: a seal
 label.vi: hải cẩu
 image.brief: [ảnh] Đầu một con hải cẩu thường nhìn nghiêng trên bãi đá, thấy lỗ tai nhỏ sau mắt, không có vành tai, chụp gần; không người, không bể nuôi, không chữ. Từ khoá tìm ảnh (EN): harbor seal head side view ear hole
@@ -467,8 +477,9 @@ image.alt.vi: Đầu hải cẩu với lỗ tai nhỏ xíu
 
 #### option q4_tortoise
 correct: false
-feedback.en: A tortoise has no ear flaps to catch sound.
-feedback.vi: Rùa cạn không có vành tai để hứng âm thanh.
+feedback.en: A tortoise has no outer ears. It catches little sound.
+feedback.vi: Rùa cạn không có vành tai. Nó đón được ít âm thanh.
+> [CẦN KIỂM] Rùa cạn không có vành tai ngoài (có màng tai phẳng ở hai bên đầu); chữ bé chỉ nói "không có vành tai, đón ít âm thanh". Nguồn (chưa mở): Encyclopaedia Britannica, "Turtle: sensory systems".
 label.en: a tortoise
 label.vi: rùa cạn
 image.brief: [ảnh] Đầu một con rùa cạn nhìn nghiêng, cổ vươn ra, chụp gần trên nền đất; không tay, không người, không chữ. Từ khoá tìm ảnh (EN): tortoise head side view close up
@@ -494,7 +505,7 @@ explanation_wrong.en: It is true. Sound needs something to travel through.
 explanation_wrong.vi: Câu này đúng. Âm thanh cần một thứ để đi qua.
 feedback_false.en: Sound needs something to travel through. What is in space?
 feedback_false.vi: Âm thanh cần có thứ để đi qua. Vũ trụ có gì?
-> DOK 2: áp ý chính một vào nơi không có không khí (ý ở `fact` ô Through the air). Nối *Hệ Mặt Trời*.
+> Dựa trên ô Through the air (`fact`: "Space has no air, so space is silent."). DOK 2: áp ý chính một vào nơi không có không khí. Nối *Hệ Mặt Trời*.
 
 ### q6
 id: 5acb45c9-c2a7-43c7-b080-a71a1d49eb9f
@@ -525,6 +536,7 @@ explanation_wrong.en: Na is right. Solid wood carries sound well.
 explanation_wrong.vi: Na nói đúng. Gỗ là vật rắn, mang âm thanh đi tốt.
 feedback_false.en: Elephants feel rumbles through solid ground. What about wood?
 feedback_false.vi: Voi cảm nhận tiếng gầm qua mặt đất rắn. Còn gỗ thì sao?
+> Dựa trên ô Drumming on wood ("The trunk carries the sound.") và ô Through the ground.
 > DOK 3, **Na nói đúng**: bé còn giữ ý sai "âm thanh chỉ đi qua không khí" sẽ chọn "Na chưa đúng". Lời Na hai câu, sáu và năm từ. `explanation_correct` đúng chữ `correction` của `sound_only_in_air`.
 
 ## Từ vựng
@@ -594,7 +606,7 @@ image.alt.vi: Chuột chũi vàng trên cát sa mạc
 
 - **Hình giấy cắt style E (bốn):** bốn thẻ Chơi vuông 1:1 cùng cảnh ao đêm (ếch xanh trên lá súng, thỏ nâu trên bờ). Rung động là vòng cung giấy mảnh màu nhạt (như bài 1 câu q4): sát túi kêu (ô mốc), dày sát nhau cạnh túi kêu, lan rộng ngang mặt ao, chạm tai thỏ. **Không mũi tên, không chữ, không số.**
 - **Ảnh mới cần tìm (tám):** ô Học `explore_air` (vượn đu cành; không có ảnh hợp lệ vượn đang hót), `explore_ground` (đàn voi bên sông), `explore_wood` (gõ kiến), `explore_ears` (cáo fennec); lựa chọn `q3_snake`, `q4_seal`, `q4_tortoise`; thẻ `golden_mole_card`.
-- **Ảnh mượn:** `explore_vibration`, `q3_eagle` (bài 1); `explore_around`, `explore_gas`, `explore_solid` (*Thể rắn, lỏng và khí*); `tray_stream`, `q2_cloud`, `surface` (*Đất và nước trên Trái Đất*); `explore_sky`, `explore_breathe` (*Không khí ở quanh ta*); `tray_sunlight` (*Lá làm thức ăn cho cây*); `explore_migrate` (*Cá voi và rùa biển đi xa*); `tray_sunflower` (*Rễ hút nước*); `explore_bounced` (*Nguồn sáng trong tự nhiên*).
+- **Ảnh mượn:** `explore_vibration`, `q3_eagle` (bài 1); `explore_around`, `explore_gas`, `explore_solid` (*Thể rắn, lỏng và khí*); `tray_stream`, `surface` (*Đất và nước trên Trái Đất*); `w3_cloud` (*Rễ hút nước*, thay `q2_cloud` đã mất, SK-159); `explore_sky`, `explore_breathe` (*Không khí ở quanh ta*); `tray_sunlight` (*Lá làm thức ăn cho cây*); `explore_migrate` (*Cá voi và rùa biển đi xa*); `tray_sunflower` (*Rễ hút nước*); `explore_bounced` (*Nguồn sáng trong tự nhiên*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_air` ba (ô Học, hình câu q1 ẩn, từ travel); `explore_ground` ba (ô Học, lựa chọn q3, từ rumble); `explore_wood` ba (ô Học, hình câu q6, từ woodpecker); `explore_ears` hai (ô Học, lựa chọn q4); `explore_solid` hai (w2, từ solid); `explore_around` hai (hình câu w2 và q2, đều ẩn).
 - **Ảnh mượn thêm cho hình câu ẩn:** `explore_recall` (*Thác nước và hẻm núi*, câu q3), `explore_far_below` (*Biển sâu tối tăm*, câu q4).
 - **Đúng khoa học:** gõ kiến bám dọc cành theo tư thế gõ kiến (không đậu ngang như chim sẻ); cáo là fennec thật (tai rất to), không phải cáo đỏ; hải cẩu là hải cẩu thật (không vành tai), không phải sư tử biển (có vành tai nhỏ); rắn nằm sát đất, không ngóc đầu tấn công.

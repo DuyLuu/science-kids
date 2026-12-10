@@ -13,6 +13,13 @@ import XCTest
 ///   `arrange_board` `row`): the board right at the first check, the quiz (q1 `true_false`),
 ///   Thưởng.
 ///
+/// SK-159 (ios-dev 10/12): read again against the rewritten md (English title now *Sounds in
+/// nature*). Lesson 1 keeps two baskets, its card keys and q4 `order_sequence` (word `croak` left,
+/// `shake` new: Tổng kết is not read here); lesson 7 keeps the 6-place `row`, q1 `true_false`;
+/// three card names reworded and q2 `q2_grow` for `q2_freeze`, all read from the pack, so no
+/// change here. New tests of the rewrite: `SK117DiscovererPlayUITests.testSoundLesson5BasketsToReward`,
+/// `testEveryLightAndSoundLessonOpensItsPlay`.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor

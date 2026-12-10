@@ -156,6 +156,31 @@ import XCTest
 /// - `testEveryPlantsLessonOpensItsPlay`: the 9 lessons opened right at Chơi, each shows its
 ///   baskets or its board.
 ///
+/// SK-158 / SK-159 (10/12): Discoverer #12 *Light, shadows and rainbows*
+/// (`introduction-to-light-and-shadows`, slug `anh-sang-bong-va-cau-vong`, 8 lessons) and #13
+/// *Sounds in nature* (`introduction-to-sound`, slug `am-thanh-quanh-ta`, 7 lessons) rewritten to
+/// the K1–K16 rubric (SK-125 lô 10). Key points unchanged against Học (`KeyPointPicturesTests`,
+/// 15/15). #12: lesson 7 Học group 1 now "Most things reflect"; lesson 8 Chơi card names shortened;
+/// lesson 5 Học group 3 "Same shape", q2 asks the `outline` another way (answer kept), q3
+/// reworded; lesson 1 card `arrange_moonlit` "Full Moon night"; lesson 6 card fact "In the
+/// tropics". #13: lesson 1 word `croak` left, `shake` new; lesson 5 Học `explore_rumble` left for
+/// `explore_loud` ("High is not loud"), the `tray_low` basket picture moved from it; lesson 7 q2
+/// `q2_grow` for `q2_freeze`, three card names of the `row` board reworded, w2 "a deep canyon"
+/// (key `w2_gorge` kept); lesson 4 card `arrange_forest` "Deer by the forest". Card and basket
+/// keys of Chơi kept, so `SK096LightUITests`
+/// (map, lesson 4 baskets, lesson 8 row) and `SK097SoundsUITests` (map, lesson 1 baskets,
+/// lesson 7 row) read the pack and need no change.
+///
+/// - `testLightLesson7BasketsToReward` (SK-158): lesson 7 *Reflections in water and mirrors*
+///   (four Học pages; two baskets; q4 `order_sequence`) to Thưởng, Tổng kết read against the pack
+///   (one card per key point with its words; `word_list` only, so no `ripple`; the objective).
+///   Shots `sk158-l7-*`.
+/// - `testSoundLesson5BasketsToReward` (SK-159): lesson 5 *High and low sounds*, the rebuilt
+///   lesson (four Học pages with `explore_loud`, no `explore_rumble`; two baskets) to Thưởng,
+///   Tổng kết read against the pack (`word_list` only, so no `peep`). Shots `sk159-s5-*`.
+/// - `testEveryLightAndSoundLessonOpensItsPlay`: the 15 lessons opened right at Chơi, each shows
+///   its baskets or its board.
+///
 /// Lessons, cards and answers are read from the pack (`Pack`), never written here. Helpers:
 /// `PackPlay` (SK102ScientistTopic1UITests.swift). Muted (`SKApp.make()`). Run once on iPhone 16.
 @MainActor
@@ -165,6 +190,8 @@ final class SK117DiscovererPlayUITests: XCTestCase {
     static let solarKey = "new-solar-system"
     static let riversKey = "new-rivers-and-lakes"
     static let plantsKey = "what-plants-do-and-what-they-need"
+    static let lightKey = "introduction-to-light-and-shadows"
+    static let soundKey = "introduction-to-sound"
     /// Lô 4 and lô 5: (syllabus key, lesson numbers, shot tag).
     static let batch4: [(String, [Int], String)] = [
         ("new-earth-surface", [3, 5], "es"), ("new-dinosaurs", [1, 5], "dn"), ("new-breathing", [2, 3], "br"),
@@ -402,6 +429,36 @@ final class SK117DiscovererPlayUITests: XCTestCase {
 
     func testEveryPlantsLessonOpensItsPlay() throws {
         XCTAssertEqual(openEveryPlay([(Self.plantsKey, 9)], tag: { _ in "pl" }), 9, "9 lessons opened")
+    }
+
+    // MARK: SK-158 / SK-159
+
+    func testLightLesson7BasketsToReward() throws {
+        let lesson = try lesson(Self.lightKey, 7)
+        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "anh-sang lesson 7 plays baskets")
+        XCTAssertEqual(Set(lesson.sortCards.map(\.group)).count, 2, "anh-sang lesson 7: two baskets")
+        // SK-158: four Học groups (Most things reflect first); key points take groups 1, 2, 4.
+        XCTAssertEqual(lesson.exploreGroupKeys.count, 4, "anh-sang lesson 7: four Học groups, got \(lesson.exploreGroupKeys)")
+        XCTAssertTrue(lesson.quiz.contains { $0.format == "order_sequence" }, "anh-sang lesson 7 has an order_sequence question")
+        XCTAssertFalse(lesson.words.isEmpty, "anh-sang lesson 7 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk158-l7")
+    }
+
+    func testSoundLesson5BasketsToReward() throws {
+        let lesson = try lesson(Self.soundKey, 5)
+        XCTAssertEqual(play(lesson)["type"] as? String, "sort_into_groups", "am-thanh lesson 5 plays baskets")
+        XCTAssertEqual(Set(lesson.sortCards.map(\.group)).count, 2, "am-thanh lesson 5: two baskets")
+        // SK-159: Học rebuilt, `explore_rumble` left for `explore_loud`; key points take groups 1, 3, 4.
+        XCTAssertEqual(lesson.exploreGroupKeys.count, 4, "am-thanh lesson 5: four Học groups, got \(lesson.exploreGroupKeys)")
+        XCTAssertFalse(lesson.exploreGroupKeys.contains("explore_rumble"),
+                       "am-thanh lesson 5: `explore_rumble` left in SK-159 (pack not rebuilt?), got \(lesson.exploreGroupKeys)")
+        XCTAssertFalse(lesson.words.isEmpty, "am-thanh lesson 5 has new words")
+        playToRewardCheckingRecap(lesson, shotPrefix: "sk159-s5")
+    }
+
+    func testEveryLightAndSoundLessonOpensItsPlay() throws {
+        let seen = openEveryPlay([(Self.lightKey, 8), (Self.soundKey, 7)], tag: { $0 == Self.lightKey ? "li" : "so" })
+        XCTAssertEqual(seen, 15, "15 lessons opened")
     }
 
     func testEveryBatch4LessonOpensItsPlay() throws {

@@ -246,9 +246,8 @@
     "vocab.buzz": {
       "same_as": "tray.tray_mosquito"
     },
-    "vocab.croak": {
-      "same_as": "q3.q3_frog",
-      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    "vocab.shake": {
+      "same_as": "tray.tray_hummingbird"
     },
     "vocab.throat": {
       "same_as": "tray.tray_wolf"

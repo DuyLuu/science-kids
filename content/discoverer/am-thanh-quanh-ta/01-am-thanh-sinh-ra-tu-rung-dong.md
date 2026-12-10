@@ -24,21 +24,23 @@ vi: Em biết âm thanh sinh ra từ vật đang rung.
 > An toàn: không rủ bé hét, không đập vật, không chạm vào tai. Bé "cảm nhận rung" bằng hình và lời, không có thí nghiệm.
 
 ## Ý chính
-1.en: Animals shake their wings or throats to make sounds.
-1.vi: Con vật làm rung cánh hay cổ họng để tạo ra âm thanh.
+1.en: Animals make sound by shaking parts of their bodies.
+1.vi: Con vật làm rung một bộ phận trên cơ thể để tạo ra âm thanh.
 2.en: Every sound starts with something shaking. We call it vibration.
 2.vi: Mọi âm thanh đều bắt đầu từ một vật đang rung. Ta gọi đó là rung động.
-3.en: When the vibration stops, the sound stops too.
-3.vi: Khi rung động dừng lại, âm thanh cũng tắt.
-> Từ cụ thể (con vật rung cánh, rung cổ) tới quy luật chung (mọi âm thanh từ rung động), rồi tới hệ quả (hết rung thì hết tiếng). Chín; sáu và bốn; tám từ.
+3.en: When the shaking stops, the sound goes quiet.
+3.vi: Khi vật thôi rung, âm thanh cũng im lặng.
+> Từ cụ thể (con vật rung một bộ phận cơ thể) tới quy luật chung (mọi âm thanh từ rung động), rồi tới hệ quả (hết rung thì hết tiếng). Chín; sáu và bốn; tám từ. SK-159: ý một bỏ `throat` (K1, K8: câu đầu ô đầu không còn thuật ngữ mới; cổ họng và cánh đã có ở ví dụ). Ý ba bỏ `vibration` để ý chọn đúng ô Quiet again (ghép ý chính, gap 1 ở bản trước).
 > [CẦN KIỂM] Âm thanh do vật dao động làm môi trường quanh nó dao động. Nguồn (chưa mở): BBC Bitesize KS2 "What is sound?"; Institute of Physics, "Sound and vibration".
+> K1–K16 (SK-159, 10/12): bậc **viết lại chữ** (trước trượt K1 `rubric_lead_sentence` 01:157, K3/K8 ý một có `throat`, K4 rung động chưa so sánh, K10 feedback q3 dùng "lông cú mềm" ngoài ô Học, K14 máy 6 > 3, K5 chưa có câu trục) → sau 0/16 (tự soát, chưa chạy máy). K14 = 3 (vibration, throat, buzz; bỏ `croak` khỏi từ vựng, bỏ `howl`, `click` khỏi chữ bài này). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8; ≤ 3 ví dụ mỗi ô. Ví dụ động vật: ong, muỗi, chim ruồi (châu Mỹ), dế, ếch, sói (Bắc Mỹ, Âu Á), sư tử (châu Phi), ve sầu (Địa Trung Hải); không ô nào chỉ có con vật Việt Nam.
 
 ## Khởi động
 
 > Ba câu, DOK một, hai format (w1, w3 `true_false`; w2 `single_choice`). Bài này là bài thứ tám mươi lăm của Discoverer.
-> - w1 ôn *Cầu vồng: ánh sáng có nhiều màu* (hôm trước).
-> - w2 ôn *Ánh sáng đi theo đường thẳng* (sáu bài trước, khoảng một tuần): mở đường so ánh sáng với âm thanh ở các bài sau.
-> - w3 ôn *Không khí ở quanh ta* (ba mươi bài trước, rất xa): không khí có ở khắp nơi, chỗ âm thanh sẽ đi qua ở bài 2.
+> - w1 ôn *Cầu vồng: ánh sáng có nhiều màu* (hôm trước). Dựa trên #12 bài 08 ô `explore_white` (N 10/12 đổi câu chính thành "Sunlight looks white, but it hides a mix of colours."; w1 nay "Sunlight hides a mix of colours." cùng nghĩa, đáp án Đúng, `version` giữ).
+> - w2 ôn *Ánh sáng đi theo đường thẳng* (sáu bài trước, khoảng một tuần): mở đường so ánh sáng với âm thanh ở các bài sau. Dựa trên #12 bài 03 ô `explore_beams` ("Sunbeams look straight. Light travels in straight lines.").
+> - w3 ôn *Không khí ở quanh ta* (ba mươi bài trước, rất xa): không khí có ở khắp nơi, chỗ âm thanh sẽ đi qua ở bài 2. Dựa trên *Nước đổi dạng* bài `khong-khi-o-quanh-ta` (ô `explore_sky`).
+> - SK-159 (10/12): soát với chữ #12 hiện tại (câu chính `08:130`, `03:133`); chỉ w1 đổi chữ (theo N), w2, w3 giữ; `version` giữ.
 
 ### w1
 id: 4d0725b1-cf1f-4468-af75-a1b32f6abfe4
@@ -47,8 +49,8 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau
-prompt.en: Sunlight is a mix of many colours.
-prompt.vi: Ánh nắng là hỗn hợp của nhiều màu.
+prompt.en: Sunlight hides a mix of colours.
+prompt.vi: Ánh nắng giấu nhiều màu bên trong.
 image.brief: Dùng lại hình `explore_order` ở bài `anh-sang-bong-va-cau-vong/cau-vong-anh-sang-co-nhieu-mau`. Từ khoá tìm ảnh (EN): rainbow close up colour bands grey clouds
 image.alt.en: Rainbow bands from red outside to violet inside
 image.alt.vi: Các dải cầu vồng, đỏ ở ngoài, tím ở trong
@@ -135,12 +137,14 @@ feedback_false.vi: Ta không thấy gió, nhưng cỏ vẫn lay động.
 
 ## Học
 
+> Câu hỏi trục: Does every sound need something to shake? · Âm thanh nào cũng cần một vật đang rung phải không?
+
 > Bốn ô, từ con vật tới quy luật chung.
-> - Con vật (ý chính một): ếch phồng túi kêu.
-> - Rung động (ý chính hai): cánh ong đập nhòe.
+> - Con vật (ý chính một): ếch phồng túi kêu. Ví dụ ba là câu hỏi dẫn ("what shakes when a wolf calls?").
+> - Rung động (ý chính hai): cánh ong đập nhòe; so sánh khối thạch rung (K4).
 > - Âm thanh tự nhiên khác (ví dụ thêm): sóng vỗ, thác, gió.
-> - Hết rung thì im (ý chính ba): con dế.
-> Ghép ý chính với ô: ý một ghép ô Animal sounds; ý hai ghép ô Vibration; ý ba ghép ô Quiet again (đều nguyên câu). Nhờ dev chạy `validate --key-points`.
+> - Hết rung thì im (ý chính ba): con dế. Ô cuối trả lời câu trục: hết rung thì hết tiếng, nên âm thanh nào cũng cần vật rung.
+> Ghép ý chính với ô: ý một ghép ô Animal sounds; ý hai ghép ô Vibration; ý ba ghép ô Quiet again (đều nguyên câu). Ý ba nay là "When the shaking stops, the sound goes quiet." (ô Quiet again chung `shaking`, `stops`, `sound`, `quiet`; ô Vibration chung `shaking`, `sound`). Nhờ dev chạy `validate --key-points`.
 
 ### explore
 id: 7a305b57-b923-4c0c-8dff-a4c31d515417
@@ -154,20 +158,20 @@ complete_when: all_seen
 label.en: Animal sounds
 label.vi: Tiếng con vật
 color: do_son
-sentence.en: Animals shake their wings or throats to make sounds.
-sentence.vi: Con vật làm rung cánh hay cổ họng để tạo ra âm thanh.
+sentence.en: Animals make sound by shaking parts of their bodies.
+sentence.vi: Con vật làm rung một bộ phận trên cơ thể để tạo ra âm thanh.
 fact.en: Some frogs puff up a throat sac like a balloon.
 fact.vi: Vài loài ếch phồng túi kêu ở cổ như quả bóng.
 > [CẦN KIỂM] Túi kêu của ếch đực phồng lên khi kêu, làm tiếng kêu to hơn. Nguồn (chưa mở): San Diego Zoo Wildlife Alliance, "Frog", https://animals.sandiegozoo.org/animals/frog; Encyclopaedia Britannica, "Frog: vocalization".
 image.brief: [ảnh] Một con ếch đồng hay ếch đầm lầy đang kêu, hai túi kêu phồng tròn hai bên miệng, ngồi trong nước nông, chụp gần ngang tầm; không tay, không người, không chữ. Khác ếch cây nhỏ của bài 5. Giỏ `tray_throat` và lựa chọn `q1_frog` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): marsh frog calling vocal sacs inflated
 image.alt.en: A frog calling with its throat sacs puffed up
 image.alt.vi: Con ếch đang kêu, túi kêu phồng to
-examples.1.en: a frog's throat shakes as it croaks
+examples.1.en: a frog's throat shakes as it calls
 examples.1.vi: cổ họng ếch rung khi ếch kêu
 examples.2.en: a bee's wings shake as it flies
 examples.2.vi: cánh ong rung khi ong bay
-examples.3.en: a wolf's throat shakes as it howls
-examples.3.vi: cổ họng sói rung khi sói tru
+examples.3.en: what shakes when a wolf calls?
+examples.3.vi: khi sói tru, cái gì rung?
 
 #### group explore_vibration
 label.en: Vibration
@@ -181,12 +185,14 @@ fact.vi: Cánh ong đập rất nhiều lần chỉ trong một cái chớp mắ
 image.brief: [ảnh] Một con ong mật đang bay đứng gần bông hoa, hai cánh nhòe vì đập rất nhanh, nền xanh mờ, chụp gần; không tay, không tổ ong nuôi, không chữ. Giỏ `tray_wings` và thẻ từ `q2_vibration` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): honeybee in flight blurred wings flower
 image.alt.en: A honeybee flying, its wings a blur
 image.alt.vi: Con ong mật đang bay, cánh nhòe đi
-examples.1.en: fast wings look like a blur
-examples.1.vi: cánh đập nhanh trông nhòe đi
-examples.2.en: some vibrations are too small to see
-examples.2.vi: có rung động nhỏ tới mức mắt không thấy
-examples.3.en: the shaking makes the air shake too
-examples.3.vi: vật rung làm không khí quanh nó rung theo
+examples.1.en: fast wings buzz; slow wings stay quiet
+examples.1.vi: cánh đập nhanh thì vo ve, đập chậm thì im
+examples.2.en: a vibration is a fast wobble, like jelly
+examples.2.vi: rung động là cái lắc rất nhanh, như khối thạch
+examples.3.en: the air shakes too, like pond ripples
+examples.3.vi: không khí cũng rung, như vòng sóng ao
+> [CẦN KIỂM] So sánh mới (SK-159 vòng 2): vật rung làm không khí quanh nó rung và lan ra như vòng sóng trên mặt ao (cùng so sánh với bài 02; chỗ khác: không khí rung tới lui, không nhấp nhô lên xuống). Nguồn (chưa mở): BBC Bitesize KS2 "What is sound?".
+> [CẦN KIỂM] So sánh mới (SK-159): rung động giống khối thạch rung lắc, vì vật bị gảy rồi lắc qua lại thật nhanh. Chỗ khác: thạch lắc rồi tự dừng, còn vật phát tiếng được gõ hay thổi liên tục thì rung mãi; câu cho bé chỉ nói "lắc rất nhanh". Nguồn (chưa mở): Institute of Physics, "Sound and vibration"; BBC Bitesize KS2 "What is sound?".
 
 #### group explore_nature
 label.en: Nature's sounds
@@ -204,15 +210,15 @@ examples.1.en: waves crash and the air shakes
 examples.1.vi: sóng đập vào đá và không khí rung lên
 examples.2.en: wind shakes leaves, and they rustle
 examples.2.vi: gió làm lá rung, lá kêu xào xạc
-examples.3.en: rain drums on big leaves
+examples.3.en: rain taps on big leaves
 examples.3.vi: mưa gõ lộp độp trên lá to
 
 #### group explore_stop
 label.en: Quiet again
 label.vi: Im lặng trở lại
 color: gi_dong
-sentence.en: When the vibration stops, the sound stops too.
-sentence.vi: Khi rung động dừng lại, âm thanh cũng tắt.
+sentence.en: When the shaking stops, the sound goes quiet.
+sentence.vi: Khi vật thôi rung, âm thanh cũng im lặng.
 fact.en: Crickets chirp by rubbing one wing against the other.
 fact.vi: Dế kêu bằng cách cọ cánh này vào cánh kia.
 > [CẦN KIỂM] Dế đực cọ gờ ở cánh này vào răng cưa ở cánh kia. Nguồn (chưa mở): Encyclopaedia Britannica, "Cricket: sound production"; Smithsonian National Museum of Natural History, "Crickets".
@@ -232,7 +238,7 @@ type: word_list
 version: 1
 title.en: New words
 title.vi: Từ mới
-term_keys: vibration, buzz, croak
+term_keys: vibration, buzz, shake
 
 ## Chơi
 
@@ -299,13 +305,13 @@ image.alt.en: A fly on a green leaf
 image.alt.vi: Con ruồi đậu trên lá xanh
 
 #### item tray_wolf
-label.en: Howling wolf
+label.en: Calling wolf
 label.vi: Sói đang tru
 group: tray_throat
-feedback.en: Look at its open mouth. Where does a howl start?
+feedback.en: Look at its open mouth. Where does the call start?
 feedback.vi: Em nhìn cái miệng đang mở. Tiếng tru bắt đầu từ đâu?
 image.brief: [ảnh] Một con sói xám ngửa cổ tru trên tuyết hay đồi cỏ, chụp nghiêng; không người, không chuồng, không chữ. Thẻ vuông 1:1. Từ `throat` dùng lại; bài 7 câu q6 dùng lại. Từ khoá tìm ảnh (EN): grey wolf howling side view
-image.alt.en: A grey wolf howling with its head up
+image.alt.en: A grey wolf calling with its head up
 image.alt.vi: Con sói xám ngửa cổ tru
 
 #### item tray_lion
@@ -346,11 +352,12 @@ image.alt.en: A cricket sitting on a leaf
 image.alt.vi: Con dế đậu trên chiếc lá
 hint.en: Touch your throat gently and hum. What do you feel?
 hint.vi: Em đặt nhẹ tay lên cổ và ngân nga. Em thấy gì?
-explanation_correct.en: Yes! The frog's throat shakes, so we hear a croak.
+explanation_correct.en: Yes! The frog's throat shakes, so we hear its call.
 explanation_correct.vi: Đúng rồi! Cổ họng ếch rung, nên ta nghe tiếng kêu.
 explanation_wrong.en: The answer is something shaking. Sound starts with vibration.
 explanation_wrong.vi: Đáp án là một vật đang rung. Âm thanh bắt đầu từ rung động.
 > DOK 1: nhớ ý chính hai. Hình câu hỏi app ẩn.
+> Dựa trên ô Vibration ("Every sound starts with something shaking.") và ô Animal sounds (cổ họng ếch).
 
 #### option q1_frog
 correct: true
@@ -395,10 +402,11 @@ sentence.vi: Cánh ong đập thật nhanh, đó là một {1}.
 answers: q2_vibration
 hint.en: What do we call a fast shake that makes sound?
 hint.vi: Một cái rung nhanh tạo ra âm thanh thì gọi là gì?
-explanation_correct.en: Yes! Fast shaking wings make a vibration.
-explanation_correct.vi: Đúng rồi! Cánh rung nhanh tạo ra rung động.
+explanation_correct.en: Yes! A fast wobble, like jelly, is a vibration.
+explanation_correct.vi: Đúng rồi! Cái lắc nhanh, như khối thạch, là một rung động.
 explanation_wrong.en: The answer is vibration. It is a fast shake.
 explanation_wrong.vi: Đáp án là rung động. Đó là cái rung thật nhanh.
+> Dựa trên ô Vibration (ví dụ "a vibration is a fast wobble, like jelly").
 > Câu Từ mới (SK-047): ô trống là từ core `vibration`. Câu không chứa gốc từ của đáp án. Ba thẻ cùng là danh từ số ít, cùng ảnh chụp. Hình câu hỏi app ẩn.
 
 #### bank q2_vibration
@@ -440,12 +448,13 @@ image.alt.en: A hummingbird hovering by a flower
 image.alt.vi: Chim ruồi bay đứng bên bông hoa
 hint.en: Which wings shake very fast?
 hint.vi: Cánh của con nào rung rất nhanh?
-explanation_correct.en: Yes! A bumblebee's wings shake fast enough to buzz.
-explanation_correct.vi: Đúng rồi! Cánh ong nghệ rung đủ nhanh để kêu vo ve.
+explanation_correct.en: Yes! A bumblebee's wings shake fast, so they buzz.
+explanation_correct.vi: Đúng rồi! Cánh ong nghệ rung nhanh, nên kêu vo ve.
 explanation_wrong.en: Only the bumblebee. Its wings shake very fast.
 explanation_wrong.vi: Chỉ có ong nghệ. Cánh nó rung rất nhanh.
 > DOK 2: áp ý chính hai và ba vào con vật mới: rung đủ nhanh mới nghe được; cánh đứng yên thì không có tiếng. **Một đáp án đúng.** Hình câu hỏi app ẩn.
-> [CẦN KIỂM] Cánh bướm đập chậm (vài lần tới khoảng mười lần mỗi giây), tiếng quá trầm và quá nhỏ để tai người nghe rõ; cú lợn có lông cánh mềm nên bay gần như không tiếng; đại bàng lượn giữ cánh yên. Nguồn (chưa mở): Encyclopaedia Britannica, "Butterfly: flight"; Clark và cộng sự 2020, "The silent flight of owls", Annual Review; Audubon, "How birds soar".
+> Dựa trên ô Vibration (ví dụ "fast wings buzz; slow wings stay quiet") và ô Quiet again. SK-159 (K10): feedback bướm, cú, đại bàng chỉ dùng "đập chậm" và "cánh đứng yên"; bỏ "lông cú mềm" (ô Học không nói).
+> [CẦN KIỂM] Cánh bướm đập chậm (vài lần tới khoảng mười lần mỗi giây), tiếng quá trầm và quá nhỏ để tai người nghe rõ; cú lợn đập cánh chậm và có lông cánh mềm nên bay gần như không tiếng (chữ cho bé chỉ nói "đập chậm, nên im"); đại bàng lượn giữ cánh yên. Nguồn (chưa mở): Encyclopaedia Britannica, "Butterfly: flight"; Clark và cộng sự 2020, "The silent flight of owls", Annual Review; Audubon, "How birds soar".
 
 #### option q3_bumblebee
 correct: true
@@ -457,8 +466,8 @@ image.alt.vi: Ong nghệ lông xù bay tới bông hoa
 
 #### option q3_butterfly
 correct: false
-feedback.en: Butterfly wings flap slowly. Their shaking is too slow to hear.
-feedback.vi: Cánh bướm vỗ chậm. Rung chậm quá nên ta không nghe được.
+feedback.en: Butterfly wings flap slowly. Slow wings stay quiet.
+feedback.vi: Cánh bướm vỗ chậm. Cánh đập chậm thì im lặng.
 label.en: a flying butterfly
 label.vi: bướm đang bay
 image.brief: [ảnh] Một con bướm cánh màu đang bay giữa hoa dại, cánh mở rộng, chụp gần; không tay, không lồng, không chữ. Bài 5 câu q3 dùng lại. Từ khoá tìm ảnh (EN): butterfly in flight wildflowers
@@ -467,8 +476,8 @@ image.alt.vi: Con bướm bay trên hoa dại
 
 #### option q3_owl
 correct: false
-feedback.en: Owl feathers are soft. Its flight is almost silent.
-feedback.vi: Lông cú rất mềm. Cú bay gần như không có tiếng.
+feedback.en: An owl's wings flap slowly. They stay quiet.
+feedback.vi: Cánh cú đập chậm. Nên cú bay gần như không có tiếng.
 label.en: a flying owl
 label.vi: cú đang bay
 image.brief: [ảnh] Một con cú lợn đang bay thấp trên bụi cây, cánh dang rộng, chụp ngang (Commons CC BY 2.0); không người, không găng tay huấn luyện, không chữ. Bài 5, bài 6 câu q3 dùng lại. Từ khoá tìm ảnh (EN): barn owl flying over bushes
@@ -477,8 +486,8 @@ image.alt.vi: Cú lợn bay thấp trên bụi cây
 
 #### option q3_eagle
 correct: false
-feedback.en: A gliding eagle holds its wings still.
-feedback.vi: Đại bàng đang lượn thì giữ cánh đứng yên.
+feedback.en: A gliding eagle holds its wings still. No shake, no sound.
+feedback.vi: Đại bàng đang lượn thì giữ cánh đứng yên. Không rung thì không có tiếng.
 label.en: a gliding eagle
 label.vi: đại bàng đang lượn
 image.brief: [ảnh] Một con đại bàng lượn trên trời xanh, hai cánh dang thẳng, chụp từ dưới lên; không người, không chữ. Từ khoá tìm ảnh (EN): eagle soaring wings spread blue sky
@@ -502,6 +511,7 @@ explanation_correct.en: Yes! When the wings stop shaking, the buzz stops.
 explanation_correct.vi: Đúng rồi! Khi cánh thôi rung, tiếng vo ve tắt.
 explanation_wrong.en: The bee flies, hovers, lands, then folds its wings.
 explanation_wrong.vi: Ong bay tới, bay đứng, đậu xuống, rồi xếp cánh.
+> Dựa trên ô Quiet again (ví dụ "a bee lands, and its buzz stops") và ô Vibration.
 > DOK 2: áp ý chính ba vào một chuỗi khung. Bốn hình giấy cắt cùng cảnh (một kiểu hình). Thẻ trong file không theo thứ tự đúng ở bản app (app xáo). Hình câu hỏi app ẩn.
 
 #### item q4_land
@@ -543,14 +553,15 @@ image.brief: Dùng lại hình `explore_nature`. Từ khoá tìm ảnh (EN): big
 image.alt.en: Big waves crashing on dark rocks
 image.alt.vi: Sóng lớn đập vào ghềnh đá sẫm màu
 answer: true
-hint.en: Can you hear waves crash? Then something shakes.
-hint.vi: Em có nghe sóng đập không? Vậy là có vật đang rung.
+hint.en: Think of the waves hitting the rocks. What moves?
+hint.vi: Em nghĩ tới sóng đập vào đá. Cái gì chuyển động?
 explanation_correct.en: Yes! Every crash shakes the air, so we hear it.
 explanation_correct.vi: Đúng rồi! Mỗi lần sóng đập làm không khí rung, nên ta nghe thấy.
 explanation_wrong.en: It is true. We hear waves because the air shakes.
 explanation_wrong.vi: Câu này đúng. Ta nghe tiếng sóng vì không khí rung.
 feedback_false.en: Waves are loud. Where does a loud sound start?
 feedback_false.vi: Tiếng sóng rất to. Tiếng to ấy bắt đầu từ đâu?
+> Dựa trên ô Nature's sounds ("waves crash and the air shakes").
 > DOK 2: áp ý chính hai vào âm thanh không phải của con vật.
 
 ### q6
@@ -582,6 +593,7 @@ explanation_wrong.en: Na mixed it up. Its wings rub and shake.
 explanation_wrong.vi: Na nhầm rồi. Hai cánh dế cọ vào nhau và rung.
 feedback_true.en: The body sits still, but what rubs together?
 feedback_true.vi: Thân dế ngồi yên, nhưng cái gì cọ vào nhau?
+> Dựa trên ô Quiet again (`fact`: dế cọ cánh này vào cánh kia) và ô Animal sounds.
 > DOK 3: bắt lỗi "con vật ngồi yên thì không có gì rung". Lời Na hai câu, bốn và bảy từ. `explanation_correct` đúng chữ `correction` của `sound_without_vibration`. `hint` không nói đáp án: trỏ tới cách dế kêu (`fact` ô Quiet again).
 
 ## Từ vựng
@@ -608,26 +620,27 @@ image.brief: Dùng lại hình `tray_mosquito`. Từ khoá tìm ảnh (EN): mosq
 image.alt.en: A mosquito resting on a smooth green surface
 image.alt.vi: Con muỗi đậu trên một mặt phẳng màu xanh
 
-### croak
-id: 55b64e69-ff54-457d-ae46-d53b36688e01
+### shake
+id: 8ae7a6cb-417a-4e58-82ee-6b4651c27da6
 tier: core
-term.en: croak
-term.vi: tiếng ếch kêu; kêu ộp ộp
-example.en: Frogs croak loudly after the rain.
-example.vi: Ếch kêu ộp ộp sau cơn mưa.
-image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho`. Từ khoá tìm ảnh (EN): frog on lotus leaf pond
-image.alt.en: A frog on a lotus leaf
-image.alt.vi: Con ếch trên lá sen
+term.en: shake
+term.vi: rung; lắc
+example.en: A hummingbird's wings shake very fast.
+example.vi: Cánh chim ruồi rung rất nhanh.
+image.brief: Dùng lại hình `tray_hummingbird`. Từ khoá tìm ảnh (EN): hummingbird hovering flower blurred wings
+image.alt.en: A hummingbird hovering by a flower
+image.alt.vi: Chim ruồi bay đứng bên bông hoa
+> SK-159: thay khối `croak` (id 55b64e69…) để K14 về 3; `croak` không còn là từ vựng ở chủ đề này.
 
 ### throat
 id: 9637097c-920e-4685-b41d-039ace377ac6
 tier: extra
 term.en: throat
 term.vi: cổ họng
-example.en: A wolf's throat shakes when it howls.
+example.en: A wolf's throat shakes when it calls.
 example.vi: Cổ họng sói rung khi sói tru.
 image.brief: Dùng lại hình `tray_wolf`. Từ khoá tìm ảnh (EN): grey wolf howling side view
-image.alt.en: A grey wolf howling with its head up
+image.alt.en: A grey wolf calling with its head up
 image.alt.vi: Con sói xám ngửa cổ tru
 
 ## Thưởng
@@ -640,7 +653,7 @@ name.en: Cicada
 name.vi: Ve sầu
 tag.en: A drum on its body
 tag.vi: Chiếc trống trên thân
-fact.en: A cicada sings by clicking tiny drums on its sides.
+fact.en: A cicada sings by shaking tiny drums on its sides.
 fact.vi: Ve sầu kêu bằng cách làm rung những mặt trống nhỏ hai bên thân.
 image.brief: [ảnh] Một con ve sầu Cicada orni đậu trên vỏ thông, cánh có gân nâu, chụp gần nghiêng (Commons CC BY 4.0); không tay, không xác ve lột, không chữ. Thẻ vuông. Từ khoá tìm ảnh (EN): Cicada orni pine bark
 image.alt.en: A cicada with brown-veined wings on pine bark
@@ -651,8 +664,8 @@ image.alt.vi: Con ve sầu cánh có gân nâu đậu trên vỏ thông
 
 - **Hình giấy cắt style E (bốn):** câu q4, bốn thẻ dọc khoảng 0,72:1 cùng cảnh một bông hoa vàng và một con ong: ong bay tới (cánh nhòe, ba vòng cung giấy mảnh), bay đứng (hai vòng cung), vừa đậu (cánh hơi nhòe, không vòng), đậu yên cánh xếp (không vòng). Vòng cung là dải giấy mảnh màu nhạt, **không mũi tên, không chữ, không số**. Đây là cách vẽ "rung động" chung cho cả chủ đề (xem `_topic.md` mục Quy ước hình).
 - **Ảnh mới cần tìm (mười lăm):** ô Học `explore_animal` (ếch phồng túi kêu), `explore_vibration` (ong mật bay, cánh nhòe), `explore_nature` (sóng đập ghềnh), `explore_stop` (dế); thẻ Chơi `tray_mosquito`, `tray_hummingbird`, `tray_fly`, `tray_wolf`, `tray_lion`, `tray_sealion`; lựa chọn `q3_bumblebee`, `q3_butterfly`, `q3_owl`, `q3_eagle`; thẻ `cicada_card`.
-- **Ảnh mượn:** `explore_order` (*Cầu vồng*); `explore_gaps`, `q3_cave_beam`, `q3_spiral`, `q1_river` (*Ánh sáng đi theo đường thẳng*); `explore_sky`, `tray_still_lake` (*Không khí ở quanh ta*); `tray_sunlight` (*Lá làm thức ăn cho cây*); `explore_block` (*Bóng từ đâu ra?*); `q4_rainbow` (*Nguồn sáng trong tự nhiên*); `explore_recall` (*Sinh vật ở sông và hồ*).
-- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_animal` ba (ô Học, giỏ, lựa chọn q1); `explore_vibration` ba (ô Học, giỏ, thẻ từ q2); `explore_nature` ba (ô Học, hình câu q5, từ vibration); `explore_stop` ba (ô Học, hình câu q1 ẩn, hình câu q6); `tray_mosquito` ba (thẻ Chơi, hình câu q2 ẩn, từ buzz); `tray_hummingbird` hai (thẻ Chơi, hình câu q3 ẩn); `tray_wolf` hai (thẻ Chơi, từ throat).
+- **Ảnh mượn:** `explore_order` (*Cầu vồng*); `explore_gaps`, `q3_cave_beam`, `q3_spiral`, `q1_river` (*Ánh sáng đi theo đường thẳng*); `explore_sky`, `tray_still_lake` (*Không khí ở quanh ta*); `tray_sunlight` (*Lá làm thức ăn cho cây*); `explore_block` (*Bóng từ đâu ra?*); `q4_rainbow` (*Nguồn sáng trong tự nhiên*). SK-159: bỏ mượn `explore_recall` (*Sinh vật ở sông và hồ*) vì thay từ `croak` bằng `shake`.
+- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_animal` ba (ô Học, giỏ, lựa chọn q1); `explore_vibration` ba (ô Học, giỏ, thẻ từ q2); `explore_nature` ba (ô Học, hình câu q5, từ vibration); `explore_stop` ba (ô Học, hình câu q1 ẩn, hình câu q6); `tray_mosquito` ba (thẻ Chơi, hình câu q2 ẩn, từ buzz); `tray_hummingbird` ba (thẻ Chơi, hình câu q3 ẩn, từ shake); `tray_wolf` hai (thẻ Chơi, từ throat).
 - **Ảnh giỏ khác loài với thẻ:** giỏ Cánh rung là ong mật, không thẻ nào là ong (ong nghệ chỉ ở câu q3); giỏ Cổ họng rung là ếch, không thẻ nào là ếch.
 - **Đúng khoa học:** ếch phải đang kêu (túi kêu phồng); ong mật cánh nhòe thật, không ghép; muỗi không đốt người; sư tử há miệng gầm, không cảnh săn mồi; cú bay là cú lợn hay cú lông mềm, không phải chim ưng.
 - **Màu:** Học: Tiếng con vật `do_son`, Rung động `vang_hoe`, Tiếng của thiên nhiên `cham`, Im lặng trở lại `gi_dong`. Giỏ: Cánh rung `vang_hoe`, Cổ họng rung `do_son`.
@@ -660,11 +673,12 @@ image.alt.vi: Con ve sầu cánh có gân nâu đậu trên vỏ thông
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (bốn nhóm, có `fact`), `word_list` (vibration, buzz, croak).
+  - Học: `explore_groups` (bốn nhóm, có `fact`), `word_list` (vibration, buzz, shake).
   - Chơi: `sort_into_groups` (`tray`), hai giỏ, sáu thẻ (ba và ba). `thinking_tool: cluster`.
   - Khởi động: w1 `true_false` Đúng, w2 `single_choice`, w3 `true_false` Đúng. Trỏ *Cầu vồng*, *Ánh sáng đi theo đường thẳng*, *Không khí ở quanh ta* (đều đã có id).
   - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, **một** đúng), `order_sequence` (q4, bốn thẻ giấy cắt), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: sound_without_vibration`). DOK 1, 1, 2, 2, 2, 3.
 - **Thẻ thưởng:** bộ mới `nature_sounds` (khoá `collectible.set.nature_sounds`, xem `_topic.md`).
 - **Màn Chơi, ví dụ để kiểm:** kéo Chim ruồi vào "Throat shakes" → thẻ nảy về, in `feedback` "It hums only while it hovers. What moves then?"; đặt lại vào "Wings shake" → vào giỏ; xếp hết → `done`.
 - **Giọng đọc:** nghe thử VI "ộp ộp", "vo ve", "xào xạc", "lộp độp", "ong nghệ", "cú lợn", "ve sầu"; EN "vibration", "hummingbird", "cicada", "bumblebee".
-- **Từ EN có thể ngoài Starters/Movers:** vibration, vibrate, buzz, croak, throat, hummingbird, mosquito, fly, cricket, chirp, cicada, bumblebee, hover, glide, howl, roar, rustle.
+- **Từ EN có thể ngoài Starters/Movers:** vibration, vibrate, buzz, throat, hummingbird, mosquito, fly, cricket, chirp, cicada, bumblebee, hover, glide, roar, rustle, wobble, jelly.
+- **SK-159 (dev):** bài này không còn chữ `howl`, `howls`, `click`, `clicking`, `croak` (bài 04, 05 còn dùng `howl`, `croak` bình thường; `croak` không còn là từ vựng của chủ đề). Khối từ vựng: bỏ `croak` (id `55b64e69-ff54-457d-ae46-d53b36688e01`), thêm `shake` (`id:` trống). Ảnh `explore_recall` mượn từ *Sinh vật ở sông và hồ* không còn dùng ở bài này.

@@ -773,6 +773,13 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // `content/.build/pack` agree row for row. Lessons open on a context group or paragraph
         // that no key point names, so the key points take later groups. Not read line by line
         // against the pictures (content-editor / designer may reword a group later).
+        // SK-158 / SK-159 (ios-dev 10/12; `validate --key-points` on the md, dev pha A2, and again
+        // with `keyPointPictures` of reference-engine.mjs on the md): Discoverer #12 and #13
+        // rewritten to the K1–K16 rubric, every row holds (15/15). `am-cao-va-am-thap` keeps
+        // [1, 3, 4] with Học rebuilt (`explore_loud` second); `bong-doi-theo-gio`,
+        // `cau-vong-anh-sang-co-nhieu-mau`, `am-thanh-duoi-nuoc`, `to-va-nho-gan-va-xa` keep 1, 2, 3
+        // (no row). No ties; closest lead 2 points (`can-anh-sang-de-nhin-thay` and
+        // `nguon-sang-trong-tu-nhien` key point 1, `bong-doi-theo-gio` key points 2 and 3).
         "am-thanh-quanh-ta/am-cao-va-am-thap": [1, 3, 4],
         "am-thanh-quanh-ta/am-thanh-di-toi-tai": [1, 2, 4],
         "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong": [1, 2, 4],

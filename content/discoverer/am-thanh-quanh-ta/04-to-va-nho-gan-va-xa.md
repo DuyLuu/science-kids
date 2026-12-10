@@ -32,13 +32,14 @@ vi: Em giải thích được vì sao âm thanh nhỏ dần khi ở xa.
 3.en: We see lightning before we hear thunder. Light is faster.
 3.vi: Ta thấy tia chớp trước, rồi mới nghe tiếng sấm. Ánh sáng đi nhanh hơn.
 > Từ điều bé tự thấy (rung mạnh thì to) tới khoảng cách, rồi tới tiếng sấm (ánh sáng và âm thanh đi khác nhau). Bốn và năm; tám; bảy và bốn từ.
+> K1–K16 (SK-159, 10/12): bậc **sửa tại chỗ** (trước trượt K4 "yếu dần khi xa" và "ánh sáng nhanh hơn" chưa so sánh, K5 chưa có câu trục, K10 thiếu dòng dựa trên ô, K13 q2 chép câu hỏi; thẻ Chơi `arrange_forest` EN 23 > 22; ghi chú hoạ sĩ 04:606 lệch `fact`) → sau 0/16 (tự soát, chưa chạy máy). K14 = 1 (howl; `thunder`, `lightning` đã học ở *Thời tiết*; `distance`, `loud`, `quiet` là từ thường; máy HEAD = 0, `howl` là từ vựng bài 07 nên nay gặp đầu tiên ở đây). Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8; ≤ 3 ví dụ mỗi ô. Câu an toàn giông: đúng một, ô Count the seconds ví dụ ba. Châu lục: thác Victoria (châu Phi), sói Yellowstone (Bắc Mỹ), khỉ rú (Nam Mỹ), hươu, giông ở đồng cỏ.
 > [CẦN KIỂM] Độ to phụ thuộc biên độ rung; âm thanh yếu dần theo khoảng cách; ánh sáng nhanh hơn âm thanh gần một triệu lần, nên thấy chớp gần như ngay, còn tiếng sấm đi khoảng ba giây mỗi ki-lô-mét. Nguồn (chưa mở): NOAA National Weather Service, "Lightning science: thunder", https://www.weather.gov/safety/lightning-science-thunder; BBC Bitesize KS2 "Volume and distance".
 
 ## Khởi động
 
 > Hai câu, DOK một, hai format. Bài này là bài thứ tám mươi tám của Discoverer.
-> - w1 ôn bài 3 (hôm trước): âm thanh đi tốt trong nước.
-> - w2 ôn *Nguồn sáng trong tự nhiên* (mười bài trước, mép trên mốc "khoảng một tuần"): thứ sáng lấp lánh chưa chắc tự phát sáng. Không hỏi về tia sét ở w2 để khỏi trùng câu q1.
+> - w1 ôn bài 3 (hôm trước): âm thanh đi tốt trong nước. Dựa trên bài 3 ô Far and wide ("Sound travels well in water, even farther than in air.").
+> - w2 ôn *Nguồn sáng trong tự nhiên* (mười bài trước, mép trên mốc "khoảng một tuần"): thứ sáng lấp lánh chưa chắc tự phát sáng. Không hỏi về tia sét ở w2 để khỏi trùng câu q1. Dựa trên #12 bài 02 ô `explore_bounced` ("Many bright things only bounce light, like water and snow."); soát với chữ #12 hiện tại, không đổi.
 
 ### w1
 id: 208241a5-20a3-4b1a-b596-c072e89c027d
@@ -112,7 +113,9 @@ image.alt.vi: Dung nham cam rực chảy trên đá đen
 
 ## Học
 
-> Bốn ô: to và nhỏ (ý một), gần và xa (ý hai), chớp trước sấm sau (ý ba), đếm giây (cách nghĩ, có câu an toàn ngắn).
+> Câu hỏi trục: How can we tell how far away a storm is? · Làm sao biết cơn giông ở xa hay ở gần?
+
+> Bốn ô: to và nhỏ (ý một), gần và xa (ý hai), chớp trước sấm sau (ý ba), đếm giây (cách nghĩ, có câu an toàn ngắn). Ô cuối Count the seconds trả lời câu trục. Câu hỏi dẫn: ví dụ hai ô Flash, then boom ("so why does the boom come late?").
 > Ghép ý chính với ô: ý một ghép ô Loud and soft; ý hai ghép ô Near and far; ý ba ghép ô Flash, then boom (đều nguyên câu). Ô Count the seconds chung "farther", "away" với ý hai (hai từ), ô Near and far chung cả câu, nên không lẫn. Nhờ dev chạy `validate --key-points`.
 
 ### explore
@@ -158,8 +161,9 @@ examples.1.en: near the wolf, the howl is loud
 examples.1.vi: ở gần sói, tiếng tru rất to
 examples.2.en: far away, it is soft and faint
 examples.2.vi: ở xa, tiếng tru nhỏ và mờ dần
-examples.3.en: the sound spreads out and grows weaker
-examples.3.vi: âm thanh toả rộng ra và yếu dần
+examples.3.en: like ripples on a pond, it grows weaker
+examples.3.vi: như vòng sóng trên mặt ao, tiếng yếu dần
+> [CẦN KIỂM] So sánh mới (SK-159): âm thanh đi xa yếu dần như vòng sóng ao lan ra rộng rồi thấp dần, vì năng lượng trải ra trên vòng ngày càng lớn. Chỗ khác: sóng ao nhìn thấy trên mặt phẳng, âm thanh toả ra mọi hướng trong không gian; câu cho bé chỉ nói "yếu dần". Cùng so sánh vòng sóng ao với bài 2. Nguồn (chưa mở): BBC Bitesize KS2 "Volume and distance"; Institute of Physics, "Sound and distance".
 
 #### group explore_thunder
 label.en: Flash, then boom
@@ -175,10 +179,11 @@ image.alt.en: Forked lightning over a wide plain at dusk
 image.alt.vi: Tia sét chẻ nhánh trên đồng rộng lúc chạng vạng
 examples.1.en: the flash and the boom happen together
 examples.1.vi: tia chớp và tiếng sấm xảy ra cùng lúc
-examples.2.en: the light reaches us almost at once
-examples.2.vi: ánh sáng tới chỗ ta gần như ngay lập tức
-examples.3.en: the sound takes longer to arrive
-examples.3.vi: âm thanh cần lâu hơn mới tới nơi
+examples.2.en: so why does the boom come late?
+examples.2.vi: vậy vì sao tiếng sấm tới muộn?
+examples.3.en: in a race, light wins and sound follows
+examples.3.vi: như cuộc chạy đua, ánh sáng thắng, âm thanh theo sau
+> [CẦN KIỂM] So sánh mới (SK-159): ánh sáng và âm thanh như hai người chạy đua từ cùng một chỗ, ánh sáng tới đích trước rất xa. Chỗ khác: ánh sáng nhanh gần một triệu lần âm thanh, "cuộc đua" thật không có người thua kịp; câu cho bé chỉ nói "thắng" và "theo sau". Nguồn (chưa mở): NOAA National Weather Service, "Lightning science: thunder"; NASA Space Place, "How fast is the speed of light?".
 
 #### group explore_count
 label.en: Count the seconds
@@ -270,7 +275,7 @@ image.alt.en: A deer on a rock near the falls
 image.alt.vi: Con hươu trên tảng đá gần thác
 
 #### card arrange_forest
-label.en: Deer at the forest edge
+label.en: Deer by the forest
 label.vi: Hươu ở bìa rừng
 feedback.en: Is this deer nearer than the one on the hill?
 feedback.vi: Con hươu này có gần hơn con trên đồi không?
@@ -278,6 +283,7 @@ image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1: cùng
 image.alt.en: A small deer at the forest edge, farther away
 image.alt.vi: Con hươu nhỏ ở bìa rừng, xa thác hơn
 > `feedback` mọi thẻ tối đa mười từ, không nói ô đúng.
+> SK-159: nhãn `arrange_forest` EN "Deer by the forest" (18 ký tự, trước 23 > 22) cho `arrange_label_long`; nhãn VI giữ (15 ký tự). Thẻ, ảnh, đáp án không đổi.
 
 ## Quiz
 
@@ -300,6 +306,7 @@ explanation_correct.en: Yes! Lightning heats the air, and the air booms.
 explanation_correct.vi: Đúng rồi! Tia sét làm không khí nóng lên và nổ vang.
 explanation_wrong.en: The answer is lightning. Thunder is the sound it makes.
 explanation_wrong.vi: Đáp án là tia sét. Tiếng sấm là âm thanh do sét tạo ra.
+> Dựa trên ô Flash, then boom (`fact`: "Lightning heats the air so fast that it booms.").
 > DOK 1: nhớ `fact` ô Flash, then boom và ví dụ của *Giông, sấm và sét*. Hình câu hỏi app ẩn. Designer kiểm lại từ khoá ảnh gốc `explore_cloud` (dòng ở đây là từ khoá chung).
 
 #### option q1_lightning
@@ -345,10 +352,11 @@ sentence.vi: Ở thật xa, tiếng sói tru nghe {1}.
 answers: q2_quiet
 hint.en: Sounds get weaker as they travel. Which word?
 hint.vi: Âm thanh yếu dần khi đi xa. Từ nào?
-explanation_correct.en: Yes! Far away, the howl sounds quiet.
-explanation_correct.vi: Đúng rồi! Ở xa, tiếng tru nghe nhỏ.
+explanation_correct.en: Yes! The farther a sound goes, the weaker it gets.
+explanation_correct.vi: Đúng rồi! Âm thanh đi càng xa thì càng yếu.
 explanation_wrong.en: The answer is quiet. Far sounds are weaker.
 explanation_wrong.vi: Đáp án là nhỏ. Âm thanh ở xa yếu hơn.
+> Dựa trên ô Near and far ("far away, it is soft and faint").
 > Câu Từ mới (SK-047): ô trống là từ core `quiet`. Ba thẻ cùng là tính từ, cùng ảnh chụp. Hình câu hỏi app ẩn.
 
 #### bank q2_quiet
@@ -394,6 +402,7 @@ explanation_correct.en: Yes! The waterfall and the crashing waves shake hard.
 explanation_correct.vi: Đúng rồi! Thác nước và sóng đập rung rất mạnh.
 explanation_wrong.en: The waterfall and the waves. Big shakes are loud.
 explanation_wrong.vi: Đáp án là thác nước và sóng. Rung mạnh thì tiếng to.
+> Dựa trên ô Loud and soft ("a huge waterfall shakes the air hard", "a light drizzle patters softly"); sóng đập vào đá từ bài 1 ô Nature's sounds.
 > DOK 2: áp ý chính một vào vật mới. **Hai đáp án đúng.** Hình câu hỏi app ẩn.
 
 #### option q3_falls
@@ -449,6 +458,7 @@ explanation_correct.en: Yes! First the flash, then the boom arrives later.
 explanation_correct.vi: Đúng rồi! Tia chớp trước, tiếng sấm tới sau.
 explanation_wrong.en: Flash, rabbit sees it, sound travels, rabbit hears it.
 explanation_wrong.vi: Chớp loé, thỏ thấy chớp, tiếng sấm đi tới, thỏ nghe thấy.
+> Dựa trên ô Flash, then boom ("in a race, light wins and sound follows") và ô Count the seconds.
 > DOK 2: áp ý chính ba vào chuỗi. Bốn hình giấy cắt cùng cảnh (đồi xa, một con thỏ phía trước), thẻ dọc khoảng 0,72:1. Hình câu hỏi app ẩn.
 
 #### item q4_hear
@@ -498,6 +508,7 @@ explanation_wrong.en: It is false. A quick boom means a close storm.
 explanation_wrong.vi: Câu này sai. Sấm tới ngay nghĩa là cơn giông ở gần.
 feedback_true.en: Far thunder must travel a long way. Is it quick?
 feedback_true.vi: Sấm ở xa phải đi một quãng dài. Nó có tới ngay không?
+> Dựa trên ô Count the seconds ("a slow boom means the storm is far").
 > DOK 2: áp ô Count the seconds. Đáp án **Sai** (cân Đúng/Sai cả chủ đề). Ảnh là cơn giông xa nên bé phải nghĩ, không nhìn ảnh mà đoán. Mười từ EN. `explanation_correct` đứng một mình được (ý đúng).
 
 ### q6
@@ -529,6 +540,7 @@ explanation_wrong.en: Na mixed it up. Thunder starts with the flash, but travels
 explanation_wrong.vi: Na nhầm rồi. Sấm bắt đầu cùng tia chớp, nhưng đi chậm hơn.
 feedback_true.en: The boom starts with the flash. Why does it arrive late?
 feedback_true.vi: Tiếng nổ bắt đầu cùng tia chớp. Vì sao nó tới muộn?
+> Dựa trên ô Flash, then boom ("the flash and the boom happen together"; "in a race, light wins and sound follows").
 > DOK 3: bắt lỗi "nghe sau nghĩa là xảy ra sau". Lời Na hai câu, bảy và bốn từ. `hint` hỏi so sánh (không phải câu có/không), bé vẫn phải nối "đi chậm hơn" với "tới sau". `explanation_correct` đúng chữ `correction` của `thunder_comes_later`. `explanation_wrong` câu hai mười từ.
 
 ## Từ vựng
@@ -603,7 +615,7 @@ image.alt.vi: Hai con khỉ rú ngồi trên cành cây
 - **Ảnh mới cần tìm (sáu):** ô Học `explore_big` (thác Victoria), `explore_far` (sói nhỏ xíu tru giữa thung lũng tuyết, ban ngày), `explore_thunder` (sét chẻ nhánh trên đồng), `explore_count` (giông xa lúc hoàng hôn, không thấy tia chớp); lựa chọn `q3_snow`; thẻ `howler_monkey_card` (hai con khỉ rú ngồi, ngậm miệng).
 - **Ảnh mượn:** `explore_far` (bài 3, w1); `tray_snow`, `tray_firefly`, `tray_lava`, `explore_sun` (*Nguồn sáng trong tự nhiên*); hình câu q4 (ẩn) nay dùng lại thẻ `q4_flash`; `q1_cloud` (*Nhật thực và nguyệt thực*; SK-117 lô 3, khoá cũ `tray_cloud_sun`); `explore_cloud`, `explore_lightning` (*Giông, sấm và sét*); `w1` (*Vì sao ta phải thở*); `q1_moon` (*Trái Đất quay quanh Mặt Trời*); `tray_wolf`, `q3_butterfly`, `explore_nature` (bài 1); `tray_honey` (*Thể rắn, lỏng và khí*); `explore_recall` (*Cây thích nghi với nơi khó*).
 - **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_big` ba (ô Học, lựa chọn q3, từ loud); `explore_far` ba (ô Học, thẻ từ q2, từ quiet); `explore_thunder` ba (ô Học, hình câu q6, từ thunder); `explore_count` ba (ô Học, hình câu q5, từ distance).
-- **Đúng khoa học:** ảnh `explore_big` phải là thác Victoria (vì `fact` nói tên thác); sét đánh xuống đồng trống, không đánh vào người, nhà, cây đơn độc; trong chuỗi q4 tia chớp và vòng âm thanh không cùng khung (ánh sáng tới trước).
+- **Đúng khoa học:** ảnh `explore_big` phải là thác Victoria (SK-159: `fact` không gọi tên thác, chỉ nói "tên địa phương của thác này nghĩa là làn khói biết gầm"; chữ đó chỉ đúng với thác Victoria, tên Mosi-oa-Tunya, nên ảnh vẫn phải đúng thác Victoria; không đổi `fact`); sét đánh xuống đồng trống, không đánh vào người, nhà, cây đơn độc; trong chuỗi q4 tia chớp và vòng âm thanh không cùng khung (ánh sáng tới trước).
 - **Màu:** Học: To và nhỏ `do_son`, Gần và xa `gi_dong`, Chớp rồi mới sấm `vang_hoe`, Đếm từng giây `cham`.
 
 ## Ghi chú cho dev

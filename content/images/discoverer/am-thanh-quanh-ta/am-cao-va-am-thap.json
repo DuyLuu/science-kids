@@ -55,22 +55,6 @@
       },
       "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; chim cổ đỏ châu Âu (European robin) mỏ mở đang hót. Nguồn 2048x1536."
     },
-    "learn.explore.explore_rumble": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Asian elephant calf nursing from its mother in Jim Corbett National Park",
-      "author": "Panchalmaulik01",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0,
-        "top": 0.05,
-        "width": 1,
-        "height": 0.909
-      },
-      "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; voi châu Á mẹ và con đứng sát nhau (voi con đang bú). Nguồn 3665x4032."
-    },
     "learn.explore.explore_speed": {
       "own": {
         "file": "content/images/own/am-thanh-quanh-ta/am-cao-va-am-thap.learn.explore.explore_speed.jpg",
@@ -99,7 +83,36 @@
       "same_as": "learn.explore.explore_birds"
     },
     "tray.tray_low": {
-      "same_as": "learn.explore.explore_rumble"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Asian elephant calf nursing from its mother in Jim Corbett National Park",
+      "author": "Panchalmaulik01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.01,
+        "width": 0.6,
+        "height": 0.545
+      },
+      "note": "SK-159 (designer 10/12, theo P4): giỏ Low sound chỉ thấy voi mẹ (đầu, tai, lưng; không có voi con) vì q5 nói voi con kêu cao hơn mẹ. Cùng nguồn và giấy phép với q5 (trang gốc Commons đã mở 10/12: CC BY 4.0, tác giả Panchalmaulik01). Khung 1:1; crop 0.6x0.545 từ góc trên trái, đáy crop nằm trên đỉnh đầu voi con. Nguồn 3665x4032."
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Asian_elephant_calf_nursing_from_its_mother_in_Jim_Corbett_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Asian elephant calf nursing from its mother in Jim Corbett National Park",
+      "author": "Panchalmaulik01",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.909
+      },
+      "note": "SK-159 (designer 10/12, theo P4): ảnh cặp voi mẹ và voi con cho q5 (tách khỏi giỏ tray_low, crop cũ của dev). Khung 1:1; voi châu Á mẹ và con đứng sát nhau (voi con đang bú)."
     },
     "tray.tray_mouse": {
       "source": "Wikimedia Commons",
@@ -174,8 +187,7 @@
       "lesson": "am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong"
     },
     "q1": {
-      "same_as": "explore_ground",
-      "lesson": "am-thanh-quanh-ta/am-thanh-di-toi-tai"
+      "same_as": "learn.explore.explore_size"
     },
     "q1.q1_low": {
       "same_as": "tray.tray_bullfrog"
@@ -274,9 +286,6 @@
       "title": "A middle-sized frog calling on a lily pad",
       "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Giấy cắt style E, script design/illustrations/am-thanh-quanh-ta/bai5.mjs (vòng cung từ kit14.mjs, mảnh riêng ở kit57.mjs); không chữ, số, mũi tên, nét viền; bóng giấy nướng sẵn."
     },
-    "q5": {
-      "same_as": "learn.explore.explore_rumble"
-    },
     "q6": {
       "same_as": "learn.explore.explore_birds"
     },
@@ -307,6 +316,22 @@
         "height": 1
       },
       "note": "SK-097 designer bài 5–7 (03/12 lượt 7). Khung 1:1; đúng loài ếch coquí (Eleutherodactylus coqui) trên lá xanh, không thấy túi kêu phồng (không có ảnh coquí đang kêu hợp giấy phép). Nguồn 1600x1052."
+    },
+    "learn.explore.explore_loud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cabin_Coulee_Thunderstorm_(48433188642).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Cabin_Coulee_Thunderstorm_%2848433188642%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cabin Coulee Thunderstorm (48433188642)",
+      "author": "USFWS Mountain Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Cabin_Coulee_Thunderstorm_(48433188642).jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-159 (designer 10/12): ảnh mới thay ảnh voi cũ. Trang gốc Commons đã mở 10/12: Public domain (ảnh của U.S. Fish and Wildlife Service, chụp Paula Gouse/USFWS, Charles M. Russell National Wildlife Refuge). Mây giông sẫm trên đồi cỏ rộng, không sét, không người, không nhà, không cột điện, không chữ. Khung 1:1; crop 0.75x1 từ left 0.2 giữ mảng mây tối và cây thông nhỏ. Nguồn 1632x1224."
     }
   }
 }

@@ -19,25 +19,26 @@ vi: Âm cao và âm thấp: tiếng chim, tiếng ếch
 ## Mục tiêu
 en: I can tell high sounds from low sounds.
 vi: Em phân biệt được âm cao và âm thấp.
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-097, ngày 03/12/2026. Mọi dòng `id:` để trống.
-> Lesson Oak *higher-and-lower-sounds*, *changing-the-pitch-of-sounds* (chỉ lấy mục tiêu). Bỏ phần đổi cao độ bằng nhạc cụ, ống hút, chai nước (G2, G3): bé so cao thấp bằng tiếng con vật. Không có đơn vị héc.
-> Tách rõ cao/thấp với to/nhỏ (bài 4): misconception `high_means_loud` ở câu q6, Na nói đúng.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-097, ngày 03/12/2026; viết lại SK-159 ngày 10/12/2026. Mọi dòng `id:` mới để trống.
+> Lesson Oak *higher-and-lower-sounds*, *changing-the-pitch-of-sounds* (chỉ lấy mục tiêu). Bỏ phần đổi độ cao bằng nhạc cụ, ống hút, chai nước (G2, G3): bé so cao thấp bằng tiếng con vật. Không có đơn vị héc.
+> Tách rõ cao/thấp với to/nhỏ (bài 4): misconception `high_means_loud` ở câu q6, Na nói đúng; nay có ô Học riêng "High is not loud" (K10).
 
 ## Ý chính
-1.en: Songbirds sing high notes. Bullfrogs croak low notes.
-1.vi: Chim hót ra những nốt cao. Ễnh ương kêu những nốt thấp.
+1.en: A songbird sings high. A bullfrog croaks low.
+1.vi: Chim hót giọng cao. Ễnh ương kêu giọng trầm.
 2.en: Fast vibrations make high sounds. Slow vibrations make low sounds.
 2.vi: Rung nhanh thì tiếng cao. Rung chậm thì tiếng thấp.
-3.en: Small animals often vibrate faster. Their voices sound higher.
-3.vi: Con vật nhỏ thường rung nhanh hơn. Giọng của chúng nghe cao hơn.
-> Từ điều bé nghe được (chim cao, ếch trầm) tới nguyên nhân (rung nhanh, rung chậm), rồi tới quy luật cỡ con vật. Bốn và bốn; năm và năm; năm và bốn từ.
-> [CẦN KIỂM] Cao độ phụ thuộc tần số rung; vật hay dây thanh nhỏ, nhẹ thường rung nhanh hơn nên tiếng cao hơn (xu hướng chung, có ngoại lệ, nên dùng "often"). Nguồn (chưa mở): BBC Bitesize KS2 "Pitch"; Bowling và cộng sự 2017, "Body size and vocalization in primates and carnivores", Scientific Reports.
+3.en: Small animals' voices often shake faster. They sound higher.
+3.vi: Cổ họng con vật nhỏ thường rung nhanh hơn. Nghe cao hơn.
+> Từ điều bé nghe được (chim cao, ếch trầm) tới nguyên nhân (rung nhanh, rung chậm), rồi tới quy luật cỡ con vật. Mỗi câu EN ≤ 10 từ (máy kiểm).
+> [CẦN KIỂM] Độ cao của tiếng phụ thuộc tốc độ rung; vật hay dây thanh nhỏ, nhẹ thường rung nhanh hơn nên tiếng cao hơn (xu hướng chung, có ngoại lệ, nên dùng "often"). Nguồn (chưa mở): BBC Bitesize KS2 "Pitch"; Bowling và cộng sự 2017, "Body size and vocalization in primates and carnivores", Scientific Reports.
+> K1–K16 (SK-159, 10/12): bậc **dựng lại** (đổi thứ tự ô Học, bỏ ô voi, thêm ô "High is not loud"). Trước (bản rà B6): trượt K4 (rung nhanh/chậm chưa có so sánh), K5 (chưa có câu trục), K12 (q1, q4 chép câu chính; q2 gợi ý nói quy tắc; q6 hỏi có/không), K10 (q1 hỏi con voi, ô voi không ghép ý; "cao khác to" chưa ở ô nào), K2, K6, K11, K13, K15 nhẹ. Sau: tự chấm 0/16 trượt. K14 = 2 (pitch, peep). Tự soát K3 (pitch đứng sau câu tả cao thấp), K5 (câu hỏi dẫn: ví dụ hai ô High and low "why is a bullfrog's croak so low?" đặt ở ô 1, trước câu trả lời ở ô Fast and slow và Small and big; ô cuối trả lời câu trục; vòng 2 sửa sau tester vòng 1 báo chưa có câu hỏi dẫn), K8, K10, K13 đạt. Vòng 2: ví dụ thước kẻ dựng cảnh (gảy trên mép bàn) rồi mới nêu đầu ngắn/dài (K4); ý ba và câu chính ô Small and big đổi "Small animals' voices often shake faster. They sound higher." (K9; chủ ngữ là giọng, không phải cả con vật). Câu chính ≤ 10 từ; ví dụ ≤ 8 từ; ≤ 3 ví dụ mỗi ô; K16: ô Fast and slow có "hundreds" (không số cụ thể).
 
 ## Khởi động
 
 > Hai câu, DOK một, hai format. Bài này là bài thứ tám mươi chín của Discoverer.
-> - w1 ôn bài 4 (hôm trước): âm thanh nhỏ dần khi đi xa. Đáp án Sai.
-> - w2 ôn *Sinh vật ở sông và hồ* (hai mươi hai bài trước, mốc "khoảng một tháng"): nòng nọc là ếch con. Nối sang tiếng ếch của bài này.
+> - w1 ôn bài 4 (hôm trước): âm thanh nhỏ dần khi đi xa. Đáp án Sai. Bài 4 do content-editor O sửa: ô nói "đi xa thì nhỏ dần" và ảnh `explore_far` (sói tru xa) phải giữ (→ content-editor O).
+> - w2 ôn *Sinh vật ở sông và hồ* (hai mươi hai bài trước, mốc "khoảng một tháng"): ếch con là nòng nọc. **Giữ** (SK-159): ý chính hai của bài đó ("Young frogs and dragonflies live underwater") vẫn đứng; ví dụ một ô Lúc nhỏ dưới nước "a tadpole grows legs, then hops onto land"; nối sang tiếng ếch của bài này. Không đổi sang câu ôn rung vì w1 đã ôn bài trong chủ đề.
 
 ### w1
 id: 80334f49-f219-420b-af06-dc4369d663fd
@@ -52,14 +53,15 @@ image.brief: Dùng lại hình `explore_far` ở bài `am-thanh-quanh-ta/to-va-n
 image.alt.en: A tiny wolf howling in a wide, snowy valley
 image.alt.vi: Con sói nhỏ xíu tru giữa thung lũng tuyết rộng
 answer: false
-hint.en: Remember the deer far from the waterfall.
-hint.vi: Em nhớ con hươu ở xa thác nước.
-explanation_correct.en: Yes! Sounds get quieter as they travel farther.
-explanation_correct.vi: Đúng rồi! Âm thanh nhỏ dần khi đi càng xa.
-explanation_wrong.en: It is false. Far sounds are quieter.
-explanation_wrong.vi: Câu này sai. Âm thanh ở xa nghe nhỏ hơn.
+hint.en: Remember a wolf's howl far across the valley.
+hint.vi: Em nhớ tiếng sói tru ở xa, bên kia thung lũng.
+explanation_correct.en: Yes! Sound spreads out, so far away it is quieter.
+explanation_correct.vi: Đúng rồi! Âm thanh lan rộng ra, nên ở xa nghe nhỏ hơn.
+explanation_wrong.en: False. Sound spreads out, so far sounds are quieter.
+explanation_wrong.vi: Câu này sai. Âm thanh lan rộng ra, nên ở xa nghe nhỏ hơn.
 feedback_true.en: Is a far wolf's howl loud or soft?
 feedback_true.vi: Tiếng sói tru ở xa nghe to hay nhỏ?
+> dựa trên bài 4 (`to-va-nho-gan-va-xa`): ý chính hai "đi xa thì nhỏ dần". K12: gợi ý cũ nhắc con hươu ở xa thác nước, không khớp ảnh sói; nay nhắc đúng cảnh ảnh. K13: giải thích có "so" (dùng lại "spread" của bài 2). Giữ `version` 1 (đáp án, câu hỏi không đổi). Từ "spreads out" đã học (bài 2 thẻ `arrange_spread`).
 
 ### w2
 id: cfa5bd54-6548-46c3-b9a7-a9823ac8980c
@@ -73,13 +75,13 @@ prompt.vi: Hình nào là ếch con?
 image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
 image.alt.en: A lotus flower on a pond
 image.alt.vi: Bông hoa sen trên mặt ao
-hint.en: Baby frogs live in water and have tails.
-hint.vi: Ếch con sống dưới nước và có đuôi.
-explanation_correct.en: Yes! Tadpoles grow up into frogs.
-explanation_correct.vi: Đúng rồi! Nòng nọc lớn lên thành ếch.
-explanation_wrong.en: The tadpoles. They grow up into frogs.
-explanation_wrong.vi: Đáp án là nòng nọc. Chúng lớn lên thành ếch.
-> Ba ảnh mượn, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn.
+hint.en: Think of where baby frogs live and grow legs.
+hint.vi: Em nghĩ ếch con sống ở đâu và mọc chân ra sao.
+explanation_correct.en: Yes! Young frogs live underwater, so they are tadpoles.
+explanation_correct.vi: Đúng rồi! Ếch con sống dưới nước, nên đó là nòng nọc.
+explanation_wrong.en: The tadpoles. Young frogs live underwater until they grow legs.
+explanation_wrong.vi: Đáp án là nòng nọc. Ếch con sống dưới nước cho tới khi mọc chân.
+> dựa trên bài *Sinh vật ở sông và hồ*, ô Lúc nhỏ dưới nước (ý chính hai; ví dụ một). Ba ảnh mượn, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn. K13: câu đúng có "so". `version` giữ 1.
 
 #### option w2_tadpoles
 correct: true
@@ -111,13 +113,16 @@ image.alt.vi: Cá chép bơi trong làn nước xanh
 
 ## Học
 
-> Bốn ô: chim và ễnh ương (ý một), voi gầm trầm (cụ thể, nối bài 2), rung nhanh và rung chậm (ý hai), con vật nhỏ (ý ba).
-> Ghép ý chính với ô: ý một ghép ô High and low; ý hai ghép ô Fast and slow; ý ba ghép ô Small and big (đều nguyên câu). Ô Very low chung "low" với ý một, "rumble" không có ở ý nào. Nhờ dev chạy `validate --key-points`.
+> Câu hỏi trục: Why does a mouse squeak high, but a bullfrog croak low? · Vì sao chuột kêu chít chít cao, còn ễnh ương kêu ộp ộp trầm?
+
+> Bốn ô, **dựng lại** (SK-159): (1) chim và ễnh ương nghe cao, thấp (ý một, mở bằng điều bé đã nghe); (2) cao khác to (chuẩn bị q6, K10; thay ô voi cũ); (3) rung nhanh, rung chậm (ý hai, có so sánh chiếc thước, K4); (4) con vật nhỏ rung nhanh hơn (ý ba, trả lời câu trục, K5).
+> Ghép ý chính với ô: ý một ghép ô High and low; ý hai ghép ô Fast and slow; ý ba ghép ô Small and big (đều nguyên câu). **Vị trí ô ghép vẫn [1, 3, 4]** như dòng 776 `QuizWaveOneTests.swift` (→ ios-dev: không phải đổi). Nhờ dev chạy `validate --key-points`.
+> Ô Very low (voi gầm trầm, "some rumbles are too low to hear", cảm nhận qua chân) **bỏ**: không ghép ý nào, mở ý khó (âm thấp tới mức không nghe được), q1 hỏi nó là chi tiết nhắc qua (K10). Ảnh `explore_rumble` chuyển thành ảnh giỏ `tray_low` (hai chỗ: giỏ, câu q5).
 
 ### explore
 id: d3bac9e4-a637-4d96-8bd3-fd4d065754f2
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -126,39 +131,41 @@ complete_when: all_seen
 label.en: High and low
 label.vi: Cao và thấp
 color: vang_hoe
-sentence.en: Songbirds sing high notes. Bullfrogs croak low notes.
-sentence.vi: Chim hót ra những nốt cao. Ễnh ương kêu những nốt thấp.
-fact.en: Many birds sing together at dawn, the dawn chorus.
-fact.vi: Lúc rạng sáng, nhiều loài chim cùng hót, gọi là bản hợp xướng bình minh.
-> [CẦN KIỂM] "Dawn chorus": nhiều loài chim hót rộ lúc rạng sáng, nhất là mùa sinh sản. Nguồn (chưa mở): Royal Society for the Protection of Birds (RSPB), "The dawn chorus"; Cornell Lab of Ornithology, "Why do birds sing at dawn?".
+sentence.en: A songbird sings high. A bullfrog croaks low.
+sentence.vi: Chim hót giọng cao. Ễnh ương kêu giọng trầm.
+fact.en: Many birds sing together at dawn.
+fact.vi: Lúc rạng sáng, nhiều loài chim cùng hót.
+> [CẦN KIỂM] Nhiều loài chim hót rộ lúc rạng sáng, nhất là mùa sinh sản. Nguồn (chưa mở): Royal Society for the Protection of Birds (RSPB), "The dawn chorus"; Cornell Lab of Ornithology, "Why do birds sing at dawn?". Bỏ cụm "the dawn chorus" khỏi chữ bé (thuật ngữ thừa, K14).
+> [CẦN KIỂM] Tên VI "độ cao của tiếng" cho `pitch` (thay "cao độ", thuật ngữ nhạc; "độ cao của âm" dễ lẫn với "âm cao"). Nguồn: BBC Bitesize KS2 "Pitch"; sách Khoa học tiểu học Việt Nam nói "độ cao của âm"; biên tập chọn "độ cao của tiếng" cho nghe xuôi, chờ người duyệt chuyên môn.
 image.brief: [ảnh] Một con chim nhỏ (chích choè, chim cổ đỏ châu Âu hay chim hét) đậu trên cành, mỏ mở đang hót, cổ hơi phồng, chụp gần ngang tầm; không người, không lồng, không chữ. Giỏ `tray_high` và câu q6 dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): songbird singing on branch beak open
 image.alt.en: A small bird singing on a branch
 image.alt.vi: Chú chim nhỏ đang hót trên cành
 examples.1.en: a songbird sings high and sweet
 examples.1.vi: chim hót cao và trong
-examples.2.en: a bullfrog croaks low and deep
-examples.2.vi: ễnh ương kêu thấp và trầm
-examples.3.en: high or low is called pitch
-examples.3.vi: tiếng cao hay thấp gọi là cao độ
+examples.2.en: why is a bullfrog's croak so low?
+examples.2.vi: vì sao ễnh ương kêu trầm như vậy?
+examples.3.en: how high or low it sounds: its pitch
+examples.3.vi: tiếng cao hay thấp ra sao: đó là độ cao của tiếng
 
-#### group explore_rumble
-label.en: Very low
-label.vi: Thấp thật thấp
+#### group explore_loud
+label.en: High is not loud
+label.vi: Cao không phải là to
 color: gi_dong
-sentence.en: Elephants rumble very low. Some rumbles are too low to hear.
-sentence.vi: Voi gầm gừ rất trầm. Có tiếng trầm tới mức tai người không nghe được.
-fact.en: Other elephants feel these rumbles through their feet.
-fact.vi: Những con voi khác cảm nhận tiếng gầm ấy qua bàn chân.
-> [CẦN KIỂM] Voi phát tiếng rất trầm (một phần dưới ngưỡng nghe của người) và cảm nhận rung qua mặt đất bằng chân. Nguồn (chưa mở): Elephant Listening Project, Cornell Lab of Ornithology, https://www.elephantlisteningproject.org/; O'Connell-Rodwell 2007, "Keeping an ear to the ground", Physiology. Nối bài 2 (đàn voi, mặt đất).
-image.brief: [ảnh] Voi con đang bú voi mẹ, chụp ngang, cả hai con rõ ràng; không người, không xe, không xích, không chữ. Khác ảnh đàn voi `explore_ground` của bài 2. Giỏ `tray_low` và câu q5 dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): elephant calf suckling mother
-image.alt.en: A baby elephant drinking milk from its mother
-image.alt.vi: Voi con đang bú sữa voi mẹ
-examples.1.en: a deep rumble comes from the throat
-examples.1.vi: tiếng gầm trầm phát ra từ cổ họng
-examples.2.en: the rumble travels far through the ground
-examples.2.vi: tiếng gầm đi rất xa qua mặt đất
-examples.3.en: a calf calls higher than its mother
-examples.3.vi: voi con kêu cao hơn voi mẹ
+sentence.en: High is not the same as loud.
+sentence.vi: Tiếng cao không có nghĩa là tiếng to.
+fact.en: Thunder can rumble for many seconds.
+fact.vi: Tiếng sấm có thể gầm gừ nhiều giây liền.
+> [CẦN KIỂM] Sấm kéo dài vài giây tới vài chục giây vì sét dài và âm vọng, tiếng gầm trầm. Nguồn (chưa mở): NOAA National Weather Service, "Thunder"; NOAA SciJinks, "What causes thunder?". `fact` không nói ý sửa q6 (chim ở xa).
+> [CẦN KIỂM] So sánh mới: sấm to nhưng trầm; tiếng muỗi vo ve nhỏ nhưng cao; "rung mạnh thì to, rung nhanh thì cao" (nối bài 4: rung mạnh thì to). Chỗ khác thật: tiếng sấm gồm nhiều tần số, phần mạnh nhất nằm ở vùng trầm; muỗi vo ve nghe nhỏ vì cánh rất nhỏ. Nguồn (chưa mở): BBC Bitesize KS2 "Pitch and volume"; Institute of Physics, "Supporting physics teaching: sound".
+image.brief: [ảnh] Mây giông sẫm màu cuồn cuộn trên cánh đồng hay thảo nguyên phẳng, chụp ngang, nền trời xám; không tia sét đánh xuống, không người, không nhà, không cột điện, không chữ. Ảnh mới, một chỗ (thay ảnh voi con của ô Very low cũ). Từ khoá tìm ảnh (EN): dark thunderstorm clouds over open plain no lightning
+image.alt.en: Dark storm clouds over wide, grassy hills
+image.alt.vi: Mây giông sẫm kéo trên đồi cỏ rộng
+examples.1.en: thunder is loud, but it is low
+examples.1.vi: sấm rất to, nhưng tiếng trầm
+examples.2.en: a mosquito's whine is quiet but high
+examples.2.vi: tiếng muỗi vo ve nhỏ nhưng cao
+examples.3.en: a loud sound can be high or low
+examples.3.vi: tiếng to có thể cao hoặc trầm
 
 #### group explore_speed
 label.en: Fast and slow
@@ -168,35 +175,37 @@ sentence.en: Fast vibrations make high sounds. Slow vibrations make low sounds.
 sentence.vi: Rung nhanh thì tiếng cao. Rung chậm thì tiếng thấp.
 fact.en: A mosquito's wings beat hundreds of times each second.
 fact.vi: Cánh muỗi đập hàng trăm lần mỗi giây.
-> [CẦN KIỂM] Muỗi đập cánh khoảng năm trăm tới tám trăm lần mỗi giây, nên tiếng vo ve cao. Nguồn (chưa mở): Bomphrey và cộng sự 2017, "Smart wing rotation and trailing-edge vortices enable high frequency mosquito flight", Nature; Smithsonian, "Mosquito wingbeats".
+> [CẦN KIỂM] Muỗi đập cánh khoảng năm trăm tới tám trăm lần mỗi giây, nên tiếng vo ve cao. Nguồn (chưa mở): Bomphrey và cộng sự 2017, "Smart wing rotation and trailing-edge vortices enable high frequency mosquito flight", Nature; Smithsonian, "Mosquito wingbeats". Chữ bé chỉ nói "hàng trăm" (K16: số lớn nằm ở dòng `>`).
+> [CẦN KIỂM] So sánh mới (K4, B6): chiếc thước kẻ kẹp mép bàn rồi gảy. Phần thước nhô ra **ngắn** rung nhanh, kêu cao; phần **dài** rung chậm, kêu trầm. Bé tự thử được ở nhà (chữ bé không rủ làm). Chỗ khác thật: thước không phải con vật, chỉ giống ở chỗ "ngắn thì rung nhanh". Nguồn (chưa mở): BBC Bitesize KS2 "Pitch"; Institute of Physics, "Sound and vibration".
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), khung Học: bên trái một con muỗi nhỏ, quanh cánh là nhiều vòng cung giấy mảnh **xếp sát nhau**; bên phải một con ễnh ương to, túi kêu phồng, quanh nó là ít vòng cung giấy dày **cách xa nhau**. Không chữ, không mũi tên, không số. Hình câu q4 (app ẩn) và từ `pitch` dùng lại (ba chỗ).
 image.alt.en: Close rings by a mosquito, wide rings by a frog
 image.alt.vi: Vòng âm thanh dày quanh con muỗi, thưa quanh con ếch
-examples.1.en: a mosquito's wings shake very fast
-examples.1.vi: cánh muỗi rung rất nhanh
-examples.2.en: its whine is high and thin
-examples.2.vi: tiếng vo ve của nó cao và mảnh
-examples.3.en: a bullfrog's throat shakes slowly
-examples.3.vi: cổ họng ễnh ương rung chậm
+examples.1.en: a ruler flicked on a desk edge
+examples.1.vi: chiếc thước gảy trên mép bàn
+examples.2.en: short end sounds high, long end low
+examples.2.vi: đầu ngắn kêu cao, đầu dài kêu trầm
+examples.3.en: a mosquito's wings shake very fast
+examples.3.vi: cánh muỗi rung rất nhanh
 
 #### group explore_size
 label.en: Small and big
 label.vi: Nhỏ và to
 color: cham
-sentence.en: Small animals often vibrate faster. Their voices sound higher.
-sentence.vi: Con vật nhỏ thường rung nhanh hơn. Giọng của chúng nghe cao hơn.
+sentence.en: Small animals' voices often shake faster. They sound higher.
+sentence.vi: Cổ họng con vật nhỏ thường rung nhanh hơn. Nghe cao hơn.
 fact.en: This tiny frog is shorter than your thumb.
 fact.vi: Chú ếch tí hon này còn ngắn hơn ngón tay cái của em.
 > [CẦN KIỂM] Ếch peeper mùa xuân (*Pseudacris crucifer*) dài khoảng hai tới ba xen-ti-mét, tiếng kêu "píp" cao. Nguồn (chưa mở): U.S. National Park Service, "Spring peeper"; Smithsonian's National Zoo, "Spring peeper". `fact` nói về con ếch trong ảnh, nên ảnh phải là ếch peeper.
-image.brief: [ảnh] Một con ếch peeper mùa xuân tí hon bám trên cành cây hay cọng cỏ, túi kêu phồng, chụp gần; không tay người cầm, không chữ. Từ `peep` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): spring peeper calling vocal sac
+> [CẦN KIỂM] So sánh mới (K4): cổ họng nhỏ giống đầu thước ngắn, đều rung nhanh. Chỗ khác thật: cổ họng không phải thước; chỉ là xu hướng ("often"), con vật nhỏ có ngoại lệ. Nguồn (chưa mở): Bowling và cộng sự 2017, Scientific Reports; BBC Bitesize KS2 "Pitch".
+image.brief: [ảnh] Một con ếch peeper mùa xuân tí hon bám trên cành cây hay cọng cỏ, túi kêu phồng, chụp gần; không tay người cầm, không chữ. Từ `peep` và hình câu q1 (app ẩn) dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): spring peeper calling vocal sac
 image.alt.en: A tiny frog calling with a puffed-up throat
 image.alt.vi: Chú ếch tí hon đang kêu, cổ phồng to
-examples.1.en: a tiny frog peeps high
-examples.1.vi: chú ếch tí hon kêu píp píp thật cao
+examples.1.en: a tiny mouse squeaks high
+examples.1.vi: chuột nhắt tí hon kêu chít chít cao
 examples.2.en: a big bullfrog croaks low
-examples.2.vi: con ễnh ương to kêu ộp ộp thật trầm
-examples.3.en: a lion cub's roar is higher than a lion's
-examples.3.vi: sư tử con gầm cao hơn sư tử bố
+examples.2.vi: ễnh ương to kêu ộp ộp trầm
+examples.3.en: small throats are like short ruler ends
+examples.3.vi: cổ họng nhỏ giống đầu thước ngắn
 
 ### new_words
 id: f966bb37-8a65-4034-ae29-dc449dcb9a0e
@@ -208,8 +217,9 @@ term_keys: high, low, pitch
 
 ## Chơi
 
-> Xếp vào hai giỏ (`sort_into_groups`): "High sound" · "Tiếng cao" và "Low sound" · "Tiếng thấp". Sáu thẻ, ba và ba, toàn ảnh chụp. Bậc 3 theo lộ trình: thẻ không có gợi ý cỡ hay tên trong giỏ; bé áp ý ba (con nhỏ thường cao) cho con vật mới, và phải bỏ qua độ to (sư tử gầm to nhưng thấp; dế kêu nhỏ nhưng cao).
-> Thẻ khó: sư tử (to và thấp), dế (nhỏ tiếng và cao). Ảnh giỏ là ảnh ô Học (chim hót, voi).
+> Xếp vào hai giỏ (`sort_into_groups`): "High sound" · "Tiếng cao" và "Low sound" · "Tiếng thấp". Sáu thẻ, ba và ba, toàn ảnh chụp. Bậc 3 theo lộ trình: thẻ không có gợi ý cỡ hay tên trong giỏ; bé áp ý ba (con nhỏ thường cao) cho con vật mới, và phải bỏ qua độ to (sư tử gầm to nhưng thấp; dế kêu nhỏ nhưng cao: ô Học "High is not loud" đã nêu ý bằng sấm và muỗi, không dùng sư tử, dế).
+> Thẻ khó: sư tử (to và thấp), dế (nhỏ tiếng và cao). Ảnh giỏ là ảnh ô Học (chim hót) và ảnh voi mẹ con (chuyển từ ô Very low cũ sang giỏ `tray_low`).
+> Chữ Chơi **không đổi** (SK-159): `version` giữ 1.
 
 ### tray
 id: cb403087-73d3-4bfa-ba25-e20ed7f08ff8
@@ -221,7 +231,7 @@ messages.start.en: Think of each animal's size. Then sort its voice.
 messages.start.vi: Em nghĩ xem mỗi con vật to hay nhỏ. Rồi xếp tiếng của nó.
 messages.done.en: Great! Small animals often sound high. Big ones sound low.
 messages.done.vi: Tuyệt! Con vật nhỏ thường kêu cao. Con vật to kêu trầm.
-> `prompt` tám từ; `start` năm và bốn từ; `done` năm và bốn từ. Chữ mới, **cần clip**.
+> `prompt` tám từ; `start` năm và bốn từ; `done` năm và bốn từ. Chữ giữ nguyên, **clip cũ dùng lại**.
 
 #### group tray_high
 label.en: High sound
@@ -235,9 +245,9 @@ image.alt.vi: Chú chim nhỏ đang hót trên cành
 label.en: Low sound
 label.vi: Tiếng thấp
 color: gi_dong
-image.brief: Dùng lại hình `explore_rumble`. Từ khoá tìm ảnh (EN): elephant calf suckling mother
-image.alt.en: A baby elephant drinking milk from its mother
-image.alt.vi: Voi con đang bú sữa voi mẹ
+image.brief: [ảnh] Chỉ một con voi trưởng thành (crop voi mẹ từ ảnh mẹ con của q5, SK-159 P4), chụp ngang; không người, không xe, không xích, không chữ. Khác ảnh đàn voi `explore_ground` của bài 2. **Ảnh gốc chuyển chỗ** từ ô Học `explore_rumble` (đã bỏ) sang giỏ này; câu q5 dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): elephant calf suckling mother
+image.alt.en: A big elephant standing by the water
+image.alt.vi: Con voi lớn đứng bên mặt nước
 
 #### item tray_mouse
 label.en: Mouse
@@ -304,28 +314,30 @@ image.alt.vi: Sư tử gầm trên đồng cỏ khô
 ## Quiz
 
 > Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `fill_blank_bank` (q1), `single_choice` (q2, q4), `multi_choice` (q3, **một** đáp án đúng), `true_false` (q5 Đúng, q6 Đúng lời Na).
-> Ảnh hiện trong lượt không lặp: w1 `explore_far` (bài 4); w2 ba ảnh *Sinh vật ở sông và hồ*; q1 `explore_ground` (bài 2) và ba thẻ; q2 `explore_air` (bài 2) và ba ảnh thẻ Chơi; q3 `tray_hummingbird` và bốn ảnh bài 1; q4 bốn hình giấy cắt; q5 `explore_rumble`; q6 `explore_birds`.
+> Ảnh hiện trong lượt không lặp: w1 `explore_far` (bài 4); w2 ba ảnh *Sinh vật ở sông và hồ*; q1 ba thẻ (`explore_size` là hình câu, app ẩn); q2 `explore_air` (bài 2, ẩn) và ba ảnh thẻ Chơi; q3 `tray_hummingbird` (ẩn) và bốn ảnh bài 1; q4 bốn hình giấy cắt; q5 `tray_low`; q6 `explore_birds`.
+> **Đổi so với bản cũ (SK-159):** q1 hỏi tiếng ễnh ương (cũ: tiếng voi, không còn ô Học) → `version` 2; q1, q2, q4, q5, q6 viết lại gợi ý, giải thích (K12, K13); q3, q4, q5, q6 giữ câu hỏi, đáp án.
 
 ### q1
 id: 504dcb29-177d-4ba1-8727-bae16940dc54
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `explore_ground` ở bài `am-thanh-quanh-ta/am-thanh-di-toi-tai`. Từ khoá tìm ảnh (EN): elephant herd walking by river
-image.alt.en: A herd of elephants walking beside a river
-image.alt.vi: Đàn voi đi bên bờ sông
-sentence.en: An elephant's rumble is very {1}.
-sentence.vi: Tiếng gầm của voi rất {1}.
+image.brief: Dùng lại hình `explore_size`. Từ khoá tìm ảnh (EN): spring peeper calling vocal sac
+image.alt.en: A tiny frog calling with a puffed-up throat
+image.alt.vi: Chú ếch tí hon đang kêu, cổ phồng to
+sentence.en: A bullfrog's croak is very {1}.
+sentence.vi: Tiếng kêu của ễnh ương rất {1}.
 answers: q1_low
-hint.en: Elephants are big. Their throats shake slowly.
-hint.vi: Voi rất to. Cổ họng voi rung chậm.
-explanation_correct.en: Yes! An elephant's rumble is very low.
-explanation_correct.vi: Đúng rồi! Tiếng gầm của voi rất trầm.
-explanation_wrong.en: The answer is low. Big, slow shakes sound low.
-explanation_wrong.vi: Đáp án là thấp. Rung chậm thì tiếng trầm.
-> Câu Từ mới (SK-047): ô trống là từ core `low`. Thẻ `high` là đối nghĩa (bé vừa học cả hai); thẻ thứ ba khác loại. Hình câu hỏi app ẩn.
+hint.en: Compare a bullfrog with a songbird.
+hint.vi: Em so ễnh ương với chim hót.
+explanation_correct.en: Yes! Its big throat shakes slowly, so it sounds low.
+explanation_correct.vi: Đúng rồi! Cổ họng to rung chậm nên tiếng trầm.
+explanation_wrong.en: Low. A bullfrog shakes slowly, so its voice is low.
+explanation_wrong.vi: Đáp án là thấp. Ễnh ương rung chậm nên giọng trầm.
+> dựa trên ô High and low (ễnh ương kêu trầm). Câu Từ mới (SK-047): ô trống là từ core `low`. Thẻ `high` là đối nghĩa (bé vừa học cả hai); thẻ thứ ba khác loại. Hình câu hỏi app ẩn. K12: gợi ý bảo so hai con vật, không chép câu chính. K13: có "so".
+> `version` 1 → 2: hỏi điều khác (trước: "An elephant's rumble is very {1}", voi không còn trong ô Học). Đáp án vẫn `q1_low`; `id` các thẻ giữ.
 
 #### bank q1_low
 label.en: low
@@ -337,8 +349,8 @@ image.alt.vi: Con ễnh ương to ngồi ở mép ao
 #### bank q1_high
 label.en: high
 label.vi: cao
-feedback.en: High sounds come from fast, small shakes.
-feedback.vi: Tiếng cao do rung nhanh, rung nhỏ.
+feedback.en: High sounds come from fast shakes, not slow ones.
+feedback.vi: Tiếng cao do rung nhanh, không phải rung chậm.
 image.brief: Dùng lại hình `tray_nestlings`. Từ khoá tìm ảnh (EN): fieldfare nestlings in nest
 image.alt.en: Two baby birds sitting in a nest
 image.alt.vi: Hai chú chim non nằm trong tổ
@@ -362,13 +374,13 @@ prompt.vi: Con vật nào có giọng rất trầm?
 image.brief: Dùng lại hình `explore_air` ở bài `am-thanh-quanh-ta/am-thanh-di-toi-tai`. Từ khoá tìm ảnh (EN): gibbon swinging rainforest canopy
 image.alt.en: A gibbon swinging high in the rainforest
 image.alt.vi: Con vượn đu cành trên cao giữa rừng mưa
-hint.en: Look for the biggest animal.
-hint.vi: Em tìm con vật to nhất.
-explanation_correct.en: Yes! A big alligator bellows very low.
-explanation_correct.vi: Đúng rồi! Cá sấu to rống rất trầm.
-explanation_wrong.en: The alligator. Its big body makes a low bellow.
-explanation_wrong.vi: Đáp án là cá sấu. Thân to tạo tiếng rống trầm.
-> DOK 1: nhớ lại kết quả màn Chơi. Hình câu hỏi app ẩn.
+hint.en: Remember the sorting game. Who is biggest?
+hint.vi: Em nhớ trò xếp tiếng. Con nào to nhất?
+explanation_correct.en: Yes! It is the biggest, so its voice is lowest.
+explanation_correct.vi: Đúng rồi! Nó to nhất nên giọng nó trầm nhất.
+explanation_wrong.en: The alligator. Big bodies shake slowly, so they sound low.
+explanation_wrong.vi: Đáp án là cá sấu. Thân to rung chậm nên tiếng trầm.
+> dựa trên ô Small and big (con vật to rung chậm, giọng trầm) và màn Chơi. DOK 1: nhớ kết quả màn Chơi (cá sấu Mỹ ở giỏ thấp). Hình câu hỏi app ẩn. K12: gợi ý nhắc trò Chơi, không nói quy tắc. K13: giải thích có "so". Giữ `version` 1.
 
 #### option q2_alligator
 correct: true
@@ -380,8 +392,8 @@ image.alt.vi: Cá sấu Mỹ nổi sát mặt nước
 
 #### option q2_mouse
 correct: false
-feedback.en: A mouse is tiny. Its squeak is high.
-feedback.vi: Chuột nhắt rất nhỏ. Tiếng chít chít của nó cao.
+feedback.en: A mouse is tiny, so its squeak is high.
+feedback.vi: Chuột nhắt rất nhỏ nên tiếng chít chít của nó cao.
 label.en: a mouse
 label.vi: chuột nhắt
 image.brief: Dùng lại hình `tray_mouse`. Từ khoá tìm ảnh (EN): harvest mouse on wheat stalk
@@ -390,8 +402,8 @@ image.alt.vi: Con chuột nhắt bám trên cọng cỏ
 
 #### option q2_cricket
 correct: false
-feedback.en: A cricket chirps high and thin.
-feedback.vi: Dế kêu cao và mảnh.
+feedback.en: A cricket is small, so it chirps high.
+feedback.vi: Dế nhỏ nên kêu cao.
 label.en: a cricket
 label.vi: con dế
 image.brief: Dùng lại hình `explore_stop` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): field cricket on leaf close up
@@ -410,13 +422,13 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `tray_hummingbird` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): hummingbird hovering flower blurred wings
 image.alt.en: A hummingbird hovering by a flower
 image.alt.vi: Chim ruồi bay đứng bên bông hoa
-hint.en: Which tiny wings move faster than you can see?
+hint.en: Which tiny wings move too fast to see?
 hint.vi: Đôi cánh tí hon nào chuyển động nhanh tới mức mắt không theo kịp?
-explanation_correct.en: Yes! Only the mosquito. Its tiny wings beat very fast.
-explanation_correct.vi: Đúng rồi! Chỉ có con muỗi. Cánh tí hon của nó đập rất nhanh.
-explanation_wrong.en: Only the mosquito. Very fast wings make a high whine.
-explanation_wrong.vi: Chỉ có con muỗi. Cánh đập rất nhanh tạo tiếng vo ve cao.
-> DOK 2: áp ý hai. **Một đáp án đúng** (bé không được mặc định "chọn nhiều thì đúng"). Bốn ảnh mượn bài 1. Hình câu hỏi app ẩn.
+explanation_correct.en: Yes! Its tiny wings shake fast, so it whines high.
+explanation_correct.vi: Đúng rồi! Cánh tí hon của muỗi rung nhanh nên tiếng vo ve cao.
+explanation_wrong.en: The mosquito. Its wings shake fast, so it whines high.
+explanation_wrong.vi: Đáp án là con muỗi. Cánh muỗi rung nhanh nên tiếng vo ve cao.
+> dựa trên ô Fast and slow (cánh muỗi rung rất nhanh; rung nhanh thì cao; rung chậm thì thấp). DOK 2: áp ý hai. **Một đáp án đúng** (bé không được mặc định "chọn nhiều thì đúng"). Bốn ảnh mượn bài 1 (→ content-editor O: giữ khoá `tray_mosquito`, `q3_butterfly`, `q3_owl`, `q3_eagle`, `tray_hummingbird`, `explore_stop`, `tray_lion`). Hình câu hỏi app ẩn. K13: câu đúng, sai có "so". Giữ `version` 1 (đáp án, lựa chọn không đổi).
 
 #### option q3_mosquito
 correct: true
@@ -428,8 +440,8 @@ image.alt.vi: Con muỗi đậu trên một mặt phẳng màu xanh
 
 #### option q3_butterfly
 correct: false
-feedback.en: Butterfly wings flap slowly. We hardly hear them.
-feedback.vi: Cánh bướm vỗ chậm. Ta gần như không nghe thấy.
+feedback.en: Butterfly wings shake slowly, so no high whine.
+feedback.vi: Cánh bướm rung chậm nên không có tiếng vo ve cao.
 label.en: a butterfly
 label.vi: con bướm
 image.brief: Dùng lại hình `q3_butterfly` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): butterfly in flight wildflowers
@@ -438,8 +450,8 @@ image.alt.vi: Con bướm bay trên hoa dại
 
 #### option q3_owl
 correct: false
-feedback.en: An owl flies almost silently. Its wings beat slowly.
-feedback.vi: Cú bay gần như không có tiếng. Cánh cú vỗ chậm.
+feedback.en: Owl wings shake slowly, so they make no whine.
+feedback.vi: Cánh cú rung chậm nên không kêu vo ve.
 label.en: an owl
 label.vi: con cú
 image.brief: Dùng lại hình `q3_owl` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): barn owl flying over bushes
@@ -448,8 +460,8 @@ image.alt.vi: Cú lợn bay thấp trên bụi cây
 
 #### option q3_eagle
 correct: false
-feedback.en: An eagle glides with big, slow wings.
-feedback.vi: Đại bàng lượn với đôi cánh to, vỗ chậm.
+feedback.en: Big eagle wings shake slowly, so no high whine.
+feedback.vi: Cánh đại bàng to và rung chậm nên không kêu vo ve cao.
 label.en: an eagle
 label.vi: đại bàng
 image.brief: Dùng lại hình `q3_eagle` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): eagle soaring wings spread
@@ -466,18 +478,18 @@ prompt.vi: Ba chú ếch cùng kêu. Chú nào kêu cao nhất?
 image.brief: Dùng lại hình `explore_speed`. Từ khoá tìm ảnh (EN): paper cut mosquito frog sound rings
 image.alt.en: Close rings by a mosquito, wide rings by a frog
 image.alt.vi: Vòng âm thanh dày quanh con muỗi, thưa quanh con ếch
-hint.en: Small things often shake faster.
-hint.vi: Vật nhỏ thường rung nhanh hơn.
-explanation_correct.en: Yes! The tiny frog vibrates fastest, so it sounds highest.
-explanation_correct.vi: Đúng rồi! Chú ếch tí hon rung nhanh nhất, nên kêu cao nhất.
-explanation_wrong.en: The tiny frog. Small frogs often sound higher.
-explanation_wrong.vi: Đáp án là chú ếch tí hon. Ếch nhỏ thường kêu cao hơn.
-> DOK 2: áp ý ba. Ba hình giấy cắt cùng kiểu, chỉ khác cỡ ếch; **không vẽ vòng âm thanh** (bé suy từ cỡ). Hình câu hỏi (giấy cắt, app ẩn) cùng kiểu hình với lựa chọn.
+hint.en: Think of the short end of a ruler.
+hint.vi: Em nghĩ tới đầu ngắn của chiếc thước.
+explanation_correct.en: Yes! It is the smallest, so its voice shakes fastest.
+explanation_correct.vi: Đúng rồi! Chú ấy nhỏ nhất nên giọng rung nhanh nhất.
+explanation_wrong.en: The tiny frog. Smaller frogs shake faster and sound higher.
+explanation_wrong.vi: Đáp án là chú ếch tí hon. Ếch nhỏ rung nhanh hơn nên kêu cao hơn.
+> dựa trên ô Small and big (con vật nhỏ rung nhanh hơn, giọng cao hơn; cổ họng nhỏ như đầu thước ngắn) và ô Fast and slow (đầu thước ngắn kêu cao). DOK 2: áp ý ba. Ba hình giấy cắt cùng kiểu, chỉ khác cỡ ếch; **không vẽ vòng âm thanh** (bé suy từ cỡ). Hình câu hỏi (giấy cắt, app ẩn). K12: gợi ý trỏ so sánh chiếc thước, không chép câu chính (cũ: "Small things often shake faster" chép ô Học). K13: mọi giải thích có "so" hay so sánh. Giữ `version` 1.
 
 #### option q4_big
 correct: false
-feedback.en: This frog is the biggest. Its throat shakes slowly.
-feedback.vi: Chú ếch này to nhất. Cổ họng nó rung chậm.
+feedback.en: This frog is big, so its voice is low.
+feedback.vi: Chú ếch này to nên giọng trầm.
 label.en: the big frog
 label.vi: chú ếch to
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), khung 5:2 (ô lựa chọn câu ba lựa chọn): một con ếch xanh sẫm to choán gần hết khung, ngồi trên lá súng, túi kêu phồng. Không chữ, không mũi tên, không số, không vòng âm thanh.
@@ -494,8 +506,8 @@ image.alt.vi: Chú ếch tí hon đang kêu trên lá súng
 
 #### option q4_middle
 correct: false
-feedback.en: This frog is middle-sized. Is there a smaller one?
-feedback.vi: Chú ếch này cỡ vừa. Có chú nào nhỏ hơn không?
+feedback.en: It is middle-sized, so its voice is in between.
+feedback.vi: Chú này cỡ vừa nên giọng ở khoảng giữa.
 label.en: the middle frog
 label.vi: chú ếch cỡ vừa
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), khung 5:2: cùng chiếc lá súng, cùng màu ếch, con ếch cỡ vừa chiếm khoảng nửa lá, túi kêu phồng. Không chữ, không mũi tên, không số, không vòng âm thanh.
@@ -509,19 +521,19 @@ version: 1
 dok: 2
 prompt.en: An elephant calf's call is higher than its mother's.
 prompt.vi: Tiếng kêu của voi con cao hơn tiếng của voi mẹ.
-image.brief: Dùng lại hình `explore_rumble`. Từ khoá tìm ảnh (EN): elephant calf suckling mother
+image.brief: Dùng lại hình `tray_low` (voi con và voi mẹ). Từ khoá tìm ảnh (EN): elephant calf suckling mother
 image.alt.en: A baby elephant drinking milk from its mother
 image.alt.vi: Voi con đang bú sữa voi mẹ
 answer: true
-hint.en: Which one is smaller?
-hint.vi: Con nào nhỏ hơn?
-explanation_correct.en: Yes! The small calf vibrates faster, so it sounds higher.
-explanation_correct.vi: Đúng rồi! Voi con nhỏ hơn nên rung nhanh hơn, tiếng cao hơn.
-explanation_wrong.en: It is true. The smaller calf sounds higher.
+hint.en: Think of the small frog and the big one.
+hint.vi: Em nghĩ tới chú ếch nhỏ và chú ếch to.
+explanation_correct.en: Yes! The calf is smaller, so its voice sounds higher.
+explanation_correct.vi: Đúng rồi! Voi con nhỏ hơn nên giọng cao hơn.
+explanation_wrong.en: True. The calf is smaller, so it sounds higher.
 explanation_wrong.vi: Câu này đúng. Voi con nhỏ hơn nên kêu cao hơn.
-feedback_false.en: Think of the tiny frog. Who is smaller here?
-feedback_false.vi: Em nghĩ tới chú ếch tí hon. Ở đây ai nhỏ hơn?
-> DOK 2: áp ý ba vào cặp con vật mới. Chín từ EN.
+feedback_false.en: Small bodies sound higher. Which one is small here?
+feedback_false.vi: Thân nhỏ thì giọng cao hơn. Ở đây con nào nhỏ?
+> dựa trên ô Small and big (con vật nhỏ thường rung nhanh hơn, giọng cao hơn). DOK 2: áp ý ba vào cặp con vật mới (voi con, voi mẹ chưa gặp ở Học: bé phải suy từ quy luật). Mười từ EN. K12: gợi ý trỏ so sánh ếch nhỏ, ếch to (q4), không nói "which is smaller". K13: có "so".
 > [CẦN KIỂM] Voi con kêu cao hơn voi trưởng thành. Nguồn (chưa mở): Stoeger và cộng sự 2012, "Visualizing sound emission of elephant vocalizations", PLOS ONE; Elephant Listening Project.
 
 ### q6
@@ -545,15 +557,15 @@ answer: true
 image.brief: Dùng lại hình `explore_birds`. Từ khoá tìm ảnh (EN): songbird singing on branch beak open
 image.alt.en: A small bird singing on a branch
 image.alt.vi: Chú chim nhỏ đang hót trên cành
-hint.en: Is high the same as loud?
-hint.vi: Cao có giống to không?
+hint.en: Check each part: far away, high, quiet.
+hint.vi: Em kiểm từng phần: ở xa, cao, nhỏ.
 explanation_correct.en: High or low is different from loud or quiet.
 explanation_correct.vi: Cao hay thấp khác với to hay nhỏ.
-explanation_wrong.en: Na is right. A sound can be high and quiet.
-explanation_wrong.vi: Na nói đúng. Một âm thanh có thể vừa cao vừa nhỏ.
-feedback_false.en: Far sounds get quiet. Does a bird's song get lower?
-feedback_false.vi: Âm thanh ở xa nhỏ đi. Tiếng chim có thấp đi không?
-> DOK 3, **Na nói đúng**: bé còn giữ ý sai "cao nghĩa là to" sẽ chọn "Na chưa đúng". Lời Na hai câu, năm và bảy từ; nối bài 4 (xa thì nhỏ). `explanation_correct` đúng chữ `correction` của `high_means_loud`.
+explanation_wrong.en: Na is right. Far sounds are quiet, but still high.
+explanation_wrong.vi: Na nói đúng. Âm thanh ở xa thì nhỏ, nhưng vẫn cao.
+feedback_false.en: Far sounds get quiet. Quiet is not the same as low.
+feedback_false.vi: Âm thanh ở xa nhỏ đi. Nhỏ không có nghĩa là thấp.
+> dựa trên ô High is not loud (cao không phải là to; sấm to mà trầm, muỗi nhỏ mà cao; rung mạnh thì to, rung nhanh thì cao) và bài 4 (xa thì nhỏ dần). DOK 3, **Na nói đúng**: bé còn giữ ý sai "cao nghĩa là to" sẽ chọn "Na chưa đúng". Lời Na hai câu, năm và bảy từ. `explanation_correct` đúng chữ `correction` của `high_means_loud` (miễn K13). K12 (B6): gợi ý cũ "Is high the same as loud?" là câu có/không quyết định đáp án (trái SK-047); nay là một bước suy luận (kiểm từng phần). K13: `explanation_wrong` và `feedback_false` có lý do. Giữ `version` 1 (câu, đáp án không đổi).
 
 ## Từ vựng
 
@@ -583,12 +595,13 @@ image.alt.vi: Con ễnh ương to ngồi ở mép ao
 id: 726554df-9425-4fd8-a3f7-b83f5992379b
 tier: core
 term.en: pitch
-term.vi: cao độ (độ cao thấp của tiếng)
-example.en: A mosquito's whine has a high pitch.
-example.vi: Tiếng vo ve của muỗi có cao độ cao.
+term.vi: độ cao của tiếng
+example.en: Pitch tells us if a sound is high or low.
+example.vi: Độ cao của tiếng cho ta biết tiếng ấy cao hay thấp.
 image.brief: Dùng lại hình `explore_speed`. Từ khoá tìm ảnh (EN): paper cut mosquito frog sound rings
 image.alt.en: Close rings by a mosquito, wide rings by a frog
 image.alt.vi: Vòng âm thanh dày quanh con muỗi, thưa quanh con ếch
+> [CẦN KIỂM] SK-159: `term.vi` đổi "cao độ (độ cao thấp của tiếng)" → "độ cao của tiếng" (thuật ngữ nhạc "cao độ" khó cho bé; đáp ứng nợ B6). Ví dụ EN đổi sang câu định nghĩa ngắn để VI không phải nói "cao độ cao". Nguồn (chưa mở): sách giáo khoa Khoa học tiểu học (bài Độ cao của âm); BBC Bitesize KS2 "Pitch". Nghĩa từ không đổi.
 
 ### peep
 id: 7bd76ef5-f164-443d-b23b-e333b0cc5f88
@@ -624,19 +637,21 @@ image.alt.vi: Chú ếch nhỏ màu nâu trên chiếc lá xanh
   - Ô Học `explore_speed`: con muỗi với nhiều vòng cung giấy mảnh xếp sát; con ễnh ương với ít vòng cung dày cách xa. Đây là cách vẽ "rung nhanh, rung chậm" duy nhất của chủ đề; giữ cùng kiểu vòng cung bài 1, bài 2.
   - Câu q4, ba ô khung 5:2 (câu ba lựa chọn): cùng lá súng, cùng màu ếch, ba cỡ ếch (to, vừa, tí hon). **Không vòng âm thanh** (bé suy từ cỡ).
   - **Không mũi tên, không chữ, không số.**
-- **Ảnh mới cần tìm (tám):** ô Học `explore_birds` (chim hót), `explore_rumble` (voi con đang bú voi mẹ), `explore_size` (ếch peeper); thẻ Chơi `tray_mouse`, `tray_nestlings`, `tray_bullfrog`, `tray_alligator`; thẻ `coqui_card`.
-- **Ảnh mượn:** `explore_far` (bài 4); `tadpole` (từ, trước là `tray_tadpoles`), `tray_nymph`, `q1_carp` (trước là `tray_carp`) (*Sinh vật ở sông và hồ*); `w1_lotus` (*Con vật nuôi trong nhà*); `explore_ground`, `explore_air` (bài 2); `explore_stop`, `tray_lion`, `tray_hummingbird`, `tray_mosquito`, `q3_butterfly`, `q3_owl`, `q3_eagle` (bài 1); `tray_snow` (*Nguồn sáng trong tự nhiên*).
-- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_birds` ba (ô Học, giỏ, q6); `explore_rumble` ba (ô Học, giỏ, q5); `explore_speed` ba (ô Học, hình câu q4, từ pitch); `tray_bullfrog` ba (thẻ, thẻ từ q1, từ low); `tray_nestlings` ba (thẻ, thẻ từ q1, từ high); `explore_size` hai; `tray_mouse`, `tray_alligator`, `explore_stop` (thẻ dế) hai.
-- **Đúng khoa học:** ảnh `explore_size` phải là ếch peeper (vì `fact`); ảnh `explore_rumble` có cả voi mẹ và voi con (câu q5); chim non không có tay người.
-- **Màu:** Học: Cao và thấp `vang_hoe`, Thấp thật thấp `gi_dong`, Nhanh và chậm `do_son`, Nhỏ và to `cham`. Giỏ: Tiếng cao `vang_hoe`, Tiếng thấp `gi_dong`.
+- **Ảnh mới cần tìm (chín):** ô Học `explore_birds` (chim hót), `explore_loud` (**mới, SK-159**: mây giông trên cánh đồng, không sét), `explore_size` (ếch peeper); thẻ Chơi `tray_mouse`, `tray_nestlings`, `tray_bullfrog`, `tray_alligator`; giỏ `tray_low` (voi con và voi mẹ, **chuyển chỗ** từ `explore_rumble`); thẻ `coqui_card`. Chưa chọn ảnh thật cho tám ảnh cũ (SK-097); `explore_loud` là ảnh duy nhất mới thật sự.
+- **Ảnh bỏ:** `explore_rumble` (ô Very low). Ảnh voi con mẹ chuyển sang `tray_low`; **dev gỡ khoá `explore_rumble`** (grep `same_as` chéo chủ đề: không chủ đề nào mượn, đã kiểm trong brief cũ chỉ nói q5, tray_low).
+- **Ảnh mượn:** `explore_far` (bài 4); `tadpole` (từ, trước là `tray_tadpoles`), `tray_nymph`, `q1_carp` (trước là `tray_carp`) (*Sinh vật ở sông và hồ*); `w1_lotus` (*Con vật nuôi trong nhà*); `explore_air` (bài 2); `explore_stop`, `tray_lion`, `tray_hummingbird`, `tray_mosquito`, `q3_butterfly`, `q3_owl`, `q3_eagle` (bài 1); `tray_snow` (*Nguồn sáng trong tự nhiên*). Bỏ `explore_ground` (q1 cũ).
+- **Số chỗ dùng mỗi ảnh (tối đa ba):** `explore_birds` ba (ô Học, giỏ, q6); `tray_low` hai (giỏ, câu q5); `explore_speed` ba (ô Học, hình câu q4, từ pitch); `tray_bullfrog` ba (thẻ, thẻ từ q1, từ low); `tray_nestlings` ba (thẻ, thẻ từ q1, từ high); `explore_size` ba (ô Học, hình câu q1, từ peep); `explore_loud` một; `tray_mouse`, `tray_alligator`, `explore_stop` (thẻ dế) hai.
+- **Đúng khoa học:** ảnh `explore_size` phải là ếch peeper (vì `fact`); ảnh `tray_low` có cả voi mẹ và voi con (câu q5); chim non không có tay người; ảnh mây giông không có tia sét đánh xuống, không người, không nhà (G3).
+- **Màu:** Học: Cao và thấp `vang_hoe`, Cao không phải là to `gi_dong`, Nhanh và chậm `do_son`, Nhỏ và to `cham`. Giỏ: Tiếng cao `vang_hoe`, Tiếng thấp `gi_dong`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
-  - Học: `explore_groups` (bốn nhóm, có `fact`), `word_list` (high, low, pitch).
+  - Học: `explore_groups` (bốn nhóm, có `fact`; **ô thứ hai đổi từ `explore_rumble` sang `explore_loud`, thứ tự ô đổi: High and low, High is not loud, Fast and slow, Small and big**), `word_list` (high, low, pitch).
   - Chơi: `sort_into_groups`, hai giỏ, sáu thẻ. `thinking_tool: cluster`.
   - Khởi động: w1 `true_false` Sai (trỏ bài 4), w2 `single_choice` (trỏ *Sinh vật ở sông và hồ*).
   - Quiz: `fill_blank_bank` (q1), `single_choice` (q2, ba lựa chọn ảnh), `multi_choice` (q3, bốn lựa chọn, **một** đúng), `single_choice` (q4, ba lựa chọn giấy cắt), `true_false` (q5 Đúng; q6 Đúng, `speaker: na`, `misconception: high_means_loud`). DOK 1, 1, 2, 2, 2, 3.
+- **Ghép ý chính (→ ios-dev):** ô ghép vẫn [1, 3, 4] (không phải đổi dòng 776 `QuizWaveOneTests.swift`); xin dev chạy `validate --key-points`.
 - **Thẻ mượn ảnh:** `tray_cricket` dùng ảnh `explore_stop` bài 1, `tray_lion` dùng ảnh `tray_lion` bài 1 (cùng key, khác bài). Cả hai khác ảnh mới nên `image_reused` chỉ tính trong bài này.
-- **Giọng đọc:** nghe thử VI "ễnh ương", "chiêm chiếp", "píp píp", "cô-kí", "cao độ", "hợp xướng"; EN "bullfrog", "coquí", "pitch", "rumble", "bellow", "nestlings".
-- **Từ EN có thể ngoài Starters/Movers:** pitch, vibration, rumble, bellow, whine, peep, chorus, dawn, calf, bullfrog, alligator, songbird.
+- **Giọng đọc:** nghe thử VI "ễnh ương", "chiêm chiếp", "chít chít", "ộp ộp", "píp píp", "cô-kí", "độ cao của tiếng"; EN "bullfrog", "coquí", "pitch", "whine", "ruler", "nestlings".
+- **Từ EN có thể ngoài Starters/Movers:** pitch, vibration, whine, peep, calf, bullfrog, alligator, songbird, thunder.

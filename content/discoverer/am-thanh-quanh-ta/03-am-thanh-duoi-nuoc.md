@@ -32,12 +32,13 @@ vi: Em kể được con vật biển dùng âm thanh dưới nước thế nào
 3.vi: Âm thanh đi tốt trong nước, còn xa hơn trong không khí.
 > Từ con vật bé biết (cá voi) tới nhiều con vật khác, rồi tới quy luật (nước mang âm thanh đi xa). Mười; chín; mười từ.
 > [CẦN KIỂM] Âm thanh trong nước đi nhanh hơn khoảng bốn lần và tắt chậm hơn trong không khí, nên đi xa hơn; tiếng cá voi tấm sừng có thể đi hàng trăm ki-lô-mét. Nguồn (chưa mở): NOAA Ocean Explorer, "How far does sound travel in the ocean?", https://oceanexplorer.noaa.gov/facts/sound.html; Discovery of Sound in the Sea (University of Rhode Island), https://dosits.org/.
+> K1–K16 (SK-159, 10/12): bậc **sửa tại chỗ** (trước trượt K5 chưa có câu trục và ô cuối là ví dụ rời, K10 feedback sao biển "bò chậm" ngoài ô Học, K13 q1, q3 giải thích không có lý do; `drum` 03:156) → sau 0/16 (tự soát, chưa chạy máy). K14 = 1 (beluga; máy HEAD = 1; `underwater`, `song`, `call` là từ thường). K4: ý "nước mang âm thanh xa hơn không khí" không có so sánh an toàn (không có vật quen nào cho bé nhìn thấy âm thanh đi trong nước); tả bằng kết quả (cá voi nghe nhau từ rất xa), không đòi hiểu cơ chế. Tự soát K3, K5, K8, K10, K13 đạt. Câu chính ≤ 10 từ; ví dụ ≤ 8; ≤ 3 ví dụ mỗi ô. Châu lục: cá voi lưng gù, cá voi xanh (mọi đại dương), hải cẩu Weddell (Nam Cực), chim cánh cụt vua (Nam Đại Dương), cá mú (Đại Tây Dương), ếch, hải âu.
 
 ## Khởi động
 
 > Hai câu, DOK một, hai format. Bài này là bài thứ tám mươi bảy của Discoverer.
-> - w1 ôn bài 2 (hôm trước): âm thanh đi qua mặt đất.
-> - w2 ôn *Cá voi và rùa biển đi xa* (ba mươi sáu bài trước, rất xa). Không dùng ảnh cá voi ở w2 để khỏi trùng lượt với câu q6.
+> - w1 ôn bài 2 (hôm trước): âm thanh đi qua mặt đất. Dựa trên bài 2 ô Through the ground ("Sound also travels through solids, like ground and wood.").
+> - w2 ôn *Cá voi và rùa biển đi xa* (ba mươi sáu bài trước, rất xa). Không dùng ảnh cá voi ở w2 để khỏi trùng lượt với câu q6. Dựa trên `dai-duong/ca-voi-va-rua-bien-di-xa` ô Sea turtles ("Mother turtles come to the beach to lay eggs.").
 
 ### w1
 id: 5e303dbd-90ad-44dc-be12-079541d8bc7d
@@ -111,7 +112,9 @@ image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
 
 ## Học
 
-> Bốn ô: cá voi hát (ý một), rạn san hô ồn ào (ý hai), nước mang âm thanh đi xa (ý ba), trên mặt nước (ví dụ so sánh, làm ảnh giỏ "Qua không khí").
+> Câu hỏi trục: Do calls travel through water, air, or both? · Tiếng kêu đi qua nước, không khí, hay cả hai?
+
+> Bốn ô: cá voi hát (ý một), rạn san hô ồn ào (ý hai), nước mang âm thanh đi xa (ý ba), trên mặt nước (so sánh với không khí, làm ảnh giỏ "Qua không khí"). Ô cuối trả lời câu trục: ví dụ ba "so calls travel through both water and air". Câu hỏi dẫn là chính câu trục, nối với đề Chơi.
 > Ghép ý chính với ô: ý một ghép ô Whale songs; ý hai ghép ô Busy reef; ý ba ghép ô Far and wide (đều nguyên câu). Nhờ dev chạy `validate --key-points`.
 
 ### explore
@@ -148,12 +151,12 @@ color: vang_hoe
 sentence.en: Fish, shrimps and seals make sounds under water too.
 sentence.vi: Cá, tôm và hải cẩu cũng tạo ra âm thanh dưới nước.
 fact.en: Some reef fish grunt and croak like frogs.
-fact.vi: Vài loài cá ở rạn san hô kêu ụt ịt như ếch.
+fact.vi: Vài loài cá ở rạn san hô kêu ục ục, ộp ộp như ếch.
 > [CẦN KIỂM] Nhiều loài cá (cá lù đù, cá grunt, cá mú) tạo tiếng bằng cách rung bong bóng cá. Nguồn (chưa mở): Discovery of Sound in the Sea, "How do fish produce sounds?", https://dosits.org/; Smithsonian Ocean, "Fish sounds".
 image.brief: [ảnh] Một rạn san hô đông cá nhiều màu dưới nước trong, có nắng, chụp ngang dưới nước; không thợ lặn, không người, không chữ. Lựa chọn `q3_reef` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): busy coral reef many fish underwater
 image.alt.en: Many colourful fish around a coral reef
 image.alt.vi: Rất nhiều cá nhiều màu quanh rạn san hô
-examples.1.en: some fish drum with a bubble inside them
+examples.1.en: some fish shake a bubble inside them
 examples.1.vi: vài loài cá rung cái bong bóng trong bụng để kêu
 examples.2.en: tiny shrimps snap their claws with a pop
 examples.2.vi: những con tôm nhỏ bập càng kêu tách tách
@@ -166,16 +169,16 @@ label.vi: Đi thật xa
 color: gi_dong
 sentence.en: Sound travels well in water, even farther than in air.
 sentence.vi: Âm thanh đi tốt trong nước, còn xa hơn trong không khí.
-fact.en: In water, sound moves about four times faster.
-fact.vi: Trong nước, âm thanh đi nhanh hơn khoảng bốn lần.
-> [CẦN KIỂM] Khoảng một nghìn năm trăm mét mỗi giây trong nước biển, khoảng ba trăm bốn mươi mét mỗi giây trong không khí. Nguồn (chưa mở): NOAA Ocean Explorer, "Sound in the sea"; Discovery of Sound in the Sea, "How fast does sound travel?".
+fact.en: A blue whale's call can travel very far at sea.
+fact.vi: Tiếng gọi của cá voi xanh có thể đi rất xa trong biển.
+> [CẦN KIỂM] SK-159 vòng 2: fact đổi từ "nhanh hơn bốn lần" (nhanh khác xa, không mốc) sang ví dụ "đi xa". Tiếng gọi tần số thấp của cá voi xanh có thể nghe được ở khoảng cách hàng trăm tới hàng nghìn ki-lô-mét trong điều kiện thuận lợi; "cả một đại dương" là cách nói tròn, cần chuyên môn xem có quá không (nếu quá thì đổi "a very long way"). Nguồn (chưa mở): NOAA Ocean Explorer, "Sound in the sea"; Discovery of Sound in the Sea, "How far does sound travel?". Số cũ (bốn lần, 1 500 so 340 mét mỗi giây) chỉ còn ở dòng này, không còn trong chữ bé đọc. Phiên chính 10/12: chữ bé đọc bỏ cả "cả một đại dương" lẫn số km (Discoverer không dùng đơn vị, `fact_numbers`), chỉ còn "đi rất xa"; số liệu chỉ ở dòng này: nghe được cách hàng trăm km (NOAA, chưa mở).
 image.brief: [ảnh] Biển xanh thẳm nhìn dưới nước, một cá voi cỡ vừa giữa khung, nhiều nước xanh quanh nó, chụp rộng; không thợ lặn, không người, không chữ. Khác ảnh `explore_far_below` của *Biển sâu tối tăm*. Lựa chọn `q2_water` và từ `underwater` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): whale open blue ocean underwater
 image.alt.en: A whale swimming in wide blue water
 image.alt.vi: Một con cá voi bơi giữa làn nước xanh rộng
-examples.1.en: water carries a whale's call very far
-examples.1.vi: nước mang tiếng cá voi đi rất xa
-examples.2.en: whales can hear each other from far away
-examples.2.vi: cá voi nghe được nhau từ rất xa
+examples.1.en: how do whales hear each other far away?
+examples.1.vi: làm sao cá voi nghe được nhau từ rất xa?
+examples.2.en: water carries a whale's call very far
+examples.2.vi: nước mang tiếng cá voi đi rất xa
 examples.3.en: in the dark sea, sound helps more than eyes
 examples.3.vi: ở biển tối, âm thanh giúp ích hơn đôi mắt
 
@@ -193,10 +196,10 @@ image.alt.en: King penguins standing together on a snowy shore
 image.alt.vi: Đàn chim cánh cụt vua đứng trên bờ tuyết
 examples.1.en: a penguin's call travels through the air
 examples.1.vi: tiếng chim cánh cụt đi qua không khí
-examples.2.en: when it dives, it goes quiet
-examples.2.vi: khi lặn xuống nước, nó im lặng
-examples.3.en: gulls call loudly from the rocks
-examples.3.vi: hải âu kêu to trên những mỏm đá
+examples.2.en: gulls call loudly from the rocks
+examples.2.vi: hải âu kêu to trên những mỏm đá
+examples.3.en: so calls travel through both water and air
+examples.3.vi: nên tiếng kêu đi được qua cả nước và không khí
 
 ### new_words
 id: cdb5c022-4080-44d4-bb55-aa99e10a6828
@@ -211,6 +214,7 @@ term_keys: underwater, song, call
 > Xếp vào hai giỏ (`sort_into_groups`): "Through water" · "Qua nước" và "Through air" · "Qua không khí". Sáu thẻ, ba và ba, toàn ảnh chụp. Bậc 2: bé xếp theo **chỗ tiếng kêu đi qua**, không theo chỗ con vật sống.
 > Thẻ gần ranh giới: con ếch sống bên nước nhưng kêu trong không khí; hải cẩu (dưới nước) và sư tử biển (trên đá) trông giống nhau, chỉ khác chỗ đang kêu.
 > Ảnh giỏ là ảnh ô Học (cá voi, chim cánh cụt); không thẻ nào là cá voi hay chim cánh cụt.
+> SK-159: không đổi thẻ, nhãn, ảnh. `drum` ở 03:156 (ví dụ ô Busy reef) đã đổi thành "shake"; `drumming` ở feedback w1 (chim gõ kiến) là chỗ cho phép, giữ.
 
 ### tray
 id: b1aecd0d-854c-4364-9ef1-211acabec136
@@ -320,12 +324,13 @@ image.alt.vi: Rùa biển đang bơi
 sentence.en: Humpback whales make long {1} under the sea.
 sentence.vi: Cá voi lưng gù tạo ra những {1} dài dưới biển.
 answers: q1_songs
-hint.en: Whales make music with their voices. What is it called?
-hint.vi: Cá voi tạo ra tiếng nhạc bằng giọng. Gọi là gì?
-explanation_correct.en: Yes! Humpback whales sing long songs.
-explanation_correct.vi: Đúng rồi! Cá voi lưng gù hát những bài hát dài.
+hint.en: Humpbacks make long, changing sounds. What are they?
+hint.vi: Cá voi lưng gù tạo ra những tiếng dài, đổi dần. Đó là gì?
+explanation_correct.en: Yes! Humpbacks sing long songs under the sea.
+explanation_correct.vi: Đúng rồi! Cá voi lưng gù hát những bài hát dài dưới biển.
 explanation_wrong.en: The answer is songs. Humpbacks sing under water.
 explanation_wrong.vi: Đáp án là bài hát. Cá voi lưng gù hát dưới nước.
+> Dựa trên ô Whale songs ("humpback whales sing long, changing songs").
 > Câu Từ mới (SK-047): ô trống là từ core `song` (số nhiều thêm -s). Ba thẻ cùng là danh từ số nhiều, cùng ảnh chụp. Câu không có "sing". Hình câu hỏi app ẩn.
 
 #### bank q1_songs
@@ -363,12 +368,13 @@ prompt.vi: Tiếng cá voi đi được xa nhất ở đâu?
 image.brief: Dùng lại hình `explore_reef`. Từ khoá tìm ảnh (EN): busy coral reef many fish underwater
 image.alt.en: Many colourful fish around a coral reef
 image.alt.vi: Rất nhiều cá nhiều màu quanh rạn san hô
-hint.en: Remember the far whale in wide blue water.
-hint.vi: Em nhớ con cá voi ở xa giữa làn nước xanh.
+hint.en: Think of how whales hear each other far away.
+hint.vi: Em nghĩ tới cách cá voi nghe nhau từ rất xa.
 explanation_correct.en: Yes! Water carries sound very far.
 explanation_correct.vi: Đúng rồi! Nước mang âm thanh đi rất xa.
 explanation_wrong.en: The answer is in water. Sound travels far there.
 explanation_wrong.vi: Đáp án là trong nước. Âm thanh đi rất xa trong nước.
+> Dựa trên ô Far and wide ("water carries a whale's call very far").
 > DOK 1: nhớ ý chính ba. Hình câu hỏi app ẩn.
 
 #### option q2_water
@@ -391,8 +397,8 @@ image.alt.vi: Bầu trời trong trên cánh đồng cỏ phẳng
 
 #### option q2_space
 correct: false
-feedback.en: Space has no air or water. Sound cannot travel there.
-feedback.vi: Vũ trụ không có không khí hay nước. Âm thanh không đi được.
+feedback.en: Space has no air or water to carry sound.
+feedback.vi: Vũ trụ không có không khí hay nước để mang âm thanh.
 label.en: in space
 label.vi: ngoài vũ trụ
 image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space blue marble
@@ -411,12 +417,13 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_migrate` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): humpback whales migrating ocean
 image.alt.en: Whales swimming from a cold sea to a warm sea
 image.alt.vi: Cá voi bơi từ biển lạnh tới biển ấm
-hint.en: Think of who you heard in the game.
-hint.vi: Em nhớ lại những tiếng em nghe trong trò chơi.
-explanation_correct.en: Yes! Belugas, groupers and reef fish all call.
-explanation_correct.vi: Đúng rồi! Cá voi trắng, cá mú và cá rạn san hô đều kêu.
+hint.en: Think of who you sorted in the game.
+hint.vi: Em nhớ những con vật em đã xếp trong trò chơi.
+explanation_correct.en: Yes! Their bodies shake, so they make sound.
+explanation_correct.vi: Đúng rồi! Cơ thể chúng rung, nên chúng tạo ra âm thanh.
 explanation_wrong.en: The beluga, grouper and reef fish make sounds.
 explanation_wrong.vi: Cá voi trắng, cá mú và cá rạn san hô tạo ra âm thanh.
+> Dựa trên ô Whale songs, ô Busy reef ("some fish shake a bubble inside them", "tiny shrimps snap their claws with a pop"). SK-159 (K10): feedback sao biển bỏ "bò chậm"; cá mú nhờ nhãn "reef fish" cùng ô Busy reef.
 > DOK 2: áp ý chính một, hai; **ba đáp án đúng**. Sao biển không có cách tạo tiếng kêu. Hình câu hỏi app ẩn.
 > [CẦN KIỂM] Sao biển không được ghi nhận là phát tiếng kêu. Nguồn (chưa mở): Discovery of Sound in the Sea, "Marine invertebrate sounds".
 
@@ -430,8 +437,8 @@ image.alt.vi: Cá voi trắng bơi dưới nước
 
 #### option q3_starfish
 correct: false
-feedback.en: A starfish has no voice. It moves slowly and quietly.
-feedback.vi: Sao biển không có tiếng kêu. Nó bò chậm và im lặng.
+feedback.en: A starfish has no voice. It stays quiet.
+feedback.vi: Sao biển không có tiếng kêu. Nó im lặng.
 label.en: a starfish
 label.vi: sao biển
 image.brief: Dùng lại hình `tray_starfish` ở bài `dai-duong/bo-bien-va-vung-trieu`. Từ khoá tìm ảnh (EN): sea star clinging rock low tide
@@ -471,6 +478,7 @@ explanation_correct.en: Yes! The call travels through water to the mother.
 explanation_correct.vi: Đúng rồi! Tiếng gọi đi qua nước tới cá voi mẹ.
 explanation_wrong.en: Calf calls, sound travels, mother hears, then swims back.
 explanation_wrong.vi: Con gọi, âm thanh đi, mẹ nghe thấy, rồi mẹ bơi về.
+> Dựa trên ô Whale songs ("a calf calls, and its mother answers") và ô Far and wide.
 > DOK 2: áp ý chính một, ba vào một chuỗi. Bốn hình giấy cắt cùng cảnh dưới nước (một kiểu hình), thẻ dọc khoảng 0,72:1. Hình câu hỏi app ẩn.
 
 #### item q4_hear
@@ -520,7 +528,7 @@ explanation_wrong.en: It is true. Water carries their calls far.
 explanation_wrong.vi: Câu này đúng. Nước mang tiếng gọi của chúng đi xa.
 feedback_false.en: Sound travels well in water. Is there water there?
 feedback_false.vi: Âm thanh đi tốt trong nước. Dưới băng có nước không?
-> DOK 2: áp ý chính ba vào nơi mới (dưới băng). [CẦN KIỂM] Hải cẩu Weddell hát và gọi nhau dưới băng Nam Cực. Nguồn (chưa mở): Australian Antarctic Program, "Weddell seals"; Discovery of Sound in the Sea, "Weddell seal".
+> Dựa trên ô Busy reef ("seals sing under the ice in winter") và ô Far and wide. DOK 2: áp ý chính ba vào nơi mới (dưới băng). [CẦN KIỂM] Hải cẩu Weddell hát và gọi nhau dưới băng Nam Cực. Nguồn (chưa mở): Australian Antarctic Program, "Weddell seals"; Discovery of Sound in the Sea, "Weddell seal".
 
 ### q6
 id: c9542031-74f7-4ac4-8de6-b180ee49ec9a
@@ -551,6 +559,7 @@ explanation_wrong.en: Na mixed it up. Whales sing and call all the time.
 explanation_wrong.vi: Na nhầm rồi. Cá voi hát và gọi nhau suốt.
 feedback_true.en: Think of the reef fish, the seals and whale songs.
 feedback_true.vi: Em nghĩ tới cá rạn san hô, hải cẩu và bài hát cá voi.
+> Dựa trên ô Whale songs, ô Busy reef và ô Far and wide.
 > DOK 3: bắt lỗi "dưới biển sâu thì im lặng" (từ kinh nghiệm: người lặn xuống nước nghe ít). Lời Na hai câu, bảy và năm từ. `explanation_correct` đúng chữ `correction` của `sea_is_silent`.
 
 ## Từ vựng
@@ -633,6 +642,7 @@ image.alt.vi: Con tôm có một càng rất to, nằm cạnh một chú cá nh�
   - Chơi: `sort_into_groups` (`tray`), hai giỏ, sáu thẻ (ba và ba). `thinking_tool: cluster`.
   - Khởi động: w1 `true_false` Đúng (trỏ bài 2), w2 `single_choice` (trỏ *Cá voi và rùa biển đi xa*).
   - Quiz: `fill_blank_bank` (q1), `single_choice` (q2, ba lựa chọn), `multi_choice` (q3, bốn lựa chọn, **ba** đúng), `order_sequence` (q4, bốn thẻ giấy cắt), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: sea_is_silent`). DOK 1, 1, 2, 2, 2, 3.
+- **SK-159:** chỉ đổi chữ (ví dụ, giải thích, feedback); không đổi khối, ảnh, thẻ; `version` giữ. Ô Học đổi ví dụ ô Far and wide (câu hỏi dẫn) và ô Above the waves (ví dụ ba trả lời câu trục).
 - **Màn Chơi, ví dụ để kiểm:** kéo Ếch bên bờ ao vào "Through water" → thẻ nảy về, in `feedback` "It lives by water. Is its head under water now?"; đặt vào "Through air" → vào giỏ; xếp hết → `done`.
 - **Giọng đọc:** nghe thử VI "cá voi lưng gù", "cá voi trắng", "cá mú", "tôm gõ mõ", "ụt ịt", "Xa-ha-ra"; EN "humpback", "beluga", "grouper", "penguin".
 - **Từ EN có thể ngoài Starters/Movers:** underwater, song, call, beluga, humpback, grouper, reef, seal, sea lion, gull, penguin, calf, starfish, shrimp, claw.

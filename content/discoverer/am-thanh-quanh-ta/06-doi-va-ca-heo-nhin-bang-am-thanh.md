@@ -26,12 +26,13 @@ vi: Em giải thích được dơi và cá heo dùng tiếng vọng thế nào.
 ## Ý chính
 1.en: Bats click and listen for echoes to find food.
 1.vi: Dơi phát tiếng lách cách rồi nghe tiếng vọng để tìm mồi.
-2.en: Dolphins click to find fish in murky water.
+2.en: Dolphins click to find fish in muddy water.
 2.vi: Cá heo phát tiếng lách cách để tìm cá trong nước đục.
 3.en: A quick echo means close. A slow echo means far.
 3.vi: Tiếng vọng về nhanh là vật ở gần. Tiếng vọng về chậm là vật ở xa.
-> Từ con vật cụ thể (dơi, cá heo) tới quy luật thời gian của tiếng vọng. Chín; tám; năm và năm từ.
+> Từ con vật cụ thể (dơi, cá heo) tới quy luật thời gian của tiếng vọng. Chín; tám; năm và năm từ. Ý hai đổi "murky water" → "muddy water" (K3: lời thường trước, `murky` nằm ở ví dụ một ô Dolphins và từ vựng); nghĩa không đổi.
 > [CẦN KIỂM] Phần lớn loài dơi ăn côn trùng và cá heo dùng tiếng vọng để tìm mồi, tìm đường; tiếng vọng về càng muộn thì vật càng xa. Nguồn (chưa mở): Bat Conservation International, "Echolocation"; NOAA Fisheries, "Bottlenose dolphin"; Smithsonian Ocean, "Echolocation".
+> K1–K16 (SK-159, 10/12): bậc **viết lại chữ**. Trước: `rubric_lead_sentence` K1/K3 ô đầu ("An echo is a sound that bounces back to you." có từ mới và dạng định nghĩa); K4 (vọng nhanh = gần chưa có so sánh); K5 (chưa có câu trục; ô cuối không trả lời); K10 (q6 hỏi "dơi nhìn thấy được" mà ô Học không nói; q3 chim yến, cá voi trắng chưa ở ô nào); K12 (q2 hint chép định nghĩa; q5 hint hỏi có/không; q3 hint nói số "ba"); K13 (q1, q2, q4, q5 giải thích không có lý do). Sau: tự chấm 0/16 trượt. K14 = 3 (echo, click, murky; click nằm trong K14 vì O bỏ "clicking" khỏi bài 01, nên bài này là chỗ gặp đầu). Tự soát K3, K5 (ô cuối "Near or far" trả lời câu trục), K8, K10, K13 đạt. Giữ thứ tự ô, ảnh, Chơi (chỉ rút hai nhãn thẻ).
 
 ## Khởi động
 
@@ -54,13 +55,13 @@ image.alt.vi: Vòng âm thanh dày quanh con muỗi, thưa quanh con ếch
 answer: false
 hint.en: Remember the mosquito's whine and the bullfrog's croak.
 hint.vi: Em nhớ tiếng vo ve của muỗi và tiếng kêu của ễnh ương.
-explanation_correct.en: Yes! Fast vibrations make high sounds. Slow ones sound low.
-explanation_correct.vi: Đúng rồi! Rung nhanh thì tiếng cao. Rung chậm thì tiếng thấp.
-explanation_wrong.en: It is false. Slow vibrations make low sounds.
-explanation_wrong.vi: Câu này sai. Rung chậm thì tiếng thấp.
+explanation_correct.en: Yes! Slow shakes make low sounds, like a bullfrog's croak.
+explanation_correct.vi: Đúng rồi! Rung chậm thì tiếng thấp, như tiếng ễnh ương kêu.
+explanation_wrong.en: False. A bullfrog shakes slowly, so its croak is low.
+explanation_wrong.vi: Câu này sai. Ễnh ương rung chậm nên tiếng kêu trầm.
 feedback_true.en: Think of the bullfrog. Is its slow croak high?
 feedback_true.vi: Em nghĩ tới ễnh ương. Tiếng kêu rung chậm có cao không?
-> Hình câu là hình giấy cắt; câu Đúng/Sai không có lựa chọn ảnh nên không lẫn kiểu hình.
+> dựa trên bài 5 (`am-cao-va-am-thap`), ô Fast and slow (ý chính hai; cánh muỗi rung nhanh) và ô High and low (ễnh ương kêu trầm). Hình câu là hình giấy cắt; câu Đúng/Sai không có lựa chọn ảnh nên không lẫn kiểu hình. K13 (SK-159): giải thích có "so" hay so sánh ễnh ương. `version` giữ 1 (câu, đáp án không đổi).
 
 ### w2
 id: 2399e2ce-3f9b-4595-a43a-99b261a6cda5
@@ -74,13 +75,14 @@ prompt.vi: Hình nào cho thấy hình phản chiếu rõ?
 image.brief: Dùng lại hình `explore_ripples` ở bài `anh-sang-bong-va-cau-vong/mat-ho-guong-va-anh-sang-phan-chieu`. Từ khoá tìm ảnh (EN): ripples breaking tree reflection pond
 image.alt.en: Ripples breaking up the trees' reflection
 image.alt.vi: Sóng gợn làm vỡ hình hàng cây phản chiếu
-hint.en: Look for water that is smooth and still.
-hint.vi: Em tìm mặt nước nhẵn và lặng.
-explanation_correct.en: Yes! Still water bounces light back clearly.
-explanation_correct.vi: Đúng rồi! Nước lặng hắt ánh sáng lại thật rõ.
-explanation_wrong.en: The heron on the calm pond. Still water reflects clearly.
-explanation_wrong.vi: Đáp án là con diệc trên ao lặng. Nước lặng phản chiếu rõ.
-> Ba ảnh mượn, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn. Câu này trùng chữ câu q1 của bài gốc; được vì là câu ôn (`recall_from`), lựa chọn khác.
+hint.en: Think of a mirror.
+hint.vi: Em nghĩ tới tấm gương.
+explanation_correct.en: Yes! Still water bounces light back, so it is clear.
+explanation_correct.vi: Đúng rồi! Nước lặng hắt ánh sáng lại, nên hình rõ.
+explanation_wrong.en: The heron's pond is still, so its picture is clear.
+explanation_wrong.vi: Đáp án là ao của con diệc. Ao lặng nên hình phản chiếu rõ.
+> dựa trên bài *Mặt hồ, gương và ánh sáng phản chiếu* (#12 bài 7), ô `explore_still` ("Smooth, still water reflects a clear picture, like a mirror."; M/N giữ ý, SK-158). Ba ảnh mượn, `alt` chép đúng chỗ gốc. Hình câu hỏi app ẩn. Câu này trùng chữ câu q1 của bài gốc; được vì là câu ôn (`recall_from`), lựa chọn khác. K12: gợi ý cũ chép "smooth and still" của ô; nay nhắc cảnh quen. K13: có "so". `version` giữ 1.
+> Nếu SK-158 đổi câu chính ô `explore_still`, soát lại câu này (→ content-editor N).
 
 #### option w2_heron
 correct: true
@@ -112,13 +114,17 @@ image.alt.vi: Vỏ cây sần sùi, nứt nẻ chụp gần
 
 ## Học
 
-> Bốn ô: tiếng vọng là gì (giấy cắt), dơi (ý một), cá heo (ý hai), gần và xa (ý ba, giấy cắt).
-> Ghép ý chính với ô: ý một ghép ô Bats; ý hai ghép ô Dolphins; ý ba ghép ô Near or far (đều nguyên câu). Ô What is an echo? chung "echo" với các ý (một từ). Nhờ dev chạy `validate --key-points`.
+> Câu hỏi trục: How does a bat know where a moth is in the dark? · Làm sao dơi biết con bướm đêm ở đâu trong bóng tối?
+
+> Bốn ô, giữ thứ tự: tiếng vọng là gì (giấy cắt; mở bằng cảnh quen "âm thanh dội như quả bóng", rồi mới tên), dơi (ý một), cá heo (ý hai), gần và xa (ý ba, giấy cắt; **ô cuối trả lời câu trục**: dơi biết xa gần nhờ tiếng vọng về nhanh hay chậm).
+> Ghép ý chính với ô: ý một ghép ô Bats; ý hai ghép ô Dolphins; ý ba ghép ô Near or far (đều nguyên câu). Ô What is an echo? không còn từ "echo" trong câu chính (chỉ ở nhãn). Nhờ dev chạy `validate --key-points`.
+> **`version` 1 → 2** (SK-159): câu chính ô đầu đổi từ định nghĩa sang cảnh quen (hỏi điều khác); ví dụ ba ô đổi; ô Bats thêm "dơi nhìn thấy được" (K10 cho q6) và chim yến (K10 cho q3); ô Dolphins thêm cá voi trắng (K10 cho q3).
+> `rubric_lead_sentence` 06:130 hết: câu chính ô đầu không còn từ mới, không còn dạng "X is a ...".
 
 ### explore
 id: 85ecb5dd-b893-4131-af92-faa459a3d467
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -127,20 +133,21 @@ complete_when: all_seen
 label.en: What is an echo?
 label.vi: Tiếng vọng là gì?
 color: cham
-sentence.en: An echo is a sound that bounces back to you.
-sentence.vi: Tiếng vọng là âm thanh dội ngược lại phía em.
+sentence.en: Sound can bounce off a wall, like a ball.
+sentence.vi: Âm thanh có thể dội lại từ vách, như quả bóng.
 fact.en: Bat clicks are often too high for people to hear.
 fact.vi: Tiếng lách cách của dơi thường cao tới mức người không nghe được.
+> [CẦN KIỂM] So sánh mới (K4): âm thanh dội lại từ vách giống quả bóng nảy lại khỏi tường. Chỗ khác thật: âm thanh không phải vật, nhưng cũng "bật" lại khi gặp vách cứng; ví dụ dưới nói rõ đó là tiếng vọng. Nguồn (chưa mở): BBC Bitesize KS3 "Reflection of sound"; Encyclopaedia Britannica, "Echo".
 > [CẦN KIỂM] Phần lớn tiếng định vị của dơi là siêu âm, cao hơn ngưỡng tai người. Nguồn (chưa mở): Bat Conservation International, "Echolocation"; Encyclopaedia Britannica, "Echolocation". Nối bài 5 (rung nhanh, tiếng cao).
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), khung Học: đêm tím sẫm; một con dơi giấy cắt bay bên trái, miệng mở; bên phải một vách đá xám; giữa dơi và vách là các vòng cung giấy mảnh màu vàng hoe toả từ miệng dơi, sát vách thì có các vòng cung màu chàm quay ngược về phía dơi. Không chữ, không mũi tên, không số. Từ `echo` dùng lại (hai chỗ).
 image.alt.en: A bat's sound rings bouncing back from a rock wall
 image.alt.vi: Vòng âm thanh của dơi dội lại từ vách đá
 examples.1.en: the bat sends out a click
 examples.1.vi: dơi phát ra một tiếng lách cách
-examples.2.en: the click hits something and bounces
-examples.2.vi: tiếng lách cách chạm vào vật và dội lại
-examples.3.en: the bat hears the echo come back
-examples.3.vi: dơi nghe tiếng vọng quay về
+examples.2.en: the click hits a moth and bounces
+examples.2.vi: tiếng lách cách chạm con bướm đêm và dội lại
+examples.3.en: a sound that comes back is an echo
+examples.3.vi: âm thanh quay lại gọi là tiếng vọng
 
 #### group explore_bat
 label.en: Bats
@@ -154,18 +161,19 @@ fact.vi: Mỗi đêm, con dơi có thể bắt hàng trăm con côn trùng.
 image.brief: [ảnh] Một con dơi ăn côn trùng đang bay ban đêm, cánh dang rộng, miệng hé mở, nền tối, chụp bằng đèn chớp; không người, không tay, không lồng, không chữ; không cảnh đang cắn mồi. Thẻ từ `q2_echo` dùng lại (hai chỗ). Từ khoá tìm ảnh (EN): bat flying at night mouth open echolocating
 image.alt.en: A bat flying at night with its mouth open
 image.alt.vi: Con dơi bay trong đêm, miệng hé mở
-examples.1.en: a bat flies out at night
-examples.1.vi: dơi bay ra ngoài lúc đêm
+examples.1.en: a bat can see, but night is dark
+examples.1.vi: dơi nhìn thấy được, nhưng đêm rất tối
 examples.2.en: it clicks again and again
 examples.2.vi: nó phát tiếng lách cách liên tục
-examples.3.en: echoes show it where a moth is
-examples.3.vi: tiếng vọng cho nó biết con bướm đêm ở đâu
+examples.3.en: cave swiftlets click in dark caves too
+examples.3.vi: chim yến hang cũng kêu lách cách trong hang tối
+> [CẦN KIỂM] Ví dụ một: dơi có mắt, nhìn được (nhiều loài nhìn rất tốt), dùng tiếng vọng thêm khi trời tối (K10 cho q6, quan niệm "dơi mù"). Ví dụ ba: chim yến hang (*Aerodramus*) phát tiếng lách cách người nghe được; ý này đã ở ghi chú q3 `q3_swiftlet`, nay dạy ở Học (K10). Nguồn (chưa mở): Bat Conservation International, "Bat myths"; Encyclopaedia Britannica, "Swiftlet".
 
 #### group explore_dolphin
 label.en: Dolphins
 label.vi: Cá heo
 color: gi_dong
-sentence.en: Dolphins click to find fish in murky water.
+sentence.en: Dolphins click to find fish in muddy water.
 sentence.vi: Cá heo phát tiếng lách cách để tìm cá trong nước đục.
 fact.en: Dolphins can find a fish hidden under the sand.
 fact.vi: Cá heo tìm được cả con cá trốn dưới cát.
@@ -173,12 +181,13 @@ fact.vi: Cá heo tìm được cả con cá trốn dưới cát.
 image.brief: [ảnh] Ba con cá heo mũi chai bơi dưới nước biển xanh, chụp ngang dưới nước ngoài tự nhiên; không người, không thợ lặn, không bể nuôi, không chữ. Lựa chọn `q3_dolphin` và từ `click` dùng lại (ba chỗ). Từ khoá tìm ảnh (EN): bottlenose dolphins underwater wild
 image.alt.en: Dolphins swimming under the sea
 image.alt.vi: Đàn cá heo bơi dưới biển
-examples.1.en: in murky water, eyes see very little
-examples.1.vi: trong nước đục, mắt thấy rất ít
-examples.2.en: a dolphin's clicks travel well in water
-examples.2.vi: tiếng lách cách của cá heo đi tốt trong nước
+examples.1.en: in muddy, murky water, eyes see little
+examples.1.vi: trong nước đục ngầu, mắt thấy rất ít
+examples.2.en: belugas and dolphins click in water
+examples.2.vi: cá voi trắng và cá heo phát tiếng lách cách dưới nước
 examples.3.en: echoes come back from a fish
 examples.3.vi: tiếng vọng dội lại từ con cá
+> [CẦN KIỂM] Cá voi trắng (*Delphinapterus leucas*) cũng dùng tiếng lách cách để tìm đường, tìm mồi (K10 cho q3; cá voi trắng đã gặp ở bài 3). Nguồn (chưa mở): NOAA Fisheries, "Beluga whale"; Discovery of Sound in the Sea (DOSITS), "Beluga".
 
 #### group explore_distance
 label.en: Near or far
@@ -192,12 +201,13 @@ fact.vi: Có loài bướm đêm nghe được tiếng dơi và né đi.
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), khung Học, đêm tím sẫm: một con dơi bên trái; một con bướm đêm gần dơi, một con bướm đêm xa ở mép phải; các vòng cung giấy mảnh từ dơi tới hai con bướm; vòng cung dội về từ con gần ngắn, từ con xa dài. Không chữ, không mũi tên, không số. Hình câu q4 (app ẩn) và từ `moth` dùng lại (ba chỗ).
 image.alt.en: A bat, a near moth and a far moth
 image.alt.vi: Con dơi, một con bướm đêm ở gần và một con ở xa
-examples.1.en: a near moth sends a quick echo
-examples.1.vi: bướm đêm ở gần gửi tiếng vọng về nhanh
-examples.2.en: a far moth sends a slow echo
-examples.2.vi: bướm đêm ở xa gửi tiếng vọng về chậm
-examples.3.en: the bat flies toward the echo
-examples.3.vi: dơi bay về phía tiếng vọng
+examples.1.en: how does a bat know how far?
+examples.1.vi: làm sao dơi biết xa hay gần?
+examples.2.en: from a near wall, a ball returns fast
+examples.2.vi: từ bức tường gần, quả bóng về nhanh
+examples.3.en: so a far moth gives a slow echo
+examples.3.vi: nên bướm đêm ở xa cho tiếng vọng về chậm
+> [CẦN KIỂM] So sánh mới (K4): ném bóng vào tường gần thì bóng nảy về nhanh, tường xa thì về chậm. Chỗ khác thật: âm thanh đi nhanh hơn quả bóng nhiều (chậm thế nào chỉ là so sánh tương đối); bé không cần số. Nguồn (chưa mở): BBC Bitesize KS3 "Echoes"; Encyclopaedia Britannica, "Echo".
 
 ### new_words
 id: 93f530e4-367e-4140-a98a-7c7cabb5c22e
@@ -230,6 +240,7 @@ messages.start.vi: Tiếng lách cách của dơi đã đặt sẵn. Em đi theo
 messages.done.en: Great! Each echo helps the bat click again, closer.
 messages.done.vi: Tuyệt! Mỗi tiếng vọng giúp dơi kêu tiếp và bay lại gần hơn.
 > `prompt` năm và bốn từ; `start` năm và bốn từ; `done` tám từ. Chữ mới, **cần clip** EN và VI.
+> SK-159: rút hai nhãn thẻ VI (`arrange_click` "Dơi phát tiếng lách cách" 24 → "Dơi kêu lách cách"; `arrange_hit` "Tiếng chạm con bướm đêm" 23 → "Tiếng chạm bướm đêm", trần 21) để hết `arrange_label_long` 06:264, :281. Nghĩa giữ; EN không đổi. Ba bước thẻ (kêu, chạm bướm rồi dội lại, nghe) khớp ba ví dụ ô What is an echo?; nhãn "clicks again" (bước quay lại) khớp ví dụ hai ô Bats.
 
 #### slot arrange_s1
 answer: arrange_click
@@ -262,7 +273,7 @@ image.alt.vi: Vòng tiếng vọng chạm tới tai dơi
 
 #### card arrange_click
 label.en: The bat clicks
-label.vi: Dơi phát tiếng lách cách
+label.vi: Dơi kêu lách cách
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1, cùng cảnh: con dơi há miệng, vài vòng cung giấy vàng hoe nhỏ ngay trước miệng; con bướm đêm ở bên phải, chưa có vòng cung nào gần nó. Không chữ, không mũi tên, không số.
 image.alt.en: A bat clicking, small sound rings by its mouth
 image.alt.vi: Dơi phát tiếng, vòng âm thanh nhỏ trước miệng
@@ -279,7 +290,7 @@ image.alt.vi: Vòng tiếng vọng đi từ bướm đêm về phía dơi
 
 #### card arrange_hit
 label.en: The click hits a moth
-label.vi: Tiếng chạm con bướm đêm
+label.vi: Tiếng chạm bướm đêm
 feedback.en: The click flies out first. Where does it go?
 feedback.vi: Tiếng lách cách bay ra trước. Nó đi tới đâu?
 image.brief: [hình vẽ] Giấy cắt style E (SK-097), thẻ vuông 1:1, cùng cảnh: các vòng cung giấy vàng hoe to dần, vòng lớn nhất chạm vào con bướm đêm bên phải. Không chữ, không mũi tên, không số.
@@ -304,11 +315,11 @@ image.alt.en: A bright full Moon in a black sky
 image.alt.vi: Trăng tròn sáng trên nền trời đen
 hint.en: Which one hunts in the dark?
 hint.vi: Con nào săn mồi trong bóng tối?
-explanation_correct.en: Yes! A bat clicks and listens for echoes.
-explanation_correct.vi: Đúng rồi! Dơi phát tiếng lách cách và nghe tiếng vọng.
-explanation_wrong.en: The bat. It clicks and listens for echoes.
-explanation_wrong.vi: Đáp án là con dơi. Nó phát tiếng và nghe tiếng vọng.
-> DOK 1: nhớ ô Bats. Hình câu hỏi app ẩn.
+explanation_correct.en: Yes! Echoes show a bat where food is.
+explanation_correct.vi: Đúng rồi! Tiếng vọng cho dơi biết mồi ở đâu.
+explanation_wrong.en: The bat. Echoes show it where food is.
+explanation_wrong.vi: Đáp án là con dơi. Tiếng vọng cho nó biết mồi ở đâu.
+> dựa trên ô Bats (câu chính). DOK 1: nhớ ô Bats. Hình câu hỏi app ẩn. K13: giải thích nói vì sao (cũ chép câu chính ô). `version` giữ 1.
 
 #### option q1_bat
 correct: true
@@ -320,8 +331,8 @@ image.alt.vi: Đàn dơi bay ra khỏi hang lúc chạng vạng
 
 #### option q1_butterfly
 correct: false
-feedback.en: A butterfly finds flowers with its eyes.
-feedback.vi: Bướm tìm hoa bằng mắt.
+feedback.en: A butterfly makes no clicks, so it uses its eyes.
+feedback.vi: Bướm không phát tiếng lách cách nên dùng mắt để tìm hoa.
 label.en: a butterfly
 label.vi: con bướm
 image.brief: Dùng lại hình `q3_butterfly` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): butterfly in flight wildflowers
@@ -330,8 +341,8 @@ image.alt.vi: Con bướm bay trên hoa dại
 
 #### option q1_eagle
 correct: false
-feedback.en: An eagle finds food with its sharp eyes.
-feedback.vi: Đại bàng tìm mồi bằng đôi mắt tinh.
+feedback.en: An eagle hunts by day, so it uses sharp eyes.
+feedback.vi: Đại bàng săn mồi ban ngày nên dùng đôi mắt tinh.
 label.en: an eagle
 label.vi: đại bàng
 image.brief: Dùng lại hình `q3_eagle` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): eagle soaring wings spread
@@ -351,13 +362,13 @@ image.alt.vi: Con cáo sa mạc có đôi tai rất to
 sentence.en: Bats listen for the {1} of their clicks.
 sentence.vi: Dơi lắng nghe {1} của tiếng lách cách mình phát ra.
 answers: q2_echo
-hint.en: It is the sound that bounces back.
-hint.vi: Đó là âm thanh dội ngược lại.
-explanation_correct.en: Yes! Bats listen for the echo.
-explanation_correct.vi: Đúng rồi! Dơi lắng nghe tiếng vọng.
-explanation_wrong.en: The answer is echo. It bounces back to the bat.
-explanation_wrong.vi: Đáp án là tiếng vọng. Nó dội ngược về phía dơi.
-> Câu Từ mới (SK-047): ô trống là từ core `echo`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn.
+hint.en: What does the bat hear coming back?
+hint.vi: Dơi nghe thấy gì quay về?
+explanation_correct.en: Yes! Clicks bounce back, so bats hear echoes.
+explanation_correct.vi: Đúng rồi! Tiếng lách cách dội lại, nên dơi nghe được tiếng vọng.
+explanation_wrong.en: Echo. A click bounces back, so the bat hears it.
+explanation_wrong.vi: Đáp án là tiếng vọng. Tiếng lách cách dội lại nên dơi nghe được.
+> dựa trên ô What is an echo? (ví dụ ba: dơi nghe tiếng vọng quay về). Câu Từ mới (SK-047): ô trống là từ core `echo`. Ba thẻ cùng là danh từ. Hình câu hỏi app ẩn. K12: gợi ý cũ chép định nghĩa; nay hỏi điều bé nghe. K13: có "so". `version` giữ 1.
 
 #### bank q2_echo
 label.en: echo
@@ -396,13 +407,13 @@ instruction.vi: Chọn tất cả đáp án đúng
 image.brief: Dùng lại hình `explore_whale` ở bài `am-thanh-quanh-ta/am-thanh-duoi-nuoc`. Từ khoá tìm ảnh (EN): humpback whales swimming underwater
 image.alt.en: Two humpback whales swimming in blue water
 image.alt.vi: Hai con cá voi lưng gù bơi trong nước xanh
-hint.en: Three of them live in dark places or murky water.
-hint.vi: Ba con sống ở chỗ tối hay nước đục.
-explanation_correct.en: Yes! The dolphin, the beluga and the swiftlet all click.
-explanation_correct.vi: Đúng rồi! Cá heo, cá voi trắng và chim yến đều phát tiếng lách cách.
-explanation_wrong.en: The dolphin, the beluga and the swiftlet. The owl does not.
-explanation_wrong.vi: Đáp án là cá heo, cá voi trắng và chim yến. Cú thì không.
-> DOK 2: áp ý một, ý hai cho con vật mới (cá voi trắng, chim yến hang). **Ba đáp án đúng.** Hình câu hỏi app ẩn.
+hint.en: Think of dark caves and muddy water.
+hint.vi: Em nghĩ tới hang tối và nước đục.
+explanation_correct.en: Yes! All three click, so echoes show them the way.
+explanation_correct.vi: Đúng rồi! Cả ba đều kêu lách cách, nên tiếng vọng chỉ đường cho chúng.
+explanation_wrong.en: Dolphin, beluga and swiftlet click. An owl does not.
+explanation_wrong.vi: Cá heo, cá voi trắng và chim yến kêu lách cách. Cú thì không.
+> dựa trên ô Dolphins (ví dụ hai: cá voi trắng và cá heo; ví dụ một: nước đục) và ô Bats (ví dụ ba: chim yến hang trong hang tối). DOK 2: áp ý một, ý hai cho con vật mới. **Ba đáp án đúng.** Hình câu hỏi app ẩn. K12: gợi ý cũ nói "ba con" (lộ số đáp án); nay trỏ hai cảnh. K13: có "so". Cú là lựa chọn sai bé có thể nghĩ thật (săn đêm như dơi). `version` giữ 1.
 
 #### option q3_dolphin
 correct: true
@@ -414,8 +425,8 @@ image.alt.vi: Đàn cá heo bơi dưới biển
 
 #### option q3_owl
 correct: false
-feedback.en: Owls hunt with sharp ears, but they do not click.
-feedback.vi: Cú săn mồi nhờ tai thính, nhưng cú không phát tiếng lách cách.
+feedback.en: Owls hunt in the dark, but they do not click.
+feedback.vi: Cú cũng săn mồi trong tối, nhưng không phát tiếng lách cách.
 label.en: an owl
 label.vi: con cú
 image.brief: Dùng lại hình `q3_owl` ở bài `am-thanh-quanh-ta/am-thanh-sinh-ra-tu-rung-dong`. Từ khoá tìm ảnh (EN): barn owl flying over bushes
@@ -450,12 +461,13 @@ image.brief: Dùng lại hình `explore_distance`. Từ khoá tìm ảnh (EN): p
 image.alt.en: A bat, a near moth and a far moth
 image.alt.vi: Con dơi, một con bướm đêm ở gần và một con ở xa
 answer: q4_near, q4_middle, q4_far
-hint.en: A quick echo comes from something close.
-hint.vi: Tiếng vọng về nhanh là từ vật ở gần.
-explanation_correct.en: Yes! The nearest moth's echo comes back first.
-explanation_correct.vi: Đúng rồi! Tiếng vọng từ con bướm gần nhất về trước.
-explanation_wrong.en: Near moth first, then the middle, then the far one.
-explanation_wrong.vi: Con gần về trước, rồi con ở giữa, rồi con ở xa.
+hint.en: Think of a ball bounced off a near wall.
+hint.vi: Em nghĩ tới quả bóng nảy lại từ bức tường gần.
+explanation_correct.en: Yes! Like a ball, a close moth's echo comes first.
+explanation_correct.vi: Đúng rồi! Như quả bóng, tiếng vọng từ bướm đêm ở gần về trước.
+explanation_wrong.en: Near, middle, far. A farther moth makes a slower echo.
+explanation_wrong.vi: Gần, giữa, xa. Bướm đêm càng xa thì tiếng vọng về càng chậm.
+> dựa trên ô Near or far (câu chính; ví dụ hai, ba: như quả bóng, ở gần thì về nhanh). K12: gợi ý cũ chép câu chính ô; nay nhắc so sánh quả bóng. K13: giải thích dùng so sánh bóng hay lý do. `version` giữ 1.
 > DOK 2: áp ý ba. Ba thẻ giấy cắt dọc 3:4 cùng cảnh, chỉ khác khoảng cách con bướm đêm; **không vẽ vòng âm thanh** (bé suy từ khoảng cách). Hình câu hỏi (giấy cắt, app ẩn) cùng kiểu hình với thẻ.
 
 #### item q4_far
@@ -490,15 +502,15 @@ image.brief: [ảnh] Một con cá heo sông Amazon (cá heo hồng) nhô đầu
 image.alt.en: A pink river dolphin in muddy brown water
 image.alt.vi: Cá heo hồng trong làn nước sông nâu đục
 answer: true
-hint.en: Does it need clear water to find fish?
-hint.vi: Nó có cần nước trong mới tìm được cá không?
-explanation_correct.en: Yes! Its echoes work even when it cannot see.
-explanation_correct.vi: Đúng rồi! Tiếng vọng vẫn giúp nó dù mắt không thấy gì.
-explanation_wrong.en: It is true. Echoes help it find fish in muddy water.
-explanation_wrong.vi: Câu này đúng. Tiếng vọng giúp nó tìm cá trong nước đục.
-feedback_false.en: Dolphins use clicks, not only eyes. Think again.
-feedback_false.vi: Cá heo dùng tiếng lách cách, không chỉ dùng mắt. Em nghĩ lại nhé.
-> DOK 2: áp ý hai cho loài cá heo mới. Mười từ EN. Câu hỏi `fact` khác ô Dolphins (cá heo biển, cát).
+hint.en: Remember what dolphins listen for.
+hint.vi: Em nhớ cá heo lắng nghe điều gì.
+explanation_correct.en: Yes! Echoes find fish, so muddy water is fine.
+explanation_correct.vi: Đúng rồi! Tiếng vọng giúp tìm cá, nên nước đục cũng không sao.
+explanation_wrong.en: True. Echoes find fish, so muddy water is fine.
+explanation_wrong.vi: Câu này đúng. Tiếng vọng giúp tìm cá, nên nước đục cũng không sao.
+feedback_false.en: Eyes see little in mud, but echoes still work.
+feedback_false.vi: Trong nước đục mắt thấy rất ít, nhưng tiếng vọng vẫn dùng được.
+> dựa trên ô Dolphins (câu chính "muddy water"; ví dụ một: nước đục, mắt thấy rất ít; ví dụ ba: tiếng vọng từ con cá). DOK 2: áp ý hai cho loài cá heo mới (cá heo sông). Mười từ EN. Câu hỏi `fact` khác ô Dolphins (cá heo biển, cát). K12 (B6 cùng loại): gợi ý cũ "Does it need clear water...?" là câu có/không quyết định đáp án (trái SK-047); nay nhắc điều cá heo lắng nghe. K13: có "so", "but". `version` giữ 1.
 > [CẦN KIỂM] Cá heo sông Amazon (*Inia geoffrensis*) sống trong nước đục, dùng tiếng vọng để tìm cá. Nguồn (chưa mở): WWF, "Amazon river dolphin"; NOAA Fisheries, "Amazon river dolphin".
 
 ### q6
@@ -522,15 +534,15 @@ answer: false
 image.brief: [ảnh] Một con dơi ăn quả (dơi quạ hay dơi ăn quả châu Phi) treo ngược trên cành, đôi mắt to tròn nhìn thẳng ống kính, chụp gần ban ngày; không người, không lồng, không chữ. Từ khoá tìm ảnh (EN): fruit bat big eyes hanging branch close up
 image.alt.en: A fruit bat with big eyes hanging from a branch
 image.alt.vi: Dơi ăn quả mắt to treo trên cành
-hint.en: Look closely at this bat's face.
-hint.vi: Em nhìn kỹ khuôn mặt con dơi này.
+hint.en: Look at the eyes. What are eyes for?
+hint.vi: Em nhìn đôi mắt. Mắt dùng để làm gì?
 explanation_correct.en: Bats can see. Echoes help them hunt in the dark.
 explanation_correct.vi: Dơi nhìn thấy được. Tiếng vọng giúp dơi săn mồi trong bóng tối.
-explanation_wrong.en: Na mixed it up. Bats have eyes and can see.
-explanation_wrong.vi: Na nhầm rồi. Dơi có mắt và nhìn thấy được.
-feedback_true.en: Look at its big eyes. Can a bat see?
-feedback_true.vi: Em nhìn đôi mắt to kia. Dơi có nhìn thấy không?
-> DOK 3: bắt lỗi "dùng âm thanh nghĩa là mù". Lời Na hai câu, năm và bốn từ. `explanation_correct` đúng chữ `correction` của `bats_are_blind`.
+explanation_wrong.en: Not right. Bats have eyes, so they can see too.
+explanation_wrong.vi: Na chưa đúng. Dơi có mắt nên cũng nhìn thấy được.
+feedback_true.en: It has big eyes, so it can see too.
+feedback_true.vi: Nó có đôi mắt to nên cũng nhìn thấy được.
+> dựa trên ô Bats (ví dụ một: dơi nhìn thấy được, nhưng đêm rất tối; câu chính: tiếng vọng để tìm mồi). K10: trước đây ô Học không nói dơi nhìn thấy; nay có. DOK 3: bắt lỗi "dùng âm thanh nghĩa là mù". Lời Na hai câu, năm và bốn từ. `explanation_correct` đúng chữ `correction` của `bats_are_blind` (miễn K13). K12: gợi ý cũ nhắc "khuôn mặt" (trỏ hình), nay là một bước suy luận về mắt. K13: `explanation_wrong`, `feedback_true` có "so". `version` giữ 1.
 > [CẦN KIỂM] Không loài dơi nào mù; dơi ăn quả nhìn rất tốt và nhiều loài không định vị bằng tiếng vang. Nguồn (chưa mở): Bat Conservation International, "Bat myths"; U.S. Fish and Wildlife Service, "Bat myths and facts".
 
 ## Từ vựng
